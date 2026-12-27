@@ -1,6 +1,6 @@
 # rucellai1482: notes
 
-Status: read in part, open avenues. 189 of 234 cipher words (80.8%) in the five letters without a decipherment, with the key of 26 December 2026 (issue #4290).
+Status: read in part, open avenues. 200 of 241 cipher words (83.0%) in the five letters without a decipherment, with the key of 26 December 2026 (issue #4290).
 Key state: recovered (48 signs, 45 of them from letters with a clear text of the time).
 
 Catalogue 2350 and 2323 (ASF MAP LXXII 196, 200, 202, 206; and LXXII 211, which the PR calls lead 2323): Bernardo Rucellai's 1482 letters from Milan in his "HP" sign cipher. No images: the ASF MAP scans are cited, not reproduced.
@@ -11,11 +11,11 @@ Vincent Johansson, with Google Gemini, issue #4290; MIT licence. Files in `v3/`:
 
 | letter | date | read | files |
 |---|---|---|---|
-| 196 | 3 July 1482 | 45 of 66 (68.2%) | [signs](v3/transcription_196.txt) · [output](v3/decryption_196.txt) · [Italian](v3/reading_196.md) |
+| 196 | 3 July 1482 | 54 of 74 (73.0%) | [signs](v3/transcription_196.txt) · [output](v3/decryption_196.txt) · [Italian](v3/reading_196.md) |
 | 200 | 19 July 1482 | 34 of 38 (89.5%) | [signs](v3/transcription_200.txt) · [output](v3/decryption_200.txt) · [Italian](v3/reading_200.md) |
-| 202 | 11 July 1482 | 17 of 26 (65.4%) | [signs](v3/transcription_202.txt) · [output](v3/decryption_202.txt) · [Italian](v3/reading_202.md) |
+| 202 | 11 July 1482 | 19 of 24 (79.2%) | [signs](v3/transcription_202.txt) · [output](v3/decryption_202.txt) · [Italian](v3/reading_202.md) |
 | 206 | 4 September 1482 | 39 of 44 (88.6%) | [signs](v3/transcription_206.txt) · [output](v3/decryption_206.txt) · [Italian](v3/reading_206.md) |
-| 211 | June 1482 | 54 of 60 (90.0%) | [signs](v3/transcription_211.txt) · [output](v3/decryption_211.txt) · [Italian](v3/reading_211.md) |
+| 211 | June 1482 | 54 of 61 (88.5%) | [signs](v3/transcription_211.txt) · [output](v3/decryption_211.txt) · [Italian](v3/reading_211.md) |
 
 **What changed.** The key of 14 November took seven pairs of like shapes together, and needed 13 rules to repair this. Kept apart, each sign has one value and no rule is needed. Examples: q without a bar is h, q with a bar is o; the small circle alone is z.
 
@@ -23,11 +23,15 @@ Vincent Johansson, with Google Gemini, issue #4290; MIT licence. Files in `v3/`:
 
 **An independent check** (review, 26 December). We applied the new key to our own transcription of 14 November, which was made before this key. The text agrees with the new one on 85% (211), 85% (206), 78% (202), 82% (200) and 85% (196) of letters, and gives whole phrases, such as "luigihuomodelduca" and "ascaniofuconfinato" with one or two letters wrong. With the 45 signs from the clear letters only, the repository model `it-cinquecento` gives -1.87 to -2.51 per letter; the best of 300 shuffled tables gives -3.46 to -4.28.
 
-**From the sense only:** RR = rr (8 times), O = Signori (3), F = null (2). Words with O are gaps in the count.
+**From the sense only:** RR = rr (8 times), O = Signori (3; a circle with a dot). Words with O are gaps in the count.
+
+**F is not a null** (corrected 27 December). It is a capital T with two bars, and stands twice where a name is needed: 211 "a questa impresa di [F]", 196 "con Aschanio, [F], Genoua". The contributor thinks of Ferrara; this is a guess. Each place is a gap.
+
+**Second look at the images** (contributor, 27 December 2026). Corrected in 196: L03b, L14a, L14b, L15a, L16a; in 202: L05b, L07a, L10a, L10b. New readings: 202 "la prestanza", "S.Lo et Gianagolo Talenti" (the contributor takes him for a ducal councillor in Milan; not checked), "sospetti"; 196 "e tu pensi a te de' rimedi a buonora" (word division of the review). In 202 L06a "di Dio" is uncertain (perhaps "nidio") and is now a gap.
 
 **Corrections to the earlier readings.** 196: Pavia, not Parma. 202: dated 11 July. 211: the contributor reads 3 June on the back, where we had "[1]4(?)"; the catalogue entry of the sister letters also has 3 June, from the inventory; not compared with the image.
 
-**Not checked.** The images were not opened in the review. No person has checked the signs or the readings.
+**Not checked.** The images were not opened in the review, neither on 26 December nor for the corrections. No person has checked the signs or the readings.
 
 The sections below, to "Decrypt audit", describe the state of November.
 
@@ -79,13 +83,13 @@ artefact of the audit.
 
 ## Transcription doubts
 
-- `[unk:A]` (196, L14a) - read: nothing; checked: image seen by the contributor only (ASF server did not answer us), decode; one sign
-- `RR`, `O`, `F` - read: rr, Signori, null; checked: image seen by the contributor only (ASF server did not answer us), decode; from the sense only
+- `[unk:6/b]` and `[unk:A]` (196, L14a) - read: nothing; checked: image seen twice by the contributor only, decode; two signs
+- `RR`, `O`, `F` - read: rr, Signori, a name with no value; checked: image seen by the contributor only (ASF server did not answer us), decode; from the sense only
 
 ## Remaining gaps
 
-- 45 of 234 cipher words changed, supplied or not read, most in 196 and 202 - blocker: workable; a second reading of these places on the images
-- Values of RR, O and F - blocker: workable; Rucellai's keys in Comanducci 1996, Appendix III, not seen
+- 41 of 241 cipher words changed, supplied or not read, most in 196 - blocker: illegible; read twice on the images by the contributor
+- Values of RR, O and F - blocker: no-key-material; Rucellai's keys are printed in Comanducci 1996, Appendix III, which is not online
 
 ## Escalation
 - [x] siblings (26 December 2026): the contributor looked at 60 leaves of MAP XLVIII (docs. 65-124, 125, 140); the 13 letters of 1482 in cipher there use the later "##" system, so they give no test for this key. Earlier note: catalogue 2377 lists Rucellai's pieces in MAP XLVIII with glosses on about 60 pages and four filed decipherments; `targets/mediceo1483` found XLVIII 294 (Feb 1485) in another sign family ("##"), so which XLVIII pieces of 1482 are in the HP cipher is not yet known. MAP LXXII 189-215 and XLVIII have not been surveyed sign by sign (validation.txt, point 5). This is the workable route to a fresh test.
@@ -93,12 +97,11 @@ artefact of the audit.
 - [x] known-keys: MAP LXXII 183 (the Milan embassy key of the 1490s, issue #589) compared by sign description only, see Integration check: same family of conventions, not the same key; not tried on the images. Gabbrielli's Dieci key no. 14 (1484-85) is another system (contributor).
 - [x] print: Tomokiyo, DECODE and Mallett's edition searched in November, no reading; still to be seen: R. M. Comanducci, *Il carteggio di Bernardo Rucellai: inventario* (Olschki 1996), pp. XXIX-XXXI and Appendix III (Rucellai's keys), not seen.
 - [x] key-rebuild: December 2026, v3/key.tsv.
-- [x] retry: the five letters read again with the new key; open: the weak places on the images.
+- [x] retry: the five letters read again with the new key; the weak places of 196 and 202 read again on the images (27 December 2026).
 
 ## Open avenues
 
-1. Read the weak places of 196 and 202 again on the images, without the present reading at hand.
-2. Compare the key with Rucellai's printed keys (Comanducci 1996, pp. XXIX-XXXI and Appendix III).
+1. Compare the key, and above all F and O, with Rucellai's printed keys (Comanducci 1996, pp. XXIX-XXXI and Appendix III) in a library.
 
 ## Integration check (14 Nov 2026)
 - Second decoder, written for this check from `key/K_HP_v1.json` (pairs longest first, the two context rules, singles): identical to all six files in `decryption/` (196, 200, 202, 206, 207, 211; 1608 decoded letters).

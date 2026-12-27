@@ -1,6 +1,6 @@
 # Charles XII to the Council of the Realm and to his envoys, Bender, 26 April 1710 (catalogue 599)
 
-Status: read in part (16 Nov 2026, recounted over cipher words: 278 of 303, 91.7%; strict recount of 16 Dec 2026: 277 of 303, 91.4%; with the two Gyllenstierna dispatches of 6 Nov 1710 added on 20 Dec 2026, the target is 1,011 of 1,076 cipher words, 94.0%). Was read (Brice Dudout, 27 Oct 2026; 639 of 640 cipher groups read in their sense, 628 certain (by difference), 6 probable, 5 clerk's slips read from the sense, 1 unresolved (group 212); counted in groups, not words).
+Status: read in part (16 Nov 2026, recounted over cipher words: 278 of 303, 91.7%; strict recount of 16 Dec 2026: 277 of 303, 91.4%; with the two Gyllenstierna dispatches of 6 Nov 1710 added on 20 Dec 2026, the target was 1,011 of 1,076 cipher words, 94.0%; with PR #4378, 27 Dec 2026, it is 281 of 303, 92.7%, and 1,015 of 1,076, 94.3%). Was read (Brice Dudout, 27 Oct 2026; 639 of 640 cipher groups read in their sense, 628 certain (by difference), 6 probable, 5 clerk's slips read from the sense, 1 unresolved (group 212); counted in groups, not words).
 
 Contributed by Brice Dudout (Europe chiffrée), 27 Oct 2026. Write-up:
 https://bdudout.github.io/europe-chiffree/en/documents.html#stade-1710
@@ -199,3 +199,36 @@ All Gyllenstierna 6 Nov 1710 transcriptions were read from full-resolution Archi
 - 110 (fol. 100r, line M24) - read: 110; checked: image, decode; clerk's slip for `119` (`ga`) in `e de r d` (*Egard*); confirmed on 4x zoom and kept as a hole.
 - 143 (fol. 100r, line M25) - read: 143; checked: image, decode; clerk's slip for `144` (`me`) in `ma su re s` (*Mesures*); confirmed on 4x zoom and kept as a hole.
 - 214, 266, 275, 287, 735, 823, 857, 995 (fols. 77r–80v) - read: as transcribed; checked: image, decode; 8 unattested K1710 codes left open as `‹code›` in `decryption_gyllenstierna_king.txt` and marked as holes in `reading_gyllenstierna_king.md` and `word_ledger_gyllenstierna_1710.tsv`.
+
+## Seven values confirmed by period decipherments, and eight words taken out (27 Dec 2026)
+
+Rule used (written down after the counts were known, so not a blind criterion): (1) a probable value is settled when the period decipherment of the Swedish letters of
+1712-14 in the same table (`targets/stenbock1714/gloss_count/words.tsv`, grade A) shows its group spelling the same word at
+two places or more; (2) a word with a letter the groups do not give is a hole, marked or not (README, 16 Nov 2026; issue #2510).
+
+| group | was | period decipherments, 1712-14 (grade A) | words settled here |
+|---|---|---|---|
+| 238 | det? | det, 34 places | det x2 |
+| 473 | Dansk? | Danske, 9 | Danske x3 |
+| 345 | andra? | andra, 8 | andra x2 |
+| 512 | emot? | emot, 6 | emot |
+| 1049 | wil? | wil / will, 3 | wil[kor] |
+| 572 | gärna? | god, 2; goda, 1 | god[willigt], not gärna |
+| 337 | allt? | alt, 1 (191H); alltså, 1 (182H) | alltså, allt |
+
+This is not circular: the count of 1714 leaves out the values this target marks with « ? » (as
+the key stood before 27 Dec 2026: the mark is now gone, so a new run of that count must use the older `key.tsv`, commit 1afc40eed50a). 934 (slut) and 548 (fort) have no
+grade A place and stay probable. 25 (ak) stays probable too.
+
+Out of the count, letters supplied without a mark: Staterherrorna (envoys' copy), fiendteligheter, uti, kommas, heelt,
+Ministri, wårt x2. They were counted as read; the maintainer had noted that the rule makes them holes. The Rådet copy's
+Statä{r}herrorna already was one.
+
+| | read of 303 | the three letters, of 1,076 |
+|---|---|---|
+| before | 277 (0.914) | 1,011 (0.940) |
+| the 12 words added | 289 (0.954) | 1,023 (0.951) |
+| the 8 words taken out as well | **281 (0.927)** | **1,015 (0.943)** |
+
+The first correction alone would put the target over the 95% bar; both apply, so it stays under it. Gyllenstierna's two
+letters (Viktor Kvant) are not touched. No image was opened.

@@ -12,7 +12,7 @@ Fouad is back from Rome, where he went to learn the state of the peace talks bet
 The talks at Ouchy ended in peace that same week.
 
 - The three blank codes stand for persons or governments. By the sense 5737 is the Italian government, 5732 a leading man in Rome and 5731 the Turkish government. The contributor suggests Giolitti for 5732; this is a guess and stays out of the reading.
-- The contributor takes Fouad for Prince Ahmad Fuad, later king of Egypt. That fits the journey to Rome, but the telegram does not say it. "Papa", to whom Saïd will telegraph, is not explained: Ahmad Fuad's own father had died in 1895, so perhaps the father of Saïd is meant.
+- The contributor takes Fouad for Prince Ahmad Fuad, later king of Egypt. That fits the journey to Rome, but the telegram does not say it. Two facts support it (contributor, 27 December 2026; not checked in the review): the telegram lies in the file "Crowned Heads" (HIL/57), beside letters of the king of Italy; and the Khedive's own code book HIL/155 has only two entries for the name, 3728 "Fouad" and 3816 "Fouad Pacha Prince". "Papa", to whom Saïd will telegraph, is not explained: Ahmad Fuad's own father had died in 1895, so perhaps the father of Saïd is meant. The book prints "61 Papa" between "Papauté" and "Papier", where one expects "Pape", and has no "Pape" (contributor). So "the Pope" cannot be excluded, but it gives little sense here.
 
 ## Key
 

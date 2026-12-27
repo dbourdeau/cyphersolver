@@ -86,20 +86,6 @@
   },
   {
    "author": {
-    "id": "U_kgDOC_-7nw",
-    "is_bot": false,
-    "login": "nithinnagarajan",
-    "name": "Nithin N."
-   },
-   "body": "### Catalogue number\n\n11646\n\n### Or a page on the site\n\n_No response_\n\n### Who is working on it\n\nNithin Nagarajan\n\n### Agent and model\n\nClaude Code, Claude Opus 5.5. Claude does the transcription, the analysis and the checks; no person has checked the images yet.\n\n### Plan\n\nBuilding on targets/seggerde1540 (PR #3057), without rewriting it:\n\n1. Look at the date line of the July letter on the image, for the question in #3057 (pencil date 15 July against \"Montag nach Margarethe\", 19 July 1540).\n2. A second, blind transcription of the 19 cipher passages from the Arcinsys images, compared with the frozen one by script; reread R11 (*bürger*), R19 (*bost*) and the sign read as p at full size.\n3. The rest of Stephan Schmidt's letter of 4 April 1540 (passages 9-24) against the archival reading on f. 3, and the cipher lines in Schmidt to Stopler, May 1540 (near images 35-38).\n4. Search the print again (Bruns, the Hessian editions, Samtarchiv III 114, 62) for a text of these letters.\n\nI will report the result, including what does not work.\n\n### How long\n\nA day or two\n",
-   "createdAt": "2026-12-26T19:20:46Z",
-   "number": 4300,
-   "title": "Working on: catalogue 11646",
-   "updatedAt": "2026-12-26T19:20:46Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/issues/4300"
-  },
-  {
-   "author": {
     "id": "U_kgDODKIqxA",
     "is_bot": false,
     "login": "shwetankg07",
@@ -109,7 +95,7 @@
    "createdAt": "2026-12-26T19:06:55Z",
    "number": 4297,
    "title": "Working on: catalogue 11889",
-   "updatedAt": "2026-12-26T19:06:55Z",
+   "updatedAt": "2026-12-26T22:46:31Z",
    "url": "https://github.com/dbourdeau/cyphersolver/issues/4297"
   },
   {
@@ -123,7 +109,7 @@
    "createdAt": "2026-12-26T20:13:17Z",
    "number": 4308,
    "title": "Working on: haga1623-1628, the 13 probable tokens",
-   "updatedAt": "2026-12-26T20:13:17Z",
+   "updatedAt": "2026-12-27T00:35:48Z",
    "url": "https://github.com/dbourdeau/cyphersolver/issues/4308"
   },
   {
@@ -137,7 +123,7 @@
    "createdAt": "2026-12-26T18:34:14Z",
    "number": 4277,
    "title": "Working on: catalogue 2638 (R5511, R5513): need DECODE image access or a sign check",
-   "updatedAt": "2026-12-26T18:34:14Z",
+   "updatedAt": "2026-12-26T22:46:36Z",
    "url": "https://github.com/dbourdeau/cyphersolver/issues/4277"
   },
   {
@@ -153,9 +139,639 @@
    "title": "Working on: catalogue 2084 (Nathan Parker's journal, 1861); also three Galton shorthand papers",
    "updatedAt": "2026-12-23T20:26:33Z",
    "url": "https://github.com/dbourdeau/cyphersolver/issues/3303"
+  },
+  {
+   "author": {
+    "id": "U_kgDOC_-7nw",
+    "is_bot": false,
+    "login": "nithinnagarajan",
+    "name": "Nithin N."
+   },
+   "body": "### Catalogue number\n\n_No response_. This is not in the catalogue: Nationaal Archief, 3.01.18 (Gaspar Fagel) [inv. 388](https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/388), letters of Sébastien de Chièze, envoy at Madrid, to Fagel, 1676-1679.\n\n### Or a page on the site\n\nNext to [heemskerck1676](https://cyphersolver.com/heemskerck1676.html). Its notes (Open points) say that inv. 388 was looked at only at 900 px and that its other cipher passages were not transcribed.\n\n### Who is working on it\n\nNithin Nagarajan\n\n### Agent and model\n\nClaude Code, Claude Opus 5.5. Claude does the transcription, the analysis and the checks; no person has checked them.\n\n### What is there\n\nA page-by-page survey of all 226 scans at 1200 px found 12 letters of Chièze in French with code passages:\n- the dates run from 26 Aug 1676 to 8 Oct 1678;\n- about 5,000 numbers in all (estimate);\n- most of them have a decipherment of the time written above the numbers.\n\nSome groups have no decipherment: on scans 0126R, 0127R and 0169R, and in a margin of 0129L.\n\nThe Spanish memorial on 0035R-0036L, which is already in heemskerck1676, is left out.\n\n### Plan\n\n1. Prior art: this repository, DECODE, Tomokiyo, and printed editions of Chièze's correspondence.\n2. Transcribe the code passages and the glosses of the time, starting with one letter, with a blind second copy of the numbers.\n3. Rebuild the code from the glosses. Compare it with the heemskerck1676 key, test it on a held-out letter, and then apply it to the groups that have no decipherment.\n4. One target folder (a new `chieze1676_1678`), not edits to heemskerck1676, written up in one PR.\n\nI will report what does not work as well.\n\n### How long\n\nAbout a week\n",
+   "createdAt": "2026-12-27T01:03:28Z",
+   "number": 4368,
+   "title": "Working on: Chièze to Fagel, Madrid 1676-1678 (NA 3.01.18 inv. 388), 12 letters with code passages",
+   "updatedAt": "2026-12-27T01:03:28Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/issues/4368"
   }
  ],
  "prs": [
+  {
+   "author": {
+    "id": "U_kgDOEXFT5A",
+    "is_bot": false,
+    "login": "joaocpst-code",
+    "name": ""
+   },
+   "createdAt": "2026-12-27T02:39:00Z",
+   "isDraft": false,
+   "number": 4396,
+   "title": "swet1921no598 (catalogue 11237): Kopp to Chicherin, 4 July 1921 — novel SWET Order 041 (w=24)",
+   "updatedAt": "2026-12-27T02:39:01Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4396"
+  },
+  {
+   "author": {
+    "id": "MDQ6VXNlcjE4NTEyMTM=",
+    "is_bot": false,
+    "login": "dbourdeau",
+    "name": "Dan Bourdeau"
+   },
+   "createdAt": "2026-12-27T02:32:29Z",
+   "isDraft": true,
+   "number": 4395,
+   "title": "Sweep: New York Herald personals pilot (US newspapers)",
+   "updatedAt": "2026-12-27T02:38:42Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4395"
+  },
+  {
+   "author": {
+    "id": "U_kgDOD6cgkQ",
+    "is_bot": false,
+    "login": "ajbeling",
+    "name": ""
+   },
+   "createdAt": "2026-12-27T02:24:59Z",
+   "isDraft": false,
+   "number": 4394,
+   "title": "kundschaft1553: a letter in disguised language, Marburg, 12 July 1553 (open target, part of catalogue 563)",
+   "updatedAt": "2026-12-27T02:24:59Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4394"
+  },
+  {
+   "author": {
+    "id": "MDQ6VXNlcjM2ODc1MzQ=",
+    "is_bot": false,
+    "login": "bdudout",
+    "name": "Brice Dudout"
+   },
+   "createdAt": "2026-12-27T02:17:42Z",
+   "isDraft": false,
+   "number": 4383,
+   "title": "spengler1781: report on closing the rivers Suriname and Commewijne, read in part with the key of 1739",
+   "updatedAt": "2026-12-27T02:17:43Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4383"
+  },
+  {
+   "author": {
+    "id": "U_kgDOD6cgkQ",
+    "is_bot": false,
+    "login": "ajbeling",
+    "name": ""
+   },
+   "createdAt": "2026-12-27T02:04:35Z",
+   "isDraft": false,
+   "number": 4382,
+   "title": "Marburg PA 1495: two letters of the Dukes of Lüneburg, April 1539, partly in cipher, and Duke Ernst's cipher key of October 1540",
+   "updatedAt": "2026-12-27T02:04:35Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4382"
+  },
+  {
+   "author": {
+    "id": "MDQ6VXNlcjM2ODc1MzQ=",
+    "is_bot": false,
+    "login": "bdudout",
+    "name": "Brice Dudout"
+   },
+   "createdAt": "2026-12-27T01:26:01Z",
+   "isDraft": false,
+   "number": 4379,
+   "title": "chemnitz1631: our blind plate contradicts three words, count lowered from 84 to 81 of 89 (91.0%)",
+   "updatedAt": "2026-12-27T01:26:02Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4379"
+  },
+  {
+   "author": {
+    "id": "MDQ6VXNlcjM2ODc1MzQ=",
+    "is_bot": false,
+    "login": "bdudout",
+    "name": "Brice Dudout"
+   },
+   "createdAt": "2026-12-27T01:23:00Z",
+   "isDraft": false,
+   "number": 4378,
+   "title": "stade1710: seven key values confirmed by period decipherments, eight words taken out",
+   "updatedAt": "2026-12-27T01:23:00Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4378"
+  },
+  {
+   "author": {
+    "id": "U_kgDOD6cgkQ",
+    "is_bot": false,
+    "login": "ajbeling",
+    "name": ""
+   },
+   "createdAt": "2026-12-27T01:21:44Z",
+   "isDraft": false,
+   "number": 4375,
+   "title": "galvan1923 (new): Torreblanca, San Francisco, to Galván Duque, telegram no. 463, June 1923 (date inferred), read (short-text floor, 9 of 10 cipher words) with the key of a telegram deciphered at the time",
+   "updatedAt": "2026-12-27T01:21:45Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4375"
+  },
+  {
+   "author": {
+    "id": "MDQ6VXNlcjM2ODc1MzQ=",
+    "is_bot": false,
+    "login": "bdudout",
+    "name": "Brice Dudout"
+   },
+   "createdAt": "2026-12-27T01:20:00Z",
+   "isDraft": false,
+   "number": 4374,
+   "title": "leticia1932_clave1: dirigido and cumplido read by the one-digit rule, 233 of 246 words",
+   "updatedAt": "2026-12-27T01:20:01Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4374"
+  },
+  {
+   "author": {
+    "id": "MDQ6VXNlcjM2ODc1MzQ=",
+    "is_bot": false,
+    "login": "bdudout",
+    "name": "Brice Dudout"
+   },
+   "createdAt": "2026-12-27T01:17:00Z",
+   "isDraft": false,
+   "number": 4373,
+   "title": "damasco1917: solicitado is sure, 113 of 119 words",
+   "updatedAt": "2026-12-27T01:45:53Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4373"
+  },
+  {
+   "author": {
+    "id": "MDQ6VXNlcjM2ODc1MzQ=",
+    "is_bot": false,
+    "login": "bdudout",
+    "name": "Brice Dudout"
+   },
+   "createdAt": "2026-12-27T01:14:00Z",
+   "isDraft": false,
+   "number": 4372,
+   "title": "philip1556: Luo's single letters give Mossiur, quantidad and oy, 92 of 96 words",
+   "updatedAt": "2026-12-27T01:14:01Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4372"
+  },
+  {
+   "author": {
+    "id": "MDQ6VXNlcjM2ODc1MzQ=",
+    "is_bot": false,
+    "login": "bdudout",
+    "name": "Brice Dudout"
+   },
+   "createdAt": "2026-12-27T01:11:00Z",
+   "isDraft": false,
+   "number": 4371,
+   "title": "rech1913: Tarruck Wheeler's separate reading compared, 405 of 423 words",
+   "updatedAt": "2026-12-27T01:11:00Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4371"
+  },
+  {
+   "author": {
+    "id": "MDQ6VXNlcjM2ODc1MzQ=",
+    "is_bot": false,
+    "login": "bdudout",
+    "name": "Brice Dudout"
+   },
+   "createdAt": "2026-12-27T01:07:59Z",
+   "isDraft": false,
+   "number": 4370,
+   "title": "leticia1932_presidencia: three names and words settled, 301 of 316 words",
+   "updatedAt": "2026-12-27T01:08:00Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4370"
+  },
+  {
+   "author": {
+    "id": "MDQ6VXNlcjM2ODc1MzQ=",
+    "is_bot": false,
+    "login": "bdudout",
+    "name": "Brice Dudout"
+   },
+   "createdAt": "2026-12-27T01:05:00Z",
+   "isDraft": false,
+   "number": 4369,
+   "title": "charles1677: period parallels for the imperial titles, one correction down, 89 of 93 words",
+   "updatedAt": "2026-12-27T01:05:01Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4369"
+  },
+  {
+   "author": {
+    "id": "MDQ6VXNlcjM2ODc1MzQ=",
+    "is_bot": false,
+    "login": "bdudout",
+    "name": "Brice Dudout"
+   },
+   "createdAt": "2026-12-27T01:02:00Z",
+   "isDraft": false,
+   "number": 4367,
+   "title": "moermann1726d: 1130 *voll* confirmed, 1,776 of 1,917 words sure; pages with words above the numbers found in Wien 160",
+   "updatedAt": "2026-12-27T01:02:00Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4367"
+  },
+  {
+   "author": {
+    "id": "MDQ6VXNlcjM2ODc1MzQ=",
+    "is_bot": false,
+    "login": "bdudout",
+    "name": "Brice Dudout"
+   },
+   "createdAt": "2026-12-27T00:59:01Z",
+   "isDraft": false,
+   "number": 4366,
+   "title": "moermann1733: recount with the joint key, 847 -> 1,079 sure words (0.517 -> 0.661)",
+   "updatedAt": "2026-12-27T00:59:01Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4366"
+  },
+  {
+   "author": {
+    "id": "MDQ6VXNlcjM2ODc1MzQ=",
+    "is_bot": false,
+    "login": "bdudout",
+    "name": "Brice Dudout"
+   },
+   "createdAt": "2026-12-27T00:55:59Z",
+   "isDraft": false,
+   "number": 4365,
+   "title": "heemskerck1681: open numbers filled from the code book (1.10.29 inv. 1208) and the Fagel copies; 24 July and 7 August now read",
+   "updatedAt": "2026-12-27T00:56:00Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4365"
+  },
+  {
+   "author": {
+    "id": "MDQ6VXNlcjM2ODc1MzQ=",
+    "is_bot": false,
+    "login": "bdudout",
+    "name": "Brice Dudout"
+   },
+   "createdAt": "2026-12-27T00:53:00Z",
+   "isDraft": false,
+   "number": 4364,
+   "title": "hop1689: the code book (1.10.29 inv. 1208) is the key; the held-out test passes, 1,148 of 1,180 cipher words read",
+   "updatedAt": "2026-12-27T00:53:01Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4364"
+  },
+  {
+   "author": {
+    "id": "U_kgDOD6cgkQ",
+    "is_bot": false,
+    "login": "ajbeling",
+    "name": ""
+   },
+   "createdAt": "2026-12-27T00:52:50Z",
+   "isDraft": false,
+   "number": 4363,
+   "title": "Marburg PA 1491: two ciphers of 1534, Duke Ernst of Lüneburg and the Kassel councillors",
+   "updatedAt": "2026-12-27T00:52:51Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4363"
+  },
+  {
+   "author": {
+    "id": "MDQ6VXNlcjM2ODc1MzQ=",
+    "is_bot": false,
+    "login": "bdudout",
+    "name": "Brice Dudout"
+   },
+   "createdAt": "2026-12-27T00:49:11Z",
+   "isDraft": false,
+   "number": 4362,
+   "title": "Small corrections: two signs in rauchhaupt1580, recount of beuningen1653 (404 of 428)",
+   "updatedAt": "2026-12-27T00:49:12Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4362"
+  },
+  {
+   "author": {
+    "id": "MDQ6VXNlcjM2ODc1MzQ=",
+    "is_bot": false,
+    "login": "bdudout",
+    "name": "Brice Dudout"
+   },
+   "createdAt": "2026-12-27T00:46:12Z",
+   "isDraft": false,
+   "number": 4361,
+   "title": "lewenhaupt1707: strict recount of all six files, 669 to 644 of 719 words",
+   "updatedAt": "2026-12-27T00:46:13Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4361"
+  },
+  {
+   "author": {
+    "id": "MDQ6VXNlcjM2ODc1MzQ=",
+    "is_bot": false,
+    "login": "bdudout",
+    "name": "Brice Dudout"
+   },
+   "createdAt": "2026-12-27T00:43:12Z",
+   "isDraft": false,
+   "number": 4359,
+   "title": "trinityo11: WEIN and PITAT checked on the full-size images, 65 of 68 cipher words",
+   "updatedAt": "2026-12-27T00:43:12Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4359"
+  },
+  {
+   "author": {
+    "id": "MDQ6VXNlcjM2ODc1MzQ=",
+    "is_bot": false,
+    "login": "bdudout",
+    "name": "Brice Dudout"
+   },
+   "createdAt": "2026-12-27T00:37:12Z",
+   "isDraft": false,
+   "number": 4358,
+   "title": "Belgian legation, Peking 1900: nine more book J telegrams looked up in Sittler 1879 (three read, two in part)",
+   "updatedAt": "2026-12-27T00:56:04Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4358"
+  },
+  {
+   "author": {
+    "id": "U_kgDOD6cgkQ",
+    "is_bot": false,
+    "login": "ajbeling",
+    "name": ""
+   },
+   "createdAt": "2026-12-27T00:36:24Z",
+   "isDraft": false,
+   "number": 4357,
+   "title": "carleton1782: credit Tomokiyo's earlier reconstruction of the 1782 word code, Leighton and Knepper; four figures corrected",
+   "updatedAt": "2026-12-27T00:36:25Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4357"
+  },
+  {
+   "author": {
+    "id": "U_kgDOD6cgkQ",
+    "is_bot": false,
+    "login": "ajbeling",
+    "name": ""
+   },
+   "createdAt": "2026-12-27T00:34:32Z",
+   "isDraft": false,
+   "number": 4356,
+   "title": "Credit Cabinet Noir's earlier readings: vind1647, landsberg1677, croissy1660, fogliani1568, fr3575f56",
+   "updatedAt": "2026-12-27T00:34:33Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4356"
+  },
+  {
+   "author": {
+    "id": "MDQ6VXNlcjM2ODc1MzQ=",
+    "is_bot": false,
+    "login": "bdudout",
+    "name": "Brice Dudout"
+   },
+   "createdAt": "2026-12-27T00:34:12Z",
+   "isDraft": false,
+   "number": 4355,
+   "title": "nieva1536: the 13 open words looked at on the image; none is a misread sign",
+   "updatedAt": "2026-12-27T00:34:13Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4355"
+  },
+  {
+   "author": {
+    "id": "MDQ6VXNlcjM2ODc1MzQ=",
+    "is_bot": false,
+    "login": "bdudout",
+    "name": "Brice Dudout"
+   },
+   "createdAt": "2026-12-27T00:31:11Z",
+   "isDraft": false,
+   "number": 4354,
+   "title": "damas1787: 464 = outre and 190 = usage from clear text of the time, 285 of 298 words (95.6%)",
+   "updatedAt": "2026-12-27T00:31:12Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4354"
+  },
+  {
+   "author": {
+    "id": "MDQ6VXNlcjM2ODc1MzQ=",
+    "is_bot": false,
+    "login": "bdudout",
+    "name": "Brice Dudout"
+   },
+   "createdAt": "2026-12-27T00:28:11Z",
+   "isDraft": false,
+   "number": 4353,
+   "title": "research: Peking 1900, the Japanese legation's code words come from the Berne Official Vocabulary of 1894 (304 of 316)",
+   "updatedAt": "2026-12-27T00:28:12Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4353"
+  },
+  {
+   "author": {
+    "id": "MDQ6VXNlcjM2ODc1MzQ=",
+    "is_bot": false,
+    "login": "bdudout",
+    "name": "Brice Dudout"
+   },
+   "createdAt": "2026-12-27T00:25:12Z",
+   "isDraft": false,
+   "number": 4352,
+   "title": "renard1549: Augusta, spelled by the key, 507 to 508 of 534 words (0.951)",
+   "updatedAt": "2026-12-27T00:25:13Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4352"
+  },
+  {
+   "author": {
+    "id": "MDQ6VXNlcjM2ODc1MzQ=",
+    "is_bot": false,
+    "login": "bdudout",
+    "name": "Brice Dudout"
+   },
+   "createdAt": "2026-12-27T00:22:12Z",
+   "isDraft": false,
+   "number": 4351,
+   "title": "eck1532mar: two name signs settled from the key letter (676 of 711 words)",
+   "updatedAt": "2026-12-27T00:22:13Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4351"
+  },
+  {
+   "author": {
+    "id": "MDQ6VXNlcjM2ODc1MzQ=",
+    "is_bot": false,
+    "login": "bdudout",
+    "name": "Brice Dudout"
+   },
+   "createdAt": "2026-12-27T00:19:12Z",
+   "isDraft": false,
+   "number": 4347,
+   "title": "sartine1775: three groups from a decipherment of 1765, 1,735 to 1,740 of 1,830 words (0.951)",
+   "updatedAt": "2026-12-27T00:19:12Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4347"
+  },
+  {
+   "author": {
+    "id": "MDQ6VXNlcjM2ODc1MzQ=",
+    "is_bot": false,
+    "login": "bdudout",
+    "name": "Brice Dudout"
+   },
+   "createdAt": "2026-12-27T00:16:11Z",
+   "isDraft": false,
+   "number": 4346,
+   "title": "haga1632: two doubtful signs of no. 350 checked against the duplicate no. 351 (539 of 567 cipher words)",
+   "updatedAt": "2026-12-27T00:16:12Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4346"
+  },
+  {
+   "author": {
+    "id": "MDQ6VXNlcjM2ODc1MzQ=",
+    "is_bot": false,
+    "login": "bdudout",
+    "name": "Brice Dudout"
+   },
+   "createdAt": "2026-12-27T00:13:11Z",
+   "isDraft": false,
+   "number": 4345,
+   "title": "normann1801no74: one group of No 74 re-read on the capture (215 of 226 cipher words)",
+   "updatedAt": "2026-12-27T00:13:12Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4345"
+  },
+  {
+   "author": {
+    "id": "MDQ6VXNlcjM2ODc1MzQ=",
+    "is_bot": false,
+    "login": "bdudout",
+    "name": "Brice Dudout"
+   },
+   "createdAt": "2026-12-27T00:10:12Z",
+   "isDraft": false,
+   "number": 4344,
+   "title": "goulart1946: class read under the short-text floor (17 of 18 words, share unchanged)",
+   "updatedAt": "2026-12-27T00:10:13Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4344"
+  },
+  {
+   "author": {
+    "id": "U_kgDOD6cgkQ",
+    "is_bot": false,
+    "login": "ajbeling",
+    "name": ""
+   },
+   "createdAt": "2026-12-27T00:04:56Z",
+   "isDraft": false,
+   "number": 4343,
+   "title": "monterrey1674, monterrey1675: the nine letters with no clear transcribed again and read in part with a corrected key (751 of 822 and 766 of 831 words)",
+   "updatedAt": "2026-12-27T00:04:56Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4343"
+  },
+  {
+   "author": {
+    "id": "U_kgDOEXFT5A",
+    "is_bot": false,
+    "login": "joaocpst-code",
+    "name": ""
+   },
+   "createdAt": "2026-12-27T00:01:02Z",
+   "isDraft": false,
+   "number": 4342,
+   "title": "kopp1921no243 (cat. 6209): novel 32-column SWET-Latin Order 013 (27/32 cols) on Paul Levi and the March Action",
+   "updatedAt": "2026-12-27T00:01:03Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4342"
+  },
+  {
+   "author": {
+    "id": "U_kgDOD6cgkQ",
+    "is_bot": false,
+    "login": "ajbeling",
+    "name": ""
+   },
+   "createdAt": "2026-12-26T23:56:57Z",
+   "isDraft": false,
+   "number": 4341,
+   "title": "General Tolentino, Tepic, September 1875: three cipher telegrams in two keys, keys from the ciphertext and a repeat; two telegrams decoded, not read, one read in part",
+   "updatedAt": "2026-12-26T23:56:58Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4341"
+  },
+  {
+   "author": {
+    "id": "U_kgDOD6cgkQ",
+    "is_bot": false,
+    "login": "ajbeling",
+    "name": ""
+   },
+   "createdAt": "2026-12-26T23:56:51Z",
+   "isDraft": false,
+   "number": 4340,
+   "title": "Mexico 1873: the Governor of Zacatecas's \"Se conspira\" read in two ciphers (garcia1873, rocha1873), and the key of General Corona's \"clave Santacilia\" from telegrams read at the time (corona1873)",
+   "updatedAt": "2026-12-26T23:56:52Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4340"
+  },
+  {
+   "author": {
+    "id": "U_kgDOD6cgkQ",
+    "is_bot": false,
+    "login": "ajbeling",
+    "name": ""
+   },
+   "createdAt": "2026-12-26T23:55:04Z",
+   "isDraft": false,
+   "number": 4339,
+   "title": "laski1532, eck1532: the key sheet looked at; the looped 6 is i (266 of 298)",
+   "updatedAt": "2026-12-26T23:55:05Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4339"
+  },
+  {
+   "author": {
+    "id": "U_kgDOC_-7nw",
+    "is_bot": false,
+    "login": "nithinnagarajan",
+    "name": "Nithin N."
+   },
+   "createdAt": "2026-12-26T23:29:38Z",
+   "isDraft": false,
+   "number": 4338,
+   "title": "hosius1560 (catalogue 11843): transcription and ciphertext-only attempt, not read; key material located in archives",
+   "updatedAt": "2026-12-27T01:25:21Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4338"
+  },
+  {
+   "author": {
+    "id": "MDQ6VXNlcjM2ODc1MzQ=",
+    "is_bot": false,
+    "login": "bdudout",
+    "name": "Brice Dudout"
+   },
+   "createdAt": "2026-12-26T23:18:48Z",
+   "isDraft": false,
+   "number": 4336,
+   "title": "sixteenth1916, ylchang1916, thirteenth1916: two letter sheets read by two persons (163 of 168, 237 of 266, 94 of 100 codes sure)",
+   "updatedAt": "2026-12-26T23:47:12Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4336"
+  },
+  {
+   "author": {
+    "id": "MDQ6VXNlcjE4NTEyMTM=",
+    "is_bot": false,
+    "login": "dbourdeau",
+    "name": "Dan Bourdeau"
+   },
+   "createdAt": "2026-12-26T22:56:53Z",
+   "isDraft": false,
+   "number": 4335,
+   "title": "Nliheb2550 finish",
+   "updatedAt": "2026-12-26T22:57:47Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4335"
+  },
+  {
+   "author": {
+    "id": "U_kgDOEXFT5A",
+    "is_bot": false,
+    "login": "joaocpst-code",
+    "name": ""
+   },
+   "createdAt": "2026-12-26T22:53:24Z",
+   "isDraft": false,
+   "number": 4334,
+   "title": "swet1921no557 (cat. 11193): Lutovinov SWET radiogram 557 (22 Jun 1921, novel width-23 Order 057)",
+   "updatedAt": "2026-12-26T22:53:25Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4334"
+  },
+  {
+   "author": {
+    "id": "MDQ6VXNlcjM2ODc1MzQ=",
+    "is_bot": false,
+    "login": "bdudout",
+    "name": "Brice Dudout"
+   },
+   "createdAt": "2026-12-26T22:52:42Z",
+   "isDraft": false,
+   "number": 4333,
+   "title": "pera1726: supplement of 15 July 1726 added with its clear draft, key tested on it (27 of 28 words) and on glosses of 1727, December letter from 78 to 82 of 94",
+   "updatedAt": "2026-12-26T22:52:43Z",
+   "url": "https://github.com/dbourdeau/cyphersolver/pull/4333"
+  },
   {
    "author": {
     "id": "MDQ6VXNlcjM2ODc1MzQ=",
@@ -166,8 +782,8 @@
    "createdAt": "2026-12-26T22:26:08Z",
    "isDraft": false,
    "number": 4330,
-   "title": "harley1582r8505: holes re-read, 793 of 822 cipher words (0.965), two sign values added",
-   "updatedAt": "2026-12-26T22:26:09Z",
+   "title": "harley1582r8505: holes re-read, 798 of 822 cipher words (0.971), two sign values added",
+   "updatedAt": "2026-12-26T22:34:33Z",
    "url": "https://github.com/dbourdeau/cyphersolver/pull/4330"
   },
   {
@@ -180,8 +796,8 @@
    "createdAt": "2026-12-26T22:20:32Z",
    "isDraft": false,
    "number": 4329,
-   "title": "Early medieval sweeps, first wave: 11 leads and Reg. lat. 314 (in progress)",
-   "updatedAt": "2026-12-26T22:20:33Z",
+   "title": "Early medieval sweeps, two waves: 13 leads, vetting, Karlsruhe 340 and Reg. lat. 314 (in progress)",
+   "updatedAt": "2026-12-27T04:35:34Z",
    "url": "https://github.com/dbourdeau/cyphersolver/pull/4329"
   },
   {
@@ -208,8 +824,8 @@
    "createdAt": "2026-12-26T22:05:14Z",
    "isDraft": false,
    "number": 4326,
-   "title": "vanhaeften1798: one table for the Vienna code of 1796-1809; Van Spaen’s French dispatches of 1806-1807 use the same code",
-   "updatedAt": "2026-12-26T22:05:14Z",
+   "title": "vanhaeften1798: one table for the Vienna code of 1796-1809, tested on seven letters; Van Spaen’s French dispatches use the same code",
+   "updatedAt": "2026-12-27T00:40:12Z",
    "url": "https://github.com/dbourdeau/cyphersolver/pull/4326"
   },
   {
@@ -349,7 +965,7 @@
    "isDraft": false,
    "number": 4314,
    "title": "haga1623_1628: the 13 probable tokens checked on the scans; bodem and gelycx settled (2,542 -> 2,544 of 2,573)",
-   "updatedAt": "2026-12-26T20:51:06Z",
+   "updatedAt": "2026-12-27T00:35:29Z",
    "url": "https://github.com/dbourdeau/cyphersolver/pull/4314"
   },
   {
@@ -424,62 +1040,6 @@
   },
   {
    "author": {
-    "id": "U_kgDOC_-7nw",
-    "is_bot": false,
-    "login": "nithinnagarajan",
-    "name": "Nithin N."
-   },
-   "createdAt": "2026-12-26T20:09:21Z",
-   "isDraft": false,
-   "number": 4306,
-   "title": "seggerde1540 (catalogue 11646): date line reads Donnerstag (15 July 1540), second blind copy of R01-R19, April passages 9-24 against f. 3 (98.9%)",
-   "updatedAt": "2026-12-26T20:09:22Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/pull/4306"
-  },
-  {
-   "author": {
-    "id": "U_kgDOFjP_lw",
-    "is_bot": false,
-    "login": "0xmontalvo",
-    "name": "Bernardo Montalvo"
-   },
-   "createdAt": "2026-12-26T19:47:38Z",
-   "isDraft": false,
-   "number": 4305,
-   "title": "especial1918: four telegrams in the \"Clave Especial\", 1917-1918, with one key (#3298)",
-   "updatedAt": "2026-12-26T19:47:39Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/pull/4305"
-  },
-  {
-   "author": {
-    "id": "U_kgDOFjP_lw",
-    "is_bot": false,
-    "login": "0xmontalvo",
-    "name": "Bernardo Montalvo"
-   },
-   "createdAt": "2026-12-26T19:47:35Z",
-   "isDraft": false,
-   "number": 4304,
-   "title": "guerra1911: two more telegrams (t10, t11), four key values corrected (#3298)",
-   "updatedAt": "2026-12-26T19:47:36Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/pull/4304"
-  },
-  {
-   "author": {
-    "id": "U_kgDOB6yYrA",
-    "is_bot": false,
-    "login": "JeetuSK0808",
-    "name": "Jeetu SK"
-   },
-   "createdAt": "2026-12-26T19:46:29Z",
-   "isDraft": false,
-   "number": 4303,
-   "title": "vanhaeften1798/vienna1808: the 31 values that differ from v4, and six groups looked at again on the scans",
-   "updatedAt": "2026-12-26T19:46:29Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/pull/4303"
-  },
-  {
-   "author": {
     "id": "U_kgDOD6cgkQ",
     "is_bot": false,
     "login": "ajbeling",
@@ -488,51 +1048,9 @@
    "createdAt": "2026-12-26T19:36:53Z",
    "isDraft": false,
    "number": 4301,
-   "title": "condestable1675: seven letters over 95%, 2 Jan 1675 read from its two copies (750 of 774); 5,229 of 5,583 in all; key v9d",
-   "updatedAt": "2026-12-26T22:18:21Z",
+   "title": "condestable1675: seven letters over 95%, 2 Jan 1675 read from its two copies (750 of 774); 5,232 of 5,584 in all; key v9d",
+   "updatedAt": "2026-12-27T01:20:24Z",
    "url": "https://github.com/dbourdeau/cyphersolver/pull/4301"
-  },
-  {
-   "author": {
-    "id": "U_kgDOB6yYrA",
-    "is_bot": false,
-    "login": "JeetuSK0808",
-    "name": "Jeetu SK"
-   },
-   "createdAt": "2026-12-26T19:15:32Z",
-   "isDraft": false,
-   "number": 4299,
-   "title": "spaen1808: the 79 groups with no value, and 621 = le",
-   "updatedAt": "2026-12-26T19:15:33Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/pull/4299"
-  },
-  {
-   "author": {
-    "id": "U_kgDOB6yYrA",
-    "is_bot": false,
-    "login": "JeetuSK0808",
-    "name": "Jeetu SK"
-   },
-   "createdAt": "2026-12-26T19:15:30Z",
-   "isDraft": false,
-   "number": 4298,
-   "title": "gronovius1807: the four misread groups of No 4, corrected on the scans",
-   "updatedAt": "2026-12-26T19:15:31Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/pull/4298"
-  },
-  {
-   "author": {
-    "id": "U_kgDOD6cgkQ",
-    "is_bot": false,
-    "login": "ajbeling",
-    "name": ""
-   },
-   "createdAt": "2026-12-26T19:05:36Z",
-   "isDraft": false,
-   "number": 4296,
-   "title": "Follow-up to the reviews of 26 December: radziwill1758, eleonora1517, berghman1803, luzon1901, kerlerec1759, statecode1867, and two key values for sperling1678 (closes #4268)",
-   "updatedAt": "2026-12-26T19:05:37Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/pull/4296"
   },
   {
    "author": {
@@ -545,7 +1063,7 @@
    "isDraft": false,
    "number": 4284,
    "title": "knobel1900 (new): the Dutch minister in Peking asks leave to join the demand for an audience, 9 June 1900 (PAAA RZ 201/18497, image 556), read",
-   "updatedAt": "2026-12-26T21:42:53Z",
+   "updatedAt": "2026-12-26T23:47:15Z",
    "url": "https://github.com/dbourdeau/cyphersolver/pull/4284"
   },
   {
@@ -559,260 +1077,8 @@
    "isDraft": false,
    "number": 4283,
    "title": "Write-up: a scribe's prayer in cipher, BnF Arabe 44 (Egypt, 1635 or 1636)",
-   "updatedAt": "2026-12-26T18:56:44Z",
+   "updatedAt": "2026-12-26T23:17:55Z",
    "url": "https://github.com/dbourdeau/cyphersolver/pull/4283"
-  },
-  {
-   "author": {
-    "id": "MDQ6VXNlcjM2ODc1MzQ=",
-    "is_bot": false,
-    "login": "bdudout",
-    "name": "Brice Dudout"
-   },
-   "createdAt": "2026-12-26T18:55:41Z",
-   "isDraft": false,
-   "number": 4282,
-   "title": "Japanese legation, Peking 1900: no telegram to the consul in Tientsin matched with a clear copy sent to Tokyo (negative test, no values)",
-   "updatedAt": "2026-12-26T18:55:42Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/pull/4282"
-  },
-  {
-   "author": {
-    "id": "MDQ6VXNlcjM2ODc1MzQ=",
-    "is_bot": false,
-    "login": "bdudout",
-    "name": "Brice Dudout"
-   },
-   "createdAt": "2026-12-26T18:50:39Z",
-   "isDraft": false,
-   "number": 4281,
-   "title": "spaen1807: the 1807 code reads into Van Spaen’s No. 46 of 13 December 1806, checked against its period clear copy",
-   "updatedAt": "2026-12-26T19:16:26Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/pull/4281"
-  },
-  {
-   "author": {
-    "id": "U_kgDOD6cgkQ",
-    "is_bot": false,
-    "login": "ajbeling",
-    "name": ""
-   },
-   "createdAt": "2026-12-26T18:38:25Z",
-   "isDraft": false,
-   "number": 4280,
-   "title": "laski1532, cracow1532 (new): two cipher letters of 1532 to Philip of Hesse, already read at the time, read in part (264 of 298 and 102 of 187 words from the image alone); catalogue 562",
-   "updatedAt": "2026-12-26T18:38:25Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/pull/4280"
-  },
-  {
-   "author": {
-    "id": "U_kgDOBfdpKg",
-    "is_bot": false,
-    "login": "charles-dalton",
-    "name": ""
-   },
-   "createdAt": "2026-12-26T18:37:43Z",
-   "isDraft": false,
-   "number": 4279,
-   "title": "nunez1899: 4028 word-list entries from telegrams of 1896-1910, with a scan for each",
-   "updatedAt": "2026-12-26T18:43:54Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/pull/4279"
-  },
-  {
-   "author": {
-    "id": "U_kgDOFanciw",
-    "is_bot": false,
-    "login": "chikchikchak",
-    "name": ""
-   },
-   "createdAt": "2026-12-26T18:34:45Z",
-   "isDraft": false,
-   "number": 4278,
-   "title": "aliprandis1473: draft word division of R5511 and R5513 (cat. 2638), decoded, not read",
-   "updatedAt": "2026-12-26T18:34:46Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/pull/4278"
-  },
-  {
-   "author": {
-    "id": "MDQ6VXNlcjM2ODc1MzQ=",
-    "is_bot": false,
-    "login": "bdudout",
-    "name": "Brice Dudout"
-   },
-   "createdAt": "2026-12-26T18:10:45Z",
-   "isDraft": false,
-   "number": 4276,
-   "title": "French legation, Peking 1900: the admiral",
-   "updatedAt": "2026-12-26T18:10:46Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/pull/4276"
-  },
-  {
-   "author": {
-    "id": "MDQ6VXNlcjM2ODc1MzQ=",
-    "is_bot": false,
-    "login": "bdudout",
-    "name": "Brice Dudout"
-   },
-   "createdAt": "2026-12-26T16:29:56Z",
-   "isDraft": false,
-   "number": 4273,
-   "title": "hogendorp1808: values from minimumnz's clear copy put in the key; No 5 and No 38 counted again, still decoded, not read",
-   "updatedAt": "2026-12-26T16:32:55Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/pull/4273"
-  },
-  {
-   "author": {
-    "id": "MDQ6VXNlcjM2ODc1MzQ=",
-    "is_bot": false,
-    "login": "bdudout",
-    "name": "Brice Dudout"
-   },
-   "createdAt": "2026-12-26T16:23:09Z",
-   "isDraft": false,
-   "number": 4271,
-   "title": "isabella1523: Mantuan cipher postscript, September 1523 (Archivio Gonzaga b. 2127 c. 574), key taken from the clear text of the time",
-   "updatedAt": "2026-12-26T16:23:10Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/pull/4271"
-  },
-  {
-   "author": {
-    "id": "MDQ6VXNlcjM2ODc1MzQ=",
-    "is_bot": false,
-    "login": "bdudout",
-    "name": "Brice Dudout"
-   },
-   "createdAt": "2026-12-26T16:14:41Z",
-   "isDraft": false,
-   "number": 4269,
-   "title": "seure1559 (#7045): letter No. 5 read in part against its clear text in the same volume",
-   "updatedAt": "2026-12-26T16:14:42Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/pull/4269"
-  },
-  {
-   "author": {
-    "id": "MDQ6VXNlcjM2ODc1MzQ=",
-    "is_bot": false,
-    "login": "bdudout",
-    "name": "Brice Dudout"
-   },
-   "createdAt": "2026-12-26T16:05:21Z",
-   "isDraft": false,
-   "number": 4266,
-   "title": "Russian Legation, Peking 1900: figure code 1 tested with four texts, not read, and four commercial code books checked for the Russo-Chinese Bank",
-   "updatedAt": "2026-12-26T16:17:41Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/pull/4266"
-  },
-  {
-   "author": {
-    "id": "MDQ6VXNlcjY5MTY4NzI1",
-    "is_bot": false,
-    "login": "KubaFracek",
-    "name": "Jakub Frąckiewicz"
-   },
-   "createdAt": "2026-12-26T16:01:40Z",
-   "isDraft": false,
-   "number": 4265,
-   "title": "ogazon1877 (cat. #11497, #11498): K=303 reverse-syllable alignment with trevino1878b, p. 109 glosses, and verified transcriptions",
-   "updatedAt": "2026-12-26T16:01:41Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/pull/4265"
-  },
-  {
-   "author": {
-    "id": "MDQ6VXNlcjY5MTY4NzI1",
-    "is_bot": false,
-    "login": "KubaFracek",
-    "name": "Jakub Frąckiewicz"
-   },
-   "createdAt": "2026-12-26T15:46:10Z",
-   "isDraft": false,
-   "number": 4264,
-   "title": "limantour1894: independent blind verification against CEHM scan (62/62 letters)",
-   "updatedAt": "2026-12-26T15:46:11Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/pull/4264"
-  },
-  {
-   "author": {
-    "id": "MDQ6VXNlcjM2ODc1MzQ=",
-    "is_bot": false,
-    "login": "bdudout",
-    "name": "Brice Dudout"
-   },
-   "createdAt": "2026-12-26T15:42:43Z",
-   "isDraft": false,
-   "number": 4263,
-   "title": "philip1640 (new folder): Philip IV to Medina de las Torres and to la Roca, Madrid, 25 and 27 May 1640 (ACA Autógrafos I,4,I and I,4,J, leads 12322 and 12323), read in part with the published key K3k",
-   "updatedAt": "2026-12-26T15:42:43Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/pull/4263"
-  },
-  {
-   "author": {
-    "id": "MDQ6VXNlcjM2ODc1MzQ=",
-    "is_bot": false,
-    "login": "bdudout",
-    "name": "Brice Dudout"
-   },
-   "createdAt": "2026-12-26T15:36:54Z",
-   "isDraft": false,
-   "number": 4262,
-   "title": "kawamura1877: Kawamura's telegram from Kagoshima to Sanjō and Iwakura, March 1877, read in part; syllable grid rebuilt (lead 12325)",
-   "updatedAt": "2026-12-26T15:36:54Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/pull/4262"
-  },
-  {
-   "author": {
-    "id": "MDQ6VXNlcjM2ODc1MzQ=",
-    "is_bot": false,
-    "login": "bdudout",
-    "name": "Brice Dudout"
-   },
-   "createdAt": "2026-12-26T15:23:24Z",
-   "isDraft": false,
-   "number": 4260,
-   "title": "Belgian legation, Peking 1900: two telegrams to the engineer Jadot (29 May, 8 June) read with Sittler's dictionary of 1879",
-   "updatedAt": "2026-12-26T15:23:25Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/pull/4260"
-  },
-  {
-   "author": {
-    "id": "MDQ6VXNlcjY5MTY4NzI1",
-    "is_bot": false,
-    "login": "KubaFracek",
-    "name": "Jakub Frąckiewicz"
-   },
-   "createdAt": "2026-12-26T15:21:20Z",
-   "isDraft": false,
-   "number": 4259,
-   "title": "gaskell1903 (cat. #7183): classify HCPortal 1072 as English Pitman shorthand (not a cipher) and correct address/route metadata",
-   "updatedAt": "2026-12-26T15:21:20Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/pull/4259"
-  },
-  {
-   "author": {
-    "id": "MDQ6VXNlcjY5MTY4NzI1",
-    "is_bot": false,
-    "login": "KubaFracek",
-    "name": "Jakub Frąckiewicz"
-   },
-   "createdAt": "2026-12-26T15:17:26Z",
-   "isDraft": false,
-   "number": 4257,
-   "title": "marburg22: independent blind verification against UB Marburg scan with three palaeographic notes",
-   "updatedAt": "2026-12-26T15:17:27Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/pull/4257"
-  },
-  {
-   "author": {
-    "id": "MDQ6VXNlcjY5MTY4NzI1",
-    "is_bot": false,
-    "login": "KubaFracek",
-    "name": "Jakub Frąckiewicz"
-   },
-   "createdAt": "2026-12-26T15:17:18Z",
-   "isDraft": false,
-   "number": 4256,
-   "title": "kassel1583: independent blind verification against ORKA scans (155/155 numbers)",
-   "updatedAt": "2026-12-26T15:17:19Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/pull/4256"
   },
   {
    "author": {
@@ -839,36 +1105,8 @@
    "isDraft": false,
    "number": 4211,
    "title": "wilcox1834: whaleship Canton logbook, 1834-38 — Oliver Wilcox's coded verse and grudges, read (same code as sanford1822)",
-   "updatedAt": "2026-12-26T21:13:04Z",
+   "updatedAt": "2026-12-27T00:15:54Z",
    "url": "https://github.com/dbourdeau/cyphersolver/pull/4211"
-  },
-  {
-   "author": {
-    "id": "MDQ6VXNlcjM2ODc1MzQ=",
-    "is_bot": false,
-    "login": "bdudout",
-    "name": "Brice Dudout"
-   },
-   "createdAt": "2026-12-26T09:31:00Z",
-   "isDraft": false,
-   "number": 4180,
-   "title": "heinsberg1469: blind shape test of the disputed signs by model readers, read share unchanged (549 of 633; 599 after the model check)",
-   "updatedAt": "2026-12-26T20:26:17Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/pull/4180"
-  },
-  {
-   "author": {
-    "id": "MDQ6VXNlcjU5OTcwMzcy",
-    "is_bot": false,
-    "login": "Precatio",
-    "name": "Analysverket"
-   },
-   "createdAt": "2026-12-26T09:20:26Z",
-   "isDraft": false,
-   "number": 4176,
-   "title": "Update targets/oxenstierna1633: add SE/RA/1133/1133.08 Rosetta glosses (+164 codes) and bare Axel Oxenstierna letters R0001374 (10 Jul 1633) & R0001377 (6 Dec 1634)",
-   "updatedAt": "2026-12-26T19:07:56Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/pull/4176"
   },
   {
    "author": {
@@ -886,20 +1124,6 @@
   },
   {
    "author": {
-    "id": "U_kgDOD6cgkQ",
-    "is_bot": false,
-    "login": "ajbeling",
-    "name": ""
-   },
-   "createdAt": "2026-12-26T07:40:40Z",
-   "isDraft": false,
-   "number": 4155,
-   "title": "flemming1716: letters of 10 and 11 September 1716 read in part (200 of 243 and 532 of 569 words); held-out test of key v2 passed; key v3",
-   "updatedAt": "2026-12-26T18:38:22Z",
-   "url": "https://github.com/dbourdeau/cyphersolver/pull/4155"
-  },
-  {
-   "author": {
     "id": "MDQ6VXNlcjE4MDU5MzYw",
     "is_bot": false,
     "login": "willwilliams111",
@@ -909,7 +1133,7 @@
    "isDraft": false,
    "number": 4084,
    "title": "moctezuma1844: whaleship Moctezuma journal, 1844-48 — the keeper's private digit code, read in full",
-   "updatedAt": "2026-12-26T15:55:30Z",
+   "updatedAt": "2026-12-27T01:04:57Z",
    "url": "https://github.com/dbourdeau/cyphersolver/pull/4084"
   },
   {
@@ -937,7 +1161,7 @@
    "isDraft": false,
    "number": 3647,
    "title": "Site: write-up for the Musayyar, a court code credited to Saladin's secretary (BnF Arabe 2676)",
-   "updatedAt": "2026-12-26T22:09:48Z",
+   "updatedAt": "2026-12-26T22:52:18Z",
    "url": "https://github.com/dbourdeau/cyphersolver/pull/3647"
   },
   {

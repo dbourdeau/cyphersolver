@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "target": "hop1689",
- "title": "The States General to Jacob Hop at Vienna, 11 April 1689 (Nationaal Archief 1.01.02 inv. 4033): key from the clear text in the same volume, proposed, not validated",
+ "title": "The States General to Jacob Hop at Vienna, 11 April 1689 (Nationaal Archief 1.01.02 inv. 4033): known in clear at the time, read with the code book of 1.10.29 inv. 1208",
  "documents": [
   {
    "id": "1689-04-11",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (Staten-Generaal), inv. 4033, scans 0179-0184 (register extract in cipher); clear minute and articles on scans 0166-0173",
    "date": "11 April 1689",
    "year": 1689,
@@ -66,18 +66,19 @@
   },
   "word_division": "kept",
   "notes": "On scan 0179 the letters q, l and h stand among the numbers as letter signs.",
-  "key_order": "unknown"
+  "key_order": "partly alphabetical"
  },
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "Clear minute and articles, NL-HaNA 1.01.02 inv. 4033 scans 0166-0173. The treaty signed on 12 May 1689 is printed in Latin in Dumont, Corps universel diplomatique, VII/2, no. CXII, pp. 229-230; compared in NOTES.md. No key found.",
+   "where": "Clear minute and articles, NL-HaNA 1.01.02 inv. 4033 scans 0166-0173. The treaty signed on 12 May 1689 is printed in Latin in Dumont, Corps universel diplomatique, VII/2, no. CXII, pp. 229-230; compared in NOTES.md. The code book is NL-HaNA 1.10.29 inv. 1208.",
    "found": "before attempt",
    "used": true
   },
   "inputs": [
    "images",
-   "known plaintext"
+   "known plaintext",
+   "key from archive"
   ],
   "attack": "archive decipherment",
   "human_role": "Brice Dudout directed the work. Claude Opus agents copied the pages, aligned cipher and clear, made the key and ran the test. No person has checked the numbers, the clear text or the key.",
@@ -91,7 +92,7 @@
    "claude-opus-5-6"
   ],
   "first_date": "2026-12-24",
-  "last_date": "2026-12-24"
+  "last_date": "2026-12-27"
  },
  "solution": [
   {
@@ -135,21 +136,43 @@
    "kind": "literature search",
    "what": "Machine transcriptions of 1.01.02 searched for another document in this cipher, for a new test: none found. The printed treaty (Dumont VII/2 no. CXII) compared with the articles.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The 414 groups looked up in the code book NL-HaNA 1.10.29 inv. 1208 (found by Jacob Houtrouw, issue #3900); values hashed before the measure.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "what": "The same test as on 24 December, unchanged: annex D 153 of 171 groups equal to the clear (0.895), best of 1,000 shuffled keys 0.275, best shifted key 0.421. Annexes A-D: 1,091 of 1,270 (0.859).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "reading",
+   "what": "Whole resolution and annexes read with the book: 1,148 of 1,180 cipher words. In 32 the numbers give another word than the sentence wants.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "not read",
-  "key": "partial",
-  "key_file": "key.tsv",
-  "key_evidence": "Proposed, not validated: the held-out test on annex D failed (0.753 against best shuffled key 0.292; criterion 0.85). key.tsv is the tested key. The second key in verification/v2 is untested.",
-  "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Key taken from the clear minute and articles in the same volume, aligned with the cipher.",
+  "class": "already solved",
+  "key": "recovered",
+  "key_file": "key_1208.tsv",
+  "key_evidence": "Code book of the time, NL-HaNA 1.10.29 inv. 1208. On annex D against the clear text of the time: 0.895, best of 1,000 shuffled keys 0.275 (criterion 0.85). The earlier key taken from the clear text (key.tsv) had failed the same test with 0.753.",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The code book NL-HaNA 1.10.29 inv. 1208, not tied to this resolution before, was found to fit and applied.",
   "first_break": false,
   "contribution": [
    "transcription"
   ],
   "verification": [
-   "contemporary decipherment"
+   "contemporary decipherment",
+   "matched control"
   ],
   "provenance": "mixed",
   "credits": [
@@ -170,31 +193,28 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "date": "1689",
-    "note": "The same clear text, from which the key was taken.",
+    "note": "The code book, NL-HaNA 1.10.29 inv. 1208. The first key was taken from the clear text.",
     "published": false
+   },
+   {
+    "who": "houtrouw",
+    "role": "key or decipherment used",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3900",
+    "note": "Found the code book, NL-HaNA 1.10.29 inv. 1208, for targets/beuningen1678."
    },
    {
     "who": "dudout",
     "role": "transcription",
     "date": "2026-12-24",
-    "note": "Brice Dudout, with Claude Opus agents: transcriptions, key proposed from the clear text, failed held-out test."
+    "note": "Brice Dudout, with Claude Opus agents: transcriptions; first key from the clear text, failed held-out test; code book tied to this resolution on 27 December."
    }
   ],
   "gaps": [
    {
-    "item": "35 groups with no value",
-    "blocker": "no-key-material",
-    "detail": "Counted in key.tsv, the tested key. The second, untested key gives them a value from the clear text."
-   },
-   {
-    "item": "Groups shifted in training",
-    "blocker": "workable",
-    "detail": "Some values of key.tsv are shifted by one word (for example b169 d130 b21 for heeren Staten Generael). Corrected only in the second, untested key."
-   },
-   {
-    "item": "No test of the second key",
-    "blocker": "no-key-material",
-    "detail": "Needs another document in the same cipher with a clear text; none found in the machine transcriptions of 1.01.02."
+    "item": "32 words where the numbers give another word than the sentence wants",
+    "blocker": "not-attempted",
+    "detail": "Probably slips of the clerk: both blind copies have the same numbers, and four were checked at the image. The other 28 were not looked at again. The clear text of the time gives the words."
    }
   ],
   "texts": [
@@ -202,14 +222,20 @@
     "doc": "1689-04-11",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
+    "reading": "reading_nl.md",
+    "translation": "translation_en.md",
+    "reading_review": {"grade": "A", "by": "PR review of #4364 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected Dutch from the first line to the last, with the same content as the clear minute and articles of 1689. The count was run again (1,148 of 1,180). In 32 marked words the numbers give another word than the sentence wants. One page of the code book (scan 5R) was compared with the key; the cipher scans were not opened."},
     "contemporary": "clear_text.txt",
     "language": "nl",
-    "state": "decoded, not read",
-    "cipher_words": 1882,
-    "note": "The clear text was known at the time. decryption.txt is the unedited output of a key whose held-out test failed.",
+    "state": "read",
+    "read_share": 0.9728,
+    "cipher_words": 1180,
+    "holes": 32,
+    "clear_markup": "{}",
+    "note": "The clear text was known at the time. 1,148 of 1,180 cipher words come straight from the code book; in 32 the numbers give another word than the sentence wants.",
     "summary": "Hop is to offer the Emperor an offensive and defensive alliance against France, and a perpetual defensive one after the war, to press for peace with the Turks, and to keep the election of the King of the Romans and the Spanish succession in separate secret articles; annexes A-D are the articles."
    }
   ],
-  "notes": "No solution and no reading is claimed. Test failed."
+  "notes": "No solution is claimed: the text was known in clear at the time."
  }
 }

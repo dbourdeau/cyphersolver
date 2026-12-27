@@ -15,9 +15,9 @@ Notes: Faint ink: most slips are probably transcription doubts, not keying. 'rrc
 
 ## P133: GARV..2.3.2 f. 133r, n° 298, Puerto Asís 22/10/1932, General Rodríguez -> Presidente (Presidencia)
 
-«Cuatro.- Atentamente ruego S. E. se digne» comunicarme noticias {tenga} {su} {gobierno} respecto adquisición ‹tiaje› lanchas provisiones hayan se adquirido en manaos por conducto {cónsul} ‹llbia› stop resultados gestión refiérome determinarán «Medidas debense tomar para aprovisionamiento combustible cañoneros. Anticipo agradecimientos.- Atento servidor, General Rodríguez.»
+«Cuatro.- Atentamente ruego S. E. se digne» comunicarme noticias {tenga} {su} {gobierno} respecto adquisición ‹tiaje› lanchas provisiones hayan se adquirido en manaos por conducto cónsul ‹bia› stop resultados gestión refiérome determinarán «Medidas debense tomar para aprovisionamiento combustible cañoneros. Anticipo agradecimientos.- Atento servidor, General Rodríguez.»
 
-Notes: 'tengugobberno' = tenga su gobierno (probable, letters dropped); 'respfcto' = respecto; 'tiaje' (before 'lanchas') and 'llbia' (after 'cónsul') unresolved.
+Notes: 'tengugobberno' = tenga su gobierno (probable, letters dropped); 'respfcto' = respecto; 'tiaje' (before 'lanchas') and 'bia' (after 'cónsul') unresolved. 'cónsul': the 4th letter of the group is p struck over g; p gives 'consul' exactly, g gives 'consll', one letter off, so the word is certain either way.
 
 ## P134: GARV..2.3.2 ff. 134r-135r, Bogotá 23/10/1932, Olaya Herrera -> Gral. Amadeo Rodríguez (Presidencia with the f. 9r correction)
 
@@ -27,9 +27,9 @@ Notes: Bogotá follows the hand correction of f. 9r (T, column 2 = q). 'gobernad
 
 ## P165: GARV..2.3.2 f. 165r, n° 359, Puerto Asís 27/10/1932, General Rodríguez -> Presidente (Presidencia)
 
-«Cinco.-» de acuerdo atento telegrama s.e. fecha veintitrés cumplo estrictamente sus intrucciones sobre organización transportes gasolina y biveres stop en tal sentido entiéndome constante directamente con gobernador pasto autoridades puntos intermedios stop como informé minguerra he despachado víveres a caucayá además guarniciones putumayo en lanchas {sinchiroca} y {emita} stop espero {llegada} lancha huayna capac para hacer nuevo envío stop estado salud tropas acantonadas aquí es excelente sin embargo tomo las mayores precauciones en colaboración médicos sanidad stop espero llegada contadores visitador contraloría nuevos decretos anunciados para dejar establecidos estos servicios antes de mi viaje a bogotá si se lo considera conveniente «Respetuoso saludo.-General Rodríguez»
+«Cinco.-» de acuerdo atento telegrama s.e. fecha veintitrés cumplo estrictamente sus intrucciones sobre organización transportes gasolina y biveres stop en tal sentido entiéndome constante directamente con gobernador pasto autoridades puntos intermedios stop como informé minguerra he despachado víveres a caucayá además guarniciones putumayo en lanchas sinchiroca y emita stop espero {llegada} lancha huayna capac para hacer nuevo envío stop estado salud tropas acantonadas aquí es excelente sin embargo tomo las mayores precauciones en colaboración médicos sanidad stop espero llegada contadores visitador contraloría nuevos decretos anunciados para dejar establecidos estos servicios antes de mi viaje a bogotá si se lo considera conveniente «Respetuoso saludo.-General Rodríguez»
 
-Notes: One-letter slips: intrucciones, transporpes, pasco, pvtumayo, espes(o), anui, fxcelente, nuevoq, servidios. 'sinchiroca' and 'emita' read as launch names (probable); 'lnegadb' = llegada (probable). 'biveres', 'constante' as keyed.
+Notes: One-letter slips: intrucciones, transporpes, pasco, pvtumayo, espes(o), anui, fxcelente, nuevoq, servidios. 'sinchiroca' and 'emita' decode exactly and are launch names attested elsewhere (see the recount of 27 Dec 2026); 'lnegadb' = llegada (probable). 'biveres', 'constante' as keyed.
 
 ## P168: GARV..2.3.2 f. 168r, Bogotá 30/10/1932, Presidente (Mingobno) -> Gral Rodríguez (Presidencia with the f. 9r correction)
 
@@ -48,14 +48,22 @@ Notes: 'du' = su; 'mocoz' = Mocoa; 'peruqha' = peruana (probable); 'consuntado',
 | piece | words | certain | probable | restored | unresolved | % certain | letters |
 |---|---|---|---|---|---|---|---|
 | P15 | 42 | 40 | 0 | 0 | 2 | 95.2 | 195 |
-| P133 | 24 | 18 | 4 | 0 | 2 | 75.0 | 164 |
+| P133 | 24 | 19 | 3 | 0 | 2 | 79.2 | 164 |
 | P134 | 81 | 78 | 2 | 0 | 1 | 96.3 | 425 |
-| P165 | 100 | 97 | 3 | 0 | 0 | 97.0 | 631 |
+| P165 | 100 | 99 | 1 | 0 | 0 | 99.0 | 631 |
 | P168 | 20 | 19 | 1 | 0 | 0 | 95.0 | 124 |
 | P33 | 49 | 46 | 3 | 0 | 0 | 93.9 | 287 |
-| TOTAL | 316 | 298 | 13 | 0 | 5 | 94.3 | 1826 |
+| TOTAL | 316 | 301 | 10 | 0 | 5 | 95.3 | 1826 |
 
 Recount of 17 Dec 2026 (issue #2542): general (P15) and gobernador (P134) after the shape sheet, and 'pr ra' read as one word 'para' (P15, 43 -> 42 words); 295/317 -> 298/316. The contributor's further re-reads (informaciones and the P33 re-segmentation 'exteriores estudia', which need Bogotá's variant i = n, and two more words not listed in the issue) are not counted: the sheet could not confirm the variant cell, and the reader saw an n struck and replaced by u in the margin gloss.
+
+Recount of 27 Dec 2026: 298 -> 301 of 316 (0.9525). Three words, none of which needs the variant i = n:
+
+- cónsul (P133): one letter off at most, whichever of the two struck letters is taken.
+- sinchiroca (P165): read in another key of the same papers (`leticia1932/decryption.txt` line 68, `leticia1932/reading_lot2.md` line 54), and printed as the launch Sinchi-Roca.
+- emita (P165): printed as "Lancha Emita, bandera brasileña, 20 toneladas de registro", chartered for military transport, next to the Huayna-Capac, in C. E. Ospina Cubillos, *Conflicto amazónico, 1932-1934*, chapter "La Marina de Guerra" (https://www.100libroslibres.com/conflicto-amazonico-la-marina-de-guerra, seen 27 Dec 2026).
+
+informaciones and 'exteriores estudia' stay out, as decided on 17 Dec 2026.
 
 ff. 134r-135r, 165r and (after the recount of 17 Dec 2026) 15r pass the 95% rule on their own; f. 168r is a short passage (124 letters); f. 133r and f. 33r are read in part.
 

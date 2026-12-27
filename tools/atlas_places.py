@@ -31,8 +31,10 @@ NEW_PLACES = {
     'Königgrätz': [50.209, 15.832],  # malaise1866
     'Karlsruhe': [49.009, 8.404],  # gronovius1807
     'Tuxtepec, Oaxaca': [18.088, -96.125],  # delahuerta1924no134
+    'San Francisco': [37.775, -122.419],  # galvan1923
     'Savona': [44.309, 8.477],  # fregoso1478, savona1478
     'Leiden': [52.160, 4.497],  # marischal1737hamilton
+    'Matehuala': [23.653, -100.644],  # sanluis1879
     'Tehuacán': [18.462, -97.393],  # limantour1898
     'Lourenço Marques': [-25.966, 32.573],  # fazenda1917
     'Nova Goa': [15.499, 73.828],  # fazenda1917
@@ -153,6 +155,7 @@ NEW_PLACES = {
     'Camargo': [26.316, -98.833],  # canales1878: Camargo, Tamaulipas, on the Rio Grande
     'Batavia': [-6.13, 106.81],  # batavia1800: Batavia (today Jakarta), seat of the Governor-General
     'Fürstenau': [49.664, 9.003],  # Schloss Fürstenau, Michelstadt (Odenwald)
+    'Montevideo': [-34.906, -56.191],  # machain1878
     'Potsdam': [52.391, 13.065], 'Emmerich': [51.835, 6.245], 'Lyon': [45.764, 4.836], 'Prague': [50.088, 14.42], 'Breslau': [51.11, 17.03], 'Danzig': [54.35, 18.65],
     'Moscow': [55.756, 37.617], 'Shanghai': [31.23, 121.47], 'Nagasaki': [32.75, 129.87], 'Toledo': [39.857, -4.024],
     'Bologna': [44.494, 11.343], 'Fontainebleau': [48.404, 2.701], 'Marly': [48.869, 2.094], 'Nancy': [48.692, 6.184],

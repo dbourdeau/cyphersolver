@@ -1,14 +1,14 @@
 # mierteran1879: Luis Mier y Terán to the Ministry of War, Veracruz, February-April 1879 (catalogue 11486)
 
-Status: in progress (class read in part; at 80.1%, page not decided). Maintainer decision of 24 Dec
-2026 (below): a word is sure only if it is sure on the frozen `transcription.txt` or on an independent transcription;
+Status: read in part, open avenues (157 of 196 cipher words, 80.1%). Written up on 26 Dec 2026 on the page of the same key,
+[mierteran1878](../mierteran1878/NOTES.md). Maintainer decision of 24 Dec 2026 (below): a word is sure only if it is sure on the frozen `transcription.txt` or on an independent transcription;
 words whose figures an AI agent changed or admitted on the scan after the decode was known are holes. Strict count of
 the v2 readings: 157 of 196 cipher words sure (0.801; 155 before a person read six words on the scan on 26 Dec 2026, 151 before the second copy, both below); 27 Feb 1.40 p.m. 27/34, 27 Feb 2.10 p.m. 21/23 (read by the
-short-text floor, 2 holes in 23 words, not at 95%), 20 Mar 85/112, 16 Apr 24/27. That is one word over the 80% floor of the open-avenues tier; whether to write it up is the maintainer's decision. Before the decision: 159 of 197
+short-text floor, 2 holes in 23 words, not at 95%), 20 Mar 85/112, 16 Apr 24/27. That is one word over the 80% floor of the open-avenues tier. Before the decision: 159 of 197
 (0.807); before the escalation pass: 149 of 198 (0.753). The pre-registered held-out test on the telegram of 16 April
 **failed its absolute bar** (0.806 < 0.85) while clearing the margin over shuffled keys; key K2 of 24 Dec 2026 is not
 covered by it. Scan re-readings are by AI agents, not blind; a person (warrofua, issue #4024) has read six words of T3 on the scan, and nobody has compared the rest.
-The page, its ledger entries and its catalogue removal were withdrawn on 24 Dec 2026; no write-up until the floor is met.
+A first page, its ledger entries and its catalogue removal were withdrawn on 24 Dec 2026, when the count was under the floor. It has been over it since 26 Dec 2026.
 
 ## The documents
 
@@ -54,6 +54,8 @@ hand from the telegram of 8 April and its decipherment (p. 31-32); the pair itse
 `key.tsv` (K1, 69 values) adds what the training telegrams (T1-T3) show; groups 25, 55, 77, 45, 74 and a lone 7? are
 not in it.
 
+**August 1878.** The same table opens two telegrams of 22 and 24 August 1878 ([mierteran1878](../mierteran1878/NOTES.md), tox5tox5, issue #4350). There 43 is u, as the units figure asks (53, 13 = u) and as in `key_K0_pair.tsv`; `key.tsv` has c.
+
 ## Held-out test (verification/)
 
 Written in French, hashed and timestamped by DigiCert (RFC 3161) before each step; the tokens are in verification/:
@@ -85,7 +87,7 @@ half clear and half cipher counting as cipher:
 | T2 | 21 | 2 | 23 | 0.913 | read (short-text floor: under 40 words, 2 holes) |
 | T3 | 85 | 27 | 112 | 0.759 | read in part |
 | T4 | 24 | 3 | 27 | 0.889 | read in part |
-| all | 157 (80.1%) | 39 | 196 | | read in part (in progress; one word over the 80% floor) |
+| all | 157 (80.1%) | 39 | 196 | | read in part, open avenues (one word over the 80% floor) |
 
 Counted under the maintainer decision of 24 Dec 2026 (below). Before it (escalation pass of 24 Dec 2026): T3 87 of 113,
 all 159 of 197 (0.807).

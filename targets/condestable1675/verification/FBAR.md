@@ -36,9 +36,16 @@ three agree on 15 barred signs, listed with the sign of *Reyna* in `transcriptio
 *conseguir*, *Monterei*, *caiga* (in both copies), *oi*, *proxima*, *cuidado*, *mui*, *imaginables*, *Coimans*, *paises*, and the ends
 of two words that begin in a lost group (*...uiendo*, *...iendo*). None of the plain signs is needed as i.
 Not changed: Mss/2410 124 L l6 (`f ap 5 y`, the end of a second *Coimans*), barred to the first agent, a different sign to both blind
-readers; Mss/2409 245 L l20 and 276 L l23, in the gutter; Mss/2409 247 L l21 (`t? f 6`, *consiguio* by sense), barred but not
+readers (changed later the same day, see the next section); Mss/2409 245 L l20 and 276 L l23, in the gutter; Mss/2409 247 L l21 (`t? f 6`, *consiguio* by sense), barred but not
 in the blind set.
 
-**What was not done.** Only the f in holes were looked at on the images, not every f. A barred f that now stands as *que* in a word
-that makes sense is not excluded, but none is known. The training of key v9 still has the two signs as one code; the value of `f` is
+**Every f of the thirteen letters** (26 Dec 2026, asked for by the maintainers, PR #4301). An AI reader who saw neither the key nor our names looked at every f of the thirteen
+letters and of the letter of 11 Sep 1675 (386 places), under a rule written beforehand (`verification/f_check/PREDICTION.md`). It named all 17 barred signs of the counted text barred, and 353 of the plain
+ones plain. Seven were left: six looked otherwise to it, one is cut in the gutter. A second blind reader got these seven shuffled among the 17 barred, 17 of the plain, 7 `y` and 7 `p`: it named all 48 known
+signs as we had them, and gave the same other name as the first reader for the six. By the rule those six are changed (`transcription/f_check_2026-12-26.tsv`): three are `y`, two are `p`, one is barred.
+The sense was looked at afterwards, and fits at all six: *no obstante*, *los mas que se pueda*, *a V.E.*, *desde*, *añadiendo*, *Coimans*. Most of the six names carry a question mark. For the *Coimans* place two
+earlier blind readers had seen a different sign. No plain f is *i*. The nine places of 11 Sep 1675 were given to the reader with the wrong page (our mistake); the agent that led the work looked at
+them on the right one: all plain. That letter is not in the count.
+
+**What was not done.** The training of key v9 still has the two signs as one code; the value of `f` is
 *que* either way. In the key the sign is `sg_fbar`, in the transcriptions `#fbar`.

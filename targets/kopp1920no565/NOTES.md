@@ -1,6 +1,6 @@
 # Berlin mission to Chicherin, no. 565, 24 November 1920 (catalogue 11188)
 
-Status: in progress. 29 of 68 words (42.6%) stand exactly in the output of the key; the sense is clear.
+Status: in progress. 30 of 68 words (44.1%) stand exactly in the output of the key; the sense is clear.
 Key state: recovered (column order of 24; found earlier on another message).
 
 Polish intercept, Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, I.301.8.660, part 1, [PDF p. 38](https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=38), upper message: Berlin 217, 110 words, received 26 November 1920. The scan is linked, not copied.
@@ -24,8 +24,9 @@ SALAMBO: Russian in Latin letters, written in rows and sent by columns; x stands
 ## What was checked
 
 - The review built the grid again: the letters of the transcription in the order received, with the marked gaps, give the contributor's output exactly.
-- 29 of 68 words (42.6%) are exact by a script. The issue calls the result a "full break": that is true for the key, not for the text.
+- 30 of 68 words (44.1%) are exact by a script (first count 29: *vmeshatelqstva*, q for ь, was missed). The issue calls the result a "full break": that is true for the key, not for the text.
 - The typed sheet was compared with the transcription in the review: the lines looked at agree.
+- Second look at the sheet (contributor, 27 December 2026): one letter corrected (L01 *xtsmo*, no change to the words); the other odd letters stand so on the typed sheet.
 - The contributor's control: none of 10,000 random column orders scores as well.
 
 ## Prior work
@@ -38,7 +39,7 @@ None found: catalogue search of 16 December 2026. The British decrypts of this t
 
 ## Remaining gaps
 
-- 39 words with a wrong or missing letter - blocker: workable (compare each letter with the scan, without the reading at hand)
+- 38 words with a wrong or missing letter - blocker: illegible (the letters stand so on the typed sheet; one reception known)
 - 19 letters lost in the reception - blocker: illegible (one reception known)
 
 ## Escalation
@@ -48,7 +49,7 @@ None found: catalogue search of 16 December 2026. The British decrypts of this t
 - [x] known-keys: solved in this way
 - [ ] print: HW 12 and the printed Soviet documents
 - [x] key-rebuild: not needed
-- [ ] retry: the words in brackets on enlarged images
+- [x] retry: the words in brackets on enlarged images: one letter corrected
 
 ## Provenance and licence
 

@@ -1,6 +1,6 @@
 # aragon1676: Cardinal Pascual de Aragón to his brother Pedro de Aragón (BNE Mss/2043), system S1, p. 0496
 
-Status: read in part (two rounds. 26 Dec 2026, Carlos Ortega: a fuller key, 0.989 on a page set aside, and four papers of ff. 28-52, 836 of 901 words = 92.8%; see "Four papers of about 1675". 5 Nov 2026, Brice Dudout, p. 0496; 82 of 95 words = 86% without restorations; key partial by our protocol, 0.742 on a single held-out page; the page carries a contemporary margin decipherment).
+Status: read in part, open avenues (1277 of 1427 words, 89.5%; three rounds. 27 Dec 2026, Carlos Ortega: ff. 72-73, 277 of 330 words, and f. 660r, about 82 of 101; see "Two more papers". 26 Dec 2026, Carlos Ortega: a fuller key, 0.989 on a page set aside, and four papers of ff. 28-52, 836 of 901 words = 92.8%; see "Four papers of about 1675". 5 Nov 2026, Brice Dudout, p. 0496; 82 of 95 words = 86% without restorations; key partial by our protocol, 0.742 on a single held-out page; the page carries a contemporary margin decipherment).
 
 Contributed by Brice Dudout (Europe chiffrée), with Claude Opus 5.5 agents. Not in the catalogue; first reported in issue #254
 (new lead "BNE Mss/2043"). No DECODE record found, nothing at Cryptiana (Tomokiyo), no edition found.
@@ -99,6 +99,24 @@ A word completed from the clear copy, put right, or read with the second value o
 
 Files: `medellin_transcription.txt`, `medellin_key.tsv`, `medellin_decode.py`, `medellin_decryption.txt`, `medellin_reading.md`, `medellin_translation.md`, `medellin_clear_copies.txt`, `medellin_test_139.tsv`.
 
+## Two more papers, and p. 0496 again (27 Dec 2026)
+
+Contributed by Carlos Ortega (coforfe) with Claude Code, issue #4392, CC BY 4.0. The key of `medellin_key.tsv` is used unchanged.
+
+| paper | folios | clear copy | words from the key alone |
+|---|---|---|---|
+| 5 | 72r-73v (heading in cipher on 74v) | 75r-v; 75v not transcribed | 277 of 330 (83.9%) |
+| 6 | 660r | none found | about 82 of 101 (81%) |
+
+- **Paper 5**, Medellín to the cardinal. 1,190 of the 1,270 letters of the clear copy agree (0.937, contributor). Against the copies of papers 1-4 the figure is 0.20-0.30. The signs were copied before the copy was read. The faults are signs that look alike (12 and 19, 10 and *to*, 20 and *tu*) and a few skipped signs.
+- The cipher has *sin sobrescrito ni nema* ("no address and no seal string"); the copy leaves out *ni nema*.
+- **Paper 6** is headed in cipher "[de]l señor duque de Sogor[be] al cardenal mi señor". Who the duke was is not settled. In this hand *ga/ya, ge/ye, gi/yi* (na/la, ne/le, ni/li) are hard to tell apart; they were chosen by the sense and are marked ? in the transcription.
+- `do` stands once (*forma*, f. 660r.7) and has no value in the table; *fo* follows from the row rule. 326 and 666 have no value.
+- **P. 0496 (image 496)** transcribed again, with the clear column in view. Whole words from the key, counted by one script against the contributor's transcript of the margin: 63 of 99 with the new transcription, 45 of 99 with `decryption.txt`. This count is stricter than the 82 of 95 above, which has 41 "probable" words. The new one gives *Valenzuela* and *enuían* where the first was broken.
+- Not checked: the signs against the scan. No person has checked the signs or the reading.
+
+Files: `medellin_transcription_2.txt`, `medellin_decode_2.py`, `medellin_decryption_2.txt`, `medellin_reading_2.md`, `medellin_translation_2.md`, `medellin_clear_copy_f75r.txt`.
+
 ## Transcription doubts (ff. 28-52)
 
 - three lines of f. 50v - read: after the clear copy was seen (a bad crop had left them out); checked: image, decode (by the contributor)
@@ -121,6 +139,8 @@ Files: `medellin_transcription.txt`, `medellin_key.tsv`, `medellin_decode.py`, `
 
 ## Remaining gaps
 
+- ff. 72-73: 53 of 330 words with a sign misread or skipped - blocker: workable (compare 12/19, 10/to, 20/tu on the image; f. 75v gives the end of the clear copy)
+- f. 660r: about 19 of 101 words, most in lines 6 and 8-11 - blocker: workable (a second transcription; *ga/ya* in this hand)
 - 13 of 95 margin words restored from the margin, not given by the key ("en", "la", "con", "que" x3, "lo", "hando", "cierto", "ahi", "se" x2, "mui"), and the cipher stretches "tararahasii", "hsmir", "enne", "eyseco", "prohcp", "lapide" - blocker: open-codes; the key is partial (0.742 on the held-out page) and the signs behind these stretches have no settled value
 - 3 illegible signs and 7 doubtful signs given as A|B in the transcription (pale ink, crossing interlinear writing) - blocker: illegible; a second reader or a better image would settle them
 - start of the right-page margin lines, caught in the binding ("mel ar", "tado", "me as", "contentar e", "el iene") - blocker: needs-physical-access; only the cut margin is on the scan
@@ -133,6 +153,10 @@ test stayed clean (declared deviation above); it is not part of this reading. Th
 with or without a margin) are not part of it either. The date of the letter and the individuals behind Carpio, Medina,
 Oropesa and Valencia/Valenzuela are not established here; the content points to 1676-1677.
 
+## Open avenues
+
+F. 75v, the end of the clear copy of paper 5, is online and not transcribed. A second, independent transcription of ff. 72-73 and f. 660r would close most of the gaps there.
+
 ## Escalation
 
 - [x] siblings: the other margin pieces of Mss/2043 (views 0138-0139, 0484-0485) and ten letters of views 0318-0355 were opened as training pairs; held-out pages 0493, 0495, 0501, 0504, 0519-0520 were measured by earlier keys (validation.txt)
@@ -140,5 +164,5 @@ Oropesa and Valencia/Valenzuela are not established here; the content points to 
 - [x] known-keys: no key for S1 was known beforehand; the keys CLE_FIGEE, C02, C03, C04, C06 and C08c were all built here, in that order, and only C08c was frozen for this page
 - [x] print: web searches 4-5 Nov 2026 found no edition or study of these letters; nothing at Cryptiana (Tomokiyo); no DECODE record; Maura (Vida y reinado de Carlos II) and studies of Valenzuela and Juan Jose, which may quote the cardinal's letters in clear, were not opened
 - [x] key-rebuild: CLE_C08c learned by EM alignment on 14 cipher/clear pairs, with the 6/10/20, 21/24/31 and 28 sign shapes settled on blind shape plates by Brice Dudout, then frozen by SHA-256 before p. 0496 was opened
-- [x] key-rebuild, 26 Dec 2026: fuller key from ff. 135v-136r (0.989 on ff. 136v-137r); p. 0496 has not been transcribed again with it
-- [n/a] retry: not recorded in these notes; the key was frozen by protocol before p. 0496 was opened and the notes record no second decode of the unread stretches with an extended key
+- [x] key-rebuild, 26 Dec 2026: fuller key from ff. 135v-136r (0.989 on ff. 136v-137r); p. 0496 transcribed again with it on 27 Dec 2026
+- [x] retry, 27 Dec 2026: p. 0496 transcribed again and decoded with the fuller key (63 of 99 words whole, against 45)

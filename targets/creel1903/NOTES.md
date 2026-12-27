@@ -25,7 +25,7 @@ It is not the Hacienda word code of `nunez1899`: 137 of the first 139 words are 
 ## Changed in the review
 - The word for Porfirio Díaz is *zalamele* in the letter of 4 January; the issue has *zalamea*. Cable 24.12 has *zalamela*.
 - *Ingenio* stands twice in 10.1 for "esperando instrucciones para proceder", so *talmud* is only "ha telegrafiado".
-- Added from the same translations: *reclis*, *encalon*, *ilustrar*, *asfixia*, *abcecacion*, and *haza* as a slip for "haga".
+- Added from the same translations: *reclis*, *eneulon*, *ilustrar*, *asfixia*, *abcecacion*, and *haza* as a slip for "haga".
 - *Encenizar* is "6 de Enero" in 7.5 and "7 de Enero" in 11.2: one of the two translations is a day off.
 - *Zapuzar* and *zaque* stand against one meaning in the letter ("En pliego certificado remitimos hoy"); which of the two has it is open.
 
@@ -33,7 +33,7 @@ It is not the Hacienda word code of `nunez1899`: 137 of the first 139 words are 
 Scans opened in the review: the letter (record 4), pages 1 and 7; 17.3 with its translation 17.5; 10.11 with 10.12. No other difference was found. The second sheet of 9.1 was opened for the write-up. The other cables and the lists of record 18 were not compared. No person has checked the texts.
 
 ## Transcription doubts
-- encalon (9.1, second sheet) - read: encalon, "espera"; checked: image, decode; the form can also be read *eneulon*, and somebody underlined the letters. The translation of the time gives the meaning.
+- eneulon (9.1, second sheet) - read: eneulon, "espera"; checked: image, decode; the form has *Eneulon*, and somebody underlined *eu*. Corrected from *encalon* after a second look by tox5tox5 (issue #4250). The translation of the time gives the meaning. The code is alphabetical on both sides, and "espera" belongs just before *entumecer* "esperanza", so tox5tox5 proposes *entulon* as the word that was meant (e for t, dot for dash). That is a proposal, not a reading.
 
 ## Remaining gaps
 None in the 32 cables. The rest of Código X - blocker: no-key-material (the book is not in the folder).

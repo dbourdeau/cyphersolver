@@ -170,8 +170,8 @@ their readings, and open the two pairs not yet seen (17324 with 17323/17325, 173
 
 Vincent Johansson found words of the 1899 tables in four press copies from Limantour to the financial agent in London. Five words match
 exactly (abrego, desvario, consulto, tornaguia, baba). The same code is probable for August 1893; the one match of November 1895 is too
-little to show it. Since 26 December 2026 the larger tables give more (tox5tox5, issue #3927): 10823 is read in part (19 of 24 code words), 10820 (12 of 19), 10824
-(4 of 7) and 10825 (4 of 7) are decoded, not read. The texts and the check are in `copiadores1893/`. They are not documents of this profile.
+little to show it. Since 26 December 2026 the larger tables (tox5tox5, issues #3927, #4193, #4198) and the word list of Charlie Dalton (PR #4279) give more:
+10823 (22 of 24 code words) and 10824 (6 of 7) are read, 10820 (13 of 19) and 10825 (5 of 7) are decoded, not read. The texts and the check are in `copiadores1893/`. They are not documents of this profile.
 
 ## Telegrams of 1894 to 1899 (cat. 11423-11440, issues #3915, #3925, #3926, #4128, #4190)
 

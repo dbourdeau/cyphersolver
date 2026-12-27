@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "target": "kundschaft1553",
+  "title": "'Ir Kent mich wohl' to 'Hans Merckmichrecht', 12 July 1553 (HStA Marburg, Best. 3 Nr. 1170): a letter in disguised language",
+  "documents": [
+    {
+      "id": "1170-083",
+      "read": "not read",
+      "shelfmark": "Marburg, Hessisches Staatsarchiv, Best. 3 (Politisches Archiv), Nr. 1170, f. 83r-84v",
+      "date": "12 July 1553",
+      "year": 1553,
+      "country": "Germany",
+      "route": "'Ir Kent mich wohl' to 'Hansen Merckmichrecht dem jungern'; among the papers of the governor at Kassel, Jost Rau von Holzhausen",
+      "language": "German",
+      "pages": 4,
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No figures or signs. Plain German in disguised language; no explanation of it found."
+      },
+      "length": {
+        "tokens": "unknown",
+        "unit": "code groups",
+        "measured": false
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=2043180",
+        "image_quality": "good",
+        "notes": "Two copies made separately from the images and settled on the image; letter.md. Images saved by hand by Andrew Beling."
+      },
+      "places": {
+        "from": "unknown",
+        "to": "unknown"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "code"
+    ],
+    "summary": "Disguised language: a letter about a squire, a fair, stolen ware and hunting, with cover names for the writer, the addressee and the people in it. No figures or signs.",
+    "symbol_kind": "letters",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "key_order": "not applicable",
+    "word_division": "kept",
+    "distinct_symbols": "unknown"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "during attempt",
+      "used": false,
+      "where": "The archive's finding aid describes the letter and calls it 'verschlüsselte Nachrichten' without an explanation. Two web searches found nothing. The Politische Korrespondenz of Moritz of Saxony, vol. 6, was not seen."
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "key from archive"
+    ],
+    "attack": "none",
+    "human_role": "Andrew Beling saved the images by hand, chose the letter and directed the work.",
+    "tools": [
+      "Python (image crops)"
+    ],
+    "models": [
+      "Anthropic Claude Opus 5.6"
+    ],
+    "sessions": "unknown",
+    "first_date": "2026-12-26",
+    "last_date": "2026-12-26"
+  },
+  "solution": [
+    {
+      "date": "2026-12-26",
+      "kind": "transcription",
+      "what": "The letter copied twice from the images by two readers, the second without sight of the first copy or of the theory; differences settled on the image.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "hypothesis",
+      "technique": [
+        "contextual inference"
+      ],
+      "what": "The squire read as Elector Moritz of Saxony (died 11 July 1553), the fair as the battle of Sievershausen, the merchant as Margrave Albrecht, the daughter as Agnes of Hesse. Several statements fit together, but the event was chosen because it fits.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "literature search",
+      "what": "Herrmann 2010 on the death of Moritz read: dates, the places the army passed, and the family confirmed. It does not mention the letter.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "sibling key",
+      "technique": [
+        "key matching"
+      ],
+      "what": "The cover-name list of March 1551 in Best. 3 Nr. 1043, f. 1r (Hessian councillors and Elector Moritz), copied by two readers separately and compared with the letter: 'Adler heist Marggrauius' gives a value for the 'wilde Aer'. It is the only word in common, the list is two years older, and it does not say which margrave.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "verification",
+      "what": "An AI reader who built none of it checked the translation, the disputed lines, every claim in NOTES.md and the theory. Four mistranslations and several claims corrected; two objections and a rival explanation added. The hand of the 1551 letter signed 'E. wolbekanter' is not the hand of this letter.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "method": "not solved",
+    "method_basis": "The letter itself explains one name (Hensell, the bearer), and one word (the eagle) has a value in a list of the same circle of 1551. The rest is a theory with open contradictions.",
+    "contribution": [
+      "transcription"
+    ],
+    "fraction_read": "unknown",
+    "verification": [
+      "historical consistency"
+    ],
+    "provenance": "mixed",
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "date": "2026-10",
+        "note": "Daniel Bourdeau's catalogue, entry 563, lists the file from the finding aid",
+        "source": "catalogue.json, entry 563"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-26",
+        "note": "Andrew Beling, with AI agents: the letter copied twice from the images and translated",
+        "source": "targets/kundschaft1553/letter.md"
+      },
+      {
+        "who": "ajbeling",
+        "role": "historical research",
+        "date": "2026-12-26",
+        "note": "Andrew Beling, with AI agents: the bearer Hensell shown from the writer's correction, the comparison with the 1551 list, and the proposal that the squire is Moritz of Saxony (a theory)",
+        "source": "targets/kundschaft1553/NOTES.md"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "The meaning of the cover words",
+        "blocker": "no-key-material",
+        "detail": "No list of cover names for July 1553 is known."
+      },
+      {
+        "item": "The writer and the addressee",
+        "blocker": "no-key-material",
+        "detail": "Only pen names on the leaves."
+      },
+      {
+        "item": "Politische Korrespondenz des Herzogs und Kurfürsten Moritz von Sachsen, vol. 6",
+        "blocker": "needs-physical-access",
+        "detail": "Not seen; the likeliest place for a printed explanation."
+      },
+      {
+        "item": "A very small word at f. 83v line 1 and four short deletions",
+        "blocker": "illegible",
+        "detail": "The word begins 'gem'. Nothing in the theory rests on them."
+      }
+    ],
+    "notes": "No cipher signs. The model for the record is hyde1657. Whether it counts as a cipher item is left to the maintainers."
+  }
+}

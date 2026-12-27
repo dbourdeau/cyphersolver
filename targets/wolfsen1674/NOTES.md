@@ -29,6 +29,7 @@ Gustav Fagerlind, working with Claude, used simulated annealing over the substit
 
 - The maintainers' review compared all 162 numbers with the image. Three were wrong in the first copy; the contributor corrected them on 25 December 2026.
 - Brice Dudout compared the reading with the register: it is confirmed, with *hebben* and *evenwel*. The contributor then looked at the register too. The review did not open it.
+- Nithin Nagarajan, with Claude, made a blind second copy of all 162 numbers and a separate transcription of the register entry (issue #4323, 26 December 2026). All 162 agree, with one digit shape named in two ways (18 and 28 here, 19 and 29 in the blind copy); number 24 of the first passage, first read as 12, was looked at again and is 22. Every cipher word agrees with the register, apart from the two slips. The clear text before the second passage is *nodigh oordeelt*, not *nodigh geoordeelt*; the maintainers' review saw both places on the scan. The foot of scan 81 names the recipient, *De Heere Raedt-Pensionaris Fagel*. The register entry is headed *aenden Griffier*, so it was probably copied from a parallel letter.
 
 ## Another short passage, scan 68
 

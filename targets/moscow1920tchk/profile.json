@@ -110,6 +110,15 @@
    ],
    "what": "Review: pairs formed again from the groups, same output; 226 of 322 words exact. Scans not compared.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Contributor: the groups under the 96 words in brackets read again on the scans: four figures corrected, one broken-off sending left out; 231 of 322 words exact (recounted in the review).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -128,10 +137,10 @@
    "matched control",
    "contemporary decipherment"
   ],
-  "fraction_read": 0.7019,
+  "fraction_read": 0.7174,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading.md: 226 of 322 words exact in the output of the key.",
+  "fraction_read_source": "reading.md: 231 of 322 words exact in the output of the key.",
   "key_evidence": "The values from the glossed sheet 8 read the six sheets without a gloss.",
   "provenance": "contributed",
   "credits": [
@@ -162,8 +171,8 @@
     "language": "ru",
     "state": "read in part",
     "cipher_words": 322,
-    "holes": 96,
-    "read_share": 0.7019,
+    "holes": 91,
+    "read_share": 0.7174,
     "floor_used": false,
     "reading_review": {
      "grade": "B",
@@ -177,9 +186,9 @@
   ],
   "gaps": [
    {
-    "item": "96 words with a wrong or missing letter",
-    "blocker": "workable",
-    "detail": "compare the figures with the scans"
+    "item": "91 words with a wrong or missing letter",
+    "blocker": "illegible",
+    "detail": "slips of the sender or the operator, confirmed on the scans by the contributor"
    },
    {
     "item": "groups with a figure missed by the operator",

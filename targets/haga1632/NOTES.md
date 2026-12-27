@@ -1,13 +1,13 @@
 # Five letters of Cornelis Haga, Dutch ambassador at Constantinople, to Ludwig Camerarius, 1632-1638 (Munich, Clm 10369)
 
-Status: read in part: 537 of 567 cipher words (94.7%). Four letters are read or nearly read; the letter of April 1632 has only 15 of 27.
+Status: read in part: 539 of 567 cipher words (95.1%; 537 before two doubtful signs of no. 350 were checked against the duplicate no. 351 on 27 Dec 2026). Four letters are read or nearly read; the letter of April 1632 has only 15 of 27.
 Key state: the letter table is George Lasry's (`rusdorff1625`). WAINUT (`rakoczi1632`, 3 November 2026) and Brice Dudout (`rakoczi1632b`) had already published nearly the same number table, with most of the signs and 217 for the King of Sweden, from Camerarius's glosses in Clm 10401. We found the signs, the names and the empty numbers from other pages, the decipherments of the time in Clm 10369. The two agree: 52 of the 57 numbers in WAINUT's table and 56 of the 61 in Dudout's have the same value here.
 
 | no. | date | cipher words | read | who read it before | status |
 |---|---|---|---|---|---|
 | 307 | 1 April 1632 | 27 | 15 (55.6%) | nobody that we could find | read in part |
 | 316 | 3 September 1633 | 69 | 65 (94.2%) | the short passage on view 722 (8 words) was deciphered at the time; a margin note of the time beside the long one, "Abdicatio Ferd.", shows that it was understood too; no written-out decipherment found | read in part |
-| 350 | 25 September 1638 | 204 | 194 (95.1%) | Camerarius's decipherer, in full (view 855) | read |
+| 350 | 25 September 1638 | 204 | 196 (96.1%) | Camerarius's decipherer, in full (view 855) | read |
 | 351 | second copy of no. 350 | 200 | 197 (98.5%) | as no. 350 | read |
 | 352 | 28 October 1638 | 67 | 66 (98.5%) | the same decipherer, in full (view 861) | read |
 
@@ -88,24 +88,32 @@ Every letter was copied twice from the images by AI agents; the second did not s
 - 22[7] (307, v689.03) - read: open; checked: image, decode, transcription; a hole takes the last digit. 227 stands three more times in the letter for the Prince.
 - 35 (316, v721.20, *tyrannico*) and 48 (316, v722.03, *inculcatum*) - read: open; checked: image, decode, transcription; a digit torn away. The sense asks for these two.
 - 46 or 48 (352, v863.21, *sanguinosa*) - read: open; checked: image, decode, transcription; rings on the film cover the second digit; the readers differ.
-- 43 or 45 (350, v854.43, *fatto*) - read: open; checked: image, decode, transcription; squeezed into the fold.
+- 43 or 45 (350, v854.43, *fatto*) - read: 43; checked: image, decode, transcription, duplicate; squeezed into the fold on the leaf of no. 350; no. 351 (v860.41) has the word clear.
 - 43 or 45 (350, v854.47, *christianita*) - read: open; checked: image, decode, transcription; the same.
-- 42 (350, v857.56, *rutheni*) - read: open; checked: image, decode, transcription; the second digit is blurred.
+- 42 (350, v857.56, *rutheni*) - read: 42; checked: image, decode, transcription, duplicate; the second digit is blurred on the leaf of no. 350; no. 351 (v860.57) has the word clear.
 - ʒ (350, v854.49, *imperio*) - read: o; checked: image, decode, transcription; the tall loop is clear of the line above.
-- 57 (350, v854.50, *alli*) - read: l; checked: image, decode, transcription; it runs into the fold and is little clearer than the two 43s above. The status "read" of no. 350 hangs on it: with this word as a hole it has 193 of 204 (94.6%).
+- 57 (350, v854.50, *alli*) - read: l; checked: image, decode, transcription; it runs into the fold and is little clearer than the two 43s above. The status "read" of no. 350 hangs on it: with this word as a hole it has 195 of 204 (95.6%), and the five letters 538 of 567 (94.9%).
 - 49 (350, v857.57, *dansica*) - read: i; checked: image, decode, transcription.
 - 57, ρ, ρ (351, v859.12 *alli*, .19 *poteva*, .23 *la*) - read: l, a, a; checked: image, decode, transcription; rings of the film lie over them, the shapes are whole.
-- 30 and 43 (351, v859.07 *quel*, .11 *state*) - read: q, t; checked: image, decode, transcription; a ring covers the 0 of 30 and all but the top of the 4 of 43; both readers marked them doubtful. With both as holes no. 351 has 195 of 200, and all five letters 535 of 567.
+- 30 and 43 (351, v859.07 *quel*, .11 *state*) - read: q, t; checked: image, decode, transcription; a ring covers the 0 of 30 and all but the top of the 4 of 43; both readers marked them doubtful. With both as holes no. 351 has 195 of 200, and all five letters 537 of 567 (94.7%).
 - 15 (316, end of v721.12) - read: open; checked: image, decode, transcription; cut off by the edge. A number that means nothing if it is 15; no word changes.
 
 Groups that the writer struck out on views 854, 857 and 863 are left out of the transcription.
+
+## Doubtful signs checked against the duplicate (27 Dec 2026)
+Nos. 350 and 351 are two copies of one letter. Rule applied to every word held as a hole for a doubtful sign in either: it counts
+when the other copy has the same word at the same place, with the same words on both sides, the same values sign by sign, and the
+doubtful number clear. Two words pass (*fatto*, *Rutheni*); *christianita* (350, v854.47) does not, as its neighbours in the
+alignment differ, and stays a hole. No slip of the writer is counted. The rule was written after the three words had been looked at.
+Views 854 and 857 were opened again: both numbers sit at the right edge of the line and are compatible with 43 and 42. The overall
+share is above 95% by one word, and depends on the reading of the doubtful signs listed above that the folder already counts.
 
 ## Remaining gaps
 - No. 307: eight words with a doubtful sign or a torn code (the Prince, convenisse, mensibus, millia, penderentur, conscribere, movere, Austriacis). Blocker: needs-physical-access. A colour photograph of views 689-690, or the leaf itself, would settle most of them.
 - No. 307: four words with a slip (Strasburg, singulis, millia twice). Blocker: needs-physical-access. The first copy of the letter (this is the duplicate) or Haga's key.
 - No. 316: two words with a torn digit and two with a slip. Blocker: needs-physical-access. Another copy, or Haga's key.
 - Nos. 350 and 351: ten words with a slip; each copy puts the other's right. Blocker: needs-physical-access. Haga's key.
-- No. 350: three words with a doubtful sign (fatto, christianita, Rutheni), and no. 352: one (sanguinosa). Blocker: needs-physical-access. The leaves, or a colour photograph of views 854, 857 and 863.
+- No. 350: one word with a doubtful sign (christianita), and no. 352: one (sanguinosa). Blocker: needs-physical-access. The leaves, or a colour photograph of views 854, 857 and 863.
 
 Where to look. *The key*: on 16 August 1635 Marinus sent Oxenstierna a cipher key that he had from Haga; the letter is in the Riksarkivet, Stockholm, Skrivelser till Konungen, Kristina, vol. 14, f. 273 (summary in the Riksarkivet's Oxenstierna database). Nobody here has seen whether the key is still with it, or whether it is this one. *Another copy*: Haga's own papers, or Oxenstierna's. We looked in the volumes of the Camerarius collection most likely to hold one and found none (below).
 

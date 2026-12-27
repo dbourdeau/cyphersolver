@@ -244,7 +244,7 @@
    "Claude Opus 5.6"
   ],
   "first_date": "2026-12-21",
-  "last_date": "2026-12-22"
+  "last_date": "2026-12-27"
  },
  "solution": [
   {
@@ -307,6 +307,12 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 2418 tokens, 88 types, it-cinquecento order 4: reading -2.141 per letter; random keys -4.508 (z 7.4); key annealed onto shuffled ciphertext best -2.889 (mean -2.902, z 55.4); annealer on the real text -2.323. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "Doubtful signs of no. 350 checked against the duplicate no. 351: fatto and Rutheni confirmed (same place, same neighbours, same values, number clear in the other copy); christianita stays a hole. 539 of 567 cipher words.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -318,10 +324,10 @@
    "transcription",
    "key extended or corrected"
   ],
-  "fraction_read": 0.947,
+  "fraction_read": 0.951,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "537 of 567 cipher words by count_words.py (COUNTS.json).",
+  "fraction_read_source": "539 of 567 cipher words by count_words.py (COUNTS.json), two of them doubtful signs of no. 350 that the duplicate no. 351 has clear (27 Dec 2026); 537 without them.",
   "verification": [
    "key confirms",
    "contemporary decipherment",
@@ -353,7 +359,7 @@
     "detail": "Haga's key. Each copy puts the other's slips right."
    },
    {
-    "item": "Nos. 350 and 352: four words with a doubtful sign",
+    "item": "Nos. 350 and 352: two words with a doubtful sign",
     "blocker": "needs-physical-access",
     "detail": "The leaves or a colour photograph of views 854, 857 and 863."
    }
@@ -387,6 +393,12 @@
     "role": "solution",
     "note": "Andrew Beling, with AI agents: transcription, key additions, readings, full texts and translations",
     "date": "2026-12-21"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "Brice Dudout, with a Claude agent: two doubtful signs of no. 350 checked against the duplicate",
+    "date": "2026-12-27"
    }
   ],
   "texts": [
@@ -432,9 +444,9 @@
     "translation": "translation_350.md",
     "language": "it",
     "state": "read",
-    "read_share": 0.951,
+    "read_share": 0.961,
     "cipher_words": 204,
-    "holes": 10,
+    "holes": 8,
     "summary": "The murder of Patriarch Cyril Lucaris: Haga says that the new patriarch and his followers forged the letters used against him. The Barbary galleys at Valona, Azov, Poland.",
     "clear_markup": "{}"
    },
