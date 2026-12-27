@@ -1,0 +1,3 @@
+# Joostens to Brussels, No. 41, 7 June (image 548): English translation
+
+I made a first protest to the [?Tsungli Yamen] of my own accord on 31 May. I made a further approach in company with the French minister on 2 June. Today I am sending the [?Tsungli Yamen] a note of protest in accordance with your instructions. The French minister is doing the same. The Chinese government acknowledges its responsibility. We are endeavouring to obtain better than the mere making good of the damage, that is to say an additional guarantee for the subscribers to the loan [?of the Peking-Hankow railway]. See my letter of 1 June, number 142.
