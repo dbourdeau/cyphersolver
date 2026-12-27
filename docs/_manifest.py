@@ -2264,6 +2264,11 @@ PAGES = [
          blurb='Twenty cipher letters from the Spanish envoys in London and at Nijmegen (Brussels SEG 2559, DECODE R966&ndash;R984, R1001). The Balbases 1677 key, from the same volume, was applied unchanged: 88% of 23,463 groups decrypted, and the sixteen contemporary marginal decipherments confirmed. The four letters with no decipherment are decrypted in gist; the residue is mostly transcription noise.',
          quote='ni de la paz ni de la guerra mientras no tuviremos apariencias m&aacute;s ciertas',
          rights='Archives g&eacute;n&eacute;rales du Royaume, Brussels, via DECODE R966&ndash;R984, R1001'),
+    dict(slug='chieze1676_1678', footer_date='December 2026', label='Chi&egrave;ze to Fagel 1676&ndash;78', year='20 May 1676 &ndash; 8 October 1678', y=1677.12, place='Madrid &rarr; The Hague', st='solved', stt='known key applied',
+         title='S&eacute;bastien de Chi&egrave;ze to Gaspar Fagel, Madrid, 1676&ndash;1678',
+         blurb='Twelve letters of the Republic&rsquo;s envoy in Madrid to the Grand Pensionary (NL-HaNA 3.01.18 inv. 388) hide their news in figures: 5,379 in all. The 1676 key of the Dutch envoys in Madrid (heemskerck1676), applied unchanged, gives 1,200 of the 1,204 cipher words, and agrees with the decipherments of the time written over the figures; Kr&auml;mer used several of Chi&egrave;ze&rsquo;s cipher letters in 1892. New here: the full transcription, the key check, the codes and the few groups with no gloss. Rumours of a secret Spanish negotiation with France, Spain&rsquo;s threats to give up the Low Countries, and its failure in 1678 to pay for the Dutch fleet. By Nithin Nagarajan with Claude agents (issue #4368); no person has checked the figures.',
+         quote='&ldquo;Dieu veuille que Angleterre ne soit point la dupe de cette guerre et Espagne la uictime&rdquo;',
+         rights='Nationaal Archief, The Hague, 3.01.18 inv. 388; crops of scan 0058'),
     dict(slug='laski1532', footer_date='December 2026', label='&#321;aski to Philip of Hesse 1532', year='23 May 1532', y=1532.39, place='K&ouml;nigsberg &rarr; Philip of Hesse', st='found', stt='known key; read at the time',
          title='Hieronymus &#321;aski to Philip of Hesse, 23 May 1532',
          blurb='King John Z&aacute;polya&rsquo;s envoy presses the Landgrave to conclude the league being negotiated in Munich, and begs him to tell nobody that the Sultan is coming. He writes in the key Philip shared with the Bavarian chancellor Eck. 266 of 298 cipher words; his clear letter lies in the same file. Contributed by Andrew Beling.',
@@ -7954,6 +7959,7 @@ IMAGES['paets1673-mar'] = None
 IMAGES['paets1674-oct'] = None
 IMAGES['paets1674-oct24'] = None
 IMAGES['paets1675-feb'] = None
+IMAGES['chieze1676_1678'] = ('chieze1676_1678_lead.jpg', 'Letter 3, 20 May 1677: figures with the decipherment of the time written over them', 'Nationaal Archief, The Hague, 3.01.18 inv. 388, scan 0058 (left page), lines 23&ndash;27, via the Nationaal Archief website')
 IMAGES['paets1675-mar'] = None
 IMAGES['paets1675-jun'] = None
 IMAGES['paets1673-1674'] = ('paets1673-1674_0145r.jpg', 'Scan 0145R (5 December 1674), lines 1&ndash;9: clear Dutch with runs of numbers and the codes 165, 404 and 158', 'Nationaal Archief, The Hague, 3.01.18 inv. 385, scan 0145 (right page), CC0 1.0, via the archive&rsquo;s IIIF image service')

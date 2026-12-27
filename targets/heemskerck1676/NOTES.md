@@ -105,7 +105,7 @@ By the rule used for the other documents (what only a clear copy settles is a ho
 
 Of the 53 words from the key, 49 are the same word in the clear, small spelling differences aside (tapis/tapit, etendue/estendue). The other four are the change to the third person: courroit/court, qu'il/que j', avoit/ay, ses/mes. In exact form and order 45 of 54 spelled words match, against 3 for the best of 1,000 shuffled keys (`test_clear.py`).
 
-New code words, in `1677-05-05/codes.tsv` and not in `key.tsv`: 186 = Don Juan, 135 = Païs Bas, 227 = Italie. Each occurs once and none is tested on another text.
+New code words, in `1677-05-05/codes.tsv` and not in `key.tsv`: 186 = Don Juan, 135 = Païs Bas, 227 = Italie. Each occurs once here. Since 27 December 2026 135 (five times) and 186 (three times) are confirmed by Chièze's letters in `targets/chieze1676_1678`; 227 is not tested on another text.
 
 Two AI agents transcribed the numbers. The first had seen the archive's machine transcription; the second worked without sight of the first, the key or the clear copies. They differed on four numbers (34 or 35, 88 or 84, 92 or 192, 56 or 58), settled on the enlarged image. The clear copies were transcribed by one agent and checked on the images by the other, who had the first copy in hand. No person has checked any of it.
 
@@ -113,8 +113,8 @@ Two AI agents transcribed the numbers. The first had seen the archive's machine 
 
 - The other cipher passages of inv. 387 have period decipherments and are not transcribed here, scans 0045 (right) and 0048 aside. The Dutch letters of April 1676 (scan 0053) add three-digit codes; not studied, but `1675-11-25_instruction/codes.tsv` may open them.
 - Inv. 3950: scans 73-80 in cipher, and the rest of the clear text (scans 62-70), are not transcribed. DECODE was not searched for this piece.
-- Inv. 388 (Chièze, 1676-1679, 226 scans): all scans were looked at, small (900 px). Every other cipher passage we saw has its decipherment of the time, between the lines or in the margin; short undeciphered groups could have escaped us. Those passages are not transcribed here. Letters of 1677 add three-digit codes; not studied.
-- Chièze's extract of 5 May 1677 (`1677-05-05/`): the letter Fagel received was not found, so we do not know whether Chièze himself put this passage in cipher. Seven scans of inv. 388 were looked at for it (50, 55-58, 65, 80); scan 55 right has a short personal letter of that day, without cipher. 186, 135 and 227 rest on one occurrence each; a second text with these codes and its clear would settle them. The numbers sent to the ambassadors were not looked for. DECODE was not searched for this piece.
+- Inv. 388 (Chièze, 1676-1679, 226 scans): all scans were looked at, small (900 px). Every other cipher passage we saw has its decipherment of the time, between the lines or in the margin; short undeciphered groups could have escaped us. Those passages are not transcribed here; twelve letters are in `targets/chieze1676_1678`, with the three-digit codes of 1677 and 1678.
+- Chièze's extract of 5 May 1677 (`1677-05-05/`): the letter Fagel received was not found, so we do not know whether Chièze himself put this passage in cipher. Seven scans of inv. 388 were looked at for it (50, 55-58, 65, 80); scan 55 right has a short personal letter of that day, without cipher. 227 rests on one occurrence; a second text with this code and its clear would settle it (135 and 186 are confirmed by `targets/chieze1676_1678`). The numbers sent to the ambassadors were not looked for. DECODE was not searched for this piece.
 - DECODE's public search for Chieze was made for the first document and not repeated.
 
 No image is copied here. The archive's file for inv. 8585 marks it as public domain; its general terms allow reuse unless stated otherwise.
