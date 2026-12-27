@@ -109,3 +109,10 @@ Also Escorial, Miller 1848 p. 143, f. 116: a cryptographic subscription Miller c
 2. Drescher 1948/49 for Or. 5707; an image of Or. 4721(19) and of the Epiphanius flake; Joest 2014 on Pachomius.
 3. Gorskij-Nevostruev, Opisanie III,1, p. 423 (facsimile of the Synodal 708 note); Dorez 1895.
 4. Not covered: Derolez, Lambros, Papadopoulos-Kerameus, Sakkelion, Karskij, Armenian and Georgian literature, Mazzatinti, Denis, and seals.
+
+## Berlin gr. 173 (Phill. 1577), f. 73: the crib fits by length (27 Dec 2026)
+
+Boll (CCAG VII, p. 178, opened) prints no signs, only their number: 23 after ἐπί τε, 13 after καὶ εἰς πᾶν. The clear text he quotes from Paris gr. 2316 is
+ἐπί τε *ἀγάπην καὶ ἔχθραν καὶ δεσμοὺς* καὶ *ἐναντίον πρᾶγμα*: 25 and 14 letters, or 23 if one καί is a single sign. Over the second group the scribe wrote ἐναντίον in clear.
+He also wrote Μιχαήλ over signs 5 to 10, which Boll thinks a slip. So the alphabet of about 15 letters should fall out of one look at the leaf, and then f. 140v can be tried.
+The image server (content.staatsbibliothek-berlin.de) now refuses all robots in robots.txt: a person has to open images 0149-0150 of PPN68424277X.
