@@ -30,7 +30,7 @@ Olaya Herrera, President of the Republic.*
 *Five.* In accordance with Your Excellency's telegram dated the twenty-third I am strictly carrying out your instructions on
 organising the transport of petrol and food stop. To that end I deal constantly and directly with the Governor of Pasto [and the]
 authorities of the intermediate points stop. As I reported to the Ministry of War, I have dispatched food to Caucayá and also to
-the Putumayo garrisons in the launches Sinchiroca (?) and Emita (?) stop. I am waiting for the launch Huayna Cápac to make a new
+the Putumayo garrisons in the launches Sinchiroca and Emita stop. I am waiting for the launch Huayna Cápac to make a new
 shipment stop. The health of the troops quartered here is excellent; nevertheless I take the greatest precautions together with
 the medical service doctors stop. I am waiting for the arrival of the paymasters, the inspector of the Contraloría [and] the new
 decrees announced, so as to leave these services established before my journey to Bogotá, if it is thought advisable.

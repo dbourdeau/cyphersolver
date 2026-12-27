@@ -1,8 +1,8 @@
 # Telegrams between President Olaya Herrera and Gen. Rodríguez in the Presidency key of 7 June 1932
 
-Status: in progress (maintainer review, 9 Dec 2026, round 28). Six telegrams read in part (298 of 316 cipher words, 0.943 with
-probable words as holes, recount of 17 Dec 2026, issue #2542; 295 of 317 before); the decoding variant of each telegram was chosen after decoding, the faint leaves were not re-read, and
-15 probable words have not been retried. Split from `leticia1932` (one key, one entry).
+Status: in progress (maintainer review, 9 Dec 2026, round 28). Six telegrams, 301 of 316 cipher words certain (0.9525, with
+probable words as holes, recount of 27 Dec 2026; 298 of 316 on 17 Dec, 295 of 317 before); the decoding variant of each telegram was chosen after decoding, the faint leaves were not re-read, and
+10 probable words are left. Split from `leticia1932` (one key, one entry).
 
 Contributed by Brice Dudout (Europe chiffrée), with Claude Opus 5.5 agents (PR #1565, 9 Dec 2026). Text only: the AGN DataViva
 images carry no explicit licence and are not reproduced.
@@ -29,8 +29,8 @@ kept here with the Presidency key it accompanies; a telegram in it would get its
 
 ## Reading
 
-`decryption_1932b.txt`, `reading_1932b.md`, `translation_1932b.md` (split from `leticia1932`). 316 words, 298 certain, 13
-probable, 5 unresolved (17 Dec 2026; 317, 295, 15, 7 before). ff. 134r-135r, 165r and 15r pass the 95% rule on their own; f. 168r is short; ff. 133r and 33r are read
+`decryption_1932b.txt`, `reading_1932b.md`, `translation_1932b.md` (split from `leticia1932`). 316 words, 301 certain, 10
+probable, 5 unresolved (27 Dec 2026; 298, 13, 5 on 17 Dec; 317, 295, 15, 7 before). ff. 134r-135r, 165r and 15r pass the 95% rule on their own; f. 168r is short; ff. 133r and 33r are read
 in part.
 
 ## Transcription doubts
@@ -51,7 +51,11 @@ so it is removed. Fewer than 8 target cells: recorded here and as a solution ste
   letter c, not o: 'geuer al' = general (one slip); P134 line 6 group 3 read with 10 letters, not 11 (overstruck o/b
   as one letter): tlnoobzpjo decodes exactly to 'gobernador'; P15 'pr ra' read as one word, para (c confirmed).
   **298 of 316 cipher words certain (0.943)**, from 295/317 (0.931).
-- Not confirmed by the sheet, kept probable: cónsul (g/p overstrike), llegada (z/x/c), interinamente (t/o/b).
+- Not confirmed by the sheet, kept probable: llegada (z/x/c), interinamente (t/o/b).
+- cónsul (g/p overstrike): the box was left empty, but Brice Dudout wrote "p on a g" beside it. Looked at again on 27 Dec
+  2026: a p struck over a g. Both letters leave the word at most one letter off, so it is certain by the rule of this
+  folder. Applied on 27 Dec 2026, with sinchiroca and emita, two launch names attested elsewhere (sources in
+  `reading_1932b.md`): **301 of 316 (0.9525)**.
 - Not applied: the contributor's further level-1 words (informaciones, P134; the P33 re-segmentation 'exteriores
   estudia'; two more not listed in the issue), which would give 301/316 (0.9525) or 302/315 (0.9587). They need
   Bogotá's variant i = n, which was chosen after decoding; the sheet got "another form" on that cell, and the reader
@@ -60,8 +64,8 @@ so it is removed. Fewer than 8 target cells: recorded here and as a solution ste
 
 ## Remaining gaps
 
-- GARV..2.2.1 f. 15r and GARV..2.3.2 f. 133r: 4 unresolved words (ef, intece; tiaje, llbia), and remar on f. 134r - blocker: illegible; a re-read at full resolution may settle them.
-- 13 probable words, among them informaciones and the P33 'está estudiando' that rest on the variant i = n - blocker: workable; a reader who has not seen the reading for the variant cell and its margin gloss.
+- GARV..2.2.1 f. 15r and GARV..2.3.2 f. 133r: 4 unresolved words (ef, intece; tiaje, bia), and remar on f. 134r - blocker: illegible; a re-read at full resolution may settle them.
+- 10 probable words, among them informaciones and the P33 'está estudiando' that rest on the variant i = n - blocker: workable; a reader who has not seen the reading for the variant cell and its margin gloss.
 - GARV..2.2.1 f. 4r (Florencia, 4 June 1932, before the Presidency key): another key, not identified - blocker: no-key-material.
 
 ## Escalation
