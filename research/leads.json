@@ -86687,8 +86687,8 @@
   {
    "id": 12818,
    "counted": true,
-   "year": 1000,
-   "date": "later note in a 10th c. book; date of the note not known",
+   "year": 1350,
+   "date": "later note, 14th century or after: it stands under an index that Devreesse gives to a 14th-century hand; the book is 10th century",
    "title": "Two rows of single Greek letters that make no words, BnF Coislin 105 f. 1v",
    "correspondents": "unknown reader or owner of a Greek book",
    "place": "unknown",
@@ -86717,7 +86717,7 @@
    ],
    "seen": "image",
    "source": "BnF IIIF images, view of the end leaves, 27 Dec 2026",
-   "prior_art": "nothing in our catalogue or leads for Coislin 105; one web search found no reading; Devreesse 1945 not checked",
+   "prior_art": "nothing in our catalogue or leads for Coislin 105; one web search found no reading; Devreesse 1945 not checked Vetting 27 Dec 2026, not settled: Separate letters under a 14th-century index that no catalogue calls cipher; two descriptions of the volume are still unread, and initials or a pen trial is the likelier answer. Still to check: M. Richard's handwritten notice (IRHT, linked from Pinakes 49249) and Darrouzès, REB 8 (1950), pp. 162-196, for the notes of this volume.",
    "needs_archive_scan": "no",
    "access_note": "black and white film on Gallica (Gallica itself shows a bot check to scripts)",
    "decode_ids": [],
@@ -86761,7 +86761,42 @@
    "prior_art": "Many readings since 1863 (Phoenician, Greek, Latin, Old Irish), none accepted. DECODE: no hit for 'Newton Stone'. No reading after 2021 found by web search.",
    "access_note": "stone in private grounds; photographs and RTI in print",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting": {
+    "date": "2026-12-27",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "transcription",
+     "where": "Kilpatrick's Supplementary Table 1 (PSAS 150, Archaeology Data Service PDF), first part of the text layer read; it compares the signs one by one with other scripts. The photographs were not looked at",
+     "extent": "six lines; signs not counted here (43 to 48 in the literature, per the lead)",
+     "cipher": "Known script, badly known hand: the table compares each sign with Roman cursive, the Vindolanda tablets, the Codex Usserianus glosses and the Springmount Bog tablets and gives possible Latin letters"
+    },
+    "prior_art": {
+     "decode": "DECODE keyword Newton Stone: no records.",
+     "tomokiyo": "Tomokiyo's unsolved.htm (last changed 29 Nov 2026; copy saved 26 Dec 2026) searched for the shelfmark, place and object: no hit.",
+     "lasry": "Lasry's GL.htm (last changed 23 Oct 2026; copy saved 26 Dec 2026) searched for the shelfmark, place and object: no hit.",
+     "edition": "Kilpatrick, The Newton Stones and writing in Pictland, parts 1 and 2, PSAS 150 (2021). Articles not opened (journal closed to scripts). The title of part 2 calls it a 'Pictish Latin-letter alphabetic inscription'; search extracts say the text is in Pictish, 6th or early 7th c., painted before carving, and that parts are still obscure.",
+     "literature": "New since the lead: Bernard Mees, 'The kings of the Picts: Reading the inscriptions on the Newton stone', 23 April 2025 (Substack, paid; only the opening was opened). Search extracts give the first three lines as ette | eurermeq | geonouotθ, 'most recently read', with ette 'memorial stone' as on other Pictish stones and Geon perhaps a name."
+    },
+    "key_check": "Not applicable: letters in a cursive Latin hand, not substitution.",
+    "duplicates": "Shelfmark or place searched in the ledgers, targets and sweeps: only this lead and its sweep.",
+    "searches": [
+     {
+      "query": "Newton Stone inscription Kilpatrick 2021 PSAS new reading",
+      "result": "Kilpatrick 2021: tentative transliteration, Latin-letter text in Pictish"
+     },
+     {
+      "query": "Newton Stone inscription 2024 2025 2026 interpretation",
+      "result": "Mees 2025 found"
+     },
+     {
+      "query": "Bernard Mees Newton stone inscription reading",
+      "result": "extracts with the reading of lines 1-3"
+     }
+    ],
+    "verdict": "not_cipher",
+    "closed": "Specialists now treat it as Pictish written in cursive Latin letters, partly read, not a cipher or a unique script."
+   }
   },
   {
    "id": 12820,
@@ -86800,7 +86835,46 @@
    "prior_art": "Expansions: Vir Vitae Venerabilis, Moyssiacum Domum Melioravit (Estiennot, preferred by Favreau and Michaud according to a search summary); Virgo Virginum Veneranda, Mater Dei Maria, Regina Regens Reges, Fratres Fecerunt (1837); Veneranda Virgini Virginum, Matri Dei Mariae, Reverendissimi Fratres; Restituit Restauravit Rexit, Fauste Fortunate Feliciter (De la Haye 2023, summary only). DECODE: no hit. CIFM 8 not opened.",
    "access_note": "photographs on Cenobium",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting": {
+    "date": "2026-12-27",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "transcription",
+     "where": "Cenobium, Moissac, pillar W VIII, transcription read; photograph not examined",
+     "extent": "12 letters: VVV MDM RRR FFF, after AMEN",
+     "cipher": "Four groups of word initials (sigla) after a plain Latin text; no decipherment beside it"
+    },
+    "prior_art": {
+     "decode": "DECODE keyword Moissac: no records.",
+     "tomokiyo": "Tomokiyo's unsolved.htm (last changed 29 Nov 2026; copy saved 26 Dec 2026) searched for the shelfmark, place and object: no hit.",
+     "lasry": "Lasry's GL.htm (last changed 23 Oct 2026; copy saved 26 Dec 2026) searched for the shelfmark, place and object: no hit.",
+     "edition": "CIFM 8, no. 15, not opened. Cenobium prints the letters with no explanation.",
+     "literature": "Searches brought up no accepted expansion; the rival expansions are known only from the lead. A 19th-century account (Archaeologia, search extract) already said their meaning is hard to determine."
+    },
+    "key_check": "Initials, so there is no key to find. The lead's comparison with the prophecy ascribed to Bede is worth a note: RRR FFF stand next to each other in it too. No source linking it to Moissac was found, and MDM is not explained by it.",
+    "duplicates": "Shelfmark or place searched in the ledgers, targets and sweeps: only this lead and its sweep.",
+    "searches": [
+     {
+      "query": "cloître de Moissac inscription 1100 VVV MDM RRR FFF interprétation sigles",
+      "result": "Cenobium and general pages; no reading"
+     },
+     {
+      "query": "Moissac Ansquitil Venit victor validus / Regna ruent Romae / MDM Favreau De la Haye",
+      "result": "nothing on the expansion"
+     },
+     {
+      "query": "Moissac RRR FFF VVV MDM Bede ferro flammaque fameque",
+      "result": "no source makes the link"
+     },
+     {
+      "query": "medieval letters riddle R.R.R. F.F.F. V.V.V. Regna ruent Romae",
+      "result": "nothing useful"
+     }
+    ],
+    "verdict": "not_cipher",
+    "closed": "Word initials, which the brief excludes; the meaning is unsettled but no key can prove any expansion."
+   }
   },
   {
    "id": 12821,
@@ -86832,7 +86906,7 @@
    ],
    "seen": "image",
    "source": "Bence Fehér, Medieval Szekler inscriptions with unknown characters, yearbook of the Magyarságkutató Intézet 2022, pp. 67-87",
-   "prior_art": "Blénessy 1938 (called it Szekler script), Bajna 2020, Sántha 2023: no reading. DECODE: no hit for 'Gheorgheni' or 'Szekler'.",
+   "prior_art": "Blénessy 1938 (called it Szekler script), Bajna 2020, Sántha 2023: no reading. DECODE: no hit for 'Gheorgheni' or 'Szekler'. Vetting 27 Dec 2026, not settled: Nobody has read it, but it may be an ordinary worn Latin inscription, and the published drawings cannot settle that. Still to check: Raking-light photographs shown to a reader of late medieval Latin inscriptions, to test the Gothic minuscule possibility that Fehér dismisses in one footnote. Only one search was made, none in Romanian.",
    "access_note": "drawings and photographs in the article",
    "ark": "",
    "scored": "sweep"
@@ -86878,58 +86952,42 @@
    "prior_art": "Gabrini 1798 (Cola di Rienzo; rejected), Gori 1872 and Forcella 1879 give three different expansions. Bianchi 2015 not opened. The rows do not match the word initials of any passage in the Latin Library better than shuffled rows do. DECODE and known.py: no hit for 'Crescenzi'.",
    "access_note": "on the street front; photographs on Wikimedia Commons",
    "ark": "",
-   "scored": "sweep"
-  },
-  {
-   "id": 12823,
-   "counted": true,
-   "correspondents": "",
-   "needs_archive_scan": "partly",
-   "year": 1350,
-   "date": "13th-14th century by find context; Strockis dates it to the 14th",
-   "title": "Vilnius lead strip: signs, letters and labels on both sides, undeciphered",
-   "place": "Vilnius, Lower Castle, yard of the Old Arsenal (found June 2003)",
-   "language": "unknown",
-   "region": "Poland-Lithuania",
-   "period": "unknown",
-   "shelfmark": "Vilnius, Palace of the Grand Dukes of Lithuania, archaeology exhibition, case item 22; lead strip 19 x 4 cm, once nailed to thin wood",
-   "folio_note": "Counted here on the drawing beside the exhibit. Front: 9 signs between two crosses, four of them letter-like (roughly A T V B), and below them about 20 small letters and figures, roughly 'b i B 5 l', 'p 3', 't A t npbuiralus'. Back: 6 signs between two crosses, and three two-line labels, about 23 letters, the first 'Maren / Bro..', the other two damaged",
-   "cls": "C",
-   "status": "unread",
-   "why": "An archaeologist of the museum said in July 2025 that the writing has not yet been deciphered; the museum has invited readings from the public.",
-   "importance": 4,
-   "solvability": 2,
-   "difficulty": 4,
-   "score_note": "Short, but both sides are drawn and photographed. Impression here, not checked: the upper signs look like the characters of ritual magic, with names or labels under them. If so the signs have no plaintext and only the labels can be read",
-   "verify": "Compare the signs with the characters in the Solomonic books (knife, ring and plate signs) and with angel seals; get straight-on photographs of both sides; read the comments on the languagehat post by hand (robots refuse).",
-   "links": [
-    {
-     "label": "Museum article (Lithuanian)",
-     "href": "https://www.valdovurumai.lt/lt/naujienos/i/8433/neiminta-misle-valdovu-rumuose/"
+   "scored": "sweep",
+   "vetting": {
+    "date": "2026-12-27",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "transcription",
+     "where": "Pasternak, note 24 (PDF opened), after Bianchi 2015; photograph not examined",
+     "extent": "as Pasternak prints them: left 31 letters, right 11 letters + NIC + 4 letters",
+     "cipher": "Single letters with points beside plain Latin verses: sigla (word initials); no decipherment beside them"
     },
-    {
-     "label": "Museum interview, July 2025",
-     "href": "https://www.valdovurumai.lt/en/news/i/9832/the-first-lithuanian-prank/"
+    "prior_art": {
+     "decode": "DECODE keyword Crescenzi: no records.",
+     "tomokiyo": "Tomokiyo's unsolved.htm (last changed 29 Nov 2026; copy saved 26 Dec 2026) searched for the shelfmark, place and object: no hit.",
+     "lasry": "Lasry's GL.htm (last changed 23 Oct 2026; copy saved 26 Dec 2026) searched for the shelfmark, place and object: no hit.",
+     "edition": "Forcella XIII (1879), pp. 535-537, known here through Pasternak, who prints Forcella's expansion in full.",
+     "literature": "Pasternak: in spite of attempts the sigla have not been explained, for want of other sources; he finds Forcella's expansion interesting but not convincing. Bianchi, 'Surgit ad astra domus sublimis', Bollettino del Centro di Studi per la Storia dell'Architettura 45-52 (2008-2015), pp. 11-37, not opened. Carocci on Roman lay inscriptions (Tor Vergata) refused to the script."
     },
-    {
-     "label": "Strockis, reading of the top line",
-     "href": "http://www.lietuvospilys.lt/images/pdf/LenteleUni.pdf"
-    },
-    {
-     "label": "Photograph with the drawing",
-     "href": "https://arkeonews.net/wp-content/uploads/2024/02/unknown-script-plate-min.jpg"
-    },
-    {
-     "label": "languagehat post (not opened)",
-     "href": "https://languagehat.com/mysterious-script-found-in-vilnius/"
-    }
-   ],
-   "seen": "image",
-   "source": "museum pages; Mindaugas Strockis, note on the inscription (PDF); photograph on arkeonews.net",
-   "prior_art": "Strockis guesses that the front top line, without the crosses and first two signs, is a garbled Greek 'Algerd tou basileos' (of King Algirdas), and leaves the second line unclear. Striška reads one label on the back as 'Marem Byoyb'. No other reading found by web search. DECODE and known.py: no hit.",
-   "access_note": "on display; the back is seen only in the drawing",
-   "ark": "",
-   "scored": "sweep"
+    "key_check": "Initials, so no key. NIC D D (T DD) F S as 'Nicolaus dictam domum tribuit Davidi filio suo' is Forcella's and fits the last verse beside it; the other rows have no such check.",
+    "duplicates": "Shelfmark or place searched in the ledgers, targets and sweeps: only this lead and its sweep.",
+    "searches": [
+     {
+      "query": "Casa dei Crescenzi sigle iscrizione portale interpretazione Bianchi 2015",
+      "result": "general pages; no explanation"
+     },
+     {
+      "query": "Bianchi Casa dei Crescenzi epigrafi Bollettino del Centro di Studi",
+      "result": "reference to Bianchi's article, no text"
+     },
+     {
+      "query": "Casa dei Crescenzi iscrizione lettere iniziali dictam domum Davidi filio suo Forcella Gabrini",
+      "result": "no newer reading"
+     }
+    ],
+    "verdict": "not_cipher",
+    "closed": "Word initials beside the verses, which the brief excludes; expansions exist and none can be proved."
+   }
   },
   {
    "id": 12824,
@@ -86969,55 +87027,8 @@
    ],
    "seen": "image",
    "source": "AP report of 2 June 2026 and its photograph",
-   "prior_art": "No reading found by web search up to December 2026; all reports found are from June and July. The dig is too recent for print.",
+   "prior_art": "No reading found by web search up to December 2026; all reports found are from June and July. The dig is too recent for print. Vetting 27 Dec 2026, not settled: Most likely an ordinary script that the first finders could not place; it needs a palaeographer before it can be called unread. Still to check: An answer from the Paris archaeology unit, and the opinion of a reader of medieval Hebrew and Latin cursive on the photograph.",
    "access_note": "finds under study at the Paris archaeology centre",
-   "ark": "",
-   "scored": "sweep"
-  },
-  {
-   "id": 12825,
-   "counted": true,
-   "correspondents": "",
-   "needs_archive_scan": "partly",
-   "year": 800,
-   "date": "8th or early 9th century (monument; before 867)",
-   "title": "Hackness Cross, ogham-like panel: 27 signs of an invented stroke script",
-   "place": "Hackness, North Yorkshire, St Peter's church",
-   "language": "unknown (Latin, Old English or Old Irish)",
-   "region": "England",
-   "period": "unknown",
-   "shelfmark": "Hackness 1b, face B, lower fragment (Corpus of Anglo-Saxon Stone Sculpture III, inscription b, ill. 457)",
-   "folio_note": "27 signs, 14 different, in 4 lines (traces of a fifth; more lines lost above). Each sign is 1 to 5 strokes of one of 6 kinds. After Sermon, with A upright, B horizontal, C /, D \\, E (, F ): B4 A5 B2 E4 A2 | A5 D1 A2 B4 A2 B3 E4 B2 | D4 A5 A2 B4 A3 F4 C4 A4 | C4 D3 B4 A3 C2 A4. NOT SETTLED: Haigh's plate of 1858 agrees on only 15 of these signs and has other line ends and another line 4; Kilpatrick says the top left sign has been reconstructed",
-   "cls": "B",
-   "status": "unread; one reading proposed with three changes to the text",
-   "why": "The Corpus (Page) says the characters have no parallel in Anglo-Saxon epigraphy and are likely to remain uninterpreted; Kilpatrick 2013 calls the panel an enigma.",
-   "importance": 4,
-   "solvability": 2,
-   "difficulty": 5,
-   "score_note": "Group-and-number system, but only 27 signs, and the drawings disagree. The upright strokes make 11 of the 27 and alternate with the rest roughly as vowels do. Tested here as vowels, with the other kinds as consonants in alphabetical order, Latin and Old English, on both drawings: nothing beyond that alternation (p 0.10 to 0.80 when it is kept in the controls). No reading",
-   "verify": "Check the stroke counts on the 3D scan and the CASSS photograph, above all at the damaged ends. Read Sermon 1996 (YAJ 68) and Kilpatrick's later work on the cross for other readings.",
-   "links": [
-    {
-     "label": "Sermon 1995, drawing and transcription",
-     "href": "https://proceedings.caaconference.org/files/1994/40_Sermon_CAA_1994.pdf"
-    },
-    {
-     "label": "Corpus entry (CASSS III, Hackness 1)",
-     "href": "https://chacklepie.com/ascorpus/catvol3.php?pageNum_urls=21"
-    },
-    {
-     "label": "Kilpatrick 2013",
-     "href": "https://www.arild-hauge.com/PDF/Latin_Runes_and_Pseudo-Ogham_The_Enigma.pdf"
-    },
-    {
-     "label": "Haigh 1858, plate",
-     "href": "https://archive.org/details/jstor-25502548"
-    }
-   ],
-   "seen": "image",
-   "source": "Sermon 1995, fig. 40.1 and table 40.2 (drawing after Collingwood 1927 and Brown 1930)",
-   "prior_art": "Sermon 1995 tried 1440 keys (runic and ogham alphabets in fives) and offers an Old Irish reading, 'Cross to King Jesus, rock of help, from Angus', which adds two letters and one stroke; Kilpatrick says it should be regarded with caution. Same monument as catalogue id 3911 (the tree runes on another face), which states that this panel is not included there. Haigh 1858 takes the upright strokes for vowels and gives no reading. Not opened: Sermon 1996 (YAJ 68). DECODE: no record for Hackness (search recorded in entry 3911).",
-   "access_note": "drawing in print; 3D scan of the cross on Sketchfab",
    "ark": "",
    "scored": "sweep"
   },
@@ -87063,7 +87074,7 @@
    ],
    "seen": "image",
    "source": "museum page; slide reproduced by Volterri (engraving of Tribel 1884, photograph published by Sticotti 1938); Cavalli 1910, p. 228 (OCR)",
-   "prior_art": "Dabinovic 1938, as reported in Hrvatska revija 2004: mixed Glagolitic, Hebrew and Greek letters with a common oath formula that 'could' be translated 'Jesus avenged them'. Schiavon, about 2010 (La Voce di Trieste): 4 Latin, 4 Hebrew, 4 Greek and 3 Illyrian characters, an answer to the motto; the articles give no plaintext. Neither work was opened itself. DECODE (search 'Trieste') and known.py: no record of it.",
+   "prior_art": "Dabinovic 1938, as reported in Hrvatska revija 2004: mixed Glagolitic, Hebrew and Greek letters with a common oath formula that 'could' be translated 'Jesus avenged them'. Schiavon, about 2010 (La Voce di Trieste): 4 Latin, 4 Hebrew, 4 Greek and 3 Illyrian characters, an answer to the motto; the articles give no plaintext. Neither work was opened itself. DECODE (search 'Trieste') and known.py: no record of it. Vetting 27 Dec 2026, not settled: A genuine cipher line, but someone claims to have deciphered it in 2010 and that work has not been seen. Still to check: Schiavon's paper or talk of December 2010 with its plaintext (La Voce di Trieste refuses scripts: read articles 5420 and 5421 by hand), and Dabinović, Jadranski dnevnik 1938, no. 31, p. 3.",
    "access_note": "in the museum's lapidary garden; only small images are online",
    "ark": "",
    "scored": "sweep"
@@ -87102,62 +87113,10 @@
    ],
    "seen": "image",
    "source": "Gerola 1932 (facsimile and photograph)",
-   "prior_art": "Web search found only local pages, which repeat the date and the name Asklepios. Bougrat 1982 and Spatharakis 2001 not opened. known.py: no hit for 'Koudoumas'; DECODE not searched for these two.",
+   "prior_art": "Web search found only local pages, which repeat the date and the name Asklepios. Bougrat 1982 and Spatharakis 2001 not opened. known.py: no hit for 'Koudoumas'; DECODE not searched for these two. Vetting 27 Dec 2026, not settled: The study devoted to the Koudoumas church has not been read and may well explain the signs. Still to check: Bougrat 1982, pp. 147-174, which publishes the church and its 1360 inscription, and for St Cyril any study after Gerola.",
    "access_note": "facsimile and photograph in print, on archive.org",
    "ark": "",
    "scored": "sweep"
-  },
-  {
-   "id": 12828,
-   "counted": true,
-   "correspondents": "altar by Domenico Marinelli and Ennio Avitabile of Naples for the chapter of San Nicola",
-   "needs_archive_scan": "partly",
-   "year": 1684,
-   "date": "1684 by the maker's line at the foot of the plate (CI)I)CLXXXIV); no other dating evidence found, and some hold the plate to be older",
-   "title": "Bari, San Nicola: 624 letters engraved round the table of the silver altar, unread",
-   "place": "Bari, basilica of San Nicola, right transept (until the 1950s over the saint's tomb)",
-   "language": "unknown; the letters behave like the initials of Latin or Italian words",
-   "region": "Italy",
-   "period": "1651-1700",
-   "shelfmark": "Bari, San Nicola, silver altar of 1684, plate of the altar table",
-   "folio_note": "624 capitals: 3 rows above (92, 96, 96), 18 groups of four down each side (72, 72), 3 rows below (89, 85, 22), then in another hand MAGNIFICUS DOMINICI MARINELLI PREDITTI ALTARI FF and the date. 19 different letters (no U, Z, X, K); every N is mirrored; small points stand between many letters of the lower rows. Letters in scripts/bari.txt",
-   "cls": "A",
-   "status": "unread; a national contest (1987-88) ended without a winner; two readings claimed in 2003, neither accepted",
-   "why": "The basilica's own guide calls it a cryptogram of 650 letters without any apparent order; its archivist Cioffari thinks it most likely has no meaning.",
-   "importance": 4,
-   "solvability": 3,
-   "difficulty": 4,
-   "score_note": "Long and nearly complete. Tests here (README): the letters are not running Latin and not a simple substitution of running text; their counts and the repeats of neighbours (z 2.4) are like those of word initials (median 2.2 to 2.5; running text about 10). Italian prayer books and Roman liturgy fit about equally well, so the language is open, and so is a senseless filling. No source found: the letters were compared as word initials with 22.7 million words: the Latin Library (Vulgate books included), Breviary, Missal, Pontifical, Ritual, Analecta Hymnica, lives of St Nicholas (Falconius, Putignani, Beatillo), Dante and Italian prayer books, in 10 reading orders; the scores are those of chance (longest run with at most 2 misses: 12 letters, shuffled plates 12 or 13), while planted passages with 5% and 15% wrong letters were all found. If they are initials, they can be read only by finding the text",
-   "verify": "Go on searching with scripts/bari_match.py (any text file, a minute or two). Next: Italian and Latin devotional prints of Naples and Bari before 1690. Get a sharp photograph (the middle of the rows is dark on the one seen) and note the points, which may mark word or phrase ends. Look for Bibbo 1987 on the altar.",
-   "links": [
-    {
-     "label": "Photograph on the 1987 contest poster",
-     "href": "https://www.barinedita.it/public/foto_galleria/Bando.jpg"
-    },
-    {
-     "label": "Angolo Hermes, history, redrawing and claimed solutions",
-     "href": "https://www.angolohermes.com/Luoghi/Puglia/Bari/crittogramma.html"
-    },
-    {
-     "label": "Barinedita 2015, with Cioffari's view",
-     "href": "https://barinedita.it/inchieste/n2192-bari-la-scritta-che-mai-nessuno-e-riuscito-a-tradurre--e-il-mistero-della-basilica"
-    },
-    {
-     "label": "Annibaldis on Ciancio's reading",
-     "href": "https://www.mondimedievali.net/Rec/ciancio.htm"
-    },
-    {
-     "label": "Cioffari on the Grail reading",
-     "href": "https://www.mondimedievali.net/Rec/cioffari.htm"
-    }
-   ],
-   "seen": "image",
-   "source": "redrawing by the author of the Angolo Hermes site, as reproduced by Volterri; checked against the photograph on the contest poster where that is legible",
-   "prior_art": "Dell'Aere and Rescio 2003: a Latin sentence about the Grail, method not given. Ciancio 2003: an Italian letter, from a table entered by pairs of letters in which one plaintext letter has several cells; the second half is left full of gaps. With 100 different pairs among the 156 of the first half such a table can be made to give almost any text, and the letters show no trace of pairing (scripts/bari_pairs.py). Not opened: Bibbo 1987, Hera 45 (2003). DECODE ('Bari', 'Nicola', 'altar') and known.py: no hit.",
-   "access_note": "on view behind a rope; one photograph online",
-   "ark": "",
-   "scored": "sweep",
-   "vetting_note": "Open but for one check: Tomokiyo's pages and Lasry's key list (GL.htm) must be read for the Bari altar, and that host answered 503 to ClaudeBot. Two claimed readings of 2003 are not accepted. The complete block is in research/vetting_2026-12-27_oldest/open_pending.json; add the result of the check there, then apply and promote. (research/vetting_2026-12-27_oldest/vetting.json)"
   },
   {
    "id": 12829,
@@ -87485,7 +87444,7 @@
    "date": "late 15th or early 16th century",
    "period": "1497-1559",
    "place": "unknown",
-   "title": "Lines in a cipher or unknown script in the margins of a Bodmin schoolbook",
+   "title": "Lines in a cipher or unknown script in the margins of Harley MS 2399",
    "shelfmark": "London, British Library, Harley MS 2399, ff. 56v-57r (margins)",
    "folio_note": "lines of text, number not stated; an inscription in runes on f. 58r",
    "status": "Record: \"Lines of text in a cypher or unidentified script\". The rune inscription on f. 58r is not transcribed either; an earlier owner, Samuel Knott, noted it as \"Sclavon\"",
@@ -87501,7 +87460,7 @@
      "href": "https://searcharchives.bl.uk/catalog/040-002048230"
     }
    ],
-   "prior_art": "kk.py search of catalogue and leads: no hit. One web search found nothing on either text; DECODE not searched",
+   "prior_art": "kk.py search of catalogue and leads: no hit. One web search found nothing on either text; DECODE not searched Vetting 27 Dec 2026, not settled: Nobody is known to have read it, but the standard book on runes in English manuscripts, cited for this very volume, was not opened, and the lines may be runes. Still to check: Derolez 1954 on Harley 2399, and an image of ff. 47r and 56v-58r. Wheatley 2013 second.",
    "access_note": "No images: the record has no working scan (27 Dec 2026)",
    "ark": "",
    "access": "archive",
@@ -87542,7 +87501,38 @@
    "access_note": "No images: the record has no working scan (27 Dec 2026)",
    "ark": "",
    "access": "archive",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting": {
+    "date": "2026-12-27",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "not online",
+     "where": "https://searcharchives.bl.uk/catalog/032-001609279: \"A slightly later cypher alphabet and a note in cypher (f 8r).\" The sub-record 040-001611675 has \"cryptographic notes\". Both give a Digitised Manuscripts link marked \"digital images currently unavailable\". The reading was seen in the printed catalogue (page image).",
+     "extent": "one alphabet and one note; the plain text as printed has 25 letters",
+     "cipher": "A cipher alphabet stands beside the note; the museum read the note and printed it."
+    },
+    "prior_art": {
+     "decode": "DECODE keyword Egerton 2785, 27 Dec 2026: no record of this volume.",
+     "tomokiyo": "Tomokiyo's unsolved.htm (last changed 29 Nov 2026; copy saved 26 Dec 2026) searched for the shelfmark, place and object: no hit.",
+     "lasry": "Lasry's GL.htm (last changed 23 Oct 2026; copy saved 26 Dec 2026) searched for the shelfmark, place and object: no hit.",
+     "edition": "Catalogue of Additions to the Manuscripts in the British Museum in the Years 1888-1893 (London 1894), p. 475, Eg. 2,785. Page image read: https://archive.org/details/CatalogueOfAdditionsToTheMSS188893 , leaf n502.",
+     "literature": "The BL record itself cites this page. Scrivener, 4th ed. (1894), no. 564: OCR text read, no mention of the cipher. Gregory (nos. 715) not found in the scan text searched; von Soden not opened."
+    },
+    "key_check": "Key in the volume (f. 8r), used by the cataloguers.",
+    "duplicates": "Shelfmark or place searched in the ledgers, targets and sweeps: only this lead and its sweep.",
+    "searches": [
+     {
+      "query": "Internet Archive: Catalogue of Additions 1888-1893, full text, 'Woodhouse|Burgon'",
+      "result": "entry found, with the reading"
+     },
+     {
+      "query": "Scrivener 1894 vol. 1 full text, '2785'",
+      "result": "no. 564, no cipher mentioned"
+     }
+    ],
+    "verdict": "read",
+    "closed": "The British Museum's own 1894 catalogue prints the note in clear."
+   }
   },
   {
    "id": 12837,
@@ -87575,44 +87565,7 @@
      "href": "https://searcharchives.bl.uk/catalog/041-001576918"
     }
    ],
-   "prior_art": "kk.py search of catalogue and leads: no hit. Vassis 2005 not opened",
-   "access_note": "No images: the record has no working scan (27 Dec 2026)",
-   "ark": "",
-   "access": "archive",
-   "scored": "sweep"
-  },
-  {
-   "id": 12838,
-   "counted": true,
-   "correspondents": "unknown",
-   "region": "England",
-   "cls": "C",
-   "source": "British Library catalogue search (Dec 2026)",
-   "seen": "catalogue",
-   "needs_archive_scan": "yes",
-   "decode_ids": [],
-   "language": "Latin",
-   "year": 1250,
-   "date": "13th century",
-   "period": "unknown",
-   "place": "unknown",
-   "title": "Medical recipes with words in Hebrew letters and \"other cipher\"",
-   "shelfmark": "London, British Library, Royal MS 12 E VIII, f. 221",
-   "folio_note": "several words",
-   "status": "Record: \"Recipes against cancer, stone, &c. Several words are written in Hebrew characters and other cipher.\" No reading given",
-   "why": "Hidden words in a 13th-century recipe; the Hebrew letters may spell Latin",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Scored from the catalogue record only (research/sweep_2026-12-27_bl_catalogue/)",
-   "verify": "Order an image of f. 221",
-   "links": [
-    {
-     "label": "British Library record",
-     "href": "https://searcharchives.bl.uk/catalog/040-002106762"
-    }
-   ],
-   "prior_art": "kk.py search of catalogue and leads: no hit. Prior print not searched",
+   "prior_art": "kk.py search of catalogue and leads: no hit. Vassis 2005 not opened Vetting 27 Dec 2026, not settled: No reading found, but the 1977 printed description of this volume was not opened and may explain the symbols. Still to check: BL Catalogue of Additions 1756-1782 (1977), pp. 289-290, and an image of f. 171r (old BL scans exist but are offline).",
    "access_note": "No images: the record has no working scan (27 Dec 2026)",
    "ark": "",
    "access": "archive",
@@ -87649,7 +87602,7 @@
      "href": "https://searcharchives.bl.uk/catalog/040-002106350"
     }
    ],
-   "prior_art": "kk.py search of catalogue and leads: no hit. Prior print not searched",
+   "prior_art": "kk.py search of catalogue and leads: no hit. Prior print not searched Vetting 27 Dec 2026, not settled: Nobody is known to have printed it, but the cataloguers evidently understood part of it and the main index of such texts was not reached. Still to check: The eVK2 entry for Royal 8 D I, if any, and an image of f. 217v.",
    "access_note": "No images: the record has no working scan (27 Dec 2026)",
    "ark": "",
    "access": "archive",
@@ -87690,7 +87643,38 @@
    "access_note": "No images: the record has no working scan (27 Dec 2026)",
    "ark": "",
    "access": "archive",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting": {
+    "date": "2026-12-27",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "not online",
+     "where": "https://searcharchives.bl.uk/catalog/040-002046114: \"Texts in cipher are on ff. 80r-87r, featuring on f. 86v: 'These I conceave to have been Mr Secreatire Walsinghams Characters or Cyphers'.\" The record adds that ff. 80-81** are blank leaves with paper fragments pasted on. Scan link marked \"digital images currently unavailable\". The older printed catalogue was seen as a page image.",
+     "extent": "five items, ff. 80-87",
+     "cipher": "These are cipher keys, not messages."
+    },
+    "prior_art": {
+     "decode": "DECODE R7758 is Harley MS 286 ff. 86-87, entered as a key; R7753-R7758 cover ff. 80-87.",
+     "tomokiyo": "Tomokiyo's unsolved.htm (last changed 29 Nov 2026; copy saved 26 Dec 2026) searched for the shelfmark, place and object: no hit.",
+     "lasry": "Lasry's GL.htm (last changed 23 Oct 2026; copy saved 26 Dec 2026) searched for the shelfmark, place and object: no hit.",
+     "edition": "A Catalogue of the Harleian Manuscripts, vol. 1 (1808), p. 132, no. 286 (page image read: https://archive.org/details/gri_33125008529493 , leaf n183): \"50. Part of a Key to an old Cyfre used in the time of K. Henry VIII. 80. 51. Part of a Key for another Cyfre, used in the time of K. Henry VIII. 81. 52. Ludovico Montio's Cyfre, in Italian; temp. Hen. VIII. 82. 53. Key to a Cyfre used by Mr. Davison, temp. R. Eliz. 84. 54. Key to a Cyfre used (as Sir Simonds D'ewes thought) by Sir Francis Walsingham. 87.\"",
+     "literature": "The note on f. 86v is by Sir Simonds D'Ewes (item 54; the BL record finds his hand on ff. 84 and 86). The Calendar of State Papers Foreign and Walsingham literature were not opened: not needed once the items are known to be keys."
+    },
+    "key_check": "The five keys may read other letters: two of Henry VIII's time, Montio's (Italian), Davison's, and one ascribed to Walsingham.",
+    "duplicates": "DECODE R7753-R7758 are the same leaves; targets/harley286 opened them while working on f. 61.",
+    "searches": [
+     {
+      "query": "\"Harley 286\" cipher key Walsingham Davison ... folio 80 OR 84 OR 87",
+      "result": "BL record; no study of the keys"
+     },
+     {
+      "query": "Harleian catalogue vol. 1 full text, 'cypher|cipher|cyfre'",
+      "result": "items 50-54 are keys; items 74 and 75 are separate letters"
+     }
+    ],
+    "verdict": "not_cipher",
+    "closed": "The museum's 1808 catalogue lists the leaves one by one as keys to ciphers."
+   }
   },
   {
    "id": 12841,
@@ -87723,7 +87707,7 @@
      "href": "https://searcharchives.bl.uk/catalog/040-002115466"
     }
    ],
-   "prior_art": "kk.py search of catalogue and leads: no hit; one web search (27 Dec 2026): nothing",
+   "prior_art": "kk.py search of catalogue and leads: no hit; one web search (27 Dec 2026): nothing Vetting 27 Dec 2026, not settled: The older catalogue says shorthand, which is also what one expects of a long private journal of Parliament; the leaf was not seen. Still to check: One look at f. 9v: shorthand or cipher. If shorthand, close it as not_cipher.",
    "access_note": "No images in the record",
    "ark": "",
    "access": "archive",
@@ -87760,7 +87744,7 @@
      "href": "https://searcharchives.bl.uk/catalog/040-002051145"
     }
    ],
-   "prior_art": "kk.py search of catalogue and leads: no hit; literature on Gohory not searched",
+   "prior_art": "kk.py search of catalogue and leads: no hit; literature on Gohory not searched Vetting 27 Dec 2026, not settled: The library itself is not sure that the numbers are a cipher, and nobody has shown it. Still to check: An image of ff. 2r, 72v and 73r, to see whether the numbers are a message at all.",
    "access_note": "No images in the record",
    "ark": "",
    "access": "archive",
@@ -87795,7 +87779,7 @@
    ],
    "seen": "image",
    "source": "Bodleian medieval catalogue text search, 27 Dec 2026",
-   "prior_art": "catalogue only; listed here before in research/oldest/scan_2026-09-23/france_england_mss.md",
+   "prior_art": "catalogue only; listed here before in research/oldest/scan_2026-09-23/france_england_mss.md Vetting 27 Dec 2026, not settled: The signs are real and unread in what was opened, but the main modern description of the book was not seen; the name Ieremias is worth testing. Still to check: Constantinides and Browning 1993, pp. 173-176: does it read the signs, or name an owner Ieremias?",
    "needs_archive_scan": "no",
    "access_note": "open images on Digital Bodleian",
    "decode_ids": [],
@@ -87919,7 +87903,7 @@
      "href": "https://images.lib.cam.ac.uk/iiif/MS-TS-AS-00148-00187-000-00001.jp2/full/!2000,2600/0/default.jpg"
     }
    ],
-   "prior_art": "PGP description only; repository and PGP texts searched, no explanation found",
+   "prior_art": "PGP description only; repository and PGP texts searched, no explanation found Vetting 27 Dec 2026, not settled: With all six numbers there is no word; makarim needs the blotted 40 dropped, and the picture does not settle that. Still to check: A reader of Judaeo-Arabic hands on one point: is the blotted fourth number cancelled? Nothing else is open.",
    "ark": "",
    "scored": "sweep"
   },
@@ -87962,7 +87946,7 @@
      "href": "https://images.lib.cam.ac.uk/iiif/MS-TS-NS-00297-00311-000-00002.jp2/full/!2000,2600/0/default.jpg"
     }
    ],
-   "prior_art": "PGP: \"Small fragment - needs examination\"; nothing in the repository",
+   "prior_art": "PGP: \"Small fragment - needs examination\"; nothing in the repository Vetting 27 Dec 2026, not settled: An unnamed script laid out as sums; ordinary accounts are the better explanation, but no specialist has said so. Still to check: Someone who reads zimam numerals and Indian merchant hands should name the script.",
    "ark": "",
    "scored": "sweep"
   },
@@ -88003,7 +87987,38 @@
    ],
    "prior_art": "PGP description only; nothing in the repository",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting": {
+    "date": "2026-12-27",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "scan",
+     "where": "Cambridge image MS-TS-AS-00178-00057, both sides, strings enlarged",
+     "extent": "10 strings, about 55-60 Hebrew letters, one partly under a stain and a hole",
+     "cipher": "Strings that make no words, but each stands where an amount belongs, with sum strokes."
+    },
+    "prior_art": {
+     "decode": "DECODE keyword Geniza, 27 Dec 2026: no records.",
+     "tomokiyo": "Tomokiyo's unsolved.htm (last changed 29 Nov 2026; copy saved 26 Dec 2026) searched for the shelfmark, place and object: no hit.",
+     "lasry": "Lasry's GL.htm (last changed 23 Oct 2026; copy saved 26 Dec 2026) searched for the shelfmark, place and object: no hit.",
+     "edition": "None. PGP 36888 (opened): 'Accounts in Judaeo-Arabic', late Mamluk or early Ottoman.",
+     "literature": "Search extracts show late Geniza accounts using Hebrew letter numerals beside coin names; none opened."
+    },
+    "key_check": "Ordinary Hebrew letter numerals, ayin as the sign of the main coin.",
+    "duplicates": "Shelfmark or place searched in the ledgers, targets and sweeps: only this lead and its sweep.",
+    "searches": [
+     {
+      "query": "Ottoman Egypt Judaeo-Arabic account Hebrew letter numerals ayin currency sharifi nisf fidda",
+      "result": "other late accounts with letter numerals; no page on the ayin sign"
+     },
+     {
+      "query": "PGP record 36888 (opened)",
+      "result": "no bibliography"
+     }
+    ],
+    "verdict": "not_cipher",
+    "closed": "The sums work with ordinary Hebrew letter numerals in the main coin, so it is a plain account."
+   }
   },
   {
    "id": 12849,
@@ -88018,8 +88033,8 @@
    "needs_archive_scan": "yes",
    "place": "Mount Athos, Iviron",
    "period": "1497-1559",
-   "year": 1518,
-   "date": "25 January 1518",
+   "year": 1618,
+   "date": "25 January 1618 (year 7126; Lambros printed 1518 by a slip)",
    "title": "Maximus the Confessor, ascetic discourse: scribe's note in changed letters that Lambros could not read",
    "shelfmark": "Athos, Iviron 496 (Lambros 4616), no. 17, at the end",
    "folio_note": "29 letters printed by Lambros after the word \"written\": gzphregôganêgz . grchxret'nzou in his Greek letters",
@@ -88039,7 +88054,38 @@
    "access_note": "printed page free; manuscript images not found online",
    "ark": "",
    "access": "archive",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting": {
+    "date": "2026-12-27",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "transcription",
+     "where": "Lambros, Catalogue of the Greek Manuscripts on Mount Athos II (1900), p. 157, page image; leaf not online",
+     "extent": "30 letters: νεζραφ (6) γζφρεγωγανηγζ (13) γρχξρετνζου (11). The lead's 29 is a miscount, and its 'after the word written' is wrong: the 'word' νεζραφ is cipher too",
+     "cipher": "Lambros prints it with '(= ;)', i.e. he could not read it"
+    },
+    "prior_art": {
+     "decode": "DECODE keywords Iviron and Athos, 27 Dec 2026: no records.",
+     "tomokiyo": "Tomokiyo's unsolved.htm (last changed 29 Nov 2026; copy saved 26 Dec 2026) searched for the shelfmark, place and object: no hit.",
+     "lasry": "Lasry's GL.htm (last changed 23 Oct 2026; copy saved 26 Dec 2026) searched for the shelfmark, place and object: no hit.",
+     "edition": "Lambros p. 157; his printed date (=1518) is a slip: year 7126, 25 January, is 1618. The next-door note (no. 16) is year 7129 = 1621, and he dates the book '17th, 16th century' (p. 156), the 16th presumably from this slip.",
+     "literature": "No earlier reading found. Lambros's corrections in vol. II known only from the sweep's note; his separate article on Byzantine cryptography not opened."
+    },
+    "key_check": "Every letter is moved twelve places in the 24-letter alphabet (alpha = nu, beta = xi ... mu = omega); the same table writes and reads.",
+    "duplicates": "Shelfmark or place searched in the ledgers, targets and sweeps: only this lead and its sweep.",
+    "searches": [
+     {
+      "query": "Iviron 496 Lambros 4616 Arsenios hieromonk cryptography",
+      "result": "nothing on this note"
+     },
+     {
+      "query": "Greek scribe cipher shift by half the alphabet Arsenios Iviron 1618 Beroia",
+      "result": "nothing"
+     }
+    ],
+    "verdict": "read",
+    "closed": "A shift of twelve places gives the scribe's name, title and home town, and the same name stands in the other note of the book."
+   }
   },
   {
    "id": 12850,
@@ -88071,7 +88117,7 @@
      "href": "https://archive.org/details/catalogueofgreek0002spyr/page/n452"
     }
    ],
-   "prior_art": "open (27 Dec 2026: repository only)",
+   "prior_art": "open (27 Dec 2026: repository only) Vetting 27 Dec 2026, not settled: The text has never been printed as far as found, and the works on this scribe and codex were not opened. Still to check: An image of f. 156v, and Politis-Politi 1994 and Karanasios-Kolia 2011, which describe the scribe or the book.",
    "access_note": "manuscript images not found online",
    "ark": "",
    "access": "archive",
@@ -88107,7 +88153,7 @@
      "href": "https://archive.org/details/bub_gb_tjsAAAAAYAAJ"
     }
    ],
-   "prior_art": "open (27 Dec 2026: repository, one web search)",
+   "prior_art": "open (27 Dec 2026: repository, one web search) Vetting 27 Dec 2026, not settled: The cataloguer only guessed at cipher, and one look at the film would probably settle it. Still to check: One look at the first exposures of gr. 739 on the Library of Congress microfilm (a person in a browser), then a Syriac or Arabic reader.",
    "access_note": "as for Sinai gr. 97",
    "ark": "",
    "access": "archive",
@@ -88347,7 +88393,46 @@
    "needs_archive_scan": "partly",
    "access_note": "Drawings in Wegeli 1904 (archive.org) and Wagner et al. 2009 (open access). Several blades are lost or known only from old drawings",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting": {
+    "date": "2026-12-27",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "facsimile",
+     "where": "Zeitschrift für historische Waffenkunde 3 (1903-05), Wegeli, p. 268 seen as page image on archive.org (zeitschriftfurhi3190unse, n295: figs 43-46, small examples); pp. 263-269 in OCR text only. The other blades were not checked against an image: the letters in the sweep table come from editions",
+     "extent": "1,223 letters on 44 blades by the sweep's count, not recounted",
+     "cipher": "Nothing presents the strings as cipher. Repeated groups (SCS, SDX, DIC, NED, NSD) between crosses. Tentative expansions exist for the groups; no accepted reading of a whole long blade"
+    },
+    "prior_art": {
+     "decode": "DECODE keyword sword, 27 Dec 2026: no records.",
+     "tomokiyo": "Tomokiyo's unsolved.htm (last changed 29 Nov 2026; copy saved 26 Dec 2026) searched for the shelfmark, place and object: no hit.",
+     "lasry": "Lasry's GL.htm (last changed 23 Oct 2026; copy saved 26 Dec 2026) searched for the shelfmark, place and object: no hit.",
+     "edition": "Wegeli 1904, read in OCR: calls them initials, very probably of Bible verses or variants of them, sorts them into NED, DIC and other groups, and on p. 268 thinks rather of an invocation with free choice of words; declines to expand them",
+     "literature": "Wagner et al. 2009 (known here from the repository's notes and a search extract; host closed): religious invocations, probably to Christ, in DIC, SDX and INNOMINEDOMINI groups, not readable with certainty. Swiss National Museum blog 2021 (read through a page summary): such strings are abbreviated invocations. Marek 2014 on Benedictus blades and Psalm 143 (search result only). Not opened: Drboglav 1984 (annales.info gave a TLS error), Głosek 1973, Głosek-Kajzer 1977"
+    },
+    "key_check": "No key can exist if these are word initials and copied formulas",
+    "duplicates": "Shelfmark or place searched in the ledgers, targets and sweeps: only this lead and its sweep.",
+    "searches": [
+     {
+      "query": "medieval sword inscriptions DIC NED SDX new study 2023-2025 (English, extended)",
+      "result": "no newer study and no accepted reading"
+     },
+     {
+      "query": "Schwertinschriften NED DIC SDX Deutung (German)",
+      "result": "Winter on Witham (2016, revised 2026), Marek, Lewis 2021 on Szczerbiec; nothing on the group"
+     },
+     {
+      "query": "napisy na głowniach mieczy, Głosek (Polish)",
+      "result": "Głosek 1973 cited, no readings online"
+     },
+     {
+      "query": "svärd inskrift Fyrisån Karlstad tydning (Swedish)",
+      "result": "only Wagner et al. 2009 and its 2013 sequel"
+     }
+    ],
+    "verdict": "not_cipher",
+    "closed": "Forty-four objects are not one ciphertext, and the literature explains the letters as abbreviated, often corrupted invocations. Honest form: no catalogue entry; keep the table as a research corpus linked from witham1250 and alphen1200. A single blade could be a lead of its own only after its letters are checked on a photograph, and it would then be an abbreviation puzzle, not a cipher"
+   }
   },
   {
    "id": 12857,
@@ -88387,7 +88472,7 @@
     }
    ],
    "seen": "image",
-   "prior_art": "known.py: nothing. DECODE search \"bell\" and \"Glocke\": nothing. Extended web search 27 Dec 2026 (Swedish): no reading. Åmark 1960 not checked",
+   "prior_art": "known.py: nothing. DECODE search \"bell\" and \"Glocke\": nothing. Extended web search 27 Dec 2026 (Swedish): no reading. Åmark 1960 not checked Vetting 27 Dec 2026, not settled: INRI and probably Maria stand in it, so it looks like pious pieces set by a poor speller rather than a cipher, but the standard work was not opened Still to check: Åmark, Sveriges medeltida kyrkklockor (1960), under Hammar, and a photograph or rubbing of the band",
    "needs_archive_scan": "partly",
    "access_note": "Drawing online; a photograph of the band was not found",
    "ark": "",
@@ -88435,7 +88520,7 @@
     }
    ],
    "seen": "image",
-   "prior_art": "known.py: nothing. DECODE search \"bell\" and \"Glocke\": nothing. Extended web search 27 Dec 2026 (Swedish): no reading. Åmark 1960 not checked",
+   "prior_art": "known.py: nothing. DECODE search \"bell\" and \"Glocke\": nothing. Extended web search 27 Dec 2026 (Swedish): no reading. Åmark 1960 not checked Vetting 27 Dec 2026, not settled: Most likely Maria plus an alphabet starting at b, a known type of bell text, but two key works were not opened and half of line 1 is unexplained Still to check: Åmark 1960 under Kräcklinge; Köster's catalogue of ABC bells (1979); a photograph of the band",
    "needs_archive_scan": "partly",
    "access_note": "Drawing online; a photograph of the band was not found",
    "ark": "",
@@ -88475,7 +88560,7 @@
     }
    ],
    "seen": "image",
-   "prior_art": "known.py: nothing. DECODE search \"Soehlde\" and \"Glocke\": nothing. Extended web search 27 Dec 2026: no reading",
+   "prior_art": "known.py: nothing. DECODE search \"Soehlde\" and \"Glocke\": nothing. Extended web search 27 Dec 2026: no reading Vetting 27 Dec 2026, not settled: It holds the word Maria and pieces in alphabetical order, so it may be ornament or part-alphabet, but the edition's commentary was not read Still to check: The commentary of Deutsche Inschriften 88 no. 14 in print, and Poettgen 2003/04",
    "needs_archive_scan": "no",
    "access_note": "Plate online at archive.org (page image n262). The bell is gone",
    "ark": "",
@@ -88511,7 +88596,7 @@
     }
    ],
    "seen": "catalogue",
-   "prior_art": "known.py: nothing. DECODE search \"Glocke\": nothing. Extended web search 27 Dec 2026: no reading; catalogue wording known from search results only",
+   "prior_art": "known.py: nothing. DECODE search \"Glocke\": nothing. Extended web search 27 Dec 2026: no reading; catalogue wording known from search results only Vetting 27 Dec 2026, not settled: Nobody in this project has seen the letters Still to check: The letters themselves (DI 63 no. 9 in print) and the village chronicle, pp. 129 f.",
    "needs_archive_scan": "yes",
    "access_note": "Printed volume, or a person opening the page",
    "ark": "",
@@ -88556,7 +88641,34 @@
    "needs_archive_scan": "partly",
    "access_note": "Photographs of the front online, not examined for the letters",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting": {
+    "date": "2026-12-27",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "transcription",
+     "where": "Untermann 2014, p. 175, as quoted in the lead; the book was not opened here and no photograph of the letters was viewed",
+     "extent": "38 letters",
+     "cipher": "Glazed letter bricks on the outer archivolt; no reading beside them"
+    },
+    "prior_art": {
+     "decode": "DECODE keyword Toruń, 27 Dec 2026: no records.",
+     "tomokiyo": "Tomokiyo's unsolved.htm (last changed 29 Nov 2026; copy saved 26 Dec 2026) searched for the shelfmark, place and object: no hit.",
+     "lasry": "Lasry's GL.htm (last changed 23 Oct 2026; copy saved 26 Dec 2026) searched for the shelfmark, place and object: no hit.",
+     "edition": "Untermann 2014 (through the lead): not interpretable, probably reset in disorder",
+     "literature": "medievalheritage.eu, St James, read: the outer archivolt has letter plaques that do not form an inscription; it is believed that they were made for the chancel frieze and that only unneeded pieces were used on the portal. Polish Wikipedia, read: gives the text of the outer chancel frieze"
+    },
+    "key_check": "Not applicable",
+    "duplicates": "Shelfmark or place searched in the ledgers, targets and sweeps: only this lead and its sweep.",
+    "searches": [
+     {
+      "query": "Toruń kościół św. Jakuba portal zachodni płytki z literami interpretacja (Polish, extended)",
+      "result": "the same explanation: surplus plaques of the chancel frieze"
+     }
+    ],
+    "verdict": "not_cipher",
+    "closed": "Left-over letter bricks of the chancel frieze: the common letters are all missing and the rare ones are over-represented"
+   }
   },
   {
    "id": 12862,
@@ -88592,7 +88704,7 @@
     }
    ],
    "seen": "catalogue",
-   "prior_art": "known.py: nothing. Extended web search 27 Dec 2026: no reading",
+   "prior_art": "known.py: nothing. Extended web search 27 Dec 2026: no reading Vetting 27 Dec 2026, not settled: No alphabet, no prayer; the only scholarly description opened calls it jumbled letters. Nothing shows that it was meant as a message Still to check: A photograph of the bell itself (the strip is a drawing of 1899) and Köster 1979 or a modern Czech bell catalogue",
    "needs_archive_scan": "no",
    "access_note": "Photograph 2,091 x 106 pixels on Commons, not opened here (the image host had answered 429)",
    "ark": "",
@@ -88632,7 +88744,34 @@
    "needs_archive_scan": "no",
    "access_note": "Transcription in the open-access thesis",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting": {
+    "date": "2026-12-27",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "transcription",
+     "where": "Podlaha 1908, Stříbro district, p. 145 (not 143-144), page image on archive.org, soupispamatekhi30cesk n180; Fouňová 2020 pp. 118-119 in text",
+     "extent": "47 letters",
+     "cipher": "Podlaha calls it enigmatic; no explanation beside it"
+    },
+    "prior_art": {
+     "decode": "DECODE keyword Kozolupy, 27 Dec 2026: no records.",
+     "tomokiyo": "Tomokiyo's unsolved.htm (last changed 29 Nov 2026; copy saved 26 Dec 2026) searched for the shelfmark, place and object: no hit.",
+     "lasry": "Lasry's GL.htm (last changed 23 Oct 2026; copy saved 26 Dec 2026) searched for the shelfmark, place and object: no hit.",
+     "edition": "Podlaha 1908 is the older print of the same letters: shy + krkmy, bell, vyhoms + yrap, bell, zxomtsrhponmikyigxedrba + mairma, bell; dated 15th c. The sign between d and b may be a printed c rather than r, which would fit the alphabet better",
+     "literature": "Battenfeld (Hesse, 14th c.) has a backwards alphabet on a bell too: +ZXVT SRQPO NMLK ICH..E(?)DCBA (local web article, read through a page summary). So the type is known. Köster, Alphabet-Inschriften auf Glocken, with a catalogue of European ABC bells 12th-18th c. (in: Schützeichel, Studien zur deutschen Literatur des Mittelalters, Bonn 1979, pp. 371-422): not opened, found through search results; the sweep did not have it. Chvátal and Krčmář 2006, p. 143, not opened"
+    },
+    "key_check": "Not applicable",
+    "duplicates": "Shelfmark or place searched in the ledgers, targets and sweeps: only this lead and its sweep.",
+    "searches": [
+     {
+      "query": "enigmatické nápisy zvony abeceda Kozolupy (Czech, extended)",
+      "result": "nobody found who names the alphabet"
+     }
+    ],
+    "verdict": "not_cipher",
+    "closed": "The long group is an alphabet written backwards beside IHS and probably Maria: a protective alphabet bell, not a message"
+   }
   },
   {
    "id": 12864,
@@ -88664,7 +88803,7 @@
     }
    ],
    "seen": "catalogue",
-   "prior_art": "known.py: nothing. Podlaha 1912 not checked",
+   "prior_art": "known.py: nothing. Podlaha 1912 not checked Vetting 27 Dec 2026, not settled: Known only from one incomplete transcription, whose author thinks the letters are random Still to check: Podlaha 1912, p. 263, and a photograph: the transcription has gaps and has not been checked",
    "needs_archive_scan": "partly",
    "access_note": "Transcription in the open-access thesis",
    "ark": "",
@@ -88701,7 +88840,7 @@
      "href": "https://archive.org/details/cataloguegnr341901fran"
     }
    ],
-   "prior_art": "kk.py search of catalogue and leads: no hit; DECODE and the literature on the Vaticinia de summis pontificibus not searched",
+   "prior_art": "kk.py search of catalogue and leads: no hit; DECODE and the literature on the Vaticinia de summis pontificibus not searched Vetting 27 Dec 2026, not settled: The leaves are photographed but could not be opened today, so neither the signs nor a key beside them has been checked. Still to check: The images in Initiale (codex 1289), opened by a person; then Millet 2002.",
    "access_note": "no free scan found; not searched beyond the catalogue",
    "ark": "",
    "access": "archive",
@@ -88752,42 +88891,6 @@
    "vetting_note": "Drawing seen in Nordby 2018 (Lønnruner, Oslo thesis, open PDF on arild-hauge.com), fig. 36 (21 signs; 24 or more in 1886). Nordby, section 6.2.3, gives no reading, and Palumbo 2011 found bind-rune parts but no words. Not opened: Barnes, The Runic Inscriptions of the Isle of Man (Runroen 22, 2019), the edition that covers it, and its review by Larsson in NOWELE 75 (2022). (research/vetting_2026-12-27_oldest/vetting.json)"
   },
   {
-   "id": 12867,
-   "counted": true,
-   "correspondents": "Unknown carver",
-   "language": "Old Norse (expected)",
-   "region": "Scandinavia",
-   "period": "unknown",
-   "importance": 3,
-   "seen": "image",
-   "source": "Runes, ogham and eastern sweep (Dec 2026)",
-   "needs_archive_scan": "no",
-   "access_note": "Drawing in Nordby 2018 (open PDF).",
-   "year": 1190,
-   "date": "after about 1180",
-   "title": "Borgund stave church V (N 352): 'Read these runes rightly', then 13 runes that make no words",
-   "place": "Borgund, Laerdal, Norway",
-   "shelfmark": "N 352, Borgund stave church, west gallery",
-   "folio_note": "26 runes: rathretthurunar, then uhblintnsloat. Rune 21 has been read s, e and n.",
-   "cls": "B",
-   "status": "Unread. Olsen's 'blind is the owl's food' (NIyR IV) is rejected by Nordby as arbitrary; no later reading found.",
-   "why": "The carver tells the reader to interpret the runes, then writes 13 clear ordinary runes without sense.",
-   "solvability": 2,
-   "difficulty": 4,
-   "score_note": "Tried here: 15 shifts in two rune orders, reversed alphabet, swapped aetts, columnar and rail readings, forwards and backwards. Best result (reverse, shift 10) is matched by 15% of shuffled controls, so nothing found.",
-   "verify": "Check NIyR IV pp. 151-152 for rune 21 and try transposition with a dictionary of short Old Norse phrases.",
-   "links": [
-    {
-     "label": "Nordby 2018, p. 354 (drawing and discussion)",
-     "href": "https://www.arild-hauge.com/PDF/Lonnruner-Kryptografi_i_runeinnskrifter_fra_vikingtid_og_middelalder-K.Jonas_Nordby.pdf#page=354"
-    }
-   ],
-   "prior_art": "open (checked 27 Dec 2026: Nordby 2018 pp. 80 and 354, two web searches, DECODE and known.py no hits)",
-   "ark": "",
-   "scored": "sweep",
-   "vetting_note": "Open but for one check: Tomokiyo's pages and Lasry's key list (GL.htm) must be read for a Borgund rune inscription, and that host answered 503 to ClaudeBot. NIyR IV pp. 151-152 is known only as quoted by Nordby. The complete block is in research/vetting_2026-12-27_oldest/open_pending.json; add the result of the check there, then apply and promote. (research/vetting_2026-12-27_oldest/vetting.json)"
-  },
-  {
    "id": 12868,
    "counted": true,
    "correspondents": "Unknown carver",
@@ -88830,50 +88933,6 @@
    "ark": "",
    "scored": "sweep",
    "vetting_note": "Drawing seen in Nordby 2018 (Lønnruner, Oslo thesis, open PDF on arild-hauge.com), p. 294: about 45 equal signs in counted groups. Stoklund (1993) thought of a cipher system, but a tally fits as well (both halves have 20 signs). Not opened: Imer, Peasants and Prayers (2017), p. 253, the current edition. (research/vetting_2026-12-27_oldest/vetting.json)"
-  },
-  {
-   "id": 12869,
-   "counted": true,
-   "correspondents": "Unknown carver",
-   "language": "Old Norse (expected)",
-   "region": "Scandinavia",
-   "period": "unknown",
-   "importance": 2,
-   "seen": "image",
-   "source": "Runes, ogham and eastern sweep (Dec 2026)",
-   "needs_archive_scan": "no",
-   "access_note": "Drawing in Nordby 2018 (open PDF).",
-   "year": 1050,
-   "date": "11th century",
-   "title": "Lövsund runestone (Sö 151): five cross-shaped number signs in the epitaph",
-   "place": "Lövsund, Runtuna, Södermanland, Sweden",
-   "shelfmark": "Sö 151, Lövsund",
-   "folio_note": "Five crosses with twigs on their arms, up to 20 values, weathered. The rest of the epitaph for Sveinn is plain.",
-   "cls": "B",
-   "status": "Unread. Brate's transcription gives no words, and Nordby calls the reading fantasy.",
-   "why": "A coded part inside an otherwise readable Viking Age memorial, with a photograph and tracing in print.",
-   "solvability": 2,
-   "difficulty": 4,
-   "score_note": "Tried here on Brate's 15 pairs: all arm orders, aett orders, both directions, left and right exchanged. 85% of shuffled controls score as well. The twig counts themselves are doubtful.",
-   "verify": "New raking-light photographs or a 3D scan to fix the twig counts, then repeat the test.",
-   "links": [
-    {
-     "label": "Nordby 2018, p. 373 (drawing and discussion)",
-     "href": "https://www.arild-hauge.com/PDF/Lonnruner-Kryptografi_i_runeinnskrifter_fra_vikingtid_og_middelalder-K.Jonas_Nordby.pdf#page=373"
-    },
-    {
-     "label": "Nordby 2018, p. 375 (drawing and discussion)",
-     "href": "https://www.arild-hauge.com/PDF/Lonnruner-Kryptografi_i_runeinnskrifter_fra_vikingtid_og_middelalder-K.Jonas_Nordby.pdf#page=375"
-    },
-    {
-     "label": "Rundata, Sö 151",
-     "href": "https://rundata.info/inscription/so-151/"
-    }
-   ],
-   "prior_art": "open (checked 27 Dec 2026: Nordby 2018 pp. 373-376, web search, DECODE and known.py no hits)",
-   "ark": "",
-   "scored": "sweep",
-   "vetting_note": "Open but for one check: Tomokiyo's pages and Lasry's key list (GL.htm) must be read for the Lövsund stone, and that host answered 503 to ClaudeBot. The edition and Nordby 2018 have no accepted reading. The complete block is in research/vetting_2026-12-27_oldest/open_pending.json; add the result of the check there, then apply and promote. (research/vetting_2026-12-27_oldest/vetting.json)"
   },
   {
    "id": 12870,
@@ -89188,82 +89247,6 @@
    "vetting_note": "Edition opened (Vaestergoetlands runinskrifter, Vg 19, pp. 35-37): clear runes, no sense, and the carver may have used a cipher. The Rundata note says 'Nonsens, eventuellt loennskrift', and Nordby's 2018 catalogue of cipher runes leaves it out. Cipher is a suggestion only. Not opened: Bianchi 2010 on wordless inscriptions. (research/vetting_2026-12-27_oldest/vetting.json)"
   },
   {
-   "id": 12878,
-   "counted": true,
-   "correspondents": "Unknown carver",
-   "language": "Old Norse (expected)",
-   "region": "Scandinavia",
-   "period": "unknown",
-   "importance": 3,
-   "seen": "image",
-   "source": "Runes, ogham and eastern sweep (Dec 2026)",
-   "needs_archive_scan": "no",
-   "access_note": "Photographs of both sides in the online edition.",
-   "year": 1065,
-   "date": "about 1055-1075",
-   "title": "Sigtuna rib bone Sl 91, side B: 'Interpret!' in number runes, then isiiiuuii",
-   "place": "Sigtuna, Uppland, Sweden",
-   "shelfmark": "Sigtuna museum 63943 (Sl 91; U NOR2000;34A), side B",
-   "folio_note": "Nine runes, complete. Rune 9 may have been n, rune 2 possibly t. Side A reads rath thu, 'interpret!'.",
-   "cls": "B",
-   "status": "Unread. Gustavson (version of 2025): the text on side A points to a hidden meaning, but the systems tried gave none. Nordby 2018 agrees.",
-   "why": "The carver himself says that the runes are to be solved, and the text is complete.",
-   "solvability": 2,
-   "difficulty": 4,
-   "score_note": "Nine runes with three values. Shifts, rows and rails give nothing (66% of shuffled controls as good). Any reading would be hard to prove.",
-   "verify": "Look for the same pattern on other Sigtuna bones; test counts of strokes (1 1 3 2 2) as number runes.",
-   "links": [
-    {
-     "label": "National Heritage Board, Sl 91 (PDF)",
-     "href": "https://raa.se/app/uploads/2025/02/Sl-91-Sigtuna-Kv.-Professorn-1-0.3.pdf"
-    },
-    {
-     "label": "Nordby 2018, p. 399 (drawing and discussion)",
-     "href": "https://www.arild-hauge.com/PDF/Lonnruner-Kryptografi_i_runeinnskrifter_fra_vikingtid_og_middelalder-K.Jonas_Nordby.pdf#page=399"
-    }
-   ],
-   "prior_art": "open (checked 27 Dec 2026: the online edition of 3 Feb 2025, Nordby 2018 pp. 399-400, web search, DECODE and known.py no hits)",
-   "ark": "",
-   "scored": "sweep",
-   "vetting_note": "Open but for one check: Tomokiyo's pages and Lasry's key list (GL.htm) must be read for the Sigtuna rib bone, and that host answered 503 to ClaudeBot. The online edition of 2025 leaves it unread. The complete block is in research/vetting_2026-12-27_oldest/open_pending.json; add the result of the check there, then apply and promote. (research/vetting_2026-12-27_oldest/vetting.json)"
-  },
-  {
-   "id": 12879,
-   "counted": true,
-   "correspondents": "Unknown carver",
-   "language": "Old Norse (expected)",
-   "region": "Scandinavia",
-   "period": "unknown",
-   "importance": 2,
-   "seen": "image",
-   "source": "Runes, ogham and eastern sweep (Dec 2026)",
-   "needs_archive_scan": "no",
-   "access_note": "Edition online.",
-   "year": 1000,
-   "date": "about 980-1015",
-   "title": "Vistena runestone (Ög 63): seven short rune groups, 'a cipher whose key we do not know'",
-   "place": "Vistena, Allhelgona, Östergötland, Sweden",
-   "shelfmark": "Ög 63, Vistena",
-   "folio_note": "sath(u) + thati + tithtku + su(i)(t) x (a)(f)(h)l x Rtst x fa si. About 30 runes, several damaged.",
-   "cls": "B",
-   "status": "Unread. Brate (Östergötlands runinskrifter) calls it a cipher with an unknown key and could only guess at an epitaph; Rundata gives no translation.",
-   "why": "Ordinary runes in marked groups, and the standard edition argues for a cipher on two groups at a time.",
-   "solvability": 2,
-   "difficulty": 4,
-   "score_note": "Tried here: a free substitution of the 16 runes. No reading; 3 of 60 shuffled controls score as well. Real epitaphs of this length come back 88-100% in 11 of 12 cases (52% in one), so a plain substitution is unlikely but not excluded.",
-   "verify": "Check in Bianchi 2010 whether it is treated as wordless. Confirm the damaged runes on photographs, then try exchanges between neighbouring groups, as Brate proposed.",
-   "links": [
-    {
-     "label": "Östergötlands runinskrifter, Ög 63 (PDF)",
-     "href": "https://rundatapdfssk.blob.core.windows.net/rundatapdfs/O%CC%88g_63.pdf"
-    }
-   ],
-   "prior_art": "not settled (checked 27 Dec 2026: the edition, Rundata, one web search, DECODE and known.py no hits; Bianchi 2010 and Barnes 2019 not seen)",
-   "ark": "",
-   "scored": "sweep",
-   "vetting_note": "Open but for one check: Tomokiyo's pages and Lasry's key list (GL.htm) must be read for the Vistena stone, and that host answered 503 to ClaudeBot. The edition says the key is unknown. The complete block is in research/vetting_2026-12-27_oldest/open_pending.json; add the result of the check there, then apply and promote. (research/vetting_2026-12-27_oldest/vetting.json)"
-  },
-  {
    "id": 12880,
    "counted": true,
    "correspondents": "Unknown carver",
@@ -89462,7 +89445,46 @@
    "needs_archive_scan": "no",
    "access_note": "the image seen is Budge's printed page, not the manuscript; the 2017 book is in print, only its contents list is free",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting": {
+    "date": "2026-12-27",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "transcription",
+     "where": "Budge 1915, pp. 519-520 (printed Coptic, f. 73b), archive.org, opened; Lajtar and van der Vliet 2010, no. 91 g, pp. 271-275, opened. The manuscript, the wall and the amulet were not seen",
+     "extent": "26 numbers in Budge (one printed with a variant); presumably 26 or 27 at Qasr Ibrim; 24 at Dongola and on the amulet",
+     "cipher": "Each number is the letter sum of a holy name (isopsephy). The homily calls them names and has them written on the house. No decipherment stands beside them"
+    },
+    "prior_art": {
+     "decode": "DECODE keyword Coptic, 27 Dec 2026: no records.",
+     "tomokiyo": "Tomokiyo's unsolved.htm (last changed 29 Nov 2026; copy saved 26 Dec 2026) searched for the shelfmark, place and object: no hit.",
+     "lasry": "Lasry's GL.htm (last changed 23 Oct 2026; copy saved 26 Dec 2026) searched for the shelfmark, place and object: no hit.",
+     "edition": "Budge 1915 (text only). Qasr Ibrim: Plumley 1982 (first edition, not opened), Lajtar and van der Vliet 2010 (opened): 'most defy interpretation'; the copyists did not understand most of them either. Dongola: Mueller 2001, p. 323 fig. 1 (not opened); latest edition Lajtar and van der Vliet 2017, pp. 72-74, no. 5, fig. 16 (not opened; reference from DBMNT text 2746, opened)",
+     "literature": "Lajtar and van der Vliet, PAM 21 (2012), p. 332 n. 2, opened: of the 24 at Dongola 'only six have been identified with reasonable certainty', then seven names are listed: Adonai, Eloi, Sabaoth, Michael, Gabriel, Raphael, Ourouel, 'see Plumley 1982 and Mueller 2001'. So Mueller 2001 added no other accepted name, by the judgment of the same two editors. Their 2017 book is the only later edition I found. Also cited by DBMNT and not opened: van der Vliet 2011, pp. 555-574; Lajtar and van der Vliet 2015, pp. 112-118"
+    },
+    "key_check": "Letter sums recomputed: Adonai 866, Eloi 845, Sabaoth 1013, Michael 689, Gabriel 154, Raphael 640, Ourouel 1078, Meliton 1235, all exact. Sourothion (spelled with ou and omega) = 2439 exact but unattested in that spelling; paramyra = 723, not 724; akramata = 464, fits nothing. The two creature names stay a proposal",
+    "duplicates": "Shelfmark or place searched in the ledgers, targets and sweeps: only this lead and its sweep.",
+    "searches": [
+     {
+      "query": "Pseudo-Timothy Michael number cryptograms Qasr Ibrim Dongola Lajtar van der Vliet (English, two forms)",
+      "result": "DBMNT records and the PAM 21 article; no new identification"
+     },
+     {
+      "query": "Timothy Archangel Michael, Mueller, Dongola-Studien 2001, Zahlenkryptogramme / Engelsnamen (German)",
+      "result": "confirms the volume; article title is 'Schutzinschriften einer Grablege in Alt-Dongola'; text not online"
+     },
+     {
+      "query": "numerical cryptograms 2439 1235 Meliton living creatures",
+      "result": "nothing on these numbers"
+     },
+     {
+      "query": "Empowering the Dead in Christian Nubia review cryptograms",
+      "result": "a 2018 review in Chronique d'Egypte 93 exists; text not seen"
+     }
+    ],
+    "verdict": "partly_read",
+    "closed": "Seven of the 26 numbers are securely named in print and an eighth is guessed; whether the 2017 edition names more is not known"
+   }
   },
   {
    "id": 12884,
@@ -89497,7 +89519,42 @@
    "needs_archive_scan": "no",
    "access_note": "photograph and drawing are plate CLXXXIV of vol. I, free on archive.org",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting": {
+    "date": "2026-12-27",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "scan",
+     "where": "Photograph and drawing, Korniienko, Korpus hrafiti Sofii Kyivskoi I, p. 312, plate printed CLXXIV (the text calls it CLXXXIV), archive.org item old_rus, leaf 311",
+     "extent": "Third line: a trace of one lost letter, six letters each under its own bar (Kh K M L-or-A P F), then three larger letters K Z E under one bar: 9 letters",
+     "cipher": "Only the bars and the lack of sense; bars are the ordinary mark of abbreviations and numerals. No decipherment beside it"
+    },
+    "prior_art": {
+     "decode": "DECODE keywords Kyiv and Kiev: no records.",
+     "tomokiyo": "Tomokiyo's unsolved.htm (last changed 29 Nov 2026; copy saved 26 Dec 2026) searched for the shelfmark, place and object: no hit.",
+     "lasry": "Lasry's GL.htm (last changed 23 Oct 2026; copy saved 26 Dec 2026) searched for the shelfmark, place and object: no hit.",
+     "edition": "Korniienko, corpus I, pp. 105-108 and Excursus 2, opened as machine text: the line 'for now cannot be deciphered', but he thinks Orel and Kulyk 1996 came closest, who take the letters as a run of abbreviations. He calls it on the whole a shortened prayer formula, not necessarily Greek, and takes KZE as a word for the prince",
+     "literature": "University of Gothenburg / St Sophia online edition, inscription 110-30:477 (documentation 2024-2025), opened: repeats this view (signed Korniienko), restoration 'open at present'. The cipher readings (Vysotsky 1966, Rostislav; Yanin 1983 and Kabanets 1992, Grigorii) are rejected because they rest on misread letters; Vysotsky, Yanin, Kabanets, Orel and Kulyk and Korniienko 2008 are known to me only through the corpus. Vinogradov 2013 'graffito 11' is a different, Greek inscription. The Gippius article on graffito 9 (2022) does not mention this one. Nothing by Mikheev on it was found"
+    },
+    "key_check": "Simple lithorea gives zh t r (a or s) n z: no word. Greek numeral reversal gives u p x (o or q) k f, and p g e for KZE: no word. Letter sums 1241 or 1270: no name tested. Six different letters in a row, so Grigorii, whose r and i each come back, does not fit letter for letter",
+    "duplicates": "Shelfmark or place searched in the ledgers, targets and sweeps: only this lead and its sweep.",
+    "searches": [
+     {
+      "query": "graffito 11 St Sophia Kyiv drowned prince 1093 Gippius Mikheev cipher (Russian, two forms)",
+      "result": "Orthodox Encyclopedia article on Grigorii (opened) still quotes the Kabanets reading; nothing newer"
+     },
+     {
+      "query": "Korniienko graffito 11 third line cryptogram (Ukrainian, two forms)",
+      "result": "the Gothenburg edition, opened"
+     },
+     {
+      "query": "Orel Kulyk 1996 Greek abbreviations graffito (Ukrainian)",
+      "result": "article not found online"
+     }
+    ],
+    "verdict": "not_cipher",
+    "closed": "The current editor treats the line as a row of abbreviated prayer words under bars, not as cipher, though nobody has expanded it for certain"
+   }
   },
   {
    "id": 12885,
@@ -89532,38 +89589,7 @@
    ],
    "seen": "image",
    "source": "Slavic, Georgian and Byzantine sweep (Dec 2026)",
-   "prior_art": "open (checked 27 Dec 2026: Butskikh 2024, Turilov 2009, Taseva 2018, repository, DECODE, one web search; Turilov 2003 not seen)",
-   "needs_archive_scan": "yes",
-   "access_note": "only the redrawing in Butskikh 2024 was seen, not the leaf",
-   "ark": "",
-   "access": "archive",
-   "scored": "sweep"
-  },
-  {
-   "id": 12886,
-   "counted": true,
-   "year": 1525,
-   "date": "first half of the 16th century",
-   "title": "Novgorod service book: one line of looped letters on a blank page",
-   "correspondents": "unknown writer",
-   "place": "Novgorod (St Sophia library)",
-   "language": "Church Slavonic (presumed)",
-   "region": "Other",
-   "period": "1497-1559",
-   "shelfmark": "St Petersburg, National Library of Russia, Sof. 845 (Sluzhebnik)",
-   "folio_note": "f. 181v, one line, about 18 signs, redrawn in Butskikh 2024, no. V.30, p. 74",
-   "cls": "C",
-   "status": "Butskikh 2024 (pp. 67, 74, 344) lists it as not deciphered: letters like Cyrillic with added loops. Not on DECODE",
-   "why": "Several signs repeat (two pairs and a triple in one line), and the letters look like disguised Cyrillic",
-   "importance": 2,
-   "solvability": 2,
-   "difficulty": 4,
-   "score_note": "Very short, no context known",
-   "verify": "Get a photograph of f. 181v and the inventory entry; the note may be later than the book",
-   "links": [],
-   "seen": "image",
-   "source": "Slavic, Georgian and Byzantine sweep (Dec 2026)",
-   "prior_art": "open (checked 27 Dec 2026: Butskikh 2024, repository, DECODE; no web search made for this one)",
+   "prior_art": "open (checked 27 Dec 2026: Butskikh 2024, Turilov 2009, Taseva 2018, repository, DECODE, one web search; Turilov 2003 not seen) Vetting 27 Dec 2026, not settled: Undeciphered according to the 2024 handbook, but the one study devoted to this scribe and book has not been read Still to check: (1) Turilov 2003, pp. 165-182, in print; possibly the yadi.sk file linked at icon-art.info, bibliogr_item.php?id=1309, for a person to open. (2) A photograph of f. 387, National Library of Russia. Repository searched (catalogue.json, research/leads.json, merged.json, target folder names, target NOTES): no target folder and no catalogue entry, only this lead.",
    "needs_archive_scan": "yes",
    "access_note": "only the redrawing in Butskikh 2024 was seen, not the leaf",
    "ark": "",
@@ -89643,7 +89669,7 @@
     }
    ],
    "seen": "catalogue",
-   "prior_art": "open (checked 27 Dec 2026: repository, DECODE, one web search; later literature on Coptic book lists not opened)",
+   "prior_art": "open (checked 27 Dec 2026: repository, DECODE, one web search; later literature on Coptic book lists not opened) Vetting 27 Dec 2026, not settled: Unread by Crum, but the newest study of Coptic book lists was not opened and Crum himself thought the letters were ordinary ones distorted. Still to check: Mazy 2019 (its table of book lists), and an image of the leaf.",
    "needs_archive_scan": "yes",
    "access_note": "no image online found; BL imaging order",
    "ark": "",
@@ -89743,7 +89769,7 @@
    "shelfmark": "Cologne, P.KoelnKopt. 1 and 2; Dublin, Chester Beatty W 145; Cologny, P.Bodmer 39",
    "folio_note": "groups of Greek letters inside otherwise clear letters; count not made",
    "status": "The groups are printed in the editions of the letters; no accepted explanation (Kalvesmaki 2013 reviews the attempts). A proposal by Joest (2014) was not opened",
-   "why": "The oldest monastic letters with a letter code, discussed since Jerome",
+   "why": "The oldest monastic letters with a letter code, discussed since Jerome. Joest (2014, and a reply to critics in 2022) claims a complete solution; others dispute it.",
    "importance": 4,
    "solvability": 1,
    "difficulty": 5,
@@ -89751,7 +89777,7 @@
    "verify": "Read Joest 2014 and Kalvesmaki 2013 in full, then collate the groups across the Coptic, Greek and Latin copies",
    "links": [],
    "seen": "catalogue",
-   "prior_art": "much discussed, no accepted reading found (26 Dec 2026); Joest 2014 not opened",
+   "prior_art": "much discussed, no accepted reading found (26 Dec 2026); Joest 2014 not opened Vetting 27 Dec 2026, not settled: A complete decipherment has been in print since 2014 and is disputed; neither side has been read, so it cannot be called open Still to check: (1) Joest 2014 with his 2022 reply; (2) Kalvesmaki 2013. All in print, no free copy found. The lead's line 'no accepted explanation' should at least become 'a complete solution is claimed and disputed'. Repository searched (catalogue.json, research/leads.json, merged.json, target folder names, target NOTES): no target folder and no catalogue entry, only this lead.",
    "needs_archive_scan": "unknown",
    "access_note": "editions in print; images not looked for (Cologne is another lane's host)",
    "ark": "",
@@ -89826,7 +89852,42 @@
    "needs_archive_scan": "partly",
    "access_note": "a printed facsimile is cited in Gorskij-Nevostruev; not opened",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting": {
+    "date": "2026-12-27",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "facsimile",
+     "where": "Speranskij, Tajnopis' (1929), fig. 81 on p. 152 (the figure is on the page the lead cites)",
+     "extent": "3 lines, about 100 signs by a rough count; ligatures make an exact count unsafe",
+     "cipher": "Speranskij: secret writing that imitates Greek cursive, perhaps partly in Greek, with joined letters and Greek mixed with Russian. No key beside it"
+    },
+    "prior_art": {
+     "decode": "DECODE keywords Psalter and Zosima, 27 Dec 2026: no records.",
+     "tomokiyo": "Tomokiyo's unsolved.htm (last changed 29 Nov 2026; copy saved 26 Dec 2026) searched for the shelfmark, place and object: no hit.",
+     "lasry": "Lasry's GL.htm (last changed 23 Oct 2026; copy saved 26 Dec 2026) searched for the shelfmark, place and object: no hit.",
+     "edition": "Gorskij and Nevostruev III,1 no. 407, p. 423, with a facsimile: not opened. archive.org has III,2 (1917) and the index, not III,1; azbyka.ru refused (403).",
+     "literature": "A search extract of the same catalogue says no. 407 belonged to Solovki and first to its founder, St Zosima, which the lead does not mention."
+    },
+    "key_check": "No substitution table is needed for the parts read: they are ordinary letters in disguised shapes.",
+    "duplicates": "Shelfmark or place searched in the ledgers, targets and sweeps: only this lead and its sweep.",
+    "searches": [
+     {
+      "query": "Synodal 708 Psalter Antonij secret writing f. 122v",
+      "result": "nothing"
+     },
+     {
+      "query": "Gorskij Nevostruev 407 Psalter Antonij p. 423",
+      "result": "catalogue on azbyka.ru; extract on no. 407 and St Zosima"
+     },
+     {
+      "query": "Psalter of Zosima of Solovki, Synodal 708, scribe Antonij",
+      "result": "general articles only"
+     }
+    ],
+    "verdict": "partly_read",
+    "closed": "The name, the date and the amen are read in print; the middle is not."
+   }
   },
   {
    "id": 12894,
@@ -89861,7 +89922,34 @@
    "needs_archive_scan": "partly",
    "access_note": "printed text on archive.org; copies of the Life not looked for online",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting": {
+    "date": "2026-12-27",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "transcription",
+     "where": "Speranskij 1929, p. 152 (not 152-157), opened; Butskikh 2024, p. 243, nos. XV.58 (Trinity 603, f. 63v) and 59 (NLR Sof. 1322, f. 3), opened. Manuscripts not viewed; Butskikh says images are on the two libraries' sites",
+     "extent": "Five enciphered words after 'and wrote': fadafagzon' zakivimiarkh' pimakovo vapkeshnyi daknok' (Speranskij's text), about 45 letters",
+     "cipher": "Letters split into addends by their number values. A solution stands in print"
+    },
+    "prior_art": {
+     "decode": "DECODE keywords Glushitsa and Irinarkh, 27 Dec 2026: no records.",
+     "tomokiyo": "Tomokiyo's unsolved.htm (last changed 29 Nov 2026; copy saved 26 Dec 2026) searched for the shelfmark, place and object: no hit.",
+     "lasry": "Lasry's GL.htm (last changed 23 Oct 2026; copy saved 26 Dec 2026) searched for the shelfmark, place and object: no hit.",
+     "edition": "Life edited by Semiachko 2005 (not opened). Orthodox Encyclopedia, Dionisij of Glushitsa, opened: three copies carry the note, in which the author's name is given in cipher, 'Irinarkh diakon'",
+     "literature": "Butskikh 2024, p. 359, opened: 'diakon (?) irinarkh mnogo(?)greshnyi inok', and the same for the second copy; he credits Stroev with part of it"
+    },
+    "key_check": "Slavonic numeral sums. diakon: the letters f a d a f a g z on, with f read as theta, give d, theta+a = 10 = i, a, theta+a+g+z = 20 = k, then on: every letter used, though the first three come out of order. This removes his first question mark. irinarkh: z+a = 8 = i, k+i+v = 30 = l for r, i, m+i = 50 = n, arkh. greshnyi: v+a = 3 = g, p+k = 100 = r. inok: d+a+g = 8 = i (Nezhin copy). mnogo: final v(+a) = g, m+i = n, but the letters are not all accounted for",
+    "duplicates": "Shelfmark or place searched in the ledgers, targets and sweeps: only this lead and its sweep.",
+    "searches": [
+     {
+      "query": "Life of Dionisij of Glushitsa Irinarkh cipher Semiachko (Russian, three forms)",
+      "result": "Orthodox Encyclopedia article, opened, with the reading"
+     }
+    ],
+    "verdict": "read",
+    "closed": "Read in print: deacon Irinarkh, the many-sinned monk (Orthodox Encyclopedia for name and rank, Butskikh 2024 for the whole)"
+   }
   },
   {
    "id": 12895,
@@ -89896,7 +89984,7 @@
     }
    ],
    "seen": "image",
-   "prior_art": "no accepted reading (checked 27 Dec 2026: repository, DECODE, Deutsche Inschriften 39, three web searches; C. Freigang, La cloche comme objet visuel, De Gruyter 2026, doi 10.1515/9783689243401-012, read by the coordinator: no reading of its own, credits Schlippe 1975, p. 347 (metrical verses), and does not mention that DI 39 rejects him). Not opened: F. H. Schlippe 1975; Untermann, Lauftexte und Buchstabensalat, 2014, pp. 169-190; Poettgen",
+   "prior_art": "no accepted reading (checked 27 Dec 2026: repository, DECODE, Deutsche Inschriften 39, three web searches; C. Freigang, La cloche comme objet visuel, De Gruyter 2026, doi 10.1515/9783689243401-012, read by the coordinator: no reading of its own, credits Schlippe 1975, p. 347 (metrical verses), and does not mention that DI 39 rejects him). Not opened: F. H. Schlippe 1975; Untermann, Lauftexte und Buchstabensalat, 2014, pp. 169-190; Poettgen Vetting 27 Dec 2026, not settled: The epigraphers think no text was meant and my tests find neither alphabet nor prayer, but the two specialist studies were not opened Still to check: Schlippe 1975, pp. 340-362, and Poettgen, Kryptogramme, pp. 85-93; DI 39 checked in print",
    "needs_archive_scan": "no",
    "access_note": "Source for five bells: the printed volume DI 39 (1995), nos. 11-15. The letters were taken from its online edition in a browser before it was known that the site's robots.txt disallows ClaudeBot; do not use that site again without permission, check against the print. The other five from the 1905 print on archive.org",
    "ark": "",
@@ -89931,7 +90019,7 @@
     }
    ],
    "seen": "catalogue",
-   "prior_art": "open (checked 27 Dec 2026: repository and DECODE; later Armenian catalogues not checked)",
+   "prior_art": "open (checked 27 Dec 2026: repository and DECODE; later Armenian catalogues not checked) Vetting 27 Dec 2026, not settled: Conybeare says dirt and damage, not an unknown key, make it unreadable, and the leaf has not been seen. Still to check: An image of the leaf from the British Library, and a check of the Armenian literature.",
    "needs_archive_scan": "yes",
    "access_note": "no free images found; British Library images on order",
    "ark": "",
@@ -89971,7 +90059,7 @@
     }
    ],
    "seen": "image",
-   "prior_art": "open as far as checked (27 Dec 2026: repository, DECODE, Ruelle 1913, one web search)",
+   "prior_art": "open as far as checked (27 Dec 2026: repository, DECODE, Ruelle 1913, one web search) Vetting 27 Dec 2026, not settled: No one has read it, but it is not where Montfaucon says it is, and the letters rest on his print alone. Still to check: The line itself in the manuscript (other margins not searched), without which the printed letters cannot be trusted.",
    "needs_archive_scan": "no",
    "access_note": "free on Gallica (microfilm); images through openapi.bnf.fr",
    "ark": "",
@@ -90062,7 +90150,42 @@
    "needs_archive_scan": "no",
    "access_note": "Free on DigiVatLib.",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting": {
+    "date": "2026-12-27",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "scan",
+     "where": "DigiVatLib, Pal. gr. 312 ff. 243r-243v, enlarged",
+     "extent": "at least 8 words, not 6: six in the bowl recipe as the lead says, plus one on f. 243v line 13 (before 'sitinon', wheaten) and one on line 17, in the next recipe. Letters not all separable, about 45-50",
+     "cipher": "Key words of a Greek recipe put in Hebrew letters, right to left; no substitution. No Greek equivalent beside them"
+    },
+    "prior_art": {
+     "decode": "DECODE keyword gr. 312, 27 Dec 2026: only unrelated record numbers on the first page; the Vatican volume not seen.",
+     "tomokiyo": "Tomokiyo's unsolved.htm (last changed 29 Nov 2026; copy saved 26 Dec 2026) searched for the shelfmark, place and object: no hit.",
+     "lasry": "Lasry's GL.htm (last changed 23 Oct 2026; copy saved 26 Dec 2026) searched for the shelfmark, place and object: no hit.",
+     "edition": "No edition of this recipe found. Stevenson 1885 known from the sweep.",
+     "literature": "The scans of Delatte, La catoptromancie grecque (1932) and Anecdota Atheniensia, were searched by text layer on archive.org: neither names Pal. gr. 312. The Greek in those layers is garbled, so a parallel recipe could be missed. Pinakes 66044 opened, no mention."
+    },
+    "key_check": "Ordinary Hebrew letters for Greek sounds, some with dots for vowels. The next recipe says of itself 'this interpretation is Jewish', which explains the script.",
+    "duplicates": "Shelfmark or place searched in the ledgers, targets and sweeps: only this lead and its sweep.",
+    "searches": [
+     {
+      "query": "Pal. gr. 312 lekanomanteia Greek words in Hebrew letters",
+      "result": "nothing on the manuscript"
+     },
+     {
+      "query": "Pal. gr. 312 Delatte catoptromancie",
+      "result": "only the Pinakes record"
+     },
+     {
+      "query": "Greek magical recipe Hebrew characters to conceal words Pal. gr. 312 Bohak Marathakis",
+      "result": "nothing on the manuscript"
+     }
+    ],
+    "verdict": "not_cipher",
+    "closed": "Greek transliterated into a known script to hide key words, not enciphered; what is left is a question of reading the hand."
+   }
   }
  ]
 }
