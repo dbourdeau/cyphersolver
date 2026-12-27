@@ -53,7 +53,11 @@ The ink of 14.1.32 has faded since 1926 (the plate shows more); its back is blan
 
 ## After 1500, for another lane
 
-From Speranskij (1929): **GIM Uvarov 285** (17th c., binding leaf, fig. 82, p. 153: 9 lines, about 110 signs, about 28 sign types, clear in print; the best
+**Correction (same day): Uvarov 285 is read in print.** N. V. Butskikh, *Drevnerusskaya kriptografiya* (2024), no. V.24, pp. 73 and 344, gives the reading and credits Engovatov:
+an ownership note of the stolnik Prince Mikhaila Petrovich Boryatinskij, signed by Prince Osip Fedrovich. It is a plain letter-for-letter substitution. The solver test of 27 December had ruled that out and was wrong
+(slips in the sign copy, and a text made mostly of names), so the other negatives from that test prove nothing. Check Butskikh before working on any item below.
+
+From Speranskij (1929): **GIM Uvarov 285** (17th c., binding leaf, fig. 82, p. 153: 9 lines, about 110 signs, about 28 sign types, clear in print; thought to be the best
 target of the group); GIM Eparch. 169, f. 751v (16th c., 4 lines, fig. 83); GIM Khludov 51 (17th c., 12 lines); GIM 3491, f. 626 (16th c.); GIM 1428,
 f. 154; Zograf 94 (1653, fig. 19) and 101; Sofia NB 548 f. 74v, 488 f. 97v (1555), 459 (1559); Belgrade NB 127 (1568); Berlin slav. 22 f. 275v;
 Ljubljana 8 f. 267v; Vienna slav. 127 f. 219 (1604). Rough transcription of Uvarov 285 from the figure, sign shapes only:
