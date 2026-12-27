@@ -1,0 +1,214 @@
+{
+ "schema_version": 1,
+ "target": "cotta1453c",
+ "title": "Pietro Cotta's slip no. 353 (ASMi, Potenze sovrane, scat. 1457; catalogue 4414), a second copy of R5437 (catalogue 2403), read with his key of 1453",
+ "documents": [
+  {
+   "id": "no353",
+   "read": "read",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, Potenze sovrane, Francesco I Sforza, scatola 1457, fasc. 01.12, no. 353r",
+   "date": "undated ('data ut in litteris'); after 8 March 1453 (the key), inferred; filed among papers of 1462-63",
+   "year": 1453,
+   "country": "Italy",
+   "route": "Pietro Cotta (in Genoa, inferred) -> 'Vostra Signoria', presumably the Duke of Milan",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the slip. The same text is read in the repository from R5437 (cart. 1597 no. 137)."
+   },
+   "length": {
+    "tokens": 163,
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Portale Archivi Nazionali, unit 20555982, view 19",
+    "image_quality": "good",
+    "notes": "One AI reader (Claude Opus 5.6) who had seen the key table and one quoted sentence of R5437; first transcription hashed before any decode; settled on the image knowing the text of R5437."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "The Cotta cipher of cotta1453: homophonic alphabet, word signs, nulls, vowel-consonant syllables and names. No word division.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 60,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "sibling_key": "Cremona, Biblioteca Statale, ms. Albertoni 97, f. 48r, as in targets/cotta1453 and its outside_KubaFracek_2026-12-16/key.tsv",
+  "notes": "distinct_symbols counts the signs used on this slip."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "where": "The same text, from R5437: targets/cotta1453b/outside_KubaFracek_2026-12-16/ (issue #2553, 16 Dec 2026). No reading of no. 353 itself found.",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "published reading"
+  ],
+  "attack": "published key",
+  "human_role": "Brice Dudout set the targets and the rules; the agent transcribed, tested and wrote up. No person has checked the signs.",
+  "tools": [
+   "targets/cotta1453/verification/freeze/measure2.py",
+   "verification/copy_test.py"
+  ],
+  "models": [
+   "Claude Opus 5.6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "No. 353r transcribed with the sign names of cotta1453 and hashed with a protocol before any decode.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "key from source",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Frozen run with key_albertoni97_f48r.tsv unchanged: z 1.8, 27 of 1,000 shuffled keys at or above; pass mark 10. A miss.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "sibling key",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Post hoc: with the revised key table of issue #2552 the frozen transcription and the published sign list of R5437 decode to strings with likeness 0.858; best of 1,000 shuffled keys 0.789. Same text, 30 of 154 aligned signs being other homophones.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Doubts settled on the image knowing the text of R5437; every change listed in NOTES.md. One word differs by a sign (etsere for essere) and is counted as unread.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "method": "read with known key",
+  "method_basis": "Cotta's key of 1453, matched by Andrew Beling and revised by Jakub Frąckiewicz; both in the repository.",
+  "contribution": [
+   "transcription",
+   "catalogue correction"
+  ],
+  "fraction_read": 0.98,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "Bold words of reading_353.md: 50 of 51; e[s]sere counted as unread.",
+  "key": "not applicable",
+  "key_evidence": "The key sheet, and a second encipherment of the same text (R5437).",
+  "verification": [
+   "matched control",
+   "key confirms"
+  ],
+  "provenance": "project",
+  "notes": "The frozen test of the unchanged key table missed (27 of 1,000). The content was already published from R5437; this folder adds the second witness. docs/_validate.py not run (numpy absent).",
+  "gaps": [
+   {
+    "item": "one short clear word at the start of line 6 and the abbreviation before 'dupplicata'",
+    "blocker": "workable"
+   },
+   {
+    "item": "covering letter, which would date both copies",
+    "blocker": "workable"
+   },
+   {
+    "item": "no blind second transcription",
+    "blocker": "workable"
+   }
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-27",
+    "note": "no. 353 transcribed, tested and identified as a second copy of R5437, with Claude agents"
+   },
+   {
+    "who": "kubafracek",
+    "role": "prior solution",
+    "date": "2026-12-16",
+    "note": "revised key table and first reading of the same text from R5437",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2553",
+    "published": true
+   },
+   {
+    "who": "ajbeling",
+    "role": "key or decipherment used",
+    "date": "2026-12-14",
+    "note": "Cotta's key found in Albertoni 97 and transcribed",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2285",
+    "published": true
+   }
+  ],
+  "key_file": "../cotta1453/outside_KubaFracek_2026-12-16/key.tsv",
+  "texts": [
+   {
+    "doc": "no353",
+    "label": "No. 353: the Doge's hope of a subsidy",
+    "transcription": [
+     "transcription_353.txt"
+    ],
+    "decryption": [
+     "decryption_353.txt"
+    ],
+    "reading": [
+     "reading_353.md"
+    ],
+    "translation": [
+     "translation_en.md"
+    ],
+    "language": "it",
+    "state": "read",
+    "summary": "Cotta fears that the Doge holds out hope of a future subsidy so that the Duke will meanwhile pay him his allowance; yet he may mean well, and better late than never.",
+    "cipher_words": 51,
+    "holes": 1,
+    "read_share": 0.98,
+    "cipher_markup": "**"
+   }
+  ]
+ }
+}
