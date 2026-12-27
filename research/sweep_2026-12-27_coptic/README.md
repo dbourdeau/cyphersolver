@@ -24,7 +24,7 @@ Work that became a target is written up in its own folder; this file records the
    list of Theban cryptograms in Gorecki and Lajtar, JJP 42 (2012) 157-161. That list does not have the Louvre fragments.
 3. **Databases.** Kyprianos (magical texts): only T896 and T7016 carry the numeral cipher, both read. Papyri transcriptions (about 83,000): nothing new.
 4. **Cipher that the editor does not mention** (like Bawit no. XIII). `scripts/ocr_cipher_score.py` scores each short line of OCR as plain Coptic and as the usual cipher. In a loose setting it finds both Bawit
-   cryptograms (nos. XIII and XXXVII) among noise. In a stricter setting, which keeps no. XXXVII and loses the short no. XIII, it was run on 65 downloaded book texts: 125 lines, about 90 looked at, all noise. Short texts can be missed.
+   cryptograms (nos. XIII and XXXVII) among noise. In a stricter setting, which keeps no. XXXVII and loses the short no. XIII, it was run on 65 downloaded book texts: 125 lines, about 90 looked at, all noise. Short texts can be missed. A second batch of about 40 books (Amélineau, Wessely, Hebbelynck, Evelyn White vol. 1, *ASAE* 38-58, *ZÄS* 33 and 39, *JEA* 15 and 39) gave 58 lines, all noise.
 5. **The Morgan codices from Hamuli.** Hyvernat's photographic edition (Rome 1922) is open on the Internet Archive (`PhantoouLibrary`, 47 volumes, M566-M615 with gaps). A script picked pages with little text; these, the last pages and
    the readers' notes named in the plate indexes were looked at, about 200 pages, mostly at thumbnail size. **No unlisted cipher was found.** Full text pages were not read, so a short cipher note in a margin or between lines can have been missed.
 
@@ -42,7 +42,9 @@ Work that became a target is written up in its own folder; this file records the
 
 ## Dropped: already read by their editors, or not cipher
 
-London-Leiden verso XVII; Vienna K.O. 645; MMA 1152; P.Ryl.Copt. 379; Brooklyn 40.301; Gebel Tjauti 36-41; Crum BM 1102 verso, 669, 727, 369; Epiphanius 211, 281, 616, 701, 702; Rylands 410; Saqqara 105, 141;
+London-Leiden verso XVII; Vienna K.O. 645; MMA 1152; P.Ryl.Copt. 379; Brooklyn 40.301; Gebel Tjauti 36-41; Crum BM 669, 727;
+Crum BM 1102 verso (Crum: "perhaps a cryptogram, but not soluble by the usual systems"; it is the Greek school pangram κναξ ζβιχ θυπτης φλεγμο δρωψ, identified in *GRBS* 57 (2017) 162-190);
+Crum BM 369 (spell to bind a dog, cipher read by Erman, *ZÄS* 33 (1895) 132-135); the Pezin ostracon (read by Delattre 2023, pp. 200-203); Epiphanius 211, 281, 616, 701, 702; Rylands 410; Saqqara 105, 141;
 O.Crum 488, 489 (EA33001; Crum prints the letters, ⲉⲛⲛⲛⲟ[ and ⲙⲁⲑⲏ[), 490; O.Crum 431 (EA32792, a school list of words in alphabetical order) and 318 (EA32947, a receipt), not cipher;
 Topos of Apa Tyrannos, Darb Rayayna ("I, Shenoute", read by J. C. and D. Darnell, *Oriental Institute 1994-1995 Annual Report*, fig. 11, [archived page](https://web.archive.org/web/20080720032810/http://oi.uchicago.edu/research/pubs/ar/94-95/desert_road.html)); O.Frange 140, 484, 654, 747, 798; Paris Copte 131(1) f. 2r (Lantschoot, App. 1); Saqqara 141; BM EA33109; Qasr Ibrim 91b; Deir el-Bachit key alphabets; BKT X 28; P.Oxy. I 90; O.TT29 484; Horner's Bohairic Gospels (Thomas, Gabriel); Crum *Short Texts* 409; Vatican Borg. copt. f. 78v;
 Morgan M595 ff. 64v and 148r (the Library's [record](https://www.themorgan.org/manuscript/77466) gives both; f. 148r, dated 855, was deciphered here from the photograph before the record was seen, with the same names: Cyril the deacon and Apa Kyri his son; f. 64v is not in the online copy);
@@ -52,6 +54,9 @@ M588 f. 31v (letters in pairs and in rows of about ten: a writing exercise, *ten
 
 - **TT 367 (Paser), graffito 8**: Fathy and Magdi, *Journal of Coptic Studies* 25 (2023) 153, fig. 8. The bulletin *Christian Inscriptions from Egypt and Nubia* 11 (2023), no. 27, agrees that it may be cryptographic and says that one letter is missing from the printed text. The figure was not seen: the authors' copy at scholar.cu.edu.eg and the one on academia.edu are behind robot checks that a person has to clear.
   A search listing gives the text in an old Coptic font as "qk yopx?", perhaps ⲑⲕ ⲯⲟⲡⲭ; in the usual cipher ⲑⲕ would be ⲁⲡ. Too short and uncertain to read without the figure.
+- **Cairo CG 8224 and 8252** (Crum, *Coptic Monuments*, 1902, pp. 57, 62, [Internet Archive](https://archive.org/details/copticmonuments00crum_0)): ostraca with "cryptographic writing", no plate and no decipherment there. No later edition was searched for beyond Delattre 2023, which does not name them.
+  CG 8224 has several cipher lines, but Crum prints only two of its signs. Of the one cipher line on CG 8252 he prints three bars, ⲑ, a cross-shaped sign, three bars, then a break: with the usual key ⲉⲁⲧⲉ[ (the cross taken as ⲯ = ⲧ) or ⲉⲁϯⲉ[ (taken as plain ϯ). Too short to test. Photographs from the Cairo museum are needed; 8224 is the better lead.
+- **Koptoo** (Munich, database of the Deir el-Bachit ostraca, with cipher entries such as O. DAN kopt 103): offline for security updates since October 2026. Check when it is back.
 - Bir Umm Fawakhir 11; BL Or. 4721 (19) (Crum BM 705); Epiphanius 555; Morgan M506 f. 37r, M633 (not in the 1922 edition); BL Or. 7024 endpaper; P.Berol. 1042 verso (Crum compares it with Epiphanius 555; record 01042 of the Berlin database is another papyrus): images needed.
 - **Louvre E 6550** (7th c., Heracleopolis?): five lines in "unknown" writing, each after a cross, beside Greek subscriptions to a contract. Only the back is photographed online. It may be shorthand.
 - Bawit, MIFAO 111 (1999), p. 97, no. I, in the usual cipher (Delattre 2023, n. 18): not seen, so not known whether it is deciphered there.
