@@ -140,6 +140,12 @@
       "kind": "verification",
       "what": "Verification by Brice Dudout (issue #2523, with Claude agents; key read first, the repository transcription opened after his was saved): f. 61r ll. 1-6 and 13, 143 signs, 29 words: 139/143 signs blind (140 after a second look), 26/29 words identical, 3 spelling-level differences (wegk/wegs: U1 or U2; lantz/landz: BL2 or C0; nieder: he sees BR0 with no dot as the 2nd sign, which would make it a sixth unmarked slip n[i]eder). No key value changed. Not checked on the scan here (archiv.sachsen.de refused the session); the count stays 68/73 until the three signs are looked at again.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "verification",
+      "what": "Two signs corrected on frame 0073 enlarged (Brice Dudout, with Claude agents; rule written first): L18 W71 2nd sign TL1 to TL0, so the key gives werden (hole closed); L13 W52 2nd sign BR1 to BR0, so the key gives naeder (hole added). The other four slips are on the leaf as transcribed. Count unchanged at 68/73; no key value changed.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -173,6 +179,12 @@
         "note": "blind transcription of f. 61r ll. 1-6 and 13 (143 signs) from the Dresden scan, key applied unchanged: 139/143 signs and 26/29 words agree, the other 3 differ in spelling only; no key value changed (issue #2523, with AI agents)",
         "date": "2026-12-16",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/2523"
+      },
+      {
+        "who": "dudout",
+        "role": "verification",
+        "note": "two signs corrected on the enlarged scan (L18 werden, L13 naeder), with AI agents; count unchanged",
+        "date": "2026-12-27"
       }
     ],
     "validation": {
@@ -227,7 +239,7 @@
           "independent": false,
           "note": "Model self-review (not independent). Reads as one continuous, grammatically coherent Early New High German memorandum signed Wolff Rauchhaupt; 68 of 73 words decode verbatim from the key and 5 carry 1-to-2-letter scribal slips counted as holes."
         },
-        "note": "Entire leaf is in cipher (no clear text). Strictly counted: 68 of 73 cipher words verbatim sure (0.9315, under the 0.95 bar -> 'read in part'); 5 words with scribal slips (ko[n]ten, kauff[l]eute, [w]ol, w[e]rden, Rauc[hh]euptt) counted as holes; 1 author-crossed-out word on line 13 excluded."
+        "note": "Entire leaf is in cipher (no clear text). Strictly counted: 68 of 73 cipher words verbatim sure (0.9315, under the 0.95 bar -> 'read in part'); 5 words with scribal slips (ko[n]ten, kauff[l]eute, n[i]eder, [w]ol, Rauc[hh]euptt) counted as holes; 1 author-crossed-out word on line 13 excluded."
       }
     ],
     "key_file": "key.tsv",
@@ -238,7 +250,7 @@
     "fraction_read_source": "reading_1580.md: 68 of 73 cipher words verbatim sure (5 scribal-slip words counted as holes; 1 crossed-out word on L13 excluded)",
     "gaps": [
       {
-        "item": "Five words with scribal slips: ko[n]ten (L10), kauff[l]eute (L10), [w]ol (L15), w[e]rden (L18), Rauc[hh]euptt (L19)",
+        "item": "Five words with scribal slips: ko[n]ten (L10), kauff[l]eute (L10), n[i]eder (L13), [w]ol (L15), Rauc[hh]euptt (L19)",
         "blocker": "illegible",
         "detail": "The writer's slips (a wrong dot count, a missing bar, a sign left out); the signs are clear per the contributor, there is no second copy, and the rebuilt key does not qualify for the one-digit rule, so all five stay holes"
       },

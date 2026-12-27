@@ -183,6 +183,24 @@ Contributed by ajbeling with AI agents. Nanningh Keyser wrote from Copenhagen (1
 - **Checks.** Every passage was copied by two AI agents, the second without the first copy or the key; differences were settled on the image or a second copy. No person has checked the images. `python3 targets/beuningen1653/keyser_1652_1653/decode.py` rebuilds the decode and the counts.
 - **Counts of the folder.** 16 of 22, 133 of 156 and 249 of 250: together 398 of 428 (93.0%).
 
+## The six words with proposed values, recounted 27 Dec 2026
+
+By Brice Dudout, with AI agents. Six words of the first four letters were holes because they hold a letter value that `key.tsv` marks
+as proposed or does not have: *alliancie* and *ouverture* (2 December 1653), *waertoe, wil* and *schaersheyt* (10 May 1653),
+*alliancie* (16 January 1654). Craig Vander Galien's table of 25 December gives a direct gloss of the time for each of these values
+(4, 5, 8, 55, 57, 58, 60), found in other letters. With them the key gives the six words, with no letter supplied.
+`recount_2026-12-27/decode_glossed.py` uses the glossed values only; `output.txt` shows the words and the gloss behind each value.
+
+- **Counts.** The four letters: 16 to **22 of 22**. The folder: 22 + 133 + 249 = **404 of 428 (94.4%)**; 95% needs 407.
+- 58 and 60 rest on one gloss each (Keyser, inv. 1530 scan 15; Boreel, inv. 1832 scan 27). We did not look at the glosses again: this
+  recount trusts the supplement. The counts in the sections above are those of their dates.
+- `key.tsv`, `decode_output.txt` and the state and grade of each letter are left as they are; the state is for the maintainers.
+- **What is left:** 24 words: most are hidden in a fold of the volume; the others are a blot, two slips of the pen and the codes without a known value (see Remaining gaps).
+- **Fruin's page was not found.** We looked on archive.org on 27 December 2026 for *Brieven van Johan de Witt* I (1906), where p. 72 prints
+  the alphabet. The only item with this title (`brievenvanjohand00witt`) is Japikse's selection of 1919, which has no table; the two
+  volumes of *Werken* dated 1906 and 1907 are other works.
+
+
 ## Prior art
 
 None found by the contributor in this repository's ledger, leads or the public issues and PRs; other Van Beuningen
@@ -192,9 +210,6 @@ not searched in the review. The letter is in no catalogue entry or lead of this 
 
 ## Remaining gaps
 
-- 10 May 1653: the proposed values 4 (*schaersheyt*) and 5 (*waertoe*), and the value of 60 (*wil*) - blocker: no-key-material; the figures are clear on the full-size scan, only a gloss or a table can confirm the values
-- alliancie and ouverture: the proposed values 4, 55, 57, 58 (and 5, 20, 21 on 18 Oct) - blocker: no-key-material; each is fixed by the word it stands in, only a gloss of these groups in a sibling letter would anchor it
-- 16 January 1654, alli[a]ncie: 5 is a proposed value and 8 is not in the table - blocker: no-key-material; Fruin's table (1906, p. 72), if confirmed, gives both
 - 16 Dec qualijck: the last group 32 or 82 - blocker: illegible; 59/54 settled as 54 (issue #1907)
 - The rest of inv. 2011 and the fourth run of dots on p. 277 of the edition: any further cipher beyond the three lines was not transcribed - blocker: no-key-material; the contributor claims only the passages listed
 

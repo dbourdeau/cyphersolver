@@ -1381,6 +1381,15 @@
    ],
    "what": "The key of the supplement, with 13 word codes added from glosses of the time, applied to 19 letters of Keyser (Copenhagen) and Van Beuningen (Stockholm) of 1652-1653 (keyser_1652_1653/): 249 of 250 cipher words read, 234 from a single copy of the letter. 98 of the words have a gloss of the time in one of the copies, and the key agrees with them apart from spelling; 135 is glossed Sweden once, and 129 (the Steward) is glossed with the name Ulefelt once. 109 is open.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The passages of transcription.txt decoded again with the letter values that have a direct gloss of the time in supplement_2026-12-25/key_1653_1654.tsv: alliancie, ouverture, waertoe, wil, schaersheyt and alliancie (16 January 1654) no longer rest on a proposed value. 16 to 22 of 22 words; folder 398 to 404 of 428. The glosses were not looked at again.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -1395,8 +1404,8 @@
   "first_break": true,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Existing 4 letters (16 of 22 cipher words), 13 supplement letters in supplement_2026-12-25/ (133 of 156) and 19 letters of 1652-1653 in keyser_1652_1653/ (249 of 250): combined 398 of 428 (93.0%). 98 of the 249 have a gloss of the time.",
-  "fraction_read": 0.93,
+  "fraction_read_source": "Existing 4 letters (22 of 22 cipher words: the six words with values once marked proposed are now covered by glosses of the time, recount_2026-12-27/), 13 supplement letters in supplement_2026-12-25/ (133 of 156) and 19 letters of 1652-1653 in keyser_1652_1653/ (249 of 250): combined 404 of 428 (94.4%); 95% needs 407. 98 of the 249 have a gloss of the time.",
+  "fraction_read": 0.9439,
   "verification": ["statistical test"],
   "provenance": "contributed",
   "credits": [
@@ -1483,15 +1492,17 @@
     "role": "key corrected",
     "date": "2026-12-26",
     "note": "13 word codes added from the glosses: 97, 108, 110, 117, 128, 129, 131, 132, 133, 137, 138, 140, 163."
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-27",
+    "note": "recount of the four letters with Craig Vander Galien's glossed values (with Claude agents)",
+    "covers": "2dec1653, 10may1653, 16jan1654"
    }
   ],
   "validation": {"date": "2026-12-25", "model": "nl-modern", "file": "validation.tsv", "tokens": 714, "types": 69, "tokens_per_type": 10.35, "score": -2.809, "nulls": {"random keys": {"n": 200, "mean": -4.72, "sd": 0.166, "max": -4.333, "z": 11.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.317, "sd": 0.049, "max": -3.25, "z": 10.3, "p": 0.1429}}, "power": -2.966, "verdict": "pass", "notes": "claimed per-occurrence score -2.809; polyphony 0.0; 136 unread tokens left out; annealer on the real text from random keys reached -2.966"},
   "gaps": [
-   {
-    "item": "alliancie and ouverture: the proposed values 4, 55, 57, 58 (and 5, 20, 21 on 18 Oct)",
-    "blocker": "no-key-material",
-    "detail": "Each is fixed by the word it stands in; only a gloss of these groups in a sibling letter would anchor them."
-   },
    {
     "item": "16 Dec qualijck: the last group 32 or 82 (the second group is settled as 54, issue #1907)",
     "blocker": "illegible",
@@ -1501,16 +1512,6 @@
     "item": "The rest of the 2 Dec letter and of inv. 2011: any further cipher beyond the three lines (the print has four runs of dots) was not transcribed",
     "blocker": "no-key-material",
     "detail": "Not seen here; the contributor claims only the passages listed."
-   },
-   {
-    "item": "10 May 1653: proposed values 4 (schaersheyt) and 5 (waertoe), value of 60 (wil)",
-    "blocker": "no-key-material",
-    "detail": "Three words are probable and counted as holes: waertoe (5 = a is proposed), wil (60 is not in the table), schaersheyt (4 = a is proposed). The figures are clear on the full-size scan; only a gloss or a table can confirm the values."
-   },
-   {
-    "item": "16 January 1654, alli[a]ncie: 5 proposed, 8 not in the table",
-    "blocker": "no-key-material",
-    "detail": "Fruin's table of 1906 (p. 72, as quoted in issue #3730, not seen) gives both as a."
    },
    {
     "item": "Supplement 1653 letters: 16 fold/gutter-obscured words, 1 ink blot (uogel[BLOT]ang), 2 scribal slips (aenbiediege, rhitmr)",
@@ -1550,7 +1551,7 @@
      "date": "2026-12-05",
      "note": "The three phrases of 2 Dec build Dutch of the period (alliancie met Polen; dat Rijck; ouverture soude by Sweden) and fit the letter's subject, negotiations with Poland and the reaction in Sweden. Doubtful: the two words that contain proposed values, the u/w/v spelling of qualijck, and every value that rests on the contributor's glosses, which were not seen."
     },
-    "read_share": 0.714,
+    "read_share": 1.0,
     "summary": "Three lines of cipher on image 0058: an alliance with Poland, that kingdom, an overture that would be taken badly by Sweden; plus short comparison phrases of 18 Oct and 16 Dec 1653."
    },
    {
@@ -1564,8 +1565,8 @@
     "language": "nl",
     "summary": "A clause missing from the 1725 print (for which the will and the means are lacking) and 'shortage of money' where the print has 'affairs of Denmark'.",
     "cipher_words": 10,
-    "holes": 3,
-    "read_share": 0.7
+    "holes": 0,
+    "read_share": 1.0
    },
    {
     "doc": "9jan1654",
@@ -1598,8 +1599,8 @@
     "language": "nl",
     "state": "read in part",
     "cipher_words": 3,
-    "holes": 1,
-    "read_share": 0.667,
+    "holes": 0,
+    "read_share": 1.0,
     "summary": "He is glad that the alliance with Poland goes slowly.",
     "reading_review": {
      "grade": "A",
