@@ -210,7 +210,13 @@
    "date": "2026-12-27",
    "kind": "solver",
    "what": "work2: 102 runs with fixed scoring (frequency and repeat penalties): flexible split with Meister column rule, polyphonic (X0Y0 codes, 0 as letter), pair homophones; letter runs only, bare string, 19 cribs; exhaustive Meister coverage test (48 configs x 200 shuffles). Small margins vanish on reseeding and block-shuffled controls; no decipherment.",
-   "result": "failed"
+   "result": "failed",
+   "technique": [
+    "simulated annealing",
+    "beam/DP decoding",
+    "crib testing",
+    "exhaustive search"
+   ]
   }
  ],
  "outcome": {
