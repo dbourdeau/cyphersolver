@@ -462,6 +462,12 @@
    "kind": "verification",
    "what": "Collation of the blind copy with the first copy, group by group (verification/blind_copy_2026-12-25/collate.py, COLLATION.md): 849 places compared (169 numbers of 9919-25 plus the two stain marks), 824 same, 13 differ, 12 doubted in one copy or both, 1 missing in the blind copy (under the stain). Rule: a word is sure only if all its groups agree in both copies and neither doubts one. 13 words become holes (12 by the rule, one supplied word, *á* in *obligará á esperar* of 9919-15, found in the recount): 9919-06 13 -> 11 of 19, 9919-15 84 -> 82 of 94, 9919-25 21 -> 15 of 32, 9922-37 5 -> 3 of 6 (over the short-text floor: read in part), 11652-07 7 -> 6 of 8 (still read by the floor). The five 130 -> 117 of 159; the nine 242 -> 229 of 293 (0.782). The blind reading gives sense where the first does not in three places of 9919-25 (53 for 33 in *persecución*, 57 for 37 in *obligar*) and in *Méndez* (76 = z); recorded, the words stay holes. Key unchanged.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "Review of PR #3826 (Brice Dudout): the 12 words where the two copies differ or either doubts a figure were classed illegible, while trevino1879 classes doubtful digits awaiting the same check workable; and 9919-25 is 15 of 32 (0.47), under the 60% per-document floor of the 'read in part, open avenues' tier. Decision of the session (delegated by the maintainer): those gaps reclassed workable (a third blind copy of the 25 places, or a person on the existing scans, can settle them); the stain of 9919-25 stays illegible. With workable gaps, 229 of 293 (0.782) and one telegram under 0.60, the target meets no tier: status in progress, the write-up (page and ledger rows) withdrawn as for seggerde1540, catalogue entry 11481 restored. Figures, key and collation unchanged.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -519,9 +525,14 @@
     "detail": "The slips are on the forms. Senders' drafts or Ministry copies exist only for 9919 f. 6 and f. 15-16, and they give the words but not the numbers, so the words stay holes by the read bar. The other telegrams have no clear text in files 9919, 9920, 9922 and 11652 (all pages viewed) and the printed Archivo del General Porfirio Díaz vol. XXIX does not carry them. Unvalued: 14, 41, 52, 87 (first in the added telegrams) and 39 (already in 9919-18), 96, 84, 54."
    },
    {
-    "item": "12 words of the five added telegrams where the key-aware first copy and the blind copy of 25 Dec 2026 differ, or either doubts a figure (caballos, competente; reforzándolas; fuerzas, en, el, se, á, salte; que, acompañan; treinta), and one word supplied with no group (á in 9919-15)",
-    "blocker": "illegible",
-    "detail": "Doubtful figures on the 300 dpi Memórica scans; a person reading the scan, or the original, is needed. Not settled by an AI look after the decode (verification/blind_copy_2026-12-25/COLLATION.md)."
+    "item": "12 words of the five added telegrams where the key-aware first copy and the blind copy of 25 Dec 2026 differ, or either doubts a figure (caballos, competente; reforzándolas; fuerzas, en, el, se, á, salte; que, acompañan; treinta)",
+    "blocker": "workable",
+    "detail": "Reclassed from illegible on 27 Dec 2026 (review of PR #3826), as trevino1879 classes its doubtful digits: a third blind copy of the 25 places that differ or are doubted (verification/blind_copy_2026-12-25/COLLATION.md), made without the key, the decodes or the clear texts, or a person reading them on the existing 300 dpi Memórica scans, would settle them; nothing outside the scans is needed. Up to 12 words; 9919-25 up to 6 (15 to 21 of 32)."
+   },
+   {
+    "item": "á in 'obligará á esperar' (9919-15): one a in the cipher for the two words, a word supplied with no group",
+    "blocker": "no-key-material",
+    "detail": "The writer's omission; Naranjo's draft f. 17 reads 'obligara a esperar'."
    },
    {
     "item": "9919-25 line 1: a stain covers two or three numbers of one word",
