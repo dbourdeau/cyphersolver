@@ -72,6 +72,11 @@ Ibn Nubata's Diwan has an epigram on "al-imam al-fadil Ibn Durayhim" (`identity_
 - **The parallel is not a chance hit** (`parallel.py`): of 810,795 verses, the only stretches of three that contain three of the seven
   rarer undisputed words (فروه, ارضها, طولا, جعلت, عرضها, عتيقه, فاعجب) are this epigram, in its two copies. The four rival decrypts tested the same
   way have none.
+- **The shapes of S15 and S17 in the other ciphers** (`shapes.py`) do not help, and tell mildly against both letters: S15's shape has 46 keyed uses
+  elsewhere, none of them د (خ 1, ح 4, ك 3); S17's has 23, none of them ث (ك 6, د 2). Shape is a weak guide: the 13 undisputed signs whose
+  shapes recur put the right letter at rank 11.2 of 28 on average (14.5 by chance), and ف, ع and ج are as badly placed as د.
+- **The pun elsewhere** (`pun.py`): one other poem in the corpora joins the three ideas, a versified law text (a slave wife "inherits if she was freed"
+  in time; "if he made her *mudabbara*"). So inheritance belongs with عتق and تدبير in the law, but one poem is no statistical support for ث.
 - **No outside copy** of the verse itself in those corpora (`usage.py`), as expected of the compiler's own verse (من نظمي, f. 98v l.9).
 
 ## The verse on f. 99r is another text
