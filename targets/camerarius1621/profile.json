@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "camerarius1621",
- "title": "Ludwig Camerarius to Count Johann Albrecht of Solms, Bremen, 24 May / 3 June 1622 (not in the catalogue): a code letter transcribed from its contemporary decipherment, 94% of tokens",
+ "title": "Ludwig Camerarius to Count Johann Albrecht of Solms, Bremen, 24 May / 3 June 1622 (not in the catalogue): a code letter transcribed from its contemporary decipherment",
  "documents": [
   {
    "id": "n194",
@@ -207,7 +207,7 @@
   },
   "key_order": "alphabetical",
   "word_division": "kept",
-  "notes": "87 key entries rebuilt from glossed pairs only (n.63 of Clm 10398, a copy with the meanings written over, and the glosses of the Solms letters). Homophones: Chursachsen 552/553/554; König in Dennemarck 1683/1687; König in Böhmen 1684 and probably 1682; Erzstift 923/934. Letter numbers from n.63: d=60, r=49, o=43, s=50, t=63, e=19, n=42, d=12. Camerarius names himself in code (484)."
+  "notes": "87 key entries rebuilt from glossed pairs only (n.63 of Clm 10398, a copy with the meanings written over, and the glosses of the Solms letters). Homophones: Chursachsen 552/553/554; König in Dennemarck 1687; König in Böhmen 1683/1684 (1683 was first given as Dennemarck; corrected 27 Dec 2026); Erzstift 934 (923 is Erzbischof). Letter numbers from n.63: d=60, r=49, o=43, s=50, t=63, e=19, n=42, d=12. Camerarius names himself in code (484)."
  },
  "conditions": {
   "prior_solution": {
@@ -233,7 +233,7 @@
    "claude-opus-5-6 (Clm 10421, second decode, 23 Dec 2026); Claude agents for the first one, versions not all recorded"
   ],
   "first_date": "2026-11-02",
-  "last_date": "2026-12-23"
+  "last_date": "2026-12-27"
  },
  "solution": [
   {
@@ -379,6 +379,27 @@
    ],
    "what": "The 63 letters that two blind text readers had proposed for numbers without a value all agree with this key (best of 5,000 shuffled keys 0.889). Italian four-letter score above all 5,000 shuffled keys, z = 5.39 (bar 5). These test the letters, not the codes.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "n.194 copied again by two blind AI readers from the MDZ images (text, numbers, glosses); two further pairs read 78 crops of the same numbers in other letters of the series. Each rule hashed before the reading it governs.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "what": "Each blind reader agrees with all 16 glosses of n.194 whose value comes from another letter; best of 1,000 shuffles 7. 1686 (England) and 1687 (Denmark) come out right at 4 of 4 places.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Values corrected or settled: 923 Erzbischof (was Erzstift), 1683 König in Böhmen (was Dennemarck), 1513 Hofproceß, 2472 Reichstag, 2850 Tractation, 11 zu. Cipher words only: 86 of 91 sure, 0.945 (first reading 0.840); the rule asked for 0.95 by words and by groups, and the count by words does not reach it.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -390,9 +411,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.921,
+  "fraction_read": 0.945,
   "fraction_read_method": "measured",
-  "fraction_read_source": "n194/reading_n194.md by research/reading_audit/v10_relabel.share with the paragraph line references [01-07] ... removed: 858 words, 74 holes, 0.921 (14 Nov 2026). scripts/check_marks.py gives 796 of 844 tokens (0.943), counting a multi-word [?...] or [...] as one token.",
+  "fraction_read_source": "n194/second_reading/reading.md by v10_relabel.measure_text with cipher_markup ⟨⟩ (README, cipher words only): 91 words in the code groups, 5 holes, 86 sure, 0.945 (27 Dec 2026). By groups 59 of 62, 0.952. The first reading by the same measure: 0.840; 0.921 was its share over the whole letter with the clear text, which is now 0.978.",
   "verification": [
    "independent verification",
    "contemporary decipherment",
@@ -447,27 +468,42 @@
     "role": "solution",
     "note": "the three letters of Clm 10421 decoded with the key of lccompany and the signs of n. 59-60; proposed reading and translation, not reviewed",
     "date": "2026-12-23"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "second blind reading of n.194 and the corrected code values, by Claude agents run by Brice Dudout",
+    "date": "2026-12-27"
    }
   ],
   "texts": [
    {
     "doc": "n194",
     "label": "n.194, Bremen, 24 May / 3 June 1622, fol. 413r-416r",
-    "transcription": "n194/transcription_n194.txt",
-    "decryption": "n194/decryption_n194.txt",
-    "reading": "n194/reading_n194.md",
-    "translation": "n194/translation_n194.md",
+    "transcription": [
+     "n194/second_reading/transcription.txt",
+     "n194/transcription_n194.txt"
+    ],
+    "decryption": [
+     "n194/second_reading/decryption.txt",
+     "n194/decryption_n194.txt"
+    ],
+    "reading": "n194/second_reading/reading.md",
+    "translation": "n194/second_reading/translation.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.921,
-    "summary": "From Bremen during his mission to the Lower Saxon Circle, Camerarius reports that the Bremen diet refused the archbishop's triple levy, that imperial envoys at Lueneburg will ask the Circle for a contribution to be granted only if the Elector Palatine is restored, that Electoral Saxony quarters troops in Thuringia, that Christian IV is taken up with Osnabrueck and Verden and goes to Norway in June, and that Christian of Brunswick has raised 100,000 thalers from the Eichsfeld.",
-    "note": "Read share 0.921 by the README rule (858 words, 74 holes; 14 Nov 2026); 796 of 844 tokens (94.3%) by check_marks.py, below the 95% bar either way. Open: 1513 and 2472 (no legible gloss), [2]858 (under a pasted slip), 1682 (gloss K. i. B., King of Bohemia; earlier read as Denmark), 43 (von Dohna, doubtful), 43 clear-text words.",
+    "read_share": 0.945,
+    "summary": "From Bremen during his mission to the Lower Saxon Circle, Camerarius reports that the Bremen diet refused the archbishop's triple levy, that imperial envoys at Lueneburg will ask the Circle for a contribution to be granted only if the Elector Palatine is restored, that Electoral Saxony quarters troops in Thuringia, that Christian IV is taken up with Osnabrueck and Verden and goes to Norway in June, and that Christian of Brunswick has taken 100,000 thalers from the Eichsfeld.",
+    "note": "Second reading, 27 Dec 2026 (n194/second_reading/; by Claude agents for Brice Dudout): 86 of 91 words in the code groups are sure (0.945), 59 of 62 groups (0.952); the 95% bar is not claimed. The first reading, by WAINUT, stays in n194/: 0.840 by the same measure. Open: 672 (Creistag), twice, and 43 (Achatius von Dohna). The review below describes the first reading.",
     "reading_review": {
      "grade": "B",
      "by": "AI language-model agent (for WAINUT; a model reading, not a person), independent of the solver",
      "date": "2026-11-03",
      "note": "Mostly coherent sense. Weak places: l.3-4 '[?de] [?Morz]'; l.22-23 '[?seiner] [?Bleib] ... [?resignat]' does not parse; l.28 1513 unread; l.36 '[?...] in hoc p[unct]o'; l.72 'violentia zuerhalten', with 1682 disputed (Denmark or Bohemia); l.78-81 under the pasted slip, and 'Oberpfalz mit verlang[en]' unsure; l.83 'Herr Grosshofmeister wie auch von Dohna hinaus' has no verb and 43 is doubtful. Translation also graded B: it filled holes by interpretation ('to keep off violence', '[i.e. Solms himself]', '[go] out', '[?Imperial governor]'); these are now marked as conjectures. Decryption graded B: mechanical output, rebuilt byte-identical by check_marks.py."
-    }
+    },
+    "cipher_words": 91,
+    "holes": 5,
+    "cipher_markup": "⟨⟩"
    },
    {
     "doc": "series",
@@ -535,32 +571,20 @@
     "note": "The reading and translation are proposals that nobody else has reviewed. Counts: clm10421/redecode/counts.tsv."
    }
   ],
-  "key_file": "key.tsv",
+  "key_file": [
+   "key.tsv",
+   "n194/second_reading/key_changes.tsv"
+  ],
   "gaps": [
    {
-    "item": "1513, fol. 413r l. 28",
-    "blocker": "illegible",
-    "detail": "Gloss not legible on the microfilm; no other occurrence seen."
-   },
-   {
-    "item": "2472, fol. 413v l. 69",
-    "blocker": "illegible",
-    "detail": "Gloss not legible; alphabetical slot suggests Reichstag; marked doubtful."
-   },
-   {
-    "item": "[2]858, fol. 416r l. 82",
-    "blocker": "illegible",
-    "detail": "Left of the group under a pasted slip; gloss B. Gabor fits 2858."
-   },
-   {
-    "item": "1682, fol. 416r l. 72",
-    "blocker": "illegible",
-    "detail": "Gloss read K. i. B. (King of Bohemia) on re-examination; it is the only source for 1682; marked doubtful."
+    "item": "672, fol. 413r l. 35 and 413v l. 52",
+    "blocker": "workable",
+    "detail": "One blind reader sure of Creistag, the other in doubt; glossed Creistag on scan 822 and Convent on scan 832. A blind look by a person could settle the two glosses."
    },
    {
     "item": "43, fol. 416r l. 83",
     "blocker": "illegible",
-    "detail": "Gloss v. Dona, but 43 is o in the n.63 letter table and out of alphabetical slot; may be 143."
+    "detail": "Gloss \"Herr Ach. von Dona\", read alike by two blind readers; but 43 is the letter o elsewhere and 143 is antwort, so the number is not explained."
    },
    {
     "item": "Clear text under the pasted slip, fol. 416r ll. 78-82",
@@ -595,7 +619,7 @@
    {
     "item": "1683",
     "blocker": "workable",
-    "detail": "King of Denmark in key.tsv; the letters of Clm 10421 and a gloss there need the King of Bohemia. The glosses on Clm 10397 scans 582 and 749 should be read again."
+    "detail": "Settled on 27 Dec 2026: 21 of 31 other places are read König in Böhmen by both blind readers, none as another country. key.tsv and the decode of clm10421/ still have to be brought in line."
    }
   ]
  }
