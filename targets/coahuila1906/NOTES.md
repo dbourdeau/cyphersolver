@@ -119,7 +119,13 @@ that the *other* words fix without the word being judged; no letter supplied; on
   in that name. Haya, hasta: *h* is the only letter that fits, but random words do as well in 9% and 18% of draws, over the 5% limit
   set in advance. Farther: eight letters fit. Ahí: 81 occurs once. Words that need la, es, en, si and the like from the translator's
   English stay holes, however plain the sense.
-- **Control.** The same leave-one-out test on the groups of the frozen key returned a single letter 44 times, right 44 times.
+- **Control, and what it does not show.** The same leave-one-out test on the groups of the frozen key, with sure words only, returned a
+  single letter 44 times in 220 trials, right 44 times; 156 trials left several letters and 20 had too few words. The late values
+  (R2) were judged with sure *and probable* words as witnesses, which this control does not test.
+- **How far your and you rest on each other.** Each is a witness for the other, and all their witnesses (Bentley, haya, you, your) were
+  probable words; Bentley and haya still are. With your and you barred as witnesses for each other (tried after the result),
+  Bentley and haya still leave only *y*, but random words then do so in 4.6% (your) and 4.4% (you) of draws, just under the 5%
+  limit. The count stays 46.
 - **An error found.** T35 opens with one group 11, and our reading used it twice, for the *y* of Bentley and for a separate word
   *y*. That *y* has no group of its own. It was and stays a hole; we keep 82 as the denominator.
 
