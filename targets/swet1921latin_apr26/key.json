@@ -1,0 +1,40 @@
+{
+  "catalogue_id": 12679,
+  "target": "swet1921latin_apr26",
+  "system": "SWET-Latin (Soviet 1921 diplomatic two-digit German/French substitution + columnar transposition)",
+  "order_code": "059",
+  "novel_order": false,
+  "order_source": "Already present in Russian SWET targets/swet1921/pool.tsv (code 059, source M42-0869_02, Craig Vander Galien); first application of Order 059 to SWET-Latin (absent from targets/swet1921_latin/orders.tsv).",
+  "width": 23,
+  "payload_digits": 816,
+  "shape": "23 columns x 35..36 rows = 816 digits (11 columns of length 36, 12 columns of length 35)",
+  "block3_surplus_removals": {
+    "reason": "Block 3 (between counters 00050 and 00075, body indices 49..75) contains 27 groups instead of 25 (2 surplus groups).",
+    "dropped_body_indices_0based": [50, 55],
+    "dropped_groups": ["55195", "54107"],
+    "note": "body[54..55] is an exact adjacent duplicate (54107 54107); body[49..50] (50095 55195) is a near-duplicate correction pair for 50195. Dropping (50, 55) restores exact length 820 ending in 10000 (4 fill zeros -> 816 digits matching indicator e=816)."
+  },
+  "indicators": {
+    "opener": "79153",
+    "early": "1913959236",
+    "late": "1643665319",
+    "a_order": "059",
+    "c_length": "316 (first-digit slip for 816)",
+    "e_length": "816",
+    "b_order": "059"
+  },
+  "readout_order_0based_block_to_col": [
+    0, 19, 2, 10, 11, 14, 22, 7, 17, 12, 20, 5, 8, 13, 16, 18, 21, 3, 4, 1, 9, 15, 6
+  ],
+  "external_substitution_tables": {
+    "frozen_80_cell": "targets/swet1921_latin/key.tsv (strictly frozen, used for decryption.txt and all null controls)",
+    "extended_90_cell": "targets/swet1921_latin/extended_key.tsv (confirmed here on 27=ph x2, 30=im, 75=su)"
+  },
+  "independent_cell_confirmations": {
+    "62": {"value": "fi", "pair_index": 101, "word": "offizioese", "note": "Independent 2nd witness (targets/swet1921_latin/NOTES.md noted only 1 prior witness)"},
+    "93": {"value": "x", "pair_index": 318, "word": "Felix", "note": "Independent 2nd witness (targets/swet1921_latin/NOTES.md noted only 1 prior witness)"},
+    "27": {"value": "ph", "pair_indices": [303, 392], "words": ["telegraphische", "telegraphisch"], "note": "Confirms extended_key.tsv"},
+    "30": {"value": "im", "pair_index": 160, "word": "beschimpft", "note": "Confirms extended_key.tsv"},
+    "75": {"value": "su", "pair_index": 293, "word": "Freilassung", "note": "Confirms extended_key.tsv"}
+  }
+}

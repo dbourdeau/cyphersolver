@@ -1,0 +1,92 @@
+{
+  "catalogue_id": 12679,
+  "target": "swet1921latin_apr26",
+  "order": "059",
+  "order_source": "targets/swet1921/pool.tsv (existing Russian SWET order 059, first application to SWET-Latin)",
+  "width": 23,
+  "digits": 816,
+  "pairs": 408,
+  "dropped_surplus_body_indices": [
+    50,
+    55
+  ],
+  "dropped_surplus_groups": [
+    "55195",
+    "54107"
+  ],
+  "external_model": "lang/cache/de-modern.o4.ns.npy (order-4 German char LM, no spaces)",
+  "key_b2c": [
+    0,
+    19,
+    2,
+    10,
+    11,
+    14,
+    22,
+    7,
+    17,
+    12,
+    20,
+    5,
+    8,
+    13,
+    16,
+    18,
+    21,
+    3,
+    4,
+    1,
+    9,
+    15,
+    6
+  ],
+  "observed_scores": {
+    "frozen_80_cell": -2.244821,
+    "extended_90_cell": -2.278823,
+    "confirmed_92_cell_plus_62fi_93x": -2.324803
+  },
+  "unmapped_pairs": {
+    "frozen_80_cell": 9,
+    "extended_90_cell": 4,
+    "confirmed_92_cell_plus_62fi_93x": 2
+  },
+  "controls_basis": "frozen 80-cell targets/swet1921_latin/key.tsv against lang/cache/de-modern.o4.ns.npy",
+  "random_key_5000": {
+    "n": 5000,
+    "mean": -4.496521,
+    "std": 0.182559,
+    "max": -3.788001,
+    "exceed": 0,
+    "z": 12.33
+  },
+  "shuffled_ct_5000": {
+    "n": 5000,
+    "mean": -4.500954,
+    "std": 0.185578,
+    "max": -3.746617,
+    "exceed": 0,
+    "z": 12.16
+  },
+  "key_redeal_5000": {
+    "n": 5000,
+    "mean": -5.496168,
+    "std": 0.271608,
+    "max": -4.595351,
+    "exceed": 0,
+    "z": 11.97
+  },
+  "sa_refit_20": {
+    "n": 20,
+    "restarts_per_null": 48,
+    "steps_per_restart": 25000,
+    "mean": -3.226942,
+    "std": 0.035496,
+    "max": -3.138697,
+    "exceed": 0,
+    "z": 27.67
+  },
+  "plaintext_80": "prod.dwmidereiat?l.undihresprengunganstrebtinwelcherdieweissejustizderausnahmegerichtemitgrausonmenfangarmenderparteiihrebestenraubtunddasof?zioesewolfftelegraphenbueroihrenverhaftetenvorsitzendenalsauslaendischesgesin?lbesch?pft.wirgerurteilendasparteizerrutendevorgehenderzentraidasdiekraftdeturevolutionaerenvorhutzersetztunderhebengegendsselbedenschaerfstenprotest.momentankeineaussichtenauffrandler?freilas?ng.bitteteigra?ischemitteilungwanfeli?koenenabreisen.halteihreanwesenheithierdringendnotwendig.gleichzitiggehtaneuchmaterialab.empfangteigra?ischbestaetigen.thomas",
+  "plaintext_90": "prod.dwmidereiat?l.undihresprengunganstrebtinwelcherdieweissejustizderausnahmegerichtemitgrausonmenfangarmenderparteiihrebestenraubtunddasof?zioesewolfftelegraphenbueroihrenverhaftetenvorsitzendenalsauslaendischesgesinylbeschimpft.wirgerurteilendasparteizerrutendevorgehenderzentraidasdiekraftdeturevolutionaerenvorhutzersetztunderhebengegendsselbedenschaerfstenprotest.momentankeineaussichtenauffrandler?freilassung.bitteteigraphischemitteilungwanfeli?koenenabreisen.halteihreanwesenheithierdringendnotwendig.gleichzitiggehtaneuchmaterialab.empfangteigraphischbestaetigen.thomas",
+  "plaintext_92": "prod.dwmidereiat?l.undihresprengunganstrebtinwelcherdieweissejustizderausnahmegerichtemitgrausonmenfangarmenderparteiihrebestenraubtunddasoffizioesewolfftelegraphenbueroihrenverhaftetenvorsitzendenalsauslaendischesgesinylbeschimpft.wirgerurteilendasparteizerrutendevorgehenderzentraidasdiekraftdeturevolutionaerenvorhutzersetztunderhebengegendsselbedenschaerfstenprotest.momentankeineaussichtenauffrandler?freilassung.bitteteigraphischemitteilungwanfelixkoenenabreisen.halteihreanwesenheithierdringendnotwendig.gleichzitiggehtaneuchmaterialab.empfangteigraphischbestaetigen.thomas",
+  "elapsed_seconds": 15.38
+}
