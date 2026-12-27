@@ -1,0 +1,14 @@
+{
+  "name": "trevino1879 H2: the key of 22 Dec 2026 (key_frozen.tsv, unchanged) on two other Treviño telegrams of 1879, against the Ministry's decipherments of the time",
+  "manifest": "MANIFEST_v2.sha256",
+  "key": "key_frozen.tsv",
+  "holdout": "holdout_v2.txt",
+  "reference": "reference_v2.txt",
+  "metric": "char",
+  "threshold": 0.85,
+  "margin": 0.30,
+  "controls": 200,
+  "seed": 9925011652,
+  "result": "RESULT_v2.json",
+  "notes": "key_frozen.tsv is the file committed on 22 Dec 2026 (commit 3a56d3cb22f, in main's history), built from exp. 9924 p. 107 only; not changed. holdout_v2: every cipher group of exp. 9925 pp. 15-16 (17 April 1879) and exp. 11652 p. 33 (16 May 1879), from ../transcription_9925-15.txt and ../transcription_11652-33.txt, by a fixed rule: clear words -> '|', a group with a digit not legible -> '?'. Transcribed on 25 Dec 2026 by the agent that knew the key and had decoded the first line of p. 15 and parts of p. 16 while checking that the telegrams were in this key; the doubtful digits were marked '?' rather than settled by the key. reference_v2: the Ministry's decipherments of the time (exp. 9925 p. 17, exp. 11652 p. 35) over the cipher stretches only, as written, with the abbreviations Gral. and Gobr. written out; nothing filled in where the clerk left a blank. Found 25 Dec 2026; no remote freeze possible from this session (no push, no RFC 3161 host allowed): the order rests on the commit that holds this manifest reaching main before measure.py runs."
+}

@@ -1,0 +1,140 @@
+# result of collate.py (seggerde1540, blind copy of 25 Dec 2026)
+
+## Mapping test (unambiguous places): its unit -> our signs (count), key value of the main sign
+  S3         -> Qe=e x37   [ok]
+  S11        -> En=n x26   [ok]
+  S14        -> 9=t x17   [ok]
+  S8         -> ell=i x16   [ok]
+  S9         -> 5=s x14   [ok]
+  S10        -> 2=r x12, Hg=g x1   [ok, with differences]
+  S7         -> 4=a x12   [ok]
+  S10+S17    -> Hg=g x10, Hz=z x1   [ok, with differences]
+  S13        -> th=h x9   [ok]
+  S16        -> sig=f x9   [ok]
+  S12        -> 7=c x7   [ok]
+  S15        -> Fo=o x7   [ok]
+  S19        -> Cb=b x7   [ok]
+  S4         -> phi=m x6, beta=l x1   [ok, with differences]
+  S5         -> Kk=k x4, xi=w x2, th=h x1   [MERGE]
+  S18        -> beta=l x6   [ok]
+  S2         -> pi=d x6   [ok]
+  S20        -> 3=u x6   [ok]
+  S24        -> Delta=v x4   [ok]
+  (built from the places not next to a sign one copy lacks and doubted in neither copy; S10+S22 counted as S10+S17 and S25 as S24, SIGNS.md "maybe same")
+
+## Our signs -> its units (count)
+  4      (a) -> S7 x12
+  Cb     (b) -> S19 x7
+  7      (c) -> S12 x7
+  pi     (d) -> S2 x6
+  Qe     (e) -> S3 x37
+  sig    (f) -> S16 x9
+  Hg     (g) -> S10+S17 x10, S10 x1
+  th     (h) -> S13 x9, S5 x1
+  ell    (i) -> S8 x16
+  Kk     (k) -> S5 x4
+  beta   (l) -> S18 x6, S4 x1
+  phi    (m) -> S4 x6
+  En     (n) -> S11 x26
+  Fo     (o) -> S15 x7
+  2      (r) -> S10 x12
+  5      (s) -> S9 x14
+  9      (t) -> S14 x17
+  3      (u) -> S20 x6
+  Delta  (v) -> S24 x4
+  xi     (w) -> S5 x2
+  Hz     (z) -> S10+S17 x1
+
+## Its signs with no sign of ours (extra in the blind copy)
+  R11 46/7 S19
+
+## Not signs (dropped): S1 and S23
+  M1 35/13 S1
+  M1 35/13 S23
+  M1 35/13 S23
+  M1 35/13 S23
+  M2 35/14 S23
+  M2 35/14 S23
+  R11 46/7 S23
+  R14 46/11 S23
+
+## Words
+  R11 widerabgreiffung   first count: read; key on the blind copy: (w/h/k)iderabgreiffung hole  <- becomes a hole
+        sign 1 (xi=w): S5 merges xi=w/th=h/Kk=k
+        sign 6 (4=a): S7 next to a sign one copy lacks
+        sign 7 (Cb=b): S19 next to a sign one copy lacks
+  R11 bur[g]er           first count: hole; key on the blind copy: burger               hole
+        sign 4: first copy 2=r, blind S10+S17=g (the look after the decode: Hg=g)
+        sign 4 (2=r): blind S10 S22 with "?" (doubted)
+        sign 6 (2=r): blind S10 with "?" (doubted)
+  R12 sie                first count: read; key on the blind copy: sie                  SURE
+  R12 holen              first count: read; key on the blind copy: (w/h/k)omen          hole  <- becomes a hole
+        sign 1 (th=h): S5 merges xi=w/th=h/Kk=k
+        sign 3: first copy beta=l, blind S4=m
+  R12 gar                first count: read; key on the blind copy: rar                  hole  <- becomes a hole
+        sign 1: first copy Hg=g, blind S10=r
+  R12 wenig              first count: read; key on the blind copy: (w/h/k)enig          hole  <- becomes a hole
+        sign 1 (xi=w): S5 merges xi=w/th=h/Kk=k
+  R12 vor                first count: read; key on the blind copy: vor                  SURE
+  R12 die                first count: read; key on the blind copy: die                  SURE
+  R12 stat               first count: read; key on the blind copy: stat                 SURE
+  R13 im                 first count: read; key on the blind copy: im                   SURE
+  R13 furstentumb        first count: read; key on the blind copy: furstentsmb          hole  <- becomes a hole
+        sign 9: first copy 3=u, blind S9=s
+        sign 9 (3=u): blind S9/S20 with "?" (doubted)
+  R13 betretten          first count: read; key on the blind copy: betretten            hole  <- becomes a hole
+        sign 1 (Cb=b): blind S19/S8 with "?" (doubted)
+  R14 ire                first count: read; key on the blind copy: ire                  SURE
+  R14 knecht             first count: read; key on the blind copy: (w/h/k)necht         hole  <- becomes a hole
+        sign 1 (Kk=k): S5 merges xi=w/th=h/Kk=k
+  R14 vberfeld           first count: read; key on the blind copy: vberfeld             hole  <- becomes a hole
+        sign 1 (Delta=v): blind S25 with "?" (doubted)
+  R15 darinnen           first count: read; key on the blind copy: darinnen             SURE
+  R15 bleiben            first count: read; key on the blind copy: bleiben              SURE
+  R16 vmbligenden        first count: read; key on the blind copy: vmbligenden          SURE
+  R16 stetten            first count: read; key on the blind copy: stetten              hole  <- becomes a hole
+        sign 3 (Qe=e): blind S3 with "?" (doubted)
+  R16 vf                 first count: read; key on the blind copy: vf                   SURE
+  R16 kuntschafft        first count: read; key on the blind copy: (w/h/k)untschafft    hole  <- becomes a hole
+        sign 1 (Kk=k): S5 merges xi=w/th=h/Kk=k
+  R16 zerung             first count: read; key on the blind copy: gerung               hole  <- becomes a hole
+        sign 1: first copy Hz=z, blind S10+S17=g
+  R17 gebhart            first count: read; key on the blind copy: gebhart              SURE
+  R17 schencken          first count: read; key on the blind copy: schenc(w/h/k)en      hole  <- becomes a hole
+        sign 7 (Kk=k): S5 merges xi=w/th=h/Kk=k
+  R18 von                first count: read; key on the blind copy: von                  SURE
+  R18 monnichhausen      first count: read; key on the blind copy: monnichhausen        SURE
+  R18 amelongsen         first count: read; key on the blind copy: amelongsen           SURE
+  R19 [J]ost             first count: hole; key on the blind copy: iost                 hole
+        sign 1: first copy Cb=b, blind S8=i (the look after the decode: ell=i)
+        sign 1: blind S8=i, as the look; but SIGNS.md puts S8 "maybe same" as the label of the first copy's Cb=b
+  M1  dem                first count: read; key on the blind copy: dem                  SURE
+  M1  kaiser             first count: read; key on the blind copy: (w/h/k)aiser         hole  <- becomes a hole
+        sign 1 (Kk=k): S5 merges xi=w/th=h/Kk=k
+  M1  [n]icht            first count: hole; key on the blind copy: nicht                hole
+        sign 1: first copy 7=c, blind S11=n
+  M1  so                 first count: read; key on the blind copy: so                   SURE
+  M1  hefftig            first count: read; key on the blind copy: hefftig              SURE
+  M2  a[n][g]elegen      first count: hole; key on the blind copy: angelegen            hole
+        sign 2: first copy 7=c, blind S11=n (the look after the decode: En=n)
+        sign 3: first copy Hz=z, blind S10+S17=g (the look after the decode: Hg=g)
+        sign 2: blind S11=n, as the look; but SIGNS.md puts S11 "maybe same" as the label of the first copy's 7=c
+  M2  als                first count: read; key on the blind copy: als                  SURE
+  M2  seine              first count: read; key on the blind copy: seine                SURE
+  M2  aig[en]            first count: hole; key on the blind copy: aigne                hole
+        sign 5: first copy 9=t, blind S3=e
+  M2  sachen             first count: read; key on the blind copy: sachen               SURE
+
+## Places
+  compared: 236
+  agree: 213
+  differ: 10
+  doubted: 6
+  merged: 7
+  ambiguous: 2
+  missing: 0
+  maybe_same_at_issue: 2
+
+## Counts of the covered runs (R11-R19, M1-M2)
+  July: 28 words; read in the first count 26; sure after the collation 14
+  May: 10 words; read in the first count 7; sure after the collation 6

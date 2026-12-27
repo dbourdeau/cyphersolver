@@ -1,0 +1,3 @@
+# Treviño to the Secretary of War, Monterrey, 17 April 1879 (exp. 9925, PDF pp. 15-16)
+
+As I reported yesterday, a band of rebels has appeared in the State of Durango, and although I have the watch over La Laguna in hand, it would still be advisable to garrison the capital of that State with a cavalry corps. The most suitable to march at once is the 6th, which is at San Luis, since I cannot dispose of another: the 1st (?) [one group not read] is on the Bravo line and the ninth is dismounted at Saltillo, where I am doing what I can to mount it. I report this to you for whatever you think fit. G. Treviño.

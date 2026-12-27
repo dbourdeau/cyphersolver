@@ -2,4 +2,4 @@
 
 ⟦ ⟧ cipher, { } word restored by sense, [...] not read.
 
-Hónrome comunicar a Ud que ⟦se {incorporo} un oficial {veintiuno} {tropa}⟧ sin novedad. Teniente
+Hónrome comunicar a Ud que ⟦se incorporo un oficial {veintiuno} tropa⟧ sin novedad. Teniente
