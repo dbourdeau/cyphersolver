@@ -46,3 +46,23 @@ The two visibly repeated upright-and-chevron pairs at the end of row 3 impose a 
 There are zero such substrings in each spelling tested (ceroficon or cerosicon, dei or di). All sixteen ordered combinations of two copies were also checked. When their spellings differ there are zero matches. When identical, only the entire two-copy text is a match, leaving nothing for the other signs. This rules out a continuous copy of the ordinary lines under those assumptions, including fixed syllabic expansions. A semantic clue, variable abbreviation or nonphonetic mark would require independent evidence.
 
 Bischoff's handwritten notes identify Greek material on later leaves of the same manuscript. These entries concern the grammatical text and supply no sign-by-sign reading for folio 1r. [Bischoff's manuscript notes](https://www.mgh-bibliothek.de/digilib/h/h001460_21_8.pdf)
+
+## The alphabet of Vienna 2223 and Karlsruhe 340 tried (26 December 2026)
+
+The mixed alphabet to which Bischoff tentatively assigned these lines now has labelled values: in Vienna, Cod. 2223 the signs stand for the known opening words of five sections, and Karlsruhe 340, p. 110 reads with them (`targets/karlsruhe340/`, `key.tsv`). This replaces the statement above that no sign has a labelled value. **The three Munich lines do not read with it.**
+
+Compared from Bischoff's drawing only; the scan was not opened again. Like shapes: triangle = d; chevron = l or x; mirrored bowl = o, r or i; bowl = n, s, t, u, c or d; angular S = s, t, u, c or d; fork = r or u. The box, the angled sign with foot, the tall curl, the K, the plain upright, the pi and the long hook have no counterpart.
+
+`python research/clm6411/check_vienna_alphabet.py` (15 seconds) looks for whole-word Latin stretches in 3.8 million letters (`la-gutenberg`), both directions, one value per sign:
+
+| Test | Row 1 | Row 2 | Row 3 | All three together |
+|---|---|---|---|---|
+| values as found | 8 | 2 | 0 | 0 |
+| 20 shuffled alphabets, median | 3 | 4 | 0 | 0 |
+
+* The true alphabet does no better than shuffled ones.
+* The word test is weak: only 55% of real 8-letter stretches and 32% of 10-letter ones, taken from text kept back, are in the list. A zero for the three rows together therefore proves little.
+* Row 3 is the strong part. With chevron = l or x and fork = r or u, no word boundaries required, left to right, there are 2 places in the 3.8 million letters: *(e)x humili l...* and a Roman numeral. Right to left there are 6. So the values of chevron and fork from Vienna are very unlikely to hold here together, if row 3 is Latin with one value per sign.
+* This does not test a use of the same alphabets with other values, several values for one shape, lost signs at the right edge, or a language other than Latin.
+
+Idea, not a reading: row 3 looks like plain Greek capitals, Λ Π Υ Κ Ι Λ Ι Λ. If the scribe wrote A without its bar, *apu(d) kilia* would echo *dei cella* in the note below (Greek *kellion*, cell). It needs the chevron to be both A and L, which cannot be proved from eight signs, and rows 1 and 2 give nothing in the same way.
