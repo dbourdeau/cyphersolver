@@ -1,0 +1,126 @@
+{
+  "catalogue_id": 9170,
+  "target": "swet1921no544",
+  "order": "076",
+  "absent_from_pool_tsv": true,
+  "prior_published_in_targets": [
+    "targets/kopp1921no313",
+    "targets/lutovinov1921no191"
+  ],
+  "width": 21,
+  "digits": 556,
+  "pairs": 278,
+  "pairs_mapped": 273,
+  "external_model": "targets/swet1921/dvp.u32.gz + key.tsv + contacts.tsv",
+  "key_b2c": [
+    0,
+    13,
+    15,
+    6,
+    17,
+    8,
+    11,
+    12,
+    2,
+    10,
+    5,
+    16,
+    4,
+    19,
+    20,
+    3,
+    9,
+    14,
+    1,
+    7,
+    18
+  ],
+  "controls_basis": "scan-direct CAW-WBH I.301.8.660/1 p. 93 (deduplicated verbatim 5-group repeat, short 6106->6?106, missing group ????? at 00075+15; zero sense edits)",
+  "primary_9170_ru_dvp": {
+    "score_all_278_pairs": 1.022951,
+    "score_mapped_273_pairs": 1.041686,
+    "improving_2opt_swaps": "0/210",
+    "random_key_5000": {
+      "n": 5000,
+      "mean": -1.778375,
+      "std": 0.120601,
+      "max": -1.341908,
+      "exceed": 0,
+      "z": 23.23
+    },
+    "shuffled_ct_5000": {
+      "n": 5000,
+      "mean": -1.776968,
+      "std": 0.11806,
+      "max": -1.319739,
+      "exceed": 0,
+      "z": 23.72
+    },
+    "sa_refit_20": {
+      "restarts_per_null": 48,
+      "steps_per_restart": 25000,
+      "n": 20,
+      "mean": -0.916057,
+      "std": 0.032882,
+      "max": -0.852641,
+      "exceed": 0,
+      "z": 58.97
+    }
+  },
+  "blind_confirmation_9079": {
+    "catalogue_id": 9079,
+    "dispatch": "Funkspruch Nr. 313 (29 April 1921, Berlin -> Moscow, Chernyak -> Kobetsky)",
+    "source": "CAW-WBH I.301.8.660/4 pp. 46-47 (oranchak transcript)",
+    "digits": 420,
+    "pairs": 210,
+    "pairs_mapped": 210,
+    "score": 0.70153,
+    "improving_2opt_swaps": "0/210",
+    "random_key_5000": {
+      "n": 5000,
+      "mean": -1.932468,
+      "std": 0.142378,
+      "max": -1.429142,
+      "exceed": 0,
+      "z": 18.5
+    },
+    "shuffled_ct_5000": {
+      "n": 5000,
+      "mean": -1.918796,
+      "std": 0.136609,
+      "max": -1.441454,
+      "exceed": 0,
+      "z": 19.18
+    }
+  },
+  "blind_confirmation_6486": {
+    "catalogue_id": 6486,
+    "dispatch": "Funkspruch Nr. 191 (10 May 1921, Moscow -> Berlin, Lutovinov — 'Viking' spy warning)",
+    "source": "CAW-WBH I.301.8.660/4 p. 127 (oranchak transcript)",
+    "digits": 128,
+    "pairs": 64,
+    "pairs_mapped": 64,
+    "score": 1.045962,
+    "improving_2opt_swaps": "0/210",
+    "random_key_5000": {
+      "n": 5000,
+      "mean": -1.79144,
+      "std": 0.248934,
+      "max": -0.886145,
+      "exceed": 0,
+      "z": 11.4
+    },
+    "shuffled_ct_5000": {
+      "n": 5000,
+      "mean": -1.813584,
+      "std": 0.245499,
+      "max": -0.911693,
+      "exceed": 0,
+      "z": 11.65
+    }
+  },
+  "plaintext_9170_ru": "лежавы\"копия\"якубовичу\"нашедвачетыремаяномердевятьнольдевятьишифдовкадвашестьмаянр.стосемнадцатьтиреанаоснованиипереговоровс\"красиным\"в\"берлине\"ипоследующеиперепивокимыотказалимеховщикампоездк?\"москву\"указа?чтомехабудут?родаватьсязаграниц?инааукциона?ичтопредварительныиосмотрвроссииизлишенибопробныепартиинашихмеховужеприбываютгерманию.последолгихпереговороввгарамеховваикисамиотказалисьпоездки.продслед",
+  "plaintext_9079_ru": "кобецкому.тьшстодевять.товарищапофамилиилаоспчеинезнаю.еслионтождественстоварищемпоехавшимв\"москвутпо\"моксембургскому\"паспорлиутоявсвоевремяотправилпереданныимнеконвертближаишимкурьером.черняк.абзацпередаитевнаркомпрос\"штернбергу\"чкатов.\"уманскии\"прибудетвмосквуприблизительнодесятогомая.",
+  "plaintext_6486_ru": "полученыдостоверныесведения\"викинг\"вашсотрущенихонезаслуживаетдоверия.немедленноустранитеегоотдел.",
+  "elapsed_seconds": 12.64
+}

@@ -1,0 +1,219 @@
+{
+ "schema_version": 1,
+ "target": "swet1921no544",
+ "title": "SWET radiogram no. 544, Yuri Lutovinov (Berlin) to Georgy Chicherin, Andrei Lezhava, and Ignaty Yakubovich (Moscow), 8 June 1921 (catalogue 9170)",
+ "documents": [
+  {
+   "id": "9170",
+   "country": "Soviet Russia",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Polish relay header, German service heading, and Lutovinov closing signature in clear; no decipherment on the intercept sheet."
+   },
+   "read": "read in part",
+   "date": "1921-06-08",
+   "year": 1921,
+   "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660 part 1, PDF p. 93 (forwarding docket L 328)",
+   "route": "Yuri Lutovinov (Berlin, via Nauen) -> Georgy Chicherin / Andrei Lezhava / copy Ignaty Yakubovich (Moscow)",
+   "places": {
+    "from": "Berlin",
+    "to": "Moscow"
+   },
+   "pages": 1,
+   "length": {
+    "tokens": 556,
+    "distinct": 10,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "Independent scan-direct visual verification on native JPEG scan (2647x1816) extracted from CAW-WBH I.301.8.660 part 1, PDF p. 93, cross-checked against tr_9170.txt.",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "Verified directly against zoomed native crops of CAW-WBH I.301.8.660/1 p. 93 with zero sense edits. Preserves verbatim all 125 typed tokens including the 4-char group L03g10 '6106' (padded conservatively to '6?106' in replay.py) and the verbatim 5-group repeat spanning L05g7-L06g4 (deduplicated mechanically to restore the exact 25-group block between 00050 and 00075); restores the counter-proved missing group between 00075 and 00100 conservatively as '?????' at 00075+15."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "transposition"
+  ],
+  "summary": "Soviet 1921 SWET cipher: 21-column transposition Order 076 (absent from pool.tsv, catalogue.tsv, and orders.tsv; previously published in merged sibling targets targets/kopp1921no313 and targets/lutovinov1921no191) over the frozen two-figure Russian table (targets/swet1921/key.tsv).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 100,
+  "key_order": "not applicable",
+  "word_division": "none",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "sibling_key": "targets/swet1921/key.tsv (frozen Russian SWET 90-cell dinome table, unchanged); 21-column Order 076 (absent from pool.tsv/orders.tsv) was previously published in merged sibling targets targets/kopp1921no313 (#9079) and targets/lutovinov1921no191 (#6486) (agp1p7, PR #3095, 22 Dec 2026) and was independently recovered ciphertext-only here on virgin #9170."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Catalogue #9170 is open in catalogue.json and was explicitly listed as 'not read' on David Oranchak's Dec 21, 2026 blog page (doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/), which misattributed its order to 'new 063 (9091)'. Sibling messages #9079 and #6486 using the same 21-column Order 076 were previously solved on that blog (oranchak, 21 Dec 2026) and merged in Cyphersolver as targets/kopp1921no313 and targets/lutovinov1921no191 (agp1p7, PR #3095, 22 Dec 2026)."
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Selected virgin target #9170, directed visual scan-direct audit of CAW-WBH I.301.8.660/1 p. 93, mechanical alignment of the 5-group repeat / 4-char group / missing group, ciphertext-only recovery of 21-column Order 076 (matching targets/kopp1921no313), cross-checks on #9079 and #6486, and package review (João Costa, joaocpst-code).",
+  "models": [
+   "Antigravity (Gemini Neon)"
+  ],
+  "tools": [
+   "replay.py",
+   "control.py"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "Visually verified all 125 typed tokens directly on zoomed native crops of CAW-WBH I.301.8.660/1 p. 93 with zero sense edits, confirming indicators a=b=076 and c=e=556 (4 fill zeros in 00000), deduplicating the verbatim 5-group repeat (L05g12-L06g4), padding short L03g10 '6106' conservatively to '6?106', and restoring the counter-proved missing group between 00075 and 00100 as '?????' at 00075+15.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "solver",
+   "what": "Independently recovered the 21-column SWET Order 076 ciphertext-only via Numba simulated annealing against frozen targets/swet1921/key.tsv and dvp.u32.gz (0/210 improving 2-opt swaps; element-for-element match to Order 076 in merged targets/kopp1921no313 and targets/lutovinov1921no191), producing a coherent 61/71 verbatim Russian reading (273/278 pairs mapped).",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "what": "Zero-leakage external Russian DVP controls on unmodified scan-direct #9170 (556 digits / 278 pairs): observed +1.022951 (+1.041686 over 273 mapped pairs), 0/210 improving 2-opt; Ctrl 1a 0/5,000 random w=21 orders z=+23.23; Ctrl 1b 0/5,000 shuffled CTs z=+23.72; Ctrl 2 0/20 SA refits (48x25,000) z=+58.97 (max -0.852641).",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "Cross-checked Order 076 on both sibling intercepts: Catalogue #9079 (targets/kopp1921no313, 420 digits, 210/210 mapped, DVP +0.701530, 0/210 2-opt, z=+18.50/+19.18) and Catalogue #6486 (targets/lutovinov1921no191, 128 digits, 64/64 mapped, 'Viking' warning, DVP +1.045962, 0/210 2-opt, z=+11.40/+11.65).",
+   "result": "worked",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "first_break": true,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "First decipherment of virgin Catalogue #9170 (open in catalogue.json; listed 'not read' on Oranchak's Dec 21 page), independently recovering 21-column SWET Order 076 ciphertext-only with frozen targets/swet1921/key.tsv (matching Order 076 previously published in merged targets/kopp1921no313 and targets/lutovinov1921no191 by agp1p7, PR #3095), verified scan-direct on CAW-WBH I.301.8.660/1 p. 93 and cross-checked on #9079 and #6486.",
+  "key_file": "key.json",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "provenance": "contributed",
+  "fraction_read": 0.859,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decryption.txt and reading.md: 61/71 Russian cipher words stand whole verbatim (85.92%, 10 holes: 5 from unknown placeholders L03g10 6?106 + missing group ????? at 00075+15, 4 from cleanly typed 1-digit wire slips, and 1 from 'лежавы' counted conservatively); 273/278 pairs mapped (98.20%).",
+  "gaps": [
+   {
+    "item": "10 of 71 words (5 from short sheet group 6106 + counter-proved missing group between 00075 and 00100; 4 from cleanly typed 1-digit wire slips; 1 from 'лежавы')",
+    "blocker": "illegible",
+    "detail": "Verified verbatim on CAW-WBH I.301.8.660/1 p. 93; resolving the dropped digit in 6106, the single missing group in block 00075..00100, and the 4 single-digit wire slips would require a second intercept copy."
+   }
+  ],
+  "verification": [
+   "matched control",
+   "key confirms",
+   "historical consistency"
+  ],
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "date": "2026-12-14",
+    "note": "frozen Russian SWET dinome table, decimal table, contacts, and DVP language model in targets/swet1921 used unchanged"
+   },
+   {
+    "who": "agp1p7",
+    "role": "key or decipherment used",
+    "date": "2026-12-22",
+    "note": "prior publication of 21-column SWET Order 076 in merged sibling targets targets/kopp1921no313 (#9079) and targets/lutovinov1921no191 (#6486) (PR #3095); independently recovered and matched element-for-element here on virgin #9170"
+   },
+   {
+    "who": "oranchak",
+    "role": "pointer",
+    "date": "2026-12-21",
+    "source": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/",
+    "note": "Dec 21, 2026 SWET page listed #9170 as 'not read' (misattributing it to new 063) while solving sibling Order 076 messages #9079 and #6486; hosted sibling transcripts used for out-of-sample cross-checks"
+   },
+   {
+    "who": "caw-wbh",
+    "role": "pointer",
+    "note": "Polish Cipher Bureau archival scan I.301.8.660/1 p. 93"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "catalogue entry 9170"
+   },
+   {
+    "who": "joaocpst-code",
+    "role": "solution",
+    "date": "2026-12-27",
+    "note": "first decipherment of virgin Catalogue #9170 (first_break: true), independent ciphertext-only recovery of 21-column Order 076 (matching targets/kopp1921no313), scan-direct audit of 660/1 p. 93, Russian reading, English translation, and external controls, with Antigravity (Gemini Neon)"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "9170",
+    "label": "Berlin to Moscow, Funkspruch Nr. 544 (8 June 1921, Lutovinov to Chicherin/Lezhava/Yakubovich)",
+    "state": "read in part",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation_en.txt",
+    "language": "ru",
+    "cipher_words": 71,
+    "holes": 10,
+    "read_share": 0.859,
+    "clear_markup": "⟨⟩",
+    "note": "61/71 Russian cipher words stand whole verbatim (85.92%, 10 holes); 273/278 pairs mapped (98.20%) under 21-column Order 076.",
+    "summary": "Yuri Lutovinov reports from Berlin to Deputy Foreign Trade Commissar Andrei Lezhava (copy to Ignaty Yakubovich, routed via Chicherin) that, following talks with Leonid Krasin in Berlin and wires of 24 and 26 May, Moscow refused entry visas to foreign fur merchants because Soviet furs will be sold abroad and at international auctions with trial consignments already arriving in Germany; after lengthy negotiations, the merchants themselves abandoned the trip.",
+    "reading_review": {
+     "grade": "A",
+     "by": "João Costa (joaocpst-code) assisted by Antigravity (Gemini Neon)",
+     "reader_kind": "person assisted by model",
+     "independent": false,
+     "date": "2026-12-27",
+     "note": "Coherent Soviet diplomatic/foreign-trade Russian prose throughout; 61/71 (85.92%) whole words verbatim, 273/278 dinomes mapped, verified on CAW-WBH I.301.8.660/1 p. 93, and cross-checked on sibling Order 076 intercepts #9079 and #6486."
+    }
+   }
+  ]
+ }
+}

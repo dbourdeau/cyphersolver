@@ -1,0 +1,52 @@
+{
+  "target": "swet1921no544",
+  "catalogue_id": 9170,
+  "cipher_system": "Soviet 1921 SWET (Russian dinome substitution + columnar transposition)",
+  "transposition_order_code": "076",
+  "absent_from_pool_tsv": true,
+  "prior_published_in_targets": [
+    "targets/kopp1921no313",
+    "targets/lutovinov1921no191"
+  ],
+  "width": 21,
+  "order_0based_box_readout": [0, 13, 15, 6, 17, 8, 11, 12, 2, 10, 5, 16, 4, 19, 20, 3, 9, 14, 1, 7, 18],
+  "order_1based_box_readout": [1, 14, 16, 7, 18, 9, 12, 13, 3, 11, 6, 17, 5, 20, 21, 4, 10, 15, 2, 8, 19],
+  "indicators": {
+    "opener_group": "80462",
+    "early_10digits": "1511600096",
+    "a_order": "076",
+    "c_length": "556",
+    "late_10digits": "2531619176",
+    "e_length": "556",
+    "b_order": "076",
+    "trailing_fill_zeros": 4,
+    "final_padded_group": "00000"
+  },
+  "mechanical_alignment": {
+    "dedup_5group_repeat": "Dropped duplicate 2nd occurrence L05g12-L06g4 (00177 83300 20408 12801 23815) of L05g7-g11 (00177 87300 20408 12801 23815), restoring exact 25-group block between 00050 and 00075 (keeping either copy yields identical decoded text and DVP score).",
+    "short_group_placeholder": "L03g10 verbatim 4-char token '6106' padded conservatively to '6?106' (no digit invented from sense).",
+    "missing_group_placeholder": "Inserted one 5-digit unknown placeholder '?????' at 00075+15 (after L09g2 76004, before L09g3 76315) to restore the counter-proved missing 25th group between 00075 and 00100."
+  },
+  "substitution_table": {
+    "source": "targets/swet1921/key.tsv (frozen Russian SWET 90-cell dinome table, unchanged)",
+    "pairs_total": 278,
+    "pairs_mapped": 273,
+    "pairs_unmapped_from_placeholders": 5
+  },
+  "companion_cross_checks": [
+    {
+      "catalogue_id": 9079,
+      "merged_target": "targets/kopp1921no313",
+      "dispatch": "Funkspruch Nr. 313 (29 April 1921, Berlin -> Moscow, Chernyak -> Kobetsky)",
+      "payload_digits": 420,
+      "pairs_mapped": "210/210"
+    },
+    {
+      "catalogue_id": 6486,
+      "merged_target": "targets/lutovinov1921no191",
+      "dispatch": "Funkspruch Nr. 191 (10 May 1921, Moscow -> Berlin, 'Viking' spy warning)",
+      "payload_digits": 128,
+      "pairs_mapped": "64/64"
+    }
+  ]
+}
