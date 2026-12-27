@@ -1,0 +1,235 @@
+{
+ "schema_version": 1,
+ "target": "swet1921latin_no381",
+ "title": "SWET-Latin radiogram no. 381, Maxim Litvinov (Moscow, relaying Zinoviev and Radek) to Viktor Kopp (Berlin, for Thomas, Adolf Hoffmann, and Ernst Daeumig), 27 July 1921 (catalogue 11247)",
+ "documents": [
+  {
+   "id": "11247",
+   "country": "Soviet Russia",
+   "language": "German",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "French/German/Polish routing header and Litwinow signature in clear; no decipherment on the sheets."
+   },
+   "read": "read in part",
+   "date": "1921-07-27",
+   "year": 1921,
+   "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 1, PDF pp. 129-130 (ff. 221-222, Nr. 381, Moscou 483 W137)",
+   "route": "Maxim Litvinov (Moscow, relaying Grigory Zinoviev and Karl Radek) -> Viktor Kopp (Berlin, for Jakob Reich 'Thomas', Adolf Hoffmann, and Ernst Daeumig)",
+   "places": {
+    "from": "Moscow",
+    "to": "Berlin"
+   },
+   "pages": 2,
+   "length": {
+    "tokens": 115,
+    "distinct": 115,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200704063402id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=129",
+    "corrections": 1,
+    "image_quality": "good",
+    "notes": "All 115 handwritten pencil groups visually verified directly on high-resolution crops of CAW-WBH I.301.8.660/1 pp. 129-130 (correcting L05 g1 57624 -> scan-visible 54624, preserving overwritten L04 g3 17?19 as '?' and garbled counters 00060/00900 verbatim)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "transposition"
+  ],
+  "summary": "SWET-Latin cipher of 1921: frozen two-figure Latin table (targets/swet1921_latin/key.tsv, 80-cell; extended_key.tsv, 90-cell, unchanged), followed by 26-column columnar transposition Order 011 from targets/swet1921/pool.tsv (first application of Order 011 to SWET-Latin; absent from targets/swet1921_latin/orders.tsv).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 100,
+  "key_order": "not applicable",
+  "word_division": "none",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "sibling_key": "targets/swet1921_latin/{key.tsv, extended_key.tsv} and Order 011 from targets/swet1921/pool.tsv (previously used only on Russian SWET)"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "David Oranchak's 21 Dec 2026 SWET page (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen) explicitly marked #11247 as 'not read' (attempted under Russian SWET); no prior decipherment or GitHub PR exists."
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "João Costa (joaocpst-code) directed target selection, CAW-WBH pp. 129-130 scan verification, historical identification (Zinoviev, Radek, Jakob Reich 'Thomas', Adolf Hoffmann, Ernst Daeumig, August 1921 Jena KPD Parteitag), and validation; Antigravity (Gemini Neon) identified the all-odd SWET-Latin opener, aligned the garbled counters and 7-group loss, applied frozen Order 011 with zero degrees of freedom, and ran zero-leakage controls.",
+  "models": [
+   "Antigravity (Gemini Neon)"
+  ],
+  "tools": [
+   "replay.py",
+   "control.py"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "Visually verified all 115 handwritten pencil groups on high-resolution crops of CAW-WBH I.301.8.660/1 pp. 129-130 (confirming all-odd SWET-Latin opener 79133, garbled counters 00060/00900, 7-group loss between 00060 and 00075, and scan-direct fix L05 g1 54624 restoring 'kopie').",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "solver",
+   "what": "Applied frozen 26-column Order 011 (targets/swet1921/pool.tsv, zero DOF) and frozen 80-cell SWET-Latin table (targets/swet1921_latin/key.tsv) after masking the counter-proved 7-group loss at offset 16, yielding coherent German (237/281 pairs mapped 80c; 241/281 90c).",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "what": "Zero-leakage external controls on #11247 (de-modern.o4.ns.npy, frozen 80-cell): Ctrl 1a 0/5,000 random keys (z=+4.31), Ctrl 1b 0/5,000 shuffled CTs (z=+4.30), Ctrl 1c 0/5,000 key redeals (z=+6.70); 90-cell Ctrl 1a/1b/1c all 0/5,000 (z=+6.07/+6.17/+7.30).",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "first_break": true,
+  "method": "read with known key",
+  "method_basis": "First decipherment of Catalogue #11247 (marked 'not read' on Oranchak's Dec 21 page) and first application of frozen 26-column Order 011 (targets/swet1921/pool.tsv) to the frozen SWET-Latin table (targets/swet1921_latin/key.tsv) with zero degrees of freedom.",
+  "key_file": "order_011.txt",
+  "contribution": [
+   "transcription",
+   "sender or date identified"
+  ],
+  "provenance": "contributed",
+  "fraction_read": 0.311475,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decryption.txt and reading.md: 19/61 German words stand whole verbatim (31.15%, 42 holes, predominantly from the 7 missing transmission groups between 00060 and 00075); 237/281 (84.34%) dinomes mapped under frozen 80-cell key.tsv and 241/281 (85.77%) under extended_key.tsv.",
+  "gaps": [
+   {
+    "item": "42 of 61 words affected by the 7-group transmission loss and single-digit slips",
+    "blocker": "illegible",
+    "detail": "Seven 5-digit groups (35 digits) are absent from the 00060..00075 counter interval on the sole CAW-WBH intercept (18 groups instead of 25), creating 35 masked '?' dinomes spread across the 26-column read-off."
+   }
+  ],
+  "verification": [
+   "matched control",
+   "statistical test",
+   "key confirms",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-27",
+   "model": "Frozen external lang/cache/de-modern.o4.ns.npy on frozen 80-cell targets/swet1921_latin/key.tsv",
+   "file": "decryption.txt",
+   "tokens": 281,
+   "types": 66,
+   "tokens_per_type": 4.258,
+   "score": -3.29524,
+   "nulls": {
+    "random_key": {
+     "n": 5000,
+     "mean": -4.424863,
+     "sd": 0.262107,
+     "max": -3.481229,
+     "z": 4.31,
+     "p": 0.0
+    },
+    "shuffled_ct": {
+     "n": 5000,
+     "mean": -4.428114,
+     "sd": 0.263617,
+     "max": -3.584883,
+     "z": 4.3,
+     "p": 0.0
+    },
+    "key_redeal": {
+     "n": 5000,
+     "mean": -5.246,
+     "sd": 0.291325,
+     "max": -4.071143,
+     "z": 6.7,
+     "p": 0.0
+    },
+    "shuffled_refit": {
+     "n": 20,
+     "mean": -2.517383,
+     "sd": 0.073477,
+     "max": -2.374784
+    }
+   },
+   "verdict": "pass",
+   "notes": "Zero-DOF application of frozen Order 011 (pool.tsv) + frozen 80-cell SWET-Latin table clears 5,000/5,000 random keys (z=+4.31), shuffled CTs (z=+4.30), and key redeals (z=+6.70); extended 90-cell clears 5,000/5,000 at z=+6.07/+6.17/+7.30. Unconstrained 26-col single-wire SA refits overfit the masked 562-digit stream (20/20, mean -2.5174), whereas our solution fitted 0 key parameters."
+  },
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "date": "2026-12-14",
+    "note": "Frozen SWET-Latin tables (targets/swet1921_latin/{key.tsv, extended_key.tsv}) and Russian Order 011 permutation (targets/swet1921/pool.tsv) used unchanged."
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "Catalogue entry 11247."
+   },
+   {
+    "who": "joaocpst-code",
+    "role": "solution",
+    "date": "2026-12-27",
+    "note": "First decipherment of Catalogue #11247 (first SWET-Latin application of Order 011), CAW-WBH pp. 129-130 scan verification, German reading, English translation, historical identification, and zero-leakage controls, with Antigravity (Gemini Neon)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "11247",
+    "label": "Litvinov (relaying Zinoviev & Radek) to Kopp (for Thomas, Adolf Hoffmann, Ernst Daeumig), SWET-Latin radiogram 381 (27 July 1921)",
+    "state": "read in part",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "cipher_words": 61,
+    "holes": 42,
+    "read_share": 0.311475,
+    "note": "19/61 German words whole verbatim (31.15%, 42 holes); 237/281 (84.34%) dinomes mapped under frozen 80-cell key.tsv and 241/281 (85.77%) under extended_key.tsv.",
+    "summary": "Zinoviev and Radek urgently summon VKPD leaders Adolf Hoffmann and Ernst Daeumig (via Jakob Reich 'Thomas', copy to the KPD Zentrale) to Moscow for personal consultations ahead of the August 1921 Jena KPD Party Congress, and ask Thomas to confirm receipt and report delegate departures.",
+    "reading_review": {
+     "grade": "B",
+     "by": "João Costa (joaocpst-code) with Antigravity (Gemini Neon)",
+     "reader_kind": "person assisted by model",
+     "independent": false,
+     "date": "2026-12-27",
+     "note": "Coherent German Comintern cable with unambiguous names (Daeumig, Zinoviev, Radek, Thomas) and date-consistent Jena Parteitag context; holes arise primarily from 7 missing transmission groups between counters 00060 and 00075."
+    }
+   }
+  ]
+ }
+}
