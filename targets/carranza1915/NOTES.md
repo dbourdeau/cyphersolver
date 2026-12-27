@@ -50,6 +50,28 @@ with `decryption.txt` letter by letter.
   it (232 words, 24 holes): it cannot see the repairs the reading makes without a bracket, and its capitals pattern
   skips the one-letter coded words (Y, A, O). The hand count above is the figure of record.
 
+## The Laredo cable of 4 January 1915, in the same key
+
+Hermelina C. Vda. de Peraldi and Florencia S. de Carranza, Laredo, Texas, to Venustiano Carranza, Veracruz: AHSEDENA, Operaciones Militares, exp. XI/481.5/97, vol. 1, [PDF pp. 32-33](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_97_1.pdf#page=32), 101 numbers, typed on two forms of the Compañía Telegráfica Mexicana, stamped 5 January. The two women beg Carranza to save the lives of Jesús, his staff and Ignacio.
+
+- **Whose work.** Bernardo Montalvo published the cable as entry 131 of Zenodo [10.5281/zenodo.25595075](https://doi.org/10.5281/zenodo.25595075) with rows Y, D, A, L, which is wrong in the second and fourth letters: 50 came out as *a*. Andrew Beling read the cable separately, matched it with **Prabal Gupta's key** of May 1915 (Y, U, A, Q) and corrected 50 to *r* (issue #3298). The text here is the corrected one.
+- **What the cable tests.** All its numbers are 24 or lower except 50, which comes twice, in *honrrosamente* and *correspondiéndoles*. It uses only the first two rows of the key, and the second on one number. By itself it could not have given the second letter; Ricaut's telegram of 9 January 1915, in this folder, does.
+- **Count: 13 of 13 cipher words straight from the key.** Below the floor for a short text: read because the key is known from other telegrams.
+- **The cable names its key**, as received: "CLAV CICULAR RICAUT". It is five days older than Ricaut's telegram.
+- **It was probably read in Carranza's office.** No decipherment was found on the sheets around it (PDF pp. 24-41), but pencil ticks separate some words, and a faint pencil note at the top right of p. 32 begins "R20-50-70"; 20, 50 and 70 are *r* in this key. Andrew Beling noticed what the note means.
+
+About the text:
+
+- *honrrosamente*, with rr, is what the numbers give; it is the senders' spelling.
+- The page has no punctuation in the message. That "si Ud. abriga esperanza" belongs to Arturo's offer is our division.
+- *rescate* can be rescue or ransom; the page does not decide.
+- The cable passes from *te* to *Ud.*, as typed.
+- *Jesús* is probably General Jesús Carranza: the sheet before this one in the file ([p. 31](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_97_1.pdf#page=31)), a telegram in clear from Arredondo in Washington of 3 January 1915, reports his arrest from the press.
+
+[Reading](reading_laredo_1915-01-04.md) · [English](translation_laredo_1915-01-04.md) · [output of the key](decryption_laredo_1915-01-04.txt) · [numbers](transcription_laredo_1915-01-04.txt) · `python decode_laredo.py --check`
+
+The numbers were copied from the images by AI agents and compared with them again on 27 December 2026; Andrew Beling's separate copy agrees in all 101 groups, by his report in #3298. No person has compared them with the scan. We did not look for this cable on George Lasry's WWI Cipher Repository, nor in print. It is not counted in the figures for the ten telegrams.
+
 ## Second look at seven telegrams (issue 2379, 15 Dec 2026)
 
 Craig Vander Galien (issue #2379, 14 Dec 2026; Gemini and OpenAI Codex as tools under his direction, all model work internal; he reports reviewing the check) checked all cipher runs of seven telegrams (1.24.1, 1.29.1, 1.32.1, 1.33.1, 1.39.1, 1.40.1, 1.42.1) against Prabal Gupta's transcription and `key.tsv`. 558 positions agree. He proposes no key value. The CEHM scans are reachable at `visor.cehm.org.mx/assets/docx/fondos/jzd/CDLXXX/<n>/CDLXXX.<n>.0001.jpg` (fetched 15 Dec 2026), which the first notes here said they were not.

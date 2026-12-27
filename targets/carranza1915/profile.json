@@ -4,6 +4,40 @@
  "title": "Venustiano Carranza's coded telegrams from Veracruz, May and June 1915 (CEHM-Carso Fondo CDLXXX 1.17.1 to 1.42.1): number and letter-pair ciphers read by Prabal Gupta",
  "documents": [
   {
+   "id": "ahsedena-xi-481-5-97-1-laredo",
+   "read": "read",
+   "shelfmark": "AHSEDENA, Operaciones Militares, exp. XI/481.5/97, vol. 1, PDF pp. 32-33",
+   "date": "4 January 1915",
+   "year": 1915,
+   "country": "Mexico",
+   "route": "Hermelina C. Vda. de Peraldi and Florencia S. de Carranza (Laredo, Texas) -> Venustiano Carranza (Veracruz)",
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the sheets around it (PDF pp. 24-41). A pencil note on p. 32 with the numbers for r suggests that the office read it.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 101,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_laredo_1915-01-04.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "AI agents of the contributor, compared with the images again on 27 Dec 2026; Andrew Beling's separate copy agrees in all 101 groups, by his report in issue #3298",
+    "image_quality": "good",
+    "notes": "Typed on two forms. Blurred lines between the typed ones are offset from the other sheet."
+   },
+   "places": {
+    "from": "Laredo, Texas",
+    "to": "Veracruz"
+   }
+  },
+  {
    "id": "cdlxxx-1-17-1",
    "read": "read",
    "shelfmark": "CEHM-Carso, Fondo CDLXXX (Miscelánea de documentos sobre Venustiano Carranza), CDLXXX.1.17.1",
@@ -462,6 +496,14 @@
     "date": "2026-11-07"
    },
    {
+    "who": "montalvo",
+    "role": "transcription",
+    "covers": "the Laredo cable of 4 January 1915",
+    "note": "found and transcribed with Claude, Zenodo 10.5281/zenodo.25595075, entry 131, CC BY 4.0; published there with 50 as a, corrected to r after Andrew Beling's note in #3298; the key is Prabal Gupta's",
+    "date": "2026-12-27",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3298"
+   },
+   {
     "who": "vandergalien",
     "role": "verification",
     "note": "with Gemini (transcription) and OpenAI Codex (image check) as AI tools under his direction, all model work internal; he reports having reviewed the check: cipher runs of seven telegrams (1.24.1, 1.29.1, 1.32.1, 1.33.1, 1.39.1, 1.40.1, 1.42.1) compared with the transcription and key: 94 pairs on 1.42.1 (the profile had 95), Ya encuentranse and Salúdolo on 1.33.1; no key values changed",
@@ -507,6 +549,30 @@
   "fraction_read_source": "The contributor's count: 1,013 of 1,050 number tokens (96.5%) give the reading's letter as typed; the others are mostly the clerk's slips and overstruck digits repaired by sense and are counted as read here. The guessed name in 1.42.1 and the unsettled run in 1.22.1 are small; the project's own sequence match is 98.2% of 1,056 letters. A share of letters, not of words: counted over the cipher words with every repaired word a hole (16 Nov 2026), the telegrams read at 0.853 (233 of 273 words), under the read bar.",
   "key_file": "key.tsv",
   "texts": [
+   {
+    "doc": "ahsedena-xi-481-5-97-1-laredo",
+    "reading_review": {
+     "grade": "A",
+     "by": "AI agent of the contributor (Claude Opus 5.6); not a person",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-27",
+     "note": "Connected Spanish that joins the clear words before and after each run. No restored words. Read under the short-text floor, with a key known from other telegrams."
+    },
+    "label": "Hermelina C. Vda. de Peraldi and Florencia S. de Carranza to Carranza, 4 January 1915 (AHSEDENA XI/481.5/97, vol. 1)",
+    "transcription": "transcription_laredo_1915-01-04.txt",
+    "decryption": "decryption_laredo_1915-01-04.txt",
+    "reading": "reading_laredo_1915-01-04.md",
+    "translation": "translation_laredo_1915-01-04.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 13,
+    "holes": 0,
+    "floor_used": true,
+    "cipher_markup": "**",
+    "summary": "Two women at Laredo beg Carranza to spare no honourable means to save the lives of Jesús, his staff and Ignacio, victims of a betrayal, and say that Arturo wishes to contribute to their rescue or ransom."
+   },
    {
     "doc": [
      "cdlxxx-1-17-1",
