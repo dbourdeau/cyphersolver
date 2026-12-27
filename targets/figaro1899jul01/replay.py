@@ -57,7 +57,6 @@ def reading():
 def _find_repo_dir():
     cands = [
         os.path.join(HERE, "..", ".."),
-        r"C:\Users\drajo\.gemini\antigravity\scratch\cyphersolver_repo",
     ]
     if len(sys.argv) > 1:
         cands.insert(0, sys.argv[1])

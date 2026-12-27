@@ -31,7 +31,6 @@ HERE = Path(__file__).resolve().parent
 def find_repo_dir() -> Path:
     cands = [
         HERE.parent.parent,
-        Path(r"C:\Users\drajo\.gemini\antigravity\scratch\cyphersolver_repo"),
     ]
     if len(sys.argv) > 1:
         cands.insert(0, Path(sys.argv[1]))
