@@ -1,0 +1,202 @@
+{
+ "schema_version": 1,
+ "target": "vinta1554",
+ "title": "Report to Cosimo I of a talk with the legate of Bologna, 9 June 1554 (ASF, Mediceo del Principato 427, c. 521r; catalogue 2342)",
+ "documents": [
+  {
+   "id": "c521r",
+   "read": "read",
+   "shelfmark": "ASF, Mediceo del Principato 427, c. 521r",
+   "date": "1554-06-09",
+   "year": 1554,
+   "country": "Florence",
+   "route": "[Francesco Vinta?], Bologna -> Cosimo I",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "ASF, Mediceo del Principato 427, c. 385r, headed \"Dicifrato\""
+   },
+   "length": {
+    "tokens": 146,
+    "distinct": 40,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mdp_carteggio_universale/427/1086_C_521_R.ptif/full/2000,/0/default.jpg",
+    "image_quality": "fair",
+    "notes": "By the contributor's AI agent from the archive's 2000 px image. Not compared with the image by the review: the archive's image server did not answer on 22-23 December and on 27 December 2026. Length counted by decode.py."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Homophonic substitution on one- and two-figure groups, with marked and unmarked groups for words and titles, and nulls",
+  "symbol_kind": "digits and symbols",
+  "digit_groups": {
+   "width": "1-2",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 40,
+  "diacritics": {
+   "used": true,
+   "note": "dots and bars over the figures choose the value"
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 2,
+   "max_per_consonant": 2
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 13,
+   "kinds": [
+    "common words",
+    "titles"
+   ],
+   "unread_groups": 0
+  },
+  "nulls": {
+   "present": true,
+   "count": 4
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "sibling_key": "DECODE R6089 is the key"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "ASF, Mediceo del Principato 427, c. 385r, headed \"Dicifrato\"",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Yassin En Naimi directed the work and posted it (issue #3194). No person among the maintainers has checked it.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude (the contributor's AI agent)",
+   "Claude Opus 5.6 (review and this folder)"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "The contributor transcribed c. 521r from the online image; the blotted line 4 also from the mirrored verso.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "what": "Period table DECODE R6089, which carries the number of the volume, matched to c. 521r: 43 of 45 words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "C. 385r found: the decipherment of the time agrees, with two wordings different; it gives fanti and cifra. Cc. 383-384 recognised as the first part of the same document, dated 9 June 1554.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "Review: decode.py written and run on the posted groups; output as posted. Images not seen, because the archive's image server did not answer on 22-23 December and on 27 December 2026.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read from existing decipherment",
+  "method_basis": "C. 385r of the same volume, headed \"Dicifrato\", is the decipherment of the time. The contributor first read the passage with the period table DECODE R6089 and found c. 385r afterwards.",
+  "key_evidence": "The period table gives 145 of the 146 groups, ten of them without their dots; the decipherment of the time agrees.",
+  "contribution": [
+   "transcription",
+   "sender or date identified",
+   "catalogue correction"
+  ],
+  "fraction_read": 0.956,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "43 of 45 cipher words; the 2 bracketed words of reading.md are holes",
+  "codes_open": {
+   "open": 1,
+   "total": 40,
+   "tokens_open": 1
+  },
+  "verification": [
+   "key confirms",
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "ennaimi",
+    "role": "solution",
+    "date": "2026-12-22",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3194",
+    "note": "match with the key DECODE R6089, reading and translation, link of cc. 383-384, 385 and 521, with an AI agent (Claude)"
+   },
+   {
+    "who": "ennaimi",
+    "role": "transcription",
+    "date": "2026-12-22",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3194",
+    "note": "from the archive's online images, with an AI agent (Claude)"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "fanti, cifra",
+    "blocker": "too-short",
+    "detail": "one wrong group each; c. 385r confirms the words"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "c521r",
+    "label": "Report to Cosimo I of a talk with the legate of Bologna, 9 June 1554",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read",
+    "read_share": 0.956,
+    "cipher_words": 45,
+    "holes": 2,
+    "cipher_markup": "*",
+    "summary": "The legate of Bologna says that the Pope ordered three thousand foot only to serve the duke, so that the others have more trouble in passing; the duke should keep this to himself.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3194 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "Decode reproduced from the posted groups and values. One connected Italian text, and it agrees with c. 385r. Two of 45 words are holes. Signs not compared with the image."
+    }
+   }
+  ]
+ }
+}
