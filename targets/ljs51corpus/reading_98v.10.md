@@ -79,7 +79,10 @@ Ibn Nubata's Diwan has an epigram on "al-imam al-fadil Ibn Durayhim" (`identity_
   in time; "if he made her *mudabbara*"). So inheritance belongs with عتق and تدبير in the law, but one poem is no statistical support for ث.
 - **No copy in the wider Mamluk literature** (`outside_copy.py`): 383 OpenITI works of about 750-925 AH by some twenty authors (Safadi, Ibn Hajar, Maqrizi, Qalqashandi,
   Ibn Hijja and others) were searched for the verse and its word pairs, with any letter at S17; none has it. Safadi's two lives of Ibn al-Durayhim say that the two
-  exchanged riddles, and that Safadi put them in his *Najm al-dayaji fi nazm al-ahaji*. That book is not in OpenITI and is the best place left to look.
+  exchanged riddles, and that Safadi put them in his *Najm al-dayaji fi nazm al-ahaji*. That book is not in OpenITI, and Arabic Wikipedia says
+  it has not survived. The exchange itself does survive, in Ibn al-Durayhim's own *al-Muhawara al-Salahiyya fi l-ahaji al-istilahiyya* (Escorial arabe 432; ed. Muhammad
+  Ayish, Beirut, Dar al-Kutub al-Ilmiyya, 160 pp.). All 160 pages of the edition's machine-read text were searched on 27 Dec 2026 (https://aljam3.com/en/42292/76584/1), also
+  with the dots ignored and up to 4 letters wrong per line: the verse is not there. The text is OCR, so a badly misread line could still be missed.
 - **No outside copy** of the verse itself in the first corpora (`usage.py`), as expected of the compiler's own verse (من نظمي, f. 98v l.9).
 
 ## The verse on f. 99r is another text
