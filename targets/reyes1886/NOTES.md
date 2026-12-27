@@ -124,7 +124,9 @@ One error in a comment is corrected: the doubtful 1[3|0] settled as 13 is group 
 
 ## Remaining gaps
 
-- Groups 12, 20, 40, 53, 82 - blocker: open-codes; values from context only (ch, p, j, v, ch). 23 = n and 65 = ñ were
+- Groups 12, 20, 40, 53, 82 - blocker: open-codes; values from context only (ch, p, j, v, ch) until 27 Dec 2026. The 1885
+  pairs (`siblings_1885/`) now attest 20 = p (twice) and 40 = **g**, not j (three times; the word is then "viage", the
+  period spelling), and show 53 = v once. 12 is in conflict there (ch twice, e once) and 82 is not met. 23 = n and 65 = ñ were
   first on this list; the integration check confirmed them on DLI.4.631.1 and DLI.3.416.1 (above). More "cifrada y
   traducción" letters of the channel (Dec 1885 - Apr 1886) in Fondo DLI would confirm the rest. The fondo's other
   cipher items found in the sweep list (Díaz letters) are in the President's key.
@@ -204,10 +206,15 @@ the integration check of 12 Nov had already read (above): the attestation was on
   runs unchanged: not prose.
 - `key_frozen.tsv`, `key.tsv` and the marks in `reading_634.md` are left as they are (the frozen key is the 524.1
   key; the marks show what it gives). The earlier sections keep the count of their day (5 of 12, 41.7%).
-- Still not attested: 12, 20, 40, 53, 82 (Remaining gaps).
+- Still not attested on 14 Nov 2026: 12, 20, 40, 53, 82. Superseded for 20, 40 and 53 on 27 Dec 2026 (last section).
 
 ## Seven 1885 cipher/translation pairs (27 Dec 2026)
 
 See `siblings_1885/`: DLI.3.405-472 carry contemporary translations in the same key. The frozen key agrees with them
-on 918 of 943 sure occurrences; 14 more groups are confirmed (20 = p, 40 = g among them), 12 is in conflict, 53 is
-seen once, 82 is not met. Nothing above is recounted or regraded.
+on 918 of 943 sure occurrences (a conditional agreement: "sure" asks that at least 4 of the 6 neighbours already agree);
+14 more groups are confirmed (20 = p, 40 = g among them), 12 is in conflict, 53 is seen once, 82 is not met.
+
+For the count of 634.1: capital rested on 20 alone, and viaje on 40 alone (now "viage"). By the rule used on 14 Nov 2026
+for pendiente and señor both words could count as read, which would give 9 of 12 (0.75). We have not changed the count
+(7 of 12), the reading or any review; that is for the maintainers. provechoso (53, 82), ranchero (12) and dicho (82) stay
+not read.
