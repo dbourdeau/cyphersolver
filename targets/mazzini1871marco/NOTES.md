@@ -43,6 +43,10 @@ Printed type. warrofua's transcription was compared number by number with the pa
 - g02 `18.1.29.31.28.` - read: possi, that is Pozzi; checked: image, decode, transcription; 29 and 31 are both s. Mazzini's next sentence tells the reader to put a double Z; the edition prints a double stroke there.
 - g09 `9.15.21.44.49.` - read: fatti; checked: image, decode, transcription; 44 and 49 occur only here. They first rested on the sense; the stanza by Prati has t and i at these places (issue #3999).
 
+## Second copy (issue #4468, 27 December 2026)
+
+Claude agents for Brice Dudout copied groups 1 to 7 from the image of p. 275 before they opened `key.tsv`. All 39 numbers agree, and the key gives the same output, *veneria* included. They had seen a few lines of `profile.json` before, also on how part of the key was found. That order is their own statement; the time-stamp is not from outside. One model, one pass. No person looked at the image. Groups 8 and 9 (8 numbers) were not part of this check.
+
 ## Remaining gaps
 
 - g06 (veneria, read vene[z]ia) - blocker: needs-physical-access (17-2 gives r in farmacia and porta; the autograph (Fratini family, Terni) would show whose slip it is.)
