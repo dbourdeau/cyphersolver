@@ -3,7 +3,7 @@
 Four telegrams of the Confederate Treasury, May 1864 to January 1865, in the order of their dates. Braces { } hold words written in clear on the telegram; everything else is in cipher. [ ] marks a word with a wrong letter on the form, mended; the decipherment or translation of the time named in NOTES.md gives each of these words. Capitals and punctuation are added. The words are those of the cipher; where the period copies differ, NOTES.md says so.
 
 ## duncan
-### John W. Duncan, Depositary, Atlanta, to C. G. Memminger, Secretary of the Treasury, Richmond, 21 May 1864. M499 roll 17, p. 681; translations of the time, pp. 680 and 682.
+### John W. Duncan, Depositary, Atlanta, to C. G. Memminger, Secretary of the Treasury, Richmond, 21 May 1864. M499 roll 17, p. 681; translation of the time, p. 680 (filmed again as p. 682).
 
 In case of danger where [shall] I move funds {and} [bonds] [in] office? {John W. Duncan, Depositary.}
 

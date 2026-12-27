@@ -12,7 +12,7 @@ National Archives, M499, *Letters Received by the Confederate Secretary of the T
 
 | Label | Telegram | Pages | Key and rule | Cipher words | Straight from the key | Period copy |
 |---|---|---|---|---|---|---|
-| duncan | John W. Duncan, Depositary, Atlanta, to C. G. Memminger, Secretary of the Treasury, 21 May 1864 (docket 24 May) | [roll 17, p. 681](https://catalog.archives.gov/id/641505418?objectPage=681) | FIGHTANDCONQUER, plain = cipher + key | 12 | 9 | translations pp. 680, 682 |
+| duncan | John W. Duncan, Depositary, Atlanta, to C. G. Memminger, Secretary of the Treasury, 21 May 1864 (docket 24 May) | [roll 17, p. 681](https://catalog.archives.gov/id/641505418?objectPage=681) | FIGHTANDCONQUER, plain = cipher + key | 12 | 9 | translation p. 680 (filmed again as p. 682) |
 | memminger | Memminger to Duncan, Richmond, 24 May 1864 (office copy) | [roll 17, p. 683](https://catalog.archives.gov/id/641505418?objectPage=683) | FIGHTANDCONQUER, plain = cipher - key | 7 | 7 | translation p. 684 |
 | ingersoll | A. J. Ingersoll, Mobile, to G. A. Trenholm, Secretary of the Treasury, 20 November 1864, received at Richmond 10 December | [roll 28, pp. 16-17](https://catalog.archives.gov/id/641513172?objectPage=16) | COMPLETEVICTORY, plain = cipher - key | 20 | 16 | Signal Bureau decipherment p. 14 |
 | wagner | T. D. Wagner, Charleston, to Trenholm, 26 January 1865, "appd Comd. Lt Gen Hardee" | [roll 55, pp. 188-192](https://catalog.archives.gov/id/641532959?objectPage=188) | COMERETRIBUTION, plain = cipher + key | 34 | 32 | fair copy p. 187 |
@@ -27,11 +27,11 @@ Each telegram is partly in clear. Only the words in cipher are counted (README, 
 
 ## The keys
 
-Vigenère on the 26-letter alphabet. The key phrase runs on through the letters of the cipher groups and skips the clear words; it starts afresh with each telegram (key.tsv). Three Confederate keys are well known: MANCHESTER BLUFF, COMPLETE VICTORY and COME RETRIBUTION.
+Vigenère on the 26-letter alphabet. The key phrase runs on through the letters of the cipher groups and skips the clear words; it starts afresh with each telegram (key.tsv). Three Confederate keys are well known: MANCHESTER BLUFF, COMPLETE VICTORY and COME RETRIBUTION (Kahn, *The Codebreakers*, as quoted by the accounts below; we have not checked the book itself).
 
 - **COMPLETE VICTORY** (Ingersoll) was already known for autumn 1864 ([maury1864](../maury1864/NOTES.md), 13 November 1864; the Taylor telegrams, [taylor1865](../taylor1865/NOTES.md)). Used the normal way.
 - **COME RETRIBUTION** (Wagner): the known keys used the normal way gave nothing. A period-15 solver with the word breaks known (the clear words mark them) picked out key letters that are COME RETRIBUTION subtracted from zero: the encipherer had worked the table backwards, taking the plain letter in the body and the cipher letter at the side. Read before the fair copy (p. 187) was opened.
-- **FIGHT AND CONQUER** (Duncan and Memminger): no known key fits. The same solver's best result at period 15 began "in case ... where shall i"; those words give the key letters FIGHTANDCONQUER. Found before pp. 680 and 682 were opened. Duncan worked the table backwards (plain = cipher + key); the office copy of Memminger's reply uses it the normal way, and all 40 of its letters come out. The same key in both directions on two telegrams of two writers is what fixes it. Like the three known keys it has fifteen letters.
+- **FIGHT AND CONQUER** (Duncan and Memminger): no known key fits. The same solver's best result at period 15 began "in case ... where shall i"; those words give the key letters FIGHTANDCONQUER. Found before the translation (pp. 680/682) was opened. Duncan worked the table backwards (plain = cipher + key); the office copy of Memminger's reply uses it the normal way, and all 40 of its letters come out (this reply was decoded after its translation, p. 684, had been seen). The same key in both directions on two telegrams of two writers is what fixes it. Like the three known keys it has fifteen letters.
 
 Where FIGHT AND CONQUER has been looked for (27 Dec 2026): this repository (gh search code, pull requests and issues; nothing); our project's files (nothing); the key lists that quote Kahn, *The Codebreakers*, and other accounts online (Wikipedia, "Vigenère cipher"; the Cipher Museum's page on the Confederate Vigenère, which adds MY OLD KENTUCKY HOME for Buckner; three web searches for the phrase with "cipher", "key" and "Confederate"): not found. The printed books themselves (Kahn; Gaddy's articles; the Official Records) were not searched page by page. So "not found in print" means only as far as these checks go.
 
@@ -75,11 +75,18 @@ The Ingersoll telegram was copied twice: by the agent that decoded it, at full s
 - Wagner: the blind reader's first shapes (c/e, q/g, u/a, r/z distinctions explained in the copy) give every word except the two slips. The first reader at full size differed at nine letters (e.g. UGZOVWU for UQZOVWU), all at letters the blind copy lists as doubtful; the blind copy is used.
 - Memminger: struck letter after UXCRV (a v or t with a stroke through it); "2d" (?) struck through before the first group.
 
+**What the image-only figure rests on.** The 62 of 73 uses the blind first reader's rules for the Wagner and Duncan hands: q where the return stroke rises on the right of the stem and ends free, g where it loops left and crosses it; r a "2" with a pointed or round top, z one with a flat top bar. The independent checker did not find q and g reliably distinct at first look. If those shapes are treated as open, the image-only figure falls further (at least *danger*, *Welsman*, *in* and *the*); the key picks the transcription's shape in every such place.
+
 ## Differences from the period copies
 
-- Wagner: the fair copy (p. 187) has "opinion" for the cipher's *opinions*.
+- Wagner: the fair copy (p. 187) has "opinion" for the cipher's *opinions*, and spells the partner "Wellsman" (four times) where the cipher gives WELSMAN each time. The spelling of the name is not otherwise settled here; the reading follows the cipher.
 - Ingersoll: the decipherment (p. 14) writes a question mark after *out*. The lone "h" written in clear after "authorized" stands where "to" belongs.
+- Duncan: pp. 680 and 682 are one translation filmed twice (same hand, same text and line breaks, both dockets; film counters 0670 and 0672), not two translations.
 - Memminger: the translation (p. 684) has "Atlanta" struck out and "Augusta" written.
+
+## What was checked
+
+An AI agent that built none of this checked the folder on 27 Dec 2026: it copied Duncan's telegram (p. 681, whole) and lines 2-6 of Wagner's first sheet (p. 188) blind before opening the transcription. There were four disagreements (g/q twice in Duncan, r/z and g/q in Wagner); in each the key selects the transcription's shape. It re-ran decode.py, control.py and docs/_replay.py, reproduced the four key outputs with its own script, and checked the keys and the nine mended words on the images. Its corrections (pp. 680/682 one translation; *Wellsman* in the fair copy; the order in which p. 684 was seen) are in. No person has checked the images.
 
 ## Checks
 

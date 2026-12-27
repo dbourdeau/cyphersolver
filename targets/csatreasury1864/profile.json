@@ -22,7 +22,7 @@
     "location": [
      "separate folio"
     ],
-    "source": "Two translations of the time in the same file, pp. 680 and 682 (opened after the key was found)"
+    "source": "Translation of the time, p. 680, filmed a second time as p. 682 (same sheet: same hand, text, line breaks and dockets); opened after the key was found"
    },
    "length": {
     "tokens": 47,
@@ -57,7 +57,7 @@
     "location": [
      "separate folio"
     ],
-    "source": "Translation of the time, p. 684 (\"Atlanta\" struck out, \"Augusta\" written)"
+    "source": "Translation of the time, p. 684 (\"Atlanta\" struck out, \"Augusta\" written); seen before the reply was decoded"
    },
    "length": {
     "tokens": 42,
@@ -171,7 +171,7 @@
    "exists": "in archive",
    "found": "after reading",
    "used": true,
-   "where": "Every telegram has a decipherment or translation of the time in the same file: Signal Bureau decipherment of the Ingersoll telegram (roll 28, p. 14); translations of Duncan's telegram (roll 17, pp. 680, 682) and of Memminger's reply (p. 684); fair copy of Wagner's telegram (roll 55, p. 187). Each was opened after the decode; they were used to mend nine words with slips. Nothing on these telegrams in this repository (gh search code, pull requests and issues for Trenholm, Memminger, Ingersoll, Welsman, Salkehatchie, M499 and FIGHT AND CONQUER, 27 Dec 2026)."
+   "where": "Every telegram has a decipherment or translation of the time in the same file: Signal Bureau decipherment of the Ingersoll telegram (roll 28, p. 14); translations of Duncan's telegram (roll 17, p. 680, filmed again as p. 682) and of Memminger's reply (p. 684); fair copy of Wagner's telegram (roll 55, p. 187). The pages for Ingersoll (p. 14), Duncan (pp. 680/682) and Wagner (p. 187) were opened after the decode; Memminger's reply was decoded after its translation (p. 684) had been seen. They were used to mend nine words with slips. Nothing on these telegrams in this repository (gh search code, pull requests and issues for Trenholm, Memminger, Ingersoll, Welsman, Salkehatchie, M499 and FIGHT AND CONQUER, 27 Dec 2026)."
   },
   "inputs": [
    "images",
@@ -238,7 +238,7 @@
     "language-model scoring",
     "crib testing"
    ],
-   "what": "Duncan: no known key fits; the solver's best at period 15 began \"in case ... where shall i\"; those words give FIGHTANDCONQUER (plain = cipher + key): 43 of 47 letters. Memminger's reply: the same key the normal way gives all 40 letters.",
+   "what": "Duncan: no known key fits; the solver's best at period 15 began \"in case ... where shall i\"; those words give FIGHTANDCONQUER (plain = cipher + key): 43 of 47 letters. Memminger's reply: the same key the normal way gives all 40 letters. The reply was decoded after its translation (p. 684) had been seen.",
    "result": "worked"
   },
   {
@@ -256,7 +256,7 @@
    "technique": [
     "plaintext matching"
    ],
-   "what": "Each telegram's key output compared word by word with its period copy (pp. 14, 680, 682, 684, 187): all agree except nine words with a slip on the form, mended and marked; differences of wording listed in NOTES.md.",
+   "what": "Each telegram's key output compared word by word with its period copy (pp. 14, 680/682, 684, 187): all agree except nine words with a slip on the form, mended and marked; differences of wording listed in NOTES.md.",
    "result": "worked"
   },
   {
@@ -279,7 +279,7 @@
   "key": "recovered",
   "first_break": false,
   "method": "read from existing decipherment",
-  "method_basis": "All four telegrams were read at the time; the decipherment or translation of each is in the same file and gives the nine words that have slips on the forms. The keys were applied or recovered from the cipher text before those pages were opened (COMPLETEVICTORY known; COMERETRIBUTION worked backwards and FIGHTANDCONQUER recovered by a period-15 solver), so the readings are confirmed by the period copies, not taken from them.",
+  "method_basis": "All four telegrams were read at the time; the decipherment or translation of each is in the same file and gives the nine words that have slips on the forms. The keys were applied or recovered from the cipher text before the period copies of Ingersoll's, Duncan's and Wagner's telegrams were opened (Memminger's reply was decoded after its translation had been seen) (COMPLETEVICTORY known; COMERETRIBUTION worked backwards and FIGHTANDCONQUER recovered by a period-15 solver), so the readings are confirmed by the period copies, not taken from them.",
   "key_file": "key.tsv",
   "key_evidence": "Ingersoll: COMPLETEVICTORY, known for autumn 1864, gives 103 of 108 letters. Wagner: COMERETRIBUTION, recovered from the cipher, 180 of 183. Duncan and Memminger: FIGHTANDCONQUER, recovered from Duncan's telegram used backwards, gives all 40 letters of Memminger's reply used the normal way. Best of 20,000 random keys: 35, 62, 14 and 14 letters.",
   "contribution": [
@@ -289,7 +289,7 @@
   "fraction_read": 1.0,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "docs/_replay.py: 64 of 73 cipher words exact from the key (87.7%), 9 marked (each given by the period copy of the same telegram), 0 unread; 366 of 378 letters exact. Image alone, without sell and of (each on a sign the image leaves open): 62 of 73 straight from the key.",
+  "fraction_read_source": "docs/_replay.py: 64 of 73 cipher words exact from the key (87.7%), 9 marked (each given by the period copy of the same telegram), 0 unread; 366 of 378 letters exact. Image alone, without sell and of (each on a sign the image leaves open): 62 of 73 straight from the key. The image-only figure uses the blind first reader's q/g and r/z rules; with those shapes open it falls further (NOTES.md).",
   "verification": [
    "contemporary decipherment",
    "key confirms",
@@ -307,7 +307,7 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "date": "1864-1865",
-    "note": "Confederate Signal Bureau decipherment of the Ingersoll telegram (roll 28, p. 14, December 1864); Treasury translations of the Duncan and Memminger telegrams (roll 17, pp. 680, 682, 684) and fair copy of Wagner's telegram (roll 55, p. 187).",
+    "note": "Confederate Signal Bureau decipherment of the Ingersoll telegram (roll 28, p. 14, December 1864); Treasury translations of the Duncan and Memminger telegrams (roll 17, p. 680, filmed again as p. 682, and p. 684) and fair copy of Wagner's telegram (roll 55, p. 187).",
     "published": false
    }
   ],
