@@ -15252,7 +15252,28 @@
    "scored": "sweep",
    "access": "online",
    "access_note": "online (backfilled 28 Oct 2026 from the entry: ...hed in the Greek-manuscript literature. View the scan (NYPL IIIF); compare with known Byzantine cryptographic colophon alpha...)",
-   "vetting_note": "digitalcollections.nypl.org item 9205bfb0-... opened in Chrome on 19 Dec 2026 (Incapsula no longer blocks): the leaf of Spencer Greek MS 2 shows a line of about 25 signs under the two columns, but the image is the native 538 x 760 px (psnypl_spn_649), too small to transcribe and below the 1,500 px bar; Kavrus-Hoffmann, Manuscripta 50.1 (2006), pp. 51-68 is still unopened. Needs that article (it normally resolves scribal cryptograms) or a larger image. (research/vetting_2026-12-19_wave4/vetting_E.json)"
+   "vetting_note": "digitalcollections.nypl.org item 9205bfb0-... opened in Chrome on 19 Dec 2026 (Incapsula no longer blocks): the leaf of Spencer Greek MS 2 shows a line of about 25 signs under the two columns, but the image is the native 538 x 760 px (psnypl_spn_649), too small to transcribe and below the 1,500 px bar; Kavrus-Hoffmann, Manuscripta 50.1 (2006), pp. 51-68 is still unopened. Needs that article (it normally resolves scribal cryptograms) or a larger image. (research/vetting_2026-12-19_wave4/vetting_E.json)",
+   "vetting": {
+    "date": "2026-12-27",
+    "by": "Claude Opus 5.6, oldest-sources sweep",
+    "seen": {
+     "kind": "transcription",
+     "where": "Ghent Database of Byzantine Book Epigrams, occurrence 25685 (https://www.dbbe.ugent.be/occurrences/25685), opened 27 Dec 2026; the leaf itself was not viewed",
+     "extent": "New York Public Library, Spencer 2, f. 234r, one verse by the scribe Konstantinos, 1151-1225",
+     "cipher": "Database comment: written in Byzantine cryptographic system (Kavrus-Hoffmann 2006, p. 58)"
+    },
+    "prior_art": {
+     "decode": "known.py: this lead only",
+     "tomokiyo": "not needed once the printed reading was found",
+     "lasry": "not needed once the printed reading was found",
+     "edition": "N. Kavrus-Hoffmann, Catalogue of Greek Medieval and Renaissance Manuscripts in the Collections of the USA, Part II, Manuscripta 50(1), 2006, pp. 58-59 (cited by the database as the source of the text; not opened)",
+     "literature": "The same verse stands in Athens, National Library 223 (1195), occurrence 19119"
+    },
+    "key_check": "Common Greek scribal cipher; no key needed, the text is printed",
+    "duplicates": "known.py: none",
+    "verdict": "read",
+    "closed": "Read in print: 'ὦ χριστέ μου σῶσόν με καὶ τί μοι πλίον' (O my Christ, save me, and what more do I need), Kavrus-Hoffmann 2006, pp. 58-59, by way of the Ghent database, occurrence 25685, 'text completely known'."
+   }
   },
   {
    "id": 1439,
@@ -57819,7 +57840,7 @@
    "shelfmark": "London, British Library, Add. MS 14471 (Wright, Catalogue of Syriac MSS in the British Museum, vol. 1, no. LXXVII), colophon page near fol. 108",
    "folio_note": "Wright: 'On the outer margin of this page there is a line of writing in a secret character', said of the page with the colophon of A.D. 615 (fol. 108)",
    "cls": "C",
-   "status": "Catalogue only; no reading in Wright. Not on DECODE; known.py: no hits.",
+   "status": "Catalogue only; no reading in Wright. Not on DECODE; known.py: no hits. Checked again 27 Dec 2026: no scan online. Hatch's plate CLXI and GEDSH fig. 29 show other pages of the book. S. Brock, Journal of Assyrian Academic Studies 21.2 (2007), translates the colophons and may mention the line: not opened, check it first.",
    "why": "One line of Syriac cryptogram in one of the oldest dated Gospel books; short, but a possible very early dated cipher note if the line is old.",
    "importance": 2,
    "solvability": 3,
