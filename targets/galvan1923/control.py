@@ -1,7 +1,8 @@
 """Tests of the key. Needs numpy; about a minute. Every score is the mean log10 over the text's four-letter groups,
 from a model of Spanish built from the repository's word list only.
 
-1. The key telegram: key.tsv gives the receiver's pencil letters of 16 June letter for letter (key_telegram.txt).
+1. The key telegram: key.tsv against the receiver's pencil letters of 16 June as transcribed (key_telegram.txt); one pencil
+   letter, over S of LKSWO, is loosely written (o or p) and is transcribed o.
 2. No. 463 under key.tsv against 1,000 shuffles of its own letters under the same key, and 1,000 random reciprocal keys.
 3. No. 463 alone: a free search over all reciprocal keys (13 pairs), on the real letters and on 40 shuffled copies,
    with the same effort. The search is first tried on 10 planted texts enciphered with random reciprocal keys."""
@@ -68,7 +69,9 @@ for l in decode.text('key_telegram.txt').splitlines():
     else: cipher.append(re.sub('[^a-z]', '', ' '.join(g for g in l.replace('/', ' ').split() if len(g) in (3, 5, 7) and g not in ('SUYO', 'AYER', 'MISMO', 'OPINA', 'PARA', 'VER', 'EVITAR', 'SALUDOS')).lower()))
 c, p = ''.join(cipher), ''.join(pencil)
 assert len(c) == len(p), (len(c), len(p))
-print(f'1. key telegram: {len(c)} cipher letters; key.tsv gives the pencil letter for {sum(K[x] == y for x, y in zip(c, p))} of them')
+m = sum(K[x] == y for x, y in zip(c, p))
+print(f'1. key telegram: {len(c)} cipher letters; key.tsv gives the pencil letter as transcribed for {m} of them; '
+      f'one (over S of LKSWO) is loosely written, o or p, so {m - 1} of {len(c)} are certain')
 # 2. the target under the key
 segs = [re.sub('[^a-z]', '', s) for s in re.split(r'[{][^}]*[}]', ''.join(l + ' ' for l in decode.lines()))]
 segs = [s for s in segs if s]; full = ''.join(segs); q = quads(segs); real = score(q, KA)
