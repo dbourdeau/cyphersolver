@@ -71,8 +71,8 @@ manuscript decipherment was never printed. Files: `transcription_N73.txt`, `decr
 
 ## Remaining gaps
 
-- N.34: eight numbers restored from the sense (208, 598, 88, 62, 1085, 266, 981, 372) - blocker: illegible; copying errors in the Spanish copy or unreadable cells of the table photographs (88 may be 58 and 62 may be 64, to check on the image)
-- N.73 (751): about 26 numbers unresolved - blocker: needs-physical-access; the Spanish copy is miscopied at these points; the original in the Scovell papers or the French minute would settle them
+- N.34: seven numbers (238 in "renforcer", 525 three times in "d'Erlon", 266, 981, 372) - blocker: no-key-material; the number and the table entry do not agree. 598, 88 (is 58), 62 (is 64) and 1085 are settled by the re-reading of 27 Dec 2026
+- N.73 (751): four numbers (345, 1186, 436, 1006) - blocker: no-key-material; the figures are clear, the entries do not fit; Scovell's papers or the French minute would settle them
 
 ## Escalation
 
@@ -84,3 +84,12 @@ Added on review, 27 Oct 2026.
 - [x] print: Oman (Peninsular War V, app. XV), Du Casse (Mémoires du roi Joseph IX), Marmont's and Jourdan's memoirs, Wellington's Dispatches and Supplementary Despatches searched (contributor)
 - [n/a] key-rebuild: the table is known; nothing to rebuild
 - [x] retry: the 26 unresolved numbers of N.73 tried as digit confusions of the Spanish copy (contributor); the remedy is the French minute or Scovell's papers
+
+## Second look at the images (27 Dec 2026)
+Files in `reread_2026-12-27/` (`README.md` first). The text above is left as it was written, except the list of gaps.
+A blind second copy of the numbers and a blind second reading of 84 table cells show that most of the gaps of N.73 came from our own reading of the
+figures (1 written like a long s), not from the Spanish copyist. N.73 now reads through (`reading_N73_v2.md`): "la tâche particulière qui
+m'est imposée", "dont les effets ne peuvent être comparés", "quinze régiments de marche", "par le Puerto San Vicente à Talavera, et ainsi
+couvrir Madrid". By the rule fixed beforehand 409 of 443 numbers are sure (92.3'; N.73 157 of 176, N.34 252 of 267), 23 fit only by the opening or the
+sound of their entry, 11 are gaps: **not 95'**. `fraction_read` stays at 0.92. The statements above that the copy is "too faulty to go further" and that
+208, 88 and 62 stand on the page no longer hold.

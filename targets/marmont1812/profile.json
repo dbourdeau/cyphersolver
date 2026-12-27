@@ -115,10 +115,11 @@
   ],
   "attack": "key from archive",
   "first_date": "2026-10-28",
-  "last_date": "2026-10-28",
+  "last_date": "2026-12-27",
   "human_role": "Brice Dudout chose the target from the catalogue and set the rules (frozen key before validation, held-out checks, prior-work search the day of publication); AI agents transcribed, solved, checked and wrote up. Doubtful signs were settled by targeted visual review where stated.",
   "models": [
-   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout",
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout (re-reading of 27 Dec 2026)"
   ]
  },
  "solution": [
@@ -175,6 +176,15 @@
    "kind": "verification",
    "what": "Claude Opus 5.5 (PR review on merge): class read in part (N.73 about 85%); N.29 (Jardet, a different cipher, deciphered at the time) taken out of documents and kept as context in NOTES; N.73 translation drafted on review; N.34 graded A, N.73 B.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Criterion hashed first; page images copied again blind (176 + 267 numbers) and 84 table cells read again blind. Eleven misread numbers corrected (mostly 1 taken for 8, 3 or 5), N.73 reads through. Sure by the rule: 409 of 443 (0.923); 23 fit only by the opening or sound of the entry; 11 gaps. Under 0.95, fraction_read unchanged. Files in reread_2026-12-27/.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -217,8 +227,12 @@
   ],
   "gaps": [
    {
-    "item": "N.73 (751): about 26 numbers unresolved (copying errors)",
-    "blocker": "illegible"
+    "item": "N.73 (751): four numbers (345, 1186, 436, 1006) whose table entry does not fit",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "N.34: seven numbers (238, 525 three times, 266, 981, 372) whose table entry does not fit",
+    "blocker": "no-key-material"
    }
   ],
   "texts": [
