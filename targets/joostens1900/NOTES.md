@@ -1,6 +1,6 @@
 # joostens1900: the Belgian minister in Peking to Brussels, eight telegrams on the eve of the siege, 28 May to 10 June 1900
 
-Status: read in part (284 of 300 units sure, 94.7%; 10 probable, 6 unread). Four of the eight telegrams are past 95% (images 540, 543, 546, 548). *Pékin* and *Tientsin* stand on lines that are blank in the book; twelve of the sure units are these two names, given by the context. Without them the sure share is 272 of 300 (90.7%), and 540, 546 and 548 stay past 95%.
+Status: read in part, open avenues (284 of 300 units sure, 94.7%; 10 probable, 6 unread). Four of the eight telegrams are past 95% (images 540, 543, 546, 548). *Pékin* and *Tientsin* stand on lines that are blank in the book; twelve of the sure units are these two names, given by the context. Without them the sure share is 272 of 300 (90.7%), and 540, 546 and 548 stay past 95%.
 
 German Foreign Office, Political Archive (PAAA), RZ 201/18497, images 528, 538, 540, 543-544, 546, 548-549, 550 and 554: forms of the Peking telegraph office, Maurice Joostens to the Foreign Ministry, Brussels (telegraph address "Extérieur"), Nos. 35 and 37 to 43. They are among the original telegrams found buried near Tungchow after the relief of Peking. Catalogue 12347, 12352, 12354, 12357, 12359, 12361, 12362 and 12366. We have not seen the images.
 
@@ -56,11 +56,11 @@ Compared after the additive was found. Images 539 and 551 then helped with singl
 ## Transcription doubts
 Five groups give a word that does not fit and are one figure (or one exchange of figures) away from one that does. Each group has 36 neighbours at one figure, so a word that fits suggests a slip and does not prove it. The image was not seen, and each stays probable.
 
-- 3193 *enquête* (No. 38) - read: 2193 *danger*; checked: decode; "en cas de danger grave"
-- 0301 *n'ajoutez rien* (No. 42) - read: 0001 *à*; checked: decode; "suite à télégramme"
-- 0476 *apposer* (No. 43) - read: 0480 *apprendre*; checked: decode; image 551
-- 5231 *licence* (No. 43) - read: 5221 *li*; checked: decode; Bal-li-au, as in image 551
-- 2152 *cupide* (No. 43) - read: 2170, blank line; checked: decode; 8657 for 8675 before the swap; the weakest of the five
+- 3193 *enquête* (No. 38) - read: 2193 *danger*; checked: decode (image not seen by us); "en cas de danger grave"
+- 0301 *n'ajoutez rien* (No. 42) - read: 0001 *à*; checked: decode (image not seen by us); "suite à télégramme"
+- 0476 *apposer* (No. 43) - read: 0480 *apprendre*; checked: decode (image not seen by us); image 551
+- 5231 *licence* (No. 43) - read: 5221 *li*; checked: decode (image not seen by us); Bal-li-au, as in image 551
+- 2152 *cupide* (No. 43) - read: 2170, blank line; checked: decode (image not seen by us); 8657 for 8675 before the swap; the weakest of the five
 
 9116 *télégraphe* (No. 40) is read as *télégramme*, which is the line before it, 9115.
 

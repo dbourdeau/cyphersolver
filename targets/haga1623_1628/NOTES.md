@@ -10,7 +10,7 @@ here).
 
 | Lead | Date | Witness (scan, side) | Words | Certain | State |
 |---|---|---|---|---|---|
-| 4543 | 19 Aug 1623 | 6897_0473 r + 0474 l (A), collated with 0474 r – 0475 r (B) | 440 | 98.9 % | read |
+| 4543 | 19 Aug 1623 | 6897_0473 r + 0474 l (A), collated with 0474 r – 0475 r (B) | 440 | 99.1 % | read |
 | 4543 (2nd unit) | 30 Jul [1623] | 6897_0471 r + 0472 l and r, a separate enclosure outside the catalogue count | 431 | 98.6 % | read |
 | 4521 | 15 May 1625 | 6898_0281 r | 162 | 100 % | read |
 | 4522 | 15 Nov 1625 | 6898_0273 r (0274 is a second photograph of 0273) | 172 | 97.7 % | read |
