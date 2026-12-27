@@ -1,0 +1,326 @@
+[
+ {
+  "correspondents": "none",
+  "region": "Other",
+  "cls": "C",
+  "source": "Objects with unread letter strings sweep (Dec 2026)",
+  "decode_ids": [],
+  "year": 1250,
+  "date": "about 1100 to 1350, most of them 13th c.",
+  "title": "Sword blades with long unread letter strings: 44 blades, 1,223 letters",
+  "place": "Germany, Scandinavia, the Baltic, France, Ukraine and elsewhere",
+  "language": "unknown (Latin formulas or initials, if it is text)",
+  "period": "unknown",
+  "shelfmark": "Many holders; table in research/sweep_2026-12-27_objects/README.md (e.g. Uppsala UMF/B 74; Värmlands Museum 17001-34945; DHM Berlin W 879, W 897, W 1830; St Omer 568 and 2486; Landesmuseum Zürich 2257; Riga LVM V8433:1)",
+  "folio_note": "61 inscribed sides of 9 to 43 letters. Examples: Uppsala SCSDXCEROXMATRCIIISSCSDXCERNISSCSDXMTOERISC; Neubrandenburg SCSTNNDENCDTAORRNCDTNNEDN / NCDTICDI; Berlin W 879 NEHDXOEHRNISSDX / NRISSDVIX. Witham and Alphen are in the table but have their own targets (witham1250, alphen1200)",
+  "status": "Unread as a group. Wegeli 1904 called them initials of Bible verses and declined to read them. Wagner et al. 2009 read SDX as Sanctus Dominus Christus and leave the rest. Drboglav 1984 expands nearly every blade letter by letter into dedications, freely and uncheckably. schwertfechten.ch holds that most are meaningless copies by craftsmen who could not read",
+  "why": "The largest body of unread medieval letter strings on objects, here put in one table with dates, places and sources, with the explained groups taken out",
+  "importance": 4,
+  "solvability": 1,
+  "difficulty": 5,
+  "score_note": "Tests in scripts/swords.py: not running Latin or German (letter-pair score -0.33 and -0.50 against 0.29 and 0.38 for real text); not clearly initials of Latin words (p = 0.81 with one side per group of related blades). 41% of letters lie in 4-letter blocks repeated on the same side, against about 3% when shuffled: built from repeated formulas, or copied. No reading",
+  "verify": "Check each string against a photograph before any solver run: the letters come from drawings and editions that disagree. Get Glosek 1973 and Glosek-Kajzer 1977 for the Polish and East German blades",
+  "links": [
+   {
+    "label": "Drboglav 1984 (annales.info)",
+    "href": "https://annales.info/evrope/drboglav/"
+   },
+   {
+    "label": "Wagner, Worley, Holst Blennow, Beckholmen 2009 (DiVA)",
+    "href": "https://www.diva-portal.org/smash/get/diva2:289664/FULLTEXT01.pdf"
+   }
+  ],
+  "seen": "catalogue",
+  "prior_art": "Known here: targets witham1250 and alphen1200. DECODE search \"sword\": nothing. Literature: Wegeli 1904, Post 1918, Erben 1918, Drboglav 1984, Wagner et al. 2009, Worley and Wagner 2013. Extended web search 27 Dec 2026: no accepted reading of the group",
+  "needs_archive_scan": "partly",
+  "access_note": "Drawings in Wegeli 1904 (archive.org) and Wagner et al. 2009 (open access). Several blades are lost or known only from old drawings"
+ },
+ {
+  "correspondents": "none",
+  "region": "Scandinavia",
+  "cls": "C",
+  "source": "Objects with unread letter strings sweep (Dec 2026)",
+  "decode_ids": [],
+  "year": 1425,
+  "date": "about 1400-1450 (inventory); after 1450 (Hofberg)",
+  "title": "Hammar great bell, Sweden: 29 letters with axe, swastikas and a crowned O, called uninterpretable since 1706",
+  "place": "Hammar church, Askersund, Närke, Sweden",
+  "language": "unknown (Latin or Swedish, if it is text)",
+  "period": "15th century",
+  "shelfmark": "Hammars kyrka, great bell (storklocka), in the tower",
+  "folio_note": "Two lines in Hofberg's drawing (Nerikes gamla minnen, 1868, p. 148): E N a m(III) . K I a K E S M(?) m(bar) I a / K M(?) a M(?) a C I N R I a N A S E. The K signs and the C are mirrored, one A stands on its head, most small a's are underlined. Signs beside the letters: two swastikas, St Olaf's axe, a coin with a crowned O, a cross",
+  "status": "Unread. Peringskiöld wrote in 1706 that he found no meaning and took it for personal names with marks (\"Giorido Ase\"?). Hofberg 1868: many scholars have tried. Närkes kyrkor i ord och bild (early 20th c.): neither Hofberg nor others could read it. Nothing newer found on the web; Åmark 1960 not checked",
+  "why": "A bell that still hangs, with large clear letters, a drawing online and a record of failed attempts from 1706 on. Mirrored and turned letters suggest stamps set by someone who worked in reverse",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 4,
+  "score_note": "Too short for a statistical test. m(bar) I a looks like the usual short form of Maria (reading of this sweep, not checked). The start of the text is not known, and the drawing was made by hand",
+  "verify": "Read Åmark, Sveriges medeltida kyrkklockor (1960), under Hammar, and ask Örebro läns museum or ATA for photographs or a rubbing",
+  "links": [
+   {
+    "label": "Hofberg 1868, chapter 12 (Wikisource)",
+    "href": "https://sv.wikisource.org/wiki/Nerikes_gamla_minnen/Kapitel_12"
+   },
+   {
+    "label": "Drawing (Wikimedia Commons)",
+    "href": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Nerikes_gamla_minnen_148c.jpg"
+   },
+   {
+    "label": "Närkes kyrkor i ord och bild, p. 172",
+    "href": "https://runeberg.org/narkyrk/0172.html"
+   }
+  ],
+  "seen": "image",
+  "prior_art": "known.py: nothing. DECODE search \"bell\" and \"Glocke\": nothing. Extended web search 27 Dec 2026 (Swedish): no reading. Åmark 1960 not checked",
+  "needs_archive_scan": "partly",
+  "access_note": "Drawing online; a photograph of the band was not found"
+ },
+ {
+  "correspondents": "none",
+  "region": "Scandinavia",
+  "cls": "C",
+  "source": "Objects with unread letter strings sweep (Dec 2026)",
+  "decode_ids": [],
+  "year": 1480,
+  "date": "about 1480",
+  "title": "Kräcklinge great bell, Sweden: 30 clear minuscules that make no sense forwards or backwards",
+  "place": "Kräcklinge church, Närke, Sweden",
+  "language": "unknown (Latin or Swedish, if it is text)",
+  "period": "15th century",
+  "shelfmark": "Kräcklinge kyrka, great bell (storklocka), in the bell frame south of the church",
+  "folio_note": "Two lines in Hofberg's drawing (Nerikes gamla minnen, 1868, p. 148), 16 and 14 letters. Read here with the letter forms of the Tångeråsa bell of 1495, by the same founder: [large M or P-ligature] n e(mirrored?) n i e i m p/x a r i a g e s / n c d c a(?) g n i n p/x r v(?) v d/o. Several values open",
+  "status": "Unread. Hofberg 1868: a perfectly neat inscription that gives no reasonable meaning forwards or backwards; the type must have been jumbled. Närkes kyrkor i ord och bild (early 20th c.): perhaps a cipher whose key has not been found. The county board's page today: \"otydbar inskription\". Åmark 1960 not checked",
+  "why": "The same founder cast a bell at Tångeråsa with a plain, dated text (Anno Domini 1495 ... maria clocca, Conradus bishop of Strängnäs), so he could set words and his letter forms are known",
+  "importance": 3,
+  "solvability": 3,
+  "difficulty": 3,
+  "score_note": "Line 2 may be an alphabet from b: read before that idea came up, its letters n c d c a g n i n p r v v o have c, d, g and i in their own places (scripts/abc_bell.py: p = 0.03 by place, 0.0035 by order, both before allowing for about ten strings and directions tried). The other letters are look-alikes (n for b and h, c for e). In line 1 \"m . a r i a\" can be seen. The Kozolupy bell below has the same mix, IHS, Maria and an alphabet. A suggestion, not a reading",
+  "verify": "Read Åmark, Sveriges medeltida kyrkklockor (1960), under Kräcklinge; get a photograph of the band and check whether line 2 runs b c d e f g h i ... p r t v",
+  "links": [
+   {
+    "label": "Hofberg 1868, chapter 12 (Wikisource)",
+    "href": "https://sv.wikisource.org/wiki/Nerikes_gamla_minnen/Kapitel_12"
+   },
+   {
+    "label": "Drawing (Wikimedia Commons)",
+    "href": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Nerikes_gamla_minnen_148b.jpg"
+   },
+   {
+    "label": "Närkes kyrkor i ord och bild, p. 295",
+    "href": "https://runeberg.org/narkyrk/0295.html"
+   },
+   {
+    "label": "Länsstyrelsen Örebro, Kräcklinge kyrka",
+    "href": "https://www.lansstyrelsen.se/orebro/besoksmal/kulturmiljoer/kracklinge-kyrka.html"
+   }
+  ],
+  "seen": "image",
+  "prior_art": "known.py: nothing. DECODE search \"bell\" and \"Glocke\": nothing. Extended web search 27 Dec 2026 (Swedish): no reading. Åmark 1960 not checked",
+  "needs_archive_scan": "partly",
+  "access_note": "Drawing online; a photograph of the band was not found"
+ },
+ {
+  "correspondents": "none",
+  "region": "Germany",
+  "cls": "C",
+  "source": "Objects with unread letter strings sweep (Dec 2026)",
+  "decode_ids": [],
+  "year": 1350,
+  "date": "14th c. (Deutsche Inschriften 88)",
+  "title": "Söhlde bell (lost 1920): 77 capitals with a refrain VWESR",
+  "place": "Söhlde, Landkreis Hildesheim",
+  "language": "unknown (Latin or German, if it is text)",
+  "period": "unknown",
+  "shelfmark": "Söhlde, Martin-Luther-Kirche, bell sold and melted down in 1920; drawing in Mithoff, Kunstdenkmale und Alterthümer im Hannoverschen 3 (1875), Tafel VI",
+  "folio_note": "Read from the plate: MARIA [square] VWESR+ DODOENRMDONDENRMARINQVWESR+ ACGNQVWESR+ LCGNQVWESR+ LVWESR+ LCGNOICGNOF; lower rim GENV. The R after S may be K; C may be another uncial letter; the last sign is damaged",
+  "status": "Unread. Mithoff 1875: \"räthselhafte Umschrift\" with repetitions. Deutsche Inschriften 88 no. 14 prints the differing old copies (seen in search results only). The parish calls it cryptographic, Wikipedia arbitrary letters",
+  "why": "The longest single bell string met in this sweep, with a refrain and with letters in alphabetical order before it (A C G N Q V W): perhaps one of Poettgen's alphabet bells",
+  "importance": 2,
+  "solvability": 1,
+  "difficulty": 5,
+  "score_note": "Letter pairs fit neither Latin nor German (-0.22 and -0.27; real text 0.10 to 0.63), though the order is a little better than shuffled letters (p = 0.016 and 0.022). scripts/soehlde.py. No reading",
+  "verify": "Read Deutsche Inschriften 88 no. 14 in print for the other copies, and Poettgen, Sinnlose Glockeninschriften? (Jahrbuch für Glockenkunde 15/16, 2003/04, 53-64)",
+  "links": [
+   {
+    "label": "Mithoff 1875, scan",
+    "href": "https://archive.org/details/11307886bsb"
+   },
+   {
+    "label": "Wikipedia, Martin-Luther-Kirche (Söhlde)",
+    "href": "https://de.wikipedia.org/wiki/Martin-Luther-Kirche_(S%C3%B6hlde)"
+   }
+  ],
+  "seen": "image",
+  "prior_art": "known.py: nothing. DECODE search \"Soehlde\" and \"Glocke\": nothing. Extended web search 27 Dec 2026: no reading",
+  "needs_archive_scan": "no",
+  "access_note": "Plate online at archive.org (page image n262). The bell is gone"
+ },
+ {
+  "correspondents": "none",
+  "region": "Germany",
+  "cls": "C",
+  "source": "Objects with unread letter strings sweep (Dec 2026)",
+  "decode_ids": [],
+  "year": 1285,
+  "date": "last third of the 13th c. (Deutsche Inschriften 63)",
+  "title": "Güttersbach bell: a cryptogram of 34 capitals",
+  "place": "Güttersbach, Mossautal, Odenwald",
+  "language": "unknown (Latin or German, if it is text)",
+  "period": "unknown",
+  "shelfmark": "Güttersbach, Evangelische Kirche, bell in the tower; Deutsche Inschriften 63 (2005) no. 9",
+  "folio_note": "34 letters on the shoulder between double ridges, Gothic majuscules; B, M, Q, Y and Z do not occur. The letters themselves were not seen by this sweep",
+  "status": "Unread. The edition calls it a Kryptogramm and thinks of the protective power of the alphabet, as with the Jena founder. Poettgen thinks Herman Herlin of Jena the probable founder, but Herlin is documented 1430-1446, which does not fit the date",
+  "why": "An epigraphic edition names it a cryptogram, and it may belong with the ten Jena bells",
+  "importance": 2,
+  "solvability": 1,
+  "difficulty": 5,
+  "score_note": "No test: letters not seen. 34 letters are too few alone; add them to the 214 letters of the Jena group if the founder is the same",
+  "verify": "Take the letters from Deutsche Inschriften 63 no. 9 in print (inschriften.net bans ClaudeBot in robots.txt), then compare with the Jena bells",
+  "links": [
+   {
+    "label": "Deutsche Inschriften 63 no. 9",
+    "href": "https://www.inschriften.net/odenwaldkreis/inschrift/nr/di063-0009.html"
+   }
+  ],
+  "seen": "catalogue",
+  "prior_art": "known.py: nothing. DECODE search \"Glocke\": nothing. Extended web search 27 Dec 2026: no reading; catalogue wording known from search results only",
+  "needs_archive_scan": "yes",
+  "access_note": "Printed volume, or a person opening the page"
+ },
+ {
+  "correspondents": "none",
+  "region": "Poland-Lithuania",
+  "cls": "C",
+  "source": "Objects with unread letter strings sweep (Dec 2026)",
+  "decode_ids": [],
+  "year": 1310,
+  "date": "about 1310 (inner church inscription 1309)",
+  "title": "Toruń, St James: 38 relief letters on the west portal, almost no vowels, uninterpreted since 1851",
+  "place": "Toruń (Thorn), New Town",
+  "language": "unknown",
+  "period": "unknown",
+  "shelfmark": "Toruń, church of St James in the New Town, west portal, outer archivolt, glazed letter bricks",
+  "folio_note": "GPZGZFMPDVZGOGBVHO / NLLFGPNGHGHPQNL. FNDNG (Untermann 2014, p. 175, quoted by the coordinator). Schmidt 1935 no. 12 differs in places: Omega for M, C or L for H and G, U for the first L",
+  "status": "Unread. Untermann 2014: not interpretable since 1851; the bricks were probably reset in disorder in modern times, some on their side or upside down. Polish literature (search result): the plaques form no inscription and are probably spares from the choir frieze",
+  "why": "Real letters in a monumental place, with a scholar's transcription. Probably left-over or disordered letter bricks, not a cipher",
+  "importance": 2,
+  "solvability": 1,
+  "difficulty": 5,
+  "score_note": "scripts/torun.py ignores order: 38 letters with 4 vowels (6 at most), no A, E or I, and 8 G. In 20,000 stretches of the Latin Bible of that length the fewest vowels were 12 and none had 8 G; initials of Latin words never gave 8 G. So no reordering of a Latin text explains it. Spare bricks fit better: rare letters are what is left over",
+  "verify": "Compare with the letters used in the choir frieze: if the portal has the letters the frieze did not need, the case is closed",
+  "links": [
+   {
+    "label": "Untermann 2014",
+    "href": "https://doi.org/10.1515/9783110353587.169"
+   },
+   {
+    "label": "Photographs of the west front (Koło Naukowe UMK)",
+    "href": "https://kolomedievi.umk.pl/fototeka/255/fasada-zachodnia-i-portal-glowny"
+   }
+  ],
+  "seen": "catalogue",
+  "prior_art": "known.py: nothing for this church. Extended web search 27 Dec 2026: no reading",
+  "needs_archive_scan": "partly",
+  "access_note": "Photographs of the front online, not examined for the letters"
+ },
+ {
+  "correspondents": "none",
+  "region": "Central Europe",
+  "cls": "C",
+  "source": "Objects with unread letter strings sweep (Dec 2026)",
+  "decode_ids": [],
+  "year": 1475,
+  "date": "second half of the 15th c.",
+  "title": "Libiš bell, Bohemia: a band of minuscules nobody has read",
+  "place": "Libiš, Mělník district, Bohemia",
+  "language": "unknown (Latin or Czech, if it is text)",
+  "period": "15th century",
+  "shelfmark": "Libiš, church of St James the Greater, smaller bell in the wooden belfry",
+  "folio_note": "One band at the upper edge. The letters were not transcribed by this sweep; a popular article gives a transcription (site not opened, its robots.txt bans anthropic-ai)",
+  "status": "Unread according to Czech Wikipedia. The popular article counts it among the \"enigmatic inscriptions\" and thinks the founder could not write",
+  "why": "The bell exists and a strip photograph of the whole band is on Wikimedia Commons. The Kozolupy bell, of the same kind, turned out to hold a backwards alphabet",
+  "importance": 2,
+  "solvability": 3,
+  "difficulty": 3,
+  "score_note": "Not tested. First test: is it an alphabet, IHS and Maria, written backwards?",
+  "verify": "Transcribe the band from the photograph and run scripts/abc_bell.py on it",
+  "links": [
+   {
+    "label": "Photograph of the band (Wikimedia Commons)",
+    "href": "https://commons.wikimedia.org/wiki/File:Kostel_sv_jakuba_v_libi%C5%A1i_n%C3%A1pis_na_zvonu.jpg"
+   },
+   {
+    "label": "Czech Wikipedia",
+    "href": "https://cs.wikipedia.org/wiki/Kostel_svat%C3%A9ho_Jakuba_V%C4%9Bt%C5%A1%C3%ADho_(Libi%C5%A1)"
+   }
+  ],
+  "seen": "catalogue",
+  "prior_art": "known.py: nothing. Extended web search 27 Dec 2026: no reading",
+  "needs_archive_scan": "no",
+  "access_note": "Photograph 2,091 x 106 pixels on Commons, not opened here (the image host had answered 429)"
+ },
+ {
+  "correspondents": "none",
+  "region": "Central Europe",
+  "cls": "C",
+  "source": "Objects with unread letter strings sweep (Dec 2026)",
+  "decode_ids": [],
+  "year": 1480,
+  "date": "about the end of the 15th c.",
+  "title": "Kozolupy bell, Bohemia: an \"enigmatic\" string that is an alphabet written backwards, with three words still unread",
+  "place": "Kozolupy, Plzeň-North district, Bohemia",
+  "language": "Latin alphabet, IHS and Maria; rest unknown",
+  "period": "15th century",
+  "shelfmark": "Kozolupy, church of St Stephen, bell no. 2 in the inventory of Fouňová 2020 (59 cm wide, relief of St James)",
+  "folio_note": "shy + krkmy [bell sign] vyhoms + yrap [bell sign] zxomtsrhponmikyigxedrba + mairma [bell sign]",
+  "status": "Called enigmatic in the inventory of 2020. Explained in part here on 27 Dec 2026: backwards, the long group is abrdexgiykimnophrstmoxz, the 23-letter alphabet with look-alikes (r for c, x for f, h for q). shy backwards is yhs (IHS); mairma is probably Maria. krkmy, vyhoms and yrap are not read",
+  "why": "It shows what at least some \"meaningless\" bell strings are, and gives a test for the others",
+  "importance": 2,
+  "solvability": 3,
+  "difficulty": 2,
+  "score_note": "scripts/abc_bell.py: 14 of 23 letters stand in their own place in the alphabet, 16 in order; none of 20,000 shuffles did as well (p < 0.0001). Rests on the printed transcription, not on a photograph",
+  "verify": "Compare with Podlaha 1908 (Stříbro district, pp. 143-144) and Chvátal and Krčmář 2006, p. 143, and look for an earlier recognition of the alphabet",
+  "links": [
+   {
+    "label": "Fouňová 2020, thesis, pp. 118-119",
+    "href": "https://dspace.cuni.cz/bitstream/handle/20.500.11956/122791/130294999.pdf?sequence=1&isAllowed=y"
+   }
+  ],
+  "seen": "catalogue",
+  "prior_art": "known.py: nothing. Extended web search 27 Dec 2026: nobody found who saw the alphabet; Podlaha 1908 and Chvátal and Krčmář 2006 not checked",
+  "needs_archive_scan": "no",
+  "access_note": "Transcription in the open-access thesis"
+ },
+ {
+  "correspondents": "none",
+  "region": "Central Europe",
+  "cls": "C",
+  "source": "Objects with unread letter strings sweep (Dec 2026)",
+  "decode_ids": [],
+  "year": 1500,
+  "date": "probably 15th to 16th c.",
+  "title": "Žebnice bell, Bohemia: about 40 minuscules called enigmatic",
+  "place": "Žebnice, Plzeň-North district, Bohemia",
+  "language": "unknown",
+  "period": "unknown",
+  "shelfmark": "Žebnice, church of St James the Greater, bell no. 2 in the inventory of Fouňová 2020 (51 cm wide)",
+  "folio_note": "a son + aea [flower] cerh [flower] afcoadtxashoo + nys + n..lo [flower] cl : z [flower] oaob [flower] oca [flower]",
+  "status": "Unread; called enigmatic in the inventory of 2020",
+  "why": "Same kind of band, same district as Kozolupy, with a printed transcription",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "score_note": "scripts/abc_bell.py on the long group: not an alphabet in either direction (p = 0.51 and 1.00). Too short for more",
+  "verify": "Get a photograph; compare with Podlaha 1912 (Kralovice district), p. 263",
+  "links": [
+   {
+    "label": "Fouňová 2020, thesis, p. 209",
+    "href": "https://dspace.cuni.cz/bitstream/handle/20.500.11956/122791/130294999.pdf?sequence=1&isAllowed=y"
+   }
+  ],
+  "seen": "catalogue",
+  "prior_art": "known.py: nothing. Podlaha 1912 not checked",
+  "needs_archive_scan": "partly",
+  "access_note": "Transcription in the open-access thesis"
+ }
+]
