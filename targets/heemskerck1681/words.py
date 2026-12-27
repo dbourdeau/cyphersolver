@@ -15,7 +15,7 @@ for l in open("words.txt"):
     if m: doc=m[1];i=0;S[doc]=[0,0,0];out.append(f"\n[{doc}]");continue
     for w,c in re.findall(r"(\S+):(\d+)(?=\s|$)",l):
         g=G[doc][i:i+int(c)];i+=int(c);dec="".join(K[x.rstrip("?")]["value"] if x.rstrip("?") in K else "·" for x in g)
-        if w[0]=="#": S[doc][2]+=1;out.append("⟨"+" ".join(g)+"⟩")
+        if w[0]=="#": S[doc][2]+=1;out.append("⟨"+(" ".join(g) or "lost")+"⟩")
         elif w[0]=="~": S[doc][1]+=1;out.append(f"{{{w[1:]}}}")
         else:
             ending=len(g)>1 and g[0] in K and K[g[0]]["kind"]=="word"
