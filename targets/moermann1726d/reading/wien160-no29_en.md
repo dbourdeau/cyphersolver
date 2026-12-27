@@ -1,6 +1,6 @@
 # Draft no. 29 of Mörmann to the Elector Max Emanuel, Vienna, 11 and 12 February 1726, with the beginning of its postscript (BayHStA, Gesandtschaft Wien 160, images 137 right-146 right)
 
-Working translation by a Claude agent. **Bold** = in cipher. {word} = probable (a value given from the context, grade D). [word] = supplied or corrected. ‹word› = open. H.I.M. = His Imperial Majesty; Y.E.H. = Your Electoral Highness. Formal phrases are shortened. An envoy reports talks and rumours here, not established facts.
+Working translation by a Claude agent. **Bold** = in cipher. {word} = probable (a value given from the context, grade D). [word] = supplied or corrected. A single {s} in the German text (number 72) is not marked here. ‹word› = open. H.I.M. = His Imperial Majesty; Y.E.H. = Your Electoral Highness. Formal phrases are shortened. An envoy reports talks and rumours here, not established facts.
 
 [137 right] To His Electoral Highness in Bavaria. 12 February 1726.
 

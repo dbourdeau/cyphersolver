@@ -267,7 +267,7 @@
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 3,
+  "sessions": 4,
   "first_date": "2026-12-25",
   "last_date": "2026-12-27"
  },
@@ -326,14 +326,20 @@
    "kind": "sibling key",
    "what": "Four values with words of the time above them in Wien 159 (moermann1726c), read alike by two blind copies, now grade B: 21, 153, 237, and 1130 voll (was vol). One more word sure: 1776 of 1917. The rest of Wien 160 looked at on small images. Words above the numbers only on images 108-110, and on Wien 161 image 068: one reading, by an agent who knew the key, has frau above 558, eines above 511, niemahl above 825. Not counted until two blind copies confirm it.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "Two blind copies of Wien 160 images 108-110 and Wien 161 image 068 left, by two agents of the same model: 348 numbers agree, 280 with the same word above. 558 frau read alike at 4 places: grade A. 511 eines (both read einer) and 825 niemahls (both read vermuth) not confirmed, still grade D. 72 s back to grade D: ss above it here, s at one place before. Now 1788 of 1917 words sure.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "read in part",
-  "fraction_read": 0.926,
+  "fraction_read": 0.932,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "outcome.texts, cipher words, strict: 1776/1917; probable, supplied and open words are holes.",
+  "fraction_read_source": "outcome.texts, cipher words, strict: 1788/1917; probable, supplied and open words are holes.",
   "key": "partial",
   "method": "read with known key",
   "method_basis": "402 of 410 values from moermann1726c and moermann1726b; 8 from the context of this volume, one of them (1130) since confirmed by a word of the time in Wien 159.",
@@ -357,9 +363,9 @@
   ],
   "gaps": [
    {
-    "item": "values given from the context (frau, eines, Befelch, umb, sehr ...)",
+    "item": "values given from the context (eines, niemahls, Befelch, umb, sehr ...)",
     "blocker": "workable",
-    "detail": "two blind copies of Wien 160 images 109-110 and Wien 161 image 068 may confirm frau (558), eines (511) and niemahls (825): then 1803 of 1917; Befelch, umb, sehr, ich and wie need other pages"
+    "detail": "two blind copies of Wien 160 images 108-110 and Wien 161 image 068 did not confirm eines (511) and niemahls (825); these and Befelch, umb, sehr, ich and wie need other pages with words above the numbers; Wien 156 has many, not all copied"
    },
    {
     "item": "images 001-029, 104-136, 147-186, 205-207: not copied",
@@ -391,8 +397,8 @@
     "summary": "The English envoy has come from Munich; the jealousy this may cause. He may betray the Bavarian talks to Sinzendorff; the Palatine ministers are said to be sold to the Imperial court; the treaty on the vicariate may not be ratified.",
     "cipher_markup": "**",
     "cipher_words": 143,
-    "holes": 10,
-    "read_share": 0.93,
+    "holes": 11,
+    "read_share": 0.923,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole.  reading_review is left to the reviewer."
    },
    {
@@ -405,11 +411,11 @@
     "reading": "reading/wien160-7jan1726.md",
     "reading_review": {"grade": "B", "by": "PR review of #4027 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Long connected German on the marriage plan; 592 of 642 words sure, some raw spellings and open words. First part read closely."},
     "translation": "reading/wien160-7jan1726_en.md",
-    "summary": "Mörmann proposes to Sinzendorff, as his own idea, {a} marriage of the Emperor's first {lady} daughter with a Bavarian prince yet to be born. Sinzendorff puts it off. Rival suitors: Spain, Saxony, Lorraine. Words in braces rest on context.",
+    "summary": "Mörmann proposes to Sinzendorff, as his own idea, {a} marriage of the Emperor's first lady daughter with a Bavarian prince yet to be born. Sinzendorff puts it off. Rival suitors: Spain, Saxony, Lorraine. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 642,
-    "holes": 50,
-    "read_share": 0.922,
+    "holes": 37,
+    "read_share": 0.942,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole.  reading_review is left to the reviewer."
    },
    {
@@ -442,8 +448,8 @@
     "summary": "The marriage again: Sinzendorff asks how one is to speak of a prince who is not born. The Emperor will not let his hands be tied; Don Carlos should {never} come to the Empire; a Countess Badiani might be promised money to help. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 173,
-    "holes": 11,
-    "read_share": 0.936,
+    "holes": 10,
+    "read_share": 0.942,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole.  reading_review is left to the reviewer."
    },
    {
@@ -459,8 +465,8 @@
     "summary": "The Palatine envoy at Vienna courts Mörmann and speaks of accession to the Spanish peace on conditions; no decision yet. Mörmann fears for the Bavarian lands if an {enemy} should enter them, and recalls that the grandfather of the Elector had joined Austria and lost Munich. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 480,
-    "holes": 34,
-    "read_share": 0.929,
+    "holes": 36,
+    "read_share": 0.925,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole.  reading_review is left to the reviewer."
    },
    {
@@ -473,11 +479,11 @@
     "reading": "reading/wien160-12mar1726.md",
     "reading_review": {"grade": "B", "by": "PR review of #4027 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected German: Sinzendorff on the marriage; 440 of 476 words sure, uneven spelling. First part read closely."},
     "translation": "reading/wien160-12mar1726_en.md",
-    "summary": "Mörmann at last speaks with Sinzendorff of a marriage between the Emperor's first {lady} daughter and Bavaria. Sinzendorff: the Elector has no prince yet, and one would be ten years too young. Mörmann: then the Austrian lands should come to Bavaria. Words in braces rest on context.",
+    "summary": "Mörmann at last speaks with Sinzendorff of a marriage between the Emperor's first lady daughter and Bavaria. Sinzendorff: the Elector has no prince yet, and one would be ten years too young. Mörmann: then the Austrian lands should come to Bavaria. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 476,
-    "holes": 36,
-    "read_share": 0.924,
+    "holes": 35,
+    "read_share": 0.926,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole.  reading_review is left to the reviewer."
    }
   ],
