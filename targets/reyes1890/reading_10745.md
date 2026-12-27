@@ -15,11 +15,13 @@ B. Reyes
 
 The cipher gives *latrs* (67.55.60.71.50, confirmed on the scan). *latr[o]s* ("thieves"), with an o left out by the writer, is a proposal only: a supplied letter is a hole, and the word is not counted.
 
+In *revoltosos* the third number on the scan is 68, which is j (corrected on 27 December 2026 from telegrams with a clear text, issue #4442). The v is 86, so the two figures were probably exchanged by the writer. The word is certain by the sense, but it is counted as a hole.
+
 ## Marked runs (for replay.py)
 
 ```marked
 10745_R1: nos sirven
 10745_R2: espía
 10745_R3: latr[o]s
-10745_R4: revoltosos
+10745_R4: re[v]oltosos
 ```

@@ -41,6 +41,8 @@ No other notice headed KSV is among the 4,054 crops in Reinhard's copy of Mülle
 
 ## Transcription doubts
 
+Copied again without sight of our transcription by twocool with Claude (issue #4404, 27 Dec 2026), from the same crop: 50 of 50 letters the same, also the b of position 4. The hash of the copy and its decode were checked here. The copyist had seen the length (50 letters) in `profile.json`. No person compared the letters.
+
 - none: the contributor's transcription (50 body letters in two lines, 39 + 11) matched Müller's crop letter for letter in the maintainer review of 13 Dec 2026 (the crop was opened there) and again on 22 Dec 2026 (AI agent), and the decode gives continuous French; the b of position 4 is plainly printed (checked: image, decode).
 
 ## Remaining gaps

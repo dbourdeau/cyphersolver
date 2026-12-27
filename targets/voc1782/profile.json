@@ -55,7 +55,7 @@
     "partial": false
    },
    "length": {
-    "tokens": 2095,
+    "tokens": 2097,
     "distinct": 31,
     "unit": "mixed",
     "measured": true,
@@ -65,7 +65,7 @@
     "by": "llm from images",
     "source": "Nationaal Archief 1.04.02 inv. 4537, scans 251-254 (1400 px color IIIF)",
     "image_quality": "good",
-    "notes": "2,095 non-deleted cipher tokens across 159 lines. Internal blind review of scan 252 matched 571/577 tokens (5 pinched 18. vs 10. disputes + 1 overwritten 24.). Clear draft scan 248 and copybook scan 136 were opened during archival triage before transcription. On 25 December 2026 Craig Vander Galien checked 3 target signs here blind by eye (read l. on w19, could not decide 8. on w396, read 10 on w177 and on clear 18. control V13; agreed on clear 10. control w113): all 5 disputed 18./10. words on scan 252 stay marked and uncounted under the cautious count (407/419 = 97.14%). Craig has not reviewed the full reading."
+    "notes": "2,097 non-deleted cipher tokens across 159 lines. Internal blind review of scan 252 matched 571/577 tokens (5 pinched 18. vs 10. disputes + 1 overwritten 24.). Clear draft scan 248 and copybook scan 136 were opened during archival triage before transcription. On 25 December 2026 Craig Vander Galien checked 3 target signs here blind by eye (read l. on w19, could not decide 8. on w396, read 10 on w177 and on clear 18. control V13; agreed on clear 10. control w113): all 5 disputed 18./10. words on scan 252 stay marked and uncounted under the cautious count (407/419 = 97.14%). Craig has not reviewed the full reading."
    }
   },
   {
@@ -257,9 +257,9 @@
    "what": "Added the 9 September 1756 wartime recognition signal (NL-HaNA 1.04.02 inv. 4532 scan 0073, verso 0074, docket 0076; signed C. Van der Hoop) to voc1782 so all texts using the 20 August 1749 key sit in one folder. Two independent blind AI transcriptions agreed on 73/73 cipher tokens (60 drawn signs matching 27 existing rows of key.tsv + 13 reverse letter-numerals; 89/89 strict lettered words, 0 holes; night-lantern check 4+2=6). Combined totals across all four documents: 1,412/1,449 strict words (97.45%). Human review: none on the 1756 signal (Craig Vander Galien checked single signs only in the 1782 letters).",
    "result": "worked"
   },
-  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 6843 tokens, 60 types, nl-modern order 4: reading -2.105 per letter; random keys -7.035 (z 7.3); key annealed onto shuffled ciphertext best -4.73 (mean -4.763, z 153.3); annealer on the real text -2.091. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-27", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 6845 tokens, 60 types, nl-modern order 4: reading -2.105 per letter; random keys -7.035 (z 7.3); key annealed onto shuffled ciphertext best -4.711 (mean -4.749, z 95.4); annealer on the real text -2.091. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {"validation": {"date": "2026-12-26", "model": "nl-modern", "file": "validation.tsv", "tokens": 6843, "types": 60, "tokens_per_type": 114.05, "score": -2.105, "nulls": {"random keys": {"n": 200, "mean": -7.035, "sd": 0.672, "max": -5.288, "z": 7.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.763, "sd": 0.017, "max": -4.73, "z": 153.3, "p": 0.1429}}, "power": -2.091, "verdict": "pass", "notes": "claimed per-occurrence score -2.12; polyphony 0.0; 108 unread tokens left out; annealer on the real text from random keys reached -2.091"}, 
+ "outcome": {"validation": {"date": "2026-12-27", "model": "nl-modern", "file": "validation.tsv", "tokens": 6845, "types": 60, "tokens_per_type": 114.08, "score": -2.105, "nulls": {"random keys": {"n": 200, "mean": -7.035, "sd": 0.672, "max": -5.288, "z": 7.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.749, "sd": 0.028, "max": -4.711, "z": 95.4, "p": 0.1429}}, "power": -2.091, "verdict": "pass", "notes": "claimed per-occurrence score -2.12; polyphony 0.0; 108 unread tokens left out; annealer on the real text from random keys reached -2.091"}, 
   "class": "already solved",
   "key": "recovered",
   "method": "read after matching with key from external sources",
@@ -276,6 +276,13 @@
   "verification": ["independent clear copy", "key confirms", "historical consistency", "statistical test"],
   "provenance": "contributed",
   "credits": [
+   {
+    "who": "teamciara",
+    "role": "verification",
+    "date": "2026-12-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4399",
+    "note": "Typed inv. 4537 scan 253 (523 numbers) and the 1749 letter table before opening our files: the 26 letters and the ship sign agree; two numbers missing in our copy of scan 253 line 6 found (gevalle, not geval). Made by Claude Code; no person took part."
+   },
    {
     "who": "contemporary",
     "role": "prior solution",

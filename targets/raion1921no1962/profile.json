@@ -1,0 +1,193 @@
+{
+ "schema_version": 1,
+ "target": "raion1921no1962",
+ "title": "RAION radiogram, Pyotr Voikov (Moscow) to Boris Stomonyakov (Berlin), copy to Kopp, 29 April 1921 (catalogue 12110)",
+ "documents": [
+  {
+   "id": "12110",
+   "country": "Soviet Russia",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Heading and signature in clear; no decipherment on the sheet."
+   },
+   "read": "read in part",
+   "date": "1921-04-29",
+   "year": 1921,
+   "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 4, PDF p. 33 (f. 452, middle)",
+   "route": "Pyotr Voikov (Moscow) -> Boris Stomonyakov (Berlin)",
+   "places": {
+    "from": "Moscow",
+    "to": "Berlin"
+   },
+   "pages": 1,
+   "length": {
+    "tokens": 62,
+    "distinct": 20,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_sheet.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200704084659id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_4.pdf#page=33",
+    "image_quality": "good",
+    "notes": "The review of PR #4410 compared the 13 groups with the scan. Two groups are lost."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "RAION cipher of 1921: Russian in Latin letters under one columnar transposition of 7 columns.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "key_order": "not applicable",
+  "word_division": "none",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Catalogue entry, repository, issues and pull requests."
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Not stated by the contributor (João Costa, joaocpst-code) beyond the use of Antigravity (Gemini Neon).",
+  "models": [
+   "Antigravity (Gemini Neon)"
+  ],
+  "tools": [
+   "replay.py",
+   "control.py"
+  ],
+  "sessions": "unknown",
+  "first_date": "unknown",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "The 13 groups transcribed from the scan of p. 33.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "solver",
+   "what": "All 720 orders of six columns scored; the best gives Russian with the last letter of every row missing.",
+   "result": "partial",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "what": "5,000 shuffled texts and 50 full searches on shuffled text: none reaches the score (control_results.json).",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "hypothesis",
+   "what": "Review: seven columns and one gap of two groups after vdims explain every row.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "first_break": true,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Order of six columns found from the ciphertext by trying all 720 orders; the review placed the seventh column and the two lost groups.",
+  "key_file": "key_w7.txt",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "provenance": "contributed",
+  "fraction_read": 0.231,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "Counted by the review of PR #4410 from decryption_w7.txt: 3 of 13 words stand whole.",
+  "gaps": [
+   {
+    "item": "Two lost groups (10 letters), which spoil 10 of 13 words",
+    "blocker": "illegible",
+    "detail": "Not on the only copy. The letters are clear from the sense but are not counted."
+   }
+  ],
+  "verification": [
+   "matched control"
+  ],
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "date": "2026-12-14",
+    "note": "only the language model of targets/swet1921"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "catalogue entry 12110"
+   },
+   {
+    "who": "joaocpst-code",
+    "role": "solution",
+    "date": "2026-12-27",
+    "source": "https://doi.org/10.5281/zenodo.25677339",
+    "note": "transcription, column order, reading, translation and controls, with Antigravity (Gemini Neon)"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "12110",
+    "label": "Voikov to Stomonyakov, copy to Kopp, RAION radiogram (29 April 1921)",
+    "state": "read in part",
+    "transcription": "transcription_sheet.txt",
+    "decryption": "decryption_w7.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "Russian",
+    "cipher_words": 13,
+    "holes": 10,
+    "read_share": 0.231,
+    "summary": "Pay Kopp two million German marks for the account of the Foreign Department of the Cheka and send us the receipt.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4410 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "One connected Russian sentence; the sense is certain although two groups are lost. 3 of 13 words whole."
+    }
+   }
+  ]
+ }
+}

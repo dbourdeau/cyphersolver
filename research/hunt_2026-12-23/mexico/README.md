@@ -59,3 +59,6 @@ None is in `ready.json`. No search limited to ww1ciphers.com was run, because no
 
 **Decision, 23 Dec 2026:** Colmex stays closed to scripts and agents. Its robots.txt bars AI crawlers by name, Anthropic's included, and Daniel
 agreed to leave the unread files (about 455) unless Colmex gives permission.
+
+**Changed by Daniel, 27 Dec 2026:** submissions from contributors that use Colmex files are accepted, whatever tool was used to
+open the files. The same holds for any other archive whose rules bar bots.

@@ -23,6 +23,14 @@ Fray Juan is very probably Giovanni Barelli, knight of St John and spy in the Le
 
 Sancho de Padilla's letter of 7 November 1573 (ff. 560r-561r, [signs](letter_padilla_transcription.txt)) has its text of the time on f. 562 ([text](letter_padilla_period_text.txt)). Carlos Ortega (coforfe), with Claude Code, built the table from the two, with the last part set aside: the frozen table gave 0.80 similarity there, the best of 200 shuffled tables 0.33 (his record). It gave a value to 377 of the 460 signs of Zúñiga's letter. The [margins](guzman_margin_passages.txt) of Guzmán de Silva's letters, with their decipherment of the time, then confirmed ten more signs.
 
+## The same key in 1572 (f. 259)
+
+Added 27 December 2026 (Carlos Ortega, issue #4196). Guzmán de Silva to Don John, Venice, 12 September 1572 ([signs](guzman_1572_f259_signs.txt)), has a decipherment of the time between the lines ([text](guzman_1572_f259_period_text.txt)), so it is not counted as a reading here. With a threshold saved first (0.70), the contributor's frozen table gave 0.70 of its letters, the later table 0.886, the best of 200 shuffled tables 0.116. The copyist knew the key and saw the old text.
+
+- Only the last two lines, f. 259v.6-7, have no decipherment. The contributor's later table gives *es menester llevar todas este[xs] porque son naturales en las republicas*. The sign *xs* stands once and is open. *90* porque and *109* republica come from that table, made with the margins; they are not in `key.tsv`, which holds the signs of f. 324 and of Padilla's letter.
+- In this letter *vu* is *Corfu* by the text of the time; in f. 566v (1573) it is *dinero*. Not settled. If *dinero* in f. 324 were not counted, that letter would have 199 of 209 words (95.2%), still read.
+- Proposals, not in `key.tsv`: *vo* diligencia, *106* razon, *14:* nu, *4:* de.
+
 ## What was checked
 
 - The review applied the key to all 20 lines: 460 signs, 101 different, the same output as the contributor's, with his later corrections (*Zo*, *Ta*).

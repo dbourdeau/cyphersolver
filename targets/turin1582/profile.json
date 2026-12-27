@@ -66,9 +66,9 @@
   "first_date": "2026-12-26",
   "last_date": "2026-12-26",
   "prior_solution": {
-   "exists": "unknown",
-   "found": "not found",
-   "where": "Contributor: this project's records. Printed correspondence of Mandelot and Villeroy not searched.",
+   "exists": "online",
+   "found": "after reading",
+   "where": "George Lasry, 29 May 2022: key and text of all 14 lines, on Satoshi Tomokiyo's page https://cryptiana.web.fc2.com/code/GL.htm (A Letter in BnF fr.15566), called preliminary there. Printed correspondence of Mandelot and Villeroy not searched.",
    "used": false
   },
   "inputs": [
@@ -130,6 +130,7 @@
   "key": "recovered",
   "key_file": "key.tsv",
   "method": "key recovered from ciphertext-only",
+  "first_break": false,
   "method_basis": "Solved from the signs with a language model and the plain French beside them; no decipherment and no key was known.",
   "key_evidence": "70 of 79 cipher words come out whole and join the plain French on both sides; correcting seven signs against the image removed five of the holes.",
   "contribution": [
@@ -177,10 +178,23 @@
   "credits": [
    {
     "who": "sabo",
-    "role": "new cipher with solution",
+    "role": "solution",
     "note": "Finding, transcription, key, reading, translation and controls, with Claude; text CC BY 4.0, code MIT.",
     "date": "2026-12-27",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4397"
+   },
+   {
+    "who": "lasry",
+    "role": "prior solution",
+    "note": "Key and text of all 14 lines, 29 May 2022; not known to the contributor at the time.",
+    "date": "2022-05-29",
+    "source": "https://cryptiana.web.fc2.com/code/GL.htm"
+   },
+   {
+    "who": "tomokiyo",
+    "role": "pointer",
+    "note": "Published George Lasry's solution on Cryptiana.",
+    "source": "https://cryptiana.web.fc2.com/code/GL.htm"
    }
   ],
   "texts": [

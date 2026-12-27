@@ -24,6 +24,20 @@ the telegram of 17 May, gives *ochenta mil uniformes* (eighty thousand uniforms)
 contributor's inference that the word names the day's table. Bernardo Montalvo (0xmontalvo) pointed to the page as unread in issue #3265; the text was
 found in the review of that issue, by an AI model. It is not counted in the figures below.
 
+## A telegram of January 1915 in the same key, with its decipherment (27 Dec 2026)
+
+General Alfredo Ricaut, Nuevo Laredo, to Carranza, Veracruz, 9 January 1915: AHSEDENA, Operaciones Militares, exp. XI/481.5/294, [PDF pp. 30-32](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_294.pdf#page=30), 255 numbers in pencil on three telegraph forms. In front of it lies the decipherment typed in Carranza's office ([p. 29](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_294.pdf#page=29)). **It was read in 1915; nothing here is a first reading, except the word *oro*, which the office sheet omits.** The maintainers' hunt of 23 December 2026 listed the telegram and its clear copy (`research/hunt_2026-12-23/mexico4/held.json`). Andrew Beling, with AI agents, came to it separately on 26 December from the Laredo cable of 4 January 1915, matched the key (issue #3298) and adds it at the maintainers' request.
+
+- **The key is the one Prabal Gupta found from the telegrams of 17 May 1915 to Nuevo Laredo** (rows starting Y, U, A, Q). The office sheet played no part in finding it, so it is an outside check: 242 of 255 numbers give the letter the office wrote. Of the 13 others, 7 are letters the office left out or spelled otherwise (three of them *oro*) and 6 are slips of the sender or the telegraphist, listed in [words_ricaut_1915-01-09.tsv](words_ricaut_1915-01-09.tsv).
+- **The key was in use by 9 January 1915**, four months before the telegrams it was found from. The Laredo cable of 4 January names it, as received, "clav cicular Ricaut".
+- **50 is r** in five clear places here; a sixth, cramped at a line end, could be 50 or 30, and r fits the word (*hacer*). This settles the one number on which the two readings of the Laredo cable differ (issue #3298).
+- **Count: 36 of 40 cipher words straight from the key (90%).** *mill[ó]n, urgent[e], re[c]hasados* and *entrad[a]s* each need a mended letter. The office sheet has the first three words, which makes 39 of 40 with it. Read in part.
+- **The office left out one cipher word.** Its text ends "carece de entrada"; the telegram goes on 17 20 17, *oro*: the customs house has no income in gold.
+
+[Reading](reading_ricaut_1915-01-09.md) · [English](translation_ricaut_1915-01-09.md) · [output of the key](decryption_ricaut_1915-01-09.txt) · [numbers](transcription_ricaut_1915-01-09.txt) · [office sheet](office_copy_ricaut_1915-01-09.txt) · `python decode_ricaut.py --check`
+
+Two AI agents copied the 255 numbers from the images, the second without seeing the first: 254 agree. The other (line 7 of the message, sixth number, under a blot of purple ink) is 57 or, less likely, 37; it is e with either value. The second copy marked nine numbers as doubtful; in eight of them its first choice is ours. The typed office sheet shows through on the three pages, partly legible; the second copyist saw it and reports not using it. No person has checked the images. We did not look for this telegram on George Lasry's WWI Cipher Repository. It is not counted in the figures for the ten telegrams.
+
 ## Read share over cipher words only (16 Nov 2026)
 
 README Conventions now count the read share over the words written in cipher, holes by words, sure words only.
@@ -67,6 +81,7 @@ Craig Vander Galien (issue #2379, 14 Dec 2026; Gemini and OpenAI Codex as tools 
 - 15 cipher words the reading repairs without a bracket (`decryption.txt` gives other letters: gralen, ricauf, pertrechoi, dispocion, dollores and others), counted as holes - blocker: needs-physical-access; only the CEHM scans can show whether each is the clerk's slip (a hole under the read bar, the keys being rebuilt) or a typing slip in the transcription; the scans were reached on 15 Dec 2026 (visor.cehm.org.mx) but these words have not been re-read on them, so the blocker type is owed a review
 - A human check of the transcription against the CEHM scans (the contributor compared sample pages, not every difference) - blocker: needs-physical-access; the scans were reached on 15 Dec 2026 and may not be redistributed, and the full comparison has not been made, so the blocker type is owed a review
 - Narváez (2019), Ángel and Morales-Luna (2008), the CEHM fondo XXI key sheets and Obregón (1917) for the same tables - blocker: needs-physical-access; not checked by the contributor and not available to the project
+- Ricaut, 9 January 1915: four words with a mended letter (mill[ó]n, urgent[e], re[c]hasados, entrad[a]s) - blocker: needs-physical-access; slips of the sender or the telegraphist on the only copy known; only the sender's own draft, if it survives, could mend them. The office sheet gives three of the four words
 
 ## Escalation
 
@@ -88,3 +103,4 @@ Craig Vander Galien (issue #2379, 14 Dec 2026; Gemini and OpenAI Codex as tools 
 | `contributor_readme.md` | the contributor's notes |
 | `VERIFICATION.md` | what the project re-checked |
 | `profile.json` | the target profile |
+| `*_ricaut_1915-01-09.*`, `decode_ricaut.py` | the telegram of 9 January 1915: numbers, output of the key, word table, reading, English, the office sheet, and the script that checks them |

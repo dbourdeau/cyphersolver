@@ -179,7 +179,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "NL-HaNA 1.01.02 inv. 8585, scan 98 right: the memoir in clear. Krämer 1892, p. 254, lists the memoir by date. No earlier key found on 23 Dec 2026. The memorial of 6 April is there too, no. 103 (scans 0131-0132), and in a Dutch translation of the time beside the cipher copy.",
+   "where": "NL-HaNA 1.01.02 inv. 8585, scan 98 right: the memoir in clear. Krämer 1892, p. 254, lists the memoir by date, and on pp. 279-280 retells the content of the letter of 5 May 1677 (fourth piece). No earlier key found on 23 Dec 2026. The memorial of 6 April is there too, no. 103 (scans 0131-0132), and in a Dutch translation of the time beside the cipher copy.",
    "found": "after reading",
    "used": false
   },
@@ -291,7 +291,7 @@
   "first_break": false,
   "gaps": [
    {
-    "item": "Three-digit codes of the Dutch letters in inv. 387 (scan 0053) and inv. 388",
+    "item": "Three-digit codes of the Dutch letters in inv. 387 (scan 0053)",
     "blocker": "not-attempted",
     "detail": "Outside these two documents. All 226 scans of inv. 388 were looked at small: the other cipher passages seen have decipherments of the time."
    },
@@ -301,9 +301,9 @@
     "detail": "The clear text is on scans 62-70. Scan 76 was set aside to test the codes of 1675-11-25_instruction/codes.tsv."
    },
    {
-    "item": "Codes 186, 135 and 227 of Chièze's extract of 5 May 1677",
+    "item": "Code 227 (Italie) of Chièze's extract of 5 May 1677",
     "blocker": "open-codes",
-    "detail": "Each occurs once and rests on the clear copies. A second text with these codes and its clear would test them."
+    "detail": "It occurs once and rests on the clear copies. A second text with this code and its clear would test it. 135 and 186 are confirmed by targets/chieze1676_1678."
    },
    {
     "item": "Chièze's letter of 5 May 1677 as Fagel received it",
@@ -340,7 +340,7 @@
     "cipher_words": 108,
     "holes": 8,
     "note": "Cipher words are the 108 groups of numbers between stops. The eight holes are copying slips, one code outside the key and two disputed numbers; the clear copy of 1676 settles all eight. No person has read it against the image.",
-    "summary": "Chièze tells the King that the 40,000 florins a month cover only the bread wagons, that the States cannot carry more, and that delay over the eight regiments asked for by Villahermosa will leave affairs in an inextricable perplexity."
+    "summary": "Chièze tells the King that the 40,000 florins a month cover only the bread wagons and that the States cannot carry more; there is little hope of the army of 22,000 men, since Villahermosa asks for eight regiments, and without prompt help affairs will fall into an inextricable perplexity."
    },
    {
     "doc": "1675-11-25",
@@ -436,6 +436,6 @@
     "note": "Andrew Beling, with AI agents: Chièze's extract of 5 May 1677 located, transcribed and decoded with Brice Dudout's key, clear copies found, three code words added; not a first reading."
    }
   ],
-  "notes": "No first reading is claimed: all three texts were already in clear in the States General archive. This folder adds the key and the transcriptions."
+  "notes": "No first reading is claimed: all four texts were already in clear in the States General archive. This folder adds the key and the transcriptions."
  }
 }

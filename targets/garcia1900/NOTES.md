@@ -18,14 +18,14 @@ Key made from 17420 and applied to 15709: 56 of 57 covered groups right (0.982);
 No person has checked the transcription. All readers are the same model.
 
 ## Remaining gaps
-- Nine numbers of 15709 without a value (18, 20, 25, 31, 46, 64, 67, 72, 76) - blocker: workable; they do not occur in 17420. The clear of 15709 can give them. They are not added, so that the key stays the one that was tested.
+- Nine numbers of 15709 without a value (18, 20, 25, 31, 46, 64, 67, 72, 76) - blocker: workable; they do not occur in 17420. Values found on 27 Dec 2026 by Tarruck Wheeler, with Claude (issue #3725), from the order of the alphabet: 18 = t, 20 = l, 25 = j, 31 = f, 46 = p, 64 = o, 67 = q, 72 = v, 76 = y. The clear of 15709 agrees with all nine (repeated in the review). They are not in the key file, so that the key stays the one that was tested.
 
 ## Escalation
 - [x] siblings: 17419 and 17421 opened: letters in clear from 1900 to García, without a key.
 - [x] clear-pages: page 2 of 15709 has the clear of both telegrams.
 - [n/a] known-keys: the texts are known, and the key comes from their clear.
 - [x] print: see Prior work; Narváez's book of 2019 not seen.
-- [ ] key-rebuild: the nine numbers above are left open.
+- [x] key-rebuild: the nine numbers above follow from the order of the alphabet and agree with the clear (27 Dec 2026).
 - [n/a] retry: both texts are known from the period clear, so there is no reading to try again.
 
 ## Prior work

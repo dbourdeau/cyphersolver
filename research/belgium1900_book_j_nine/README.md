@@ -64,4 +64,4 @@ Sense, judged by us (units outside the four values that fit a connected sentence
 - Sense was judged by the reader, who knew the reading; only the score is computed.
 - The machine text of the scan was not proofread; some places may sit one line off (542 is the likeliest case). Blank lines and the 00 lines were not looked up by eye except where marked.
 - The places were looked up by an AI agent. Nobody has collated them against the printed page.
-- Book B (eight telegrams to Brussels, weekday key) and book L (the long telegram of 30 May) were not tried here.
+- Book B (eight telegrams to Brussels, weekday key) and book L (the long telegram of 30 May) were not tried here. Added 27 Dec 2026: Book B is the same dictionary, disguised, and is read in part in `targets/joostens1900/` (PR #4418). Its telegrams suggest, as probable, *Tsungli Yamen* for 9484 (image 539) and the Peking-Hankow railway or its company for 2170 (image 553).
