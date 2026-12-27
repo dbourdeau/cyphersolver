@@ -1,0 +1,12 @@
+Checks made by the contributor for this folder, 27 Dec 2026. The readings were known before the check.
+Model: Spanish letter sequences of order 4 from Don Quijote (Project Gutenberg #2000), no spaces, k and w folded (log score per letter). Each run in cipher is scored by itself. A key is the starting letters of the rows in use.
+
+1. All 17,576 keys for rows 1 to 3 on t1 alone: best W, P, O, -2.269. t2 alone (it has no number of row 3): best W, P with any third letter, -2.150.
+2. Both with W, P, O: -2.247. Second best key: W, P, S, -2.351.
+3. Best of 2000 keys with the 78 values shuffled: -6.925.
+4. The same message in another key (PARALLEL.tsv). 85 of the 96 cipher words of t1 are also in that telegram; 21 of the 85 stand there in clear, among them *noche*, *saldrá*, *correos rápidos*, *hombres de caballería* and *bandoleros*. The other 11 are other wording or another form of the same word (*general* for *gral*, *la Boquilla* for *esa*).
+5. Second reading. An AI model read the groups from the scans for the Zenodo record. On 27 Dec 2026 a model of the same family copied the 602 groups again from the scans without opening that transcription. It differed in none.
+
+Figures 1 to 3 come from key_test.py in this folder:
+  python key_test.py quijote.txt
+The text of Don Quijote is Project Gutenberg #2000; the same file is in the Zenodo record. The random keys use a fixed seed.

@@ -1,0 +1,216 @@
+{
+ "schema_version": 1,
+ "target": "martinez1918b",
+ "title": "Gen. Eugenio Martínez to Col. J. Gonzalo Escobar, two telegrams, June 1918 (AHSEDENA, exp. XI/481.5/77): shifted alphabets starting at S and Z, read",
+ "documents": [
+  {
+   "id": "t1",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/77, part 1, PDF p. 144",
+   "date": "5 June 1918",
+   "year": 1918,
+   "country": "Mexico",
+   "route": "Chihuahua -> Parral, Chihuahua",
+   "places": {
+    "from": "Chihuahua",
+    "to": "Parral, Chihuahua"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 124,
+    "distinct": 28,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/t1.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_77_1.pdf#page=144",
+    "image_quality": "good",
+    "notes": "Typed, with a typed signature; office notes and strokes in pencil. The sheet does not name the key. The upper edge is torn. Groups struck out by the typist in runs 1 and 8 are not counted. No letters over or under the numbers."
+   }
+  },
+  {
+   "id": "t2",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/77, part 1, PDF p. 153",
+   "date": "6 June 1918",
+   "year": 1918,
+   "country": "Mexico",
+   "route": "Chihuahua -> Parral, Chihuahua",
+   "places": {
+    "from": "Chihuahua",
+    "to": "Parral, Chihuahua"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 76,
+    "distinct": 30,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/t2.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_77_1.pdf#page=153",
+    "image_quality": "good",
+    "notes": "Typed, with a typed signature; office notes and strokes in pencil. The sheet does not name the key. Marked \"MUY URGENTE\". A group struck out by the typist in the last run is not counted. No letters over or under the numbers."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Runs of the alphabet a to z over 1-26 and 27-52, starting at s and z. The numbers above 52 do not occur in these telegrams.",
+  "symbol_kind": "digits",
+  "word_division": "none",
+  "distinct_symbols": 36,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "Searched on 27 Dec 2026 in this repository: the shelfmark XI/481.5/77 and the names in targets/, research/ and catalogue.json; nothing found (martinez1923 is another matter of the same general, five years later, in another cipher). Not checked: DECODE and Cryptiana live, HCPortal, www.ww1ciphers.com. Print: the names Rueda Quijano and Elpidio Rodríguez, Valle de Zaragoza and the date were searched by program in texts downloaded on 25 and 26 Dec 2026: Barragán, Historia del Ejército y de la Revolución Constitucionalista (vols. I to III), Valadés on Murguía (1935, in the INEHRM reprint of 2007), Loyo's thesis on Amaro, FRUS and the OCR of some pages of El Pueblo. Only the two newspaper letters named under Test in NOTES.md were found, and they do not print the telegrams. Fabela's Documentos históricos and Narváez's book of 2019 were not searched for these. This does not show that they are unpublished.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Bernardo Montalvo directed the work. No person has checked the transcriptions or the readings.",
+  "tools": [
+   "Node.js search over the four starting letters, scored with Spanish quadgrams"
+  ],
+  "models": [
+   "Claude Fable 5.2 and Claude Opus 5.6, run by Bernardo Montalvo"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "solver",
+   "technique": [
+    "hill climbing",
+    "key-structure hypothesis",
+    "language-model scoring"
+   ],
+   "what": "Search over the starting letters of the table, telegram by telegram, scored with Spanish quadgrams.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Exhaustive search over the two rows in use gives S, Z on each telegram alone; the two score -2.494; best of 2000 shuffled keys -6.565. A third telegram, not in the folder, scores -2.209 with nothing changed.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Search over the starting letters of the two rows in use, scored with Spanish letter sequences; repeated by the contributor on each telegram alone.",
+  "contribution": [
+   "none"
+  ],
+  "fraction_read": 1,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "40 of 40 cipher words in two telegrams with every letter from the key as written.",
+  "verification": [
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-27",
+   "verdict": "pass",
+   "notes": "Contributor check, not docs/_validate.py: see verification/."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "montalvo",
+    "role": "new cipher with solution",
+    "note": "Issue #3298: found the telegrams; transcription, key and readings, made with Claude. Zenodo 10.5281/zenodo.25595075, CC BY 4.0.",
+    "date": "2026-12-23"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the rows 53-78 and 79-00",
+    "blocker": "no-key-material",
+    "detail": "no number of these rows in the two telegrams"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "t1",
+    "label": "Telegram, 5 June 1918, XI/481.5/77, part 1, PDF p. 144",
+    "transcription": "transcriptions/t1.txt",
+    "decryption": "texts/t1_decryption.txt",
+    "reading": "texts/t1_reading.md",
+    "translation": "texts/t1_translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 1,
+    "cipher_words": 24,
+    "holes": 0,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "Martínez orders Escobar to leave Parral with the infantry and the small cannon, in a column that General Ernesto García will command."
+   },
+   {
+    "doc": "t2",
+    "label": "Telegram, 6 June 1918, XI/481.5/77, part 1, PDF p. 153",
+    "transcription": "transcriptions/t2.txt",
+    "decryption": "texts/t2_decryption.txt",
+    "reading": "texts/t2_reading.md",
+    "translation": "texts/t2_translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 1,
+    "cipher_words": 16,
+    "holes": 0,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "Martínez has three hundred men of the local Defensas of Providencia, Valle de Olivos and Balleza sent to Santa Cruz de Herrera, to be there on the day of the attack."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository. The scan is linked."
+ }
+}
