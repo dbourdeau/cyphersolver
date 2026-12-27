@@ -218,3 +218,11 @@ For the count of 634.1: capital rested on 20 alone, and viaje on 40 alone (now "
 for pendiente and señor both words could count as read, which would give 9 of 12 (0.75). We have not changed the count
 (7 of 12), the reading or any review; that is for the maintainers. provechoso (53, 82), ranchero (12) and dicho (82) stay
 not read.
+
+## Five more 1885 pairs, 5-12 Dec 1885 (27 Dec 2026)
+
+See `siblings_1885_dec/`: DLI.3.496, 499, 533, 551 and 555 carry contemporary translations in the same key. The frozen
+key agrees with them on 566 of 576 sure occurrences (conditional agreement, same definition as above), and 10 of the 14
+groups confirmed on the earlier pairs recur, 51 times, none contrary. Groups 12, 82 and 53 get no new sure occurrence.
+66 stands for "ll" (ellas, lleva, Valle; seen by eye, the script only takes "ch" as two letters). 58 is mostly s but not
+uniform. The count of 634.1 (7 of 12), the reading and the review are not changed.

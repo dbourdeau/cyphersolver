@@ -222,6 +222,15 @@
    ],
    "what": "Ten runs R1-R10 (68 groups) compared with transcription_634.txt: all agree; key_frozen.tsv reproduces decryption_634.txt; R8's 13 is group 57 (R8.6), so the comment that said group 52 was corrected; no change to key or reading (issue #2238, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Five further cipher/translation pairs of 5-12 Dec 1885 (DLI.3.496, 499, 533, 551, 555; siblings_1885_dec/), test written and hashed before transcription. Frozen key: 566 of 576 sure occurrences agree; 10 of the 14 values confirmed on the earlier pairs recur (51 occurrences, none contrary). Groups 12, 82 and 53 get no new sure occurrence; 66 stands for ll (remark made after the test). Not a new reading; no count or review field changed.",
+   "result": "worked"
   }
  ],
  "outcome": {
