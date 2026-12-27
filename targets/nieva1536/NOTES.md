@@ -1,6 +1,6 @@
 # Cipher paper of the Count of Nieva, Italy, early 1536 (BNE Mss/1757, f. 36)
 
-Status: read in part, open avenues. 181 of 194 cipher words (93.3%); the holes are single letters, missing or put right.
+Status: read in part. 181 of 194 cipher words (93.3%); the holes are slips of the writer: single letters, missing or wrong on the paper.
 Key state: recovered (21 signs, every sign with a value).
 
 Catalogue 11978. Madrid, Biblioteca Nacional de España, Mss/1757, f. 36r-v ([scan](https://bnedigital.bne.es/bd/es/viewer?id=87962e33-0e02-45ca-8c39-3eded2e35e73&page=40), image 40, right half; f. 36v on image 41): 16 lines of cipher, 773 signs. The last words of f. 36r and three lines on f. 36v are in clear.
@@ -31,7 +31,22 @@ Carlos Ortega (coforfe), with Claude Code, set lines 12-16 aside, made the table
 - The reading has the letters of the key output and nothing else outside the brackets.
 - On lines 12-16 the repository's Spanish model gives -2.41 per letter; the best of 500 shuffled tables gives -4.44.
 - `docs/_validate.py` on all lines ([pairs](validation.tsv)): -2.16 per letter, verdict pass. The solver, started from random tables, reached the same score to two decimals; on shuffled signs its best was -3.74.
-- The signs were not compared with the scan. No person has checked the signs or the reading.
+- 27 December 2026: all 16 lines compared with the image of f. 36r in the contributor's repository (`docs/img/papel_en_cifra.jpg`, 1236 x 1400), by an AI agent for Brice Dudout that knew the text. No sign differs from `transcription.txt`. The 13 words were enlarged one by one; see the next section.
+- No person has checked the signs or the reading.
+
+## The 13 words on the image
+
+The rule was written before the image was opened: a word counts only if the sign on the paper is the one the word needs; a slip of the writer stays a hole. **All 13 are written as transcribed, so the count stays 181 of 194.**
+
+| words | on the paper |
+|---|---|
+| *llamr*, *genral*, *certficado*, *gerr*, *sennria*, *trenueua* | a letter is missing; no trace of a sign and no gap for one |
+| *muoha*, *cfrecido*, *mqui*, *m* | one sign is the letter meant, left in clear: *c* in mucha, *o* in ofrecido, *a* in aquí, *a* alone |
+| *dor* | a clear sign for *d* where *p* is meant |
+| *tomse* | a letter is missing; the *m* is thick, perhaps written over another sign, and is read as transcribed |
+| *ginba* | *g i n b a*; a smear over the *g*, and before the word a stroke like an insertion mark with a blot above it. A sign may be lost under the blot |
+
+So four of the five words with a wrong sign have one cause: the writer forgot to encipher a letter. This was noticed after the rule was fixed. It explains the slips but gives those signs a second value, which the README counts as a hole. It also suggests *a tomado* ("has taken", with *a* for *ha* as in *a cfrecido*) for the word printed as "m [ha]".
 
 ## Prior work
 
@@ -39,15 +54,16 @@ None found by the contributor. Archives and printed editions were not checked. T
 
 ## Transcription doubts
 
-- *Ginba* (36r.12) - read: as written; checked: image, decode (by the contributor); smudged at the start, perhaps Ginebra (Geneva), open
+- *Ginba* (36r.12) - read: as written; checked: image, decode (by the contributor); smudged at the start, perhaps Ginebra (Geneva), open; a stroke like an insertion mark and a blot stand before it (image, 27 December 2026)
 
 ## Remaining gaps
 
-- 13 words with a slip or a missing letter (*muoha*, *llamr*, *genral*, *dor*, *certficado*, *cfrecido*, *tomse*, *mqui*, *trenueua*, *m*, *ginba*, *gerr*, *sennria*) - blocker: workable (look at each on the image: slip of the writer, or misreading of the sign)
+- 12 slips of the writer (*muoha*, *llamr*, *genral*, *dor*, *certficado*, *cfrecido*, *tomse*, *mqui*, *trenueua*, *m*, *gerr*, *sennria*) - blocker: needs-physical-access; the signs are right as transcribed. Only a draft or a decipherment by the addressee, if one survives, could show the words
+- *ginba* - blocker: needs-physical-access; the original could show whether a sign lies under the blot
 
 ## Open avenues
 
-The 13 words above. If four of them turn out to be misreadings of a sign, the paper reaches 95%.
+None on the image: the 13 words were looked at on 27 December 2026 and none is a misread sign. A draft or a decipherment of this paper would be needed.
 
 ## Escalation
 
@@ -56,7 +72,7 @@ The 13 words above. If four of them turn out to be misreadings of a sign, the pa
 - [x] known-keys: none needed; the key was made from the text
 - [x] print: not found by the contributor; archives and editions not checked
 - [x] key-rebuild: every sign has a value
-- [ ] retry: the 13 words on enlarged images
+- [x] retry: the 13 words on enlarged images (27 December 2026): all as transcribed
 
 ## Provenance and licence
 
