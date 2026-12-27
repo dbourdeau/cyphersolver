@@ -56,7 +56,7 @@
     "location": [
      "interlinear"
     ],
-    "source": "The State Department clerk's words above the numbers, 1841, on the despatches themselves (M31 roll 33). The outcome is told in Foreign Relations of the United States 1907, part 2, document 375, with no mention of the code.",
+    "source": "The State Department clerk's words above the numbers, 1841, on the despatches themselves (M31 roll 33). W. R. Manning, Diplomatic Correspondence of the United States: Inter-American Affairs 1831-1860, vol. XI (1939), docs. 5249-5250, pp. 316-317, prints No. 21 and Ferrer's enclosed note with the coded parts decoded, from that decipherment; found on 27 Dec 2026, after this reading. The outcome is told in Foreign Relations of the United States 1907, part 2, document 375, with no mention of the code.",
     "partial": false
    },
    "length": {
@@ -126,7 +126,7 @@
     "location": [
      "interlinear"
     ],
-    "source": "The State Department clerk's words above the numbers, 1841, on the despatches themselves (M31 roll 33). The outcome is told in Foreign Relations of the United States 1907, part 2, document 375, with no mention of the code.",
+    "source": "The State Department clerk's words above the numbers, 1841, on the despatches themselves (M31 roll 33). W. R. Manning, Diplomatic Correspondence of the United States: Inter-American Affairs 1831-1860, vol. XI (1939), doc. 5253, pp. 320-321, prints the coded passage of No. 34 decoded (an extract); found on 27 Dec 2026, after this reading.",
     "partial": false
    },
    "length": {
@@ -215,8 +215,8 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "in archive",
-   "where": "The State Department clerk's words above the numbers, 1841, on the despatches themselves (M31 roll 33). The outcome is told in Foreign Relations of the United States 1907, part 2, document 375, with no mention of the code.",
+   "exists": "in print",
+   "where": "In print: W. R. Manning, Diplomatic Correspondence of the United States: Inter-American Affairs 1831-1860, vol. XI, Spain (Washington, 1939), docs. 5249, 5250 and 5253, pp. 316-317 and 320-321 (HathiTrust osu.32435028060382, full view), prints No. 21 with Ferrer's enclosed note of 3 April 1841, and an extract of No. 34, with the coded parts decoded in small capitals; Nos. 17, 33 and 43 are not printed. It was found on 27 Dec 2026, after this reading, and was not used for it. In archive: the State Department clerk's words above the numbers, 1841, on the despatches themselves (M31 roll 33), which Manning's text follows word for word; they were seen while the groups were transcribed. The outcome is told in Foreign Relations of the United States 1907, part 2, document 375, with no mention of the code.",
    "found": "before attempt",
    "used": true
   },
@@ -233,9 +233,9 @@
   "models": [
    "AI agents (model not named)"
   ],
-  "sessions": 2,
+  "sessions": 3,
   "first_date": "2026-12-24",
-  "last_date": "2026-12-25"
+  "last_date": "2026-12-27"
  },
  "solution": [
   {
@@ -265,6 +265,12 @@
   {
    "date": "2026-12-24",
    "what": "Andrew Beling: Foreign Relations 1907 part 2 document 375 and House Ex. Doc. 121 (1852) read; Manning vol. XI not seen.",
+   "kind": "literature search",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "what": "Andrew Beling: Manning vol. XI (1939) read on HathiTrust. It prints Nos. 21 and 34 decoded and fills all eleven holes of those two despatches with the words this reading put in brackets. In five places it has the clerk's words where the code gives others (I have to announce, the 2nd of November, acceptable, punctually and annually, domestic arrangements), and dollars twice where the code has no plural mark; the frames were looked at again and the code stands in each (NOTES.md). No count changes.",
    "kind": "literature search",
    "result": "worked"
   }
@@ -298,6 +304,14 @@
     "who": "contemporary",
     "role": "prior solution",
     "note": "the State Department clerk who wrote the words above the numbers in 1841 (M31 roll 33), name unknown; the dockets send three of the despatches to Mr. Markoe"
+   },
+   {
+    "who": "wrmanning",
+    "role": "prior solution",
+    "covers": "Nos. 21 and 34, and Ferrer's note enclosed in No. 21",
+    "date": "1939",
+    "source": "W. R. Manning, Diplomatic Correspondence of the United States: Inter-American Affairs 1831-1860, vol. XI (1939), docs. 5249, 5250, 5253, pp. 316-317, 320-321; https://babel.hathitrust.org/cgi/pt?id=osu.32435028060382&seq=366",
+    "note": "printed the coded parts decoded, in small capitals, following the Department's decipherment; found on 27 Dec 2026 on HathiTrust, after this reading, and agrees with its fills"
    },
    {
     "who": "ajbeling",
@@ -336,12 +350,12 @@
    {
     "item": "No. 21: few, which, with, serious, opposed, until, hasten, that",
     "blocker": "illegible",
-    "detail": "The figures are clear and the fault is the writer's (no blocker type for a writer's error). The clerk supplies the words."
+    "detail": "The figures are clear and the fault is the writer's (no blocker type for a writer's error). The clerk supplies the words, and Manning vol. XI (1939) prints the same words."
    },
    {
     "item": "No. 34: preservation, of (twice)",
     "blocker": "illegible",
-    "detail": "The figures are clear and the fault is the writer's (no blocker type for a writer's error). The clerk supplies the words."
+    "detail": "The figures are clear and the fault is the writer's (no blocker type for a writer's error). The clerk supplies the words, and Manning vol. XI (1939) prints the same words."
    },
    {
     "item": "No. 43: Gonzalez, intendant",
