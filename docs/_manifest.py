@@ -2549,6 +2549,11 @@ PAGES = [
          blurb='On the last page of a Greek volume of sermons somebody wrote two sentences in the usual numeral cipher: a prayer, and a count of the homilies in the book, which is right. Small clear letters above part of the note agree. No person has checked the reading.',
          quote='This book has forty-five homilies',
          rights='Oxford, Bodleian Libraries, MS. Barocci 233, f. 379v (image detail via Digital Bodleian, CC BY-NC 4.0)'),
+    dict(slug='iviron496', footer_date='December 2026', label='Arsenios signs in cipher, Iviron 496', year='25 January 1618', y=1618.07, place='Mount Athos, Iviron Monastery', st='solved', stt='key from the ciphertext',
+         title='Arsenios signs in cipher: a note of 1618 in an Athos manuscript (Iviron 496)',
+         blurb='A catalogue of 1900 printed thirty Greek letters from a book on Mount Athos with a question mark. Moved twelve places in the alphabet, they are a signature: Arsenios, hieromonk, from Veria. One letter is changed and the last two are not explained. The leaf was not seen, and no person has checked the reading.',
+         quote='Arsenios, hieromonk, from Veria',
+         rights='Sp. Lambros, Catalogue of the Greek Manuscripts on Mount Athos II (1900), p. 157, public domain, via the Internet Archive'),
     dict(slug='sinaigr362', footer_date='December 2026', label='Golden Rule in dots, Sinai gr. 362', year='undated (15th to 17th century?)', y=1550.6, place='Sinai, St Catherine&rsquo;s Monastery', st='solved', stt='key from adjacent plaintext',
          title='The Golden Rule in dots: a cipher note in a Sinai manuscript (gr. 362)',
          blurb='A line of Greek on a back flyleaf has a few letters replaced by dots. The plain letters around them give the key, and the verse is known in clear from a manuscript of 982: the Golden Rule. One torn sign stays open. No person has checked the reading.',
@@ -8738,5 +8743,6 @@ IMAGES['supplgrec223'] = ('supplgrec223_lead.jpg', 'The first riddle, lines 1 an
 IMAGES['supplgrec636'] = ('supplgrec636_fox.jpg', 'The remedy on f. 137r, with the animals in cipher', 'Biblioth&egrave;que nationale de France, Suppl&eacute;ment grec 636 f. 137r, via Gallica')
 IMAGES['termini321'] = ('termini321_notizie.jpg', 'The first report of 1879, with the 19 letters', 'Notizie degli Scavi di Antichit&agrave; 1879, p. 20, via the Internet Archive')
 IMAGES['barocci233'] = ('barocci233_note.jpg', 'The note on f. 379v, with contrast raised', 'Oxford, Bodleian Libraries, MS. Barocci 233, f. 379v, via Digital Bodleian (CC BY-NC 4.0)')
+IMAGES['iviron496'] = ('iviron496_lambros.jpg', 'The two cipher notes as printed by Lambros', 'Sp. Lambros, Catalogue of the Greek Manuscripts on Mount Athos II (1900), p. 157, via the Internet Archive (public domain)')
 IMAGES['sinaigr362'] = ('sinaigr362_signs.png', 'The six signs, redrawn', 'Drawn here from Library of Congress, Greek Manuscripts 362 (00279380034-ms), frame 0242')
 IMAGES['reims1269'] = ('reims1269_catalogue.jpg', 'The cipher lines as printed in 1904', 'Catalogue g&eacute;n&eacute;ral des manuscrits des biblioth&egrave;ques publiques de France XXXIX (1904), p. 367, via the Internet Archive')

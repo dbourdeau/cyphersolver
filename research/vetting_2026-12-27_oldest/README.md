@@ -18,7 +18,7 @@ Five helper agents of one session took a group each; the session checked the ope
 our own files for all of them. Full records, with sources opened and not opened: `second_pass.json`. `scripts/apply.py` writes them into `leads.json`.
 
 - **New reading, 12849** (Athos, Iviron 496, no. 17): every letter moved twelve places in the 24-letter Greek alphabet. Lambros printed the note in 1900
-  with "= ?". It gives "Arsenios, hieromonk, from Veria"; one letter is changed (eta for kappa) and the last two are not explained. The note is of 1618, not 1518.
+  with "= ?". It gives "Arsenios, hieromonk, from Veria"; one letter is changed (eta for kappa) and the last two are not explained. The note is of 1618, not 1518. Written up as `targets/iviron496/`.
 - **The five leads left over from the first pass are promoted.** `unsolved.htm` and `GL.htm` were read in copies saved on 26 Dec 2026 (pages last changed
   29 Nov and 23 Oct 2026); neither names any of the 82.
 - **Weak entries among the nine:** 12838 was never seen: it rests on one catalogue line (length unknown, no scan), which the vetting bar allows for an archive-only item; 12886 on a redrawing of 18 signs; 12823 may be magical
