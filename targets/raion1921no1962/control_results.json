@@ -1,0 +1,44 @@
+{
+  "catalogue_id": 12110,
+  "dispatch": "RAION nr. 1463 / 1962 (29 April 1921, Pyotr Voikov, INO VChK 2,000,000 German marks)",
+  "surviving_width": 6,
+  "original_width": 7,
+  "letters": 62,
+  "key_0based_b2c": [
+    1,
+    0,
+    5,
+    2,
+    3,
+    4
+  ],
+  "raw_blind": {
+    "observed": -3.6492,
+    "exhaustive_6fact_rank": "1 / 720 (unique global maximum)",
+    "ctrl_1a_5000_random_keys": {
+      "mean": -5.0193,
+      "sd": 0.3301,
+      "max": -3.6492,
+      "ge": 6,
+      "draws": 5000,
+      "z": 4.15,
+      "note": "6/5000 = expected exact draws of the unique true permutation out of 6!=720"
+    },
+    "ctrl_1b_5000_shuffled_ct": {
+      "mean": -5.1798,
+      "sd": 0.3172,
+      "max": -3.8876,
+      "ge": 0,
+      "draws": 5000,
+      "z": 4.82
+    },
+    "ctrl_2_50_exact_6fact_nulls": {
+      "mean": -4.2965,
+      "sd": 0.1365,
+      "max": -3.9577,
+      "ge": 0,
+      "draws": 50,
+      "z": 4.74
+    }
+  }
+}

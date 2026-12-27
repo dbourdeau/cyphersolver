@@ -1,0 +1,310 @@
+{
+ "schema_version": 1,
+ "target": "charles1922",
+ "title": "Two letters of \"Charles\" and one of E. Torres to Félix Díaz, December 1921 and January 1922 (CEHM-Carso DCXXI, box 3): one number per letter",
+ "documents": [
+  {
+   "id": "DCXXI.3.304.1",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.3.304.1, page 1",
+   "date": "11 December 1921",
+   "year": 1921,
+   "country": "Mexico",
+   "route": "E. Torres (signed in cipher), León -> The Gonzalez Mercantile Co., New Orleans",
+   "places": {
+    "from": "León",
+    "to": "New Orleans"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "partial": true,
+    "source": "Notes of the time (foot of the page); see glosses.tsv."
+   },
+   "length": {
+    "tokens": 87,
+    "distinct": 22,
+    "unit": "symbols",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/3/304/1/DCXXI.3.304.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Copied once, before any key was applied; doubtful signs were looked at again enlarged. No second copy was made."
+   }
+  },
+  {
+   "id": "DCXXI.3.320.1",
+   "read": "read in part",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.3.320.1, page 1",
+   "date": "10 January [1922, by its place in the box; stamped \"JAN 23 ANS'D\"]",
+   "year": 1922,
+   "country": "Mexico",
+   "route": "\"Charles\" -> \"Querido Jefe\" (Félix Díaz)",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": true,
+    "source": "No clear of the cipher words on page 1."
+   },
+   "length": {
+    "tokens": 499,
+    "distinct": 26,
+    "unit": "symbols",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/3/320/1/DCXXI.3.320.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Copied once, before any key was applied; doubtful signs were looked at again enlarged. No second copy was made."
+   }
+  },
+  {
+   "id": "DCXXI.3.324.2",
+   "read": "read in part",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.3.324.2, page 1",
+   "date": "13 January [1922, by its place in the box; stamped \"JAN 23 ANS'D\"]",
+   "year": 1922,
+   "country": "Mexico",
+   "route": "\"Charles\" -> \"Estimado Caudillo\" (Félix Díaz)",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": true,
+    "source": "No clear of the cipher words on page 1."
+   },
+   "length": {
+    "tokens": 147,
+    "distinct": 23,
+    "unit": "symbols",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/3/324/2/DCXXI.3.324.2.0001.jpg",
+    "image_quality": "good",
+    "notes": "Copied once, before any key was applied; doubtful signs were looked at again enlarged. No second copy was made."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One two-figure number per letter, with RR (33), LL (87), CH (29) and Ñ (39) as letters of their own; the last figure is always 2, 3, 7, 8 or 9.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 28,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "during attempt",
+   "used": false,
+   "where": "Notes of the time on the page give the clear of some or all cipher words. Searched by shelfmark on 27 Dec 2026 in this repository (origin/main 55ad7a9c7ca: targets, catalogue, docs/keys.json, research) and in the diff of the open PR #3826: no hit. DECODE: not searched again; targets/mina1922/ariza_letters/NOTES.md reports no DCXXI record in its full public list of 23 Dec 2026. By the notes of catalogue 1445, Narváez 2015 treats only DCXXI.3.244.1, 3.250.2 and 6.588.1. Narváez's book of 2019 and HCPortal were not checked."
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Brice Dudout asked for the work. No person has checked the transcription or the reading.",
+  "tools": [
+   "Python scripts in this folder"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "The cipher runs of page 1. Copied once, before any key was applied; doubtful signs were looked at again enlarged. No second copy was made.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The held key of research/hunt_2026-12-23/mexico5 (from the interlined DCXXI.3.240.1), with two values added; the same table was rebuilt independently from DCXXI.3.320.1.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "prediction",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Not blind. The copyist had recognised words while copying, before any table was opened. Criterion 1 was hashed before a key was applied. (a) Our table, built from 3.320.1 alone, on 3.324.2: score 0.554 against 0.126 for the best of 200 shuffled copies: pass, but 3.324.2 had been seen. (b) The held key, unchanged, afterwards: 3.304.1 0.703 against 0.266, 3.320.1 0.619 against 0.144, 3.324.2 0.541 against 0.129: all pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The held key of research/hunt_2026-12-23/mexico5 (from the interlined DCXXI.3.240.1), with two values added; the same table was rebuilt independently from DCXXI.3.320.1.",
+  "key_evidence": "DCXXI.3.240.1 (Berber, 22 September 1921) is deciphered between the lines at the time and gives 26 values; the table rebuilt from 3.320.1 alone agrees with it in all 24 values that both have; the ink note at the foot of 3.304.1 agrees with five of its seven runs.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "fraction_read": 0.935,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "130 clean cipher words of 139 (scripts/decrypt.py)",
+  "verification": [
+   "matched control",
+   "statistical test",
+   "contemporary decipherment"
+  ],
+  "validation": {
+   "date": "2026-12-27",
+   "verdict": "pass",
+   "notes": "Not blind. The copyist had recognised words while copying, before any table was opened. Criterion 1 was hashed before a key was applied. (a) Our table, built from 3.320.1 alone, on 3.324.2: score 0.554 against 0.126 for the best of 200 shuffled copies: pass, but 3.324.2 had been seen. (b) The held key, unchanged, afterwards: 3.304.1 0.703 against 0.266, 3.320.1 0.619 against 0.144, 3.324.2 0.541 against 0.129: all pass."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "key or decipherment used",
+    "note": "The key held since the hunt of 23 Dec 2026 (research/hunt_2026-12-23/mexico5), which also lists the sister letters DCXXI.3.305.1, 3.311.1, 3.315.1 and others.",
+    "date": "2026-12-23"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "The hand that wrote the clear of 3.304.1 at its foot.",
+    "date": "1921"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "Catalogue entry 1445 and the sweep of 28 Oct 2026 point to the fonds.",
+    "date": "2026-10-28"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "The cipher runs, with Claude agents.",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "The letters decoded with the held key, with Claude agents.",
+    "date": "2026-12-27"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Slips of the typist in 3.320.1 and 3.324.2",
+    "blocker": "no-key-material",
+    "detail": "seven words of 3.320.1 and two of 3.324.2 are not letter for letter."
+   },
+   {
+    "item": "The sister letters",
+    "blocker": "workable",
+    "detail": "DCXXI.3.305.1, 3.311.1 and 3.315.1, listed in the hunt, are long and in this key; they are not worked here."
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "DCXXI.3.304.1",
+    "label": "DCXXI.3.304.1, 11 December 1921",
+    "transcription": "transcription.txt",
+    "decryption": "texts/DCXXI.3.304.1_decryption.txt",
+    "reading": "texts/DCXXI.3.304.1_reading.md",
+    "translation": "texts/DCXXI.3.304.1_translation.md",
+    "language": "es",
+    "state": "read",
+    "reading_review": {"grade": "A", "by": "PR review of #4427 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-27", "note": "15 of 15 cipher words. Each run fits the clear sentence around it; the note of the time agrees with five of the seven runs, differs in one (ferrocarriles), and does not cover the date line."},
+    "read_share": 1.0,
+    "cipher_words": 15,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "León. The writer is wholly surrounded by railways, so a rising there alone would fail; Jalisco and Michoacán should start first. The whole of the governor's guard would come over with him, although two of its leaders were made prisoners eight days before. All he needs is ammunition.",
+    "note": "15 of 15 cipher words clean. The letter ends on this page."
+   },
+   {
+    "doc": "DCXXI.3.320.1",
+    "label": "DCXXI.3.320.1, 10 January [1922, by its place in the box; stamped \"JAN 23 ANS'D\"]",
+    "transcription": "transcription.txt",
+    "decryption": "texts/DCXXI.3.320.1_decryption.txt",
+    "reading": "texts/DCXXI.3.320.1_reading.md",
+    "translation": "texts/DCXXI.3.320.1_translation.md",
+    "language": "es",
+    "state": "read in part",
+    "reading_review": {"grade": "A", "by": "PR review of #4427 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-27", "note": "90 of 97 cipher words. Coherent Spanish, an argument that holds from run to run; the seven holes are typing slips, one of them (run 14) with a second possible word."},
+    "read_share": 0.927,
+    "cipher_words": 97,
+    "holes": 7,
+    "cipher_markup": "⟦⟧",
+    "summary": "\"Charles\" sets out his plan from Guerrero: his sector is strategic not only for taking the capital but for cutting the government's retreat along the Acapulco road, which a good source says the enemy means to use. With arms his group could shut the enemy up in the mountains of Guerrero. If this \"master stroke\" is too much, there remains a march on the capital with twenty or thirty thousand men, once the support \"of the colossus\" comes. Of the other contingents, Ismael's group is the most interesting and that of the South is far off. Berber, a supporter of Félix Díaz, is disliked by the \"abogado\".",
+    "note": "90 of 97 cipher words clean. The letter ends on this page."
+   },
+   {
+    "doc": "DCXXI.3.324.2",
+    "label": "DCXXI.3.324.2, 13 January [1922, by its place in the box; stamped \"JAN 23 ANS'D\"]",
+    "transcription": "transcription.txt",
+    "decryption": "texts/DCXXI.3.324.2_decryption.txt",
+    "reading": "texts/DCXXI.3.324.2_reading.md",
+    "translation": "texts/DCXXI.3.324.2_translation.md",
+    "language": "es",
+    "state": "read in part",
+    "reading_review": {"grade": "A", "by": "PR review of #4427 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-27", "note": "25 of 27 cipher words. Coherent Spanish; the two holes are typing slips (Guerrero, desembarque)."},
+    "read_share": 0.925,
+    "cipher_words": 27,
+    "holes": 2,
+    "cipher_markup": "⟦⟧",
+    "summary": "\"Charles\" reports that Joaquín Méndez, a leader from Guadalajara and the youngest nephew of \"His Grace Mora y del Río\", has come over after a long talk, and brings the state of Jalisco: ten to fifteen thousand men to gather in Michoacán. The promises of \"Cantú and partners\" are called childish tricks. Guerrero, Guanajuato and the State of Mexico will give thousands more, five states in all, and over 4,000 men will secure the landing. Berber brought Méndez in.",
+    "note": "25 of 27 cipher words clean. The letter ends on this page."
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked. The review of the reading is left to the reviewer."
+ }
+}

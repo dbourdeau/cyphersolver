@@ -55,5 +55,20 @@ Two agents of the same model read the scan. The second had neither the key nor t
 ## Sister telegrams
 This key gives nothing on ANC1-700-T-412 (catalogue 2843, *A 75*, 23 April 1873, 65 groups, 39 different). The solver alone does not read that one either.
 
+Transcription and further tests by chikchikchak with Claude (issue #4438, 27 December 2026). Copied from the archive's viewer; not compared with the image here:
+
+```
+Me dicen de Madrid 29 08 18 13 24
+17 28 00 10 49 11 40 20 98 30 29 02 78
+05 68 08 47 46 38 62 34 26 49 75 15 17
+26 12 50 29 33 75 05 30 59 47 49 06 78
+18 59 22 26 34 62 59 82 13 08. Tambien 32
+59 57 05 36 40 22 52 24 59 85
+```
+
+- The two known tables are not shifts or multiples of one another (over all maps a·k + s mod 100 the best has 5 agreements of 17 shared cells, chance level; run again here: never more than 6), so they give no way to *A 75*.
+- Contributor's tests, not repeated: annealing gives many different false texts; 81 words and phrases of the day (*comisión permanente*, *plaza de toros* ...) at 731 places give nothing better than the run without a guess.
+- Not read. A clear text of the news sent from Madrid on 23 April 1873 would be the next thing to try.
+
 ## Prior work
 Contributor agp1p7 compared this telegram with the key of 15 October 1873 (*Clave L. 13*, PR #3071) and showed that the key does not fit; the count of 147 groups and the reading *Clave P. 37* are in that pull request too. An earlier attempt of ours the same day, on a transcription with two wrong groups, found nothing. No reading found: catalogue 2845 (check of 15 November), targets/, open pull requests and issues on 22 December 2026. DECODE, Cryptiana and HCPortal were not searched again live. No claim of priority.

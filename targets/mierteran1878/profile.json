@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "mierteran1878",
- "title": "Luis Mier y Terán, Veracruz, to the Minister of War, two telegrams of 22 and 24 August 1878, in the letter table of mierteran1879",
+ "title": "Luis Mier y Terán, Veracruz, to the Minister of War, two telegrams of 22 and 24 August 1878, in the letter table of mierteran1879; with two telegrams of 9 May 1879",
  "documents": [
   {
    "id": "11838 p. 77",
@@ -74,6 +74,78 @@
     "image_quality": "good",
     "notes": "Copied once from the image by the contributor's agent. In the review an AI agent compared the numbers with the page: no difference. No person has checked it."
    }
+  },
+  {
+   "id": "11850 pp. 62-65",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11850, PDF pp. 62-65",
+   "date": "1879-05-09",
+   "year": 1879,
+   "country": "Mexico",
+   "route": "Veracruz -> Mexico City",
+   "places": {
+    "from": "Veracruz",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 4,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 11850 p. 66-67.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 316,
+    "distinct": 59,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1879.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11850.pdf#page=62",
+    "image_quality": "good",
+    "notes": "Copied once from the image by the contributor's agent. Not compared with the image in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "11850 pp. 68-69",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11850, PDF pp. 68-69",
+   "date": "1879-05-09",
+   "year": 1879,
+   "country": "Mexico",
+   "route": "Veracruz -> Mexico City",
+   "places": {
+    "from": "Veracruz",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 11850 p. 70.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 73,
+    "distinct": 40,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1879.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11850.pdf#page=68",
+    "image_quality": "good",
+    "notes": "Copied once from the image by the contributor's agent. Not compared with the image in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -82,7 +154,7 @@
   ],
   "summary": "Two-digit numbers for letters. The tens figure picks one of three rows (6, 7, 8 = a to j; 2, 3, 9 = k to r; 1, 4, 5 = s to z), the units figure the letter in the row.",
   "symbol_kind": "digits",
-  "distinct_symbols": 46,
+  "distinct_symbols": 67,
   "diacritics": {
    "used": false
   },
@@ -101,7 +173,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "The Ministry deciphered them in 1878 (it had the first repeated to Puebla the next day, by the contributor); no decipherment of these two was seen in the file. The letter table was already in the repository (mierteran1879). The printed Archivo del General Porfirio Díaz and DECODE were not searched.",
+   "where": "The Ministry deciphered them in 1878 (it had the first repeated to Puebla the next day, by the contributor); no decipherment of these two was seen in the file. The letter table was already in the repository (mierteran1879). The printed Archivo del General Porfirio Díaz and DECODE were not searched. The two telegrams of 9 May 1879 have clear copies of the time in the same file.",
    "found": "not found",
    "used": false
   },
@@ -119,7 +191,7 @@
    "claude-opus-5-6"
   ],
   "first_date": "2026-12-26",
-  "last_date": "2026-12-26"
+  "last_date": "2026-12-27"
  },
  "solution": [
   {
@@ -145,6 +217,12 @@
    "technique": [
     "key matching"
    ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "Two telegrams of 9 May 1879 with clear copies (issue #4425): the later key of mierteran1879, unchanged, gives 376 of 389 letters. 36 corrected from l to q; 32, 55, 64, 75, 77 added; 35 = ñ from a second word.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -153,24 +231,25 @@
   "method": "read with known key",
   "method_basis": "The key of targets/mierteran1879 gives both texts. The contributor found it again without it, from clear copies of August 1878 and from the words.",
   "key_file": "key.tsv",
-  "key_evidence": "Key made from other telegrams, a year later; 22 of 25 cipher words come out whole, the other three have one slip or gap each.",
+  "key_evidence": "Key made from other telegrams, a year later; 22 of 25 cipher words come out whole, the other three have one slip or gap each. In the two telegrams of 9 May 1879 the later key of mierteran1879, unchanged, gives 376 of 389 letters.",
   "contribution": [
    "transcription",
    "key extended or corrected"
   ],
   "verification": [
    "key confirms",
-   "matched control"
+   "matched control",
+   "contemporary decipherment"
   ],
   "validation": {
    "date": "2026-12-26",
    "verdict": "too short",
    "notes": "The key comes from other texts; see mierteran1879 for its tests."
   },
-  "fraction_read": 0.88,
+  "fraction_read": 0.957,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 22 of 25 cipher words.",
+  "fraction_read_source": "89 of 93 cipher words: 22 of 25 in the first telegrams; in those of issue #4425 62 straight from the key, 5 with a slip from the clear copies and 1 not settled, of 68.",
   "provenance": "contributed",
   "credits": [
    {
@@ -192,6 +271,26 @@
     "role": "key or decipherment used",
     "note": "Clear copies of the telegrams on 11838 pp. 152 and 154.",
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11838.pdf#page=152"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher",
+    "date": "2026-12-27",
+    "note": "Two telegrams of 9 May 1879 with their clear copies, the numbers of 11838 p. 152, and the correction of 36. With Claude Opus 5.6; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4425"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-27",
+    "note": "Copies of the telegrams. With Claude Opus 5.6; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4425"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies of the telegrams of 9 May 1879 (exp. 11850 pp. 66-67 and 70).",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11850.pdf#page=66"
    }
   ],
   "texts": [
@@ -240,6 +339,53 @@
      "date": "2026-12-26",
      "note": "Read in Spanish: one connected sentence. 10 of 11 cipher words; one lacks its last letter. The ñ rests on this word alone. Compared with the scan. No person has checked it."
     }
+   },
+   {
+    "doc": "11850 pp. 62-65",
+    "label": "9 May 1879, first telegram: thirty horsemen at Paso de Buey",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_1879.txt",
+    "decryption": "decryption_1879.txt",
+    "reading": "reading_1879.md",
+    "reading_section": "## 9 May 1879, first telegram: thirty horsemen at Paso de Buey",
+    "translation": "translation_1879.md",
+    "summary": "Thirty horsemen and nine men on foot have passed; Colonel González asks for fifty horses.",
+    "cipher_words": 55,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "52 of 55 cipher words straight from the key, 3 with a slip in the numbers from the clear copy.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4425 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "Read in Spanish: connected text, clear and cipher together. 52 of 55 cipher words straight from the key, 3 with a slip in the numbers from the clear copy. Not compared with the scan. No person has checked it."
+    }
+   },
+   {
+    "doc": "11850 pp. 68-69",
+    "label": "9 May 1879, second telegram: the band goes to Cuatepozole",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_1879.txt",
+    "decryption": "decryption_1879.txt",
+    "reading": "reading_1879.md",
+    "reading_section": "## 9 May 1879, second telegram: the band goes to Cuatepozole",
+    "translation": "translation_1879.md",
+    "summary": "Forty rebels are on the way to Cuatepozole; González asks for a small force of cavalry.",
+    "cipher_words": 13,
+    "holes": 1,
+    "read_share": 0.923,
+    "floor_used": true,
+    "note": "10 of 13 cipher words straight from the key, 2 with a slip in the numbers from the clear copy, 1 not settled.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4425 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "Read in Spanish: connected text, clear and cipher together. 10 of 13 cipher words straight from the key, 2 with a slip in the numbers from the clear copy, 1 not settled. Not compared with the scan. No person has checked it."
+    }
    }
   ],
   "notes": "Same key as mierteran1879, not a new key.",
@@ -248,6 +394,11 @@
     "item": "Gobierno, Estado (22 August), determinado (24 August)",
     "blocker": "needs-physical-access",
     "detail": "Slips of the sender or the telegraph, plain on the sheets; only the sender's draft could show what was meant. The words are clear from the sense."
+   },
+   {
+    "item": "tomaron (9 May 1879, second telegram)",
+    "blocker": "no-key-material",
+    "detail": "The last letters have no number; the clear copy gives the word."
    }
   ]
  }

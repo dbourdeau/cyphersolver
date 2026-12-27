@@ -11,7 +11,7 @@ University of California, Riverside, Special Collections, Juan Silvano Godoi pap
 
 The hidden words name the people (Bravo, Brown, the house of Folle, Sosa) and the business: a true list of the goods, an invoice, a steamer and its crew. Brown fears a trick by Bravo and wants the goods in his own name, so that he can claim them if they are taken. An English house should take charge of the deposit for the same reason.
 
-The issue connects the letter with the expedition of Paraguayan exiles on the steamer Galileo. That comes from the clear text and from outside, not from the enciphered words; it was not checked here.
+The steamer has no name in the letter. The contributor first connected it with the *Galileo*, the ship of Godoi's failed expedition against President Bareiro, and has withdrawn this as a fact (27 December 2026): neither *Galileo* nor Bareiro stands in the clear text or in the cipher. The source named is H. G. Warren, *Rebirth of the Paraguayan Republic* (1985), which dates the expedition to June 1879, ten months after the letter; Bareiro took office only on 25 November 1878. The book was not seen in the review. The link stays a possibility.
 
 ## Key
 

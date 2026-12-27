@@ -35,6 +35,8 @@ After the maintainer's review of the pull request, each checked on the scan:
 
 Two signs were left out of the key because the slip gives no safe match: `1293. 3 cs` (p. 94, no word on the slip) and `128. 1288` (p. 131, where the slip has *disposición*).
 
+**December 1878.** tox5tox5 found the system in two telegrams of Plata from Morelia with clear copies, 17 and 29 December 1878 (exp. XI/481.4/11958, PDF pp. 316 and 322; issue #4425, CC BY 4.0, with Claude). In the first, 154 139 143 134 133 153 134 152 147 gives *Villachuato* with the numbers of point 1, *juguete* stands for *Jalisco* and *paciencia* for *la Piedad*. The full lists of signs were not posted and the pages were not opened in the review, so nothing was added to `key.tsv`.
+
 Note: `patino1878` (Bruno Patiño, Morelia, April 1878) also uses an alphabetically ordered numerical codebook, but with a different range (`400–6,400` for words, `30–319` for syllables) and without Plata's `132–160` letter shift or reversed alphabet.
 
 ## Other generals used the same book (26 December 2026)

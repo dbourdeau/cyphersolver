@@ -1,6 +1,6 @@
 # William Vans Murray, The Hague: letter to President John Adams, 21 August 1799, and six despatches to Timothy Pickering, 1798-1799 (not in the catalogue)
 
-Status: read in part, open avenues. Seven documents, 1,520 of 1,656 cipher words whole (91.8%). Three despatches (Nos. 26, 28, 35) are over 95%. Letter to Adams: 420 of 447 cipher words come whole from the attested key (94.0%; 376 until 26 Dec 2026). The plan and the conversation are clear. The holes are six numbers without a value (597, 802, 1066, 1156, 1164, 1419), printed numbers that are one figure away from the value the sentence wants, and values that come only from the context.
+Status: read in part, open avenues. Seven documents, 1,520 of 1,656 cipher words whole (91.8%). Three despatches (Nos. 26, 28, 35) are over 95%. Letter to Adams: 420 of 447 cipher words come whole from the attested key (94.0%; 376 until 26 Dec 2026). The plan and the conversation are clear. The holes are five numbers without a value (597, 802, 1066, 1156, 1419), 1164, which the clerk has as "bl" and which does not fit here, printed numbers that are one figure away from the value the sentence wants, and values that come only from the context.
 
 Contributed by warrofua (issue #3781, and #4030, #4031 and #4032 for the despatches to Pickering; CC BY 4.0 by the statement in issues #3719 and #3726, 25 Dec 2026).
 
@@ -46,6 +46,17 @@ The author posted two more lists in #3781 on 25 Dec: 230 numbers of the letter w
 - Seen in the review: roll 4, frames 0191 right, 0214 left, 0216 left and 0302 right (252, 333, 461, 811, 1133, 1212, 1376 and 1474 are as the author gives them); M34 roll 17, frames 0156, 0157 and 0159 (Crawford's 189 did, 306 rela, 380 ded, 508 after, 144 extrem, 784 thought). The other frames were not opened. Most of the values also stand in `pickering/key.tsv` with the grade "clerk".
 - The new sentence: "a monarchical [minister] would [not] be attended to on Such a point". "Monarchical" is well supported; the other two words each need one figure changed.
 
+## Search for the six open numbers (issue #3781, 27 Dec 2026)
+
+warrofua (with Google Gemini) reports a search of all frames of M42 rolls 4 and 5 (Murray's despatches, 1797-1801) and of the glossed pages in WE025 of M34 rolls 17 and 18 and M44 roll 2. No clerk writes a word over 597, 802, 1066, 1156 or 1419.
+
+- 1164 is "bl": M42 roll 5, frame 0209 left, "the republic" = 536 1137.892.1164.1534. Seen in the review. The sentence of the letter ("these included") does not take it, so the printed 1164 is probably a slip, and the word stays open.
+- 1066: the WE025 numbers 1095 "ty", 1193 "rive" and 1194 "cation" (M34 roll 17, M44 roll 2) give no verb for "would [1066] to settle". The printed number may be wrong, or its block is not known.
+- 1156 is one figure away from 1136 "it", which has the clerk's word; "its it" gives no sense, so nothing is entered.
+- WE025 760 "vention" agrees with the note that 1360 and 1361 may be exchanged; 783 "other" stands beside 784 "thought" (1382 here).
+
+The frames other than 0209 were not opened in the review. The count does not change.
+
 ## What was corrected
 
 The first post had 1313 give, 847 not used, 322 ger, 213 who, 769 ffer, 1582 for. The films show have, ary, sent, probab, pen, den. So "revolutionary amnesty" is not in the letter. 1582 breaks the block rule: a value from the rule is good evidence, not proof.
@@ -89,7 +100,7 @@ The author adds (26 Dec, frames and book not opened in the review): despatch No.
 - murray21aug1799.g223 `1393` ([their]) - blocker: open-codes: printed 1393; the clerk has 1398
 - murray21aug1799.g229 `878` ([and]) - blocker: open-codes: printed 878; the clerk has 879
 - murray21aug1799.g234 `704.1161.1543` (senat[e]) - blocker: open-codes: printed 1543; the clerk has 1548
-- murray21aug1799.g239 `1164` (#) - blocker: open-codes: no value for 1164
+- murray21aug1799.g239 `1164` (#) - blocker: open-codes: the clerk has 1164 "bl", which gives no sense here
 - murray21aug1799.g322 `31` ([objection]) - blocker: open-codes: "objection" stands one row from the place that the block rule gives
 - murray21aug1799.g331 `990.597` (for#) - blocker: open-codes: no value for 597
 - murray21aug1799.g365 `1163` ([be]) - blocker: open-codes: printed 1163; the clerk has 463
@@ -216,7 +227,8 @@ The author adds (26 Dec, frames and book not opened in the review): despatch No.
 - [x] print: Ford 1912 used by the author; Hill 1971 and Van der Jagt 2008 not seen.
 - [x] key-rebuild: the later clerk values and WE025 rows of the author (issue #3781, 25 Dec) applied to all seven documents.
 - [x] retry: letter to Adams 376 to 420 of 447 words (26 Dec 2026).
-- [ ] siblings, again: the six open numbers and eight values from the sense may stand under a clerk's word in other despatches of rolls 4 and 5.
+- [x] siblings, again: rolls 4 and 5 of M42 searched for the six open numbers by the contributor (27 Dec 2026): only 1164 has a clerk's word, "bl", and it does not fit.
+- [ ] print: the list WE025 in Weber 1979, pp. 443-454 (reference given by the contributor), nos. 397, 599, 625, 626, 1256, 1264.
 - [ ] physical: the manuscript is not online as far as known.
 
 ## Who

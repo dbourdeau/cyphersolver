@@ -1,0 +1,212 @@
+{
+ "schema_version": 1,
+ "target": "kopp1920no745",
+ "title": "Berlin to Moscow, SALAMBO radiogram 745, 15 December 1920, in Russian: Nikolaev to Liubovich on radio valves and a Siemens printer (catalogue 11233)",
+ "documents": [
+  {
+   "id": "11233",
+   "read": "read in part",
+   "shelfmark": "Central Military Archive, Warsaw (CAW-WBH), Polish High Command Division II, I.301.8.660, part 6, PDF pp. 55, 56 (upper half); Toruń 5231 / Berlin 210 W129",
+   "date": "15 December 1920",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "route": "Berlin (Soviet mission, Viktor Kopp's numbered series) → Moscow (Georgy Chicherin)",
+   "places": {
+    "from": "Berlin",
+    "to": "Moscow"
+   },
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 608,
+    "distinct": 27,
+    "unit": "letters",
+    "measured": true,
+    "file": "ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/2020/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=55",
+    "image_quality": "fair",
+    "notes": "Two transcriptions by Claude from the page images in the archive's PDF, the second blind (26-27 Dec 2026), merged in transcription.tsv; disputed letters looked at again on the scan. Letters lost in reception stand as ?."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "Single ragged columnar transposition of Russian in Latin letters (SALAMBO), width 20, 608 letters.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 27,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-27",
+  "human_role": "Mark Vladimir Prizmic directed the work with Claude. No person has compared the letters with the scan.",
+  "models": [
+   "Claude Opus 5.5"
+  ],
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No reading of the message found: this repository, its issues and pull requests, GitHub (27 Dec 2026, 02:55 and 04:44 UTC), the HCPortal AI register, Zenodo and the web. Printed Soviet collections not searched page by page."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "transcription"
+  ],
+  "tools": [
+   "Project's own annealer over column orders with floating lost groups (sag.c, in the Zenodo data)",
+   "Russian four-gram model"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Transcription A from the full-resolution page images.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Widths 10-36 annealed with floating lost groups; width 20 stood far above the rest.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Blind second transcription by a separate reader; collated with A.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "reading",
+   "what": "Reading word by word; disputed letters looked at again on the scan.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "1,000 random orders (best -1.648, z = 17.7) and 1,000 shuffled texts (best -1.681) against -0.391.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "Order compared with every key file in the repository (72,287 integer lists): no match.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Annealing over column orders with two floating lost groups, scored with a Russian four-gram model; no plaintext or crib. 27 of 30 restarts reached the same order.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.483146,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.tsv: 43 of 89 words as received, transmitted stops counted as words; 43 corrected and 3 unread words are holes.",
+  "verification": [
+   "matched control",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-27",
+   "verdict": "not applicable",
+   "notes": "A transposition only moves letters, so the substitution-pairs test does not apply. See the control step."
+  },
+  "credits": [
+   {
+    "who": "prizmic",
+    "role": "solution",
+    "date": "2026-12-27",
+    "note": "With Claude. Transcriptions, column order, reading and translation (issue #4403; Zenodo, CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4403"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue 11233."
+   }
+  ],
+  "provenance": "contributed",
+  "gaps": [
+   {
+    "item": "*mhk*",
+    "blocker": "workable",
+    "detail": "*mhk*: all three letters clear on the sheet; probably a call sign"
+   },
+   {
+    "item": "19 letters after *neveroiatno*; the best fit",
+    "blocker": "workable",
+    "detail": "19 letters after *neveroiatno*; the best fit, *dorogi stp pri zakazah* (\"dear; stop; for orders\"), needs six changes and is not counted"
+   },
+   {
+    "item": "*zapduiaw* before *zakazatq paru*",
+    "blocker": "workable",
+    "detail": "*zapduiaw* before *zakazatq paru*: eight letters, all clearly written; unresolved"
+   },
+   {
+    "item": "43 corrected words",
+    "blocker": "workable",
+    "detail": "Reconstructions to be checked by a reader of period Russian."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "11233",
+    "label": "catalogue 11233",
+    "transcription": [
+     "transcription.tsv",
+     "ciphertext.txt"
+    ],
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "ru",
+    "summary": "In Russian. Nikolaev to A. M. Liubovich of the Narkompochtel: why was \"MHK\" not heard at the agreed time; radio equipment in Germany is incredibly dear and needs a 50% advance; Russia must at any cost set up its own production, above all of high-power valves; Siemens has a new high-speed printing apparatus, of which a pair might be ordered; he will bring the drawings and has visited the factories.",
+    "cipher_words": 89,
+    "holes": 46,
+    "read_share": 0.483,
+    "reading_review": {"grade": "B", "by": "PR review of #4406 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-27", "note": "Connected Russian on radio equipment; the sense is clear, but only 43 of 89 words stand as received and two short passages are unread."}
+   }
+  ]
+ }
+}

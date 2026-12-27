@@ -1,0 +1,20 @@
+Check made by the contributor for this folder, 25 Dec 2026. The reading was known before the check.
+Model: Spanish letter sequences of order 4 from Don Quijote (Project Gutenberg #2000), no spaces, k and w folded (mean log score per sequence). Each run in cipher is scored by itself. Script: key_test.py in this folder; random numbers with seed 1917.
+A row that no number of the telegram uses is shown as "-", and keys that differ only there count as one.
+
+Output of: python key_test.py quijote.txt 320_1-p132
+
+320_1-p132: 167 groups, 41 different, 153 sequences of four
+groups in rows 1-26, 27-52, 53-78, 79-100: 107, 41, 14, 5
+all 456,976 keys: best NNFJ -2.155; next NNFN -2.360; margin 0.205; key file NNFJ
+  row 1 alone, the others fixed: N -2.155, H -6.397, B -6.481
+  row 2 alone, the others fixed: N -2.155, H -4.497, D -4.544
+  row 3 alone, the others fixed: F -2.155, Z -2.984, R -3.000
+  row 4 alone, the others fixed: J -2.155, N -2.360, D -2.393
+search on the first 83 groups alone: NNFJ -1.859; the other 84 groups with that key: -2.428
+best of 2000 random keys: -3.231; best of 2000 shuffled keys: -6.473 (seed 1917)
+
+The fourth row (five groups) is decided by the words, not by this score: with N in place of J they would be dificultadis, mi, persito, tresladaramos and barcow.
+The maintainers' sweep of 23 December 2026 has the same four letters (research/hunt_2026-12-23/mexico/held.json).
+
+Second reading. Another AI agent read the sheet from the scan alone, without the transcription, the key or the reading. Compared by program: 167 groups, 0 differences.
