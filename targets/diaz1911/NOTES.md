@@ -1,8 +1,8 @@
-# diaz1911: President Porfirio Díaz and General Juan A. Hernández, Chihuahua, nineteen telegrams, December 1910 to March 1911
+# diaz1911: President Porfirio Díaz and General Juan A. Hernández, Chihuahua, twenty-three telegrams, December 1910 to March 1911
 
 Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/59, 60, 61, 62 and 63. Not catalogue entries. The scans are linked, not copied.
 
-**Read.** 605 of 617 cipher words are sure (98.1 %), in nineteen telegrams with one key. Each telegram passes the bar by itself.
+**Read.** 677 of 691 cipher words are sure (98.0 %), in twenty-three telegrams with one key. Each telegram passes the bar by itself.
 
 | | Telegram | Groups | Cipher words | Sure | Restored | Texts |
 |---|---|---|---|---|---|---|
@@ -25,8 +25,12 @@ Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Op
 | t17 | 8 February 1911, Díaz to Hernández, no. 3, XI/481.5/62, part 3, PDF p. 103 | 45 | 10 | 10 | 0 | [reading](texts/t17_reading.md), [English](texts/t17_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_62_3.pdf#page=103) |
 | t18 | 17 February 1911, Díaz to Hernández, no. 3, XI/481.5/62, part 3, PDF p. 304 | 96 | 18 | 18 | 0 | [reading](texts/t18_reading.md), [English](texts/t18_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_62_3.pdf#page=304) |
 | t19 | 4 March 1911, Díaz to Hernández, no. 7, XI/481.5/63, part 1, PDF p. 332 | 70 | 17 | 15 | 2 | [reading](texts/t19_reading.md), [English](texts/t19_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_63_1.pdf#page=332) |
+| t20 | 2 February 1911, Díaz to Hernández, no. 5, XI/481.5/62, part 1, PDF p. 195 | 54 | 12 | 11 | 1 | [reading](texts/t20_reading.md), [English](texts/t20_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_62_1.pdf#page=195) |
+| t21 | 3 February 1911, Díaz to Hernández, no. 114 (?), XI/481.5/62, part 1, PDF p. 284 | 84 | 23 | 23 | 0 | [reading](texts/t21_reading.md), [English](texts/t21_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_62_1.pdf#page=284) |
+| t22 | 5 February 1911, Díaz to Hernández, no. 27, urgent, XI/481.5/62, part 2, PDF p. 78 | 34 | 7 | 7 | 0 | [reading](texts/t22_reading.md), [English](texts/t22_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_62_2.pdf#page=78) |
+| t23 | 5 February 1911, Díaz to Hernández, no. 131, very urgent, XI/481.5/62, part 2, PDF pp. 122 and 123 | 129 | 32 | 31 | 1 | [reading](texts/t23_reading.md), [English](texts/t23_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_62_2.pdf#page=122) |
 
-Part of a word that the form completes in clear (*con*fianza, *ca*saco*lorada*, *vol*ver) counts as a word. t4 (22 cipher words) and t19 (17) have 2 holes each, so the short-text floor of the README is used for them.
+Part of a word that the form completes in clear (*con*fianza, *ca*saco*lorada*, *vol*ver) counts as a word. t4 (22 cipher words) and t19 (17) have 2 holes each, so the short-text floor of the README is used for them. It is also used for t20 (12 words, 1 hole).
 
 A word is *sure* when every letter comes from the key as written.
 
@@ -47,7 +51,7 @@ A word is *sure* when every letter comes from the key as written.
 
 **t8.** Telegraph form in ink. **Faint pencil letters stand over the first 24 groups** (u r g e a u x i l i o a c i u / d a d j u a r e z), without date or signature.
 
-**t9.** Five telegraph forms in ink; PDF p. 338 is a back. No letters over or under the numbers. An order of the Zone to Navarro of the same day on the same matter is in clear on PDF pp. 346-347; it is another text.
+**t9.** Five telegraph forms in ink; PDF p. 338 is a back. No letters over or under the numbers. An order of the Zone to Navarro of the same day on the same matter is in clear on PDF pp. 346-347; it is another text. **A clear copy of the whole telegram was found on 26 Dec 2026, after the reading had been published here: XI/481.5/83, part 1, PDF p. 71**, by hand, in red and then in pencil, without date or name (see Test).
 
 **t10.** Typed draft kept by the sender. No letters over or under the numbers.
 
@@ -69,6 +73,14 @@ A word is *sure* when every letter comes from the key as written.
 
 **t19.** Telegraph form in ink. No letters over or under the numbers. The punch hole covers one group in the first run, given as ??; what is left of it could be 44, which would give the t of *tan*.
 
+**t20.** Telegraph form in ink, sent from the National Palace. No letters over or under the numbers. The cipher gives *coronel* before Navarro.
+
+**t21.** Telegraph form in ink, sent 3.45 p.m. No letters over or under the numbers. The number of the form is written 1/4 or 114. Beside the name of the addressee there is a W in quotation marks, in the same hand. The clear parts are written as *enes*, *Visomar*, *asna*, *mesiya*, *noypo*, *ivo-esu*, *acomoten*: they are pieces of words that go on in cipher.
+
+**t22.** Telegraph form in ink, sent 10.30 a.m. No letters over or under the numbers. The clear parts *esas* and *estaba* are pieces of the text: pu|es as|eguranme, está ba|tiéndose.
+
+**t23.** Two telegraph forms in ink, with pencil strokes between groups; the ink has run in the eighth line. No letters over or under the numbers. The clear parts *nacu*, *erdeus*, *choy*, *itoque*, *ivoes*, *olu* are pieces of words that go on in cipher.
+
 ## Key
 A units table of three rows. The tens figure names the row and the units figure the letter, in alphabetical order with ch, ll, ñ and rr:
 
@@ -85,9 +97,11 @@ Bernardo Montalvo found it on 22 Dec 2026 with a search over three-row alphabeti
 ## Test
 Three other telegrams of the same correspondence carry the letters of the receiving office written over the numbers: XI/481.5/60 part 1, PDF p. 361; 60 part 3, PDF p. 92; 61 part 1, PDF p. 26. They were transcribed after the key had been found. Of the 61 numbers of the key that occur there with a clear period letter, 60 have the same letter. The one that differs is 50, written *s* twice and *z* once by the office, where the table has z. Details in [verification/WITNESS.txt](verification/WITNESS.txt) and in the status column of key.tsv. This is a comparison with an existing decipherment of other telegrams, not a held-out test on this one.
 
-The key was found on t1 alone. With the three cells corrected as above, and nothing else changed, it reads t2 to t9 (1379 groups). Three of these sheets carry a decipherment, and the key agrees with it: t3 (whole text; the foot has one more word, *de*), t5 (whole text, except that the foot has *su rendición* where the groups give *sumisión*) and t8 (24 letters of 24).
+The key was found on t1 alone. With the three cells corrected as above, and nothing else changed, it reads t2 to t9 (1379 groups). Three of these sheets carry a decipherment, and the key agrees with it: t3 (whole text; the foot has one more word, *de*), t5 (whole text, except that the foot has *su rendición* where the groups give *sumisión*) and t8 (24 letters of 24). A fourth has a clear copy in another volume, found on 26 Dec 2026, when the reading of t9 was already in this folder: XI/481.5/83, part 1, PDF p. 71. It has 66 of the 67 cipher words of t9, all the same, and leaves out one *al*. The key and the reading of t9 were made without it, and neither was changed. Copied in [verification/WITNESS.txt](verification/WITNESS.txt).
 
 t10 to t19 (1408 groups) were read with the same table, with nothing changed. One of the sheets, t12, carries a decipherment of the whole text, and the key agrees with it, except for one word (*mi*) that the groups do not have.
+
+t20 to t23 (301 groups) were read with the same table, with nothing changed. None of the four has a decipherment. In t21, t22 and t23 the clerk passes from cipher to clear inside a word (*mot|ivo es u|rgente*). Such a word is counted once, as a cipher word, and is sure only if its cipher letters are right as written; 25 of the 74 words are of this kind. Taken run by run, as in the Zenodo record, they look like loose syllables.
 
 ## Transcription doubts
 In t1:
@@ -110,28 +124,36 @@ In the others:
 - t18: 13 (first run, group 10) - read: 13, the ink has run; checked: image, decode; it gives the s of *usted*
 - t19: ?? (first run, group 13) - read: covered by the punch hole; checked: image, decode; the sense wants t
 - t14, words in { } - read: as on the forms; checked: image, decode; one group each (two in *permanecerá*) does not give the letter the sense wants; left as written
+- t20: 51 (second run, group 21) - read: 51, could be 57; checked: image, blind second reading, decode; it gives the r of *kilómetros*
+- t20: 77 (first run, group 8) - read: 77, clear; checked: image, blind second reading, decode; it gives f where *mandada* needs d (75); left as written
+- t23: 36 (fifth run, group 1) - read: 36, the first figure smeared; checked: image, blind second reading, decode; it gives the n of *ningún*
+- t23: 23 and 45 (seventh run, groups 4 and 5) - read: as given, the ink has run; checked: image, blind second reading, decode; they give the c and u of *Cuéllar*
+- t23: 32 (third run, group 7) - read: 32, clear; checked: image, blind second reading, decode; it gives k where *le* needs l (33); left as written
+- t23: clear word *choy* - read: choy; the Zenodo record and the blind second reading have *ehay*; the shape of the first letter admits both, and the sense wants *choy* (*he di|cho y*)
 
 ## Limits
 - The groups were read from the scans and compared with them by AI models. The author compared every group of t1, t2, t7, t8 with the scans and changed none; this was not a blind reading (the sheet showed the transcription beside the image). He looked over t3, t4, t5, t6, t9 beside the scans and they seemed right to him; that was not a comparison of every group. No other person has checked the transcriptions or the readings. The author made a partial visual review of t10 to t19 against the scans, covering about half of the material; it was not a group-by-group collation. The group-by-group comparison was made by AI models. On 24 Dec 2026 another agent of the same family of models read the 1408 groups of t10 to t19 again from the scans alone, without the transcription, the key or the reading. It differed in two: the first group of the eighth run of t14 (59 for 39) and the group under the punch hole of t19, which it gave as 44 with a doubt.
+- t20 to t23: no person has compared them with the scans. t20 was read again from the scan alone by another agent of the same family of models, without the transcription, the key or the reading; its 54 groups are the same. t21, t22 and t23 were first compared with the scans by an AI model that had the transcription and the reading at hand; on 26 Dec 2026 another agent of the same family read their 247 groups again from the scans alone, and all are the same. Models of one family can share an error. Some digits of p. 122 (t23) are smudged or written over: 23, 83 (twice), 36, 41, 64.
 - t9 and other sheets were not compared with the telegrams of the War Ministry of the same days on the same matters, which use another key.
 - The message of General Hernández "of today" that Díaz acknowledges was not looked for.
 
 ## Remaining gaps
+- mandada (t20), le (t23) - blocker: no-key-material; one letter each; the figures on the forms do not give it
 - permanecerá, podrá, para, tomen, y (t14); en (t19) - blocker: no-key-material; the figures on the forms do not give the letter
 - tan (t19) - blocker: illegible; one group under the punch hole
 - interés, Guerrero, debilitar, infantes (one letter each, t3, t4, t7) - blocker: no-key-material; the figures on the forms do not give the letter
 - conviene (two letters, t1) - blocker: no-key-material; the figures on the form do not give the letters
 
 ## Escalation
-- [x] siblings - the same table reads other cipher telegrams between Díaz and Hernández of December 1910 to February 1911 in XI/481.5/60, 61 and 62 (31 with this key in version 4 of the Zenodo record; nineteen are here. One more is read: 62 part 1 p. 195. One is read in part, 69 of 75 words: 62 part 3 pp. 262-263, 16 February 1911, on an attack on Guadalupe; it is left out so that the folder stays "read", and can follow if the maintainers want it. The other ten are short or have gaps)
-- [x] clear-pages - pp. 1-160 of the volume were looked through for a draft or translation; none found. The note on p. 3 answers the order in clear. For t2 to t9 about ten to twenty pages on each side were looked through; besides the decipherments on the sheets themselves none was found
+- [x] siblings - the same table reads other cipher telegrams between Díaz and Hernández of December 1910 to February 1911 in XI/481.5/60, 61 and 62 (31 with this key in version 4 of the Zenodo record; twenty-three are here. Others were edited and stay out because they do not reach 95 %: 62 part 3 pp. 262-263, 16 February 1911, on an attack on Guadalupe (69 of 75 words); 62 part 2 pp. 56-61, 4 February (about 92 %; it has a clear copy in 83 part 1 p. 87); 62 part 1 pp. 4-5, 1 February (clear copy in 83 part 1 p. 81); 64 part 1 pp. 42-43, 1 April (18 of 22). 62 part 3 p. 374, 18 February, has 47 of 49 words if a group half lost in a punch hole is taken as 22, and 46 if it is not, so it is also left out. The rest are shorter than 30 groups or illegible in part)
+- [x] clear-pages - pp. 1-160 of the volume were looked through for a draft or translation; none found. The note on p. 3 answers the order in clear. For t2 to t9 about ten to twenty pages on each side were looked through; besides the decipherments on the sheets themselves none was found there; the clear copy of t9 is in another volume (83 part 1, p. 71). For t20 to t23, eight pages or more on each side, and on 26 Dec 2026 a search by program in the OCR text of other volumes of the series: none found
 - [x] known-keys - same family as trevino1879 and mierteran1879; no key in the repository is the same
 - [x] print - no printed copy found in the works named under Prior work
 - [x] key-rebuild - the table is regular and complete
-- [n/a] retry - twelve words are open; the figures are on the forms, except one group under the punch hole
+- [n/a] retry - fourteen words are open; the figures are on the forms, except one group under the punch hole
 
 ## Prior work
-Not found on 23 Dec 2026 in this repository as cloned that day (every targets/*/profile.json and catalogue.json searched for the shelfmark) or in its issues and pull requests through #3261 (copy of 22 Dec), in the online catalogue records of CEHM-Carso, or by keyword in the OCR text of a short list of printed works (the Libro Rojo on Columbus, Barragán's Historia del Ejército y de la Revolución Constitucionalista, Matute, Ulloa). Not checked: DECODE and Cryptiana live, HCPortal, Isidro Fabela's Documentos históricos de la Revolución Mexicana, R. Narváez's articles and book on Mexican keys. Searched on 24 Dec 2026 for t2 to t9: the shelfmarks in every targets/*/profile.json of this repository and its open pull requests; nothing besides this folder. Michael C. Meyer, El rebelde del norte (UNAM, 1984), p. 38, cites by folio, without the text, telegrams of 1 to 3 February 1911 in the same volume (XI/481.5/62, part 1), one of them from Díaz to the commander of the 2nd Zone (f. 107); t8 and t9 are stamped 133 and 225-229, so it is another sheet, not looked for. No claim of a first reading.
+Not found on 23 Dec 2026 in this repository as cloned that day (every targets/*/profile.json and catalogue.json searched for the shelfmark) or in its issues and pull requests through #3261 (copy of 22 Dec), in the online catalogue records of CEHM-Carso, or by keyword in the OCR text of a short list of printed works (the Libro Rojo on Columbus, Barragán's Historia del Ejército y de la Revolución Constitucionalista, Matute, Ulloa). Not checked: DECODE and Cryptiana live, HCPortal, Isidro Fabela's Documentos históricos de la Revolución Mexicana, R. Narváez's articles and book on Mexican keys. Searched on 24 Dec 2026 for t2 to t9: the shelfmarks in every targets/*/profile.json of this repository and its open pull requests; nothing besides this folder. Michael C. Meyer, El rebelde del norte (UNAM, 1984), p. 38, cites by folio, without the text, telegrams of 1 to 3 February 1911 in the same volume (XI/481.5/62, part 1), one of them from Díaz to the commander of the 2nd Zone (f. 107); t8 and t9 are stamped 133 and 225-229, so it is another sheet, not looked for. The maintainers list "President Porfirio Díaz and Gen. Juan A. Hernández, Clave 1, January-March 1911", exp. 62 vol. 1, PDF pp. 4-5, 151-153, 193, 195, 282, 284, 336-341 and vols. 2-5 throughout, as held, with the key (research/hunt_2026-12-23/mexico4/held.json), and the letters of December 1910 in mexico3/held.json; t20 and t21 are on those pages, and t22 and t23 in vol. 2. Searched on 26 Dec 2026 for t20 to t23: the shelfmarks in targets/ and research/ of this repository; besides that list, nothing. Their Spanish text was compared by program, in runs of five words, with texts downloaded on 25 Dec 2026, among them M. A. Sánchez Lamego, *Historia militar de la Revolución mexicana en la época maderista*, vol. I, J. Barragán, *Historia del Ejército y de la Revolución Constitucionalista*, vols. I to III, *Papers Relating to the Foreign Relations of the United States*, 1911, and OCR of newspaper pages of the Hemeroteca Nacional Digital de México; only common phrases coincide. Much of that text is poor OCR, so this does not show that they are unpublished. Vols. II and III of Sánchez Lamego were not available, and Fabela was not searched for them. No claim of a first reading.
 
 ## Credit
-Bernardo Montalvo (0xmontalvo), issue #3298: found the telegrams, transcription, key and reading, made with Claude (Anthropic). Zenodo, https://doi.org/10.5281/zenodo.25546103 (t1) and https://doi.org/10.5281/zenodo.25595075 (t2 to t19), CC BY 4.0.
+Bernardo Montalvo (0xmontalvo), issue #3298: found the telegrams, transcription, key and reading, made with Claude (Anthropic). Zenodo, https://doi.org/10.5281/zenodo.25546103 (t1) and https://doi.org/10.5281/zenodo.25595075 (t2 to t23), CC BY 4.0.

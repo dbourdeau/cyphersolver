@@ -1,0 +1,13 @@
+Checks made by the contributor for this folder, 26 Dec 2026. The readings were known before the check.
+
+1. Period decipherments of four other telegrams of Gordillo Escudero that were not used to build the key (WITNESS.tsv; edit distance, run by run):
+   exp. 61 part 1, p. 195 (PDF): 102 of 105 letters agree (97.1 %)
+   exp. 61 part 1, p. 222 (PDF): 29 of 29 letters agree (100.0 %)
+   exp. 61 part 1, p. 289 (PDF): 138 of 147 letters agree (93.9 %)
+   exp. 67 part 1, p. 171 (PDF): 25 of 25 letters agree (100.0 %)
+   All: 294 of 306 (96.1 %). Runs left blank in the period sheet are not counted.
+   The clear text of 61 part 1, p. 289, is on separate sheets (pp. 291-292); the other three have the letters over the numbers or on the next sheets.
+2. Output of key_test.py (Spanish letter sequences of order 4 from Don Quijote, no spaces; log score per letter):
+   the key as it is (119 sequences, 50 numbers in use): -2.509
+   best of 2000 copies with the letters shuffled: -5.662 (seed 1917)
+3. Second comparison with the scans by an AI model with the transcription at hand (not blind): no group changed.
