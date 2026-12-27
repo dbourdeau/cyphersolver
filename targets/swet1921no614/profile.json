@@ -117,9 +117,9 @@
  "outcome": {
   "class": "read in part",
   "key": "recovered",
-  "first_break": true,
-  "method": "read after matching with key from external sources",
-  "method_basis": "Applied novel 29-column SWET Order 014 (recovered ciphertext-only on companion catalogue 6455, swet1921no183) 100% blind with frozen targets/swet1921/key.tsv to our scan-direct transcription of CAW-WBH I.301.8.660/2 pp. 120-121.",
+  "first_break": false,
+  "method": "read with known key",
+  "method_basis": "Applied 29-column SWET Order 014 (first recovered ciphertext-only on companion catalogue 6455, targets/swet1921no183, PR #4486) 100% blind with frozen targets/swet1921/key.tsv to our scan-direct transcription of CAW-WBH I.301.8.660/2 pp. 120-121. Depends on PR #4486 so Order 014 is not counted twice.",
   "key_file": "key.json",
   "contribution": [
    "transcription",
@@ -163,7 +163,7 @@
     "who": "joaocpst-code",
     "role": "solution",
     "date": "2026-12-27",
-    "note": "scan-direct transcription of 660/2 pp. 120-121, 100% blind confirmation of novel Order 014 from #6455, reading, translation, and external controls, with Antigravity (Gemini Neon)"
+    "note": "scan-direct transcription of 660/2 pp. 120-121, 100% blind application of Order 014 (recovered in companion targets/swet1921no183, PR #4486), reading, translation, and external controls, with Antigravity (Gemini Neon)"
    }
   ],
   "texts": [
@@ -180,15 +180,7 @@
     "holes": 21,
     "read_share": 0.677,
     "note": "Strictest verbatim whole-word count on unmodified scan-direct CAW-WBH I.301.8.660/2 pp. 120-121 is 44/65 (67.7%, 21 holes), or 46/65 (70.8%, 19 holes) counting original clerk orthography интернированные and польпред whole; 310/311 pairs mapped.",
-    "summary": "Two-part Berlin radiogram: advises Litvinov not to dispatch the steamer Transbalt to Germany for internees (none remain; use only as cargo ship), and conveys Zarkh's request to Lezhava and Stomonyakov to authorize the Berlin Polpred to issue visas without prior Moscow inquiry for cargo-escort couriers and transport staff.",
-    "reading_review": {
-     "grade": "A",
-     "by": "João Costa (joaocpst-code) assisted by Antigravity (Gemini Neon)",
-     "reader_kind": "person assisted by model",
-     "independent": false,
-     "date": "2026-12-27",
-     "note": "100% blind holdout confirmation of novel Order 014 recovered on #6455; coherent Russian throughout, 46/65 (70.8%; 44/65 strictest) whole words on unmodified scan-direct copy, with 8 holes explained by two single-group clerk slips (.9719 and 74014)."
-    }
+    "summary": "Two-part Berlin radiogram: advises Litvinov not to dispatch the steamer Transbalt to Germany for internees (none remain; use only as cargo ship), and conveys Zarkh's request to Lezhava and Stomonyakov to authorize the Berlin Polpred to issue visas without prior Moscow inquiry for cargo-escort couriers and transport staff."
    }
   ]
  }

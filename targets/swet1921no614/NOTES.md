@@ -55,3 +55,6 @@ Every group was checked directly on zoomed native crops of `CAW-WBH I.301.8.660/
 - [x] known keys: Order `014` (`w = 29`) was newly recovered ciphertext-only on `#6455` and confirmed 100% blind here.
 - [x] prior art: Catalogue `#9176` vetted open (`D = 3, S = 2`); no prior reading in DECODE, Cryptiana, DVP SSSR IV, or Cyphersolver.
 - [x] film/scan check: every group directly transcribed and verified on zoomed native scans of `CAW-WBH I.301.8.660/2 pp. 120–121`.
+
+## Dependency Note
+- This package applies 29-column Order `014` recovered in companion `targets/swet1921no183` (PR #4486) and therefore depends on PR #4486 (`first_break: false` here so the Order `014` break is not counted twice).
