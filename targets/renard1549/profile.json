@@ -194,6 +194,15 @@
    ],
    "what": "Two proposals on Sourvillo's reading, not applied (NOTES, 24 Dec): [?Augusta] spelled sign by sign (T 20 6° 17 17^), and [...] in line 25 as 'él posa' if 3^1 = l (value proposed by Google Gemini in PR #2317). Model reader, not blind, no image opened. By the profile's word rule 508 and 510 words would be read (0.951, 0.953); by v10_relabel.measure_text on reading.md 0.944 and 0.946. Reading, key and figure of record unchanged.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "reading",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Thirteen bracketed words of Sourvillo's reading closed under a rule hashed beforehand (NOTES, 27 Dec): Rey, Consejo and V. Md. stand at the same places in Renard's Vienna original (McBratney), Augusta is spelled by the key. 27 holes to 14 in 534 words, 0.949 to 0.974. Saboya, escudos and amo stay holes. Model reader, not blind, no image opened.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -218,9 +227,9 @@
    "contemporary decipherment",
    "historical consistency"
   ],
-  "fraction_read": 0.949,
+  "fraction_read": 0.974,
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading.md after the blind sign check of 14 Dec 2026 (speranza closes one hole; 'el martes o el miércoles' adds 3 words): 534 words, 27 holes or bracketed guesses ([...], [?word], [office]) = 0.949 (before: 531 words, 28 holes, 0.947); decryption.txt below is of 10 Nov and was not regenerated: on decryption.txt 18 of 1,302 non-null signs read ? (98.6% given a value).",
+  "fraction_read_source": "reading.md, 27 Dec 2026: 534 words, 14 holes = 0.974. Thirteen bracketed words closed under a rule written beforehand: Rey (6), Consejo (2) and V. Md. (4), code words that Renard's Vienna original bears out at every place, and Augusta, spelled by the key. Before: 27 holes, 0.949 (blind sign check of 14 Dec 2026). decryption.txt is of 10 Nov and was not regenerated: 18 of 1,302 non-null signs read ? there (98.6% given a value).",
   "codes_open": {
    "open": 8,
    "tokens_open": 18
@@ -277,12 +286,12 @@
    {
     "item": "code word amo and the signs X, F, I, T°, 3^1, e^3",
     "blocker": "open-codes",
-    "detail": "each occurs once or twice and the context does not fix it; the Vienna original has \"secretaire\" at both places (vienna/RESULTS.md section 5), not applied to the reading"
+    "detail": "each occurs once or twice and the context does not fix it; for amo the cipher of the Vienna original has \"secretaire\" at both places and its decipherment seems to read \"prevost\", so it stays a hole"
    },
    {
-    "item": "context-only values of code words (den, bas, ne, mi, oria/ocia/ning, rac, apud, allo, bit)",
+    "item": "context-only values of code words (den, bas, ne, mi, allo, bit)",
     "blocker": "open-codes",
-    "detail": "not in the c.40/41 alignment; no other text in this key in the file"
+    "detail": "not in the c.40/41 alignment; no other text in this key in the file. bit = Saboya has one contrary place in the Vienna original (Lombardie), allo = escudos faces deniers. oria/ocia/ning = Rey, rac = Consejo and apud = V. Md. are borne out at every place (NOTES, 27 Dec)"
    },
    {
     "item": "five short holes and the plotters' names spelled letter by letter (Chaulve-F)",
@@ -308,7 +317,7 @@
     "translation": "translation.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.949,
+    "read_share": 0.974,
     "summary": "The imperial ambassador in France (Simon Renard, per the contributor) reports from Paris on 12 July 1549 a French plan, in the name of the Count of Tende, governor of Provence, to take the castle of Nice: 63 soldiers of the garrison bought through two inside men, twelve galleys and 300 soldiers to come under cover of the fort at Antibes. The informant is a Navarrese of Tende's following. Charles V sent this copy to Ferrante Gonzaga, governor of Milan, with his letter of 15 July 1549.",
     "reading_review": {
      "grade": "B",
