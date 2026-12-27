@@ -1,0 +1,65 @@
+# Coptic ciphertexts, search of 27 Dec 2026
+
+Goal: find Coptic (or Coptic-milieu Greek) ciphertext that has no printed reading, and read it. One session, model claude-opus-5-6.
+Work that became a target is written up in its own folder; this file records the search, the drops and what is left.
+
+## Targets that came out of it
+
+| Folder | Text | Result |
+|---|---|---|
+| `louvreaf5158` | Pen cases from Antinoe, thought to carry secret signs | Roman calendar table, not a cipher |
+| `blor5707` | BL Or. 5707, cipher line beside St John | read in part with the usual numeral key |
+| `abydos22` | Abydos (Osireion) graffito 22 | usual key fits; one word clear, not read |
+| `blor3581b69` | BL Or. 3581 B (69), colophon cryptogram | already read by Wisse 1979, no. 19; no write-up |
+| `saqqara331` | Saqqara graffito 331, second version, "unknown to me elsewhere" (Thompson) | text read by Delattre 2023; table of its 18 signs (19 letters) made here |
+| `bawitxvii13` | Bawit, chapel XVII, no. XIII (Clédat 1904, p. 85), printed without a remark | read in part with the usual key: a prayer to Apollo, Anoup and Phib |
+| `louvre2406` | Four papyrus fragments in an unknown script, Louvre inv. 2406 (Pierret 1871) | not deciphered; transcribed twice, tested, in progress |
+
+## How the search was done
+
+1. **Full text of open editions.** `scripts/getcat.py` and `getcat2.py` took the OCR of open books on the Internet Archive (Coptic and Christian-Egyptian
+   catalogues, ostraca, graffiti, IFAO series, journals) and searched it for *cryptogram, cipher, secret writing, Geheimschrift, chiffre* and
+   similar words. Hits were read in context. OCR garbles Coptic and Greek, so an undescribed cryptogram would not be found this way.
+2. **Lists in print.** Van Lantschoot 1929 (cryptogram hits in the public viewer), Doresse's encyclopedia article, Winlock-Crum-White *Epiphanius* index, and the
+   list of Theban cryptograms in Gorecki and Lajtar, JJP 42 (2012) 157-161. That list does not have the Louvre fragments.
+3. **Databases.** Kyprianos (magical texts): only T896 and T7016 carry the numeral cipher, both read. Papyri transcriptions (about 83,000): nothing new.
+4. **Cipher that the editor does not mention** (like Bawit no. XIII). `scripts/ocr_cipher_score.py` scores each short line of OCR as plain Coptic and as the usual cipher. In a loose setting it finds both Bawit
+   cryptograms (nos. XIII and XXXVII) among noise. In a stricter setting, which keeps no. XXXVII and loses the short no. XIII, it was run on 65 downloaded book texts: 125 lines, about 90 looked at, all noise. Short texts can be missed.
+
+## Tested and closed without a reading
+
+- **Inscription of Santa Maria la Nova, Naples** (580 signs, 27 kinds; proposed by others as Coptic or Czech). Index of coincidence times 27 = 1.755, but only
+  3 doubled signs where 38.8 are expected, and almost no order between neighbours (0.091 bits; real texts 0.32 to 0.62). The solver reads controls of the same size at 94 to 100% and gives
+  this text the score of its own shuffle in 28 languages. Probably without meaning, or transcribed with a quarter or more of the signs wrong.
+- **Number cryptograms of the Nubian "wonderful names"** (BL Or. 7029; Qasr Ibrim tomb 91g; Dongola vault, Lajtar and van der Vliet 2017 pp. 72-74): 866 Adonai, 845 Eloi, 1013 Sabaoth, 456 Messias,
+  689 Michael, 154 Gabriel, 640 Raphael, 1078 Ourouel; 721 fits Loukas. The others (728, 2439, 1235, 1007, 641, 523, 1722, 484, 1797, 432, 480, 1031, 412, 555, 1870) stay open: a sum has too many solutions without a list of names.
+- **Epiphanius 577** (Met 14.1.32) and its sibling 14.1.27 ("real, or a pretended cryptogram", Crum). The plate of 1926 and the Met photographs were viewed: the ink is nearly gone, a few signs a line. Not transcribable.
+- **Wadi Sarga 36**, one word (pwafh): no key found.
+- **P.Mich. inv. 4297** (unpublished; the record says "Cryptogram or shorthand?" and "Fake?"). Seen at full size, about 18 lines. No stable set of signs: the shapes change from line to line and the ink seems to follow old damage. It looks like imitation writing.
+- **P.Duk. inv. 311 verso** ("Cryptograph or tachygraph(?)", 12 lines, 2nd c.). The image shows main signs with small ones beside them, as in Greek shorthand. Not a letter cipher; not read.
+
+## Dropped: already read by their editors, or not cipher
+
+London-Leiden verso XVII; Vienna K.O. 645; MMA 1152; P.Ryl.Copt. 379; Brooklyn 40.301; Gebel Tjauti 36-41; Crum BM 1102 verso, 669, 727, 369; Epiphanius 211, 281, 616, 701, 702; Rylands 410; Saqqara 105, 141;
+O.Crum 488, 489 (EA33001; Crum prints the letters, ⲉⲛⲛⲛⲟ[ and ⲙⲁⲑⲏ[), 490; O.Crum 431 (EA32792, a school list of words in alphabetical order) and 318 (EA32947, a receipt), not cipher;
+Topos of Apa Tyrannos, Darb Rayayna ("I, Shenoute", read by J. C. and D. Darnell, *Oriental Institute 1994-1995 Annual Report*, fig. 11, [archived page](https://web.archive.org/web/20080720032810/http://oi.uchicago.edu/research/pubs/ar/94-95/desert_road.html)); O.Frange 140, 484, 654, 747, 798; Paris Copte 131(1) f. 2r (Lantschoot, App. 1); Saqqara 141; BM EA33109; Qasr Ibrim 91b; Deir el-Bachit key alphabets; BKT X 28; P.Oxy. I 90; O.TT29 484; Horner's Bohairic Gospels (Thomas, Gabriel); Crum *Short Texts* 409; Vatican Borg. copt. f. 78v;
+Bawit XXXVII; PSI XVI 1643; PERF 844 (`targets/vindob11016`); the seven cryptograms seen in Lantschoot; Oslo and Michigan Greek cryptogram (Hunt 1929, Eitrem).
+
+## Still open
+
+- **TT 367 (Paser), graffito 8**: Fathy and Magdi, *Journal of Coptic Studies* 25 (2023) 153, fig. 8. The bulletin *Christian Inscriptions from Egypt and Nubia* 11 (2023), no. 27, agrees that it may be cryptographic and says that one letter is missing from the printed text. The figure was not seen.
+- Bir Umm Fawakhir 11; BL Or. 4721 (19) (Crum BM 705); Epiphanius 555; Morgan M595 ff. 64v, 148r, M506 f. 37r, M633; BL Or. 7024 endpaper; P.Berol. 1042 verso (Crum compares it with Epiphanius 555; record 01042 of the Berlin database is another papyrus): images needed.
+- **Louvre E 6550** (7th c., Heracleopolis?): five lines in "unknown" writing, each after a cross, beside Greek subscriptions to a contract. Only the back is photographed online. It may be shorthand.
+- Bawit, MIFAO 111 (1999), p. 97, no. I, in the usual cipher (Delattre 2023, n. 18): not seen, so not known whether it is deciphered there.
+- *P.Pesynthios Louvre* (in press, 2026) and Wisse 1979 itself: not seen.
+
+## Sources and access
+
+Persée: page viewer in Chrome (PDF behind a robot check). Louvre collections: robot check, cleared by the user; 51 records of Pesynthios and N 2406 looked through. British Museum and Michigan (APIS): Chrome. HathiTrust and Internet Archive lending search: Chrome. ISAC PDFs: not served to scripts. academia.edu: abstract only.
+GA 086 images at Münster are restricted; they were not requested.
+
+## The survey to start from
+
+A. Delattre, "La cryptographie dans l'Égypte byzantine et médiévale", *Acta Orientalia Belgica* 36 (2023) 185-204, is
+[open access at the ULB](https://difusion.ulb.ac.be/vufind/Record/ULB-DIPOT:oai:dipot.ulb.ac.be:2013/360924/Holdings) (page images, no text layer). It was found last and should have been first: it showed that two of the texts
+worked on here had been read. It also led to `bawitxvii13`. It lists the Theban, Saqqara, Bawit and Abydos texts with their editions, and Wisse's numbers. Check a new Coptic cryptogram against it before anything else.
