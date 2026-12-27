@@ -1,0 +1,192 @@
+{
+ "schema_version": 1,
+ "target": "smith824",
+ "title": "Folger V.a.682, leaf [136] verso: notes from Wollaston in cipher in Mary Smith's recipe book",
+ "documents": [
+  {
+   "id": "a",
+   "shelfmark": "Folger Shakespeare Library, V.a.682, leaf [136] verso",
+   "date": "after 1722",
+   "year": 1725,
+   "country": "England",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "William Wollaston, The Religion of Nature Delineated (1722), section I. The leaf itself has no decipherment."
+   },
+   "length": {
+    "tokens": 250,
+    "distinct": 22,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Folger image 165858, https://digitalcollections.folger.edu/img165858, read in the viewer by Anthropic Claude, 27 Dec 2026",
+    "corrections": 2,
+    "image_quality": "good",
+    "notes": "One reader, not blind: the source had been named. Slips are kept as written and listed in NOTES.md."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Ordinary letters exchanged in pairs; the same table writes and reads; word division kept.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "word_division": "kept",
+  "key_order": "random",
+  "notes": "Pairs: ay bp cq ds el ft gv hw im jk no ru."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Google Gemini, working for the same contributor, named Wollaston as the source on 27 Dec 2026 without a transcription or key.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "known plaintext",
+  "human_role": "William L. L. Williams V directed the work.",
+  "tools": [
+   "decode.py",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "claude-opus-5.6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "hypothesis",
+   "technique": [
+    "frequency analysis"
+   ],
+   "what": "fw = th and fwla = they give the first pairs; the exchange in pairs gives the rest; the result is Wollaston, section I.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 249 tokens, 22 types, en-1640s order 4: reading -2.172 per letter; random keys -6.327 (z 7.8); key annealed onto shuffled ciphertext best -3.547 (mean -3.75, z 11.0); annealer on the real text -3.197. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-27",
+   "model": "en-1640s",
+   "file": "validation.tsv",
+   "tokens": 249,
+   "types": 22,
+   "tokens_per_type": 11.32,
+   "score": -2.172,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.327,
+     "sd": 0.53,
+     "max": -5.061,
+     "z": 7.8,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.75,
+     "sd": 0.144,
+     "max": -3.547,
+     "z": 11.0,
+     "p": 0.1429
+    }
+   },
+   "power": -3.197,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.172; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.197"
+  },
+  "method": "key recovered based on plaintext from external sources",
+  "class": "read",
+  "key": "recovered",
+  "method_basis": "Common short words, then the exchange of letters in pairs; checked against the printed text.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "sender or date identified"
+  ],
+  "key_evidence": "All pairs work in both directions, and the output is the printed sentence of Wollaston; 57 of 63 words need no change.",
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "docs/_replay.py: 63 cipher words, 57 exact, 6 slips of the writer.",
+  "verification": [
+   "independent clear copy",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "williamsv",
+    "role": "solution",
+    "note": "with Anthropic Claude (transcription, key, reading) and Google Gemini (named the source first)",
+    "date": "2026-12-27"
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [],
+  "texts": [
+   {
+    "doc": [
+     "a"
+    ],
+    "label": "The whole entry in cipher",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "state": "read",
+    "language": "en",
+    "cipher_markup": "**",
+    "cipher_words": 63,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Two notes from Wollaston: Jews pray with their hats on; and whoever acts as if things were so declares by his acts that they are so.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Anthropic Claude Opus 5.6, the contributor's model; not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "Connected English throughout."
+    }
+   }
+  ]
+ }
+}
