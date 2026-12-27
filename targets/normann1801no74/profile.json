@@ -125,7 +125,7 @@
    "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout"
   ],
   "first_date": "2026-12-25",
-  "last_date": "2026-12-25"
+  "last_date": "2026-12-27"
  },
  "solution": [
   {
@@ -182,6 +182,15 @@
    ],
    "what": "Second pass graded word by word: No 74 125 of 129 cipher words (119 on two copies, 6 settled by the third), No 5 to Batz 89 of 97 (87 and 2).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Outside the announced protocol and not blind: one disputed group of No 74 (axi by two copies, axc by one) re-read on the capture as axc, on the absence of the dot that the witness i of this hand carry (second_pass/recheck-axc.md). It would give one word more; the count keeps the protocol figure.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -205,7 +214,7 @@
   "fraction_read": 0.947,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "second_pass/graded2_no74.tsv and second_pass/graded2_batz1802.tsv: 214 of 226 cipher words (125 of 129 and 89 of 97) whose groups two of three blind copies give and whose table value fits the sentence. On two copies alone 206. First pass on small captures: 110 of 235, words cut differently.",
+  "fraction_read_source": "second_pass/graded2_no74.tsv and second_pass/graded2_batz1802.tsv: 214 of 226 cipher words (125 of 129 and 89 of 97, 94.7 %) whose groups two of three blind copies give and whose table value fits the sentence; it would be 215 of 226 (95.1 %) with one group re-read on 27 Dec 2026 by a reader who knew the sense (second_pass/recheck-axc.md). On two copies alone 206. First pass on small captures: 110 of 235, words cut differently.",
   "codes_open": {
    "open": 10,
    "total": 226,
@@ -268,7 +277,7 @@
      "note": "Read as sentences with the translation: a coherent German report on how indemnity business was done in Paris; the four holes are scattered. Endings adapted by the editor are stated. Images not opened in the review."
     },
     "summary": "Normann reports how indemnity business is done in Paris by four persons, Talleyrand, Durand, Saint-Foix and Laforet: a sum is set aside as a sacrifice, from five hundred thousand livres to two million, a third or fourth part paid beforehand. Hesse-Darmstadt promised nine hundred thousand and paid a third. Normann asks for orders.",
-    "note": "Second pass on larger captures; 125 of 129 cipher words. No clear seen; no first reading claimed. Not checked by a human palaeographer."
+    "note": "Second pass on larger captures; 125 of 129 cipher words; the re-check of 27 Dec 2026, not blind, would make it 126. No clear seen; no first reading claimed. Not checked by a human palaeographer."
    },
    {
     "doc": "batz1802",
