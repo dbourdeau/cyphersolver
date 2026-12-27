@@ -134,3 +134,5 @@ Documented (all by Brice Dudout, by eye, one human reader; images at screen reso
 Status: partial (one person, 3 signs); full independent second reading not done.
 
 Not documented / not done: an independent second reading of the full images of Of. No. 13 and No. 358 (and of the rest of the 246 words); the nine probable words other than the three above are not covered by any second reading; a reading by a person who has not seen the transcription. The 7 + 2 probable words stay probable until then. A re-read at higher zoom by an agent: not documented.
+
+**27 Dec 2026, recount.** This was not a blind test: the README rule is older, but we decided to apply it to these two words after we saw the result, and nothing was hashed beforehand.
