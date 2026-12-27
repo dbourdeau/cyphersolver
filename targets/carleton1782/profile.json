@@ -216,12 +216,12 @@
     "word_division": "kept",
     "doubled_letters": "unknown",
     "sibling_key": "The spelling part is the Haldimand-Clinton Army List line-letter cipher of 1778-1781 (Haldimand's key sheet, B.147 pp. 402-405), used here unchanged.",
-    "notes": "Spelled words are marked x or underlined, the first coordinate often dittoed; a letter has several pairs where it recurs on the page, hence homophones. 174 distinct word codes seen in the three letters, first number 1-58, second 1-34; a few carry written suffixes (communicat+ed, Vermont+eers, who+se). Layout found 14 Nov 2026: 165 of 174 codes have a reading whose first letter is the second number in a 24-letter alphabet (I/J together, U and V apart); rows inside a letter are not alphabetical. In the spelling, q is written with the cell for u."
+    "notes": "Spelled words are marked x or underlined, the first coordinate often dittoed; a letter has several pairs where it recurs on the page, hence homophones. 174 distinct word codes seen in the three letters, first number 1-58, second 1-34; a few carry written suffixes (communicat+ed, Vermont+eers, who+se). Layout described by Leighton (Leighton and Matyas 1985, p. 106) and by Tomokiyo (Cryptiana, 26 Apr 2026), found again independently here on 14 Nov 2026: 166 of 174 codes (165 before the 46-3 misread was corrected on 26 Dec 2026) have a reading whose first letter is the second number in a 24-letter alphabet (I/J together, U and V apart); rows inside a letter are not alphabetical. In the spelling, q is written with the cell for u."
   },
   "conditions": {
     "prior_solution": {
       "exists": "in archive",
-      "where": "Clear texts kept with the ciphers at Quebec: Clinton's own clear quadruplicate (B.148 pp. 8-9), and the Carleton letters in Haldimand's register B.146 pp. 50, 54 and B.148 p. 102. Clinton's letter of 22 Feb is printed in full (clear text) in Michigan Pioneer and Historical Collections vol. 20 (1892) pp. 2-4, found 13 Nov 2026 after the work. The Carleton letters: English summaries in Brymner's calendars (Report on Canadian Archives 1885, 1887) and headings in the HMC Royal Institution calendar vol. III (1907); not found in Michigan Pioneer and Historical Collections vols. 9-11, 19-20. No modern reading found.",
+      "where": "Clear texts kept with the ciphers at Quebec: Clinton's own clear quadruplicate (B.148 pp. 8-9), and the Carleton letters in Haldimand's register B.146 pp. 50, 54 and B.148 p. 102. Clinton's letter of 22 Feb is printed in full (clear text) in Michigan Pioneer and Historical Collections vol. 20 (1892) pp. 2-4, found 13 Nov 2026 after the work. The Carleton letters: English summaries in Brymner's calendars (Report on Canadian Archives 1885, 1887) and headings in the HMC Royal Institution calendar vol. III (1907); not found in Michigan Pioneer and Historical Collections vols. 9-11, 19-20. Modern work, found 26 Dec 2026, after ours: S. Tomokiyo rebuilt the word code (139 pairs, 125 with a reading) from the 22 Feb letter and four other 1782 letters in Add MS 21808, with its letter-column layout (Cryptiana, haldimand.htm, first posted 26 Apr 2026); A. C. Leighton had described the layout (Leighton and Matyas 1985, p. 106, as quoted by Tomokiyo); E. W. Knepper identified the Army List page as the key of a 1781 letter (W. F. Friedman, Six Lectures on Cryptology, 1965; The Friedman Legacy, 2006, pp. 39-40). Our work did not use them (NOTES.md, 'Earlier work on this cipher').",
       "found": "before attempt",
       "used": true
     },
@@ -240,10 +240,11 @@
     ],
     "models": [
       "Codex (GPT-6) agents and coordinator, 12 Nov 2026 research packages (by the package records)",
-      "Claude Opus 5.5 (Anthropic), 13 Nov 2026 packaging, strict measure and validation"
+      "Claude Opus 5.5 (Anthropic), 13 Nov 2026 packaging, strict measure and validation",
+      "Claude Opus 5.5 (Anthropic), 26 Dec 2026 comparison with Tomokiyo's table, figure re-check and credits"
     ],
     "first_date": "2026-11-12",
-    "last_date": "2026-11-13"
+    "last_date": "2026-12-26"
   },
   "solution": [
     {
@@ -335,16 +336,7 @@
       "what": "Strict measure (measure_strict.py): 510 of 559 cipher units give the clear-copy word unchanged from the key and table (Clinton 0.881, 6 Sep 0.945, 25 Sep 0.940); spelled mismatches, the unread unit, glare and conflicting codes not counted. (recomputed after the 13 Nov corrections)",
       "result": "partial"
     },
-    {
-      "date": "2026-11-13",
-      "kind": "verification",
-      "technique": [
-        "statistical test",
-        "language-model scoring"
-      ],
-      "what": "Statistical validation (docs/_validate.py): 1088 tokens, 406 types, en-modern order 4: reading -2.031 per letter; random keys -3.151 (z 13.9); key annealed onto shuffled ciphertext best -2.148 (mean -2.174, z 8.6); annealer on the real text -2.08. Verdict: pass.",
-      "result": "worked"
-    },
+    {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1088 tokens, 406 types, en-modern order 4: reading -2.031 per letter; random keys -3.156 (z 13.7); key annealed onto shuffled ciphertext best -2.135 (mean -2.152, z 12.8); annealer on the real text -2.085. Verdict: pass.", "result": "worked"},
     {
       "date": "2026-11-13",
       "kind": "transcription",
@@ -537,42 +529,15 @@
       "kind": "literature search",
       "what": "Correction to the steps of 13 Nov 2026 that cite 'Report on Canadian Archives 1885 and 1887, OCR' and 'Report on Canadian Archives 1885, 1887', and to the step of 20 Dec 2026 that cites 'Report on Canadian Archives 1888': the 1885 Report (its calendar of B.146) was not checked; the calendars of B.146, B.147 and B.148 that were checked are in the Report on Canadian Archives for 1887, printed 1888 (Internet Archive cihm_57145). The earlier steps are left as written.",
       "result": "worked"
-    }
+    },
+    {"date": "2026-12-26", "kind": "transcription", "what": "Prior work found after ours: S. Tomokiyo's table of the word code (Cryptiana, 26 Apr 2026), compared code by code with key/word_codes.tsv: 110 codes in both; where both give a value, 101 agree and 2 are the same word in another form (honoura+ble, make/making); he gives values where we count holes at 11-1 (an), 23-6 (fortnight) and 12-4 ('[days???]'), which do not settle them. Four of our figures differed from his and were re-read on frames 1080-1082: 31-1 (twice), 30-18 and 46-3 are right; 46-3 Combined now fits the c column and is read (Clinton 250 to 251 of 268). His 17-[1?]4 is 17. 4 on frame 1081 and stays a hole.", "result": "worked"}
   ],
   "outcome": {
     "provenance": "contributed",
-    "validation": {
-      "date": "2026-11-13",
-      "model": "en-modern",
-      "file": "validation.tsv",
-      "tokens": 1088,
-      "types": 406,
-      "tokens_per_type": 2.68,
-      "score": -2.031,
-      "nulls": {
-        "random keys": {
-          "n": 200,
-          "mean": -3.151,
-          "sd": 0.081,
-          "max": -2.909,
-          "z": 13.9,
-          "p": 0.005
-        },
-        "shuffled refit": {
-          "n": 6,
-          "mean": -2.174,
-          "sd": 0.017,
-          "max": -2.148,
-          "z": 8.6,
-          "p": 0.1429
-        }
-      },
-      "power": -2.08,
-      "verdict": "pass",
-      "notes": "claimed per-occurrence score -2.03; polyphony 0.017; 89 unread tokens left out; annealer on the real text from random keys reached -2.08"
-    },
+    "validation": {"date": "2026-12-26", "model": "en-modern", "file": "validation.tsv", "tokens": 1088, "types": 406, "tokens_per_type": 2.68, "score": -2.031, "nulls": {"random keys": {"n": 200, "mean": -3.156, "sd": 0.082, "max": -2.915, "z": 13.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.152, "sd": 0.009, "max": -2.135, "z": 12.8, "p": 0.1429}}, "power": -2.085, "verdict": "pass", "notes": "claimed per-occurrence score -2.03; polyphony 0.017; 89 unread tokens left out; annealer on the real text from random keys reached -2.085"},
     "class": "read in part",
     "key": "partial",
+    "first_break": false,
     "method": "key recovered based on plaintext from external sources",
     "method_basis": "The word-code table was rebuilt by aligning the ciphers with clear copies kept in the same archive, and the spelling key is Haldimand's Army List page; the table frozen from the February letter then predicted the September letter before its clear copy was opened (55 of 58).",
     "contribution": [
@@ -580,19 +545,17 @@
       "key recovered",
       "key extended or corrected"
     ],
-    "verification": [
-      "contemporary decipherment",
-      "key confirms",
-      "matched control",
-      "statistical test"
-    ],
+    "verification": ["contemporary decipherment", "key confirms", "matched control", "statistical test"],
     "credits": [
       {
         "who": "ajbeling",
         "role": "new cipher with solution",
-        "note": "Andrew Beling, with AI agents: transcribed the three ciphers, identified the Army List spelling page, rebuilt the word-code table and ran the pre-registered prediction of 25 Sep 1782 (55 of 58).",
+        "note": "Andrew Beling, with AI agents: transcribed the three ciphers, matched Haldimand's key sheet to the Army List page (identified earlier by Knepper, reported by Friedman in 1965), rebuilt the word-code table and its letter-column layout independently of Tomokiyo's earlier table and ran the pre-registered prediction of 25 Sep 1782 (55 of 58).",
         "date": "2026-11-12"
       },
+      {"who": "tomokiyo", "role": "prior solution", "note": "Rebuilt the 1782 New York headquarters word code before us (139 pairs, 125 with a reading) from the 22 Feb 1782 letter and four further 1782 letters in Add MS 21808 (ff. 18A, 31A, 49, 65A), noted that pairs with the same second figure begin with the same letter, and gave the right figures 31-1, 30-18 and 46-3 where our transcription had 21-1, 20-18 and 46-8 (corrected 26 Dec 2026). Our table was built without it (NOTES.md).", "date": "2026-04-26", "source": "https://cryptiana.web.fc2.com/code/haldimand.htm", "published": true},
+      {"who": "leighton", "role": "prior solution", "note": "Found the rule of the code list: the second number of a pair gives the word's first letter, the first its place under that letter (Leighton and Matyas, The History of Book Ciphers, CRYPTO '84, LNCS 196, 1985, p. 106; quoted by Tomokiyo, not seen by us).", "date": "1985", "source": "https://doi.org/10.1007/3-540-39568-7_11", "published": true},
+      {"who": "knepper", "role": "prior solution", "note": "Identified the title page of the British Army List as the key of a 1781 letter in the Haldimand-Clinton book cipher, the spelling part of this cipher (W. F. Friedman, Six Lectures on Cryptology, 1965; reprinted in The Friedman Legacy, NSA, 2006, pp. 39-40, figs. 42-43).", "date": "1965", "published": true},
       {
         "who": "contemporary",
         "role": "prior solution",
@@ -646,9 +609,9 @@
         "detail": "One cell, two words in the clear copies; the code sheet is not found, so the cell's word is not fixed. 7 holes."
       },
       {
-        "item": "Codes whose clear-copy value contradicts the letter-column structure: 23-6 and 12-4 (a fortnight; perhaps 'fourteen days'), 8-13 right, 17-4 Officers, 46-8 Combined (Clinton), 29-30 upon (6 Sep)",
+        "item": "Codes whose clear-copy value contradicts the letter-column structure: 23-6 and 12-4 (a fortnight; perhaps 'fourteen days'), 8-13 right, 17-4 Officers (Clinton), 29-30 upon (6 Sep)",
         "blocker": "no-key-material",
-        "detail": "The clear copy gives a word whose first letter is not the code's column, with no mechanical explanation; only the code sheet would settle them. 6 holes."
+        "detail": "The clear copy gives a word whose first letter is not the code's column, with no mechanical explanation; only the code sheet would settle them. 5 holes. Tomokiyo's table gives 23-6 fortnight and 12-4 '[days???]', and 17-[1?]4 for Officers; frame 1081 shows 17. 4 plainly, so these stay open. 46-8 Combined was our misreading of 46-3 (c column), corrected and read on 26 Dec 2026."
       },
       {
         "item": "Clinton 2-5 where the sense wants French (2-6)",
@@ -705,9 +668,9 @@
         "contemporary": "clinton_1782-02-22/CLEAR_COPY.md",
         "state": "read in part",
         "language": "en",
-        "read_share": 0.933,
+        "read_share": 0.937,
         "summary": "Chief Justice Smith's intelligence of an American plan to invade Canada, Lafayette gone to France to propose it; George Rogers Clark to move down the Ohio and up the Wabash against Detroit; Congress said to have agreed to give Canada to France.",
-        "note": "Strict count, rule of 20 Dec 2026 as revised the same day (measure_strict.py; values in key/word_codes.tsv column value_20dec; NOTES.md 'Maintainer decisions, 20 Dec 2026'): 250 of 268 cipher units (word codes, spelled groups, the obscured unit; clear words not counted), 18 holes: 11-1 an x4 (an/any not fixed); 8-13 right, 23-6 a, 12-4 fortnight, 17-4 Officers, 46-8 Combined (clear-copy values that contradict the letter-column structure); 2-5 where the sense wants French; codes whose clear copies give different words, where the clear copy beside them has another word than the counted value: 33-9 is (clear has), 46-9 just (been), 9-19 this (the), 13-14 on (in), 3-14 of (off), 7-17 Rebels (Rebel); aggreed (a doubled g, no file supports it as the period spelling); the obscured prefix of reduce. Three spelled groups read by the one-digit rule (slips seen on frames 1080 and 1082); the word codes partly under the glare read where the visible figure fits. Under 95%: read in part. First rule of 20 Dec (withdrawn): 257 of 268. 13 Nov rule: 236 of 268 (0.881). 43-19 corrected to thousand after the test (posttest/corrections.tsv).",
+        "note": "Strict count, rule of 20 Dec 2026 as revised the same day (measure_strict.py; values in key/word_codes.tsv column value_20dec; NOTES.md 'Maintainer decisions, 20 Dec 2026'): 251 of 268 cipher units (word codes, spelled groups, the obscured unit; clear words not counted), 17 holes: 11-1 an x4 (an/any not fixed); 8-13 right, 23-6 a, 12-4 fortnight, 17-4 Officers (clear-copy values that contradict the letter-column structure); 2-5 where the sense wants French; codes whose clear copies give different words, where the clear copy beside them has another word than the counted value: 33-9 is (clear has), 46-9 just (been), 9-19 this (the), 13-14 on (in), 3-14 of (off), 7-17 Rebels (Rebel); aggreed (a doubled g, no file supports it as the period spelling); the obscured prefix of reduce. Three spelled groups read by the one-digit rule (slips seen on frames 1080 and 1082); the word codes partly under the glare read where the visible figure fits. Under 95%: read in part. First rule of 20 Dec (withdrawn): 257 of 268. 13 Nov rule: 236 of 268 (0.881). 43-19 corrected to thousand after the test (posttest/corrections.tsv). 26 Dec 2026: four figures re-read on frames 1080-1082 where Tomokiyo's table differed from ours: 31-1 about (twice; was 21-1), 30-18 strong (was 20-18), 46-3 Combined (was 46-8, a hole; now read): 250 to 251.",
         "reading_review": {
           "grade": "B",
           "by": "B. Dudout (review assisted by Claude, claude-opus-5-5)",
@@ -805,14 +768,14 @@
       "KEY.md",
       "clinton_1779-10-22/key3_posttest_2026-12-20.tsv"
     ],
-    "fraction_read": 0.952,
+    "fraction_read": 0.953,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "Strict count, rule of 20 Dec 2026 as revised the same day (coordinator's decisions D1-D5, NOTES.md 'Maintainer decisions, 20 Dec 2026'), over the five counted letters: 816 of 857 cipher words or units, 41 holes (measure_strict.py for the three 1782 headquarters letters, 531 of 559; 16 Mar 1782 65 of 66; 22 Oct 1779 220 of 232 on the post-test key, the clear date 19th July not counted). Clinton 22 Feb 1782 (0.933) and Clinton 22 Oct 1779 (0.948) are under 95%, so the target is read in part. Clear words in the cipher not counted. Earlier figures: 817 of 858 (the 1779 clear date counted, until the second claims review of 20 Dec 2026); 831 of 858 (first rule of 20 Dec, withdrawn); rule of 13 Nov 2026 for the three 1782 letters: 510 of 559 (0.912).",
+    "fraction_read_source": "Strict count, rule of 20 Dec 2026 as revised the same day (coordinator's decisions D1-D5, NOTES.md 'Maintainer decisions, 20 Dec 2026'), over the five counted letters: 817 of 857 cipher words or units, 40 holes (measure_strict.py for the three 1782 headquarters letters, 532 of 559; 16 Mar 1782 65 of 66; 22 Oct 1779 220 of 232 on the post-test key, the clear date 19th July not counted). Clinton 22 Feb 1782 (0.937) and Clinton 22 Oct 1779 (0.948) are under 95%, so the target is read in part. Clear words in the cipher not counted. Earlier figures: 816 of 857 (until 26 Dec 2026, when 46-8 was found to be 46-3 on the image); 817 of 858 (the 1779 clear date counted, until the second claims review of 20 Dec 2026); 831 of 858 (first rule of 20 Dec, withdrawn); rule of 13 Nov 2026 for the three 1782 letters: 510 of 559 (0.912).",
     "codes_open": {
-      "open": 19,
+      "open": 18,
       "total": 174,
-      "tokens_open": 26
+      "tokens_open": 25
     },
     "notes": "Written up 20 Dec 2026, first as read; the same day the coordinator's recount (supplied letters, codes whose clear copies disagree, aggreed) put two letters under 95%, so the class is read in part, key partial. The held-out test is the core result: 55 of 58 unqualified word predictions on a letter whose clear copy was opened only after the freeze, by our own agents' file times; a shuffled table averages 0.44. Prior readings exist in the archive (the clear copies) and Clinton's letter is printed in full (MPHC vol. 20, 1892), so this is not a first reading of the messages.",
     "key_evidence": "Held-out tests: the code table frozen from the 22 Feb 1782 letter predicted the 25 Sep letter before its clear copy was opened (55 of 58 unqualified codes; shuffled table 0.44), and the unchanged Army List key decoded the 16 Mar 1782 intercept (1.00 of 56 crib cells, best shuffled 0.25); the 1779 key learned on p. 120 scored 0.979 on held-out p. 122 (best shuffled 0.257). The order rests on the contributors' records. Period clear copies of every letter."

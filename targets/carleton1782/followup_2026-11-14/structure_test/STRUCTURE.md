@@ -64,3 +64,7 @@ excluded by the first-letter rule, and an alphabetical dictionary (Entick, Baile
 non-alphabetical order inside each letter. The pre-written book test (at least 20 of 30 held-out codes on the right
 word, against shifted-page controls) was not needed for any candidate, because none passed the first screen. The
 word list is a code sheet whose columns are the letters; no copy has been found.
+
+## Note of 26 Dec 2026
+
+This layout was not new. A. C. Leighton described it (Leighton and Matyas 1985, p. 106), and S. Tomokiyo published a reconstruction of the code with the same observation on 26 Apr 2026 (https://cryptiana.web.fc2.com/code/haldimand.htm); see NOTES.md, 'Earlier work on this cipher'. One of the nine misfits above, 46-8 *Combined*, is 46-3 on frame 1082, a misreading of ours; it fits the c column, so 166 of 174 codes fit. The figures above and `structure_output.txt` are kept as run on 14 Nov 2026.
