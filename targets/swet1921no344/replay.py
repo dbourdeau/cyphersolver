@@ -127,7 +127,6 @@ def invert_and_verify_roundtrip(seq, order, total_len, key_map):
 def verify_order_absent_from_pool(order):
     candidates = [
         Path(sys.argv[1]) / "pool.tsv" if len(sys.argv) > 1 else None,
-        Path(r"C:\Users\drajo\.gemini\antigravity\scratch\cyphersolver_repo\targets\swet1921\pool.tsv"),
         ROOT.parent / "swet1921" / "pool.tsv",
     ]
     for p in candidates:

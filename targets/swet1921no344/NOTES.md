@@ -60,3 +60,12 @@ All controls use strictly external frozen `targets/swet1921/{key.tsv, contacts.t
 - **AI Assistance:** Antigravity (Gemini Neon).
 - **Upstream credits:** Craig Vander Galien (`targets/swet1921` frozen dinome table, contacts, and DVP 4-gram model); Daniel Bourdeau (Catalogue `#6252`); Central Military Archives (CAW-WBH, Warsaw) for the archival intercept.
 - **Licence:** CC BY 4.0 (scripts dual-licensed MIT; no archival scan images redistributed).
+
+## Note on Cut-Column (`col 10`) Units-Digit Consistency
+- Because each units digit `0–9` maps to 10 possible dinome cells in `targets/swet1921/key.tsv` and the expected cells along the scissored column (`col 10`, rows 0–30) are reconstructed from context, the 31/31 units-digit agreement is a consistency check rather than an independent cryptographic proof (the proof rests on the masked external 4-gram null controls `z = +17.49 / +17.98` and Ctrl 2 `0/20`, plus the intact internal arithmetic `9,065,000 + 7,400,000 + 1,750,000 = 18,215,000`). Note also that *тысяч* after *шестьдесят пять* (`[т][ы][ся]ч`) is almost wholly bracketed.
+
+## Note on Cut-Column (`col 10`) Units-Digit Consistency
+- Because each units digit `0–9` maps to 10 possible dinome cells in `targets/swet1921/key.tsv` and the expected cells along the scissored column (`col 10`, rows 0–30) are reconstructed from context, the 31/31 units-digit agreement is a consistency check rather than an independent cryptographic proof (the proof rests on the masked external 4-gram null controls `z = +17.49 / +17.98` and Ctrl 2 `0/20`, plus the intact internal arithmetic `9,065,000 + 7,400,000 + 1,750,000 = 18,215,000`). Note also that *тысяч* after *шестьдесят пять* (`[т][ы][ся]ч`) is almost wholly bracketed.
+
+## Note on Cut-Column (`col 10`) Units-Digit Consistency
+- Because each units digit `0–9` maps to 10 possible dinome cells in `targets/swet1921/key.tsv` and the expected cells along the scissored column (`col 10`, rows 0–30) are reconstructed from context, the 31/31 units-digit agreement is a consistency check rather than an independent cryptographic proof (the proof rests on the masked external 4-gram null controls `z = +17.49 / +17.98` and Ctrl 2 `0/20`, plus the intact internal arithmetic `9,065,000 + 7,400,000 + 1,750,000 = 18,215,000`). Note also that *тысяч* after *шестьдесят пять* (`[т][ы][ся]ч`) is almost wholly bracketed.

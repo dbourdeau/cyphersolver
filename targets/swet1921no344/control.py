@@ -18,7 +18,6 @@ from numba import njit, prange
 
 ROOT = Path(__file__).resolve().parent
 REPO_SWET = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(
-    r"C:\Users\drajo\.gemini\antigravity\scratch\cyphersolver_repo\targets\swet1921"
 )
 ABC = "абвгдежзиклмнопрстуфхцчшщыьэюя"
 ORDER_066 = np.array([5, 12, 17, 0, 7, 14, 16, 1, 8, 11, 4, 3, 6, 18, 19, 15, 13, 9, 2, 10], dtype=np.int32)
