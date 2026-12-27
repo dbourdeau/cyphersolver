@@ -1,0 +1,213 @@
+{
+ "schema_version": 1,
+ "target": "swet1921no193",
+ "title": "SWET-Latin radiogram no. 193, 'Thomas' [Jakob Reich] via Viktor Kopp (Berlin) to Georgy Chicherin (Moscow), 5 April 1921 (catalogue 11199)",
+ "documents": [
+  {
+   "id": "11199",
+   "country": "Soviet Russia",
+   "language": "German",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "German service heading and Kopp closing signature in clear; no decipherment on the sheet."
+   },
+   "read": "read in part",
+   "date": "1921-04-05",
+   "year": 1921,
+   "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660 part 1, PDF pp. 60-61 (folios 59-60)",
+   "route": "Jakob Reich ('Thomas') via Viktor Kopp (Berlin) -> Georgy Chicherin (Moscow)",
+   "places": {
+    "from": "Berlin",
+    "to": "Moscow"
+   },
+   "pages": 2,
+   "length": {
+    "tokens": 486,
+    "distinct": 10,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "Independent scan-direct transcription from native JPEG pages extracted from CAW-WBH I.301.8.660 part 1, PDF pp. 60-61 (2699x3164 and 2469x866).",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "Transcribed directly from zoomed native scans of CAW-WBH I.301.8.660/1 pp. 60-61 with zero sense edits. Preserves running counters 000-5, 00050, 00075, handwritten dashes 508-6 and 345-6, heavy-ink overstrike 62220, and all cleanly written single-digit slips verbatim."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "transposition"
+  ],
+  "summary": "SWET-Latin cipher of 1921: two-figure German/French table (targets/swet1921_latin/key.tsv, 80-cell frozen; extended_key.tsv, 90-cell), then 20-column transposition Order 071 (absent from pool.tsv and orders.tsv; previously reported by David Oranchak in Issue #3005 without a merged PR, independently recovered ciphertext-only here and newly cross-verified on reserve.json N419 and catalogue #12696).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 100,
+  "key_order": "not applicable",
+  "word_division": "none",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "sibling_key": "targets/swet1921_latin/{key.tsv, extended_key.tsv} and Order 071 (w=20), newly cross-verified on targets/swet1921/reserve.json N419 (M316-044-0824) and catalogue #12696 (M316-043-1198)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "before attempt",
+   "used": false,
+   "where": "Catalogue 11199 notes David Oranchak (Issue #3005, Dec 2026) reported Order 071 on this dispatch without a merged PR, leaving the order, transcription, and edited German text open for a pull request. Order 071 was independently recovered ciphertext-only here without reading Issue #3005."
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Selected target, directed scan-direct transcription of CAW-WBH I.301.8.660/1 pp. 60-61 and NARA M316-044-0824/043-1198, verified prior-art attribution, and reviewed reading, controls, and package (João Costa, joaocpst-code).",
+  "models": [
+   "Antigravity (Gemini Neon)"
+  ],
+  "tools": [
+   "replay.py",
+   "control.py"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "Extracted native JPEG scans of CAW-WBH I.301.8.660/1 pp. 60-61 and transcribed all 106 handwritten groups (103 non-counter groups + 000-5, 00050, 00075) directly from zoomed crops with zero sense edits, confirming exact indicators a=b=071, c=e=486.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "solver",
+   "what": "Independently recovered the 20-column SWET Order 071 ciphertext-only via Numba simulated annealing over widths w=14..34 against lang/cache/de-modern.o4.ns.npy and frozen targets/swet1921_latin/key.tsv, achieving 0/190 improving 2-opt swaps jointly across #11199, N419, and #12696.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "Applied Order 071 blind to two previously unread NARA M316 wires: newly deciphered targets/swet1921/reserve.json N419 (M316-044-0824, 16 Aug 1921, SWET-Latin German, z=+7.74 raw / z=+7.69 scan-resolved, 0/5,000) and cross-verified catalogue #12696 (M316-043-1198, 16 Jul 1921, SWET-Russian, 76 intact pairs, 0 unknown, z=+5.21, 0/5,000); also logged independent 3rd-witness confirmation of 62=fi (Finanzbericht).",
+   "result": "worked",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "what": "Zero-leakage controls of the frozen 80-cell table on unmodified scan-direct #11199 against lang/cache/de-modern.o4.ns.npy: 0/5,000 random w=20 orders (z=+10.26), 0/5,000 shuffled CTs (z=+10.19), 0/5,000 length-preserving key redeals (z=+10.60), and 0/20 SA refits (z=+23.66) reach observed score -2.091524.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "first_break": false,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Independently recovered 20-column Order 071 ciphertext-only via Numba SA over w=14..34 with frozen targets/swet1921_latin/key.tsv, fulfilling catalogue #11199's open PR request after David Oranchak's Issue #3005 report, and newly deciphering reserve.json N419 (M316-044-0824) and cross-verifying #12696 (M316-043-1198).",
+  "key_file": "key.json",
+  "contribution": [
+   "transcription",
+   "key extended or corrected",
+   "sender or date identified"
+  ],
+  "provenance": "contributed",
+  "fraction_read": 0.735,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decryption.txt and reading.md: 36/49 German cipher words verbatim (73.5%, 13 holes; 237/243 pairs mapped) under frozen 80-cell targets/swet1921_latin/key.tsv; 38/49 (77.6%, 11 holes; 239/243 pairs mapped) under extended_key.tsv (resolving 35=c Kobecki and 28=ba Kabaktschieff); independent 3rd-witness confirmation of 62=fi (Finanzbericht).",
+  "gaps": [
+   {
+    "item": "13 of 49 words under frozen 80-cell key.tsv (11/49 under extended_key.tsv)",
+    "blocker": "illegible",
+    "detail": "Two handwritten dashes (508-6, 345-6), one heavy-ink correction (62220), open cells (35, 28, 62), and cleanly written single-digit radio/copyist slips on CAW-WBH I.301.8.660/1 pp. 60-61; preserved verbatim."
+   }
+  ],
+  "verification": [
+   "matched control",
+   "key confirms",
+   "historical consistency"
+  ],
+  "credits": [
+   {
+    "who": "oranchak",
+    "role": "key or decipherment used",
+    "date": "2026-12-21",
+    "note": "Reported Order 071 for catalogue #11199 in GitHub Issue #3005 (Dec 2026, unmerged); our solver independently recovered the identical 20-column permutation ciphertext-only and supplies the scan-verified transcription, edited German text, controls, and brand-new reading of reserve.json N419 + #12696 cross-check"
+   },
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "date": "2026-12-14",
+    "note": "SWET-Latin substitution tables (targets/swet1921_latin/key.tsv, extended_key.tsv) and decimal/Russian SWET assets (targets/swet1921), used unchanged"
+   },
+   {
+    "who": "caw-wbh",
+    "role": "pointer",
+    "note": "Polish Cipher Bureau archival scan I.301.8.660/1 pp. 60-61"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "catalogue entry 11199"
+   },
+   {
+    "who": "joaocpst-code",
+    "role": "solution",
+    "date": "2026-12-27",
+    "note": "independent ciphertext-only recovery of Order 071, scan-direct transcription of 660/1 pp. 60-61, edited German reading, translation, 62=fi 3rd-witness confirmation, external controls, and brand-new decipherment of reserve.json N419 (M316-044-0824) + #12696 cross-check, with Antigravity (Gemini Neon)"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "11199",
+    "label": "Berlin to Moscow, Funkspruch Nr. 193 (5 April 1921, intercepted 6 April 1921)",
+    "state": "read in part",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation_en.txt",
+    "language": "de",
+    "cipher_words": 49,
+    "holes": 13,
+    "read_share": 0.735,
+    "note": "Scan-direct CAW-WBH I.301.8.660/1 pp. 60-61 under frozen 80-cell key.tsv: 36/49 whole words verbatim (73.5%, 13 holes; 237/243 pairs mapped). Under extended 90-cell extended_key.tsv: 38/49 (77.6%, 11 holes; 239/243 mapped, resolving Kobecki and Kabaktschieff). Independent 3rd-witness confirmation of 62=fi (Finanzbericht).",
+    "summary": "Thomas (Jakob Reich) reports to Mikhail Kobetsky that telegrams of 3 April were received, Kabaktschieff's report and a financial report were dispatched via the last couriers, details on Bronski's appearance on the Georgian question are unknown beyond a Vienna report that he addressed the commission of the Two-and-a-Half International, and the Czechs have been notified.",
+    "reading_review": {
+     "grade": "A",
+     "by": "João Costa (joaocpst-code) assisted by Antigravity (Gemini Neon)",
+     "reader_kind": "person assisted by model",
+     "independent": false,
+     "date": "2026-12-27",
+     "note": "Coherent German throughout; 36/49 whole words under frozen 80-cell table and 38/49 under extended 90-cell table on unmodified scan-direct copy, independently confirmed on reserve.json N419 (z=+7.69) and #12696 (z=+5.21)."
+    }
+   }
+  ]
+ }
+}
