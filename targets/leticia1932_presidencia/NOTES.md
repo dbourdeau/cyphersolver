@@ -83,3 +83,5 @@ so it is removed. Fewer than 8 target cells: recorded here and as a solution ste
 - The decoding variant (f. 9r correction for Bogotá, uncorrected table for Rodríguez in October, swapped tables in June) was
   chosen after decoding; no test covers it. A held-out check would fix the variant per sender and apply it to a telegram not
   yet decoded.
+
+**27 Dec 2026, recount.** This was not a blind test: nothing was fixed beforehand for these three words, and we decided to count them under the folder's existing rules after we saw the result.
