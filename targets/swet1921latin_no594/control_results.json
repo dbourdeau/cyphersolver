@@ -1,0 +1,125 @@
+{
+  "catalogue_id": 11256,
+  "target": "swet1921latin_no594",
+  "order": "088",
+  "width": 22,
+  "digits": 234,
+  "pairs": 117,
+  "external_model": "lang/cache/de-modern.o4.ns.npy (order-4 German char LM, no spaces)",
+  "key_b2c": [
+    6,
+    12,
+    18,
+    3,
+    7,
+    8,
+    20,
+    5,
+    21,
+    9,
+    2,
+    16,
+    1,
+    4,
+    19,
+    11,
+    15,
+    17,
+    10,
+    0,
+    14,
+    13
+  ],
+  "observed_scores": {
+    "frozen_80_cell": -2.32427,
+    "extended_90_cell": -2.487461
+  },
+  "unmapped_pairs": {
+    "frozen_80_cell": 1,
+    "extended_90_cell": 0
+  },
+  "controls_basis_frozen_80_cell": {
+    "random_key_5000": {
+      "n": 5000,
+      "mean": -4.522113,
+      "sd": 0.334707,
+      "max": -3.250782,
+      "ge": 0,
+      "z": 6.57
+    },
+    "shuffled_ct_5000": {
+      "n": 5000,
+      "mean": -4.507935,
+      "sd": 0.340575,
+      "max": -3.253062,
+      "ge": 0,
+      "z": 6.41
+    },
+    "key_redeal_5000": {
+      "n": 5000,
+      "mean": -5.811154,
+      "sd": 0.495637,
+      "max": -4.170379,
+      "ge": 0,
+      "z": 7.04
+    },
+    "sa_refit_20": {
+      "n": 20,
+      "restarts_per_null": 48,
+      "steps_per_restart": 25000,
+      "mean": -2.282544,
+      "sd": 0.09251,
+      "max": -2.08595,
+      "ge": 11,
+      "z": -0.45,
+      "scores": [
+        -2.21726,
+        -2.327725,
+        -2.359143,
+        -2.340772,
+        -2.287616,
+        -2.285816,
+        -2.335989,
+        -2.279215,
+        -2.232971,
+        -2.34374,
+        -2.41493,
+        -2.182926,
+        -2.187949,
+        -2.326685,
+        -2.276042,
+        -2.349038,
+        -2.468118,
+        -2.08595,
+        -2.234702,
+        -2.114288
+      ]
+    }
+  },
+  "russian_blind_cross_check_6337": {
+    "catalogue_id": 6337,
+    "dispatch": "SWET-RU Nr. 690 (21 July 1921, Kopp Berlin -> Chicherin Moscow)",
+    "length": 536,
+    "model": "Frozen external targets/swet1921 PMI+contacts+DVP SSSR 4-gram",
+    "observed_score": 0.584757,
+    "random_key_5000": {
+      "n": 5000,
+      "mean": -1.747059,
+      "sd": 0.121198,
+      "max": -1.2913,
+      "ge": 0,
+      "z": 19.24
+    },
+    "shuffled_ct_5000": {
+      "n": 5000,
+      "mean": -1.756936,
+      "sd": 0.119093,
+      "max": -1.343318,
+      "ge": 0,
+      "z": 19.66
+    }
+  },
+  "plaintext_80": "koenen.zentralegibt.hechert.und.hoerule.mandatzurgenossenhaftstagung.stoeckerkrank.zentraletrotzdemihna?fgefordertzufahren.erteiltmitistnichtimstande.rieck.",
+  "plaintext_90": "koenen.zentralegibt.hechert.und.hoerule.mandatzurgenossenhaftstagung.stoeckerkrank.zentraletrotzdemihnaoufgefordertzufahren.erteiltmitistnichtimstande.rieck.",
+  "elapsed_seconds": 13.89
+}
