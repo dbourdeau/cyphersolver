@@ -198,3 +198,5 @@ c03 is o or the null (oy or y, one word either way). hazia, frontera[s], the lon
 Limits: the comparison was not blind; it was made by an AI agent on a 150 dpi facsimile. Luo does not say which letter each
 form comes from, so her i may rest on this very word; the d is found independently by Tomokiyo in Figueroa's letters. No
 held-out test covers this key.
+
+**27 Dec 2026, recount.** This was not a blind test: no rule for these signs was written beforehand, and we decided how to count them after we saw the result.
