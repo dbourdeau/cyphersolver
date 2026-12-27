@@ -99,10 +99,11 @@ Words are counted over the words of the reading in cipher (docs/_replay.py, word
 
 Every group was copied by a Claude Opus 5.5 agent from the PDF pages rendered at 1,800 pixels on the long side, at 1 to 1.3 times that size, and doubtful places at 2 to 4 times. The typescript is clear except in three places. The shapes each allows were written down from the image before decoding, but this agent already knew the key at the time, so this is not a blind copy. The PDF holds images of about 5,760 pixels across; the independent checker re-examined the three places at that full resolution, and it does not settle them.
 
-- **c0427, RUG** (*por*, p. 35, second line): the first letter is K or R; it looks nearer K (the checker also reads K, possibly R). R gives *por*, K gives *eor*. Copied as R. Draft p. 36: *por creerlo*.
-- **c0427, XPBZU** (*gusto*, p. 35, second line): the third letter is heavily inked over another: B or E (the checker allows R too). B gives *gusto*, E *gudto*, R *gupto*. Copied as B. Draft p. 36: *con todo gusto*.
-- **c0418, BCEU MF** (*sido la*, p. 4, fourth line): between BCEU and MF stands a faint sign. At full resolution it is a full-height mark filling one letter space, with a stem and a foot: L, E, I or B; a comma is unlikely. Copied as a space; Calles's draft has a comma there. An L would decode as *y* (*sido y la*); with any letter there, *sido* and *la* would be left out of the count from the image alone, 175 of 188.
-- Second copies (transcription_second.txt): p. 2 agrees with p. 1 except one sign typed over another (s or a) at the end of FXPBZC?; p. 9 (radio) differs from p. 10 in six letters, five of them N for U, and is not used for the count. In p. 10 a pencil stroke crosses the F of KSFICUS; p. 9 has F there.
+- **c0427, RUG** (*por*, p. 35, second line) - read: R; checked: image, decode, second copy (which differs here); the first letter is K or R; it looks nearer K (the checker also reads K, possibly R). R gives *por*, K gives *eor*. Copied as R. Draft p. 36: *por creerlo*.
+- **c0427, XPBZU** (*gusto*, p. 35, second line) - read: B; checked: image, decode, second copy; the third letter is heavily inked over another: B or E (the checker allows R too). B gives *gusto*, E *gudto*, R *gupto*. Copied as B. Draft p. 36: *con todo gusto*.
+- **c0418, BCEU MF** (*sido la*, p. 4, fourth line) - read: a space; checked: image, decode; between BCEU and MF stands a faint sign. At full resolution it is a full-height mark filling one letter space, with a stem and a foot: L, E, I or B; a comma is unlikely. Copied as a space; Calles's draft has a comma there. An L would decode as *y* (*sido y la*); with any letter there, *sido* and *la* would be left out of the count from the image alone, 175 of 188.
+
+Second copies (transcription_second.txt): p. 2 agrees with p. 1 except one sign typed over another (s or a) at the end of FXPBZC?; p. 9 (radio) differs from p. 10 in six letters, five of them N for U, and is not used for the count. In p. 10 a pencil stroke crosses the F of KSFICUS; p. 9 has F there.
 
 ## What was happening
 

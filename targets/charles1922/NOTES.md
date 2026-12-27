@@ -35,6 +35,9 @@ These are short accounts of the cipher words and the clear next to them. The peo
 - Copied once, before any key was applied; doubtful signs were looked at again enlarged. No second copy was made. All readers are the same model; no person has checked the copy or the reading.
 - Hashes were made on our own machine, with no outside timestamp.
 
+## Transcription doubts
+- 48 (3.320.1, run 14, first number) - read: 48; checked: image, decode; it stands under the pen stroke and gives m where *la* needs 43 (l). The review of PR #4427 looked at the scan again and also sees 48; left as written, and counted as a hole
+
 ## Remaining gaps
 - Slips of the typist in 3.320.1 and 3.324.2 - blocker: no-key-material; seven words of 3.320.1 and two of 3.324.2 are not letter for letter.
 - The sister letters - blocker: workable; DCXXI.3.305.1, 3.311.1 and 3.315.1, listed in the hunt, are long and in this key; they are not worked here.

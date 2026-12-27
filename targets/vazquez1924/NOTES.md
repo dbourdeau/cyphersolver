@@ -51,6 +51,11 @@ Calles's office presumably deciphered it on receipt, since he answered the next 
 
 All steps were run by Claude Opus 5.6 agents in Andrew Beling's session of 26-27 Dec 2026. decode.py applies key.tsv and checks decryption.txt; docs/_replay.py: 7 of 9 words exact, 2 marked, every difference marked. Independent check (27 Dec 2026) by a Claude Opus 5.6 agent that built none of it: it copied the seven groups from the image before seeing the transcription (all agree), re-ran decode.py and docs/_replay.py, checked the key letter by letter, and checked the pages cited (pp. 26, 27, 45, 46, 47). Its corrections (the letter count, the two E's, the name Medi?na, Hurtado's page and title, Laredo, Tamps., New Orleans, the page count) are made here. It did not re-run the solver figures; the solver script is in the working folder, not in this folder. No person has checked the image.
 
+## Transcription doubts
+
+- E (XGEM, third letter, group 6) - read: E; checked: image, decode, second copy; typed heavily over another letter; it gives d where *Gral.* needs a, so the word is a hole
+- E (RFDFGE, last letter, group 2) - read: E; checked: image, decode, second copy; it sits above the line; it gives d where *pasará* needs a, so the word is a hole
+
 ## Remaining gaps
 
 - **The two mended words *pasará* and *Gral.*** - blocker: needs-physical-access; one wrong letter each on the only copy (the received telegram; one E is typed over another letter, the other sits above the line). The sending form at Laredo would settle whose slip it was. The sense is not in doubt.
