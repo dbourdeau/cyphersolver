@@ -1,0 +1,10 @@
+# SWET Transposition Order 056 (w = 21, odd width)
+# Novel 21-column order first recovered ciphertext-only on Russian companion wire #9152
+#   (swet1921no159a, Berlin -> Moscow Funkspruch Nr. 552, 21 June 1921; PR #4518, Zenodo 25698269)
+#   and applied blind here to German SWET-Latin wire #9082 (Berlin -> Moscow Funkspruch Nr. 302, 27 April 1921).
+# Absent from targets/swet1921/pool.tsv, targets/swet1921/catalogue.tsv, and targets/swet1921_latin/orders.tsv.
+# Indicators on #9082: a = b = 056, c = e = 314 (14 x 21 + 20 = 314 digits = 157 dinomes)
+# 0-based column readout order (block k -> column c):
+4 15 11 0 10 6 13 18 12 19 3 8 5 9 2 17 7 1 14 20 16
+# 1-based column readout order:
+5 16 12 1 11 7 14 19 13 20 4 9 6 10 3 18 8 2 15 21 17
