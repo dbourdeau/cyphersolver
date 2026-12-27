@@ -102,6 +102,21 @@ What this means for the table above:
   controls; solved tests beat theirs by +0.075 to +0.21) counts against a plain Latin text in an Elio-type key.
   It does not exclude one: two of six tests failed, and codes and the T signs were not modelled.
 
+**Second round with the scoring fixed (27 December 2026, `work2/RESULTS.md`, 102 runs).**
+
+The score now has a letter-frequency penalty and a penalty on triple repeats, so the *iiii* optimum is gone.
+
+- **Systems rerun:** the flexible split (Meister column rule; nulls 6, 0 and 8, or none), the polyphonic system (also with X0Y0 codes, or with 0 as a letter) and free pair homophones.
+- **Variants:** Latin and Italian models, and order 5. Each system was also run three ways:
+  - on the 11 letter runs alone, treating the dotted groups and T signs as codes;
+  - on the bare figure string;
+  - with 19 Latin cribs dragged through the text. *Maximilianus* and *communione* have no consistent placement.
+- **An exhaustive coverage test of the Meister column design:** 48 configurations, 200 shuffles each.
+
+**Result.** A few runs beat their five shuffled controls by small margins (+0.02 to +0.05 per figure). These margins vanish on reseeding or against block-shuffled controls. Where a margin persists, every seed gives a different nonsense text. The margins probably come from the real repeats (628301 twice, 2830 three times, 630 five times), which figure shuffling destroys. The Meister test adds nothing beyond those repeats (best p 0.01 out of 48 configurations).
+
+No decipherment. The 29-figure Borromeo string of 13 January 1561 has not yet been tried as a crib.
+
 ## Remaining gaps
 
 - The whole passage, 165 signs - blocker: no-key-material; the key is lost. Rome's decipherment of 1560 and the figures of Hosius's 2 April 1561 letter (decipherment in Modena) are not online.
