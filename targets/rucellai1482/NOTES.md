@@ -27,7 +27,7 @@ Vincent Johansson, with Google Gemini, issue #4290; MIT licence. Files in `v3/`:
 
 **F is not a null** (corrected 27 December). It is a capital T with two bars, and stands twice where a name is needed: 211 "a questa impresa di [F]", 196 "con Aschanio, [F], Genoua". The contributor thinks of Ferrara; this is a guess. Each place is a gap.
 
-**Second look at the images** (contributor, 27 December 2026). Corrected in 196: L03b, L14a, L14b, L15a, L16a; in 202: L05b, L07a, L10a, L10b. New readings: 202 "la prestanza", "S.Lo et Gianagolo Talenti" (the contributor takes him for a ducal councillor in Milan; not checked), "sospetti"; 196 "e tu pensi a te de' rimedi a buonora" (word division of the review). In 202 L06a "di Dio" is uncertain (perhaps "nidio") and is now a gap.
+**Second look at the images** (contributor, 27 December 2026). Corrected in 196: L03b, L14a, L14b, L15a, L16a; in 202: L05b, L07a, L10a, L10b. New readings: 202 "la prestanza", "S.Lo et Gianagolo Talenti" (the contributor takes him for a ducal councillor in Milan; not checked), "sospetti"; 196 "e tu pensi a te de' rimedi a buonora" (word division of the review; the contributor looked at the end of L15a and the start of L16a again and found no sign left out). In 202 L06a "di Dio" is uncertain (perhaps "nidio") and is now a gap.
 
 **Corrections to the earlier readings.** 196: Pavia, not Parma. 202: dated 11 July. 211: the contributor reads 3 June on the back, where we had "[1]4(?)"; the catalogue entry of the sister letters also has 3 June, from the inventory; not compared with the image.
 

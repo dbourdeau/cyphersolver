@@ -1,6 +1,6 @@
 # Piero Capponi to Lorenzo de' Medici, 2 and 14 August 1486 (ASF, MAP XLIII, docs. 10 and 12)
 
-Status: read in part, open avenues. 969 of 1047 cipher words (92.6%): doc. 10 456 of 496 (91.9%), doc. 12 513 of 551 (93.1%).
+Status: read in part, open avenues. 970 of 1047 cipher words (92.6%): doc. 10 457 of 496 (92.1%), doc. 12 513 of 551 (93.1%).
 Key state: recovered (Gabbrielli, volume 1, key 24, with five signs added from the sense).
 
 Catalogue 2555 (doc. 10, cc. 22r-22v, [scan](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=56223)) and 2556 (doc. 12, cc. 26r-27r, [scan](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=56231)). Capponi was the commissioner of Florence with the army of the League in the war of the barons of Naples. The letter of 22 June 1486 (doc. 8) is in another cipher, key 21: see `targets/capponi1486`.
@@ -19,7 +19,7 @@ The heretic is not named. The contributor takes ‹M~› for Niccolò Orsini, co
 
 - Brice Dudout (#610) listed Gabbrielli's key sheets. Malcolm McBratney (PR #1178) named key 24 for both letters.
 - Andrew Beling (PR #1367) read passages of c. 22r and two lines of c. 26v: [research/capponi_1486_august_passages](../../research/capponi_1486_august_passages/README.md).
-- Vincent Johansson, with Google Gemini (issue #4289, 26 December 2026): all 72 lines. Second look at the images on 27 December: about 50 signs corrected on c. 22r lines 7-15, c. 27r lines 2-6, c. 26r and c. 26v, and six places of the English.
+- Vincent Johansson, with Google Gemini (issue #4289, 26 December 2026): all 72 lines. Second look at the images on 27 December: about 50 signs corrected on c. 22r lines 7-15, c. 27r lines 2-6, c. 26r and c. 26v, and six places of the English. On c. 22r line 8 a sign left out before (`tt`) gives *tronbetto* (trombetto, a trumpeter or herald, or a name), later on 27 December; the event is not identified.
 
 ## The key
 
@@ -32,7 +32,7 @@ Key 24 of volume 1 of P. D. Gabbrielli's keys, "an. 1486, Capponius Petrus" (Yal
 
 ## Checks in the review (26 December 2026)
 
-- The key gives the contributor's output on all 72 lines (first version: 2,734 signs, 2,679 of them on the sheet; corrected version: 2,734 and 2,663).
+- The key gives the contributor's output on all 72 lines (first version: 2,734 signs, 2,679 of them on the sheet; corrected version: 2,735 and 2,664).
 - Its 114 values are the same as in the separate copy of key 24 in `targets/lorenzo1485/attempt_fauxnatty/second_reading/key24.tsv`.
 - Model `it-cinquecento`, word signs left out: -2.02 per letter (doc. 10) and -1.94 (doc. 12). Best of 300 tables shuffled within their classes: -3.38 and -3.45.
 - The words were divided again so that every letter of the key output is kept. A word that needs a change is a gap.
