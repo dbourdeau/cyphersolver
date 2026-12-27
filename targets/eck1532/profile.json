@@ -22,7 +22,7 @@
     "partial": false
    },
    "length": {
-    "tokens": 1238,
+    "tokens": 1239,
     "unit": "symbols",
     "measured": true,
     "file": "transcription.txt"
@@ -84,7 +84,7 @@
    "Anthropic Claude Opus 5.5 (transcription, blind transcription, tie-breaker, clear copy, key table, reading, translation, control, this folder)"
   ],
   "first_date": "2026-12-18",
-  "last_date": "2026-12-19"
+  "last_date": "2026-12-27"
  },
  "solution": [
   {
@@ -161,6 +161,15 @@
    "kind": "verification",
    "what": "Write-up check of scan 0148: the paragraph words \"pro secundo\", \"pro tertio\", \"pro quarto\" and \"pro quinto\" stand in clear Latin on f. 140r (lines L07, L15, L19, L24), where NOTES had said the cipher letter lacked them. NOTES corrected; transcription and reading hold the cipher signs only, so no count changes.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Second copy (Brice Dudout, with Claude agents): two blind AI copies of 22 lines from colour scans, rules hashed first. Four holes closed (Mantua, uormals, sollen, pite), seven signs corrected (one of them added), 12 words still marked. By the rule three e.f.g. become holes: 275 of 290 (94.8 %). The cause was an error in the list of shapes, found after the measurement; without it 278 of 290.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -168,7 +177,7 @@
    "date": "2026-12-21",
    "model": "none",
    "file": "decryption.txt",
-   "tokens": 1238,
+   "tokens": 1239,
    "verdict": "not applicable",
    "notes": "Reading against the key by docs/_replay.py; the contemporary clear copy and the key sheet are the check; control.py is the statistical test."
   },
@@ -176,7 +185,7 @@
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The key sheet of the same file gives the values; the contemporary clear copy of the letter in the same file confirms them and settles three look-alike sign groups.",
-  "key_evidence": "A key sheet dated 11 Feb 1532 in the same file, and the contemporary clear copy of this letter (ff. 142r-142v), against which the key's output agrees line by line (NOTES.md, The clear copy). Control: 1,216 of 1,509 letters in German words against a maximum of 629 for 2,000 shuffled keys.",
+  "key_evidence": "A key sheet dated 11 Feb 1532 in the same file, and the contemporary clear copy of this letter (ff. 142r-142v), against which the key's output agrees line by line (NOTES.md, The clear copy). Control: 1,228 of 1,512 letters in German words against a maximum of 641 for 2,000 shuffled keys.",
   "verification": [
    "contemporary decipherment",
    "statistical test"
@@ -196,6 +205,13 @@
     "note": "independent reading of the 1532 key sheet and cross-check of key.tsv (S3 on the sheet as θ; r/i forms; auch; support for w and g[e]gen)",
     "date": "2026-12-21",
     "source": "PR #2804 review"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "second copy of 22 lines from colour scans, with Claude agents; four holes closed",
+    "date": "2026-12-27",
+    "source": "pull request (this folder)"
    }
   ],
   "contribution": [
@@ -203,15 +219,15 @@
    "key recovered"
   ],
   "key_file": "key.tsv",
-  "fraction_read": 0.945,
+  "fraction_read": 0.948,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "docs/_replay.py: 290 words of the reading, 274 exactly as the key gives them, 16 with marked letters, none unread.",
+  "fraction_read_source": "275 of 290 words by the rule fixed before the second copy of 27 Dec 2026 (NOTES.md): docs/_replay.py gives 278 exact and 12 marked; three e.f.g. are counted as holes because both blind copies gave another code for the g.",
   "gaps": [
    {
-    "item": "16 marked words, mostly one letter each (listed in NOTES.md, Remaining gaps)",
+    "item": "12 marked words, mostly one letter each, and three e.f.g. counted as holes (listed in NOTES.md, Remaining gaps)",
     "blocker": "workable",
-    "detail": "most are the clerk's slips, confirmed in four image rounds; f140r.L08, L14 and L24 could still move with a better image."
+    "detail": "most are the clerk's slips, confirmed in four image rounds and by two copies of the colour scans; the e.f.g., f140v.L07 and L14 could move with a person's look at the colour scan."
    },
    {
     "item": "clear_copy.txt is a first-pass reading by one reader with holes",
@@ -230,10 +246,10 @@
     "translation": "translation.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.945,
+    "read_share": 0.948,
     "summary": "Eck tells Philip of a Saxon-arranged meeting at Candlemas against Coburg and urges Hesse and Bavaria to confer first; Saxony has an embassy with the Emperor at Mantua, where Bavaria has been summoned to settle with Ferdinand and will not go; Poland mediates between Ferdinand and Hungary; a French embassy offered Bavaria the money and will bring it; the young prince of Württemberg has disappeared; the Palatinate's alliance with its neighbours, which Eck asks Philip to explain, with the princes in it, so he can advise Bavaria to join; the Emperor courts Bavaria and wants the Swabian League extended, which Bavaria refuses; Philip is to keep the letter secret.",
     "cipher_words": 290,
-    "holes": 16
+    "holes": 15
    }
   ],
   "human_check": {

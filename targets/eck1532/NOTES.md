@@ -1,6 +1,6 @@
 # eck1532: Leonhard von Eck to Philip of Hesse, Augsburg, 8 December 1532 (catalogue 563)
 
-Status: read in part, open avenues (274 of 290 words exactly as the key gives them, 94.5 %; 16 marked words are counted as holes, none is unread). 48 cipher lines on f.140r-140v, 1,238 signs; homophonic key with nomenclator from the 1532 key sheet in the same file. Letters 1,226 of 1,238 units exact (99.0 %).
+Status: read in part, open avenues (275 of 290 words sure by a rule fixed beforehand, 94.8 %; the replay gives 278, 95.9 %: see Second copy; 12 marked words, none unread). 48 cipher lines on f.140r-140v, 1,239 signs; homophonic key with nomenclator from the 1532 key sheet in the same file. Letters 1,230 of 1,239 units exact (99.3 %).
 
 ## What it is
 
@@ -25,7 +25,7 @@ The key sheet is in the same file (scans 0006-0010, dated 11 February 1532). The
 
 Method claim: key recovered based on adjacent plaintext. The key sheet gives most values; the clear copy in the same file confirms them and gives the one missing sign. The reading is the key's output; the copy was used to mark letters the key does not give, never to change a sign.
 
-control.py: with the key, 1,216 of 1,509 letters fall in German words of 4+ letters (modern lexicon, so a floor); 2,000 keys with the single-letter values shuffled among the letter signs (word, name and double-letter signs kept): mean 373, maximum 629, none as high.
+control.py: with the key, 1,228 of 1,512 letters fall in German words of 4+ letters (modern lexicon, so a floor); 2,000 keys with the single-letter values shuffled among the letter signs (word, name and double-letter signs kept): mean 374, maximum 641, none as high.
 
 ## The clear copy
 
@@ -69,25 +69,45 @@ After the merge the two open lines and the marked words were read again on enlar
 - f140r.L04 "pos sein" stands as the key gives it (it had been marked p[esser]).
 - The reader of these enlargements (Claude) knew the text by then, so this pass was not blind.
 
+## Second copy from colour scans, 27 December 2026
+
+Brice Dudout, with Claude agents. The key, the reading and the earlier transcription are the work of William L. L. Williams V.
+
+**Result by the rule fixed beforehand: 275 of 290 words sure (94.8 %), under the 95 % bar.** After the measurement one error in our own list of shapes was found; without it the count is 278 of 290 (95.9 %), which is what the replay prints. We do not claim the bar: `fraction_read` holds the lower figure.
+
+- Material: colour scans, 300 dpi, of ff. 140r and 140v, received from the archive and not reproduced here. The earlier copies were made from the black and white film.
+- Method: the rules were written and hashed first (SHA-256 89bb98c77973b6ef9bce29837757eabb805d5c86537273816fa2df1e105be170). Two AI agents, separately, copied 22 lines by shape (the 14 lines with holes and 8 without) under neutral codes. They had no key, no text, no language, and were not told which signs were in doubt. Both are models of one family and can share an error; no person has checked the signs.
+- Not blind: the agent who prepared the strips and wrote the rules knew the text and had seen both pages reduced.
+- Controls: each copy gives the published sign at 211 of 218 places of the 8 lines without holes (96.8 %; the rule asked for 90 %).
+- Closed, both copies agreeing without a doubt mark: f140r.L08 U1 (*Mantua*), f140r.L14 S3 (*uormals*), f140r.L19 LL (*Sollen*), f140v.L18 I2 (*pite*, for the copy's *pitt*).
+- Changed with no word gained: f140r.L16 one E1 more (*abgefertiget*), f140v.L13 A2 for A4 (both a), f140v.L12 B2 for F1 (the word stays a hole: [c]ommissari).
+- Not closed: f140v.L14 *alle[s]*, both copies have the sign for s but one marks it doubtful. f140v.L07 *[in]*, both describe a long slanted stroke and a small n; it looks like the word *In* in ordinary writing, but neither copy calls it so.
+- The slips of the writer stay holes: both copies confirm the signs of *anhe[n]gig*, *erpiete[n]*, *[p]otschaft*, *[u]erloren*, *so[ll]e*, *N[u]n*, *mein[u]ng*, *furs[t]en*, *hochs[t]en*.
+- **Against us.** In three *e.f.g.* (f140r.L20, f140r.L28, f140v.L05) both copies gave the code of the *Franckreich* sign for the g. By the rule these three words are holes, hence 275. The cause is our list, which described *Franckreich* as "# with very long level bars, standing alone", after key.tsv. The key sheet (scans 0008 and 0010) has two uprights with **one** bar for *Franckreich* and two uprights with **two** bars for g. At the real *Franckreich* of f140r.L20 both copies describe "two short uprights crossed by one long level bar". So g stands in the transcription and the description in key.tsv is corrected. This was seen after the measurement.
+- The i of f140r.L16 and f140r.L24 is drawn as a small box with a tail; it is on the key sheet under i (scans 0008, 0009).
+- At the end of f140v.L05 the last two signs of *zugegen* (E2 N1) are not visible on the colour scan, where the line runs into the binding; they rest on the earlier transcription.
+
 ## Transcription doubts
 
 - W1 (f140r.L02, "widerumb", the sign after the Sachsen sign 31) - read: W1 (tie-breaker); checked: image, decode, transcription; W. Williams could not tell w from k on the crop; w gives "widerumb", as in the copy.
 - R2 (f140r.L23, "pringen") - read: R2; checked: image, decode, transcription; a blotted sign; W. Williams could not tell; the reading needs r here.
 - E3 (f140r.L27, "seinen") - read: E3; checked: image, decode, transcription; an earlier round left it open; W. Williams (eye check 4): the 3-shaped e.
-- Q2 (f140r.L19, "soqen") - read: Q2; checked: image, decode, transcription; W. Williams: neither the hooked dash (ll) nor the key's z-with-dash; the reading marks So[ll]en.
+- LL (f140r.L19, "sollen") - read: LL, before Q2; checked: image, decode, transcription; W. Williams on the film: neither the hooked dash (ll) nor the key's z-with-dash; both blind copies of the colour scan: the hooked dash.
 - SS (f140v.L12, "commissari") - read: SS; checked: image, decode, transcription; read before as two round s signs; W. Williams (round 2): neither example.
 - E3 (f140r.L03, "gegen") - read: E3; checked: image, decode, transcription; W. Williams chose G2 in round 3 and E3 in eye check 4, with better-centred examples; E3 kept.
-- FF and Q2 where the copy has ll (f140r.L25 "soffe", f140r.L19 "soqen") - read: FF, Q2; checked: image, decode, transcription; all three are "sollen/solle"; the reading marks [ll]; the third, f140v.L12, is an ɔ with a dash, the key's LL (tie-breaker and W. Williams agree; "sollen" now reads exactly); the r25 sign is a bare ɔ like the ff of "uerhoffe" in the same line (W. Williams, round 3), so the clerk wrote the ff sign for ll there.
+- FF where the copy has ll (f140r.L25 "soffe") - read: FF; checked: image, decode, transcription; the reading marks [ll]; of the two other "sollen", f140r.L19 has LL (above) and f140v.L12, is an ɔ with a dash, the key's LL (tie-breaker and W. Williams agree; "sollen" now reads exactly); the r25 sign is a bare ɔ like the ff of "uerhoffe" in the same line (W. Williams, round 3), so the clerk wrote the ff sign for ll there.
 - R2 (f140r.L09 "warumb", f140r.L11 "uertrag") and A4 (f140r.L02 "tag") - read: R2, R2, A4 (W. Williams, round 3); checked: image, decode, transcription; the tie-breaker had read the Wirtenberg sign, E4 and D1 here; W. Williams, blind and with examples of both, chose the r and a signs; that reading is kept and the disagreement recorded.
 - clerk's forms confirmed (f140r.L12, L14, L21, L28; f140v.L12, L14, L15, L18) - read: as transcribed; checked: image, decode, transcription; round 3 confirmed the signs and the copy still differs (clerk's slips or forms the key does not give): f140r.L12 M1 for n (erpiete[n]); f140r.L21 A1 for p ([p]otschaft); f140r.L28 and f140v.L15 L1 for u (N[u]n, mein[u]ng); f140v.L14 N1 for s (alle[s]); f140v.L12 F1 for c, f140v.L18 Q2 for i (W. Williams: neither or can't tell); f140r.L14 the sign before g (W. Williams: neither the null nor the crossed oval; the tie-breaker: crossed oval, s).
 - K2 H1 (f140v.L10, "zukhomen") - read: two signs, k and h; checked: image, decode, transcription; W. Williams (eye check 4): the h sign.
 - end of f140v.L06 (T1 E1 N1 D1 I2 G2 E3 N1 W2 E1 R2 U4 O1 N1) - read: uerstendigen wer uon; checked: image, decode, transcription; the line runs towards the binding.
 - L1 (f140r.L24, "lerloren") - read: L1; checked: image, decode, transcription; no crossbar seen on the stem; the reading marks [u]erloren.
-- D2 (f140r.L08) and NULL (f140r.L14) - read: as before; checked: image, decode, transcription; W. Williams (eye check 4): can't tell; marked Mant[u]a, uormal[s].
+- U1 (f140r.L08) and S3 (f140r.L14) - read: U1 and S3, before D2 and NULL; checked: image, decode, transcription; W. Williams (eye check 4, on the film): can't tell; both blind copies of the colour scan give U1 and S3.
+- I2 (f140v.L18, "pite") and B2 (f140v.L12) - read: I2 and B2, before Q2 and F1; checked: image, decode, transcription; both blind copies of the colour scan.
+- N1 (f140v.L14, "allen") and D2 (f140v.L07, "[in]") - read: as before; checked: image, decode, transcription; see Second copy; both words stay marked.
 
 ## Remaining gaps
 
-- 16 marked words, mostly one letter each (anhe[n]gig, erpiete[n], So[ll]en, [p]otschaft, so[ll]e, [u]erloren, N[u]n, furs[t]en, [in], [c]ommissari, alle[s], mein[u]ng, hochs[t]en, p[itt]e, Mant[u]a, uormal[s]) - blocker: workable; most are letters the clerk left out or wrote with another sign, confirmed in four image rounds.
+- 12 marked words, mostly one letter each (anhe[n]gig, erpiete[n], [p]otschaft, so[ll]e, [u]erloren, N[u]n, furs[t]en, [in], [c]ommissari, alle[s], mein[u]ng, hochs[t]en), and three e.f.g. counted as holes by the rule of the second copy - blocker: workable; most are letters the clerk left out or wrote with another sign, confirmed in four image rounds and by two copies of the colour scans.
 - clear_copy.txt is a first pass by one reader with holes - blocker: workable; a palaeographer's reading of f.142r-142v.
 
 ## Escalation
@@ -101,7 +121,7 @@ After the merge the two open lines and the marked words were read again on enlar
 
 ## Open avenues
 
-274 of 290 words read exactly (94.5 %), 1,226 of 1,238 letter units (99.0 %). The 16 holes are single letters or short pieces; most are the clerk's own slips, which no better reading of the ink can remove. What could still move: f140r.L08 (d or u), f140r.L14 (the sign before g), f140r.L24 (l or u); and Wille 1882, which may quote the letter.
+275 of 290 words by the rule fixed beforehand (94.8 %), 278 by the replay (95.9 %). The 12 marked words are single letters or short pieces; most are the clerk's own slips, which no better reading of the ink can remove. What could still move: a person's look at the colour scan for the three e.f.g., f140v.L14 (the last sign of alles) and f140v.L07 (whether In is ordinary writing); and Wille 1882, which may quote the letter.
 
 ## Cross-check by Brice Dudout (PR #2804, 21 Dec 2026)
 
@@ -116,7 +136,7 @@ Brice Dudout read the key sheet of 11 February 1532 independently and compared i
 
 ## Credits
 
-- Brice Dudout (bdudout): independent reading of the key sheet and cross-check of key.tsv (PR #2804 review, 21 Dec 2026).
+- Brice Dudout (bdudout): independent reading of the key sheet and cross-check of key.tsv (PR #2804 review, 21 Dec 2026); second copy of 22 lines from colour scans, with Claude agents (27 Dec 2026).
 
 William L. L. Williams V directed the work and answered the image questions. Google Gemini (AI Relay) made a blind transcription and searched the neighbouring files. Anthropic Claude made the first transcription, the clear-copy reading, the key table, the tie-breaker and blind passes, the reading, translation, control and this folder. Prior work: research/leads.json lead 1624 (the Eck "chiffrierter Briefwechsel", HStAM 3 Nr. 2550 and 2547) and the catalogue entry 563.
 
