@@ -1,3 +1,4 @@
+- L'Écho de Paris personal column, 1884-1938, by the BnF text files (`research/sweep_2026-12-26_echo_de_paris`): 6,816 columns searched, 2 systems entered (12792, 12793), the rest read by the solver; notices the scan garbled were not seen. Three systems added from Le Figaro (12794-12796). Not looked at: 17 notices in The Times; other Paris papers with a personal column.
 - BNCF Ginori Conti 29 visual paging (`research/sweep_2026-12-19_ginori_conti_paging`): all 111 units paged (about 6,250 images), closed; 5 promoted (11348-11350, 11352, 11355); glossed leaves left as partly_read leads (11351, 11353-11365, 11367-11372).
 # Sweep coverage: what has not been swept
 
