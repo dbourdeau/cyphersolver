@@ -6,13 +6,13 @@ Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Op
 
 | | Telegram | Groups | Cipher words | Sure | Restored or not read | Texts |
 |---|---|---|---|---|---|---|
-| t1 | 6 June 1918, the General commanding military operations (Eugenio Martínez), Chihuahua, to Gen. Mateo Muñoz, Jiménez, for Gen. Francisco González, no. 1661, XI/481.5/77, part 1, PDF p. 148 | 496 | 96 | 92 | 4 | [reading](texts/t1_reading.md), [English](texts/t1_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_77_1.pdf#page=148) |
+| t1 | 6 June 1918, Gen. Eugenio Martínez, commanding military operations, Chihuahua, to Gen. Mateo Muñoz, Jiménez, for Gen. Francisco González, no. 1661, XI/481.5/77, part 1, PDF p. 148 | 496 | 96 | 92 | 4 | [reading](texts/t1_reading.md), [English](texts/t1_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_77_1.pdf#page=148) |
 | t2 | 10 June 1918, Gen. Eugenio Martínez, commanding military operations, Chihuahua, to Gen. Francisco González, Santa Rosalía, no. 1747, XI/481.5/77, part 1, PDF p. 168 | 106 | 22 | 21 | 1 | [reading](texts/t2_reading.md), [English](texts/t2_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_77_1.pdf#page=168) |
 
 A word is *sure* when every group in it gives the word with the letter in key.tsv. Words are counted as sent; initials (*e*, *f*, *a m*) count as words. t2 has fewer than 40 cipher words and one hole; it also passes 95 %.
 
 ## The sheets
-**t1.** Typed, with the post of the sender typed and no name; office notes and strokes in pencil. The sheet does not name the key. Marked "MUY URGENTE". A line and a half before "Con fecha de ayer" is crossed out by the typist. A note in pencil at the margin says that an engine has already been ordered for the journey. Groups struck out in runs 26, 27 and 29 are not counted. No letters over or under the numbers.
+**t1.** Typed, with a typed signature, "E. Martínez", crossed by a flourish; office notes and strokes in pencil. The sheet does not name the key. Marked "MUY URGENTE". A line and a half before "Con fecha de ayer" is crossed out by the typist. A note in pencil at the margin says that an engine has already been ordered for the journey. Groups struck out in runs 26, 27 and 29 are not counted. No letters over or under the numbers.
 
 **t2.** Typed, with a typed signature; office notes and strokes in pencil. The sheet does not name the key. The number of the message is in pencil. No letters over or under the numbers.
 
@@ -54,7 +54,7 @@ Bernardo Montalvo searched for the starting letters of the rows on each telegram
 - t2: 50 (fourth run, group 3) - read: 50, followed by an ñ in place of the dash; checked: image, second reading, decode; it gives the m of *numero*
 
 ## Limits
-- An AI model read the groups from the scans for the Zenodo record. On 27 Dec 2026 a model of the same family copied the 602 groups again from the scans without opening that transcription. It differed in none; it noted one group typed over and not legible (t1, 26th run, between groups 5 and 6), which the transcription takes as cancelled. That second reader had already seen the Spanish text of the telegrams, so it was not fully blind, and two models of one family can share an error. No person has checked the transcriptions or the readings.
+- An AI model read the groups from the scans for the Zenodo record. On 27 Dec 2026 a model of the same family copied the 602 groups again from the scans without opening that transcription. It differed in none; it noted one group typed over and not legible (t1, 26th run, between groups 5 and 6), which the transcription takes as cancelled. The 496 groups of t1 were copied once more the same day by another agent, which had also seen the Spanish text, with no difference. That second reader had already seen the Spanish text of the telegrams, so it was not fully blind, and two models of one family can share an error. No person has checked the transcriptions or the readings.
 - The sheets are the sender's office copies. No sheet has a decipherment and none was found for them.
 - The rows of the key marked "?" have no number in these telegrams.
 - The persons and places are as the texts give them, and were not looked up beyond the newspaper named under Test.
