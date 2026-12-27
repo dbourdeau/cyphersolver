@@ -68,7 +68,8 @@ Open or uncertain:
 - The verse ends with θέλε. The epsilon and the torn sign after it are something else and are not read.
 - The date of the hand is an estimate.
 
-`known.py "Sinai gr. 362"`: no hits. Two web searches found no earlier notice of the note.
+`known.py "Sinai gr. 362"`: no hits. Two web searches found no earlier notice of the note. Gardthausen's Sinai catalogue (1886), no. 362, dates the book to the 11th century and does not mention the note.
+Written up on 27 Dec 2026: `targets/sinaigr362/`.
 
 ## Doubtful
 

@@ -22,7 +22,7 @@ About 8,000 raw hits, 242 after filtering, about 25 real cipher notes. The edito
 
     qv :: ts :•: rg :.: nt t:rr. v.rn.li t.mp :: re fl :: res trbdfrftpi vpbks xpkstxs dk gnstxr honprfs
 
-and says it "pourrait bien être de la cryptographie". It gives no reading. Two systems follow each other: dots for vowels (one = a, two = e, three = u, four = o), then
+and says it "pourrait bien être de la cryptographie". It gives no reading. Two systems follow each other: dots for vowels (one = a, two = e, four = o, five = u), then
 each vowel as the next consonant. It is a rhymed couplet in hexameters:
 
 > Quot surgunt terra vernali tempore flores,
@@ -31,8 +31,9 @@ each vowel as the next consonant. It is a rhymed couplet in hexameters:
 "As many flowers as rise from the earth in springtime, so many honours may Christ deign to give you."
 
 The printed letters need these corrections: *v.rn.li* and *t.mp* have one dot where two are wanted; *tpi* must be *tpt* (tot); *gnstxr* must be *gnftxr*.
-These may be slips of the printer, the cataloguer or the scribe: the leaf was not seen. *honprfs* leaves its first o in clear.
+The leaf was not seen for this scan; the French town sweep saw it (`sweep_2026-12-27_french_towns`): *v.rn.li* has one dot there too, *gnftxr* is right on the leaf, and the end of *tpt* is lost in the inner margin. *honprfs* leaves its first o in clear.
 **Prior art:** one web search on the verse and one on the shelfmark found no reading. Walther's *Initia* and *Proverbia* were not opened, so it is not claimed as new.
+**Written up on 27 Dec 2026:** `targets/reims1269/`. The same couplet stands in ordinary Latin in lines 3 and 4 of the same column.
 
 ### Row
 

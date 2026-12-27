@@ -105,7 +105,7 @@ Oxford, Barocci 233 (Chrysostom on Matthew, homilies 1-42, s. xi 4/4; homilies 4
 
 "The prayer of God (be) with us. This book has forty-five homilies" (βιβλιων for βιβλίον, τιουτο for τοιοῦτο). The number fits the contents, 42 + 3, so the note was written after the last three homilies were added, about 1300 or later. Every sign is read; two (the ο in "το" before and after τιου-) are faint.
 
-Prior art: the library's description (its TEI file, read in full) does not mention the note; web search and DECODE nothing; `known.py` no hit. **Not opened**: Coxe 1853 col. 398, Hutter III no. 48, Aubineau, *Codices Chrysostomici*; the Ghent epigram database (its search refused my query, HTTP 400). Not a lead (nothing left to read), so no row in candidates.json. On the same page, in clear: the door verses "ὁ μὲν φίλος πέφυκας εἴσελθε χαίρων", misspelled, as in Barocci 186 f. 301r.
+Prior art: the library's description (its TEI file, read in full) does not mention the note; web search and DECODE nothing; `known.py` no hit. Coxe 1853 (col. 398, opened later the same day) lists homilies 1-45 and does not mention the note. **Not opened**: Hutter III no. 48, Aubineau, *Codices Chrysostomici*; the Ghent epigram database (its search refused my query, HTTP 400). Not a lead (nothing left to read), so no row in candidates.json. Written up on 27 Dec 2026: `targets/barocci233/`. On the same page, in clear: the door verses "ὁ μὲν φίλος πέφυκας εἴσελθε χαίρων", misspelled, as in Barocci 186 f. 301r.
 
 ### Cipher seen, already known
 

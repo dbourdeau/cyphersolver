@@ -120,7 +120,7 @@ Each book is in `books_seen.tsv` with the number of images fetched. "Finished" m
 - **BL, Harley MS 1772**, f. 6v: runes, read by Derolez.
 - **Wolfenbüttel, 17 Weiss.**, f. 1r: runes, read in Butzmann's catalogue. **74 Weiss.**, f. 119v: "spiritus enim incorruptibilis in omnibus est" in
   uncials mixed with rune shapes, read at once; noted by Butzmann.
-- **Wolfenbüttel, 14 Weiss.**, ff. 23v, 38v, 40v: the cipher notes already in the project catalogue (entry 12810). Butzmann reads *ada*
+- **Wolfenbüttel, 14 Weiss.**, ff. 23v, 38v, 40v: the cipher notes already in the project catalogue (lead 12804). Butzmann reads *ada*
   and *adallandus*. A proposal made here: if the sign like h is a, the red name reads **Audinfridus**. Against it: the sign
   for n must then have two forms, and two searches did not find the name. Förstemann and Glöckner were not checked.
 - **Wolfenbüttel, 86 Weiss.**, ff. 216r-218r: Greek prayers with Tironian glosses, known. **24 Weiss.**, f. 223v: Latin

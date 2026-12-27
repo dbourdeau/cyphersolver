@@ -20,9 +20,11 @@ A small marble plaque, 19 letters: `ΑΠ / ΚΛΞΚΒϘΩ / ΘΖΝΛΩ / ΕΓΕ 
 | Formula in Sicily | ΘΚ at Termini: ISic001152, 001156, 001157. ἔζ(ησεν): ISic001145. ἔ(τη): ISic001307, 002968 |
 | Name | Family names in -ις for -ιος before a Greek second name: Πεσκέννις Καλάτιχος (ISic001318), Κοκκῆις Νεικηφόρος (ISic000638), Κορνήλις Ὀνήσιμος (ISic000855), Αὐρῆλις Κλωδιανός (ISic002881). The nominative Πομπῆις itself was not found |
 | Date | "4th century" in I.Sicily and PHI, after Brugnone; no reason seen. Most dated ΘΚ stones in I.Sicily are 1st to 3rd century, so it may be older |
-| Editors | Kaibel: "interpretari non queo". I.Sicily: "The text itself makes no sense"; it reports Brugnone's idea of a mason's exercise |
+| Editors | Kaibel: "interpretari non queo"; line 3 perhaps a name badly copied, line 4 a number of years. I.Sicily: "The text itself makes no sense"; it reports that Brugnone wondered about a dedication "Th. K." and an age at the end, and thought of a mason's exercise |
 | Earlier solution | None in I.Sicily, PHI, Kaibel, *Notizie* 1879 and 1880, Gardthausen's cipher chapter (1911) or six web searches |
 | Not opened | Brugnone 1974 no. 19 itself, SEG, *Bulletin épigraphique*, Bivona, Manni Piraino, Wisse, Doresse, Menci. A new edition of IG XIV is in progress and may have it |
+
+Written up on 27 Dec 2026: `targets/termini321/`, with both prints read again and a second control.
 
 ### Babylonian omens in numbers
 
