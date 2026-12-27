@@ -185,6 +185,9 @@ NEW_PLACES = {
     'Durango': [24.0277, -104.6532],  # gonzalez1916: the governor's telegram No. 8 to Obregón, 8 May 1916
     'Quebec': [46.81, -71.21],  # carleton1782
     'Sorel': [46.04, -73.11],  # carleton1782 (Haldimand, 16 Mar 1782)
+    'Tacubaya': [19.402, -99.187], 'Amecameca': [19.124, -98.766], 'El Oro': [19.801, -100.131], 'Chalco': [19.262, -98.897],  # especial1918
+    'Sabinas Hidalgo': [26.505, -100.182],  # hernandez1891
+    'Menlo Park': [40.565, -74.337],  # edison1880insull (New Jersey)
     'Deutschlandsberg': [46.8133, 15.2167],  # deutschlandsberg1901: postcard posted at Deutsch-Landsberg, 29 July 1901
 }
 # words in a route that stand for a gazetteer place

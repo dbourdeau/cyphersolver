@@ -1,0 +1,185 @@
+{
+ "schema_version": 1,
+ "target": "mosley1616",
+ "title": "Fees in letters for figures in Oswald Mosley's sessions notes, Manchester, 1616-1622",
+ "documents": [
+  {
+   "id": "mosley",
+   "read": "read in part",
+   "shelfmark": "Manchester, Reference Library (1901; present shelfmark not found); printed in Record Society of Lancashire and Cheshire 42 (1901), pp. 1-160",
+   "date": "1616-1622",
+   "year": 1616,
+   "country": "England",
+   "route": "private notes of a justice of the peace",
+   "language": "English",
+   "pages": 160,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate paragraph"
+    ],
+    "partial": true,
+    "source": "p. 18: one sum in letters and in Roman figures on the same line"
+   },
+   "length": {
+    "tokens": 345,
+    "distinct": 78,
+    "unit": "code groups",
+    "measured": true,
+    "file": "marks.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/recordsociety42recouoft",
+    "image_quality": "good",
+    "notes": "From the printed edition, not the manuscript. The review compared the 20 marks of pp. 4, 95, 145 and 158."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Letters for the figures 1 to 9, as in a shop price mark, with one sign for nought; raised s and d for shillings and pence.",
+  "symbol_kind": "letters",
+  "word_division": "kept",
+  "distinct_symbols": 11,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Axon, 1901, p. xiii: no key has been found. None found by web search.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Joshua Farrow directed the AI systems. No person has checked the marks.",
+  "tools": [
+   "Python scripts"
+  ],
+  "models": [
+   "Claude Opus 5.6 (Anthropic)",
+   "Gemini Neon (High) (Google)"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "P. 18: gg^s o^d and xj^s ij^d on one line give G = 1 and O = 2.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "exhaustive search"
+   ],
+   "what": "A phrase of nine different letters for 1 to 9: GOD HELP US is proposed; GOD LOVETH US was tried first.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "All marks of pp. 1-160 copied, 345 rows; no second double sum in pp. 1-187.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Maintainers' review: counts repeated from the table, 20 marks on four pages compared with the scan. Of the sums under 2s, 45 of 67 (HELP) and 49 of 67 (LOVETH) stand in plain figures; LOVETH gives four fees of nought pence.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "One line of the notes has the same sum in letters and in Roman figures.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.638,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "199 of 312 marks with letters need only g and o, which are proved (python decode.py --check). With the likely signs b and 6: 217 (69.6%).",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "not applicable",
+   "notes": "Two letters are proved by one line; the phrase is not proved."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "note": "Marks, key and sums, with Claude and Gemini; CC BY 4.0.",
+    "date": "2026-12-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4239"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "D, E, H, L, P, U and S (80 marks)",
+    "blocker": "no-key-material",
+    "detail": "only a phrase supports them; no second line with letters and figures"
+   },
+   {
+    "item": "15 open marks and the shape of the signs",
+    "blocker": "needs-physical-access",
+    "detail": "the manuscript was not found"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "mosley",
+    "label": "Fee marks, pp. 1-160 of the edition",
+    "transcription": "marks.tsv",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "not prose",
+    "summary": "Fees of a justice of the peace, most often 2s and 1s.",
+    "note": "A list of 345 sums, not a text."
+   }
+  ],
+  "key_file": [
+   "key.tsv"
+  ],
+  "key_evidence": "P. 18 gives the sum 11s 2d in letters and in Roman figures.",
+  "notes": "One image: docs/mosley1616_p18.jpg, a crop of the edition of 1901, public domain."
+ }
+}

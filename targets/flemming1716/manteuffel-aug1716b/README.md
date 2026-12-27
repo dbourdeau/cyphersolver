@@ -130,3 +130,10 @@ Dr. Feldman (Kraków, 1925) recovered the main alphabet; the second alphabet was
 
 OPEN: the two groups the first copy decides (107, 87) are not in the settled file; the name codes 128, 131, 167, 177,
 195, 196, 214, 215, 279, 284, 288, 445, 449, 480, 481 stay without values under key v1 here.
+
+**Key v3 (26 Dec 2026).** The readings were re-made with key v3 (`decryption_v3/`, made by `../scripts/decode.py`; the
+frozen key v1 output stays in `decryption/`), removing only brackets that key v3 explains (`unbracket_v3.py`).
+`python3 count_strict.py` now checks against `decryption_v3/` (its word figures are whitespace tokens). By the
+repository's measure (`../scripts/totals.py`): 03-0321 165 of 181, 03-0356 123 of 151, 03-0363 51 of 56, 03-0368 35 of 43
+read from the image alone; 12 more words have a doubtful sign of which one shape makes sense and are given as a second
+figure (`../context_words.tsv`; `../NOTES.md`, Doubtful signs and Transcription doubts).

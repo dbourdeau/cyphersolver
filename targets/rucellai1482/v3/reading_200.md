@@ -1,0 +1,6 @@
+# Bernardo Rucellai to Lionardo Spina, 19 July 1482 (ASF, MAP LXXII, doc. 200): Italian
+
+By Vincent Johansson (OrjanLax345) with Google Gemini, issue #4290, MIT licence; word division and marks revised in the review. 34 of 38 cipher words (89.5%).
+Marks: [ ] = a word changed or supplied, or a value taken from the sense; [...] = not read. Each is a gap in the count. *Italics* = in clear on the paper, as given by the contributor, not counted and not compared with the image; "..." inside them = left out by the contributor. S.Lo = il signor Lodovico (Sforza).
+
+*Noi dubitiamo che questo non sia* Luigi huomo del duca di Calabria uenuto per altra *cagione* che quella *ti scrivemo che per le cose* di monsignore Ascanio *ci trovava* Simone Guerriero *& sino inanzi comparissi ci avea detto* che Luigi S.Lo *in certo* *discorso confortava el partito* che duca di Calabria [...] *si che mostra esser venuto* questo Luigi *andavaci per animo se potessino esser pratiche* per lo [...] *che ci sia & che pare ragionevole cosa* *non di giudica* se non per forza o per *qualche suo particulare utile* [...] *stia che noi non ...* S.Lo *prima come piu abile ... ora questi sono* [castello] *e bene pure ...*

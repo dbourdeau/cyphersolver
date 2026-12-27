@@ -253,13 +253,13 @@
    "shelfmark": "MNL OL, G15 Caps. H Fasc. 226, pp. 31-33 (DECODE R731)",
    "folio_note": "",
    "cls": "B",
-   "status": "Narrowed 14 Oct 2026 (one key per entry) to R731; the other records of the item are read with Pápai's envoy key R580 in targets/papai1706/. R731 is a clear letter with six short passages in a graphic-sign alphabet (~330 signs), transcribed tentatively and attacked 21 Sept 2026 (targets/papai1710/): a control-validated substitution solver finds no Hungarian; the 2448-px camera images do not settle the signs. DECODE note: the image is not in the public domain; publishing only with the archive's permission.",
+   "status": "One key per entry (14 Oct 2026): R731 only; the other records of the item are read with Pápai's envoy key R580 in targets/papai1706/. A clear letter with six short passages in graphic signs (371 in our tentative transcription). 26 Dec 2026: Andrew Sabo (issue #4216) matched the signs with Thaly's printed table T.Rak.100 (targets/rakoczi1704b). Decoded in part, not read; a new transcription from the images with the table is the next step (targets/papai1710, in progress). DECODE note: the image is not in the public domain; publishing only with the archive's permission.",
    "why": "The only letter of Rákóczi's envoy to the Porte in a graphic alphabet rather than his numeric key.",
    "importance": 3,
    "solvability": 3,
    "difficulty": 3,
    "score_note": "Scores of entry 46 carried over unchanged when it was narrowed to R731 (14 Oct 2026).",
-   "verify": "Better photographs of pp. 31-33 or the sign alphabet; then rerun targets/papai1710/solve731.py.",
+   "verify": "Transcribe pp. 31-33 again with T.Rak.100 beside the images and decode; then a reader of Hungarian.",
    "ark": "",
    "links": [
     {
@@ -273,9 +273,9 @@
     731
    ],
    "scored": "rule",
-   "outcome": "attempted, open",
-   "known": "R731's six passages transcribed tentatively (~330 signs); a control-validated solver finds no Hungarian (papai1710.html). Former siblings: Pápai's eleven numeric letters deciphered with envoy key R580, 99.7% (papai1706.html).",
-   "open": "All six graphic-sign passages of R731. Blocker: the 2448-px camera images do not settle sign segmentation and dots; needs better photographs or the sign alphabet.",
+   "outcome": "attempted, open: decoded in part, not read (targets/papai1710, in progress)",
+   "known": "Key: Thaly's table T.Rak.100. Phrases that fit: Rákóczi fejedelem embere; hanem csak titkon; Arnót dolga is; oly titkos módalitás; Ómer Agának megírtuk. Former siblings: Pápai's eleven numeric letters deciphered with envoy key R580, 99.7% (papai1706.html).",
+   "open": "A sure letter for each sign in all six passages of R731. The old transcription merges signs of the table; the images separate them in the first block.",
    "as_of": "2026-10-21",
    "access": "online",
    "access_note": "online (backfilled 28 Oct 2026 from the entry: seen: images)",
@@ -912,72 +912,6 @@
     },
     "key_check": "Carre 1742 code (entry 70) tested: different code. About 33 glossed groups give a partial crib, insufficient for an ~900-entry code.",
     "duplicates": "known.py (R2964, R2965): R2963 and R2974 (deciphered at the time) already dropped; Carre letters split to entry 70.",
-    "verdict": "open"
-   },
-   "repository": "bl"
-  },
-  {
-   "id": 87,
-   "access": "archive",
-   "counted": true,
-   "year": 1559,
-   "date": "23 Jul 1559",
-   "title": "Henry Percy to Secretary Cecil",
-   "correspondents": "Henry Percy → Secretary Cecil",
-   "place": "Norham Castle",
-   "language": "English (probably)",
-   "region": "England",
-   "period": "1497-1559",
-   "shelfmark": "BL, Add MS 4136 f 172",
-   "folio_note": "",
-   "cls": "A",
-   "status": "DECODE R9256: the image is a Forbes Papers tracing of the four cipher passages only (63 signs, box script with dot/underline marks) plus an unrelated Sturmius key (R9257). Attempted 21 Sept 2026, not read: no single substitution fits and no key survives in the volume. Calendared (CSP Foreign I 1051; Bain, CSP Scotland I 501: 'a few words in cipher, deciphered by Cecill'); the decipherment is on the original, TNA SP 52/1.",
-   "why": "Ciphered letter of Henry Percy to Secretary Cecil, 23 Jul 1559; what the cipher hides is not known.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Scored by rule from DECODE metadata (class from key signals, solvability from key, length and language, importance from the correspondents); not yet reviewed by hand.",
-   "verify": "Get the TNA SP 52/1 original of 23 July 1559 (Cecil's interlined decipherment) or of Kirkcaldy's 1 July letter with Percy's cipher postscript (plaintext in Laing, Knox Works VI 33-35).",
-   "ark": "",
-   "links": [
-    {
-     "label": "DECODE R9256",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/9256"
-    },
-    {
-     "label": "Write-up",
-     "href": "percy1559.html"
-    }
-   ],
-   "seen": "catalogue",
-   "source": "DECODE",
-   "decode_ids": [
-    9256
-   ],
-   "scored": "rule",
-   "outcome": "attempted, open",
-   "known": "Deciphered at the time by Cecil on the original, TNA SP 52/1 (calendared CSP Foreign I 1051; Bain, CSP Scotland I 501). Not deciphered here from the Forbes tracing (percy1559.html).",
-   "open": "The four passages (63 signs) on the tracing. Blocker: no key; the SP 52/1 original with Cecil's interlined decipherment is not online.",
-   "as_of": "2026-10-21",
-   "note": "A contemporary decipherment by Cecil exists on the original TNA SP 52/1 (not seen); leaf f. 172 also carries Sturmius's key, so the Sturmius key is on the same page, not a separate unrelated record",
-   "vetting": {
-    "date": "2026-11-02",
-    "by": "claude vetting batch L07",
-    "seen": {
-     "kind": "scan",
-     "where": "DECODE R9256 (single JPG, 3262 x 4169, viewed 2 Nov 2026), BL Add MS 4136 f. 172",
-     "extent": "Forbes tracing leaf: four ruled-off cipher passages (about 1 line each, signs in a box script with dots and strokes) at the top, upside down, with 'Henry Percy' signature and docket 'Sir Henry Percy to Sir Wm Cecill from Norham 22 July 1559'; below, the key table 'Sturmius's Cipher' (alphabet in Greek-like signs, names of princes, nulls).",
-     "cipher": "Graphic-sign cipher passages, tracing only; the Sturmius key on the same leaf is a different cipher. No decipherment of the Percy passages on the leaf."
-    },
-    "prior_art": {
-     "decode": "DECODE R9256 Non-decrypted; the Sturmius key is on the same record image.",
-     "tomokiyo": "Tomokiyo's elizabeth.htm and unsolved.htm (WebFetch 2 Nov 2026) have no Percy 1559 entry.",
-     "lasry": "No Lasry item found.",
-     "edition": "Calendared CSP Foreign I 1051 and Bain CSP Scotland I 501 ('a few words in cipher, deciphered by Cecill') per percy1559 NOTES; the decipherment is on the original, TNA SP 52/1, not online.",
-     "literature": "No study found."
-    },
-    "key_check": "Sturmius's key on the same leaf does not fit; Throckmorton's ciphers 1-3 and Croft (R9260-R9262) do not fit (percy1559 NOTES).",
-    "duplicates": "known.py 'R9256', 'Percy', 'Add MS 4136 f 172': this entry and targets/percy1559. Same-letter record: TNA SP 52/1 original (not imaged).",
     "verdict": "open"
    },
    "repository": "bl"
@@ -3505,12 +3439,12 @@
    "shelfmark": "Barcelona, ACA, Diversos, Sástago 193 (Lío B), nº 79/83 (DECODE R10180, 7 pp.)",
    "cls": "B",
    "source": "Cryptoole",
-   "status": "Cryptoole IT1498-1 (open). Cryptiana unsolved.htm: the letter was deciphered by Parisi (2004), 'but the last ten lines are in a different cipher and is left undeciphered'; Galende Díaz (1994) mentions a cipher of Garcilaso de la Vega preserved in the archives. DECODE R10180 (Mikael Hammarlind's note): Parisi doc. 83, two hands and two cryptographic systems, the inserted Escrivà/Naples section in Parisi's published corpus. DECODE marks it Non-decrypted. Attempted here 26 Oct 2026 (targets/garcilaso1498): both passages transcribed; all BRAH 9/15 keys (on DECODE as R9815-R9832), the Escrivà ciphers and the Cifra general excluded; ciphertext-only fails at 315 signs. Key likely in RAH Salazar A-11 ff. 109-111 / 121-125 (Garcilaso's deciphered 1496 letters).",
+   "status": "Cryptoole IT1498-1 (open). Cryptiana unsolved.htm: the letter was deciphered by Parisi (2004), 'but the last ten lines are in a different cipher and is left undeciphered'; Galende Díaz (1994) mentions a cipher of Garcilaso de la Vega preserved in the archives. DECODE R10180 (Mikael Hammarlind's note): Parisi doc. 83, two hands and two cryptographic systems, the inserted Escrivà/Naples section in Parisi's published corpus. DECODE marks it Non-decrypted. Attempted here 26 Oct 2026 (targets/garcilaso1498): both passages transcribed; all BRAH 9/15 keys (on DECODE as R9815-R9832), the Escrivà ciphers and the Cifra general excluded; ciphertext-only fails at 315 signs. Letter key found by Andrew Sabo, 26 Dec 2026 (issue #4217): ten lines read in part, 63 of 111 words; the word signs and the head line are open. RAH Salazar A-11 ff. 121r-122v is probably in the same cipher (Vázquez-Prada Baillet, Zenodo 25657018).",
    "why": "Ferdinand's instructions to his Rome ambassador in summer 1498, under Alexander VI and on the eve of the French invasion of Italy.",
    "importance": 3,
    "solvability": 2,
    "difficulty": 4,
-   "verify": "Download R10180 pp. 6–7 with a DECODE login and transcribe the ten lines. Get Parisi 2004 (RACO viewFile/101764/170134; the site is Cloudflare-protected, so fetch it in a browser) for his note on the second cipher. Test Galende's Garcilaso cipher and the Catholic Monarchs' general cipher (targets/esp318, targets/estrada1503) before any ciphertext-only attack.",
+   "verify": "Compare the word signs with RAH Salazar A-11 ff. 121r-122v; try the head line with the letter key.",
    "links": [
     {
      "label": "DECODE R10180",
@@ -3531,9 +3465,9 @@
    ],
    "cryptoole": "IT1498-1",
    "known": "The letter is printed deciphered by Parisi (2004, doc. 83), except its last ten lines (Tomokiyo, cryptiana unsolved.htm).",
-   "open": "The ten-line postscript in a second cipher (DECODE R10180 pp. 6-7): not transcribed or deciphered here; candidate keys (Galende's Garcilaso cipher, the Catholic Monarchs' general cipher) not yet tested.",
+   "open": "48 of the 111 words of the ten lines, most of them word signs with a proposed value or none, and the head line (about 35 signs). Letter key: targets/garcilaso1498/sabo/KEY.tsv.",
    "as_of": "2026-10-21",
-   "outcome": "attempted, open",
+   "outcome": "attempted, open: read in part (targets/garcilaso1498)",
    "access": "online",
    "access_note": "online (backfilled 28 Oct 2026 from the entry: link DECODE R10180 (https://de-crypt.org/decrypt-web/RecordsView/10180))",
    "frame_check": {
@@ -13236,7 +13170,8 @@
   },
   {
    "id": 562,
-   "counted": true,
+   "counted": false,
+   "outcome": "closed: the two cipher letters of the file were deciphered at the time (targets/laski1532, targets/cracow1532)",
    "year": 1531,
    "date": "1527-1532",
    "title": "Landgrave Philip of Hesse ↔ King John Zápolya, Hieronymus Łaski, Nickel von Minckwitz and Lodovico Gritti, with cipher key and translations",
@@ -13248,13 +13183,13 @@
    "shelfmark": "Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv Landgraf Philipp) Nr. 2985",
    "folio_note": "file 'Dabei: Chiffrenschlüssel, Übersetzungen eingegangener Schreiben'",
    "cls": "B",
-   "status": "Finding aid as quoted; how many letters lack a translation is not stated. The repo read Łaski's 1531 Bavarian cipher (targets/kaa4591b), a likely sibling system. Not digitised.",
+   "status": "Finding aid as quoted; how many letters lack a translation is not stated. The repo read Łaski's 1531 Bavarian cipher (targets/kaa4591b), a likely sibling system. Online, 65 images (digitalisate-he.arcinsys.de/hstam/3/2985/). Two cipher letters found: laski1532 (key of eck1532) and cracow1532, both already deciphered at the time (Andrew Beling, PR #4280).",
    "why": "Zápolya's anti-Habsburg diplomacy with the Protestant princes, 1528-32.",
    "importance": 4,
    "solvability": 3,
    "difficulty": 2,
    "score_note": "Scored from the archive description during the Oct 2026 Archivportal-D sweep (research/archivportal_d/); not viewed",
-   "verify": "Order PA 2985; test the kaa4591b Łaski key.",
+   "verify": "Done: the kaa4591b Łaski key does not fit; the key of eck1532 does (targets/laski1532).",
    "links": [
     {
      "label": "PA 2985",
@@ -13266,14 +13201,14 @@
    "prior_art": "open (checked 26 Oct 2026: known.py, quick web search); PA regest (Küch, Politisches Archiv) not checked.",
    "ark": "",
    "scored": "sweep",
-   "access": "archive",
-   "access_note": "not online (backfilled 28 Oct 2026 from the entry: ...avarian cipher (targets/kaa4591b), a likely sibling system. Not digitised. Order PA 2985; test the kaa4591b Łaski key. open (checked...)",
+   "access": "online",
+   "access_note": "Online, read by hand in the browser: the Hessian archive asks programs not to fetch from it.",
    "note": "Finding aid says 'Chiffrenschlüssel, Übersetzungen' sit in the file: check on opening whether the Übersetzungen are decipherments.",
    "vetting": {
     "date": "2026-11-02",
     "by": "claude vetting batch L17",
     "seen": {
-     "kind": "not online",
+     "kind": "scan",
      "where": "https://www.archivportal-d.de/item/D6NWNMX6C4SE34FFLLG35FXTW5TPSGUR (HStAM Best. 3 Nr. 2985, read in Chrome 2 Nov 2026)",
      "extent": "one file 1528-1532; number of ciphered letters not stated",
      "cipher": "Finding aid title: 'Akten des Landgrafen Philipp: Briefwechsel mit König Johann Zapolya; Hieronymus Lasky; Nickel v. Minckwitz; dem Gubernator regni Ungarie Ludovicus Griti. - Dabei: Chiffrenschlüssel, Übersetzungen eingegangener Schreiben'. Not digitised."
@@ -42800,7 +42735,7 @@
    "shelfmark": "CEHM-Carso, Fondo CDLIV (Colección José Y. Limantour), CDLIV.2a.1907.18.3-7 (45 manuscript cipher telegrams, May-Dec 1907) and CDLIV.2a.1908.18.2 (69 cipher telegrams + 102 typed lists, Jan-Sep 1908)",
    "folio_note": "CDLIV.2a.1907.18.7 viewed: 12 telegrams, first clear French, 11 French-word code telegrams; 1907.18.3-6 and 1908.18.2 unviewed.",
    "cls": "B",
-   "status": "CEHM: \"todos telegramas manuscritos cifrados. Documentos cifrados\" with no translation noted for the 1907 files; 1908 file adds \"102 listas mecanografiadas ... Palabras cifradas\". Probably a private code-word list; other Limantour files hold telegrams with translations and code lists (CDLIV.2a.1910.29.17, Schwabach number list).",
+   "status": "Decode lists of the time are in the same fund for most telegrams of 1907 and 1908 (CDLIV.2a.1907.18.2 and 1908.18.2). Four cables of December 1907 (1907.18.3-6) are read from them (tox5tox5, issue #4267); the seven of 1907.18.7 are decoded in part, six of them have a list. Telegram 204 of May 1907 has none. See targets/noetzlin1907.",
    "why": "Financing of the Ferrocarriles Nacionales de México merger (1907-08), the largest Porfirian state operation.",
    "importance": 2,
    "solvability": 3,
@@ -68402,89 +68337,6 @@
    "repository": "asf"
   },
   {
-   "id": 2323,
-   "counted": true,
-   "year": 1482,
-   "date": "June 1482 per the verso endorsement ('1482 / da Bernardo R[uc]ellai(?) / a dì [1]4(?) di giugno')",
-   "title": "Cipher letter to \"Lionardo ... in Pisa\" (not flagged in the inventory), bare",
-   "correspondents": "Bernardo Rucellai (? per the verso endorsement) -> Lionardo Spina in Pisa, Lorenzo de' Medici's agent",
-   "place": "not stated",
-   "language": "Italian (symbol cipher with clear words)",
-   "region": "Italy",
-   "period": "15th century",
-   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza LXXII, doc. 211",
-   "folio_note": "One leaf: recto about 10 lines, cipher runs with clear words; verso address \"D(omi)no Lionardo ... in Pisa\" and two short endorsements (not legible at 1272 px). Not flagged as cipher in the inventory; found by the vetting session.",
-   "cls": "B",
-   "status": "Bare (no gloss seen). Sign set differs from the 1478 letters and from 72/213-214 (lead 2310).",
-   "why": "Short unread Laurentian-era cipher with clear words as cribs.",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 3,
-   "verify": "Read the endorsements at full size for sender and date; compare with the key sheets LXXII 178-188.",
-   "links": [
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/ricerca/ricerca-su-filza/?f=72&d=211&c=",
-     "label": "MAP filza 72, doc. 211"
-    },
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=79616",
-     "label": "image id 79616"
-    },
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=79617",
-     "label": "image id 79617"
-    }
-   ],
-   "source": "ASF Mediceo avanti il Principato (MAP) images + MAP printed inventory (archive.org OCR vols 1-3, ASF page images vol. 4), ASF Florence sweep, Nov 2026",
-   "score_note": "Scored from the images viewed during the ASF Florence sweep, 6 Nov 2026 (research/sweep_2026-11_asf_florence/)",
-   "access_note": "scans public on the ASF MAP site, no login, curl works: /map/ricerca/ricerca-su-filza/?f=<filza>&d=<doc> and IIIF /iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/001000FF/A0000NNN.ptif (1600 px max)",
-   "prior_art": "open as far as checked (6 Nov 2026): known.py finds nothing on the filza, document or correspondent; DECODE dumps in the repo have no ASF MAP ciphertext record; Tomokiyo and Lasry not searched in this run. Marco Vito (Vienna) works on encrypted MAP letters of 1486-1491 (research/medici_bia/README.md): check overlap for undated pieces.",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "ark": "",
-   "scored": "vetted",
-   "vetting": {
-    "date": "2026-11-06",
-    "by": "claude leads review batch c33",
-    "seen": {
-     "kind": "scan",
-     "where": "ASF MAP filza LXXII doc. 211, IIIF https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100072/A0000507.ptif (recto) and A0000508 (verso), native 1272x1719, four 1.6x bands and rotated 2x verso crops (batch n10, 6 Nov 2026)",
-     "extent": "one leaf: recto 11 lines, cipher runs between clear words; lower two thirds blank; verso address and endorsement",
-     "cipher": "symbol cipher (o, rho, minus-plus, ezh, q, =, b, g, pi, ll, delta, 7, H forms) between clear words ('per molti', 'ottenendo eguali', 'si possono', 'il modo', 'come vedrai', 'ancora', 'facilmente', 'bene inghiottisse'). Verso: 'D(omi)no Lionardo Spina, in Pisa', endorsed '1482 / da Bernardo R[uc]ellai(?) / a dì [1]4(?) di giugno'. No interlinear, marginal or foot decipherment; 72/209 (different set) and 72/210 (continuous clear prose with no gaps for 211's clear words) are not its decipherment. Same sign set as MAP LXXII 206-207."
-    },
-    "prior_art": {
-     "decode": "known.py 'LXXII, doc. 211', 'Lionardo', 'Spina', 'Rucellai', 'Pisa 1482' and LXXII 206/207/209/210: nothing on this letter or its system; no MAP record on DECODE.",
-     "tomokiyo": "cryptiana italian.htm: no Rucellai or Medici-Pisa cipher of 1482; the Florentine section has only the 1425 Gabbrielli cipher and Lasry's Siena 1478 item.",
-     "lasry": "GL.htm: no Florentine item of the 1480s; no Rucellai cipher in his papers.",
-     "edition": "Lorenzo de' Medici, Lettere, opened in Chrome (Google Books old interface). Vol. VI 1481-1482 (ed. Mallett, Michigan scan CSBdAAAAMAAJ; control 'Firenze' 20 pages): 'Spina' 1 page (p. 10, 'una spina nel cuore', not the agent), 'LXXII' 0, 'Rucellai' 18 pages (Milan despatches to Lorenzo, Feb-Apr 1482), '\"giugno 1482\"' 1 page (p. 79). Vol. VII 1482-1484 (ed. Mallett, Virginia scan AphWAAAAYAAJ, opens with letters of 3 and 11 June 1482): '\"LXXII, 211\"' 0, 'LXXII 211' 0 (control 'XLVIII 125' finds p. 534), 'LXXII' 1 page only (p. 61), and single-number probes 'LXXII n' for n = 170-256 hit only 204 and 205, both on p. 61. P. 61 (notes to lett. 584, to Niccolò Michelozzi, 2 Sept 1482) quotes 'diverse lettere segrete che Bernardo Rucellai soleva scrivergli tramite Leonardo Spina', one received about 30 August 1482, with 'decifrazione': MAP LXXII 204-205, a different and later letter of the same channel. Pp. 171 and 534 cite two more Rucellai-to-Spina secret messages (MAP XLVIII 140, received 22 Dec; XLVIII 125, received 24 Nov, 'un messaggio cifrato mandato tramite Leonardo Spina a Pisa'). Neither volume cites or deciphers LXXII 211. R. M. Comanducci, Il carteggio di Bernardo Rucellai: inventario (Olschki 1996, Google Books O1_gAAAAMAAJ) has no search inside (no-preview record): it would list the letter, not decipher it.",
-     "literature": "Web 'Bernardo Rucellai Milano 1482 lettere in cifra Lorenzo giugno 1482 Ascanio Sforza': the Milan embassy 1482-85 and Comanducci's inventory, no decipherment; Google Books feed '\"Lionardo Spina\" Pisa' identifies Spina as Lorenzo's Pisa agent (Protocolli); '\"Bernardo Rucellai\" 1482 cifra \"in Pisa\"': only Comanducci. Vito's encrypted-MAP work covers 1486-1491."
-    },
-    "key_check": "No key tried. Two key sources sit in the same filza: the 72/207 + 72/208 pair (same sign set, clear text filed beside, per n08) and MAP LXXII 204-205, the Rucellai-to-Spina secret letter of late August 1482 that Lettere VII p. 61 cites with its 'decifrazione' (sign set not yet compared). No reading of 211 with either is on record.",
-    "key_in_volume": "MAP LXXII 207 + 208 (same sign set, clear text) and LXXII 204-205 (Rucellai-Spina letter with decipherment, cited in Lettere VII p. 61): not tested on 211.",
-    "duplicates": "known.py 'LXXII, doc. 211', 'Lionardo Spina', 'Rucellai', 'Pisa 1482': only this lead and its sweep; LXXII 204-205 (late Aug 1482) and XLVIII 125, 140 are other letters of the same channel, not this one; no catalogue entry or target holds it.",
-    "searches": [
-     {
-      "query": "Google Books CSBdAAAAMAAJ (Lettere VI) search-inside: Spina / LXXII / Rucellai",
-      "result": "1 (p. 10, 'spina nel cuore') / 0 / 18 pages of Milan despatches: LXXII 211 not cited"
-     },
-     {
-      "query": "Google Books AphWAAAAYAAJ (Lettere VII) search-inside: \"LXXII, 211\" / LXXII / 'LXXII n' for n = 170-256",
-      "result": "0 / p. 61 only / only 204 and 205 (p. 61, Rucellai via Spina, received ~30 Aug 1482, with decifrazione): a later letter, not 211"
-     },
-     {
-      "query": "Google Books AphWAAAAYAAJ (Lettere VII): \"Rucellai a L. Spina\" / Rucellai giugno / \"Leonardo Spina\"",
-      "result": "pp. 61, 171, 534 (XLVIII 125 and 140, Nov-Dec letters) / June 1482 pp. 15-18 are Lorenzo's own letters to Rucellai / pp. 61, 171, 369: no June 1482 Rucellai-Spina letter cited"
-     },
-     {
-      "query": "Google Books O1_gAAAAMAAJ (Comanducci, Il carteggio di Bernardo Rucellai) search-inside: Spina",
-      "result": "no search inside offered (no-preview record): the inventory could not be checked"
-     }
-    ],
-    "verdict": "open"
-   },
-   "repository": "asf"
-  },
-  {
    "id": 2324,
    "counted": true,
    "year": 1485,
@@ -69357,178 +69209,6 @@
     "key_in_volume": "443 c. 317, the inventory-recorded decipherment of Griffoli's cipher passages on cc. 316 and 318 (2 Feb 1555), in the same filza as c. 315; not tested against c. 315 or 451 c. 25.",
     "key_held": "ASF Cifrari II serie, Chiavi delle cifre del Carteggio di Cosimo I 1536-1573, F. III (Griffoli's cipher), named by inventory vol. VII note 40; in the archive, not online, not tested. No reading of these two pieces is on record.",
     "duplicates": "known.py on 'Griffoli', 'Mediceo del Principato 451', '443, c. 315': only this lead and its sweep files; no DECODE, catalogue or target duplicate.",
-    "verdict": "open"
-   },
-   "repository": "asf"
-  },
-  {
-   "id": 2350,
-   "counted": true,
-   "year": 1482,
-   "date": "3 Jul - 4 Sep 1482",
-   "title": "Bernardo Rucellai, Florentine orator in Milan, July-September 1482: four bare letters in his sign cipher, with three glossed siblings in the same filza",
-   "correspondents": "Bernardo Rucellai, Florentine orator in Milan -> Lionardo Spina in Pisa (Lorenzo de' Medici's cover address)",
-   "place": "Milan",
-   "language": "Italian (sign cipher with clear words)",
-   "region": "Italy",
-   "period": "15th century",
-   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza LXXII, docs. 196, 200, 202, 206",
-   "folio_note": "Each a single leaf, recto, opening in clear and running into sign-cipher passages between clear words, verso addressed 'D(omi)no Lionardo Spina in Pisa' and endorsed: 196 (old c. 238; about 18 lines; '1482 / Da Milano / a di iij di luglio / R(isposto) a di vij detto'), 200 (c. 243; about 15 lines; '1482 / da Bernardo Rucellai / a di 19 di luglio'), 202 (c. 245; about 16 lines; '1482 / da Bernardo Rucellai / ... luglio'), 206 (c. 249; about 7 lines with dotted gaps; '1482 / da Bernardo Rucellai / a di 4 di sett.'). MAP inventory vol. 3, filza LXXII: '(Bernardo Rucellai). (Milano, 1482 lug. 3), n. 196; ... lug. 19, n. 200; (lug. 11), n. 202; ... (set. 4), n. 206'.",
-   "cls": "A",
-   "status": "Key not validated (Brice Dudout, 6 Nov 2026): a letter table built from the pair 207/208 decodes the cipher passages of 204 to 0.6018 character agreement against 205 (best of 200 shuffled keys 0.2281; threshold 0.85), so nothing is read. The key is largely right (it gives 'noi dubitiamo qui', 'contento', 'di parmignana', 'duca francesco', 'liberalita'); the limits are the 1272 px transcription and the nulls and homophones. Prior art not seen: R. M. Comanducci, Il carteggio di Bernardo Rucellai: inventario (Olschki 1996), pp. XXIX-XXXI and Appendix III (Rucellai's keys, printed). In Lettere VI-VII (Mallett) only 204-205 are cited (VII p. 61). Earlier note: Bare: no interlinear or marginal decipherment on 196, 200, 202 or 206 (900 px, crops). Key material in the same run: 201 (15 Jul) carries interlinear glosses over many cipher groups; 205 is the clear text of 204 (30 Aug; it opens with the same words, \"Noi diremo che noi contraffacciamo ...\"); 208 is the decipherment of 207 (inventory \"Decifrato della n. 207\"). Lead 2323 (LXXII 211) is the 3 June 1482 letter of this series (inventory attribution to Rucellai).",
-   "why": "A run of cipher despatches from Milan in the War of Ferrara (1482), with three glossed letters of the same system beside them: a key can be rebuilt and the four bare letters (and lead 2323) read.",
-   "importance": 4,
-   "solvability": 5,
-   "difficulty": 2,
-   "verify": "Rebuild the sign table from 204/205, 207/208 and the glosses on 201; apply to 196, 200, 202, 206 and lead 2323 (211); compare with the 1483 Rucellai cipher of XLVIII 214 (catalogue), said to use a different sign set.",
-   "links": [
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/ricerca/ricerca-su-filza/?f=72&d=196&c=",
-     "label": "MAP filza 72, doc. 196"
-    },
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=79582",
-     "label": "image id 79582"
-    },
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=79583",
-     "label": "image id 79583"
-    },
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/ricerca/ricerca-su-filza/?f=72&d=200&c=",
-     "label": "MAP filza 72, doc. 200"
-    },
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=79594",
-     "label": "image id 79594"
-    },
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=79595",
-     "label": "image id 79595"
-    },
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/ricerca/ricerca-su-filza/?f=72&d=202&c=",
-     "label": "MAP filza 72, doc. 202"
-    },
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=79598",
-     "label": "image id 79598"
-    },
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=79599",
-     "label": "image id 79599"
-    },
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/ricerca/ricerca-su-filza/?f=72&d=206&c=",
-     "label": "MAP filza 72, doc. 206"
-    },
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=79606",
-     "label": "image id 79606"
-    },
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=79607",
-     "label": "image id 79607"
-    },
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/ricerca/ricerca-su-filza/?f=72&d=201&c=",
-     "label": "MAP filza 72, doc. 201"
-    },
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=79596",
-     "label": "image id 79596"
-    },
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=79597",
-     "label": "image id 79597"
-    },
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/ricerca/ricerca-su-filza/?f=72&d=204&c=",
-     "label": "MAP filza 72, doc. 204"
-    },
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=79602",
-     "label": "image id 79602"
-    },
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=79603",
-     "label": "image id 79603"
-    },
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=79604",
-     "label": "image id 79604"
-    },
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=79605",
-     "label": "image id 79605"
-    },
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/ricerca/ricerca-su-filza/?f=72&d=207&c=",
-     "label": "MAP filza 72, doc. 207"
-    },
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=79608",
-     "label": "image id 79608"
-    },
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=79609",
-     "label": "image id 79609"
-    },
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=79610",
-     "label": "image id 79610"
-    },
-    {
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=79611",
-     "label": "image id 79611"
-    }
-   ],
-   "source": "ASF Mediceo avanti il Principato (MAP) images, second ASF Florence pass, Nov 2026",
-   "score_note": "Scored from the images viewed during the second ASF Florence pass, 6 Nov 2026 (research/sweep_2026-11_asf_florence_2/)",
-   "access_note": "scans public on the ASF MAP site, no login, curl works: /map/ricerca/ricerca-su-filza/?f=<filza>&d=<doc> and IIIF /iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/001000FF/A0000NNN.ptif (1600 px max)",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "prior_art": "open as far as checked (6 Nov 2026): known.py finds nothing on the filza or document; not flagged as cipher in the MAP inventory; DECODE dumps in the repo have no ASF MAP ciphertext record; Tomokiyo and Lasry not searched in this run. Marco Vito (Vienna) works on encrypted MAP letters of 1486-1491 (research/medici_bia/README.md): check overlap.",
-   "ark": "",
-   "scored": "vetted",
-   "vetting": {
-    "date": "2026-11-06",
-    "by": "claude leads review batch n14",
-    "seen": {
-     "kind": "scan",
-     "where": "ASF MAP filza LXXII at the server maximum (1220-1272 px wide), 6 Nov 2026: 196 r/v https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100072/A0000473.ptif, A0000474; 200 r/v A0000485-486; 202 r/v A0000489-490; 206 r/v A0000497-498; neighbours 197 (A0000475), 198 (A0000477, 479), 199 (A0000481, 483), 203 (A0000491), 204 (A0000493), 205 (A0000495), 207 (A0000499), 208 (A0000501)",
-     "extent": "Four letters, rectos only: 196 about 18 lines, 200 about 15, 202 about 16, 206 about 7; roughly half of each line cipher.",
-     "cipher": "Letter-like sign cipher (q, b, x, pi, =, z, g, ll, 7, o with crosses and superscripts) between clear words (196: 'fatto', 'seguitono', 'credeano', 'comprendiamo', 'quando', 'abbiamo', 'luomo'; 200: 'Noi dubitiamo che questo', 'non sia'; 202: 'persone', 'la parentela'; 206: 'noi', 'dallui ogni'). No interlinear, marginal or foot decipherment on any of the four. Neighbours checked at full size: 197 a clear letter on Camerino and the Duke of Calabria in another hand, 198 a clear deposition to a duke, 199 a formal clear letter, 203 Rucellai's clear letter of 27 Aug signed 'Bern.o Rucellai or.'; 205 is the clear text of 204 (both open 'Noi diremo che noi contraffacciamo'), 208 ('Il S. Lodovico da principio si mostro molto allegro della tornata di Aschanio ...') the decipherment of 207. None of these deciphers 196, 200, 202 or 206."
-    },
-    "prior_art": {
-     "decode": "known.py (harvested DECODE dump) on 'LXXII, doc. 196/200/202/206', 'Lionardo Spina', 'Rucellai': no hit on these documents; Spina and Rucellai hit only catalogue 2323 (LXXII 211, same channel, different letter) and 2309 (XLVIII 214); no MAP record on DECODE.",
-     "tomokiyo": "cryptiana italian.htm and crypto.htm fetched 6 Nov 2026 and grepped for Rucellai, Medici, 1482: no Rucellai cipher; the Florence section has Lasry's Siena no. 11 (Acciaiuoli 1478) and the Gabbrielli 1425 cipher only.",
-     "lasry": "Local GL.htm (targets/gramont1529) grepped for Rucellai, Medici, Firenze: no hit; no Lasry paper on Rucellai's Milan ciphers.",
-     "edition": "Lorenzo de' Medici, Lettere VI (1481-82) and VII (1482-84, ed. Mallett), searched inside in Chrome by batch c33 today: Lettere VI 'LXXII' 0 pages; Lettere VII single-number probes 'LXXII n' for n = 170-256 hit only 204 and 205 (p. 61), so 196, 200, 202 and 206 are not cited in either volume. The Google Books feed today confirms the p. 61 note ('Rucellai a L. Spina a Pisa, con decifrazione contemporanea effettuata all'arrivo della lettera nella cancelleria di Lorenzo il 30 agosto, MAP, LXXII, 204 e 205; per una discussione recente di queste lettere \"segrete\", cfr. Comanducci, pp. XXIX-XXXI') and finds the other Rucellai secret messages Lettere VII quotes in clear (MAP XLVIII 117, 140). R. M. Comanducci, Il carteggio di Bernardo Rucellai: inventario (Olschki 1996, O1_gAAAAMAAJ, no preview) discusses these letters at pp. XXIX-XXXI and, per reviews (Medioevo latino 1997; Esperienze letterarie 1997), lists in Appendix III the cipher keys Rucellai used; the feed places the 3 July letter in it. It is an inventory: no review says it prints decipherments.",
-     "literature": "Web 'Bernardo Rucellai Milano luglio 1482 lettere cifrate Lionardo Spina Pisa Lorenzo': biographies, Comanducci's inventory and an Este cipher article, no decipherment; Vito's encrypted-MAP project covers 1486-91."
-    },
-    "searches": [
-     {
-      "query": "Google Books feed: \"LXXII , 196\" Rucellai / \"LXXII , 200\" Rucellai / \"LXXII , 202\" Rucellai / \"LXXII , 206\" Rucellai",
-      "result": "only unrelated index pages; no citation of the four documents in Lettere VII or elsewhere"
-     },
-     {
-      "query": "Google Books feed: \"Rucellai a L. Spina\" luglio / settembre; \"tramite Leonardo Spina\"",
-      "result": "Lettere VII only, citing LXXII 204-205 and XLVIII 117, 125, 140; no July or 4 September 1482 letter cited"
-     },
-     {
-      "query": "Google Books feed: \"discussione recente di queste lettere\"; \"cifra utilizzate dal Rucellai\"; Rucellai Spina \"3 luglio\" 1482",
-      "result": "Lettere VII p. 61 points to Comanducci pp. XXIX-XXXI; Medioevo latino review: Comanducci's Appendix III lists Rucellai's cipher keys; the 3 July query hits only Comanducci (no snippet)"
-     },
-     {
-      "query": "web: Bernardo Rucellai Milano luglio 1482 lettere cifrate Lionardo Spina Pisa Lorenzo",
-      "result": "Wikipedia/DBI biography, Comanducci inventory listing, an Este cipher article; nothing on these letters"
-     }
-    ],
-    "key_check": "No key tried. Same sign set as the glossed 201 and the pairs 204/205 and 207/208 in the same run, and as catalogue 2323 (LXXII 211); Comanducci's Appendix III lists Rucellai's keys in print (not seen). No reading of 196, 200, 202 or 206 is on record.",
-    "key_in_volume": "MAP LXXII 201 (interlinear glosses), 204/205 and 207/208 (cipher letters with their clear texts): same series, not tested on the four bare letters.",
-    "key_held": "Comanducci 1996, Appendix III (keys used by Rucellai, per the Medioevo latino review): in print, not seen, not tested.",
-    "duplicates": "known.py on the four document numbers, 'Lionardo Spina', 'Rucellai': no catalogue entry, lead or target with these documents; catalogue 2323 (LXXII 211) and LXXII 204-205 are other letters of the same channel.",
     "verdict": "open"
    },
    "repository": "asf"
@@ -77558,173 +77238,6 @@
    "ark": "",
    "scored": "vetted",
    "repository": "asf"
-  },
-  {
-   "id": 2555,
-   "counted": true,
-   "year": 1486,
-   "date": "2 Aug 1486",
-   "title": "Piero Capponi, Florentine commissario with the League army, to Lorenzo de' Medici, 2 Aug 1486: letter largely in sign cipher, bare (MAP XLIII doc. 10)",
-   "correspondents": "Piero Capponi -> Lorenzo de' Medici",
-   "place": "League camp near Rome (Barons' War)",
-   "language": "Italian (sign cipher)",
-   "region": "Italy",
-   "period": "15th century",
-   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XLIII, doc. 10 (c. 22r-v)",
-   "folio_note": "Image positions 36, 37 (viewer id 56223 on). c. 22r about 35 lines: clear opening, then sign cipher in long runs between clear phrases; verso shorter.",
-   "cls": "B",
-   "status": "Bare on the images viewed 13 Nov 2026 (no interlinear, marginal or foot decipherment). Filza XLIII holds the Capponi camp letters of 1486: docs 6 and 13 are glossed between the lines and were printed from their glosses by Pontieri; doc 4 carries a partial gloss and is not included. Date: date read on the leaf by trackB sweep5 (11 Nov 2026). Hold before promotion to catalogue.json (R4 check, 12 Nov 2026): the notes of the printed Lettere di Lorenzo VII-IX (ed. Fubini, Rubinstein, Mallett, Butters), which cite incoming MAP letters, were not reachable, so the edition and prior-art claim is not complete until they are checked.",
-   "why": "The Florentine commissario's secret reports from the papal-war camp in summer 1486, the climax of the Barons' War; the glossed sisters show the content is military and diplomatic.",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 4,
-   "score_note": "Scored from the images viewed during the b169 backfill pass, 13 Nov 2026 (first found by the Code Breaking project's sweep5 paging of 11 Nov 2026)",
-   "verify": "Transcribe doc. 10 at 1272 px; test the doc 6/13 gloss key and Vito's Capponi key; check the Dieci di Balia Responsive 37 (Capponi's parallel public letters) for overlap.",
-   "links": [
-    {
-     "label": "MAP filza XLIII doc. 10 (viewer)",
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=56223"
-    },
-    {
-     "label": "IIIF image pos 36",
-     "href": "https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100043/A0000036.ptif/full/1272,/0/default.jpg"
-    },
-    {
-     "label": "filza search",
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/ricerca/ricerca-su-filza/?f=43&d=10&c="
-    }
-   ],
-   "seen": "image",
-   "source": "ASF Mediceo avanti il Principato images (MAP filza paging), b169 backfill, Nov 2026",
-   "prior_art": "open as far as checked (13 Nov 2026): DECODE live search 'Capponi' 0 records; Tomokiyo italian.htm nothing; Vito 2025 deciphers no letter; Pontieri prints only the glossed docs.",
-   "needs_archive_scan": "no",
-   "access_note": "scans public on the ASF MAP site, no login, curl works; IIIF /iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/001000FF/A0000NNN.ptif (1272 px max)",
-   "vetting": {
-    "date": "2026-11-13",
-    "by": "claude cloud sweep 13 Nov b169_backfill",
-    "seen": {
-     "kind": "scan",
-     "where": "ASF MAP filza XLIII pos 36, 37 via IIIF (e.g. https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100043/A0000036.ptif), viewed at 450-700 px on 13 Nov 2026; doc 8 also at 700 px side by side",
-     "extent": "c. 22r about 35 lines: clear opening, then sign cipher in long runs between clear phrases; verso shorter",
-     "cipher": "sign cipher with small superscript letters over many signs, a different look from doc 8. Nothing is written above, below or beside the cipher lines; no decipherment slip is filed next to it (neighbours doc 9 and 11 checked on the sweep5 sheets)."
-    },
-    "prior_art": {
-     "decode": "de-crypt.org/decrypt-web/RecordsList?search=Capponi returned 0 records and search='Mediceo avanti' 0 (13 Nov 2026); search='Firenze' lists only ASFi Cifrari serie II vol. 9 keys (17th-18th c.). [Checked for filza XLIII, doc. 10 (c. 22r-v), 2 Aug 1486.]",
-     "tomokiyo": "cryptiana.web.fc2.com/code/italian.htm fetched 13 Nov 2026 (50,193 bytes) and grepped: no 'Capponi'; its 1480s Italian items are Ferrara-Hungary letters (Sadoleto, Beatrice) and the Forlì 1428 informant, nothing from MAP filza XLIII. Repo copy unsolved.htm: no 'Capponi'. [Checked for filza XLIII, doc. 10 (c. 22r-v), 2 Aug 1486.]",
-     "lasry": "Repo docs/lasry/ (56 folders) has no Florentine 15th-c. item; web search 'George Lasry Medici cipher letters 1480s ... Archivio di Stato di Firenze' returned the Mary Stuart papers and HistoCrypt items, nothing on MAP filza XLIII. [Checked for filza XLIII, doc. 10 (c. 22r-v), 2 Aug 1486.]",
-     "edition": "No edition prints the letters to Lorenzo: Lettere di Lorenzo (ed. Fubini, Rubinstein, Mallett, Butters) prints his own letters and cites incoming ones in notes. Lettere IX (1485-86) is not online; Google Books snippets (trackB wave33, 11 Nov 2026) show it citing MAP XLIII 3, 6, 8 (dateline only) and 13, and quoting only the glossed doc 6. Pontieri 1970-77 prints XLIII cc. 3, 14, 23, 29, 34 (glossed letters) from their interlinear decipherments; snippet probes for filza 43 c. 22 returned nothing. Lettere IX notes were not opened on paper. [Checked for filza XLIII, doc. 10 (c. 22r-v), 2 Aug 1486.]",
-     "literature": "Vito, 'A Florentine polyalphabetic cipher in the 15th century', HistoCrypt 2025: one Capponi key (Misc. Repubblicana 11, fasc. 292), no letters deciphered (fetch summary; the PDF host reset the connection on 13 Nov and was not retried). Web searches on Capponi, the 1486 camp and MAP XLIII found no decipherment. [Checked for filza XLIII, doc. 10 (c. 22r-v), 2 Aug 1486.]"
-    },
-    "key_check": "No glossed sister with this superscript-letter system seen in the filza. Vito (HistoCrypt 2025) prints a partly preserved Capponi key of c. 1487 (ASF Miscellanea Repubblicana 11, fasc. 292) with three substitutes per letter; not tested here.",
-    "duplicates": "Searched catalogue.json, research/leads.json, SOLVED_CATALOGUE.md and targets/*/NOTES.md for 'Capponi', 'XLIII', 'f=43&d=', '00100043': Capponi hits are other letters (Luigi Capponi 1550 lead 2326; Vespucci and Capponi 1494 lead 2383; MAP LXXII entries); filza XLIII is in no row or research sweep.",
-    "verdict": "open",
-    "searches": [
-     {
-      "query": "Piero Capponi Lorenzo de' Medici 1486 lettera cifra decifrata \"XLIII\"",
-      "result": "Vito HistoCrypt 2025 PDF, Warwick 'Italian elites' prosopography pages, Perrens history; nothing deciphering a Capponi 1486 letter"
-     },
-     {
-      "query": "Capponi commissario campo 1486 guerra dei baroni lettere cifrate Lorenzo Mediceo avanti il Principato",
-      "result": "Wikipedia Piero Capponi, Warwick intro (a prosopography, no texts), Uniud 'La congiura' PDF; no transcription of the camp letters"
-     },
-     {
-      "query": "Marco Vito Florentine polyalphabetic cipher 15th century Capponi HistoCrypt",
-      "result": "the HistoCrypt 2025 paper record (dspace.ut.ee); per wave33's summary it cites only Misc. Repubblicana 11 and reads no letter"
-     },
-     {
-      "query": "wave33 (11 Nov 2026) Google Books probes 'filza 43' with the carte of doc. 10 and its date",
-      "result": "no hit; only cc. 3, 14, 23, 29, 34 (glossed) cited by Pontieri"
-     }
-    ],
-    "key_held": "Probably Gabbrielli key 24 'Capponius Petrus' (Ilardi reel 58 frame 58-28; 1486, filza 37; row for key 24 in targets/florence1429/gabbrielli_vol1_headings.tsv). [contributor's report, not checked here] Malcolm McBratney (PR #1178): with key 24, 2,210 of 2,980 tokens of docs 10 and 12 (74.2%) valued and 0 of 200 shuffled-value keys reach its 4-gram score; no separate judge, no held-out test, so a fit, not a reading. Verdict stays open (rule of 3 Nov 2026). Recorded 3 Dec 2026, decision by Daniel Bourdeau."
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "asf"
-  },
-  {
-   "id": 2556,
-   "counted": true,
-   "year": 1486,
-   "date": "14 Aug 1486 (postscript 16 Aug)",
-   "title": "Piero Capponi, Florentine commissario with the League army, to Lorenzo de' Medici, 14 Aug 1486: letter largely in sign cipher, bare (MAP XLIII doc. 12)",
-   "correspondents": "Piero Capponi -> Lorenzo de' Medici",
-   "place": "League camp near Ponzano (Barons' War)",
-   "language": "Italian (sign cipher)",
-   "region": "Italy",
-   "period": "15th century",
-   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XLIII, doc. 12 (cc. 26r-27r)",
-   "folio_note": "Image positions 44, 45, 46 (viewer id 56231 on). c. 26r mostly clear (about 25 lines), then about 8 lines of sign cipher at the foot; further cipher on 26v-27r (about 55 cipher lines in all by the sweep count).",
-   "cls": "B",
-   "status": "Bare on the images viewed 13 Nov 2026 (no interlinear, marginal or foot decipherment). Filza XLIII holds the Capponi camp letters of 1486: docs 6 and 13 are glossed between the lines and were printed from their glosses by Pontieri; doc 4 carries a partial gloss and is not included. Date: dated \"apud pontem ...\", 13 Aug 1486, read on the leaf by trackB sweep5. Hold before promotion to catalogue.json (R4 check, 12 Nov 2026): the notes of the printed Lettere di Lorenzo VII-IX (ed. Fubini, Rubinstein, Mallett, Butters), which cite incoming MAP letters, were not reachable, so the edition and prior-art claim is not complete until they are checked.",
-   "why": "The Florentine commissario's secret reports from the papal-war camp in summer 1486, the climax of the Barons' War; the glossed sisters show the content is military and diplomatic.",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 4,
-   "score_note": "Scored from the images viewed during the b169 backfill pass, 13 Nov 2026 (first found by the Code Breaking project's sweep5 paging of 11 Nov 2026)",
-   "verify": "Transcribe doc. 12 at 1272 px; test the doc 6/13 gloss key and Vito's Capponi key; check the Dieci di Balia Responsive 37 (Capponi's parallel public letters) for overlap.",
-   "links": [
-    {
-     "label": "MAP filza XLIII doc. 12 (viewer)",
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=56231"
-    },
-    {
-     "label": "IIIF image pos 44",
-     "href": "https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100043/A0000044.ptif/full/1272,/0/default.jpg"
-    },
-    {
-     "label": "filza search",
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/ricerca/ricerca-su-filza/?f=43&d=12&c="
-    }
-   ],
-   "seen": "image",
-   "source": "ASF Mediceo avanti il Principato images (MAP filza paging), b169 backfill, Nov 2026",
-   "prior_art": "open as far as checked (13 Nov 2026): DECODE live search 'Capponi' 0 records; Tomokiyo italian.htm nothing; Vito 2025 deciphers no letter; Pontieri prints only the glossed docs.",
-   "needs_archive_scan": "no",
-   "access_note": "scans public on the ASF MAP site, no login, curl works; IIIF /iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/001000FF/A0000NNN.ptif (1272 px max)",
-   "vetting": {
-    "date": "2026-11-13",
-    "by": "claude cloud sweep 13 Nov b169_backfill",
-    "seen": {
-     "kind": "scan",
-     "where": "ASF MAP filza XLIII pos 44, 45, 46 via IIIF (e.g. https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100043/A0000044.ptif), viewed at 450-700 px on 13 Nov 2026; doc 8 also at 700 px side by side",
-     "extent": "c. 26r mostly clear (about 25 lines), then about 8 lines of sign cipher at the foot; further cipher on 26v-27r (about 55 cipher lines in all by the sweep count)",
-     "cipher": "superscript-letter sign cipher as in doc 10. Nothing is written above, below or beside the cipher lines; no decipherment slip is filed next to it (neighbours doc 11 and 13 checked on the sweep5 sheets)."
-    },
-    "prior_art": {
-     "decode": "de-crypt.org/decrypt-web/RecordsList?search=Capponi returned 0 records and search='Mediceo avanti' 0 (13 Nov 2026); search='Firenze' lists only ASFi Cifrari serie II vol. 9 keys (17th-18th c.). [Checked for filza XLIII, doc. 12 (cc. 26r-27r), 13 Aug 1486.]",
-     "tomokiyo": "cryptiana.web.fc2.com/code/italian.htm fetched 13 Nov 2026 (50,193 bytes) and grepped: no 'Capponi'; its 1480s Italian items are Ferrara-Hungary letters (Sadoleto, Beatrice) and the Forlì 1428 informant, nothing from MAP filza XLIII. Repo copy unsolved.htm: no 'Capponi'. [Checked for filza XLIII, doc. 12 (cc. 26r-27r), 13 Aug 1486.]",
-     "lasry": "Repo docs/lasry/ (56 folders) has no Florentine 15th-c. item; web search 'George Lasry Medici cipher letters 1480s ... Archivio di Stato di Firenze' returned the Mary Stuart papers and HistoCrypt items, nothing on MAP filza XLIII. [Checked for filza XLIII, doc. 12 (cc. 26r-27r), 13 Aug 1486.]",
-     "edition": "No edition prints the letters to Lorenzo: Lettere di Lorenzo (ed. Fubini, Rubinstein, Mallett, Butters) prints his own letters and cites incoming ones in notes. Lettere IX (1485-86) is not online; Google Books snippets (trackB wave33, 11 Nov 2026) show it citing MAP XLIII 3, 6, 8 (dateline only) and 13, and quoting only the glossed doc 6. Pontieri 1970-77 prints XLIII cc. 3, 14, 23, 29, 34 (glossed letters) from their interlinear decipherments; snippet probes for filza 43 c. 26 returned nothing. Lettere IX notes were not opened on paper. [Checked for filza XLIII, doc. 12 (cc. 26r-27r), 13 Aug 1486.]",
-     "literature": "Vito, 'A Florentine polyalphabetic cipher in the 15th century', HistoCrypt 2025: one Capponi key (Misc. Repubblicana 11, fasc. 292), no letters deciphered (fetch summary; the PDF host reset the connection on 13 Nov and was not retried). Web searches on Capponi, the 1486 camp and MAP XLIII found no decipherment. [Checked for filza XLIII, doc. 12 (cc. 26r-27r), 13 Aug 1486.]"
-    },
-    "key_check": "As doc 10: no glossed sister seen; Vito 2025 Capponi key (c. 1487) is the nearest printed family, not tested.",
-    "duplicates": "Searched catalogue.json, research/leads.json, SOLVED_CATALOGUE.md and targets/*/NOTES.md for 'Capponi', 'XLIII', 'f=43&d=', '00100043': Capponi hits are other letters (Luigi Capponi 1550 lead 2326; Vespucci and Capponi 1494 lead 2383; MAP LXXII entries); filza XLIII is in no row or research sweep.",
-    "verdict": "open",
-    "searches": [
-     {
-      "query": "Piero Capponi Lorenzo de' Medici 1486 lettera cifra decifrata \"XLIII\"",
-      "result": "Vito HistoCrypt 2025 PDF, Warwick 'Italian elites' prosopography pages, Perrens history; nothing deciphering a Capponi 1486 letter"
-     },
-     {
-      "query": "Capponi commissario campo 1486 guerra dei baroni lettere cifrate Lorenzo Mediceo avanti il Principato",
-      "result": "Wikipedia Piero Capponi, Warwick intro (a prosopography, no texts), Uniud 'La congiura' PDF; no transcription of the camp letters"
-     },
-     {
-      "query": "Marco Vito Florentine polyalphabetic cipher 15th century Capponi HistoCrypt",
-      "result": "the HistoCrypt 2025 paper record (dspace.ut.ee); per wave33's summary it cites only Misc. Repubblicana 11 and reads no letter"
-     },
-     {
-      "query": "wave33 (11 Nov 2026) Google Books probes 'filza 43' with the carte of doc. 12 and its date",
-      "result": "no hit; only cc. 3, 14, 23, 29, 34 (glossed) cited by Pontieri"
-     }
-    ],
-    "key_held": "Probably Gabbrielli key 24 'Capponius Petrus' (Ilardi reel 58 frame 58-28; 1486, filza 37; row for key 24 in targets/florence1429/gabbrielli_vol1_headings.tsv). [contributor's report, not checked here] Malcolm McBratney (PR #1178): with key 24, 2,210 of 2,980 tokens of docs 10 and 12 (74.2%) valued and 0 of 200 shuffled-value keys reach its 4-gram score; no separate judge, no held-out test, so a fit, not a reading. Verdict stays open (rule of 3 Nov 2026). Recorded 3 Dec 2026, decision by Daniel Bourdeau."
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "asf",
-   "correction_note": "Corrected 6 Dec 2026 (round 17, PR #1364): ASF MAP image 46 (id 56233) viewed 6 Dec 2026"
   },
   {
    "id": 2557,
@@ -85997,74 +85510,6 @@
    },
    "access_note": "The printed transcription is online (Internet Archive, Teulet IV leaf n325, printed p. 309). The Simancas original (AGS Estado K, formerly liasse B. 94) is not online and was not seen.",
    "repository": "ags"
-  },
-  {
-   "id": 2922,
-   "counted": true,
-   "year": 1912,
-   "date": "14 October [1912?] (received stamp '14 OCT 12'; preamble '14/10' with filing hour 18)",
-   "title": "Four-figure code telegram from 'Fouad' in Paris to the Khedive Abbas Hilmi II at the Hotel Imperial, Vienna, 143 groups on four sheets",
-   "correspondents": "'Fouad' (unidentified) to Abbas Hilmi II, Khedive of Egypt",
-   "place": "Paris to Vienna",
-   "language": "unknown (code; clear close 'HOMMAGES DEVOUES' is French)",
-   "region": "England",
-   "period": "1901-1950",
-   "shelfmark": "Durham University Library, Abbas Hilmi II Papers, HIL/57/77-80 (Crowned Heads)",
-   "folio_note": "HIL/57/80 sheet I (header), 79 sheet II, 78 sheet III, 77 sheet IV; IIIF manifest frames 50, 49, 48, 47. Telegraph no. 27597, 153 words, received form D.S. Nr. 759 (1/1910), clerk stamp 'Teufelberger'.",
-   "cls": "A",
-   "status": "16 Nov 2026: groups read once from IIIF regions (~1,200 px), uncollated (research/sweep_2026-11-15_wave18_durham2/raw/hil57_77-80_groups.txt). Whole of HIL/57 (73 frames) screened: no clear copy or decode. Direct lookup in the Khedivial Cabinet code HIL/155 gives no text (0560 Arrive, 3063 S'etre entendu, 1316 Cessionnaire). HIL/150, 152, 154 not tried; no other file searched for a clear copy.",
-   "why": "A complete 143-group four-figure code telegram to the Khedive, with several code books from the same papers digitised alongside (HIL/150-155), so a key or the book may be in the collection.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Repeats (3063 x5, 0560 x5, 3645 x4) suggest a code, possibly enciphered; candidate books in the same collection: HIL/155 with an additive or shift, HIL/150 (Ottoman code no. 75), HIL/152/154 (Arabic numbered codes). Sender and year need confirming.",
-   "verify": "Collate the 143 groups at full resolution; read the stamp year; test HIL/155 with additives/offsets and the numbered Arabic and Ottoman codes HIL/152, 154, 150; identify 'Fouad' (Prince Ahmad Fuad? Kerim Fouad of HIL/51/122?); look for a clear copy in other HIL files of 1912 (e.g. HIL/21, 23-27, 67).",
-   "links": [
-    {
-     "href": "https://n2t.durham.ac.uk/ark:/32150/t2m3f462569b.html",
-     "label": "Durham viewer, HIL/57/1-117"
-    },
-    {
-     "href": "https://iiif.durham.ac.uk/manifests/trifle/32150/t2/m3/f4/t2m3f462569b/manifest",
-     "label": "IIIF manifest HIL/57"
-    },
-    {
-     "href": "https://n2t.durham.ac.uk/ark:/32150/s18049g504c.xml",
-     "label": "Abbas Hilmi II papers finding aid"
-    }
-   ],
-   "seen": "image",
-   "source": "research/sweep_2026-11-15_wave18_durham2",
-   "ark": "",
-   "needs_archive_scan": "no",
-   "access": "online",
-   "scored": "vetted",
-   "access_note": "Free IIIF images at iiif.durham.ac.uk (Abbas Hilmi II papers HIL/57, frames of 77-80, about 1,200 px).",
-   "vetting": {
-    "date": "2026-11-16",
-    "by": "claude session 16 Nov 2026 (Claude Sonnet 5.5), wave 18 vetting",
-    "seen": {
-     "kind": "scan",
-     "where": "Durham IIIF, Abbas Hilmi II Papers HIL/57/77-80 (Crowned Heads), seen by the sweep agent as images of about 1,200 px; all groups transcribed in research/sweep_2026-11-15_wave18_durham2/raw/hil57_77-80_groups.txt",
-     "extent": "143 four-figure groups on four sheets of an Austrian receiving form, from Paris to the Khedive at the Hotel Imperial, Vienna, telegraph number 27597, signed in clear Hommages dévoués = Fouad; received stamp 14 Oct 12",
-     "cipher": "Typed four-figure groups, several repeating (3063 and 0560 five times each, 3645 four times); no decode is written on the forms and no clear copy was found in HIL/57, which was screened whole."
-    },
-    "prior_art": {
-     "decode": "known.py (DECODE dumps and ledgers) for HIL/57, Abbas Hilmi and Fouad on 16 Nov 2026: no DECODE record and nothing in the repo before this sweep; 20th-century telegrams are outside DECODE",
-     "tomokiyo": "cryptiana.web.fc2.com/code/unsolved.htm fetched 15 Nov 2026 and searched for Durham, Abbas Hilmi, Khedive and Fouad: no match",
-     "lasry": "cryptiana.web.fc2.com/code/GL.htm (Lasry's list) fetched 15 Nov 2026 and searched for the same words: no match; outside his material",
-     "edition": "No edition of the Abbas Hilmi papers is known; the Durham finding aid lists the file as Crowned Heads and mentions code only in its description",
-     "literature": "No study found; no web search specific to this telegram was made. The sweep README records a failed direct lookup of the groups in the Khedive Cabinet code HIL/155 (0560 gives Arrivé, 3063 S'être entendu, 1316 Cessionnaire: nonsense in context)."
-    },
-    "key_check": "Codebooks of the Khedive's Cabinet are digitised in the same collection: HIL/155 (French one-part code 0001-9950; corrected 20 Dec 2026: its last entries 9941-9950 are percentages, 9950 = '6 1/2 %'), HIL/150, 152 and 154. A direct lookup in HIL/155 gives nonsense; an additive or offset on HIL/155 and the other codebooks were not tried. 20 Dec 2026 (Vincent Johansson, issue #2748, checked on the Durham images by the round-18 review): plain use of all four books is excluded by range: HIL/155 ends at 9950 and 3 groups lie above it; HIL/152 runs 0001-8788 and 19 groups lie above 8788; HIL/154 is zero-free from about 1111; HIL/150 is a printed five-figure book. Additive or offset use of any of them is untested.",
-    "duplicates": "known.py HIL/57, Abbas Hilmi, Fouad (16 Nov 2026): the wave 15 to 18 Durham records only (HIL/64 and HIL/65 telegrams, other items); not the same telegram.",
-    "verdict": "open"
-   },
-   "repository": "unidentified",
-   "known": "143 groups (sheets 36 + 38 + 35 + 34) read a second time by Vincent Johansson (issue #2748, 1,600 px with canvas mapping): identical to the first read of 16 Nov 2026, so the transcription is collated by two readers; 110 distinct groups, range 0023-9980, repeats 3063 x5, 0560 x5, 3645 x4. The four Khedivial codebooks HIL/150, 152, 154, 155 are not used plain (range tests; see vetting.key_check).",
-   "open": "The code: an additive or offset on HIL/155 or the other books (untested); a sibling telegram in the same code; the identity of 'Fouad'.",
-   "outcome": "attempted, open",
-   "as_of": "2026-12-20"
   },
   {
    "id": 2923,
@@ -150276,90 +149721,6 @@
    "ark": "",
    "scored": "vetted",
    "repository": "asmn"
-  },
-  {
-   "id": 4595,
-   "counted": true,
-   "year": 1698,
-   "date": "27 [month enciphered] 1698",
-   "title": "Anonymous French letter in geometric cipher from the Beichlingen papers, 27 [month enciphered] 1698",
-   "correspondents": "Unknown writer → unknown addressee",
-   "place": "Place of writing unknown. Held in Dresden.",
-   "language": "French in the clear portions",
-   "region": "Germany",
-   "period": "1651-1700",
-   "shelfmark": "Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10024 Geheimer Rat (Geheimes Archiv), Loc. 08572/11, Teil 2, Chiffern packet, unnumbered folded sheet after fol. 1071, frames 1198–1200",
-   "folio_note": "Frame 1198 right shows the body and frame 1199 shows the folded reverse and date. Frame 1200 shows the fold turned. The next packet begins with fol. 1072 at frame 1201.",
-   "cls": "B",
-   "status": "Dated folded correspondence with clear French alternating with substantial geometric ciphertext. The day's numeral and the year are written in clear on the reverse, with the month in cipher. No reading of the cipher stretches was found in the packet. No correspondent can be securely assigned. 23 Dec 2026 (kubafracek, PR #3114; targets/beichlingen1698): transcribed (161 signs, 82 distinct); no key in frames 1195-1201. Not read.",
-   "why": "A separately located late seventeenth-century cipher letter, with original word contexts in clear French and a substantial body and closing still in geometric signs.",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Legible shapes and several French context phrases support transcription. Many different combinations of outline and interior symbol remain to be interpreted.",
-   "verify": "Transcribe the geometric glyphs and their interior marks as separate features. Confirm whether any exact letter parallel survives once the month, names, or places are recovered.",
-   "source": "Sächsisches Staatsarchiv official digital facsimile and item description",
-   "seen": "image",
-   "access": "online",
-   "links": [
-    {
-     "label": "Archive full-size image of mixed French and cipher body, frame 1198",
-     "href": "https://www.archiv.sachsen.de/digitalisate/fe662e72-6774-4d7c-bb36-be0f5694cae4/fullsize/1198.jpg"
-    },
-    {
-     "label": "Archive full-size image of cipher continuation and date, frame 1199",
-     "href": "https://www.archiv.sachsen.de/digitalisate/fe662e72-6774-4d7c-bb36-be0f5694cae4/fullsize/1199.jpg"
-    },
-    {
-     "label": "Archive image of preceding numeric keys, frame 1197",
-     "href": "https://www.archiv.sachsen.de/digitalisate/fe662e72-6774-4d7c-bb36-be0f5694cae4/fullsize/1197.jpg"
-    },
-    {
-     "label": "Archive catalogue and viewer",
-     "href": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=fe662e72-6774-4d7c-bb36-be0f5694cae4#digitalisat"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-07",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "facsimile",
-     "where": "https://www.archiv.sachsen.de/digitalisate/fe662e72-6774-4d7c-bb36-be0f5694cae4/fullsize/1198.jpg",
-     "extent": "One folded sheet. The recto alternates substantial cipher runs and clear French, and ends with three wholly ciphered lines. The reverse continues with ciphered groups, including four signs between the clear 27 and 1698.",
-     "cipher": "Repeated corner, three-sided and closed geometric frames enclose combinations of dots, crosses, circles, dashes, Arabic figures and other marks. Clear French is embedded in the body as the same hand's text, including the writer's acknowledgment of the letter of the 22nd of the previous month. Some characters showing through on the reverse are mirroring from the front, and no gloss or separate clear reading was found in this packet."
-    },
-    "prior_art": {
-     "decode": "Indexed DECODE search on exact archival location and the Beichlingen papers found no match for the 1698 leaf. R5139 is the separate numeric Flemming–Danish court key that also names Wackerbarth, dated 1700–1728 and held in another file.",
-     "tomokiyo": "Indexed Cryptiana/Tomokiyo searches for this call number, Beichlingen, and 1698 geometric cipher yielded no exact reading.",
-     "lasry": "Indexed exact-reference and cipher-literature searches yielded no Lasry reading of this dated sheet. The Dresden key R5139 in the same general diplomatic context has numeric ciphertext values.",
-     "edition": "Searched the exact repository shelfmark, combination of 1698 and packet name, and two distinctive clear French phrases in indexed correspondence editions. No exact passage matched. A phrase with similar language in Stasiewicz's Louis XIV–Lubomirski edition is dated 2 March 1674, from a French archive, and acknowledges a letter written at the beginning of that year, whereas this 1698 sheet explicitly answers a letter of the 22nd of the preceding month. The author and addressee are unknown, limiting the coverage of named correspondence editions.",
-     "literature": "Checked Anne-Simone Rous's Dresden cipher study for relevant named examples. It discusses a separately located geometric cipher table in Loc. 08236/10, f. 103r and other numerical nomenclators, with no edition of this Beichlingen packet letter."
-    },
-    "key_check": "Checked every page in the Chiffern packet, frames 1195–1200. Frames 1196 and 1197 give alias words or numeric tables, with tag examples using numbers. These have no mappings for the framed complex signs here. The few enlarged figures on the reverse of the actual letter repeat four geometric signs without attaching any plaintext equivalents. A conventional pigpen grid has no values for the independent interior +, circled dot, hash, equals, 2 and 3 variants seen in the beginning, middle and end of the letter. The Dresden comparison table from Loc. 08236/10 f. 103r has angular dot-count row labels paired with Arabic columns and has no map for this witness's diverse filled forms. No compatible key, same-message plaintext, or worked reading was identified. Follow-up direct comparisons with the complete symbol table in Loc.08236/10 f.106r, frame0129, likewise found no connected reading. Sampled beginning/middle/end compounds do not have exact table cells; free-standing dots in row6 cannot be silently composed with the angular rows. Nearby frames0124–0128 and0130–0132 are numeric nomenclators. See research/sweep_2026-12-07_500_europe_german_swiss/KEY_COMPARISON.md for exact lookup strings.",
-    "duplicates": "Searched catalogue and leads for exact shelfmark, digitization GUID, Beichlingen and the 1698 year. Lead 1687 concerns Wackerbarth's 20 February 1703 letter, directly verified at frames 0900–0903 with continuous interline German decipherment. It mentions the additional Chiffren packet without identifying any of its contents. The newly inspected 1698 folded letter differs in date, writing and cipher type. Dresden Loc. 08485/04 fol. 61r is a different leaf with plain and dotted open shapes only.",
-    "searches": [
-     {
-      "query": "Dresden Loc. 08572/11 Beichlingen 1698 Chiffren geometric cipher",
-      "result": "Official collection record found. Local record addresses only the distinct 1703 Wackerbarth witness."
-     },
-     {
-      "query": "vos sentimens sur ce qui me regarde la lettre 1698 chiffre",
-      "result": "An analogous passage dated 1674 differs in both the date and the incoming letter it acknowledges. No exact parallel."
-     },
-     {
-      "query": "comme vous me l’escrivez de pouvoir me les faire connoistre lettres",
-      "result": "Indexed French correspondence editions yielded no exact match."
-     },
-     {
-      "query": "Beichlingen 1698 DECODE Cryptiana French geometric cipher 08572/11",
-      "result": "No exact item surfaced in indexed prior-art searches."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "hstadd"
   },
   {
    "id": 4596,
@@ -291731,7 +291092,7 @@
    "period": "1560-1589",
    "shelfmark": "BnF, NAF 6638 (Gallica ark:/12148/btv1b525105423)",
    "folio_note": "Images 41 and 47-55 ('N° 5', a full page of signs).",
-   "status": "Seen 7 Dec 2026. Not read. Not found in catalogue.json, leads.json or targets/ (seure1558 is fr. 3151). Falgairolle (1897) edits the St Petersburg copy (ex-Dupuy 475), not NAF 6638, and prints no deciphered passage; a letter-by-letter comparison with his edition is not done. Update 9 Dec 2026 (Brice Dudout, issue #1656; contributor's report, not checked here): No. 4, image 41: the cipher block is followed in the copy by its clear text (existing). No. 5, images 47-55: nine pages of cipher (4,269 signs), no decipherment in the copy and none found in print; not read; the finder's work with the seure1558 signs as redrawn by the copyist is in progress. Update 11 Dec 2026 (PR #1782): worked as targets/seure1559 (Brice Dudout), attempted, open: No. 4 read from the clear text in the copy, No. 5 not read; DECODE queue entry added. Update 22 Dec 2026 (PR #2995): the key was extended (targets/seure1559); decoded, not read.",
+   "status": "Seen 7 Dec 2026. Not read. Not found in catalogue.json, leads.json or targets/ (seure1558 is fr. 3151). Falgairolle (1897) edits the St Petersburg copy (ex-Dupuy 475), not NAF 6638, and prints no deciphered passage; a letter-by-letter comparison with his edition is not done. Update 9 Dec 2026 (Brice Dudout, issue #1656; contributor's report, not checked here): No. 4, image 41: the cipher block is followed in the copy by its clear text (existing). No. 5, images 47-55: nine pages of cipher (4,269 signs), no decipherment in the copy and none found in print; not read; the finder's work with the seure1558 signs as redrawn by the copyist is in progress. Update 11 Dec 2026 (PR #1782): worked as targets/seure1559 (Brice Dudout), attempted, open: No. 4 read from the clear text in the copy, No. 5 not read; DECODE queue entry added. Update 22 Dec 2026 (PR #2995): the key was extended (targets/seure1559); decoded, not read. Update 26 Dec 2026 (PR #4269): No. 5 checked against the clear text of views 41-46; the signs give 951 of 1,197 words (targets/seure1559, read in part).",
    "verify": "Compare the signs with the seure1558 key; if it fits, freeze and test it once on a passage not used; check Falgairolle (1897) letter by letter for clear text of the same despatches.",
    "links": [
     {
@@ -298673,15 +298034,15 @@
   },
   {
    "id": 7183,
-   "counted": true,
+   "counted": false,
    "year": 1903,
    "date": "1903-09-16",
-   "title": "Cryptographic postcard to Mrs. Jasbell (archive transcription), 1903-09-16",
+   "title": "Postcard in Pitman shorthand to Mrs. Gaskell(?), Wiesbaden, 1903-09-16",
    "region": "Other",
    "period": "1901-1950",
-   "language": "Unknown",
-   "correspondents": "Unidentified writer → Mrs. Jasbell (archive transcription)",
-   "place": "Japan → Wiesbaden",
+   "language": "English (probable)",
+   "correspondents": "Unidentified writer → Mrs. Gaskell(?) (the archive has Jasbell)",
+   "place": "Wiesbaden (local post, on a Japanese card)",
    "shelfmark": "Tobias Schrödel collection, HCPortal 1072, cpc_1903-09-16_JP__DE_Wiesbaden_",
    "source": "Historical Cryptology Portal, photographs of both sides",
    "folio_note": "Several lines of isolated, repeated pen signs beside a photograph of a red bridge, with a clear September 1903 date.",
@@ -298689,10 +298050,13 @@
    "importance": 1,
    "solvability": 3,
    "difficulty": 3,
-   "status": "Original cipher-bearing face inspected. Current portal status is Not solved. No exact published reading located.",
+   "status": "Closed 26 Dec 2026 (PR #4259, Jakub Frąckiewicz with Gemini, targets/gaskell1903/): not a cipher but Pitman shorthand. Leaves the open list (counted false), as 2140 did. The message is not read.",
+   "outcome": "closed, not a cipher: Pitman shorthand",
+   "open": "The text of the message, for a reader of Pitman shorthand.",
+   "known": "Small crosses as full stops, detached vowel dots, the v-shaped sign for I and double ticks under the names are Pitman's. The card was posted in Wiesbaden on 16 September 1903 with a German 2-Pfennig stamp. No shorthand reader has seen it.",
    "why": "A historical postcard with a visible coded passage and an identifiable companion address face.",
    "score_note": "Several lines of isolated, repeated pen signs beside a photograph of a red bridge, with a clear September 1903 date.",
-   "verify": "Transcribe the exact marks, preserving separators and layout. Retain the archive's uncertainty where relevant.",
+   "verify": "Closed as not a cipher. Left: a reading by a reader of Pitman shorthand from the HCPortal scan.",
    "links": [
     {
      "label": "HCPortal record",
@@ -302818,7 +302182,7 @@
    "importance": 2,
    "solvability": 3,
    "difficulty": 3,
-   "status": "Original photographed ciphertext inspected; no exact published reading located.",
+   "status": "Original photographed ciphertext inspected; no exact published reading located. Proposal by chikchikchak (issue #4287, 26 Dec 2026): initials of a closing formula, J V E T = Je vous embrasse tous, A T L F = à toute la famille; the other letters open, not proven. They read BABEAC, not BEBEAC.",
    "folio_note": "Photograph of the illustrated front shows clear French and two lines of block letters before the initials A.D.",
    "why": "A short, tightly spaced uppercase sequence ending in BABEAC on the newspaper image. The alternate published transcription differs, and the mechanism is unknown.",
    "verify": "Le Petit Vert no. 160 tested several hypotheses, including Caesar and Vigenère, and gave no decipherment. The newspaper’s holiday-greeting interpretation is conjectural.",
@@ -477886,728 +477250,6 @@
    }
   },
   {
-   "id": 10753,
-   "counted": true,
-   "year": 1891,
-   "date": "4 December 1891",
-   "title": "A coded line in the note to Hernández",
-   "correspondents": "Bernardo Reyes → Alejandro F. Hernández",
-   "place": "Monterrey",
-   "language": "Spanish",
-   "region": "Americas",
-   "period": "1801-1900",
-   "shelfmark": "CEHM-Carso, DLI-1.7.4072",
-   "folio_note": "Lower manuscript copy 4072 only. The short continuation contains dot-separated numbers. The first digits are faint.",
-   "cls": "C",
-   "importance": 2,
-   "solvability": 2,
-   "difficulty": 3,
-   "seen": "image",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "repository": "cehm",
-   "scored": "vetted",
-   "status": "Tried with the reyes1890 key (14 Dec 2026): 13 groups, no convincing assignment; see targets/reyes1890/NOTES.md.",
-   "why": "The central groups are easier to read than the beginning. Compare the final sequence with the other volume seven letters.",
-   "score_note": "Lower manuscript copy 4072 only. The short continuation contains dot-separated numbers. The first digits are faint.",
-   "verify": "For the quoted groups, targets/reyes1886/key.tsv gives ??e?, and targets/meza1901/key.tsv gives a???. A question mark means the table lacks that group. Neither comparison establishes a reading of this passage.",
-   "source": "Centro de Estudios de Historia de México Carso, DLI-1.7.4072, record 61039",
-   "links": [
-    {
-     "label": "CEHM scan, page 1",
-     "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI-1/7/4072/DLI-1.7.4072.0001.jpg"
-    },
-    {
-     "label": "CEHM catalogue",
-     "href": "https://www.cehm.org.mx/Buscador/FichaBasica/61039?Tipo=A"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-13",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI-1/7/4072/DLI-1.7.4072.0001.jpg",
-     "extent": "Lower manuscript copy 4072 only. The short continuation contains dot-separated numbers. The first digits are faint.",
-     "cipher": "The visible groups include “39.12.83.37” (tentative transcription). No aligned decipher on the inspected images."
-    },
-    "prior_art": {
-     "decode": "No corresponding record by shelfmark in DECODE, HCPortal or Cryptoole.",
-     "tomokiyo": "No shelfmark match in the Cryptiana index checked.",
-     "lasry": "No shelfmark match in the GL index checked.",
-     "edition": "CEHM flags coded material. Its synopsis gives no continuous translation. No published reading located for DLI-1.7.4072.",
-     "literature": "No matching shelfmark in HistoCrypt or Cryptologia metadata or reading in the searches below."
-    },
-    "key_check": "For the quoted groups, targets/reyes1886/key.tsv gives ??e?, and targets/meza1901/key.tsv gives a???. A question mark means the table lacks that group. Neither comparison establishes a reading of this passage.",
-    "duplicates": "No matching shelfmark in known.py, the catalogue or the leads. The two November notes in this volume are numbered 3707 and 4024. The upper entry 4071 is separate.",
-    "searches": [
-     {
-      "query": "Centro de Estudios de Historia de México Carso, DLI-1.7.4072, record 61039",
-      "result": "The visible groups include “39.12.83.37” (tentative transcription). No aligned decipher on the inspected images."
-     },
-     {
-      "query": "known.py DLI-1.7.4072 Bernardo Reyes → Alejandro F. Hernández 4 December 1891",
-      "result": "No matching shelfmark in known.py, the catalogue or the leads. The two November notes in this volume are numbered 3707 and 4024. The upper entry 4071 is separate."
-     },
-     {
-      "query": "DECODE HCPortal Cryptoole Tomokiyo Lasry HistoCrypt Cryptologia DLI-1.7.4072",
-      "result": "No corresponding record by shelfmark in DECODE, HCPortal or Cryptoole. No matching shelfmark in HistoCrypt or Cryptologia metadata or reading in the searches below."
-     },
-     {
-      "query": "Related project tables for Bernardo Reyes → Alejandro F. Hernández",
-      "result": "For the quoted groups, targets/reyes1886/key.tsv gives ??e?, and targets/meza1901/key.tsv gives a???. A question mark means the table lacks that group. Neither comparison establishes a reading of this passage."
-     },
-     {
-      "query": "\"DLI-1.7.4072\" Reyes",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "Hernández Reyes \"4 de diciembre de 1891\" telegrama cifra descifrado",
-      "result": "No decipher of this passage located."
-     }
-    ]
-   },
-   "outcome": "attempted, open"
-  },
-  {
-   "id": 10759,
-   "counted": true,
-   "year": 1900,
-   "date": "9 October 1900",
-   "title": "Camacho and the sterling amount in a London telegram",
-   "correspondents": "[Luis] Camacho → [José Yves Limantour]",
-   "place": "London",
-   "language": "Spanish",
-   "region": "Americas",
-   "period": "1801-1900",
-   "shelfmark": "CEHM-Carso, CDLIV.2a.1900.8.17324",
-   "folio_note": "The first of two handwritten images gives a sterling amount between code words. The continuation has two occurrences of Necios and the signature.",
-   "cls": "B",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 3,
-   "seen": "image",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "repository": "cehm",
-   "scored": "vetted",
-   "status": "The scan appears to read “Indice Verden Raton Emulsion”. No aligned decipher on the inspected images. CEHM flags coded material. Its synopsis gives no continuous translation. No published reading located for CDLIV.2a.1900.8.17324.",
-   "why": "Compare the position of Emulsion before the amount with the references to Credencial in November and December.",
-   "score_note": "The first of two handwritten images gives a sterling amount between code words. The continuation has two occurrences of Necios and the signature.",
-   "verify": "Sample checked without inferring missing words or conjugations (indice raton emulsion credencial necios harpoon terceto). The frozen and working Núñez tables in targets/nunez1899 give these possible matches across the two tables — indice = Hoy, emulsion = deposito. No exact match in the corresponding Speyer tables in targets/limantour1905. These isolated proposals do not establish a reading or key continuity.",
-   "source": "Centro de Estudios de Historia de México Carso, CDLIV.2a.1900.8.17324, record 158753",
-   "links": [
-    {
-     "label": "CEHM scan, page 1",
-     "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1900/8/17324/CDLIV.2a.1900.8.17324.0001.jpg"
-    },
-    {
-     "label": "CEHM scan, page 2",
-     "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1900/8/17324/CDLIV.2a.1900.8.17324.0002.jpg"
-    },
-    {
-     "label": "CEHM catalogue",
-     "href": "https://www.cehm.org.mx/Buscador/FichaBasica/158753?Tipo=A"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-13",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1900/8/17324/CDLIV.2a.1900.8.17324.0001.jpg",
-     "extent": "The first of two handwritten images gives a sterling amount between code words. The continuation has two occurrences of Necios and the signature.",
-     "cipher": "The scan appears to read “Indice Verden Raton Emulsion”. No aligned decipher on the inspected images."
-    },
-    "prior_art": {
-     "decode": "No corresponding record by shelfmark in DECODE, HCPortal or Cryptoole.",
-     "tomokiyo": "No shelfmark match in the Cryptiana index checked.",
-     "lasry": "No shelfmark match in the GL index checked.",
-     "edition": "CEHM flags coded material. Its synopsis gives no continuous translation. No published reading located for CDLIV.2a.1900.8.17324.",
-     "literature": "No matching shelfmark in HistoCrypt or Cryptologia metadata or reading in the searches below."
-    },
-    "key_check": "Sample checked without inferring missing words or conjugations (indice raton emulsion credencial necios harpoon terceto). The frozen and working Núñez tables in targets/nunez1899 give these possible matches across the two tables — indice = Hoy, emulsion = deposito. No exact match in the corresponding Speyer tables in targets/limantour1905. These isolated proposals do not establish a reading or key continuity.",
-    "duplicates": "No matching shelfmark in known.py, the catalogue or the leads. Item 1461 covers Speyer and Núñez material from other years. This Camacho telegram is separately signed and dated 9 October 1900. The translations at 17347 and 17349 concern later December telegrams.",
-    "searches": [
-     {
-      "query": "Centro de Estudios de Historia de México Carso, CDLIV.2a.1900.8.17324, record 158753",
-      "result": "The scan appears to read “Indice Verden Raton Emulsion”. No aligned decipher on the inspected images."
-     },
-     {
-      "query": "known.py CDLIV.2a.1900.8.17324 [Luis] Camacho → [José Yves Limantour] 9 October 1900",
-      "result": "No matching shelfmark in known.py, the catalogue or the leads. Item 1461 covers Speyer and Núñez material from other years. This Camacho telegram is separately signed and dated 9 October 1900. The translations at 17347 and 17349 concern later December telegrams."
-     },
-     {
-      "query": "DECODE HCPortal Cryptoole Tomokiyo Lasry HistoCrypt Cryptologia CDLIV.2a.1900.8.17324",
-      "result": "No corresponding record by shelfmark in DECODE, HCPortal or Cryptoole. No matching shelfmark in HistoCrypt or Cryptologia metadata or reading in the searches below."
-     },
-     {
-      "query": "Related project tables for [Luis] Camacho → [José Yves Limantour]",
-      "result": "Sample checked without inferring missing words or conjugations (indice raton emulsion credencial necios harpoon terceto). The frozen and working Núñez tables in targets/nunez1899 give these possible matches across the two tables — indice = Hoy, emulsion = deposito. No exact match in the corresponding Speyer tables in targets/limantour1905. These isolated proposals do not establish a reading or key continuity."
-     },
-     {
-      "query": "\"CDLIV.2a.1900.8.17324\" Camacho",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"9 de octubre de 1900\" \"Limantour\" Camacho Londres telegrama cifrado 71693",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"Indice\" \"Raton Emulsion\" \"Credencial\" codigo telegráfico Camacho",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"Luis Camacho\" \"Limantour\" código telegráfico clave 1900 Hacienda Narváez criptografía",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"Camacho\" \"Limantour\" London cipher code telegrams 1900 decipherment Mexico cipher book",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"Camacho\" Limantour \"telegramas en clave\" Hacienda \"1900\" traducción",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"Luis Camacho\" \"Limantour\" \"telegramas\" cifrados México Histocrypt Cryptologia 1900 Londres deuda externa bibliografía",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"Camacho\" \"emulsion\" \"indice\" \"Núñez\" Limantour código cifra 1900 historiografía desciframiento",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"Camacho\" \"Limantour\" 1900 Londres telegramas traducción clave \"archivo\" Hacienda código Narváez México",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "https://www.cehm.org.mx/Buscador/FichaBasica/158846?Tipo=A",
-      "result": "CDLIV.2a.1900.8.17347 — Item 1461 covers Speyer and Núñez material from other years. This Camacho telegram is separately signed and dated 9 October 1900. The translations at 17347 and 17349 concern later December telegrams."
-     },
-     {
-      "query": "https://www.cehm.org.mx/Buscador/FichaBasica/158858?Tipo=A",
-      "result": "CDLIV.2a.1900.8.17349 — Item 1461 covers Speyer and Núñez material from other years. This Camacho telegram is separately signed and dated 9 October 1900. The translations at 17347 and 17349 concern later December telegrams."
-     }
-    ],
-    "key_held": "Sample checked without inferring missing words or conjugations (indice raton emulsion credencial necios harpoon terceto). The frozen and working Núñez tables in targets/nunez1899 give these possible matches across the two tables — indice = Hoy, emulsion = deposito. No exact match in the corresponding Speyer tables in targets/limantour1905. These isolated proposals do not establish a reading or key continuity."
-   },
-   "known": "Contemporary translation found (issue #2942, Vincent Johansson, 21 Dec 2026): the TRADUCCIÓN/COPIA leaf CDLIV.2a.1900.8.17323 + 17325 filed one number from the telegram 17324; this pair not opened by the review. Same Hacienda word code as targets/nunez1899 (Aug 1899): the 1899 key matches 20 of 20 forms across the series by his count; his code table has 185 entries. Transcription, alignment, code table and replay are in targets/nunez1899/camacho1900/ (22 Dec 2026): 12 of 14 coded units with a definite value; zedilla and harpoon line harto have no definite value.",
-   "open": "To be added to the profile of targets/nunez1899 as a document with its reading. The pair 17324 with 17323/17325 is still to be opened.",
-   "outcome": "contemporary translation found: read from existing decipherment once added to the profile of targets/nunez1899 (issue #2942)",
-   "as_of": "2026-12-22"
-  },
-  {
-   "id": 10760,
-   "counted": true,
-   "year": 1900,
-   "date": "14 October 1900",
-   "title": "Camacho on Amsterdam, a single sheet in mixed code",
-   "correspondents": "[Luis] Camacho → [José Yves Limantour]",
-   "place": "London",
-   "language": "Spanish",
-   "region": "Americas",
-   "period": "1801-1900",
-   "shelfmark": "CEHM-Carso, CDLIV.2a.1900.8.17326",
-   "folio_note": "One handwritten form. Amsterdam occurs near the opening. The coded text extends almost to the signature.",
-   "cls": "B",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 3,
-   "seen": "image",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "repository": "cehm",
-   "scored": "vetted",
-   "status": "The scan appears to read “helmeted disputo”. No aligned decipher on the inspected images. CEHM flags coded material. Its synopsis gives no continuous translation. No published reading located for CDLIV.2a.1900.8.17326.",
-   "why": "Check whether the possible value of final fits its position immediately before Monterrey. Compare the December files for related financial terminology.",
-   "score_note": "One handwritten form. Amsterdam occurs near the opening. The coded text extends almost to the signature.",
-   "verify": "Sample checked without inferring missing words or conjugations (amsterdam plagiar helmeted disputo final monterey transito). The frozen and working Núñez tables in targets/nunez1899 give these possible matches across the two tables — final = emprestito. No exact match in the corresponding Speyer tables in targets/limantour1905. These isolated proposals do not establish a reading or key continuity.",
-   "source": "Centro de Estudios de Historia de México Carso, CDLIV.2a.1900.8.17326, record 158758",
-   "links": [
-    {
-     "label": "CEHM scan, page 1",
-     "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1900/8/17326/CDLIV.2a.1900.8.17326.0001.jpg"
-    },
-    {
-     "label": "CEHM catalogue",
-     "href": "https://www.cehm.org.mx/Buscador/FichaBasica/158758?Tipo=A"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-13",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1900/8/17326/CDLIV.2a.1900.8.17326.0001.jpg",
-     "extent": "One handwritten form. Amsterdam occurs near the opening. The coded text extends almost to the signature.",
-     "cipher": "The scan appears to read “helmeted disputo”. No aligned decipher on the inspected images."
-    },
-    "prior_art": {
-     "decode": "No corresponding record by shelfmark in DECODE, HCPortal or Cryptoole.",
-     "tomokiyo": "No shelfmark match in the Cryptiana index checked.",
-     "lasry": "No shelfmark match in the GL index checked.",
-     "edition": "CEHM flags coded material. Its synopsis gives no continuous translation. No published reading located for CDLIV.2a.1900.8.17326.",
-     "literature": "No matching shelfmark in HistoCrypt or Cryptologia metadata or reading in the searches below."
-    },
-    "key_check": "Sample checked without inferring missing words or conjugations (amsterdam plagiar helmeted disputo final monterey transito). The frozen and working Núñez tables in targets/nunez1899 give these possible matches across the two tables — final = emprestito. No exact match in the corresponding Speyer tables in targets/limantour1905. These isolated proposals do not establish a reading or key continuity.",
-    "duplicates": "No matching shelfmark in known.py, the catalogue or the leads. Item 1461 covers Speyer and Núñez material from other years. This Camacho telegram is separately signed and dated 14 October 1900. The translations at 17347 and 17349 concern later December telegrams.",
-    "searches": [
-     {
-      "query": "Centro de Estudios de Historia de México Carso, CDLIV.2a.1900.8.17326, record 158758",
-      "result": "The scan appears to read “helmeted disputo”. No aligned decipher on the inspected images."
-     },
-     {
-      "query": "known.py CDLIV.2a.1900.8.17326 [Luis] Camacho → [José Yves Limantour] 14 October 1900",
-      "result": "No matching shelfmark in known.py, the catalogue or the leads. Item 1461 covers Speyer and Núñez material from other years. This Camacho telegram is separately signed and dated 14 October 1900. The translations at 17347 and 17349 concern later December telegrams."
-     },
-     {
-      "query": "DECODE HCPortal Cryptoole Tomokiyo Lasry HistoCrypt Cryptologia CDLIV.2a.1900.8.17326",
-      "result": "No corresponding record by shelfmark in DECODE, HCPortal or Cryptoole. No matching shelfmark in HistoCrypt or Cryptologia metadata or reading in the searches below."
-     },
-     {
-      "query": "Related project tables for [Luis] Camacho → [José Yves Limantour]",
-      "result": "Sample checked without inferring missing words or conjugations (amsterdam plagiar helmeted disputo final monterey transito). The frozen and working Núñez tables in targets/nunez1899 give these possible matches across the two tables — final = emprestito. No exact match in the corresponding Speyer tables in targets/limantour1905. These isolated proposals do not establish a reading or key continuity."
-     },
-     {
-      "query": "\"CDLIV.2a.1900.8.17326\" Camacho",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"14 de octubre de 1900\" telegrama Limantour Camacho Londres clave cifra \"Amsterdam\"",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"plagiar\" \"helmeted\" Camacho Limantour telegrama clave",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"Luis Camacho\" \"Limantour\" código telegráfico clave 1900 Hacienda Narváez criptografía",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"Camacho\" \"Limantour\" London cipher code telegrams 1900 decipherment Mexico cipher book",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"Camacho\" Limantour \"telegramas en clave\" Hacienda \"1900\" traducción",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"Luis Camacho\" \"Limantour\" \"telegramas\" cifrados México Histocrypt Cryptologia 1900 Londres deuda externa bibliografía",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"Camacho\" \"emulsion\" \"indice\" \"Núñez\" Limantour código cifra 1900 historiografía desciframiento",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"Camacho\" \"Limantour\" 1900 Londres telegramas traducción clave \"archivo\" Hacienda código Narváez México",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "https://www.cehm.org.mx/Buscador/FichaBasica/158846?Tipo=A",
-      "result": "CDLIV.2a.1900.8.17347 — Item 1461 covers Speyer and Núñez material from other years. This Camacho telegram is separately signed and dated 14 October 1900. The translations at 17347 and 17349 concern later December telegrams."
-     },
-     {
-      "query": "https://www.cehm.org.mx/Buscador/FichaBasica/158858?Tipo=A",
-      "result": "CDLIV.2a.1900.8.17349 — Item 1461 covers Speyer and Núñez material from other years. This Camacho telegram is separately signed and dated 14 October 1900. The translations at 17347 and 17349 concern later December telegrams."
-     }
-    ],
-    "key_held": "Sample checked without inferring missing words or conjugations (amsterdam plagiar helmeted disputo final monterey transito). The frozen and working Núñez tables in targets/nunez1899 give these possible matches across the two tables — final = emprestito. No exact match in the corresponding Speyer tables in targets/limantour1905. These isolated proposals do not establish a reading or key continuity."
-   },
-   "known": "Contemporary translation found (issue #2942, Vincent Johansson, 21 Dec 2026): the TRADUCCIÓN/COPIA leaf CDLIV.2a.1900.8.17327 filed one number from the telegram 17326; aligned word for word with it on the CEHM viewer by the review (round 19, AI agent), including the pencilled ^Empréstito after contrato. Same Hacienda word code as targets/nunez1899 (Aug 1899): the 1899 key matches 20 of 20 forms across the series by his count; his code table has 185 entries. Transcription, alignment, code table and replay are in targets/nunez1899/camacho1900/ (22 Dec 2026): 16 of 16 coded units with a definite value.",
-   "open": "To be added to the profile of targets/nunez1899 as a document with its reading.",
-   "outcome": "contemporary translation found: read from existing decipherment once added to the profile of targets/nunez1899 (issue #2942)",
-   "as_of": "2026-12-22"
-  },
-  {
-   "id": 10761,
-   "counted": true,
-   "year": 1900,
-   "date": "29 October 1900",
-   "title": "Camacho and the Clydebank passage",
-   "correspondents": "[Luis] Camacho → [José Yves Limantour]",
-   "place": "London",
-   "language": "Spanish",
-   "region": "Americas",
-   "period": "1801-1900",
-   "shelfmark": "CEHM-Carso, CDLIV.2a.1900.8.17334",
-   "folio_note": "Two handwritten images, with faint writing continuing on the second. John Brown and Clydebank interrupt the code words.",
-   "cls": "B",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 3,
-   "seen": "image",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "repository": "cehm",
-   "scored": "vetted",
-   "status": "The scan appears to read “Huge distillery”. No aligned decipher on the inspected images. CEHM flags coded material. Its synopsis gives no continuous translation. No published reading located for CDLIV.2a.1900.8.17334.",
-   "why": "Compare the expression señor remero on the second image with the title used for the President in the 1899 correspondence.",
-   "score_note": "Two handwritten images, with faint writing continuing on the second. John Brown and Clydebank interrupt the code words.",
-   "verify": "Sample checked without inferring missing words or conjugations (huge distillery blotted clydebank abejeras centralise remero raton). The frozen and working Núñez tables in targets/nunez1899 give these possible matches across the two tables — remero = Presidente. No exact match in the corresponding Speyer tables in targets/limantour1905. These isolated proposals do not establish a reading or key continuity.",
-   "source": "Centro de Estudios de Historia de México Carso, CDLIV.2a.1900.8.17334, record 158790",
-   "links": [
-    {
-     "label": "CEHM scan, page 1",
-     "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1900/8/17334/CDLIV.2a.1900.8.17334.0001.jpg"
-    },
-    {
-     "label": "CEHM scan, page 2",
-     "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1900/8/17334/CDLIV.2a.1900.8.17334.0002.jpg"
-    },
-    {
-     "label": "CEHM catalogue",
-     "href": "https://www.cehm.org.mx/Buscador/FichaBasica/158790?Tipo=A"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-13",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1900/8/17334/CDLIV.2a.1900.8.17334.0001.jpg",
-     "extent": "Two handwritten images, with faint writing continuing on the second. John Brown and Clydebank interrupt the code words.",
-     "cipher": "The scan appears to read “Huge distillery”. No aligned decipher on the inspected images."
-    },
-    "prior_art": {
-     "decode": "No corresponding record by shelfmark in DECODE, HCPortal or Cryptoole.",
-     "tomokiyo": "No shelfmark match in the Cryptiana index checked.",
-     "lasry": "No shelfmark match in the GL index checked.",
-     "edition": "CEHM flags coded material. Its synopsis gives no continuous translation. No published reading located for CDLIV.2a.1900.8.17334.",
-     "literature": "No matching shelfmark in HistoCrypt or Cryptologia metadata or reading in the searches below."
-    },
-    "key_check": "Sample checked without inferring missing words or conjugations (huge distillery blotted clydebank abejeras centralise remero raton). The frozen and working Núñez tables in targets/nunez1899 give these possible matches across the two tables — remero = Presidente. No exact match in the corresponding Speyer tables in targets/limantour1905. These isolated proposals do not establish a reading or key continuity.",
-    "duplicates": "No matching shelfmark in known.py, the catalogue or the leads. Item 1461 covers Speyer and Núñez material from other years. This Camacho telegram is separately signed and dated 29 October 1900. The translations at 17347 and 17349 concern later December telegrams.",
-    "searches": [
-     {
-      "query": "Centro de Estudios de Historia de México Carso, CDLIV.2a.1900.8.17334, record 158790",
-      "result": "The scan appears to read “Huge distillery”. No aligned decipher on the inspected images."
-     },
-     {
-      "query": "known.py CDLIV.2a.1900.8.17334 [Luis] Camacho → [José Yves Limantour] 29 October 1900",
-      "result": "No matching shelfmark in known.py, the catalogue or the leads. Item 1461 covers Speyer and Núñez material from other years. This Camacho telegram is separately signed and dated 29 October 1900. The translations at 17347 and 17349 concern later December telegrams."
-     },
-     {
-      "query": "DECODE HCPortal Cryptoole Tomokiyo Lasry HistoCrypt Cryptologia CDLIV.2a.1900.8.17334",
-      "result": "No corresponding record by shelfmark in DECODE, HCPortal or Cryptoole. No matching shelfmark in HistoCrypt or Cryptologia metadata or reading in the searches below."
-     },
-     {
-      "query": "Related project tables for [Luis] Camacho → [José Yves Limantour]",
-      "result": "Sample checked without inferring missing words or conjugations (huge distillery blotted clydebank abejeras centralise remero raton). The frozen and working Núñez tables in targets/nunez1899 give these possible matches across the two tables — remero = Presidente. No exact match in the corresponding Speyer tables in targets/limantour1905. These isolated proposals do not establish a reading or key continuity."
-     },
-     {
-      "query": "\"CDLIV.2a.1900.8.17334\" Camacho",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"29 de octubre de 1900\" Camacho \"Limantour\" Clydebank telegrama cifra",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"huge distillery\" \"blotted\" telegraphic code camacho 1900",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"Luis Camacho\" \"Limantour\" código telegráfico clave 1900 Hacienda Narváez criptografía",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"Camacho\" \"Limantour\" London cipher code telegrams 1900 decipherment Mexico cipher book",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"Camacho\" Limantour \"telegramas en clave\" Hacienda \"1900\" traducción",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"Luis Camacho\" \"Limantour\" \"telegramas\" cifrados México Histocrypt Cryptologia 1900 Londres deuda externa bibliografía",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"Camacho\" \"emulsion\" \"indice\" \"Núñez\" Limantour código cifra 1900 historiografía desciframiento",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"Camacho\" \"Limantour\" 1900 Londres telegramas traducción clave \"archivo\" Hacienda código Narváez México",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "https://www.cehm.org.mx/Buscador/FichaBasica/158846?Tipo=A",
-      "result": "CDLIV.2a.1900.8.17347 — Item 1461 covers Speyer and Núñez material from other years. This Camacho telegram is separately signed and dated 29 October 1900. The translations at 17347 and 17349 concern later December telegrams."
-     },
-     {
-      "query": "https://www.cehm.org.mx/Buscador/FichaBasica/158858?Tipo=A",
-      "result": "CDLIV.2a.1900.8.17349 — Item 1461 covers Speyer and Núñez material from other years. This Camacho telegram is separately signed and dated 29 October 1900. The translations at 17347 and 17349 concern later December telegrams."
-     }
-    ],
-    "key_held": "Sample checked without inferring missing words or conjugations (huge distillery blotted clydebank abejeras centralise remero raton). The frozen and working Núñez tables in targets/nunez1899 give these possible matches across the two tables — remero = Presidente. No exact match in the corresponding Speyer tables in targets/limantour1905. These isolated proposals do not establish a reading or key continuity."
-   },
-   "known": "Contemporary translation found (issue #2942, Vincent Johansson, 21 Dec 2026): the TRADUCCIÓN/COPIA leaf CDLIV.2a.1900.8.17333 filed one number from the telegram 17334; p. 1 and the translation opened by the review (round 22, AI agent): imprimen = hablan. Same Hacienda word code as targets/nunez1899 (Aug 1899): the 1899 key matches 20 of 20 forms across the series by his count; his code table has 185 entries. Transcription, alignment, code table and replay are in targets/nunez1899/camacho1900/ (22 Dec 2026): 16 of 17 coded units with a definite value; the word split \"casso-\" / \"wary\" on p. 1, lines 4-5, is probably cassowary = Desde entonces (put to the contributor).",
-   "open": "To be added to the profile of targets/nunez1899 as a document with its reading.",
-   "outcome": "contemporary translation found: read from existing decipherment once added to the profile of targets/nunez1899 (issue #2942)",
-   "as_of": "2026-12-22"
-  },
-  {
-   "id": 10762,
-   "counted": true,
-   "year": 1900,
-   "date": "13 November 1900",
-   "title": "Camacho on a cablegram and a seven-day interval",
-   "correspondents": "[Luis] Camacho → [José Yves Limantour]",
-   "place": "London",
-   "language": "Spanish",
-   "region": "Americas",
-   "period": "1801-1900",
-   "shelfmark": "CEHM-Carso, CDLIV.2a.1900.8.17337",
-   "folio_note": "One handwritten telegram with mixed English and Spanish vocabulary. Emulsion recurs on two lines.",
-   "cls": "B",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 3,
-   "seen": "image",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "repository": "cehm",
-   "scored": "vetted",
-   "status": "The scan appears to read “emulsion con Credencial”. No aligned decipher on the inspected images. CEHM flags coded material. Its synopsis gives no continuous translation. No published reading located for CDLIV.2a.1900.8.17337.",
-   "why": "Compare both occurrences of emulsion and the nearby Credencial with the 9 October telegram. Test the Spanish endings independently.",
-   "score_note": "One handwritten telegram with mixed English and Spanish vocabulary. Emulsion recurs on two lines.",
-   "verify": "Sample checked without inferring missing words or conjugations (cablegrama emulsion credencial supurante harness excursion siete dias). The frozen and working Núñez tables in targets/nunez1899 give these possible matches across the two tables — emulsion = deposito. No exact match in the corresponding Speyer tables in targets/limantour1905. These isolated proposals do not establish a reading or key continuity.",
-   "source": "Centro de Estudios de Historia de México Carso, CDLIV.2a.1900.8.17337, record 158807",
-   "links": [
-    {
-     "label": "CEHM scan, page 1",
-     "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1900/8/17337/CDLIV.2a.1900.8.17337.0001.jpg"
-    },
-    {
-     "label": "CEHM catalogue",
-     "href": "https://www.cehm.org.mx/Buscador/FichaBasica/158807?Tipo=A"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-13",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1900/8/17337/CDLIV.2a.1900.8.17337.0001.jpg",
-     "extent": "One handwritten telegram with mixed English and Spanish vocabulary. Emulsion recurs on two lines.",
-     "cipher": "The scan appears to read “emulsion con Credencial”. No aligned decipher on the inspected images."
-    },
-    "prior_art": {
-     "decode": "No corresponding record by shelfmark in DECODE, HCPortal or Cryptoole.",
-     "tomokiyo": "No shelfmark match in the Cryptiana index checked.",
-     "lasry": "No shelfmark match in the GL index checked.",
-     "edition": "CEHM flags coded material. Its synopsis gives no continuous translation. No published reading located for CDLIV.2a.1900.8.17337.",
-     "literature": "No matching shelfmark in HistoCrypt or Cryptologia metadata or reading in the searches below."
-    },
-    "key_check": "Sample checked without inferring missing words or conjugations (cablegrama emulsion credencial supurante harness excursion siete dias). The frozen and working Núñez tables in targets/nunez1899 give these possible matches across the two tables — emulsion = deposito. No exact match in the corresponding Speyer tables in targets/limantour1905. These isolated proposals do not establish a reading or key continuity.",
-    "duplicates": "No matching shelfmark in known.py, the catalogue or the leads. Item 1461 covers Speyer and Núñez material from other years. This Camacho telegram is separately signed and dated 13 November 1900. The translations at 17347 and 17349 concern later December telegrams.",
-    "searches": [
-     {
-      "query": "Centro de Estudios de Historia de México Carso, CDLIV.2a.1900.8.17337, record 158807",
-      "result": "The scan appears to read “emulsion con Credencial”. No aligned decipher on the inspected images."
-     },
-     {
-      "query": "known.py CDLIV.2a.1900.8.17337 [Luis] Camacho → [José Yves Limantour] 13 November 1900",
-      "result": "No matching shelfmark in known.py, the catalogue or the leads. Item 1461 covers Speyer and Núñez material from other years. This Camacho telegram is separately signed and dated 13 November 1900. The translations at 17347 and 17349 concern later December telegrams."
-     },
-     {
-      "query": "DECODE HCPortal Cryptoole Tomokiyo Lasry HistoCrypt Cryptologia CDLIV.2a.1900.8.17337",
-      "result": "No corresponding record by shelfmark in DECODE, HCPortal or Cryptoole. No matching shelfmark in HistoCrypt or Cryptologia metadata or reading in the searches below."
-     },
-     {
-      "query": "Related project tables for [Luis] Camacho → [José Yves Limantour]",
-      "result": "Sample checked without inferring missing words or conjugations (cablegrama emulsion credencial supurante harness excursion siete dias). The frozen and working Núñez tables in targets/nunez1899 give these possible matches across the two tables — emulsion = deposito. No exact match in the corresponding Speyer tables in targets/limantour1905. These isolated proposals do not establish a reading or key continuity."
-     },
-     {
-      "query": "\"CDLIV.2a.1900.8.17337\" Camacho",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"13 de noviembre de 1900\" Camacho Limantour telegrama clave Londres",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"emulsion\" \"credencial\" \"lagos\" camacho limantour cifra telegráfica",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"Luis Camacho\" \"Limantour\" código telegráfico clave 1900 Hacienda Narváez criptografía",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"Camacho\" \"Limantour\" London cipher code telegrams 1900 decipherment Mexico cipher book",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"Camacho\" Limantour \"telegramas en clave\" Hacienda \"1900\" traducción",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"Luis Camacho\" \"Limantour\" \"telegramas\" cifrados México Histocrypt Cryptologia 1900 Londres deuda externa bibliografía",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"Camacho\" \"emulsion\" \"indice\" \"Núñez\" Limantour código cifra 1900 historiografía desciframiento",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"Camacho\" \"Limantour\" 1900 Londres telegramas traducción clave \"archivo\" Hacienda código Narváez México",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "https://www.cehm.org.mx/Buscador/FichaBasica/158846?Tipo=A",
-      "result": "CDLIV.2a.1900.8.17347 — Item 1461 covers Speyer and Núñez material from other years. This Camacho telegram is separately signed and dated 13 November 1900. The translations at 17347 and 17349 concern later December telegrams."
-     },
-     {
-      "query": "https://www.cehm.org.mx/Buscador/FichaBasica/158858?Tipo=A",
-      "result": "CDLIV.2a.1900.8.17349 — Item 1461 covers Speyer and Núñez material from other years. This Camacho telegram is separately signed and dated 13 November 1900. The translations at 17347 and 17349 concern later December telegrams."
-     }
-    ],
-    "key_held": "Sample checked without inferring missing words or conjugations (cablegrama emulsion credencial supurante harness excursion siete dias). The frozen and working Núñez tables in targets/nunez1899 give these possible matches across the two tables — emulsion = deposito. No exact match in the corresponding Speyer tables in targets/limantour1905. These isolated proposals do not establish a reading or key continuity."
-   },
-   "known": "Contemporary translation found (issue #2942, Vincent Johansson, 21 Dec 2026): the TRADUCCIÓN/COPIA leaf CDLIV.2a.1900.8.17338 filed one number from the telegram 17337; this pair not opened by the review. Same Hacienda word code as targets/nunez1899 (Aug 1899): the 1899 key matches 20 of 20 forms across the series by his count; his code table has 185 entries. Transcription, alignment, code table and replay are in targets/nunez1899/camacho1900/ (22 Dec 2026): 15 of 15 coded units with a definite value.",
-   "open": "To be added to the profile of targets/nunez1899 as a document with its reading. The pair 17337/17338 is still to be opened.",
-   "outcome": "contemporary translation found: read from existing decipherment once added to the profile of targets/nunez1899 (issue #2942)",
-   "as_of": "2026-12-22"
-  },
-  {
-   "id": 10763,
-   "counted": true,
-   "year": 1900,
-   "date": "14 December 1900",
-   "title": "Camacho and the Banco Central Mexicano payment figure",
-   "correspondents": "[Luis] Camacho → [José Yves Limantour]",
-   "place": "London",
-   "language": "Spanish",
-   "region": "Americas",
-   "period": "1801-1900",
-   "shelfmark": "CEHM-Carso, CDLIV.2a.1900.8.17343",
-   "folio_note": "Two handwritten images. The first gives 120000 and names Banco Central Mexicano. The second continues the message through the signature.",
-   "cls": "B",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 3,
-   "seen": "image",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "repository": "cehm",
-   "scored": "vetted",
-   "status": "The scan appears to read “Credencial hemlock Impulsar”. No aligned decipher on the inspected images. CEHM flags coded material. Its synopsis gives no continuous translation. No published reading located for CDLIV.2a.1900.8.17343.",
-   "why": "Test vario abrego as a pair against the 1899 table. The bank name and figure can help check the surrounding syntax.",
-   "score_note": "Two handwritten images. The first gives 120000 and names Banco Central Mexicano. The second continues the message through the signature.",
-   "verify": "Sample checked without inferring missing words or conjugations (credencial hemlock impulsar harvest colonial vario abrego corchado emulsiones). The frozen and working Núñez tables in targets/nunez1899 give these possible matches across the two tables — vario = telegrafio, abrego = Ud., corchado = autorizado, emulsiones = depositos. No exact match in the corresponding Speyer tables in targets/limantour1905. These isolated proposals do not establish a reading or key continuity.",
-   "source": "Centro de Estudios de Historia de México Carso, CDLIV.2a.1900.8.17343, record 158827",
-   "links": [
-    {
-     "label": "CEHM scan, page 1",
-     "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1900/8/17343/CDLIV.2a.1900.8.17343.0001.jpg"
-    },
-    {
-     "label": "CEHM scan, page 2",
-     "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1900/8/17343/CDLIV.2a.1900.8.17343.0002.jpg"
-    },
-    {
-     "label": "CEHM catalogue",
-     "href": "https://www.cehm.org.mx/Buscador/FichaBasica/158827?Tipo=A"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-13",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1900/8/17343/CDLIV.2a.1900.8.17343.0001.jpg",
-     "extent": "Two handwritten images. The first gives 120000 and names Banco Central Mexicano. The second continues the message through the signature.",
-     "cipher": "The scan appears to read “Credencial hemlock Impulsar”. No aligned decipher on the inspected images."
-    },
-    "prior_art": {
-     "decode": "No corresponding record by shelfmark in DECODE, HCPortal or Cryptoole.",
-     "tomokiyo": "No shelfmark match in the Cryptiana index checked.",
-     "lasry": "No shelfmark match in the GL index checked.",
-     "edition": "CEHM flags coded material. Its synopsis gives no continuous translation. No published reading located for CDLIV.2a.1900.8.17343.",
-     "literature": "No matching shelfmark in HistoCrypt or Cryptologia metadata or reading in the searches below."
-    },
-    "key_check": "Sample checked without inferring missing words or conjugations (credencial hemlock impulsar harvest colonial vario abrego corchado emulsiones). The frozen and working Núñez tables in targets/nunez1899 give these possible matches across the two tables — vario = telegrafio, abrego = Ud., corchado = autorizado, emulsiones = depositos. No exact match in the corresponding Speyer tables in targets/limantour1905. These isolated proposals do not establish a reading or key continuity.",
-    "duplicates": "No matching shelfmark in known.py, the catalogue or the leads. Item 1461 covers Speyer and Núñez material from other years. This Camacho telegram is separately signed and dated 14 December 1900. The translations at 17347 and 17349 concern later December telegrams.",
-    "searches": [
-     {
-      "query": "Centro de Estudios de Historia de México Carso, CDLIV.2a.1900.8.17343, record 158827",
-      "result": "The scan appears to read “Credencial hemlock Impulsar”. No aligned decipher on the inspected images."
-     },
-     {
-      "query": "known.py CDLIV.2a.1900.8.17343 [Luis] Camacho → [José Yves Limantour] 14 December 1900",
-      "result": "No matching shelfmark in known.py, the catalogue or the leads. Item 1461 covers Speyer and Núñez material from other years. This Camacho telegram is separately signed and dated 14 December 1900. The translations at 17347 and 17349 concern later December telegrams."
-     },
-     {
-      "query": "DECODE HCPortal Cryptoole Tomokiyo Lasry HistoCrypt Cryptologia CDLIV.2a.1900.8.17343",
-      "result": "No corresponding record by shelfmark in DECODE, HCPortal or Cryptoole. No matching shelfmark in HistoCrypt or Cryptologia metadata or reading in the searches below."
-     },
-     {
-      "query": "Related project tables for [Luis] Camacho → [José Yves Limantour]",
-      "result": "Sample checked without inferring missing words or conjugations (credencial hemlock impulsar harvest colonial vario abrego corchado emulsiones). The frozen and working Núñez tables in targets/nunez1899 give these possible matches across the two tables — vario = telegrafio, abrego = Ud., corchado = autorizado, emulsiones = depositos. No exact match in the corresponding Speyer tables in targets/limantour1905. These isolated proposals do not establish a reading or key continuity."
-     },
-     {
-      "query": "\"CDLIV.2a.1900.8.17343\" Camacho",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"14 de diciembre de 1900\" Camacho Limantour Londres \"Banco Central\" cifra telegrama",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"Credencial\" \"hemlock\" 120000 Camacho telegrama México",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"Luis Camacho\" \"Limantour\" código telegráfico clave 1900 Hacienda Narváez criptografía",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"Camacho\" \"Limantour\" London cipher code telegrams 1900 decipherment Mexico cipher book",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"Camacho\" Limantour \"telegramas en clave\" Hacienda \"1900\" traducción",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"Luis Camacho\" \"Limantour\" \"telegramas\" cifrados México Histocrypt Cryptologia 1900 Londres deuda externa bibliografía",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"Camacho\" \"emulsion\" \"indice\" \"Núñez\" Limantour código cifra 1900 historiografía desciframiento",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"Camacho\" \"Limantour\" 1900 Londres telegramas traducción clave \"archivo\" Hacienda código Narváez México",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "https://www.cehm.org.mx/Buscador/FichaBasica/158846?Tipo=A",
-      "result": "CDLIV.2a.1900.8.17347 — Item 1461 covers Speyer and Núñez material from other years. This Camacho telegram is separately signed and dated 14 December 1900. The translations at 17347 and 17349 concern later December telegrams."
-     },
-     {
-      "query": "https://www.cehm.org.mx/Buscador/FichaBasica/158858?Tipo=A",
-      "result": "CDLIV.2a.1900.8.17349 — Item 1461 covers Speyer and Núñez material from other years. This Camacho telegram is separately signed and dated 14 December 1900. The translations at 17347 and 17349 concern later December telegrams."
-     }
-    ],
-    "key_held": "Sample checked without inferring missing words or conjugations (credencial hemlock impulsar harvest colonial vario abrego corchado emulsiones). The frozen and working Núñez tables in targets/nunez1899 give these possible matches across the two tables — vario = telegrafio, abrego = Ud., corchado = autorizado, emulsiones = depositos. No exact match in the corresponding Speyer tables in targets/limantour1905. These isolated proposals do not establish a reading or key continuity."
-   },
-   "known": "Contemporary translation found (issue #2942, Vincent Johansson, 21 Dec 2026): the TRADUCCIÓN/COPIA leaf CDLIV.2a.1900.8.17342 filed one number from the telegram 17343; aligned word for word with it on the CEHM viewer by the review (round 19, AI agent), p. 1, including the pencilled 'crédito' over dosel. Same Hacienda word code as targets/nunez1899 (Aug 1899): the 1899 key matches 20 of 20 forms across the series by his count; his code table has 185 entries. Transcription, alignment, code table and replay are in targets/nunez1899/camacho1900/ (22 Dec 2026): 58 of 58 coded units with a definite value.",
-   "open": "To be added to the profile of targets/nunez1899 as a document with its reading. Page 2 of 17343 is still to be opened.",
-   "outcome": "contemporary translation found: read from existing decipherment once added to the profile of targets/nunez1899 (issue #2942)",
-   "as_of": "2026-12-22"
-  },
-  {
    "id": 10764,
    "counted": true,
    "year": 1900,
@@ -496523,71 +495165,6 @@
    "needs_archive_scan": "no"
   },
   {
-   "id": 11036,
-   "counted": true,
-   "year": 1870,
-   "date": "1870-02-25",
-   "title": "Mazzini to Aristide Salvatori, letter VMMMMXCVIII (1870-02-25)",
-   "correspondents": "Giuseppe Mazzini → Aristide Salvatori",
-   "place": "Genoa",
-   "region": "Italy",
-   "language": "Numeric cipher in Italian correspondence",
-   "period": "1801-1900",
-   "shelfmark": "Mazzini, Edizione Nazionale LXXXIX, Epistolario LVI, VMMMMXCVIII",
-   "folio_note": "Edizione Nazionale LXXXIX, Epistolario LVI, VMMMMXCVIII, pp. 21–22. The questions addressed to Ermocrate include positions 37 and 38 and an encoded reply address on the next page. The autograph is cited in the Ginori-Conti collection, Florence.",
-   "cls": "B",
-   "status": "No editorial expansion identified for this run in VMMMMXCVIII. The edition supplies the ciphertext. The original manuscript still needs comparison.",
-   "why": "Compare the Roman selectors and numeric positions with other letters to Aristide Salvatori. The questions addressed to Ermocrate include positions 37 and 38 and an encoded reply address on the next page. The autograph is cited in the Ginori-Conti collection, Florence.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Compare the Roman selectors and numeric positions with other letters to Aristide Salvatori. The questions addressed to Ermocrate include positions 37 and 38 and an encoded reply address on the next page. The autograph is cited in the Ginori-Conti collection, Florence.",
-   "verify": "No matching VMMMMXCVIII in either ledger. One letter including any parallel translation and continuations. Checked the numeric sample against the census snippets for separately glossed copies. The questions addressed to Ermocrate include positions 37 and 38 and an encoded reply address on the next page. The autograph is cited in the Ginori-Conti collection, Florence.",
-   "source": "Giuseppe Mazzini, Scritti editi ed inediti, Edizione Nazionale LXXXIX, Epistolario LVI",
-   "links": [
-    {
-     "label": "Printed letter VMMMMXCVIII",
-     "href": "https://archive.org/download/scrittieditiedin89mazz/scrittieditiedin89mazz.pdf#page=35"
-    },
-    {
-     "label": "Sinagra on Mazzini’s systems",
-     "href": "https://societasmazzini.wordpress.com/wp-content/uploads/2015/02/cifrari-di-mazzini.pdf"
-    }
-   ],
-   "access": "online",
-   "seen": "transcription",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified",
-   "vetting": {
-    "date": "2026-12-16",
-    "by": "Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "transcription",
-     "where": "https://archive.org/download/scrittieditiedin89mazz/scrittieditiedin89mazz.pdf#page=35",
-     "extent": "Edizione Nazionale LXXXIX, Epistolario LVI, VMMMMXCVIII, pp. 21–22. The questions addressed to Ermocrate include positions 37 and 38 and an encoded reply address on the next page. The autograph is cited in the Ginori-Conti collection, Florence.",
-     "cipher": "Printed sample with punctuation normalized, PDF p. 35: I.11.10.26.1.2.15.37.38.18.3.10"
-    },
-    "prior_art": {
-     "decode": "No Mazzini correspondence match identified in the DECODE metadata.",
-     "tomokiyo": "No Mazzini correspondence match in the Cryptiana index.",
-     "lasry": "No Mazzini hit in the GL bibliography.",
-     "edition": "No editorial expansion identified for this run in VMMMMXCVIII. The edition supplies the ciphertext. The original manuscript still needs comparison.",
-     "literature": "No Mazzini match in local HistoCrypt and Cryptologia metadata. Sinagra describes verse systems but gives no identified reading of VMMMMXCVIII."
-    },
-    "key_check": "Applying Inferno I (project 1842 text) and the seven Petrarch lines printed by Sinagra to the sample gave no persuasive reading. Other verse choices remain possible. The 1859 Lugano case concerns a different letter. The Adelchi, Carmagnola and Tasso sample checks also gave no convincing reading. Only applicable rows were tested.",
-    "duplicates": "No matching VMMMMXCVIII in either ledger. One letter including any parallel translation and continuations. Checked the numeric sample against the census snippets for separately glossed copies.",
-    "searches": [
-     {
-      "query": "Mazzini Salvatori cifra febbraio marzo 1870 decifrate Ermocrate",
-      "result": "No identified reading of VMMMMXCVIII surfaced."
-     }
-    ]
-   },
-   "needs_archive_scan": "no"
-  },
-  {
    "id": 11068,
    "counted": true,
    "year": 1920,
@@ -504592,7 +503169,7 @@
   },
   {
    "id": 11185,
-   "counted": true,
+   "counted": false,
    "year": 1920,
    "date": "1920-10-28",
    "title": "Berlin via Nauen to Moscow, Viktor Kopp dispatch 385 for Chicherin (1920-10-28)",
@@ -504604,7 +503181,7 @@
    "shelfmark": "CAW-WBH I.301.8.660 part 1, PDF p. 14 body, no. 385",
    "folio_note": "Berlin 208 on 29 October. The original date is underlined. The body includes an apparent deletion xxxx. The close is underlined in red.",
    "cls": "B",
-   "status": "No matching reading for Viktor Kopp no. 385 found in the comparisons below.",
+   "status": "The same message as targets/kopp1920no385, a third copy; it fills 32 of its 36 open places (Vincent Johansson, issue #4291, 26 Dec 2026).",
    "why": "The ending check agrees with all five spoken digits. The long body gives ample text to compare.",
    "importance": 3,
    "solvability": 4,
@@ -504649,7 +503226,8 @@
       "result": "The 1920-10-28 search in Soviet Foreign Policy Documents III and Soviet–German Relations II did not identify a published text for 385 with 30917."
      }
     ]
-   }
+   },
+   "outcome": "attempted, open: decoded, not read (targets/kopp1920no385)"
   },
   {
    "id": 11186,
@@ -504789,7 +503367,7 @@
    "shelfmark": "CAW-WBH I.301.8.660 part 1, PDF p. 38 upper, no. 565",
    "folio_note": "Berlin 217, w.110. The day has a faint leading digit before 4. Assigned 24 provisionally from 25 November service and the numbered sequence.",
    "cls": "B",
-   "status": "No matching reading for Berlin mission (attributed to Kopp) no. 565 found in the comparisons below.",
+   "status": "Read in part, 29 of 68 words exact, with a held key (Vincent Johansson, issue #4291, 26 Dec 2026): targets/kopp1920no565.",
    "why": "An unusually short spoken indicator precedes the body. No numeric close. The transmitted number and date need verification.",
    "importance": 3,
    "solvability": 4,
@@ -504834,7 +503412,8 @@
       "result": "The 1920-11-24 search in Soviet Foreign Policy Documents III and Soviet–German Relations II did not identify a published text for 565 with 1043."
      }
     ]
-   }
+   },
+   "outcome": "attempted, open: read in part (targets/kopp1920no565)"
   },
   {
    "id": 11189,
@@ -505539,7 +504118,7 @@
    "shelfmark": "CAW-WBH I.301.8.660 part 1, PDF p. 39 and part 7 p. 29 upper, no. 504",
    "folio_note": "Station 2814, Berlin w.103, received 20 November at 20:26. The inner heading appears to read 504. No personal signature at the apparent close. Attribution to Kopp would be conjectural.",
    "cls": "B",
-   "status": "No matching reading for Berlin mission no. 504 found in the comparisons below.",
+   "status": "Read in part, 22 of 61 words exact, with a held key (Vincent Johansson, issue #4291, 26 Dec 2026): targets/grzhebin1920no504.",
    "why": "The shared docket and matching spoken and written 01407 connect a separated heading and ending across two PDFs.",
    "importance": 3,
    "solvability": 4,
@@ -505588,7 +504167,8 @@
       "result": "The 18 November date check in DVP III includes radio no. 9008, not an identified reading of the incoming Berlin 504. No corresponding 01407 message identified in Soviet–German Relations II."
      }
     ]
-   }
+   },
+   "outcome": "attempted, open: read in part (targets/grzhebin1920no504)"
   },
   {
    "id": 11205,
@@ -515196,396 +513776,6 @@
    "outcome": "attempted, open: read in part (targets/nunez1899/ministro1894_99, issue #4128)"
   },
   {
-   "id": 11428,
-   "year": 1895,
-   "date": "27 August 1895",
-   "title": "Limantour to Luis Camacho, code words, 27 August 1895 (II.2.Libro4.366)",
-   "correspondents": "José Yves Limantour to Luis Camacho",
-   "place": "Mexico City to London",
-   "language": "Spanish",
-   "region": "Americas",
-   "period": "1801-1900",
-   "shelfmark": "CEHM-Carso, CDLIV.Copiadores.Ministro-II.2.Libro4.366",
-   "folio_note": "One image, all viewed",
-   "cls": "B",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 3,
-   "status": "Read in part: 16 of 19 code words have a value in the Hacienda word code of nunez1899 (targets/nunez1899/ministro1894_99; tox5tox5, issue #3926; Charlie Dalton, issue #4128, 26 Dec 2026). No decipherment on the scan.",
-   "why": "Mexico's Finance Minister to his London agent on bonds, printing and payments; more text in the code of the telegrams already listed.",
-   "score_note": "Coded text seen on the scan: “Segregue roncos transmision horambre monjiles pero entupo hacer pedido”.",
-   "verify": "Transcription made from the scan by one reader; check doubtful letters or digits at full size.",
-   "source": "Centro de Estudios de Historia de México Carso, Colección José Y. Limantour, CDLIV.Copiadores.Ministro-II.2.Libro4.366, record 254252",
-   "links": [
-    {
-     "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/Copiadores/Ministro-II/2/Libro4/366/CDLIV.Copiadores.Ministro-II.2.Libro4.366.0001.jpg",
-     "label": "CEHM scan, page 1"
-    },
-    {
-     "href": "https://www.cehm.org.mx/Buscador/FichaBasica/254252?Tipo=A",
-     "label": "CEHM catalogue 254252"
-    }
-   ],
-   "access": "online",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "repository": "cehm",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane cehm",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/Copiadores/Ministro-II/2/Libro4/366/CDLIV.Copiadores.Ministro-II.2.Libro4.366.0001.jpg",
-     "extent": "One image viewed, 27 August 1895.",
-     "cipher": "Code words, bare: “Segregue roncos transmision horambre monjiles pero entupo hacer pedido”."
-    },
-    "prior_art": {
-     "decode": "No CEHM, Condumex or Limantour record in the local DECODE dumps (text search of research/catalogue_harvest/decode).",
-     "tomokiyo": "Not checked page by page for II.2.Libro4.366; no Mexican item in the one cached Cryptiana text searched.",
-     "lasry": "No Limantour, Carranza, Zamacona or other Mexican entry in the cached GL.htm.",
-     "edition": "No printed edition of II.2.Libro4.366 found; the CEHM catalogue card gives no reading.",
-     "literature": "Returned general histories and gazettes; nothing on a coded order for machines or plates in 1895."
-    },
-    "key_check": "Public code books: the 19 rarer words were searched in 113 archive.org texts of code books and code word lists, among them ABC 4th and 5th editions, Unicode, Lieber, Slater, Western Union, Bentley (English and Spanish), Atlas and The Telegram Code. The best overlap among the main books is Atlas 1896, with 3; too few words are shared, or the phrases found make no sense. A1 was not found as full text. OCR gaps mean a missing word is not proof of absence. The Núñez 1899 table (targets/nunez1899) gives at most six scattered words in any telegram of this run (sabio = que, crímenes = Bonos, villanos = Títulos) and no sentence. The Camacho codebook is not held.",
-    "duplicates": "The cards on each side in the copybook were read: unrelated letters, no clear copy. Other letters of the same days were not checked. known.py finds no other record with this shelfmark.",
-    "searches": [
-     {
-      "query": "Limantour Camacho Londres agosto septiembre 1895 telegrama clave máquinas billetes placas grabado \"monjiles\"",
-      "result": "Returned general histories and gazettes; nothing on a coded order for machines or plates in 1895."
-     },
-     {
-      "query": "Limantour Camacho Londres telegrama cifrado 1894 1895",
-      "result": "Returned biographies and articles on Limantour; no published text or key of the London code."
-     },
-     {
-      "query": "known.py \"CDLIV.Copiadores.Ministro-II.2.Libro4.366\"",
-      "result": "No hit in the catalogue, the leads or the target folders."
-     },
-     {
-      "query": "CEHM Buscador, card and neighbours of CDLIV.Copiadores.Ministro-II.2.Libro4.366",
-      "result": "The cards on each side in the copybook were read: unrelated letters, no clear copy. Other letters of the same days were not checked."
-     }
-    ]
-   },
-   "hunt_lane": "cehm",
-   "outcome": "attempted, open: read in part (targets/nunez1899/ministro1894_99, issue #4128)"
-  },
-  {
-   "id": 11429,
-   "year": 1895,
-   "date": "24 September 1895",
-   "title": "Limantour to Luis Camacho, code words, 24 September 1895 (II.2.Libro4.589)",
-   "correspondents": "José Yves Limantour to Luis Camacho",
-   "place": "Mexico City to London",
-   "language": "Spanish",
-   "region": "Americas",
-   "period": "1801-1900",
-   "shelfmark": "CEHM-Carso, CDLIV.Copiadores.Ministro-II.2.Libro4.589",
-   "folio_note": "One image, all viewed",
-   "cls": "B",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 3,
-   "status": "Decoded, not read: 3 of 5 code words have a value in the Hacienda word code of nunez1899 (targets/nunez1899/ministro1894_99; tox5tox5, issue #3926; Charlie Dalton, issue #4128, 26 Dec 2026). No decipherment on the scan.",
-   "why": "Mexico's Finance Minister to his London agent on bonds, printing and payments; more text in the code of the telegrams already listed.",
-   "score_note": "Coded text seen on the scan: “Injustice si cange pasillo rafas faultless restantes se ha”.",
-   "verify": "Transcription made from the scan by one reader; check doubtful letters or digits at full size.",
-   "source": "Centro de Estudios de Historia de México Carso, Colección José Y. Limantour, CDLIV.Copiadores.Ministro-II.2.Libro4.589, record 254462",
-   "links": [
-    {
-     "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/Copiadores/Ministro-II/2/Libro4/589/CDLIV.Copiadores.Ministro-II.2.Libro4.589.0001.jpg",
-     "label": "CEHM scan, page 1"
-    },
-    {
-     "href": "https://www.cehm.org.mx/Buscador/FichaBasica/254462?Tipo=A",
-     "label": "CEHM catalogue 254462"
-    }
-   ],
-   "access": "online",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "repository": "cehm",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane cehm",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/Copiadores/Ministro-II/2/Libro4/589/CDLIV.Copiadores.Ministro-II.2.Libro4.589.0001.jpg",
-     "extent": "One image viewed, 24 September 1895.",
-     "cipher": "Code words, bare: “Injustice si cange pasillo rafas faultless restantes se ha”."
-    },
-    "prior_art": {
-     "decode": "No CEHM, Condumex or Limantour record in the local DECODE dumps (text search of research/catalogue_harvest/decode).",
-     "tomokiyo": "Not checked page by page for II.2.Libro4.589; no Mexican item in the one cached Cryptiana text searched.",
-     "lasry": "No Limantour, Carranza, Zamacona or other Mexican entry in the cached GL.htm.",
-     "edition": "No printed edition of II.2.Libro4.589 found; the CEHM catalogue card gives no reading.",
-     "literature": "Returned general histories and gazettes; nothing on a coded order for machines or plates in 1895."
-    },
-    "key_check": "Public code books: the 6 rarer words were searched in 113 archive.org texts of code books and code word lists, among them ABC 4th and 5th editions, Unicode, Lieber, Slater, Western Union, Bentley (English and Spanish), Atlas and The Telegram Code. The best overlap among the main books is Slater 1888, with 2; too few words are shared, or the phrases found make no sense. A1 was not found as full text. OCR gaps mean a missing word is not proof of absence. The Núñez 1899 table (targets/nunez1899) gives at most six scattered words in any telegram of this run (sabio = que, crímenes = Bonos, villanos = Títulos) and no sentence. The Camacho codebook is not held.",
-    "duplicates": "The cards on each side in the copybook were read: unrelated letters, no clear copy. Other letters of the same days were not checked. known.py finds no other record with this shelfmark.",
-    "searches": [
-     {
-      "query": "Limantour Camacho Londres agosto septiembre 1895 telegrama clave máquinas billetes placas grabado \"monjiles\"",
-      "result": "Returned general histories and gazettes; nothing on a coded order for machines or plates in 1895."
-     },
-     {
-      "query": "Limantour Camacho Londres telegrama cifrado 1894 1895",
-      "result": "Returned biographies and articles on Limantour; no published text or key of the London code."
-     },
-     {
-      "query": "known.py \"CDLIV.Copiadores.Ministro-II.2.Libro4.589\"",
-      "result": "No hit in the catalogue, the leads or the target folders."
-     },
-     {
-      "query": "CEHM Buscador, card and neighbours of CDLIV.Copiadores.Ministro-II.2.Libro4.589",
-      "result": "The cards on each side in the copybook were read: unrelated letters, no clear copy. Other letters of the same days were not checked."
-     }
-    ]
-   },
-   "hunt_lane": "cehm",
-   "outcome": "attempted, open: decoded, not read (targets/nunez1899/ministro1894_99, issue #3926)"
-  },
-  {
-   "id": 11431,
-   "year": 1895,
-   "date": "8 October 1895",
-   "title": "Limantour to Luis Camacho, code words, 8 October 1895 (II.3.Libro5.150)",
-   "correspondents": "José Yves Limantour to Luis Camacho",
-   "place": "Mexico City to London",
-   "language": "Spanish",
-   "region": "Americas",
-   "period": "1801-1900",
-   "shelfmark": "CEHM-Carso, CDLIV.Copiadores.Ministro-II.3.Libro5.150",
-   "folio_note": "One image, all viewed",
-   "cls": "B",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 3,
-   "status": "Decoded, not read: 4 of 7 code words have a value in the Hacienda word code of nunez1899 (targets/nunez1899/ministro1894_99; tox5tox5, issue #3926; Charlie Dalton, issue #4128, 26 Dec 2026). No decipherment on the scan.",
-   "why": "Mexico's Finance Minister to his London agent on bonds, printing and payments; more text in the code of the telegrams already listed.",
-   "score_note": "Coded text seen on the scan: “Remita revenido por correo victima inutiles municipales belgas ganadero”.",
-   "verify": "Transcription made from the scan by one reader; check doubtful letters or digits at full size.",
-   "source": "Centro de Estudios de Historia de México Carso, Colección José Y. Limantour, CDLIV.Copiadores.Ministro-II.3.Libro5.150, record 254609",
-   "links": [
-    {
-     "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/Copiadores/Ministro-II/3/Libro5/150/CDLIV.Copiadores.Ministro-II.3.Libro5.150.0001.jpg",
-     "label": "CEHM scan, page 1"
-    },
-    {
-     "href": "https://www.cehm.org.mx/Buscador/FichaBasica/254609?Tipo=A",
-     "label": "CEHM catalogue 254609"
-    }
-   ],
-   "access": "online",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "repository": "cehm",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane cehm",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/Copiadores/Ministro-II/3/Libro5/150/CDLIV.Copiadores.Ministro-II.3.Libro5.150.0001.jpg",
-     "extent": "One image viewed, 8 October 1895.",
-     "cipher": "Code words, bare: “Remita revenido por correo victima inutiles municipales belgas ganadero”."
-    },
-    "prior_art": {
-     "decode": "No CEHM, Condumex or Limantour record in the local DECODE dumps (text search of research/catalogue_harvest/decode).",
-     "tomokiyo": "Not checked page by page for II.3.Libro5.150; no Mexican item in the one cached Cryptiana text searched.",
-     "lasry": "No Limantour, Carranza, Zamacona or other Mexican entry in the cached GL.htm.",
-     "edition": "No printed edition of II.3.Libro5.150 found; the CEHM catalogue card gives no reading.",
-     "literature": "Returned Narváez on other telegrams and general Porfirian finance; none of the quoted words."
-    },
-    "key_check": "Public code books: the 10 rarer words were searched in 113 archive.org texts of code books and code word lists, among them ABC 4th and 5th editions, Unicode, Lieber, Slater, Western Union, Bentley (English and Spanish), Atlas and The Telegram Code. The best overlap among the main books is the Portuguese ABC of 1915, with 2; too few words are shared, or the phrases found make no sense. A1 was not found as full text. OCR gaps mean a missing word is not proof of absence. The Núñez 1899 table (targets/nunez1899) gives at most six scattered words in any telegram of this run (sabio = que, crímenes = Bonos, villanos = Títulos) and no sentence. The Camacho codebook is not held.",
-    "duplicates": "The cards on each side in the copybook were read: unrelated letters, no clear copy. Other letters of the same days were not checked. known.py finds no other record with this shelfmark.",
-    "searches": [
-     {
-      "query": "Limantour Camacho octubre 1895 \"sestiles villanos\", \"Decanto resultado\", \"Remita revenido\"",
-      "result": "Returned Narváez on other telegrams and general Porfirian finance; none of the quoted words."
-     },
-     {
-      "query": "Limantour Camacho Londres telegrama cifrado 1894 1895",
-      "result": "Returned biographies and articles on Limantour; no published text or key of the London code."
-     },
-     {
-      "query": "known.py \"CDLIV.Copiadores.Ministro-II.3.Libro5.150\"",
-      "result": "No hit in the catalogue, the leads or the target folders."
-     },
-     {
-      "query": "CEHM Buscador, card and neighbours of CDLIV.Copiadores.Ministro-II.3.Libro5.150",
-      "result": "The cards on each side in the copybook were read: unrelated letters, no clear copy. Other letters of the same days were not checked."
-     }
-    ]
-   },
-   "hunt_lane": "cehm",
-   "outcome": "attempted, open: decoded, not read (targets/nunez1899/ministro1894_99, issue #3926)"
-  },
-  {
-   "id": 11435,
-   "year": 1896,
-   "date": "undated, 11-14 April 1896 by its place in the copybook",
-   "title": "Limantour to Luis Camacho, code words, undated (II.4.Libro8.353)",
-   "correspondents": "José Yves Limantour to Luis Camacho",
-   "place": "Mexico City to London",
-   "language": "Spanish",
-   "region": "Americas",
-   "period": "1801-1900",
-   "shelfmark": "CEHM-Carso, CDLIV.Copiadores.Ministro-II.4.Libro8.353",
-   "folio_note": "One image, all viewed",
-   "cls": "B",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 3,
-   "status": "Read in part: 37 of 40 code words have a value in the Hacienda word code of nunez1899 (targets/nunez1899/ministro1894_99; tox5tox5, issue #3926; Charlie Dalton, issue #4128, 26 Dec 2026). No decipherment on the scan.",
-   "why": "Mexico's Finance Minister to his London agent on bonds, printing and payments; more text in the code of the telegrams already listed.",
-   "score_note": "Coded text seen on the scan: “Mason humero hasta estimulo columnas para la remango zapeandose”.",
-   "verify": "Transcription made from the scan by one reader; check doubtful letters or digits at full size.",
-   "source": "Centro de Estudios de Historia de México Carso, Colección José Y. Limantour, CDLIV.Copiadores.Ministro-II.4.Libro8.353, record 256044",
-   "links": [
-    {
-     "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/Copiadores/Ministro-II/4/Libro8/353/CDLIV.Copiadores.Ministro-II.4.Libro8.353.0001.jpg",
-     "label": "CEHM scan, page 1"
-    },
-    {
-     "href": "https://www.cehm.org.mx/Buscador/FichaBasica/256044?Tipo=A",
-     "label": "CEHM catalogue 256044"
-    }
-   ],
-   "access": "online",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "repository": "cehm",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane cehm",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/Copiadores/Ministro-II/4/Libro8/353/CDLIV.Copiadores.Ministro-II.4.Libro8.353.0001.jpg",
-     "extent": "One image viewed, undated, 11-14 April 1896 by its place in the copybook.",
-     "cipher": "Code words, bare: “Mason humero hasta estimulo columnas para la remango zapeandose”."
-    },
-    "prior_art": {
-     "decode": "No CEHM, Condumex or Limantour record in the local DECODE dumps (text search of research/catalogue_harvest/decode).",
-     "tomokiyo": "Not checked page by page for II.4.Libro8.353; no Mexican item in the one cached Cryptiana text searched.",
-     "lasry": "No Limantour, Carranza, Zamacona or other Mexican entry in the cached GL.htm.",
-     "edition": "No printed edition of II.4.Libro8.353 found; the CEHM catalogue card gives no reading.",
-     "literature": "Returned debt histories and a UNAM thesis; no coded telegram of 1896 or 1897."
-    },
-    "key_check": "Public code books: the 11 rarer words were searched in 113 archive.org texts of code books and code word lists, among them ABC 4th and 5th editions, Unicode, Lieber, Slater, Western Union, Bentley (English and Spanish), Atlas and The Telegram Code. The best overlap among the main books is the Portuguese ABC of 1915, with 4; too few words are shared, or the phrases found make no sense. A1 was not found as full text. OCR gaps mean a missing word is not proof of absence. The Núñez 1899 table (targets/nunez1899) gives at most six scattered words in any telegram of this run (sabio = que, crímenes = Bonos, villanos = Títulos) and no sentence. The Camacho codebook is not held.",
-    "duplicates": "The cards on each side in the copybook were read: unrelated letters, no clear copy. Other letters of the same days were not checked. known.py finds no other record with this shelfmark.",
-    "searches": [
-     {
-      "query": "Limantour Camacho 1896 1897 Borthwick Wark \"crímenes harvest\" clave telegráfica",
-      "result": "Returned debt histories and a UNAM thesis; no coded telegram of 1896 or 1897."
-     },
-     {
-      "query": "Limantour Camacho Londres telegrama cifrado 1894 1895",
-      "result": "Returned biographies and articles on Limantour; no published text or key of the London code."
-     },
-     {
-      "query": "known.py \"CDLIV.Copiadores.Ministro-II.4.Libro8.353\"",
-      "result": "No hit in the catalogue, the leads or the target folders."
-     },
-     {
-      "query": "CEHM Buscador, card and neighbours of CDLIV.Copiadores.Ministro-II.4.Libro8.353",
-      "result": "The cards on each side in the copybook were read: unrelated letters, no clear copy. Other letters of the same days were not checked."
-     }
-    ]
-   },
-   "hunt_lane": "cehm",
-   "outcome": "attempted, open: read in part (targets/nunez1899/ministro1894_99, issue #4128)"
-  },
-  {
-   "id": 11438,
-   "year": 1897,
-   "date": "undated, 3-6 March 1897 by its place in the copybook",
-   "title": "Limantour to Luis Camacho, code words, undated (II.5.Libro11.253)",
-   "correspondents": "José Yves Limantour to Luis Camacho",
-   "place": "Mexico City to London",
-   "language": "Spanish",
-   "region": "Americas",
-   "period": "1801-1900",
-   "shelfmark": "CEHM-Carso, CDLIV.Copiadores.Ministro-II.5.Libro11.253",
-   "folio_note": "One image, all viewed",
-   "cls": "B",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 3,
-   "status": "Read in part: 7 of 9 code words have a value in the Hacienda word code of nunez1899 (targets/nunez1899/ministro1894_99; tox5tox5, issue #3926; Charlie Dalton, issue #4128, 26 Dec 2026). No decipherment on the scan.",
-   "why": "Mexico's Finance Minister to his London agent on bonds, printing and payments; more text in the code of the telegrams already listed.",
-   "score_note": "Coded text seen on the scan: “Decantado antier teorico transito crimenes harvest Humbleness mega carlock”.",
-   "verify": "Transcription made from the scan by one reader; check doubtful letters or digits at full size.",
-   "source": "Centro de Estudios de Historia de México Carso, Colección José Y. Limantour, CDLIV.Copiadores.Ministro-II.5.Libro11.253, record 257433",
-   "links": [
-    {
-     "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/Copiadores/Ministro-II/5/Libro11/253/CDLIV.Copiadores.Ministro-II.5.Libro11.253.0001.jpg",
-     "label": "CEHM scan, page 1"
-    },
-    {
-     "href": "https://www.cehm.org.mx/Buscador/FichaBasica/257433?Tipo=A",
-     "label": "CEHM catalogue 257433"
-    }
-   ],
-   "access": "online",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "repository": "cehm",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane cehm",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/Copiadores/Ministro-II/5/Libro11/253/CDLIV.Copiadores.Ministro-II.5.Libro11.253.0001.jpg",
-     "extent": "One image viewed, undated, 3-6 March 1897 by its place in the copybook.",
-     "cipher": "Code words, bare: “Decantado antier teorico transito crimenes harvest Humbleness mega carlock”."
-    },
-    "prior_art": {
-     "decode": "No CEHM, Condumex or Limantour record in the local DECODE dumps (text search of research/catalogue_harvest/decode).",
-     "tomokiyo": "Not checked page by page for II.5.Libro11.253; no Mexican item in the one cached Cryptiana text searched.",
-     "lasry": "No Limantour, Carranza, Zamacona or other Mexican entry in the cached GL.htm.",
-     "edition": "No printed edition of II.5.Libro11.253 found; the CEHM catalogue card gives no reading.",
-     "literature": "Returned debt histories (Marichal, Quintanar); no text of these telegrams."
-    },
-    "key_check": "Public code books: the 6 rarer words were searched in 113 archive.org texts of code books and code word lists, among them ABC 4th and 5th editions, Unicode, Lieber, Slater, Western Union, Bentley (English and Spanish), Atlas and The Telegram Code. The best overlap among the main books is Western Union 1901, with 2; too few words are shared, or the phrases found make no sense. A1 was not found as full text. OCR gaps mean a missing word is not proof of absence. The Núñez 1899 table (targets/nunez1899) gives at most six scattered words in any telegram of this run (sabio = que, crímenes = Bonos, villanos = Títulos) and no sentence. The Camacho codebook is not held.",
-    "duplicates": "The cards on each side in the copybook were read: unrelated letters, no clear copy. Other letters of the same days were not checked. known.py finds no other record with this shelfmark.",
-    "searches": [
-     {
-      "query": "Limantour Camacho Amsterdam octubre 1896 marzo 1897 \"teórico tránsito\", \"Cretona Amsterdam\", Morgan canje bonos",
-      "result": "Returned debt histories (Marichal, Quintanar); no text of these telegrams."
-     },
-     {
-      "query": "Limantour Camacho Londres telegrama cifrado 1894 1895",
-      "result": "Returned biographies and articles on Limantour; no published text or key of the London code."
-     },
-     {
-      "query": "known.py \"CDLIV.Copiadores.Ministro-II.5.Libro11.253\"",
-      "result": "No hit in the catalogue, the leads or the target folders."
-     },
-     {
-      "query": "CEHM Buscador, card and neighbours of CDLIV.Copiadores.Ministro-II.5.Libro11.253",
-      "result": "The cards on each side in the copybook were read: unrelated letters, no clear copy. Other letters of the same days were not checked."
-     }
-    ]
-   },
-   "hunt_lane": "cehm",
-   "outcome": "attempted, open: read in part (targets/nunez1899/ministro1894_99, issue #4128)"
-  },
-  {
    "id": 11439,
    "year": 1895,
    "date": "20 December 1899",
@@ -515601,7 +513791,7 @@
    "importance": 2,
    "solvability": 3,
    "difficulty": 3,
-   "status": "Read in part: 27 of 33 code words have a value in the Hacienda word code of nunez1899 (targets/nunez1899/ministro1894_99; tox5tox5, issue #3915; Charlie Dalton, issue #4128, 26 Dec 2026). No decipherment on the scan.",
+   "status": "Read in part: 30 of 33 code words have a value in the Hacienda word code of nunez1899 (targets/nunez1899/ministro1894_99; tox5tox5, issue #3915; Charlie Dalton, issue #4128, 26 Dec 2026). No decipherment on the scan.",
    "why": "Mexico's Finance Minister to his London agent on bonds, printing and payments; more text in the code of the telegrams already listed.",
    "score_note": "Coded text seen on the scan: “Remero callo oraculo de abrego Cayetano Romero y Juan”.",
    "verify": "Transcription made from the scan by one reader; check doubtful letters or digits at full size.",
@@ -517913,7 +516103,7 @@
    "importance": 3,
    "solvability": 3,
    "difficulty": 3,
-   "status": "Open as far as checked. Numbers from 19 to 8250, some with letter marks. González wrote under the July telegram that it \"está incomprensible\" and asked for a repeat.",
+   "status": "Open as far as checked. Numbers from 19 to 8250, some with letter marks. González wrote under the July telegram that it \"está incomprensible\" and asked for a repeat. The repeat of 18 July 1878 (exp. 12075 p. 9) was deciphered in pencil at the time except two gaps: 24 of 27 words sure. 21 April: 10 of 15 cipher words sure (issue #4252, targets/ogazon1877); decoded, not read.",
    "why": "Federal traffic from Jalisco during the 1878 rising, unread by the minister.",
    "score_note": "About 18 and about 80 groups. Counts by eye.",
    "verify": "No decipherment was attempted in this pass. Transcribe from the PDF and test the key material named above.",
@@ -517982,7 +516172,7 @@
    "importance": 3,
    "solvability": 3,
    "difficulty": 3,
-   "status": "Open as far as checked. Numbers from 1 to 8398 with letter marks. González says he passed the second one on in cipher to the governor of Guanajuato; no decipherment of either is filed. Attempted 22 Dec 2026 (PR #3215): targets/patino1878. Partial key from a decipherment of 11 April 1878 covers 37 of 95 numbers; not read. With the common word list (issue #4237, targets/ogazon1877) 41 of 62 words of 10 April are sure, 15 probable; decoded, not read.",
+   "status": "Open as far as checked. Numbers from 1 to 8398 with letter marks. González says he passed the second one on in cipher to the governor of Guanajuato; no decipherment of either is filed. Attempted 22 Dec 2026 (PR #3215): targets/patino1878. Partial key from a decipherment of 11 April 1878 covers 37 of 95 numbers; not read. With the common word list (issues #4237 and #4252, targets/ogazon1877) 43 of 62 words of 10 April and 15 of 23 of 9 April are sure; decoded, not read.",
    "why": "Reports by the governor of Michoacán on risings in the Bajío.",
    "score_note": "About 95 and 35 groups. Counts by eye.",
    "verify": "No decipherment was attempted in this pass. Transcribe from the PDF and test the key material named above.",
@@ -518051,7 +516241,7 @@
    "importance": 2,
    "solvability": 3,
    "difficulty": 3,
-   "status": "Open for p. 36 and p. 42. The decipherment of the time of p. 39 (Flores, 29 May) is on p. 38. The syllables of trevino1878b give 12 of the 25 numbers of p. 42 (ha sido; Palacios) and 3 of the 9 of p. 36 (Vincent Johansson, issue #3559); in Mier y Terán's own numbering p. 36 is \"Será cumplido extrictamente\", the first two words probable (issue #4237, targets/ogazon1877). The words of p. 42 stay open.",
+   "status": "Open for p. 36 and p. 42. The decipherment of the time of p. 39 (Flores, 29 May) is on p. 38. The syllables of trevino1878b give 12 of the 25 numbers of p. 42 (ha sido; Palacios) and 3 of the 9 of p. 36 (Vincent Johansson, issue #3559); in Mier y Terán's own numbering p. 36 is \"Será cumplido extrictamente\", the second word probable (issues #4237 and #4252, targets/ogazon1877). The words of p. 42 stay open.",
    "why": "Short messages in the code of the President's office, useful with the longer ones in the same folder.",
    "score_note": "About 30, 12 and 17 groups. Counts by eye.",
    "verify": "No decipherment was attempted in this pass. Transcribe from the PDF and test the key material named above.",
@@ -518468,7 +516658,7 @@
    "importance": 4,
    "solvability": 3,
    "difficulty": 3,
-   "status": "Open as far as checked. Code numbers from 33 to 7000 with letter marks, mixed with clear Spanish; no decipherment on the page or on the pages beside it. Attempted, open: issue #4237 (26 Dec 2026), targets/ogazon1877, decoded, not read: 12 of 26 cipher words sure, 14 probable (a lieutenant of the 20th at San Ignacio, Sinaloa).",
+   "status": "Open as far as checked. Code numbers from 33 to 7000 with letter marks, mixed with clear Spanish; no decipherment on the page or on the pages beside it. Attempted, open: issue #4237 (26 Dec 2026), targets/ogazon1877, decoded, not read: 13 of 26 cipher words sure, 13 probable (a lieutenant of the 20th at San Ignacio, Sinaloa).",
    "why": "Orders from Díaz to his commander on the Pacific side in the first summer of his government, while Lerdo and Escobedo threatened from Texas.",
    "score_note": "About 45 groups. Count by eye.",
    "verify": "No decipherment was attempted in this pass. Transcribe from the PDF and test the key material named above.",
@@ -527750,7 +525940,7 @@
    "importance": 4,
    "solvability": 5,
    "difficulty": 1,
-   "status": "Scan viewed: many short passages in symbols with nothing written over them. The finding aid mentions cipher only for Schmidt's letter of 4 April 1540. Worked 22 Dec 2026 (PR #3057): targets/seggerde1540. Decoded with the archive's key, 49 of 60 sure (81.7%); not read. The date is unsettled: 15 July by the pencil note, 19 July by \"Montag nach Margarethe\".",
+   "status": "Scan viewed: many short passages in symbols with nothing written over them. The finding aid mentions cipher only for Schmidt's letter of 4 April 1540. Worked 22 Dec 2026 (PR #3057): targets/seggerde1540. Decoded with the archive's key, 49 of 60 sure (81.7%); not read. The date line reads \"Donnerstag nach Margarethe\" on a second look (Nithin Nagarajan, PR #4306): 15 July 1540, the pencil date.",
    "why": "Letters of the duke's envoys that reached his enemy, Landgrave Philipp of Hesse, in the years before the Schmalkaldic War. The key is in the same file.",
    "score_note": "Scored from the page images.",
    "verify": "Transcribe ff. 22-27 and apply the key of f. 4. Check Bruns or the Hessian editions for a printed text.",
@@ -528430,75 +526620,6 @@
      {
       "query": "Web, 21 Dec 2026: Afonso Costa telegrama António José de Almeida 4 fevereiro 1922",
       "result": "No text of the telegram found."
-     }
-    ]
-   },
-   "hunt_lane": "iberia_latam",
-   "repository": "mpr"
-  },
-  {
-   "id": 11659,
-   "title": "Civil governor of Évora to the Minister of the Interior, coded telegram of 12 August 1927",
-   "year": 1927,
-   "date": "12 August 1927",
-   "correspondents": "José Paias, civil governor of Évora → Adriano da Costa Macedo, Minister of the Interior",
-   "place": "Évora",
-   "language": "Portuguese with five-digit code groups",
-   "region": "Portugal",
-   "period": "1901-1950",
-   "shelfmark": "Museu da Presidência da República, PT/MPR/AOC/CX081/007",
-   "folio_note": "One printed tape telegram, front and back viewed.",
-   "cls": "B",
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 3,
-   "status": "The groups are ticked in pen, which suggests that someone looked them up, but no reading is written on the form.",
-   "why": "A governor writes to the Interior Minister on the day of the \"Fifis\" coup attempt against the military dictatorship.",
-   "score_note": "About 60 machine-printed groups, several repeated (03850, 44755, 23107), with clear suffixes such as \"am\", \"es\" and \"s\".",
-   "verify": "Read the groups from the tape. Clear endings after a group (\"93904 am\", \"53808 s\") show whether it is a verb or noun.",
-   "source": "Museu da Presidência da República, Lisbon, Museu da Presidência da República, PT/MPR/AOC/CX081/007",
-   "links": [
-    {
-     "label": "Scan, record 98876",
-     "href": "https://www.arquivo.museu.presidencia.pt/viewer?id=98876&recordType=Description"
-    },
-    {
-     "label": "Museum archive record",
-     "href": "https://www.arquivo.museu.presidencia.pt/details?id=98876"
-    }
-   ],
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane iberia_latam",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://www.arquivo.museu.presidencia.pt/viewer?id=98876&recordType=Description",
-     "extent": "Front and back of one form, 126 words.",
-     "cipher": "\"34542 75213 pelo 03850 93391 44658 ter 13816 45067 34452 54970 84575\""
-    },
-    "prior_art": {
-     "decode": "Local DECODE dump: no Portuguese record of 1927.",
-     "tomokiyo": "No page on Portuguese ministry codes found.",
-     "lasry": "No work on this code found.",
-     "edition": "No edition found.",
-     "literature": "The search returned histories of Évora and of the 1927 revolts; none gives this telegram."
-    },
-    "key_check": "The glossed telegram of 2 June 1926 in the same archive (record 101541) uses 65007 Sul and 61804 Sueste, and record 98879 of October 1926 has its reading beside it. Whether either shares this code was not tested.",
-    "duplicates": "known.py on the cote and on \"José Paias\": no hits.",
-    "searches": [
-     {
-      "query": "known.py \"CX081/007\"; \"José Paias\"",
-      "result": "no hits"
-     },
-     {
-      "query": "Web, 21 Dec 2026: Governador Civil de Évora José Paias, agosto 1927, Adriano da Costa Macedo",
-      "result": "No page names this telegram."
      }
     ]
    },
@@ -529270,83 +527391,6 @@
    ],
    "known": "32 telegrams deciphered by Jacob Houtrouw, issue #3757, targets/colonias1916: 21 of this entry and 11 whose content was known; 731 of 765 code groups. Alphabetical code book, page label and line; after July 1916 new labels and the line turned round (99 minus the line, figures swapped).",
    "open": "The other 58 telegrams (657 of 1,208 groups have a word, contributor's count), and the code book itself."
-  },
-  {
-   "id": 11732,
-   "title": "Lourenço Marques telegraph service to its Lisbon office, coded telegram cable no. 97 of 18 January 1917",
-   "year": 1917,
-   "date": "18 January 1917",
-   "correspondents": "the telegraph service of Mozambique → the telegraph section of the Ministry of the Colonies",
-   "place": "Lourenço Marques",
-   "language": "Portuguese with numeric code groups",
-   "region": "Africa",
-   "period": "1901-1950",
-   "shelfmark": "Museu da Presidência da República, PT/MPR/AAJA/CX235/0110",
-   "folio_note": "1 sheet, viewed. Second copy: PT/MPR/AAJA/CX235/0112, PT/MPR/AAJA/CX235/0113.",
-   "cls": "B",
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 3,
-   "status": "No reading is written on the sheet, and no archive description near its date names one. The archive description does not mention code.",
-   "why": "From the telegraph service at Lourenço Marques to its Lisbon office. Its numbers stay below 21,100, so it may be the service's own code.",
-   "score_note": "18 code groups, 18 different, among about 34 words read; it can be attacked together with the other telegrams in the same code.",
-   "verify": "Read the groups again from the full-size scan before indexing them with the rest of the series.",
-   "source": "Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX235/0110",
-   "links": [
-    {
-     "label": "Scan, record 169057",
-     "href": "https://www.arquivo.museu.presidencia.pt/viewer?id=169057&recordType=Description"
-    },
-    {
-     "label": "Museum archive record",
-     "href": "https://www.arquivo.museu.presidencia.pt/details?id=169057"
-    },
-    {
-     "label": "Second copy, record 169059",
-     "href": "https://www.arquivo.museu.presidencia.pt/viewer?id=169059&recordType=Description"
-    },
-    {
-     "label": "Second copy, record 169060",
-     "href": "https://www.arquivo.museu.presidencia.pt/viewer?id=169060&recordType=Description"
-    }
-   ],
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane iberia_latam",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://www.arquivo.museu.presidencia.pt/viewer?id=169057&recordType=Description",
-     "extent": "1 sheet, all viewed",
-     "cipher": "\"7936 3097 3419 5518 antes 19219 organisação visto\""
-    },
-    "prior_art": {
-     "decode": "Local DECODE dump: no Portuguese colonial record of 1916-1917.",
-     "tomokiyo": "No page on Portuguese colonial codes found.",
-     "lasry": "No work on this code found.",
-     "edition": "No edition of these telegrams found.",
-     "literature": "Web search of 21 Dec 2026 on the ministry code returned no study or edition. The telegram of 18 January 1917 (cable 97) was not searched for on its own."
-    },
-    "key_check": "Glossed or deciphered telegrams in the same archive (records 127857, 168327, 168639, 168273, 168258, 168289, and 57311 against 168108) give 90 values of the colonial code. Tested here: none of the 18 different groups is among them.",
-    "duplicates": "known.py for PT/MPR/AAJA/CX235/0110: no hits. The second copy PT/MPR/AAJA/CX235/0112, PT/MPR/AAJA/CX235/0113 is not counted.",
-    "searches": [
-     {
-      "query": "known.py \"AAJA/CX235/0110\"",
-      "result": "no hits"
-     },
-     {
-      "query": "Web, 21 Dec 2026: código telegráfico Ministério das Colónias, cifra governadores ultramar 1916, telegramas cifrados",
-      "result": "No study, codebook or edition found."
-     }
-    ]
-   },
-   "hunt_lane": "iberia_latam",
-   "repository": "mpr"
   },
   {
    "id": 11766,
@@ -536098,76 +534142,13 @@
     ]
    },
    "hunt_lane": "north_america",
-   "repository": "chl"
-  },
-  {
-   "id": 11891,
-   "title": "Edison to Insull, coded cable on share dealings, 28 July 1880",
-   "year": 1880,
-   "date": "28 July 1880 (year from the edition)",
-   "correspondents": "Thomas A. Edison to Samuel Insull",
-   "place": "Menlo Park, New Jersey, to London",
-   "language": "English",
-   "region": "Americas",
-   "period": "1801-1900",
-   "shelfmark": "Thomas Edison National Historical Park, letterbook LB006, p. 241 (Edison Papers LB006241; microfilm 80:328)",
-   "folio_note": "One letterbook page",
-   "cls": "B",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "status": "Open as far as checked: the Edison Papers record says only 'coded cable to Insull'.",
-   "why": "A stock-market cable from Edison's office to the young Insull, a few months before Insull came to America as his secretary. Code words replace the prices and instructions.",
-   "score_note": "About 70 words, half of them clear English, so the code words sit in readable sentences. Looks like a published commercial or brokers' code with alphabetical ranges (quotient, racketing, rampant, rapidity; pelvis, piazza, pledged words); the code is not identified.",
-   "verify": "Try the brokers' and cable codes in print by 1880 for 'quotient', 'princeliness', 'parishioner' and 'pelvis' in one vocabulary. Check that the lower paragraph belongs to the same cable.",
-   "source": "Thomas A. Edison Papers Digital Edition, Rutgers",
-   "links": [
-    {
-     "label": "Edison Papers LB006241 (scan)",
-     "href": "https://edisondigital.rutgers.edu/document/LB006241"
-    }
-   ],
-   "access": "online",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane north_america",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://edisondigital.rutgers.edu/document/LB006241, page image viewed 21 Dec 2026",
-     "extent": "One page, two paragraphs, about 70 words",
-     "cipher": "'Shares. Could buy only quotient path preference interest breaking princeliness. Shall centaur plighted ... Consols. parishioner buy only rapidity ...'; no translation on the page."
-    },
-    "prior_art": {
-     "decode": "Local DECODE dumps grepped for Insull: no file matches.",
-     "tomokiyo": "No Tomokiyo page naming Insull found in the repo's files; the live Cryptiana site was not searched for it.",
-     "lasry": "No Lasry reading or key naming Insull found in the repo's files.",
-     "edition": "The digital edition prints no decoded text. Printed vol. 5 (January 1879-March 1881) covers the date and is open access on Project MUSE, but MUSE answered with a verification page, so the volume was not read. Search excerpts from its chapters show the July 1880 share settlement with Gouraud and nothing on this cable.",
-     "literature": "A web search quoting the opening words returned the edition's own record and no reading."
-    },
-    "key_check": "No code book identified. It is not the ABC code of 1881: twelve of the code words (quotient, princeliness, centaur, plighted, pelvis, piazza and others) were searched in the text of the Duke copy and are not code words there. Stock codes such as Beardsley's (1875) and Parker's (1880) were not seen. Batchelor's lists of 1881-82 are later and were not compared.",
-    "duplicates": "known.py on LB006241, Insull and 1880: hits only on the year, none on this cable. Rerun 21 Dec 2026 with the full DECODE dump on Insull and LB006241: only earlier sweeps' notes on the Insull papers of 1930-32.",
-    "searches": [
-     {
-      "query": "Edison Papers API: all 8,647 telegram records, abstracts read by script for cipher, code and nonsense words",
-      "result": "This record is described as 'coded cable to Insull'"
-     },
-     {
-      "query": "Edison Insull July 28 1880 coded cable \"Could buy only quotient\"",
-      "result": "Edition record only"
-     },
-     {
-      "query": "Papers of Thomas A. Edison vol. 5, July-September 1880, Insull cable code",
-      "result": "Chapter pages on Project MUSE found, text behind a verification page; excerpts do not mention the cable"
-     }
-    ]
-   },
-   "hunt_lane": "north_america",
-   "repository": "edison"
+   "repository": "chl",
+   "reserved": {
+    "by": "shwetank gupta",
+    "since": "2026-12-26",
+    "until": "2027-01-09",
+    "kind": "claim"
+   }
   },
   {
    "id": 11892,
@@ -541592,71 +539573,6 @@
    "repository": "bnp"
   },
   {
-   "id": 11978,
-   "title": "Cipher document sent with the Count of Nieva's letter to the Constable of Castile, Arnedo, 16 January 1536",
-   "year": 1536,
-   "date": "16 January 1536 (covering letter)",
-   "correspondents": "Diego López de Zúñiga y Velasco, Count of Nieva -> Constable of Castile",
-   "place": "Arnedo",
-   "language": "Spanish",
-   "region": "Spain",
-   "period": "1497-1559",
-   "shelfmark": "Madrid, Biblioteca Nacional de España, Mss/1757",
-   "folio_note": "Item 19, fol. 35",
-   "cls": "B",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "status": "Known only from the printed description, which says: \"19. [Carta del Conde de Nieva al Condestable de Castilla con noticia de sus viajes desde el regreso del Emperador. Arnedo, 16 enero 1536]. Acompaña un documento cifrado (fol. 35).\". No decipherment is mentioned there. The original was not seen.",
-   "why": "Part of a run of letters in which Nieva reports from the emperor's suite on the Italian and Provençal campaign.",
-   "score_note": "Scored from the printed description; the length of the cipher is not known unless stated.",
-   "verify": "Order fol. 35 and also item 21 (fol. 40), \"Minuta de lo que escrivio el Conde de Nieva en cifra\", Siena 24 April 1536: this may be the clear draft of another cipher letter.",
-   "source": "Biblioteca Nacional, Inventario general de manuscritos, vol. V, Mss/1757",
-   "links": [
-    {
-     "label": "Printed inventory, archive.org",
-     "href": "https://archive.org/details/invgenmss05x1x"
-    }
-   ],
-   "access": "archive",
-   "seen": "catalogue",
-   "needs_archive_scan": "yes",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-22",
-    "by": "Claude Opus 5.6 swarm, lane inventories",
-    "verdict": "open",
-    "seen": {
-     "kind": "not online",
-     "where": "https://archive.org/details/invgenmss05x1x",
-     "extent": "One document; length not given.",
-     "cipher": "Printed description: \"19. [Carta del Conde de Nieva al Condestable de Castilla con noticia de sus viajes desde el regreso del Emperador. Arnedo, 16 enero 1536]. Acompaña un documento cifrado (fol. 35).\""
-    },
-    "prior_art": {
-     "decode": "DECODE dump in the repository (not the live site), text matches: 'Conde de Nieva' 0, 'Mss/1757' 0. None of the terms occurs.",
-     "tomokiyo": "Cryptiana list of unsolved ciphers, copy of 21 December 2026, text matches: 'Conde de Nieva' 0, 'Mss/1757' 0. ",
-     "lasry": "Lasry list GL.htm, copy in the repository, text matches: 'Conde de Nieva' 0, 'Mss/1757' 0.",
-     "edition": "Not checked beyond the inventory, which names no edition for this piece.",
-     "literature": "No study looked for beyond the web search."
-    },
-    "key_check": "No key found. Item 21 may be a crib if it is in the same cipher.",
-    "duplicates": "No entry for this volume. Matches in catalogue and leads: 'Conde de Nieva' 0, 'Mss/1757' 0.",
-    "searches": [
-     {
-      "query": "known.py \"Conde de Nieva\" \"Mss/1757\"",
-      "result": "no hits"
-     },
-     {
-      "query": "Europeana, BNE records, \"MSS/1757\"",
-      "result": "0: no sign of a digital copy"
-     }
-    ]
-   },
-   "hunt_lane": "inventories",
-   "repository": "bne"
-  },
-  {
    "id": 11979,
    "title": "Two cipher papers among Gonzalo Fernández de Córdoba's Palatinate correspondence, 1622",
    "year": 1622,
@@ -542015,10 +539931,10 @@
    "importance": 4,
    "solvability": 3,
    "difficulty": 3,
-   "status": "Known only from the printed description, which says: \"129. Carta del duque de Saboya a S. M. Ribol, 28 abril 1607 [Cifrada] (fol. 299).\". No decipherment is mentioned there. The original was not seen.",
+   "status": "Key found by Carlos Ortega, 26 Dec 2026 (issue #4274), targets/saboya1607: f. 299r read in part, f. 299v phrases only. A chronicler's copy, Spanish. Tomokiyo's Savoy cipher of 1606 is another system. Online: https://bnedigital.bne.es/bd/es/viewer?id=f2a609a2-4b06-4c18-8437-000108900d64&page=302",
    "why": "Savoy was drifting from Spain towards Henri IV.",
    "score_note": "Scored from the printed description; the length of the cipher is not known unless stated.",
-   "verify": "Order fol. 299 and see whether it is an original or a copy (the volume was collected and copied by a chronicler).",
+   "verify": "A second, blind transcription of both pages; the original of the letter.",
    "source": "Biblioteca Nacional, Inventario general de manuscritos, vol. IV, Mss/1492",
    "links": [
     {
@@ -542026,7 +539942,7 @@
      "href": "https://archive.org/details/invgenmss04x1x"
     }
    ],
-   "access": "archive",
+   "access": "online",
    "seen": "catalogue",
    "needs_archive_scan": "yes",
    "scored": "vetted",
@@ -542036,7 +539952,7 @@
     "by": "Claude Opus 5.6 swarm, lane inventories",
     "verdict": "open",
     "seen": {
-     "kind": "not online",
+     "kind": "scan",
      "where": "https://archive.org/details/invgenmss04x1x",
      "extent": "One letter; the inventory gives no length.",
      "cipher": "Printed description: \"129. Carta del duque de Saboya a S. M. Ribol, 28 abril 1607 [Cifrada] (fol. 299).\""
@@ -542062,7 +539978,8 @@
     ]
    },
    "hunt_lane": "inventories",
-   "repository": "bne"
+   "repository": "bne",
+   "outcome": "attempted, open: read in part (targets/saboya1607)"
   },
   {
    "id": 11985,
@@ -542127,71 +540044,6 @@
      {
       "query": "web: Felipe IV al Marqués de Aytona 1629 carta en cifra Bolduque Mss/2361",
       "result": "nothing on this letter"
-     }
-    ]
-   },
-   "hunt_lane": "inventories",
-   "repository": "bne"
-  },
-  {
-   "id": 11986,
-   "title": "The Count of Siruela to Cardinal Borja, Luxembourg, 4 June 1632, mostly in cipher",
-   "year": 1632,
-   "date": "4 June 1632",
-   "correspondents": "Count of Siruela -> Cardinal Gaspar de Borja y Velasco",
-   "place": "Luxembourg",
-   "language": "Spanish",
-   "region": "Papacy",
-   "period": "1611-1650",
-   "shelfmark": "Madrid, Biblioteca Nacional de España, Mss/2364",
-   "folio_note": "Item 14 b, fol. 68",
-   "cls": "A",
-   "importance": 4,
-   "solvability": 4,
-   "difficulty": 3,
-   "status": "Known only from the printed description, which says: \"14. Cartas dirigidas al Cardenal Gaspar Borja y Velasco, sobre marcha de las negociaciones con la Santa Sede ... b) Del Conde de Siruela. Luxemburgo, 4 junio 1632. Original. La mayor parte cifrada (fol. 68).\". No decipherment is mentioned there. The original was not seen.",
-   "why": "Borja had made his public protest against Urban VIII in March 1632; the letters concern the dealings with the Holy See.",
-   "score_note": "Scored from the printed description; the length of the cipher is not known unless stated.",
-   "verify": "Order fols. 67-72.",
-   "source": "Biblioteca Nacional, Inventario general de manuscritos, vol. VI, Mss/2364",
-   "links": [
-    {
-     "label": "Printed inventory, archive.org",
-     "href": "https://archive.org/details/invgenmss06x1x"
-    }
-   ],
-   "access": "archive",
-   "seen": "catalogue",
-   "needs_archive_scan": "yes",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-22",
-    "by": "Claude Opus 5.6 swarm, lane inventories",
-    "verdict": "open",
-    "seen": {
-     "kind": "not online",
-     "where": "https://archive.org/details/invgenmss06x1x",
-     "extent": "One original letter, mostly in cipher.",
-     "cipher": "Printed description: \"14. Cartas dirigidas al Cardenal Gaspar Borja y Velasco, sobre marcha de las negociaciones con la Santa Sede ... b) Del Conde de Siruela. Luxemburgo, 4 junio 1632. Original. La mayor parte cifrada (fol. 68).\""
-    },
-    "prior_art": {
-     "decode": "DECODE dump in the repository (not the live site), text matches: 'Siruela' 0, 'Mss/2364' 0. None of the terms occurs.",
-     "tomokiyo": "Cryptiana list of unsolved ciphers, copy of 21 December 2026, text matches: 'Siruela' 0, 'Mss/2364' 0. ",
-     "lasry": "Lasry list GL.htm, copy in the repository, text matches: 'Siruela' 0, 'Mss/2364' 0.",
-     "edition": "No edition turned up in the one web search made; no printed collection was opened.",
-     "literature": "One web search only (Conde de Siruela Cardenal Borja Luxemburgo junio 1632 cifrada): nothing on the letter."
-    },
-    "key_check": "The later Siruela cipher of 1638-1644, reconstructed in part (velada1640), is one to try.",
-    "duplicates": "The 1638 dispatch to Siruela is another item. Matches in catalogue and leads: 'Siruela' 6, 'Mss/2364' 0.",
-    "searches": [
-     {
-      "query": "known.py \"Siruela\"",
-      "result": "1638 dispatch and 1644 cipher only"
-     },
-     {
-      "query": "web: Conde de Siruela Cardenal Borja Luxemburgo junio 1632 cifrada",
-      "result": "nothing on the letter"
      }
     ]
    },
@@ -556944,7 +554796,7 @@
    "importance": 3,
    "solvability": 3,
    "difficulty": 4,
-   "status": "Open as far as checked. The Bureau read p. 135 (about 83 of its 92 groups). PDF pp. 130-134 and 118, about 660 groups, carry no reading, and none was found elsewhere.",
+   "status": "Key recovered from the Polish letters on the last sheet (Vincent Johansson, issue #4288, 26 Dec 2026): two figures for a letter, 98 pairs; the key does not change. 226 of 322 words exact; Moscow to Tashkent, spring 1920.",
    "why": "A long political dispatch from Moscow. The Bureau's reading of the last sheet speaks of Russia's foreign policy and the Viceroy of India; the five sheets before it are unread.",
    "score_note": "About 568 unread groups on pp. 130-134 and 90 on p. 118, with about 83 groups of known plaintext on p. 135.",
    "verify": "Use p. 135 as a crib. The gloss gives one letter to two digits throughout, 25 letters to a line of ten groups, but the same pair stands for different letters, so look for a key that changes along the text. Look for old sheets 1 and 2.",
@@ -557019,7 +554871,8 @@
     ]
    },
    "hunt_lane": "wbh_c",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "attempted, open: read in part (targets/moscow1920tchk)"
   },
   {
    "id": 12167,
@@ -562350,7 +560203,7 @@
    "solvability": 2,
    "difficulty": 4,
    "score_note": "Scored after typing all its numbers at full zoom and testing it against two deciphered siblings (Team CIARA sweep of NA 2.01.08, 24 Dec 2026)",
-   "verify": "Nothing to look for: the clear copy is found (inv. 204A, scan 0254 right). Its new values still have to be put into the key of targets/hogendorp1808.",
+   "verify": "Nothing to look for: the clear copy is found (inv. 204A, scan 0254 right). Its values are in the key of targets/hogendorp1808 (PR #4273).",
    "links": [
     {
      "label": "inv. 271 scan 26",
@@ -562412,13 +560265,13 @@
    "shelfmark": "Nationaal Archief, 2.01.08, inv. 271, scans 213-215",
    "folio_note": "scans 213 right, 214 left, 214 right, 215 left: four full pages, 97 lines, 1,421 groups of three-digit numbers with small strokes over many; registry '2277 Exh 3 Sep 1808'",
    "cls": "A",
-   "status": "Bare: nothing inside its fold; the French 'Traduction' on 216 right - 218 left belongs to the next letter, No 39. Same code book as the eight deciphered letters of the volume (a 154-group sample shares numbers with the two French siblings far above shifted controls, z 6.7). Not on DECODE. 25 Dec 2026 (Brice Dudout, PR #3869): code rebuilt in part from the eight deciphered letters; 460 of 777 words sure (59.2%), targets/hogendorp1808.",
+   "status": "Bare: nothing inside its fold; the French 'Traduction' on 216 right - 218 left belongs to the next letter, No 39. Same code book as the eight deciphered letters of the volume (a 154-group sample shares numbers with the two French siblings far above shifted controls, z 6.7). Not on DECODE. 25 Dec 2026 (Brice Dudout, PR #3869): code rebuilt in part from the eight deciphered letters; 477 of 777 words sure (61.3%, 26 Dec 2026, PR #4273), targets/hogendorp1808.",
    "why": "The longest coded despatch in the Munich volume (August 1808), in a code with eight deciphered siblings.",
    "importance": 3,
    "solvability": 3,
    "difficulty": 4,
    "score_note": "Scored after viewing the scans and typing its first 10 lines (Team CIARA sweep of NA 2.01.08, 24 Dec 2026)",
-   "verify": "Type it in full at full zoom and line up the eight deciphered siblings first.",
+   "verify": "Typed and decoded (targets/hogendorp1808). Needed: another deciphered letter in this code, or the ministry's code book.",
    "links": [
     {
      "label": "inv. 271 scan 213",

@@ -111,9 +111,9 @@
   "models": [
    "Claude Opus 5.6"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-25",
-  "last_date": "2026-12-25"
+  "last_date": "2026-12-26"
  },
  "solution": [
   {
@@ -221,6 +221,31 @@
    ],
    "what": "minimumnz found a clear copy of No 5 in inv. 204A (issue #4111). Test in the review: 84 of the 100 groups with a value of grade A, B or N09 stand in the copy in order; 500 shuffles give 34 at most.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching",
+    "key-structure hypothesis"
+   ],
+   "what": "Values from the clear copy of No 5 found by minimumnz (issue #4111) checked against the siblings, their images and the alphabetical blocks, then put in key.tsv: 51 entries of grade C. 966' is sup, 969' stays empty.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Check of those values on No 38, rules hashed locally before one run: 17 of 24 words fit (0.708, 0.80 asked), best of 2,000 shuffles 0.292. Criterion not met; most misses are forms missing from the word list. Not blind.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "what": "Counted again by the same rule. No 38: 477 of 777 words sure. No 5: 66 of 108 sure, 42 given by its own clear copy and counted apart.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -228,8 +253,8 @@
   "key": "partial",
   "key_file": "key.tsv",
   "method": "key recovered based on plaintext from external sources",
-  "method_basis": "Code rebuilt by lining up letters of the same legation in the same code with the ministry's decipherments (same volume). Under the 80% bar, so the text is given as decoded, not read. Words of No 38 attested by the treaty it sums up are not counted.",
-  "key_evidence": "Held-out letter No 9: 0.898 of the letters agree, best of 2,000 shuffled tables 0.248 (verification/). Grade D and T values are not covered by that test.",
+  "method_basis": "Code rebuilt by lining up letters of the same legation in the same code with the ministry's decipherments (same volume). Under the 80% bar, so the text is given as decoded, not read. Words of No 38 attested by the treaty it sums up, and words of No 5 that need its own clear copy, are not counted.",
+  "key_evidence": "Held-out letter No 9: 0.898 of the letters agree, best of 2,000 shuffled tables 0.248 (verification/). Grade C, D and T values are not covered by that test.",
   "validation": {
    "date": "2026-12-25",
    "verdict": "not applicable",
@@ -240,10 +265,10 @@
    "key recovered",
    "catalogue correction"
   ],
-  "fraction_read": 0.589,
+  "fraction_read": 0.613,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "words_N38.tsv and words_N05.tsv, counted by decode.py: 460 of 777 and 75 of 130 words sure. Not counted: 179 words of No 38 attested by the treaty it sums up, and 127 probable ones.",
+  "fraction_read_source": "words_N38.tsv and words_N05.tsv, counted by decode.py: 477 of 777 and 66 of 108 words sure. Not counted: 166 words of No 38 attested by the treaty it sums up, 42 words of No 5 given by its own clear copy, and 102 probable ones.",
   "verification": [
    "matched control",
    "contemporary decipherment"
@@ -273,20 +298,15 @@
     "who": "minimumnz",
     "role": "identification",
     "date": "2026-12-26",
-    "note": "found the code clerk's clear copy of No 5 (inv. 204A, scan 0254), set it against the 201 groups and proposed 26 key values; with Claude",
+    "note": "Found the code clerk's clear copy of No 5 (inv. 204A, scan 0254), set it against the 201 groups and proposed 26 key values, 24 of them now in the key as proposed, 548 only as a proposal; 452' is recut and 969' stays empty; with Claude.",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4111"
    }
   ],
   "gaps": [
    {
-    "item": "No 38: 32 open and 106 probable words",
+    "item": "No 38: 32 open and 102 probable words",
     "blocker": "workable",
     "detail": "The treaty text is used up; more deciphered letters in this code would help."
-   },
-   {
-    "item": "No 5: 34 open and 21 probable words",
-    "blocker": "workable",
-    "detail": "The clear copy in inv. 204A gives these words (issue #4111); its values are not yet in key.tsv."
    }
   ],
   "texts": [
@@ -300,8 +320,8 @@
     "translation": "translation_N38.md",
     "state": "decoded, not read",
     "cipher_words": 777,
-    "holes": 317,
-    "read_share": 0.592,
+    "holes": 300,
+    "read_share": 0.613,
     "summary": "Extract of the treaty of commerce between the Kingdom of Italy and Bavaria: transit, export and import duties, monopolies, English goods, roads, secret articles."
    },
    {
@@ -313,10 +333,10 @@
     "reading": "reading_N05.md",
     "translation": "translation_N05.md",
     "state": "decoded, not read",
-    "cipher_words": 130,
-    "holes": 55,
-    "read_share": 0.576,
-    "summary": "The envoy was spoken to about an exchange and told of favourable dispositions; no instructions yet. Large gaps in the reading from the key; a clear copy in inv. 204A shows that the exchange is of orders of knighthood."
+    "cipher_words": 108,
+    "holes": 42,
+    "read_share": 0.611,
+    "summary": "The envoy was spoken to about an exchange of orders of knighthood and told of favourable dispositions; no instructions yet. The words that the key does not fix come from the code clerk's clear copy of the time."
    }
   ]
  }

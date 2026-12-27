@@ -217,3 +217,35 @@ A 5× nearest-neighbor raw-JPEG comparison (local crop sheet, not committed) of 
 - [ ] key-rebuild: Open under the `read in part, open avenues` tier (no Family K nomenclator key sheet located; check R5511/R5513 for `O = [b/h]` and shared code-groups).
 - [ ] retry: Open under the `read in part, open avenues` tier (pending sibling Family K key extension or nomenclator recovery).
 - [ ] archival-borgogna-copy: Consult *ASMi, Potenze Estere, Borgogna* directly to resolve *parlamento*/*parentato*, *iru?ela*/*Rudella*, `[90]`, and why L16–L20 are absent from Hinds's summary.
+
+
+## 26 Dec 2026: R5511 and R5513, draft word division from the rows (no image seen)
+
+State: both stay **decoded, not read**. Rows and key: Prabal Gupta (prabal-rje, PR #825); `AP AP` = p and *aliprandum* in R5511: Jakub Frąckiewicz (KubaFracek). Word division (chikchikchak) made by an AI agent (Claude Opus 5.6) from prabal-rje's rows (PR #825) only. The DECODE scans need a login ("Insufficient permissions" without one; the same message with an ordinary logged-in account, reported by the contributor, 26 Dec 2026), so no sign below has been compared with the ink. Files: `r5511_segments.txt`, `r5513_segments.txt`, `check_r5511_r5513.py` (every token must join back to the mechanical decode, row by row: 0 mismatches in 35 rows).
+
+| Letter | Tokens | Decode taken as it stands | Only `[b/h]` open | Reading changes the decode | No reading |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| R5511 | 260 | 107 (41.2%) | 16 | 47 | 90 |
+| R5513 | 216 | 52 (24.1%) | 4 | 32 | 128 |
+
+Only the third column is a strict count. Tokens are the draft's own divisions, and an unread sign (`?`) may hide more than one word, so the shares are provisional.
+
+**Control on the key.** Share of letters inside lexicon words of 5 letters or more (`lex_italian.txt`, 6,391 words): R5511 11.9%, R5513 11.3%; 200 random shuffles of the same key values give a mean of 0.4% and 0.2%, and at most 1.9% for either. The key is supported on each letter separately. This tests the key, not the proposed words.
+
+**R5511, what the draft shows.**
+- Closing formula, rows C16-C17: *[b/h]rugis die [...] per uestre [...] excelentie [...] fidelem ser[...] aliprandum*. The letter is from **Pietro Aliprandi, at Bruges**; the addressee is an "Excellency", by R5512 probably the Duke of Milan (inferred). The day is in the rows as `_ndeH_` and is not read.
+- C06-C08: *mandare nel ducato de [Gheler], doue la duchesa ha destenuto [...] el duca suo marito ... quelo suo figlolo ... del dito [...] duca suo padre ... per hauer quelo ducato*: the Guelders affair of R5512 and *CSP Milan* I no. 245.
+- C09: *scriueua che manda armata per [...]*. C16: *per li [...] de Medici e del [...] manda i quatro uaseli [?]*.
+- No letter calendared in *CSP Milan* I for 1472-1473 (nos. 234-254 read) matches it. *CSP* no. 244 (Bruges, 31 Dec 1472) has the Duke of Burgundy about to leave for Zeeland, and R5511 C02 has *in ielandia*; early 1473 is a lead, not a date.
+
+**R5513, what the draft shows.** Phrases only: *de ielandia cum grande* (C01); *[Francesi?] ano preso uno castelo del [signore?] de Merla* (C02; *CSP* no. 240 names "my lord of Marla" among Burgundy's captains); *concilio contra [...]* (C04); *me recomando a [...] signoria* and *altro che parole* (C14); *lo oratore* (C17). No signature seen.
+
+**On the open `O = [b/h]` question.** In the R5511 rows one label (AG) stands in *du[b]itandi*, *[B]rugis* and in *c[h]e*, *[h]auer*, *duc[h]esa*. This agrees with the homograph found on R5512, but AG also stands for *x* in *excelentie*, so the label is coarse and the image must decide.
+
+**Labels that merge or split shapes (check these first on the scans).**
+- R5511 AN: *s* in most places, *t* wanted in *quanto*, *ducato*, *marito*, *quatro*. AM: *m*, but *s* wanted in *uostra*, *u* in the closing word after *ser*. AG: *b/h* and *x*. AY: fits a separator or null before *et*, *per*, *pur*, but not everywhere.
+- R5513 AM: *o*, but *g* wanted in *grande* (5 times) and *signoria*. AK, AI: *i* in his key, unvalued in his frozen read; *u* or *z* wanted in places. AH, AT, AU: weak.
+
+### Transcription doubts (R5511, R5513)
+
+- All label groups listed just above - read: as in the rows; checked: decode only; full images refused to us on DECODE, so every proposed word stays a hole.

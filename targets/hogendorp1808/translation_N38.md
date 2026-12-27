@@ -5,7 +5,7 @@
 
 I have the honour {to send} Your Excellency an {extract} of the {principal} articles of the treaty of commerce {between} Italy and
 Bavaria, made {at} Milan on the second of January by the minister Prina and Baron de Montgelas. {Major} reasons prevent me from {entrusting}
-the {copy} to the {post}; [...] {send it} by the first safe {opportunity}. [They say?] it has just {been} ratified at {Bayonne}. It is very
+the {copy} to the post; [...] {send it} by the first safe {opportunity}. [They say?] it has just {been} ratified at {Bayonne}. It is very
 {advantageous} to Bavaria, which {proposes to conclude} others on the same {bases} with its other {neighbours}.
 
 [...] and goods passing from {one} of the {respective} states through the other to foreign parts, or from abroad through {one of
@@ -16,10 +16,10 @@ The export of grain from Italy to Bavaria shall be free on payment of half the e
 what exceeds the consumption of Tyrol, to be {fixed}. Bavaria has the {preference} over foreigners for the export of iron, zinc and
 calamine, copper from Italy, on {paying} half the established duties, and for [...] a {third} [...].
 
-The export of cattle, wood of every kind and charcoal to Italy {will be left} free on payment of a single duty {fixed} at one, two, three,
+The export of cattle, wood of every kind and charcoal to Italy {will be left} free on payment of a single duty fixed at one, two, three,
 seven and nine per cent of the value for {different} [...], one per cent and one and a half for cattle, according to kind. The yearly {import}
 of [...] is {granted}, also for the valley of the upper Inn, for Primiero, Pusteria, the valley of Ledro and the Giudicarie, on payment of the entry
-duties {fixed} by the Tyrol tariff of 1786.
+duties fixed by the Tyrol tariff of 1786.
 
 For goods for {consumption} and in transit half of the {accustomed} custody and storage duties will be paid in the two states. Every privilege of
 import, export or transit granted to a foreigner shall be made common to the {subjects} of both states. No exemption or reduction of duties

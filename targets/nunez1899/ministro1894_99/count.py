@@ -1,4 +1,4 @@
-"""Counts the bases in words.tsv, one line per telegram: T, N, W (tables), E (other ending), P (plain text), D (value not checked, counted as open), O (open), all."""
+"""Counts the bases in words.tsv, one line per telegram: T, N, W (tables), E (other ending), P (plain text), D (value not checked, counted as open; none left), O (open), all."""
 import collections, pathlib, sys
 f = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else pathlib.Path(__file__).with_name('words.tsv')
 c = collections.OrderedDict()

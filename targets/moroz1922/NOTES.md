@@ -31,7 +31,7 @@ The groups of nos. 300 and 227 are the same as in the catalogue's own transcript
 
 `python count_reading.py` counts whole words, and checks that each stands in the output of the key.
 
-- **No. 283**: Moroz has two motor sailing vessels that can enter all foreign ports of the Black Sea. If there are people to be taken across, and errands, he asks to be told; he will delay the departure. One letter is corrected (за[д]ержу: 92 for 32). `gromowoj` stands in clear inside the text and is not explained.
+- **No. 283**: Moroz has two motor sailing vessels that can enter all foreign ports of the Black Sea. If there are people to be taken across, and errands, he asks to be told; he will delay the departure. One letter is corrected (за[д]ержу: 92 for 32). `gromowoj` stands in clear inside the text and is not explained. The contributor looked at the three sheets again: it is written in Latin letters in the same place on all three (185200 gromowoj 220643; `gromow.j` on part 2 p. 21), in the same way as the stop word `toek`.
 - **No. 300**: on this day a person was sent through Sinop to Constantinople. The sense is clear, but the cipher clerk made many slips, and the same slips stand in all or most of the six copies: 23 for 33, 32 for 42, 30 for 38, 03 for 08, 40175 for 401745. щ (24, 51) stands twice for ч. The name Зевров and the letters тщв before it are doubtful: "тщ В. Зевров" (comrade V. Zevrov) or "тчк" (stop) and a name.
 - **No. 227**: "Let me know how to deal with our unit" can be read near the end. Before it stand "safely" and two numbers, probably 260 and 280, with letters lost in the reception.
 
@@ -63,4 +63,4 @@ None found. The catalogue search of 22 December 2026 found no reading; a web sea
 
 ## Credit
 
-Vincent Johansson (OrjanLax345), with Google Gemini, issue #4181 (MIT licence): transcription, key and reading. Daniel Bourdeau: catalogue entries 12174 and 12175. Edition, count and control in this folder: review with Claude. CAW-WBH: the scans, not licensed with this folder. No person has checked the reading, and the review did not compare the figures with the scans.
+Vincent Johansson (OrjanLax345), with Google Gemini, issue #4181 (MIT licence): transcription, key and reading. Daniel Bourdeau: catalogue entries 12174 and 12175. Johansson chose the target and looked over the results; Gemini did the transcription, the key and the scripts. Edition, count and control in this folder: review with Claude. CAW-WBH: the scans, not licensed with this folder. No person has checked the reading, and the review did not compare the figures with the scans.

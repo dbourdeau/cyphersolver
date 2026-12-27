@@ -66,7 +66,7 @@ The marks were matched on one half of the 122 values and tested on the other hal
 | two dots | ring `°` | 14 | 3 |
 | all | | 88 | 57 |
 
-- **Of the 31 values that differ**, 19 are the same word spelled or cut in another way (*wordt* / *word*, *zig* / *zich*, *vrede* / *vreede*, *hoog* / *hoo*). Twelve do not fit together (`vienna1808/shared_codes.tsv`). None is settled here.
+- **Of the 31 values that differ**, 19 are the same word spelled or cut in another way (*wordt* / *word*, *zig* / *zich*, *vrede* / *vreede*, *hoog* / *hoo*). Twelve do not fit together (`vienna1808/shared_codes.tsv`). Team CIARA then read every place of the 31 again with the values of v4 around it (PR #4303, `vienna1808/vanhaeften-differences.tsv`): 6 are the same word, in 12 v4 fits, in 8 the value of the issue fits better, 2 stand under a misread mark and 3 are open. Neither key is changed.
 - **Two dots is the weak row.** Its match rests on one value in the first half. The issue's only tilde value, 887 *eene*, is `887°` here, so tilde and two dots may be one mark. This was seen after the test.
 - **Three values of the issue, each seen once, may carry the wrong mark** (also seen after the test): cross 22 *meer* is `22"` here, two dots 88 *maar* is `88"`, two dots 640 *voor* is `640`. The images were not opened then; for 88 see below.
 - **Columns of 76 numbers.** The issue found that equal words stand multiples of 76 apart (5 of 9 pairs). In table v4 it is 36 of 248 pairs; the best of any length from 60 to 90 in 2,000 shuffled tables is 14.

@@ -17,13 +17,19 @@ LABEL = {'5519': 'Malmö, 4 July 1678 (R0003391 00008L, the copy headed "Copia")
          '5517': 'Malmö, 11 July 1678 (R0003391 00013R)',
          '5518': 'Malmö, 13 July 1678 (R0003391 00016L, doublet)'}
 
+# 26 Dec 2026, issue #4268 (JeetuSK0808): his key has 27 = t and 121 = c. The chancery's words (Christianstadh, knapt) and Bonde's
+# table (40 = st, 132 = p) give st and p.
+CORRECTED = {'27': 'st', '121': 'p'}
+
 
 def key():
     k = json.load(open(C / 'malmo_all4_keys.json', encoding='utf8'))['system2b_sperling_bonde']
+    k.update(CORRECTED)
     rows = sorted((int(c), v) for c, v in k.items())
     out = ['# Göran Sperling, Malmö, System 2B (July 1678): key by Viktor Kvant (issue #1568, Zenodo 10.5281/zenodo.25002800), '
            "Carl Bonde's Paris number table of 1674-1676 with its numbers lowered by 11-13; one number a letter, a few doubled letters.",
            '# Codes 189 and 207 (catalogue 5518) are not in the key. The figure 2000 is a plain number in the cipher.',
+           '# 27 = st (was t) and 121 = p (was c): corrected 26 Dec 2026 after issue #4268 (JeetuSK0808).',
            '# code\tvalue\tkind\tconfidence']
     out += [f'{c}\t{v}\t{"letter" if len(v) == 1 else "group"}\tsure' for c, v in rows]
     (H / 'key.tsv').write_text('\n'.join(out) + '\n', encoding='utf8')
@@ -92,6 +98,7 @@ def main():
                     w = re.sub(r'\{\+([^}]*)\}', r'[\1]', w)
                     w = re.sub(r'^\[(\d+)\]$', r'[?\1]', w)
                     w = w.replace('conser[v]era', 'cons[erv]era')   # the cipher gives consera: three letters wanting
+                    w = w.replace('aletädes', 'alestädes')   # 27 = st (CORRECTED)
                     out.append(w)
                     wi, used = wi + 1, 0
         assert wi == len(words), (doc, wi, len(words))

@@ -1,5 +1,7 @@
 # 2409n156: the Constable of Castile to the Duke of Villahermosa, 2 Jan 1675, Mss/2409 no. 156 (vol. 2 images 274 R-277 R), the duplicate of no. 144, read with key v9
 
+26 Dec 2026, later: the f with a bar across the stem is a sign of its own, i (key v9b, `verification/FBAR.md`); the words it gives are read here (`transcription/fbar_2026-12-26.tsv`).
+
 26 Dec 2026: codes 108 (S.M., the King) and 109 (S.M.Cesárea, the Emperor) are read with key v9a (`verification/key_v9a.tsv`: key v9 with those two values changed; see NOTES, "Follow-up of 26 Dec 2026"); every other word as judged with key v9.
 
 Strict count of 22 Dec 2026 (after the independent check): `scripts/judge.py` now aligns each letter as one stream, so every group of a judged line belongs to a word: a word whose group was dropped at a line edge is a hole, and a word broken across a line end is judged with the groups on both sides of it. The departure marks were set again by the judge (4 lines); the words of the reading are unchanged.
@@ -144,7 +146,7 @@ once per half.
 
 **275R l16** -se para la futura campana y si no
 
-**275R l17** lo fuere no habra sobre que [?: ca que]-
+**275R l17** lo fuere no habra sobre que cai-
 
 **275R l18** -ga la residencia de sus ope-
 
@@ -268,7 +270,7 @@ once per half.
 
 **277L l8** «a»[emend: sg_vbar = not in key 17 = a in key v9; a by sense] todas estas racones creo la[?: a group lost]
 
-**277L l9** tendra V.E. [?: mu que] presentes [?: po ro, a group lost]
+**277L l9** tendra V.E. mui presentes [?: po ro, a group lost]
 
 **277L l10** [?: es t ra] amistad y el de[?: ed or ex]o de lo[?: a group lost]
 
@@ -292,7 +294,7 @@ once per half.
 
 **277L l20** Pedro de Oreytia si[?: a group lost]
 
-**277L l21** [?: que en do] mi exemplar pu-
+**277L l21** [?: i en do, the end of a word begun in the lost group] mi exemplar pu-
 
 **277L l22** -[?: de s] desde ahi consulte la
 

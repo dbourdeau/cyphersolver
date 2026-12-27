@@ -1,6 +1,6 @@
 # aragon1676: Cardinal Pascual de Aragón to his brother Pedro de Aragón (BNE Mss/2043), system S1, p. 0496
 
-Status: read in part (Brice Dudout, 5 Nov 2026; 82 of 95 words = 86% without restorations; key partial by our protocol, 0.742 on a single held-out page; the page carries a contemporary margin decipherment).
+Status: read in part (two rounds. 26 Dec 2026, Carlos Ortega: a fuller key, 0.989 on a page set aside, and four papers of ff. 28-52, 836 of 901 words = 92.8%; see "Four papers of about 1675". 5 Nov 2026, Brice Dudout, p. 0496; 82 of 95 words = 86% without restorations; key partial by our protocol, 0.742 on a single held-out page; the page carries a contemporary margin decipherment).
 
 Contributed by Brice Dudout (Europe chiffrée), with Claude Opus 5.5 agents. Not in the catalogue; first reported in issue #254
 (new lead "BNE Mss/2043"). No DECODE record found, nothing at Cryptiana (Tomokiyo), no edition found.
@@ -36,7 +36,7 @@ of the same volume (the margins of views 0138-0139 and 0484-0485, and ten letter
 "Descifrado" gathering), and frozen by SHA-256 before p. 0496 was opened. **It is partial by our protocol**: it clears the
 shuffled-key controls by the required margin but stays under our absolute threshold of 0.85.
 
-Sign readings settled by Brice Dudout on blind shape plates (he chose the shape seen, without values or words shown):
+Sign readings settled by Brice Dudout on blind shape plates (the shape seen was chosen, without values or words shown):
 the three forms of the 6/10/20 family (crozier 20 = c, compact 10 = i, round 6 = p); the "U"-shaped tracing,
 first transcribed as two signs 24b and 31b, is one sign and the same as the existing **21** (= pa); one occurrence on
 view 0344 left, line 3, is **28** (= si). Ligature rules: "lo" = 10 (1 tied to 0), "2)" = 22; tied numbers are not one sign.
@@ -76,6 +76,34 @@ Gist: on the suspension of arms by which "lo de Sicilia" would be put in the Pop
 orders to Your Excellency "as they stand" at Melgar; what is clear is Medellín; the writer fears Medina, kept "in this
 state" by discontent, and the conferences of Oropesa; Valencia (or Valenzuela) is "still very entrenched".
 
+## Four papers of about 1675, and a fuller key (26 Dec 2026)
+
+Contributed by Carlos Ortega (coforfe) with Claude Code, issue #4270, CC BY 4.0 (https://github.com/coforfe/cartas-aragon-1675).
+
+Four papers wholly in cipher: ff. 28r-v and 52r-v, Cardinal Aragón to the Count of Medellín; ff. 30r-31v and 50r-51v, Medellín to the cardinal. 164 lines, 2,604 signs. Issue #254 had listed ff. 28, 50 and 52 as papers with no decipherment. They have one: clear copies of the time stand on ff. 29r, 32r-v, 48r and 49r. The contributor found them after reading the cipher.
+
+| paper | folios | clear copy | words from the key alone | agreement with the copy |
+|---|---|---|---|---|
+| 1 | 28r-v | 29r | 148 of 155 (95.5%) | 0.97 |
+| 2 | 30r-31v | 32r-v | 300 of 326 (92.0%) | 0.96 |
+| 3 | 50r-51v | 48r | 243 of 263 (92.4%) | 0.95 |
+| 4 | 52r-v | 49r | 145 of 157 (92.4%) | 0.96 |
+
+A word completed from the clear copy, put right, or read with the second value of `cu` is a hole in this count.
+
+- **Key** (`medellin_key.tsv`): made from one letter with its margin decipherment (image 138, ff. 135v-136r). About 45 values of this folder had been seen before, so it is not fully independent.
+- **Test**: image 139 (`medellin_test_139.tsv`, 248 signs), set aside. The review repeated it: 0.989 agreement with the margin; best of 200 shuffled tables 0.325.
+- **Same system as `key.tsv`, other names for the signs.** 13 there is 19 here (*e*), 22 is 27 (*se*), 25 is 45 (*que*), `x` is `oo`, `ø` is `o-`, `ue` is `cu`, `)` is 7, `ga ge gi` is `ya ye yi` (*la le li*), `pa pe pi pu` is `ga ge gi gu` (*na ne ni nu*). The pairs are matched by value. In this hand the 7 looks like ")" and the 4 has a stroke at its foot, so 27, 37 and 24, 34 are easily misread (contributor). New here: 13 *b/v*, 22 *pe*, 25 *pu*, 9 *m*, 278 *V.Em.*, `ga~ go~` *ña ño*, `xe` cancels the sign before it.
+- **Where the cipher differs from the copy** the contributor prefers the cipher (inferred): "[ni] él a mí" (left out in the copy), "el público" (copy "pueblo"), "Los demás nonbrados" (copy "no haura dos"), "de Flandes paradas" (copy "para").
+- Not checked: the signs against the scan. No person has checked the signs or the reading.
+
+Files: `medellin_transcription.txt`, `medellin_key.tsv`, `medellin_decode.py`, `medellin_decryption.txt`, `medellin_reading.md`, `medellin_translation.md`, `medellin_clear_copies.txt`, `medellin_test_139.tsv`.
+
+## Transcription doubts (ff. 28-52)
+
+- three lines of f. 50v - read: after the clear copy was seen (a bad crop had left them out); checked: image, decode (by the contributor)
+- one sign on f. 30r and one on f. 31v - read: corrected after the clear copy was seen; checked: image, decode (by the contributor)
+
 ## Declared deviations
 
 - **Two executions** of the measurement on p. 0496, as above; the first is kept.
@@ -97,6 +125,8 @@ state" by discontent, and the conferences of Oropesa; Valencia (or Valenzuela) i
 - 3 illegible signs and 7 doubtful signs given as A|B in the transcription (pale ink, crossing interlinear writing) - blocker: illegible; a second reader or a better image would settle them
 - start of the right-page margin lines, caught in the binding ("mel ar", "tado", "me as", "contentar e", "el iene") - blocker: needs-physical-access; only the cut margin is on the scan
 - no held-out page with a clear is left to test the key again (every margined page chosen has been used once) - blocker: no-key-material; a new test needs another page with a contemporary decipherment
+- ff. 28-52: 65 of 901 words with letters in the fold or slips - blocker: needs-physical-access; the clear copies give the words, the signs need a photograph with the volume opened wider
+- *ferrión* (f. 51v) - blocker: open-codes; clear in cipher and copy, meaning not known
 
 Not gaps of this reading (scope): the interlinear clear on the right page was not read and was not used, so that the held-out
 test stayed clean (declared deviation above); it is not part of this reading. The other S1 pieces of the volume (about 90-110,
@@ -110,4 +140,5 @@ Oropesa and Valencia/Valenzuela are not established here; the content points to 
 - [x] known-keys: no key for S1 was known beforehand; the keys CLE_FIGEE, C02, C03, C04, C06 and C08c were all built here, in that order, and only C08c was frozen for this page
 - [x] print: web searches 4-5 Nov 2026 found no edition or study of these letters; nothing at Cryptiana (Tomokiyo); no DECODE record; Maura (Vida y reinado de Carlos II) and studies of Valenzuela and Juan Jose, which may quote the cardinal's letters in clear, were not opened
 - [x] key-rebuild: CLE_C08c learned by EM alignment on 14 cipher/clear pairs, with the 6/10/20, 21/24/31 and 28 sign shapes settled on blind shape plates by Brice Dudout, then frozen by SHA-256 before p. 0496 was opened
+- [x] key-rebuild, 26 Dec 2026: fuller key from ff. 135v-136r (0.989 on ff. 136v-137r); p. 0496 has not been transcribed again with it
 - [n/a] retry: not recorded in these notes; the key was frozen by protocol before p. 0496 was opened and the notes record no second decode of the unread stretches with an extended key

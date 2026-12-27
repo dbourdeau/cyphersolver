@@ -23,7 +23,7 @@ We found no printed text of this telegram: not in the China section of FRUS 1900
 - group 33, letter 3 - read: K, the key wants M (answer); checked: decode (image not seen by the project)
 
 ## Remaining gaps
-- the three letters above - blocker: workable. They need the image; the slip may be the clerk's.
+- the three letters above - blocker: workable. George Lasry's note 5 on his page gives them as they stand in the cipher (L for T, U for V, C for E), so they are not gaps of the transcription. We have not seen the form (PAAA, RZ 201/18497), so whose slip it is stays open.
 
 ## Open avenues
 1. Check the three letters on the image.

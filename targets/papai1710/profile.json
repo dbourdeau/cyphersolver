@@ -36,17 +36,17 @@
  ],
  "system": {
   "types": [
-   "undetermined"
+   "monoalphabetic"
   ],
-  "summary": "A graphic-sign alphabet of perhaps 25 signs (d-like, pi, m-like, q, division sign, =, '11', with colons and dot clusters) in six short passages inside a clear Hungarian letter.",
+  "summary": "The graphic-sign alphabet of Thaly's printed table T.Rak.100, one sign for each letter (single, double and triple loops for t, u, x; dot clusters for s, o, v), in six short passages inside a clear Hungarian letter.",
   "symbol_kind": "symbols",
   "distinct_symbols": 15,
   "diacritics": {
-   "used": "unknown",
-   "note": "dots above and below the bars may be vowel marks; collapsed into one token in the transcription"
+   "used": true,
+   "note": "dot clusters are letters (two = s, three = o, four = v, round a bar = g); our transcription puts them in one token"
   },
   "homophones": {
-   "used": "unknown"
+   "used": false
   },
   "nomenclator": {
    "present": "unknown"
@@ -54,10 +54,10 @@
   "nulls": {
    "present": "unknown"
   },
-  "key_order": "unknown",
+  "key_order": "random",
   "word_division": "unknown",
   "doubled_letters": "unknown",
-  "sibling_key": "none: R580/R581/R452 (Papai's numeric envoy key) carry no graphic alphabet; the corner sign line on R581 is cipher, not an alphabet",
+  "sibling_key": "T.Rak.100 (Thaly 1875), targets/rakoczi1704b/trak100_table.tsv",
   "notes": "distinct_symbols = 14 sign types plus the dot-cluster token in R731_signs.txt. Not the numeric R580 nomenclator of papai1706."
  },
  "conditions": {
@@ -68,19 +68,23 @@
    "used": false
   },
   "inputs": [
-   "images"
+   "images",
+   "transcription",
+   "published key",
+   "cleartext context"
   ],
-  "attack": "ciphertext-only",
-  "human_role": "Posed the target; supplied the DECODE session cookie earlier.",
+  "attack": "published key",
+  "human_role": "Posed the target; supplied the DECODE session cookie earlier. Andrew Sabo directed the work that matched the key (issue #4216). No person who reads Hungarian has checked the words.",
   "tools": [
    "solve731.py (swap annealing, 4-gram model of Papai's deciphered letters)"
   ],
   "models": [
-   "claude-opus-5"
+   "claude-opus-5",
+   "Claude Opus and Claude Fable 5.2, run by Andrew Sabo"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-09-21",
-  "last_date": "2026-09-21"
+  "last_date": "2026-12-26"
  },
  "solution": [
   {
@@ -133,28 +137,110 @@
    "kind": "verification",
    "what": "Entry split on 14 Oct 2026 under the one-key rule (George Lasry, 14 Oct 2026) from papai1706, which had joined Papai's eleven numeric letters in the envoy key R580/R581 with R731 (6 Mar 1710), whose passages are in a separate graphic-sign alphabet. This profile keeps R731 only.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Andrew Sabo with Claude (issue #4216): the sign descriptions of R731_signs.txt are those of Thaly's table T.Rak.100; its values give Rakoczi fejedelem embere at once.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "Letters set under 204 of 371 signs, about ten phrases; merged sign codes were settled by the Hungarian.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "key matching"
+   ],
+   "what": "Maintainers' review: 189 signs agree with the table (5,000 shuffled tables: mean 20, best 109). First block compared with the image: signs that the transcription merged are distinct there. The z of line P1a-3 belongs to the clear word az.",
+   "result": "partial"
   }
  ],
  "outcome": {
-  "method": "not solved",
-  "method_basis": "A control-validated swap-annealing solver with a 4-gram model of Papai's own Hungarian recovers a same-length control exactly but finds no Hungarian on R731 under any reading of the tentative transcription; the sign segmentation and dot patterns cannot be fixed from the camera images.",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The signs are those of Kalman Thaly's printed table T.Rak.100 (1875), made for the letters of Rakoczi and Bercsenyi; the match with this letter is new.",
   "contribution": [
-   "transcription"
+   "transcription",
+   "decipherment with ambiguous key"
   ],
   "class": "not read",
-  "key": "none",
+  "key": "partial",
   "fraction_read": 0,
   "fraction_read_method": "measured",
-  "fraction_read_source": "No sign of R731_signs.txt is claimed as read.",
-  "verification": [],
-  "notes": "Attempted, closed unread 21 Sept 2026. Needs better images (the 2448-px camera images do not settle segmentation and dots) or the sign alphabet. Split 14 Oct 2026 from papai1706.",
+  "fraction_read_source": "No word is counted as read while the transcription merges signs of the table. 189 of 371 signs (51%) have a letter that the table allows (python decode.py --check).",
+  "verification": [
+   "key confirms",
+   "matched control"
+  ],
+  "notes": "In progress: needs a new transcription from the images with the table beside it. Split 14 Oct 2026 from papai1706.",
   "gaps": [
    {
-    "item": "R731 (6 Mar 1710, Belgrade), six graphic-sign passages, ~330 signs",
-    "blocker": "illegible",
-    "detail": "tentative transcription R731_signs.txt; sign segmentation and dot counts not fixable from 2448-px camera images; validated solver finds no Hungarian; needs better images or the sign alphabet"
+    "item": "all six passages: 182 signs without a sure letter",
+    "blocker": "workable",
+    "detail": "new transcription from the images with trak100_table.tsv beside it"
+   },
+   {
+    "item": "check of the Hungarian",
+    "blocker": "workable",
+    "detail": "by a reader of Hungarian, after the new transcription"
    }
   ],
-  "credits": []
+  "credits": [
+   {
+    "who": "sabo",
+    "role": "identification",
+    "note": "Match of the signs with T.Rak.100, partial decipherment and translation, with Claude; CC BY 4.0.",
+    "date": "2026-12-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4216"
+   },
+   {
+    "who": "johansson",
+    "role": "key or decipherment used",
+    "note": "Table T.Rak.100 (Thaly 1875) as tabled in targets/rakoczi1704b.",
+    "date": "2026-12-26"
+   }
+  ],
+  "fraction_read_unit": "words",
+  "provenance": "mixed",
+  "validation": {
+   "date": "2026-12-26",
+   "file": "R731_signs.txt",
+   "tokens": 371,
+   "types": 15,
+   "tokens_per_type": 24.73,
+   "verdict": "weak",
+   "notes": "189 signs agree with the table, 109 at best with shuffled tables; but the letters allowed for merged codes were settled partly from the text."
+  },
+  "texts": [
+   {
+    "doc": "R731",
+    "label": "Six sign passages of the letter of 6 March 1710",
+    "transcription": "R731_signs.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "hu",
+    "state": "decoded, not read",
+    "cipher_markup": "⟦⟧",
+    "note": "189 of 371 signs have a letter that the table allows; no sentence is complete."
+   }
+  ],
+  "key_file": [
+   "key_match.tsv",
+   "../rakoczi1704b/trak100_table.tsv"
+  ],
+  "key_evidence": "The shapes agree with a printed table, and the first block was compared with the image."
  }
 }

@@ -1,7 +1,7 @@
 # Every code word of the telegrams, with its value. basis: T = in the tables of 1899, 1900 or 1910 (key.tsv, key_frozen.tsv, camacho1900/, zamacona1910/);
-# N = in the values of May-June 1899 (may_june1899/values.tsv) or of 1902 (research/hunt_2026-12-23/mexico5/camacho_1902_values.tsv); W = in the values of 1899-1909 (camacho1902_09/values.tsv);
+# N = in the values of May-June 1899 (may_june1899/values.tsv) or of 1902 (research/hunt_2026-12-23/mexico5/camacho_1902_values.tsv); W = in the values of 1899-1909 (camacho1902_09/values.tsv), or in a telegram of 1896-1908 with its plain text named by Charlie Dalton (issue #4128) and seen in the review;
 # E = another ending or spelling of a word with a value; P = the plain text of the same telegram, or a letter about it, seen in the review;
-# D = value of Charlie Dalton (issue #4128) whose source scan was not seen in the review: counted as open; O = open.
+# O = open. The 13 words marked D until 26 December 2026 now have a source: both scans of each were opened in the review.
 catalogue	n	code	value	basis	source
 11423	1	ormesi	noticia	T	zamacona1910
 11423	2	ladró		O	
@@ -24,7 +24,7 @@ catalogue	n	code	value	basis	source
 11425	4	quejido	personal	T	zamacona1910
 11425	5	olvidó	negó	E	ending of olvidando
 11425	6	enjulio	desde	T	zamacona1910
-11425	7	descendant	24 febrero	D	#4128
+11425	7	descendant	24 febrero	W	#4128; 2a.1908.16.2.0052 / .0053
 11425	8	vina	toda	N	may_june1899 (9880 (gloss))
 11425	9	dictador	con	T	key_frozen.t
 11425	10	infamas	ideas	W	1902.8.81
@@ -56,9 +56,9 @@ catalogue	n	code	value	basis	source
 11427	16	catarros	aduanas	E	ending of catarro
 11428	1	segregué	recibí	T	zamacona1910
 11428	2	roncos	proyectos	E	ending of roncon
-11428	3	horambre	fuerza	D	#4128
+11428	3	horambre	fuerza	W	#4128; 2a.1902.8.103.0003 / 104.0001
 11428	4	monjiles	máquinas	P	letter 1a.1883.10.2475
-11428	5	entupo	desisto	D	#4128
+11428	5	entupo	desisto	W	#4128; 1a.1883.10.2502.0001
 11428	6	recreo	por	T	zamacona1910
 11428	7	dictar	conseguir	T	zamacona1910
 11428	8	vino	todo	E	ending of vina
@@ -76,7 +76,7 @@ catalogue	n	code	value	basis	source
 11429	1	injustice	dígame Ud. por esta vía	W	1902.8.49, 134; 1904.14.53
 11429	2	pasillo	ochenta mil	P	letter 1a.1883.10.2475
 11429	3	rafas	pesos	T	zamacona1910
-11429	4	faultless	bonos del Ferrocarril de Monterrey de mil pesos	D	#4128
+11429	4	faultless	bonos del Ferrocarril de Monterrey de mil pesos	W	#4128; 2a.1900.8.17347.0001 / .0002
 11429	5	faldeado		O	
 11430	1	abrego	Ud.	T	key_frozen.t
 11430	2	rematante	presentación	T	zamacona1910
@@ -86,9 +86,9 @@ catalogue	n	code	value	basis	source
 11431	1	revenido	pronto	E	ending of revenida
 11431	2	victima	texto	W	1904.14.75, 85, 89
 11431	3	inutiles	impuestos	W	1904.14.79
-11431	4	ganadero	especialmente	D	#4128
+11431	4	ganadero	especialmente	W	#4128; 2a.1907.13.19.0044 / .0045
 11431	5	sabio	que	T	key_frozen.t
-11431	6	diptongos	construcciones	D	#4128
+11431	6	diptongos	construcciones	W	#4128; 2a.1907.13.19.0014 / .0015
 11431	7	faenas		O	
 11432	1	rebuja	puede	T	zamacona1910
 11432	2	impulsar	hacer	T	camacho1900
@@ -113,7 +113,7 @@ catalogue	n	code	value	basis	source
 11433	1	injustice	dígame Ud. por esta vía	W	1902.8.49, 134; 1904.14.53
 11433	2	recreo	por	T	zamacona1910
 11433	3	sabio	que	T	key_frozen.t
-11433	4	acacia	vapor	D	#4128
+11433	4	acacia	vapor	W	#4128; 1a.1883.10.2509.0001
 11433	5	temblaron	salieron	E	ending of temblara
 11434	1	segregue	recibí	T	zamacona1910
 11434	2	handcuff	su carta de	P	1a.1883.10.2504
@@ -159,7 +159,7 @@ catalogue	n	code	value	basis	source
 11435	24	traje	sólo	W	1902.8.89
 11435	25	crimenes	Bonos	T	key_frozen.t
 11435	26	harvest	5%	T	zamacona1910
-11435	27	excavan	disfrutan	D	#4128
+11435	27	excavan	disfrutan	E	#4128; excaven 1a.1883.38.9919.0001
 11435	28	mostrenco	mayor	T	key_frozen.t
 11435	29	ratón	plazo	T	camacho1900
 11435	30	hartó	fijó	E	ending of hartar
@@ -172,7 +172,7 @@ catalogue	n	code	value	basis	source
 11435	37	tabardillo	resultado	W	1902.8.118, 130
 11435	38	sabio	que	T	key_frozen.t
 11435	39	ejerza	dé	E	ending of ejercer
-11435	40	discurso	contestación	D	#4128
+11435	40	discurso	contestación	W	#4128; 2a.1901.11.23892.0001 / .0002
 11436	1	ejerzo	doy	E	ending of ejercer
 11436	2	picante	orden	T	zamacona1910
 11436	3	pleno	para	T	key_frozen.t
@@ -204,15 +204,15 @@ catalogue	n	code	value	basis	source
 11438	6	humbleness		O	
 11438	7	mega	lista	E	mego 1904.14.81
 11438	8	carlock	de los	W	1a.1883.13.3146
-11438	9	hablados	favorecidos	D	#4128
+11438	9	hablados	favorecidos	E	#4128; hablan 2a.1902.8.114.0006 / 115.0002
 11439	1	remero	Presidente	T	key_frozen.t
 11439	2	callo	acordó	E	callase 1904.14.53
 11439	3	oraculo	nombramiento	E	oraculos 1a.1883.13.3146
 11439	4	abrego	Ud.	T	key_frozen.t
-11439	5	empajados	delegados	D	#4128
+11439	5	empajados	delegados	W	#4128; 2a.1901.11.24028.0001 / .0005
 11439	6	henchir	firmar	T	camacho1900
 11439	7	crimenes	Bonos	T	key_frozen.t
-11439	8	copaiba	y de	D	#4128
+11439	8	copaiba	y de	W	#4128; 2a.1902.8.103.0003 / 104.0001
 11439	9	filiados	empleados	T	zamacona1910
 11439	10	impulsar	hacer	T	camacho1900
 11439	11	dimanar	constar	E	ending of dimana
@@ -234,7 +234,7 @@ catalogue	n	code	value	basis	source
 11439	27	inheritor		O	
 11439	28	formarse	entenderse	E	formar 1904.14.92
 11439	29	campfight	con el	N	camacho_1902_values
-11439	30	sonroseo	remesa	D	#4128
+11439	30	sonroseo	remesa	W	#4128; 2a.1900.8.17292.0001 / 17292.1.0001
 11439	31	villanos	Titulos	T	key_frozen.t
 11439	32	vino	todo	E	ending of vina
 11439	33	crimenes	Bonos	T	key_frozen.t

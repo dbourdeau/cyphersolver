@@ -26,6 +26,8 @@ The maintainers compared the five places and the glosses for 668, 95, 192, 699 a
 
 None in these places. In the same letters 86 on p. 242 ("calling often ... on him" is expected) has no gloss; it is not part of the count - blocker: no-key-material.
 
+The contributor looked further on 26 December 2026 and found no meaning. The printings of 1819, 1827 and 1857 leave 86 bare too. The names with a word in print run in alphabetical order (95 Ambassador, 99 Bishop, 121 Council, 142 Dutch ...), so 86 may be a name or title in A, if the list begins there. That is a place in the list and not a reading. Two manuscripts in the British Library may settle it, both not seen: Add MS 78192 (the letters, by the catalogue partly in cipher and deciphered) and Add MS 78204, ff. 142-161 (ten keys of Browne).
+
 ## Escalation
 
 Not needed: read. The rest of this cipher in the volume was not worked through by the maintainers.

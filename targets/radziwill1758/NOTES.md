@@ -1,13 +1,13 @@
 # Michał Kazimierz Radziwiłł to Beck, Branicki's secretary, 1758: two letters in the cipher of branicki1757
 
-Status: read in part (read with a known key). Text B is at 453 of 477 cipher words (0.9497), just under the bar of 95%. **Who came first:**
+Status: read in part (read with a known key). Text B is at 454 of 477 cipher words (0.952), or 453 (0.9497) if the odd *dépineuses* is taken out ("The bar" below), so it stands right at the bar of 95%. **Who came first:**
 - The key is Prabal Gupta's. His target `branicki1757` (AGAD fonds 338) found it from letter 446. It is used here unchanged, with one value added.
 - Text A has a period decipherment (the "Traduction du Chiffre" on leaf 16), made in the office of the man it was sent to.
 - Text B has no decipherment beside it. Nothing here is a solution from the ciphertext alone.
 
 | text | leaf | count | image only |
 |---|---|---|---|
-| **B** | 17-19 | **453 of 477 (0.9497)** | 408 of 477 (0.855) |
+| **B** | 17-19 | **454 of 477 (0.952)** | 408 of 477 (0.855) |
 | A | 14 | 60 of 66 (0.909) | 60 of 66 |
 
 Text A is counted apart, because its plaintext survives in the Traduction.
@@ -17,9 +17,13 @@ Text A is counted apart, because its plaintext survives in the Traduction.
 - the key is independent of the passage (it is Gupta's, from other letters);
 - only one of those shapes gives a word that fits the sentence.
 
-A second reader re-read, blind, every group of B that the first reader was unsure of, and froze its shapes before decoding (hashed). An agent that had built none of the reading then checked each candidate group against those frozen shapes:
-- **45 groups meet all three conditions** and count (`shortlist` in `B_words.tsv`, listed in `B_two_way.tsv`).
-- **Two words were taken out of the count in the review of PR #4146** (it was 455): item 88 (*aux*), because the blind reader called the place unreadable, and *les* before *expressément* (p3.05 `eld`), because it is no French in its sentence; the sense wants *très* (`fcld`). A look at the image can settle both.
+A second reader re-read, blind, every group of B that the first reader was unsure of, and froze its shapes before decoding (hashed). An agent that had built none of the reading then checked each candidate group against those frozen shapes (45 of the 46 below; *très* came later, from the new look):
+- **46 groups meet all three conditions** and count (`shortlist` in `B_words.tsv`, listed in `B_two_way.tsv`).
+- **Two words were taken out of the count in the review of PR #4146** (it was 455): item 88 (*aux*), because the blind reader called the place unreadable, and *les* before *expressément* (p3.05 `eld`), because it is no French in its sentence; the sense wants *très* (`fcld`).
+- **Both places were looked at again on 26 Dec 2026**, on the full-size scan (2705 x 3635 pixels) at nine times enlargement. A new reader, given only the crops and no key, language or expected word, wrote down the shapes first (`verification/LOOK_p3.05.md`):
+  - `eld` is **`fcld`, *très***. The first copy had missed the f: it has its hook, crossbar and long tail, and the tail of an f in the line above runs through it. The second sign is c (e, less likely, gives `feld`, no word). Counted, so 454.
+  - Item 88 is h, then b or o, then k or h, with nothing below the line. *Aux* needs p, which has a long tail in every example compared. No shape allowed gives a word, so it stays a hole; `B_transcription.txt` now has `hbk`.
+- **The bar.** Brice Dudout asked in the same review whether p1.05 `slumolpdld`, "des affaires *dépineuses*", should count. Every sign is clear and the key gives those letters; the writer seems to have put *d'épineuses* or a wrong *d* before *épineuses*. By the rule used here for other slips (*d[e] penser*) a wrong *d* would make it a hole. It is counted because the key gives the whole word from clear signs, and the 453 of the review included it. Without it B is 453 (0.9497), under the bar. The state is therefore left at "read in part".
 - **Items 2 and 48 fail and are holes.** For item 2 the frozen shape `ramfttcl` gives *chitffre*. For item 48 no n is visible after the R (*cmpagnies*).
 
 The **image-only figure, 408**, counts only groups whose every sign is clear on the image. The context test below (471) is a separate figure; its words count only where they meet the same three conditions.
@@ -61,24 +65,25 @@ Both letters are from "Duc de Radziwiłł Pal. de Vil. grand gén. de Lit.": Pri
 - **Text B, first reading.** The same reader transcribed it. B is in a second, smaller hand. The reader marked 99 groups in which a sign could not be settled at that resolution.
 - **Text B, blind second reading.** A second Claude Opus 5.5 agent, which had not seen the first reader's choices, got the text with those 99 groups masked. It transcribed each sign by sign on the full-size scans, enlarging up to 7 times, before decoding, and listed every alternative the image allows. It also re-read six unmasked lines as a control; all six agree sign for sign.
   - It corrected three places that the first reader had not marked: "défendent", "brûler" and "intenter".
-  - Its signs are the ones in `B_transcription.txt`.
+  - Its signs are the ones in `B_transcription.txt`, except p3.05 `fcld` and `hbk`, which come from the new look.
   - Of the 99 groups: 44 settled with every sign clear, 52 settled with an alternative the image allows, and 3 unreadable.
 - **Count.** `count.py` checks `A_words.tsv` and `B_words.tsv` against the transcriptions and key and prints both figures. `replay.py` is the adapter for `docs/_replay.py`; the result is "reproduces (every difference marked)".
 
 ## Transcription doubts
 - Text A, places `dlfc·l`, `sih`, `cldpefl cnmlof`, `loclmhmeem`, `kmbel` (leaf 14) - read: as in `A_words.tsv`; checked: image, decode, transcription; settled on the full-size scan at 2.5 times before decoding; the period decipherment confirms every word.
-- 99 groups of text B that the first reader could not settle (leaves 17-19) - read: as in `B_words.tsv`; checked: image, decode, transcription; transcribed again, blind, by the second reader from the enlarged scans (no overlay), every shape the image allows written down before decoding (frozen and hashed; that list is not in this folder). 44 settled with every sign clear.
-- 45 of those groups (text B) - read: marked `shortlist` in `B_words.tsv`, listed in `B_two_way.tsv`; checked: image, decode, transcription; exactly one frozen shape gives a fitting word under the independent key. The kinds of doubt: c/e, h/k, d/s/o, q/g/z, the capitals I/J/P/T/F, and minim counts (ii/u, ni/m).
-- 8 two-way groups that fail the rule (text B, items 2, 48, 88, 16, 21, 32, 38, 44) - read: open, not counted; checked: image, decode, transcription; for the last five no frozen shape gives a fitting word.
+- 99 groups of text B that the first reader could not settle (leaves 17-19) - read: as in `B_words.tsv`; checked: image, decode, transcription; transcribed again, blind, by the second reader from the enlarged scans (no overlay), every shape the image allows written down before decoding (frozen and hashed: `verification/CHECK.tsv`). 44 settled with every sign clear.
+- 45 of those groups and p3.05 `fcld` (text B) - read: marked `shortlist` in `B_words.tsv`, listed in `B_two_way.tsv`; checked: image, decode, transcription; exactly one frozen shape gives a fitting word under the independent key. The kinds of doubt: c/e, h/k, d/s/o, q/g/z, the capitals I/J/P/T/F, and minim counts (ii/u, ni/m).
+- 7 two-way groups that fail the rule (text B, items 2, 48, 16, 21, 32, 38, 44) - read: open, not counted; checked: image, decode, transcription; for the last five no frozen shape gives a fitting word.
 - 2 unreadable groups (text B, items 24 and 89) - read: open, not counted; checked: image, decode, transcription; blotted.
+- hbk or hok (text B, item 88, p3.05) - read: open (*aux* by the sense only); checked: image, decode, transcription; looked at twice, both times blind; three tails from the line above cross it.
 
-The rule check is not part of this folder. Its result is in `B_words.tsv` and `B_two_way.tsv`.
+The blind reader's sheet, its list of shapes for all 99 groups and the rule check are in `verification/`; the result is in `B_words.tsv` and `B_two_way.tsv`.
 
 ## Context test (separate from the count)
 After the counts were fixed, every doubtful place in B was tried with each reading the image allows, in the sentence, and against the same words in A and in the published branicki1757 letters. Two of the gaps match spellings used there: letter 1399 spells *fermeté* `tlcilfl` and *assembler* `hddliqelc`.
 - Ten of the 13 groups unsettled on the image and the slip in *atti[r]er* are settled by context: ma reconnoissance, réciprocité, fermeté, aide, toute, assembler, Monsieur, écartade, aux, and *suivrois*. *Suivrois* is now read by the key itself, once the run-on group is joined.
 - So are codes 382 and 384 (Grand Général) and 334 (Excellence).
-- With context (now also *ferés*, *réassomption* and *défendent*), B gives 471 of 477; the six open places are unchanged. This figure is not the count. Of the context words, only *ma reconnoissance* (item 12) meets the three conditions and is counted; *suivrois* (item 84) counts as one of the 45. The reading shows these words in [ ] and the translation in ( ).
+- With context (now also *ferés*, *réassomption* and *défendent*), B gives 471 of 477; the six open places are unchanged. This figure is not the count. Of the context words, only *ma reconnoissance* (item 12) meets the three conditions and is counted; *suivrois* (item 84) counts as one of the 46. The reading shows these words in [ ] and the translation in ( ).
 
 ## Writer's slips
 - Text A: "a [t] agi"; "cha[r]ger"; "d[e] ma"; "inflexi[b]le" (b written for q, a swap inside one pair of the key); "d[e] penser".
@@ -91,7 +96,7 @@ After the counts were fixed, every doubtful place in B was tried with each readi
 - Item 36, "et que ___ des avis" (`dhm`; the sense wants j'ai, `mhm`) - blocker: illegible; a stroke from the line above crosses the first sign; a look at the original at AGAD.
 - Item 74, "ne m'y ___ contre mon gré" (`eofchmcl`; neither entraîne nor contraigne fits) - blocker: illegible; as written; a second text in this hand.
 - Item 89, "et d'___ à la fonction de maréchal" (signs 4-6 blotted) - blocker: illegible; a look at the original at AGAD.
-- 15 holes settled by context only (items 2, 16, 21, 24, 32, 38, 42, 44, 48, 75, 81 and 88, *très*, *défendent*, *attirer*) - blocker: illegible; as written, or the writer's own slips; a person reading the original.
+- 14 holes settled by context only (items 2, 16, 21, 24, 32, 38, 42, 44, 48, 75, 81 and 88, *défendent*, *attirer*) - blocker: illegible; as written, or the writer's own slips; a person reading the original.
 - Codes 382, 384 and 334, read from their block only - blocker: open-codes; the codes found in clear elsewhere.
 
 ## Escalation

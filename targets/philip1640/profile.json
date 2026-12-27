@@ -1,0 +1,276 @@
+{
+ "schema_version": 1,
+ "target": "philip1640",
+ "title": "Philip IV to the Duke of Medina de las Torres and to the Count of la Roca, Madrid, 25 and 27 May 1640 (ACA Autógrafos I,4,I and I,4,J): two letters read in part with the published key K3k",
+ "documents": [
+  {
+   "id": "aca_i_4_i",
+   "read": "read in part",
+   "shelfmark": "Archivo de la Corona de Aragón, Colecciones, Autógrafos, I,4,I (PARES 3265980)",
+   "date": "1640-05-25",
+   "year": 1640,
+   "country": "Spain",
+   "route": "Philip IV -> Duke of Medina de las Torres, viceroy of Naples",
+   "places": {
+    "from": "Madrid",
+    "to": "Naples"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the images or named in the PARES notice; none found."
+   },
+   "length": {
+    "tokens": 251,
+    "distinct": 76,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_I4I.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES viewer JPEGs, about 1160 x 1570 px, saved in Brice Dudout's browser on 26 Dec 2026 (private)",
+    "image_quality": "good",
+    "notes": "Hashed before the run; second copy by a blind model reader (copy2_blind.txt)."
+   }
+  },
+  {
+   "id": "aca_i_4_j",
+   "read": "read in part",
+   "shelfmark": "Archivo de la Corona de Aragón, Colecciones, Autógrafos, I,4,J (PARES 3265999)",
+   "date": "1640-05-27",
+   "year": 1640,
+   "country": "Spain",
+   "route": "Philip IV -> Count of la Roca, ambassador in Venice",
+   "places": {
+    "from": "Madrid",
+    "to": "Venice"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the images or named in the PARES notice; none found."
+   },
+   "length": {
+    "tokens": 209,
+    "distinct": 73,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_I4J.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES viewer JPEGs, about 1160 x 1570 px, saved in Brice Dudout's browser on 26 Dec 2026 (private)",
+    "image_quality": "good",
+    "notes": "Hashed before the run; second copy by a blind model reader (copy2_blind.txt)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "The cipher of genes1638 and philip1638 (key K3): vowels 16-20, syllabic series of five numbers, disguised syllables, single letters and a nomenclator of three-digit codes and letter groups.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 103,
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "diacritics": {
+   "used": true
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "None found: repository, Cryptiana, Galende Díaz 1994, Conde Pazos, four web searches. DECODE and Documenta Polonica not consulted.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26",
+  "human_role": "Brice Dudout set the task and the rules; AI agents copied the signs, ran the hashed protocol and read; no human palaeographer checked the text.",
+  "tools": [
+   "PARES images (private, not committed)",
+   "scripts in this folder"
+  ],
+  "models": [
+   "Claude Opus 5.6 (Anthropic), run by Brice Dudout: copy, run and reading",
+   "Claude Sonnet (Anthropic), run by Brice Dudout: blind second copy"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Both letters copied from enlarged images; hashed before the run; blind second copy afterwards, one undoubted difference (32/12).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Run 1, void: the corpus file was a solver log, not Don Quijote; z 0.83 / 1.61 / 1.40 (RESULT-1-void.txt).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Run 2, right corpus, nothing else changed: published key above all 2,000 permuted keys; z 5.46 (I,4,I lines 3-11), 8.60 (I,4,J), 7.82 (both).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Open codes looked up in the 1638-1639 letters with contemporary clear copies: 143 diligencia, los servicio, 12 = i.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "191 words: 141 sure, 47 probable, 2 restored, 1 unread (COUNT.txt).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "literature search",
+   "what": "No edition or earlier reading found; DECODE and Documenta Polonica not consulted.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "not applicable",
+  "method": "read with known key",
+  "method_basis": "key_K3k_read.tsv of targets/philip1638 applied unchanged; words that need a value outside it are marked probable.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected",
+   "catalogue correction"
+  ],
+  "fraction_read": 0.738,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "COUNT.txt: 141 of 191 cipher words sure (I,4,I 74/102, I,4,J 67/89); sure and probable 188 of 191.",
+  "verification": [
+   "statistical test",
+   "matched control",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "validation": {
+   "date": "2026-12-26",
+   "file": "RESULT-2.txt",
+   "verdict": "pass",
+   "notes": "Rule hashed before run 1; run 1 void for a wrong corpus file, run 2 made after its decode was printed (ADDENDUM.txt). No outside time stamp."
+  },
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "note": "key K3k, targets/philip1638",
+    "date": "2026-11-27"
+   },
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "leads 12322 and 12323, issue #3966",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3966"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "transcription, run and reading in part, with Claude agents",
+    "date": "2026-12-26"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "aca_i_4_i",
+    "label": "Philip IV to the Duke of Medina de las Torres, Madrid, 25 May 1640",
+    "transcription": "transcription_I4I.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "summary": "The King of Poland's ambassador in Madrid is unfit for his king's business; the viceroy is to tell that king's people at Naples.",
+    "reading_review": {"grade": "B", "by": "PR review of #4263 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Reads as Spanish chancery sentences (the Polish ambassador is unfit; the viceroy is to say so at Naples). Words that need a value outside the published key are in braces. measure.py rerun with this repository's Don Quijote text: same decode, z within 0.07 of the figures given. Images not compared by this reviewer."},
+    "read_share": 0.725,
+    "cipher_words": 102,
+    "holes": 28,
+    "note": "COUNT.txt, sure words only; probable words are marked {x} and counted as not sure."
+   },
+   {
+    "doc": "aca_i_4_j",
+    "label": "Philip IV to the Count of la Roca, Madrid, 27 May 1640",
+    "transcription": "transcription_I4J.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "summary": "The Venetian ambassador in Madrid has asked again for orders to open the negotiation of the peace or a suspension of arms; a copy of the answer is sent.",
+    "reading_review": {"grade": "B", "by": "PR review of #4263 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Reads as Spanish chancery sentences (the Venetian ambassador asks again for orders on peace or a truce; a copy of the answer is sent). Words that need a value outside the published key are in braces. measure.py rerun with this repository's Don Quijote text: same decode, z within 0.07 of the figures given. Images not compared by this reviewer."},
+    "read_share": 0.753,
+    "cipher_words": 89,
+    "holes": 22,
+    "note": "COUNT.txt, sure words only; probable words are marked {x} and counted as not sure."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "code 146 (I,4,I line 6)",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "47 probable words",
+    "blocker": "no-key-material",
+    "detail": "They rest on values outside the tested key; a new test on an unused clear copy is needed."
+   }
+  ],
+  "notes": "Images private (Origen de los datos: Ministerio de Cultura); none committed. reading_review left to the reviewer."
+ }
+}

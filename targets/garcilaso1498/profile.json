@@ -13,7 +13,9 @@
    "language": "Spanish",
    "cleartext_in_document": "separate passages",
    "plaintext": {
-    "location": ["none"],
+    "location": [
+     "none"
+    ],
     "source": "none for the Garcilaso-cipher passages; the body (Escrivà cipher no. 2) is printed in Parisi 2004 pp. 105-109",
     "partial": false
    },
@@ -30,23 +32,38 @@
     "image_quality": "fair",
     "notes": "The measure counts 3 [gap] lacuna markers: 315 sign tokens, 79 types (57 with superscript variants folded). Water stains in L1 and L3-L4; several base signs are close in shape."
    },
-   "read": "not read"
+   "read": "read in part"
   }
  ],
  "system": {
-  "types": ["homophonic", "nomenclator"],
-  "summary": "Homophonic symbol alphabet with letter+superscript code groups (aᵠ, eᵗ, bⁿ) and capital-letter name signs, distinct from the Escrivà ciphers used in the body of the letter.",
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Homophonic letter alphabet (43 shapes for 19 letters in the ten lines) with separate signs for words, most of them a small letter with a second letter above it (a^q = que). Distinct from the Escrivà ciphers used in the body of the letter.",
   "symbol_kind": "letters and symbols",
   "distinct_symbols": 79,
-  "diacritics": {"used": true},
-  "homophones": {"used": true},
-  "nomenclator": {"present": true, "kinds": ["names"]},
-  "nulls": {"present": "unknown"},
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "word parts"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
   "key_order": "unknown",
   "word_division": "none",
   "doubled_letters": "unknown",
   "sibling_key": "none",
-  "notes": "The seven commonest signs cover 40% of tokens. Every key in BRAH 9/15 (DECODE R9815-R9832, R9486), Escrivà nos. 1-2 and the Cifra general was compared and excluded. Garcilaso's own cipher survives in deciphered letters at RAH Salazar A-11, not digitised."
+  "notes": "The seven commonest signs cover 40% of tokens. Every key in BRAH 9/15 (DECODE R9815-R9832, R9486), Escrivà nos. 1-2 and the Cifra general was compared and excluded. The letter of 3 Oct 1496 in RAH Salazar A-11 is in another cipher; ff. 121r-122v there are probably in this one (Vázquez-Prada Baillet 2026)."
  },
  "conditions": {
   "prior_solution": {
@@ -55,37 +72,230 @@
    "found": "not found",
    "used": false
   },
-  "inputs": ["images", "cleartext context"],
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
   "attack": "ciphertext-only",
-  "human_role": "Project-level: obtained a DECODE login with privileges and passed its session cookie to the model, set up Claude Code, and posed the problem with /goal and the catalogue page solve/349. No target-specific intervention recorded.",
-  "tools": ["solve.py (homophonic annealer, 5-gram Spanish model with Parisi's 1495-98 texts)", "control.py (synthetic control)"],
-  "models": ["claude-opus-5-5"],
+  "human_role": "Project-level: obtained a DECODE login with privileges and passed its session cookie to the model, set up Claude Code, and posed the problem with /goal and the catalogue page solve/349. No target-specific intervention recorded. December 2026: Andrew Sabo directed the work that found the letter key; no person has checked the signs or the reading.",
+  "tools": [
+   "solve.py (homophonic annealer, 5-gram Spanish model with Parisi's 1495-98 texts)",
+   "control.py (synthetic control)"
+  ],
+  "models": [
+   "claude-opus-5-5",
+   "Claude Opus and Claude Fable 5.2 agents, run by Andrew Sabo (December 2026)"
+  ],
   "sessions": 1,
   "first_date": "2026-10-26",
-  "last_date": "2026-10-26"
+  "last_date": "2026-12-26"
  },
  "solution": [
-  {"kind": "access", "what": "Fetched the seven R10180 images from DECODE with the session cookie; located the two passages (P5 head line, P4 last ten lines) against Parisi's notes 13, 71, 89.", "result": "worked", "date": "2026-10-26"},
-  {"kind": "literature search", "what": "Parisi 2004 (UB mirror), Tomokiyo unsolved.htm/spanish.htm and blog, Cryptoole, DECODE siblings R10172-R10179, Villanueva Morte and Fernández de Córdova 2025: no reading anywhere; key specimens cited at RAH Salazar A-11 ff. 109-111 and 121-125, not online.", "result": "failed", "date": "2026-10-26"},
-  {"kind": "key from source", "technique": ["key matching"], "what": "Found Galende's BRAH 9/15 key file on DECODE (R9815-R9832, R9486) and compared every alphabet with the postscript signs, including the Alonso de Silva-Garcilaso cipher (R9822) and the f. 16 Rome cipher (R9824).", "result": "ruled out", "date": "2026-10-26"},
-  {"kind": "key from source", "technique": ["key matching"], "what": "Compared Parisi's Escrivà alphabets 1 and 2, the Cifra general (esp318) and RAH 9/7-9/8 cipher letters on DECODE (R9483-R9485, R9591).", "result": "ruled out", "date": "2026-10-26"},
-  {"kind": "transcription", "what": "Transcribed both passages sign by sign from 2x crops into ct.txt (12 rows).", "result": "worked", "date": "2026-10-26"},
-  {"kind": "statistics", "technique": ["frequency analysis", "repeat/pattern analysis"], "what": "Counts, repeats (π bong zh, ꝑ π, aꝛaꝛ), contact variety; superscripted letter pairs identified as probable code groups, capitals as name signs.", "result": "partial", "date": "2026-10-26"},
-  {"kind": "crib", "technique": ["crib testing"], "what": "Place-and-date crib 'en Çaragoça a' on the last tokens before the clear date.", "result": "failed", "date": "2026-10-26"},
-  {"kind": "solver", "technique": ["simulated annealing", "language-model scoring"], "what": "Homophonic annealer, one letter per sign type, 5-gram Spanish (es-golden-age + Parisi texts), unigram KL penalty; full and folded sign sets.", "result": "failed", "date": "2026-10-26"},
-  {"kind": "control", "what": "Same annealer on 315 letters of es-gutenberg Spanish under a 57-symbol homophonic key: 0-29% of letters recovered in six restarts.", "result": "failed", "date": "2026-10-26"}
+  {
+   "kind": "access",
+   "what": "Fetched the seven R10180 images from DECODE with the session cookie; located the two passages (P5 head line, P4 last ten lines) against Parisi's notes 13, 71, 89.",
+   "result": "worked",
+   "date": "2026-10-26"
+  },
+  {
+   "kind": "literature search",
+   "what": "Parisi 2004 (UB mirror), Tomokiyo unsolved.htm/spanish.htm and blog, Cryptoole, DECODE siblings R10172-R10179, Villanueva Morte and Fernández de Córdova 2025: no reading anywhere; key specimens cited at RAH Salazar A-11 ff. 109-111 and 121-125, not online.",
+   "result": "failed",
+   "date": "2026-10-26"
+  },
+  {
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Found Galende's BRAH 9/15 key file on DECODE (R9815-R9832, R9486) and compared every alphabet with the postscript signs, including the Alonso de Silva-Garcilaso cipher (R9822) and the f. 16 Rome cipher (R9824).",
+   "result": "ruled out",
+   "date": "2026-10-26"
+  },
+  {
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Compared Parisi's Escrivà alphabets 1 and 2, the Cifra general (esp318) and RAH 9/7-9/8 cipher letters on DECODE (R9483-R9485, R9591).",
+   "result": "ruled out",
+   "date": "2026-10-26"
+  },
+  {
+   "kind": "transcription",
+   "what": "Transcribed both passages sign by sign from 2x crops into ct.txt (12 rows).",
+   "result": "worked",
+   "date": "2026-10-26"
+  },
+  {
+   "kind": "statistics",
+   "technique": [
+    "frequency analysis",
+    "repeat/pattern analysis"
+   ],
+   "what": "Counts, repeats (π bong zh, ꝑ π, aꝛaꝛ), contact variety; superscripted letter pairs identified as probable code groups, capitals as name signs.",
+   "result": "partial",
+   "date": "2026-10-26"
+  },
+  {
+   "kind": "crib",
+   "technique": [
+    "crib testing"
+   ],
+   "what": "Place-and-date crib 'en Çaragoça a' on the last tokens before the clear date.",
+   "result": "failed",
+   "date": "2026-10-26"
+  },
+  {
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Homophonic annealer, one letter per sign type, 5-gram Spanish (es-golden-age + Parisi texts), unigram KL penalty; full and folded sign sets.",
+   "result": "failed",
+   "date": "2026-10-26"
+  },
+  {
+   "kind": "control",
+   "what": "Same annealer on 315 letters of es-gutenberg Spanish under a 57-symbol homophonic key: 0-29% of letters recovered in six restarts.",
+   "result": "failed",
+   "date": "2026-10-26"
+  },
+  {
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Andrew Sabo's agent: new transcription of the ten lines from the plate in Parisi 2004, p. 115: 276 signs, 76 different, word signs kept apart from letter signs.",
+   "result": "worked",
+   "date": "2026-12-26"
+  },
+  {
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "manual reconstruction"
+   ],
+   "what": "Homophonic solver that may call any sign a letter or an unknown word, then hand work: 43 letter shapes valued.",
+   "result": "worked",
+   "date": "2026-12-26"
+  },
+  {
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "A second agent, blind to the first key: 220 of 225 letter signs the same (the machine alone 206 to 211). Shuffled signs score -981 at best, the true order -867. Ten made-up messages: 87% of letters right on average, worst 49% (contributor's record).",
+   "result": "worked",
+   "date": "2026-12-26"
+  },
+  {
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers' review: our transcription of 26 Oct 2026, made before any reading, aligned with the new one, one letter for each sign: 202 of 219 letter signs agree. The posted files have the stated SHA-256 and the script gives the stated counts. The blind solver was not run again.",
+   "result": "worked",
+   "date": "2026-12-26"
+  }
  ],
  "outcome": {
-  "method": "not solved",
-  "method_basis": "Both passages were transcribed and attacked ciphertext-only and against every reachable key; no key fits, and a control shows 315 homophonic tokens are below what the annealer can break.",
-  "contribution": ["transcription", "catalogue correction"],
-  "class": "not read",
-  "key": "none",
-  "fraction_read": 0,
-  "verification": ["none"],
-  "notes": "Needs RAH Salazar A-11 ff. 109-111 and 121-125 (Garcilaso's cipher letters with decipherments) to rebuild the key.",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The letter key was found from the ten lines alone and found again by a second, blind run. The values of most word signs are proposals from the sense.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "catalogue correction"
+  ],
+  "class": "read in part",
+  "key": "partial",
+  "fraction_read": 0.568,
+  "verification": [
+   "key confirms",
+   "matched control",
+   "historical consistency"
+  ],
+  "notes": "The word signs need more text in the same cipher: RAH Salazar A-11, ff. 121r-122v (Vázquez-Prada Baillet, Zenodo 10.5281/zenodo.25657018, 26 Dec 2026) is probably in it.",
   "credits": [
-   {"who": "parisi", "role": "pointer", "note": "located the passages and named the RAH A-11 Garcilaso cipher letters as the probable key (Pedralbes 24, 2004, n. 13)", "source": "Pedralbes 24 (2004), 55-116", "published": true}
+   {
+    "who": "parisi",
+    "role": "pointer",
+    "note": "located the passages and named the RAH A-11 Garcilaso cipher letters as the probable key (Pedralbes 24, 2004, n. 13)",
+    "source": "Pedralbes 24 (2004), 55-116",
+    "published": true
+   },
+   {
+    "who": "sabo",
+    "role": "solution",
+    "date": "2026-12-26",
+    "note": "Letter key, new transcription, reading and translation, with Claude agents; a second, blind run. Texts CC BY 4.0, code MIT.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4217"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-10-29",
+    "note": "Corrections to the transcription of October 2026, sign by sign on the full-size images."
+   },
+   {
+    "who": "vazquezprada",
+    "role": "pointer",
+    "date": "2026-12-26",
+    "note": "A key found separately for ff. 121r-122v of RAH Salazar A-11, probably the same cipher.",
+    "source": "https://doi.org/10.5281/zenodo.25657018"
+   }
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "63 of 111 words of the ten lines stand on letter signs or on the two sure word signs; the head line is not read and not counted.",
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "not applicable",
+   "notes": "The test is the second, blind run and the agreement with the transcription of October 2026."
+  },
+  "provenance": "mixed",
+  "key_file": "sabo/KEY.tsv",
+  "key_evidence": "A second agent, blind to the first key, gave the same letter to 220 of 225 letter signs. The four men named are the king's envoys of 1498 outside Rome.",
+  "gaps": [
+   {
+    "item": "word signs of the ten lines: 48 of 111 words rest on a proposed or missing value, or on a hole",
+    "blocker": "workable",
+    "detail": "compare with ff. 121r-122v of RAH Salazar A-11, sign by sign, on the images"
+   },
+   {
+    "item": "head line (H0, H0b), about 35 signs",
+    "blocker": "workable",
+    "detail": "apply the letter key on the image; not done"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "R10180",
+    "label": "The ten lines before the date",
+    "transcription": [
+     "sabo/ct_ours.txt",
+     "ct.txt"
+    ],
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.568,
+    "cipher_words": 111,
+    "holes": 48,
+    "floor_used": false,
+    "summary": "The king writes of the pope, the peace and the Church. As no ambassador seems to be needed in Italy except at Rome, Lorenzo Suárez, Don Juan Manuel, the Racional and Claver are to come away; Garcilaso is to take care from now on.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4217 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected Spanish where the letter signs stand together (nuestro muy santo padre, en la dicha paz, the four names, tened cuydado daqui adelante); the word signs between them are proposals."
+    }
+   }
   ]
  }
 }

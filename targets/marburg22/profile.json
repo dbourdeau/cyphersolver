@@ -100,6 +100,12 @@
    "kind": "verification",
    "what": "Maintainers: key applied again by script (decode.py --check). The slip on image 216 was read next to the transcription: the coded words agree. The deleted words are left out of the text.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Second transcription, blind as reported and not posted, from the full-resolution UB Marburg scan (Image00216.jpg) by Jakub Frąckiewicz with Gemini: confirms the vowel-shift key, overall reading, both struck words and both open holes (decode.py --check reproduces 52/54 words), and proposes changes. Two were seen on the scan by the maintainers' AI agent and taken in: line 3 sprbch (sprach), line 9 kst (ist). A blotted sign in line 3 and the money sign in line 5 stay as they were.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -118,7 +124,8 @@
   "fraction_read_unit": "words",
   "fraction_read_source": "decode.py --check: 52 of 54 words; a word that needs a mended letter, or is doubtful or open, is a hole",
   "verification": [
-   "key confirms"
+   "key confirms",
+   "independent verification"
   ],
   "validation": {
    "date": "2026-12-24",
@@ -132,6 +139,12 @@
     "role": "new cipher with solution",
     "date": "2026-12-23",
     "note": "Luca Di Santo with Claude (Claude Code): finding, transcription, key, reading and translation (issue #3457)"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "date": "2026-12-26",
+    "note": "Second transcription from the UB Marburg scan (Image00216.jpg) with Gemini; two misread letters corrected (sprach, ist)"
    }
   ],
   "gaps": [],
@@ -155,8 +168,8 @@
      "grade": "A",
      "by": "PR review of #3457 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "date": "2026-12-24",
-     "note": "The slip on image 216 was read next to the transcription: the coded words agree. The deleted words are left out of the text."
+     "date": "2026-12-26",
+     "note": "Connected German with two holes. Read again after the corrections sprach and ist, which were seen on the scan; both sentences are smoother. The deleted words are left out of the text."
     }
    }
   ]

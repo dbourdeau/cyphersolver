@@ -1,5 +1,7 @@
 # 2409n054: the Constable of Castile to the Duke of Villahermosa, 1 Feb 1673, Mss/2409 no. 54 (vol. 2 image 84 R), read with key v9
 
+26 Dec 2026, later: the f with a bar across the stem is a sign of its own, i (key v9b, `verification/FBAR.md`); the words it gives are read here (`transcription/fbar_2026-12-26.tsv`).
+
 Recount of 22 Dec 2026, later (eighth round): judged again word by word against **key v9** (`verification/key_v9.tsv`, passed held-out C12: char 0.9071 against a best control of 0.2194) with `scripts/judge.py`, whichever way each word moved; departure marks whose words key v9 gives were removed, words it does not give were marked. Notes that cite key v8 are from the key v8 reading.
 
 Draft reading by an AI agent (Claude Opus 5.5, lead of the eighth Villahermosa round), 22 Dec 2026; no person has checked it.
@@ -18,7 +20,7 @@ once per half.
 
 **84R l6** a los cauos de «el»[emend: no group of this line gives it in key v8; el by sense] exercito la prouiden-
 
-**84R l7** -cia de «el»[emend: 3 = l in key v8; el by sense] Conde de «Monterey»[emend: op = mo 5 = n 76 = te en = re f = que in key v8; Monterey by sense] y su gran co-
+**84R l7** -cia de «el»[emend: 3 = l in key v8; el by sense] Conde de Monterei y su gran co-
 
 **84R l8** -nprehencion «supliran»[emend: ud = su 7 = p ix = li an = ra in key v8; supliran by sense] todos los de-
 

@@ -38,8 +38,21 @@ No earlier reading found by the contributor in web searches and in this reposito
 
 ## Images checked
 
-The slip on image 216 was read next to the transcription: the coded words agree. The deleted words are left out of the text.
+The slip on image 216 was read next to the transcription on 24 December 2026; two misread letters were missed then and corrected on 26 December (see below). The deleted words are left out of the text.
 
 ## Provenance and licence
 
 Transcription, key, reading, notes and translation by Luca Di Santo (GitHub: Zelozzzz), with Claude (Claude Code), CC BY 4.0, stated in issue #3457. Filed by the maintainers. No person is recorded as having compared the text with the image.
+
+## Independent verification (26 December 2026)
+
+Jakub Frąckiewicz with Gemini (Antigravity) made a second transcription from the [library scan](https://archiv.ub.uni-marburg.de/eb/2022/0007/jpg/def/Image00216.jpg), by their account before opening the files of this folder, and ran `python decode.py --check` again. An AI model made it, not a person; the second transcription was not posted.
+
+- It confirms the vowel rule in every line, the two struck words (`gpfllkn` in line 2, `gpfglkn` in line 4), the crossed last stroke of `xxij` (21½), and the two open words (`xnsfr..`, `tzkknfn`). The umlaut mark stands over the `x` of `txchlk` (*tüchli*).
+- **Two corrections**, looked up on the scan by the maintainers' AI agent and taken into the text:
+  1. Line 3: `sprbch`, *sprach* (said), not `sprkch`, *sprich*. The letter is closed at the foot like the b in `gbntz` and `hblb`.
+  2. Line 9: `kst`, *ist* (is), not `kfr`, *ier*. The second letter is the st ligature of `schwfstfr` and `pfkngstfn`.
+- **Not taken in:** line 3 has a blotted sign with a stroke above it between `gbntz` and `sp`. The contributor reads `x̄`, *u[nd]* (and). It may as well be struck out, so it is left out of the text and the count.
+- Line 5: the money sign after `xvj` has two tall strokes. It is kept as ß, shilling; a joined fl, guilder, is possible.
+
+The count stays 52 of 54.

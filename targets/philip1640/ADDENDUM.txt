@@ -1,0 +1,5 @@
+ADDENDUM, 26 Dec 2026, written after run 1 and before run 2.
+Run 1 is void: the file passed as the language corpus (r4_es-quijote.txt, 1686 bytes) is a solver log with that name, not the text of
+Don Quijote that the protocol names. Run 1 gave z 0.83 / 1.61 / 1.40, that is a failure on that wrong model; kept in RESULT.txt.
+Run 1 also printed the decode, so run 2 is made after the decode was seen. Run 2 changes the corpus file only: same key, same
+transcriptions, same code, same criterion, same random seed. One run.

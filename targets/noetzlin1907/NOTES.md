@@ -6,7 +6,7 @@ Credit: the Fondo CDLIV (Colección José Y. Limantour), Centro de Estudios de H
 
 ## The document
 
-CEHM-Carso, Fondo CDLIV, CDLIV.2a.1907.18.7 (record 233854): 12 Mexican Telegraph Company forms, Paris to Limantour, May-Dec 1907. Image 0001 is a clear telegram (congratulations of Édouard Noetzlin, Banque de Paris et des Pays-Bas). Images 0002-0012 hold seven code telegrams (nos. 204, 200, 173, 278, 192, 15, 150), 337 words, 335 of them code words (two numbers, 446 and 442, left out). Signatures: frontignan, maraskino. Files 1907.18.3-6 (33 more telegrams of 1907) were not viewed.
+CEHM-Carso, Fondo CDLIV, CDLIV.2a.1907.18.7 (record 233854): 12 Mexican Telegraph Company forms, Paris to Limantour, May-Dec 1907. Image 0001 is a clear telegram (congratulations of Édouard Noetzlin, Banque de Paris et des Pays-Bas). Images 0002-0012 hold seven code telegrams (nos. 204, 200, 173, 278, 192, 15, 150), 337 words, 335 of them code words (two numbers, 446 and 442, left out). Signatures: frontignan, maraskino. Files 1907.18.3-6 hold four long cables of December 1907 on 32 forms (issue #4267, `telegrams_1907_dec/`).
 
 ## The code
 
@@ -48,10 +48,16 @@ Vincent Johansson (issue #2944, PR #2961) applied `key_1908.tsv` to four earlier
 
 `telegrams_1904/` holds 29 coded cables of 1904 (CDLIV.2a.1904.13), 23 of them with a period clear, and the typed lists of 1907 (CDLIV.2a.1907.18.2). Those lists decode six of the seven telegrams above (all but no. 204), so their text was already known at the time. The telegram numbers are those of the telegraph company on the forms of 1907.18.7; the lists carry only dates, and the match is by date and words (table in telegrams_1904/README.md). "173" is sheets 5 and 6 of a longer cable, found in the list of 25 December. The key, unchanged, agrees with the 1907 lists on 174 of 183 code words (0.951, bar 0.85 met) and with the 1904 clears on 396 of 473 (0.837, bar 0.85 not met); best shuffled key 0.082. 303 of the 335 words of 1907 now have a period value. A second separate copy agrees (1907 lists: 1,433 of 1,433 codes) and a third reader settled the differences; no person has checked them, and the texts are period decipherments, so nothing is claimed as read here. A letter of 30 December 1903 (CDLIV.2a.1904.13.3) also gives the clear of catalogue 10774. Added after the freeze of this folder; the frozen files are unchanged.
 
+## Four cables of December 1907 (issue #4267, 26 Dec 2026)
+
+tox5tox5, with Claude (CC BY 4.0), found that files 1907.18.3 to 18.6 are four cables of Noetzlin: 206 (17 December), 173 (25 December), 48 (29 December) and 348 (31 December). Each has its typed decode list of the time in 1907.18.2, already copied in `telegrams_1904/second_copy/lists_1907.tsv`. 1,270 of the 1,338 words on the forms are the same as in the lists; the others are nearly all spellings. The texts are in `telegrams_1907_dec/`. They are read from the lists of the time; they are not documents of this profile and do not change its measure. The last sheet of 48 is not in the files.
+
+This section and the lines on 1907.18.3-6 were changed by the maintainers after the freeze of this folder.
+
 ## Remaining gaps
 
 - 101 of 335 code words have no value in the 1908 lists; the 1907 lists give most of them (telegrams_1904/), 32 words still have no period value, 29 of them in no. 204 - blocker: open-codes; the code book is not in the fund.
-- files 1907.18.3-6 (33 other telegrams of 1907) not read - blocker: workable; they may add values and a 1907 check. (The 1901 decoder is now done: see the 1900-1903 section; 10 of its 10 entries agree with the 1908 key.)
+- cable 48 of 29 December 1907: its last sheet is not in files 1907.18.3-7; the text of that part is known from the list only - blocker: illegible; the sheet is missing. (The 1901 decoder is now done: see the 1900-1903 section; 10 of its 10 entries agree with the 1908 key.)
 - 6 of the 54 body words of the four 1900-1903 telegrams have no value (dynamite, Boulingrin, halali; accoler, beable; pekin); the five others are given by a letter of 30 Dec 1903 (telegrams_1904/clears_in_letters.tsv) - blocker: open-codes; the code book is not in the fund.
 - multi-word lines of the lists are misaligned in places - blocker: workable; a human re-reading of the list pages would fix the values.
 - telegram 204 (May 1907) has no decode list; the six others have one in CDLIV.2a.1907.18.2 (telegrams_1904/) - blocker: open-codes.
@@ -59,7 +65,7 @@ Vincent Johansson (issue #2944, PR #2961) applied `key_1908.tsv` to four earlier
 
 ## Escalation
 
-- [x] siblings - 1908.18.2 (the key) and 1907.18.7 read; 1907.18.3-6 are not read, see the gaps.
+- [x] siblings - 1908.18.2 (the key) and 1907.18.7 read; 1907.18.3-6 read from the lists of the time (telegrams_1907_dec/).
 - [x] clear-pages - the typed lists of 1908.18.2 are the decode pages used.
 - [x] known-keys - the 1900-1903 Noetzlin telegrams (catalogue 10764, 10773-10775) use the same code family (magdaleon = vous); applied by Vincent Johansson on 21 Dec 2026 (telegrams_1900_1903/).
 - [ ] print - no printed edition searched.
@@ -68,6 +74,6 @@ Vincent Johansson (issue #2944, PR #2961) applied `key_1908.tsv` to four earlier
 
 ## Next
 
-Read 1907.18.3-6, extend the key, and measure on a portion not used here, with a freeze pushed before the measure.
+Telegram 204 of May 1907 has no list: apply the values of all the 1907 lists to it, and measure on a portion not used here, with a freeze pushed before the measure.
 
 Prepared with Claude agents.

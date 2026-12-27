@@ -1,0 +1,117 @@
+{
+ "schema_version": 1,
+ "target": "gaskell1903",
+ "title": "Postcard to Mrs. Gaskell in Pitman shorthand, Wiesbaden, 15–16 September 1903 (catalogue #7183)",
+ "documents": [
+  {
+   "id": "hcportal1072",
+   "read": "not applicable",
+   "shelfmark": "Tobias Schrödel collection, HCPortal 1072 (cpc_1903-09-16_JP__DE_Wiesbaden_)",
+   "date": "15 September 1903 (postmarked 16 September 1903)",
+   "year": 1903,
+   "country": "Germany",
+   "route": "Wiesbaden -> Wiesbaden (local mail on Japanese souvenir postcard)",
+   "places": {
+    "from": "Wiesbaden",
+    "to": "Wiesbaden"
+   },
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No shorthand transcription located."
+   },
+   "length": {
+    "tokens": "unknown",
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "HCPortal media 3276 and 3277 (visual inspection; Pitman shorthand outlines not transcribed as cipher tokens)",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "not a cipher"
+  ],
+  "summary": "English Pitman shorthand (geometric vocalised phonography with thick/thin consonant strokes, detached vowel dots/dashes, s-circles, x full stops, and double-tick proper-noun marks), not a cipher.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": true,
+   "note": "Detached positional vowel dots and dashes, angular diphthong signs, and double-tick proper-noun marks beneath the signature."
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "HCPortal 1072 lists the card as Not solved with no system identification; catalogue #7183 records no hits in DECODE, Tomokiyo, or Lasry.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "none",
+  "human_role": "Jakub Frąckiewicz directed the work and submitted the PR; visual inspection and write-up were produced with Gemini (Antigravity).",
+  "models": [
+   "Gemini (Antigravity), Dec 2026: visual inspection of both HCPortal scans, Pitman shorthand identification, and address/postmark correction"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "access",
+   "what": "Downloaded both HCPortal scans (media 3276 picture/message face, rotated upright, and media 3277 address face).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Identified the four lines and two-outline signature above 'September 15. 1903' as English Pitman shorthand (geometric shaded strokes, detached vowel dots/dashes, s-circles, Pitman x full stops, and double-tick proper-noun marks) and corrected the archive address/route metadata ('Mrs. Gaskell, Nerotal 55, Wiesbaden', posted locally in Wiesbaden 16 Sept 1903 with a grey German 2-Pfennig stamp on a Japanese 1-sen souvenir postcard).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not a cipher",
+  "key": "not applicable",
+  "method": "not applicable",
+  "method_basis": "Visual inspection of HCPortal scans 3276 and 3277 shows English Pitman shorthand rather than a cipher.",
+  "contribution": [
+   "catalogue correction"
+  ],
+  "verification": [
+   "none"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "kubafracek",
+    "role": "solution",
+    "date": "2026-12-26",
+    "note": "Classified catalogue #7183 (HCPortal 1072) as English Pitman shorthand (not a cipher) and corrected recipient/postmark metadata to Mrs. Gaskell, Nerotal 55, Wiesbaden, with Gemini"
+   }
+  ],
+  "gaps": []
+ }
+}

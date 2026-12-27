@@ -71,7 +71,7 @@
   "key_order": "random",
   "word_division": "kept",
   "sibling_key": "targets/morier1808 (Harford Jones to Minto, 1808): 59 of the 78 figures here carry the same value",
-  "notes": "Key values attested by the clerk's own words in IOR/L/PS/9/67/75, 67/77 and 67/91, except 38 = q (contributor)."
+  "notes": "Key values attested by the clerk's own words in IOR/L/PS/9/67/75, 67/77 and 67/91; 38 = q in 67/90 (contributor)."
  },
  "conditions": {
   "prior_solution": {
@@ -186,6 +186,25 @@
    "kind": "verification",
    "what": "Review of #4218: decode.py reproduces 855 words, 3,842 figures and 108 dots; the figures agree with the two blind copies of 21 Dec 2026 in 98.4% each. Images and sister letters not seen (the library's site stops scripts).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "plaintext matching"
+   ],
+   "what": "Joshua Farrow (issue #4258): the table applied to 67/74, 67/89, 67/90 and 67/92. 1,648 words under the clerk's words: 88.8% equal, 96.1% with single doubles and short forms; best of 200 shuffled tables 2.9%. The 91 words of 67/74 without the clerk's words are read: 84 letter for letter.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review of #4258: decode.py repeats the 43 lines of 67/74. The other copies and the images were not seen.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -213,11 +232,6 @@
     "item": "19 words with a slip of the copyist",
     "blocker": "needs-physical-access",
     "detail": "the figures themselves are wrong; the clear copy gives the words"
-   },
-   {
-    "item": "38 = q",
-    "blocker": "too-short",
-    "detail": "rests on this letter alone (acquired, equally)"
    }
   ],
   "credits": [
@@ -257,6 +271,13 @@
     "role": "key or decipherment used",
     "date": "2026-12-25",
     "note": "the rule that the digits 1 and 2 are blinds (targets/malcolm1800, issue #3659)"
+   },
+   {
+    "who": "warrofua",
+    "role": "solution",
+    "date": "2026-12-26",
+    "note": "the passage of 67/74 and the tests on 67/89, 67/90, 67/92 and 67/41, with Anthropic Claude (CC BY 4.0)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4258"
    }
   ],
   "key_file": "key.tsv",

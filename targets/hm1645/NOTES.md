@@ -7,8 +7,9 @@ clear. The PDF was opened and pp. 33-36 compared with texts/ (a model's comparis
 
 - *Which letters.* R785 = 1 Sept 1645 (S.P. 106/10 no. 6), R790 = 22 Sept (no. 10), R923 = 29 Sept (no. 11). All three are
   headed Jermyn to Lord Digby. They were never letters to Charles I: they say "your lordship" and speak of the King in the
-  third person. R923 names Lord Digby (120) in the third person, so its addressee rests on the print's heading alone.
-- *120 is not a signature.* In the print it is Lord Digby. It stands once in the three readings, inside R923.
+  third person. R923 names Lord Digby (120) in the third person, so its addressee rests on the print's heading alone and is not certain.
+  R785 has support of its own: 120 stands alone in large figures at the head of f. 213r (docs/hm1645_r785_opening.jpg; seen by Joshua Farrow and by the maintainers' AI agent).
+- *120 is not a signature.* In the print it is Lord Digby. It stands once in the text of the three readings, inside R923, and once above the text, at the head of R785.
 - *R785, order of the leaves.* The print goes on from "resolved to send D. Wyatt to him" straight to the text of f. 215. So
   f. 215 continues f. 214 and is not a second letter. The lines signed "A Cowley" close another letter, Cowley for Jermyn to
   Digby, 15 Sept (no. 8).
@@ -18,6 +19,8 @@ clear. The PDF was opened and pp. 33-36 compared with texts/ (a model's comparis
   and 350 stay open; 85 is open in the print too; 60 would be z ("ceaz").
 - *Where print and decode differ, to check on the images:* "not yet of opinion" (R785; the print has no "not"); "more" in
   our text where the print has "nothing" (R785 "more is so like"; R923 "there is more to add", "will receive more").
+  The sense wants *nothing* at all three places. A test proposed by Joshua Farrow, not run: if the three share one number, and it
+  lies between 428 (*not*) and 437, the value *more* in the key is wrong; the m- words are 407-427. The DECODE files are in no checkout.
 - The readings in texts/ are left as they were: they show what the key gives, not what the print gives.
 
 **22 Oct 2026, reading audit** (George Lasry's test): Lasry's plaintexts of R785, R790 and R923 are on the DECODE records only; the git-ignored copies are no longer in any checkout, so nothing could be read. All three are *decoded, not read* in profile.json; class already solved is kept (his decipherment exists), fraction_read 0.9099 -> 0.

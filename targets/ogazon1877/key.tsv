@@ -1,437 +1,603 @@
-# Source: issue #4237, Joshua Farrow (warrofua) with Anthropic Claude, 26 Dec 2026, CC BY 4.0; as posted.
-# Word code of the Mexican War Ministry 1877-79. Star = computed from the shift, not seen. Grades: A clear copy or gloss of the time, re-read in the image in the audit; A2 the same, but copied by the finder or by targets/trevino1878b only; B by counting along the list; C by place in the list and sense (probable); C+ the same with support in the minister's answer; D conjecture.
-# Telegram names: P4 M14 M16 M52 F30 F39 = exp. 9920 PDF page; T83 T191 TC(196) CH1(182) PA1(265) PA2(273) = 11958; T43 GU1(85) GU2(87) GU3(101) = 11816; T109 = 11826; CU2(172) = 11676; TR79(54) = 9924; TRdud = 9922 pp. 51-61 (Dudout).
-kind	value	place in the common list	P_Patino	T_Trevino	M_MierTeran	TL_Tolentino	F_Flores	CH_Guerrero	GU_Mena	source (telegram)	grade
-word	arriba	F577					577			F39	A
-word	abandonar	P332	332	427*		1561*			357*	PA1	A2
-word	acaso	P358	358	453*		1587*			383*	PA1	A2
-word	agregar	P414	414	509*		1643*			439*	P4 PA1	A
-word	alguno	P440	440*	535*		1669			465*	TC	A2
-word	alistar	P445	445	540*		1674*			470*	P4	A
-word	alli	P448	448	543*		1677*			473*	P4	A
-word	amigo	P475	475*	570		1704*			500*	TRdud	A2
-word	anterior	P509	509	604*		1738*			534*	PA1	A2
-word	aparecer	P520	520*	615*		1749			545	GU1 T83	A
-word	arbitrar	P551	551*	646*		1780			576*	T43	A
-word	arma	P558	558	653*		1787			583*	P4 T191	A
-word	asi	P592	592*	687		1821			617*	TC TR79	A2
-word	aumentar	P625	625*	720*		1854*			650	GU3	A2
-word	aunque	P627	627*	722		1856*			652*	TRdud	A2
-word	avisar	P647	647*	742*		1876			672*	T191	A
-word	ayudar	P650	650*	745		1879*			675*	TRdud	A2
-word	americano	M516			516					M16	A
-word	bastar	GU726							726	GU2	A2
-word	batallon	T812		812	762					M14 M16 M52 TR79	A
-word	bien	T831		831*	781					M52	A
-word	bajo	P679	679							P4	A
-word	barba	P702	702							P4	A
-word	blanco	P758	758							P4	A
-word	caballeria	P857	857	957*	902*	2052*		827*	862	GU2 P4	A
-word	caballo	P862	862*	962*	907*	2057		832*	867	GU2 T43	A
-word	cada	P874	874	974*	919*	2069*		844	879*	CU2 PA1	A2
-word	calamidad	P887	887	987*	932*	2082*		857*	892*	PA1	A2
-word	capitan	P957	957*	1057*	1002	2152*		927*	962*	M52	A
-word	capitanear	P958	958	1058*	1003*	2153*		928*	963*	P4	A
-word	carga	P984	984*	1084*	1029*	2179*		954	989*	CU2	A2
-word	carta	P1004	1004	1104*	1049*	2199*		974*	1009*	PA1	A2
-word	casa	P1009	1009	1109*	1054*	2204*		979*	1014*	P4	A
-word	caudal	P1035	1035*	1135	1080*	2230*		1005*	1040*	TRdud	A2
-word	causa	P1037	1037*	1137*	1082*	2232*		1007*	1042	GU1	A2
-word	circulo	P1128	1128*	1228	1173*	2323*		1098*	1133*	TRdud	A2
-word	clamar	P1141	1141*	1241	1186*	2336*		1111*	1146*	TRdud	A2
-word	comandante	P1194	1194*	1294*	1239	2389		1164*	1199*	M14 M16 T109	A
-word	combinacion	P1199	1199*	1299	1244*	2394*		1169*	1204*	TRdud	A2
-word	como	P1216	1216*	1316	1261*	2411*		1186*	1221*	TR79	A2
-word	completo	P1242	1242*	1342*	1287*	2437		1212*	1247*	T83	A
-word	comprometer	P1256	1256	1356*	1301*	2451*		1226*	1261*	P4	A
-word	comunicar	P1263	1263	1363*	1308*	2458*		1233*	1268*	PA1	A2
-word	con	P1265	1265	1365	1310*	2460		1235*	1270	GU2 P4 T43 TRdud	A
-word	concluir	P1281	1281*	1381	1326*	2476*		1251*	1286*	TRdud	A2
-word	condicion	P1294	1294*	1394	1339*	2489*		1264*	1299*	TRdud	A2
-word	conducta	P1299	1299*	1399	1344*	2494*		1269*	1304*	TRdud	A2
-word	contar	P1389	1389	1489	1434*	2584*		1359*	1394	GU2 P4 TRdud	A
-word	conveniente	P1430	1430*	1530*	1475	2625		1400*	1435*	M14 M16 T191 TC	A
-word	convenir	P1432	1432*	1532*	1477*	2627*		1402	1437*	CU2	A2
-word	coronel	P1454	1454*	1554	1499*	2649		1424*	1459*	T43 TRdud	A
-word	correo	P1460	1460*	1560	1505*	2655		1430*	1465*	TC TR79	A2
-word	costar	P1479	1479*	1579*	1524*	2674*		1449	1484*	CU2	A2
-word	crear	P1485	1485*	1585*	1530*	2680*		1455*	1490	GU3	A2
-word	creer	P1490	1490*	1590*	1535	2685*		1460*	1495*	M16	A
-word	cruz	P1503	1503*	1603	1548*	2698*		1473*	1508*	TR79	A2
-word	cuerpo	P1526	1526	1626*	1571	2721		1496*	1531*	M14 PA1 T43	A
-word	cuyo	P1554	1554	1654*	1599*	2749*		1524*	1559*	P4	A
-word	ciudad	F1177					1177			F30	A
-word	cualquiera	F1551					1551			F39	A
-word	cumplir	F1582					1582			F30	A
-word	dar	P1569	1569*	1674*	1624	2754*	1619*	1534*	1574*	M14	A
-word	de	P1572	1572	1677*	1627*	2757*	1622	1537*	1577	F30 GU2 PA1	A
-word	decimetro	P1589	1589*	1694	1644*	2774*	1639*	1554*	1594*	TRdud	A2
-word	decir	P1589	1589*	1694*	1644*	2774*	1639*	1554	1594*	CH1	A2
-word	declarar	P1593	1593	1698*	1648*	2778*	1643*	1558*	1598*	P4	A
-word	del	P1626	1626	1731	1681*	2811	1676*	1591*	1631*	P4 T43 TR79	A
-word	demasiado	P1643	1643*	1748	1698*	2828*	1693*	1608*	1648*	TRdud	A2
-word	demorar	P1649	1649*	1754*	1704*	2834	1699*	1614*	1654*	T43	A
-word	desconocer	P1765	1765*	1870*	1820*	2950	1815*	1730*	1770*	T191	A
-word	desde	P1779	1779*	1884*	1834*	2964	1829*	1744*	1784*	T191	A
-word	desertor	P1809	1809	1914*	1864*	2994*	1859*	1774*	1814*	P4	A
-word	desgracia	P1816	1816*	1921	1871*	3001*	1866*	1781*	1821*	TRdud	A2
-word	desmoralizacion	P1840	1840*	1945*	1895	3025*	1890*	1805*	1845*	M14	A
-word	destruir	P1893	1893*	1998*	1948*	3078	1943*	1858*	1898*	T191	A
-word	determinacion	P1908	1908*	2013*	1963	3093*	1958*	1873*	1913*	M16	A
-word	dia	P1924	1924	2029*	1979*	3109	1974*	1889*	1929*	PA1 T191 TC	A
-word	dicho	P1934	1934*	2039*	1989	3119	1984*	1899*	1939*	M14 T191	A
-word	dificil	P1949	1949*	2054*	2004*	3134	1999*	1914*	1954	GU3 T191	A
-word	dirigir	P1978	1978	2083*	2033*	3163*	2028*	1943*	1983*	PA2	A2
-word	disculpar	P1986	1986*	2091	2041*	3171*	2036*	1951*	1991*	TRdud	A2
-word	disponer	P2013	2013*	2118*	2068*	3198*	2063*	1978	2018*	CH1	A2
-word	disposicion	P2015	2015*	2120*	2070*	3200*	2065	1980*	2020*	F30	A
-word	distrito	P2028	2028	2133*	2083*	3213*	2078*	1993	2033*	CH1 PA1	A2
-word	divulgar	P2041	2041	2146*	2096*	3226*	2091*	2006*	2046*	PA2	A2
-word	don	P2065	2065	2170*	2120*	3250*	2115*	2030*	2070*	P4	A
-word	donde	P2070	2070*	2175*	2125*	3255*	2120*	2035	2075*	CU2	A2
-word	efecto	P2117	2117*	2221	2191*		2171*	2085*	2112*	TR79	A2
-word	ejercito	P2127	2127	2231*	2201*		2181*	2095*	2122*	P4	A
-word	el	P2128	2128	2232*	2202*		2182*	2096*	2123*	P4 PA1	A
-word	ello	P2131	2131*	2235	2205*		2185*	2099*	2126*	TRdud	A2
-word	embarcar	P2148	2148*	2252*	2222		2202*	2116*	2143*	M16	A
-word	encontrar	P2220	2220	2324*	2294*		2274*	2188*	2215*	P4	A
-word	entrar	P2285	2285	2389*	2359*		2339*	2253*	2280*	PA2	A2
-word	esa	P2372	2372*	2476*	2446		2426*	2340*	2367*	M52	A
-word	escaso	P2343	2343	2447*	2417*		2397*	2311*	2338*	P4	A
-word	ese	P2374	2374*	2478*	2448		2428*	2342	2369*	CU2 M14	A
-word	esperar	P2393	2393	2497*	2467*		2447*	2361*	2388*	PA1	A2
-word	esta	P2409	2409*	2513	2483		2463*	2377*	2404*	M14 M16 TRdud	A
-word	estado	P2425	2425	2529*	2499*		2479*	2393*	2420*	PA1	A2
-word	estallar	P2401	2401	2505*	2475*		2455*	2369*	2396*	P4	A
-word	estar	P2406	2406	2510*	2480*		2460	2374*	2401	F30 GU1 P4	A
-word	estatura	P2407	2407	2511*	2481*		2461*	2375*	2402*	P4	A
-word	este	P2410	2410*	2514	2484*		2464*	2378*	2405*	TR79	A2
-word	esto	P2410	2410*	2514*	2484*		2464*	2378*	2405	GU2	A2
-word	estos	P2410	2410	2514*	2484*		2464*	2378*	2405*	PA1	A2
-word	evitar	P2454	2454*	2558*	2528		2508	2422*	2449*	F39 M14	A
-word	explicacion	P2517	2517*	2621*	2591		2571*	2485*	2512*	M14	A
-word	explicar	P2518	2518*	2622	2592*		2572*	2486*	2513*	TR79	A2
-word	explorar	P2521	2521*	2625*	2595*		2575	2489*	2516*	F30	A
-word	exterminar	P2536	2536*	2640*	2610*		2590*	2504*	2531	GU1	A2
-word	extranar	P2549	2549*	2653	2623*		2603*	2517*	2544*	TR79	A2
-word	energia	TL3399				3399				T109	A
-word	expeditar	TL3680				3680				T191	A
-word	exterminio	TL3708				3708				T83	A
-word	falta	CH2559						2559		CU2	A2
-word	flete	CH2649						2649		CU2	A2
-word	fatiga	M2696			2696*	3770			2601*	T43	A
-word	federacion	M2710			2710	3784*			2615*	M16	A
-word	frontera	M2833			2833*	3907			2738*	T191	A
-word	fuerza	M2841			2841	3915			2746	GU3 M16 T191 TC	A
-word	fondo	T2702		2702						TRdud	A2
-word	gavilla	P2810	2810*	2915*	2915*	3950			2795	GU1 T43 T83	A
-word	gefe	P2811	2811*	2916	2916	3951*			2796*	M16 TR79	A
-word	general	P2814	2814	2919*	2919*	3954			2799*	P4 T191	A
-word	gente	P2817	2817	2922	2922*	3957*			2802*	P4 TRdud	A
-word	gordo	P2836	2836	2941*	2941*	3976*			2821*	P4	A
-word	guarnicion	P2873	2873*	2978*	2978*	4013			2858*	T191	A
-word	guerrero	P2876	2876*	2981	2981*	4016*			2861*	TRdud	A2
-word	guia	P2878	2878*	2983	2983*	4018*			2863*	TRdud	A2
-word	haber	P2905	2905	3000*	3000*	4025		2859*	2875*	P4 PA1 T191	A
-word	hacer	P2920	2920	3015	3015	4039*		2874	2890*	CU2 M16 P4 TRdud	A
-word	hallar	P2930	2930*	3025	3025*	4049*		2884*	2900*	TRdud	A2
-word	hombre	P2963	2963	3058	3058*	4082*		2917*	2933	GU2 P4 TRdud	A
-word	hoy	P2997	2997*	3092*	3092	4116		2951	2967*	CU2 M16 T43	A
-word	infanteria	GU3168							3168	GU2	A2
-word	inteligencia	GU3266							3266	GU2	A2
-word	invadir	GU3324							3324	GU2	A2
-word	impugnar	P3128	3128							PA1	A2
-word	indigena	P3176	3176							PA1	A2
-word	interes	P3318	3318							PA1	A2
-word	invitar	P3381	3381							P4 PA2	A
-word	ignorar	T3143		3143						TR79	A2
-word	inmediatamente	T3347		3347						TRdud	A2
-word	ir	TL4488				4488				T191	A
-word	la	P3470	3470		3585*		3540*	3409*	3415*	P4	A
-word	las	P3493	3493*		3608*		3563	3432	3438	CU2 F30 GU2	A
-word	legitimo	P3518	3518		3633*		3588*	3457*	3463*	P4	A
-word	libre	P3548	3548*		3663		3618*	3487*	3493*	M14 M52	A
-word	llegar	P3594	3594*		3709		3664*	3533	3539*	CU2 M16 M52	A
-word	llevar	P3598	3598*		3713		3668*	3537	3543*	CU2 M16	A
-word	lo	P3603	3603		3718*		3673*	3542*	3548*	P4 PA1	A
-word	los	P3620	3620		3735		3690*	3559*	3565*	M16 PA1	A
-word	lugar	P3631	3631		3746*		3701*	3570*	3576*	PA1	A2
-word	lance	T3596		3596						TRdud	A2
-word	lealtad	TL4581				4581				T109	A
-word	limitrofe	TL4642				4642				T191	A
-word	local	TL4686				4686				T191	A
-word	luego	TL4710				4710				T191	A
-word	mandar	P3717	3717*	3842*	3862	4784	3809	3657*	3657	F30 GU2 M14 T191	A
-word	marcha	P3746	3746*	3871*	3891	4813	3838*	3686*	3686*	M52 T191 T43	A
-word	marchar	P3747	3747*	3872*	3892	4814*	3839*	3687	3687	CH1 GU2 M14	A
-word	mariscal	P3758	3758*	3883	3903*	4825*	3850*	3698*	3698*	TRdud	A2
-word	mas	P3763	3763	3888	3908*	4830*	3855*	3703*	3703*	PA1 TRdud	A2
-word	medida	P3800	3800*	3925	3945*	4867*	3892*	3740*	3740*	TR79	A2
-word	mes	P3848	3848	3973*	3993*	4915	3940*	3788*	3788*	P4 PA2 T43	A
-word	militar	P3894	3894*	4019*	4039	4961*	3986*	3834*	3834*	M14	A
-word	ministerio	P3904	3904*	4029*	4049	4971*	3996*	3844*	3844*	M14	A
-word	mismo	P3914	3914*	4039*	4059	4981*	4006*	3854*	3854*	M16	A
-word	modo	P3923	3923*	4048*	4068*	4990*	4015*	3863	3863*	CU2	A2
-word	mover	P3977	3977	4102*	4122*	5044	4069*	3917	3917	CU2 GU2 PA1 T191	A
-word	movimiento	P3981	3981	4106	4126*	5048	4073*	3921*	3921*	PA1 T191 TRdud	A
-word	mula	P3991	3991*	4116*	4136*	5058*	4083*	3931	3931*	CU2	A2
-word	necesario	CH4031						4031		CH1	A2
-word	no	P4090	4090		4235	5135			4015	GU3 M16 P4 T43	A
-word	noche	P4092	4092*		4237	5137*			4017*	M14	A
-word	nombre	P4097	4097		4242*	5142*			4022*	P4	A
-word	numero	P4126	4126*		4271	5171			4051*	M16 T83	A
-word	necesidad	T4197		4197						TRdud	A2
-word	necesitar	T4198		4198						TRdud	A2
-word	ningun	T4211		4211						TRdud	A2
-word	nombramiento	T4220		4220						TR79	A2
-word	nuestro	T4243		4243						TRdud	A2
-word	ocurrir	M4342			4342			4137*		M14	A
-word	orden	M4389			4389			4184*		M16 M52	A
-word	ordenar	M4391			4391			4186		CU2 M14 M16	A
-word	otro	M4413			4413*			4208		CU2	A2
-word	observacion	F4250					4250			F30	A
-word	oficial	P4202	4202							P4	A
-word	obrar	T4288		4288						TRdud	A2
-word	ocupar	T4319		4319						TRdud	A2
-word	pagar	P4297	4297*	4422	4437*	5306*	4382*	4227*	4202*	TRdud	A2
-word	para	P4325	4325	4450	4465	5334	4410	4255	4230	CU2 F39 GU2 M16 P4 T43 TR79	A
-word	parecer	P4334	4334	4459*	4474*	5343*	4419*	4264*	4239*	PA1	A2
-word	parte	P4344	4344*	4469*	4484	5353*	4429*	4274*	4249*	M14 M16	A
-word	particular	P4347	4347*	4472*	4487*	5356	4432*	4277*	4252*	T191	A
-word	partida	P4349	4349*	4474*	4489*	5358	4434*	4279*	4254*	T43	A
-word	pasado	P4353	4353*	4478*	4493*	5362	4438*	4283*	4258*	T43	A
-word	pasar	P4357	4357*	4482	4497*	5366*	4442*	4287*	4262*	TRdud	A2
-word	pascua	P4358	4358	4483*	4498*	5367*	4443*	4288*	4263*	P4	A
-word	permitir	P4455	4455*	4580	4595*	5464*	4540*	4385*	4360*	TRdud	A2
-word	persecucion	P4465	4465*	4590*	4605*	5474*	4550*	4395*	4370	GU3	A2
-word	perseguir	P4467	4467*	4592*	4607*	5476	4552*	4397*	4372	GU1 T43 T83	A
-word	persona	P4471	4471	4596*	4611*	5480*	4556*	4401*	4376*	PA2	A2
-word	peso	P4494	4494*	4619*	4634*	5503*	4579*	4424	4399*	CU2	A2
-word	plagio	P4531	4531*	4656*	4671*	5540*	4616*	4461*	4436	GU1	A2
-word	plaza	P4542	4542*	4667*	4682	5551*	4627*	4472*	4447*	M16	A
-word	pobre	P4556	4556*	4681*	4696*	5565*	4641*	4486	4461*	CH1	A2
-word	poder	P4558	4558*	4683*	4698	5567*	4643*	4488	4463	CH1 GU3 M16	A
-word	por	P4578	4578*	4703	4718	5587	4663*	4508	4483*	CU2 M16 T83 TR79	A
-word	porque	P4582	4582*	4707	4722*	5591*	4667*	4512*	4487*	TRdud	A2
-word	preciso	P4619	4619*	4744*	4759*	5628	4704*	4549*	4524*	T191	A
-word	prefecto	P4626	4626	4751*	4766*	5635*	4711*	4556*	4531*	P4	A
-word	presentar	P4659	4659*	4784*	4799	5668*	4744*	4589*	4564*	M14 M52	A
-word	presente	P4660	4660*	4785	4800	5669*	4745*	4590*	4565*	M16 TR79	A
-word	preso	P4671	4671*	4796*	4811	5680*	4756*	4601*	4576	GU1 M14	A
-word	prestamo	P4672	4672*	4797*	4812*	5681	4757*	4602*	4577*	T191	A
-word	prestar	P4673	4673*	4798	4813*	5682*	4758*	4603*	4578*	TRdud	A2
-word	pretender	P4679	4679*	4804*	4819*	5688*	4764*	4609*	4584	GU2	A2
-word	pronunciar	P4793	4793	4918*	4933*	5802*	4878*	4723*	4698*	P4	A
-word	proporcionar	P4809	4809*	4934	4949*	5818*	4894*	4739*	4714*	TRdud	A2
-word	providencia	P4845	4845*	4970*	4985*	5854*	4930	4775*	4750*	F39	A
-word	prueba	P4863	4863*	4988*	5003*	5872	4948*	4793*	4768*	T109	A
-word	publicamente	P4866	4866	4991*	5006*	5875*	4951*	4796*	4771*	PA1	A2
-word	pueblo	P4870	4870*	4995	5010*	5879*	4955*	4800*	4775*	TRdud	A2
-word	pulsar	P4879	4879	5004*	5019*	5888*	4964*	4809*	4784*	PA1	A2
-word	punto	P4884	4884*	5009*	5024*	5893	4969*	4814*	4789*	T191	A
-word	quedar	CH4846						4846		CU2	A2
-word	que	P4920	4920	5035	5100	5905			4815	GU2 M16 P4 T191 TC TRdud	A
-word	quien	P4937	4937	5052	5117*	5922*			4832*	P4 TRdud	A
-word	ramificacion	P4970	4970	5085*		5943*		4903*		PA1	A2
-word	ramo	P4973	4973	5088*		5946*		4906*		P4	A
-word	razon	P4999	4999*	5114		5974		4932*		TC TR79	A2
-word	realidad	P5004	5004	5119*		5977*		4937*		PA1	A2
-word	recibir	P5039	5039*	5154*		6012		4972		CH1 T191	A
-word	recoger	P5055	5055*	5170*		6028*		4988		CU2	A2
-word	recordar	P5071	5071	5186*		6044*		5004*		P4	A
-word	recurrir	P5086	5086*	5201*		6059		5019*		T191	A
-word	recurso	P5085	5085*	5200		6058*		5018*		TRdud	A2
-word	reemplazo	P5110	5110*	5225*		6083*		5043		CH1	A2
-word	religionario	P5198	5198*	5313*		6171		5131*		T83	A
-word	reo	P5243	5243	5358*		6216*		5176*		P4	A
-word	respecto	P5326	5326*	5441		6299*		5259*		TRdud	A2
-word	retirar	P5362	5362	5477*		6335*		5295*		PA1	A2
-word	reunir	P5374	5374	5489*		6347*		5307*		P4	A
-word	revoltoso	P5389	5389*	5504		6362*		5322*		TRdud	A2
-word	revolucion	P5390	5390	5505*		6363*		5323*		P4 PA2	A
-word	rumbo	P5442	5442	5557		6415		5375*		P4 TC TRdud	A
-word	redoblar	F5172					5172			F39	A
-word	salir	T5606		5606*	5756	6444		5411		CH1 M16 T43	A
-word	santa	T5621		5621	5771*	6459*		5426*		TR79	A2
-word	sin	T5762		5762	5912*	6600*		5567		CU2 TRdud	A2
-word	situar	T5782		5782*	5932*	6620		5587*		T191	A
-word	sobre	T5790		5790*	5940*	6628		5595*		T191	A
-word	sofocar	T5809		5809	5959*	6647*		5614*		TRdud	A2
-word	sostener	T5845		5845	5995*	6683*		5650*		TRdud	A2
-word	sublevar	T5864		5864*	6014*	6702		5669*		T191	A
-word	suceder	T5879		5879*	6029	6717*		5684*		M16	A
-word	suplicar	T5922		5922	6072	6760*		5727*		M16 TRdud	A
-word	situacion	GU5544							5544	GU3	A2
-word	se	P5518	5518							PA1	A2
-word	ser	P5595	5595							P4	A
-word	su	P5811	5811							PA1	A2
-word	suceso	P5757	5757							PA1	A2
-word	temer	P5884	5884*			6837*	6038			F39	A
-word	temor	P5888	5888			6841*	6042*			PA1	A2
-word	tener	P5901	5901			6854	6055*			PA1 T43	A
-word	tomar	P6006	6006			6959*	6160			F39 PA1	A
-word	trastorno	P6117	6117*			7070*	6271			F39	A
-word	triste	P6142	6142			7095*	6296*			PA1	A2
-word	telegrafico	T6029		6029*	6164					M16	A
-word	terror	T6087		6087*	6222					M14	A
-word	tiempo	T6106		6106*	6241					M16	A
-word	todo	T6146		6146	6281					M52 TRdud	A
-word	traer	T6208		6208	6343*					TRdud	A2
-word	transcribir	T6237		6237*	6372					M16	A
-word	tren	T6276		6276*	6411					M14 M52	A
-word	tropa	T6308		6308	6443*					TRdud	A2
-word	urgente	M6530			6530		6392*			M16	A
-word	usted	M6534			6534		6396			F30 M16	A
-word	un	P6200	6200							P4	A
-word	unido	T6368		6368						TRdud	A2
-word	viatico	CH6288						6288		CH1	A2
-word	vigilancia	F6563					6563			F39	A
-word	vapor	P6278	6278*		6598				6153*	M16	A
-word	venir	P6331	6331		6651				6206	GU3 M16 P4	A
-word	ver	P6337	6337		6657*				6212*	P4	A
-word	via	P6365	6365*		6685				6240*	M14 M16	A
-word	vomito	P6451	6451*		6771				6326*	M14	A
-word	varios	T6449		6449						TR79	A2
-word	vestuario	T6521		6521						TR79	A2
-word	parque					5349				11826 p108	C
-word	pretexto					5693				11826 p108	C
-word	tiro					6935				11826 p108	C
-word	pieza					5516				11826 p108	C
-word	vapor					7207				11826 p108, answered in clear p109	A
-word	telegrama or telegrafo					6833				11826 p107	C
-word	gobernador					3969				11826 p107	C
-word	gobierno					3971				11826 p107	C
-word	teniente					6855				11826 p107	C
-word	castigar					2215				11826 p107	C
-word	justicia					4537				11826 p107	C
-word	ordinario					5271				11826 p107	C
-word	orden					5268				11826 p107	C
-word	mayor					4850				11826 p107	C
-word	correspondiente					2660				11826 p107	C
-word	perseguido					5475				11826 p107	C
-word	rebelde					5991				11826 p107	C
-word	dictar (draft has 2123)					3123				11826 p107, one figure changed	D
-word	madrugada		3667							9920 p5	C
-word	asaltar		578							9920 p5	C
-word	hacienda		2925							9920 p5	C
-word	malhechor		3696							9920 p5	C
-word	aprehender		535							9920 p5	C
-word	bandido		694							9920 p5	C
-word	declaracion		1592							9920 p5	C
-word	revelar		5376							9920 p5	C
-word	proximo		4858							9920 p5	C
-word	levantamiento		3531							9920 p5	C
-word	suspender		5817							9920 p5	C
-word	ejecucion		2121							9920 p5	C
-word	hasta		2933							9920 p5	C
-word	nuevo		4119							9920 p5	C
-word	rural		5444							9920 p5; the minister's answer pp5-6 has "oficial de rurales"	C+
-word	ser				5870					9920 p36	C
-word	cumplido				1586					9920 p36	C
-word	identificar		3040							9920 p5, a guess	D
-number	uno	P8310	8310*		8315*	1456*				clear copies 9920 p2, p17-18; 11816 p44; 11958 p82, p190	B
-number	dos	P8311	8311*		8316	1457*				clear copies 9920 p2, p17-18; 11816 p44; 11958 p82, p190	A
-number	tres	P8312	8312*		8317*	1458*				clear copies 9920 p2, p17-18; 11816 p44; 11958 p82, p190	B
-number	cuatro	P8313	8313*		8318*	1459*				clear copies 9920 p2, p17-18; 11816 p44; 11958 p82, p190	B
-number	cinco	P8314	8314*		8319*	1460*				clear copies 9920 p2, p17-18; 11816 p44; 11958 p82, p190	B
-number	seis	P8315	8315*		8320*	1461*				clear copies 9920 p2, p17-18; 11816 p44; 11958 p82, p190	B
-number	siete	P8316	8316*		8321*	1462*				clear copies 9920 p2, p17-18; 11816 p44; 11958 p82, p190	B
-number	ocho	P8317	8317*		8322	1463*				clear copies 9920 p2, p17-18; 11816 p44; 11958 p82, p190	A
-number	nueve	P8318	8318*		8323*	1464*				clear copies 9920 p2, p17-18; 11816 p44; 11958 p82, p190	B
-number	diez	P8319	8319*		8324*	1465*				clear copies 9920 p2, p17-18; 11816 p44; 11958 p82, p190	B
-number	once	P8320	8320*		8325*	1466				clear copies 9920 p2, p17-18; 11816 p44; 11958 p82, p190	A
-number	doce	P8321	8321*		8326*	1467*				clear copies 9920 p2, p17-18; 11816 p44; 11958 p82, p190	B
-number	trece	P8322	8322*		8327*	1468				clear copies 9920 p2, p17-18; 11816 p44; 11958 p82, p190	A
-number	catorce	P8323	8323*		8328*	1469*				clear copies 9920 p2, p17-18; 11816 p44; 11958 p82, p190	B
-number	quince	P8324	8324*		8329*	1470*				clear copies 9920 p2, p17-18; 11816 p44; 11958 p82, p190	B
-number	dieciseis	P8325	8325*		8330*	1471*				clear copies 9920 p2, p17-18; 11816 p44; 11958 p82, p190	B
-number	diecisiete	P8326	8326*		8331*	1472*				clear copies 9920 p2, p17-18; 11816 p44; 11958 p82, p190	B
-number	dieciocho	P8327	8327*		8332*	1473*				clear copies 9920 p2, p17-18; 11816 p44; 11958 p82, p190	B
-number	diecinueve	P8328	8328*		8333*	1474*				clear copies 9920 p2, p17-18; 11816 p44; 11958 p82, p190	B
-number	veinte	P8329	8329*		8334	1475				clear copies 9920 p2, p17-18; 11816 p44; 11958 p82, p190	A
-number	treinta	P8330	8330*		8335*	1476*				clear copies 9920 p2, p17-18; 11816 p44; 11958 p82, p190	B
-number	cuarenta	P8331	8331*		8336*	1477*				clear copies 9920 p2, p17-18; 11816 p44; 11958 p82, p190	B
-number	cincuenta	P8332	8332*		8337*	1478				clear copies 9920 p2, p17-18; 11816 p44; 11958 p82, p190	A
-number	sesenta	P8333	8333*		8338*	1479*				clear copies 9920 p2, p17-18; 11816 p44; 11958 p82, p190	B
-number	setenta	P8334	8334*		8339*	1480*				clear copies 9920 p2, p17-18; 11816 p44; 11958 p82, p190	B
-number	ochenta	P8335	8335*		8340*	1481*				clear copies 9920 p2, p17-18; 11816 p44; 11958 p82, p190	B
-number	noventa	P8336	8336*		8341*	1482*				clear copies 9920 p2, p17-18; 11816 p44; 11958 p82, p190	B
-number	cien	P8337	8337		8342*	1483*				clear copies 9920 p2, p17-18; 11816 p44; 11958 p82, p190	A
-number	doscientos	P8338	8338		8343*	1484				clear copies 9920 p2, p17-18; 11816 p44; 11958 p82, p190	A
-number	trescientos	P8339	8339		8344*	1485*				clear copies 9920 p2, p17-18; 11816 p44; 11958 p82, p190	A
-ordinal	1st	P8350	8350*		8355	1496*				9920 p12, p53; 11816 p44	A
-ordinal	2nd	P8351	8351*		8356	1497*				9920 p12, p53; 11816 p44	A
-ordinal	6th	P8355	8355*		8360*	1501				9920 p12, p53; 11816 p44	A
-ordinal	20th	P8369	8369*		8374*	1515*				9920 p12, p53; 11816 p44	B
-state	Guanajuato					314				11816 p44; 11958 p82; count of the states in order	A
-state	Michoacan					319				11816 p44; 11958 p82; count of the states in order	A
-state	Sinaloa					326				11816 p44; 11958 p82; count of the states in order	B
-name	Celaya		7172							9920 p2/p4	A
-name	Salvatierra		7187							9920 p2/p4	A
-name	Zinapecuaro		7293							9920 p2/p4	A
-name	Mazatlan		7379							9920 p2/p4	A
-name	General Ceballos		7977							9920 p2/p4	A
-name	Franco		2730							9920 p2/p4	A
-name	Leon		7180							9920 p2/p4	A
-syllable	a	P30	30*	298*	20*	5*	33*	9*	55*	one list, same distance for all syllables; values from the clear copies	A
-syllable	al	P40	40*	288*	30*	15*	43*	19*	65*	one list, same distance for all syllables; values from the clear copies	A
-syllable	an	P42	42*	286*	32*	17*	45*	21*	67*	one list, same distance for all syllables; values from the clear copies	A
-syllable	ar	P45	45*	283*	35*	20*	48*	24*	70*	one list, same distance for all syllables; values from the clear copies	A
-syllable	as	P46	46*	282*	36*	21*	49*	25*	71*	one list, same distance for all syllables; values from the clear copies	A
-syllable	bl	P58	58*	270*	48*	33*	61*	37*	83*	by count between known syllables	B
-syllable	ch	P66	66*	262*	56*	41*	69*	45*	91*	one list, same distance for all syllables; values from the clear copies	A
-syllable	ci	P67	67*	261*	57*	42*	70*	46*	92*	one list, same distance for all syllables; values from the clear copies	A
-syllable	co	P69	69*	259*	59*	44*	72*	48*	94*	one list, same distance for all syllables; values from the clear copies	A
-syllable	cu	P71	71*	257*	61*	46*	74*	50*	96*	one list, same distance for all syllables; values from the clear copies	A
-syllable	d	P73	73*	255*	63*	48*	76*	52*	98*	one list, same distance for all syllables; values from the clear copies	A
-syllable	da	P74	74*	254*	64*	49*	77*	53*	99*	one list, same distance for all syllables; values from the clear copies	A
-syllable	de	P75	75*	253*	65*	50*	78*	54*	100*	one list, same distance for all syllables; values from the clear copies	A
-syllable	do	P77	77*	251*	67*	52*	80*	56*	102*	one list, same distance for all syllables; values from the clear copies	A
-syllable	e	P81	81*	247*	71*	56*	84*	60*	106*	one list, same distance for all syllables; values from the clear copies	A
-syllable	el	P91	91*	237*	81*	66*	94*	70*	116*	one list, same distance for all syllables; values from the clear copies	A
-syllable	en	P93	93*	235*	83*	68*	96*	72*	118*	one list, same distance for all syllables; values from the clear copies	A
-syllable	er	P97	97*	231*	87*	72*	100*	76*	122*	one list, same distance for all syllables; values from the clear copies	A
-syllable	es	P98	98*	230*	88*	73*	101*	77*	123*	one list, same distance for all syllables; values from the clear copies	A
-syllable	ex	P103	103*	225*	93*	78*	106*	82*	128*	one list, same distance for all syllables; values from the clear copies	A
-syllable	ez	P104	104*	224*	94*	79*	107*	83*	129*	one list, same distance for all syllables; values from the clear copies	A
-syllable	fa	P106	106*	222*	96*	81*	109*	85*	131*	one list, same distance for all syllables; values from the clear copies	A
-syllable	fr	P111	111*	217*	101*	86*	114*	90*	136*	one list, same distance for all syllables; values from the clear copies	A
-syllable	fu	P112	112*	216*	102*	87*	115*	91*	137*	one list, same distance for all syllables; values from the clear copies	A
-syllable	ge	P116	116*	212*	106*	91*	119*	95*	141*	one list, same distance for all syllables; values from the clear copies	A
-syllable	gi	P117	117*	211*	107*	92*	120*	96*	142*	one list, same distance for all syllables; values from the clear copies	A
-syllable	ic	P134	134*	194*	124*	109*	137*	113*	159*	by count between known syllables	B
-syllable	ig	P138	138*	190*	128*	113*	141*	117*	163*	by count between known syllables	B
-syllable	ij	P140	140*	188*	130*	115*	143*	119*	165*	by count between known syllables	B
-syllable	ja	P157	157*	171*	147*	132*	160*	136*	182*	one list, same distance for all syllables; values from the clear copies	A
-syllable	la	P173	173*	155*	163*	148*	176*	152*	198*	one list, same distance for all syllables; values from the clear copies	A
-syllable	lo	P176	176*	152*	166*	151*	179*	155*	201*	one list, same distance for all syllables; values from the clear copies	A
-syllable	ma	P186	186*	142*	176*	161*	189*	165*	211*	one list, same distance for all syllables; values from the clear copies	A
-syllable	me	P187	187*	141*	177*	162*	190*	166*	212*	one list, same distance for all syllables; values from the clear copies	A
-syllable	mi	P188	188*	140*	178*	163*	191*	167*	213*	one list, same distance for all syllables; values from the clear copies	A
-syllable	n	P192	192*	136*	182*	167*	195*	171*	217*	one list, same distance for all syllables; values from the clear copies	A
-syllable	na	P193	193*	135*	183*	168*	196*	172*	218*	one list, same distance for all syllables; values from the clear copies	A
-syllable	ni	P195	195*	133*	185*	170*	198*	174*	220*	one list, same distance for all syllables; values from the clear copies	A
-syllable	no	P196	196*	132*	186*	171*	199*	175*	221*	one list, same distance for all syllables; values from the clear copies	A
-syllable	ny (n tilde)	P199	199*	129*	189*	174*	202*	178*	224*	one list, same distance for all syllables; values from the clear copies	A
-syllable	o	P200	200*	128*	190*	175*	203*	179*	225*	one list, same distance for all syllables; values from the clear copies	A
-syllable	ol	P212	212*	116*	202*	187*	215*	191*	237*	by count between known syllables	B
-syllable	on	P214	214*	114*	204*	189*	217*	193*	239*	one list, same distance for all syllables; values from the clear copies	A
-syllable	pa	P227	227*	101*	217*	202*	230*	206*	252*	one list, same distance for all syllables; values from the clear copies	A
-syllable	pe	P228	228*	100*	218*	203*	231*	207*	253*	one list, same distance for all syllables; values from the clear copies	A
-syllable	pi	P231	231*	97*	221*	206*	234*	210*	256*	one list, same distance for all syllables; values from the clear copies	A
-syllable	r	P240	240*	88*	230*	215*	243*	219*	265*	one list, same distance for all syllables; values from the clear copies	A
-syllable	re	P242	242*	86*	232*	217*	245*	221*	267*	one list, same distance for all syllables; values from the clear copies	A
-syllable	ri	P244	244*	84*	234*	219*	247*	223*	269*	one list, same distance for all syllables; values from the clear copies	A
-syllable	ro	P245	245*	83*	235*	220*	248*	224*	270*	one list, same distance for all syllables; values from the clear copies	A
-syllable	s	P248	248*	80*	238*	223*	251*	227*	273*	one list, same distance for all syllables; values from the clear copies	A
-syllable	sa	P249	249*	79*	239*	224*	252*	228*	274*	by count between known syllables	B
-syllable	se	P252	252*	76*	242*	227*	255*	231*	277*	one list, same distance for all syllables; values from the clear copies	A
-syllable	su	P258	258*	70*	248*	233*	261*	237*	283*	one list, same distance for all syllables; values from the clear copies	A
-syllable	ta	P261	261*	67*	251*	236*	264*	240*	286*	one list, same distance for all syllables; values from the clear copies	A
-syllable	te	P262	262*	66*	252*	237*	265*	241*	287*	one list, same distance for all syllables; values from the clear copies	A
-syllable	ti	P264	264*	64*	254*	239*	267*	243*	289*	one list, same distance for all syllables; values from the clear copies	A
-syllable	tr	P267	267*	61*	257*	242*	270*	246*	292*	one list, same distance for all syllables; values from the clear copies	A
-syllable	tu	P268	268*	60*	258*	243*	271*	247*	293*	one list, same distance for all syllables; values from the clear copies	A
-syllable	ve	P295	295*	33*	285*	270*	298*	274*	320*	one list, same distance for all syllables; values from the clear copies	A
-syllable	y	P315	315*	13*	305*	290*	318*	294*	340*	one list, same distance for all syllables; values from the clear copies	A
-syllable	za	P322	322*	6*	312*	297*	325*	301*	347*	one list, same distance for all syllables; values from the clear copies	A
+# Source: issue #4252, Joshua Farrow (warrofua) with Anthropic Claude, 26 Dec 2026, CC BY 4.0; as posted. It replaces the first table (issue #4237). Page numbers of exps. 12074, 12075, 11686, 11837 and 11838 are those of the contributor's notes; in the PDF some are one page off.
+# Word code of the Mexican War Ministry 1877-79, second state of the key (26 Dec 2026). 
+# "place" = Patino's number: the common list. The other columns = place + one constant for each setting and first letter (shifts_final.json). Star = computed, not seen.
+# Grades: A clear copy or gloss of 1877-79; A2 the same, one telegram, copied by one hand or from targets/trevino1878b; B by count; C2 by place and sense in two or more independent telegrams, or backed by an answer; C+ by place and sense, and next to (or two from) a proved neighbour that fixes it closely; C by place and sense in one telegram; D conjecture.
+# Settings: P Patino, T Trevino, M Mier y Teran, TL Tolentino, F Flores, CH Guerrero (June 1878), GU Mena, AC Cuellar at Acapulco (Feb 1878; PROPOSED only: no clear copy; its constants for c e f p q r s come from the sense of that one telegram).
+kind	place	word	grade	P	T	M	TL	F	CH	GU	AC	source
+word	332	abandonar	A2	332	427*	377*	1561*	342*		357*		PA1
+word	349	absoluto	A	349*	444*	394*	1578	359*		374*		12075 p10
+word	358	acaso	A2	358	453*	403*	1587*	368*		383*		PA1
+word	369	acuerdo	A	369*	464*	414	1598*	379*		394*		11837 p149-159
+word	414	agregar	A	414	509*	459*	1643*	424*		439*		PA1
+word	440	alguno	A	440*	535*	485	1669	450*		465*		11837 p152-157; TC
+word	445	alistar	A	445	540*	490*	1674*	455*		470*		P4
+word	448	alli	A	448	543*	493*	1677*	458*		473*		P4
+word	465	amagar	C	465*	560*	510*	1694*	475*		490*		11686 p54
+word	471	americano	A	471*	566*	516	1700*	481*		496*		MT2
+word	475	amigo	A2	475*	570	520*	1704*	485*		500*		TRdud
+word	503	anoche or anteayer	C	503*	598*	548*	1732*	513*		528*		12075 p5
+word	509	anterior	A2	509	604*	554*	1738*	519*		534*		PA1
+word	520	aparecer	A	520*	615*	565*	1749	530*		545		GU1; TA
+word	535	aprehender	A	535*	630*	580	1764*	545*		560*		11837 p152-157
+word	539	aprobar	A	539*	634*	584	1768*	549*		564*		11837 p152-157
+word	547	aqui	C2	547*	642*	592*	1776*	557*		572*		12075 p5 TL 1776; 11686 p54 F 557
+word	551	arbitrar	A	551*	646*	596*	1780	561*		576*		TO4
+word	558	arma	A	558	653*	603	1787	568*		583*		11837 p152-157; P4 T191; TB
+word	567	arriba	A	567*	662*	612*	1796*	577		592*		FL2
+word	578	asaltar	C	578*	673*	623*	1807*	588*		603*		9920 p5
+word	592	asi	A	592*	687	637*	1821	602*		617*		TC; TR79
+word	603	asunto	A	603*	698*	648	1832*	613*		628*		11837 p152-157
+word	625	aumentar	A2	625*	720*	670*	1854*	635*		650		GU3
+word	626	aun	A	626*	721*	671*	1855	636*		651*		12075 p10
+word	627	aunque	A2	627*	722	672*	1856*	637*		652*		TRdud
+word	636	autoridad	A	636*	731*	681*	1865	646*		661*		12075 p10
+word	639	auxilio	C	639*	734*	684*	1868*	649*		664*		11686 p54
+word	646	averiguar	C+	646*	741*	691*	1875*	656*		671*		9920 p19: one before avisar 647
+word	647	avisar	A	647*	742*	692*	1876	657*		672*		TB
+word	650	ayudar	A2	650*	745	695*	1879*	660*		675*		TRdud
+word	679	bajo	A	679	779*	729*	1899*					P4
+word	694	bandido	C	694*	794*	744*	1914*					9920 p5
+word	702	barba	A	702	802*	752*	1922*					P4
+word	712	batallon	A	712*	812	762	1932					12074 p77-79; MT1; TR79
+word	731	bien	A	731*	831*	781	1951*					MT3
+word	758	blanco	A	758	858*	808*	1978*					P4
+word	857	caballeria	A	857	957*	902	2052*	897*	827*	862	882*	11837 p149-159; GU2; GU2 P4
+word	862	caballo	A	862*	962*	907*	2057	902*	832*	867	887*	GU2; TO4
+word	874	cada	A	874	974*	919*	2069*	914*	844	879*	899*	CU2; PA1
+word	887	calamidad	A2	887	987*	932*	2082*	927*	857*	892*	912*	PA1
+word	902	calmar	C	902*	1002*	947*	2097*	942*	872*	907*	927*	11676 p34
+word	916	cambiar	C	916*	1016*	961*	2111*	956*	886*	921*	941*	9920 p9 (P 916 1cs); the minister had blamed the Prefect, p8
+word	957	capitan	A	957*	1057*	1002	2152*	997*	927*	962*	982*	MT3
+word	958	capitanear	A	958	1058*	1003*	2153*	998*	928*	963*	983*	P4
+word	975	carcel	C	975*	1075*	1020*	2170*	1015*	945*	980*	1000*	11838 p41
+word	984	carga	A2	984*	1084*	1029*	2179*	1024*	954	989*	1009*	CU2
+word	1004	carta	A2	1004	1104*	1049*	2199*	1044*	974*	1009*	1029*	PA1
+word	1009	casa	A	1009	1109*	1054*	2204*	1049*	979*	1014*	1034*	P4
+word	1020	castigar	C	1020*	1120*	1065*	2215*	1060*	990*	1025*	1045*	11826 p107
+word	1035	caudal	A2	1035*	1135	1080*	2230*	1075*	1005*	1040*	1060*	TRdud
+word	1037	causa	A2	1037*	1137*	1082*	2232*	1077*	1007*	1042	1062*	GU1
+word	1128	circulo	A2	1128*	1228	1173*	2323*	1168*	1098*	1133*	1153*	TRdud
+word	1137	ciudad	A	1137*	1237*	1182*	2332*	1177	1107*	1142*	1162*	FL1
+word	1141	clamar	A2	1141*	1241	1186*	2336*	1181*	1111*	1146*	1166*	TRdud
+word	1194	comandante	A	1194*	1294*	1239	2389	1234*	1164*	1199*	1219*	11837 p152-157; MT1; TO0
+word	1199	combinacion	A2	1199*	1299	1244*	2394*	1239*	1169*	1204*	1224*	TRdud
+word	1212	comision	A	1212*	1312*	1257*	2407	1252*	1182*	1217*	1237*	12075 p5
+word	1216	como	A2	1216*	1316	1261*	2411*	1256*	1186*	1221*	1241*	TR79
+word	1235	compania	C	1235*	1335*	1280*	2430*	1275*	1205*	1240*	1260*	9920 p55, 12075 p10 (gap of the clerk)
+word	1242	completo	A	1242*	1342*	1287*	2437	1282*	1212*	1247*	1267*	TA
+word	1256	comprometer	A	1256	1356*	1301	2451*	1296*	1226*	1261*	1281*	11837 p152-157; P4
+word	1263	comunicar	A2	1263	1363*	1308*	2458*	1303*	1233*	1268*	1288*	PA1
+word	1265	con	A	1265	1365	1310	2460	1305*	1235*	1270	1290*	11837 p149-159; GU2; GU2 P4 T43 TRdud; TO4
+word	1281	concluir	A2	1281*	1381	1326*	2476*	1321*	1251*	1286*	1306*	TRdud
+word	1294	condicion	A2	1294*	1394	1339*	2489*	1334*	1264*	1299*	1319*	TRdud
+word	1299	conducta	A2	1299*	1399	1344*	2494*	1339*	1269*	1304*	1324*	TRdud
+word	1300	conducto	A	1300*	1400*	1345	2495*	1340*	1270*	1305*	1325*	11837 p152-157
+word	1307	confianza	A	1307*	1407*	1352	2502	1347*	1277*	1312*	1332*	11837 p149-159; 12074 p77-79
+word	1342	conocimiento	C	1342*	1442*	1387*	2537*	1382*	1312*	1347*	1367*	11837 p15
+word	1359	consignar	A	1359*	1459*	1404	2554*	1399*	1329*	1364*	1384*	11837 p152-157
+word	1389	contar	A	1389	1489	1434*	2584*	1429*	1359*	1394	1414*	GU2; GU2 P4 TRdud
+word	1395	contestar	A	1395*	1495*	1440	2590*	1435*	1365*	1400*	1420*	11837 p152-157
+word	1403	contra	C	1403*	1503*	1448*	2598*	1443*	1373*	1408*	1428*	9920 p55
+word	1430	conveniente	A	1430*	1530*	1475	2625	1470*	1400*	1435*	1455*	MT1; TB,TC
+word	1432	convenir	A2	1432*	1532*	1477*	2627*	1472*	1402	1437*	1457*	CU2
+word	1454	coronel	A	1454*	1554	1499	2649	1494*	1424*	1459*	1479*	11837 p149-159; T43 TRdud; TO4
+word	1460	correo	A	1460*	1560	1505*	2655	1500*	1430*	1465*	1485*	TC; TR79
+word	1463	correspondencia	C	1463*	1563*	1508*	2658*	1503*	1433*	1468*	1488*	11837 p15
+word	1465	correspondiente	C+	1465*	1565*	1510*	2660*	1505*	1435*	1470*	1490*	11826 p107; two after correspondencia
+word	1479	costar	A2	1479*	1579*	1524*	2674*	1519*	1449	1484*	1504*	CU2
+word	1485	crear	A2	1485*	1585*	1530*	2680*	1525*	1455*	1490	1510*	GU3
+word	1490	creer	A	1490*	1590*	1535	2685*	1530*	1460*	1495*	1515*	MT2
+word	1503	cruz	A2	1503*	1603	1548*	2698*	1543*	1473*	1508*	1528*	TR79
+word	1511	cualquiera	A	1511*	1611*	1556*	2706*	1551	1481*	1516*	1536*	FL2
+word	1513	cuando	C	1513*	1613*	1558*	2708*	1553*	1483*	1518*	1538*	11837 p15
+word	1518	cuartel	C	1518*	1618*	1563*	2713*	1558*	1488*	1523*	1543*	11676 p34
+word	1526	cuerpo	A	1526	1626*	1571	2721	1566*	1496*	1531*	1551*	12074 p77-79; MT1; PA1; TO4
+word	1541	cumplido	C+	1541*	1641*	1586*	2736*	1581*	1511*	1546*	1566*	9920 p36: one before cumplir
+word	1542	cumplir	A	1542*	1642*	1587*	2737*	1582	1512*	1547*	1567*	FL1
+word	1554	cuyo	A	1554	1654*	1599*	2749*	1594*	1524*	1559*	1579*	P4
+word	1569	dar	A	1569*	1674*	1624	2754*	1619*	1534*	1574*		MT1
+word	1572	de	A	1572	1677*	1627*	2757*	1622	1537*	1577		FL1; GU2; PA1
+word	1589	decimetro	A2	1589*	1694	1644*	2774*	1639*	1554*	1594*		TRdud
+word	1589	decir	A2	1589*	1694*	1644*	2774*	1639*	1554	1594*		CH1
+word	1592	declaracion	C+	1592*	1697*	1647*	2777*	1642*	1557*	1597*		9920 p5: one before declarar 1593
+word	1593	declarar	A	1593	1698*	1648*	2778*	1643*	1558*	1598*		P4
+word	1626	del	A	1626	1731	1681*	2811	1676*	1591*	1631*		P4 T43 TR79; TO4; TR79
+word	1643	demasiado	A2	1643*	1748	1698*	2828*	1693*	1608*	1648*		TRdud
+word	1649	demorar	A	1649*	1754*	1704*	2834	1699*	1614*	1654*		TO4
+word	1663	depender	A	1663*	1768*	1718	2848*	1713*	1628*	1668*		11837 p152-157
+word	1765	desconocer	A	1765*	1870*	1820*	2950	1815*	1730*	1770*		TB
+word	1779	desde	A	1779*	1884*	1834*	2964	1829*	1744*	1784*		TB
+word	1809	desertor	A	1809	1914*	1864*	2994*	1859*	1774*	1814*		P4
+word	1816	desgracia	A2	1816*	1921	1871*	3001*	1866*	1781*	1821*		TRdud
+word	1840	desmoralizacion	A	1840*	1945*	1895	3025*	1890*	1805*	1845*		MT1
+word	1893	destruir	A	1893*	1998*	1948*	3078	1943*	1858*	1898*		TB
+word	1908	determinacion	A	1908*	2013*	1963	3093*	1958*	1873*	1913*		MT2
+word	1924	dia	A	1924	2029*	1979	3109	1974*	1889*	1929*		11837 p152-157; PA1; TB,TC
+word	1934	dicho	A	1934*	2039*	1989	3119	1984*	1899*	1939*		MT1; TB
+word	1938	dictar	D	1938*	2043*	1993*	3123*	1988*	1903*	1943*		11826 p107: draft has 2123, one figure changed
+word	1949	dificil	A	1949*	2054*	2004*	3134	1999*	1914*	1954		GU3; TB
+word	1960	diligencia	A	1960*	2065*	2015	3145*	2010*	1925*	1965*		11837 p152-157
+word	1977	director	A	1977*	2082*	2032	3162*	2027*	1942*	1982*		11837 p152-157
+word	1978	dirigir	A2	1978	2083*	2033*	3163*	2028*	1943*	1983*		PA2
+word	1986	disculpar	A2	1986*	2091	2041*	3171*	2036*	1951*	1991*		TRdud
+word	2013	disponer	A2	2013*	2118*	2068*	3198*	2063*	1978	2018*		CH1
+word	2015	disposicion	A	2015*	2120*	2070	3200*	2065	1980*	2020*		11837 p152-157; FL1
+word	2028	distrito	A	2028	2133*	2083	3213*	2078*	1993	2033*		11837 p152-157; CH1; PA1
+word	2041	divulgar	A2	2041	2146*	2096*	3226*	2091*	2006*	2046*		PA2
+word	2065	don	A	2065	2170*	2120*	3250*	2115*	2030*	2070*		P4
+word	2070	donde	A2	2070*	2175*	2125*	3255*	2120*	2035	2075*		CU2
+word	2116	efecto	A2	2116*	2221	2191*	3287*	2171*	2085*	2111*	2146*	TR79
+word	2121	ejecucion	C	2121*	2226*	2196*	3292*	2176*	2090*	2116*	2151*	9920 p5
+word	2127	ejercito	A	2127	2232*	2202*	3298*	2182*	2096*	2122*	2157*	P4
+word	2128	el	A	2128	2233*	2203*	3299*	2183*	2097*	2123*	2158*	PA1
+word	2130	ello	A2	2130*	2235	2205*	3301*	2185*	2099*	2125*	2160*	TRdud
+word	2132	eleccion	A	2132*	2237*	2207*	3303	2187*	2101*	2127*	2162*	12075 p10
+word	2135	elemento	A	2135*	2240*	2210	3306*	2190*	2104*	2130*	2165*	11837 p149-159
+word	2147	embarcar	A	2147*	2252*	2222	3318*	2202*	2116*	2142*	2177*	MT2
+word	2178	empatar	A	2178*	2283*	2253*	3349	2233*	2147*	2173*	2208*	TO0
+word	2220	encontrar	A	2220	2325*	2295*	3391*	2275*	2189*	2215*	2250*	P4
+word	2228	energia	A	2228*	2333*	2303	3399	2283*	2197*	2223*	2258*	11837 p152-157; TO0
+word	2240	enfermedad	C	2240*	2345*	2315*	3411*	2295*	2209*	2235*	2270*	11676 p34
+word	2272	entender	C	2272*	2377*	2347*	3443*	2327*	2241*	2267*	2302*	11838 p41
+word	2277	entero	A	2277*	2382*	2352*	3448	2332*	2246*	2272*	2307*	12074 p77-79
+word	2285	entrar	A2	2285	2390*	2360*	3456*	2340*	2254*	2280*	2315*	PA2
+word	2298	enviar	C	2298*	2403*	2373*	3469*	2353*	2267*	2293*	2328*	11837 p15
+word	2336	escandalo	C	2336*	2441*	2411*	3507*	2391*	2305*	2331*	2366*	11676 p34
+word	2343	escaso	A	2343	2448*	2418*	3514*	2398*	2312*	2338*	2373*	P4
+word	2371	esa	A	2371*	2476*	2446	3542*	2426*	2340*	2366*	2401*	11837 p152-157; MT3
+word	2373	ese	A	2373*	2478*	2448	3544*	2428*	2342	2368*	2403*	CU2; MT1
+word	2393	esperar	A2	2393	2498*	2468*	3564*	2448*	2362*	2388*	2423*	PA1
+word	2397	espiar	A	2397*	2502*	2472	3568*	2452*	2366*	2392*	2427*	11837 p152-157
+word	2401	estallar	A	2401	2506*	2476*	3572*	2456*	2370*	2396*	2431*	P4
+word	2406	estar	A	2406	2511*	2481	3577*	2460	2375*	2401	2436*	11837 p152-157; F30 GU1 P4; FL1; GU1; also at [2405]
+word	2407	estatura	A	2407	2512*	2482*	3578*	2462*	2376*	2402*	2437*	P4
+word	2408	esta	A	2408*	2513	2483	3579*	2463*	2377*	2403*	2438*	11837 p152-157; M14 M16 TRdud; MT1
+word	2409	este	A	2409*	2514	2485	3580*	2464*	2378*	2404*	2439*	11837 p152-157; TR79; also at [2410]
+word	2410	esto	A2	2410*	2515*	2485*	3581*	2465*	2379*	2405	2440*	GU2
+word	2410	estos	A2	2410	2515*	2485*	3581*	2465*	2379*	2405*	2440*	PA1
+word	2425	estado	A	2425	2530*	2500	3596	2480*	2394*	2420*	2455*	11837 p149-159; 12074 p77-79; PA1
+word	2453	evitar	A	2453*	2558*	2528	3624*	2508	2422*	2448*	2483*	11837 p152-157; FL2; MT1
+word	2509	expeditar	A	2509*	2614*	2584*	3680	2564*	2478*	2504*	2539*	TB
+word	2516	explicacion	A	2516*	2621*	2591	3687*	2571*	2485*	2511*	2546*	MT1
+word	2517	explicar	A2	2517*	2622	2592*	3688*	2572*	2486*	2512*	2547*	TR79
+word	2520	explorar	A	2520*	2625*	2595*	3691*	2575	2489*	2515*	2550*	FL1
+word	2524	expresar	C	2524*	2629*	2599*	3695*	2579*	2493*	2519*	2554*	11838 p41
+word	2536	exterminar	A2	2536*	2641*	2611*	3707*	2591*	2505*	2531	2566*	GU1
+word	2537	exterminio	A	2537*	2642*	2612*	3708	2592*	2506*	2532*	2567*	TA
+word	2548	extranar	A2	2548*	2653	2623*	3719*	2603*	2517*	2543*	2578*	TR79
+word	2551	extraordinario	C2	2551*	2656*	2626*	3722*	2606*	2520*	2546*	2581*	11686 p54 F 2606; 11838 p41 M 2626
+word	2589	falso	C+	2589*		2674*	3748*		2558*	2579*	2619*	11676 p34: one before falta
+word	2590	falta	A	2590*		2675*	3749		2559	2580*	2620*	12075 p10; CU2
+word	2591	faltar	C+	2591*		2676*	3750*		2560*	2581*	2621*	9920 p9: one after falta
+word	2611	fatiga	A	2611*		2696*	3770		2580*	2601*	2641*	TO4
+word	2625	federacion	A	2625*		2710	3784		2594*	2675	2655*	12075 p10; GU3; MT2; also at [2685]
+word	2680	flete	A2	2680*		2765*	3839*		2649	2670*	2710*	CU2
+word	2748	frontera	A	2748*		2833*	3907		2717*	2738*	2778*	TB
+word	2756	fuerza	A	2756*		2841	3915		2725*	2746	2786*	11837 p149-159; 12075 p10; GU3; MT2; TB,TC
+word	2810	gavilla	A	2810*	2915*	2915*	3950			2795		GU1; TA
+word	2811	gefe	A	2811*	2916	2916	3951*			2796*		MT2; TR79
+word	2814	general	A	2814	2919*	2919	3954			2799*		11837 p215-217; P4 T191; TB
+word	2817	gente	A	2817	2922	2922*	3957*			2802*		P4 TRdud
+word	2829	gobernador	C	2829*	2934*	2934*	3969*			2814*		11826 p107
+word	2831	gobierno	C2	2831*	2936*	2936*	3971*			2816*		11826 p107 TL 3971; 11837 p15 M 2936 "a este gobierno"; 12075 p10 and 9920 p55 (number damaged)
+word	2836	gordo	A	2836	2941*	2941*	3976*			2821*		P4
+word	2873	guarnicion	A	2873*	2978*	2978*	4013			2858*		TB
+word	2876	guerrero	A2	2876*	2981	2981*	4016*			2861*		TRdud
+word	2878	guia	A2	2878*	2983	2983*	4018*			2863*		TRdud
+word	2905	haber	A	2905	3000*	3000	4025		2859*	2875*		11837 p152-157; PA1; TB
+word	2910	habitante	A	2910*	3005*	3005*	4030		2864*	2880*		12075 p10
+word	2920	hacer	A	2920	3015	3015	4040*		2874	2890*		11837 p152-157; CU2; CU2 M16 P4 TRdud; MT2
+word	2925	hacienda	C	2925*	3020*	3020*	4045*		2879*	2895*		9920 p5
+word	2930	hallar	A2	2930*	3025	3025*	4050*		2884*	2900*		TRdud
+word	2933	hasta	C	2933*	3028*	3028*	4053*		2887*	2903*		9920 p5
+word	2963	hombre	A	2963	3058	3058	4083*		2917*	2933		11837 p149-159; GU2; GU2 P4 TRdud
+word	2997	hoy	A	2997*	3092*	3092	4116		2951	2967*		CU2; MT2; TO4; also at [2996]
+word	3470	la	A	3470		3585*	4550	3540*	3409*	3415*		12075 p10; P4
+word	3493	las	A	3493*		3608	4573*	3563	3432	3438		11837 p152-157; CU2; FL1; GU2
+word	3501	lealtad	A	3501*		3616*	4581	3571*	3440*	3446*		TO0
+word	3518	legitimo	A	3518		3633*	4598*	3588*	3457*	3463*		P4
+word	3531	levantamiento	C	3531*		3646*	4611*	3601*	3470*	3476*		9920 p5
+word	3534	ley	C	3534*		3649*	4614*	3604*	3473*	3479*		9920 p9
+word	3538	libertad	A	3538*		3653	4618*	3608*	3477*	3483*		11837 p152-157
+word	3548	libre	A	3548*		3663	4628*	3618*	3487*	3493*		11837 p149-159; MT1
+word	3562	limitrofe	A	3562*		3677*	4642	3632*	3501*	3507*		TB
+word	3594	llegar	A	3594*		3709	4674*	3664*	3533	3539*		CU2; MT2
+word	3598	llevar	A	3598*		3713	4678*	3668*	3537	3543*		CU2; MT2
+word	3603	lo	A	3603		3718*	4683*	3673*	3542*	3548*		PA1
+word	3606	local	A	3606*		3721*	4686	3676*	3545*	3551*		12075 p10; TB
+word	3607	localidad	A	3607*		3722*	4687	3677*	3546*	3552*		12075 p10
+word	3620	los	A	3620		3735	4700*	3690*	3559*	3565*		11837 p152-157; MT2; PA1
+word	3630	luego	A	3630*		3745*	4710	3700*	3569*	3575*		TB
+word	3631	lugar	A2	3631		3746*	4711*	3701*	3570*	3576*		PA1
+word	3667	madrugada	C	3667*	3792*	3812*	4734*	3759*	3607*	3607*		9920 p5
+word	3687	mal	A	3687*	3812*	3832*	4754	3779*	3627*	3627*		12074 p77-79
+word	3696	malhechor	C	3696*	3821*	3841*	4763*	3788*	3636*	3636*		9920 p5, p9: between mal 3687 and mandar 3717
+word	3717	mandar	A	3717*	3842*	3862	4784	3809	3657*	3657		FL1; GU2; MT1; TB
+word	3719	mando (mandar)	C	3719*	3844*	3864*	4786*	3811*	3659*	3659*		9920 p55 4786, 12075 p10 4787 (gap of the clerk)
+word	3721	manera	C	3721*	3846*	3866*	4788*	3813*	3661*	3661*		9920 p9: next words after mandar 3717
+word	3746	marcha	A	3746*	3871*	3891	4813	3838*	3686*	3686*		12075 p10; MT3; TB
+word	3747	marchar	A	3747*	3872*	3892	4814*	3839*	3687	3687		CH1; GU2; MT1
+word	3755	marina	A	3755*	3880*	3900	4822*	3847*	3695*	3695*		11837 p152-157
+word	3758	mariscal	A2	3758*	3883	3903*	4825*	3850*	3698*	3698*		TRdud
+word	3763	mas	A	3763	3888	3908*	4830*	3855*	3703*	3703*		PA1; PA1 TRdud
+word	3783	mayor	C2	3783*	3908*	3928*	4850*	3875*	3723*	3723*		11826 p107 TL 4850; 11838 p41 M 3928 "en su mayor parte"
+word	3800	medida	A2	3800*	3925	3945*	4867*	3892*	3740*	3740*		TR79
+word	3848	mes	A	3848	3973*	3993*	4915	3940*	3788*	3788*		PA2; TO4
+word	3894	militar	A	3894*	4019*	4039	4961*	3986*	3834*	3834*		11837 p152-157; MT1
+word	3904	ministerio	A	3904*	4029*	4049	4971*	3996*	3844*	3844*		MT1
+word	3914	mismo	A	3914*	4039*	4059	4981*	4006*	3854*	3854*		MT2
+word	3923	modo	A2	3923*	4048*	4068*	4990*	4015*	3863	3863*		CU2
+word	3975	motivo	A	3975*	4100*	4120*	5042	4067*	3915*	3915*		12075 p10
+word	3977	mover	A	3977	4102*	4122*	5044	4069*	3917	3917		CU2; GU2; PA1; TB
+word	3981	movimiento	A	3981	4106	4126	5048	4073*	3921*	3921*		11837 p152-157; PA1; PA1 T191 TRdud; TB
+word	3991	mula	A2	3991*	4116*	4136*	5058*	4083*	3931	3931*		CU2
+word	4044	nada	C	4044*	4169*	4189*	5089*		4004*	3969*		11837 p15 (41 89)
+word	4071	necesario	A	4071*	4196*	4216*	5116		4031	3996*		12074 p77-79; CH1
+word	4072	necesidad	A2	4072*	4197	4217*	5117*		4032*	3997*		TRdud
+word	4073	necesitar	A	4073*	4198	4218	5118*		4033*	3998*		11837 p152-157; TRdud
+word	4086	ningun	A2	4086*	4211	4231*	5131*		4046*	4011*		TRdud
+word	4090	no	A	4090	4215*	4235	5135		4050*	4015		GU3; GU3 M16 P4 T43; MT2; TO4
+word	4092	noche	A	4092*	4217*	4237	5137*		4052*	4017*		MT1
+word	4095	nombramiento	A2	4095*	4220	4240*	5140*		4055*	4020*		TR79
+word	4097	nombre	A	4097	4222*	4242*	5142*		4057*	4022*		P4
+word	4104	nos	C	4104*	4229*	4249*	5149*		4064*	4029*		11838 p41
+word	4118	nuestro	A2	4118*	4243	4263*	5163*		4078*	4043*		TRdud
+word	4119	nuevo	C	4119*	4244*	4264*	5164*		4079*	4044*		9920 p5
+word	4126	numero	A	4126*	4251*	4271	5171		4086*	4051*		MT2; TA
+word	4147	obedecer	A	4147*	4277*	4297	5176*		4092*			11837 p152-157
+word	4189	ocupar	C+	4189*	4319*	4339*	5218*		4134*			9920 p19 TL 5218; T 4319 ocupar has a clear copy
+word	4192	ocurrir	A	4192*	4322*	4342	5221*		4137*			MT1
+word	4202	oficial	A	4202	4332*	4352*	5231*		4147*			P4
+word	4206	ofrecer	A	4206*	4336*	4356	5235*		4151*			11837 p149-159
+word	4222	operacion	A	4222*	4352*	4372	5251*		4167*			11838 p40-42
+word	4239	orden	A	4239*	4369*	4389	5268		4184*			11837 p152-157; 12075 p10; MT2
+word	4241	ordenar	A	4241*	4371*	4391	5270*		4186			11837 p152-157; 11837 p215-217; 11838 p40-42; CU2; MT1
+word	4242	ordinario	C+	4242*	4372*	4392*	5271*		4187*			11826 p107: one after ordenar 4241
+word	4263	otro	A	4263*	4393*	4413	5292*		4208			11837 p152-157; CU2
+word	4297	pagar	A2	4297*	4422	4437*	5306*	4382*	4227*	4202*	4247*	TRdud
+word	4300	pago	C	4300*	4425*	4440*	5309*	4385*	4230*	4205*	4250*	11676 p34
+word	4301	pais	A	4301*	4426*	4441	5310*	4386*	4231*	4206*	4251*	11837 p152-157
+word	4313	palo	C	4313*	4438*	4453*	5322*	4398*	4243*	4218*	4263*	11676 p34
+word	4325	para	A	4325	4450	4465	5334	4410	4255	4230	4275*	CU2; FL2; GU2; MT2; PA2; TO4; TR79
+word	4334	parecer	A2	4334	4459*	4474*	5343*	4419*	4264*	4239*	4284*	PA1
+word	4340	parque	C	4340*	4465*	4480*	5349*	4425*	4270*	4245*	4290*	11826 p108
+word	4344	parte	A	4344*	4469*	4484	5353*	4429*	4274*	4249*	4294*	MT1
+word	4347	particular	A	4347*	4472*	4487*	5356	4432*	4277*	4252*	4297*	TB
+word	4349	partida	A	4349*	4474*	4489*	5358	4434*	4279*	4254*	4299*	TO4
+word	4353	pasado	A	4353*	4478*	4493*	5362	4438*	4283*	4258*	4303*	TO4
+word	4357	pasar	A2	4357*	4482	4497*	5366*	4442*	4287*	4262*	4307*	TRdud
+word	4358	pascua	A	4358	4483*	4498*	5367*	4443*	4288*	4263*	4308*	P4
+word	4390	pedir	A	4390*	4515*	4530*	5399	4475*	4320*	4295*	4340*	12075 p10
+word	4451	permanecer	A	4451*	4576*	4591	5460*	4536*	4381*	4356*	4401*	11837 p215-217
+word	4455	permitir	A2	4455*	4580	4595*	5464*	4540*	4385*	4360*	4405*	TRdud
+word	4465	persecucion	A2	4465*	4590*	4605*	5474*	4550*	4395*	4370	4415*	GU3
+word	4466	perseguido	C+	4466*	4591*	4606*	5475*	4551*	4396*	4371*	4416*	11826 p107: between persecucion 4465 and perseguir 4467
+word	4467	perseguir	A	4467*	4592*	4607*	5476	4552*	4397*	4372	4417*	GU1; TA
+word	4471	persona	A2	4471	4596*	4611*	5480*	4556*	4401*	4376*	4421*	PA2
+word	4494	peso	A2	4494*	4619*	4634*	5503*	4579*	4424	4399*	4444*	CU2
+word	4507	pieza	C	4507*	4632*	4647*	5516*	4592*	4437*	4412*	4457*	11826 p108
+word	4517	piquete	C2	4517*	4642*	4657*	5526*	4602*	4447*	4422*	4467*	11838 p41 M 4657; 11686 p54 F 4603 (4518)
+word	4531	plagio	A2	4531*	4656*	4671*	5540*	4616*	4461*	4436	4481*	GU1
+word	4542	plaza	A	4542*	4667*	4682	5551*	4627*	4472*	4447*	4492*	11837 p152-157; MT2
+word	4556	pobre	A2	4556*	4681*	4696*	5565*	4641*	4486	4461*	4506*	CH1
+word	4558	poder	A	4558*	4683*	4698	5567*	4643*	4488	4463	4508*	11837 p152-157; CH1; GU3; MT2
+word	4567	politico	A	4567*	4692*	4707	5576*	4652*	4497*	4472*	4517*	11838 p51-52
+word	4573	poner	A	4573*	4698*	4713	5582*	4658*	4503*	4478*	4523*	11837 p152-157
+word	4578	por	A	4578*	4703	4718	5587	4663*	4508	4483*	4528*	CU2; MT2; TA; TR79
+word	4581	pormenor	C+	4581*	4706*	4721*	5590*	4666*	4511*	4486*	4531*	9920 p55: 590 for 5590; clear in 12075 p10
+word	4582	porque	A2	4582*	4707	4722*	5591*	4667*	4512*	4487*	4532*	TRdud
+word	4606	practicar	A	4606*	4731*	4746	5615*	4691*	4536*	4511*	4556*	11837 p152-157
+word	4619	preciso	A	4619*	4744*	4759*	5628	4704*	4549*	4524*	4569*	TB
+word	4626	prefecto	A	4626	4751*	4766*	5635*	4711*	4556*	4531*	4576*	P4
+word	4646	preparativo	C	4646*	4771*	4786*	5655*	4731*	4576*	4551*	4596*	9920 p9
+word	4657	presencia	A	4657*	4782*	4797*	5666	4742*	4587*	4562*	4607*	12075 p10
+word	4659	presentar	A	4659*	4784*	4799	5668*	4744*	4589*	4564*	4609*	MT1
+word	4660	presente	A	4660*	4785	4800	5669*	4745*	4590*	4565*	4610*	MT2; TR79
+word	4666	presidente	A	4666*	4791*	4806*	5675	4751*	4596*	4571*	4616*	12075 p10
+word	4671	preso	A	4671*	4796*	4811	5680*	4756*	4601*	4576	4621*	GU1; MT1
+word	4672	prestamo	A	4672*	4797*	4812*	5681	4757*	4602*	4577*	4622*	TB
+word	4673	prestar	A2	4673*	4798	4813*	5682*	4758*	4603*	4578*	4623*	TRdud
+word	4679	pretender	A2	4679*	4804*	4819*	5688*	4764*	4609*	4584	4629*	GU2
+word	4684	pretexto, pretextar	C2	4684*	4809*	4824*	5693*	4769*	4614*	4589*	4634*	11826 p108 TL 5693; 11676 p34 AC 4634 "pretexta enfermedad"
+word	4697	primero	A	4697*	4822*	4837	5706*	4782*	4627*	4602*	4647*	11837 p152-157
+word	4729	proceder	A	4729*	4854*	4869	5738*	4814*	4659*	4634*	4679*	11837 p152-157
+word	4730	procedimiento	A	4730*	4855*	4870	5739*	4815*	4660*	4635*	4680*	11837 p152-157
+word	4791	pronunciado	A	4791*	4916*	4931	5800*	4876*	4721*	4696*	4741*	11837 p152-157
+word	4793	pronunciar	A	4793	4918*	4933*	5802*	4878*	4723*	4698*	4743*	P4
+word	4809	proporcionar	A2	4809*	4934	4949*	5818*	4894*	4739*	4714*	4759*	TRdud
+word	4845	providencia	A	4845*	4970*	4985*	5854*	4930	4775*	4750*	4795*	FL2
+word	4858	proximo	C	4858*	4983*	4998*	5867*	4943*	4788*	4763*	4808*	9920 p5
+word	4863	prueba	A	4863*	4988*	5003*	5872	4948*	4793*	4768*	4813*	TO0
+word	4866	publicamente	A2	4866	4991*	5006*	5875*	4951*	4796*	4771*	4816*	PA1
+word	4870	pueblo	A2	4870*	4995	5010*	5879*	4955*	4800*	4775*	4820*	TRdud
+word	4879	pulsar	A2	4879	5004*	5019*	5888*	4964*	4809*	4784*	4829*	PA1
+word	4884	punto	A	4884*	5009*	5024*	5893	4969*	4814*	4789*	4834*	TB
+word	4916	quedar	A2	4916*	5031*	5096*	5901*	4996*	4846	4811*	4846*	CU2
+word	4920	que	A	4920	5035	5100	5905	5000*	4850*	4815	4850*	11837 p152-157; 11837 p215-217; GU2; GU2 M16 P4 T191 TC TRdud; MT2; TB,TC
+word	4932	querer	C	4932*	5047*	5112*	5917*	5012*	4862*	4827*	4862*	11676 p34
+word	4937	quien	A	4937	5052	5117*	5922*	5017*	4867*	4832*	4867*	P4 TRdud
+word	4970	ramificacion	A2	4970	5085*	5215*	5945*	5050*	4905*		4904*	PA1
+word	4973	ramo	A	4973	5088*	5218*	5948*	5053*	4908*		4907*	P4
+word	4999	razon	A	4999*	5114	5244*	5974	5079*	4934*		4933*	TC; TR79
+word	5004	realidad	A2	5004	5119*	5249*	5979*	5084*	4939*		4938*	PA1
+word	5016	rebelde	C	5016*	5131*	5261*	5991*	5096*	4951*		4950*	11826 p107
+word	5037	recibir	A	5037*	5152*	5282*	6012	5117*	4972		4971*	CH1; TB
+word	5053	recoger	A2	5053*	5168*	5298*	6028*	5133*	4988		4987*	CU2
+word	5071	recordar	A	5071	5186*	5316*	6046*	5151*	5006*		5005*	P4
+word	5084	recurrir	A	5084*	5199*	5329*	6059	5164*	5019*		5018*	TB
+word	5085	recurso	A	5085*	5200	5330*	6060	5165*	5020*		5019*	12075 p10; TRdud
+word	5092	redoblar	A	5092*	5207*	5337*	6067*	5172	5027*		5026*	FL2
+word	5098	reducir	A	5098*	5213*	5343*	6073	5178*	5033*		5032*	12075 p10
+word	5108	reemplazo	A2	5108*	5223*	5353*	6083*	5188*	5043		5042*	CH1
+word	5116	referir	C	5116*	5231*	5361*	6091*	5196*	5051*		5050*	9920 p19: between reemplazo 5110 and relevar 5194
+word	5194	relevar	A	5194*	5309*	5439*	6169	5274*	5129*		5128*	12074 p77-79
+word	5196	religionario	A	5196*	5311*	5441*	6171	5276*	5131*		5130*	TA
+word	5210	remitir	A	5210*	5325*	5455	6185*	5290*	5145*		5144*	11837 p152-157
+word	5243	reo	A	5243	5358*	5488*	6218*	5323*	5178*		5177*	P4
+word	5318	resistencia	A	5318*	5433*	5563	6293*	5398*	5253*		5252*	11837 p152-157
+word	5325	respectivo	A	5325*	5440*	5570	6300*	5405*	5260*		5259*	11837 p152-157
+word	5326	respecto	A2	5326*	5441	5571*	6301*	5406*	5261*		5260*	TRdud
+word	5362	retirar	A2	5362	5477*	5607*	6337*	5442*	5297*		5296*	PA1
+word	5374	reunir	A	5374	5489*	5619*	6349*	5454*	5309*		5308*	P4
+word	5376	revelar	A	5376*	5491*	5621*	6351	5456*	5311*		5310*	12075 p10
+word	5389	revoltoso	A2	5389*	5504	5634*	6364*	5469*	5324*		5323*	TRdud
+word	5390	revolucion	A	5390	5505*	5635	6365*	5470*	5325*		5324*	11837 p152-157; PA2
+word	5442	rumbo	A	5442	5557	5687*	6415	5522*	5377*		5376*	P4 TC TRdud; TC; also at [5440]
+word	5444	rural	C2	5444*	5559*	5689*	6419*	5524*	5379*		5378*	9920 p5 (answer pp5-6 "oficial de rurales"); 11686 p54 F 5524
+word	5460	saber	C	5460*	5585*	5735*	6423*	5580*	5390*		5390*	11837 p15
+word	5480	salida	A	5480*	5605*	5755	6443*	5600*	5410*		5410*	11837 p152-157
+word	5481	salir	A	5481*	5606*	5756	6444	5601*	5411		5411*	12074 p77-79; CH1; MT2; TO4
+word	5496	santa	A2	5496*	5621	5771*	6459*	5616*	5426*		5426*	TR79
+word	5518	se	A2	5518	5643*	5793*	6481*	5638*	5448*		5448*	PA1
+word	5544	seguir	A	5544*	5669*	5819	6507*	5664*	5474*		5474*	11837 p152-157
+word	5546	seguridad (5547)	C	5546*	5671*	5821*	6509*	5666*	5476*		5476*	11676 p34
+word	5547	seguridad	A	5547*	5672*	5822	6510*	5667*	5477*		5477*	11837 p152-157
+word	5585	senor	A	5585*	5710*	5860	6548*	5705*	5515*		5515*	11837 p152-157
+word	5589	separar	A	5589*	5714*	5864	6552*	5709*	5519*		5519*	11837 p152-157
+word	5595	ser	A	5595	5720*	5870	6558*	5715*	5525*		5525*	11837 p152-157; P4
+word	5607	servir	A	5607*	5732*	5882	6570*	5727*	5537*		5537*	11837 p215-217
+word	5621	siguiente	A	5621*	5746*	5896	6584*	5741*	5551*		5551*	11837 p152-157
+word	5637	sin	A	5637*	5762	5912*	6600*	5757*	5567		5567*	CU2; CU2 TRdud
+word	5657	situar	A	5657*	5782*	5932	6620	5777*	5587*		5587*	11837 p149-159; TB
+word	5665	sobre	A	5665*	5790*	5940*	6628	5785*	5595*		5595*	TB
+word	5684	sofocar	A2	5684*	5809	5959*	6647*	5804*	5614*		5614*	TRdud
+word	5709	someter	C	5709*	5834*	5984*	6672*	5829*	5639*		5639*	11676 p34
+word	5720	sostener	A2	5720*	5845	5995*	6683*	5840*	5650*		5650*	TRdud
+word	5738	sublevado	C+	5738*	5863*	6013*	6701*	5858*	5668*		5668*	11686 p54 F 5858: one before sublevar 5739
+word	5739	sublevar	A	5739*	5864*	6014*	6702	5859*	5669*		5669*	TB
+word	5754	suceder	A	5754*	5879*	6029	6717*	5874*	5684*		5684*	MT2
+word	5757	suceso	A2	5757	5882*	6032*	6720*	5877*	5687*		5687*	PA1
+word	5797	suplicar	A	5797*	5922	6072	6760*	5917*	5727*		5727*	M16 TRdud; MT2
+word	5811	su	A	5811	5936*	6086	6774*	5931*	5741*		5741*	11838 p40-42; PA1
+word	5817	suspender	C	5817*	5942*	6092*	6780*	5937*	5747*		5747*	9920 p5
+word	5879	telegrafico	A	5879*	6029*	6164	6832*	6034*				MT2
+word	5880	telegrafo	C+	5880*	6030*	6165*	6833*	6035*				11826 p107: one after telegrafico 5879
+word	5883	temer	A	5883*	6033*	6168	6836*	6038				11837 p152-157; FL2
+word	5888	temor	A2	5888	6038*	6173*	6841*	6043*				PA1
+word	5901	tener	A	5901	6051*	6186	6854	6056*				11837 p149-159; 11837 p152-157; PA1; TO4
+word	5902	teniente	C+	5902*	6052*	6187*	6855*	6057*				11826 p107: one after tener
+word	5937	terror	A	5937*	6087*	6222	6890*	6092*				MT1
+word	5956	tiempo	A	5956*	6106*	6241	6909*	6111*				MT2
+word	5982	tiro	C	5982*	6132*	6267*	6935*	6137*				11826 p108: between tiempo 5956 and todo 5996
+word	5996	todo	A	5996*	6146	6281	6949*	6151*				11837 p149-159; 11837 p152-157; M52 TRdud; MT3
+word	6006	tomar	A	6006	6156*	6291*	6959*	6160				FL2; PA1; also at [6005]
+word	6058	traer	A2	6058*	6208	6343*	7011*	6213*				TRdud
+word	6075	tramite	A	6075*	6225*	6360	7028*	6230*				11837 p152-157
+word	6087	transcribir	A	6087*	6237*	6372	7040*	6242*				MT2
+word	6116	trastorno	A	6116*	6266*	6401*	7069*	6271				FL2
+word	6126	tren	A	6126*	6276*	6411	7079*	6281*				MT1
+word	6142	triste	A2	6142	6292*	6427*	7095*	6297*				PA1
+word	6158	tropa	A2	6158*	6308	6443*	7111*	6313*				TRdud
+word	6200	un	A	6200	6365*	6505*		6365*				P4
+word	6203	unido	A2	6203*	6368	6508*		6368*				TRdud
+word	6225	urgente	A	6225*	6390*	6530		6390*				MT2
+word	6230	uso	A	6230*	6395*	6535		6395*				11837 p152-157
+word	6231	usted	A	6231*	6396*	6534/6536		6396				11837 p215-217; FL1; MT2; MT3; also at [6229]
+word	6278	vapor	A	6278*		6598	7207			6153*		11826 p108, answered in clear p109; MT2
+word	6331	venir	A	6331		6651	7260*			6206		GU3; GU3 M16 P4; MT2
+word	6337	ver	A	6337		6657*	7266*			6212*		P4
+word	6365	via	A	6365*		6685	7294*			6240*		MT1
+word	6451	vomito	A	6451*		6771	7380*			6326*		MT1
+word	-	bastar	A2							726		GU2 (no constant for this letter and setting yet)
+word	-	fondo	A2		2702							TRdud (no constant for this letter and setting yet)
+word	-	ignorar	A2		3143							TR79 (no constant for this letter and setting yet)
+word	-	impugnar	A2	3128								PA1 (no constant for this letter and setting yet)
+word	-	indigena	A2	3176								PA1 (no constant for this letter and setting yet)
+word	-	infanteria	A2							3168		GU2 (no constant for this letter and setting yet)
+word	-	inmediatamente	A2		3347							TRdud (no constant for this letter and setting yet)
+word	-	inteligencia	A2							3266		GU2 (no constant for this letter and setting yet)
+word	-	interes	A2	3318								PA1 (no constant for this letter and setting yet)
+word	-	invadir	A2							3324		GU2 (no constant for this letter and setting yet)
+word	-	invitar	A2	3381								PA2 (no constant for this letter and setting yet)
+word	-	ir	A2				4488					TB (no constant for this letter and setting yet)
+word	-	juez	A2			3543						11837 p152-157 (no constant for this letter and setting yet)
+word	-	juzgar	A2				4545					12074 p77-79 (no constant for this letter and setting yet)
+word	-	lance	A2		3596							TRdud (no constant for this letter and setting yet)
+word	-	obrar	A2		4288							TRdud (no constant for this letter and setting yet)
+word	-	observacion	A2					4250				FL1 (no constant for this letter and setting yet)
+word	-	ocupar	A2		4319							TRdud (no constant for this letter and setting yet)
+word	-	situacion	A2							5544		GU3 (no constant for this letter and setting yet)
+word	-	varios	A2		6449							TR79 (no constant for this letter and setting yet)
+word	-	vestuario	A2		6521							TR79 (no constant for this letter and setting yet)
+word	-	viatico	A2						6288			CH1 (no constant for this letter and setting yet)
+word	-	vigilancia	A2					6563				FL2 (no constant for this letter and setting yet)
+word	-	justicia	C				4537					11826 p107: 8 before juzgar 4545
+word	-	informe	C				4331					9920 p19
+word	-	inmediatamente	C+			3352						11837 p15; T 3347 in a clear copy
+word	-	inspector	D								3294	11676 p34
+number	8310	uno	B	8310		8315	1456					by count
+number	8311	dos	A	8311		8316	1457					clear copies: M
+number	8312	tres	A	8312		8317	1458					clear copies: TL (12074)
+number	8313	cuatro	B	8313		8318	1459					by count
+number	8314	cinco	B	8314		8319	1460					by count
+number	8315	seis	B	8315		8320	1461					by count
+number	8316	siete	B	8316		8321	1462					by count
+number	8317	ocho	A	8317		8322	1463					clear copies: M
+number	8318	nueve	B	8318		8323	1464					by count
+number	8319	diez	B	8319		8324	1465					by count
+number	8320	once	A	8320		8325	1466					clear copies: TL
+number	8321	doce	B	8321		8326	1467					by count
+number	8322	trece	A	8322		8327	1468					clear copies: TL
+number	8323	catorce	B	8323		8328	1469					by count
+number	8324	quince	B	8324		8329	1470					by count
+number	8325	dieciseis	B	8325		8330	1471					by count
+number	8326	diecisiete	B	8326		8331	1472					by count
+number	8327	dieciocho	B	8327		8332	1473					by count
+number	8328	diecinueve	B	8328		8333	1474					by count
+number	8329	veinte	A	8329		8334	1475					clear copies: M TL
+number	8330	treinta	B	8330		8335	1476					by count
+number	8331	cuarenta	B	8331		8336	1477					by count
+number	8332	cincuenta	A	8332		8337	1478					clear copies: TL M (11837)
+number	8333	sesenta	B	8333		8338	1479					by count
+number	8334	setenta	B	8334		8339	1480					by count
+number	8335	ochenta	B	8335		8340	1481					by count
+number	8336	noventa	B	8336		8341	1482					by count
+number	8337	cien	A	8337		8342	1483					clear copies: P
+number	8338	doscientos	A	8338		8343	1484					clear copies: P TL
+number	8339	trescientos	A	8339		8344	1485					clear copies: P
+ordinal	8350	1o	A	8350		8355	1496					#4237
+ordinal	8351	2o	A	8351		8356	1497					#4237
+ordinal	8354	5o	B	8354		8359	1500					#4237
+ordinal	8355	6o	A	8355		8360	1501					#4237
+ordinal	8362	13o	A	8362		8367	1508					12074 p77
+ordinal	8369	20o	B	8369		8374	1515					#4237
+month	8394	enero	B	8394		8399*	1540*					by count back from domingo 8412 (clear copy, 9920 p2-4); seen: 8398 in 9920 p9
+month	8395	febrero	B	8395		8400*	1541*					by count back from domingo 8412 (clear copy, 9920 p2-4); seen: 8398 in 9920 p9
+month	8396	marzo	B	8396		8401*	1542*					by count back from domingo 8412 (clear copy, 9920 p2-4); seen: 8398 in 9920 p9
+month	8397	abril	B	8397		8402*	1543*					by count back from domingo 8412 (clear copy, 9920 p2-4); seen: 8398 in 9920 p9
+month	8398	mayo	B	8398		8403*	1544*					by count back from domingo 8412 (clear copy, 9920 p2-4); seen: 8398 in 9920 p9
+month	8399	junio	B	8399		8404*	1545*					by count back from domingo 8412 (clear copy, 9920 p2-4); seen: 8398 in 9920 p9
+month	8400	julio	B	8400		8405*	1546*					by count back from domingo 8412 (clear copy, 9920 p2-4); seen: 8398 in 9920 p9
+month	8401	agosto	B	8401		8406*	1547*					by count back from domingo 8412 (clear copy, 9920 p2-4); seen: 8398 in 9920 p9
+month	8402	septiembre	B	8402		8407*	1548*					by count back from domingo 8412 (clear copy, 9920 p2-4); seen: 8398 in 9920 p9
+month	8403	octubre	B	8403		8408*	1549*					by count back from domingo 8412 (clear copy, 9920 p2-4); seen: 8398 in 9920 p9
+month	8404	noviembre	B	8404		8409*	1550*					by count back from domingo 8412 (clear copy, 9920 p2-4); seen: 8398 in 9920 p9
+month	8405	diciembre	B	8405		8410*	1551*					by count back from domingo 8412 (clear copy, 9920 p2-4); seen: 8398 in 9920 p9
+name	-	Guerrero	B				315					by count
+name	-	Jalisco	A				317					clear copy
+name	-	Guadalajara	A				343					clear copy
+name	-	Teocaltiche	A				560					clear copy
+name	-	Zapotlan	A				566					clear copy
+name	-	zapadores	A				7400					clear copy
+name	-	Guanajuato	A				314					clear copy
+name	-	Michoacan	A				319					clear copy
+name	-	Sinaloa	B				326					by count
+name	-	Zitacuaro	A	7294								clear copy
+name	-	Zinapecuaro	A	7293								clear copy
+name	-	Celaya	A	7172								clear copy
+name	-	Salvatierra	A	7187								clear copy
+name	-	Leon	A	7180								clear copy
+name	-	Mazatlan	A	7379								clear copy
+name	-	Acambaro	A2	7169								clear copy
+name	-	Jiquilpan	A2	7283								clear copy
+name	-	General Ceballos	A	7977								clear copy
+name	-	Montiel	A2	8099								clear copy
+name	-	Oaxaca	A			6947						clear copy
+name	-	Puebla	A			6949						clear copy
+name	-	Chalchicomula	A			7239						clear copy
+name	-	Jalapa	A			7346						clear copy
+name	-	Orizaba	A			7349						clear copy
+name	-	Gobernador	A			7748						clear copy
+name	-	General Carrillo	A			7914						clear copy
+syllable	30	a	A	30	298*	20*	5*	33*	9*	55*	3*	
+syllable	32	ac	A	32	296*	22*	7*	35*	11*	57*	5*	
+syllable	40	al	A	40	288*	30*	15*	43*	19*	65*	13*	
+syllable	41	am	A	41	287*	31*	16*	44*	20*	66*	14*	
+syllable	42	an	A	42	286*	32*	17*	45*	21*	67*	15*	
+syllable	45	ar	A	45	283*	35*	20*	48*	24*	70*	18*	
+syllable	46	as	A	46	282*	36*	21*	49*	25*	71*	19*	
+syllable	52	ay	A	52	276*	42*	27*	55*	31*	77*	25*	
+syllable	58	bl	B	58	270*	48*	33*	61*	37*	83*	31*	
+syllable	64	ca	A	64	264*	54*	39*	67*	43*	89*	37*	
+syllable	66	ch	A	66	262*	56*	41*	69*	45*	91*	39*	
+syllable	67	ci	A	67	261*	57*	42*	70*	46*	92*	40*	
+syllable	68	cl	A	68	260*	58*	43*	71*	47*	93*	41*	
+syllable	69	co	A	69	259*	59*	44*	72*	48*	94*	42*	
+syllable	71	cu	A	71	257*	61*	46*	74*	50*	96*	44*	
+syllable	73	d	A	73	255*	63*	48*	76*	52*	98*	46*	
+syllable	74	da	A	74	254*	64*	49*	77*	53*	99*	47*	
+syllable	75	de	A	75	253*	65*	50*	78*	54*	100*	48*	
+syllable	76	di	A	76	252*	66*	51*	79*	55*	101*	49*	
+syllable	77	do	A	77	251*	67*	52*	80*	56*	102*	50*	
+syllable	78	dr	A	78	250*	68*	53*	81*	57*	103*	51*	
+syllable	81	e	A	81	247*	71*	56*	84*	60*	106*	54*	
+syllable	84	ed	A	84	244*	74*	59*	87*	63*	109*	57*	
+syllable	91	el	A	91	237*	81*	66*	94*	70*	116*	64*	
+syllable	93	en	A	93	235*	83*	68*	96*	72*	118*	66*	
+syllable	97	er	A	97	231*	87*	72*	100*	76*	122*	70*	
+syllable	98	es	A	98	230*	88*	73*	101*	77*	123*	71*	
+syllable	103	ex	A	103	225*	93*	78*	106*	82*	128*	76*	
+syllable	104	ez	A	104	224*	94*	79*	107*	83*	129*	77*	
+syllable	106	fa	A	106	222*	96*	81*	109*	85*	131*	79*	
+syllable	107	fe	A	107	221*	97*	82*	110*	86*	132*	80*	
+syllable	111	fr	A	111	217*	101*	86*	114*	90*	136*	84*	
+syllable	112	fu	A	112	216*	102*	87*	115*	91*	137*	85*	
+syllable	116	ge	A	116	212*	106*	91*	119*	95*	141*	89*	
+syllable	117	gi	A	117	211*	107*	92*	120*	96*	142*	90*	
+syllable	122	gu	A	122	206*	112*	97*	125*	101*	147*	95*	
+syllable	125	ha	B	125	203*	115*	100*	128*	104*	150*	98*	
+syllable	126	he	A	126	202*	116*	101*	129*	105*	151*	99*	
+syllable	128	ho	A	128	200*	118*	103*	131*	107*	153*	101*	
+syllable	131	i	A	131	197*	121*	106*	134*	110*	156*	104*	
+syllable	134	ic	A	134	194*	124*	109*	137*	113*	159*	107*	
+syllable	138	ig	B	138	190*	128*	113*	141*	117*	163*	111*	
+syllable	140	ij	B	140	188*	130*	115*	143*	119*	165*	113*	
+syllable	144	in	A	144	184*	134*	119*	147*	123*	169*	117*	
+syllable	145	io	A	145	183*	135*	120*	148*	124*	170*	118*	
+syllable	157	ja	A	157	171*	147*	132*	160*	136*	182*	130*	
+syllable	160	jo	A	160	168*	150*	135*	163*	139*	185*	133*	
+syllable	172	l	A	172	156*	162*	147*	175*	151*	197*	145*	
+syllable	173	la	A	173	155*	163*	148*	176*	152*	198*	146*	
+syllable	174	le	A	174	154*	164*	149*	177*	153*	199*	147*	
+syllable	175	li	A	175	153*	165*	150*	178*	154*	200*	148*	
+syllable	176	lo	A	176	152*	166*	151*	179*	155*	201*	149*	
+syllable	180	lla	A	180	148*	170*	155*	183*	159*	205*	153*	
+syllable	183	llo	A	183	145*	173*	158*	186*	162*	208*	156*	
+syllable	185	m	A	185	143*	175*	160*	188*	164*	210*	158*	
+syllable	186	ma	A	186	142*	176*	161*	189*	165*	211*	159*	
+syllable	187	me	A	187	141*	177*	162*	190*	166*	212*	160*	
+syllable	188	mi	A	188	140*	178*	163*	191*	167*	213*	161*	
+syllable	189	mo	A	189	139*	179*	164*	192*	168*	214*	162*	
+syllable	192	n	A	192	136*	182*	167*	195*	171*	217*	165*	
+syllable	193	na	A	193	135*	183*	168*	196*	172*	218*	166*	
+syllable	194	ne	A	194	134*	184*	169*	197*	173*	219*	167*	
+syllable	195	ni	A	195	133*	185*	170*	198*	174*	220*	168*	
+syllable	196	no	A	196	132*	186*	171*	199*	175*	221*	169*	
+syllable	199	ñ	A	199	129*	189*	174*	202*	178*	224*	172*	
+syllable	200	o	A	200	128*	190*	175*	203*	179*	225*	173*	
+syllable	212	ol	B	212	116*	202*	187*	215*	191*	237*	185*	
+syllable	214	on	A	214	114*	204*	189*	217*	193*	239*	187*	
+syllable	217	or	A	217	111*	207*	192*	220*	196*	242*	190*	
+syllable	218	os	A	218	110*	208*	193*	221*	197*	243*	191*	
+syllable	226	p	A	226	102*	216*	201*	229*	205*	251*	199*	
+syllable	227	pa	A	227	101*	217*	202*	230*	206*	252*	200*	
+syllable	228	pe	A	228	100*	218*	203*	231*	207*	253*	201*	
+syllable	231	pi	A	231	97*	221*	206*	234*	210*	256*	204*	
+syllable	239	qu	A	239	89*	229*	214*	242*	218*	264*	212*	
+syllable	240	r	A	240	88*	230*	215*	243*	219*	265*	213*	
+syllable	241	ra	A	241	87*	231*	216*	244*	220*	266*	214*	
+syllable	242	re	A	242	86*	232*	217*	245*	221*	267*	215*	
+syllable	244	ri	A	244	84*	234*	219*	247*	223*	269*	217*	
+syllable	245	ro	A	245	83*	235*	220*	248*	224*	270*	218*	
+syllable	248	s	A	248	80*	238*	223*	251*	227*	273*	221*	
+syllable	249	sa	B	249	79*	239*	224*	252*	228*	274*	222*	
+syllable	252	se	A	252	76*	242*	227*	255*	231*	277*	225*	
+syllable	253	si	A	253	75*	243*	228*	256*	232*	278*	226*	
+syllable	257	st	A	257	71*	247*	232*	260*	236*	282*	230*	
+syllable	258	su	A	258	70*	248*	233*	261*	237*	283*	231*	
+syllable	261	ta	A	261	67*	251*	236*	264*	240*	286*	234*	
+syllable	262	te	A	262	66*	252*	237*	265*	241*	287*	235*	
+syllable	264	ti	A	264	64*	254*	239*	267*	243*	289*	237*	
+syllable	265	tl	A	265	63*	255*	240*	268*	244*	290*	238*	
+syllable	266	to	A	266	62*	256*	241*	269*	245*	291*	239*	
+syllable	267	tr	A	267	61*	257*	242*	270*	246*	292*	240*	
+syllable	268	tu	A	268	60*	258*	243*	271*	247*	293*	241*	
+syllable	270	u	B	270	58*	260*	245*	273*	249*	295*	243*	
+syllable	281	ul	A	281	47*	271*	256*	284*	260*	306*	254*	
+syllable	283	un	A	283	45*	273*	258*	286*	262*	308*	256*	
+syllable	294	va	A	294	34*	284*	269*	297*	273*	319*	267*	
+syllable	295	ve	A	295	33*	285*	270*	298*	274*	320*	268*	
+syllable	296	vi	A	296	32*	286*	271*	299*	275*	321*	269*	
+syllable	315	y	A	315	13*	305*	290*	318*	294*	340*	288*	
+syllable	316	ya	A	316	12*	306*	291*	319*	295*	341*	289*	
+syllable	322	za	A	322	6*	312*	297*	325*	301*	347*	295*

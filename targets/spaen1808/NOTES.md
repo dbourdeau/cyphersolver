@@ -58,9 +58,10 @@ which gives for every value what it rests on (Team CIARA, for #3666, 25 Dec 2026
 - Not checked: scan 82, and twelve of the thirteen Kassel letters behind the key. Of the letter O03 (inv. 273, scan 424 right), all 15
   lines of numbers were compared with the scan when `siblings/` came in (PR #4097, 26 Dec 2026): 145 numbers, all agree.
   Its decipherment was not compared.
-- 621 is "le (le-quel)" in `key.tsv` and "laiss" (from the sense only) in `siblings/key-provenance.tsv`; open.
+- 621 is "le (le-quel)" in `key.tsv`, from the decipherment of K21. `siblings/key-provenance.tsv` still prints "laiss", a guess from the
+  sense of the Van Spaen letter that no decipherment supports; Team CIARA withdrew it (PR #4299). The letter's *laissera* stays a hole.
 - 79 of the 2,000 groups in the thirteen letters (70 numbers) have no value in any key file of this folder, 14 of the 181 in O04 among them
-  (Brice Dudout, review of PR #4097, 26 Dec 2026). So "no words missing" in `siblings/README.md` for O04 cannot be repeated from the files.
+  (Brice Dudout, review of PR #4097, 26 Dec 2026). Team CIARA counted the same and withdrew "no words missing" for O04 in `siblings/README.md` (PR #4299).
 
 ## Transcription doubts
 

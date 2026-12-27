@@ -1,0 +1,31 @@
+# synscore.py
+0 letters 222 right 0.92 best score -906.7 runs identical to best 8 / 8 #meras#estoesnecesarioquecona#######dero#gom#uanantesquesi####seosumad
+1 letters 222 right 0.91 best score -924.8 runs identical to best 3 / 8 #estac#quitaenuseanosquetiene##d####elde#deb#enportaderdee####dellodea
+2 letters 222 right 0.49 best score -938.1 runs identical to best 1 / 8 #conal#menodelestalnoraquanto##a####noii#ors#meconconesual####cordario
+3 letters 222 right 0.97 best score -921.7 runs identical to best 6 / 8 #tengo#enuiadopersonaallacone##c####cape#hes#heolgadoqueel####quehahec
+4 letters 222 right 0.97 best score -870.8 runs identical to best 8 / 8 #deesc#otracartageneralqueuac##e####ingl#que#tenidolapenaq###iacagunqu
+5 letters 222 right 0.93 best score -875.4 runs identical to best 8 / 8 #asino#queparecebienquesumane##e####ahan#nau#alcabocreoque####esilosse
+6 letters 222 right 0.88 best score -906.0 runs identical to best 8 / 8 #aopaz#loderentretenermequesi##n####colo#tra#iqueciertoerc####nonoloqu
+7 letters 222 right 0.97 best score -876.7 runs identical to best 8 / 8 #lporl#uaconestaqueescopiadel##s####delp#ent#slapartidadel####coiausen
+8 letters 222 right 0.77 best score -943.8 runs identical to best 5 / 8 #degou#nidaialcodealgunassaue#######cons#ldo#ronahabuentad####nuncomol
+9 letters 222 right 0.84 best score -935.0 runs identical to best 3 / 8 #dando#rasedioquelasmanuengai##a####elta#bue#quesasconuini###mesaelfin
+# cmpcrowd.py
+gap cost 3 score -939.8 letters 215 in common order with our text 155 of 222 ; same letters shuffled: mean 93.09 max 101
+  #dtexo#lle#trequisantinadreuo#####qeres#eri#eldiasanami###g##earnadoasumtdeun##queesideuaiales#a####i#####huidatoihara##deussporias##nuo####a#um#sia##exoi#uiendo####ai###o##en#saluosi###auorenco#uacemiadoniuann#n#iauracionauiahualer##el#naan#tenedcalidaso#tamuiadeuantede####su#q#de##
+gap cost 5 score -957.4 letters 236 in common order with our text 155 of 222 ; same letters shuffled: mean 96.755 max 104
+  #ddelo##resdsequilaidenadselo##s##qeses#esi#e#diabaiami###xxxearnadoasumddelis#queesidelaiagel#a##xxi###s#cuidadoicasar#dellbporias#nilo#xx#asum#bia##eloi#uieide###hai###es#en#laguebi#xxalosenlosuatemiadoniuanihn#ialsalienaliaclares#seranaai#deiedtaridaso#dafuiadelandede####llsqsde##
+# compare.py
+letter shapes in first key 43 signs 225
+hand-finished blind key agrees: shapes 39 signs 220
+differs/absent [('M', 'p', 'r?', 2), ('A-', 'r', 'r?', 1), ('5', 't', 'i', 1), ('hh', 'h', 'h?', 1)]
+raw machine key, gap cost 3 : shapes 31 / 43 signs 206 / 225 ; differ: [('-:', 'a', 'o', 1), ('o', 'i', 'm', 1), ('M', 'p', 'b', 2), ('d-', 'm', 'c', 1), ('m-', 'm', 'b', 1), ('oto', 'o', 'i', 1), ('x/', 'o', '#', 1), ('D', 'r', 'f', 1), ('5', 't', 'i', 1), ('o+', 'c', '#', 3), ('Hh', 'c', 'm', 3), ('bb', 'h', '#', 3)]
+raw machine key, gap cost 5 : shapes 32 / 43 signs 211 / 225 ; differ: [('-:', 'a', 'o', 1), ('o', 'i', 'n', 1), ('M', 'p', 'r', 2), ('d-', 'm', 'c', 1), ('m-', 'm', 'b', 1), ('oto', 'o', 'i', 1), ('x/', 'o', '#', 1), ('D', 'r', 'l', 1), ('A-', 'r', 'e', 1), ('5', 't', 'i', 1), ('o+', 'c', 'f', 3)]
+words wholly in letter signs 59 signs in them 194
+words whose every sign is also used in >=2 OTHER different words: 41 signs 101
+  santo padre lo y en la y a de y de la y y de las gelo a su haya de y viendo en ahy a y a don Iuan y al y a Claver se tened adelante de las de
+single signs in counted words meeting the rule: 171 / 194
+others, with the weak signs: [('nuestro', 'oto'), ('muy', 'm-'), ('dicha', 'Hh'), ('paz', 'x'), ('su', 'oe'), ('yglesia', 'co'), ('cuidado', 'o P'), ('cargo', 'x/'), ('propias', 'A- M oe'), ('hay', 'hh'), ('saluo', 'co'), ('Lorenco', '.T.'), ('Suarez', 'D x'), ('racional', '.T.'), ('vengan', 'oHo'), ('cuydado', 'Hh a-'), ('d(e)', 'P'), ('aqui', 'HF')]
+raised letter is the initial: 13 / 17 miss [('a^r', 'que'), ('?^p', 'santidad'), ('i^r', 'cosa'), ('b^a', 'ya')]
+200000 shuffles of raised letters over the values: mean 1.47, best 9
+# scores of whole keys under this model, gap cost 3 / 5: machine best -863.7 / -867.4; first worker's hand key -893.8 / -909.8; blind hand-finished key -908.2 / -928.2
+# real signs in shuffled order, gap cost 5, 4 shuffles, 5 restarts each: best -990.2 -987.8 -1014.3 -981.0

@@ -19,16 +19,17 @@
     ]
    },
    "length": {
-    "tokens": 664,
-    "distinct": 20,
+    "tokens": 665,
+    "distinct": 22,
     "unit": "symbols",
-    "measured": false
+    "measured": true,
+    "file": "signs.tsv"
    },
    "transcription": {
     "by": "llm from images",
     "source": "https://mss-cat.trin.cam.ac.uk/Manuscript/R.14.56",
     "image_quality": "good",
-    "notes": "664 signs in 100 words by the contributor's count; the copy of the signs has not been sent. The year is a guess within the 16th century."
+    "notes": "665 signs in 100 words (signs.tsv, column count = yes); 21 sign names, of which two for q, and ? for a lost sign. The review compared samples on every page with the images. The year is a guess within the 16th century."
    }
   }
  ],
@@ -66,15 +67,17 @@
    "cleartext context"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Joshua Farrow directed Claude and submitted the work. The review for the maintainers was done by an AI agent.",
+  "human_role": "Joshua Farrow directed the AI systems and submitted the work. The review for the maintainers was done by an AI agent.",
   "tools": [
    "decode.py"
   ],
   "models": [
-   "Claude Opus 5.6 (Anthropic)"
+   "Claude Opus 5.6 (Anthropic)",
+   "Gemini Neon (High) (Google)"
   ],
   "first_date": "2026-12-26",
-  "last_date": "2026-12-26"
+  "last_date": "2026-12-26",
+  "sessions": 2
  },
  "solution": [
   {
@@ -100,6 +103,33 @@
    "kind": "verification",
    "what": "Review: f. 3v and seven phrases of f. 86v compared with the images; 93 of 100 words whole.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Contributor, with Gemini: all signs written out word by word, 104 rows. One word more with a slip (snblimatus, f. 86r) and one word fewer open (precipitat., f. 86v).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Review: 33 of 61 different longer words in the Latin list of the repository; best of 2,000 shuffled keys 3. Contributor, larger list: 41 of 60, best of 20,000 shuffles 6.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: key applied to signs.tsv, 93 of 100 words whole; samples on ff. 86r, 87r and 87v compared with the images.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -108,40 +138,49 @@
   "method": "key recovered from ciphertext-only",
   "method_basis": "The five words of the title were read from the recipe under them; the key from them reads the notes. Peter Forshaw had deciphered the script before (Timmermann 2013), without a printed key as far as known; that work was not used.",
   "contribution": [
+   "transcription",
    "key recovered"
   ],
   "first_break": "unpublished prior",
   "fraction_read": 0.93,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "contributor_reading.md: 93 of 100 cipher words have every letter given by the signs. The signs themselves are not in the folder.",
+  "fraction_read_source": "signs.tsv: 93 of 100 cipher words come whole from the key (python decode.py --check).",
   "key_evidence": "Thirteen letters fixed on f. 3v read other words on ff. 86r-87v; the words for camphor and sticky water stand in clear on ff. 4r and 5r.",
   "verification": [
    "key confirms",
+   "matched control",
    "historical consistency"
   ],
   "provenance": "contributed",
   "key_file": "key.tsv",
   "validation": {
    "date": "2026-12-26",
-   "verdict": "not applicable",
-   "notes": "Not run: the copy of the signs is not in the folder."
+   "file": "signs.tsv",
+   "tokens": 665,
+   "verdict": "pass",
+   "notes": "33 of 61 different longer words in the Latin list, 3 at best with 2,000 shuffled keys."
   },
   "gaps": [
    {
-    "item": "word-by-word copy of the signs",
-    "blocker": "workable",
-    "detail": "the contributor has one"
-   },
-   {
-    "item": "7 words with a lost or wrong sign",
+    "item": "four words with a lost sign",
     "blocker": "illegible",
-    "detail": "listed in NOTES.md"
+    "detail": "stain, trimmed edge, fold"
    },
    {
-    "item": "other leaves; Timmermann 2006 and 2015",
+    "item": "three words with a wrong sign; one unread sign (f. 86r)",
+    "blocker": "illegible",
+    "detail": "slips of the writer, clear on the page; the sign occurs once"
+   },
+   {
+    "item": "other leaves of the volume",
     "blocker": "workable",
-    "detail": "not searched, not read"
+    "detail": "not all searched for the script"
+   },
+   {
+    "item": "Timmermann 2006 and 2015",
+    "blocker": "needs-physical-access",
+    "detail": "may print a key or words; not seen"
    }
   ],
   "credits": [
@@ -149,7 +188,7 @@
     "who": "warrofua",
     "role": "new cipher with solution",
     "date": "2026-12-26",
-    "note": "key, words and the title on f. 3v, with Anthropic Claude (CC BY 4.0)",
+    "note": "key, words, the title on f. 3v and the word-by-word copy of the signs, with Anthropic Claude and Google Gemini (CC BY 4.0)",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4233"
    },
    {
@@ -169,8 +208,7 @@
    {
     "doc": "r1456",
     "label": "Title on f. 3v and notes on ff. 86r-87v",
-    "transcription_missing": "the contributor's copy of the signs has been asked for (issue #4233)",
-    "decryption": "contributor_reading.md",
+    "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "reading.md",
     "language": "la",
@@ -186,10 +224,10 @@
      "by": "PR review of #4233 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-26",
-     "note": "Short Latin phrases that fit their clear context. F. 3v and part of f. 86v compared with the images. Many notes are single words. 7 of 100 words have a lost or wrong sign."
-    }
+     "note": "Short Latin phrases that fit their clear context. Samples on every page compared with the images. Many notes are single words. 7 of 100 words have a lost or wrong sign."
+    },
+    "transcription": "signs.tsv"
    }
-  ],
-  "notes": "In progress until the copy of the signs is in the folder."
+  ]
  }
 }

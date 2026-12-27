@@ -246,7 +246,7 @@
   },
   {
    "id": "11428",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "CEHM-Carso, Fondo CDLIV, CDLIV.Copiadores.Ministro-II.2.Libro4.366 (catalogue 11428)",
    "date": "27 August 1895",
    "year": 1895,
@@ -267,6 +267,40 @@
    "length": {
     "tokens": 32,
     "distinct": 30,
+    "unit": "mixed",
+    "measured": false,
+    "file": "ministro1894_99/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "CEHM viewer (visor.cehm.org.mx)",
+    "image_quality": "good",
+    "notes": "tox5tox5 and Charlie Dalton, each with Claude; not compared with the scan in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "11429",
+   "read": "read",
+   "shelfmark": "CEHM-Carso, Fondo CDLIV, CDLIV.Copiadores.Ministro-II.2.Libro4.589 (catalogue 11429)",
+   "date": "24 September 1895",
+   "year": 1895,
+   "country": "Mexico",
+   "route": "José Y. Limantour, Mexico City -> Luis Camacho, financial agent, London",
+   "places": {
+    "from": "Mexico City",
+    "to": "London"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 11,
+    "distinct": 11,
     "unit": "mixed",
     "measured": false,
     "file": "ministro1894_99/transcription.txt"
@@ -310,6 +344,40 @@
     "source": "CEHM viewer (visor.cehm.org.mx)",
     "image_quality": "good",
     "notes": "tox5tox5 and Charlie Dalton, each with Claude; compared with the scan in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "11431",
+   "read": "read",
+   "shelfmark": "CEHM-Carso, Fondo CDLIV, CDLIV.Copiadores.Ministro-II.3.Libro5.150 (catalogue 11431)",
+   "date": "8 October 1895",
+   "year": 1895,
+   "country": "Mexico",
+   "route": "José Y. Limantour, Mexico City -> Luis Camacho, financial agent, London",
+   "places": {
+    "from": "Mexico City",
+    "to": "London"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 14,
+    "distinct": 14,
+    "unit": "mixed",
+    "measured": false,
+    "file": "ministro1894_99/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "CEHM viewer (visor.cehm.org.mx)",
+    "image_quality": "good",
+    "notes": "tox5tox5 and Charlie Dalton, each with Claude; words in doubt compared with the scan in the review. No person has checked it."
    }
   },
   {
@@ -418,7 +486,7 @@
   },
   {
    "id": "11435",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "CEHM-Carso, Fondo CDLIV, CDLIV.Copiadores.Ministro-II.4.Libro8.353 (catalogue 11435)",
    "date": "April 1896, before the 15th",
    "year": 1896,
@@ -490,7 +558,7 @@
   },
   {
    "id": "11438",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "CEHM-Carso, Fondo CDLIV, CDLIV.Copiadores.Ministro-II.5.Libro11.253 (catalogue 11438)",
    "date": "3-6 March 1897",
    "year": 1897,
@@ -756,6 +824,24 @@
    ],
    "what": "Charlie Dalton (issue #4128): fuller readings of 11423-11439 from translated telegrams, letters and plain texts of the same archive. Set against the values of tox5tox5 word by word in the review: no contradiction. Counted with sources seen in the review only: 216 of 248 code words in the eighteen telegrams; ten read, five read in part, three decoded, not read.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "sibling key",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Charlie Dalton (issue #4128, second comment): sources for the 13 words left open for want of a scan. All 21 images opened in the review; every one agrees. 229 of 248 code words now have a value: fifteen telegrams read, two read in part, one decoded, not read.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "sibling key",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "tox5tox5 (issue #4261): six more telegrams of Camacho of 1900 with their translations of the time, and 25 code words that no table here had. Five images opened in the review; two copies corrected (tercenales; chateau glazier y glee). Data in camacho1900_feb_dec/. Not counted in this profile.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -881,7 +967,7 @@
    {
     "who": "tox5tox5",
     "role": "solution",
-    "note": "1481 code words from telegrams of 1899-1909 with translations of the time, with Claude; issues #4190, #4193, #4198, #4199; CC BY 4.0",
+    "note": "1481 code words from telegrams of 1899-1909 with translations of the time, with Claude; issues #4190, #4193, #4198, #4199; six telegrams of 1900 with their translations, issue #4261; CC BY 4.0",
     "date": "2026-12-26",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4198"
    }
@@ -980,17 +1066,16 @@
     "translation": "ministro1894_99/translation.md",
     "language": "es",
     "state": "read",
-    "read_share": 0.923,
+    "read_share": 1.0,
     "cipher_words": 13,
-    "holes": 1,
-    "floor_used": true,
+    "holes": 0,
     "summary": "Limantour approves what Camacho did, thanks Reuter, and points to the denial in the Diario Oficial.",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #4128 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-26",
-     "note": "Read as sentences: clear telegraphic Spanish."
+     "note": "Read as sentences: clear telegraphic Spanish. The source scans of the words added on 26 December were opened."
     }
    },
    {
@@ -1044,18 +1129,41 @@
     "reading": "ministro1894_99/reading.md",
     "translation": "ministro1894_99/translation.md",
     "language": "es",
-    "state": "read in part",
-    "read_share": 0.842,
+    "state": "read",
+    "read_share": 0.947,
     "cipher_words": 19,
-    "holes": 3,
-    "summary": "Printing machines and plates: no order for the transmission, a question about the tests, and one about the thickness of the plates.",
+    "holes": 1,
+    "summary": "Printing machines and plates: no order for the power transmission, a question about the tests, and one about the thickness of the plates.",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #4128 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-26",
-     "note": "Read as sentences: coherent telegraphic Spanish with the open words left as holes."
-    }
+     "note": "Read as sentences: coherent telegraphic Spanish with the open words left as holes. The source scans of the words added on 26 December were opened."
+    },
+    "floor_used": true
+   },
+   {
+    "doc": "11429",
+    "label": "Limantour to Camacho, 24 September 1895",
+    "transcription": "ministro1894_99/transcription.txt",
+    "decryption": "ministro1894_99/decryption.txt",
+    "reading": "ministro1894_99/reading.md",
+    "translation": "ministro1894_99/translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.8,
+    "cipher_words": 5,
+    "holes": 1,
+    "summary": "Limantour asks whether the last eighty thousand pesos of Monterrey Railway bonds have been exchanged.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4128 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences: coherent telegraphic Spanish with the open words left as holes. The source scans of the words added on 26 December were opened."
+    },
+    "floor_used": true
    },
    {
     "doc": "11430",
@@ -1077,6 +1185,28 @@
      "date": "2026-12-26",
      "note": "Read as sentences: clear telegraphic Spanish."
     }
+   },
+   {
+    "doc": "11431",
+    "label": "Limantour to Camacho, 8 October 1895",
+    "transcription": "ministro1894_99/transcription.txt",
+    "decryption": "ministro1894_99/decryption.txt",
+    "reading": "ministro1894_99/reading.md",
+    "translation": "ministro1894_99/translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.857,
+    "cipher_words": 7,
+    "holes": 1,
+    "summary": "Limantour asks for the text of the Belgian municipal taxes, above all those on buildings.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4128 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences: coherent telegraphic Spanish with the open words left as holes. The source scans of the words added on 26 December were opened."
+    },
+    "floor_used": true
    },
    {
     "doc": "11432",
@@ -1108,17 +1238,16 @@
     "translation": "ministro1894_99/translation.md",
     "language": "es",
     "state": "read",
-    "read_share": 0.8,
+    "read_share": 1.0,
     "cipher_words": 5,
-    "holes": 1,
-    "floor_used": true,
-    "summary": "Limantour asks how the printing inks were sent.",
+    "holes": 0,
+    "summary": "Limantour asks by which steamer the printing inks were sent.",
     "reading_review": {
-     "grade": "B",
+     "grade": "A",
      "by": "PR review of #4128 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-26",
-     "note": "Read as sentences: coherent telegraphic Spanish with the open words left as holes."
+     "note": "Read as sentences: clear telegraphic Spanish. The source scans of the words added on 26 December were opened."
     }
    },
    {
@@ -1150,17 +1279,17 @@
     "reading": "ministro1894_99/reading.md",
     "translation": "ministro1894_99/translation.md",
     "language": "es",
-    "state": "read in part",
-    "read_share": 0.925,
+    "state": "read",
+    "read_share": 0.975,
     "cipher_words": 40,
-    "holes": 3,
+    "holes": 1,
     "summary": "When claims on Mexican bonds lapse: ten years in general, longer for the 5% bonds under the law of 6 September 1894.",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #4128 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-26",
-     "note": "Read as sentences: coherent telegraphic Spanish with the open words left as holes."
+     "note": "Read as sentences: coherent telegraphic Spanish with the open words left as holes. The source scans of the words added on 26 December were opened."
     }
    },
    {
@@ -1192,18 +1321,19 @@
     "reading": "ministro1894_99/reading.md",
     "translation": "ministro1894_99/translation.md",
     "language": "es",
-    "state": "read in part",
-    "read_share": 0.778,
+    "state": "read",
+    "read_share": 0.889,
     "cipher_words": 9,
-    "holes": 2,
-    "summary": "The second drawing of the 5% bonds has been held; a list follows.",
+    "holes": 1,
+    "summary": "The second drawing of the 5% bonds has been held; the list of the winning bonds follows.",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #4128 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-26",
-     "note": "Read as sentences: coherent telegraphic Spanish with the open words left as holes."
-    }
+     "note": "Read as sentences: coherent telegraphic Spanish with the open words left as holes. The source scans of the words added on 26 December were opened."
+    },
+    "floor_used": true
    },
    {
     "doc": "11439",
@@ -1214,16 +1344,16 @@
     "translation": "ministro1894_99/translation.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.818,
+    "read_share": 0.909,
     "cipher_words": 33,
-    "holes": 6,
+    "holes": 3,
     "summary": "The men who will sign the bonds of 1899 are appointed; Morgan says when the first bonds will be ready.",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #4128 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-26",
-     "note": "Read as sentences: coherent telegraphic Spanish with the open words left as holes."
+     "note": "Read as sentences: coherent telegraphic Spanish with the open words left as holes. The source scans of the words added on 26 December were opened."
     }
    }
   ],
@@ -1265,7 +1395,7 @@
     "detail": "No codebook found in the file; no second source."
    },
    {
-    "item": "21 code words in nine of the telegrams of 1894-1899",
+    "item": "13 code words in nine of the telegrams of 1894-1899",
     "blocker": "no-key-material",
     "detail": "Listed in NOTES.md, Remaining gaps. Issue #4128 proposes a value for all but one."
    }

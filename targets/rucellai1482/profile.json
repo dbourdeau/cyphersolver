@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "rucellai1482",
- "title": "Bernardo Rucellai's letters from Milan, June-September 1482 (ASF MAP LXXII 196, 200, 202, 206 and 211; catalogue 2350 and lead 2323): the HP sign cipher read in part with a partial key built from the pair 207/208",
+ "title": "Bernardo Rucellai's letters from Milan, June-September 1482 (ASF, MAP LXXII, docs. 196, 200, 202, 206 and 211)",
  "documents": [
   {
    "id": "map-lxxii-196",
@@ -22,17 +22,17 @@
     "partial": false
    },
    "length": {
-    "tokens": 376,
-    "distinct": 37,
+    "tokens": 350,
+    "distinct": 44,
     "unit": "symbols",
     "measured": true,
-    "file": "transcription/lxxii196.txt"
+    "file": "v3/transcription_196.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "ASF MAP image at 1272 px (IIIF maximum; images not reproduced)",
     "image_quality": "fair",
-    "notes": "Cipher runs only, by shape; an earlier arbitrated pass (two passes, 14 Nov 2026 morning) and a blind second pass with the sign convention of 207 (14 Nov 2026, 90 % token agreement); the blind pass, recoded to the v2 classes, is the file given."
+    "notes": "Second transcription of 26 Dec 2026 (Google Gemini, run by Vincent Johansson), made with the clear letters at hand. The transcription of 14 Nov 2026 is in transcription/."
    }
   },
   {
@@ -54,24 +54,24 @@
     "partial": false
    },
    "length": {
-    "tokens": 204,
-    "distinct": 35,
+    "tokens": 186,
+    "distinct": 41,
     "unit": "symbols",
     "measured": true,
-    "file": "transcription/lxxii200.txt"
+    "file": "v3/transcription_200.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "ASF MAP image at 1272 px (IIIF maximum; images not reproduced)",
     "image_quality": "fair",
-    "notes": "Cipher runs only, by shape; an earlier arbitrated pass (two passes, 14 Nov 2026 morning) and a blind second pass with the sign convention of 207 (14 Nov 2026, 90 % token agreement); the blind pass, recoded to the v2 classes, is the file given."
+    "notes": "Second transcription of 26 Dec 2026 (Google Gemini, run by Vincent Johansson), made with the clear letters at hand. The transcription of 14 Nov 2026 is in transcription/."
    }
   },
   {
    "id": "map-lxxii-202",
    "read": "read in part",
    "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza LXXII, doc. 202 (old c. 245), recto",
-   "date": "July 1482 (11?)",
+   "date": "11 July 1482",
    "year": 1482,
    "country": "Milan",
    "route": "Bernardo Rucellai (Milan) -> Lionardo Spina, Pisa (Lorenzo de' Medici's cover address)",
@@ -86,17 +86,17 @@
     "partial": false
    },
    "length": {
-    "tokens": 181,
-    "distinct": 35,
+    "tokens": 159,
+    "distinct": 37,
     "unit": "symbols",
     "measured": true,
-    "file": "transcription/lxxii202.txt"
+    "file": "v3/transcription_202.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "ASF MAP image at 1272 px (IIIF maximum; images not reproduced)",
     "image_quality": "fair",
-    "notes": "Cipher runs only, by shape; an earlier arbitrated pass (two passes, 14 Nov 2026 morning) and a blind second pass with the sign convention of 207 (14 Nov 2026, 90 % token agreement); the blind pass, recoded to the v2 classes, is the file given."
+    "notes": "Second transcription of 26 Dec 2026 (Google Gemini, run by Vincent Johansson), made with the clear letters at hand. The transcription of 14 Nov 2026 is in transcription/."
    }
   },
   {
@@ -118,17 +118,17 @@
     "partial": false
    },
    "length": {
-    "tokens": 226,
-    "distinct": 34,
+    "tokens": 213,
+    "distinct": 40,
     "unit": "symbols",
     "measured": true,
-    "file": "transcription/lxxii206.txt"
+    "file": "v3/transcription_206.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "ASF MAP image at 1272 px (IIIF maximum; images not reproduced)",
     "image_quality": "fair",
-    "notes": "Cipher runs only, by shape; an earlier arbitrated pass (two passes, 14 Nov 2026 morning) and a blind second pass with the sign convention of 207 (14 Nov 2026, 90 % token agreement); the blind pass, recoded to the v2 classes, is the file given."
+    "notes": "Second transcription of 26 Dec 2026 (Google Gemini, run by Vincent Johansson), made with the clear letters at hand. The transcription of 14 Nov 2026 is in transcription/."
    }
   },
   {
@@ -150,17 +150,17 @@
     "partial": false
    },
    "length": {
-    "tokens": 333,
-    "distinct": 37,
+    "tokens": 294,
+    "distinct": 44,
     "unit": "symbols",
     "measured": true,
-    "file": "transcription/lxxii211.txt"
+    "file": "v3/transcription_211.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "ASF MAP image at 1272 px (IIIF maximum; images not reproduced)",
     "image_quality": "fair",
-    "notes": "Cipher runs only, by shape; an earlier arbitrated pass (two passes, 14 Nov 2026 morning) and a blind second pass with the sign convention of 207 (14 Nov 2026, 90 % token agreement); the blind pass, recoded to the v2 classes, is the file given."
+    "notes": "Second transcription of 26 Dec 2026 (Google Gemini, run by Vincent Johansson), made with the clear letters at hand. The transcription of 14 Nov 2026 is in transcription/."
    }
   },
   {
@@ -201,9 +201,9 @@
    "homophonic",
    "nomenclator"
   ],
-  "summary": "Florentine sign cipher of Rucellai's 1482 embassy (family 'HP', after its frequent null pair): substitution with invented signs, letters and digits, homophones, nulls (H P, 1 F, 9, V, D) and a few code signs (B, crossed equals, dotted o) not in the key; 35-37 sign types per letter. Two shapes long merged in transcription carry different values: q with barred descender = o, 'g' with open lower loop = e.",
+  "summary": "Florentine sign cipher of Rucellai's embassy of 1482: signs, letters and figures for letters, several for the common ones, signs for ll, pp, rr, ss, tt, nulls, and a few word signs (Lo = che, B = signor Lodovico). 48 signs in the key.",
   "symbol_kind": "letters and symbols",
-  "distinct_symbols": 45,
+  "distinct_symbols": 48,
   "diacritics": {
    "used": "unknown"
   },
@@ -218,7 +218,7 @@
   },
   "key_order": "random",
   "word_division": "none",
-  "notes": "Not the family '##' of Rucellai's 1483-85 letters (MAP XLVIII; Siena no. 11 / Gabbrielli no. 14 type). No key sheet found for HP in MAP LXXII 178-188 or in Gabbrielli's volume."
+  "notes": "Not the family '##' of Rucellai's 1483-85 letters (MAP XLVIII; Siena no. 11 / Gabbrielli no. 14 type). No key sheet found for HP in MAP LXXII 178-188 or in Gabbrielli's volume. The key of 26 Dec 2026 (v3/key.tsv) needs no rules for pairs or neighbours: seven pairs of like shapes, taken together in November, are kept apart."
  },
  "conditions": {
   "prior_solution": {
@@ -236,10 +236,11 @@
   "human_role": "Brice Dudout set the rules (pre-registered and hashed tests, thresholds fixed in advance, one measurement per portion, no reuse of used portions). AI agents transcribed, built and tested the key, and read. No human palaeographer checked the transcription or the reading.",
   "models": [
    "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout",
-   "Claude Fable 5.2 (Anthropic), two API runs used as tools (14 Nov 2026)"
+   "Claude Fable 5.2 (Anthropic), two API runs used as tools (14 Nov 2026)",
+   "Google Gemini (Google Antigravity), run by Vincent Johansson (December 2026)"
   ],
   "first_date": "2026-11-06",
-  "last_date": "2026-11-14"
+  "last_date": "2026-12-26"
  },
  "solution": [
   {
@@ -335,13 +336,42 @@
    "kind": "verification",
    "what": "Decrypt audit flag (18 of 30 words depart, letter 206 only) checked by hand: a decoder written from key/K_HP_v1.json reproduces the six decryption files; the raw-decoding column of the five reading cards equals the decryption files; all 101 sure words are the letters of the raw decoding and every other unit is marked. The flag comes from the audit: it cannot apply the pair and context rows of the key, decodes the line labels L00-L06 as the sign L, and takes both columns of the card and the ‹ › stretches as unmarked text. 0 unmarked letter changes. No file changed except NOTES and this step.",
    "result": "worked"
+  },
+  {
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "The three letters with a decipherment (201, 204/205, 207/208) and the five without one transcribed again; seven pairs of like shapes separated.",
+   "result": "worked",
+   "date": "2026-12-26"
+  },
+  {
+   "kind": "solver",
+   "technique": [
+    "plaintext matching",
+    "manual reconstruction"
+   ],
+   "what": "New key of 48 signs without rules, 45 of them from 201, 204/205 and 207/208: 149 of 149, 350 of 358 and 501 of 522 letters. The letters were transcribed again with the clear text at hand, so this is a fit, not a test.",
+   "result": "worked",
+   "date": "2026-12-26"
+  },
+  {
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "language-model scoring"
+   ],
+   "what": "Maintainers' review: the new key applied to our own transcription of 14 Nov 2026 agrees with the new decode on 78 to 85% of letters in each of the five letters. Repository model it-cinquecento, the 45 signs only: -1.87 to -2.51 per letter; best of 300 shuffled tables -3.46 to -4.28.",
+   "result": "worked",
+   "date": "2026-12-26"
   }
  ],
  "outcome": {
   "class": "read in part",
-  "key": "partial",
+  "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "The key comes from the pair 207/208 (cipher and its contemporary decipherment in the same filza), refined on the transcriptions of the bare letters; tested once on 204/205 with an earlier version (0.6018, partial); no fresh portion is left for the present key.",
+  "method_basis": "The key comes from three letters of the same months with a decipherment or glosses of the time (201, 204/205, 207/208).",
   "contribution": [
    "transcription",
    "key recovered",
@@ -358,9 +388,9 @@
    "file": "validation.txt",
    "notes": "Contributor's tests (not docs/_validate.py). Only protocol figure for the system: 0.6018 vs at most 0.2281 (204 against 205, earlier key K_T, 6 Nov 2026), below the 0.85 set in advance; 0.5088 vs 0.2832 on 201 (13 Nov). K_HP_v1 itself has no fresh test: fit 0.8093 on its training pair 207/208; lexical coverage 0.374 vs at most 0.122 for 200 shuffled keys on 200, 202, 206, 211 (consistency check)."
   },
-  "fraction_read": 0.37,
+  "fraction_read": 0.808,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Strict recount of reading/lxxii*.md at integration (14 Nov 2026): sure words only, 406 of 1089 decoded letters of the cipher runs (196 35.7%, 200 38.6%, 202 20.8%, 206 53.2%, 211 35.3%); the contributor's figure, sure + probable words, is 52-66% per letter. Clear words of the letters not counted.",
+  "fraction_read_source": "189 of 234 cipher words in the five letters without a decipherment; changed or supplied words and the sign O (Signori) are gaps; clear words and doc. 207 not counted.",
   "provenance": "project",
   "credits": [
    {
@@ -386,124 +416,138 @@
     "role": "pointer",
     "note": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza LXXII; images on the MAP site, not reproduced",
     "date": "2026-11-06"
+   },
+   {
+    "who": "johansson",
+    "role": "key corrected",
+    "date": "2026-12-26",
+    "note": "New key without rules, new transcriptions of the eight letters and the readings, with Google Gemini; MIT licence.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4290"
    }
   ],
-  "key_file": [
-   "key/K_HP_v1.tsv",
-   "key/K_HP_v1.json"
-  ],
+  "key_file": "v3/key.tsv",
   "gaps": [
    {
-    "item": "about 35-50 % of the cipher runs (unresolved stretches in reading/)",
-    "blocker": "open-codes",
-    "detail": "code signs not in the key (B, crossed equals, dotted o, 'e d'); l with small o restored as 'che' only"
+    "item": "45 of 234 cipher words changed, supplied or not read, most in 196 and 202",
+    "blocker": "workable",
+    "detail": "a second reading of these places on the images"
    },
    {
-    "item": "key not validated on a fresh portion",
-    "blocker": "no-key-material",
-    "detail": "204/205 and 201 are used up, 207/208 is the training pair; a new HP letter with a clear, or Rucellai's printed keys (Comanducci 1996, App. III), would allow a test"
-   },
-   {
-    "item": "sign shapes at 1272 px (b/6/t, d/b, o/Q, q/9)",
-    "blocker": "needs-physical-access",
-    "detail": "higher-resolution images from the ASF would settle doubtful forms"
-   },
-   {
-    "item": "routes to a fresh test not yet taken: HP letters with a clear or gloss in MAP XLVIII (catalogue 2377) or LXXII 189-215; Comanducci 1996, Appendix III",
-    "blocker": "not-attempted",
-    "detail": "validation.txt point 5; a workable gap, so the target stays in progress"
+    "item": "values of RR, O and F",
+    "blocker": "workable",
+    "detail": "from the sense only; look for them in Rucellai's printed keys (Comanducci 1996)"
    }
   ],
   "texts": [
    {
     "doc": "map-lxxii-196",
     "label": "ASF MAP LXXII 196, Rucellai to Spina, 3 July 1482",
-    "transcription": "transcription/lxxii196.txt",
-    "decryption": "decryption/lxxii196_v1.txt",
-    "reading": "reading/lxxii196.md",
-    "translation": "translation.md",
+    "transcription": "v3/transcription_196.txt",
+    "decryption": "v3/decryption_196.txt",
+    "reading": "v3/reading_196.md",
+    "translation": "v3/translation.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.64,
-    "summary": "About Ascanio Sforza's conditions and confinement ('Ascanio fu confinato'); Castelnuovo, Parma, a Count Giovanni, Bologna and the Marquis of Montferrat are named.",
+    "read_share": 0.682,
+    "summary": "The case of Ascanio Sforza and his banishment, the circumstances of Lodovico Sforza, Castelnuovo, Pavia and the Marquis of Montferrat.",
     "reading_review": {
      "grade": "B",
-     "by": "Claude Opus 5.5 (for Brice Dudout)",
-     "date": "2026-11-14",
-     "note": "Cipher runs read word by word with K_HP_v1 under the strict notation (sure / probable / restored / unresolved); sure + probable words cover about 64 % of the decoded letters; read in part; partial key, not validated on a fresh portion."
-    }
+     "by": "PR review of #4290 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Cipher runs that join with the clear words into sentences in most lines; several lines give no sense."
+    },
+    "cipher_words": 66,
+    "holes": 21,
+    "floor_used": false
    },
    {
     "doc": "map-lxxii-200",
     "label": "ASF MAP LXXII 200, Rucellai to Spina, 19 July 1482",
-    "transcription": "transcription/lxxii200.txt",
-    "decryption": "decryption/lxxii200_v1.txt",
-    "reading": "reading/lxxii200.md",
-    "translation": "translation.md",
+    "transcription": "v3/transcription_200.txt",
+    "decryption": "v3/decryption_200.txt",
+    "reading": "v3/reading_200.md",
+    "translation": "v3/translation.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.66,
-    "summary": "A Luigi, man of the Duke of Calabria, came on other business; Ascanio's honour; the war; the Duke of Calabria again; 'unless by force'.",
+    "read_share": 0.895,
+    "summary": "Rucellai doubts the reason given for the coming of Luigi, a man of the Duke of Calabria. Ascanio Sforza and Simone Guerriero are named.",
     "reading_review": {
      "grade": "B",
-     "by": "Claude Opus 5.5 (for Brice Dudout)",
-     "date": "2026-11-14",
-     "note": "Cipher runs read word by word with K_HP_v1 under the strict notation (sure / probable / restored / unresolved); sure + probable words cover about 66 % of the decoded letters; read in part; partial key, not validated on a fresh portion."
-    }
+     "by": "PR review of #4290 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Cipher runs that join with the clear words into sentences in most lines; a few words give no sense."
+    },
+    "cipher_words": 38,
+    "holes": 4,
+    "floor_used": false
    },
    {
     "doc": "map-lxxii-202",
-    "label": "ASF MAP LXXII 202, Rucellai to Spina, July 1482 (11?)",
-    "transcription": "transcription/lxxii202.txt",
-    "decryption": "decryption/lxxii202_v1.txt",
-    "reading": "reading/lxxii202.md",
-    "translation": "translation.md",
+    "label": "ASF MAP LXXII 202, Rucellai to Spina, 11 July 1482",
+    "transcription": "v3/transcription_202.txt",
+    "decryption": "v3/decryption_202.txt",
+    "reading": "v3/reading_202.md",
+    "translation": "v3/translation.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.52,
-    "summary": "Montferrat (twice), France and Ascanio are named; people are (dis)contented; something is to be brought back.",
+    "read_share": 0.654,
+    "summary": "News of Montferrat from a chancellor, Lodovico Sforza, the king of France, and Ascanio Sforza.",
     "reading_review": {
      "grade": "B",
-     "by": "Claude Opus 5.5 (for Brice Dudout)",
-     "date": "2026-11-14",
-     "note": "Cipher runs read word by word with K_HP_v1 under the strict notation (sure / probable / restored / unresolved); sure + probable words cover about 52 % of the decoded letters; read in part; partial key, not validated on a fresh portion."
-    }
+     "by": "PR review of #4290 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Cipher runs that join with the clear words into sentences in most lines; several lines give no sense."
+    },
+    "cipher_words": 26,
+    "holes": 9,
+    "floor_used": false
    },
    {
     "doc": "map-lxxii-206",
     "label": "ASF MAP LXXII 206, Rucellai to Spina, 4 September 1482",
-    "transcription": "transcription/lxxii206.txt",
-    "decryption": "decryption/lxxii206_v1.txt",
-    "reading": "reading/lxxii206.md",
-    "translation": "translation.md",
+    "transcription": "v3/transcription_206.txt",
+    "decryption": "v3/decryption_206.txt",
+    "reading": "v3/reading_206.md",
+    "translation": "v3/translation.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.66,
-    "summary": "From Genoa; 'they no longer had ... not for their reputation'; the troops of Montferrat; 'these men are discontented'; something done by the Ferrarese side.",
+    "read_share": 0.886,
+    "summary": "Genoa, a treasure, the slowness of the troops of Montferrat; 'chostoro sono male chontenti'; Lodovico Sforza is ill satisfied in the affairs of Ferrara.",
     "reading_review": {
      "grade": "B",
-     "by": "Claude Opus 5.5 (for Brice Dudout)",
-     "date": "2026-11-14",
-     "note": "Cipher runs read word by word with K_HP_v1 under the strict notation (sure / probable / restored / unresolved); sure + probable words cover about 66 % of the decoded letters; read in part; partial key, not validated on a fresh portion."
-    }
+     "by": "PR review of #4290 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Cipher runs that join with the clear words into sentences in most lines; a few words give no sense."
+    },
+    "cipher_words": 44,
+    "holes": 5,
+    "floor_used": false
    },
    {
     "doc": "map-lxxii-211",
     "label": "ASF MAP LXXII 211, Rucellai to Spina, June 1482 (verso endorsement: a di [1]4(?) di giugno)",
-    "transcription": "transcription/lxxii211.txt",
-    "decryption": "decryption/lxxii211_v1.txt",
-    "reading": "reading/lxxii211.md",
-    "translation": "translation.md",
+    "transcription": "v3/transcription_211.txt",
+    "decryption": "v3/decryption_211.txt",
+    "reading": "v3/reading_211.md",
+    "translation": "v3/translation.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.53,
-    "summary": "Negotiating language: signs to note, letters that seem to show, a premise, 'for our part', 'with pleasure', 'to be in error'.",
+    "read_share": 0.9,
+    "summary": "Rucellai has seen signs that 'costoro' knew what had been done; their letters seem to argue the same. He may be thought too suspicious.",
     "reading_review": {
      "grade": "B",
-     "by": "Claude Opus 5.5 (for Brice Dudout)",
-     "date": "2026-11-14",
-     "note": "Cipher runs read word by word with K_HP_v1 under the strict notation (sure / probable / restored / unresolved); sure + probable words cover about 53 % of the decoded letters; read in part; partial key, not validated on a fresh portion."
-    }
+     "by": "PR review of #4290 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Cipher runs that join with the clear words into sentences in most lines; a few words give no sense."
+    },
+    "cipher_words": 60,
+    "holes": 6,
+    "floor_used": false
    },
    {
     "doc": "map-lxxii-207",
@@ -526,9 +570,14 @@
      "by": "Claude (session of 14 Nov 2026)",
      "date": "2026-11-14",
      "note": "208 read as sentences beside the decode: four sentences, coherent, with three uncertain places and one sentence ('Crediamo che questa alteratione ...') that has no main verb as typed and reads straight with the decode's 'crediamo per'. Rests on the contributor's typing of 208; the image was not seen in this session."
-    }
+    },
+    "cipher_words": 119,
+    "holes": 5,
+    "floor_used": false
    }
   ],
-  "notes": "Partial reading explained. Proposed as a partial key with partial readings; no figure here is a validation of K_HP_v1. No images (ASF): text only."
+  "notes": "The key and readings of 14 Nov 2026 (key/, decryption/, reading/) are kept as the earlier state.",
+  "fraction_read_unit": "words",
+  "key_evidence": "45 of the 48 signs come from letters with a clear text of the time. Applied to our earlier transcription, made before this key, it gives the same text on 78 to 85% of letters."
  }
 }

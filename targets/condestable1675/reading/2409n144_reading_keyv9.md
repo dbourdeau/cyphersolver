@@ -1,5 +1,7 @@
 # 2409n144: the Constable of Castile to the Duke of Villahermosa, 2 Jan 1675, Mss/2409 no. 144 (vol. 2 images 244 R-247 L), read with key v9
 
+26 Dec 2026, later: the f with a bar across the stem is a sign of its own, i (key v9b, `verification/FBAR.md`); the words it gives are read here (`transcription/fbar_2026-12-26.tsv`).
+
 26 Dec 2026: codes 108 (S.M., the King) and 109 (S.M.Cesárea, the Emperor) are read with key v9a (`verification/key_v9a.tsv`: key v9 with those two values changed; see NOTES, "Follow-up of 26 Dec 2026"); every other word as judged with key v9.
 
 Strict count of 22 Dec 2026 (after the independent check): `scripts/judge.py` now aligns each letter as one stream, so every group of a judged line belongs to a word: a word whose group was dropped at a line edge is a hole, and a word broken across a line end is judged with the groups on both sides of it. The departure marks were set again by the judge (3 lines); the words of the reading are unchanged.
@@ -146,7 +148,7 @@ once per half.
 
 **245R l18** -npana y si no lo fuere no hab-
 
-**245R l19** -ra sobre que [?: ca que ga] la residenci-
+**245R l19** -ra sobre que caiga la residenci-
 
 **245R l20** -a de sus operaciones [?: #vbar]
 
@@ -190,7 +192,7 @@ once per half.
 
 **246L l14** -s los tratados el estado en
 
-**246L l15** que [?: o que] estan los que estan ratifica[?: fe]-
+**246L l15** que oi estan los que estan ratifica[?: fe]-
 
 **246L l16** -s los que no lo estuuieren los [?: a group lost]
 
@@ -206,7 +208,7 @@ once per half.
 
 **246L l22** para el presupuesto de exercito que se huuie-
 
-**246L l23** -re de [?: 83 r] mar para la «proxima»[emend: no group of this line gives it in key v8; proxima by sense] [?: ca n]
+**246L l23** -re de [?: 83 r] mar para la proxima [?: ca n]
 
 **246L l24** -pana escriuiendo con toda instan[?: m]-
 
@@ -220,7 +222,7 @@ once per half.
 
 **246R l4** [?: a group lost] tamuien no puedo dexar
 
-**246R l5** decir a V.E. el [?: cu que da do] con que
+**246R l5** decir a V.E. el cuidado con que
 
 **246R l6** se deue tratar con «Holanda»[emend: 87 = hola in key v8; Holanda by sense] y quan-
 
@@ -294,7 +296,7 @@ once per half.
 
 **247L l18** -cer a «Don»[emend: 20 = d in key v8; Don by sense] Pedro de Oreytia [?: si, then a group lost]
 
-**247L l19** [?: u que en do] mi exemplar pues de [?: y or f, then a group lost]
+**247L l19** [?: u i en do, the end of a word begun in the lost group] mi exemplar pues de [?: y or f, then a group lost]
 
 **247L l20** [?: a y] consulte la plaza de [?: hazi] a «Don»[emend: no group of this line gives it in key v8; Don by sense] [?: 15 = z] gu[?: a group lost]-
 

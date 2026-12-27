@@ -17,7 +17,7 @@ One sign is one letter; common letters have two or three signs. One sign is *rr*
 
 ## How it was found
 
-Gaddi's letter from Rome of April 1483 (MAP XLVIII, 5; 22 April by the contributor, 12 April in our earlier note) has the words written over the cipher. Our note of 6 December named it as the letter to compare. Vincent Johansson (OrjanLax345), with Google Gemini, took 30 signs from it. They give 203 of the 219 signs here; six more values come from the sense.
+Gaddi's letter from Rome of 22 April 1483 (MAP XLVIII, 5; the contributor reads *xxii aprilis 1483* on the leaf, and a note on the back says it came on 25 April; the 12 April of our earlier note was wrong) has the words written over the cipher. Our note of 6 December named it as the letter to compare. Vincent Johansson (OrjanLax345), with Google Gemini, took 30 signs from it. They give 203 of the 219 signs here; six more values come from the sense.
 
 ## What was checked
 
@@ -36,12 +36,14 @@ None found by the contributor. *Lettere* of Lorenzo de' Medici VII (ed. Mallett,
 
 - *a[n]data* - read: amdata; checked: image, decode (by the contributor); a slip of the copyist
 - *[c]erte* - read: ierte; checked: image, decode (by the contributor); a slip of the copyist
+- line 6, the third and fourth signs of *anriila* - read: v, sigma; checked: image, decode (by the contributor, a second look on 26 December 2026, with the first reading known). The contributor now sees one joined sign, not in the key, and proposes z: *anzi la l'ha damnata*, "on the contrary, he condemned it". One use only, so it is not in the key.
+- line 13, the last sign - read: gt (a), *colomnesa*; checked: image, decode (the same second look). The contributor now sees open_i (i): *e Colomnesi*, "the Colonna", and proposes *[che] vi ha[nn]o e Colomnesi* for the whole place. The transcription is not changed until a second reader has looked at the sign.
 - *stano* - read: stano; checked: image, decode (by the contributor); the sense is not clear
 
 ## Remaining gaps
 
 - five signs without a value - blocker: no-key-material (once each)
-- *anriila*, and the signs before *colomnesa* - blocker: workable (a second reading of the signs)
+- *anriila*, and the signs before *colomnesa* - blocker: workable (a second reader for the signs; the contributor's second look gives *anzi* and *Colomnesi*, see Transcription doubts)
 - *a[n]data*, *[c]erte* - blocker: illegible (slips of the copyist)
 
 ## Open avenues

@@ -129,7 +129,9 @@ No person has read the signs. Files are in `work/` (`work/README.md`).
    taken segment a real T4 = T5 agreement. The code is stricter than the written rule: four places where T4 and T5 agree
    were skipped, two of which would add *conferir* and *estigma*; not counted.
 9. **Controls:** 200 random permutations of the final key read at most 9 entries (median 2) against 148
-   (`work/count.py <word list> shuffle`). Pass marks: cipher-alone key against the clerk, met on the cold
+   (`work/count.py <word list> shuffle`). How much the 148 owes to the choices the decoder is allowed: 146 with only the
+   first alternative at each undecided place `[a|b]`; with that and one value each for `II` and `{F}`, 109 (u, p) to 118
+   (m, p). Brice Dudout's own script gave 148, 146 and 109, and at most 3 for 200 permuted keys. Pass marks: cipher-alone key against the clerk, met on the cold
    checker's count (10 of 12), short (9) if his L is our `{L}`; shuffled keys,
    met; 95% read, not met; column initials 95%, not met (92.3%).
 10. **Letter-model test** (`docs/_validate.py`, Spanish model, 1,284 read signs): "underdetermined". The reading beats
@@ -154,7 +156,7 @@ Likewise "ca" (R02.2) rests on a value the climb did not fix; *casa ajena* would
 
 ## Second figure: entries settled by context
 
-Following the context test for doubtful signs (Andrew Beling's rule of 26 Dec 2026): the image readings of every unread
+The strict count leads. These five entries stand in `reading.md` marked as doubtful and are not counted. How they were found: the image readings of every unread
 entry were frozen first (`work/blind/frozen/image_allowed.tsv`: every reading any blind reader allowed), then each was looked
 up with the signs one stroke away; an entry was settled only if exactly one headword resulted, with the column letter, and
 it fell between its read neighbours (`work/decode/context.py`, `context_test.tsv`). The rule settled 10 of 63 (shuffled keys:
@@ -175,9 +177,14 @@ image leans to two bars). With the five: 153 of 211 entries (72.5%). The strict 
 ## Transcription doubts
 
 The film is high-contrast and blotted in places (regions R05, R11, R19, R24, R25); hairline joins, short caps and small
-dots are where the blind readers part. Each doubt below was looked at on the native TIFF by the adjudicator, the shape
+dots are where the blind readers part. Each doubt below (except R05.1) was looked at on the native TIFF by the adjudicator, the shape
 judge or a cold checker, with the decode beside it, against the independent transcriptions T1-T5.
 
+- `[Ib|X]` and the sign after it (R03.10) - read: *conferir*, marked as doubtful; checked: image, decode, transcription. T3 and T4 read the second sign as the descending f-sign, T1 and T2 as n, which gives *coanerir* or *connerir*, no word; not counted.
+- last sign (R05.1) - read: *estulticia*, marked as doubtful; checked: decode, transcription. T2, T3 and T4 allow the a-sign, T1 and T5 have rare signs without a value; with u as the second value of II only the a-sign gives a word; the image was not looked at again; not counted.
+- last three strokes (R09.5) - read: *titánico*, marked as doubtful; checked: image, decode, transcription. T5 reads three strokes together (o), the others two and one (*titanicml*, no word); three are not excluded on the film; not counted.
+- signs 3 and 4 (R19.6) - read: *mojicón*, marked as doubtful; checked: image, decode, transcription. j is allowed by T2 and T3, i for the dotted sign by T3 and T5; on the film that sign looks more like another one, without which there is no word; not counted.
+- sign 3 (R22.1) - read: *falacia*, marked as doubtful; checked: image, decode, transcription. T2 and T4 allow the tall stroke (l), T1 to T3 have other signs; n gives *fanacia*, or *panacia*, no word; not counted.
 - `{r}`, a stroke whose top turns right (8 places: R05.9 twice, R06.1, R11.8, R12.4, R12.8, R15.1, R23.3) - read: `{r}`, a sign of its own; checked: image, decode, transcription. The shape judge found a flag on the right and nothing on the left in all eight, against a blunt cap reaching left in every `{T}` measured (moderate confidence). With t, four entries would read; not counted.
 - `{L}`, a stem with a foot to the right (R26.1, R26.2) - read: `{L}`, not the tall stroke; checked: image, decode, transcription. High confidence; the sign has no value in the frozen key (see key.tsv).
 - Two strokes joined at the foot against two strokes apart (`{u}` against `II`) - read: joined only where ink joins the feet, `[{u}|II]` where the flicks nearly meet; checked: image, decode, transcription. R12.3 (*mal ajeno* if the joined pair is m) stays unread.

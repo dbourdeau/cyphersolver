@@ -43,3 +43,12 @@ Second copy (issue #4208, 26 December 2026): Andrew Sabo, with Claude, copied th
 ## Provenance and licence
 
 Transcription, key, reading, notes and translation by Luca Di Santo (GitHub: Zelozzzz), with Claude (Claude Code), CC BY 4.0, stated in issue #3487. Filed by the maintainers. No person is recorded as having compared the text with the image.
+
+## Independent verification (26 December 2026)
+
+Jakub Frąckiewicz with Gemini (Antigravity) performed an independent blind transcription and verification from the full-resolution CEHM Carso scan (`CDLIV.Copiadores.Ministro-I.2.Libro6.166.0001.jpg`) before opening the repository transcription or key files.
+
+- **Transcription:** Blind reading agreed on 61 / 62 letters on the first pass (initially misreading the 5th letter of group 9 `ápjeqpo` as `g`); re-inspection of the descender confirms straight-stem `q` (matching `q` in `bopgq` and `qbfpáejp`, distinct from looped `g` in `bopgq` and `ejpogbn`), giving **62 / 62 exact agreement** across all nine groups, including the tilde on `ñ` in group 1 and the acute accents on `á` in groups 5 and 9.
+- **Header and signature:** Scan confirms `18 Enero — 94. / Telegrama. / Sr. D. Ventura Barrera. / Chihuahua.` and signature `Limantour`.
+- **Key and decryption:** Independently re-run via `python decode.py --check`: reproduces `decryption.txt` (13 / 13 words, 0 holes, `1.000`). Existing transcription, key, reading, and translation files left unchanged.
+

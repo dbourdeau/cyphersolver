@@ -64,7 +64,7 @@
     "by": "llm from images",
     "source": "szukajwarchiwach scans opened full size in a browser; a first reader, then a blind second reader for the 99 doubtful groups (signs written before decoding, up to 7x)",
     "image_quality": "fair",
-    "notes": "Second, smaller hand: h like k, c like e, d like s; capitals I, P, T, F alike. 45 counted groups keep a two-way sign (B_words.tsv)."
+    "notes": "Second, smaller hand: h like k, c like e, d like s; capitals I, P, T, F alike. 46 counted groups keep a two-way sign (B_words.tsv)."
    },
    "places": {
     "from": "unknown (Nieśwież by the sister letters)",
@@ -232,7 +232,7 @@
     "records": "AGAD 1/336/0/1/1.18 scans 20-22",
     "method": "read with known key",
     "extent": "complete",
-    "basis": "453 of 477 cipher words (0.9497): 408 with every sign clear on the image (0.855), 45 with a doubtful sign settled by the blind reader's shapes plus the key."
+    "basis": "454 of 477 cipher words (0.952; 453, 0.9497, without the odd word dépineuses): 408 with every sign clear on the image (0.855), 46 with a doubtful sign settled by a blind reader's shapes plus the key."
    }
   ],
   "contribution": [
@@ -240,10 +240,10 @@
    "key extended or corrected"
   ],
   "first_break": false,
-  "fraction_read": 0.949,
+  "fraction_read": 0.952,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "count.py on B_words.tsv: 453 of 477 cipher words (0.9497, just under the bar), of which 45 settled by the blind reader's frozen shapes plus the independent key (checked group by group by an agent that built none of the reading); image only 408 of 477 (0.855). In the review of PR #4146 two words of p3.05 were taken out of the count: les (no French in its sentence) and aux (the blind reader called the place unreadable). Not the count: 471 with the context test. Text A, known from its period decipherment, counted apart: 60 of 66.",
+  "fraction_read_source": "count.py on B_words.tsv: 454 of 477 cipher words (0.952; 453, 0.9497, without the odd word dépineuses), of which 46 settled by the blind reader's frozen shapes plus the independent key (45 of them checked group by group by an agent that built none of the reading; très came later, from the new look); image only 408 of 477 (0.855). In the review of PR #4146 two words of p3.05 were taken out of the count: les (no French in its sentence) and aux (the blind reader called the place unreadable); a new blind look at the full-size scan the same day gives très for the first, counted, and leaves the second open. Not the count: 471 with the context test. Text A, known from its period decipherment, counted apart: 60 of 66.",
   "verification": [
    "contemporary decipherment",
    "key confirms"
@@ -294,7 +294,7 @@
     "detail": "signs 4-6 blotted; the original at AGAD"
    },
    {
-    "item": "18 holes in text B settled by context only (items 2, 16, 21, 24, 32, 38, 42, 44, 48, 75, 81, 88 (aux), les before expressément, défendent, attirer; codes 382, 384, 334), counted as not read",
+    "item": "17 holes in text B settled by context only (items 2, 16, 21, 24, 32, 38, 42, 44, 48, 75, 81, 88 (aux), défendent, attirer; codes 382, 384, 334), counted as not read",
     "blocker": "illegible",
     "detail": "look-alike signs of this hand; a person reading the original would settle them; the text they give is not in doubt"
    }
@@ -332,12 +332,12 @@
     "language": "fr",
     "state": "read in part",
     "reading_review": {"grade": "B", "by": "PR review of #4146 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected French with the English beside it: thanks for the remarks in cipher, the troops for the Tribunal at Vilnius, the duel, the four constitutions, the letter to be burnt. 453 of 477 cipher words are counted; 45 of them have a sign that was settled by the shapes a blind reader wrote down plus the key. The open codes hide one office and one place. Not compared with the scan in this review. No person has checked the signs."},
-    "read_share": 0.949,
+    "read_share": 0.952,
     "cipher_words": 477,
-    "holes": 24,
+    "holes": 23,
     "cipher_markup": "⟦⟧",
     "summary": "Radziwiłł prepares the reopening of the Lithuanian Tribunal at Vilnius with dragoons, infantry and light cavalry, without being the aggressor; doubts that 'M. le [390] de Lithuanie' will challenge him to a duel and would have him prosecuted before the Grand General's courts; encloses constitutions on ministers and the marshalcy and a letter of Protasowicz to be kept sub rosa and burnt.",
-    "note": "453 of 477 (45 groups settled by the blind reader's frozen shapes plus the key; B_two_way.tsv); image only 408; context figure 471, not counted."
+    "note": "454 of 477 (453 without dépineuses; 46 groups settled by a blind reader's frozen shapes plus the key; B_two_way.tsv); image only 408; context figure 471, not counted."
    }
   ]
  }

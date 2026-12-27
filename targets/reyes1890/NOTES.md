@@ -6,7 +6,7 @@ Status: **read** (21 of 22 cipher words, 95.5%; three of the four letters comple
 
 Four letters from General Bernardo Reyes in Monterrey to Generals Emiliano Lojero (Matamoros) and Lorenzo García (August 1890 – November 1891, CEHM-Carso Fondo DLI-1) share a proposed two-digit homophonic substitution key (`48` distinct groups across `134` tokens, zero conflicts). The key is structurally distinct from `reyes1886`, `meza1901`, and `limantour1909`: tens digits divide into three homophonic row families (`A = {1, 5, 9}`, `B = {2, 6, 7}`, `C = {3, 4, 8}`) and units digits `0..9` fix the letter column across all three rows of a family.
 
-A fifth letter from the same volume (`#10753`, `DLI-1.7.4072`, 4 Dec 1891, 13 groups) was tested separately and could not be assigned confidently.
+A fifth letter from the same volume (`#10753`, `DLI-1.7.4072`, 4 Dec 1891, 13 groups) was tested separately and could not be assigned confidently. It is in another key, that of Major Hernández, and reads *Silvestre Ruiz* (Tarruck Wheeler, issue #4295, [hernandez1891](../hernandez1891/NOTES.md)).
 
 ## Internal check
 

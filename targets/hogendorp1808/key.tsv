@@ -7,9 +7,10 @@ number	value	grade	sibling_pieces	uses_in_targets
 7'	(empty)	D	N64	1
 8'	huit	A	N09 N64 N73 N75	0
 9'	i	D	N73	1
+10'	iai	C	N05	1
 12'	tic	B	N71	4
 13	uotreexcellence	A	N09 N67 N70 N71	1
-13'	ie	D	N70	7
+13'	ie	C	N70 N05	7
 14'	lien	B	N64	0
 15'	ieu	D		1
 16	w	B	N71	1
@@ -39,6 +40,7 @@ number	value	grade	sibling_pieces	uses_in_targets
 39	wurtemberg	B	N71	0
 39'	lieu	A	N09 N67 N75	0
 40	y	A	N64 N71 N75	5
+42'	lors	C	N05	1
 45	(empty)	D		4
 45'	m	A	N70 PS07	2
 48	uoul	B	N70	1
@@ -56,7 +58,7 @@ number	value	grade	sibling_pieces	uses_in_targets
 59	uotre	B	PS07	0
 59'	munich	A	N09 N67 N70 N71	0
 60'	n	A	N67 N71 N73 PS07	5
-63	x	D		10
+63	x	C	N05	10
 63'	ne	A	N70 N71	1
 64	z	D	N67	2
 65	(empty)	D	N09	2
@@ -70,7 +72,8 @@ number	value	grade	sibling_pieces	uses_in_targets
 70	ab	T		2
 70'	(empty)	D	N09 PS07	4
 75	administr	N09	N09	0
-77	(empty)	S	N70	2
+77	ag	C	N05	2
+77'	(empty)	S	N70	0
 78	aide	B	N64	0
 78'	i	D		1
 80'	(empty)	S	N70	0
@@ -102,7 +105,7 @@ number	value	grade	sibling_pieces	uses_in_targets
 104	bo	B	N71	1
 105	bou	D	N64 N75	0
 105'	les	A	N09 N67 N71 N73 N75 PS07	11
-106'	lettre	D		1
+106'	lettre	C	N05	1
 107	but	A	N71 PS07	0
 110	cap	N09	N09	0
 110'	lon	B	N09 N64 N70 N71 N75	1
@@ -112,6 +115,8 @@ number	value	grade	sibling_pieces	uses_in_targets
 113'	(empty)	D	N09 N70 N71	0
 114	cen	D		2
 115	ces	B	N67	2
+115'	maiestes	C	N05	1
+117	charge	C	N64 N05	1
 118'	mati	D		2
 119	chose	B	N09 PS07	0
 119'	me	A	N09 N71 PS07	0
@@ -129,6 +134,7 @@ number	value	grade	sibling_pieces	uses_in_targets
 131	respectif	D		2
 131'	naples	B	N67	0
 132'	repar	D		1
+133	cor	C	N05	1
 134	cour	B	N67	0
 136	crain	B	N09 N67	0
 136'	na	B	N09 PS07	1
@@ -168,7 +174,7 @@ number	value	grade	sibling_pieces	uses_in_targets
 185	cha	A	N70 N71	6
 186	charge	B	N70	0
 187	chi	T		1
-191	com	D		2
+191	com	C	N05	2
 195	confed	B	PS07	0
 197	connoissan	N09	N09 N71	0
 200	contre	B	N64	0
@@ -177,9 +183,9 @@ number	value	grade	sibling_pieces	uses_in_targets
 202	correspond	B	N70	0
 203'	obten	A	N64 N67 PS07	0
 204'	obseruation	B	N70	0
-205	cre	D		1
+205	cre	C	N05	1
 207	a	A	N64 N67 N71 N75 PS07	6
-209	ac	D		5
+209	ac	C	N05	5
 209'	on	A	N09 N64 N71	5
 210'	ont	A	N64 N71 N75	11
 211'	oppos	B	N71	0
@@ -192,13 +198,15 @@ number	value	grade	sibling_pieces	uses_in_targets
 217	ais	B	N70	0
 217'	par	A	N67 N70	4
 218'	parl	B	N75	1
-220	ance	D	N09	1
+220	ance	C	N09 N05	1
 220'	pe	D		3
 221	ann	B	N70	1
 222'	persua	B	N70	1
+223'	peutetre	C	N05	1
 225	arriu	A	N64 N70 N75	0
 226'	plus	A	N67 N70 N71	2
 227	a	D	PS07	2
+227'	point	C	N05	1
 228'	port	A	N64 N70 PS07	10
 229	au	D		1
 230	pour	B	N09 N70	0
@@ -211,7 +219,7 @@ number	value	grade	sibling_pieces	uses_in_targets
 235'	principaux	D		1
 236	(empty)	D	N64 N70	4
 237	b	A	N71	5
-239	be	D	N70	3
+239	be	C	N70 N05	3
 239'	puis	B	N67	0
 240	bi	A	N09 N64 N67 N71	1
 240'	(empty)	D	PS07	3
@@ -236,13 +244,13 @@ number	value	grade	sibling_pieces	uses_in_targets
 268'	s	A	N71 N75	0
 269	contribu	D	N73	0
 269'	sa	N09	N09	0
-270'	nt	D		2
+270'	nt	C	N05	2
 271	corps	B	N09 N70	0
 271'	o	T		2
 272	courier	B	N70	0
 274	scri	B	N71	0
 276	(empty)	D	N64 N73	1
-276'	oir	D		2
+276'	oir	C	N05	2
 277	a	A	N09 N70 N71 N73 N75	5
 277'	ol	T		2
 278	able	B	PS07	2
@@ -254,6 +262,7 @@ number	value	grade	sibling_pieces	uses_in_targets
 289'	pell|pel	B	N67 N71	0
 292	ap	A	N71	0
 292'	pi	B	N75	0
+293'	plai	C	N05	1
 294'	armes	B	N73	0
 295	ar	B	N64 N71 PS07	3
 295'	plusieurs	A	N64 N71	0
@@ -261,6 +270,7 @@ number	value	grade	sibling_pieces	uses_in_targets
 297'	por	D		1
 298	ation	B	N09 PS07	11
 299	au	A	N64 N71	2
+300'	pouu	C	N05	1
 303	aux	B	N73	5
 304'	base	D		2
 306	(empty)	D	N64	4
@@ -283,10 +293,11 @@ number	value	grade	sibling_pieces	uses_in_targets
 319	ce	A	N09 N67 N73 PS07	4
 319'	r	D	PS07	1
 320	celui	N09	N09 N71	1
+320'	raie	C	N05	1
 321'	trang	D		2
 322	cette	B	N71	1
 322'	re	A	N09 N67 N70 N71 PS07	9
-323	chang	D		3
+323	chang	C	N05	3
 325'	ren	A	N64 N71 N73	3
 327'	reponse	B	PS07	0
 329	command	D	N71	0
@@ -294,11 +305,13 @@ number	value	grade	sibling_pieces	uses_in_targets
 332	conclu	D		1
 333	confi	D	N09	1
 335	cons	D		1
+335'	rt	C	N05	1
 336	consider	B	PS07	0
 337'	s	A	N64	0
 339	copie	D		1
 339'	nu	A	N09 N70	2
 341'	do	D		3
+344	cru	C	N05	1
 345	(empty)	D	N09	3
 345'	offi	A	N64	0
 346	a	A	N09 N64 N67 N70 N71 N75 PS07	11
@@ -306,6 +319,7 @@ number	value	grade	sibling_pieces	uses_in_targets
 352'	ouis	B	PS07	0
 354	ai	A	N67 N71 N73	0
 354'	p	A	N71	4
+355	aiout	C	N05	1
 356	al	A	N64 N71 N75	0
 357'	part	A	N67	0
 358'	pas	A	N67 N70 N75 PS07	0
@@ -314,7 +328,7 @@ number	value	grade	sibling_pieces	uses_in_targets
 361	apres	A	N67 N70	2
 363	armee	A	N70 N71 PS07	0
 364	as	D		2
-364'	(empty)	D		1
+364'	pli	C	N05	1
 366	assur	A	N71 PS07	1
 366'	polites	N09	N09	0
 367	att	A	N75 PS07	1
@@ -323,7 +337,7 @@ number	value	grade	sibling_pieces	uses_in_targets
 370	aux	N09	N09 N64	1
 371	autre	B	N71	5
 371'	preiudice	T		1
-374'	pro	D		8
+374'	pro	C	N05	8
 375	(empty)	S	N71	4
 377	ba|bat	B	N64 N73	0
 377'	prussien	B	PS07	0
@@ -334,13 +348,14 @@ number	value	grade	sibling_pieces	uses_in_targets
 384'	qui	A	N67 N71	2
 385'	qu	B	N09 N73	2
 386	can	B	PS07	1
+387'	quun	C	N05	1
 388	ation	A	N64 N70 N71	3
 388'	r	D	N70 N75	1
 389	ced	D		3
-392	cette	N09	N09	1
+392	cettecour	N09	N09	1
 392'	recut|recu	A	N64 N70	0
 393'	lareine	B	N70	0
-394'	t	D		1
+394'	rent	C	N05	1
 396	cinq	B	N71	2
 398	co	D		1
 400	commun	D	N70	1
@@ -395,6 +410,7 @@ number	value	grade	sibling_pieces	uses_in_targets
 450	ennemi	N09	N67 N70	0
 450'	que	A	N67 N70 N71 PS07	3
 452	er	A	N09 N64 N73	6
+452'	quer	C	N05	1
 453	ers	D		2
 453'	qui	A	N09 N70 N73 N75	3
 454'	quils	A	N73 N75	1
@@ -420,8 +436,9 @@ number	value	grade	sibling_pieces	uses_in_targets
 474'	(empty)	D		4
 475	francais	A	N70 N71 N73 PS07	1
 475'	s	A	N70 N71 N75 PS07	5
+476'	sai	C	N05	1
 479	gen	N09	N09	1
-479'	suppos	B	N71	0
+479'	pos	D	N71	0
 480'	obseru	D		1
 481'	occasion	D		1
 483	gri	D		1
@@ -440,7 +457,7 @@ number	value	grade	sibling_pieces	uses_in_targets
 501	dix	A	N64	1
 503'	po	A	N09 N71 N75	3
 505	douze	A	N70 N73	0
-505'	pos	D	N70	2
+505'	pos	C	N70 N05	2
 506	dro	T		2
 506'	pour	A	N64 N67 PS07	8
 507	du	N09	N09 N64	8
@@ -469,6 +486,7 @@ number	value	grade	sibling_pieces	uses_in_targets
 530	eur	A	N70 N71	2
 532	ex	A	N64 N71 PS07	13
 533	exclu	D		2
+533'	ren	D	N71	0
 534	expres	B	N64	0
 535	f	B	N64	1
 535'	repu	D		1
@@ -477,7 +495,7 @@ number	value	grade	sibling_pieces	uses_in_targets
 537'	reste	A	N70 N71	2
 538	fau	D	N09	1
 538'	faire	D		1
-539	fi|fic	D	N64	10
+539	fi|fic	C	N64 N05	10
 539'	ri	N09	N09 PS07	3
 540	flot	N09	N09	0
 541	fai	B	N71	0
@@ -488,9 +506,10 @@ number	value	grade	sibling_pieces	uses_in_targets
 545'	sa	A	N09 N71	1
 546	garde	T	N71	1
 547	general	A	N09 N70 N71 PS07	1
-548	(empty)	D		1
+548	sant	D		1
 548'	ant	A	N70 N71 PS07	0
-550	grand	D		2
+549	gne	C	N05	1
+550	grand	C	N05	2
 552	d	B	N09 N70	4
 553	(empty)	S	N67 PS07	1
 554	d	A	N70 N71 N73 PS07	7
@@ -500,7 +519,7 @@ number	value	grade	sibling_pieces	uses_in_targets
 556'	seroi|seraien	N09	N09 PS07	1
 558	defen	B	N71	0
 560'	simple	B	PS07	0
-561	sion	D		1
+561	sion	C	N05	1
 561'	sion	B	N64	3
 562	des	A	N67 N70 N71 N73 PS07	11
 562'	six	T		1
@@ -512,26 +531,26 @@ number	value	grade	sibling_pieces	uses_in_targets
 566'	sor	B	PS07	0
 567	dire	B	N71	0
 567'	sous	A	N71	0
-568	dispos	D		3
+568	dispos	C	N05	3
 570	doit	N09	N09	0
 572	dont	A	N64 N71	1
 573	dra	D		1
 573'	super	T		1
 575'	(empty)	D	N09	4
-576'	ter	D	N71	1
+576'	t	C	N71 N05	1
 577	e	A	N64 N67 N70 N71 PS07	3
 579	ee	B	N75	2
 580	(cancels the group before it)	S	N09 N67 N70 N71	1
 581	lege	D	N70	3
 582'	te	T		1
-584	ment	D	N09	3
+584	ment	C	N09 N05	3
 584'	tie	D		2
 585'	to	A	N09 N67 PS07	0
 586	ence	D		2
 587	ent	A	N09 N73 N75 PS07	3
 587'	toute	T		1
 588'	traite	N09	N09	3
-590	erai	D	N67	1
+590	erai	C	N67 N05	1
 591	es	D	N09 N67 N70 N71	8
 592	espece	D		2
 592'	troubl	B	N75	0
@@ -548,7 +567,7 @@ number	value	grade	sibling_pieces	uses_in_targets
 605	f	A	N67 N71 N75 PS07	1
 607	fait	A	N67 PS07	2
 607'	uer	D	N09 N64	4
-608	fauor	D		1
+608	fauor	C	N05	1
 610'	ui	D		2
 611'	uienne	B	N70	0
 612	four	B	PS07	1
@@ -559,7 +578,7 @@ number	value	grade	sibling_pieces	uses_in_targets
 620'	lasaxe	B	N71	0
 621	(empty)	N09	N09 PS07	3
 621'	se	A	N09 N70 N71 PS07	1
-622	da	D	N09 PS07	2
+622	da	C	N09 PS07 N05	2
 623	dans	A	N09 N71	3
 624	de	A	N09 N64 N67 N70 N71 N73 N75 PS07	19
 624'	sent	D		1
@@ -575,6 +594,7 @@ number	value	grade	sibling_pieces	uses_in_targets
 637	doi	A	N71	0
 637'	sous	A	N09 N71	0
 638'	ss	D	N09	1
+639	don	C	N70 N05	1
 640	dou	T		1
 641	dre	A	N09 N71 N75	3
 642	droite	B	N71	15
@@ -631,6 +651,7 @@ number	value	grade	sibling_pieces	uses_in_targets
 690'	se	A	N09 N64 N70 N75 PS07	4
 691'	secret	D		1
 692'	sembl	B	N70	0
+693'	sentiment	C	N05	1
 694'	sera	A	N67 N71 PS07	3
 695	ses	B	N64	0
 695'	ses	A	PS07	1
@@ -698,7 +719,7 @@ number	value	grade	sibling_pieces	uses_in_targets
 757'	sau	D		1
 758	gue	A	N67 N71	0
 759	guerre	A	N67 PS07	0
-759'	se	D		3
+759'	se	C	N05	3
 760	le	B	N09 PS07	1
 761	hes	B	N71	0
 763	he	D	N70	0
@@ -738,7 +759,7 @@ number	value	grade	sibling_pieces	uses_in_targets
 796	leur	B	PS07	3
 798'	tres	A	N09 N64 N70	0
 800	lon	A	N73 N75	0
-801	mi	N09	N67 N73	1
+801	lui	C	N67 N73 N05	1
 801'	tur	D		2
 802	tyrol	B	N71	0
 802'	tyrol	A	N64 N71 N75	2
@@ -753,11 +774,11 @@ number	value	grade	sibling_pieces	uses_in_targets
 809	me	A	N70 N71 PS07	3
 810	meme	A	N09 N64 N71 N75	1
 810'	nauire	D	N09	1
-814	mis	B	N71	1
+814	mission	D	N71	1
 815	moit	D		1
 816	mont	A	N70 PS07	1
 816'	ueut	A	N71 N75	0
-818	n	D	N09	2
+818	n	C	N09 N05	2
 819	na	B	N73	3
 821	ne	B	N67	1
 821'	uo	D		1
@@ -776,7 +797,7 @@ number	value	grade	sibling_pieces	uses_in_targets
 848	inquiet	A	N67 N70 N73	0
 850	inter	N09	N09 N64 N71	0
 851	tir	A	N09 N75 PS07	1
-853	ition	T		2
+853	ition	C	N05	2
 858	l	A	N09 N64 N70 N71 N75 PS07	7
 859	la	A	N09 N64 N67 N70 N71 PS07	4
 861	lan	D		2
@@ -813,13 +834,14 @@ number	value	grade	sibling_pieces	uses_in_targets
 918	instructions|instruction	B	N67 PS07	1
 919	io	D	N70	3
 921	it	A	N64 N71	7
-922	ition	D	PS07	2
+922	ition	C	PS07 N05	2
 923	iusqu	D	N09	0
 926	l	A	N09 N64 N67 N70 N71 PS07	5
 927	la	A	N09 N71 N73 PS07	7
 930	lement	D		1
 934	liere	D		1
 936	loc	B	N70	1
+937	lord	C	N05	1
 940	m	A	N71	2
 941'	sans	A	N70	0
 942	mais	A	N67 N71 N73	3
@@ -840,7 +862,7 @@ number	value	grade	sibling_pieces	uses_in_targets
 959'	sont	B	N71	1
 962	ni	A	N09 N71 N73	0
 962'	s	B	N64	0
-966'	sion	B	N71	1
+966'	sup	C	N71 N05	1
 968'	(empty)	D	N09	0
 969'	(empty)	D	N09	5
 970'	ta	A	N09 N64 PS07	7

@@ -572,6 +572,12 @@ def short_name(n):
     return s if len(s) <= 56 else s[:56].rsplit(' ', 1)[0] + '…'
 
 
+def pr_author(r):
+    """The contributor's name from contributors.json; no name when the ledger does not link the GitHub login."""
+    url = 'https://github.com/' + ((r.get('author') or {}).get('login') or '?')
+    return next((c['name'] + ', ' for c in CONTRIB.values() if (c.get('url') or '').rstrip('/').lower() == url.lower()), '')
+
+
 def summary_html(E, keys, n_gone, prs):
     """The strip under the title: what is open, what a desk can do, what needs an archive, what has left."""
     day = fmt_day(datetime.date.today().isoformat())
@@ -595,7 +601,7 @@ def summary_html(E, keys, n_gone, prs):
            f'<p class="skey"><span class="k-try">{n_try_all} from a desk</span><span class="k-arch">{n_arch_all} need an archive</span>'
            f'<span class="k-unc">{n_unc} access not yet checked</span></p>')
     pr_li = ''.join(f'<li><a href="{esc(r["url"])}" rel="noopener">#{r["number"]}</a> {esc(r["title"])} '
-                    f'<span class="d">{esc((r.get("author") or {}).get("login", ""))}, updated {fmt_day(r["updatedAt"][:10])}</span></li>' for r in prs)
+                    f'<span class="d">{esc(pr_author(r))}updated {fmt_day(r["updatedAt"][:10])}</span></li>' for r in prs)
     prl = (f'<details class="prs"><summary>{len(prs)} open pull request{"s" if len(prs) != 1 else ""}</summary><ul class="sl">{pr_li}</ul></details>'
            if prs else '<span>no open pull requests</span>')
     return (f'<div class="stand" id="status">\n<div class="tiles">{t}</div>\n{bar}\n'
