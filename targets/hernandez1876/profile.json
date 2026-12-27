@@ -509,7 +509,7 @@
   "key": "recovered",
   "first_break": false,
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "The key was set out from s0930 against its clear copy of the time on the next page (p. 82); every pair occurs there. The pair ch/v was added from s0919 and its clear copy (p. 146) and s0930 tuvo. The key was then applied unchanged to the six telegrams without a clear copy.",
+  "method_basis": "The key was set out from s0930 against its clear copy of the time on the next page (p. 82); every pair occurs there. The pair ch/v was added from s0919 and its clear copy (p. 146) and s0930 tuvo. The key was then applied unchanged to the seven telegrams without a clear copy.",
   "key_file": "key.tsv",
   "key_evidence": "All fourteen pairs from s0930 and its clear copy; four seen both ways inside s0930; ch/v from s0919 and its clear copy; applied to the seven telegrams without a clear copy they give 100 of their 129 cipher words.",
   "contribution": [
@@ -519,7 +519,7 @@
   "fraction_read": 0.82,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "161 cipher words in nine telegrams: 132 read (82.0%): 121 from the key and 11 given by the clear copies of the time (s0930 9, s0919 2); 27 holes and 2 unread words. Image alone 116 of 161 (16 words rest on a g/q or j/f shape, or one doubtful sign, settled by key and sentence). docs/_replay.py: 124 exact, 35 marked (adjacent bracketed words merged), 2 unread, 0 unmarked.",
+  "fraction_read_source": "Image alone 116 of 161 (72.0%); with 16 signs settled by context (listed in NOTES.md) 132 of 161 (82.0%): 121 from the key and 11 given by the clear copies of the time (s0930 9, s0919 2); 27 holes and 2 unread words. docs/_replay.py: 124 exact, 35 marked (adjacent bracketed words merged), 2 unread, 0 unmarked.",
   "verification": [
    "contemporary decipherment",
    "key confirms",
@@ -544,7 +544,7 @@
     "who": "bourdeau",
     "role": "new cipher",
     "date": "2026-12-23",
-    "note": "s0930 only: hunt of 23 Dec 2026 (research/hunt_2026-12-23/mexico/held.json) listed it with its clear copy, p. 174 of the same file and six more telegrams in the same key, matched by eye."
+    "note": "Hunt of 23 Dec 2026 (research/hunt_2026-12-23/mexico/held.json): listed s0930 with its clear copy and p. 174 of the same file, and six more telegrams in the same key matched by eye (exp. 11522 pp. 118, 184, 195, 216; 11640 p. 161; 11641 p. 145)."
    }
   ],
   "gaps": [
@@ -552,11 +552,6 @@
     "item": "27 holes and 2 unread words with no clear copy (listed in NOTES.md): wrong, missing or extra signs; among them five words where b is written v",
     "blocker": "needs-physical-access",
     "detail": "The governor's copies as sent (Archivo Histórico del Estado de San Luis Potosí) or decipherments in other files of the Ministry would settle them."
-   },
-   {
-    "item": "s0927 ni esta ia cuidado",
-    "blocker": "workable",
-    "detail": "Every letter comes from the key, but the sense of ia is not settled."
    }
   ],
   "texts": [
@@ -574,7 +569,8 @@
     "holes": 1,
     "clear_markup": "{}",
     "read_share": 0.833,
-    "note": "4 exact, 1 with a g/q shape settled by context, 1 hole (Vicente: a for d)."
+    "note": "4 exact, 1 with a g/q shape settled by context, 1 hole (Vicente: a for d).",
+    "floor_used": true
    },
    {
     "doc": "s1025",
@@ -670,7 +666,8 @@
     "holes": 2,
     "clear_markup": "{}",
     "read_share": 0.75,
-    "note": "6 of 8 read; holes cincuenta and presos (wrong or extra signs). Floor for short texts used."
+    "note": "6 of 8 read; holes cincuenta and presos (wrong or extra signs). Floor for short texts used.",
+    "floor_used": true
    },
    {
     "doc": "s0905",

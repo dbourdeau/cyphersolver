@@ -1,8 +1,8 @@
 # ortega1876: five telegrams of Coronel Pablo P. Ortega, Saltillo, August-October 1876
 
-Status: **read**. Five telegrams, one of them received twice; counting that one once, 71 cipher words: **63 read (88.7%)**, 7 holes and 1 word we cannot read. Of the 63, 10 are given by the clear copy of the time of s0830 where the form has faults and 1 (*Palacios*) by the second received copy of s1021; 52 come from the key (3 of them on a c/e shape settled by the key and the sentence). **From the image alone: 60 of 71 (84.5%).** s0907 (8 of 12) is read in part; the others are past the floor for their length.
+Status: **read in part · 60 of 71 cipher words from the image alone (84.5%); 63 of 71 (88.7%) with 3 signs settled by context.** Five telegrams, one of them received twice and counted once. 10 of the 63 are given by the clear copy of the time of s0830 where the form has faults, and 1 (*Palacios*) by the second received copy of s1021; 52 come from the key (3 of them on a c/e shape settled by the key and the sentence). 7 holes and 1 word we cannot read. By telegram: s0830 is read with its clear copy; s1020, s1021 and s1021b are read under the floor for short texts; s0907 (8 of 12) is read in part.
 
-The key was recovered from s0907 alone, confirmed on s0830 and its clear copy, and applied unchanged to the three October telegrams. These are all the Ortega telegrams in this key that the hunt of 23 Dec 2026 lists, with s0907 besides.
+The key was recovered from s0907 with Escobedo's clear reply on the same form as a crib, confirmed on s0830 and its clear copy, and applied unchanged to the three October telegrams. This repository's hunt of 23 Dec 2026 had already named that clear copy (p. 63) and said that Ortega's other telegrams of exp. 11631 are in the same key. These are all the Ortega telegrams in this key that the hunt of 23 Dec 2026 lists, with s0907 besides.
 
 [Transcription](transcription.txt) · [key](key.tsv) · [key output](decryption.txt) · [reading](reading.md) · [English](translation.md) · [decode.py](decode.py) · [sources](sources.tsv) · Hernández's telegrams of the same weeks, in another key: [hernandez1876](../hernandez1876/NOTES.md)
 
@@ -43,7 +43,7 @@ Reciprocal alphabets were in use in the same files in 1876: [bandala1876](../ban
 
 ## The key, and where it comes from
 
-The pairs were first recovered on 26 Dec 2026 from s0907 alone: *las, mulas, en, seiscientos, pesos, quieren, setecientos, tomarlas* come out of eleven pairs and q. They are confirmed by s0830, whose clear copy of the time is on p. 63: "Sin recursos y sin dinero. Debo trescientos pesos. Comunicación telegráfica interrumpida. Si V. no me ausilia no sé que hacer con la guarnición pues no tengo quien me preste." Against it the cipher gives *recursos, sin, dinero, Debo, pesos, ausilia, no, sé, que, con, la, quien, me* exactly with the same pairs. [key.tsv](key.tsv) names the words for each value. y and z were added on 27 Dec as letters written as themselves, like q: *plaza* (s1020, s1021b), *Monterrey* and *y* (s1021b); no pair contains them. No other value was added.
+The pairs were first recovered on 26 Dec 2026 from s0907, with Escobedo's reply in clear on the same form (which repeats *las mulas*, *seiscientos pesos*, *tomarlas*) as a crib: *las, mulas, en, seiscientos, pesos, quieren, setecientos, tomarlas* come out of eleven pairs and q. They are confirmed by s0830, whose clear copy of the time is on p. 63: "Sin recursos y sin dinero. Debo trescientos pesos. Comunicación telegráfica interrumpida. Si V. no me ausilia no sé que hacer con la guarnición pues no tengo quien me preste." Against it the cipher gives *recursos, sin, dinero, Debo, pesos, ausilia, no, sé, que, con, la, quien, me* exactly with the same pairs. [key.tsv](key.tsv) names the words for each value. y and z were added on 27 Dec as letters written as themselves, like q: *plaza* (s1020, s1021b), *Monterrey* and *y* (s1021b); no pair contains them. No other value was added.
 
 Applied unchanged to the October telegrams, the key gives *Charles, Venadito, trescientos cincuenta, ataque á esta plaza* (s1020), *quedado en cuadro, del general, aburrido* (s1021), *mil varas de alambre de la línea de Monterrey, Charles intenta algo, esta plaza, campaña sobre, Parras y Rosales* (s1021b).
 
@@ -79,13 +79,15 @@ In s1020 the *a* of *á lo mas* has a dot after it like the cipher letters but i
 
 ## Transcription doubts
 
-### The telegrams added on 27 Dec 2026
+Every doubtful sign, one line each. s0907 was copied twice, once blind by a second agent before any decoding (26 Dec 2026). The telegrams added on 27 Dec were copied by the agent that decoded them, from the PDF at 2,200 px with 2x crops; an AI check of ours (27 Dec 2026, a separate agent) copied s1020 blind and agreed. Words resting on a doubt settled by context are left out of the image-only count (3 words, s1021b).
 
-None was copied blind; the agent that decoded them copied them from the PDF at 2,200 px with 2x crops. The clerk of s0830 writes g and q alike and c with a loop like e; with a clear copy that changes no count. The clerk of s1021b writes c with a loop like e three times, in *varas*, *Charles* and *Rosales*; e gives g, which makes no word, so c is kept under the context rule (the key is independent of these telegrams), and the three words are left out of the image-only count. The other October hands keep q (straight tail) and g (loop) apart.
-
-### s0907
-
-The telegram was copied twice: by the agent that decoded it (26 Dec 2026), and blind by a second agent from the image alone before any decoding, with every shape the image allows (output kept in our project files). The blind copy lists g or q for the first sign of *aunque*'s q and for the first sign of *quieren* (q in both; the word *que* elsewhere in Ortega's telegrams has the same q), and notes that the second sign of line 4 (x of *aunque*) is written over another letter. Neither changes a count. This folder was checked against the image at 2,200 pixels and enlarged crops on 27 Dec 2026.
+- c or e (s1021b *varas*, *Charles*, *Rosales*: the clerk's c with a loop) - read: c; checked: image, decode; e gives g, which makes no word in any of the three; the key is independent of this telegram; settled by context, not counted image-only.
+- g or q, c or e (s0830, throughout: this clerk writes g and q alike and c with a loop) - read: as the clear copy of the time needs; checked: image, decode, transcription (clear copy p. 63); no count depends on it.
+- q or g (s1020, s1021, s1021x, s1021b) - read: as transcribed; checked: image, decode, transcription (AI blind copy of s1020); these hands keep q (straight tail) and g (loop) apart; counted image-only.
+- b or l (s1020 *ataque*, sign 1 after k h) - read: b; checked: image, decode, transcription (AI blind copy); at 1.8x it matches the b of sign 7; counted image-only.
+- g or q (s0907 *aunque* sign 4, *quieren* sign 1) - read: q; checked: image, decode, transcription (blind copy); *que* elsewhere in Ortega's telegrams has the same q; counted image-only.
+- overwritten x (s0907 *aunque* sign 2, written over another letter) - read: x; checked: image, decode, transcription (blind copy); the word is a hole either way.
+- a for á (s1020 *á lo mas*, a dotted a among clear words) - read: written in clear, not counted; checked: image, decode; as a cipher letter it would give b.
 
 ## Checks
 
@@ -97,16 +99,21 @@ python docs/_validate.py ortega1876             # pass (above)
 
 ## Who read them first
 
-s0830: the clerks of the Ministry of War, 1876 (clear copy, p. 63). The others: us (Andrew Beling, with AI agents), 26-27 Dec 2026. This repository's hunt of 23 Dec 2026 lists Ortega's telegrams of exp. 11631 (pp. 61-62, 100, 103-105) with the clear copy on p. 63 among the held items ("Pablo P. Ortega, Saltillo, August-October 1876": `research/hunt_2026-12-23/mexico/held.json`); it does not mention s0907 and did not write out the key or a reading. Nothing else was found in this repository (gh search code and pull requests, 27 Dec 2026; the catalogue has no entry).
+s0830: the clerks of the Ministry of War, 1876 (clear copy, p. 63). The others: us (Andrew Beling, with AI agents), 26-27 Dec 2026. This repository's hunt of 23 Dec 2026 lists Ortega's telegrams of exp. 11631 (pp. 61-62, 100, 103-105) among the held items, names the clear copy of the first on p. 63 and says the rest are in the same key ("Pablo P. Ortega, Saltillo, August-October 1876": `research/hunt_2026-12-23/mexico/held.json`); it does not mention s0907 and did not write out the key or a reading. Nothing else was found in this repository (gh search code and pull requests, 27 Dec 2026; the catalogue has no entry).
 
 ## Remaining gaps
 
-- **Holes**: s0907 *pueden, conseguirse, aunque, puedo*; s1020 *un*; s1021 *han*; s1021b *sobre* and one unread word. Wrong or missing signs on the received forms, no clear copy. Ortega's copies as sent (his copybook at Saltillo) or decipherments in other files of the Ministry would settle them. Blocker: needs-physical-access.
+- s0907 *pueden, conseguirse, aunque, puedo*; s1020 *un*; s1021 *han*; s1021b *sobre* and one unread word - blocker: needs-physical-access; wrong or missing signs on the received forms and no clear copy; Ortega's copies as sent (his copybook at Saltillo) or decipherments in other files of the Ministry would settle them.
 
 ## Escalation
 
-Siblings: done (all Ortega telegrams of exp. 11631 that the hunt lists are here). Clear pages: s0830's copy used; Escobedo's replies checked (not copies). Known keys: bandala1876 and hernandez1876 are other pairs. Print: none known.
+- [x] siblings: every Ortega telegram of exp. 11631 that the hunt of 23 Dec 2026 lists is in this folder, with s0907 (exp. 10843) besides; the pages beside each were opened.
+- [x] clear-pages: s0830's clear copy (p. 63) used; Escobedo's replies on s0907, s0830 and s1020 checked and are not copies.
+- [x] known-keys: bandala1876 and hernandez1876 (other reciprocal pairs) and the other 1876 keys of these files compared; none is this key.
+- [n/a] print: no edition of these telegrams is known; the AHSEDENA Operaciones Militares files of 1876 are unpublished.
+- [x] key-rebuild: q, y and z written as themselves; no other value needed or supported.
+- [x] retry: every hole and doubtful sign retried with the key against the 2,200 px pages (27 Dec 2026).
 
 ## Credits
 
-s0830 read at the time by the clerks of the Ministry of War. Found, transcribed, key recovered and confirmed, the others read, by Andrew Beling, with AI agents (Claude Opus 5.5 agents of 26-27 Dec 2026). The hunt of 23 Dec 2026 in this repository listed the exp. 11631 telegrams first. No person has checked the images or the reading.
+s0830 read at the time by the clerks of the Ministry of War. s0907 found, and all transcribed, key written out and the others read, by Andrew Beling, with AI agents (Claude Opus 5.5 agents of 26-27 Dec 2026). The hunt of 23 Dec 2026 in this repository listed the exp. 11631 telegrams first, with their clear copy and the note that they share one key. An AI check of ours (27 Dec 2026, a separate agent that built none of the folder) recounted the target and found the readings and counts to hold. No person has checked the images or the reading.

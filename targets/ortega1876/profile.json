@@ -238,16 +238,16 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
-   "used": false,
-   "where": "No decipherment of s0907, s1020, s1021 or s1021b found. s0830 has a clear copy of the time (exp. 11631 p. 63), found after the key was recovered from s0907 and used to confirm it. This repository's hunt of 23 Dec 2026 (research/hunt_2026-12-23/mexico/held.json) lists the exp. 11631 telegrams with that clear copy, without a written-out key or reading. Searched 27 Dec 2026: gh search code and pull requests in this repository (Ortega, Saltillo, Hernández, Potosí, 10843, 11287, 11631, Escobedo), catalogue.json (no entry), upstream 1876 AHSEDENA folders bandala1876, carrillo1876, cervantes1876, escobedo1876, fuero1876 (other telegrams and keys)."
+   "exists": "in archive",
+   "found": "during attempt",
+   "used": true,
+   "where": "s0830: clear copy of the time, exp. 11631 p. 63. This repository's hunt of 23 Dec 2026 (research/hunt_2026-12-23/mexico/held.json) named that clear copy and said that Ortega's other telegrams of exp. 11631 (pp. 100, 103-105) are in the same key, without writing out the key or a reading. Our first pass (26 Dec) recovered the pairs from s0907 with Escobedo's clear reply on the same page as a crib (las mulas, seiscientos pesos, tomarlas), before we opened p. 63; the clear copy then confirmed them. No decipherment of s0907, s1020, s1021 or s1021b found. Searched 27 Dec 2026: gh search code and pull requests in this repository (Ortega, Saltillo, 10843, 11631, Escobedo), catalogue.json (no entry)."
   },
   "inputs": [
    "images",
-   "sibling key"
+   "cleartext context"
   ],
-  "attack": "ciphertext-only",
+  "attack": "crib",
   "human_role": "Andrew Beling set the task and the rules. AI agents (Claude Opus 5.5) found the telegrams, copied them (s0907 once blind before decoding), recovered the pairs from s0907, confirmed them on s0830 and its clear copy, applied them to the October telegrams, and wrote the folder. No person has checked the images or the reading.",
   "tools": [
    "targets/ortega1876/decode.py",
@@ -346,11 +346,11 @@
    "verdict": "pass",
    "notes": "244 letters; the second copy of s1021 is left out, and so are the signs of every marked word."
   },
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
-  "first_break": true,
-  "method": "key recovered from ciphertext-only",
-  "method_basis": "The pairs were recovered from s0907's own cipher text, with Escobedo's reply in clear (which repeats las mulas, seiscientos pesos, tomarlas) as a guide; no plain text of s0907 exists. They were confirmed afterwards on Ortega's telegram of 30 August 1876 and its clear copy of the time (exp. 11631 pp. 61-63).",
+  "first_break": false,
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The pairs were recovered from s0907 with Escobedo's reply in clear on the same form as a crib (it repeats las mulas, seiscientos pesos, tomarlas), and confirmed on s0830 against its clear copy of the time (exp. 11631 p. 63), which the repository's hunt of 23 Dec 2026 had already named as the key to Ortega's telegrams of exp. 11631. Then applied unchanged to the October telegrams.",
   "key_file": "key.tsv",
   "key_evidence": "Eleven pairs and q from s0907; confirmed on s0830 against its clear copy; applied to the October telegrams they give Charles, Venadito, trescientos cincuenta, ataque, esta plaza, quedado en cuadro, aburrido, mil varas de alambre, la línea de Monterrey, campaña, Parras exactly.",
   "contribution": [
@@ -360,7 +360,7 @@
   "fraction_read": 0.887,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Per telegram, s1021 counted once (NOTES.md): 71 cipher words, 63 read (88.7%): s0830 23 of 23 (13 exact, 10 given by the clear copy), s0907 8 of 12, s1020 8 of 9, s1021 7 of 8 (Palacios from the second copy, general from the first), s1021b 17 of 19. Image alone 60 of 71. docs/_replay.py over all six lines: 79 words, 58 exact, 20 marked, 1 unread.",
+  "fraction_read_source": "Image alone 60 of 71 (84.5%); with 3 signs settled by context 63 of 71 (88.7%), the twice-received telegram counted once (NOTES.md): s0830 23 of 23 (13 from the key, 10 given by the clear copy), s0907 8 of 12, s1020 8 of 9, s1021 7 of 8 (Palacios from the second copy), s1021b 17 of 19. docs/_replay.py over all six lines: 79 words, 58 exact, 20 marked, 1 unread.",
   "verification": [
    "contemporary decipherment",
    "key confirms",
@@ -383,9 +383,9 @@
    },
    {
     "who": "bourdeau",
-    "role": "pointer",
+    "role": "new cipher",
     "date": "2026-12-23",
-    "note": "Hunt of 23 Dec 2026 (research/hunt_2026-12-23/mexico/held.json) listed Ortega's telegrams of exp. 11631 with the clear copy on p. 63, used here to confirm the key."
+    "note": "Hunt of 23 Dec 2026 (research/hunt_2026-12-23/mexico/held.json): listed Ortega's telegrams of exp. 11631 (pp. 61-62, 100, 103-105), named the clear copy of the first on p. 63 and said the rest are in the same key; no key or reading written out. s0907 (exp. 10843 p. 26) is not in the hunt."
    }
   ],
   "gaps": [
@@ -410,7 +410,8 @@
     "holes": 2,
     "clear_markup": "{}",
     "read_share": 0.895,
-    "note": "17 of 19 read (varas, Charles, Rosales on a c/e shape settled by context); holes sobre (a l for ll) and one unread word."
+    "note": "17 of 19 read (varas, Charles, Rosales on a c/e shape settled by context); holes sobre (a l for ll) and one unread word.",
+    "floor_used": true
    },
    {
     "doc": "s1021",
@@ -426,7 +427,8 @@
     "holes": 1,
     "clear_markup": "{}",
     "read_share": 0.875,
-    "note": "7 of 8 read counting both copies: Palacios is exact in the second copy, general in the first; han is a hole in both."
+    "note": "7 of 8 read counting both copies: Palacios is exact in the second copy, general in the first; han is a hole in both.",
+    "floor_used": true
    },
    {
     "doc": "s1021x",
@@ -442,7 +444,8 @@
     "holes": 1,
     "clear_markup": "{}",
     "read_share": 0.875,
-    "note": "Not counted separately; see s1021."
+    "note": "Not counted separately; see s1021.",
+    "floor_used": true
    },
    {
     "doc": "s1020",
@@ -458,7 +461,8 @@
     "holes": 1,
     "clear_markup": "{}",
     "read_share": 0.889,
-    "note": "8 of 9 exact; hole un (k for x)."
+    "note": "8 of 9 exact; hole un (k for x).",
+    "floor_used": true
    },
    {
     "doc": "s0907",
