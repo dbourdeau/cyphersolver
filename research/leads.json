@@ -87055,7 +87055,8 @@
    "prior_art": "Dell'Aere and Rescio 2003: a Latin sentence about the Grail, method not given. Ciancio 2003: an Italian letter, from a table entered by pairs of letters in which one plaintext letter has several cells; the second half is left full of gaps. With 100 different pairs among the 156 of the first half such a table can be made to give almost any text, and the letters show no trace of pairing (scripts/bari_pairs.py). Not opened: Bibbo 1987, Hera 45 (2003). DECODE ('Bari', 'Nicola', 'altar') and known.py: no hit.",
    "access_note": "on view behind a rope; one photograph online",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Open but for one check: Tomokiyo's pages and Lasry's key list (GL.htm) must be read for the Bari altar, and that host answered 503 to ClaudeBot. Two claimed readings of 2003 are not accepted. The complete block is in research/vetting_2026-12-27_oldest/open_pending.json; add the result of the check there, then apply and promote. (research/vetting_2026-12-27_oldest/vetting.json)"
   },
   {
    "id": 12829,
@@ -87095,7 +87096,8 @@
    ],
    "prior_art": "open as far as seen, checked 27 Dec 2026: web searches on the museum numbers and on Gadd, Hunger, Pearce and Ossendrijver; CCP 3.1.u7; eBL record; known.py (no hit); DECODE (no hit for cuneiform or Babylon). Not opened: Pearce's thesis (1982), Gadd 1967, Hunger 1969",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Text and table seen on the eBL photographs of BM 30432+ (ruled table of numbers beside signs, about nine rows, at the foot of the reverse), and the Cuneiform Commentaries Project (3.1.u7) calls it unpublished. Not opened: L. E. Pearce, Cuneiform Cryptography (Yale thesis, 1982), which treats this tablet (pp. 12, 106, 131, 146, 148 as cited) and may give the values. It is sold by ProQuest. Web search found no edition of 2020-2026. (research/vetting_2026-12-27_oldest/vetting.json)"
   },
   {
    "id": 12830,
@@ -87143,7 +87145,38 @@
    ],
    "prior_art": "partly read, checked 27 Dec 2026: web searches on the museum numbers and on Gadd, Hunger, Pearce and Ossendrijver; CCP 3.1.u7; eBL record; known.py (no hit); DECODE (no hit for cuneiform or Babylon). Not opened: Pearce's thesis (1982), Gadd 1967, Hunger 1969",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting": {
+    "date": "2026-12-27",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "transcription",
+     "where": "eBL (ebl.lmu.de), transliteration of BM 92685, 32 lines; the edition itself was not opened",
+     "extent": "lines of the type \"3 5 N 1 P 4 30 1\" followed by the prediction in plain Akkadian",
+     "cipher": "The condition of each omen is written only in numbers; in the lines read, P runs through 12 or 11.30, 7 and 4 while the first number stays 3, and N counts upwards."
+    },
+    "prior_art": {
+     "decode": "DECODE keywords Cuneiform and Babylon: no records.",
+     "tomokiyo": "Not checked: the host answered 503 on 27 Dec 2026. The lead closes on print, so it does not matter here.",
+     "lasry": "Not checked, same host. Web search for the omens names no work by Lasry.",
+     "edition": "Gadd, JCS 21 (1967) 52-63 and Hunger, AOAT 1 (1969) 133-145 publish the tablets; cited, not opened.",
+     "literature": "Ossendrijver, Conceptions of Cyclicity in Babylonian Astrology (uplopen.com, read in a search extract): Hunger showed that 12, 11.30, 7, 4 and 3 stand for Jupiter, Venus, Mercury, Saturn and Mars."
+    },
+    "key_check": "The planet numbers are published by Hunger 1969; no separate key tablet is known to have been used.",
+    "duplicates": "known.py on BM 92684, BM 92685 and BM 41523: only this lead and its sweep.",
+    "searches": [
+     {
+      "query": "web: Ossendrijver Hunger 1969 Kryptographische astrologische Omina numbers planets Jupiter 12 Venus Mercury Saturn Mars",
+      "result": "extract quoting the five planet numbers after Hunger"
+     },
+     {
+      "query": "eBL fragment page BM 92685",
+      "result": "transliteration read; it agrees with the planet numbers"
+     }
+    ],
+    "verdict": "partly_read",
+    "closed": "Read in print in its main part: Hunger 1969 identified the five planet numbers, so each line is a conjunction of Mars with another planet and its plain prediction. The formula numbers (5, 1, 4 30 1) have no explanation in what was seen. Hunger and Gadd still to be opened by anyone who wants the rest."
+   }
   },
   {
    "id": 12831,
@@ -87183,7 +87216,8 @@
    ],
    "prior_art": "open as far as seen, checked 27 Dec 2026: web searches on the museum numbers and on Gadd, Hunger, Pearce and Ossendrijver; CCP 3.1.u7; eBL record; known.py (no hit); DECODE (no hit for cuneiform or Babylon). Not opened: Pearce's thesis (1982), Gadd 1967, Hunger 1969",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Photographs seen on eBL (BM 54288+54737): obverse abraded, about twelve lines on the reverse, the first four starting with numerals. That does not show that the numbers stand for words. Not opened: Pearce, Cuneiform Cryptography (1982), p. 131, the source that lists the fragment. (research/vetting_2026-12-27_oldest/vetting.json)"
   },
   {
    "id": 12832,
@@ -87223,7 +87257,8 @@
    ],
    "prior_art": "open as far as seen, checked 27 Dec 2026: web searches on the museum numbers and on Gadd, Hunger, Pearce and Ossendrijver; CCP 3.1.u7; eBL record; known.py (no hit); DECODE (no hit for cuneiform or Babylon). Not opened: Pearce's thesis (1982), Gadd 1967, Hunger 1969",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Photographs seen on eBL (BM 40475): right half of a tablet, about 25 lines on two faces, with a colophon. The groups written in cipher could not be picked out by this reader, who cannot read the signs. Not opened: Pearce, Cuneiform Cryptography (1982). Needs an Assyriologist or that thesis. (research/vetting_2026-12-27_oldest/vetting.json)"
   },
   {
    "id": 12833,
@@ -87296,7 +87331,38 @@
    "access_note": "No images: the record has no working scan (27 Dec 2026)",
    "ark": "",
    "access": "archive",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting": {
+    "date": "2026-12-27",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "not online",
+     "where": "Schmeh's Encrypted Book List, no. 00008, 'Codex Igo' (klausschmeh.net/encrypted-book-list), page read; no leaf was opened in this pass",
+     "extent": "470 pages according to the list",
+     "cipher": "The list describes prayers in English and Latin, only parts of them translated, status 'broken'."
+    },
+    "prior_art": {
+     "decode": "DECODE keywords 'Sloane 1360' and 'Codex Igo': no relevant record.",
+     "tomokiyo": "Not checked: the host answered 503 on 27 Dec 2026. The lead closes on the reading already on record.",
+     "lasry": "Not checked for the same reason; no search result links Lasry with this book.",
+     "edition": "No edition. A paragraph in Reliquiae Antiquae II is cited for the manuscript; not opened.",
+     "literature": "Schmeh, Encrypted Book List 00008, and his blog posts on Sloane 1360 (seen in search extracts): simple letter substitution, decrypted in part by Armin Krauss."
+    },
+    "key_check": "Schmeh reports a substitution table on a note at the first page of the manuscript, so the key is in the volume.",
+    "duplicates": "known.py on Sloane 1360: already set aside in research/sweep_2026-12-12_blcyphera because of the same partial reading.",
+    "searches": [
+     {
+      "query": "web: British Library Sloane MS 1360 prayers in cipher sixteenth century prayer book deciphered",
+      "result": "leads to the Encrypted Book List and the blog posts"
+     },
+     {
+      "query": "web: Schmeh \"Codex Igo\" encrypted book British Library Sloane 1360 cipher solved",
+      "result": "simple substitution, broken by Armin Krauss, only parts translated"
+     }
+    ],
+    "verdict": "partly_read",
+    "closed": "Already broken: Schmeh's Encrypted Book List no. 00008 ('Codex Igo') gives it as solved, with only parts of the 470 pages translated. The key is known, so what is left is transcription, not decipherment."
+   }
   },
   {
    "id": 12835,
@@ -87672,7 +87738,8 @@
    "access_note": "open images, low resolution",
    "decode_ids": [],
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Leaf not seen by a second reader: the Munich image server answers 403 to ClaudeBot and no other copy was found. Also not opened: Molin Pradel and Hajdu, Katalog der griechischen Handschriften, vol. 5 (2019, Codd. graeci 266-347), which describes this codex; no free copy found. DECODE keyword search 'graec. 288': no relevant record. Next: a person opens bsb00049972, image 224, and the 2019 catalogue entry. (research/vetting_2026-12-27_oldest/vetting.json)"
   },
   {
    "id": 12845,
@@ -87708,7 +87775,8 @@
    "access_note": "free PDF with a legible plate; a better photograph would need the museum",
    "decode_ids": [],
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Not shown to be cipher. The plate shows four circular lines of arch-like signs; Harviainen (1981, p. 25) counts 22 signs and weighs cryptographic Aramaic against an original fake, and his attempts failed. Not opened: D. J. Waller, 'Curious Characters, Invented Scripts, and ... Charlatans?', JNES 78 (2019) 119-139, on pseudo-scripts in these bowls (Groningen repository answers 403). (research/vetting_2026-12-27_oldest/vetting.json)"
   },
   {
    "id": 12846,
@@ -87973,7 +88041,38 @@
    "access_note": "online, IIIF, full size",
    "decode_ids": [],
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting": {
+    "date": "2026-12-27",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "scan",
+     "where": "omnes.dbseret.com, Montecassino Cod. 23, p. 121, viewed at full size",
+     "extent": "two lines",
+     "cipher": "No secret writing: ordinary Latin letters between points, with usual suspension strokes and some fuller words (quidam, et sic quidam fratrem, dicitur, quam ob rem condempnatur)."
+    },
+    "prior_art": {
+     "decode": "DECODE keyword Cassino: no records.",
+     "tomokiyo": "Not checked (host 503 on 27 Dec 2026); the leaf itself settles the matter.",
+     "lasry": "Not checked for the same reason.",
+     "edition": "Bibliotheca Casinensis I, p. 256, describes the codex; not opened.",
+     "literature": "No study of the note was found; none was needed for the verdict."
+    },
+    "key_check": "No key is involved: the writer shortened Latin words to their first letters.",
+    "duplicates": "known.py on the shelfmark: only this lead and its sweep.",
+    "searches": [
+     {
+      "query": "DECODE keyword search: Cassino",
+      "result": "no records found"
+     },
+     {
+      "query": "known.py: Montecassino Cod. 23",
+      "result": "own sweep rows only"
+     }
+    ],
+    "verdict": "not_cipher",
+    "closed": "Extreme abbreviation, a memory aid and not cipher: the normal suspension marks and the fuller words in between show a Latin note, the outline of a story with a judgement at the end. The wording is not recovered in full."
+   }
   },
   {
    "id": 12853,
@@ -88056,7 +88155,8 @@
    "needs_archive_scan": "no",
    "access_note": "Images free to view online; the image host api.digitale-sammlungen.de refuses the ClaudeBot name (403, found 27 Dec 2026): no scripted fetch without the library's permission.",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Leaf not seen (Munich image server, 403). Nine overlined letters, 'nicht deutbar' in the catalogue, may be an abbreviated name rather than cipher. Not opened: Codices Latini Antiquiores IX and Bischoff, Die suedostdeutschen Schreibschulen I, on Clm 14197. DECODE: no record under the shelfmark. (research/vetting_2026-12-27_oldest/vetting.json)"
   },
   {
    "id": 12855,
@@ -88095,7 +88195,8 @@
    "needs_archive_scan": "no",
    "access_note": "Images free to view online; the image host api.digitale-sammlungen.de refuses the ClaudeBot name (403, found 27 Dec 2026): no scripted fetch without the library's permission.",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Leaf not seen (served by the Munich image server, 403). The catalogue calls the column of letters perhaps senseless, and a pen trial is not excluded. DECODE keyword Bamberg: no records. Next: a person looks at the page beside the text of the Rule, to test whether the letters come from it. (research/vetting_2026-12-27_oldest/vetting.json)"
   },
   {
    "id": 12856,
@@ -88536,7 +88637,8 @@
    ],
    "prior_art": "open (checked 27 Dec 2026: Nordby 2018 pp. 124-133, iMuseum record, two web searches, DECODE and known.py no hits; Barnes 2019 not seen)",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Drawing seen in Nordby 2018 (Lønnruner, Oslo thesis, open PDF on arild-hauge.com), fig. 36 (21 signs; 24 or more in 1886). Nordby, section 6.2.3, gives no reading, and Palumbo 2011 found bind-rune parts but no words. Not opened: Barnes, The Runic Inscriptions of the Isle of Man (Runroen 22, 2019), the edition that covers it, and its review by Larsson in NOWELE 75 (2022). (research/vetting_2026-12-27_oldest/vetting.json)"
   },
   {
    "id": 12867,
@@ -88571,7 +88673,8 @@
    ],
    "prior_art": "open (checked 27 Dec 2026: Nordby 2018 pp. 80 and 354, two web searches, DECODE and known.py no hits)",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Open but for one check: Tomokiyo's pages and Lasry's key list (GL.htm) must be read for a Borgund rune inscription, and that host answered 503 to ClaudeBot. NIyR IV pp. 151-152 is known only as quoted by Nordby. The complete block is in research/vetting_2026-12-27_oldest/open_pending.json; add the result of the check there, then apply and promote. (research/vetting_2026-12-27_oldest/vetting.json)"
   },
   {
    "id": 12868,
@@ -88614,7 +88717,8 @@
    ],
    "prior_art": "open (checked 27 Dec 2026: Stoklund through Nordby 2018 pp. 294-295, web search, DECODE and known.py no hits; Imer, Peasants and Prayers, not seen)",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Drawing seen in Nordby 2018 (Lønnruner, Oslo thesis, open PDF on arild-hauge.com), p. 294: about 45 equal signs in counted groups. Stoklund (1993) thought of a cipher system, but a tally fits as well (both halves have 20 signs). Not opened: Imer, Peasants and Prayers (2017), p. 253, the current edition. (research/vetting_2026-12-27_oldest/vetting.json)"
   },
   {
    "id": 12869,
@@ -88657,7 +88761,8 @@
    ],
    "prior_art": "open (checked 27 Dec 2026: Nordby 2018 pp. 373-376, web search, DECODE and known.py no hits)",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Open but for one check: Tomokiyo's pages and Lasry's key list (GL.htm) must be read for the Lövsund stone, and that host answered 503 to ClaudeBot. The edition and Nordby 2018 have no accepted reading. The complete block is in research/vetting_2026-12-27_oldest/open_pending.json; add the result of the check there, then apply and promote. (research/vetting_2026-12-27_oldest/vetting.json)"
   },
   {
    "id": 12870,
@@ -88696,7 +88801,8 @@
    ],
    "prior_art": "open (checked 27 Dec 2026: Page's collected essays, British Library blog in search results, web search, DECODE and known.py no hits)",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Cipher not established. The British Museum record (1869,0610.1) says the runes are not satisfactorily interpreted; R. I. Page writes that they may be code or magical gibberish. The object photograph was not opened. Web search found no later reading. Next: Page's fuller discussion and later corpus work on Old English runes. (research/vetting_2026-12-27_oldest/vetting.json)"
   },
   {
    "id": 12871,
@@ -88731,7 +88837,8 @@
    ],
    "prior_art": "open (checked 27 Dec 2026: Page's collected essays p. 170, museum record in search results, web search, DECODE and known.py no hits)",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Signs not seen by this reader; seven on a broken strip. Page calls it a cryptic text, the British Museum record 'pseudo-runic' (1951,1011.1). Seven signs with no repeat recorded cannot be told from imitation. Next: a photograph of the back of the brooch and the literature on the Sutton hoard. (research/vetting_2026-12-27_oldest/vetting.json)"
   },
   {
    "id": 12872,
@@ -88774,7 +88881,8 @@
    ],
    "prior_art": "open (checked 27 Dec 2026: Nordby 2018 pp. 123-124 and 385-386, web search, DECODE and known.py no hits)",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Drawings seen in Nordby 2018 (Lønnruner, Oslo thesis, open PDF on arild-hauge.com), fig. 35. Three views stand: a simple substitution (Nordby finds it more probable), signs placed at random for sorcery (Noreen, quoted in Vaestergoetlands runinskrifter, opened), and rune-like nonsense (the Rundata note). So cipher is not established. Next: test the repeats of the two stones together. (research/vetting_2026-12-27_oldest/vetting.json)"
   },
   {
    "id": 12873,
@@ -88809,7 +88917,8 @@
    ],
    "prior_art": "open (checked 27 Dec 2026: Nordby 2018 pp. 122-123, DECODE and known.py no hits)",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Drawing seen in Nordby 2018 (Lønnruner, Oslo thesis, open PDF on arild-hauge.com), fig. 34: eleven careful signs, none repeated. Nordby (pp. 122-123) thinks they may be an invented rune row, that is an alphabet and not a message; the other side has a known cipher (jotunvillur) and stave-less runes. Not shown to carry a text; no sign repeats, so no test can decide it. (research/vetting_2026-12-27_oldest/vetting.json)"
   },
   {
    "id": 12874,
@@ -88848,7 +88957,8 @@
    ],
    "prior_art": "open (checked 27 Dec 2026: Nordby 2018 pp. 295-296, web search, DECODE and known.py no hits)",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Drawing seen in Nordby 2018 (Lønnruner, Oslo thesis, open PDF on arild-hauge.com), pp. 295-296: 3/10 1/11 4/2 3/5 2/10 1/11, which fits no known rune row. A count or an imitation is not excluded. No publication found beyond Imer's note of 2012; not opened: her Peasants and Prayers (2017). (research/vetting_2026-12-27_oldest/vetting.json)"
   },
   {
    "id": 12875,
@@ -88883,7 +88993,8 @@
    ],
    "prior_art": "open (checked 27 Dec 2026: Nordby 2018 p. 290, DECODE and known.py no hits)",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Drawings seen in Nordby 2018 (Lønnruner, Oslo thesis, open PDF on arild-hauge.com), p. 290. Side a has a word for scabbard and a few twig runes, side b six bind-runes. Strid read 'reindeer scabbard' and the name Olav, Moltke saw nonsense, so part may be read already. Not opened: Snaedal Brink and Strid 1982, pp. 245-247; Moltke 1985, p. 475. (research/vetting_2026-12-27_oldest/vetting.json)"
   },
   {
    "id": 12876,
@@ -88922,7 +89033,8 @@
    ],
    "prior_art": "not settled (checked 27 Dec 2026: the edition, Rundata, one web search, DECODE and known.py no hits; Bianchi 2010 and Barnes 2019 not seen)",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Edition opened (Soedermanlands runinskrifter, Soe 93, pp. 67-68): Brate takes it for a rearrangement of the runes and tries only names. The Rundata note says 'Nonsens eller loennrunor', so cipher is not established. Not opened: Bianchi, Runor som resurs (2010), chapter 5, on the 33 wordless stones of Uppland and Soedermanland (diva-portal answers 403). Bianchi 2011 says most of them can hardly be ciphers. (research/vetting_2026-12-27_oldest/vetting.json)"
   },
   {
    "id": 12877,
@@ -88961,7 +89073,8 @@
    ],
    "prior_art": "not settled (checked 27 Dec 2026: the edition, Rundata, one web search, DECODE and known.py no hits; Bianchi 2010 and Barnes 2019 not seen)",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Edition opened (Vaestergoetlands runinskrifter, Vg 19, pp. 35-37): clear runes, no sense, and the carver may have used a cipher. The Rundata note says 'Nonsens, eventuellt loennskrift', and Nordby's 2018 catalogue of cipher runes leaves it out. Cipher is a suggestion only. Not opened: Bianchi 2010 on wordless inscriptions. (research/vetting_2026-12-27_oldest/vetting.json)"
   },
   {
    "id": 12878,
@@ -89000,7 +89113,8 @@
    ],
    "prior_art": "open (checked 27 Dec 2026: the online edition of 3 Feb 2025, Nordby 2018 pp. 399-400, web search, DECODE and known.py no hits)",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Open but for one check: Tomokiyo's pages and Lasry's key list (GL.htm) must be read for the Sigtuna rib bone, and that host answered 503 to ClaudeBot. The online edition of 2025 leaves it unread. The complete block is in research/vetting_2026-12-27_oldest/open_pending.json; add the result of the check there, then apply and promote. (research/vetting_2026-12-27_oldest/vetting.json)"
   },
   {
    "id": 12879,
@@ -89035,7 +89149,8 @@
    ],
    "prior_art": "not settled (checked 27 Dec 2026: the edition, Rundata, one web search, DECODE and known.py no hits; Bianchi 2010 and Barnes 2019 not seen)",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Open but for one check: Tomokiyo's pages and Lasry's key list (GL.htm) must be read for the Vistena stone, and that host answered 503 to ClaudeBot. The edition says the key is unknown. The complete block is in research/vetting_2026-12-27_oldest/open_pending.json; add the result of the check there, then apply and promote. (research/vetting_2026-12-27_oldest/vetting.json)"
   },
   {
    "id": 12880,
@@ -89074,7 +89189,38 @@
    ],
    "prior_art": "disputed reading (checked 27 Dec 2026: Nordby 2018 pp. 74-75 and 127, the 2013 article, two web searches, DECODE and known.py no hits)",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting": {
+    "date": "2026-12-27",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "transcription",
+     "where": "Nordby 2018 (Lønnruner, Oslo thesis, open PDF on arild-hauge.com), pp. 74 and 127 (discussion); the pendants or a drawing were not seen",
+     "extent": "twelve complex runes, the same on two amulets",
+     "cipher": "Nordby describes runes with extra strokes that the reading published by Melnikova leaves out."
+    },
+    "prior_art": {
+     "decode": "DECODE keywords runes and runic: no records.",
+     "tomokiyo": "Not checked: host 503 on 27 Dec 2026. The lead closes on the printed reading.",
+     "lasry": "Not checked for the same reason.",
+     "edition": "Melnikova 1987, p. 165, reads a wish by ignoring the added strokes; cited by Nordby, not opened.",
+     "literature": "MacLeod 2002, pp. 166-173, accepts the reading to some degree; Nordby 2018 rejects the method."
+    },
+    "key_check": "No key: the reading depends on which strokes are taken as meaningless.",
+    "duplicates": "known.py on Gorodishche: only this lead and its sweep.",
+    "searches": [
+     {
+      "query": "Nordby 2018, full text: Gorodishche",
+      "result": "two discussions, pp. 74 and 127"
+     },
+     {
+      "query": "DECODE keyword search: runes, runic",
+      "result": "no records"
+     }
+    ],
+    "verdict": "partly_read",
+    "closed": "A reading is in print (Melnikova 1987, p. 165, a wish), accepted in part by MacLeod 2002 and disputed by Nordby 2018. Reopen only with a better reading of the strokes."
+   }
   },
   {
    "id": 12881,
@@ -89109,7 +89255,8 @@
    ],
    "prior_art": "open (checked 27 Dec 2026: Rundata, DECODE and known.py no hits; Moltke 1985 not seen)",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Drawing not seen: only the Rundata text (DR EM85;133), strokes grouped by thorn runes. Not opened: Moltke, Runes and their Origin (1985), which publishes it. A tally is not excluded. Next: Moltke's drawing. (research/vetting_2026-12-27_oldest/vetting.json)"
   },
   {
    "id": 12882,
@@ -89348,7 +89495,8 @@
    "needs_archive_scan": "no",
    "access_note": "printed plate free on archive.org; colour photographs of both stones free from the museum (public domain)",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Signs seen on plate XIV of the 1926 edition and on the museum's photograph of 14.1.32: about eight faded lines, some shapes like letters and reversed letters. Cipher is not established: the edition (II, no. 577) says 'either a real, or a pretended cryptogram', and the papyrus catalogue HGV says 'Syriac Cryptogram'. Not opened: Delattre, La cryptographie dans l'Egypte byzantine et medievale (2023), and Wisse, Enchoria 9 (1979). Gorecki and Lajtar (JJP 42, 2012) list the Theban cryptographic texts without this one. (research/vetting_2026-12-27_oldest/vetting.json)"
   },
   {
    "id": 12888,
@@ -89423,7 +89571,8 @@
    "needs_archive_scan": "no",
    "access_note": "free at the ONB",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Ostracon not seen: OeNB's record page answers 403, and a link in the Kyprianos database (M672) leads to another item. K. Dzwiza reports that the two lines are encrypted with a simple letter substitution (search extract; the page is closed to robots) and has a new edition in progress, so a reading may exist already. Not opened: Till 1960, p. 2 no. 5. Next: ask Dzwiza. (research/vetting_2026-12-27_oldest/vetting.json)"
   },
   {
    "id": 12890,
@@ -89459,7 +89608,8 @@
    "access_note": "no image online",
    "ark": "",
    "access": "archive",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "No image: Kyprianos (M193) records lines 1-3 as 'Cipher (?)' above a prayer for a house and links none. Not opened: Beltz, Archiv fuer Papyrusforschung 29 (1983), p. 60 (I 533). Kyprianos says a new edition is desirable. Next: ask the Berlin papyrus collection for a photograph of P. 3289. (research/vetting_2026-12-27_oldest/vetting.json)"
   },
   {
    "id": 12891,
@@ -89524,7 +89674,8 @@
    "needs_archive_scan": "no",
    "access_note": "free at the SBB; the image server limits scripts",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Leaf not seen: the Berlin image host refuses robots. Boll, CCAG VII p. 178, points to a clear parallel in Paris gr. 2316, so the text may be readable from the parallel. Next: a person opens images 0149-0150 and 0172-0173 of PPN68424277X. (research/vetting_2026-12-27_oldest/vetting.json)"
   },
   {
    "id": 12893,
