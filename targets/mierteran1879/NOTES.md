@@ -54,6 +54,8 @@ hand from the telegram of 8 April and its decipherment (p. 31-32); the pair itse
 `key.tsv` (K1, 69 values) adds what the training telegrams (T1-T3) show; groups 25, 55, 77, 45, 74 and a lone 7? are
 not in it.
 
+**August 1878.** The same table opens two telegrams of 22 and 24 August 1878 ([mierteran1878](../mierteran1878/NOTES.md), tox5tox5, issue #4350). There 43 is u, as the units figure asks (53, 13 = u) and as in `key_K0_pair.tsv`; `key.tsv` has c.
+
 ## Held-out test (verification/)
 
 Written in French, hashed and timestamped by DigiCert (RFC 3161) before each step; the tokens are in verification/:

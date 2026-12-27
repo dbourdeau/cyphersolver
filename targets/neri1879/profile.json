@@ -1,0 +1,257 @@
+{
+ "schema_version": 1,
+ "target": "neri1879",
+ "title": "Canuto A. Neri to the Secretary of War, two telegrams of June and July 1879, in the two-digit letter table met again in 1901 (reyes1901)",
+ "documents": [
+  {
+   "id": "9924 p. 275",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9924, PDF p. 275",
+   "date": "1879-06-17",
+   "year": 1879,
+   "country": "Mexico",
+   "route": "Chilpancingo -> Mexico City",
+   "places": {
+    "from": "Chilpancingo",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy seen in the file.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 17,
+    "distinct": 15,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9924.pdf#page=275",
+    "image_quality": "good",
+    "notes": "Copied once from the image by the contributor's agent. In the review an AI agent compared the numbers with the page: no difference. No person has checked it."
+   }
+  },
+  {
+   "id": "11678 p. 243",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11678, PDF p. 243",
+   "date": "1879-07-03",
+   "year": 1879,
+   "country": "Mexico",
+   "route": "Iguala -> Mexico City",
+   "places": {
+    "from": "Iguala",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy seen in the file.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 7,
+    "distinct": 6,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11678.pdf#page=243",
+    "image_quality": "good",
+    "notes": "Copied once from the image by the contributor's agent. In the review an AI agent compared the numbers with the page: no difference. No person has checked it. The first number can also be taken for 67; both 57 and 67 are n."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-digit numbers for letters. The tens figure picks one of three rows (1, 2, 3 = a to j; 4, 5, 6 = k to r; 7, 8, 9 = s to z), the units figure the letter in the row; three numbers for each letter.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 17,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The recipient deciphered them in 1879; no decipherment of these two was seen in the files. The same letter table was already in the repository (targets/reyes1901). The printed Archivo del General Porfirio Díaz and DECODE were not searched.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "tox5tox5 directed the work; Claude Opus 5.6 found the telegrams, copied and read them. No person has checked the images or the texts.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "what": "Contributor: the first cipher passage of the telegram of 5 June 1879 (9924 p. 76) set under its clear copy (p. 78): 143 numbers, 43 different, no number with two values.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "what": "Contributor: all 7 numbers of the second telegram and 13 of the 17 of the first have a value from that key; j 10, z 81, e 37, x 87 taken from the words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Review: the passage of 5 June copied again from the scan; the same 43 values. 42 agree with the letter table of reyes1901, 22 years later; the other, 82, occurs once and has no place there (probably a slip for 83, s). The table also has 10 = j, 81 = z, 37 = e and 87 = x. So all five cipher words follow from a key made from other texts.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Clear copy, in the same file, of Neri's telegram of 5 June 1879 in the same cipher. The key had been found independently before, for telegrams of 1901 (reyes1901).",
+  "key_file": "key.tsv",
+  "key_evidence": "43 values from 143 numbers with a clear copy, no contradiction; 42 equal in the independently recovered key of reyes1901, the other a probable slip.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "key confirms",
+   "matched control"
+  ],
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "too short",
+   "notes": "24 numbers are too few for a language test. The key comes from other texts."
+  },
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 5 of 5 cipher words.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tox5tox5",
+    "role": "new cipher",
+    "date": "2026-12-26",
+    "note": "The telegrams, the key from the clear copy of 5 June 1879, and the reading. With Claude; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4377"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2026-12-26",
+    "note": "The telegrams, the key from the clear copy of 5 June 1879, and the reading. With Claude; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4377"
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "note": "The same letter table, found for reyes1901 (PR #3337).",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/3337"
+   },
+   {
+    "who": "warrofua",
+    "role": "key or decipherment used",
+    "note": "Proof of the letter table of reyes1901 (issue #3623).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3623"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copy of the telegram of 5 June 1879 (9924 p. 78).",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9924.pdf#page=78"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "9924 p. 275",
+    "label": "17 June 1879, Chilpancingo: General Jiménez",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "General Jiménez is still in the capital, and what the Secretary wrote on the 13th is not correct.",
+    "cipher_words": 4,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "4 of 4 cipher words straight from the key.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4377 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read in Spanish: two connected clauses, clear and cipher together. All 17 numbers have a value in the table of reyes1901; 13 of them also in the telegram of 5 June. Compared with the scan. No person has checked it."
+    }
+   },
+   {
+    "doc": "11678 p. 243",
+    "label": "3 July 1879, Iguala: orders about Negrete",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "Neri is giving the urgent orders asked for, to find out what is certain about General Negrete.",
+    "cipher_words": 1,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "The one cipher word straight from the key.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4377 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read in Spanish: connected text; one cipher word, a name, given by the key and by the history (Negrete's manifesto of 1 June 1879). Compared with the scan. No person has checked it."
+    }
+   }
+  ],
+  "notes": "Same key as reyes1901, not a new key. No first reading is claimed for the key."
+ }
+}

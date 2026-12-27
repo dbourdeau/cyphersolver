@@ -55,15 +55,15 @@ tox5tox5 (issue #3927, 25-26 December 2026, CC BY 4.0) set the four telegrams ag
 
 **10823** (read, 22 of 24)
 
-> Si [Crossing: ?E. Cassel] está ausente, háblele por conducto su secretario, pues pendiendo asunto de Berlín conviene oír su opinión antes de hacer publicación. Dígame si conoce términos informe [boomerang] S. Bleichroeder á que aluden periódicos.
+> Si [Crossing: ?E. Cassel] está ausente, háblele por conducto su secretario, pues pendiendo asunto de Berlín conviene oír su opinión antes de hacer publicaciones. Dígame si conoce términos informe [boomerang] S. Bleichroeder á que aluden periódicos.
 
 If [?E. Cassel] is away, speak to him through his secretary, for with the Berlin matter pending it is best to hear his opinion before publishing anything. Tell me whether you know the terms of the report [...] S. Bleichröder to which the newspapers allude.
 
 **10824** (read, 6 of 7)
 
-> Suspenda publicación mientras pongo en claro definitivamente situación. Puede Ud. obrar con nuevos certificados de [craunch] como con anteriores.
+> Suspenda publicaciones mientras pongo en claro definitivamente situación. Puede Ud. obrar con nuevos certificados de [craunch] como con anteriores.
 
-Hold back the publication while I clear up the situation for good. You may act with the new certificates of [...] as with the earlier ones.
+Hold back publications while I clear up the situation for good. You may act with the new certificates of [...] as with the earlier ones.
 
 **10825** (decoded, not read)
 
@@ -78,6 +78,8 @@ Seven of the 18 open places are filled, six different words. *ropilla* (twice), 
 - *procinto*: 20 August 1900, "supurante procinto" = "resolución pendiente"
 
 Two more values are proposals and count as open. *Crossing* is E. Cassel in a cable of 7 June 1900 ("Recreo crossing" = "Por E. Cassel"), one record seven years later. *engraso* may be *engrazo* (descuento) with s for z.
+
+*Ropilla* is given in the plural, *publicaciones*, as in 1904.14.78 (tox5tox5, issue #4198).
 
 tox5tox5 had proposed *publicación*, *términos*, *pendientes* and *descuento* for these places before any list had them (issue #3927). The proposals *delicada* for *embreadura* and *prensa* for *relajo* are not borne out.
 

@@ -1,0 +1,254 @@
+{
+ "schema_version": 1,
+ "target": "mierteran1878",
+ "title": "Luis Mier y Terán, Veracruz, to the Minister of War, two telegrams of 22 and 24 August 1878, in the letter table of mierteran1879",
+ "documents": [
+  {
+   "id": "11838 p. 77",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11838, PDF p. 77",
+   "date": "1878-08-22",
+   "year": 1878,
+   "country": "Mexico",
+   "route": "Veracruz -> Mexico City",
+   "places": {
+    "from": "Veracruz",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy seen. By the contributor, the same words stand in a second cipher on p. 79 (the Minister to the Governor of Puebla, 23 August).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 111,
+    "distinct": 26,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11838.pdf#page=77",
+    "image_quality": "good",
+    "notes": "Copied once from the image by the contributor's agent. In the review an AI agent compared the numbers with the page: no difference. No person has checked it."
+   }
+  },
+  {
+   "id": "11838 p. 119",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11838, PDF p. 119",
+   "date": "1878-08-24",
+   "year": 1878,
+   "country": "Mexico",
+   "route": "Veracruz -> Mexico City",
+   "places": {
+    "from": "Veracruz",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy seen.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 59,
+    "distinct": 28,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11838.pdf#page=119",
+    "image_quality": "good",
+    "notes": "Copied once from the image by the contributor's agent. In the review an AI agent compared the numbers with the page: no difference. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-digit numbers for letters. The tens figure picks one of three rows (6, 7, 8 = a to j; 2, 3, 9 = k to r; 1, 4, 5 = s to z), the units figure the letter in the row.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 46,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The Ministry deciphered them in 1878 (it had the first repeated to Puebla the next day, by the contributor); no decipherment of these two was seen in the file. The letter table was already in the repository (mierteran1879). The printed Archivo del General Porfirio Díaz and DECODE were not searched.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "tox5tox5 directed the work; Claude Opus 5.6 found the telegrams, copied and read them. No person has checked the images or the texts.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "what": "Contributor: values from telegrams of 24-28 August 1878 with clear copies (11838 pp. 152, 154), 36 numbers; the second telegram read with them, 48 of 59 numbers.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "what": "Contributor: the first telegram read from its own words, starting from Tlapacoyam and Puebla, as a table of its own.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Review: the key of mierteran1879, made from telegrams of 1879, applied unchanged to both telegrams gives the same words. The two tables of the issue are one, and it is that key. The two numbers that do not fit it in the first telegram (78, 80) are slips in Gobierno.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "The key of targets/mierteran1879 gives both texts. The contributor found it again without it, from clear copies of August 1878 and from the words.",
+  "key_file": "key.tsv",
+  "key_evidence": "Key made from other telegrams, a year later; 22 of 25 cipher words come out whole, the other three have one slip or gap each.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": [
+   "key confirms",
+   "matched control"
+  ],
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "too short",
+   "notes": "The key comes from other texts; see mierteran1879 for its tests."
+  },
+  "fraction_read": 0.88,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 22 of 25 cipher words.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tox5tox5",
+    "role": "new cipher",
+    "date": "2026-12-26",
+    "note": "The two telegrams, values from the pairs of August 1878, and the reading. With Claude; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4350"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2026-12-26",
+    "note": "The two telegrams, values from the pairs of August 1878, and the reading. With Claude; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4350"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies of the telegrams on 11838 pp. 152 and 154.",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11838.pdf#page=152"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "11838 p. 77",
+    "label": "22 August 1878: Tlapacoyam",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "Mier y Terán asks for the troops of Puebla at Teziutlán to come down on Tlapacoyam, seven leagues away.",
+    "cipher_words": 14,
+    "holes": 2,
+    "read_share": 0.857,
+    "floor_used": true,
+    "note": "12 of 14 cipher words straight from the key; Gobierno and Estado have a slip of the sender and are holes. Read under the floor for short texts.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4350 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read in Spanish: connected text, clear and cipher together. 12 of 14 cipher words from a key made from telegrams of 1879; two words with slips are marked. Compared with the scan. No person has checked it."
+    }
+   },
+   {
+    "doc": "11838 p. 119",
+    "label": "24 August 1878: the steamer Libertad",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "The steamer Libertad leaves tomorrow to carry out the Minister's order of the 22nd.",
+    "cipher_words": 11,
+    "holes": 1,
+    "read_share": 0.909,
+    "floor_used": true,
+    "note": "10 of 11 cipher words from the key (ñ of mañana from the word); determinado lacks its last letter and is a hole. Read under the floor for short texts.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4350 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read in Spanish: one connected sentence. 10 of 11 cipher words; one lacks its last letter. The ñ rests on this word alone. Compared with the scan. No person has checked it."
+    }
+   }
+  ],
+  "notes": "Same key as mierteran1879, not a new key.",
+  "gaps": [
+   {
+    "item": "Gobierno, Estado (22 August), determinado (24 August)",
+    "blocker": "needs-physical-access",
+    "detail": "Slips of the sender or the telegraph, plain on the sheets; only the sender's draft could show what was meant. The words are clear from the sense."
+   }
+  ]
+ }
+}
