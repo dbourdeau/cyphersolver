@@ -11,7 +11,7 @@ unidentified writing, strings of letters, isopsephism, in English, German, Frenc
 - **Berkeley apis.65** (census declaration, 161, four lines on the back) and **P.Leid. schoolbook v012-014** (4th c., two lines): "unidentified"
   writing or characters. Not seen.
 - **O.Col. inv. 183** (6th-7th c.): one line of badly traced letters, thought to be an exercise. Not seen.
-- **P.Oxy. I 90** (179-180): "writing exercise (or cryptogram?)". Not seen.
+- **P.Oxy. I 90** (179-180): "writing exercise (or cryptogram?)" in the data. Closed on main on 27 Dec 2026: plain Greek, read by N. Litinas (ZPE 227, 2023); see `targets/oxyrhynchus90`.
 - Already known: P.Mich.inv. 534 and P.Oslo III 75 (read), O.Mich. III 1102, BKT 10 28, PSI 16 1643 (a list of clothes and food in cipher, read),
   TM 128462, O.Frange 140, O. TT 29 Coptes 484: see `sweep_2026-12-27_ancient_ciphers`.
 - **O.Crum 489** (HGV 83378, British Museum EA 33001, 6th-8th c., "Cryptogram"): Crum, *Coptic Ostraca* (1902), handwritten texts p. 80, prints the
