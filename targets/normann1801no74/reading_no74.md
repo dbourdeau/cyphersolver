@@ -1,7 +1,7 @@
 # No 74 and its annex, Normann to the Duke of Württemberg, Paris, June 1801 (HStA Stuttgart, A 16 a Bü 707, views 451-456)
 
 <!-- Second pass, from the larger captures. *Italics*: in clear on the sheet. Upright: written in cipher, endings adapted to the sentence.
-[?x] = hole: a group is open or the value of the table does not fit; x is a proposal and is not counted. 125 of 129 cipher words read (119 with both copies, 6 settled by the third).
+[?x] = hole: a group is open or the value of the table does not fit; x is a proposal and is not counted. 126 of 129 cipher words read (119 with both copies, 6 settled by the third, 1 by a later re-check that was not blind: second_pass/recheck-axc.md).
 Word by word with the groups: second_pass/graded2_no74.tsv. The text of the first pass is in the first commit of this folder. -->
 
 *U. Nebenbericht nr. 74. d.d. Paris, 16. Jun. 1801. Durchlauchtigster Herzog, Gnädigster Herzog und Herr,*
@@ -18,7 +18,7 @@ Word by word with the groups: second_pass/graded2_no74.tsv. The text of the firs
 
 *Wer mit einiger Wahrscheinlichkeit auf* etwas große Indemnisation rechnen will, muß eine gewisse Summe als Opfer bestimmen, wovon [?alsbald] *der* dritte oder vierte Theil *und das* übrige nach *der* Ausführung gezahlt wird. *Die* Summen gehen *von* fünf*mal* hunderttausend Livres bis zu zwey Millionen. *Wann demnach ein solcher* Theil sogleich erlegt *wird. So hat zum Beyspiel* Hessen-Darmstadt neunhunderttausend [?Livres] versprochen *und den* dritten Theil bezahlt.
 
-*Da mir die höchste Intention Euer Herzoglichen Durchlaucht unbekannt ist, so habe ich bisher sorgfältig vermieden, mich in* Bestimmung einer Summe [?einzulassen], *die wahrscheinlich wegen der* Churwürde *und der* Indemnisationsobjecte groß ausfallen wird. Das [?Ganze], *so man hierbey auf das* Spiel sezt, *weil diese* Personen den Einfluß verlieren *oder die politischen Ereignisse ganz andere Verhältnisse herbeyführen, ist blos die* erste Ausgabe. *Dagegen kann aber auch sehr viel, und wenigstens dieses gewonnen werden, daß* Frankreich sich *den* guten Absichten *des* Russischen Kaisers nicht widersetzen, vielmehr dieselbe befördern.
+*Da mir die höchste Intention Euer Herzoglichen Durchlaucht unbekannt ist, so habe ich bisher sorgfältig vermieden, mich in* Bestimmung einer Summe einzulassen, *die wahrscheinlich wegen der* Churwürde *und der* Indemnisationsobjecte groß ausfallen wird. Das [?Ganze], *so man hierbey auf das* Spiel sezt, *weil diese* Personen den Einfluß verlieren *oder die politischen Ereignisse ganz andere Verhältnisse herbeyführen, ist blos die* erste Ausgabe. *Dagegen kann aber auch sehr viel, und wenigstens dieses gewonnen werden, daß* Frankreich sich *den* guten Absichten *des* Russischen Kaisers nicht widersetzen, vielmehr dieselbe befördern.
 
 *a) Ich stelle alles der höchsten Entschließung Euer Herzoglichen Durchlaucht anheim, und werde auch bey dieser Ausführung, sofern Höchstdieselbe mir solche gnädigst aufzutragen geruhen, mit derjenigen Vorsicht zu Werk zu gehen mir angelegen seyn lassen, welche nach den Umständen und Verhältnissen nur immer möglich ist. Besonders werde ich suchen, den Abschluß des generellen Tractats und die Versicherung der Churwürde zu erhalten, welche bey derley*
 

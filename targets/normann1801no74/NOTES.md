@@ -1,6 +1,6 @@
 # normann1801no74: Normann to the Duke of Württemberg, Paris, June 1801, No 74 and its annex, read with the Batz table; the Duke to Batz, 31 July 1802, read in part
 
-Status: read in part, open avenues (214 of 226 cipher words, 94.7 %: No 74 125 of 129, No 5 to Batz 89 of 97). No 74 read, No 5 to Batz read in part. The table of `targets/normann1801` (HStA Stuttgart, A 16 a Bü 402) opens both. On larger captures 125 of 129 cipher words of No 74 (96.9 %) and 89 of 97 of the letter to Batz (91.8 %) are read. These figures come from a **second pass**; the first pass, on small captures, had 44 % and 50 % and is reported below unchanged.
+Status: read in part, open avenues (215 of 226 cipher words, 95.1 %: No 74 126 of 129, No 5 to Batz 89 of 97; 214 of 226 under the announced protocol, one group re-read on 27 Dec 2026, not blind: `second_pass/recheck-axc.md`). No 74 read, No 5 to Batz read in part. The table of `targets/normann1801` (HStA Stuttgart, A 16 a Bü 402) opens both. On larger captures 125 of 129 cipher words of No 74 (96.9 %) and 89 of 97 of the letter to Batz (91.8 %) are read. These figures come from a **second pass**; the first pass, on small captures, had 44 % and 50 % and is reported below unchanged.
 
 Contributed by Brice Dudout, with Claude Opus 5.6 agents, 25 Dec 2026. No human palaeographer checked the copies.
 
@@ -42,7 +42,7 @@ No shuffled table of 10000 scores as high; every group is in the table. The two 
 
 On two copies alone the shares are 92.2 % and 89.7 %. The words were cut, and their fit judged, by one agent who knew the text; the counts of words differ from the first pass because the cut differs. The copyists are the same model, so an error common to both is possible.
 
-**Holes.** `wn` (twice), `afn` and `avn` stand clearly on the sheet to Batz as *wieder*, *Landschaft*, *erläutern*, where the sentence wants the neighbours in the table `wm` wie, `afm` Kaiserlich and perhaps `avm` erfüllen: probably slips of the writer. They are counted as holes, as announced. In No 74 two copies have `axi` (Mäßigung) where the sense wants `axc` (lassen).
+**Holes.** `wn` (twice), `afn` and `avn` stand clearly on the sheet to Batz as *wieder*, *Landschaft*, *erläutern*, where the sentence wants the neighbours in the table `wm` wie, `afm` Kaiserlich and perhaps `avm` erfüllen: probably slips of the writer. They are counted as holes, as announced. In No 74 two copies have `axi` (Mäßigung) and one has `axc` (lassen); the protocol counts it as a hole. A later re-check of the sign, not blind, reads `axc` (`second_pass/recheck-axc.md`); with it No 74 has 126 of 129.
 
 ## First pass: which table?
 
@@ -107,13 +107,13 @@ Copies A2 | B2 | T2; "settled" = the third blind copy agrees with one of the two
 - vi | rc | vc (view 454 left) - read: open; checked: image, decode, transcription; `vi` bald would fit
 - pk | pb | pb (view 454 right) - read: `pb`; checked: image, decode, transcription; settled
 - nothing | 31 | 37 (view 454 right, *Livres*) - read: open; checked: image, decode, transcription; 37 (i) would fit
-- axi | axc | axi (view 455 left) - read: `axi`; checked: image, decode, transcription; settled against the sense, which wants `axc`; counted as a hole
+- axi | axc | axi (view 455 left) - read: `axi`; checked: image, decode, transcription; settled against the sense, which wants `axc`; counted as a hole under protocol 2; re-read `axc` on 27 Dec 2026, not blind (`second_pass/recheck-axc.md`)
 - tm | bm | bm (view 455 right) - read: `bm`; checked: image, decode, transcription; settled
 - vv | w | vv and ara | aca | aca (No 5, views 11 right and 12 left) - read: `vv`, `aca`; checked: image, decode, transcription; settled
 
 ## Remaining gaps
 
-- No 74: `tl` with an open group (alsbald), a digit of *Livres*, `axi`, a digit of *Ganze* - blocker: workable
+- No 74: `tl` with an open group (alsbald), a digit of *Livres*, a digit of *Ganze* - blocker: workable
 - No 5 to Batz: `wn` twice, `afn`, `avn`, `oi`, `avz`, `afa`, and the letter *o* after *zur* - blocker: open-codes
 - Clear of views 10 and 11 left of Bü 404 not given - blocker: workable
 - Report No 68: copied once for the control (`second_pass/no68_cipher.tsv`, `no68_clear.tsv`), not given as a reading - blocker: workable
