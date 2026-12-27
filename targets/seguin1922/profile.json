@@ -44,7 +44,7 @@
   "types": [
    "polyalphabetic"
   ],
-  "summary": "Vigenère square on a mixed alphabet (González, then the unused letters), key word KIOSO restarted at every five-letter group",
+  "summary": "Vigenère square on a mixed alphabet (Gonzales, then the unused letters), key word KIOSO over each five-letter group",
   "symbol_kind": "letters",
   "distinct_symbols": 26,
   "diacritics": {
@@ -128,17 +128,52 @@
    "kind": "literature search",
    "what": "Two web searches and a full-text search of Marcial Campos's thesis (UABC, 2022) found no printed text of the telegram. The thesis has Guillermo Seguín as consul in Laredo in August 1921.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "A third AI agent, which built none of it, compared all 231 letters with the image and deciphered them with its own table: no difference. It corrected points in the notes on the sender, the alphabet's name and the pencil marks.",
+   "result": "worked"
   }
  ],
  "outcome": {
+  "validation": {
+   "date": "2026-12-27",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 231,
+   "types": 76,
+   "tokens_per_type": 3.04,
+   "score": -2.224,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.304,
+     "sd": 0.342,
+     "max": -5.469,
+     "z": 11.9,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.823,
+     "sd": 0.091,
+     "max": -2.739,
+     "z": 6.6,
+     "p": 0.1429
+    }
+   },
+   "power": -2.421,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.224; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.421"
+  },
   "class": "read",
   "key": "recovered",
   "method": "read with known key",
   "method_basis": "The square and a worked example are in the same archive file, and the key word is written on the telegram.",
   "key_evidence": "Key square and worksheet, MX CM_CFCE_0020_1067, leaves 169-170; KIOSO is no. 9 in the Laredo list, 0020_1065, leaf 93, and the telegram ends with 'nueve'.",
   "contribution": [
-   "transcription",
-   "sender or date identified"
+   "transcription"
   ],
   "fraction_read": 0.935,
   "fraction_read_method": "measured",
@@ -161,11 +196,11 @@
   "gaps": [
    {
     "item": "pretendn: pretenden or pretende",
-    "blocker": "lost original"
+    "blocker": "needs-physical-access"
    },
    {
     "item": "obteter: obtener",
-    "blocker": "lost original"
+    "blocker": "needs-physical-access"
    }
   ],
   "texts": [
@@ -183,7 +218,7 @@
     "holes": 2,
     "floor_used": true,
     "cipher_markup": "⟦⟧",
-    "summary": "Félix Díaz is in New York meeting enemies of the Mexican government and American oil men to raise money for a movement against President Obregón; the sender is watching them."
+    "summary": "Félix Díaz is in New York meeting Mexican enemies of the government and American oil men to raise money for a movement against General Obregón; the sender is watching them."
    }
   ],
   "key_file": "key.tsv",
