@@ -1,0 +1,112 @@
+# Groups whose reading is not the plain key decode. Every other group is read exactly as decode.py gives it.
+# kind: slip = one or two figures give a wrong letter (writer's slip or a figure misformed); the reading follows the
+#   period gloss and the sense; spelling = the decode is the word in a period spelling; join = word division only
+#   (a word split between groups or several words in one group); abbrev = abbreviation written in cipher;
+#   outside = a figure outside the 1676 key, value taken from the gloss; doubt = reading not settled (not counted as read).
+# The reading column uses ' + ' at the start to join the group to the previous word.
+ref	decode	reading	kind	note
+0014L 21	ls	LL.	abbrev	"ls hs ps" = Leurs Hautes Puissances (gloss "leurs HH. PP."); 67 = h
+0014L 21	hs	HH.	abbrev
+0014L 21	ps	PP.	abbrev
+0014L 26	seroitaise	seroit aise	join	two words, no point
+0014R 01	recommecoit	recommen[c]oit	slip	the n is not written; gloss "recommencoit"
+0014R 03	quela	que la	join	no point between them (paper hole)
+0014R 04	etoio	etoi[t]	slip	last figure 15 (o) where t is wanted; two copies read 15
+0014R 08	minestre	minestre	spelling	gloss "ministre"
+0014R 10	samble	samble	spelling	gloss "samble" as the figures
+0014R 17	uulliez	[a]lliez	slip	8,8 written for a (perhaps 88 with a stray comma); gloss "alliez"; 76 = z
+0014R 25	poix	p[a]ix	slip	17 (settle.tsv place 1) for a; gloss "paix"
+0014R 25	o	[a]	slip	15 (settle.tsv place 1) for a; gloss "a"
+0014R 27	unepaix	une paix	join
+0015L 02	massine	M[e]ssine	slip	83 (a) for e; gloss "Messine"
+0015L 02	sansquoy	sans quoy	join
+0015L 03	nupouuoit	n'[y] pouuoit	slip	71,6 then a paper hole; gloss "n'y"; the lost figure was probably 62 (y)
+0051R 06	etast	e[s]ta[t]	slip	20,75,13,58,73: s and t written in the wrong order ("estat")
+0051R 07	urmee	[a]rmee	slip	8 (u) for a; gloss "armee"
+0051R 08	consedidr	con[g]edi[e]r	slip	figures 58 and 66 in pale ink; gloss "congedier" (draft A: 54 and 86 likely); not verified on the scan
+0051R 09	parle	par le	join
+0058L 24	moyennat	moyenna[n]t	slip	the n is not written
+0058L 26	a<94>tre	autre	outside	94 is outside the key, read by both copies; gloss "autre" (94 = u, one occurrence)
+0058L 27	nie<25>poort	Niewpoort	outside	25 = w, as in the Dutch instruction of 1675 (heemskerck1676/1675-11-25_instruction); Nieuport
+0059R 25	negatiation	neg[o]tiation	slip	84 (a) for o; gloss "negotiation"
+0060L 02	lu	l[a]	slip	8 (u) for a; gloss "la"
+0060L 03	mr	M[lle]	doubt	figures 56,45 = m r; the gloss is "Me." or "Mle"; Mademoiselle d'Orleans (compare letter 5, "mlle dorleans")
+0060L 10	cell	cell[e]	slip	the last e is not written
+0060L 12	reynede	reyne de	join
+0061R 10	largant	l'argant	spelling	"l'argent"
+0061R 12	auidas	auid[e]s	slip	13 (a) for e
+0061R 16	simqles	sim[p]les	slip	32 (q) for p (settle.tsv place 3)
+0061R 18	continuationdes	continuation des	join
+0061R 25	dece	de ce	join
+0061R 26	paysla	pays la	join
+0061R 27	sisebastian	s[t] sebastian	slip	79 (i) for t (settle.tsv place 4); gloss "St"
+0061R 29	auanthieril	auanthier il	join
+0061R 34	corresponden	corresponden	join	"correspondence" runs over a point
+0061R 34	ce	+ce	join
+0062L 09	mard	mard	join	"mardy" runs over a point
+0062L 10	y	+y	join
+0062L 12	troisfois	trois fois	join
+0062L 12	exyraordinairement	ex[t]raordinairement	slip	63 (y) for t
+0062L 26	contretous	contre tous	join
+0062L 28	u<28>uille	ue[u]ille	outside	6,28,82,5,40,41,19: 28 stands where e is wanted ("veuille"); 28 is clear on the scan, outside the French key (k in the Dutch instruction)
+0062R 03	aagmentant	a[u]gmentant	slip	88 (a) for u
+0062R 03	tousles	tous les	join
+0062R 04	i?urs	i[o]urs	slip	second figure of 1[?] faded (13 or 15); gloss "iours"
+0062R 10	etmesme	et mesme	join
+0064L 11	secreees	secre[t]es	slip	20 (e) for t
+0064L 13	des	de S.	abbrev	"de S. A. E." = de Son Altesse Electorale (the Elector of Brandenburg)
+0064L 14#1	a	A.	abbrev
+0064L 14	e	E.	abbrev
+0064L 16	a?ssi	a[u]ssi	slip	figure lost at the burnt edge after 12; gloss "aussi"
+0064L 18	dest	de St	join
+0064L 20	be	[c]e	slip	34 (b) for c
+0064L 20	dimanbhe	diman[c]he	slip	35 (b) for c
+0064L 21	da	d[e]	slip	88 (a) for e
+0064L 21	stiaques	St Iaques	join	33 (q) taken from the gloss "Jaques" (figure doubtful)
+0064L 23	c?nseil	c[o]nseil	slip	second digit of 8[?] lost at the burnt edge; gloss "conseil"
+0064L 26	ordineires	ordin[a]ires	slip	89 (e) for a (settle.tsv place 9)
+0064L 28	senatt	sena[tu]	slip	74 (t) for u; Latin "pleno senatu"
+0064L 34	frefuens	fre[q]uens	slip	39 (f) for q
+0066R 05	extres	extr[aordinair]es	abbrev	"extres", abbreviation of "extraordinaires"; not glossed in our notes
+0066R 05	tuennent	t[i]ennent	slip	8 (u) for i
+0066R 06	mar	mar	join	"mareschal" interrupted by struck figures
+0066R 07	echal	+[es]chal	slip	"mar" + struck figures + "echal": the s is not written
+0089R 24	yait	y ait	join
+0089R 30	lambadsadeur	l'amba[ss]adeur	slip	59 and 65 (s, d) in the wrong place ("lambadsadeur")
+0089R 32	dycy	d'ycy	spelling
+0089R 33	dele	del[a]	slip	89 (e) for a; "par dela"
+0090L 02	d	D.	abbrev	"D. Ano" = Don Antonio [de la Cerda], named in clear on 0090L l.4
+0090L 02	ano	Ant[oni]o	abbrev
+0090L 02	cerda	Cerda	join	first figure 50 is doubtful (50?(80)); the name is in clear two lines lower
+0126R 15	comferer	co[n]ferer	slip	56 (m) for n
+0126R 35	le	les	join	"40,20. 60": a point inside "les"
+0126R 35	s	+	join
+0127L 03	peina	pein[e]	slip	83 (a) for e
+0127L 25	da	d[e]	slip	88 (a) for e
+0127L 32	decette	de cette	join
+0127R 21	st	[e]t	doubt	first figure blotted, settled as 58 (low); the gloss above is "&"; 18 would give "et"
+0129L M1	bqen	b[i]en	slip	34,31,18,70: settle.tsv place 12 reads 31 (medium); "bien" wants 3
+0129L M1	sm	S.M.	abbrev
+0129L 15	sa	sa	join
+0129L 15	mte	M[a]te	abbrev	"sa Mte"
+0131R 01	cnseruation	c[o]nseruation	slip	the o is not written
+0131R 19	mte	M[a]te	abbrev
+0131R 21	mte	M[a]te	abbrev
+0131R 23	s	S.	abbrev	"S. A." = Son Altesse (Don Juan)
+0131R 23	a	A.	abbrev
+0131R 28	lesmauuais	les mauuais	join
+0131R 31	s	S.	abbrev
+0131R 31#1	a	A.	abbrev
+0132L 04	e<77>forts	efforts	outside	77 (settle.tsv place 13) where f is wanted; second copy 37 (f); a slip for 37
+0132L 09	lourrier	[c]ourrier	slip	40 (l) for c; gloss "courrier"
+0132L 11	four	four	join	"fournir" runs over a point
+0132L 11	nir	+nir	join
+0144R 24	entie	entie	join	"entier" runs over a point
+0144R 24	r	+r	join
+0144R 24	epos	epos	join	read "[r]epos" with 143
+0144R 25	lour	[i]our	slip	40 (l) for i; "quelque iour"
+0145L 02	sou	so[n]	slip	92 (settle.tsv place 17, low) for n; two copies read 72 (n); gloss "son"
+0145L 03	gontent	[c]ontent	slip	54 (g) for c
+0127L 25	sans	s[e]ns	slip	12 (a) for e; "a mon sens" (draft C); the gloss has "sans" as the figures
+0058L 24	{ligue offensive}et	ligue offensive et	join	code 288 and "et" (19,73) written as one group; gloss "ligue offensive et"
+0062L 17	al	a l'	join	"a l'" (10,40) before code 241
