@@ -365,6 +365,15 @@
    "what": "Maintainers' review: the new key applied to our own transcription of 14 Nov 2026 agrees with the new decode on 78 to 85% of letters in each of the five letters. Repository model it-cinquecento, the 45 signs only: -1.87 to -2.51 per letter; best of 300 shuffled tables -3.46 to -4.28.",
    "result": "worked",
    "date": "2026-12-26"
+  },
+  {
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Contributor: second look at the weak places of 196 and 202 on the images, nine runs corrected; F is a sign for a name, not a null. Decoded and counted again in the review: 200 of 241 words.",
+   "result": "worked",
+   "date": "2026-12-27"
   }
  ],
  "outcome": {
@@ -388,9 +397,9 @@
    "file": "validation.txt",
    "notes": "Contributor's tests (not docs/_validate.py). Only protocol figure for the system: 0.6018 vs at most 0.2281 (204 against 205, earlier key K_T, 6 Nov 2026), below the 0.85 set in advance; 0.5088 vs 0.2832 on 201 (13 Nov). K_HP_v1 itself has no fresh test: fit 0.8093 on its training pair 207/208; lexical coverage 0.374 vs at most 0.122 for 200 shuffled keys on 200, 202, 206, 211 (consistency check)."
   },
-  "fraction_read": 0.808,
+  "fraction_read": 0.83,
   "fraction_read_method": "measured",
-  "fraction_read_source": "189 of 234 cipher words in the five letters without a decipherment; changed or supplied words and the sign O (Signori) are gaps; clear words and doc. 207 not counted.",
+  "fraction_read_source": "200 of 241 cipher words in the five letters without a decipherment; changed or supplied words and the signs O (Signori) and F are gaps; clear words and doc. 207 not counted.",
   "provenance": "project",
   "credits": [
    {
@@ -428,14 +437,14 @@
   "key_file": "v3/key.tsv",
   "gaps": [
    {
-    "item": "45 of 234 cipher words changed, supplied or not read, most in 196 and 202",
-    "blocker": "workable",
-    "detail": "a second reading of these places on the images"
+    "item": "41 of 241 cipher words changed, supplied or not read, most in 196",
+    "blocker": "illegible",
+    "detail": "read twice on the images by the contributor"
    },
    {
     "item": "values of RR, O and F",
-    "blocker": "workable",
-    "detail": "from the sense only; look for them in Rucellai's printed keys (Comanducci 1996)"
+    "blocker": "no-key-material",
+    "detail": "from the sense only; Rucellai's printed keys (Comanducci 1996) are not online"
    }
   ],
   "texts": [
@@ -448,7 +457,7 @@
     "translation": "v3/translation.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.682,
+    "read_share": 0.73,
     "summary": "The case of Ascanio Sforza and his banishment, the circumstances of Lodovico Sforza, Castelnuovo, Pavia and the Marquis of Montferrat.",
     "reading_review": {
      "grade": "B",
@@ -457,8 +466,8 @@
      "date": "2026-12-26",
      "note": "Cipher runs that join with the clear words into sentences in most lines; several lines give no sense."
     },
-    "cipher_words": 66,
-    "holes": 21,
+    "cipher_words": 74,
+    "holes": 20,
     "floor_used": false
    },
    {
@@ -492,7 +501,7 @@
     "translation": "v3/translation.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.654,
+    "read_share": 0.792,
     "summary": "News of Montferrat from a chancellor, Lodovico Sforza, the king of France, and Ascanio Sforza.",
     "reading_review": {
      "grade": "B",
@@ -501,8 +510,8 @@
      "date": "2026-12-26",
      "note": "Cipher runs that join with the clear words into sentences in most lines; several lines give no sense."
     },
-    "cipher_words": 26,
-    "holes": 9,
+    "cipher_words": 24,
+    "holes": 5,
     "floor_used": false
    },
    {
@@ -536,7 +545,7 @@
     "translation": "v3/translation.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.9,
+    "read_share": 0.885,
     "summary": "Rucellai has seen signs that 'costoro' knew what had been done; their letters seem to argue the same. He may be thought too suspicious.",
     "reading_review": {
      "grade": "B",
@@ -545,8 +554,8 @@
      "date": "2026-12-26",
      "note": "Cipher runs that join with the clear words into sentences in most lines; a few words give no sense."
     },
-    "cipher_words": 60,
-    "holes": 6,
+    "cipher_words": 61,
+    "holes": 7,
     "floor_used": false
    },
    {

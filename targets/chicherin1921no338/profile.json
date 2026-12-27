@@ -1,0 +1,196 @@
+{
+ "schema_version": 1,
+ "target": "chicherin1921no338",
+ "title": "Chicherin to Kopp, Moscow to Berlin, no. 338, 17 July 1921 (catalogue 9045)",
+ "documents": [
+  {
+   "id": "no338",
+   "read": "read in part",
+   "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.660, part 3, PDF p. 55, upper message",
+   "date": "17 July 1921",
+   "year": 1921,
+   "country": "Soviet Russia",
+   "route": "Moscow to Berlin",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 258,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf#page=55",
+    "image_quality": "fair",
+    "notes": "Copied by the contributor's agent (issue #4389). 258 figures of text with the five of the lost group. A separate copy by David Oranchak agrees but for the four doubtful figures. Not compared with the scan in the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "transposition"
+  ],
+  "summary": "SWET 1921: pairs of figures for letters, syllables and signs, then one columnar transposition.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 10,
+  "digit_groups": {
+   "separation": "spaces"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26",
+  "prior_solution": {
+   "exists": "no",
+   "found": "after reading",
+   "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026): a transcription, not read.",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Vincent Johansson directed the work (Google Gemini). No person has checked the reading.",
+  "models": [
+   "Gemini (Google)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "58 groups copied by the contributor's agent.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "sibling key",
+   "what": "Letter table and order 089 of targets/swet1921, unchanged, with one lost group marked: Russian.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "what": "Contributor: 5,000 random column orders, none scores as well.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Review: decoded again, the same output; 19 of 27 words exact.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "key_file": [
+   "key.tsv",
+   "key.json"
+  ],
+  "method": "read with known key",
+  "method_basis": "The letter table and the column order were known from other wires (targets/swet1921).",
+  "key_evidence": "Both parts of the key were found on other messages and are used here without a change.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "key confirms"
+  ],
+  "fraction_read": 0.7037,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md: 19 of 27 words exact in the output of the key.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 9045."
+   },
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "note": "Letter table, targets/swet1921/key.tsv, unchanged."
+   },
+   {
+    "who": "johansson",
+    "role": "solution",
+    "note": "Transcription, use of the key, reading and translation, with Google Gemini; MIT licence.",
+    "date": "2026-12-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4389"
+   }
+  ],
+  "texts": [
+   {
+    "doc": [
+     "no338"
+    ],
+    "label": "Chicherin to Kopp, no. 338, 17 July 1921",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "ru",
+    "state": "read in part",
+    "cipher_words": 27,
+    "holes": 8,
+    "read_share": 0.7037,
+    "floor_used": false,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4389 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "A short business telegram in clear Russian; four of the eight holes come from one lost group."
+    },
+    "summary": "Voikov asks Kopp about an order of surgical and dental instruments for one million marks for the Commissariat of Health."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "four words broken by the lost group",
+    "blocker": "illegible",
+    "detail": "not received; one copy known"
+   },
+   {
+    "item": "four words with a wrong or missing letter",
+    "blocker": "workable",
+    "detail": "compare the figures with the scan"
+   }
+  ],
+  "notes": "No image in the repository. No person has checked the reading."
+ }
+}

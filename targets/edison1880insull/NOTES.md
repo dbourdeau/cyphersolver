@@ -23,6 +23,7 @@ The contributor found 21 of the 21 different code words in the book, 20 with a p
 - The words fit the clear words around them: "*Telegram received* confirming your participation", "*20000* dollars received", "*1000* or *2000* shares".
 - The lower paragraph belongs to the same cable: it goes on from "increased dividend" with "seven or eight", and uses *quotient* again.
 - The review did not open the code book (Google Books gave no page to a script) or the letterbook page. The meanings rest on the contributor's reading of the book.
+- To check them by hand (contributor, 27 December 2026), pages [26](https://books.google.com/books?id=4AoIAAAAQAAJ&pg=PA26), [175](https://books.google.com/books?id=4AoIAAAAQAAJ&pg=PA175), [184](https://books.google.com/books?id=4AoIAAAAQAAJ&pg=PA184), [189](https://books.google.com/books?id=4AoIAAAAQAAJ&pg=PA189), [192](https://books.google.com/books?id=4AoIAAAAQAAJ&pg=PA192), [193](https://books.google.com/books?id=4AoIAAAAQAAJ&pg=PA193) and [233](https://books.google.com/books?id=4AoIAAAAQAAJ&pg=PA233), with the lines beside each word: *preference* 1/2, *princeliness* 73, *princess* 75 (p. 189, after *prince* 72); *quotient* 1000, *racketing* 2000, *radically* 3000 (p. 192); *rampant* 20000, *rapidity* 400000 (p. 193); *breaking* "have sold 400" (p. 26); *terrific* a dotted line without print, between Peruvian bark and petroleum (p. 233).
 
 ## Prior work
 
