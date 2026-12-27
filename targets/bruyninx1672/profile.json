@@ -274,6 +274,15 @@
       ],
       "what": "Issue #3865 (Jacob Houtrouw with Claude Opus 5.6): Rumpf to De Witt, Paris, 29 April 1672, read with the rule unchanged and 13 glossed codes: 89 of 132 cipher words sure, 12 with a slip, 31 in 22 open codes.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "literature search",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Weensche gezantschapsberichten I (1929), pp. 31-35, read in the Huygens online copy: the letter to De Witt of 14 February 1672 is not printed; the same-day letter to the States General is summarised (p. 32, S. G. 7177) on the same subject (Mainz, Schonborn, an offer to the Empire), and the letter to Amerongen of 24 March (p. 34) argues for binding with the Empire to keep the Rhine. Mignet III-IV: no Bruyninx. The States General letters (1.01.02 inv. 6127, probably) and the 1672 secret letters (inv. 12584.143) are not scanned.",
+      "result": "failed"
     }
   ],
   "outcome": {
@@ -431,6 +440,11 @@
         "item": "12 words of letter 4 with a slip of the writer",
         "blocker": "no-key-material",
         "detail": "A letter left out or wrong; the letter meant is in [ ]."
+      },
+      {
+        "item": "Clear copy of letter 1",
+        "blocker": "needs-physical-access",
+        "detail": "Not in the 1929 edition of the reports from Vienna or in Mignet III-IV (27 Dec 2026); the same-day letter to the States General (probably 1.01.02 inv. 6127) and Bruyninx's register of outgoing letters (1.02.02 inv. 5) are not scanned."
       }
     ],
     "fraction_read": 0.7102,

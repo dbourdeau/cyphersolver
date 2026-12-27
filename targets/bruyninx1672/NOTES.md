@@ -106,13 +106,42 @@ Christiaan Constantijn Rumpf, secretary of the embassy, was alone in Paris after
 - **DECODE**, public list, 23 Dec 2026: "Bruyninx" and "Hamel" give only R2802 (1721) for this family; "Bruynincx", "Haren" and "Meerman" nothing; "Rumpf" only keys of 1574 and 1743. A search by "3.01.17" and "3.01.18" returns records that do not match, so it settles nothing.
 - **Print,** searched in the machine-read text on archive.org for the envoy's name, Schonborn and Van Haren: Krämer, *De Nederlandsch-Spaansche diplomatie* (1892), names Bruyninx twice, not this letter; *Archives de la maison d'Orange-Nassau*, 2nd series, vol. V; *Brieven van Johan de Witt* (1919, a selection); Mignet, *Négociations*, vol. III: not found.
 - ***Brieven aan Johan de Witt*, vol. II**, ed. Fruin and Japikse (1922): read in the page text at Delpher for issue #3863; it has none of the letters. The register of secret letters received in 1672 (1.01.02 inv. 11670) has other letters of Bruyninx of the same day, one with the words "door het aenwesen vanden Baron van Schonborn alhier aent hoff" in clear (scan 0184L).
-- **Not seen, and the next place to look:** *Weensche gezantschapsberichten van 1670 tot 1720*, ed. G. von Antal and J. C. H. de Pater, vol. I (1929), the printed edition of the Dutch envoys' reports from Vienna, Hamel Bruyninx among them. The Huygens Institute has it online (https://resources.huygens.knaw.nl/weenseberichten), but the site did not answer at the review of #3410.
+- ***Weensche gezantschapsberichten van 1670 tot 1720*, vol. I** (1929), ed. G. von Antal and J. C. H. de Pater, the printed edition of the Dutch envoys' reports from Vienna: read on 27 Dec 2026 in the Huygens Institute's online copy. It does not print or cite the letter to De Witt of 14 February; see the dated section below.
 - **HCPortal AI register:** searched at the review of #3410, no record of Bruyninx, Van Haren or Rumpf.
-- **Not searched:** Mignet vol. IV, which covers 1672 (the site was out of service); Wicquefort; Cryptiana.
+- **Mignet,** *Négociations*, vols. III-IV (archive.org `ngociationsrel03mignuoft`, machine-read text, 27 Dec 2026): Bruyninx is not named under any spelling; the only matches for "bruy" are the word *bruyant*.
+- **Not searched:** Wicquefort; Cryptiana.
+
+## The edition of the reports from Vienna (27 December 2026)
+
+*Weensche gezantschapsberichten van 1670 tot 1720*, vol. I (1929), read in the page text of the Huygens Institute's online copy
+(https://resources.huygens.knaw.nl/retroboeken/wenen, volume 1, printed pp. 31-35, the opening of 1672).
+
+- **The letter to De Witt of 14 February 1672 is not printed and not cited.** For these weeks the edition prints Bruyninx's
+  letter to the States General of 31 January (p. 31, note "S. G. 6071") and his letter to Amerongen of 24 March (pp. 33-35,
+  note "Leg. 88"), and summarises the others.
+- **It summarises his letter to the States General of the same day** (p. 32, note 2: "S. G. 7177"): with Schönborn in
+  Vienna he advised promoting "de acte van neutraliteit" again, now that England's attitude had stopped the Emperor's plan
+  to join the Triple Alliance. The editors add that in these weeks he kept urging that Mainz be won over. This is the
+  subject of the cipher passage of letter 1 (an offer to the Emperor and to the Elector of Mainz, Mainz assured against a
+  sudden attack, Schönborn's presence in Vienna). It is a summary of another letter, not a clear copy, and gives no word
+  for the hole.
+- **The letter to Amerongen of 24 March** (p. 34) argues in clear for "onse banden vast te leggen met het Rijck ende de
+  Switserse Cantons, tot conservatie ende maintien van den Rhijnstroom". This fits *een alliantie [...] Ryck* and *de
+  bescherminghe vanden Rhyn* in letter 1. It does not decide the passage 5 28 30 81 51.
+- **Where the States General letter is now.** The edition's "S. G." numbers are those of 1929. In the present inventory
+  of the States General (1.01.02), the ordinary letters received from Germany for January-April 1672 are inv. 6127
+  ("Liassen Hoogduytschlandt"). The Nationaal Archief lists it as physical, with no scans. That inv. 6127 is the edition's
+  "S. G. 7177" is inferred from the series and the dates; no concordance was checked. The secret letters from Germany of
+  1672 (inv. 12584.143) are also physical only, and the inventory describes no letter of Bruyninx among them.
+- The editors cite a letter to the Raadpensionaris of 11 March 1672 as "Holland 2787". It was not traced in the present
+  inventories and was not looked at.
+
+Checked by Nithin Nagarajan (GitHub nithinnagarajan), with Claude (Claude Opus 5.5, Claude Code). Nothing in the
+counts changes.
 
 ## Remaining gaps
 
-- **Clear copy** - blocker: workable; the edition of the reports from Vienna is still to be checked, and Bruyninx's own register of outgoing letters 1670-1672 (1.02.02 inv. 5) is not scanned.
+- **Clear copy** - blocker: needs-physical-access; the edition of the reports from Vienna (1929) does not print it (checked 27 Dec 2026). Bruyninx's letter of the same day to the States General (probably 1.01.02 inv. 6127) and his own register of outgoing letters 1670-1672 (1.02.02 inv. 5) are not scanned.
 - **Codes 432, 435, 437, 791, 1148 (letter 2)** - blocker: open-codes; no gloss found.
 - **22 codes of letter 4 (31 words)**: 274, 529, 582, 700, 738, 765, 769, 799, 815, 862, 863, 907, 908, 999, 1011, 1087, 1094, 1117, 1157, 1158, 1160, 1186 - blocker: open-codes; no gloss in the volumes of De Witt's and Fagel's papers that have glosses in this cipher (3.01.17 inv. 1611, 1861, 1865-1867; 3.01.18 inv. 274). The contributor looked through some 60 volumes at small size.
 - **12 words of letter 4 with a slip of the writer** - blocker: no-key-material; the letter meant is in [ ].
@@ -124,7 +153,7 @@ Christiaan Constantijn Rumpf, secretary of the embassy, was alone in Paris after
 - [x] siblings: glossed letters of inv. 1611 and one of inv. 274 give the key; the other cipher letters of inv. 274 were not compared
 - [x] clear-pages: neighbouring views of the three letters opened, no decipherment seen
 - [x] known-keys: crommon1672, heemskerck1675 and wolfsen1673 are other tables
-- [ ] print: the edition of the reports from Vienna (1929) and Mignet IV not seen
+- [x] print: the edition of the reports from Vienna (1929) and Mignet III-IV searched on 27 Dec 2026; no copy of letter 1 (section of that date)
 - [ ] key-rebuild: more glossed letters gave 222 and 852 (issue #3863); the codes of letters 2 and 4 are still open
 - [x] retry: 213, found in inv. 274, was applied to letter 1
 
