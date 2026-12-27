@@ -27,7 +27,7 @@
     "source": "decipher.py and NOTES.md",
     "image_quality": "good"
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "hab_80_4_aug_8f_f105r",
@@ -139,13 +139,13 @@
    "result": "worked"
   },
   {
-   "date": "2026-11-22",
+   "date": "2026-12-27",
    "kind": "verification",
    "technique": [
     "statistical test",
     "language-model scoring"
    ],
-   "what": "Statistical validation (docs/_validate.py): 48 tokens, 16 types, de-1500s order 4: reading -1.993 per letter; Verdict: too short.",
+   "what": "Statistical validation (docs/_validate.py): 49 tokens, 16 types, de-1500s order 4: reading -1.954 per letter; Verdict: too short.",
    "result": "partial"
   },
   {
@@ -186,20 +186,26 @@
     "key matching"
    ],
    "result": "partial"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "Second look at the open signs (Brice Dudout, with AI agents), criteria hashed before the blind readings. Two blind readers given shape labels only both wrote 3 9 y in line 2 of f. 103v: J was a y, da[s] is das, 8 -> 9 of 11 words. j, F and E did not meet the criterion and stay open. On f. 105r the same readers differ from the transcription in three places (NOTES.md); its files and count are unchanged.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "validation": {
-   "date": "2026-11-22",
+   "date": "2026-12-27",
    "model": "de-1500s",
    "file": "validation.tsv",
-   "tokens": 48,
+   "tokens": 49,
    "types": 16,
-   "tokens_per_type": 3.0,
-   "score": -1.993,
+   "tokens_per_type": 3.06,
+   "score": -1.954,
    "nulls": {},
    "verdict": "too short",
-   "notes": "claimed per-occurrence score -1.993; polyphony 0.0; 4 unread tokens left out; annealer on the real text from random keys reached n/a"
+   "notes": "claimed per-occurrence score -1.954; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached n/a"
   },
   "class": "read in part",
   "key": "partial",
@@ -207,7 +213,7 @@
   "verification": [
    "historical consistency"
   ],
-  "notes": "Read in part by the README word rule (sure words only, 19 Nov 2026): 8 of the 11 cipher words of the four-line judgment on f. 103v come out of the key with nothing supplied (0.727). Three words carry letters supplied in the reading: da[s], wec[gk] and philo[s]ophei. The short-text floor allows at most two holes in a text under 40 words, so it does not apply. The record covers the four-line document. Other cipher annotations supplied comparisons. The cipher groups of the separate recipe on f. 105r stay open as catalogue 3897.",
+  "notes": "The four-line judgment on f. 103v: 9 of 11 cipher words come out of the key with nothing supplied (0.818; 8 before 27 Dec 2026, when the third sign of line 2 was settled as y and da[s] became das). Holes: wec[gk] and philo[s]ophei. Under 95%; read only by the short-text floor (at most two holes in a text under 40 words). The Latin recipe on f. 105r is read in part, so the record is read in part. Other cipher annotations supplied comparisons.",
   "method_basis": "The first German words emerged from a substitution search on the transcribed cipher. Other inscriptions in the same volume checked and extended the mapping.",
   "contribution": [
    "transcription",
@@ -223,18 +229,18 @@
     "reading": "reading.txt",
     "translation": "translation.txt",
     "language": "de",
-    "state": "read in part",
-    "summary": "A reader judges the preceding alchemical work to be the true way of philosophy. Eight of the eleven words come out of the key; three carry supplied letters, so the note is read in part.",
+    "state": "read",
+    "summary": "A reader judges the preceding alchemical work to be the true way of philosophy. Nine of the eleven words come out of the key; two carry supplied letters, which the short-text floor allows.",
     "reading_review": {
      "grade": "A",
      "by": "Codex",
      "date": "2026-11-22",
      "note": "One continuous German sentence. The strict key leaves four signs open and the reading marks all four."
     },
-    "read_share": 0.727,
-    "floor_used": false,
+    "read_share": 0.818,
+    "floor_used": true,
     "cipher_words": 11,
-    "holes": 3
+    "holes": 2
    },
    {
     "doc": "hab_80_4_aug_8f_f105r",
@@ -261,14 +267,14 @@
     }
    }
   ],
-  "fraction_read": 0.923,
+  "fraction_read": 0.942,
   "fraction_read_method": "measured",
-  "fraction_read_source": "48 of 52 signs take a value from key.tsv (validation.tsv; the two descended 7-like signs and the last two signs of wec?? are open). By words, 8 of 11 cipher words are read with nothing supplied (0.727), which decides the class.",
+  "fraction_read_source": "49 of 52 signs of f. 103v take a value from key.tsv (the first sign of line 4 and the last two signs of wec?? are open; 48 of 52 before 27 Dec 2026). By words, 9 of 11 cipher words are read with nothing supplied (0.818).",
   "gaps": [
    {
-    "item": "the two descended 7-like signs J and j (s in da[s] and philo[s]ophei)",
+    "item": "the sign j (s in philo[s]ophei)",
     "blocker": "too-short",
-    "detail": "each occurs once in the four lines and no annotation read elsewhere in the volume gives either shape a value; s is supplied from the sense"
+    "detail": "occurs once in the four lines; two blind readers did not agree that it is the y (= s) of the other words; s is supplied from the sense"
    },
    {
     "item": "the last two signs of wec?? (F and E, read g and k)",
@@ -301,6 +307,13 @@
     "role": "transcription",
     "date": "2026-12-25",
     "note": "Full transcription and reading of the nine cipher groups on f. 105r with the key of this folder, with AI agents (PR #3801); seven of the words were already noted here"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-27",
+    "note": "second look at the open signs of f. 103v with AI agents: the third sign of line 2 is y, so da[s] is das (9 of 11 words); doubts on three places of f. 105r listed in NOTES.md",
+    "source": "targets/wolfenbuettel80/NOTES.md"
    }
   ]
  }
