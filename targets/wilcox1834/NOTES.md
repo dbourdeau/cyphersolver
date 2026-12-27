@@ -1,6 +1,6 @@
 # wilcox1834: Oliver Wilcox, whaleship Canton of New Bedford, 1834-1838, coded verse and private notes in his digit code
 
-Status: **read** (0.961 over the 389 words with a code digit; 0.966 by the repository measure). Key taken from sanford1822 (the same digit code) and confirmed by the keeper's own plain copy of the first verse. Found by our sweep of the New Bedford Whaling Museum logbooks on archive.org.
+Status: **read** (0.959 over the 389 words with a code digit; 0.963 by the repository measure). Key taken from sanford1822 (the same digit code) and confirmed by the keeper's own plain copy of the first verse. Found by our sweep of the New Bedford Whaling Museum logbooks on archive.org.
 
 ## The logbook
 
@@ -29,7 +29,7 @@ The first half of the voyage, the code holds love poems (perhaps copied, perhaps
 
 Blind second pass (26 Dec 2026): every coded line was re-read from the scan with the reading out of view, then compared with the first copy; 10 changes, listed under Transcription doubts.
 
-Third copy (26 Dec 2026, after the maintainers' review found a missed block and words that were not on the page): page feet and running heads were screened again on strips of every leaf (the margins between them only on the earlier contact sheets), and the coded passages copied again from the images without the earlier copy or the reading open, in the same working session. The two copies were compared by script. This copy again held guesses, and not every difference was looked at properly on the scan, so all coded lines of seven leaves (0065, 0066, 0103, 0128, 0164, 0191, 0226) were then checked sign by sign on full-resolution line crops; that recheck was not blind. Four lines were added (0066 opening line, 0103 first line, 0226 running head and foot block); `diff_pass3.tsv` lists the differences and decisions.
+Third copy (26 Dec 2026, after the maintainers' review found a missed block and words that were not on the page): page feet and running heads were screened again on strips of every leaf (the margins between them only on the earlier contact sheets), and the coded passages copied again from the images without the earlier copy or the reading open, in the same working session. The two copies were compared by script. This copy again held guesses, and not every difference was looked at properly on the scan, so all coded lines of seven leaves (0065, 0066, 0103, 0128, 0164, 0191, 0226) were then checked sign by sign on full-resolution line crops; that recheck was not blind. The remaining coded lines (0001, 0022, 0029) were looked at again on closer crops, which gave c22k for cheek on 0001. Four lines were added (0066 opening line, 0103 first line, 0226 running head and foot block); `diff_pass3.tsv` lists the differences and decisions.
 
 
 The lines inside the front cover were recognised as the Sanford code; that key read them at once, and Wilcox's plain copy below agrees sign for sign. Every leaf was then screened on contact sheets (eight leaves to a sheet), and each coded passage read at full resolution. `transcription.txt` gives only the coded words, one line per passage; `reading.md` the reading, with emendations in brackets; `decryption.txt` the key's own output.
@@ -43,6 +43,7 @@ The lines inside the front cover were recognised as the Sanford code; that key r
 - w0065 C3192 - read: c[e]ase, a slip (Will read 3); checked: image, decode.
 - w0103 p02d5d3c2 - read: [prejudice], the third sign is his looped d; 28v6 envy, d39pl162d displayed; checked: image, decode.
 - w0128a 18 f2w - read: an few, as written; checked: image, decode.
+- w0001 c22k - read: [cheek], the h left out; the plain copy below has cheek; checked: image, decode.
 - w0128b 189 - read: an[y], a slip (Will read 9); m172031l material; m10k & mark and; checked: image, decode.
 - w0164 10492 (twice) - read: arose; the first copy had 01th20 (rather); checked: image, decode.
 - w0164 48l6 - read: only; q597348 qustion, his spelling; his slips read b2g3838g [beginning], p0bb1l6 [probably], j5gm287 [judgment], p02d5d3c29 [prejudices], 02p029287173089 [representations], c0d37 [credit], w37h7 [without], m473v9 [motives], f507h2 [further]; checked: image, decode.
@@ -62,6 +63,6 @@ On 26 Dec 2026 William L. L. Williams V looked at five places on the images (not
 
 ## Statistical validation
 
-`docs/_validate.py` (26 Dec 2026, after the third copy), on `validation.tsv` (1723 units, the key's own output, & and &c and apostrophes left out; written by `mk_validation.py`), model en-modern: **pass**. Key -2.123 per letter; 200 random keys -8.041 (z = 8.9); shuffled refit best -4.576 (z = 97.7); the annealer from a random start reaches -2.132.
+`docs/_validate.py` (26 Dec 2026, after the third copy), on `validation.tsv` (1722 units, the key's own output, & and &c and apostrophes left out; written by `mk_validation.py`), model en-modern: **pass**. Key -2.130 per letter; 200 random keys -8.042 (z = 8.9); shuffled refit best -4.447 (z = 51.2); the annealer from a random start reaches -2.150.
 
-`docs/_replay.py`: 429 cipher words, 414 exact, 14 marked, 1 unread, none unmarked.
+`docs/_replay.py`: 429 cipher words, 413 exact, 15 marked, 1 unread, none unmarked.

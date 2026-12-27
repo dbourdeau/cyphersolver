@@ -24,7 +24,7 @@
     "source": "Only the two-line verse inside the front cover (leaf 0001) is also written out in plain letters, under the code, by the keeper. No key in the volume."
    },
    "length": {
-    "tokens": 1768,
+    "tokens": 1767,
     "distinct": 38,
     "unit": "mixed",
     "measured": true,
@@ -123,7 +123,7 @@
     "statistical test",
     "language-model scoring"
    ],
-   "what": "docs/_validate.py: 1723 units, en-modern: reading -2.123; random keys -8.041 (z 8.9); shuffled refit best -4.576 (z 97.7); annealer -2.132. Verdict: pass.",
+   "what": "docs/_validate.py: 1722 units, en-modern: reading -2.130; random keys -8.042 (z 8.9); shuffled refit best -4.447 (z 51.2); annealer -2.150. Verdict: pass.",
    "result": "worked"
   }
  ],
@@ -132,29 +132,29 @@
    "date": "2026-12-26",
    "model": "en-modern",
    "file": "validation.tsv",
-   "tokens": 1723,
+   "tokens": 1722,
    "types": 35,
-   "tokens_per_type": 49.23,
-   "score": -2.123,
+   "tokens_per_type": 49.2,
+   "score": -2.13,
    "nulls": {
     "random keys": {
      "n": 200,
-     "mean": -8.041,
+     "mean": -8.042,
      "sd": 0.666,
-     "max": -6.338,
+     "max": -6.34,
      "z": 8.9,
      "p": 0.005
     },
     "shuffled refit": {
      "n": 6,
-     "mean": -4.612,
-     "sd": 0.025,
-     "max": -4.576,
-     "z": 97.7,
+     "mean": -4.507,
+     "sd": 0.046,
+     "max": -4.447,
+     "z": 51.2,
      "p": 0.1429
     }
    },
-   "power": -2.132,
+   "power": -2.15,
    "verdict": "pass",
    "notes": "key output, corrections not used; plain letters carry themselves; & and &c and apostrophes left out"
   },
@@ -166,10 +166,10 @@
    "transcription"
   ],
   "key_evidence": "One fixed value per digit reads all ten passages as English; the keeper's own plain copy of the front-cover verse agrees sign for sign; the same key reads Sanford's Phoenix journal; _validate.py pass.",
-  "fraction_read": 0.961,
+  "fraction_read": 0.959,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Over the 389 cipher words that hold a code digit, 15 are marked or unread: 0.961. research/reading_audit/v10_relabel.py on reading.md: 420 words, 15 holes, 0.966. docs/_replay.py: 429 cipher words, 414 exact, 14 marked, 1 unread, none unmarked.",
+  "fraction_read_source": "Over the 389 cipher words that hold a code digit, 16 are marked or unread: 0.959. research/reading_audit/v10_relabel.py on reading.md: 419 words, 16 holes, 0.963. docs/_replay.py: 429 cipher words, 413 exact, 15 marked, 1 unread, none unmarked.",
   "verification": [
    "historical consistency",
    "statistical test"
@@ -203,16 +203,16 @@
     "state": "read",
     "language": "en",
     "cipher_markup": "**",
-    "cipher_words": 420,
-    "holes": 15,
-    "read_share": 0.966,
+    "cipher_words": 419,
+    "holes": 16,
+    "read_share": 0.963,
     "summary": "Oliver Wilcox's private pages in the Canton's log. Outbound (1834-35) he coded love verse: 'Peace to thy heart though another's it be', a poem signed Love, and 'Cease then my fond heart'. From 1836 he coded grudges: words 'of rather a malignant nature' saying he had been 'of no material service on board', a 'scene of discord' blamed on 'pre-existing prejudices... formed against me', and a boatsteerer (Reminton) who treated him 'in a very rascally manner', each 'to remember in days to come'. The last, near home in April 1838, says the storm long brewing 'busted this day in all its magesty: but no fear, stiff upper lip, for right is right and wrong is wrong', and asks himself to 'mark and bare in remembrance the scenes of difficultys and trubles which as ails me now'.",
     "reading_review": {
      "grade": "A",
      "by": "Anthropic Claude Opus 5.5, the contributor's model; not a person",
      "reader_kind": "model",
      "date": "2026-12-26",
-     "note": "Connected English; fourteen emendations (dropped or slipped signs), his spellings kept; one word unread."
+     "note": "Connected English; fifteen emendations (dropped or slipped signs), his spellings kept; one word unread."
     }
    }
   ],

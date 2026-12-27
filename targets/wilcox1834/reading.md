@@ -2,7 +2,7 @@
 
 ## w0001
 
-**peace to thy heart though another's it be and health to thy cheek though it bloom not for me**
+**peace to thy heart though another's it be and health to thy [cheek] though it bloom not for me**
 
 ## w0022
 
