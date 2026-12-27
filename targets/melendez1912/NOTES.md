@@ -40,6 +40,10 @@ python targets/melendez1912/controls.py
 python docs/_validate.py melendez1912
 ```
 
+## Second copy (issue #4463, 27 December 2026)
+
+Claude agents for Brice Dudout copied all nine runs from the recto before they opened the key. 137 of 137 numbers agree with our transcription, and [the key](key.tsv) gives the same words. The copy has 3 and 4 as two numbers at the start, the 8 of *esos* and the last 47 of *ramires*, so it supports these three readings under Transcription doubts. The spelling [?Ramírez] stays a hole, and the count stays 23 of 24. That order is their own statement; the time-stamp is not from outside. One model, one pass. No person looked at the image. The faint 68 and 84 on the key sheet were not part of this check.
+
 ## Remaining gaps
 
 - Last surname in run 3 - blocker: too-short. It occurs once. Neither the signature nor the related report fixes the spelling of this name. The output stays ramires and its normalization counts as a hole.

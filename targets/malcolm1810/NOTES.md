@@ -20,9 +20,9 @@ Files: `transcription_farrow.txt` (figures and dots), `key.tsv`, `decode.py`, `d
 
 Joshua Farrow, with Claude, tested the table on five more letters of the bundle IOR/L/PS/9/67.
 
-**67/74, 22 May 1810, images 1 to 3.** Ninety-one words in figures have no clerk's words over them. Files: `transcription_67-74.txt`, `decryption_67-74.txt`, `reading_67-74.md`. The table gives 84 of the 91 (92%) letter for letter. Six have one wrong figure, one has a smudged figure; the sense gives the word. Malcolm reports how his man Jukes was received at Teheran, and that a Persian minister complained of the temper and conduct of Sir Harford Jones. The passage is not counted in the figures of this folder, which are those of 67/88. A folder of its own can follow when the copy of the whole letter is here.
+**67/74, 22 May 1810, images 1 to 3.** Ninety-one words in figures have no clerk's words over them. Files: `transcription_67-74.txt`, `decryption_67-74.txt`, `reading_67-74.md`. The table gives 84 of the 91 (92%) letter for letter. Six have one wrong figure, one has a smudged figure; the sense gives the word. Malcolm reports how his man Jukes was received at Teheran, and that a Persian minister complained of the temper and conduct of Sir Harford Jones. The passage is not counted in the figures of this folder, which are those of 67/88.
 
-**Letters with the clerk's words (contributor's counts; the copies were not sent).**
+**Letters with the clerk's words (contributor's counts).** The copies came on 27 December 2026 and are in [`sister_letters/`](sister_letters/README.md), with a script that repeats the comparison: 1,452 of 1,646 words equal, 1,572 (95.5%) with single doubles and short forms. The small difference comes from the code words and the cutting of words. All four letters were deciphered by a clerk in 1810, so they have no folder of their own.
 
 | letter | words compared | equal | a double written once | short form | other |
 |---|---|---|---|---|---|
@@ -35,12 +35,12 @@ Joshua Farrow, with Claude, tested the table on five more letters of the bundle 
 That is 88.8% equal, and 96.1% with single doubles and short forms. The best of 200 shuffled tables gives 2.9%.
 
 - No value of the table changes. 38 = q now also stands under the clerk's word "consequence" (67/90, image 5).
-- New code words from 67/89: 3480 = Company, 4965 = India (once), 4990 = Indian.
+- New code words from 67/89: 3480 = Company, 4965 = India (once), 4990 = Indian; in 67/92 it is India.
 - In 67/90 all 21 dotted figures stand on a letter that is double in the word.
-- 67/41 (16 June 1800) has single words in the same figures: 16 of 19 agree with the table. This supports `../malcolm1800`.
-- 67/71 is probably the clear copy of 67/92; not compared.
+- 67/41 (16 June 1800) has single words in the same figures: 16 of 19 agree with the table. This supports `../malcolm1800`, where the whole letter now is (`transcription_67-41.txt`).
+- 67/71 is the clear copy of 67/92 (contributor, 27 Dec 2026: all 1,133 words agree). On image 4 the contributor now reads 4087, England, where the clerk and 67/71 have "King of Persia".
 
-**Checked at review (AI agent for the maintainers).** `decode.py` gives the contributor's text of 67/74 line by line (43 lines, 602 figures). The sums of the table above are right. Not checked: the images and the copies of 67/74 (from image 3), 67/89, 67/90, 67/92 and 67/41.
+**Checked at review (AI agent for the maintainers).** `decode.py` gives the contributor's text of 67/74 line by line (43 lines, 602 figures). The sums of the table above are right. Not checked: the images. The copies of 67/74, 67/89, 67/90, 67/92 and 67/41 were decoded and counted again on 27 December 2026.
 
 ## Document
 
@@ -136,7 +136,7 @@ Both readers transcribed without decoding, and their files are unchanged; the la
 
 ## Open avenues
 
-- IOR/L/PS/9/67/74 (from image 3), /89, /90 and /92: copied by the contributor, with the clerk's words; the copies are not in this folder yet. In the passage of 67/74 without the clerk's words seven of 91 words rest on the sense; no clear copy is known.
+- In the passage of 67/74 without the clerk's words seven of 91 words rest on the sense; no clear copy is known.
 - IOR/L/PS/9/67/2 (copies of Malcolm's letters, 1810-11): not opened.
 
 ## Escalation
@@ -154,4 +154,4 @@ Key of Morier 1808: `targets/morier1808` (Brice Dudout's folder, PR #705 and wri
 
 Reading to the end, corrected key, dots and clear copy: Joshua Farrow (warrofua) with Claude, issue #4218, 26 Dec 2026, CC BY 4.0. Rule of the blind digits: Jacob Houtrouw, issue #3659.
 
-Passage of 67/74, three code words and the tests on the sister letters: Joshua Farrow with Claude, issue #4258, 26 Dec 2026, CC BY 4.0.
+Passage of 67/74, three code words and the tests on the sister letters: Joshua Farrow with Claude, issue #4258, 26 and 27 Dec 2026, CC BY 4.0.

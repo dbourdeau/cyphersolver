@@ -1,7 +1,8 @@
 # Aaron Vail to the Secretary of State, Madrid, 1841: Spain's secret promise to pay out of Cuba's treasury
 
 Status: read in part (859 of 884 cipher words from the State Department code sheet, 0.972; only No. 34 is under 95%). Not a first reading: a State Department
-clerk deciphered the five despatches in 1841 and wrote the words above the numbers.
+clerk deciphered the five despatches in 1841 and wrote the words above the numbers, and W. R. Manning printed Nos. 21 and 34
+decoded in 1939 (found on 27 Dec 2026, after this reading; see "Who read it before").
 
 **Result.** Five despatches of the American chargé d'affaires in Madrid carry 1,384 groups of the State Department code in
 which 1385 = the (Weber's WE028). The sheet transcribed in `../morris1813/beling/key/` is used unchanged. They tell how
@@ -69,10 +70,24 @@ No. 34 alone is under the read bar: 3 holes in 39 words. The numbers and dates o
 - **The State Department, 1841.** A clerk, not named, wrote the words above the numbers of all five despatches. The dockets
   of Nos. 17, 21 and 33 send them to "Mr. Markoe". Francis Markoe was a clerk in the diplomatic bureau, so he may be the
   decipherer; nothing on the pages says so.
-- **In print:** no print of the coded text was found. *Foreign Relations* 1907 tells the outcome. House Ex. Doc. 121, 32nd
-  Congress, 1st session (1852), *Island of Cuba*, names Vail's confidential despatch No. 10 of January 1841 on another
-  subject and has none of these. Not seen: W. R. Manning, *Diplomatic Correspondence of the United States: Inter-American
-  Affairs, 1831-1860*, vol. XI (Spain, 1939), which may print some of them; no open scan was found.
+- **In print: W. R. Manning, 1939.** *Diplomatic Correspondence of the United States: Inter-American Affairs, 1831-1860*,
+  vol. XI, *Spain* (Washington, 1939), prints three of these documents with the coded parts decoded, in small capitals:
+  doc. 5249, Ferrer's note of 3 April 1841 as enclosed in No. 21 (p. 316-317); doc. 5250, No. 21 (p. 317); and doc. 5253,
+  an extract of No. 34 (p. 320-321). His footnotes say these portions "were received by the Department in code". Nos. 17,
+  33 and 43 are not printed. Read on 27 Dec 2026 on HathiTrust
+  ([osu.32435028060382](https://babel.hathitrust.org/cgi/pt?id=osu.32435028060382&seq=366), full view), after this
+  reading was finished and merged (PR 3764); it was not used for it.
+  - Manning fills all eleven holes of Nos. 21 and 34 with the words this reading put in brackets: *few*, *which*, *with*,
+    *serious*, *opposed*, *until*, *hasten* (the second time), *that*, *preservation*, *of*, *of*.
+  - Where the code differs from the clerk's words, Manning has the clerk's words each time: the five places in the table
+    below (*I have to announce*, *the 2nd of November*, *acceptable*, *punctually and annually*, *domestic arrangements*)
+    and *dollars* twice. So he printed the Department's decipherment, not a fresh one. The frames were looked at again
+    for these places on 27 Dec 2026, and the code stands in each.
+  - On the date, Manning's own footnote says the Spanish text of Ferrer's note (enclosed with Vail's No. 22, 6 April 1841)
+    refers to a note of 22 November 1840, that no note of 2 November was found, and that "the error could have been made
+    in translating, coding or decoding". The code has 22, as the Spanish does.
+- *Foreign Relations* 1907 tells the outcome. House Ex. Doc. 121, 32nd Congress, 1st session (1852), *Island of Cuba*,
+  names Vail's confidential despatch No. 10 of January 1841 on another subject and has none of these.
 - The clerk's words were seen while the groups were transcribed, so this is a reading with a period decipherment beside it.
   The count below takes only what the code sheet gives.
 
@@ -85,11 +100,15 @@ No. 34 alone is under the read bar: 3 holes in 39 words. The numbers and dates o
 | No. 17, 0121 right, lines 10-11 | *the concluded ? interest* | 111 *conclude* with the plural mark, then *interest* with the past mark: *the parties interested* (1110 is *part*) |
 | No. 17, 0122 line 4 | recommended | no past mark: *recommend* |
 | No. 17, 0122 line 11 | order | *orders* |
-| No. 21, 0136 line 1 | I have to announce | 1255 545 *hast-en*: *I hasten to announce* |
-| No. 21, 0137 right, line 7 | the 2nd of November | 953 953, two figures 2: the 22nd, the date Vail gives in clear on 6 April (frame 0141) |
-| No. 21, 0137 right, line 14 | acceptable | *accept* with the past mark: *accepted* |
+| No. 21, 0136 line 1 | I have to announce | 1255 545 *hast-en*: *I hasten to announce* (*have* is 1259, written two lines below) |
+| No. 21, 0137 right, line 7 | the 2nd of November | 953 953, two figures 2: the 22nd, the date Vail gives in clear on 6 April (frame 0141) and the date in the Spanish text of the note |
+| No. 21, 0137 right, line 14 | acceptable | *accept* with the past mark: *accepted* (*able* is 1503; there is no third group) |
 | No. 21, 0138 left, lines 4-5 | domestic arrangements | 545 1202 1205 637 *en-ga-ge-ment*, plural: *engagements* |
+| No. 21, 0138 left, line 11 | punctually and annually | no group for *and* (668): between *punctually* and *annually* a word in clear, probably *and*, is struck through on the line of figures. The reading leaves it out: *punctually annually* |
+| No. 21, 0138 left, line 11 and 0138 right, line 4 | dollars | 794 with no plural mark, both times: *dollar* (No. 17 has 794 with the mark) |
 | No. 21, 0138 right, line 7 | coupons | 1061 1148 417 *cu-po-ne*, plural: Spanish *cupones* |
+
+W. R. Manning's print of 1939 has the clerk's words in all of these places of No. 21 (see "Who read it before").
 
 The clerk's *instructed* also settles a faint value: group 24 is `stru[c/t?]` in the key file, and here 1426.24 with the past
 mark is *instructed*, so 24 = *struct*. The key file is not changed.
@@ -126,7 +145,7 @@ mark is *instructed*, so 24 = *struct*. The key file is not changed.
 
 ## Remaining gaps
 The figures of these 25 words are clear, apart from the two named, and the fault is the writer's. The leaf cannot settle them
-(the checker has no blocker type for a writer's error). The clerk supplies all but three. What would settle those: Vail's
+(the checker has no blocker type for a writer's error). The clerk supplies all but three (all in No. 17), and Manning's print gives the clerk's words for the eleven in Nos. 21 and 34. What would settle those three: Vail's
 retained copy in the legation records, or the record copy, if one survives.
 - `1140-1424-699` (*interimat*?), `1662-744` (*current*?), `111` with the plural mark (*parties*?), No. 17 - blocker: illegible; writer's errors that the clerk could not read either
 - `????` in *inscriptions*, No. 17 (0120 line 6), and the first figure of `?93` in *allowance*, No. 17 (0121 right, line 5) - blocker: illegible; blots. The volume at the National Archives might show the figures
@@ -139,7 +158,7 @@ retained copy in the legation records, or the record copy, if one survives.
 - [x] siblings: machine text of the roll searched for number groups; the pages found are these. That text is rough, so a short group elsewhere could be missed
 - [x] clear-pages: the clerk's words are above the numbers throughout
 - [x] known-keys: the WE028 sheet (morris1813/beling/key) gives every group read except 1662, which is not a number of the sheet
-- [x] print: Foreign Relations 1907 and House Ex. Doc. 121 (1852) read; web searches; Manning vol. XI not seen
+- [x] print: Foreign Relations 1907 and House Ex. Doc. 121 (1852) read; web searches; Manning vol. XI (1939) read on 27 Dec 2026 after the reading: it prints Nos. 21 and 34 decoded, from the clerk's decipherment, and fills their holes as this reading does
 - [n/a] key-rebuild: the period sheet is used unchanged
 - [x] retry: every word that is not a plain hit looked at again on the enlarged image
 
@@ -149,6 +168,7 @@ retained copy in the legation records, or the record copy, if one survives.
 - 649 (0136 right, line 2, *termination*) - read: 649; checked: image, decode, transcription (first read 644; the last figure has a tail below the line, which his 4 never has)
 - 1433 (0136 right, line 8, *translation*) - read: 1433; checked: image, decode, transcription (a stroke of the clerk's crosses it; 1433 is clear in the same word on 0137)
 - 736 (0222 line 1) - read: 736; checked: image, decode, transcription (739 corrected by the writer to 736)
+- 1507 (0137 right, line 14, *accepted*) - read: 1507; checked: image, decode, transcription (the third figure is narrow on this image and 1517 is possible; 1517 is *affair*, which makes no sense before 1020 *cept*, and 1507 *ac* also begins *accrued* on line 9)
 - 1535 (0121 right, line 17, *financial*) - read: 1535; checked: image, decode, transcription (written over)
 
 ## Related

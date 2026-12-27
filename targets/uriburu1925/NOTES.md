@@ -69,6 +69,10 @@ An agent of the same model transcribed every page of the eleven letters again fr
 - `LAEGLW` (DCXXI.12.1194.1, image 2) - read: LAEGLW = almzan, for Almazan; checked: image, decode, gloss; 3rd letter a rounded E; slip: the cipher L (= plain A) between M and Z omitted; ALMAZAN = LAELGLW
 - `PBMUAL` (DCXXI.12.1194.1, image 2) - read: PBMUAL = puebla, for Puebla; checked: image, decode, gloss; last letter L blotted
 
+## Second copy (issue #4465, 27 December 2026)
+
+Claude agents for Brice Dudout copied the cipher words of 1093.1 (page 1) and 1100.2 (pages 1 and 2) from the scans before they opened the key: MWASWXRMO twice and ILWTB three times. 5 of 5 words agree with our transcription and give *en Londres* and *Cantú*. That order is their own statement; the time-stamp is not from outside. One model, one pass. No person looked at the images. The other nine letters, with 45 of the 50 words and all the slips, were not part of this check.
+
 ## Remaining gaps
 - 8 words with a slip of the writer (1157.1, 1190.1, 1194.1) - blocker: no-key-material; The letters are clear on the sheet but wrong (a letter left out, one too many, or a wrong letter); the gloss or the sense gives the word.
 

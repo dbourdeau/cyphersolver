@@ -103,7 +103,8 @@
       ],
       "what": "Write-up escalation (section 0a): 11036 (the other letter to Salvatori, pp. 21-22) opened on the page images: its groups need line I of at least 38 letters and line II of at least 46, and lines VIII-IX, so the Foscolo key one verse a line (verses of 24-31 letters) does not fit it; left out, blocker no-key-material.",
       "result": "failed"
-    }
+    },
+    {"date": "2026-12-27", "kind": "verification", "technique": ["key matching"], "what": "Second copy of groups 1 to 7 from the page image of vol. LXXXIX p. 40 by Claude agents for Brice Dudout (issue #4469): all 41 numbers and the Roman numerals agree, the misprint VLL. included, and key.tsv gives the same output. Lines 1 to 7 of key.tsv agree with the verses quoted in it. The agents had seen a few lines of this profile before, not key.tsv. Groups 8 to 19 were not checked.", "result": "worked"}
   ],
   "outcome": {
     "validation": {
@@ -131,6 +132,14 @@
         "date": "2026-12-17",
         "note": "William L. L. Williams V, with Google Gemini (key texts) and Anthropic Claude (transcription, sweep, checks).",
         "source": "https://github.com/dbourdeau/cyphersolver/pull/2626"
+      },
+      {
+        "who": "dudout",
+        "role": "verification",
+        "date": "2026-12-27",
+        "covers": "groups 1 to 7",
+        "note": "Groups 1 to 7 copied from the printed page, with Claude agents: all numbers and the key output agree, VLL. included; lines 1 to 7 of the key agree with the verses; no person looked at the image (issue #4469)",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/4469"
       }
     ],
     "contribution": [

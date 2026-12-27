@@ -1,0 +1,250 @@
+{
+ "schema_version": 1,
+ "target": "dioikitikon1922",
+ "title": "Greek Ministry of the Interior code, key \"Διοικητικόν 1922\": two telegrams on postal officials at Soufli and Kozani, January and March 1922, read from the offices' own clear texts; page labels of the key rebuilt",
+ "documents": [
+  {
+   "id": "E17-166",
+   "read": "read",
+   "shelfmark": "Philatelic and Postal Museum, Athens, Historical Archive, Ε17-166 (object 43994)",
+   "date": "20 January 1922 (Julian)",
+   "year": 1922,
+   "country": "Greece",
+   "route": "Athens -> Adrianople",
+   "places": {
+    "from": "Athens",
+    "to": "Adrianople"
+   },
+   "language": "Greek",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The office's own draft, E17-164 (object 43992), found by OrjanLax345 (issue #3479)"
+   },
+   "length": {
+    "tokens": 20,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/E17-166.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Museum repository images (700 px)",
+    "image_quality": "fair",
+    "notes": "First copied by OrjanLax345; checked on the image."
+   }
+  },
+  {
+   "id": "E19-84",
+   "read": "read",
+   "shelfmark": "Philatelic and Postal Museum, Athens, Historical Archive, Ε19-84 (object 45306)",
+   "date": "22 March 1922",
+   "year": 1922,
+   "country": "Greece",
+   "route": "Kozani -> Athens",
+   "places": {
+    "from": "Kozani",
+    "to": "Athens"
+   },
+   "language": "Greek",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The text written out in clear, E19-86 (object 45308)"
+   },
+   "length": {
+    "tokens": 37,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/E19-84.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Museum repository images (700 px)",
+    "image_quality": "fair",
+    "notes": "Copied once from the images, before any group was looked up."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Dictionary code: two-digit page label and two-digit printed row, a fifth digit for case, separate groups for the form of a verb; same book and rows as the key of 1925 (dioikitikon1925), other page labels.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 10,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The office's clear draft (E17-164) and a clear copy (E19-86) in the same museum files.",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "sibling key",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout set the task and the rules. AI agents did the search, the copies, the tests and the writing. No person has checked them. The draft E17-164 was known before the attempt; the clear copy of E19-84 was found during it, after most of its words had come from the code.",
+  "models": [
+   "Claude Opus 5.6"
+  ],
+  "tools": [
+   "decode.py"
+  ],
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "plaintext matching"
+   ],
+   "what": "PLAN1: the words of the draft E17-164 set against the rows of the 1925 key. 3 of 8 on the same row; the mark written first (4 hits, 60%) was not met.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "key from source",
+   "what": "PLAN2: four words of the draft looked up in the 1937 printing with the page offsets of 1925; three on the predicted row exactly, the fourth three rows off.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "prediction",
+   "what": "PLAN3: four words of E19-84 guessed from the clear words, then looked up on pages not yet opened; three within one row, the fourth two rows off.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "The reading of E19-84 was frozen, then the clear copy E19-86 opened: it agrees with the 27 words given and supplies the given name. The museum's summary of E19-86 had been seen before the freeze.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "partial",
+  "method": "read from existing decipherment",
+  "method_basis": "Both telegrams survive in clear in the same files. The key was rebuilt from them, from the rows of the 1925 key and from the 1937 printing of the dictionary.",
+  "key_evidence": "24 of 41 groups have a row to compare; 22 are exact, against 7 at best in 100,000 shuffles (decode.py). The other 17 rest on the clear texts.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": [
+   "contemporary decipherment",
+   "key confirms"
+  ],
+  "first_break": false,
+  "key_file": "key/entries.tsv",
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading/: 39 of 39 cipher words (11 and 28).",
+  "validation": {
+   "date": "2026-12-27",
+   "verdict": "not applicable",
+   "notes": "A dictionary code whose groups occur once or twice; the key is tested by the printed rows (decode.py)."
+  },
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "Page labels of 1922, copy of E19-84, link between E19-84 and its clear copy E19-86; with Claude agents.",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "johansson",
+    "role": "identification",
+    "note": "Found the clear draft E17-164 and dated E17-166 (issue #3479); first copy of its groups.",
+    "date": "2026-12-24"
+   },
+   {
+    "who": "ajbeling",
+    "role": "key or decipherment used",
+    "note": "Rows, dictionary and form signs of the code (dioikitikon1925).",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "The office's clear draft E17-164 and the clear copy E19-86."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "E17-166",
+    "label": "20 January 1922, P. Tsaldaris to the Governorate-General of Thrace",
+    "transcription": "transcriptions/E17-166.txt",
+    "decryption": "decryption/E17-166.txt",
+    "state": "read",
+    "language": "Greek",
+    "reading": "reading/E17-166.txt",
+    "translation": "translation/E17-166.txt",
+    "summary": "The Minister of Communications has the head of the Soufli office, N. Kontos, replaced at once and put at the ministry's disposal, after a confidential paper of the Ministry of War.",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 11,
+    "holes": 0,
+    "read_share": 1.0,
+    "contemporary": "transcriptions/clear_E17-164.txt",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4467 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "One complete order in Greek from end to end; it agrees word for word with the draft in clear (E17-164), except ἡμῶν for μας. No hole in the 11 cipher words."
+    }
+   },
+   {
+    "doc": "E19-84",
+    "label": "22 March 1922, Zacharitsas (Kozani) to the Ministry of Communications",
+    "transcription": "transcriptions/E19-84.txt",
+    "decryption": "decryption/E19-84.txt",
+    "state": "read",
+    "language": "Greek",
+    "reading": "reading/E19-84.txt",
+    "translation": "translation/E19-84.txt",
+    "summary": "The acting Governor-General at Kozani asks which of two officials of the same rank, Sfikas or Kamvasinos, is to direct the posts and telegraphs of Western Macedonia until the definitive director arrives.",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 28,
+    "holes": 0,
+    "read_share": 1.0,
+    "contemporary": "transcriptions/clear_E19-86.txt",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4467 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "Three complete sentences in Greek; they agree with the clear copy E19-86, whose page was looked at for this review (small image, mirrored from the back). No hole in the 28 cipher words."
+    }
+   }
+  ]
+ }
+}

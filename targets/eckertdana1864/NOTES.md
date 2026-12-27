@@ -223,6 +223,8 @@ and compared the ledger text with the volunteers' text.
 
 - **The book of autumn 1863.** Camargo = Lee, Smyrna = retreat, Coburg = Halleck (roll 83, frame 781); Torch and Tower = telegraph (frame 773); Sylvan = Surgeon, Agnew = Crittenden, Abbot = McCook
   (frame 591). They are in `work/key_nov1863.tsv`. None of them occurs in D01-D04, so no count changes. By the printed list Census, Sidney, Steuben, Aurora and Aragon should be their partners; no text proves it.
+  On 27 Dec 2026 the contributor added Austria = Burnside, Optic = Colonel and Oyster = Brigadier, from Burnside's telegram to Stanton of 19 October 1863 (roll 111, frame 416, seen by the maintainers' AI agent): the operator's note under item 8409 speaks of it.
+  Optic could also be Captain, Sanders's rank in the regular army; the telegram calls him Colonel twice.
 - **A correction.** `work/nov1863_book_elsewhere.tsv` listed three telegrams to Albany of 27, 29 and 31 May 1863 (pointers 8260, 8263 and 9461) under this book, with Secretary of War and Halleck. Stanton's drafts of the last two
   (roll 82, frames 508 and 516) are addressed to William H. Seward and signed by Stanton. So Claudius and Clarence are Seward there and Coburg and Cognac Stanton: **another book**, filled in differently.
   Its sixteen values are in `work/key_may1863.tsv`; Sulphur ("rebel") is by the sense only. Which book it was is not known.

@@ -1,6 +1,6 @@
 # santacruz1630/aytona1629: Philip IV to the Marquis of Aytona, Madrid, 26 July 1629, two letters in key A (catalogue 11985)
 
-Status: in progress. Letter 2 is read (145 of 147 words) with its decipherment of the time; letter 1 is decoded with the known key, 144 of 210 words, in fragments. Letter 1 has workable gaps.
+Status: in progress. Letter 2 is read (145 of 147 words) with its decipherment of the time; letter 1 is decoded with the known key, 147 of 210 words, in fragments. Letter 1 has workable gaps.
 
 Contributed by coforfe (Carlos Ortega), issue #4441, CC BY 4.0; scripts of the contributor under MIT:
 https://github.com/coforfe/cartas-aytona-1629. The key is K6A of the parent folder (Brice Dudout).
@@ -33,15 +33,16 @@ X = *f* and T (theta) = *p* are other signs than Q, X and T of K6A. `decode.py` 
 
 ## Transcription doubts
 
-- G stands for several shapes. It fits r in *inferior*, *menester* and part of *em-* in *embiaua*, *embie*. Not settled.
+- Second look at the image by the contributor (27 December 2026): `51` is SL (= c) in v02 and v05, `180` is 188 (= gente), v06 ends in 73 (= ri), v07 has `ed` and a 3 with a tail (ʒ), which fits r in *inferior*. New sure words: *gente*, *plaças*, *inferior*. 23 groups have no value (28 in the first copy by the contributor's count, 27 by `decode.py`).
+- G is now only the g with a loop (r4, v02, v17, v24 and letter 2). No sure value.
 - Groups with "?" are the contributor's doubts. The signs were not compared with the images in the review (the library
   refused the request).
 - Letter 2 after *Cesarea*: the cipher has "ia sus p‹rud› mi tia os lo ‹Jol›re", which the decipherment leaves out.
 
 ## Remaining gaps
 
-- Letter 1, groups without a value (201, 130, glo, 180, M, 7, 51, N, 54, 15, bur, bor, fic, fex, 152 and others) - blocker: workable; some are probably misread signs, others names. 152 is read *Alemania* in the parent folder.
-- Letter 1, sign G - blocker: workable; the shapes must be separated on the image.
+- Letter 1, groups without a value (201, 130, glo, M, 7, N, 54, 15, bur, bor, fic, fex, 152 and others) - blocker: workable; some are probably misread signs, others names. 152 is read *Alemania* in the parent folder.
+- Letter 1, sign G - blocker: workable; the shape of v07 is now apart (= r); the g with a loop has no sure value.
 - Letter 2, two groups (T rud, Jol) - blocker: open-codes.
 
 ## Escalation
@@ -50,4 +51,5 @@ X = *f* and T (theta) = *p* are other signs than Q, X and T of K6A. `decode.py` 
 - [x] known-keys: K6A reads both letters.
 - [ ] clear-pages: the clear parts of letter 1 are summarised, not copied in full.
 - [ ] print: no printed copy found by the contributor; no full search of the correspondence of Aytona.
-- [ ] retry: a second copy of letter 1 from the image, with the shapes of G, Q, T and o kept apart.
+- [x] retry: the doubtful groups of letter 1 looked at again on the image (contributor, 27 December 2026).
+- [ ] retry: a full second copy of letter 1 by another reader, with the shapes of Q, T and o kept apart.

@@ -1,19 +1,23 @@
-# English translation
+# English translation (27 Dec 2026)
 
-By the contributor, with the same holes.
+Made for the maintainers by an AI model from `reading.md`, with the same holes. No person has checked it.
 
-## 1. F. 235r, lines 1-4 (after the clear "en que ha de pasar a Cales"; the clear text goes on "Dios le pase allá con bien")
+## 1. F. 235r, lines 1-4
 
-with the small [66]sa, he can [60] himself of the malice, and this [65~] and of the insolence d[xi]os san de ses and if they have not been [?seen], pesa[ba] [?q]e[ba]les.
+[...] with the little security that he can [_60_] himself of from the malice of [?these people] and from the insolence of the [?Dutch], and that no small [?signs] have been seen.
 
-## 2. F. 235r, line 5, to f. 236r, line 5 (the clear text goes on "Digo esto, señor, así de paso")
+## 2. F. 235r, line 5, to f. 236r, line 5
 
-[?that] [xas] fu[139] less irritated than he goes, I believe, if he were to unburden his conscience in painting these things, which are, and in asking for vengeance s a [79] so barbarous and so unworthy he considers himself; offended even [?the] greatest [135]s, for he may [?wish] it ne [?know] of the incognito; and it is a thing one marvels at to see the [?liberty] of the pens with which they dare to use so [?high], now offend[139] [?that] greater [275]d[xi]. I, trusting in the [fle]s sa, nor until now have they concluded, nor perchance will they conclu[cal]de, and in e[ax]ros as subsidies, se with all, [?qu] es a rentes, not with what has been given. This, if they call clergy, does not reach two mi[ll]ions, not a half, and [145]s [108:]dos, now [253][60]brar thing and [hol] this [tar] that we [xas] should be with the [?liberty] that [140]s se not su vies to pass over the [223] that their temerity has given us; and the ti[me] almost [?that] goes to him [xi] si a que [I]te a un tre[?mo]s equal in spirit, and [?they] not sa[t+][139][blo], I know [?that] he sees it over [yil:]s [xi] weight, and a[hun:]runa[71~]se eerto I confess myself better suited to be employed in [140:] [?that] [h] need, separa to [j]udge whether [pa] or not [par] [X+o] [139:], if in the e[?n]d [?to] it is to be [2] [?avoided], sa conviniénci[6"] no longer to wait [?for] it to suit [?the] [135]s, se to deceive them beforeha[nd], since [I]t[140]s [?that] we see them without [?them], without means to defend themselves, and not ta the [gos:] intention has been shown (the cipher gives mostrato), this [275] to de[38]arle e[226], before [78^] [?that] to [205:] [?liberty] is done to him against his natur[?al] incli[21] guir the most dangerous, and his [yul] no favourite [?ought] to encourage us to [da:]rene [?that] the offensive pusillanimity, and in [140]s the ingratitude and insolence
+Even if he were leaving less angry than he is, I believe he would unburden his conscience by painting these things as they are, and by asking revenge for a treatment so [?barbarous] and so unworthy that it has offended even the greatest enemies, as [...] about the incognito. And it is a wonder to see the [?freedom] of the pens with which they dare to [?fly] so high, and to offend the greatest [275] of the [...].
 
-## 3. F. 236r, lines 6-8 (after the clear "en una relación que envía el Marqués")
+[...] nor have they concluded until now, nor perhaps [?will they conclude], [...] subsidies, which with all [...], and with what these whom they call clergy have given, does not come to two and a half millions. [...] this year, since for us, even if we had the [?freedom] that they have, [...] should have to let slip the occasion that their rashness has given us, and the [...] of the one who [...] even between [228]s equal in courage and in [?strength]. God [forbid] that I should carry on my [?shoulders] the weight, and [...] a [?war], for I confess indeed that I am fitter to be employed in [140:], when it is needed, than to judge whether it is right or not [...].
 
-s lo I know, on this no other matters don [a]rancis [?Cot]tin[xi][?to]n told us a few days ago [9^].
+If in the [?end] [...] it is to be avoided [...], and rather to wait for when it suits the enemies than to [?deceive] them [...], when we see them without [?strength], without means to defend themselves. And [...] the [gos:] intention that this [275] has shown to leave him in peace, but rather [...] the [...] [?freedom] that is done to him against his natural [inclination] [...] the most dangerous, and his [yul] and favourite ought to encourage us [...] offensive faint-heartedness, and in them the ingratitude and the insolence.
 
-## 4. F. 236v, lines 1-5 (after the clear "tan ruin compañía como la mía"; the clear text goes on "a la verdad nunca han oído de mí lisonjas, sino verdades llanas")
+## 3. F. 236r, lines 6-8
 
-[?that] [60~:][204]uría and to speak to them in so different a language, my conversation not being s[74]esto to them, for they have published it and publish it.
+of what don Francis [?Cottington] told us a few days ago [?about] this and other matters.
+
+## 4. F. 236v, lines 1-5
+
+[...] and to speak to them in so different a language, and my conversation to be [_74_] to them, as they have published it and publish it.
