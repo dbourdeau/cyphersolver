@@ -1,6 +1,6 @@
 # litvinov1921no300: Maxim Litvinov to Viktor Kopp, Moscow to Berlin, 29 June 1921: SWET Radiogram Nr 300 transmitting verbatim the RCP(b) Politburo decree appointing Kopp Plenipotentiary Representative in Berlin over Yuri Lutovinov's objections (CAW-WBH I.301.8.660/3 pp. 61-62, catalogue 9051)
 
-Status: decoded, not read (under 45% of the words exact; strict cipher-word share `24 / 64 = 37.50%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 28-column SWET Order `030`; `215 / 267 = 80.5%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: decoded, not read (under 45% of the words exact; strict cipher-word share `24 / 64 = 37.50%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 28-column SWET Order `030`; `215 / 267 = 80.5%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

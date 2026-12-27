@@ -6,7 +6,7 @@
     {
       "id": "1675-03-27",
       "read": "read",
-      "shelfmark": "Nationaal Archief (The Hague), Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 385, scans 0154-0157 (complete letter on 0154R, 0155L, 0155R, 0156L, 0156R, 0157L; 0154L docket of 12 Feb; 0157R blank; docketed 27 March 1675 on 0158L); catalogue 4340",
+      "shelfmark": "Nationaal Archief (The Hague), Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 385, scans 0154-0157 (complete letter on 0154R, 0155L, 0155R, 0156L, 0156R, 0157L; 0154L docket of 13 Feb; 0157R blank; docketed 27 March 1675 on 0158L); catalogue 4340",
       "date": "1675-03-27",
       "year": 1675,
       "country": "Netherlands",
@@ -22,11 +22,11 @@
         "location": [
           "none"
         ],
-        "source": "Scans 0154R-0157L carry no contemporary decipherment, and no glossed duplicate exists in inv. 385.",
+        "source": "Scans 0154R-0157L carry no contemporary decipherment, and no glossed duplicate exists in inv. 385. The States General's register has the same letter in clear (NA 1.01.02 inv. 11673, scans 0186L-0187L), found on 24 Dec 2026 after the reading (issue #3784).",
         "partial": false
       },
       "length": {
-        "tokens": 1503,
+        "tokens": 1505,
         "distinct": 53,
         "unit": "code groups",
         "measured": true,
@@ -36,7 +36,7 @@
         "by": "llm from images",
         "source": "Nationaal Archief IIIF scans NL-HaNA_3.01.18_385_0154 through 0157 (2000 px high-resolution crops; CC0 1.0 Public Domain)",
         "image_quality": "good",
-        "notes": "89 numeric runs (1,503 code groups, 53 distinct) covering 100% of all six pages of the letter (0154R-0157L), with 3x zoomed image re-checks on all doubtful/slipped groups (VERIFY.md). No human has checked the scans."
+        "notes": "89 numeric runs (1,505 code groups, 53 distinct) covering 100% of all six pages of the letter (0154R-0157L), with 3x zoomed image re-checks on all doubtful/slipped groups (VERIFY.md). No human has checked the scans."
       }
     }
   ],
@@ -67,7 +67,7 @@
         "places",
         "common words"
       ],
-      "unread_groups": 2
+      "unread_groups": 0
     },
     "nulls": {
       "present": false
@@ -78,9 +78,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "where": "No contemporary decipherment on scans 0154R-0157L and no glossed duplicate in inv. 385; no printed edition found. Five of the 7 three-digit codes (255, 308, 366, 396, 397) are attested by contemporary glosses on sibling Paets letters in inv. 385.",
-      "found": "not found",
+      "exists": "in archive",
+      "where": "The States General's register of secret letters received in 1675 has the same letter in clear (Nationaal Archief 1.01.02 inv. 11673, scans 0186L-0187L). It was not known when the letter was read here. No contemporary decipherment on scans 0154R-0157L; no printed edition found. All seven three-digit codes are attested by contemporary glosses on sibling Paets letters in inv. 385.",
+      "found": "after reading",
       "used": false
     },
     "inputs": [
@@ -99,7 +99,7 @@
       "LLM vision and cryptanalysis sessions"
     ],
     "first_date": "2026-12-08",
-    "last_date": "2026-12-08"
+    "last_date": "2026-12-24"
   },
   "solution": [
     {
@@ -128,13 +128,22 @@
       "kind": "verification",
       "what": "Maintainer review, round 23: 248 cipher words, 3 holes (2 codes, 1 slip), 245 sure, 0.9879, recounted from the reading; the reading-audit counter gives 261 words read and 3 holes (261 of 264), 0.989. decode.py reproduces the decryption (89 runs, 1,503 groups, 53 distinct). The inv. 385 sweep rests on the contributor's record (archive not reachable from the review); the code values agree across the seven Paets folders. Read, method read with known key (A, B, C unchanged, five code values from sibling glosses). first_break removed and 'contemporary decipherment' taken off the verification list (no glossed copy). The retry line was missing and is added.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "verification",
+      "what": "Issue #3784 (Jacob Houtrouw with Claude Opus 5.6): a second copy from the scans, made and time-stamped before this folder's files were opened, then compared. Twelve places corrected in the figures; 278 (not 270) = den Grave van Monterey and 407 = hooghstgemelte from glosses on 0133R and 0138L; the register copy (1.01.02 inv. 11673) was opened after the copy was sealed. The PR review recomputed the decryption and looked at three places on the scans. 244 of 248 words: four slips of the writer, mended without a mark before, are now holes.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read",
     "key": "partial",
     "method": "read with known key",
-    "method_basis": "Paets's Alphabets A, B, and C (indicators 6, 3, 5) plus 5 contemporarily glossed sibling codes (255, 308, 366, 396, 397) decode 245 of 248 cipher words across all six pages (0.9879); 2 unglossed 3-digit codes (270, 407) and 1 single-letter slip (scho[o]n) remain holes.",
+    "method_basis": "Paets's Alphabets A, B, and C (indicators 6, 3, 5) plus seven contemporarily glossed sibling codes (255, 278, 308, 366, 396, 397, 407) decode 244 of 248 cipher words across all six pages (0.9839); four one-figure slips of the writer remain holes.",
     "contribution": [
       "key extended or corrected",
       "transcription"
@@ -151,6 +160,14 @@
         "note": "complete 6-page transcription of scans 0154R-0157L (89 runs, 1,503 tokens), application of Alphabets A/B/C and 5 sibling-glossed codes (including 366=Messina from 0158R), Dutch reading with italic cipher markup, and English translation",
         "date": "2026-12-08",
         "source": "https://github.com/minimumnz",
+        "published": false
+      },
+      {
+        "who": "houtrouw",
+        "role": "verification",
+        "note": "second copy made without sight of the folder, corrections, the values of 278 and 407 and the clear register copy (issue #3784), with Claude Opus 5.6",
+        "date": "2026-12-24",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/3784",
         "published": false
       },
       {
@@ -172,36 +189,36 @@
         "language": "nl",
         "state": "read",
         "cipher_markup": "*",
-        "summary": "Paets confronts Madrid's ministers over shifting the burden of the Franco-Dutch War onto the Dutch Republic while Spanish elites pay no war taxes; reports candid admissions by two senior figures that without a capable valido Spain will lose the Royal Netherlands; and reports Spain's acceptance of English mediation via Baron de Bergeyck in London.",
-        "read_share": 0.9879,
+        "summary": "Paets confronts Madrid's ministers over shifting the burden of the Franco-Dutch War onto the Dutch Republic while Spanish elites pay no war taxes; reports candid admissions by two senior figures, one of them the Count of Monterey, that without a capable valido Spain will lose the Royal Netherlands; and reports Spain's acceptance of English mediation via Baron de Bergeyck in London.",
+        "read_share": 0.9839,
         "cipher_words": 248,
-        "holes": 3,
-        "note": "Counted strictly over *italicized* cipher words in reading_1675-03-27.md (each *{code}* counts as 1 cipher word): 245 sure cipher words of 248 (0.9879). Three holes: 2 unglossed 3-digit codes ([270], [407]) + 1 single-letter slip (scho[o]n). Zero untranscribed pages.",
+        "holes": 4,
+        "note": "Counted over *italicized* cipher words in the reading (each *{code}* counts as 1 cipher word): 244 sure cipher words of 248 (0.9839). Four holes: one-figure slips of the writer (campag[n]e, m[a]jt, o[n]gelycce, stuyv[e]r).",
         "reading_review": {
           "grade": "A",
-          "by": "Claude (maintainer review, 8 Dec 2026)",
-          "date": "2026-12-08",
+          "by": "PR review of #3784 (AI agent, for the maintainers); not a person",
           "reader_kind": "model",
-          "note": "Read as sentences by the maintainer review (a model): continuous Dutch across 0154R-0157L, translated in full; the three holes are scattered."
+          "date": "2026-12-25",
+          "note": "Continuous Dutch through all six pages; the four slips do not break a sentence. Decryption recomputed from the key; three corrected places seen on the scans."
         }
       }
     ],
     "key_file": "key.tsv",
     "notes": "Catalogue 4340 (NL-HaNA 3.01.18 inv. 385, scans 0154-0157). 100% of all six pages transcribed in full.",
-    "fraction_read": 0.9879,
+    "fraction_read": 0.9839,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "reading_1675-03-27.md: 245 sure *italicized* cipher words of 248 (3 holes: 2 unglossed 3-digit codes + 1 encipherer slip)",
+    "fraction_read_source": "reading_1675-03-27.md: 244 sure *italicized* cipher words of 248 (4 writer's slips)",
     "codes_open": {
-      "open": 2,
+      "open": 0,
       "total": 7,
-      "tokens_open": 2
+      "tokens_open": 0
     },
     "gaps": [
       {
-        "item": "2 unglossed 3-digit nomenclator codes, 270 and 407 (1 occurrence each)",
-        "blocker": "open-codes",
-        "detail": "all 176 scans (0001-0176) of inv. 385 inspected; neither code appears glossed anywhere in the inventory; probable values stay holes"
+        "item": "4 words with a one-figure slip of the writer",
+        "blocker": "no-key-material",
+        "detail": "54R-01, 55L-08, 55L-17, 55R-11; the sense and the register copy mend all four, the figures do not"
       }
     ]
   }

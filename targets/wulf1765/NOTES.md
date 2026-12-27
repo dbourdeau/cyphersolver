@@ -183,6 +183,13 @@ The target is upgraded to **read** (22 Dec 2026): Wulf's main dispatch (`R000363
 - [x] key-rebuild: Kvant's key corrected and filled from the clear copy (round 31, 42 corrected, 34 filled).
 - [x] retry: every word of the letter re-read with the extended key (round 31): 85 of the 109 cipher-only words now given by the key.
 
+## Key value 445 (25 Dec 2026)
+
+Team CIARA (issue #3931) typed the first 40 groups of R0003633 image 15 left from the scan without our copy: all 138 digits agree. They also saw that
+445 must be WAR, not CO as in `reading/key_clearcopy.tsv`. The gloss there has "war", the clear copy gives WARI and WAR for it, and other passages
+agree (*waraktighet*, *som war under*). The key file is not changed yet: it is an input of `wulf_words.py`, and the decryption and the counts would have to be made
+again with it. The words with 445 in Wulf's letter are already counted as read from the clear copy, so the count of 823 of 847 does not depend on it.
+
 ## Transcription doubts
 
 - the single row whose length is not divisible by 3 (3632_011_R row 1) - read: as transcribed, one digit left out by the writer (his note); checked: image, decode, transcription; image by the contributor's two AI readers only

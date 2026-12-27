@@ -1,6 +1,6 @@
 # lutovinov1921no430: Yuri Lutovinov (relaying Leonid Krasin Nr 111a of 25 May) to Central Committee, Lenin, Chicherin, Lezhava, Krzhizhanovsky, and Lunacharsky, Berlin to Moscow, 26 May 1921: SWET Radiogram Nr 430 opposing publisher Zinovii Grzhebin's mission abroad (CAW-WBH I.301.8.660/3 p. 98, catalogue 6255)
 
-Status: decoded, not read (under 45% of the words exact; strict cipher-word share `35 / 83 = 42.17%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 27-column SWET Order `031`; `292 / 319 = 91.5%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: decoded, not read (under 45% of the words exact; strict cipher-word share `35 / 83 = 42.17%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 27-column SWET Order `031`; `292 / 319 = 91.5%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

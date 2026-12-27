@@ -1,6 +1,6 @@
 # kopp1921no596: Berlin Plenipotentiary Representative (via Viktor Kopp) to Georgy Chicherin, Berlin to Moscow, 4 July 1921: SWET Radiogram Nr 596 on returning from Giessen, notifying Gustav Hilger and Adolf vonfeldt/Wiedenfeld, reception by Friedrich Rosen, and Politburo terms of appointment (CAW-WBH I.301.8.660/2 pp. 41-42, catalogue 9003)
 
-Status: read in part (strict cipher-word share `49 / 81 = 60.49%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `21`-column SWET Order `096` permutation `[7, 9, 8, 11, 14, 19, 16, 13, 18, 0, 12, 15, 1, 5, 6, 10, 3, 20, 4, 17, 2]`; `337 / 374 = 90.1%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `49 / 81 = 60.49%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `21`-column SWET Order `096` permutation `[7, 9, 8, 11, 14, 19, 16, 13, 18, 0, 12, 15, 1, 5, 6, 10, 3, 20, 4, 17, 2]`; `337 / 374 = 90.1%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

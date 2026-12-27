@@ -47,7 +47,7 @@ The five keys of issue #3492 are in five folders: `gonzalez1924` (G), `hegewisch
 
 - [x] known-keys: the five keys of the issue belong to different correspondents; each text is under the key that reads it.
 - [x] siblings: messages 414, 415, 422, 458, 462 and 472 of folder 0020_1739 were added on request.
-- [ ] siblings: Manero to de la Huerta no. 1 (0020_0810, p. 39) and de la Huerta to Álvarez del Castillo no. 477 (0020_1739, p. 24) are not transcribed.
+- [ ] siblings: Manero to de la Huerta no. 1 (0020_0810, p. 39) and de la Huerta to Álvarez del Castillo no. 477 (0020_1739, p. 24) are not transcribed. *(26 Dec 2026: no. 477 is now transcribed and read in part in [delahuerta1924no477](../delahuerta1924no477/NOTES.md).)*
 - [ ] retry: a second reader at high zoom for the mended words.
 - [ ] print: Taracena (1960) and Monroy Durán (1924) print other messages of the rebels in clear; seen only in snippets.
 

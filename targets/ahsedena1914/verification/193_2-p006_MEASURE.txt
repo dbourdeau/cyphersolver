@@ -1,0 +1,17 @@
+Check made by the contributor for this folder, 25 Dec 2026. The reading was known before the check.
+Model: Spanish letter sequences of order 4 from Don Quijote (Project Gutenberg #2000), no spaces, k and w folded (mean log score per sequence). Each run in cipher is scored by itself. Script: key_test.py in this folder; random numbers with seed 1917.
+A row that no number of the telegram uses is shown as "-", and keys that differ only there count as one.
+
+Output of: python key_test.py quijote.txt 193_2-p006
+
+193_2-p006: 108 groups, 52 different, 102 sequences of four
+groups in rows 1-26, 27-52, 53-78, 79-100: 26, 26, 30, 26
+all 456,976 keys: best KJQL -2.473; next EJQL -3.979; margin 1.506; key file KJQL
+  row 1 alone, the others fixed: K -2.473, E -3.979, Y -4.029
+  row 2 alone, the others fixed: J -2.473, F -4.342, Z -4.428
+  row 3 alone, the others fixed: Q -2.473, K -4.865, O -4.918
+  row 4 alone, the others fixed: L -2.473, Z -3.998, R -4.038
+search on the first 54 groups alone: KJQL -2.752; the other 54 groups with that key: -2.123
+best of 2000 random keys: -5.339; best of 2000 shuffled keys: -7.199 (seed 1917)
+
+Second reading. Another AI agent read the sheet from the scan alone, without the transcription, the key or the reading. Compared by program: 108 groups, 0 differences.

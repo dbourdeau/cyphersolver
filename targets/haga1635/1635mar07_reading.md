@@ -1,0 +1,9 @@
+# Cornelis Haga to the States General, Constantinople, 7 March 1635: the passage in cipher (Haga's original)
+
+Cipher words are set between white square brackets; the rest is written in clear in the letter. {…} = a code, given with its value. A letter in [ ] inside a word is a slip of the writer in this manuscript, corrected from Haga's duplicate of the same letter, which has the right sign. Spelling as the key gives it (u for v, ij for y).
+
+[… Op Saterdach toecoemende den xe deses sall den keyser met een groote pompe ende magnificentie van hier vuyttrecken, ende met de militie in Scutari onder de tenten gaen leggen …]
+
+⟦{den Passa van Buda} heeft mij geschreuen⟧, [dat alle d'advijsen die aen hem uyt Duytslant coemen mede brengen, dat den keyser groote instancie doet om met de duytsche vorsten ende Sweedens een vrede te maecken,] ⟦dat hij seer gaerne imant aen deseluen soude senden om het af te raeden ende sijne vrintschap ende dienst te presenteren, maer dat alle de wegen soe geslooten sijn dat er niemant mach passeren; dat de vergaderinge van de Staten van Hungarie hem seer suspect was; wijders toenende een groote apprehensie te hebben, dat {den Duytschen keyser}, met sijne partije accorderende, de gemeene waepenen iegens dit rijck soude moegen wenden.⟧ [Met dese goede occasie] ⟦sal ick {den Passa van Buda} vermaenen⟧ [dat hij jegenwoordich] ⟦geen be[t]er dienst aen de⟧ [geconfedereerden in Duytslant] ⟦can doen, als met het maecken van een valschen alarm de lichtinge voor {den Duytschen keyser} in Hungarie te be[l]etten. Het selue heb oock seer ernstlijck aen {den Prince} van {Transilvanie} geschreuen, of ick⟧ [bij aventure hier door, geen andere last noch middel hebbende,] ⟦ten minsten desen dienst ten besten van de goede saecken conde doen, dat de Hungaren dese soemer haer eijgen rijck mosten bewaeren.⟧
+
+[Gisteren avont heeft den keyser onversiens voor een nieuwen Tarterschen Coning verclaert …]

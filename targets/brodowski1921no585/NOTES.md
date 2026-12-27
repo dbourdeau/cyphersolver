@@ -1,6 +1,6 @@
 # brodowski1921no585: Stefan Brodowski (relaying Mikhalsky concluding part) to Georgy Chicherin, Berlin to Moscow, 29 June 1921: SWET Radiogram Nr 585 on Polish Foreign Minister Konstanty Skirmunt's foreign-policy exposé and Sforza's Upper Silesian plan (CAW-WBH I.301.8.660/3 p. 42, catalogue 9014)
 
-Status: read in part (strict cipher-word share `88 / 100 = 88.00%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 26-column SWET Order `049`; `439 / 456 = 96.3%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `88 / 100 = 88.00%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 26-column SWET Order `049`; `439 / 456 = 96.3%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

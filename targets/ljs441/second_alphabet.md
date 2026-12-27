@@ -11,9 +11,11 @@ Signs: `second_alphabet.txt`; key: `second_key.tsv`; output of the key: `second_
 - Eight repeats are required and all are there: r four times, h three times, ʿ, d and alif twice each.
 - One blemish: m is "2" in *darāhim* and "3" in *dirham*. BnF Arabe 2616 writes "2" both times. The two signs differ by one tooth.
 - Paris has the same line in Arabe 2615 (views 32 left and 33 right; twice the X has a cup on top) and in Arabe 2616 (view 65 right; r changes shape there).
-- The dose is the book's own: f. 21r says in clear "a tenth of its weight of the key" (`reading.md`).
-- *Sh* and *q* occur once each, so only the sense supports them; the last word depends on the *q*.
-- Control (`second_alphabet_test.py`): in the Arabic texts of `lang/corpora` no other stretch of 17 letters has these repeats, whether 2 and 3 are the same letter or not. The figures are in NOTES. The texts are mostly verse, and "ten dirhams" is not in them, so the test shows that the pattern is rare, not that no other phrase could fit.
+- A parallel, not the same dose: the urine recipe on f. 21r says in clear "a tenth of its weight of the key" (`reading.md`). The coded line is in the hair recipe.
+- *Sh* and *q* occur once each, so only the sense supports them; the last word depends on the *q*, so *ʿaqqār* rests partly on the sense.
+- Control (`second_alphabet_test.py`): in the Arabic texts of `lang/corpora` no other stretch of 17 letters has these repeats, whether 2 and 3 are the same letter or not. The figures are in NOTES. The texts are mostly verse, and "ten dirhams" is not in them, so another phrase could still fit.
+  **It is no support for the reading** (Brice Dudout, 24 Dec 2026; run with `--decoys 200`, 24 Dec): none of 200 patterns made by putting the same signs in random order fits any stretch either, and of 100 real 17-letter phrases
+  with nine different letters only one has a second phrase with its pattern. Any pattern with this many repeats would give nought in texts of this size.
 - A separate AI agent copied the signs of both lines, here and in Arabe 2615, from cropped images without the key, the reading or any other file. It gives the same 17 and 7 signs with the same repeats. Its one difference: the fifth sign of f. 21r has a small loop here and none in Paris.
 - The early reader's letters above the line (k l s / q sh r / b w l / ʿ ṣ a f r) are a wrong guess. They would make the 2 with a loop four different letters, and they skip the X.
 

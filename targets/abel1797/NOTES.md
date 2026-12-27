@@ -25,7 +25,7 @@ Web search (Abel / Konradin Abel, Paris 1797, Chiffre; Cryptiana): no edition or
 - Code ut in Bü 699 Bild 75 (1 word) - blocker: not-attempted; not found glossed in Bü 700 (42 images) or Bü 701 Bild 35-173 (17 Nov 2026); Bü 701 Bild 1-34 only partly examined at reading size; 20 Dec 2026, two attempts blocked: first the cloud allowlist, then www2.landesarchiv-bw.de itself down (connect timeout from curl and Chrome, refused from WebFetch). Next place to look besides Bü 701 Bild 1-34: A 16 a Bü 703 (Cabinet letters to Abel, 1797-1799, plink ?f=1-515053), not opened
 - hb ("hier") probable by sense and its place in the code list; ending of oi ("sicher-") not marked in Bild 75 - blocker: not-attempted
 - No unglossed passage of 300 signs or more found in Bü 696-702 (every enciphered passage opened carries its decipherment of the time): K3 cannot be re-tested on new unglossed text - blocker: no-key-material
-- Bü 706 (Normann, another table): read on 24 Dec 2026 with the table of A 16 a Bü 402, see `targets/normann1801`; that table is not Abel's (0 of 8 known codes agree) and gives nothing for ut or hb. Still open here: the 1798 second system (Bü 699 Bild 20, 22, 53; also Bü 700 Bild 3, 10) - blocker: not-attempted (20 Dec 2026: images not reachable, host refused by the network allowlist; second pass the same day: www2.landesarchiv-bw.de down)
+- Bü 706 (Normann, another table): read on 24 Dec 2026 with the table of A 16 a Bü 402, see `targets/normann1801`; that table is not Abel's (0 of 8 known codes agree) and gives nothing for ut or hb. The 1798 second system (Bü 699 Bild 20, 22, 53; Bü 700 Bild 3, 10) has its clear everywhere, see "The second system of 1798" below; its key is recovered in part for one letter only - blocker: no-key-material
 - The keys: A 74 i Bü 24, A 17 Bü 77,4 (Auflösung von Chiffren 1737-1806), E 70 a Bü 469 (Chiffre 1801-1811, for Bü 706) found in the finding aids, not opened - blocker: not-attempted (LABW viewer down 20 Dec 2026)
 - Hoelzle 1937 - blocker: not-attempted; not seen
 
@@ -119,3 +119,15 @@ Not re-checked on 20 Dec 2026 (image host down); listed for the next image sessi
   once www2.landesarchiv-bw.de answers.
 - No page; target stays `Status: in progress`.
 
+## The second system of 1798 (25 Dec 2026, contributor)
+
+Folder `second_system`. **Nothing here is unread.** All five passages in groups 60-89 carry their decipherment of the time: Bü 700 Bild 3 and 10 and Bü 699 Bild 20 and 22 above the groups, Bü 699 Bild 53 on the slip of Bild 55 ("Sieyes misbilligt sehr das Verfahren gegen die Schweiz. Lezterer zahlt noch immer auf Treilhard"). The earlier entry in "Remaining gaps" could be taken to mean the opposite.
+
+- **Pairs copied**: 210 groups, 191 with a letter of the gloss (`frozen/abel_syst2.tsv`), from Bü 700 Bild 3 and 10 and Bü 699 Bild 22, one copy by one AI agent with the gloss in sight.
+- **Not a fixed table.** The same letter takes many groups. In Bü 700 Bild 10 (126 groups) the values repeat every 18 groups, counted through all the ciphered passages of the letter: of 28 pairs of equal letters at the same place in the cycle, 28 have the same group, and no group stands there for two letters. Best of 200 shuffles of the gloss: 28.6 %. So the letter was written with 18 alphabets in turn, each using the numbers 60 to 89. `table_may1798.tsv` gives the values seen, column by column.
+- **That figure is not a blind test**: the rule was found on this same letter. The first announced test, for periods 2 to 30 with the count started again at each passage or word, did not meet its rule (best period 6, share 0.358, 0.80 required). The addendum with 18 columns was hashed before being tried on the two other letters: Bü 700 Bild 3 **fails** (4 pairs of 7, 0.85 required), Bü 699 Bild 22 is too short (1 pair).
+- Seen after that failure: the first two passages of Bild 3 agree with each other (4 of 4), and the misses all involve the third, which may start again at the first column. This was not tested apart.
+- Seen before any test, on small images: *der* is 66 76 84 twice in Bü 699 Bild 20, and *Sieyes* in Bild 53 begins 77 83 82 66 74 61. Every one of these letters that has a value in the first columns of `table_may1798.tsv` agrees with it. The letters of April 1798 (Bü 700 Bild 3, Bü 699 Bild 22) do not follow that table.
+- To test the rule properly: Bü 699 Bild 20 and 53 copied from large images by someone who has not seen the clear.
+
+The frozen files are in French. `GEL.sha256` also lists the two files of `targets/normann1801/bu405`, under their working names.

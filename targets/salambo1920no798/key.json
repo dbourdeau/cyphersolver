@@ -1,0 +1,44 @@
+{
+  "system": "SALAMBO",
+  "indicator": "93809",
+  "key_number": "93",
+  "declared_length": 809,
+  "received_length": 725,
+  "width": 24,
+  "readout_order_zero_based": [
+    17,
+    1,
+    11,
+    19,
+    22,
+    23,
+    18,
+    4,
+    8,
+    16,
+    0,
+    12,
+    9,
+    6,
+    13,
+    3,
+    7,
+    15,
+    5,
+    14,
+    20,
+    21,
+    10,
+    2
+  ],
+  "gap_insertions": [
+    {
+      "after_group": 73,
+      "wire_offset": 365,
+      "length": 1,
+      "note": "1 missing letter near top of p. 28 (inside col 0, groups 69-74; all 6 groups on p. 28 line 1 are written as 5-letter groups on the scan)"
+    }
+  ],
+  "sibling_source": "targets/kopp1920no667/key.json (SALAMBO Key 93, indicator 93671, width 24)",
+  "note": "Frozen 24-column SALAMBO Key 93 applied unchanged to the 725 surviving received letters (Sheets I-II, PDF pp. 27-28; arjsx 5-letter group restored on p. 27, crossed-out false start qdt dropped on p. 28, iohir restored on p. 28, plus 1-char reception drop at offset 365 and 83 missing Sheet III cells in cols 2, 10, and lower col 21 [1-based col 22])."
+}

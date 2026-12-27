@@ -1,0 +1,63 @@
+W160_030D 50 50 ; W160_030Dm 0 50 ; W160_101G 32 82 ; W160_101Gm 1 83 ; W160_101D 56 139 ; W160_101Dm 0 139 ; W160_102G 25 164 ; W160_102Gm 1 165 ; W160_102D 31 196 ; W160_102Dm 4 200 ; W160_103G 35 235 ; W160_103Gm 5 240 ; W160_103D 3 243 ; W160_103Dm 3 246 ; W160_137D 34 280 ; W160_137Dm 0 280 ; W160_138G 55 335 ; W160_138Gm 0 335 ; W160_138D 69 404 ; W160_138Dm 0 404 ; W160_140G 61 465 ; W160_140Gm 7 472 ; W160_140D 32 504 ; W160_140Dm 3 507 ; W160_141G 53 560 ; W160_141Gm 0 560 ; W160_141D 35 595 ; W160_141Dm 36 631 ; W160_142G 55 686 ; W160_142Gm 19 705 ; W160_142D 44 749 ; W160_142Dm 13 762 ; W160_143G 31 793 ; W160_143Gm 8 801 ; W160_143D 38 839 ; W160_143Dm 44 883 ; W160_144G 37 920 ; W160_144Gm 4 924 ; W160_144D 39 963 ; W160_144Dm 6 969 ; W160_145G 21 990 ; W160_145Gm 0 990 ; W160_145D 26 1016 ; W160_145Dm 0 1016 ; W160_146G 9 1025 ; W160_146Gm 1 1026 ; W160_146D 0 1026 ; W160_146Dm 0 1026 ; W160_196D 0 1026 ; W160_196Dm 0 1026 ; W160_197G 44 1070 ; W160_197Gm 0 1070 ; W160_197D 63 1133 ; W160_197Dm 0 1133 ; W160_198G 33 1166 ; W160_198Gm 0 1166 ; W160_198D 46 1212 ; W160_198Dm 1 1213 ; W160_200G 70 1283 ; W160_200Gm 3 1286 ; W160_200D 57 1343 ; W160_200Dm 15 1358 ; W160_201G 60 1418 ; W160_201Gm 6 1424 ; W160_201D 53 1477 ; W160_201Dm 4 1481 ; W160_202G 61 1542 ; W160_202Gm 5 1547 ; W160_202D 51 1598 ; W160_202Dm 0 1598 ; W160_203G 58 1656 ; W160_203Gm 0 1656 ; W160_203D 59 1715 ; W160_203Dm 4 1719 ; W160_204G 61 1780 ; W160_204Gm 0 1780 ; W160_204D 30 1810 ; W160_204Dm 0 1810 ; 
+ 
+M1 pages ['W160_030D', 'W160_030Dm', 'W160_101G', 'W160_101Gm', 'W160_101D']
+M1 corpus/corpus-de-pg55171.txt corpus/cle-S.tsv nombres communs 168 avec valeur 162 jonctions 139 score -2.425
+M1  200 temoins : meilleur -3.29 ; meme longueur -3.553 ; 5000 : -3.174 -3.331
+M1  REUSSITE
+M1 corpus/corpus-de-pg55171.txt corpus/cle-T.tsv nombres communs 168 avec valeur 164 jonctions 143 score -2.442
+M1  200 temoins : meilleur -3.317 ; meme longueur -3.34 ; 5000 : -3.057 -3.34
+M1  REUSSITE
+M1 corpus/corpus-fr.txt corpus/cle-S.tsv nombres communs 168 avec valeur 162 jonctions 139 score -3.188
+M1  200 temoins : meilleur -3.498 ; meme longueur -3.55 ; 5000 : -3.335 -3.324
+M1  REUSSITE
+M1 corpus/corpus-fr.txt corpus/cle-T.tsv nombres communs 168 avec valeur 164 jonctions 143 score -3.233
+M1  200 temoins : meilleur -3.603 ; meme longueur -3.626 ; 5000 : -3.286 -3.455
+M1  REUSSITE
+J4b corpus/corpus-de-pg55171.txt corpus/cle-S.tsv nombres communs 63 avec valeur 57 jonctions 50 score -2.225
+J4b  200 temoins : meilleur -3.069 ; meme longueur -3.298 ; 5000 : -2.744 -2.976
+J4b  REUSSITE
+J4b corpus/corpus-de-pg55171.txt corpus/cle-T.tsv nombres communs 63 avec valeur 59 jonctions 54 score -2.286
+J4b  200 temoins : meilleur -2.973 ; meme longueur -3.318 ; 5000 : -2.85 -2.986
+J4b  REUSSITE
+J4b corpus/corpus-fr.txt corpus/cle-S.tsv nombres communs 63 avec valeur 57 jonctions 50 score -3.1
+J4b  200 temoins : meilleur -3.289 ; meme longueur -3.174 ; 5000 : -2.888 -2.873
+J4b  REUSSITE
+J4b corpus/corpus-fr.txt corpus/cle-T.tsv nombres communs 63 avec valeur 59 jonctions 54 score -3.226
+J4b  200 temoins : meilleur -3.341 ; meme longueur -3.505 ; 5000 : -3.117 -3.087
+J4b  REUSSITE
+J12b corpus/corpus-de-pg55171.txt corpus/cle-S.tsv nombres communs 254 avec valeur 248 jonctions 196 score -2.47
+J12b  200 temoins : meilleur -3.314 ; meme longueur -3.613 ; 5000 : -3.147 -3.403
+J12b  REUSSITE
+J12b corpus/corpus-de-pg55171.txt corpus/cle-T.tsv nombres communs 254 avec valeur 250 jonctions 199 score -2.469
+J12b  200 temoins : meilleur -3.26 ; meme longueur -3.42 ; 5000 : -3.106 -3.42
+J12b  REUSSITE
+J12b corpus/corpus-fr.txt corpus/cle-S.tsv nombres communs 254 avec valeur 248 jonctions 196 score -3.2
+J12b  200 temoins : meilleur -3.5 ; meme longueur -3.523 ; 5000 : -3.316 -3.419
+J12b  REUSSITE
+J12b corpus/corpus-fr.txt corpus/cle-T.tsv nombres communs 254 avec valeur 250 jonctions 199 score -3.212
+J12b  200 temoins : meilleur -3.531 ; meme longueur -3.513 ; 5000 : -3.407 -3.513
+J12b  REUSSITE
+F29b corpus/corpus-de-pg55171.txt corpus/cle-S.tsv nombres communs 971 avec valeur 931 jonctions 780 score -2.301
+F29b  200 temoins : meilleur -3.292 ; meme longueur -3.523 ; 5000 : -3.161 -3.52
+F29b  REUSSITE
+F29b corpus/corpus-de-pg55171.txt corpus/cle-T.tsv nombres communs 971 avec valeur 953 jonctions 810 score -2.309
+F29b  200 temoins : meilleur -3.265 ; meme longueur -3.627 ; 5000 : -3.123 -3.547
+F29b  REUSSITE
+F29b corpus/corpus-fr.txt corpus/cle-S.tsv nombres communs 971 avec valeur 931 jonctions 780 score -3.031
+F29b  200 temoins : meilleur -3.493 ; meme longueur -3.569 ; 5000 : -3.385 -3.441
+F29b  REUSSITE
+F29b corpus/corpus-fr.txt corpus/cle-T.tsv nombres communs 971 avec valeur 953 jonctions 810 score -3.041
+F29b  200 temoins : meilleur -3.589 ; meme longueur -3.737 ; 5000 : -3.374 -3.579
+F29b  REUSSITE
+M12b corpus/corpus-de-pg55171.txt corpus/cle-S.tsv nombres communs 959 avec valeur 918 jonctions 784 score -2.365
+M12b  200 temoins : meilleur -3.327 ; meme longueur -3.628 ; 5000 : -3.236 -3.451
+M12b  REUSSITE
+M12b corpus/corpus-de-pg55171.txt corpus/cle-T.tsv nombres communs 959 avec valeur 942 jonctions 823 score -2.389
+M12b  200 temoins : meilleur -3.331 ; meme longueur -3.561 ; 5000 : -3.14 -3.471
+M12b  REUSSITE
+M12b corpus/corpus-fr.txt corpus/cle-S.tsv nombres communs 959 avec valeur 918 jonctions 784 score -3.176
+M12b  200 temoins : meilleur -3.62 ; meme longueur -3.712 ; 5000 : -3.44 -3.532
+M12b  REUSSITE
+M12b corpus/corpus-fr.txt corpus/cle-T.tsv nombres communs 959 avec valeur 942 jonctions 823 score -3.217
+M12b  200 temoins : meilleur -3.547 ; meme longueur -3.683 ; 5000 : -3.466 -3.664
+M12b  REUSSITE

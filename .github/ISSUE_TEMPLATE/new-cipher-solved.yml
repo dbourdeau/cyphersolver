@@ -48,6 +48,12 @@ body:
         - note it as my unpublished solution only
     validations: {required: true}
   - type: input
+    id: ww1
+    attributes:
+      label: ww1ciphers.com page (World War I messages only)
+      description: "The message's page on George Lasry's WWI Cipher Repository, or \"not listed\". He is told when a World War I result is sent and when it is accepted, so that his site can credit you too."
+      placeholder: "https://www.ww1ciphers.com/message/..."
+  - type: input
     id: credit
     attributes:
       label: How to credit you

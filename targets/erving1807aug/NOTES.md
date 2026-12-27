@@ -53,6 +53,26 @@ listed this letter under "Not done").
 6. `build_reveal.py` writes `groups.txt` (for measuring) and `docs/reveal/erving1807aug.json` (the counter-project
    passage, 67 groups, values checked against the key).
 
+## The print of 2025, and corrections (issue #4054, 25 Dec 2026)
+
+warrofua reports that *The Papers of James Madison*, Secretary of State Series, vol. 14 (2025), pp. 504-508, prints this letter decoded, now on Founders Online as Madison/02-14-02-0491, and that the early-access page used here (99-01-02-1993) no longer opens. The editors worked, by the issue, with a partly rebuilt key and with Madison's own decoding on the copy that he received first (Winthrop Family Papers, Massachusetts Historical Society). We could not open the new page (Founders Online shows scripts a check page), so its words are given here as the issue quotes them. The print is older than this folder, so the words below, and the six gaps of the early-access text filled here, are the editors' readings first.
+
+| Open or doubtful here | In the print, by the issue | Words of the time over the same numbers elsewhere |
+|---|---|---|
+| 633 ("his [?] intrigues") | past | yes: 633 past |
+| 632.849.1147.455.1482 ("destitute of ?-r-i-?-?") | patriotism | in part: 632 pat |
+| 767.679.378 ("the vast [?] Spain by the war") | distress brought upon | in part: 679 brought, 378 upon |
+| 176.979.1593^ | expectations | in part: 1593 tation |
+| 368 before "authority" | best | yes: 368 best |
+| "affecting candor, [?] perfectly false" | but | digits lost in the binding |
+| "the Prince of [x47] 916" | the Prince of Asturias | no |
+| after "advised him to" | no word missing | - |
+| "submit [?] all" | to | digits lost |
+
+The guess *pride* was wrong. `key_corrections.tsv` lists ten values of `key_pinckney.tsv` to correct and nine to add, with the place on the film where the words of the time stand over the numbers. Fifteen of the nineteen rest on such words; the review looked at one place for each of the fifteen and found them as stated. "Unfriendly" is written 359.1286.943, that is un-fri-end, without the *ly*; 943 for *er* in Hanover stays a slip.
+
+The measures below were made before this and are not changed: they count what `key_pinckney.tsv` gives. Nobody has compared the whole letter with the print.
+
 ## Measure
 
 - `aligned.txt`: 1,145 groups; 9 without a value (X), 11 marked conjectures. **1,136 have a value (99.2%); 1,125 give
@@ -99,6 +119,9 @@ send an army into Portugal, French troops to replace it; the Emperor has written
 Asturias; Godoy sees no course "BUT IMPLICITLY TO SUBMIT".
 
 ## Remaining gaps
+
+Open by the key of this folder; the print of 2025 has a word for each (see the section on the print above).
+
 - code group 633 ("his [?] intrigues", over a struck group) - blocker: no-key-material; occurs once, no sibling value
 - code groups 632, 455, 1482 ("destitute of ?-r-i-?-?") - blocker: no-key-material; each occurs once; "pride" fits but is not decoded
 - code groups 767, 679, 378 ("the vast [?] Spain by the war"; Founders "costs brought about") - blocker: no-key-material; each occurs once
@@ -119,7 +142,7 @@ Asturias; Godoy sees no course "BUT IMPLICITLY TO SUBMIT".
 - [x] siblings: Erving's No. 21 of 24 Mar 1807 (`../erving1807/`) and Pinckney's 22 Feb 1803 despatch with Wagner's decode (reel 7 frame 0348) used; reel 8 frames 0083-0084 (Jan 1804) not decoded here
 - [x] clear-pages: frames 0365 right and 0366 are the letter's own clear text, not a decipherment; the duplicate has no decode
 - [x] known-keys: the header names Pinckney's cypher; Wagner's 1803 decode and the March pairs are the decoded texts in it that were tried
-- [x] print: Founders Online early access 99-01-02-1993 is the only printed or online text found; it supplied the plaintext
+- [x] print: Founders Online early access 99-01-02-1993 supplied the plaintext. The final edition (Papers of James Madison, Secretary of State Series 14, 2025, pp. 504-508) was found later (issue #4054)
 - [x] key-rebuild: key rebuilt by alignment with the Founders text, extended by recurrence and the alphabetical runs (414 rows)
 - [x] retry: every open group re-tried against the key, Wagner and the March pairs, and graded by the Codex review; the open ones occur once
 
@@ -131,6 +154,7 @@ Asturias; Godoy sees no course "BUT IMPLICITLY TO SUBMIT".
 | `aligned.txt` | group = value, in order, 1,145 groups |
 | `groups.txt` | the same groups only, one run per line (for `--measure --drop-first`) |
 | `key_pinckney.tsv` | the rebuilt key, 414 rows with attestations |
+| `key_corrections.tsv` | ten values to correct and nine to add, from words of the time and the print (issue #4054) |
 | `wagner_pairs.txt` | the 1803 check pairs from frame 0348 |
 | `reading.txt` | the decoded letter and the Founders gap table (contributor's; "March 24th" there is an emendation of the film's "March 4") |
 | `fo_99-01-02-1993.txt` | the Founders Online page as saved |

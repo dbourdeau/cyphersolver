@@ -1,0 +1,17 @@
+# Postscript of Mörmann to Baron Unertl, Vienna, 4 April 1725 (BayHStA, Gesandtschaft Wien 153, images 280 right-284 left), in English
+
+Working translation by a Claude agent. **Bold** = in cipher. {word} = probable (a value given here from the context, grade D). [word] = supplied or corrected. [?word] = doubtful. ‹n› = number without a value.
+
+P.S. As to what I reported by the last post about the accommodation between the court here and Spain, and then about **the marriage of the Emperor's daughters** with **Spain**, people have told me in conversation, in places where something is usually known, that the said **marriage** sought **by Spain**, notwithstanding [?what] **‹1083›** is said to have put to me about it, can never come about: for it is certain that **Austria** must above all aim **to marry the Emperor's daughters** to such **as can** [?attain] **the imperial crown**, in case **[the Emperor] should die without a son**.
+
+Now it was beyond doubt that the **Roman Empire** would **‹825›** [the sense wants "never"] want to come **{under} Spain**; and it was quite sure and certain that **Saxony** would never agree to it. The same would be done by all means **by Bavaria**. The **Palatinate** might show itself somewhat milder, but in the main matter would not agree either. Above all **the {Lutheran} Electors** would oppose it in every way.
+
+It was said again, in a place where such matters are usually known: one would see, and it was beyond doubt, that **Saxony** would **get the Emperor's {elder} daughter**. One might think, it is true, that **Bavaria** too would be considered, if **‹673› the Electoral Prince** were **provided** with **a prince by Josephine** [that is, by his wife, a daughter of the Emperor Joseph]; but **‹673› the Duke's princes** could not, as is easily understood, be proposed.
+
+As for **the prince of Lorraine** who is here (**of** whose **departure from** here at the time **when the Emperor** was **ill** no mention was made [?to me]), there was no thought that **he, the prince**, would **obtain the Emperor's {elder} daughter**. If **he asks for the second**, **he** would perhaps **get her**. This is already noticed **in** the said **prince** too, and **one man** is reported to have said of it that his affair was **not going well**.
+
+Meanwhile one may well suppose that **{Sinzendorff}** will **keep the** thirty **thousand {gulden} which he got from Lorraine**, and will know what to do with them. **Sonnet, who is** well **known in {Sinzendorff}'s house**, told me these days that **the envoy of Lorraine** here had not come to him, **{Sinzendorff}**, for some time.
+
+In several places it was said here these days that **Riberta, whom Spain** sent here, left last week, and that all **his ‹830›**, about **the marriage** as well as otherwise, **had broken down**; so that **he** must have **come** here again, as was supposed and as I have already reported. But a certain **gentleman from {Italy}**, who is usually informed in one matter and another, told me these days that the said **Reberta** was still here last **Sunday**. He added that **the Pope** was intervening in some of these matters. **[Other] {Italians}** here, however, do not say this last so positively, but only suppose it.
+
+**I {report}** the one and the other **{as} I heard it**, as I make **no ‹830›** of it; nor will I doubt that you are already **informed** of it **‹380› by another way**. Vienna, 4 April 1725.

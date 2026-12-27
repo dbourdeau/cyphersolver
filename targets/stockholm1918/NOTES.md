@@ -249,3 +249,12 @@ Recorded by Claude (AI agent) for Daniel Bourdeau; decision by Daniel Bourdeau, 
   current shelfmarks. Added to Remaining gaps (needs-physical-access).
 - **Credit**: the identification to van Kampen and Lasry; the record matching and the header check to Willy Nilsson
   (with OpenAI ChatGPT / GPT-6 Astra Pro and collaborating AI agents, as he asks).
+
+## 26 Dec 2026: statistical validation and key web
+
+`validation.tsv` pairs every code group (after the key) of w749, w746, w512, w513, w752, w763 and w765 with its meaning, taken from
+`read/*_decryption.txt`; head groups, grammar groups and groups without a meaning are left out. `python docs/_validate.py stockholm1918`
+(about four minutes): 583 groups, 415 types, reading -2.067 per letter, random keys -2.074 (z 0.3), keys fitted to shuffled groups up to
+-1.832, annealer on the real text -1.824. Verdict: **underdetermined**. With 1.4 groups per type a letter model cannot tell a codebook
+reading from a fitted key, so the test neither confirms nor refutes. What supports the keys is outside it: the Foreign Office drafts for
+Nr. 1010 and 1012, and Lasry's reconstructed codebooks for 4401 and 12900. Lasry's three keys are now in `docs/keys.json`.

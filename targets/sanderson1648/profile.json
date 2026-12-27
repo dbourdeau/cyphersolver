@@ -1,0 +1,174 @@
+{
+ "schema_version": 1,
+ "target": "sanderson1648",
+ "title": "Christopher Sanderson of Barnard Castle: cipher words in his diary, 1648-1649",
+ "documents": [
+  {
+   "id": "notes",
+   "read": "read in part",
+   "shelfmark": "Manuscript in private hands in 1906; printed in The Genealogist n.s. XXII (1906), p. 25",
+   "date": "August 1648 - 24 May 1649",
+   "year": 1648,
+   "country": "England",
+   "route": "private notes",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "F. C. Beazley, 1906, reads notes 1 and 2 except the last words",
+    "partial": true
+   },
+   "length": {
+    "tokens": 17,
+    "distinct": 16,
+    "unit": "code groups",
+    "measured": false
+   },
+   "transcription": {
+    "by": "published",
+    "source": "The Genealogist n.s. XXII (1906), p. 25",
+    "image_quality": "no images",
+    "notes": "17 cipher words; counted as words"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Five pairs of letters change places (a-c, e-t, i-m, o-d, s-v); the other letters stay. Often only the first part of a word is changed.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 10,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "F. C. Beazley, The Genealogist n.s. XXII (1906), p. 25: notes 1 and 2 except the last words",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "transcription",
+   "published reading"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Joshua Farrow directed Claude and submitted the work. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (Anthropic)"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "what": "Five letter pairs taken from the words that Beazley read in 1906; they give witnes, Will and Wright.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Review: all 945 pairings of the ten letters run; only this one gives the words read in 1906.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "F. C. Beazley printed two of the notes deciphered in 1906. The letter pairs follow from his readings and give the last words of note 2; note 3 stays probable.",
+  "contribution": [
+   "key extended or corrected"
+  ],
+  "first_break": false,
+  "fraction_read": 0.824,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "words.tsv: 14 of 17 cipher words given by the key; F[e]l, Colone[ll] and Car[l]eton are holes.",
+  "key_evidence": "The ten words that Beazley read in 1906 fix all five pairs.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "too short",
+   "notes": "All 945 pairings were tried instead: only this one gives the words read in 1906."
+  },
+  "gaps": [
+   {
+    "item": "ffcl, Adldntes, Acrbtedn",
+    "blocker": "needs-physical-access",
+    "detail": "the printed letters are wrong or doubtful; the manuscript was in private hands in 1906"
+   }
+  ],
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "solution",
+    "date": "2026-12-26",
+    "note": "the letter pairs written out and the five words left unread in 1906, with Anthropic Claude (CC BY 4.0)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4219"
+   },
+   {
+    "who": "beazley",
+    "role": "prior solution",
+    "date": "1906",
+    "note": "F. C. Beazley read notes 1 and 2 except the last words, The Genealogist n.s. XXII, p. 25"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "notes",
+    "label": "Sanderson's cipher notes, 1648-1649",
+    "transcription": "words.tsv",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.824,
+    "cipher_words": 17,
+    "holes": 3,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "Sanderson notes in cipher that Ralph Fel cursed the cavaliers, and that William W, before the witness Will Wright, wished Prince Charles his father's fate; a third note names Colonel Carleton.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4219 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Two full English sentences and a name. Three of 17 words hold a letter that the key does not give; they are marked."
+    }
+   }
+  ],
+  "notes": "The Beazley readings are not new."
+ }
+}

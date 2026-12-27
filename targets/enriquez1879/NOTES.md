@@ -1,8 +1,10 @@
-# enriquez1879: General J. Enríquez, Puebla, to the Minister of War, 22 and 23 April 1879
+# enriquez1879: General J. Enríquez, Puebla, to the Minister of War, April to August 1879
 
-Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9925 (catalogue 11487). The scans are linked, not copied.
+Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9925 (catalogue 11487), and four telegrams of exp. 11850. The scans are linked, not copied.
 
-**Read in part.** 28 of 31 cipher words are sure (90 %).
+**Read.** The telegrams of 22 and 23 April have no clear copy. The four others, of 14 April to 5 August, have one of the time in the file and were added on 27 December 2026 (below): 66 of 71 cipher words straight from the key, 5 more with a slip that the copies settle.
+
+22 and 23 April: short-text floor. 28 of 31 cipher words are sure (90 %). Each document has fewer than 40 cipher words and at most 2 holes (holes: t1 2 of 10, t2 1 of 21), so each counts as read under README Conventions of 19 November 2026. The holes stay as listed below; no word is newly read.
 
 [22 April, PDF p. 24 (held out)](texts/t1_reading.md) ([English](texts/t1_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9925.pdf#page=24)) · [23 April, PDF p. 25 (used to build the key)](texts/t2_reading.md) ([English](texts/t2_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9925.pdf#page=25))
 
@@ -12,6 +14,29 @@ Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Op
 | 23 April, PDF p. 25 (used to build the key) | 103 | 21 | 20 | 1 | 0 |
 
 A word is *sure* when every letter comes from the key as written. A word with a slip, a number missing from the key or a letter restored by sense is not counted.
+
+## Four telegrams with clear copies
+
+From issue #4425 (tox5tox5, with Claude Opus 5.6, CC BY 4.0), exp. XI/481.4/11850. [Reading](reading_pairs.md) · [English](translation_pairs.md) · [numbers](transcription_pairs.txt) · [word by word](words_pairs.tsv) · [check](decode_pairs.py)
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [11850 p. 34](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11850.pdf#page=34) | Gen. J. Enríquez | Puebla, 1879-04-14 | 11850 p. 35 | 43 | 8 | 8 | 0 | 0 |
+| [11850 p. 39](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11850.pdf#page=39) | Gen. J. Enríquez | Puebla, 1879-04-20 | 11850 p. 40 | 44 | 10 | 10 | 0 | 0 |
+| [11850 pp. 75-76](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11850.pdf#page=75) | Gen. J. Enríquez | Puebla, 1879-05-18 | 11850 p. 77 | 165 | 33 | 31 | 2 | 0 |
+| [11850 p. 118](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11850.pdf#page=118) | Gen. J. Enríquez | Orizaba, 1879-08-05 | 11850 p. 119 | 88 | 20 | 17 | 3 | 0 |
+| all | | | | 340 | 71 | 66 | 5 | 0 |
+
+They are about Indians in a procession, a search for one Vega, sixty armed riders near the Malinche, and the place of the First Regiment. The key was in use from 14 April to 5 August.
+
+**A second test of the key.** The key below was found by machine on the telegram of 23 April alone. Unchanged, it gives the right letter for 333 of the 340 numbers of these four telegrams that stand for a letter of the clear text; 7 differ and none is missing from the key. The contributor also counts the 50 before *caballos* (p. 118), which stands for itself: 334 of 341. This test had no plan written beforehand.
+
+Words with a slip (in brackets what the numbers give):
+
+- 11850 pp. 75-76: *alli* (ahahi), *Andres* (andrea)
+- 11850 p. 118: *creo* (crao), *punto* (ounto), *Chalchicomula* (chalchicomcla)
+
+Differences from the copies (contributor): p. 34 has *puede* in clear where the copy has *fué de*; p. 39 has *vecindados* and *ha cateado* where the copy has *vecindad dos* and *han cateado*. The review compared p. 39 and its copy on p. 40 with the scans and found no difference in the 44 numbers. The other three were not opened.
 
 ## Key
 Units 2, 4, 6, 8, 1, 3, 5, 7, 9, 0 stand for a to j when the tens figure is 2, 3 or 4, for k, l, ll, m, n, ñ, o, p, q, r when it is 1, 5 or 7, and for s, t, u, v, x, y, z when it is 6, 8 or 9. Full list in [key.tsv](key.tsv).
@@ -44,7 +69,7 @@ The minister's draft answer on p. 24, in clear, orders that the force about to l
 
 ## Remaining gaps
 - lista (t1), verificado (t2) - blocker: no-key-material; the figures on the form do not give the letter; the sender's draft is not in the file
-- one word of t1, groups 42 4 6 31 57 - blocker: no-key-material; two groups are single figures on the form
+- one word of t1, groups 37 42 4 6 31 - blocker: no-key-material; two groups are single figures on the form
 
 ## Escalation
 - [x] siblings - the key was compared with the keys of the other Mexican folders named under Prior work; none is the same

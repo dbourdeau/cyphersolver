@@ -45,6 +45,12 @@ The archive's server had timed out from here on 19-21 December. On 22 December a
 
 No difference changes a word of the reading. The box shapes (one cell, two cells, long strokes) were compared afterwards, with the labels known; the two z boxes, A.29 and B-I.24, have two cells.
 
+Second copy of passage A (issue #4209, 26 December 2026): Andrew Sabo, with Claude, copied its three lines (115 signs, bb counted once)
+from the archive's image before opening the transcription; the key, the list of sign names and the first two or three signs of each line
+had been seen. 113 of 115 labels agree and all 115 letters. The two others: A.20, tailed ring a for our s (both c), and line A/3 sign 5,
+closed box Q for our wide box T1 (both o). No label is changed. Passages B-I, B-II and C, with the three slips and the blot, were not
+copied. No person has looked at the image.
+
 Points looked at specially:
 
 - **B-II.23** is a clear B (r), first sign of its line, followed by another B. The slip is the writer's: alrro for altro.

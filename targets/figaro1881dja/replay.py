@@ -31,12 +31,19 @@ def words(doc):
 
 
 def mechanical():
-    return [(d["doc"], [[(k + ":" + s, KEY[k, s] or None) for k, s in w]
-                        for w in words(d)]) for d in DOCS]
+    out = []
+    for d in DOCS:
+        for i, w in enumerate(words(d), 1):
+            out.append((f"{d['doc']}:w{i}", [[(k + ":" + s, KEY[k, s] or None) for k, s in w]]))
+    return out
 
 
 def reading():
-    return {d["doc"]: " ".join(spans(d, "reading")) for d in DOCS}
+    out = {}
+    for d in DOCS:
+        for i, w in enumerate(spans(d, "reading"), 1):
+            out[f"{d['doc']}:w{i}"] = w
+    return out
 
 
 def check(d):

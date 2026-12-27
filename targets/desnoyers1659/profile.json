@@ -134,6 +134,13 @@
    ],
    "what": "reading.md rewritten as the sentence the note makes: the earlier file put Des Noyers's own plain text in angle brackets, which the readability check counts as gaps (50% clean sentences); as a sentence it scores 1.0. The 88.8% consistency and the 97.2% code-word figure are the contributor's and were not recomputed, since the other glossed passages are not in the repository.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": ["plaintext matching"],
+   "what": "Issue #3824 (Jacob Houtrouw): blind copy, 24 of 24 numbers; 309 glossed words of the volume copied, 134 numbers with one value each. 33 is ha, 47 bi: hardie, not ardie. Review: table rerun on the words (267 of 309 letter for letter), chambre and succession seen on the images.",
+   "result": "worked"
   }
  ],
  "outcome": {"validation": {"date": "2026-11-04", "verdict": "not applicable", "notes": "too short: the note has 24 cipher groups (12 words), under the 40-token floor; the key was rebuilt from other passages and checked group by group against the gloss"}, 
@@ -166,7 +173,8 @@
     "note": "PR #263: cipher and gloss of f. 297 transcribed and checked group by group; the 00-99 nomenclator with marks rebuilt from the glossed passages of Fr. 13020 (key.tsv); the 1656 key of f. 315 ruled out; English translation. Content existing (contemporary gloss), not a solution",
     "date": "2026-10-29",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/263"
-   }
+   },
+   {"who": "houtrouw", "role": "verification", "date": "2026-12-25", "note": "blind copy; glosses of the whole volume copied, key extended to 134 numbers, hardie corrected (issue #3824, with Claude Opus 5.6)", "source": "https://github.com/dbourdeau/cyphersolver/issues/3824"}
   ],
   "texts": [
    {
@@ -184,7 +192,7 @@
      "grade": "A",
      "by": "AI language-model agent (Claude Sonnet 5.5, write-up session for Daniel Bourdeau; a model reading against the image, not a person)",
      "date": "2026-11-04",
-     "note": "Read as a sentence against the full-resolution image: one complete French sentence of 1659 (despagne, ardie = hardie, dittes), 40 words of which 12 come from the cipher, with no hole; the cipher words agree with the gloss written above them. The earlier 50% sentence score came from the markup of reading.md, not from the text. The sentence is short and its political sense (which Queen, which Mancini) is an interpretation; no person has read it."
+     "note": "Read as a sentence against the full-resolution image: one complete French sentence of 1659 (despagne, hardie, dittes), 40 words of which 12 come from the cipher, with no hole; the cipher words agree with the gloss written above them. The earlier 50% sentence score came from the markup of reading.md, not from the text. The sentence is short and its political sense (which Queen, which Mancini) is an interpretation; no person has read it."
     }
    }
   ],

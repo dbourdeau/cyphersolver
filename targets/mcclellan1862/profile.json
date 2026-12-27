@@ -1,0 +1,3486 @@
+{
+ "schema_version": 1,
+ "target": "mcclellan1862",
+ "title": "Union route-cipher telegrams of January to 11 March 1862 from the War Department telegraph files (NARA M473, rolls 10-12): Lander, Rosecrans, Banks, McClellan, Halleck, Eckert and Stager",
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "Route cipher on whole words with code names (Stager's system as used on the War Department lines). A first word (Egypt 6, Burmah 7, China 8, Austria 9, Amboy 10, Georgia 11, ...) gives the number of lines; six columns are taken off up 1, down 6, up 2, down 3, up 5, down 4, with a blind word after every column. McClellan's headquarters line to Banks and Stone used other tables and a five-column route; one Cairo telegram (011-0721) uses twelve lines sent in half-columns, up 6, down 1, up 5, down 2, up 4, down 3.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 2065,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "not applicable",
+  "word_division": "kept",
+  "notes": "The signs are whole English words; code names (Andes = McClellan, Alden = Halleck, Anthon = Rosecrans, Humboldt = Lander, Twinkle = Romney, Opal = Winchester, Ocean = Washington, Koran = Ohio, whist = regiments, whale = cavalry, wharf = infantry, whack = artillery) are listed in codewords.tsv with their source. Same family as mcclellan1861 and the ledgers of eckert1862."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "The receiving offices read every telegram in 1862 ('Translated' is pencilled on several). Clear texts are printed for some in Official Records ser. 1 vols. 7 and 51 pt 1 (listed per document); the rest were not found in the OR volumes searched (OR ser. 1 vol. 8 not searched). Sears (1989) not checked.",
+   "found": "during attempt",
+   "used": true
+  },
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "inputs": [
+   "images"
+  ],
+  "attack": "known plaintext",
+  "tools": [
+   "rule.py",
+   "dec.py",
+   "table2.py",
+   "special.py",
+   "halfcol.py",
+   "mcc0365.py",
+   "route5.py",
+   "sections_all.py",
+   "check_readings.py"
+  ],
+  "human_role": "Andrew Beling set the search and the order of work. AI agents transcribed and decoded; no person has checked the texts against the images yet."
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "what": "Indicator tables and routes learned from matched telegrams of the same rolls, frozen (sha256) and tested on ten held-out matched telegrams: 618 of 648 words in the order of the ledger clear texts.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "what": "Unmatched telegrams decoded with the frozen rule; further tables and routes found after the freeze are marked.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "provenance": "contributed",
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Rule learned on matched pages, that is, telegrams of the same rolls with a clear text in the ledgers or in print; frozen, tested on held-out pages, then applied to the unmatched ones.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "fraction_read": 0.962,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "8239 of 8567 cipher words placed in clear-text order or identified as blinds (work counts.py); indicators and hour words (172) not included.",
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "not applicable",
+   "notes": "Transposition of whole words. The rule was frozen before ten held-out matched telegrams were opened and placed 618 of 648 of their words in the order of the 1862 ledger texts."
+  },
+  "gaps": [
+   {
+    "item": "010-1129 (Cumberland to Stager, 31 Jan; 57 words): not read",
+    "blocker": "illegible",
+    "detail": "Faint pencil; many words doubtful on the only image, and no reading of the grid gives running text. The original sheet (NARA RG 107) would settle it."
+   },
+   {
+    "item": "012-0548 (Cincinnati to Stager, 28 Feb; 51 words): not read",
+    "blocker": "illegible",
+    "detail": "Faint pencil with a struck word over line 6; the grid does not read. The original sheet would settle it."
+   },
+   {
+    "item": "012-0818 (Cleveland to Stager, 4 Mar; 62 words): not read",
+    "blocker": "illegible",
+    "detail": "Pencil partly traced over in ink that does not match the pencil (line 10); the grid does not read. The original sheet would settle it."
+   },
+   {
+    "item": "011-0231, section 2 (David, Cumberland, 5 Feb; 40 words): not read",
+    "blocker": "needs-physical-access",
+    "detail": "The underlined blinds fall at words 7, 19, 33 and 40, which fits no spacing; every 6x6 column order, 1,296 one-word deletion and insertion variants, and 12x3, 9x4, 18x2 and 7x5 grids with every rotation were tried. Only another copy (a repeat or the receiving office's decipher) would settle it; none is known."
+   },
+   {
+    "item": "012-0154, section 2 (Lander, Paw Paw, 22 Feb; 45 words seen): incomplete",
+    "blocker": "needs-physical-access",
+    "detail": "Page 2 of the telegram is not in the volume (stamped folios 94-97 run on without it). The marginal decipher or a copy in Eckert's received books would settle it."
+   },
+   {
+    "item": "011-1120, Europe section (Lander, Paw Paw, 19 Feb): breaks off",
+    "blocker": "needs-physical-access",
+    "detail": "The section starts at the foot of 1099 and its continuation is not in the volume (1100 is another message; the received copy 1120 has no second page)."
+   },
+   {"item": "011-0151, section 3 (Lander, Patterson Creek, 3 Feb): order of 28 words not settled", "blocker": "needs-physical-access", "detail": "The sense is clear, the word order is not. A second copy would settle it; none is known."},
+   {
+    "item": "010-0864, China section (Lander, Wheeling, 25 Jan): 14 of 58 words not placed",
+    "blocker": "needs-physical-access",
+    "detail": "The first 44 words read on five columns of eight; the last 14, from 'meagre', fit no layout tried (a sixth column, shifted windows, 2x6, 3x4). A second copy or a printed text would settle it; not in OR ser. 1 vol. 5."
+   },
+   {
+    "item": "012-0259 (Cairo to Stager, 24 Feb): 5 of 51 words not placed",
+    "blocker": "needs-physical-access",
+    "detail": "Column 4 was sent one row low; whether 'copper' is a sixth blind or the row-1 word, and the four words 'there effect office landed', stay unsettled. A ledger copy would settle it."
+   },
+   {
+    "item": "010-0162 to 0164 (Wheeling, 5 Jan): not transcribed",
+    "blocker": "illegible",
+    "detail": "Water stain hides words in several lines of the pencil sheet; the route cannot be tested. The original sheet would settle it."
+   },
+   {
+    "item": "010-0981 to 0984 (28 Jan, page 4 only): not read",
+    "blocker": "needs-physical-access",
+    "detail": "Pages 1-3 are not in the volume (folios 286-296, frames 0976-0987, searched)."
+   },
+   {
+    "item": "Lost words in sections that read (010-0182: 4; 011-0918: 2; 012-0365: 3; 012-0488, 012-0718: 1 each; 012-0923: 2; 012-1081 and 012-1201: 1 unread word each)",
+    "blocker": "illegible",
+    "detail": "Stain, tape or a scribble on the sheet; the grid gives each one's place, not its word."
+   },
+   {
+    "item": "Code words placed but not identified (mecca, Jonah, continued in 011-0919; random, returns, peasant in 011-0601)",
+    "blocker": "no-key-material",
+    "detail": "Not in the 1862 key (eckert1862, mssEC 24) or in the context; the Navy Official Records ser. 1 vol. 22 (Foote, Feb 1862) and OR ser. 1 vol. 8 (Halleck's St Louis traffic) are not on disk and may give the clear words."
+   }
+  ],
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "The receiving offices read every telegram in 1862; some clear texts are printed in the Official Records",
+    "date": "1862"
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "note": "Andrew Beling, with AI agents: telegrams found, copied and read, and the rule recovered",
+    "date": "2026-12-25"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "010-0077",
+    "label": "010-0077: T. T. Eckert to Wm Hunter, Cleveland, 1862-01-01",
+    "transcription": "transcription/010-0077.txt",
+    "decryption": "decryption/010-0077.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/010-0077.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 72,
+    "holes": 0,
+    "summary": "Eckert's personal New Year telegram to William Hunter at Cleveland: he hopes the family is well, has their letter of the twenty-ninth, is glad they are so comfortably settled, and is very busy and well. It shows the War Department's route cipher used for a private message, and a second section sent with no indicator word."
+   },
+   {
+    "doc": "010-0182",
+    "label": "010-0182: Geo. L. Hartsuff AAG (Rosecrans's HQ) to T. T. Eckert, 1862-01-05",
+    "transcription": "transcription/010-0182.txt",
+    "decryption": "decryption/010-0182.txt",
+    "reading_review": {"grade": "B", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Lost words on the sheet leave holes; otherwise plain. Not compared with the film."}, "reading": "reading/010-0182.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.967,
+    "cipher_words": 241,
+    "holes": 8,
+    "summary": "Rosecrans's staff passes on Kelley's news of the first days of Jackson's Romney campaign: Jackson attacked Bath and drove the Union force back towards Hancock; the thirteenth [Indiana?] at Great Cacapon was attacked and fell back along the railroad; a heavy force is reported near Hancock, ten thousand strong; a Rebel party was routed, Sutton burned, and a mill and stores destroyed. It is the fullest account in the set of the Bath and Hancock fighting as reported to Wheeling."
+   },
+   {
+    "doc": "010-0356",
+    "label": "010-0356: (telegraph party) Cumberland to T. T. Eckert, 1862-01-14",
+    "transcription": "transcription/010-0356.txt",
+    "decryption": "decryption/010-0356.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/010-0356.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 65,
+    "holes": 0,
+    "summary": "The telegraph operator with Lander's command reports his plans: men go out in the morning to carry the wire across the river at Great Cacapon, though the line cannot be kept working until Lander clears the enemy out, and a line of couriers to Hancock will be ready on Wednesday. It shows how the military telegraph followed Lander's column along the Potomac."
+   },
+   {
+    "doc": "010-0444",
+    "label": "010-0444: McClellan (sent by Eckert) to F. W. Lander (via David), 1862-01-15",
+    "transcription": "transcription/010-0444.txt",
+    "decryption": "decryption/010-0444.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/010-0444.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 166,
+    "holes": 0,
+    "summary": "McClellan asks Lander for his full views on reoccupying Romney and on the disposition of the troops on the Upper Potomac when the army advances, and for a successor in command there, because he wants Lander with the main army in command of a light corps, \"as you did at Rich Mountain\". It is McClellan's own offer of a new command to Lander in the week before the Romney operations."
+   },
+   {
+    "doc": "010-0453",
+    "label": "010-0453: F. W. Lander to McClellan (Andes), 1862-01-15",
+    "transcription": "transcription/010-0453.txt",
+    "decryption": "decryption/010-0453.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/010-0453.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 160,
+    "holes": 0,
+    "summary": "Lander's answer to McClellan's telegram of the same day: he expected four to six regiments besides the Pennsylvania troops and can then handle Jackson; he has nine thousand infantry and eleven hundred cavalry, the railroad must be guarded, flatboats are being built at Cumberland, and from Grafton to Patterson Creek he can march with all he has. It gives his own count of his force in mid-January."
+   },
+   {
+    "doc": "010-0456",
+    "label": "010-0456: J. B. A. David (relaying Kelley and Rosecrans) to Lt Col Colburn / Hartsuff, 1862-01-15",
+    "transcription": "transcription/010-0456.txt",
+    "decryption": "decryption/010-0456.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/010-0456.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 259,
+    "holes": 0,
+    "summary": "Rosecrans forwards to McClellan's headquarters a dispatch from Kelley at Cumberland, saying the matter is not in his department: Kelley asks whether more Ohio troops are ordered into western Virginia, and urges that a force strengthen New Creek and reoccupy Fort Pendleton, since if Lander is beaten by Jackson nothing in the mountains can stop him; Lander holds both sides of the river at Patterson Creek and has planked the railroad bridge. It shows the two departments disputing who should guard the railroad."
+   },
+   {
+    "doc": "010-0467",
+    "label": "010-0467: F. W. Lander (operator David) to Capt. Marcy, chief of staff, 1862-01-16",
+    "transcription": "transcription/010-0467.txt",
+    "decryption": "decryption/010-0467.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/010-0467.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 72,
+    "holes": 0,
+    "summary": "Lander reports that his whole command has only six two-wheeled ambulance carts, and quotes the reply his brigade surgeon got from Wheeling when he asked for ambulances, stretchers and operating cases: \"You are out of our dept now\". It shows the supply gap left when Lander's command passed out of Rosecrans's department."
+   },
+   {
+    "doc": "010-0524",
+    "label": "010-0524: N. P. Banks to Gen. Seth Williams, 1862-01-17",
+    "transcription": "transcription/010-0524.txt",
+    "decryption": "decryption/010-0524.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/010-0524.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 85,
+    "holes": 0,
+    "summary": "Banks reports that General A. S. Williams at Hancock has been ordered by Lander to be ready at one hour's notice for a five-day forced march in winter bivouac; Williams's men are not fit for a winter march, his orders are to support Kelley, and Banks cannot direct him without instructions. It is the start of the dispute over Lander's order, answered in 010-0534."
+   },
+   {
+    "doc": "010-0530",
+    "label": "010-0530: S. Williams AAG (sent by Eckert) to F. W. Lander (via David), 1862-01-17",
+    "transcription": "transcription/010-0530.txt",
+    "decryption": "decryption/010-0530.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/010-0530.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 48,
+    "holes": 0,
+    "summary": "McClellan's headquarters tells Lander that about one hundred spare horses at Utopia and Parkersburg can be sent to him, that he should arrange it with Rosecrans, and that stretchers for his troops are ordered. It answers Lander's complaints about supply (010-0467)."
+   },
+   {
+    "doc": "010-0534",
+    "label": "010-0534: S. Williams AAG (sent by Eckert) to F. W. Lander (via David), 1862-01-17",
+    "transcription": "transcription/010-0534.txt",
+    "decryption": "decryption/010-0534.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/010-0534.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 101,
+    "holes": 0,
+    "summary": "On Banks's report of the same day (010-0524), McClellan asks Lander to explain his order to General A. S. Williams, whose troops have not been placed under Lander's control, and the service he means them for. It is the headquarters' check on Lander's attempt to draw Banks's troops into his own move."
+   },
+   {
+    "doc": "010-0535",
+    "label": "010-0535: A. V. Colburn (sent by Eckert) to F. W. Lander (via David), 1862-01-17",
+    "transcription": "transcription/010-0535.txt",
+    "decryption": "decryption/010-0535.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/010-0535.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 65,
+    "holes": 0,
+    "summary": "McClellan's headquarters sends Lander a copy of an Ohio order of 16 January: the 29th, 62nd, 66th and 67th Ohio are ordered to Romney, the first three to move the next day and the last on Saturday. It names the regiments that were to reinforce Lander."
+   },
+   {
+    "doc": "010-0544",
+    "label": "010-0544: F. W. Lander to McClellan (Andes), 1862-01-18",
+    "transcription": "transcription/010-0544.txt",
+    "decryption": "decryption/010-0544.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/010-0544.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 249,
+    "holes": 0,
+    "summary": "Lander reports the enemy at Romney twelve thousand strong with much artillery against his seven thousand infantry; he has acted \"against my better judgement\" in dividing his force to guard the railroad, means to call in the regiments at New Creek and attack, and asks that Banks show force at Shepherdstown and that more Ohio regiments guard the road from Grafton. The enemy's advance is at Burlington on the Northwestern Pike."
+   },
+   {
+    "doc": "010-0647",
+    "label": "010-0647: N. P. Banks to McClellan, 1862-01-19",
+    "transcription": "transcription/010-0647.txt",
+    "decryption": "decryption/010-0647.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/010-0647.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 55,
+    "holes": 0,
+    "summary": "Banks reports that his division has only four six-pounder smooth-bore guns, the others being scattered along the river, and that for the movement McClellan has suggested more must be furnished; he asks whether he may call on Stone or Dix. It concerns the movement McClellan proposes to him the same day (010-0648)."
+   },
+   {
+    "doc": "010-0648",
+    "label": "010-0648: McClellan to N. P. Banks, 1862-01-19",
+    "transcription": "transcription/010-0648.txt",
+    "decryption": "decryption/010-0648.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/010-0648.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 109,
+    "holes": 0,
+    "summary": "McClellan tells Banks that Lander reports the enemy twelve thousand strong at Romney, asks for General Williams's latest news of the enemy near Bath, and tells Banks to be ready for a prompt demonstration at Harpers Ferry or Shepherdstown; he wonders whether, by an advance with Lander, they might reach Winchester first. Jackson is reported in force at Bloomery Gap."
+   },
+   {
+    "doc": "010-0652",
+    "label": "010-0652: Rosecrans (Anthon), operator David to McClellan (Andes), 1862-01-19",
+    "transcription": "transcription/010-0652.txt",
+    "decryption": "decryption/010-0652.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/010-0652.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.989,
+    "cipher_words": 89,
+    "holes": 1,
+    "summary": "Rosecrans passes on word that the President will commission Hartsuff and Crawford as brigadiers if McClellan recommends them, and earnestly begs him to do so, for the service and as a personal favour to a man he has long felt drawn to. It is a staff-promotion request sent in the cipher."
+   },
+   {
+    "doc": "010-0856a",
+    "label": "010-0856a: A. V. Colburn (sent by Eckert) to Rosecrans (via David), 1862-01-25",
+    "transcription": "transcription/010-0856a.txt",
+    "decryption": "decryption/010-0856a.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/010-0856a.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 30,
+    "holes": 0,
+    "summary": "McClellan's headquarters asks Rosecrans how many available animals he can spare for Lander's column. Rosecrans's answer of the same day opens 010-0864."
+   },
+   {
+    "doc": "010-0856b",
+    "label": "010-0856b: S. Williams (sent by Eckert) to F. W. Lander (via David), 1862-01-25",
+    "transcription": "transcription/010-0856b.txt",
+    "decryption": "decryption/010-0856b.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/010-0856b.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 89,
+    "holes": 0,
+    "summary": "McClellan answers Lander's despatch of 12 January: Springfield, where troops could be supplied more easily, would be a better position for the present than Romney; and he asks on what basis Lander's request for more transportation is made, a movement or the occupation of Romney. It shows McClellan holding Lander back from Romney a week after Jackson had taken it."
+   },
+   {
+    "doc": "010-0864",
+    "label": "010-0864: F. W. Lander to T. T. Eckert, for McClellan, 1862-01-25",
+    "transcription": "transcription/010-0864.txt",
+    "decryption": "decryption/010-0864.txt",
+    "reading_review": {"grade": "B", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "The last 14 words of the China section are not placed. Not compared with the film."}, "reading": "reading/010-0864.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.955,
+    "cipher_words": 313,
+    "holes": 14,
+    "summary": "Two messages sent as one telegram (inferred from the content). The first is Rosecrans's answer to Colburn's question of the same day (010-0856): he has already spared Lander more horses than he should, the spare horses are not yet fit for service, and there are signs of guerrilla preparation on the frontier of his department. The second, signed Lander, sets out his plan to take position at Slane's cross roads near Bloomery Gap, asks again for a show of force at Shepherdstown, doubts the reports of Loring's strength and asks for mules for transportation."
+   },
+   {
+    "doc": "010-0881",
+    "label": "010-0881: S. Williams (sent by Eckert) to F. W. Lander (via David), 1862-01-25",
+    "transcription": "transcription/010-0881.txt",
+    "decryption": "decryption/010-0881.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/010-0881.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 48,
+    "holes": 0,
+    "summary": "McClellan's headquarters tells Lander that Captain Thompson, assistant quartermaster, will leave Washington on Monday to join him, and asks whether he has business for him there and which route he should take. Thompson's instructions on transportation are mentioned again in 010-0920."
+   },
+   {
+    "doc": "010-0882",
+    "label": "010-0882: Rosecrans (Anthon) to Lt Col Colburn, 1862-01-24",
+    "transcription": "transcription/010-0882.txt",
+    "decryption": "decryption/010-0882.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/010-0882.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 107,
+    "holes": 0,
+    "summary": "Rosecrans answers Colburn: Kelley thinks the Ohio regiments should go on to Lander; two batteries for Lander reach Parkersburg the next day, but no troops have come for Rosecrans himself; the weather is bad; and he asks for a regiment or two of spare cavalry for \"a very important enterprise in Jefferson County\". The printed text confirms three code names (Brutus, way, whale)."
+   },
+   {
+    "doc": "010-0885",
+    "label": "010-0885: T. T. Eckert to Anson Stager, 1862-01-25",
+    "transcription": "transcription/010-0885.txt",
+    "decryption": "decryption/010-0885.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/010-0885.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 59,
+    "holes": 0,
+    "summary": "Eckert tells Stager that Colburn says a few days' delay before Stager reports makes no difference, so Stager can safely take a day or two to arrange his business before leaving. The blind words themselves spell a private message: \"tell Mrs Jolly am well\"."
+   },
+   {
+    "doc": "010-0920",
+    "label": "010-0920: S. Williams (sent by Eckert) to F. W. Lander (via David), 1862-01-27",
+    "transcription": "transcription/010-0920.txt",
+    "decryption": "decryption/010-0920.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/010-0920.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 107,
+    "holes": 0,
+    "summary": "McClellan asks for the exact position of Lander's force, thinks a position at or near Springfield best for countering the enemy, and fears that at Slane's cross roads Lander's present force could be attacked in front and rear by Jackson's and Loring's columns; Captain Thompson will be instructed on transportation. The printed text settles two code words the key lacks."
+   },
+   {
+    "doc": "010-0922",
+    "label": "010-0922: S. Williams (sent by Eckert) to F. W. Lander (via David), 1862-01-27",
+    "transcription": "transcription/010-0922.txt",
+    "decryption": "decryption/010-0922.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/010-0922.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 48,
+    "holes": 0,
+    "summary": "McClellan asks Lander to report what portion of his command is well armed and what portion poorly, and the character of its arms. It goes with 010-0920 of the same day."
+   },
+   {
+    "doc": "010-0924",
+    "label": "010-0924: S. Williams to C. P. Stone, 1862-01-27",
+    "transcription": "transcription/010-0924.txt",
+    "decryption": "decryption/010-0924.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/010-0924.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 69,
+    "holes": 0,
+    "summary": "McClellan declines Stone's proposed plan of operations against the enemy near Leesburg and orders him to make no movement across the river until further orders. It shows the Danube code word used for the enemy on Stone's line."
+   },
+   {
+    "doc": "010-1015",
+    "label": "010-1015: Eckert (for Halleck) to E. C. Bush, St Louis, 1862-01-29",
+    "transcription": "transcription/010-1015.txt",
+    "decryption": "decryption/010-1015.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/010-1015.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 60,
+    "holes": 0,
+    "summary": "McClellan passes to Halleck a deserter's report that Beauregard had not left Centreville four days before, but that officers said he was under orders to go to Kentucky with fifteen regiments from the Army of the Potomac. The print gives it as a joint message to Halleck and Buell; this is Halleck's copy, and the print confirms the code names Empire and Legend."
+   },
+   {
+    "doc": "010-1049",
+    "label": "010-1049: T. T. Eckert to Wm Hunter, Cleveland, 1862-01-30",
+    "transcription": "transcription/010-1049.txt",
+    "decryption": "decryption/010-1049.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/010-1049.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 71,
+    "holes": 0,
+    "summary": "An office message and a family one in one telegram: someone has cancelled Eckert's order for hooks to hang messages on, the books received are not needed, and the hooks should be sent at once; then to \"Mrs Jolly\" (Mrs Eckert, from context): her letter of the twenty-seventh received, Stager has arrived, the Secretary of War will give every facility, and Eckert needs his boots."
+   },
+   {
+    "doc": "010-1111",
+    "label": "010-1111: Porter, provost marshal (sent by Eckert) to Boyle, Louisville, 1862-01-31",
+    "transcription": "transcription/010-1111.txt",
+    "decryption": "decryption/010-1111.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/010-1111.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 48,
+    "holes": 0,
+    "summary": "The provost marshal passes on the Secretary of War's order that John Freese, who holds a pass from Rosecrans to go beyond the federal lines, be arrested if found in Buell's department and held until further orders. It shows the cipher used for a provost-marshal order to the Department of the Ohio."
+   },
+   {
+    "doc": "010-1114",
+    "label": "010-1114: L. C. Weir to Anson Stager, 1862-01-31",
+    "transcription": "transcription/010-1114.txt",
+    "decryption": "decryption/010-1114.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/010-1114.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 280,
+    "holes": 0,
+    "summary": "Weir reports that General Cullum, Halleck's chief of staff, objects to Wilson building the new military telegraph line because Wilson is unknown at headquarters, and has ordered Weir to build it at once. Weir would rather Wilson built it and asks Stager what to do. It shows the quarrel over who ran the military telegraph in Halleck's department."
+   },
+   {
+    "doc": "010-1118",
+    "label": "010-1118: Rosecrans, signed Brown to Lt Col Colburn, 1862-01-31",
+    "transcription": "transcription/010-1118.txt",
+    "decryption": "decryption/010-1118.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/010-1118.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 119,
+    "holes": 0,
+    "summary": "Rosecrans asks McClellan's office to make Hartsuff a brigadier and put him under his command, and offers, with 3,500 more men for the Big Sandy and Kanawha column, to cut the Virginia and Tennessee railroad within six or seven weeks. The printed text matches the decipher once the code words are resolved."
+   },
+   {
+    "doc": "010-1129",
+    "label": "010-1129: (Cumberland) to A. Stager, 1862-01-31",
+    "transcription": "transcription/010-1129.txt",
+    "decryption": "decryption/010-1129.txt",
+    "reading": "reading/010-1129.md",
+    "language": "en",
+    "state": "decoded, not read",
+    "read_share": 0.0,
+    "cipher_words": 57,
+    "holes": 57,
+    "summary": "A short telegram in faint pencil from Cumberland to Stager about line material and a move to be made; it has not been read. A few words stand out (\"telegraphed you\", \"answer please\", \"tonight\", \"tomorrow\"), and two code words of the key, Chester [attack] and Anthon [Rosecrans]."
+   },
+   {
+    "doc": "010-1133",
+    "label": "010-1133: Eckert to Rosecrans (via David), 1862-01-31",
+    "transcription": "transcription/010-1133.txt",
+    "decryption": "decryption/010-1133.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/010-1133.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 66,
+    "holes": 0,
+    "summary": "McClellan's answer to Rosecrans's request of the same day (010-1118): he has no objection to recommending Major Crawford and Captain Hartsuff as brigadiers, but cannot replace them on Rosecrans's staff; if Rosecrans can find officers in his own command to replace them, the recommendation will be made."
+   },
+   {
+    "doc": "011-0122",
+    "label": "011-0122: Eckert to Rosecrans (via David), 1862-02-02",
+    "transcription": "transcription/011-0122.txt",
+    "decryption": "decryption/011-0122.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/011-0122.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 72,
+    "holes": 0,
+    "summary": "McClellan orders three Ohio regiments and a battery at Grafton to be ready to move at a moment's notice to New Creek in support of Lander, who reports that he has driven the enemy out of Springfield and is advancing on Romney. The print matches the decipher and confirms the code words, including way for battery."
+   },
+   {
+    "doc": "011-0151",
+    "label": "011-0151: J. B. A. David (for Lander) to T. T. Eckert, 1862-02-03",
+    "transcription": "transcription/011-0151.txt",
+    "decryption": "decryption/011-0151.txt",
+    "reading_review": {"grade": "B", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Section 3 is clear word by word, but the order of 28 words is not settled. Not compared with the film."}, "reading": "reading/011-0151.md",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.825,
+    "cipher_words": 160,
+    "holes": 28,
+    "summary": "Lander reports on the arms of his command to McClellan's adjutant general: the 7th [West] Virginia and two Pennsylvania regiments need new arms (captured guns from Philippi, altered Belgian rifles liable to burst); his artillery has no side arms; he lists the revolvers and carbines of his cavalry; and he proposes to use the Andrews Sharpshooters, armed with Colt pistols, as mounted riflemen and supports for his guns. The last part reads in sense but its word order is not wholly settled."
+   },
+   {
+    "doc": "011-0200",
+    "label": "011-0200: Rosecrans (Anthon), office signed Brown to T. T. Eckert, 1862-02-04?",
+    "transcription": "transcription/011-0200.txt",
+    "decryption": "decryption/011-0200.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/011-0200.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 101,
+    "holes": 0,
+    "summary": "Rosecrans asks McClellan to order 1,300 Sharps carbines for the 2nd [West] Virginia Cavalry, which has only pistol carbines and short Enfields, so that he can send a regiment to Raleigh against the rebel cavalry; he adds what little news he has of the enemy toward Newbern. Two code words of places (Venus, Newborn) are not in the key."
+   },
+   {
+    "doc": "011-0231",
+    "label": "011-0231: J. B. A. David to T. T. Eckert, 1862-02-05",
+    "transcription": "transcription/011-0231.txt",
+    "decryption": "decryption/011-0231.txt",
+    "reading_review": {"grade": "B", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Section 1 reads; section 2 (40 words) is not read. Not compared with the film."}, "reading": "reading/011-0231.md",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.506,
+    "cipher_words": 81,
+    "holes": 40,
+    "summary": "David, Lander's telegraph operator, complains privately to Eckert that Lander asked him whether he had given Lander's plans to the enemy, and now cuts him; David will follow as best he can. The second half of the telegram has not been read."
+   },
+   {
+    "doc": "011-0242",
+    "label": "011-0242: E. M. Stanton (sent by Stager) to T. A. Scott (Ingress), Indianapolis, 1862-02-05",
+    "transcription": "transcription/011-0242.txt",
+    "decryption": "decryption/011-0242.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/011-0242.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 142,
+    "holes": 0,
+    "summary": "The Secretary of War rebukes his assistant secretary, then touring the West: Scott's messages are to be prepaid, he is to give no orders to Halleck, Buell or any other general, and his orders at Columbus, which caused complaint, will stand only because Stanton refused to change them. \"Your mission was one of inspection and for information, not for command.\""
+   },
+   {
+    "doc": "011-0301",
+    "label": "011-0301: J. B. A. David (for Lander) to T. T. Eckert, 1862-02-06",
+    "transcription": "transcription/011-0301.txt",
+    "decryption": "decryption/011-0301.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/011-0301.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 125,
+    "holes": 0,
+    "summary": "Lander reports that Romney is his again: his advance guard took seven prisoners but could not catch the enemy, who burned the bridges behind him. He asks for arms for his cavalry against bushwhackers and commends Colonel Gavin of the 7th Indiana and acting Brigadier General Tyler. The print gives the same text."
+   },
+   {
+    "doc": "011-0310",
+    "label": "011-0310: Rosecrans, signed Brown to Lt Col Colburn, 1862-02-06",
+    "transcription": "transcription/011-0310.txt",
+    "decryption": "decryption/011-0310.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/011-0310.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 84,
+    "holes": 0,
+    "summary": "Rosecrans passes on Lander's report that he holds Romney and is ten miles beyond it, asks why all the regiments should be kept at New Creek, and says his plan to break the Virginia and Tennessee railroad can be carried out soon; Floyd is fortifying at Newbern. The print gives the same text without \"three prisoners captured, no other news\" and names Floyd where the cipher has the code word James."
+   },
+   {
+    "doc": "011-0327",
+    "label": "011-0327: J. B. A. David to A. Stager, 1862-02-06",
+    "transcription": "transcription/011-0327.txt",
+    "decryption": "decryption/011-0327.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/011-0327.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 54,
+    "holes": 0,
+    "summary": "David, Lander's operator, complains that Lander gives him no satisfaction and orders him at the eleventh hour to follow him with the line, when David has only twelve miles of material; he asks Stager to order more and calls Lander's proceedings \"ridiculous in the extreme\"."
+   },
+   {
+    "doc": "011-0455",
+    "label": "011-0455: Eckert to J. B. A. David, 1862-02-07",
+    "transcription": "transcription/011-0455.txt",
+    "decryption": "decryption/011-0455.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/011-0455.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 54,
+    "holes": 0,
+    "summary": "Eckert answers David at Cumberland: he is glad the line is making headway but has no repair men in that region; the operator Ryan can go, and Eckert offers to send men from Washington if David says how much there is to rebuild."
+   },
+   {
+    "doc": "011-0601",
+    "label": "011-0601: Halleck's office (E. C. Bush) to McClellan (Andes), 1862-02",
+    "transcription": "transcription/011-0601.txt",
+    "decryption": "decryption/011-0601.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/011-0601.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 95,
+    "holes": 0,
+    "summary": "Halleck reports that a Confederate force is marching to reinforce another and that General Frost is moving from Pocahontas the same way; he will move troops to Doniphan to force Frost back or destroy the depot at Pocahontas. He asks McClellan to let him keep the Ohio battery and other troops ordered from his department to Kansas. Three code words (Random, Returns, Peasant) are not in the key."
+   },
+   {
+    "doc": "011-0720",
+    "label": "011-0720: Eckert to Anson Stager, 1862-02-14",
+    "transcription": "transcription/011-0720.txt",
+    "decryption": "decryption/011-0720.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/011-0720.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 107,
+    "holes": 0,
+    "summary": "Eckert tells Stager of Lander's dash on Bloomery Gap: thirteen of the enemy killed and sixty-five prisoners taken, seventeen of them officers, with Lander leading the charge himself after a forty-three mile march. McClellan \"paid him nice compliment\"; Banks reports the enemy at Winchester in great confusion."
+   },
+   {
+    "doc": "011-0721",
+    "label": "011-0721: J. J. S. Wilson for T. A. Scott to E. M. Stanton, 1862-02-14",
+    "transcription": "transcription/011-0721.txt",
+    "decryption": "decryption/011-0721.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/011-0721.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 84,
+    "holes": 0,
+    "summary": "Scott, back at Paducah, reports a strong letter from Halleck urging the plan Scott had sent from Louisville, to send well-disciplined forces west; if given the number of men stated, Halleck \"is willing to stake his military reputation on complete success in that region before the tenth April\". It is the one telegram of the set sent by a half-column route, with a blind after every six words."
+   },
+   {
+    "doc": "011-0723",
+    "label": "011-0723: Halleck (E. C. Bush) to McClellan, 1862-02-14",
+    "transcription": "transcription/011-0723.txt",
+    "decryption": "decryption/011-0723.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/011-0723.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 66,
+    "holes": 0,
+    "summary": "Halleck reports twelve batteries, about sixty guns, at Cairo and moving south, some without horses, and asks McClellan for troops from the Army of the Potomac: he is not strong enough if the enemy concentrates on him. The print gives the same text without the cipher's \"number ten\" and the closing \"its confounded cold here\"."
+   },
+   {
+    "doc": "011-0918",
+    "label": "011-0918: Flag Officer Foote (sent by J. J. S. Wilson) to Eckert, 1862-02-16",
+    "transcription": "transcription/011-0918.txt",
+    "decryption": "decryption/011-0918.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/011-0918.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.987,
+    "cipher_words": 232,
+    "holes": 3,
+    "summary": "Foote's report from Cairo two days after he was wounded at Fort Donelson: his wound is slight; mortar boats are going up the river as fast as steamers can be found to tow them, ten mortars by Tuesday; four gunboats are badly disabled and he is short of men; he means to go up himself and be there for the next attack. It is the largest telegram in the set, and the clearest account of Wilson's way of sending."
+   },
+   {
+    "doc": "011-0923",
+    "label": "011-0923: Buell (Alvord) via Boyle to McClellan, 1862-02-17",
+    "transcription": "transcription/011-0923.txt",
+    "decryption": "decryption/011-0923.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/011-0923.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.952,
+    "cipher_words": 42,
+    "holes": 2,
+    "summary": "Buell says he must issue some of the arms meant for Tennessee, which he needs at once, and asks what the ten thousand stands of arms sent to Columbus, Ohio, are for. The print gives the same text."
+   },
+   {
+    "doc": "011-0993",
+    "label": "011-0993: Eckert to Anson Stager, 1862-02-17",
+    "transcription": "transcription/011-0993.txt",
+    "decryption": "decryption/011-0993.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/011-0993.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 118,
+    "holes": 0,
+    "summary": "A private telegram between the two heads of the military telegraph: McClellan was delighted to get the news first by Stager's line (\"tell Knights I will swear by the telegraph\") and called the previous day's work a complete success, which by the date is the fall of Fort Donelson. Eckert adds that the line at Budd's Ferry was begun the night Stager left and that the office's work has been immense."
+   },
+   {
+    "doc": "011-1073",
+    "label": "011-1073: J. T. Boyle to Eckert, for T. A. Scott, 1862-02-19",
+    "transcription": "transcription/011-1073.txt",
+    "decryption": "decryption/011-1073.txt",
+    "reading_review": {"grade": "B", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Rough telegraph wording; the sense holds. Not compared with the film."}, "reading": "reading/011-1073.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 66,
+    "holes": 0,
+    "summary": "A message about a man indicted for treason who has been given a permit to go to Cairo: feeling at Louisville runs high against him, and Halleck has been advised to hold him in military custody and send him to Ohio until further orders. It ends \"I would rejoice in hanging him\". The man's name and the sender and recipient rest on code words that are not settled."
+   },
+   {
+    "doc": "011-1120",
+    "label": "011-1120: F. W. Lander (operator David) to R. B. Marcy, 1862-02-19",
+    "transcription": "transcription/011-1120.txt",
+    "decryption": "decryption/011-1120.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/011-1120.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 272,
+    "holes": 0,
+    "summary": "Lander reports that he has concentrated his infantry and artillery at Paw Paw and will move on Winchester by a bivouac march whenever ordered, with forage and subsistence for five days, a ferry to the Maryland shore and a wagon road along the tow path to Cumberland. He asks that Grover be made a brigadier with Williams's command, and ends \"if I dont take Winchester hang me ... I speak plainly after my experience of Banks at Edwards Ferry and Williams at Hancock\". The last section breaks off where the surviving pages end."
+   },
+   {
+    "doc": "011-1172",
+    "label": "011-1172: Eckert to J. B. A. David, 1862-02-20",
+    "transcription": "transcription/011-1172.txt",
+    "decryption": "decryption/011-1172.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/011-1172.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 60,
+    "holes": 0,
+    "summary": "Eckert answers David about extending Lander's line to Winchester: he does not know the country and will do what Knell and Knight think best; he is short of operators and asks David to fill Ryan's place at Hancock with a first-class operator."
+   },
+   {
+    "doc": "012-0154",
+    "label": "012-0154: F. W. Lander (operator David) to McClellan (Andes), 1862-02-22",
+    "transcription": "transcription/012-0154.txt",
+    "decryption": "decryption/012-0154.txt",
+    "reading_review": {"grade": "B", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Section 1 reads; section 2 breaks off, its page is not in the volume. Not compared with the film."}, "reading": "reading/012-0154.md",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.726,
+    "cipher_words": 164,
+    "holes": 45,
+    "summary": "Lander reports that Jackson's whole force is said to be advancing on Bath from Winchester; if so, Lander will move on his rear by Bloomery Furnace \"and beat him to death\". He has beef cattle to feed his men, has cut his baggage down, and after reviewing and addressing the men says they are \"in the best possible condition for a fight\". The middle section is lost with a missing page."
+   },
+   {
+    "doc": "012-0164",
+    "label": "012-0164: Lander (Humboldt) to R. B. Marcy, 1862-02-23",
+    "transcription": "transcription/012-0164.txt",
+    "decryption": "decryption/012-0164.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/012-0164.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 71,
+    "holes": 0,
+    "summary": "Lander answers Marcy that scouting parties and spies have gone out to test Colonel Pond's report of the enemy's advance to Bath, and that his last telegram of the day was meant for Marcy but misdirected. The print gives the same text."
+   },
+   {
+    "doc": "012-0186",
+    "label": "012-0186: N. P. Banks to R. B. Marcy, 1862-02-23",
+    "transcription": "transcription/012-0186.txt",
+    "decryption": "decryption/012-0186.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/012-0186.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 80,
+    "holes": 0,
+    "summary": "Banks expects his forces to be in Virginia on Tuesday morning and no fight except at Winchester; he asks for the additional brigade, regular cavalry and artillery to join him at Harpers Ferry, and says \"there was never greater opportunity\". The print gives the same text."
+   },
+   {
+    "doc": "012-0244",
+    "label": "012-0244: Lander (Humboldt) to R. B. Marcy, 1862-02-24",
+    "transcription": "transcription/012-0244.txt",
+    "decryption": "decryption/012-0244.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/012-0244.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 48,
+    "holes": 0,
+    "summary": "Lander tells Marcy that he sent the same news of the enemy the day before, his own direct from Winchester, and that the officers at the Big Cacapon bridge had been stampeded by a lieutenant's report."
+   },
+   {
+    "doc": "012-0259",
+    "label": "012-0259: (Cairo) to A. Stager, 1862-02-24",
+    "transcription": "transcription/012-0259.txt",
+    "decryption": "decryption/012-0259.txt",
+    "reading": "reading/012-0259.md",
+    "language": "en",
+    "state": "decoded, not read",
+    "read_share": 0.902,
+    "cipher_words": 51,
+    "holes": 5,
+    "summary": "A service message: the Cairo office had passed on news brought by the first boat back from Columbus, which proved wrong when the other boats came back, and had at once sent a correction direct. It reads in order except for one cell and four words left over after the grid."
+   },
+   {
+    "doc": "012-0314",
+    "label": "012-0314: Eckert to Wm Hunter, Cleveland, 1862-02-25",
+    "transcription": "transcription/012-0314.txt",
+    "decryption": "decryption/012-0314.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/012-0314.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 77,
+    "holes": 0,
+    "summary": "A personal telegram from Eckert to his family in Cleveland: money was sent late because the Treasury was closed on account of a death in the President's family (Willie Lincoln died on 20 February), and Eckert cannot come home because there is too much to do. It shows the military cipher in private use, and it supports reading Irving as the President in early 1862."
+   },
+   {
+    "doc": "012-0365",
+    "label": "012-0365: McClellan to E. M. Stanton, 1862-02-26",
+    "transcription": "transcription/012-0365.txt",
+    "decryption": "decryption/012-0365.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/012-0365.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.979,
+    "cipher_words": 233,
+    "holes": 5,
+    "summary": "McClellan reports to the Secretary of War that the pontoon bridge at Harpers Ferry has been thrown by Captain Duane and asks brevets for Duane and three engineer lieutenants; 8,500 infantry, eighteen guns and cavalry are across, the heights are held, and G. W. Smith is reported to be expected at Winchester with 15,000 men. It is the longest McClellan telegram in the set and is sent in McClellan's own 1861 route with no indicator."
+   },
+   {
+    "doc": "012-0434",
+    "label": "012-0434: R. B. Marcy to McClellan, Sandy Hook, 1862-02-27",
+    "transcription": "transcription/012-0434.txt",
+    "decryption": "decryption/012-0434.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/012-0434.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 114,
+    "holes": 0,
+    "summary": "McClellan's chief of staff reports from Washington while McClellan is at Harpers Ferry: no word from Buell; Rosecrans ordered to guard the railroad bridges; Marcy has kept the plan of loading the army's subsistence at New York and Philadelphia; artillery and cavalry leave within two hours. It is one of the two telegrams in McClellan's 1861 route."
+   },
+   {
+    "doc": "012-0479",
+    "label": "012-0479: McClellan (sent by Eckert) to Lander (via David), 1862-02-27",
+    "transcription": "transcription/012-0479.txt",
+    "decryption": "decryption/012-0479.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/012-0479.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 125,
+    "holes": 0,
+    "summary": "McClellan tells Lander that the Harpers Ferry bridge is finished and 8,000 infantry are on the Virginia side; Lander is to take Williams's brigade and move on Martinsburg, rebuilding the railroad behind him. It is part of the run of telegrams before Lander's death on 2 March."
+   },
+   {
+    "doc": "012-0488",
+    "label": "012-0488: Halleck (Alden), office E. C. Bush to McClellan, 1862-02-27",
+    "transcription": "transcription/012-0488.txt",
+    "decryption": "decryption/012-0488.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/012-0488.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.991,
+    "cipher_words": 113,
+    "holes": 1,
+    "summary": "Halleck's No. 46: Pope is moving on New Madrid with 10,000 men, to be raised to 20,000 or 30,000; the Pocahontas expedition is being organized; with no news from Buell and no knowledge of Johnston's position, no move can be made on the Cumberland or Tennessee. It shows Halleck's St Louis office using the full set of western code names."
+   },
+   {
+    "doc": "012-0540",
+    "label": "012-0540: McClellan to Lander, 1862-02-27",
+    "transcription": "transcription/012-0540.txt",
+    "decryption": "decryption/012-0540.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/012-0540.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 48,
+    "holes": 0,
+    "summary": "McClellan asks Lander whether he received the message of the night before, says no permanent bridge can be made at Harpers Ferry, and asks how soon Lander can be in Martinsburg if the railroad is opened before Winchester is attacked. It is one of McClellan's last orders to Lander."
+   },
+   {
+    "doc": "012-0541",
+    "label": "012-0541: Halleck (E. C. Bush) to McClellan, 1862-02-28",
+    "transcription": "transcription/012-0541.txt",
+    "decryption": "decryption/012-0541.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/012-0541.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 147,
+    "holes": 0,
+    "summary": "Halleck's No. 48: Buell occupied Nashville on the 25th; Halleck proposes to send Grant up the Tennessee with cavalry and light artillery to break the railroad at Corinth, Jackson and Humboldt; the enemy is adding guns at Columbus and fortifying Island No. 10. The print confirms the code names of the western filling of the key."
+   },
+   {
+    "doc": "012-0548",
+    "label": "012-0548: (Cincinnati) to A. Stager, 1862-02-28",
+    "transcription": "transcription/012-0548.txt",
+    "decryption": "decryption/012-0548.txt",
+    "reading": "reading/012-0548.md",
+    "language": "en",
+    "state": "decoded, not read",
+    "read_share": 0.0,
+    "cipher_words": 51,
+    "holes": 51,
+    "summary": "A faint pencil telegram received at Cincinnati for Anson Stager, head of the military telegraph. It is not read: the words seen (papers, Stantons, Alden, correspondence, public, mail, movements, Eckert) suggest a message about papers and correspondence, but no route puts them in order."
+   },
+   {
+    "doc": "012-0656",
+    "label": "012-0656: N. P. Banks to Col. Colburn, 1862-03-01",
+    "transcription": "transcription/012-0656.txt",
+    "decryption": "decryption/012-0656.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/012-0656.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 55,
+    "holes": 0,
+    "summary": "Banks reports that the information gathered points strongly to the evacuation of Winchester and that he will make a strong reconnaissance toward it the next day; Williams is at Williamsport and Leonard is crossing. It is in Banks's own five-column form."
+   },
+   {
+    "doc": "012-0665",
+    "label": "012-0665: S. F. Barstow AAG (operator David) to McClellan, 1862-03-02",
+    "transcription": "transcription/012-0665.txt",
+    "decryption": "decryption/012-0665.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/012-0665.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 374,
+    "holes": 0,
+    "summary": "Lander's adjutant reports that Lander is very ill and, in his surgeons' opinion, unfit to lead in the field; the advance of Tyler's and Mason's commands toward Bloomery Gap has been halted; Barstow asks whether Lander's plan is to go on or the movement be made by rail. Lander died at Paw Paw that afternoon."
+   },
+   {
+    "doc": "012-0700",
+    "label": "012-0700: S. F. Barstow AAG to McClellan, 1862-03-02",
+    "transcription": "transcription/012-0700.txt",
+    "decryption": "decryption/012-0700.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/012-0700.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 72,
+    "holes": 0,
+    "summary": "Barstow, Lander's adjutant, reports that Lander has been sleeping under morphine for twenty hours; a heavy snowstorm has set in, and unless Washington orders otherwise by 2 p.m. he will order Tyler and Mason back to camp. Lander died at Paw Paw later that day."
+   },
+   {
+    "doc": "012-0702",
+    "label": "012-0702: S. F. Barstow AAG to McClellan, 1862-03-02",
+    "transcription": "transcription/012-0702.txt",
+    "decryption": "decryption/012-0702.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/012-0702.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 143,
+    "holes": 0,
+    "summary": "Barstow acknowledges McClellan's telegram: Dr Suckley will report Lander's condition, Tyler's and Mason's brigades are ordered back, the railroad will carry 5,000 men a day once the bridges are done, and the surgeons give little hope of Lander's recovery. Lander died the same afternoon."
+   },
+   {
+    "doc": "012-0718",
+    "label": "012-0718: Halleck to McClellan, 1862-03-03",
+    "transcription": "transcription/012-0718.txt",
+    "decryption": "decryption/012-0718.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/012-0718.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.994,
+    "cipher_words": 170,
+    "holes": 1,
+    "summary": "Halleck's No. 50: Pope will attack New Madrid and Columbus will be bombarded the next day; Halleck has had no word from Grant for a week, says Grant left his command without authority and went to Nashville, and names C. F. Smith as almost the only officer equal to the emergency. It is Halleck's well-known complaint about Grant after Fort Donelson, here in its cipher form."
+   },
+   {
+    "doc": "012-0790",
+    "label": "012-0790: Eckert to J. B. A. David, 1862-03-04",
+    "transcription": "transcription/012-0790.txt",
+    "decryption": "decryption/012-0790.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/012-0790.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 113,
+    "holes": 0,
+    "summary": "Eckert gives the operator David news from Harpers Ferry: Banks is at Charlestown and will hold the position, wealthy secessionists think their cause must go under, and the pontoon bridge over the Potomac is a complete success. It is office news between telegraph men, sent in the army cipher."
+   },
+   {
+    "doc": "012-0818",
+    "label": "012-0818: (Cleveland) to A. Stager, 1862-03-04",
+    "transcription": "transcription/012-0818.txt",
+    "decryption": "decryption/012-0818.txt",
+    "reading": "reading/012-0818.md",
+    "language": "en",
+    "state": "decoded, not read",
+    "read_share": 0.0,
+    "cipher_words": 62,
+    "holes": 62,
+    "summary": "A pencil telegram received at Cleveland for Anson Stager, partly gone over in ink. It is not read: the words seen (line, military, supply, wages, inspections, orders, road) suggest a message about the telegraph line and its men, but no route puts them in order."
+   },
+   {
+    "doc": "012-0840",
+    "label": "012-0840: N. Kimball, Lander's command to McClellan, 1862-03-04",
+    "transcription": "transcription/012-0840.txt",
+    "decryption": "decryption/012-0840.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/012-0840.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 101,
+    "holes": 0,
+    "summary": "Two days after Lander's death, Colonel Kimball reports that he has begun moving the troops by rail to Martinsburg as Lander had planned, and asks that Lander's aide, who had asked to be recalled, may stay with him until Shields arrives. The cipher names the aide Barton, where the print has Barstow."
+   },
+   {
+    "doc": "012-0897",
+    "label": "012-0897: S. P. Heintzelman to R. B. Marcy, 1862-03-05",
+    "transcription": "transcription/012-0897.txt",
+    "decryption": "decryption/012-0897.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/012-0897.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.986,
+    "cipher_words": 70,
+    "holes": 1,
+    "summary": "Heintzelman explains that his two scouts failed because the Confederates let no one cross the Potomac below the village and the river above is too high to ford; he has little faith in getting news across from Fort Lyon and asks whether someone can be sent from Aquia Creek or below. It uses the second five-column route seen in the Fort Lyon and Poolesville telegrams."
+   },
+   {
+    "doc": "012-0923",
+    "label": "012-0923: D. C. Buell to McClellan, 1862-03-06",
+    "transcription": "transcription/012-0923.txt",
+    "decryption": "decryption/012-0923.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/012-0923.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.992,
+    "cipher_words": 243,
+    "holes": 2,
+    "summary": "Buell reports the difficulty of getting his army over two rivers without transportation; Johnston is at Shelbyville and is said to expect 25,000 reinforcements; Garfield and Marshall in eastern Kentucky; Buell wants to meet Halleck at Louisville and opposes a provisional government for Tennessee. A decipherer's worksheet of 1862 survives with it."
+   },
+   {
+    "doc": "012-1027",
+    "label": "012-1027: Halleck (E. C. Bush) to E. M. Stanton (Indus), 1862-03-07",
+    "transcription": "transcription/012-1027.txt",
+    "decryption": "decryption/012-1027.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/012-1027.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 83,
+    "holes": 0,
+    "summary": "Halleck asks the Secretary of War that the departments of the Ohio and of the Missouri be put under one general head; if not, everything south of the Cumberland should be added to his department. If he has the general charge, he would leave Buell in command of his own department and army; Kansas could stay as it is. Four days later Halleck was given the combined western command."
+   },
+   {
+    "doc": "012-1081",
+    "label": "012-1081: Halleck to McClellan, 1862-03-08",
+    "transcription": "transcription/012-1081.txt",
+    "decryption": "decryption/012-1081.txt",
+    "reading_review": {"grade": "B", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Rough in places, with one unread word; the sense holds. Not compared with the film."}, "reading": "reading/012-1081.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.995,
+    "cipher_words": 188,
+    "holes": 1,
+    "summary": "Halleck's No. 57: still no returns from Grant; Pope's army, having turned Columbus, is to be withdrawn because the country is flooded and sent up the Tennessee; the line is to be pierced in the centre, with a landing at Savannah, Tennessee, near the railroad between Corinth and Henderson, unless General Smith prefers another point. It is the plan that led to Pittsburg Landing."
+   },
+   {
+    "doc": "012-1201",
+    "label": "012-1201: J. A. Dix to Eckert, 1862-03-10",
+    "transcription": "transcription/012-1201.txt",
+    "decryption": "decryption/012-1201.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/012-1201.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.983,
+    "cipher_words": 59,
+    "holes": 1,
+    "summary": "Dix reports the movement of the three regiments Marcy designated for Fort Monroe: seven companies of the 58th Pennsylvania have gone and the rest follow from Philadelphia; another regiment is expected from Annapolis Junction, and the 5th Maryland goes the next day. It is sent in a five-column route not otherwise seen in the set."
+   },
+   {
+    "doc": "012-1299",
+    "label": "012-1299: R. B. Marcy (through Eckert's office; copy signed Eckert) to McClellan via Caldwell, 1862-03-11",
+    "transcription": "transcription/012-1299.txt",
+    "decryption": "decryption/012-1299.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #4001 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in this review: connected telegraph English, slips and code names in brackets. The route and the checks reproduce with check_readings.py. Not compared with the film."}, "reading": "reading/012-1299.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 90,
+    "holes": 0,
+    "summary": "Sent on the day McClellan was relieved as general-in-chief: McClellan should at once tell the President and the Secretary of War what he proposes and is doing, and come to Washington that night, leaving most of his staff, because McDowell wants to see him before anyone else. The text ends with Marcy's name and an instruction to the operator to seal it and send it to McClellan quickly."
+   }
+  ],
+  "key_file": "codewords.tsv"
+ },
+ "documents": [
+  {
+   "id": "010-0077",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 10 (1 Jan-1 Feb 1862), frame(s) 010-0077 (catalog NAID 294559550)",
+   "date": "1862-01-01",
+   "year": 1862,
+   "country": "United States",
+   "route": "Washington: T. T. Eckert -> Wm Hunter, Cleveland",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 75,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/010-0077.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 72 of 72 cipher words."
+   }
+  },
+  {
+   "id": "010-0182",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 10 (1 Jan-1 Feb 1862), frame(s) 010-0182, 010-0184 (catalog NAID 294559550)",
+   "date": "1862-01-05",
+   "year": 1862,
+   "country": "United States",
+   "route": "Wheeling: Geo. L. Hartsuff AAG (Rosecrans's HQ) -> T. T. Eckert",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 247,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/010-0182.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 233 of 241 cipher words."
+   }
+  },
+  {
+   "id": "010-0356",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 10 (1 Jan-1 Feb 1862), frame(s) 010-0356 (catalog NAID 294559550)",
+   "date": "1862-01-14",
+   "year": 1862,
+   "country": "United States",
+   "route": "Cumberland: (telegraph party) Cumberland -> T. T. Eckert",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 66,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/010-0356.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 65 of 65 cipher words."
+   }
+  },
+  {
+   "id": "010-0444",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 10 (1 Jan-1 Feb 1862), frame(s) 010-0446 (catalog NAID 294559550)",
+   "date": "1862-01-15",
+   "year": 1862,
+   "country": "United States",
+   "route": "Washington: McClellan (sent by Eckert) -> F. W. Lander (via David)",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 169,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/010-0444.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 166 of 166 cipher words."
+   }
+  },
+  {
+   "id": "010-0453",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 10 (1 Jan-1 Feb 1862), frame(s) 010-0453 (catalog NAID 294559550)",
+   "date": "1862-01-15",
+   "year": 1862,
+   "country": "United States",
+   "route": "Patterson Creek: F. W. Lander -> McClellan (Andes)",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 163,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/010-0453.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 160 of 160 cipher words."
+   }
+  },
+  {
+   "id": "010-0456",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 10 (1 Jan-1 Feb 1862), frame(s) 010-0456 (catalog NAID 294559550)",
+   "date": "1862-01-15",
+   "year": 1862,
+   "country": "United States",
+   "route": "Cumberland / Wheeling: J. B. A. David (relaying Kelley and Rosecrans) -> Lt Col Colburn / Hartsuff",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 265,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/010-0456.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 259 of 259 cipher words."
+   }
+  },
+  {
+   "id": "010-0467",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 10 (1 Jan-1 Feb 1862), frame(s) 010-0467 (catalog NAID 294559550)",
+   "date": "1862-01-16",
+   "year": 1862,
+   "country": "United States",
+   "route": "Patterson Creek: F. W. Lander (operator David) -> Capt. Marcy, chief of staff",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 73,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/010-0467.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 72 of 72 cipher words."
+   }
+  },
+  {
+   "id": "010-0524",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 10 (1 Jan-1 Feb 1862), frame(s) 010-0524 (catalog NAID 294559550)",
+   "date": "1862-01-17",
+   "year": 1862,
+   "country": "United States",
+   "route": "Frederick: N. P. Banks -> Gen. Seth Williams",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 86,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/010-0524.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 85 of 85 cipher words."
+   }
+  },
+  {
+   "id": "010-0530",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 10 (1 Jan-1 Feb 1862), frame(s) 010-0530 (catalog NAID 294559550)",
+   "date": "1862-01-17",
+   "year": 1862,
+   "country": "United States",
+   "route": "Washington: S. Williams AAG (sent by Eckert) -> F. W. Lander (via David)",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 49,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/010-0530.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 48 of 48 cipher words."
+   }
+  },
+  {
+   "id": "010-0534",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 10 (1 Jan-1 Feb 1862), frame(s) 010-0534 (catalog NAID 294559550)",
+   "date": "1862-01-17",
+   "year": 1862,
+   "country": "United States",
+   "route": "Washington: S. Williams AAG (sent by Eckert) -> F. W. Lander (via David)",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 103,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/010-0534.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 101 of 101 cipher words."
+   }
+  },
+  {
+   "id": "010-0535",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 10 (1 Jan-1 Feb 1862), frame(s) 010-0535 (catalog NAID 294559550)",
+   "date": "1862-01-17",
+   "year": 1862,
+   "country": "United States",
+   "route": "Washington: A. V. Colburn (sent by Eckert) -> F. W. Lander (via David)",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 67,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/010-0535.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 65 of 65 cipher words."
+   }
+  },
+  {
+   "id": "010-0544",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 10 (1 Jan-1 Feb 1862), frame(s) 010-0544 (catalog NAID 294559550)",
+   "date": "1862-01-18",
+   "year": 1862,
+   "country": "United States",
+   "route": "Patterson Creek: F. W. Lander -> McClellan (Andes)",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 253,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/010-0544.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 249 of 249 cipher words."
+   }
+  },
+  {
+   "id": "010-0647",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 10 (1 Jan-1 Feb 1862), frame(s) 010-0647 (catalog NAID 294559550)",
+   "date": "1862-01-19",
+   "year": 1862,
+   "country": "United States",
+   "route": "Frederick: N. P. Banks -> McClellan",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 56,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/010-0647.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 55 of 55 cipher words."
+   }
+  },
+  {
+   "id": "010-0648",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 10 (1 Jan-1 Feb 1862), frame(s) 010-0648 (catalog NAID 294559550)",
+   "date": "1862-01-19",
+   "year": 1862,
+   "country": "United States",
+   "route": "Washington: McClellan -> N. P. Banks",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 111,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/010-0648.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 109 of 109 cipher words."
+   }
+  },
+  {
+   "id": "010-0652",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 10 (1 Jan-1 Feb 1862), frame(s) 010-0652 (catalog NAID 294559550)",
+   "date": "1862-01-19",
+   "year": 1862,
+   "country": "United States",
+   "route": "Wheeling: Rosecrans (Anthon), operator David -> McClellan (Andes)",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 91,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/010-0652.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 88 of 89 cipher words."
+   }
+  },
+  {
+   "id": "010-0856a",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 10 (1 Jan-1 Feb 1862), frame(s) 010-0856 (catalog NAID 294559550)",
+   "date": "1862-01-25",
+   "year": 1862,
+   "country": "United States",
+   "route": "Washington: A. V. Colburn (sent by Eckert) -> Rosecrans (via David)",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 31,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/010-0856a.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 30 of 30 cipher words."
+   }
+  },
+  {
+   "id": "010-0856b",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 10 (1 Jan-1 Feb 1862), frame(s) 010-0856 (catalog NAID 294559550)",
+   "date": "1862-01-25",
+   "year": 1862,
+   "country": "United States",
+   "route": "Washington: S. Williams (sent by Eckert) -> F. W. Lander (via David)",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 91,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/010-0856b.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 89 of 89 cipher words."
+   }
+  },
+  {
+   "id": "010-0864",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 10 (1 Jan-1 Feb 1862), frame(s) 010-0866, 010-0867 (catalog NAID 294559550)",
+   "date": "1862-01-25",
+   "year": 1862,
+   "country": "United States",
+   "route": "Wheeling: F. W. Lander -> T. T. Eckert, for McClellan",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 318,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/010-0864.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 299 of 313 cipher words."
+   }
+  },
+  {
+   "id": "010-0881",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 10 (1 Jan-1 Feb 1862), frame(s) 010-0881 (catalog NAID 294559550)",
+   "date": "1862-01-25",
+   "year": 1862,
+   "country": "United States",
+   "route": "Washington: S. Williams (sent by Eckert) -> F. W. Lander (via David)",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 49,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/010-0881.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 48 of 48 cipher words."
+   }
+  },
+  {
+   "id": "010-0882",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 10 (1 Jan-1 Feb 1862), frame(s) 010-0882 (catalog NAID 294559550)",
+   "date": "1862-01-24",
+   "year": 1862,
+   "country": "United States",
+   "route": "Wheeling: Rosecrans (Anthon) -> Lt Col Colburn",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Printed clear text: OR ser. 1 vol. 51 pt 1 p. 519."
+   },
+   "length": {
+    "tokens": 109,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/010-0882.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 107 of 107 cipher words."
+   }
+  },
+  {
+   "id": "010-0885",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 10 (1 Jan-1 Feb 1862), frame(s) 010-0885 (catalog NAID 294559550)",
+   "date": "1862-01-25",
+   "year": 1862,
+   "country": "United States",
+   "route": "Washington: T. T. Eckert -> Anson Stager",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 60,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/010-0885.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 59 of 59 cipher words."
+   }
+  },
+  {
+   "id": "010-0920",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 10 (1 Jan-1 Feb 1862), frame(s) 010-0920 (catalog NAID 294559550)",
+   "date": "1862-01-27",
+   "year": 1862,
+   "country": "United States",
+   "route": "Washington: S. Williams (sent by Eckert) -> F. W. Lander (via David)",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Printed clear text: OR ser. 1 vol. 51 pt 1 p. 521."
+   },
+   "length": {
+    "tokens": 109,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/010-0920.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 107 of 107 cipher words."
+   }
+  },
+  {
+   "id": "010-0922",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 10 (1 Jan-1 Feb 1862), frame(s) 010-0922 (catalog NAID 294559550)",
+   "date": "1862-01-27",
+   "year": 1862,
+   "country": "United States",
+   "route": "Washington: S. Williams (sent by Eckert) -> F. W. Lander (via David)",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 49,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/010-0922.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 48 of 48 cipher words."
+   }
+  },
+  {
+   "id": "010-0924",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 10 (1 Jan-1 Feb 1862), frame(s) 010-0924 (catalog NAID 294559550)",
+   "date": "1862-01-27",
+   "year": 1862,
+   "country": "United States",
+   "route": "Washington: S. Williams -> C. P. Stone",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Printed clear text: OR ser. 1 vol. 51 pt 1 p. 521."
+   },
+   "length": {
+    "tokens": 71,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/010-0924.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 69 of 69 cipher words."
+   }
+  },
+  {
+   "id": "010-1015",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 10 (1 Jan-1 Feb 1862), frame(s) 010-1015 (catalog NAID 294559550)",
+   "date": "1862-01-29",
+   "year": 1862,
+   "country": "United States",
+   "route": "Washington: Eckert (for Halleck) -> E. C. Bush, St Louis",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Printed clear text: OR ser. 1 vol. 7 p. 571."
+   },
+   "length": {
+    "tokens": 61,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/010-1015.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 60 of 60 cipher words."
+   }
+  },
+  {
+   "id": "010-1049",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 10 (1 Jan-1 Feb 1862), frame(s) 010-1049 (catalog NAID 294559550)",
+   "date": "1862-01-30",
+   "year": 1862,
+   "country": "United States",
+   "route": "Washington: T. T. Eckert -> Wm Hunter, Cleveland",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 74,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/010-1049.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 71 of 71 cipher words."
+   }
+  },
+  {
+   "id": "010-1111",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 10 (1 Jan-1 Feb 1862), frame(s) 010-1111 (catalog NAID 294559550)",
+   "date": "1862-01-31",
+   "year": 1862,
+   "country": "United States",
+   "route": "Washington: Porter, provost marshal (sent by Eckert) -> Boyle, Louisville",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 49,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/010-1111.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 48 of 48 cipher words."
+   }
+  },
+  {
+   "id": "010-1114",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 10 (1 Jan-1 Feb 1862), frame(s) 010-1114, 010-1115 (catalog NAID 294559550)",
+   "date": "1862-01-31",
+   "year": 1862,
+   "country": "United States",
+   "route": "St Louis: L. C. Weir -> Anson Stager",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 284,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/010-1114.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 280 of 280 cipher words."
+   }
+  },
+  {
+   "id": "010-1118",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 10 (1 Jan-1 Feb 1862), frame(s) 010-1118 (catalog NAID 294559550)",
+   "date": "1862-01-31",
+   "year": 1862,
+   "country": "United States",
+   "route": "Wheeling: Rosecrans, signed Brown -> Lt Col Colburn",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Printed clear text: OR ser. 1 vol. 51 pt 1 p. 522."
+   },
+   "length": {
+    "tokens": 121,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/010-1118.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 119 of 119 cipher words."
+   }
+  },
+  {
+   "id": "010-1129",
+   "read": "not read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 10 (1 Jan-1 Feb 1862), frame(s) 010-1129 (catalog NAID 294559550)",
+   "date": "1862-01-31",
+   "year": 1862,
+   "country": "United States",
+   "route": "Cumberland: (Cumberland) -> A. Stager",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 58,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/010-1129.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 0 of 57 cipher words."
+   }
+  },
+  {
+   "id": "010-1133",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 10 (1 Jan-1 Feb 1862), frame(s) 010-1133 (catalog NAID 294559550)",
+   "date": "1862-01-31",
+   "year": 1862,
+   "country": "United States",
+   "route": "Washington: Eckert -> Rosecrans (via David)",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 67,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/010-1133.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 66 of 66 cipher words."
+   }
+  },
+  {
+   "id": "011-0122",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 11 (Feb 1862), frame(s) 011-0122 (catalog NAID 294560690)",
+   "date": "1862-02-02",
+   "year": 1862,
+   "country": "United States",
+   "route": "Washington: Eckert -> Rosecrans (via David)",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Printed clear text: OR ser. 1 vol. 51 pt 1 pp. 522-523."
+   },
+   "length": {
+    "tokens": 74,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/011-0122.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 72 of 72 cipher words."
+   }
+  },
+  {
+   "id": "011-0151",
+   "read": "read in part",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 11 (Feb 1862), frame(s) 011-0152 (catalog NAID 294560690)",
+   "date": "1862-02-03",
+   "year": 1862,
+   "country": "United States",
+   "route": "Patterson Creek: J. B. A. David (for Lander) -> T. T. Eckert",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 163,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/011-0151.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 132 of 160 cipher words."
+   }
+  },
+  {
+   "id": "011-0200",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 11 (Feb 1862), frame(s) 011-0201 (catalog NAID 294560690)",
+   "date": "1862-02-04?",
+   "year": 1862,
+   "country": "United States",
+   "route": "Wheeling: Rosecrans (Anthon), office signed Brown -> T. T. Eckert",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 103,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/011-0200.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 101 of 101 cipher words."
+   }
+  },
+  {
+   "id": "011-0231",
+   "read": "read in part",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 11 (Feb 1862), frame(s) 011-0231 (catalog NAID 294560690)",
+   "date": "1862-02-05",
+   "year": 1862,
+   "country": "United States",
+   "route": "Cumberland: J. B. A. David -> T. T. Eckert",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 83,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/011-0231.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 41 of 81 cipher words."
+   }
+  },
+  {
+   "id": "011-0242",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 11 (Feb 1862), frame(s) 011-0242 (catalog NAID 294560690)",
+   "date": "1862-02-05",
+   "year": 1862,
+   "country": "United States",
+   "route": "Washington: E. M. Stanton (sent by Stager) -> T. A. Scott (Ingress), Indianapolis",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ],
+    "source": "Clear copy of the time: Huntington Library, Eckert's ledger mssEC15 p.13 (first sentence)."
+   },
+   "length": {
+    "tokens": 146,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/011-0242.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 142 of 142 cipher words."
+   }
+  },
+  {
+   "id": "011-0301",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 11 (Feb 1862), frame(s) 011-0301 (catalog NAID 294560690)",
+   "date": "1862-02-06",
+   "year": 1862,
+   "country": "United States",
+   "route": "Patterson Creek: J. B. A. David (for Lander) -> T. T. Eckert",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Printed clear text: OR ser. 1 vol. 51 pt 1 pp. 525-526."
+   },
+   "length": {
+    "tokens": 127,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/011-0301.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 125 of 125 cipher words."
+   }
+  },
+  {
+   "id": "011-0310",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 11 (Feb 1862), frame(s) 011-0310 (catalog NAID 294560690)",
+   "date": "1862-02-06",
+   "year": 1862,
+   "country": "United States",
+   "route": "Wheeling: Rosecrans, signed Brown -> Lt Col Colburn",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Printed clear text: OR ser. 1 vol. 51 pt 1 p. 525 (extract: Nearly complete: print omits the decode's 'three prisoners captured, no other news'. Print reads 'kept at New Creek' (decode 'vesper'); summaries.tsv wrongly says 'kept at Grafton'.)."
+   },
+   "length": {
+    "tokens": 85,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/011-0310.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 84 of 84 cipher words."
+   }
+  },
+  {
+   "id": "011-0327",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 11 (Feb 1862), frame(s) 011-0327 (catalog NAID 294560690)",
+   "date": "1862-02-06",
+   "year": 1862,
+   "country": "United States",
+   "route": "Cumberland: J. B. A. David -> A. Stager",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 55,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/011-0327.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 54 of 54 cipher words."
+   }
+  },
+  {
+   "id": "011-0455",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 11 (Feb 1862), frame(s) 011-0455 (catalog NAID 294560690)",
+   "date": "1862-02-07",
+   "year": 1862,
+   "country": "United States",
+   "route": "Washington: Eckert -> J. B. A. David",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 56,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/011-0455.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 54 of 54 cipher words."
+   }
+  },
+  {
+   "id": "011-0601",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 11 (Feb 1862), frame(s) 011-0601 (catalog NAID 294560690)",
+   "date": "1862-02",
+   "year": 1862,
+   "country": "United States",
+   "route": "St Louis: Halleck's office (E. C. Bush) -> McClellan (Andes)",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched. OR ser. 1 vol. 8 is not on disk."
+   },
+   "length": {
+    "tokens": 98,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/011-0601.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 95 of 95 cipher words."
+   }
+  },
+  {
+   "id": "011-0720",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 11 (Feb 1862), frame(s) 011-0720 (catalog NAID 294560690)",
+   "date": "1862-02-14",
+   "year": 1862,
+   "country": "United States",
+   "route": "Washington: Eckert -> Anson Stager",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 110,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/011-0720.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 107 of 107 cipher words."
+   }
+  },
+  {
+   "id": "011-0721",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 11 (Feb 1862), frame(s) 011-0721 (catalog NAID 294560690)",
+   "date": "1862-02-14",
+   "year": 1862,
+   "country": "United States",
+   "route": "Cairo: J. J. S. Wilson for T. A. Scott -> E. M. Stanton",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 85,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/011-0721.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 84 of 84 cipher words."
+   }
+  },
+  {
+   "id": "011-0723",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 11 (Feb 1862), frame(s) 011-0723 (catalog NAID 294560690)",
+   "date": "1862-02-14",
+   "year": 1862,
+   "country": "United States",
+   "route": "St Louis: Halleck (E. C. Bush) -> McClellan",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Printed clear text: OR ser. 1 vol. 7 p. 612 (extract: Complete (H. W. Halleck). Print omits the cipher's 'number ten' and the closing blind ('its confounded cold here').)."
+   },
+   "length": {
+    "tokens": 68,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/011-0723.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 66 of 66 cipher words."
+   }
+  },
+  {
+   "id": "011-0918",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 11 (Feb 1862), frame(s) 011-0921 (catalog NAID 294560690)",
+   "date": "1862-02-16",
+   "year": 1862,
+   "country": "United States",
+   "route": "Cairo: Flag Officer Foote (sent by J. J. S. Wilson) -> Eckert",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched. Related: OR ser. 1 vol. 7 pp. 624-625 (Halleck, 16 Feb, same news); ORN ser. 1 vol. 22 (not on disk) may print it. OR ser. 1 vol. 8 is not on disk."
+   },
+   "length": {
+    "tokens": 234,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/011-0918.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 229 of 232 cipher words."
+   }
+  },
+  {
+   "id": "011-0923",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 11 (Feb 1862), frame(s) 011-0923 (catalog NAID 294560690)",
+   "date": "1862-02-17",
+   "year": 1862,
+   "country": "United States",
+   "route": "Louisville: Buell (Alvord) via Boyle -> McClellan",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Printed clear text: OR ser. 1 vol. 7 p. 629."
+   },
+   "length": {
+    "tokens": 43,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/011-0923.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 40 of 42 cipher words."
+   }
+  },
+  {
+   "id": "011-0993",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 11 (Feb 1862), frame(s) 011-0993 (catalog NAID 294560690)",
+   "date": "1862-02-17",
+   "year": 1862,
+   "country": "United States",
+   "route": "Washington: Eckert -> Anson Stager",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 122,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/011-0993.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 118 of 118 cipher words."
+   }
+  },
+  {
+   "id": "011-1073",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 11 (Feb 1862), frame(s) 011-1073 (catalog NAID 294560690)",
+   "date": "1862-02-19",
+   "year": 1862,
+   "country": "United States",
+   "route": "Louisville: J. T. Boyle -> Eckert, for T. A. Scott",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 67,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/011-1073.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 66 of 66 cipher words."
+   }
+  },
+  {
+   "id": "011-1120",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 11 (Feb 1862), frame(s) 011-1098, 011-1120 (catalog NAID 294560690)",
+   "date": "1862-02-19",
+   "year": 1862,
+   "country": "United States",
+   "route": "Paw Paw: F. W. Lander (operator David) -> R. B. Marcy",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched. Related: OR ser. 1 vol. 51 pt 1 pp. 533-534 (This telegram (reading file 011-1120.md; 'if I dont take Winchester hang me') is not printed. Same day and matter: Marcy)."
+   },
+   "length": {
+    "tokens": 277,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/011-1120.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 272 of 272 cipher words."
+   }
+  },
+  {
+   "id": "011-1172",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 11 (Feb 1862), frame(s) 011-1172 (catalog NAID 294560690)",
+   "date": "1862-02-20",
+   "year": 1862,
+   "country": "United States",
+   "route": "Washington: Eckert -> J. B. A. David",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 62,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/011-1172.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 60 of 60 cipher words."
+   }
+  },
+  {
+   "id": "012-0154",
+   "read": "read in part",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 12 (Feb-Mar 1862), frame(s) 012-0154, 012-0155 (catalog NAID 294561894)",
+   "date": "1862-02-22",
+   "year": 1862,
+   "country": "United States",
+   "route": "Paw Paw: F. W. Lander (operator David) -> McClellan (Andes)",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched. Related: OR ser. 1 vol. 51 pt 1 p. 536 (Lander's telegram of 22 Feb is not printed; Marcy's reply of 23 Feb is: 'Your telegram of yesterday just received. Shoul)."
+   },
+   "length": {
+    "tokens": 167,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/012-0154.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 119 of 164 cipher words."
+   }
+  },
+  {
+   "id": "012-0164",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 12 (Feb-Mar 1862), frame(s) 012-0164 (catalog NAID 294561894)",
+   "date": "1862-02-23",
+   "year": 1862,
+   "country": "United States",
+   "route": "Paw Paw: Lander (Humboldt) -> R. B. Marcy",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Printed clear text: OR ser. 1 vol. 51 pt 1 p. 537."
+   },
+   "length": {
+    "tokens": 73,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/012-0164.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 71 of 71 cipher words."
+   }
+  },
+  {
+   "id": "012-0186",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 12 (Feb-Mar 1862), frame(s) 012-0186 (catalog NAID 294561894)",
+   "date": "1862-02-23",
+   "year": 1862,
+   "country": "United States",
+   "route": "(Frederick): N. P. Banks -> R. B. Marcy",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Printed clear text: OR ser. 1 vol. 51 pt 1 p. 535."
+   },
+   "length": {
+    "tokens": 81,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/012-0186.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 80 of 80 cipher words."
+   }
+  },
+  {
+   "id": "012-0244",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 12 (Feb-Mar 1862), frame(s) 012-0244 (catalog NAID 294561894)",
+   "date": "1862-02-24",
+   "year": 1862,
+   "country": "United States",
+   "route": "Paw Paw: Lander (Humboldt) -> R. B. Marcy",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 49,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/012-0244.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 48 of 48 cipher words."
+   }
+  },
+  {
+   "id": "012-0259",
+   "read": "not read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 12 (Feb-Mar 1862), frame(s) 012-0259 (catalog NAID 294561894)",
+   "date": "1862-02-24",
+   "year": 1862,
+   "country": "United States",
+   "route": "Cairo: (Cairo) -> A. Stager",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 52,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/012-0259.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 46 of 51 cipher words."
+   }
+  },
+  {
+   "id": "012-0314",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 12 (Feb-Mar 1862), frame(s) 012-0314 (catalog NAID 294561894)",
+   "date": "1862-02-25",
+   "year": 1862,
+   "country": "United States",
+   "route": "Washington: Eckert -> Wm Hunter, Cleveland",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 79,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/012-0314.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 77 of 77 cipher words."
+   }
+  },
+  {
+   "id": "012-0365",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 12 (Feb-Mar 1862), frame(s) 012-0367, 012-0368 (catalog NAID 294561894)",
+   "date": "1862-02-26",
+   "year": 1862,
+   "country": "United States",
+   "route": "Sandy Hook: McClellan -> E. M. Stanton",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Printed clear text: OR ser. 1 vol. 5 p. 727 (extract: Complete except the closing 'I send copy to President', which the print omits (signed Geo. B. McClellan). Print supports several decode readings: 'assisted', 'operations', 'proper', 'resist', 'couple', 'raining hard'.)."
+   },
+   "length": {
+    "tokens": 235,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/012-0365.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 228 of 233 cipher words."
+   }
+  },
+  {
+   "id": "012-0434",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 12 (Feb-Mar 1862), frame(s) 012-0434 (catalog NAID 294561894)",
+   "date": "1862-02-27",
+   "year": 1862,
+   "country": "United States",
+   "route": "Washington: R. B. Marcy -> McClellan, Sandy Hook",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Printed clear text: OR ser. 1 vol. 51 pt 1 p. 541."
+   },
+   "length": {
+    "tokens": 115,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/012-0434.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 114 of 114 cipher words."
+   }
+  },
+  {
+   "id": "012-0479",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 12 (Feb-Mar 1862), frame(s) 012-0479 (catalog NAID 294561894)",
+   "date": "1862-02-27",
+   "year": 1862,
+   "country": "United States",
+   "route": "Harpers Ferry: McClellan (sent by Eckert) -> Lander (via David)",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Printed clear text: OR ser. 1 vol. 51 pt 1 pp. 543-544."
+   },
+   "length": {
+    "tokens": 127,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/012-0479.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 125 of 125 cipher words."
+   }
+  },
+  {
+   "id": "012-0488",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 12 (Feb-Mar 1862), frame(s) 012-0489 (catalog NAID 294561894)",
+   "date": "1862-02-27",
+   "year": 1862,
+   "country": "United States",
+   "route": "St Louis: Halleck (Alden), office E. C. Bush -> McClellan",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched. Related: OR ser. 1 vol. 7 pp. 670-671 (Halleck's No. 46 to McClellan of 27 Feb (Pope on New Madrid, Pocahontas expedition) is not in vol. 7 or 51.1. Same matte); OR ser. 1 vol. 8 (not on disk) may print it. OR ser. 1 vol. 8 is not on disk."
+   },
+   "length": {
+    "tokens": 116,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/012-0488.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 112 of 113 cipher words."
+   }
+  },
+  {
+   "id": "012-0540",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 12 (Feb-Mar 1862), frame(s) 012-0540 (catalog NAID 294561894)",
+   "date": "1862-02-27",
+   "year": 1862,
+   "country": "United States",
+   "route": "Sandy Hook: McClellan -> Lander",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Printed clear text: OR ser. 1 vol. 51 pt 1 p. 543."
+   },
+   "length": {
+    "tokens": 49,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/012-0540.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 48 of 48 cipher words."
+   }
+  },
+  {
+   "id": "012-0541",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 12 (Feb-Mar 1862), frame(s) 012-0542 (catalog NAID 294561894)",
+   "date": "1862-02-28",
+   "year": 1862,
+   "country": "United States",
+   "route": "St Louis: Halleck (E. C. Bush) -> McClellan",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Printed clear text: OR ser. 1 vol. 7 pp. 671-672 (extract: Complete, including the postscript on guns at Columbus and Island No. 10 (H. W. Halleck); print omits 'Number forty-eight'. Print resolves code: Buell, Nashville, gunboats, Nelson's division, Grant, cavalry and light artillery, Tennessee, Pope's expedition, Paducah, Columbus; and 'destroy' for the decode's 'wild'.)."
+   },
+   "length": {
+    "tokens": 152,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/012-0541.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 147 of 147 cipher words."
+   }
+  },
+  {
+   "id": "012-0548",
+   "read": "not read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 12 (Feb-Mar 1862), frame(s) 012-0548 (catalog NAID 294561894)",
+   "date": "1862-02-28",
+   "year": 1862,
+   "country": "United States",
+   "route": "Cincinnati: (Cincinnati) -> A. Stager",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 52,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/012-0548.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 0 of 51 cipher words."
+   }
+  },
+  {
+   "id": "012-0656",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 12 (Feb-Mar 1862), frame(s) 012-0656 (catalog NAID 294561894)",
+   "date": "1862-03-01",
+   "year": 1862,
+   "country": "United States",
+   "route": "Sandy Hook: N. P. Banks -> Col. Colburn",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 56,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/012-0656.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 55 of 55 cipher words."
+   }
+  },
+  {
+   "id": "012-0665",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 12 (Feb-Mar 1862), frame(s) 012-0666 (catalog NAID 294561894)",
+   "date": "1862-03-02",
+   "year": 1862,
+   "country": "United States",
+   "route": "Camp Chase, Paw Paw: S. F. Barstow AAG (operator David) -> McClellan",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Printed clear text: OR ser. 1 vol. 51 pt 1 p. 545."
+   },
+   "length": {
+    "tokens": 379,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/012-0665.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 374 of 374 cipher words."
+   }
+  },
+  {
+   "id": "012-0700",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 12 (Feb-Mar 1862), frame(s) 012-0700 (catalog NAID 294561894)",
+   "date": "1862-03-02",
+   "year": 1862,
+   "country": "United States",
+   "route": "Camp Chase, Paw Paw: S. F. Barstow AAG -> McClellan",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Printed clear text: OR ser. 1 vol. 51 pt 1 p. 544."
+   },
+   "length": {
+    "tokens": 73,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/012-0700.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 72 of 72 cipher words."
+   }
+  },
+  {
+   "id": "012-0702",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 12 (Feb-Mar 1862), frame(s) 012-0703 (catalog NAID 294561894)",
+   "date": "1862-03-02",
+   "year": 1862,
+   "country": "United States",
+   "route": "Camp Chase, Paw Paw: S. F. Barstow AAG -> McClellan",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Printed clear text: OR ser. 1 vol. 51 pt 1 p. 545."
+   },
+   "length": {
+    "tokens": 145,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/012-0702.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 143 of 143 cipher words."
+   }
+  },
+  {
+   "id": "012-0718",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 12 (Feb-Mar 1862), frame(s) 012-0718 (catalog NAID 294561894)",
+   "date": "1862-03-03",
+   "year": 1862,
+   "country": "United States",
+   "route": "St Louis: Halleck -> McClellan",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Printed clear text: OR ser. 1 vol. 7 pp. 679-680."
+   },
+   "length": {
+    "tokens": 176,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/012-0718.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 169 of 170 cipher words."
+   }
+  },
+  {
+   "id": "012-0790",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 12 (Feb-Mar 1862), frame(s) 012-0790 (catalog NAID 294561894)",
+   "date": "1862-03-04",
+   "year": 1862,
+   "country": "United States",
+   "route": "Washington: Eckert -> J. B. A. David",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 115,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/012-0790.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 113 of 113 cipher words."
+   }
+  },
+  {
+   "id": "012-0818",
+   "read": "not read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 12 (Feb-Mar 1862), frame(s) 012-0818 (catalog NAID 294561894)",
+   "date": "1862-03-04",
+   "year": 1862,
+   "country": "United States",
+   "route": "Cleveland: (Cleveland) -> A. Stager",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 63,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/012-0818.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 0 of 62 cipher words."
+   }
+  },
+  {
+   "id": "012-0840",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 12 (Feb-Mar 1862), frame(s) 012-0840 (catalog NAID 294561894)",
+   "date": "1862-03-04",
+   "year": 1862,
+   "country": "United States",
+   "route": "Camp Chase, Paw Paw: N. Kimball, Lander's command -> McClellan",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Printed clear text: OR ser. 1 vol. 51 pt 1 p. 548."
+   },
+   "length": {
+    "tokens": 103,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/012-0840.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 101 of 101 cipher words."
+   }
+  },
+  {
+   "id": "012-0897",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 12 (Feb-Mar 1862), frame(s) 012-0897 (catalog NAID 294561894)",
+   "date": "1862-03-05",
+   "year": 1862,
+   "country": "United States",
+   "route": "Fort Lyon: S. P. Heintzelman -> R. B. Marcy",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 71,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/012-0897.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 69 of 70 cipher words."
+   }
+  },
+  {
+   "id": "012-0923",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 12 (Feb-Mar 1862), frame(s) 012-0923, 012-0924 (catalog NAID 294561894)",
+   "date": "1862-03-06",
+   "year": 1862,
+   "country": "United States",
+   "route": "Nashville: D. C. Buell -> McClellan",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched. Related: OR ser. 1 vol. 7 p. 679 (The 6 March telegram is not printed in vol. 7 (whose Union correspondence stops at 4 March, with a few later items) or i); OR ser. 1 vol. 10 pt 2 (not on disk) may print it. OR ser. 1 vol. 8 is not on disk."
+   },
+   "length": {
+    "tokens": 247,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/012-0923.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 241 of 243 cipher words."
+   }
+  },
+  {
+   "id": "012-1027",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 12 (Feb-Mar 1862), frame(s) 012-1027 (catalog NAID 294561894)",
+   "date": "1862-03-07",
+   "year": 1862,
+   "country": "United States",
+   "route": "St Louis: Halleck (E. C. Bush) -> E. M. Stanton (Indus)",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched. Related: OR ser. 1 vol. 7 p. 595 (Halleck's 7 March telegram to Stanton is not in vol. 7, 5 or 51.1 (beyond vol. 7's date range). Same proposal earlier: H); OR ser. 1 vol. 10 pt 2 (not on disk) may print it. OR ser. 1 vol. 8 is not on disk."
+   },
+   "length": {
+    "tokens": 85,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/012-1027.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 83 of 83 cipher words."
+   }
+  },
+  {
+   "id": "012-1081",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 12 (Feb-Mar 1862), frame(s) 012-1082 (catalog NAID 294561894)",
+   "date": "1862-03-08",
+   "year": 1862,
+   "country": "United States",
+   "route": "St Louis: Halleck -> McClellan",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched. Related: OR ser. 1 vol. 7 p. 682 (Halleck's No. 57 of 8 March is not in vol. 7 (or 5, 51.1). Same matter: Halleck to McClellan 4 Mar (Grant's neglect of o); OR ser. 1 vol. 10 pt 2 (not on disk) may print it. OR ser. 1 vol. 8 is not on disk."
+   },
+   "length": {
+    "tokens": 194,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/012-1081.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 187 of 188 cipher words."
+   }
+  },
+  {
+   "id": "012-1201",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 12 (Feb-Mar 1862), frame(s) 012-1201 (catalog NAID 294561894)",
+   "date": "1862-03-10",
+   "year": 1862,
+   "country": "United States",
+   "route": "(Baltimore): J. A. Dix -> Eckert",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 60,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/012-1201.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 58 of 59 cipher words."
+   }
+  },
+  {
+   "id": "012-1299",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, Telegrams Collected by the Office of the Secretary of War (Unbound), 1860-1870, microfilm M473, roll 12 (Feb-Mar 1862), frame(s) 012-1299 (catalog NAID 294561894)",
+   "date": "1862-03-11",
+   "year": 1862,
+   "country": "United States",
+   "route": "Washington: R. B. Marcy (through Eckert's office; copy signed Eckert) -> McClellan via Caldwell",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the time found; not found in the Official Records volumes searched."
+   },
+   "length": {
+    "tokens": 92,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/012-1299.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives catalog images (public domain), linked, not included",
+    "image_quality": "fair",
+    "notes": "tokens = words sent, indicators and hour words included. Placed in order or identified as blinds: 90 of 90 cipher words."
+   }
+  }
+ ]
+}

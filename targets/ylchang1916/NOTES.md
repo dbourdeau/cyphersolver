@@ -45,8 +45,72 @@ Brice Dudout answered a blind shape sheet on 16 Dec 2026 (issue #2532): 23 doubt
 
 - 0095a #10 (嶞, read 無), #16 (巴, read 如), 0091a #6 (穎, read 當): the sheet confirms the letters as transcribed, so the codes give characters the reading emends: they stay holes (the contributor counted 0095a 20/20 and 0091a 19/20). 0091a #12 (o where the files read a): not confirmed. Count unchanged: 233 of 266.
 
+
+## Second reading by two blind model readers (26 Dec 2026)
+
+Two readers (Claude Opus and Claude Sonnet, separate agents) copied every telegram of the table from the JACAR pages, without the key, the table, any earlier transcription or each other. The criterion was written and hashed before (SHA-256 15e2ae3e7a4a00dfb93e1aab54da40e494639d75fbaa40e4d421e2fbd7e073fb): a doubtful code becomes sure only if both give our four letters and the reading takes the code's own character; a sure code both read otherwise becomes doubtful; a reader needs 90 % on the sure codes. Controls: 218 and 220 of 233. The first set of pages given to the readers lacked the second sheet of 0115b (PDF p. 57); it was added and copied by the same two readers before any count was kept.
+
+Letters confirmed by both readers (14 codes): 0115b #25,26,33,36,39,47, 0131b #20, 0144a #8, 0145 #19,41,42, 0152b #2, 0160a #4,30. Down (3): 0131b #9, 0145 #9,47.
+
+**Count after review (26 Dec 2026): 235 of 266 codes sure (88.3 %).** Two readers can confirm the letters, not the sense. Nine of the 14 confirmed codes give a character that does not build sense where it stands, and `translation.md` leaves it out: 頍, 叱, 侍 (0115b #25, #39, #47), 旦 (0131b #20), 兇 (0144a #8, the sense wants 兄), 曹 (0145 #19, 0152b #2), 雌 and 筦 (0160a #4, #30). They stay holes, as in the section on issue #2532 above. The code `hala` 曹 also stands at 0145 #27, where the reading takes it for 有 (`hawe`) and 0152b #19 has `hawe`; 仍有望 ("there is still hope") fits #19 and 0152b #2 as well. So `hala` is probably a slip for `hawe` each time. Up: 0115b #26, #33, #36 (岑) and 0145 #41, #42 (烈武).
+
+One departure from the criterion as written: in 0145 #41 (炧 to 烈), 0145 #42 (棲 to 武), `reading.md` still showed the character from before the letters changed with the proposed re-reads, so the literal test ("the character in reading.md") failed although nothing is emended. Those codes are counted and the reading now shows the current code's character (strictly by the letter, the total would be 233). `translation.md` is not revised.
+
+Codes where the reading emends the code's character stay holes even where both readers confirm the letters. These are model readers of the same family as the first transcribers, not a person.
+
+| telegram | codes | sure | share | state |
+|---|---|---|---|---|
+| 0091a | 20 | 18 | 0.900 | read |
+| 0095a | 20 | 18 | 0.900 | read |
+| 0115b | 55 | 44 | 0.800 | read in part |
+| 0130b | 24 | 24 | 1.000 | read |
+| 0131b | 20 | 18 | 0.900 | read |
+| 0144a | 15 | 12 | 0.800 | read in part |
+| 0145 | 47 | 43 | 0.915 | read in part |
+| 0152b | 25 | 23 | 0.920 | read |
+| 0160a | 40 | 35 | 0.875 | read in part |
+
+## Letter sheet read by one person (27 Dec 2026)
+
+**Sheet 230 v3** (34 questions, 10 of them controls; valid at 9 controls right). Reader: Brice Dudout, who had already seen an
+earlier version of the sheet and is not an independent reader on these cells. Controls 9 of 10: the missed one is a q
+(0091a `toqo`) that he answered g. So one of the two q controls failed, in the direction q to g; the three g controls were right.
+
+The example letters and the frames of the sheets were chosen by an AI agent that knew the expected letters. Rules, keys and
+answers are in `sheets-2026-12-27/`; the order "rule first, answers after" rests on our own record.
+
+Rule: a doubtful code becomes sure only if every letter asked for it gets the transcription's letter and `reading.md` takes the
+code's own character. Nothing is downgraded.
+
+- Up: 0131b #9 `qexu` 當 and 0145 #9 `dalo` 千. **2 codes become sure.** On 26 December both model readers read these two codes
+  otherwise (`gexu`, `dala`).
+- 0160a #36 `toqo`: the letter q is confirmed, but `reading.md` shows 懸, the character of the older letters `taqo`, and not the
+  code's own 急. By the letter of the rule the code stays doubtful. 應急需 ("to meet urgent needs") makes sense; if the reading is
+  changed the code could be counted, 238 of 266, with no change of class.
+- Not confirmed, nothing changed: 0091a #12, 0115b #23, #24, #29, #40, #50, 0144a #4, 0145 #47, 0160a #15.
+
+Where the answer differs, the other letter gives these characters (proposed, not applied): 0091a #12 `jeko` 欲, which is what the
+reading already takes; 0115b #23 `qeqo` 用, #24 `dugu` 但, #29 `sugu` 逝, #40 `baru` 已; 0144a #4 `cicu` 吹; 0145 #47 `nicu` 腥;
+0160a #15 `huze` 捍. Both model readers of 26 December gave the same letters for 0091a #12, 0115b #24, #29, #40 and 0145 #47.
+
+**Count: 235 -> 237 of 266 codes sure (89.1 %).** The class stays read in part.
+
+| telegram | codes | sure | share | state |
+|---|---|---|---|---|
+| 0091a | 20 | 18 | 0.900 | read (floor, 2 holes) |
+| 0095a | 20 | 18 | 0.900 | read (floor, 2 holes) |
+| 0115b | 55 | 44 | 0.800 | read in part |
+| 0130b | 24 | 24 | 1.000 | read |
+| 0131b | 20 | 19 | 0.950 | read |
+| 0144a | 15 | 12 | 0.800 | read in part |
+| 0145 | 47 | 44 | 0.936 | read in part |
+| 0152b | 25 | 23 | 0.920 | read (floor, 2 holes) |
+| 0160a | 40 | 35 | 0.875 | read in part |
+
+No `sign_check` record, because one control was missed.
+
 ## Remaining gaps
-- Seven proposed upgrades (issue #2185: 4 code changes, 3 status-only) held as douteux until a second reader has checked the scans - blocker: workable
+- Issue #2185: after the second reading of 26 December, 0115b #26, #33, #36 and 0145 #41, #42 count as sure; 0144a #4 and 0160a #36 were not confirmed by both readers and stay douteux (27 December: 0160a #36 has its letters confirmed by one person, but the reading still shows 懸) - blocker: workable
 
 - Codes marked doubtful (status "douteux") or unread ([?]) in `decryption.txt` / `reading.md`.
 

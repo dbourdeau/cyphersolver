@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "target": "brock1814b",
- "title": "L. F. Brock's Hindsgavl reports of 9 and 10 January 1814 in a four-digit code (Riksarkivet RA-EA-5938, catalogue 11406): key found in the same archive (codebook 4000-4592), all six pages decoded (89.3% of words sure on our count), decoded, not read: needs a reading_review by another reader",
+ "title": "L. F. Brock's Hindsgavl reports of 9 and 10 January 1814 in a four-digit code (Riksarkivet RA-EA-5938, catalogue 11406): read in part with a codebook found in the same archive, 914 of 1,023 cipher words; part of the copied letter was printed in 1871",
  "documents": [
   {
    "id": "ra-ea5938-l0219-0009-p22-27",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Arkivverket / Riksarkivet (Oslo), RA-EA-5938 Christian Frederik, F/Fc/L0219/0009, PDF pp. 22-27",
    "date": "9-10 January 1814",
    "year": 1814,
@@ -20,9 +20,9 @@
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
-     "none"
+     "printed edition"
     ],
-    "source": "none: no decipherment on the pages or in the file; the archive's wrapper reads \"Rapporter fra Hindsgavl, jan. 1814 (udechifrerede)\""
+    "source": "part only: C. Th. Sørensen, Kampen om Norge (1871), II p. 74, prints the end of the letter of 28 December 1813 that Brock copies on pp. 26-27; no decipherment on the pages or in the file"
    },
    "length": {
     "tokens": 2130,
@@ -73,9 +73,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "No target, PR, issue or lead for L0219/0009 pp. 22-27 or for the codebook L0221/0003 pp. 61-64 (checked 22 Dec 2026 against origin/main 69c4edb71ab); catalogue 11406 says another key is needed. Norwegian 1814 source editions not checked.",
-   "found": "before attempt",
+   "exists": "partial",
+   "where": "C. Th. Sørensen, Kampen om Norge i Aarene 1813 og 1814 (1871), II p. 74 (end of Prince Frederik's letter of 28 December 1813, copied by Brock on pp. 26-27) and pp. 66-67 (substance of Romeling's talk with Carl Johan, pp. 22-23). Not a decipherment; Brock's reports were not found in print (searched 26 Dec 2026).",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -86,11 +86,12 @@
   "human_role": "Brice Dudout directs the work (choice of the lead, standing measurement rules). Claude Opus 5.5 found the codebook in the sister unit, transcribed it and four pages, wrote the protocol and metric, measured and read. Claude Opus 5.6 transcribed pages 23 and 26, read the codebook and all pages again and read the six pages. No person has read it.",
   "models": [
    "Claude Opus 5.5",
-   "Claude Opus 5.6"
+   "Claude Opus 5.6",
+   "Claude Sonnet 5.6"
   ],
-  "sessions": 2,
+  "sessions": 3,
   "first_date": "2026-12-22",
-  "last_date": "2026-12-22"
+  "last_date": "2026-12-26"
  },
  "solution": [
   {
@@ -125,10 +126,16 @@
    "kind": "reading",
    "what": "Pages 23 and 26 transcribed (610 and 648 groups, hashed before decoding), all six pages read a second time and decoded: 1023 words, 914 sure (89.3%), 106 probable, 3 unresolved, counted by count_words.py. The pre-registered measurement was not repeated.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Print search: Sørensen 1871 (II p. 74) prints the end of the letter of 28 December 1813 that Brock copies. Compared after the fact: 139 of 200 sure words and 16 of 25 probable words of that stretch stand identically in the print. Reading unchanged.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "not read",
+  "class": "read in part",
   "key": "not applicable",
   "method": "read with known key",
   "method_basis": "A codebook of the time kept in the same archive (Christian Frederik papers, L0221/0003 pp. 61-64), applied with the stroke rules of the file; not rebuilt.",
@@ -147,7 +154,7 @@
   },
   "fraction_read": 0.893,
   "fraction_read_method": "measured",
-  "fraction_read_source": "count_words.py on texts/words.txt: 914 of 1023 cipher words of pp. 22-27 sure (groups spell exactly the word); 106 probable; 3 unresolved.",
+  "fraction_read_source": "count_words.py on texts/words.txt: 914 of 1023 cipher words of pp. 22-27 sure (strict count); 106 probable; 3 unresolved.",
   "provenance": "contributed",
   "credits": [
    {
@@ -165,6 +172,11 @@
     "who": "bourdeau",
     "role": "new cipher",
     "note": "catalogue 11406 (hunt of 21 Dec 2026)"
+   },
+   {
+    "who": "sorensen_ct",
+    "role": "prior solution",
+    "note": "printed in 1871 the end of the letter of 28 December 1813 that Brock copies on pp. 26-27 (text only, no decipherment)"
    }
   ],
   "key_file": "key.tsv",
@@ -172,18 +184,32 @@
    {
     "doc": "ra-ea5938-l0219-0009-p22-27",
     "label": "Brock, Hindsgavl, 9 and 10 January 1814 (pp. 22-27)",
-    "transcription": ["transcriptions/transcription_p22.txt", "transcriptions/transcription_p23.txt", "transcriptions/transcription_p24_p25_p27.txt", "transcriptions/transcription_p26.txt"],
+    "transcription": [
+     "transcriptions/transcription_p22.txt",
+     "transcriptions/transcription_p23.txt",
+     "transcriptions/transcription_p24_p25_p27.txt",
+     "transcriptions/transcription_p26.txt"
+    ],
     "decryption": "texts/decode.txt",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4071 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read through with the English: connected Danish over six pages that agrees with the translation. The text printed in 1871 supports pp. 26-27. The 106 probable words are needed for the flow in places. The scans were not opened in the review."
+    },
     "reading": "texts/reading_da.md",
     "translation": "texts/translation_en.md",
     "language": "da",
-    "state": "decoded, not read",
+    "state": "read in part",
     "read_share": 0.893,
     "summary": "9 January: want of money makes peace necessary; Bernadotte refuses to let forage into Rendsborg, demands Norway, threatens to starve it and take Jutland and Funen, and says before Swedish generals that the King risks being dethroned; the ready silver and the papers of the duchies are in Rendsborg; an Allied general describes Bernadotte in confidence. 10 January: Brock copies Prince Friedrich's letter to the King of 28 December 1813 (date as we read it), which criticises the conduct of the war; the Landgrave weeps over advice not followed.",
-    "note": "1023 cipher words on six pages: sure 914 (89.3%), probable 106, unresolved 3. Read by its author (model); no reading_review."
+    "note": "1023 cipher words on six pages: sure 914 (89.3%), probable 106, unresolved 3. Read by its author (model); read as sentences in the review of PR #4071 (model, grade B).",
+    "cipher_words": 1023,
+    "holes": 109
    }
   ],
-  "notes": "Key found in the same archive and validated by one held-out measurement on the first pass. Days before the Peace of Kiel (14 Jan 1814). No image (Arkivverket shows no reuse licence).",
+  "notes": "Read in part, open avenues. Part of the copied letter was printed in 1871 (Sørensen), so the content of pp. 26-27 is not new; Brock's reports were not found in print. Days before the Peace of Kiel. No image (Arkivverket shows no reuse licence).",
   "gaps": [
    {
     "item": "106 probable and 3 unresolved words",
@@ -196,10 +222,11 @@
     "detail": "The second reading was made by a model that knew the decode."
    },
    {
-    "item": "reading_review",
+    "item": "reading by a person",
     "blocker": "workable",
     "detail": "No person has read it as sentences."
    }
-  ]
+  ],
+  "key_evidence": "A codebook of the time from another unit of the same archive (L0221/0003); one pre-registered held-out measurement passed (0.867 against 0.551 for the best of 200 controls); and a text printed in 1871 (Sørensen, II p. 74), found after the reading, agrees with the decode of pp. 26-27."
  }
 }

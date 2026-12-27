@@ -45,10 +45,11 @@ Current state (23 Dec 2026, evening), full account in `second_alphabet.md`:
 - **F. 20r line 14 is read: `عشره دراهم درهم عقار`, "(for every) ten dirhams, one dirham of drug".** 17 signs, key in `second_key.tsv`. The X is a letter, h; it had been taken as a word divider. Found from the sentence, which wants a quantity after "for every".
 - Eight repeats are required and all are there. One blemish: m is "2" once and "3" once; BnF Arabe 2616 has "2" both times. Checked on the full-size OPenn master (0274_0040.tif) and in BnF Arabe 2615 and 2616.
 - Blind copy, 23 Dec 2026: a separate AI agent copied both lines, here and in Arabe 2615, from crops without key or reading: the same 17 and 7 signs with the same repeats.
-- Control (`second_alphabet_test.py`, 23 Dec 2026): 31,870,423 stretches of 17 letters in the six Arabic texts of `lang/corpora` (mostly verse): none has these repeats, whether or not 2 and 3 are one letter.
+- Control (`second_alphabet_test.py`, 23 Dec 2026): 31,870,423 stretches of 17 letters in the six Arabic texts of `lang/corpora` (mostly verse): none has these repeats, whether or not 2 and 3 are one letter. **No support for the reading** (Brice Dudout, PR #3458, 24 Dec 2026): with `--decoys 200` none of 200 random orders of the same signs fits either, and 99 of 100 real 17-letter phrases with nine different letters have no second match. Nought is what any such pattern gives here.
 - The key comes from this line and the clear words around it alone: no gloss, no table, no copy with a solution. The early reader's letters above the line are a wrong guess.
 - **F. 21r line 20: probably *al-kāfūr*, "camphor"; a hole, not counted as read.** Alif in first and fourth place and final r follow from f. 20r. Of the al- words of this length, 19 fit (`second_alphabet_test.py`); camphor is the commonest (174) and the only substance we recognise. It needs l for the "2", which is m in f. 20r.
-- Count: the four words of f. 20r and the one of f. 21r are the same five groups as before, so the total stays 99.
+- Count: five words, four on f. 20r (4, 5, 4 and 4 letters) and one on f. 21r. The old count was also five, but its groups were others: on f. 20r the X was taken as a divider and left 3, 3, 3 and 5 signs. The total stays 99 because the two counts happen to agree.
+- The clear "a tenth of its weight of the key" on f. 21r is in the urine recipe, not the hair recipe of the coded line: a parallel, not the same dose (Brice Dudout, 24 Dec 2026).
 - The reading was made in the project's sweep of BnF's Arabic manuscripts, on Arabe 2615, and then checked on LJS 441.
 
 ### Earlier work on it (22-23 Dec 2026, superseded where it says unread)

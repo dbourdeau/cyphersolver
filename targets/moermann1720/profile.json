@@ -1,0 +1,205 @@
+{
+ "schema_version": 1,
+ "target": "moermann1720",
+ "title": "Drafts from Vienna and letters from Munich, December 1719 to August 1720 (BayHStA Gesandtschaft Wien 137): the key of mirandola1723 fits and passes a test; decoded, not read",
+ "documents": [
+  {
+   "id": "minutes",
+   "read": "not read",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 137, images 013-016, 022-026, 030-032, 034, 036, 042, 046, 056, 071-073",
+   "date": "5 Dec 1719 to Aug 1720",
+   "year": 1720,
+   "country": "Bavaria",
+   "route": "Bavarian envoy Franz Hannibal von Moermann, Vienna -> Elector of Bavaria; three letters Munich -> Vienna",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "pages": 26,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear text of the enciphered passages found on the 86 images.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 262,
+    "distinct": 103,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/minutes.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 900 pixels wide for a double page; not in this repository",
+    "image_quality": "poor",
+    "notes": "Two Claude agents, blind to each other and to the key: 237 numbers agree of 261 and 262. 43 lines settled on the image afterwards. Only the numbers were copied twice, not the words in clear."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator"
+  ],
+  "summary": "The code of mirandola1723: a syllabary in alphabetical order (letters, syllables, word parts, words and names), with further numbers above 1162 for persons and frequent words, used in short runs inside clear German sentences.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "variable",
+   "separation": "dots"
+  },
+  "distinct_symbols": 103,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown",
+   "kinds": [
+    "syllables",
+    "common words",
+    "names"
+   ],
+   "unread_groups": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "notes": "In the drafts the figure 8 is a lying knot of two loops, easily taken for one or two zeros; a letter from Munich repeats the same numbers with an upright 8."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Brice Dudout chose the archive and set the rules. No person has checked the copies against the images.",
+  "tools": [
+   "verification/tools/mesure137.py",
+   "verification/tools/ecrire137.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Repository, pull requests and issues: nothing on this volume. Two web searches found no work on a cipher of this envoy. DECODE for this shelfmark, Cryptiana and printed works not searched.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Numbers of 59 enlarged strips copied by two agents blind to each other and to the key: 237 numbers alike of 261 and 262.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "key matching",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Published key of mirandola1723, unchanged, measured once on the 68 neighbouring pairs, the knot read as 8 by the protocol: score -2.735, best of 5,000 shuffled keys -2.890, best of 5,000 shuffled among values of equal length -2.874. Protocol hashed before the copies were opened (local hashes).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference",
+    "key-structure hypothesis"
+   ],
+   "what": "23 values from the context and the alphabetical order, grade D, not tested: 21 new, 523 taken over from the first pass of moermann1723, 588 correcting the 5000 of that pass (its second pass, PR #3779, now reads 588 too).",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "Key of targets/mirandola1723 (PR #3366), applied unchanged.",
+  "first_break": false,
+  "key_evidence": "68 pairs of neighbouring numbers: mean log-probability -2.735 with the key, best of 5,000 shuffled keys -2.890. The additions in key-additions.tsv have no test.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": [
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-25",
+    "note": "volume found and brought in; copies and test by Claude agents run by Brice Dudout"
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "date": "2026-12-23",
+    "note": "key of mirandola1723, PR #3366, rebuilt from glosses of 1723"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1723",
+    "note": "the syllables written above the numbers of the letter of 12 February 1723, from which that key was taken"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "images 900 pixels wide",
+    "blocker": "illegible",
+    "detail": "3 places not settled and 19 doubtful; full-size images were not fetched"
+   },
+   {
+    "item": "28 numbers without value",
+    "blocker": "open-codes",
+    "detail": "635, 655, 723, 1006, 386, 431, 563 and others, mostly persons and courts"
+   },
+   {
+    "item": "clear text of the drafts",
+    "blocker": "workable",
+    "detail": "not transcribed, so no sentence can be read whole"
+   },
+   {
+    "item": "DECODE, Cryptiana, printed works",
+    "blocker": "not-attempted"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "minutes",
+    "label": "Enciphered passages of the drafts and letters, Dec 1719 - Aug 1720",
+    "transcription": "transcription/minutes.txt",
+    "decryption": "decryption/minutes.txt",
+    "language": "de",
+    "state": "decoded, not read",
+    "note": "Phrases that come out are listed in reading/phrases_en.md; the clear words around them were not transcribed."
+   }
+  ],
+  "key_file": "key-additions.tsv"
+ }
+}

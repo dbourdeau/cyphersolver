@@ -43,7 +43,7 @@
   },
   "conditions": {
     "first_date": "2026-12-12",
-    "last_date": "2026-12-24",
+    "last_date": "2026-12-25",
     "human_role": "Andrew Beling directed the archive and fitting work with AI agents. GPT-6.3 Astra (high) ran the column searches. GPT-6.2 Sol (high) transcribed and rechecked the archive, froze the projection-first reading, matched the edition and built the dossier. Claude Opus 5.6 wrote out the marked Russian reading and the English translation.",
     "models": ["GPT-6.2 Sol (high)", "GPT-6.3 Astra (high)", "Claude Opus 5.6"],
     "attack": "ciphertext-only",
@@ -61,7 +61,8 @@
     {"date": "2026-12-12", "kind": "solver", "result": "worked", "technique": ["simulated annealing", "language-model scoring"], "what": "GPT-6.3 Astra (high) screened widths 11–34 on the complete observed body and fitted a candidate width-26 order."},
     {"date": "2026-12-12", "kind": "control", "result": "worked", "what": "GPT-6.3 Astra (high) reran width 26 with 39 shuffled refits. The observed score was 1.33443531 and the maximum shuffle scored −0.23668786. GPT-6.2 Sol (high) reproduced all trial rows twice."},
     {"date": "2026-12-12", "kind": "reading", "result": "partial", "what": "GPT-6.2 Sol (high) froze the interpretation from the projection. The 1959 text subsequently identified its complete underlying circular and corroborated names, clauses and the likely value of the masked letter."},
-    {"date": "2026-12-24", "kind": "reading", "result": "partial", "what": "The key output written out as Russian sentences and translated into English, with AI agents. Every corrected letter is marked (30 holes in 129 words), and so are the two surnames spelled from the 1959 print. check_marks.py compares the marks with words.tsv."}
+    {"date": "2026-12-24", "kind": "reading", "result": "partial", "what": "The key output written out as Russian sentences and translated into English, with AI agents. Every corrected letter is marked (30 holes in 129 words), and so are the two surnames spelled from the 1959 print. check_marks.py compares the marks with words.tsv."},
+    {"date": "2026-12-25", "kind": "control", "result": "worked", "technique": ["statistical test"], "what": "Feng-Yi (Hamilton) Wang (PR #3893): the fixed order against 5,000 random orders of 26 columns, scored by the share of 58 common Russian letter pairs (control.py): 0.38691 against 0.2328 +/- 0.01284, z = +12.00, 0 of 5,000. The order was chosen by a search, so this shows that the output is Russian; it is not a new test of the order on another telegram."}
   ],
   "outcome": {
     "class": "read in part",
@@ -72,7 +73,7 @@
     "key_file": "key.json",
     "key_evidence": "The order round-trips every observed slot and exceeds all 39 selected-width shuffled refits. The print matches the underlying message across its full extent. It does not give the cipher order or establish reuse on another telegram.",
     "contribution": ["transcription", "key recovered"],
-    "verification": ["matched control"],
+    "verification": ["matched control", "statistical test"],
     "validation": {
       "date": "2026-12-12",
       "verdict": "weak",
@@ -91,7 +92,8 @@
       {"who": "bourdeau", "role": "identification", "date": "2026-12-08", "note": "Catalogue vetting identified the Warsaw intercept, its continuation and the signed dispatch.", "source": "https://cyphersolver.com/solve/6700.html"},
       {"who": "ajbeling", "role": "transcription", "date": "2026-12-12", "note": "With AI agents, transcribed and rechecked the full two-leaf Warsaw transmission.", "source": "evidence/groups.tsv"},
       {"who": "ajbeling", "role": "solution", "date": "2026-12-12", "note": "With AI agents, fitted the provisional order from ciphertext and matched the transmission to the already published circular. The 1959 editors have priority for publication of the text.", "covers": "provisional cipher order for dispatch 6985", "source": "RECOVERY.md"},
-      {"who": "dvp-iii-1959", "role": "prior solution", "date": "1959", "source": "https://dvp.sssr.su/III.pdf", "covers": "the complete text of the circular", "note": "Documents on the Foreign Policy of the USSR, vol. III (Moscow, 1959; ed. G. A. Belov et al.), no. 150, pp. 295-296, prints the complete circular of 25 October 1920. Found after the fit and the frozen projection reading; used to measure the projection."}
+      {"who": "dvp-iii-1959", "role": "prior solution", "date": "1959", "source": "https://dvp.sssr.su/III.pdf", "covers": "the complete text of the circular", "note": "Documents on the Foreign Policy of the USSR, vol. III (Moscow, 1959; ed. G. A. Belov et al.), no. 150, pp. 295-296, prints the complete circular of 25 October 1920. Found after the fit and the frozen projection reading; used to measure the projection."},
+      {"who": "agp1p7", "role": "verification", "date": "2026-12-25", "note": "Added a control with 5,000 random column orders (z = +12.00, 0 of 5,000), with AI assistance (Gemini).", "source": "https://github.com/dbourdeau/cyphersolver/pull/3893"}
     ],
     "gaps": [
       {"item": "27 words with a corrupted letter", "blocker": "needs-physical-access", "detail": "The faults stand in the Polish intercept copy, the only one known. A cleaner copy would have to come from the Soviet outgoing file or another intercept."},

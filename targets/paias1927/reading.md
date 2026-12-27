@@ -1,0 +1,6 @@
+# José Paias to the Minister of the Interior, Évora, 12 August 1927: Portuguese
+
+Reading by Lance Skarada, issue #4285, CC BY 4.0. 69 of 70 code groups (98.6%).
+[ ] = small words that the telegram leaves out, supplied by the reader, and [a vida do]: the tape has 23348 (*Cincoenta e cinco*, fifty-five), which gives no sense; 24348, one figure away, is *Vida*. This group is the one hole. Spelling is modernised.
+
+Fui informado pelo Excelentíssimo Comandante [da] Região ter esta madrugada [o] Tenente Morais Sarmento atentado contra [a vida do] Excelentíssimo Presidente da República, tendo disparado dois tiros que por felicidade não feriram Sua Excelência. Apesar de esta notícia ser por enquanto apenas conhecida a muito reduzido número [de] oficiais [da] guarnição, é grande [a] revolta [dos] espíritos por nada justificar tão repugnante atentado. Rogo [a] V. Ex.ª [o] favor [de] apresentar [ao] Excelentíssimo Presidente da República [as] minhas sinceras felicitações por sair ileso [de] atentado revoltante e injustificável. Agradeço muito penhorado qualquer esclarecimento que V. Ex.ª entenda poder dar-me para tranquilidade [da] população [d]esta cidade, sincera admiradora [das] excepcionais qualidades [de] Sua Excelência [o] Presidente da República, pois após [a] chegada [do] comboio [da] tarde espalharam-se boatos terroristas. Governador Civil, José Paias.

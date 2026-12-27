@@ -20,7 +20,7 @@
     "source": "No decipherment on the leaf or in the Clairambault copy; none in print or online."
    },
    "length": {
-    "tokens": 156,
+    "tokens": 150,
     "unit": "symbols",
     "measured": true,
     "file": "tokens.txt"
@@ -29,7 +29,7 @@
     "by": "llm from images",
     "source": "DECODE R4249 images (Gallica scans of fr. 3070) at 1.4-3x line crops, checked against the Clair. 331 copy",
     "image_quality": "good",
-    "notes": "156 = lines A1-A6 of tokens.txt (264 total over both letters, measured with _check_profile --measure)."
+    "notes": "150 = lines A1-A6 of tokens.txt without the bar (265 over both letters). Nine signs of both letters corrected on the scans on 25 Dec 2026 (issue #3866)."
    },
    "read": "read in part"
   },
@@ -50,7 +50,7 @@
     "source": "No decipherment on the leaf or in the Clairambault copy."
    },
    "length": {
-    "tokens": 108,
+    "tokens": 115,
     "unit": "symbols",
     "measured": true,
     "file": "tokens.txt"
@@ -59,7 +59,7 @@
     "by": "llm from images",
     "source": "Gallica native view 65, crops, checked against the Clair. 330 copy",
     "image_quality": "good",
-    "notes": "108 = lines B1-B5 of tokens.txt."
+    "notes": "115 = lines B1-B5 of tokens.txt."
    },
    "read": "read in part"
   }
@@ -68,16 +68,16 @@
   "types": [
    "homophonic"
   ],
-  "summary": "Homophonic simple substitution for Italian with about 50 invented signs (vowels 2-8 signs, consonants 1-3), one null, no word division, no nomenclator found.",
+  "summary": "Homophonic simple substitution for Italian with about 50 invented signs (vowels 2-6 signs, consonants 1-3), one null, no word division, no nomenclator found.",
   "symbol_kind": "symbols",
   "digit_groups": "unknown",
-  "distinct_symbols": 53,
+  "distinct_symbols": 52,
   "diacritics": {
    "used": false
   },
   "homophones": {
    "used": true,
-   "max_per_vowel": 8,
+   "max_per_vowel": 6,
    "max_per_consonant": 3
   },
   "nomenclator": {
@@ -88,7 +88,7 @@
   },
   "key_order": "unknown",
   "word_division": "none",
-  "notes": "53 = sign types as transcribed after splitting three look-alike pairs (54 until 29 Nov 2026, when a blind shape check showed the A1 blotted star S to be the p sign A); key in key.json."
+  "notes": "52 = sign types in tokens.txt after the check on the scans of 25 Dec 2026 (issue #3866), which withdrew Th, oc, d and E2 and added Q, U2 and c2; key in key.json."
  },
  "conditions": {
   "prior_solution": {
@@ -113,7 +113,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-09-22",
-  "last_date": "2026-11-29"
+  "last_date": "2026-12-25"
  },
  "solution": [
   {
@@ -224,9 +224,10 @@
   {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 2 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
   {"date": "2026-11-16", "kind": "verification", "what": "Read share recounted over cipher words only (README Conventions, 16 Nov 2026), holes by words, the cipher stretches as each reading's header names them. B (fr3082_f42): 0.952 -> 0.875 (28/32; [?]en, ruina[r], f[?], rovi[n]are), read -> read in part. A (fr3070_f81): 0.915 -> 0.778 (28/36), read in part already. Target read in part unchanged; fraction_read 0.928 (245/264 signs, measure.py) is a sign count and is kept.", "result": "worked"},
   {"date": "2026-11-29", "kind": "verification", "technique": ["other"], "what": "Blind shape check by a human (Brice Dudout), plate rangone1530-2911, 3/3 controls; rule hashed before the vignettes (REGLE-SELECTION.md sha256 6aeea7fc6a7e4518b2da57060d58e266faa36d754fa864869cb6529971551b02), Gallica natives only. Conclusive: A1 blotted star = the p sign (S -> A; the 'me' conjecture falls, '[y p] de' is no word), A6 straight X = N (s) ('la [xo]ison', no word), B4 sign after xi = the c (u) of 'ruina', not the f of A4 ('il [u] da', no word). y (x2) and xo answered 'another shape': signs of their own. B3 a not conclusive. Applied to cipher.txt/tokens.txt with the key unchanged; measure.py: 245/264 unchanged, no word gained.", "result": "partial"},
-  {"date": "2026-12-14", "kind": "verification", "technique": ["manual reconstruction"], "what": "B1-B5 of fr. 3082 f. 42r (115 signs) compared with cipher.txt: same except two knot positions (B4.14, B4.29) against U, and B4.22 (c here, a loop for him, not settled); validation.tsv regenerated (three stale signs) and docs/_validate.py rerun, verdict pass; the knot against U question left open for a person's shape check; no new key value (issue #2239, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).", "result": "partial"}
+  {"date": "2026-12-14", "kind": "verification", "technique": ["manual reconstruction"], "what": "B1-B5 of fr. 3082 f. 42r (115 signs) compared with cipher.txt: same except two knot positions (B4.14, B4.29) against U, and B4.22 (c here, a loop for him, not settled); validation.tsv regenerated (three stale signs) and docs/_validate.py rerun, verdict pass; the knot against U question left open for a person's shape check; no new key value (issue #2239, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).", "result": "partial"},
+  {"date": "2026-12-25", "kind": "verification", "technique": ["manual reconstruction"], "what": "Every sign of both letters compared with the Gallica scans by Jacob Houtrouw with Claude (issue #3866, not blind): 255 of 264 signs stand, nine places corrected. 'instancia'; 'le mie' falls for 'l'e c[h]i e'; 'di roui[n]are'; 's'ho'. Signs Th, oc, d, E2 withdrawn, U2 = a added, Q and c2 open. The review looked at the nine places on the same scans and agrees. measure.py: 243 of 265 (91.7%); by cipher words 27 of 36 and 28 of 32.", "result": "partial"}
  ],
- "outcome": {"validation": {"date": "2026-12-14", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 260, "types": 50, "tokens_per_type": 5.2, "score": -2.193, "nulls": {"random keys": {"n": 200, "mean": -3.946, "sd": 0.254, "max": -3.324, "z": 6.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.483, "sd": 0.04, "max": -2.443, "z": 7.2, "p": 0.1429}}, "power": -2.443, "verdict": "pass", "notes": "claimed per-occurrence score -2.125; polyphony 0.012; 4 unread tokens left out; annealer on the real text from random keys reached -2.443; rerun 14 Dec 2026 after validation.tsv was regenerated with mk_validation.py (it still carried the three signs changed on 29 Nov 2026: A1 S -> A, A6 x -> N, B4 e -> c); 11 Oct 2026: 260 tokens, score -2.162, same verdict"}, 
+ "outcome": {"validation": {"date": "2026-12-25", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 259, "types": 47, "tokens_per_type": 5.51, "score": -2.151, "nulls": {"random keys": {"n": 200, "mean": -3.927, "sd": 0.268, "max": -3.359, "z": 6.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.511, "sd": 0.066, "max": -2.402, "z": 5.5, "p": 0.1429}}, "power": -2.44, "verdict": "pass", "notes": "claimed per-occurrence score -2.065; polyphony 0.012; 6 unread tokens left out; rerun after the nine corrections of issue #3866 (14 Dec 2026: 260 tokens, score -2.193, same verdict)"}, 
   "method": "key recovered from ciphertext-only",
   "method_basis": "The homophonic key was rebuilt ciphertext-only from this letter (fr. 3070 f. 81) and a same-cipher sibling found here (fr. 3082 f. 42, via Tomokiyo's Clairambault references); no prior reading exists (Tomokiyo lists both as undeciphered).",
   "contribution": [
@@ -235,7 +236,7 @@
    "catalogue correction"
   ],
   "class": "read in part",
-  "fraction_read": 0.928,
+  "fraction_read": 0.917,
   "grades": "unknown",
   "verification": ["historical consistency", "statistical test"],
   "notes": "Both passages concern Cesare Fregoso, Rangone's brother-in-law: Venice's offers to him (A) and his action 'con spada et cappa' (B). Open signs occur once each; the two letters are all the ciphertext known.",
@@ -247,14 +248,19 @@
   },
   "gaps": [
    {
-    "item": "A1 'instantia [y p] de ven[i]re' and A2 'loro [y] le mie' (3 signs)",
+    "item": "A1 'instancia [y p] de ven[i]re' and A2 'loro [y]' (3 signs)",
     "blocker": "too-short",
-    "detail": "y occurs twice, a sign of its own (blind shape check 29 Nov 2026); no letter fits A2; the A1 star is the p sign (same check), so 'me' falls and '?p' is no word"
+    "detail": "y occurs twice, both times at the end of a phrase; it may be a stop"
+   },
+   {
+    "item": "A2 'l'è c[h]i è' (3 signs)",
+    "blocker": "too-short",
+    "detail": "Q, a filled oval, occurs once; h by sense"
    },
    {
     "item": "A6 'la [xo]ison puorano' (12 signs)",
     "blocker": "too-short",
-    "detail": "xo occurs once, a sign of its own; the straight X of A6 is the N (s) (blind shape check 29 Nov 2026); no corpus word '?ison' for any value"
+    "detail": "xo occurs once, a sign of its own; no corpus word '?ison' for any value"
    },
    {
     "item": "B3 'de [a]en' (3 signs)",
@@ -262,16 +268,17 @@
     "detail": "sign a occurs once; 'ben', 'Gen(ova)' both fit"
    },
    {
-    "item": "B4 'il [u] da' (1 sign)",
+    "item": "B4 'il [c2] di roui[n]are' (1 sign)",
     "blocker": "too-short",
-    "detail": "the B4 sign is the c (u) of B3 'ruina', not A4's tailed f (blind shape check 29 Nov 2026); 'il u da' is no Italian"
+    "detail": "c2, an open e crossed by a long stroke, occurs once"
    }
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "targets/rangone1530/measure.py: word-segmented reading aligned sign by sign with the key decrypt; a sign counts only inside a word with no open sign that occurs >=3 times in the it-cinquecento corpora or is a listed single-consonant/missing-sign spelling (245 of 264)",
+  "fraction_read_source": "targets/rangone1530/measure.py: word-segmented reading aligned sign by sign with the key decrypt; a sign counts only inside a word with no open sign that occurs >=3 times in the it-cinquecento corpora or is a listed single-consonant/missing-sign spelling (243 of 265)",
   "credits": [
     {"who": "tomokiyo", "role": "pointer", "note": "his Clairambault references (Clair. 330/331, cryptiana francis.htm) led to the same-cipher sibling fr. 3082 f. 42", "source": "cryptiana francis.htm"},
-    {"who": "vandergalien", "role": "verification", "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: B1-B5 compared with cipher.txt, stale validation.tsv found, knot against U shape question raised; no key value added", "date": "2026-12-14", "source": "https://github.com/dbourdeau/cyphersolver/issues/2239"}
+    {"who": "vandergalien", "role": "verification", "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: B1-B5 compared with cipher.txt, stale validation.tsv found, knot against U shape question raised; no key value added", "date": "2026-12-14", "source": "https://github.com/dbourdeau/cyphersolver/issues/2239"},
+    {"who": "houtrouw", "role": "key corrected", "note": "with Claude: every sign of both letters checked on the scans, nine places corrected", "date": "2026-12-25", "source": "https://github.com/dbourdeau/cyphersolver/issues/3866"}
   ],
   "texts": [
    {
@@ -282,35 +289,41 @@
     "summary": "Guido Rangone to Anne de Montmorency: in cipher, that Venice pressed him to enter its service, then sent word to 'Signor Cesare' (Cesare Fregoso, Rangone's new brother-in-law) and made him great offers while Rangone was slighted. The clear rest is news of Venice (the Duke of Urbino, the Turkish envoy, Milan, the Swiss, Genoa's galleys). Section A of reading.md; cipher lines A1-A6 of cipher.txt.",
     "reading_review": {
      "grade": "B",
-     "by": "Claude (reading audit)",
-     "date": "2026-10-22",
-     "note": "reading.md read through: A1-A5a build Italian sentences (he presses [?] to come into their service; he has sent to tell it to Signor Cesare and to make him great offers) with one-sign holes; only the last clause A6 ('la [?]icon puorano a tenderui', 12 of 149 signs) does not read. The low automatic score counts the clear passages and the editorial notes. Audit grade C refined: the cipher insertions are short but read."
+     "by": "PR review of #3866 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "A1 to A5 build Italian sentences with one-sign holes; 'there is one who is very ill satisfied with him' replaces the older 'le mie'. The last clause (A6, 12 signs) still does not read."
     },
     "state": "read in part",
     "language": "it",
     "reading": "fr3070_f81_reading.md",
     "translation": "fr3070_f81_en.md",
-    "read_share": 0.778,
-    "note": "16 Nov 2026, read share over cipher words only (README Conventions): the reading's header names the cipher, from \"'l fa instantia\" to \"oferte\" and from \"essendo\" to \"tenderui\"; the clear sentences around them are left out. 28 of 36 words read; holes [? p] (2; '[a m]e' until the shape check of 29 Nov 2026), ven[i]re, o[?], the unread stretch […] after 'le mie' (extent unknown, one word), [s]ignore, [?]ison[?]uorano (2): 0.778, read in part. Whole excerpt, clear included, not the measure: 86/94 = 0.915 (24 Oct 2026)."
+    "read_share": 0.75,
+    "cipher_words": 36,
+    "holes": 9,
+    "note": "Cipher words only, recounted 25 Dec 2026 after issue #3866: 27 of 36; holes [?], p (perhaps per), ven[i]re, [?] after loro, c[h]i, [s]ignore, [e], [?]ison, puorano. 28 of 36 before, when [e] was not counted as a hole."
    },
    {
     "doc": "fr3082_f42",
     "label": "B. BnF fr. 3082 f. 42r, Venice, 24 Dec 1529",
     "transcription": "cipher.txt",
     "decryption": "reading.md",
-    "summary": "Rangone to Montmorency in the same cipher: five cipher lines naming 'il Fregoso' and the business he took on 'con spada et cappa', which he never again wanted to ruin; a few signs that occur once stay unread. Section B of reading.md; cipher lines B1-B5 of cipher.txt.",
+    "summary": "Rangone to Montmorency in the same cipher: five cipher lines naming 'il Fregoso' and the business he took on 'con spada et cappa', and the things well arranged in the house that he ruins; a few signs that occur once stay unread. Section B of reading.md; cipher lines B1-B5 of cipher.txt.",
     "reading_review": {
      "grade": "B",
-     "by": "Claude (reading audit)",
-     "date": "2026-10-22",
-     "note": "reading.md read through: B1-B5 build Italian sentences ('il Fregoso ... tolse fare la cosa de [?]en, mai piu volse ruina[r] le cose ben disposte in casa ... e ho una pratica di lei mi dispiacera') with two one-sign holes (de [?]en, il [u], the sign identified on 29 Nov 2026 but no word); 111 of 115 signs in corpus words. Audit grade C refined: the sense of the clause 'hara il f[?] da rovinare' stays approximate, the sentence frame holds."
+     "by": "PR review of #3866 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "B1 to B5 build Italian sentences with two open signs (de [?]en, il [?] di roui[n]are); 's'ho una pratica' makes the last clause a condition."
     },
     "state": "read in part",
     "language": "it",
     "reading": "fr3082_f42_reading.md",
     "translation": "fr3082_f42_en.md",
     "read_share": 0.875,
-    "note": "16 Nov 2026, read share over cipher words only (README Conventions): the reading's header names the cipher, 'il Fre[·]goso' and the stretch from 'tolse' to the end; the clear sentences around them are left out. 28 of 32 words read; holes [?]en, ruina[r], [u], rovi[n]are: 0.875, read in part. Whole excerpt, clear included, not the measure: 80/84 = 0.952."
+    "cipher_words": 32,
+    "holes": 4,
+    "note": "Cipher words only, recounted 25 Dec 2026 after issue #3866: 28 of 32, unchanged; holes [?]en, r[u]i[n]a, [?], roui[n]are."
    }
   ],
   "key_file": "key.json"

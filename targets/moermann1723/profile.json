@@ -1,0 +1,241 @@
+{
+ "schema_version": 1,
+ "target": "moermann1723",
+ "title": "Drafts from Prague to the Elector of Bavaria, October-November 1723 (BayHStA Gesandtschaft Wien 145): the key of mirandola1723 fits and passes a test; decoded, not read",
+ "documents": [
+  {
+   "id": "minutes",
+   "read": "not read",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 145, images 031-032, 045, 050, 055-056, 058, 062, 068-069, 076, 080-086, 089-090, 093-095, 106",
+   "date": "2 Oct to Nov 1723",
+   "year": 1723,
+   "country": "Bavaria",
+   "route": "Bavarian envoy (von Moermann, inferred), Prague -> Elector of Bavaria",
+   "places": {
+    "from": "Prague",
+    "to": "Munich"
+   },
+   "language": "German",
+   "pages": 24,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear text of the enciphered passages found on the 107 images.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 365,
+    "distinct": 148,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/minutes-2.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 4,671 pixels wide for a double page; not in this repository",
+    "image_quality": "good",
+    "notes": "Second pass. Two Claude agents, blind to each other and to the key: 362 numbers kept of 364 and 366. Clear text around the numbers copied too. Places that differed settled on the image by an agent that knew the key. First pass on 900-pixel images: transcription/minutes.txt."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator"
+  ],
+  "summary": "The code of mirandola1723: a syllabary in alphabetical order (letters, syllables, word parts, words and names), with further numbers above 1162 for persons and frequent words, used in short runs inside clear German sentences.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "variable",
+   "separation": "dots"
+  },
+  "distinct_symbols": 148,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown",
+   "kinds": [
+    "syllables",
+    "common words",
+    "names"
+   ],
+   "unread_groups": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "notes": "Two knots: the lying one is 8, not 0 (the clear text of the drafts has 164w for 1648 and wbris for 8bris)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Brice Dudout chose the archive and set the rules. No person has checked the copies against the images.",
+  "tools": [
+   "verification/tools/mesure_minutes.py",
+   "verification/tools/ecrire.py",
+   "verification/pass2/tools/mesure_p2.py",
+   "verification/pass2/tools/build2.py"
+  ],
+  "models": [
+   "claude-opus-5-6",
+   "claude-sonnet"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Repository, pull requests and issues: nothing on this volume. DECODE for this shelfmark, Cryptiana and printed works not searched.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Numbers of 35 enlarged strips copied by two agents blind to each other and to the key: 254 numbers alike of 299 and 302.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "key matching",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Published key of mirandola1723, unchanged, measured once on the 101 neighbouring pairs: score -2.699, best of 5,000 shuffled keys -2.991, best of 5,000 shuffled among values of equal length -3.056. Protocol hashed before the copies were opened (local hashes).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference",
+    "key-structure hypothesis"
+   ],
+   "what": "Eight values added or corrected from the context and the alphabetical order, grade D, not tested: 37, 137 (corrects te), 272, 523, 656, 763, 2000, 5000.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Second pass: 49 strips of the full-size images, numbers and clear text, copied by two new blind agents: 362 numbers kept of 364 and 366. The lying knot is 8, fixed before the copies.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "key matching",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Second pass, announced as such, not independent: published key unchanged, 139 neighbouring pairs, score -2.519, best of 5,000 shuffled keys -2.979, best of 5,000 of equal length -3.182.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference",
+    "key-structure hypothesis"
+   ],
+   "what": "36 values added or corrected (key-additions-2.tsv), grade D, not tested; 281 es and 137 he correct the published key; 2000 and 5000 of the first pass withdrawn. Sentences built: 88 of 220 enciphered words from the published key alone, 180 with the additions.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "Key of targets/mirandola1723 (PR #3366), applied unchanged.",
+  "first_break": false,
+  "key_evidence": "Second pass, full-size images: 139 pairs of neighbouring numbers, mean log-probability -2.519 with the published key, best of 5,000 shuffled keys -2.979. First pass, 900-pixel images: 101 pairs, -2.699 against -2.991. The additions in key-additions-2.tsv have no test.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": [
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-25",
+    "note": "volume found and brought in; copies and test by Claude agents run by Brice Dudout"
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "date": "2026-12-23",
+    "note": "key of mirandola1723, PR #3366, rebuilt from glosses of 1723"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1723",
+    "note": "the syllables written above the numbers of the letter of 12 February 1723, from which that key was taken"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "20 numbers without value, 40 places",
+    "blocker": "open-codes",
+    "detail": "386, 608, 1082, 462, 1111 and others"
+   },
+   {
+    "item": "36 added values, 96 places",
+    "blocker": "workable",
+    "detail": "from context and alphabetical order, not tested"
+   },
+   {
+    "item": "sentences cut at the edge of the strips",
+    "blocker": "workable",
+    "detail": "the clear text of whole pages was not copied"
+   },
+   {
+    "item": "DECODE, Cryptiana, printed works",
+    "blocker": "not-attempted"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "minutes",
+    "label": "Sentences with numbers in the drafts from Prague, Oct-Nov 1723",
+    "transcription": "transcription/minutes-2.txt",
+    "decryption": "decryption/minutes-2.txt",
+    "language": "de",
+    "state": "decoded, not read",
+    "note": "Sentences can be built, but only 88 of 220 enciphered words come from the published key alone; 180 with values added from context (grade D). 40 words stay open and many sentences are cut at the edge of the copied strips.",
+    "reading": "reading/drafts_de.md",
+    "translation": "reading/drafts_en.md",
+    "cipher_markup": "**",
+    "read_share": 0.4,
+    "cipher_words": 220,
+    "holes": 132
+   }
+  ],
+  "key_file": "key-additions-2.tsv"
+ }
+}

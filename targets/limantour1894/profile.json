@@ -104,6 +104,12 @@
    "kind": "verification",
    "what": "Maintainers: key applied again by script (decode.py --check). The scan was opened: the nine groups agree letter by letter.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Second blind copy from the CEHM Carso scan by Jakub Frąckiewicz with Gemini (PR #4264): 61 of 62 letters on the first pass, 62 of 62 after a second look at the q of group 9; decode.py --check gives 13 of 13 words.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -122,7 +128,8 @@
   "fraction_read_unit": "words",
   "fraction_read_source": "decode.py --check: 13 of 13 words; a word that needs a mended letter, or is doubtful or open, is a hole",
   "verification": [
-   "key confirms"
+   "key confirms",
+   "independent verification"
   ],
   "validation": {
    "date": "2026-12-24",
@@ -142,6 +149,20 @@
     "role": "new cipher",
     "date": "2026-12-22",
     "note": "Catalogue entry 11955"
+   },
+   {
+    "who": "sabo",
+    "role": "verification",
+    "date": "2026-12-26",
+    "note": "Whole text copied from the scan before opening the transcription: 62 of 62 letters and the reading agree; made by Claude for Andrew Sabo; no person looked at the scan (issue #4208)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4208"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "date": "2026-12-26",
+    "note": "Whole text copied from the scan before opening the transcription, by Gemini for Jakub Frąckiewicz: 61 of 62 letters on the first pass, 62 of 62 after a second look at the q of group 9; the reading agrees. No person is recorded as having looked at the scan (PR #4264)",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/4264"
    }
   ],
   "gaps": [],

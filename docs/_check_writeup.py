@@ -564,6 +564,8 @@ def gate_violations():
             pr = fn()
             if pr: out[check][s] = pr
     out['readings'] = reading_violations()
+    import _counts
+    out['counts'] = _counts.problems()          # a results.json entry and its profile that disagree (docs/_counts.py)
     return out
 
 def reading_violations():
@@ -589,7 +591,7 @@ def gate(write_baseline=False):
     for c, v in cur.items():
         for s, pr in v.items():
             if s in base.get(c, []): continue
-            bad += 1; print(f'GATE {c}: ' + (f'targets/{s}/' if c == 'readings' else f'docs/{s}.html') + ': ' + '; '.join(pr))
+            bad += 1; print(f'GATE {c}: ' + (f'targets/{s}/' if c in ('readings', 'counts') else f'docs/{s}.html') + ': ' + '; '.join(pr))
     ledger, rows = load_ledger(), readme_rows()
     drift = [s for s in sorted(manifest()[0]) if s not in SURVEYS and ledger_problems(s, ledger, rows)]
     print(f'gate: {bad} new violation(s); baseline holds ' + ', '.join(f'{c} {len(base.get(c, []))}' for c in cur)
@@ -1024,21 +1026,10 @@ def audit(brief=False):
     import _methods as M
     paths = M.profile_paths()
     drift = []
-    # A record is compared when it links one folder. Until 2 Dec 2026 this loop never fired: it tested the heading
-    # without its "### " against M.SECTION, which has it. A folder that holds several items (napoleon: the letter
-    # read with the known key, and two it could not attack) passes when one of its records sits in the profile's section.
-    import _results as R
-    filed = {}
-    for r in R.rows():
-        if r['method'] and len(r['dirs']) == 1: filed.setdefault(next(iter(r['dirs'])).split('/')[-1].lower(), []).append(r)
-    for folder, recs in filed.items():
-        prof = M.load(paths[folder]) if folder in paths else None
-        out = (prof or {}).get('outcome') or {}
-        got = {out.get('method')} | {x.get('method') for x in out.get('parts') or []}
-        if not prof or any(r['method'] == out.get('method') for r in recs): continue
-        for r in recs:
-            if r['method'] not in got:
-                drift.append(f'{key_words(r["target"])}: results.json section "{r["section"]}" but profile method is {out.get("method")!r}')
+    # The entries are compared with their profiles in _counts.py, which the CI gate runs too.
+    import _counts
+    drift += [f'{folder}: {x}' for folder, xs in sorted(_counts.problems().items()) for x in xs]
+    drift += _counts.shown_problems()
     for s in sorted(pages):
         if s in SURVEYS or s in FAMOUS: continue
         prof = M.load(paths[s]) if s in paths else None

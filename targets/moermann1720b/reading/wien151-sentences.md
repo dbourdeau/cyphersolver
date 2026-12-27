@@ -1,0 +1,27 @@
+# Mörmann, Vienna, 6 June 1725 (BayHStA, Gesandtschaft Wien 151, images 078-092): the sentences that hold cipher
+
+Working translation by a Claude agent. **Bold** = in cipher. {word} = probable (a value given here from the context, grade D). [word] = supplied or corrected. [?word] = doubtful. ‹n› = number without a value.
+
+Most of this draft is in clear. Only the lines with numbers and their neighbours were copied, so this is not a reading of the draft. ‹1082›, ‹1083› and ‹386› are three persons at the Vienna court; none is identified.
+
+| Image | German | English |
+|---|---|---|
+| 078 right | Als vorgestern den ‹1083› ich besprochen ... **des {Vicariats}** halber, wie auch wegen der Aichstättischen sache | When I spoke with ‹1083› the day before yesterday ... about **the {vicariate}**, and also about the Eichstätt affair |
+| 079 right | hat **er ‹1083›** weg des Baron v Ripperda hiesig negotiation discursweis gemeldet | **he, ‹1083›**, spoke in conversation of Baron Ripperda's negotiation here |
+| 079 right | Als hinnach gegen Ihme **‹1083›** ich angeführet, das dem vernemen nach die Protestanten über sogedachten friden sich nit erfreuen | When I then put it to **‹1083›** that the Protestants are said not to be pleased with the said peace |
+| 080 right | Da nun vorgestern abents mit dem **‹1082›** zu Laxenburg weg d. **{Vicariat}** und der Aichstättischen sache halber ich geredet ... hat **er** sich vernemen lassen, das noch dermahlen sogedachter Religion halber sogahr nichts zubesorgen | When I spoke with **‹1082›** at Laxenburg the evening before last about the **{vicariate}** and the Eichstätt affair ... **he** said that for now there was nothing at all to fear for the said religion |
+| 080 right-081 left | wan aber einstens es zu dem casu, so zwar **er ‹1082›** und ich etwan nit erleben werden, kommen solte, das **Kayser ohne Printzen [gestorben]** werde, dem ansechen nach gahr schwerlich zu verhindren sein, das sodann ... es ausbreche | but if it should one day come to the case, which **he, ‹1082›**, and I may not live to see, that **the Emperor [died] without princes**, it would by all appearance be very hard to prevent that then ... it broke out |
+| 081 left | mir aber nit wüssent, **[wie] Eur Churf. Drtl** disfalls **gesinnet** | but as I did not know **[how] Your Electoral Highness** is **minded** in this, I did not explain myself further |
+| 081 right | meldete hierübert **er ‹1082›**, man müsse erwartten, wie es nun lestlich darmit ablauffen werde | on this **he, ‹1082›**, said one must wait and see how it would end |
+| 081 right | Da ich nun auch vorgestern angeregten **{Vicariats}** weg **den ‹386›** ich besprochen | When I also spoke with **‹386›** the day before yesterday about the said **{vicariate}** |
+| 082 right | Baron v Ripperda hier angelanget; mit deme folglichs in dem Monath Jenner und zwar **in dem hauss des ‹1082›** die conferenzen angefangen worden | Baron Ripperda arrived here; the conferences with him then began in January, **in the house of ‹1082›** |
+| 082 right-083 left | weilen man aber hinnach solches weg **der {spionen}** ein und ander, und sondbahr des hiesigen **Gesandten von ‹1065›**, deme **er ‹386›** absondlich ..., bedenckhlichen befunden, habe man sogedachter Conferenzen **in sein ‹386›s hauss** und folgents, umb mehrerer sicherheit willen, in dessen **garten** fortgesezet | but as this was then found risky because of **the {spies}** of one and another, and especially of the **envoy of ‹1065›** here, whom **he, ‹386›**, named in particular and with energy, the said conferences were continued **in his, ‹386›'s, house** and later, for more safety, in his **garden** |
+| 084 right | die daselbstig Spannische aber seyen zwar disfalls an den **{Baron} Riperta** angewisen worden | the Spanish ones there [at Cambrai] had been referred in this to **{Baron} Ripperda** |
+| 085 right | Minister von St. Saphorin (welcher, wie mir ... gesaget worden, mit **‹1082›** sich wider ausgesöhnet) gratulieret | Minister von St. Saphorin (who, I was told, is reconciled with **‹1082›**) offered congratulations |
+| 086 right | welches man aber in Spannien weenig achten werdte: wie man dan alda **den König in {Preussen}** nit kenne | but in Spain they would pay little heed to it, as they do not know **the King in {Prussia}** there |
+| 088 right-089 | das Ihro Päbstl. Heyl., Ihro Mtt. der König in Engeland und die **Kayserin** auf alle weis die aussöhnung des Spannischen hofs mit dem Französischen sich angelegen sein lassen | that His Holiness, H.M. the King in England and the **Empress** are doing all they can to reconcile the Spanish court with the French |
+| 092 left | der **‹1083›** und der **‹386›** haben vorgestern gegen mir sich vernemen lassen, das zwar mit dem König in Preüssen Er graf von [?Rabutin] in particulari geredet haben solle; allein haben Sye **‹1083›** und **‹386›** die deshalben eingekommene schreiben noch nit gesechen | **‹1083›** and **‹386›** told me the day before yesterday that Count [?Rabutin] is said to have spoken with the King in Prussia in private; but they, **‹1083›** and **‹386›**, had not yet seen the letters that had come in about it |
+
+Lines 087 left (sums of money) and the sheet numbers 2 to 7 and one knot (8) are not cipher.
+
+Images 111-112 hold isolated numbers in postscripts: "**Kayserin**" (Amalia, by a gloss of 1720), "**{Baron} Pentenri{ed}er**", that is, Penterriedter.

@@ -1,4 +1,4 @@
-"""Giuseppe Mazzini to Raffaele Petroni ('Marco'), Rome, 20 November 1871 (catalogue 11067): key letters recovered from the same address in clear in another letter: number cipher, key a running text of at least 60 letters, not identified (KEY_TEXTS.md).
+"""Giuseppe Mazzini to Raffaele Petroni ('Marco'), Rome, 20 November 1871 (catalogue 11067): key letters recovered from the same address in clear in another letter: number cipher, key Giovanni Prati, 'Gelosia orientale', ninth stanza (KEY_TEXTS.md).
 Each number is a place in one running text (key.tsv, line fixed as 1). key.tsv lists every (key, line, position) -> letter.
 Run: python replay.py [--write]   (prints the key output per letter; --write rewrites decryption_by_letter.txt)"""
 import csv

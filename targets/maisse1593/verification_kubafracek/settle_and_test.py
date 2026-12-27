@@ -1,9 +1,9 @@
 """Build settled_transcription.tsv from the blind file, the existing transcription and corrections.tsv, then apply the key.
 Usage: python -I -B settle_and_test.py            (paths are relative to this file; prints the figures quoted in NOTES.md)
-Key = beling/key/key_full.tsv + construction_overrides.tsv; copy text and alignment = beling/scripts/full_decrypt.py."""
+Existing transcription, key, copy text and alignment = ../beling_2026-11-12/ (the state before the main files were changed on 25 Dec 2026)."""
 import sys, io, difflib, collections, contextlib, math
 from pathlib import Path
-H = Path(__file__).resolve().parent; B = H.parent / 'beling'
+H = Path(__file__).resolve().parent; B = H.parent / 'beling_2026-11-12'
 sys.path.insert(0, str(B / 'scripts'))
 import full_decrypt as fd
 ns = {}

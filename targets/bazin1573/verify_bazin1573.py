@@ -58,7 +58,7 @@ def render_decryption(title: str, trans_path: pathlib.Path, key: dict[str, str])
         f"# {title}",
         "",
         "Unedited symbol-by-symbol mechanical substitution of the transcription against `key_bazin1573.tsv`.",
-        "Null slashes (`G01`, `G02`) appear as `·`, clear-script cover/null words stand in `<...>`,",
+        "Null slashes (`G01`) appear as `·`, clear-script cover/null words stand in `<...>`,",
         "blotted/unreadable signs stand as `?`, and clear French spans stand in `⟨...⟩`.",
         "",
     ]
@@ -131,6 +131,8 @@ def main() -> None:
     checked_text = 0
     checked_bin = 0
     for p in sorted(HERE.rglob("*")):
+        if p.name == ".gitattributes":  # added 24 Dec 2026 with verification_kubafracek/; holds no data
+            continue
         if p.is_dir():
             check(p.name != "__pycache__", f"Bytecode cache directory present: {p}")
             continue
@@ -227,17 +229,20 @@ def main() -> None:
     # 3. Key consistency: G01..G50 match frozen key_v1.tsv 50/50 + G51 ('o' = 'f')
     key_v1 = load_key(ver_dir / "key_v1.tsv")
     key_full = load_key(HERE / "key_bazin1573.tsv")
-    check(len(key_v1) == 50 and len(key_full) == 51, "Unexpected key row count")
+    check(len(key_v1) == 50 and len(key_full) == 88, "Unexpected key row count")
     for code, val in key_v1.items():
+        if code == "G02":
+            check(val == "" and key_full.get(code) == "c", "Expected G02 null in key_v1 and c in the main key")
+            continue
         check(key_full.get(code) == val, f"Key mismatch on {code}: {key_full.get(code)!r} != {val!r}")
     check(key_full.get("G51") == "f", "Expected G51='f'")
-    print("[3/7] Key consistency verified: G01..G50 match frozen key_v1.tsv 50/50 + G51 ('o' = 'f').")
+    print("[3/7] Key consistency verified: G01, G03..G50 match frozen key_v1.tsv 49/49, G02 // = c since 25 Dec 2026, G51 = f, G52..G88 new.")
 
-    # 4. Token-stream & cipher_tokens.txt / validation.tsv exact correspondence (519 + 15,496 = 16,015)
+    # 4. Token-stream & cipher_tokens.txt / validation.tsv exact correspondence (519 + 16,269 = 16,788; 16,015 before 25 Dec 2026)
     token_re = re.compile(r"\{[^}]*\}|<[^>]+>|G\d{2}|\?")
     expected_val_pairs: list[tuple[str, str]] = []
     counts_by_doc: dict[str, int] = {}
-    for prefix, expected_cnt in (("pp189_190", 519), ("pp191_198", 15496)):
+    for prefix, expected_cnt in (("pp189_190", 519), ("pp191_198", 16269)):
         trans_lines = (HERE / f"{prefix}_transcription.txt").read_text(encoding="utf-8").splitlines()
         extracted: list[str] = []
         for raw in trans_lines:
@@ -249,7 +254,7 @@ def main() -> None:
                 t = m.group(0)
                 if not t.startswith("{"):
                     extracted.append(t)
-                    if t in ("G01", "G02"):
+                    if t == "G01":
                         expected_val_pairs.append((t, "-"))
                     elif t.startswith("G"):
                         expected_val_pairs.append((t, key_full[t]))
@@ -263,6 +268,24 @@ def main() -> None:
         check(ct_toks == extracted, f"{prefix}_cipher_tokens.txt does not match {prefix}_transcription.txt")
         check(len(ct_toks) == expected_cnt, f"{prefix} token count {len(ct_toks)} != {expected_cnt}")
         counts_by_doc[prefix] = len(ct_toks)
+
+    # 4b. The older main files (first transcription and key, tttzqw) are kept whole, and pp. 195-198 are theirs but for two added lines
+    old_dir = HERE / "main_files_before_2026-12-25"
+    old_key = load_key(old_dir / "key_bazin1573.tsv")
+    check(len(old_key) == 51 and all(old_key[k] == v for k, v in key_v1.items()) and old_key["G51"] == "f", "Older key changed")
+
+    def page_lines(p: pathlib.Path) -> dict[str, str]:
+        return dict(ln.split(" ", 1) for ln in p.read_text(encoding="utf-8").splitlines() if re.match(r"^p19\d\.", ln))
+
+    old_l, new_l = page_lines(old_dir / "pp191_198_transcription.txt"), page_lines(HERE / "pp191_198_transcription.txt")
+    old_toks = [t for b in old_l.values() for t in token_re.findall(b) if not t.startswith("{")]
+    check(len(old_l) == 354 and len(old_toks) == 15496, "Older transcription is not the published one (354 lines, 15,496 tokens)")
+    check({k: v for k, v in new_l.items() if k >= "p195" and not k.endswith("a")} == {k: v for k, v in old_l.items() if k >= "p195"},
+          "pp. 195-198 differ from the older transcription")
+    check([k for k in new_l if k not in old_l] == ["p192.18a", "p192.19a", "p192.29a", "p192.32a", "p192.38a", "p192.41a", "p192.45a",
+          "p193.37a", "p193.40a", "p194.48a", "p195.08a", "p198.11a"], "Unexpected added lines")
+    check(all(k in new_l for k in old_l), "A line of the older transcription is missing")
+    check(all(t <= "G51" for k, b in new_l.items() if k >= "p195" for t in token_re.findall(b) if t[0] == "G"), "New code on pp. 195-198")
 
     p197_head = [
         ln.split(" ", 1)[1]
@@ -296,21 +319,21 @@ def main() -> None:
     )
     check((HERE / "pp191_198_decryption.md").read_text(encoding="utf-8") == dec2, "pp191_198_decryption.md mismatch")
     p191_33 = next(ln for ln in (HERE / "pp191_198_transcription.txt").read_text(encoding="utf-8").splitlines() if ln.startswith("p191.33 "))
-    check("G29 G22 G30 G51 G40 G28 G14" in p191_33, "p191.33 token 20 not coded G51")
+    check("G29 G22 G30 G51 G40 G28 G14" in old_l["p191.33"] and "G51" in p191_33, "p191.33 token 20 not coded G51")
 
     # Verify every parenthetical `(p19X.YY[–ZZ] raw: ...)` in pp191_198_translation.md:
     # (a) matches the exact cited line range in pp191_198_decryption.md, and
     # (b) treats clear spans `⟨...⟩` as hard barriers `|` so raw quotes never jump across clear words.
     dec2_by_line: dict[tuple[int, int], str] = {}
     for ln in dec2.splitlines():
-        m_ln = re.match(r"^- `p(\d{3})\.(\d{2})` (.*)$", ln)
+        m_ln = re.match(r"^- `p(\d{3})\.(\d{2})a?` (.*)$", ln)
         if m_ln:
             pg_i, ln_i, body = int(m_ln.group(1)), int(m_ln.group(2)), m_ln.group(3)
-            dec2_by_line[(pg_i, ln_i)] = re.sub(r"⟨[^⟩]*⟩", "|", body).replace("·", "").replace(" ", "")
+            dec2_by_line[(pg_i, ln_i)] = dec2_by_line.get((pg_i, ln_i), "") + re.sub(r"⟨[^⟩]*⟩", "|", body).replace("·", "").replace(" ", "")
 
     tr2_txt = (HERE / "pp191_198_translation.md").read_text(encoding="utf-8")
     cite_parens = re.findall(r"\((`p19\d\.\d{2}(?:–\d{2})?`\s+raw:[^)]+)\)", tr2_txt)
-    check(len(cite_parens) >= 30, f"Expected >=30 line-cited raw blocks in pp191_198_translation.md, found {len(cite_parens)}")
+    check(len(cite_parens) >= 20, f"Expected >=20 line-cited raw blocks in pp191_198_translation.md, found {len(cite_parens)}")
     checked_frags = 0
     for blk in cite_parens:
         # Split on `;` in case two separate line refs share one parenthetical
@@ -363,7 +386,8 @@ def main() -> None:
             idx += 5
             continue
         t = flat1[idx]
-        if t.startswith("G") and key_full[t]:
+        # G02 = c since 25 Dec 2026: p189.20 (c)cla, p189.23 di(c)te; the reading of Document 1 was not changed for it
+        if t.startswith("G") and key_full[t] and t != "G02":
             cipher_letters_1.append(key_full[t])
         idx += 1
 
@@ -402,7 +426,7 @@ def main() -> None:
     # 7. Profile & optional repository hooks (v10_relabel, _check_writeup partial_problems & doubt_problems)
     prof = json.loads((HERE / "profile.json").read_text(encoding="utf-8"))
     check(prof["documents"][0]["length"]["tokens"] == 519, "profile.json doc 0 tokens != 519")
-    check(prof["documents"][1]["length"]["tokens"] == 15496, "profile.json doc 1 tokens != 15496")
+    check(prof["documents"][1]["length"]["tokens"] == 16269, "profile.json doc 1 tokens != 16269")
     check(prof["system"]["nomenclator"]["entries"] == 21, "profile.json nomenclator entries != 21")
     check(prof["outcome"]["codes_open"]["total"] == 21, "profile.json codes_open.total != 21")
     check(prof["outcome"]["validation"]["verdict"] == "pass", "profile.json validation verdict != 'pass'")

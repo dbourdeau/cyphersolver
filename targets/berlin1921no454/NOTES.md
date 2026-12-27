@@ -1,6 +1,6 @@
 # berlin1921no454: Berlin Mission (for Lutovinov from Michalski) to Georgy Chicherin, Berlin to Moscow, 30 May 1921: SWET Radiogram Nr 454 on Polish foreign policy, the Treaty of Riga, and the Upper Silesia crisis (CAW-WBH I.301.8.660/2 p. 81, catalogue 9191)
 
-Status: read in part (strict cipher-word share `75 / 116 = 64.66%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `30`-column SWET Order `007` permutation `[1, 6, 12, 9, 11, 23, 25, 7, 0, 2, 15, 22, 24, 26, 27, 4, 14, 17, 20, 8, 16, 21, 5, 10, 19, 3, 13, 29, 28, 18]`; `416 / 480 = 86.7%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `75 / 116 = 64.66%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `30`-column SWET Order `007` permutation `[1, 6, 12, 9, 11, 23, 25, 7, 0, 2, 15, 22, 24, 26, 27, 4, 14, 17, 20, 8, 16, 21, 5, 10, 19, 3, 13, 29, 28, 18]`; `416 / 480 = 86.7%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

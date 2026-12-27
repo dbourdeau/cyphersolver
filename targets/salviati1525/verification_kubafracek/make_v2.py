@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Apply the corrections settled on the image (corrections.tsv, verdict 'blind') to ../transcription/f*.txt -> transcription_v2.txt.
+"""Apply the corrections settled on the image (corrections.tsv, verdict 'blind') to before_2026-12-25/transcription/f*.txt -> transcription_v2.txt.
 The edits are spelled out here with their right-hand context, and each must match exactly once in its line."""
 import os
 H = os.path.dirname(os.path.abspath(__file__))
@@ -11,7 +11,7 @@ E = {'54v.09': ('?.hdd hj', '~n7.hdd hj'), '55r.08': ('gg.3dd hj ph', 'gg.3xdd h
 out = ['# ../transcription/f*.txt with the 14 corrections of corrections.tsv; f56r unchanged. Written by make_v2.py.']; done = set()
 for p in '54r 54v 55r 55v 56r 56v 57r 57v'.split():
     out.append(f'== {p}')
-    for l in open(os.path.join(H, '..', 'transcription', f'f{p}.txt'), encoding='utf8').read().splitlines():
+    for l in open(os.path.join(H, 'before_2026-12-25', 'transcription', f'f{p}.txt'), encoding='utf8').read().splitlines():
         n = l.split('\t')[0]
         for k, (a, b) in E.items():
             if k[:6] == f'{p}.{n}':

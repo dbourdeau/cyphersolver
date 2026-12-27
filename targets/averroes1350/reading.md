@@ -1,6 +1,6 @@
 # Reading
 
-Capitals are cipher, whole or in part. Small letters are clear script, read by eye as far as it could be made out. ... is not read, (?) is a guess, | ends a line. Lines 37, 39, 42, 43 and most of 44 to 57 are not here.
+Capitals are cipher, whole or in part. Small letters are clear script, read by eye as far as it could be made out. ... is not read, (?) is a guess, | ends a line. Lines 37, 39, 43 and 54 have cipher that cannot be read; line 42 is plain Latin and not transcribed. { } a letter the writer left out or wrote wrongly.
 
 ## Lines 1 to 3
 
@@ -8,7 +8,7 @@ Ad PILOS remou(endos?), accipe aceti boni ... calcis ... inunge locum mane(?) et
 
 ## Lines 4 to 7
 
-Ut FLORES ALBI, uelud LILIUM, ... fiant RU|BEI: imple(?) ollam uino RUBEO usque ad me(dium?) ..., suspende IPSOS RUBIFICAND(O)S in orificio ... et bene cooperto(?) per diem unum ...
+Ut FLORES ALBI, uelud LILIUM, ... fiant RU|BEI: imple(?) ollam uino RUBEO usque ad me(dium?) ..., suspende IPSOS RUBIFICAND{O}S in orificio ... et bene cooperto(?) per diem unum ...
 
 ## Lines 8 to 12
 
@@ -16,15 +16,15 @@ Ut ANIMALIA ETHEREA, uelud APES, MUSCE, UESPE, in AQUA SUBMERSA, subito RE|UIUIS
 
 ## Lines 13 to 15
 
-NE UINUM CORRUMPATU(R) IN DOLEO, pone | IN IPSO TRIA GRANA UERI THURIS MASCU|LI et GROSSI aut MIRRE BONE.
+NE UINUM CORRUMPATU{R} IN DOLEO, pone | IN IPSO TRIA GRANA UERI THURIS MASCU|LI et GROSSI aut MIRRE BONE.
 
 ## Lines 16 and 17
 
-UT UINUM CITO CORRUMPATUR, PONE IN | IPSO (a weight sign) ii CEPE aut SEMEN PSILLII.
+UT UINUM CITO CORRUMPATUR, PONE IN | IPSO (a weight sign) ii C{E}PE aut SEMEN PSILLII.
 
 ## Lines 18 to 22
 
-UT D(E) UINO ACETUM statim FIAT, accipe laminam | CALIBIS et ... | usque(?) CANDEAT, post EXTINGUE ipsam in ACETO | optimo ... TRIBUS UICIBUS ... | ... PONE IN UINO ... et statim FIET ACETUM.
+UT DE UINO ACETUM statim FIAT, accipe laminam | CALIBIS et ... | usque(?) CANDEAT, post EXTINGUE ipsam in ACETO | optimo ... TRIBUS UICIBUS ... | ... PONE IN UINO ... et statim FIET ACETUM.
 
 ## Lines 23 to 26
 
@@ -50,6 +50,10 @@ NE LAC COAGULARI POSSIT, pone in eo modicum ...
 
 Ut(?) STELLE in FIRMAMENTO uideantur(?) in MERIDIE, | accipe peluim(?), pone INFRA SPECULUM ...
 
-## Lines 44 to 48
+## Lines 44 to 53
 
-LAMP... QUE A(R)DEAT sub AQUA | et non EXTINGUATUR: ... in OLEO ... | ... CALCEM UIUAM | et SULPHUR UIUUM et ... et modicum | PETROLEI et commisce ...
+LAMP... IMAgINIS QUE ARDEAT sub AQUA | et non EXTINGUATUR: ... in OLEO poSITA ... | ... CALCEM UIUAM | et SULPHUR UIUUM et ... et modicum | PETROLEI et commisce in aliqua(?) FORMA ... | IMagINEM ... | COmpo(ne?) IMagINIS ... in IgNem pOSUeris ... | ... AB(?) igNE ... paNNIS ... | ... ARgentum UIUUM ... | ... pone(?) in ACETO ...ssimo ...
+
+## Lines 55 and 56
+
+... per TRES dies et pone ... | UT MANUS non ...

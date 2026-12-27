@@ -166,6 +166,8 @@ Conventions). In short:
   transcription and decryption file of every document, and the key file, in `profile.json` `outcome.texts` /
   `outcome.key_file` (see `docs/_texts.py`); the site shows them in a "Full texts" section.
 - Large images stay out of git; link them (Gallica, DECODE, the archive's viewer) or describe where they are.
+- **Archives that do not allow bots.** A submission is not refused because the archive's site bars bots or AI agents
+  (decided 27 December 2026). Restricted images still stay out of the repository.
 - **Conditions of use of the images.** Read the conditions that came with the images before you give them to an AI
   assistant. Reproductions ordered from an archive or its photographer often carry conditions, and an image whose
   reuse terms you have not confirmed is linked, not committed. Say in the pull request what conditions came with the
@@ -179,6 +181,12 @@ Conventions). In short:
 - Leave the generated files alone (`docs/*.html` built by `docs/_build_site.py`, `docs/search.json`,
   `docs/pages.json`, `docs/writeups.html`). They are rebuilt when the contribution is merged.
 - Say in the description how you want to be credited (full name, initials or a handle, and a link if you like).
+- **World War I messages (1914-1918).** Give the message's page on George Lasry's
+  [WWI Cipher Repository](https://www.ww1ciphers.com/) if it has one. He is told by e-mail when a World
+  War I result is sent and again when it is merged, so that he can update his site and credit you
+  (`tools/ww1_notify.py`, hourly; the label `ww1ciphers` adds one it missed); please do not mention his GitHub account for it. Not on GitHub? Copy ww1.ciphers@gmail.com on your
+  e-mail. His terms ask for written permission before any systematic automated retrieval of his pages: do not send an agent
+  through them in bulk.
 
 ## Review and merging
 
@@ -245,6 +253,18 @@ someone's lead (its documents are in the lead row, shelfmark and folios, and the
 person writing the folder adds the finder's `new cipher` credit, and the maintainers check it at the merge; there is
 no such credit when those documents were already in DECODE, the catalogue, a lead or a target, or deciphered in print
 or on Cryptiana, before the lead (issue #969).
+
+### Your page
+
+Everyone credited has a page (`docs/people/<id>.html`, built by `docs/_people_pages.py`). You can choose what it shows, by an issue,
+a pull request on `contributors.json` or email. All of it is optional:
+
+- `highlights`: up to three targets to show first, each a folder name or `{"target": "folder", "why": "one sentence on why it
+  matters"}` (240 characters at most). Without it the page shows your highest-scoring readings.
+- `orcid`, `affiliation`, and `publications` (a list of `{"title", "url"}`).
+- `bio`: one sentence of at most 200 characters.
+
+Maintainers enter only what the person sent. `python tests/test_people.py` checks the fields.
 
 Results contributed from outside are marked as such and are kept out of the figures for the study of how language
 models perform against historical ciphers (`docs/_export_profiles.py` leaves out `contributed`, flags `mixed`).

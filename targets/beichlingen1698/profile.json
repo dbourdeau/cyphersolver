@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "target": "beichlingen1698",
-  "title": "Anonymous French letter in geometric cipher from the Beichlingen papers, 27 [month enciphered] 1698 (catalogue 4595)",
+  "title": "Louis XIV to Prince James (Jakub Ludwik) Sobieski, Versailles, 27 February 1698 (catalogue 4595)",
   "documents": [
     {
       "id": "4595",
-      "read": "not read",
+      "read": "read",
       "shelfmark": "Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10024 Geheimer Rat (Geheimes Archiv), Loc. 08572/11, Teil 2, Chiffern packet, unnumbered folded sheet after fol. 1071, frames 1198–1200",
-      "date": "27 [month enciphered] 1698",
+      "date": "Versailles, 27 February 1698",
       "year": 1698,
-      "country": "Saxony",
-      "route": "unknown",
+      "country": "France",
+      "route": "Louis XIV -> Prince James (Jakub Ludwik) Sobieski",
       "language": "French",
       "pages": 3,
       "cleartext_in_document": "interspersed",
@@ -32,14 +32,19 @@
         "source": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=fe662e72-6774-4d7c-bb36-be0f5694cae4#digitalisat",
         "image_quality": "good",
         "notes": "Full-size archive JPEGs of frames 1198 (recto), 1199 (verso), and 1200 (turned fold, turned 90 degrees counter-clockwise). Second transcription of 23 Dec 2026 after the review of PR #3114. Clear French phrases recorded in braces in transcription.txt; pure cipher tokens in cipher_tokens.txt. Doubtful marks flagged '?' and detailed in NOTES.md. A blind second reading by a separate Claude run agreed on all 161 frames and 146 marks; six marks corrected after checking the scans. No human palaeographer check."
+      },
+      "places": {
+        "from": "Versailles",
+        "to": "unknown"
       }
     }
   ],
   "system": {
     "types": [
-      "undetermined"
+      "syllabic",
+      "homophonic"
     ],
-    "summary": "Geometric grid-based cipher combining 9 cells of a 3x3 tic-tac-toe frame with interior and edge-attached marks (dots, paired stacked drops, circles, crosses, bars, T/inverted-T, Arabic digits 2/3/7, and attachments); 82 distinct symbols in 161 tokens (IC 0.0207, Chao1 ~135 symbols) suggest a large homophonic, syllabic, or nomenclator system.",
+    "summary": "Nine frames, the cells of a 3 x 3 grid, hold the alphabet in order (AB, CD, EF / GHIJ, LM, NO / PQ, RS, T-Z). A mark inside or on the edge of the frame chooses a letter, a syllable or a short word that begins with a letter of the cell. 82 signs occur, 80 have a value.",
     "symbol_kind": "symbols",
     "distinct_symbols": 82,
     "diacritics": {
@@ -47,31 +52,36 @@
       "note": "Interior marks (especially stacked double drop 'dd' x34, single drop 'dot' x16, crescent 'c' x11, oval 'bigdot' x6, plus/odot/invT/eq/dash/digits) and edge-attached ticks, triangles, crosses, circles, and stars modify the 9 grid frames. MI(frame, mark) = 1.683 vs. 1.165 +/- 0.049 permuted (p < 0.001)."
     },
     "homophones": {
-      "used": "unknown"
+      "used": true
     },
     "nomenclator": {
-      "present": "unknown"
+      "present": true,
+      "kinds": [
+        "syllables",
+        "common words"
+      ]
     },
     "nulls": {
-      "present": "unknown"
+      "present": false
     },
-    "key_order": "unknown",
+    "key_order": "partly alphabetical",
     "word_division": "partial",
     "notes": "Wider blank gaps appear between some cipher groups on frames 1198–1200 (recorded as [gap] in transcription.txt). No matching key table survives in Loc. 08572/11 Teil 2 frames 1195–1201."
   },
   "conditions": {
     "prior_solution": {
       "exists": "no",
-      "where": "Checked catalogue.json #4595 vetting (DECODE, Tomokiyo/Cryptiana, Lasry, printed editions) and all adjacent frames 1195–1201 in the Dresden Chiffern packet.",
+      "where": "Checked catalogue.json #4595 vetting (DECODE, Tomokiyo/Cryptiana, Lasry, printed editions) and all adjacent frames 1195–1201 in the Dresden Chiffern packet. Web searches of 26 Dec 2026 in French, German and Polish found no printed text of the letter (contributor); the French foreign ministry archives were not checked.",
       "found": "not found",
       "used": false
     },
     "inputs": [
       "images",
-      "cleartext context"
+      "cleartext context",
+      "transcription"
     ],
-    "attack": "ciphertext-only",
-    "human_role": "none",
+    "attack": "crib",
+    "human_role": "Andrew Sabo directed the work that found the key. No person has checked the signs or the reading.",
     "tools": [
       "Python cropping and verification contact sheets",
       "solve_and_control.py (Chao1, permutation tests, 4-gram simulated annealing with 12 matched shuffled controls)"
@@ -79,11 +89,12 @@
     "models": [
       "Gemini Helium High",
       "Gemini Neon",
-      "Claude (Anthropic)"
+      "Claude (Anthropic)",
+      "Claude Opus and Claude Fable 5.2, run by Andrew Sabo"
     ],
-    "sessions": 2,
+    "sessions": 3,
     "first_date": "2026-12-22",
-    "last_date": "2026-12-23"
+    "last_date": "2026-12-26"
   },
   "solution": [
     {
@@ -158,55 +169,126 @@
       "kind": "transcription",
       "what": "Blind second reading by a separate Claude run that saw only the scans and the list of marks: same 161 glyphs and frames, 146 of 161 marks the same. After checking the 15 differences on the scans, six marks corrected (five dot to bigdot, one c to cdot); 82 distinct. All 7 solver configurations run again: French z=+1.10, +0.09, -0.15; German z=+0.48, +2.35 (p=0.077); Latin z=-0.52, -1.05. None is significant.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "crib",
+      "technique": [
+        "crib testing",
+        "key-structure hypothesis",
+        "manual reconstruction"
+      ],
+      "what": "Andrew Sabo with Claude (issue #4191): values worked out from the clear sentences round the cipher (par le, the date fe-v-ri-er, the closing word lo-u-i-s) and extended to the whole letter. The frames prove to be the cells of a grid that holds the alphabet in order.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "verification",
+      "technique": [
+        "key matching",
+        "statistical test"
+      ],
+      "what": "Maintainers' review: key applied again to the transcription, 66 of 69 cipher words letter by letter. All 80 values fall in the letter cell of their frame, whose names were fixed before the reading (values shuffled 10,000 times: mean 10.3, best 22). Six lines or parts of lines compared with the scans agree. D_dots3 changed from jon to jo.",
+      "result": "worked"
     }
   ],
   "outcome": {
-    "class": "not read",
-    "key": "none",
-    "method": "not solved",
-    "method_basis": "No geometric key survives in the packet, and simulated annealing across full tokens and marks-only projections in French, German, and Latin did not beat 12 length-matched shuffled controls (best z=+2.35, p=0.077, one of seven tests).",
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "The key was rebuilt from the clear French sentences of the same letter that stand round the cipher passages.",
     "contribution": [
-      "transcription"
+      "transcription",
+      "key recovered",
+      "sender or date identified"
     ],
+    "fraction_read": 0.957,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "66 of 69 cipher words letter by letter from key.tsv (python decode.py --check).",
     "verification": [
-      "matched control",
-      "statistical test"
+      "key confirms",
+      "statistical test",
+      "historical consistency"
     ],
     "validation": {
-      "date": "2026-12-23",
-      "model": "solve_and_control.py (fr/de/la 4-gram from lang/lexicons)",
+      "date": "2026-12-26",
       "file": "cipher_tokens.txt",
       "tokens": 161,
       "types": 82,
       "tokens_per_type": 1.96,
-      "verdict": "fail",
-      "notes": "No solver configuration exceeded 12 length-matched shuffled controls (best [de] MARKS_MERGED z=+2.35, p=0.077, one of seven tests). Clear French baseline on 1198 = -3.7971 log10/4g; FULL_HOMO overfits both real (-3.3473) and shuffled (-3.3877) data."
+      "verdict": "pass",
+      "notes": "No solver: the test is the frame order. 80 of 80 values fall in the letter cell of their frame, against 10.3 on average and 22 at best for 10,000 shuffles. 47 signs occur once and rest on their word and their cell. The solver runs of 23 Dec 2026 (one letter for each sign) had failed."
     },
+    "provenance": "mixed",
     "credits": [
+      {
+        "who": "sabo",
+        "role": "solution",
+        "note": "Key, reading and translation, with Claude; texts CC BY 4.0, code MIT.",
+        "date": "2026-12-26",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/4191"
+      },
       {
         "who": "bourdeau",
         "role": "new cipher",
         "note": "catalogue #4595 vetting with Codex",
         "date": "2026-12-07"
+      },
+      {
+        "who": "kubafracek",
+        "role": "transcription",
+        "note": "Transcription of the 161 signs and the clear text, with Claude (PR #3114).",
+        "date": "2026-12-23",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/3114"
       }
     ],
     "gaps": [
       {
-        "item": "Missing geometric cipher key",
+        "item": "the name S[..] (L02)",
         "blocker": "no-key-material",
-        "detail": "Packet frames 1195–1201 contain only a German nomenclator list (fol. 1070) and numeric key table (fol. 1071); no geometric key table survives with the letter."
+        "detail": "SQ_topBar and TL_iii occur only here; the French minute, if it survives, would give the name"
       },
       {
-        "item": "Short, high-vocabulary ciphertext (161 tokens, 82 types, Chao1 ~135)",
-        "blocker": "too-short",
-        "detail": "Too few tokens per symbol (1.96) for ciphertext-only statistical recovery without overfitting."
+        "item": "vou for vous (L17)",
+        "blocker": "no-key-material",
+        "detail": "the last sign is not on the sheet"
       },
       {
-        "item": "Unverified doubtful glyph shapes",
-        "blocker": "not-attempted",
-        "detail": "Two AI readings compared (blind second reading, 23 Dec 2026); no human palaeographer has checked the edge attachments, the L11 sub-dot or the marks flagged ? in transcription.txt."
+        "item": "U_dash: ce in L16, co in F01",
+        "blocker": "no-key-material",
+        "detail": "the same plain bar on the scan both times: a sign with two values or a slip"
       }
     ],
-    "notes": "Full feature-level transcription (including 17 glyphs on the turned flap, frame 1200), clear French context, structural permutation tests, and reproducible matched-control solver committed. No plaintext claimed."
+    "texts": [
+      {
+        "doc": "4595",
+        "label": "Letter of 27 February 1698",
+        "transcription": "cipher_tokens.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "fr",
+        "state": "read",
+        "read_share": 0.957,
+        "cipher_words": 69,
+        "holes": 3,
+        "floor_used": false,
+        "cipher_markup": "⟦⟧",
+        "summary": "Louis XIV thanks Prince James Sobieski for a letter brought by a Count of S[..], says that he is persuaded of his feelings in the past conjuncture, expects marks of them in future, and assures him of his affection.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #4191 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-26",
+          "note": "Connected French sentences that join the clear text on both sides at every passage, with the usual close, date and address of a letter from the King to a prince."
+        }
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "key_evidence": "The frame names were fixed before the reading, and all 80 values fall in the letter cell of their frame, with the cells in alphabetical order.",
+    "notes": "No image in the repository."
   }
 }

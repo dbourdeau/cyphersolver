@@ -19,6 +19,14 @@ Nationaal Archief, The Hague, 1.02.20 (Legation in Turkey), inv. 17, "Sleutels g
 
 `python decode.py --check` reproduces. 11 August: *tselve* is given by the key; *com[un]iceren* has two corrected numbers; 178, 143, 180 and 144 are chosen by sense. 30 March: 178 is chosen, 198 is open. The catalogue said 22 numbers in August; there are 21.
 
+## Second copy (issue #4080, 25 Dec 2026)
+
+The 21 numbers of 11 August were copied again from the printed edition (vol. 2, p. 398) before this folder was opened: 21 of 21 agree, with 17 and 39 where *comuniceren* wants other numbers. Of the 33 rows of `key.tsv`, 17 stand on scans 0102 and 0107 (the 15 letters, and the two-dots values of 143 and 144). All 17 agree.
+
+The same scans show that the 15 letter numbers are also numbers of words in the first list (1 *Abt*, 4 *Actie* ...), and seven of them in the list of states. The print shows no marks at all, so that 32 30 1 7 15 14 are letters (*tselve*) also rests on the sense.
+
+Copy and check: Team CIARA, with Claude Opus 5.5. No person took part. The letter of 30 March and scans 0103 to 0106, with 178 and 180, were not in this check.
+
 ## Transcription doubts
 
 - 11 August, 17 in *comuniceren* - read: 17; checked: image (the print, copied twice by the contributor's AI model), decode; the key gives n where u is wanted.
@@ -42,7 +50,7 @@ The editor says that the key is not known. No Haersolte in the AI Decipherment R
 - [n/a] key-rebuild: the key survives, so nothing has to be rebuilt.
 - [x] retry: 198 looked up in all five lists; no person stands there.
 
-Maintainer review, 24 Dec 2026: the site of the printed edition did not answer, so the numbers were not compared with the print by us.
+Maintainer review, 24 Dec 2026: the site of the printed edition did not answer, so the numbers were not compared with the print by us. Team CIARA compared those of 11 August on 25 December (issue #4080); those of 30 March are still not compared.
 
 ## Provenance and licence
 

@@ -12,6 +12,7 @@ HERE = Path(__file__).resolve().parent
 KEY_PATH = HERE / "key.tsv"
 TRANS_PATH = HERE / "transcription_1674-10-24.txt"
 OUT_PATH = HERE / "decryption_1674-10-24.txt"
+ENCLOSURE = (HERE / "transcription_1674-10-25_enclosure.txt", HERE / "decryption_1674-10-25_enclosure.txt")
 
 
 def load_key(path: Path):
@@ -76,18 +77,18 @@ def decode_run(cipher_str: str, active: str, indicators, alphabets, nomenclator)
     return joined, active, tokens
 
 
-def main():
+def main(trans_path=TRANS_PATH, out_path=OUT_PATH):
     indicators, alphabets, nomenclator = load_key(KEY_PATH)
     active = "A"
     out_lines = [
-        "# Mechanical decryption of transcription_1674-10-24.txt via key.tsv",
+        f"# Mechanical decryption of {trans_path.name} via key.tsv",
         "# Indicators: <6>=10-32 forward (A), <3>=10-32 shifted (B), <5>=33-55 forward (C), <4>=78-100 (E, 25R-06 to 25R-14, after correcting the original copy).",
         "# Contemporarily glossed nomenclator codes appear in {braces}; unglossed 3-digit codes in [brackets].",
         "",
     ]
     all_tokens = []
     run_count = 0
-    for raw in TRANS_PATH.read_text(encoding="utf-8").splitlines():
+    for raw in trans_path.read_text(encoding="utf-8").splitlines():
         line = raw.strip()
         if not line or line.startswith("#"):
             continue
@@ -100,9 +101,10 @@ def main():
     distinct = len(set(all_tokens))
     out_lines.append("")
     out_lines.append(f"# Measured: runs={run_count}, tokens={len(all_tokens)}, distinct={distinct}")
-    OUT_PATH.write_text("\n".join(out_lines) + "\n", encoding="utf-8")
+    out_path.write_text("\n".join(out_lines) + "\n", encoding="utf-8")
     print(f"Decoded {run_count} runs, {len(all_tokens)} tokens, {distinct} distinct tokens.")
 
 
 if __name__ == "__main__":
     main()
+    main(*ENCLOSURE)

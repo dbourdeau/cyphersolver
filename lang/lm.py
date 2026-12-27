@@ -42,6 +42,7 @@ def norm(text, scheme='modern', spaces=True):
              hamza removed); alif maqsura -> alif; ta marbuta kept. Alphabet: 29 letters (ARABIC).
     arabic28 the 28 consonant letters (AR_LETTERS): vowel signs dropped, hamza seats folded to their carrier, ta marbuta -> ha;
              see norm_arabic
+    greek    Greek script spelled by sound, as unlearned Byzantine scribes write it; 22 letters, see norm_greek
     """
     if scheme == 'arabic28':
         return norm_arabic(text, spaces)
@@ -49,6 +50,8 @@ def norm(text, scheme='modern', spaces=True):
         return norm_hebrew(text, spaces)
     if scheme == 'ja':
         return norm_ja(text, spaces)
+    if scheme == 'greek':
+        return norm_greek(text, spaces)
     if scheme == 'arabic':
         t = re.sub('[ً-ٰٟـ]', '', text)
         t = re.sub('[أإآٱ]', 'ا', t)
@@ -104,7 +107,24 @@ def norm_ja(text, spaces=True):
     return ''.join(_AR2HE.get(c, c) for c in t)
 
 
+GR_LETTERS = 'αβγδεζθικλμνξοπρστυφχψ'   # 22 sounds; υ stands for ου only
+_GR_SOUND = {'ου': 'υ', 'αυ': 'αβ', 'ευ': 'εβ', 'ηυ': 'ιβ', 'ει': 'ι', 'οι': 'ι', 'υι': 'ι', 'αι': 'ε',
+             'η': 'ι', 'υ': 'ι', 'ω': 'ο'}
+
+
+def norm_greek(text, spaces=True):
+    """Greek reduced to its medieval and modern sound: accents dropped, η υ ει οι υι -> ι, αι -> ε, ω -> ο, ου -> υ,
+    αυ ευ ηυ -> αβ εβ ιβ, double consonants single. For phonetically spelled texts and ciphers (grec1038)."""
+    t = _deaccent(unicodedata.normalize('NFC', text).lower()).replace('ς', 'σ')
+    t = re.sub('ου|αυ|ευ|ηυ|ει|οι|υι|αι|[ηυω]', lambda m: _GR_SOUND[m.group()], t)     # one pass: άει stays αι
+    t = re.sub(r'([βγδζθκλμνξπρστφχψ])\1+', r'\1', t)
+    t = re.sub('[^' + GR_LETTERS + ']+', ' ', t).strip()
+    return t if spaces else t.replace(' ', '')
+
+
 def alphabet(scheme='modern', spaces=True):
+    if scheme == 'greek':
+        return (' ' if spaces else '') + GR_LETTERS
     if scheme in ('hebrew', 'ja'):
         return (' ' if spaces else '') + HE_LETTERS
     if scheme == 'arabic28':

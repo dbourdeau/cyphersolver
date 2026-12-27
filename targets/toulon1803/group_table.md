@@ -18,7 +18,7 @@ and `23` groups (`34.3%`) open `[...]`. "The 8 St Petersburg dispatches" below m
 | 8 | `526^` | `526^` | `eene` | SURE (23 Dec 2026) | pairs of 23 Dec 2026: n21@64 (key_additions_2026-12-24.tsv) |
 | 9 | `307^` | `307^` | `Nieuw` | HIGH | 318_N43_Dec1803@33 (318_0478_R:L03: Nieuw) |
 | 10 | `51~` | `51~` | `Cyffer` | HIGH | 318_R1942@226 (318_0369_L:L08: Cyffer) |
-| 11 | `897"` | `897"` | `[...]` | OPEN | not attested in the 8 St Petersburg dispatches |
+| 11 | `897"` | `897"` | `[?naar]` | PROPOSED | order of the code book and sense (issue #4090) |
 | 12 | `406` | `406` | `[...]` | OPEN | not attested in the 8 St Petersburg dispatches |
 | 13 | `670` | `670` | `op` | SURE (23 Dec 2026) | pairs of 23 Dec 2026: n21@28, n21@664, n27@196, n39@103 (key_additions_2026-12-24.tsv) |
 | 14 | `739` | `739` | `[?eene]` | PROPOSED_CORRIDOR | 318_Buys_Mar1802@818 (318_0180_L:r19c9, LOW 8-group/5-word span 'om bij eene gepaste geleegenheid' right after 817:679"=by and before 822:756~=gelegenheid); also <pad> at 317_N30_Aug1801@631 |
@@ -32,15 +32,15 @@ and `23` groups (`34.3%`) open `[...]`. "The 8 St Petersburg dispatches" below m
 | 22 | `11` | `11` | `[...]` | OPEN | not attested in the 8 St Petersburg dispatches |
 | 23 | `858"` | `858"` | `maar` | HIGH | 318_Buys_Jan1802@649 (318_0254_R_r13_g01: maar) |
 | 24 | `279` | `279` | `zeer` | HIGH | 318_R1942@65 (318_0368_R:L06: zeer); 318_R1942@103 (318_0368_R:L09: zeer); 318_N43_Dec1803@109 (318_0478_R:L08: zeer); 317_N30_Aug1801@359 (317_0411_L_r24_c07: zeer); 317_N30_Aug1801@490 (317_0413_R_r13_c08: zeer); 318_Buys_Jan1802@34 (318_0251_R_r03_g02: zeer) |
-| 25 | `51` | `51` | `[...]` | OPEN | not attested in the 8 St Petersburg dispatches |
+| 25 | `51` | `51` | `[?zelden]` | PROPOSED | order of the code book and sense (issue #4090) |
 | 26 | `756~` | `756~` | `gelegenheid` | HIGH | 318_R1942@262 (318_0369_L:L11: gelegenheid) |
-| 27 | `859~` | `859~` | `[...]` | OPEN | not attested in the 8 St Petersburg dispatches |
+| 27 | `859~` | `859~` | `[?gevonden]` | PROPOSED | order of the code book and sense (issue #4090) |
 | 28 | `263` | `263` | `wordt` | HIGH | 318_N33_Oct1803@11 (318_0447_R:L01: wordt) |
 | 29 | `58` | `58` | `zo` | SURE (23 Dec 2026) | pairs of 23 Dec 2026: n21@16, n21@37, n21@507 (key_additions_2026-12-24.tsv) |
 | 30 | `153` | `153` | `zal` | HIGH | 318_R1942@202 (318_0369_L:L06: zal); 318_N43_Dec1803@202 (318_0478_R:L15: zal); 318_Buys_Mar1802@556 (318_0179_R:r19c11: zal) |
 | 31 | `89` | `89` | `wanneer` | HIGH | 318_N43_Dec1803@29 (318_0478_R:L02: wanneer) |
 | 32 | `528-` | `528=` | `er` | HIGH | 318_R1942@264 (318_0369_L:L11: er) |
-| 33 | `585^` | `585^` | `[...]` | OPEN | not attested in the 8 St Petersburg dispatches |
+| 33 | `585^` | `585^` | `[?reden]` | PROPOSED | order of the code book and sense (issue #4090) |
 | 34 | `73^` | `73^` | `is` | HIGH | 318_R1942@234 (318_0369_L:L09: is) |
 | 35 | `145^` | `145^` | `om` | HIGH | 318_Buys_Jan1802@496 (318_0252_L_r21_g08: om) |
 | 36 | `451-` | `451=` | `in` | HIGH | 318_Buys_Jan1802@522 (318_0254_R_r01_g06: in) |
@@ -50,7 +50,7 @@ and `23` groups (`34.3%`) open `[...]`. "The 8 St Petersburg dispatches" below m
 | 40 | `751~` | `751~` | `geen` | SURE (23 Dec 2026) | pairs of 23 Dec 2026: n21@241, n21@615, n27@123, n35@143, sep04@83, sep04@162 (key_additions_2026-12-24.tsv) |
 | 41 | `851~` | `851~` | `[...]` | OPEN | not attested in the 8 St Petersburg dispatches |
 | 42 | `44` | `44` | `[...]` | OPEN | not attested in the 8 St Petersburg dispatches |
-| 43 | `877-` | `877=` | `[...]` | OPEN | not attested in the 8 St Petersburg dispatches |
+| 43 | `877-` | `877=` | `[?vertrouwen]` | PROPOSED | order of the code book and sense (issue #4090) |
 | 44 | `324-` | `324=` | `te` | SURE (23 Dec 2026) | pairs of 23 Dec 2026: n21@601, n21@630 (key_additions_2026-12-24.tsv) |
 | 45 | `461-` | `461=` | `[?stellen]` | PROBABLE (23 Dec 2026) | pairs of 23 Dec 2026: n21@180 and n21@660, right after 823= at the word "voorstellen" both times, so perhaps its second part |
 | 46 | `220-` | `220=` | `het` | HIGH | 318_Buys_Jan1802@523 (318_0254_R_r01_g07: het); 318_Buys_Jan1802@663 (318_0254_R_r14_g04: het); 318_Buys_Mar1802@258 (318_0177_L:r11c4: het); 318_Buys_Mar1802@590 (318_0180_L:r1c1: het) |

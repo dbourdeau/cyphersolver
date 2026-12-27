@@ -37,6 +37,44 @@
     "image_quality": "good",
     "notes": "Contributed by WAINUT (27 Oct 2026). About 150 groups (11%) re-read independently on fresh crops; one 0/8 slip corrected (29R01: 1383, not 1303). A review pass corrected one clear word (28R02: 'silly', not 'folly'). In this hand 8 is an o with a top tick. Measured with docs/_check_profile.py --measure --digits --drop-first (distinct counts mark variants such as 449o separately; 437 numbers)."
    }
+  },
+  {
+   "id": "crawford1813-encl6",
+   "read": "read",
+   "shelfmark": "NARA RG 59, Despatches from US Ministers to France vol. 17, M34 roll 17 (naId 188672892), frames 0213R-0214R",
+   "date": "15 Aug 1813",
+   "year": 1813,
+   "country": "United States",
+   "route": "Paris -> Washington",
+   "places": {
+    "from": "Paris",
+    "to": "Washington"
+   },
+   "language": "English",
+   "pages": 3,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "separate folio"
+    ],
+    "source": "Clear copy of the time on frames 0215-0217L; words between the lines on frame 0214R. Not used for the transcription or the decode; compared afterwards.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 944,
+    "distinct": 334,
+    "unit": "code groups",
+    "measured": true,
+    "file": "enclosure6/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "NARA M34 roll 17 frames 0213-0214",
+    "corrections": 2,
+    "image_quality": "good",
+    "notes": "Joshua Farrow (warrofua) with Gemini, issue #4124; two groups on frame 0214L corrected from the image in the review. Count by enclosure6/decode.py; struck-out groups not counted."
+   }
   }
  ],
  "system": {
@@ -216,6 +254,15 @@
    ],
    "what": "Four-way collation (Brice Dudout): WAINUT's transcription, Dudout's, and two new blind full readings of frames 0027R-0029 by AI readers (Claude Opus 5.6), rule hashed before the readers were started. A group is settled by three of four: 1,335 of 1,368 settled, 54 against WAINUT's transcription and 18 against Dudout's, 33 open. Neither transcription changed; read_share not recomputed.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Joshua Farrow (warrofua), with Gemini: Enclosure No. 6 on frames 0213-0214 decoded with the code sheet; 944 groups, all with a value (issue #4124). Review: decode repeated by script, samples compared with the images, two groups corrected.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -302,13 +349,26 @@
     "role": "verification",
     "note": "full second reading of the groups by two blind AI readers and group-by-group comparison with both transcriptions (dudout/second_reading_2212/)",
     "date": "2026-12-22"
+   },
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-26",
+    "note": "found Enclosure No. 6 (the secret convention in cipher) on frames 0213-0214, transcribed and decoded it with the code sheet, with Gemini",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4124"
+   },
+   {
+    "who": "ajbeling",
+    "role": "key or decipherment used",
+    "date": "2026-12-26",
+    "note": "transcription of the code sheet (targets/morris1813/beling/key), applied unchanged to Enclosure No. 6"
    }
   ],
   "gaps": [
    {
     "item": "about 40 context words marked [?] and the open groups ([102], [267], [343], [366], [529], [58], [104], [531], [665], [700], [909], [1204], [1313], [1444] and others)",
     "blocker": "open-codes",
-    "detail": "most occur once here; Crawford's other coded despatches in the same volume (frames 0031-0033, 0047-0049, 0065-0067, 0072, 0086-0090, 0199-0201, 0213-0214) are workable siblings and the next source of occurrences (retry not done)"
+    "detail": "most occur once here; Crawford's other coded despatches in the same volume (frames 0031-0033, 0047-0049, 0065-0067, 0072, 0086-0090, 0199-0201) are workable siblings and the next source of occurrences (retry not done)"
    },
    {
     "item": "33 groups not settled by four readings (dudout/second_reading_2212/collation.tsv)",
@@ -351,6 +411,27 @@
      "note": "dudout/reading.md read as sentences 5 Nov 2026: coherent despatch prose throughout (Bassano's letter from Dresden, why official talks are deferred, the plan of indemnities, the licences, the Adams cipher letter among the legation papers); unread groups ‹n› and words restored from the sense [x] are scattered and none stops a sentence. Read in part under the strict 95% rule (87.9%)."
     },
     "summary": "In Paris since July 1813, the new United States minister waits for Napoleon, who stays at Dresden during the armistice. On Napoleon’s feast day he writes to the Secretary of State entirely in code: why he is not yet opening the negotiation, what he thinks of Bassano and of the Russian mediation, and above all the “plan of indemnities” he has just obtained privately from the foreign ministry — and the secret arrangement of his predecessor Joel Barlow with capitalists, which he decides to keep “entirely out of view”."
+   },
+   {
+    "doc": "crawford1813-encl6",
+    "label": "Enclosure No. 6, \"Secret Note\", sent 15 Aug 1813, M34 roll 17 frames 0213R-0214R",
+    "transcription": "enclosure6/transcription.txt",
+    "decryption": "enclosure6/decryption.txt",
+    "reading": "enclosure6/reading.md",
+    "language": "en",
+    "state": "read",
+    "cipher_words": 673,
+    "holes": 7,
+    "read_share": 0.989,
+    "summary": "The secret convention with France: eighty import licences, exports of equal value within two years, and an American commission that pays the owners of seized ships up to six million dollars.",
+    "note": "7 holes in 673 cipher words. A clear copy of the time exists (frames 0215-0217L).",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4124 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Good English throughout; agrees with the clear copy of the time where compared."
+    }
    }
   ],
   "key_file": "../jqa/code_table.tsv",

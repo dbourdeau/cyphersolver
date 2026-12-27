@@ -1,0 +1,82 @@
+{
+  "catalogue_id": 12104,
+  "target": "raion1921no83",
+  "dispatch": "RAION 83 (6 July 1921, Boris Stomonyakov nr. 2457 / 4074/S -> Zarkh, Vneshtorg Berlin)",
+  "width": 19,
+  "key_0based_b2c": [
+    9,
+    15,
+    8,
+    2,
+    4,
+    11,
+    13,
+    17,
+    18,
+    7,
+    14,
+    10,
+    5,
+    3,
+    0,
+    1,
+    12,
+    16,
+    6
+  ],
+  "external_lm": "targets/swet1921/dvp.u32.gz (zero target leakage)",
+  "results": {
+    "raw_blind_378": {
+      "n_chars": 378,
+      "score": -3.544677,
+      "random_key_5000": {
+        "mean": -4.956838,
+        "std": 0.125203,
+        "max": -4.510489,
+        "exceed": 0,
+        "z": 11.28
+      },
+      "shuffled_ct_5000": {
+        "mean": -4.975454,
+        "std": 0.124915,
+        "max": -4.503101,
+        "exceed": 0,
+        "z": 11.45
+      },
+      "sa_refit_20": {
+        "mean": -4.091858,
+        "std": 0.052401,
+        "max": -4.011964,
+        "exceed": 0,
+        "z": 10.44
+      },
+      "elapsed_s": 13.4
+    },
+    "scan_verified_379": {
+      "n_chars": 379,
+      "score": -3.205562,
+      "random_key_5000": {
+        "mean": -4.952513,
+        "std": 0.130004,
+        "max": -4.450708,
+        "exceed": 0,
+        "z": 13.44
+      },
+      "shuffled_ct_5000": {
+        "mean": -4.973869,
+        "std": 0.12581,
+        "max": -4.498945,
+        "exceed": 0,
+        "z": 14.06
+      },
+      "sa_refit_20": {
+        "mean": -4.094571,
+        "std": 0.040262,
+        "max": -4.000739,
+        "exceed": 0,
+        "z": 22.08
+      },
+      "elapsed_s": 6.4
+    }
+  }
+}

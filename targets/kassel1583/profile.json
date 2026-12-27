@@ -143,6 +143,12 @@
    ],
    "what": "Statistical validation (docs/_validate.py): pass. The key scores -2.338 a letter; 200 random keys average -6.192, and the best key fitted to shuffled signs reaches -3.341.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Second transcription, blind as reported and not posted, from the ORKA IIIF scans (images 74 and 76) by Jakub Frąckiewicz with Gemini: 155/155 cipher numbers agree (21/21 on f. 34v, 134/134 on f. 35v); decode.py --check reproduces all 31/31 cipher words.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -186,7 +192,8 @@
   ],
   "verification": [
    "historical consistency",
-   "statistical test"
+   "statistical test",
+   "independent verification"
   ],
   "provenance": "contributed",
   "key_file": "key.tsv",
@@ -201,6 +208,12 @@
     "role": "new cipher with solution",
     "note": "Found the text; transcription, key, reading and translation, with Claude Opus 5.5 and 5.6 (issue #3428)",
     "date": "2026-12-23"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "note": "Second transcription of all 155 numbers from the ORKA scans (images 74 and 76) with Gemini; 155 of 155 agree, as reported",
+    "date": "2026-12-26"
    }
   ],
   "gaps": [],

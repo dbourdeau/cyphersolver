@@ -26,7 +26,7 @@ these fonds.
   the Vajda index, are dropped in code without fetching the notice.
 - The search appears to ignore diacritics: `muʿammā` also finds the nisba Muʿammāʾī.
 - Paging: a few result pages parsed fewer hits than the total shown (for example 136 of 172 for "écriture inconnue").
-  The missing hits are probably in non-Oriental fonds, but this is not checked.
+  This was an adapter bug, and some of the lost hits were Oriental: see "Re-run of 25 Dec 2026" below.
 - Page images: Gallica IIIF through `openapi.bnf.fr` (`gallica.bnf.fr` is 403 to scripts).
 
 ## Terms and hits (all BnF collections; Oriental-fonds rows in brackets)
@@ -68,8 +68,34 @@ these fonds.
 - Arabe 4651 (calques of Samaritan, Hebrew, Greek and "cabalistic and hermetic" alphabets with Arabic explanations),
   two "Recueil d'alphabets magiques", and a "Pièces … alphabets magiques" lot (talismanic).
 
+## Re-run of 25 Dec 2026 (hits the adapter had lost)
+
+The site puts neighbouring hits of one volume or finding aid under a single heading, and `bnf_am.py` kept only the first
+of each group. It now reads them all and logs a warning when the rows read differ from the total shown. The 17 terms were
+run again: every term reads its full total ("écriture inconnue" 172, "alphabets" 103, "chiffrée" 181), 763 distinct hits
+against 598. Of the 165 new ones, 152 are in other fonds and 13 are Oriental: 6 catalogue rows (4 Arabe, 2 Persan, no
+Turc) and 7 pages of the Vajda index. All 13 notices were read by the main session (Claude Opus 5.6); no page image was
+opened. Rows and verdicts: `missed_rows_2026-12-25.json`. `funnel.json` is left as it was. About 80 requests, no block.
+
+**Result unchanged: no new ciphertext lead.**
+
+- **Key and alphabet lead (1):** Arabe 2595, 7°, ff. 136v-148v, a treatise on natural magic with "un grand nombre de
+  signes cabalistiques et d'alphabets de convention" (notice). Not opened. Another treatise in the same volume states the
+  dotted-digit rule used in `targets/qusuny1700`.
+- **Dropped (5):** riddle treatises and collections (Persan 46 ff. 87-94v, Persan 285 ff. 351-360v, Arabe 3417 f. 13v,
+  Arabe 4446 f. 80v) and al-Nābulusī's predictions (Arabe 1627 ff. 107-204v).
+- **Index pages (7):** the adapter drops these because the manuscripts they list should be hits of their own. That does
+  not always hold. Arabe 2698, 2718, 2728, 2680, 2716 and 2307 were not in the funnel. One of the lost index rows, Arabe
+  2698 ff. 74-78, is the treatise whose enciphered page (f. 75v) was found by another route and decoded on 23 Dec 2026
+  (`targets/arabe2698`); 2718 and 2728 are read in `targets/qusuny1700`. The notices of 2680, 2716 and 2307 name no cipher.
+  The 17 index rows that the first run did have were dropped by the same rule, and their shelfmarks were not followed up.
+
 ## What is left
 
+- Page two letter-science treatises, Arabe 2680 ff. 16-47 and Arabe 2716 ff. 151v-167 (both 17th c., digitised; no
+  record in the repository of either having been opened). Their notices name no cipher, but neither does the index entry for Arabe 2698, which has one.
+  Also Arabe 2595 ff. 136v-148v (alphabets).
+- Follow the shelfmarks in the 17 Vajda index rows of the first run (`funnel.json`, dropped by rule).
 - Page through Arabe 6805 in full (both arks) for worked examples of the alphabets. Most likely there are none.
 - Blochet's catalogue of the Arabic *nouvelles acquisitions* (Arabe 4666–6753) and Vajda's index, in print: not
   grepped. Most of their notices are on Archives et manuscrits, which this sweep searched, but the printed index

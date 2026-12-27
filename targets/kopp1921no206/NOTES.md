@@ -1,6 +1,6 @@
 # kopp1921no206: Viktor Kopp (relaying Mikhalsky Nr 92 continuation) to Georgy Chicherin, Berlin to Moscow, 9 April 1921: SWET Radiogram Nr 206 on Polish Centrolew strength, Jan Dabski's bid to replace Sapieha, and failed Polish loan talks in Washington (CAW-WBH I.301.8.660/3 pp. 113-114, catalogue 11260)
 
-Status: read in part (strict cipher-word share `32 / 45 = 71.11%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 21-column SWET Order `094`; `177 / 193 = 91.7%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `33 / 45 = 73.33%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `178 / 193 = 92.2%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -44,3 +44,6 @@ Relayed by Viktor Kopp in Berlin (SWET Radiogram Nr 206 of 9 April 1921; conclud
 - [x] key-rebuild: Exact `21`-column Order `094` permutation `[4, 2, 7, 9, 17, 1, 19, 16, 14, 6, 18, 15, 10, 13, 0, 3, 12, 11, 8, 5, 20]` and framing indices are stored in `key.json` and mechanically verified by `replay.py`.
 - [x] retry: If NARA RG 59 / M316 or British HW 12 holds a parallel wireless reception of this dispatch, collating the second witness will resolve the remaining bracketed single-digit wireless slips.
 - [ ] physical: Consult AVP RF Moscow (NKID cipher files for 1921) and RGASPI (`f. 495` Comintern) for the outgoing signed originals.
+
+### 220 DPI scan verification (25 Dec 2026)
+Two visually confirmed handwriting corrections applied after 220 DPI inspection: grp[8] 85744 -> 85144 (unbarred 1 in early-indicator digit; plaintext unchanged) and grp[82] 93142 -> 93147 (barred 7; restores впечатление). All remaining 12 marked words were checked at 220 DPI and confirmed as original reception/clerk slips on this single-witness sheet (blocker set to illegible).

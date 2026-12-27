@@ -1,6 +1,6 @@
 # Chicherin’s SALAMBO dispatch 7950
 
-Status: in progress
+Status: in progress. Read in part: 61 of 76 words (80.3%) stand whole in the preferred layout, 52 (68.4%) in every near-tied layout.
 
 Georgy Chicherin’s provisional reading tells Viktor Kopp that three cipher telegrams sent to Nauen for Leandrov, Berlin, were intended for onward transmission to Belgrade. Chicherin says a telegram in the clear is being sent to cover the matter. Roza Mavrikievna Radek asks to have a relative sent to Moscow urgently. The ending reports trouble with one cipher telegram and successful deciphering of another. [Literal projection](decryption.txt) · [Russian reading](reading-ru.md) · [English translation](translation.md)
 
@@ -14,7 +14,11 @@ The full wire transcription has **105 groups and 523 positions**, with 521 legib
 
 The preferred model has 26 ragged columns and 526 positions. Three masks represent inferred slots before OQSE, before TVIN and after HOVMN. The paired masks in AEA?? represent unresolved ink. These two kinds of masks are distinguished in the positional ledger. The header and trailer motivate the 526-slot hypothesis. The provisional order scores 1.16341074 per position, with −0.01252059 the highest among 39 shuffled refits at that width and search budget. Earlier and competing formats are present in the recovery records. The best competing short-group layouts score 1.16046 and 1.15545. [Rank and mask ledger](key.json) · [Recovery and full commands](RECOVERY.md)
 
-The bilingual interpretation was frozen from the first projection before the fit or historical research files were consulted by the reader. The preferred Russian segmentation has **61 exact lexical spans**, 14 repaired spans and one possible initial, 76 lexical units in all. Three STOP and two ABZAC words are service tokens here. Seventeen X/XX separator spans, a loose Q and an isolated mask are also excluded. The five leading tail placements at the preferred rank agree in 521 of 526 positions. Fifty-two exact lexical forms agree across the five best tail placements and all five corrected paired-group placements. This is an internal diagnostic on a provisional fit. The profile class is `not read`, with the displayed text marked `decoded, not read`. [Frozen bilingual reading and limits](evidence/frozen-reading/FIRST_READING.md) · [Lexical spans](evidence/frozen-reading/FIRST_SPANS.tsv) · [Stability by span](evidence/word_stability.tsv)
+The bilingual interpretation was frozen from the first projection before the fit or historical research files were consulted by the reader. The preferred Russian segmentation has **61 exact lexical spans**, 14 repaired spans and one possible initial, 76 lexical units in all. Three STOP and two ABZAC words are service tokens here. Seventeen X/XX separator spans, a loose Q and an isolated mask are also excluded. The five leading tail placements at the preferred rank agree in 521 of 526 positions. Fifty-two exact lexical forms agree across the five best tail placements and all five corrected paired-group placements. The profile class is `read in part` since 25 December 2026. [Frozen bilingual reading and limits](evidence/frozen-reading/FIRST_READING.md) · [Lexical spans](evidence/frozen-reading/FIRST_SPANS.tsv) · [Stability by span](evidence/word_stability.tsv)
+
+## Control of 25 December 2026
+
+Feng-Yi (Hamilton) Wang (PR #3905) compared the order with 5,000 random orders of 26 columns, scored by the share of 58 common Russian letter pairs: 0.40698 against 0.24488 ± 0.01771, z = +9.15, 0 of 5,000 as high. [Script](control.py) · [Result](control_results.json)
 
 ## Remaining gaps
 

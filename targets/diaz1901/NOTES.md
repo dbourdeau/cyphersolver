@@ -1,4 +1,4 @@
-# diaz1901: Porfirio Díaz to General Bernardo Reyes, Cuernavaca, 17 March 1901: 30 of 33 cipher words read
+# diaz1901: Porfirio Díaz to General Bernardo Reyes, Cuernavaca, 17 March 1901: 31 of 33 cipher words read
 
 CEHM-Carso, Fondo DLI, DLI.34.6603.1 (catalogue 11346). Scans: [page 1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/34/6603/1/DLI.34.6603.1.0001.jpg), [page 2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/34/6603/1/DLI.34.6603.1.0002.jpg); linked, not copied.
 
@@ -29,10 +29,10 @@ Reyes describes this table in a letter to Governor Pedro Benítez Leal of Nuevo 
 The first transcription is by agp1p7 (PR #2588, 182 numbers). A second agent of the same model as the solver then read the scans without key or first reading and found 183. The two differ in seven places; six of the second reader's versions mend a word (*indiscrecion*, *nuestros*, *ser diplomáticas*, *fiestas*, *mes*). The seventh is the 21 or 29 in *por*. The published transcription is the second one.
 
 ## Transcription doubts
-- `29` with a small `24` above it (L14, *por*) - read: 29; checked: image, decode
+- `29` with a small `24` above it (L14, *por*) - read: 24, the figure written above as a correction; checked: image, decode. Re-checked on 26 December: a third model reader given the two pages reported two very uncertain small figures there; a fourth, given only an enlarged crop with no key or text, read 2 (medium confidence) and 4 (medium to high). The hand of the small figures cannot be told.
 
 ## Remaining gaps
-- parada, este, por - blocker: no-key-material; the figures on the form do not give the letter; the sender's draft is not in the file
+- parada, este - blocker: no-key-material; the figures on the form do not give the letter; the sender's draft is not in the file
 
 ## Escalation
 - [x] siblings - targets/escontria1902 tried its own key here on 21 December, without result
@@ -43,7 +43,7 @@ The first transcription is by agp1p7 (PR #2588, 182 numbers). A second agent of 
 - [x] retry - a second transcription made without the key or the first reading
 
 ## Limits
-- 30 of 33 cipher words need nothing supplied (91 %). That is under 95 %, so the class is `read in part`, although the whole text makes sense.
+- 31 of 33 cipher words need nothing supplied (94 %). Under the short-text floor (19 November 2026: fewer than 40 cipher words, at most 2 holes) the class is `read`, with the floor used; the two holes are *parada* and *este*. Until 26 December *por* was counted as a third hole (class `read in part`).
 - The test was run on agp1p7's transcription, before the second reading.
 - No person has checked the transcription or the reading.
 - Letters of the table that the text does not use (k, ch, rr, w, x and others) follow from the order only; the letter of 3 March 1900 confirms the order for a, m and z.

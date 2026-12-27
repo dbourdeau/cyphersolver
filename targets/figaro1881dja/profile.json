@@ -174,6 +174,64 @@
     "source": "Transcribed from Didier Müller Gallica crop 18800322.jpg (https://www.apprendre-en-ligne.net/crypto/Figaro/1880/18800322.jpg, SHA-256: 275406f034619298fd2e8ce4f229973ab1615dd2fb7892ff6d9476184226e7ea)."
    },
    "read": "read"
+  },
+  {
+   "id": "8289",
+   "shelfmark": "Le Figaro, Paris, 1879-06-03, personal notices, 18790603-NDJ, catalogue 8289.",
+   "year": 1879,
+   "date": "1879-06-03",
+   "country": "France",
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Daniel Navarro Leiva (7 December 2026) and Reinhard (aureleindicia, CATALOGUE.md line 317); linked in NOTES.md."
+   },
+   "length": {
+    "tokens": 52,
+    "distinct": 16,
+    "unit": "symbols",
+    "measured": true,
+    "file": "notices/8289/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1879/18790603-NDJ.jpg",
+    "image_quality": "good",
+    "notes": "Transcribed from Didier Müller's Gallica crop (18790603-NDJ.jpg, SHA-256: 4913d7c45197f0409b36692ceaef6c2bb767366987735616eda79ca95daa05a3) and checked against the earlier readings. See print.txt and Transcription doubts in NOTES.md."
+   },
+   "read": "read in part"
+  },
+  {
+   "id": "8290",
+   "shelfmark": "Le Figaro, Paris, 1879-06-06, personal notices, 18790606-NDJ, catalogue 8290.",
+   "year": 1879,
+   "date": "1879-06-06",
+   "country": "France",
+   "language": "French",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Reinhard (aureleindicia, CATALOGUE.md line 39) and Daniel Navarro Leiva; linked in NOTES.md."
+   },
+   "length": {
+    "tokens": 28,
+    "distinct": 15,
+    "unit": "symbols",
+    "measured": true,
+    "file": "notices/8290/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1879/18790606-NDJ.jpg",
+    "image_quality": "good",
+    "notes": "Transcribed from Didier Müller's Gallica crop (18790606-NDJ.jpg, SHA-256: e3c05e1097e88c2097c68577b315329ee2f81cdf27395d56477079fc64d45966) and checked against the earlier readings; terminal sign i left open in key.tsv."
+   },
+   "read": "read in part"
   }
  ],
  "system": {
@@ -182,7 +240,7 @@
   ],
   "summary": "Commas are part of some signs. Thus 8 gives O and 8, gives J. The published variants extend this to a semicolon or add o for R.",
   "symbol_kind": "digits and symbols",
-  "distinct_symbols": 20,
+  "distinct_symbols": 21,
   "diacritics": {
    "used": false
   },
@@ -223,7 +281,7 @@
    "Cyphersolver repository checks"
   ],
   "first_date": "2026-12-12",
-  "last_date": "2026-12-12"
+  "last_date": "2026-12-25"
  },
  "solution": [
   {
@@ -262,6 +320,12 @@
    "kind": "verification",
    "what": "Review round 20 (PR #2955, AI agent review): 5565 checked against the replay (58/65 words for the folder); duplicate comparisons/6171 dropped (README.md has the better DJA-o reading); fraction_read and the notice count corrected; floor_used and the reading review recorded on 5565; Reinhard and Navarro Leiva credited.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Added 1879-06-03 (cat. 8289, 10/13 words exact, read in part) and 1879-06-06 (cat. 8290, 4/8 words exact, read in part; terminal sign i left open in key.tsv), transcribed from Didier Müller's Gallica crops and checked against the earlier readings by Daniel Navarro Leiva and Reinhard (CATALOGUE.md lines 317 and 39). Combined folder total: 72 of 86 cipher words exact across 8 notices.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -295,7 +359,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.524; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.524"
   },
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
   "method": "read from existing decipherment",
   "first_break": false,
@@ -307,10 +371,10 @@
    "key confirms",
    "statistical test"
   ],
-  "fraction_read": 0.8923,
+  "fraction_read": 0.8372,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "58 of 65 cipher words exact in replay.tsv across 6 notices (added cat. 5565: 11/12, 1 marked abbreviation [bien]).",
+  "fraction_read_source": "72 of 86 cipher words exact in replay.tsv across 8 notices (added cat. 5565: 11/12; cat. 8289: 10/13; cat. 8290: 4/8).",
   "key_file": "key.tsv",
   "key_evidence": "Published tables linked in NOTES.md. The key file lists only the signs encountered.",
   "provenance": "mixed",
@@ -319,7 +383,7 @@
     "who": "daniel-navarro-leiva",
     "role": "prior solution",
     "source": "https://github.com/Dani-Navarr0/Ciphers/tree/7db9e9ec16bdc30110f2cb9e1fcc2b0c4000c996/Solved/Le%20Figaro",
-    "note": "Parallel solutions where linked in NOTES.md."
+    "note": "Parallel and earlier readings where linked in NOTES.md (including cat. 8289 on 7 December 2026, reading J. as j = S for rue S. Jean, and cat. 8290)."
    },
    {
     "who": "didier-muller",
@@ -337,13 +401,13 @@
     "who": "aureleindicia",
     "role": "key or decipherment used",
     "source": "https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/CATALOGUE.md",
-    "note": "Published the transcription, key and reading used here."
+    "note": "Published the transcription, key and readings used here (including CATALOGUE.md lines 317 and 39 for cat. 8289 and cat. 8290)."
    },
    {
     "who": "agp1p7",
     "role": "transcription",
-    "note": "Added 1880-03-22 notice (cat. 5565), extending DJA table with 6, = f (fait, fou).",
-    "date": "2026-12-21"
+    "note": "Added 1880-03-22 notice (cat. 5565, 2026-12-21), extending DJA table with 6, = f (fait, fou); added transcription and check of 1879-06-03 (cat. 8289) and 1879-06-06 (cat. 8290) on 2026-12-25 with AI assistance (Gemini).",
+    "date": "2026-12-25"
    }
   ],
   "texts": [
@@ -486,6 +550,40 @@
     "decryption": "notices/5565/decryption.tsv",
     "reading": "notices/5565/reading.txt",
     "translation": "notices/5565/english.txt"
+   },
+   {
+    "doc": "8289",
+    "label": "8289 · 1879-06-03",
+    "state": "read in part",
+    "language": "fr",
+    "transcription": "notices/8289/transcription.txt",
+    "decryption": "notices/8289/decryption.tsv",
+    "reading": "notices/8289/reading.txt",
+    "translation": "notices/8289/english.txt",
+    "summary": "[Leaving] [very] sad. Write to Cambrai, rue J. Jean, Tuesday and [Friday]. I adore him/her.",
+    "reading_review": {"grade": "B", "by": "PR review of #3798 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected French: write to Cambrai, a street address and the days. 10 of 13 words come whole from the key; Parte, bien and vendredi are holes, and the street name is open (J. Jean or S. Jean)."},
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 13,
+    "holes": 3,
+    "read_share": 0.769231,
+    "note": "10/13 cipher words, 3 holes ([Parte], [bien], [vendredi])."
+   },
+   {
+    "doc": "8290",
+    "label": "8290 · 1879-06-06",
+    "state": "read in part",
+    "language": "fr",
+    "transcription": "notices/8290/transcription.txt",
+    "decryption": "notices/8290/decryption.tsv",
+    "reading": "notices/8290/reading.txt",
+    "translation": "notices/8290/english.txt",
+    "summary": "N. D. J. Nothing. [Very] foolish to love [you] thus [when] [you forget me].",
+    "reading_review": {"grade": "B", "by": "PR review of #3798 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "One French sentence, the same as in the two earlier readings. Only rien, fou, aimer and ainsi come whole from the key; bien, vous and quand stand as single letters and the last word is damaged, so half of the words are holes."},
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 8,
+    "holes": 4,
+    "read_share": 0.5,
+    "note": "4/8 cipher words, 4 holes ([bien], [vous], [quand], [m’oubliez]; terminal sign i left open)."
    }
   ],
   "gaps": [
@@ -507,6 +605,14 @@
    },
    {
     "item": "6172 buand → [Quand].",
+    "blocker": "too-short"
+   },
+   {
+    "item": "8289 darte → [Parte], b → [bien], vdrdi → [vendredi].",
+    "blocker": "too-short"
+   },
+   {
+    "item": "8290 b → [bien], v → [vous], q → [quand], moubtie? → [m’oubliez] (open terminal sign i).",
     "blocker": "too-short"
    }
   ]

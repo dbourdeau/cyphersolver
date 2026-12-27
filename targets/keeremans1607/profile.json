@@ -1,0 +1,286 @@
+{
+ "schema_version": 1,
+ "target": "keeremans1607",
+ "title": "J. B. Keeremans to the Prince of Orange, The Hague, 15 December 1607, with the cipher passages of 23 January 1608 (Nationaal Archief 1.01.02 inv. 8307): deciphered at the time; key rebuilt and tested",
+ "documents": [
+  {
+   "id": "15dec1607",
+   "read": "read",
+   "shelfmark": "Nationaal Archief 1.01.02 (Staten-Generaal), inv. 8307, scans 229-230 (address scan 231)",
+   "date": "15 Dec 1607",
+   "year": 1607,
+   "country": "Dutch Republic",
+   "route": "The Hague -> Spanish Netherlands",
+   "places": {
+    "from": "The Hague",
+    "to": "unknown"
+   },
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "A clerk of the time wrote a French decipherment above every cipher line.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 273,
+    "distinct": 171,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription/15dec1607_tokens.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief open viewer, full-resolution IIIF region crops of scans 229, 230 (not reproduced)",
+    "image_quality": "good",
+    "notes": "Two blind transcriptions (A and B, Claude Opus agents) settled on the image: 268 of 278 aligned words identical before settling. Text lost at the torn edge of f. 1r (lines 229.10-229.15) is not counted. No person checked the images. Length counts cipher words (space-separated tokens), not letters."
+   }
+  },
+  {
+   "id": "23jan1608",
+   "read": "read",
+   "shelfmark": "Nationaal Archief 1.01.02 (Staten-Generaal), inv. 8307, scan 232",
+   "date": "23 Jan 1608",
+   "year": 1608,
+   "country": "Dutch Republic",
+   "route": "The Hague -> Spanish Netherlands",
+   "places": {
+    "from": "The Hague",
+    "to": "unknown"
+   },
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "The same clerk's interlinear decipherment above the three cipher passages.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 12,
+    "distinct": 11,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription/23jan1608_tokens.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief open viewer, full-resolution IIIF region crop of scan 232 (not reproduced)",
+    "image_quality": "good",
+    "notes": "Three short cipher passages inside plain French; both blind transcriptions agree except one sign (s/g in dessains), settled on the image."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Single-letter substitution in lower-case letters, digit-like signs (2 3 4 6 7) and a capital S, with word spacing; six signs each serve two letters (g = a/p, 6 = c/m, d = d/o, a = i/j/y, r = u/v, q = x/z); rd sq = Vostre Excellence.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 17,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "unknown",
+  "word_division": "kept",
+  "notes": "Not the key of buzanval1606 or aerssens1607 (compared by key table). The neighbouring letter of the same writer, 10 Oct 1605 (scans 227-228), is in plain French."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The clerk's interlinear decipherment of the time on the letter itself.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling set the task. AI agents found the letter in the archive's machine text, transcribed, rebuilt and tested the key, read and checked it; no person has checked the images or the reading.",
+  "tools": [
+   "scripts/key_test.py",
+   "scripts/null_test.py",
+   "scripts/read.py",
+   "scripts/diff_AB.py"
+  ],
+  "models": [
+   "claude-opus-5-5 (transcription A, key, reading)",
+   "Claude Opus (transcription B and blind check, independent agents)"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "access",
+   "what": "Letter flagged by a screen of the Nationaal Archief machine text of 1.01.02 for cipher-like words inside French (register row sg-8307-1605); scans 227-232 downloaded.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "access",
+   "what": "Writer, addressee and date established on the image: signed J B Keeremans (scan 232), dated The Hague 15 Dec 1607 (scan 230), address Monseigneur le Prince d'Orange endorsed 15 Decemb. 1607 (scan 231); the register's 1605 came from the plain neighbouring letter of 10 Oct 1605.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Two blind transcriptions of the cipher from full-resolution region crops (A: main session; B: independent agent told to ignore the interlinear); 268/278 aligned words identical; differences settled on the image before decoding (b = 6, g = 9 one sign each; 4 and q distinct; fifth sign of madame is d).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Key built only from the clerk's interlinear on lines 229.01-229.08 (equal-length word pairs) and frozen by sha256 (verification/key_train.tsv) with the pass bar written first (verification/TEST_PLAN.md).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Frozen key tested on the other 201 aligned words: 175 agree (87%); the same key against random same-length clerk words, 200 shuffles: mean 9.5%, max 14.7%. Bar (85%, null under 15%) passed. Disagreements: letters absent from training (h, g), clerk misreadings (commande for commence, bons for vous), spelling differences.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "plaintext matching",
+    "contextual inference"
+   ],
+   "what": "Full key completed from the rest of the clerk's text; all 285 cipher words decoded by scripts/read.py, accepting the clerk's word only where the key allows it letter for letter.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Independent Claude Opus agent, without the reading: key against the clerk (15 contradictions in 11 words, none a key error), own decode of every word, comparison: same text; three words graded as slips rather than spellings (adopted); image calls madame fifth sign d, d'obte- third sign 6.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "No reading found: Groen van Prinsterer, Archives de la maison d'Orange-Nassau, 2e série t. II (1600-1625), full text searched (no Keeremans, Hoenlo or Parafan; the volume passes from 10 Nov 1607 to Nov 1608); Nationaal Archief machine text of 1.01.02 (plain words only); DB repo. Van Cappelle's biography of Philip William (1828) not searched.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key rebuilt from the clerk's interlinear decipherment of the time on the same letter (held-out test on lines not used to build it), then applied to every cipher word. The letters were already deciphered in full by that clerk; what is new is the key, the tested count, the corrections to the clerk and the date and writer.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "sender or date identified",
+   "catalogue correction"
+  ],
+  "fraction_read": 0.968,
+  "fraction_coherent": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "scripts/read.py over transcription/cipher_settled.tsv: 276/285 words given exactly by the key (rd sq abbreviation counted); the other 9 each need one writer's slip corrected (285/285 with them). 15 Dec 1607 alone 264/273; 23 Jan 1608 12/12. Grading of slips follows the blind check.",
+  "verification": [
+   "contemporary decipherment",
+   "independent verification",
+   "historical consistency"
+  ],
+  "gaps": [
+   {
+    "item": "15dec1607 lines 229.10-229.15, line ends",
+    "blocker": "needs-physical-access",
+    "detail": "Paper lost at the torn edge of f. 1r; the cipher there is gone. The clerk's decipherment survives on the leaf beneath (-ité, en, pour, c'est, -ction, s par); nothing can check it."
+   },
+   {
+    "item": "nine one-sign writer's slips",
+    "blocker": "open-codes",
+    "detail": "Writer's errors listed in NOTES (ma[i]ns, tr[a]icter, long[u]eur, suis[-j]e, inclo[e]ses, ma[m]e, d'ob[t]e-, sin[g]ulièrement, espa[g]nole); read by sense, not by the key."
+   }
+  ],
+  "notes": "Already solved: a clerk of the time deciphered every surviving cipher word above the line. Catalogue correction: the register row dated the letter 1605 from its neighbour; it is 15 Dec 1607. Persons 'Parafan' and 'Don Baltazar' are not identified.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "a clerk's interlinear French decipherment above every cipher line of both letters (NA 1.01.02 inv. 8307 scans 229-230, 232)",
+    "date": "1607-1608"
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-25",
+    "note": "Andrew Beling, with AI agents: letter located, writer, addressee and date established (15 Dec 1607, not 1605)"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-25",
+    "note": "Andrew Beling, with AI agents: two blind transcriptions settled on the image"
+   },
+   {
+    "who": "ajbeling",
+    "role": "key or decipherment used",
+    "date": "2026-12-25",
+    "note": "Andrew Beling, with AI agents: key rebuilt from the clerk's text, held-out test, reading with corrections to the clerk, blind check"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "15dec1607",
+    "reading_review": {"grade": "A", "by": "PR review of #3955 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as French sentences: connected, 264 of 273 cipher words from the key; slips and the torn line ends are marked. Lines compared with scan 229."},
+    "state": "read",
+    "cipher_words": 273,
+    "holes": 9,
+    "label": "15 December 1607 (scans 229-230)",
+    "transcription": [
+     "transcription/cipher_settled.tsv",
+     "transcription/15dec1607_tokens.txt"
+    ],
+    "decryption": "reading.txt",
+    "summary": "Keeremans tells the Prince that Parafan has reached Brussels, advises keeping him there until Don Baltazar comes, reports the difficulties of acting on Madame de Hohenlohe's letter among the disagreeing provinces, says the Prince's brother speaks against the House's common interest, and advises asking Henri IV to instruct his ambassadors at The Hague to protect the Prince's rights in the coming treaty, which will open next month and be drawn out in the Spanish manner.",
+    "translation": "15dec1607_en.md",
+    "language": "fr",
+    "read_share": 0.967
+   },
+   {
+    "doc": "23jan1608",
+    "reading_review": {"grade": "B", "by": "PR review of #3955 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Three short phrases inside clear French, 12 of 12 cipher words from the key; the clear text around them is not transcribed."},
+    "state": "read",
+    "cipher_words": 12,
+    "holes": 0,
+    "label": "23 January 1608 (scan 232)",
+    "transcription": [
+     "transcription/cipher_settled.tsv",
+     "transcription/23jan1608_tokens.txt"
+    ],
+    "decryption": "reading.txt",
+    "summary": "Three short cipher passages: 'sur l'affaire de Breda', 'où il y a divers dessains', 'à Orange'.",
+    "translation": "15dec1607_en.md",
+    "language": "fr",
+    "read_share": 1.0
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}

@@ -1,0 +1,3 @@
+# T01 — English Translation (17 June 1908, Núm. 8)
+
+I have the honor to reply to your superior cipher telegram of today: *last night the political chief* informed me *he had* knowledge that *in the Galeana district and in this city they were preparing a revolutionary movement; immediately and with all secrecy* I got in *contact* with the *troops* and during the *night I inspected the barracks* and *prison guard*. We are completely *ready* and *I shall proceed* as *you may see fit to order me* in *case of necessity*. I am already seeking confirmation or ratification *of the matter*. Luis Ballesteros.

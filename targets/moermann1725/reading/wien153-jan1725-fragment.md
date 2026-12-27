@@ -1,0 +1,9 @@
+# Mörmann, draft of January 1725, a part only (BayHStA, Gesandtschaft Wien 153, images 232-234; beginning and end not fetched)
+
+**Bold** = in cipher. {word} = probable: it needs a value given here from the context (grade D). [word] = supplied or corrected, not what the numbers give. [?word] = doubtful in the clear text. ‹n› = number without a value. German spelling as in the draft; punctuation, joined words and paragraphs are ours. Cancelled words are left out.
+
+[...] von hier zuuerreisen gedenkhe; so möchte dißfalls gegen **Ihro Kays. M.** sogedachter raiß halber **keine meldung** thuen: dann **dieselbige** sogleich muethmassen dörfften, solche**s von ihr Kayserin** vernommen zuhaben; ausser das etwan sagen könte, dz ich es anderwertig verstandten. Nun habe zwar bereits verwichen ich mich etwas verwunderet, das, nachdeme erwehnter raise wegen **Kayserin** mit **{Sinzendorff}** bereits gesprochen hatte, **dieselbige** mir gleichwohlen **verlaubet**, deshalben **dem {Sinzendorff}** ein und anders beyzubringen.
+
+Wie nun aber vornemlich erforderlich, erstbesagter raise halber angeregte **{Audienz} zu nemmen**; als habe solches Ihme **{Beichtvatter}**, und mithin erinneret, das **in selber {ich} melden** wolte, **von einem gueten {Freind}** vernommen zuhaben, das Er graff von Ciffuentes von hier zuuerraisen gedenkhe; welches **er {Beichtvatter}** auch approbieret. Und weilen gesteren **{Sinzendorff}** und **{Reichsvicecanzler} bei {Eugeni} in einer conferen{z}** sich befunden, alwo diser sache halber auch vermuethlichen die rede gewesen, so werdte trachten, **morgens zu {Eugeni} zu** kommen, und alsdann erwehnte **{Audienz} zu nemmen**.
+
+Indessen habe, wie Eur churf. drl. schon vnderthegist berichtet, solcher raiß halber nit nur allein Ihro drl. dem Prinz Eugeni, [?dem] hoffcanzler graff v. Sinzendorff und dem R. V. Canzler bereits ein und anders beygebracht [...]

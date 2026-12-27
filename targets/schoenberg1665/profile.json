@@ -125,7 +125,8 @@
    "kind": "verification",
    "what": "Repair round of the decrypt audit: one header line added to reading_0233.md stating that umlauts and capitals are added in the reading and u/v printed by sense. Nothing to mark; no letter of the reading changed.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-26", "kind": "verification", "technique": ["other"], "what": "Recount against the README read bar (only sure words count as read). The 29/32 = 90.6% filed on 9 Nov 2026 counted the 4 probable words ({Erfordensibus}, behü{ten}, {seinen}, Zeu{gen}) as read. Sure words: 25/32 = 78.1%; holes 7 (4 probable, 2 restored, 1 unresolved). ih[n] stays counted (expansion of an abbreviation stroke). Class unchanged (read in part); key, transcription and reading text unchanged.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -145,15 +146,16 @@
    "file": "validation.txt",
    "notes": "Contributor's pre-registered held-out test (not docs/_validate.py): lexicon share 0.625 vs best shuffled 0.3125 on 16 words; partial. Transcription errors corrected after the measurement (A/W read as L, q/g, t/b); the frozen transcription was not modified."
   },
-  "fraction_read": 0.906,
+  "fraction_read": 0.781,
+  "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading_0233.md: 29 of 32 words certain or probable (25 + 4); 2 restored at the binding edge and 1 unresolved are not counted.",
+  "fraction_read_source": "reading_0233.md: 25 of 32 cipher words sure = 78.1% (README read bar, only sure words count: the 4 probable words, the 2 restored at the binding edge and the 1 unresolved word are holes). Recounted 26 Dec 2026; the 29/32 = 90.6% filed on 9 Nov 2026 counted the 4 probable words as read.",
   "provenance": "contributed",
   "credits": [
    {
     "who": "dudout",
     "role": "new cipher with solution",
-    "note": "transcription, key recovered from the cipher (partial on held-out lines), reading 29/32 words; images LATh - StA Altenburg / ThULB Jena, CC BY 3.0",
+    "note": "transcription, key recovered from the cipher (partial on held-out lines), reading 25/32 words sure (29/32 with the probable words); images LATh - StA Altenburg / ThULB Jena, CC BY 3.0",
     "date": "2026-11-09"
    }
   ],
@@ -163,7 +165,9 @@
     "item": "one word, 'diengs' (cipher buxswi), read letter by letter but of uncertain sense; two letters lost in the binding (ge[w]onnen, [T]eufel)",
     "blocker": "open-codes",
     "detail": "the letters are certain; the sense of 'diengs' (Dings? dienst?) and the two binding-edge letters need a reader of the original"
-   }
+   },
+   {"item": "behü{ten} and Zeu{gen}: the first sign of lines 6 and 9 is at the binding edge (probable)", "blocker": "illegible", "detail": "the sense supplies the word; the sign is partly lost in the binding"},
+   {"item": "{Erfordensibus} (the key gives 'erfordenisbus') and {seinen} (the key gives 'neinen') (probable)", "blocker": "open-codes", "detail": "each needs a sign read other than as transcribed, a copyist's slip or a misreading; not re-checked on the image"}
   ],
   "texts": [
    {
@@ -175,13 +179,13 @@
     "translation": "reading_0233.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.906,
+    "read_share": 0.781,
     "summary": "Boyneburg says a great deal: the Elector is said to have obtained 30,000 thalers 'pro iuribus Erfordensibus' (for the Erfurt rights); he swore to his people 'may the devil take me' and called people to witness it.",
     "reading_review": {
      "grade": "B",
      "by": "Brice Dudout (with Claude)",
      "date": "2026-11-09",
-     "note": "reads as German sentences; 29/32 words by sense (90.6%), 2 restored at the binding edge, 1 unresolved word; key partial on its held-out test; transcription errors corrected after the measurement (A/W read as L, q/g, t/b), the frozen H file unchanged"
+     "note": "reads as German sentences; 25/32 words sure (78.1%), 4 probable, 2 restored at the binding edge, 1 unresolved word (recounted 26 Dec 2026); key partial on its held-out test; transcription errors corrected after the measurement (A/W read as L, q/g, t/b), the frozen H file unchanged"
     }
    }
   ],

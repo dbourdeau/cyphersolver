@@ -106,9 +106,9 @@
       "cleartext_in_document": "interspersed",
       "plaintext": {
         "location": [
-          "none"
+          "separate folio"
         ],
-        "source": "None: the cipher spans carry no decipherment; clear passages of the letter run between them.",
+        "source": "A clear copy of the cipher passages made at the time, on another leaf of the volume (image 180R): contemporary_decipherment_0711.txt.",
         "partial": false
       },
       "length": {
@@ -139,9 +139,9 @@
       "cleartext_in_document": "interspersed",
       "plaintext": {
         "location": [
-          "none"
+          "separate folio"
         ],
-        "source": "None: the cipher spans carry no decipherment; clear passages of the letter run between them.",
+        "source": "A clear copy of the cipher passages made at the time, on another leaf of the volume (image 180R): contemporary_decipherment_0711.txt.",
         "partial": false
       },
       "length": {
@@ -254,6 +254,39 @@
         "image_quality": "good",
         "notes": "One reading, compared once line by line with the enlarged image. No second independent transcription."
       }
+    },
+    {
+      "id": "1676ps",
+      "read": "read",
+      "shelfmark": "Stockholm, Riksarkivet, SE/RA/1134/12/1/7 (image series R0003389), image 181R",
+      "date": "1676",
+      "year": 1676,
+      "country": "Sweden",
+      "route": "Fabian von Fersen (Malmö), by the key -> Karl XI",
+      "places": {
+        "from": "Malmö",
+        "to": "Charles XI's field army"
+      },
+      "language": "German",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "The chancery wrote the words above the numbers."
+      },
+      "length": {
+        "tokens": 97,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_1676ps.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet images, downloaded by hand",
+        "image_quality": "good",
+        "notes": "Two transcriptions made without sight of each other; differences settled on the image before the key was applied (AI agents, 25 Dec 2026)."
+      }
     }
   ],
   "solution": [
@@ -272,6 +305,12 @@
         "contextual inference"
       ],
       "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "reading",
+      "what": "A clear copy of the letter of 11 July made at the time (image 180R) compared with Gustav Fagerlind's reading of both cipher copies: 226 = Helsingör, 135 = Brandenburg (was Braunschweig, probable), 277 = Obrist and 349 = Sturm; every hole of the two texts closed.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -289,7 +328,7 @@
       "contemporary decipherment"
     ],
     "provenance": "contributed",
-    "fraction_read": 0.895,
+    "fraction_read": 0.899,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
     "credits": [
@@ -306,18 +345,25 @@
         "note": "transcription, code words, readings and translations, with Claude (AI)",
         "date": "2026-12-22",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/3202"
+      },
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "date": "2026-12-25",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/3202",
+        "note": "transcription and reading of the postscript on image 181R with the key unchanged and the decipherment of the time; the clear copy of 11 July (image 180R), four code values from it and the holes it closes in Gustav Fagerlind's reading; with AI agents"
       }
     ],
     "gaps": [
       {
-        "item": "Code values from context only (122, 151, 167, 242, 256, 277, 306, 319, 331, 339, 349, 352, 357, 360) and 119, 135; unread codes 107, 114, 117, 159, 161, 226, 300",
+        "item": "Code values from context only (122, 151, 167, 242, 256, 306, 319, 331, 339, 352, 357, 360) and 119; unread codes 107, 114, 117, 159, 161, 300",
         "blocker": "workable",
         "detail": "The letter of 8 July 1676 (images 113R-115L) is deciphered in full at the time and is not transcribed yet; it may settle some of them."
       },
       {
         "item": "Letters that the writer left out or miswrote",
         "blocker": "needs-physical-access",
-        "detail": "Only another copy could show them right; the two copies of 11 July supply some for each other."
+        "detail": "Only another copy could show them right. The letter of 11 July is settled by its clear copy (180R); no such copy of the others is known."
       },
       {
         "item": "Damaged edge of the letter of 13 July (foot of 118R, head of 119L)",
@@ -357,9 +403,9 @@
         "language": "de",
         "state": "read in part",
         "clear_markup": "⟨⟩",
-        "read_share": 0.853,
+        "read_share": 0.86,
         "cipher_words": 143,
-        "holes": 21,
+        "holes": 20,
         "reading_review": {
           "grade": "B",
           "by": "PR review of #3324 (AI agent, for the maintainers); not a person",
@@ -367,7 +413,7 @@
           "date": "2026-12-23",
           "note": "Connected German; the holes are mostly single letters that the writer left out. Agrees with the duplicate."
         },
-        "summary": "Two students report that the town of Landskrona was taken the night before and that the garrison is in the castle; German (Brunswick) troops are to cross; the officers of Malmö are ill or unfit."
+        "summary": "Two students report that the town of Landskrona was taken the night before and that the garrison is in the castle; German (Brandenburg) troops are to cross; the officers of Malmö are ill or unfit."
       },
       {
         "doc": "0711dup",
@@ -379,9 +425,9 @@
         "language": "de",
         "state": "read in part",
         "clear_markup": "⟨⟩",
-        "read_share": 0.909,
+        "read_share": 0.916,
         "cipher_words": 143,
-        "holes": 13,
+        "holes": 12,
         "reading_review": {
           "grade": "B",
           "by": "PR review of #3324 (AI agent, for the maintainers); not a person",
@@ -423,9 +469,9 @@
         "language": "de",
         "state": "read in part",
         "clear_markup": "⟨⟩",
-        "read_share": 0.905,
+        "read_share": 0.907,
         "cipher_words": 378,
-        "holes": 36,
+        "holes": 35,
         "reading_review": {
           "grade": "B",
           "by": "PR review of #3324 (AI agent, for the maintainers); not a person",
@@ -456,6 +502,22 @@
           "note": "Connected German; one unread code and several probable ones at the end."
         },
         "summary": "Rumour of the fall of Landskrona, about 800 shots in the night, sickness in the heat, the snapphanar; the letter is carried by a woman, who hopes for some dalers."
+      },
+      {
+        "doc": "1676ps",
+        "label": "Postscript without date, 1676 (181R)",
+        "transcription": "transcription_1676ps.txt",
+        "decryption": "decryption_1676ps.txt",
+        "reading": "reading_1676ps.txt",
+        "translation": "translation_1676ps.txt",
+        "language": "de",
+        "state": "read",
+        "read_share": 1.0,
+        "cipher_words": 19,
+        "holes": 0, "reading_review": {"grade": "A", "by": "PR review of #3984 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected German. 19 of 19 cipher words come whole from the key; Not compared with the scan. No person has checked the signs."},
+        "summary": "No more than 700 healthy foot in Malmö, half of them on watch; the spare houses are full of sick and injured, and food is so far used up that hardly any bread or beer can be bought.",
+        "floor_used": false,
+        "clear_markup": "⟨⟩"
       }
     ],
     "key_file": "key.tsv"

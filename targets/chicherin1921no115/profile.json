@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "target": "chicherin1921no115",
+  "title": "Georgy Chicherin (relaying Lev Karakhan with postscript by Karl Radek) to Pawel Lapinski in Berlin, Moscow to Berlin, 13 April 1921: SWET Radiogram Nr 115 (1223/s) on Karakhan's appointment as Soviet Ambassador to Warsaw (CAW-WBH I.301.8.660/3 pp. 132-133, catalogue 9198)",
+  "documents": [
+    {
+      "id": "caw-660-3-p132-133-cat9198",
+      "read": "read",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 132–133, Funkspruch Nr 115 (1223/s)",
+      "date": "1921-04-13",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Moscow -> Berlin",
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No contemporary decipherment accompanies Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 132–133, Funkspruch Nr 115 (1223/s)."
+      },
+      "length": {
+        "tokens": 105,
+        "distinct": 104,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf#page=132",
+        "image_quality": "good",
+        "notes": "Transcribed and visually collated directly from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 132–133, Funkspruch Nr 115 (1223/s), preserving all 105 groups verbatim."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Soviet NKID SWET 2-digit substitution table (frozen SHA-256 7d0a1868a085... from targets/swet1921/key.tsv) superenciphered by novel 30-column SWET Order 039 permutation [1, 23, 4, 19, 13, 15, 6, 8, 27, 29, 11, 7, 26, 9, 12, 14, 16, 25, 17, 22, 5, 10, 20, 24, 3, 0, 2, 28, 21, 18] over 474 payload digits (237 pairs), framed with opener 60428, 25-group counters, 10 early indicator digits, 2 late indicator groups, and 1 terminal zero fill digit(s).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged (zero cells modified) together with novel 30-column SWET Order 039 permutation [1, 23, 4, 19, 13, 15, 6, 8, 27, 29, 11, 7, 26, 9, 12, 14, 16, 25, 17, 22, 5, 10, 20, 24, 3, 0, 2, 28, 21, 18]."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "Checked targets/swet1921/, targets/swet1921_latin/, all CypherSolver PRs/Issues, David Oranchak's live SWET page (explicitly marked 'not read' on 25 Dec 2026), and DVP SSSR vol. IV.",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Sergio Madrigal Bermúdez (smadrigalb)",
+    "models": [
+      "Antigravity / Gemini (Google), 25 Dec 2026: transcribed and visually collated 105 groups from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 132–133, Funkspruch Nr 115 (1223/s), aligned 25-group counters and dual SWET indicators, Recovered brand-new 30-column SWET Order 039 permutation via 12-core even-pair simulated annealing jointly on #9062 and #9198 (both explicitly 'not read' on Oranchak's live table) and confirmed blindly on held-out #9006 and #9096, and executed three 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Transcribed and visually collated all 105 5-digit groups and clear radio headers from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 132–133, Funkspruch Nr 115 (1223/s).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis"
+      ],
+      "what": "Aligned SWET 25-group counters and dual decimal indicators identifying Order 039 (width 30, 474 payload digits, terminal zero fill 1).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "Recovered novel 30-column SWET Order 039 permutation [1, 23, 4, 19, 13, 15, 6, 8, 27, 29, 11, 7, 26, 9, 12, 14, 16, 25, 17, 22, 5, 10, 20, 24, 3, 0, 2, 28, 21, 18] via 12-core even-pair simulated annealing against unchanged targets/swet1921/key.tsv.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Three 5,000-trial random permutation controls (control.py): 96-cell table (z = 8.15), 30-column transposition (z = 11.24), and 474-digit stream (z = 11.30), all 0/5000 exceedances.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "reading",
+      "what": "Produced Russian reading (60/62 = 96.77% exact unbracketed words, 235/237 = 99.2% exact pairs, 0.0% unmarked differences in docs/_replay.py) and English translation.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with novel 30-column SWET Order 039 permutation [1, 23, 4, 19, 13, 15, 6, 8, 27, 29, 11, 7, 26, 9, 12, 14, 16, 25, 17, 22, 5, 10, 20, 24, 3, 0, 2, 28, 21, 18]; 60 of 62 cipher words are exact (96.77%, 235/237 scored pairs exact = 99.2%, 0.0% unmarked differences).",
+    "key_evidence": "Unchanged frozen targets/swet1921/key.tsv substitution table (SHA-256 7d0a1868a085...) and dual SWET decimal indicators matching Order 039 (474 payload digits); exact 30-column Order 039 independently confirmed across four dispatches: #9198 (chicherin1921no115, 96.8% exact words), #9062 (kopp1921no193), blind held-out #9006 (kopp1921no639), and blind held-out #9096 (chicherin1921no181)",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": true,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency",
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py, docs/_replay.py --check (60/62 exact words = 96.8%, 235/237 exact pairs = 99.2%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 8.15 / 11.24 / 11.30, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET substitution table (targets/swet1921/key.tsv, SHA-256 7d0a1868a085...) and SWET framing/indicator specification"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 132–133, Funkspruch Nr 115 (1223/s)"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry catalogue 9198"
+      },
+      {
+        "who": "smadrigalb",
+        "role": "solution",
+        "date": "2026-12-25",
+        "note": "Sergio Madrigal Bermúdez (https://github.com/smadrigalb), with Antigravity / Gemini: Recovered brand-new 30-column SWET Order 039 permutation via 12-core even-pair simulated annealing jointly on #9062 and #9198 (both explicitly 'not read' on Oranchak's live table) and confirmed blindly on held-out #9006 and #9096, applied unchanged targets/swet1921/key.tsv, established the reading and historical context, and built replay and 5,000-trial controls (CC BY 4.0; scripts MIT)."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "2 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in 1921 intercept",
+        "blocker": "illegible",
+        "detail": "1921 Polish wireless intercept (Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 132–133, Funkspruch Nr 115 (1223/s)) with no Moscow outgoing copy located."
+      }
+    ],
+    "fraction_read": 0.9677,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and novel 30-column Order 039: 60 of 62 cipher words exact (96.77%), 2 bracketed, 0 unread, 0.0% unmarked (235/237 scored pairs exact = 99.2%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-3-p132-133-cat9198",
+        "label": "Georgy Chicherin (relaying Lev Karakhan with postscript by Karl Radek) to Pawel Lapinski in Berlin, Moscow to Berlin, 13 April 1921: SWET Radiogram Nr 115 (1223/s) on Karakhan's appointment as Soviet Ambassador to Warsaw (CAW-WBH I.301.8.660/3 pp. 132-133, catalogue 9198)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "read",
+        "reading_review": {"grade": "A", "by": "PR review of #3909 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Clean Russian prose from start to end; 60 of 62 words whole (96.8%). Transcription compared with p. 132."},
+        "read_share": 0.967742,
+        "cipher_words": 62,
+        "holes": 2,
+        "summary": "Moscow-to-Berlin SWET Radiogram Nr 115 (1223/s) of 13 April 1921 from Georgy Chicherin relaying Lev Karakhan (with a postscript by Karl Radek) to Pawel Lapinski (CAW-WBH I.301.8.660/3 pp. 132–133, catalogue 9198 — jointly recovering novel 30-column Order 039 with #9062 and blindly confirmed on #9006 and #9096): Karakhan announces his appointment as Soviet ambassador to Warsaw after the Treaty of Riga, invites Lapinski to join him as counselor or consultant noting Warsaw has a direct wire to Moscow, and Karl Radek adds a personal endorsement urging Lapinski to accept."
+      }
+    ]
+  }
+}

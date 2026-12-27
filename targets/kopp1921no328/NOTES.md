@@ -1,6 +1,6 @@
 # kopp1921no328: Viktor Kopp (Boris Stomonyakov) to Georgy Chicherin for Andrei Lezhava, Berlin to Moscow, 3 May 1921: SWET Radiogram Nr 328 on Hassan Izzet's request for 24 million German marks to be transferred via the German War Ministry (CAW-WBH I.301.8.660/4 pp. 75-76, catalogue 9091)
 
-Status: read in part (strict cipher-word share `54 / 63 = 85.71%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 21-column SWET Order `063`; `220 / 230 = 95.7%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `54 / 63 = 85.71%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 21-column SWET Order `063`; `220 / 230 = 95.7%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

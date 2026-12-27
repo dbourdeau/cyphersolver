@@ -1,0 +1,180 @@
+{
+ "schema_version": 1,
+ "target": "mazzini1870brusco",
+ "title": "Giuseppe Mazzini to Vincenzo Brusco Onnis, [Genoa, May 1870] (not in the catalogue): key Dante, Purgatorio I 1-12; \"act where you can\"",
+ "documents": [
+  {
+   "id": "vmmmmcxcvi",
+   "read": "read in part",
+   "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXXIX, letter VMMMMCXCVI, p. 201; autograph: Museo Centrale del Risorgimento, Rome, fondo E. Nathan, per the edition",
+   "date": "[Genoa, May 1870]",
+   "year": 1870,
+   "country": "Italy",
+   "route": "Giuseppe Mazzini to Vincenzo Brusco Onnis",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "An old explanation of six groups, printed in brackets; the edition calls it far from exact",
+    "partial": true
+   },
+   "length": {
+    "tokens": 65,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://archive.org/details/scrittieditiedin89mazz/page/n214/mode/1up",
+    "notes": "warrofua, with Anthropic Claude, from the page images (issue #3947); compared number by number with the page image in the review: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Verse book cipher: Roman numeral = line of the poem, Arabic number = letter in the line.",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "separator symbol",
+  "distinct_symbols": 58
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "None found; see PRIOR_ART.md for what was searched."
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py, control.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "warrofua, with Claude: key found, letter decoded and translated (issue #3947).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: signs compared with the page images and decoded again by script.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-26",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 65,
+   "verdict": "not applicable",
+   "notes": "Short text; see NOTES.md, Checks"
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The key was found by trying about four million lines of Italian text on the numbers (the contributor's search, not run again here). The edition prints an old partial explanation of six groups, which it calls far from exact; the other groups had none.",
+  "key_evidence": "Purgatorio I 1-12 gives 16 of 19 groups exactly as printed; the watchword \"agir dove si puo\" has no gloss in the edition.",
+  "verification": [
+   "statistical test",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: key found, letter decoded and translated (issue #3947).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3947"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1870",
+    "note": "The old partial explanation of six groups printed in brackets by the edition (garibaldino, inviso, dai, nostri, Missori, sorger). Its author is not known to us.",
+    "source": "Mazzini, Scritti, Ed. Naz. LXXXIX, p. 201"
+   }
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.842,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "16 of 19 cipher words given whole by the attested values of key.tsv; words with a placed, corrected or open sign are holes.",
+  "gaps": [
+   {
+    "item": "Three groups: II.11.7.9.3.V.10.9, 20.27.4.21.8 and B.VIII.O.N.XI.I",
+    "blocker": "needs-physical-access",
+    "detail": "The autograph is in the Museo Centrale del Risorgimento, Rome (fondo E. Nathan). It would show the numbers that Mazzini wrote."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "vmmmmcxcvi",
+    "label": "VMMMMCXCVI, to Vincenzo Brusco Onnis, [Genoa, May 1870] (vol. LXXXIX p. 201)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read in part",
+    "cipher_words": 19,
+    "holes": 3,
+    "read_share": 0.842,
+    "summary": "Missori is at work in Lombardy; the watchword is to act wherever one can, with bands of twenty men, in towns, anywhere.",
+    "note": "3 holes in 19 cipher words: one without its line number, one with a wrong number, one with letters in place of numbers.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3947 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "\"agir dove si puo\" answers the clear question about the watchword; Lom[bardia], Mil[ano], Gar[ibaldi] su(l) cont[inente] fit the clear text."
+    }
+   }
+  ]
+ }
+}

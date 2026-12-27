@@ -2,6 +2,8 @@
 
 This log records the image-level re-checks performed on `targets/paets1674_oct24/` (catalogue 4337, `NL-HaNA 3.01.18 inv. 385`, scans `0124R–0128R`). It documents a second image-checking pass with the key known (not an independent human verification).
 
+> Superseded in part on 25 Dec 2026: a second copy made without sight of these files (issue #3780) corrects items 1, 2, 3, 10 and 12 of section 2, and the counts below are those of the first copy (NOTES.md, Reading notes).
+
 ## 1. Full Page Coverage Check (`0124–0128`)
 
 - `0124L`: Docket of preceding 10 Oct 1674 letter (`10 Oct. 1674`) — no cipher.

@@ -1,0 +1,200 @@
+{
+ "schema_version": 1,
+ "target": "malbran1741",
+ "title": "Malbran de La Noue (Ratisbon) to the comte de Sade, 17 April 1741 (CADN 1AE/164): partial key rebuilt from the decipherment of the time",
+ "documents": [
+  {
+   "id": "1ae-164-v5-6",
+   "read": "read",
+   "shelfmark": "Centre des Archives diplomatiques de Nantes, 1AE/164, views 5-6 of 36",
+   "date": "17 April 1741",
+   "year": 1741,
+   "country": "France",
+   "route": "Ratisbon -> Bonn",
+   "places": {
+    "from": "Regensburg",
+    "to": "Bonn"
+   },
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Decipherment written at the time above each line of figures"
+   },
+   "length": {
+    "tokens": 188,
+    "distinct": 142,
+    "unit": "code groups",
+    "measured": true,
+    "file": "ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Archives diplomatiques online viewer, screen captures, not reproduced",
+    "image_quality": "good",
+    "notes": "Two copies by AI readers, the second blind to the first; no firm figure differs. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "syllabic",
+   "homophonic"
+  ],
+  "summary": "Numerical code of words, syllables and letters, numbers seen from 5 to 843, no alphabetical order seen, several numbers for common words",
+  "symbol_kind": "digits",
+  "distinct_symbols": 142,
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "dots"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown",
+   "kinds": [
+    "syllables",
+    "word parts",
+    "common words",
+    "titles"
+   ],
+   "unread_groups": 1
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Decipherment of the time above the figures in the letter itself; no print found (the archive's notice says Lever published none of these letters)",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26",
+  "human_role": "Brice Dudout set the rules (figures copied before any table is opened, plan hashed before the test, shuffled controls, no claim of priority) and sent the documents to the agents; Claude agents found them, copied, tested and wrote. No person has checked the figures on the image.",
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout",
+   "Claude Sonnet (Anthropic), second copy, run by Brice Dudout"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Figures and interlinear text copied twice from the archive's viewer, the second copy blind: 188 groups, no firm figure differs.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "literature search",
+   "what": "Repository, its tables (96 values, at most 2 agree with any table), Tomokiyo's list of French ciphers, archive notice: no earlier key found. DECODE not searched by shelfmark.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Plan hashed first. Clear text cut into 188 pieces by program: 40 of 82 uses of repeated groups agree; 200 shuffled orders: 24 at most, 13.0 on average.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "manual reconstruction",
+    "plaintext matching"
+   ],
+   "what": "Alignment finished by hand: 141 of 142 numbers valued, 35 confirmed by two uses or more, 643 open. The figures supply two words left out by the decipherer (cela, se).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Every value comes from the decipherment written above the figures at the time; the cut between groups is ours.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "first_break": false,
+  "fraction_read": 0.989,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "186 of 188 groups have a value (643 twice has none). The text itself is the decipherment of the time.",
+  "verification": [
+   "contemporary decipherment",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "not applicable",
+   "tokens": 188,
+   "notes": "No held-out text. Consistency test: 40 agreeing uses against 24 at most in 200 shuffled orders."
+  },
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "the decipherer who wrote the clear text above the figures; every value is drawn from it",
+    "date": "1741"
+   },
+   {
+    "who": "dudout",
+    "role": "new cipher with solution",
+    "note": "letter found in the online archive, transcription and partial key; Claude agents run by Brice Dudout",
+    "date": "2026-12-26"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "643 (two uses)",
+    "blocker": "open-codes",
+    "detail": "no letters of the clear text left for it; perhaps a null"
+   },
+   {
+    "item": "45 values whose limit with a neighbour is our choice",
+    "blocker": "open-codes",
+    "detail": "another deciphered letter in the same code would settle them"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1ae-164-v5-6",
+    "label": "Malbran de La Noue to Sade, 17 April 1741, cipher passage",
+    "reading_review": {"grade": "A", "by": "PR review of #4186 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Two connected French paragraphs on Sade's letters of credence; the wording is that of the decipherment written on the letter, not a solution of ours. Every value comes from it; only 643 (two uses, perhaps a null) is open. Decoder and key check were run again; the images were not seen."},
+    "transcription": "ciphertext.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "fr",
+    "state": "read",
+    "summary": "It is dangerous that Sade's letters of credence left the Elector of Cologne's chancery without his knowledge: Austria may have partisans there. Malbran and the Bavarian minister are looking for the person responsible.",
+    "note": "The text is the decipherment of the time (interlined.txt), corrected in two places from the figures."
+   }
+  ],
+  "key_file": "key.tsv",
+  "provenance": "contributed"
+ }
+}

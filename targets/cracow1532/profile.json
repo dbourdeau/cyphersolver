@@ -1,0 +1,231 @@
+{
+ "schema_version": 1,
+ "target": "cracow1532",
+ "title": "An agent who signs \"N.\" to Landgrave Philip of Hesse, Cracow, 20 December 1532: news of King John Zápolya, Łaski, Gritti and the Polish court, partly in cipher",
+ "documents": [
+  {
+   "id": "hstam-3-2985-f64",
+   "read": "read in part",
+   "shelfmark": "Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv Landgraf Philipp) Nr. 2985, f. 64r-v (images 0058 right and 0059 left)",
+   "date": "20 December [1532]",
+   "year": 1532,
+   "country": "Germany",
+   "route": "an agent of Philip who signs \"N.\", at Cracow -> Landgrave Philip of Hesse",
+   "places": {
+    "from": "Cracow",
+    "to": "Kassel"
+   },
+   "language": "German",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "separate folio"
+    ],
+    "source": "Glosses of the time above the cipher words; clear copy by the Hessian chancery, f. 66r-v. The words of both are in copies.tsv.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1007,
+    "distinct": 63,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Hessisches Staatsarchiv Marburg, public viewer, images saved by hand; not reproduced",
+    "image_quality": "fair",
+    "notes": "Three AI copies: the first with the glosses in sight, the second (all words) and the third (94 words) with the glosses covered. Settled by a fixed rule (decode.py). 85 words are not settled by the image (doubts.tsv)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Homophonic substitution with invented signs: one to five signs for a letter, ten nulls, one sign for st, and one sign each for Laski, King Hans, Ferdinand, the Turk and Gritti. The writer leaves gaps between words.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 63,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 5,
+   "kinds": [
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "not applicable",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Period glosses above the cipher and the chancery's clear copy, f. 66r-v, in Nr. 2985. No printed edition was found in a web search.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling directed the work and saved the images from the archive's viewer. AI agents did the rest. No person has checked the signs against the images.",
+  "tools": [
+   "decode.py",
+   "count.py",
+   "replay.py (docs/_replay.py)"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Andrew Beling, with AI agents: the letter, the glosses and the clear copy transcribed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "crib",
+   "technique": [
+    "EM alignment",
+    "plaintext matching"
+   ],
+   "what": "Andrew Beling, with AI agents: the key built by setting the signs against the glosses above them.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Andrew Beling, with AI agents: a key built from 109 words gives 37 of 54 other words exactly as glossed and 0.92 of their letters; the best of 200 shuffled keys gives 1.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Andrew Beling, with AI agents: the signs copied again by two readers with the glosses covered. The first count of 143 words from the image alone was not confirmed; it is 102.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "what": "Andrew Beling, with AI agents: 102 of 187 words from the image alone, 140 with a doubtful sign settled by the sentence, the other 47 from the gloss or the clear copy; English translation.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The values come from the period glosses above the cipher words. 47 of the 187 words in the reading are known only from the glosses or the clear copy, and are in brackets.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "catalogue correction"
+  ],
+  "first_break": false,
+  "fraction_read": 0.545,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "count.py: 102 of 187 cipher words with every sign settled on the image by at least two of three copies; 140 (0.749) with 38 words in which only one of the possible shapes of a doubtful sign makes sense; 47 known only from the period gloss or clear copy.",
+  "verification": [
+   "contemporary decipherment",
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "key_evidence": "A key built from 109 glossed words gives 37 of 54 held-out words exactly and 0.92 of their letters (best of 200 shuffled keys: 1). 1000 keys with the values shuffled give at most 13 of the 102 words (count.py).",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1532",
+    "note": "the Hessian chancery: glosses above the cipher and clear copy (f. 66)"
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-26",
+    "note": "Andrew Beling, with AI agents: the letter located in the online images of Nr. 2985"
+   },
+   {
+    "who": "ajbeling",
+    "role": "key or decipherment used",
+    "date": "2026-12-26",
+    "note": "Andrew Beling, with AI agents: the key rebuilt from the glosses (key.tsv)"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-26",
+    "note": "Andrew Beling, with AI agents: transcription, reading and translation"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "85 words with doubtful, blotted or unnamed signs",
+    "blocker": "needs-physical-access",
+    "detail": "The black and white film image shows no more at any enlargement; the leaf or a colour photograph could. The words are known from the gloss and the clear copy."
+   },
+   {
+    "item": "who \"N.\" was",
+    "blocker": "needs-physical-access",
+    "detail": "Signed letters of Philip's agents of 1532, to compare the hand with, are in the archive."
+   },
+   {
+    "item": "the sense of \"im zerck\" and the name \"lers\"",
+    "blocker": "too-short",
+    "detail": "Each occurs once, and the clear copy repeats them unchanged."
+   }
+  ],
+  "key_file": [
+   "key.tsv"
+  ],
+  "texts": [
+   {
+    "doc": "hstam-3-2985-f64",
+    "label": "\"N.\" to Philip of Hesse, 20 December 1532",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read in part",
+    "read_share": 0.545,
+    "cipher_words": 187,
+    "holes": 85,
+    "cipher_markup": "⟦⟧",
+    "summary": "The agent joins a man of Łaski's for the road to King Hans in Hungary. He reports where the armies of Zápolya, Gritti and Ferdinand lie, and that the King of Poland wants to make peace but has a court on Ferdinand's side.",
+    "note": "Could be read at the time. 0.545 is the count from the image alone: the holes are 38 words with a doubtful sign and 47 that only the gloss or the clear copy gives. With the doubtful signs settled by the sentence it is 140 of 187 (0.749).",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4280 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected German, but 47 of the 187 cipher words come from the period gloss or the clear copy and 38 rest on a doubtful sign; all are marked. Not compared with the scans. No person has checked it."
+    }
+   }
+  ]
+ }
+}

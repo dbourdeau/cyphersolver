@@ -6,7 +6,7 @@ Page split, 14 Oct 2026 (one key, one entry): this entry was shown on the combin
 pages: this one is `docs/jqa.html`; Erving's letter, a different cipher with its own page, is `docs/erving1807.html`
 (folder `../erving1807/`). `legation.html` is a stub pointing to both.
 
-Status: read in part (24 Oct 2026; kept on 14 Nov 2026, see "Integration check" and "Image check of the seven one-digit groups": remainder 164 of 177 words, 0.927; nine lines 97 of 100, 0.970; 17 Dec 2026: 570 on rem88 l.11 read as 500, *was*, after issue #2016: remainder 165 of 177, 0.932, still read in part). The paragraph below is the group count of 22 Sept 2026 (third pass). No. 88, measured with `measure.py`: **380 of 390 code groups read as sense
+Status: read in part (26 Dec 2026: No. 29 is at 745 of 772 words, 0.965, after the blind check of 85 numbers; over the six counted passages 1,091 of 1,144 words, 0.954, but the remainder of No. 88 and the passages of No. 85 stay under 95%; read in part since 24 Oct 2026; kept on 14 Nov 2026, see "Integration check" and "Image check of the seven one-digit groups": remainder 164 of 177 words, 0.927; nine lines 97 of 100, 0.970; 17 Dec 2026: 570 on rem88 l.11 read as 500, *was*, after issue #2016: remainder 165 of 177, 0.932, still read in part). The paragraph below is the group count of 22 Sept 2026 (third pass). No. 88, measured with `measure.py`: **380 of 390 code groups read as sense
 (0.974)**; the nine lines Ford left out 133/133 (1.000), the remainder 247/257 (0.961). 382/390 groups have a value;
 362/390 (0.928) without the grade-I values. Still open: 7 groups cut by the microfilm gutter (needs the original)
 and 3 single code groups (1508, 1185, 570; 570 read as 500 on 17 Dec 2026, see "570 read as 500" below, so two remain).
@@ -436,8 +436,8 @@ the clerk files or the readings of No. 88.
 0155. Seven have coded passages. Six can be paired with an independent plaintext: No. 21 with Ford 3:469, and Nos. 23,
 24, 25, 27 and 28 with the decipherments made in the Department and filed with them (frames 156-159, 169-172,
 178-179, 184). No 1810 material went into `code_table.tsv`, so these 22 passages, 3,083 groups, are a held-out test of
-it. No. 29 (19/31 Oct 1810, frames 185R-189L) has no decipherment. It is not scored and not read here; its two
-transcriptions are used only to measure how far blind readers agree.
+it. No. 29 (19/31 Oct 1810, frames 185R-189L) has no decipherment. It is not scored in this test (read since 26 Dec 2026, section below); its two
+transcriptions are used here only to measure how far blind readers agree.
 
 **In print.** Ford vol. 3 prints Nos. 21, 23 and 24 with their coded passages in clear and in italics (3:469,
 3:486-496, 3:503-507), and No. 22, which has no code. The 1980 documentary volume *The United States and Russia: The
@@ -485,10 +485,9 @@ Most of the differences are 0/6/8, 3/8 and 5/0. Scored on its blind second trans
 words (`heldout_no24_second.txt`). So much of the shortfall is our reading of the film, not the table. Nos. 23 and 25
 have one transcription, and Nos. 27 and 28 one made after the witness had been read. No. 28-A is largely washed out.
 
-**No. 29 is not read here.** A decode of No. 29 with the key sheet alone, and sentences a model wrote from it, were
-made on 22 Nov 2026. With no witness and no person's check they are not a reading this folder records, and they are
-left out of it (working files kept locally). `PLAN.md` and `PLAN2.md` mention them; the plans are left unchanged so that
-their hashes hold.
+**No. 29 was not read in this test.** A decode of No. 29 with the key sheet alone, and sentences a model wrote from it, were
+made on 22 Nov 2026 and left out of this folder on 23 Nov, for want of a witness. `PLAN.md` and `PLAN2.md` mention them; the plans
+are unchanged so that their hashes hold. A fuller reading was filed on 26 Dec 2026: see "Dispatch No. 29, 19/31 October 1810" below.
 
 **Two single values met in passing** (alignment output, not checked on the film):
 - 570, which the table has as *tol* (H, 11x) and which No. 88 writes where *was* is wanted, aligns with *was* in No. 25-A
@@ -562,6 +561,46 @@ the middle stroke could be a 7's top bar, though both judge a 7 less likely. The
 likely our misreading, but the frame does not exclude 570. It gives no clear second example of 570 for *was*, and the
 open 570 in No. 88 is unaffected.
 
+## Dispatch No. 29, 19/31 October 1810 (issue #4123, 26 Dec 2026)
+
+Joshua Farrow, with Claude; earlier partial reading by Andrew Beling, with AI agents (22 Nov 2026, PR #904). Files: `no29.txt`,
+`texts/no29_decryption.md`, `texts/no29_reading.md`. NARA M35 reel 2, frames 0185 right, 0186 left, 0188, 0189 left.
+
+**What it says.** France had pressed Russia since February to shut out American ships, or at least colonial goods. A ban on refined
+sugar was proposed in the Council in April, with Count Romanzoff's support, and rejected by all the others. The Emperor and Romanzoff
+refused the French demand; that is what Romanzoff meant when he called the Russian attachment to the United States "obstinate".
+
+**Key.** The State Department's code sheet (WE028) as transcribed by Andrew Beling, unchanged.
+
+**Count.** 1,168 numbers, 772 words in code. 744 words carry no mark (0.964), 22 are doubtful, 6 rest on a slip of the writer. At 85
+numbers both blind copies of November agree with each other against the number now given. The contributor chose there with the key
+known; 65 words without another mark rest on one of these numbers. Until the blind check they were holes: 679 of 772, 0.880, read in part. With the check (below): **745 of 772, 0.965, read**.
+
+**What the maintainers checked (an AI agent, not a person).** All 1,168 numbers looked up again on the sheet by script: every value is the
+sheet's, apart from the marked slips and one doubtful number (30, 188 line 9). The counts above were made again by script. Lines 1 to 17
+of frame 0189 were read against the film and agree; the eight-or-zero places cannot all be settled by eye. Ford and the frame of No. 27 were not opened again.
+
+**Outside support, by the contributor.** Content, not wording: No. 27 of 12 October (frame 0178, "obstinate - more obstinate than you are aware of")
+for A and F; No. 19 of 3 August (Ford 3:464-465) for E; No. 23 of 5 September (Ford 3:494) for F; No. 33 of 1 December (Ford 3:547).
+B, C and D have no witness.
+
+**In print.** Not found by the contributor (Ford vol. 3; the 1980 documentary volume and Crosby 1965 by search; Internet Archive and
+HathiTrust full text). Not seen: Adams's letterbook at the Massachusetts Historical Society.
+
+**Blind check of the 85 places (Andrew Beling, PR #904, 26 Dec 2026).** Joshua Farrow sent a list of places without readings. Two AI
+agents of Andrew Beling read them from the film, separately, without the key and without issue #4123. They agree with each other at 79
+places and differ at 1, 14, 15, 23, 40 and 67. At 78 of the 79 their number is the one given here; at place 27 both have 792 (here 790).
+Andrew Beling then looked at 13 places on the film and read another number at 1, 2, 20, 36, 46 and 75. The agents' numbers were compared with
+`texts/no29_decryption.md` again by script for the maintainers: 78 of 85.
+
+- Settled: 73 places. Open: 12 (1, 2, 14, 15, 20, 23, 27, 36, 40, 46, 67, 75).
+- Six words lose their doubt: *account, Chancellor, attachment, American* (188 line 3), *of* (188 line 11), *ambassador* (189L line 8).
+  Five get one: *can, to* (185R line 1), *supposed* (188 line 2), *the* (189L line 1), *interference* (189L line 5).
+- New count: 745 of 772 words without a mark (0.965), 21 doubtful, 6 on a slip.
+- Limits. The two copies of November had another number at all 85 places, so at the 73 settled places two blind AI copies stand
+  against two. The new pair worked from a list of places, and its number is also the one the sheet and the sentence ask for. Of the 73, 24
+  are without a question mark in both new copies. Andrew Beling looked at one of the 73 (place 77) by eye. No person has checked the other 72.
+
 ## Codes 251 and 257 corrected (1 Dec 2026)
 
 Decision by Daniel Bourdeau, 1 Dec 2026, on Andrew Beling's proposal (morris1813 PR #200; `../morris1813/NOTES.md`,
@@ -629,6 +668,8 @@ The image check of 22 Sept 2026 ("570 confirmed", Escalation) is superseded for 
 - no85_foot l.1 23x (exten-), l.2 89x (the lo..), cut by the gutter - blocker: needs-physical-access (21 Nov 2026)
 - no85_foot l.3 49 (United States on the sheet, Sweden 39 wanted) and 1501 (A on the sheet, 'be' wanted) - blocker: needs-physical-access; the numbers are clear on the duplicate (21 Nov 2026)
 - no51 closing cipher (frame 0085, the line and a half Ford left undeciphered): the end of line 1 after 221 and of line 2 after 12.. lost in the dark right edge; 73/78 and 1318/1310 disputed - blocker: illegible; [section below](#dispatch-no-51-26-may-1811), PR #1860 (11 Dec 2026)
+- no29, 21 doubtful words: 12 on places the blind check left open (can, to, exclusion, Russian, the, increasing, but, far, be, supposed, the, interference) and 9 on other blotted, faint or gutter-cut numbers (among them accomplished, stuffs, cocoa) - blocker: illegible; two blind copies and a look by eye do not settle them; the letterbook copy (MHS, Adams Papers microfilm reel 136) is not online (26 Dec 2026)
+- no29, 6 words on numbers taken as the writer's slips (784, 289, 1435, 1501, 1588, 1535) - blocker: needs-physical-access; only the letterbook copy could show what was meant (26 Dec 2026)
 
 ## Escalation
 
@@ -640,6 +681,7 @@ The image check of 22 Sept 2026 ("570 confirmed", Escalation) is superseded for 
 - [x] retry (14 Nov 2026): the seven one-digit groups looked at on frames 0206 and 0207 enlarged; five read under the one-digit rule, 669 and 1585 stay holes
 - [x] siblings (21 Nov 2026): No. 85's two bare passages on 0197 and the six bare lines of 0196 left read with the code sheet after a pre-registered check against the clerk's decipherment of Nos. 85 and 74 (0.911-0.935, controls at most 0.131); the three 'error' groups of No. 74 read as they stand
 - [x] retry: No. 88 re-read against the image a third time: 792 (not 492), 1061 (not 1081), 588 (not 888), 1384 (not 1385) corrected; 570 confirmed (superseded 17 Dec 2026 for rem88 l.11: read as 500, see "570 read as 500"); 1097 and 1383 read as JQA's own overwritten digits
+- [x] retry (26 Dec 2026): the 85 disputed places of No. 29 read blind by two AI agents of Andrew Beling (PR #904): 73 settled, 12 open; 745 of 772 words
 - [x] retry (17 Dec 2026): rem88 l.11 570 looked at again on frame 0207 against the glossed 500 and a 570 of frame 0206, after issue #2016: read as 500 (was)
 
 ## Next

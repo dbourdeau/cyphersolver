@@ -60,3 +60,9 @@ jobs:
           git fetch -q origin main
           if [ "$(git rev-parse origin/main)" = "$(git rev-parse HEAD~1)" ]; then echo 'push rejected, main did not move'; exit 1; fi
           echo 'push rejected (main moved); the queued run rebuilds on the new main'
+
+      # After the push, so a disagreement turns the run red without holding the rebuilt site back.
+      - name: The pages show the same totals (docs/_counts.py)
+        env:
+          PYTHONUTF8: '1'
+        run: python docs/_counts.py

@@ -1,0 +1,57 @@
+# System X key table (capilupi1546: images 03r = f. 107 / 80b, 09r = f. 112 / 80h)
+# Structure: 18 monographic single/two-digit letters (no homophones), nulls (2, 3, and terminal 6),
+# 3-token syllabary/word codes (X Y 4-), 3-token nomenclator codes (70/71/75 4- and X Y 5-),
+# and standalone conjunction ligature 8 9 = et (colliding with 8+9 = io).
+# Grades: H=primary key (none), C=contemporary gloss match, I=inferred from ciphertext/structure, M=uncertain/open.
+code	kind	value	grade	count_03r	count_09r	gloss_evidence	notes
+0	letter	s	C	48	24	03r.03 0^s	base 1-digit; auto-recovered from 03r alone
+1	letter	e	C	41	25	03r.01 1^e; 09r.10 1^e	base 1-digit; auto-recovered from 03r alone (small italic e in gloss)
+7	letter	a	C	61	33	03r.01 7^a; 03r.16 7^a	base 1-digit; auto-recovered from 03r alone
+8	letter	i	C	49	24	03r.01 8^i; 03r.03 8^i(x3); 03r.13 8^i; 09r.05 8^i; 09r.08 8^i; 09r.10 8^i	base 1-digit; auto-recovered from 03r alone
+9	letter	o	C	44	17	03r.03 9^o	base 1-digit; auto-recovered from 03r alone
+05	letter	t	I	15	7	-	base 2-digit; auto-recovered from 03r alone
+06	letter	r	C	32	22	03r.01 0^r 6; 09r.02 0^r 6; 09r.10 0^r 3x 3x 6	base 2-digit; auto-recovered from 03r alone
+40	letter	u	C	25	11	03r.03 4^u 0; 09r.02 4^u? 0	base 2-digit (u/v); auto-recovered from 03r alone
+41	letter	n	C	33	11	03r.01 4^n 1; 03r.16 4^n 3x 1; 09r.05 4^n 1	base 2-digit; auto-recovered from 03r alone
+45	letter	c	C	14	12	09r.08 4^c 5; 09r.10 4^c 5	base 2-digit; auto-recovered from 03r alone
+46	letter	d	I	13	6	-	base 2-digit; auto-recovered from 03r alone
+49	letter	f	C	12	5	09r.10 4^f 3x 9	base 2-digit; auto-recovered from 03r alone (gloss f misread as t? in 23 Dec)
+55	letter	p	I	18	10	-	base 2-digit; auto-recovered from 03r alone
+58	letter	h	C	13	7	03r.03 5 8?^h	base 2-digit; auto-recovered from 03r alone
+64	letter	l	I	29	18	-	base 2-digit; auto-recovered from 03r alone
+65	letter	m	C	14	6	03r.16 6 5^m	base 2-digit; auto-recovered from 03r alone
+77	letter	g	I	5	1	-	base 2-digit; auto-recovered from 03r alone (prefix-collides with 7=a)
+78	letter	b	C	5	2	03r.13 7 8^b	base 2-digit; auto-recovered from 03r alone (prefix-collides with 7=a, 8=i)
+2	null	_	I	-	-	-	null anywhere (plain, 2-, 2x), including inside 2- and 3-token codes
+3	null	_	I	-	-	-	null anywhere (plain, 3-, 3x), including inside 2- and 3-token codes
+6	null	_	I	1	1	-	isolated terminal null/stop at 03r.18 and 09r.13 (otherwise first digit of 64/65)
+89	ligature	et	I	3	1	-	standalone conjunction et (03r.05, 03r.06, 03r.20, 09r.13); collides with 8+9=io
+00 4-	word	che	I	5	1	-	homophone of 11 4- (che); doubled-digit code
+11 4-	word	che	I	1	6	-	homophone of 00 4- (che); doubled-digit code
+14 4-	word	non	I	3	2	-	high-frequency word non
+58 4-	word	quel	I	2	1	-	high-frequency word quel (09r.05 quela)
+64 4-	syllable	gli	I	1	1	-	03r.12 consiglierei, 09r.11 mostrandogli
+85 4-	word	per	I	2	2	-	high-frequency word per
+17 4-	syllable	da	I	1	0	-	d-row regular sequence (17/18/19/10 = da/de/di/do); 03r.21 almen da buon
+18 4-	syllable	de	I	1	1	-	d-row regular sequence; 03r.07 del, 09r.09 de la croce
+19 4-	syllable	di	I	2	1	-	d-row regular sequence; 03r.17 di tocar, 03r.24 di quel altro, 09r.03 i fruti di
+10 4-	syllable	do	I	0	1	-	d-row regular sequence; 09r.11 mostrandogli
+41 4-	syllable	ta	I	2	0	-	t-row regular sequence (41/44/45/46 = ta/te/ti/to); 03r.08 tanto, 03r.11 autorita
+44 4-	syllable	te	I	3	2	-	t-row regular sequence; 03r.08 tempo, 03r.25 getate, 03r.27 intendo, 09r.01 tengo, 09r.02 corte
+45 4-	syllable	ti	I	2	2	-	t-row regular sequence; 03r.04 tuti/fruti, 09r.03 fruti, 09r.10 fruti
+46 4-	syllable	to	I	6	3	-	t-row regular sequence; impedito, autorita, potuto, tocar, scrito(x2), moto, hauto, procurato
+48 4-	syllable	se	I	3	2	-	s-row regular sequence (48/49/40 = se/si/so); fuse, hauesero, se, sapendose, posesione
+49 4-	syllable	si	I	3	0	-	s-row regular sequence; hauesi, consiglierei, si fuse
+40 4-	syllable	so	I	1	0	-	s-row regular sequence; 03r.11 preso (presso)
+51 4-	syllable	la	M	0	1	-	single occurrence: 09r.13 il non darla (parallels il dar la posesione)
+69 4-	syllable	er	M	0	1	-	single occurrence: 09r.12 in poter suo
+91 4-	syllable	co	M	1	0	-	single occurrence: 03r.20 pungerla un poco
+70 4-	nomenclator	[704-]	M	2	0	-	open person/title code (fem. sg. agreement: 03r.13 si fuse fatta innanzi; 03r.17)
+71 4-	nomenclator	[714-]	M	0	3	-	open person/title code (09r.03, 09r.06, 09r.11; subject acting toward [754-])
+75 4-	nomenclator	[754-]	M	2	2	-	open person/title code (03r.11, 03r.18, 09r.02, 09r.04; recipient of i fruti)
+15 5-	nomenclator	[155-]	M	1	0	-	open 5-terminated person/office code (03r.07 del [155-])
+18 5-	nomenclator	[185-]	M	1	0	-	open 5-terminated person/office code (03r.07 che [185-] ha impedito)
+19 5-	nomenclator	[195-]	M	1	0	-	open 5-terminated person/office code (03r.06 del [195-])
+15 4-	open	[154-]	M	1	0	-	open 1-occurrence code (03r.25 altro amico [154-] uoi mi getate)
+61 4-	open	[614-]	M	1	0	-	open 1-occurrence code (03r.22 buon compagno [614-] no)
+87 4-	open	[874-]	M	1	0	-	open 1-occurrence code (03r.24 quel che ui [874-] loliuo; likely verb)

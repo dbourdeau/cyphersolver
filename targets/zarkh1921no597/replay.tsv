@@ -1,10 +1,10 @@
 # key replay (docs/_replay.py): every word where the reading is not the key output
 line	cipher	key_output	reading	class
 L01	09 88	xhbxw	[dlxa]	marked
-L01	13 50 91 85 46 88 68 01 09	obredstobxwxqixh	[p]redsto[xa]xqixh	marked
+L01	13 50 91 85 46 82 68 01 09	obredstoxaxqixh	[p]redstoxaxqixh	marked
 L01	12 38 22 09 09	srowoxhxh	sro[xknxw]xh	marked
 L01	93 17 06 33 01	platepoi	plate[xze]i	marked
-L01	2?	{2?}	[po]	marked
+L01	7?	{7?}	[po]	marked
 L01	93 82 59 77 04	pxatqdesxa	pxatqdesxa[t]	marked
 L01	34 91 ?2 89	bd{?2}xho	[xketxwre]	marked
 L01	74 40 85 78 77 09 15 4?	xsestqdexhz{4?}	xsestqde[sxat]	marked
@@ -12,27 +12,25 @@ L01	22 59	wotq	wo[sem]q	marked
 L01	87 24 78 77 05	semqdewxw	semqde[sxat]	marked
 L01	05 34 61 ?4 86 50	wxwb{61}{?4}xwre	[xket]xwre	marked
 L01	77 47 82 25 82 46	dewxanoxao	dewxano[st]o	marked
-L01	22 87 24 78 07 ?4 15 95 14	wosemql{?4}zxsit	wosemq[desxa]t	marked
+L01	22 87 24 78 01 ?4 15 95 14	wosemqi{?4}zxsit	wosemq[desxa]t	marked
 L01	22 87 2? 78	wose{2?}q	wose[m]q	marked
 L01	28 89 ?9	boxho{?9}	[xsestq]	marked
 L01	74 49 85 78	xswistq	xs[e]stq	marked
 L01	85 4?	st{4?}	st[o]	marked
 L01	77 94 50	delire	[xk]e[txw]re	marked
 L01	?5 93 14	{?5}pt	[z]pt	marked
-L01	74 03 32 51 91 25 51 1?	xsrinadnoa{1?}	[t]rinad[xc]a[tq]	marked
-L01	63 14 86 03 48 71 29 ?1 59	xketxwrnabuti{?1}tq	xketxwrna[dxca]tq	marked
+L01	14 03 32 51 91 25 51 1?	trinadnoa{1?}	trinad[xc]a[tq]	marked
+L01	63 14 86 03 48 11 29 ?1 59	xketxwrnauti{?1}tq	xketxwrna[dxca]tq	marked
 L01	91 58 94 75 51 1?	dwalibaa{1?}	dwa[dxc]a[tq]	marked
 L01	14 01 18	tiiz	t[r]i	marked
-L01	18 93 74	izpxs	zp[t]	marked
 L01	91 08 11 29 ?1 59	dniuti{?1}tq	d[wadxca]tq	marked
 L01	77 47 52 59	dewmxwtq	dew[xa]tq	marked
 L01	85 48	stna	st[o]	marked
 L01	48 93 6? 59 77 04 14	nap{6?}tqdesxat	[pxa]tqdesxat	marked
-L01	15 93 74	zpxs	zp[t]	marked
-L01	74 65 48	xstana	st[o]	marked
+L01	65 48	tana	[sto]	marked
 L01	?4 03 01 91 21 51 59	{?4}ridxcatq	[t]ridxcatq	marked
 L01	66 03 3? 98	otr{3?}ka	[tire]	marked
-L01	98 58 91 21 57 59	kawadxcmotq	[d]wadxc[a]tq	marked
+L01	98 58 91 21 51 59	kawadxcatq	[d]wadxcatq	marked
 L01	34 40 85 78	bestq	[xs]estq	marked
 L01	36 92 ?2 65 82	koxk{?2}taxa	[zapxa]taxa	marked
 L01	85 51 03 82 24	starxam	star[xw]m	marked
@@ -41,7 +39,6 @@ L01	87 25 12 36 39 85 ?5 82 01 85 96 25 02 40	senoskodost{?5}xaistwenonxwe	se[lq
 L01	53 95 14 2? 14	maxsit{2?}t	maxsi[nxw]	marked
 L01	16 12 33 23 80 ?7 08 40	rasponki{?7}nie	raspo[rxaxze]nie	marked
 L01	70 57 25 0?	pemono{0?}	pe[rew]o[de]	marked
-L01	22 12 78 80 77 04 29	wosqkidesxati	wosq[m]idesxati	marked
 L01	20 47 ?6 25 47	miw{?6}now	mi[llio]now	marked
 L01	53 38 68	maroxq	maro[k].	marked
 L01	68	xq	[s]	marked
@@ -54,8 +51,7 @@ L01	43	be	[i]	marked
 L01	19 ?8 16 85 11 14	sa{?8}rastut	[wxw]rastut	marked
 L01	69 03 11 93 02 46	krupnxwo	krupnxw[e]	marked
 L01	33 0? 51 17 86 40	po{0?}alaxwe	po[rtow]xwe	marked
-L01	26 14 96 04 ?7 58 23 05 40	zatwesxa{?7}wanwxwe	za[fraxhto]wan[n]xwe	marked
-L01	93 41 38 89 97 81 47	pxsaroxhotoxqew	p[aro]xho[dxw]	marked
+L01	26 54 96 04 ?7 58 23 05 40	zafwesxa{?7}wanwxwe	zaf[raxhto]wan[n]xwe	marked
 L01	65 86 68 11 14	taxwxqut	[prines]ut	marked
-L01	06 54 46 76 54 01 03 11 01 06	tefoxufiruite	te[legra]firuite.	marked
+L01	06 54 46 16 54 01 03 11 01 06	teforafiruite	te[leg]rafiruite.	marked
 L01	22 87 72	woselq	wose[m]q	marked

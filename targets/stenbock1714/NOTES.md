@@ -88,6 +88,20 @@ key and Kvant's transcription give today. Rule, held-out test and one deviation:
 Files: `words.tsv` (every word, its groups, the key's text, the grade), `key_count.tsv` (value, source, pages),
 `decryption.txt` (unedited output of the key).
 
+## K1710 syllable-grid hybrid key (`key_k1710_hybrid.tsv`) and held-out replay (17–25 Dec 2026)
+
+Split out from PR #2619 on top of main (`#3684`, `gloss_count/` preserved unchanged).
+
+- **Syllable-block integration (`key_k1710_hybrid.tsv`, 516 entries, zero fitting on held-out `178V` or `192H`):** Replaces the EM single-letter truncations in `31-304` (e.g. `101 b -> bi`, `121 g -> gi`, `142 l -> lu`, `150 n -> ni`, `168-172 s -> sa/se/si/so/su`, `175 t -> ti`, `274 h -> lig`) with `targets/stade1710/key.tsv` (`K1710`), preserves attested Stenbock/Bender letters where K1710 carries `?51/?56/?58`, keeps `572 = god` (confirmed by period glosses and table order), and corrects 11 EM-truncated word stems from K1710 (`337 allt`, `531 fall`, `590 Hannover`, `591 Hans`, `596 Herr`, `597 Hertzog`, `655 Kriegs`, `718 mindre`, `950 stand`, `997 till`, `1026 ut`).
+- **25 Dec 2026 audit from Brice Dudout's register-copy comparison (`bender1712` 217–220) and `stade1710` (#2510):** Updated 8 values in `key_k1710_hybrid.tsv` (already holding `217 = ande` and `968 = stund`): `280 vad -> nad`, `391 brug -> berg`, `455 conservan -> conserv`, `646 ord -> Carl`, `892 sä -> sätt`, `979 synnerst -> synnerhet`, `1015 befal -> twifwel`, `1049 wilkor -> wil`. Kept `135 = ki`, `136 = ko` (exact K1710 CV-grid `133..137 = ka..ku`) and `589 = hand` (confirmed by K1710 and 12 K 255 attestations including `175V handen`, `178V hand`).
+- **Held-out gate lift (`verify_replay.py`, deterministic):**
+  - **Gate A (`178V`, held out):** `141/146` groups in key; similarity `0.7923` (up from `0.7722` EM / `0.7839` pre-audit; 20 shuffled-key nulls max `0.4310`); `88/122 (72.1%)` exact word matches and `101/122 (82.8%)` near matches (up from `82` exact / `97` near; 28 gloss words carry transcriber `?`).
+  - **Gate B (`192H`, held out):** `365/376` groups in key; similarity `0.7324` (up from `0.7119` EM / `0.7298` pre-audit; 20 shuffled-key nulls max `0.2521`); `86/157 (54.8%)` exact word matches and `120/157 (76.4%)` near matches (up from `83` exact / `109` near; 16 gloss words carry transcriber `?`).
+  - **Word-level audit table (`count_heldout_178V_192H.tsv`):** All 279 words of held-out `178V` and `192H` reproduced byte-for-byte by `verify_replay.py`.
+  - **What these word counts can show (maintainer note, PR #3923, 25 Dec 2026).** The exact and near counts include the words written in clear, which match under any key. On `178V` 100 shuffled keys still give 63 of 122 exact on average (highest 67; near, highest 76); on `192H` 9 of 157 (highest 21; near, highest 36). The key adds the difference, so 72.1% and 54.8% are not shares read by the key. The two pages have also been scored several times while the key was being improved, so they are no longer a fresh blind test. The stricter figure for this target stays the one in `gloss_count/` (133 of 211, 63.0%).
+- **Full Swedish corpus word fit (training included):** `3,450 / 5,904` (`58.4%`, +128 exact words over old EM) exact and `4,315 / 5,904` (`73.1%`, +190 near words over old EM) near; `837` (`14.2%`) gloss words carry transcriber `?`.
+- **Blind coverage on Stenbock's 1 May 1714 petition (`targets/stenbock1713/dudout/petition_groups.tsv`):** `1,113 / 1,175 (94.7%)` cipher groups covered completely blind, including `+438` groups previously marked non-`'S'` in `petition_groups.tsv`.
+
 ## Prior art
 
 - The letters carry their own period decipherment (interlinear): the text was deciphered in 1714. Who deciphered (the
@@ -104,8 +118,7 @@ Files: `words.tsv` (every word, its groups, the key's text, the grade), `key_cou
   sentences, then check the period hand on the images, first the words where key and period text differ without a `?`
 - the images: a person has to open them in the Riksarkivet viewer - blocker: workable
 - the French enclosures: not counted - blocker: workable
-- the syllable block 99-182: the K1710 grid holds in the count (the sibling keys supply the block, and the key passed the
-  held-out test). Kvant's own hybrid key with the same grid is in PR #2619, open on 24 Dec 2026 - blocker: workable
+- the syllable block 99-182: addressed by both `gloss_count/key_count.tsv` (#3684) and `key_k1710_hybrid.tsv` (split from PR #2619); remaining gaps in the 2,046 unread words stem primarily from the period-hand transcription rather than the syllable block - blocker: workable
 - the petition of [1 May] 1714 (in `targets/stenbock1713`) is in this key: whether it moves here, and whether this key
   raises its 60.4% of sure groups, is for its contributor - blocker: workable
 - his held-out scores rest on his plan's date; not frozen in the repository - blocker: workable

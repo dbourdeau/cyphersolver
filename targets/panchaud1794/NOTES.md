@@ -54,6 +54,8 @@ No reading found by the contributor or in the maintainers' web searches and our 
 
 The maintainers' AI review compared all 217 groups with scans 0010 and 0011 (no difference) and looked up all 190 codes on the scans of inv. 785: 189 agreed, and 1009 was corrected from "goeds" to "goede". The contributor confirmed that and the g rule on the scans.
 
+A second copy by an AI model for issue #3777 (24 Dec 2026) has the same 217 groups; of the 189 codes that the book has, 188 have the value given here, and 1062 has no word in the book: the heading K stands there and the writer used it for the letter.
+
 ## Provenance and licence
 
 Finding, transcription, key look-up, reading and translation by Team CIARA, with Claude Code (Claude Opus 5.6 and 5.5), CC BY 4.0, stated in issue #3501 on 24 December 2026. Filed by the maintainers. No person is recorded as having compared the text with the images.

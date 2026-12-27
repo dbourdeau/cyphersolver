@@ -2,6 +2,8 @@
 
 Status: no write-up of our own (result by George Lasry, presented on docs/bianchi.html)
 
+**25 Dec 2026: twelve more letters, and an edition in print.** The writer behind the false names is Paolo Sarpi. Jacob Houtrouw (issue #3903) read the rest of the cipher in Italien 2061 with the same code book: `houtrouw_3903/`. All the letters, George Lasry's included, were printed deciphered by M. D. Busnelli in 1928 and 1931, so no text here is read for the first time; see `houtrouw_3903/NOTES.md`.
+
 **24 Oct 2026, DECODE check** (Claude Opus 5.5): George Lasry's permission of 24 Oct 2026 covers his decryptions on DECODE. Searched the full DECODE record list (10,606 records, fetched 24 Oct 2026 with the project cookie) for this shelfmark (Italien 2061 — ff72v–73r, 95v–96r, 97v–98r): no record, so DECODE holds no decryption of it; his full text exists only in his BnF cipher research report files. The excerpt state is kept.
 
 ## Source
@@ -64,6 +66,14 @@ communicates with the Reformed in France; this is why he does not write in his o
 ## Images
 
 - Further images in the report, not copied here: p126_1.png, p127_2.png, p128_3.png, p129_4.png.
+
+## Verification by Jacob Houtrouw (issue #3901, 25 Dec 2026)
+
+A blind copy of all the cipher on ff. 72v-73r, 95v-96r and 97v-98r agrees with George Lasry's reading in 121 of 128 cipher words. Seven change, two short passages (f. 97r l. 10-11, f. 98v l. 1; twelve words) were left out, and fourteen places of the clear text change. The corrections, the corrected passages and their translation are in `houtrouw_3901/`; the report in `lasry/report/` is kept as sent. By the contributor's strict count 138 of 140 cipher words are read.
+
+The review of 25 December 2026 looked at the code book (f. 125v) and at six places on the pages and found them as stated: m10 is Cleves (not Fiorenza), m13 Condé (not Parigi), "Castelvetro" (with a slip of the writer) for "c[o]nte luetro", "Casabona" with the null 69 for "casabono lei", and the two lines on f. 97r. Condé fits the sense: President de Thou is to have the guidance of the prince. m15 is Villeroy; the "m13" in the spot-check below is a slip of the spot-check.
+
+Letter XXXI ends on f. 97v; f. 98r belongs to letter XXXII, Venice, 17 August 1610. The names Antonio Bianchi and Piero Lusco are cover names of Paolo Sarpi (issues #3901 and #3903).
 
 ## Spot-check (13 Oct 2026)
 

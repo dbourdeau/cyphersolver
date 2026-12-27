@@ -85,6 +85,16 @@ corrected in `reading.md`, `transcription.txt`, `translation.md`, `reading_1644.
 
 This was one pass by an AI session, not a full collation; no person has checked the clear text.
 
+## Second copy (issue #4075, 25 Dec 2026)
+
+Copied again from the full-size Riksarkivet images before this folder was opened: the first 40 numbers of the letter of 20 April 1637 and the first 40 of image 455 (1641). 1637: 39 agree and the blotted fourth number was left unread. 1641: all 40 agree. The author had seen the letter table on our page, but did not decode while copying.
+
+The 1637 letter tests the key, because `key.tsv` was last changed on 21 December 2026 and the 1637 files came on 22 December. The new copy gives *pat?e iosefo confesario <132> tigurini clam hofqir*. It has two numbers that no other letter shows and whose values came from the 6x4x3 table alone: 63 = f in *confesario* and 56 = l in *clam*.
+
+The blotted number (*patre*): at 5519 x 4112 pixels the second figure looks like a 4 and the first cannot be read. That fits 34 and not the 49 of the first blind reader. It stays a doubt.
+
+Copy and check: Team CIARA, with Claude Opus 5.5. No person took part. The rest of both letters and the letter of 1644 were not copied again.
+
 ## Transcription doubts
 
 Readers were AI sessions (two independent blind Gemini subagents per letter directed by Viktor Kvant on the Riksarkivet IIIF 5594×4099 scans for 1641 and the DECODE 7688 scans for 1644); no human palaeographer has checked the scans yet.
@@ -107,7 +117,7 @@ Readers were AI sessions (two independent blind Gemini subagents per letter dire
 - `<146>` (1644, E 657 p. 2: `Interea eius causâ <146> magnam invidiam sustinent`) - blocker: no-key-material; single-occurrence unglossed 3-digit nomenclator code, contextually *Helvetii* / *Protestantes*, unrecoverable without Marinus's nomenclator key sheet.
 - `<199>` (1644, E 657 p. 2: `in favorem tam <199> quam <132> acta sunt`) - blocker: no-key-material; single-occurrence unglossed 3-digit nomenclator code paired with `<132>`, contextually Sweden (*Suecia* / *Sueci*), unrecoverable without Marinus's nomenclator key sheet.
 - Prior art: Jönsson's online edition (AOSB II:15) not checked - blocker: needs-physical-access; DECODE 7688 states that the edited and decrypted text of the 1644 letter is there; the online edition of Marinus's letters (AOSB II:15, ed. Arne Jönsson, sok.riksarkivet.se/oxenstierna) prints solved cipher by its editorial principles ('utgivningsprinciper': in italics, in angle brackets where the solution is the editor's); its letter records are behind a CAPTCHA and were not checked (21 Dec 2026), so whether it already deciphers either letter is open. (added by the maintainers at the merge, review round 20)
-- `patre` (1637, `R0003222` image 289), 4th group blotted: `34` from the sense, `49` for the blind reader. Blocker: illegible on the 2000-pixel scan.
+- `patre` (1637, `R0003222` image 289), 4th group blotted: `34` from the sense, `49` for the blind reader. Blocker: illegible on the 2000-pixel scan; on the full-size image the second figure looks like a 4 and the first cannot be read (issue #4075).
 - `<132>` occurs once more in the 1637 letter (*Iosefo confesario <132>, qui ut pontifici*). Blocker: no-key-material.
 
 ## Escalation

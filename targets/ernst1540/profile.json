@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "target": "ernst1540",
+  "title": "The cipher that Duke Ernst of Brunswick-Lüneburg sent to Landgrave Philip of Hesse and the city of Brunswick, Celle, 26 October 1540: key sheet with its letter",
+  "documents": [
+    {
+      "id": "hstam-3-1495-key1540",
+      "read": "read",
+      "shelfmark": "Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv Landgraf Philipp) Nr. 1495, images 0146 and 0147 (key), 0143 to 0145 (letter)",
+      "date": "26 October 1540",
+      "year": 1540,
+      "country": "Germany",
+      "route": "Duke Ernst of Brunswick-Lüneburg -> Landgrave Philip of Hesse; the same key to the city of Brunswick",
+      "places": {
+        "from": "Celle",
+        "to": "unknown"
+      },
+      "language": "German",
+      "pages": 2,
+      "cleartext_in_document": "unknown",
+      "plaintext": "unknown",
+      "length": {
+        "tokens": 50,
+        "distinct": 50,
+        "unit": "symbols",
+        "measured": false,
+        "file": "key.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Hessisches Staatsarchiv Marburg, public viewer, images saved by hand; not reproduced",
+        "image_quality": "fair",
+        "notes": "The 50 entries of the key sheet, not a message."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "nomenclator"
+    ],
+    "summary": "One sign for each letter, mostly numbers, and 27 signs for names and words. A key only; no message in it is known.",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": 50,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": 27,
+      "kinds": [
+        "names",
+        "common words"
+      ]
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "not applicable",
+    "word_division": "unknown"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "The key sheet itself, in Nr. 1495, with the letter that sent it.",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "key from archive"
+    ],
+    "attack": "key from archive",
+    "human_role": "Andrew Beling directed the work and saved the images by hand from the archive's viewer. AI agents did the rest. No person has checked the signs against the images.",
+    "tools": [],
+    "models": [
+      "AI agents (model not named)"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-26",
+    "last_date": "2026-12-26"
+  },
+  "solution": [
+    {
+      "date": "2026-12-26",
+      "kind": "key from source",
+      "what": "Andrew Beling, with AI agents: the key sheet copied: 23 letters, 27 names and words. The letter and its slip say who sent it and who had it.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "verification",
+      "technique": [
+        "manual reconstruction"
+      ],
+      "what": "Andrew Beling, with AI agents: all 50 entries and the passages of the letter compared with the images by an agent that had built none of it; one word of the slip corrected.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "not a cipher",
+    "key": "recovered",
+    "method": "not applicable",
+    "method_basis": "A key sheet of the time with the letter that sent it. There is no message in it to read.",
+    "contribution": [
+      "transcription"
+    ],
+    "first_break": false,
+    "verification": [
+      "contemporary decipherment"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "date": "1540",
+        "note": "Duke Ernst's chancery: the key sheet and the letter"
+      },
+      {
+        "who": "ajbeling",
+        "role": "new cipher",
+        "date": "2026-12-26",
+        "note": "Andrew Beling, with AI agents: the key located in the online images of Nr. 1495, saved by hand"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-26",
+        "note": "Andrew Beling, with AI agents: the key sheet copied; the passages of the letter about it read and translated"
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "texts": [
+      {
+        "doc": "hstam-3-1495-key1540",
+        "label": "Key sheet, October 1540",
+        "transcription": "key.tsv",
+        "reading": "letter.md",
+        "translation": "letter.md",
+        "language": "de",
+        "state": "not prose",
+        "summary": "A cipher for Philip and the city of Brunswick, sent by Duke Ernst because it was dangerous to write openly about horsemen for the city.",
+        "note": "A key sheet, not a message."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "the meaning of the sign W",
+        "blocker": "illegible",
+        "detail": "\"kriegs rethe(?)\": the letters of the second half run together."
+      }
+    ]
+  }
+}

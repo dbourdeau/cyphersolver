@@ -152,6 +152,18 @@
    "kind": "reading",
    "what": "Applied to the two telegrams without a decipherment: 29 of 71 numbers (10 April) and 8 of 24 (9 April) have a value. Not enough for sentences.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "what": "Issue #4237 (warrofua, with Anthropic Claude): the common word list of targets/ogazon1877 gives 41 of the 62 words of 10 April; 15 more are probable by place and sense, 1 has a changed figure, 5 are open. Decoded, not read.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "what": "Issue #4252 (warrofua, with Anthropic Claude): the second table gives 43 of the 62 words of 10 April and 15 of the 23 of 9 April (6 probable, 2 open). Decoded, not read.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -190,13 +202,19 @@
     "role": "transcription",
     "note": "Transcription, and code values (proposed, not validated) taken from the pair, with Claude agents (Opus 5.6).",
     "date": "2026-12-22"
+   },
+   {
+    "who": "warrofua",
+    "role": "key corrected",
+    "note": "Issues #4237 and #4252, with Anthropic Claude: the common word list and the texts of 10 April (43 of 62 words sure) and 9 April (15 of 23); 8310, 8312, 8315 are 1, 3, 6. CC BY 4.0.",
+    "date": "2026-12-26"
    }
   ],
   "gaps": [
    {
-    "item": "42 of 71 numbers of 10 April and 16 of 24 of 9 April",
-    "blocker": "open-codes",
-    "detail": "Words that do not occur in the telegram of 11 April. Deciphered Patiño telegrams of September 1878 (exp. 11958, named in the catalogue entry) should give more; not used here."
+    "item": "10 April: 19 of 62 words (13 probable, 5 open, 1 changed figure); 9 April: 8 of 23 words (6 probable, 2 open)",
+    "blocker": "workable",
+    "detail": "Take more words from telegrams with clear copies."
    },
    {
     "item": "7901, 6631, 5599, 83 in the telegram of 11 April",

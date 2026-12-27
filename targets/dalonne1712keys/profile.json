@@ -1,0 +1,177 @@
+{
+ "schema_version": 1,
+ "target": "dalonne1712keys",
+ "title": "Fifteen French and Bavarian code tables rebuilt in The Hague by Abel Tasien d'Alonne, 1707-1712 (Nationaal Archief 1.02.20 inv. 17, scans 60-97)",
+ "documents": [
+  {
+   "id": "tables",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.02.20 (Legatie Turkije), inv. 17, scans 60-97",
+   "date": "1707-1713",
+   "year": 1707,
+   "country": "Netherlands",
+   "route": "worksheets of the decipherer Abel Tasien d'Alonne, The Hague (no sender or recipient)",
+   "language": "French",
+   "pages": 19,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Key sheets; no enciphered text on them."
+   },
+   "length": {
+    "tokens": 7186,
+    "unit": "code groups",
+    "measured": true,
+    "file": "tables/scan094.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief viewer, full-size images; not in this repository",
+    "image_quality": "good",
+    "notes": "Two copies of each table by agents that did not see each other's work; 6,827 of 7,186 rows agree, 263 settled by a third look, 96 unsure. Length is the number of code numbers with a value in all fifteen tables; the file named is the largest that opens letters here."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator"
+  ],
+  "summary": "Fifteen codes of numbers for letters, syllables, words and names; three in one alphabetical order, two in short alphabetical runs, the rest in two parts.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "variable",
+   "separation": "dots"
+  },
+  "distinct_symbols": 756,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 756,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "notes": "distinct_symbols and entries are those of scan 94. A line over or under a number gives it another value in some tables."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The sheets are the solutions of the time, by d'Alonne and perhaps from Hanover; described by Karl de Leeuw, The Historical Journal 42 (1999), pp. 133-156.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "tools": [
+   "check_same_code.py"
+  ],
+  "human_role": "Andrew Beling chose the archive and set the rules; AI agents fetched, copied and compared. No person has checked the copies against the images.",
+  "models": [
+   "Claude Opus 5.6"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Fifteen tables copied twice, blind; differences settled by a third look at the image or left as unsure.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Scan 94 against the two keys rebuilt from glossed letters of 1718-1722: 263 of 317 values equal with the same numbers (torring1721), 221 of 260 with the number moved by 27 (torring1718); best of 1,000 shuffled tables 4 and 3. Scan 66 is the same list with the number 50 higher (270 of 443, shuffled 4).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "what": "The tables tried on 318 number texts held here, with shuffled tables as control: none of those outside the Törring letters opens.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "not a cipher",
+  "key": "recovered",
+  "method": "not applicable",
+  "method_basis": "Key sheets of the time, copied; nothing was solved by us.",
+  "first_break": false,
+  "key_evidence": "check_same_code.txt: scan 94 is the code of torring1721 and, with the number moved by 27, of torring1718.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "contemporary decipherment",
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1707-1712",
+    "note": "Abel Tasien d'Alonne rebuilt the codes; some perhaps after solutions of Neubourg in Hanover"
+   },
+   {
+    "who": "deleeuw",
+    "role": "identification",
+    "date": "1999",
+    "note": "found the folder, identified the hand of d'Alonne and the codes of scans 61 and 94 (The Historical Journal 42)"
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-25",
+    "note": "brought the tables in: copied, and matched with the letters of 1718-1722; with AI agents"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "96 rows marked unsure",
+    "blocker": "needs-physical-access",
+    "detail": "second copies of scan 94 are in Heinsius inv. 2315 and British Library Add MS 61567; none known for the others"
+   },
+   {
+    "item": "letters in the other codes",
+    "blocker": "needs-physical-access",
+    "detail": "Heinsius archive, Nationaal Archief 3.01.19, among others inv. 1649 and 1737; not online"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "tables",
+    "label": "Fifteen code tables",
+    "transcription": "tables/scan094.tsv",
+    "language": "fr",
+    "state": "not prose",
+    "summary": "Numbers and values of fifteen codes used by French and Bavarian diplomats, as rebuilt in The Hague; headings.tsv lists the sheets.",
+    "note": "Key sheets. One file for each table in tables/."
+   }
+  ],
+  "key_file": "tables/scan094.tsv"
+ }
+}

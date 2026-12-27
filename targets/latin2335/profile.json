@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "target": "latin2335",
+ "title": "BnF Latin 2335, f. 106r: a line after Ovid in the vowel cipher",
+ "documents": [
+  {
+   "id": "f106r",
+   "read": "read",
+   "shelfmark": "Paris, BnF, Latin 2335, f. 106r, foot of the page (Gallica btv1b90778717, view 112)",
+   "date": "11th century (BnF notice, for this part of the volume and the note)",
+   "year": 1050,
+   "country": "unknown",
+   "language": "Latin",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy; the notes higher on the page are on other subjects.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 33,
+    "distinct": 12,
+    "unit": "letters",
+    "measured": true,
+    "file": "cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica IIIF, native-size crops of a black-and-white microfilm",
+    "corrections": 0,
+    "image_quality": "fair",
+    "notes": "A blind second transcription by a separate AI agent gives the same 33 letters, four marked doubtful. The first word begins without its initial L."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "The common medieval vowel cipher: each vowel written as the next letter of the alphabet (a e i o u = b f k p x), other letters unchanged.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 12,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "kept",
+  "sibling_key": "none",
+  "notes": "b f k p x can also stand for themselves; this happens once, the first f of fatetur."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "É. Pellegrin, \"Essai d'identification de fragments dispersés dans des manuscrits des bibliothèques de Berne et de Paris\", Bulletin d'information de l'IRHT 9 (1960), 1961, pp. 31-32, https://www.persee.fr/doc/rht_0073-8204_1961_num_9_1960_974: prints the same reading and names the same system. Found through a scanned bibliography card linked from the BnF notice, after the reading here.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Asked for a sweep of 10th-13th century BnF manuscripts for unread cipher, then for this write-up. No hint on this target.",
+  "tools": [
+   "decode.py",
+   "docs/_replay.py"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25",
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "access",
+   "what": "BnF catalogue searched for cryptography terms; f. 106r found on the Gallica microfilm, view 112.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "The line read from native-size crops, 33 letters in six words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The common vowel cipher (Bischoff 1954, no. 11a), recognised from the missing vowels, applied unchanged: a Latin hexameter.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Ovid, Metamorphoses 9.516, 'littera celatos arcana fatebitur ignes', recognised as the model of the line; it confirms the first two words and the verb.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Blind second transcription by a separate AI agent asked for shapes only: the same 33 letters. It and a new crop showed that the supposed trace of an initial l is the upright of the k.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Before the write-up: Bischoff read through; BnF notice, DECODE harvest, Tomokiyo and four web searches: no reading found. The eleven scanned bibliography cards linked from the notice were not opened.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "The claims review asked for the unopened cards. The card for ff. 106-138 cites Pellegrin 1961; her pp. 31-32 give the same reading and the same rule. The result was reclassified from 'read' to 'already solved'.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "The independent reading compared with Pellegrin's: the same six words.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "Pellegrin (1961) had named the common vowel cipher for this line and printed the reading; here the same cipher was recognised and applied before her article was found.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "cipher.txt with key.tsv, 33 of 33 letters",
+  "fraction_read_unit": "tokens",
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "project",
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "pellegrin",
+    "role": "prior solution",
+    "note": "deciphered the line and named the system in 1961; found after the reading here, not used by it",
+    "date": "1961",
+    "source": "É. Pellegrin, \"Essai d'identification de fragments dispersés dans des manuscrits des bibliothèques de Berne et de Paris\", Bulletin d'information de l'IRHT 9 (1960), 1961, pp. 31-32, https://www.persee.fr/doc/rht_0073-8204_1961_num_9_1960_974"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the vowel cipher commonly used by medieval scribes"
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "f106r",
+    "label": "f. 106r",
+    "transcription": "cipher.txt",
+    "decryption": "decrypt.txt",
+    "reading": "reading.txt",
+    "state": "read",
+    "language": "Latin",
+    "translation": "translation.txt",
+    "summary": "One hexameter at the foot of a page of short notes on the Creation, measures and mythology: a silent letter confesses hidden loves. It closely follows the line in Ovid where Byblis decides to write to her brother.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.6",
+     "date": "2026-12-25",
+     "note": "One complete sentence in metre; only the initial L is supplied. Same words as Pellegrin 1961."
+    }
+   }
+  ]
+ }
+}

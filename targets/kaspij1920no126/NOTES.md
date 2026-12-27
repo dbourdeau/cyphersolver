@@ -1,6 +1,8 @@
 # kaspij1920no126: Caspian Fleet Commissar Usupov (Yusupov), 18 December 1920: Kaspij Radiogram Nr 126 (Lwów Hughes Receipt 1620) reporting removal of Military Commissar of Baryatinsky by fleet order (CAW-WBH I.301.8.665/3 p. 41, catalogue 11286)
 
-Status: read in part (`8 / 13 = 61.5%` exact words under published `targets/kaspij1920/key.tsv` unchanged, `0.0%` unmarked differences).
+Status: in progress (so far read in part: `8 / 13 = 61.5%` exact words under published `targets/kaspij1920/key.tsv` unchanged, `0.0%` unmarked differences).
+
+**Why it is in progress (25 Dec 2026).** Some of the gaps rest on pairs that have a value since PR #3867: `08` = ч, `14` = ф, `48` = ш, `65` = ь, `86` = щ (`targets/kaspij1920no1850/key.tsv`). They have not been applied here. At 8 of 13 words, with work that can still be done, the telegram gets no page of its own; the KASPIJ telegrams in this key are to get one page together.
 
 ## 1. Archival Witness and Cipher System
 

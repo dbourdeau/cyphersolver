@@ -145,6 +145,15 @@
    "kind": "verification",
    "what": "Maintainers' review: scans 18.104, 18.107, 27.145 and 27.150 opened and compared; key.tsv applied by decode.py gives the text of the decodes. The six other items not opened.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "sibling key",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "tox5tox5: notes of the time on 28.6, 36.106 and 28.16 matched with their telegrams; applied to catalogue 11445-11448, 20 of 66 code words have a value; decoded, not read. Scans compared in the review.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -176,6 +185,13 @@
     "role": "key or decipherment used",
     "note": "decodes CDLIV.2a.1910.18.107 and 1910.27.150, sheet 1910.18.108",
     "date": "1912-1913"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "note": "four telegrams of 1913 (catalogue 11445-11448, decoded, not read) and values from three telegrams with notes of the time, in scherer1913/; with Claude; CC BY 4.0 (issue #4082)",
+    "date": "2026-12-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4082"
    }
   ],
   "texts": [

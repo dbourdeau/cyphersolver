@@ -1,0 +1,10 @@
+# T3 new codes (all other codes as in BRIEF.md and frozen/ADJ_classes.md)
+- Z1: short horizontal dash under the foot of an aI, below the line (R09 l3, R23 l2)
+- Z2: short horizontal dash above a plain stroke (R10 l1)
+- Z3: tall curly brace opening a second group (R11 l5)
+- Z4: two strokes joined by a rising link from the left stroke's lower half to the right stroke's middle, with a lead-in tick (cursive-n-like) (R12 l8 group 2)
+- Z5: tall stem with a bar on the left (lower-middle) and a shorter, thinner bar on the right (upper part) (R14 l3)
+- Z6: small curved dash (breve) above a stroke (R23 l2)
+- Z7: n-like sign whose left stem descends below the line (eta-shape) (R24 l1, R25 l2)
+- Z8: small loop with a stem rising up-right from its top, crossed by a short tick (delta-like) (R25 l2)
+Crops: T3/crops/<region>l<line>*.png. Hardest: R01 l10, R06 l15, R12 l8, R19 l5-6, R24 l12 (left edge), R25 l2.

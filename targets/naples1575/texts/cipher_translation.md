@@ -1,0 +1,5 @@
+# The part in cipher, English
+
+[ ] a code without a value; { } rests on a doubtful word. The opening is struck out in part in the draft.
+
+In another letter, which goes with this dispatch, I tell Your Majesty that I shall write separately what occurs to me about the provisions and munitions which in this [97] and [m] [u] are supplied for the [45]. In this one I will say that it is a great {grief} to me to see Your Majesty's treasury so exhausted everywhere and so little care taken of it. For it is certain beyond any doubt that the provisions now supplied here by the hand of the treasurer Alonso Sánchez, though not as good as could be had in another way, cost Your Majesty a quarter more than they could have been bought for with a little care and foresight. And if I am asked why I do not put it right, since I am here in place of Señor Don Juan, I shall answer: because I cannot, and it is not in my hands. I beg Your Majesty to have so important a matter considered; meanwhile true accounts will be drawn up, from which it will be seen very clearly that what I write here is so.

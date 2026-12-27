@@ -1,6 +1,6 @@
 # brodowski1921no570: Stefan Brodowski and Viktor Kopp to Georgy Chicherin and Maxim Litvinov, Berlin to Moscow, 24 June 1921: SWET Radiogram Nr 570 on diplomatic courier Theodor Nette's departure via Reval and visas for Italian delegates Maffi, Riboldi, and Lazzari (CAW-WBH I.301.8.660/3 pp. 89-90, catalogue 9060)
 
-Status: read in part (strict cipher-word share `40 / 51 = 78.43%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 19-column SWET Order `082`; `204 / 215 = 94.9%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `40 / 51 = 78.43%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 19-column SWET Order `082`; `204 / 215 = 94.9%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

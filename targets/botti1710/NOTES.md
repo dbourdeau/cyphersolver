@@ -137,3 +137,33 @@ and R8470. At 9 sites it is a 7, and every site with a sure context is q (quale,
 (proprio, risposi) it is a 2, i.e. code 12 = r misread as 17. Proposal, {probable}: 17 = q, and 10 after 17 = u. On the
 11 groups, 2 give an Italian word before and 9 after, with no sure word broken. The other "17" tokens are not switched
 (dinari, rema would break). Details and files in `dudout/README.md`; no DECODE image is committed.
+
+## 25 Dec 2026 - the sign "1u" read as "10" (R8712, R8714, R8715), `gua_fix_2512/`
+Checked with AI tools (Claude); no person has checked each sign by hand. On the DECODE images of R8712, R8714 and
+R8715, u/v is written 1 + the open i-sign. Where the i-sign is labelled `0` (or was taken for a round 0) that
+composite was transcribed `10` (a). 65 changes (68 tokens) on 10 pages now write it `1a`, the key's ciphertext-only
+code for u; 11 more only change the label `1⟨cs⟩` to `1a` in R8715.
+In all, 74 groups change, in 60 rows of 10 transcription files. The key is unchanged and 17 is still r.
+At the 13 qu-places we looked at, the image has 17 followed by the u sign, not 17.10. That supports 17 = q
+(Dudout, 24 Nov 2026) and explains the `raesto`/`raale` groups. Code-token agreement with a reference read from
+the images and the clerk's gloss, before -> after: R8712 95.8% -> 99.0%, R8714 93.9% -> 98.3%, R8715 93.2% -> 98.2%
+(all three 1720/1824 -> 1796/1823). Key shuffles: 0 of 5,000 reach it at seeds 20261112 and 7. The reference was
+written after the corrected decode, so absolute figures lean towards the key; the difference comes only from the
+changed tokens. The slip at the foot of R8714 T001 and T003 is R8715 T001 C05-C06 (counted three times). Two
+R8715 T003 rows are missing. Record pages r8712/r8714/r8715.md not re-run. Details: `gua_fix_2512/README.md`.
+
+### Key question for the maintainers (key not changed)
+`key.tsv` gives code 17 as r. At these 13 places the image shows 17 followed by the u sign (1 + i-sign), and the
+sense needs "qu": R8714 T001 C02/C03 (questa, across the line), C05 (quella), C08 (inquietudine); R8714 T002 C02
+(questi); R8712 T002 C01 (quel); R8712 T003 C04 (queste), C13 (quel), C14 (questa); R8715 T001 C04 (quel);
+R8715 T002 C01 (quei), C15 (questa); R8715 T003 C07 (questo). Under the key as it stands these decode "ru-". The
+question is whether 17 is q at these places (Dudout, 24 Nov 2026), or whether 17 is two codes. We leave that to you.
+
+### Observations, not applied
+1. The folded slip "e però mi tengo pronto per fare un passo alla patria" is transcribed three times: as R8715 T001
+   C05-C06 and again as R8714 T001 C09-C10 and R8714 T003 C12-C13, where it lies over the foot of R8714's pages on
+   the photographs.
+2. R8715 T003 has two cipher rows on the image that are not in the transcription: one before C08 and one before C09.
+3. R8715 is dated "A di [2]0 X.bre 1712" on its first image (P4): December 1712, not October.
+
+Licence for this addition and `gua_fix_2512/`: text CC BY 4.0, code MIT.

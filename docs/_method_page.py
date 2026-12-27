@@ -424,7 +424,7 @@ def page_en(c, queue, names):
 <h2 id="what-it-is"><span class="num">01</span> What this project is</h2>
 <p>Cyphersolver is an open ledger of historical ciphers. The ciphers are worked on with AI models. The ledger is also an informal benchmark of what those models can do with them.</p>
 <p>People run the AI models: the project&rsquo;s maintainers and outside contributors.</p>
-<p>The ledger holds {n(c['profiles'])} target records. {n(pv['project'])} are the project&rsquo;s own work, {n(pv['contributed'])} were contributed from outside, and {n(pv['mixed'])} are mixed.</p>
+<p>The ledger holds {n(c['profiles'])} target records. {n(pv['project'])} are the project&rsquo;s own work, {n(pv['contributed'])} were contributed from outside, and {n(pv['mixed'])} are mixed. The counts on this page are of records. Records include targets still in progress and targets filed without a write-up, so they are more than the entries of the <a href="index.html#scoreboard">results tables</a>.</p>
 <p>The ledger is not a critical edition. Its results have not been peer-reviewed in the academic sense.</p>
 <p>Words used on this page:</p>
 <ul>
@@ -621,7 +621,7 @@ def page_fr(c, queue, names):
 <h2 id="ce-qu-est-le-projet"><span class="num">01</span> Ce qu’est ce projet</h2>
 <p>Cyphersolver est un registre ouvert de chiffres historiques. Les chiffres y sont travaillés avec des modèles d’IA. Le registre sert aussi de banc d’essai informel de ce que ces modèles savent en faire.</p>
 <p>Des personnes pilotent les modèles d’IA : les mainteneurs du projet et des contributeurs extérieurs.</p>
-<p>Le registre compte {n(c['profiles'])} fiches de cibles. {n(pv['project'])} relèvent du travail du projet, {n(pv['contributed'])} sont des contributions extérieures et {n(pv['mixed'])} sont mixtes.</p>
+<p>Le registre compte {n(c['profiles'])} fiches de cibles. {n(pv['project'])} relèvent du travail du projet, {n(pv['contributed'])} sont des contributions extérieures et {n(pv['mixed'])} sont mixtes. Les chiffres de cette page comptent des fiches. Elles comprennent des cibles encore en cours ou classées sans page, et sont donc plus nombreuses que les entrées des <a href="index.html#scoreboard">tableaux de résultats</a>.</p>
 <p>Ce registre n’est pas une édition critique. Ses résultats n’ont pas été évalués par des pairs au sens académique.</p>
 <p>Mots employés sur cette page :</p>
 <ul>

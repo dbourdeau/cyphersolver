@@ -34,6 +34,15 @@ Domain Mark), fols 316-321 (images 00322-00327):
 
 Outcome: **read from existing decipherment**, class read, key none.
 
+## The key, rebuilt by Jacob Houtrouw (issue #3821, 25 Dec 2026)
+
+Both originals copied blind: 343 of 343 groups the same. Set beside the words of fol. 318 they give 154 numbers (`key.tsv`), and every number that comes back has the same value each time; the review checked this by script against `transcription.txt`. The list is alphabetical inside each class: signs 102-112, letters 117-148, syllables 154-499 and 610-649, endings 659-690, syllables with å, ä, ö 808-838, words 859-993 and on from 0006 to 0097, then 0503-0520. 81 numbers occur once; there the order is the only control.
+
+- **C2.** 231 stands two places before 233 *en* (236 *er*, 238 *ett*), so it is *el*; 614 stands between 610 *up* and 616 *vi*, 617 *vo*, so it is *va*. That gives *i si-el-va hamn-en*, as Viktor Kvant read it. The words stay marked as supplied and the count is unchanged.
+- **C6.** The code has 212 139 238 917 137 298 128 164, *de-t ett detachement s-ki-ck-as*, without the plural sign 109: one detachment, where the clerk wrote "dett Detachements".
+- **46? in C5** is *sv*, 468 or 469 by the order.
+- No group begins with 3, 5 or 7, which fits the blinds that the memorandum describes.
+
 ## Prior art
 
 The decipherment on fol. 318 is of the time. No edition of Gustav III's apostilles to Duke Karl (1789) was searched; his
@@ -43,7 +52,7 @@ checked here.
 ## Remaining gaps
 
 - block C2: *i sielfva hamnen* against the clerk's *i Simva hamn en*; 231 and 614 occur nowhere else - blocker:
-  no-key-material; no key of this nomenclator in the file, the memorandum describes it but does not list it
+  no-key-material; the rebuilt key supports *sielfva hamnen* by its order only; no key of the time in the file
 - the third digit of 46? in C5 (in the binding on both originals) - blocker: illegible; the decipherment gives the word
 
 ## Escalation

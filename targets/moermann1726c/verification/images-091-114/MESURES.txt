@@ -1,0 +1,33 @@
+W159_091G 0 0 ; W159_091Gm 0 0 ; W159_091D 12 12 ; W159_091Dm 0 12 ; W159_092G 10 22 ; W159_092Gm 0 22 ; W159_092D 0 22 ; W159_092Dm 0 22 ; W159_093G 26 48 ; W159_093Gm 0 48 ; W159_093D 0 48 ; W159_093Dm 1 49 ; W159_094G 3 52 ; W159_094Gm 0 52 ; W159_094D 15 67 ; W159_094Dm 0 67 ; W159_095G 3 70 ; W159_095Gm 1 71 ; W159_095D 9 80 ; W159_095Dm 0 80 ; W159_096G 17 97 ; W159_096Gm 0 97 ; W159_096D 27 124 ; W159_096Dm 37 161 ; W159_097G 28 189 ; W159_097Gm 5 194 ; W159_097D 27 221 ; W159_097Dm 1 222 ; W159_098D 37 259 ; W159_098Dm 0 259 ; W159_099G 20 279 ; W159_099Gm 0 279 ; W159_099D 33 312 ; W159_099Dm 2 314 ; W159_100G 15 329 ; W159_100Gm 13 342 ; W159_100D 7 349 ; W159_100Dm 15 364 ; W159_101G 44 408 ; W159_101Gm 0 408 ; W159_101D 18 426 ; W159_101Dm 0 426 ; W159_102G 38 464 ; W159_102Gm 1 465 ; W159_102D 31 496 ; W159_102Dm 0 496 ; W159_103G 39 535 ; W159_103Gm 7 542 ; W159_103D 18 560 ; W159_103Dm 0 560 ; W159_104G 21 581 ; W159_104Gm 0 581 ; W159_104D 21 602 ; W159_104Dm 0 602 ; W159_105G 18 620 ; W159_105Gm 0 620 ; W159_105D 33 653 ; W159_105Dm 0 653 ; W159_106G 18 671 ; W159_106Gm 2 673 ; W159_106D 7 680 ; W159_106Dm 13 693 ; W159_107G 21 714 ; W159_107Gm 1 715 ; W159_107D 38 753 ; W159_107Dm 0 753 ; W159_108G 19 772 ; W159_108Gm 4 776 ; W159_108D 37 813 ; W159_108Dm 0 813 ; W159_109G 19 832 ; W159_109Gm 0 832 ; W159_109D 15 847 ; W159_109Dm 16 863 ; W159_110G 10 873 ; W159_110Gm 33 906 ; W159_110D 14 920 ; W159_110Dm 20 940 ; W159_111G 17 957 ; W159_111Gm 32 989 ; W159_111D 14 1003 ; W159_111Dm 7 1010 ; W159_112G 13 1023 ; W159_112Gm 9 1032 ; W159_112D 10 1042 ; W159_112Dm 0 1042 ; W159_113G 27 1069 ; W159_113Gm 0 1069 ; W159_113D 5 1074 ; W159_113Dm 0 1074 ; W159_114G 28 1102 ; W159_114Gm 0 1102 ; W159_114D 28 1130 ; W159_114Dm 0 1130 ; 
+ 
+M1 pages ['W159_091G', 'W159_091Gm', 'W159_091D', 'W159_091Dm', 'W159_092G', 'W159_092Gm', 'W159_092D', 'W159_092Dm', 'W159_093G', 'W159_093Gm', 'W159_093D', 'W159_093Dm', 'W159_094G', 'W159_094Gm', 'W159_094D', 'W159_094Dm', 'W159_095G', 'W159_095Gm', 'W159_095D', 'W159_095Dm', 'W159_096G', 'W159_096Gm', 'W159_096D']
+M1 corpus/corpus-de-pg55171.txt corpus/cle-S.tsv nombres communs 177 avec valeur 174 jonctions 124 score -2.669
+M1  200 temoins : meilleur -3.235 ; meme longueur -3.448 ; 5000 : -3.0 -3.352
+M1  REUSSITE
+M1 corpus/corpus-de-pg55171.txt corpus/cle-T.tsv nombres communs 177 avec valeur 177 jonctions 128 score -2.645
+M1  200 temoins : meilleur -3.159 ; meme longueur -3.501 ; 5000 : -3.002 -3.311
+M1  REUSSITE
+M1 corpus/corpus-fr.txt corpus/cle-S.tsv nombres communs 177 avec valeur 174 jonctions 124 score -3.134
+M1  200 temoins : meilleur -3.437 ; meme longueur -3.402 ; 5000 : -3.18 -3.322
+M1  REUSSITE
+M1 corpus/corpus-fr.txt corpus/cle-T.tsv nombres communs 177 avec valeur 177 jonctions 128 score -3.091
+M1  200 temoins : meilleur -3.423 ; meme longueur -3.416 ; 5000 : -3.207 -3.205
+M1  REUSSITE
+Q corpus/corpus-de-pg55171.txt corpus/cle-S.tsv nombres communs 1601 avec valeur 1533 jonctions 1130 score -2.494
+Q  200 temoins : meilleur -3.317 ; meme longueur -3.619 ; 5000 : -3.257 -3.53
+Q  REUSSITE
+Q corpus/corpus-de-pg55171.txt corpus/cle-T.tsv nombres communs 1601 avec valeur 1587 jonctions 1193 score -2.506
+Q  200 temoins : meilleur -3.307 ; meme longueur -3.644 ; 5000 : -3.195 -3.522
+Q  REUSSITE
+Q corpus/corpus-fr.txt corpus/cle-S.tsv nombres communs 1601 avec valeur 1533 jonctions 1130 score -2.995
+Q  200 temoins : meilleur -3.643 ; meme longueur -3.707 ; 5000 : -3.446 -3.484
+Q  REUSSITE
+Q corpus/corpus-fr.txt corpus/cle-T.tsv nombres communs 1601 avec valeur 1587 jonctions 1193 score -2.992
+Q  200 temoins : meilleur -3.657 ; meme longueur -3.81 ; 5000 : -3.46 -3.569
+Q  REUSSITE
+M3 places par nombre {'403': 5, '405': 5, '427': 0, '436': 0, '505': 0, '717': 0, '827': 1, '1008': 0, '1023': 0, '1133': 1, '1176': 0}
+M3 jonctions 7 score -3.44 temoins battus 59 /200 NON MESURE (moins de 10 jonctions)
+  info 403 brandenburg 4 jonctions, battus 35 /200
+  info 405 braunschweig 1 jonctions, battus 34 /200
+  info 827 negociren 1 jonctions, battus 42 /200
+  info 1133 uoellig 2 jonctions, battus 106 /200

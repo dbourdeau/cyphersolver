@@ -36,6 +36,8 @@ Nobody found. Clm 20015, f. 122, has an "Alphabetum secretum" that may be one of
 - f. 257r, blot in octava - read: struck out; checked: image, decode
 - f. 257r, e in the margin - read: e, outside the text; checked: image, decode
 
+Checked again on 25 Dec 2026 by AI agents for Brice Dudout (issue #3912). As reported there, a first blind copy agreed on 174 of 186 signs and no sign of the transcription was changed; d, l and x differ only in the left foot, and the s of *mensis* on f. 257r has a long-tailed form. We did not repeat this. No person looked at the images.
+
 ## Remaining gaps
 
 - none

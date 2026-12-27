@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "louis1635",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "BnF Français 3758",
       "date": "30 June 1635",
       "year": 1635,
@@ -14,10 +14,11 @@
       "cleartext_in_document": "interspersed",
       "plaintext": {
         "location": [
+          "printed edition",
           "separate folio"
         ],
-        "source": "contemporary decipherment or clear copy: clear copies of some passages on facing pages",
-        "partial": true
+        "source": "Aubery, Mémoires pour l'histoire du cardinal duc de Richelieu, vol. 1 (1660), pp. 494-496, the whole letter; clear copies of some passages on facing pages.",
+        "partial": false
       },
       "length": {
         "tokens": 967,
@@ -33,32 +34,38 @@
   ],
   "system": {
     "types": [
+      "homophonic",
       "nomenclator"
     ],
-    "summary": "From Lasry's report: 53 mapped signs: 40 letter signs, 13 in nomenclature.",
-    "symbol_kind": "unknown",
-    "distinct_symbols": 53,
+    "summary": "Letters have several signs each (symbols and two-digit numbers); about sixty words and names have numbers, some with dots, a caret or a bar above, in alphabetical order from 58 upward; the clear word \"faire\" is dropped in twice as a decoy.",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": "unknown",
     "diacritics": {
-      "used": "unknown"
+      "used": true
     },
     "homophones": {
       "used": true
     },
     "nomenclator": {
       "present": true,
-      "entries": 13
+      "kinds": [
+        "common words",
+        "names",
+        "places"
+      ]
     },
     "nulls": {
-      "present": "unknown"
+      "present": true
     },
-    "key_order": "unknown",
-    "notes": "System fields filled only from the key summary in Lasry's report; the rest is not established here."
+    "key_order": "partly alphabetical",
+    "notes": "Lasry's report counts 53 mapped signs; the completed table of Andrew Sabo has about 70 more."
   },
   "conditions": {
     "prior_solution": {
-      "exists": "in archive",
-      "where": "contemporary decipherment or clear copy: clear copies of some passages on facing pages",
-      "found": "after reading"
+      "exists": "in print",
+      "where": "Aubery 1660, vol. 1, pp. 494-496 (whole letter in clear); clear copies of some passages on facing pages of the volume.",
+      "found": "after reading",
+      "used": true
     },
     "inputs": [
       "images",
@@ -66,13 +73,14 @@
       "known plaintext"
     ],
     "attack": "known plaintext",
-    "human_role": "George Lasry ran the work with ChatGPT Astra 6 and Anthropic Opus 5.5; this repository only spot-checked one sample against the Gallica image",
+    "human_role": "George Lasry ran the work with ChatGPT Astra 6 and Anthropic Opus 5.5; this repository only spot-checked one sample against the Gallica image. Andrew Sabo directed the second stage with Claude.",
     "models": [
       "chatgpt-astra-6",
-      "claude-opus-5-5"
+      "claude-opus-5-5",
+      "Claude (Anthropic), run by Andrew Sabo"
     ],
     "first_date": "2026-10-10",
-    "last_date": "2026-10-13"
+    "last_date": "2026-12-27"
   },
   "solution": [
     {
@@ -113,29 +121,61 @@
       "kind": "reading",
       "what": "George Lasry's report PDF (24 Oct 2026) received and extracted to lasry/report/ (summary, key image, excerpt and translation, full Readable text by folio); outcome.texts now points at his full text. Read share 0.908 (whole), 0.582 (deciphered passages); state read in part.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "literature search",
+      "what": "Andrew Sabo found the whole letter in print in Aubery 1660, vol. 1, pp. 494-496.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "key from source",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "All cipher passages of ff. 114r-117r written out and set beside the print: Lasry's letter values confirmed, about 20 to 30 letter signs and 45 word codes added.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Review of issue #4402: print pp. 495-496 and manuscript f. 115r opened; the name V-I-G-N-L-E-S (blank in the print) and 74 62 = et du confirmed.",
+      "result": "worked"
     }
   ],
-  "outcome": {
-    "class": "read in part",
-    "key": "unknown",
-    "method": "key recovered based on adjacent plaintext",
+  "outcome": {"validation": {"date": "2026-12-27", "verdict": "not applicable", "notes": "Not run. The values were read off from clear copies in the volume and from the print of 1660, not fitted to the signs, and sabo/passages.txt gives the text by group, not one value for each sign."}, 
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered based on plaintext from external sources",
     "parts": [
       {
         "label": "Lasry's reading",
         "method": "key recovered based on adjacent plaintext",
         "extent": "partial",
         "basis": "George Lasry's report PDF (24 Oct 2026): key image, excerpt and translation, full Readable text by folio (lasry/report/)."
+      },
+      {
+        "label": "Andrew Sabo's completion",
+        "method": "key recovered based on plaintext from external sources",
+        "extent": "complete",
+        "basis": "Every cipher passage aligned with Aubery 1660, vol. 1, pp. 494-496 (issue #4402)."
       }
     ],
-    "method_basis": "George Lasry's report PDF (24 Oct 2026, lasry/report/): ciphertext-only No; his key with the plaintext beside the cipher (key recovered based on adjacent plaintext).",
+    "method_basis": "George Lasry's key came from the clear copies in the volume (adjacent plaintext) and gave a partial reading; Andrew Sabo completed it from the letter as printed by Aubery in 1660.",
     "contribution": [
-      "none"
+      "transcription",
+      "key extended or corrected"
     ],
-    "fraction_read": 0.582,
+    "fraction_read": 0.985,
     "fraction_read_method": "measured",
-    "fraction_read_source": "24 Oct 2026, deciphered passages of George Lasry's full Readable text (lasry/report/readable.md, report PDF of 24 Oct 2026): 0.582; whole text 0.908 (v10_relabel.measure).",
+    "fraction_read_source": "sabo/reading.md, words in ** **: 323 of 328. Lasry's reading alone: 0.582 of the deciphered passages (24 Oct 2026).",
     "verification": [
-      "independent verification"
+      "key confirms",
+      "historical consistency"
     ],
     "provenance": "contributed",
     "credits": [
@@ -145,35 +185,55 @@
         "note": "with ChatGPT Astra 6 and Anthropic Opus 5.5; BnF cipher research",
         "date": "2026-10-10",
         "source": "BnF cipher research (report sent to Daniel Bourdeau, 13 Oct 2026)"
+      },
+      {
+        "who": "sabo",
+        "role": "key corrected",
+        "note": "found the letter in Aubery 1660, wrote out all cipher passages, completed the table and the reading, with Anthropic Claude; CC BY 4.0",
+        "date": "2026-12-27",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/4402"
       }
     ],
-    "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch B): partly confirmed. 74.7% identified; key values heavily queried. Same volume as chatillon1635 (fr. 3758). Clear copies of some passages on facing pages.",
+    "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch B): partly confirmed. 74.7% identified; key values heavily queried. Same volume as chatillon1635 (fr. 3758). Clear copies of some passages on facing pages. Completed on 27 December 2026 by Andrew Sabo from the print of 1660 (issue #4402).",
     "texts": [
       {
         "doc": "louis1635",
-        "label": "George Lasry's reading (report status: 10/10 pages transcribed; 6/6 cipher pages deciphered in part); only the excerpt from his report is in the repository",
-        "decryption": "lasry/report/readable.md",
-        "summary": "Royal campaign instructions, the use of time and forces, cooperation with the Prince of Orange, and the need to cipher important dispatches.",
-        "note": "George Lasry's report PDF (24 Oct 2026), extracted to lasry/report/ (lasry_pdf_extract.py): his full Readable text by folio is the reading; he gives a translation of the excerpt only (lasry/report/translation_excerpt.md), no full translation. Report status: 10/10 pages transcribed; 6/6 cipher pages deciphered in part. Measured 24 Oct 2026: whole text 0.908 (v10_relabel.measure, 1825 words); deciphered passages alone 0.582 (298 words, 116 unread groups, 57 doubtful words; a bare ? counted as unread). State: read in part.",
-        "reading": "lasry/report/readable.md",
-        "translation": "lasry/report/translation_excerpt.md",
+        "label": "The whole letter, cipher passages in bold (Andrew Sabo, with George Lasry's clear text)",
+        "transcription": "sabo/passages.txt",
+        "decryption": "sabo/passages.txt",
+        "reading": "sabo/reading.md",
+        "translation": "sabo/translation.md",
         "language": "fr",
-        "read_share": 0.908,
-        "state": "read in part",
+        "state": "read",
+        "read_share": 0.985,
+        "cipher_words": 328,
+        "holes": 5,
+        "cipher_markup": "**",
+        "summary": "The King presses for action while the season lasts, sends a second army of 10,000 men under Marshal de Chaulnes through Picardy, refuses more, and warns the marshals to write in cipher.",
+        "note": "The passages file gives the plain text of each group in brackets below the signs; it was aligned with the print, not produced by a program. George Lasry's earlier reading, in part (0.582 of the deciphered passages), stays in lasry/report/readable.md with an English excerpt in lasry/report/translation_excerpt.md; it is recorded under parts and credits.",
         "reading_review": {
-          "grade": "B",
-          "by": "Claude Opus 5.5",
-          "date": "2026-10-24",
-          "note": "George Lasry's report PDF (24 Oct 2026): full Readable text by folio (bold = deciphered), read against his excerpt, his summary and the key image; whole text 0.908, deciphered passages 0.582. Not re-deciphered here."
+          "grade": "A",
+          "by": "PR review of #4402 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-27",
+          "note": "Connected French throughout, the same letter as in Aubery 1660; f. 115r compared with the image, the other leaves not."
         }
       }
     ],
     "gaps": [
       {
-        "item": "ff113v-118r: about 116 unread groups and 57 doubtful words in the deciphered runs (722 of 967 elements identified)",
-        "blocker": "no-key-material",
-        "detail": "historical plaintext copies cover only f115r and parts of f117r; his status: 6/6 cipher pages deciphered in part"
+        "item": "signs before vers (f. 115v) and before qu'outre (f. 115r)",
+        "blocker": "open-codes",
+        "detail": "nothing in the print at these places; perhaps nulls"
+      },
+      {
+        "item": "incommoditez (f. 117r)",
+        "blocker": "open-codes",
+        "detail": "two signs stand only here, and the print has other words"
       }
-    ]
+    ],
+    "key_file": "sabo/key_table.md",
+    "fraction_read_unit": "words",
+    "key_evidence": "The word codes run in alphabetical order from 58 upward, and the signs give words that the print does not have: the name V-I-G-N-L-E-S where the print is blank, and et du where it has ennemy du."
   }
 }

@@ -1,0 +1,41 @@
+# BayHStA, Gesandtschaft Wien 246, images 042 to 060: four French drafts of the Bavarian envoy Mörmann to Count Törring, Vienna, 9 and 12 November 1735
+
+**Bold** = in cipher. {word} = probable: it needs a value found from the sense and the alphabetical order (grade C). [word] = weak, supplied or corrected (grade D). ‹number› = open; numbers with a star belong to the second code. Accents, punctuation and u/v are ours. Cancelled words are left out. The class of each word is computed from its numbers (`verification/alignment-wien246.tsv`). \*word = the German word stands above that number of the second code somewhere in these volumes. "Comte Biesasque" is written O.115, then the syllables *bi-e-sas-que* (*bi-o-sas-que* in the drafts of Wien 245). *connu* is a person called so by the writer. Computed again with the joined key.
+
+## Letter of 9 November 1735, whole (images 042 to 048 left)
+
+[042 right] Monsieur, Vôtre Excell aura appri par ma precedente du 2. du courant, **qu'encore un {courrier} de France est ici arrivé, dont les {dépêches} ‹4143› {tenues} fort {secrètes};** de sorte que **chez ‹b.31› {personne} n'en est** proprement **{comme} connu a dit informé, que ‹\*b.79› et par ce que {dimanche} [passé] on tient**
+[043 left] **là-dessus une {conférence} chez l'Empereur,** j'ay taché d'en parler **au comte Biesasque, lequel j'ay {trouvé} chez ‹b.34›, lequel** on a fait **{félicité} sur sa [nouvelle] {charge}, {où} le dit Biesasque et moy** ne pouvions pas **parler. {Ainsi} il vint {hier} chez [moi] {disant} touchant {cette} {conférance}, que**
+[043 right] **l'Empereur y avoit résolu de faire la {paix} à quel {prix} que ce soit; et qu'on avoit déjà envoyé à tous ses {régiments} de ne pas {remplacer} [les] {charges} qui y {sont} {vacantes}. Et {puis} que {comme} il a appris, ‹J.47› a fait déclarer à l'Empereur de luy** vouloir **donner la ‹\*562› de la ‹\*908›, mais à {condition}**
+[044 left] **que l'Empereur donne [satisfaction] à ‹e.25›, notre Serme maitre touchant ses {prétensions} sur les pays d'‹u.78›; que l'Empereur il a fait {répondre} à ‹J.47›, que** parceque **{comme} notre Serme maitre dit même, il ne {prétend} rien {présentement} à l'‹u.78› {devant} la {mort} de l'Empereur, sans {enfant} mâle, qu'en {attendant} on en parlera et en pourvoyera.** Sur quoi j'ai dit, que **{l'intention}**
+[044 right, sheet 2] **de ‹J.47›, de l'Angleterre et des Provinces unies est {d'ajuster} par la {paix} [prochaine] {toutes} les affaires, dont une guerre** pourroit **[arriver],** ce qui ne seroit pas **{observé} par là. Mais [Biesasque] ne** m'en savoit **donner**
+[045 left] **un {éclaircissement}. {Demain} je luy en parleray.** En même tems il m'a dit, que **{avant-hier} la cour d'ici a envoyé un {courrier} en {Suisse};** ne sachant pourtant pas **s'il {va} {auprès} de l'‹O.126› de S.M.I., lequel**
+[045 right] **y est, {ou} en ‹J.47›.** Ainsi selon cet avis, on en devroit encore **{attendre} la {réponse} de la France.** Il m'a dit outre cela, que **la {résolution} de l'Empereur est de ‹\*a.45.678.165› au {plutôt}**
+[046 left] **l'Archiduchesse aînée avec le Duc de Lorraine; et s'il {l'aura} {point} de {fils}, ‹\*145.a.45.678.165› l'Archiduchesse cadette au frère du Duc de Lorraine; mais {s'il} {aura} des {fils}, que l'Empereur veut ‹\*a.45.678.165.403.b.58› à un ‹O.112› qui luy faira le {plus} de**
+[046 right, sheet 3] **{plaisir}. Biesasque m'a encore dit, que notre Serme maitre** se doit **{à} {présent} tenir fortement à la France;** mais **si tout {cela} se {confirme},** je ne sçai **s'il ne {sera} pas {trop} {tard}. [J'envoye]**
+[047 left] **aujourd'hui à V.E. par [Nocker] un journal, {où} V.E. verra que la France a donné la ‹\*562› en question à l'Empereur. Hartmann** ayant aujourd'hui été **chez le ‹O.49›,** Il lui a dit **de {savoir} positivement, que**
+[047 right] **la France a donné la dite ‹\*562› à S.M.I., ce que [luy], {envoyé} de ‹J.110›, a aussi [dit]. Mais si {cette} ‹\*562› est** comme ci dessus **l'Empereur a dit,** à sçavoir **touchant ‹e.23›, on en parlera et pourvoyera,** je ne sçai
+[048 left] **{si} l'Angleterre le {permettra}.** Proxime plura. Je suis avec un devouement tres respectueux de Votre Excellence le tres humble et tres obeissant Serviteur. À Vienne ce 9. Novembr. 1735.
+
+## Short letter of 9 November 1735, whole (image 048 right)
+
+[048 right] Monsieur, **Aujourd'hui [j'envoye] à V.E. une lettre par {la} {poste} et ‹b.40› et encore par {Nocker}, {où} il a** beaucoup **de mal, si V.E. ne me console pas par** quelque chose **de bon.** Je suis avec un devouement tres respectueux de Votre Excell. À Vienne ce 9. Novembr. 1735.
+[margin] P. S. **J'écris aussi** aussi quelque chose **à ‹e.36›;** je n'ai pas **{signé} ma lettre par Nocker.**
+
+## Short letter of 12 November 1735, whole, with a postscript (images 053 right and 054 left)
+
+[053 right] Monsr. **J'envoye aujourd'hui à V.E. un {paquet} par {la} {poste} et ‹b.40›, et une lettre par le {maître} de poste à {Altenötting},** dont Vôtre Excell **{y} {trouvera} la {raison}.** Je suis avec un devouement tres respectueux de Vôtre Excell. Vienne le 12. Novr. 1735.
+[054 left] P. S. **[Biesasque]** m'a aussi dit, **que d'ici** on fera **parler à notre Serme maitre par la France.**
+
+## Postscript of 12 November 1735, a whole letter in length, with a last postscript (images 055 right to 060 left)
+
+[055 right] P. S. **{Je} {suis} fort en {peine} à cause de {ma} {dernière} lettre à V.E. du {neuf} de ce ‹a.8› par Nocker, laquelle j'ay envoyé à la poste par un {homme} {affidé}, qui m'a dit, que l'officier de poste, à qui il a donné**
+[056 left] **{cette} lettre, l'a fort {regardée} et {tournée} {trois} {fois}. Il {faut} que V.E. me donne une autre {adresse} pour ‹u.138› {ou} {plutôt} même {deux}.** Cependant **V.E. {aura} déjà [vu] {si} la dite lettre a été [décachetée],** priant tres humblement Votre Excell
+[056 right] de m'en vouloir donner part. **V.E. {aura} appris par la dite lettre ce que le comte Biesasque m'a dit ‹796› {ayant} après sçu par la {noblesse} et autres {hommes}, que la France a {effectivement} donné à l'Empereur la ‹\*562› en question. J'en parlay {avant-hier} au dit**
+[057 left] **comte, qui m'a dit d'avoir appris après l'arrivée du {dernier} {courrier} de France, que la {paix} en {effet} est faite; que touchant la ‹\*562› et ‹e.23› l'Empereur S.M.I. a fait {répondre} à la France, {comme} je l'ay déjà mandé à V.E. par la {susdite} lettre et par**
+[057 right, sheet 2] **ce que notre Serme maitre [n'a] ‹4004.78› de [prétensions], {à} {présent} qu'on dispose ici {comme} on le {trouve} {à} {propos}, et qu'on {attend} ici là-dessus la {réponse} de la France. Mais les {apparences}: la cour d'ici est déjà assurée**
+[058 left] **que la ‹J.47› donnera à l'Empereur la ‹\*562› en question. Il semble [au] comte Biesasque, que notre Serme maitre auroit bien fait d'avoir {accepté} {Flandre}, qu'on luy a voulu [donner] ici;** on auroit en même tems **{pu} faire notre Serme maitre ‹O.106› de {Lombardie}; que**
+[058 right] **la {Flandre} est entre autre {considérable},** parceque **{si} {celuy} qui y est {maître} fait une {alliance}, peut {être} {secouru} de tout {costé} par ‹819.827›, ce qui donne un grand {avantage}. Il {doute} si l'on voudra faire parler à notre Serme maitre touchant ses droits au**
+[059 left] **{congrès};** pour moi je croi, que **{l'intention} est, qu'on y en parlera,** mais je ne sçais si **notre Serme maitre y voudra {acquiescer}; et ‹282› notre Serme maitre ne {prétend} rien, {à} {présent} on {veut} {ôter} ‹281› qui luy [doit] [revenir].** En meme tems **j'ay dit d'avoir déjà {exposé} aux \*Minister, {pourquoy} notre Serme maitre** ne pouvoit pas **‹1108› {contenter}**
+[059 right, sheet 3] **de {Flandre}.** Outre cela **il m'a dit** qu'il croit, que **notre Serme maitre est bien informé de ces** affaires **par ‹e.41›, qui {l'aura} sçu par {Madame} {Verrua}, à que ‹\*d.19› parle** beaucoup. Il y a déja quelque tems, que **‹e.36›** m'a écrit, **touchant {Flandre},** auquel, j'en mande quelque chose par la postdate ci jointe. Vienne ce 12. Novembr. 1735.
+[060 left] P. S. Le susmentionné **comte** m'a aussi dit, que **la France se sert de ses {alliez} si [long] temps qu'elle en a {besoin}.**

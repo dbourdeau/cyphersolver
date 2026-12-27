@@ -1,0 +1,254 @@
+{
+ "schema_version": 1,
+ "target": "morganmary1586",
+ "title": "Thomas Morgan to Mary Queen of Scots, 21 March 1586 (TNA SP 53/17 nos. 32-33; DECODE R3884, R3886): held-out decode with the known key and a comparison of the cipher against Phelippes's two decipherments",
+ "documents": [
+  {
+   "id": "R3884",
+   "read": "not read",
+   "shelfmark": "TNA SP 53/17 no. 32 (DECODE R3884); fair-copy decipherment SP 53/17 no. 33 (DECODE R3886); key leaf SP 53/22 f. 43 (DECODE R3949)",
+   "date": "21 Mar 1586",
+   "year": 1586,
+   "country": "England",
+   "route": "Paris -> Chartley",
+   "places": {
+    "from": "Paris",
+    "to": "Chartley"
+   },
+   "language": "English",
+   "pages": 14,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "separate folio"
+    ],
+    "source": "Interlinear decipherment above every cipher line of no. 32 and Thomas Phelippes's fair copy, no. 33; printed by Murdin (1759) from the Hatfield copy",
+    "partial": false
+   },
+   "length": {
+    "tokens": 370,
+    "distinct": 33,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription/TRANSCRIPTION_MQSCMP02_v1.0.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE R3884 image P4 (f. 217), 2322x3239 JPEG, enlarged crops",
+    "image_quality": "fair",
+    "corrections": 0,
+    "notes": "One held-out block only: f. 217 cipher lines H1-H5 (370 units, measured with --drop-first). Frozen before decoding. The interlinear decipherment was visible while transcribing. A blind second reader agrees on 706/740 = 95.4%."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Homophonic letter substitution in graphic signs (three signs for a, two for e), word signs for of, with, and, that, not, to, name signs (Howard, the French ambassador), a doubling sign and nulls.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 36,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 3,
+   "max_per_consonant": 1,
+   "per_letter": {
+    "a": 3,
+    "e": 2
+   }
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown",
+   "kinds": [
+    "common words",
+    "names"
+   ],
+   "unread_groups": "unknown"
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "doubled_letters": "a doubling sign (DBL) after the letter; not in the frozen key",
+  "notes": "distinct_symbols counts the rows of key.tsv (28 letter signs, 6 word signs, 2 nulls). Signs seen but not in the frozen key: DBL, the Howard sign, the French-ambassador sign, h-bar, dagger, beta."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "Phelippes's interlinear (no. 32) and fair copy (no. 33), 1586; Murdin (1759) pp. 481-503 from the Hatfield copy; Boyd, CSP Scotland VIII no. 305 (1914). Key leaf SP 53/22 f. 43, named by Tomokiyo (Cryptiana, mary.htm). No published line-by-line comparison found (PRIOR_ART.md).",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "key from archive",
+   "known plaintext"
+  ],
+  "attack": "key from archive",
+  "human_role": "Malcolm McBratney set the task and the rules (freeze before decode, held-out block, blind second reader, 5,000-shuffle controls at two seeds, prior art first). AI agents transcribed, built the key, decoded, scored and compared; no person checked a sign against the image.",
+  "tools": [
+   "scripts/decode_once.py",
+   "scripts/controls.py (key-shuffle and ciphertext-shuffle controls)",
+   "scripts/compare_blind.py (difflib)",
+   "stamps/stamp.sh (RFC 3161 x4 + OpenTimestamps)"
+  ],
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "access",
+   "what": "DECODE R3884 (no. 32), R3886 (no. 33) and R3949 (key leaf) images viewed; folio map made: both records are out of folio order; the test block in the fair copy is f. 393 (R3886 P22).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "crib",
+   "technique": [
+    "key matching",
+    "plaintext matching"
+   ],
+   "what": "Key leaf SP 53/22 f. 43 read by eye; values checked and filled from f. 213 cipher lines 1-3 against their interlinear. 36 rows. Frozen and stamped 2026-12-25T03:40:15Z.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "f. 217 cipher lines H1-H5 transcribed in the key's labels (370 units) with the decoder; frozen and stamped 2026-12-25T03:43:44Z. The interlinear was visible.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "prediction",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Frozen key applied once to H1-H5 against the interlinear on the same lines (reference frozen 03:44:22Z): S 316, E 29, N 17 = 316/362 = 87.3%; nulls 8.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "5,000 key shuffles at seeds 20261112 and 7: 0 at or above the real score 0.8235 (best 0.2929 and 0.2979). 5,000 ciphertext shuffles with the real key at both seeds: 0 (best 0.3354 and 0.3129).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Cipher compared line by line with the interlinear and with the fair copy f. 393: two omissions in the fair copy (\"alredy\"; the majesty sign before \"frendes\"), three editorial differences, no sense change in the interlinear.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Pollen 1922, Hicks 1964 (search-inside), Boyd VIII no. 305, Murdin 1759, Cecil Papers III no. 260, Tomokiyo, Zenodo, GitHub: the letter is printed and calendared; neither printed text has the two words; no published comparison.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Blind second transcription of f. 217 by an isolated agent (frozen 04:08:13Z): agreement 706/740 = 95.4%; frozen key on the blind text 311/362 = 85.9%.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Independent outside literature search by a separate Claude account run blind to this project (stamped 04:52:35Z): no published comparison, no note of the omissions; Boyd viii and Hicks 1964 unread there.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Filing-day re-check: Zenodo API with positive control, Cyphersolver issues, PRs and code, upstream targets/: nothing on this letter beyond our own deposits.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "The key leaf SP 53/22 f. 43 survives (named by Tomokiyo); its values were read by eye and checked on f. 213 lines 1-3 against their interlinear, then applied once to the held-out f. 217 block.",
+  "key_evidence": "Held-out f. 217 H1-H5: 316 of 362 units (87.3%) with the frozen key; 0 of 5,000 key shuffles and 0 of 5,000 ciphertext shuffles at seeds 20261112 and 7; blind transcription 311 of 362 (85.9%).",
+  "contribution": [
+   "transcription",
+   "catalogue correction"
+  ],
+  "fraction_read": "unknown",
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "pass",
+   "tokens": 370,
+   "notes": "Contributor's own protocol (scripts/controls.py), not docs/_validate.py, which was not run. Real difflib ratio 0.8235 against key-shuffle best 0.2929 and 0.2979 and ciphertext-shuffle best 0.3354 and 0.3129 (5,000 each)."
+  },
+  "verification": [
+   "contemporary decipherment",
+   "matched control",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Thomas Phelippes's interlinear (SP 53/17 no. 32) and fair copy (no. 33), 1586; key leaf SP 53/22 f. 43",
+    "date": "1586"
+   },
+   {
+    "who": "mcbratney",
+    "role": "solution",
+    "note": "held-out decode with the known key, controls, blind second transcription and line-by-line comparison; work by Claude agents",
+    "date": "2026-12-25"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "D2: whether the gloss 'ma[jes]ties' on f. 217 H5 is struck",
+    "blocker": "workable",
+    "detail": "a person's eye on the image"
+   },
+   {
+    "item": "signs not in the frozen key (DBL, Howard, French ambassador, h-bar, dagger, beta) and the f/k split of DL",
+    "blocker": "workable",
+    "detail": "key v1.1 frozen before a new block"
+   },
+   {
+    "item": "the rest of the letter and the Arundel instructions (R3885)",
+    "blocker": "workable",
+    "detail": "untranscribed"
+   },
+   {
+    "item": "Hatfield copy CP 164/30-40",
+    "blocker": "needs-physical-access"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "R3884",
+    "label": "Morgan to Mary, 21 Mar 1586, f. 217 cipher lines H1-H5 (held-out block)",
+    "transcription": "transcription/TRANSCRIPTION_MQSCMP02_v1.0.txt",
+    "decryption": "decryption.txt",
+    "contemporary": "reference/DECIPHER_REF_MQSCMP02_v1.0.txt",
+    "language": "en",
+    "state": "decoded, not read",
+    "summary": "Morgan tells Mary he has written to Lord Henry Howard, who is held in Sir Nicholas Bacon's house, to watch her service; he has given Howard some address to make himself known to the French ambassador and offered to strengthen it through her friends abroad until she can do it herself."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "Filing package FILE-MQS-MORGAN v1.0, 25 Dec 2026. The text is known from the period decipherments; this folder adds the measured decode, controls, blind reading and comparison. Zenodo: https://doi.org/10.5281/zenodo.25620910."
+ }
+}

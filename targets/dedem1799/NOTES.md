@@ -106,6 +106,16 @@ Ministry decipherment on the leaf beneath it, so these are already solved in the
   PREREG-347b pass says it is this five-series code extended. That line in toulon1803 was corrected at review (9 Dec 2026).
 - Lead 7051 closed as read (contemporary decipherments) at review.
 
+## 6. The other direction: The Hague to Van Dedem, 1798-1802 (`hague1798/`, minimumnz, issue #4109)
+
+minimumnz (with Claude, 26 Dec 2026) found five items in this code in the legation's own archive, NL-HaNA 1.02.20
+**inv. 885**: letters of 23 Oct 1798, 18 June 1799, 5 Nov 1799 and 28 Oct 1800, and a State Council resolution of 6 Dec
+1802, 1,298 groups in all. Three have the meaning written under the groups by the recipient's clerk. The two others have none, but the
+ministry's plain drafts of both survive (2.01.08 inv. 119 scan 0090; inv. 52 scans 0320-0322). So all five are read
+from existing decipherments. Groups, values, Dutch texts and translations are in `hague1798/`, with what the review
+checked. 277 of the 469 codes seen there are not in `key_constantinople_1799.tsv`; they stay in `hague1798/values_885.tsv`
+with their source, and the main table is unchanged. The letter of 28 Oct 1800 answers No. 32 (`D7_N32`).
+
 ## Transcription doubts
 - `124~` (`R1895` `Duplicaat` P1 L2 group 12, group 24) - read: `124~`; checked: image, decode, transcription; thickened wave `~` on `Duplicaat` (`scan 0651` right), confirmed as clean `124~` (`= der`) on `Prima` P1 L3 group 1 (`scan 0642` right) and in `D3@20`, `D6@43`
 - `658~` (`R1895` `Duplicaat` P1 L3 group 11, group 36) - read: `658~`; checked: image, decode, transcription; thickened wave `~` over an initial stroke on `Duplicaat`, confirmed as clean `658~` (`= -ing` of `aanvoering`) on `Prima` P1 L4 group 2 and `11x` across the corpus

@@ -47,6 +47,19 @@ Brice Dudout answered a blind shape sheet on 16 Dec 2026 (issue #2532): 23 doubt
 - 0220 #1 (蘋, read 犬), #11 (巳, read 已), 0246 #7 (苐, read 英), 0224 #20 (梡, not construed), 0224 #12 (8500, no character, [?]): the sheet confirms the letters as transcribed, so the codes give characters the reading emends or cannot use. A confirmed letter confirms a slip in the source, not the reading: all stay holes (the contributor counted 0220 19/19, 0224 25/25, 0246 7/7). Count unchanged: 237 of 263.
 - 0255 #14: `gehu` legible (縢); 處 is a restoration by sense; hole kept. 0255 #5 set aside (crop).
 
+## Blind re-read of 0211, 0233b and 0243 (26 December 2026)
+
+Two AI readers (Claude Opus and Claude Sonnet) copied the cipher blocks from crops of the JACAR scans (400 dpi), with no key, no earlier copy and no sight of each other. A third AI agent, with neither images nor letters, said for each doubtful character whether it reads as it stands. The criterion was hashed before the pages were opened (SHA-256 `acff590913cd2825189296a77543ae5ce8d1b46bcfff4e1485242a0ab2c0d56e`, not published beforehand): a doubtful code becomes sure only if both readers give the same four letters with no doubt and the judge accepts the character. The readers are models of one family, so their errors may be correlated.
+
+| code | before | now | why |
+|---|---|---|---|
+| 0233b #22 | tehu 覆, doubtful | sure | both readers tehu; judge yes (borderline: the word before it stays unread) |
+| 0243 #11 | tagu 丐, doubtful | sure | both readers tagu; judge yes (borderline) |
+| 0233b #23 | muko 山, sure | nuko 巴, doubtful | both readers nuko; an enlargement shows two humps, not three. 山 stays as the reading, now marked |
+| 0243 #18 | qiga 珀, doubtful | giga 殄, doubtful | both readers giga; judge no |
+
+0211 is unchanged: the readers do not agree without doubt on #19 and #22, and #20 京 only reads once 柬 is taken for 東. All other codes marked sure in these three telegrams were copied with the same letters by at least one reader (three of them, gupi, nujo and qugo, only with a doubt mark; they are left as they were). Count: **238 of 263 codes sure (90.5%)**; 0233b 16/23, 0243 27/32; the class stays read in part. The crops are not included.
+
 ## Remaining gaps
 - Issue #2186: five proposed upgrades held as douteux until a second reader has checked the scans (the target would stay under 95%) - blocker: workable
 

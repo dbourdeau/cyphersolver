@@ -225,3 +225,58 @@ For the owner of the key: 1452 has the value "hvadtry". Its only gloss (train_17
 - 00246: 1802 in bi[spri]nga (246R L18) - blocker: open-codes; value from context only.
 - 00378: 1452 in [try]gghet (L11) - blocker: open-codes; the key has "hvadtry"; its only gloss (train_1742_E.tsv, 555R_08, "hvad trygghet") fits "try" alone.
 - 00378: 1565 "[serali]" (L13) - blocker: open-codes; one gloss only; "the best and surest seraglio" is odd Swedish and may hide another word.
+
+## Added 25 December 2026: 11 more bare images (agp1p7)
+
+Transcribed, read and translated by agp1p7 with AI agents, with the key of this folder unchanged. Each PR came as a folder of its own; they are filed here because the code is the same. A word counts as read only if the key gives all of it and it is a word. The headline count of this folder does not include them.
+
+| Image | Date (as given) | Cipher words read | State | Folder | PR |
+|---|---|---|---|---|---|
+| R0003637_00199 | 1742-04-19 | 116 of 132 (87.9%) | read in part | `addendum_2026-12-25_R0003637_00199/` | #3802 |
+| R0003637_00200 | 1742-04-19 | 132 of 140 (94.3%) | read in part | `addendum_2026-12-25_R0003637_00200/` | #3808 |
+| R0003637_00247 | 1742-05-21 | 83 of 93 (89.2%) | read in part | `addendum_2026-12-25_R0003637_00247/` | #3807 |
+| R0003637_00201 | 1742-04-19 | 98 of 105 (93.3%) | read in part | `addendum_2026-12-25_R0003637_00201-00249/` | #3896 |
+| R0003637_00202 | 1742-04-19 | 40 of 44 (90.9%) | read in part | `addendum_2026-12-25_R0003637_00201-00249/` | #3896 |
+| R0003637_00248 | 1742-05-21 | 95 of 104 (91.3%) | read in part | `addendum_2026-12-25_R0003637_00201-00249/` | #3896 |
+| R0003637_00249 | 1742-05-21 | 17 of 18 (94.4%) | read (short-text floor) | `addendum_2026-12-25_R0003637_00201-00249/` | #3896 |
+| R0003637_00188 | 1742-06-29 | 32 of 34 (94.1%) | read (short-text floor) | `addendum_2026-12-25_R0003637_00188-00373/` | #3911 |
+| R0003637_00371 | 1742-07-21 | 135 of 141 (95.7%) | read | `addendum_2026-12-25_R0003637_00188-00373/` | #3911 |
+| R0003637_00372 | 1742-07-21 | 111 of 120 (92.5%) | read in part | `addendum_2026-12-25_R0003637_00188-00373/` | #3911 |
+| R0003637_00373 | 1742-07-21 | 76 of 84 (90.5%) | read in part | `addendum_2026-12-25_R0003637_00188-00373/` | #3911 |
+
+The signs were not compared with the scans in the review: the Riksarkivet image server answered 503. Team CIARA (Claude Opus 5.5, no person; issue #4129, 26 Dec 2026) then copied the first 40 groups of image 00371 and the first 40 of 00372 from the scans before opening this folder: 79 of 80 agree. At 372L03, group 14, that copy has 1508 with 1502 as second reading; on a second look 1502 stands. No other group was compared. The transcription doubts are in the NOTES of each addendum.
+
+### Remaining gaps on the images added on 25 December
+
+- R0003637_00199: 16 word(s) with an open code or not read as the key gives them - blocker: open-codes; See `addendum_2026-12-25_R0003637_00199/NOTES.md`.
+- R0003637_00200: 8 word(s) with an open code or not read as the key gives them - blocker: open-codes; 5 bracketed words and the three words of 'et dehl timat', which the contributor marks as conjecture and which give no sense. See `addendum_2026-12-25_R0003637_00200/NOTES.md`.
+- R0003637_00247: 10 word(s) with an open code or not read as the key gives them - blocker: open-codes; See `addendum_2026-12-25_R0003637_00247/NOTES.md`.
+- R0003637_00201: 7 word(s) with an open code or not read as the key gives them - blocker: open-codes; 3 bracketed words and bode, ngerska, ngern, dessengf, which are not words as the key gives them. See `addendum_2026-12-25_R0003637_00201-00249/NOTES.md`.
+- R0003637_00202: 4 word(s) with an open code or not read as the key gives them - blocker: open-codes; 1 bracketed word and apyiera, mier, obl, which are not words as the key gives them. See `addendum_2026-12-25_R0003637_00201-00249/NOTES.md`.
+- R0003637_00248: 9 word(s) with an open code or not read as the key gives them - blocker: open-codes; 5 bracketed words and audiencenrna, ngerska, ngerns and 'n' (in 'den sida n'), which are not words as the key gives them. Three digits of this page were changed with the key in view (contributor's NOTES). See `addendum_2026-12-25_R0003637_00201-00249/NOTES.md`.
+- R0003637_00249: 1 word(s) with an open code or not read as the key gives them - blocker: open-codes; igvisera is not a word as the key gives it. Short-text floor used. See `addendum_2026-12-25_R0003637_00201-00249/NOTES.md`.
+- R0003637_00188: 2 word(s) with an open code or not read as the key gives them - blocker: open-codes; Short-text floor used. See `addendum_2026-12-25_R0003637_00188-00373/NOTES.md`.
+- R0003637_00371: 6 word(s) with an open code or not read as the key gives them - blocker: open-codes; See `addendum_2026-12-25_R0003637_00188-00373/NOTES.md`.
+- R0003637_00372: 9 word(s) with an open code or not read as the key gives them - blocker: open-codes; See `addendum_2026-12-25_R0003637_00188-00373/NOTES.md`.
+- R0003637_00373: 8 word(s) with an open code or not read as the key gives them - blocker: open-codes; 5 bracketed words and sor, entretipareraden, redeclareratsig, which are not words as the key gives them. See `addendum_2026-12-25_R0003637_00188-00373/NOTES.md`.
+
+## Added spreads of vol. I/9/28, R0003637, Despatch no. 9 (catalogue 2244, F.-Y. Wang / agp1p7, 25 Dec 2026)
+
+Four bare (unglossed) spreads of Edvard Carlson's Constantinople Despatch no. 9 (`Doublette`, `10/21 May 1742`, preceding `00246`), read with `key.tsv` of this folder unchanged (`uppla`, PR #1428). Files live in `addendum_2026-12-25_R0003637_00231-00244/`.
+
+| image | date | groups | words read | state | what it says |
+|---|---|---|---|---|---|
+| 00231 | 10/21 May 1742, despatch no. 9 | 183 | 83 of 86 (96.5 %) | read | The Khan presses the Porte to honor the Swedish alliance; the Grand Vizier pleads the Persian crisis; when alone with the Sultan, the Khan warns against the Vizier's conduct, leading to the Vizier's sudden deposition, exile to Rhodes, and the recall of Ali Pasha; Carlson compliments the Kaymakam and asks him to safeguard Swedish interests. |
+| 00236 | 10/21 May 1742, despatch no. 9 | 224 | 106 of 113 (93.8 %) | read in part | The Khan refuses to strip his own lands to watch Shah Nadir, distrusts Russia, and promises to create occasions for a Porte-Russia rupture; Carlson takes leave of the Khan (receiving a horse); Ali Pasha enters Constantinople and tells Carlson's dragoman that the Swedish friendship is his own handiwork. |
+| 00240 | 10/21 May 1742, despatch no. 9 | 292 | 129 of 142 (90.8 %) | read in part | Carlson informs the French Ambassador of Kalmyk/Cossack orders for Finland; the Ambassador's first audience with Ali Pasha is cut short by the Reis Effendi as purely congratulatory; Carlson reassures him this is rather a good than a bad sign of the Vizier's secrecy, and sounds out his friends before his own audience on the 5th. |
+| 00244 | 10/21 May 1742, despatch no. 9 | 85 | 28 of 33 (84.8 %) | read in part | Assessment of Shah Nadir's designs and Ali Pasha's cautious handling of the Persian frontier, counter-ordering European troops and relying on Asiatic forces while Shah Nadir pushes into Dagestan toward the Black Sea. |
+
+Every word containing brackets counts as not read. All 20 places where the initial reading departed from literal key output were re-checked against the 3000 px scans (`addendum_2026-12-25_R0003637_00231-00244/NOTES.md` lists the 7 scan/segmentation fixes and the 12 places where the scan confirms the digits and the literal key output is kept in brackets with explicit guesses). Replay reproduces: `python3 docs/_replay.py hopken1740_code3/addendum_2026-12-25_R0003637_00231-00244 --check` (`0.0%` unmarked, `768/768` mapped units exact). Control (`control.py`, 5,000 trials against `lang/lexicons/sv.json.gz`, `seed=17420521`): `z = +3.972`, `0/5,000` exceedances (`p = 0.0002`). `outcome.fraction_read` of this target is left unchanged.
+
+For the owner of the key: `2250` has single-gloss value `baschare` in `key.tsv`; on `244L05` (`[1164: ?]li [baschare] anser`) it fits `bascha` alone. `key.tsv` is not changed.
+
+The signs were not compared with the scans in the review of #3921: the Riksarkivet image server answered 503. The scan checks named here are the contributor's.
+
+### Remaining gaps on these four images
+
+- R0003637_00231, 00236, 00240, 00244: 3, 7, 13 and 5 words with an open code or not read as the key gives them - blocker: open-codes; See `addendum_2026-12-25_R0003637_00231-00244/NOTES.md`.

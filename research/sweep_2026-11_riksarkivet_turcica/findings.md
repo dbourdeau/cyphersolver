@@ -41,7 +41,7 @@ Sheets: 24 images sampled evenly per volume, 300 px; suspects re-fetched at 900 
 | Polonica I/12/62 Dörffler 1673-79 | R0003615 | 1065 | sheet; 888, 932 at 900 px | no cipher seen (German) |
 | Polonica I/6/24 Lübeck commissioners, papers 1651-53 | R0003207 | 135 | sheet | no cipher seen |
 | Polonica I/20/105 Wachschlager 1696 | R0003639 | 334 | sheet | no cipher seen |
-| Polonica I/21/107 resident von Storren 1697 | R0003658 | 156 | sheet | no cipher seen |
+| Polonica I/21/107 resident von Storren 1697 | R0003658 | 156 | sheet | cipher on images 30-31, 37, 51, 83, 101-102 and 132, missed in this pass (Viktor Kvant, PR #3080): targets/dorffler1682/storren1697 |
 | Polonica I/22/108 Wachschlager 1698 | R0003742 | 447 | sheet | no cipher seen |
 | Polonica III/8/326 letters from Polish kings (Stanisław I, Queen Catherine) 1700s | 40008936 | 889 | sheet | no cipher seen (French autographs) |
 | Polonica III/9/328 A Polish embassies' memorials and notes 1555-1791 | 40006085 | 722 | sheet | no cipher seen |

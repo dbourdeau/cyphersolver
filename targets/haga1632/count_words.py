@@ -1,12 +1,30 @@
 """python count_words.py [--check]: strict count of the cipher words, letter by letter -> COUNTS.json.
 alignment.tsv gives every word with its signs. The script checks that the signs are those of the transcriptions in order, that the words are
 those of the readings in order, and that every word without a bracket is exactly what key.tsv gives, from signs that carry no doubt mark.
+The one exception: a doubtful sign of no. 350 or 351 that the duplicate copy has clear (column why), checked here.
 A word with a bracket is a hole. One name code is one word. Signatures are left out."""
 import collections, json, re, sys
 import replay
 fold = lambda s: re.sub(r'[^a-z]', '', s.lower()).replace('v', 'u').replace('j', 'i')
 rows = [r.split('\t') for r in (replay.HERE / 'alignment.tsv').read_text(encoding='utf-8').splitlines()[1:]]
 K = {r[0]: r for r in replay.rows()}
+DUP = 'doubtful sign, confirmed by '
+
+
+def confirmed(sg, why):
+    """a doubtful sign of no. 350 or 351 counts when the other copy has, at the place named, the same number without a doubt mark
+    and every sign of the word gives the same value by the key"""
+    if not why.startswith(DUP):
+        return False
+    doc, line = why[len(DUP):].split()
+    for o in rows:
+        t = o[2].split()
+        if (o[0], o[1]) == (doc, line) and '[' not in o[4] and len(t) == len(sg) and all(
+                K[replay.bare(x)][1] == K[replay.bare(y)][1] and (not x.endswith('?') or replay.bare(x) == y) for x, y in zip(sg, t)):
+            return True
+    return False
+
+
 OWN = {'350': {'343', '436'}, '351': {'343', '436'}, '352': {'432', '382', '845', '87'}}  # known only from the decipherment of the same letter
 C = collections.OrderedDict(); H = {}
 for d in replay.DOCS:
@@ -20,7 +38,7 @@ for d in replay.DOCS:
     for _, line, sg, got, w, counted, why in R:
         sg = sg.split()
         if '[' not in w:
-            assert not any(x.endswith('?') for x in sg if K[replay.bare(x)][1] != '-'), (d, line, w)
+            assert confirmed(sg, why) or not any(x.endswith('?') for x in sg if K[replay.bare(x)][1] != '-'), (d, line, w)
             b = [replay.bare(x) for x in sg if K[replay.bare(x)][1] != '-']; v = ''.join(K[x][1] for x in b)
             assert w == v or w in K[b[0]][2].split('|') or fold(w) == v, (d, line, w, v)
         if counted != 'yes': continue

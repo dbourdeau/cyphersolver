@@ -1,5 +1,5 @@
 """What stands in the print at the two slash signs, on all eight pages, with the EXISTING transcription and key
-(../pp191_198_transcription.txt, ../key_bazin1573.tsv; unchanged). The slashes take no part in the alignment.
+(kept since 25 Dec 2026 in ../main_files_before_2026-12-25/; unchanged). The slashes take no part in the alignment.
 A slash is counted when the letter sign before it and the one after it both agree with the print; the printed letters
 between those two are then the letters of the slash ('-' = none). Control: neighbouring letter signs without a slash.
 Run: python -I -B slash_test.py"""
@@ -10,12 +10,12 @@ T = pathlib.Path(__file__).resolve().parent.parent
 def norm(s):
     s = unicodedata.normalize('NFD', s.lower().replace('œ', 'oe'))
     return re.sub('[^a-z]', '', s.replace('j', 'i').replace('v', 'u'))
-KEY = {l.split('\t')[0]: l.split('\t')[1] for l in (T / 'key_bazin1573.tsv').read_text(encoding='utf-8').splitlines() if l.startswith('G')}
+KEY = {l.split('\t')[0]: l.split('\t')[1] for l in (T / 'main_files_before_2026-12-25/key_bazin1573.tsv').read_text(encoding='utf-8').splitlines() if l.startswith('G')}
 P = ''.join(norm(re.sub(r'\((Miendzyrzec|Sroda|Königsberg)\)', '', l)) for l in
             (T / 'print_check/noailles1867_print.txt').read_text(encoding='utf-8').splitlines() if l[:1] not in '#[')
 Pn = np.array([ord(c) for c in P]); m = len(P); J = np.arange(m + 1)
 pages = collections.defaultdict(list)
-for l in (T / 'pp191_198_transcription.txt').read_text(encoding='utf-8').splitlines():
+for l in (T / 'main_files_before_2026-12-25/pp191_198_transcription.txt').read_text(encoding='utf-8').splitlines():
     a = re.match(r'(p\d+)(\.\w+) (.*)', l)
     if a: pages[a[1]] += [(a[1], t) for t in re.findall(r'\{[^}]*\}|<[^>]*>|G\d\d|\?', a[3])]
 seq = [x for p in ('p191', 'p192', 'p195', 'p196', 'p193', 'p194', 'p197', 'p198') for x in pages[p]]

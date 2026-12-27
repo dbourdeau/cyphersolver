@@ -1,0 +1,21 @@
+# Second pass, announced test (second_pass/PROTOCOL2.md, frozen/test_short.py unchanged), copies A2 and B2 of 25 December 2026 from larger captures
+copy_A2_no74 key_batz.tsv: groups 495, in table 100% (codes 88 of 88); triples 255, score -2.681, best control -4.102, controls at or above 0 of 10000: PASS
+copy_A2_no74 key_ligny_517.tsv: groups 495, in table 84% (codes 19 of 88); triples 106, score -6.271, best control -3.355, controls at or above 9207 of 10000: FAIL
+copy_A2_no74 key_abel.tsv: groups 495, in table 62% (codes 2 of 88); triples 6, score -4.138, best control -1.453, controls at or above 3686 of 10000: FAIL
+copy_A2_batz1802 key_batz.tsv: groups 185, in table 100% (codes 94 of 94); triples 47, score -2.769, best control -3.693, controls at or above 0 of 10000: PASS
+copy_A2_batz1802 key_ligny_517.tsv: groups 185, in table 58% (codes 19 of 94); triples 22, score -3.194, best control -2.572, controls at or above 59 of 10000: FAIL
+copy_A2_batz1802 key_abel.tsv: groups 185, in table 36% (codes 4 of 94); triples 1, score -2.160, best control -0.085, controls at or above 1896 of 10000: FAIL
+copy_B2_no74 key_batz.tsv: groups 496, in table 100% (codes 91 of 91); triples 257, score -2.674, best control -4.101, controls at or above 0 of 10000: PASS
+copy_B2_no74 key_ligny_517.tsv: groups 496, in table 83% (codes 16 of 91); triples 106, score -6.373, best control -3.385, controls at or above 9335 of 10000: FAIL
+copy_B2_no74 key_abel.tsv: groups 496, in table 61% (codes 2 of 91); triples 6, score -4.138, best control -1.453, controls at or above 3686 of 10000: FAIL
+copy_B2_batz1802 key_batz.tsv: groups 185, in table 100% (codes 94 of 94); triples 47, score -2.769, best control -3.693, controls at or above 0 of 10000: PASS
+copy_B2_batz1802 key_ligny_517.tsv: groups 185, in table 58% (codes 19 of 94); triples 22, score -3.194, best control -2.572, controls at or above 59 of 10000: FAIL
+copy_B2_batz1802 key_abel.tsv: groups 185, in table 36% (codes 4 of 94); triples 1, score -2.160, best control -0.085, controls at or above 1896 of 10000: FAIL
+# Agreement of A2 and B2: No 74 486 groups in order (A2 495, B2 496); No 5 to Batz 183 (185, 185)
+# Control of the tables on No 68 and its clear (second_pass/check68.py)
+batz
+groups 2120, in table 2115; letters decoded 2939; share in common blocks 0.924; controls mean 0.031, best 0.050: PASS
+ligny_517
+groups 2120, in table 1828; letters decoded 1184; share in common blocks 0.035; controls mean 0.032, best 0.064: FAIL
+abel
+groups 2120, in table 1211; letters decoded 402; share in common blocks 0.032; controls mean 0.029, best 0.084: FAIL

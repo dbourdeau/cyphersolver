@@ -1,0 +1,12 @@
+Checks made by the contributor for this folder, 25 Dec 2026. The readings were known before the check.
+Model: Spanish letter sequences of order 4 from Don Quijote (Project Gutenberg #2000), no spaces, k and w folded (log score per letter; lm.js of the Zenodo record). Each run in cipher is scored by itself. A key is the starting letters of the four rows 1-26, 27-52, 53-78 and 79-100.
+
+1. Key from one telegram. All 26^4 keys were tried on t5 alone (335 letter sequences). Best: L, T, R, L, score -1.979.
+2. The other five telegrams (1205 sequences) with that key, nothing changed: -2.340.
+3. All six (1540 sequences) with L, T, R, L: -2.262. Best of 2000 keys with random starting letters: -5.048. Best of 2000 keys with the 100 values shuffled: -7.147.
+4. Fourth row, the other three fixed: L -2.262, P -2.985, B -3.055, H -3.103.
+5. Second reading. Another agent read the sheets from the scans alone, without the transcription, the key or the reading. Three groups differ: t1 run 15 group 14 (75 for 76), t2 run 2 group 42 (03 for 02), t3 run 1 group 27 (03 for 08). All three are typed over or torn.
+
+Figures 1 to 4 come from key_test.py in this folder:
+  python key_test.py quijote.txt
+The text of Don Quijote is Project Gutenberg #2000; the same file is in the Zenodo record. The random keys use a fixed seed.

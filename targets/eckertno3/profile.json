@@ -1,0 +1,259 @@
+{
+ "schema_version": 1,
+ "target": "eckertno3",
+ "title": "War Department telegrams in Cipher No. 3, December 1864 to April 1865 (Eckert Papers, mssEC 18 and 19)",
+ "documents": [
+  {
+   "id": "eckertno3-unprinted",
+   "read": "read in part",
+   "shelfmark": "Huntington Library, Thomas T. Eckert Papers: mssEC 18 items 9926, 9940, 9945, 9950, 9952, 9956, 9957; mssEC 19 items 9175, 9177, 9178, 9179",
+   "date": "1864-12-31 to 1865-02-09",
+   "year": 1865,
+   "country": "United States",
+   "route": "War Department, Washington -> City Point and Annapolis",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None found by the contributor; see NOTES.md, Prior art"
+   },
+   "length": {
+    "tokens": 342,
+    "distinct": 188,
+    "unit": "code groups",
+    "measured": true,
+    "file": "work/ledger_unprinted.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "Decoding the Civil War volunteers (Huntington Library), text of the page records",
+    "image_quality": "good",
+    "notes": "Tokens are the code words found by decode.py, with the unread ones (work/counts.tsv). The maintainers compared mssEC 18 p. 284 (item 9950) and two telegrams of mssEC 19 p. 281 (item 9175) with the images: they agree."
+   }
+  },
+  {
+   "id": "eckertno3-printed",
+   "read": "read",
+   "shelfmark": "Huntington Library, Thomas T. Eckert Papers: mssEC 18 items 9922, 9923, 9924, 9930, 9932, 9933, 9934, 9936, 9938, 9939, 9941, 9943, 9944, 9949, 9950, 9951, 9953, 9954, 9956, 9957, 9958, 9959, 9961, 9962, 9963, 9965, 9966, 9967, 9969, 9970, 9971, 9972, 9973, 9974, 9975, 9997; mssEC 19 items 9144, 9145, 9146, 9147, 9148, 9149, 9150, 9152, 9154, 9158, 9159, 9160, 9162, 9163, 9164, 9166, 9168, 9169, 9174, 9175, 9176, 9177, 9178, 9179, 9180, 9182, 9183, 9184, 9187, 9189, 9190, 9191, 9192, 9193, 9194, 9196, 9197, 9198, 9199",
+   "date": "1864-12-26 to 1865-04-19",
+   "year": 1864,
+   "country": "United States",
+   "route": "War Department, Washington -> City Point, Annapolis and Fort Monroe",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Official Records of the Union and Confederate Armies, series I, vols. 42, 44-49; Official Records of the Navies, series I, vols. 11 and 12; The Papers of Ulysses S. Grant, vol. 14, p. 486 (work/telegram_list.tsv)"
+   },
+   "length": {
+    "tokens": 2817,
+    "distinct": 870,
+    "unit": "code groups",
+    "measured": true,
+    "file": "work/ledger_printed.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "Decoding the Civil War volunteers (Huntington Library), text of the page records",
+    "image_quality": "good",
+    "notes": "Tokens are the code words found by decode.py, with the unread ones (work/counts.tsv). The maintainers compared mssEC 18 p. 284 (item 9950) and two telegrams of mssEC 19 p. 281 (item 9175) with the images: they agree."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Union telegraph code (Cipher No. 3): code words for names, places, times, numbers, punctuation and common words, several to a meaning; the rest of each telegram is in clear. The words of the ledger are in reading order; the route transposition used on the wire is not in it.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 894,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown",
+   "kinds": [
+    "names",
+    "places",
+    "titles",
+    "common words",
+    "phrases"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "not applicable",
+  "word_division": "kept",
+  "notes": "The code book itself is not known to survive. work/key.tsv holds 768 code words. Idle words stand after the signature."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "95 of the 106 are printed in clear. Undeciphered.ca (prabal-rje/undeciphered-canada, issue 2) had read about 17 words of No. 3.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "transcription",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "minimumnz sent the work. No human expert has checked it, as the issue says.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude, version not stated, for minimumnz",
+   "Claude Opus 5.6 (claude-opus-5-6): the maintainers' review and filing"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Telegrams headed No 3 were matched with their copies in the Official Records and each code word lined up with the printed word.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "A key of 357 words made from mssEC 18 was fixed and tried on mssEC 19: 249 of 318 code words right (78 %); 200 shuffled keys, best 4.4 %. The contributor's figures; the key was not posted beforehand and the maintainers did not run the test.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "plaintext matching",
+    "contextual inference"
+   ],
+   "what": "Key extended to 768 words from both ledgers; 106 telegrams read, 11 of them without a printed copy.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Maintainers: every ledger word looked up again by script; readings compared with the look-up; two pages compared with the images. Counted on code words alone, 3106 of 3159 are given by the key.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Each code word was lined up with the printed copies of 95 of the telegrams; a few values come from the sense.",
+  "key_evidence": "A key made from one ledger gave 78 % of the code words of the other (contributor's test). The hour and date words agree with the headings in clear. The order to Meagher (N025) also went in Cipher No. 1, whose book survives; the contributor found the 21 meanings compared in agreement.",
+  "contribution": [
+   "key recovered"
+  ],
+  "fraction_read": 0.983,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "work/counts.tsv: code words given by the key, of all code words (3106 of 3159); the 11 telegrams without a printed copy 310 of 342",
+  "fraction_read_unit": "words",
+  "verification": [
+   "independent clear copy",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "not applicable",
+   "notes": "A code with values taken from printed copies; the character test does not apply."
+  },
+  "gaps": [
+   {
+    "item": "The unread words of the 11 telegrams without a printed copy: jargon, Watkins (N006), Nabot (N018), muss (N027), distress (N030), Alfred, giles, harewal, insanitys, send lithographs and mahomet (N033), regents influence milliner, barter (N081), Storm (N083), oblige, Glocis (N085)",
+    "blocker": "no-key-material",
+    "detail": "The No. 3 code book is not known to survive, and these words do not occur in a telegram with a printed copy that settles them."
+   },
+   {
+    "item": "Words read from the sense only (17), among them Blodgett, established, will you, Rucker (Punish)",
+    "blocker": "no-key-material",
+    "detail": "Counted as holes. No printed copy settles them."
+   },
+   {
+    "item": "Unread words in telegrams that have a printed copy (16), such as Henry, Owens, Susy, Wisdom, fold",
+    "blocker": "no-key-material",
+    "detail": "Mostly hour, date or address words that the print leaves out."
+   }
+  ],
+  "key_file": "work/key.tsv",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "minimumnz",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "minimumnz with Claude: matching with the printed copies, key, tests and readings (issue #4048)"
+   },
+   {
+    "who": "decodingcivilwar",
+    "role": "transcription",
+    "note": "Volunteer transcription of the ledgers"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "eckertno3-unprinted",
+    "label": "11 telegrams not found in print, 1864-12-31 to 1865-02-09",
+    "transcription": "work/ledger_unprinted.txt",
+    "decryption": "work/decoded_unprinted.txt",
+    "reading": "reading/unprinted.md",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.906,
+    "cipher_words": 342,
+    "holes": 32,
+    "floor_used": false,
+    "summary": "Meigs, Rucker, Fox and Halleck on moving the Twenty-third Corps and Meagher's division by sea from Annapolis and Alexandria, on steamers and coal, and on the frigate Susquehanna kept for Grant at Hampton Roads.",
+    "note": "Counts code words only. N023 is whole; N027 is the weakest (6 of 10).",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4048 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "All 11 read against the look-up. They make plain, connected orders; the holes are marked. N018 fits the telegrams of the same day between Grant and Fox in print. N023 and N079 were compared with the page images and agree."
+    }
+   },
+   {
+    "doc": "eckertno3-printed",
+    "label": "95 telegrams with a copy in print, 1864-12-26 to 1865-04-19",
+    "transcription": "work/ledger_printed.txt",
+    "decryption": "work/decoded_printed.txt",
+    "reading": "reading/printed.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.993,
+    "cipher_words": 2817,
+    "holes": 21,
+    "floor_used": false,
+    "summary": "Stanton, Lincoln, Halleck, Dana, Fox and Meigs to Grant at City Point: Fort Fisher, Schofield's corps, the peace commissioners, trade with the enemy, and the order of 3 March 1865 to hold no political talks with Lee.",
+    "note": "Counts code words only. The printed copies gave the key, so these texts were known in clear.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4048 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "All readings read through; coherent English. The comparison with the printed volumes is the contributor's and was not repeated. N021, N022, N024 and N078 were compared with the page images and agree."
+    }
+   }
+  ],
+  "notes": "One folder for one code book. The other telegrams of these ledgers are in eckertsent1864 (Books Nos. 1 and others) and eckertsent1865 (Books Nos. 1, 2, 4, 5 and 9)."
+ }
+}

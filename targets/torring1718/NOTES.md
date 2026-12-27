@@ -174,7 +174,7 @@ On 24 Dec 2026, for the letters of 1718 and 1719 together, no key or edition fou
 - [ ] siblings: about 60 more images of the same volume with glosses or numbers, not used.
 - [x] clear-pages: four letters with the decipherment of the time; none found for the two minutes.
 - [x] known-keys: not the syllabary of 1723 (`mirandola1723`); catalogue row 582 is another envoy, 1730-1735.
-- [ ] print: see "Prior art"; studies of the marriage talks not searched.
+- [x] print: 26 Dec 2026. DECODE public search (Törring, Max Emanuel, Karl Albrecht, Gesandtschaft Wien, Alonne and others), Cryptiana (German page, Habsburg page, code index) and the AI register of HCPortal: nothing on these letters. In print the marriage talks are known in outline: the *Allgemeine Deutsche Biographie* article on Törring, and A. Philipp, *August der Starke und die pragmatische Sanktion* (1907), pp. 11-12. Neither quotes these letters. Not seen: Hüttl, *Max Emanuel* (1976); Braubach, *Prinz Eugen von Savoyen*; De Leeuw on the d'Alonne keys was used through `dalonne1712keys` only.
 - [x] key-rebuild: 81 values deduced from the context and the alphabetical place, grade C.
 - [ ] retry: once more glossed letters are copied.
 

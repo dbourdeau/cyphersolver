@@ -14,6 +14,12 @@ are blocked by the resolution of the only images (Vlnas's photographs of a micro
 with its "decoded, not read" review, is kept as the first pass; its counts are superseded. 24873 (with 24873_1, 24873_2) is
 the key source and a control, not claimed.
 
+**Independent check, 25 Dec 2026 (Mikael Hammarlind, with AI agents, PR #3883, `independent-check-2026/`).** A new blind copy of both letters
+from the same photographs, with Vlnas's key unchanged, gives 34 of 121 known words in 24874 (shuffled copy 17) and 13 of 39 in 24876 (shuffled 4).
+This supports the key and the nulls. It does not repeat our reading: on the new copy no cipher sentence reads, and a copy that keeps the doubtful
+shapes open does not pass its own test (45 against 34, and 15 against 12). The 143 of 159 words above therefore still rest on one sign copy, with
+the shapes 5/s and 9/g/q chosen by the sense. A clean scan from SOA Zámrsk is what would settle it.
+
 ## Result in one paragraph
 
 The system and the key are not ours. V. Vlnas deciphered the neighbouring letter, inv. 24873, in his 2017 thesis

@@ -61,7 +61,7 @@ The April fit used pp.71, 82–83 and 84. We maximized Russian four-letter count
 
 ## Escalation
 
-- [x] siblings — compared the headers, duplicate receptions and group runs across 665. Excluded unlike traffic on 665/3 pp.74–79 and 665/2 pp.21–25.
+- [x] siblings — compared the headers, duplicate receptions and group runs across 665. Excluded unlike traffic on 665/3 pp.74–79 and 665/2 pp.21–25 (pp. 74–78 and 21–25 are now in `targets/moroz1922`).
 - [x] clear-pages — checked neighbouring forms, the blank solution column and Polish translation samples.
 - [x] known-keys — screened the solved books and compared the Series G trials. No period table fit these messages.
 - [x] print — checked the ship, archival guides, Russian and Polish publications in PRIOR_ART.md.

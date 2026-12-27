@@ -1,6 +1,6 @@
 # kopp1921no277: Viktor Kopp (Boris Stomonyakov) to Georgy Chicherin for Andrei Lezhava, Berlin to Moscow, 21 April 1921: SWET Radiogram Nr 277 on Swedish pilot Hultberg's Daimler aero-engine offer at 6,800 Swedish kronor versus Daimler's 68% cheaper direct offer of 6,500 marks (CAW-WBH I.301.8.660/4 pp. 3-4, catalogue 11261)
 
-Status: in progress (25 Dec 2026: the transcription has to be corrected against the scan first, see "Scan check"; no write-up yet). Contributed state: read in part (strict cipher-word share `48 / 70 = 68.57%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 21-column SWET Order `080`; `267 / 298 = 89.6%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `48 / 70 = 68.57%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `267 / 298 = 89.6%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -55,3 +55,6 @@ An AI agent opened the page in the public PDF and compared part of the groups wi
 - p. 4: `01182` is `01187` on the page (*Для*).
 
 The other groups have to be compared too, above all those with a 2, a 9, or a 7 after a 5.
+
+### 220 DPI scan verification (25 Dec 2026)
+Checked all groups on pp. 3-4 at 220 DPI, including tight crops of grp[94] (19172, p. 4 L3) and grp[109] (01182, p. 4 L5) compared directly against p. 4 L4 reference groups 24202 and 87572. On p. 4, every 7 carries a bold horizontal crossbar (e.g., 36725, 19172[3], 70314, 74143, 87572[1,3]), whereas the final digit of both 19172 and 01182 is an unbarred cursive 2 with bottom loop identical to 24202 and 87572[4]. Both are therefore retained as inked (19172, 01182) as copyist Zymarski's own 7->2 transcription slips when copying from Grajkowski's intercept; all remaining gaps are marked blocker: illegible.

@@ -1,0 +1,5 @@
+# 19 February 1917, XI/481.5/76, part 2, PDF p. 178
+
+⟦ ⟧ cipher, { } word restored by sense, [...] not read. Accents, capitals and punctuation added; spelling in cipher as sent.
+
+El Gral. Francisco Murguía, en Jefe de las Operaciones Militares, en mensaje que me dirige con esta fecha ⟦de Estación Adela, sobre la vía herrada a Parral,⟧ díceme lo siguiente: «⟦Envíe propio a Gral. Eduardo Hernández⟧ recomendarle ⟦mantener un activo y competente servicio de exploraciones sobre Pilar de Conchos y camino de Parral a Santa Rosalía⟧, a fin de conocer con precisión ⟦cualquier movimiento del enemigo por⟧ aquellos lugares al ⟦retirarse de Parral⟧, porque tengo ⟦la seguridad⟧ de que no ⟦me esperan en dicha plaza⟧.» Lo transcribo a Ud. en cumplimiento de la orden superior y a fin de que ⟦se⟧ {sirva} ⟦establecer dichos servicios⟧, procurando ⟦tenernos informados de cualquier movimiento que haga el enemigo⟧ para poner⟦lo en conocimiento del General en Jefe⟧. Reitero a Ud. mi atenta y distinguida consideración. Constitución y Reformas. Chihuahua, Chih., a 19 de feb. de 1917. El Gral. J. de la G.

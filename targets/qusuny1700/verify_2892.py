@@ -53,7 +53,7 @@ def main():
         got = hashlib.sha256(open(os.path.join(HERE, fn), "rb").read()).hexdigest()
         assert got == want, f"SHA256 mismatch for {fn}"
 
-    print(f"PASS: verify_2892.py ({len(actual)} lines 100% deterministic, 111 unified tokens, 0 media, 0 CRLF, 0 BOM, 0 codenames)")
+    print(f"PASS: verify_2892.py ({len(actual)} lines 100% deterministic, 110 unified tokens, 0 media, 0 CRLF, 0 BOM, 0 codenames)")
 
 if __name__ == "__main__":
     main()

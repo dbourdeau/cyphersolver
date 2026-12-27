@@ -10,6 +10,8 @@ decoded body opens “From Lapinsky.” The internal “number [forty?]-two”
 is separate from the service serial. [Article](WRITEUP.md)
 · [Russian](6712/reading-ru.md) · [English](6712/translation-en.md)
 
+The message goes on in radiogram 948, `kopp1921no948` (catalogue 12136, Jacob Houtrouw, issue #3768).
+
 ## Cipher witnesses
 
 The Central Military Archive of the Military Historical Bureau in

@@ -1,0 +1,205 @@
+{
+ "schema_version": 1,
+ "target": "collins1862",
+ "title": "John Overton Collins (10th Virginia Cavalry) to his wife Catherine, 1862: three lines with figures for nine letters",
+ "documents": [
+  {
+   "id": "letter",
+   "shelfmark": "Family scan 1862_example_code.jpg (r/Genealogy, 29 April 2024); Collins's papers: Virginia Museum of History & Culture, Mss1 C6944 a (whether this page is among them is not established)",
+   "date": "1862 (no date on this page)",
+   "year": 1862,
+   "country": "United States",
+   "route": "John Overton Collins, 10th Virginia Cavalry -> his wife Catherine Scruggs Collins",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the scanned page."
+   },
+   "length": {
+    "tokens": 104,
+    "distinct": 19,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Claude (Anthropic) agents for Andrew Sabo, issue #3767, from the family scan; compared with the scan in the review of 25 Dec 2026",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "Three coded lines, 30 groups, two of them inserted above the line."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Nine letters written as figures (a e i o u t s n r = 1-9); all other letters written as themselves; word division kept.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 19,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "word_division": "kept",
+  "key_order": "partly alphabetical",
+  "notes": "The vowels in alphabetical order, then four frequent consonants. No key is on the page."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found on 25 Dec 2026. The Reddit thread that shared the scan was not read in full, and the papers at the Virginia Museum of History & Culture were not opened.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Sabo directed the work.",
+  "tools": [
+   "reproduce.py (submitter's script, issue #3767)",
+   "replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "Claude (Anthropic), version not stated"
+  ],
+  "sessions": "unknown",
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Three coded lines transcribed from the family scan; a second agent reading separately agreed on 29 of 30 groups (submitter's account).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference",
+    "repeat/pattern analysis"
+   ],
+   "what": "The clear consonants leave the figures for vowels and common consonants; now, how, know, it, about and turned fix all nine values.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "Submitter's script: every one-to-one assignment of the nine figures to letters not used in clear; one assignment makes every group an English word, and a planted control returns its own key. Not rerun in the review (wordfreq package missing).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Review: the 30 groups compared with the scan, all agree; docs/_replay.py gives 30 of 30 words exact.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 104,
+   "types": 19,
+   "tokens_per_type": 5.47,
+   "score": -1.625,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.901,
+     "sd": 0.645,
+     "max": -3.935,
+     "z": 8.2,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.789,
+     "sd": 0.142,
+     "max": -3.584,
+     "z": 15.3,
+     "p": 0.1429
+    }
+   },
+   "power": -3.063,
+   "verdict": "pass",
+   "notes": "very short text; plain letters carry themselves"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "No key is on the page and none was used; the nine values come from the coded words themselves, with the clear consonants the code leaves.",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "key_evidence": "All 30 words are the key's own output, with nothing supplied; the nine values follow one order (vowels, then consonants).",
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "docs/_replay.py: 30 cipher words, 30 exact.",
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "sabo",
+    "role": "new cipher with solution",
+    "note": "found the scan; transcription, key and reading, with Claude (Anthropic) agents",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3767"
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "letter",
+    "label": "Lines 17-19 of the page",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## letter",
+    "state": "read",
+    "language": "en",
+    "cipher_markup": "**",
+    "cipher_words": 30,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Collins tells his wife it was about betting, that she has not let him know how it turned out, and that he would like to be with her talking about the same thing now.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3767 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "All 30 words are plain English and the key's own output. The text runs on as sentences and answers the clear sentence before it, but 'it say in you' does not make good sense as written, so B and not A."
+    }
+   }
+  ]
+ }
+}

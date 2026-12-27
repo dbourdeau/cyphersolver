@@ -1,0 +1,93 @@
+# Corrections layer of 26 Dec 2026, on top of trans_final/ (WAINUT) and corrections_2026-12-01.tsv. Neither is changed.
+# A row is here only when the image shows it: a blind second transcription (AI reader, images only, no key) or a cancel mark, then an enlarged crop.
+# page = image; word = cipher word after the 1 Dec layer (0-based); pos = number in that word; op: see scripts/check_2026-12-26.py.
+# blind = what the blind reader wrote ("?" = the reader was not sure). doubt = "doubt" where the crop does not settle it fully.
+page	word	pos	op	old	new	blind	crop	doubt
+01	5	1	sub	84,5	85	8{dots:4}5	dots above and below the 4 only: the clerk cancelled the 4	
+01	7	0	join			line end, no stop	run goes on to the next line, no stop	
+01	9	0	join			66,	comma, not a stop	
+01	12	3	sub	69	89	89	first digit has a closed top loop like the 8 of 85	
+01	24	5	split			30.	clear stop after 30	
+01	30	3	ins		11	4.11	4, stop, 11	
+01	30	3	split			4.11	clear stop after 4	
+01	30	2	sub	41	4	4.11	4, stop, 11	
+02	19	2	sub	1	11	11?	two strokes, no cross bar	doubt
+03	8	3	split			41.	stop after 41	
+03	8	3	ins		41	41	41 at the start of the line; WAINUT had it as an added 44	
+04	10	0	join			no stop	run goes on to the next line, no stop	
+04	20	1	sub	90	96	96	faint tall stroke of the 6	
+04	26	0	sub	90	96	96	tall stroke of the 6 visible; WAINUT and the blind reader agree against the 1 Dec layer	
+05	6	0	sub	56	66	66?	first digit very faint; trace of a tall stroke	doubt
+05	10	0	sub	100	1100	1100	two strokes before 00	
+05	12	6	sub	06	66	66	faint tall stroke on the first digit	doubt
+05	19	2	split			10.	clear stop after 10	
+05	21	3	sub	15	13	13?	5 altered to 3 in darker ink	doubt
+05	31	1	sub	75	78	78?	5 altered to 8 in darker ink	doubt
+05	37	0	join			69,	comma, not a stop	
+06	15	0	sub	65	85	85?	first digit has a top loop	doubt
+06	17	3	sub	64	84	84?	first digit has a closed top loop	
+07	10	0	join			97,	comma, not a stop	
+07	25	0	join			36,	no stop; a short dash	
+07	34	3	sub	20	30	30?	WAINUT and the blind reader read 30, the 1 Dec layer 20	doubt
+07	37	3	split			90.	stop after 90, then 37 added above the line	
+09	3	0	drop	29,64,54,75,90,66,44		{dots}	rows of dots above and below the whole word: cancelled by the clerk	
+09	29	2	sub	52	521	521	third digit 1 before the comma	
+09	35	2	split			81.	clear stop after 81	
+09	40	0	add		75,90,10	{over:75,90?,10}	written above the line	
+09	44	4	split			13.	stop after 13	
+08	11	11	split			(not re-read)	99. written above the line with its own stop	
+08	11	10	split			(not re-read)	stop after 96	
+08	11	8	split			(not re-read)	stop after 18	
+08	11	7	sub	78	18	(not re-read)	straight stroke that stops on the line, next to a hole in the paper; every 7 of this hand goes far below the line	doubt
+08	33	2	split			(not re-read)	35. written above the line with its own stop	
+16	1	0	sub	36	86	(not re-read)	first digit is a full 8	
+16	16	5	sub	99	90	(not re-read)	second digit is a closed oval with no tail	
+16	24	0	del	46,40,10		(not re-read)	rows of dots above and below: cancelled by the clerk	
+16	31	0	drop	90		(not re-read)	short bar above and below, as on the surplus 9 of image 18: read as a cancel mark	doubt
+16	33	4	split			(not re-read)	stop after 98, found by the independent checker	
+19	20	1	sub	69	89	(not re-read)	first digit has a top loop	doubt
+19	24	5	sub	80	50	(not re-read)	first digit is a clear 5 with its flag	
+14	18	1	sub	87	37	37	first digit is close to 3 and 8; WAINUT 87, the blind reader 37 with no "?"	doubt
+14	22	13	sub	90	30	30	no tail below the line: not a 9	
+14	22	10	split			83.	stop after 83	
+14	27	4	del	83		{dots:83}	dots above and below 83: cancelled by the clerk	
+14	41	8	del	90,77,21,97		{dots:90,77,21,97}	dots above and below, over the line end: cancelled by the clerk	
+15	11	12	split			68.	stop after 68	
+15	19	5	sub	95	96	96?	round second digit and a trace of the end of a tall stroke above it	doubt
+15	23	11	split			76.	clear stop after 76	
+17	8	0	sub	47	48	48	second digit has a top loop and no long tail	
+17	9	3	split			30.	clear stop after 30	
+17	14	1	sub	60	66	66	second digit has the cross stroke of a 6, as in 66 elsewhere	
+17	15	6	split			68.	stop after 68	
+17	19	6	del	75		{dots:75}	dots above and below 75: cancelled by the clerk	
+17	21	0	join			99,	comma, not a stop	
+17	33	2	split			10.	stop after 10	
+17	36	0	join			77,	comma, not a stop	
+18	1	2	sub	91,6	916	916	one number, no comma between 91 and 6	
+18	7	8	del	9		9{bar}	short bar above and below a surplus 9: read as a cancel mark, as on image 16	doubt
+18	21	0	sub	2	21	21	a 1 stands before the comma	
+18	21	3	sub	55	65	65	first digit is a 6 with a faint tall stroke	
+10	4	7	sub	90	30	30	no tail below the line: not a 9	
+10	5	0	join			82,	comma below the line (a dot stands there too)	doubt
+10	10	0	join			36,	comma at the line end, no stop	
+10	12	2	sub	85	35	35	3 and 8 are close; lower loop closed, upper loop open; WAINUT read 85	doubt
+10	15	4	sub	96	98	98	two closed loops	
+10	19	1	sub	89	9	489?	only one 8 stands on the paper: 48, blot, 9. WAINUT was right, the 1 Dec layer (48,89) not	
+10	31	3	sub	89	39	39?	first digit has an open top	
+10	33	6	sub	84	89	89	second digit has a long tail (same letter, u)	
+11	4	5	split			66.	clear stop after 66	
+11	6	4	del	56,60		60. 56?,60	clear stop after 60; 56,60 begin the next word	
+11	7	0	ins		56,60	56,60,	the run goes on to the next line	
+11	11	6	split			11.	clear stop after 11	
+11	22	2	sub	36	86	86?	both loops look closed	doubt
+11	31	1	sub	66	55	55	two 5s, no tall strokes	
+11	33	8	sub	35	85	85?	both loops look closed	doubt
+12	15	8	sub	78	98	98?	first digit has a closed oval	doubt
+12	17	3	sub	31	51	51?	bowl with no hook at the top left	doubt
+12	18	0	sub	90	96	96	tall stroke of the 6 visible	
+12	19	0	join			84,	comma, not a stop	
+12	32	0	sub	30	80	80	two closed loops, faint ink	
+13	10	2	sub	70	76	76	tall stroke of the 6 visible	
+13	12	5	sub	47	97	97	closed oval with a tail	
+13	13	1	sub	87	37	37?	very faint; 3 or 8	doubt
+13	16	3	sub	86	36	36	3 and 8 are close here	doubt

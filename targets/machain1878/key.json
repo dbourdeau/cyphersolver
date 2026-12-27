@@ -1,0 +1,41 @@
+{
+ "alphabet": [
+  "a",
+  "b",
+  "c",
+  "d",
+  "e",
+  "f",
+  "g",
+  "h",
+  "i",
+  "j",
+  "k",
+  "l",
+  "ll",
+  "m",
+  "n",
+  "ñ",
+  "o",
+  "p",
+  "q",
+  "r",
+  "rr",
+  "s",
+  "t",
+  "u",
+  "v",
+  "x",
+  "w",
+  "y",
+  "z"
+ ],
+ "shifts": [
+  7,
+  11,
+  16,
+  21,
+  25
+ ],
+ "rule": "plain index = (cipher index - shift[place in word mod 5]) mod 29; the count starts again at every word"
+}

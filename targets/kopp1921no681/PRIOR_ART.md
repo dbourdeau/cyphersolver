@@ -1,0 +1,6 @@
+# Prior Art — `kopp1921no681` (catalogue 669)
+
+- **Key system (`targets/swet1921/key.tsv`)**: The NKID SWET 2-digit Russian substitution table and framing/indicator rules were recovered by **Craig Vander Galien** (`vandergalien`, PR `#2420`, 14 Dec 2026).
+- **Novel 29-column Order `042`**: Neither Order `042` nor dispatch Nr 681 (`M316-044-0188`) appears in `targets/swet1921/`, `targets/swet1921_latin/`, any merged or open PR (including `#3095`, `#3097`, `#3788`), or David Oranchak's online SWET table (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen).
+- **Published diplomatic records**: Checked *Dokumenty vneshnei politiki SSSR* (vol. IV, 1921) and web indexes for Kopp's 21 July 1921 wire No. 681 / Mogilevsky / Berzin / Neumann; no published text found.
+- **Attribution**: While the underlying 2-digit substitution table (`targets/swet1921/key.tsv`) is Vander Galien's frozen key (credited as `key or decipherment used`), neither this dispatch nor the 29-column transposition Order `042` had any prior published or online reading (`first_break: true`). Credited to `smadrigalb` (Sergio Madrigal Bermúdez, https://github.com/smadrigalb, with AI assistance (Antigravity / Gemini)) for recovering and verifying Order `042`, transcribing from primary archival scans, and producing the reading, translation, and controls.

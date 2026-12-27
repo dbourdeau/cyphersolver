@@ -1,0 +1,190 @@
+{
+ "schema_version": 1,
+ "target": "paias1927",
+ "title": "Civil governor of Évora to the Minister of the Interior, 12 August 1927 (catalogue 11659)",
+ "documents": [
+  {
+   "id": "telegram",
+   "read": "read",
+   "shelfmark": "Museu da Presidência da República, Lisbon, PT/MPR/AOC/CX081/007",
+   "date": "12 August 1927",
+   "year": 1927,
+   "country": "Portugal",
+   "route": "Évora to Lisbon",
+   "places": {"from": "Évora", "to": "Lisbon"},
+   "language": "Portuguese",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 70,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt",
+    "distinct": 61
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.arquivo.museu.presidencia.pt/viewer?id=98876&recordType=Description",
+    "image_quality": "fair",
+    "notes": "Copied by the contributor's agent (issue #4285). Not compared with the scan in the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Five-figure groups that give a page and a line in the printed Diccionario Cryptographico (Lisbon, 1890), the pages numbered up and then down, the figures of the line parted; mixed with clear Portuguese.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 61,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 61,
+   "kinds": [
+    "common words",
+    "names",
+    "phrases"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26",
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "None found: the catalogue search of 21 December 2026 found no reading. The groups on the form are ticked in pen, so somebody looked them up at the time; that decipherment is not known.",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "published key",
+  "human_role": "Not stated (Antigravity pipeline). No other person has checked the reading.",
+  "models": [
+   "Antigravity (Google)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "70 code groups and the clear words copied from the scans.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "The printed code book of 1890 was already known here; the page numbering and the order of the figures were found from the telegram.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: every group looked up again with the committed table; At least 11 of the 61 entries stand in other folders under other page rules and agree; clear endings after 14 groups fit the words.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "key_file": "key.tsv",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The printed code book of 1890 was already known here; the page numbering and the order of the figures were found from the telegram.",
+  "key_evidence": "At least 11 of the 61 entries stand in other folders under other page rules and agree; clear endings after 14 groups fit the words.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "not applicable",
+   "notes": "the words come from a printed code book, not from a fitted key"
+  },
+  "fraction_read": 0.9857,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "69 of 70 code groups (98.6%)",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 11659."
+   },
+   {
+    "who": "joaocpst-code",
+    "role": "key or decipherment used",
+    "note": "Identified the printed code book of 1890 (issues #3314, #3315, #3318).",
+    "date": "2026-12-23"
+   },
+   {
+    "who": "lskarada",
+    "role": "solution",
+    "note": "Page rule, transcription, reading and translation; CC BY 4.0.",
+    "date": "2026-12-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4285"
+   }
+  ],
+  "texts": [
+   {
+    "doc": [
+     "telegram"
+    ],
+    "label": "Civil governor of Évora to the Minister of the Interior, 12 August 1927",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "pt",
+    "state": "read",
+    "cipher_words": 70,
+    "holes": 1,
+    "read_share": 0.9857,
+    "floor_used": false,
+    "summary": "The governor has heard that Lieutenant Morais Sarmento shot at the President of the Republic and missed. He sends congratulations and asks for news to calm the town.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4285 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Plain connected Portuguese from the first word to the last; one group is off by a figure. All 70 groups looked up again; scans not compared."
+    }
+   }
+  ],
+  "gaps": [
+   {
+    "item": "23348",
+    "blocker": "no-key-material",
+    "detail": "wrong figure, probably 24348 (Vida); no second copy known"
+   }
+  ],
+  "notes": "No image in the repository. The scans are linked. No person has checked the reading."
+ }
+}

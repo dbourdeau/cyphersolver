@@ -1,0 +1,188 @@
+{
+ "schema_version": 1,
+ "target": "rich1825",
+ "title": "Obadiah Rich, Madrid, to Henry Clay, about 22 August 1825 (not in the catalogue): a bare coded leaf on the revolt of General Bessières",
+ "documents": [
+  {
+   "id": "rich1825",
+   "read": "read",
+   "shelfmark": "National Archives, RG 59, Despatches from US Ministers to Spain, microfilm M31 roll 26 (catalog 188610041), frame 0299, right page",
+   "date": "about 22-23 August 1825 (inferred)",
+   "year": 1825,
+   "country": "United States",
+   "route": "Madrid -> Washington",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Words of the time over the 26 numbers of the Addition only",
+    "partial": true
+   },
+   "length": {
+    "tokens": 236,
+    "unit": "code groups",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catalog.archives.gov/medialz/dc-metro/rg-059/603720/M31/M31-026/M31-026-0299.jpg",
+    "notes": "By warrofua with Anthropic Claude (issue #4078); compared with the frame in the review: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "The State Department's numerical code of 1,600 numbers for words, syllables and letters (the = 1385; Weber's WE028).",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": true,
+   "note": "lozenge = s added; small cross = letter doubled"
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "separator symbol",
+  "distinct_symbols": 152,
+  "sibling_key": "../morris1813/beling/key/codebook_M97_13_transcription.csv"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "before attempt",
+   "used": false,
+   "where": "Words of the time over the Addition. No decipherment of the body was found; the clerk probably had the text from another copy (issue #4078)."
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "warrofua, with Claude, found the leaf on M31 roll 26 and read it with the State Department's code sheet as transcribed by Andrew Beling (issue #4078).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: all 236 numbers compared with the frame, every value looked up again in the sheet, words counted by script.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Copy by another AI model (Gemini Neon, copy only), reported by warrofua in issue #4078: all 236 numbers agree, six of them with a second figure left open. The copy was not seen in the review.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-26",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 236,
+   "verdict": "not applicable",
+   "notes": "Read with the surviving key; see NOTES.md, Checks"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The leaf does not name its code; the State Department's sheet, known from other despatches, was found to fit.",
+  "key_evidence": "The sheet is the surviving key. The words written over the Addition at the time are those of the sheet.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: the leaf found, copied and read (issue #4078).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4078"
+   },
+   {
+    "who": "ajbeling",
+    "role": "key or decipherment used",
+    "note": "Transcription of the State Department's code sheet.",
+    "source": "targets/morris1813/beling/key/codebook_M97_13_transcription.csv"
+   }
+  ],
+  "contribution": [
+   "transcription",
+   "sender or date identified"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.993,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "149 of 150 cipher words given whole by key.tsv (replay.py).",
+  "gaps": [
+   {
+    "item": "70 with a lozenge, in 'lenient [..]'",
+    "blocker": "no-key-material",
+    "detail": "The sheet's 'necessary' gives no sense; perhaps a slip for 72, measure."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "rich1825",
+    "label": "Obadiah Rich, Madrid, to Henry Clay, about 22 August 1825",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read",
+    "cipher_words": 150,
+    "holes": 1,
+    "read_share": 0.993,
+    "summary": "General Bessières has rebelled and gone towards Aragon with part of a cavalry regiment; it is said that the priests' party wants Don Carlos on the throne and the Inquisition back; the Council of Castile has asked the King to return to Madrid.",
+    "note": "1 hole in 150 cipher words.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4078 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected English from start to end; one noun after 'lenient' is open."
+    }
+   }
+  ]
+ }
+}

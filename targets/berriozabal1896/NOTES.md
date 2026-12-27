@@ -29,6 +29,12 @@ x, j, ñ and z stand once each. Their words, *expresa*, *juzgado* and *Treviño*
 
 The key is not No. 11 (tested by Brice Dudout, targets/escudero1891), nor that of targets/escontria1902 or targets/reyes1902.
 
+## Second copy (issue #4063, 25 Dec 2026)
+
+A second copy, made before this folder was opened, agrees in all 125 numbers. The number too many in *sengundo* is on the form (37 47 18 31 47 12 44). Every letter of the key stays inside one box of the printed form No. 11, and no box has two letters; this shows the layout, not the values.
+
+Copy and check: Brice Dudout, with Claude agents. No person has compared the numbers with the scans.
+
 ## Transcription doubts
 
 - p1l6, the first 47 - read: 47; checked: image, decode; clear on the form, one number too many.

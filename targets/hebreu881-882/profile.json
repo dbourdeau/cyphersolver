@@ -44,7 +44,7 @@
     "location": [
      "none"
     ],
-    "source": "No clear copy known. Zotenberg (1866) quotes the incipit in clear ('Arcanum sacrorum cabal. ... Operare in loco ad orientem sito versa facie ad occidentem...'); quoted from OCR, to be checked against the page image. Pp. 1-32 of the volume are in clear Latin and Hebrew; Hebrew prayers in clear are inserted in the sign text."
+    "source": "No clear copy known. Zotenberg (1866) quotes the incipit in clear ('Arcanum sacrorum cabal. ... Operare in loco ad orientem sito versa facie ad occidentem...'); quoted from OCR, to be checked against the page image. Pp. 1-32 of the volume are in clear Latin and Hebrew; Hebrew prayers in clear are inserted in the sign text. Pp. 51-54 are an abridged and reworded version of the Arbatel de magia veterum (Basel 1575), found after the sign table was in use (issue #3913)."
    },
    "length": {
     "tokens": "unknown",
@@ -54,9 +54,9 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "https://gallica.bnf.fr/ark:/12148/btv1b10550794r/f38.item (lines 1-5 of page 33 only)",
+    "source": "https://gallica.bnf.fr/ark:/12148/btv1b10550794r, views f38-f49 and f53-f59 (pp. 33-44 and 48-54); lines 1-5 of page 33 first transcribed on 7 Dec 2026",
     "image_quality": "good",
-    "notes": "Only lines 1-5 of page 33 (Gallica view f38) transcribed sign by sign; the sign text continues, with Hebrew passages in clear, to the end of the volume (second pagination 1-24 on views f51-f79). Not checked by a person."
+    "notes": "All sign text of pp. 33-54 transcribed, 9,186 signs (issue #3913, 25 Dec 2026); the second pagination from view f60 to f79 is not. Hebrew in clear not transcribed. Parts of views f39, f53 and f58 compared with the images in the review. Not checked by a person."
    }
   },
   {
@@ -94,7 +94,7 @@
   ],
   "summary": "Letter-for-letter transliteration of French (882) and Latin (881) into an alphabet drawn from Hebrew letters (shin = s, lamed = l, nun = n, tav = t, mem = m, bet = b, gimel = g, dalet = d, pe = p, qof = q, kaf = c, ayin = e, vav = u/v), with vowels written as full signs and a few made-up signs (two dots = i, a stroke = e, a T = a, vav with an accent = o, shin with a bar = st). Written left to right, with European punctuation and line-end hyphens; word division kept. A secret script rather than a cipher in the strong sense: no key beyond the alphabet itself.",
   "symbol_kind": "symbols",
-  "distinct_symbols": 24,
+  "distinct_symbols": 26,
   "diacritics": {
    "used": true
   },
@@ -202,6 +202,37 @@
    "kind": "verification",
    "what": "Maintainer review of PR #1483 (round 23): RFC 3161 tokens re-read with openssl, imprints match the four stamped files (05:18:57, 05:26:27, 05:31:01, 05:40:10 GMT; chain not verified; result files unstamped). Verdicts kept: PREREG-1294 failed, PREREG-1294b indeterminate; key.tsv not validated on Hébreu 1294. Both 1294 texts re-classed 'decoded, not read' (about 40 % and 57 % of words unmarked, p. 7 only after a post-hoc change). Noted that the p. 7 reading matches the reviewer's recollection of the printed title of Postel's De originibus (Basel 1553), not collated. Status stays in progress.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Andrew Sabo (issue #3913): all sign text of Hébreu 881 pp. 33-54 transcribed from the Gallica images with the sign table in view, 9,186 signs, 33 doubtful; two pages read again from smaller images gave 838 of 862 signs the same (submitter's account).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "The table of this folder read the pages with no value changed; h settled, ch and x added. 1833 Latin words, 26 supplied, doubtful or lost.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Pp. 51-54 identified as an abridged and reworded Arbatel de magia veterum (Basel 1575) by collation with J. H. Peterson's transcription. No source found for the ritual of pp. 33-49. F. Secret (1964, 1973) and M. Yardeni (1981) not seen, so the identification may not be new.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Review of issue #3913: script rerun, 9,186 signs and all page counts reproduced; parts of views f39, f53 and f58 compared with the Gallica images, in agreement.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -215,10 +246,10 @@
    "key recovered",
    "catalogue correction"
   ],
-  "fraction_read": 0.005,
+  "fraction_read": 0.06,
   "fraction_read_method": "estimated",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Rough estimate from images: 17 lines of 882 (about 246 written pages) and 5 lines of 881 (sign text from p. 33 to the end, interspersed with Hebrew in clear) are read, out of several thousand lines. Within the passages read, 62 of 74 words (882 p. 1) and 20 of 26 cipher words (881 p. 33 l. 1-5) carry no mark.",
+  "fraction_read_source": "Rough estimate from page counts: about 18 pages of sign text of 881 and one of 882 read, out of about 246 pages of 882 and some 38 of 881. Within the passages read: 881 pp. 33-49 1445 of 1465 words, pp. 51-54 362 of 368, 882 p. 1 62 of 74.",
   "verification": [
    "historical consistency"
   ],
@@ -249,6 +280,27 @@
     "role": "identification",
     "note": "contents of Hébreu 882 identified as an alchemical treatise (preface on the stone of the sages and the first matter), where both catalogues call it cabbalistic",
     "date": "2026-12-07"
+   },
+   {
+    "who": "sabo",
+    "role": "transcription",
+    "note": "all sign text of Hébreu 881 pp. 33-54, with Claude (Anthropic) agents",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3913"
+   },
+   {
+    "who": "sabo",
+    "role": "solution",
+    "note": "reading and English translation of Hébreu 881 pp. 33-54 with Brice Dudout's sign table; h settled, ch and x added",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3913"
+   },
+   {
+    "who": "sabo",
+    "role": "identification",
+    "note": "pp. 51-54 of Hébreu 881 as an abridged Arbatel de magia veterum (Basel 1575); the 1964 study by F. Secret was not seen",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3913"
    }
   ],
   "texts": [
@@ -335,19 +387,70 @@
      "independent": false,
      "note": "Preliminary, by the model that made the reading: reading_1294_p007.md is a title with many marked restorations and several unread stretches; it depends on one substitution chosen after the failed test, hence B at most. Not independent."
     }
+   },
+   {
+    "doc": "hebr881",
+    "label": "Hébreu 881, pp. 33-49 (Gallica f38-f54), the ritual",
+    "transcription": "transcription_881_p033-054.txt",
+    "decryption": "decryption_881_p033-054.txt",
+    "reading": "reading_881_p033-054.md",
+    "translation": "reading_881_p033-054.md",
+    "language": "la",
+    "state": "read",
+    "read_share": 0.986,
+    "cipher_words": 1465,
+    "holes": 20,
+    "summary": "A Christian cabalist ritual for calling good angels: a holy place, confession and a long fast, daily ritual baths, a circle on deerskin with the 72 names, priestly linen, incense and oil after Exodus 30, Hebrew prayers, and the dismissal of the spirits with four psalms.",
+    "note": "1465 Latin words in signs, 20 with a supplied or doubtful letter or lost; abbreviations marked by the scribe are expanded and not counted as holes. The long prayers are in clear Hebrew and are not transcribed. Lines 1-5 of p. 33 were first read by Brice Dudout.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3913 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "independent": false,
+     "note": "Connected Latin prose throughout, with the scribe's own spelling and abbreviations; the English follows it. Doubts are single words, listed page by page. Parts of f39 and f53 were compared with the images and agree."
+    }
+   },
+   {
+    "doc": "hebr881",
+    "label": "Hébreu 881, pp. 51-54 (Gallica f56-f59), the Arbatel shortened",
+    "transcription": "transcription_881_p033-054.txt",
+    "decryption": "decryption_881_p033-054.txt",
+    "reading": "reading_881_p033-054.md",
+    "translation": "reading_881_p033-054.md",
+    "language": "la",
+    "state": "read",
+    "read_share": 0.984,
+    "cipher_words": 368,
+    "holes": 6,
+    "summary": "The opening and Aphorisms I to IX of the Arbatel de magia veterum, shortened and reworded: keep secrets, call on God in all things, love God and neighbour, learn much and not many things; names and characters have power only from God.",
+    "note": "368 Latin words in signs, 6 supplied or doubtful. 301 of 365 words, as the submitter divides them, stand in the same order in the printed text of 1575 (J. H. Peterson's transcription; collation_arbatel.md). Not a blind test: the reader had the table in view and came to know the book.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3913 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "independent": false,
+     "note": "Connected Latin moral precepts that follow the printed Arbatel in order while differing in wording. The first 12 lines of f58 were compared with the image and agree."
+    }
    }
   ],
   "key_file": "key.tsv",
   "gaps": [
    {
-    "item": "The rest of both volumes (about 245 pages of 882, the sign text of 881 from p. 33 l. 6)",
+    "item": "The rest of both volumes: about 245 pages of 882, and 881 from view f60 to f79 (pp. 5-24 of the second pagination)",
     "blocker": "not-attempted",
-    "detail": "Transcription work with the key, not cryptanalysis."
+    "detail": "Transcription work with the key, not cryptanalysis. The printed Arbatel will help on 881; where the copy of it ends is not known."
    },
    {
-    "item": "Signs for h, x, y, z; the extra sign in 'choses' (882 p. 1 l. 8); the M/K confusion; the group 'DANRE' (882 p. 1 l. 12); the abbreviation ·n· (881 p. 33 l. 5)",
+    "item": "Signs for y and z; the extra sign in 'choses' (882 p. 1 l. 8); the M/K confusion; the group 'DANRE' (882 p. 1 l. 12)",
     "blocker": "too-short",
-    "detail": "One or two occurrences each in the passages transcribed; more pages are needed."
+    "detail": "One or two occurrences each in the passages transcribed; h, x and the abbreviation n(empe) were settled on 881 (issue #3913)."
+   },
+   {
+    "item": "26 doubtful, supplied or lost words on 881 pp. 33-54",
+    "blocker": "not-attempted",
+    "detail": "Listed page by page in reading_881_p033-054.md; the worst are p. 41 ll. 19-20."
    }
   ],
   "notes": "A secret script, not a cipher in the strong sense: the alphabet is the whole key. Zotenberg (1866) had already read the incipits of both texts; what is new here is the sign table, the sign-by-sign transcription and reading of the first lines, and the identification of 882 as alchemical. Zotenberg's quotations are taken from OCR and must be checked against the page image. Vajda's and Sirat's work and the literature on Postel's circle (F. Secret) were not consulted."

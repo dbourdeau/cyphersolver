@@ -1,0 +1,49 @@
+# LABEL MAP v1.0, ALIGN-FER-01, blind label -> CMP_FER_01 label. Built from the blind Section 3 descriptions and the key token descriptions (shape only), checked against crops/cipher_block_full_res.png and row1. Frozen before the position alignment was run.
+# Honest note: the mapper had both transcriptions open while mapping (unavoidable in this task); each line below rests on the shape description, not on co-position.
+# blind	ours	basis
+M1	OVAL	dark oval with hatching and tail = large oval with hatching and tail
+M2	BOX	small square box = small square with stroke
+S01	v	low v-shaped tilde = v
+S02	p	p = p
+S03	pi	pi = pi
+S04	t	small r / dot with flick = small t (nearest; weak)
+S05	zn	slanted cross with tail, cursive 4 = crossed z "4-like"
+S06	d6	6-shape, closed bottom loop = round b/6
+S07	3	3/z with tail = 3
+S08	I1	inverted T = upright with foot
+S09	sg	filled blob with tail to right = o with tail to right
+S10	PHI	long upright through small loop = circle with upright bar
+S11	f4	plain cross = 4 or cross shape
+S12	sl	long s = long-s stroke
+S13	q	small top bowl with straight descender = q
+S14	xi	xi = xi/zigzag with tail
+S15	EQ	double bar = two short horizontal bars
+S16	8	figure 8 = closed 8
+S17	o	small o = o
+S19	7	7 = 7
+S20	lt	angle "<" with foot = "<"
+S21	Yh	y with heavy filled head = y with hooked top (gamma-like)
+S22	L	L = L
+S23	T	tau, top bar with hooked stem = capital T (by description; ours also has t = small tau: weak)
+S24	bv	heavy b, slanted ascender, filled bowl = b with forked/notched top (weak: could be b or d6)
+S26	s	S = s
+S27	i1	short heavy upright = short stroke (weak)
+S28	H	H = small-capital H/n
+S29	bv	b/d with loop at top = b with forked top (weak)
+S30	o	open u/v cup = o (nearest; ours has no u label; weak)
+S31	c	c = small c
+S32	psi	w-shape = trident psi/omega
+S33	z	Z with crossbar like 2 = z
+S34	I1	numeral 1 with flag = upright with foot (weak: could be i1)
+S35	gl	filled head over descending loop = g with large loop
+S36	m	m = m
+S37	v	v = v
+S38	y	y = y
+S39	Lam	lambda = capital lambda
+S41	H	capital N = small-capital H/n shape
+S42	Bl	8/b with descender, beta-like = heavy B-like blot (weak)
+S43	i1	dotless i stroke = short stroke
+S44	YCROSS	4-form with bar through descender = y with crossed tail (weak: could be f4x)
+S45	NONE	circled sign in clear text; ours has no token there
+S46	NONE	crossed C opening row G; ours has no row G
+?	?	unclear

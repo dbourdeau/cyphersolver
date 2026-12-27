@@ -1,6 +1,6 @@
 # brodowski1921no576: Stefan Brodowski to Georgy Chicherin and Red Army Operations Directorate, Berlin to Moscow, 28 June 1921: SWET Radiogram Nr 576 on Germany's 67-million-mark internment claim and Soviet counterclaims (CAW-WBH I.301.8.660/2 p. 50, catalogue 11252)
 
-Status: read in part (strict cipher-word share `47 / 62 = 75.81%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `24`-column SWET Order `060` permutation `[5, 7, 21, 14, 1, 11, 12, 18, 20, 0, 10, 13, 15, 17, 19, 16, 4, 2, 8, 3, 23, 6, 9, 22]`; `272 / 293 = 92.8%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `47 / 62 = 75.81%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `24`-column SWET Order `060` permutation `[5, 7, 21, 14, 1, 11, 12, 18, 20, 0, 10, 13, 15, 17, 19, 16, 4, 2, 8, 3, 23, 6, 9, 22]`; `272 / 293 = 92.8%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

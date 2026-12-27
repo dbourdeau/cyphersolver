@@ -1,0 +1,11 @@
+# BayHStA, Gesandtschaft Wien 245, image 253: draft of the Bavarian envoy Mörmann, with the words written above the numbers at the time (1735)
+
+**Bold** = in cipher; the words are those of the writer of the time. [word] = our remark or correction. Accents and punctuation are ours. Fragment: the pages before and after were not seen.
+
+[left] on m'a dit entre autre, d'être bien vrai, qu'il y a **d'autrefois des [the numbers give s] Princes qui ont fait** la même chose; **mais** qu'on a été asseuré, **de leur amitié,** dont on ne pouvoit pas se flatter **de notre Serme maître;** et entre autre qu'on étoit assez informé **par les lettres de V. Exc.,** qu'on avoit **[intercep]tées [the words above give "barb r ce p te es"; 210 looks like a slip]** ce qu'on a toujours voulu soutenir ici, **nonobstant de ce que j'en j'ay remontré en** conformité **de la lettre [above: "le"] de V. Ex.;** et entre autres **les Minister [second code] ici m'ont dit, que** [right] **si l'Empereur avoit perdu une bataille, notre Serme maître auroit ouvert sa scène** nonobstant que **j'avois remontré tant et de fois, que notre Serme maître ne** veut **faire du mal à niemand [second code],** pouvant bien **assurer, d'avoir tout dit ici,** et ce que j'ai trouvé **convenable, pour soutenir les intérêts de notre Serme maître.**
+
+J'ai aussi appris par la même lettre, comme quoi **le comte Harrach a é**
+
+## English
+
+Among other things I was told that it was quite true that there were **formerly princes who did** the same; **but** that they had been assured **of their friendship,** which they could not flatter themselves to have **from our Most Serene master;** and that they were well enough informed **by the letters of Your Excellency** which they had **[intercepted]** of what they have always wanted to maintain here, **notwithstanding what I represented about it in** conformity **with the letter of Your Excellency;** and among others **the ministers here told me that** **if the Emperor had lost a battle, our Most Serene master would have opened his [own] scene,** although **I had represented so many times that our Most Serene master** wishes **to do harm to nobody,** being well able **to assure that I said here everything** that I found **suitable to uphold the interests of our Most Serene master.** I also learned from the same letter how **Count Harrach has**

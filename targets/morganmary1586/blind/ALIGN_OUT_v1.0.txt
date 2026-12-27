@@ -1,0 +1,26 @@
+L1~H1: mine 79 theirs 81 matched 78; 2M/(a+b) = 156/160 = 97.5%
+    insert - | 3
+    insert - | 1
+    replace 1 | E
+L2~H2: mine 72 theirs 71 matched 69; 2M/(a+b) = 138/143 = 96.5%
+    replace 1 | G
+    replace CO | DOT
+    delete 1 | -
+L3~H3: mine 72 theirs 70 matched 67; 2M/(a+b) = 134/142 = 94.4%
+    replace 1 | E
+    replace DL G | UNK:Hbar
+    replace o | DOT
+    delete E | -
+L4~H4: mine 71 theirs 71 matched 67; 2M/(a+b) = 134/142 = 94.4%
+    replace 1 | E
+    replace DL G | UNK:Hbar
+    insert - | E
+    replace EPS | c
+L5~H5: mine 76 theirs 77 matched 72; 2M/(a+b) = 144/153 = 94.1%
+    replace DBL | UNK:beta
+    replace EPS | c
+    replace E | 1
+    replace DOT | CO
+    insert - | DOT
+TOTAL L1-L5 vs H1-H5: mine 370 theirs 370 matched 353; 2M/(a+b) = 706/740 = 95.4%; M/theirs = 353/370 = 95.4%
+L6 units (no counterpart): 73

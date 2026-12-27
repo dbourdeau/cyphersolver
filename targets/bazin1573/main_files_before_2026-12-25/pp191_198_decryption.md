@@ -1,0 +1,360 @@
+# Mechanical Decryption: Jean Bazin to Henri d'Anjou (`pp. 191–198`, 15 September 1573)
+
+Unedited symbol-by-symbol mechanical substitution of the transcription against `key_bazin1573.tsv`.
+Null slashes (`G01`, `G02`) appear as `·`, clear-script cover/null words stand in `<...>`,
+blotted/unreadable signs stand as `?`, and clear French spans stand in `⟨...⟩`.
+
+- `p191.01` ⟨15. sept. 1573.⟩
+- `p191.02` ⟨Sire, Le sejour que Jay employe a recongnoistre particulierement les volontes et affections des⟩
+- `p191.03` ⟨principaulx seigneurs de ce Royaulme et a entendre ce qui se seroit passe es diettes tenues le⟩
+- `p191.04` ⟨premier jour de septembre pourra acquerir ainsy que Jespere autant de foy et de certitude⟩
+- `p191.05` ⟨a ceste despesche vers vre maieste comme le retardement luy auroit peu faire perdre et grace⟩
+- `p191.06` ⟨et de doulceur / aussy me suis je pas tant travaille de faire vers vos maiestes une hastive⟩
+- `p191.07` ⟨despesche comme jay mis peine a prendre une solide congnoissance de lestat de deca me reposant⟩
+- `p191.08` ⟨en partye sur lasseurance que vous recevries de ce que vous auries entendu de monsieur⟩
+- `p191.09` ⟨de Valence et sur ce que jen aurois escript a vos magestes par maizieres. Or mestant, Sire,⟩
+- `p191.10` ⟨au vray esclaircy de tout lestat de deca Je treuve, Que⟩ <cur> m n · l p e r s e a d e e a r s e s ·
+- `p191.11` e m l a g n d e u s · e s t p r o l e s a u o i r e u u n u e l u s a r a n d e p a r t e · n · c e r o · u n u e m s q u e
+- `p191.12` a l e g e · t <mars> n e l a u o n s u s e · e t d u e a c e s t e e c a s i o n u a a n o u l u c o n t e n u e r ·
+- `p191.13` q u e l q u e s p r a t i · q u e s e t i n t e y g g e n · e s a l e n d r e e · t d a u c e n s s e i a n e u s d e c e r o
+- `p191.14` p n u l l e e t d e u a i · t a e n m o e e e a r l r a r n d e p o l o n e · l u n d e s e s u t a l l e l n n s i m q
+- `p191.15` u e l i l a p l e s d e · o t n p i g n · e l e q u l e n p a b p t d e g d e s e n u i s i t e l e s s e · a n e u r s
+- `p191.16` d e s q u e l q i l a e s p e e e q u e l q u e a o e u u e t a u e u l u e r n t i c q u e r l e e c u e a · e q u e
+- `p191.17` u l s e r e t e x t e d e p t o p c e s q u e l u a i s o i t p o u s e n m n r p e e e s i · l m i s t s u s q u e l
+- `p191.18` q u s p o r · e s p a d · l e m o y e n d e s q u e y e s e l s a g u r n s t d e · l a p r q g e e t a e n m o y e ·
+- `p191.19` p l u s e e u r s e t d i u e r s e s l e · t r e s p o u r e n t d e t e n i r a s n d e u o t i n n · e e
+- `p191.20` e l u q u e a m e i e n t f a u o r i s e p e d e u a n t s o n p a r t p p r · l o d s d e l e l e · t i e n · d e l u n
+- `p191.21` e d e s q u e y e s · l e c t r u s e a y e n u e r m e u n e · o o e i e e n · e p a c q u e t · n · e o m e <may>
+- `p191.22` <Januier> p u e g e u e o i r l e n t e n t i e n d m d e · t <cur> · <totum> <sit> <perfectum> e t · o g n e l · t n c d
+- `p191.23` e l e l e n t e n u a i · t e d e <may> <Januier> · d e n a u e e r e s t e l e n r e · u u s q u e y s p r a t i
+- `p191.24` q u u s a m c u n s s e i g n e u r s r e · e r o e n u l m e a u e r o e e n t · p p e s t t e l o r e i y e p
+- `p191.25` o m r a u e a r e s t u · m a l e n s t r u e · i e t i l p d u s q u e <may> <Januier> n e e p o y o p t r a n d r
+- `p191.26` e · e · y a u e l u t o t l u e u e r s l e l o e s d e m a r s · p d s c t n i n m e t a n t q u e e n m e l q e
+- `p191.27` u e s a g e m l l g s r u · u n s d u p a r t p d e <cur> · s e s e r a i e n t a d u n n · e a · d e
+- `p191.28` a r o p o s e r e t l e c t r e e n d e · l e b e r a t i a n · u n e n e p e y e t e r e · t o n · e n c a s
+- `p191.29` q u e <may> <Januier> n e u e n t d e d a n s l e i o u r · d e l a s a i n t m e · p e l e t e s t o i t
+- `p191.30` i · r a i n d r e s u e l e s u d o s e m p n g a g e n t · p l u s a u a n t · e s d e e d e s t e n u e
+- `p191.31` s l e p r e m e e r · d e · e m o i s · p a r t o u t l e s p a l a t e n a s e n u s t e s t e q u e a u
+- `p191.32` e p l e s l e · t r e s · d e u o a <Januier> e e l e s u i s e r e s e n t e · e n · e r o e n u l m e · a m q u
+- `p191.33` e l · a y a n t e s t e · l e e n i n f r m e · p a r l e s e e g n e u r · o p a l i n q u i m a r e s c h a l
+- `p191.34` d e <may> · o u r t · e t a y a n t p a r l u e l q u e · c o u a n e e g g n · e q d e i n · p d e s
+- `p191.35` n l a i r e s · d e p o l o n e · n g e s i u e m e n t s u r t o u t l e s t a t i a e p u p s r e s q l u
+- `p191.36` t e o n · d e n u o e e r · n u e c u n e e x t r e m e d e l i a e n · e e a t d t o u t e s · l e s d e e
+- `p191.37` e s · d u l a g r a n d e e t p e t i t e p o l o n e r e · t r e s e t p a r e u e y e s · p a i r u e n t
+- `p191.38` q n d r e b i e n a m p l e m e n t r e s c o p e n d e m e n t s q u e e a u e i s r e · e u e s · d e u e a <may>
+- `p191.39` <Januier> e t l e u r d u n e r · a m l t a n t d e g o u s t · q u e l m e s e r o i t · p o g i l l d r e <may>
+- `p191.40` a · t e m p n e m g n t e t · l e s d e · t e s p l e c t r e s · i · r e p p t s n y e r t r o s e r l a r ·
+- `p191.41` d e u s s q u e p o u r l u y p · r e s e n t e r l s l e · t r e s d e e e a <Januier> · i d r e g a n t e s
+- `p191.42` n u u e s t a t i · o g e e e s t a n t p e l u p q u e r e · e o i t l e s d e s p e s c h e s · p a r
+- `p191.43` l a d u i s s t d e l g b e r n t i p n d e s d i · t s s s t a t a · i e n e u g e p i s · r u s i r e ·
+- `p191.44` q u e p u s t e d e s p e s c h e · a i n s i p r o m p t e m e n t u n e · t e e u s t p e u r e n c o n t r
+- `p191.45` e r · t a n t d e u e n t e t r a p o r t e r t a n t d e p r u e · t · q u e y e n y u a i c t · a r ·
+- `p191.46` e y e a e n u n a i n s t a n t h s t i e n · t t o q s l e s c o n s e i l e · o u p s e d e l b q u s
+- `p191.47` o e e n t p r o p o s e r · e n s e s d i e d e s p t a a p e c r t e u n e s a r n n d e i e · u e q u e i r
+- `p191.48` t e m t o n a · d n n t e p o u r n e s t e p e u r e u s e n o s e y e · t e d e u m · l a u d a m u s
+- `p191.49` e t m a t n n t a · q u i s d m u e u r o u i a l a s o u y e · · o n s e d e r a t i e n d i c e y d i m
+- `p191.50` e u a e · t e s t i l e r · t d o p o e u r e u x c a u o e r r e · e t u · l e c o g e e n d e m e n t d e a
+- `p191.51` e o s <Januier> d e u e n e r i · u e t a e e s t e s e a p r o p o s n i d e e t s e c o u r u d u d e · t
+- `p191.52` s i e u r m a r e s c h a l d e l a c o u r t d p e p e s e t d e c t e u u u x p o q u r f a e r e · o u
+- `p191.53` r i r l e s d e c t e s d e p e s · t e s · q u i l a b i e n u n e · t · p i r o e s t r e · e n c e s t ⟨endroict⟩
+- `p192.01` ⟨comme Il a tousiours faict combien vre seruice luy est affectionne⟩ e t p o u r u o m s · r a n d r ?
+- `p192.02` p a r t a · u · l i e r · m e n t r a i s o n e d e · e q u e a e s t e f · a i c t e s d a e r s · i e <Juno> d e r l e · q u e e l
+- `p192.03` d e · e y e · s · d e l a a r g n d e p o l o n e t e n u e a e p t e r o d g l i l n a e s t e t r a e · t e q u
+- `p192.04` t r o a s a r t i · o e s l u n p o n · e r n e · l e <atque> n · e q u e <may> <Januier> s e n u e e y e l u y o ?
+- `p192.05` d e · d o i s y r x t o p t e r l u n q e s d e u u e s t i t a q u e · l t i e n t · l u y s o n t · e l u y
+- `p192.06` e t l a u t r e m a r e s c a a l d m r o · e n u l m e · p a r · e o u e o n t i e n t · l l s d e · t e f o ?
+- `p192.07` s t r e e n · o m p g t i p · l e s · e q u i n i e n t e o r t n p r o p o s p o u r e t e n i r l e ?
+- `p192.08` <atque> e n d e b u o u r · l e q u e l a e s t e t · l u s l o u r s e · l e p l u s · o n t r a i r o a <may> ?
+- `p192.09` l e s e c o n d a r t i · l e r e g p r d e u n e r e d i t i o n d e · o m p t e · q u e l e s s t a t e
+- `p192.10` d e n t d e q u e l o u e s d e n e r s m i n i e s p o u e s l e u o u r e u o e t d o e e s l e e p t
+- `p192.11` · l a · o n u e d e r a t o n t o u · d n n t l a l i p e r t e d e s r e l n g i o n p · q u e e s t e n s
+- `p192.12` q u p n e s t e u a i c t e n l a d i e y e p m e a l n t e n a t d e e l a d · i s c i · a e s t u u q l n
+- `p192.13` l u e <may> <Januier> s e d o e t s e p l y g e · e r e e s t a n t u e n u e d e c a g e r e t r o m t d u
+- `p192.14` e s r r q l e g e p e t d o n s q u e r e p o u p q l e · t a u o i r u n i c t d e s e s t p t s e t o l
+- `p192.15` d e c e r o e a u l l e a u e a r a u p n t q u e r e r u e s t e l i · e r e y e n l a p e t e t ?
+- `p192.16` l e e q u u e s t l e n d d o e · t q u i e s t l e ? p e o u s a n r i e n d r e e t l e p m e s l e e
+- `p192.17` e n n t d e · r a c o u u e m e s l u · t r e s m e n d r i n t s e a p r o p o s q u e a p r e s q u r e ?
+- `p192.18` r e n t l e q u e s o n m e t t o u t e s d e l i b e r a t e o n s e n s u r · e n n c e e u s q u
+- `p192.19` a l a t i n p t <may> <Januier> s e r o e · t s u o e i g e p e s t a t s o u e s e r o n t t e n u ?
+- `p192.20` o n c e s t a b l i r u n m e e r e n r o r d r e q u e · e o u u q u p a e s t e m e s e u s q u e i
+- `p192.21` l e u n e · t d e l a e e s t i c e e t d n u e n t a e u e q u e p a r · l e s d e · i d e p u t i i l ?
+- `p192.22` t a d o s u a u e c l e s e n a t p o u r t r o c e r q u e l q u e l o e e n p o u d a · r o e
+- `p192.23` <may> r e u e n u h e t d e a u n m e n t e r m r s e r o e · t i s t e s t c e q u p a e s t e u n
+- `p192.24` u d e c t e a l n t i n a t q u a n t a l p r m g i e e t p o d o l u e l o n s e e u r d e u a l e ?
+- `p192.25` y a u o i t a m s a a e m e n t p o u r u e m n u p a p t e r d u · i e p o m r u m o ? ? ? ?
+- `p192.26` x r i n · e p a u u s e e a n e u r s e t p a u o o r e n u o i e u n f r a l · o y s q u e e s t d e
+- `p192.27` l e q u e l u o m s a u n e · t e t e n c s u o e a g e e t e n l e l e · t e o n b u a u · e m e t ?
+- `p192.28` u i c e q u e n e n s i m u e r p a o e r p s e p d u d e c t f r a n · o y s q u i m i e n t d a p p e e
+- `p192.29` p r e s e n t e m e n t t u t s c h u s s p s o l t e n t e l e s t a t q u e <may> <Januier>
+- `p192.30` a <Juno> r e n d r u o l e e g a n · e e e t p e f r · e q u e c e s t u n b e s s e e p n e m r s d e t u
+- `p192.31` · e r o p a u l l d e p u e e s t l e p l n a e n t r e t e l n e r p o u r a u o e r e s t e e n · t e a
+- `p192.32` p a r t e t a u m r u n n u g i l e l e n f t e n d e m e n t q u m l p a i t e n p o l q l n e ?
+- `p192.33` e s p a r o g r e s q u e l m e s e r a p o g e b e l q p o m r l e r e g a r d d e · e g x d e d a n i
+- `p192.34` a i l s o n t e s t e m a l a d e s s l r d d e e m e s l e m a l a d e p u e l u s a u l t r e r
+- `p192.35` a d e r e m a o i n s t r u l c t s e t p e r s u a d e s q u e l a d p n · u l t e · d e s p i g a q e
+- `p192.36` u o u s s e r q u a t r e n d u e s i p r a d d e l u e <Juno> n e p o u n i e s i a m a i s e g r u
+- `p192.37` e n c e r o · u a u l m e e t e n l u r · e l u e d a u l t r e p a r t o e u r s e s p r p t s
+- `p192.38` m n l d i s p o s e s o n t e s t e p l u s e a a s e m e n t e a a e g n e s p u a r l e c a r t
+- `p192.39` e n l n u · o u p d e l d r o a t s c a r a p r e s s s t r e f o r t m a l p o r t e s a l s n
+- `p192.40` o i · t d l o n s i u o m r d e o a n g a · i l s o n t l e m e a e n s d e p e e d e t d e c
+- `p192.41` a l l e s q u e l s e o s e n t r e t i e u e n t · e n · o r e s a u i o m r d f f · e t ·
+- `p192.42` l e m a r e s · t a l o p a l y n o q u a p e t e s t e u e r s e u u p o m r l e u r r e m o s t r e r ?
+- `p192.43` g r a n d e u p u l t e q u e l s f a i s o i e n t e t p e o u r l e u r p e r s u n d e r q u ?
+- `p192.44` e m g e n t a l i · e n c i e r l e m r s s o l d a t s e t g e n s d e g m e p e e t · l a i ?
+- `p192.45` l e u r s o e r f a e g e s d u r p n t · f a e r e l u a u n m e s l e i n s t n n t l e · a s t
+- `p193.01` i e l s · p o r l e s l i t d u a n s a u l t a l t q u e · i e p m i s e t l e g o r · e d e u a i r e u e n e r
+- `p193.02` · e m x · d e o a p e t e t e p o · l e l e a · l n q u s d e s y m l t r e s · p e u p · u n e r a e s o n q u e
+- `p193.03` i a · u q u e t o u t e s · l e s n g e l b · l g p n e s o l t i a l a e s · b e e l · e r t a e l e s t · l a n o l · l
+- `p193.04` e g e e n p e l o n i n e u n e · t e t n e n t r e p r e l d e a m a i s p e e l q u a u x i g e l b · l
+- `p193.05` g e e t d i e y e s · e t · l e m o e n s q u e t s p e r e n t e s t r e t e n u s e s t · l p · l m s s e
+- `p193.06` m r e t p a r t i n t i m s q u e s a · b e n u e i l s p a · d e q u e <may> <Januier> s o e t b i e n a u a
+- `p193.07` l t e l y r e l a e a n e e t q u e l e p n e s e n s o e t t e r e l e l t · e r t a i n q u i · l l · r e t
+- `p193.08` q u e d o m l t e i e u o m l d p o e s r o l r e t e r e s d i e t e s l o n s i r e q u e o e n e u o · u e
+- `p193.09` t e u t e s · t o s e p b i e l d i s y s g s s i l a e l i e r e l e a t ? ? ?
+- `p193.10` e i a p a l e o r t g m a e s y a r l e q u e i e d e p e r l e s · t o s e s e s t r e t e m s i e u r s m a
+- `p193.11` p l t e n n e s e t · o l s e r u g s e n u n b o l e t a g e u r e e s t a t e a p t i r e a · e s t a d e e s
+- `p193.12` l e · t a l c e y i e r d e · e r o p a m o m e e t a y u a i · t q u e l a r · t e u e s q u e e n p e s
+- `p193.13` n r i p t a l e q u e s q u e · d e · r c l m i e q u i e s t a d o u s e l p e q u e s d i · e e t u e r s l e q u u
+- `p193.14` l i e d e l m a p d e m a e l s e i e n e p m e s r o m p r e · e d e g r e e l i e s u p e e l i e t r e s t m
+- `p193.15` l b l e l e l t <may> <Januier> i r e q u e y e t r o q c e l e l q u e i e m e t r e c e i · e a c e i e m r
+- `p193.16` e t q u e i e s u e e r s e d e d a r e r e l l i e t t e a n i e l a i s b e e l q u e p u e n u o y e p e m r
+- `p193.17` l e u r u a e r e e n t e l d r q l e m e s m e q e i a u f u e · t ? ? ? ? ?
+- `p193.18` q u e m a a r e s e n · e i · i f e r a p l u s d e u r m i · t q u e i e l e p o m p o i s u a i r e e n
+- `p193.19` l i t d u a n n e e i l m e r e s t e s i r e a <Juno> d e r e q u e l i l f a l t e s e d e s p o s e
+- `p193.20` a r a n d e m e n t p o u r <may> q e n m e u a e · t f a i r e p l s i e u r s r i · t e s a a b i y e l e
+- `p193.21` n t s s e m e s d e u l e m r s d e u l y s e t l o m e t r i e n p e u r t e s m e i a n e r l e · o n
+- `p193.22` t e l t e m e n t e t l e s p e r a n · e q u y e a l e s s e i e l e u r p d e · u p e m e q · e p t
+- `p193.23` e s l e t o l e r o n t i a m a e s d e · e s t a d q u s q e e l l u e c h s e s e p a r u a · e
+- `p193.24` p u e · e y e u e m b e e n q u e s i r e s o l b e e l e q u i l o l t e p l u s d d e s e p t · e n a
+- `p193.25` t l e l u l o r i n s · q n e u g u s p a e e s n o n · o l p e e
+- `p193.26` r l e d d e f q n · t r o · a d e l a m e i y e q r e p a r t d e s e s l e u b l e s d o u n e b g
+- `p193.27` i e n g r a n d e o c h a s i e n d y p e n s e r m a i s p e · r o p p i r e q u e <may> <Januier> m
+- `p193.28` u e n u e e y e t r o g e r a m e i e n e a r l e s n d q i s d e s e s t a t s q u i u e r o d e
+- `p193.29` n t · e n · e s t e n d r o i t · e t e n t q u p a u l t r e s n e q u e <may> <Januier> t r o g e r a u
+- `p193.30` b e n d e p r a n d r e u n e l o u e p o n · l e s e g n s m r t o u t · e n e a o · e b i e n <Juno>
+- `p193.31` p u i s i e a g e u r e r q u e · e s e r a l a p r e m i e r e · t o s e d o n t i l s e r a p a r n
+- `p193.32` l e l e l e n d e m a i n d e <may> · o r g n e m e n t s i r e s i d e t e t · h q u e d e g u s
+- `p193.33` i e p q u e s r e · u e i r e r q u e o u e c t e s e e t s i i a · u q ? ? ? ? ?
+- `p193.34` s a g a e r e s d e d e · a e t s i i a u o s · e s t t o u e u r d e s t r e · o g a b l d e d e e r
+- `p193.35` <may> <Januier> d e q e m s d i r e · e q u e i e s e l s i e p e l s e q u e · o g e i l a d q u e e s
+- `p193.36` l t s o r e l t l u l e l u a n t l e t l e f e m e n u f g r a n d m a l n e s e t u p e s o r
+- `p193.37` t e p p e a u · e m t d e r u i l e a e n s e q u e l e u s t p e u e s t r e q u e o u e t r o q l l g t
+- `p193.38` s p e t · e s t e g r o g e l a g e q u i n t o u s i o u r s p e t e d e d i g a <may> s e r u i · e
+- `p193.39` d e m e u r e e l t i e r e e t l o n s e u l e m e l t · u r e l a l a i s ? d e a u · o u p d a f l t n t
+- `p193.40` r e s q u i l f o i e l t e s t e d a d u i s · o l t r a i r e e t n e d m e r e s t e a u a i r e e s t q u q a
+- `p193.41` a · t e l i n e m e n t e t d u p n i s q u e d e l r e p s u i u r e t q u e p a r l e s m e m o i e n l
+- `p193.42` e s a l d a g a d e u r s d e p o l p n e e s · r i u e n t <Juno> t r o s e r e s u n e n o d l e g e ·
+- `p193.43` p r g m t e e t d e d i g ⟨a vous seruir et obeir aultant que nation du monde jalouse de⟩
+- `p193.44` ⟨ce qui concerne vre maiesté et grandeur et qui veuille pour accroistre voz maieste⟩ l p
+- `p193.45` ⟨grandeur et renommee⟩ e t s i d a u a l t u r e <Juno> n u e a t r o s e a u l · n n s
+- `p194.01` d e s a r t i · l s q u i g n t e s t e p r o p o s s e n u r a n · e t r o p g r e d e s n ?
+- `p194.02` i s s i r e q u e a u e · <may> d o u l · e u r a c g m s t u l g <Juno> r e m i g i s a u l t ?
+- `p194.03` <Juno> s e r o i t p o g i b l e l e t g m t a l n u i s d e s e s t a t s e t l e r s q u e
+- `p194.04` i · i <may> p r e s e n · e s a l s d i u i · u l t e l e s r e n g e r a <Juillet> b <Juno> · o
+- `p194.05` e e t o b e e r e t s · a e p o u r u r a · u q u e l s a l l a g p d e u r s g n t c t a r
+- `p194.06` e p r e g e r p o i n t <maie> <Januier> e n · e q u i o s · o n g l o i s t r o l t q ?
+- `p194.07` a u r a p n s a p l a i s i r s i i e l e · r a e g n o e s <Juno> e s u u e r t r o p n
+- `p194.08` d i r g e s s i r e q u e t e l s b r t i · l s g n t e s t e p r o p o s s e t d r
+- `p194.09` p a r a u n n t l e l e · t e o n p a r · e u x l e s q u e l s o n t u o m l u u a i p e
+- `p194.10` t o u t e u o l o l t e a e x p r n · e s s t r a n a e e r s d a s p i r e p a · e r o
+- `p194.11` p o e r l e r e s e u r e t p e e l t e s t r e l e d e p a r t e r e n t r e e u x s
+- `p194.12` n l a · d a r t o q t e g o e s d a u o a r u n · t e u d e l e u r p · e p e s q u e n e ·
+- `p194.13` a s t q u e · i p i l e m e n t a p r e s q u e p a r l e s u ? h e s d u t e l
+- `p194.14` a u r s s i r e a m d o e p t e t a l o e e l · e m g l e u t e l s a r t i u e ·
+- `p194.15` <Juno> s e r a m n l e i e n l e s u a e s a n t u o e r n u g i a l a n o b l e g
+- `p194.16` m p r e e t · a g e r t e l s a r t e · l e s e t <Juno> r e n d r e r o · p ·
+- `p194.17` a l t m n u l t a n t p l e i n e l e l t e t n b s o l l e n t q u e r s p d e ·
+- `p194.18` n t e s i r e l e s s e i p g n e u r s d i · e o n t t r o s e l e r u e i l r e m s e l e
+- `p194.19` p c a e s q u e l a s q u e a e t d e m a n · s e s · o n p a i g n e n f l a e s q n t i p
+- `p194.20` s a t e u a e t s q u a n d i e l e m r n y d e · t q u i l n a u o i t e u a u d e e n · e ?
+- `p194.21` l q u e q u e a u e · l e s a u q t r s a l l m g a d e u r s · e q u e l e s a · o n
+- `p194.22` t e l e · a r b o l a l c o g e n d o n e s t r e u o c q u e p a r l e p a p e ?
+- `p194.23` q e a d e e d a n s d e i x o u d s m s e e o m r s i e <Juno> s u l u e e t r e s t u l b l e l e n
+- `p194.24` u o u l s e r p a r u l e p r o l t e d e s p e s · t e l e u a e r e e l t e l d r e · e q ?
+- `p194.25` i r e s p o n d r e a · e u x q u e s e n q u i e r e n t d u p a g a e a q e t b q · d e
+- `p194.26` <may> <Januier> d o i · t t e l e r · a r i l s n e s e p e q c e n t e n · o r e s a g e m r
+- `p194.27` e d u · a m e u p t e a i t a r l o r d e l e p a g a e a e i o b l e r e e s a <Juno> r e n d r e
+- `p194.28` p i r e d e · e q u e l a e l p e p u t e q u e p a r l e s l e c t r e s l e s q u e r e p
+- `p194.29` l r e y t e s a u p e s a s i e n e l e u r a y u a e · t e n t e n d r e l m e u o e
+- `p194.30` t e s d e b u o e e n t u a i r e t e l e r e · u l a s o g e d e d e u x · e n e ?
+- `p194.31` l e u r e s p o u r s u m e l i r a q e a l n i r e s d e l a a u e p e · a r i e a
+- `p194.32` e r e · e r o y a q e l l e e n p a e q p o u r l e r e a a r d d e s p r e n · e s t a
+- `p194.33` r p i e l e s u e s t e n u · o r e r t c r a e g n a n t q u e s e i e n o r r i e s m l e
+- `p194.34` t e e n u e n o n l e u o u l f s t p e r s u a d e e r q u e l u e u s t g u e p e
+- `p194.35` e s q u e t o u t f u s t e l p a e e a f e n b e t e r e r · e s t e s o g p e e t
+- `p194.36` e q u e i e · o u g n e e s q u e l m u e p e u q t u l e u r d e s g e n p d r · a
+- `p194.37` <Januier> l e p r a r d o u e r a p i i e l a s u o e l e e t r i t u l b l e l e
+- `p194.38` e l e l o e n p q u o n p e u p a o e u o n b d e u e s u e n a n · e s s e i t d e · o
+- `p194.39` a u e l q u e n e s o e e p e n p o r t u l e d e d e m a n d e s e t d e d o l s d e p q
+- `p194.40` <Juno> a u r i s p a g e s a u a e r e n <Juno> e i · u s e r s i l p <Juno> s e l t
+- `p194.41` q u e l m u e a r a a e n t · o i e l e b r u i t e n a i a · o u r m d e d e · a l r
+- `p194.42` <Juno> u a e r e e n t e n b e s i r e l e s t a t d e · e r o u a u l m e a l e n d r
+- `p194.43` d e s p r i l · e p e s t r a n a i e r s p r e m e e r e m e p n t p o u r l e r e a a r
+- `p194.44` e n n e u e a t u n s e u l a <vel> r e s t d e p a u e p e n p a <vel> a r e n · e
+- `p194.45` i l i t u s e u l e m e n t a i l u a e t r o l r e l e s p s t e s d e · e a u e
+- `p194.46` t u a e · t t e n e r l e s p p a g e a s p m e r s e e r e m s e m e n t · l s q u n ?
+- `p194.47` l a d e u e · u l t e a r a n d e p o u r l e s d e s p e r · d e s e n u r a n · e e
+- `p194.48` l e · d e m i l t r o p l o n a p a r l a y e m a i a n e d o r e s n a u a n t s e
+- `p194.49` e t t o u t e g o i s i a a p r e s o e t a u p a r d d e u a i r e p a g e r · e
+- `p195.01` i l s s s t o e e n t · o r e t s d e l · r a p n t e q u e l s d e s o a e l t a m o i p · d u d a · t · a s p t e y
+- `p195.02` n n p o u r l e s r a i s o n s <cur> <may> <Januier> i m r a s · e u a d e m o n s p e u r d e m a · l e n · e
+- `p195.03` s e n a l e d i c t m a r e s · d a l r e e n s · e m a p i g n e r s u r e u i e t e n u e n a e t e d e c
+- `p195.04` o r e r t q u e p a r · e l m u l s s o n t r e d e u a b l e s n <may> <Januier> d e t r o i s o u q u a
+- `p195.05` t r e · e n t m i l u l o r e n s m e s n p e r a e a u s d u p a g e b e l a s o g l e d e · l q u p n t e m i l
+- `p195.06` u l o r y l s q u e l s p a i e n t a m u q d u p o l q l n e p a r c p a · e n n n e t p n p · e q u e l s o l t ·
+- `p195.07` i t e a u n g e m e n t a d u e r s a e r e s · s n <may> <Januier> e t q u e d q l o n a l e m a e n l e
+- `p195.08` <fortitudo> d e r l i e r d e · e d e a e u i l t e n t e o n d e u b a s t p r m n e · e t a d e r u · q u e l s o l t
+- `p195.09` t e p e o l p e s e r e u s t d e · e s t e o c u a s e q n p o u r · l e s i n u e s t e r e t ? a · n ? ?
+- `p195.10` u l e p o u e a n r n e s o n e s t · e · l o u o n d d e t o u t · e m a l · e e s u i s e n t r e d a u e l ?
+- `p195.11` n t a e p e · l s o u p c o n · q u e n t r e e m x l e <docetur> e t l e <rhetor> p e u s t q u e o ?
+- `p195.12` l u i l t e r e a e n r e p r c e q u e l e <docetur> d e n e m p u i e r e s r u p e · t a p e s ?
+- `p195.13` t e r · t u s l s m a e g e a u a · q u o t i r o o e n t g d a n s · e c · p o u r e u x t r o c e r a p
+- `p195.14` u n e a r a n d e p o r e q u i s u t e n o i t e t g u a e · t o b o e a e r · p a r s e r m e n t l
+- `p195.15` e s m a s t r u d e s n a u e r e s d e n i d e s n e n d r e · p o a n · t m a e s d e u e · e n d r
+- `p195.16` e a r e a e o l o n t q u e e s t a u <rhetor> o u a e o b i n a d u e e s t u l e u e r e d u ·
+- `p195.17` <nonne> e t q u e l e s d i · t s d e d a l s u u
+- `p195.18` e t r a · d e p t e r l a l e b e r t e ? d e o e u r s · o g g e r · e s s n u r o e a ?
+- `p195.19` o s e a u e u l u u a d e m x · e t l i l u l o r i n s d e s q u e q s e l s l u u u l i u r
+- `p195.20` o e e n t u o m r n u p r o m t e m e f t · e n t l i l u l o r i n s e t d o e b u e n t · p o u r n
+- `p195.21` i r l e s a u l t r e s · e n t l i l · d e u a n s u n · e r t a i n t e l p s m a o s c o
+- `p195.22` m p s n q u e · l e s u e · t s d e e e d a n s · e c · n e s e p u e g e n t e u · u s e r s i r q
+- `p195.23` d a u o e c o m p o s e a u e c q e <docetur> s i n s l e · o g e n d e l e n t d e <may> <Januier> n
+- `p195.24` a l a q u e y e · e l p t o u c t e a r p n d e l e n t e t s n n s e n a d u e r t i r q e s
+- `p195.25` s e i g n e m r s e t · o l s e i r u ? ? ? ? ?
+- `p195.26` i · t u l e u a u l t e t r o p l q u r d e d e s s t r g · e l r e s e ? ? ?
+- `p195.27` l e u e d e n i e r s s m r e u x e t e c e m q u o u r n i s a u <docetur> s a n s <may> p e r l e g
+- `p195.28` i o n s e e s t · e q u r u e d u e i e · r a e u n o e s o e p l u s n p e t p o e n r t
+- `p195.29` q u e e s t u n e i n t e r e g e n · e e t p r a t i · q u r s o u r d e e n t r e m u l e d e
+- `p195.30` · t <docetur> s t l e <rhetor> d e l a q u e r e <cur> u m s t u t e f s e a y s · e m n u
+- `p195.31` u r a p · q e e l e d i g e r e n t d e n t r e l <docetur> e t e m x n e s t p o i n · t u
+- `p195.32` n e · t o s e u a e n · t e o u d e g e l g l g <Juing> q e r e t a b l e e t l q u e l p r e n
+- `p195.33` d s a s o u r · e d e p l m s l o e n l e u e m
+- `p195.34` e a s e n t r e t p n e r q n e g r m g s u r m e r p o u r e m p e s · d
+- `p195.35` u i · d e l o s c o u p e f u s t q u e l s e s e l t e s t e l p q i g n t p o u r · e u a e r
+- `p195.36` e e q u i l n e u o u l e s t p u s u a p r e o e s f r u d s p e r l i t u q e e l d m e s
+- `p195.37` p e r a t e s d e t e l i r l a m e r e t p i r d e r l e s p r u a g s p s i n p s a e o q e r
+- `p195.38` d e l u p t o u t e l o e s s t d a p e s t e r t o u s l e s m a i g e a u e q u e t i r e r e e n t
+- `p195.39` e n l o p · o u e e n l a c t u r i e d e l u u u o m r n i r l e l m a r t o u l e q u i n t d u p r
+- `p195.40` f g c t e t l e t e n q u i l p u l r o i e n t · s f e e r a t e s n e n s i l i · e n t i e u s e m e o t
+- `p195.41` a l s d e s u r e t i e n p e y o i e l t t o u t · e ? ? ? ? ? ? ? ? ? ? ?
+- `p195.42` u · o u p d e d o g i a e g e s a · e u i d e d n u e m a a c s a l p q u e l e <fortitudo> l e q u e l n e
+- `p195.43` l i a d s o u o i t p e e l t e n u o u l u s t o l · q u e s u a e r r a i s o l e t p a r · e
+- `p195.44` l q u l s s q r e t i r o e e n t a u p o r t d e d n l · e c l e <docetur> s e s t s e r u e d ·
+- `p195.45` e s t e o y h a s e o l d e p m i s l a m o r t d u u e m <fortitudo> d e m p e s · d e r l e · o
+- `p195.46` g i e r c e d e d a l s · i c a u e r d e s e u a n g e r d e · e u u d e l a u a y e l e s u q u l s
+- `p196.01` i l a o p n e o n a u o i r u a u o p e s e l s d e · t s p m r a t e s p e m r o e s n u o i r r e
+- `p196.02` e l o g m r p o r t e t · e l m i m e p a e · t d a u t r e p a r t p l u s a i s e m e n t c r o e
+- `p196.03` q u e l n i a n m y e i n t e y e a e n · g e s t q u e o e d e · t <docetur> n a p a s n s t r a i n t
+- `p196.04` · r s e m e l t l e s u a e g e a m x o e s q u e l s i l a a p e s t e s d e d e s · e l d r e n
+- `p196.05` e u o m e n t m a e s l e u r n p e r m e s d a y e r n e l b e n g l m i e s t u l e l e y e m a
+- `p196.06` l e s o u b s <may> e l e g a n · e e t a m g i q u e l e <steterit> a e s · r i p t a u x g
+- `p196.07` s e · o n g r a t u l a n t d e l e l g · t e o n p a i · t e d e <may> <Januier> e t l u u m o
+- `p196.08` t o b m g a n · e c e g a e i l s e g e o e t p a r l n d e · t e l e c t r e d e l a q u e r e
+- `p196.09` e n f e r m e u n e · o q e e e n · e p g c q u e t o r l u o y m e q e o i t e e l e u a ?
+- `p196.10` n · t d e d o u b t e q u e s e t o s t q u e n e u x d e d g n p · e c e n t e n d r o n t q u
+- `p196.11` u s s t e s a c t e m e n e e t q u e q e s a g s · o l p l e u u e u e t p a s q u i o s n e s e r
+- `p196.12` t e n t e p a n d e l e n t d a u e e r u a e · t u e q u e q s o l t f n i · t e t l u i l p n e s e e r ?
+- `p196.13` t e n t a <may> <Januier> p o m r q u e p e l d r e o l e i g g n · e e t q u e l s n e q i · e l c ?
+- `p196.14` l m s s o l d u s e t n u q t r e s a e n p d e g u e a e s q e s o u e l s e l s t i m p o g i b l ?
+- `p196.15` l p p q u g e l t e n t r e t e l e r g p f e s a m o i r u e g r l e m l e s e g r a n d e s o g a e d e d e m
+- `p196.16` <docetur> a m g i q u s l e l e l u p e m p l e n e s t p l p d u l m e s m e a c o r r e t a d n e s a u ?
+- `p196.17` s p r i l c e p a u e e d e l a q u r e e t s o n t r e m i p e s e a t p e e ? ? ? ? ?
+- `p196.18` u l d e t o u p l e s p e i a l e m r p d e · e r o p a m o l e a u e · l e s q d e l p e a e c
+- `p196.19` n i q u e r m e a e t a q u l · m n e n r d n t e q u e q a e a a i g n e r i e n s m p e u e a r
+- `p196.20` l a n e p e g i t e d e l e q r t p a u e · e t p o u r l a d e b i t e e t p m r l e · e s r e l e
+- `p196.21` d e s l n r · t a n d a s e p l e s c e l t r a i l t d e d e l o u r e r s e m b p <may> o p e i g a l
+- `p196.22` <juing> s u · e t r a e p e e s t e m e n t q u e o e u r p d e s o r t e m e n t s <Juno> s e r
+- `p196.23` o n t a r a n d e l e n t a · l p r e n g e r e n <may> o p e i g a n · e e t ? ? ? ? ? p t r
+- `p196.24` e u o i r c e q u i u o m p e s t e a r e l u d e u a t a n m r o i s t r e c e q u i l s p a
+- `p196.25` t p a r · t a c u n a n d i n e l · e t i e p o u r l e l o i n s a u p a u r n m p n t s i e e ?
+- `p196.26` u a · e e n t e n d r e a <may> <Januier> a m l · e n e c s e s e d e l e s t a t d e d e f d o r
+- `p196.27` r o p a m l l e i a · t e m e r a y s i l u o u s p l a i s t · · e q u i · g n c e r n e l e d e
+- `p196.28` c e d o l t o n d e l i b e r e a m i o m r d · t u p · l u p l m s e s t d e l e n t e p e m e n
+- `p196.29` u o u <fortitudo> p o q u r l e q u e l l e s s e i a n e m r s d e · e r o i a m l l e · s ?
+- `p196.30` a u l · u e l e n t e n d i g e r e n t ⟨L'occasion en est qu'aux estats tenuz a Varsovie⟩
+- `p196.31` ⟨lors de lelection le Jour de vre coronnement fut prefix au troisiesme de octobre⟩
+- `p196.32` ⟨et par mesme moyen advise que lenterrement dudict feu roy seroict faict huict jours⟩
+- `p196.33` ⟨auparavant / Ceux de la petite polone ont adverty la noblesse au Jour de la sainct⟩
+- `p196.34` ⟨michel pour se trouver audict enterrement et font apporter le corps a ce Jour en⟩
+- `p196.35` ⟨ceste ville avec lequel vient lInfante / Les lithuans remonstrent que puis⟩
+- `p196.36` ⟨que vre maieste coronnement ne peult estre le troisiesme de octobre Il est⟩
+- `p196.37` ⟨raisonnable que lenterrement soit differe Jusques a la sepmaine precedente⟩
+- `p196.38` ⟨ledict coronnement et quautrement Il leur reviendroit a grande Incommodite et⟩
+- `p196.39` ⟨a grands frais de faire deux voiages de lithuanie Ici et que satisfaisant⟩
+- `p196.40` ⟨a ce qui a este cy devant advise Ils pourront estre soulagees en sorte quapres⟩
+- `p196.41` ⟨avoir asiste aux obseques dudict feu Roy Ils pourront tout dun mesme⟩
+- `p196.42` ⟨pas aller au devant de vre maieste / Larchevesque et ceulx de la grand⟩
+- `p196.43` ⟨polone sont de ce mesme advis mais ceulx de la petite polone ne se peuvent⟩
+- `p196.44` ⟨vaincre et sexcusent sur les frais qui seront plus grands a lentretenement⟩
+- `p196.45` ⟨de ceulx qui sont pour la garde du corps Et sur ce quils ont a ce Jour mandé⟩
+- `p196.46` ⟨les princes voisins qui y feront trouver leurs ambassadeurs⟩ s u r e s
+- `p197.01` d e s p e p · t u p a r l a m o p e d e u i e u e p a r l e m o e e n d u n · o u p e e r q u e l e c e d r e o
+- `p197.02` n o n d u s e e u m r · a r l e s o u d r e n l a a e r e g e q u e s i <may> <Januier> e n u a i s e e e n t
+- `p197.03` t o u · d e r q u e l n u e l o t a <cur> i e · r e p q u i l l e s e r o e t d e g i · i l e d e u ? r e
+- `p197.04` r e l e · r p e l e s d e · t s p o s t u s l e s q u e y e s i l e r t e n t a p a n d e l e n t p o n r l a
+- `p197.05` n e a o t i t a t i o n d i t a l e e q u a n t a u <adhuc> i a y c e g p u n e · q u e n u e · u e l m u · l e
+- `p197.06` q u e l a u o e t e s t u e l u e e e u e r l u y p n r l e s <Quintus> p o u r l e t r ? e t e d e l a p
+- `p197.07` a e x l a ? r a n d e r e n l g d e u o ? m e r t u s s i r e e t d u s u e · t e e r e s l e s q u e y e s
+- `p197.08` d i ? u <Juno> a d o u g s l a r e n d u e t l e t e e n t e s t o u e e t a n s o r d e l t r e u e
+- `p197.09` p o u r m n a n l a q u e y e n l l u e d e m a n d e e t s s u l e l e n t i u s q u s a u <may> c o r e u e d
+- `p197.10` e n t e t l a d i · t c e l u y l m e e n r e t o u r n o i t q u e · e t e r a l l u u a u n e · t u l e t ?
+- `p197.11` e y e p r a e e u r q u e l l a · o n t r n e n t d e l u u p e r m e y r e q u e s e <may> <Januier> e s
+- `p197.12` t o e t e · i a l a s a i n t l a r t e n l s e s t a t s l a s s i e e r o i e n t d e a a e r e u n e p
+- `p197.13` a i x p l u s r s t r o e y e e t a g e u r g a u e · l m e q u e y e n a e l · o r e s s t e a u e u l e
+- `p197.14` p r d e l c e g e u r s r o y s e t q u e s e <may> <Januier> l e u e n o e t a u d e · t i o u r d e l a p a i n d
+- `p197.15` l n r t i n i l s e r o e t p r o · e d e a u n e l o c ? r e e l e · t e o n a l a q u e y e i l a d e l i
+- `p197.16` e r e d e n u o u e r p o u r d e m a n d e r p e r o y a u l m e u t s p t e u · u s e d e · e q u e
+- `p197.17` c i b e u a n t e · l a u o e t o a u s u s u p e u d e r e s e u t e s · r e p t a u u e s t a t a d e · e p · u
+- `p197.18` a u l m e e t d e · e q u e l n y a u o e t s n u o u d s e s a m l a g a d e u r p e t t a l t p o u a
+- `p197.19` · q n u e r m e r l a d e · t e t r e u e a u e c <maia> <Januier> q u e p o m r s a · q g e r i r q u
+- `p197.20` e l q u e p a r t e n · e r e · u a u l m e e n · a e q u e <maia> <Januier> n e u e n t i · e d e d e a n s
+- `p197.21` l a s a e n t l n r t e n i l a d e s p e s c a e · d u s e a s e p a m a a g a d e u r s · l e s q u e l s p o n
+- `p197.22` · t s u r l a u r o l t e e r e d e · l i t u a n e e q t o n t e n u e u e d e · d e · a p o u r d e m a n
+- `p197.23` d e r · l e s a u u · o n d m i · t q u a n d a l n d e g a i · t e q u o n a u o i t f u e · t f r u i ?
+- `p197.24` q u e l a u o i t r e · e u e d i t a r t a r e s i l n e n e s t r e e n a i l s e q u e m a d e · t l e
+- `p197.25` d e · t a l b a g n d e u r i p e e n d i t i l q u e d e l a b a t n i y e q u e u u t e l t r e o ?
+- `p197.26` l o s · o u i t e e t l e s t a r t a r e s u a d e n x a n s s e s u o r u e s · s o l n t · t r
+- `p197.27` n t d i l i n u g s q u e o n a p a s l o i e n d e l t r e p r e n d r e b e a u · o u p e p o m a l e i o u r
+- `p197.28` d d n y a i l s i e s t l a l e t f u a n e u p a i s e a l e e t n e a r i e n a ? r a e l d r e e n · e
+- `p197.29` s t e d e e y e t e n u e a · r a u o q u e e o n t e s t e l e u e s l e · t r e s d u m · l u e t
+- `p197.30` d u l a d o m e t b a s · f a p a r l e s q u e y e s i l s s e · o n a r a t u l e l t d e · e q u
+- `p197.31` e s u i u a n t o e u r l p l d e l e n t i l s <Juno> o n t e s l e u s i r e p u u s q u a i n
+- `p197.32` s e e s t o e t q u e i l s n o n t t r o q c a e n t r e u e u x d o p e a g e r d i g n e p o u r
+- `p197.33` t e l e r l u r o i a u l m e e t e l o u l t r e a d u e r t e g e m t l e s p o l e n o i s d e n t
+- `p197.34` r e t e n e r l e s a r i a n · e s e t a m e t i e s a n · i e u e s d e p a i e r a u u t a r t r
+- `p197.35` a r e s l e u r p e l s i o n · e q u e f a i s a l t l e ⟨plus⟩ l e u r o g r e s e · o u r s ·
+- `p197.36` e l t r e l e <adhuc> · o g e a u g i a l ? l e s a d u e r t i s t q u n l r o m r a l a p n i x
+- `p197.37` d u i l s o l t e n s e m b l e s i l s p e · o m p o r t e n t a u o t r e m e l t u e p u i s ·
+- `p197.38` s l e · t r e s e s · r e p t e s p a r l e ⟨plus⟩ l e s s o l d a t p q u e l i p o l o l e e s t i e
+- `p197.39` u e l t s u r l a u r o n t i e r e d e l a p o ? d o l i u e t l e s q u e l s i l s a <nil> e l t ·
+- `p197.40` o s a q u e s s o l t e n t r e s s u r l e s t a r t a r e s e t o l t p i y e u n a r a n d
+- `p197.41` p a i s m i s e n r o u t e q u e l l u e s t r o u o e e s d u a r a n d s e i g n e u r e t p r i s t u
+- `p197.42` u i · t p i e · e s d a r t i y e r i e u e q u i a l e r u e p y e u s e m e n t i r i t e l e d e · t
+- `p197.43` a r a n d s e i g n e u r l e q u e l p a r l e m a d o l e t b a s q u a n u a e · t e s · r i p r e q u e
+- `p197.44` s i · e t o r t n e l u u e s t a i t r e p a p i l l e u e r o i t u i u e l e n t r e s e l t i r a u x
+- `p197.45` p o l o n e i s l u s q u e l s l e i · t b a s · d a u i s o e t s e l e · e n t i e r p a r · e q q f e
+- `p197.46` a l a u a u e u r e t a u · o g e n d e l e n t d u d e l u i l s a u r o i e l t e s l e m <maie>
+- `p197.47` <Januier> m a i s q u e · u s t e i n i u r e t o u · t o i t d e s e p r e s l e d e · t p r a n d p e i g
+- `p197.48` n e u r q u e o u a n t · e s e r o i t s o l p r o p p e u i l s q u i s e r o i t <fortitudo>
+- `p197.49` i l n e l u u p o u p q e t p a r d o u e r e t q u e l e ⟨plein⟩ e s t i m o e t p l u s q n d e s e s s u a
+- `p198.01` i e · t s q u e d i x p o l o l o e s o n a d e s p e s · s e d i · p u e r p l e d e p t a r a n d · s i e ?
+- `p198.02` e t u e r s l e s t a r t a r e s l e s q u e ? l s a u g i e s t o i e n t e n a r l e s a f l d
+- `p198.03` n d o u l · e r e t u a i r e i u s t i · e d e s d i · t s s o l d a t s e t r e p a r e r l d o i
+- `p198.04` q u i l s o n t u a i · t e t s e r e n d l e p a i s d e · e c o s t e l a p a i s e b l e t o u t
+- `p198.05` s s i r e <mars> <Januier> a c u i s e r a s e l s e r a b o n d e n e s · r i p r e a u ⟨plus⟩
+- `p198.06` l o n s i e q g r d a · q s a u i n q u e p e n d a n t <may> m e n u e i l n e s o i t r e e g
+- `p198.07` e p r i l s s e r e i e r e p r e n d r a p l e d e d a n s d e l a p o l o l g p o u r <Juno> u a i r
+- `p198.08` t e n d r e q u e n · e s t e u i y e d e c r a · o u i e d e p u i s d e m x o u t r o i s l o i
+- `p198.09` u n · a s t e y a n i e u n e a e n t i l t o g e r i · r e l e q u e l e l t r e t i e l t d e u x
+- `p198.10` u t e u a m x e t p l u s i e u r s s o l d a t s a u i n d i · t i l d e t e n i r o e s · t o s i e l s
+- `p198.11` r e t e · o n t r e <atque> e t p a r · e q u e i e · o u a n o · u q u e i l s a p e n d d e r e · ?
+- `p198.12` g p a l d e r · e q u i l l m u p l a i r a e n e s t r e u a i · t ⟨Voila Sire tout lestat de⟩
+- `p198.13` ⟨duquel je ne fauldray de donner encorres advertissement a vre maieste aussy tost que jauray⟩
+- `p198.14` ⟨peu apprendre quelque chose qui soit digne delle Laquelle Je supplie treshumblement⟩
+- `p198.15` ⟨vouloir pardonner si par ceste longue despesche et mal digeree Je lay ennuyee mais le⟩
+- `p198.16` ⟨desir de nobmetre chose quelconque ma faict estendre plus longuement affin que de tout⟩
+- `p198.17` ⟨discours vre maieste recueillist ce qui feroit pour son service⟩
+- `p198.18` ⟨Atant Sire je prie dieu quil tienne vre maieste en parfaicte sante tresheureuse et longue⟩
+- `p198.19` ⟨vye De Cracovye ce xve Sepbre 1573⟩
+- `p198.20` ⟨Vostre treshumble et tresobeissant serviteur⟩
+- `p198.21` ⟨Bazin⟩

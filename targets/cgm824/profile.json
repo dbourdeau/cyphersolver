@@ -20,8 +20,8 @@
     "source": "No decipherment found with the text."
    },
    "length": {
-    "tokens": 43,
-    "distinct": 16,
+    "tokens": 49,
+    "distinct": 18,
     "unit": "letters",
     "measured": true,
     "file": "transcription.txt"
@@ -111,10 +111,10 @@
   "contribution": [
    "transcription"
   ],
-  "fraction_read": 1.0,
+  "fraction_read": 0.875,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 8 of 8 words; a word that needs a mended letter, or is doubtful or open, is a hole",
+  "fraction_read_source": "decode.py --check: 7 of 8 words; a word that needs a mended letter, or is doubtful or open, is a hole",
   "verification": [
    "key confirms"
   ],
@@ -135,9 +135,23 @@
     "role": "new cipher with solution",
     "date": "2026-12-24",
     "note": "Luca Di Santo with Claude (Claude Code): finding, transcription, key, reading and translation (issue #3486)"
+   },
+   {
+    "who": "houtrouw",
+    "role": "verification",
+    "note": "second look at the coded words; the \"et\" of line 3 is in clear, the last coded word is cr2escit (issue #3777)",
+    "date": "2026-12-24",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3777",
+    "published": false
    }
   ],
-  "gaps": [],
+  "gaps": [
+   {
+    "item": "the last coded word, cr2escit",
+    "blocker": "illegible",
+    "detail": "a sign like the figure 2 before the e: the figure written beside the letter, or a round r in a word in clear"
+   }
+  ],
   "texts": [
    {
     "doc": "cgm824",
@@ -148,18 +162,18 @@
     "translation": "translation.md",
     "language": "la",
     "state": "read",
-    "read_share": 1.0,
+    "read_share": 0.875,
     "cipher_words": 8,
-    "holes": 0,
-    "floor_used": false,
+    "holes": 1,
+    "floor_used": true,
     "summary": "Eight coded words in a short Latin recipe; the rest is in clear: \"Recipe cor caprinum et sagwinem eius simul ad aliquam cultellam et semina ibi intus petrosilium et pone in fundo pigwedinem intus et crescit immediate etc.\"",
     "note": "Words are counted as the reading divides them.",
     "reading_review": {
      "grade": "A",
-     "by": "PR review of #3486 (AI agent, for the maintainers); not a person",
+     "by": "PR review of #3777 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "date": "2026-12-24",
-     "note": "The coded words were read on the scan and agree with the transcription."
+     "date": "2026-12-25",
+     "note": "Seven coded words read on the scan and agree with the transcription; the eighth, cr2escit, has a doubtful sign."
     }
    }
   ]

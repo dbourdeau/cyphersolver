@@ -185,7 +185,7 @@ def audit(write=False):
     counted = [c for n, c in counts.items() if n != "347"]  # 347: decoded, not read
     total = sum(c["cipher_words"] for c in counted)
     holes = sum(c["holes"] for c in counted)
-    assert (total - holes, total) == (576, 848)
+    assert (total - holes, total) == (622, 848)
     if not write:
         out = json.loads(read("profile.json"))["outcome"]
         assert len(out["texts"]) == len(counts) == 15

@@ -1,0 +1,1 @@
+Comandante González Fernández me dice: ayer tarde díjome jefe Palomas [que] acábanme dar noticias ciertas que en Terrero, sito entre Boca Grande y Espía, encuéntranse recientes huellas de gente a pie en buen número. Hónrome comunicarlo a usted para su superior conocimiento.

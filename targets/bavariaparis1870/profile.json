@@ -196,6 +196,146 @@
     "image_quality": "good",
     "notes": "Read again on a scan about 4700 pixels wide by one model reader who knew the table and the earlier results. The first reading, from a 900-pixel scan, is kept in verification/rome1870/transcription-900px.txt. No human check."
    }
+  },
+  {
+   "id": "S1",
+   "read": "read",
+   "shelfmark": "Bayerisches Hauptstaatsarchiv (BayHStA), Gesandtschaft Päpstlicher Stuhl 502, image 33",
+   "date": "23 Feb 1915",
+   "year": 1915,
+   "country": "Bavaria",
+   "route": "Foreign Ministry (Munich) -> Bavarian legation at the Holy See (Rome)",
+   "places": {
+    "from": "Munich",
+    "to": "Rome"
+   },
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The legation's decipherment of 1915, image 34; seen before the last values were fixed."
+   },
+   "length": {
+    "tokens": 107,
+    "distinct": 41,
+    "unit": "code groups",
+    "measured": true,
+    "file": "houtrouw/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA scan (gda.bayern.de, CC0); not in this repository",
+    "image_quality": "good",
+    "notes": "Read twice by one model; the figures of images 33 and 56 were compared by the review with a crop of the scan."
+   }
+  },
+  {
+   "id": "S2",
+   "read": "read",
+   "shelfmark": "Bayerisches Hauptstaatsarchiv (BayHStA), Gesandtschaft Päpstlicher Stuhl 502, image 46",
+   "date": "6 Dec 1915",
+   "year": 1915,
+   "country": "Bavaria",
+   "route": "Foreign Ministry (Munich) -> Bavarian legation at the Holy See (Lugano)",
+   "places": {
+    "from": "Munich",
+    "to": "Lugano"
+   },
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The legation's answer of 28 Dec 1915 names the word, image 46 right."
+   },
+   "length": {
+    "tokens": 8,
+    "distinct": 8,
+    "unit": "code groups",
+    "measured": true,
+    "file": "houtrouw/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA scan (gda.bayern.de, CC0); not in this repository",
+    "image_quality": "good",
+    "notes": "Read twice by one model; the figures of images 33 and 56 were compared by the review with a crop of the scan."
+   }
+  },
+  {
+   "id": "WA",
+   "read": "read",
+   "shelfmark": "Bayerisches Hauptstaatsarchiv (BayHStA), Gesandtschaft Wien 1712, image 55",
+   "date": "Feb 1870",
+   "year": 1870,
+   "country": "Bavaria",
+   "route": "Princess Hohenlohe (Vienna) -> Prince Hohenlohe (Munich)",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None in the 288 images of the volume."
+   },
+   "length": {
+    "tokens": 52,
+    "distinct": 33,
+    "unit": "code groups",
+    "measured": true,
+    "file": "houtrouw/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA scan (gda.bayern.de, CC0); not in this repository",
+    "image_quality": "good",
+    "notes": "Read twice by one model; the figures of images 33 and 56 were compared by the review with a crop of the scan."
+   }
+  },
+  {
+   "id": "WB",
+   "read": "read",
+   "shelfmark": "Bayerisches Hauptstaatsarchiv (BayHStA), Gesandtschaft Wien 1712, image 56",
+   "date": "16 or 18 Feb 1870",
+   "year": 1870,
+   "country": "Bavaria",
+   "route": "Princess Hohenlohe (Vienna) -> Prince Hohenlohe (Munich)",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None in the 288 images of the volume."
+   },
+   "length": {
+    "tokens": 52,
+    "distinct": 28,
+    "unit": "code groups",
+    "measured": true,
+    "file": "houtrouw/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA scan (gda.bayern.de, CC0); not in this repository",
+    "image_quality": "good",
+    "notes": "Read twice by one model; the figures of images 33 and 56 were compared by the review with a crop of the scan."
+   }
   }
  ],
  "system": {
@@ -246,14 +386,15 @@
    "verification/rome1870/measure4/mesure4.py",
    "scripts/rome1870.py",
    "docs/_check_profile.py",
-   "docs/_check_reading.py"
+   "docs/_check_reading.py",
+   "houtrouw/replay.py"
   ],
   "models": [
    "claude-opus-5-6",
    "claude-sonnet (second reader; version not recorded)"
   ],
   "first_date": "2026-12-22",
-  "last_date": "2026-12-23"
+  "last_date": "2026-12-25"
  },
  "solution": [
   {
@@ -358,6 +499,34 @@
    ],
    "what": "Measure 4, frozen with an outside timestamp before the run: the 81-cell table, one shift per sheet chosen on the first half and measured on the second. 95 of 102 covered groups agree (93.1%; bar 70%); best of 200 shuffled tables, each choosing its own shifts, 26.1%. MET. Shifts 27, 19, 22 and 30. Not blind: the earlier results and the maintainer's trial were known.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Jacob Houtrouw, with Claude (issue #3751): two messages of 1915 to the legation at the Holy See are in the same table under a columnar transposition with place names as key words, undone from the ministry's instruction in the same file. The table, unchanged, gives 105 of the 106 numbers of the first message that carry a value, as the clear text of 1915 has them; five open cells filled, two probable cells sure.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Jacob Houtrouw, with Claude (issue #3815): two private telegrams of Princess Hohenlohe, Vienna, February 1870, without a clear text, read with the table unchanged; the first number is the Chiffrant. WB is first of its 90 positions and above 4,000 shuffled tables; WA is first too, but 18 of 240 shuffled tables with a free position do as well, so WA rests on WB and on its sense.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: houtrouw/replay.py undoes the transposition and decodes the four messages; output as given in the issues. The figures of S1 and WB compared with one crop each.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -405,6 +574,13 @@
     "role": "key or decipherment used",
     "note": "Clear texts written on the legations' own drafts, in Paris and in Rome; the key was learned from the Paris ones.",
     "date": "1870"
+   },
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "note": "with Claude: two messages of 1915 (Päpstlicher Stuhl 502) and two telegrams of February 1870 (Wien 1712) found and read with Brice Dudout's table; the transposition of 1915 explained from the ministry's instruction; cells added in houtrouw/key_added.tsv",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3751"
    }
   ],
   "gaps": [
@@ -412,11 +588,6 @@
     "item": "298, 'geben' (group 36)",
     "blocker": "workable",
     "detail": "The sheet has 69 (für) where the sense wants 97 (be); the Munich draft would settle it."
-   },
-   {
-    "item": "17 cells of the key",
-    "blocker": "workable",
-    "detail": "Nine without a value, eight with a single use; none is needed for 298 or 306."
    },
    {
     "item": "Print not consulted",
@@ -427,16 +598,32 @@
     "item": "Rome sheets, second reader",
     "blocker": "workable",
     "detail": "One reader, who knew the table; a blind second reading of the 220 groups is owed."
+   },
+   {
+    "item": "Cells 41, 42 and 64 without a value; 22, 49 and 86 probable",
+    "blocker": "no-key-material",
+    "detail": "after houtrouw/key_added.tsv; none is needed for the six texts"
+   },
+   {
+    "item": "WA, 'Bray' written b-et-r-b-a-y and 'räthe'",
+    "blocker": "too-short",
+    "detail": "two words with a doubt in fourteen; the ministry's copy or the Hohenlohe papers would settle them"
    }
   ],
-  "fraction_read": 0.964,
+  "fraction_read": 0.963,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "Sure words: 17 of 18 in 298 and 10 of 10 in 306, 27 of 28; the contributor's count.",
+  "fraction_read_source": "Sure words: 17 of 18 in 298, 10 of 10 in 306, 27 of 27 in S1, 1 of 1 in S2, 12 of 14 in WA, 10 of 10 in WB: 77 of 80. With the 81 cells alone S1 has 26 of 27 (keit open) and S2 0 of 1 (hin open).",
   "texts": [
    {
     "doc": "298",
-    "reading_review": {"grade": "A", "by": "PR review of #3090 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the German as sentences against the decryption and the English: three connected sentences, 17 of 18 words sure. Every cell used is met in a sibling piece with its clear text. Image not opened in this review."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3090 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Read the German as sentences against the decryption and the English: three connected sentences, 17 of 18 words sure. Every cell used is met in a sibling piece with its clear text. Image not opened in this review."
+    },
     "label": "16 July 1870: report in person, hand over to Rudhart",
     "transcription": "transcription.txt",
     "decryption": "texts/decryption_298.txt",
@@ -452,7 +639,13 @@
    },
    {
     "doc": "306",
-    "reading_review": {"grade": "A", "by": "PR review of #3090 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the German as a sentence against the decryption and the English: connected, 10 of 10 words sure. Every cell used is met in a sibling piece with its clear text. Image not opened in this review."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3090 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Read the German as a sentence against the decryption and the English: connected, 10 of 10 words sure. Every cell used is met in a sibling piece with its clear text. Image not opened in this review."
+    },
     "label": "18 July 1870: travel money for military men",
     "transcription": "transcription.txt",
     "decryption": "texts/decryption_306.txt",
@@ -465,8 +658,96 @@
     "floor_used": true,
     "cipher_words": 10,
     "holes": 0
+   },
+   {
+    "doc": "S1",
+    "label": "23 February 1915: reports to the Cabinet without the new transposition",
+    "transcription": "houtrouw/transcription.txt",
+    "decryption": "houtrouw/decryption.txt",
+    "reading": "houtrouw/reading_S1.md",
+    "translation": "houtrouw/translation_S1.md",
+    "language": "de",
+    "summary": "The ministry tells its legation in Rome to go on enciphering reports to the King's Cabinet with the disk alone.",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 27,
+    "holes": 0,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3751 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Three connected sentences, 27 of 27 words, the same as the decipherment of 1915 but for 'umzustellen' (there 'umstellen')."
+    }
+   },
+   {
+    "doc": "S2",
+    "label": "6 December 1915: the key word for 1916",
+    "transcription": "houtrouw/transcription.txt",
+    "decryption": "houtrouw/decryption.txt",
+    "reading": "houtrouw/reading_S2.md",
+    "translation": "houtrouw/translation_S2.md",
+    "language": "de",
+    "summary": "The fixed key word of the transposition for 1916: Hindenburg.",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 1,
+    "holes": 0,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3751 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "One name, fitted into a clear sentence and repeated in the legation's answer."
+    }
+   },
+   {
+    "doc": "WA",
+    "label": "Vienna, February 1870: if Bray accepts",
+    "transcription": "houtrouw/transcription.txt",
+    "decryption": "houtrouw/decryption.txt",
+    "reading": "houtrouw/reading_WA.md",
+    "translation": "houtrouw/translation_WA.md",
+    "language": "de",
+    "summary": "Princess Hohenlohe thinks her husband could become envoy in Vienna if Bray takes his place in Munich, and speaks against Perglas.",
+    "state": "read",
+    "read_share": 0.857,
+    "cipher_words": 14,
+    "holes": 2,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3815 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Connected German; two of 14 words carry a doubt (Bray with two numbers too many; räthe)."
+    }
+   },
+   {
+    "doc": "WB",
+    "label": "Vienna, 16 or 18 February 1870: Bray will not take the portfolio",
+    "transcription": "houtrouw/transcription.txt",
+    "decryption": "houtrouw/decryption.txt",
+    "reading": "houtrouw/reading_WB.md",
+    "translation": "houtrouw/translation_WB.md",
+    "language": "de",
+    "summary": "Bray seems determined not to take the ministry, and talks of Perglas.",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 10,
+    "holes": 0,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3815 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "One connected sentence, 10 of 10 words, no letter changed."
+    }
    }
   ],
-  "notes": "Both texts are under 40 words and are counted as read under the short-text floor. That 298 is a recall under cover of leave is an interpretation, not in the text. The four Rome sheets are not listed under texts: their clear text is of the time, and the machine output of the key is in texts/decryption_rome_*.txt. They count as decoded, not read."
+  "notes": "Both texts are under 40 words and are counted as read under the short-text floor. That 298 is a recall under cover of leave is an interpretation, not in the text. The four Rome sheets are not listed under texts: their clear text is of the time, and the machine output of the key is in texts/decryption_rome_*.txt. They count as decoded, not read. 25 Dec 2026: four more texts in the same table (houtrouw/); the table was in use from February 1870 at the latest to October 1916 (Päpstlicher Stuhl 502, image 50)."
  }
 }

@@ -34,7 +34,7 @@ Downloaded, not viewed: 11974; 12203 t. II-V.
 - Key files 0020_1061 to 1067 and 0009_2_2.13_1110 parts 1-15 (927 pp.) first, then the Calles, Torreblanca and Obregón files around existing entries.
 - Viewed whole: xp68km48v, q811kn95x, nc580q09v, dr26z252z, j67317648, 0r9677440, ft848v664.
 - All others by OCR; pages with number or letter groups or cipher words were flagged, and most flagged pages were opened.
-- Flagged, not opened (May-November 1923): 7w62fb210, 5425kc98x, gh93h152d, gb19f798k, p2676z10g, bv73c241r, 2r36v0728, 0c483m32s, zk51vj89t, rx913r916, pk02cc84b p. 5, w6634574v p. 3, v405sc70r p. 36, wd375z468 pp. 20-44. Clear copies stood beside the cipher in every neighbour opened.
+- Flagged, not opened (May-November 1923): 7w62fb210, 5425kc98x, gh93h152d, gb19f798k, p2676z10g, bv73c241r, 2r36v0728, 0c483m32s, zk51vj89t, rx913r916, pk02cc84b p. 5, w6634574v p. 3, v405sc70r p. 36, wd375z468 pp. 20-44. Clear copies stood beside the cipher in every neighbour opened. (5425kc98x and gh93h152d are now used in [galvan1923](../../../targets/galvan1923/NOTES.md), 26 Dec 2026.)
 
 ## Routes and robots.txt
 - Colmex: `repositorio.colmex.mx/catalog.json?...`, `/concern/archival_documents/<id>`, `/downloads/<member id>`. robots.txt: allows `*`, disallows named AI crawlers (ClaudeBot, GPTBot and others), and signals search=yes, ai-train=no. The client sent a generic agent name, `cipher-catalogue-research/1.0`. The coordinator should decide whether that signal is acceptable for later runs.
@@ -59,3 +59,6 @@ None is in `ready.json`. No search limited to ww1ciphers.com was run, because no
 
 **Decision, 23 Dec 2026:** Colmex stays closed to scripts and agents. Its robots.txt bars AI crawlers by name, Anthropic's included, and Daniel
 agreed to leave the unread files (about 455) unless Colmex gives permission.
+
+**Changed by Daniel, 27 Dec 2026:** submissions from contributors that use Colmex files are accepted, whatever tool was used to
+open the files. The same holds for any other archive whose rules bar bots.

@@ -1,3 +1,4 @@
+- L'Écho de Paris personal column, 1884-1938, by the BnF text files (`research/sweep_2026-12-26_echo_de_paris`): 6,816 columns searched, 2 systems entered (12792, 12793), the rest read by the solver; notices the scan garbled were not seen. Three systems added from Le Figaro (12794-12796). Not looked at: 17 notices in The Times; other Paris papers with a personal column.
 - BNCF Ginori Conti 29 visual paging (`research/sweep_2026-12-19_ginori_conti_paging`): all 111 units paged (about 6,250 images), closed; 5 promoted (11348-11350, 11352, 11355); glossed leaves left as partly_read leads (11351, 11353-11365, 11367-11372).
 # Sweep coverage: what has not been swept
 
@@ -18,6 +19,7 @@ done, and search with `research/archive_sweep_2026-10/known.py` before starting.
 
 | Area | Archives | Found in the repo |
 |---|---|---|
+| Bodleian and British Library | Greek manuscripts: end leaves and flyleaves | Reserved by Andrew Beling (issue #4424) from 27 Dec 2026 to 26 Jan 2027; Barocci first, about 100 books |
 | Malta | The Order's archive, National Library | One passing mention in sweep notes, no entries |
 | Balkans | Dubrovnik/Ragusa, Croatia, Slovenia, Serbia, Bulgaria, Greece | No entries |
 | Russia | RGADA, AVPRI | No sweep notes or shelfmarks match |
@@ -569,5 +571,60 @@ ONB (leads 2832-2837), retry 15 Nov: api.onb.ac.at manifests 504 and the new vie
   Riksarkivet volumes (`nordic`, `nordic2`); Romanian archives online, Risorgimento museum, Czartoryski volumes (`southeast`).
 - **Sampled, not closed:** CEHM-Carso cards that do not mention cipher (about 1% of the XXI cards opened hide one; confirmation letters from consuls and agents are the best vein, `cehm5`);
   the 413 consul and agent cards gave none (`mexico5`). Nationaal Archief 2.01.08 inv. 301, 315, 326 and 358 were viewed at every fourth scan.
-- **Left, listed in the lane READMEs:** 20 Penn volumes (`penn4`); about 17 Fagel numbers and most of 2.01.08 (`nordic2`; inv. 269, 271 and 272 were paged in full and 249, 250 in part by Team CIARA, 24 Dec 2026, issue #3636; still open: 245-247, 268, 302-305, 314, 316, 327-331, 344, 356, 363A, 395, 417, 221-225, 306-308, 330-332 and 88-91); DCXXI boxes 11-17 (`mexico5`).
+- **Left, listed in the lane READMEs:** 20 Penn volumes (`penn4`); about 17 Fagel numbers and most of 2.01.08 (`nordic2`; inv. 269, 271 and 272 were paged in full and 249, 250 in part by Team CIARA, 24 Dec 2026, issue #3636; still open: 245-247, 268, 302-305, 314, 316, 327-331, 344, 356, 363A, 395, 417, 221-225, 306-308, 330-332 and 88-91; minimumnz, issue #4122, 26 Dec 2026, by small images: inv. 318 all scans, inv. 395 the pages with numbers, inv. 348 and 330 every 3rd to 6th scan with no pages of numbers seen, inv. 50, 52, 119 and 124 in part); DCXXI boxes 11-17 (`mexico5`).
 - **Not done:** US newspapers (Library of Congress refusals); the Italian state archives (closed to scripts).
+
+## BnF Greek manuscripts, 25 Dec 2026 (`sweep_2026-12-25_bnf_greek`)
+
+Five texts found and deciphered (Grec 1038, Grec 2228, Coislin 126, Supplément grec 223 and 636), each with its own target; one row left open (Grec 2558 f. 42r, 22 signs).
+
+- **Swept:** Ruelle's 1913 list and Omont's index; the text of 4,428 online notices (Grec, Supplément grec, Coislin); the first five and last six images of 258 digitised volumes on medicine, magic, astrology, alchemy or divination.
+- **Not swept:** the end leaves of the other 3,300 or so digitised volumes (about 36,000 images), and the insides of all volumes beyond the leaves named in a notice or a printed list. Two of the five texts were in no catalogue, so this is
+  the best vein left. Also about 800 volumes without images, the 563 shelfmarks missing from the online notices (Omont's index only), and Greek papyri.
+- **Route:** `openapi.bnf.fr` IIIF and BnF Archives et manuscrits by curl; no bot check met.
+
+## BnF early Latin manuscripts, 5th to 9th century (25 Dec 2026, `sweep_2026-12-25_bnf_latin_early`)
+
+- **Swept:** cipher terms in Archives et manuscrits; Bischoff 1954 read in full for BnF items; first and last leaves of 12 early books. 3 rows: Latin 7503 f. 92v (numeral row, read in part by Bischoff, fuller reading proposed), Bischoff no. 59 (unread, wrong shelfmark "NAL 1489", not located), Latin 12048 f. 264r (probable reading only). Latin 2772, 2824, 974 and NAL 1443 are read.
+- **Still unswept:** paging of the other pre-900 Latin books (lists: CLA V, Bischoff *Katalog* III), Greek books before 900, papyri. Coptic: see the next section.
+
+## BnF Coptic manuscripts (25 Dec 2026, `sweep_2026-12-25_bnf_coptic`)
+
+- **Swept:** cipher terms in Archives et manuscrits (0 hits); Copte 102, 132 (1), 151, 155, 156, 161 (6), 161 (9), 162, 163, 164 and 166 viewed whole at contact-sheet size; the colophons of 129 (12) f. 42, 131 (7) f. 35v and 132 (1) enlarged. **No cipher, 0 candidates.** Weak negative: the usual Coptic cipher uses ordinary Coptic letters and can pass for plain text at that size. The magic words of PGM IV (Suppl. grec 574) and the other PGM were tested against that cipher: nothing above chance (`magic_words_test.py`).
+- **Still unswept:** Copte 165 (II) and 174.82 (unpublished magical papyri, not digitised), Copte 133 and 161 (1) (mostly unviewed), 129, 130 and 131 beyond the leaves above, the bound books; Doresse, Wisse 1979 and Delattre 2023 (lists of Coptic cryptograms, not accessible online).
+
+## BnF Hebrew manuscripts (25 Dec 2026, `sweep_2026-12-25_bnf_hebrew`)
+
+- **Swept at catalogue level:** Hébreu and Samaritain, through Zotenberg 1866 (full text, two scans) and 60-odd terms in Archives et manuscrits. **0 candidates.** The only running cipher named is Hébreu 881, 882 and 1294 (c. 1600), already `targets/hebreu881-882`; the "alphabet crypté" of Hébreu 603 ff. 124-126 is seven angel seals (images seen).
+- **Still unswept:** paging (openapi.bnf.fr gave HTTP 429 after about 25 images): Hébreu 633, 632, 326, 763, 394, 851, 1165, 1456 first, then colophons and flyleaves of the dated volumes; Hebrew-language terms.
+
+## BnF Arabe, Persan and Turc: catalogue terms (30 Nov 2026, re-run 25 Dec 2026, `sweep_2026-11-30_bnf_oriental`)
+
+- **Swept at catalogue level:** 17 transliterated and French cipher terms in Archives et manuscrits. The first run lost hits grouped under one heading; the re-run with the fixed `bnf_am.py` reads every hit and adds 13 Oriental rows. **0 candidates**, one more alphabet lead (Arabe 2595 ff. 136v-148v).
+- **Still unswept:** paging of Arabe 2680 ff. 16-47 and Arabe 2716 ff. 151v-167 (letter science, like Arabe 2698, whose index entry does not name its cipher page); the shelfmarks in 17 Vajda index rows that the adapter drops by rule.
+
+## BnF Latin manuscripts, 10th to 13th century (25 Dec 2026, `sweep_2026-12-25_bnf_latin_pilot`)
+
+- **Sampled:** 50 digitised books, first and last leaves (481 page images), and the head and foot margins of NAL 239 and Latin 2987 throughout. **No new cipher.** 2 rows, both from the BnF catalogue: Latin 2335 f. 106r (vowel cipher, already deciphered in print in 1961: `targets/latin2335/`) and Latin 2819 f. 84v (30 red letters, unread).
+- **Still unswept:** the other books of the period, and the inner pages of these. Paging them is not recommended on this result; the catalogue's own cryptography entries are the better route.
+
+## Early medieval books outside the BnF: plan (26 Dec 2026, `strategy_2026-12-26_early_medieval`)
+
+- **First wave done (26 Dec 2026), three sweeps, leads 12799-12809.** No new unread ciphertext from before 1100 turned up on the outer leaves of 300 books. The pages Bischoff had already named gave the results.
+  - **Bischoff's eight unread or doubtful pages** (`sweep_2026-12-26_bischoff_unread`): 6 rows, 2 not leads. Reg. lat. 314 f. 117 (9th c.) is read in part, `targets/reglat314`. Not opened: Bischoff's 1981 reprint.
+  - **Vatican** (`sweep_2026-12-26_vatican_early`): outer leaves of 150 books. Four later passages read and written up (`madrid1628`, `vatgr909`, `vatgr308`, `palgr385`); 5 rows known from catalogues only.
+  - **Munich** (`sweep_2026-12-26_munich_early`): outer leaves of 150 Clm (Freising, Tegernsee, St. Emmeram, Benediktbeuern), 0 rows.
+- **Leads 12799-12809 vetted (26 Dec 2026, `vetting_2026-12-26_early_medieval`):** 1 open (12806, Vat. gr. 925 f. 1v), 4 closed, 6 waiting on a book or a photograph.
+- **Second wave done (26 Dec 2026), three sweeps, leads 12810-12811.**
+  - **St. Gallen, Bern, Karlsruhe** (`sweep_2026-12-26_stgallen_bern_karlsruhe`): pages already flagged in print or in catalogues only. Karlsruhe 340 p. 110 (800-825) read with the alphabet of Vienna 2223, `targets/karlsruhe340` (in progress: Bischoff 1952 not opened). 1 row: Karlsruhe, Aug. perg. 176 f. 32v, unread.
+  - **Iberian charters before 1100** (`sweep_2026-12-26_spanish_charters_early`): pilot, about 160 charters seen, most of them Portuguese. Five cipher signatures, all read in print; 0 rows. PARES refused scripts and Chrome.
+  - **Vatican and Munich inner leaves** (`sweep_2026-12-26_vatican_munich_inner`): ten books paged on contact sheets, no unknown system. 1 row: Clm 6411, glosses with dots for vowels, printed key: 98 Latin ones read (29 of them proposals, unchecked), 33 places unread; the German ones were printed in 1882.
+- **Still unswept, 7th to 11th century:** the Spanish charters flagged for cipher signatures (Madrid, León) and the Catalan, Galician and Leonese collections; unflagged pages of St. Gallen, Bern and Karlsruhe; Heidelberg's Palatine books (the site refuses scripts and Chrome).
+  - **Vatican:** Wilmart's Reg. lat. catalogue, CLA I, Bischoff *Katalog* III, Codices Burghesiani, the Vat. gr. catalogues for 933-1484, 1684-1744, 1963-2161 and 2255-2643, and the inner leaves of the books seen (the second wave paged a few of them).
+  - **Munich:** about 270 of Halm's 378 books before 1100 in the four ranges (no known scan number), and inner leaves. Later lead, not seen: Clm 19550 f. 244 (c. 1425, a remedy "literis secretis").
+- The plan ranks the libraries and gives tested routes. Check it before starting one, so that two sessions do not take the same library.
+
+## Einsiedeln, Stiftsbibliothek and Klosterarchiv (26 Dec 2026, `sweep_2026-12-26_einsiedeln`)
+
+- **Swept:** Meier 1899 (codd. 1-500), e-codices full text, vHMML, BStK Online, cipher terms in the Klosterarchiv database; all 79 e-codices descriptions, outer leaves of all 79 digitised codices, 22 of them paged in full (18, 27, 29, 149, 172, 179, 191, 199, 205, 236, 281, 298, 302, 304, 312, 313, 319, 321, 322, 326, 339, 358), charter regests. 2 rows: Cod. 186 p. 313 (vowel cipher, three words in print, needs a scan) and Cod. 298 p. 1 (unread line, perhaps a pen trial). Cod. 27 f. 49 is already target `einsiedeln27`.
+- **Still unswept:** codd. 501-1318 (Lang 2009, print only), codices not digitised beyond Meier's notes, inner leaves of the other 57 digitised books, the charter images.

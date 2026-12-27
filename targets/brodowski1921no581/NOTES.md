@@ -1,6 +1,6 @@
 # brodowski1921no581: Stefan Brodowski (relaying Mikhalsky Nr 113, Part 2) to Georgy Chicherin, Berlin to Moscow, 29 June 1921: SWET Radiogram Nr 581 (continuing Nr 580) on PPS neutrality toward Witos and resolution of the Polish cabinet crisis (CAW-WBH I.301.8.660/3 p. 44, catalogue 9017)
 
-Status: decoded, not read (under 45% of the words exact; strict cipher-word share `24 / 83 = 28.92%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 22-column SWET Order `081`; `313 / 344 = 91.0%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: decoded, not read (under 45% of the words exact; strict cipher-word share `24 / 83 = 28.92%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 22-column SWET Order `081`; `313 / 344 = 91.0%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

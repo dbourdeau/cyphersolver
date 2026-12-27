@@ -539,11 +539,12 @@
       "cleartext context",
       "crib"
     ],
-    "human_role": "Craig Vander Galien reviewed this reading.",
+    "human_role": "Craig Vander Galien reviewed the earlier edition. The 24 December 2026 scan/second-copy updates and the separate extended table (extended_key.tsv, prepared with Google Gemini and Anthropic Claude) have had internal model review only; human review of the December 2026 updates is pending.",
     "models": [
       "OpenAI Codex",
       "Google Gemini"
-    ]
+    ],
+    "last_date": "2026-12-24"
   },
   "solution": [
     {
@@ -606,6 +607,12 @@
       "kind": "verification",
       "what": "Claims review: no. 347 is marked decoded, not read, and left out of the word count, which is now 576/848 over 14 dispatches.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "transcription",
+      "result": "worked",
+      "what": "Scan and second-copy collation across six dispatches (202, 289, 290, 605, 649b, 723; 723 I83 uses exact Polish 96591,11863,36215,95621 from CAW I.301.8.660/2 p. 75; 605 f139 marked 9128? for the missing fifth digit on M316-043-1094) while keeping the frozen 80-cell table (key.tsv, alphabet.txt, SHA-256 73f9d967...) unchanged. Counted dispatches rise from 576/848 to 622/848 (73.3%, 226 holes; 649b 21/24 = 87.5%, read in part). A separate non-frozen 90-cell table (extended_key.tsv, 10 cells each supported by >=2 words in extended_evidence.tsv, checked by extended_replay.py) gives 643/848 (75.8%, 205 holes; 649b 23/24; uncounted 347 16/27). Prepared with Google Gemini and Anthropic Claude (internal model review only; human review of the December 2026 updates is pending)."
     }
   ],
   "outcome": {
@@ -634,7 +641,7 @@
         "who": "vandergalien",
         "role": "solution",
         "date": "2026-12-14",
-        "note": "AI-assisted transcriptions, key recovery, tests, readings and English translations. Reviewed the reading."
+        "note": "AI-assisted transcriptions, key recovery, tests, readings and English translations. Reviewed the earlier edition (before the 24 December 2026 updates)."
       },
       {
         "who": "bourdeau",
@@ -667,8 +674,8 @@
         "clear_markup": "⟨⟩",
         "summary": "Thomas gives 22 August for the German party congress and asks the delegates to return except for Paul Froelich.",
         "cipher_words": 24,
-        "holes": 6,
-        "read_share": 0.75,
+        "holes": 3,
+        "read_share": 0.875,
         "note": "Estimated word boundaries. Uncertain and restored words count as holes."
       },
       {
@@ -775,8 +782,8 @@
         "clear_markup": "⟨⟩",
         "summary": "A declaration objects to the attempted suspension of parliamentary work. The press reported a related text.",
         "cipher_words": 93,
-        "holes": 23,
-        "read_share": 0.752688,
+        "holes": 16,
+        "read_share": 0.827957,
         "note": "Estimated word boundaries. Uncertain and restored words count as holes."
       },
       {
@@ -802,8 +809,8 @@
         "clear_markup": "⟨⟩",
         "summary": "The continuation of 289 concerns Levi’s pamphlet on the March Action and suppression of party debate.",
         "cipher_words": 107,
-        "holes": 30,
-        "read_share": 0.719626,
+        "holes": 19,
+        "read_share": 0.82243,
         "note": "Estimated word boundaries. Uncertain and restored words count as holes."
       },
       {
@@ -883,8 +890,8 @@
         "clear_markup": "⟨⟩",
         "summary": "Instructions about Unger precede news for Koenen about dismissal by the Leuna works and staying at the congress.",
         "cipher_words": 93,
-        "holes": 26,
-        "read_share": 0.72043,
+        "holes": 18,
+        "read_share": 0.806452,
         "note": "Estimated word boundaries. Uncertain and restored words count as holes."
       },
       {
@@ -964,8 +971,8 @@
         "clear_markup": "⟨⟩",
         "summary": "Mail, film business, operating funds and a Swiss visitor. The sum in francs and the proposed journey are uncertain.",
         "cipher_words": 111,
-        "holes": 35,
-        "read_share": 0.684685,
+        "holes": 21,
+        "read_share": 0.810811,
         "note": "Estimated word boundaries. Uncertain and restored words count as holes."
       },
       {
@@ -991,8 +998,8 @@
         "clear_markup": "⟨⟩",
         "summary": "Brandler gives a report on the last action. A minority alleges that orders came from Moscow. The place and several names need repair.",
         "cipher_words": 59,
-        "holes": 33,
-        "read_share": 0.440678,
+        "holes": 30,
+        "read_share": 0.491525,
         "note": "Estimated word boundaries. Uncertain and restored words count as holes."
       },
       {
@@ -1050,39 +1057,39 @@
         "note": "Estimated word boundaries. Uncertain and restored words count as holes."
       }
     ],
-    "fraction_read": 0.679245,
+    "fraction_read": 0.733491,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "576/848 estimated cipher words in 12 whole bodies and both Latin endings. No. 347 is decoded, not read, and not counted. Doubtful and restored words count as holes. Excludes clear matter, Russian prefixes, the second reception of 649 and published 376.",
+    "fraction_read_source": "622/848 estimated cipher words in 12 whole bodies and both Latin endings. No. 347 is decoded, not read, and not counted. Doubtful and restored words count as holes. Excludes clear matter, Russian prefixes, the second reception of 649 and published 376.",
     "validation": {
-      "date": "2026-12-14",
+      "date": "2026-12-24",
       "model": "swet-de-fr",
       "file": "validation.tsv",
-      "tokens": 3663,
+      "tokens": 3710,
       "types": 79,
-      "tokens_per_type": 46.37,
-      "score": -2.372,
+      "tokens_per_type": 46.96,
+      "score": -2.354,
       "nulls": {
         "random keys": {
           "n": 200,
-          "mean": -4.812,
+          "mean": -4.809,
           "sd": 0.154,
-          "max": -4.444,
-          "z": 15.8,
+          "max": -4.418,
+          "z": 15.9,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -3.629,
-          "sd": 0.029,
-          "max": -3.599,
-          "z": 43.7,
+          "mean": -3.647,
+          "sd": 0.021,
+          "max": -3.622,
+          "z": 61.5,
           "p": 0.1429
         }
       },
-      "power": -2.851,
+      "power": -3.231,
       "verdict": "pass",
-      "notes": "All Latin passages once. Fixed orders and edits. German and French period counts with Gutenberg wrappers removed. Run validate.py."
+      "notes": "All Latin passages once with frozen 80-cell table. Fixed orders and edits. German and French period counts with Gutenberg wrappers removed. Run validate.py."
     },
     "gaps": [
       {

@@ -1,0 +1,7 @@
+# Checks
+
+**Test.** The pairs failed their own test in pacheco1926 (9 of 13 words). Hashed again and applied once to each letter against 200 shuffled keys, they score above every control in four: 13.1236.2 -3.653 against -3.932, 13.1273.2 -3.377 against -4.815, 13.1284.2 -3.462 against -4.889, 13.1288.1 -3.296 against -4.959. The bar of 0.80 clean words is passed by 13.1288.1 only (32 of 37, 0.864); 13.1273.2 has 39 of 51, 13.1284.2 20 of 31, 13.1236.2 4 of 9. So the pairs are now validated on one letter and the other holes are slips. 12.1219.1 fails: -4.513, and 51 of 200 controls do better.
+
+**Protocol.** [PROTOCOL.md](PROTOCOL.md), [keys.py](keys.py) and [measure.py](measure.py) were hashed on 25 Dec 2026 ([MANIFEST.sha256](MANIFEST.sha256)) before the letters were decoded. They cover several groups of letters of the fonds; [result_scores.txt](result_scores.txt) holds the lines for the letters of this folder, [result_words.txt](result_words.txt) the word counts. `measure.py` takes its letter triples from the Spanish summaries in `research/latam_mexico/cehm_hits.json`. The hashes were made on our own machine; there is no outside timestamp. All rates are cut, not rounded.
+
+**Copies.** The agents who copied the runs had no key and no reading. A second agent copied 23 runs again, blind, among them the runs with holes: the same signs. All agents are the same model; no person has checked the copies.

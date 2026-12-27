@@ -1,0 +1,224 @@
+{
+ "schema_version": 1,
+ "target": "seafield1704cromartie",
+ "title": "The Earl of Seafield to the Earl of Cromartie, Edinburgh, 29 April and 30 May 1704: \"places\" to be left empty \"that persons may serve in hopes\"",
+ "documents": [
+  {
+   "id": "april1704",
+   "read": "read in part",
+   "shelfmark": "Cromartie papers; W. Fraser, The Earls of Cromartie I (1876), no. 191, p. 233",
+   "date": "Edinburgh, 29 April 1704",
+   "year": 1704,
+   "country": "Great Britain",
+   "route": "James Ogilvy, Earl of Seafield, to George Mackenzie, Earl of Cromartie",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 12,
+    "unit": "code groups",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://archive.org/details/earlsofcromartie01fras",
+    "notes": "warrofua, with Anthropic Claude, from the page images (issue #3937); compared number by number with the page image in the review: no difference."
+   }
+  },
+  {
+   "id": "may1704",
+   "read": "not read",
+   "shelfmark": "Cromartie papers; W. Fraser, The Earls of Cromartie I (1876), no. 193, pp. 237-238",
+   "date": "Edinburgh, 30 May 1704",
+   "year": 1704,
+   "country": "Great Britain",
+   "route": "James Ogilvy, Earl of Seafield, to George Mackenzie, Earl of Cromartie",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 67,
+    "unit": "code groups",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://archive.org/details/earlsofcromartie01fras",
+    "notes": "warrofua, with Anthropic Claude, from the page images (issue #3937); compared number by number with the page image in the review: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator"
+  ],
+  "summary": "A number alphabet in order (a 20 to u 40), with numbers and drawn signs for persons.",
+  "symbol_kind": "digits and symbols",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "distinct_symbols": 29
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "None found; see PRIOR_ART.md for what was searched."
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py, control.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "warrofua, with Claude: alphabet found from the note of Cromartie, eight words read, transcription and translation (issue #3937).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: signs compared with the page images and decoded again by script.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 79,
+   "verdict": "not applicable",
+   "notes": "Short text; see NOTES.md, Checks"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Cromartie's own note between the lines (Fraser I, p. 233) gives Tweeddale for the first spelled word and names three persons. The letters of that word stand in the order of the alphabet, which gives the rest.",
+  "key_evidence": "The note gives t v e d a l; the seven other spelled words (commissioner, places, vacating, hopes, junto, Vaderburn, Narne) read with the same order and nothing else. The author's test: 20,000 shuffled keys give at most one of the five common words.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: alphabet found from the note of Cromartie, eight words read, transcription and translation (issue #3937).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3937"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "George Mackenzie, Earl of Cromartie: his note between the lines names Tweeddale, Rothes, Roxburgh and Baillie of Jerviswood (Fraser I, p. 233)."
+   }
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.367,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "11 of 30 cipher words given whole by the attested values of key.tsv; words with a placed, corrected or open sign are holes.",
+  "gaps": [
+   {
+    "item": "58, 59 and the sign of a box: Seafield, Cromartie and the new Commissioner, by the sense only",
+    "blocker": "open-codes",
+    "detail": "No note explains them."
+   },
+   {
+    "item": "91, 92, 102, omega, delta",
+    "blocker": "open-codes",
+    "detail": "Fraser: \"These ciphers are not explained.\""
+   }
+  ],
+  "texts": [
+   {
+    "doc": "april1704",
+    "label": "Seafield to Cromartie, Edinburgh, 29 April 1704",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read in part",
+    "cipher_words": 6,
+    "holes": 2,
+    "read_share": 0.667,
+    "summary": "Tweeddale, Rothes, Roxburghe, Baillie of Jerviswood and others are ready to support the Queen's measures.",
+    "note": "2 holes in 6 cipher words: 92 and delta are not explained.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3937 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "One spelled name and three numbers, all confirmed by the receiver's own note; the sentence builds."
+    }
+   },
+   {
+    "doc": "may1704",
+    "label": "Seafield to Cromartie, Edinburgh, 30 May 1704",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "decoded, not read",
+    "cipher_words": 24,
+    "holes": 17,
+    "read_share": 0.292,
+    "summary": "The new Commissioner will not fill offices now; he wants to empty some, so that men serve in hope of one.",
+    "note": "17 holes in 24 cipher words: all seven spelled words are read; the seventeen numbers and signs for persons are by the sense or not explained."
+   }
+  ]
+ }
+}

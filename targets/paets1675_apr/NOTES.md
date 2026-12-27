@@ -1,9 +1,32 @@
 # paets1675_apr: Adriaen Paets, Madrid, 10 April 1675, with a postscript (register copy, States General)
 
-Status: read in part, with a known key: 575 of 635 cipher words by the strict count (90.6%). Every hole is blocked from outside.
-Key state: published (minimumnz; codes added by Craig Vander Galien), used unchanged. Two codes, 221 and 341, have no known value.
+Status: read in part, with a known key. The register copy: 576 of 635 cipher words by the strict count (90.7%). The letter as Fagel received it, added on 25 December 2026 (issue #3791): 611 of 615 (99.3%). The two are one text, enciphered twice, and the received letter settles every hole of the register copy.
+Key state: published (minimumnz; codes added by Craig Vander Galien), used unchanged. 221 is the Bishop of Osnabrück (*Bisschop van Osnabrugge*), from the clerk's decipherment on the received letter; 341 is a slip for 381.
 
-The letter reads from end to end. What keeps it under the 95% bar is slips in the figures, by the encipherer or the copyist. Of the 60 holes, 54 are words with a wrong or missing figure, 2 have a figure that cannot be told, 2 are lost words and 2 are codes of unknown value. The words meant are seldom in doubt. The clerk's decipherment on the letter as received, if it has one, would settle them.
+The letter reads from end to end. What keeps it under the 95% bar is slips in the figures, by the encipherer or the copyist. Of the 59 holes, 54 are words with a wrong or missing figure, 2 have a figure that cannot be told, 2 are lost words and 1 is a code with a wrong figure. They stay holes here because the count is of what this copy's figures give.
+
+## The letter as received (issue #3791)
+
+Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6, found on 24 December 2026 that the letter as received is in the Fagel folder: Nationaal Archief 3.01.18 inv. 385, scans 0158R-0166L, "Mijn Heer", signed "Madrid den 10 April 1675", with the postscript. A clerk of the time deciphered every cipher word between the lines. Scan 0164L, long cited here for the values of 380, 381 and 391, is a page of it.
+
+The figures were enciphered afresh, so its slips are other slips: 615 cipher words, of which the key alone gives 611; four have one wrong figure (*se[v]ere*, *[f]laeuwlycc*, *geca[p]ituleerde*, *defensi[e]*). `received.py --check` recounts. The clerk's words are used for comparison, not for the count.
+
+In 52 of the 60 holes the received letter has the word that was supplied here. The others:
+
+| register | was | the received letter | sense |
+|---|---|---|---|
+| 0198L l. 36 | [...] | 396, *Oorlogh* (0160L) | the association of war |
+| 0199L l. 38 | [d]en {den Keyser} | 136. 14,21. 194 (0162R) | to the King of Spain and the Emperor; 14,21 is *en*, and the 136 before it is missing in the register |
+| 0199R l. 7 | aen [...] | *aen landt te setten* (0163L) | the fleet refused to put the troops ashore; no person is missing |
+| 0199R l. 26 | [341] | 381, *Leger* (0163R) | the army there |
+| 0200R l. 10 | [221] | 221, *Bisschop van Osnabrugge* (0165L) | the Bishop of Osnabrück |
+| 0198L l. 8 | ingenereusi[t]eydt | *ingenereusheydt* (0159R) | the same |
+| 0199L l. 39 | retourere[n] | *retourneren* (0162R) | the same |
+| 0200R l. 46 | ar[m]aemen[t] | *armement* (0165R) | the same |
+
+In the clear text the register has "en dat indien haere maj^t^. gepersuadeert is" (0200R line 17); the received letter has *mitsdien*, therefore, for "if".
+
+The maintainers' review recomputed all 615 words from the key and looked at five places on the scans (396, 136 with 194, *aen landt te setten*, 381 and 221 with the clerk's words): they are as the issue says. The slip counts below are of the register copy only; that the received letter does not have its slips means that the copyist, or another enciphering, made them, not the text.
 
 ## How the cipher works
 The States General gave their Madrid embassy this cipher in 1672. It has five number alphabets. Each is a run of 23 numbers in alphabetical order (one number for u and v, one for i and j; c also stands for k). A single figure says which alphabet follows: 6, 3, 5, 9 or 4. This letter uses three of them:
@@ -61,11 +84,11 @@ Nationaal Archief, The Hague, 1.01.02 (States General), inv. 11673, register of 
 
 The register does not name the addressee. The salutation and "u' Ed: gest:" are for one person, not for the States General as a body; probably the Griffier, Hendrik Fagel, who had held that office since late 1672 (Krämer, p. 82 note) and to whom Paets also wrote.
 
-This is not one of the letters in the Fagel folder (3.01.18 inv. 385) that the other `paets*` targets read.
+The same letter as received by Fagel, enciphered separately, is in 3.01.18 inv. 385, scans 0158R-0166L (above). It was missed until issue #3791.
 
 ## Who read it before
 - **F.J.L. Krämer, 1892**, probably read the original: he preferred the originals to the registers where he could, and says that most carried a clerk's decipherment, which he corrected with a key he compiled himself (preface). We have not confirmed either point for this letter. He quotes and paraphrases this letter at pp. 191 and 213-217, dated 10 April. He printed neither the whole letter nor the key.
-- **The clerks of the States General** usually wrote their decipherment on the original (Krämer, preface). It was not copied into this register.
+- **The clerks of the States General** usually wrote their decipherment on the original (Krämer, preface). It was not copied into this register. The one on the letter that Fagel received covers the whole text (found after the reading, issue #3791).
 - **The key** was rebuilt from clerks' glosses and published here by minimumnz (`paets1673_feb` to `paets1675_jun`, 7-8 December 2026). Craig Vander Galien added nine code values (`paets1673_1674`, 12 December 2026); this letter uses three of them: 380, 381 and 391.
 - We found no full text of this letter in print or online. Searched again on 22 December 2026 for the write-up: the HCPortal AI Decipherment Register (2,184 entries; Paets, inv. 11673), the project's copy of the DECODE record list (10,106 records; Paets, 1.01.02 inv. 11673) and the web: nothing.
 
@@ -79,7 +102,7 @@ This is not one of the letters in the Fagel folder (3.01.18 inv. 385) that the o
 No person has checked the images, the reading or the translation.
 
 ## What to know before relying on it
-- **The first reader was not blind.** The transcription was made from the images, but by a reader who knew the key tables and had seen the archive's machine text, and so recognised words while copying. The second reading is there to offset this. Transcription and key were hashed before the decode was run (21 December 2026, 17:55 EST; transcription SHA-256 c42428ed14f5fc38ff06d6bfc0b8fd8f9eed8eea5dd202ca4198dc961305ded5, key as copied c5622b5da90d86ae4e542eb128562a0b9ca872a8fcff299c206fae35e846e36f). Neither was changed afterwards.
+- **The first reader was not blind.** The transcription was made from the images, but by a reader who knew the key tables and had seen the archive's machine text, and so recognised words while copying. The second reading is there to offset this. Transcription and key were hashed before the decode was run (21 December 2026, 17:55 EST; transcription SHA-256 c42428ed14f5fc38ff06d6bfc0b8fd8f9eed8eea5dd202ca4198dc961305ded5, key as copied c5622b5da90d86ae4e542eb128562a0b9ca872a8fcff299c206fae35e846e36f). The transcription was not changed afterwards; the key got the value of 221 and a note on 341 on 25 December 2026.
 - **The count is strict.** A word with any letter the figures do not give is a hole, as in `paets1673_1674`. 22 of the holes are one wrong digit in one number; the README rule that lets such slips count needs a surviving period key, and this key was rebuilt, so it was not used.
 - **The clear text** has one reader and is not a critical text.
 - Two phrases are written twice (0200 right to 0201 left, "te landt en"; 0201 left, "{oorlogh} vier mael meer hebben"). They are kept, and counted, as they stand.
@@ -136,7 +159,6 @@ Figures as written, the letters they give, and the reading. The last column mark
 | 0200L l. 42 | 10, 13, 26, 32, 18, 20, 15, 13 | betalnge | betal[i]nge |  |
 | 0200L l. 43 | 13 | e | [a]e[n] |  |
 | 0200R l. 9 | 51, 45, 45 | uoo | voo[r] |  |
-| 0200R l. 10 | 221 | - | [221] |  |
 | 0200R l. 19 | 35, 45, 44, 49, 41, 36, 37, 48, 34, 37, 42 | considerbel | consider[a]bel |  |
 | 0200R l. 26 | 44, 33, 51, 33, 37 | nauae | nava[l]e |  |
 | 0200R l. 28 | 44, 45, 50, 33, 84, 37, 42 | nota#el | nota[b]el | 84 for 34 |
@@ -168,15 +190,20 @@ Figures as written, the letters they give, and the reading. The last column mark
 "Transcription" means the second reader's. If every doubt on a counted word went the other way, six more words would be holes (569 of 635, 89.6%).
 
 ## Remaining gaps
-- 54 words with a wrong or missing figure - blocker: needs-physical-access; the figures are plain on the scan and wrong. The original may have the same wrong figures, if the slips are the encipherer's; what would settle the words is the letter as received, with the clerk's decipherment, if it has one. It should be in NL-HaNA 1.01.02 inv. 7072 (incoming letters concerning Spain, 1675), which the archive lists as not digitised (looked up 21 December 2026). Nobody has confirmed for us that it is in that bundle.
-- 2 lost words (0198L line 36, 0199R line 7) - blocker: needs-physical-access; the register has no gap and no figures there. The same letter as received would show whether they were ever written.
-- 2 words with an uncertain figure (0199L lines 10 and 37) - blocker: illegible; the figure cannot be told on the only scan. The letter as received would settle these too.
-- code 221 (0200R) - blocker: open-codes; a prince or princes who, with the King of Denmark, were to have 120,000 escudos from the Emperor's subsidies. No gloss is known. The clerk's decipherment on the letter as received, if it has one, would give it.
-- code 341 (0199R) - blocker: open-codes; plain on the scan, probably a slip for 381, *Leger*, army.
+Of the register copy; the letter as received settles the word at every one of them.
+
+- 54 words with a wrong or missing figure - blocker: no-key-material; the figures are plain on the scan and wrong.
+- 2 lost words (0198L line 36, 0199R line 7) - blocker: no-key-material; the register has no gap and no figures there. The received letter has *Oorlogh* and *landt te setten*.
+- 2 words with an uncertain figure (0199L lines 10 and 37) - blocker: illegible; the figure cannot be told on the only scan of this copy.
+- code 341 (0199R) - blocker: no-key-material; plain on the scan, a slip for 381, *Leger*.
+
+Of the letter as received:
+
+- 4 words with one wrong figure - blocker: no-key-material; the clerk's words mend them.
 
 ## Escalation
-- [x] siblings: all eight `paets*` targets; their key and code values are used here. None glosses 221 or 341.
-- [x] siblings, other copies: the archive's machine-read text of 1.01.02, through the Open Archieven search, has a rare phrase of this letter on scan 0201 only. The Fagel folder, inv. 385, has no letter of this date among the entries read or catalogued.
+- [x] siblings: all eight `paets*` targets; their key and code values are used here. None glosses 221 or 341. The first pass missed the glossed copy of this same letter in inv. 385 (issue #3791).
+- [x] siblings, other copies: the archive's machine-read text of 1.01.02, through the Open Archieven search, has a rare phrase of this letter on scan 0201 only. The Fagel folder, inv. 385, was said here to have no letter of this date among the entries read or catalogued; it has it on 0158R-0166L (issue #3791).
 - [x] clear-pages: the machine text of scans 0177-0225 of inv. 11673 was searched for runs of figures. Apart from this letter only 0208 has any, one line of eight numbers in a letter of Mortaigne, not in this key as far as such a line can show. The other pages where the archive's search finds Paets's name (0011, 0038, 0116-0118, 0133-0134, 0179, 0186-0187, 0223, 0273, 0302, 0309, 0310) show none. These pages were searched as text, not looked at.
 - [x] known-keys: this key gives Dutch throughout; no other is needed.
 - [x] print: Krämer 1892, searched for every use of this letter.
@@ -186,5 +213,6 @@ Figures as written, the letters they give, and the reading. The last column mark
 ## Credit
 - minimumnz: the letter tables and most code values. Craig Vander Galien: nine code values, and the form of this target. F.J.L. Krämer: first modern reader, 1892. The clerks of 1673-75, whose glosses are the source of the key.
 - Andrew Beling (ajbeling), with AI agents: transcription, reading, translation, comparison with Krämer.
+- Jacob Houtrouw (TheLightningCount, writing as Jake Tschakka), with Claude Opus 5.6: the letter as received, its transcription with the clerk's decipherment, the comparison of every hole and the value of 221 (issue #3791, CC BY 4.0).
 
 Tools: Claude Opus 5.6 (transcription, reading, translation, checks); a second agent of the same model for the blind second reading. Images: Nationaal Archief, The Hague.

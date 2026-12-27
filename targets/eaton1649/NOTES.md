@@ -1,19 +1,19 @@
 # “Tho. White” to John Evelyn, 1649
 
 **Status: read in part.** On 6 September, immediately after discussing the
-import of French wines, White writes “⟦your turne⟧, will be ⟦[…]⟧, to be
-⟦swalowed⟧”. Only the words in double brackets come from cipher. The
-preceding clause still has several holes. **20 August (A20) is decoded, not read.** Its five
-words give a grammatical frame for a purchase. The object and place
-remain open.
+import of French wines, White writes: “if ⟦wee doe our busenes⟧, in ⟦[133]
+[?the] souldiery⟧, say ⟦your turne⟧, will be ⟦next⟧, to be ⟦swalowed⟧”. Only the words in
+double brackets come from cipher. **20 August (A20) is decoded, not read** (8 of 16 words):
+“money will [?help]” buy “some of the good townes in [?mounster]”.
+Seven words were added on 26 Dec 2026 from issue #3994 (warrofua). No person has checked them.
 
 | Letter and source | Groups with values | Strict words | Holes | Words accepted in order |
 |---|---:|---:|---:|---|
-| [20 August](https://archive.org/details/memorialsofcivil02belluoft/page/97/mode/1up) | 58/67 | 5/16 | 11 | will, of, of, the, in |
-| [6 September](https://archive.org/details/memorialsofcivil02belluoft/page/101/mode/1up) | 70/80 | 7/17 | 10 | wee, doe, our, your, turne, swalowed, persons |
+| [20 August](https://archive.org/details/memorialsofcivil02belluoft/page/97/mode/1up) | 58/67 | 8/16 | 8 | money, will, of, of, the, good, townes, in |
+| [6 September](https://archive.org/details/memorialsofcivil02belluoft/page/101/mode/1up) | 70/80 | 11/17 | 6 | wee, doe, our, busenes, souldiery, your, turne, next, swalowed, chaualier, persons |
 
 Only [6 September (S06)](S06_reading.md) counts as read in part, with
-**7 of 17** estimated cipher words. Clear prose and the
+**11 of 17** estimated cipher words. Clear prose and the
 [August frame](A20_reading.md) are excluded. The full printed texts are [A20](A20.txt)
 and [S06](S06.txt). The literal decryptions
 ([August](A20_decryption.txt), [September](S06_decryption.txt)) retain
@@ -88,10 +88,11 @@ alignment can be checked without either later letter.
 
 Word divisions are editorial. Every ⟦ ⟧ span corresponds to one continuous
 run of figures. Each […] marks one estimated word. Any supplied word
-would take the form `[?word]` and count as a hole. No repair is proposed
-in the readings. Complete strings with uncertain boundaries stay masked.
+takes the form `[?word]` and counts as a hole. The proposals of issue #3994 are
+shown in this way.
 In particular the extent of an isolated code or of 238, 73, 37 is unknown.
-Unresolved short signs share a hole with an adjoining word. The true
+The signs 26 and 71–74 have no letter. They stand right after a finished word in all the places where the word is known
+(issue #3994), so the replay leaves them out at the end of a word. The true
 word total could be higher. Labels in the replay give letter, run and
 slot, numbered from one. Slot widths cover every group in order.
 
@@ -107,10 +108,10 @@ python3 docs/_validate.py eaton1649 --pairs targets/eaton1649/separated.tsv
 The first command checks the four specified alignments, the key, the
 clear prose, the literal files and both validation inputs. Add `--write`
 to regenerate the literal files and pairs. Replay expands each hole to
-one mask character per group before comparison. Across both letters replay finds 12 exact
-words, 14 unread and seven classified as having no value. Only the ten
-September holes count against the reading share. Of 147 groups, 46 give letters in accepted
-words, 82 give letters in masked slots and 19 have no assigned value.
+one mask character per group before comparison. Across both letters replay finds 19 exact
+words, seven unread and seven classified as having no value. Only the six
+September holes count against the reading share. Of 147 groups, 90 give letters in accepted
+words, 38 give letters in masked slots and 19 have no assigned value.
 
 Validation scores the whole later ciphertext under the key, including
 letters in masked slots. The regular input has 147 data rows and omits clear
@@ -131,7 +132,7 @@ Simpson OCR was absent.
 ## Remaining gaps
 
 - 95, 133, 173, 232, 236, 238, 250, 315 and the comparison's 246 - blocker: no-key-material. No matching code list or gloss was found. Only 236 recurs.
-- 26, 71–74 and the comparison's 13 - blocker: too-short. The positions suggest boundaries in some cases. They do not distinguish nulls, punctuation and text. Adjacent uncertain words remain holes.
+- 26, 71–74 and the comparison's 13 - blocker: too-short. They stand after a finished word and are taken as word-end marks (issue #3994). What each one means, if anything, is open.
 - Broken forms on pp. 97 and 101, including the end of A20.1 and the two long strings in S06.7 - blocker: needs-physical-access. Only collation with the originals could distinguish errors of print from what the writer sent.
 
 ## Escalation
@@ -143,7 +144,19 @@ Simpson OCR was absent.
 - [x] key-rebuild — Reconstructed the ordered runs from the printed parallel. The single-letter order cannot supply the high codes.
 - [x] retry — Replayed all the runs with that table. Kept uncertain boundaries and apparent errors masked.
 
+## Further reading, 26 December 2026 (issue #3994)
+
+warrofua, with Anthropic Claude, read more words with the same key. The review decoded all runs again and counts only words that key.tsv gives whole:
+money, good, townes (20 August); busenes, souldiery, next, chaualier (6 September). The other proposals need a changed or guessed sign and stay holes:
+their, help, there, some, mounster, prouinciated; the, papists, and. By the sense, 173 may be Scotland, 133 Ireland, 236 the and 232 and.
+The issue also counts "ther" on 20 August; its meaning (there or them) is not settled, so it is a hole here.
+
+Support in the clear text (reported in the issue, Bell II pp. 98–99 and 110; not compared in the review): on 27 August White names Youghal, in Munster, as the place of a failed bargain.
+S. R. Gardiner (Commonwealth and Protectorate I, p. 106 n. 2) knew that bargain from a newsbook.
+
 ## Credit and assistance
+
+warrofua (GitHub), with Anthropic Claude: seven more words and the proposals (issue #3994, 25 Dec 2026; CC BY 4.0).
 
 Craig Vander Galien’s review is pending. OpenAI Codex recovered
 the initial key and prepared this edition. Google Gemini audited the print

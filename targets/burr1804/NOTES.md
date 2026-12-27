@@ -97,6 +97,14 @@ are the key's output (100%), *pl[e]ant* included (the bracket there marks a doub
 file of the reading changed. The check is weak: the key was rebuilt from this same page, so the replay shows that the
 reading follows the key sign by sign, not that the key is independent of it.
 
+## Second copy (issue #4205, 26 December 2026)
+
+Andrew Sabo, with Claude, copied all seven cipher lines from the Hamilton Education Program image. Only `key.tsv` and the title
+of the page had been seen before. Compared here with `signs.txt` by script: 132 of 132 signs agree. The copy confirms the e-sign in
+"pleant", the two groups "murder be" that the Gilder Lehrman transcript leaves out, and the count of seven lines. It checks the
+transcription; the key was built from this same text. The date, the recipient and the clear lines were not checked. No person
+has looked at the image.
+
 ## Remaining gaps
 
 None. Every sign reads; "pleant" is flagged.

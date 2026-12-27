@@ -1,0 +1,6 @@
+# Extension du protocole : Wien 159, vues 135-167
+Écrite le 25/12/2026, après la mesure et la lecture de 116-134 (GEL-2.txt), avant que le coordinateur n'ouvre une image des vues 135-167. Demandée en cours de travail. Connu avant : un message dit que la minute finit à la vue 167, que le chiffré y est épars (141, 155-156, 167) et qu'un aperçu porterait la date « 20/4/1726 ». Rien d'autre.
+Même clé gelée, sans changement (corpus/, GEL-0.txt), mêmes programmes, même consigne de copie, deux copies aveugles, mêmes règles de lecture. Les 15 valeurs de contexte n'ont pas paru en 116-134.
+Pièces et date : fixées sur planches réduites puis page entière, écrites et hachées (pieces-ext.tsv, ADDENDUM-EXT.md) avant les copies. Chaque vue est regardée ; où la minute finit et ce que dit la date sont constatés sur l'image.
+Mesures, une fois : E1, les pages 135-167 de la minute, seules (au moins 40 jonctions, sinon « non mesurée seule ») ; E2, 116 jusqu'à la fin ensemble, pour information (116-134 y est déjà mesuré) ; E3, les 15 valeurs de contexte sur 135-167 (au moins 10 jonctions) ; E4, leurs places, deux juges aveugles, au plus trois places par nombre. Mêmes seuils que PROTOCOLE.md.
+Si E1 n'est pas mesurable, les mots chiffrés de 135-167 sont lus avec la clé, et cela est dit.

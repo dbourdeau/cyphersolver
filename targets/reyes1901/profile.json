@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "reyes1901",
- "title": "Bernardo Reyes to Mendoza, Terán and Martínez, March and April 1901: Naranjo, Zuazua, Treviño and Garza Ayala in cipher",
+ "title": "Bernardo Reyes with Mendoza, Terán and Martínez, February to April 1901: four letters with names in cipher and a telegram on the Garza Ayalitos",
  "documents": [
   {
    "id": "t1",
@@ -141,6 +141,41 @@
     "image_quality": "poor",
     "notes": "Read twice by the same model; the second reader had only the images, without key or first reading. See verification/second-reading.txt."
    }
+  },
+  {
+   "id": "t5",
+   "read": "read in part",
+   "shelfmark": "Mexico City, CEHM-Carso, DLI.33.6589.1",
+   "date": "23 February 1901",
+   "year": 1901,
+   "country": "Mexico",
+   "route": "Pedro C. Martínez, first alcalde of Monterrey -> Bernardo Reyes",
+   "places": {
+    "from": "Monterrey",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "partial": true
+   },
+   "length": {
+    "tokens": 70,
+    "distinct": 42,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/t5_decryption.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/33/6589/1/DLI.33.6589.1.0001.jpg",
+    "image_quality": "poor",
+    "notes": "Very pale. 5 of 140 figures not read, 35 chosen with the key in hand. Page 2 has a faint pencil decipherment of the time."
+   }
   }
  ],
  "system": {
@@ -252,18 +287,27 @@
    ],
    "what": "Maintainers' review: both clear-text pieces, the key letter, the printed form and the four letters read on the scans; no contradiction.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "By Tarruck Wheeler (issue #3934), after the sweep of 22 December had named the key: telegram DLI.33.6589.1 read with the table of 3 March 1900; 51 = f. The faint pencil decipherment on page 2 follows the end of the text.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "recovered",
   "method": "read after matching with key from external sources",
-  "method_basis": "Letters 16992 and 16968 were read with keys found elsewhere; the key of 16965 and 16967 was first proposed from guessed names and then proved by two period clear texts.",
+  "method_basis": "Letters 16992 and 16968 and telegram 6589 were read with keys found elsewhere; the key of 16965 and 16967 was first proposed from guessed names and then proved by two period clear texts.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.5,
+  "fraction_read": 0.609,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "verification": [
@@ -296,6 +340,19 @@
     "note": "Issue #3623: keys and readings of 16992 and 16968, proof of the first key, full texts; made with Claude; CC BY 4.0.",
     "date": "2026-12-24",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/3623"
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "solution",
+    "note": "Issue #3934: transcription and reading of telegram DLI.33.6589.1, made with Claude; CC BY 4.0.",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3934"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Sweep of 22 December: found telegram DLI.33.6589.1, named its key and read Gral. Días.",
+    "date": "2026-12-22"
    }
   ],
   "gaps": [
@@ -308,6 +365,11 @@
     "item": "Garza Ayala in 16968",
     "blocker": "illegible",
     "detail": "Two numbers nearly gone and one lost at the page edge."
+   },
+   {
+    "item": "algunos, garza, Ayalitos, otros, moverse in telegram 6589",
+    "blocker": "illegible",
+    "detail": "Very pale form; one or more figures of each word not read or doubtful."
    }
   ],
   "texts": [
@@ -402,6 +464,28 @@
      "date": "2026-12-25",
      "note": "Connected Spanish with some clear words lost at the page edge. Naranjo reads on the scan; Garza Ayala is damaged."
     }
+   },
+   {
+    "doc": "t5",
+    "label": "Telegram 6589 from Martínez, 23 February 1901",
+    "transcription": "texts/t5_decryption.txt",
+    "decryption": "texts/t5_decryption.txt",
+    "reading": "texts/t5_reading.md",
+    "translation": "texts/t5_translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.667,
+    "cipher_words": 15,
+    "holes": 5,
+    "cipher_markup": "⟦⟧",
+    "summary": "With President Díaz ill, some of the {Garza Ayalitos} begin to {stir}; the mayor watches them and their chief.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3934 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "A complete short message in plain Spanish. Five words have figures that are not read or were chosen with the word in view. The end of the pencil sheet of the time agrees."
+    }
    }
   ],
   "key_file": "key.tsv",
@@ -414,13 +498,13 @@
     "basis": "Names guessed by Brice Dudout; proved by DLI.34.6602.1 and DLI.34.6622.1."
    },
    {
-    "label": "Letters 16992 and 16968",
+    "label": "Letters 16992 and 16968, telegram 6589",
     "method": "read after matching with key from external sources",
     "extent": "partial",
     "basis": "Key of 1896 and key letter of 3 March 1900, matched by Tarruck Wheeler."
    }
   ],
   "key_evidence": "Terán's letter of 15 March 1901 with pencilled clear words (DLI.34.6602.1), his telegram of 12 April 1901 with typed clear text (DLI.34.6622.1), Reyes's key letter of 3 March 1900 (DLI-1.33.16373), and the key of berriozabal1896.",
-  "fraction_read_source": "4 of 8 names; the other four need worn figures read with the name in view"
+  "fraction_read_source": "14 of 23 cipher words: 4 of 8 in the letters, 10 of 15 in the telegram."
  }
 }

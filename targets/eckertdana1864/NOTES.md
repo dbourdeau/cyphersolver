@@ -209,6 +209,25 @@ the key and are not counted among the twenty, since they stand in another ledger
 **Which book it was.** Plum (*The Military Telegraph*, 1882, vol. 1, pp. 48-50) says that Cipher No. 12 was in general use from 1862 until August 1864, and p. 52 that Asia or
 Adam meant General Halleck in No. 12 and President Lincoln in No. 9. Here Asia is Grant and Halleck is Coburg and Cognac, so this is not No. 12 as Plum describes it. Its number is not known.
 
+### One more telegram in the same book: Stanton to Dana, 17 October 1863 (issue #4103, 26 Dec 2026)
+
+mssEC 16 p. 332 (item 8402), found by Joshua Farrow, with Claude. Ledger: "Meet me at the Galt House Globe mon day morning the nine teenth Inst but say no thing of my being there
+Clarence Florence". Stanton's draft (National Archives, RG 107, M473 roll 83, frame 771) has "Meet me at the Galt House Louisville Monday morning the 19th inst but say nothing of my being there. Edwin M Stanton".
+So Clarence = Secretary of War again, and **Globe = Louisville** is new for this book. Florence stands for the hour; the hour pencilled on the draft looks like 10.30 a.m. The maintainers' AI agent saw
+the draft. The telegram is not counted among the twenty. Stanton was on his way to give Grant the new command. His telegram to Meigs of the day before, in Book No. 9, is in `../eckertno9`.
+
+### More values, and a book that was taken for this one (issues #4227 and #4249, 26 Dec 2026)
+
+Joshua Farrow, with Claude, compared telegrams of mssEC 16 and 17 with the War Department's drafts on film M473. The maintainers' AI agent saw all five drafts named here
+and compared the ledger text with the volunteers' text.
+
+- **The book of autumn 1863.** Camargo = Lee, Smyrna = retreat, Coburg = Halleck (roll 83, frame 781); Torch and Tower = telegraph (frame 773); Sylvan = Surgeon, Agnew = Crittenden, Abbot = McCook
+  (frame 591). They are in `work/key_nov1863.tsv`. None of them occurs in D01-D04, so no count changes. By the printed list Census, Sidney, Steuben, Aurora and Aragon should be their partners; no text proves it.
+- **A correction.** `work/nov1863_book_elsewhere.tsv` listed three telegrams to Albany of 27, 29 and 31 May 1863 (pointers 8260, 8263 and 9461) under this book, with Secretary of War and Halleck. Stanton's drafts of the last two
+  (roll 82, frames 508 and 516) are addressed to William H. Seward and signed by Stanton. So Claudius and Clarence are Seward there and Coburg and Cognac Stanton: **another book**, filled in differently.
+  Its sixteen values are in `work/key_may1863.tsv`; Sulphur ("rebel") is by the sense only. Which book it was is not known.
+- **Four more telegrams**, two in each book: `reading/telegrams_elsewhere.md`. They are not counted here. In three of them the values come from the draft of the same telegram.
+
 ## Remaining gaps
 
 - John (D01, D03) and Judah (D02), 3 of the 22 code words of D01-D03, Washington by their place in the heading only - blocker: no-key-material; the code book of November 1863 has not been found, so its values cannot be checked against the book itself
@@ -275,6 +294,7 @@ checked the first version and found D01 and D02 in print, and another checked th
 | `work/decode_*.txt`, `work/reading.txt` | what the decoder gives, in two parts and whole |
 | `work/key_*.tsv` | the books |
 | `work/nov1863_book_elsewhere.tsv` | the November 1863 book in mssEC 16, 17 and 34 |
+| `work/key_may1863.tsv` | another book, used between Stanton and Seward in May 1863 |
 | `print_status.tsv`, `clear_telegrams.tsv` | where each telegram is printed, or its draft |
 | `reader2_book2.tsv`, `scripts/build_key.py` | the second reading of Book No. 2 and the script that builds the key file |
 | `test/` | both scores; `test/frozen/` holds the files as hashed and time-stamped before scoring. The scoring scripts take `work/` and a folder with the archive.org texts of the Official Records, which are not copied here |

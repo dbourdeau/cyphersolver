@@ -1,5 +1,7 @@
 # James J. Hill’s telegrams to Nichols, Farrer and Ward, 1895–96
 
+More Hill telegrams in the same code: [hill1894](../hill1894/NOTES.md) (+200) and [hill1893b](../hill1893b/NOTES.md) (+400).
+
 Hill tells Ward that George Stephen will not ask Jacob Schiff to give up his portion. Three weeks earlier,
 Hill told Gaspard Farrer that he thought he could secure a share in a transaction.
 The two wires leave open whether they concern the same property.

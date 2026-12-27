@@ -4,7 +4,7 @@ If war with England were to break out, it would be worth seizing Dominica to sec
 
 I have waited for the orders you announced in your letter of 4 August 1786 for the supply of timber, both for the gun carriages to be replaced and for those that are missing; not only have I received no orders on this important matter, but you have since cut the artillery funds to bare peacetime upkeep.
 
-If war comes, you must send me a siege train and a field train: I have here only 4-pounders. For this last point, there must be […] a supply of […] and of shot at the […] of the navy.
+If war comes, you must send me a siege train and a field train: I have here only 4-pounders. For this last point, there must also be a supply of […] and of shot for the use of the navy.
 
 St Lucia and Tobago have no fortifications; until there is reason to fear an attack, they will stay on the defensive against a surprise attack, and I shall give them the means in ammunition and artillery.
 

@@ -194,7 +194,7 @@ The question here is whether the **text** of these four letters was printed or q
 - Numbers outside the table (about a third of those in the letter of 18 Nov) and most four-digit numbers - blocker: no-key-material.
 - The running text (`text_running_swedish.md`) has not been checked by a person; the beginning of the letter of 21 Oct (before image 108) and the countersignatures are not read - blocker: workable.
 - Six numbers have no value in table version 3 (8, 173, 315, 393, 394, 1036), and 82 of its values rest on one use - blocker: workable for the readings, no-key-material for the single uses.
-- Another letter of 1678 (vol. 290, A0040371, image 269, Karl XI, April 1678) has numbers 14-131 and no glosses; whether it shares a table with this one is not tested.
+- Another letter of 1678 (vol. 290, A0040371, image 269, Karl XI, April 1678) has numbers 14-131 and no glosses. It is in the table of the Sperling letters of 1677-1678, not in this one: see `../hard1678/` (Viktor Kvant, PR #3972, 26 Dec 2026).
 
 ## Escalation
 

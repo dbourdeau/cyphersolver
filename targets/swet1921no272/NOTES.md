@@ -1,4 +1,4 @@
-Status: read in part (13/17 exact literal words, 17/17 fully read via frozen `targets/swet1921` Order `090b` + 100-entry dinome table; 4 bracketed letters from 1 dropped 5-digit group `g3`; `docs/_replay.py --check` 0.0% unmarked diff; 5,000-trial control `z = 7.19`, `0/5,000`).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (13/17 exact literal words, 17/17 fully read via frozen `targets/swet1921` Order `090b` + 100-entry dinome table; 4 bracketed letters from 1 dropped 5-digit group `g3`; `docs/_replay.py --check` 0.0% unmarked diff; 5,000-trial control `z = 7.19`, `0/5,000`).
 
 # SWET Radiogram 272 — Viktor Kopp to Georgy Chicherin (21 April 1921, Cat. #6457)
 

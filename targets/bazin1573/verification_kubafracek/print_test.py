@@ -116,7 +116,7 @@ for i in dict.fromkeys(t[0] for t in toks):
     R.append(f"{i}\t{len(xs)}\t{len(mm)}\t{' '.join(words[pw[min(mm)]: pw[max(mm)] + 1]) if mm else '-'}")
 (H / 'print_lines.tsv').write_text('\n'.join(R) + '\n', encoding='utf-8')
 # every difference between the two transcriptions, with the print as referee (letters from the neighbours, as above)
-KEY = {l.split('\t')[0]: l.split('\t')[1] for l in (H.parent / 'key_bazin1573.tsv').read_text(encoding='utf-8').splitlines() if l.startswith('G')}
+KEY = {l.split('\t')[0]: l.split('\t')[1] for l in (H.parent / 'main_files_before_2026-12-25/key_bazin1573.tsv').read_text(encoding='utf-8').splitlines() if l.startswith('G')}
 T = collections.Counter(); R = ['line\tplace\town sign\town value\texisting label\tits key value\tprinted letters there\tagrees with the print']
 for l in (H / 'pairs.tsv').read_text(encoding='utf-8').splitlines()[1:]:
     a = l.split('\t')

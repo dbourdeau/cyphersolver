@@ -1,9 +1,9 @@
 # brock1814 — L. F. Brock to Prince Christian Frederik, Hindsgavl, 10 January 1814 (catalogue 11407)
 
-Status: decoded, not read (no reading_review yet; on our count, read in part), not validated. 102 words, all in cipher: **sure 90 (88.2%)**, probable 11 (10.8%), unresolved 1
-(1.0%); sure + probable 98.0%. The key is the key of the time kept in the same file; it was not rebuilt. The one
-pre-registered held-out measurement FAILED (real 0.772, best of 200 controls 0.814): the metric was badly chosen (below).
-No person has read it; no reading_review.
+Status: read in part, open avenues (catalogue 11407). Strict count: **89 of 102 cipher words sure
+(87.3%)**, probable 12 (11.8%), unresolved 1 (1.0%). The key is the key of the time kept in the same file. **The one
+pre-registered held-out measurement FAILED** (real 0.772, best of 200 controls 0.814); it was not repeated. The
+`reading_review` was recorded in the review of PR #4071 (AI agent, grade B); no person has read it.
 
 ## Document
 Riksarkivet (Oslo), RA-EA-5938 Christian Frederik, F/Fc/L0219/0009 ("Brev fra overadjutant Ludvig Frederik Brock til
@@ -25,9 +25,25 @@ the first figure = (ell)er. A diaeresis over 275 (for) gives før, and over 350 
 
 ## Prior art
 No target, PR, issue or lead for L0219/0009 or Hindsgavl (gh search, git grep of targets/ and research/, 22 Dec 2026);
-the archive's wrapper calls the reports "udechifrerede". DECODE, Tomokiyo, Lasry: nothing (catalogue vetting). Not checked:
-the Norwegian 1814 source editions (Yngvar Nielsen and others); the clear copy on p. 29 is another letter (headquarters,
-16 Jan 1814), not this one.
+the archive's wrapper calls the reports "udechifrerede". DECODE, Tomokiyo, Lasry: nothing (catalogue vetting). The clear
+copy on p. 29 is another letter (headquarters, 16 Jan 1814).
+
+### Print search, 26 Dec 2026
+**No printed text of this letter was found.** That is a statement about what was searched, not a claim of priority.
+Searched: the full-text index of the Norwegian National Library (nb.no catalogue API) with phrases of the reading (none
+found). Looked for Hindsgavl and Brock, and the passages read as OCR text where noted, in: J. Aall, *Erindringer*
+(1844 pp. 355-358, 1859 p. 328); L. F. Brock, *Anmærkninger til Jacob Aalls Erindringer* (1882, whole);
+C. Th. Sørensen, *Kampen om Norge i Aarene 1813 og 1814* (1871; vol. II, the pages on Brock's mission, December 1813
+and to mid-January 1814); Yngvar Nielsen, *Aktstykker vedkommende Stormagternes Mission* (1895) and *Norge i 1814*
+(1904); A. Faye, *Norge i 1814* (1863); L. S. Platou's notes for 1814 (1871); C. J. Anker, *Uddrag af diplomatiske
+indberetninger* (1895); C. Flood, *Under Krigen* (1892, which quotes Brock's own later account of his stay at
+Hindsgavl). Sørensen and Brock print that Christian Frederik sent Brock to the King on 26 December 1813 with proposals
+partly in cipher, and that he reached Hindsgavl on 5 January; neither prints this letter.
+Word hits only, text not read: Christian Frederik's diaries (1943, 1954), Linvald (1962), Mykland (1967), Varenius,
+*Carl Johan och Danmark* (1938), *Historisk tidsskrift* (1901).
+Not searched: British and Swedish printed collections (Castlereagh, Karl XIV Johan), the Christian Frederik-Carsten
+Anker correspondence; digitalarkivet.no and danmarkshistorien.lex.dk (their robots rules bar this kind of agent);
+tekster.kb.dk (connection reset).
 
 ## Protocol and measurement (frozen/)
 - 05:50 key frozen (frozen/key.tsv); 05:51 protocol hashed (frozen/PREREG.md, French) with the scripts frozen/decode.py
@@ -53,30 +69,35 @@ and the other courts, but to expect nothing from it: "it concerns all that is de
 woman". Four days before the Peace of Kiel (14 Jan 1814) ceded Norway to Sweden.
 
 ## Transcription doubts
-- 25? in line 2 (7 or 9 under a stroke): read 259 (con, voided last letter: "Co-ureer"); checked on a 5x crop and in the decode.
-- 253 in line 3: last figure retraced in bold, 3 (b, "blevet") read, 9 (con) possible; 5x crop; word counted probable.
-- 307 in lines 4 and 7: the stroke is under the middle 0, taken as voiding the last letter (komme, mere); 3x crop.
-- 332 in line 7: second figure retraced; the word around it (‹knusom›) is unresolved.
-- Line 8: a lone 9 between 311 and 318 and a lone 3 between 352 and 311 cannot be grouped and are left out; 5x crops.
-- Stroke counts: 283 (3 strokes, line 7) and 284 (4 strokes, line 8) give "her", "hviert"; the sense needs 2 and 5
-  (hver, hvert): words counted probable.
-- Key entries read with doubt: 216, 217, 218, 219, 222, 229, 235, 238, 239, 241, 244 (names), 267, 276, 289, 299, 328,
-  329, 333, 341, 343, 352, 354, 355, 358, 359.
+- 25? (line 2) - read: 259, voided last letter; checked: image, decode; the stroke and the decode give "Co-ureer".
+- 25? with a figure retraced in bold (line 3) - read: 253 (b, "blevet"); checked: image, decode; on the 26 Dec crop the figure looks more like a 9 than a 3, so the word stays probable.
+- 307 (lines 4 and 7) - read: 307, last letter voided; checked: image, decode; the stroke runs under "07"; gives "komme", "mere".
+- 332 (line 7) - read: 332; checked: image, decode; second figure retraced; the word stays unresolved (‹knusom›).
+- 283 (line 7, before 272) - read: hver (probable); checked: image, decode; the first pass counted three strokes, the 26 Dec crop shows two joined by a pen drag, with which "hv" + "er" is exact. Not changed: left to the reviewer (the word would then be sure).
+- 284 (line 8) - read: hvert (probable); checked: image, decode; four strokes read, the sense wants three letters fewer voided.
+- 318 (line 8) - read: og (probable); checked: image, decode; the page shows 9 1 8.
+- key entries 216-244 (names), 267-359 (several) - read: as in key.tsv; checked: image, decode; marked "?" in key.tsv; of these only 352 is used in a word counted sure ("villet").
 
 ## Remaining gaps
-- ‹knusom› (296 313 332?) before [Prinds Regenten af England] - blocker: workable; no reading; re-read the three groups on the original image
-- 11 probable words - blocker: workable; letter-level corrections or identifications, each justified in words.tsv
-- validation - blocker: workable; the one held-out test failed on its metric, a new test needs a fresh portion (another letter in the same key, if one exists in the file)
-- reading_review - blocker: workable; read by its author (model) and a blind second model; no person has read it
+- ‹knusom› (296 313 332?) before [Prinds Regenten af England] - blocker: workable; no reading; a better image or a palaeographer on the three groups
+- 12 probable words - blocker: workable; letter-level corrections or identifications, each justified in texts/words.tsv
+- validation - blocker: workable; the one held-out test failed on its metric, a new test needs a fresh portion (another letter in the same key, if one exists)
+- reading by a person - blocker: workable; read by its author (model) and a blind second model; no person has read it
+
+## Open avenues
+- Look for another letter in the 200-361 key (same file or F/Fc/L0221) and run a new pre-registered test on it.
+- A second transcription of the page by someone who has not seen the decode, above all lines 3, 7 and 8.
+- Read the identification Veterstad = Wetterstedt against the Swedish side of the Kiel negotiations.
 
 ## Escalation
-- [x] siblings: catalogue 11406 (two reports of 9 and 10 Jan 1814 in the same file, four-digit code) is another system; the codebook 4000-4592 in RA-EA-5938 F/Fc/L0221/0003 (PDF pp. 61-64, see targets/anker1814) is a candidate key (its range fits; the first groups of 9 Jan, 4266 4431 4340, give J-Sa-Me), not tested further here
+- [x] siblings: catalogue 11406 (reports of 9 and 10 Jan 1814 in the same file, four-digit code) is another system; read in targets/brock1814b with the codebook 4000-4592
 - [x] clear-pages: the clear copy on p. 29 (16 Jan 1814) is another letter
 - [x] known-keys: the key of the time on pp. 34-36 of the same file
-- [ ] print: Norwegian 1814 source editions not searched
+- [x] print: Norwegian and Danish printed editions on 1814 searched 26 Dec 2026 (see Prior art): nothing for this letter
 - [x] key-rebuild: n/a - the key of the time is in the same file; nothing to rebuild
-- [x] retry: blind second reading of the decode by a second model
+- [x] retry: blind second reading of the decode by a second model; doubtful figures looked at again 26 Dec
 
 ## Credits
 Daniel Bourdeau (lead, hunt of 21 Dec 2026); Arkivverket / Riksarkivet (document and key of the time); Brice Dudout with
-Claude Opus 5.5 (transcription, protocol, reading); a Claude Sonnet agent as blind second reader.
+Claude Opus 5.5 (transcription, protocol, reading); a Claude Sonnet agent as blind second reader; Claude Sonnet 5.6 (print
+search and second look at the figures, 26 Dec 2026).

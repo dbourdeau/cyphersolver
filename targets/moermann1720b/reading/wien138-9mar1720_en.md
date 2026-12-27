@@ -1,0 +1,9 @@
+# Mörmann to the Elector Max Emanuel, Vienna, 9 March 1720, in English
+
+Working translation by a Claude agent. **Bold** = in cipher. {word} = probable (a value given here from the context, grade D). [word] = supplied or corrected. [?word] = doubtful. ‹n› = number without a value.
+
+Most gracious lord. On the 2nd and 6th of this month I humbly reported that **H.I.M.** is at work **to {regulate} his {succession}**, should **he die without princes**. As I now further hear, **H.I.M.** will have **the {Estates} here, who are assembled anyway**, and **those in {Bohemia}**, informed of one thing and another that is **[needed]**, such as **{renunciations}** and the like; and when the matter is **settled with these {lands}**, they will try **to bring about** the same **in {Hungary}**.
+
+As to what **the Emperor's {confessor}** lately told me, that it had been proposed among other things, as already humbly reported at more length, **to have a prince from Lorraine come** here **in his time**, to **{educate} him here** and then **marry him to H.I.M.'s {eldest} {daughter}**: it is true that **a prince of Lorraine** could reach **the crown of the Roman Empire** sooner than **a prince of Portugal**, since **Lorraine** too is **a {vassal} of the Roman Empire**; and, as I am assured, if **the {eldest} prince of Lorraine had not died**, he would have been **married to the Archduchess**.
+
+Yet it seems that in this **the {lands} in Austria, {Hungary}** [?and] **Bavaria** will have to give it **much consideration**, both because of **the neighbourhood from the Lech to Egger [Eger?]** and in other ways; whereas **Austria** might often be entangled **in war** and the like **with Lorraine**. When I can go out again here and there, there will perhaps be something more to learn of this; meanwhile I humbly report this much. Vienna, 9 March 1720.

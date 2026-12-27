@@ -419,6 +419,12 @@
    "kind": "verification",
    "what": "Integration review for the write-up: the six readings read as sentences and graded (reading_review replaced the author's preliminary grades); escalation checklist reviewed (print ticked: Weber p. 53 and Potts are lending-only, recorded as a needs-physical-access gap); Transcription doubts listed in NOTES from decoding.tsv, the double reading and the received copies; a crop of letter 4 cut from the National Archives Catalog image 0041 for the page.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Issues #3930 and #3933 (warrofua) added to the notes: 18 groups of two letters printed in 1829, and William Lee's number list. Review: the 18 groups compared with the page images; two new words counted in the dictionary. No count of the six letters changes.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -467,6 +473,22 @@
     "note": "American Historical Review 22 (1917), p. 330: the book 'probably Entick's New Spelling Dictionary, edition of 1777', words located 'in the edition of 1782 (the nearest to 1777 obtainable), and then, by a process of approximation' others determined. Letters of Members III (1926) p. 231 n. 2 and IV (1928): deciphered R. H. Lee's letters to Arthur (the other direction). His typed partial key 'Cipher used by Richard Henry Lee' (filmed 1966, Lee Family Papers roll 1, images n188-n203) gives values for 39 of the 119 distinct groups of these letters.",
     "date": "1917",
     "published": true
+   },
+   {
+    "who": "warrofua",
+    "role": "key corrected",
+    "note": "With Anthropic Claude: two letters printed in 1829 looked up in the 1776 dictionary; two new words, sold (345b22) and English (145b22).",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3930",
+    "covers": "two printed letters of 1777 and 1778"
+   },
+   {
+    "who": "warrofua",
+    "role": "identification",
+    "note": "With Anthropic Claude: William Lee's numbers for persons and places are in alphabetical order; 61 Gérard, 94 Laurens.",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3933",
+    "covers": "William Lee's number list"
    }
   ],
   "gaps": [

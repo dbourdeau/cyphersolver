@@ -99,6 +99,14 @@ Following up on the explicit lead above, the 2 April 1700 dispatch from Georg Wa
 - **Blind transcription & human-check status:** Two independent blind AI vision sessions (`Gemini / Antigravity`, `blind_A_1700-04-02.txt` and `blind_B_1700-04-02.txt`) transcribed all 677 cipher groups across `00083R-00085R` without consulting the key (**656/677 = 96.90% raw exact match**; 21 disagreements plus the 4-group top continuation on `00085L` and right-gutter edges on `00084L` were adjudicated on 4K crops). **No human palaeographer has yet checked individual digits directly against the Riksarkivet scans.**
 - **Strict mechanical count (`verify_1700_04_02.py`):** **682 cipher groups (164 distinct, 0 unmapped)**; **220 cipher words**: 204 exact + 3 single-digit encipherer slips inside spelled words = **207 of 220 (94.1%, `read in part`)**, with **13 strict holes** (12 Wachschlager enciphering omissions/multi-digit/whole-word slips plus 1 gutter-clipped ending `gefund[en]`).
 
+### Second copy of the first 40 groups (issue #4083, 25 Dec 2026)
+
+The first 40 groups on `00083R` (after the lone 7 at the start of 83R_01) were copied again before this folder was opened, by an AI model of another family than the first readers: 40 of 40 agree with `transcription_1700-04-02.txt` and with both blind files. With `key_original.tsv` alone the copy gives *ob ich nun gleich hirin grose precaution werde nehmon mussen so*. Read afterwards, the gloss has the same words, with *nehmen* where the cipher has 109 (*mo*) for 107 (*me*).
+
+The new reader took the 7 at the start for a stroke of the clear word *agiren*; it is a null, so nothing changes.
+
+Copy and check: Team CIARA, with Claude Opus 5.5. No person took part. The other groups of the dispatch, about 640, and the letter of 1699 were not copied again.
+
 ### Transcription doubts (2 April 1700, `R0003744 00083R-00085R`)
 All transcription passes and 4K visual adjudications were performed by AI sessions (`Gemini / Antigravity`); no human has checked the digits against the scans.
 - 157 (84L_01, g01) - read: 157; checked: image, decode, transcription; heavily blotted initial digit (`A=152`, `B=177`), 4K crop shows `157` (`den Cardinal`) matching gloss `den Cardi-`.

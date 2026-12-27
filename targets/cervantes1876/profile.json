@@ -1,0 +1,179 @@
+{
+ "schema_version": 1,
+ "target": "cervantes1876",
+ "title": "Julio M. Cervantes, Querétaro, to the Minister of War, 1 September 1876 (not in the catalogue)",
+ "documents": [
+  {
+   "id": "T1",
+   "read": "read in part",
+   "shelfmark": "AHSEDENA, Operaciones Militares, exp. XI/481.4/11632, PDF pp. 20-21",
+   "date": "1 Sep 1876",
+   "year": 1876,
+   "country": "Mexico",
+   "route": "Julio M. Cervantes (Querétaro) to General Mariano Escobedo, Minister of War (Mexico City)",
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 111,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11632.pdf#page=20",
+    "notes": "96 letters and 15 word spaces. PDF p. 20 compared in the review."
+   },
+   "places": {
+    "from": "Querétaro",
+    "to": "Mexico City"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "5x5 square of the alphabet in order (no k, w; with ñ); a figure for the place in the row and a letter, or no letter, for the row; three signs for the word space.",
+  "symbol_kind": "digits and letters",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "partial",
+  "distinct_symbols": 19
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "before attempt",
+   "used": true,
+   "where": "The project had read three passages on 21 Dec 2026 (research/hunt_2026-12-21/digital/held.json, 'Read in large part'). Narváez 2015 uses the same file but does not treat this telegram."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (decode.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-21",
+   "kind": "reading",
+   "what": "The project: seven values and three passages from a first copy.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "warrofua, with Claude: the whole key as one square, the word spaces, all seven passages (issue #4029).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "Review: PDF p. 20 compared, passages decoded by script, all 14,400 squares of this kind scored; this key is first by a wide margin.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-26",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 111,
+   "verdict": "not applicable",
+   "notes": "Short text; see NOTES.md, Checks"
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The key was found from the cipher passages with the clear words around them. It turned out to be the alphabet square of escobedo1876 with other labels.",
+  "key_evidence": "The square is the alphabet in order; no other square of this kind comes near.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "solution",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: whole key and all seven passages (issue #4029).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4029"
+   }
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.833,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "15 of 18 cipher words whole; overa, villaseñon and nosotrod are slips in the telegram.",
+  "gaps": [
+   {
+    "item": "overa, villaseñon, nosotrod",
+    "blocker": "needs-physical-access",
+    "detail": "Slips of the sender or the telegraph; the words meant follow from the sense."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "T1",
+    "label": "Telegram of 1 September 1876",
+    "summary": "Cervantes congratulates the new minister, says that a suspension has put his party in an awkward position, and asks him to order Díaz and Guerra to act with them.",
+    "language": "es",
+    "state": "read in part",
+    "cipher_words": 18,
+    "holes": 3,
+    "read_share": 0.833,
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "note": "The three holes are slips in the telegram itself; every letter has a value.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4029 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected Spanish that joins the clear words of the telegram; three words corrected."
+    }
+   }
+  ]
+ }
+}

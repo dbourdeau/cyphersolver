@@ -74,7 +74,7 @@
       "Sol high"
     ],
     "first_date": "2026-12-12",
-    "last_date": "2026-12-12"
+    "last_date": "2026-12-25"
   },
   "solution": [
     {
@@ -119,6 +119,12 @@
       "kind": "control",
       "what": "Exploratory local placement tests support GTICY at wire cells 391–395 under the fixed order. Groups 75–76 remain unlocated and their alternatives are preserved.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "verification",
+      "what": "A second reception of the second half (653 part 2, p. 122; transcription by Jozef Krajčovič, issue #3551) supplies 90 letters that the first one lost. They fill the empty cells 406-495 of the revised grid with no shift. With columns 18 and 21 exchanged, 27 of 49 agree with the letters the readers had proposed; the best of 2,000 shuffles gives 10. Words not counted again.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -168,13 +174,20 @@
         "note": "With AI agents. Fitted and replayed a partial reading of this one dispatch with the reception anomalies explicit.",
         "date": "2026-12-12",
         "source": "NOTES.md"
+      },
+      {
+        "who": "krajcovic",
+        "role": "transcription",
+        "note": "Found and transcribed the second reception (653 part 2, p. 122), CC BY 4.0.",
+        "date": "2026-12-24",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/3551"
       }
     ],
     "gaps": [
       {
         "item": "Interference allocation and malformed groups",
         "blocker": "needs-physical-access",
-        "detail": "The revised fit places GTICY in one supported location, with groups 75–76 unlocated. A second reception could establish the actual loss, locate the islands, and check the five fitted group edits."
+        "detail": "The second reception shows 90 of the lost letters; 25 are still missing under the 840-cell layout. Groups 75–76 now have a place (cells 396–405), but the tables in this folder do not show it yet."
       },
       {
         "item": "Uncertain words, names and tail",

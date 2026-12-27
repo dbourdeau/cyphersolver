@@ -86,7 +86,7 @@
       "Gemini (Google), 22 Dec 2026: transcribed 149 groups from I_301_8_660_2.pdf pp. 102-103, aligned 25-group counters and dual SWET decimal indicators, applied 26-column SWET Order 045 permutation [18, 25, 3, 2, 15, 12, 19, 24, 8, 6, 9, 14, 16, 21, 23, 5, 13, 20, 1, 17, 22, 0, 10, 11, 7, 4] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
     ],
     "first_date": "2026-12-22",
-    "last_date": "2026-12-22"
+    "last_date": "2026-12-25"
   },
   "solution": [
     {
@@ -121,13 +121,19 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "220 DPI scan verification (25 Dec 2026, I_301_8_660_2.pdf pp. 102-103): Two visually confirmed handwriting corrections applied after 220 DPI inspection of clerk Magdziarz's hand: grp[40] 57281 -> 51281 (unbarred 1; restores курь[еро]м) and grp[138] 45729 -> 45129 (unbarred 1; restores один). grp[19] (p. 102 line 3 group 6) was visually verified at 220 DPI as 50034 (4th digit is clearly 3, matching 70348 on the same line, and required to decode германское; 50044 is a separate group at grp[44], line 7 group 2). Because 17 groups were dropped on the wire (14 before grp[5] and 3 before grp[34]), strict exact cipher-word share rises to 32/88 (36.4%), remaining under 45% (decoded, not read; blocker set to illegible).",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "not read",
     "key": "not applicable",
     "method": "read with known key",
-    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 26-column SWET Order 045 permutation [18, 25, 3, 2, 15, 12, 19, 24, 8, 6, 9, 14, 16, 21, 23, 5, 13, 20, 1, 17, 22, 0, 10, 11, 7, 4]; 31 of 88 cipher words are exact (35.23%, 261/319 scored pairs exact = 81.8%, 0.0% unmarked differences).",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 26-column SWET Order 045 permutation [18, 25, 3, 2, 15, 12, 19, 24, 8, 6, 9, 14, 16, 21, 23, 5, 13, 20, 1, 17, 22, 0, 10, 11, 7, 4]; 32 of 88 cipher words are exact (36.36%, 263/319 scored pairs exact = 82.4%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "sender or date identified"
@@ -140,9 +146,9 @@
       "historical consistency"
     ],
     "validation": {
-      "date": "2026-12-22",
+      "date": "2026-12-25",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (31/88 exact words = 35.2%, 261/319 exact pairs = 81.8%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 4.92 / 7.15 / 7.45, 0/5000 exceedances)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (32/88 exact words = 36.4%, 263/319 exact pairs = 82.4%, 0.0% unmarked, reproduces), and docs/_check_reading.py after 220 DPI scan verification (25 Dec 2026)."
     },
     "credits": [
       {
@@ -176,15 +182,15 @@
     ],
     "gaps": [
       {
-        "item": "57 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet",
-        "blocker": "workable",
+        "item": "56 bracketed word(s) affected by ink-confirmed wireless reception slips or dropped groups in single-witness Polish intercept sheet",
+        "blocker": "illegible",
         "detail": "Polish radio-intercept copy in I_301_8_660_2.pdf pp. 102-103 with no parallel NARA M316 or Moscow outgoing copy staged"
       }
     ],
-    "fraction_read": 0.3523,
+    "fraction_read": 0.3636,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 26-column Order 045: 31 of 88 cipher words exact (35.23%), 57 marked, 0 unread, 0 unmarked (261/319 scored pairs exact = 81.8%).",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md after 220 DPI scan verification (25 Dec 2026): 32 of 88 cipher words exact (36.36%), 56 marked, 0 unread, 0 unmarked (263/319 scored pairs exact = 82.4%).",
     "key_file": [
       "key.tsv",
       "key.json"
@@ -201,9 +207,9 @@
         "translation": "translation.md",
         "language": "Russian",
         "state": "decoded, not read",
-        "read_share": 0.352273,
+        "read_share": 0.363636,
         "cipher_words": 88,
-        "holes": 57,
+        "holes": 56,
         "summary": "Three-part Berlin-to-Moscow SWET Radiogram Nr 559 of 23 June 1921 (26-column Order `045` signaled by indicator `046`, `768` payload digits): (1) Trade Representative Boris Stomoniakov (No. 163/a) reports to Andrey Lezhava the founding of the joint Russo-German Transport Company (Derutra) with HAPAG (Hamburg-America Line) holding a bilateral freight monopoly between Soviet Russia and Germany with a decisive Soviet management vote; (2) notifies the NKID Cipher Department of six numbered dispatches sent by courier; and (3) confirms passing dispatch Nr 558 to Cheka foreign-intelligence representative Stanislav Mogilevsky."
       }
     ]

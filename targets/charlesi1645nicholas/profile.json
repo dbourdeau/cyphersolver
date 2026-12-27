@@ -1,0 +1,305 @@
+{
+ "schema_version": 1,
+ "target": "charlesi1645nicholas",
+ "title": "Charles I to Sir Edward Nicholas, August-October 1645 (not in the catalogue): number passages without a solution in the printed Evelyn correspondence, on the Duke of York, on Digby and Legge",
+ "documents": [
+  {
+   "id": "charles16oct1645",
+   "read": "read in part",
+   "shelfmark": "Autograph formerly among the Evelyn papers (present place not checked); Evelyn, Diary and Correspondence, ed. Bray (1857), vol. IV, pp. 169-170",
+   "date": "16 October 1645 O.S.",
+   "year": 1645,
+   "country": "United Kingdom",
+   "route": "Charles I to Sir Edward Nicholas",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 150,
+    "unit": "mixed",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/diarycorresponde41evel/page/169/mode/1up",
+    "notes": "warrofua, with Anthropic Claude, from the page images (issue #3748); compared number by number with the page image in the review: no difference."
+   }
+  },
+  {
+   "id": "charles4aug1645",
+   "read": "read in part",
+   "shelfmark": "Autograph formerly among the Evelyn papers (present place not checked); Evelyn, Diary and Correspondence, ed. Bray (1857), vol. IV, p. 157",
+   "date": "4 August 1645 O.S.",
+   "year": 1645,
+   "country": "United Kingdom",
+   "route": "Charles I to Sir Edward Nicholas",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Nicholas's solution, printed over the last two lines; the first two are marked (erased)",
+    "partial": true
+   },
+   "length": {
+    "tokens": 44,
+    "unit": "mixed",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/diarycorresponde41evel/page/157/mode/1up",
+    "notes": "warrofua, with Anthropic Claude, from the page images (issue #3748); compared number by number with the page image in the review: no difference."
+   }
+  },
+  {
+   "id": "charles9aug1645",
+   "read": "read in part",
+   "shelfmark": "Autograph formerly among the Evelyn papers (present place not checked); Evelyn, Diary and Correspondence, ed. Bray (1857), vol. IV, pp. 157-158",
+   "date": "9 August 1645 O.S.",
+   "year": 1645,
+   "country": "United Kingdom",
+   "route": "Charles I to Sir Edward Nicholas",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 7,
+    "unit": "mixed",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/diarycorresponde41evel/page/158/mode/1up",
+    "notes": "warrofua, with Anthropic Claude, from the page images (issue #3748); compared number by number with the page image in the review: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Numbers 1-85 for letters (three or four each, tens empty) and two alphabetical runs of numbers for words, syllables and names up to 554.",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "distinct_symbols": 114
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "before attempt",
+   "used": true,
+   "where": "Nicholas's solutions of other passages in the same letters, printed by Bray; none for the passages counted here except the second half of the line of 4 August."
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py, control.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "plaintext matching"
+   ],
+   "what": "warrofua, with Claude: key values taken from the solutions printed over other numbers of this cipher in the same volume (issue #3748).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ],
+   "what": "More word codes placed by their alphabetical position and the sense. They are marked \"placed\" in key.tsv and are not counted.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: numbers compared with the page images; word values checked against the printed solutions in the scanned text; decoded again.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "control.py: 5 of 5 spelled words of three letters or more, none in 2,000 shuffles of the letter values.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 201,
+   "verdict": "not applicable",
+   "notes": "Short text; see NOTES.md, Checks"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The key values come from Nicholas's solutions printed over other numbers of the same letters and their neighbours.",
+  "key_evidence": "The spelled words come out whole with the values from the printed solutions, and the word numbers follow the alphabet.",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: key table, passages found and deciphered (issue #3748).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3748"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1645",
+    "note": "Sir Edward Nicholas's solutions, printed by Bray over the numbers of other passages; they give the key values.",
+    "source": "Evelyn, Diary and Correspondence, ed. Bray (1857), vol. IV"
+   }
+  ],
+  "contribution": [
+   "key extended or corrected",
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.741,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "83 of 112 cipher words given whole by the attested values of key.tsv; words with a placed, corrected or open sign are holes.",
+  "gaps": [
+   {
+    "item": "Words with a placed value (good, success, West, order, will, quit, leave, at, opportun-, fall, out and others)",
+    "blocker": "open-codes",
+    "detail": "No printed solution shows these numbers; another solved letter in this cipher would decide."
+   },
+   {
+    "item": "Open numbers 412, 383, 177, 341, 390, 436, 453",
+    "blocker": "open-codes",
+    "detail": "No solution known."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "charles16oct1645",
+    "label": "Charles I, Newark, to Sir Edward Nicholas, 16 October 1645 (pp. 169-170)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read in part",
+    "cipher_words": 83,
+    "holes": 22,
+    "read_share": 0.735,
+    "summary": "What is to be done with the Duke of York if Goring has to leave the West: it would be folly to leave him at Oxford; keep this secret for now.",
+    "note": "22 holes in 83 cipher words: 16 words with a placed value, 6 open numbers.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3748 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "A connected order about the Duke of York that agrees with the King's solved letter of 1 October (p. 162). The placed words fit but are not proved."
+    }
+   },
+   {
+    "doc": "charles4aug1645",
+    "label": "Charles I, Cardiff, to Sir Edward Nicholas, 4 August 1645 (p. 157)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read in part",
+    "cipher_words": 26,
+    "holes": 6,
+    "read_share": 0.769,
+    "summary": "A trial of the new cipher: the King's will is in a box that Mistress Porter brings.",
+    "note": "6 holes in 26 cipher words: five placed words and the letter x of box.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3748 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "The second half has a printed solution. In the first half the sentence is good, but will, mis-, gives and her are placed."
+    }
+   },
+   {
+    "doc": "charles9aug1645",
+    "label": "Charles I, Bridgnorth, to Sir Edward Nicholas, 9 August 1645 (p. 158)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read in part",
+    "cipher_words": 3,
+    "holes": 1,
+    "read_share": 0.667,
+    "summary": "Digby hates [a person, 453] and his friends; beware of what his friends say against Legge.",
+    "note": "1 hole in 3 cipher words: the number 453.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3748 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "401 is solved as Will: Legge on a later page of the volume; hates is spelled with proved letters."
+    }
+   }
+  ]
+ }
+}

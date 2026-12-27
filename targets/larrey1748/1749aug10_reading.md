@@ -1,0 +1,11 @@
+# T. I. de Larrey to the griffier Fagel, Paris, 10 August 1749 (NL-HaNA 1.10.29 inv. 4051, scans 79 right and 80 left)
+# ⟦ ⟧ = written in numbers, the rest in clear. Inside ⟦ ⟧ the words stand as the code book gives them (key.tsv, decode.py), in its spelling;
+# words that stand in brackets [ ] are not given by the numbers as written; the clear copy of the time gives them (1749aug10_clear_copy.txt). [?] = not known. They are holes in the count.
+# ( ) = a word that stands twice in the cipher (an article written by itself and again inside a phrase). Punctuation and paragraphs are ours.
+
+WelEdele Gestrenge Heer.
+
+⟦gedurende mijn verblijf te compiegne hebbe ik mijne uitterste devoiren aen gewend om de Marquis de Puisieux en de Heer rouille van de onredelijkheit van de eijsschen, door de Fransche commissarissen aen den Heer van marselis gedaen, te overtuigen. Na verscheide reijsen met den (de) Marquis de Puisieux geconfereert te hebben, heeft eijndelijk Sijn Excell:e begreepen, dat de vermeerdering van lasten in het gemeen considerabel, en op de cabillau in het bij sonder, van vijf op Ses en dartig lievers, een verbot van in voer involveeren, en belooftde mij over die materie met den Heer rouille te Sullen spreeken, mij aen denzelven renvoijeerende. de Heer rouille bleef altoos bij Sijn Sentiment, seggende dat hij wel begreep, dat dese verhooging van lasten ons niet aengenaem konde weezen, Maer dat het interest van Vrankrijk, en de vues die men hadde haere visscherije uijt te brijden en boven andere te favoriseeren, Sulks [noodzakelijk] vereijschtde, en wel bij sonder om meerder matroosen aen te queeken; dat hij om die redenen in Sijn Sentiment volherden, en de Marquis de Puisieux versoeken Soude Daer op te insisteeren. ik gelove egter, dat de Heeren commissarissen naerder ordres en instructie Sullen ontfangen hebben, omdat de Heer marselis en ik aen haer Ed: geaddresseert Sijn om dit alles [nader] te overleggen, en te Sien of men eenigsints Soude konnen overeenkomen. tot dien eijnde is een conferentie met de Heeren commissarissen op den dertienden vast gestelt. ik zal van het Succès met den Heer van marselis So haest mogelijk rapport doen.⟧ Blijvende met diep Respect, WelEdele Gestrenge Heer, U WelEdele Gestrenge Onderdanigen en Gehoorzame[n] Dinaer,
+T. I. de Larrey
+
+Parys den 10 Aug[ust]: 1749.

@@ -24,11 +24,11 @@ Chinese text with punctuation; {x} doubtful code (reading or source); [?] unread
 
 ## 0233b | 13 March 1915 | Shanghai → “Rosamonde”, Tokyo (“Thirtieth”) | JACAR B03050087700, PDF page 13 | sent 2.3 pm
 
-{剉}{昧}有被刺謡，已告同人勿{疑}。江{淅}待款急，{乞}速匯，{望}{覆}。山
+{剉}{昧}有被刺謡，已告同人勿{疑}。江{淅}待款急，{乞}速匯，{望}覆。{山}
 
 ## 0243 | 30 March 1915 | Shanghai → “Rosamonde”, Tokyo (“Thirtieth”) | JACAR B03050087700, PDF page 23 | sent 11.30 am
 
-汝{淅}款罄，{鬍}人尤難{情}{呷}{丐}急濟。恐生意外，{有}悞大局。乞暫移海軍之款應用，望復。
+汝{淅}款罄，{鬍}人尤難{情}{呷}丐急濟。恐生意外，{有}悞大局。乞暫移海軍之款應用，望復。
 
 ## 0246 | 31 March 1915 | Shanghai → “Rosamonde”, Tokyo (“Thirtieth”) | JACAR B03050087700, PDF page 26 | sent 11.55 am
 

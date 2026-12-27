@@ -1,0 +1,231 @@
+{
+ "schema_version": 1,
+ "target": "zuniga1573",
+ "title": "Juan de Zúñiga to Don John of Austria, Rome, 9 March 1573 (BNE Mss/783, f. 324)",
+ "documents": [
+  {
+   "id": "letter",
+   "read": "read",
+   "shelfmark": "Madrid, Biblioteca Nacional de España, Mss/783, f. 324r",
+   "date": "9 March 1573",
+   "year": 1573,
+   "country": "Italy",
+   "route": "Juan de Zúñiga, ambassador in Rome -> Don John of Austria",
+   "places": {
+    "from": "Rome",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 460,
+    "distinct": 101,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://bnedigital.bne.es/bd/es/card?id=96dbbaf0-f5b9-43f1-aaf8-6f1d35c6fdc2",
+    "image_quality": "good",
+    "notes": "One reader (a model), rechecked with the key known; two word signs corrected afterwards (Zo, Ta)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "A number for the consonant, in alphabetical order, and a mark for the vowel; letters with a mark are groups with r or l; other numbers and pairs of letters are words, in alphabetical order.",
+  "symbol_kind": "digits and letters",
+  "word_division": "none",
+  "distinct_symbols": 101,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "names",
+    "places",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found by the contributor. Rosell (1853) printed other letters by Zúñiga from the volume, not this one. Archives, CODOIN 97 and 102 and Floristán's articles on Barelli not checked.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Carlos Ortega (coforfe) directed the work. No person has checked the signs or the reading.",
+  "tools": [
+   "Python scripts"
+  ],
+  "models": [
+   "Claude (Claude Code), run by Carlos Ortega"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Letter of 9 March 1573, Padilla's letter of 7 November 1573 (ff. 560-561) and its text of the time (f. 562) transcribed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "sibling key",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Key taken from Padilla's letter and its text of the time, the last part set aside.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Frozen table on the part set aside: similarity 0.80; best of 200 shuffled tables 0.33 (contributor's record).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "Frozen table applied to the letter: 377 of 460 signs had a value. The rest from the sense and the order of the key.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "sibling key",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Guzmán de Silva's letters of 1573 (ff. 497, 504, 566), with their decipherment in the margin, use the same key: they confirm ten of the inferred signs, and two copies of signs were corrected.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "plaintext matching"
+   ],
+   "what": "Maintainers' review: the key gives the contributor's 20 lines; his frozen table on the whole of Padilla's letter gives 0.92 similarity to the text of the time, best of 100 shuffled tables 0.24.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "The key comes from another letter in the same volume, Sancho de Padilla to Don John of 7 November 1573 (ff. 560-561), which has its text of the time on f. 562; the margins of ff. 497, 504 and 566 give more words.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.957,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "200 of 209 cipher words, a word sign counted as one; six word signs from the sense, one syllable from the sense, one word cut short and one letter too many are holes.",
+  "verification": [
+   "matched control",
+   "key confirms",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "not applicable",
+   "notes": "The review repeated the test on Padilla's letter as a whole (0.92, shuffled 0.24), not the contributor's test on the part set aside."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 11982.",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "coforfe",
+    "role": "solution",
+    "note": "Transcription, key, reading and translation, with Claude Code; CC BY 4.0.",
+    "date": "2026-12-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4196"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "effecto, christianos, Levante, amigo, hasta, quanto, pli in cumplir",
+    "blocker": "open-codes",
+    "detail": "signs used once, from the sense and the alphabetical order of the key"
+   },
+   {
+    "item": "ynfor(mar), {e}sta",
+    "blocker": "illegible",
+    "detail": "slips of the writer"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "letter",
+    "label": "Letter of 9 March 1573, the part in cipher",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.957,
+    "cipher_words": 209,
+    "holes": 9,
+    "floor_used": false,
+    "summary": "Don John asked if the promises of Fray Juan Vareli can be believed. Zúñiga finds him clever: he tricked some Turks into paying their ransom, and could use the same art on others. One Francisco Acida has raised some doubts about him.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4196 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected Spanish from the first word to the last. The word signs from the sense fit the order of the key; amigo is the weakest."
+    }
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository. Contributor's repository: https://github.com/coforfe/carta-roma-1573",
+  "key_evidence": "Padilla's letter with its text of the time gives most syllables; the margins of three letters by Guzmán de Silva in the same key give ten more signs. Seven values, used once each, rest on the sense and the order of the key."
+ }
+}

@@ -1,0 +1,266 @@
+{
+ "schema_version": 1,
+ "target": "santacruz1630/aytona1629",
+ "title": "Philip IV to the Marquis of Aytona, Madrid, 26 July 1629, two letters in key A (catalogue 11985)",
+ "documents": [
+  {
+   "id": "letter-1",
+   "shelfmark": "Madrid, Biblioteca Nacional de España, Mss/2361, ff. 378r-379r",
+   "date": "1629-07-26",
+   "year": 1629,
+   "country": "Spain",
+   "places": {
+    "from": "Madrid",
+    "to": "Vienna or Brussels (Aytona's embassy)"
+   },
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the letter."
+   },
+   "length": {
+    "tokens": 474,
+    "distinct": 123,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_letter1.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://bnedigital.bne.es/bd/es/viewer?id=ddce2228-9fe4-4238-9398-25c73195426c&page=389",
+    "image_quality": "good",
+    "notes": "One copy by the contributor's agent, who knew the key. Not compared with the image in the review. No person has checked it."
+   },
+   "read": "read in part"
+  },
+  {
+   "id": "letter-2",
+   "shelfmark": "Madrid, Biblioteca Nacional de España, Mss/2361, f. 384r-v; catalogue 11985",
+   "date": "1629-07-26",
+   "year": 1629,
+   "country": "Spain",
+   "places": {
+    "from": "Madrid",
+    "to": "Vienna or Brussels (Aytona's embassy)"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate paragraph"
+    ],
+    "source": "Decipherment of the time, marked \"Descifrado\", foot of f. 384r and f. 384v.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 248,
+    "distinct": 108,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_letter2.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://bnedigital.bne.es/bd/es/viewer?id=ddce2228-9fe4-4238-9398-25c73195426c&page=395",
+    "image_quality": "good",
+    "notes": "One copy by the contributor's agent, who knew the key. Not compared with the image in the review. No person has checked it."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Royal cipher A of Philip IV (K6A of the parent folder): letter groups and numbers for syllables and letters, further groups for words and names.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 166,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "names",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Letter 2 only: the decipherment of the time on ff. 384r-384v. None known for letter 1.",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Carlos Ortega (coforfe) directed the work. No person has checked the copy or the reading.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude (Anthropic), sessions run by coforfe"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "The cipher of letter 1, then of letter 2, copied once from the BNE images.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "K6A applied unchanged after a prediction was committed: 0.894 and 0.936 of the groups have a value, and both letters score above the best of 200 shuffled keys.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Letter 2 compared with its decipherment of the time: 0.813 of the letters agree, at most 0.329 for shuffled keys. Not announced before.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Names and misread letters put right with letter 2; four values from the sense. Letter 1 gives connected phrases with many gaps.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "method": "read with known key",
+  "method_basis": "K6A of targets/santacruz1630 (Brice Dudout), used unchanged for the test; signs named by the contributor were matched with letter 2 and its decipherment of the time.",
+  "key": "recovered",
+  "key_file": "key_additions.tsv",
+  "key_evidence": "Letter 2 carries a decipherment of the time that agrees with the output of the key (0.813 of the letters against at most 0.329 for 200 shuffled keys).",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "provenance": "contributed",
+  "verification": [
+   "contemporary decipherment",
+   "matched control"
+  ],
+  "fraction_read": 0.81,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md, words in ** ** without a bracket: letter 1 144 of 210, letter 2 145 of 147.",
+  "credits": [
+   {
+    "who": "coforfe",
+    "role": "solution",
+    "note": "both letters copied, tested with K6A and read, with Anthropic Claude (issue #4441); letter 1 found beside the catalogue entry",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "note": "key K6A of targets/santacruz1630",
+    "date": "2026-10-28"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "catalogue entry 11985, from the printed inventory of the BNE",
+    "date": "2026-12-22"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Letter 1: groups without a value and the sign G",
+    "blocker": "workable",
+    "detail": "A second copy from the image, with the shapes kept apart, is the next step."
+   },
+   {
+    "item": "Letter 2: T rud and Jol, in a phrase that the decipherment leaves out",
+    "blocker": "open-codes",
+    "detail": "no value in K6A"
+   }
+  ],
+  "texts": [
+   {
+    "doc": [
+     "letter-1"
+    ],
+    "label": "Letter 1, on Italy, France and the Palatinate",
+    "transcription": "transcription_letter1.txt",
+    "decryption": "decryption_letter1.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.686,
+    "cipher_words": 210,
+    "holes": 66,
+    "cipher_markup": "**",
+    "summary": "Nothing can be done in Italy unless the Emperor breaks with France; Aytona is to draw some benefit from the Palatinate; best would be a perpetual defensive and offensive league with the Empire.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4441 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "Phrases of good Spanish, often a line long, between gaps. Many words are not read, and the division of the unread groups into words is a guess. Not compared with the image."
+    }
+   },
+   {
+    "doc": [
+     "letter-2"
+    ],
+    "label": "Letter 2, thanks to the Emperor for the relief of Bois-le-Duc",
+    "transcription": "transcription_letter2.txt",
+    "decryption": "decryption_letter2.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.986,
+    "cipher_words": 147,
+    "holes": 2,
+    "cipher_markup": "**",
+    "summary": "The Emperor has sent troops to relieve Bois-le-Duc, with more under Wallenstein; Aytona is to hand over a letter of thanks and to ask for further troops if the Infanta needs them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4441 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "Connected Spanish. The words come from the decipherment of the time on the same leaf, which the key output follows line by line; two words of a phrase that it leaves out are open."
+    }
+   }
+  ]
+ }
+}

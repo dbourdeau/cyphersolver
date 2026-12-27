@@ -1,0 +1,179 @@
+{
+ "schema_version": 1,
+ "target": "mazzini1854sceberras",
+ "title": "Giuseppe Mazzini to Emilio Sceberras, Malta, 1854 (not in the catalogue): an address in Genoa, in numbers that count the letters of Foscolo's Dei Sepolcri",
+ "documents": [
+  {
+   "id": "sceberras1854",
+   "read": "read",
+   "shelfmark": "Rome, Museo del Risorgimento, fondo E. Nathan (autograph, not seen); Mazzini, Scritti, Ed. Naz. LIII (Epistolario XXX), no. MMMMCXL, pp. 319-320; first printed by G. Castaldi, Nuova Rivista Storica IV (1920)",
+   "date": "no date; 1854 in the edition",
+   "year": 1854,
+   "country": "United Kingdom",
+   "route": "Giuseppe Mazzini to Emilio Sceberras", "places": {"from": "London", "to": "Malta"},
+   "language": "Italian",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 74,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/scrittieditiedin53mazz/page/319/mode/1up",
+    "notes": "warrofua, with Anthropic Claude, from the page images (issue #3744); compared number by number with the page image in the review: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Each number is the place of a letter in a poem, counted from the first letter without a break (book cipher on the first seven lines of Foscolo's Dei Sepolcri).",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept",
+  "distinct_symbols": 61
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No decipherment found in the edition. The poem was known as a key of Mazzini from targets/mazzini1870salvatori, in another way of counting."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py, control.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "warrofua, with Claude, tried a large collection of Italian verse with the letters counted straight through; Dei Sepolcri vv. 1-7 reads (issue #3744).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: numbers compared with the page image and decoded again.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "control.py: 10 of 10 spelled words of three letters or more; none in 2,000 shuffles of the 200 letters.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 74,
+   "verdict": "not applicable",
+   "notes": "Short text; see NOTES.md, Checks"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The key is the text of a printed poem, found by matching the numbers with a collection of verse.",
+  "key_evidence": "11 of 13 words come out whole and make a full address; the two others have one number wrong by one digit in both printings.",
+  "verification": [
+   "matched control",
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: letter found, key text and reading (issue #3744).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3744"
+   }
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.846,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "11 of 13 cipher words given whole by the attested values of key.tsv; words with a placed, corrected or open sign are holes.",
+  "gaps": [
+   {
+    "item": "s[a]n and ni[c]: one wrong number each",
+    "blocker": "needs-physical-access",
+    "detail": "The autograph would show whether Mazzini or the copy slipped."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "sceberras1854",
+    "label": "Giuseppe Mazzini, London, to Emilio Sceberras, Malta, [1854] (vol. LIII pp. 319-320)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read",
+    "cipher_words": 13,
+    "holes": 2,
+    "read_share": 0.846,
+    "floor_used": true,
+    "summary": "Mazzini gives a cover address in Genoa, a dealer in surgical instruments in Via San Luca, for the name of a popular leader of Naples.",
+    "note": "2 holes in 13 cipher words: s[a]n and ni[c], one wrong number each.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3744 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "A complete address in Genoa inside a sentence that asks for a letter to be sent to an address; Noledi is a name we could not check."
+    }
+   }
+  ]
+ }
+}

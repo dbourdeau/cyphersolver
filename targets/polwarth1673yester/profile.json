@@ -1,0 +1,161 @@
+{
+ "schema_version": 1,
+ "target": "polwarth1673yester",
+ "title": "Lord Polwarth to Lord Yester, Edinburgh, 6 December 1673 (not in the catalogue): numbers for persons in an intercepted letter",
+ "documents": [
+  {
+   "id": "polwarth6dec1673",
+   "read": "not read",
+   "shelfmark": "British Library, Add MS 23136, f. 46; The Lauderdale Papers III, pp. 68-70",
+   "date": "6 December 1673",
+   "year": 1673,
+   "country": "Scotland",
+   "route": "Lord Polwarth to Lord Yester",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 26,
+    "unit": "code groups",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://archive.org/details/lauderdalepapers03camduoft/page/69/mode/1up",
+    "notes": "warrofua, with Anthropic Claude, from the page images (issue #3842); compared number by number with the page image in the review: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Numbers for persons and things.",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "distinct_symbols": 21
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "None found; see PRIOR_ART.md for what was searched."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "crib",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "warrofua, with Claude: the three printed values carried over, five persons and things proposed (issue #3842).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: signs compared with the page images and decoded again by script.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 26,
+   "verdict": "not applicable",
+   "notes": "Short text; see NOTES.md, Checks"
+  },
+  "class": "not read",
+  "key": "partial",
+  "method": "not solved",
+  "method_basis": "Three values printed in the edition for another letter are carried over; 23 numbers stay open or are placed by the sense.",
+  "key_evidence": "The clear text says that Hamilton and Tweeddale leave for London, which fits 154.",
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: the three printed values carried over, five persons and things proposed (issue #3842).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3842"
+   }
+  ],
+  "contribution": [
+   "key extended or corrected"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.192,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "5 of 26 cipher words given whole by the attested values of key.tsv; words with a placed, corrected or open sign are holes.",
+  "gaps": [
+   {
+    "item": "23 numbers",
+    "blocker": "no-key-material",
+    "detail": "The key may be in the Tweeddale papers, National Library of Scotland (not looked up)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "polwarth6dec1673",
+    "label": "Lord Polwarth, Edinburgh, to Lord Yester, 6 December 1673",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "decoded, not read",
+    "cipher_words": 26,
+    "holes": 21,
+    "read_share": 0.192,
+    "summary": "Hamilton is sending a messenger to the King ahead of Lauderdale's man.",
+    "note": "21 holes in 26 cipher words: only 154, 125 and 78 have a printed value."
+   }
+  ]
+ }
+}

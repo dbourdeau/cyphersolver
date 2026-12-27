@@ -1,0 +1,9 @@
+# English translation
+
+Working translation of `reading_nl.md`. [words] = lost in the gutter here, supplied from the Fagel copy. Clear words in italics.
+
+**27 June 1681.** Meanwhile I think I have been able to gather from the talk of [these as] also of others that they are resolved here, if the French go on [with their] claim to the land of Aalst and seek to put themselves in possession of it, to go against [the same with] force; by which one then [has] a beginning of [war]. But as yet I can [not say] as much of Chiny.
+
+**24 July 1681.** *Meanwhile ... the state of affairs brings with it, will* maintain that the resolutions of the twenty-fifth and twenty-sixth aforesaid must, *if* the execution follows, be *taken up* as a proof of rupture; *by virtue of which* the respective succours of eight thousand men *can be* demanded and, after three months, a formal rupture by sea and by land. Hearing, *however, of no* further preparations on this side *than* I have made *known* to the State *in my earlier letters; so that* it seems that both the King of England and Their High Mightinesses, *before* coming to so great a resolution, will find it necessary to agree with this court what force they, in case of war, while it lasts, will be able and willing to make act against the common enemy, by sea as [by] land.
+
+**7 August 1681.** If Their High Mightinesses judge that a war cannot be avoided, or that in that event measures against it will have to be taken, it will be necessary that not a single moment be lost to instruct me fully what Their High Mightinesses for their part are minded to furnish to that end, and what effort they claim from this side, as also from the Emperor and England, whose respective ministers have also written to their [lords] and masters to the aforesaid end, as [sufficiently] foreseeing that, [considering] the constitution of this monarchy, no place is fitter for it than Madrid.

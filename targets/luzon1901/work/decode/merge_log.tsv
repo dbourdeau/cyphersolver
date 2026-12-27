@@ -1,0 +1,44 @@
+region	line	op	settled	T3	result
+R01	10	replace	aI	X	taken
+R01	11	replace	Ib	Ibd	kept
+R03	6	replace	III	II Ib	kept
+R03	10	replace	[Ib|X] Ib	X Ibd	kept
+R04	11	replace	aI	{l}	kept
+R05	11	replace	:I	I.	taken
+R06	4	replace	.	:	taken
+R06	12	replace	II	{u}	kept
+R06	12	delete	[none|.]		taken
+R06	15	replace	[:I|.I]	.I	taken
+R06	15	replace	{u}	II	kept
+R06	15	replace	II	I {l}	kept
+R09	3	delete	:I		kept
+R09	3	insert		II]	kept
+R09	3	replace	T1Z9	aI Z1	kept
+R10	1	insert		Z2	kept
+R11	2	replace	III	{u} I	kept
+R11	5	replace	PDESC	{p}	taken
+R11	5	insert		Z3	kept
+R11	9	replace	?	{T}	taken
+R11	11	replace	{q}	{g}	taken
+R12	3	delete	/		kept
+R12	3	replace	III	II I	kept
+R12	4	replace	{u} /	II	kept
+R12	8	delete	{a}		taken
+R12	8	replace	[{N}|II]	Z4	kept
+R12	8	delete	{H}		kept
+R14	3	replace	II III	I III|IIIII]	kept
+R14	3	replace	T2Z10	Z5	kept
+R15	4	replace	I II	III	taken
+R19	1	replace	III	I II	kept
+R19	4	replace	[I|aI] I III	IIIII	kept
+R19	5	replace	[{j}|LD]	LD	kept
+R20	3	replace	[I|aI] III	IIII	taken
+R22	4	replace	{u}	II	kept
+R22	4	replace	T1Z10	aI	taken
+R22	5	replace	T2Z9 II	Ibd III	kept
+R23	2	replace	III	II Z6 I	kept
+R23	2	insert		Z1	kept
+R23	6	replace	[._I|aI]	. I	kept
+R24	1	replace	PDESC	Z7	kept
+R24	13	replace	II [I|{c}]	III	kept
+R25	2	replace	PDESC T2Z4	Z7 Z8	kept

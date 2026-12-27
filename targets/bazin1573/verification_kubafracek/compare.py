@@ -18,7 +18,7 @@ def own():
             yield f'p{p}.{n:02d}', r.split()
 def theirs():
     d = {}
-    for l in (H.parent / 'pp191_198_transcription.txt').read_text(encoding='utf-8').splitlines():
+    for l in (H.parent / 'main_files_before_2026-12-25/pp191_198_transcription.txt').read_text(encoding='utf-8').splitlines():
         if re.match(r'p19\d\.', l):
             i, r = l.split(' ', 1)
             r = re.sub(r'\{[^}]*\}', ' ', r)

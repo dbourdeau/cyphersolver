@@ -1,0 +1,169 @@
+{
+ "schema_version": 1,
+ "target": "lang1860garibaldi",
+ "title": "Gideon S. Lang to Garibaldi, London, 9 June 1860: four words spelled in numbers, 'damned liar', Garibaldi's name and the signature",
+ "documents": [
+  {
+   "id": "lang1860",
+   "read": "not read",
+   "shelfmark": "G. E. Curàtulo, Garibaldi, Vittorio Emanuele, Cavour nei fasti della patria (1911), pp. 266-268 (Internet Archive garibaldivittori00cur, leaves n369-n371); autograph not located",
+   "date": "9 June 1860",
+   "year": 1860,
+   "country": "United Kingdom",
+   "route": "Gideon S. Lang (London) to Giuseppe Garibaldi",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 22,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/garibaldivittori00cur",
+    "notes": "Transcribed by warrofua with Claude (issue #3719); compared with the page images in the review: no difference. The clear text is printed only in Curàtulo's Italian translation."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "nomenclator"
+  ],
+  "summary": "One number for one letter, eleven known, used to spell four words; persons are code numbers from a separate list.",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept",
+  "distinct_symbols": 11
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Curàtulo prints the numbers with a question mark and says the key is missing (PRIOR_ART.md)."
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "crib"
+  ],
+  "attack": "crib",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py, control.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "repeat/pattern analysis"
+   ],
+   "what": "warrofua, with Claude, took the signature 21-26-19-15-20-21 as G S LANG; the other three groups then gave liar, g[a]rib[a]ldi and d[a]mned (issue #3719).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Review: the four groups compared with the page images, no difference; decoded again with a separate script.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 22,
+   "verdict": "not applicable",
+   "notes": "Very short text; control.py tests consistency only"
+  },
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "No key and no other text of the cipher words is known. The way in was the sender's own name, taken as the plaintext of the signature.",
+  "key_evidence": "The signature gives G, S, L, A and N. With them the other groups give liar, g[a]rib[a]ldi and d[a]mned, which fit the clear sentences. All repeated numbers agree. Three A's are missing.",
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: letter found, key recovered from the signature, reading and translation (issue #3719).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3719"
+   }
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.5,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "2 of 4 spelled words complete (liar, gslang); d[a]mned and g[a]rib[a]ldi lack the letter A. All 22 numbers have a letter.",
+  "gaps": [
+   {
+    "item": "The missing A's in d[a]mned and g[a]rib[a]ldi",
+    "blocker": "needs-physical-access",
+    "detail": "The autograph would show whether Lang or Curàtulo left them out."
+   },
+   {
+    "item": "Person codes 9, 17, 25, 50",
+    "blocker": "open-codes",
+    "detail": "Curàtulo's explanations carry question marks; the key sent on 6 June 1860 is not known."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "lang1860",
+    "label": "Gideon S. Lang to Garibaldi, London, 9 June 1860",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "decoded, not read",
+    "cipher_words": 4,
+    "holes": 2,
+    "read_share": 0.5,
+    "summary": "A minister often calls Napoleon III a damned liar; Lord John Russell sends Garibaldi a warning to keep out of the States of the Church.",
+    "note": "2 holes in 4 cipher words (missing A's). Under 60%: decoded, not read. The sense is clear."
+   }
+  ]
+ }
+}

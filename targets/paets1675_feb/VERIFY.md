@@ -1,5 +1,7 @@
 # Independent Second Transcription (`targets/paets1675_feb/`)
 
+> Superseded in part on 25 Dec 2026: the third copy in issue #3784, made without sight of these files, corrected thirteen places (NOTES.md, Reading notes). The two "encipherer slips" below were misreadings, 150 is 158, and 301, 392 and 158 now have values.
+
 An independent second transcription and decryption pass was executed in a separate read-only session on five fresh high-resolution crops covering all three pages of Nationaal Archief `NL-HaNA 3.01.18 inv. 385` scans `0152R`, `0153L`, and `0153R`. The second session had zero access to our transcription or reading; it was given only the five crops, Alphabets A (`10=a..32=z`) and B (`32=a, 10=b..31=z`), and the three 1673 glossed codes (`137`, `194`, `255`).
 
 ## Agreement Summary

@@ -1,6 +1,6 @@
 # Abraham Plata, Morelia, 13 February 1879 (AHSEDENA exp. XI/481.4/11959, PDF p. 21)
 
-Status: in progress (four code groups open; figures revised 24 December 2026)
+Status: in progress (four code groups open on p. 21; seven of nine cipher words open in the telegram of Tolentino, added 26 December 2026)
 
 Catalogue entry **#11499**. Telegram from General Abraham Plata (Morelia) to the Secretary of War (Manuel González, Mexico City), dated **13 February 1879**, received at Palacio Nacional **14 February 1879** at 1 p.m., marked *Duplicado*. Shelfmark: Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11959, PDF p. 21 (red pencil folio 19).
 
@@ -35,7 +35,24 @@ After the maintainer's review of the pull request, each checked on the scan:
 
 Two signs were left out of the key because the slip gives no safe match: `1293. 3 cs` (p. 94, no word on the slip) and `128. 1288` (p. 131, where the slip has *disposición*).
 
+**December 1878.** tox5tox5 found the system in two telegrams of Plata from Morelia with clear copies, 17 and 29 December 1878 (exp. XI/481.4/11958, PDF pp. 316 and 322; issue #4425, CC BY 4.0, with Claude). In the first, 154 139 143 134 133 153 134 152 147 gives *Villachuato* with the numbers of point 1, *juguete* stands for *Jalisco* and *paciencia* for *la Piedad*. The full lists of signs were not posted and the pages were not opened in the review, so nothing was added to `key.tsv`.
+
 Note: `patino1878` (Bruno Patiño, Morelia, April 1878) also uses an alphabetically ordered numerical codebook, but with a different range (`400–6,400` for words, `30–319` for syllables) and without Plata's `132–160` letter shift or reversed alphabet.
+
+## Other generals used the same book (26 December 2026)
+
+Found by tox5tox5 (issue #4376, CC BY 4.0, with Claude). The word numbers of Francisco Tolentino (Guadalajara) and Canales (Matamoros) are Plata's numbers less a constant. The pairs are in [key_shifts.tsv](key_shifts.tsv); `decode_tolentino.py --check` counts them again:
+
+| general | Plata's number is | words known in both | equal | best other shift from -15 to 15 |
+|---|---|---|---|---|
+| Tolentino | + 4 | 11 | 11 | 1 |
+| Canales | + 7 | 8 | 8 | 0 |
+
+So the book is one of the War Ministry, given to each general with his own numbering, like the list of [ogazon1877](../ogazon1877/NOTES.md). `canales1879` is another system. Any telegram of these generals with a clear copy now extends this key.
+
+**Catalogue 11503.** Tolentino, Guadalajara, to the Secretary of War, 3 June 1879, received 5 June: [exp. XI/481.4/9924, PDF p. 67](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9924.pdf#page=67). The shift comes from his telegrams of May 1880. It gives 273 = *Capitán* before the name Medina, and the letters 141 149 142 143 = *Nuño* (the letters shift by 4 too). That is 2 of 9 cipher words. See [reading_tolentino.md](reading_tolentino.md) and [translation_tolentino.md](translation_tolentino.md). The scan was compared in the review: no difference. The pencil note is "Se aprueba la propuesta."
+
+**Proposals for p. 21**, not counted: `1706` *si* (next to 1705 *sin*; "Dígnese U. decirme si"), and `1941` six places before *ya* (1947, from Tolentino's 1943).
 
 ## Unedited decode and reading
 
@@ -86,6 +103,8 @@ None of these four occurs in any other telegram of the folder; all 24 pairs were
 - `aldama` (line 2) — **blocker: `no-key-material`**. By the habit of the other code words, a word in *a-*. No slip gives it.
 - `801` (line 3) — **blocker: `no-key-material`**. Between `779` = *Gobernador* and `822` = *hoy*; probably a name after *Coronel*. No slip gives it.
 - `1568` (line 1) has a value (*recib-*) but only one slip (pp. 121/122) supports it.
+- Tolentino, 3 June 1879: `64`, `668`, `308`, `pavoroso` - **blocker: `workable`**. More telegrams of the three generals with clear copies (exp. 12076 and others) can give them.
+- Tolentino: `joksgs`, `pljlxgc`, `Gsgav` - **blocker: `workable`**. By the contributor, Tolentino writes *braxqver* for *negocios* on 30 June 1879 (9924 p. 149); no single shift explains the pair.
 
 ## Escalation
 
@@ -101,4 +120,5 @@ None of these four occurs in any other telegram of the folder; all 24 pairs were
 - **Transcription, key recovery, decoder, statistical controls, and write-up (`solution`):** Jakub Frąckiewicz (`kubafracek`) with AI assistance (Gemini, Antigravity agent session of 23 December 2026). Single AI-assisted pass over rendered PDF scans; no independent human check or blind second reader has reviewed the transcription or key yet.
 - **Review (24 December 2026):** Daniel Bourdeau's repository review of the pull request found the `de hacer`, `1568` and `1807` corrections and several missing values (AI-assisted, as stated there).
 - **Revision of 24 December 2026:** Claude (Anthropic) through Claude Code, directed by Jakub Frąckiewicz (KubaFracek): second pass over all pairs, corrected key, decoder and texts. No palaeographer has checked the scans.
+- **The common book, the shifts, and the telegram of Tolentino (`solution`):** tox5tox5 with Claude (issue #4376, 26 December 2026, CC BY 4.0).
 - **Image reuse:** No scans, PDFs, or crops are committed to git; source links point directly to Memórica México.

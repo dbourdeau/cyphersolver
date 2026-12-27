@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "paets1675_apr",
- "title": "Adriaen Paets, Madrid, 10 April 1675, with a postscript: numeric cipher letter in a States General register, read in part with the published key (Nationaal Archief 1.01.02 inv. 11673)",
+ "title": "Adriaen Paets, Madrid, 10 April 1675, with a postscript: numeric cipher letter, the States General's register copy and the letter as received, read with the published key (Nationaal Archief 1.01.02 inv. 11673 and 3.01.18 inv. 385)",
  "documents": [
   {
    "id": "1675-04-10",
@@ -20,10 +20,11 @@
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
-     "printed edition"
+     "printed edition",
+     "separate collection"
     ],
-    "partial": true,
-    "source": "Krämer (1892), pp. 191 and 213-217, quotes and paraphrases parts, probably from the original letter; no decipherment in the register."
+    "partial": false,
+    "source": "Krämer (1892), pp. 191 and 213-217, quotes and paraphrases parts; no decipherment in the register. The letter as received (NL-HaNA 3.01.18 inv. 385, scans 0158R-0166L) has a clerk's decipherment throughout, found on 24 Dec 2026 after the reading (issue #3791)."
    },
    "length": {
     "tokens": 3270,
@@ -37,6 +38,43 @@
     "source": "https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/11673/file/NL-HaNA_1.01.02_11673_0197",
     "image_quality": "good",
     "notes": "One AI reader, not blind to the key; a second AI reader without sight of it transcribed four pages (1,418 of 1,418 numbers the same) and 27 strips of other pages (787 of 790). Every slip looked at again on the enlarged scan. No person has checked the scans."
+   }
+  },
+  {
+   "id": "1675-04-10-received",
+   "read": "read",
+   "shelfmark": "Nationaal Archief (The Hague), Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 385, scans 0158R-0166L (the same letter as received, enciphered separately)",
+   "date": "1675-04-10",
+   "year": 1675,
+   "country": "Netherlands",
+   "route": "Adriaen Paets (Dutch envoy, Madrid) -> Gaspar Fagel (Grand Pensionary, The Hague)",
+   "places": {
+    "from": "Madrid",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 17,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "printed edition"
+    ],
+    "partial": false,
+    "source": "A clerk's decipherment stands over every cipher word."
+   },
+   "length": {
+    "tokens": 3242,
+    "distinct": 61,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1675-04-10_received.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief IIIF scans NL-HaNA_3.01.18_385_0158 to 0166 (issue #3791)",
+    "image_quality": "good",
+    "notes": "One copy by Claude Opus 5.6 for Jacob Houtrouw, not blind to the clerk's words. No person has checked it."
    }
   }
  ],
@@ -60,14 +98,14 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 17,
+   "entries": 18,
    "kinds": [
     "names",
     "titles",
     "places",
     "common words"
    ],
-   "unread_groups": 2
+   "unread_groups": 1
   },
   "nulls": {
    "present": false
@@ -78,10 +116,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "partial",
-   "found": "before attempt",
+   "exists": "in archive",
+   "found": "after reading",
    "used": false,
-   "where": "F.J.L. Krämer, De Nederlandsch-Spaansche diplomatie vóór den Vrede van Nijmegen (Utrecht 1892), pp. 191, 213-217: read the letter, probably the original, with his own key and quoted parts; no full text and no key printed. The key was published in this repository by minimumnz (7-8 Dec 2026), with codes added by Craig Vander Galien (12 Dec 2026)."
+   "where": "F.J.L. Krämer, De Nederlandsch-Spaansche diplomatie vóór den Vrede van Nijmegen (Utrecht 1892), pp. 191, 213-217: read the letter, probably the original, with his own key and quoted parts; no full text and no key printed. The key was published in this repository by minimumnz (7-8 Dec 2026), with codes added by Craig Vander Galien (12 Dec 2026). A clerk's full decipherment stands on the letter as received (NL-HaNA 3.01.18 inv. 385, scans 0158R-0166L); it was found on 24 Dec 2026, after the register copy had been read here (issue #3791)."
   },
   "inputs": [
    "images",
@@ -102,7 +140,7 @@
    "Claude Opus 5.6"
   ],
   "first_date": "2026-12-21",
-  "last_date": "2026-12-21"
+  "last_date": "2026-12-25"
  },
  "solution": [
   {
@@ -162,6 +200,15 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 2877 tokens, 81 types, nl-modern order 4: reading -3.073 per letter; random keys -6.523 (z 10.0); key annealed onto shuffled ciphertext best -4.317 (mean -4.346, z 44.4); annealer on the real text -3.352. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "sibling key",
+   "what": "Issue #3791 (Jacob Houtrouw with Claude Opus 5.6): the letter as received found in inv. 385, deciphered by a clerk throughout; its 615 cipher words copied with the clerk's words. Its text settles all 60 holes of the register copy (52 as supplied here, 8 otherwise); 221 = Bisschop van Osnabrugge. The PR review recomputed it from the key: 611 of 615; five places seen on the scans.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -198,45 +245,51 @@
   "class": "read in part",
   "key": "partial",
   "method": "read with known key",
-  "method_basis": "The published tables and code values applied unchanged; two codes without a known value stay holes.",
+  "method_basis": "The published tables and code values applied unchanged to both copies; 221 is valued from the clerk's decipherment on the letter as received.",
   "contribution": [
    "transcription"
   ],
   "verification": [
+   "contemporary decipherment",
    "historical consistency",
    "statistical test"
   ],
   "provenance": "contributed",
   "key_file": "key.tsv",
   "key_evidence": "The key comes from clerks' glosses on other letters; Krämer's quotations of this letter, probably from the original, agree with the key output at 104 of 125 cipher words, and nearly all the rest are slips in the figures or spelling.",
-  "fraction_read": 0.9055,
+  "fraction_read": 0.9496,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "575 of 635 cipher words of reading_1675-04-10.md, recounted by replay.py: a word with a letter in [ ] or a code without a known value is a hole; clear words and numerals not counted; two lost words are counted as holes.",
+  "fraction_read_source": "Register copy 576 of 635 cipher words (replay.py), letter as received 611 of 615 (received.py --check): a word with a letter in [ ] or a code without a known value is a hole; the clerk's words are not used in the count; two lost words of the register copy are counted as holes.",
   "codes_open": {
-   "open": 2,
-   "total": 17,
-   "tokens_open": 2
+   "open": 1,
+   "total": 18,
+   "tokens_open": 1
   },
   "gaps": [
    {
-    "item": "54 words with a wrong or missing figure",
-    "blocker": "needs-physical-access",
-    "detail": "The figures are plain on the scan and wrong, and the original may have the same errors. The clerk's decipherment on the letter as received, if it has one, would settle them; it should be in NL-HaNA 1.01.02 inv. 7072, not digitised."
+    "item": "Register copy: 54 words with a wrong or missing figure",
+    "blocker": "no-key-material",
+    "detail": "The figures are plain on the scan and wrong. The letter as received has the word at every place."
    },
    {
-    "item": "Two lost words (0198L line 36, 0199R line 7)",
-    "blocker": "needs-physical-access",
-    "detail": "No gap and no figures in the register; the letter as received would show whether they were written."
+    "item": "Register copy: two lost words (0198L line 36, 0199R line 7)",
+    "blocker": "no-key-material",
+    "detail": "No gap and no figures in the register; the letter as received has Oorlogh and landt te setten."
    },
    {
-    "item": "Two uncertain figures (0199L lines 10 and 37)",
+    "item": "Register copy: two uncertain figures (0199L lines 10 and 37)",
     "blocker": "illegible"
    },
    {
-    "item": "Codes 221 and 341",
-    "blocker": "open-codes",
-    "detail": "No gloss known; 341 is probably a slip for 381."
+    "item": "Register copy: code 341",
+    "blocker": "no-key-material",
+    "detail": "A slip for 381, Leger, as the letter as received shows."
+   },
+   {
+    "item": "Letter as received: 4 words with one wrong figure",
+    "blocker": "no-key-material",
+    "detail": "The clerk's words mend them."
    }
   ],
   "credits": [
@@ -245,6 +298,13 @@
     "role": "new cipher with solution",
     "note": "Andrew Beling, with AI agents: transcription, reading, translation, comparison with Krämer",
     "date": "2026-12-21"
+   },
+   {
+    "who": "houtrouw",
+    "role": "key or decipherment used",
+    "date": "2026-12-24",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3791",
+    "note": "Jacob Houtrouw with Claude Opus 5.6: the letter as received with the clerk's decipherment, its transcription, the comparison of every hole and the value of 221 (issue #3791)"
    },
    {
     "who": "minimumnz",
@@ -275,7 +335,7 @@
   "texts": [
    {
     "doc": "1675-04-10",
-    "label": "10 April 1675 with postscript, scans 0197L-0201R",
+    "label": "10 April 1675 with postscript, scans 0197L-0201R (register copy)",
     "transcription": "transcription_1675-04-10.txt",
     "decryption": "decryption_1675-04-10.tsv",
     "reading": "reading_1675-04-10.md",
@@ -290,8 +350,30 @@
     },
     "cipher_markup": "*",
     "cipher_words": 635,
-    "holes": 60,
-    "read_share": 0.9055,
+    "holes": 59,
+    "read_share": 0.9071,
+    "summary": "Paets reports that Madrid means to win back Messina and leave the Spanish Netherlands to the Dutch, and passes on a hint of an armistice. The postscript gives the Queen Regent's answer to the States: Spain blames them for its losses, the recalled fleet and unpaid subsidies. Paets answers that the Dutch have done four times as much, and that Spain must be bound to defined efforts."
+   },
+   {
+    "doc": "1675-04-10-received",
+    "label": "10 April 1675 with postscript, inv. 385 scans 0158R-0166L (the letter as received)",
+    "transcription": "transcription_1675-04-10_received.txt",
+    "decryption": "decryption_1675-04-10_received.tsv",
+    "reading": "reading_1675-04-10_received.md",
+    "translation": "translation_1675-04-10_received.md",
+    "language": "nl",
+    "state": "read",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3791 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Reads as continuous Dutch from start to end. Every word recomputed from the key and compared with the clerk's word; four have a wrong figure. Five places seen on the scans."
+    },
+    "cipher_markup": "*",
+    "cipher_words": 615,
+    "holes": 4,
+    "read_share": 0.9935,
     "summary": "Paets reports that Madrid means to win back Messina and leave the Spanish Netherlands to the Dutch, and passes on a hint of an armistice. The postscript gives the Queen Regent's answer to the States: Spain blames them for its losses, the recalled fleet and unpaid subsidies. Paets answers that the Dutch have done four times as much, and that Spain must be bound to defined efforts."
    }
   ]

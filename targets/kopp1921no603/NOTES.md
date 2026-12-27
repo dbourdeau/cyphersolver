@@ -1,6 +1,6 @@
 # kopp1921no603: Viktor Kopp and Stefan Brodowski to Georgy Chicherin, Berlin to Moscow, 4 July 1921: SWET Radiogram Nr 603 on Bavarian police detention and expulsion of Nikolai Krestinsky and visa signature rules (CAW-WBH I.301.8.660/2 pp. 52, 55, catalogue 11253)
 
-Status: read in part (strict cipher-word share `81 / 100 = 81.00%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `28`-column SWET Order `003r` permutation `[8, 19, 27, 20, 0, 22, 11, 21, 25, 3, 7, 26, 18, 6, 9, 12, 4, 10, 16, 23, 1, 13, 2, 14, 17, 15, 5, 24]`; `436 / 457 = 95.4%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `81 / 100 = 81.00%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `28`-column SWET Order `003r` permutation `[8, 19, 27, 20, 0, 22, 11, 21, 25, 3, 7, 26, 18, 6, 9, 12, 4, 10, 16, 23, 1, 13, 2, 14, 17, 15, 5, 24]`; `436 / 457 = 95.4%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

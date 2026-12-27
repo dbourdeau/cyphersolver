@@ -1,5 +1,7 @@
 # Translation: Goslinga to Reinhard van Reede-Ginkel, Compiègne 23 July 1730 (catalogue 2534)
 
+> **Superseded on 25 December 2026** by `1730-07-23_reading.md` and `1730-07-23_translation.md`, read with the code book of the time. This file is kept as the reading from the slip.
+
 English translation of the Dutch coded passages (see `reading_goslinga1730.md`). Square brackets: a word or name
 group, its value from the contemporary decipherment slip. `[#158]`, `[#478]`: groups the slip does not render; they
 stay holes here as in the reading.

@@ -1,0 +1,16 @@
+{
+  "name": "rudenschold1792 H1: key_v1 (309 codes rebuilt strictly from contemporary glossed/draft training letters T1-T4) on held-out bare 4-page cipher letter N:o 97 (21 Dec 1792, Kansallisarkisto 1430075620 pp. 347-349, 2-pass blind transcription)",
+  "manifest": "MANIFEST_v1.sha256",
+  "key": "key_v1.tsv",
+  "holdout": "holdout_v1.txt",
+  "lexicon": "lexicon_fr_v1.txt",
+  "metric": "lex",
+  "min_word": 4,
+  "min_groups": 2,
+  "threshold": 0.45,
+  "margin": 0.25,
+  "controls": 200,
+  "seed": 17921221,
+  "result": "RESULT_v1.json",
+  "_notes": "key_v1.tsv built exclusively from contemporary-glossed and encipherment-draft training letters (Kansallisarkisto 1430075620 pp. 7-8L, 321, 359; 1430061546 pp. 244, 245, 248; 1430086498 pp. 265, 280L/R, 284, 292) with zero contact with the held-out letter N:o 97 (1430075620 pp. 347-349). holdout_v1.txt generated mechanically from the 2-pass blind transcription consensus (Pass A and Pass B, 99.14% compatible, 928 groups including 1 blotted slot: 905 definite + 23 bracketed/blotted groups emitted as '?'). lexicon_fr_v1.txt exported mechanically (count >= 2, accents stripped, modern u/v preserved) from an independent 1600-1800 French corpus (Project Gutenberg / Antonomaz fr17 training set built Nov 2026). One 2-word contemporary gloss (\"meme temps\" above 9026 9132 on p347.19) was NOT used to build key_v1.tsv."
+}

@@ -1,0 +1,4 @@
+# Addendum (Wien 156), après lecture des copies, avant tout score
+1. Lot N, copie A (copies/n-a.txt, empreinte dans GEL-1.txt) : le copiste dit lui-même n'avoir noté aucun noeud ; il écrit 110 ou 1500 là où l'autre a 11w ou 15w. Consigne non suivie : copie écartée, gardée telle quelle. Un troisième copiste, neuf et aveugle, refait la page entière : copies/n-c.txt. La mesure 1 et la mesure 2 prennent n-c et n-b.
+2. Lot R : à 900 px le noeud (8) et le zéro ne se distinguent pas, les deux copistes le disent. Chaque 0 y vaut donc « 0 ou 8 ». Une place est juste si l'une des lectures possibles a la valeur de la glose. LA MEME LIBERTE est donnée aux 200 témoins. Une place entre dans la mesure 3 si l'une de ses lectures est dans S ; dans la mesure 2 si l'une est dans les valeurs nouvelles et aucune dans S.
+3. Les seuils ne changent pas.

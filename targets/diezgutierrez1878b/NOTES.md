@@ -1,6 +1,6 @@
 # diezgutierrez1878b: Carlos Díez Gutiérrez, San Luis Potosí, to the Secretary of War, 25 July 1878: telegram in a key the ministry had lost (catalogue 11480) [decoded, not read; held-out test met]
 
-**State: decoded, not read; held-out test met.** There is no reading_review. 29 of 36 cipher words come from the key without a slip (81%); 7 have one wrong number. Counting those as sure, as the table does, gives 36 of 37. The held-out test **met** its criterion (0.949; best of 200 shuffled keys 0.407). No person has checked the images or the reading.
+**State: decoded, not read; held-out test met.** There is no reading_review. 29 of 36 cipher words come from the key without a slip (81%); 7 have one wrong number. Counting those as sure, as the table does, gives 35 of 36, one word still open. The held-out test **met** its criterion (0.949; best of 200 shuffled keys 0.407). No person has checked the images or the reading.
 
 ## The documents
 
@@ -8,7 +8,7 @@ Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Op
 
 | id | PDF pages | date | route | numbers | sure | probable | open | words |
 |---|---|---|---|---|---|---|---|---|
-| 9920-66 | [exp. 9920, p. 66-67](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9920.pdf#page=66) | 25 Jul 1878 | Carlos Díez Gutiérrez (San Luis Potosí) -> Secretary of War (Mexico City) | 206 | 36 | 0 | 1 | 37 |
+| 9920-66 | [exp. 9920, p. 66-67](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9920.pdf#page=66) | 25 Jul 1878 | Carlos Díez Gutiérrez (San Luis Potosí) -> Secretary of War (Mexico City) | 206 | 35 | 0 | 1 | 36 |
 
 PDF of exp. XI/481.4/9920: SHA-256 `51c94668f51116acd7c3755711539f36231de2c03974db8091e4fe6757ad6cfc`, downloaded 22 Dec 2026.
 Memórica serves the PDF without an account. We did not find the reuse licence of the item, so no image or crop is here, only links.
@@ -47,8 +47,20 @@ Precatio's target `diezgutierrez1878` (PR #3105, catalogue 11479) has the same s
 - Repository, 22 Dec 2026 (main c2583d09dda, open pull requests with their files, issues, contributor branches): nothing on this telegram.
 - Catalogue vetting of 21 Dec 2026 (entry 11480): no decipherment filed, no record in the DECODE dump, nothing in local copies of
   Cryptiana's unsolved.htm and GL.htm; Narváez 2015 reads other telegrams.
-- **Not searched:** live DECODE, HCPortal, Cryptiana's thematic pages, the UNAM edition of the Archivo del General Porfirio Díaz.
+- **Not searched:** live DECODE, HCPortal, Cryptiana's thematic pages, the UNAM edition of the Archivo del General Porfirio Díaz
+  (vol. 29 since searched by the author of issue #4059: letters on the same rising, not this telegram).
   We therefore make no claim of priority.
+
+## The event in print, and a second copy (issue #4059, 25 Dec 2026)
+
+warrofua found the event that the telegram reports. Rafael Montejano y Aguiñaga, *El Real de Minas de la Purísima Concepción de los Catorce* ([PDF](https://ninive.uaslp.mx/xmlui/bitstream/handle/i/8400/Libro2018.Real%20de%20Catorce.Montejano%20y%20Agui%C3%B1aga.pdf), p. 237): in July 1878 the generals Pedro Martínez and Miguel Palacios rose against the government with some 300 men; on 24 July they entered Catorce, and the defenders shut themselves in the spiral stair of the tower; the rebels took money and left. The telegram is of the 25th and says "ayer". Place, day and two leaders agree. The review read the page of the book. It was not used to make the key or the text, so it is evidence from outside.
+
+- *Los Palacios*: by the issue, Treviño wrote to Díaz on 28 August 1878 that the Palacios brothers had joined Martínez (*Archivo del General Porfirio Díaz*, vol. 29, p. 250; not checked by us).
+- *Amador*: not settled. The book does not name him.
+- By the issue, on 8 August the minister asked Díez Gutiérrez to repeat a cipher telegram of 7 August (exp. 9920, PDF p. 70). It has not been found.
+- A second Claude agent of the issue's author copied the telegram without having seen a transcription: all 206 numbers as in `transcription.txt`.
+
+The strict count stays 29 of 36, and the state stays "decoded, not read".
 
 ## Deviations
 

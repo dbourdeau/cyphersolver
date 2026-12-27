@@ -8,8 +8,8 @@ L07 months (?) on account of the Governor of
 L08 Camerino (?) and of Spoleto.
 L09 I know that he is not as strong (?)
 L10 as he was; Salas is thinking about
-L11 the change. This (for) Austria is
+L11 the change. This article (?) is
 L12 essential (?). Inform me of it,
-L13 and remember (?) the oppression
-L14 that you have (?)
+L13 and remember the oppression
+L14 that you have
 L15 seen:

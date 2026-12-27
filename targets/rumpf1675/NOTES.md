@@ -53,6 +53,10 @@ The numbers and the clear copy were copied twice by Claude Opus agents; the seco
 
 Photographs: Nationaal Archief. No image is copied here.
 
+## The same table in letters to Gaspar Fagel, 1676
+
+This table also opens Rumpf's letters of 1676 to Gaspar Fagel (3.01.18 inv. 368); see [rumpf1676](../rumpf1676/NOTES.md), 25 December 2026. Words deciphered at the time in those letters add values for l, w and x, for *a* below 8, and show that numbers from about 84 to 130 are empty. In April 1676, 77 seems to be *u*.
+
 ## Remaining gaps
 
 - The group under the blot (R2): illegible.

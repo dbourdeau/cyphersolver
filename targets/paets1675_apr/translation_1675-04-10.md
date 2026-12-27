@@ -1,6 +1,6 @@
 # Translation: Adriaen Paets, Madrid, 10 April 1675, with postscript
 
-English translation of `reading_1675-04-10.md`. Passages in cipher are in *italics*, codes in {braces}. Words in [square brackets] stand for the 60 holes of the reading: the letters are supplied there, or the code has no known value (its number is given), or, at [...], the word is lost. Words in (parentheses) are the translator's.
+English translation of `reading_1675-04-10.md`. Passages in cipher are in *italics*, codes in {braces}. Words in [square brackets] stand for the 59 holes of the reading: the letters are supplied there, or the code has no known value (its number is given), or, at [...], the word is lost. Words in (parentheses) are the translator's.
 
 **[0197L]** Right Noble and Honourable Sir, on the representation which, following Their
 
@@ -36,7 +36,7 @@ That as to the bad *conduct of the imperial generals* in the past year, Her Maje
 
 And touching the fact that *{Their High Mightinesses}* *excuse* themselves from the *[payment] of the subsidies [to] {the Emperor}*: that it has seemed very strange to Her Majesty that *no payment* has been made to *{the Emperor}* of the *promised subsidies*, and that they
 
-**[0200R]** mean to discontinue them for the future, while the same are being paid by Her Majesty, and so many and such great ones have already been paid to the allies, to which one bound oneself here *at the instance of {Their High Mightinesses}*; what is proposed about this being the more remarkable because of the demonstration that *{the Emperor}* makes, setting apart from the *subsidies* that he had to receive a *hundred and twenty* thousand *escudos [for] {the King of Denmark}* and the *[221]*: the *sixty* thousand that His Majesty owes him and the like *sixty* thousand that Their High Mightinesses owe him.
+**[0200R]** mean to discontinue them for the future, while the same are being paid by Her Majesty, and so many and such great ones have already been paid to the allies, to which one bound oneself here *at the instance of {Their High Mightinesses}*; what is proposed about this being the more remarkable because of the demonstration that *{the Emperor}* makes, setting apart from the *subsidies* that he had to receive a *hundred and twenty* thousand *escudos [for] {the King of Denmark}* and the *{Bishop of Osnabrück}*: the *sixty* thousand that His Majesty owes him and the like *sixty* thousand that Their High Mightinesses owe him.
 
 That since Their High Mightinesses, over and above the *obligation of the {treaties}*, are bound by so many reasons, they *will not be able to fail* in what was *agreed*. And that, if Her Majesty is persuaded that Their High Mightinesses will increase their *{army}* on land, or at the least make it *as [considerable]* as last year, one cannot omit to tell me how *strangely* the small *equipment of ships* that *{Their High Mightinesses}* are making *has been taken here*, when it ought at the least to be such as in the past year: since *{the King of France}* is with the *[naval] power* that is known, and Her Majesty's is occupied *in Italy*, it is necessary that *{Their High Mightinesses}* *[fit out]* a *[notable] number of ships* for *opposition to the French*, besides a *corps of ships for the security of the galleons*.
 

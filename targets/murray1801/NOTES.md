@@ -19,6 +19,8 @@ says the "partially encoded postscript—beginning 'As to' and concluding 'not a
 - Only one copy is in vol. 4 (frame 0394 is the 24 June letter). The original went via Le Havre (Capt. Rodgers);
   it is not in DD France (M34 reel 9, naId 188669701, which is the 1800 envoys' letter-book) and was not found.
 
+More values of this code, from words written by a clerk on M42 rolls 4 and 5 and from a block rule, are in `murray1799adams` (warrofua, issue #3781, 25 Dec 2026). They were not tried on this postscript.
+
 ## The cipher
 
 The whole coded part is six number groups, in Murray's own hand (`transcription.txt`):

@@ -126,7 +126,7 @@ Duke of Orleans; the genuine republicans joining either of the last two.
 | Crawford papers; Shipp, *Giant Days* (1909) | Shipp's full text searched | no hit (Savary, King of Rome, Orleans in this sense, royal family). The Crawford papers themselves not seen. |
 | Mooney, *William H. Crawford* (1974) | search inside (Internet Archive) | no Savary, King of Rome, conspiracy. p. 67 n. 24 cites "Crawford to Monroe ... Nov. 5" on the Decatur; p. 66 says the French situation was explosive, with the Bourbons possibly replaced during the winter (source note not seen). |
 | Green, *Life of William Harris Crawford* (1965) | not found online | not checked |
-| Willson, *America's Ambassadors to France* (1928) | search inside | no Savary, conspiracy; the first reader found that p. 125 prints only the clear close of this letter |
+| Willson, *America's Ambassadors to France* (1928) | search inside | no Savary, conspiracy; the first reader found that p. 125 prints only the clear close of this letter. Pp. 125-126 print parts of the coded letter of 16 Dec 1814, reworded (issue #4113; not seen here) |
 | Tomokiyo, Cryptiana ("State Department Code: 1797-1866") | read | names Crawford's 1813 use of WE028; nothing on this letter |
 | HathiTrust full text | phrases "royal family will again be expelled", "conspiracy is the creature of the police", "sacrifice every thing for the friendship of England", "King of Rome with a regency" | no hit for this letter |
 | Google Books | the same phrases | no hit |
@@ -180,6 +180,15 @@ independent solution, and it is used here only to check the table and the marks.
   1472) in section 3, and it shows that the clerk did not repair such slips.
 - **What the check does not reach.** Neither 1512 nor 1215 occurs in the September passages, so the four groups
   written 1512 are no better explained; nothing bears on 812. No pair contradicts any of the nine supplied groups.
+- **The letter of 16 December 1814** (frames 0129R-0131L, WE025), read from its decipherment of the time by warrofua with Claude (issue #4113, 26 Dec 2026):
+  [`letter_16dec1814/`](letter_16dec1814/README.md). It is not counted in the share of this target.
+  - The 47 numbers that have no row in our table have their sources in its values.tsv since 26 Dec 2026 (second comment on #4113): 32 a clerk's word elsewhere, 1 the WE028 sheet, 8 Murray's
+    related code, 6 only the words on the duplicate. Ten of the 32 were seen on M34 roll 17, frame 0157. The clerk there writes *our* over 1512 and *a* over 1215, as in the table, so 1512 in November is a slip of the writer and not an error of the table.
+  - 1215 = a stands there correctly in the numbers ("a man", "a transaction"). This supports [a] for the four groups 1512 of November. 1556 = e is written in full
+    ("conjuncture"), which goes with Rom[e] for 556.
+  - It does not contain 1512, 1276, 1474, 361 or 812, so none of the nine supplied groups is settled by it, and the share stays as it is.
+  - A slip of the same kind: 154 1120 is poli-ey by the table, and the word of the time over it is *policy* (reported; the duplicate was not opened here). So the hand on the
+    duplicate did mend a slip, unlike the clerk of September.
 
 What was seen and by whom: the 81 pairs were transcribed from the film on 15 Nov 2026 by an AI agent with the clerk's
 words in view. A second AI agent then looked at Weber's pages 451 and 454, at lines 1 and 6 to 9 of frame 0064R, at
@@ -190,7 +199,7 @@ described above; it did not re-read the other lines. No person has checked any o
 
 - Nine supplied groups (section 3) - blocker: open-codes; 1512 four times, 1276, 556, 361, 1474 and 812: the slips are
   inferred from the sense (one slip of the same kind is attested in September, section 7); the four groups written
-  1512 and 812 are not settled; the 16 Dec 1814 letter with its period decipherment could test Crawford's slips.
+  1512 and 812 are not settled; the 16 Dec 1814 letter (section 7) has none of these numbers.
 - Supplied letters and words and mended words - blocker: needs-physical-access; right[s], ma[de], la[s]t,
   spec[ified], [be brought by], [and] (64R07), [of] (65R03) and the five mended words (section 3): the groups give
   no more, and only a clear copy of the time (the clerk's fair copy, of which only the last page, 0067R, is on the
@@ -211,4 +220,5 @@ described above; it did not re-read the other lines. No person has checked any o
 - [x] retry (15-16 Nov 2026): the groups of "troops" read from their marks (section 7); the supplied groups set against
   the September 1814 check (no pair contradicts them); 1025 looked at again on the frame and its diamond added. The
   16 Dec 1814 private letter (roll 18 frames 0129-0131, same code), which has a period decipherment on the Library of
-  Congress duplicate (Monroe Papers reel 5, images 938-941), can test Crawford's slips; not done here.
+  Congress duplicate (Monroe Papers reel 5, images 938-941), was compared on 26 Dec 2026 (issue #4113): it has none of the five
+  doubtful numbers, and it writes 1215 = a and 1556 = e correctly.

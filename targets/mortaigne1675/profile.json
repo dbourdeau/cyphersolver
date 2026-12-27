@@ -1,0 +1,281 @@
+{
+ "schema_version": 1,
+ "target": "mortaigne1675",
+ "title": "Johan Bertram de Mortaigne, Stockholm, to Hendrik and Gaspar Fagel, February and March 1675: key of two French letters, from the decipherment of the time (Nationaal Archief 3.01.18 inv. 370)",
+ "documents": [
+  {
+   "id": "F",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 3.01.18 (Raadpensionaris Gaspar Fagel) inv. 370, scans 0007 (right), 0008, 0009 (left)",
+   "date": "1675-02-13",
+   "year": 1675,
+   "country": "Netherlands",
+   "route": "Johan Bertram de Mortaigne (extraordinary commissioner, Stockholm) -> Fagel, griffier of the States General, The Hague",
+   "places": {
+    "from": "Stockholm",
+    "to": "The Hague"
+   },
+   "language": "French",
+   "pages": 4,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "The clerk's words of 1675 above every ciphered word.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 646,
+    "distinct": 67,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief image, 2600 px wide for two pages, crops enlarged",
+    "image_quality": "good",
+    "notes": "Copied twice by Claude Opus agents, 863 of 866 signs the same over both letters, the three differences settled on the image; copied again by a third agent as a check. No person has checked it."
+   }
+  },
+  {
+   "id": "M",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 3.01.18 (Raadpensionaris Gaspar Fagel) inv. 370, scans 0005 (right), 0006 (left); address on 0007 (left)",
+   "date": "1675-03-02",
+   "year": 1675,
+   "country": "Netherlands",
+   "route": "Johan Bertram de Mortaigne (extraordinary commissioner, Stockholm) -> Gaspar Fagel, Grand Pensionary, The Hague",
+   "places": {
+    "from": "Stockholm",
+    "to": "The Hague"
+   },
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "The clerk's words of 1675 above every ciphered word.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 220,
+    "distinct": 45,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief image, 2600 px wide for two pages, crops enlarged",
+    "image_quality": "good",
+    "notes": "Copied twice by Claude Opus agents, 863 of 866 signs the same over both letters, the three differences settled on the image; copied again by a third agent as a check. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "One sign per letter: numbers 1 to 59, two to four per letter in alphabetical order (vowels first, with a fifth number each from 55 to 59), and letters that stand for other letters.",
+  "symbol_kind": "digits and letters",
+  "digit_groups": {
+   "width": "1-2",
+   "separation": "dots"
+  },
+  "distinct_symbols": 67,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "notes": "The signs are divided by colons. The writer spells by ear (cenat, cepmaines)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The clerk's decipherment of 1675 between the lines of both letters. No key and no edition found on 25 Dec 2026.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling directed the work. Claude Opus agents found the cipher, transcribed, made and tested the key and wrote the files. No person has checked the signs or the text.",
+  "tools": [
+   "Nationaal Archief images",
+   "scripts/decode.py",
+   "scripts/heldout.py"
+  ],
+  "models": [
+   "Claude Opus 5.6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Two copies made without sight of each other: 863 of 866 signs the same, three differences settled on the image.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Key read off the clerk's words over the letter of 3/13 February alone.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "what": "Key fixed (sha256, local) and applied to the letter of 2 March: 213 of 220 signs agree with the clerk (0.968), best of 1,000 shuffled keys 69 (0.314). Pass mark written down first. The copyist had seen the clerk's words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Same key on the one ciphered word, without decipherment, of Mortaigne's Dutch letter of 10/20 April 1675 (1.01.02 inv. 11673, scan 0208): postdagh, 8 of 8 signs.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Same key on three numbers in the register's copy of the letter of 9 February 1675 (inv. 11673, scan 0109), where the deciphered copy has a blank: sue, completing 'de Suede'.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "A third agent copied all signs again and checked reading and translation against the images: no sign or cipher word changed, nine corrections in clear text.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Repository, web, inventories 3.01.18, 1.01.02 and 1.10.92: no edition and no key. Römelingh (1969) not seen.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "key_file": "key.tsv",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Every cipher word has the period clerk's word above it. The key is read off those words in the February letter and tested on the March letter.",
+  "key_evidence": "0.968 of the signs of the March letter against 0.314 for the best of 1,000 shuffled keys; postdagh and (de) Sue(de) in two other letters where they had been left without a decipherment.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "provenance": "contributed",
+  "first_break": false,
+  "verification": [
+   "matched control",
+   "key confirms"
+  ],
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1675",
+    "note": "Clerk's decipherment between the lines of both letters.",
+    "published": false
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1675",
+    "note": "The same decipherment, from which the key was taken.",
+    "published": false
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-25",
+    "note": "The two letters, found in the volume; the archive's inventory says that some of its letters are partly in cipher. Not in the catalogue."
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-25",
+    "note": "Andrew Beling, with Claude Opus agents: transcription, key taken from the clerk's words, test, text and translation."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "F",
+    "reading_review": {"grade": "A", "by": "PR review of #3954 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as French sentences: connected, 121 of 122 cipher words from the key. Twelve lines compared with scan 8."},
+    "label": "Stockholm, 3/13 February 1675",
+    "language": "fr",
+    "state": "read",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "contemporary": "clerk_glosses.tsv",
+    "reading": "reading_fr.md",
+    "translation": "translation_en.md",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 122,
+    "holes": 1,
+    "read_share": 0.9918,
+    "summary": "The Swedish Senate has corrected a few small points in the draft guarantee and sent it to the King to sign. Mortaigne has denied the rumour that the Dutch have decided on war. A report says the Elector of Brandenburg is treating with France through a Count of Nassau in Paris; he doubts it.",
+    "note": "The words were known at the time. The one hole is a blotted sign in expedié; the clerk has the word."
+   },
+   {
+    "doc": "M",
+    "reading_review": {"grade": "A", "by": "PR review of #3954 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as French sentences: connected, 41 of 41 cipher words from the key."},
+    "label": "Stockholm, 2 March 1675",
+    "language": "fr",
+    "state": "read",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "contemporary": "clerk_glosses.tsv",
+    "reading": "reading_fr.md",
+    "translation": "translation_en.md",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 41,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "The King's approval of the articles is delayed by Ehrensteen's report that Fagel told him war could not be avoided unless the Swedish army withdrew into Pomerania. Mortaigne has answered in the Senate that this was nothing new.",
+    "note": "The words were known at the time."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Second sign of expedié, scan 0008 right, line 11",
+    "blocker": "illegible",
+    "detail": "Under a blot; the clerk's word gives the sense."
+   },
+   {
+    "item": "Numbers 23, 24, 35, 36, 38-40",
+    "blocker": "no-key-material",
+    "detail": "Not used in these letters."
+   }
+  ],
+  "fraction_read": 0.9939,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "scripts/decode.py: 162 of 163 cipher words.",
+  "notes": "No solution is claimed."
+ }
+}

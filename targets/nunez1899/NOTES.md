@@ -170,8 +170,40 @@ their readings, and open the two pairs not yet seen (17324 with 17323/17325, 173
 
 Vincent Johansson found words of the 1899 tables in four press copies from Limantour to the financial agent in London. Five words match
 exactly (abrego, desvario, consulto, tornaguia, baba). The same code is probable for August 1893; the one match of November 1895 is too
-little to show it. Decoded in part, not read: seven of about 65 words have a value (impulsar = hacer from the 1900 table). The texts and the check are in `copiadores1893/`. They are
-not documents of this profile.
+little to show it. Since 26 December 2026 the larger tables (tox5tox5, issues #3927, #4193, #4198) and the word list of Charlie Dalton (PR #4279) give more:
+10823 (22 of 24 code words) and 10824 (6 of 7) are read, 10820 (13 of 19) and 10825 (5 of 7) are decoded, not read. The texts and the check are in `copiadores1893/`. They are not documents of this profile.
+
+## Telegrams of 1894 to 1899 (cat. 11423-11440, issues #3915, #3925, #3926, #4128, #4190)
+
+In `ministro1894_99/`. Seventeen telegrams from Limantour to Camacho and one from Núñez (11440, 2 March 1898). Transcription, values and first
+readings by tox5tox5; fuller readings of 11423-11439, spellings and five plain texts of the time by Charlie Dalton (issue #4128); both CC BY 4.0.
+229 of 248 code words have a value, other endings included. **Fifteen are read**: 11423, 11424, 11425, 11426, 11428, 11429, 11430, 11431, 11432, 11433, 11434, 11435, 11436, 11437, 11438; 11423, 11426, 11428,
+11429, 11431 and 11438 have one open word each, under the floor for short texts, and 11435 has one in 40. Two are read in part: 11427 (13 of 16) and 11439 (30 of 33). 11440 (7 of 13) is decoded, not read.
+The seventeen read or read in part are documents of this profile. The 13 words that Charlie Dalton sourced last were checked on both scans in the review of 26 December 2026.
+
+## Nine telegrams of May and June 1899 with translations (issue #4087)
+
+Found by tox5tox5 (CC BY 4.0), in `may_june1899/`: CDLIV.1a.1883.38.9873 to 9909, Núñez to Limantour, read from the translations, clear copies and
+glosses of the time. They give 91 values, 86 of them new; the five others agree with the tables. 9873, 9897 and 9909 were compared with the scans
+(*coquina*, not *cogulina*, in 9873). They are not documents of this profile and do not change the figures for 9926.
+
+## Telegrams of 1899 to 1909 with translations (issues #4190, #4193, #4198, #4199)
+
+Found by tox5tox5 (CC BY 4.0), in `camacho1902_09/`: records 1a.1883.13.3146, 2a.1902.8, 2a.1904.14, 2a.1906.11, 2a.1908.16 and 2a.1909.15, read from
+the translations of the time. They give 1481 code words. The code is now seen from 1893 to 1910. They are not documents of this profile and do not
+change the figures for 9926.
+
+## Word list from telegrams of 1896 to 1910, with scans (issue #4128)
+
+By Charlie Dalton, with Claude Opus 5.6 (CC BY 4.0), in `camacho1896_1910/`: 4028 entries, 4005 code words, from 330 records, each with the scan of
+the code word and the scan of the plain text. 2033 entries are not in the tables above; 33 have another value there. The words deduced without a
+translation were left out. No person has checked it. It does not change the figures for 9926 or for the telegrams of 1894 to 1899.
+
+## Six more telegrams of 1900 with translations (issue #4261)
+
+Found by tox5tox5, with Claude (CC BY 4.0), in `camacho1900_feb_dec/`: 2a.1900.8.17291, 17293-17295, 17298, 17307, 17347 and 17349, Camacho to
+Limantour, read from the translations of the time. The five telegrams of catalogue 10759-10763 in the same issue are those of `camacho1900/`.
+Most of the code words were already in the tables above; 25 were not. They are not documents of this profile and do not change its figures.
 
 ## Remaining gaps
 
@@ -187,6 +219,15 @@ not documents of this profile.
   with no other occurrence.
 - 36 code values rest on the one contemporary translation, with no second source - blocker: no-key-material; no
   codebook of this clave was found in the file.
+- 11423: ladró - blocker: no-key-material; the values proposed in issue #4128 are in `ministro1894_99/readings.md`; they are inferred, no source is known.
+- 11426: huespede - blocker: no-key-material; the values proposed in issue #4128 are in `ministro1894_99/readings.md`; they are inferred, no source is known.
+- 11427: marcador, proceres, picaporte - blocker: no-key-material; the values proposed in issue #4128 are in `ministro1894_99/readings.md`; they are inferred, no source is known.
+- 11428: headwork - blocker: no-key-material; the values proposed in issue #4128 are in `ministro1894_99/readings.md`; they are inferred, no source is known.
+- 11429: faldeado - blocker: no-key-material; the values proposed in issue #4128 are in `ministro1894_99/readings.md`; they are inferred, no source is known.
+- 11431: faenas - blocker: no-key-material; the values proposed in issue #4128 are in `ministro1894_99/readings.md`; they are inferred, no source is known.
+- 11435: rempujo - blocker: no-key-material; the values proposed in issue #4128 are in `ministro1894_99/readings.md`; they are inferred, no source is known.
+- 11438: humbleness - blocker: no-key-material; the values proposed in issue #4128 are in `ministro1894_99/readings.md`; they are inferred, no source is known.
+- 11439: solido, dwarf, inheritor - blocker: no-key-material; the values proposed in issue #4128 are in `ministro1894_99/readings.md`; they are inferred, no source is known.
 
 Not reading gaps: other telegrams of 1899 in file 38 may share the code (9906-9908 Núñez with translations, 9923
 Limantour from Karlsbad with a coded second part); images were fetched for 9906-9908 and not used, because they could
@@ -214,6 +255,8 @@ applied to 9926 or to the copiadores of 1893.
 - [n/a] key-rebuild: the 36 values not in the frozen key are set from the translation, which is the reading source
   itself; no other text of the code is read here to extend it.
 - [x] retry: every code word decrypted again with key.tsv; check_marks.py passes (22 lines, 0 mismatches).
+- [x] siblings, 1899-1909 (issues #4190, #4193, #4198, #4199): 1481 code words from telegrams with translations, applied to 11423-11440 on
+  26 December 2026.
 - [x] siblings, 1900 (issue #2942): five Camacho telegrams of Oct-Dec 1900 with their contemporary translations
   (17323-17343); two pairs (17326/17327, 17343 p. 1/17342) aligned on the viewer in review round 19, 17334 p. 1/17333 opened in
   round 22; two not opened. Transcriptions, table and replay in `camacho1900/`.

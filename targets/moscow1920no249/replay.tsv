@@ -1,17 +1,14 @@
 # key replay (docs/_replay.py): every word where the reading is not the key output
 line	cipher	key_output	reading	class
-0	123456789	vypi{5}hete	vypi[s]hete	marked
-24	2526272829	r{26}dio	r[a]dio	marked
 30	313233343536373839404142	predlojcnsrm	predloj[e]n[ie]m	marked
-42	4344454647484950	zame{47}itq	zame[n]itq	marked
-58	5960616263646566676869	aviocionn{68}q	avi[a]cionn[yh]	marked
+58	5960616263646566676869	aviocionnoq	avi[a]cionno[i]	marked
 69	70	u	[i]	marked
-71	7273747576777879808182838485	artilleriockoi	artilleri[is]k[ih]	marked
-86	87888990919293	ko{89}vssi	#	unread
+71	7273747576777879808182838485	artilleriockoi	artilleri[is]koi	marked
+86	87888990919293	komvssi	kom[issii]	marked
 107	108109110111112113114115	kurleroe	kur[q]ero[v]	marked
 120	121122123124125126127128129130131	so{123}iialisto	s[pec]ialist[ov]	marked
 149	150151152153154155156	ppsiano	p[o]s[l]ano	marked
-156	157158159160161162163164165	coobseite	[s]oobs[c]ite	marked
+156	157158159160161162163164165	coobscite	[s]oobscite	marked
 165	166167	ni	n[am]	marked
 175	176177	ti	#	unread
 179	180181182	evo	e[g]o	marked
@@ -26,5 +23,6 @@ line	cipher	key_output	reading	class
 311	312313314315316317	sovnox	sovn[arhoz]	marked
 334	335	k	#	unread
 364	365366367368369	choby	ch[t]oby	marked
-369	370371372373374375376377378	vyiasnitn	vyiasnit[q]	marked
-381	382383384385386387388389390391392393	denrgitoclka	#	unread
+369	370371372373374375376377378	vyiasnit{378}	vyiasnit[q]	marked
+381	382383384385386387	denrgi	den[q]gi	marked
+387	388389390391392393	toclka	toc[h]ka	marked

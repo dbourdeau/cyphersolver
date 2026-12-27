@@ -1,0 +1,52 @@
+region	line	op	settled	T4	T5	result
+R01	10	replace	X :I	aI [D3|:I]	(no T5 segment)	kept
+R01	10	replace	{u}	[II|{u}]	II	kept
+R01	11	replace	Ib	Ibd	Ibd	taken
+R02	4	replace	{B}	[{A}|{B}]	{B}	kept
+R03	1	replace	{l}	[I|{l}]	I	kept
+R03	10	replace	Ib	Ibd	(no T5 segment)	kept
+R04	11	replace	aI	[I|aI]	aI	kept
+R05	1	replace	J	aI	Z4	kept
+R05	10	replace	Ib	{L}	(no T5 segment)	kept
+R05	11	replace	I.	:I	[:I|I.]	kept
+R06	9	replace	III	[{l}|I] II	{l} II	kept
+R06	11	replace	{c}	{c}~	{c}~	taken
+R06	15	replace	.I	[.I|:I]	.I	kept
+R06	15	replace	{u}	II	II	taken
+R06	15	replace	II	I {l}	(no T5 segment)	kept
+R07	2	replace	V	[V|{u}]	{V}	kept
+R07	2	replace	I	{T}	{T}	taken
+R09	3	replace	T1Z9	Z1	aI Z1	kept
+R09	4	replace	II II	IIII	IIII	taken
+R09	6	replace	.I aI	[{H}|Ib I]	(no T5 segment)	kept
+R10	1	replace	II	I I~	I I~	taken
+R11	2	replace	III	[{u}|II] I	[{u}|II] I	taken
+R11	5	replace	{p}	PDESC	{p}	kept
+R11	11	replace	I	{T}	(no T5 segment)	kept
+R12	4	replace	{r} {u}	[{r}|{T}] II	(no T5 segment)	kept
+R14	3	replace	T2Z10	Z2	Z2	taken
+R15	7	replace	:I	[.I|:I]	:I	kept
+R17	9	replace	{l}	[{l}|I]	[{l}|I]	taken
+R17	9	insert		Z3	Z1	kept
+R19	1	replace	{T}	[{T}|{r}]	{T}	kept
+R19	1	replace	II III	IIIII	(no T5 segment)	kept
+R19	4	replace	[I|aI] I	II	(no T5 segment)	kept
+R19	5	replace	[{T}|I] II [{j}|LD] I.	{T} I I LD [I.|:I]	(no T5 segment)	kept
+R19	6	replace	III	I [{u}|II]	I {u}	kept
+R20	1	replace	{u}	[{u}|II]	(no T5 segment)	kept
+R20	3	replace	IIII	I III	IIII	kept
+R22	1	replace	Ib	[Ib|{l}]	[Ib|{t}]	kept
+R22	4	replace	{u}	[{u}|II]	[{u}|II]	taken
+R22	4	replace	aI	Z4	aI	kept
+R22	5	replace	T2Z9 II	Ibd III	Ibd III	taken
+R23	2	replace	III	I I~ I	I I~ I	taken
+R23	2	insert		Z3	Z1	kept
+R23	6	replace	[._I|aI]	[J|. I]	aI	kept
+R24	1	replace	{l}	[{l}|I]	{l}	kept
+R24	10	replace	III	I [I|{l}] I	I [{l}|I] I	kept
+R24	12	replace	[Ibb|XX]	[Ibb|{F}]	[Ibb|{F}]	taken
+R24	13	replace	II [I|{c}]	III	III	taken
+R25	2	replace	{g} {o}	{G} {D}	(no T5 segment)	kept
+R25	2	insert		/	(no T5 segment)	kept
+R25	2	replace	III	II I	III	kept
+R25	2	replace	T2Z4 [{o}|{c}]	Z5 {o}	(no T5 segment)	kept

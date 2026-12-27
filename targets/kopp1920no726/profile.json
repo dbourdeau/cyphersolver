@@ -1,0 +1,219 @@
+{
+ "schema_version": 1,
+ "target": "kopp1920no726",
+ "title": "Berlin to Moscow, SALAMBO radiogram 726, 13 December 1920, in Russian: Cherniak on the worker Gross and the visitor \"Kom\" (catalogue 6724)",
+ "documents": [
+  {
+   "id": "6724",
+   "read": "read in part",
+   "shelfmark": "Central Military Archive, Warsaw (CAW-WBH), Polish High Command Division II, I.301.8.660, part 6, PDF pp. 41 (lower half), 42, 43; Toruń 5762 / Berlin 183",
+   "date": "13 December 1920",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "route": "Berlin (Soviet mission, Viktor Kopp's numbered series) → Moscow (Georgy Chicherin)",
+   "places": {
+    "from": "Berlin",
+    "to": "Moscow"
+   },
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 583,
+    "distinct": 27,
+    "unit": "letters",
+    "measured": true,
+    "file": "ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/2020/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=41",
+    "image_quality": "fair",
+    "notes": "Two transcriptions by Claude from the page images in the archive's PDF, the second blind (26-27 Dec 2026), merged in transcription.tsv; disputed letters looked at again on the scan. Letters lost in reception stand as ?."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "Single ragged columnar transposition of Russian in Latin letters (SALAMBO), width 23, 583 letters.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 27,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-27",
+  "human_role": "Mark Vladimir Prizmic directed the work with Claude. No person has compared the letters with the scan.",
+  "models": [
+   "Claude Opus 5.5"
+  ],
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "The key (not a reading): key 90 of no. 673 in targets/kopp1920/frozen/key.json, noticed after the order was found. No reading of the message found: this repository, its issues and pull requests, GitHub (27 Dec 2026, 02:55 and 04:44 UTC), the HCPortal AI register, Zenodo and the web. Printed Soviet collections not searched page by page."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "transcription"
+  ],
+  "tools": [
+   "Project's own annealer over column orders with floating lost groups (sag.c, in the Zenodo data)",
+   "Russian four-gram model"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Transcription A from the full-resolution page images.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Widths 10-36 annealed with floating lost groups; width 23 stood far above the rest.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Blind second transcription by a separate reader; collated with A.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "reading",
+   "what": "Reading word by word; disputed letters looked at again on the scan.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "1,000 random orders (best -1.650, z = 17.4) and 1,000 shuffled texts (best -1.670) against -0.470.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "Order compared with every key file in the repository: identical to key 90 of no. 673 (Vander Galien).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Annealing over column orders with a floating lost group, scored with a Russian four-gram model; no plaintext or crib. The order turned out afterwards to be key 90 of no. 673 (Vander Galien), so the key itself was already held in this repository; prior_solution records it.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.635417,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.tsv: 61 of 96 words as received, transmitted stops counted as words; 32 corrected and 3 unread words are holes.",
+  "verification": [
+   "matched control",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-27",
+   "verdict": "not applicable",
+   "notes": "A transposition only moves letters, so the substitution-pairs test does not apply. See the control step."
+  },
+  "credits": [
+   {
+    "who": "prizmic",
+    "role": "solution",
+    "date": "2026-12-27",
+    "note": "With Claude. Transcriptions, column order, reading and translation (issue #4403; Zenodo, CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4403"
+   },
+   {
+    "who": "vandergalien",
+    "role": "prior solution",
+    "date": "2026-12-27",
+    "note": "The column order is his key 90 of no. 673 (catalogue 6645), already in targets/kopp1920/frozen/key.json; found again here from the ciphertext alone.",
+    "source": "targets/kopp1920/frozen/key.json"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue 6724."
+   }
+  ],
+  "provenance": "contributed",
+  "gaps": [
+   {
+    "item": "the letter lost in reception before *revvoensovet* (with the four others of that group)",
+    "blocker": "illegible",
+    "detail": "the letter lost in reception before *revvoensovet* (with the four others of that group); never received (lost in reception), no other copy known"
+   },
+   {
+    "item": "the addressee *skipeku*",
+    "blocker": "workable",
+    "detail": "the addressee *skipeku*, seven letters, probably a name in the dative"
+   },
+   {
+    "item": "the visitor's name *bre[b/h]ep* (perhaps Brener)",
+    "blocker": "workable",
+    "detail": "the visitor's name *bre[b/h]ep* (perhaps Brener)"
+   },
+   {
+    "item": "32 corrected words",
+    "blocker": "workable",
+    "detail": "Reconstructions to be checked by a reader of period Russian."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "6724",
+    "label": "catalogue 6724",
+    "transcription": [
+     "transcription.tsv",
+     "ciphertext.txt"
+    ],
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "ru",
+    "summary": "In Russian. Cherniak to the Revvoensovet: the worker Gross, who holds a Revvoensovet mandate and means to go to Poland, wants 30,000 German marks; Vanini, lately from Moscow, does not consider him fully trustworthy; Moscow is asked to make enquiries and answer through the Narkomindel. A second paragraph reports a visitor with a valid password, also called \"Kom\", whom Moscow never announced.",
+    "cipher_words": 96,
+    "holes": 35,
+    "read_share": 0.635,
+    "reading_review": {"grade": "A", "by": "PR review of #4406 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-27", "note": "Connected Russian; the errand and the warning are clear. 61 of 96 words as received; the addressee and one name are unread."}
+   }
+  ]
+ }
+}

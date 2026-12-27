@@ -72,6 +72,12 @@ Status: read (8 of 8 cipher runs, 110 of 110 two-digit groups, 19 of 19 cipher w
 
 See `reading.md` for the full integrated Spanish reading and `translation.md` for the English translation.
 
+## Second copy (issue #4061, 25 Dec 2026)
+
+A second copy of the eight runs, made before this folder was opened, agrees in all 110 groups. Aligning DLI.2.285.1 with its translation of the time again gives 25 codes, all as in `key_cervantes_2digit.tsv`; they cover 59 of the 110 places. The other values rest on the Spanish; twelve of them occur once. In that telegram the clear word *palanca* is given as *Dávila*, so this office used cover words. *Palenque*, *Padrón* or *Macan…* here may be cover words too; nothing proves it.
+
+Copy and check: Brice Dudout, with Claude agents. No person has compared the figures with the scan.
+
 ## Transcription doubts
 
 Visual verification of `DLI.2.333.1.0001.jpg` was carried out by AI vision sessions only (PR #2670 and this 22 Dec 2026

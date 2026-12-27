@@ -2,8 +2,8 @@
 # code = label used in the transcriptions; description = shape as seen on the Gallica images; model = the Hebrew letter or
 # vowel mark the sign seems to be taken from (a guess on shape and sound, not evidence for the value); value = Latin letter.
 # status: sure = gives the expected word at every occurrence checked (882 p. 1, 881 p. 33, spot checks on 881 f075-f079 and
-# the end of 882); probable = few occurrences; open = not settled. Partial key: 22 signs with a value; h, x, y, z, k and a
-# distinct j not met. Same table for both volumes.
+# the end of 882); probable = few occurrences; open = not settled. Partial key: 25 signs with a value (22 by Brice Dudout; h
+# settled, ch and x added in issue #3913, 25 Dec 2026); y, z, k and a distinct j not met. Same table for both volumes.
 code	description	model	value	status	evidence
 V	open triangle with a small tail	ayin	e	sure	de, des, pierre, belles
 E	short horizontal stroke	patah or segol (?)	e	sure	pierre, livre, nostre, orientem; often final or mute
@@ -27,5 +27,7 @@ F	large looped beta descending below the line	final pe (?)	f	sure	preface, fils,
 I	colon-like pair of dots	yod (doubled ?)	i, j	sure	qui, ie, subiet, in
 Q	long final-nun stroke with a hooked head	qof or final nun	q	sure	qui, que, pratiq.
 A	V with a dot or accent	-	ai	probable	dirai, apprendrai (2 occurrences)
-H	sign like het	het	h	open	hoc (881 p. 33, one occurrence)
+H	sign like het	het	h	sure	hoc, hodie, hominum, habitaret, haec, humani (881 pp. 33-38; issue #3913)
 ?	extra stroke in "choses" (882 p. 1 l. 8)	?	h ?	open	one occurrence
+J	open c with an inner bar	kaf + stroke	ch	sure	Christus, patriarchae, monacho (881 pp. 33-38; issue #3913); the candidate ch of Hébreu 1294
+Z	tall m-like sign	?	x	sure	ex, duxit, iuxta, extra, luxuriae, prolixe (881 pp. 33-38; issue #3913)

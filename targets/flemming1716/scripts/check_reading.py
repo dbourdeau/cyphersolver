@@ -61,7 +61,7 @@ def pattern(cipher):
 def dnorm(text):
     # decryption: keep <code> and [..] tokens, normalise letters
     parts = re.findall(r'<[^>]*>|\[[^\]]*\]|[^<\[]+', text)
-    return ''.join(p if p[0] in '<[' else p.replace('v', 'u') for p in parts)
+    return ''.join(p if p[0] in '<[' else p.replace('v', 'u').replace('w', 'u') for p in parts)
 
 
 def check(doc):

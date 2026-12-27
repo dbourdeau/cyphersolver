@@ -39,10 +39,39 @@ Both frames (0873–0874) contain only the telegraph delivery form and katakana 
 
 Run `python3 verify_solution.py` to reproduce every number below:
 
-- **Unambiguous core of C06060726600** (86 cipher grapheme clusters excluding the 3 emended spans `p1[20]`, `p1[26..27]`, `p2[4..5]` and the 2-sign corrupted interior `p2[10]`, `p2[13]` — or 82 clusters excluding the entire 6-glyph `デニフノスレ` stretch):
-  - **Table 3 (shift +2):** **86 / 86 (100.00%)** (base kana and dakuten identical; also **82 / 82 = 100.00%** on the stricter core).
-  - **Other 43 shifts (incl. the other 21 Army tables):** max **0 / 86 (0.00%)**.
-  - **1,000 random 44-sign alphabets (base kana only, seed 18940606):** max **16 / 86 (18.60%)**.
+- **Independent blind Japanese scoring across all 22 Army tables (no reference to our own reading/decryption):**
+  - **Independent corpus:** 38 katakana plaintext runs (1,742 base-kana tokens; 689 distinct bigrams; 1,358 distinct trigrams) dynamically loaded from **six other Meiji Japanese targets in this repository** (`ito1894`, `kagoshima1879`, `meiji1874`, `motono1874`, `nagasaki1874`, `shiba1900`; `hiroshima1894` strictly excluded). Every Table 1–22 raw decode of the 93 cipher clusters in `transcription.txt` is scored blindly with add-*k* smoothed 1/2/3-gram log-likelihoods (per character) and Japanese dakuten validity (whether the 9 voiced cipher marks land on valid k/s/t/h-row base kana):
+  - **1-gram LL (add-0.5):** **#1 = Table 3 (`-3.4628`, z = `+2.70`)** vs #2 Table 21 (`-3.7539`), margin `+0.2912`.
+  - **2-gram LL (add-0.25):** **#1 = Table 3 (`-3.2667`, z = `+4.13`)** vs #2 Table 17 (`-4.0963`), margin `+0.8296` per bigram (92-bigram likelihood ratio ≈ $e^{76.3} \approx 1.4 \times 10^{33}$).
+  - **3-gram LL (add-0.1):** **#1 = Table 3 (`-3.5598`, z = `+4.18`)** vs #2 Table 6 (`-3.8372`), margin `+0.2774`.
+  - **Japanese dakuten validity:** **Table 3 is the only table achieving `9/9` (100%) valid Japanese dakuten** across all 22 tables (next best: Table 4 at `8/9`; all others `0/9`–`7/9`).
+  - **Extended blind 2-gram control (all 44 shifts + 1,000 random 44-sign alphabets, seed 18940606):** Table 3 (shift `+2`) = **`-3.2667`** vs next best of 44 shifts = **`-4.0963`** (shift 18) and max of 1,000 random alphabets = **`-3.9284`**.
+
+| Rank (2-gram) | Table | Shift | 1-gram LL | 2-gram LL | 3-gram LL | Valid dakuten | Raw preview (first 18 clusters) |
+|---:|---:|---:|---:|---:|---:|---:|---|
+| **1** | **3** | **2** | **-3.4628** | **-3.2667** | **-3.5598** | **9/9** | `シナゴノツウベムジヤクカムヲリヨダム` |
+| 2 | 17 | 18 | -3.9809 | -4.0963 | -3.9580 | 3/9 | `ウホヨ゙リハチア゙トヴルヌモトシユセズト` |
+| 3 | 7 | 38 | -3.8289 | -4.1085 | -3.9132 | 2/9 | `ニケミ゙テヤエガコニ゙サアラコネレムヴコ` |
+| 4 | 2 | 4 | -4.1009 | -4.2498 | -3.9339 | 4/9 | `メツゲムレラニ゙ナメ゙ノウヲナヌトワガナ` |
+| 5 | 1 | 6 | -4.2941 | -4.2961 | -3.8652 | 1/9 | `キレヤ゙ナヨネロ゙ツギムラヌツチホルヺツ` |
+| 6 | 14 | 24 | -4.1820 | -4.3156 | -3.8700 | 3/9 | `ソセリ゙ハヒロマ゙イゾホニキイアコユメ゙イ` |
+| 7 | 18 | 16 | -4.4481 | -4.3642 | -3.8963 | 5/9 | `クトレ゙ルホヌギリグワヲスリモミイロ゙リ` |
+| 8 | 5 | 42 | -4.2774 | -4.3728 | -3.9044 | 4/9 | `スノザケムマヌ゙ヤズコフソヤタワツネ゙ヤ` |
+| 9 | 9 | 34 | -4.0606 | -4.3802 | -3.9179 | 6/9 | `チテゼユコキゾサヂミメクサウナヤマ゙サ` |
+| 10 | 4 | 0 | -4.1315 | -4.3811 | -3.9203 | 8/9 | `モムデヤナクヂノモ゙ケマタノカルレゾノ` |
+| 11 | 19 | 14 | -4.0633 | -4.3893 | -3.9174 | 1/9 | `マリヅワトヲメ゙ルマ゙ヨカロルスヒハニ゙ル` |
+| 12 | 11 | 30 | -4.0023 | -4.3977 | -3.9245 | 3/9 | `ヲユバヒサシラ゙ミヺセモフミマノコエ゙ミ` |
+| 13 | 13 | 26 | -4.0063 | -4.4063 | -3.8577 | 7/9 | `タヒドイミスグセダハロアセエケサギセ` |
+| 14 | 15 | 22 | -3.9521 | -4.4289 | -3.8653 | 5/9 | `ネイル゙ホセニブハネ゙トヘメハキテミジハ` |
+| 15 | 8 | 36 | -3.9502 | -4.4319 | -3.8628 | 7/9 | `ヘコビサケアダテベユキウテラツノグテ` |
+| 16 | 20 | 12 | -4.0041 | -4.4428 | -3.8670 | 6/9 | `フルナ゙ヨリカジワブレタニワロセホベワ` |
+| 17 | 21 | 10 | -3.7539 | -4.4468 | -3.9047 | 5/9 | `エワム゙レルタモ゙ヨエ゙ツソヘヨニイトヂヨ` |
+| 18 | 10 | 32 | -4.4166 | -4.4472 | -3.8578 | 3/9 | `ヌサイ゙ミテメネ゙ユヌ゙ヒシマユクムケブユ` |
+| 19 | 22 | 8 | -4.3970 | -4.4527 | -3.8458 | 4/9 | `アヨノ゙ツワソズレア゙ナネチレヘハリヌ゙レ` |
+| 20 | 12 | 28 | -4.1146 | -4.4635 | -3.8976 | 2/9 | `カミボセユモヴヒガイスエヒフヤテア゙ヒ` |
+| 21 | 16 | 20 | -4.0239 | -4.5276 | -3.8842 | 2/9 | `ラハヷトイヘエ゙ホラ゙リチシホメサヒモ゙ホ` |
+| 22 | 6 | 40 | -4.4069 | -4.5783 | -3.8372 | 0/9 | `ロヤユ゙コノフヺケロ゙テエネケソヨナラ゙ケ` |
+
 - **Telegraph character-count rule verified on three same-volume telegrams (`日本政府電信送達紙`):**
   1. **Dakuten blank-row grid rule:** On both `C06060726300` and `C06060726600` (written by the exact same Tokyo clerk on 6 June 1894), every dakuten (`゛`) or handakuten (`゜`) occupies the immediately following grid cell as a blank row, so each 10-row column represents exactly 10 telegraph units. This independently confirms all 11 dakuten positions on `C06060726600` (including `p1(2,10)` `リ゛` carrying to `p1(3,1)` blank, and `p2(1,9)` `デ` occupying `p2(1,10)` blank) and proves `p1(5,2)` `ク` and all of `p2` col 2 have zero dakuten.
   2. **Urgency prefix `ウナ` (+2 units) is included in header `字`:**
@@ -91,14 +120,21 @@ Every glyph flagged during initial pass and verification was inspected enlarged 
 
 ## Open avenues
 
-1. Search NIDS / JACAR for surviving **5th Division outgoing drafts (`第五師団発着電綴`, June 1894)** to recover the exact pre-transmission kana of `デニフノスレ` (`ダイツウホエ`).
-2. Check remaining 5th Division company commanders (`歩兵第11・21・12・22聯隊`, extracted from NDL `2387727`) and other divisions' 1894 China-trained captains in NIDS personnel files (`陸軍省大日記`) in case `ダイツウホエ` conceals an officer or unit designation in another regiment.
+1. **5th Division (Hiroshima) outgoing telegram drafts — confirmed NOT available online on JACAR (25 Dec 2026):** Systematic JACAR searches across NIDS holdings confirm that **no 5th Division HQ outgoing telegram drafts (`発信簿`, `電報原稿`, `発着電`), nor a June 1894 5th Division HQ war diary (`第５師団司令部 陣中日誌`), are digitised or indexed online**:
+   - `第５師団 発着電 明治２７年`: **0 hits**; `第５師団 電報原稿`: **0 hits**; `第５師団 発信簿`: **0 hits**.
+   - `第５師団 発電綴 明治２７年` / `第五師団 発電綴 明治二十七年`: **1 hit** — only Tokyo IGHQ's own outgoing book (`C06060665800`, `大本営電報綴 / 明治２７年自６月３日至３０日「発電綴（一）」`).
+   - `東条少佐 ６月６日`: **12 hits** — all in Tokyo IGHQ files (`発電綴（一）` `M27-1-113` and `着電綴（一）` `M27-3-115`).
+   - `第５師団 明治２７年６月６日` (5 hits) and `第５師団司令部 明治２７年 ６月` (43 hits): all Tokyo Ministry of Army / IGHQ records (`陸軍省戦役日記 / 明治２７年６月「完 ２７ ８年戦役日記」` `C06021838000`–`C06021850000`, `日清戦役 / 命令訓令` `C13110302400`).
+   - `第５師団 陣中日誌 明治２７年 ６月` (7 hits) and `混成第９旅団 陣中日誌 明治２７年` (4 hits): only logistics errata (`C06062198100`–`C06062200900`, `兵站監部陣中日誌正誤`) and a Dec 1894 engineer depot report (`C06062247600`).
+   - Related Tokyo volumes checked: `明治２７年６月「２７、８年戦役諸報告」` (`C06060079800`) and `明治２７年自６月至１２月朝鮮事件綴込雑 陸軍省` (`C06031015500`, e.g., `C06031016400` of 11 June).
+   - **Next physical-archive step:** Only an in-person enquiry at the **NIDS Military Archives (防衛省防衛研究所戦史研究センター, Tokyo)** or local Hiroshima archives can establish whether any uncatalogued 5th Division HQ outgoing telegram register for June 1894 survives off-line (and if so, recover the pre-transmission kana of `デニフノスレ` / `ダイツウホエ`).
+2. **Personnel-file cross-check:** Check remaining 5th Division company commanders (`歩兵第11・21・12・22聯隊`, extracted from NDL `2387727`) and other divisions' 1894 China-trained captains in NIDS personnel files (`陸軍省大日記`) in case `ダイツウホエ` conceals an officer or unit designation in another regiment.
 
 ## Escalation
 
 - [x] siblings: `C06060726100`/`C06060726200` (09:53 Watanabe inquiry), `C06060725800`–`C06060726000` (afternoon follow-up), `C06060666600` (16:35 exact Terauchi reply on interpreters, Table 7), `C06060666700` (18:45 Watanabe reply), `C06060667100` (22:45 confirmation), `C06060667300` (7 June 10:40 Ozawa Tokuhei summon), `C06060726300` (6 June 20:30 urgent Table 1 count control, `90+2=92`), and `C06060728700` (8 June Table 3 count control, `29=29`) all fetched and verified from primary JACAR PDFs.
 - [x] clear-pages: none in `C06060726600` (confirmed untranslated).
-- [x] known-keys: 1877 Army Table 3 (`C09084568800` / `targets/kagoshima1879/dudout/key.tsv`); 86/86 (and 82/82 strict) core match.
+- [x] known-keys: 1877 Army Table 3 (`C09084568800` / `targets/kagoshima1879/dudout/key.tsv`); independently verified #1 across all 22 tables (1/2/3-gram blind Japanese LL + 9/9 valid dakuten; 2-gram z = `+4.13`).
 - [x] print / rosters & outgoing drafts: Meiji 27『陸軍現役将校同相当官実役停年名簿（明治27年7月1日調）』（NDL Digital Collections PID `2387727`, 480 pp. full-text OCR, 334 infantry company commanders）and JACAR searched in full for (a) Hiroshima 5th Division outgoing telegram drafts (`第五師団 発信 / 電報 / 陣中日誌 明治27年6月`: confirmed **not online on JACAR** — only Tokyo General Staff / Army Ministry files `大本営電報綴`, `戦役日記`, `朝鮮事件綴込雑` are digitized), and (b) China-dispatched / Chinese-speaking infantry company commanders across the 10th, 11th, 21st, 12th, 22nd, and all other regiments (confirmed China-hand company commanders in June 1894 are Capt. 小澤徳平 [13th Inf. Regt., summoned 7 June via `C06060667300`] and Capt. 牧野留五郎 [6th Inf. Regt.], neither matching 7-unit `デニフノスレ`).
 - [n/a] key-rebuild: Table 3 is exact and complete.
 - [x] retry: every filled cell on both frames zoomed 2× without overlay and cross-checked against Table 3, Wabun Morse edit distance, and the 10-unit-per-column grid rule.

@@ -28,6 +28,35 @@
     "image_quality": "good"
    },
    "read": "read in part"
+  },
+  {
+   "id": "hab_80_4_aug_8f_f105r",
+   "read": "read in part",
+   "shelfmark": "Herzog August Bibliothek Wolfenbüttel, Cod. Guelf. 80.4 Aug. 8°, f. 105r (image 00221)",
+   "date": "15th century",
+   "year": 1450,
+   "country": "Germany",
+   "language": "Latin",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 48,
+    "distinct": 13,
+    "unit": "symbols",
+    "measured": true,
+    "file": "f105r/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "HAB Wolfenbüttel digital scan 00221.jpg",
+    "corrections": 0,
+    "image_quality": "fair"
+   }
   }
  ],
  "system": {
@@ -148,6 +177,15 @@
    "kind": "reading",
    "what": "Post hoc, not blind: the contributor read the new annotations with key.tsv. 00155 gives a German recipe for whitening a reddened groschen; other words: vitriol, oleum vitrioli, antimonium, minii ana, lapis philosophorum. About 45 % of the new cipher words (sure and probable together, 35 of about 75) give sense; the 95 % rule is not met and nothing is claimed as read. Not counted in outcome.fraction_read.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "what": "PR #3801 (agp1p7, with AI agents): the nine cipher groups of the Latin recipe on f. 105r with key.tsv unchanged, 6 of 9 words whole. New against our notes: soluit[ur] and the complete transcription. At review one sign was corrected on HAB image 00221 (solum, not solem). Headline unchanged.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -197,6 +235,30 @@
     "floor_used": false,
     "cipher_words": 11,
     "holes": 3
+   },
+   {
+    "doc": "hab_80_4_aug_8f_f105r",
+    "label": "Latin recipe on f. 105r: nine cipher groups between clear Latin",
+    "transcription": [
+     "f105r/transcription.txt"
+    ],
+    "decryption": "f105r/decryption.txt",
+    "reading": "f105r/reading.md",
+    "translation": "f105r/translation.md",
+    "language": "la",
+    "state": "read in part",
+    "cipher_words": 9,
+    "holes": 3,
+    "read_share": 0.6667,
+    "summary": "A Latin recipe that names mercury, sulphur and salt in water, then something often burnt and dissolved, white and red sulphur, and cooking in glass until it is red: \"and you will have what you desire\".",
+    "note": "PR #3801. Holes: mercuri[u]m, e[t], soluit[ur]. The short-text floor (2 holes) is not met.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3801 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Latin recipe terms in order, joined to the clear Latin; compared with HAB image 00221, one sign corrected (solum, not solem); the clear words at the end of lines 4 and 6 are worn away."
+    }
    }
   ],
   "fraction_read": 0.923,
@@ -212,6 +274,11 @@
     "item": "the last two signs of wec?? (F and E, read g and k)",
     "blocker": "too-short",
     "detail": "their values rest on one coin name on image 00155 (pfenni?c?), where they stand on either side of c, while the 1432 spelling weckg has the opposite order; no other occurrence fixes them"
+   },
+   {
+    "item": "f. 105r: mercuri[u]m (a plain 2 where u needs the crossed 2), e[t] (smudge) and soluit[ur] (abbreviation stroke)",
+    "blocker": "illegible",
+    "detail": "f105r/NOTES.md; HAB image 00221"
    }
   ],
   "credits": [
@@ -228,6 +295,12 @@
     "note": "one pre-registered, time-stamped holdout test of key.tsv on the new annotations (59 groups, 267 signs): 0.539 against 200 permuted keys max 0.330, not validated by that protocol; the f. 104r alphabet scores 0.019 (not the key). Post hoc reading with key.tsv in dudout/FICHE-LECTURE.md",
     "date": "2026-12-02",
     "source": "targets/wolfenbuettel80/dudout/RESULTAT-MESURE.md"
+   },
+   {
+    "who": "agp1p7",
+    "role": "transcription",
+    "date": "2026-12-25",
+    "note": "Full transcription and reading of the nine cipher groups on f. 105r with the key of this folder, with AI agents (PR #3801); seven of the words were already noted here"
    }
   ]
  }

@@ -1,0 +1,6 @@
+# CMLXXV.186.17581, 6 July 1930, Mexico, R. Mancera to L. Montes de Oca, New York
+
+<!-- measure: cipher_markup=⟦⟧ -->
+<!-- Reading. Words written in cipher stand between ⟦ ⟧, in lower case; the clear words of the cable are in capitals, as typed. Accents are not added. [?word] is a word the key output does not give letter for letter (a letter misread here or mistyped by the clerk, or a word supplied from the clear copy or from the sense); [?... n] is n words that do not read. A word joined by underscores (deuda_publica) is one code word of the private code, sent after the clear word APARTE; its value is taken from the clear draft. -->
+
+⟦[?ciudadano] [?presidente] encargame transmitir [?usted] lo [?siguiente]⟧ COMILLAS CON REFERENCIA SUYO AYER ⟦[?relativo]⟧ APARTE ⟦deudas_ferrocarriles_nacionales⟧ MANIFIESTALE ⟦[?ejecutivo] esta resuelto poner en juego cuantos recursos [?seanle] [?dables]⟧ PARA AYUDAR ⟦programa [?reorganizacion]⟧ GENERAL ⟦empresa y reajuste [?de] [?personal]⟧ STOP EN CUANTO ⟦politica [?construccion] caminos⟧ COMO YA LO SABE USTED TAMBIEN ⟦[?gobierno] se⟧ PROPONE QUE LOS ⟦[?nuevos] [?construyanse] [?sirvan] [?de] cooperacion [?y] beneficio a los [?ferrocarriles] [?y] [?no] [?de] [?competencia] a estos⟧ STOP AFECTUOSAMENTE ⟦p ortiz rubio⟧ COMILLAS PODEX PODEX SALUDOLO SUBSECRETARIO HACIENDA MANCERA

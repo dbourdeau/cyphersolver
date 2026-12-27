@@ -1,6 +1,6 @@
 # kopp1921no313: Viktor Kopp to Georgy Chicherin, Berlin to Moscow, 29 April 1921: SWET Radiogram Nr 313 relaying Chernyak's report to Kobetsky on a comrade travelling to Moscow on a Luxembourg passport and courier envelope, and notice to Narkompros Sternberg on Comrade Umansky's arrival (CAW-WBH I.301.8.660/4 pp. 46-47, catalogue 9079)
 
-Status: read in part (strict cipher-word share `43 / 47 = 91.49%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 21-column SWET Order `076`; `204 / 210 = 97.1%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `43 / 47 = 91.49%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 21-column SWET Order `076`; `204 / 210 = 97.1%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

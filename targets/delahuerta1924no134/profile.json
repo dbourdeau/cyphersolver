@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "target": "delahuerta1924no134",
+  "title": "Adolfo de la Huerta to Gen. Nabor A. Ojeda, radio cipher message no. 134, Frontera, 22 February 1924 (Catalogue 11463)",
+  "documents": [
+    {
+      "id": "11463",
+      "read": "read in part",
+      "date": "1924-02-22",
+      "year": 1924,
+      "shelfmark": "FAPECFT, Archivo Plutarco Elías Calles, El Colegio de México, MX CM_CFCE_0020_0810, PDF p. 28",
+      "country": "Mexico",
+      "route": "Adolfo de la Huerta (Frontera, Tabasco) → Gen. Nabor A. Ojeda (Tuxtepec, Oaxaca, via radio Oaxaca)",
+      "places": {
+        "from": "Frontera, Tabasco",
+        "to": "Tuxtepec, Oaxaca"
+      },
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear routing header ('núm 134... A 101. Stop.') and closing ('Saludolo afectte. El Jefe Sup de la Rev. Adolfo de la Huerta.') appear on the typed Torreón intercept; no decipherment on the sheet."
+      },
+      "length": {
+        "tokens": 100,
+        "distinct": 36,
+        "unit": "code groups",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://repositorio.colmex.mx/downloads/qv33s157g?locale=es#page=28",
+        "image_quality": "good",
+        "notes": "Transcribed at 400 DPI from MX CM_CFCE_0020_0810 PDF p. 28; all 100 typed two-digit groups are legible."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "3x10 homophonic coordinate table (indicator A 101) pairing row prefixes {3,9} for A-J, {1,8} for K-T, and {2,7} for U-Z with a shared 10-digit column permutation (3,0,9,7,2,5,1,4,8,6).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 36,
+    "key_order": "partly alphabetical",
+    "word_division": "none",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Checked docs/solve/11463.html, GitHub issues/PRs, and MX CM_CFCE_0020_0810 pp. 27-29 (PRIOR_ART.md)."
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed cryptanalysis; AI agent transcribed the Colmex PDF p. 28 at 400 DPI, discovered the {3,9}/{1,8}/{2,7} row-pairing and 10-column permutation via Spanish 4-gram SA, and verified replay and 5,000-trial controls.",
+    "models": [
+      "Gemini"
+    ],
+    "tools": [
+      "C# Spanish 4-gram simulated annealing solver",
+      "docs/_replay.py",
+      "targets/delahuerta1924no134/control.py"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Transcribed all 100 typed two-digit groups on MX CM_CFCE_0020_0810 PDF p. 28 at 400 DPI.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "solver",
+      "technique": [
+        "frequency analysis",
+        "language-model scoring",
+        "simulated annealing"
+      ],
+      "what": "Identified row-prefix homophone pairing {3,9}, {1,8}, {2,7} (IC jump 0.0333 -> 0.0675) and recovered the exact 3x10 coordinate table with shared 10-digit column order [3,0,9,7,2,5,1,4,8,6] (score -10.97908 nats/4g).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "reading",
+      "what": "Mechanically decoded 98/100 tokens to Spanish military order ('es[47] hagan movimiento sobre Santa [?Exico] con todos los c[oo->o]ntingentes con qu[22->e] cuenta la expresada plaza de Santa Lucrecia', 15/19 sure words).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "5,000-trial non-circular Spanish 4-gram control (control.py): z = +12.89 vs random 10-column permutations of the 3x10 table (0/5000 ties) and z = +21.83 vs random 22-symbol bijections (0/5000 ties).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "first_break": true,
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Recovered the 3x10 homophonic coordinate table ({3,9}/{1,8}/{2,7} x column order [3,0,9,7,2,5,1,4,8,6]) directly from the 100-token ciphertext.",
+    "key_file": "key.json",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.7895,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "Strict reading.md audit: 15 of 19 cipher words sure (78.95%); 98 of 100 cipher tokens decoded mechanically.",
+    "verification": [
+      "key confirms",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "model": "Spanish 4-gram LM (lang/lexicons/es.json.gz)",
+      "file": "decryption.txt",
+      "tokens": 98,
+      "types": 34,
+      "tokens_per_type": 2.882,
+      "score": -10.97908,
+      "nulls": {
+        "random_3x10_col_perm": {
+          "n": 5000,
+          "mean": -16.704628,
+          "sd": 0.444306,
+          "max": -13.805783,
+          "z": 12.89,
+          "p": 0.0002
+        },
+        "random_bijection": {
+          "n": 5000,
+          "mean": -16.93868,
+          "sd": 0.272954,
+          "max": -14.629756,
+          "z": 21.83,
+          "p": 0.0002
+        }
+      },
+      "verdict": "pass",
+      "notes": "Strict non-circular 5,000-trial controls using only lang/lexicons/es.json.gz (0/5000 ties in both null distributions)."
+    },
+    "key_evidence": "All 10 letters A-J (row 3/9) and 10 letters K-T (row 1/8) plus U,V,X,Z (row 2/7) obey one shared 10-digit column permutation [3,0,9,7,2,5,1,4,8,6], yielding continuous Spanish naming Santa Lucrecia (key Isthmus rail hub in the Feb 1924 de la Huerta rebellion); 5,000-trial control z = +12.89 (0/5000).",
+    "provenance": "contributed",
+    "gaps": [
+      {
+        "item": "Four holes: opening slip 47 (es[47]), toponym EXICO (Santa [?Exico]), doubled 82 (coontingentes), and row-2 slip 22 (qu[22->e])",
+        "blocker": "needs-physical-access",
+        "detail": "All 100 digits are crisp on the Torreón radio intercept copy; resolving whether EXICO and 47 are radio garbles requires the outgoing Frontera draft or Colmex key files 0020_1061-0020_1067."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "11463",
+        "label": "Catalogue 11463 · 1924-02-22 · Adolfo de la Huerta (Frontera, Tabasco) → Gen. Nabor A. Ojeda (Tuxtepec, Oaxaca)",
+        "state": "read in part",
+        "reading_review": {"grade": "B", "by": "PR review of #3880 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "A coherent Spanish order: move on a place with all the forces that the garrison of Santa Lucrecia has. 15 of 19 cipher words come whole from the key; que and contingentes are each one group off and are marked. The place after Santa (EXICO) and the first word are not solved. The 100 groups were compared with the scan (PDF p. 28) and agree."},
+        "clear_markup": ">",
+        "language": "es",
+        "transcription": [
+          "page028.txt",
+          "ciphertext.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "summary": "Adolfo de la Huerta orders Gen. Nabor A. Ojeda to move upon Santa [?Exico] with all contingents available to the aforementioned garrison of Santa Lucrecia.",
+        "cipher_words": 19,
+        "holes": 4,
+        "read_share": 0.789474,
+        "note": "15 of 19 cipher words sure; 98 of 100 tokens decoded mechanically by the unedited 3x10 table."
+      }
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-25",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini)."
+      }
+    ]
+  }
+}

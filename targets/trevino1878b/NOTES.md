@@ -38,7 +38,7 @@ added afterwards. No code book was seen.
 sendings (203 113). The Ministry's own cipher order to him of 25 May (p. 56) speaks of Garza Ayala raising men at Laredo, Texas. 213 itself does not occur, so *Garza* stays in brackets.
 
 **Same word list as Patiño's code?** Eight words occur in both this key and [patino1878](../patino1878/NOTES.md). The difference between the two numbers depends only on the first letter:
-*con*, *contar* +100; *gente* +105; *hacer*, *hombre* +95; *que*, *quien* +115; *rumbo* +115. The three pairs with the same first letter agree exactly. The verb endings 15, 27 and
+*con*, *contar* +100; *gente* +105; *hacer*, *hombre* +95; *que*, *quien* +115; *rumbo* +115. (Confirmed 26 Dec 2026, issue #4237: seven correspondents used one list; whole table in [ogazon1877](../ogazon1877/NOTES.md).) The three pairs with the same first letter agree exactly. The verb endings 15, 27 and
 85 are also the same; the gerund is not (86 here, 81 there). This points to one word list, numbered twice. It was noticed after the key was made and is not a preregistered test. The syllables differ (alphabetical there,
 reversed here). No value of `patino1878` is changed: for the five first letters with a known difference, none of its open numbers
 falls on a word known here.
@@ -89,7 +89,7 @@ because the open words are spread over many sentences.
 Three telegrams of exp. XI/481.4/9920 (catalogue 11484), compared with the scan in the review of the issue (24 Dec 2026, an AI agent). Decoded in part, not read.
 
 - **PDF p. 42**, Doroteo López, 11 June 1878: *Con anterioridad 369. 15cs 7870. 999. 99. 4545. 5803. 13. 2508. 99 = Sírvase U. 4852. 154. 75. 155. 982. para que 5151. 43cs. 89. 101. 155. 261. 110. en concepto que 2549. 203. 75. 251. 5281. 85cs. en Tepic*. The syllables of [key.tsv](key.tsv) fit without a change: 203 75 251 *ha sido*, 101 155 261 110 *Palacios*. They give 12 of 25 numbers; every word number is open. By its place 5281, with the participle ending 85cs, should be a verb in *re-*.
-- **PDF p. 36**, Luis Mier y Terán, 26 May 1878: *Recibido su telégrama en cifras 5870. 27cs. 1586. 93. 257. 124. 251. 147 (or 177). 182. 252*. Only 257 *cu*, 251 *do*, 252 *di* are known: 3 of 9.
+- **PDF p. 36**, Luis Mier y Terán, 26 May 1878: *Recibido su telégrama en cifras 5870. 27cs. 1586. 93. 257. 124. 251. 147 (or 177). 182. 252*. Correction of 26 Dec 2026 (issue #4237): the syllables of Treviño's numbering do not apply; in Mier y Terán's own numbering 93 257 124 251 177 182 252 is *extrictamente* ([ogazon1877](../ogazon1877/NOTES.md)).
 - **PDF p. 39**, J. Alonso Flores, 29 May 1878. Its decipherment of the time is on p. 38: *He redoblado la vigilancia y tomado providencias para evitar cualquiera trastorno aunque no temo pronunciamiento arriba. No hay novedad.* It gives 5172 redoblar, 6563 vigilancia, 6160 tomar, 4930 providencia, 4410 para, 2508 evitar, 1551 cualquiera, 6271 trastorno, 6038 temer. Five of these stand a few places too low for the word list here (4410 *para* before 4422 *pagar*, 4930 *providencia* before 4934 *proporcionar*, 5172 before 5200 *recurso*, 2508 before 2513 *esta*, 1551 before 1554 *coronel*), so Flores may have used another setting of the list. The values are not in key.tsv.
 
 ## Remaining gaps

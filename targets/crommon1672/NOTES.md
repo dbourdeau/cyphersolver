@@ -54,16 +54,20 @@ The reading keeps the spelling of the key; word division is ours (the cipher has
 The clear words at the edges of the passages differ slightly between them and are not counted.
 
 ## Remaining gaps
-- [o]f (P2) and r[e]nfort (P6), slips in the cipher - blocker: nothing outside can change what was written; the clear copy shows what was meant.
+- [o]f (P2) and r[e]nfort (P6), slips in the cipher - blocker: no-key-material; nothing outside can change what was written; the clear copy shows what was meant.
 
 ## Escalation
 - [x] siblings: the 64 register pages that name Crommon (58 in inv. 11670, 6 in 11671), in the archive's machine-read text (21 Dec 2026): no other passage in cipher; searches for each code number find them nowhere else.
+- [x] clear-pages: the register's clear copy of the Maastricht letter (scans 0549-0550) was found.
+- [x] known-keys: the four letters of Amerongen in the same letter rule (`../amerongen1672`) have another word list (*van* 750 there, 573 here), so they give no code word of this letter.
 - [x] print: none found.
+- [x] key-rebuild: six code words from the clear copy.
+- [x] retry: every word was compared with the clear copy; the two slips stay.
 - [x] check: `docs/_validate.py` (22 Dec 2026, letters of the key only, 114 types for 225 tokens): underdetermined. The key beats every random key (z 8.4), but a free key fitted to shuffled text scores higher, so on this short text the letter model alone does not decide; the evidence is the register's clear copy.
 - [x] check: the clear copy's lines that cover the passages were read on the archive's full image (scan 0549 right).
 
-## The same rule in another letter
-Amerongen to the Prince of Orange, 13 October 1672 (inv. 8564, scan 0226): the rule reads its 19 letter words unchanged, against the draft in clear on the facing scan. 20 new word codes. See `addition_2026-12-23/NOTES.md` (Brice Dudout, 23 Dec 2026).
+## The same rule in other letters
+Four letters of Amerongen to the Prince of Orange, October 1672 to February 1673 (inv. 8564), use this letter rule with another word list. They stood here as additions until 27 December 2026 and are now in `targets/amerongen1672`: Brice Dudout found the letter of 13 October 1672, Andrew Beling transcribed the three others. The rule, unchanged, gives 19 of 19 and 161 of 168 of their words spelt in letters whole.
 
 ## Provenance and licence
 Images: Nationaal Archief, The Hague, open viewing, not included. Machine-read text of the clear copy: the archive's handwriting-recognition transcription, as published at openarchieven.nl. The register pages behind the letter model are the same archive's transcriptions; `settings_test/` holds their page numbers, checksums and 4-letter counts, not their text, and a script that rebuilds the counts. Reading, key and notes: Andrew Beling (ajbeling), with AI agents.

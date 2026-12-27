@@ -52,7 +52,7 @@ Little by itself, because the text is so short. `docs/_validate.py` returns "too
 ## Transcription doubts
 
 - NAB? (f198 l. 17, after 37 32 18) - read: a blot, blind "TB?" (e); now NAB (n); checked: image, decode; the blot fills a triangular shape under a bar, which fits the sheet's sign for n as well as its sign for e. "un en Provence" matches "un en Daulfiné" later in the line. Probable. Tomokiyo also has n.
-- xxvi? (f198 end of l. 16) - read: blind "xx 61"; now xxvi (Roy); checked: image, decode; the second-last sign has an open bowl, unlike the closed 6 of the 46 just before it, and the sheet writes v in a 6-like form. Against: the letter leaves a gap after xx, and the v in xvii of f. 196 has a different form. "au Duc de Mantoue soldatz" gives no sentence with what follows. Probable, from shape and context together.
+- xxvi? (f198 end of l. 16) - read: blind "xx 61"; now xxvi (Roy); checked: image, decode; the sheet writes v in a 6-like form. (By issue #3824 the open bowl proves nothing, because the sixes of 16, 26 and 36 are as open; that issue sees the curled v of the sheet in the xvii of f. 196 as well.) Against: the letter leaves a gap after xx, and the v in xvii of f. 196 has a different form. "au Duc de Mantoue soldatz" gives no sentence with what follows. Probable, from shape and context together.
 - 35 (f198 l. 18, "leur") - read: 35; checked: image, decode; the same 5 as in 35 of l. 16. Sure.
 - regimen (f198 l. 16) - read: 35 18 22 26 30 18 32 16; checked: image, decode; there is no sign for t between 32 and 16, so the writer left it out.
 - Nevers (f198 l. 20, clear) - read: Nevers; checked: image; the capital is unusual, the other letters are clear. Probable.

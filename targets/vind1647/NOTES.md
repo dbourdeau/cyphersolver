@@ -283,3 +283,22 @@ By Claude Opus 5.6 (AI agent) for Brice Dudout. No person has checked the two ch
 - **The count stays 67 of 74.** Both words were holes and remain holes; "broder" and "alle" are what the sense wants, not what is written.
   The two signs that had been changed to q and k after the solve, on the sense alone, are withdrawn.
 - `validation.tsv` follows the two signs, but `docs/_validate.py` was not run again: the score in `profile.json` was measured with q and k.
+
+## Earlier reading: Cabinet Noir (found 26 Dec 2026)
+
+Descifrado's Cabinet Noir (https://github.com/el-descifrador/cabinet-noir, folder `vind-1647`, result no. 82; CC BY 4.0) read
+this letter first. It came out in version 1.2.0 of 1 October 2026 (Zenodo 10.5281/zenodo.23088750, by the project's own
+changelog, CITATION.cff, its commit of 1 October and the Zenodo record made that day). The reading here was made on
+26 November 2026 and posted on 28 November 2026. It is an independent second reading: the folder's working files of November and
+December 2026 do not cite Cabinet Noir, and we first opened it on 26 December 2026.
+
+How the two compare (checked on 26 Dec 2026 against their `cle/cle_vind1647.tsv` and `dechiffrement.txt`):
+- **Key.** The same twelve reciprocal pairs (a-x, b-y, c-z, d-h, e-p, f-o, g-n, i-m, k-l, q-r, t-u, s-w). Their table gives
+  y and w only one way, as neither partner occurs in the cipher.
+- **Reading.** The same text in substance ("Kiere broder, ieg fick dit breff fra min moder udi afften først ..."). Their
+  verifier counts 64 of 76 words (strict 58 of 74); our count is in this folder. They also read in part the Danish note on
+  the back (image 127), which this folder does not cover.
+
+Profile: the earlier reading is credited as `prior solution` (descifrado), `conditions.prior_solution` now says `online`,
+found after the reading, and our credit is `solution` rather than `new cipher with solution`, because the letter was found and
+deciphered before us.

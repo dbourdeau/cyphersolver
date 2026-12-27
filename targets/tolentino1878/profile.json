@@ -1,0 +1,194 @@
+{
+ "schema_version": 1,
+ "target": "tolentino1878",
+ "title": "Francisco Tolentino, Guadalajara, to the Minister of War, 6 December 1878, passages in a two-digit letter cipher",
+ "documents": [
+  {
+   "id": "12075 p. 152",
+   "read": "not read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/12075, PDF p. 151-152",
+   "date": "1878-12-06",
+   "year": 1878,
+   "country": "Mexico",
+   "route": "Guadalajara -> Mexico City",
+   "places": {
+    "from": "Guadalajara",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy seen.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 75,
+    "distinct": 38,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12075.pdf#page=152",
+    "image_quality": "good",
+    "notes": "Copied once from the image by the contributor's agent. In the review an AI agent compared the numbers with the page: no difference. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-digit numbers for letters. The tens figure picks one of three rows (1, 2, 3 = a to i; 5, 7, 8 = l to r; 4, 6, 9 = s to x), the units figure the letter in the row; three numbers for each letter.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 38,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The Ministry deciphered it in 1878; no decipherment was seen in the file. Nothing in the repository. The printed Archivo del General Porfirio Díaz and DECODE were not searched.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "tox5tox5 directed the work; Claude Opus 5.6 found the telegrams, copied and read them. No person has checked the images or the texts.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "what": "Contributor: two telegrams of Tolentino in the same file set under their clear copies (12075 pp. 135/138, 140/142).",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "what": "Contributor: applied to the telegram of 6 December; about a tenth of the numbers taken from the words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Review: the values fall in a table of three rows by the tens figure, one units figure for each letter. The six values taken from the words (89, 37, 30, 65, 69, 68) all fall in their place. Three slips counted as holes. No other key in the repository fits.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Two other telegrams of Tolentino in the same file, with clear copies of the time.",
+  "key_file": "key.tsv",
+  "key_evidence": "39 values from two telegrams with clear copies; the six others agree with the order of the table.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "too short",
+   "notes": "75 numbers; the key comes from other texts and its table order holds without exception."
+  },
+  "fraction_read": 0.769,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 10 of 13 cipher words.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tox5tox5",
+    "role": "new cipher",
+    "date": "2026-12-26",
+    "note": "The telegram, the key from the clear copies, and the reading. With Claude; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4350"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2026-12-26",
+    "note": "The telegram, the key from the clear copies, and the reading. With Claude; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4350"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies on 12075 pp. 138 and 142.",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12075.pdf#page=135"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "12075 p. 152",
+    "label": "6 December 1878: Colima, Tepic and Jalisco",
+    "state": "decoded, not read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "Tolentino asks the Minister to watch what may come of the affair of Colima and Tepic and of the state of Jalisco: a forceful decision is needed.",
+    "cipher_words": 13,
+    "holes": 3,
+    "read_share": 0.769,
+    "note": "10 of 13 cipher words straight from the key. Colima, situacion and violenta have one wrong number each and count as holes; the sense is not in doubt.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4350 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read in Spanish: connected text, clear and cipher together. 10 of 13 cipher words from the key; the three others differ from the word by one number each and are marked. \"decoded, not read\" by the strict count (three holes; the floor allows two). Compared with the scan. No person has checked it."
+    }
+   }
+  ],
+  "notes": "All 13 words are identified; three rest on correcting one number each.",
+  "gaps": [
+   {
+    "item": "Colima, situacion, violenta",
+    "blocker": "needs-physical-access",
+    "detail": "One wrong number in each, plain on the sheet: 84, 84, 86. Only the draft kept at Guadalajara could show whether they are slips of the sender or of the telegraph."
+   }
+  ]
+ }
+}

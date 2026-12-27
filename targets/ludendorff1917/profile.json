@@ -1,0 +1,184 @@
+{
+ "schema_version": 1,
+ "target": "ludendorff1917",
+ "title": "Chef des Admiralstabs to Ludendorff, 17 December 1917: Verkehrsbuch with a transposition inside the group, decoded in part",
+ "documents": [
+  {
+   "id": "t1",
+   "read": "not read",
+   "shelfmark": "NARA RG 242, T1022, roll 948, frames 787-789",
+   "date": "17 December 1917",
+   "year": 1917,
+   "country": "Germany",
+   "route": "Chef des Admiralstabs -> Ludendorff",
+   "places": {
+    "from": "Berlin",
+    "to": "Großes Hauptquartier"
+   },
+   "language": "German",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 95,
+    "distinct": 77,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catalog.archives.gov/id/336699062?objectPage=787",
+    "image_quality": "good",
+    "notes": "Our transcription of 22 December 2026 with a second reader; the contributor's own copy is the same."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "transposition"
+  ],
+  "summary": "Verkehrsbuch, five-figure groups; the last two figures of each number are put in front.",
+  "symbol_kind": "digits",
+  "word_division": "kept",
+  "distinct_symbols": 77,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No reading found in the vetting of 22 December 2026.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published key"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Gustav Fagerlind directed the work. No person has checked the words.",
+  "tools": [
+   "alphabetical interpolation between known code numbers"
+  ],
+  "models": [
+   "Claude, run by Gustav Fagerlind"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "By Gustav Fagerlind with Claude: the middle figure is always 1-6, so the last two figures of the VB number stand in front. Kanal and Ostende confirm it.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Words from the clear German around the groups, limited by the alphabet between known entries: 59 with some support, 26 uncertain, 10 none.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers' review: rule and alphabetical order hold for all 95 rows; the groups agree with our transcription.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The change inside the groups was found from the numbers. The words come from the clear German around them and the alphabet between published values.",
+  "contribution": [
+   "key recovered"
+  ],
+  "fraction_read": 0.621,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "59 of 95 groups with a word of grade K or B. This is not a share of proved words.",
+  "verification": [
+   "none"
+  ],
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "not applicable",
+   "notes": "Not run. The alphabetical order was used to choose the words and cannot test them."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "fagerlind",
+    "role": "solution",
+    "note": "Transposition, proposed words and texts, with Claude; CC BY 4.0.",
+    "date": "2026-12-23",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3343"
+   },
+   {
+    "who": "lasry",
+    "role": "key or decipherment used",
+    "note": "Values of the Verkehrsbuch and the description of Code IIa, WWI Cipher Repository.",
+    "date": "2026-12-23"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "36 of 95 groups",
+    "blocker": "workable",
+    "detail": "26 uncertain, 10 without a word; more VB values are needed"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "t1",
+    "label": "Telegram, 17 December 1917",
+    "transcription": "transcription.txt",
+    "decryption": "texts/decryption.txt",
+    "reading": "texts/reading.md",
+    "translation": "texts/translation.md",
+    "language": "de",
+    "state": "decoded, not read",
+    "read_share": 0.621,
+    "cipher_words": 95,
+    "holes": 36,
+    "floor_used": false,
+    "summary": "The naval staff on a base in Flanders after the war; most words are proposals from context and alphabet."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "Catalogue 12036 stays open. No page."
+ }
+}

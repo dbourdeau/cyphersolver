@@ -303,3 +303,25 @@ and the comments of 2 and 3 Dec 2026 on the PR asked for five changes that the a
 Left to the author, as asked on the PR: regenerate `rows_R849*.tsv`, `decode_scan_checked.txt`, `word_audit.tsv`, `reading.md`
 and `key.tsv` with the closed rho under its own label (m, grade B), one label for Gamma (value e/a), Brice's reading restored
 at the six places and the 18 undecided places marked doubtful.
+
+## Agreement of Andrew Sabo's whole reading with the key (issue #4201, 27 Dec 2026)
+
+The contributor's script (standard-library Python, in the issue; code MIT, tables CC BY 4.0) was run here and gives the figures of the post. The signs come from the transcribed rows, not from the scan.
+
+- Letters of the contributor's reading that have a value of the table: R8492 187 of 189, R8495 196 of 205, R8490 (four words) 23 of 24.
+- R8495 with only the values known from the other letters: 184 of 205 (0.898); the best of 2,000 shuffled tables 0.346. For the words not in Dudout's reading: 130 of 149 (0.872) against 0.336.
+- The table allows two or more letters for twelve signs, and the words were chosen with the table in view. So the figures show that the key carries over from the other letters. They do not show that each word is right.
+
+## Proposals of 26 Dec 2026 (Andrew Sabo, with Claude, issue #4201), not counted
+
+From the transcribed rows only; nobody opened the images for this. We checked each against the rows and `prabal_addendum/key.tsv`.
+The values allow all of them, and no count or class changes until someone compares the signs on the scan (DECODE login).
+
+| place | signs | proposed | for and against |
+|---|---|---|---|
+| R8495 R09a, after "on Monday last" | `7 A h R A` | *shot* | A h R A = s-h-o-t. The 7 (= e) before it stays unexplained: "to be" would need more signs |
+| R8495 R11, last word | `L V 7 + n T` or `L V 7 I n T` | *preise* (praise) | uses the last sign as Γ = e, where *preist* needs a t. Against it: "to thee preise" has no "of" after it; *preist* is spelled `L V 7 X A A` in R8496 (C04c) |
+| R8492 E19b, after "entised" | `c A 8 R A` | *a Scot* | c = a is firm but rare (usually o). The clear goes on "whoo have", a plural |
+| R8492 E09b-c | `I A Q L I U N A` / `A Q V u I N G` | *Italians sarving* (serving) | with the word break one sign later, every sign is used; *starving* takes both A |
+| R8492 E18, last word | `M 7 + O` | *meid* (made) | needs + read as I; as written the row gives *mebd* |
+

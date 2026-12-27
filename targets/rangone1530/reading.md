@@ -14,51 +14,47 @@ B1 **il Fre[·]goso** (the fifth sign, `vt`, is a null)
 
 Clear: "li giorni passati con spada et cappa"
 
-B2-B5 **tolse fare la cosa de [? ·] en mai piu volse ruina[r] le cose ben disposte in casa, e hara il [u] da
-rovi[n]are, e ho una pratica di lei mi dispiacera.**
+B2-B5 **tolse fare la cosa de [?]en; mai piu olse; r[u]i[n]a le cose ben disposte in casa, e hara il [?] di
+roui[n]are; s'ho una pratica di lei mi dispiacera.**
 
 - "de [?]en": the sign `a` occurs once (Fregoso's Genoa enterprise, "la cosa de Gen[ova]", would give `a` = g, but
   the word is then cut short; "de ben" is as good).
-- "volse r[? ? ?]a": three signs (`c d 9`) that occur only here; "ruina", "dina[r]" and similar fit equally.
-- "il f[?] da rovi[n]are": the tailed sign `e` reads f in "oferte" (A); here "il f" makes no word; `rovi[n]are`
-  lacks the n.
+- "r[u]i[n]a": `c` and `9` occur only here and get u and n from this word; the sign between them is an ordinary theta (i).
+- "il [?] di roui[n]are": the sign after "il" (`c2`) is an open e crossed by a long stroke, a sign of its own; "di", not
+  "da" (`L`, not `I`); the n of "rouinare" is not enciphered.
+- "s'ho": the last sign of B4 is the small `p` (s), not a second `P` (e).
+- "di lei": her, or a polite "you".
 
 Translation (the sure part): "... will have seen his good will. Fregoso, in these past days, 'with sword and cloak',
-undertook to do the business of [?] ... never again wanted [?] the things well arranged in the house, and will have
-the [?] to ruin [?], and I have a negotiation about her [or: Your Excellency] which will displease me."
+undertook to do the business of [?]; he never wanted to again. He ruins the things well arranged in the house, and
+will have the [?] of ruining them; if I have a dealing with her (or: with you), it will displease me."
 
 ## A. BnF fr. 3070 f. 81r, Venice, 10 January 1530 (Clair. 331 f. 15 is a copy)
 
 Clear: "Io vi scrissi ultimamente Ill.mo S.re uno certo caso acaduto mi et non li dissi piu oltra per alhora;
 adesso lo diro piu brevemente che io potro. Mons.r"
 
-A1-A5a **'l fa instantia [? p] de ven[i]re al servicio loro, o[?] le mie ... malissimo satisfato di lui; ha
-mandato a dirlo al [s]ignore Cesare e farli grande oferte.**
+A1-A5a **'l fa instancia [? p] de ven[i]re al servicio loro [?]. L'è c[h]i è malissimo satisfato di lui; ha
+mandato a dirlo al [s]ignore Cesare [e] farli grande oferte.**
 
 Clear: "Vida V. Ex. che tratti sono questi"
 
-A5b-A6 **essendo seguito la [? ·] ison [?] uorano a tenderui.**
+A5b-A6 **esendo seguito la [?]ison puorano atenderui.**
 
 Clear: "Hora lassamo andare questi mei particulari; a qualche tempo faro cognoscer a V. Ex. che non mancaro al
 debito mio ..."
 
-- 30 Sept 2026: the cipher has no separate "a" after "instantia" (hex pi I | l k p phi J ob Th L J = "l fa instantia",
-  then `y S`). "[a m]e" is now printed as a conjecture, grade I: `y S` = "me" (S, a blotted star, occurs only here,
-  so "e" is contextual too), with the preposition taken as written once with the last "a" of "instantia"; the
-  clear sentence before the cipher ("uno certo caso acaduto mi") says the case concerns the writer. A2 "o[?] le
-  mie": q = o is sure; no single letter for `y` gives Italian there (m, b, n, e, a, i, v, g, d, s all tried by
-  hand), so the A2 place stays open.
-- "a [? ?] de venire": `y S` = "me" or "mi" reads naturally ("fa instantia a me de venire al servicio loro"), but
-  `y` then gives "o m le mie" in A2, which is not Italian; the annealer prefers `y` = b ("o b le mie"), which does
-  not read either. Both `y` places are counted unread.
+- "instancia": sign 10 of A1 is the dotted oval `O` (c). After it stand `y A`, that is [?] and p (perhaps "per"); `y`
+  stands both times at the end of a phrase and may be a stop. The older readings "[a m]e" and "me" are withdrawn.
+- "L'è c[h]i è" (there is one who is): sign 11 of A2 is two signs, the dotted oval `O` (c) and a filled oval `Q` that
+  occurs only here. The older "le mie" is withdrawn.
 - "ven[i]re": the sign `6` is h everywhere else ("ha mandato", "e hara", "ho una"); here it stands for i
   (encipherer's slip, or h/i share a sign).
 - "al [s]ignore": enciphered with ɸ (t) for ρ (s), probably a slip between the two long-tailed signs.
 - "Cesare e farli": θ (i) for "e".
-- "la [?]icon[?]uorano a tenderui": `xo` and ✳ occur once each here; ✳ is p in "mai piu" (B3), which gives
-  "la [?]icon puorano"; not read. "atenderui" = "attendervi".
+- "la [?]ison puorano atenderui": `xo` occurs once; no word was found. "atenderui" = "attendervi".
 
-Translation (the sure part): "My Lord, he urges [?] to come into their service ... is very ill satisfied with him;
+Translation (the sure part): "My Lord, he presses [?] to come into their service. There is one who is very ill satisfied with him;
 he has sent to tell it to Signor Cesare [Fregoso] and to make him great offers. See, Your Excellency, what
 treatment this is, it having followed [?] ..."
 
@@ -72,12 +68,11 @@ dismissed Rangone over his complaints about a reduced pension (condottieridivent
 
 ## Measure
 
-`python measure.py` (5 Oct 2026): 264 cipher signs; a sign is counted read only inside a corpus word. Unread: A1 2
-(y S), A2 1 (y), A6 12 ("?icon puorano"), B3 3 ("?en"), B4 1 ("f") = 19. A 134/149 = 89.9%, B 111/115 = 96.5%,
-overall 245/264 = 92.8%. B3 "r[c d 9]a" is now "ruina": d is the cursive theta (i), and ruina is the only corpus word
-of that shape; c = u and 9 = n are set by the word. The earlier 87.9% was a phrase-level hand count.
+`python measure.py` (25 Dec 2026): 265 cipher signs; a sign is counted read only inside a corpus word. Unread: A1 2
+(`y A`), A2 4 (`y`, "c[h]i"), A6 12 ("[?]ison puorano"), B3 3 ("[?]en"), B4 1 (`c2`) = 22. A 132/150 = 88.0%, B 111/115 =
+96.5%, overall 243/265 = 91.7%. By cipher words: A 27 of 36, B 28 of 32.
 
-29 Nov 2026, blind shape check by a human (Brice Dudout, plate rangone1530-2911, 3/3 controls; NOTES.md): the A1
-blotted star is the ✳ p, so "[a m]e" falls and A1 prints "[? p] de" (no word); the A6 straight X is N (s), "la
-[?]ison[?]uorano" (no word); the B4 sign after ξ is the c of "ruina" (u), "il [u] da" (no word). `y` and `xo` are
-signs of their own. Unread signs unchanged: 19, 245/264 = 92.8%.
+History: 245 of 264 (92.8%) until 25 Dec 2026, when a check of every sign on the scans (Jacob Houtrouw, with Claude, issue
+#3866) corrected nine places. A blind shape check by a human (Brice Dudout, 29 Nov 2026; NOTES.md) had fixed three
+others: the A1 star is `A` (p), the straight X of A6 is `N` (s), and the B4 sign after xi is not the f of "oferte". It
+took that last sign for the c of "ruina"; at full size it is a sign of its own.

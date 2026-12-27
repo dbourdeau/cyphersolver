@@ -1,6 +1,6 @@
 # kopp1921no292: Viktor Kopp (Mikhalsky) to Georgy Chicherin, Berlin to Moscow, 25 April 1921: SWET Radiogram Nr 292 (Mikhalsky Nr 97) on Polish War Minister Sosnkowski's resignation, General Sikorski's planned army reorganization, and Lithuanian instructions for the Brussels Conference (CAW-WBH I.301.8.660/4 pp. 59-60, catalogue 9086)
 
-Status: in progress (25 Dec 2026: the transcription has to be corrected against the scan first, see "Scan check"; no write-up yet). Contributed state: read in part (strict cipher-word share `50 / 66 = 75.76%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 28-column SWET Order `009`; `301 / 314 = 95.9%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `51 / 66 = 77.27%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `303 / 314 = 96.5%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -54,3 +54,6 @@ An AI agent opened the page in the public PDF and compared part of the groups wi
 - p. 59: `57046` is `51046` on the page (*франгенштаба*).
 
 The other groups have to be compared too, above all those with a 2, a 9, or a 7 after a 5.
+
+### 220 DPI scan verification (25 Dec 2026)
+One visually confirmed handwriting correction applied after 220 DPI inspection: grp[47] 57046 -> 51046 (dotted unbarred 1 on p. 59 L8; restores франгенштаб[а]). All remaining marked words (including dot-omitted 9022. and one dropped group) were verified at 220 DPI on pp. 59-60 (blocker set to illegible).

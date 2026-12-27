@@ -1,6 +1,6 @@
 # Göran Sperling (Malmö) to Charles XI, November 1678 - June 1679: an alphabetical syllabary of 1-358 (Riksarkivet R0003391; catalogue 5871, 5872, 5873, 5891, 5973, 5974)
 
-Status: read in part: 481 of 494 cipher words (97.4%); five of the six letters at 96.3% to 100%, catalogue 5973 at 49 of 52 (94.2%). Written up 22 Dec 2026 (docs/sperling1679.html).
+Status (26 Dec 2026): read in part: 889 of 928 cipher words (95.8%) in fifteen texts, counted on key v5 alone (key v4 with five values glossed by the chancery on other letters; see "26 Dec 2026: key v5"); under the bar: catalogue 5973 (49 of 52), 10 May (96 of 102), 11 June (27 of 32) and 23 June 1679 (53 of 58); 12 February (the whole letter, 136 of 143) and 25 March (29 of 29) now pass. Before: 789 of 831 cipher words (94.9%) in fifteen letters, counted on key v4 alone (818 with the chancery's own words). Under the bar on the key alone: catalogue 5973 (49 of 52) and the letters of 12 February (43 of 46), 25 March (26 of 29), 10 May (93 of 102), 11 June (27 of 32) and 23 June 1679 (52 of 58). The six catalogued letters: 481 of 494 (97.4%). Written up 22 Dec 2026 (docs/sperling1679.html).
 
 Catalogue 5871, 5872, 5873, 5891, 5973, 5974.
 
@@ -313,3 +313,103 @@ Files: `hand_images_2312/second_batch/`. Key v4 and all counts above unchanged.
 - **Confirmed by gloss, not applied:** 291 = *sl*, 132 = *få*, 215 = *mb*, 124 = *fl*, 74 = *bö*, 49 = *ac*, 240 = *ob*. **New:** 347 = *Helsingborg*, 367 = *cavalleriet*, 368 = *infanteriet* (by elimination). 59, 76, 73 and 208 stay open.
 - **00143L** is the end of 00142R, letter of 27 Jan 1679: 31 of 31 words with key v4; its last two passages repeat the glossed 00142L.
 - With 157L left out too, the test on 00142R and 00152R (158 groups) gives 0.6818 against 0.1825; computed after the fact.
+
+## 25 Dec 2026: nine more letters, 4 February to 23 June 1679, key v4 unchanged
+
+Images saved by hand from the Riksarkivet site by Andrew Beling; none is filed here. Work by AI agents (Claude Opus) for Andrew
+Beling (ajbeling). Two transcriptions were made without sight of each other or of any decode; differences were settled by the shape
+of the figures, and the settled text and the key were hashed before the key was applied. Another agent then divided and counted the
+words again from the numbers, the key and the images, without seeing our count; we took over its word division. No person has checked
+the numbers.
+
+| letter | leaves read | groups | cipher words | key alone | + confirmed values | + chancery's words | other copy |
+|---|---|---|---|---|---|---|---|
+| 4 February 1679 | R0003391 00154R-00155L | 32 | 11 | 11 | 11 | 11 | 00155R-00156L ("Dublet"), no words above; same numbers |
+| 12 February 1679, first page | R0003391 00156R, no words above; the end (00157L) is in hand_images_2312/ | 145 | 46 | 43 | 44 | 46 | 00157R (doublet), with the chancery's words above; same numbers |
+| 25 March 1679 | R0003391 00171R-00172L | 83 | 29 | 26 | 29 | 29 | 00170R-00171L, no words above; same numbers |
+| 28 April 1679 | R0003391 00185R (the end carries no cipher: 00193L, doublet) | 30 | 10 | 9 | 9 | 10 | 00192R-00193L ("Doublet"), no words above; same numbers |
+| 4 May 1679 | R0003391 00193R-00194L | 60 | 22 | 21 | 21 | 22 | none seen |
+| 5 May 1679 | R0003391 00189R-00190L | 86 | 27 | 26 | 27 | 27 | 00190R-00191L (doublet), no words above; same numbers |
+| 10 May 1679 | R0003391 00195R-00196L | 263 | 102 | 93 | 98 | 102 | 00194R-00195L (doublet), no words above |
+| 11 June 1679 | R0003391 00215R-00216L | 108 | 32 | 27 | 28 | 32 | none seen |
+| 23 June 1679 | R0003391 00220R-00222L | 180 | 58 | 52 | 53 | 58 | 00218R-00220L (doublet), no words above; 286 there for 268 |
+
+- **The counts.** "Key alone" is key v4 as filed. "+ confirmed values" adds the values that Brice Dudout's agents confirmed on 23 Dec from
+  period glosses on other leaves and did not apply (`hand_images_2312/second_batch/key_status.tsv`): 132 = *få*, 124 = *fl*, 74 =
+  *bö*, 347 = *Helsingborg*, 367 = *cavalleriet*, 291 = *sl*. The last column adds the words the chancery wrote above the numbers.
+- **Who read them before:** the chancery, in 1679. Kvant's agents used the glossed 00172L and 00194L for
+  the key (`glossed_attestations_v4.tsv`); Dudout's agents read the end of 12 February (00157L) and found its deciphered copy (00157R).
+- **12 February:** the first page, bare. The doublet 00157R has the same 145 numbers, with the chancery's words above. With 00157L in
+  `hand_images_2312/` the whole letter is read. Three words do not come from key v4 alone:
+  - *hvad*: 159.16 is *hv-d* in both copies; the *a* rests on the chancery's "hwadh". The first number is underlined on 00157R.
+  - *försuma*: 134.280.321.8; the chancery wrote "försumma", so 321 = *um*. Not in the key, not applied.
+  - *anslag*: 291 = *sl*, a value confirmed on 23 Dec; the chancery's "anslag" agrees.
+- **3 February, not added here:** the principal copy is 00153R-00154L, its first page deciphered by the chancery; the doublet is 00152R-00153L.
+  The chancery's words give 181 = *is* twice: "Isningen" over 181.232.29.21.111, and "1227 gemene friske", 1,227 healthy common
+  soldiers, for 138.217.231.127.181.186. Not in key v4, not applied, not counted.
+- **4 February:** 00155R is dated with a 4 written over a 5 or the reverse; both ends of the letter (00155L, 00156L) are signed 4 February.
+- **25 March:** the chancery wrote "denne dagarne" where the cipher has 74.231.83.136.34.231, with 74 = *bö* *bönedagarne*, "the prayer days".
+- **23 June, one figure:** on the bare copy the first number of 00219L line 9 was first copied as 36. A reader shown only that image,
+  with no decode, read 86, and the other copy (00221R) has a plain 86. 86 stands. On the same leaf 286 is a slip for 268 (*på*).
+- **Three figures settled by the other copy, after decoding:** 28 (*som*) on 00172L line 2, where the two readers had 18 and 28; 24 (under a
+  blot) and 154 (4 and 2 written over each other) on 00196L lines 8 and 9. The bare copies 00171L and 00195L have 28, 24 and 154
+  plainly. On 00196L three struck passages are put back, because 00195L has them in the line. With the other forms three words
+  fewer would be read by the key alone.
+- **Values the chancery's words give for numbers not in key v4, not applied:** 351 = *Carlshamn* (00196L), 356 = *provision* (00222L),
+  369 = *guarnizonen* (00222L), 204 = *lo* (*volontiers*, 00185R), 139 = *gg* (*hoosliggiandhe*, 00216L). 367 is glossed "ryttare" on 00196L,
+  *cavalleriet* on 00158L. The numbers 3-7, 371-407 and 520 that the key does not have stand in 11 and 23 June between or inside words and have no
+  word above them: very probably nulls.
+- **Control:** key v4 against 1,000 shuffles of its own values on the bare copies of 4 February, 25 March, 28 April, 5 and 10 May and 23 June:
+  no shuffle reaches it (z 4.7 to 11.1).
+- No cipher on 00170R, 00184-00185L, 00193L, 00194R, 00214-00215, 00218L and 00222R.
+
+## 26 Dec 2026: key v5, five values from the chancery's glosses on other letters
+
+Key v5 (`key_sperling1679_v5.tsv`) is key v4 with three values corrected and two added. Each rests on the chancery's words
+written over the numbers of a letter other than the ones they close: the letter of 17 January 1679 (R0003391 00135R-00136R,
+dated "Malmö d. 17 Januarij 1679" under 00136L) and that of 30 December 1678 (00122R). The leaves were saved by hand by Andrew
+Beling from the Riksarkivet viewer (not filed). Brice Dudout's agents had already confirmed 291, 132, 124, 74 and 215 from
+glosses on 23 Dec (`hand_images_2312/second_batch/key_status.tsv`); we read them again on the images, writing the image
+reading down before applying each, and apply them under the key-alone count of #3984. The glosses sit one to three groups
+left of their numbers; each was aligned word by word with the key's other values:
+- **291 = sl, not sk.** 00136R: "på slottet" (three times) over 268.291.256.304.37 and "af det slaget" over 52:85.37.291.11.138.37.
+  Key v4's *sk* came from the gloss of 00112R, whose start is lost at the torn edge ("...g till at med det första" over
+  .8.291.53:305.27). No 291 in the folder reads with *sk*.
+- **132 = få, not fu.** 00136R: "fienden skale få nog" over 35.185.27:132:233.140 and "får post" over 58.132.34.263; every 132
+  in the folder reads *få*.
+- **124 = fl.** 00136L: "medh alle flijt" over 217.86:56:124.182.
+- **74 = bö.** 00136L: "till börlÿgen" over 29.15.37.175:74.34:201.138.
+- **215 = mb, not må.** 00122R: "då iembwäl föllia" over 95:169.215.332.27 (ie-mb-wä-l); after "iem" the gloss has a looped b,
+  not å. We were looking for this value (it closes *fulkombligh* in the 12 February letter); the reading of the gloss was
+  written down before it was applied. Key v4 had *må* here and at 227.
+The glossed copies of the 12 February letter (00157R, 00158L) are not used for its own words. The values found by
+elimination (347, 367, 368) are not added.
+
+| text | key v4 | key v5 | holes left |
+|---|---|---|---|
+| 12 February 1679, the whole letter (00156R and the end with the postscript, 00157L) | 43 of 46 (first page only) | **136 of 143 (0.951): read** | *hvad* (159.16, the a not written), *försuma* (321, no value), 367 twice, 347, 368 (no value), *entr{+e}prisen* (no e written) |
+| 25 March 1679 | 26 of 29 | **29 of 29: read** | none |
+| 10 May 1679 | 93 of 102 | 96 of 102 | Skånör, Carlshamn, ruinera, möieligh, ryttare (367), Helsingborg (347) |
+| 23 June 1679 | 52 of 58 | 53 of 58 | menagerades, allehanda, provision, guarnizonens, betalande |
+| folder (fifteen counted texts) | 789 of 831 (0.949) | 889 of 928 (0.958) | |
+
+**12 February is now counted whole.** Before, only its first page (46 words) was a counted text; the end with the postscript
+(00157L, 97 words) was read in Brice Dudout's round (`hand_images_2312/`, two blind readers) but not counted. It is now part
+of the same text: its transcription is appended to `texts/transcription_16790212.txt` (from `hand_images_2312/transcription.txt`,
+clear words between groups not transcribed), its words to the reading in the spelling key v5 gives (snaart, artileriet,
+hvsen ...: spelling, as the header states), and its English to the translation. 136 of 143 is exactly at the bar.
+
+**How firm the 136 is** (an AI agent that built none of it checked every word): the count reproduces word for word, and no counted word uses a value glossed only on this letter's own doublets,
+with one exception that decides the result. *blir* (00157L, 31.180) uses 180 = *ir*, a value in the key since v2 from context
+(#5974) and the alphabetical order; its only gloss is *blir* on the doublet 00158L. It is counted here because the key file
+gives it, as on #3984. Without it the letter is 135 of 143 (94.4%). The strictest count, with every doubt against us (values
+from a single gloss on another letter, the spelling variants snaart, snaarare, debarqveeras, artileriet twice and retraitten,
+and the two groups where reader B marked a doubt, tentera and limhampn), is 123 of 143 (86.0%).
+
+The decryptions of 12 February, 25 March, 10 May, 23 June and catalogue 5873 were remade with key v5; the other texts use none
+of the five numbers. In 5873 the decryption now gives *slike* (291.173.17); its count (by `replay/replay_malmo.py`, on the
+contributor's key, where the word is the slip `s{+l}ike`) is left at 252 of 257, the conservative figure (253 with key v5).
+The 10 May reading also lost a wrong mark (*h{+i}ndra*: 154 = hi gives it; it was not counted as a hole). Not ours, found
+in passing: `texts/decryption_5891.txt` has *firmerrarat* where key v4 and v5 give *firmerarat* (00173L Lb).
+`RESULTS.md`, `results.json` and the page still give 789 of 831. Work by AI agents for Andrew Beling (ajbeling); counts and
+glosses checked by AI agents that did not build them; no person has checked the glosses.

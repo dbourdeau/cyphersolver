@@ -1,0 +1,160 @@
+{
+ "schema_version": 1,
+ "target": "nunez1898",
+ "title": "Roberto Núñez to Limantour, 28 February 1898: a cable in Lieber's Standard Telegraphic Code",
+ "documents": [
+  {
+   "id": "9856",
+   "read": "read",
+   "shelfmark": "CEHM-Carso, Fondo CDLIV, CDLIV.1a.1883.38.9856",
+   "date": "28 February 1898",
+   "year": 1898,
+   "country": "Mexico",
+   "route": "Roberto Núñez, Mexico City -> José Yves Limantour, Tampico",
+   "places": {
+    "from": "Mexico City",
+    "to": "Tampico"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 13,
+    "distinct": 13,
+    "unit": "code groups",
+    "measured": true,
+    "file": "key.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "CEHM viewer (visor.cehm.org.mx)",
+    "image_quality": "good",
+    "notes": "tox5tox5, with Claude; compared with the scan in the review. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Published commercial code: Lieber's Standard Telegraphic Code (1896). One word for a word or phrase.",
+  "symbol_kind": "letters",
+  "word_division": "kept",
+  "diacritics": {
+   "used": false
+  },
+  "distinct_symbols": 13,
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No decipherment on the scan or in the neighbouring items (tox5tox5).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "published key",
+  "human_role": "tox5tox5 directed the transcription. No person has checked it.",
+  "tools": [
+   "OCR text of the code book, archive.org liebersstandard00liebgoog"
+  ],
+  "models": [
+   "Claude agents"
+  ],
+  "first_date": "2026-12-21",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-21",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Our hunt of 21 December: the code book identified as Lieber's, all but two words read (research/hunt_2026-12-21/cehm/held.json).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review of issue #3916: copy of tox5tox5 compared with the scan (arthonie, not arthome), all 13 code words looked up again; Arthonie = MADE and Abnutatote = ALL complete the sentence.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The published code book was matched to the telegram by its code words.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "13 of 13 code words.",
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tox5tox5",
+    "role": "new cipher",
+    "note": "Issue #3916: found and transcribed, with Claude; CC BY 4.0",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3916"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Lieber's Standard Telegraphic Code, 1896 (archive.org liebersstandard00liebgoog)"
+   }
+  ],
+  "gaps": [],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "9856",
+    "label": "Núñez to Limantour, 28 February 1898",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 13,
+    "holes": 0,
+    "summary": "Ambrosia expects to come to the city next week to renew negotiations, with a combination likely to satisfy all parties.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3916 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "One plain English sentence from a published code book. The scan was compared; the page images of the book were not opened."
+    }
+   }
+  ]
+ }
+}

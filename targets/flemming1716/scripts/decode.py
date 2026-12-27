@@ -1,4 +1,4 @@
-"""Apply the key (key/key_v2.tsv; key_v1.tsv with --v1) to a settled transcription, unedited.
+"""Apply the key (key/key_v3.tsv; key_v2.tsv with --v2, key_v1.tsv with --v1) to a settled transcription, unedited.
 
 Usage: python scripts/decode.py transcription/<id>_settled.tsv [...]   (run from targets/flemming1716/)
        python scripts/decode.py --all     (writes decryption/<id>.txt for every settled file)
@@ -9,7 +9,8 @@ a number not in the key is [n]; a group the two transcriptions did not settle is
 Nothing is corrected. Key v1 is the one tested on 5 Dec 2026 (verification/r1_2026-12-05), with the code 196
 labelled as the 1925 slip has it (the frozen copy wrote 156; codes are not scored, so no score changes). Key v2
 (19 Dec 2026) adds x/y/z (96-106, 127-130), the null rule for groups of 500 and above, and seven codes with a
-contemporary clear witness; it came after every held-out test and is not covered by them (NOTES, key v2).
+contemporary clear witness; it passed its own frozen held-out test on 26 Dec 2026 (verification/holdout_v2). Key v3
+(26 Dec 2026) is key v2 with 11 a null, 19 b and 92 w, tested on the letter of 11 Sept 1716 (NOTES, Key v3).
 """
 import csv, re, sys
 from pathlib import Path
@@ -17,7 +18,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent.parent
 
 
-KEY = HERE / 'key' / ('key_v1.tsv' if '--v1' in sys.argv else 'key_v2.tsv')
+KEY = HERE / 'key' / ('key_v1.tsv' if '--v1' in sys.argv else 'key_v2.tsv' if '--v2' in sys.argv else 'key_v3.tsv')
 
 
 class Key(dict):
@@ -90,7 +91,7 @@ def write(path, key):
 
 if __name__ == '__main__':
     key = load_key()
-    args = [a for a in sys.argv[1:] if a != '--v1']
+    args = [a for a in sys.argv[1:] if a not in ('--v1', '--v2')]
     if args == ['--all']:
         for t in sorted((HERE / 'transcription').glob('*_settled.tsv')):
             print(write(t, key).relative_to(HERE).as_posix())

@@ -203,4 +203,8 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    # 25 Dec 2026: the main transcription and key now hold the settled signs, and this rebuild belongs to the state of
+    # 12 Nov 2026. Run directly, it works in ../beling_2026-11-12/ and leaves key/ here alone; full_decrypt.py imports
+    # the functions above as before.
+    import runpy
+    runpy.run_path(str(HERE.parent / 'beling_2026-11-12' / 'scripts' / 'build_key_v2.py'), run_name='__main__')

@@ -1,0 +1,195 @@
+{
+ "schema_version": 1,
+ "target": "hernandez1891",
+ "title": "Bernardo Reyes to Major Alejandro F. Hernández, 4 December 1891: Silvestre Ruiz is on his way",
+ "documents": [
+  {
+   "id": "dli-1-7-4072",
+   "read": "read",
+   "shelfmark": "CEHM-Carso, Fondo DLI, DLI-1.7.4072",
+   "date": "4 December 1891",
+   "year": 1891,
+   "country": "Mexico",
+   "route": "Monterrey -> Sabinas Hidalgo",
+   "places": {
+    "from": "Monterrey",
+    "to": "Sabinas Hidalgo"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of this letter. The key comes from the period translation of another telegram, DLI.18.3579.1-2; the name is in clear in DLI-1.7.4081 and 4602."
+   },
+   "length": {
+    "tokens": 13,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt",
+    "distinct": 11
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI-1/7/4072/DLI-1.7.4072.0001.jpg",
+    "image_quality": "fair",
+    "notes": "Compared with the scan in the review: no difference. 27 is faint; a stroke of the line above touches the 5 of 85."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-figure numbers from a table of three rows, three tens figures for each row.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2",
+   "separation": "dots"
+  },
+  "distinct_symbols": 11,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found by the contributor, 25 December 2026.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Tarruck Wheeler directed the work. No person has checked the text.",
+  "tools": [
+   "Python"
+  ],
+  "models": [
+   "Claude (Anthropic), run by Tarruck Wheeler; exact model not recorded"
+  ],
+  "first_date": "unknown",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-14",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The key of reyes1890 tried on the 13 numbers: no convincing assignment.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "By the contributor: letter table read from Hernández's telegram of 8 August 1893 against its period translation (DLI.18.3579.1-2).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "By the contributor: applied to this letter, silvestre ruiz; 31 = z from the order of the row; the name then found in clear in the same copybook.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers' review: 13 numbers compared with the scan; all 57 numbers of the telegram of 1893 copied from the scan and checked by script; the name read in clear in DLI-1.7.4081 and 4602.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "too short",
+   "notes": "13 numbers, a name. The key was not fitted to this text, and the name stands in clear in letters of the same month."
+  },
+  "class": "read",
+  "key": "partial",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Letter table from the period translation of another telegram of the same correspondent.",
+  "key_evidence": "Hernández's telegram of 8 August 1893 with its period translation, DLI.18.3579.1-2: 57 of 57 numbers agree.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "first_break": true,
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "2 of 2 cipher words",
+  "gaps": [],
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "solution",
+    "note": "Issue #4295: key, reading and translation, made with Claude; CC BY 4.0.",
+    "date": "2026-12-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4295"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue 10753: record and description.",
+    "date": "2026-12-13"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "dli-1-7-4072",
+    "label": "Reyes to Hernández, 4 December 1891",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 2,
+    "holes": 0,
+    "summary": "Silvestre Ruiz is on his way to Monterrey and will arrive tomorrow.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4295 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "A name in cipher inside a clear sentence. The numbers were compared with the scan and the name is in clear in two letters of the same month."
+    }
+   }
+  ],
+  "notes": "The scans are linked, not copied; they belong to CEHM-Carso."
+ }
+}

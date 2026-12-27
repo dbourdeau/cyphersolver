@@ -1,0 +1,5 @@
+# 12 January 1911, XI/481.5/61, part 2, PDF pp. 357 and 358
+
+⟦ ⟧ cipher, { } word restored by sense, [...] not read. Accents, capitals and punctuation added; spelling in cipher as sent.
+
+Respetuosamente participo a Ud. haber regresado en este momento, 6.10 pm, la columna que a las órdenes del Coronel Samuel García Cuéllar salió ayer con el fin de batir a los rebeldes esta madrugada en Tonachic, donde se sabía estaba acampada una partida. La columna llegó en efecto a la madrugada a dicho punto, habiendo salido de Miñaca en la noche, pero no se encontró al enemigo. Tonachic estaba tranquilo. Ahí obtuvo informes el Coronel García Cuéllar de que todas las partidas de revoltosos se están reuniendo en Pacheras. Mañana acabaré de extraer las provisiones del tren ⟦y lo regresaré a esa⟧ plaza ⟦con la fuerza del Veintinueve⟧, y si fuere de la aprobación de Ud. ⟦retiraré para acá a⟧ Trucy, ⟦que⟧ allí ⟦carece⟧ de ⟦agua⟧ y forrajes, y dejando ⟦fuerza aquí⟧ procuraré ⟦sorprender a los revoltosos⟧ en ⟦Pacheras⟧. Juan J. Navarro.

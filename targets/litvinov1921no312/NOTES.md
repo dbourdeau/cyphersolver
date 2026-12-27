@@ -1,6 +1,6 @@
 # litvinov1921no312: Maxim Litvinov to Viktor Kopp, Moscow to Berlin, 6 July 1921: SWET Radiogram Nr 312 on a diplomatic note to the Netherlands opposing extradition of Russian citizen Jung to Germany (CAW-WBH I.301.8.660/2 p. 24, catalogue 9180)
 
-Status: read in part (strict cipher-word share `19 / 29 = 65.52%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `19`-column SWET Order `086` permutation `[1, 12, 15, 6, 9, 8, 14, 18, 2, 10, 17, 3, 4, 5, 7, 11, 16, 0, 13]`; `114 / 123 = 92.7%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `19 / 29 = 65.52%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `19`-column SWET Order `086` permutation `[1, 12, 15, 6, 9, 8, 14, 18, 2, 10, 17, 3, 4, 5, 7, 11, 16, 0, 13]`; `114 / 123 = 92.7%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

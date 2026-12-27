@@ -1,12 +1,13 @@
 # Catalogue 1245: Sir George Barlow to Thomas Grenville, 1807, "in a curious cipher"
 
-Status: in progress. Not yet written up: no site page or README row. Read in part, with escalation steps still open (see Remaining gaps and Escalation). The status below is the contributor's.
+Status: in progress. Not yet written up: no site page or README row. The whole letter reads as connected English (26 Dec 2026), and a clear copy in print has the same words at 638 of 672 places. By the strict rule of README Conventions (a letter supplied inside a word is a hole) 274 of 672 cipher words are read (40.8%), because the clerk leaves out letters in more than half of them; with those letters supplied it is 653 of 672 (97.2%). Whether the clear copy lets the abbreviated words count is the owner's decision; the page waits for it.
 
-Next step (integration review, 24 Nov 2026; no page written): five gaps are still `not-attempted` and workable from the online images and files here. Build the corrected key (80 = c, 99 = b, 58 = m) and re-decode, compare word by word with the independent reading in `matsuba/` (issue #253) to settle the image 8 and image 18 holes and the doubtful words, check the 24 places where the contributor's image check of 10 Nov 2026 sides with his transcription (`matsuba/data/image_check_wainut.tsv`; applied 1 Dec 2026 as `corrections_2026-12-01.tsv`, see the section of that date), test the null rule (10, 11, 12, 20, 21, 22) over every place, and search the HMC Dropmore volumes (Internet Archive / HathiTrust full text) and the India Office calendars for the letter; then recount the share and give each remaining gap an outside blocker.
+The figures below are the contributors' and count clear and cipher words together, with left-out letters supplied.
 
 Status: read in part (3 Nov 2026). 1192 of 1379 words of the letter to Grenville read with no letter changed (86.4%).
 1 Dec 2026: with the corrections layer `corrections_2026-12-01.tsv` (24 places from Harumi-Matsuba's image check),
 1196 of 1379 (86.7%); still read in part. The 3 Nov figures below are WAINUT's and stay as the record of their files.
+26 Dec 2026: 1366 of 1385 (98.6%) by the same method, with a corrected key and a second reading of the images; see the section of that date.
 The letter to Tierney is in clear.
 
 Work by WAINUT with AI language-model agents viewing the images. No human palaeographer has checked any sign.
@@ -163,15 +164,14 @@ Earlier notes called 4990 a sentence-end marker. That was wrong.
 
 One line per unread piece (mirrors `outcome.gaps` in profile.json); details in the next section.
 
-- Image 3 - blocker: illegible; holes marked, the page does not parse.
-- Image 8, four-word hole - blocker: not-attempted.
-- Image 18, four-word hole - blocker: not-attempted.
-- Code groups 4845, 4600, 4087, 5089 - blocker: open-codes; one place each.
-- Key errors at signs 80, 99, 58 - blocker: too-short; no unseen cipher text left to test a corrected key.
-- Nulls 10, 11, 12, 20, 21, 22 - blocker: not-attempted; one stated rule, not proved everywhere.
-- Blind reading beyond images 8, 16 and 19 - blocker: not-attempted.
-- The 24 places where Harumi-Matsuba's image check (two AI readers, 10 Nov 2026) supports his transcription against this folder's: applied 1 Dec 2026 as `corrections_2026-12-01.tsv` - blocker: needs-physical-access for a human check; the judgments are two AI readers', and the images were not looked at here. The 30 places where his readers split and the 3 where both read something else stay open.
-- Prior art - blocker: not-attempted; Dropmore and India Office papers not searched.
+Brought up to date on 26 Dec 2026 (PR #4195); the holes on images 3, 8 and 18, the nulls and the key errors at signs 80, 99 and 58 are settled.
+
+- 379 cipher words read, but not given in full by the key: the clerk left out letters in 375, and in 4 a sign without a value is dropped - blocker: no-key-material; the clear copy in print has the same words almost everywhere.
+- 19 words with one letter that does not fit (list in the section of 26 Dec 2026) - blocker: illegible.
+- Sign 6 without a value (3 places) and sign 56 as w (3 places) - blocker: too-short.
+- Code groups 4845, 4600, 4087, 5089 - blocker: open-codes; one place each, values only from the clear copy.
+- 21 changed numbers marked "doubt", and two overwritten numbers (images 11 and 14) - blocker: needs-physical-access; a check of the paper by a palaeographer.
+- Prior art - blocker: not-attempted; HathiTrust, Google Books, TNA Discovery, the British Library catalogue and the DECODE search were blocked, and Mss Eur F176, Add MS 41851-41859, Huntington Stowe, NLS Minto and Duke (Barlow) were not searched.
 
 ## Gap details
 
@@ -200,8 +200,8 @@ One line per unread piece (mirrors `outcome.gaps` in profile.json); details in t
 - [x] siblings: the other letter in the same item (to Tierney, 15 June 1807) transcribed; it is in clear and is not a decipherment of the letter to Grenville. Other Barlow cipher letters were not looked for
 - [x] clear-pages: the docket (image 22) and the Tierney letter checked; neither gives a decipherment
 - [ ] known-keys: no other key of Barlow's or the Bengal government's correspondence was tried; we know of none
-- [ ] print: one web search only; the HMC Dropmore volumes and the India Office records were not searched
-- [ ] key-rebuild: a corrected key (80 = c, 99 = b, 58 = m) was not made, because no unseen cipher text is left to test it
+- [x] print: HMC Dropmore VIII-X searched, nothing; a clear copy found in print on 26 Dec 2026 (NRS GD51/3/132, printed 2000), without a word about a cipher
+- [x] key-rebuild: corrected key of 26 Dec 2026 (digits 1 and 2 are nulls), fixed before the clear copy was found; 98.3% of 3464 signs fit that copy, shuffled keys 16.7-26.2%
 - [x] retry: the four readings named by the second check were redone and all 33 places of sign 80 rechecked; the doubtful words were not retried with a corrected key
 
 ## Changes after the second check (3 Nov 2026)
@@ -298,6 +298,118 @@ image readers side with his transcription (the 24 places of #253); recount; keep
   no longer a group). Under the read bar on the headline measure: the class stays **read in part**.
 - Not done: the images were not looked at here; the 30 split places and the 3 "neither" places are not applied; the four
   numbers both readers found only in WAINUT's transcription need nothing here (they are already in it).
+
+## 26 Dec 2026: the null-digit rule, a blind second reading, and a clear copy in print (shwetank gupta with Claude)
+
+Work by shwetank gupta with Claude (Claude Code, Claude Opus 5.6; claim issue #4156). It builds on WAINUT's transcription, key and first reading
+(#231) and on Harumi-Matsuba's second reading and image checks (#253). Their files are unchanged. All readers of the images were AI
+agents; a person looked at five places only (below), and no human palaeographer has checked any sign. Step log: `WORKLOG.md`.
+
+**Result, counted with this folder's own method** (`scripts/check_2026-12-26.py`, same marks and same headline as `check_marks.py`):
+
+| Text and key | Words read with no letter changed |
+|---|---|
+| 1 Dec 2026 layer, frozen key (before) | 1196 of 1379 (86.7%) |
+| the same signs, key of 26 Dec 2026 | 1318 of 1377 (95.7%) |
+| **layer and key of 26 Dec 2026 (after)** | **1366 of 1385 (98.6%)**; cipher words 653 of 672 (97.2%) |
+| the same without the changed numbers marked "doubt" (`scripts/strict_count_2026-12-26.py`) | 1349 of 1385 (97.4%); cipher words 636 of 672 (94.6%) |
+
+**Not the strict read bar.** README Conventions (19 Nov 2026) count a cipher word with a supplied letter as a hole. The clerk leaves out letters in more than
+half of the cipher words, so by that rule the key alone gives 274 of 672 cipher words in full (40.8%). The figures above follow this folder's own
+method, where the letters that the clerk left out are supplied. They must not be read as "95% read" under the strict rule.
+
+The total moves (1379, 1377, 1385) because stops and commas were corrected and words that are only nulls are not counted. As before, letters that
+the clerk left out may be supplied without a limit, and a sign with no value counts as "dropped" (3 words: "the" image 18, "to" image 12, "most" image 13).
+
+**The system.** The digits 1 and 2 mean nothing inside any number, and a 0 left alone means nothing. So 3, 13, 23, 31, 32 are one sign (c); 9, 19, 29, 91, 92
+are a; 5, 15, 25, 51, 52 are h; 4, 14, 24, 41, 42 are m; 8, 18, 28, 81, 82 are e; and 10, 11, 12, 20, 21, 22, 100, 1100, 2200 are nulls. This answers the
+open question on the nulls. It leaves 62 signs with a value (`key_2026-12-26.tsv`): 17 letters have exactly three signs each, h, g and u two, k, w, x, v and z one.
+- Control (`scripts/null_digit_test.py`), on Harumi-Matsuba's letters, which were set without the rule: signs that fall together carry the same letter in
+  63 of 82 pairs for the digits 1 and 2; the next best pair of digits gives 0.45.
+- Of 234 numbers that hold a 1 or 2 beside other digits, 233 give the letter of the word. The other is "meditat{a>e}s" (19, image 6), a wrong letter, not a wrong rule.
+- Failures of the values, all places tested: 56 is y in 5 places (ye, bigotry, duty, piety, society) and w in 3 (would, image 8; what, image 11; with, image 14), and stands for d once ("any" for "and", image 17); sign 6 has no value (3 places). 7 and
+  94 (both q) occur once each and are weak. The other failures are single slips, one or two per sign.
+
+**Blind second reading.** Images 1-7, 9-15, 17 and 18 were transcribed again by four AI agents from the images only, with no key and no older transcription
+(`blind_2026-12-26/`). Two of them saw files of other pages by accident; none saw its own pages. Every difference and every "?" was looked at on enlarged
+crops with the two values in random order. `corrections_2026-12-26.tsv` has 88 rows, each with what the image shows; 21 are marked "doubt". Images 8, 16
+and 19 had a blind check in November and were only looked at again at the open places. Main points:
+- The clerk cancelled numbers with rows of dots above and below: "against" (image 9), "ye" (image 16), 4 in 845 (image 1), 83 and 90,77,21,97 (image 14), 75
+  (image 17). A short bar above and below stands at a surplus 90 (image 16) and 9 (image 18) and is read in the same way.
+- Image 10: 48,9 as WAINUT had it ("be adduced"), not 48,89 as in the 1 Dec layer.
+- Three clear words: "some" (image 18, was "come"), "of" (image 13, was "d"), "and" (image 8, was missing).
+
+**The old holes.** Image 8: "enemies of the state [wou]{y>l}d be employed"; 78 is 18 on the image. Image 18: "the fac[i]lity of accomplishing". Image 3 reads
+as sense, with two slips of one letter (theology, operation). The full text is in `reading_2026-12-26.md`.
+
+**Independent check** (a fifth agent, which had read nothing before): 59 blind questions on crops, 47 changed numbers and 12 decoys. It agreed with 44 of 47,
+refused one and could not see two; decoys 11 of 12, one not visible. After it, two changes were taken back (106 on image 12, 16 on image 18), a
+missed stop was added (image 16), and "any" (image 17, sense "and") was counted as a changed letter.
+
+**Five places looked at by a person.** shwetank gupta (not a palaeographer) judged the five most doubtful places on enlarged crops: image 14, line 15, 96, written
+over an earlier 53; image 11, line 6, 77; image 13, line 5, 37; image 12, line 10, 51; image 7, line 15, 30. All five are the values already used. This was not
+a blind test: the value in use and its word were known. So no "doubt" mark was removed and no count changed. On image 14 a 5 can be seen
+under the 9; what stands under the 6 is not clear to Claude.
+
+**A clear copy exists in print.** National Records of Scotland, Melville Castle Papers, GD51/3/132, ff. 490-493 (catalogue entry read, manuscript not
+seen). Printed in Dharampal (comp.), *Some Documents on Christianisation of India*, Archival Compilations vol. XIV, 2000, item 9, pp. 22-24
+(https://web.archive.org/web/20250803175306/https://library.bjp.org/jspui/bitstream/123456789/968/14/vol14.pdf); typed transcript in the Dharampal Archives, EA-24, scan pp. 107-110
+(Centre for Policy Studies). So the content of the letter was not unknown. Neither mentions a cipher; no decipherment and no key was found.
+Item 10 of the same volume is Robert Dundas's answer to Barlow, 11 Dec 1807. The key and the 95.7% count were made before the copy was found; the blind
+readers did not see it; the person who settled the differences had.
+- Outside test (`scripts/clear_copy_test.py`): 3406 of 3464 signs (98.3%) fit the words of the copy; 20 shuffled keys give 16.7% to 26.2%.
+- 638 of 672 cipher words are the same. Most of the others are "ye" for "the". Real differences between the copies: religion / faith (image 18), these / they
+  (image 1), reprehensions / representations (image 12), characters / character (image 19).
+- Codes **from the clear copy**, by position, one place each, not solved here: 4087 English, 5089 Bengal, 4600 European, 4845 Fort William.
+
+**Not solved, and why.** 19 words need one changed letter: newspapers, Buchanan (15), delicacy (16), and (17), are (2), theology, operation (3), resides (4), danger, meditates
+(6), would (8), irremediable, enlightened (9), substitution (10), what (11), inhabitants (12), with, interests, several (14). The paper shows another number, or
+the digit cannot be settled (delicacy 35 or 65, inhabitants 34 or 54, enlightened 79 or 70). They were left as written. Two overwritten numbers of WAINUT's
+text, 96 or 56 (established, image 14) and 77 or 97 (disaffected, image 11), are kept as WAINUT read them; an expert should still check them.
+
+**Prior art still open.** HMC Dropmore VIII-X: nothing. Blocked: HathiTrust, Google Books, TNA Discovery, BL catalogue, DECODE search. Not searched: Mss Eur F176
+(Barlow), Add MS 41851-41859 (T. Grenville), Huntington Stowe, NLS Minto, Duke (Barlow). A key could still be there.
+
+**Proposal for the maintainer:** remove image 3, image 8, image 18, the nulls, the key errors and the codes from "Remaining gaps", and mark the escalation steps `print` and
+`key-rebuild` as done. The class stays **read in part** here. By this folder's measure the cipher words stand at 97.2% (94.6% without the doubtful changes); by the
+strict rule at 40.8%. Which measure decides for a letter whose clerk abbreviates on purpose is the maintainer's decision.
+
+Files of this section: `transcription_2026-12-26.txt`, `decryption_2026-12-26.txt` (unedited output of the key) and `reading_2026-12-26_marked.txt`, with the same
+line numbers, written and tested by `scripts/build_docs_2026-12-26.py`; `codes_2026-12-26.tsv`; `key_2026-12-26.tsv`, `corrections_2026-12-26.tsv`, `reading_2026-12-26.md`, `reading_2026-12-26/`, `blind_2026-12-26/`, `clear_copy_nrs_gd51-3-132.txt`,
+`scripts/check_2026-12-26.py`, `strict_count_2026-12-26.py`, `null_digit_test.py`, `clear_copy_test.py`, `check_reading_text.py`.
+
+## Transcription doubts
+
+List of 26 Dec 2026, letter to Grenville. "transcription" = the blind second reading, WAINUT's and Harumi-Matsuba's transcriptions, as far as they cover the
+place. "open" = the image does not settle it fully: the count without the changed numbers of this list is 1349 of 1385. Settled places are in
+`corrections_2026-12-26.tsv`; the doubts of 3 Nov 2026 are in `disagreements.tsv` and `VERIFY.md`.
+
+- 11 or 1 (image 2) - read: 11 ("a"); checked: image, decode, transcription; blind reader: 11?; two strokes, no cross bar; open
+- 66 or 56 (image 5) - read: 66 ("sentiment"); checked: image, decode, transcription; blind reader: 66?; first digit very faint, trace of a tall stroke; open
+- 66 or 06 (image 5) - read: 66 ("measures"); checked: image, decode, transcription; blind reader: 66; faint tall stroke on the first digit; open
+- 13 or 15 (image 5) - read: 13 ("object"); checked: image, decode, transcription; blind reader: 13?; 5 altered to 3 in darker ink; open
+- 78 or 75 (image 5) - read: 78 ("support"); checked: image, decode, transcription; blind reader: 78?; 5 altered to 8 in darker ink; open
+- 85 or 65 (image 6) - read: 85 ("remedy"); checked: image, decode, transcription; blind reader: 85?; first digit has a top loop; open
+- 30 or 20 (image 7) - read: 30 ("and"); checked: image, decode, transcription; blind reader: 30?; WAINUT and the blind reader read 30, the 1 Dec layer 20; a person read it so too, not blind; open
+- 18 or 78 (image 8) - read: 18 ("state"); checked: image, decode, transcription; no blind reading of this image here; straight stroke that stops on the line, next to a hole in the paper, every 7 of this hand goes far below the line; open
+- surplus 90, cancelled or not (image 16) - read: cancelled, left out; checked: image, decode, transcription; no blind reading of this image here; short bar above and below, as on the surplus 9 of image 18: read as a cancel mark; open
+- 89 or 69 (image 19) - read: 89 ("ought"); checked: image, decode, transcription; no blind reading of this image here; first digit has a top loop; open
+- 37 or 87 (image 14) - read: 37 ("a"); checked: image, decode, transcription; blind reader: 37; first digit is close to 3 and 8, WAINUT 87, the blind reader 37 with no "?"; open
+- 96 or 95 (image 15) - read: 96 ("published"); checked: image, decode, transcription; blind reader: 96?; round second digit and a trace of the end of a tall stroke above it; open
+- surplus 9, cancelled or not (image 18) - read: cancelled, left out ("C Buchanan"); checked: image, decode, transcription; blind reader: 9{bar}; short bar above and below a surplus 9: read as a cancel mark, as on image 16; open
+- comma or stop after 82 (image 10) - read: comma ("ecclesiastical" runs on); checked: image, decode, transcription; blind reader: 82; comma below the line (a dot stands there too); open
+- 35 or 85 (image 10) - read: 35 ("of"); checked: image, decode, transcription; blind reader: 35; 3 and 8 are close, lower loop closed, upper loop open, WAINUT read 85; open
+- 86 or 36 (image 11) - read: 86 ("of"); checked: image, decode, transcription; blind reader: 86?; both loops look closed; open
+- 85 or 35 (image 11) - read: 85 ("dangers"); checked: image, decode, transcription; blind reader: 85?; both loops look closed; open
+- 98 or 78 (image 12) - read: 98 ("interposition"); checked: image, decode, transcription; blind reader: 98?; first digit has a closed oval; open
+- 51 or 31 (image 12) - read: 51 ("authority"); checked: image, decode, transcription; blind reader: 51?; bowl with no hook at the top left; a person read it so too, not blind; open
+- 37 or 87 (image 13) - read: 37 ("a"); checked: image, decode, transcription; blind reader: 37?; very faint, 3 or 8; a person read it so too, not blind; open
+- 36 or 86 (image 13) - read: 36 ("most"); checked: image, decode, transcription; blind reader: 36; 3 and 8 are close here; open
+- 96 or 56 (image 14, line 15) - read: 96 ("established"); checked: image, decode, transcription; one number written over another; blind reader: 56?, WAINUT: 96; a person read 96 over an earlier 53, not blind; open
+- 77 or 97 (image 11, line 6) - read: 77 ("disaffected"); checked: image, decode, transcription; overwritten; blind reader: 97?, WAINUT: 77; a person read 77 too, not blind; open
+- 35 or 65 (image 16) - read: 35 ("d[e]lica{f>c}y"); checked: image, decode, transcription; the sense wants 65 (c), the digit cannot be settled; open
+- 34 or 54 (image 12) - read: 34 ("inh{k>a}bit[a]nts"); checked: image, decode, transcription; the sense wants 54 (a), the digit cannot be settled; open
+- 79 or 70 (image 9) - read: 79 ("[e]{r>n}light[e]n[e]{f>d}"); checked: image, decode, transcription; the sense wants 70 (n), the digit cannot be settled; open
 
 ## Files
 

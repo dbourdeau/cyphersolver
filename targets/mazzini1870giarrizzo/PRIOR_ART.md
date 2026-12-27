@@ -25,3 +25,6 @@ atrii muscosi" for G. Riccioli Romano), but not the Ermengarda chorus and no rea
 
 ## Not checked
 Italian studies of Mazzini's 1870 southern plans that may quote Saffi's copies with readings; the Saffi copies themselves.
+
+## Letters added on 25 December 2026 (issue #3935)
+The edition, vol. LXXXVIII pp. 112-113 and vol. LXXXIX pp. 276, 320, 337-340: all "Inedita", from Saffi's copies; numbers bare, no reading.

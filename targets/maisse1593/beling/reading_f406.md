@@ -1,6 +1,6 @@
 # Henri IV to Maisse, Chartres, 8 February 1593 (BnF fr. 16093 f. 406): reading
 
-Andrew Beling, with AI agents, 12 Nov 2026. This file gives the whole letter. The clear part is WAINUT's reading (wainut/f406_reading.md). From "Le surplus" (leaf l. 23 of f. 406r) to the end the original is in cipher; the text given for that part is the contemporary clear copy in Brienne 13 (NAF 6984) fol. 171r-173v, with the settled readings of our second reading of the copy applied (transcription/second_reading/collation.tsv). Our sign-by-sign decryption of the cipher (results/full_decryption.txt) matches this copy at 0.91 of letters; the rest are single-sign misreadings and real wording variants (results/full_variants.tsv).
+Andrew Beling, with AI agents, 12 Nov 2026. This file gives the whole letter. The clear part is WAINUT's reading (wainut/f406_reading.md). From "Le surplus" (leaf l. 23 of f. 406r) to the end the original is in cipher; the text given for that part is the contemporary clear copy in Brienne 13 (NAF 6984) fol. 171r-173v, with the settled readings of our second reading of the copy applied (transcription/second_reading/collation.tsv). Our sign-by-sign decryption of the cipher (results/full_decryption.txt) matches this copy at 0.91 of letters (0.93 after the signs were settled, 25 Dec 2026); the rest are single-sign misreadings and real wording variants (results/full_variants.tsv).
 
 Marks: [?] or [?word] = doubtful reading of the copy; [...] = not read; [fol. 172v] = start of a folio of the copy.
 

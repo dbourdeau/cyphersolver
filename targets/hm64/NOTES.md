@@ -1,6 +1,4 @@
-Status: in progress (maintainer review, 9 Dec 2026): key found (PR #1591, Brice Dudout); 7 read of 10 cipher words by the
-sure-words rule (the contributor counted 8: 'traveleth' rests on a display sign read from context). f. 143r and the
-image check of the 163r sign are still workable, so this is not yet a finished partial.
+Status: read in part, open avenues. 20 of 24 cipher words sure (83.3%), 3 probable, 1 open. Key and first seven words: Brice Dudout (PR #1591, 9 Dec 2026). Thirteen more words, 4 = i and the hook = a: Joshua Farrow (warrofua) with Claude, issue #4240, 26 Dec 2026, CC BY 4.0. No person has checked the reading.
 
 # HM 64 (catalogue 835): astrological and medical compilation with cipher words
 
@@ -16,7 +14,7 @@ Vowels are replaced by the scribe's own Hindu-Arabic numerals, counted from 2; c
 
 | a | e | i | o | u/v |
 |---|---|---|---|---|
-| 2 | 3 | 4 (inferred) | 5 | 6 |
+| 2, and a hook ɲ | 3 | 4 | 5 | 6 (66 = w) |
 
 The signs are the numerals of the same scribe, as in the red item numbers 28-37 of the urine list on f. 50r:
 2 is z-shaped, 3 is a z with a descender, 4 a looped v, 5 h-like, 6 sigma- or G-like. The first pass (28 Oct) took
@@ -26,76 +24,69 @@ a hooked n (ɲ). The cipher is used for single words, mostly in the bold display
 wights", a loss of "kynde" (sexual potency). Vowel-only substitution of this kind is a known device in late medieval
 recipe books; no exact parallel with the same numbering (a=2 ... u=6) was checked.
 
-## Cipher words in the volume
+## Cipher words
 
-All 392 page images (1r-196v) were swept at 1100 px, then candidates checked at full resolution (ff. 50r, 102v,
-105v, 111r, 143r, 158r, 163r). Full transcription in `transcription.txt`, reading in `dudout/hm64_reading.md`, key in
-`dudout/hm64_key.json`.
+[words.tsv](words.tsv) (signs, reading, grade), [key.json](key.json), [decryption.txt](decryption.txt) (made by `decode.py`), [reading.md](reading.md) (sentences with modern English).
 
-| folio | context | cipher | reading |
-|---|---|---|---|
-| 102v a | "For to make won to seme a ___" | M3SELL | mesell (a leper) |
-| 102v b | "Take ___ & do hit in thy potages ..." | C3R6SE | ceruse (white lead) |
-| 102v b | "... & he shall seme ___" | M3SEL | mesel |
-| 158r b | "A good ___ to ___ ___" | CH2RM3 ST2NCH3 BL5D3 | charme to stanche blode |
-| 163r b | "For a woman that ___ [of] childe" | TRɲ63LETH | traveleth (is in labour) |
-| 163r a | "Here is a ___ for wicked wights" | ch3rm3 | cherme (= charme) |
-| 111r b | "... lost here kynde by sykenys or by ___" | SC6e6NT | unresolved (key gives "scueunt") |
-| 143r a | "... kepe the from lecherye. ___" | 2B2?d2? | unresolved (cursive; may be a note) |
+| | words | share |
+|---|---|---|
+| sure | 20 | 83.3% |
+| probable (swewenge, maris, swiv[i]ng) | 3 | |
+| open (f. 143r) | 1 | |
 
-f. 158r is new (not in the catalogue's list); the f. 158r charm text that follows the cipher heading is the same
-"Jhesu that was in Bethleem born" blood charm that f. 102v gives under the clear heading "To staunche blode", which
-confirms "charme to stanche blode". f. 143r line 2 is a cipher-like word the first pass missed. On f. 50r (urine list,
-items 35-36) three words look disguised ("late ___ ___", "of a ___", "sikenes of the ___") but use dots and loops,
-not the numerals; they are left unresolved and may not be cipher. ff. 50v, 102v (rest), 111v, 143v, 163v: no cipher word.
+The short-text floor allows 2 holes; there are 4. So the class is "read in part".
 
-## Reading status
+The first list (9 Dec 2026, `transcription.txt` and `dudout/`) is kept as it was. It is corrected in four places:
 
-Contributor's count (see the review count below: 7 of 10): sure 8 of the 10 certain cipher words (0.80); with the three doubtful f. 50r words, 8 of 13 (0.62). The key was fixed
-on ff. 102v and 163r; the f. 158r heading, found later, checks e=3 three times and adds a=2 and o=5. With five vowel
-values and single words in a known context, no statistical test against shuffled keys was run: the evidence is that one
-key gives English words that fit every recipe heading. Not "read" in the 95 % sense because of 111r and 143r.
+- f. 163r b: `TRɲ63LETH` is `T R ɲ 6 3 L 4 T h 3`, and the cipher goes on for eight words: for childe, binde this to hur righte thie.
+- f. 163r a: "wycked wightes" is cipher too.
+- f. 111r b: `SC6e6NT` is `S 6 6 4 6 N g`.
+- f. 50r: the odd words are cipher in the same numerals (swewenge, woman, cownte), and a fourth stands at the top of column b (maris).
 
-## Review count (9 Dec 2026, maintainer)
+## Evidence for the key
 
-Under the sure-words rule (README Conventions, 19 Nov 2026) a word whose value rests only on the text's own context is a
-hole. In TRɲ63LETH the first vowel sign ɲ is a display form found only here and is read 2 = a from context (the reading
-file itself marks it {probable}), so 'traveleth' is a hole: **7 read of 10 cipher words (0.70)**. The short-text floor
-(at most 2 holes under 40 words) does not hold. The three f. 50r words are not counted either way. The key was fixed on
-102v and 163r and checked on one later-found heading (158r): a small out-of-sample check, no statistical test.
-Prior art: the Huntington's Verso commentary already said that vowels are swapped for numbers on f. 163r (no table, no
-reading), so the system was known before the key was found here.
+- 4 = i: the loop with a tail is the scribe's own 4. It stands in the item numbers 24 (f. 49v) and 34 (f. 50r), and as "The 4the Experimente" on f. 143r (seen at review).
+- The hook = a gives a word in all three places: woman, maris, travelithe.
+- F. 111v has in clear, in the same hand, "ffor a woman that travelithe for childe" (contributor; not looked at in review).
+- F. 158r: the charm under the cipher heading is the one that f. 102v has under the clear heading "To staunche blode".
+- Control by the contributor: of the 120 ways to give a, e, i, o, u to the five numerals, this one gives all ten cipher words that also stand in clear in the book; the next best gives five. The script was not sent, so it was not run at review.
 
-## Gaps
+## Checked at review (26 Dec 2026, AI agent for the maintainers)
 
-- f. 111r `SC6e6NT`: the key gives "scueunt". A guess "sweven(ing)" (dreams, i.e. nocturnal emission, a classic way to
-  "lose kynde") fits the sense but not the signs.
-- f. 143r `2B2?d2?`: small cursive; first sign may be a p with a stroke (pro/per). Needs a better reading of the hand.
-- f. 50r: decide whether the three odd words are a second device or just an unusual hand.
+Pages 50r, 111r, 143r and 163r were compared with the Huntington images. The signs of the new sure words are as given. On f. 111r the first 6 is joined to the S and the i of "-ing" is not written. The 4 of "maris" is not clear.
+
+## Prior art
+
+The Huntington's Verso commentary says that f. 163r swaps vowels for numbers; it has no table and no reading. The catalogue lists folios only. Not seen: Hanna's handlist, eTK/eVK, the printed Dutschke catalogue.
 
 ## Remaining gaps
-- f. 163r 'traveleth', the sign ɲ - blocker: too-short; display form found only here; an enlarged image check against the scribe's display 2 may settle it (HDL images not reachable from the review session)
-- f. 111r SC6e6NT - blocker: too-short; single occurrence, the key gives 'scueunt'; no repeat or parallel text
-- f. 143r 2B2?d2? - blocker: illegible; small cursive, two signs unread; a closer reading of the hand is still possible
-- f. 50r items 35-36, three odd words - blocker: illegible; dots and loops, not the numerals; not shown to be cipher
+
+- f. 143r a, `B 2 ? d r y` - blocker: illegible; one crossed stroke, t or l
+- f. 111r b, swiv[i]ng - blocker: too-short; one i is not written
+- f. 50r a, swewenge - blocker: too-short; every sign has a value, but the spelling with e is not found elsewhere
+- f. 50r b, maris - blocker: workable; the 4 needs a larger image
+- words with only a 4 may have been missed in the page sweep, because the 4 looks like an e - blocker: workable
+
+## Open avenues
+
+- A second sweep of the volume for words with the looped 4.
+- The largest image of f. 50r column b, line 1, and of f. 143r column a, line 2.
 
 ## Escalation
-- [x] siblings: whole volume swept (392 images), every cipher word listed above
-- [n/a] clear-pages: no clear copy of the cipher words exists; the 158r charm text matches the clear 102v charm, used as a check
-- [n/a] known-keys: no other key of this scribe or manuscript is known
-- [x] print: Dutschke catalogue, DS9605, the Huntington's Verso commentary (system named, no table, no reading)
-- [x] key-rebuild: one vowel key from the scribe's numerals (f. 50r); i=4 inferred, unattested
-- [ ] retry: image check of ɲ (163r) and of f. 143r line 2 at full resolution, not done at review
+
+- [x] siblings: whole volume swept once (392 images), eight pages looked at again
+- [x] clear-pages: f. 111v and f. 49v have the same words in clear; f. 102v has the charm of f. 158r under a clear heading
+- [x] known-keys: the scribe's own numerals
+- [x] print: catalogue, DS9605, Verso commentary (system named, no table, no reading)
+- [x] key-rebuild: 4 and the hook added
+- [ ] retry: second sweep for the looped 4
 
 ## Transcription doubts
-- ɲ (163r b, heading) - read: 2 (a); checked: decode; display form found only here, context 'traveleth'; image not re-checked at review, stays probable
-- 2B2?d2? (143r a, line 2) - read: unresolved; checked: image (contributor), decode; first sign may be p with a stroke; two signs unread
-- e (111r b, SC6e6NT, the lowercase e) - read: e; checked: image (contributor), decode; the word gives no sense with the key
-- f. 50r items 35-36 - read: not counted; checked: image (contributor); dots and loops unlike the numerals
 
-## Outcome
+- f. 50r b, `M ɲ R 4 S` - read: maris {probable}; checked: image, decode; small loop without a clear tail
+- f. 111r b, `S 6 6 4 6 N g` - read: swiv[i]ng {probable}; checked: image, decode; first 6 partly hidden, no sign for the second i
+- f. 143r a, `B 2 ? d r y` - read: open; checked: image, decode; crossed stroke, t or l
 
-Key recovered from the ciphertext and context (vowel numerals of the scribe); 7 read of 10 cipher words at review
-(contributor: 8 of 10). In progress until 143r and the 163r sign are checked on the image.
-First pass (28 Oct 2026, Claude Sonnet 5.5) located 163r and 111r; this pass (9 Dec 2026, Brice Dudout with Claude Opus
-5.5 in Claude Code, page sweep by Claude Sonnet) found the rest, the key and the reading.
+## Credit
+
+Key and first seven words: Brice Dudout, with AI agents. Further words, 4 = i and the hook: Joshua Farrow, with Claude. First pass (28 Oct 2026) located ff. 163r and 111r.

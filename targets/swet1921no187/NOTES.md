@@ -1,6 +1,6 @@
 # Kopp dispatch 187 (SWET, 5 April 1921; catalogue 11201)
 
-Status: read in part (60 of 73 cipher words literal, 82.19%).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (60 of 73 cipher words literal, 82.19%).
 
 ## Witness & transcription
 - CAW-WBH I.301.8.660 part 1, PDF pp. 64–65 (stamped `63` and `64` upper right), archived at `https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=64` and `#page=65`.

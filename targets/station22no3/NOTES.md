@@ -12,6 +12,8 @@ CAW-WBH, Division II NDWP, I.301.8.646, [part 2, PDF p. 6](https://web.archive.o
 
 Two-letter syllables stand for single Russian letters. [pairs.txt](pairs.txt) holds the seven runs where syllables and red letters are equal in number: 59 syllables, 25 of them different ([key.tsv](key.tsv), `python3 targets/station22no3/replay.py`). Nine rest on a single use. Two more conflict, one use each way: *ta* (щ, ш) and *we* (н, х).
 
+The same key is in `targets/oreol1920` (Red Army radio, 20 to 30 May 1920, 58 values): of 21 shared syllables 19 agree, `we` is х there, and `ga` is п there and х here (one use each in the glosses). Four syllables here are not in that table: `la`, `no`, `ta` and `tu`. `we no` in *военком* and `tu` in *военком* and *врид* may be `wo ho` and `lu`, which give the same letters in that table; the scan has not been checked for this. Found by Vincent Johansson with Google Gemini (issue #4183, 26 December 2026).
+
 The runs contain *дополучить*, *врид начрадио*, *один шесть* and *военком Петрухин*. Runs of unequal length were left out rather than forced.
 
 ## Prior work
@@ -23,13 +25,13 @@ The runs contain *дополучить*, *врид начрадио*, *один 
 
 ## Remaining gaps
 
-- The two conflicts - blocker: workable; p. 3 may settle them.
+- The two conflicts - blocker: workable; p. 3 may settle them. For `we` the table of `targets/oreol1920` has х.
 - The four-figure groups at the head - blocker: no-key-material.
 - The runs left out - blocker: workable.
 
 ## Escalation
 
-- [ ] siblings - the copy on part 2 p. 3 was not collated for the key
+- [ ] siblings - same key as `targets/oreol1920` (issue #4183); the copy on part 2 p. 3 was not collated for the key
 - [x] clear-pages - the red reading is the source
 - [x] known-keys - n/a
 - [x] print - see Prior work

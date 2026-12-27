@@ -15,7 +15,7 @@ Status: decoded, not read (`10 / 17 = 58.82%` exact cipher words on `docs/_repla
 
 ### Edited Reading (`reading.md`)
 
-> [Комиссару] связи Каспморя [прошу] срочно [сообщить] позивнои Ростова на [Дону] [Астрахань] [связь] [имеем] [начрадио] Волинец военком Яблонски
+> [Комиссару] связи Каспморя [прошу] срочно [сообщить] позивнои Ростова на [Дону] [Астрахань] *(period-text variant on `665/3 p. 92`: `Астраханью`)* [связь] [имеем] [начрадио] Волинец военком Яблонски
 
 ### English Translation (`translation.md`)
 
@@ -41,7 +41,65 @@ Status: decoded, not read (`10 / 17 = 58.82%` exact cipher words on `docs/_repla
 - [ ] physical — Not inspected in person at CAW-WBH Warsaw; only the digitized PDF scan (CAW-WBH I.301.8.665/1 p. 139 (companion copies: I.301.8.665/3 p. 92, I.301.8.665/4 p. 69)) was consulted.
 
 ## Period decipherment comparison
-A contemporary Polish Cipher Bureau Russian interlinear pencil decipherment exists on CAW-WBH I.301.8.665/3 p. 92 (with Polish translation on p. 91). We did not transcribe the Bureau pencil decipherment word-for-word from the archive scan, so we do not claim a word-for-word comparison.
+
+Contemporary Polish Cipher Bureau Russian interlinear pencil decipherment on **CAW-WBH I.301.8.665/3, PDF p. 92** (folio `371` / `324`, red `1358`, `Aralta, abaud N 108 46 gr. 26/11, 1800 Kaspij`, received `28/XI 1920`) and formal Polish translation on **PDF p. 91** (folio `370` / `323`, red `1358`, `Tłumaczenie szyfrogramu`, `Data przyjęcia: 28/XI 1920`).
+
+### Verbatim Period Transcriptions
+
+**Russian interlinear pencil (`I.301.8.665/3`, p. 92):**
+
+```text
+L1: комис(сару) опер
+L2: упр связи каспмо
+L3: ря прошу срочно
+L4: сообщить позы
+L5: вной ростов
+L6: а на дону а [crossed duplicate group] ст
+L7: раханью связь
+L8: имеем [cleartext: № 96 op] начра
+L9: дио [crossed: во] Волын
+L10: ец военком ябл
+L11: онский
+```
+
+**Polish translation (`I.301.8.665/3`, p. 91):**
+
+```text
+Do Komisarza Operac. Zarządu Służby Łączności morza Kaspijskiego.
+Proszę natychmiast zakomunikować sygnał Rostów na Donie i Astrachaniem
+Łączność mamy. posiadamy.
+Szef Radio Wołyniec.
+Kom. woj. [deleted initial] Jabłońskij
+```
+
+*(Note: `natychmiast` is inserted above `zakomunikować`; `posiadamy.` is added after `mamy.`)*
+
+### Word-by-Word Comparison with `reading.md`
+
+This target remains **`decoded, not read`** by key alone (**10 / 17 = 58.82%** exact cipher words). No word supplied or confirmed by the period text is counted as read by our key alone.
+
+| # | `reading.md` (key-alone status) | `decryption.txt` (`665/1 p. 139`) | Period pencil (`665/3 p. 92`) | Comparison |
+|---|---|---|---|---|
+| 1 | `[Комиссару]` (bracketed) | `коми[75]сару` | `комис(сару)` | **Confirmed/supplied by period text** (not counted as read by key alone) |
+| — | *(absent on `665/1 p. 139`)* | *(absent)* | `опер упр` | **Extra words on `665/3 p. 92`** (46-group copy adds *Оперативного управления* / *Operac. Zarządu*, omitted on the 45-group `665/1 p. 139` copy) |
+| 2 | `связи` (exact) | `связи` | `связи` | Exact match |
+| 3 | `Каспморя` (exact) | `каспморя` | `каспморя` | Exact match |
+| 4 | `[прошу]` (bracketed) | `про[18]у` | `прошу` | **Confirmed/supplied by period text** (not counted as read by key alone) |
+| 5 | `сро[ч]но` (exact) | `срочно` | `срочно` | Exact match |
+| 6 | `[сообщить]` (bracketed) | `сообщиа[67]` | `сообщить` | **Confirmed/supplied by period text** (not counted as read by key alone) |
+| 7 | `позивнои` (exact) | `позивнои` | `позывной` | Exact match (normalized Russian orthography on p. 92) |
+| 8 | `Ростова` (exact) | `ростова` | `ростова` | Exact match |
+| 9 | `на` (exact) | `на` | `на` | Exact match |
+| 10 | `[Дону]` (bracketed) | `дану` | `дону` | **Confirmed/supplied by period text** (resolves `665/1 p. 139` slip `дану`; not counted as read by key alone) |
+| 11 | `[Астрахань]` (bracketed) | `астаахьньу` | `астраханью` | **Corrected/supplied by period text** — instrumental case `Астраханью` ("with Astrakhan", matching the trailing `у` in `астаахьньу` and Polish *i Astrachaniem łączność mamy*; not counted as read by key alone) |
+| 12 | `[связь]` (bracketed) | `связь` | `связь` | **Confirmed by period text** (exact letters; bracketed on `665/1 p. 139` only at boundary; not recounted) |
+| 13 | `[имеем]` (bracketed) | `имем` | `имеем` | **Confirmed/supplied by period text** (followed by cleartext `№ 96 op`; not counted as read by key alone) |
+| 14 | `[начрадио]` (bracketed) | `[60]ачра[35]ио` | `начрадио` | **Confirmed/supplied by period text** (not counted as read by key alone) |
+| 15 | `Волинец` (exact) | `волинец` | `Волынец` | Exact match (`ы` vs `и`) |
+| 16 | `военком` (exact) | `военком` | `военком` | Exact match |
+| 17 | `Яблонски` (exact) | `яблонски` | `яблонский` | Exact match (p. 92 adds final `й`) |
+
+**Summary:** The period decipherment (`665/3 p. 92`) and Polish translation (`p. 91`) match all 10 key-read words, confirm all 7 bracketed words (specifically clarifying instrumental `Астраханью` — "with Astrakhan we have communication"), and reveal two words (`опер упр`) present on the 46-group `p. 92` copy that are absent on the 45-group `665/1 p. 139` copy. Because none of the period-supplied words are counted as read by the key alone, the key-alone count remains **10 / 17 (58.82%, `decoded, not read`)**.
 
 ## Key table (30 pairs: 25 published + 5 added here)
 - `key.tsv` uses the **published 25-pair KASPIJ table (`targets/kaspij1920/key.tsv`) plus 5 values added here** (`08=ч`, `14=ф`, `48=ш`, `65=ь`, `86=щ`, marked `added here` in `key.tsv`), for 30 pairs total. `05=ь` is omitted because it does not occur in any of the 8 batch dispatches.

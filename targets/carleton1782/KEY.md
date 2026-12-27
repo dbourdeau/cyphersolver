@@ -5,7 +5,7 @@ One message mixes three kinds of unit:
 | unit | how it is written | how it is read |
 |---|---|---|
 | spelled word | pairs marked with x or underlined, often with the first number written once and dittoed (`x21-1 -6 -7`) | line-letter on the Army List title page: line 1-29, then the letter's place in that line counted from the left (`&` counts; no Q on the page, Q has its own marks) |
-| word code | a plain pair (`5-19`) | one word from a table that is not identified: the second number is the word's first letter (a1 b2 c3 d4 e5 f6 g7 h8 i/j9 k10 l11 m12 n13 o14 p15 q16 r17 s18 t19 u20 v21 w22 x23 y24), the first its row in that letter's column (1-58, not alphabetical); 165 of the 174 codes fit (`followup_2026-11-14/structure_test/STRUCTURE.md`, found 14 Nov 2026) |
+| word code | a plain pair (`5-19`) | one word from a table that is not identified: the second number is the word's first letter (a1 b2 c3 d4 e5 f6 g7 h8 i/j9 k10 l11 m12 n13 o14 p15 q16 r17 s18 t19 u20 v21 w22 x23 y24), the first its row in that letter's column (1-58, not alphabetical); 166 of the 174 codes fit (`followup_2026-11-14/structure_test/STRUCTURE.md`, found here 14 Nov 2026 with 165, before 46-8 was re-read as 46-3 on 26 Dec 2026; the layout was described earlier by Leighton, 1985, and in S. Tomokiyo's reconstruction of the code, Cryptiana, 26 Apr 2026, https://cryptiana.web.fc2.com/code/haldimand.htm) |
 | clear | words, dates and suffixes written in the clear (`thither`, `6th`, `+eers`) | as written |
 
 ## Files

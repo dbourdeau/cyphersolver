@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "6705",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 6, ff. 836–837, PDF pp. 136–137 upper",
       "date": "5 November 1920",
       "year": 1920,
@@ -39,7 +39,7 @@
   },
   "conditions": {
     "first_date": "2026-12-12",
-    "last_date": "2026-12-12",
+    "last_date": "2026-12-25",
     "human_role": "Andrew Beling directed the work with AI agents.",
     "models": ["GPT-6.2 Sol (high)", "GPT-6.3 Astra (high)"],
     "attack": "ciphertext-only",
@@ -51,17 +51,18 @@
     {"date": "2026-12-12", "kind": "transcription", "result": "worked", "what": "Transcribed the entire two-leaf body, then corrected QAICE to QAIEE and STRAP to STVAP by visual review after the early searches. Kept both stain masks."},
     {"date": "2026-12-12", "kind": "solver", "result": "partial", "technique": ["simulated annealing", "language-model scoring"], "what": "Fitted a provisional width-26 order to the corrected scan with two short-group masks and one fitted end mask. The 523-slot screen and early padding attempts are preserved."},
     {"date": "2026-12-12", "kind": "control", "result": "worked", "what": "Reproduced all 160 saved trial rows in two offline rebuilds. The selected historical fit scores 1.16341074 per position and the strongest of 39 matched retrospective shuffles scores −0.01252059."},
-    {"date": "2026-12-12", "kind": "reading", "result": "partial", "what": "Froze the provisional Russian reading and English translation before historical checks. The preferred segmentation has 61 exact lexical forms of 76. Fifty-two survive both sets of near fits."}
+    {"date": "2026-12-12", "kind": "reading", "result": "partial", "what": "Froze the provisional Russian reading and English translation before historical checks. The preferred segmentation has 61 exact lexical forms of 76. Fifty-two survive both sets of near fits."},
+    {"date": "2026-12-25", "kind": "control", "result": "worked", "technique": ["statistical test"], "what": "Feng-Yi (Hamilton) Wang (PR #3905): the fixed order against 5,000 random orders of 26 columns, scored by the share of 58 common Russian letter pairs (control.py): 0.40698 against 0.24488 +/- 0.01771, z = +9.15, 0 of 5,000."}
   ],
   "outcome": {
-    "class": "not read",
-    "key": "partial",
+    "class": "read in part",
+    "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "The provisional 26-column rank and missing-slot arrangement were selected with a general Russian transliteration score using this cipher. The Russian and English interpretations were frozen after fitting.",
     "key_file": "key.json",
-    "key_evidence": "The preferred model round-trips the literal positions and beats all 39 fixed-width shuffled refits. Near-tied layouts constrain the reading but leave local ambiguity. The historical sources identify the cipher family and named people, without a same-message witness or held-out confirmation.",
+    "key_evidence": "The preferred model round-trips the literal positions and beats all 39 fixed-width shuffled refits. Near-tied layouts constrain the reading but leave local ambiguity. The historical sources identify the cipher family and named people, without a same-message witness. The same column order was found separately from the ciphertext of radiogram 764 (catalogue 12128, targets/kopp1920no764, issue #3670). The three missing positions of this wire are not confirmed that way.",
     "contribution": ["transcription", "key recovered"],
-    "verification": ["matched control"],
+    "verification": ["matched control", "statistical test", "key confirms"],
     "validation": {
       "date": "2026-12-12",
       "verdict": "weak",
@@ -71,13 +72,18 @@
       "score": 1.1634107388744348,
       "notes": "Best shuffled refit −0.01252059. Width and padding were selected on the observed telegram. Two plausible layouts score 1.16046 and 1.15545."
     },
+    "fraction_read": 0.803,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "61 of 76 words exact in evidence/frozen-reading/FIRST_SPANS.tsv; 14 corrected words and one possible initial are holes; STOP, ABZAC, the X separators, a loose Q and a lone mask are not counted. 52 of the 76 (68.4%) stay exact in every near-tied layout.",
     "provenance": "contributed",
     "credits": [
       {"who": "bourdeau", "role": "identification", "date": "2026-12-08", "note": "Catalogue survey identified the intercept, its route, date, serial and marked continuation.", "source": "https://cyphersolver.com/solve/6705.html"},
       {"who": "ajbeling", "role": "transcription", "date": "2026-12-12", "note": "With AI agents, transcribed both leaves and rechecked uncertain groups against the Warsaw copy.", "source": "evidence/groups.tsv"},
       {"who": "ajbeling", "role": "solution", "date": "2026-12-12", "note": "With AI agents, fitted and reproduced a provisional column order and supplied a separate marked reading.", "covers": "provisional order for dispatch 7950", "source": "RECOVERY.md"},
       {"who": "gemini4carbon", "role": "pointer", "note": "tttzqw with Gemini 4 Carbon published the frozen corpus, transliteration tool and related columnar controls that underpin the general reference model.", "source": "https://github.com/dbourdeau/cyphersolver/tree/main/targets/stomoniakov1921"},
-      {"who": "vandergalien", "role": "key or decipherment used", "note": "Prior related SALAMBO readings contribute period model training text only.", "source": "https://github.com/dbourdeau/cyphersolver/pull/1890"}
+      {"who": "vandergalien", "role": "key or decipherment used", "note": "Prior related SALAMBO readings contribute period model training text only.", "source": "https://github.com/dbourdeau/cyphersolver/pull/1890"},
+      {"who": "agp1p7", "role": "verification", "date": "2026-12-25", "note": "Added a control with 5,000 random column orders (z = +9.15, 0 of 5,000), with AI assistance (Gemini).", "source": "https://github.com/dbourdeau/cyphersolver/pull/3905"}
     ],
     "gaps": [
       {"item": "Short groups OQSE and TVIN and terminal service figure 526", "blocker": "workable", "detail": "The preferred model inserts one position at each short group and a third at the end. Two next-best placements nearly tie. None of the added positions constitutes visible ink."},
@@ -89,13 +95,17 @@
         "doc": "6705",
         "label": "Chicherin to Kopp, SALAMBO 7950",
         "language": "ru",
-        "state": "decoded, not read",
+        "state": "read in part",
+        "read_share": 0.803,
+        "cipher_words": 76,
+        "holes": 15,
+        "reading_review": {"grade": "B", "by": "PR review of #3905 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected Russian: the three telegrams sent to Nauen by mistake, Roza Radek's request, the trouble with no. 691. 61 of 76 words exact, 15 marked; 52 stay exact in every near-tied layout. Not compared with the scan."},
         "transcription": "ciphertext.txt",
         "decryption": "decryption.txt",
         "reading": "reading-ru.md",
         "translation": "translation.md",
         "summary": "The provisional reading reports three cipher telegrams sent to Nauen, a request from Roza Radek to send her relative to Moscow, and problems deciphering an earlier serial.",
-        "note": "The 61 exact lexical forms and 52 exact across both sets of near fits are local diagnostics against a 76-unit segmentation, outside the published reading extent."
+        "note": "61 of 76 words exact in the preferred layout, 52 in every near-tied layout. Corrected words and the possible initial K are holes."
       }
     ]
   }

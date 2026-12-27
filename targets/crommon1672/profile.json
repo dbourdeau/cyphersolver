@@ -128,7 +128,16 @@
    "result": "partial"
   },
   {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 225 tokens, 114 types, nl-modern order 4: reading -3.264 per letter; random keys -5.722 (z 8.4); key annealed onto shuffled ciphertext best -2.156 (mean -2.22, z -16.7); annealer on the real text -2.304. Verdict: underdetermined.", "result": "partial"},
-  {"date": "2026-12-23", "kind": "verification", "technique": ["key matching"], "what": "The letter rule, unchanged, tried on a passage of Amerongen to the Prince of Orange, 13 October 1672 (inv. 8564, scan 0226): 14 of 19 letter words found in the draft in clear, 1 at most for 400 shuffled alphabets; second run, after a script error (first run 9 of 18). 20 new word codes from the draft (addition_2026-12-23/). By Brice Dudout with Claude agents.", "result": "worked"}
+  {"date": "2026-12-23", "kind": "verification", "technique": ["key matching"], "what": "The letter rule, unchanged, tried on a passage of Amerongen to the Prince of Orange, 13 October 1672 (inv. 8564, scan 0226): 14 of 19 letter words found in the draft in clear, 1 at most for 400 shuffled alphabets; second run, after a script error (first run 9 of 18). 20 new word codes from the draft (addition_2026-12-23/). By Brice Dudout with Claude agents.", "result": "worked"},
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The letter rule, unchanged, on three more letters of Amerongen to the Prince of Orange, 1672-1673 (inv. 8564 scans 191, 670-671, 686-688), all with the clear words of the time: 161 of 168 words spelt in letters come out whole; 156 equal the clear word, 5 at most for 1,000 shuffled alphabets. 46 new word codes from the clear words (addition_2026-12-26/). The word list differs from that of the Maastricht letter.",
+   "result": "worked"
+  }
  ],
  "outcome": {"validation": {"date": "2026-12-22", "model": "nl-modern", "file": "validation.tsv", "tokens": 225, "types": 114, "tokens_per_type": 1.97, "score": -3.264, "nulls": {"random keys": {"n": 200, "mean": -5.722, "sd": 0.294, "max": -4.932, "z": 8.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.22, "sd": 0.062, "max": -2.156, "z": -16.7, "p": 1.0}}, "power": -2.304, "verdict": "underdetermined", "notes": "claimed per-occurrence score -3.264; polyphony 0.0; 16 unread tokens left out; annealer on the real text from random keys reached -2.304"}, 
   "class": "read",
@@ -168,6 +177,12 @@
     "note": "States General's office, 1672: the same letter in clear in the register of incoming secret letters",
     "date": "1672-06",
     "source": "Nationaal Archief 1.01.02, inv. 11670, scans 0549-0550"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-23",
+    "note": "Brice Dudout: the letter rule, unchanged, tested on another letter, of 13 October 1672 (now targets/amerongen1672)."
    }
   ],
   "texts": [

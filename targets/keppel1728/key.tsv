@@ -1,0 +1,297 @@
+# Key of both letters. Words: copied from the period code book made in 1730 for the next envoy in Berlin, Van Reede-Ginckel (Nationaal Archief 1.10.29
+# inv. 1227, plain numbers and carets 1-100; inv. 1226, carets from 101), only the numbers used here; not taken from these letters. The y with two dots of the books is given as y, as the cipher spells it.
+# Letters: rebuilt from the two letters and their clear texts (key_A.tsv, key_B.tsv) by the rule in derive_letters.py. Alphabet of 24 (i=j, u=v); the last switch number moves
+# the base letter on by its shift. "seen" = in which letter the number is supported by its clear text; "rule" = given only by the block rule.
+section	number	value	basis	places_A	places_B
+switch	19	shift 4	seen A+B	1	1
+switch	20	shift 5	rule	0	0
+switch	21	shift 6	seen A+B	1	1
+switch	49	shift 7	seen A+B	1	1
+switch	50	shift 8	seen A	1	0
+switch	51	shift 9	seen A+B	1	1
+switch	70	shift 10	seen A+B	1	1
+switch	71	shift 11	rule	0	0
+switch	72	shift 12	seen A+B	1	1
+switch	73	shift 13	seen A	1	0
+switch	74	shift 14	rule	0	0
+switch	75	shift 15	rule	0	0
+switch	100	shift 16	seen A+B	1	1
+switch	101	shift 17	seen A+B	1	1
+switch	102	shift 18	seen A+B	1	1
+switch	103	shift 19	rule	0	0
+switch	116	shift 20	rule	0	0
+switch	117	shift 21	seen A	1	0
+switch	118	shift 22	rule	0	0
+switch	143	shift 23	seen B	0	1
+switch	144	shift 0	rule	0	0
+switch	145	shift 1	rule	0	0
+switch	167	shift 2	rule	0	0
+switch	168	shift 3	seen A+B	1	1
+letter	1	y	seen A+B	3	4
+letter	2	y	seen A+B	3	2
+letter	3	y	seen A+B	3	1
+letter	4	b	seen A+B	4	4
+letter	5	b	seen A	3	0
+letter	6	b	seen A+B	6	1
+letter	7	e	seen A+B	6	3
+letter	8	e	seen A+B	1	1
+letter	9	e	seen A+B	5	3
+letter	10	f	seen A+B	6	5
+letter	11	f	seen A+B	2	3
+letter	12	f	seen A+B	4	1
+letter	13	i	seen A+B	3	3
+letter	14	i	seen A	2	0
+letter	15	i	seen A	4	0
+letter	16	m	seen A+B	7	3
+letter	17	m	seen A+B	3	1
+letter	18	m	seen A+B	4	1
+letter	22	p	seen A	3	0
+letter	23	p	rule	1	0
+letter	24	p	seen A	2	0
+letter	25	s	seen A+B	3	1
+letter	26	s	seen B	0	1
+letter	27	s	rule	1	0
+letter	28	u	seen A+B	4	2
+letter	29	u	seen A+B	2	3
+letter	30	u	seen A+B	1	3
+letter	31	w	seen A+B	1	2
+letter	32	w	seen A	3	0
+letter	33	w	seen A	4	0
+letter	34	z	seen A	2	0
+letter	35	z	seen A+B	1	1
+letter	36	z	rule	1	0
+letter	37	d	seen A+B	2	2
+letter	38	d	seen A	2	0
+letter	39	d	seen A+B	3	1
+letter	40	g	seen A+B	2	3
+letter	41	g	seen A	2	0
+letter	42	g	seen A+B	3	1
+letter	43	k	seen A+B	5	1
+letter	44	k	seen A	2	0
+letter	45	k	seen A+B	5	3
+letter	46	n	seen A+B	4	1
+letter	47	n	seen A	3	0
+letter	48	n	seen A+B	1	2
+letter	52	q	seen A+B	7	2
+letter	53	q	seen A	4	0
+letter	54	q	seen A	3	0
+letter	55	t	seen A+B	7	1
+letter	56	t	seen A+B	1	1
+letter	57	t	seen A+B	4	1
+letter	58	x	seen A+B	6	2
+letter	59	x	seen A+B	1	1
+letter	60	x	seen A+B	5	2
+letter	61	a	seen A+B	8	6
+letter	62	a	seen A	2	0
+letter	63	a	seen A+B	3	1
+letter	64	c	seen A+B	1	2
+letter	65	c	rule	0	0
+letter	66	c	seen A+B	1	2
+letter	67	h	seen A	2	0
+letter	68	h	seen A	5	0
+letter	69	h	seen A+B	1	2
+letter	76	l	seen B	0	3
+letter	77	l	seen A+B	2	3
+letter	78	l	seen A+B	6	2
+letter	79	o	seen A+B	2	1
+letter	80	o	seen A+B	5	2
+letter	81	o	seen A+B	2	2
+letter	82	r	seen A+B	2	1
+letter	83	r	rule	0	0
+letter	84	r	seen A+B	3	2
+letter	85	w	seen A+B	4	1
+letter	86	w	seen A	2	0
+letter	87	w	seen A	3	0
+letter	88	z	seen A+B	3	1
+letter	89	z	rule	1	0
+letter	90	z	seen A	3	0
+letter	91	c	seen A+B	2	4
+letter	92	c	seen A	1	0
+letter	93	c	seen A	3	0
+letter	94	f	seen A+B	3	1
+letter	95	f	seen A+B	1	1
+letter	96	f	seen A+B	1	3
+letter	97	i	seen A	2	0
+letter	98	i	seen A+B	2	1
+letter	99	i	seen A	7	0
+letter	104	m	seen A+B	2	3
+letter	105	m	seen A	2	0
+letter	106	m	seen A	2	0
+letter	107	p	seen A+B	2	5
+letter	108	p	rule	1	0
+letter	109	p	seen A	5	0
+letter	110	s	rule	0	0
+letter	111	s	rule	1	0
+letter	112	s	seen A	1	0
+letter	113	u	seen A+B	5	3
+letter	114	u	seen A+B	1	1
+letter	115	u	seen A+B	2	2
+letter	119	x	seen A+B	4	3
+letter	120	x	seen A+B	2	3
+letter	121	x	seen A+B	1	1
+letter	122	a	seen A+B	4	4
+letter	123	a	seen B	0	2
+letter	124	a	rule	1	0
+letter	125	d	seen A+B	2	2
+letter	126	d	rule	1	0
+letter	127	d	rule	0	0
+letter	128	g	seen A	4	0
+letter	129	g	seen A	2	0
+letter	130	g	seen A	3	0
+letter	131	k	seen A+B	4	2
+letter	132	k	seen A+B	2	1
+letter	133	k	seen A+B	2	1
+letter	134	n	seen A+B	4	4
+letter	135	n	seen A+B	4	2
+letter	136	n	seen A+B	2	2
+letter	137	q	seen A+B	3	2
+letter	138	q	seen A+B	3	1
+letter	139	q	rule	0	0
+letter	140	t	seen A+B	4	1
+letter	141	t	seen A+B	1	1
+letter	142	t	seen A	1	0
+letter	146	y	seen A+B	2	1
+letter	147	y	seen A+B	2	1
+letter	148	y	seen A+B	1	1
+letter	149	b	seen A+B	3	1
+letter	150	b	seen A+B	5	1
+letter	151	b	seen A	3	0
+letter	152	e	seen A+B	4	1
+letter	153	e	seen A	2	0
+letter	154	e	seen A	4	0
+letter	155	h	seen A+B	4	3
+letter	156	h	seen A+B	1	2
+letter	157	h	seen A	2	0
+letter	158	l	seen A+B	5	2
+letter	159	l	rule	3	0
+letter	160	l	seen A+B	1	2
+letter	161	o	seen A+B	2	5
+letter	162	o	seen A+B	1	1
+letter	163	o	rule	0	0
+letter	164	r	seen B	0	1
+letter	165	r	seen A	1	0
+letter	166	r	seen A	2	0
+word	201	aan	inv. 1227 scan 3	0	1
+word	224	aengaende	inv. 1227 scan 3	1	0
+word	285	aldaer	inv. 1227 scan 3	0	1
+word	305	geallieerde	inv. 1227 scan 3	1	0
+word	329	andere	inv. 1227 scan 3	1	0
+word	378	brengen	inv. 1227 scan 4	1	0
+word	380	buyten	inv. 1227 scan 4	2	0
+word	397	de Coning van	inv. 1227 scan 4	0	1
+word	411	daer van	inv. 1227 scan 4	0	1
+word	418	dat	inv. 1227 scan 4	3	1
+word	419	dat	inv. 1227 scan 4	2	0
+word	420	dat	inv. 1227 scan 4	3	0
+word	421	de	inv. 1227 scan 4	1	1
+word	422	de	inv. 1227 scan 4	2	0
+word	434	deselve	inv. 1227 scan 4	0	1
+word	435	deselve	inv. 1227 scan 4	1	0
+word	436	desen	inv. 1227 scan 4	1	0
+word	450	die	inv. 1227 scan 4	0	1
+word	451	die	inv. 1227 scan 4	0	1
+word	459	doen	inv. 1227 scan 4	2	0
+word	465	door	inv. 1227 scan 4	1	0
+word	478	een	inv. 1227 scan 4	0	1
+word	482	eenige	inv. 1227 scan 4	4	0
+word	492	en	inv. 1227 scan 4	1	0
+word	493	en	inv. 1227 scan 4	2	0
+word	495	en	inv. 1227 scan 4	1	0
+word	496	ende	inv. 1227 scan 4	2	1
+word	518	geen	inv. 1227 scan 4	2	0
+word	519	geene	inv. 1227 scan 4	1	0
+word	526	gemelde	inv. 1227 scan 4	1	0
+word	538	groot	inv. 1227 scan 4	0	1
+word	549	haere	inv. 1227 scan 4	1	0
+word	566	heeft	inv. 1227 scan 4	0	1
+word	571	heer	inv. 1227 scan 4	2	0
+word	577	hem	inv. 1227 scan 4	1	0
+word	582	het	inv. 1227 scan 4	2	0
+word	584	het	inv. 1227 scan 4	1	0
+word	585	het	inv. 1227 scan 4	1	0
+word	589	hier	inv. 1227 scan 4	2	1
+word	606	hoogst	inv. 1227 scan 4	1	0
+word	618	hy	inv. 1227 scan 4	3	0
+word	623	ick	inv. 1227 scan 4, written jck	0	1
+word	637	in	inv. 1227 scan 4	1	1
+word	639	in	inv. 1227 scan 4	1	0
+word	645	indien	inv. 1227 scan 4	1	1
+word	650	informeren	inv. 1227 scan 4	1	0
+word	651	geinformeert	inv. 1227 scan 4	1	0
+word	656	is	inv. 1227 scan 4	1	0
+word	658	is geweest	inv. 1227 scan 4	1	0
+word	661	kan	inv. 1227 scan 4	0	1
+word	666	konden	inv. 1227 scan 5	1	0
+word	667	komen	inv. 1227 scan 5	4	1
+word	669	konnen	inv. 1227 scan 5	2	0
+word	679	lang	inv. 1227 scan 5	1	0
+word	708	marcheren	inv. 1227 scan 5	1	0
+word	710	meede	inv. 1227 scan 5	1	0
+word	730	met	inv. 1227 scan 5	0	1
+word	742	mogen	inv. 1227 scan 5	0	1
+word	744	mogen werden	inv. 1227 scan 5	1	0
+word	745	mogte	inv. 1227 scan 5	2	0
+word	746	mogelyk	inv. 1227 scan 5	1	0
+word	751	na	inv. 1227 scan 5	1	0
+word	762	genomen	inv. 1227 scan 5	3	0
+word	765	niet	inv. 1227 scan 5	1	0
+word	774	nog	inv. 1227 scan 5	1	0
+word	782	of	inv. 1227 scan 5	1	0
+word	783	of	inv. 1227 scan 5	1	0
+word	786	ofte	inv. 1227 scan 5	1	0
+word	787	ofte	inv. 1227 scan 5	1	0
+word	793	om	inv. 1227 scan 5	0	1
+word	794	om	inv. 1227 scan 5	2	0
+word	801	onder	inv. 1227 scan 5	1	0
+word	807	omtrent	inv. 1227 scan 5	2	0
+word	808	op de	inv. 1227 scan 5	1	0
+word	809	op	inv. 1227 scan 5	1	0
+word	821	prins	inv. 1227 scan 5	0	1
+word	857	sal	inv. 1227 scan 5	1	0
+word	858	sal	inv. 1227 scan 5	3	0
+word	866	seer	inv. 1227 scan 5	2	0
+word	874	syn	inv. 1227 scan 5	1	1
+word	875	syn	inv. 1227 scan 5	1	1
+word	881	synde	inv. 1227 scan 5	0	1
+word	889	soo	inv. 1227 scan 5	1	0
+word	892	soodanig	inv. 1227 scan 5	1	0
+word	901	soude	inv. 1227 scan 5	2	0
+word	902	souden	inv. 1227 scan 5	1	0
+word	904	souden mogen	inv. 1227 scan 5	1	0
+word	905	souden syn	inv. 1227 scan 5	1	0
+word	914	te	inv. 1227 scan 5	2	1
+word	915	te	inv. 1227 scan 5	2	0
+word	916	te	inv. 1227 scan 5	4	1
+word	921	ten	inv. 1227 scan 5	0	1
+word	927	tot	inv. 1227 scan 5	0	1
+word	934	tractaet	inv. 1227 scan 5	0	1
+word	936	troupes	inv. 1227 scan 5	1	0
+word	939	tyd	inv. 1227 scan 5	1	1
+word	942	van	inv. 1227 scan 5	1	1
+word	943	van	inv. 1227 scan 5	2	2
+word	945	van	inv. 1227 scan 5	1	0
+word	947	van de	inv. 1227 scan 5	1	1
+word	948	van den	inv. 1227 scan 5	1	1
+word	954	van wegen	inv. 1227 scan 5	0	1
+word	958	veel	inv. 1227 scan 5	1	0
+word	970	voor	inv. 1227 scan 6	0	1
+word	971	voor	inv. 1227 scan 6	1	0
+word	989	UE.	inv. 1227 scan 6	0	1
+caret word	6^	wat	inv. 1227 scan 6	1	0
+caret word	12^	werd	inv. 1227 scan 6	0	1
+caret word	14^	werden	inv. 1227 scan 6	2	1
+caret word	15^	werden	inv. 1227 scan 6	0	1
+caret word	19^	werken	inv. 1227 scan 6	1	0
+caret word	27^	wille	inv. 1227 scan 6	1	0
+caret word	120^	het Keyserlyke hof	inv. 1226 scan 2	0	1
+caret word	160^	Weenen	inv. 1226 scan 2	0	1
+caret word	255^	Syne Majesteit van Pruyssen	inv. 1226 scan 3, written Sijne Maj:t van Pruijssen	2	0
+caret word	258^	Syne Majesteit	inv. 1226 scan 3, written Sijne Maj:t	1	0
+caret word	265^	het hof van Pruyssen	inv. 1226 scan 3	0	1
+caret word	317^	de Ceurfurst van de Palts	inv. 1226 scan 3, written de Ceurf:t van de Palts	2	0
+caret word	318^	Syne Ceurfurstelyke Doorluchtigheid	inv. 1226 scan 3, written Sijne Ceurf:e D:d	1	0
+caret word	334^	Gulichs en Bergsche Successie	inv. 1226 scan 3	1	0
+caret word	346^	het huys van Wolffenbuttel	inv. 1226 scan 3	0	1
+caret word	449^	de beneden rhyn	inv. 1226 scan 3	1	0
+caret word	520^	de Staet	inv. 1226 scan 4	1	0
+caret word	541^	de Griffier Fagel	inv. 1226 scan 4	1	0

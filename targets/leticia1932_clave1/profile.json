@@ -257,6 +257,12 @@
    "kind": "control",
    "what": "bdudout (PR #2622): shuffled-key control on the two short texts, no held-out portion; accepted for these two texts only because the key was validated on No. 143 and Pasto No. 17 (maintainers' decision, 17 Dec 2026). Not rerun by the review: its Spanish corpus is not shipped.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "README rule of 14 Nov 2026 on one-digit slips applied: 01 (s) for 91 (d) in dirigido (No. 359) and cumplido (No. 358), surviving period key, the 0 confirmed on the image. dirigióse stays a hole (83 is one digit from both 88 and 81). 233 of 246 (0.947).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -267,9 +273,9 @@
   "contribution": [
    "transcription"
   ],
-  "fraction_read": 0.939,
+  "fraction_read": 0.947,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Words, probable and unresolved as holes: 231 of 246 cipher words certain across the five texts (112/118 earlier three: No. 143 26/26, Pasto No. 17 57/59, Tunja No. 359 29/33; 119/128 the two added 17 Dec: Of. No. 13 102/109, No. 358 17/19) = 0.939. Counts from reading_ext.md, reproduced in the review of #2622 (17 Dec 2026).",
+  "fraction_read_source": "Words, probable and unresolved as holes: 233 of 246 cipher words certain across the five texts (No. 143 26/26, Pasto No. 17 57/59, Tunja No. 359 30/33, Of. No. 13 102/109, No. 358 18/19) = 0.947. Before: 231 of 246 = 0.939 (review of #2622, 17 Dec 2026); dirigido and cumplido added on 27 Dec 2026 by the README rule on one-digit slips (01 for 91; NOTES).",
   "verification": [
    "statistical test",
    "historical consistency"
@@ -352,7 +358,7 @@
     "translation": "translation_lot2.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.879,
+    "read_share": 0.909,
     "summary": "The Bolívar regiment's ratings of 2nd Lt. Alberto Lara (intelligence, memory, military spirit), sent to the Jefatura at Puerto Asís on request.",
     "reading_review": {
      "grade": "B",
@@ -394,11 +400,11 @@
     "translation": "translation_ext.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.895,
+    "read_share": 0.947,
     "summary": "A short list of character ratings of 2nd Lt. Lara: frank and firm, good military conduct, needs watching because he likes drink, selfless, energetic, makes himself respected and liked by his subordinates, hard-working.",
     "floor_used": false,
     "cipher_words": 19,
-    "holes": 2,
+    "holes": 1,
     "reading_review": {
      "grade": "B",
      "by": "PR review of #2622 (AI agent, for the maintainers); not a person",
@@ -412,12 +418,12 @@
   "key_file": "key_minguerra_clave1.tsv",
   "gaps": [
    {
-    "item": "No. 359: three probable words and one unresolved number; Pasto No. 17: two probable words",
+    "item": "No. 359: two probable words and one unresolved number; Pasto No. 17: two probable words",
     "blocker": "illegible",
     "detail": "proofread by Brice Dudout (proofreading_c03.txt in leticia1932)"
    },
    {
-    "item": "Of. No. 13: 7 probable words; No. 358: 2 probable words",
+    "item": "Of. No. 13: 7 probable words; No. 358: 1 probable word",
     "blocker": "illegible",
     "detail": "clerk's slips or doubtful numbers; no second reading of the images"
    }

@@ -1,0 +1,168 @@
+{
+ "schema_version": 1,
+ "target": "lavradio1830santarem",
+ "title": "The Marquês de Lavradio to the Visconde de Santarém, Rome, 18 October 1830 (not in the catalogue): one word in numbers",
+ "documents": [
+  {
+   "id": "lavradio18oct1830",
+   "read": "read",
+   "shelfmark": "Arquivo do Ministério dos Negócios Estrangeiros, Lisbon (as the edition says; original not seen); Correspondência do 2.º Visconde de Santarém, ed. Rocha Martins, vol. III, pp. 315-316",
+   "date": "18 October 1830",
+   "year": 1830,
+   "country": "Italy",
+   "route": "Marquês de Lavradio to the Visconde de Santarém",
+   "language": "Portuguese",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 7,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/correspondenciac03sant/page/316/mode/1up",
+    "notes": "warrofua, with Anthropic Claude, from the page images (issue #3742); compared number by number with the page image in the review: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One number for one letter, 1 to 25.",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "kept",
+  "distinct_symbols": 6
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "None found for this letter; the key comes from the project's own work on two letters of 1829."
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "warrofua, with Claude, applied the project's key for the letters of 1829 (issue #3742).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: numbers compared with the page image, decoded again; p. 339 seen.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 7,
+   "verdict": "not applicable",
+   "notes": "Short text; see NOTES.md, Checks"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "The key had been recovered by this project from two letters of the same writer of 1829.",
+  "key_evidence": "AUSTRIA without a change; the same matter in clear on p. 339.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: passage found and deciphered (issue #3742).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3742"
+   }
+  ],
+  "contribution": [
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "1 of 1 cipher words given whole by the attested values of key.tsv; words with a placed, corrected or open sign are holes.",
+  "gaps": [
+   {
+    "item": "Two letters of 1829 in the same key",
+    "blocker": "not-attempted",
+    "detail": "Read in the hunt from scanned text; not yet transcribed from the images."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "lavradio18oct1830",
+    "label": "The Marquês de Lavradio, Rome, to the Visconde de Santarém, 18 October 1830 (vol. III p. 316)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "pt",
+    "state": "read",
+    "cipher_words": 1,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "The Holy See waits for an answer from Austria before it recognises D. Miguel.",
+    "note": "No hole in 1 cipher word.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3742 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "On p. 339 the same writer says in clear that the government waited only for the approval of the Austrian cabinet."
+    }
+   }
+  ]
+ }
+}

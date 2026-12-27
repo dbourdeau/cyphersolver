@@ -21,6 +21,10 @@ GPT-6.3 Astra (high) ran the ciphertext-only width screen and 39 selected-width 
 
 Polish intercept staff preserved the ciphertext. Daniel Bourdeau’s catalogue survey identified the dispatch and its continuation. G. A. Belov and the editorial board published the circular in 1959, and G. A. Galoyan cited their edition in 1977. The Stomoniakov solver and frozen language corpus by tttzqw with Gemini 4 Carbon and earlier Berlin and Kopp work by Craig Vander Galien and collaborators supplied method and training precedent. This contribution adds the full Warsaw transcription, its independently fitted provisional order and the link to the previously published circular. [Attribution and scope](PRIOR_ART.md)
 
+## Control of 25 December 2026
+
+Feng-Yi (Hamilton) Wang (PR #3893) compared the order with 5,000 random orders of 26 columns, scored by the share of 58 common Russian letter pairs: 0.38691 against 0.2328 ± 0.01284, z = +12.00, 0 of 5,000 as high. The order came from a search on the same telegram, so the figure shows that the output is Russian; it does not test the order on another telegram. The word count is unchanged. [Script](control.py) · [Result](control_results.json)
+
 ## Reading
 
 [reading_ru.md](reading_ru.md) gives the key output as Russian sentences and [translation_en.md](translation_en.md) gives them in English, both made on 24 December 2026 with AI agents (Claude Opus 5.6). Square brackets mark every corrected letter, so all 30 holes can be seen. Braces mark the two words whose spelling is taken from the 1959 print, the surnames Ульманису and Мееровицу. The other 28 corrections were already in the reading of 12 December, made before the print was found. `python3 -I check_marks.py` checks each mark against [words.tsv](words.tsv). The scan was not opened again for these two files, and no letter of the transcription was changed. No person has checked them.

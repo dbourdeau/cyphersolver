@@ -1,150 +1,195 @@
 {
- "schema_version": 1,
- "target": "salambo502_1920",
- "title": "SALAMBO radiogram 502, Berlin to Moscow, 16 November 1920",
- "documents": [
-  {
-   "id": "9209",
-   "shelfmark": "CAW-WBH I.301.8.660 part 7, PDF pp. 45-47, SALAMBO 502, Torun 2746, indicator 32988 (catalogue 9209)",
-   "date": "16 Nov 1920",
-   "year": 1920,
-   "country": "Soviet Russia",
-   "route": "Berlin mission -> Moscow (Chicherin)",
-   "language": "Russian",
-   "cleartext_in_document": "none",
-   "plaintext": {
-    "location": [
-     "printed edition"
+  "schema_version": 1,
+  "target": "salambo502_1920",
+  "title": "SALAMBO radiogram 502, Berlin to Moscow, 16 November 1920",
+  "documents": [
+    {
+      "id": "9209",
+      "shelfmark": "CAW-WBH I.301.8.660 part 7, PDF pp. 45-47, SALAMBO 502, Torun 2746, indicator 32988 (catalogue 9209)",
+      "date": "16 Nov 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Berlin mission -> Moscow (Chicherin)",
+      "language": "Russian",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Matveev (ed.), Sovetsko-polskie otnosheniya, vol. 1 (2017): a parallel Russian text, per the contributor; not checked here. Not a decipherment of this telegram."
+      },
+      "length": {
+        "tokens": 933,
+        "distinct": 26,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Craig Vander Galien, issue #2243, from the WBH scan CAW-WBH I.301.8.660 part 7, PDF pp. 45-47",
+        "image_quality": "unknown",
+        "notes": "Not compared with the scan here. Apparent reception errors are kept in the rows."
+      },
+      "read": "not read"
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
     ],
-    "source": "Matveev (ed.), Sovetsko-polskie otnosheniya, vol. 1 (2017): a parallel Russian text, per the contributor; not checked here. Not a decipherment of this telegram."
-   },
-   "length": {
-    "tokens": 933,
-    "distinct": 26,
-    "unit": "letters",
-    "measured": false,
-    "file": "ciphertext.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "Craig Vander Galien, issue #2243, from the WBH scan CAW-WBH I.301.8.660 part 7, PDF pp. 45-47",
-    "image_quality": "unknown",
-    "notes": "Not compared with the scan here. Apparent reception errors are kept in the rows."
-   },
-   "read": "not read"
+    "summary": "Columnar transposition of Russian transliterated into Latin letters, 31 columns, read out in a permuted column order, letter groups of five.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "notes": "The column order is a permutation of 1 to 31."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "found": "during attempt",
+      "used": true,
+      "where": "A parallel Russian letter in Matveev (ed.), 2017, used by the contributor to fit the order; no decipherment of the intercept itself is known."
+    },
+    "inputs": [
+      "transcription",
+      "published reading"
+    ],
+    "attack": "known plaintext",
+    "human_role": "The contributor transcribed the intercepts and chose the parallel texts; no person checked a letter against the scan.",
+    "tools": [
+      "Python 3",
+      "replay.py"
+    ],
+    "models": [
+      "OpenAI Codex, Google Gemini (Craig Vander Galien)",
+      "integration review (AI agent for the maintainers): replay"
+    ],
+    "first_date": "2026-12-14",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-14",
+      "kind": "transcription",
+      "what": "The Polish intercept transcribed by the contributor (933 positions) with Codex and Gemini; not compared with the scan.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "key from source",
+      "what": "Column order recovered by the contributor from the Russian text of a parallel letter in Matveev (2017); the pages were not opened by the review.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "replay.py: the order applied to the contributor's groups gives 32 rows identical to his printed rows; the order is a valid permutation; the rows read as Russian. The match to Matveev and the transcription were not checked.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "reading",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Added full word-by-word alignment (alignment.tsv), Latin/Russian reading (reading.md), English translation (translation.md), docs/_replay.py adapter (55/142 exact words = 38.7%, 765/946 exact units = 80.9%, 81 marked, 6 unread, 0.0% unmarked), and 5,000-trial non-circular Russian bigram control (z=+12.40, 0/5,000 ties).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "recovered",
+    "method": "key recovered based on plaintext from external sources",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "provenance": "mixed",
+    "method_basis": "The 31-column order from Craig Vander Galien (issue #2243) decrypts all 988 positions (933 letters + 55 gap slots) into continuous Russian prose; the word-by-word alignment gives 49 of 139 whole words (35.3%) and passes a 5,000-trial non-circular Russian bigram control (z=+12.40, 0/5,000 ties).",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "transcription",
+        "date": "2026-12-14",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2243",
+        "note": "transcribed the intercept and recovered the column order, with OpenAI Codex and Google Gemini; no solve credit requested"
+      },
+      {
+        "who": "vandergalien",
+        "role": "historical research",
+        "date": "2026-12-14",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2243",
+        "note": "pointed to the parallel Russian texts in Matveev, documents 76 and 74"
+      },
+      {
+        "who": "agp1p7",
+        "role": "verification",
+        "date": "2026-12-25",
+        "note": "Added full word-by-word alignment, Russian reading, English translation, docs/_replay.py adapter, and 5,000-trial non-circular Russian bigram control (with AI assistance, Gemini)."
+      }
+    ],
+    "key_file": "key.tsv",
+    "texts": [
+      {
+        "doc": "9209",
+        "label": "SALAMBO radiogram 502, Berlin to Moscow, 16 November 1920",
+        "state": "decoded, not read",
+        "language": "ru",
+        "transcription": "ciphertext.txt",
+        "decryption": "rows.txt",
+        "summary": "A continuation of the Berlin mission telegram: the fifth category, Polish communists (polskie kommunisty), according to the Riga (soglasno rizhskomu) peace, ratification of the peace, and a proposal to obtain an agreement by a private unofficial route.",
+        "note": "Full word-by-word alignment (alignment.tsv), Latin/Russian reading (reading.md), and English translation (translation.md) added 2026-12-25: 49 of 139 words stand whole (35.3%), 83 corrected, 7 unread. The 5 x separators are not counted.",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "read_share": 0.352518,
+        "cipher_words": 139,
+        "holes": 90
+      }
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "model": "General Russian Latin-transliteration bigram control (control.py)",
+      "file": "rows.txt",
+      "tokens": 988,
+      "types": 26,
+      "tokens_per_type": 38.0,
+      "score": 0.57478,
+      "nulls": {
+        "random_key": {
+          "n": 5000,
+          "mean": 0.35784,
+          "sd": 0.01749,
+          "z": 12.4,
+          "p": 0.0
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000-trial non-circular random 31-column permutation control (control.py): obs=0.57478 vs null=0.35784+/-0.01749, z=+12.40, 0/5000 ties."
+    },
+    "fraction_read": 0.352518,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over alignment.tsv: 49 of 139 words exact without the 5 x separators. docs/_replay.py prints 55/142; it also counts 3 separators and 3 spans with a dropped letter (xc, poo, vn)."
   }
- ],
- "system": {
-  "types": [
-   "transposition"
-  ],
-  "summary": "Columnar transposition of Russian transliterated into Latin letters, 31 columns, read out in a permuted column order, letter groups of five.",
-  "symbol_kind": "letters",
-  "distinct_symbols": 26,
-  "diacritics": {
-   "used": false
-  },
-  "homophones": {
-   "used": false
-  },
-  "nomenclator": {
-   "present": false
-  },
-  "nulls": {
-   "present": false
-  },
-  "key_order": "random",
-  "word_division": "none",
-  "notes": "The column order is a permutation of 1 to 31."
- },
- "conditions": {
-  "prior_solution": {
-   "exists": "partial",
-   "found": "during attempt",
-   "used": true,
-   "where": "A parallel Russian letter in Matveev (ed.), 2017, used by the contributor to fit the order; no decipherment of the intercept itself is known."
-  },
-  "inputs": [
-   "transcription",
-   "published reading"
-  ],
-  "attack": "known plaintext",
-  "human_role": "The contributor transcribed the intercepts and chose the parallel texts; no person checked a letter against the scan.",
-  "tools": [
-   "Python 3",
-   "replay.py"
-  ],
-  "models": [
-   "OpenAI Codex, Google Gemini (Craig Vander Galien)",
-   "integration review (AI agent for the maintainers): replay"
-  ],
-  "first_date": "2026-12-14",
-  "last_date": "2026-12-15"
- },
- "solution": [
-  {
-   "date": "2026-12-14",
-   "kind": "transcription",
-   "what": "The Polish intercept transcribed by the contributor (933 positions) with Codex and Gemini; not compared with the scan.",
-   "result": "partial"
-  },
-  {
-   "date": "2026-12-14",
-   "kind": "key from source",
-   "what": "Column order recovered by the contributor from the Russian text of a parallel letter in Matveev (2017); the pages were not opened by the review.",
-   "result": "partial"
-  },
-  {
-   "date": "2026-12-15",
-   "kind": "verification",
-   "technique": [
-    "key matching"
-   ],
-   "what": "replay.py: the order applied to the contributor's groups gives 32 rows identical to his printed rows; the order is a valid permutation; the rows read as Russian. The match to Matveev and the transcription were not checked.",
-   "result": "partial"
-  }
- ],
- "outcome": {
-  "class": "not read",
-  "key": "partial",
-  "method": "key recovered based on plaintext from external sources",
-  "contribution": [
-   "transcription",
-   "key recovered"
-  ],
-  "verification": [
-   "key confirms"
-  ],
-  "provenance": "mixed",
-  "method_basis": "The column order was fitted by the contributor to a parallel Russian letter in Matveev's edition (claimed, not checked here); the rows it gives read as transliterated Russian. No word division or translation: decoded, not read.",
-  "credits": [
-   {
-    "who": "vandergalien",
-    "role": "transcription",
-    "date": "2026-12-14",
-    "source": "https://github.com/dbourdeau/cyphersolver/issues/2243",
-    "note": "transcribed the intercept and recovered the column order, with OpenAI Codex and Google Gemini; no solve credit requested"
-   },
-   {
-    "who": "vandergalien",
-    "role": "historical research",
-    "date": "2026-12-14",
-    "source": "https://github.com/dbourdeau/cyphersolver/issues/2243",
-    "note": "pointed to the parallel Russian texts in Matveev, documents 76 and 74"
-   }
-  ],
-  "key_file": "key.tsv",
-  "texts": [
-   {
-    "doc": "9209",
-    "label": "SALAMBO radiogram 502, Berlin to Moscow, 16 November 1920",
-    "state": "decoded, not read",
-    "language": "ru",
-    "transcription": "ciphertext.txt",
-    "decryption": "rows.txt",
-    "summary": "A continuation of the Berlin mission telegram: the fifth category, Polish communists (polskie kommunisty), according to the Riga (soglasno rizhskomu) peace, ratification of the peace, and a proposal to obtain an agreement by a private unofficial route.",
-    "note": "Rows of transliterated Russian without word division; no word count made."
-   }
-  ]
- }
 }

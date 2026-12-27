@@ -72,7 +72,7 @@
       "date": "2026-12-25",
       "kind": "key from source",
       "technique": ["key matching"],
-      "what": "Clear header ダイサンゴウ identifies Table 3 (shift=+2 mod 44) of the 1877 Army kana tables (C09084568800 / targets/kagoshima1879/dudout/key.tsv); 86/86 (and 82/82 strict) match vs max 0/86 for other shifts and 16/86 for 1,000 random alphabets.",
+      "what": "Clear header ダイサンゴウ identifies Table 3 (shift=+2 mod 44) of the 1877 Army kana tables (C09084568800 / targets/kagoshima1879/dudout/key.tsv); independently confirmed #1 across all 22 tables via blind Japanese n-gram scoring (1-gram z=+2.70, 2-gram z=+4.13, 3-gram z=+4.18, and the sole table with 9/9 valid Japanese dakuten).",
       "result": "worked"
     },
     {
@@ -93,6 +93,13 @@
       "kind": "literature search",
       "what": "Located Terauchi's exact 16:35 reply (C06060666600, Table 7: 支那語ノ通弁ハ本部ニ於テ仕向ケル筈別ニ心配ヲ要セズ) and audited all 11 company commanders of the 10th Infantry Regiment in NDL PID 2387727 (Meiji 27 officer roster) + JACAR: 0 China-language links found; kept ダイツウホエ openly marked as [... 2].",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "verification",
+      "technique": ["statistical test"],
+      "what": "Replaced the circular 86/86 self-comparison with an independent blind 22-table Japanese language-model test built from six other Meiji Japanese targets in this repo (1,742 base-kana tokens; hiroshima1894 excluded): Table 3 ranks #1 on 1-gram (z=+2.70), 2-gram (z=+4.13, margin +0.8296), 3-gram (z=+4.18), and dakuten validity (sole 9/9), and beats all 44 shifts and 1,000 random alphabets. Systematic JACAR searches also confirmed that June 1894 5th Division HQ outgoing drafts/war diaries are not online (documented in Open avenues).",
+      "result": "worked"
     }
   ],
   "outcome": {"validation": {"date": "2026-12-25", "verdict": "not applicable", "notes": "A known table, named in clear in the telegram, was applied; no key was fitted to the text."}, 
@@ -100,7 +107,7 @@
     "key": "not applicable",
     "method": "read with known key",
     "key_evidence": "Clear header ダイサンゴウ explicitly names Table 3 of the 1877 Imperial Japanese Army 22-table kana system (JACAR C09084568800; Satoshi Tomokiyo, Cryptiana meijiarmy.htm; targets/kagoshima1879/dudout/key.tsv), independently verified on sibling telegram C06060728700 (Table 3 with contemporary translation) in the same volume.",
-    "method_basis": "Clear header ダイサンゴウ identifies Table 3 of the 1877 Army kana tables (C09084568800 / targets/kagoshima1879/dudout/key.tsv), matching 86/86 (100.00%) unambiguous core signs vs max 0/86 for the other 43 shifts and 16/86 for 1,000 random alphabets.",
+    "method_basis": "Clear header ダイサンゴウ identifies Table 3 of the 1877 Army kana tables (C09084568800 / targets/kagoshima1879/dudout/key.tsv); independent blind Japanese scoring across all 22 tables using six other Meiji targets in this repo (1,742 tokens, hiroshima1894 excluded) ranks Table 3 #1 on 1-gram (z=+2.70), 2-gram (z=+4.13, margin +0.8296), 3-gram (z=+4.18), and dakuten validity (sole 9/9), beating all 44 shifts and 1,000 random alphabets.",
     "contribution": [
       "transcription",
       "catalogue correction",

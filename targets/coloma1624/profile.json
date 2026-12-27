@@ -1,0 +1,211 @@
+{
+ "schema_version": 1,
+ "target": "coloma1624",
+ "title": "The Spanish ambassador in London to Olivares, 2 July 1624 (BNE Mss/9373, ff. 235-236v)",
+ "documents": [
+  {
+   "id": "letter",
+   "read": "not read",
+   "shelfmark": "Madrid, Biblioteca Nacional de España, Mss/9373, ff. 235-236v",
+   "date": "2 July 1624",
+   "year": 1624,
+   "country": "England",
+   "route": "Spanish ambassador in London (Carlos Coloma, by the library's record) -> Count-Duke of Olivares",
+   "places": {
+    "from": "London",
+    "to": "Madrid"
+   },
+   "language": "Spanish",
+   "pages": 4,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 863,
+    "distinct": 175,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://bnedigital.bne.es/bd/card?oid=0000139724&site=bdh",
+    "image_quality": "good",
+    "notes": "One reader (a model), rechecked with the key known. The inner margin of f. 235v hides part of about ten line ends."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Syllables written as other syllables with the same vowel, in rows; low numbers for letters; three-figure numbers and marked signs probably words, mostly without a value.",
+  "symbol_kind": "digits and letters",
+  "word_division": "none",
+  "distinct_symbols": 175,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "names",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found by the contributor in a brief web search. Simancas and printed editions not checked.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Carlos Ortega (coforfe) directed the work. No person has checked the signs or the reading.",
+  "tools": [
+   "Python solver restricted to rows of syllables",
+   "shuffled-table tests"
+  ],
+  "models": [
+   "Claude (Claude Code), run by Carlos Ortega"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The key of coloma1622 does not fit.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis",
+    "language-model scoring"
+   ],
+   "what": "Search restricted to rows, ten lines set aside.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Frozen table tested once on the ten lines: beat all 2,000 shuffled tables. The contributor's own record; not repeated here.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Loose signs added from context; many sentences still do not parse.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers' review: key applied to all 57 lines, 863 groups, gives the contributor's text; lines 1-4 of f. 235r compared with a published crop of the scan.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Search on the signs with ten lines set aside, by the contributor's account.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.725,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "264 of 364 words have no mark. This is an upper limit: some unmarked strings are not words.",
+  "verification": [
+   "matched control",
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "not applicable",
+   "notes": "Not run by the maintainers. The contributor reports a held-out test on ten lines (p = 0.0005)."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 11987.",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "coforfe",
+    "role": "solution",
+    "note": "Transcription, key, reading and translation, with Claude Code; CC BY 4.0.",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3963"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "49 signs without a value, among them _xi_, 139 and 140",
+    "blocker": "workable",
+    "detail": "other letters of Coloma of 1623-24 in this table would help"
+   },
+   {
+    "item": "29 probable values",
+    "blocker": "workable",
+    "detail": "added from context"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "letter",
+    "label": "The cipher passages",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "decoded, not read",
+    "read_share": 0.725,
+    "cipher_words": 364,
+    "holes": 100,
+    "floor_used": false,
+    "summary": "The writer complains of the freedom with which people write, and mentions subsidies and the clergy. Few sentences are complete."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository. Contributor's repository: https://github.com/coforfe/carta-londres-1624"
+ }
+}

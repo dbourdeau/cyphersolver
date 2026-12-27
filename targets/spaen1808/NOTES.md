@@ -47,12 +47,21 @@ ones; i/j and u/v count as one letter. 179 values are read in decipherments, 22 
 
 Codes in `key.tsv`: A6 = No6, the annex; the other codes are those of the table.
 
+`siblings/` holds our transcriptions of the thirteen letters and of their decipherments, with `key-provenance.tsv`,
+which gives for every value what it rests on (Team CIARA, for #3666, 25 Dec 2026; CC BY 4.0; not checked by a person).
+
 ## Checked in the review (25 Dec 2026)
 
 - Scan 87 right: the decipherment of the annex reads word for word as given. Scan 81 right: lines L1-L13 of the letter compared
   by eye at 1800 px; they agree (group 38 looks like 793; both 793 and 795 give *pa*).
 - The word count was made again from `key.tsv` with a separate word list: the same 105 of 138 and 46 of 46.
-- Not checked: scan 82, and the thirteen Kassel letters behind the key.
+- Not checked: scan 82, and twelve of the thirteen Kassel letters behind the key. Of the letter O03 (inv. 273, scan 424 right), all 15
+  lines of numbers were compared with the scan when `siblings/` came in (PR #4097, 26 Dec 2026): 145 numbers, all agree.
+  Its decipherment was not compared.
+- 621 is "le (le-quel)" in `key.tsv`, from the decipherment of K21. `siblings/key-provenance.tsv` still prints "laiss", a guess from the
+  sense of the Van Spaen letter that no decipherment supports; Team CIARA withdrew it (PR #4299). The letter's *laissera* stays a hole.
+- 79 of the 2,000 groups in the thirteen letters (70 numbers) have no value in any key file of this folder, 14 of the 181 in O04 among them
+  (Brice Dudout, review of PR #4097, 26 Dec 2026). Team CIARA counted the same and withdrew "no words missing" for O04 in `siblings/README.md` (PR #4299).
 
 ## Transcription doubts
 

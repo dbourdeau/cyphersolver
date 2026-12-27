@@ -1,0 +1,183 @@
+{
+ "schema_version": 1,
+ "target": "ljs455",
+ "title": "Alchemical recipes with a passage in invented signs, Penn LJS 455, ff. 60v-61r (catalogue 12202)",
+ "documents": [
+  {
+   "id": "ljs455-f60v-61r",
+   "read": "not read",
+   "shelfmark": "University of Pennsylvania, Kislak Center, LJS 455, ff. 60v-61r (OPenn images 0294_0123 and 0294_0124)",
+   "date": "about 1400 (Penn's dating of the paper)",
+   "year": 1400,
+   "country": "Egypt",
+   "route": "unknown (a passage in a book)",
+   "language": "unknown",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None. Clear recipe text stands before and after each run; the remark after the passage scorns whoever wrote it so."
+   },
+   "length": {
+    "tokens": 333,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "OPenn master TIFFs, 3859 x 5039; based on the second copy in research/hunt_2026-12-23/penn3, doubtful signs settled by eye",
+    "image_quality": "good",
+    "notes": "43 sign classes named by shape. The file has 354 tokens: 333 signs, 18 line labels and 3 break marks. The split between small hooks and angles is a judgement."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "undetermined"
+  ],
+  "summary": "Detached signs (Arabic letter shapes, digit shapes, crosses, angles, arches) inside clear recipes; the order is not random, but one sign for one Arabic letter does not fit.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 43,
+  "diacritics": {
+   "used": "unknown"
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "sibling_key": "none",
+  "notes": "The upright stroke is 98 of 333 signs and stands before the hook sign 22 times."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found: Penn's record, Digital Scriptorium, web searches (Dudout, 23-24 Dec 2026, and this session). Transformation of Knowledge (2006), p. 110, not seen.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "The user chose the target; no intervention in the work.",
+  "tools": [
+   "OPenn images",
+   "Python",
+   "numba",
+   "OpenITI texts"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "access",
+   "what": "Fetched the two master scans from OPenn and read the two earlier sessions' copies and tests.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Settled one transcription of 333 signs in 43 classes on the masters, from the earlier second copy.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "what": "Three web searches for another copy of either work in the volume: only Penn's own records.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "solver",
+   "technique": [
+    "language-model scoring"
+   ],
+   "what": "Free model, each sign any letters, trigram Arabic (run.py): gives passable Arabic from shuffled signs too, so it decides nothing.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "statistics",
+   "technique": [
+    "repeat/pattern analysis"
+   ],
+   "what": "Order of the signs against 3,000 shuffles (struct_test.py): repeated pairs 142 against 122, p < 0.001; not random.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Annealed substitution with the clear context given, four treatments of the upright stroke, with shuffles and artificial ciphers (runsa.py, sweep.py): no readable text.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Upright and hook kept in place, the rest shuffled (decide.py): the real text ranks 14th of 31, controls first in 11 of 12. One sign for one Arabic letter unlikely.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "Upright as a null: unlikely by the same test (17th of 21, controls 6 of 6). Upright joined to a neighbour: not decided, too many classes (decide2.py).",
+   "result": "ruled out"
+  }
+ ],
+ "outcome": {
+  "method": "not solved",
+  "method_basis": "No reading. One sign for one Arabic letter was tested against shuffles and artificial ciphers and does not fit.",
+  "contribution": [
+   "transcription"
+  ],
+  "class": "not read",
+  "key": "none",
+  "fraction_read": 0,
+  "verification": [
+   "none"
+  ],
+  "gaps": [
+   {
+    "item": "The whole passage, 333 signs",
+    "blocker": "no-key-material",
+    "detail": "No key in the volume, no second copy found."
+   }
+  ],
+  "notes": "Attempted, open, 24 Dec 2026. Catalogue 12202 stays in the catalogue.",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "First note on the signs in the repository, with two copies and tests of his own (PR #3455); the project's own hunt found them separately the same day (catalogue 12202)",
+    "date": "2026-12-23",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/3455"
+   }
+  ],
+  "provenance": "project"
+ }
+}

@@ -215,6 +215,12 @@
     "key matching",
     "statistical test"
    ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "literature search",
+   "what": "minimumnz (issue #4109): five items in this code from The Hague to Van Dedem found in NA 1.02.20 inv. 885 (1798-1802, 1,298 groups), three with the clerk's glosses and two matched with the ministry's plain drafts in 2.01.08 inv. 119 and inv. 52. Texts and 469 code values in hague1798/; the main table is unchanged. Review: the 1799 table alone places 45 of 55 and 145 of 187 pieces of two or more letters in order in the two drafts, against at most 23 and 74 for 20 shuffled tables.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -319,6 +325,13 @@
     "date": "2026-12-09",
     "note": "Brice Dudout, with AI agents: the code identified in the 1803 dispatches of inv. 347 (lead 7051), table extended to 754 codes and tested blind on No. 29 (PR #1575)",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1575"
+   },
+   {
+    "who": "minimumnz",
+    "role": "new cipher with solution",
+    "date": "2026-12-26",
+    "note": "Five items in the same code from The Hague to Van Dedem, 1798-1802 (NA 1.02.20 inv. 885), with their glosses or plain drafts, transcription, Dutch texts, translations and 469 code values (hague1798/, issue #4109, CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4109"
    }
   ],
   "notes": "Resolved from the contemporary Foreign Ministry decipherment on NL-HaNA 2.01.08 inv. 346 scans 0644-0645 (Exh. 17 Aug 1799), correcting DECODE's dispatch date from 26 Aug 1799 (the Duplicaat reception docket) to 10 July 1799 and reconstructing 629 lexical/syllabic + 7 control entries of Van Dedem's 1798-1800 Dutch Constantinople Croiset-style codebook across seven Dutch dispatches in inv. 346 (building on Brice Dudout's 1 Dec 2026 transcription and French/Dutch identification in PR #1252, dudout/)."

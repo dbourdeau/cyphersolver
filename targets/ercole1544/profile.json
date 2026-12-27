@@ -341,8 +341,8 @@
    "id": "ercole-1554-c117",
    "read": "not read",
    "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera G, Gonzaga, Ercole (cardinale), sfasc. I, cc. 117r-118r (catalogue 1554)",
-   "date": "not stated (about May 1544 is a proposal)",
-   "year": "unknown",
+   "date": "6 May 1544 (from the clear minute in the register; the leaves are undated)",
+   "year": 1544,
    "country": "Italy",
    "route": "unknown",
    "language": "Italian",
@@ -350,9 +350,9 @@
    "cleartext_in_document": "none",
    "plaintext": {
     "location": [
-     "none"
+     "separate collection"
     ],
-    "source": "No decipherment found. Printed correspondence and the Mantua copialettere were not checked."
+    "source": "No decipherment on the leaves. A clear minute, worded differently, is in Ercole's register, Biblioteca Apostolica Vaticana, Barb. lat. 5792, ff. 53r-54v; one sentence is quoted by Brunelli (DBI)."
    },
    "length": {
     "tokens": 2919,
@@ -731,7 +731,7 @@
    "key recovered"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "Aymeloglu's recount of 29 Nov 2026 (aymeloglu/README.md), second transcription: 1,001 of 1,340 word units sure on cc. 174r-175v and 601 of 779 on cc. 78r-79r, 1,602 of 2,119 together (75.6%); 406 more are probable and not counted. WAINUT's first reading (385 of 786 and 636 of 1,023 words in sentences with no [...]) is lower. The seven letters of catalogue 1554 are decoded, not read (c. 114r read in part by Dudout, 50 of 117 words sure) and are outside this figure.",
+  "fraction_read_source": "Aymeloglu's recount of 29 Nov 2026 (aymeloglu/README.md), second transcription: 1,001 of 1,340 word units sure on cc. 174r-175v and 601 of 779 on cc. 78r-79r, 1,602 of 2,119 together (75.6%); 406 more are probable and not counted. WAINUT's first reading (385 of 786 and 636 of 1,023 words in sentences with no [...]) is lower. The seven letters of catalogue 1554 are outside this figure: five are decoded, not read; c. 114r is read in part by Dudout (50 of 117 words sure) and cc. 117r-118r in part (470 of 764 word units sure, opus56_c117/).",
   "fraction_read": 0.756,
   "verification": [
    "contemporary decipherment",
@@ -801,6 +801,18 @@
     "note": "catalogue 1556, c. 175r: two blind transcriptions, an arbitration and a blind shape plate (dudout/c175r_2711/), read in part with WAINUT's key: 290 of 340 words sure",
     "date": "2026-11-27",
     "source": "PR #1011"
+   },
+   {
+    "who": "hoangtrang1717",
+    "role": "transcription",
+    "note": "catalogue 1554, letter 5, cc. 117r-118r: second transcription (not blind), reading in part and translation, all made by Claude Opus 5.6 (Anthropic) with WAINUT's key; opus56_c117/",
+    "date": "2026-12-25"
+   },
+   {
+    "who": "hoangtrang1717",
+    "role": "identification",
+    "note": "cc. 117r-118r dated Mantua, 6 May 1544 from a clear minute in Barb. lat. 5792, ff. 53r-54v, found by Claude Opus 5.6 (Anthropic) from Aymeloglu's study of the register",
+    "date": "2026-12-25"
    }
   ],
   "gaps": [
@@ -1050,12 +1062,25 @@
    },
    {
     "doc": "ercole-1554-c117",
-    "label": "Catalogue 1554, Letter 5, cc. 117r-118r: the French cross the Po",
-    "transcription": "transcription_0117_0118.txt",
-    "decryption": "decryption_0117_0118.txt",
+    "label": "Catalogue 1554, Letter 5, cc. 117r-118r: Ercole Gonzaga to Ferrante Gonzaga, Mantua, 6 May 1544; the French cross the Po",
+    "transcription": [
+     "transcription_0117_0118.txt",
+     "opus56_c117/transcription_0117_0118.txt"
+    ],
+    "decryption": [
+     "decryption_0117_0118.txt",
+     "opus56_c117/decryption_0117_0118.txt"
+    ],
+    "reading": "opus56_c117/reading_0117_0118.md",
+    "translation": "opus56_c117/translation_0117_0118.md",
     "language": "it",
-    "state": "decoded, not read",
-    "summary": "The longest piece and the weakest. Seems to concern the French taking Luzzara and crossing the Po, and instructions to the master of the horse. Decoded, not read."
+    "state": "read in part",
+    "cipher_words": 764,
+    "holes": 294,
+    "read_share": 0.615,
+    "reading_review": {"grade": "B", "by": "PR review of #3946 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in full as Italian against the English: a connected letter that can be followed from start to end, with nine bracketed proposals and two open codes. build.py was rerun and gives the same files and counts. 264 of the words rest on signs where the two transcriptions differ and are not counted. Neither the cipher images nor the register were opened by this reviewer."},
+    "summary": "Ercole explains why he refused to let troops be mustered on his land, quoting what messer Camillo wrote in Ferrante's name, and reports the week: the French took Luzzara and crossed the Po on Sunday, and took Casalmaggiore on Monday. Read in part (Claude Opus 5.6, 25 Dec 2026) from two transcriptions, WAINUT's and a second one; dated from a clear minute in the register Barb. lat. 5792, ff. 53r-54v.",
+    "note": "470 of 764 word units sure (both transcriptions give the signs), 734 verbatim from the second, 19 repaired, 9 proposed, 2 open codes. The second transcription was not blind. No person has checked the reading; no reading_review is claimed."
    },
    {
     "doc": "ercole-1554-c119",
@@ -1101,7 +1126,8 @@
   ],
   "key_file": [
    "key.tsv",
-   "aymeloglu/key.tsv"
+   "aymeloglu/key.tsv",
+   "opus56_c117/key_values.tsv"
   ],
   "fraction_read_unit": "words"
  }

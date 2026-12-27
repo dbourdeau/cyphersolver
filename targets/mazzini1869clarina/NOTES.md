@@ -1,7 +1,7 @@
-# Catalogue 11064: Giuseppe Mazzini to unnamed 'Fratelli', May 1869
+# Catalogue 11064 and VMMMMCCIII: Giuseppe Mazzini to unnamed 'Fratelli', May 1869, and to the friends in Naples, May 1870
 
-Status: read in part. 11 of 14 cipher words read with nothing supplied; 38 of 46 numbers give the reading's letter
-(docs/_replay.py). Three holes, one over the short-text floor of two: two place names the numbers do not give as printed,
+Status: read in part. 14 of 17 cipher words read with nothing supplied; 50 of 58 numbers give the reading's letter
+(docs/_replay.py). VMMMMCCIII (3/3) is read; 11064 (11/14) is read in part: three holes, one over the short-text floor of two: two place names the numbers do not give as printed,
 and one misprinted line number (Gen[ova]).
 
 ## What it is
@@ -13,6 +13,10 @@ following of Genoa, Milan and the Centre assured; work must be pushed in Salerno
 planned for 1869 did not happen; the same plan returns in 1870 (targets/mazzini1870, mazzini1870giarrizzo). The mention
 of Salerno and the Clarina key (which Mazzini assigns to Naples in 1870) suggest a southern committee; that is our
 inference, not the edition's.
+
+Added 25 Dec 2026 from issue #3935 (warrofua): VMMMMCCIII, "Agli Amici di Napoli", [Genoa, May 1870], vol. LXXXIX pp. 207-208; autograph in the Museo del Risorgimento, Rome; a bare row (89:222)
+of Malcolm McBratney's census, not in the catalogue. Mazzini explains why the rising is put off and says that 29 (a bare code number) is needed in the south and the north, and then in the centre. It is written
+in the same month as the letter that names the Clarina as the key for Naples, so here the key is attested for the correspondence itself.
 
 ## The system and the key
 
@@ -32,12 +36,12 @@ Printed type, one page (p. 336, leaf n333 of scrittieditiedin87mazz). The doubts
 - 11064 g14 `II.16.9.VI.2.3., etc.` - read: ####.; checked: image (p. 336, leaf n333, zoomed), decode, transcription (the Gemini agent's); key gives maod.; a place or person, not identified.
 Two readers: Claude's image transcription and the Gemini agent's agree group for group. No blind sheet: clean print.
 
-- none other: the remaining nine groups are clean in print and give their words as printed.
+- none other: the remaining nine groups of 11064 and the three of VMMMMCCIII are clean in print and give their words as printed.
 
 ## Remaining gaps
 
 - g01 and g14 (two places) and g05 (Gen[ova]) - blocker: needs-physical-access (the autograph in Rome).
-- Bare code numbers 19., 24.23.25., 40., 41. - blocker: open-codes.
+- Bare code numbers 19., 20., 21., 23., 24., 25., 29., 40., 41. - blocker: open-codes.
 
 ## Escalation
 
@@ -67,7 +71,7 @@ checked, so it is counted in neither target.
 ## Checks
 
 - `python3 replay.py --write`; `python3 docs/_replay.py mazzini1869clarina --check`: reproduces (every difference marked).
-- `python3 control.py`: 11/11 checkable words; 2000 line-wise shuffles max 2.
+- `python3 control.py`: 14 of 14 checkable words with the real key; 2000 line-wise shuffles give mean 0.01, max 2.
 - `docs/_check_profile.py`: valid. `docs/_check_terms.py`: 0. `docs/_check_reading.py`: last line in the PR.
 
 ## Who
@@ -75,3 +79,5 @@ checked, so it is counted in neither target.
 William L. L. Williams V (williamsv) directed the work. The Gemini agent (Google) followed Mazzini's own note to the Clarina
 key and made the first transcription. Anthropic Claude Opus 5.5 (lead) checked the key letter and every group on the page
 images and wrote this folder.
+
+VMMMMCCIII (25 December 2026): warrofua, with Claude (issue #3935; CC BY 4.0).

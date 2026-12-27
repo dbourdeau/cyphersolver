@@ -1,10 +1,10 @@
 # Enrique Estrada to Álvaro Obregón, 11 May 1916: a telegram in the RDTU table
 
-**Read in part.** 1 telegram from Estrada to Obregón, all in one four-row table, RDTU. 17 of 26 cipher words are exact under the table (65.4%); the 9 holes are listed with their blockers under Remaining gaps.
+**Read in part.** 1 telegram from Estrada to Obregón, all in one four-row table, RDTU. 16 of 26 cipher words are exact under the table (61.5%); the 10 holes are listed with their blockers under Remaining gaps.
 
 | Telegram | Date | From → to | Cipher words | Holes | Read | English |
 |---|---|---|---:|---:|---:|---|
-| [5784](telegrams/5784/reading.md) | 1916-05-11 | Enrique Estrada → Álvaro Obregón | 26 | 9 | 65.4% | [English](telegrams/5784/translation.md) |
+| [5784](telegrams/5784/reading.md) | 1916-05-11 | Enrique Estrada → Álvaro Obregón | 26 | 10 | 61.5% | [English](telegrams/5784/translation.md) |
 
 ## What the telegrams say
 
@@ -36,7 +36,7 @@ The originals are in the Fondo Álvaro Obregón of the Fideicomiso Archivos Plut
 
 ## Remaining gaps
 
-- 5784: z (y), ochn (ocho), trdinta (treinta), ontce (once), quinientns (quinientos), cuarensa (cuarenta) - blocker: needs-physical-access; the digit as read gives a wrong letter; only another copy (the sent form or the copy to Calles) could show whose slip it is
+- 5784: z (y), ochn (ocho), cjento (ciento), trdinta (treinta), ontce (once), quinientns (quinientos), cuarensa (cuarenta) - blocker: needs-physical-access; the digit as read gives a wrong letter; only another copy (the sent form or the copy to Calles) could show whose slip it is
 - 5784: bat?llones (batallones), regimientos?os (regimientos), b? (de) - blocker: illegible; one digit too faint to read, or signs repeated, on the only copy
 
 ## Escalation
@@ -54,7 +54,7 @@ The originals are in the Fondo Álvaro Obregón of the Fideicomiso Archivos Plut
 - ?3 (in *regimientos*, second repeated group) - read: ?; checked: image, decode; 53 or 63, inside a repeated *-os* group
 - 45 (in *revista*, formerly 4?) - read: 45 (RDTU/45 = v); checked: internal green-channel image check (24 Dec 2026, 4/4 controls matched), decode
 - 08 (for *y* after *cuarensa*, formerly 68) - read: 08 (RDTU/08 = y); checked: internal green-channel image check (24 Dec 2026), decode
-- 18 (in *ciento*, formerly 19) - read: 18 (RDTU/18 = i); checked: internal green-channel image check (24 Dec 2026), decode
+- 19 (sign 85, in *ciento*) - read: 19 (RDTU/19 = j, giving *cjento*, marked `[ciento]` as a hole); checked: image, decode; enlarged side-by-side crop (24 Dec 2026) against clear 18 (sign 113) and clear 19 (sign 76) matches the typewriter's 9 (closed upper bowl, straight right descender hooking left at baseline, open lower-left quadrant), reverting an earlier 18 reading
 - 9? (first sign of the last typed line, in *de*) - read: ?; checked: image, decode; smudged
 - 09 (for *y*) - read: 09; checked: image, decode, transcription; 09 or 08 (the first pass read 08, which would give the *y* the sense needs); read as 09, which gives *z*
 - 21 (in *batallones*) - read: 21; checked: image, decode, transcription; first digit faint (2 or 3), the first pass left it unread

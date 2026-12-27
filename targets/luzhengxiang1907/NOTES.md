@@ -1,4 +1,4 @@
-# Lu Zhengxiang (陸徵祥) at The Hague, Hong (洪) book: 8572 read, 8569 and 8574 read in part; 8567, 8568, 8570, 8571, 8573 decoded, not read
+# Lu Zhengxiang (陸徵祥) at The Hague, Hong (洪) book: 8569 and 8572 read, 8574 read in part; 8567, 8568, 8570, 8571, 8573 decoded, not read
 
 Status: read in part, open avenues
 
@@ -19,7 +19,7 @@ Commons facsimile on 17 Dec 2026 (clear copy, every group of the form, the word 
 | pair | item | facsimile, PDF pages | sender, year | characters | groups / words on the form | slips left out |
 |---|---|---|---|---|---|---|
 | V2-074 | vol. 2 item 74 | vol. 2 part 03 (https://upload.wikimedia.org/wikipedia/commons/b/bb/SSID-12447206_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_2_part_03.pdf), pp. 4, 6 | Liang Cheng, Washington, 1907 | 36 | 29 / 31 | 7447 (處, two figures swapped), 6763 (茲) |
-| V2-106 | vol. 2 item 106 | vol. 2 part 08 (https://upload.wikimedia.org/wikipedia/commons/7/7f/SSID-12447206_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_2_part_08.pdf), pp. 1, 3 | Lu, The Hague, 1907 | 25 | 20 / 22 | none; 5167 紹 kept probable (row 3 group 4: 43516 or 43576) |
+| V2-106 | vol. 2 item 106 | vol. 2 part 08 (https://upload.wikimedia.org/wikipedia/commons/7/7f/SSID-12447206_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_2_part_08.pdf), pp. 1, 3 | Lu, The Hague, 1907 | 25 | 20 / 22 | none; 5167 紹 was probable (row 3 group 4: 43516 or 43576) until 27 Dec 2026 |
 | V2-119 | vol. 2 item 119 | vol. 2 part 08, pp. 22, 24 | Lu, The Hague, 1907 | 40 | 32 | none |
 | V2-120 | vol. 2 item 120 | vol. 2 part 08, pp. 25, 27 | Lu and Qian Xun (駐和錢 in the clear copy's heading), The Hague, 1907 | 50 | 40 | 0711 (group written with four figures) |
 | V2-137 | vol. 2 item 137 | vol. 2 part 09 (https://upload.wikimedia.org/wikipedia/commons/3/33/SSID-12447206_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_2_part_09.pdf), pp. 18, 20 | Lu and Qian Xun, The Hague, 1907 | 23 | 19 / 21 (faded) | none |
@@ -38,6 +38,34 @@ entered as probable, 卮 struck. 1333 = 宗 / 1353 = 寄 (Paris 7157 and Sa Yint
 replaces 宗 in `key.tsv`; 1333 does not occur in these telegrams. The 37 context values of the issue (戰, 第, 紛, 爭, 解 ..., and the day 軫) and the
 Yao #2182 values are kept apart in `proposals.tsv` and are never counted as read.
 
+### Eight more pairs (issue #4387, Vincent Johansson with Google Gemini, 27 Dec 2026)
+Three more items of the same edition keep both the clear copy and the form; for five telegrams of Lu the clear text is printed in
+清代軍機處電報檔匯編, vol. 31 (Commons SSID-13737666). The contributor read all forms and clear texts again without correcting anything;
+every slip or doubtful figure is an exclusion in `parallels.py`.
+
+| pair | form | clear text | sender, year | characters | left out |
+|---|---|---|---|---|---|
+| V6-081 | vol. 6 part 04, p. 33 | same file, p. 32 | Qian Xun, Rome, 1909 | 10 | 6970 |
+| V5-025 | vol. 5 part 16, p. 19 | same file, p. 17 | Huang Gao, 1907 | 26 | 4832 (underlined slip) |
+| V9-005 | vol. 9 part 11, pp. 7-8 | same file, p. 6 | Wu Tingfang, Washington, 1909 | 76 | 2010, 3817, 6784, 7636 |
+| V2-178 | vol. 2 part 11, p. 23 | vol. 31 no. 339, p. 156 | Lu, The Hague, 1907 | 36 | 0367, 0633, 4552, 4625, 7454 |
+| V2-182 | vol. 2 part 11, p. 29 | vol. 31 no. 367, p. 169 | Lu, The Hague, 1907 | 41 | 0694, 4276, 5167 |
+| V2-199 | vol. 2 part 16, p. 2 | vol. 31 no. 584, p. 247 | Lu, Naples, 1908 | 13 | 0523 |
+| V3-204 | vol. 3 part 01, p. 6 | vol. 31 no. 613, p. 265 | Lu, Cairo, 1908 | 19 | none |
+| V3-206 | vol. 3 part 01, p. 9 | vol. 31 no. 639, p. 277 | Lu, 1908 | 22 | 0393, 2315, 2419 |
+
+Together 243 positions, 225 with a value, 166 codes, no conflict with the first six pairs; all fourteen pairs give 243 codes.
+14 codes of the eight telegrams become sure: 假 0523, 向 0760, 期 2852, 轉 6308, 酌 6564, 遵 6718, 誥 6845, 難 7063, 陽 7196 (new) and
+即 0347, 代 0388, 奏 1227, 未 2974, 紹 5167 (probable before). 5167: the form of V2-182 has the groups 43516 71629, as V2-106, and is
+clear; the print of V2-182 has 昭 there, a slip for 紹, so V2-182 itself is not counted as a witness.
+Checked on the Commons images by the maintainers' review: V5-025 and V2-182 with their clear texts (first round), and the forms of
+V6-081, V9-005, V2-178, V2-199 and V3-206 (second round, 1920 px): the groups that carry these values agree. The third
+group of V9-005 row 4 (51403) is covered by a gloss and could be 57403; 各 0751 also stands clear in row 8. V3-204 and the clear texts
+of the second round were not opened. Brice Dudout's agent read six of the pairs separately from small images; the differences
+were settled by the contributor on larger ones.
+Test: vol. 2 item 180 (catalogue 11402, printed clear text in vol. 31 no. 360) was kept out of the pairs. Without it the fourteen
+pairs and the key give 19 of its 25 characters, all right, and no wrong one; six codes have no value.
+
 ## Book
 The Hong book of the Waiwubu (1902), rebuilt in `targets/qing1909t331` (Daniel Bourdeau) and `targets/qing1909t331/hong7150`
 (Andrew Beling, with AI agents). The receiving dockets of items 272 and 276 note 洪 in red by hand. The figure stream of
@@ -46,13 +74,14 @@ and 8572 the clerk put a dot at a nearly fixed place in each group (column 1 aft
 column 4 after 1), which marks the same boundaries; on 8572 the dots of 68228 and 94499 sit one figure off. The six parallel
 pairs above follow the same cut.
 
-## Key (17 Dec 2026)
-`key.tsv`: 126 values that occur in the eight telegrams. Grade C (106): the six parallel pairs (63 of their codes occur here),
+## Key (17 Dec 2026, extended 27 Dec 2026)
+`key.tsv`: 135 values that occur in the eight telegrams. Grade C (120): the fourteen parallel pairs (89 of their codes occur here),
 the docket of 8572, Sa Yintu 2199 (Beling, #2254), the Paris 7157 quotation (Vander Galien, #1873, as in `targets/qingsa1909`),
-and the PR #1873 strict table (the key tested in T1). Grade P (19): 5167 紹, 0181 又, the day 江, and values outside the strict
+and the PR #1873 strict table (the key tested in T1). Grade P (14): 0181 又, the day 江, and values outside the strict
 table (t331 grade P, 7150 after test). One marker (3163 洪). `key_k0plus.tsv` is the key of 14 Dec 2026, kept as it was; the
 decode of that date is in the git history. Values from parallels that changed a grade: 祥 4499, 部 6500, 法 2379, 者 4814,
-飭 7620, 電 6981 (P → C); 外 1672 (P → C, Paris 7157). `proposals.tsv`: 54 values (17 from Yao #2182, 37 context values of #2596).
+飭 7620, 電 6981 (P → C); 外 1672 (P → C, Paris 7157). `proposals.tsv`: 46 values (12 from Yao #2182, 34 context values of #2596); eight
+of the 54 of 17 Dec 2026 were confirmed by the pairs of #4387 and moved to the key.
 
 ## Test of the book on Lu's telegrams (pre-registered, before any decoding)
 Plan, keys and script hashed and time-stamped (RFC 3161, DigiCert, 14 Dec 2026 11:00:28 GMT). Key = the stricter table of
@@ -102,36 +131,36 @@ Counts (one code = one character = one word; sure = grade C; probable, proposed 
 | cat. | item | codes | sure | probable | proposed | no value | sure share | state |
 |---|---|---|---|---|---|---|---|---|
 | 8572 | 274 (vol. 3) | 10 | 9 | 1 | 0 | 0 | 90 % | read (short-text floor: 1 hole) |
-| 8569 | 96 (vol. 2) | 33 | 28 | 1 | 4 | 0 | 84.8 % | read in part |
+| 8569 | 96 (vol. 2) | 33 | 31 | 0 | 2 | 0 | 93.9 % | read (short-text floor: 2 holes) |
 | 8574 | 278 (vol. 3) | 21 | 17 | 1 | 3 | 0 | 81.0 % | read in part |
-| 8567 | 91 (vol. 2) | 15 | 8 | 3 | 3 | 1 | 53.3 % | decoded, not read |
-| 8568 | 94 (vol. 2) | 31 | 17 | 3 | 6 | 5 | 54.8 % | decoded, not read |
-| 8570 | 272 (vol. 3) | 163 | 103 | 16 | 40 | 4 | 63.2 % | decoded, not read |
-| 8571 | 273 (vol. 3) | 80 | 42 | 5 | 19 | 14 | 52.5 % | decoded, not read (burned for tests) |
-| 8573 | 276 (vol. 3) | 26 | 14 | 2 | 2 | 8 | 53.8 % | decoded, not read |
+| 8567 | 91 (vol. 2) | 15 | 11 | 1 | 2 | 1 | 73.3 % | decoded, not read |
+| 8568 | 94 (vol. 2) | 31 | 19 | 3 | 4 | 5 | 61.3 % | decoded, not read |
+| 8570 | 272 (vol. 3) | 163 | 113 | 12 | 34 | 4 | 69.3 % | decoded, not read |
+| 8571 | 273 (vol. 3) | 80 | 45 | 5 | 16 | 14 | 56.3 % | decoded, not read (burned for tests) |
+| 8573 | 276 (vol. 3) | 26 | 16 | 1 | 1 | 8 | 61.5 % | decoded, not read |
 
-Counted texts (read or read in part): 8572, 8569, 8574, 54 of 64 words read (84.4 %). Over all eight: 238 of 379 codes sure.
-8569 and 8574 are under the read bar (95 %; the short-text floor allows 2 holes; they have 5 and 4): read in part. Both build
-one sentence from end to end:
-- 8569: 和會需員，可否由大部[向]法部商調員外施{紹}常，飭[令][遵]陸速來參贊會務，至盼。祥。[軫] "The Conference needs staff: could the
-  Ministry [ask] the Ministry of Justice to transfer the under-secretary Shi {Shao}chang, and order him to come quickly [by land]
+Counted texts (read or read in part): 8572, 8569, 8574, 57 of 64 words read (89.1 %). Over all eight: 261 of 379 codes sure
+(54 of 64 and 238 of 379 before the pairs of #4387). 8569 is read under the short-text floor (2 holes). 8574 is under it (4 holes):
+read in part. Both build one sentence from end to end:
+- 8569: 和會需員，可否由大部向法部商調員外施紹常，飭[令]遵陸速來參贊會務，至盼。祥。[軫] "The Conference needs staff: could the
+  Ministry ask the Ministry of Justice to transfer the under-secretary Shi Shaochang, and [order] him to come quickly by land
   to assist the Conference?" The docket (item 96) has the same request (請調法部員外郎施紹常參贊會務).
 - 8574: [補][送]會約，除[第]十二約外，{餘}十三件均批准存儲。祥。有 "… the Conference conventions: apart from [No.] twelve, the {other}
   thirteen are all ratified and deposited." Docket (item 278): 爲補送會約事.
-8570 has 63 % sure codes, but its 40 proposed values (the convention titles, 期, 條 ...) sit in almost every clause: decoded,
-not read. 8567, 8568, 8571 and 8573 are under 60 %.
+8570 has 69 % sure codes, but its 34 proposed values (the convention titles, 條 ...) sit in almost every clause: decoded,
+not read. 8571 is under 60 %; 8567, 8568 and 8573 are between 60 and 75 %, under the 80 % of a partial reading.
 - **8574 alignment.** The code stream starts after the whole first group 31630 (marker 3163 + one figure), because the clear word
   "haiti" follows that group on the form.
-- **8571** stays burned for tests (held out for T2). With the added group the decode now has 42 sure codes of 80.
+- **8571** stays burned for tests (held out for T2). With the added group and the pairs of #4387 the decode has 45 sure codes of 80.
 - **Dockets of 8567-8569** (vol. 2 items 91, 94, 96, read on the facsimile): 銷假回和乞代奏由 (8567); 駐使事已遵陽電接洽，又預会應有
   敕諭由 (8568, cursive, our reading); 和会需員，請向法部員外郎施紹常參贊… (8569, cursive, our reading). They were aligned after
   decoding; no value is taken from them. 会 is kept as written on the dockets.
-- **One-digit neighbours.** 0318 (8567, 續 5318), 6845 and 0279 (8568, 駐 7845, 到 0299), 7756 (8570, 辦 6756), 3473 and 2421
+- **One-digit neighbours.** 0318 (8567, 續 5318), 6845 (its own value 誥, from V5-025, gives no sense here) and 0279 (8568, 駐 7845, 到 0299), 7756 (8570, 辦 6756), 3473 and 2421
   (8571, 會 3493, 時 3421) are each one figure from a sure value that the sense wants. The key is rebuilt, not the period book,
   so the one-digit rule (README Conventions, 14 Nov 2026) does not apply: they stay holes.
 
 ## Remaining gaps
-- 8569: 紹 5167 (probable), [向] 0760, [令] 0391, [遵] 6718 and the day [軫] 6272 (proposed) - blocker: workable; a parallel clear text with these codes in the same edition (vols. 2-9), or a second form with 5167
+- 8569: [令] 0391 and the day [軫] 6272 (proposed) - blocker: workable; a parallel clear text with these codes in the same edition (vols. 2-9)
 - 8574: [補] 4888, [送] 6653, [第] 5873 (proposed) and 餘 7636 (probable) - blocker: workable; a parallel clear text with these codes; 4888 and 6653 are also in 8570
 - 8572: the day 江 2311 (probable) - blocker: workable; a parallel with 2311, or a settled order of the 水 zone
 - 8567, 8568, 8570, 8571, 8573: decoded, not read (holes in most clauses) - blocker: workable; more parallel clear texts in the edition; the convention titles of 8570 need a clear copy of a Hong telegram that names them
@@ -139,12 +168,12 @@ not read. 8567, 8568, 8571 and 8573 are under 60 %.
 - 8571 row 3 col. 1 (the faded group) and 8571 g26 c1 - blocker: illegible; faded on the facsimile
 
 ## Escalation
-- [x] siblings: dockets 272-278 of vol. 3 and of vol. 2 items 91, 94, 96 read; six clear/numeric pairs in vols. 2 and 5 (issue #2596) checked on the images and used as key evidence
+- [x] siblings: dockets 272-278 of vol. 3 and of vol. 2 items 91, 94, 96 read; six clear/numeric pairs in vols. 2 and 5 (issue #2596) checked on the images and used as key evidence; eight more pairs, five of them with the clear text printed in 清代軍機處電報檔匯編 vol. 31 (issue #4387, 27 Dec 2026)
 - [x] clear-pages: the clear telegram of item 277 and the docket summaries checked; only docket 274 is a summary of a decoded text (8572)
 - [x] known-keys: t331 (Bourdeau), hong7150 (Beling), PR #1873 strict table, Sa Yintu 2199 and the Paris 7157 quotation, Yao #2182 (kept as proposals), and the 午 book (qingwu1909: no decoded pair) tried
 - [x] print: Wikisource period texts of two 1907 conventions (clauses 批准 / 入約 / 咨明和政府) and Tang 2005 (does not transcribe these telegrams) checked
 - [x] key-rebuild: 29 values by radical place and context (K1), pre-registered and tested on held-out 8571: failed (p = 0.30), not used; the 37 context values of #2596 kept as proposals
-- [x] retry: all eight decoded again with the key of 17 Dec 2026 after the image checks; 8569 and 8574 read in part, 8572 read
+- [x] retry: all eight decoded again with the key of 17 Dec 2026 after the image checks; 8569 and 8574 read in part, 8572 read; again with the key of 27 Dec 2026: 8569 read
 
 ## Transcription doubts
 - 8573 g9 (?71??) - read: three figures unread; checked: image, decode, transcription; masked by tick marks, left open
@@ -155,7 +184,7 @@ not read. 8567, 8568, 8571 and 8573 are under 60 %.
 - 8570 g77 c5, g56 c2, g129 c1 - read: 6 (51346, was 51344), 3, 7 (both confirmed); checked: image, decode, transcription, shape sheet LZ2; ‹3972› and ‹7756› stay without a value
 - 8567 g11 c3 (82149) - read: 4 (82449; 17 Dec 2026, proposed in #2596); checked: image, decode, transcription; same open-top 4 as in 90446 beside it; gives 祥 4499 before the day code
 - 8568 g20 c5 (30300) - read: 0 (kept); checked: image, decode, transcription; #2596 reads 5 (30305, code 0305, proposed 前) from a heavy stroke at the top right; not decided on the image, and the code stays a hole either way
-- 8569 g15 (67621) - read: 67162 (17 Dec 2026, proposed in #2596); checked: image, decode, transcription; the last stroke is the upward tail of a 2, as in 16722 on the same form; gives 紹 5167 (probable) and 常 1629
+- 8569 g15 (67621) - read: 67162 (17 Dec 2026, proposed in #2596); checked: image, decode, transcription; the last stroke is the upward tail of a 2, as in 16722 on the same form; gives 紹 5167 and 常 1629
 - 8569 g21 (71466) - read: 74667 (17 Dec 2026, proposed in #2596); checked: image, decode, transcription; the 4 is written with an open top and the closing stroke is a 7; gives 陸 7174 and 速 6673
 - 8571 row 3 col. 1 (missing group) - read: ????? (added 17 Dec 2026, found in #2596); checked: image, decode, transcription; a faded, underlined group before 01816; with it the form has 65 groups, as its header (Words 6?/65) says
 - 8571 row 2 col. 2 (20794) - read: 70794 (17 Dec 2026); checked: image, decode, transcription; the first figure is a 7 with a dash under it
@@ -163,4 +192,4 @@ not read. 8567, 8568, 8571 and 8573 are under 60 %.
 - 8571 row 4 col. 1 (35730) - read: 35430 (17 Dec 2026, proposed in #2596); checked: image, decode, transcription; crossed 4
 - 8571 row 4 col. 4 (12033) - read: 12933 (17 Dec 2026, proposed in #2596); checked: image, decode, transcription; the long stroke is the tail of a 9; gives 此 2933
 - 8571 g26 c1 (?3167) - read: ? (unread); checked: image, decode, transcription; left open
-- V2-106 row 3 group 4 (parallel form, 43516) - read: 43516 as in #2596; checked: image, decode; the third figure may be 7 (43576): 5167 紹 is kept probable
+- V2-106 row 3 group 4 (parallel form, 43516) - read: 43516 as in #2596; checked: image, decode; the third figure may be 7 (43576); the clear form of V2-182 has 43516 for the same name (27 Dec 2026), so 5167 紹 is sure

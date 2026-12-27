@@ -76,7 +76,7 @@ def extent(prof):
     if m == NOT: return 'none'              # e.g. "already solved" by someone else, not obtained here
     if m == NA: return 'n/a'
     parts = (prof.get('outcome') or {}).get('parts') or []
-    if parts and all(x.get('extent') == 'partial' for x in parts): return 'partial'   # Complete needs every part complete
+    if cls != 'not read' and parts and all(x.get('extent') == 'partial' for x in parts): return 'partial'   # Complete needs every part complete
     return {'read': 'complete', 'already solved': 'complete', 'read in part': 'partial',
             'not read': 'none'}.get(cls, 'n/a')
 
@@ -177,4 +177,4 @@ PAGE_METHOD = {
     'voynich': (NOT, 'none', 'Plain or simply enciphered European languages were tested and excluded; no reading.'),
 }
 # pages that report several targets, each with its own profile (the badge takes the first method in METHODS order)
-PAGE_PROFILES = {'vatican': ['vatican5'], 'blackseal1874': ['blackseal1874aug', 'blackseal1874sep']}
+PAGE_PROFILES = {'vatican': ['vatican5'], 'reyes1901': ['reyes1901', 'neri1879'], 'garcia1873': ['garcia1873', 'rocha1873', 'corona1873', 'ceballos1873'], 'delahuerta1924no477': ['delahuerta1924no477', 'delahuerta1924no407'], 'vicario1813': ['vicario1813', 'vicario1813b'], 'condestable1675': ['condestable1675', 'monterrey1674', 'monterrey1675'], 'tolentino1875b': ['tolentino1875b', 'tolentino1875'], 'mierteran1878': ['mierteran1878', 'mierteran1879', 'tolentino1878'], 'hill1894': ['hill1894', 'hill1893b'], 'escudero1878': ['escudero1878', 'marquez1879'], 'blackseal1874': ['blackseal1874aug', 'blackseal1874sep'], 'morelia1878': ['morelia1878', 'bonilla1879', 'tamaulipas1882'], 'ernst1534': ['ernst1534', 'kassel1534', 'ernst1539']}

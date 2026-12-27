@@ -1,0 +1,44 @@
+# KEY_MORGAN v1.0 25Dec2026 (INTERNAL, P-CIPHER, MQS-CMP-02). Morgan-Mary alphabet, one value per transcription label, for a single decode.
+# Sources: (1) key leaf TNA SP 53/22 f.43 (DECODE R3949; f.372 old foliation; endorsed "An addition to the alphabet between the [Q. of Scots] and Morgan"), read by eye;
+# (2) TRAINING passage only: TNA SP 53/17 no.32, f.213 (DECODE R3884 image P2), cipher lines 1-3 against their interlinear decipherment
+#     ("I am by way of argument with the kings officers ... of the proceadinge", "me I sayd that it was a strange and a new order of proceadinge and much against",
+#     "libertye of this flourishing realme to use me"). The held-out passage is NOT on f.213.
+# Labels are my own ASCII names for glyph shapes. "null" = leaf's null list (Nulles: 8 and others). "?" = no value.
+# AI-checked; no person has checked this by hand.
+label	value	basis
+A	a	dash "-"; training (a, sayd, was, strange, against); leaf a-column has a bar over pi
+PI	a	pi; leaf a
+DT	a	small triangle; leaf a (second row)
+7	b	leaf b; training "by", "libertye"
+3	c	z/3-form; leaf c; training "proceadinge", "much"
+CO	d	colon; leaf d; training "sayd", "order"
+E	e	slash "/"; leaf e; training passim
+4	e	"4"; leaf e (third row); training "the" (t-h-4)
+SG	f	sigma/6-form with loop to the right; leaf f
+a	g	"a"; leaf g; training "kinges", "proceadinge"
+HH	h	double stroke "//"; leaf h; training "the", "that", "this"
+G	i	hooked Gamma / long-s; leaf i; training "I", "it", "kinges"
+DL	k	delta-form with stem to the left; leaf k; training "kinges"
+5	l	leaf l; training "libertye", "realme"
+o	m	leaf m; training "am", "me", "much"
+v	n	leaf n; training passim
+1	o	leaf o; training "of"(no), "order", "proceadinge", "to"
+2	p	leaf p; training "proceadinge"
+OM	q	omega; leaf q
+c	r	leaf r; training "order", "libertye", "strange", "realme"
+SS	s	tilde/wave "~"; leaf s; training "kinges", "was", "this", "sayd"
+RC	t	reversed c / open d-form; leaf t (as drawn); training "argument", "that", "it", "the", "to"
+DOT	u	mid-line dot; leaf u (dot); training "argument", "much"
+CA	x	caret; leaf x
+RHO	y	rho; leaf y; training "by", "way", "sayd"
+n	z	leaf z
+W	w	crossed co/omega-bar form; not on leaf; training "way", "was", "new"
+EPS	r	epsilon; training "argument" only (one place; weak)
+PHI	of	phi; leaf word table "of"; training "of" x3
+FH	with	f with hook; leaf word table "with"; training "with the"
+SH	and	long-s/sh hook form; leaf word table "and" (closest form); training "and" x2 (line 2)
+TH	that	leaf word table "that" (T)
+NOT	not	leaf word table "not" (A-with-bar)
+HASH	to	leaf word table "to" (#)
+8	null	leaf null list; training (before I, by, order, against)
+LL	null	leaf null list "ll"

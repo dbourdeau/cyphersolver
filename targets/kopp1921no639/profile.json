@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "target": "kopp1921no639",
+  "title": "Viktor Kopp (relaying Zarkh) to Georgy Chicherin for Andrei Lezhava, Berlin to Moscow, 12 July 1921: SWET Radiogram Nr 639 on inability to execute No. 326/4203 due to lack of free cash (CAW-WBH I.301.8.660/3 p. 40, catalogue 9006)",
+  "documents": [
+    {
+      "id": "caw-660-3-p40-cat9006",
+      "read": "not read",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF p. 40 (middle dispatch), Funkspruch Nr 639",
+      "date": "1921-07-12",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No contemporary decipherment accompanies Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF p. 40 (middle dispatch), Funkspruch Nr 639."
+      },
+      "length": {
+        "tokens": 49,
+        "distinct": 49,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf#page=40",
+        "image_quality": "good",
+        "notes": "Transcribed and visually collated directly from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF p. 40 (middle dispatch), Funkspruch Nr 639, preserving all 49 groups verbatim."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Soviet NKID SWET 2-digit substitution table (frozen SHA-256 7d0a1868a085... from targets/swet1921/key.tsv) superenciphered by novel 30-column SWET Order 039 permutation [1, 23, 4, 19, 13, 15, 6, 8, 27, 29, 11, 7, 26, 9, 12, 14, 16, 25, 17, 22, 5, 10, 20, 24, 3, 0, 2, 28, 21, 18] over 222 payload digits (111 pairs), framed with opener 68042, 25-group counters, 10 early indicator digits, 2 late indicator groups, and 3 terminal zero fill digit(s).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged (zero cells modified) together with novel 30-column SWET Order 039 permutation [1, 23, 4, 19, 13, 15, 6, 8, 27, 29, 11, 7, 26, 9, 12, 14, 16, 25, 17, 22, 5, 10, 20, 24, 3, 0, 2, 28, 21, 18]."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "Checked targets/swet1921/, targets/swet1921_latin/, all CypherSolver PRs/Issues, David Oranchak's live SWET page (explicitly marked 'not read' on 25 Dec 2026), and DVP SSSR vol. IV.",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Sergio Madrigal Bermúdez (smadrigalb)",
+    "models": [
+      "Antigravity / Gemini (Google), 25 Dec 2026: transcribed and visually collated 49 groups from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF p. 40 (middle dispatch), Funkspruch Nr 639, aligned 25-group counters and dual SWET indicators, Blindly applied novel 30-column SWET Order 039 (recovered solely from #9062 + #9198) with zero free parameters to held-out #9006 (explicitly marked 'not read' on Oranchak's live SWET table), and executed three 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Transcribed and visually collated all 49 5-digit groups and clear radio headers from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF p. 40 (middle dispatch), Funkspruch Nr 639.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis"
+      ],
+      "what": "Aligned SWET 25-group counters and dual decimal indicators identifying Order 039 (width 30, 222 payload digits, terminal zero fill 3).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "sibling key",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Blindly applied novel 30-column SWET Order 039 permutation [1, 23, 4, 19, 13, 15, 6, 8, 27, 29, 11, 7, 26, 9, 12, 14, 16, 25, 17, 22, 5, 10, 20, 24, 3, 0, 2, 28, 21, 18] with zero free parameters against unchanged targets/swet1921/key.tsv.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Three 5,000-trial random permutation controls (control.py): 96-cell table (z = 5.28), 30-column transposition (z = 6.73), and 222-digit stream (z = 6.78), all 0/5000 exceedances.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "reading",
+      "what": "Produced Russian reading (13/29 = 44.83% exact unbracketed words, 91/100 = 91.0% exact pairs, 0.0% unmarked differences in docs/_replay.py) and English translation.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "not applicable",
+    "method": "read with known key",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with novel 30-column SWET Order 039 permutation [1, 23, 4, 19, 13, 15, 6, 8, 27, 29, 11, 7, 26, 9, 12, 14, 16, 25, 17, 22, 5, 10, 20, 24, 3, 0, 2, 28, 21, 18]; 13 of 29 cipher words are exact (44.83%, 91/100 scored pairs exact = 91.0%, 0.0% unmarked differences).",
+    "key_evidence": "Unchanged frozen targets/swet1921/key.tsv substitution table (SHA-256 7d0a1868a085...) and dual SWET decimal indicators matching Order 039 (222 payload digits); exact 30-column Order 039 independently confirmed across four dispatches: #9198 (chicherin1921no115, 96.8% exact), #9062 (kopp1921no193), blind held-out #9006 (kopp1921no639), and blind held-out #9096 (chicherin1921no181)",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency",
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py, docs/_replay.py --check (13/29 exact words = 44.8%, 91/100 exact pairs = 91.0%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 5.28 / 6.73 / 6.78, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET substitution table (targets/swet1921/key.tsv, SHA-256 7d0a1868a085...) and SWET framing/indicator specification"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF p. 40 (middle dispatch), Funkspruch Nr 639"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry catalogue 9006"
+      },
+      {
+        "who": "smadrigalb",
+        "role": "solution",
+        "date": "2026-12-25",
+        "note": "Sergio Madrigal Bermúdez (https://github.com/smadrigalb), with Antigravity / Gemini: Blindly applied novel 30-column SWET Order 039 (recovered solely from #9062 + #9198) with zero free parameters to held-out #9006 (explicitly marked 'not read' on Oranchak's live SWET table), applied unchanged targets/swet1921/key.tsv, established the reading and historical context, and built replay and 5,000-trial controls (CC BY 4.0; scripts MIT)."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "16 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in 1921 intercept",
+        "blocker": "illegible",
+        "detail": "1921 Polish wireless intercept (Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF p. 40 (middle dispatch), Funkspruch Nr 639) with no Moscow outgoing copy located."
+      }
+    ],
+    "fraction_read": 0.4483,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and novel 30-column Order 039: 13 of 29 cipher words exact (44.83%), 16 bracketed, 0 unread, 0.0% unmarked (91/100 scored pairs exact = 91.0%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-3-p40-cat9006",
+        "label": "Viktor Kopp (relaying Zarkh) to Georgy Chicherin for Andrei Lezhava, Berlin to Moscow, 12 July 1921: SWET Radiogram Nr 639 on inability to execute No. 326/4203 due to lack of free cash (CAW-WBH I.301.8.660/3 p. 40, catalogue 9006)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "decoded, not read",
+        "read_share": 0.448276,
+        "cipher_words": 29,
+        "holes": 16,
+        "summary": "Berlin-to-Moscow SWET Radiogram Nr 639 of 12 July 1921 from Viktor Kopp (relaying Zarkh) to Georgy Chicherin for Andrei Lezhava (CAW-WBH I.301.8.660/3 p. 40, catalogue 9006 — blind zero-free-parameter held-out confirmation of novel 30-column Order 039 recovered on #9062/#9198): informs Lezhava that immediate execution of his 10 July order No. 326/4203 is impossible due to lack of free cash (same-day trade series No. 203 as kopp1921no637 / #9023, clarifying the Berlin trade official's surname Zarkh)."
+      }
+    ]
+  }
+}

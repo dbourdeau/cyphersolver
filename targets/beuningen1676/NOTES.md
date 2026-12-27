@@ -1,6 +1,6 @@
 # Coenraad van Beuningen to Gaspar Fagel, 23 May/2 June 1676
 
-Status: read in part; **key recovered based on adjacent plaintext**. No earlier reading of
+Status: read in part. The full text of the letters of June, September and November 1674 is known from their period decipherments; the key alone gives 515 of the 547 cipher groups of 1674 (count below). The letter of June 1676 is read in part; **key recovered based on adjacent plaintext**. No earlier reading of
 this letter was found in the sources checked, and it has no contemporary decipherment. The extent is **PARTIAL**: the
 reading does not meet the repository's bar unconditionally.
 Decipherment by **Feyseel Nur (with Claude and Codex)**; added 5 October 2026.
@@ -141,12 +141,164 @@ The letter goes from read to read in part. The target was already read in part, 
 
 AI agents compared lines 131R.03-131R.11 (36 tokens, plus the insertion over 131R.09) with the image; no person checked the images. No token disagrees and no transcription changes. Reporter notes: the last figure of z103 looks like this clerk's 3, which fits the recorded correction z108 -> z103 (the first table above; `evidence/ext/digit_checks.tsv` row 2); b387 touches the page edge and a second blind reader took the last stroke for a comma, b387 stays the likelier reading; a short dash follows the 40 in HELLE-VOET (131R.04) and is not kept in the braced run; v307 (not r) is confirmed by comparison with r157 and v511.
 
+## The five letters of 1674 (25 Dec 2026, ajbeling with AI agents)
+
+Inventory 247 of the same archive holds five letters from Van Beuningen to Fagel in this cipher, all of 1674. All 117
+scans of the volume were looked at. The files are in `letters1674/`.
+
+| letter | scans of inv. 247 | cipher groups | word given by the period text | by the key only | not read |
+|---|---|---:|---:|---:|---:|
+| Windsor, 9/19 June 1674 | 27R, 28L | 86 | 86 | 0 | 0 |
+| 11 Sept 1674 New Style | 55R, 58R | 103 | 103 | 0 | 0 |
+| Westminster, 17/27 Nov 1674, private letter | 83R, 84L | 58 | 56 | 2 | 0 |
+| 27 Nov 1674, report of an audience | 78L-80L | 290 | 288 | 2 | 0 |
+| Westminster, 4/14 Dec 1674 | 96R, 97L | 10 | 0 | 10 | 0 |
+| together | | 547 | 533 | 14 | 0 |
+
+A spelled word counts as one group.
+
+**Counted on the key alone** (maintainers' count, 26 Dec 2026, from `period_readings.tsv` and the key files): a group counts only
+when the figures as written give the whole word; differences of spelling and inflection are allowed, slips and codes written
+without their letter are not. The values were partly taken from these same letters, so this shows what the key gives, not a test.
+
+| letter | from the key alone | not given whole |
+|---|---:|---|
+| June | 77 of 86 (0.895) | *Arlinton*, *invlgers*, *Whllhamson*, *taem*, G.120 (*generael*), 511 twice, 116, 130 |
+| 11 September | 97 of 103 (0.942) | 338, 511 twice, *afterblyven*, *ttil*, A.271 |
+| 17/27 November | 56 of 58 (0.966) | *trotestbnsche*, E.162 (*Co: van Engelants*) |
+| 27 November | 275 of 290 (0.948) | *desidereede*, *laer*, *Lociart*, *ol* twice, G.120 (*querelle*), *teie_s*, *ee_*, *ee_noghde*, S.338 (*strydende*), *geschiede*, *schrifse_yck*, *a_s*, T.171 (*favoriseren*; the key has *traverseren*), 86: (*t'*) |
+| December | 10 of 10 | |
+
+O.123 in the December letter is **offensie**: inv. 248 scan 160L has "V.511. O.123.
+79: G.205." with *Vranckr. offensie soude geven* written above, the same phrase as in the December letter.
+
+**Who read them first.** Fagel's office did, in 1674. A clerk wrote out the June and September letters in clear, and the two
+fair copies are bound beside them (scans 26R and 27L; 56R to 57L). The two November letters have the words
+written above the numbers. So these four are readings with a period decipherment, not solutions of ours. The December
+letter has no words above its ten groups and no fair copy in the volume; we know of no earlier reading, and it is read here with this folder's
+key. A pencil note on scan 27R says that the letter was copied for "den Heer Ranke" in September 1861; 55R has a similar note that is only partly legible. Ranke's
+*Englische Geschichte* (1877 edition, vols. 5-8, searched as full text) names Van Beuningen in passing and prints
+neither letter.
+
+**How the copies test the key.** Before this work the key had never been tried on a letter with a full clear text. It was fixed (this folder's
+key with its glosses, as in `wainut/check.py`), and the two transcriptions were settled on the image, before the
+June and September letters were decoded. Of 189 groups the key gives the clerk's word for 132, another word for 9 and
+nothing for 48. A thousand keys with the values shuffled inside each table give 1.4 on average and at most 10. One
+limit: the agent that ran the test had already seen the clerk's copies at page size, but built neither the key nor its glosses.
+
+**What the letters add to the key.** `letters1674/key_1674.tsv` lists 216 codes and colon words with their witnesses, 104 of
+them without a value here before. `letters1674/letters_1674.tsv` gives eleven letter numbers that the table lacks:
+8 e, 11 y, 13 i, 16 and 17 o, 39 d, 43 f, 52 i, 54 k, 91 y, 93 w. The number 52 is **i**, not h as proposed in the
+WAINUT table: *die, hier, niet, is* (June), *is* (inv. 250 scan 103R). 51 stays **h**; the one place
+that wants i (*Williamson*, 27R) is the writer's slip. The 1676 letter does not use 52 and nothing in it changes.
+`letters1674/glosses_1675_77.tsv` adds 90 further values from glosses in inv. 248–250, found while looking for the codes the
+1676 letter lacks; one reader read them once. One published value is corrected there: C.136 is *cederen* (inv. 249 scan 242L,
+inv. 250 scan 25R); the *comen* of inv. 249 scan 142R is a 136 without its letter, meaning K.136.
+On the six pages with readings that WAINUT transcribed, the additions raise the groups decoded in full from 167 to 191 of 210, and the new words fit:
+"in den staet in de welke sy syn geweest voor den oorlogh souden wesen HERSTELT", "geen resolutie WAS nogh by den staet
+voor AF genomen KONDE", "SUCCES vande WAPENEN op frontieren van Duytslandt".
+
+**How the cipher works.** Each letter of a spelled word is a number below 100, and most letters have several numbers.
+A number below 100 with a colon is a whole common word. Everything else is a capital letter and a number from a word list in
+nearly alphabetical order. One line of the June letter, scan 27R line 15:
+
+| written | meaning |
+|---|---|
+| V.536. | vrundschap (friendship), from the word list |
+| *van* | in clear |
+| 511. | Vranckryck (France); the V is left out here, elsewhere it is V.511 |
+| *ende t' pousseren van een prompte* | in clear |
+| V.519. | vrede (peace) |
+| *de* | in clear |
+| F.160. M.116. | Fransche maght (French power) |
+
+A spelled word from the same letter: 49,52,40,78 = h, i, e, r = *hier*.
+
+**What was happening.** England had left the war against the Dutch by the Treaty of Westminster in February 1674, and
+the Republic was still fighting France. Van Beuningen was in England to win Charles II over, or at least to keep him
+from helping Louis XIV. In June he reports that Arlington and Williamson admit how strong France is but draw from it only
+the need for a quick peace. In September he weighs whether Parliament will meet and what could be hoped from it. In
+November he gives Charles II's words in audience: the King "was not free in regard to France, and his honour and word
+bound him". The private letter of 17/27 November passes on what he thinks the Duke of York wants. In December he
+names the Duke as the chief obstacle. All of this is from the letters themselves, apart from the treaty, which is
+common knowledge; why the clerk's fair copies were made is not recorded.
+
+**How it was done.** AI agents (Claude Opus 5.6) transcribed all 547 groups twice, each without sight of the other or of
+a decode. The two versions differed in about twelve real places, which were settled on the image first. The second agent then compared every
+period word with the clerk's copy or gloss and recounted the groups with its own script. No person has checked the images. The
+clear text was transcribed once and checked only where a cipher passage led to it. Rebuild the counts, the decodes and the test with:
+
+```
+python3 targets/beuningen1676/letters1674/check.py
+python3 targets/beuningen1676/letters1674/check.py --before
+```
+
+**Where the figures and the word differ.** The readings give the word; the decodes in `letters1674/decryption/` keep what
+the figures spell. June: *Arlinton*, *invlgers*, *h* (Heer), *Whllhamson*, *taem* (tael), *spreekt*, *dvs*. September: *ttil*
+(stil), *wt putten*, *afterblyven*. 17/27 November: *maestright*, *afbreck*, *trotestbnsche* (Protestantsche). 27 November:
+*desidereede*, *laer* (daer), *Lociart* (Lockhart), *ol* (om), *schrifse_yck*, and 60 for n in *een* and *d'een noch de andere*.
+In September 338 stands where the clerk first wrote *Religie*, then *propositie*, struck both and put *Staet* in the margin.
+
+## The 1676 letter, looked at again (25 Dec 2026)
+
+Its text, key and count are left as they were: 274 cipher words marked, 12 of them inferred, 3 unread, 0.946 (the count
+script is `research/reading_audit/r23_beuningen_split.py`). Three of its published glosses may read differently, but a blind
+check did not bear that out, so they stand as doubts, listed below.
+
+The letter stays **read in part**. The repository's rule of 19 Nov 2026 counts only sure words, and besides the inferred
+ones sixteen groups rest on context without a gloss: a125 *abuseren*, a172 *Admirael*, b259 *bestaen*, i169 *indien*, k101
+*keeren*, p112 *papier*, p128 *paspoort* (twice), p129 *passeren*, r452 *restitueren*, t139 *toeleg* (three times), v307
+*verseeckeren*, v477 *voorkominge* (twice). Counted as open, they and the inferred words bring the share to about 0.89.
+
+**The blind check of three glosses.** An AI agent that had seen neither reading was given fourteen unlabelled full-size
+crops: nine glosses of the three codes and five controls. It read the controls *macht* and *alliantie* rightly, *goede* as
+*goeden*, and missed *vrede* and *vigeur*. Of the three codes it confirmed neither the published reading nor the proposed
+one. The test is weak, since it missed two controls and the crops were cut close, but it is no confirmation.
+
+## A letter of October 1676 (added 26 December 2026, ajbeling with AI agents)
+
+One of the unglossed siblings listed under Remaining gaps: Van Beuningen to Fagel, Westminster, NA 3.01.18 inv. 249 scans 254R to 256L, in his own hand. The page has a later pencil note "Dat.. Octob 1676"; the dossier gives 30 October 1676. The cipher is on 254R and 255L only: **35 cipher words**. Nothing is written above them, and we know of no clear copy or earlier reading. The files are in `letter_1676-10-30/`.
+
+**It is read in part: 31 of 35 words (0.886).** 29 come from the key of this folder as it stood; two need a code added now from period glosses in sibling letters (`key_additions.tsv`): **C.349 continueren** (inv. 248 scan 161L, one witness) and **E.169 het Parlement** (inv. 249 scans 252L and 245L, inv. 248 scan 89R, inv. 250 scan 305R). The four others:
+
+- *querelle*: the figures give *quepelle*, with a clear 75 (p) where r is wanted. One wrong figure of the writer; with it the count is 32 of 35 (0.914).
+- **V.495**, twice, has no gloss on any page searched. We propose *voorspoedigh*: the word list has V.493 *voorslagh*, V.494 *voorslagen* and V.503 *vorderen* around it, the letter has it once plain and once with *heit* written above, and both sentences ask for it. **This is a proposal, not a reading, and it is not counted.** If it were accepted, the letter would stand at 34 of 35 with the slip.
+- **R.517** is open. It stands just before R.519 *ruine* and R.520 *ruineuse*, so perhaps *ruineren*; one sentence is no proof.
+
+Two of the words read have a figure that is doubtful on the image: G.270 (the last figure looks like an a; *groote*, and "al te groote progressen" is glossed in full on inv. 248 scan 161L with the same code) and E.169 (thin second figure). Without these two the image alone gives 29 of 35.
+
+**What it says.** Charles II will support the allies only when their affairs go so badly that the Spanish Netherlands are in danger. When things go well, the English wish the war to go on, so that the mainland wears itself out and "this kingdom overflows with luxury". The King is milder than Parliament. The one advantage to be had from England is that France has the more reason to want peace.
+
+**How it was done.** An AI agent transcribed the two pages; a second one copied the numbers without sight of the first copy or of a decode and found the same numbers, with the doubts listed. A third looked at both pages again when the files were made and corrected two clear words (*al te*, *derselver*). No person has checked the images. `python3 targets/beuningen1676/letter_1676-10-30/check.py` gives the decode and the count.
+
+## Transcription doubts
+- Hoff, last two signs (247 28L.13) - read: 42,43; checked: image, clerk's copy, decode (*hof_* before 43 had a value); evidence: blotted, the clerk writes Hoff
+- G.120 (247 28L.07) - read: g120; checked: image, clerk's copy, key, decode (gives *geen*); evidence: the figure is a 2, the clerk writes *generael* (G.170 in the key), so a slip of the writer
+- P.126 (247 28L.01) - read: p126; checked: image, clerk's copy, decode (no value before); evidence: figures written over others, the clerk writes *partyschap*
+- A.271 (247 58R) - read: a271; checked: image, clerk's copy, decode (no value for A.271 before); evidence: an open a or o with a tail; the clerk writes *opiniatreren*, which is O.271 on 55R, so O is meant; not used for the key
+- 511, 116, 130, 338 without their letter (247 28L, 55R) - read: V.511, P.116, N.130, S.338; checked: image, clerk's copy, decode (the full codes give the clerk's words); evidence: the same words stand beside the full codes elsewhere
+- G.120 glossed *querelle* (247 79L.06) - read: q120; checked: image, gloss, decode (G.120 gives *geen*); evidence: this secretary writes G and Q alike, G.120 is *geen* elsewhere
+- 87,41,52,40,60,83 glossed *met* (247 79L) - read: as written; checked: image, gloss, decode (*teie_s*); evidence: the figures give t, e, i, e, no value for 60, s with the key, the gloss says *met*; read *tegens* (60 for 66 is this secretary's slip in *een* on the same page; 52 for a g is open); not used for the key
+- P.169, glossed *parlement* (247 83R) - read: p169; checked: image, gloss, decode; evidence: P.169 is glossed *parlement* on inv. 250 scan 305R too, although the word is usually P.116
+
+- M.161 (1676 letter, 131R.19) - read: *mede*, as published; checked: image, decode, blind reading; evidence: one agent read the glosses as *meer* on inv. 248 scans 214R (twice), 311R (three times), 312R and inv. 250 scan 105R, which would give "meer proeven ... als woorden ende parolen"; the blind reader read neither word (*midelen* on five crops, *vreeden* and *vreden* on 214R), low confidence throughout; open
+- G.121 (1676 letter) - read: *gemelte*, as published, inferred; checked: image, decode, blind reading; evidence: the gloss on inv. 250 scan 104L was published as *selve*; two agents read it as *geene* ("de naem vande geene op den welcken het pas staet"), the blind reader could not read it; open
+- V.274 (1676 letter) - read: *vernemen*, as published, inferred; checked: image, decode, blind reading; evidence: the gloss on inv. 250 scan 103R was published as *verwondert*; two agents read it as *vernemen*, which would remove the conflict, the blind reader read *Nederlands*; open
+- G.270 (October 1676, 254R.29) - read: g270; checked: image, decode, blind copy; evidence: the last figure is written like an a; "groote progressen" is glossed over the same code on inv. 248 scan 161L
+- E.169 (October 1676, 255L.10) - read: e169; checked: image, decode, blind copy; evidence: the second figure is thin; E.163 (the King) is excluded by the sentence, which sets the two against each other
+- R.534 (October 1676, 255L.05) - read: r534; checked: image, decode, blind copy; evidence: the key of the letters of 1674 has *rycken*; period glosses on inv. 250 scans 304R and 305L and inv. 249 scans 250R and 252R have *Ryck*, which the sentence wants ("om dit Ryck")
+- 76,25,10,75,9,56,57,10 (October 1676, 255L.08) - read: as written, *quepelle*; checked: image, decode, blind copy; evidence: the 75 is clear; *querelle* is meant
+
 ## Remaining gaps
-- Twelve residual I tokens (c324, d210, e274, o211, p113, p122, s254, t218, v111, v274, w141, w204), plus g121 when gemelte is retained, and unread s439 - blocker: no-key-material; context and alphabetical position do not establish these readings, and s439 lies in the sup- range
+- 1676 letter: twelve residual I tokens (c324, d210, e274, o211, p113, p122, s254, t218, v111, v274, w141, w204), plus g121 when *gemelte* is retained, and unread s439 - blocker: no-key-material; context and alphabetical position do not establish these readings, and s439 lies in the sup- range. A gloss of the same code in another letter would settle each. Searched on 25 Dec 2026 on full-size images, code by code, without finding a further gloss of any of them (nor one of the twelve codes of the next item): inv. 248 scans 5, 29–31, 34, 89, 136–139, 159–161, 167–169, 183–184, 202–203, 214–216, 225–227, 292–293; inv. 249 scans 207, 241–245, 250–252, 260, 264–265, 302–303; inv. 250 scans 11–12, 20, 25–27, 57–59, 92–94, 100–101, 103–104, 121, 124, 138, 140, 142, 144, 148, 304, 306. Glossed letters on other scans of inv. 248–250 and in later volumes were not searched for them.
+- 1676 letter: sixteen tokens of twelve codes read from context without a gloss (listed under "The 1676 letter, looked at again") - blocker: no-key-material; the same kind of gloss would settle them
+- 1676 letter: the glosses of m161, g121 and v274 in doubt (see Transcription doubts) - blocker: illegible; a reader who knows these secretaries' hands has to look at inv. 248 scans 214, 311, 312 and inv. 250 scans 103–105
+- October 1676 letter: V.495 (two words) and R.517 (one word) - blocker: no-key-material; a gloss of either code in another letter would settle it. Searched without finding one, on the glossed pages: inv. 248 scans 29, 31, 34, 89, 136, 139, 160, 161, 168, 169, 183, 202, 203, 215, 216, 225, 227, 292, 293, 311-313; inv. 249 scans 242-245, 250-252, 260, 264, 265, 302, 303; inv. 250 scans 11, 26, 27, 57-59, 93, 94, 101, 103-105, 121, 124, 138, 140, 142-144, 148, 304, 305. Other glossed letters of inv. 248-250 were not searched for them
+- October 1676 letter: the wrong figure in *querelle* - blocker: needs-physical-access; the slip is in the letter itself, only another copy or a draft could show the right figure
 - Unglossed siblings: inv. 249 (1676) scans 118, 218–219; inv. 250 (1677) scan 86; inv. 248 (1675) scans 190, 238–239 - blocker: no-key-material; inventoried and still workable with the reconstructed key, without a complete reading claimed here
 
 ## Escalation
-- [x] siblings: inv. 248–250 inventoried in evidence/inv_notes.txt; thirty glossed transcription files compared; the unglossed siblings above remain workable
+- [x] siblings: all 117 scans of inv. 247 looked at on 25 Dec 2026, five letters read (`letters1674/`); inv. 248–250 inventoried in evidence/inv_notes.txt; thirty glossed transcription files compared; the unglossed siblings above remain workable
 - [x] clear-pages: the inventory distinguishes glossed and unglossed letters; no contemporary decipherment accompanies the June letter
 - [n/a] known-keys: no primary key sheet is identified in these records; the working key comes from the sibling glosses
 - [x] print: the 26 May secret resolution and CSPD SP 29/381 no. 168 corroborate the subject; neither is a decipherment of this letter

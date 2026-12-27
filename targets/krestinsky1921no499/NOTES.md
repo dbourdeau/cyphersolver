@@ -1,6 +1,6 @@
 # krestinsky1921no499: Nikolai Krestinsky (via Yuri Lutovinov) to Georgy Chicherin, Berlin to Moscow, 9 June 1921: SWET Radiogram Nr 499 declining a diplomatic appointment in favor of regional work in the Urals (CAW-WBH I.301.8.660/2 p. 83, catalogue 9193)
 
-Status: read in part (strict cipher-word share `62 / 74 = 83.78%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and independently recovered (matching Oranchak's 21 Dec 2026 Order 071) `20`-column SWET Order `071` permutation `[18, 1, 13, 2, 14, 15, 16, 8, 11, 5, 9, 19, 6, 7, 10, 12, 3, 17, 4, 0]` (broken from ciphertext alone); `298 / 311 = 95.8%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `62 / 74 = 83.78%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and independently recovered (matching Oranchak's 21 Dec 2026 Order 071) `20`-column SWET Order `071` permutation `[18, 1, 13, 2, 14, 15, 16, 8, 11, 5, 9, 19, 6, 7, 10, 12, 3, 17, 4, 0]` (broken from ciphertext alone); `298 / 311 = 95.8%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

@@ -1,6 +1,6 @@
 # Henri IV to Maisse (Venice), 8 February and 27 April 1593, in Maisse's Cipher (1592-1593) — BnF fr. 16093 ff. 406, 410
 
-Status: in progress. Partial, 0.908 of the cipher (12 Nov 2026): both cipher blocks transcribed sign by sign (6,238 signs, Andrew Beling, `beling/`) and decrypted with a key rebuilt from the clear Brienne 13 copies of the same letters; it gives 0.908 of the decrypted letters as the copy's letters (the strict figure, under the 95% of the cipher that gives sense), 0.894 on 84 lines held out from the rebuild. Tomokiyo's own key failed the same kind of test (0.818 against 0.85, round 1). Method: key recovered from external plaintext (the copy). A second blind reading of the cipher lines was made on 24 Dec 2026 (last section). Next step: put the settled signs and the three new values into the main files and count again.
+Status: in progress. Partial, 0.930 of the cipher (25 Dec 2026, settled signs in the main files, last section; 0.908 on 12 Nov 2026): both cipher blocks transcribed sign by sign (6,238 signs, Andrew Beling, `beling/`) and decrypted with a key rebuilt from the clear Brienne 13 copies of the same letters; it gave 0.908 of the decrypted letters as the copy's letters (the strict figure, under the 95% of the cipher that gives sense), 0.894 on 84 lines held out from the rebuild. Tomokiyo's own key failed the same kind of test (0.818 against 0.85, round 1). Method: key recovered from external plaintext (the copy). A second blind reading of the cipher lines was made on 24 Dec 2026. Next step: the places still open.
 
 History: 22 Oct 2026 reading audit, both letters decoded, not read (no text in the repository). 27 Oct 2026 (WAINUT): the Brienne copies transcribed except fol. 173r and most of fol. 194v, Tomokiyo's key applied to six stretches (128 signs), read in part.
 
@@ -53,7 +53,7 @@ text of f. 404 itself, which is why Tomokiyo finds the same cipher in the Savary
 ## What is not done
 
 Both cipher blocks are transcribed sign by sign (one blind reader per part) and decrypted (`beling/`). A second
-reading of the cipher lines was made on 24 Dec 2026 (last section). Not done: the twins f. 404 and f. 412 (duplicates) are not transcribed past WAINUT's lines;
+reading of the cipher lines was made on 24 Dec 2026. Not done: the twins f. 404 and f. 412 (duplicates) are not transcribed past WAINUT's lines;
 the doubtful signs listed under Remaining gaps.
 
 ## Log
@@ -122,8 +122,8 @@ the doubtful signs listed under Remaining gaps.
 
 ## Remaining gaps
 
-- the settled transcription of 24 Dec 2026 (`verification_kubafracek/`) is not yet in the main files, and 54 places in it stay open - blocker: workable
-- signs not settled: `a~` alone, `1`, `4` - blocker: illegible; the `y` sign was separated into two signs on 24 Dec 2026 (last section)
+- 55 places of the cipher transcription stay open after two readings (marked `?`; `beling/transcription/changes_2026-12-25.tsv`) - blocker: workable
+- signs not settled: `a~` alone, `1`, `4` - blocker: illegible; the `y` sign was separated into two signs on 24 Dec 2026
 - three copy readings open (fol. 172v l. 24, 193v l. 24, 194v l. 24); "Gien-ne" (fol. 195v) not identified - blocker: illegible
 
 ## Escalation
@@ -262,3 +262,33 @@ These are in-sample: the key was built on these lines and this copy, and the cop
 **What changes in the text.** `copy_letters_changed.tsv` lists every run of copy letters gained or lost (178 letters newly matched, 18 no longer). Words that now come out include commerce, commandemens, commencer, nommez, ennemis, honneur, personne, "qu'il y a desia", "leurs despeches", "des diguieres". The French of the readings is that of the copy, so it does not change. The decryption is unspaced, so sure, probable and unread words cannot be counted from a file and no word count is given.
 
 The transcriptions, key, readings and `fraction_read` in the main files were left as they are. The first gap above (one blind reading) is now covered by a second reading, and of the second gap the `y` part is settled. Still open: the 54 places, `4`, `a~` alone, and the three copy readings of Brienne 13, which were not looked at.
+
+## Settled signs put into the main files, 25 Dec 2026
+
+Proposed by Daniel Bourdeau (PR #3522). Done by Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek). No human palaeographer took part. The transcription, key method, scripts and copy text are Andrew Beling's, the key was first published by Tomokiyo, and the first copies are WAINUT's.
+
+**What changed.** The six cipher files of ff. 406 and 410-411 (`beling/transcription/round1_catalogue/`, `round2/`) now have the settled signs, and `beling/key/key_full.tsv` has `yu` = o, `y` = y, `yy+` = mm and `6b+` = nn. Its counts were made again; all other values are as they were. `beling/transcription/changes_2026-12-25.tsv` lists every changed token. The old files are in `beling_2026-11-12/`, with the scripts that use them. `verification_kubafracek/update_main.py` makes the new files from the old ones.
+
+**Count**, by the same unchanged script (`full_decrypt.py`) in the two folders:
+
+| | f. 406 | ff. 410-411 | both |
+|---|---|---|---|
+| old files (`beling_2026-11-12/`) | 2,509/2,768 (0.9064) | 4,526/4,983 (0.9083) | 7,035/7,751 (0.908) |
+| main files now (`beling/`) | 2,565/2,763 (0.9283) | 4,629/4,972 (0.9310) | 7,194/7,735 (0.930) |
+
+These are in-sample: the key was built on these lines and this copy, and the copy was open when the signs were settled. Tomokiyo's key and the held-out test of round 2 (0.894) are not touched by this. `fraction_read` in `profile.json` is set to 0.930, because it is defined as this count.
+
+**Sample of the settled places** (`sample_check.tsv`). 48 of the 265 places were drawn at random and looked at again, with the two readings shown as A and B in random order and without the earlier decision. The judgements were saved before the decisions were opened. The checker was again an AI model of the same kind, with the neighbouring signs on the crop. Two places are left out because their decision had been seen. Of the other 46:
+
+- 38 had been settled: 32 judged the same, 5 not decided this time, 1 judged the other way.
+- 8 had been open: this time one reading was preferred in each, but one look is not enough, and they stay open.
+
+The one judged the other way is f. 410v l. 13, three equal separate strokes: `mm` (the first reading), not `III`. It is open again with the first reading, so ff. 410-411 have 4,629/4,972 and not the 4,630/4,974 of 24 Dec. The five undecided ones keep their sign with a `?`. If the sample is fair, about one settled place in six is not firm.
+
+**Open places.** 55 (54 and the one above) keep the first reading and are marked `?`; at four of them the first reading has no sign, and the last column says so.
+
+**A check on the new values.** The mechanical rule of 12 Nov 2026, run on the new files, gives `yu` = o, `y` = y and `6b+` = nn by itself. For `yy+` it gives m, not mm; the copy has mm at all seven places, and mm is kept.
+
+**The text.** The French of the readings is that of the copy, so it does not change. One word of the cipher does: f. 411v l. 1 has "ne leur laisser prendre", not "ne les". This is noted in `beling/reading_f410.md` and `translation_f410.md`.
+
+`settle_and_test.py` now reads `beling_2026-11-12/` and still gives the figures of 24 Dec. `validation.tsv` was written again from the new files; `python docs/_validate.py maisse1593 --write` gives a reading score of -1.993 (was -2.119) against random keys -4.736 (max -3.835, z 7.4) and the shuffled-text refit -2.851: verdict pass. The key was fitted to these same signs, so this shows only that the letters read as French.

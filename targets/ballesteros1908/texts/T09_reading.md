@@ -1,0 +1,1 @@
+Mayor Méndez por esta vía me dice lo siguiente: por aviso que tiene Juez Distrito dicen que del ocho al diez pueden caer sublevados sobre esta población. Estamos listos. Número presos son sesenta hasta ahora. Ferrocarril Sierra Madre cobra por mensaje inserto catorce pesos ochenta centavos; por correo remito original. Hónrome trasmitirlo a usted para su superior conocimiento.

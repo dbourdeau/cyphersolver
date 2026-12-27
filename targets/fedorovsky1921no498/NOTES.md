@@ -1,6 +1,6 @@
 # fedorovsky1921no498: Fedorovsky (Berlin Mission) to Anikst (Narkomtrud) via Georgy Chicherin, Berlin to Moscow, 9 June 1921: SWET Radiogram Nr 498 on families of German workers Pode, Fuegmann, Bans, and Schuetze (CAW-WBH I.301.8.660/2 pp. 81-83, catalogue 9192)
 
-Status: read in part (strict cipher-word share `31 / 42 = 73.81%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `20`-column SWET Order `072` permutation `[14, 15, 5, 4, 8, 7, 10, 18, 3, 11, 6, 1, 16, 0, 13, 2, 9, 19, 17, 12]`; `166 / 179 = 92.7%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `31 / 42 = 73.81%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `20`-column SWET Order `072` permutation `[14, 15, 5, 4, 8, 7, 10, 18, 3, 11, 6, 1, 16, 0, 13, 2, 9, 19, 17, 12]`; `166 / 179 = 92.7%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

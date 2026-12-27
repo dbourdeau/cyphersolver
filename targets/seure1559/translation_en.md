@@ -17,6 +17,8 @@ Translation of `reading.md` (No. 4 cipher block `f041`, and draft notes for No. 
 
 ## No. 5 — Images 47–55 (`f047`–`f055`, original ff. 12a–14a; decoded, not read)
 
+> **26 Dec 2026: superseded by `translation_no5_en.md`.** The draft of 21-22 Dec 2026 is kept below as it was.
+
 ### Image 47 (`f047`)
 
 - `f047.01`–`f047.17`: [...] departures [...] bring to this [...] remissions [...] next [...] good warships [...]

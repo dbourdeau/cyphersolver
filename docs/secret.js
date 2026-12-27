@@ -5,10 +5,13 @@
   const K=(await (await fetch('secret-keys.json')).json()).keys, byId=Object.fromEntries(K.map(k=>[k.id,k]));
   const SITE='cyphersolver.com';
   const fold=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+  const drawn=k=>k.kind==='pigpen'||k.kind==='trees';   // signs that are drawn, not set in type
+  const unit=k=>({code:'code groups',pigpen:'signs',trees:'trees'})[k.kind]||'figures';
+  const script=k=>k.script||`the cipher of ${k.who}, ${k.year}`, page=k=>`${k.slug}.html${k.hash||''}`;
   const pick=a=>a[Math.floor(Math.random()*a.length)];
 
   // ---------------------------------------------------------------- enciphering
-  // tokens: {g, p} cipher group and its value; {g:'', p, cls:'plain'} left in clear; {g:'|', p:' ', cls:'null'} word gap (pigpen)
+  // tokens: {g, p} cipher group and its value; {g:'', p, cls:'plain'} left in clear; {g:'|', p:' ', cls:'null'} word gap (pigpen, trees)
   function encipher(key, text){
     const out=[], t=fold(text).replace(/[’`]/g,"'");
     if(key.kind==='code') return encCode(key,t);
@@ -16,7 +19,7 @@
     let i=0;
     while(i<t.length){
       const c=t[i];
-      if(/\s/.test(c)){ if(out.length && out[out.length-1].g!=='|'){ if(key.kind==='pigpen') out.push({g:'|',p:' ',cls:'null'}); else out[out.length-1].wb=true; } i++; continue; }
+      if(/\s/.test(c)){ if(out.length && out[out.length-1].g!=='|'){ if(drawn(key)) out.push({g:'|',p:' ',cls:'null'}); else out[out.length-1].wb=true; } i++; continue; }
       // whole-word codes (de, la, le roi, Monsieur...) only at word boundaries
       const ph=phrases.find(p=>t.startsWith(p,i) && (i===0||/[^a-z]/.test(t[i-1])) && !/[a-z]/.test(t[i+p.length]||''));
       if(ph){ out.push({g:pick(key.enc[ph]),p:ph,cls:ph.length>2?'code':''}); i+=ph.length; continue; }
@@ -149,6 +152,19 @@
     ctx.stroke();
     if(dot){ ctx.beginPath(); ctx.arc(x+s/2, dot==='.'?B+s*.32:y-s/2, s*.09,0,7); ctx.fill(); }
   }
+  const TREE=1.4, TCELL=TreeScript.CELL*TREE;
+  function trees(line,y,rand){ // each word's trees on one ground line, as on f. 63v
+    let from=null, to=0;
+    const ground=()=>{ if(from===null) return; ctx.beginPath(); ctx.moveTo(from+6,y); ctx.quadraticCurveTo((from+to)/2,y+3,to-6,y); ctx.stroke(); from=null; };
+    ctx.lineWidth=2.8; ctx.lineCap='round';
+    for(const {t,w,x} of line){
+      if(t.g==='|'||t.cls==='plain'){ ground(); continue; }
+      if(from===null) from=110+x; to=110+x+w;
+      ctx.save(); ctx.translate(110+x+w/2+(rand()-.5)*2,y+1); ctx.scale(TREE,TREE*(.96+rand()*.08)); ctx.lineWidth=2.8/TREE;
+      ctx.stroke(new Path2D(TreeScript.path(t.g))); ctx.restore();
+    }
+    ground();
+  }
   function seal(cx,cy,r,letter,rand){
     ctx.save(); ctx.translate(cx,cy); ctx.rotate(-.2);
     ctx.fillStyle='rgba(60,10,5,.35)'; ctx.beginPath(); ctx.ellipse(6,9,r*1.05,r*1.02,0,0,7); ctx.fill();
@@ -165,13 +181,16 @@
   }
   function draw(key,tokens,sig,seed,to){
     const rand=seeded(seed), W=1100, M=110, ink='#2b1c0e';
-    const fs=key.kind==='pigpen'?0:(key.kind==='code'?40:44), gap=key.kind==='pigpen'?10:18, lh=key.kind==='pigpen'?74:66;
+    const tree=key.kind==='trees', fs=drawn(key)?0:(key.kind==='code'?40:44), gap=tree?0:key.kind==='pigpen'?10:18, lh=tree?118:key.kind==='pigpen'?74:66;
     ctx.font=`${fs||40}px "IM Fell English", Georgia, serif`;
     // lay the groups out first to know the height
     const lines=[[]]; let x=0;
-    for(const t of tokens){
-      const txt=t.g||t.p, w=key.kind==='pigpen'&&t.cls!=='plain'?(t.g==='|'?26:34):ctx.measureText(txt).width + (t.cls==='plain'?4:0);
+    for(const [n,t] of tokens.entries()){
+      const txt=t.g||t.p, w=drawn(key)&&t.cls!=='plain'?(tree?(t.g==='|'?30:TCELL):t.g==='|'?26:34):ctx.measureText(txt).width + (t.cls==='plain'?4:0);
       if(t.g==='|' && x===0) continue;
+      if(tree && x && n && tokens[n-1].g==='|'){   // a word that fits on a line of its own is not broken
+        let end=n; while(end<tokens.length && tokens[end].g!=='|') end++;
+        const all=(end-n)*TCELL; if(all<=W-2*M && x+all>W-2*M){ lines.push([]); x=0; } }
       if(x+w>W-2*M && lines[lines.length-1].length){ lines.push([]); x=0; if(t.g==='|') continue; }
       lines[lines.length-1].push({t,w,x}); x+=w+gap;
     }
@@ -179,12 +198,14 @@
     cv.height=H; paper(W,H,rand);
     ctx.fillStyle=ink; ctx.strokeStyle=ink; ctx.textBaseline='alphabetic';
     ctx.font='italic 26px "IM Fell English", Georgia, serif'; ctx.globalAlpha=.8;
-    ctx.fillText(`In the cipher of ${key.who}, ${key.year}`,M,150);
+    ctx.fillText(`In ${script(key)}`,M,150);
     ctx.globalAlpha=1; ctx.lineWidth=1; ctx.beginPath(); ctx.moveTo(M,172); ctx.lineTo(M+180,172); ctx.stroke();
-    let y=270;
-    if(to){ ctx.font='italic 40px "IM Fell English", Georgia, serif'; ctx.fillText(to,M,y-10); y+=80; }
+    let y=tree?300:270;
+    if(to){ ctx.font='italic 40px "IM Fell English", Georgia, serif'; ctx.fillText(to,M,tree?y-40:y-10); y+=80; }
     for(const line of lines){
+      if(tree) trees(line,y,rand);
       for(const {t,w,x} of line){
+        if(tree && t.cls!=='plain') continue;
         const jx=(rand()-.5)*2, jy=(rand()-.5)*3;
         ctx.globalAlpha=.78+rand()*.22;
         if(key.kind==='pigpen' && t.cls!=='plain'){ if(t.g!=='|'){ ctx.lineWidth=2.8; ctx.lineCap='round'; pigpen(M+x+jx,y+jy,30,t.g); } }
@@ -206,16 +227,19 @@
   const msg=$('msg'), sig=$('sig'), to=$('to');
   $('keys').innerHTML=K.map(k=>`<button type="button" class="sl-key" data-k="${k.id}" aria-pressed="false"><b>${k.name}</b><span>${k.who}, ${k.year}</span><i></i></button>`).join('');
   const btns=[...document.querySelectorAll('.sl-key')];
-  function sample(k){ const t=encipher(k,'burn this letter'); return k.kind==='pigpen'?'☐ ⊔ ┗ ┓ · ☐':t.map(x=>x.g||x.p).filter(g=>g!=='|').join(' '); }
-  btns.forEach(b=>{ b.querySelector('i').textContent=sample(byId[b.dataset.k]); b.addEventListener('click',()=>{ key=byId[b.dataset.k]; update(true); }); });
+  function sample(k){ const t=encipher(k,'burn this letter'); if(k.kind==='trees') return ''; return k.kind==='pigpen'?'☐ ⊔ ┗ ┓ · ☐':t.map(x=>x.g||x.p).filter(g=>g!=='|').join(' '); }
+  btns.forEach(b=>{ const k=byId[b.dataset.k], i=b.querySelector('i');
+    if(k.kind==='trees') i.innerHTML=`<svg width="120" height="32" viewBox="0 -60 225 62" aria-hidden="true"><path d="M4 0H116M154 0H221${[...'burn'].map((c,n)=>TreeScript.path(TreeScript.sign(c),15+n*30)).join('')}${[...'it'].map((c,n)=>TreeScript.path(TreeScript.sign(c),170+n*34)).join('')}" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>`;
+    else i.textContent=sample(k); b.addEventListener('click',()=>{ key=byId[b.dataset.k]; update(true); }); });
   function update(reroll){
     if(reroll) seed=Math.floor(Math.random()*1e6);
     btns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===key.id));
-    $('keynote').innerHTML=`${key.note} <a href="${key.slug}.html">The write-up &rarr;</a>`;
+    $('keynote').innerHTML=`${key.note} <a href="${page(key)}">The write-up &rarr;</a>`;
     const r=Math.random; Math.random=seeded(seed); tokens=encipher(key,msg.value); Math.random=r;
     const n=tokens.filter(t=>t.g&&t.g!=='|').length, clear=tokens.filter(t=>t.cls==='plain').length;
+    $('reroll').hidden=!Object.values(key.enc).some(g=>g.length>1);   // no homophones to choose from
     $('count').textContent=`${msg.value.length} / 400`;
-    $('stats').textContent=`${n} ${key.kind==='code'?'code groups':key.kind==='pigpen'?'signs':'figures'}`+(clear?`, ${clear} left in clear (the key has no sign for them)`:'');
+    $('stats').textContent=`${n} ${unit(key)}`+(clear?`, ${clear} left in clear (the key has no sign for them)`:'');
     fontsReady.then(()=>draw(key,tokens,sig.value.trim(),seed,to.value.trim()));
   }
   let tmr=0; const later=()=>{ clearTimeout(tmr); tmr=setTimeout(()=>update(false),120); };
@@ -229,7 +253,7 @@
   // links made before this change joined them with . and are still read.
   const pack=()=>tokens.flatMap(t=>t.g==='|'?['/']:[t.g||('~'+t.p)].concat(t.wb?['/']:[])).join('_');
   $('link').addEventListener('click',async()=>{
-    const url=`${location.origin}${location.pathname}#k=${key.id}&c=${encodeURIComponent(pack())}`+(sig.value.trim()?`&s=${encodeURIComponent(sig.value.trim())}`:'')+(to.value.trim()?`&t=${encodeURIComponent(to.value.trim())}`:'');
+    const url=`${location.origin}${location.pathname}#k=${key.id}&v=2&c=${encodeURIComponent(pack())}`+(sig.value.trim()?`&s=${encodeURIComponent(sig.value.trim())}`:'')+(to.value.trim()?`&t=${encodeURIComponent(to.value.trim())}`:'');
     try{ await navigator.clipboard.writeText(url); say('Sealed link copied. Only the ciphertext travels in it.'); }catch(e){ prompt('Copy this link',url); }
   });
 
@@ -240,21 +264,23 @@
     const c=(raw.includes('_')||!raw.includes('.')?raw.split('_'):raw.split('.')).filter(g=>g!=='');
     const gap=g=>g==='/'||g==='|';
     // the code's own capitals (Et, King, I) are not the writer's: shown in lower case
-    const val=g=>{ const v=k.dec[g]; return v==null?null:v.toLowerCase(); };
+    // links made before the keys were corrected (no v) keep the values they were written with
+    const was=h.get('v')?{}:k.was||{};
+    const val=g=>{ const v=was[g]??k.dec[g]; return v==null?null:v.toLowerCase(); };
     const tk=c.map(g=>gap(g)?{g:'',p:' ',cls:'null wb'}:g[0]==='~'?{g:'',p:g.slice(1),cls:'plain'}:{g,p:val(g)??'?',cls:val(g)!=null?'':'unk'});
     if(!k.enc.w) for(let i=0;i+1<tk.length;i++) if(tk[i].g && tk[i].p==='u' && tk[i+1].g && tk[i+1].p==='u'){ tk[i].show='w'; tk[i+1].show=''; i++; }   // uu = w (the key still says u)
-    key=k; tokens=c.filter(g=>k.kind==='pigpen'||!gap(g))
+    key=k; tokens=c.filter(g=>drawn(k)||!gap(g))
       .map(g=>gap(g)?{g:'|',p:' ',cls:'null'}:g[0]==='~'?{g:'',p:g.slice(1),cls:'plain'}:{g,p:val(g)||'?'});
     $('recv').hidden=false;
     $('recv-h').textContent=(s?`${s} has sent `:'Someone has sent ')+(tt?`${tt} a letter in cipher`:'you a letter in cipher');
-    $('recv-p').innerHTML=`It is written in the cipher of ${k.who}, ${k.year}. Break the seal below and it will decipher with the key rebuilt on <a href="${k.slug}.html">that write-up</a>; hover a group to see every place it recurs. Then write one back.`;
-    const data={title:`A letter in the cipher of ${k.who.split(',')[0]}`,unit:k.kind==='code'?'code groups':k.kind==='pigpen'?'signs':'figures',
+    $('recv-p').innerHTML=`It is written in ${script(k)}. Break the seal below and it will decipher with the key ${k.script?'given':'rebuilt'} on <a href="${page(k)}">that write-up</a>; hover a group to see every place it recurs. Then write one back.`;
+    const data={title:`A letter in ${k.script?k.script.split(',')[0]:'the cipher of '+k.who.split(',')[0]}`,unit:unit(k),
       caption:`Sent with a sealed link from ${SITE}/secret.html.`,key_note:k.note,tokens:tk};
     const fig=$('recv-reveal'); fig.dataset.manual='1'; fig.dataset.src=URL.createObjectURL(new Blob([JSON.stringify(data)],{type:'application/json'}));
     const s2=document.createElement('script'); s2.src='cipher-reveal.js?again'; document.body.appendChild(s2);
     msg.value=''; sig.value=''; to.value='';
     btns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===key.id));
-    $('keynote').innerHTML=`${key.note} <a href="${key.slug}.html">The write-up &rarr;</a>`;
+    $('keynote').innerHTML=`${key.note} <a href="${page(key)}">The write-up &rarr;</a>`;
     fontsReady.then(()=>draw(key,tokens,s,seed,tt));
     msg.addEventListener('focus',()=>{ if(!msg.value) update(false); },{once:true});
   } else update(true);

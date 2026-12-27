@@ -1,4 +1,4 @@
-# radziwill1656: Bogusław Radziwiłł's two ciphered German postscripts, Tykocin 13 Mar 1656 and Labiau 3 Dec 1656 (catalogue 1594)
+# radziwill1656: Bogusław Radziwiłł's ciphered German postscripts and letters to Słuck, 1656-1657 (catalogue 1594)
 
 Status: in progress (intake of 24 Nov 2026; no page yet; the held-out test cannot be recomputed here until the contributor sends the run ids). Next steps: the contributor's run ids or scoring script, then a re-read of the hole words on the scans, which open in Chrome since 24 Nov 2026.
 
@@ -6,6 +6,9 @@ Contributed by SeldomPhooey (issue #784, 18 Nov 2026): transcription, key, decry
 his statement with Claude-family AI agents. Checked and filed here on 19 and 24 Nov 2026 by the maintainers' AI agent.
 No person has read the German or compared the transcription with the manuscript. His issue text is kept unchanged in
 `prior/issue784_SeldomPhooey_2026-11-18.md`.
+
+Eleven further letters and notes in the same key were added on 25 Dec 2026 by Andrew Sabo (issue #3846); see "Eleven further
+letters" below. Over all thirteen texts 513 of 645 cipher words count as read (79.5%).
 
 By the README read bar both postscripts are deciphered in part: 71 of the 106 cipher words of A and 60 of the 99 of B
 count as read (67.0% and 60.6%; `count_reading.py`, 24 Nov 2026). The key was recovered from the ciphertext alone by
@@ -31,8 +34,47 @@ him to be the commandant at Słuck, Major Jan Gross, from the cover (scan 41), t
 unit and the words "Herr Maior" and "Slucko": an inference, not checked here.
 
 Not covered: the "dodatek cyfrowany" of Dec 1769 (Karol Stanisław Radziwiłł, 1/354/0/4/261/17), a different cipher
-that the catalogue entry split off; and seven further letters to Gross in units 46-47 (Feb 1656 to Aug 1657), which
-he says the same table reads but for which he offers no readings.
+that the catalogue entry split off.
+SeldomPhooey noted that the same table reads seven further letters to Gross in units 46-47; they are among the eleven below.
+
+## Eleven further letters
+
+Contributed by Andrew Sabo (issue #3846, 25 Dec 2026), with Claude (Anthropic) agents, using SeldomPhooey's table unchanged.
+Units 1/354/0/4/46 (viewer unit 17873460) and 1/354/0/4/47
+([17873461](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17873461)). Files: `transcription_gross.txt`,
+`decode_gross.py`, `decryption_gross.txt`, `reading_gross.md`; the issue is kept in `prior/`.
+
+| id | letter | unit, scans | cipher words | read | share |
+|---|---|---|---|---|---|
+| 47-35 | P.S., Labiau, 4 Feb 1657 | unit 47, scan 35 | 124 | 91 | 73.4% |
+| 47-46 | Koenigsberg, 29 May 1657 | unit 47, scans 46-48 | 167 | 158 | 94.6% |
+| 47-53 | Koenigsberg, 28 June 1657 | unit 47, scans 53-54 | 60 | 56 | 93.3% |
+| 46-29 | Koenigsberg, 1 Feb 1656, to Wallax | unit 46, scan 29 | 2 | 2 | 100.0% |
+| 46-45 | Mielnik, 17 Apr 1656 | unit 46, scans 45-46 | 8 | 7 | 87.5% |
+| 46-59 | Marienburg, 27 June 1656 | unit 46, scan 59 | 1 | 1 | 100.0% |
+| 47-24 | Labiau, 2 Dec 1656 | unit 47, scans 24 and 26 | 14 | 9 | 64.3% |
+| 47-36 | 10 Feb 1657 | unit 47, scan 36 | 19 | 19 | 100.0% |
+| 47-57 | P.S., Koenigsberg, 1[3] July 1657 | unit 47, scan 58 | 22 | 21 | 95.5% |
+| 47-85 | Koenigsberg, 1 Aug 1657 | unit 47, scans 85-86 | 10 | 7 | 70.0% |
+| 47-91 | Note with the letter of 12 Aug 1657 | unit 47, scan 91 | 13 | 11 | 84.6% |
+| | all eleven | | 440 | 382 | 86.8% |
+
+A word counts as read when every pair decodes as written. The 44 restored words (at most two pairs changed, or a doubtful digit)
+and 14 open words are holes. By that rule 1 Feb and 27 June 1656, 10 Feb and 1[3] July 1657 pass the 95% bar; 29 May 1657
+misses it narrowly. All are addressed to Gross except the letter of 1 Feb 1656, to Lieutenant-Colonel Wallax; the P.S. of 4 Feb
+1657 names no one but "der H. Maior", and it is open which letter it went with.
+
+What they add: the Cossacks' offer of help for Słuck and the limits set on it (4 Feb 1657), the news of the Swedish, Transylvanian and
+Cossack campaign (29 May 1657), and the later story of Horbacewski, whose arrest is ordered in postscript B: out of arrest by
+28 June 1657, allowed back on conditions in July, and to be watched in August.
+
+Checking: the letters of 4 Feb, 29 May and 28 June 1657 were transcribed twice (29 May and 28 June: 2,573 of 2,590 digits the same,
+by the contributor's count); scans 36 and 58 had a second look; the other six had one reader. All readers knew the table. In the
+review (25 Dec 2026) the script was rerun, every count came out as stated, and the German was read against the English; the scans were
+not opened. No person has checked the German.
+
+The key: 29 = k stands in 44 of these words, 39 = p in 20 and 55 = y in 11, all where the alphabetical order puts them. 41 = q and
+53 = x do not occur; q is twice written as a plain letter.
 
 ## System and key
 
@@ -212,13 +254,15 @@ Also to ask: which name he wants used; whether his transcription may go to DECOD
 ## Remaining gaps
 
 - 27 cipher words of A and 22 of B that he marks as not understood or uncertain (`words.tsv`, "marked") - blocker: not-attempted; not re-read here against the scans, which open in Chrome since 24 Nov 2026; his own check of fourteen candidate readings changed seven places and left the rest
-- the proposed values 29 = k, 39 = p and 53 = x, which alone keep 4 words of A and 12 of B from counting - blocker: not-attempted; no test of them is on record; the seven further letters to Gross in units 46-47 could serve as one
+- the counts of A and B still treat 29 = k, 39 = p and 53 = x as proposed (4 words of A, 12 of B) - blocker: not-attempted; 29 and 39 are now supported by 44 and 20 words of the eleven further letters (readers knew the table), 53 does not occur there; the counts were not redone
+- P.S. of 4 Feb 1657, end of line 14 to line 16 - blocker: illegible; about two and a half lines washed out on the film
+- 44 restored and 9 other open words of the eleven letters - blocker: not-attempted; listed with their digits in `decryption_gross.txt`; six letters had one reader and the scans were not opened in the review
 - 19 digit groups unread or unresolved (his list of 18 and the ?? of run B003), in 8 words of A and 7 of B - blocker: illegible; faint, ligatured or in the gutter shadow on the microfilm scans by his two passes (largest online image about 1,680 x 2,620 px); not re-read group by group here
 - prior-art reading not finished: Wasilewski 1979, AGAD Miscellanea t. 29, Przegląd Historyczny 1956 - blocker: not-attempted; no online copy was looked for on 24 Nov 2026
 
 ## Escalation
 
-- [x] siblings: by his record the same table reads seven further letters to Gross in units 46-47 (Feb 1656 to Aug 1657), transcribed with the table in hand; no readings offered; not opened here
+- [x] siblings: eleven further letters and notes in units 46-47 (Feb 1656 to Aug 1657) read with the same table by Andrew Sabo, 382 of 440 cipher words (issue #3846)
 - [x] clear-pages: he searched the rest of unit 46 and unit 47 (scans 1-93) for a period copy or decode and found none; the clear letters of the unit (obj. 14, 17, 18) give context only
 - [ ] known-keys: no period key in units 46-47 by his search, none held here for Bogusław Radziwiłł (catalogue vetting); the rest of the Radziwiłł archive was not searched for a key table
 - [ ] print: Kotłubaj 1857 read by him (neither postscript), archive.org full text, cryptiana and GL.htm (catalogue vetting); Wasilewski 1979, AGAD Miscellanea t. 29 and Przegląd Historyczny 1956 not read

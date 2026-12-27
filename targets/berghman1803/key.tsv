@@ -1,0 +1,13 @@
+# berghman1803: key. Vigenère table on the 25-letter alphabet without j (plain j = i; Dutch ij = y). cipher = plain + shift, plain = cipher - shift (mod 25).
+# shift = place of the key letter counting a=1. BEST: restart at B after every clear word, figure, '&'; runs on over consecutive cipher words (frozen/SYSTEM.md).
+# AMEN: Governor Berranger, 23 Dec 1803, one run through the whole letter, figures take no key letter (frozen/SYSTEM_AMEN.md).
+key	letter	shift
+BEST	B	2
+BEST	E	5
+BEST	S	18
+BEST	T	19
+AMEN	A	1
+AMEN	M	12
+AMEN	E	5
+AMEN	N	13
+alphabet	abcdefghiklmnopqrstuvwxyz	

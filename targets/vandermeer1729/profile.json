@@ -1,0 +1,435 @@
+{
+ "schema_version": 1,
+ "target": "vandermeer1729",
+ "title": "Griffier Fagel to François van der Meer, Dutch ambassador in Spain, 1725-1729: three letters on a Spanish-Prussian alliance, the Vienna marriages and the Ostend Company",
+ "documents": [
+  {
+   "id": "vandermeer-A",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.10.29 (Fagel), inv. 3816, scans 11 right and 12 left",
+   "date": "15 Dec 1729",
+   "year": 1729,
+   "country": "Dutch Republic",
+   "route": "The Hague -> Seville",
+   "language": "Dutch",
+   "cleartext_in_document": "separate passages",
+   "places": {
+    "from": "The Hague",
+    "to": "Seville"
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear text of the cipher passage found. Two registers of the States General use the same phrase about the same article (1.01.02 inv. 4665 scan 159, inv. 4271 scan 161).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 77,
+    "distinct": 71,
+    "unit": "code groups",
+    "measured": true,
+    "file": "A_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans, 4580 pixels wide",
+    "image_quality": "good",
+    "notes": "Two AI readers, the second without sight of the first: all 75 numbers agree; one mark and one small sign settled on the image before decoding. Switch numbers are counted in the tokens."
+   }
+  },
+  {
+   "id": "vandermeer-C",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief, The Hague, 1.10.29 (Fagel), inv. 3804, scans 65 right to 66 right",
+   "date": "26 Dec 1726",
+   "year": 1726,
+   "country": "Dutch Republic",
+   "route": "The Hague -> Madrid",
+   "language": "Dutch",
+   "cleartext_in_document": "separate passages",
+   "places": {
+    "from": "The Hague",
+    "to": "Madrid"
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None found.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 353,
+    "distinct": 191,
+    "unit": "code groups",
+    "measured": true,
+    "file": "C_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans, 4620 and 4580 pixels wide",
+    "image_quality": "good",
+    "notes": "Two AI readers, the second without sight of the first: one group of 353 differs, settled by shape after decoding. One number lies under a folded corner and was read from the show-through."
+   }
+  },
+  {
+   "id": "vandermeer-D",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.10.29 (Fagel), inv. 3800, scan 12 right",
+   "date": "26 Apr 1725",
+   "year": 1725,
+   "country": "Dutch Republic",
+   "route": "The Hague -> Madrid",
+   "language": "Dutch",
+   "cleartext_in_document": "separate passages",
+   "places": {
+    "from": "The Hague",
+    "to": "Madrid"
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None found.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 129,
+    "distinct": 90,
+    "unit": "code groups",
+    "measured": true,
+    "file": "D_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scan, 4660 pixels wide",
+    "image_quality": "good",
+    "notes": "Two AI readers, the second without sight of the first: identical. One number is faded."
+   }
+  },
+  {
+   "id": "vandermeer-B",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (States General), inv. 4299, scans 158 right to 159 right",
+   "date": "21 Oct 1734",
+   "year": 1734,
+   "country": "Dutch Republic",
+   "route": "The Hague -> Spain",
+   "language": "Dutch",
+   "cleartext_in_document": "interspersed",
+   "places": {
+    "from": "The Hague",
+    "to": "Spain"
+   },
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy in the register of secret resolutions, 1.01.02 inv. 4675, scans 201-202.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 370,
+    "distinct": 241,
+    "unit": "code groups",
+    "measured": true,
+    "file": "B_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans, 2600 pixels wide",
+    "image_quality": "good",
+    "notes": "Two AI readers, the second without sight of the first: 354 groups each, eight differences, settled on the image, one of them after decoding (203, not 208; by shape). Clear parts of the page are given only in part."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator",
+   "homophonic",
+   "polyalphabetic"
+  ],
+  "summary": "Dutch envoys' code: plain numbers from 180 and numbers with a mark (^, v, two dots, line, small letters, wave, or a stroke through one figure) for words, names and places in alphabetical order (code book made for Van der Meer in 1723, Nationaal Archief 1.10.29 inv. 1219), and plain numbers 1-150 for letters: five blocks of 25 numbers, each with the whole 25-letter alphabet in mixed order, and 25 switch numbers, each of which moves the following letters along the alphabet by its own shift.",
+  "symbol_kind": "digits and symbols",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "commas"
+  },
+  "distinct_symbols": 397,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown",
+   "kinds": [
+    "common words",
+    "names",
+    "places",
+    "titles",
+    "phrases"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "notes": "The letter table is not in the code book; it was rebuilt. In 1725 and 1726 the switch number stands in the row before the letters, in 1729 and 1734 small above the first of them."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Text B: clear copy in the register of the States General (1.01.02 inv. 4675 scans 201-202). None found for the three letters.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Andrew Beling directed the search of the Fagel archive; AI agents found the letter, read the images, copied the code book, rebuilt the letter table, tested both and checked the counts. No person has checked the numbers against the images.",
+  "tools": [
+   "decode.py",
+   "count.py",
+   "replay.py (docs/_replay.py)"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Andrew Beling, with AI agents: the letter of 1729 transcribed twice from the image, the second time without sight of the first: 75 groups, all numbers agree; settled and hashed before decoding.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Andrew Beling, with AI agents: the 33 word numbers of the letter copied with their neighbours from the code book made for Van der Meer (1.10.29 inv. 1219) by an agent that had seen no decode. All have an entry.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Andrew Beling, with AI agents: a second agent, given 13 unnamed word lists (this one, ten moved by 1 to 20 places, two from other code books), picked this one as the only one that reads as Dutch (9.5 of 10; best other 5).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching",
+    "key-structure hypothesis"
+   ],
+   "what": "Andrew Beling, with AI agents: letter table rebuilt from the resolution of 21 October 1734 and its clear copy alone, and hashed: 121 of 130 letter signs agree with one table of 25 switch numbers and five blocks of 25.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Andrew Beling, with AI agents: that table on the letter of 1729: gives \"prelimin.a\" with the words unknown. Dutch three-letter score -3.58; best of 24 wrong shifts -4.58, best of 10,000 shuffled tables -3.62 (a narrow pass, ten three-letter groups).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "what": "Andrew Beling, with AI agents: the other letters of the 1729 text filled in by its sense (16 values, marked 1729 in key.tsv); text read, counted word by word and translated. The phrase \"concernerende de abolitie van de Compagnie van Ostende\" stands in two registers of the same weeks, found afterwards.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Andrew Beling, with AI agents: the same key, unchanged, on a letter of 26 December 1726 found afterwards (239 letter numbers): Dutch three-letter score -4.07; best wrong shift -5.83, best of 10,000 shuffled tables -5.40. Read; it bears out seven of the 16 values settled in 1729 and gives 23 more.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Andrew Beling, with AI agents: the key with the values of 1726, fixed beforehand, on a letter of 26 April 1725 found last: score -3.38; best wrong shift -5.69, best of 10,000 shuffled tables -4.92. Every word reads.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "The words come from the surviving period code book made for Van der Meer (inv. 1219); this is not an independent solution. The letter table is not in the book: it was rebuilt from a fourth letter in the same code and its clear copy, and completed from the three letters.",
+  "parts": [
+   {
+    "label": "Text A, Fagel to Van der Meer, 15 December 1729",
+    "records": "1.10.29 inv. 3816 scans 11-12",
+    "method": "read with known key",
+    "extent": "complete",
+    "basis": "38 of 40 words; 32 without letter values that rest on this letter alone."
+   },
+   {
+    "label": "Text C, Fagel to Van der Meer, 26 December 1726",
+    "records": "1.10.29 inv. 3804 scans 65-66",
+    "method": "read with known key",
+    "extent": "complete",
+    "basis": "140 of 151 words; 123 without letter values that rest on this letter alone."
+   },
+   {
+    "label": "Text D, Fagel to Van der Meer, 26 April 1725",
+    "records": "1.10.29 inv. 3800 scan 12",
+    "method": "read with known key",
+    "extent": "complete",
+    "basis": "55 of 55 words; 52 without letter values that rest on this letter alone."
+   },
+   {
+    "label": "Text B, resolution of 21 October 1734",
+    "records": "1.01.02 inv. 4299 scans 158-159",
+    "method": "read with known key",
+    "extent": "complete",
+    "basis": "223 of 233 words. Already known in clear from the register; used to rebuild the letter table."
+   }
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "first_break": false,
+  "fraction_read": 0.947,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "count.py: 233 of 246 cipher words of the three letters given by key.tsv (1725: 55 of 55; 1726: 140 of 151; 1729: 38 of 40); every slip of the writer counts as not read. Text B, known in clear, is counted apart: 223 of 233.",
+  "codes_open": {
+   "open": 0,
+   "total": 397,
+   "tokens_open": 0
+  },
+  "verification": [
+   "key confirms",
+   "independent verification"
+  ],
+  "provenance": "contributed",
+  "key_evidence": "All word numbers of the three letters are in the code book made for this ambassador and give connected Dutch; moved lists and two other code books do not. The letter table made from the text of 1734 reads the letters of 1725 and 1726, which were found later, unchanged.",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "Andrew Beling, with AI agents: letters found, transcribed, code book identified, letter table rebuilt, texts read"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "1729: welck (607 struck through the 0 gives versorgen) and preliminaire (71 gives g for i)",
+    "blocker": "no-key-material",
+    "detail": "Slips of the writer, clear on the image. A clear copy or draft of the letter would settle them; none is in inv. 3816."
+   },
+   {
+    "item": "1726: two runs under a wrong switch number (15 for 14, 63 for 66); geweest; ende, groot and Pruijssen with a wrong or missing mark",
+    "blocker": "no-key-material",
+    "detail": "Six slips of the writer; one corrected switch puts right every word of its run. Only a clear copy or draft would prove them; none is in inv. 3804."
+   },
+   {
+    "item": "1726: the name Ma",
+    "blocker": "no-key-material",
+    "detail": "The figures are clear; perhaps short for Maillet. A clear copy would settle it."
+   },
+   {
+    "item": "letter values that rest on one letter alone",
+    "blocker": "no-key-material",
+    "detail": "The period letter table is not in the code book. It, or another letter in this code, would test them."
+   }
+  ],
+  "key_file": [
+   "key.tsv"
+  ],
+  "texts": [
+   {
+    "doc": "vandermeer-A",
+    "label": "Griffier Fagel to François van der Meer, 15 December 1729",
+    "transcription": "A_transcription.txt",
+    "decryption": "A_decryption.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #3980 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: one connected Dutch message about the article on the Ostend Company. 38 of 40 words come whole from the key; the two others are marked. No person has checked the signs."}, "reading": "A_reading.md",
+    "translation": "A_translation.md",
+    "language": "nl",
+    "state": "read",
+    "read_share": 0.95,
+    "cipher_words": 40,
+    "holes": 2,
+    "cipher_markup": "⟦⟧",
+    "summary": "The separate article on the abolition of the Ostend Company is thought too strong in France and at The Hague and could offend the Emperor, so it is to be suppressed.",
+    "note": "38 of 40 words; 32 without letter values that rest on this letter alone. Two slips of the writer, corrected in [ ]."
+   },
+   {
+    "doc": "vandermeer-C",
+    "label": "Griffier Fagel to François van der Meer, 26 December 1726",
+    "transcription": "C_transcription.txt",
+    "decryption": "C_decryption.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #3980 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, the marked words scattered. 140 of 151 words come whole from the key; two marked places (the name Ma, and the clause after geëmporteert) stay unclear. No person has checked the signs."}, "reading": "C_reading.md",
+    "translation": "C_translation.md",
+    "language": "nl",
+    "state": "read in part",
+    "read_share": 0.927,
+    "cipher_words": 151,
+    "holes": 11,
+    "cipher_markup": "⟦⟧",
+    "summary": "The King of Prussia should be kept from engagements with Spain; Fagel suggests that Maillet be led, unawares, to write to the Prussian court about the aim of the Vienna marriages.",
+    "note": "140 of 151 words. Ten of the eleven others are slips of the writer, corrected in [ ]; one name is not settled."
+   },
+   {
+    "doc": "vandermeer-D",
+    "label": "Griffier Fagel to François van der Meer, 26 April 1725",
+    "transcription": "D_transcription.txt",
+    "decryption": "D_decryption.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #3980 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, all 55 words from the key (declineren stands where declineert is expected). Lines 1 and 2 were compared with the scan (inv. 3800, scan 12): they agree. No person has checked the signs."}, "reading": "D_reading.md",
+    "translation": "D_translation.md",
+    "language": "nl",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 55,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "Van der Meer should politely decline to help bring about an alliance between Spain and Prussia, and may tell Grumbkow that the ambassador cannot act without the States General.",
+    "note": "55 of 55 words."
+   },
+   {
+    "doc": "vandermeer-B",
+    "label": "The States General to François van der Meer, 21 October 1734",
+    "transcription": "B_transcription.txt",
+    "decryption": "B_decryption.txt",
+    "reading_review": {"grade": "A", "by": "PR review of #3980 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch. 223 of 233 words come whole from the key; ten are marked and corrected after the clear copy of the time. No person has checked the signs."}, "reading": "B_reading.md",
+    "translation": "B_translation.md",
+    "language": "nl",
+    "state": "read",
+    "read_share": 0.957,
+    "cipher_words": 233,
+    "holes": 10,
+    "cipher_markup": "⟦⟧",
+    "summary": "The States General welcome a hint by Patiño that Spain would accept British and Dutch mediation with the Emperor, and leave the first step to Spain.",
+    "note": "223 of 233 words; ten words corrected in [ ] after the clear copy in the register (inv. 4675)."
+   }
+  ],
+  "notes": "No images are included; the scans are open on the site of the Nationaal Archief."
+ }
+}

@@ -9,6 +9,7 @@ Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv Landgraf Philipp) N
 - Cipher: f.140r (scan 0148, right page, 28 lines) and f.140v (scan 0149, left page, 20 lines of cipher, then the clear date "Ex augusta octava Decembris Anno xxxij" and a monogram).
 - Contemporary clear copy (the Hessian chancery's decipherment), another hand: f.142r-142v (scans 0150 right, 0151 left), signed "Ec[k]" (clear_copy.txt).
 - Key sheet, dated 1532 Febr 11: scans 0006, 0008, 0009, 0010 of the same file.
+- A further key of Eck's, on the sheet of 17 December 1530 (Best. 3 Nr. 1448 f. 35), is in `../eck1531` (letters of 10 January and 11 April 1531).
 
 Writer: Dr. Leonhard von Eck (c.1480-1550), chancellor of the Bavarian dukes Wilhelm IV and Ludwig X, writing from Augsburg to Landgrave Philip of Hesse. The letter is a confidential news report from the anti-Habsburg side, written in the months after the Treaty of Scheyern (May 1532), which joined Bavaria, Saxony and Hesse with France against Ferdinand's election as King of the Romans.
 
@@ -18,7 +19,7 @@ Context (general, not from this file): Charles V passed the winter of 1532-33 in
 
 ## The system and the key
 
-A homophonic substitution with a nomenclator, Early New High German, no word division. key.tsv lists 85 entries: 2-4 signs for most letters, signs for ch, ff, ll, sch, nn, rr, ss and st, word signs (ich, und, will, hab, hat, ist, auch, das), name signs (Babst, Kayser, Franckreich, Bayern, Sachsen, Hessen, K. Ferdinand, Wirtenberg, Engelland, Ungarn, Pfaltz, Meintz) and 14 nulls (one entry, NULL). 59 distinct signs occur in the letter.
+A homophonic substitution with a nomenclator, Early New High German, no word division. key.tsv lists 86 entries: 2-4 signs for most letters, signs for ch, ff, ll, sch, nn, rr, ss and st, word signs (ich, und, will, hab, hat, ist, auch, das), name signs (Babst, Kayser, Franckreich, Bayern, Sachsen, Hessen, K. Ferdinand, Wirtenberg, Engelland, Ungarn, Pfaltz, Meintz) and 14 nulls (one entry, NULL). 59 distinct signs occur in the letter.
 
 The key sheet is in the same file (scans 0006-0010, dated 11 February 1532). The crossed oval (θ), 58 times in the letter and always where the clear copy has s, is on the sheet as the main sign for s (scan 0009, column s), as Brice Dudout pointed out; it is entered as S3. An earlier version of this folder had it as taken from the clear copy only. Three 4-shaped signs (a, f, i) and the hooked ψ-sign (d, and ch) are told apart in places only by the clear copy; NOTES "Transcription" and the doubts below say where.
 
@@ -107,6 +108,7 @@ After the merge the two open lines and the marked words were read again on enlar
 Brice Dudout read the key sheet of 11 February 1532 independently and compared it with key.tsv. The two agree on all 14 nulls, the 8 double-letter signs, the 12 name signs and most letters. On the points raised:
 
 - s: θ is on the sheet under s (scan 0009, checked). S3 now cites the sheet; the reading does not change.
+- i: the entry I3, first listed as one sign ("cross over a 6"), is two signs on the sheet, a small cross (I3) and a 6 with a thin closed loop (I4), almost like B2, which has a single stroke (seen by Andrew Beling, with AI agents, 26 Dec 2026). Neither is used in this letter. No change to the reading.
 - r / i: on the sheet a plain cross stands under i and a cross with a small loop under r. In this letter the cross is r throughout (as the clear copy shows); I3, the i form, is not used in the letter. No change to the reading.
 - auch: he confirms the word sign ‡o as *auch* from its six uses here.
 - w at f140r.L02: the sheet has a plain X for w, which gives weak support to *widerumb*. The doubt stays listed.
@@ -121,3 +123,7 @@ William L. L. Williams V directed the work and answered the image questions. Goo
 ## Review of PR #3018, 21 December 2026
 
 The reviewer (AI agent, for the maintainers; not a person) compared f140v.L06 and L11 with the scan and opened f. 142v of the clear copy: both new readings hold. The end of clear_copy.txt was corrected: the copy closes "geschriben Aus Augspurgk den Acht[en] decembris"; the Latin line "Ex augusta octava Decembris Anno xxxij" stands under the cipher on f. 140v, not in the copy.
+
+## The same key in another letter (26 December 2026)
+
+Hieronymus Łaski wrote to Landgrave Philip in this key on 23 May 1532: [`../laski1532`](../laski1532) (Andrew Beling, PR #4280). There the b-shaped 6 (B2) stands twice where the words need i.

@@ -14,24 +14,24 @@ The *Diccionario Cryptographico* (Lisbon, 1890), [on Google Books](https://books
 ## Checks
 
 - Consta, Acontecimento, Anormal, Indigena, S. Domingos and Averiguar fit the clear words around them. The letter s after three groups gives acontecimentos anormais indígenas.
-- 13658 is "Localisado". The sentence needs "local", which is line 50 of the same page.
+- The copyist first read "aquele 13658", *Localisado*, which does not fit, and on 25 December 2026, on an enhanced image, "aquela 13655", *Localidade*, which does. In the book *Localidade* must stand between line 50, *Local*, and line 58, *Localisado*, which the review had looked up; the entry itself is the contributor's. The group was read again after the book was known, and the image was not seen here, so it still counts as a hole.
 - The issue corrects the catalogue: the heading is no. 392/68/935, not 592/68/935.
 - The image was not seen by the maintainers. The copyist marks one figure as doubtful in each of five groups.
 
-## The telegram of 5 January 1935 (catalogue 4536, page 4)
+## Other telegrams of the same office
 
-It uses the same book with the printed page numbers, but writes the line before the page. The review looked up its eleven groups: Vossa excellencia, Incumbir, Posto, Código, Trabalho, Pagamento, Salario, Indigena, Ponte, cor, bal. This makes sense (salaries of natives at the bridge Cor-bal, perhaps Corubal; labour code). The issue does not give all the clear words, so there is no full text here yet. Page 3 of the same packet has other numbers and is not read.
+Catalogue 4536 (3 and 5 January 1935) is in [bafata1935](../bafata1935/NOTES.md), and 4532 (5 September 1934) in [bafata1934](../bafata1934/NOTES.md): the same book, other page rules.
 
-Catalogue 4533 and 4534 look like the same book with other page numbers. For 4534 the review tried the four page shifts the issue allows (11 to 14) on seven groups; none gave a sentence.
+Catalogue 4533 and 4534 may use the same book with other page numbers. The contributor posted both texts in full on 25 December 2026 (issue #3722) and found no page shift that gives a text. For 4534 the review tried the four page shifts the issue allows (11 to 14) on seven groups; none gave a sentence.
 
 ## Transcription doubts
 
 - 5848 (or 5840, 6848), 1502 (or 1508), 23501 (or 25501), 2537 (or 2567) - read: the first figure group of each; checked: decode (image not seen by the project); the four entries fit the sentence.
-- 13658 (or 17658) - read: 13658; checked: decode (image not seen by the project); *Localisado* does not fit well, 13650 is *Local*. On 25 December 2026 the contributor read it again on an enhanced image as 13655, *Localidade*, after "aquela" (issue #3722: "sigo aquela localidade averiguar"); not yet compared with the book here, so the count is unchanged.
+- 13655 (first read 13658 or 17658) - read: 13655; checked: decode (image not seen by the project); *Localidade* fits after "aquela".
 
 ## Remaining gaps
 
-- 13658 - blocker: illegible; faint page
+- 13655 - blocker: illegible; faint page, read twice (13658, 13655)
 
 ## Escalation
 
@@ -40,7 +40,7 @@ Catalogue 4533 and 4534 look like the same book with other page numbers. For 453
 - [x] known-keys: the code book
 - [x] print: the code book is in print
 - [x] key-rebuild: not needed
-- [x] retry: 13650 gives "Local"
+- [x] retry: the second look at the image gives 13655, "Localidade"
 
 ## Provenance and licence
 

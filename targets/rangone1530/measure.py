@@ -20,19 +20,19 @@ OK = {  # word -> reason, for sense words missing from (or rare in) the corpus
  'esendo': 'essendo, writer drops double consonants (clear text: acaduto, satisfato)',
  'oferte': 'offerte, single consonant as above',
  'atenderui': 'attendervi, single consonant as above',
- 'rouiare': 'rovi(n)are, the n is not enciphered (missing sign, sense forced by e hara ... da)',
- 'olse': '(v)olse after piu: the u of piu is not repeated; one sign serves both words',
+ 'rouiare': 'rovi(n)are, the n is not enciphered (missing sign, sense forced by e hara ... di)',
+ 'olse': '(v)olse after piu: the v is not enciphered',
 }
 
 PASSAGES = {
  'A1-A5a': (['A1', 'A2', 'A3', 'A4', 'A5a'],
-   "l fa instantia ?p de uen{i}re al serui cio loro ? le mie malissimo satisfato di lui ha mandato a dirlo "
+   "l fa instancia ?p de uen{i}re al serui cio loro ? le c?i e malissimo satisfato di lui ha mandato a dirlo "
    "al {s}ignore cesare {e} farli grande oferte"),
  'A5b-A6': (['A5b', 'A6'], "esendo seguito la ?ison puorano atenderui"),
  'B1': (['B1'], "il fre.goso"),
  'B2-B5': (['B2', 'B3', 'B4', 'B5'],
-   "tolse fare la cosa de ?en mai piu olse r{u}i{n}a le cose ben disposte in casa e hara il {u} da rouiare "
-   "e ho una pratica di lei mi dispiacera"),
+   "tolse fare la cosa de ?en mai piu olse r{u}i{n}a le cose ben disposte in casa e hara il ? di rouiare "
+   "s ho una pratica di lei mi dispiacera"),
 }
 
 def lines():

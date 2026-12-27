@@ -86,7 +86,7 @@
       "Gemini (Google), 22 Dec 2026: transcribed 161 groups from I_301_8_660_3.pdf pp. 128-129, aligned 25-group counters and dual SWET decimal indicators, applied 24-column SWET Order 060 permutation [5, 7, 21, 14, 1, 11, 12, 18, 20, 0, 10, 13, 15, 17, 19, 16, 4, 2, 8, 3, 23, 6, 9, 22] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
     ],
     "first_date": "2026-12-22",
-    "last_date": "2026-12-22"
+    "last_date": "2026-12-25"
   },
   "solution": [
     {
@@ -121,13 +121,19 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "220 DPI scan verification (25 Dec 2026, I_301_8_660_3.pdf pp. 128-129): Seven visually confirmed handwriting corrections applied after 220 DPI inspection of clerk Zymarski's hand: grp[2] 83720 -> 83770 (barred 7; restores дешевле), grp[14] 10816 -> 10876 (barred 7; restores включению), grp[18] 62570 -> 62510 (unbarred 1; restores распоряжении), grp[26] 10572 -> 10512 (unbarred 1; restores германских), grp[29] 98345 -> 98545 (flat top-bar 5; restores бу[маж]ном), grp[87] 21457 -> 21451 (unbarred 1; restores п[о]лучить), and grp[116] 08532 -> 08552 (matching double 5; restores запрашивали). All remaining 13 marked words were checked at 220 DPI and confirmed as original wireless/clerk slips on this single-witness sheet (blocker set to illegible).",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "not applicable",
     "method": "read with known key",
-    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 24-column SWET Order 060 permutation [5, 7, 21, 14, 1, 11, 12, 18, 20, 0, 10, 13, 15, 17, 19, 16, 4, 2, 8, 3, 23, 6, 9, 22]; 59 of 77 cipher words are exact (76.62%, 352/374 scored pairs exact = 94.1%, 0.0% unmarked differences).",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 24-column SWET Order 060 permutation [5, 7, 21, 14, 1, 11, 12, 18, 20, 0, 10, 13, 15, 17, 19, 16, 4, 2, 8, 3, 23, 6, 9, 22]; 64 of 77 cipher words are exact (83.12%, 359/374 scored pairs exact = 96.0%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "sender or date identified"
@@ -140,9 +146,9 @@
       "historical consistency"
     ],
     "validation": {
-      "date": "2026-12-22",
+      "date": "2026-12-25",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (59/77 exact words = 76.6%, 352/374 exact pairs = 94.1%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 6.72 / 10.65 / 10.73, 0/5000 exceedances)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (64/77 exact words = 83.1%, 359/374 exact pairs = 96.0%, 0.0% unmarked, reproduces), and docs/_check_reading.py after 220 DPI scan verification (25 Dec 2026)."
     },
     "credits": [
       {
@@ -176,15 +182,15 @@
     ],
     "gaps": [
       {
-        "item": "18 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet",
-        "blocker": "workable",
+        "item": "13 bracketed word(s) affected by ink-confirmed wireless reception slips or dropped groups in single-witness Polish intercept sheet",
+        "blocker": "illegible",
         "detail": "Polish radio-intercept copy in I_301_8_660_3.pdf pp. 128-129 with no parallel NARA M316 or Moscow outgoing copy staged"
       }
     ],
-    "fraction_read": 0.7662,
+    "fraction_read": 0.8312,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 24-column Order 060: 59 of 77 cipher words exact (76.62%), 18 marked, 0 unread, 0 unmarked (352/374 scored pairs exact = 94.1%).",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md after 220 DPI scan verification (25 Dec 2026): 64 of 77 cipher words exact (83.12%), 13 marked, 0 unread, 0 unmarked (359/374 scored pairs exact = 96.0%).",
     "key_file": [
       "key.tsv",
       "key.json"
@@ -201,10 +207,16 @@
         "translation": "translation.md",
         "language": "Russian",
         "state": "read in part",
-    "reading_review": {"grade": "B", "by": "PR review of #3146 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected text on the German paper market. 59 of 77 words exact, the rest repaired in brackets."},
-        "read_share": 0.766234,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3146 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-25",
+          "note": "Connected text on the German paper market. 64 of 77 words exact, the rest repaired in brackets."
+        },
+        "read_share": 0.831169,
         "cipher_words": 77,
-        "holes": 18,
+        "holes": 13,
         "summary": "Relayed via Viktor Kopp in Berlin (SWET Radiogram Nr 226 of 13 April 1921) from Berlin Trade Representative Boris Stomoniakov personally to Deputy Foreign Trade Commissar Andrey Lezhava in Moscow: reports an acute slump in the German paper market allowing large discounts below quoted prices, warns that foreign intermediaries (especially in Sweden) are flooding German mills with inquiries for Russian orders, and asks Narkomvneshtorg to bar other Soviet missions from indirect inquiries and coordinate Finnish, Swedish, and Estonian paper bids directly with Berlin."
       }
     ]

@@ -57,6 +57,14 @@ January 1646), per Lasry's interlinear file.
   348 groups; 293 (84.2%) get a value from the key; all 293 equal Lasry's plaintext (every line's columns line up).
   The reveal on the page is the first 120 groups of this run.
 
+## 26 Dec 2026: the letter is in print
+
+Joshua Farrow (issue #4011) found it in Anthony Adolph (ed.), The Collected Letters of Henry Jermyn, Earl of St Alban (PDF, 2023), p. 36, https://anthonyadolph.co.uk/wp-content/uploads/2023/07/The-Collected-Letters-of-Jermyn.pdf, whose source notes give Sheila Richards's decipherments (Secret Writing in the Public Records, 1974). The PDF was opened: Paris, 26 January 1646,
+Jermyn to Nicholas, S.P. 106/10 no. 15, the same letter as R929; Richards 1974 was not seen. The print agrees with the reading
+here and gives: 334 the Queen, 199 give (not send), 259 letter, 319 Port-; 208 is *highness*, not Majesty ("his highnes relief", so the
+Prince); 316 440 236 stand where the print has the name Henry Jermyn. The print has nothing for 566 and only "humble" after "most", so 554 and 620 stay
+open. The reading files are left as the key gives them.
+
 ## Remaining gaps
 
 - codes 566, 554, 620 and the signature 316 440 236 (6 tokens) - blocker: no-key-material; one context each, not in Lasry's key, no clear copy on the record or its neighbours
@@ -68,7 +76,7 @@ January 1646), per Lasry's interlinear file.
 - [x] siblings: R928 (ff. 245-246) is in the same key per Lasry's file; the other SP 106/10 letters are in other keys
 - [x] clear-pages: none; the record holds no clear copy
 - [x] known-keys: Lasry's SP106-5 key applied; it also read rupert1645
-- [x] print: Lasry's DECODE files are the only decipherment found; Tomokiyo's unsolved list still carries the letters
+- [x] print: Adolph 2023, p. 36, after Richards 1974 (found 26 Dec 2026, issue #4011); Lasry's DECODE files; Tomokiyo's unsolved list still carries the letters
 - [n/a] key-rebuild: rebuilding Lasry's nomenclator from the whole SP106-5 corpus (R928, Add MS 72438) is new work for a later session
 - [x] retry: 23 Oct 2026 (b36) the image re-read at full size, ten transcription corrections, code values from context; the letter reads
 

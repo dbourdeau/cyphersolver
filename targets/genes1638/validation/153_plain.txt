@@ -1,15 +1,16 @@
 # AGS, EST,LEG,3594,153 (PARES 3586887), image 1 (letter) and image 4 (back): contemporary plain copy of 3594,156 (PARES 3586918), the whole letter (used only to compare the words of 156; no key value is taken from it).
 # Read 21 Dec 2026 on the PARES image (937 x 1323 px, the best size offered). Two readings: (1) Claude Opus (agent run by Brice Dudout), NOT blind: it knew the decipherment of 156; lines cropped and enlarged 2.2x, key words at 4x. (2) Claude Fable (API), BLIND to the cipher: image 1 only, no crop, no mention of 156 or of the decipherment; it agrees on the six words of 156 that the plain copy settles (marqués, aquí, instancias, haciendo, faltando, quien), reads "prouision" (singular, as Opus) and "Don Fran[cis]co de Melo[?]". Neither reading was checked by the reviewer; PARES gave 403/429 to automated access on 17 Dec 2026.
+# Corrected 25 Dec 2026: L2 "al" (was "el") and L6 "nueuas" (was "muchas"). Reading (2), blind, had both on 21 Dec; this file kept reading (1) and did not say so. A third look (Claude Opus 5.6, not blind) at the saved image, enlarged 5x and 6x, reads "al" and "nueuas" too. All three readers are AI models; no person has checked this file against the image.
 # Conventions: period spelling kept; abbreviations expanded in [ ]; [?] = uncertain; <...> = illegible; VMgd = V[uestra] M[ajesta]d. Line breaks are the manuscript's (L1-L10). Punctuation as in the manuscript, none added.
 # Uncertain readings: L2 "Geronimo" (tight spelling); L3 "sirvio" (maybe "servirio"); L3-L4 "Don Fran[cis]co[?] de M[e]lo[?]" (abbreviation under a blotted M; the identification with Francisco de Melo is a hypothesis); L4 "hacer" (initial h or c-cedilla, the word is not in doubt); L5 "pudiese" (Opus; Fable reads "pidiese[?]"; no effect on the 94 cipher words); L6 "haciendo" (c or z not settled; Fable doubts the initial); L10 date: "Mayo 19" (Opus; Fable reads "Mayo 29[?]", first digit 1 or 2 not settled; the text of 156 and the back say 19); signature not legible letter by letter (attributed to the Count of Siruela from the back and the PARES notice).
 # Date in the text: "de Genova y Mayo 19 de 1638" (the PARES notice says 25 May 1638). Plain letter, no cipher sign, signed; same text as the cipher 156 (same two plain passages, and between them its 94 cipher words, same order); not a desk decipherment of 156 (nothing on the sheet ties it to one).
-# Words of 156 against this text: tsv in 153_alignment.tsv (92 confirmed, 1 differs, no. 40 provision/provisiones, 1 not settled, no. 29 = code 197). Transcription text only; images are not republished (PARES: free reproduction with citation; project rule: images stay local).
+# Words of 156 against this text: tsv in 153_alignment.tsv (90 confirmed; 3 differ: no. 2 al/el, no. 40 provision/provisiones, no. 64 nueuas/muchas; 1 not settled, no. 29 = code 197). Transcription text only; images are not republished (PARES: free reproduction with citation; project rule: images stay local).
 L1 En 29. del pasado di quenta a VMgd de las dilaciones y dudas que
-L2 el Marques. Pablo Geronimo. Palavesin se le ofrecian en el cumplimiento de la
+L2 al Marques. Pablo Geronimo. Palavesin se le ofrecian en el cumplimiento de la
 L3 R[ea]l orden en que VMgd se sirvio de mandarle que en ausencia de Don Fran[cis]co[?]
 L4 de M[e]lo[?]) me acudiese con el dinero que fuese neces[a]rio para hacer provision de
 L5 las municiones que aqui se pudiese, Y agora me remito a la copia del papel
-L6 con que me â respondido a las muchas Instancias que le estoy haciendo para q[ue]
+L6 con que me â respondido a las nueuas Instancias que le estoy haciendo para q[ue]
 L7 cumpla con la R[ea]l orden de VMgd pues faltando yo a las personas
 L8 con quien tenia hechos asientos tanpoco podran cumplir conmigo de que
 L9 me a parecido dar quenta a VMgd cuya Cat[olic]a y R[ea]l pers[on]a g[uar]de

@@ -139,7 +139,10 @@ reconstruct the whole key blindly.
 - `26"` (line 14) - read: l, giving *qu'elles*; checked: image, decode; the only example, so the value stays tentative. An earlier version read it 20".
 - `47'` (line 16) - read: s, giving *les*; checked: image, decode; one stroke. Same value as the other 47s.
 
-There is no independent transcription of the body known to me. HMC independently records the
+Second copy (issue #4207, 26 December 2026): Andrew Sabo, with Claude, copied lines 1 to 6 of the body from the facsimile before
+opening `transcription.txt`; only the key and the outcome part of the profile had been seen. 95 of 95 signs agree, with the marks
+above them. 402, 330 and 51 stay without a value. Lines 7 to 16 and the address have no second copy from outside, and no person
+has compared the signs. HMC independently records the
 address. The reading of 51 as figures is clear, its meaning is open.
 
 ## Tools and files

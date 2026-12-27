@@ -231,3 +231,46 @@ document.querySelectorAll('.homeboard .who img.av').forEach(img=>{
   expand.onclick=()=>showColumns(!standings.classList.contains('all-columns'));
   standings.after(expand);
 })();
+(()=>{
+  // "As seen in": one row that drifts slowly to the left and wraps round. It stops under the pointer, while a link in
+  // it has the focus, and with the pause button; it can be scrolled by hand. Phones keep the grid, and a visitor who
+  // asks for reduced motion gets a still row to scroll.
+  const row=document.querySelector('.press-links');
+  if(!row||!('IntersectionObserver' in window)||!('ResizeObserver' in window)) return;
+  const ok=matchMedia('(min-width:701px) and (prefers-reduced-motion:no-preference)'), SPEED=28;   // px a second
+  const own=[...row.children];
+  let copies=[], loop=0, pos=0, last=0, raf=0, seen=false, stopped=false;
+  const icon=d=>`<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="${d}" fill="currentColor"/></svg>`;
+  const btn=document.createElement('button');
+  btn.type='button'; btn.className='press-pause'; btn.hidden=true;
+  const label=()=>{ btn.innerHTML=icon(stopped?'M3 1.5v11l9-5.5z':'M3 2h3v10H3zM8 2h3v10H8z');
+    btn.setAttribute('aria-label',stopped?'Move the list of outlets':'Pause the moving list of outlets'); };
+  btn.onclick=()=>{ stopped=!stopped; label(); };
+  label(); row.before(btn);
+  const step=t=>{
+    const dt=Math.min(t-last,100)/1000; last=t;
+    if(stopped||row.matches(':hover')||row.contains(document.activeElement)) pos=row.scrollLeft;
+    else { pos+=SPEED*dt; if(pos>=loop) pos-=loop; row.scrollLeft=pos; }
+    raf=requestAnimationFrame(step);
+  };
+  const run=()=>{ cancelAnimationFrame(raf); raf=0;
+    if(seen&&copies.length){ last=performance.now(); pos=row.scrollLeft; raf=requestAnimationFrame(step); } };
+  const clear=()=>{ copies.forEach(c=>c.remove()); copies=[]; row.classList.remove('drift'); btn.hidden=true; };
+  const fit=()=>{
+    const gap=parseFloat(getComputedStyle(row).columnGap)||0;
+    const width=own.reduce((w,e)=>w+e.getBoundingClientRect().width+gap,0);
+    if(!ok.matches||width-gap<=row.clientWidth){ if(copies.length){ clear(); row.scrollLeft=0; } run(); return; }
+    loop=width;
+    if(!copies.length){
+      copies=own.map(e=>{ const c=e.cloneNode(true); c.setAttribute('aria-hidden','true');      // a second set, for the eye
+        [c,...c.querySelectorAll('a')].forEach(a=>{ if(a.matches('a')) a.tabIndex=-1; }); return c; });
+      row.append(...copies); row.classList.add('drift'); btn.hidden=false;
+    }
+    run();
+  };
+  new IntersectionObserver(([e])=>{ seen=e.isIntersecting;
+    if(seen) row.querySelectorAll('img').forEach(i=>{ i.loading='eager'; });                    // logos past the edge too
+    fit(); },{rootMargin:'200px'}).observe(row);
+  const ro=new ResizeObserver(fit); [row,...own].forEach(e=>ro.observe(e));
+  ok.addEventListener('change',fit);
+})();

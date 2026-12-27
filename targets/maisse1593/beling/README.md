@@ -141,3 +141,12 @@ whole corrected copies; `key/construction_overrides.tsv` adds judged values wher
 - `y` against Tomokiyo's y-sign, `a~` alone, `1` and `4`: shapes the readers could not separate reliably.
 - Three copy readings stay open (fol. 172v l. 24, 193v l. 24, 194v l. 24), and "Gien-ne" (fol. 195v) is not identified.
 - The catalogue's exemplar crops `y_1.png` and `Y_1.png` collided on a case-insensitive disk; only `Y_1` survives.
+
+## 9. 25 Dec 2026: settled signs in these files (KubaFracek, with Claude)
+
+The files as described above are kept in `../beling_2026-11-12/`, and sections 1-8 describe that state. Changed here since: the six cipher files in `transcription/round1_catalogue/` and `round2/`, `key/key_full.tsv`, the `6b` row of `key/construction_overrides.tsv`, `results/build_key_full.txt`, `full_decryption.txt` and `full_variants.tsv`. Every changed token is in `transcription/changes_2026-12-25.tsv`.
+
+- `scripts/full_decrypt.py` (unchanged) now gives 7,194 of 7,735 letters (0.930), in-sample as before.
+- `scripts/build_key_v2.py` and `test_key_v2.py`, run directly, now work in the dated folder, so the held-out test still gives 0.8939 on the files it was made on. `results/frozen_inputs_round2.sha256` is to be checked there too.
+- Section 7: `y` is now two signs (`yu` o, `y` y), crossed `yy+` is mm, barred `6b+` is nn. F. 411v l. 1 has "ne leur laisser prendre" (not "ne les"): the sign has no dot.
+- Section 8: the first two points are answered in part; see `../NOTES.md`.

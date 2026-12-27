@@ -1,7 +1,7 @@
 # Bernardo Reyes to Colonel Luis Cerón, 28 December 1891
 
-Status: read in part. *no [1831]ará para campaña*: 2 of 4 cipher words. The verb is a code word (1831) and the ñ of *campaña* is supplied.
-Key state: letter table complete but for ñ; of the code list only 4059 (usted) is known.
+Status: read in part. *no [1831]ará para campaña*: 3 of 4 cipher words. The verb is a code word (1831) and is open.
+Key state: letter table complete; of the code list only 4059 (usted) is known.
 
 CEHM-Carso, Fondo DLI, [DLI-1.7.4541](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI-1/7/4541/DLI-1.7.4541.0001.jpg), Reyes's copybook, page 612, Monterrey to Nuevo Laredo, catalogue 11451.
 
@@ -21,6 +21,22 @@ The 13 numbers of this letter were compared with the scan: no difference. The co
 
 None found. The catalogue entry had the same transcription and no reading.
 
+## Second copy (issue #4067, 25 Dec 2026)
+
+A second copy agrees in the 13 numbers and in the code word 1831. It is not fully blind: the copyist had seen the title of issue #3725, which gives the reading. On page 1 of the other telegram the check finds 51, 56, 23, 73 and 33. 63, 64 and 52 follow from the row pattern. 58 (m) was not found on that page and 55 (ñ) came from the sense, so at that time both rested on the word *campaña*. See the next section.
+
+Copy and check: Brice Dudout, with Claude agents. Pages 2 and 3 of the other telegram were not read in that check. No person has compared the numbers with the scan.
+
+## m and ñ from outside this letter (issue #3725, 27 Dec 2026)
+
+Tarruck Wheeler, with Claude, compared all three pages of DLI.17.3297.1 with the translation: by the contributor's count 272 of 278 numbers give the letter of the translation.
+
+- **m:** 18 is m in *Gómez*, *hombre* and *mala* on [page 2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/17/3297/1/DLI.17.3297.1.0002.jpg). The review saw it there. 18, 58 and 98 share one cell.
+- **ñ:** with the last figures in the order 3 7 4 9 8 2 5 1 6 0 the three rows are an alphabet: a b c (ch) d e f g h i; j (k) l ll m n **ñ** o p (q); r (rr) s t u v (w) x y z. The only free cell between n and o is 15, 55, 95.
+- **A test on another key of the same build:** in [garcia1900](../garcia1900/NOTES.md) nine numbers of telegram 15709 had no value. The order of the alphabet gives them, and the clear text of the time agrees with all nine. The review repeated this.
+
+So *campaña* now counts as read: the ñ follows from the table and not from the word. No telegram with a clear ñ in this key is known.
+
 ## Transcription doubts
 
 - none: the numbers are clear on the scan and the same in two transcriptions (catalogue 11451 and issue #3725); checked: image, decode.
@@ -28,7 +44,6 @@ None found. The catalogue entry had the same transcription and no reading.
 ## Remaining gaps
 
 - 1831 (a verb of the code list, with the ending "ara" in clear) - blocker: no-key-material; the list was sent to Cerón in December 1891 and is not in the copybook
-- ñ in "campaña" - blocker: no-key-material; 55 is not in the translated telegram
 
 ## Escalation
 
@@ -37,7 +52,7 @@ None found. The catalogue entry had the same transcription and no reading.
 - [x] known-keys: the list of General García ([garcia1892](../garcia1892/NOTES.md)) has other numbers (his *usted* is 3557)
 - [x] print: none found
 - [x] key-rebuild: the letter table
-- [x] retry: 1831 and 55 tried again on the letter table and on the known words of both lists (this one and garcia1892): no value. Another telegram between Reyes and Cerón with a clear copy may have 1831; none has been looked for
+- [x] retry (25 Dec): 1831 and 55 tried again on the letter table and on the known words of both lists (this one and garcia1892): no value. Another telegram between Reyes and Cerón with a clear copy may have 1831; none has been looked for
 
 ## Provenance and licence
 

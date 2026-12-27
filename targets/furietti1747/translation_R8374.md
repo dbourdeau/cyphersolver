@@ -12,4 +12,4 @@ L11 the first says that after so many
 L12 years of nunciature (?),
 L13 not to see the Queen again,
 L14 to leave on the quiet,
-L15 seems so extravagant.
+L15 seems a strange thing.

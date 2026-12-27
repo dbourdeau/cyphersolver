@@ -1,6 +1,6 @@
 # zarkh1921no610: Zarkh and Rubinstein (via Viktor Kopp) to Andrey Lezhava, Narkomzdrav, and Boris Stomoniakov, Berlin to Moscow, 6 July 1921: SWET Radiogram Nr 610 on surgical needles procurement and Chinese banknote quotations (CAW-WBH I.301.8.660/2 pp. 28, 31, catalogue 8996)
 
-Status: read in part (strict cipher-word share `64 / 72 = 88.89%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `29`-column SWET Order `010` permutation `[11, 14, 19, 26, 16, 3, 8, 15, 23, 9, 17, 20, 12, 6, 13, 10, 2, 21, 5, 22, 28, 0, 1, 25, 18, 24, 7, 27, 4]`; `293 / 299 = 98.0%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `64 / 72 = 88.89%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `29`-column SWET Order `010` permutation `[11, 14, 19, 26, 16, 3, 8, 15, 23, 9, 17, 20, 12, 6, 13, 10, 2, 21, 5, 22, 28, 0, 1, 25, 18, 24, 7, 27, 4]`; `293 / 299 = 98.0%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

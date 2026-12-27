@@ -1,0 +1,174 @@
+{
+ "schema_version": 1,
+ "target": "dewitt1833",
+ "title": "Charles G. De Witt, Guatemala, to Louis McLane, No. 15, 25 December 1833 (not in the catalogue): two coded lines, 'advised not to trust him'",
+ "documents": [
+  {
+   "id": "dewitt1833",
+   "read": "read",
+   "shelfmark": "National Archives, RG 59, Despatches from US Ministers to Central America, microfilm M219 roll 2 (catalog 188449027), frame 0270, right page",
+   "date": "25 December 1833",
+   "year": 1833,
+   "country": "United States",
+   "route": "Guatemala -> Washington",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 13,
+    "unit": "code groups",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catalog.archives.gov/medialz/dc-metro/rg-059/603720/M219/M219-02/M219-02-0270.jpg",
+    "notes": "By warrofua with Anthropic Claude Opus 5.6 (issue #4138); compared with the frame in the review: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "The State Department's numerical code of 1,600 numbers for words, syllables and letters (the = 1385; Weber's WE028).",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "separator symbol",
+  "distinct_symbols": 13,
+  "sibling_key": "../morris1813/beling/key/codebook_M97_13_transcription.csv"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "none"
+  ],
+  "models": [
+   "Anthropic Claude Opus 5.6 (contributor)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "warrofua, with Claude, read the two lines with the State Department's code sheet as transcribed by Andrew Beling, because De Witt's later despatches use it (issue #4138).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: the 13 numbers compared with frame 0270 and the 13 values looked up again on the sheet; 12 of 13 words whole, 199 (how) does not fit the sense.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-26",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 13,
+   "verdict": "not applicable",
+   "notes": "Read with the surviving key; see NOTES.md, Checks"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The page does not name its code; the State Department's sheet, known from other despatches, was found to fit.",
+  "key_evidence": "The sheet is the surviving key of the State Department. By issue #4138 a hand of the time gives three of the values (the, by, him) in De Witt's No. 19 (frame 0299).",
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-26",
+    "note": "warrofua, with Anthropic Claude: the coded lines found, copied and read (issue #4138).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4138"
+   },
+   {
+    "who": "ajbeling",
+    "role": "key or decipherment used",
+    "note": "Transcription of the State Department's code sheet.",
+    "source": "targets/morris1813/beling/key/codebook_M97_13_transcription.csv"
+   }
+  ],
+  "contribution": [
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.923,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "12 of 13 cipher words given whole by key.tsv; floor for short texts.",
+  "gaps": [
+   {
+    "item": "199 (how) where now is wanted",
+    "blocker": "needs-physical-access",
+    "detail": "Probably a slip of the writer for 366; only a duplicate or De Witt's own copy could show it."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "dewitt1833",
+    "label": "Charles G. De Witt to Louis McLane, No. 15, Guatemala, 25 December 1833, the coded lines",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read",
+    "cipher_words": 13,
+    "holes": 1,
+    "read_share": 0.923,
+    "summary": "De Witt sends duplicates by the bearer, but has been advised not to trust him.",
+    "note": "13 cipher words, 1 hole; floor for short texts.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4138 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "One clear English sentence; 'now' for 199 (how) is a conjecture. All 13 numbers compared with the film."
+    },
+    "floor_used": true
+   }
+  ]
+ }
+}

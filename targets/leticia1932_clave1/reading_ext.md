@@ -9,14 +9,15 @@ Read by an AI agent from the images; not yet compared by a second person. The tr
 Count: 109 cipher words, 102 certain, 7 probable, 0 unresolved.
 
 ## No. 358: Tunja 18 Nov 1932, Cdt. Torrente to the Jefatura (GARV..2.4.1 f. 46r)
-«Calificación subteniente Lara: casado, tiene dos niñas, caracter» franco firme buena necesita control del trago {cumplido} interesado resistente abnegado campaña enérgico serio respetar querer trabajador {infatigable} estudioso
+«Calificación subteniente Lara: casado, tiene dos niñas, caracter» franco firme buena necesita control del trago cumpli{+d}o interesado resistente abnegado campaña enérgico serio respetar querer trabajador {infatigable} estudioso
 
-Count: 19 cipher words, 17 certain, 2 probable, 0 unresolved.
+Count: 19 cipher words, 18 certain, 1 probable, 0 unresolved (17 and 2 before 27 Dec 2026).
+One-digit slip: 01 (s) stands for 91 (d); the 0 was confirmed on the image (reading sheet of 17 Dec 2026). The same post makes the same slip in No. 359, the same day (reading_lot2.md).
 
 ## Table (extension)
 
 | Piece | Cipher words | Certain | Probable | Unresolved |
 |---|---|---|---|---|
 | Of. No. 13 | 109 | 102 | 7 | 0 |
-| No. 358 | 19 | 17 | 2 | 0 |
-| Extension | 128 | 119 | 9 | 0 |
+| No. 358 | 19 | 18 | 1 | 0 |
+| Extension | 128 | 120 | 8 | 0 |

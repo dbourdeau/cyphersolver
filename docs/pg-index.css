@@ -459,10 +459,9 @@ body:has(.ms-bg) ul.findings li[data-mirror] > a:last-child {white-space:nowrap}
 /* The research ledger */
 main .scoreboard {border:0;border-radius:0;background:none;box-shadow:none;padding:0;overflow:visible}
 main .scoreboard::before {content:none}
-.scoreboard .tlwrap {border:var(--fine);background:var(--wash);border-radius:var(--r-sm);padding:1rem}
+.scoreboard .tlwrap {border:var(--fine);background:var(--wash);border-radius:var(--r-sm);padding:.7rem}
 main .scoreboard .sb-note,main .ws-intro,main .lb-intro {font:1rem/1.65 var(--ui);color:var(--ink2);margin:0 0 1.5rem;max-width:76ch}
-.scoreboard .sb-bar {margin-top:1.4rem}
-.scoreboard .sb-legend {gap:.65rem 1.45rem}
+main .scoreboard .sb-note {font-size:var(--fs-ui);letter-spacing:0;max-width:none;margin:0 0 .7rem}
 .scoreboard .sb-grid {margin-top:2.1rem;gap:1.8rem}
 main .scoreboard .sb-big {padding:1.25rem .2rem .75rem;border-top-width:2px}
 main .scoreboard .sb-big b {font:400 clamp(2.5rem,4.5vw,4.5rem)/1 var(--display);letter-spacing:-.05em}
@@ -595,10 +594,25 @@ main .duo .listhead {margin:1.9rem 0 0}
   margin:0 0 1.45rem;padding:0;border:0;
 }
 .coverage h2::before,.coverage h2::after {content:"";width:4rem;height:1px;background:currentColor;opacity:.5}
+/* one row that never wraps: home.js drifts it (.drift); without the script, or with reduced motion, it scrolls by hand */
+.coverage {position:relative}
 .press-links {
-  display:flex;flex-wrap:wrap;justify-content:space-evenly;align-items:center;
-  gap:1rem clamp(.8rem,2vw,2rem);max-width:74rem;margin:auto;
+  display:flex;justify-content:safe center;align-items:center;gap:clamp(2.2rem,4vw,3.6rem);
+  padding:.4rem;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:var(--hairline) transparent;
 }
+.press-links > * {flex:none}
+.press-links.drift {
+  justify-content:flex-start;scrollbar-width:none;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 5rem,#000 calc(100% - 5rem),transparent);
+  mask-image:linear-gradient(90deg,transparent,#000 5rem,#000 calc(100% - 5rem),transparent);
+}
+.press-links.drift::-webkit-scrollbar {display:none}
+.press-pause {
+  position:absolute;right:0;top:calc(clamp(2rem,3vw,3rem) - 14px);display:grid;place-items:center;width:44px;height:44px;
+  margin:0;padding:0;border:0;background:none;color:var(--gold);opacity:.7;cursor:pointer;
+}
+.press-pause[hidden] {display:none}
+.press-pause:hover,.press-pause:focus-visible {opacity:1}
 .press-links a {
   display:flex;align-items:center;justify-content:center;min-height:48px;border:0;color:var(--ink);
   font:italic 600 1.34rem/1.05 var(--display);letter-spacing:-.035em;text-align:center;
@@ -641,14 +655,13 @@ main .duo .listhead {margin:1.9rem 0 0}
 .sp-actions a:first-child:hover {background:#ffdaa1}
 .sp-actions a:last-child:hover {text-decoration:underline;text-underline-offset:.25em}
 @media(max-width:1060px){
-  .press-links a:last-child:nth-child(odd) {grid-column:1/-1}
-  .press-links {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:34rem}
   .sp-pitch {grid-template-columns:auto 1fr}
   .sp-pitch::before {grid-row:span 2}
   .sp-actions {display:flex;flex-wrap:wrap;gap:.5rem 1.3rem}
 }
 @media(max-width:700px){
-  .press-links {gap:.7rem 1rem}
+  .press-links {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem 1rem;max-width:34rem;margin:auto;padding:0;overflow:visible}
+  .press-links a:last-child:nth-child(odd) {grid-column:1/-1}
   .press-links a {font-size:clamp(1rem,4.5vw,1.3rem);text-wrap:balance}
   .press-links .lg {max-width:100%;height:1.85rem}
   .press-links .lg:not(.press-ink) {height:2.15rem}
@@ -696,7 +709,7 @@ footer .in nav {display:flex;flex-wrap:wrap;gap:.65rem 1.25rem}
   html.js main .folds:not(.open) .fold-hint {font-size:.75rem}
   .scoreboard .sb-grid {gap:.8rem}
   main .scoreboard .sb-big span {font-size:.9rem}
-  main .scoreboard .sb-note,main .ws-intro,main .lb-intro {font-size:.92rem}
+  main .ws-intro,main .lb-intro {font-size:.92rem}
   body:has(.ms-bg) .hb-way {padding:1rem 2.5rem 1rem 1rem;display:flex;flex-direction:row;align-items:center;gap:.85rem}
   body:has(.ms-bg) .hb-way::before {width:42px;height:42px;margin:0}
   body:has(.ms-bg) .hb-way::after {right:1rem;top:50%;transform:translateY(-50%);font-size:1.2rem}

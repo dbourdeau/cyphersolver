@@ -294,3 +294,73 @@ unchanged; the first transcription is Brice Dudout's, left as it is. No human pa
   pourroit joindre a 93", two different parties; "qu'elle soit recherchée et qu'il veuille" after it points to one female and one male.
   Either 93 is not always V. A., or one of the two numbers is a slip of the writer. Left open.
 - **Not done.** No printed edition was searched for this letter. The letter that starts at f. 135r was not begun.
+
+## ff. 126r-127v (letter of Paris, 22 June 1588, first four of nine pages): second transcription, word division and reading (25 Dec 2026)
+
+Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek). Files in `verification_kubafracek/`. George Lasry's key
+unchanged; the first transcription is Brice Dudout's, left as it is. No human palaeographer has checked this.
+
+- **Why.** The maintainer's review of PR #3517 named the nine-page letter ff. 126r-130r as the next step. Done here: **ff. 126r, 126v, 127r
+  and 127v**, each page complete (127v in a second session the same day, below). **Left: ff. 128r, 128v, 129r, 129v, 130r.**
+- **Second transcription.** From the BnF images (views 116-117, half-native strips at 1.6x, zooms on doubtful places), before the
+  transcriptions or decryptions of these pages were opened: `blind_transcription_126r.txt` (made 23 Dec 2026, sha256 e5b97696...; its state was
+  clear: complete, hashed, one line per manuscript line), `blind_transcription_126v.txt` sha256
+  d454f95ee682e4bfa6837af7e3280bdd9532766ab939f1b2c30604d9776ad229, `blind_transcription_127r.txt` sha256
+  fae4121ecb00df1919267e7adf945aaaf0c7e00879b518233ad8e6c3d25f0648. That they came first rests on our own record (a time-stamped step log in the
+  working folder). The transcriber knew the key table and, from the earlier sessions, had seen decoded fragments of these pages (NOTES above
+  says so), so the copy is independent of the first transcription, not of the key.
+- **Comparison** (`compare_letters.py`). 126r: 2,951 and 2,944 signs, **0.989**. 126v: 2,801 and 2,800, **0.895** (the clear-text line 35 of the first
+  copy holds a bare `[x]`, which the script counts as a cipher line; removed for the comparison only). 127r: 3,011 and 3,003, **0.924**.
+  On 126v and 127r most differences fall in eight classes where the first copy gives one name to two shapes of the key table: first|blind
+  Q1|F1 (round loop on a stem, n), U|B3 (angular cup, c), A2|A1 (bar with a foot, a), N|C1 (angular three-sided sign, i), C1|C2 (round arch,
+  m), E1|D2 (box with a stick on top, d), S1|0 (bold D, null), K|A2 (upright with two bars, o). On 126r the first copy separates these shapes
+  as the blind copy does. Two crops of each class were looked at on the image (about 2.2x) and all support the blind copy's name.
+- **v2** (`build_v2_126r-127r.py`, run twice, same output): the first copy with these eight classes renamed (118 signs on 126v, 102 on 127r);
+  every **other** difference (19 on 126r, 129 on 126v, 108 on 127r) is **not settled**: the first copy's sign is kept with a `?`. The crops for
+  f. 126r were looked at, but their placing was too rough to decide single signs. The v2 copies agree with the blind copies on 0.993, 0.942 and 0.959.
+- **Reading** (`reading_126r-127r.txt`, English in `translation_126r-127r_en.md`; the clear text is in the v2 files). `check_letters_126r-127r.py`
+  confirms that the words spell the decoded letters exactly and counts as probable every word that uses a sign marked `?`. **1,827 cipher words:
+  1,583 sure, 182 probable, 27 unread, 35 code numbers** (93, 42, 25, 103). Hashes before any print search: reading
+  d3dd3c0053a8b6eb3c163fb169067f16f3be4e9f3e9338a3f61d427ca7a51f11, v2 126r 054dc79e..., 126v e0bb290d..., 127r d62552c7....
+- **What it says.** 126r: {42} asked Lucinge, after his talk with the Archbishop of Lyon, for the Duke's intention in writing; Lucinge gave an
+  unsigned paper and received an unsigned answer, which he keeps under his cipher. He fears the conditions of the union favour "these
+  gentlemen" too much and urges the Duke to act on his own. 126v: {42} told Villeroy the King can reign only through their hands, and of {25}:
+  "on ne nous fera point de mal ... je le cougnois"; marriage of a daughter with the grand prior of Toulouse; clear text: the articles of the
+  union of the towns are sent. Then "Double des responces de {42}": the answer, point by point, to the Duke's articles (union between {93}, "mon
+  frere et moy", secret; loyalty to the King during his life and to a son if he has one; two cases that would free them; recognition of a
+  successor "s'il survesquist a {25}"; the "amy" of {93} to be joined). {25} is plainly the King; {42}, who writes "mon frere et moy", is
+  probably the Duke of Guise, but this is not settled here.
+- **Control** (`control_126r-127r.py`, run twice, same output): words of 4 letters or more from George Lasry's pages cover 0.431 of the letters
+  with the key; 200 shuffled keys mean 0.005, best 0.018.
+- **Print.** Supple's edition (*Lettres de 1588*, Droz, 2006) holds a little over a hundred letters of this year; its text was not accessible
+  here (one web search after the hashes above found only catalogue records). Inconclusive; nothing here is claimed as unpublished.
+- **f. 127v (second session).** `blind_transcription_127v.txt` (49 lines; lines 1-18 made in the first session, 19-49 in the second, both
+  before the first transcription of this page was opened), sha256 c57e95efeabc21c79e7f7909f399ddd7d53fa5edc0014941c92215f122d671e3.
+  Agreement with Brice Dudout's copy **0.911** (3,084 and 3,062 signs, 276 differences). The same eight classes recur (68 signs renamed).
+  The other differences were each looked at on a crop placed on the located line (lines found by ink profile, the sign placed by its
+  share of the line, 2.2x, with the neighbouring signs printed under it): of 188, **81 for the blind copy, 68 for the first, 39 open**
+  (`settled_127v.tsv`). The first copy is right in most places where the blind copy wrote S1 for the bold D (0), Q1 for the round loop
+  (F1) or U for the angular cup (B3); the blind copy is right on the crossed loop R2 (first F1 or G1, 9 places), on 2 against 3, on
+  several missing or extra signs and on the number 121 at the head of line 2. `build_v2_127v-130r.py` (run twice, same output) makes
+  `transcription_127v_v2.txt`: 68 renamed, 81 + 68 settled, 36 left with `?`; it agrees with the blind copy on 0.962.
+- **Blind check of the eight classes.** 48 places drawn at random (fixed seeds) from the renamed classes on 126v and 127r, shown as
+  crops with the two shape descriptions in random order and without saying which copy had which: **46 for the blind copy, 2 for the
+  first**, both in the class S1|0 (2 of the 5 places drawn from it, counting both directions). The other seven classes went 43 of 43 for the blind copy. The judge is the
+  same AI that made the blind copy, and the neighbouring signs printed under each crop came from the blind copy, so this is a check of
+  consistency, not an independent one. Because of it, `build_v2_127v-130r.py` does not rename S1|0 but marks it `?`; the 126v/127r v2
+  files are left as they were (they rename it: 12 places, 6 on each page).
+- **Reading of f. 127v** (`reading_127v.txt`, English in `translation_127v_en.md`): the end of the answer of {42} (articles six and
+  seven), "s'ensuit le billet que j'ay envoyé a l'archevesque" with its copy (a lord near the King will make no move during his life and
+  will deal with "l'amy"), then news: the fall of {47} ("tout ainsi qu'elle estoit prodigieuse en felicité ... la cheutte plus grande");
+  Carnavalet and Morette leave him, Bellegarde answers that he has no reason to love him, "il est a Loches", the abbé d'Elbène with him;
+  levy of arquebusiers to take the cannon to Melun; his offices shared out ("le sr de la Chambre sera almiral ... l'archevesque de Lyon
+  sera chancellier, Mets a Alfonce Cors"). These facts fit the Duke of Épernon's disgrace in June 1588, so {47} is probably Épernon;
+  only the places on this page were looked at. {42} "proposoit" articles that the King debated, which fits the Duke of Guise and the
+  articles of the union; together with "mon frere et moy" (126v) this makes Guise probable for {42}, but it is not settled here. {93}
+  does not occur on 127v; nothing new on it. {121} (line 2) is not identified.
+- **Counts.** `check_letters_126r-127r.py` (extended to take several reading files; run twice, same output): f. 127v **654 cipher words:
+  559 sure, 76 probable, 9 unread, 10 code numbers**; **ff. 126r-127v together 2,480: 2,141 sure, 258 probable, 36 unread, 45 code
+  numbers**. Shuffled-key control on f. 127v (`control_126r-127r.py 127v`, run twice): true key 0.406, 200 shuffled keys mean 0.005,
+  best 0.019. Hashes before any print search: `reading_127v.txt` 56b5f47b..., `transcription_127v_v2.txt` a06883e4....
+- **Not done.** ff. 128r-130r (not opened, not transcribed); the 256 unsettled differences on 126v and 127r (the crop tool used for 127v
+  would serve, not run on them); a second blind pass of one page; no print searched for 127v; key unchanged, no proposals.

@@ -1,0 +1,271 @@
+{
+ "schema_version": 1,
+ "target": "brodowski1921no582",
+ "title": "Brodowski to Chicherin, Berlin to Moscow, nos. 582 and 586, 29 June 1921 (catalogue 9019 and 9016)",
+ "documents": [
+  {
+   "id": "no582",
+   "read": "read in part",
+   "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.660, part 3, PDF pp. 73-75 and 45",
+   "date": "29 June 1921",
+   "year": 1921,
+   "country": "Germany",
+   "route": "Berlin to Moscow",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 998,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription-582.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf#page=73",
+    "image_quality": "fair",
+    "notes": "Copied by the contributor's agent (issue #4385). 998 figures of text with the five of the lost group. David Oranchak's separate copy differs in five groups. Not compared with the scan in the review."
+   }
+  },
+  {
+   "id": "no586",
+   "read": "read in part",
+   "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.660, part 3, PDF pp. 66 and 44",
+   "date": "29 June 1921",
+   "year": 1921,
+   "country": "Germany",
+   "route": "Berlin to Moscow",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 346,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription-586.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf#page=66",
+    "image_quality": "fair",
+    "notes": "Copied by the contributor's agent (issue #4385). 346 figures of text with the five of the lost group. Not compared with the scan in the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "transposition"
+  ],
+  "summary": "SWET 1921: pairs of figures for letters, syllables and signs, then one columnar transposition.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 10,
+  "digit_groups": {
+   "separation": "spaces"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26",
+  "prior_solution": {
+   "exists": "partial",
+   "found": "after reading",
+   "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026): order 028 and a partial reading of no. 586; no. 582 not read there.",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Vincent Johansson directed the work (Google Gemini). No person has checked the reading.",
+  "models": [
+   "Gemini (Google)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Two copies of each message, by the contributor's agent.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "sibling key",
+   "what": "Letter table of targets/swet1921, unchanged.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "solver",
+   "what": "Column order of 29 found on no. 582 with the known letter table.",
+   "result": "worked",
+   "technique": [
+    "hill climbing"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "what": "The order of no. 582 used on no. 586 without a change: Russian.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Review: both messages decoded again, the same output; 104 of 116 and 28 of 37 words exact.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "key_file": [
+   "key.tsv",
+   "key.json"
+  ],
+  "method": "read with known key",
+  "method_basis": "The letter table was known (targets/swet1921). The column order was found from the ciphertext of no. 582; David Oranchak had published it five days earlier.",
+  "key_evidence": "The order found on no. 582 gives Russian on no. 586; the same order, but for two columns, was found by another person on a third wire.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": [
+   "key confirms",
+   "matched control"
+  ],
+  "fraction_read": 0.8693,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading-582.md 104 of 116 words, reading-586.md 29 of 37 words, exact in the output of the key.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 9016 and 9019."
+   },
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "note": "Letter table, targets/swet1921/key.tsv, unchanged."
+   },
+   {
+    "who": "oranchak",
+    "role": "prior solution",
+    "note": "Order 028 (two columns the other way round) and a partial reading of no. 586, https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen",
+    "date": "2026-12-21"
+   },
+   {
+    "who": "johansson",
+    "role": "solution",
+    "note": "Transcriptions, column order, readings and translations, with Google Gemini; MIT licence.",
+    "date": "2026-12-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4385"
+   }
+  ],
+  "texts": [
+   {
+    "doc": [
+     "no582"
+    ],
+    "label": "Brodowski to Chicherin, no. 582, 29 June 1921",
+    "transcription": "transcription-582.txt",
+    "decryption": "decryption-582.txt",
+    "reading": "reading-582.md",
+    "translation": "translation-582.md",
+    "language": "ru",
+    "state": "read in part",
+    "cipher_words": 116,
+    "holes": 12,
+    "read_share": 0.8966,
+    "floor_used": false,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4385 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "A connected political report in good Russian; nine words in ten stand exactly in the output."
+    },
+    "summary": "Report on the Polish government crisis: the National Democrats go into open opposition; Witos, not Piłsudski, has led the events."
+   },
+   {
+    "doc": [
+     "no586"
+    ],
+    "label": "Brodowski to Chicherin, no. 586, 29 June 1921",
+    "transcription": "transcription-586.txt",
+    "decryption": "decryption-586.txt",
+    "reading": "reading-586.md",
+    "translation": "translation-586.md",
+    "language": "ru",
+    "state": "read in part",
+    "cipher_words": 37,
+    "holes": 8,
+    "read_share": 0.7838,
+    "floor_used": false,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4385 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "The sense is clear; seven words have a wrong letter and one word (azapol) is probably the signature a. Zarkh."
+    },
+    "summary": "A message of Krasin: Lezhava wants the insurance of cargoes to go on; Krasin thinks it is not needed."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "19 words with a wrong or missing letter",
+    "blocker": "illegible",
+    "detail": "nine in the two lost groups; for the others the contributor found the wrong figures clear on the scans"
+   },
+   {
+    "item": "azapol in no. 586",
+    "blocker": "illegible",
+    "detail": "probably a. Zarkh, as in no. 604; the figures for r and kh are wrong in both copies"
+   },
+   {
+    "item": "one lost group in each message",
+    "blocker": "illegible",
+    "detail": "not received"
+   }
+  ],
+  "notes": "No image in the repository. No person has checked the reading."
+ }
+}

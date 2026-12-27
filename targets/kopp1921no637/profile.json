@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "target": "kopp1921no637",
+  "title": "Viktor Kopp to Georgy Chicherin, Berlin to Moscow, 12 July 1921: SWET Radiogram Nr 637 (Stomonyakov to Lezhava on coke / ARCOS, Nr 636 routed to Berzin, and report of Boris Savinkov's headquarters moving to Kovno) (CAW-WBH I.301.8.660/3 p. 49, catalogue 9023)",
+  "documents": [
+    {
+      "id": "caw-660-3-p49-cat9023",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF p. 49 (lower dispatch), Funkspruch Nr 637",
+      "date": "1921-07-12",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No contemporary decipherment accompanies Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF p. 49 (lower dispatch), Funkspruch Nr 637."
+      },
+      "length": {
+        "tokens": 141,
+        "distinct": 141,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf#page=49",
+        "image_quality": "good",
+        "notes": "Transcribed and visually collated directly from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF p. 49 (lower dispatch), Funkspruch Nr 637, preserving all 141 groups verbatim including opener 82060 and periodic 25-group counters."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Soviet NKID SWET 2-digit substitution table (frozen SHA-256 7d0a1868a085... from targets/swet1921/key.tsv) superenciphered by novel 30-column SWET Order 037 permutation [21, 12, 3, 9, 18, 24, 26, 13, 27, 4, 16, 25, 1, 2, 10, 5, 7, 14, 17, 28, 8, 6, 15, 19, 0, 20, 23, 29, 11, 22] over 646 payload digits (323 pairs), framed with opener 82060, 25-group counters, 10 early indicator digits (digit 3 of body groups 1-10), 2 late indicator groups, and 4 terminal zero fill digit(s).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged (zero cells modified) together with novel 30-column SWET Order 037 permutation [21, 12, 3, 9, 18, 24, 26, 13, 27, 4, 16, 25, 1, 2, 10, 5, 7, 14, 17, 28, 8, 6, 15, 19, 0, 20, 23, 29, 11, 22]."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "Checked targets/swet1921/, targets/swet1921_latin/, all CypherSolver PRs/Issues, David Oranchak's online SWET page (where Orders 042, 037, and 027 are absent or explicitly marked 'not read'), and DVP SSSR vol. IV.",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Sergio Madrigal Bermúdez (smadrigalb)",
+    "models": [
+      "Antigravity / Gemini (Google), 25 Dec 2026: transcribed and visually collated 141 groups from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF p. 49 (lower dispatch), Funkspruch Nr 637, aligned 25-group counters and dual SWET indicators, Blindly applied novel 30-column SWET Order 037 (recovered solely from #11246 / kopp1921no712) with zero free parameters to held-out #9023 (explicitly marked 'not read' on prior SWET tables), and executed three 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Transcribed and visually collated all 141 5-digit groups and clear radio headers from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF p. 49 (lower dispatch), Funkspruch Nr 637.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis"
+      ],
+      "what": "Aligned SWET 25-group counters and dual decimal indicators identifying Order 037 (width 30, 646 payload digits, terminal zero fill 4).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "sibling key",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Blindly applied novel 30-column SWET Order 037 permutation [21, 12, 3, 9, 18, 24, 26, 13, 27, 4, 16, 25, 1, 2, 10, 5, 7, 14, 17, 28, 8, 6, 15, 19, 0, 20, 23, 29, 11, 22] (recovered solely from #11246 / kopp1921no712) with zero free parameters against unchanged targets/swet1921/key.tsv.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Three 5,000-trial random permutation controls (control.py): 96-cell table (z = 9.10), 30-column transposition (z = 13.83), and 646-digit stream (z = 13.53), all 0/5000 exceedances.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "reading",
+      "what": "Produced Russian reading (58/74 = 78.38% exact unbracketed words, 306/323 = 94.7% exact pairs, 0.0% unmarked differences in docs/_replay.py) and English translation.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "not applicable",
+    "method": "read with known key",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with novel 30-column SWET Order 037 permutation [21, 12, 3, 9, 18, 24, 26, 13, 27, 4, 16, 25, 1, 2, 10, 5, 7, 14, 17, 28, 8, 6, 15, 19, 0, 20, 23, 29, 11, 22]; 58 of 74 cipher words are exact (78.38%, 306/323 scored pairs exact = 94.7%, 0.0% unmarked differences).",
+    "key_evidence": "Unchanged frozen targets/swet1921/key.tsv substitution table (SHA-256 7d0a1868a085...) and dual SWET decimal indicators matching Order 037 (646 payload digits); exact 30-column Order 037 independently confirmed across two separate dispatches (#11246 kopp1921no712 and blind held-out #9023 kopp1921no637)",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency",
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py, docs/_replay.py --check (58/74 exact words = 78.4%, 306/323 exact pairs = 94.7%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 9.10 / 13.83 / 13.53, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET substitution table (targets/swet1921/key.tsv, SHA-256 7d0a1868a085...) and SWET framing/indicator specification"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF p. 49 (lower dispatch), Funkspruch Nr 637"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry catalogue 9023"
+      },
+      {
+        "who": "smadrigalb",
+        "role": "solution",
+        "date": "2026-12-25",
+        "note": "Sergio Madrigal Bermúdez (https://github.com/smadrigalb), with Antigravity / Gemini: Blindly applied novel 30-column SWET Order 037 (recovered solely from #11246 / kopp1921no712) with zero free parameters to held-out #9023 (explicitly marked 'not read' on prior SWET tables), applied unchanged targets/swet1921/key.tsv, established the reading and historical context, and built replay and 5,000-trial controls (CC BY 4.0; scripts MIT)."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "16 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness 1921 intercept",
+        "blocker": "illegible",
+        "detail": "Single-witness 1921 radio intercept (Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF p. 49 (lower dispatch), Funkspruch Nr 637) with no second station reception located."
+      }
+    ],
+    "fraction_read": 0.7838,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and novel 30-column Order 037: 58 of 74 cipher words exact (78.38%), 16 bracketed, 0 unread, 0.0% unmarked (306/323 scored pairs exact = 94.7%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-3-p49-cat9023",
+        "label": "Viktor Kopp to Georgy Chicherin, Berlin to Moscow, 12 July 1921: SWET Radiogram Nr 637 (Stomonyakov to Lezhava on coke / ARCOS, Nr 636 routed to Berzin, and report of Boris Savinkov's headquarters moving to Kovno) (CAW-WBH I.301.8.660/3 p. 49, catalogue 9023)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "read in part",
+        "reading_review": {"grade": "B", "by": "PR review of #3906 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected Russian; 58 of 74 words whole (78.4%), repairs bracketed. Part of the transcription compared with p. 49."},
+        "read_share": 0.783784,
+        "cipher_words": 74,
+        "holes": 16,
+        "summary": "Berlin-to-Moscow SWET Radiogram Nr 637 of 12 July 1921 from Viktor Kopp to Georgy Chicherin (CAW-WBH I.301.8.660/3 p. 49, catalogue 9023 — blind zero-free-parameter confirmation of novel 30-column Order 037 recovered on #11246): relays Stomonyakov's trade message to Lezhava on urgent coke procurement via ARCOS in London, notes that No. 636 is routed to Jan Berzin (GRU), and warns Chicherin of unverified intelligence that Boris Savinkov's headquarters is relocating to Kaunas (Kovno)."
+      }
+    ]
+  }
+}

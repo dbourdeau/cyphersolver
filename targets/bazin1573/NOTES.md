@@ -2,6 +2,8 @@
 
 **Catalogue `#1571`** (`status: read in part`) — Paris, Bibliothèque nationale de France, Département des manuscrits, **`Cinq cents de Colbert 338`**, `pp. 189–198` (BnF Gallica [`ark:/12148/btv1b10033937d`](https://gallica.bnf.fr/ark:/12148/btv1b10033937d), views `f111`–`f116`). Images are in the public domain under BnF Gallica non-commercial research reuse terms and are not committed to this repository.
 
+**Main files of pp. 191–198 changed on 25 December 2026** (last section): corrected text of pp. 191–194 with one code per shape, `//` = c; pp. 195–198 not read again. Counts, file contents and line quotations in the older sections below refer to the files kept in `main_files_before_2026-12-25/`.
+
 ## Correction, 23 December 2026: pp. 191-198 are in print (already known in clear)
 
 The letter to the King-elect is printed in full, deciphered, in Marquis de Noailles, *Henri de Valois et la Pologne en 1572*, t. III (Paris, 1867), pp. 475–484, "Lettre de Bazin au roy eslu de Poloigne Henry de Valois", from this very manuscript ("Bibl. imp., Mss. coll. Colbert, 338"), with the note "Cette lettre, presque toute en chiffres dans le manuscrit, est fort difficile à lire". Scan: archive.org `henridevaloisetl03noaiuoft`, leaves 491-500. The earlier statement here, that Noailles had been searched and had nothing, was wrong. The credit for the first published reading is Noailles's. What tttzqw's folder adds is the key, found from the ciphertext alone, and the transcription. The edition was not found then, so the ciphertext-only claim is not touched. The letter to Catherine (pp. 189-190) was not found in t. III (word search of the scanned text only; t. I and II not searched).
@@ -87,9 +89,9 @@ minimumnz, with Gemini 4 Neon (Medium) as an AI tool, made a blind transcription
 ## Remaining gaps
 
 - `Colbert338_pp189_190` (`11` holes counted by the measure, `114/125 = 0.912`; the reading itself marks ten bracketed holes, and the eleventh is not identified in the sources) - blocker: illegible; one heavily blotted stroke (`?` on `p189.23`) and `9` bracketed cipher words with single-sign omissions, abbreviations, or garbles on `f111` (`[seigneurs]`, `[de]`, `[deçà]`, `[fille]`, `[n'y]`, `[vienne]`, `[faict]`, `[cela]`, `[seront]`) remain below `0.95` under the strict no-supplied-letter rule even after collating both `p. 189`'s margin and `BnF Français 5806, fols. 87r–89v`.
-- `Colbert338_pp191_198` (`8` cover-word tokens across `6` spellings: `<mars>`, `<vel>`, `<Juillet>`, `<Juing>`, `<juing>`, `<nil>`) - blocker: open-codes; the printed text (Noailles, 1867) gives values for `11` of the `17` spellings open before, `6` of them on one or two places only; at these six it gives nothing consistent.
-- `Colbert338_pp191_198` (`102` unreadable `?` signs from ink blots and binding shadow, plus first-pass twin-glyph confusions across `15,496` tokens) - blocker: illegible; blot damage and inner-gutter curvature in `Cinq cents de Colbert 338` prevent full sign resolution from the Gallica scans (`state: "decoded, not read"`). The printed text shows which letter is meant at most of them; the signs whose label mixes two shapes (`print_check/letter_signs.tsv`) are still to be split on the images.
-- `Colbert338_pp191_198`: twelve cipher lines missing from `pp191_198_transcription.txt`, `//` (`G02`) = c, and the labels split by shape (last two sections, 24 Dec 2026) - blocker: workable; not yet in the main transcription, key and reading. A corrected text of pp. 191-194 is in `verification_kubafracek/`; pp. 195-198 are not transcribed again.
+- `Colbert338_pp191_198` (`7` cover-word tokens across `6` spellings: `<mars>`, `<Juillet>`, `<Juing>`, `<juing>`, `<nil>`, `<Coram>`; updated 25 Dec 2026) - blocker: open-codes; the printed text (Noailles, 1867) gives values for `11` spellings, `6` of them on one or two places only; at these six it gives nothing consistent. One more cover word (p191.16) is not legible.
+- `Colbert338_pp191_198` (`203` `?` in the main transcription, updated 25 Dec 2026: `106` mark line ends of pp. 192-194 at the fold, where signs may be lost, `37` are blots or open signs on pp. 191-194, `60` stand on pp. 195-198) - blocker: illegible; blot damage and inner-gutter curvature in `Cinq cents de Colbert 338` prevent full sign resolution from the Gallica scans (`state: "decoded, not read"`). The printed text shows which letter is meant at most of them.
+- `Colbert338_pp191_198`, pp. 195-198: first transcription with the old labels, some of which cover two shapes (`print_check/letter_signs.tsv`) - blocker: workable; to be transcribed again from the images, as pp. 191-194 were. Main transcription, key and reading of pp. 191-194 were corrected on 25 Dec 2026.
 
 ## Escalation
 
@@ -164,3 +166,44 @@ What the manuscript adds to the 1867 print (`against_print_1867.tsv`, ten places
 **6. Cover words.** On these pages `may` = Vostre, `Januier` = Majesté, `Juno` = vous, `maia Januier` = Vostre Majesté, as before. `Juillet` (p194.04) and `Coram` (p. 192) stay open.
 
 **Changes made to scripts after a first run.** `heldout_test.py` first ran with 3 shuffles instead of 100. Later the rule that names the state of a `?` was changed, because it had called a sign open wherever the existing line was shorter than the new one. Neither changes the test. The first draft of the reading differed from the decode in 52 lines, where it had smoothed the text; it was corrected to the decode.
+
+## Corrected text of pp. 191-194 and split labels in the main files (25 Dec 2026, KubaFracek)
+
+Done at the maintainer's request (review of pull request 3524). The work was done by Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek). No human palaeographer has checked it, and the images were not opened again for this step. **The key, found from the ciphertext alone, and the first transcription of all eight pages are by tttzqw (with Gemini 4 Carbon)**; the comparison with the print is by dudout; the letter has been in print since 1867 (Noailles), so no first reading is claimed.
+
+**What changed.** `verification_kubafracek/build_main.py` makes the new files from the older ones and our corrected text (`--check` compares them with the files on disk).
+- `key_bazin1573.tsv`: G01-G51 keep their codes and, but for G02, their values. **G02 (`//`) is c, no longer a null.** New codes G52-G88 for 37 shapes that had stood under a code of another shape or value. On pp. 191-194 each of the 73 codes used is one shape (`verification_kubafracek/main_labels.tsv` gives the older codes of each).
+- `pp191_198_transcription.txt`, pp. 191-194: the corrected text. The ten missing lines stand after the line before them with an `a` (p192.18a, .19a, .29a, .32a, .38a, .41a, .45a, p193.37a, .40a, p194.48a), so no older line number moves. The file has no mark for a doubtful sign: 84 doubtful signs are in `verification_kubafracek/main_doubtful_signs.tsv`.
+- Pp. 195-198: **not read again**, old labels, every older line unchanged, and the file says so. The two missing lines, p195.08a and p198.11a, are written with the old label each shape mostly had. At 8 of their signs that label has another value (I, nc, z, 6f, @, mh once each, 8b twice), so the decode is wrong there; the own signs are in `missing_lines.tsv`.
+- Decryptions, cipher tokens and `validation.tsv` follow from these. In `pp189_190_decryption.md` four places change through `//` = c (p189.16 and p189.28 *comme*, p189.23 *dicte*, p189.20 *ccla*, which stays open); the transcription, reading and counts of pp. 189-190 are unchanged.
+- `pp191_198_reading.md` and `pp191_198_translation.md`: pp. 191-194 from the corrected text; pp. 195-198 as before, with the quoted raw strings taken from the new decryption.
+- The older files are in `main_files_before_2026-12-25/`. `print_check/align_print.py` and our scripts of 24 Dec read them there. `align_print.py` got `--main` for the present files and a numpy copy of its C part for computers without a compiler.
+
+**Values fitted with the print open.** The last column of the key marks them: G02 `//` = c (seen in the decode first, settled with the print), G49 `sq` = x (also the older key's value), G55 `cb` = a, G59 `2L` = ee, G79 `lam` and G80 `wb` = s (or z, undecided), G81 `kl` = s, G83 `bD` = tt, G85 `dn` = uu. The held-out test of 24 Dec says nothing for these. The shape `i` was said there not to occur; it does, twice (p191.15, p191.16), and is written `?`.
+
+**Old and new count** (`verify_bazin1573.py`, `build_main.py`, `verification_kubafracek/main_counts.py`; the old figures were reproduced first):
+
+| | older files | main files now |
+|---|---|---|
+| lines, pp. 191-198 | 354 | 366 |
+| tokens, pp. 191-198 | 15,496 | 16,269 |
+| of these letter or null signs | 15,251 | 15,908 |
+| cover and null words | 143 | 158 |
+| `?` | 102 | 203 (106 mark the fold) |
+| tokens, both letters | 16,015 | 16,788 |
+| letters as in the 1867 print | 11,344 of 14,626 (0.776) | 13,621 of 15,852 (0.859) |
+| the same, pp. 191-194 | 6,498 of 8,385 (0.775) | 8,527 of 9,323 (0.915) |
+| the same, pp. 195-198 | 4,846 of 6,241 (0.776) | 5,094 of 6,529 (0.780) |
+| cover words, test half | 42 of 54 (0.778) | 53 of 62 (0.855) |
+
+`docs/_validate.py` (first 5,000 read tokens: pp. 189-190 and the start of the long letter): reading -1.920 per letter against -3.250 for the best key fitted to shuffled text, pass; with the older files -2.772 against -3.516 (figures of 5 Dec 2026).
+
+The rise is not a test: the corrected text was finished with the print known. Without the fitted signs pp. 191-194 give 8,191 of 8,932 (0.917). Six lines of p. 193 are not in the print and count against the new figure. A sign for a double letter counts as two letters.
+
+**The number of `?` rose** because the corrected text marks every line end that runs into the fold; the older file mostly passes over them.
+
+**Cover words.** `vel` is none: at its two places (p194.44) the new transcription has the sign b = p (*apprest*, *apparence*). `Coram` (p192.29a) is new and open. One at p191.16 is not legible, one at p192.08 is cut by the fold. At p198.05 the image has `maia`, not `mars`; the main file still has `mars`, because pp. 195-198 wait for a new reading.
+
+**Verifier.** `verify_bazin1573.py` failed on main before this change, because the `.gitattributes` we added on 24 Dec is not on its list of allowed files; it is allowed now. Its fixed counts are the new ones, and it also checks that the older files are whole and that pp. 195-198 differ from them only by the two added lines.
+
+Unchanged: `fraction_read` (it counts pp. 189-190), all states, the frozen files in `verification/`.

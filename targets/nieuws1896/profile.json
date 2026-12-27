@@ -58,9 +58,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "No earlier reading found by the contributor in web searches and in this repository, nor in the AI Decipherment Register (HCPortal, our copy). ",
-   "found": "not found",
+   "exists": "in print",
+   "where": "First notice only: Het Nieuws van den Dag, 14 September 1896, p. 14, column 2, printed it again with a solution by an unnamed reader (found in issue #3777; the page was not opened in the review). Second notice: no earlier reading found.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -128,17 +128,32 @@
   "provenance": "contributed",
   "credits": [
    {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "unnamed reader of Het Nieuws van den Dag, solution of the first notice printed on 14 September 1896",
+    "date": "1896-09-14",
+    "published": true
+   },
+   {
     "who": "disanto",
     "role": "new cipher with solution",
     "date": "2026-12-24",
     "note": "Luca Di Santo with Claude (Claude Code): finding, transcription, key, reading and translation (issue #3491)"
+   },
+   {
+    "who": "houtrouw",
+    "role": "verification",
+    "note": "second copy, 389 of 390 letters agree; found the solution printed in 1896 for the first notice (issue #3777)",
+    "date": "2026-12-24",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3777",
+    "published": false
    }
   ],
   "gaps": [
    {
     "item": "the misprinted words in [ ] in reading.md",
     "blocker": "too-short",
-    "detail": "Each has one or two wrong letters, but renrozer (for rentrer) three, and parle a damaged one; every notice was printed once, so the text cannot prove the mending (\"rentrer\", \"Betsy\")."
+    "detail": "Each has one or two wrong letters, and parle a damaged one. A solution printed on 14 September 1896 mends the seven of the first notice in the same way (renvoyer for renrozer); it is a reader's mending. The second notice was printed once, so the text cannot prove the mending (\"Betsy\")."
    }
   ],
   "texts": [

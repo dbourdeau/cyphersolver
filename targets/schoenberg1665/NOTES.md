@@ -1,6 +1,6 @@
 # schoenberg1665: Schönberg's journal of the Dresden negotiations, early December 1665, one cipher passage (LATh - StA Altenburg, Schönbergische Sammlung Nr. 107, fol. 114r)
 
-Status: read in part (Brice Dudout, 9 Nov 2026; 32 words: 25 certain, 4 probable, 2 restored at the binding edge, 1 unresolved; 29/32 = 90.6% read by sense without the restored words, under the 95% rule; key recovered from the cipher, partial on its held-out test, 0.625 vs best of 200 shuffled keys 0.3125). New text.
+Status: read in part (Brice Dudout, 9 Nov 2026; 32 words: 25 certain, 4 probable, 2 restored at the binding edge, 1 unresolved; 25/32 = 78.1% sure words, the read bar of 95% not met; 29/32 = 90.6% with the probable words; key recovered from the cipher, partial on its held-out test, 0.625 vs best of 200 shuffled keys 0.3125). New text.
 
 Contributed by Brice Dudout (L'Europe chiffrée), with Claude Opus 5.5 agents. Source: **Landesarchiv Thüringen - Staatsarchiv
 Altenburg, Schönbergische Sammlung (1-99-0023), Nr. 107 ("Acta Reiffenbergica")**; digitisation **ThULB Jena**
@@ -34,7 +34,7 @@ L9 w. The frozen `frozen/H-CHIFFRE.txt` was not modified; the corrected text is 
 
 "Boyneburg - rede viel ‹diengs›, der Churfürst habe dreysigtausend Thaler pro iuribus {Erfordensibus} ge[w]onnen: Gott möchte
 ih[n] behü{ten}, er habe den {seinen} bey [T]eufel holen geschwohren, und Leute darüber zu Zeu{gen} angerufen." 25 certain,
-4 probable, 2 restored, 1 unresolved: 29/32 = 90.6% (31/32 = 97% with the restored letters): read in part.
+4 probable, 2 restored, 1 unresolved: 25/32 = 78.1% sure words (29/32 = 90.6% with the probable ones): read in part.
 
 ## Prior work (re-checked 9 Nov 2026)
 
@@ -66,8 +66,15 @@ of the audit, not a defect of the reading.
 Marked on 16 Nov 2026: nothing to mark (no unmarked departure). Header of `reading_0233.md`: one line added saying that
 the umlauts and capitals are added in the reading and that u/v are printed by sense; no letter of the text changed.
 
+## 26 Dec 2026: recount, 25/32 sure (downgrade)
+
+The README read bar counts sure words only. The 29/32 = 90.6% filed on 9 Nov 2026 counted the 4 probable words as read.
+Sure words: 25/32 = 78.1%. Class unchanged (read in part). No letter of the key, the transcription or the reading changed.
+
 ## Remaining gaps
 
+- behü{ten} and Zeu{gen}: first sign of lines 6 and 9 at the binding edge - blocker: illegible
+- {Erfordensibus} and {seinen}: the key gives "erfordenisbus" and "neinen"; not re-checked on the image - blocker: open-codes
 - ‹diengs› (cipher buxswi): letters certain, sense uncertain (Dings? dienst?) - blocker: open-codes; and two letters lost in the binding (ge[w]onnen, [T]eufel), which need the original volume
 
 ## Escalation

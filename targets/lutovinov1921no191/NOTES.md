@@ -1,6 +1,6 @@
 # lutovinov1921no191: Soviet NKID Moscow to Polpred Yuri Lutovinov in Berlin (Maassenstrasse 9), 10 May 1921: SWET Radiogram Nr 191 (Moscow Nr 2226/s) counter-intelligence directive ordering the immediate removal of untrustworthy collaborator 'Viking' (CAW-WBH I.301.8.660/4 p. 127, catalogue 6486)
 
-Status: read in part (strict cipher-word share `13 / 14 = 92.86%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 21-column SWET Order `076`; `62 / 64 = 96.9%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `13 / 14 = 92.86%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 21-column SWET Order `076`; `62 / 64 = 96.9%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

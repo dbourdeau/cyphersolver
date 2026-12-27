@@ -15,7 +15,7 @@ British Library, India Office Records, IOR/L/PS/9/76/134, on the Qatar Digital L
 `key.tsv`: 55 figures. The family is that of `../morier1808` and `../malcolm1810` (Brice Dudout). Two rules from this letter shorten the table of 1810:
 
 - The digits 1 and 2 are blinds. Struck out, they leave the real figure: 510 is 50, 1327 is 37. So 13, 14, 15, 18, 19, 41, 52 and 81 in the table of 1810 are 3, 4, 5, 8, 9, 4, 5 and 8 with a blind digit.
-- A stroke over a figure doubles its letter. This rests on this letter alone; in the letter of 1810 a test of dots as doubling marks failed.
+- A stroke over a figure doubles its letter. In the letter of 1810 a dot does the same: 107 of its 108 dots double a letter that the word needs (issue #4218, `../malcolm1810`).
 
 ## Tests (contributor)
 
@@ -72,4 +72,4 @@ Two copies by the same model agree in 748 of 749 figures. "Contributor" = the co
 
 ## Open avenues
 
-A second copy of the packet; IOR/L/PS/9/67/43, Malcolm to the Secret Committee, 10 August 1800, which the library lists with news of the same campaign in Khorasan (not opened); the printed papers of Malcolm and Jones; IOR/L/PS/9/67/75 and 67/91 with the same key.
+A second copy of the packet; IOR/L/PS/9/67/43, Malcolm to the Secret Committee, 10 August 1800, which the library lists with news of the same campaign in Khorasan (opened in part by Joshua Farrow, issue #4258: the figures are blotted out; 67/41 of 16 June 1800 has single words in the same figures, 16 of 19 agree with the table of `../malcolm1810`); the printed papers of Malcolm and Jones; IOR/L/PS/9/67/75 and 67/91 with the same key.

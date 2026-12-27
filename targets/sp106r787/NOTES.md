@@ -1,4 +1,4 @@
-# French news letter forwarded to Henrietta Maria's household, 19/29 July 1645 — Lasry's "SP106-2" key — TNA SP 106/10 ff. 216–217 (DECODE R787) — NOTES
+# Letter of [Melchior de Sabran], French Resident in London, 19/29 July 1645 (until 26 Dec 2026: "French news letter forwarded to Henrietta Maria's household") — Lasry's "SP106-2" key — TNA SP 106/10 ff. 216–217 (DECODE R787) — NOTES
 
 Status: in progress. Decoded, not read (23 Oct 2026, b35): nomenclator numbers in most sentences.
 
@@ -24,6 +24,31 @@ ce vint e[t] trois aoust, sty. vet.* (`R787_margin_signs.txt`). Partial reading 
 0.457 plain (0.657 explicit holes); the nomenclator numbers carry the names and fall in most sentences, so the letter
 stays **decoded, not read**. 116 = *lettre* by sense (five occurrences).
 
+## The writer: Sabran (issue #4026, warrofua with Anthropic Claude, 25 Dec 2026)
+
+103 is Melchior de Sabran, Resident of France in London, and 64 is King Charles. The letter is Sabran's own, written in London to somebody on the King's side in
+England (104, open). It is not a letter of Goffe from Holland, and "Le Parlement" is the English Parliament, not the Parlement de Paris.
+
+Evidence given by the contributor:
+- CSP Venice vol. 27 no. 251 (London, 13 July 1645): the King's captured papers show that he trusted the French minister little; the Portuguese Resident carried the King's letters. This is the sentence with 103, 64 and 102.
+- Lords' Journal VII pp. 487-494 and Commons' Journal IV pp. 200-204: the French agent asks for an audience on 8 July and gets it on Saturday 12 July before a joint committee; on 26 July the Commons name "Mons. Sabran the French Resident".
+- The Duke of Epernon's bail in London (Commons' Journal III, 21 June 1643); Sabran's letter-book, BL Add MS 5461, has a letter of the Duke of 4 July 1645 and the answers of Parliament of August (f. 219).
+
+| number | value | grade |
+|---|---|---|
+| 103 | Sabran | sure from history |
+| 64 | the King (of England) | sure from history |
+| 74, 75 | the Parliament, London | sure from the sense in two or three places |
+| 121 | jour | sure ("9 jours"; f. 219 "se-jour-ne") |
+| 102 | résident | probable |
+| 81, 65, 76, 69, 87, 89 | the Scots, the Queen, Oxford, France, France, arms (f. 219) | probable |
+| 61, 62, 63, 71, 73 | empty | probable |
+| 104, 97, 105, 72 | open | - |
+
+The review found the argument convincing and consistent inside the letter: the writer has the audience, the committee and the French business of the letter. It read
+no. 251 of the Venetian calendar online (it says what the contributor reports) and did not open the Journals, the letter-book or the images. The values do not come from a key, so they are not counted: read_share stays 0.891, class and status unchanged.
+"Quartage" stays open (the contributor offers carnage or avantage). Sheila Richards, Secret Writing in the Public Records (1974), has not been seen; it may print this letter.
+
 ## The record
 
 - DECODE R787 "TNA_SP106/10_UND_(0216-0217)", two images (`decode/IMG_R787_I4424_P1.png`, `_I4425_P2.png`,
@@ -33,10 +58,10 @@ stays **decoded, not read**. 116 = *lettre* by sense (five occurrences).
   cipher/plaintext of ff. 216–217 and 219; `D3072` his plaintext with dating notes.
 - 1569 cipher groups, 74 distinct (`python docs/_check_profile.py --measure targets/sp106r787/decode/R787_ciphertext.txt`).
 - A duplicate ("DUPLICATA ENVOIE ... 19/29 JUILLET PAR AUTRE VOIE"), in French, signed with numbers "<103> <62> A <104>".
-  Content: the Parlement de Paris and the duc d'Épernon, an envoy refusing to be heard except as an ambassador, the
+  Content: the Parliament, the audience of the writer and the duc d'Épernon, an envoy refusing to be heard except as an ambassador, the
   war news of summer 1645 (Enghien takes Heidelberg and pursues the Bavarians, the fort of Linck taken, Piccolomini
   entrenched round Dunkirk, a check to Montrose).
-- Lasry's dating note: "Year 1645 - given in plaintext (July and August). In French but not from the King. Might be
+- (Older state; see "The writer" above.) Lasry's dating note: "Year 1645 - given in plaintext (July and August). In French but not from the King. Might be
   Goffe from Holland to the Queen, the letter being forwarded without change from France to the King." DECODE
   catalogues the author as "Assistant of Henrietta-Maria" and the receiver as the Queen and the King. Writer and
   receiver are left open here.
@@ -61,7 +86,7 @@ The reveal on the page is the first 120 groups of this run.
 
 ## Remaining gaps
 
-- nomenclator numbers 61-121 with no value (18 distinct, about 30 tokens; 64, 103, 61, 62, 104, 75 ...) - blocker: no-key-material; Lasry's key lists none and f. 219 gives no values; they fall in most sentences of R787_reading.md
+- nomenclator numbers 61-121 with no value (18 distinct, about 30 tokens; 64, 103, 61, 62, 104, 75 ...) - blocker: no-key-material; Lasry's key lists none; six are named from history (issue #4026), 104, 97, 105 and 72 stay open; they fall in most sentences of R787_reading.md
 - '[?quartage]' (P2 l. 6): figures clear, no word fits - blocker: no-key-material
 
 ## Escalation

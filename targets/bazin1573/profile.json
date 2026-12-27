@@ -61,8 +61,8 @@
         ]
       },
       "length": {
-        "tokens": 15496,
-        "distinct": 75,
+        "tokens": 16269,
+        "distinct": 112,
         "unit": "mixed",
         "measured": true,
         "file": "pp191_198_cipher_tokens.txt"
@@ -72,7 +72,7 @@
         "source": "BnF Gallica IIIF v3 ark:/12148/btv1b10033937d/f112..f116",
         "corrections": 85,
         "image_quality": "good",
-        "notes": "p. 191 transcribed blind in Stage 1 (p191_pass1_blind.txt); p. 197 L01-L15 transcribed blind by 3 readers in H2 (verification/holdout_v2.txt, with the 11 visible inline cover words restored in pp191_198_transcription.txt); remaining cipher lines transcribed from 2x stacked 8-line chunks (? = 102 unreadable/blotted or inner-gutter tokens)."
+        "notes": "p. 191 transcribed blind in Stage 1 (p191_pass1_blind.txt); p. 197 L01-L15 transcribed blind by 3 readers in H2 (verification/holdout_v2.txt, with the 11 visible inline cover words restored in pp191_198_transcription.txt); remaining cipher lines transcribed from 2x stacked 8-line chunks (? = 102 unreadable/blotted or inner-gutter tokens). Since 25 Dec 2026 pp. 191-194 are the new transcription by KubaFracek with Claude (AI), one code per shape, with ten lines the first one lacked; pp. 195-198 are the first transcription with its old labels, not read again, plus two added lines. 366 lines, 16,269 tokens (354 lines, 15,496 tokens before); ? = 203, of which 106 mark line ends at the fold where signs may be lost, 37 are blots or open signs on pp. 191-194 and 60 stand on pp. 195-198. The first transcription is kept in main_files_before_2026-12-25/."
       }
     }
   ],
@@ -81,39 +81,39 @@
       "homophonic",
       "nomenclator"
     ],
-    "summary": "51-sign homophonic substitution (49 letter signs encoding 21 French letters i/j, u/v merged plus 2 null slashes / and //) combined with inline clear-script Latin/French cover words, null Latin chaff clauses, and numeric group 723.",
+    "summary": "Homophonic substitution: 73 sign shapes on pp. 191-194 (72 letter signs, 11 of them for a double letter, encoding 21 French letters, i/j and u/v merged, and one null slash /; the double slash // is c), combined with inline clear-script Latin/French cover words and null Latin chaff clauses. The key file has 88 codes, because pp. 189-190 and 195-198 keep the older 51 labels, some of which cover two shapes.",
     "symbol_kind": "digits and symbols",
-    "distinct_symbols": 83,
+    "distinct_symbols": 105,
     "diacritics": {
       "used": true,
       "note": "Overdot distinguishes G15 (tau with dot = f) from plain G45 (tau = u); horizontal right cap distinguishes G34 (sigma = p) from plain closed circle G51 (o = f)."
     },
     "homophones": {
       "used": true,
-      "max_per_vowel": 4,
-      "max_per_consonant": 4,
+      "max_per_vowel": 6,
+      "max_per_consonant": 5,
       "per_letter": {
-        "a": 3,
-        "b": 1,
-        "c": 1,
-        "d": 3,
-        "e": 4,
+        "a": 6,
+        "b": 2,
+        "c": 2,
+        "d": 2,
+        "e": 5,
         "f": 2,
-        "g": 4,
+        "g": 2,
         "h": 2,
-        "i": 2,
-        "l": 3,
-        "m": 2,
+        "i": 4,
+        "l": 2,
+        "m": 3,
         "n": 2,
-        "o": 3,
+        "o": 4,
         "p": 3,
         "q": 2,
         "r": 2,
-        "s": 3,
+        "s": 5,
         "t": 1,
-        "u": 4,
-        "x": 1,
-        "y": 1
+        "u": 6,
+        "x": 2,
+        "y": 2
       }
     },
     "nomenclator": {
@@ -129,13 +129,13 @@
     },
     "nulls": {
       "present": true,
-      "count": 13
+      "count": 12
     },
     "key_order": "random",
     "word_division": "none",
     "doubled_letters": "special sign",
     "sibling_key": "None known in repository or DECODE.",
-    "notes": "Standalone q (G37, G38) normally precedes an explicit u homophone (G45-G48). Single and double slashes (G01 /, G02 //) and 11 inline Latin chaff spellings (quintus, Quintus, subsistet, melius, donec, tutum, totum, sit, perfectum, Quod, nihil) act as nulls, while <fortitudo> (le Roy), <cur> (l'Empereur), <Nouus> (Pologne), 723+e (comme on p. 189), and 17 Document 2 spellings act as cover words: 11 have a value from the printed text (<may>, <maie>, <maia> Vostre; <Januier> Majeste; <Juno> vous; <docetur> le Docteur, the king of Denmark; <rhetor>, <steterit> le Protee, the duke of Prussia; <atque> palatin; <adhuc> Moscovie; <nonne> Poloigne), 6 are open (<mars>, <vel>, <Juillet>, <Juing>, <juing>, <nil>). G16 stands for ss, not g; the label G50 covers y and ll, G19 ff and mm (print_check/letter_signs.tsv)."
+    "notes": "Standalone q (G37, G38) normally precedes an explicit u homophone (G45-G48). The single slash (G01 /; the double slash G02 // is c since 25 Dec 2026) and 11 inline Latin chaff spellings (quintus, Quintus, subsistet, melius, donec, tutum, totum, sit, perfectum, Quod, nihil) act as nulls, while <fortitudo> (le Roy), <cur> (l'Empereur), <Nouus> (Pologne), 723+e (comme on p. 189), and 17 Document 2 spellings act as cover words: 11 have a value from the printed text (<may>, <maie>, <maia> Vostre; <Januier> Majeste; <Juno> vous; <docetur> le Docteur, the king of Denmark; <rhetor>, <steterit> le Protee, the duke of Prussia; <atque> palatin; <adhuc> Moscovie; <nonne> Poloigne), 6 are open (<mars>, <Juillet>, <Juing>, <juing>, <nil>, <Coram>). <vel>, listed as open before, is no cover word: at its two places (p194.44) the page has the sign b = p (apprest, apparence). On pp. 195-198 the older label G16 stands for ss, not g, G50 covers y and ll, G19 ff and mm (print_check/letter_signs.tsv); on pp. 191-194 these shapes have codes of their own (verification_kubafracek/main_labels.tsv)."
   },
   "conditions": {
     "prior_solution": {
@@ -240,38 +240,47 @@
       ],
       "what": "Pp. 193-194 transcribed again from the images before the existing transcription, reading and print of these pages were opened (own record). The shape values from pp. 191-192, unchanged, give 3,809 of 4,308 letters as in the 1867 print (0.884); 100 shuffles mean 0.324, best 0.391; 100 shuffles within like frequency mean 0.437, best 0.565; existing transcription and key 0.750. In 60 of 469 differences looked at again on the image the new sign stood at 59. Corrected transcription, key proposal, French reading (1,885 words sure, 268 probable, 38 unread) and English translation of pp. 191-194. The text was already in print; the manuscript has six lines the print leaves out (p193.35-41). Pp. 195-198 not done. Main files unchanged; no human palaeographer has checked it (verification_kubafracek/).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "verification",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Corrected text of pp. 191-194 and split labels put into the main transcription and key at the maintainer's request (pull request 3524): 73 shapes, 36 with an old code, 37 new codes G52-G88, // (G02) = c; twelve missing lines added, two of them on pp. 195 and 198 with old labels. Pp. 195-198 not read again. Older files reproduced (11,344 of 14,626 letters as in the 1867 print, 0.776); main files now 13,621 of 15,852 (0.859): pp. 191-194 8,527 of 9,323 (0.915; before 6,498 of 8,385, 0.775), pp. 195-198 5,094 of 6,529 (0.780; before 4,846 of 6,241, 0.776). Not a test: the text was corrected with the print known and nine shape values were fitted with it (marked in key_bazin1573.tsv); without those signs pp. 191-194 give 8,191 of 8,932 (0.917). docs/_validate.py on the new files: reading -1.920 per letter, shuffled refit best -3.250, pass (-2.772 before). First transcription and key (tttzqw) kept in main_files_before_2026-12-25/. No human palaeographer has checked it.",
+      "result": "worked"
     }
   ],
   "outcome": {
     "validation": {
-      "date": "2026-12-05",
+      "date": "2026-12-25",
       "model": "fr-1600-letters",
       "file": "validation.tsv",
-      "tokens": 15748,
-      "types": 51,
-      "tokens_per_type": 308.78,
-      "score": -2.772,
+      "tokens": 16405,
+      "types": 88,
+      "tokens_per_type": 186.42,
+      "score": -1.92,
       "nulls": {
         "random keys": {
           "n": 200,
-          "mean": -5.717,
-          "sd": 0.433,
-          "max": -4.746,
-          "z": 6.8,
+          "mean": -5.634,
+          "sd": 0.364,
+          "max": -4.371,
+          "z": 10.2,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -3.547,
-          "sd": 0.018,
-          "max": -3.516,
-          "z": 42.9,
+          "mean": -3.264,
+          "sd": 0.009,
+          "max": -3.25,
+          "z": 143.3,
           "p": 0.1429
         }
       },
-      "power": -3.046,
+      "power": -2.141,
       "verdict": "pass",
-      "notes": "claimed per-occurrence score -2.894; polyphony 0.0; 267 unread tokens left out; annealer on the real text from random keys reached -3.046"
+      "notes": "claimed per-occurrence score -2.331; polyphony 0.0; 383 unread tokens left out; annealer on the real text from random keys reached -2.141. Main files of 25 Dec 2026, whose pp. 191-194 were corrected with the 1867 print known; the run of 5 Dec 2026 on the older files (-2.772, pass) is in the solution steps."
     },
     "class": "read in part",
     "key": "partial",
@@ -288,11 +297,11 @@
     "fraction_read": 0.912,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Colbert338_pp189_190 (pp189_190_reading.md, state 'read in part'): 114 sure words and 11 holes across 125 cipher words = 0.912 via research/reading_audit/v10_relabel.py (clear_markup '⟨⟩', counting every omitted-letter/abbreviated or divergent word as an explicit hole). Companion eight-page dispatch Colbert338_pp191_198 (15,496 cipher tokens, state 'decoded, not read') has 15,251/15,496 glyph tokens (98.42%) assigned in key_bazin1573.tsv, 143 inline <...> tokens (8 open across 6 spellings since the comparison with the print of 23 Dec 2026), and 102 '?' tokens.",
+    "fraction_read_source": "Colbert338_pp189_190 (pp189_190_reading.md, state 'read in part'): 114 sure words and 11 holes across 125 cipher words = 0.912 via research/reading_audit/v10_relabel.py (clear_markup '⟨⟩', counting every omitted-letter/abbreviated or divergent word as an explicit hole). Companion eight-page dispatch Colbert338_pp191_198 (state 'decoded, not read') had 15,251/15,496 glyph tokens (98.42%) assigned in the older key, 143 inline <...> tokens and 102 '?' tokens; since 25 Dec 2026 the main files have 15,908/16,269 (97.78%) assigned in key_bazin1573.tsv, 158 inline <...> tokens (7 without a value across 6 spellings, 2 not legible) and 203 '?' tokens, 106 of them marks for the fold.",
     "codes_open": {
       "open": 6,
       "total": 21,
-      "tokens_open": 8
+      "tokens_open": 7
     },
     "verification": [
       "statistical test",
@@ -309,14 +318,14 @@
         "detail": "One blotted/cancelled sign ('?' on p189.23) and 10 cipher words with single-sign omissions, abbreviations, or garbles on f111 (signeurs, ddcea, flle, nu, cdnt, ft, cla, omitted seront) remain below 0.95 under the strict no-supplied-letter rule after collating both p. 189's margin and BnF Francais 5806, fols. 87r-89v."
       },
       {
-        "item": "Colbert338_pp191_198 inline cover words without a value (8 tokens across 6 spellings: <mars>, <vel>, <Juillet>, <Juing>, <juing>, <nil>)",
+        "item": "Colbert338_pp191_198 inline cover words without a value (7 tokens across 6 spellings: <mars>, <Juillet>, <Juing>, <juing>, <nil>, <Coram>)",
         "blocker": "open-codes",
-        "detail": "The printed text (Noailles, 1867) gives values for 11 of the 17 spellings open before (print_check/cover_words.tsv), 6 of them on one or two places only; it gives nothing consistent for these six."
+        "detail": "The printed text (Noailles, 1867) gives values for 11 of the 17 spellings open before (print_check/cover_words.tsv), 6 of them on one or two places only; it gives nothing consistent for these six (only dots at <Coram>). At p198.05 the image has maia (Vostre), not mars; not changed in the main file, since pp. 195-198 are not read again. One more cover word (p191.16) is not legible and one (p192.08) is cut by the fold."
       },
       {
-        "item": "Colbert338_pp191_198 unreadable signs (102 '?' tokens) and first-pass twin-glyph ambiguities across 15,496 tokens",
+        "item": "Colbert338_pp191_198 unreadable signs (203 '?' tokens, 106 of them line ends at the fold) and, on pp. 195-198, first-pass twin-glyph ambiguities and mixed old labels",
         "blocker": "illegible",
-        "detail": "Ink blots, inner-binding shadow, and close secretary-hand glyph pairs keep automatic 12-word sentence clean share at 0.167, so Document 2 is recorded as state 'decoded, not read'. Check of 24 Dec 2026 (verification_kubafracek/): twelve cipher lines are missing from pp191_198_transcription.txt, // (G02) is c and not a null, and 21 mixed labels split by shape; a corrected text of pp. 191-194 is in the same folder; not yet in the main files."
+        "detail": "Ink blots, inner-binding shadow, and close secretary-hand glyph pairs kept the automatic 12-word sentence clean share of the first reading at 0.167, so Document 2 is recorded as state 'decoded, not read'. Since 25 Dec 2026 pp. 191-194 stand corrected in the main files, with split labels, // = c and the missing lines. Pp. 195-198 are still to be transcribed again from the images; until then they keep the old labels."
       }
     ],
     "texts": [
@@ -405,8 +414,9 @@
         "date": "2026-12-06"
       },
       {"who": "minimumnz", "role": "verification", "note": "With Gemini 4 Neon (Medium), an AI: blind transcription and decode of p. 189 ll. 15-31 (Document 1) from the Gallica IIIF view f111; agrees with the decryption and with the contemporary marginal decipherment. Not a check of pp. 191-198. No person checked the scans.", "date": "2026-12-14", "source": "https://github.com/dbourdeau/cyphersolver/issues/2422"},
-      {"who": "kubafracek", "role": "verification", "covers": "Colbert338_pp191_198", "note": "With Claude (Anthropic), an AI: new transcription of pp. 191-194 from the images, twelve missing lines, // = c, labels split by shape, held-out test of the shape values on pp. 193-194 (3,809 of 4,308 letters), corrected text of pp. 191-194. No human palaeographer has checked it.", "date": "2026-12-24"}
+      {"who": "kubafracek", "role": "verification", "covers": "Colbert338_pp191_198", "note": "With Claude (Anthropic), an AI: new transcription of pp. 191-194 from the images, twelve missing lines, // = c, labels split by shape, held-out test of the shape values on pp. 193-194 (3,809 of 4,308 letters), corrected text of pp. 191-194. No human palaeographer has checked it.", "date": "2026-12-24"},
+      {"who": "kubafracek", "role": "transcription", "covers": "Colbert338_pp191_198, pp. 191-194", "note": "With Claude (Anthropic), an AI: corrected text of pp. 191-194, labels split by shape and // = c in the main files. The key and the first transcription of all eight pages are tttzqw's (gemini4carbon above), pp. 195-198 still in that form. No human palaeographer has checked it.", "date": "2026-12-25"}
     ],
-    "notes": "Catalogue 1571. Key broken ciphertext-only on p. 191 and validated on p. 197 L01-L15 (verification/RESULT_v2.json: lex = 0.5034 vs 0.2782 best control, z = +7.46) prior to uncovering p. 189's 32-line inner-gutter marginal decipherment and collating BnF Francais 5806, fols. 87r-89v. Document 1 (pp. 189-190, to Catherine de' Medici) is read in part (114/125 = 0.912); Document 2 (pp. 191-198, to Henri d'Anjou, 15,496 cipher tokens) is mechanically decoded and summarized."
+    "notes": "Catalogue 1571. Key broken ciphertext-only on p. 191 and validated on p. 197 L01-L15 (verification/RESULT_v2.json: lex = 0.5034 vs 0.2782 best control, z = +7.46) prior to uncovering p. 189's 32-line inner-gutter marginal decipherment and collating BnF Francais 5806, fols. 87r-89v. Document 1 (pp. 189-190, to Catherine de' Medici) is read in part (114/125 = 0.912); Document 2 (pp. 191-198, to Henri d'Anjou, 16,269 cipher tokens since 25 Dec 2026, 15,496 before) is mechanically decoded; pp. 191-194 have a corrected transcription, reading and translation, pp. 195-198 a summary from the first transcription."
   }
 }

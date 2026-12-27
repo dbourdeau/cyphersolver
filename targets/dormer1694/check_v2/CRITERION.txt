@@ -1,0 +1,16 @@
+dormer1694, second look at the images, 26 Dec 2026. Criterion written BEFORE the measurement script was run.
+Not blind: the signs had already been re-read on the images, and the words were visible to the reader. The test only
+asks whether the frozen key (key.tsv, unchanged, no value added) makes words of the new signs better than chance.
+
+Lexicon: lang/lexicons/es.json.gz, words with count >= 2, accents dropped, v=b=u merged, j=i=y merged, c-cedilla=z.
+T1. Passage of view 149, never transcribed before (30-40 signs). Measure: share of its letters covered by lexicon words
+    of >= 4 letters (maximum coverage inside each clear-text-bounded segment). Controls: 1000 keys with shuffled values
+    (seed 1694). PASS if the true key is above every control.
+T2. Signs corrected on the image that fall inside a word of >= 5 letters (list fixed here): patrullas, faltaron, sillas,
+    montado, danzaba, solemne (twice), biene, algunas. Measure: number of the 9 words that are in the lexicon with the
+    corrected sign. Controls: 10000 draws putting a random other key value in place of each corrected sign (seed 1694).
+    PASS if fewer than 1 draw in 1000 reaches the true number.
+Whatever the result: a supplied, hidden or slipped letter keeps its word a hole; no word changes grade because of T1 or T2.
+Grading rule: a word is certain only if every sign is visible, its key value gives the letter, and the word is Spanish or
+a name. A sign the clerk wrote wrongly (campo with 19, dexado with 24, ni with 16, soldados with 13, papel with 18 twice)
+keeps its word a hole; so does a blotted or doubtful sign settled by the sense.

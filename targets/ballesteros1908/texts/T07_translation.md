@@ -1,0 +1,3 @@
+# T07 — English Translation (3 July 1908, Núm. 14)
+
+Through a letter that *Gaudencio Maese wrote* from *Clifton to Manuel Lucero* and which the *postmaster* of this city *forwarded* to the *General Directorate* of the *Postal Service*, stating he had *seen a commission* as *General issued in favor of Guillermo Espinosa*, who was going about *recruiting people* to *attack here* with *one thousand men*. This *news* was *given by the Political Chief* in a *private letter* to *Mr. [Governor Enrique C.] Creel* and to me *verbally*, as I communicated to you in my telegram of the 1st instant. I have the honor to report to you in reply to your telegram of today. Luis Ballesteros.

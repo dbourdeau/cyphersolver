@@ -1,0 +1,51 @@
+W158_019D 5 5 ; W158_019Dm 0 5 ; W158_020G 0 5 ; W158_020Gm 15 20 ; W158_020D 43 63 ; W158_020Dm 0 63 ; W158_021G 13 76 ; W158_021Gm 7 83 ; W158_021D 0 83 ; W158_021Dm 0 83 ; W158_022G 1 84 ; W158_022Gm 0 84 ; W158_022D 0 84 ; W158_022Dm 0 84 ; W158_023G 15 99 ; W158_023Gm 0 99 ; W158_023D 8 107 ; W158_023Dm 0 107 ; W158_024G 4 111 ; W158_024Gm 3 114 ; W158_024D 37 151 ; W158_024Dm 0 151 ; W158_025G 21 172 ; W158_025Gm 0 172 ; W158_025D 39 211 ; W158_025Dm 0 211 ; W158_026G 12 223 ; W158_026Gm 0 223 ; W158_026D 1 224 ; W158_026Dm 0 224 ; W158_027G 2 226 ; W158_027Gm 0 226 ; W158_027D 11 237 ; W158_027Dm 0 237 ; W158_028G 0 237 ; W158_028Gm 0 237 ; W158_028D 0 237 ; W158_028Dm 0 237 ; W158_029G 1 238 ; W158_029Gm 0 238 ; W158_029D 9 247 ; W158_029Dm 0 247 ; W158_030G 5 252 ; W158_030Gm 0 252 ; W158_030D 5 257 ; W158_030Dm 1 258 ; W158_031G 2 260 ; W158_031Gm 0 260 ; W158_031D 0 260 ; W158_031Dm 0 260 ; W158_032G 1 261 ; W158_032Gm 3 264 ; W158_032D 0 264 ; W158_032Dm 0 264 ; W158_033G 14 278 ; W158_033Gm 0 278 ; W158_033D 8 286 ; W158_033Dm 0 286 ; W158_034G 19 305 ; W158_034Gm 0 305 ; W158_034D 25 330 ; W158_034Dm 0 330 ; W158_035G 34 364 ; W158_035Gm 0 364 ; W158_035D 17 381 ; W158_035Dm 14 395 ; W158_036G 33 428 ; W158_036Gm 0 428 ; W158_036D 16 444 ; W158_036Dm 3 447 ; W158_037G 14 461 ; W158_037Gm 1 462 ; W158_037D 21 483 ; W158_037Dm 1 484 ; W158_038G 21 505 ; W158_038Gm 0 505 ; W158_038D 34 539 ; W158_038Dm 0 539 ; W158_039G 13 552 ; W158_039Gm 0 552 ; W158_039D 41 593 ; W158_039Dm 0 593 ; W158_040G 21 614 ; W158_040Gm 1 615 ; W158_040D 15 630 ; W158_040Dm 0 630 ; W158_041G 5 635 ; W158_041Gm 0 635 ; W158_041D 14 649 ; W158_041Dm 1 650 ; W158_042G 26 676 ; W158_042Gm 0 676 ; W158_042D 13 689 ; W158_042Dm 0 689 ; W158_043G 20 709 ; W158_043Gm 16 725 ; W158_043D 30 755 ; W158_043Dm 1 756 ; W158_044G 23 779 ; W158_044Gm 21 800 ; W158_044D 24 824 ; W158_044Dm 4 828 ; W158_045G 18 846 ; W158_045Gm 0 846 ; W158_045D 52 898 ; W158_045Dm 0 898 ; W158_046G 42 940 ; W158_046Gm 19 959 ; W158_046D 23 982 ; W158_046Dm 6 988 ; 
+ 
+M1 pages ['W158_019D', 'W158_019Dm', 'W158_020G', 'W158_020Gm', 'W158_020D', 'W158_020Dm', 'W158_021G', 'W158_021Gm', 'W158_021D', 'W158_021Dm', 'W158_022G', 'W158_022Gm', 'W158_022D', 'W158_022Dm', 'W158_023G', 'W158_023Gm', 'W158_023D'] jonctions 107
+M1 corpus/corpus-de-pg55171.txt corpus/cle-S.tsv nombres communs 162 avec valeur 154 jonctions 107 score -2.404
+M1  200 temoins : meilleur -3.078 ; meme longueur -3.367 ; 5000 : -2.918 -3.277
+M1  REUSSITE
+M1 corpus/corpus-de-pg55171.txt corpus/cle-T.tsv nombres communs 162 avec valeur 159 jonctions 117 score -2.405
+M1  200 temoins : meilleur -3.187 ; meme longueur -3.409 ; 5000 : -2.952 -3.256
+M1  REUSSITE
+M1 corpus/corpus-fr.txt corpus/cle-S.tsv nombres communs 162 avec valeur 154 jonctions 107 score -3.0
+M1  200 temoins : meilleur -3.361 ; meme longueur -3.185 ; 5000 : -3.113 -3.164
+M1  REUSSITE
+M1 corpus/corpus-fr.txt corpus/cle-T.tsv nombres communs 162 avec valeur 159 jonctions 117 score -3.077
+M1  200 temoins : meilleur -3.519 ; meme longueur -3.5 ; 5000 : -3.243 -3.297
+M1  REUSSITE
+A corpus/corpus-de-pg55171.txt corpus/cle-S.tsv nombres communs 1487 avec valeur 1398 jonctions 988 score -2.541
+A  200 temoins : meilleur -3.337 ; meme longueur -3.653 ; 5000 : -3.229 -3.535
+A  REUSSITE
+A corpus/corpus-de-pg55171.txt corpus/cle-T.tsv nombres communs 1487 avec valeur 1442 jonctions 1056 score -2.554
+A  200 temoins : meilleur -3.267 ; meme longueur -3.573 ; 5000 : -3.232 -3.445
+A  REUSSITE
+A corpus/corpus-fr.txt corpus/cle-S.tsv nombres communs 1487 avec valeur 1398 jonctions 988 score -2.995
+A  200 temoins : meilleur -3.604 ; meme longueur -3.657 ; 5000 : -3.453 -3.572
+A  REUSSITE
+A corpus/corpus-fr.txt corpus/cle-T.tsv nombres communs 1487 avec valeur 1442 jonctions 1056 score -3.038
+A  200 temoins : meilleur -3.625 ; meme longueur -3.659 ; 5000 : -3.409 -3.59
+A  REUSSITE
+B corpus/corpus-de-pg55171.txt corpus/cle-S.tsv nombres communs 770 avec valeur 721 jonctions 562 score -2.505
+B  200 temoins : meilleur -3.32 ; meme longueur -3.585 ; 5000 : -3.203 -3.518
+B  REUSSITE
+B corpus/corpus-de-pg55171.txt corpus/cle-T.tsv nombres communs 770 avec valeur 738 jonctions 589 score -2.537
+B  200 temoins : meilleur -3.339 ; meme longueur -3.644 ; 5000 : -3.189 -3.51
+B  REUSSITE
+B corpus/corpus-fr.txt corpus/cle-S.tsv nombres communs 770 avec valeur 721 jonctions 562 score -3.032
+B  200 temoins : meilleur -3.612 ; meme longueur -3.699 ; 5000 : -3.498 -3.482
+B  REUSSITE
+B corpus/corpus-fr.txt corpus/cle-T.tsv nombres communs 770 avec valeur 738 jonctions 589 score -3.051
+B  200 temoins : meilleur -3.624 ; meme longueur -3.651 ; 5000 : -3.487 -3.549
+B  REUSSITE
+C corpus/corpus-de-pg55171.txt corpus/cle-S.tsv nombres communs 42 avec valeur 37 jonctions 27 score -2.609
+C  200 temoins : meilleur -2.787 ; meme longueur -3.181 ; 5000 : -2.645 -2.913
+C  ECHEC
+C corpus/corpus-de-pg55171.txt corpus/cle-T.tsv nombres communs 42 avec valeur 39 jonctions 29 score -2.61
+C  200 temoins : meilleur -2.867 ; meme longueur -3.146 ; 5000 : -2.605 -2.825
+C  ECHEC
+C corpus/corpus-fr.txt corpus/cle-S.tsv nombres communs 42 avec valeur 37 jonctions 27 score -2.898
+C  200 temoins : meilleur -2.827 ; meme longueur -3.211 ; 5000 : -2.801 -2.822
+C  ECHEC
+C corpus/corpus-fr.txt corpus/cle-T.tsv nombres communs 42 avec valeur 39 jonctions 29 score -2.997
+C  200 temoins : meilleur -2.706 ; meme longueur -3.138 ; 5000 : -2.638 -2.821
+C  ECHEC

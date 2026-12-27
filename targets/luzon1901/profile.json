@@ -1,0 +1,372 @@
+{
+ "schema_version": 1,
+ "target": "luzon1901",
+ "title": "Spanish word list in a private stroke alphabet, Philippine Insurgent Records 33/9 (Northern Luzon, Feb 1901): read in part",
+ "documents": [
+  {
+   "id": "m254-sd33-9",
+   "read": "read in part",
+   "shelfmark": "US National Archives, microfilm M254 (Philippine Insurgent Records, 1896-1901), Selected Documents folder 33 item 9; reel 6 frames 1052 and 1054 (key sheet 1051); catalog NAID 673214034",
+   "date": "between late July 1900 and 15 Feb 1901",
+   "year": 1901,
+   "country": "Philippines",
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No reading anywhere found. A US clerk's partial key (frame 1051: a to o, j and k blank, no reading) is the only earlier work; column Q of the list is plain English number words."
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catalog.archives.gov/id/673214034 (frames M254-006-1052 and -1054, native TIFFs)",
+    "image_quality": "poor"
+   },
+   "length": {
+    "tokens": 2007,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "polyphonic"
+  ],
+  "summary": "A private alphabet of strokes with bars and dots and a few Latin-letter shapes, one sign per letter, word gaps kept; two signs carry two letters (two strokes m/u, the F-sign p/f). An alphabetical study list of Spanish words in columns by initial letter, with synonyms and a few sayings.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 54,
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "diacritics": {
+   "used": true
+  },
+  "key_order": "not applicable",
+  "word_division": "kept",
+  "sibling_key": "none found: the other keys of folder 33 (33/6-33/13) are not this alphabet; the clerk's partial key on frame 1051 is."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "A US clerk's unfinished key on frame 1051 (a to o, with j and k blank; no reading). Taylor's typed index lists the item only as 'a cipher'. No reading in print or in this repository (26 Dec 2026).",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-26",
+  "human_role": "Andrew Beling chose the lane (rebel and insurgent ciphers) and set the rules (blind double transcription, frozen plans, plants, shuffles, independent checks, context test with a separate figure); AI agents searched the records, transcribed, solved, checked and wrote up. No person has checked the signs or the reading.",
+  "tools": [
+   "simulated annealing on letter trigrams of a Spanish headword list",
+   "hill climbing on dictionary hits"
+  ],
+  "models": [
+   "Claude Opus 5.5 (Anthropic), agents run by Andrew Beling"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "access",
+   "technique": [
+    "other"
+   ],
+   "what": "Taylor's typed subject index (M254 reel 2, p. 54) led to folder 33 on reel 6; frames fetched one at a time from the National Archives catalogue.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Two blind transcriptions (T1, T2) of frames 1052 and 1054 into sign codes, no key or language given; 84% sign agreement; adjudicated on the image by a third agent with class rules; frozen.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "other"
+   ],
+   "what": "Plants: a naive many-to-one climb failed (22/180 words) and was replaced; openfast.py recovered 23/23 signs on 180 clean planted words and 16/24 on 60 words with 10% sign errors.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Run 1, cipher alone (openfast.py, one-to-one key, letter trigrams of the RAE-based headword list): the common signs; agrees with the clerk on 10 of his 12 legible letters (differs on b and f; 9 if his L is the rare sign {L}).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "solver",
+   "technique": [
+    "hill climbing"
+   ],
+   "what": "Run 2: clerk's values fixed, rare signs climbed on dictionary hits; six restarts tie, five rare signs not fixed by the score. Readings then gave two two-valued signs (II m/u, F p/f): run 3 key.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Third blind reading (T3) of the unread lines, merged only where T3 agreed with T1 or T2 (12 of 43 segments).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Independent cold check: hashes, decode, shuffle null and cipher-alone key reproduced; 11/11 sampled readings stand on the image; a pointer row removed (211 entries); the spelling-variant tier withdrawn (shuffled keys reach it); column initials 131/142. Count 145/211.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Second image pass: two fresh blind readers (T4, T5) on the 66 unread lines, merged where they agree (14 of 51 segments); shape judge keeps {r} and {L} as separate signs. Count 148/211, key unchanged; second cold check reproduces it.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "200 permutations of the final key: at most 9 entries read (median 2) against 148.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Context test on the 63 unread entries (image readings frozen first; one headword, column letter and order required): 10 settled, shuffled keys 0; an independent image check keeps 5 (conferir, estulticia, titánico, mojicón, falacia). Second figure only.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "docs/_replay.py: 177 of 270 cipher words read with the declared two-valued signs (145 exact), 1 marked emendation (le[y]es), 92 unread.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 1284 tokens, 44 types, es-modern order 4: reading -2.789 per letter; random keys -6.797 (z 4.4); key annealed onto shuffled ciphertext best -3.142 (mean -3.197, z 8.0); annealer on the real text -2.449. Verdict: underdetermined.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-26",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 1284,
+   "types": 44,
+   "tokens_per_type": 29.18,
+   "score": -2.789,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.797,
+     "sd": 0.907,
+     "max": -4.684,
+     "z": 4.4,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.197,
+     "sd": 0.051,
+     "max": -3.142,
+     "z": 8.0,
+     "p": 0.1429
+    }
+   },
+   "power": -2.449,
+   "verdict": "underdetermined",
+   "notes": "claimed per-occurrence score -2.387; polyphony 0.027; 723 unread tokens left out; annealer on the real text from random keys reached -2.449"
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key found by annealing on letter trigrams of a Spanish headword list with no values given, qualified on planted lists and beating 200 shuffled keys; it agrees with a US clerk's partial key on 10 of 12 legible letters (9 if his L-shaped sign is the rare sign {L} rather than our tall stroke), which was used only as a check. Rare signs valued by a hill-climb; no language model read the text.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.656,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "docs/_replay.py: 177 of 270 cipher words (word groups) read with the declared two-valued signs (145 exact). Strict entry count (first word of each entry an exact headword, frozen): 148 of 211 entries (70.1%); 143 of 211 without five one- and two-letter fragments. Context-settled entries (5, second figure) are not included.",
+  "first_break": true,
+  "verification": [
+   "key confirms"
+  ],
+  "gaps": [
+   {
+    "item": "R01.1, R01.10, R03.1, R03.6, R04.3, R04.11, R05.10, R05.11, R06.9, R06.15, R09.4, R09.6, R11.2, R11.11, R13.1, R15.5, R15.7, R17.9, R18.2, R18.7, R19.1, R19.4, R20.1, R20.3, R22.5, R23.6, R24.1, R24.10, R24.12",
+    "blocker": "needs-physical-access",
+    "detail": "blind readers disagree on the film; would settle: a colour or greyscale scan of the original (Philippine Revolutionary Records, National Library of the Philippines) or of NARA's master negative"
+   },
+   {
+    "item": "R02.4",
+    "blocker": "no-key-material",
+    "detail": "sign without a value: {B}; would settle: another text in this alphabet, or a clearer image"
+   },
+   {
+    "item": "R03.7, R04.6, R05.3, R06.6, R11.6, R12.3, R14.8, R15.3, R17.1, R17.2",
+    "blocker": "no-key-material",
+    "detail": "readers agree; writer's spelling or slip, not a headword; would settle: another text in this alphabet, or a clearer image"
+   },
+   {
+    "item": "R03.10, R05.1, R09.5, R19.6, R22.1",
+    "blocker": "needs-physical-access",
+    "detail": "disputed sign; settled by context (second figure); would settle: a colour or greyscale scan of the original (Philippine Revolutionary Records, National Library of the Philippines) or of NARA's master negative"
+   },
+   {
+    "item": "R05.9, R06.1, R11.8, R12.4, R15.1",
+    "blocker": "no-key-material",
+    "detail": "sign {r} unsettled; would settle: another text in this alphabet, or a clearer image"
+   },
+   {
+    "item": "R06.11",
+    "blocker": "no-key-material",
+    "detail": "sign without a value: {c}~; would settle: another text in this alphabet, or a clearer image"
+   },
+   {
+    "item": "R09.3",
+    "blocker": "no-key-material",
+    "detail": "sign without a value: T1Z9; would settle: another text in this alphabet, or a clearer image"
+   },
+   {
+    "item": "R10.1, R23.2",
+    "blocker": "no-key-material",
+    "detail": "sign without a value: I~; would settle: another text in this alphabet, or a clearer image"
+   },
+   {
+    "item": "R11.5",
+    "blocker": "no-key-material",
+    "detail": "sign without a value: {p}; would settle: another text in this alphabet, or a clearer image"
+   },
+   {
+    "item": "R14.3",
+    "blocker": "no-key-material",
+    "detail": "sign without a value: Z2; would settle: another text in this alphabet, or a clearer image"
+   },
+   {
+    "item": "R19.5",
+    "blocker": "no-key-material",
+    "detail": "sign without a value: LD {n}; would settle: another text in this alphabet, or a clearer image"
+   },
+   {
+    "item": "R22.4",
+    "blocker": "no-key-material",
+    "detail": "sign without a value: {A}; would settle: another text in this alphabet, or a clearer image"
+   },
+   {
+    "item": "R24.9",
+    "blocker": "no-key-material",
+    "detail": "sign without a value: {D}; would settle: another text in this alphabet, or a clearer image"
+   },
+   {
+    "item": "R25.2",
+    "blocker": "no-key-material",
+    "detail": "sign without a value: T2Z4; would settle: another text in this alphabet, or a clearer image"
+   },
+   {
+    "item": "R26.1, R26.2",
+    "blocker": "no-key-material",
+    "detail": "sign without a value: {L}; would settle: another text in this alphabet, or a clearer image"
+   },
+   {
+    "item": "R27.1",
+    "blocker": "no-key-material",
+    "detail": "sign without a value: XD; would settle: another text in this alphabet, or a clearer image"
+   },
+   {
+    "item": "29 later word groups inside read entries",
+    "blocker": "needs-physical-access",
+    "detail": "same image dispute; listed in reading.md"
+   }
+  ],
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "note": "with AI agents: found in the Philippine Insurgent Records, transcribed blind five times over, key recovered from the cipher alone, read in part",
+    "date": "2026-12-26",
+    "source": "pull request (this folder)"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "a US Army clerk's unfinished key to this alphabet (frame 1051: a to o, j and k blank; no reading); used only as a check",
+    "date": "1901",
+    "source": "https://catalog.archives.gov/id/673214034"
+   },
+   {
+    "who": "contemporary",
+    "role": "pointer",
+    "note": "Captain John R. M. Taylor's typed subject index to the Insurgent Records (M254 reel 2, p. 54: '33/9 a cipher')",
+    "date": "about 1902",
+    "source": "US National Archives, microfilm M254, reel 2"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "m254-sd33-9",
+    "label": "Word list, folder 33 item 9 (211 entries)",
+    "reading_review": {"grade": "B", "by": "PR review of #4151 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "A list of single words, not a letter, so it is judged entry by entry: the read entries are real Spanish words under the right column letter (abigarrado, apócrifo, demagogo, distinguir), some with a fitting synonym (acervo: montón), and the sayings can be followed. 177 of 270 word groups are read; the holes are marked. Not compared with the film in this review. No person has checked the signs."},
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.656,
+    "floor_used": false,
+    "cipher_words": 270,
+    "holes": 93,
+    "summary": "A study list of learned Spanish words (abigarrado, apoteosis, demagogo, venalidad ...), some with synonyms, a few sayings, and English numbers spelled by ear in plain letters."
+   }
+  ],
+  "key_file": "key.tsv",
+  "provenance": "contributed",
+  "notes": "No image in the repository; the National Archives catalogue frames are cited by number."
+ }
+}

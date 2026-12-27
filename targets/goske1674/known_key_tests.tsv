@@ -1,0 +1,11 @@
+# Known-key tests. Record of results only: the script and the key files it needs are in the contributor's repository, so this table cannot be replayed from this folder.
+# Each key applied unchanged to the 268 numbers. Score: mean log10 probability per 4-gram, model from the machine text of inv. 4010 without scans 1045-1048. Control: 1,000 random permutations of the same key.
+key	entries	numbers_with_a_value	numbers	score	control_mean	control_max	p
+VOC Batavia 1623-1643 System A (inv. 1079, 1..72)	56	194	268	-7.3940	-7.5568	-6.3383	0.2587
+VOC Batavia System A full KEY_v2 (1..72)	60	217	268	-7.3248	-7.5788	-6.3622	0.1568
+Van Goens Ramanacoil 1674 (36 graphic signs; 0/268 literal, ordinal 1..36 test)	36	139	268	-5.9059	-6.1061	-4.8596	0.3856
+VOC Secret Committee 1749 Generaale Sleutel N° 1 (inv. 4532, 1..26)	26	106	268	-7.2559	-7.6672	-6.1445	0.1419
+Portuguese Bahia 1649 Key #1 partial (OWIC 65/167, 1..28)	11	42	268	-7.8495	-7.5777	-5.5138	0.6064
+French Bazeries Grand Chiffre 1691 (1..587)	496	217	268	-5.5525	-5.7334	-4.7523	0.2597
+French Châteauneuf 1691 (3..368)	190	225	268	-6.2480	-6.0065	-5.2119	0.7712
+Goske 1674 sealed polyalphabetic 1..72 (untouched locked)	72	268	268	-5.1029	-7.9067	-7.0755	0.0010

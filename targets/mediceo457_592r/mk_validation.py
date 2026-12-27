@@ -1,5 +1,5 @@
 """Write validation.tsv for docs/_validate.py: each group of ciphertext.txt with its value in key.tsv
-(proposed null -> '-', unresolved -> '?'). Run from the repository root."""
+(null -> '-'). Run from the repository root."""
 import pathlib
 HERE = pathlib.Path(__file__).resolve().parent
 key = {}
@@ -7,7 +7,7 @@ for l in (HERE / 'key.tsv').read_text(encoding='utf-8').splitlines():
     if l and not l.startswith('#') and not l.startswith('sign'):
         s, v, g = l.split('\t'); key[s] = v
 rows = ['# model: it-cinquecento', '# source: ciphertext.txt with key.tsv',
-        '# note: the key was fitted to this same text, so this is not an independent test']
+        '# note: key.tsv is the period key F. III as published (see NOTES.md), not a key fitted to this text']
 for l in (HERE / 'ciphertext.txt').read_text(encoding='utf-8').splitlines():
     if l.startswith('#') or not l.strip():
         continue

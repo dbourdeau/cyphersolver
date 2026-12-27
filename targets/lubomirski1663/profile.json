@@ -1,0 +1,195 @@
+{
+ "schema_version": 1,
+ "target": "lubomirski1663",
+ "title": "Unsigned letter, probably by Stanisław Jan Wojeński, to Jerzy Sebastian Lubomirski, [Warsaw, Saturday 24 November 1663]: the Queen's terms for a reconciliation, deciphered at the time (DECODE R7519; lead 441)",
+ "documents": [
+  {
+   "id": "R7519",
+   "read": "read",
+   "shelfmark": "Archiwum Narodowe w Krakowie, Archiwum Sanguszków, teka 247/13, ff. 171-173 (DECODE R7519, 3 images)",
+   "year": 1663,
+   "date": "undated; Saturday 24 November 1663 (inferred: arrival on a Wednesday and dispatch on a Saturday morning, set against Morsztyn's letters of 20 and 24 Nov 1663, nos. 151-152 of the 2002 edition)",
+   "country": "Polish-Lithuanian Commonwealth",
+   "route": "Warsaw -> Lubomirski (Łańcut)",
+   "language": "Polish, with Latin",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": false,
+    "source": "Gloss of the time over every cipher line."
+   },
+   "length": {
+    "tokens": 794,
+    "distinct": 65,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/R7519.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE images of R7519 (not shipped)",
+    "image_quality": "good",
+    "notes": "First reader: all 794 groups. Second reader, blind from the images: three random bands (113 groups), same digits except one group, settled on the image (NOTES.md)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "One number per letter, alphabet backwards (r..a, z..s at 10-33; r..a at 34-50, s..z at 51-57), four extra numbers each for a e i o u (58-77), and word signs 78 Krol and 79 Krolowa.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2",
+   "separation": "dots"
+  },
+  "distinct_symbols": 65,
+  "diacritics": {
+   "used": false,
+   "note": "No signs for ą ę ł ó ś ż; the writer uses plain letters."
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "notes": "Clear syllables and words are sometimes written inside a cipher passage."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "before attempt",
+   "used": true,
+   "where": "Gloss of the time over every line on the original. Not in the 2002 edition of Morsztyn's letters."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Andrew Beling chose the work; it was done by AI agents for him. No person has checked the groups against the images.",
+  "tools": [
+   "scripts/compare_gloss.py",
+   "replay.py (docs/_replay.py)"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Andrew Beling, with AI agents: 794 groups transcribed from the DECODE images; 113 of them again, blind, by a second agent; one difference settled on the image.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Andrew Beling, with AI agents: key rebuilt from the gloss over every line; decoded, it matches the gloss (806 of 847 letters in order, the rest gloss endings, clear syllables and the writer's slips).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Andrew Beling, with AI agents: the 2002 edition of Morsztyn's letters does not print this letter; its letters nos. 151-152 and 44 give the date and point to Stanisław Jan Wojeński as the writer.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "key_file": [
+   "key/key.tsv"
+  ],
+  "key_evidence": "Gloss of the time over every line; the key built from it gives the gloss back (test/compare_gloss_output.txt) and also reads the unglossed word trzei.",
+  "method": "read from existing decipherment",
+  "method_basis": "Every word comes from the gloss of the time, through a key built from it (key/key.tsv); one word (trzei) is read by the key alone. No language model was used.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "sender or date identified"
+  ],
+  "fraction_read": 0.981,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading/reading_lines.txt and docs/_replay.py: 156 of 159 cipher words exact; 3 marked (two writer's slips, one group lost in a hole).",
+  "provenance": "contributed",
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the gloss over every cipher line (hand not identified)"
+   },
+   {
+    "who": "ochmann",
+    "role": "historical research",
+    "note": "the 2002 edition's letters nos. 44, 151 and 152 and their notes, which date the letter and identify Wojeński"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "transcription (part checked blind), key rebuilt from the glosses, reading, translation, date and probable writer, with AI agents",
+    "date": "2026-12-25"
+   },
+   {
+    "who": "decode",
+    "role": "pointer",
+    "note": "images and metadata of R7519"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "R7519",
+     "reading_review": {"grade": "A", "by": "PR review of #4093 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected Polish with Latin and one Italian phrase; three scattered holes. 156 of 159 cipher words come from the key made from the gloss of the time; four more (si, prez, biskub, intiressami) carry a small slip of the writer and would still leave 152 of 159 (95.6%). Not compared with the image in this review. No person has checked the signs."},
+    "transcription": "transcription/R7519.txt",
+    "decryption": "reading/decryption.txt",
+    "reading": "reading/reading.pl.md",
+    "translation": "reading/translation.en.md",
+    "language": "pl",
+    "state": "read",
+    "read_share": 0.981,
+    "cipher_words": 159,
+    "holes": 3,
+    "note": "Words counted on reading/reading_lines.txt by docs/_replay.py; clear text, and clear syllables inside passages, not counted.",
+    "summary": "The writer reports from Warsaw that the Queen sincerely wants a reconciliation with Lubomirski and his coming in person; the Archbishop will invite him so that his visit does not look like one to the Queen; her conditions include a secret envoy of his to France; once agreed she means to go to the King in Lithuania and join her interests with his; the election is expected to come by the King's resignation; all three have sworn secrecy."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "dobrze (P1.05): the writer's slip, 64 (e) for d.",
+    "blocker": "illegible"
+   },
+   {
+    "item": "psowali (P2.08): the writer's slip, 54 (w) for a.",
+    "blocker": "illegible"
+   },
+   {
+    "item": "reconciliatiey (P3R.06): one group lost in a hole in the paper.",
+    "blocker": "needs-physical-access"
+   }
+  ]
+ }
+}

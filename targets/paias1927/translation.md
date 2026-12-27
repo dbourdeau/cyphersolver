@@ -1,0 +1,5 @@
+# English translation of reading.md
+
+By Lance Skarada, issue #4285, CC BY 4.0. [ ] = supplied.
+
+I have been informed by the Most Excellent Regional Commander that early this morning Lieutenant Morais Sarmento made an attempt against [the life of] His Excellency the President of the Republic, having fired two shots which fortunately did not wound His Excellency. Although this news is for the time being known only to a very small number of officers of the garrison, indignation of spirits is great since nothing justifies so repugnant an attack. I beg Your Excellency to be so kind as to present to His Excellency the President of the Republic my sincere congratulations on escaping unharmed from a revolting and unjustifiable attack. I shall be deeply grateful for any clarification Your Excellency may see fit to give me to reassure the population of this city, a sincere admirer of the exceptional qualities of His Excellency the President of the Republic, since after the arrival of the afternoon train alarmist ("terrorist") rumors spread. Civil Governor, José Paias.

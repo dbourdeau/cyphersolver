@@ -1,6 +1,6 @@
 # lutovinov1921no364: Yuri Lutovinov (Boris Stomonyakov) to Georgy Chicherin for Leonid Krasin, Berlin to Moscow, 12 May 1921: SWET Radiogram Nr 364 urgently requesting figures on Russian exportable commodities ahead of a conference with German industrial leaders (CAW-WBH I.301.8.660/4 pp. 125-126, catalogue 9105)
 
-Status: read in part (strict cipher-word share `49 / 57 = 85.96%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 29-column SWET Order `033`; `251 / 261 = 96.2%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `49 / 57 = 85.96%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 29-column SWET Order `033`; `251 / 261 = 96.2%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

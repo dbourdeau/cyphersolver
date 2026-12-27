@@ -24,7 +24,7 @@ def run(s):
         out.append(f'## {head}\n' + ' '.join(t.split()))
     return key, n, miss, seen, ('# Unedited output of key%s.tsv; ? = a place with no letter; [ ] = in clear on the page\n\n' % s) + '\n\n'.join(out) + '\n'
 
-for s in ('', '-t', '-318', '-k', '-x1', '-x'):
+for s in ('', '-t', '-318', '-k', '-x1', '-x', '-p4', '-p19', '-p24', '-p40', '-p94', '-p186'):
     key, n, miss, seen, text = run(s)
     print(f'transcription{s}.txt: {n} numbers, {miss} without a letter, {len(key)} key places')
     if not s:

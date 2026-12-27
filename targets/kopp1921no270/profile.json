@@ -86,7 +86,7 @@
       "Gemini (Google), 22 Dec 2026: transcribed 168 groups from I_301_8_660_4.pdf pp. 17-19, aligned 25-group counters and dual SWET decimal indicators, applied 21-column SWET Order 096 permutation [7, 9, 8, 11, 14, 19, 16, 13, 18, 0, 12, 15, 1, 5, 6, 10, 3, 20, 4, 17, 2] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
     ],
     "first_date": "2026-12-22",
-    "last_date": "2026-12-22"
+    "last_date": "2026-12-25"
   },
   "solution": [
     {
@@ -121,13 +121,19 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "220 DPI scan verification (25 Dec 2026, I_301_8_660_4.pdf pp. 17-19): One visually confirmed handwriting correction applied after 220 DPI inspection: grp[36] 54422 -> 54427 (barred 7 on p. 17; restores благоприятном). All remaining marked words and single dropped group were verified at 220 DPI on pp. 17-19 (blocker set to illegible).",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "not applicable",
     "method": "read with known key",
-    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with 21-column SWET Order 096 permutation [7, 9, 8, 11, 14, 19, 16, 13, 18, 0, 12, 15, 1, 5, 6, 10, 3, 20, 4, 17, 2]; 50 of 74 cipher words are exact (67.57%, 335/380 scored pairs exact = 88.2%, 0.0% unmarked differences).",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with 21-column SWET Order 096 permutation [7, 9, 8, 11, 14, 19, 16, 13, 18, 0, 12, 15, 1, 5, 6, 10, 3, 20, 4, 17, 2]; 51 of 74 cipher words are exact (68.92%, 336/380 scored pairs exact = 88.4%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "sender or date identified"
@@ -140,9 +146,9 @@
       "historical consistency"
     ],
     "validation": {
-      "date": "2026-12-22",
+      "date": "2026-12-25",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check via prefix-free reversible Latin encoding (50/74 exact words = 67.6%, 335/380 exact pairs = 88.2%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 4.49 / 8.47 / 8.39, 0/5000 exceedances)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (51/74 exact words = 68.9%, 336/380 exact pairs = 88.4%, 0.0% unmarked, reproduces), and docs/_check_reading.py after 220 DPI scan verification (25 Dec 2026)."
     },
     "credits": [
       {
@@ -176,15 +182,15 @@
     ],
     "gaps": [
       {
-        "item": "24 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet",
-        "blocker": "workable",
+        "item": "23 bracketed/unread word(s) affected by ink-confirmed wireless reception slips or dropped groups in single-witness Polish intercept sheet",
+        "blocker": "illegible",
         "detail": "Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 17-19 with no parallel NARA M316 or Moscow outgoing copy staged"
       }
     ],
-    "fraction_read": 0.6757,
+    "fraction_read": 0.6892,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 21-column Order 096: 50 of 74 cipher words exact (67.57%), 23 marked, 1 unread, 0 unmarked (335/380 scored pairs exact = 88.2%).",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md after 220 DPI scan verification (25 Dec 2026): 51 of 74 cipher words exact (68.92%), 22 marked, 1 unread, 0 unmarked (336/380 scored pairs exact = 88.4%).",
     "key_file": [
       "key.tsv",
       "key.json"
@@ -201,10 +207,16 @@
         "translation": "translation.md",
         "language": "ru",
         "state": "read in part",
-    "reading_review": {"grade": "B", "by": "PR review of #3095 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected text on Langer's mission and the list of specialists. 50 of 74 words exact, the rest repaired in brackets."},
-        "read_share": 0.675676,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3095 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-25",
+          "note": "Connected text on Langer's mission and the list of specialists. 51 of 74 words exact, the rest repaired in brackets."
+        },
+        "read_share": 0.689189,
         "cipher_words": 74,
-        "holes": 24,
+        "holes": 23,
         "summary": "Relayed by Viktor Kopp (Radiogram Nr 270; internal Nr 192 signed by Soviet technical-immigration representative Nikolai Mikhailovich Fedorovsky) to People's Commissar of Labour Vasily Vladimirovich Schmidt: reports that Germany's Reichsauswanderungsamt proposes sending an unofficial representative named Langer to Moscow to inspect living conditions of German immigrant workers and potentially promote German recognition of the RSFSR, and lists 20 German technical specialists departing on 23 April with their families (63 persons total)."
       }
     ]

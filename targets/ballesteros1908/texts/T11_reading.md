@@ -1,0 +1,1 @@
+Enterado superior orden telegráfica, mañana mandaré fuerza para Casas Grandes. Arreglado con Jefe de línea Sierra Madre pase telegrama y tren listo cuando sea necesario. Hónrome comunicarlo a usted para su superior conocimiento.

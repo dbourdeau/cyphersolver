@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
  "target": "ors1964",
- "title": "Persian cipher scroll no. 2, Topkapı Palace archive (Örs, Belleten 28/109, 1964, plate 2)",
+ "title": "The Persian cipher scroll of the Topkapı Palace: praise and prayer for a sultan (Örs, Belleten 28/109, 1964, plate 2)",
  "documents": [
   {
    "id": "scroll2",
    "shelfmark": "Topkapı Palace archive, shelfmark not printed (presumably BOA TS.MA.e); Örs, Belleten 28/109 (1964) pp. 85-87, plate 2",
-   "date": "unknown",
+   "date": "undated; the month Dhu'l-Qa'da only",
    "year": "unknown",
    "country": "Ottoman Empire",
    "route": "a subject -> the sultan",
@@ -14,22 +14,22 @@
    "cleartext_in_document": "none",
    "plaintext": {
     "location": [
-     "none"
+     "unrelated source"
     ],
-    "source": "Örs withheld the Persian reading; none published."
+    "source": "The couplet of lines 7-10 is in print: Mujir al-Din Baylaqani, ode 83 (Ganjoor). The rest has not been found."
    },
    "length": {
-    "tokens": 590,
-    "distinct": "unknown",
+    "tokens": 587,
+    "distinct": 27,
     "unit": "symbols",
-    "measured": false,
-    "file": "NOTES.md"
+    "measured": true,
+    "file": "transcription.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "DergiPark article-file/2798268, page image of plate 2 (one halftone scan)",
+    "source": "DergiPark article-file 2798268, page image of plate 2, 1918 x 2817 px",
     "image_quality": "poor",
-    "notes": "574 body signs and 16 header signs counted from the sign-by-sign codes in NOTES.md (not a separate file). A blind second transcription was made by a separate agent from the sign table and crops."
+    "notes": "13 traces of signs besides. A blind copy of lines 1-40 by two other model readers, one for each half, agrees in 555 of 574 signs. No person has checked it."
    },
    "read": "read in part"
   }
@@ -38,11 +38,11 @@
   "types": [
    "monoalphabetic"
   ],
-  "summary": "Simple substitution of 27 invented signs for the Arabic letters, written right to left, as in Örs's printed key (no ذ, no signs for پ چ ژ گ; a dot after ک marks گ).",
+  "summary": "One sign for one letter, 27 signs, written right to left, with Örs's printed key; no sign for p, ch, g (written b, j, k).",
   "symbol_kind": "symbols",
   "distinct_symbols": 27,
   "diacritics": {
-   "used": "unknown"
+   "used": true
   },
   "homophones": {
    "used": false
@@ -54,16 +54,16 @@
    "present": "unknown"
   },
   "key_order": "alphabetical",
-  "word_division": "none",
+  "word_division": "partial",
   "sibling_key": "scroll no. 1 (Turkish), same key, reading printed by Örs",
-  "notes": "The hand reduces several key drawings: the bold 8 is ن/ل, the 3-with-a-bar is ن/ل, the curly sign is ز."
+  "notes": "Small dots at the foot of the line join the letters that are joined in ordinary writing, and so give the word divisions. Three dots mark pauses."
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "Örs 1964 printed the key and the Turkish reading only; Bingöl 2022 and Vakanüvis cite him; no Persian reading found.",
-   "found": "not found",
-   "used": false
+   "exists": "partial",
+   "where": "Örs 1964 printed the key and the Turkish scroll, says that he read the Persian one, and left its text to the reader. Two studies of 2022 cite him; Bingöl 2025 not seen.",
+   "found": "before attempt",
+   "used": true
   },
   "inputs": [
    "images",
@@ -71,19 +71,19 @@
    "sibling key"
   ],
   "attack": "published key",
-  "human_role": "Project-level: posed the task and asked for further rounds; no target-specific intervention recorded.",
+  "human_role": "Daniel Bourdeau asked for the scroll to be read and for this write-up; did not work on the signs. No reader of Persian has checked the reading.",
   "tools": [
-   "HOG+SVM sign classifier",
-   "word-constrained lattice decoder (Persian, Arabic and mixed n-gram models)",
-   "corpus window search (Ganjoor prose and verse, Qur'an, Arabic prose)",
-   "FFT descreening"
+   "check.py",
+   "couplet.py",
+   "decode.py"
   ],
   "models": [
-   "claude-opus-5-5"
+   "claude-opus-5-5",
+   "claude-opus-5-6"
   ],
   "sessions": "unknown",
   "first_date": "2026-12-02",
-  "last_date": "2026-12-20"
+  "last_date": "2026-12-24"
  },
  "solution": [
   {
@@ -181,39 +181,68 @@
    "date": "2026-12-20",
    "what": "Web search for the text and for any published Persian reading; none found; 'Beyit' not found in the codes.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "All lines read by eye at 4 to 7 times with the printed key turned upright, without knowledge of the earlier passes. The foot dots give the word divisions; n and l are two signs.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Two model readers copied lines 1-40 from a shuffled chart without letters: 552 of 570 signs the same as in the first copy.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "395 of 587 signs in words of four letters or more with the printed key; 1,000 shuffled keys: 32 on average, 130 at best.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "The couplet of lines 7-10 found in print after the reading: Mujir al-Din Baylaqani, ode 83. 43 of 43 signs from ke on stand in it in the same order; the print has one letter more.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "not applicable",
   "method": "read with known key",
-  "method_basis": "Örs's printed key applied to a transcription made from the plate.",
+  "method_basis": "Örs printed the key with the scroll in 1964; it was applied to a new transcription of the plate.",
   "contribution": [
    "transcription"
   ],
-  "fraction_read": 0.64,
+  "fraction_read": 0.74,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
-  "fraction_read_source": "NOTES.md sign counts: 365 of 574 body signs in words read as sense (291 by eye, 74 suggested)",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md, counted by decode.py: 115 of 156 words without a lost, changed or doubtful letter",
   "verification": [
    "key confirms",
    "historical consistency"
   ],
   "gaps": [
    {
+    "item": "The torn right edge: 13 traces and the letters lost at the start of most lines",
     "blocker": "illegible",
-    "item": "Header box (16 signs)",
-    "detail": "ink blot over the right end; no word"
+    "detail": "The paper is gone or faded on the only plate; no other image is online."
    },
    {
+    "item": "The title before \"of the world and the faith\" (line 11), which could name the sultan",
     "blocker": "illegible",
-    "item": "Lines 7, 8, 28, 32 and the unread spans of other lines (37% of the body)",
-    "detail": "signs fused or ambiguous in the single halftone plate"
-   },
-   {
-    "blocker": "workable",
-    "item": "Recurrent doubtful signs (P with a bar, closed h/b, ♈)",
-    "detail": "side-by-side sheet against the key"
+    "detail": "Lost with the edge."
    }
   ],
   "credits": [
@@ -222,6 +251,33 @@
     "role": "key or decipherment used",
     "note": "Printed the key of both scrolls and the Turkish reading, Belleten 28/109 (1964) 85-87.",
     "published": true
+   }
+  ],
+  "provenance": "project",
+  "first_break": false,
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "scroll2",
+    "label": "The Persian scroll",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "fa",
+    "read_share": 0.737,
+    "cipher_words": 156,
+    "holes": 41,
+    "summary": "A petition of praise and prayer to an Ottoman sultan, who is not named in what is left. It quotes a couplet by the 12th-century poet Mujir al-Din Baylaqani, asks for the honour of kissing the dust of the presence, and wishes for mercy until the end of the world.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (Opus 5.6), the model that made the reading",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-25",
+     "note": "Self-review by the model that made the reading, not a second reader's. B. Dudout (PR #3739, 26 Dec 2026) recorded no review, because theirs was also a model's check; one by a person who reads the language is still needed. Lowered from A to B on 25 Dec 2026 after B. Dudout's model review of PR #3739: text and translation agree, but about a quarter of the words are incomplete and no reader of Persian has checked them."
+    }
    }
   ]
  }

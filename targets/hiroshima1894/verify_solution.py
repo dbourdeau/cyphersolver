@@ -8,19 +8,28 @@ Checks:
        - C06060728700 (ordinary, no ウナ): 29 body = 29 exact.
        - C06060726300 (urgent, ウナ +2): 90 body + 2 = 92 exact.
        - C06060726600 (urgent, ウナ +2): 112 body + 2 = 114 exact (0 net dropped units).
-  4. Statistical control test on the unambiguous core (86-sign and stricter 82-sign excluding デニフノスレ):
-     all 44 shifts + 1,000 random alphabets.
+  4. Independent blind Japanese scoring across all 22 Army tables (Tables 1-22), all 44 shifts,
+     and 1,000 random 44-sign alphabets using ONLY external Meiji Japanese telegram plaintexts
+     from other targets in this repository (excluding hiroshima1894 entirely; never using our
+     own reading/decryption):
+       - Base-kana 1-gram, 2-gram, and 3-gram log-likelihoods (add-k smoothed)
+       - Japanese dakuten validity (whether voiced marks land on valid k/s/t/h-row base kana)
   5. Wabun Morse edit-distance checks for the Δ=0 slips (セイ←ゼ, レイ←ゼ).
   6. Strict and emended read-bar word counts.
 """
+import collections
+import math
 import pathlib
 import random
+import re
 import unicodedata
 
 HERE = pathlib.Path(__file__).resolve().parent
+TARGETS_ROOT = HERE.parent
 
 PLAIN_IROHA = list("イロハニホヘトチリヌルヲワカヨタレソツネナラムウノクヤマケフコエテアサキユメミシヒモセス")
 SEQ4 = list("ヘホニハロイスセモヒシミメユキサアテエコフケマヤクノウムラナネツソレタヨカワヲルヌリチト")
+VALID_DAKUTEN_BASE = set("カキクケコサシスセソタチツテトハヒフヘホ")
 
 MORSE = {
     "イ": ".-", "ロ": ".-.-", "ハ": "-...", "ニ": "-.-.", "ホ": "-..",
@@ -34,6 +43,20 @@ MORSE = {
     "ヒ": "--..-", "モ": "-..-.", "セ": ".---.", "ス": "---.-", "ン": ".-.-.",
     "\u3099": "..", "\u309a": "..--.",
 }
+
+# Completely independent Meiji-era Japanese katakana telegram plaintexts in other repo targets
+# (1874-1900; strictly excluding targets/hiroshima1894/).
+INDEPENDENT_PLAIN_FILES = [
+    "kagoshima1879/dudout/decryption.txt",
+    "meiji1874/decryption.txt",
+    "meiji1874/decryption_2.txt",
+    "meiji1874/decryption_3.txt",
+    "motono1874/reading/DECRYPTION.txt",
+    "shiba1900/decryption.txt",
+    "nagasaki1874/reading/okuma127.literal.txt",
+    "nagasaki1874/reading/sanjo6_to_okuma.literal.txt",
+    "nagasaki1874/reading/sanjo_to_okubo.literal.txt",
+]
 
 
 def load_table3():
@@ -57,7 +80,8 @@ def grapheme_clusters(s):
     out = []
     for ch in s:
         if ch in ("\u3099", "\u309a"):
-            out[-1] += ch
+            if out:
+                out[-1] += ch
         else:
             out.append(ch)
     return out
@@ -109,26 +133,151 @@ def load_data_lines(filename):
     return lines
 
 
-def run_shift_control(label, pairs):
-    scores = []
+def normalize_to_44(base_char):
+    """Map historical/modern kana variants outside the 44-sign 1877 inventory to their 1877 equivalents."""
+    if base_char == "ン":
+        return "ム"
+    if base_char == "オ":
+        return "ヲ"
+    if base_char == "ヰ":
+        return "イ"
+    if base_char == "ヱ":
+        return "エ"
+    return base_char
+
+
+def build_independent_meiji_lm():
+    """Build an add-k smoothed 1/2/3-gram base-kana LM from OTHER Meiji Japanese targets in this repo."""
+    seqs = []
+    used_targets = set()
+    for rel in INDEPENDENT_PLAIN_FILES:
+        p = TARGETS_ROOT / rel
+        if not p.is_file():
+            continue
+        used_targets.add(rel.split("/")[0])
+        for line in p.read_text(encoding="utf-8", errors="ignore").splitlines():
+            if line.startswith(("#", "==")):
+                continue
+            for run in re.findall(r"[\u30A1-\u30F6\u3099\u309A\u309B\u309C]+", line):
+                seq = []
+                for g in grapheme_clusters(run):
+                    b = normalize_to_44(nfd(g)[0])
+                    if b in PLAIN_IROHA:
+                        seq.append(b)
+                if len(seq) >= 4:
+                    seqs.append(seq)
+
+    ito_dir = TARGETS_ROOT / "ito1894"
+    if ito_dir.is_dir():
+        for p in sorted(ito_dir.glob("*/decryption.tsv")):
+            used_targets.add("ito1894")
+            buf = []
+            for line in p.read_text(encoding="utf-8", errors="ignore").splitlines()[1:]:
+                parts = line.split("\t")
+                if len(parts) >= 3:
+                    for g in grapheme_clusters(parts[2]):
+                        b = normalize_to_44(nfd(g)[0])
+                        if b in PLAIN_IROHA:
+                            buf.append(b)
+            if buf:
+                seqs.append(buf)
+
+    assert seqs, "Independent Meiji Japanese corpus not found under targets/"
+    c1, c2, c3 = collections.Counter(), collections.Counter(), collections.Counter()
+    for seq in seqs:
+        for i, ch in enumerate(seq):
+            c1[ch] += 1
+            if i + 1 < len(seq):
+                c2[(ch, seq[i + 1])] += 1
+            if i + 2 < len(seq):
+                c3[(ch, seq[i + 1], seq[i + 2])] += 1
+    return sorted(used_targets), len(seqs), c1, c2, c3
+
+
+def score_decoded_japanese(dec_clusters, c1, c2, c3):
+    """Score a raw decoded kana sequence blindly (no reference to our reading)."""
+    bases = [nfd(g)[0] for g in dec_clusters]
+    n1 = sum(c1.values())
+    v = len(PLAIN_IROHA)
+    ll1 = sum(math.log((c1[b] + 0.5) / (n1 + 0.5 * v)) for b in bases) / len(bases)
+    ll2 = sum(
+        math.log((c2[(bases[i], bases[i + 1])] + 0.25) / (c1[bases[i]] + 0.25 * v))
+        for i in range(len(bases) - 1)
+    ) / (len(bases) - 1)
+    ll3 = sum(
+        math.log((c3[(bases[i], bases[i + 1], bases[i + 2])] + 0.1) / (c2[(bases[i], bases[i + 1])] + 0.1 * v))
+        for i in range(len(bases) - 2)
+    ) / (len(bases) - 2)
+    dak = [nfd(g) for g in dec_clusters if len(nfd(g)) > 1]
+    dak_ok = sum(1 for d in dak if d[0] in VALID_DAKUTEN_BASE)
+    return ll1, ll2, ll3, dak_ok, len(dak)
+
+
+def zscore(val, vals):
+    mu = sum(vals) / len(vals)
+    sd = math.sqrt(sum((x - mu) ** 2 for x in vals) / len(vals))
+    return (val - mu) / sd if sd > 0 else 0.0
+
+
+def run_blind_japanese_22table_test(cipher_clusters):
+    used_targets, n_seqs, c1, c2, c3 = build_independent_meiji_lm()
+    total_toks = sum(c1.values())
+    print(f"[OK] Independent Meiji katakana LM ({', '.join(used_targets)}; hiroshima1894 excluded): "
+          f"{n_seqs} runs, {total_toks} base-kana tokens, {len(c2)} bigrams, {len(c3)} trigrams.")
+
+    # Score all 22 official Army tables (Table n -> shift = (8 - 2n) mod 44)
+    table_rows = []
+    for tbl in range(1, 23):
+        shift = (8 - 2 * tbl) % 44
+        dec_map = {SEQ4[(i + shift) % 44]: PLAIN_IROHA[i] for i in range(44)}
+        dec_cl = [nfc(dec_map[nfd(g)[0]] + nfd(g)[1:]) for g in cipher_clusters]
+        ll1, ll2, ll3, dok, dtot = score_decoded_japanese(dec_cl, c1, c2, c3)
+        table_rows.append((tbl, shift, ll1, ll2, ll3, dok, dtot, "".join(dec_cl[:18])))
+
+    for idx, name in [(2, "1-gram"), (3, "2-gram"), (4, "3-gram")]:
+        vals = [r[idx] for r in table_rows]
+        ranked = sorted(table_rows, key=lambda r: r[idx], reverse=True)
+        top1, top2 = ranked[0], ranked[1]
+        z = zscore(top1[idx], vals)
+        assert top1[0] == 3, f"Expected Table 3 to rank #1 on blind {name}, got Table {top1[0]}"
+        print(f"[OK] Blind 22-table {name}: #1 = Table {top1[0]:2d} ({top1[idx]:.4f}, z={z:+.2f}), "
+              f"#2 = Table {top2[0]:2d} ({top2[idx]:.4f}), margin={top1[idx] - top2[idx]:+.4f}")
+
+    # Dakuten validity across all 22 tables
+    dak_perfect = [r[0] for r in table_rows if r[5] == r[6]]
+    assert dak_perfect == [3], f"Expected only Table 3 to achieve 9/9 valid dakuten, got {dak_perfect}"
+    print("[OK] Blind 22-table dakuten validity: Table 3 is the ONLY table with 9/9 (100%) valid Japanese dakuten "
+          "(next best: Table 4 at 8/9).")
+
+    # Additional control: all 44 shifts + 1,000 random 44-sign alphabets on blind 2-gram LL
+    shift44_scores = []
     for shift in range(44):
-        enc_s = {PLAIN_IROHA[i]: SEQ4[(i + shift) % 44] for i in range(44)}
-        hits = sum(1 for c, p in pairs if enc_s[nfd(p)[0]] == nfd(c)[0] and nfd(p)[1:] == nfd(c)[1:])
-        scores.append((hits, shift))
-    scores.sort(reverse=True)
+        dec_map = {SEQ4[(i + shift) % 44]: PLAIN_IROHA[i] for i in range(44)}
+        dec_cl = [nfc(dec_map[nfd(g)[0]] + nfd(g)[1:]) for g in cipher_clusters]
+        _, ll2, _, _, _ = score_decoded_japanese(dec_cl, c1, c2, c3)
+        shift44_scores.append((ll2, shift))
+    shift44_scores.sort(reverse=True)
+    assert shift44_scores[0][1] == 2, f"Expected shift=+2 (Table 3) #1 of 44 shifts, got {shift44_scores[0]}"
+
     rng = random.Random(18940606)
-    max_rand = 0
+    rand_ll2 = []
     for _ in range(1000):
         perm = PLAIN_IROHA[:]
         rng.shuffle(perm)
-        enc_r = dict(zip(PLAIN_IROHA, perm))
-        hits = sum(1 for c, p in pairs if enc_r[nfd(p)[0]] == nfd(c)[0])
-        if hits > max_rand:
-            max_rand = hits
-    n = len(pairs)
-    print(f"[OK] {label} ({n} signs): Table 3 = {scores[0][0]}/{n} ({100*scores[0][0]/n:.2f}%); "
-          f"next shift = {scores[1][0]}/{n} (shift={scores[1][1]}); "
-          f"max 1,000 random = {max_rand}/{n} ({100*max_rand/n:.2f}%).")
+        dec_r = dict(zip(PLAIN_IROHA, perm))
+        dec_cl = [nfc(dec_r[nfd(g)[0]] + nfd(g)[1:]) for g in cipher_clusters]
+        _, ll2, _, _, _ = score_decoded_japanese(dec_cl, c1, c2, c3)
+        rand_ll2.append(ll2)
+    max_rand_ll2 = max(rand_ll2)
+    assert shift44_scores[0][0] > max_rand_ll2
+    print(f"[OK] Blind 2-gram control (44 shifts + 1,000 random): Table 3 (shift=+2) = {shift44_scores[0][0]:.4f} "
+          f"vs next of 44 shifts = {shift44_scores[1][0]:.4f} (shift={shift44_scores[1][1]}) "
+          f"and max of 1,000 random = {max_rand_ll2:.4f}.")
+
+    print("\nBlind Japanese scores for all 22 Army tables (sorted by 2-gram LL):")
+    print(f"{'Tbl':>3} {'Sh':>2} {'1-gram':>8} {'2-gram':>8} {'3-gram':>8} {'Dakuten':>7}  Preview")
+    for r in sorted(table_rows, key=lambda x: x[3], reverse=True):
+        print(f"{r[0]:3d} {r[1]:2d} {r[2]:8.4f} {r[3]:8.4f} {r[4]:8.4f} {r[5]:3d}/{r[6]:<3d}  {r[7]}")
 
 
 def main():
@@ -174,21 +323,8 @@ def main():
     print("[OK] Telegraph counts: C06060728700 = 29 (no ウナ); C06060726300 = 90+2(ウナ)=92; "
           "C06060726600 = 112+2(ウナ)=114 (0 net dropped units).")
 
-    # Statistical controls: 82-sign strict core (excluding entire デニフノスレ) and 86-sign core
-    pairs_82 = (
-        list(zip(p1_c[:20], grapheme_clusters("シナゴノツウベムシ\u3099ヤクカムヲリヨダムニフ")))
-        + list(zip(p1_c[21:26], grapheme_clusters("クシヤリテ")))
-        + list(zip(p1_c[28:], grapheme_clusters("ムリナルベシトノシダムチヨウノカムガエナリコノコトニツイテカムガエア")))
-        + list(zip(p2_c[:4], grapheme_clusters("ルヤツウ")))
-        + list(zip(p2_c[6:8], grapheme_clusters("ムハ")))
-        + list(zip(p2_c[14:], grapheme_clusters("レムタイノチウタイチヨウチウニアリ")))
-    )
-    assert len(pairs_82) == 82
-    run_shift_control("Strict core (excl. デニフノスレ)", pairs_82)
-
-    pairs_86 = pairs_82 + list(zip(p2_c[8:10], grapheme_clusters("ダイ"))) + list(zip(p2_c[11:13], grapheme_clusters("ウホ")))
-    assert len(pairs_86) == 86
-    run_shift_control("Extended core", pairs_86)
+    # Independent blind Japanese scoring across all 22 tables (+ 44 shifts + 1,000 random)
+    run_blind_japanese_22table_test(p1_c + p2_c)
 
     # Morse distance for the Δ=0 slips
     for label, orig, recv in [

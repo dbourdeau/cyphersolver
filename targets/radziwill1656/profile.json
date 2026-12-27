@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "radziwill1656",
- "title": "Bogusław Radziwiłł, two ciphered German postscripts to the commandant at Słuck, Tykocin 13 Mar 1656 and Labiau 3 Dec 1656 (AGAD AR dz. IV 46; catalogue 1594): a simple substitution on two-digit odd numbers, key rebuilt from the ciphertext by SeldomPhooey",
+ "title": "Bogusław Radziwiłł, ciphered German postscripts and letters to the commandant at Słuck, 1656-1657 (AGAD AR dz. IV 46 and 47; catalogue 1594): a simple substitution on two-digit odd numbers, key rebuilt from the ciphertext by SeldomPhooey",
  "documents": [
   {
    "id": "A",
@@ -64,6 +64,325 @@
     "image_quality": "fair",
     "notes": "102 runs, 598 groups (measured with --drop-first; the tool's distinct count of 43 takes doubt-marked forms apart; 22 distinct values by decode.py). 8 groups changed in 7 runs after his image checks, guided by the expected word; by his account this transcription was made knowing the table. 32 groups still written NN? and 7 unreadable in his table. Integration, 24 Nov 2026: about 33 runs compared on scans 39 and 40 in Chrome, all as he has them; in B029 the sixth pair looks like 45 where he has 25 (left as transcribed)."
    }
+  },
+  {
+   "id": "47-35",
+   "read": "read in part",
+   "shelfmark": "AGAD (Warsaw), Archiwum Warszawskie Radziwiłłów (zesp. 354), dz. IV, 1/354/0/4/47, scan 35 (old f. 33); szukajwarchiwach unit 17873461",
+   "date": "4 Feb 1657",
+   "year": 1657,
+   "country": "Poland-Lithuania",
+   "route": "Bogusław Radziwiłł -> Major Jan Gross at Słuck (not named on the leaf)",
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaves is reported (issue #3846)."
+   },
+   "length": {
+    "tokens": 704,
+    "unit": "symbols",
+    "measured": false,
+    "file": "transcription_gross.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Claude (Anthropic) agents for Andrew Sabo (issue #3846, 25 Dec 2026), from the archive viewer",
+    "image_quality": "poor",
+    "notes": "Transcribed twice; the readers knew the key table. The scans were not opened in the review."
+   }
+  },
+  {
+   "id": "47-46",
+   "read": "read in part",
+   "shelfmark": "AGAD (Warsaw), Archiwum Warszawskie Radziwiłłów (zesp. 354), dz. IV, 1/354/0/4/47, scans 46-48 (old ff. 44-46), cover scan 49; object 14; szukajwarchiwach unit 17873461",
+   "date": "29 May 1657",
+   "year": 1657,
+   "country": "Poland-Lithuania",
+   "route": "Bogusław Radziwiłł -> Major Jan Gross at Słuck",
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaves is reported (issue #3846)."
+   },
+   "length": {
+    "tokens": 965,
+    "unit": "symbols",
+    "measured": false,
+    "file": "transcription_gross.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Claude (Anthropic) agents for Andrew Sabo (issue #3846, 25 Dec 2026), from the archive viewer",
+    "image_quality": "fair",
+    "notes": "Transcribed twice; the readers knew the key table. The scans were not opened in the review."
+   }
+  },
+  {
+   "id": "47-53",
+   "read": "read in part",
+   "shelfmark": "AGAD (Warsaw), Archiwum Warszawskie Radziwiłłów (zesp. 354), dz. IV, 1/354/0/4/47, scans 53-55 (old ff. 51-53), cover scan 56; object 16; szukajwarchiwach unit 17873461",
+   "date": "28 June 1657",
+   "year": 1657,
+   "country": "Poland-Lithuania",
+   "route": "Bogusław Radziwiłł -> Major Jan Gross at Słuck",
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaves is reported (issue #3846)."
+   },
+   "length": {
+    "tokens": 358,
+    "unit": "symbols",
+    "measured": false,
+    "file": "transcription_gross.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Claude (Anthropic) agents for Andrew Sabo (issue #3846, 25 Dec 2026), from the archive viewer",
+    "image_quality": "fair",
+    "notes": "Transcribed twice; the readers knew the key table. The scans were not opened in the review."
+   }
+  },
+  {
+   "id": "46-29",
+   "read": "read",
+   "shelfmark": "AGAD (Warsaw), Archiwum Warszawskie Radziwiłłów (zesp. 354), dz. IV, 1/354/0/4/46, scan 29, cover scan 30; szukajwarchiwach unit 17873460",
+   "date": "1 Feb 1656",
+   "year": 1656,
+   "country": "Poland-Lithuania",
+   "route": "Bogusław Radziwiłł -> Lieutenant-Colonel Wallax at Słuck",
+   "language": "German",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaves is reported (issue #3846)."
+   },
+   "length": {
+    "tokens": 18,
+    "unit": "symbols",
+    "measured": false,
+    "file": "transcription_gross.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Claude (Anthropic) agents for Andrew Sabo (issue #3846, 25 Dec 2026), from the archive viewer",
+    "image_quality": "fair",
+    "notes": "One reader. The scans were not opened in the review."
+   }
+  },
+  {
+   "id": "46-45",
+   "read": "read in part",
+   "shelfmark": "AGAD (Warsaw), Archiwum Warszawskie Radziwiłłów (zesp. 354), dz. IV, 1/354/0/4/46, scans 45-46; object 17; szukajwarchiwach unit 17873460",
+   "date": "17 Apr 1656",
+   "year": 1656,
+   "country": "Poland-Lithuania",
+   "route": "Bogusław Radziwiłł -> Major Jan Gross at Słuck",
+   "language": "German",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaves is reported (issue #3846)."
+   },
+   "length": {
+    "tokens": 44,
+    "unit": "symbols",
+    "measured": false,
+    "file": "transcription_gross.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Claude (Anthropic) agents for Andrew Sabo (issue #3846, 25 Dec 2026), from the archive viewer",
+    "image_quality": "fair",
+    "notes": "One reader. The scans were not opened in the review."
+   }
+  },
+  {
+   "id": "46-59",
+   "read": "read",
+   "shelfmark": "AGAD (Warsaw), Archiwum Warszawskie Radziwiłłów (zesp. 354), dz. IV, 1/354/0/4/46, scan 59; object 20; szukajwarchiwach unit 17873460",
+   "date": "27 June 1656",
+   "year": 1656,
+   "country": "Poland-Lithuania",
+   "route": "Bogusław Radziwiłł -> Major Jan Gross at Słuck",
+   "language": "German",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaves is reported (issue #3846)."
+   },
+   "length": {
+    "tokens": 6,
+    "unit": "symbols",
+    "measured": false,
+    "file": "transcription_gross.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Claude (Anthropic) agents for Andrew Sabo (issue #3846, 25 Dec 2026), from the archive viewer",
+    "image_quality": "fair",
+    "notes": "One reader. The scans were not opened in the review."
+   }
+  },
+  {
+   "id": "47-24",
+   "read": "read in part",
+   "shelfmark": "AGAD (Warsaw), Archiwum Warszawskie Radziwiłłów (zesp. 354), dz. IV, 1/354/0/4/47, scans 24 and 26; object 6; szukajwarchiwach unit 17873461",
+   "date": "2 Dec 1656",
+   "year": 1656,
+   "country": "Poland-Lithuania",
+   "route": "Bogusław Radziwiłł -> Major Jan Gross at Słuck",
+   "language": "German",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaves is reported (issue #3846)."
+   },
+   "length": {
+    "tokens": 88,
+    "unit": "symbols",
+    "measured": false,
+    "file": "transcription_gross.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Claude (Anthropic) agents for Andrew Sabo (issue #3846, 25 Dec 2026), from the archive viewer",
+    "image_quality": "fair",
+    "notes": "One reader. The scans were not opened in the review."
+   }
+  },
+  {
+   "id": "47-36",
+   "read": "read",
+   "shelfmark": "AGAD (Warsaw), Archiwum Warszawskie Radziwiłłów (zesp. 354), dz. IV, 1/354/0/4/47, scan 36 (old f. 34); object 9; szukajwarchiwach unit 17873461",
+   "date": "10 Feb 1657",
+   "year": 1657,
+   "country": "Poland-Lithuania",
+   "route": "Bogusław Radziwiłł -> Major Jan Gross at Słuck",
+   "language": "German",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaves is reported (issue #3846)."
+   },
+   "length": {
+    "tokens": 138,
+    "unit": "symbols",
+    "measured": false,
+    "file": "transcription_gross.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Claude (Anthropic) agents for Andrew Sabo (issue #3846, 25 Dec 2026), from the archive viewer",
+    "image_quality": "fair",
+    "notes": "Transcribed by one reader; a second reading of scans 36 and 58 left two groups on each unresolved. The scans were not opened in the review."
+   }
+  },
+  {
+   "id": "47-57",
+   "read": "read",
+   "shelfmark": "AGAD (Warsaw), Archiwum Warszawskie Radziwiłłów (zesp. 354), dz. IV, 1/354/0/4/47, scans 57-58; object 17; szukajwarchiwach unit 17873461",
+   "date": "1[3] July 1657",
+   "year": 1657,
+   "country": "Poland-Lithuania",
+   "route": "Bogusław Radziwiłł -> Major Jan Gross at Słuck",
+   "language": "German",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaves is reported (issue #3846)."
+   },
+   "length": {
+    "tokens": 153,
+    "unit": "symbols",
+    "measured": false,
+    "file": "transcription_gross.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Claude (Anthropic) agents for Andrew Sabo (issue #3846, 25 Dec 2026), from the archive viewer",
+    "image_quality": "fair",
+    "notes": "Transcribed by one reader; a second reading of scans 36 and 58 left two groups on each unresolved. The scans were not opened in the review."
+   }
+  },
+  {
+   "id": "47-85",
+   "read": "read in part",
+   "shelfmark": "AGAD (Warsaw), Archiwum Warszawskie Radziwiłłów (zesp. 354), dz. IV, 1/354/0/4/47, scans 85-86, cover scan 88; object 24; szukajwarchiwach unit 17873461",
+   "date": "1 Aug 1657",
+   "year": 1657,
+   "country": "Poland-Lithuania",
+   "route": "Bogusław Radziwiłł -> Major Jan Gross at Słuck",
+   "language": "German",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaves is reported (issue #3846)."
+   },
+   "length": {
+    "tokens": 69,
+    "unit": "symbols",
+    "measured": false,
+    "file": "transcription_gross.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Claude (Anthropic) agents for Andrew Sabo (issue #3846, 25 Dec 2026), from the archive viewer",
+    "image_quality": "fair",
+    "notes": "One reader. The scans were not opened in the review."
+   }
+  },
+  {
+   "id": "47-91",
+   "read": "read in part",
+   "shelfmark": "AGAD (Warsaw), Archiwum Warszawskie Radziwiłłów (zesp. 354), dz. IV, 1/354/0/4/47, scan 91; object 25; szukajwarchiwach unit 17873461",
+   "date": "12 Aug 1657",
+   "year": 1657,
+   "country": "Poland-Lithuania",
+   "route": "Bogusław Radziwiłł -> Major Jan Gross at Słuck",
+   "language": "German",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaves is reported (issue #3846)."
+   },
+   "length": {
+    "tokens": 69,
+    "unit": "symbols",
+    "measured": false,
+    "file": "transcription_gross.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Claude (Anthropic) agents for Andrew Sabo (issue #3846, 25 Dec 2026), from the archive viewer",
+    "image_quality": "fair",
+    "notes": "One reader. The scans were not opened in the review."
+   }
   }
  ],
  "system": {
@@ -93,7 +412,7 @@
   "key_order": "alphabetical",
   "word_division": "partial",
   "doubled_letters": "overline over the group, or the group written twice",
-  "sibling_key": "By the contributor's record the same table reads seven further letters to Major Gross in units 46-47 (Feb 1656 to Aug 1657); no readings offered; not opened here.",
+  "sibling_key": "The same table reads eleven further letters and notes in units 46 and 47 (Feb 1656 to Aug 1657), issue #3846.",
   "notes": "24 places in the table (11 to 57, odd); 22 occur. 19 carry no mark in the contributor's table (frozen test), 29, 39 and 53 are proposed (k, p, x), 41 and 55 do not occur. The cipher runs are words or parts of words set among clear words."
  },
  "conditions": {
@@ -108,7 +427,7 @@
    "cleartext context"
   ],
   "attack": "ciphertext-only",
-  "human_role": "SeldomPhooey submitted the work (issue #784). By his statement Claude-family AI agents did the transcription, the key recovery and its test, the decoding, the image checks, the word division, the reading, the translation and the literature checks; no human cryptographer or historian and no other model checked it. The maintainers' AI agent re-decoded it (19 Nov 2026) and counted, validated and compared it with the scans (24 Nov 2026).",
+  "human_role": "SeldomPhooey submitted the work (issue #784). By his statement Claude-family AI agents did the transcription, the key recovery and its test, the decoding, the image checks, the word division, the reading, the translation and the literature checks; no human cryptographer or historian and no other model checked it. The maintainers' AI agent re-decoded it (19 Nov 2026) and counted, validated and compared it with the scans (24 Nov 2026). Andrew Sabo submitted the eleven further letters (issue #3846), worked by Claude (Anthropic) agents.",
   "tools": [
    "Python scripts for the key test and the decoding (the contributor's; not sent)",
    "extract.py, decode.py, count_reading.py (integration)",
@@ -120,7 +439,7 @@
    "Claude Fable 5.2 (integration, 24 Nov 2026)"
   ],
   "first_date": "2026-11-17",
-  "last_date": "2026-11-24"
+  "last_date": "2026-12-25"
  },
  "solution": [
   {
@@ -217,9 +536,63 @@
    "what": "Integration: both postscripts read as sentences against his English by an AI agent for the maintainers (reading_review). Both build sentences in their main lines; the money passage of A and the middle of B do not. No person has read the text.",
    "result": "partial"
   },
-  {"date": "2026-11-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1256 tokens, 22 types, de-1640s order 4: reading -2.275 per letter; random keys -6.835 (z 6.2); key annealed onto shuffled ciphertext best -4.17 (mean -4.281, z 23.7); annealer on the real text -2.275. Verdict: pass.", "result": "worked"}
+  {
+   "date": "2026-11-24",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 1256 tokens, 22 types, de-1640s order 4: reading -2.275 per letter; random keys -6.835 (z 6.2); key annealed onto shuffled ciphertext best -4.17 (mean -4.281, z 23.7); annealer on the real text -2.275. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Andrew Sabo (issue #3846): SeldomPhooey's table, unchanged, applied to eleven further letters and notes in units 46 and 47. 440 cipher words: 382 exactly as the key gives them, 44 restored by at most two pair changes or from a doubtful digit, 14 open. 29 = k stands in 44 words, 39 = p in 20 and 55 = y in 11; 41 and 53 do not occur. The readers knew the table, so this supports the values but is not a blind test.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Review of issue #3846: the script rerun, all counts reproduced and no check failed; the German read as sentences against the English. The scans were not opened.",
+   "result": "worked"
+  }
  ],
- "outcome": {"validation": {"date": "2026-11-24", "model": "de-1640s", "file": "validation.tsv", "tokens": 1256, "types": 22, "tokens_per_type": 57.09, "score": -2.275, "nulls": {"random keys": {"n": 200, "mean": -6.835, "sd": 0.732, "max": -5.099, "z": 6.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.281, "sd": 0.085, "max": -4.17, "z": 23.7, "p": 0.1429}}, "power": -2.275, "verdict": "pass", "notes": "claimed per-occurrence score -2.275; polyphony 0.0; 229 unread tokens left out; annealer on the real text from random keys reached -2.275"}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-11-24",
+   "model": "de-1640s",
+   "file": "validation.tsv",
+   "tokens": 1256,
+   "types": 22,
+   "tokens_per_type": 57.09,
+   "score": -2.275,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.835,
+     "sd": 0.732,
+     "max": -5.099,
+     "z": 6.2,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.281,
+     "sd": 0.085,
+     "max": -4.17,
+     "z": 23.7,
+     "p": 0.1429
+    }
+   },
+   "power": -2.275,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.275; polyphony 0.0; 229 unread tokens left out; annealer on the real text from random keys reached -2.275"
+  },
   "class": "read in part",
   "key": "partial",
   "codes_open": {
@@ -228,15 +601,17 @@
    "tokens_open": 0
   },
   "method": "key recovered from ciphertext-only",
-  "method_basis": "By the contributor's account the table was built from the construction runs of postscript A alone, with no period key, decode or plaintext, frozen, and scored on 48 held-out runs; three of the 22 numbers that occur (29, 39, 53) have values proposed from context and the alphabetical order. His score is not recomputed here; the house validation of the table on both texts passes (24 Nov 2026).",
+  "method_basis": "By the contributor's account the table was built from the construction runs of postscript A alone, with no period key, decode or plaintext, frozen, and scored on 48 held-out runs; three of the 22 numbers that occur (29, 39, 53) have values proposed from context and the alphabetical order. His score is not recomputed here; the house validation of the table on both texts passes (24 Nov 2026). The eleven letters of issue #3846 were read with this table, unchanged.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.639,
+  "fraction_read": 0.795,
   "fraction_read_method": "measured",
-  "fraction_read_source": "count_reading.py on reading.md, 24 Nov 2026: 131 of the 205 cipher words of the two postscripts are sure (A 71 of 106, B 60 of 99). A hole is a word the contributor marks as not understood or uncertain, a word with a group 29, 39 or 53, a word with an unreadable group, or a word with one of the 18 groups his second pass left unresolved. By groups, the table gives a letter to 1,256 of 1,271.",
-  "verification": ["statistical test"],
+  "fraction_read_source": "513 of 645 cipher words in thirteen texts. Two postscripts: count_reading.py on reading.md, 24 Nov 2026: 131 of the 205 cipher words of the two postscripts are sure (A 71 of 106, B 60 of 99). A hole is a word the contributor marks as not understood or uncertain, a word with a group 29, 39 or 53, a word with an unreadable group, or a word with one of the 18 groups his second pass left unresolved. By groups, the table gives a letter to 1,256 of 1,271. Eleven further letters (issue #3846): decode_gross.py, 25 Dec 2026, 382 of 440 cipher words exactly as the key gives them; restored words are holes. In these letters 29 and 39 are counted as fixed values.",
+  "verification": [
+   "statistical test"
+  ],
   "provenance": "contributed",
   "credits": [
    {
@@ -259,6 +634,20 @@
     "note": "found the second postscript (Labiau, 3 Dec 1656, scans 39-40) in the same unit and key; proposed Major Jan Gross as the addressee (an inference)",
     "date": "2026-11-18",
     "source": "issue #784 (dbourdeau/cyphersolver)"
+   },
+   {
+    "who": "sabo",
+    "role": "solution",
+    "note": "matched SeldomPhooey's key to eleven further letters and notes of 1656-1657; reading and translation, with Claude (Anthropic) agents; the key is SeldomPhooey's",
+    "date": "2026-12-25",
+    "source": "issue #3846 (dbourdeau/cyphersolver)"
+   },
+   {
+    "who": "sabo",
+    "role": "transcription",
+    "note": "cipher runs of the eleven letters (AGAD 354, units 46 and 47), three of them transcribed twice",
+    "date": "2026-12-25",
+    "source": "issue #3846 (dbourdeau/cyphersolver)"
    }
   ],
   "texts": [
@@ -311,6 +700,281 @@
      "independent": false,
      "note": "Grade given by the reviewer, not by the author of the reading. Section B of reading.md read as sentences against his English: the postscript, the margin note and the sheet on scan 40. 39 of the 99 cipher words are holes and every sentence has some, but 12 are words whose only doubt is a proposed value and which read plainly (Herbacewski three times, Judicki, Correspondentz twice, Proben, Korn, stecke, keine, Krantz, expresser), so the accusation, the order of arrest in the castle, the listing of grain and victuals for the garrison and the close read as sentences. Lines 39.12 to 39.14 and 39.17 to 39.21, most of the margin note and the last line of scan 40 do not. B and not A for that and because the spelling is the raw output of the table. Sentence pointer (the word windows of docs/_check_reading.py, holes explicit): 18 of 26 clean (0.69) with the cipher holes alone, 10 of 26 (0.39) when every clear word he marks uncertain is a hole too. Three words he leaves unmarked do not stand as German words as decoded (lebensmit, icrigen, fuhsren). About 33 runs of scans 39 and 40 were compared with his transcription on the archive's images the same day; in run B029 the sixth pair looks like 45 where he has 25. The reader is an AI agent of the same model family as the contributor's tools, so not independent; no person has read the text."
     }
+   },
+   {
+    "doc": "47-35",
+    "label": "P.S., Labiau, 4 Feb 1657 (unit 47, scan 35)",
+    "transcription": "transcription_gross.txt",
+    "decryption": "decryption_gross.txt",
+    "reading": "reading_gross.md",
+    "translation": "reading_gross.md",
+    "reading_section": "## 47-35",
+    "cipher_markup": "**",
+    "language": "de",
+    "state": "read in part",
+    "read_share": 0.734,
+    "cipher_words": 124,
+    "holes": 33,
+    "summary": "Radziwiłł welcomes the help offered by Hetman Khmelnytsky for Słuck but would rather not need it. If the town is threatened before peace, the Major may take 10 or 12 Cossacks in as a safeguard, and at need 150 to 200, but must keep his own soldiers the stronger. About two and a half lines are washed out.",
+    "note": "decode_gross.py, rerun 25 Dec 2026: 124 cipher words, 91 exactly as the key gives them; restored words count as holes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3846 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "independent": false,
+     "note": "The policy and its conditions read as connected German, but 33 of 124 words are restored or lost and lines 14 to 16 are washed out."
+    }
+   },
+   {
+    "doc": "47-46",
+    "label": "Koenigsberg, 29 May 1657 (unit 47, scans 46-48)",
+    "transcription": "transcription_gross.txt",
+    "decryption": "decryption_gross.txt",
+    "reading": "reading_gross.md",
+    "translation": "reading_gross.md",
+    "reading_section": "## 47-46",
+    "cipher_markup": "**",
+    "language": "de",
+    "state": "read in part",
+    "read_share": 0.946,
+    "cipher_words": 167,
+    "holes": 9,
+    "summary": "Radziwiłł asks for news of Słuck, gives the news of the war (Sweden joined with Rákóczi, the Cossacks and the Wallachians; the Emperor dead), names a weekly post by Kiejdany, and orders the Major to stay friends with the Cossacks and the neighbours, guard the fortress and press on with the walls.",
+    "note": "decode_gross.py, rerun 25 Dec 2026: 167 cipher words, 158 exactly as the key gives them; restored words count as holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3846 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "independent": false,
+     "note": "Connected German from the opening to the close, with nine of 167 words restored or open; the news fits the spring of 1657. The clear text on scans 47-48 is copied only in part."
+    }
+   },
+   {
+    "doc": "47-53",
+    "label": "Koenigsberg, 28 June 1657 (unit 47, scans 53-54)",
+    "transcription": "transcription_gross.txt",
+    "decryption": "decryption_gross.txt",
+    "reading": "reading_gross.md",
+    "translation": "reading_gross.md",
+    "reading_section": "## 47-53",
+    "cipher_markup": "**",
+    "language": "de",
+    "state": "read in part",
+    "read_share": 0.933,
+    "cipher_words": 60,
+    "holes": 4,
+    "summary": "Orders to trust no one, to keep Sosnowski out of Słuck and to stay near the fortress. Radziwiłł complains that Horbacewski was let out of arrest without a written bond, and wants the Cossacks' friendship kept so that supplies are not cut off.",
+    "note": "decode_gross.py, rerun 25 Dec 2026: 60 cipher words, 56 exactly as the key gives them; restored words count as holes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3846 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "independent": false,
+     "note": "Connected German in long sentences; four of 60 words are restored, and the clear text before the cipher is not copied."
+    }
+   },
+   {
+    "doc": "46-29",
+    "label": "Koenigsberg, 1 Feb 1656, to Wallax (unit 46, scan 29)",
+    "transcription": "transcription_gross.txt",
+    "decryption": "decryption_gross.txt",
+    "reading": "reading_gross.md",
+    "translation": "reading_gross.md",
+    "reading_section": "## 46-29",
+    "cipher_markup": "**",
+    "language": "de",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 2,
+    "holes": 0,
+    "summary": "Two names in a clear letter to Lieutenant-Colonel Wallax: Pauscha, who died and left goods at Słuck, and Captain Rossoudowski, who deserted.",
+    "note": "decode_gross.py, rerun 25 Dec 2026: 2 cipher words, 2 exactly as the key gives them; restored words count as holes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3846 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "independent": false,
+     "note": "Two names only; the clear sentences around them read well."
+    }
+   },
+   {
+    "doc": "46-45",
+    "label": "Mielnik, 17 Apr 1656 (unit 46, scans 45-46)",
+    "transcription": "transcription_gross.txt",
+    "decryption": "decryption_gross.txt",
+    "reading": "reading_gross.md",
+    "translation": "reading_gross.md",
+    "reading_section": "## 46-45",
+    "cipher_markup": "**",
+    "language": "de",
+    "state": "read in part",
+    "read_share": 0.875,
+    "cipher_words": 8,
+    "holes": 1,
+    "summary": "A few cipher words in a clear letter: Sielec, Mir, Captain Robach, and an order not to let someone of a cousin's into Nieśwież.",
+    "note": "decode_gross.py, rerun 25 Dec 2026: 8 cipher words, 7 exactly as the key gives them; restored words count as holes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3846 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "independent": false,
+     "note": "Seven words set in clear sentences, one lost in the gutter; the sentences are copied only in part."
+    }
+   },
+   {
+    "doc": "46-59",
+    "label": "Marienburg, 27 June 1656 (unit 46, scan 59)",
+    "transcription": "transcription_gross.txt",
+    "decryption": "decryption_gross.txt",
+    "reading": "reading_gross.md",
+    "translation": "reading_gross.md",
+    "reading_section": "## 46-59",
+    "cipher_markup": "**",
+    "language": "de",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 1,
+    "holes": 0,
+    "summary": "One cipher word, Sielec, in a clear letter about money from Podlachia.",
+    "note": "decode_gross.py, rerun 25 Dec 2026: 1 cipher words, 1 exactly as the key gives them; restored words count as holes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3846 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "independent": false,
+     "note": "One place name; it fits the clear sentence and the letter of 17 April."
+    }
+   },
+   {
+    "doc": "47-24",
+    "label": "Labiau, 2 Dec 1656 (unit 47, scans 24 and 26)",
+    "transcription": "transcription_gross.txt",
+    "decryption": "decryption_gross.txt",
+    "reading": "reading_gross.md",
+    "translation": "reading_gross.md",
+    "reading_section": "## 47-24",
+    "cipher_markup": "**",
+    "language": "de",
+    "state": "read in part",
+    "read_share": 0.643,
+    "cipher_words": 14,
+    "holes": 5,
+    "summary": "Radziwiłł has written to Danzig for a pass now that the King of Poland has arrived, and protests that he was never an enemy of his country.",
+    "note": "decode_gross.py, rerun 25 Dec 2026: 14 cipher words, 9 exactly as the key gives them; restored words count as holes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3846 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "independent": false,
+     "note": "The sentences can be followed, but five of 14 words are restored or open."
+    }
+   },
+   {
+    "doc": "47-36",
+    "label": "10 Feb 1657 (unit 47, scan 36)",
+    "transcription": "transcription_gross.txt",
+    "decryption": "decryption_gross.txt",
+    "reading": "reading_gross.md",
+    "translation": "reading_gross.md",
+    "reading_section": "## 47-36",
+    "cipher_markup": "**",
+    "language": "de",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 19,
+    "holes": 0,
+    "summary": "The Major is to let Stefanowicz pass to the Ukraine with letters for Khmelnytsky, and to answer the Starost of Samogitia that he can do nothing without orders.",
+    "note": "decode_gross.py, rerun 25 Dec 2026: 19 cipher words, 19 exactly as the key gives them; restored words count as holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3846 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "independent": false,
+     "note": "Two full sentences of connected German; all 19 words are the key's own output."
+    }
+   },
+   {
+    "doc": "47-57",
+    "label": "P.S., Koenigsberg, 1[3] July 1657 (unit 47, scan 58)",
+    "transcription": "transcription_gross.txt",
+    "decryption": "decryption_gross.txt",
+    "reading": "reading_gross.md",
+    "translation": "reading_gross.md",
+    "reading_section": "## 47-57",
+    "cipher_markup": "**",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.955,
+    "cipher_words": 22,
+    "holes": 1,
+    "summary": "Horbacewski may return to Słuck if he binds himself in writing to plot nothing against the town and to seek no revenge for his arrest.",
+    "note": "decode_gross.py, rerun 25 Dec 2026: 22 cipher words, 21 exactly as the key gives them; restored words count as holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3846 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "independent": false,
+     "note": "One long, connected paragraph; 21 of 22 words are the key's own output and one is lost in a fold."
+    }
+   },
+   {
+    "doc": "47-85",
+    "label": "Koenigsberg, 1 Aug 1657 (unit 47, scans 85-86)",
+    "transcription": "transcription_gross.txt",
+    "decryption": "decryption_gross.txt",
+    "reading": "reading_gross.md",
+    "translation": "reading_gross.md",
+    "reading_section": "## 47-85",
+    "cipher_markup": "**",
+    "language": "de",
+    "state": "read in part",
+    "read_share": 0.7,
+    "cipher_words": 10,
+    "holes": 3,
+    "summary": "Grain has been brought into the magazine; Horbacewski has freed himself from arrest and must be watched.",
+    "note": "decode_gross.py, rerun 25 Dec 2026: 10 cipher words, 7 exactly as the key gives them; restored words count as holes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3846 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "independent": false,
+     "note": "Clear sentences with a few cipher words, three of ten restored."
+    }
+   },
+   {
+    "doc": "47-91",
+    "label": "Note with the letter of 12 Aug 1657 (unit 47, scan 91)",
+    "transcription": "transcription_gross.txt",
+    "decryption": "decryption_gross.txt",
+    "reading": "reading_gross.md",
+    "translation": "reading_gross.md",
+    "reading_section": "## 47-91",
+    "cipher_markup": "**",
+    "language": "de",
+    "state": "read in part",
+    "read_share": 0.846,
+    "cipher_words": 13,
+    "holes": 2,
+    "summary": "Three Cossacks are to be helped on their way home.",
+    "note": "decode_gross.py, rerun 25 Dec 2026: 13 cipher words, 11 exactly as the key gives them; restored words count as holes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3846 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "independent": false,
+     "note": "One short sentence, two of 13 words restored."
+    }
    }
   ],
   "key_file": "key.tsv",
@@ -321,9 +985,9 @@
     "detail": "Not re-read here against the scans, which open in Chrome since 24 Nov 2026; his own check of fourteen candidate readings changed seven places and left the rest."
    },
    {
-    "item": "the proposed values 29 = k, 39 = p and 53 = x, which alone keep 4 words of A and 12 of B from counting",
+    "item": "the counts of A and B still treat 29 = k, 39 = p and 53 = x as proposed (4 words of A, 12 of B)",
     "blocker": "not-attempted",
-    "detail": "No test of them is on record; the seven further letters to Gross in units 46-47 could serve as one."
+    "detail": "29 = k and 39 = p are supported by 44 and 20 words of the eleven letters of issue #3846; the readers knew the table. 53 = x does not occur there. The counts of A and B were not redone."
    },
    {
     "item": "19 digit groups unread or unresolved (his list of 18 and the ?? of run B003), in 8 words of A and 7 of B",
@@ -334,6 +998,16 @@
     "item": "prior-art reading not finished: Wasilewski 1979, AGAD Miscellanea t. 29, Przegląd Historyczny 1956",
     "blocker": "not-attempted",
     "detail": "No online copy was looked for on 24 Nov 2026."
+   },
+   {
+    "item": "P.S. of 4 Feb 1657 (47-35), end of line 14 to line 16, about two and a half lines",
+    "blocker": "illegible",
+    "detail": "Washed out on the film; the words lost are counted as five holes only."
+   },
+   {
+    "item": "44 restored words and the other 9 open words of the eleven letters",
+    "blocker": "not-attempted",
+    "detail": "Listed with their digits in decryption_gross.txt; six of the letters had one reader, and the scans were not opened in the review."
    }
   ],
   "notes": "Intake of 24 Nov 2026 from issue #784; Status in progress in NOTES.md, no page yet. Still asked of the contributor: the held-out scoring script and word list or the ids of the 48 held-out runs; his own count of cipher words and holes. The note that transcription, decode and division all come from one model family stays. The Dec 1769 item 1/354/0/4/261/17 is a different cipher and is not part of this target."

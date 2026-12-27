@@ -151,7 +151,8 @@
    "key recovered"
   ],
   "verification": [
-   "key confirms"
+   "key confirms",
+   "independent verification"
   ],
   "fraction_read": 0.98,
   "fraction_read_method": "measured",
@@ -177,6 +178,13 @@
     "role": "transcription",
     "source": "https://github.com/Dani-Navarr0/Ciphers/blob/5b0481799d3f5b2713c0e5c915e9ca9d22126dad/Le%20Figaro%20Unsolved/Jeudi%2016.7.1885%20-%2018850716-KSV.md",
     "note": "Published a transcription of the notice (listed as unsolved there until 21 Dec 2026, then credited to jgs)."
+   },
+   {
+    "who": "two-cool",
+    "role": "verification",
+    "date": "2026-12-27",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4404",
+    "note": "Copied the 50 letters again from Müller's crop with Claude, without sight of our transcription, and decoded them with separate code: all the same. A model check; the length was known from profile.json."
    }
   ],
   "key_file": "key.tsv",

@@ -133,13 +133,23 @@
         "key matching"
       ],
       "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Issue #3821 (Jacob Houtrouw): both originals copied blind, 343 of 343 groups; key of 154 numbers rebuilt from fol. 318. Review: checked by script, no number has two values.",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read",
-    "key": "none",
+    "key": "partial",
+    "key_file": "key.tsv",
     "method": "read from existing decipherment",
-    "method_basis": "The chancery's decipherment of the time on fol. 318 gives every cipher block; no key is rebuilt.",
+    "method_basis": "The chancery's decipherment of the time on fol. 318 gives every cipher block; Jacob Houtrouw rebuilt 154 numbers of the key from it (issue #3821).",
     "first_break": false,
     "contribution": [
       "transcription"
@@ -164,6 +174,13 @@
         "note": "found the file; transcription of the two originals, the decipherment and the memorandum; the reading of C2, with AI agents",
         "date": "2026-12-09",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/1557"
+      },
+      {
+        "who": "houtrouw",
+        "role": "verification",
+        "date": "2026-12-25",
+        "note": "blind copy of both originals; the key rebuilt, 154 numbers (issue #3821, with Claude Opus 5.6)",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/3821"
       }
     ],
     "gaps": [
@@ -185,7 +202,7 @@
         "state": "read",
         "cipher_markup": "⟦⟧",
         "read_share": 0.979,
-        "summary": "From the camp at Likala, Gustav III warns Duke Karl that the enemy's archipelago fleet may land behind Helsingfors and that the ships at Porkala must be driven off and the transports at Barösund freed, or the army will starve; the fleet is to station itself between Reval and Sveaborg and send detachments into Porkala fjord.",
+        "summary": "From the camp at Likala, Gustav III warns Duke Karl that the enemy's archipelago fleet may land behind Helsingfors and that the ships at Porkala must be driven off and the transports at Barösund freed, or the army will starve; the fleet is to station itself between Reval and Sveaborg and send a detachment into Porkala fjord.",
         "reading_review": {
           "grade": "A",
           "by": "Claude (AI agent), maintainer review round 28",
@@ -197,6 +214,6 @@
         "decryption": "contemporary_318.txt"
       }
     ],
-    "notes": "Issue #1557 by Viktor Kvant (Precatio). His word count is 142; whitespace count of the decipherment blocks here is 152. No key file: the text is the decipherment of the time."
+    "notes": "Issue #1557 by Viktor Kvant (Precatio). His word count is 142; whitespace count of the decipherment blocks here is 152. The text is the decipherment of the time; key.tsv was rebuilt from it afterwards."
   }
 }

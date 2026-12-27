@@ -1,0 +1,187 @@
+{
+ "schema_version": 1,
+ "target": "garnet1594persons",
+ "title": "Henry Garnet to Robert Persons, 19 November 1594 (not in the catalogue): corrections to the printed decipherment",
+ "documents": [
+  {
+   "id": "garnet19nov1594",
+   "read": "read in part",
+   "shelfmark": "Stonyhurst, Anglia, no. 82 (as cited in print); Foley, Records IV (1878), p. 49",
+   "date": "19 November 1594",
+   "year": 1594,
+   "country": "England",
+   "route": "Henry Garnet to Robert Persons",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "printed edition"
+    ],
+    "source": "An old decipherment is printed above the numbers",
+    "partial": true
+   },
+   "length": {
+    "tokens": 86,
+    "unit": "code groups",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://archive.org/details/recordsofenglish04fole_0/page/49/mode/1up",
+    "notes": "warrofua, with Anthropic Claude, from the page images (issue #3834); compared number by number with the page image in the review: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Two-figure numbers for letters, others for words and persons.",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "distinct_symbols": 41
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "found": "before attempt",
+   "used": true,
+   "where": "Foley, Records IV (1878), p. 49."
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published reading"
+  ],
+  "attack": "known plaintext",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "warrofua, with Claude: key put together from the printed words; \"Randal\" and \"fraught\" corrected (issue #3834).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: signs compared with the page images and decoded again by script.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 86,
+   "verdict": "not applicable",
+   "notes": "Short text; see NOTES.md, Checks"
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read from existing decipherment",
+  "method_basis": "Foley (1878) prints an old decipherment above the numbers; two of its words are corrected here.",
+  "key_evidence": "Topcliffe reports in August 1594 a William Randall, who lived at Dunkirk and came from Spain with two priests.",
+  "verification": [
+   "contemporary decipherment",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: key put together from the printed words; \"Randal\" and \"fraught\" corrected (issue #3834).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3834"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "",
+    "note": "Old decipherment above the numbers, printed by H. Foley in 1878; its writer and date are not stated there.",
+    "source": "Foley, Records IV, p. 49"
+   }
+  ],
+  "contribution": [
+   "key extended or corrected",
+   "sender or date identified"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.886,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "39 of 44 cipher words given whole by the attested values of key.tsv; words with a placed, corrected or open sign are holes.",
+  "gaps": [
+   {
+    "item": "3426 in the name",
+    "blocker": "needs-physical-access",
+    "detail": "The manuscript would show the figures."
+   },
+   {
+    "item": "402526110470 and 409",
+    "blocker": "open-codes",
+    "detail": "No division gives known values."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "garnet19nov1594",
+    "label": "Henry Garnet to Robert Persons, 19 November 1594",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read in part",
+    "cipher_words": 44,
+    "holes": 5,
+    "read_share": 0.886,
+    "summary": "The priest John Cecil was driven to Ireland by storm; his companion Randal of Dunkirk is still in prison.",
+    "note": "5 holes in 44 cipher words: two groups not divided, one number without a gloss, two words with one wrong figure.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3834 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "The decipherment printed in 1878, with two words corrected; good sense throughout."
+    }
+   }
+  ]
+ }
+}

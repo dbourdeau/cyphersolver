@@ -1,0 +1,231 @@
+{
+ "schema_version": 1,
+ "target": "mandell1720",
+ "title": "Carl Gustav Mandell to King Frederick I of Sweden, Paris, 14 June 1720: the pirates of Madagascar",
+ "documents": [
+  {
+   "id": "1720-06-14",
+   "read": "read",
+   "shelfmark": "Riksarkivet, Stockholm, SE/RA/757/16/C/1/192 b, image volume R0003428, images 329 right and 330",
+   "date": "14 Jun 1720",
+   "year": 1720,
+   "country": "Sweden",
+   "route": "Paris -> Stockholm",
+   "places": {
+    "from": "Paris",
+    "to": "Stockholm"
+   },
+   "language": "Swedish",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Words written above the numbers in another hand of the time; they run ahead of the numbers and cover all of them (contemporary_words.txt).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 220,
+    "distinct": 133,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet scans R0003428_00329 and _00330, saved by Andrew Beling",
+    "image_quality": "good",
+    "notes": "Two AI readers, the second without sight of the first: the same 220 groups; the only difference is how the last group, on the folded edge, is written; it was settled on image 331. A third reader transcribed all 220 again without a difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator"
+  ],
+  "summary": "Numbers from 30 to 4821 for words, syllables and single letters, with some names low in the range (103 Engelland, 187 Morgan); in alphabetical order only in short stretches.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2-4",
+   "separation": "dots"
+  },
+  "distinct_symbols": 133,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown",
+   "kinds": [
+    "common words",
+    "names",
+    "places",
+    "titles",
+    "word parts"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "notes": "Which code book it is, is not known; see NOTES.md for the comparison with goertz1717 and DECODE R7691."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The contemporary decipherment above the lines of the letter itself. No print or later use was found.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling directed the search and saved the scans by hand; AI agents found the letter, read the images, aligned the words with the numbers, made the key and the translation and checked the count. No person has checked the numbers against the images.",
+  "tools": [
+   "decode.py",
+   "replay.py (docs/_replay.py)"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Andrew Beling, with AI agents: the letter and its 220 number groups transcribed twice from the images, the second time without sight of the first; no group read differently.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "repeat/pattern analysis"
+   ],
+   "what": "Andrew Beling, with AI agents: each number given the word straight above it: fails (2498 under four different words).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "repeat/pattern analysis"
+   ],
+   "what": "Andrew Beling, with AI agents: the words above put to the numbers in order, as running text that is ahead of them: all 220 groups accounted for; 41 numbers that repeat (128 groups) keep one value.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "repeat/pattern analysis"
+   ],
+   "what": "Andrew Beling, with AI agents: the lines with nothing above them read with values from the other lines only: 25 of 45 groups, and they fit the words written further up.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Andrew Beling, with AI agents: a second agent aligned words and numbers without seeing the key: no conflict; it raised the doubt about 3415, 3766 and 4821 that is recorded in NOTES.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "what": "Andrew Beling, with AI agents: full Swedish text and English translation; 114 of 115 cipher words given by the key alone, the other by the words above.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "partial",
+  "method": "read from existing decipherment",
+  "first_break": false,
+  "method_basis": "A contemporary hand wrote the whole text above the numbers. The key was made by putting those words to the numbers.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "sender or date identified"
+  ],
+  "fraction_read": 0.991,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py: 114 of 115 cipher words given by key.tsv alone; the words above give all 115.",
+  "codes_open": {
+   "open": 2,
+   "total": 133,
+   "tokens_open": 2
+  },
+  "verification": [
+   "contemporary decipherment",
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "key_evidence": "41 numbers come more than once (128 of 220 groups) and keep one value apart from spelling; 25 of the 45 groups in the lines with nothing above are fixed by other lines and fit.",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "unknown hand, very probably of the Swedish chancery, 1720 or 1721: the whole letter, above the lines"
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-25",
+    "note": "Andrew Beling, with AI agents: letter found, transcribed, words put to the numbers, key, translation"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "3766 and 4821 in Siöröfwarne",
+    "blocker": "no-key-material",
+    "detail": "The word is given above the line. The code book, or another letter in this code, would settle the values; neither is known."
+   },
+   {
+    "item": "Division of four runs of numbers (ten groups)",
+    "blocker": "no-key-material",
+    "detail": "The same."
+   }
+  ],
+  "key_file": [
+   "key.tsv"
+  ],
+  "texts": [
+   {
+    "doc": "1720-06-14",
+    "reading_review": {"grade": "A", "by": "PR review of #3962 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as Swedish sentences: connected with the clear text around the numbers, 114 of 115 cipher words from the key. Scan not opened."},
+    "label": "Mandell to Frederick I, Paris, 14 June 1720",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "sv",
+    "state": "read",
+    "read_share": 0.991,
+    "cipher_words": 115,
+    "holes": 1,
+    "cipher_markup": "⟦⟧",
+    "summary": "The pirates of Madagascar still hold their old nest and want the protection of a power; Morgan has ships ready in France and England and asks the new king to confirm that protection and give new commissions.",
+    "note": "114 of 115 cipher words from the key alone; the contemporary words above the lines give all 115.",
+    "contemporary": "contemporary_words.txt"
+   }
+  ],
+  "notes": "No images are included."
+ }
+}

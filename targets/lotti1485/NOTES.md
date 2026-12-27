@@ -49,6 +49,12 @@ William L. L. Williams V answered 34 questions on enlarged crops in four rounds 
 - slip l.2, plain and crossed q in "ideo", "celerime", "providendum" - read: O2, E3, E3; checked: image, decode, transcription; tails not checked one by one by a second reader.
 - slip l.3 clear words after "non vi scordi" - read: not transcribed; checked: image, decode, transcription; clear text, so the decode does not apply; W. Williams confirms "non vi scordi"; the next words are not legible at this size.
 
+## Second reading, and a proposal for lines 4-5 (issue #3958, 25 Dec 2026)
+
+Jeff Grimes, with Perplexity (GPT-6.3 Astra), read the letter and the slip a second time. By the contributor's account the first key came from the signs of the letter alone and was finished before PR #2738. The review compared the two texts line by line: they agree in all the main passages. This text reads *exulibus* in line 5 and *fieret* in line 8 without a mark.
+
+For lines 4-5 the proposal is *nomen ducis transit[u]ri ignorat*, "he does not know the name of the leader who is to cross". It supposes a faint *u* at the end of line 4. The grammar is right, and Lotti's clear repeat says the same: *chi sia dux in questo passare non lo ho potuto intendere*. The archive's site did not answer on 26 Dec 2026, so the review has not seen the *u*. The reading and the counts are unchanged.
+
 ## Remaining gaps
 
 - C1 and C2 (two code signs, letter l.3 and slip l.1) - blocker: no-key-material; single signs for persons; no gloss on no. 13 covers them; the Medici key lists for 1485 were not found.

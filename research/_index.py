@@ -46,12 +46,12 @@ KIND_NOTES = {
 
 # Folders the rules below cannot place from their name.
 OVERRIDE = {
-    'harness': 'tooling', 'sweep_2026-12-18_qalamos': CROSS, 'sweep_2026-12-24_penn_ljs455': US,
+    'harness': 'tooling', 'sweep_2026-12-18_qalamos': CROSS, 'sweep_2026-12-24_penn_ljs455': US, 'sweep_2026-12-25_bnf_greek': FR,
     'archive_sweep_2026-10': 'tooling',
     'catalogue_review_20261020': 'vetting', 'sweep_2026-11-22_catalogue_review_pr910': CROSS, 'frame_check_2026-10': 'vetting', 'latam_vetting': 'vetting',
     'verify_2026-10': 'vetting',
     'dudout_2026-10-29': 'contributed', 'dudout_sarmiento_ms2093': 'contributed', 'dudout_dorffler1773': 'contributed',
-    'laurens_bourdieu_1782': 'contributed', 'wujing1044': 'contributed', 'issue_leads_2026-12-01': 'contributed', 'issue_leads_2026-12-03': 'contributed', 'issue_leads_2026-12-03_lead2253_split': 'contributed', 'carlotti1917_ddi': 'contributed', 'digby1645_rothwell_key': 'contributed',
+    'laurens_bourdieu_1782': 'contributed', 'wujing1044': 'contributed', 'issue_leads_2026-12-01': 'contributed', 'dudout_leads_2026-12-25_issue3966': 'contributed', 'issue_leads_2026-12-03': 'contributed', 'issue_leads_2026-12-03_lead2253_split': 'contributed', 'carlotti1917_ddi': 'contributed', 'digby1645_rothwell_key': 'contributed',
     'catalogue_harvest': 'survey', 'cryptoole': 'survey', 'oldest': 'survey', 'top50': 'survey', 'schmeh_ebl': 'survey', 'mtc3': 'survey',
     'siena2308': 'survey',
     'figaro_1887_1888_polyphone': 'contributed',
@@ -70,6 +70,8 @@ OVERRIDE = {
     'sweep_2026-11_internet_culturale': IT, 'sweep_2026-11-11_alvin_waller': SC, 'sweep_2026-11_ape': CROSS,
     'sweep_2026-11_canada_chrome': US, 'sweep_2026-11_canada_provincial': US, 'canada_latam': LATAM,
     'sweep_2026-11_us_blocked': US, 'chi_polish': US, 'sweep_2026-11_digital_ms_libraries': CROSS, 'sweep_2026-11_austria_german_states': DE,
+    'sweep_2026-12-26_bischoff_unread': CROSS, 'sweep_2026-12-26_munich_early': DE,
+    'sweep_2026-12-26_stgallen_bern_karlsruhe': DE, 'sweep_2026-12-26_spanish_charters_early': ES, 'sweep_2026-12-26_vatican_munich_inner': CROSS,
 }
 
 # First match wins; tested against the folder name without its "sweep_<date>_" prefix.

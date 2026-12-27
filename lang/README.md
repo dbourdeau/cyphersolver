@@ -39,6 +39,7 @@ are cached; `python -m lang.lm <model> --rebuild` rebuilds.
 | `enigma` | umlauts ae/oe/ue, ß→sz, ch/ck→q | German Enigma/Wehrmacht traffic |
 | `hebrew` | Hebrew script: points, cantillation and maqqef dropped, final forms folded; 22 consonants | Hebrew letter ciphers |
 | `ja` | Arabic-script text mapped letter by letter to Hebrew letters (th to t, dh to d, kh to h, dad to tsade, za to tet, ghayn to ayin): 22 letters | Judaeo-Arabic in Hebrew script |
+| `greek` | Greek script by sound: η υ ει οι → ι, αι → ε, ω → ο, ου → υ, αυ/ευ → αβ/εβ, doubles single; 22 letters | phonetically spelled Greek |
 | `arabic` | Arabic script: vowel signs, shadda, tatweel and hamza dropped, alif variants and alif maqṣūra → alif, ta marbūṭa kept; 29 letters | Arabic letter ciphers |
 
 Always normalise candidate plaintext with the same scheme as the model (`models.json` → `norm`).
@@ -77,6 +78,7 @@ Always normalise candidate plaintext with the same scheme as the model (`models.
 | `ar-mamluk` | Arabic c. 1320–1370 | OpenITI: diwans of Ṣafī al-Dīn al-Ḥillī and Ibn Nubāta, al-Ṣafadī's *Kashf al-ḥāl* and *Alḥān al-sawājiʿ*, al-ʿUmarī's *al-Taʿrīf*, 2.2 M letters, norm `arabic` | Mamluk chancery and adab Arabic (qaysarani1350) |
 | `he-tanakh` | Hebrew, biblical | 24 books of the Hebrew Bible from the Sefaria API (21,800 verses, 1.4 M consonants), norm `hebrew` (22 consonants, finals folded), built by `python -m lang.build_he_tanakh` | Hebrew-script ciphers; rough fit for Geniza prose (tsk2424, tsk2437) |
 | `ja-from-arabic` | Arabic read as Judaeo-Arabic in Hebrew letters | the `ar-mamluk` corpora through the usual Arabic-to-Hebrew letter mapping (28 letters merge into 22), norm `ja` | proxy for Judaeo-Arabic in Hebrew script; real spelling differs (matres lectionis, final alif) (tsk2424, tsk2437) |
+| `el-phonetic` | Greek, demotic, 1885–1910, respelled by sound | 8 Gutenberg books (Karkavitsas, Eftaliotis, Delta), 1.5 M letters, norm `greek` | vernacular Greek charms, recipes and notes spelled by sound (grec1038); not learned Greek |
 | `pt-`, `da-`, `sv-`, `pl-`, `hu-`, `cy-modern` | | ~1–6 M each | language ID, northern/eastern targets |
 
 The `nl` word list of `docs/_check_reading.py` also has the words of `nl-1670-prose` (Dutch political and diplomatic prose of 1650-1700, `python -m lang.build_nl1670`). Run that after any `--build-lexicons` that rewrites `nl`. `lang/lexicons/borrowed/nl.json.gz` is the former list, the only one a sentence of another language may borrow.

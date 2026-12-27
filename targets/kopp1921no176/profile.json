@@ -86,7 +86,7 @@
       "Gemini (Google), 22 Dec 2026: transcribed 104 groups from I_301_8_660_4.pdf pp. 71-72, aligned 25-group counters and dual SWET decimal indicators, applied 26-column SWET Order 011 permutation [4, 12, 19, 23, 25, 10, 0, 14, 21, 1, 15, 7, 18, 24, 3, 11, 8, 9, 22, 6, 17, 16, 2, 5, 13, 20] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
     ],
     "first_date": "2026-12-22",
-    "last_date": "2026-12-22"
+    "last_date": "2026-12-25"
   },
   "solution": [
     {
@@ -121,13 +121,19 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "220 DPI scan verification (25 Dec 2026, I_301_8_660_4.pdf pp. 71-72): Four visually confirmed handwriting corrections applied after 220 DPI inspection: grp[23] 16572 -> 16512 (dotted unbarred 1 on p. 71; restores Третьим), grp[54] 34232 -> 34732 (barred 7 on p. 72), grp[57] 16429 -> 16479 (barred 7 on p. 72; restores же[л]ал replacing prior и[ск]ал), and grp[96] 03200 -> 03700 (barred 7 on p. 72). All remaining 12 marked words were verified at 220 DPI as ink-confirmed slips on this single-witness sheet (blocker set to illegible).",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "not applicable",
     "method": "read with known key",
-    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with 26-column SWET Order 011 permutation [4, 12, 19, 23, 25, 10, 0, 14, 21, 1, 15, 7, 18, 24, 3, 11, 8, 9, 22, 6, 17, 16, 2, 5, 13, 20]; 39 of 53 cipher words are exact (73.58%, 218/238 scored pairs exact = 91.6%, 0.0% unmarked differences).",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with 26-column SWET Order 011 permutation [4, 12, 19, 23, 25, 10, 0, 14, 21, 1, 15, 7, 18, 24, 3, 11, 8, 9, 22, 6, 17, 16, 2, 5, 13, 20]; 40 of 52 cipher words are exact (76.92%, 220/238 scored pairs exact = 92.4%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "sender or date identified"
@@ -140,9 +146,9 @@
       "historical consistency"
     ],
     "validation": {
-      "date": "2026-12-22",
+      "date": "2026-12-25",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check via prefix-free reversible Latin encoding (39/53 exact words = 73.6%, 218/238 exact pairs = 91.6%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 4.32 / 5.79 / 5.76, 0/5000 exceedances)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (40/52 exact words = 76.9%, 220/238 exact pairs = 92.4%, 0.0% unmarked, reproduces), and docs/_check_reading.py after 220 DPI scan verification (25 Dec 2026)."
     },
     "credits": [
       {
@@ -176,15 +182,15 @@
     ],
     "gaps": [
       {
-        "item": "14 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet",
-        "blocker": "workable",
+        "item": "12 bracketed/unread word(s) affected by ink-confirmed wireless reception slips or dropped groups in single-witness Polish intercept sheet",
+        "blocker": "illegible",
         "detail": "Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 71-72 with no parallel NARA M316 or Moscow outgoing copy staged"
       }
     ],
-    "fraction_read": 0.7358,
+    "fraction_read": 0.7692,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 26-column Order 011: 39 of 53 cipher words exact (73.58%), 14 marked, 0 unmarked (218/238 scored pairs exact = 91.6%).",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md after 220 DPI scan verification (25 Dec 2026): 40 of 52 cipher words exact (76.92%), 12 marked, 0 unread, 0 unmarked (220/238 scored pairs exact = 92.4%).",
     "key_file": [
       "key.tsv",
       "key.json"
@@ -201,10 +207,16 @@
         "translation": "translation.md",
         "language": "ru",
         "state": "read in part",
-    "reading_review": {"grade": "B", "by": "PR review of #3095 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected text on the youth congress and the Small Bureau. 39 of 53 words exact, the rest repaired in brackets."},
-        "read_share": 0.735849,
-        "cipher_words": 53,
-        "holes": 14,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3095 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-25",
+          "note": "Connected text on the youth congress and the Small Bureau. 40 of 52 words exact, the rest repaired in brackets."
+        },
+        "read_share": 0.769231,
+        "cipher_words": 52,
+        "holes": 12,
         "summary": "Relayed via Georgy Chicherin and Viktor Kopp (Nr 176 / 2098-s), Mikhail Kobetsky instructs Comrade Thomas (Jacob Reich) in Berlin to inform the Berlin-based Executive Committee of the Communist Youth International (KIM, led by Willi Münzenberg) that the Comintern Small Bureau regrets their dispute over moving the Youth Congress from Germany to Moscow and advises convening the Second KIM Congress in Moscow concurrently with the Third Comintern Congress."
       }
     ]

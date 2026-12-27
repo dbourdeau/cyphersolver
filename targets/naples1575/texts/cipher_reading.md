@@ -1,0 +1,5 @@
+# The part in cipher
+
+{ } a letter supplied or a doubtful word; [ ] a code without a value; ~~struck~~ struck out in the draft. Accents, capitals and points are added.
+
+En o~~tra carta que va con {este} de~~s~~pacho digo a V.M. que escrivire a parte lo que se me o~~frece cerca de las vituallas y {municiones} que en esta [97] y [m] [u] se proveen para la [45]. En esta diré que es grande {desentamiento} que tengo de ver la hazienda de V.M. tan acabada en todas partes, y que se tenga tan poca quenta con ella; pues es cosa sin nin~~guna duda~~ que las vituallas que da presente se proveen aquí por mano del tesorero Alonso Sánchez, con no ser tan buenas como se podrían haver por otra vía, questan a V.M. la quarta parte más de aquello en que se podrían haver comprado con un poco de cuydado y prevención. Y si se me dicere que porqué no lo remedio, pues estoi aquí en logar del Señor Don Juan, responderé que porque no puedo ni es en mi mano. Suplico a V.M. mande considerar en negocio que tanto importa, que entre tanto se yrán haziendo relaciones verdaderas, por donde se vea muy claro ser así lo que aquí escrivo.

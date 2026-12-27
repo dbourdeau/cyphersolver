@@ -1,6 +1,6 @@
 # BnF Hébreu 882 and Hébreu 881: French and Latin written in a Hebrew-derived letter alphabet (c. 1600)
 
-Status: in progress. Two short passages are read (882 p. 1, 881 p. 33 l. 1-5, about 0.5 % of the sign text) and a 22-value sign table is built; the rest is transcription work that can be done from Gallica, so no piece is blocked from outside and the target is not closed. Next step: transcribe further pages with key.tsv and settle the rare signs.
+Status: in progress. Hébreu 881 pp. 33-54 are read (issue #3913, 25 Dec 2026) and so is p. 1 of 882 in part; the sign table has 25 values. The rest (881 views f60-f79, 245 pages of 882) is transcription work that can be done from Gallica, so no piece is blocked from outside and the target is not closed. Next step: 881 from view f60, with the printed Arbatel beside it.
 
 **Not a cipher in the strong sense.** Both volumes are written in a secret alphabet: French (882) and Latin (881)
 are spelt letter for letter in signs taken from Hebrew letters, from left to right. The alphabet is the whole key.
@@ -37,7 +37,7 @@ Images: Gallica, Source gallica.bnf.fr / BnF. None are committed here.
   codes only.
 - One alphabet for both volumes, monoalphabetic. The second e, second l, "ai" and "st" are variants, not
   deliberate homophones.
-- Not met in the passages read: h (sure), x, y, z, k, a j distinct from i. No separate capitals.
+- Not met in the passages read: y, z, k, a j distinct from i. No separate capitals.
 
 ## How the values were found
 
@@ -46,6 +46,32 @@ Frequencies of 882 p. 1 (304 signs) fit French (e about 18 %, then s, i, r, a, u
 (la, de, ie, ne, ni, et, les, des, par, qui, que, mon) gave the rest. The same table reads 881 p. 33 as Latin
 (endings -um, -em; *ad* five times) and was checked by direct reading on 881 views f75, f77, f79 and at the end of
 882. Zotenberg's incipits were seen only after this (see Prior work).
+
+## Hébreu 881, pp. 33-54 (Andrew Sabo, issue #3913, 25 Dec 2026)
+
+All the sign text of views f38 to f59, 9,186 signs, transcribed and read with Brice Dudout's table by Claude (Anthropic) agents for
+Andrew Sabo. No value of the table was changed; h was settled and two signs were added (J = ch, a c with an inner bar; Z = x, a tall
+m-like sign). Files: `transcription_881_p033-054.txt`, `decode_881.py`, `decryption_881_p033-054.txt`,
+`reading_881_p033-054.md` (Latin and English), `collation_arbatel.md`.
+
+| part | Latin words in signs | supplied, doubtful or lost | share |
+|---|---|---|---|
+| pp. 33-49, the ritual | 1465 | 20 | 98.6% |
+| pp. 51-54, the Arbatel shortened | 368 | 6 | 98.4% |
+
+- **Pp. 33-49** are a Christian cabalist ritual for calling good angels: a holy place, confession, a fast of 30 to 40 days, a daily
+  ritual bath, a circle on deerskin with four rings of names, priestly linen, incense and oil after Exodus 30, long Hebrew prayers in
+  clear, and the dismissal of the spirits. No source text was found; its plan resembles part of the *Liber quartus* printed under Agrippa's name.
+- **Pp. 51-54** are the opening and Aphorisms I to IX of the *Arbatel de magia veterum* (Basel, 1575), shortened and reworded: 301 of 365
+  words stand in the print in the same order (J. H. Peterson's transcription of the 1575 Latin,
+  https://esotericarchives.com/solomon/arbatel.htm; page images of the book not opened). F. Secret's *Les kabbalistes chrétiens de la
+  Renaissance* (1964, p. 191) was not seen, so this identification may not be new. By S. Campanini's account Secret gave the manuscript to Pierre-Victor
+  Palma Cayet; also not seen.
+- Abbreviations the scribe marks (a bar, a hook) are expanded in ( ) and are not counted as holes. The Hebrew in clear is not
+  transcribed, and the gists given for it are unchecked.
+- Checking: views f44 and f49 were read again from smaller images, 838 of 862 signs the same (submitter's account). In the review
+  (25 Dec 2026) the script was rerun and gives the stated counts, and parts of views f39, f53 and f58 were compared with the Gallica
+  images and agree. The reader had the table in view, so this is not a blind test of it. No person has checked the reading.
 
 ## What is read
 
@@ -111,8 +137,8 @@ the author's preliminary ones and are to be replaced by the maintainer's.
 - `DANRE` (882 p. 1 l. 12) - read: none (decodes `dainre`, no word); checked: image, decode. Unresolved.
 - `?` in the title (882 p. 1 l. 1) - read: d (*A Iersando*); checked: image, decode, Zotenberg's incipit (OCR). The value d for this sign comes from Zotenberg's incipit, not from the text.
 - `A`, pointed V (882 p. 1 l. 8, 17) - read: ai; checked: image, decode (dirai, apprendrai). Two occurrences.
-- `H` (881 p. 33 l. 4) - read: h (*hoc*); checked: image, decode. One occurrence.
-- `·N·` (881 p. 33 l. 5) - read: none (abbreviation between the Hebrew *baʿal teshuvah* and its gloss *penitens*); checked: image, decode. Not resolved.
+- `H` (881 p. 33 l. 4) - read: h (*hoc*); checked: image, decode. Settled by many occurrences on pp. 33-38 (issue #3913).
+- `·N·` (881 p. 33 l. 5) - read: none (abbreviation between the Hebrew *baʿal teshuvah* and its gloss *penitens*); checked: image, decode. Read *n(empe)* on 25 Dec 2026, from its repeated use on pp. 33-54 (issue #3913).
 - Right margin of 882 p. 1 (level with l. 15), 5-7 signs beginning `DRVICW` - read: none; checked: image, decode. Not transcribed.
 
 ## Validation of the key (maintainer, 8 Dec 2026)
@@ -138,8 +164,9 @@ the author's preliminary ones and are to be replaced by the maintainer's.
 
 ## Remaining gaps
 
-- The rest of both volumes: about 245 pages of 882, and the sign text of 881 from p. 33 l. 6 (with the second pagination 1-24) - blocker: not-attempted; transcription work with key.tsv, not cryptanalysis, images on Gallica.
-- Rare signs: h, x, y, z, and the doubts listed above - blocker: too-short; one or two occurrences each in the passages transcribed, more pages are needed.
+- The rest of both volumes: about 245 pages of 882, and 881 views f60-f79 (pp. 5-24 of the second pagination) - blocker: not-attempted; transcription work with key.tsv, not cryptanalysis, images on Gallica.
+- 26 doubtful, supplied or lost words on 881 pp. 33-54 - blocker: not-attempted; listed page by page in `reading_881_p033-054.md`, the worst on p. 41 ll. 19-20.
+- Rare signs: y, z, and the doubts listed above on 882 - blocker: too-short; one or two occurrences each in the passages transcribed, more pages are needed.
 - Zotenberg's quotations on the page image; Vajda, Sirat and Secret - blocker: not-attempted; a library check, not yet done.
 - Hébreu 1294: the sign text of pp. 3-29 except pp. 7 and 9 - blocker: not-attempted; transcription work from Gallica (btv1b105468151); the candidate signs ch, a second l and *per* to be settled there.
 
@@ -158,8 +185,8 @@ the author's preliminary ones and are to be replaced by the maintainer's.
 - [ ] print: Vajda, Sirat, Secret (Postel's circle), the Ktiv catalogue and the page image of Zotenberg are not
   consulted.
 - [x] key-rebuild: table built from 882 p. 1 and checked on 881 p. 33; no re-fit from a second page yet.
-- [ ] retry: transcribe more pages of both volumes (Gallica views f7 onward of 882, f39 onward of 881) and test the
-  frozen key on a page not used for the fit.
+- [ ] retry: 881 pp. 33-54 done with the table (issue #3913); still to transcribe: 882 from view f7 and 881 from view f60, and a
+  blind test of the frozen key.
 
 ## Hébreu 1294: the same alphabet, two pre-registered tests (8 Dec 2026)
 

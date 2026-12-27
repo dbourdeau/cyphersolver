@@ -1,0 +1,355 @@
+{
+ "schema_version": 1,
+ "target": "pera1726",
+ "title": "The French embassy at Pera to Prince Rákóczi, 15 July and 21 December 1726 (CADN 166PO/A/130): December letter read in part with a key rebuilt from glosses of 1725 and 1727; the July supplement has a clear draft of the time",
+ "documents": [
+  {
+   "id": "166po-a-130-m87-88",
+   "read": "read in part",
+   "shelfmark": "Centre des Archives diplomatiques de Nantes, 166PO/A/130, media 87-88",
+   "date": "21 December 1726",
+   "year": 1726,
+   "country": "France",
+   "route": "Pera (Constantinople) -> Prince Rákóczi",
+   "places": {
+    "from": "Constantinople",
+    "to": "unknown"
+   },
+   "language": "French",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaves. The key comes from texts of the time on other letters: interlinear glosses, 166PO/A/129, media 64, 93, 94, 107, 108, and 166PO/A/130, media 110-112; clear draft of the July supplement, 166PO/A/130, media 46."
+   },
+   "length": {
+    "tokens": 176,
+    "distinct": 98,
+    "unit": "code groups",
+    "measured": true,
+    "file": "ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Archives diplomatiques online viewer, screen captures, not reproduced",
+    "image_quality": "good",
+    "notes": "Two copies by AI readers, the second blind to the first: no difference in the 176 groups. Both from the same captures. No person has checked it."
+   }
+  },
+  {
+   "id": "166po-a-130-m45",
+   "read": "read",
+   "shelfmark": "Centre des Archives diplomatiques de Nantes, 166PO/A/130, media 45-46 (f. 62)",
+   "date": "15 July 1726",
+   "year": 1726,
+   "country": "France",
+   "route": "Pera (Constantinople) -> Prince Rákóczi",
+   "places": {
+    "from": "Constantinople",
+    "to": "unknown"
+   },
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear draft of the whole supplement on media 46 of the same volume, below the last 6 groups, the words to be ciphered underlined. Used only after a first reading of media 45 had been committed."
+   },
+   "length": {
+    "tokens": 65,
+    "distinct": 53,
+    "unit": "code groups",
+    "measured": true,
+    "file": "ciphertext-1726-07-15.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Archives diplomatiques online viewer, screen captures (small, then full zoom), not reproduced",
+    "image_quality": "good",
+    "notes": "Media 45: two copies by AI readers, the second blind to the first, the key and the reading: 59 of 59 groups the same. The 6 groups on media 46 and the clear draft: one copy. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "syllabic",
+   "homophonic"
+  ],
+  "summary": "Numerical code of syllables, letters, common words, names and titles; numbers seen from 10 to 534, no alphabetical order seen, several numbers for common letters. A short bar under a number seems to mean that only the beginning of the word is used (seen with and without it on two numbers, 112 and 416)",
+  "symbol_kind": "digits",
+  "distinct_symbols": 98,
+  "digit_groups": {
+   "width": "2-3",
+   "separation": "dots"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown",
+   "kinds": [
+    "syllables",
+    "word parts",
+    "common words",
+    "titles",
+    "names",
+    "places"
+   ],
+   "unread_groups": 6
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "July supplement: a clear draft of the time is on media 46 of the same volume; our reading of media 45 was committed before it was compared, then key and reading were corrected from it. December letter: no clear text known to us; Köpeczi (ed.), D'Andrezel vicomte és Rákóczi levelezése, Vaja, 1984, prints selected letters of the two men in Hungarian; not seen, so it is not known whether these letters or their clear text are in it.",
+   "found": "after reading",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26",
+  "human_role": "Brice Dudout set the rules (plan hashed before calculation, held-out page, shuffled controls, no claim of priority) and gave the letter to the agents; Claude agents found the glosses, copied, tested and wrote. No person has checked the figures on the image.",
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Target and glosses copied from the archive's viewer; a second, blind copy of the target gives the same 176 groups.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching",
+    "manual reconstruction"
+   ],
+   "what": "98 values from the interlinear glosses of media 64, 93 and 94 of 166PO/A/129, frozen before media 107 was opened.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Held-out media 107, one measure: 76 of 106 aligned groups covered, letters agreeing 0.955, best of 200 shuffled keys 0.315.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Trigram score of this letter's decoded stretches against 5,000 shuffled keys: p = 0.0132, the plan asked for 0.001 or less.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Media 107 and 108 added: 151 glossed values cover 143 of 176 groups. 17 values drawn from context, 6 of them at two or three places. 78 of 94 cipher words sure or probable.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "A clear draft of 25 December 1726 in the same volume (media 89-90) names Doctor Fonseca in connection with the same baron.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "literature search",
+   "what": "Repository, pull requests and Cryptiana index: nothing on these volumes. Tóth (Lymbus 2024) cites Köpeczi's 1984 Hungarian edition of selected letters: not seen. DECODE not searched.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "The published key (151 glossed values of 1725) tested on glosses never used before: draft of 24 January 1727, 166PO/A/130, media 110-112. 113 of 141 aligned groups covered, all 113 agree (1.000); best of 200 shuffled keys 0.323.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching",
+    "manual reconstruction"
+   ],
+   "what": "18 glossed values added from media 110-112: 12 new numbers and 6 that had been drawn from context (383, 393, 85, 374 confirmed; 412 corrected from doc to do, 259 from ex to x).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Supplement of 15 July 1726, trigram score against 5,000 shuffled keys: p = 0.0030, the plan asked for 0.001 or less.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Supplement of 15 July 1726: 50 of 59 groups have a glossed value; 22 of 28 words sure or probable. Letter of 21 December: 82 of 94, from 78.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Second copy of media 45 and 110-112 from larger views, blind to the first copy, the key and the reading, hashed before the comparison: 59 of 59 and 141 of 142 groups the same. The one difference (180 or 184, media 112) is hidden by a pen stroke and is not used.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Committed reading of the July supplement compared with the clear draft of media 46: 27 of 28 words right, none wrong, 1 open (317, which is \"sans\"). Not planned beforehand; the draft was found in the volume by another agent of ours.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "8 values from the clear draft of media 46: 317 sans is new; 442, 236, 128, 115, 415, 416 and 377 had been drawn from context and are confirmed. In the December letter \"soit\" and \"comme\" become sure (73 of 94); its open numbers do not occur in the supplement.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Values come from texts of the time on other letters of the same correspondence (glosses in 166PO/A/129 and, for 1727, 166PO/A/130 media 110-112) and, last, from the clear draft of the July supplement (media 46); the cut of words into groups is ours; 11 values come from the context of the December letter.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "first_break": false,
+  "fraction_read": 0.828,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "101 of 122 cipher words sure in the two letters: 73 of 94 (0.777) in the December letter, which has no known clear text, and 28 of 28 in the July supplement, all given by its clear draft. With the 9 probable words 110 of 122 (0.902); 6 rest on a value guessed once, 6 are open. controls/mots-3.tsv and mots-45-2.tsv, counted by controls/cle_finale_3.py.",
+  "verification": [
+   "contemporary decipherment",
+   "key confirms",
+   "historical consistency",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "not applicable",
+   "tokens": 241,
+   "notes": "docs/_validate.py not run: the key is drawn from glosses and a clear draft of the time. Held-out page of 1725: 0.955 against 0.315 for the best of 200 shuffled keys; draft of 1727, not used for the key: 1.000 against 0.323. The planned tests on the unglossed letters missed their mark of 0.001 (p = 0.0132 and p = 0.0030). The committed reading of the July supplement, compared afterwards with its clear draft: 27 of 28 words right, 1 open."
+  },
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the clerks who wrote clear text and figures one above the other in 166PO/A/129 and 166PO/A/130",
+    "date": "1725-1727"
+   },
+   {
+    "who": "dudout",
+    "role": "new cipher with solution",
+    "note": "letter and glosses found in the online archive, transcription, partial key and partial reading; Claude agents run by Brice Dudout",
+    "date": "2026-12-26"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "6 open numbers, 7 values guessed from one place, all in the December letter",
+    "blocker": "open-codes",
+    "detail": "other ciphered or glossed letters would settle them; 166PO/A/130 was paged through in full on small views, 166PO/A/129 was not"
+   },
+   {
+    "item": "Köpeczi 1984 not seen",
+    "blocker": "needs-physical-access",
+    "detail": "Hungarian edition of selected letters; may print this letter"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "166po-a-130-m87-88",
+    "label": "The French embassy at Pera to Prince Rákóczi, 21 December 1726",
+    "read_share": 0.777,
+    "cipher_words": 94,
+    "holes": 21,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4215 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected French that runs on from the clear text of the letter on both sides of each passage. 63 of 94 cipher words come from glosses of the time; the 31 others are probable, guessed or open, and some sentences miss their main word. Key and counts were run again; the images were not seen."
+    },
+    "transcription": "ciphertext.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "fr",
+    "state": "read in part",
+    "summary": "The writer asks Rákóczi to warn the Grand Vizier and to help him learn, through a safe go-between, whether the suspicions about the dragoman Le Noir are true; Doctor Fonseca is named.",
+    "note": "73 of 94 cipher words sure, 9 probable, 6 guessed, 6 open; the clear text of the letter is included. The review recorded here was made on the first version (63 sure)."
+   },
+   {
+    "doc": "166po-a-130-m45",
+    "reading_review": {"grade": "A", "by": "PR review of #4333 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: one connected French sentence that runs on from the clear text before it. All 28 cipher words are given by the clear draft of the time in the same volume, so this is not a first reading. Key, decryption and counts were run again; the images were not seen. No person has checked the figures."},
+    "label": "Supplement to the letter for Prince Rákóczi, 15 July 1726",
+    "read_share": 1.0,
+    "cipher_words": 28,
+    "holes": 0,
+    "transcription": "ciphertext-1726-07-15.txt",
+    "decryption": "decryption-45.txt",
+    "reading": "reading-1726-07-15.md",
+    "translation": "translation-1726-07-15.md",
+    "language": "fr",
+    "state": "read",
+    "summary": "A letter of Shah Tahmasp to the Porte asks for peace, provided that it be without the intervention of the Muscovites; Mustafa Effendi is to work on that principle as plenipotentiary.",
+    "note": "All 28 cipher words are given by the clear draft of the time on media 46: not a first reading. Before the draft was used we had 27 right and 1 open."
+   }
+  ],
+  "key_file": "key.tsv",
+  "provenance": "contributed"
+ }
+}

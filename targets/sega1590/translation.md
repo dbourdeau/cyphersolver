@@ -1,6 +1,6 @@
 # English translation
 
-I myself, and outside the parties, have some information on the bishop's bad nature and his leaning towards the opposite party, not so much for reasons of modern politics as from a limping religion. I shall go on temporising as much as I can, making outward shows of feeling for and against him, but slow in execution, meanwhile stirring the parties to spew out all they know and can, [in clear:] so as to be able to inform [Rome] better and resolve more maturely what is fitting in so notable an incident. The last enciphered sentence ("<canonizatorio> della festa ... se non è più che caduto") remains obscure and is not translated.
+I myself, and outside the parties, have some information on the bishop's bad nature and his leaning towards the opposite party, not so much for reasons of modern politics as from a limping religion. I shall go on temporising as much as I can, making outward shows of feeling for and against him, but slow in execution, meanwhile stirring the parties to spew out all they know and can, [in clear:] so as to be able to inform [Rome] better and resolve more maturely what is fitting in so notable an incident. The last enciphered sentence ("<canonizatorio> della festa ... se non è più che caduto") remains obscure and is not translated as a sentence; word for word it says: "<canonizatorio> of the feast that one can hope the our <c> one day, if it is not more than fallen".
 
 ## Second letter: Paris, 16 January 1591 (f. 71r-v)
 

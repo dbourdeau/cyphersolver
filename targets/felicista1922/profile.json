@@ -268,10 +268,10 @@
    "statistical test"
   ],
   "provenance": "contributed",
-  "fraction_read": 0.8525,
+  "fraction_read": 0.8606,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "104 of 122 cipher words. #10770 14/19, #10771 58/67, #10772 32/36. All repaired words are holes. Each obscured word counts once.",
+  "fraction_read_source": "105 of 122 cipher words. #10770 15/19, #10771 58/67, #10772 32/36. All repaired words are holes. Each obscured word counts once.",
   "credits": [
    {
     "who": "vandergalien",
@@ -290,6 +290,13 @@
     "role": "new cipher",
     "note": "Daniel Bourdeau with Codex identified and vetted the three letters as catalogue 10770, 10771 and 10772 in the Archivo de Félix Díaz.",
     "date": "2026-12-13"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "second copy made before opening this folder: #10772 178 of 178 groups, first two passages of #10770 46 of 47; the one difference corrects 49 to 47 (cuarenta); made by Claude Sonnet 5.6 agents for Brice Dudout; no person compared the figures (issue #4065)",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4065"
    }
   ],
   "texts": [
@@ -346,9 +353,9 @@
     "state": "read in part",
     "summary": "Berber reports appointments, an order for his arrest and a new postal address. Guerra may refer to the Ministry of War.",
     "cipher_words": 19,
-    "holes": 5,
-    "read_share": 0.7368,
-    "note": "Count cuarentc, nombamientos, aprencion, cpartado and the doubtful conjunction as holes.",
+    "holes": 4,
+    "read_share": 0.7894,
+    "note": "Count nombamientos, aprencion, cpartado and the doubtful conjunction as holes.",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #2436 (AI agent, for the maintainers); not a person",

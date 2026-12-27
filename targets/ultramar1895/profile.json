@@ -1,0 +1,220 @@
+{
+ "schema_version": 1,
+ "target": "ultramar1895",
+ "title": "Minister of Ultramar to the Governor General of the Philippines, 10 June 1895: two garbled code telegrams with their clear texts",
+ "documents": [
+  {
+   "id": "14266",
+   "read": "read",
+   "shelfmark": "Archivo Histórico Nacional, ULTRAMAR,5339,Exp.49 (views 25, 27, 31, 33, 35)",
+   "date": "10 June 1895",
+   "year": 1895,
+   "country": "Spain",
+   "route": "Minister of Ultramar, Madrid -> Ramón Blanco, Governor General of the Philippines, Manila",
+   "places": {
+    "from": "Madrid",
+    "to": "Manila"
+   },
+   "language": "Spanish",
+   "pages": 5,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear draft of the ministry and decipherment made at Manila on 11 June 1895, both in the same file.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 16,
+    "distinct": 15,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES viewer, 1542233",
+    "image_quality": "good",
+    "notes": "One reading, doubtful digits enlarged and compared across the copies in the file. No person has checked it."
+   }
+  },
+  {
+   "id": "14267",
+   "read": "read",
+   "shelfmark": "Archivo Histórico Nacional, ULTRAMAR,5339,Exp.49 (views 7, 9, 13, 15, 21)",
+   "date": "10 June 1895",
+   "year": 1895,
+   "country": "Spain",
+   "route": "Minister of Ultramar, Madrid -> Ramón Blanco, Governor General of the Philippines, Manila",
+   "places": {
+    "from": "Madrid",
+    "to": "Manila"
+   },
+   "language": "Spanish",
+   "pages": 5,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear draft of the ministry and decipherment made at Manila on 11 June 1895, both in the same file.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 13,
+    "distinct": 13,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES viewer, 1542233",
+    "image_quality": "good",
+    "notes": "One reading, doubtful digits enlarged and compared across the copies in the file. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Four-digit code book in alphabetical order, starting near 8786 and running past 9999 to about 8281. Groups stand for words, syllables and endings, between words in clear.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "separation": "mixed"
+  },
+  "distinct_symbols": 28,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "word parts",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "partial",
+  "notes": "distinct_symbols counts the groups sent. Four more values (9048, 6549, 7310, 7594) come from groups garbled on the cable, which Manila looked up in its book."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Clear drafts (views 9, 35) and Manila's decipherments (views 15, 27) in the same file.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Brice Dudout directed the work. Claude agents read the images, aligned the texts and wrote the files. No person has checked them.",
+  "tools": [
+   "PARES viewer",
+   "order_test/order_test.py"
+  ],
+  "models": [
+   "Claude Opus 5.6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "The groups of the Madrid copies, the Manila sheets and the repetitions set against the clear drafts and Manila's decipherments: 32 groups, three of them open (4777, 3723, 5654).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Alphabetical order of 15 whole words around the circle of 10,000 numbers: score 1.00, best of 100,000 shuffles 0.90. The order had been noticed before the protocol was sealed.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "read from existing decipherment",
+  "method_basis": "Clear drafts and decipherments of June 1895 in the same file; the 32 code groups were taken from them.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "first_break": false,
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "Transcription and code groups, with Claude agents",
+    "date": "2026-12-26"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear drafts of the Ministry of Ultramar and decipherments made at Manila, June 1895"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "4777, 3723 and 5654",
+    "blocker": "open-codes",
+    "detail": "Manila's word and the ministry's draft disagree; every copy has the same number."
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "14266",
+    "label": "Telegram 14266: the Mexican pesos",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "cipher_markup": "⟦⟧",
+    "summary": "The minister asks how many Mexican pesos the treasuries and other chests of the Philippines hold.",
+    "reading_review": {"grade": "A", "by": "PR review of #4226 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "The ministry's own clear draft; connected Spanish."},
+    "note": "The reading is the ministry's clear draft of 1895."
+   },
+   {
+    "doc": "14267",
+    "label": "Telegram 14267: the Mint",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "cipher_markup": "⟦⟧",
+    "summary": "The minister asks about the steam engine of the Manila Mint and whether the staff can assemble the new presses.",
+    "reading_review": {"grade": "A", "by": "PR review of #4226 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "The ministry's own clear draft; connected Spanish."},
+    "note": "The reading is the ministry's clear draft of 1895."
+   }
+  ]
+ }
+}

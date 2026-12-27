@@ -1,6 +1,6 @@
 # brodowski1921no578: Stefan Brodowski (relaying VKPD Zentrale) to Wilhelm Koenen at Comintern Moscow, Berlin to Moscow, 29 June 1921: SWET-Latin Radiogram Nr 578 protesting Curt Stroemer's reports on Comintern disavowal of the March Action (CAW-WBH I.301.8.660/3 pp. 76, 73, catalogue 9050)
 
-Status: read in part (strict cipher-word share `61 / 81 = 75.31%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921_latin/key.tsv` table and 26-column SWET Order `045`; `426 / 445 = 95.7%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `61 / 81 = 75.31%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921_latin/key.tsv` table and 26-column SWET Order `045`; `426 / 445 = 95.7%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

@@ -289,6 +289,13 @@
    ],
    "what": "The six dispatches copied again from 5,000-pixel scans by two agents without key or clear text, a third settling 11 groups. 132 of the 1,952 groups on which the first two copies agreed were wrong. Same rule and thresholds: 211 values (170 before); second run on no. 39, not blind, 35 of 39 right (permutations 2.17 on average, 7 at most, p = 0.001). R2034: 43~ = correspondentie added, 35 of 67 groups.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "statistics",
+   "technique": ["key-structure hypothesis", "statistical test"],
+   "what": "Team CIARA (issue #4090): inside a column of 77 rows the words run alphabetically (0.888 of 1,385 pairs; 61 of 79 later values between their neighbours). Counted again by the maintainers with the same figures. Five proposals for R2034, counted as holes.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -369,20 +376,20 @@
     "cipher_words": 63,
     "holes": 31,
     "clear_markup": "⟨⟩",
-    "summary": "Written on 30 July 1803—two days after Hogendorp's ciphered dispatch of 5 July 1803 (R1942, exhibited 28 July 1803) asked for a replacement cipher via a secure opportunity—cipher clerk Lodewijk van Toulon's partially decoded note names Russia ('Rusland'), a new cipher ('Nieuw Cijffer'), 'secuure ... te maaken', an opportunity ('gelegenheid'), and a cipher between certain recipients ('Cijffer tusschen eenige'); seven groups added on 23 Dec 2026 (Berlyn, eene, op, over, zo, geen, te) and one on 24 Dec (correspondentie) bring it to 35 of 67; 9 proposals are marked doubtful and 23 groups remain open, so the letter stays decoded, not read.",
-    "note": "Decoded, not read (CONTRIBUTING.md): 35 of 67 active cipher groups sure (0.522); in reading.md (clear_markup=⟨⟩), joining [?Staats] (51-52) and [?gebruiken] (56-59) leaves 32 sure words and 31 holes (8 doubtful + 23 open) = 32/63 (0.508)."
+    "summary": "Written on 30 July 1803—two days after Hogendorp's ciphered dispatch of 5 July 1803 (R1942, exhibited 28 July 1803) asked for a replacement cipher via a secure opportunity—cipher clerk Lodewijk van Toulon's partially decoded note names Russia ('Rusland'), a new cipher ('Nieuw Cijffer'), 'secuure ... te maaken', an opportunity ('gelegenheid'), and a cipher between certain recipients ('Cijffer tusschen eenige'); seven groups added on 23 Dec 2026 (Berlyn, eene, op, over, zo, geen, te) and one on 24 Dec (correspondentie) bring it to 35 of 67; 14 proposals are marked doubtful and 18 groups remain open, so the letter stays decoded, not read.",
+    "note": "Decoded, not read (CONTRIBUTING.md): 35 of 67 active cipher groups sure (0.522); in reading.md (clear_markup=⟨⟩), joining [?Staats] (51-52) and [?gebruiken] (56-59) leaves 32 sure words and 31 holes (13 doubtful + 18 open) = 32/63 (0.508)."
    }
   ],
   "gaps": [
    {
-    "item": "23 open active text groups",
+    "item": "18 open active text groups",
     "blocker": "needs-physical-access",
     "detail": "not fixed by the St Petersburg pairs read so far in NA 2.01.08 inv. 317-318; more pairs may give some, the physical booklet NA 2.21.045 inv. 34313 (or NA 2.21.227/335 / Museum voor Communicatie B1 392) all"
    },
    {
-    "item": "9 probable active text groups (739, 37, 326-, 461-, 824-, 222-, 519~, 924+, 727\"_)",
+    "item": "14 probable active text groups (897\", 51, 859~, 585^, 877-, 739, 37, 326-, 461-, 824-, 222-, 519~, 924+, 727\"_)",
     "blocker": "needs-physical-access",
-    "detail": "[?eene], [?wijze], [?tegenwoordige], [?stellen], [?voor], [?-s], [?ge-], [?-bru-], [?Ministers]: counted as holes until checked against more pairs or the physical booklet NA 2.21.045 inv. 34313"
+    "detail": "[?naar], [?zelden], [?gevonden], [?reden], [?vertrouwen] (order of the code book, issue #4090), [?eene], [?wijze], [?tegenwoordige], [?stellen], [?voor], [?-s], [?ge-], [?-bru-], [?Ministers]: counted as holes until checked against more pairs or the physical booklet NA 2.21.045 inv. 34313"
    }
   ],
   "credits": [
@@ -403,6 +410,13 @@
     "role": "transcription",
     "note": "six more cipher and clear pairs of NA 2.01.08 inv. 318 transcribed twice; values drawn from them passed one held-out test (23 of 27) and add seven groups to R2034",
     "date": "2026-12-23"
+   },
+   {
+    "who": "teamciara",
+    "role": "historical research",
+    "note": "Order of the code book: within a column of 77 rows the words run alphabetically; five proposed values for R2034 from it (naar, zelden, gevonden, reden, vertrouwen), counted as holes; made by Claude Opus 5.5, no person took part (issue #4090)",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4090"
    }
   ],
   "notes": "Key recovered in part (457 conflict-free HIGH lexical entries) from seven same-key St Petersburg dispatches in NA 2.01.08 inv. 317-318 and validated cold on held-out dispatch 318:0063-0064 (LCS z +20.18); applied to R2034, it resolves 27 of 67 active cipher groups (40.3% tokens; 24/63 = 38.1% standalone whole-word slots under compound segmentation; recorded as decoded, not read because 30 groups remain open). The three words previously carried from Berlin R1944/R1946 (handen, brengen, niet) and Sillem's R1942 paraphrase conjecture (907^ 934\" = zoo wonderlijk) are withdrawn (13/14 Berlin mismatch; 907^ 934\" = staat maaken in R1942). 23 Dec 2026: six more pairs bring R2034 to 34 of 67 groups and 31 of 63 word slots; still decoded, not read."

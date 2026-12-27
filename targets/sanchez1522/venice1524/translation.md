@@ -1,0 +1,5 @@
+# Alonso Sánchez to Charles V, Venice, 6 May 1524: English translation of letter 2
+
+Working translation by an AI model, not checked by a person. Cipher words between ** **.
+
+From letters of the Duke of Milan to his ambassador here I learnt that **the proveditor of this republic was making some difficulty about going forward with the army, because it seemed to him to be beyond what they are bound to do. I went to those of this republic about it, and they told me that the proveditor had already come to terms with the Viceroy, and that for the good of the enterprise** they had ordered him **to go forward together** with Your Majesty's most fortunate army. **It is true that, as someone had hinted to him at entering France, that was not right; but that one and two and three [?marches]** together with Your Majesty's army **he would make, until it was seen what the enemy would do; and further that they should not turn back until all the lands of the state of Milan had been wholly recovered.**

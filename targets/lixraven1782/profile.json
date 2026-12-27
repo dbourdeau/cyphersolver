@@ -1,0 +1,204 @@
+{
+ "schema_version": 1,
+ "target": "lixraven1782",
+ "title": "Jan LixRaven, Curaçao, to the Ten of the Dutch West India Company, 25 May 1782: a cipher alphabet taken from the governor's own instruction",
+ "documents": [
+  {
+   "id": "lixraven-1782-05-25",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.05.01.02 (Second West India Company), inv. 612, scans 113 and 115",
+   "date": "25 May 1782",
+   "year": 1782,
+   "country": "Dutch Republic",
+   "route": "Curaçao -> Amsterdam",
+   "places": {
+    "from": "Curaçao",
+    "to": "Amsterdam"
+   },
+   "language": "Dutch",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 1036,
+    "distinct": 24,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans, 5000 pixels wide",
+    "image_quality": "good",
+    "notes": "Three transcriptions by AI agents, the last one frozen before the others or the key were opened; about ten signs differed and were settled on the image. Two signs stay doubtful (c or e) and one is blotted."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Simple substitution, one sign for one letter, word division kept: the cipher alphabet is the order in which new letters occur in a passage of the instruction for the director of Curaçao; ij is one letter, a drawn triangle stands for j.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 24,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "kept",
+  "doubled_letters": "written twice",
+  "notes": "Letters q and x do not occur."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No decipherment, clear copy or edition found in the archive's machine-read pages or in the literature consulted. The recipe of the key is in the writer's letter of 13 November 1781 (inv. 611 scan 501) and in article 15 of the instruction (inv. 94 scan 271), found after the reading.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling directed the search of the Dutch colonial archives; AI agents found the letter, read the images, found the key and checked it. No person has checked the signs against the images.",
+  "tools": [
+   "solve.py (hill climbing on Dutch 4-letter statistics)",
+   "derive_key.py",
+   "decode.py",
+   "count.py",
+   "replay.py (docs/_replay.py)"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "solver",
+   "technique": [
+    "frequency analysis",
+    "manual reconstruction"
+   ],
+   "what": "Andrew Beling, with AI agents: the page found by a search of machine-read pages for text that is not Dutch; key built first from the garbled machine text, then from a transcription of the images.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Andrew Beling, with AI agents: a second agent transcribed the 1,036 signs again from the images and hashed the file before opening the first transcription or the key; about ten differences settled on the image.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "solver",
+   "technique": [
+    "hill climbing",
+    "language-model scoring"
+   ],
+   "what": "Andrew Beling, with AI agents: key searched on the frozen transcription with nothing but the cipher and Dutch letter statistics from two other archives: 40 of 40 random starts reach one key, 24 of 24 signs as before.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Andrew Beling, with AI agents: 20 copies with the signs shuffled, 40 starts each: best -1.497 a letter against -0.755 for the letter. Key from the first 106 words gives 104 of the other 106 words as the full key does; known words 85.5% against at most 28.9% for 200 shuffled keys.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Andrew Beling, with AI agents: the writer's own description of the cipher found in the letter of 13 November 1781 (inv. 611 scan 501); the passage it names, article 15 of the instruction for the director (inv. 94 scan 271), gives the same alphabet, 23 letters of 23.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Andrew Beling, with AI agents: no clear copy, decipherment, answer or edition found; the secret letter of 26 November 1781 in cipher is recorded in the resolutions but was not found.",
+   "result": "partial"
+  },
+  {"date": "2026-12-25", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1036 tokens, 24 types, nl-modern order 4: reading -2.733 per letter; random keys -7.169 (z 8.3); key annealed onto shuffled ciphertext best -4.752 (mean -4.848, z 43.7); annealer on the real text -2.613. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-25", "model": "nl-modern", "file": "validation.tsv", "tokens": 1036, "types": 24, "tokens_per_type": 43.17, "score": -2.733, "nulls": {"random keys": {"n": 200, "mean": -7.169, "sd": 0.532, "max": -5.818, "z": 8.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.848, "sd": 0.048, "max": -4.752, "z": 43.7, "p": 0.1429}}, "power": -2.613, "verdict": "pass", "notes": "claimed per-occurrence score -2.733; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.613"}, 
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key found from the enciphered letters alone with Dutch letter statistics (solve.py); the text the alphabet was made from was found afterwards and gives the same 23 letters.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.977,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "count.py on words.tsv: 209 of 214 cipher words given by key.tsv with every sign sure; two words with a sign that can be c or e, one blotted sign and two slips of the writer are not counted.",
+  "key_evidence": "The writer's own description of the cipher (inv. 611 scan 501) and the passage it names (inv. 94 scan 271, key_source.txt) give the same alphabet, 23 letters of 23 (derive_key.py).",
+  "verification": ["matched control", "key confirms", "statistical test"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "Andrew Beling, with AI agents: letter located, transcribed and read; key and its source found"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "one doubtful sign each in convooy (R03) and overige (R13), one blotted sign in zulk (R16)",
+    "blocker": "needs-physical-access",
+    "detail": "Open on the best scan; the letter in the binding would have to be looked at. The sense is not in doubt."
+   },
+   {
+    "item": "two slips of the writer: zye for zyn (L25), defenie for defensie (L26)",
+    "blocker": "too-short",
+    "detail": "The signs are clear, so no better image helps; a duplicate of the letter would settle them and none was found."
+   }
+  ],
+  "key_file": [
+   "key.tsv"
+  ],
+  "texts": [
+   {
+    "doc": "lixraven-1782-05-25",
+    "reading_review": {"grade": "A", "by": "PR review of #3961 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as Dutch sentences: connected, 209 of 214 cipher words from the key; five marked. Fourteen lines compared with scan 113."},
+    "label": "Jan LixRaven to the Ten of the West India Company, Curaçao, 25 May 1782 (enciphered part)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "nl",
+    "state": "read",
+    "read_share": 0.977,
+    "cipher_words": 214,
+    "holes": 5,
+    "cipher_markup": "⟦⟧",
+    "summary": "At the alarm of 16 April 1782 only about 200 burghers and 130 free negroes and mulattoes of Curaçao came under arms, half or less of what was due; without strong help from Europe the island cannot be defended, and once the merchant ships leave there are no men for the guns.",
+    "note": "Five words not counted: two with a sign that can be c or e, one blotted sign, two slips of the writer; the sense of all five is plain."
+   }
+  ],
+  "notes": "No images are included; the scans are open on the site of the Nationaal Archief."
+ }
+}

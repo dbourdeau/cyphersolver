@@ -394,7 +394,8 @@
    ],
    "result": "partial",
    "what": "Maintainer review (round 12) of PR #1140 against Brice Dudout's adjudication of 2 Dec 2026 (dudout/adjudication_PR1140_en.md). The addendum's scan-checked rows differ from it at the 6 'ours' places (R8490 C05, R8495 R02, R05, R09 pos. 2, R11, R15) and at E18a pos. 2 (back to {7|I}); the closed rho of these letters is not the glossed M, and the centred T of R8490 C06/C07 is not the glossed Gamma. Counts re-made with prabal_addendum/scripts/count_after_review.py (review_overlay.tsv takes 19 words out of the sure class: 3 on both tracks, 16 on the scan-checked track): untouched dudout/frozen 54/166 without L, 61/166 with L=l/p firm; scan-checked rows 58/166 ultra-strict, 69/166 with L=l/p firm (author: 57, 64, 69, 88). Test B rerun on adjudicated rows (prabal_addendum/adjudicated/, scripts/test_b2_adjudicated.py): -3.0175 per character (was -2.9025), Z = +6.26 against 1,000 alphabet permutations, Z = +21.07 against 200 shuffles; Test A unchanged (-3.2109, Z = +5.53). Denominators are Brice's 13 Nov slots (R8496 30, now 32). Class unchanged: decoded, not read."
-  }
+  },
+  {"date": "2026-12-26", "kind": "hypothesis", "technique": ["contextual inference"], "what": "Issue #4201 (Andrew Sabo, with Claude): shot for R8495 R09a, preise (praise) for the last word of R8495 R11, a Scot for R8492 E19b, sarving for E09c, meid for the last word of E18. Checked against the rows and prabal_addendum/key.tsv, no image opened: the values allow all five; none is counted. Class unchanged.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -503,7 +504,8 @@
     "note": "adjudication of the 36 differences of PR #1140 on the images, two blind shape plates (2 Dec 2026), revised R8496 count (dudout/adjudication_PR1140_en.md, plate_0212_en.md, reading_R8496.md)",
     "date": "2026-12-03",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1210"
-   }
+   },
+   {"who": "sabo", "role": "identification", "date": "2026-12-26", "source": "https://github.com/dbourdeau/cyphersolver/issues/4201", "note": "proposed shot and preise (R8495) and a Scot (R8492) for three open or disputed words, from the transcribed signs only, with Claude; proposals, not counted"}
   ],
   "texts": [
    {

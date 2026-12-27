@@ -22,7 +22,7 @@
     "partial": false
    },
    "length": {
-    "tokens": 2243,
+    "tokens": 2238,
     "unit": "symbols",
     "measured": true,
     "file": "beling/transcription"
@@ -31,7 +31,7 @@
     "by": "llm from images",
     "source": "wainut/f406_brienne_copy.txt (Brienne 13 fol. 171r lower part to 172v) and wainut/cipher_lines.txt (first cipher stretches of ff. 406 and 404)",
     "image_quality": "good",
-    "notes": "The clear copy is transcribed up to the end of fol. 172v; fol. 173r (the end of the letter) is not. Of the cipher leaf only the first stretches (f. 406 cipher l. 1, two pieces of l. 2, and f. 404 l. 3) are transcribed and decrypted with Tomokiyo's key; about 18 further cipher lines on f. 406 are not, and where the cipher block ends is not fixed. 12 Nov 2026 (beling/): the whole cipher block transcribed sign by sign, blind to the copies, one reader per part, with one sign catalogue: beling/transcription/round1_catalogue/f406r_cipher.tsv, f406v_cipher.tsv and round2/f406v_411v_cipher.tsv (f. 406v rows). length counts those signs (scripts/build_key_v2.py tokens()); the older files directly in beling/transcription/ are the round-1 readings before the catalogue renaming."
+    "notes": "The clear copy is transcribed up to the end of fol. 172v; fol. 173r (the end of the letter) is not. Of the cipher leaf only the first stretches (f. 406 cipher l. 1, two pieces of l. 2, and f. 404 l. 3) are transcribed and decrypted with Tomokiyo's key; about 18 further cipher lines on f. 406 are not, and where the cipher block ends is not fixed. 12 Nov 2026 (beling/): the whole cipher block transcribed sign by sign, blind to the copies, one reader per part, with one sign catalogue: beling/transcription/round1_catalogue/f406r_cipher.tsv, f406v_cipher.tsv and round2/f406v_411v_cipher.tsv (f. 406v rows). length counts those signs (scripts/build_key_v2.py tokens()); the older files directly in beling/transcription/ are the round-1 readings before the catalogue renaming. 25 Dec 2026: these files now hold the settled signs (second blind reading by KubaFracek with Claude); length counts them; the files of 12 Nov 2026 are in beling_2026-11-12/."
    },
    "read": "read in part"
   },
@@ -53,7 +53,7 @@
     "partial": false
    },
    "length": {
-    "tokens": 3995,
+    "tokens": 3977,
     "unit": "symbols",
     "measured": true,
     "file": "beling/transcription"
@@ -62,7 +62,7 @@
     "by": "llm from images",
     "source": "wainut/f410_brienne_copy.txt (Brienne 13 fol. 193v, 194r and the first lines of 194v) and wainut/cipher_lines.txt (first two cipher lines of f. 410)",
     "image_quality": "good",
-    "notes": "The clear copy is transcribed except most of fol. 194v. Of the cipher leaf only its first two cipher lines (72 signs) are transcribed and decrypted with Tomokiyo's key; about 23 further cipher lines are not, and where the cipher block ends is not fixed. 12 Nov 2026 (beling/): the whole cipher block transcribed sign by sign, blind to the copies, one reader per part, with one sign catalogue: beling/transcription/round1_catalogue/f410r_cipher.tsv and round2/f410v_cipher.tsv, f411r_cipher.tsv, f406v_411v_cipher.tsv (f. 411v rows). length counts those signs (scripts/build_key_v2.py tokens()); the older files directly in beling/transcription/ are the round-1 readings before the catalogue renaming."
+    "notes": "The clear copy is transcribed except most of fol. 194v. Of the cipher leaf only its first two cipher lines (72 signs) are transcribed and decrypted with Tomokiyo's key; about 23 further cipher lines are not, and where the cipher block ends is not fixed. 12 Nov 2026 (beling/): the whole cipher block transcribed sign by sign, blind to the copies, one reader per part, with one sign catalogue: beling/transcription/round1_catalogue/f410r_cipher.tsv and round2/f410v_cipher.tsv, f411r_cipher.tsv, f406v_411v_cipher.tsv (f. 411v rows). length counts those signs (scripts/build_key_v2.py tokens()); the older files directly in beling/transcription/ are the round-1 readings before the catalogue renaming. 25 Dec 2026: these files now hold the settled signs (second blind reading by KubaFracek with Claude); length counts them; the files of 12 Nov 2026 are in beling_2026-11-12/."
    },
    "read": "read in part"
   }
@@ -317,16 +317,7 @@
    "what": "Integration check of PR #446: every script re-run (hashes of both frozen lists check, all outputs identical); an independent decoder written from key_v2.tsv and the round-2 files gives 0.8939 on the held-out lines (f. 406 0.9048, ff. 410-411 0.8923); about 100 groups of f. 410v ll. 5-6 and f. 411r ll. 20-21 compared with the Gallica image without a clear disagreement. Round 1 stands as a fail; round 2 as a pass by the contributor's record. Method set to key recovered from external plaintext (the copy), read share to the strict 0.908, key partial.",
    "result": "worked"
   },
-  {
-   "date": "2026-11-12",
-   "kind": "verification",
-   "technique": [
-    "statistical test",
-    "language-model scoring"
-   ],
-   "what": "Statistical validation (docs/_validate.py): 6198 tokens, 91 types, fr-1600-letters order 4: reading -2.119 per letter; random keys -4.66 (z 7.1); key annealed onto shuffled ciphertext best -2.821 (mean -2.835, z 100.1); annealer on the real text -2.258. Verdict: pass.",
-   "result": "worked"
-  },
+  {"date": "2026-12-25", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 6175 tokens, 92 types, fr-1600-letters order 4: reading -1.993 per letter; random keys -4.736 (z 7.4); key annealed onto shuffled ciphertext best -2.835 (mean -2.851, z 91.0); annealer on the real text -2.663. Verdict: pass.", "result": "worked"},
   {
    "date": "2026-11-28",
    "kind": "verification",
@@ -344,56 +335,27 @@
    "kind": "verification",
    "what": "Second blind sign-by-sign transcription of all 148 cipher lines of ff. 406 and 410-411 by Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek), compared with Andrew Beling's: 5,840 of 6,267 aligned signs equal (0.932). Of 265 places that change the value, 102 go to the blind reading, 98 to the existing one, 11 to a third, 54 open. Key unchanged, the settled reading matches the copies at 0.921 (f. 406) and 0.922 (ff. 410-411), in-sample. The y sign is two shapes, u-headed = o and v-headed = y/i (as in Tomokiyo's key); crossed yy = mm (7 of 7 places) and barred 6b = nn (4 of 4) are proposed; with these 0.928 and 0.931. Files in verification_kubafracek/; main files, key and fraction_read unchanged. AI-assisted, no human palaeographer.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Settled signs and three new values put into the main transcription and key, as proposed by Daniel Bourdeau (PR #3522), by Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek): y split into yu = o and y = y, crossed yy+ = mm, barred 6b+ = nn. Counted again from the files with Andrew Beling's full_decrypt.py: old files 2,509/2,768 and 4,526/4,983 (0.906, 0.908), new 2,565/2,763 and 4,629/4,972 (0.928, 0.931), together 7,194/7,735 (0.930), in-sample. Random sample of 48 of the 265 places looked at again without the earlier decision, 46 usable: of 38 settled ones 32 the same, 5 undecided, 1 the other way (open again); 8 were open and stay open. 55 places are open. Old files and scripts in beling_2026-11-12/. AI-assisted, no human palaeographer.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "validation": {
-   "date": "2026-11-12",
-   "model": "fr-1600-letters",
-   "file": "validation.tsv",
-   "tokens": 6198,
-   "types": 91,
-   "tokens_per_type": 68.11,
-   "score": -2.119,
-   "nulls": {
-    "random keys": {
-     "n": 200,
-     "mean": -4.66,
-     "sd": 0.356,
-     "max": -3.775,
-     "z": 7.1,
-     "p": 0.005
-    },
-    "shuffled refit": {
-     "n": 6,
-     "mean": -2.835,
-     "sd": 0.007,
-     "max": -2.821,
-     "z": 100.1,
-     "p": 0.1429
-    }
-   },
-   "power": -2.258,
-   "verdict": "pass",
-   "notes": "claimed per-occurrence score -2.096; polyphony 0.0; 40 unread tokens left out; annealer on the real text from random keys reached -2.258"
-  },
+  "validation": {"date": "2026-12-25", "model": "fr-1600-letters", "file": "validation.tsv", "tokens": 6175, "types": 92, "tokens_per_type": 67.12, "score": -1.993, "nulls": {"random keys": {"n": 200, "mean": -4.736, "sd": 0.369, "max": -3.835, "z": 7.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.851, "sd": 0.009, "max": -2.835, "z": 91.0, "p": 0.1429}}, "power": -2.663, "verdict": "pass", "notes": "claimed per-occurrence score -1.971; polyphony 0.0; 40 unread tokens left out; annealer on the real text from random keys reached -2.663"},
   "method": "key recovered based on plaintext from external sources",
-  "method_basis": "Tomokiyo's key for Maisse's Cipher (1592-1593), applied unchanged to both whole cipher blocks, fails the pre-registered test (0.818 against 0.85; round 1). A key rebuilt from the round-1 lines against the clear copies of the same two letters in Brienne 13 (BnF NAF 6984, another volume; found by Arya Patel, PR #7, and transcribed by WAINUT and Andrew Beling) passes on 84 held-out lines (0.894, best of 200 shuffled keys 0.149; round 2). The full key, built afterwards from all lines, gives 0.908 of the decrypted letters as the copy's letters. What reads as sentences in the French is the clear copy; the cipher itself is read by that key to 0.908 of letters, under the 95% bar, so class read in part. The order of events (key frozen before round 2) is by the contributor's record (hashes in beling/results, self-declared times).",
+  "method_basis": "Tomokiyo's key for Maisse's Cipher (1592-1593), applied unchanged to both whole cipher blocks, fails the pre-registered test (0.818 against 0.85; round 1). A key rebuilt from the round-1 lines against the clear copies of the same two letters in Brienne 13 (BnF NAF 6984, another volume; found by Arya Patel, PR #7, and transcribed by WAINUT and Andrew Beling) passes on 84 held-out lines (0.894, best of 200 shuffled keys 0.149; round 2). The full key, built afterwards from all lines, gives 0.908 of the decrypted letters as the copy's letters. What reads as sentences in the French is the clear copy; the cipher itself is read by that key to 0.908 of letters, under the 95% bar, so class read in part. The order of events (key frozen before round 2) is by the contributor's record (hashes in beling/results, self-declared times). 25 Dec 2026: with the settled signs and three new values the full key gives 0.930, also in-sample and still under the 95% bar.",
   "contribution": [
    "catalogue correction",
    "transcription",
    "key extended or corrected"
   ],
   "class": "read in part",
-  "fraction_read": 0.908,
-  "verification": [
-   "contemporary decipherment",
-   "historical consistency",
-   "independent clear copy",
-   "key confirms",
-   "statistical test"
-  ],
-  "notes": "Split 14 Oct 2026 from maisse1592. History: 22 Oct 2026 reading audit (copies not transcribed: decoded, not read); 27 Oct 2026 WAINUT: copies transcribed except fol. 173r and most of 194v, Tomokiyo's key applied to six stretches (128 signs), read in part. 11-12 Nov 2026 (Andrew Beling, beling/): both cipher blocks transcribed blind, 6,238 signs (f. 406: 54 lines, ff. 410-411: 93 lines, not about 18 and 23); Tomokiyo's key failed round 1 (0.818); a rebuilt key passed round 2 on held-out lines (0.894); full key (pi = o, the zeta-sign = et, 13 signs added); copies finished and read twice; whole-letter readings and English translations. 12 Nov 2026 integration check: all figures re-run and reproduced, own second decoder 0.8939, two crops of f. 410v and f. 411r compared with the transcription without disagreement. Strict read figure 0.908 (share of decrypted letters equal to the clear copy); the contributor's 0.989 is the share of signs that take any value. Read in part until a second reading of the cipher lines.",
+  "fraction_read": 0.93,
+  "verification": ["contemporary decipherment", "historical consistency", "independent clear copy", "key confirms", "statistical test"],
+  "notes": "Split 14 Oct 2026 from maisse1592. History: 22 Oct 2026 reading audit (copies not transcribed: decoded, not read); 27 Oct 2026 WAINUT: copies transcribed except fol. 173r and most of 194v, Tomokiyo's key applied to six stretches (128 signs), read in part. 11-12 Nov 2026 (Andrew Beling, beling/): both cipher blocks transcribed blind, 6,238 signs (f. 406: 54 lines, ff. 410-411: 93 lines, not about 18 and 23); Tomokiyo's key failed round 1 (0.818); a rebuilt key passed round 2 on held-out lines (0.894); full key (pi = o, the zeta-sign = et, 13 signs added); copies finished and read twice; whole-letter readings and English translations. 12 Nov 2026 integration check: all figures re-run and reproduced, own second decoder 0.8939, two crops of f. 410v and f. 411r compared with the transcription without disagreement. Strict read figure 0.908 (share of decrypted letters equal to the clear copy); the contributor's 0.989 is the share of signs that take any value. Read in part until a second reading of the cipher lines. 25 Dec 2026: the second reading was made on 24 Dec and its settled signs are now in the main files; strict figure 0.930 (in-sample), 55 places open.",
   "provenance": "contributed",
   "credits": [
    {
@@ -460,6 +422,12 @@
     "role": "verification",
     "note": "second blind reading of all 148 cipher lines (0.932 agreement), 265 places looked at again on the image, y split into two signs, crossed yy = mm, barred 6b = nn; with Claude (Anthropic) through Claude Code",
     "date": "2026-12-24"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "note": "settled signs and three new values (y split, crossed yy = mm, barred 6b = nn) put into Andrew Beling's transcription and key, and the count made again; with Claude (Anthropic) through Claude Code",
+    "date": "2026-12-25"
    }
   ],
   "texts": [
@@ -482,8 +450,8 @@
     "translation": "beling/translation_f406.md",
     "language": "fr",
     "state": "read in part",
-    "summary": "Henri IV to Maisse at Venice, Chartres, 8 Feb 1593. In clear: he has answered every despatch and noted their dates, and has written to the Grand Seigneur and his ministers (Maisse may read the letter to Breves if he kept the copy of the cipher). In cipher (54 lines, from \"Le surplus de voz lettres\" to the end): Rome, Pisany's arrival in Italy and the war in Piedmont, with a letter and a further charge for Lesdiguieres; Gondi at Nancy with the King's passport; the King's journey to Tours and Saumur; a fund to keep the garrisons round Paris for a year; the duc de Mayenne gone to meet the foreign army under Count Charles while the Paris assembly waits; the King's declaration against the convocation. The French of the cipher part is the Brienne 13 copy; the cipher decrypts to it at 0.908 of letters.",
-    "note": "Read in part: the letter's end (Brienne 13 fol. 173r) and the end of the cipher block are not transcribed, and only the start of the cipher block (four stretches, 56 signs) is transcribed and decrypted. read_share is not given because the share of the whole letter is not known. The copy's lines checked a second time, independently: the heading and opening on fol. 171r and the line 'Le surplus de voz lettres ... du voiage'; the rest is one reading. Images: cipher leaf f. 406 https://gallica.bnf.fr/ark:/12148/btv1b90074656/f457.item, twin f. 404 https://gallica.bnf.fr/ark:/12148/btv1b90074656/f455.item, Brienne 13 copy https://gallica.bnf.fr/ark:/12148/btv1b100904592/f176.item. Replaces the earlier entry (decoded, not read, images only; reading audit 22 Oct 2026). No reading_review: the state is read in part. 12 Nov 2026 (Andrew Beling, beling/): the copy is now transcribed to the end (fol. 173r-v) and read twice; the cipher block is fixed at leaf ll. 23-43 of the recto and ll. 1-33 of the verso (54 lines, 2,243 signs), all transcribed blind and decrypted (beling/results/full_decryption.txt, letter 406; the verso lines are in round2/f406v_411v_cipher.tsv up to l. 33). 12 Nov 2026: the whole-letter reading and English translation are beling/reading_f406.md and translation_f406.md, which give the whole letter (WAINUT's partial files remain in wainut/, unchanged). 12 Nov 2026 integration: the French of the part that is in cipher is the clear Brienne copy; the cipher decrypts to the copy's letters at 0.908 (strict read figure), so this stays read in part.",
+    "summary": "Henri IV to Maisse at Venice, Chartres, 8 Feb 1593. In clear: he has answered every despatch and noted their dates, and has written to the Grand Seigneur and his ministers (Maisse may read the letter to Breves if he kept the copy of the cipher). In cipher (54 lines, from \"Le surplus de voz lettres\" to the end): Rome, Pisany's arrival in Italy and the war in Piedmont, with a letter and a further charge for Lesdiguieres; Gondi at Nancy with the King's passport; the King's journey to Tours and Saumur; a fund to keep the garrisons round Paris for a year; the duc de Mayenne gone to meet the foreign army under Count Charles while the Paris assembly waits; the King's declaration against the convocation. The French of the cipher part is the Brienne 13 copy; the cipher decrypts to it at 0.928 of letters.",
+    "note": "Read in part: the letter's end (Brienne 13 fol. 173r) and the end of the cipher block are not transcribed, and only the start of the cipher block (four stretches, 56 signs) is transcribed and decrypted. read_share is not given because the share of the whole letter is not known. The copy's lines checked a second time, independently: the heading and opening on fol. 171r and the line 'Le surplus de voz lettres ... du voiage'; the rest is one reading. Images: cipher leaf f. 406 https://gallica.bnf.fr/ark:/12148/btv1b90074656/f457.item, twin f. 404 https://gallica.bnf.fr/ark:/12148/btv1b90074656/f455.item, Brienne 13 copy https://gallica.bnf.fr/ark:/12148/btv1b100904592/f176.item. Replaces the earlier entry (decoded, not read, images only; reading audit 22 Oct 2026). No reading_review: the state is read in part. 12 Nov 2026 (Andrew Beling, beling/): the copy is now transcribed to the end (fol. 173r-v) and read twice; the cipher block is fixed at leaf ll. 23-43 of the recto and ll. 1-33 of the verso (54 lines, 2,243 signs), all transcribed blind and decrypted (beling/results/full_decryption.txt, letter 406; the verso lines are in round2/f406v_411v_cipher.tsv up to l. 33). 12 Nov 2026: the whole-letter reading and English translation are beling/reading_f406.md and translation_f406.md, which give the whole letter (WAINUT's partial files remain in wainut/, unchanged). 12 Nov 2026 integration: the French of the part that is in cipher is the clear Brienne copy; the cipher decrypts to the copy's letters at 0.908 (strict read figure), so this stays read in part. 25 Dec 2026: the transcription and decryption now hold the settled signs (0.928 of letters, in-sample).",
     "reading_review": {
      "grade": "B",
      "by": "Andrew Beling, with two independent AI-agent readings (Claude)",
@@ -511,8 +479,8 @@
     "translation": "beling/translation_f410.md",
     "language": "fr",
     "state": "read in part",
-    "summary": "Henri IV to Maisse, Mantes, 27/28 Apr 1593. In clear: he acknowledges Maisse's letters of 20 Feb, 7 and 23 Mar (one courier held by the duc de Nevers in Champagne) and assures him that his absence will cost him nothing. In cipher (93 lines, from \"L'experience\" to the end): experience has proved Maisse right about the affairs of Rome; the King will not yet recall Cardinal de Gondi or the marquis de Pisany; the Grand Seigneur's letters received; Lancosme to be carried off; the Chaous and the enterprise of Signa; 20,000 ecus for the presents of the Levant; Lesdiguieres and the title in Piedmont; the conference with the Paris assembly. The French of the cipher part is the Brienne 13 copy; the cipher decrypts to it at 0.908 of letters.",
-    "note": "Read in part: only the first lines of Brienne 13 fol. 194v are transcribed, where the cipher block ends is not fixed, and only its first two lines (72 signs) are transcribed and decrypted. read_share is not given because the share of the whole letter is not known. The copy's lines checked a second time, independently: the heading and 'L'experience ... par cette preuve' on fol. 193v; the rest is one reading. Images: cipher leaf f. 410 https://gallica.bnf.fr/ark:/12148/btv1b90074656/f461.item, Brienne 13 copy https://gallica.bnf.fr/ark:/12148/btv1b100904592/f199.item. Replaces the earlier entry (decoded, not read, images only; reading audit 22 Oct 2026). No reading_review: the state is read in part. 12 Nov 2026 (Andrew Beling, beling/): the copy is now transcribed to the end (fol. 194v-196r) and read twice; the cipher block runs from f. 410r l. 10 to f. 411v l. 3 (93 lines, 3,995 signs), all transcribed blind and decrypted (beling/results/full_decryption.txt, letter 410; f. 411v is in round2/f406v_411v_cipher.tsv). 12 Nov 2026: the whole-letter reading and English translation are beling/reading_f410.md and translation_f410.md, which give the whole letter (WAINUT's partial files remain in wainut/, unchanged). 12 Nov 2026 integration: the French of the part that is in cipher is the clear Brienne copy; the cipher decrypts to the copy's letters at 0.908 (strict read figure), so this stays read in part.",
+    "summary": "Henri IV to Maisse, Mantes, 27/28 Apr 1593. In clear: he acknowledges Maisse's letters of 20 Feb, 7 and 23 Mar (one courier held by the duc de Nevers in Champagne) and assures him that his absence will cost him nothing. In cipher (93 lines, from \"L'experience\" to the end): experience has proved Maisse right about the affairs of Rome; the King will not yet recall Cardinal de Gondi or the marquis de Pisany; the Grand Seigneur's letters received; Lancosme to be carried off; the Chaous and the enterprise of Signa; 20,000 ecus for the presents of the Levant; Lesdiguieres and the title in Piedmont; the conference with the Paris assembly. The French of the cipher part is the Brienne 13 copy; the cipher decrypts to it at 0.931 of letters.",
+    "note": "Read in part: only the first lines of Brienne 13 fol. 194v are transcribed, where the cipher block ends is not fixed, and only its first two lines (72 signs) are transcribed and decrypted. read_share is not given because the share of the whole letter is not known. The copy's lines checked a second time, independently: the heading and 'L'experience ... par cette preuve' on fol. 193v; the rest is one reading. Images: cipher leaf f. 410 https://gallica.bnf.fr/ark:/12148/btv1b90074656/f461.item, Brienne 13 copy https://gallica.bnf.fr/ark:/12148/btv1b100904592/f199.item. Replaces the earlier entry (decoded, not read, images only; reading audit 22 Oct 2026). No reading_review: the state is read in part. 12 Nov 2026 (Andrew Beling, beling/): the copy is now transcribed to the end (fol. 194v-196r) and read twice; the cipher block runs from f. 410r l. 10 to f. 411v l. 3 (93 lines, 3,995 signs), all transcribed blind and decrypted (beling/results/full_decryption.txt, letter 410; f. 411v is in round2/f406v_411v_cipher.tsv). 12 Nov 2026: the whole-letter reading and English translation are beling/reading_f410.md and translation_f410.md, which give the whole letter (WAINUT's partial files remain in wainut/, unchanged). 12 Nov 2026 integration: the French of the part that is in cipher is the clear Brienne copy; the cipher decrypts to the copy's letters at 0.908 (strict read figure), so this stays read in part. 25 Dec 2026: the transcription and decryption now hold the settled signs (0.931 of letters, in-sample).",
     "reading_review": {
      "grade": "B",
      "by": "Andrew Beling, with two independent AI-agent readings (Claude)",
@@ -522,12 +490,12 @@
    }
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "beling/results/full_decryption.txt, 12 Nov 2026: 7,035 of 7,751 decrypted letters (0.908) equal the letters of the clear copies (f. 406 0.906, f. 410 0.908); built on the same lines, so in-sample; on the 84 held-out lines 0.894. The contributor's own figure, 0.989 (0.994 with the nine judged values), counts signs that take any value (6,166 of 6,238 by the mechanical rule) and is not a read share.",
+  "fraction_read_source": "beling/results/full_decryption.txt, 25 Dec 2026: 7,194 of 7,735 decrypted letters (0.930) equal the letters of the clear copies (f. 406 0.928, ff. 410-411 0.931), after the signs were settled against a second blind reading; in-sample: the key was built on the same lines and the copy was open when the signs were settled. Before: 7,035 of 7,751 (0.908), 12 Nov 2026 (beling_2026-11-12/). On the 84 held-out lines 0.894. The contributor's own figure, 0.989 (0.994 with the nine judged values), counts signs that take any value (6,166 of 6,238 by the mechanical rule) and is not a read share.",
   "gaps": [
    {
-    "item": "the settled transcription of 24 Dec 2026 is not yet in the main files; 54 places in it stay open",
+    "item": "55 places of the cipher transcription stay open after two readings",
     "blocker": "workable",
-    "detail": "second blind reading done (KubaFracek, verification_kubafracek/settled_transcription.tsv, corrections.tsv): agreement 0.932; match with the clear copies 0.921 and 0.922 with the key unchanged"
+    "detail": "marked ? in the main files; list in beling/transcription/changes_2026-12-25.tsv; agreement of the two readings 0.932 (KubaFracek, verification_kubafracek/)"
    },
    {
     "item": "signs not settled: a~ alone, 1, 4",

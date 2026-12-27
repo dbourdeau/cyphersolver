@@ -1,0 +1,75 @@
+W161_103D 55 55 ; W161_103Dm 0 55 ; W161_104G 10 65 ; W161_104Gm 0 65 ; W161_104D 1 66 ; W161_104Dm 0 66 ; W161_105G 0 66 ; W161_105Gm 0 66 ; W161_135D 21 87 ; W161_135Dm 0 87 ; W161_136G 23 110 ; W161_136Gm 0 110 ; W161_137D 25 135 ; W161_137Dm 0 135 ; W161_138G 32 167 ; W161_138Gm 0 167 ; W161_138D 19 186 ; W161_138Dm 0 186 ; W161_139G 28 214 ; W161_139Gm 0 214 ; W161_139D 28 242 ; W161_139Dm 0 242 ; W161_140G 6 248 ; W161_140Gm 0 248 ; W161_140D 20 268 ; W161_140Dm 11 279 ; W161_141G 18 297 ; W161_141Gm 0 297 ; W161_067D 69 366 ; W161_067Dm 0 366 ; 
+ 
+M1 pages ['W161_103D', 'W161_103Dm', 'W161_104G', 'W161_104Gm', 'W161_104D', 'W161_104Dm', 'W161_105G', 'W161_105Gm', 'W161_135D', 'W161_135Dm', 'W161_136G']
+M1 corpus/corpus-de-pg55171.txt corpus/cle-S.tsv nombres communs 147 avec valeur 138 jonctions 110 score -2.376
+M1  200 temoins : meilleur -3.316 ; meme longueur -3.546 ; 5000 : -3.034 -3.306
+M1  REUSSITE
+M1 corpus/corpus-de-pg55171.txt corpus/cle-T.tsv nombres communs 147 avec valeur 141 jonctions 115 score -2.367
+M1  200 temoins : meilleur -3.207 ; meme longueur -3.623 ; 5000 : -3.081 -3.345
+M1  REUSSITE
+M1 corpus/corpus-fr.txt corpus/cle-S.tsv nombres communs 147 avec valeur 138 jonctions 110 score -2.93
+M1  200 temoins : meilleur -3.519 ; meme longueur -3.56 ; 5000 : -3.294 -3.275
+M1  REUSSITE
+M1 corpus/corpus-fr.txt corpus/cle-T.tsv nombres communs 147 avec valeur 141 jonctions 115 score -3.004
+M1  200 temoins : meilleur -3.399 ; meme longueur -3.66 ; 5000 : -3.312 -3.385
+M1  REUSSITE
+N63 corpus/corpus-de-pg55171.txt corpus/cle-S.tsv nombres communs 79 avec valeur 77 jonctions 66 score -2.486
+N63  200 temoins : meilleur -3.137 ; meme longueur -3.407 ; 5000 : -3.014 -3.251
+N63  REUSSITE
+N63 corpus/corpus-de-pg55171.txt corpus/cle-T.tsv nombres communs 79 avec valeur 77 jonctions 66 score -2.486
+N63  200 temoins : meilleur -3.196 ; meme longueur -3.593 ; 5000 : -2.939 -3.294
+N63  REUSSITE
+N63 corpus/corpus-fr.txt corpus/cle-S.tsv nombres communs 79 avec valeur 77 jonctions 66 score -2.807
+N63  200 temoins : meilleur -3.324 ; meme longueur -3.511 ; 5000 : -3.182 -3.171
+N63  REUSSITE
+N63 corpus/corpus-fr.txt corpus/cle-T.tsv nombres communs 79 avec valeur 77 jonctions 66 score -2.807
+N63  200 temoins : meilleur -3.259 ; meme longueur -3.571 ; 5000 : -3.103 -3.297
+N63  REUSSITE
+N67 corpus/corpus-de-pg55171.txt corpus/cle-S.tsv nombres communs 68 avec valeur 61 jonctions 44 score -2.212
+N67  200 temoins : meilleur -3.119 ; meme longueur -3.281 ; 5000 : -2.856 -2.876
+N67  REUSSITE
+N67 corpus/corpus-de-pg55171.txt corpus/cle-T.tsv nombres communs 68 avec valeur 64 jonctions 49 score -2.207
+N67  200 temoins : meilleur -3.081 ; meme longueur -3.272 ; 5000 : -2.857 -2.942
+N67  REUSSITE
+N67 corpus/corpus-fr.txt corpus/cle-S.tsv nombres communs 68 avec valeur 61 jonctions 44 score -3.114
+N67  200 temoins : meilleur -3.142 ; meme longueur -3.085 ; 5000 : -2.967 -2.984
+N67  ECHEC
+N67 corpus/corpus-fr.txt corpus/cle-T.tsv nombres communs 68 avec valeur 64 jonctions 49 score -3.27
+N67  200 temoins : meilleur -3.271 ; meme longueur -3.444 ; 5000 : -3.143 -3.059
+N67  REUSSITE
+N68 corpus/corpus-de-pg55171.txt corpus/cle-S.tsv nombres communs 268 avec valeur 253 jonctions 187 score -2.391
+N68  200 temoins : meilleur -3.147 ; meme longueur -3.508 ; 5000 : -3.147 -3.333
+N68  REUSSITE
+N68 corpus/corpus-de-pg55171.txt corpus/cle-T.tsv nombres communs 268 avec valeur 266 jonctions 206 score -2.431
+N68  200 temoins : meilleur -3.163 ; meme longueur -3.541 ; 5000 : -3.116 -3.322
+N68  REUSSITE
+N68 corpus/corpus-fr.txt corpus/cle-S.tsv nombres communs 268 avec valeur 253 jonctions 187 score -2.846
+N68  200 temoins : meilleur -3.436 ; meme longueur -3.377 ; 5000 : -3.379 -3.279
+N68  REUSSITE
+N68 corpus/corpus-fr.txt corpus/cle-T.tsv nombres communs 268 avec valeur 266 jonctions 206 score -2.923
+N68  200 temoins : meilleur -3.555 ; meme longueur -3.559 ; 5000 : -3.428 -3.504
+N68  REUSSITE
+N69 corpus/corpus-fr.txt corpus/cle-S.tsv nombres communs 461 avec valeur 444 jonctions 370 score -2.374
+N69  200 temoins : meilleur -3.484 ; meme longueur -3.737 ; 5000 : -3.321 -3.503
+N69  REUSSITE
+N69 corpus/corpus-fr.txt corpus/cle-T.tsv nombres communs 461 avec valeur 454 jonctions 383 score -2.399
+N69  200 temoins : meilleur -3.44 ; meme longueur -3.758 ; 5000 : -3.409 -3.519
+N69  REUSSITE
+N69 corpus/corpus-de-pg55171.txt corpus/cle-S.tsv nombres communs 461 avec valeur 444 jonctions 370 score -3.056
+N69  200 temoins : meilleur -3.296 ; meme longueur -3.536 ; 5000 : -3.142 -3.515
+N69  REUSSITE
+N69 corpus/corpus-de-pg55171.txt corpus/cle-T.tsv nombres communs 461 avec valeur 454 jonctions 383 score -3.04
+N69  200 temoins : meilleur -3.244 ; meme longueur -3.583 ; 5000 : -3.031 -3.55
+N69  REUSSITE
+R16 corpus/corpus-de-pg55171.txt corpus/cle-S.tsv nombres communs 80 avec valeur 78 jonctions 69 score -2.477
+R16  200 temoins : meilleur -3.042 ; meme longueur -3.522 ; 5000 : -2.85 -3.169
+R16  REUSSITE
+R16 corpus/corpus-de-pg55171.txt corpus/cle-T.tsv nombres communs 80 avec valeur 78 jonctions 69 score -2.477
+R16  200 temoins : meilleur -3.041 ; meme longueur -3.532 ; 5000 : -2.891 -3.155
+R16  REUSSITE
+R16 corpus/corpus-fr.txt corpus/cle-S.tsv nombres communs 80 avec valeur 78 jonctions 69 score -3.228
+R16  200 temoins : meilleur -3.361 ; meme longueur -3.337 ; 5000 : -3.081 -2.949
+R16  REUSSITE
+R16 corpus/corpus-fr.txt corpus/cle-T.tsv nombres communs 80 avec valeur 78 jonctions 69 score -3.228
+R16  200 temoins : meilleur -3.201 ; meme longueur -3.471 ; 5000 : -2.977 -3.1
+R16  ECHEC

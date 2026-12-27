@@ -1,6 +1,6 @@
 # stomoniakov1921no559: Boris Stomoniakov (via Berlin Mission) to Andrey Lezhava and Stanislav Mogilevsky, Berlin to Moscow, 23 June 1921: SWET Radiogram Nr 559 on founding the Russo-German Transport Company with HAPAG (Hamburg-America Line) for a bilateral freight monopoly (CAW-WBH I.301.8.660/2 pp. 102-103, catalogue 9155)
 
-Status: decoded, not read (under 45% of the words exact; strict cipher-word share `31 / 88 = 35.23%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `26`-column SWET Order `045` permutation `[18, 25, 3, 2, 15, 12, 19, 24, 8, 6, 9, 14, 16, 21, 23, 5, 13, 20, 1, 17, 22, 0, 10, 11, 7, 4]`; `261 / 319 = 81.8%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: decoded, not read (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `32 / 88 = 36.36%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `263 / 319 = 82.4%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -51,6 +51,9 @@ Three-part Berlin-to-Moscow SWET Radiogram Nr 559 of 23 June 1921 (26-column Ord
 An AI agent opened the page in the public PDF and compared part of the groups with `transcription.txt`. No person has checked this. The transcription, reading and counts in this folder are still the contributor's; nothing below is applied yet.
 
 - p. 102: `57281` is `51281` on the page (*с курьером*).
-- p. 102: `50034` is `50044` on the page.
+- p. 102: `50034` is `50044` on the page. (Withdrawn on 25 Dec 2026: line 3 does show `50034`; `50044` is another group, in line 7.)
 
 The other groups have to be compared too, above all those with a 2, a 9, or a 7 after a 5.
+
+### 220 DPI scan verification (25 Dec 2026)
+Two visually confirmed handwriting corrections applied after 220 DPI inspection of clerk Magdziarz's hand: grp[40] 57281 -> 51281 (unbarred 1; restores курь[еро]м) and grp[138] 45729 -> 45129 (unbarred 1; restores один). grp[19] (p. 102 line 3 group 6) was visually verified at 220 DPI as 50034 (4th digit is clearly 3, matching 70348 on the same line, and required to decode германское; 50044 is a separate group at grp[44], line 7 group 2). Because 17 groups were dropped on the wire (14 before grp[5] and 3 before grp[34]), strict exact cipher-word share rises to 32/88 (36.4%), remaining under 45% (decoded, not read; blocker set to illegible).

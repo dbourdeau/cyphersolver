@@ -1,0 +1,293 @@
+{
+ "schema_version": 1,
+ "target": "laud1635wentworth",
+ "title": "Archbishop Laud to Thomas Wentworth, 1635-1639 (not in the catalogue): corrections to the printed decipherment",
+ "documents": [
+  {
+   "id": "laud12jun1635",
+   "read": "read in part",
+   "shelfmark": "Manuscript not looked up; The Works of William Laud, vol. VII (Oxford 1860), ed. J. Bliss, p. 145",
+   "date": "12 June 1635",
+   "year": 1635,
+   "country": "England",
+   "route": "William Laud to Thomas Wentworth",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "printed edition",
+     "interlinear"
+    ],
+    "source": "The edition prints a decipherment above the numbers",
+    "partial": true
+   },
+   "length": {
+    "tokens": 34,
+    "unit": "code groups",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://archive.org/details/theworksofthemos07lauduoft/page/n172/mode/1up",
+    "notes": "warrofua, with Anthropic Claude, from the page images (issue #3825); compared number by number with the page image in the review: no difference."
+   }
+  },
+  {
+   "id": "laud1638",
+   "read": "read",
+   "shelfmark": "Manuscript not looked up; The Works of William Laud, vol. VII (Oxford 1860), ed. J. Bliss, p. 453",
+   "date": "June 1638",
+   "year": 1638,
+   "country": "England",
+   "route": "William Laud to Thomas Wentworth",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "printed edition",
+     "interlinear"
+    ],
+    "source": "The edition prints a decipherment above the numbers",
+    "partial": true
+   },
+   "length": {
+    "tokens": 3,
+    "unit": "code groups",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://archive.org/details/theworksofthemos07lauduoft/page/n480/mode/1up",
+    "notes": "warrofua, with Anthropic Claude, from the page images (issue #3825); compared number by number with the page image in the review: no difference."
+   }
+  },
+  {
+   "id": "laudmar1639",
+   "read": "read",
+   "shelfmark": "Manuscript not looked up; The Works of William Laud, vol. VII (Oxford 1860), ed. J. Bliss, p. 543",
+   "date": "March 1638/9",
+   "year": 1639,
+   "country": "England",
+   "route": "William Laud to Thomas Wentworth",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "printed edition",
+     "interlinear"
+    ],
+    "source": "The edition prints a decipherment above the numbers",
+    "partial": true
+   },
+   "length": {
+    "tokens": 1,
+    "unit": "code groups",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://archive.org/details/theworksofthemos07lauduoft/page/n570/mode/1up",
+    "notes": "warrofua, with Anthropic Claude, from the page images (issue #3825); compared number by number with the page image in the review: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Number alphabet in alphabetical order, short words, persons, empty numbers.",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "distinct_symbols": 30
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "found": "before attempt",
+   "used": true,
+   "where": "The Works of William Laud, vol. VII (1860), key and decipherment."
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published key",
+   "published reading"
+  ],
+  "attack": "published key",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "warrofua, with Claude: 169 identified, \"all sure\" proposed (issue #3825).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: signs compared with the page images and decoded again by script.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 38,
+   "verdict": "not applicable",
+   "notes": "Short text; see NOTES.md, Checks"
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read from existing decipherment",
+  "method_basis": "The edition of 1860 has the key and the decipherment; this folder only records three corrections.",
+  "key_evidence": "On 1 May 1639 Laud says that all he ever heard of Mr. Howlet came from 196, the Bishop of Derry; in March 1639 he had heard it from 169.",
+  "verification": [
+   "historical consistency",
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: 169 identified, \"all sure\" proposed (issue #3825).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3825"
+   },
+   {
+    "who": "laud-works-editors",
+    "role": "key or decipherment used",
+    "date": "1860",
+    "note": "Key table and decipherment.",
+    "source": "The Works of William Laud, vol. VII"
+   }
+  ],
+  "contribution": [
+   "key extended or corrected"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.929,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "13 of 14 cipher words given whole by the attested values of key.tsv; words with a placed, corrected or open sign are holes.",
+  "gaps": [
+   {
+    "item": "41 50 49 on p. 145",
+    "blocker": "needs-physical-access",
+    "detail": "The manuscript would show whether the figures are 41 60 59."
+   },
+   {
+    "item": "117 (p. 404)",
+    "blocker": "open-codes",
+    "detail": "The author suggests the Earl of St Albans and Clanricarde; not proved."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "laud12jun1635",
+    "label": "William Laud to Thomas Wentworth, 12 June 1635 (p. 145)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read in part",
+    "cipher_words": 10,
+    "holes": 1,
+    "read_share": 0.9,
+    "summary": "Cottington works through the Queen to secure himself.",
+    "note": "1 hole in 10 cipher words: \"all\" needs two changed figures.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3825 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "The editor's decipherment; only [all] is new."
+    }
+   },
+   {
+    "doc": "laud1638",
+    "label": "William Laud to Thomas Wentworth, June 1638 (p. 453)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read",
+    "cipher_words": 3,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Wentworth, the Bishop of Derry and the Primate are on good terms.",
+    "note": "No hole in 3 cipher words.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3825 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "The same three persons stand together in clear numbers on p. 425 (133, 130 and 196)."
+    }
+   },
+   {
+    "doc": "laudmar1639",
+    "label": "William Laud to Thomas Wentworth, March 1638/9 (p. 543)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read",
+    "cipher_words": 1,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "The Bishop of Derry recommends Mr. Howlet for Trinity College, Dublin.",
+    "note": "No hole in 1 cipher word.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3825 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "The sentence before is about letters from Lord Derry on Mr. Howlet; on p. 570 Laud says that all he heard of Howlet came from 196."
+    }
+   }
+  ]
+ }
+}

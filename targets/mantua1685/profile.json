@@ -1,0 +1,208 @@
+{
+ "schema_version": 1,
+ "target": "mantua1685",
+ "title": "A letter on Mantua and Guastalla, about 1685 (Benasque, Alcort D/0086)",
+ "documents": [
+  {
+   "id": "letter",
+   "read": "read in part",
+   "shelfmark": "Fundación Hospital de Benasque, Fundación Alcort, ES/FHB - CD/ALCORT/D/0086",
+   "date": "not dated; about 1685-1689 from the content (contributor)",
+   "year": 1685,
+   "country": "Duchy of Mantua",
+   "route": "unknown writer -> \"V.E.\", probably a Gonzaga of Guastalla",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Italian",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 861,
+    "distinct": 113,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://opacaraimagenes.aragon.es/1b/60/FHB_CD_ALCORT_D_0086.pdf",
+    "image_quality": "good",
+    "notes": "By Lance Skarada with Antigravity (Gemini). Five of 32 lines compared with the scan in the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Letters 1-24 with two numbers for each vowel, syllables 30-109 in rows of five, words from 110.",
+  "symbol_kind": "digits",
+  "word_division": "none",
+  "distinct_symbols": 113,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "places",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No reading of this letter found. Letters of 1683 with the same table have decipherments of the time (guastalla1683).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Lance Skarada directed the work. No person has checked the numbers for the maintainers.",
+  "tools": [
+   "C++ solver, Italian letter groups"
+  ],
+  "models": [
+   "Antigravity (Gemini), run by Lance Skarada"
+  ],
+  "first_date": "2026-12-20",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-20",
+   "kind": "solver",
+   "technique": [
+    "repeat/pattern analysis",
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "By Lance Skarada: rows of five from the frequencies, then letters and syllables from the numbers alone.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers' review: table rebuilt; all 32 lines give the same text; five lines agree with the scan.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Six code words (145, 155, 170, 197, 212, 228) taken from guastalla1683, where decipherments of the time give them. 15 of 861 numbers stay open.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Letters and syllables from the numbers alone, before the letters of 1683 were known to use the same table. Six code words come from those letters.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.919,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "294 of 320 words; 15 with an open number, 11 slips or unclear.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "not applicable",
+   "notes": "Not run by the maintainers. The contributor reports shuffled-number and split-half tests; not repeated."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 2864.",
+    "date": "2026-11-15"
+   },
+   {
+    "who": "lskarada",
+    "role": "solution",
+    "note": "Transcription, letters and syllables of the key, reading and translation, with Antigravity (Gemini); CC BY 4.0.",
+    "date": "2026-12-21",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2953"
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "note": "Six code words from the letters of 1683 (guastalla1683, PR #3266).",
+    "date": "2026-12-23"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "28, 111, 165, 169, 178, 187, 196, 199, 211, 213, 221, 222",
+    "blocker": "workable",
+    "detail": "D/0047-0048 and D/0051-0054 of the same series, with decipherments of the time, are not aligned yet"
+   },
+   {
+    "item": "slips, two cut-off numbers, one unclear phrase",
+    "blocker": "illegible",
+    "detail": "one copy"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "letter",
+    "label": "Letter, D/0086",
+    "transcription": "transcription.txt",
+    "decryption": "texts/letter_decryption.txt",
+    "reading": "texts/letter_reading.md",
+    "translation": "texts/letter_translation.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.919,
+    "cipher_words": 320,
+    "holes": 26,
+    "floor_used": false,
+    "summary": "The writer reports to \"V.E.\" that the Duke, pressed by the French, has begun to fortify a place and fears his armed neighbours.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2953 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Whole Italian sentences. Fifteen words have a number without a value, and eleven are slips, cut off or unclear. Six code words rest on decipherments of 1683."
+    }
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository.",
+  "key_evidence": "The same table, with decipherments of the time, in the letters of 1683 (guastalla1683): every shared letter and syllable agrees."
+ }
+}
