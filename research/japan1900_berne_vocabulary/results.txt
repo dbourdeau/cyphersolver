@@ -1,0 +1,20 @@
+=== Test 1: G1 = 316 distinct code words
+present, exact: 304 / 316 = 96.2 %
+W1 one vowel changed: max 3, mean 0.5, >= true: 0/200
+W2 real words: max 65, mean 45.6, >= true: 0/200
+   base rate English (2000 words of 5-10 letters): 16.8 %
+   base rate French (2000 words of 5-10 letters): 16.1 %
+   base rate Latin (2000 words of 5-10 letters): 4.7 %
+TEST 1: PASS
+absent (exact): 12; within one letter: 11
+G2 other words of 597/611: 50 / 53 exact (94 %), 3 more within one letter
+G3 telegrams to Tientsin: 27 / 95 exact (28 %), 33 more within one letter
+G4 bank code C: 5 / 15 exact (33 %), 3 more within one letter
+=== Test 2
+triplets 188; rho_berne 0.782; rho_alpha 0.512; permutations max 0.208, >= : 0/200
+TEST 2: PASS
+Berne rank gap between neighbouring code words: median 283, quartiles 83-714, min 3
+=== Test 3
+cases 22, Berne closer 15, sign test p 0.0669; median error 119.8 (Berne) vs 441.2 (midpoint), in web2 entries
+[('kransprop', '42 vs 239'), ('hyarbita', '115 vs 290'), ('placeaba', '116 vs 586'), ('diemiten', '273 vs 470'), ('aljerites', 'absent'), ('ensucieis', '16 vs 9'), ('egauler', '180 vs 258'), ('ephratah', '38 vs 26'), ('klaerung', '198 vs 183'), ('nablium', '450 vs 440'), ('dioscorum', '103 vs 1180'), ('glebarios', '77 vs 972'), ('ecoeurant', '124 vs 826'), ('decheteux', '656 vs 2500'), ('divagant', '130 vs 443'), ('kalbsmilch', '61 vs 491'), ('ixiolirion', '453 vs 92'), ('intepescas', '101 vs 1340'), ('ditative', 'absent'), ('corpuzzo', '17 vs 755'), ('quejigales', 'outside gap'), ('myricarum', '514 vs 58'), ('pactitious', '77 vs 180'), ('hintingly', '358 vs 1885'), ('grindstone', '434 vs 138'), ('genthite', 'outside gap')]
+TEST 3: FAIL
