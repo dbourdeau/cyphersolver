@@ -267,9 +267,9 @@
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 2,
+  "sessions": 3,
   "first_date": "2026-12-25",
-  "last_date": "2026-12-25"
+  "last_date": "2026-12-27"
  },
  "solution": [
   {
@@ -320,17 +320,23 @@
    "kind": "literature search",
    "what": "Repository, pull requests, issues, one web search: no earlier reading found. A book, Der Staatsmann, whose notes cite reports of Mörmann of 1726, was not consulted, nor DECODE and Cryptiana.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "sibling key",
+   "what": "Four values with words of the time above them in Wien 159 (moermann1726c), read alike by two blind copies, now grade B: 21, 153, 237, and 1130 voll (was vol). One more word sure: 1776 of 1917. The rest of Wien 160 looked at on small images. Words above the numbers only on images 108-110, and on Wien 161 image 068: one reading, by an agent who knew the key, has frau above 558, eines above 511, niemahl above 825. Not counted until two blind copies confirm it.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "read in part",
-  "fraction_read": 0.925,
+  "fraction_read": 0.926,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "outcome.texts, cipher words, strict: 1775/1917; probable, supplied and open words are holes.",
+  "fraction_read_source": "outcome.texts, cipher words, strict: 1776/1917; probable, supplied and open words are holes.",
   "key": "partial",
   "method": "read with known key",
-  "method_basis": "402 of 410 values from moermann1726c and moermann1726b; 8 from the context of this volume.",
+  "method_basis": "402 of 410 values from moermann1726c and moermann1726b; 8 from the context of this volume, one of them (1130) since confirmed by a word of the time in Wien 159.",
   "first_break": false,
   "key_evidence": "The frozen key, without its guessed values, scores -2.434 on 1003 pairs of the draft of 7 January and -2.365 on 784 pairs of the draft of 12 March, numbers without decipherment (best of 200 shuffled keys -3.325 and -3.327). The 8 values from context have no such evidence.",
   "contribution": [
@@ -353,12 +359,12 @@
    {
     "item": "values given from the context (frau, eines, Befelch, umb, sehr ...)",
     "blocker": "workable",
-    "detail": "letters with words above the numbers may confirm them"
+    "detail": "two blind copies of Wien 160 images 109-110 and Wien 161 image 068 may confirm frau (558), eines (511) and niemahls (825): then 1803 of 1917; Befelch, umb, sehr, ich and wie need other pages"
    },
    {
-    "item": "images 001-029, 104-136, 147-186, 205-207",
+    "item": "images 001-029, 104-136, 147-186, 205-207: not copied",
     "blocker": "workable",
-    "detail": "not at hand; small images show further cipher; the postscript of no. 29 goes on at image 147"
+    "detail": "seen on small images: cipher on many of them, words above the numbers only on 108-110; the postscript of no. 29 goes on at image 147"
    },
    {
     "item": "dispatches as received in Munich",
@@ -470,8 +476,8 @@
     "summary": "Mörmann at last speaks with Sinzendorff of a marriage between the Emperor's first {lady} daughter and Bavaria. Sinzendorff: the Elector has no prince yet, and one would be ten years too young. Mörmann: then the Austrian lands should come to Bavaria. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 476,
-    "holes": 37,
-    "read_share": 0.922,
+    "holes": 36,
+    "read_share": 0.924,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole.  reading_review is left to the reviewer."
    }
   ],
