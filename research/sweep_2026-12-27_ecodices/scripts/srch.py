@@ -1,0 +1,18 @@
+import re,html,subprocess,time,json,urllib.parse,sys
+sys.stdout.reconfigure(encoding='utf-8')
+T=['Geheimschrift','Geheimzeichen','Geheimalphabet','Kryptogramm','kryptographisch','kryptografisch','Chiffre','chiffriert','verschlüsselt','unentziffert','"nicht entziffert"','unlesbar Zeichen','cryptographique','cryptographie','cryptogramme','"écriture secrète"','"écriture chiffrée"','déchiffré','chiffré','indéchiffrable','crittografia','"scrittura segreta"','cipher','cryptic','"secret script"','"secret writing"','Runen','Phantasieschrift','Fantasiealphabet','Zauberzeichen','Pseudoalphabet','"unbekannte Schrift"','"fremde Schriftzeichen"','Vokalersatz','bfk','Zahlenschrift']
+H={}
+for q in T:
+    u='https://www.e-codices.unifr.ch/en/search/all?sQueryString='+urllib.parse.quote(q)+'&iResultsPerPage=100'
+    s=subprocess.run(['curl','-s','-L','-m','60','-A','Mozilla/5.0',u],capture_output=True).stdout.decode('utf-8','replace'); time.sleep(1.6)
+    s=re.sub(r'<script.*?</script>','',s,flags=re.S)
+    parts=s.split('browse-result')[1:] or s.split('search-result')[1:]
+    n=0
+    for b in parts:
+        m=re.search(r'/en/list/one/([a-z]+)/([^"#]+)',b)
+        if not m: continue
+        n+=1; t=re.sub(r'\s+',' ',re.sub('<[^>]+>',' ',html.unescape(b)))
+        i=t.find('…'); H.setdefault(m[1]+'/'+m[2],{})[q]=t[i:i+1500] if i>0 else t[:800]
+    print(q,len(parts),n,flush=True)
+    json.dump(H,open('hits.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
+print(len(H))
