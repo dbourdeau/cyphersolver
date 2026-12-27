@@ -1,0 +1,246 @@
+{
+ "schema_version": 1,
+ "target": "sanchez1522/venice1524",
+ "title": "Alonso Sánchez to Charles V, Venice, 6 May and 1 September 1524, two letters in the key of 1522",
+ "documents": [
+  {
+   "id": "letter-1",
+   "shelfmark": "Madrid, Biblioteca Nacional de España, MSS/20214/42, letter 1",
+   "date": "1524-09-01",
+   "year": 1524,
+   "country": "Italy",
+   "places": {
+    "from": "Venice",
+    "to": "the court of Charles V"
+   },
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the letter."
+   },
+   "length": {
+    "tokens": 649,
+    "distinct": 222,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription_letter1.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://bnedigital.bne.es/bd/es/card?id=52881994-c924-4a79-a162-13990366c265",
+    "image_quality": "fair",
+    "notes": "One copy by the contributor's agent, who knew the key. Not compared with the image in the review. No person has checked it."
+   },
+   "read": "not read"
+  },
+  {
+   "id": "letter-2",
+   "shelfmark": "Madrid, Biblioteca Nacional de España, MSS/20214/42, letter 2",
+   "date": "1524-05-06",
+   "year": 1524,
+   "country": "Italy",
+   "places": {
+    "from": "Venice",
+    "to": "the court of Charles V"
+   },
+   "language": "Spanish",
+   "pages": 4,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Decipherment of the time on a separate leaf, \"A Claro\".",
+    "partial": false
+   },
+   "length": {
+    "tokens": 209,
+    "distinct": 105,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription_letter2.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://bnedigital.bne.es/bd/es/card?id=52881994-c924-4a79-a162-13990366c265",
+    "image_quality": "fair",
+    "notes": "One copy by the contributor's agent, who knew the key. Not compared with the image in the review. No person has checked it."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "The key of targets/sanchez1522: groups of two or three letters for words and syllables, with single signs for letters.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "unknown",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Letter 2 only: decipherment of the time on a separate leaf. None known for letter 1.",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Carlos Ortega (coforfe) directed the work. No person has checked the copy or the reading.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude (Anthropic), sessions run by coforfe"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Letter 1 copied after a prediction was committed; the key of 1522 values 0.954 of the code groups, and pairs of groups beat 200 shuffled keys (0.629 against 0.275).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Letter 2 against its decipherment of the time: 0.640 of the code groups give a word of it, best shuffled key 0.36.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Letter 1: single signs g and z not kept apart in the copy; about 15 of 45 lines give connected words.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "method": "read with known key",
+  "method_basis": "The key of targets/sanchez1522, used unchanged. Letter 2 also has its decipherment of the time, from which its reading is taken.",
+  "key": "recovered",
+  "key_file": [
+   "key_letters.tsv"
+  ],
+  "key_evidence": "The decipherment of the time of letter 2 agrees with the key (0.640 of the code groups against at most 0.36 for 200 shuffled keys).",
+  "contribution": [
+   "transcription"
+  ],
+  "provenance": "contributed",
+  "verification": [
+   "contemporary decipherment",
+   "matched control"
+  ],
+  "fraction_read": 0.972,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "Letter 2 only, reading.md, cipher words between ** **: 104 of 107. Letter 1 is decoded, not read, and not counted.",
+  "credits": [
+   {
+    "who": "coforfe",
+    "role": "new cipher with solution",
+    "note": "found the two letters in BNE Digital, copied them and tested the key, with Anthropic Claude (issue #4437)",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "tomokiyo",
+    "role": "key or decipherment used",
+    "note": "key of 1522, see targets/sanchez1522"
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "note": "extended key of 1522, see targets/sanchez1522"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Letter 1, about 30 of 45 lines",
+    "blocker": "workable",
+    "detail": "A copy by sign form from larger images is the next step."
+   },
+   {
+    "item": "Letter 2, \"a los amiengos\"",
+    "blocker": "illegible",
+    "detail": "doubtful in the decipherment of the time"
+   }
+  ],
+  "texts": [
+   {
+    "doc": [
+     "letter-2"
+    ],
+    "label": "Letter 2, 6 May 1524",
+    "transcription": "transcription_letter2.txt",
+    "decryption": "decryption_letter2.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.972,
+    "cipher_words": 107,
+    "holes": 3,
+    "cipher_markup": "**",
+    "summary": "Venice's proveditor hesitated to advance with the imperial army; Sánchez reports that Venice has told him to go on until the state of Milan is recovered.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4437 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "Connected Spanish, taken from the decipherment of the time on its own leaf; the key output follows it. Not compared with the image."
+    }
+   },
+   {
+    "doc": [
+     "letter-1"
+    ],
+    "label": "Letter 1, 1 September 1524",
+    "transcription": "transcription_letter1.txt",
+    "decryption": "decryption_letter1.txt",
+    "state": "decoded, not read",
+    "language": "es",
+    "summary": "Venice is asked to send a person to the Swiss and to contribute to the defence of Italy, and avoids a promise; phrases only.",
+    "note": "fragments_letter1.md has the contributor's edition; about 15 of 45 lines give connected words."
+   }
+  ]
+ }
+}

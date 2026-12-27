@@ -5,6 +5,8 @@ Status: read in part (updated 24 Dec 2026: five letters in key A — Brice Dudou
 Contributed by Brice Dudout (Europe chiffrée), 28 Oct 2026. Write-up prepared for
 https://bdudout.github.io/europe-chiffree/en/documents.html#santacruz-1630 (not yet online: GitHub account suspended at the time of writing).
 
+**Two more letters in key A (27 Dec 2026):** Philip IV to the Marquis of Aytona, 26 July 1629 (BNE Mss/2361, catalogue 11985), contributed by Carlos Ortega (issue #4441), are in [aytona1629/](aytona1629/NOTES.md) with their own profile. They are not in the counts above.
+
 ## Document
 
 Archivo Histórico de la Nobleza, Toledo, SANTA CRUZ, C.50, D.213 (PARES 12877198, images 32–38).

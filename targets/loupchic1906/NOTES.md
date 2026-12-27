@@ -1,13 +1,15 @@
 # Le Supplément, the "Ka" notices, February 1906 (catalogue 10582, 10583)
 
+Status: read in part. 11 of 22 cipher words are given exactly by the key; 6 more are clear but have a replaced or missing letter; 5 (groups 5 and 6) are not read. The word count of groups 5 and 6 is itself a guess.
+
 Two coded personal notices addressed to "Ka." in the "Petite correspondance" of *Le Supplément* (Paris), p. 4:
 
 - **10582**, no. 2575, 1 February 1906, signed Loupchic: https://gallica.bnf.fr/ark:/12148/bpt6k7526033d
 - **10583**, no. 2577, 10 February 1906: https://gallica.bnf.fr/ark:/12148/bpt6k75260372
 
-Solution posted in issue #4307. This folder holds the transcription, the key, a script that decodes and checks the
-groups, and the search program that found the key, with its controls (`search/`). There is no `profile.json` or
-reading review yet: the maintainers said they would record the notices as "read in part".
+Solution posted in issue #4307, files in PR #4429. This folder holds the transcription, the key, a script that decodes
+and checks the groups, and the search program that found the key, with its controls (`search/`). The maintainers added
+`decryption.txt`, `reading.md`, `translation.md` and `profile.json` in the review (27 December 2026).
 
 ## System
 
@@ -55,11 +57,19 @@ dimanche. Ton docteur, âne ! Trop joli rêve pour appar. T'aime.
 
 ## Outside check
 
-*Le Supplément* of Tuesday 30 January 1906 (https://gallica.bnf.fr/ark:/12148/bpt6k75260320) has, in the same column, a
-notice in clear: "Ka. Pars pour Londres jusqu'à dimanche. Que le beau temps te reniette [?]. Loupchic." The key gave
-*de Londre* in group (1) before this notice was known. Taken from the OCR of the issue, not from the page image;
-*reniette* is an OCR error not resolved. The OCR of all 104 issues from November 1905 to June 1906 has no other notice
-to Ka or from Loupchic.
+*Le Supplément* of Tuesday 30 January 1906 (https://gallica.bnf.fr/ark:/12148/bpt6k75260320, p. 4, column 5) has, in the
+same column, a notice in clear: "Ka. Pars pour Londres jusqu'à dimanche. Que le beau temps te remette. Loupchic."
+(Leaving for London until Sunday. May the fine weather restore you.) The key gave *de Londre* in group (1) before this
+notice was known, so it is a check from outside the cipher. chikchikchak found it in the OCR, which prints *reniette*;
+the review read the page image: *remette*. The OCR of all 104 issues from November 1905 to June 1906 has no other notice
+to Ka or from Loupchic (search by chikchikchak).
+
+## Comparison with the page images
+
+In the review (27 December 2026) an AI agent compared all 91 numbers and the clear words with the three pages on Gallica
+(IIIF images). No number differs. The stop after "12, 9" in group (2) falls at a line end, and the same worn comma stands
+after "11, 9" in group (7), so it is probably a comma that did not print fully and not a division of words. In group (6)
+the first "3, 8," ends a line and the second begins the next one.
 
 ## How the key was found
 
@@ -71,11 +81,21 @@ notices the search put the true key first. Details, commands and outputs: `searc
 
 ## Remaining gaps
 
-- Group (5) `faifeir`: "va y voir" is a proposal (f for v, i for y, and e where o is wanted).
-- Group (6) `enrifourur`: "Henri" fits; the surname is open. The second "3, 8" may be a compositor's repetition ("Four...").
-- Group (2): the print has a full stop one number early ("12, 9. 5, 8") and "relfe" lacks a letter of "relève".
-- Number 6 (F) is never used. Whether the sender was the journalist Louis Forest (Louis Nathan, 1872-1933, *Le Matin*)
-  is not established: nothing found places him in the rue de la Bienfaisance.
+- Group (5) `faifeir` - blocker: too-short. "va y voir" is a proposal (f for v, i for y, and e where o is wanted).
+- Group (6) `enrifourur` - blocker: too-short. "Henri" fits; the surname is open. The second "3, 8" may be a compositor's repetition ("Four...").
+- Group (2) `relfe` - blocker: too-short. It lacks a letter of "relève"; the print has the same numbers.
+
+Not gaps in the text: number 6 (F) is never used, and the F is taken from the name. Whether the sender was the journalist Louis Forest (Louis Nathan, 1872-1933, *Le Matin*)
+is not established: nothing found places him in the rue de la Bienfaisance.
+
+## Escalation
+
+- [x] siblings: the OCR of 104 issues, November 1905 to June 1906, gives only the clear notice of 30 January.
+- [x] clear-pages: the clear words of both notices and the clear notice are used above.
+- [x] known-keys: not applicable; the key is the writer's own name and address.
+- [x] print: no printed solution found (web search, December 2026).
+- [x] key-rebuild: the key is complete; 27 of its 30 numbers occur.
+- [x] retry: groups 5 and 6 decoded again from the page image; the numbers are as copied.
 
 ## Credit and licence
 

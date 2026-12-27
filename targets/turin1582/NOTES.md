@@ -47,7 +47,11 @@ With *receu* corrected, S23 is *g* everywhere: *ne coucier* is *negoucier* (nég
 
 ## Prior work
 
-None found by the contributor (this project's records). The printed letters of Mandelot and Villeroy were not searched. Catalogue 11373 is another letter of the volume (f. 74, 5 May 1584).
+**George Lasry solved this letter on 29 May 2022.** The key and the text of all 14 lines are on Satoshi Tomokiyo's page [Ciphers solved by George Lasry](https://cryptiana.web.fc2.com/code/GL.htm) ("A Letter in BnF fr.15566"), which calls the solution preliminary because the text is short. Andrew Sabo found the entry after working out the letter (issue #4397, 27 December 2026), from the signs and without having seen it. The review of 26 December had missed it.
+
+The two solutions agree on nearly every sign, also on the ring with a stem as both *a* and *q*, and on the open sign of the surname. Lasry differs in these points (seen on his key image, 27 December 2026): the triangle S13 is the word *et*, S20 is a second sign for *a*, and S21 is *m* (here *t*, which gives *secretement*, *atent*, *item*). S13 = *et* fits several places where this folder has a null, for example *Anbrosio, et auec letres*, *negoucier, et escriués*. It has not been tried on the whole text.
+
+The printed letters of Mandelot and Villeroy were not searched. Catalogue 11373 is another letter of the volume (f. 74, 5 May 1584).
 
 ## Transcription doubts
 
@@ -63,7 +67,7 @@ None found by the contributor (this project's records). The printed letters of M
 
 ## Open avenues
 
-The surname sign: a list of captains in the service of Savoy or of Mandelot in 1582. The same hand elsewhere in fr. 15565-15566.
+Lasry's S13 = *et* and S20 = *a*: try both on all lines. The surname sign: a list of captains in the service of Savoy or of Mandelot in 1582. The same hand elsewhere in fr. 15565-15566.
 
 ## Escalation
 
