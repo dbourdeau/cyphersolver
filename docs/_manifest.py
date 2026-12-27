@@ -2969,6 +2969,11 @@ PAGES = [
          blurb='Catalogued as a letter of the French marshals to the King dated 1520 (BnF fr. 3081 f. 41, DECODE R2322), the two cipher pages are a copy of the articles Cardinal Campeggio swore to the cardinals Bourbon, Lorraine and Tournon: if elected pope, he would work for the return of Milan, Asti and Genoa to Francis I. George Lasry recovered the key and deciphered the first page in 2022. His key was applied here to the second page, which had no published decipherment, with five small corrections; all but one symbol and one code group are decrypted.',
          quote='&ldquo;s&rsquo;il plaist a Dieu me donner grace d&rsquo;estre pape&rdquo;',
          rights='Biblioth&egrave;que nationale de France, via DECODE R2322'),
+    dict(slug='garciavigil1924', footer_date='December 2026', label='Garc&iacute;a Vigil and Bre&ntilde;a 1924', year='December 1923 and January 1924', y=1924.04, place='Oaxaca &harr; Bre&ntilde;a&rsquo;s column', st='partial', stt='key recovered from the ciphertext alone, partial',
+         title='The attack on Salina Cruz, January 1924',
+         blurb='General Bre&ntilde;a plans to take the port of Salina Cruz at dawn, with blue pennants for his men and a gunboat to fire on the lighthouse. The key, up to eight numbers for a letter, was found from the numbers alone and gives 125 of 155 cipher words. A printed history tells what happened next. Contributed by Andrew Beling.',
+         quote='for as long as is necessary, until the town is taken',
+         rights='Text only: the scans (El Colegio de M&eacute;xico, Fondo Plutarco El&iacute;as Calles, CC BY-NC-ND 4.0) are linked, not reproduced; transcription, key and reading by Andrew Beling, with AI agents (PR #4451)'),
     dict(slug='selve1535', label='Selve at Venice 1535&ndash;36', year='1535&ndash;36', y=1536.0, place='Venice &rarr; Francis I', st='partial', stt='read in part',
          title='Georges de Selve at Venice to Francis I, 1535&ndash;1536',
          blurb='Two despatches of Georges de Selve, bishop of Lavaur, ambassador at Venice, to Francis I (BnF fr. 3091 f. 25 and fr. 3045 ff. 42&ndash;49; DECODE R3697, R4232), both listed as not decrypted. Satoshi Tomokiyo had published the key as a table, with no plaintext; it was applied and extended with further homophones, nulls and a name code. The 1536 letter is read, 313 of 323 cipher words (the Emperor&rsquo;s design on Marseille, the galleys, the Pope and the tenths); the 1535 letter, on a film scan with struck runs, is read in part, 192 of 249, most of the rest under the strikes; 505 of 572 words in both (88.3%).',
@@ -5190,6 +5195,11 @@ PAGES = [
          blurb='An intercepted letter from London to Charles II&rsquo;s court at Bruges, printed in Birch&rsquo;s <i>Thurloe State Papers</i>: news of the 1656 elections in clear, and eight words in homophonic figures with a two-group code, 50 groups. No royalist or Commonwealth key of 1653&ndash;60 fits, and cribs from the clear frame fit too many keys. Not solved.',
          quote='&ldquo;Theare is 7 74 30 54 29 50 of 39 46 48 sent to lie nere 43 27 11 38 40 50 14&rdquo;',
          rights='Thomas Birch, Thurloe State Papers (1742), via the Internet Archive'),
+    dict(slug='habaug63', footer_date='December 2026', label='Book of magic, Wolfenb&uuml;ttel', year='After 1584', y=1600, place='Herzog August Bibliothek, Wolfenb&uuml;ttel', st='solved', stt='known key applied',
+         title='The hidden words in a book of magic, Wolfenb&uuml;ttel',
+         blurb='A magnet laid on a sleeping wife shows whether she is faithful; its smoke empties a house for a thief. The recipes hide just these words, 24 in all, in secret signs, and the table of signs is on the last leaf of the same book. Contributed by William L. L. Williams V.',
+         quote='the head of his wife as she sleeps',
+         rights='Images: Herzog August Bibliothek Wolfenb&uuml;ttel, Cod. Guelf. 63 Aug. 8&deg;, scans 00015 and 00158 (CC BY-SA); transcription and reading by William L. L. Williams V, with Claude (PR #4480)'),
     dict(slug='hyde', label='Hyde', year='1659&ndash;60', y=1659, place='Brussels', st='found', stt='explained',
          title='Hyde&rsquo;s ciphered superscriptions to Barwick, 1659&ndash;60',
          blurb='The lines of figures written as superscriptions on four of Hyde&rsquo;s letters to John Barwick are nulls. The 1724 editor of Barwick&rsquo;s Life says so, and applying the full Hyde&ndash;Barwick key from the 1721 plate confirms it: one line decrypts to nonsense and the others use numbers outside the key.',
@@ -6461,6 +6471,11 @@ PAGES = [
          blurb='A Spanish telegram of the Maderista correspondence with ten coded words, listed as partly read from the archive&rsquo;s record. Read with the key card the same fonds holds for one of the signers: General Huerta told one of the writers that a military mutiny against the addressee is feared in the capital on account of D&iacute;az&rsquo;s resignation. Nine of the ten coded words make sense; one name stays open.',
          quote='&ldquo;ZENERAL HUERTA d&iacute;jome t&eacute;mese en &eacute;sta MOT&Iacute;N MILITAR CONTRA usted&rdquo;',
          rights='Telegram: CEHM-Carso, Fondo CMXV, CMXV.18.1770.2-4; transcription and reading by Prabal Gupta (CC BY 4.0)'),
+    dict(slug='dioikitikon1922', footer_date='December 2026', label='Greek code telegrams 1922', year='January and March 1922', y=1922.13, place='Athens &rarr; Adrianople; Kozani &rarr; Athens', st='solved', stt='existing decipherment',
+         title='Who directs the post office? Two Greek code telegrams of 1922',
+         blurb='A minister replaces the head of the post office at Soufli. At Kozani two men of the same rank claim one post, and the acting governor asks who is to direct. The offices kept both telegrams in clear; new is part of the key, with 24 page labels of the code book of the Greek Interior Ministry. Contributed by Brice Dudout.',
+         quote='since both are now of the same rank, please let us know which of them is to direct',
+         rights='Text only: the images (Philatelic and Postal Museum, Athens, CC BY-NC-ND 4.0) are linked, not reproduced; key and texts by Brice Dudout, with Claude agents (PR #4467)'),
     dict(slug='duron1911', label='Dur&oacute;n to Olliphant 1911', year='1911', y=1911.41, place='Mexico City &rarr; El Paso', st='partial', stt='read in part',
          title='Manuel Dur&oacute;n to W. Olliphant, Mexico City, 20 May 1911',
          blurb='A coded telegram of 20 May 1911, the eve of the Treaty of Ciudad Ju&aacute;rez, listed with no decipherment, from Manuel Dur&oacute;n in Mexico City to W. Olliphant, the alias of Federico Gonz&aacute;lez Garza at El Paso. Its 107 signs are a simple shift of a 29-sign Spanish alphabet (with ch, ll, &ntilde; and w), recovered from the ciphertext alone: one shift of 166 candidates turns it into Spanish. It warns Madero to be on his guard against a licenciado Reyes Retana and his companions, who have left for El Paso. Read in part (15 of 19 words sure); the key is not validated, the text is too short.',
@@ -7700,6 +7715,7 @@ IMAGES['dubellay65'] = None
 IMAGES['delahuerta1924no244'] = None
 IMAGES['dupuy155'] = None
 IMAGES['dupuy468'] = None
+IMAGES['dioikitikon1922'] = None
 IMAGES['duquesne1681'] = None
 IMAGES['entragues1581'] = None
 IMAGES['leoli1495'] = None
@@ -7716,6 +7732,7 @@ IMAGES['gronovius1807'] = None
 IMAGES['gondi1649'] = ('gondi1649_lead.jpg', 'c. 1r, cipher lines L07 and L08 with the decipherment of the time written above them', 'Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera G, Gondi, Giovanni Battista, c. 1r, via the Estense Digital Library (CC BY-NC-SA)')
 IMAGES['eaton1649'] = ('eaton1649_lead.jpg', 'Bell, p. 95: the 16 August cipher sentence whose clear text Bell prints after the signature, the source of the key', 'Robert Bell, Memorials of the Civil War (1849), vol. II, p. 95, via the Internet Archive')
 IMAGES['herbault1625'] = None
+IMAGES['habaug63'] = ('habaug63_magnet.jpg', 'Notes X and XI on the magnet, with the delicate words in signs', 'Herzog August Bibliothek Wolfenb&uuml;ttel, Cod. Guelf. 63 Aug. 8&deg;, scan 00015, cropped (CC BY-SA)')
 IMAGES['jeannin1607'] = None
 IMAGES['laboderie1608'] = None
 IMAGES['lerouge'] = None
@@ -7847,6 +7864,7 @@ IMAGES['biglia1565'] = None
 IMAGES['genes1643'] = None
 IMAGES['santacruz1624'] = ('santacruz1624_lead.jpg', 'Philip IV to the Duke of Feria, 11 October 1625 (D.114), the chapter copied for Santa Cruz: the first cipher lines', 'Archivo Hist&oacute;rico de la Nobleza, SANTA CRUZ, C.49, D.114 (PARES 12874471, frame 13)')
 IMAGES['santacruz1630'] = None
+IMAGES['garciavigil1924'] = None
 IMAGES['horn1630'] = None
 IMAGES['santacruz1632'] = ('santacruz1632_lead.jpg', 'Philip IV to Santa Cruz, 30 September 1632 (D.80): the cipher lines', 'Archivo Hist&oacute;rico de la Nobleza, SANTA CRUZ, C.51, D.80 (PARES 12877458, frame 48)')
 IMAGES['santacruz1634'] = ('santacruz1634_lead.jpg', 'Philip IV to Santa Cruz, 8 September 1634 (D.113), one of six letters in the 1634 key: the cipher lines', 'Archivo Hist&oacute;rico de la Nobleza, SANTA CRUZ, C.51, D.113 (PARES 12877594, frame 29)')

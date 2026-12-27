@@ -178,6 +178,7 @@
    "year": 1878,
    "note": "Numbers 1–89, one letter each; vowels in 1–19, no order found for the consonants. 61 values: 43 from the telegram of 10 June 1878, 18 from telegrams with a clear text by the Ministry. targets/trevino1878/key.tsv."
   },
+  {"id": "k-habaug63", "label": "Table of signs on the last leaf of Cod. Guelf. 63 Aug. 8°", "kind": "archive key", "by": "maker not recorded", "year": null, "note": "One sign for each letter, and signs for sch and ch. Scan 00158; reported by Brice Dudout (PR #1027, 2 December 2026). Written after 1584. targets/habaug63/key.tsv."},
   {
    "id": "k-hacienda1930",
    "label": "Treasury Caesar shifts, Mexico City and New York, 1930: one shift per cable, named by an indicator word",
@@ -3031,6 +3032,7 @@
    "year": 1649,
    "note": "Four interleaved alphabets, five-syllable blocks, underline reverses a syllable, nulls 99-250; rebuilt from the clerk's interlinear glosses."
   },
+  {"id": "k-garciavigil1924", "label": "García Vigil–Breña number table, 1923–1924", "kind": "rebuilt here", "by": "Andrew Beling (with AI agents)", "year": 1924, "note": "One to eight two-figure numbers for each letter, in no order; 77 numbers with a letter, 13, 46 and 71 open. targets/garciavigil1924/key.tsv."},
   {
    "id": "k-lasry-sauli",
    "label": "Lasry's Portugal nunciature key",
@@ -6346,6 +6348,7 @@
    "found": 2026,
    "note": "Syllabary by vowel rows, voiced kana after the plain one, numbered 00 (a) to 67 (n); rebuilt from telegrams of officers in China whose translations were filed with them (issue #371)."
   },
+  {"id": "k-dioikitikon1922", "label": "Greek Interior Ministry dictionary code, key “Διοικητικόν 1922”", "kind": "rebuilt here", "by": "Brice Dudout (with Claude agents)", "year": 1922, "note": "41 groups, 24 page labels and five form signs. The same dictionary and rows as the key of 1925, with other page labels and other case figures. targets/dioikitikon1922/key/."},
   {
    "id": "k-diede1730",
    "label": "Hanoverian envoys at Regensburg, type A letter cipher (1730)",
@@ -10693,6 +10696,7 @@
    "how": "rebuilt from",
    "note": "667 numbers, 111 of 134 cipher words in four telegrams."
   },
+  {"key": "k-habaug63", "target": "habaug63", "how": "read unchanged", "note": "All 24 cipher words on scans 14, 15, 18, 49 and 50."},
   {
    "key": "k-hacienda1930",
    "target": "hacienda1930",
@@ -12732,6 +12736,7 @@
    "how": "read unchanged",
    "note": "Lasry's own decryption (D3191); not re-decrypted here"
   },
+  {"key": "k-garciavigil1924", "target": "garciavigil1924", "how": "rebuilt from", "note": "From the ciphertext alone; 125 of 155 cipher words in three telegrams."},
   {
    "key": "k-lasry-sauli",
    "target": "sauli1579",
@@ -14773,6 +14778,8 @@
    "how": "rebuilt from",
    "note": "Rebuilt by the contributor from cribs in the clear romaji of the drafts; re-implemented here (decode.py)."
   },
+  {"key": "k-dioikitikon1922", "target": "dioikitikon1922", "how": "rebuilt from", "note": "From the offices’ clear texts of the two telegrams."},
+  {"key": "k-dioikitikon1925", "target": "dioikitikon1922", "how": "adapted", "note": "Same book and rows, other page labels: the rows of 1925 placed the groups of 1922."},
   {
    "key": "k-diede1730",
    "target": "diede1730",
@@ -19021,6 +19028,7 @@
    "source": "s-lasry",
    "key": "k-lasry-dandini"
   },
+  {"source": "s-cyphersolver", "key": "k-garciavigil1924"},
   {
    "source": "s-lasry",
    "key": "k-lasry-sauli"
@@ -19909,6 +19917,7 @@
    "source": "s-cyphersolver",
    "key": "k-puente1832"
   },
+  {"source": "s-cyphersolver", "key": "k-dioikitikon1922"},
   {
    "source": "s-cyphersolver",
    "key": "k-diede1730"
@@ -21451,6 +21460,7 @@
   {"key": "k-coislin126", "target": "palgr385", "note": "tried; the signs are different"},
   {"key": "k-supplgrec223", "target": "palgr385", "note": "tried; the signs are different"},
   {"key": "k-vatgr308", "target": "palgr385", "note": "tried; the signs are different"},
+  {"key": "k-garciavigil1920", "target": "garciavigil1924", "note": "All sets of four starting letters tried on telegram no. 1; none fits."},
   {"key": "k-greek-numeral-complement", "target": "sinaigr362", "note": "not this cipher; most letters are plain and the signs are dots"},
   {"key": "k-dots-vowels", "target": "sinaigr362", "note": "not this cipher; consonants are replaced too"},
   {"key": "k-duhart1926", "target": "laredo1926", "note": "Its letter pairs do not fit these letters."},

@@ -51,7 +51,7 @@ The other 17 groups rest on the clear texts alone.
 - 72368 (E17-166, last line of groups) - read: 72368; checked: image, decode; the second figure could be 9. Page 35 of the dictionary has label 72, and ἡμῶν falls exactly on row 36. This closes the doubt left in #3479.
 - 68635 (same line) - read: 68635; checked: image, decode; the fourth figure is written over another. Row 63 is διάθεσις exactly.
 - Last words of the draft E17-164 - read: διάθεσίν μας; checked: image, decode; #3479 has διαθέσιμον. The code has two words, διάθεσιν ἡμῶν.
-- 84569 (E19-84, second sheet) - read: 84569; checked: image; the 9 is plain.
+- 84569 (E19-84, second sheet) - read: 84569; checked: image, decode; the 9 is plain. The first four figures are βαθμός, as the clear text has it; the 9 after them is not explained.
 
 ## Remaining gaps
 - none in the text. The key covers only the words of these two telegrams.

@@ -111750,7 +111750,7 @@
    },
    "repository": "unidentified",
    "scored": "vetted",
-   "outcome": "already read in print"
+   "outcome": "read elsewhere: N. V. Butskikh, Drevnerusskaya kriptografiya (2024), no. X.21, pp. 156 and 354"
   },
   {
    "id": 3751,
@@ -115016,7 +115016,7 @@
    "difficulty": 4,
    "folio_note": "One run of cipher signs after the abbreviated title in the first line of the recto. The remaining lines are clear Latin and the reverse is blank.",
    "why": "The clear attribution links the person named in cipher with a pharmacist in Hall in the Inn Valley. A parallel copy could supply an independent check.",
-   "status": "The library identifies an enciphered name and leaves it unexpanded. The scan shows the signs with no accompanying reading. 3 Dec 2026, Brice Dudout's report on PR #1027 (2 Dec 2026, https://github.com/dbourdeau/cyphersolver/pull/1027#issuecomment-7358505539; not checked here, the HAB images not reachable from the session): scan 00158 has a period table a-t; tested on the f. 32r name by form coverage, 4 of 16 = 0.25 against his bar of 0.80, so it is not the key of the name. The entry stays open (decision by Daniel Bourdeau, 3 Dec 2026).",
+   "status": "The library identifies an enciphered name and leaves it unexpanded. The scan shows the signs with no accompanying reading. 3 Dec 2026, Brice Dudout's report on PR #1027 (2 Dec 2026, https://github.com/dbourdeau/cyphersolver/pull/1027#issuecomment-7358505539): scan 00158 has a period table a-t; tested on the f. 32r name by form coverage, 4 of 16 = 0.25 against his bar of 0.80, so it is not the key of the name. The entry stays open (decision by Daniel Bourdeau, 3 Dec 2026). 27 Dec 2026: the table on scan 00158 reads 24 cipher words on scans 14, 15, 18, 49 and 50 of the same volume (targets/habaug63, PR #4480). The name on f. 32r uses other signs, perhaps Hebrew cursive read from right to left; William L. L. Williams V proposes Gio. Francesco Scalglion, not confirmed.",
    "verify": "Transcribe the sign run after the abbreviated title. Look for a parallel witness of Scalglion’s tract and check any proposed name against the geographic reference.",
    "score_note": "Provisional scores based on the evidence cited for this specific passage.",
    "links": [
@@ -533170,144 +533170,6 @@
    },
    "hunt_lane": "mss_museums",
    "repository": "polizeimuseum-dd"
-  },
-  {
-   "id": 11879,
-   "title": "Zacharitsas, deputy governor-general at Kozani, to the Ministry of Communications: telegram in the code \"Διοικητικόν 1922\"",
-   "year": 1922,
-   "date": "22 March 1922",
-   "correspondents": "Zacharitsas (acting governor-general, Kozani) to Ministry of Communications, TTT Directorate, Athens",
-   "place": "Kozani",
-   "language": "Greek",
-   "region": "Europe",
-   "period": "1901-1950",
-   "shelfmark": "Philatelic and Postal Museum, Athens, Historical Archive, Ε19-84",
-   "folio_note": "Telegram no. 496 on two forms (the second marked 2) and a blank back; three images.",
-   "cls": "B",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 3,
-   "status": "Code groups of four and five digits mixed with clear Greek. No decipherment on the three images or in the museum record.",
-   "why": "A partly clear telegram on the postal administration of Western Macedonia during the Asia Minor war. The clear words give context for the code groups.",
-   "score_note": "Seen at 700 px. About 40 groups in two forms, several repeated (1370, 5780, 90383, 1651, 67823). Shares the key name with Ε17-166.",
-   "verify": "Transcribe from the full image, pool with Ε17-166 and test against the 1925 key work and the 1937 dictionary. A clear draft exists for 11880 in the same key.",
-   "source": "Repository of the Philatelic and Postal Museum, object 45306.",
-   "links": [
-    {
-     "label": "Museum repository, object 45306",
-     "href": "https://repository.ft-museum.gr/index.php/Detail/objects/45306"
-    }
-   ],
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane nordic_balkan_alpine",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://repository.ft-museum.gr/index.php/Detail/objects/45306",
-     "extent": "Two telegram forms seen, plus blank back",
-     "cipher": "Groups such as \"9623 09283 2144 67823 ... 90383 67851 ... 1651 21115 8430 23343 5780 3879 8429 1389 34405\"; second form \"67855 stop ... 3146 84569 ... 2181 ... 84673 49903 67823\"."
-    },
-    "prior_art": {
-     "decode": "DECODE batch and out files in research/catalogue_harvest/decode grepped for Greek, Greece, Athens: no record of this item. The full views dump is not in this checkout, and the live site was not searched.",
-     "tomokiyo": "Cryptiana unsolved.htm and crypto.htm fetched 21 Dec 2026 and searched for Greek, Greece, Athens: no match. Other Cryptiana pages not checked.",
-     "lasry": "GL.htm (Lasry list on Cryptiana) fetched 21 Dec 2026 and searched for Greek, Greece, Athens: no match.",
-     "edition": "No printed edition found by the web searches; Greek printed collections for 1922 not checked.",
-     "literature": "Nothing found on Zacharitsas' telegram. The key family is described only in targets/dioikitikon1925 of this project."
-    },
-    "key_check": "The clear opening \"Διοικητικόν 1922\" names the key. targets/dioikitikon1925 rebuilt part of the 1925 key of the same Interior Ministry family from clerks' glosses (266 of 973 groups placed) and used a 1937 printing of the dictionary. No 1922 key or dictionary was found here, and the 1925 key was not tested on this text.",
-    "duplicates": "known.py for Ε19-84, Zacharitsas and the date: no hits. Not among the 16 telegrams of dioikitikon1925.",
-    "searches": [
-     {
-      "query": "κρυπτογραφημένο τηλεγράφημα 1922 Ζαχαρίτσας Κοζάνη Διεύθυνση ΤΤΤ Υπουργείο Συγκοινωνίας Τσαλδάρης Αδριανούπολη Γενική Διοίκηση Θράκης",
-      "result": "No page about this telegram, no decipherment."
-     },
-     {
-      "query": "\"Διοικητικόν 1922\" κρυπτογραφικόν λεξικόν Υπουργείον Εσωτερικών κλείδα τηλεγραφήματα",
-      "result": "No 1922 dictionary or key; only other Venizelos archive telegrams of 1922."
-     }
-    ]
-   },
-   "hunt_lane": "nordic_balkan_alpine",
-   "repository": "postalmuseum-gr"
-  },
-  {
-   "id": 11880,
-   "title": "Minister P. Tsaldaris to the Governorate-General of Thrace at Adrianople: urgent telegram in the code \"Διοικητικόν 1922\"",
-   "year": 1922,
-   "date": "20 January 1922 (Julian)",
-   "correspondents": "Minister P. Tsaldaris to Governorate-General of Thrace, TTT Directorate, Adrianople",
-   "place": "Athens",
-   "language": "Greek",
-   "region": "Europe",
-   "period": "1901-1950",
-   "shelfmark": "Philatelic and Postal Museum, Athens, Historical Archive, Ε17-166",
-   "folio_note": "One sheet with a blank back. Ε17-165, a receipt of 20 Jan 1922 for cipher telegram no. 2476 to the same office, is not counted.",
-   "cls": "B",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "status": "Code telegram of 20 groups, not read. The office's clear draft of the same telegram survives (Ε17-164): replace Nik. Kontos, head of the Soufli office.",
-   "why": "An order that follows confidential document 3378 of the War Ministry, sent to the Greek administration in Adrianople. The clear draft gives a crib for the key Διοικητικόν 1922, also used in 11879.",
-   "score_note": "Seen at 700 px. Short text, but it shares group 6785 with Ε19-84, which names the same key.",
-   "verify": "Align the 20 groups with the draft Ε17-164; pool with Ε19-84. Group 20 is 79368 or 72368.",
-   "source": "Repository of the Philatelic and Postal Museum, object 43994. Draft found by Vincent Johansson, issue #3479.",
-   "links": [
-    {
-     "label": "Museum repository, object 43994",
-     "href": "https://repository.ft-museum.gr/index.php/Detail/objects/43994"
-    },
-    {
-     "label": "Receipt Ε17-165, object 43993",
-     "href": "https://repository.ft-museum.gr/index.php/Detail/objects/43993"
-    },
-    {
-     "label": "Clear draft Ε17-164, object 43992",
-     "href": "https://repository.ft-museum.gr/index.php/Detail/objects/43992"
-    }
-   ],
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane nordic_balkan_alpine",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://repository.ft-museum.gr/index.php/Detail/objects/43994",
-     "extent": "The whole sheet, front and back",
-     "cipher": "\"2097 0804 5049 6785 08005 8168 | 1334 3372 9431 5819 3372 3448 | 5781 3379 2364 4915 2132 0801 | 68635 79368 stop\", then clear \"τηλεγραφήσατε ενεργείας σας\"."
-    },
-    "prior_art": {
-     "decode": "DECODE batch and out files in research/catalogue_harvest/decode grepped for Greek, Greece, Athens: no record of this item. The full views dump is not in this checkout, and the live site was not searched.",
-     "tomokiyo": "Cryptiana unsolved.htm and crypto.htm fetched 21 Dec 2026 and searched for Greek, Greece, Athens: no match. Other Cryptiana pages not checked.",
-     "lasry": "GL.htm (Lasry list on Cryptiana) fetched 21 Dec 2026 and searched for Greek, Greece, Athens: no match.",
-     "edition": "No printed edition found; ministerial papers of Tsaldaris not checked.",
-     "literature": "No study of this message found. The later 1925 key is the subject of targets/dioikitikon1925."
-    },
-    "key_check": "The clear opening \"Διοικητικόν 1922\" names the key. targets/dioikitikon1925 rebuilt part of the 1925 key of the same Interior Ministry family from clerks' glosses (266 of 973 groups placed) and used a 1937 printing of the dictionary. No 1922 key or dictionary was found here, and the 1925 key was not tested on this text.",
-    "duplicates": "known.py for Ε17-166, Tsaldaris, Adrianople 1922: no hits.",
-    "searches": [
-     {
-      "query": "κρυπτογραφημένο τηλεγράφημα 1922 Ζαχαρίτσας Κοζάνη Διεύθυνση ΤΤΤ Υπουργείο Συγκοινωνίας Τσαλδάρης Αδριανούπολη Γενική Διοίκηση Θράκης",
-      "result": "No page about this telegram, no decipherment."
-     },
-     {
-      "query": "\"Διοικητικόν 1922\" κρυπτογραφικόν λεξικόν Υπουργείον Εσωτερικών κλείδα τηλεγραφήματα",
-      "result": "No 1922 dictionary or key; only other Venizelos archive telegrams of 1922."
-     }
-    ]
-   },
-   "hunt_lane": "nordic_balkan_alpine",
-   "repository": "postalmuseum-gr"
   },
   {
    "id": 11881,

@@ -1,6 +1,6 @@
 # berkenrode1755: Lestevenon van Berkenrode, Dutch ambassador in Paris, two letters in his code, 19 October 1755 and 8 August 1756
 
-Status: read in part. Andrew Beling, with AI agents, 25-27 Dec 2026. **The letter of 8 August 1756 was deciphered at the time:** the clerk of the States General entered it in clear in the register of secret letters (1.01.02 inv. 11787), and it is read here through that copy. The letter of 19 October 1755 to Grand Pensionary Steyn has no clear copy that we could find, and the code book is lost; with the values of Berkenrode's other letters, 162 of its 409 groups have a value (39.6%; 161 from the image alone), so it is decoded, not read. Its blocker is outside: Berkenrode's own copy-book of 1755 and Steyn's papers, neither digitised. This folder holds both letters, the key rebuilt from the clear copies of 1755-1756, and the two key-source letters with their clear copies. No person has checked the transcriptions or the counts; what the AI checks were is under "What was checked".
+Status: no write-up (results record only, 27 Dec 2026: the letter of 8 August 1756 was deciphered in 1756, and the letter of 19 October 1755 is decoded, not read). Read in part. Andrew Beling, with AI agents, 25-27 Dec 2026. **The letter of 8 August 1756 was deciphered at the time:** the clerk of the States General entered it in clear in the register of secret letters (1.01.02 inv. 11787), and it is read here through that copy. The letter of 19 October 1755 to Grand Pensionary Steyn has no clear copy that we could find, and the code book is lost; with the values of Berkenrode's other letters, 162 of its 409 groups have a value (39.6%; 161 from the image alone), so it is decoded, not read. Its blocker is outside: Berkenrode's own copy-book of 1755 and Steyn's papers, neither digitised. This folder holds both letters, the key rebuilt from the clear copies of 1755-1756, and the two key-source letters with their clear copies. No person has checked the transcriptions or the counts; what the AI checks were is under "What was checked".
 
 [8 Aug 1756: reading](1756aug_reading.md) · [English](1756aug_translation.md) · [clerk's copy](1756aug_clear_copy.txt) · [19 Oct 1755: decode](1755oct_reading.md) · [English of the stretches](1755oct_translation.md) · [key](key.tsv)
 
@@ -93,11 +93,11 @@ All steps were run by Claude Opus 5.5 agents in Andrew Beling's sessions of 25-2
 
 ## Transcription doubts
 
-- s11? (1756aug, 16L line 13) - read: s11; shapes: s11, s13, s15; the copy gives *Spagne*.
-- b848 (1756aug, 15R line 5) - read: b848; a tilde written first, then a thick bar through it: the bar counts (*op*).
-- c322? (1755oct, 6L line 2) - read: c322; shapes: c322, c332; counted (*van*, see above), left out of the image-only figure.
-- s313? (1755oct, 5R line 13) - read: s313; shapes: s313, s323; no value either way.
-- d600? (1755oct, 6L line 3) - read: d600; two dots and a slanting stroke: d600, 1600 or s600; no value either way.
+- s11? (1756aug, 16L line 13) - read: s11; checked: image, decode; shapes: s11, s13, s15; the copy gives *Spagne*.
+- b848 (1756aug, 15R line 5) - read: b848; checked: image, decode; a tilde written first, then a thick bar through it: the bar counts (*op*).
+- c322? (1755oct, 6L line 2) - read: c322; checked: image, decode; shapes: c322, c332; counted (*van*, see above), left out of the image-only figure.
+- s313? (1755oct, 5R line 13) - read: s313; checked: image, decode; shapes: s313, s323; no value either way.
+- d600? (1755oct, 6L line 3) - read: d600; checked: image, decode; two dots and a slanting stroke: d600, 1600 or s600; no value either way.
 
 ## Related
 
