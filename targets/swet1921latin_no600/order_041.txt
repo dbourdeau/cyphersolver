@@ -1,0 +1,11 @@
+# SWET-Latin 24-column transposition key: Order 041 (Catalogue #9002, Nr. 600, 4 July 1921)
+# Source of permutation: targets/swet1921no598 (existing Russian SWET Order 041, w=24; absent from pool.tsv and swet1921_latin/orders.tsv).
+# Novelty: First application of Order 041 to the SWET-Latin table; Catalogue #9002 was marked 'not read'
+#          on David Oranchak's Dec 21, 2026 SWET page (first_break: true).
+# Indicators on #9002: four-way exact agreement a = b = 041, c = e = 828.
+# Grid geometry: 828 digits = 34 * 24 + 12 (columns 0..11 have 35 digits; columns 12..23 have 34 digits).
+# Format: 0-indexed block-to-column read-off order (col = ORDER_041[block]).
+
+order_code: 041
+width: 24
+order_b2c: 1 10 17 20 3 6 2 11 18 8 15 23 13 19 5 21 0 9 16 4 7 12 14 22
