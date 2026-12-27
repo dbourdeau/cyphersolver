@@ -152,8 +152,8 @@
   "provenance": "project",
   "key_file": "key.tsv",
   "gaps": [],
-  "method": "read after matching with key from external sources",
-  "method_basis": "Two usual medieval vowel systems, tried from the look of the lines, fit unchanged. The clear copy in the same column was noticed afterwards.",
+  "method": "read from existing decipherment",
+  "method_basis": "The couplet stands in ordinary Latin in the same column. Two usual medieval vowel systems, tried from the look of the lines, had been found to fit before it was noticed; the signs alone give nine of the 12 words.",
   "fraction_read_source": "transcription.txt with key.tsv and cleartext.txt: 12 of 12 words, nine from the signs alone and three with one letter from the clear copy",
   "fraction_read_unit": "words",
   "credits": [
@@ -185,11 +185,11 @@
     "summary": "A rhymed couplet: as many flowers as rise from the earth in springtime, so many honours may Christ give you. The vowels are dots in the first line and the next letter of the alphabet in the second.",
     "reading_review": {
      "grade": "A",
-     "by": "Claude Opus 5.6",
+     "by": "PR review of #4458 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "independent": false,
+     "independent": true,
      "date": "2026-12-27",
-     "note": "The same couplet stands in ordinary Latin in the same column."
+     "note": "Decoded again from the transcription, and compared with the print of 1904: two rhymed hexameters. In three of the 12 words one letter comes from the clear copy, not from the signs. The leaf was not opened."
     }
    }
   ],

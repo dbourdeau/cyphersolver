@@ -62,12 +62,13 @@ PAIRS = [
     # and group 50 (38841), splitting code 62 (0388 代) as 0 | Portland | 388. Interlinear glosses overlap figures in
     # R4C1 (20107 招), R5C4 (66784/0 設), and R6C2 (81728/81128 然); R7C1 is literally 76364 (slip for 7620 飭).
     ("V9-005", "寢電悉美前總統於西二月在華盛頓招集各省總督倡議開設天然物產會飭由外部知照各國如蒙允許將來擬在海牙會議現未有期前准陽電已派駐代理領事梅伯顯屆期就近與會廷宥",
-     "13716 98135 87483 30305 52895 19629 42504 20711 28411 72556 62470 37464 20107 04607 51403 35289 "
+     "13716 98135 87483 30305 52895 19629 42504 20711 28411 72556 62470 37464 20107 04607 57403 35289 "
      "40680 51469 31708 66784 12123 81728 16411 33493 76364 40216 72650 04003 38760 75117 09107 45718 "
      "01446 78310 26045 62225 17252 44722 71349 36931 41522 97428 42285 20305 06647 19669 81168 22420 "
      "78450 38841 54746 60033 31010 41274 96187 72852 14646 63750 07349 31472 13420",
      {2010: "fourth figure of 20107 overlapped by interlinear gloss 招 (2010 vs 2018)",
       6784: "fifth figure of 66784 overlapped by interlinear glosses 設/會 (6784 vs 6780)",
+      757: "second figure of 57403 (or 51403) overlapped by interlinear gloss 各; 0751 = 各 stands clear at position 37",
       3817: "third figure of 81728 faint under interlinear gloss 然 (3817 vs 3811)",
       7636: "two-figure slip on the form (76364 for 7620 飭, Grade C in V2-137)"}),
     # vol. 2 part 11, item 178, pp. 770-771, PDF pp. 22-23 (form); clear: 清代軍機處電報檔匯編 vol. 31 item 339,

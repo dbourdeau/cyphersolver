@@ -15,7 +15,7 @@ def sound(s):
     s = re.sub('ου|αι|ει|οι|η|υ|ω', lambda m: {'ου': 'ου', 'αι': 'ε', 'ω': 'ο'}.get(m[0], 'ι'), s)
     return re.sub(r'(.)\1', r'\1', s)
 def score(k):
-    t = [sound(''.join(k[c] for c in l)) for l in LINES]
+    t = [sound(''.join(k[c] for c in l if c != '/')) for l in LINES]
     # the first line (two initials) and the last (abbreviations and a number) are not words: only lines 2 and 3 are scored
     # ϛ ϙ ϡ are numbers, not letters: each costs -6, about the rarest letter of the model
     return sum(M.score(x) - 6*sum(c not in M.alpha for c in x) for x in t[1:3]) / sum(map(len, t[1:3]))

@@ -2554,7 +2554,7 @@ PAGES = [
          blurb='A line of Greek on a back flyleaf has a few letters replaced by dots. The plain letters around them give the key, and the verse is known in clear from a manuscript of 982: the Golden Rule. One torn sign stays open. No person has checked the reading.',
          quote='Do not wish to do to another',
          rights='St Catherine&rsquo;s Monastery, Sinai gr. 362, via the Library of Congress microfilm (linked, not reproduced)'),
-    dict(slug='reims1269', footer_date='December 2026', label='School couplet, Reims 1269', year='13th century', y=1250.4, place='Reims', st='solved', stt='external key matched',
+    dict(slug='reims1269', footer_date='December 2026', label='School couplet, Reims 1269', year='13th century', y=1250.4, place='Reims', st='solved', stt='existing decipherment',
          title='As many flowers: a school couplet in two ciphers (Reims 1269)',
          blurb='A catalogue of 1904 printed four odd lines from a 13th-century collection of school verse and thought of cryptography. Dots stand for the vowels in the first line, the next letter in the second. The couplet stands in plain Latin in the same column. No person has checked the reading.',
          quote='As many flowers as rise from the earth in springtime',

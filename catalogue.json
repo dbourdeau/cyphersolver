@@ -68777,9 +68777,9 @@
    "id": 2342,
    "counted": true,
    "year": 1554,
-   "date": "s.d. [June 1554]",
-   "title": "\"Brano di lettera\" apparently to the pope (Ferrara, Parma, the duke of Ferrara named), about five lines of figure cipher, bare",
-   "correspondents": "unknown -> the pope (Julius III?), per the inventory",
+   "date": "9 June 1554",
+   "title": "Last leaf of a report of a talk with the legate of Bologna (Cardinal San Vitale) on the Pope's three thousand foot: five lines of figure cipher",
+   "correspondents": "[Francesco Vinta?], Bologna -> Cosimo I",
    "place": "not stated",
    "language": "Italian (figure cipher with clear text)",
    "region": "Italy",
@@ -68787,7 +68787,7 @@
    "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 427, c. 521",
    "folio_note": "c. 521r: clear text (fragment, beginning lost) then about five lines of figures. Inventory vol. VI p. 132: \"Brano di lettera in parte in cifra, mancante della parte iniziale. Sembra indirizzata al Papa (Giulio III?) ...\", s.l., s.d.",
    "cls": "B",
-   "status": "Bare (900 px); cc. 520 and 522 are unrelated clear letters. A solution was offered by yakinopilsindaco (issue #3194, Dec 2026): key R6089, with a decipherment of the time (\"Dicifrato\") on c. 385r; the date and addressee here may be wrong. It waits for a licence and was not compared with the images.",
+   "status": "Read from an existing decipherment: `targets/vinta1554` (Yassin En Naimi, issue #3194): key DECODE R6089, 43 of 45 cipher words; the decipherment of the time is c. 385r. It is the last leaf of the Ragionamento of cc. 383-384, 9 June 1554, for Cosimo I and not for the Pope. Not compared with the images.",
    "why": "Short; value depends on identifying the writer.",
    "importance": 1,
    "solvability": 2,
@@ -68943,7 +68943,7 @@
    "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 436, c. 900",
    "folio_note": "c. 900r: about eight lines of figures, then five clear lines on the Swiss. Inventory vol. VII p. 218: \"Avviso sui contatti in Svizzera tra Gualtiero Rollo e l'Ambasciatore di Francia\", note 125 \"Parzialmente in cifra\".",
    "cls": "B",
-   "status": "Bare (900 px); cc. 899 and 901 are unrelated clear letters. A solution was offered by yakinopilsindaco (issue #3093, Dec 2026), with a clear copy on c. 897r. It waits for a licence and was not compared with the images.",
+   "status": "Read from an existing decipherment: `targets/avviso1554` (Yassin En Naimi, issue #3093): 76 of 80 cipher words; c. 897r is a complete clear copy. Not compared with the images.",
    "why": "Short intelligence report on French recruiting in Switzerland during the war of Siena.",
    "importance": 2,
    "solvability": 2,
@@ -111320,7 +111320,7 @@
   {
    "id": 3737,
    "outcome": "attempted, open",
-   "known": "Attempted 13 Dec 2026 (targets/synodal895_1260): line 1 reads '… ни знати на …' and line 2 '… б(огоро)ца нашея', echoing the page heading; the opening, signs 12-14 and 16 and two superscripts are unsettled. Only the 1917 drawn copy is available; a photograph of f. 176v is needed.",
+   "known": "Read in print with gaps: N. V. Butskikh, Drevnerusskaya kriptografiya (2024), no. I.7, pp. 21 and 338, has a better reading of line 1. Attempted here 13 Dec 2026 (targets/synodal895_1260): line 1 reads '… ни знати на …' and line 2 '… б(огоро)ца нашея', echoing the page heading; the opening, signs 12-14 and 16 and two superscripts are unsettled. Only the 1917 drawn copy is available; a photograph of f. 176v is needed.",
    "open": "The opening of line 1, signs 12-14 and 16 and two superscripts; a photograph of f. 176v is needed to settle them.",
    "title": "Mixed-script marginal note in the 1260 portion of the Synodal festal Menaion",
    "shelfmark": "State Historical Museum, Moscow, Synodal collection 895, f. 176v, lower margin",
@@ -111696,7 +111696,7 @@
    "correspondents": "Unidentified annotator",
    "folio_note": "Nesterov lists the two-word sequence at ff. 306, 307v and 339. He also transcribes a separate word on f. 99.",
    "why": "The editor transcribes ХОМАДДАРУ before a second cipher word and a clear liturgical phrase. He reports the passage at three locations in one volume.",
-   "status": "Nesterov reads the second word by reversing letters within syllables. No published reading of the first word was located.",
+   "status": "Read in print: N. V. Butskikh, Drevnerusskaya kriptografiya (2024), no. X.21, pp. 156 and 354, reads \"хотѧ мало да мудро\" (syllables taken in turn from the two ends) and says that Nesterov's reading is wrong. Noted 27 Dec 2026.",
    "verify": "Compare the three manuscript occurrences for letter variants and spacing. Use the published reading of the second word to test segment boundaries in the first.",
    "cls": "C",
    "counted": true,
@@ -111749,7 +111749,8 @@
     ]
    },
    "repository": "unidentified",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "already read in print"
   },
   {
    "id": 3751,

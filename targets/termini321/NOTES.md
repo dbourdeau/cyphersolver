@@ -4,6 +4,7 @@ Status: finished (the usual Greek numeral cipher found to fit; write-up `docs/te
 
 Termini Imerese (ancient Thermae Himeraeae), Sicily, Museo Civico Baldassare Romano, inv. 19. I.Sicily ISic001140, Trismegistos 492753, Brugnone 1974 no. 19. A small marble slab, 0.25 m wide and 0.55 m high in the first report,
 four lines, 19 letters. Only a fragment of 16 x 13 cm is left; both prints of the 19th century were made from casts of the whole. "4th century" in I.Sicily; no reason for the date was seen.
+The first report has it from the house of a Sinibaldi Oddo, a hundred metres from the town walls; Kaibel says it was found at the railway station.
 Research lead 12833, found on 27 Dec 2026 in the sweep `research/sweep_2026-12-27_ancient_ciphers/`; read again from the two prints in this folder the same day.
 
 ## Result

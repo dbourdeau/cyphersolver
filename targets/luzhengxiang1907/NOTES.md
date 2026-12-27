@@ -47,20 +47,20 @@ every slip or doubtful figure is an exclusion in `parallels.py`.
 |---|---|---|---|---|---|
 | V6-081 | vol. 6 part 04, p. 33 | same file, p. 32 | Qian Xun, Rome, 1909 | 10 | 6970 |
 | V5-025 | vol. 5 part 16, p. 19 | same file, p. 17 | Huang Gao, 1907 | 26 | 4832 (underlined slip) |
-| V9-005 | vol. 9 part 11, pp. 7-8 | same file, p. 6 | Wu Tingfang, Washington, 1909 | 76 | 2010, 3817, 6784, 7636 |
+| V9-005 | vol. 9 part 11, pp. 7-8 | same file, p. 6 | Wu Tingfang, Washington, 1909 | 76 | 0757 (position 18), 2010, 3817, 6784, 7636 |
 | V2-178 | vol. 2 part 11, p. 23 | vol. 31 no. 339, p. 156 | Lu, The Hague, 1907 | 36 | 0367, 0633, 4552, 4625, 7454 |
 | V2-182 | vol. 2 part 11, p. 29 | vol. 31 no. 367, p. 169 | Lu, The Hague, 1907 | 41 | 0694, 4276, 5167 |
 | V2-199 | vol. 2 part 16, p. 2 | vol. 31 no. 584, p. 247 | Lu, Naples, 1908 | 13 | 0523 |
 | V3-204 | vol. 3 part 01, p. 6 | vol. 31 no. 613, p. 265 | Lu, Cairo, 1908 | 19 | none |
 | V3-206 | vol. 3 part 01, p. 9 | vol. 31 no. 639, p. 277 | Lu, 1908 | 22 | 0393, 2315, 2419 |
 
-Together 243 positions, 225 with a value, 166 codes, no conflict with the first six pairs; all fourteen pairs give 243 codes.
+Together 243 positions, 224 with a value, 166 codes, no conflict with the first six pairs; all fourteen pairs give 243 codes.
 14 codes of the eight telegrams become sure: 假 0523, 向 0760, 期 2852, 轉 6308, 酌 6564, 遵 6718, 誥 6845, 難 7063, 陽 7196 (new) and
 即 0347, 代 0388, 奏 1227, 未 2974, 紹 5167 (probable before). 5167: the form of V2-182 has the groups 43516 71629, as V2-106, and is
 clear; the print of V2-182 has 昭 there, a slip for 紹, so V2-182 itself is not counted as a witness.
 Checked on the Commons images by the maintainers' review: V5-025 and V2-182 with their clear texts (first round), and the forms of
 V6-081, V9-005, V2-178, V2-199 and V3-206 (second round, 1920 px): the groups that carry these values agree. The third
-group of V9-005 row 4 (51403) is covered by a gloss and could be 57403; 各 0751 also stands clear in row 8. V3-204 and the clear texts
+group of V9-005 row 4 is partly covered by a gloss and can be 51403 or 57403; it is left out since 27 Dec 2026, on the contributor's second look at the large scan. 各 0751 stands clear in row 8, so no value is lost. V3-204 and the clear texts
 of the second round were not opened. Brice Dudout's agent read six of the pairs separately from small images; the differences
 were settled by the contributor on larger ones.
 Test: vol. 2 item 180 (catalogue 11402, printed clear text in vol. 31 no. 360) was kept out of the pairs. Without it the fourteen
