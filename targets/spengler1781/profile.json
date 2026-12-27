@@ -1,0 +1,221 @@
+{
+ "schema_version": 1,
+ "target": "spengler1781",
+ "title": "Report of L. Spengler, commander of the frigate Thetis, on closing the rivers Suriname and Commewijne (c. 1781), read in part with the period key of 1739",
+ "documents": [
+  {
+   "id": "spengler-1781",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief, The Hague, 1.05.03 (Sociëteit van Suriname), inv. 375, scans 391 right to 395 left (item No. 549)",
+   "date": "c. 1781",
+   "year": 1781,
+   "country": "Suriname",
+   "route": "Suriname -> Amsterdam",
+   "places": {
+    "from": "Suriname",
+    "to": "Amsterdam"
+   },
+   "language": "Dutch",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "A clerk's gloss over the first seven lines of scan 391 right only; no clear copy of the rest found."
+   },
+   "length": {
+    "tokens": 4696,
+    "distinct": 43,
+    "unit": "symbols",
+    "measured": true,
+    "file": "spengler_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans, open on the archive's site",
+    "image_quality": "good",
+    "notes": "One AI agent, not blind: it knew the key and followed the words while copying. No second reader."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "A homophonic letter cipher of letters, figures and invented signs, two to four signs for most letters, with nine nomenclature signs for gunpowder, guns, cannon balls, gun carriages, firelocks and the three forts. In this report the words run together.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 54,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 9,
+   "kinds": [
+    "common words",
+    "places"
+   ],
+   "unread_groups": 0
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "notes": "The key sheet of 2 December 1739 (inv. 86, scan 3). This writer draws g and 9 (l, g), e and E (v, e), d and D (b, e), 6 and & (s, b) alike, and y and Y both serve for m and n. He runs his words together, with a few commas and stops. No nomenclature sign was met."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "The key sheet survives in the same archive (inv. 86, scan 3), was printed by K. de Leeuw (1997) and is in targets/suriname1743. A clerk glossed the first seven lines. No other reading of this report was found.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Brice Dudout set the task and its rules. A Claude agent copied, tested, read, counted, translated and wrote. No person has checked the transcription, the reading or the translation.",
+  "tools": [
+   "decode.py",
+   "count.py",
+   "key_test.py",
+   "replay.py (docs/_replay.py)"
+  ],
+  "models": [
+   "Claude Opus 5.6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "literature search",
+   "what": "Brice Dudout, with Claude agents: the report found through the list of other texts in targets/suriname1743/NOTES.md (Andrew Beling, PR #4069), where it stands as not tested; no reading found beyond the gloss. DECODE was not searched and De Leeuw 1997 was not seen.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "Brice Dudout, with Claude agents: the eight pages copied by one agent who knew the key and followed the words; frozen before a script applied the key, and frozen again after a shell error had dropped the $ signs (NOTES.md). The word division is ours.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Brice Dudout, with Claude agents: key_test.py, criterion fixed before the copy: the key of 1739 covers 0.726 of 4,504 unglossed signs with Dutch words, the best of 200 shuffled keys 0.186; rank 1 of 201. It shows that the key fits, not that the copy is accurate.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "reading",
+   "what": "Brice Dudout, with Claude agents: the key applied sign by sign; a word counted only when the key gives it and no other value of a two-valued sign gives another Dutch word: 811 of 919 unglossed words.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Read with the period key sheet of 2 December 1739 (inv. 86, scan 3), already in targets/suriname1743 and printed by De Leeuw (1997); it had been listed there as not tested on this report. Not an independent solution.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.882,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "count.py --check: 811 of 919 cipher words without a gloss; 59 words where two Dutch words are possible and 49 others are holes. The 37 glossed words (34 read) are left out.",
+  "codes_open": {
+   "open": 0,
+   "total": 9,
+   "tokens_open": 0
+  },
+  "verification": [
+   "matched control",
+   "key confirms",
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "key_file": [
+   "key_1739.tsv"
+  ],
+  "key_evidence": "The key is the period key sheet itself (inv. 86, scan 3). The clerk's gloss on the first seven lines agrees with the key output, and the key ranks 1 of 201 against shuffled keys.",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the Society's key sheet of 2 Dec 1739, NL-HaNA 1.05.03 inv. 86 scan 3",
+    "date": "1739"
+   },
+   {
+    "who": "ajbeling",
+    "role": "pointer",
+    "note": "Andrew Beling, with AI agents: listed these scans as untested cipher in targets/suriname1743 (PR #4069)",
+    "date": "2026-12-25"
+   },
+   {
+    "who": "ajbeling",
+    "role": "key or decipherment used",
+    "note": "the key sheet copied as key_1739.tsv (PR #4069)",
+    "date": "2026-12-25"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "transcription, reading in part and translation of the report with the period key, by Claude agents run by Brice Dudout",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "deleeuw",
+    "role": "key or decipherment used",
+    "note": "printed the key of 1739: Tijdschrift voor Zeegeschiedenis 16 (1997), pp. 160-178 (cited after suriname1743)",
+    "date": "1997"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "59 words where a sign with two values gives two Dutch words (duim/duin, met/net, maakt/naakt, nog/mol, geen/leen and others)",
+    "blocker": "workable",
+    "detail": "g/9, 6/&, d/D, e/E and y/Y are drawn alike in this hand. A blind shape test by two sorters who have not read the text could settle some; none was run."
+   },
+   {
+    "item": "45 words the key gives misspelt, unfinished or doubtful, listed in NOTES.md",
+    "blocker": "workable",
+    "detail": "Writer's slips, signs lost in the gutter or errors of the copy. A second, blind copy of the pages would tell which."
+   },
+   {
+    "item": "4 words that fit no word: tbrse, deie, tiersies, styw",
+    "blocker": "workable",
+    "detail": "The signs as copied give no Dutch word. A second reader or a clear copy would settle them; no clear copy is known."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "spengler-1781",
+    "label": "Report of L. Spengler on closing the rivers Suriname and Commewijne, c. 1781",
+    "transcription": "spengler_transcription.txt",
+    "decryption": "spengler_decryption.txt",
+    "reading": "spengler_reading.md",
+    "translation": "spengler_translation.md",
+    "language": "nl",
+    "state": "read in part",
+    "read_share": 0.882,
+    "cipher_words": 919,
+    "holes": 108,
+    "summary": "Spengler, commander of the frigate Thetis, sets out how to bar the Suriname and the Commewijne with floating cables on anchors, asks for a second barrier in the Suriname, and lists the anchors and cordage needed for it and for brigantines, floating batteries, gunboats, pontoons and boats.",
+    "note": "Counted over the lines without a gloss. The word division is ours. The copy was made by one agent who knew the key."
+   }
+  ]
+ }
+}
