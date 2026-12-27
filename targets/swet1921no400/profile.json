@@ -1,0 +1,214 @@
+{
+ "schema_version": 1,
+ "target": "swet1921no400",
+ "title": "SWET radiogram no. 400, Yuri Lutovinov / Michalski (Berlin) to Georgy Chicherin (Moscow), 19 May 1921 (catalogue 9214)",
+ "documents": [
+  {
+   "id": "9214",
+   "country": "Soviet Russia",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Polish Radjotelegram reception form header, German service heading, and Lutovinov signature in clear; no decipherment on the sheets."
+   },
+   "read": "read in part",
+   "date": "1921-05-19",
+   "year": 1921,
+   "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660 part 1, PDF pp. 85-87 (folios 84-86, reception 3492)",
+   "route": "Yuri Lutovinov / Michalski (Berlin) -> Georgy Chicherin (Moscow)",
+   "places": {
+    "from": "Berlin",
+    "to": "Moscow"
+   },
+   "pages": 3,
+   "length": {
+    "tokens": 956,
+    "distinct": 10,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "Independent scan-direct verification on native JPEG scans of CAW-WBH I.301.8.660 part 1, PDF pp. 85-87, cross-checked against David Oranchak's hosted 9214.txt.",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "All 205 handwritten tokens (including opener 2460, seven 25-group counters 00025..00175, two consecutive copyist doublings L24 10595 and L26 81226, and four blotted/overwritten '?' digits) verified directly on native scans with zero sense edits. Counter intervals prove 1 missing group between 00125 and 00150 (masked ????? at index 141) and 2 doubled groups between 00150 and 00175."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "transposition"
+  ],
+  "summary": "SWET cipher of 1921: frozen two-figure Russian table (targets/swet1921/key.tsv, unchanged), followed by unpublished 29-column transposition Order 020 (a = b = 020, c = e = 956; absent from pool.tsv, catalogue.tsv, and orders.tsv).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 100,
+  "key_order": "not applicable",
+  "word_division": "none",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "sibling_key": "targets/swet1921/key.tsv (frozen Russian SWET table, unchanged); unpublished 29-column Order 020 is absent from pool.tsv, catalogue.tsv, and orders.tsv and confirmed blind on D=4 companion #6672 and #9069."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "before attempt",
+   "used": false,
+   "where": "David Oranchak's Dec 21, 2026 blog page (doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/) listed #9214 (and companions #6672, #9069) with English summaries noting 'new 020 (9069)' and hosted raw transcript 9214.txt, without publishing the 29-column permutation, Russian reading, controls, or a Cyphersolver PR. Order 020 was independently recovered ciphertext-only here."
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Selected target, directed scan-direct verification on CAW-WBH I.301.8.660/1 pp. 85-87, counter-proved alignment, honest prior-art disclosure, blind confirmations on D=4 #6672 and #9069, and package review (João Costa, joaocpst-code).",
+  "models": [
+   "Antigravity (Gemini Neon)"
+  ],
+  "tools": [
+   "replay.py",
+   "control.py"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "Visually verified all 205 handwritten tokens on CAW-WBH I.301.8.660/1 pp. 85-87, confirming indicators a=b=020, c=e=956 (4 fill zeros), consecutive copyist doublings L24 10595 and L26 81226, and 1 lost group between 00125 and 00150 (masked ????? at index 141).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "solver",
+   "what": "Independently recovered unpublished 29-column SWET Order 020 ciphertext-only via Numba simulated annealing against frozen targets/swet1921/key.tsv and dvp.u32.gz, achieving 0/406 improving 2-opt swaps (+1.022608).",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "what": "Zero-leakage external controls on unmodified scan-direct #9214 against targets/swet1921/dvp.u32.gz: 0/5,000 random w=29 orders (z=+31.18), 0/5,000 shuffled CTs (z=+31.16), and 0/20 SA refits 48x25,000 steps (z=+67.24) reach observed score +1.022608.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "Applied Order 020 blind to D=4 companion #6672 (relay 180, 644 digits: +0.922617, 0/406 2-opt, 0/5,000 random z=+24.70, shuffled z=+24.63) and companion #9069 (Nr. 265, 998 digits: +0.947342, 0/406 2-opt, 0/5,000 random z=+31.73, shuffled z=+32.02).",
+   "result": "worked",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "first_break": false,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Independently recovered and first published the 29-column SWET Order 020 ciphertext-only with frozen targets/swet1921/key.tsv, verified all 205 tokens on CAW-WBH I.301.8.660/1 pp. 85-87, and confirmed Order 020 blind on D=4 companion #6672 and #9069.",
+  "key_file": "key.json",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "provenance": "contributed",
+  "fraction_read": 0.719,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decryption.txt and reading.md: 69/96 Russian cipher words stand whole verbatim (71.88%, 27 holes); 468/478 pairs mapped (9 '?' pairs from 4 blotted/overwritten sheet digits + 5 masked digits of 1 lost group, plus 1 unassigned 00 cell).",
+  "gaps": [
+   {
+    "item": "27 of 96 words (9 touched by 4 blotted/overwritten digits + 1 lost group masked ????? + 00 cell, plus 18 cleanly written telegraph/copyist slips)",
+    "blocker": "illegible",
+    "detail": "Verified verbatim on CAW-WBH I.301.8.660/1 pp. 85-87; a second reception copy in NARA M316 or CAW-WBH 660/663 could supply the lost group and resolve the slips."
+   }
+  ],
+  "verification": [
+   "matched control",
+   "key confirms",
+   "historical consistency"
+  ],
+  "credits": [
+   {
+    "who": "oranchak",
+    "role": "prior solution",
+    "date": "2026-12-21",
+    "source": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/",
+    "note": "Dec 21, 2026 blog page listed #9214 (and companions #6672, #9069) with English summaries noting 'new 020 (9069)' and hosted raw transcript 9214.txt, without publishing the 29-column permutation, Russian reading, controls, or a Cyphersolver PR"
+   },
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "date": "2026-12-14",
+    "note": "Russian SWET letter table, decimal table, contacts, and DVP language model in targets/swet1921, used unchanged"
+   },
+   {
+    "who": "caw-wbh",
+    "role": "pointer",
+    "note": "Polish Cipher Bureau archival scans I.301.8.660/1 pp. 85-87"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "catalogue entry 9214"
+   },
+   {
+    "who": "joaocpst-code",
+    "role": "solution",
+    "date": "2026-12-27",
+    "note": "independent ciphertext-only recovery and first publication of 29-column Order 020, scan-direct audit of pp. 85-87, counter-proved alignment, Russian reading, English translation, zero-leakage controls, and blind confirmations on D=4 #6672 and #9069, with Antigravity (Gemini Neon)"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "9214",
+    "label": "Berlin to Moscow, Funkspruch Nr. 400 (19 May 1921)",
+    "state": "read in part",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation_en.txt",
+    "language": "ru",
+    "cipher_words": 96,
+    "holes": 27,
+    "read_share": 0.719,
+    "clear_markup": "⟨⟩",
+    "note": "Strict scan-direct CAW-WBH I.301.8.660/1 pp. 85-87 (deduplicated L24 10595 & L26 81226; 1 lost group masked ????? at index 141): 69/96 whole words verbatim (71.88%, 27 holes); 468/478 pairs mapped.",
+    "summary": "Report No. 105 from Michalski (relayed by Lutovinov, 19 May 1921): analyzes the Polish ministerial crisis during the Third Silesian Uprising after the Sejm Foreign Affairs Committee unanimously demanded Foreign Minister Sapieha's resignation, predicting the fall of the Witos cabinet and noting that PPS refusal to enter a Center-Left ministry over Korfanty's Silesian policy blocks a new government.",
+    "reading_review": {
+     "grade": "A",
+     "by": "João Costa (joaocpst-code) assisted by Antigravity (Gemini Neon)",
+     "reader_kind": "person assisted by model",
+     "independent": false,
+     "date": "2026-12-27",
+     "note": "Coherent diplomatic intelligence prose throughout; 69/96 (71.88%) whole words verbatim under strict masking of 4 blotted digits and 1 lost group; Order 020 confirmed blind on D=4 #6672 (z=+24.70) and #9069 (z=+31.73)."
+    }
+   }
+  ]
+ }
+}

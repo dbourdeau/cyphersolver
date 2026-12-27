@@ -1,0 +1,46 @@
+{
+  "catalogue_id": 9214,
+  "target": "swet1921no400",
+  "system": "SWET-RU (Soviet 1921 diplomatic two-digit Russian substitution + unpublished 29-column transposition Order 020)",
+  "order_code": "020",
+  "unpublished_order": true,
+  "order_source": "Unpublished 29-column SWET Order 020 (absent from targets/swet1921/pool.tsv, targets/swet1921/catalogue.tsv, targets/swet1921_latin/orders.tsv, and all merged targets/swet*), independently recovered ciphertext-only on #9214 and confirmed blind on D=4 companion #6672 (relay 180) and #9069 (Nr. 265).",
+  "width": 29,
+  "payload_digits": 956,
+  "pairs": 478,
+  "shape": "29 columns x 32..33 rows = 956 digits (28 columns of length 33, 1 column of length 32)",
+  "counter_alignment": {
+    "deduplicated_copyist_doubles": ["L24 10595", "L26 81226"],
+    "lost_group_masked_index": 141,
+    "lost_group_note": "24 groups between 00125 and 00150 (1 group lost on air, masked ????? at 16 groups after 00125 between L22 g3 05992 and L22 g4 62368); 27 groups between 00150 and 00175 (2 consecutive doubled groups 10595 and 81226)."
+  },
+  "indicators": {
+    "opener": "2460 (sheet shows '2460! 2640')",
+    "early": "3721012096 (a=020, c=956)",
+    "late": "4925678570 (e=956, b=020)",
+    "trailing_fill_digits": 4
+  },
+  "readout_order_0based_block_to_col": [
+    1, 6, 24, 2, 5, 8, 13, 0, 10, 17, 23, 9, 18, 28, 21, 22, 20, 25, 7, 12, 3, 11, 14, 16, 15, 4, 19, 27, 26
+  ],
+  "external_substitution_table": "targets/swet1921/key.tsv (strictly external frozen table, zero edits)",
+  "blind_confirmations": [
+    {
+      "catalogue_id": 6672,
+      "difficulty": 4,
+      "dispatch": "Relay No. 180 (16 June 1921, Lutovinov -> Chicherin for Litvinov)",
+      "digits": 644,
+      "score_dvp": 0.922617,
+      "random_key_5000_z": 24.7,
+      "shuffled_ct_5000_z": 24.63
+    },
+    {
+      "catalogue_id": 9069,
+      "dispatch": "Funkspruch Nr. 265 (20 April 1921, Kopp -> Chicherin)",
+      "digits": 998,
+      "score_dvp": 0.947342,
+      "random_key_5000_z": 31.73,
+      "shuffled_ct_5000_z": 32.02
+    }
+  ]
+}
