@@ -41,6 +41,8 @@ Andrew Sabo (lessoteric), with Claude agents, issue #4217; texts CC BY 4.0, code
 
 **A second letter in probably the same cipher.** Miguel Vázquez-Prada Baillet published a key for RAH Salazar y Castro A-11, ff. 121r-122v, on the same day ([Zenodo](https://doi.org/10.5281/zenodo.25657018), 26 Dec 2026, CC BY 4.0). The two keys were found separately. Compared by description only (Andrew Sabo), 20 signs have the same shape and letter, 8 more probably, and one differs: the chi-like sign is z here ("paz", "Suarez") and t there. The images were not compared.
 
+From the plate in Parisi 2004 (Andrew Sabo, 26 December 2026, second part of issue #4217): the chi-like sign `x` stands twice, both times just before `9` = y ("paz y", "Suarez y"). It is a plain cross whose right stroke runs below the line. `X` = t is another sign, a p with a slanted stroke through the stem ("tened", "adelante"), and `P` = d is a crossed p with a shorter stroke. So the point to look at is the sign read as t in f. 121r, line 9 ("a la retificacion"): if it is a crossed p, the two keys agree; if it is a plain cross, the two letters use the sign differently. Andrew Sabo found no images of A-11 online, and nothing on *y^n* = no beyond the context.
+
 **A correction to the notes below.** The letter of 3 October 1496 (A-11, f. 111), which Parisi took for the likely key, is in another cipher. Ff. 121r-122v have no clear text beside them (Vázquez-Prada Baillet 2026, as reported in issue #4217).
 
 No person has checked the signs or the reading. A reader of old Spanish should look at lines 2 to 6.
@@ -122,7 +124,7 @@ Conclusion in October: the passages cannot be read ciphertext-only at this lengt
 ## Remaining gaps
 
 - Word signs of the ten lines, and words in holes (48 of 111 words) - blocker: workable; compare with RAH Salazar A-11 ff. 121r-122v, sign by sign, on the images
-- Head line (H0, H0b; about 35 signs) - blocker: workable; the letter key has not been tried on it on the image
+- Head line (H0, H0b; about 35 signs) - blocker: workable; the letter key was tried on our transcription only (Andrew Sabo, 26 December 2026) and gives pieces, no sentence: "[nos] ... a ... [que] ... nen ... y ... del de ... r s i ? u ? e n t e". The end is "siguiente" only if the sign before u is the beta without a ring (g); with the ring it is a. To be looked at on the image of f. 134r (DECODE R10180, P5)
 
 ## Escalation
 

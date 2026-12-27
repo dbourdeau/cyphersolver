@@ -60,7 +60,7 @@
   <p class="kicker">China, St Petersburg, London, Paris &rarr; Berlin &middot; four-figure code, one group for each character &middot; February to May 1901</p>
   <h1>Thirteen telegrams in Chinese secret code B: the war indemnity, Berlin, 1901</h1><!-- op --><blockquote class="op-quote short" dir="auto" translate="no"><p>&ldquo;at most twenty million taels a year can be paid&rdquo;</p></blockquote><!-- /op -->
 <p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
-  <p class="sub">After the Boxer war the powers want 450 million. Viceroys and ministers cable to Berlin how China might pay. The minister printed twelve of the telegrams himself; the code and a thirteenth text are new.</p>
+  <p class="sub">After the Boxer war the powers want 450 million. Viceroys and ministers cable to Berlin how China might pay. The minister printed twelve of the telegrams himself; the key to the code is new.</p>
   <!-- op --><p class="op-verdict v-part"><b>Deciphered in part.</b> <a href="glossary.html#ct">The key was recovered from the ciphertext alone</a>.</p></div><div class="op-record"><!-- /op --><p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-12-26">26 December 2026</time></p>
 <p class="outcome">Method: <a href="glossary.html#ct" title="key recovered from ciphertext-only">ciphertext-only break</a> &middot; Extent: partial (97% of cipher tokens valued, not the word count) &middot; <a href="atlas.html#slug=codeb1901">On the map</a></p><!-- /outcome -->
 <p class="credits">Contributed by <a href="contributors.html#sabo">Andrew Sabo</a> (new cipher with solution) and <a href="contributors.html#dudout">Brice Dudout</a> (verification) and <a href="contributors.html#lasry">George Lasry</a> (transcription, key or decipherment used)</p><!-- /credits -->
@@ -109,9 +109,9 @@
 <blockquote><p>If nine hundred million were paid, the banks would receive as much as the states themselves, which is not at all fair.</p></blockquote>
 <p>In the telegram received on 7 May he offers a new tax instead, two hundred cash a year from each person:</p>
 <blockquote><p>But reform means that very much has to be done, and a very large sum is needed. If the existing revenues are all gone and the state has nothing to spend, it will have to [scrape together] small amounts, nothing can be undertaken, the people will be still poorer.</p></blockquote>
-<h3>The one that was not printed: Sheng, received 11 March</h3>
+<h3>The one that is not in the minister&rsquo;s book: Sheng, received 11 March</h3>
 <blockquote><p>Your telegram of the 19th has been passed on. The Russian minister told Chancellor Li: in the matter of Manchuria, the powers [&hellip;] can [&hellip; &hellip;]. He presses for signature very [&hellip;]. Whether the plenipotentiaries can discuss it with the other ministers is not certain. Britain has questioned Russia; how did it [&hellip;]? Please find out and report to the throne. Hs&uuml;an, 20th.</p></blockquote>
-<p>This text is not in the minister&rsquo;s book. The English here and in the full texts below is an AI translation that no reader of Chinese has checked.</p>
+<p>This text is not in the minister&rsquo;s book. Seitaro Nakagawa <a href="https://doi.org/10.5281/zenodo.25669366" rel="noopener">reports</a> that it was printed in 2001, in a volume of papers from Sheng&rsquo;s archive. We have not seen that page. The English here and in the full texts below is an AI translation that no reader of Chinese has checked.</p>
 
 <h2 id="code"><span class="num">02</span> The code</h2>
 <p>George Lasry worked out and described how the code is built. China had a public telegraph code with a number for each character. Code B leaves out the rare characters and moves the blocks of the radicals to other places. Inside a block the order stays the same, and there is no second encipherment. So a few sure characters show where the rest of a block must lie.</p>
@@ -144,7 +144,8 @@
 
 <h2 id="open"><span class="num">05</span> What is open</h2>
 <ul>
-<li><b>Five groups of Sheng&rsquo;s telegram of 11 March</b> (6593, 2876, 6698, 2943 and 5433). Each number comes only there, and the book does not have the text.</li>
+<li><b>Five groups of Sheng&rsquo;s telegram of 11 March</b> (6593, 2876, 6698, 2943 and 5433). Each number comes only there, and the minister&rsquo;s book does not have the text. The print of 2001 should settle them.</li>
+<li><b>Which code book the order comes from.</b> Seitaro Nakagawa proposes the official secret code book with the mark 宙, in use from 1900. Its first entries, as quoted in a study of 2009, agree with the key: 一, 七, 丁, 下, 上 for 0001 to 0005. The first group of the telegram of 16 February is this mark, 宙. Nakagawa calls it strongly suggested, not proved. We did not open the sources.</li>
 <li><b>22 other groups</b> in seven telegrams, where the book has another character or none.</li>
 <li><b>48 groups that are wrong as sent.</b> The book shows the sense, but we do not count them.</li>
 <li><b>A few odd words.</b> The telegram received on 7 May has 十 (ten) where the sense and the book have 千 (thousand), in &ldquo;twenty million taels&rdquo;. The end of the same telegram has it right.</li>
@@ -2220,6 +2221,7 @@ Liu K&#x27;un-i, sent on by the legation in Paris. Printed in 庚子海外紀事
 <li>The German translation of the telegram of 29 April: RZ 201/18453, images 42&ndash;44, by George Lasry&rsquo;s summary.</li>
 <li>Andrew Sabo, key and reading, <a href="https://github.com/dbourdeau/cyphersolver/issues/3885" rel="noopener">issue #3885</a> (text CC BY 4.0, code MIT).</li>
 <li>Brice Dudout, second key and test, <a href="https://github.com/dbourdeau/cyphersolver/pull/4045" rel="noopener">PR #4045</a>: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/research/codeb1901_second_key">research/codeb1901_second_key</a>.</li>
+<li>Seitaro Nakagawa, paper in Japanese and a third key, <a href="https://doi.org/10.5281/zenodo.25669366" rel="noopener">Zenodo</a>, 27 December 2026 (CC BY 4.0).</li>
 </ul>
 <p class="muted">Key, reading, translation and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/codeb1901">targets/codeb1901</a>.</p>
 <!-- cite:start -->

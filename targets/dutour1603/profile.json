@@ -98,8 +98,8 @@
     "partial": true
    },
    "length": {
-    "tokens": 3091,
-    "distinct": 133,
+    "tokens": 3088,
+    "distinct": 145,
     "unit": "symbols",
     "measured": true,
     "file": "signs_f69.txt"
@@ -342,6 +342,12 @@
    "kind": "transcription",
    "what": "Second look at the scans of ff. 60-62 and 74-75 by the contributor (Gemini), with second copies of ff. 74v and 75v. The review checked each proposed change on the images: most taken in, two refused (60r17 mefyance, 61v19 apres), one left open (60v25 causes). 13 words more.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "Ff. 69r-71r copied again from the scan by the contributor (Gemini) with one name for each shape. 892 of 1,008 words whole, before 738 of 1,011. The review ran the key again, laid the reading on the output and looked at 17 lines on the image: two sign names wrong, three words turned into holes.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -349,15 +355,15 @@
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The values come mainly from the words written over the cipher in 1603 on ff. 82r-82v, the following pages of the letter of 14 April 1603; the other letters of the volume are in the same cipher.",
-  "key_evidence": "The words written in 1603 over ff. 82r-82v, outside the text read here, give 76 of the 91 shapes (619 of 650 signs); 154 of the 170 letters written over f. 81v agree with the key; Tomokiyo's table for the same cipher (from fr. 15972) was compared on 26 Dec 2026. For ff. 25-75 the same glosses give 7,558 of 9,806 signs; Tomokiyo's table, made from other letters, gives three number words (26, 27, 49) that fit their places.",
+  "key_evidence": "The words written in 1603 over ff. 82r-82v, outside the text read here, give 76 of the 91 shapes (619 of 650 signs); 154 of the 170 letters written over f. 81v agree with the key; Tomokiyo's table for the same cipher (from fr. 15972) was compared on 26 Dec 2026. For ff. 25-75 the same glosses give about 7,560 of 9,803 signs; Tomokiyo's table, made from other letters, gives three number words (26, 27, 49) that fit their places.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.855,
+  "fraction_read": 0.9,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "2,983 of 3,487 cipher words in the six reading files (check_words.py and f. 81v); words with a supplied, corrected or open letter are holes.",
+  "fraction_read_source": "3,137 of 3,484 cipher words in the six reading files (check_words.py and f. 81v); words with a supplied, corrected or open letter are holes.",
   "codes_open": {
    "open": 6,
    "tokens_open": 14
@@ -412,9 +418,9 @@
     "detail": "three places"
    },
    {
-    "item": "ff. 69r-71r: 43 passages and 119 signs with two values",
+    "item": "ff. 69r-71r: 23 passages, 14 signs not named",
     "blocker": "workable",
-    "detail": "needs a new transcription that keeps the look-alike shapes apart"
+    "detail": "copied again on 27 Dec 2026 with the look-alike shapes kept apart; the open places need the other letters or a second copy"
    },
    {
     "item": "ff. 74r-75v: 27 passages",
@@ -483,9 +489,9 @@
     "translation": "translation_f69.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.73,
-    "cipher_words": 1011,
-    "holes": 273,
+    "read_share": 0.885,
+    "cipher_words": 1008,
+    "holes": 116,
     "floor_used": false,
     "cipher_markup": "⟦⟧",
     "summary": "With Elizabeth ill, Henri IV offers James VI help in the English succession, denies rumours, and tells du Tour to go with James if he leaves for England.",
@@ -494,7 +500,7 @@
      "by": "PR review of #4133 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-26",
-     "note": "Connected French with 43 passages not read, in most of the long sentences; the sense of each paragraph is clear. Many values of look-alike signs were chosen from the words. The weakest of the letters."
+     "note": "Second transcription (27 December 2026): connected French from f. 69v to f. 71r with few holes; f. 69r still has most of the 23 passages not read. The values now follow from the shape of the sign. 17 lines were looked at on the image."
     }
    },
    {
