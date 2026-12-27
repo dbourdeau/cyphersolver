@@ -24,8 +24,8 @@
     "source": "Only the two-line verse inside the front cover (leaf 0001) is also written out in plain letters, under the code, by the keeper. No key in the volume."
    },
    "length": {
-    "tokens": 1776,
-    "distinct": 43,
+    "tokens": 1768,
+    "distinct": 38,
     "unit": "mixed",
     "measured": true,
     "file": "transcription.txt"
@@ -35,7 +35,7 @@
     "source": "https://archive.org/details/KWM-43 (jp2 masters, every leaf 0000-0247 screened on contact sheets; coded passages read at full resolution; Anthropic Claude, 25-26 Dec 2026)",
     "corrections": 0,
     "image_quality": "good",
-    "notes": "Ten coded passages inside the plain log: love verse (1834-35) and private notes on quarrels aboard (1836-38). One reader; not blind. His 9 and g are alike, and 1 and l; doubts are listed in NOTES.md. A second, blind pass (26 Dec 2026: each line re-read from the scan with the reading out of view, then compared) changed 10 signs or words, listed in NOTES.md. A third copy (26 Dec 2026, after review: all leaves screened again at feet, heads and margins; every passage copied afresh without the earlier copy or the reading; copies compared by script) added four lines and changed 15 words; the decisions are in diff_pass3.tsv."
+    "notes": "Ten coded passages inside the plain log: love verse (1834-35) and private notes on quarrels aboard (1836-38). One reader; not blind. His 9 and g are alike, and 1 and l; doubts are listed in NOTES.md. A second, blind pass (26 Dec 2026: each line re-read from the scan with the reading out of view, then compared) changed 10 signs or words, listed in NOTES.md. A third copy (26 Dec 2026, after review) added four lines; it still held guesses, and all coded lines of seven leaves were then checked sign by sign at full resolution (not blind); decisions in diff_pass3.tsv."
    },
    "read": "read"
   }
@@ -113,7 +113,7 @@
   {
    "date": "2026-12-26",
    "kind": "transcription",
-   "what": "Third copy, after the maintainers' review: every leaf screened again at page foot, running head and margin (found the 0066 opening line, the 0226 running head and foot block, the first line of 0103); every coded passage copied afresh from the images without the earlier copy or the reading open (same working session); the two copies compared by script (diff_pass3.tsv) and each difference decided on the scan.",
+   "what": "Third copy, after the maintainers' review: page feet and running heads of every leaf screened again; the coded passages copied again without the earlier copy or the reading open (same working session) and compared by script. It still held guesses, so all coded lines of seven leaves were checked again sign by sign on full-resolution line crops (not blind); see diff_pass3.tsv.",
    "result": "worked"
   },
   {
@@ -123,7 +123,7 @@
     "statistical test",
     "language-model scoring"
    ],
-   "what": "docs/_validate.py: 1732 units, en-modern: reading -2.037; random keys -7.668 (z 8.0); shuffled refit best -4.125 (z 48.5); annealer -2.630. Verdict: pass.",
+   "what": "docs/_validate.py: 1723 units, en-modern: reading -2.123; random keys -8.041 (z 8.9); shuffled refit best -4.576 (z 97.7); annealer -2.132. Verdict: pass.",
    "result": "worked"
   }
  ],
@@ -132,29 +132,29 @@
    "date": "2026-12-26",
    "model": "en-modern",
    "file": "validation.tsv",
-   "tokens": 1732,
-   "types": 40,
-   "tokens_per_type": 43.3,
-   "score": -2.037,
+   "tokens": 1723,
+   "types": 35,
+   "tokens_per_type": 49.23,
+   "score": -2.123,
    "nulls": {
     "random keys": {
      "n": 200,
-     "mean": -7.668,
-     "sd": 0.704,
-     "max": -5.543,
-     "z": 8.0,
+     "mean": -8.041,
+     "sd": 0.666,
+     "max": -6.338,
+     "z": 8.9,
      "p": 0.005
     },
     "shuffled refit": {
      "n": 6,
-     "mean": -4.185,
-     "sd": 0.044,
-     "max": -4.125,
-     "z": 48.5,
+     "mean": -4.612,
+     "sd": 0.025,
+     "max": -4.576,
+     "z": 97.7,
      "p": 0.1429
     }
    },
-   "power": -2.63,
+   "power": -2.132,
    "verdict": "pass",
    "notes": "key output, corrections not used; plain letters carry themselves; & and &c and apostrophes left out"
   },
@@ -166,10 +166,10 @@
    "transcription"
   ],
   "key_evidence": "One fixed value per digit reads all ten passages as English; the keeper's own plain copy of the front-cover verse agrees sign for sign; the same key reads Sanford's Phoenix journal; _validate.py pass.",
-  "fraction_read": 0.979,
+  "fraction_read": 0.961,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Over the 389 cipher words that hold a code digit, 8 are marked or unread: 0.979. research/reading_audit/v10_relabel.py on reading.md: 426 words, 8 holes, 0.982. docs/_replay.py: 429 cipher words, 421 exact, 6 marked, 2 unread, none unmarked.",
+  "fraction_read_source": "Over the 389 cipher words that hold a code digit, 15 are marked or unread: 0.961. research/reading_audit/v10_relabel.py on reading.md: 420 words, 15 holes, 0.966. docs/_replay.py: 429 cipher words, 414 exact, 14 marked, 1 unread, none unmarked.",
   "verification": [
    "historical consistency",
    "statistical test"
@@ -186,9 +186,9 @@
   "key_file": "key.tsv",
   "gaps": [
    {
-    "item": "w0022: 4wl6; w0103: 2?1v6",
+    "item": "w0022: 4wl6",
     "blocker": "illegible",
-    "detail": "the signs as transcribed give no English word; in 2?1v6 the second sign is unclear; no better image exists"
+    "detail": "the signs as transcribed give no English word; no better image exists"
    }
   ],
   "texts": [
@@ -203,16 +203,16 @@
     "state": "read",
     "language": "en",
     "cipher_markup": "**",
-    "cipher_words": 426,
-    "holes": 8,
-    "read_share": 0.982,
-    "summary": "Oliver Wilcox's private pages in the Canton's log. Outbound (1834-35) he coded love verse: 'Peace to thy heart though another's it be', a poem signed Love, and 'Cease then my fond heart'. From 1836 he coded grudges: words 'of a malignant nature' saying he had been 'of no material service on board', a 'scene of discord' blamed on 'pre-existing prejudices... formed against me', and a boatsteerer (Reminton) who treated him 'in a very rascally manner', each 'to remember in days to come'. The last, near home in April 1838, says the storm long brewing 'busted this day in all its magesty: but no fear, stiff upper lip, for right is right and wrong is wrongs', and asks himself to 'mark and bare in remembrance the scenes of difficultys and trubles which as ails me now'.",
+    "cipher_words": 420,
+    "holes": 15,
+    "read_share": 0.966,
+    "summary": "Oliver Wilcox's private pages in the Canton's log. Outbound (1834-35) he coded love verse: 'Peace to thy heart though another's it be', a poem signed Love, and 'Cease then my fond heart'. From 1836 he coded grudges: words 'of rather a malignant nature' saying he had been 'of no material service on board', a 'scene of discord' blamed on 'pre-existing prejudices... formed against me', and a boatsteerer (Reminton) who treated him 'in a very rascally manner', each 'to remember in days to come'. The last, near home in April 1838, says the storm long brewing 'busted this day in all its magesty: but no fear, stiff upper lip, for right is right and wrong is wrong', and asks himself to 'mark and bare in remembrance the scenes of difficultys and trubles which as ails me now'.",
     "reading_review": {
      "grade": "A",
      "by": "Anthropic Claude Opus 5.5, the contributor's model; not a person",
      "reader_kind": "model",
      "date": "2026-12-26",
-     "note": "Connected English; six emendations (dropped or slipped signs), his spellings kept; two words unread."
+     "note": "Connected English; fourteen emendations (dropped or slipped signs), his spellings kept; one word unread."
     }
    }
   ],
