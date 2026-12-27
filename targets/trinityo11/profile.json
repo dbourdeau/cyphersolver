@@ -31,7 +31,7 @@
     "by": "llm from images",
     "source": "Trinity College public IIIF images, 10 at 2,111 px across and the rest at 1,055 px across (about 530 px per page); transcription by sign name by the contributor's Claude agents, retrieved 6 Dec 2026 (JST)",
     "image_quality": "good",
-    "notes": "Not seen by the project (the IIIF host is not reachable from here). No human has checked it. The contributor's two independent transcriptions by readers given only line images and shape descriptions agree 99.5% (OpenAI Codex, 421/423) and 93.9% (Claude Sonnet, 400/426), as the contributor states. The 422 includes one plain Latin s (L42). The survey of the other 65 openings was at about 530 px per page, so a short cipher word inside running text may have been missed."
+    "notes": "Not seen by the project (the IIIF host is not reachable from here). No human has checked it. The contributor's two independent transcriptions by readers given only line images and shape descriptions agree 99.5% (OpenAI Codex, 421/423) and 93.9% (Claude Sonnet, 400/426), as the contributor states. The 422 includes one plain Latin s (L42). The survey of the other 65 openings was at about 530 px per page, so a short cipher word inside running text may have been missed. On 27 Dec 2026 two doubtful words and the smudged word were looked at on the full-size images (NOTES.md)."
    },
    "read": "read in part"
   }
@@ -171,6 +171,12 @@
    "kind": "verification",
    "what": "Tried to move to the 'read in part, open avenues' tier: it fails, because the only text is a word list (state not prose), which the tier does not count, and the remaining gaps are workable (public sources refused only by this session's proxy). Write-up withdrawn: page, manifest, results, findings, SOLVED_CATALOGUE and SOLVED_RANKING rows, key node and skips removed, catalogue 3770 restored; status in progress.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "Images of ff. 14r, 17v, 36r and 48r fetched at full size from the Trinity IIIF server; rule fixed before opening them (a sign counts only by its shape against exemplars, never by the sense). WEIN read (plain W, z i pi); PITAT read (q, i, x, lambda, x: the stroke over the fifth sign is the descender loop of the g of 'geus' above); smudged word of f. 17v left as a hole. By words 65 of 68.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -196,6 +202,12 @@
     "date": "2026-12-06",
     "source": "issue #1316",
     "published": true
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "WEIN (f. 48r) and PITAT (f. 17v) checked sign by sign on the full-size Trinity images, the smudged word of f. 17v looked at and left open (with AI agents)",
+    "date": "2026-12-27"
    }
   ],
   "gaps": [
@@ -205,11 +217,6 @@
     "detail": "no other occurrence of the sign to fix its value; counted as a hole"
    },
    {
-    "item": "PITAT (L29, f. 17v): first and fifth signs undecided",
-    "blocker": "illegible",
-    "detail": "the fifth sign is crossed by a loop from the line above; the contributor's readers disagree; counted as a hole"
-   },
-   {
     "item": "RUPBTR (L33, f. 36r), six-sign heading with P above the B",
     "blocker": "too-short",
     "detail": "one heading, no repeat; Ruptur is a guess from 'Contra Rupturam' below; counted as a hole"
@@ -217,22 +224,17 @@
    {
     "item": "f. 17v right column, one smudged word after \"Rus von ...\"",
     "blocker": "illegible",
-    "detail": "the contributor re-read it on the full-size image (issue #1316, 8 Dec 2026): \"⊐ ? 7 □ ? □ π\" plus one sign beyond the column rule, the second and fifth signs under the smudge; COLOFON... likely (COLOFONIUM, L23, same page) but a guess; not seen by the project; counted as a hole"
-   },
-   {
-    "item": "f. 48r, end of line 1: plain W and three cipher signs z, i, π (E, I, N), WEIN",
-    "blocker": "workable",
-    "detail": "read by the contributor alone on the full-size image (8 Dec 2026), at the outer edge, nothing lost. The images are public; only this session's proxy refused the hosts."
+    "detail": "seen on the full-size image on 27 Dec 2026: the signs stand above a struck and blotted word and are mostly clear; by shape brk, sq, 7, sq (C O L O), then a sign with a closed square head like q (P) and not the mirrored F of COLOFONIUM, then sq, pi, i (O N I) and a last sign running into the fold that does not match the z of this hand. COLOFONIE is what the sense suggests; the shapes do not give it, so the word stays a hole."
    },
    {
     "item": "a full-size survey of the 65 openings without known cipher for further cipher words",
     "blocker": "workable",
-    "detail": "the contributor re-surveyed all 65 openings (128 pages) at about 1,050 px per page, half of full size, and found no further cipher word (issue #1316, 8 Dec 2026). The images are public; only this session's proxy refused the hosts."
+    "detail": "the contributor re-surveyed all 65 openings (128 pages) at about 1,050 px per page, half of full size, and found no further cipher word (issue #1316, 8 Dec 2026). Not redone at full size. One further unread cipher word would give 65 of 69 (94.2%)."
    },
    {
-    "item": "a human check of the transcription against the images, including the eleven conjectural or uncertain signs",
+    "item": "a human check of the transcription against the images, including the conjectural or uncertain signs",
     "blocker": "workable",
-    "detail": "no human has compared the transcription with the manuscript; the contributor's readers are AI models. The images are public; only this session's proxy refused the hosts."
+    "detail": "no human has compared the transcription with the manuscript; the contributor's readers and the image check of 27 Dec 2026 are AI models. The images are public."
    },
    {
     "item": "Timmermann, 'Alchemy in Cambridge', Nuncius 30(2), 2015, pp. 345-511, not read",
@@ -240,10 +242,10 @@
     "detail": "the article is published (Brill); only this session's proxy refused brill.com (9 Dec 2026); the inventory derived from it on the Trinity catalogue page gives the passages only as [cipher]."
    }
   ],
-  "notes": "Key, transcription and reading by Harumi-Matsuba with Claude agents; independent transcriptions by two model families. The project checked the files against each other, not the images. Read in part by words: 63 of the 66 transcribed cipher words are read sure (FEIN, PITAT and the heading RUPBTR are holes), and with the smudged word of f. 17v and the unconfirmed WEIN of f. 48r as holes 63 of 68 (92.6%); by signs 411 of 422 (97.4%), the contributor's count. Every remaining gap is blocked from outside (illegible, or the Trinity images and brill.com unreachable).",
-  "fraction_read": 0.926,
+  "notes": "Key, transcription and reading by Harumi-Matsuba with Claude agents; independent transcriptions by two model families. By words 65 of 68 (95.6%): FEIN, the heading RUPBTR and the smudged word of f. 17v are holes; WEIN and PITAT were settled on the full-size Trinity images on 27 Dec 2026. The count covers the cipher words known so far (no full-size survey of the other openings, no human check). Class and text state left for the maintainers.",
+  "fraction_read": 0.956,
   "fraction_read_method": "measured",
-  "fraction_read_source": "transcription.tsv and reading.txt, by words (write-up sweep, 9 Dec 2026): 66 transcribed cipher words, 3 holes (FEIN, PITAT, RUPBTR), plus two cipher words not in the transcription counted as holes (the smudged word of f. 17v, WEIN of f. 48r): 63 of 68. By signs 411 of 422 (contributor_open.md).",
+  "fraction_read_source": "by words, 68 cipher words (66 in transcription.tsv, plus WEIN of f. 48r and the smudged word of f. 17v): 3 holes (FEIN, RUPBTR, the smudged word), 65 of 68. PITAT and WEIN settled on the full-size Trinity images on 27 Dec 2026 (NOTES.md). By signs 411 of 422 as counted by the contributor, not recounted.",
   "key_file": "key.tsv",
   "validation": {
    "date": "2026-12-05",
@@ -260,7 +262,7 @@
     "decryption": "reading.txt",
     "language": "de",
     "state": "not prose",
-    "read_share": 0.926,
+    "read_share": 0.956,
     "summary": "Single words and short phrases naming drugs, ingredients and operations inside plain German and Latin recipes: Olium diaforeticum, Aurum vitae mach also, Antimonii glas, Laudanum, Preparcio spiritus vini, Balneo, Berberis, Augen, Calaminaris, Tucia, Terpentin, Colofonium, Tartari crudi, Vom Arseniko, Fisatio arsenici albi, Salis petre.",
     "reading_review": {
      "grade": "B",
@@ -269,9 +271,9 @@
      "note": "Read the 66 decoded words as German and Latin: each is the name of a drug, ingredient or operation (diaphoretic oil, glass of antimony, spirit of tartar, white arsenic) and fits the plain recipe around it as the contributor quotes it. The cipher carries headings and ingredient names only, no running prose, so there are no sentences to judge (state not prose, as for the Fuerst word groups in maximiliana1510); the images were not seen and the eleven uncertain signs are open."
     },
     "translation": "reading_en.txt",
-    "note": "A word list, not a text: the cipher is used only for single words and short phrases (names of drugs, ingredients and operations) inside plain German and Latin recipes; the plain recipe text around them is not transcribed here (the contributor quotes the nearest plain words in contributor_reading.md). reading_en.txt gives the contributor's English gloss of each line. cipher_words and holes count the 66 transcribed words (FEIN, PITAT, RUPBTR holes) and the two cipher words outside the transcription (the smudged word of f. 17v, WEIN of f. 48r), both holes: 63 of 68.",
+    "note": "A word list, not a text: the cipher is used only for single words and short phrases (names of drugs, ingredients and operations) inside plain German and Latin recipes; the plain recipe text around them is not transcribed here (the contributor quotes the nearest plain words in contributor_reading.md). reading_en.txt gives the contributor's English gloss of each line. cipher_words and holes count the 66 transcribed words (FEIN, RUPBTR holes) and the two cipher words outside the transcription (WEIN of f. 48r, read; the smudged word of f. 17v, a hole): 65 of 68.",
     "cipher_words": 68,
-    "holes": 5
+    "holes": 3
    }
   ],
   "fraction_read_unit": "words",
