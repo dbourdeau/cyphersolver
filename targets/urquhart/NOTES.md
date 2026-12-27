@@ -217,8 +217,10 @@ infeasible places" measure the rule on the 1653 TCP version, not on the 1834 ver
 The blind agent also found that only 19 of the 32 TCP Proquiritations have a close counterpart in 1834, and only 4
 hold the same number. On the 1834 text the rule reads; on the TCP text it must fail whatever its truth.
 
-**Still open.** One place of 64 (one word off on both OCRs, cause not identified), and the bibliographical question:
-which 1653 state carries the 1834 Proquiritations. What would settle both: the Proquiritation pages and the distich
+**Checked again on 27 December 2026** (32 lines of the 1834 text posted by David Scheers in issue #3604). A plain word count on these lines gives 63 of 64; the one miss is line 1 position 19, which needs *church-man* counted as two words. Line 2 position 17, not explained before, comes right: the OCR has *hinc hide* where the lines have *hinc-inde*, one word. So all three misses are questions of how a compound is counted (*church-man* and *parol breaking* two words, *hinc-inde* one), and with that the rule gives 64 of 64. The printed page was not opened for this. The lines are the 1834 text, not the 1653 copy.
+
+**Still open.** The bibliographical question:
+which 1653 state carries the 1834 Proquiritations. What would settle it: the Proquiritation pages and the distich
 leaf of NLS H.32.a.39 (the copy Scheers photographed). Not seen by us.
 
 **Suggestion for the maintainer, not applied here.** On this evidence the distich could move from "not solved" to a
@@ -253,7 +255,7 @@ text was the book it is printed in, and the poem said so.
 ## Remaining gaps
 - octastich position 149 (one letter of line 5) - blocker: illegible; p. 149 word 2 is "Colonel" on the EEBO images too (Scheers), so 149 is a slip in the book. Position 158 resolved 20 Oct 2026 from Scheers's photographs (printed [158] used twice)
 - octastich 9 other positions (55, 66, 106, 151, 207, 232, 239, 250, 283) - blocker: illegible (writer's/compositor's slips; numbers re-checked on the 1983 photographs, letter fixed by context only)
-- distich, line 1 position 19 and line 2 positions 15 and 17 (one word off in the 1834 text) - blocker: needs-physical-access (the 1653 Proquiritations of NLS H.32.a.39)
+- distich, line 1 position 19 and line 2 positions 15 and 17 (they depend on how a compound word is counted in the 1834 text) - blocker: needs-physical-access (the 1653 Proquiritations of NLS H.32.a.39)
 
 ## Escalation
 - [n/a] siblings: printed cryptograms in a book, no archival sibling records exist

@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "reyes1890",
- "title": "Bernardo Reyes to Emiliano Lojero and Lorenzo García, Monterrey, 1890–1891 (catalogue 10745, 10749, 10751, 10752)",
+ "title": "Bernardo Reyes to Emiliano Lojero and Lorenzo García, Monterrey, 1890–1891 (catalogue 10745, 10749, 10751, 10752, and DLI-1.7.3788)",
  "documents": [
   {
    "id": "cat_10749",
@@ -142,13 +142,48 @@
     "image_quality": "good",
     "notes": "Single blind pass from full-resolution CEHM scans before key recovery; holdout splits committed prior to decryption."
    }
+  },
+  {
+   "id": "dli-1-7-3788",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DLI-1, DLI-1.7.3788",
+   "date": "12 November 1891",
+   "year": 1891,
+   "country": "Mexico",
+   "route": "Bernardo Reyes -> Emiliano Lojero",
+   "places": {
+    "from": "Monterrey",
+    "to": "Matamoros"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "pages": 1,
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the page."
+   },
+   "length": {
+    "tokens": 25,
+    "distinct": 20,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_3788.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI-1/7/3788/DLI-1.7.3788.0001.jpg",
+    "image_quality": "good",
+    "notes": "Tarruck Wheeler with Claude, issue #4442; compared with the scan in the review, not blind."
+   }
   }
  ],
  "system": {
   "types": [
    "homophonic"
   ],
-  "summary": "Clear Spanish letterbook entries interspersed with dot-separated two-digit homophonic code groups (48 groups across 134 tokens). Tens digits form three homophonic row families A={1,5,9}, B={2,6,7}, C={3,4,8}, with the units digit 0..9 determining the plaintext letter across a row family.",
+  "summary": "Clear Spanish letterbook entries interspersed with dot-separated two-digit homophonic code groups (48 groups across 159 tokens). Tens digits form three homophonic row families A={1,5,9}, B={2,6,7}, C={3,4,8}. With the units digits in the order 5 6 4 9 8 7 2 3 1 0 the table is an alphabet: a to t shared by two rows, u to z in the third (issue #4442).",
   "symbol_kind": "digits",
   "digit_groups": {
    "width": "2",
@@ -167,9 +202,9 @@
   "nulls": {
    "present": false
   },
-  "key_order": "random",
+  "key_order": "alphabetical",
   "word_division": "partial",
-  "notes": "The short cross-check #10753 is inconclusive. The row pattern is inferred. The first group of #10752 page 2 may be 92 rather than 42."
+  "notes": "#10753 is in another key (hernandez1891)."
  },
  "conditions": {
   "prior_solution": {
@@ -195,7 +230,7 @@
    "Claude"
   ],
   "first_date": "2026-12-14",
-  "last_date": "2026-12-14"
+  "last_date": "2026-12-27"
  },
  "solution": [
   {
@@ -234,16 +269,7 @@
    "what": "The cross-check #10753 was inconclusive and excluded. Full-text replay and validation use the extended key.",
    "result": "worked"
   },
-  {
-   "date": "2026-12-14",
-   "kind": "verification",
-   "technique": [
-    "statistical test",
-    "language-model scoring"
-   ],
-   "what": "Statistical validation (docs/_validate.py): 134 tokens, 48 types, es-modern order 4: reading -2.22 per letter; random keys -6.168 (z 9.3); key annealed onto shuffled ciphertext best -2.508 (mean -2.677, z 4.3); annealer on the real text -2.542. Verdict: pass.",
-   "result": "worked"
-  },
+  {"date": "2026-12-27", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 159 tokens, 48 types, es-modern order 4: reading -2.307 per letter; random keys -6.311 (z 9.3); key annealed onto shuffled ciphertext best -2.668 (mean -2.873, z 4.2); annealer on the real text -2.521. Verdict: pass.", "result": "worked"},
   {
    "date": "2026-12-15",
    "kind": "verification",
@@ -252,39 +278,28 @@
    ],
    "what": "Write-up check against the CEHM scan of #10745: 58 in espia and 67.55.60.71.50 confirmed; latr[o]s proposed for latrs (not counted). Class set by the read bar with the short-text floor: 21 of 22 cipher words.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Tarruck Wheeler, with Claude: five telegrams of 1890-91 in the same key with their clear text (issue #4442). 733 of 739 numbers fit one table by the contributor's count. Three values corrected: 48 = z, 42 = ñ, 68 = j. The review read the two short telegrams on the scan: 46 of 46 numbers agree.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "DLI-1.7.3788, 12 November 1891: comisioonados (one o too many) and exploradores.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "validation": {
-   "date": "2026-12-14",
-   "model": "es-modern",
-   "file": "validation.tsv",
-   "tokens": 134,
-   "types": 48,
-   "tokens_per_type": 2.79,
-   "score": -2.22,
-   "nulls": {
-    "random keys": {
-     "n": 200,
-     "mean": -6.168,
-     "sd": 0.425,
-     "max": -4.861,
-     "z": 9.3,
-     "p": 0.005
-    },
-    "shuffled refit": {
-     "n": 6,
-     "mean": -2.677,
-     "sd": 0.106,
-     "max": -2.508,
-     "z": 4.3,
-     "p": 0.1429
-    }
-   },
-   "power": -2.542,
-   "verdict": "pass",
-   "notes": "claimed per-occurrence score -2.22; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.542"
-  },
+  "validation": {"date": "2026-12-27", "model": "es-modern", "file": "validation.tsv", "tokens": 159, "types": 48, "tokens_per_type": 3.31, "score": -2.307, "nulls": {"random keys": {"n": 200, "mean": -6.311, "sd": 0.429, "max": -5.133, "z": 9.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.873, "sd": 0.133, "max": -2.668, "z": 4.2, "p": 0.1429}}, "power": -2.521, "verdict": "pass", "notes": "claimed per-occurrence score -2.307; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.521"},
   "class": "read",
   "key": "recovered",
   "key_file": [
@@ -293,21 +308,18 @@
   ],
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The clear Spanish frames and repeated code groups in #10745 and #10752 page 1 constrained the proposals.",
-  "key_evidence": "The initial 32 assignments cover 56 of 76 reserved groups. The three row predictions bring coverage to 60. The full 48 assignments include fills from the reserved text.",
+  "key_evidence": "Five telegrams of 1890-91 with a clear text of the time use the same key: 733 of 739 numbers fit by the contributor's count (issue #4442). The initial 32 assignments cover 56 of 76 reserved groups. The three row predictions bring coverage to 60. The full 48 assignments include fills from the reserved text.",
   "contribution": [
    "transcription",
-   "key recovered"
+   "key recovered",
+   "key extended or corrected"
   ],
-  "verification": [
-   "matched control",
-   "historical consistency",
-   "statistical test"
-  ],
+  "verification": ["matched control", "historical consistency", "statistical test"],
   "provenance": "contributed",
-  "fraction_read": 0.9545,
+  "fraction_read": 0.875,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "21/22 cipher words read strictly from key.tsv across #10749 (1/1), #10745 (4/5; latrs marked as 1 hole), #10751 (5/5), #10752 (11/11).",
+  "fraction_read_source": "21/24 cipher words read strictly from key.tsv: #10749 1/1, #10745 3/5 (latrs; revoltosos with 68 for 86), #10751 5/5, #10752 11/11, DLI-1.7.3788 1/2 (comisioonados).",
   "credits": [
    {
     "who": "vandergalien",
@@ -320,6 +332,13 @@
     "role": "transcription",
     "date": "2026-12-14",
     "note": "Blind transcription of #10745, #10749, #10751, #10752 from CEHM scans with AI agents."
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "key or decipherment used",
+    "date": "2026-12-27",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4442",
+    "note": "With Claude: five telegrams with their clear text, three corrected key values, the order of the alphabet, and the reading of DLI-1.7.3788."
    }
   ],
   "texts": [
@@ -355,9 +374,9 @@
     "state": "read",
     "summary": "Reyes reports two men serving as spies among Santiago Montemayor’s rebels.",
     "cipher_words": 5,
-    "holes": 1,
-    "read_share": 0.8,
-    "note": "The key gives latrs; latr[o]s is a proposal and is counted as the one hole. Read under the short-text floor (fewer than 40 cipher words, at most 2 holes).",
+    "holes": 2,
+    "read_share": 0.6,
+    "note": "Two holes: the key gives latrs (latr[o]s is a proposal), and revoltosos has 68 (j) where v is 86. Read under the short-text floor (fewer than 40 cipher words, at most 2 holes).",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #2437 (AI agent, for the maintainers); not a person",
@@ -407,6 +426,29 @@
      "date": "2026-12-15",
      "note": "Sada has contacts with bandits across the river and can send men to join Catarino; the cipher spans read coherently in the surrounding clear Spanish. Digits not compared with the scan by this reviewer."
     }
+   },
+   {
+    "doc": "dli-1-7-3788",
+    "label": "DLI-1.7.3788, 12 November 1891",
+    "transcription": "transcription_3788.txt",
+    "decryption": "decryption_3788.txt",
+    "reading": "reading_3788.md",
+    "translation": "translation_3788.md",
+    "language": "es",
+    "state": "read",
+    "summary": "Reyes tells Lojero that the late Severo Castillo and his brother were not agents of his scouts.",
+    "cipher_words": 2,
+    "holes": 1,
+    "read_share": 0.5,
+    "floor_used": true,
+    "note": "comisioonados has one o too many and is counted as a hole. Read under the short-text floor.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4442 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "A complete Spanish sentence; both cipher words are certain. The 25 numbers were compared with the scan."
+    }
    }
   ],
   "gaps": [
@@ -414,6 +456,16 @@
     "item": "10745_R3 (latrs before -revoltosos)",
     "blocker": "too-short",
     "detail": "No parallel settles the expansion of latrs."
+   },
+   {
+    "item": "10745_R4, the v of revoltosos",
+    "blocker": "too-short",
+    "detail": "68 (j) stands where 86 (v) is expected."
+   },
+   {
+    "item": "DLI-1.7.3788, comisioonados",
+    "blocker": "too-short",
+    "detail": "One o too many in the cipher."
    }
   ]
  }

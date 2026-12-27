@@ -1,4 +1,5 @@
-# Complete 48-group homophonic key for reyes1890 (#10745, #10749, #10751, #10752)
+# Key for reyes1890 (#10745, #10749, #10751, #10752 and DLI-1.7.3788). 48, 42 and 68 corrected on 27 Dec 2026 from period clear texts of other telegrams (issue #4442); the first key is in key_frozen.tsv and the earlier version in the git history.
+# count_total is for the four letters of December 14; 48 and 42 do not occur in them any more.
 code	plain	count_total	row_family	col	provenance
 10	s	5	A(1,5,9)	0	train_exact
 12	m	1	A(1,5,9)	2	holdout_fill
@@ -15,10 +16,11 @@ code	plain	count_total	row_family	col	provenance
 26	d	1	B(2,6,7)	6	train_exact
 27	l	1	B(2,6,7)	7	train_exact
 35	u	1	C(3,4,8)	5	holdout_fill
-42	m	1	C(3,4,8)	2	holdout_fill
+42	ñ	0	C(3,4,8)	2	clear_text (issue #4442)
+44	x	0	C(3,4,8)	4	DLI-1.7.3788 and the order of the alphabet (issue #4442)
 45	u	2	C(3,4,8)	5	train_exact
 46	v	2	C(3,4,8)	6	train_exact
-48	i	1	C(3,4,8)	8	holdout_fill
+48	z	0	C(3,4,8)	8	clear_text (issue #4442)
 50	s	4	A(1,5,9)	0	train_exact
 52	m	1	A(1,5,9)	2	holdout_fill
 53	o	2	A(1,5,9)	3	train_exact
@@ -33,7 +35,7 @@ code	plain	count_total	row_family	col	provenance
 65	c	1	B(2,6,7)	5	holdout_fill
 66	d	2	B(2,6,7)	6	train_exact
 67	l	3	B(2,6,7)	7	holdout_fill
-68	v	1	B(2,6,7)	8	train_exact
+68	j	1	B(2,6,7)	8	clear_text (issue #4442)
 69	h	1	B(2,6,7)	9	holdout_fill
 70	t	3	B(2,6,7)	0	train_exact
 71	r	5	B(2,6,7)	1	train_exact
@@ -43,8 +45,9 @@ code	plain	count_total	row_family	col	provenance
 77	l	4	B(2,6,7)	7	train_exact
 89	y	1	C(3,4,8)	9	holdout_fill
 90	s	2	A(1,5,9)	0	train_exact
-92	m	1	A(1,5,9)	2	holdout_fill
+92	m	2	A(1,5,9)	2	holdout_fill
 93	o	5	A(1,5,9)	3	train_exact
 94	e	2	A(1,5,9)	4	grid_1x5x9x
 95	a	2	A(1,5,9)	5	grid_1x5x9x
+98	i	1	A(1,5,9)	8	clear_text (issue #4442)
 99	g	1	A(1,5,9)	9	holdout_fill

@@ -2,11 +2,11 @@
 
 By Andrew Sabo with Claude agents (issue #3885, CC BY 4.0). The punctuation was added in the review of the issue.
 
-- 〔 〕: read only with the help of the printed text (135 groups).
-- ⟨ ⟩: the group is wrong on the wire; the character comes from the printed text (48 groups).
-- □: not read (27 groups).
+- 〔 〕: read only with the help of a printed text (138 groups). The value can come from the print of another telegram: 詰 and 探 in image 160, 正 in image 117.
+- ⟨ ⟩: the group is wrong on the wire, or does not fit the key; the character comes from the printed text (51 groups).
+- □: not read (22 groups). Three of them have no counterpart in the print: the last group of image 35 is 0000, a filler; 1098 in image 171 (□牽掣) and 1109 in image 10 (至□造) look like extra groups.
 
-The minister who received the telegrams printed 12 of them in his own book. The telegram of image 160 is not in it.
+The minister who received the telegrams printed 12 of them in his own book. The telegram of image 160 is not in it. Its text is no. 1650 in 義和團運動 (Shanghai 2001, p. 545), as posted by Seitaro Nakagawa in issue #3885.
 
 ## PAAA RZ 201/18443, image 117, received 16 February 1901
 Sheng Hsüan-huai, Shanghai, sent on by Yang Ju, St Petersburg. Printed in 庚子海外紀事, juan 2, pp. 78-80.
@@ -14,9 +14,9 @@ Sheng Hsüan-huai, Shanghai, sent on by Yang Ju, St Petersburg. Printed in 庚�
 〔宙〕。盛電：國書一道，請卽遞，文曰：「大清國大皇帝敬問大俄國大皇帝好。各大國會議〔要〕款，敝國現已次第議商照辦。惟賠款一事，不得不通盤籌畫。此次兵事，各處財物〔毀〕失過多，且敝國地利商務尚少開通，一時不易籌集鉅款。索之太急，必致搜括無遺，民窮生變，當為大皇帝所鑒諒。敬念大皇帝誼篤邦交，亦欲敝國竭力圖治，永保亞東太平之局，開通不竭之利源。敝國現議力行實政，〔正〕期圖報各大國之惠於後⟨日⟩。尤望貴國始終玉成，商同各大國，俯將賠款酌减數目，寬定年限，另籌妥法攤償，免使多⟨借⟩息款，藉得稍蘇喘息，整頓內政。將來中外必能益加修睦，與各大國永享無窮之利益。感仰〔厚〕德，非言可宣。謹布腹心，惟希鑒察，不勝盼禱之至。」又〔樞〕⟨電⟩：〔迅〕卽分電英、德、俄、法、美、義、日出使大臣轉遞，並將各國君主〔稱〕謂悉照舊〔式〕，分別另寫，〔毋漏毋誤〕云。此國書意在兵費一項由國家分年攤還各國國家，免⟨借⟩銀行息債。〔乞〕公設法商籌。宣，⟨徑⟩。〔儒，儉〕。
 
 ## PAAA RZ 201/18443, image 160, received 11 March 1901
-Sheng Hsüan-huai, Shanghai. Not in the printed book.
+Sheng Hsüan-huai, Shanghai. Not in the minister's book. Printed in 義和團運動 (2001), p. 545, no. 1650.
 
-效電已分轉。俄使向李相云：滿洲事，各國□能□□。催訂甚□。能否由全權商各使，未可必。英〔詰〕俄，如何□？請〔探〕奏。宣，號。
+效電已分轉。俄使向李相云：滿洲事，各國〔豈〕能⟨攬⟩〔越〕？催訂甚⟨急⟩。能否由全權商各使，未可必。英〔詰〕俄，如何〔答〕？請〔探〕奏。宣，號。
 
 ## PAAA RZ 201/18443, image 162, received 11 March 1901
 Yang Ju, St Petersburg. Printed in 庚子海外紀事, juan 2, p. 86.
@@ -71,4 +71,4 @@ Sheng Hsüan-huai, Shanghai. Printed in 庚子海外紀事, juan 2, p. 107.
 ## PAAA RZ 201/18444, image 68, received 30 May 1901
 Liu K'un-i, sent on by the legation in Paris. Printed in 庚子海外紀事, juan 2, p. 107.
 
-峴帥電：「轉呂：佳電悉，已照轉。賠款四百五十兆，息四釐，已准。惟分還細數未核定。深盼聯軍早撤，免〔遲〕日帥費。德法〔消〕息，⟨望⟩兩□〔隨〕時電示。坤，元。」庚，元。
+峴帥電：「轉呂：佳電悉，已照轉。賠款四百五十兆，息四釐，已准。惟分還細數未核定。深盼聯軍早撤，免〔遲〕日⟨增⟩費。德法〔消〕息，⟨望⟩兩□〔隨〕時電示。坤，元。」庚，元。

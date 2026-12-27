@@ -169,6 +169,8 @@ the reading is still wanted.
 - S25 (run 2, token 29) - read: S25, a null; checked: image (round 12 review, 17 Dec 2026, AI agent, not blind: the sign after *dat* is a wavy omega with a hooked tail, as `signs_027.md` describes S25, not the looped e of S17), decode; prabal-rje (issue #1927) reads it as S17, also a null. No effect on the reading.
 - Run 6 positions 23-24 (`abur`) - read: S01 S02 (14 Dec 2026, was S21 S12; the recheck's S02 -> S12 reverted); checked: image (blind human check against S01/S21 and S02/S12 specimens), decode: *deur* (door, through), replacing the conjecture *aver*.
 
+- Place of S06 on scan 027 (asked in issue #4443): third line of the letter's text (*gern dat ghij biss ...*), the seventh cipher sign after *biss*, between *le* and *ten*. S23 to compare: next cipher lines, the first sign of *so* and of *seer*, the first sign of the line *sal konnen*, the third sign after *mij dat* (*deser*). On 27 December 2026 an AI agent (not blind) put enlarged crops side by side and saw the same sign as S23; the value is left until a person has looked.
+
 ## Remaining gaps
 No cipher word is unread after the scan check of 14 Dec 2026 (47 of 47; the three doubtful words were settled on the image, see Transcription doubts). The reading review of PR #2378 (grade A, an AI agent, not a person) is the second reader; a person has not reviewed it.
 
