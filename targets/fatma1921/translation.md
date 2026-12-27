@@ -1,0 +1,17 @@
+# English translation · Catalogue 6247 (Moscow to Tashkent, 15 February 1921)
+
+**From:** Lev Karakhan (Deputy People's Commissar for Foreign Affairs, Moscow)  
+**To:** Tashkent (NKID plenipotentiary representation, `tchk de msk`)  
+**Date and serial:** 15 February 1921, no. 385  
+**Intercept:** Polish permanent radio station Lwów (`Stała Stacja Lwów`), no. 298, 22 February 1921, 16:00, Sgt. Piotuch; relayed by Hughes printing telegraph to NDWP Division II Cipher Section (CAW-WBH I.301.8.653, part 2, [pp. 12](https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=12)–[15](https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=15)).
+
+> Signature no. three seven [t]wo [372] was received by us simultaneously in [o]pen [and] enciphered form under the exact same numbers [and] signatures. Moreover, in the open [t]elegra[m] there is not even an added note that it had been e[n]ciphered by Comr[ade] K. [V]inogradova. We reg[a]r[d] this as a c[r]im[e]; immediately hold [lit. call] to strict accountabilit[y] those directly responsible. The cipher "Fatma" [«Фатьма»], in which [?this] telegram is enciphered, we consider complet[e]ly compromised. We ask you careful[ly] [...] [the w]ork of your cipher section. Your telegram[m] we reg[a]rd as a substantive answer to our [i]nquiry[.] [To] Surits, communicate [?...] [te]legram to him.* The establishment of ciphers is car[r]ied out solely by the Center. [Abstain] [lit. you abstain] from establishing any ciphers wh[a]t[s]oever. All [y]our keys that were sent are extremely <unrel[ia]bl[e][.] [Us]ing> them leads to the compromise of secret information. Ne[w] ciphers for you and Surits, as well as det[a]iled instruction[s], will be brought by Rosenberg.
+
+*Note on sentence break:* Unlike all nine other sentence breaks in the wire, no cipher period symbol appears between `[з]апрос` and `Суриц[у]`; `Суриц[у]` may alternatively close the preceding sentence (`"...as a substantive answer to our [i]nquiry to Surits[.] Communicate [?...] [te]legram to him."`).
+
+## Historical notes
+- **Lev Mikhailovich Karakhan** (`karahan`) was Deputy People's Commissar for Foreign Affairs in Moscow overseeing Eastern and Central Asian diplomacy.
+- **David Yulievich Gopner** (`Д. Ю. Гопнер`) served in 1920–1921 as NKID Plenipotentiary Representative (`Уполнаркоминдел`) in Tashkent (named as addressee on sibling Moscow–Tashkent intercepts `#6248`, `#6249`, `#9519`, `#10612`).
+- **Yakov Zakharovich Surits** (`Суриц`) was RSFSR Plenipotentiary Representative in Afghanistan (Kabul, relaying traffic via Tashkent; *DVP SSSR*, Vol. III, pp. 139, 185).
+- **Marcel Izrailevich Rosenberg** (`Розенберг`) is attested in *Dokumenty vneshnei politiki SSSR* (Vol. IV, pp. 714–715, 799–800 note 106) as the newly appointed senior secretary (`первый секретарь представительства`) of the RSFSR Plenipotentiary Representation (Legation) in Afghanistan, who departed Moscow in April 1921 via Tashkent and arrived in Kabul on 26 May 1921 bringing Surits the Russian ratification instrument of the 28 February 1921 Soviet–Afghan treaty and Lenin's letter to Amanullah Khan.
+- **Cipher "Fatma" (`Фатьма`):** Karakhan declares this 100-pair homophonic cipher compromised on 15 February 1921. Three days later (18–24 February 1921), intercepted Moscow–Tashkent traffic in the same CAW files (`#6248` on 18 Feb, `#6249` on 19 Feb, `#9519` on 23 Feb, `#10612` on 24 Feb) uses a different three-digit codebook labeled `ZLATA`.
