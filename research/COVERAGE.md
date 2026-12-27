@@ -617,11 +617,43 @@ Five texts found and deciphered (Grec 1038, Grec 2228, Coislin 126, Supplément 
 - **Second wave done (26 Dec 2026), three sweeps, leads 12810-12811.**
   - **St. Gallen, Bern, Karlsruhe** (`sweep_2026-12-26_stgallen_bern_karlsruhe`): pages already flagged in print or in catalogues only. Karlsruhe 340 p. 110 (800-825) read with the alphabet of Vienna 2223, `targets/karlsruhe340` (in progress: Bischoff 1952 not opened). 1 row: Karlsruhe, Aug. perg. 176 f. 32v, unread.
   - **Iberian charters before 1100** (`sweep_2026-12-26_spanish_charters_early`): pilot, about 160 charters seen, most of them Portuguese. Five cipher signatures, all read in print; 0 rows. PARES refused scripts and Chrome.
-  - **Vatican and Munich inner leaves** (`sweep_2026-12-26_vatican_munich_inner`): ten books paged on contact sheets, no unknown system. 1 row: Clm 6411, glosses with dots for vowels, printed key.
+  - **Vatican and Munich inner leaves** (`sweep_2026-12-26_vatican_munich_inner`): ten books paged on contact sheets, no unknown system. 1 row: Clm 6411, glosses with dots for vowels, printed key: 98 Latin ones read (29 of them proposals, unchecked), 33 places unread; the German ones were printed in 1882.
 - **Still unswept, 7th to 11th century:** the Spanish charters flagged for cipher signatures (Madrid, León) and the Catalan, Galician and Leonese collections; unflagged pages of St. Gallen, Bern and Karlsruhe; Heidelberg's Palatine books (the site refuses scripts and Chrome).
   - **Vatican:** Wilmart's Reg. lat. catalogue, CLA I, Bischoff *Katalog* III, Codices Burghesiani, the Vat. gr. catalogues for 933-1484, 1684-1744, 1963-2161 and 2255-2643, and the inner leaves of the books seen (the second wave paged a few of them).
   - **Munich:** about 270 of Halm's 378 books before 1100 in the four ranges (no known scan number), and inner leaves. Later lead, not seen: Clm 19550 f. 244 (c. 1425, a remedy "literis secretis").
 - The plan ranks the libraries and gives tested routes. Check it before starting one, so that two sessions do not take the same library.
+
+## Oldest sources first: third wave (night of 26-27 Dec 2026, 35 folders `sweep_2026-12-27_*`)
+
+Thirty-five folders over about eight hours, oldest material first. Library books were seen on their outer leaves only unless a README says otherwise, so "nothing found" means nothing on the end leaves. Leads 12818-12899 (82 rows). No session has vetted its own finds.
+
+- **Texts read here** (prior print searched, not always excluded; each README says what was not opened): a Sicilian gravestone, IG XIV 321 (`ancient_ciphers`); a dotted Greek couplet on a flyleaf of Sinai gr. 362 (`sinai_microfilm`); "uerum tametsi fideliter", Karlsruhe Aug. perg. 99 f. 108v, 9th c., first word new here as far as found (`karlsruhe_reichenau`); Reims 1269, school verses (`print_scan`); Philotheou 224, a name in numbers (`greek_catalogues`); d'Abbadie 149 f. 85v (`ethiopic_numerals`); most of Vat. gr. 1871 (`vatican_greek`); Barocci 233 f. 379v (`bodleian_munich_greek`); the note of BL Or. 5707 (`unread_in_print`); Plut. 20.48 f. 55 and Poliziano's lines in Paris gr. 3069 f. 303v (`unread_in_print_2`).
+- **Best unread pieces:** Munich Cod.graec. 288, last page (111 signs, `bodleian_munich_greek`); the Babylonian number omens (4 rows, `ancient_ciphers`); the silver altar of Bari, 1684 (624 letters, `amulets_slates_graffiti`); BL Sloane 1360, a whole prayer book in cipher, no scan (`bl_catalogue`); the Stockholm bowl (`central_east_asia`); Berlin gr. 173 f. 73, for which a crib fits by length (`unread_in_print`).
+
+**Printed and online catalogues searched**
+
+- **Before 700** (`ancient_ciphers`), **Asia** (`central_east_asia`), **runes, ogham and eastern scripts** (`runes_ogham_eastern`, 16 rows), **objects** (`objects`, 9 rows: sword blades and bells), **amulets, slates, graffiti** (`amulets_slates_graffiti`, 10 rows), **Slavic, Georgian, Byzantine walls** (`slavic_georgian_byzantine`, 4 rows).
+- **What scholars call unread** (`unread_in_print`, `unread_in_print_2`, 11 rows), **Greek catalogues** (`greek_catalogues`, 3 rows), **Syriac, Ethiopic, Armenian, Georgian catalogues and the Ghent epigram database** (`oriental_catalogues`, 0), **Ethiopic numerals** (`ethiopic_numerals`, 0), **British Library catalogue to 1700** (`bl_catalogue`, 9 rows, none seen on an image).
+- **Print scan** (`print_scan`, 1 row): about 830 catalogue and edition volumes tested word by word for vowel ciphers, shifts and reversed writing. The editors had read nearly every hit.
+- **Bodleian Heb. e. 94** (`genizah_bodl_e94`): "3 lines in cipher" are Coptic account numerals. Closed, not a lead.
+- **Cairo Genizah accounts** (`genizah_accounts`, 3 rows): both sides of 3,746 account leaves, no cipher proved. One number note read (T-S AS 148.187, depends on a blot); pages of Coptic numerals look like cipher and are sums. 1,862 leaves without a picture seen.
+
+**Books seen, end leaves**
+
+- **Greek:** Vatican 258 books in two parts (`vatican_greek`, `vatican_greek_2`; Vat. gr. 1808-1959 not reached), BnF 69 (`bnf_greek_early`; all of the 4th-9th c. queue, 14 of 141 of the 10th, none of 410 of the 11th), Oxford and Munich (`bodleian_munich_greek`: 242 Oxford books, some Latin, and 76 Munich ones), Goodspeed 68 (`goodspeed`, finished), Sinai microfilms 79 of 350 (`sinai_microfilm`).
+- **Germany, Latin:** Munich 225 of 750 (`munich_early_2`, 2 rows), Wolfenbüttel 92 of 204 and Trier 12 of 26 (`wolfenbuettel_london`), Karlsruhe 94 of 177 (`karlsruhe_reichenau`), Kassel, Frankfurt, Dillingen, Marburg and Mainz 175 (`germany_early_west`), eastern libraries 35 of 148 (`germany_early_east`), Bamberg, Cologne, Corpus Christi Cambridge, Walters 232 (`german_english_early`), Cologne again 37 more, with the computus Cod. 83-II whole (`cologne_2`).
+- **England:** British Library 108 of 366 (`wolfenbuettel_london`), Trinity and Corpus Christi Cambridge 92 (`leiden_cambridge`; Leiden refused).
+- **France, Switzerland, Italy, Iberia, Belgium:** French towns 184 of 1,496 (`french_towns`), e-codices 160 (`ecodices`), Italy 163, of them 62 at Monte Cassino (`italy_early`, 1 row), Iberia 37 books and 93 charters (`iberia_codices`, with a list of the known cipher signatures), Ghent and Bruges 103 (0 rows; `north_east_codices`, with Irish catalogue notes to check: Book of Fermoy colophon 1457, King's Inns MS 12 f. 20r).
+- **Papyri:** the catalogue notes of the open papyri.info data searched for cipher words (`papyri_remarks`, 0 rows).
+
+**Still unswept, and what blocks it**
+
+- **Hosts that refuse Claude's bot, so no further harvest without permission:** by robots.txt: ARCA and the IRHT image servers, SLUB Dresden, UCLA's Sinai site, vHMML, the MGH, inschriften.net, ÖNB, KBR Brussels, e-manuscripta, Figgy (Princeton), Rostock, RAH Madrid, the Portuguese National Library, Durham's image server, Berlin SBB images, Ambrosiana, Estense, Padua (Phaidra), Hertziana, NLI image server. By a 403 to the name ClaudeBot although there is no robots file (found 27 Dec 2026, 06:14): **Munich (api.digitale-sammlungen.de)** and **Library of Congress images (tile.loc.gov)**. Until about 06:15 most scripts of this night sent a browser name, then ClaudeBot/1.0. Since 27 Dec 2026 (Daniel: do not fetch under the Claude name) the scripts kept in the folders send the neutral name `manuscript-research-script/1.0`, not a browser name. The new name does not reopen the hosts listed here: they have refused automated access for this work, so ask them, or have a person download the files.
+- **Reachable but not usable:** the Valenciennes library site (its viewer stays empty).
+- **Hosts that did not answer or showed a bot check:** e-codices (since about 03:00), Leipzig, Hannover, Düsseldorf, Würzburg, Leiden, Heidelberg, Jena, Kassel (large requests), Münster, Biblissima, BNE, PARES, Escorial (403 after 30 files), Torre do Tombo (429 after 93 charters).
+- **Left on the lists:** e-codices: 84 books before 1100 outside St. Gallen and all 405 of St. Gallen; French towns 1,307 of 1,496 (`books_arca.csv`); Munich 525 of 750; Sinai microfilms 271 of 350; Leipzig 95; Bobbio, Verona, Vercelli, Ivrea and Novara (no usable images); the inner leaves of nearly everything.
+- **One look by a person would settle:** Berlin gr. 173, images 0149-0150 of PPN68424277X; Fitzwilliam, McClean 159 f. 25v; Ivrea 24; Leiden VUL 104 fasc. 38 (cipher tables, 16th c.); Sinai gr. 362 frame 0242 at full size.
+- **Corrections owed to the catalogue:** entry 3742 is read in print (хотѧ мало да мудро, Butskikh 2024); entry 3737 (Synodal 895) has a better reading of line 1 in the same book. See `sweep_2026-12-27_slavic_georgian_byzantine/README.md`.
 
 ## Einsiedeln, Stiftsbibliothek and Klosterarchiv (26 Dec 2026, `sweep_2026-12-26_einsiedeln`)
 
