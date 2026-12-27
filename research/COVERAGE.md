@@ -608,12 +608,12 @@ Five texts found and deciphered (Grec 1038, Grec 2228, Coislin 126, Supplément 
 
 ## Early medieval books outside the BnF: plan (26 Dec 2026, `strategy_2026-12-26_early_medieval`)
 
-- **First wave done (26 Dec 2026), three sweeps, leads 12792-12802.** No new unread ciphertext from before 1100 turned up on the outer leaves of 300 books. The pages Bischoff had already named gave the results.
+- **First wave done (26 Dec 2026), three sweeps, leads 12805-12815.** No new unread ciphertext from before 1100 turned up on the outer leaves of 300 books. The pages Bischoff had already named gave the results.
   - **Bischoff's eight unread or doubtful pages** (`sweep_2026-12-26_bischoff_unread`): 6 rows, 2 not leads. Reg. lat. 314 f. 117 (9th c.) is read in part, `targets/reglat314`. Not opened: Bischoff's 1981 reprint.
   - **Vatican** (`sweep_2026-12-26_vatican_early`): outer leaves of 150 books. Four later passages read and written up (`madrid1628`, `vatgr909`, `vatgr308`, `palgr385`); 5 rows known from catalogues only.
   - **Munich** (`sweep_2026-12-26_munich_early`): outer leaves of 150 Clm (Freising, Tegernsee, St. Emmeram, Benediktbeuern), 0 rows.
-- **Leads 12792-12802 vetted (26 Dec 2026, `vetting_2026-12-26_early_medieval`):** 1 open (12799, Vat. gr. 925 f. 1v), 4 closed, 6 waiting on a book or a photograph.
-- **Second wave done (26 Dec 2026), three sweeps, leads 12803-12804.**
+- **Leads 12805-12815 vetted (26 Dec 2026, `vetting_2026-12-26_early_medieval`):** 1 open (12812, Vat. gr. 925 f. 1v), 4 closed, 6 waiting on a book or a photograph.
+- **Second wave done (26 Dec 2026), three sweeps, leads 12816-12817.**
   - **St. Gallen, Bern, Karlsruhe** (`sweep_2026-12-26_stgallen_bern_karlsruhe`): pages already flagged in print or in catalogues only. Karlsruhe 340 p. 110 (800-825) read with the alphabet of Vienna 2223, `targets/karlsruhe340` (in progress: Bischoff 1952 not opened). 1 row: Karlsruhe, Aug. perg. 176 f. 32v, unread.
   - **Iberian charters before 1100** (`sweep_2026-12-26_spanish_charters_early`): pilot, about 160 charters seen, most of them Portuguese. Five cipher signatures, all read in print; 0 rows. PARES refused scripts and Chrome.
   - **Vatican and Munich inner leaves** (`sweep_2026-12-26_vatican_munich_inner`): ten books paged on contact sheets, no unknown system. 1 row: Clm 6411, glosses with dots for vowels, printed key.
