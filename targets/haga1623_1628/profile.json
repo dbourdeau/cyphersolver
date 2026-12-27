@@ -479,6 +479,15 @@
    ],
    "what": "Claim #4308: the 13 probable tokens checked on the Nationaal Archief scans (inv. 6897-6899), which the review sessions could not reach. Two blind AI readers saw only the scans, the R2118 alphabet and the lines with the doubtful word masked; answers frozen by SHA-256 before the sense was written. bodem (4524, retraced m: the 4-shape) and gelycx (4544, last sign the two-lobed B = x, not 6 = q) settled, with a second look by Claude; six copyists' forms confirmed as written; five places not settled by the scan.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Follow-up asked on #4314: the five further scans (inv. 6897 0475, 6898 0274, 6899 0029, 0113, 0119) fetched one at a time and read by a third blind AI reader, shape only, answers frozen by SHA-256 before sense. The duplicate line B33 (0475 left, line 3) gives a clean code (2): A33 settled, checked by eye by Claude. thyen, Cahi-, sub-, in not settled (blot, leaf edge, folded flap, scuff); for Cahi- the reverse favours t ɥ (n o) over the second round's m. Catalogue 2,544 -> 2,545 of 2,573.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -495,7 +504,7 @@
    "historical consistency",
    "independent clear copy"
   ],
-  "notes": "Seven of the eight catalogued units meet the read bar. The damaged 24 June 1628 dispatch remains partly read. The ten catalogued blocks have 2,544 certain word tokens of 2,573. Including the separately counted 30 July 1623 enclosure and 27 November 1627 dispatch gives 3,183 certain words out of 3,222.",
+  "notes": "Seven of the eight catalogued units meet the read bar. The damaged 24 June 1628 dispatch remains partly read. The ten catalogued blocks have 2,545 certain word tokens of 2,573. Including the separately counted 30 July 1623 enclosure and 27 November 1627 dispatch gives 3,184 certain words out of 3,222.",
   "credits": [
    {
     "who": "contemporary",
@@ -671,11 +680,11 @@
      "by": "OpenAI Codex, revising the reading by Claude Opus 5.5",
      "date": "2026-12-11",
      "independent": false,
-     "note": "Two AI readers separately transcribed copies A and B before comparison. Both give Comora gecomen, Hungariam, Chosacken, wesen and Ozia. Of 440 tokens in the lineated reading of A, 435 are certain. The five marked tokens are a restored conjunction, an isolated l, a probable verb division, an overwritten code and an emended negative."
+     "note": "Two AI readers separately transcribed copies A and B before comparison. Both give Comora gecomen, Hungariam, Chosacken, wesen and Ozia. Of 440 tokens in the lineated reading of A, 436 are certain. The four marked tokens are a restored conjunction, an isolated l, a probable verb division and an emended negative; the overwritten code of A33 reads (2) from the duplicate (scan 0475, checked 27 Dec 2026)."
     },
     "reading": "4543_reading.txt",
     "cipher_words": 440,
-    "holes": 5
+    "holes": 4
    },
    {
     "doc": "4543",
@@ -791,7 +800,7 @@
    "../haga1620/KEY_NOMENCLATOR.md"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "Ten catalogued reading files, 2,544 of 2,573 word tokens certain. The 29 holes comprise 11 probable (10 words and one doubtful code), 4 restored and 14 unresolved. Non-comment whitespace tokens containing a letter, digit, ? or ‹ count once. Tokens touching a marked span or a doubtful code count as holes. Physical line splits count twice.",
+  "fraction_read_source": "Ten catalogued reading files, 2,545 of 2,573 word tokens certain. The 28 holes comprise 10 probable (all words), 4 restored and 14 unresolved. Non-comment whitespace tokens containing a letter, digit, ? or ‹ count once. Tokens touching a marked span or a doubtful code count as holes. Physical line splits count twice.",
   "gaps": [
    {
     "item": "4545, missing portions of lines 1–10",
