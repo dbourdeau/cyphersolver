@@ -1,0 +1,25 @@
+{
+  "catalogue_id": 9152,
+  "target": "swet1921no159a",
+  "system": "SWET-RU (Soviet 1921 diplomatic two-digit Russian substitution + columnar transposition)",
+  "order_code": "056",
+  "novel_order": true,
+  "order_source": "Genuinely novel 21-column SWET Order 056 (absent from targets/swet1921/pool.tsv, targets/swet1921_latin/orders.tsv, and all existing targets/swet* permutations), recovered strictly ciphertext-only on #9152 and confirmed independently on both archival witnesses (pp. 87-88 and p. 101).",
+  "width": 21,
+  "payload_digits": 444,
+  "shape": "21 columns x 21..22 rows = 444 digits (3 columns of length 22, 18 columns of length 21)",
+  "two_witness_structure": {
+    "witness1": "CAW-WBH I.301.8.660/2 pp. 87-88 (omits opener 40826 and body[20]=40156; counter 00085 for 00075)",
+    "witness2": "CAW-WBH I.301.8.660/2 p. 101 (preserves opener 40826 and body[20]=40156; omits body[41..42]=27995 15953; counter 00250 for 00025; 4-digit 6954 and 4020)"
+  },
+  "indicators": {
+    "opener": "40826 (Witness 2 p. 101; all-even -> SWET-RU)",
+    "witness1_early": "2713636874 (a=056, c=484 slip for 444)",
+    "witness2_early": "2713636864 (a=056, c=444 exact)",
+    "late_both": "2293483706 (e=444, b=056 exact)"
+  },
+  "readout_order_0based_block_to_col": [
+    4, 15, 11, 0, 10, 6, 13, 18, 12, 19, 3, 8, 5, 9, 2, 17, 7, 1, 14, 20, 16
+  ],
+  "external_substitution_table": "targets/swet1921/key.tsv (strictly external frozen table, zero edits)"
+}
