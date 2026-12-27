@@ -86,4 +86,7 @@ Five groups give a word that does not fit and are one figure (or one exchange of
 ## Prior work
 On 27 December 2026 we found no reading on the repository's site or here (main, issues and pull requests), and web searches found none. DECODE, Belgian printed documents and the Brussels archives were not searched.
 
+## Tools
+Claude Opus 5.6, run as an agent by minimumnz, did the search, the look-ups, the readings and the translations. Two further AI agents reviewed the first version. No person has checked the readings.
+
 Tests: [verification/README.md](verification/README.md).
