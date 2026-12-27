@@ -23,7 +23,6 @@ def find_swet_dir():
     cands = [
         os.path.join(here, "..", "swet1921"),
         os.path.join(here, "swet1921"),
-        r"C:\Users\drajo\.gemini\antigravity\scratch\cyphersolver_repo\targets\swet1921",
     ]
     if len(sys.argv) > 1:
         cands.insert(0, sys.argv[1])
