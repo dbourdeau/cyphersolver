@@ -97,39 +97,10 @@
    ],
    "what": "The table on scan 158 applied unchanged: all 24 words read as Latin or German and complete the clear sentences.",
    "result": "worked"
-  }
- ],
- "outcome": {
-  "validation": {
-   "date": "2026-12-27",
-   "model": "es-golden-age",
-   "file": "validation.tsv",
-   "tokens": 1623,
-   "types": 24,
-   "tokens_per_type": 67.62,
-   "score": -2.142,
-   "nulls": {
-    "random keys": {
-     "n": 200,
-     "mean": -5.698,
-     "sd": 0.588,
-     "max": -4.441,
-     "z": 6.0,
-     "p": 0.005
-    },
-    "shuffled refit": {
-     "n": 6,
-     "mean": -3.531,
-     "sd": 0.03,
-     "max": -3.492,
-     "z": 47.0,
-     "p": 0.1429
-    }
-   },
-   "power": -2.123,
-   "verdict": "pass",
-   "notes": "key output, corrections not used; plain letters carry themselves; unread signs and plain numbers left out"
   },
+  {"date": "2026-12-27", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 135 tokens, 20 types, la-letters order 4: reading -2.702 per letter; random keys -6.441 (z 6.4); key annealed onto shuffled ciphertext best -3.384 (mean -3.607, z 4.0); annealer on the real text -2.702. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-27", "model": "la-letters", "file": "validation.tsv", "tokens": 135, "types": 20, "tokens_per_type": 6.75, "score": -2.702, "nulls": {"random keys": {"n": 200, "mean": -6.441, "sd": 0.585, "max": -4.74, "z": 6.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.607, "sd": 0.227, "max": -3.384, "z": 4.0, "p": 0.1429}}, "power": -2.702, "verdict": "pass", "notes": "claimed per-occurrence score -2.702; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.702"}, 
   "method": "read with known key",
   "class": "read",
   "key": "recovered",
@@ -142,9 +113,7 @@
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "fraction_read_source": "docs/_replay.py: 24 cipher words, 24 exact. The name on f. 32r is outside this count.",
-  "verification": [
-   "historical consistency"
-  ],
+  "verification": ["historical consistency", "statistical test"],
   "provenance": "contributed",
   "credits": [
    {
