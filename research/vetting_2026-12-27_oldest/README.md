@@ -1,7 +1,8 @@
 # Vetting, oldest-first leads of the third wave (27 Dec 2026)
 
 dbourdeau with Claude Code, model claude-opus-5-6, in a session that did not find these leads. 31 of the leads 12818-12899, from the
-`sweep_2026-12-27_*` folders. Requests went out as ClaudeBot/1.0 (`scripts/get.py`, which reads robots.txt first) and stopped when a host refused.
+`sweep_2026-12-27_*` folders. Requests for this pass went out as ClaudeBot/1.0 (`scripts/get.py`, which reads robots.txt first) and stopped when a host refused.
+Since then, at the user's wish, the scripts send `manuscript-research-script/1.0`. The hosts that refused below were not tried again and stay closed to scripts under any name.
 
 **Result: 27 unvetted, 3 partly read, 1 not cipher, none promoted.** Five of the 27 pass every check but one: nobody has read Tomokiyo's pages
 and Lasry's key list (GL.htm) for them, because cryptiana.web.fc2.com answered 503 three times that day. Their complete blocks are in `open_pending.json`.
@@ -45,7 +46,7 @@ and Lasry's key list (GL.htm) for them, because cryptiana.web.fc2.com answered 5
 The signs were seen, the edition presents them as cipher with no better explanation, and the edition or the newest specialist work was opened. A lead
 whose own literature doubts that it is a message stays unvetted.
 
-- **To finish the five:** read `unsolved.htm`, `GL.htm` and the article index on cryptiana.web.fc2.com, replace the two "NOT YET READ" fields in
+- **To finish the five:** a person opens the pages in a browser (the host refused this pass's script): read `unsolved.htm`, `GL.htm` and the article index on cryptiana.web.fc2.com, replace the two "NOT YET READ" fields in
   `open_pending.json`, then `vet.py --check`, `vet.py --apply` and `_check_catalogue.py --promote`. Do not promote with those fields as they stand:
   `vet.py --check` accepts the file, because it does not read their meaning.
 - **Second-hand points:** Hunger 1969 is known from a citation in Ossendrijver; NIyR IV for N 352 and Melnikova 1987 from Nordby 2018. Bari was seen as a

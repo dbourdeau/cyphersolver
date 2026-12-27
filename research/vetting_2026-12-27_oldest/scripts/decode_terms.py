@@ -1,4 +1,4 @@
-"""DECODE keyword search under the honest name; robots.txt checked once; stops at the first refusal."""
+"""DECODE keyword search under the name set in get.py; robots.txt checked once; stops at the first refusal."""
 import html, re, sys, time, urllib.parse
 from get import raw, allowed
 B = 'https://de-crypt.org/decrypt-web/RecordsList?'

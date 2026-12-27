@@ -1,9 +1,12 @@
-"""One polite request under the honest name: robots.txt is read first and obeyed; any refusal is printed and nothing is retried.
+"""One polite request under a neutral, truthful name: robots.txt is read first and obeyed; any refusal is printed and nothing is retried.
+
+A rule against ClaudeBot counts too: the name changed on 27 Dec 2026 and must not open a site that shuts Claude's bot out. Hosts listed as
+refusing in research/COVERAGE.md or this folder's README stay closed under any name.
 
     python get.py <url> <file>
 """
 import sys, urllib.parse, urllib.request, urllib.error, urllib.robotparser
-UA = 'ClaudeBot/1.0'
+UA = 'manuscript-research-script/1.0'
 
 
 def raw(url, t=50):
@@ -22,7 +25,7 @@ def allowed(url):
     if '<html' in txt[:500].lower():
         return True, 'no robots.txt (html page)'
     rp.parse(txt.splitlines())
-    return rp.can_fetch(UA, url), 'robots.txt read'
+    return rp.can_fetch(UA, url) and rp.can_fetch('ClaudeBot', url), 'robots.txt read'
 
 
 if __name__ == '__main__':
