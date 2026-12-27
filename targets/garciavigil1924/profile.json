@@ -6,8 +6,8 @@
   {
    "id": "no997",
    "read": "read in part",
-   "shelfmark": "El Colegio de México, Biblioteca Daniel Cosío Villegas, Fondo Plutarco Elías Calles (CFCE), MX CM_CFCE_0020_0858, \"Breña, Enrique (General)\" (handle 20.500.11986/COLMEX/10043989), PDF p. 8 (typed outgoing copy; p. 9 is a carbon copy and agrees)",
-   "date": "26 December 1923",
+   "shelfmark": "El Colegio de México, Biblioteca Daniel Cosío Villegas, Fondo Plutarco Elías Calles (CFCE), MX CM_CFCE_0020_0858, \"Breña, Enrique (General)\" (handle 20.500.11986/COLMEX/10043989), PDF p. 8 (typed office copy, probably the carbon) and p. 9 (the same telegram, stamped by Telégrafos Nacionales \"DIC 26 1923 Oficina en Oaxaca, Oax.\" with the Secretaría del Despacho seal, probably the top copy); they agree",
+   "date": "26 December 1923 (telegraph office stamp on p. 9)",
    "year": 1923,
    "country": "Mexico",
    "route": "Governor Manuel García Vigil, Oaxaca de Juárez -> General Enrique Breña, Miahuatlán",
@@ -47,7 +47,7 @@
    "country": "Mexico",
    "route": "General Enrique Breña, column on the march via Huamelula -> García Vigil, Oaxaca (relaying General Fortunato Maycotte's no. 315)",
    "places": {
-    "from": "Huamelula, Oaxaca",
+    "from": "Huamelula, Oaxaca (the column on the march via Huamelula; not its starting point)",
     "to": "Oaxaca de Juárez"
    },
    "language": "Spanish",
@@ -77,10 +77,10 @@
    "id": "no1",
    "read": "read in part",
    "shelfmark": "El Colegio de México, Biblioteca Daniel Cosío Villegas, Fondo Plutarco Elías Calles (CFCE), MX CM_CFCE_0020_0858, \"Breña, Enrique (General)\" (handle 20.500.11986/COLMEX/10043989), PDF pp. 15-16 (telegram received at Oaxaca)",
-   "date": "19 January 1924",
+   "date": "19 January 1924 (date line as received at Oaxaca)",
    "year": 1924,
    "country": "Mexico",
-   "route": "General Enrique Breña, Campamento Xadani -> García Vigil, Oaxaca",
+   "route": "General Enrique Breña, Campamento Xadani -> García Vigil, Oaxaca (answering a cipher message no. 67 of 17 January; García Vigil's by our inference)",
    "places": {
     "from": "Xadani, Oaxaca",
     "to": "Oaxaca de Juárez"
@@ -197,7 +197,7 @@
     "simulated annealing",
     "language-model scoring"
    ],
-   "what": "solver/homo3.c (homophonic annealer, Spanish 4-gram model from the Spanish paragraphs of lang/corpora/es-gutenberg.txt, letter-frequency term LAM) on 6 planted Spanish texts cut to no. 1's 44 run lengths with random 69-number homophonic tables: 580-597 of 597 letters right at LAM 0.5 and at LAM 1 (solver/results.tsv). Nulls (no. 1's numbers shuffled, 3 shuffles): best -2.75 to -2.91.",
+   "what": "solver/homo3.c (homophonic annealer, Spanish 4-gram model from the Spanish paragraphs of lang/corpora/es-gutenberg.txt, letter-frequency term LAM) on 6 planted Spanish texts cut to no. 1's 44 run lengths with random 69-number homophonic tables: 580-597 of 597 letters right at LAM 0.5 and at LAM 1 (solver/results.tsv). Nulls (no. 1's numbers shuffled, 3 shuffles): best -2.75 to -2.91. A second independent rerun with a model rebuilt from the corpus gave the same plant results and nulls of -2.70 to -2.86.",
    "result": "worked"
   },
   {
@@ -207,7 +207,7 @@
     "simulated annealing",
     "language-model scoring"
    ],
-   "what": "Same solver on the real no. 1, no cribs, clear words unused: best -2.33 (LAM 0.5) and -2.37 (LAM 1), clear of every null; the output read at once as Spanish (madrugada, lunes, ataque, posicion, enemigo, bombardear). Its letters agree with the final key on 497 and 505 of 594 numbers (solver/agree.py).",
+   "what": "Same solver on the real no. 1, no cribs, clear words unused: best -2.33 (LAM 0.5) and -2.37 (LAM 1), clear of every null; the output read at once as Spanish (madrugada, lunes, ataque, posicion, enemigo, bombardear). Its letters agree with the final key on 497 and 505 of 594 numbers (solver/agree.py). Caution from the second independent check: with its rebuilt model, LAM 0.5 reached -2.3268 with a mostly wrong key (367 of 594 letters agreeing), while LAM 1 broke it (519 of 594); the LAM 0.5 score alone does not guarantee the key, and exact figures depend on how the model is built.",
    "result": "worked"
   },
   {
@@ -237,13 +237,23 @@
   },
   {
    "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Second independent check, of this folder, by another AI agent that built none of it: blind copy of no. 997 and the first five lines of nos. 79 and 1 on full-resolution crops, all agreeing; decode.py --check, keyvote.py, docs/_replay.py and the solver controls rerun; key votes and the 17 doubtful-figure words checked; every count confirmed (155 words, 125 read, 30 holes, 108 image only; held-out 25/27, 211/218, 539/552). Corrections made: p. 9 as the probable top copy, the pencil stroke in nuess, 73/75 in atgcando, faint alternatives in presente, the date line of no. 1, no. 67's sender as inference, the LAM 0.5 caution, the translation marks.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
    "kind": "literature search",
-   "what": "Third search of El Colegio de México's repository in Andrew Beling's Chrome (13 searches, 3 files opened: FCE_0011_4744, FCE_0009_2_2.7_0580, CFCE_0020_0078): no further message in this key, no copy of García Vigil's no. 67, no clear text of Maycotte's no. 315, no key sheet.",
+   "what": "Third search of El Colegio de México's repository in Andrew Beling's Chrome (13 searches, 3 files opened: FCE_0011_4744, FCE_0009_2_2.7_0580, CFCE_0020_0078): no further message in this key, no copy of the cipher no. 67 that no. 1 answers, no clear text of Maycotte's no. 315, no key sheet.",
    "result": "failed"
   },
   {"date": "2026-12-27", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 863 tokens, 80 types, es-modern order 4: reading -2.438 per letter; random keys -6.182 (z 10.3); key annealed onto shuffled ciphertext best -3.281 (mean -3.351, z 15.3); annealer on the real text -2.869. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {"validation": {"date": "2026-12-27", "model": "es-modern", "file": "validation.tsv", "tokens": 863, "types": 80, "tokens_per_type": 10.79, "score": -2.438, "nulls": {"random keys": {"n": 200, "mean": -6.182, "sd": 0.363, "max": -5.35, "z": 10.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.351, "sd": 0.06, "max": -3.281, "z": 15.3, "p": 0.1429}}, "power": -2.869, "verdict": "pass", "notes": "claimed per-occurrence score -2.168; polyphony 0.025; 4 unread tokens left out; annealer on the real text from random keys reached -2.869"}, 
+ "outcome": {
+  "validation": {"date": "2026-12-27", "model": "es-modern", "file": "validation.tsv", "tokens": 863, "types": 80, "tokens_per_type": 10.79, "score": -2.438, "nulls": {"random keys": {"n": 200, "mean": -6.182, "sd": 0.363, "max": -5.35, "z": 10.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.351, "sd": 0.06, "max": -3.281, "z": 15.3, "p": 0.1429}}, "power": -2.869, "verdict": "pass", "notes": "claimed per-occurrence score -2.168; polyphony 0.025; 4 unread tokens left out; annealer on the real text from random keys reached -2.869"},
   "class": "read in part",
   "key": "partial",
   "first_break": true,
@@ -326,14 +336,14 @@
    },
    {
     "doc": "no1",
-    "label": "No. 1, Breña to García Vigil, 19 January 1924",
+    "label": "No. 1, Breña to García Vigil, received at Oaxaca 19 January 1924",
     "state": "read in part",
     "language": "es",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "summary": "Plan for the dawn attack on Salina Cruz on Monday 21 January 1924, with the ship Progreso bombarding the lighthouse, look-out and powder store, blue pennants as recognition marks and a white flag to stop the firing.",
+    "summary": "Plan for the dawn attack on Salina Cruz on Monday 21 January 1924, with the ship Progreso bombarding the lighthouse, look-out, observatory and powder magazine, blue pennants as recognition marks and a white flag to stop the firing.",
     "cipher_words": 99,
     "holes": 20,
     "clear_markup": "{}",

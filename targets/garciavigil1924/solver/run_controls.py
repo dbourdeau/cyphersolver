@@ -1,6 +1,6 @@
 """Controls for the ciphertext-only solver (homo3.c): 6 planted texts, 3 shuffles of no. 1, the real no. 1, at the
 letter-frequency weights LAM 0.5 and 1. Each run: 20 restarts x 5,000,000 moves, seed 1. Writes results.tsv.
-    cc -O2 -o homo3 homo3.c -lm && python3 run_controls.py
+    cd solver && python3 buildlm.py && python3 buildcond.py && cc -O2 -o homo3 homo3.c -lm && python3 run_controls.py
 Needs es4i.bin (buildcond.py) and es_uni.txt in this folder; inputs in runs/ (prep.py made them)."""
 import subprocess, os
 R, IT, SEED = '20', '5000000', '1'
