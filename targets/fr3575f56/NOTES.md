@@ -89,3 +89,18 @@ worthy of it, and it would benefit the king’s service, you and me.
 ## George Lasry's report PDF (24 Oct 2026)
 
 Lasry sent his report on this item as a PDF, extracted with `research/reading_audit/lasry_pdf_extract.py` into `lasry/report/` (summary, key image, excerpt and translation, the full Readable text by folio). The page shows it at the top. Measured: whole text 0.965 (v10_relabel.measure), deciphered passages 1.0 (bare ? counted as unread). His status: Transcribed; Deciphered. Outcome: read.
+
+## Earlier reading and identification: Cabinet Noir (found 26 Dec 2026)
+
+Descifrado's Cabinet Noir (https://github.com/el-descifrador/cabinet-noir, folder `ventadour-1595`, result no. 8; CC BY 4.0)
+read this page first. It was in version 1.0 of 29 September 2026 (Zenodo 10.5281/zenodo.23039567, by the project's own
+changelog), before George Lasry's report of 10 October 2026, which does not cite it. Whether his work drew on it is not known
+here. Cabinet Noir found the key from the structure of the cipher (one alphabet of 22 letters numbered 18-39 and again
+40-61) and read the whole page; its text agrees with Lasry's in substance, down to the same restored letters.
+
+It also named the writer and the recipient first: "M. de Ventadour" from the docket on f. 56v and "Monsieur le duc de
+Montmorency, pair et Connestable de France" from the address. The identification of 14 December 2026 above was made
+from the same two lines without knowledge of it; we first opened Cabinet Noir on 26 December 2026. Cabinet Noir dates the
+letter late 1595 to 1596, from its place in the volume (between no. 35, Cazères, 16 October 1595, and no. 37, the truce of
+Savoy, October 1595) and the volume's span of 1595-1598. That is narrower than "December 1593 or later" here; it rests on the
+order of the binding, and is left to the maintainers to adopt.

@@ -61,9 +61,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "unknown",
-   "where": "Listed, not deciphered, by Daniel Bourdeau in targets/biermann1675/keyhunt.md line 84 (27 Oct 2026). Not in catalogue.json or research/leads.json (25 Nov 2026; searched 'Holger Vind', 'Mitto tibi', 'navem sine'); two web searches on 26 Nov 2026 found no edition or decipherment. Danish printed sources were not searched, so a first break is not claimed.",
-   "found": "not found",
+   "exists": "online",
+   "where": "Read earlier by Descifrado, Cabinet Noir, result no. 82 (version 1.2.0, 1 Oct 2026, Zenodo 10.5281/zenodo.23088750; https://github.com/el-descifrador/cabinet-noir/tree/main/vind-1647): the same reciprocal key of twelve pairs, broken from the cipher alone, and a reading of the twelve lines (64 of 76 words by its verifier). Found here on 26 Dec 2026, a month after the reading here (26 Nov 2026); not used. Before that: listed, not deciphered, by Daniel Bourdeau in targets/biermann1675/keyhunt.md line 84 (27 Oct 2026). Not in catalogue.json or research/leads.json (25 Nov 2026; searched 'Holger Vind', 'Mitto tibi', 'navem sine'); two web searches on 26 Nov 2026 found no edition or decipherment. Danish printed sources were not searched, so a first break is not claimed.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -204,6 +204,7 @@
  "outcome": {"validation": {"date": "2026-12-25", "model": "da-modern", "file": "validation.tsv", "tokens": 342, "types": 23, "tokens_per_type": 14.87, "score": -3.091, "nulls": {"random keys": {"n": 200, "mean": -7.125, "sd": 0.746, "max": -5.353, "z": 5.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.99, "sd": 0.069, "max": -3.929, "z": 13.1, "p": 0.1429}}, "power": -3.589, "verdict": "pass", "notes": "claimed per-occurrence score -3.091; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.589; run again after the signs g and h of 23 Dec 2026 (before: -3.023)"}, 
   "class": "read in part",
   "key": "recovered",
+  "first_break": false,
   "method": "key recovered from ciphertext-only",
   "method_basis": "Hill-climbing substitution solver on letter 4-grams from the repository lexicons, after a registered Latin test that missed; the language found from held-out runs with Danish and German models made right after that miss; the rare signs fixed by the reciprocal pairing and the sense.",
   "contribution": [
@@ -238,9 +239,16 @@
   ],
   "credits": [
    {
+    "who": "descifrado",
+    "role": "prior solution",
+    "date": "2026-10-01",
+    "note": "Cabinet Noir result no. 82 (version 1.2.0): key broken from the cipher alone (the same twelve pairs as here), the twelve lines read and translated into French, and the address and note on the back read (the note provisionally); published before the reading here, which was made without knowledge of it",
+    "source": "https://github.com/el-descifrador/cabinet-noir/tree/main/vind-1647"
+   },
+   {
     "who": "ajbeling",
-    "role": "new cipher with solution",
-    "note": "with AI agents: came upon the leaf again in the key file 'Chiffer' of the chancery's foreign department (TKUA) while paging the unit (listed there by Daniel Bourdeau on 27 Oct 2026), transcribed twice (one blind), key recovered from the cipher text, read in part, English translation",
+    "role": "solution",
+    "note": "Andrew Beling, with AI agents, independent second reading (Cabinet Noir had published the key and a reading on 1 Oct 2026, unknown here until 26 Dec 2026): came upon the leaf again in the key file 'Chiffer' of the chancery's foreign department (TKUA) while paging the unit (listed there by Daniel Bourdeau on 27 Oct 2026), transcribed twice (one blind), key recovered from the cipher text, read in part, English translation",
     "date": "2026-11-26",
     "source": "pull request (this folder)"
    },

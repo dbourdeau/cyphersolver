@@ -94,3 +94,16 @@ Lasry sent his report on this item as a PDF, extracted with `research/reading_au
 ## Verification of 11 Dec 2026 (issue #1897, ajbeling)
 
 One AI reader, blind, no person checked the images. Compared the first three cipher rows of the postscript on f. 103r (about 170 of the 422 elements of f. 103r-v; rows 4-6 and f. 103v not checked) with the Gallica image: all signs give Lasry's letters; no text change and Lasry's key is not edited. Observations, none changing the sense: (1) the cipher starts with a stroke and the sign 3 (key: a) before "io"; it is not in Lasry's readable text, so null or unexplained; (2) the o in "n[o]n" is hidden by an ink blot; (3) "il [?] non": two signs (a dotted stroke and a small r-like sign) give no word, which agrees with the existing [?]; (4) the last sign of "habb[i?]" is cut by the sheet edge on Gallica, so the [i?] cannot be checked on that image; (5) in rows 1-3 d and u/v occur 7 times each, all sensible with distinct shapes (his evidence for dropping the ? on those two key signs; b, only in "habb", stays tentative). The profile's "3 unidentified" comes from Lasry's summary and is left.
+
+## Earlier reading: Cabinet Noir (found 26 Dec 2026)
+
+Descifrado's Cabinet Noir (https://github.com/el-descifrador/cabinet-noir, folder `fogliani-1568`, result no. 2; CC BY 4.0)
+read this postscript first: a simple substitution broken from the cipher alone, the seven cipher lines on f. 103r-v read in
+full. It was in version 1.0 of 29 September 2026 (Zenodo 10.5281/zenodo.23039567, by the project's own changelog), eleven
+days before George Lasry's report of 10 October 2026, which does not cite it. Whether his work drew on it is not known here.
+The verification of 11 December 2026 above did not use it; we first opened it on 26 December 2026.
+
+The two readings agree in substance ("io non posso mancare di dire a Vostra Altezza che mi pare che il [IR] non habbi
+favorito le cose del signor Duca ..."). Cabinet Noir takes the code IR as probably the Cardinal of Lorraine and the recipient
+("Serenissima Madama", "Vostra Altezza") as very probably Renée de France, duchess dowager of Ferrara; both are offered
+there as hypotheses and are not adopted here.
