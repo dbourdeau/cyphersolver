@@ -167,16 +167,7 @@
    "what": "decryption.txt (key output), reading.md with every departure marked, translation.md; docs/_replay.py: 672 of 703 valued words exact, 26 marked, none unmarked. Strict count: letter A 394 of 433 words, letter B 267 of 278, together 661 of 711 (93.0 %).",
    "result": "partial"
   },
-  {
-   "date": "2026-12-25",
-   "kind": "verification",
-   "technique": [
-    "statistical test",
-    "language-model scoring"
-   ],
-   "what": "Statistical validation (docs/_validate.py): 3135 tokens, 71 types, de-1500s order 4: reading -2.009 per letter; random keys -5.061 (z 7.8); key annealed onto shuffled ciphertext best -3.23 (mean -3.24, z 125.5); annealer on the real text -2.201. Verdict: pass.",
-   "result": "worked"
-  },
+  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 3139 tokens, 72 types, de-1500s order 4: reading -2.017 per letter; random keys -5.027 (z 7.8); key annealed onto shuffled ciphertext best -3.191 (mean -3.22, z 68.7); annealer on the real text -2.329. Verdict: pass.", "result": "worked"},
   {
    "date": "2026-12-25",
    "kind": "verification",
@@ -203,45 +194,13 @@
   }
  ],
  "outcome": {
-  "validation": {
-   "date": "2026-12-25",
-   "model": "de-1500s",
-   "file": "validation.tsv",
-   "tokens": 3135,
-   "types": 71,
-   "tokens_per_type": 44.15,
-   "score": -2.009,
-   "nulls": {
-    "random keys": {
-     "n": 200,
-     "mean": -5.061,
-     "sd": 0.393,
-     "max": -4.179,
-     "z": 7.8,
-     "p": 0.005
-    },
-    "shuffled refit": {
-     "n": 6,
-     "mean": -3.24,
-     "sd": 0.01,
-     "max": -3.23,
-     "z": 125.5,
-     "p": 0.1429
-    }
-   },
-   "power": -2.201,
-   "verdict": "pass",
-   "notes": "claimed per-occurrence score -2.009; polyphony 0.0; 183 unread tokens left out; annealer on the real text from random keys reached -2.201"
-  },
+  "validation": {"date": "2026-12-26", "model": "de-1500s", "file": "validation.tsv", "tokens": 3139, "types": 72, "tokens_per_type": 43.6, "score": -2.017, "nulls": {"random keys": {"n": 200, "mean": -5.027, "sd": 0.386, "max": -4.16, "z": 7.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.22, "sd": 0.018, "max": -3.191, "z": 68.7, "p": 0.1429}}, "power": -2.329, "verdict": "pass", "notes": "claimed per-occurrence score -2.017; polyphony 0.0; 179 unread tokens left out; annealer on the real text from random keys reached -2.329"},
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The key was rebuilt from Eck's letter of 10 March 1532 in the same key and its contemporary clear copy, both in the same file, and extended in context; the names come from the nomenclator of Eck's key of 11 February 1532.",
   "key_evidence": "A parallel clear text: the contemporary clear copy (f.16r ff.) of Eck's 10 March 1532 letter in the same key, against which f.14r was aligned word by word (pair_14r.txt), and the nomenclator of Eck's key sheet of 11 February 1532 (targets/eck1532/key.tsv) for the names.",
-  "verification": [
-   "contemporary decipherment",
-   "statistical test"
-  ],
+  "verification": ["contemporary decipherment", "statistical test"],
   "credits": [
    {
     "who": "contemporary",
