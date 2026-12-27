@@ -1,0 +1,38 @@
+letter	groups	cipher_words	read	doubt	read_share	letters	key_agree	share
+1	201	207	207	0	1.000	947	937	0.989
+2	30	31	31	0	1.000	143	139	0.972
+3	38	40	40	0	1.000	158	156	0.987
+4	83	84	83	1	0.988	330	328	0.994
+5	316	333	333	0	1.000	1433	1426	0.995
+6	117	119	119	0	1.000	575	565	0.983
+7	43	43	43	0	1.000	199	199	1.000
+8	67	71	70	1	0.986	269	267	0.993
+9	56	56	55	1	0.982	248	243	0.980
+10	148	149	149	0	1.000	707	704	0.996
+11	65	64	63	1	0.984	290	287	0.990
+12	7	7	7	0	1.000	34	34	1.000
+all	1171	1204	1200	4	0.997	5333	5285	0.991
+groups by kind: {'key': 1024, 'abbrev': 17, 'join': 35, 'slip': 43, 'spelling': 4, 'code': 40, 'outside': 4, 'doubt': 4}
+figures: 5379
+doubtful or unread groups:
+  L1 0014R 25	24,17?(13),3,47	poix	-> p[a]ix (slip)
+  L1 0014R 25	15?(13)	o	-> [a] (slip)
+  L4 0060L 03	56,45	mr	-> M[lle] (doubt)
+  L5 0062L 20	195?(197)	{Roy d'Angleterre}	-> Roy d'Angleterre (code)
+  L5 0062L 25	42,89?(87),22,15,82,92,21,70,73,10,3,41	lepouuentail	-> lepouuentail (key)
+  L5 0062R 04	79,1[?],81,43,59	i?urs	-> i[o]urs (slip)
+  L6 0064L 16	59,17,81,35,50?(40),85,72,70,16,61,18,71,75	soubconnoyent	-> soubconnoyent (key)
+  L6 0064L 16	12,[?],58,60,80	a?ssi	-> a[u]ssi (slip)
+  L6 0064L 21	60,73,79,13,33?(38),92,20,60	stiaques	-> St Iaques (join)
+  L6 0064L 23	50,8[?],71,60,18,80,40	c?nseil	-> c[o]nseil (slip)
+  L6 0064L 24	86,47,74,43,13?(18),17,43,64,2,70,12,90,45,20,56,21,71,73	extraordinairement	-> extraordinairement (key)
+  L8 0089R 29	42,10?(16)	la	-> la (key)
+  L8 0090L 02	50?(80),20,44,65,88	cerda	-> Cerda (join)
+  L8 0090L 03	153	{Dennemarc[?]}	-> Dennemarc[?] (doubt)
+  L9 0127R 21	58?(18),73	st	-> [e]t (doubt)
+  L10 0129L M1	34,31?(3),18,70	bqen	-> b[i]en (slip)
+  L10 0131R 33	23?(22),16,43,73,18,20,60	portees	-> portees (key)
+  L10 0131R 35	37,11,4,73?(77)	fait	-> fait (key)
+  L11 0144R 24	143	{[?]}	-> [?] (doubt)
+  L11 0145L 02	58,15,92?(72)	sou	-> so[n] (slip)
+  L11 0145L 12	62?(82)	y	-> y (key)

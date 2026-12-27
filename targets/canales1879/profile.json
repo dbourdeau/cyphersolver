@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "canales1879",
- "title": "General Servando Canales to the War Ministry, Matamoros, April and June 1879: three telegrams in a letter cipher of two-figure groups",
+ "title": "General Servando Canales to the War Ministry, Matamoros, April and June 1879: three telegrams in a letter cipher of two-figure groups; with one of General Cuéllar, Tula, 15 May 1882, in the same key",
  "documents": [
   {
    "id": "9925-33",
@@ -98,6 +98,42 @@
     "image_quality": "good",
     "notes": "Transcribed from the scan in the review of issue #3534."
    }
+  },
+  {
+   "id": "11689 p. 107",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11689, PDF p. 107",
+   "date": "1882-05-15",
+   "year": 1882,
+   "country": "Mexico",
+   "route": "Tula, Tamaulipas -> Mexico City",
+   "places": {
+    "from": "Tula, Tamaulipas",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 11689 p. 109.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 106,
+    "distinct": 50,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1882.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11689.pdf#page=107",
+    "image_quality": "good",
+    "notes": "Copied once from the image by the contributor's agent. Not compared with the image in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -141,7 +177,7 @@
    "claude-opus-5-6"
   ],
   "first_date": "2026-12-24",
-  "last_date": "2026-12-24"
+  "last_date": "2026-12-27"
  },
  "solution": [
   {
@@ -171,9 +207,54 @@
    "what": "Review: 416 groups transcribed again from the scan; the same nine misfits; the 21 groups of the telegram of June, not used for the table, give five words without a correction.",
    "result": "worked"
   },
-  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 413 tokens, 62 types, es-modern order 4: reading -2.329 per letter; random keys -7.055 (z 10.7); key annealed onto shuffled ciphertext best -3.379 (mean -3.538, z 12.9); annealer on the real text -2.891. Verdict: pass.", "result": "worked"}
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 413 tokens, 62 types, es-modern order 4: reading -2.329 per letter; random keys -7.055 (z 10.7); key annealed onto shuffled ciphertext best -3.379 (mean -3.538, z 12.9); annealer on the real text -2.891. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "General Cuéllar's telegram of 15 May 1882 (issue #4428): the key of 1879, unchanged, gives 103 of 106 numbers; the other three are in empty cells.",
+   "result": "worked"
+  }
  ],
- "outcome": {"validation": {"date": "2026-12-24", "model": "es-modern", "file": "validation.tsv", "tokens": 413, "types": 62, "tokens_per_type": 6.66, "score": -2.329, "nulls": {"random keys": {"n": 200, "mean": -7.055, "sd": 0.443, "max": -5.732, "z": 10.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.538, "sd": 0.094, "max": -3.379, "z": 12.9, "p": 0.1429}}, "power": -2.891, "verdict": "pass", "notes": "claimed per-occurrence score -2.209; polyphony 0.015; 3 unread tokens left out; annealer on the real text from random keys reached -2.891"}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-12-24",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 413,
+   "types": 62,
+   "tokens_per_type": 6.66,
+   "score": -2.329,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.055,
+     "sd": 0.443,
+     "max": -5.732,
+     "z": 10.7,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.538,
+     "sd": 0.094,
+     "max": -3.379,
+     "z": 12.9,
+     "p": 0.1429
+    }
+   },
+   "power": -2.891,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.209; polyphony 0.015; 3 unread tokens left out; annealer on the real text from random keys reached -2.891"
+  },
   "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
@@ -182,7 +263,11 @@
    "transcription",
    "key recovered"
   ],
-  "verification": ["contemporary decipherment", "key confirms", "statistical test"],
+  "verification": [
+   "contemporary decipherment",
+   "key confirms",
+   "statistical test"
+  ],
   "provenance": "contributed",
   "credits": [
    {
@@ -190,10 +275,30 @@
     "role": "new cipher with solution",
     "note": "Issue #3534, with Claude Opus 5.6: key and readings; CC BY 4.0.",
     "date": "2026-12-24"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher",
+    "date": "2026-12-27",
+    "note": "One telegram of General Cuéllar, 15 May 1882, in the key of Canales, with its clear copy. With Claude Opus 5.6; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4428"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-27",
+    "note": "Copies of the telegrams. With Claude Opus 5.6; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4428"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copy of the telegram of 15 May 1882 (exp. 11689 p. 109).",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11689.pdf#page=109"
    }
   ],
   "key_file": "key.tsv",
-  "key_evidence": "The table reads the telegram of June, which was not used to build it.",
+  "key_evidence": "The table reads the telegram of June, which was not used to build it. It also gives 103 of 106 numbers of a telegram of 1882 with a clear copy.",
   "gaps": [
    {
     "item": "88 87 84 on p. 33",
@@ -268,12 +373,35 @@
      "date": "2026-12-24",
      "note": "Connected Spanish. The key alone gives 5 of 5 cipher words; there is no decipherment of the time."
     }
+   },
+   {
+    "doc": "11689 p. 107",
+    "label": "15 May 1882, Cuéllar: seventy-five horses for San Luis",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_1882.txt",
+    "decryption": "decryption_1882.txt",
+    "reading": "reading_1882.md",
+    "reading_section": "## 15 May 1882, Cuéllar: seventy-five horses for San Luis",
+    "translation": "translation_1882.md",
+    "summary": "General Altamirano wants seventy-five horses for San Luis; Cuéllar asks the minister to prevent it.",
+    "cipher_words": 20,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "18 of 20 cipher words straight from the key, 2 with a slip in the numbers from the clear copy.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4428 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "Read in Spanish: connected text, clear and cipher together. 18 of 20 cipher words straight from the key, 2 with a slip in the numbers from the clear copy. Not compared with the scan. No person has checked it."
+    }
    }
   ],
-  "fraction_read": 0.987,
+  "fraction_read": 0.99,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "75 of 76 enciphered words: 64 by the key alone, 11 settled by the decipherment of the time.",
+  "fraction_read_source": "95 of 96 cipher words: 75 of 76 in the first telegrams; in those of issue #4428 18 straight from the key, 2 with a slip from the clear copies and 0 not settled, of 20.",
   "notes": "No image in the repository; the scan is linked."
  }
 }

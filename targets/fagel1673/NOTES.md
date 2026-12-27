@@ -108,4 +108,4 @@ Photographs: Nationaal Archief, public domain. No image is copied here.
 - Text of 5 November 1671: the gloss of 296 - blocker: illegible; the registers have *Extra-ordinaris Envoyé*, a second gloss would confirm it.
 - Codes that rest on one gloss: 63, 92, 108, 123, 141, 152, 180, 296, 301, 323, 326, 327, 338, 351, 354, 372, 388, 421 - blocker: no-key-material; another glossed letter would confirm them. The archive's machine text of inv. 8558, 8563, 8564 and 8567 was searched for lines of numbers on 26 December 2026: no other page in this cipher, except second copies. The leaves were not looked at one by one.
 
-The other glossed cipher in inv. 8564 named on 24 December (scans 191, 670-671 and 686-688) is not in this cipher. These are letters of Amerongen to the Prince of Orange in the letter rule of `crommon1672`; see `targets/crommon1672/addition_2026-12-26/`.
+The other glossed cipher in inv. 8564 named on 24 December (scans 191, 670-671 and 686-688) is not in this cipher. These are letters of Amerongen to the Prince of Orange in the letter rule of `crommon1672`; see `targets/amerongen1672`.

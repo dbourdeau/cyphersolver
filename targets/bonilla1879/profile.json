@@ -1,0 +1,232 @@
+{
+ "schema_version": 1,
+ "target": "bonilla1879",
+ "title": "Governor Bonilla, Puebla, to the Minister of War, 11 June and 15 November 1879, in a three-row number table",
+ "documents": [
+  {
+   "id": "11850 p. 90",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11850, PDF p. 90",
+   "date": "1879-06-11",
+   "year": 1879,
+   "country": "Mexico",
+   "route": "Puebla -> Mexico City",
+   "places": {
+    "from": "Puebla",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "source": "Clear copy of the time, 11850 p. 90, on the page.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 19,
+    "distinct": 15,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11850.pdf#page=90",
+    "image_quality": "good",
+    "notes": "Copied once from the image by the contributor's agent. Not compared with the image in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "11850 p. 169",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11850, PDF p. 169",
+   "date": "1879-11-15",
+   "year": 1879,
+   "country": "Mexico",
+   "route": "Puebla -> Mexico City",
+   "places": {
+    "from": "Puebla",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 11850 p. 171.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 80,
+    "distinct": 38,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11850.pdf#page=169",
+    "image_quality": "good",
+    "notes": "Copied once from the image by the contributor's agent. Not compared with the image in the review. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-digit numbers for letters. The tens figure picks one of three rows (a to j, l to r, s to z), the units figure the letter in the row; three numbers for each letter.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 44,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The War Ministry's clear texts are in the same file. Whether the telegrams are printed was not searched.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "tox5tox5 directed the work; Claude Opus 5.6 found the telegrams, copied and read them. No person has checked the images or the texts.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "key from source",
+   "what": "Contributor: the telegrams set against the clear copies of the time in the same files; one table of three rows for each key.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "Repeated in the review by script: 20 of 21 numbers right in the second telegram with the key of the first. 13 of 17 cipher words straight from the key. Compared with 671 key files of the repository, none fits. No page compared with the scan.",
+   "result": "worked"
+  },
+  {"date": "2026-12-27", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 99 tokens, 44 types, es-modern order 4: reading -2.695 per letter; random keys -6.838 (z 7.4); key annealed onto shuffled ciphertext best -2.577 (mean -2.674, z -0.3); annealer on the real text -2.612. Verdict: underdetermined.", "result": "partial"}
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Clear texts of the time in the same file.",
+  "key_file": "key.tsv",
+  "key_evidence": "The key of the telegram of June gives 20 of the 21 numbers it covers in that of November; 96 of 99 numbers agree with the clear texts.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": ["contemporary decipherment"],
+  "validation": {"date": "2026-12-27", "model": "es-modern", "file": "validation.tsv", "tokens": 99, "types": 44, "tokens_per_type": 2.25, "score": -2.695, "nulls": {"random keys": {"n": 200, "mean": -6.838, "sd": 0.56, "max": -5.31, "z": 7.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.674, "sd": 0.064, "max": -2.577, "z": -0.3, "p": 0.7143}}, "power": -2.612, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.695; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.612"},
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 17 of 17 cipher words; 13 straight from the key, 4 with a slip from the clear copies, 0 not settled.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tox5tox5",
+    "role": "new cipher",
+    "date": "2026-12-27",
+    "note": "The two telegrams, the key and the readings. With Claude Opus 5.6; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4425"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-27",
+    "note": "Copies of the telegrams. With Claude Opus 5.6; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4425"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear texts of both telegrams (exp. 11850 pp. 90, 171).",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11850.pdf#page=171"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "11850 p. 90",
+    "label": "11 June 1879: the fugitives of Morelos",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 11 June 1879: the fugitives of Morelos",
+    "translation": "translation.md",
+    "summary": "Three political chiefs are warned of the flight of men wanted in Morelos.",
+    "cipher_words": 5,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "5 of 5 cipher words straight from the key.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4425 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "Read in Spanish: connected text, clear and cipher together. 5 of 5 cipher words straight from the key. Not compared with the scan. No person has checked it."
+    }
+   },
+   {
+    "doc": "11850 p. 169",
+    "label": "15 November 1879: the State troops go back to Huejotzingo",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 15 November 1879: the State troops go back to Huejotzingo",
+    "translation": "translation.md",
+    "summary": "The State troops return to Huejotzingo and fifty horses are posted at Texmelucan.",
+    "cipher_words": 12,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "8 of 12 cipher words straight from the key, 4 with a slip in the numbers from the clear copy.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4425 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "Read in Spanish: connected text, clear and cipher together. 8 of 12 cipher words straight from the key, 4 with a slip in the numbers from the clear copy. Not compared with the scan. No person has checked it."
+    }
+   }
+  ],
+  "notes": "No first reading is claimed: the telegrams were deciphered at the time."
+ }
+}

@@ -1,6 +1,6 @@
-# canales1879: General Servando Canales to the War Ministry, Matamoros, April and June 1879
+# canales1879: General Servando Canales to the War Ministry, Matamoros, April and June 1879, and General Cuéllar, Tula, May 1882
 
-Status: read. Three telegrams with 76 enciphered words. The key gives 64 of them without a correction; the decipherments of the time on pp. 5 and 35-36 settle eleven more, and one word (88 87 84) is open. The telegram of 13 June has no decipherment in the file: all 5 of its enciphered words come out of the key.
+Status: read. Three telegrams of Canales with 76 enciphered words, and one of General R. Cuéllar of 15 May 1882 in the same key (below). For the three: The key gives 64 of them without a correction; the decipherments of the time on pp. 5 and 35-36 settle eleven more, and one word (88 87 84) is open. The telegram of 13 June has no decipherment in the file: all 5 of its enciphered words come out of the key.
 Method: key recovered based on adjacent plaintext.
 Catalogue: none (found in the file of `targets/mierteran1879`).
 
@@ -13,6 +13,18 @@ Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Operacio
 | 5 April 1879, received 12 April | 33-34 | Secretary of War | 220 | 40 | 33 | pp. 35-36 |
 | 9 April 1879, received 19 April | 2-4 | General Manuel González | 175 | 31 | 26 | p. 5 |
 | 13 June 1879 | 56 | Secretary of War | 21 | 5 | 5 | none |
+
+## General Cuéllar, 15 May 1882, in the same key
+
+Added on 27 December 2026 from issue #4428 (tox5tox5, with Claude Opus 5.6, CC BY 4.0). [Reading](reading_1882.md) · [English](translation_1882.md) · [numbers](transcription_1882.txt) · [word by word](words_1882.tsv) · [check](decode_1882.py)
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [11689 p. 107](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11689.pdf#page=107) | Gen. R. Cuéllar | Tula, Tamaulipas, 1882-05-15 | 11689 p. 109 | 106 | 20 | 18 | 2 | 0 |
+
+General Altamirano has ordered seventy-five horses to San Luis, and Cuéllar asks the minister to prevent it. The key, made from the telegrams of 1879, was not changed. It gives 103 of the 106 numbers. The other three stand in empty cells of the table: 26 for *s* in *dispuesto*, and 85 and 93 for *a* and *q* in *aqui*. The contributor takes 26 as a new value for *s*. In the table *s* already has 25, 45 and 55, so it may as well be a slip for 25, and key.tsv is left as it was. The ministry's clear copy gives both words.
+
+So the key was in use three years later, by another general. The page and its copy were not compared with the scans in the review.
 
 ## What they say
 
@@ -64,5 +76,7 @@ The two April telegrams were deciphered at the War Ministry. None found for that
 - [x] retry: every group read again on the scan
 
 ## Credit
+
+The telegram of 15 May 1882: tox5tox5, with Claude Opus 5.6 (issue #4428, CC BY 4.0). The rest:
 
 Pablo Martínez Bernal, with Claude Opus 5.6: key and readings, issue #3534, CC BY 4.0. Transcription and translation: the review (AI agent). No person has compared the groups with the scan.

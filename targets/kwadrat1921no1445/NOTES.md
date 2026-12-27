@@ -13,7 +13,9 @@ Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, I.301.8.664, part 
 
 In a group abcdef the two pairs are (b-a)(c-f) and (d-a)(e-f), each figure modulo 10; 313734 gives 89 49, од. This is the Polish bureau's rule (I.301.8.664/3 p. 53). `key.tsv` is the table of `targets/kwadrat1921` with nothing added. `python decode.py` writes the output.
 
-Eleven pairs have no value: 80 and 11 twice, 05, 07, 62, 70, 75, 92 and 95 once. By the contributor, the bureau's pencil on 664/3 p. 140 (radio 607) has 80 = е (015811) and 62 = ч (287886), once each. These glosses were not checked in the review and are not in the key.
+Eleven pairs have no value: 80 and 11 twice, 05, 07, 62, 70, 75, 92 and 95 once. 
+
+`gloss_607_600.txt` has the bureau's pencil letters on 664/3 p. 140 (radio 607, part 4) and 664/4 pp. 9 to 13, 501 groups, copied by the contributor (issue #3973, 27 December 2026, CC BY 4.0) in the form of `targets/kwadrat1921/gloss.txt`. Counted again by the review: where `key.tsv` has a value, the pencil agrees 846 times of about 870. For pairs without a value the file gives 97 = к (14 times), 34 = the figure 6 (9 of 10), 13 = н (5 of 6), 62 = the figure 4 (2 of 3), 50 = the figure 5 (2 of 3). 80 is е once and а once, so it stays open. 62 = ч, given here before, was a misreading. Of the eleven open pairs of this wire only 62 gets a likely value, and 95 = а stands once. 05, 07, 11, 70, 75 and 92 have none. The glosses were not compared with the scans, and `key.tsv` is unchanged.
 
 ## Test
 
@@ -27,10 +29,9 @@ So the table fits. The text is short, and this is not a reading.
 ## What can be recognised
 
 - выезжа[92]т, "leaves", if 92 is е.
-- се ло, село, "village", if 80 is е as on p. 140.
 - сн оя яб ря has the letters of ноября, "of November", with one я too many.
 
-The rest does not make sentences. пр[62][70]зд looks like приезд or проезд, but 62 = ч from p. 140 does not fit that.
+The rest does not make sentences. пр[62][70]зд looks like приезд or проезд, but 62 is probably the figure 4. село ("village"), named here before, rested on 80 = е, which is doubtful.
 
 ## Transcription doubts
 
@@ -45,17 +46,17 @@ None found: the catalogue entry had no match to a table. The contributor searche
 
 ## Remaining gaps
 
-- Eleven pairs with no value, and the words around them - blocker: workable; the bureau's glosses on 664/3 p. 140 are not yet in `targets/kwadrat1921/gloss.txt`.
+- Eleven pairs with no value, and the words around them - blocker: workable; more glosses of the bureau may stand on other Kwadrat sheets. Those of 664/3 p. 140 and 664/4 pp. 9 to 13 (`gloss_607_600.txt`) do not settle them.
 - The missing beginning - blocker: needs-physical-access; another copy of the wire.
 
 ## Escalation
 
-- [ ] siblings - radio 600 part 3 (664/4 p. 8, tok nr 1450/ch) and relay 1496 (664/3 p. 110) are of the same traffic; not compared.
+- [x] siblings - compared by the contributor, 27 December 2026. Radio 600 (664/4 p. 8, tok nr 1450/ch) goes to 5 SS and is another message of the same morning. Relay 1496 (664/3 p. 110) is part 2 of a message from RAK to 6 NG; this table does not read it.
 - [x] clear-pages - no writing between the lines on this sheet (catalogue entry).
 - [x] known-keys - the Kwadrat table fits.
 - [ ] print - not searched.
-- [ ] key-rebuild - the glosses of p. 140 could give more values.
-- [ ] retry - after new values.
+- [x] key-rebuild - the glosses of p. 140 and of 664/4 pp. 9 to 13 copied; new values for other pairs, only 62 for this wire.
+- [x] retry - with 62 = 4 no further word can be recognised.
 
 ## Credit
 

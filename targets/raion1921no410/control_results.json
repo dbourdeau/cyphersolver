@@ -1,0 +1,76 @@
+{
+  "catalogue_id": 12111,
+  "dispatch": "RAION 410 (28 April 1921, Pyotr Voikov nr. 1465 / 1963/s)",
+  "width": 14,
+  "letters": 93,
+  "key_0based_b2c": [
+    7,
+    5,
+    8,
+    6,
+    0,
+    10,
+    13,
+    1,
+    12,
+    9,
+    4,
+    2,
+    3,
+    11
+  ],
+  "raw_blind": {
+    "observed": -3.02583,
+    "ctrl_1a_5000_random_keys": {
+      "mean": -4.9701,
+      "sd": 0.2665,
+      "max": -4.0935,
+      "ge": 0,
+      "draws": 5000,
+      "z": 7.3
+    },
+    "ctrl_1b_5000_shuffled_ct": {
+      "mean": -4.9838,
+      "sd": 0.2535,
+      "max": -4.1301,
+      "ge": 0,
+      "draws": 5000,
+      "z": 7.72
+    },
+    "ctrl_2_20_sa_refits": {
+      "mean": -3.3583,
+      "sd": 0.0719,
+      "max": -3.2261,
+      "ge": 0,
+      "draws": 20,
+      "z": 4.62
+    }
+  },
+  "scan_verified": {
+    "observed": -2.40589,
+    "ctrl_1a_5000_random_keys": {
+      "mean": -5.0986,
+      "sd": 0.27,
+      "max": -4.192,
+      "ge": 0,
+      "draws": 5000,
+      "z": 9.97
+    },
+    "ctrl_1b_5000_shuffled_ct": {
+      "mean": -5.1253,
+      "sd": 0.2548,
+      "max": -4.103,
+      "ge": 0,
+      "draws": 5000,
+      "z": 10.67
+    },
+    "ctrl_2_20_sa_refits": {
+      "mean": -3.4609,
+      "sd": 0.0685,
+      "max": -3.3681,
+      "ge": 0,
+      "draws": 20,
+      "z": 15.41
+    }
+  }
+}

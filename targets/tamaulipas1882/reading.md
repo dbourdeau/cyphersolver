@@ -1,0 +1,39 @@
+# Reading
+
+Cipher words in bold, by tox5tox5 (issue #4428), in the spelling of the cipher; the rest is in clear on the sheets. ° = the numbers have a slip in this word and the clear copy of the time gives it. [ ] = not settled or supplied: the numbers do not give it.
+
+## 15 January 1882, Flores: the company at Tamazunchale
+
+Será cumplida órden [so]bre **relevo° se° da a to batallon°**. Suplico se sirva U ordenar lo que deba hacerse con **la compañia que esta en tamazunchale**. No hay novedad.
+
+*to batallon* is so in the cipher and, by the contributor, in the clear copy. An ordinal has probably lost its beginning, as in *4to*.
+
+## About 19 January 1882, draft of the answer: it stays until the 31st is in Tampico
+
+La compañia que esta en tamazunchale [marked as cipher in the issue, numbers not posted] debe permanecer **alli hasta** que todo **el** 31 **este en tampico**. Entonces **se relevara**.
+
+The first six words, *La compañia que esta en tamazunchale*, are marked as cipher in the issue, but their numbers are not listed. They are not counted. 31 is the number of the battalion, in clear.
+
+## 14 October 1882, Cuéllar: rebels at El Mesquite
+
+**Mayor regino ramon desde camargo me dice hoy**: "**Antenoche los pronunciados en el mesquite distante doce leguas**. **Mando hoy mismo exploradores sobre ese rumbo**." Disponga y ordene lo que guste. Ya ordeno salga **el mayor° regino° con [fuerza] rurales en persecu[cion] aquello[s]** [sent again:] **[pe]rsecu[cion] aquellos**.
+
+The end was sent twice. In both, *persecu* is followed by 82 (*c*) and 46, which occurs nowhere else; the clear copy has *persecucion de aquellos*. For *fuerza* the numbers give *?uer?a*: 99 and 17 occur only here, and the copy has *con sus Rurales*, so the word is not settled. The copy also has *hoy mas exploradores* and *sobre el rumbo* where the cipher gives *hoy mismo exploradores* and *sobre ese rumbo*.
+
+## 18 December 1882, Cuéllar: does the company at Laredo march too?
+
+**Compañia de infanteria cuarto° batallon** que **guarnece° esta° plaza marcha tambien°**?
+
+## 26 August 1884, Gómez: rioters at the ranch of Calabacillas
+
+**El° coronel° robles° desde° c victoria me** participa que **ayer salio para el° rancho de° calabacillas° el capitan morlet con** fuerza del 3º Auxiliares **para reducir° al orden° a unos revoltosos°**. **Ya ordene° me comunique° lo que ocurra**. Y lo participo á V para su superior conocimiento.
+
+## 26 August 1884, Gómez, second telegram: servants of the ranch
+
+**El coronel justo robles como rectificacion° a su** telegrama relativo **me dice que la gente° sublevada del rancho de calabacillas son sirvientes del** mismo punto. Lo participo á V para su superior conocimiento.
+
+## 14 December 1886, Gómez: disorders over elections at Presas
+
+Ayer mandé destacamento á Presas **quedando muy reducido el servicio de esta plaza**. Avisado por mí á tiempo **al señor gobernador** de este **estado de los desordenes** que **se estaban cometiendo en aquella** municipalidad **por causa de elecciones dijo** que **ya habia tomado medidas** para **evitarlos** y que **no se nesecitava fuerza federal** que el **gobierno** la **pediria°** conforme **a la ley cuando° fuera** necesario.
+
+The cipher spells *nesecitava*.

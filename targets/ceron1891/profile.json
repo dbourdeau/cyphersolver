@@ -90,7 +90,7 @@
    "Claude (Anthropic), run by Tarruck Wheeler; exact model not recorded"
   ],
   "first_date": "unknown",
-  "last_date": "2026-12-25"
+  "last_date": "2026-12-27"
  },
  "solution": [
   {
@@ -119,6 +119,15 @@
    ],
    "what": "Maintainers' review: numbers compared with the scan; page 1 of the other telegram and its translation read, the table agrees.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "By the contributor (issue #3725): all pages of DLI.17.3297.1 against the translation, 272 of 278 numbers agree; 18 = m. The order of the alphabet gives 15, 55, 95 = ñ. The review saw 18 = m on page 2 and repeated the test of the order on garcia1900 (nine of nine values).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -143,20 +152,15 @@
   "provenance": "contributed",
   "key_file": "key.tsv",
   "first_break": true,
-  "fraction_read": 0.5,
+  "fraction_read": 0.75,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "2 of 4 cipher words; the code word 1831 and campa{ñ}a are holes",
+  "fraction_read_source": "3 of 4 cipher words; the code word 1831 is a hole",
   "gaps": [
    {
     "item": "code word 1831",
     "blocker": "no-key-material",
     "detail": "The word list sent to Cerón is not in the copybook."
-   },
-   {
-    "item": "55 = ñ in campaña",
-    "blocker": "no-key-material",
-    "detail": "Not in the translated telegram."
    }
   ],
   "credits": [
@@ -191,9 +195,9 @@
     "translation": "translation.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.5,
+    "read_share": 0.75,
     "cipher_words": 4,
-    "holes": 2,
+    "holes": 1,
     "summary": "The lieutenant colonel of the 6th Regiment will not [verb] for the campaign.",
     "reading_review": {
      "grade": "B",

@@ -1,0 +1,190 @@
+{
+ "schema_version": 1,
+ "target": "raion1921no410",
+ "title": "RAION radiogram no. 410, Pyotr Voikov (Moscow) to Boris Stomonyakov (Berlin), 28 April 1921 (catalogue 12111)",
+ "documents": [
+  {
+   "id": "12111",
+   "country": "Soviet Russia",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Heading and signature in clear; no decipherment on the sheet."
+   },
+   "read": "read in part",
+   "date": "1921-04-28",
+   "year": 1921,
+   "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 4, PDF p. 33 (f. 452, lower)",
+   "route": "Pyotr Voikov (Moscow) -> Boris Stomonyakov (Berlin)",
+   "places": {
+    "from": "Moscow",
+    "to": "Berlin"
+   },
+   "pages": 1,
+   "length": {
+    "tokens": 93,
+    "distinct": 18,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_sheet.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200704084659id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_4.pdf#page=33",
+    "image_quality": "good",
+    "notes": "The review of PR #4409 compared the 19 groups with the scan."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "RAION cipher of 1921: Russian in Latin letters under one columnar transposition of 14 columns.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "key_order": "not applicable",
+  "word_division": "none",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Catalogue entry, repository, issues and pull requests."
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Not stated by the contributor (João Costa, joaocpst-code) beyond the use of Antigravity (Gemini Neon).",
+  "models": [
+   "Antigravity (Gemini Neon)"
+  ],
+  "tools": [
+   "replay.py",
+   "control.py"
+  ],
+  "sessions": "unknown",
+  "first_date": "unknown",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "The 19 groups transcribed from the scan of p. 33.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "solver",
+   "what": "Widths 5 to 20 searched; 14 columns give running Russian.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "what": "5,000 random orders, 5,000 shuffled texts and 20 searches on shuffled text, on the first transcription and on the corrected one: none reaches the score of the solution (control_results.json).",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "Review: the sheet has teine and alote; the letters c of the corrected version come from the sense.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "first_break": true,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Order of the 14 columns found from the ciphertext with a four-letter model of Russian.",
+  "key_file": "key_w14.txt",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "provenance": "contributed",
+  "fraction_read": 0.75,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "Counted by the review of PR #4409 from decryption_sheet.txt: 9 of 12 words stand whole.",
+  "gaps": [
+   {
+    "item": "3 of 12 words with one wrong letter (porutschenie, marta, polutschenie)",
+    "blocker": "illegible",
+    "detail": "The wrong letters stand plainly on the only copy."
+   }
+  ],
+  "verification": [
+   "matched control"
+  ],
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "date": "2026-12-14",
+    "note": "only the language model of targets/swet1921"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "catalogue entry 12111"
+   },
+   {
+    "who": "joaocpst-code",
+    "role": "solution",
+    "date": "2026-12-27",
+    "source": "https://doi.org/10.5281/zenodo.25677320",
+    "note": "transcription, column order, reading, translation and controls, with Antigravity (Gemini Neon)"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "12111",
+    "label": "Voikov to Stomonyakov, RAION radiogram 410 (28 April 1921)",
+    "state": "read in part",
+    "transcription": "transcription_sheet.txt",
+    "decryption": "decryption_sheet.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "Russian",
+    "cipher_words": 12,
+    "holes": 3,
+    "read_share": 0.75,
+    "summary": "Our instruction of 5 March, no. 856, is cancelled. Confirm receipt.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4409 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "Two short connected Russian sentences; the sense is certain. 9 of 12 words whole on the letters of the sheet, the others with one wrong letter."
+    }
+   }
+  ]
+ }
+}

@@ -304,6 +304,14 @@ Left to the author, as asked on the PR: regenerate `rows_R849*.tsv`, `decode_sca
 and `key.tsv` with the closed rho under its own label (m, grade B), one label for Gamma (value e/a), Brice's reading restored
 at the six places and the 18 undecided places marked doubtful.
 
+## Agreement of Andrew Sabo's whole reading with the key (issue #4201, 27 Dec 2026)
+
+The contributor's script (standard-library Python, in the issue; code MIT, tables CC BY 4.0) was run here and gives the figures of the post. The signs come from the transcribed rows, not from the scan.
+
+- Letters of the contributor's reading that have a value of the table: R8492 187 of 189, R8495 196 of 205, R8490 (four words) 23 of 24.
+- R8495 with only the values known from the other letters: 184 of 205 (0.898); the best of 2,000 shuffled tables 0.346. For the words not in Dudout's reading: 130 of 149 (0.872) against 0.336.
+- The table allows two or more letters for twelve signs, and the words were chosen with the table in view. So the figures show that the key carries over from the other letters. They do not show that each word is right.
+
 ## Proposals of 26 Dec 2026 (Andrew Sabo, with Claude, issue #4201), not counted
 
 From the transcribed rows only; nobody opened the images for this. We checked each against the rows and `prabal_addendum/key.tsv`.

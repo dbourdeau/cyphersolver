@@ -57,7 +57,11 @@ NEW_PLACES = {
     'Nogales': [31.308, -110.942],  # tamez1920 (Nogales, Sonora)
     'Marion, Wisconsin': [44.671, -88.889],  # laubenstein1908
     'Appleton, Wisconsin': [44.262, -88.415],  # laubenstein1908
+    'Morelia': [19.703, -101.192],  # morelia1878
+    'Tampico': [22.255, -97.868],  # tamaulipas1882
+    'Laredo': [27.476, -99.516],  # tamaulipas1882 (Nuevo Laredo side)
     'Túxpam': [20.956, -97.406],  # aguilar1915b (Tuxpan, Veracruz)
+    'Tepic': [21.504, -104.895],  # escudero1878, marquez1879
     'Orizaba, Veracruz': [18.85, -97.1],  # leon1922
     'Tarragona': [41.119, 1.245],  # gobernacion1873dec10
     'Torgau': [51.56, 13.006],  # saxonyoran1561

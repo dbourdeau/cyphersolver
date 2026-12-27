@@ -1,4 +1,4 @@
-"""Apply key.tsv to the three transcriptions, count what is read, and check the files against each other. Standard library only.
+"""Apply key.tsv to the seven transcriptions, count what is read, and check the files against each other. Standard library only.
 
     python decode.py            writes decryption_<date>.txt (the unedited output of the key) and validation.tsv
     python decode.py --check    makes them again and compares, compares reading_<date>.md word by word, prints the counts
@@ -10,13 +10,13 @@ import re
 import sys
 
 H = pathlib.Path(__file__).resolve().parent
-DATES = ('1878-03-15', '1878-03-22', '1878-03-23')
+DATES = ('1878-02-05', '1878-02-10', '1878-02-17', '1878-02-22', '1878-03-15', '1878-03-22', '1878-03-23')
 KEY = dict(l.split('\t')[:2] for l in (H / 'key.tsv').read_text(encoding='utf-8').splitlines()[1:] if l)
 CUT = re.compile(r'(\[?[A-Za-z]\]?)?(\*{2,}|\.{4,})[a-z]*')          # O******, ......., J.......dk, [E]........ch
 
 
 def apply(s):
-    """The key letter by letter. A sign without a value (capital J, 22 March) stays as printed."""
+    """The key letter by letter. A sign without a value (capital J) stays as printed."""
     return ''.join((KEY.get(c.lower(), c.lower()).upper() if c.isupper() else KEY.get(c, c)) for c in s)
 
 
@@ -35,10 +35,10 @@ def words(lines):
 
 def build():
     t, files = texts('transcription', 'txt'), {}
-    pairs = '# model: de-modern\n# source: transcription_<date>.txt and key.tsv, whole words only (decode.py)\n'
+    pairs = '# model: de-modern\n# source: transcription_<date>.txt and key.tsv, whole words only, capital J left out (decode.py)\n'
     for k, v in t.items():
         files[f'decryption_{k}.txt'] = '# Output of key.tsv, not corrected.\n\n' + '\n'.join(apply(l) for l in v) + '\n'
-        pairs += f'# {k}\n' + ''.join(f'{c}\t{KEY[c]}\n' for w in words(v) for c in w.lower())
+        pairs += f'# {k}\n' + ''.join(f'{c}\t{KEY[c]}\n' for w in words(v) for c in w.lower() if c in KEY)
     files['validation.tsv'] = pairs
     return t, files
 
