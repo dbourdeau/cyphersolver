@@ -7,7 +7,7 @@ for h,al in [('Hs42517',1),('Hs34396',1),('Hs7152',1),('Hs27932-1',0),('Hs27932-
     for n in p:
         f=f'{d}/{n:04d}.jpg'
         if os.path.exists(f): continue
-        time.sleep(2); r=subprocess.run(['curl','-s','-L','-m','60','-A','ClaudeBot/1.0','-o',f,'-w','%{http_code}',f'https://dlib.gnm.de/item/{h}/{n}/jpg/800'],capture_output=True,text=True)
+        time.sleep(2); r=subprocess.run(['curl','-s','-L','-m','60','-A','manuscript-research-script/1.0','-o',f,'-w','%{http_code}',f'https://dlib.gnm.de/item/{h}/{n}/jpg/800'],capture_output=True,text=True)
         if r.stdout in ('403','429'): print('BLOCKED'); sys.exit()
         if r.stdout!='200': print('fail',h,n,r.stdout); os.path.exists(f) and os.remove(f)
     print(h,len(p),flush=True)

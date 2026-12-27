@@ -5,7 +5,7 @@ S={}
 for q in Q:
     u='https://archive.org/advancedsearch.php?'+urllib.parse.urlencode({'q':q+' AND mediatype:texts AND date:[1750-01-01 TO 1930-12-31]','rows':80,'output':'json','sort[]':'downloads desc'})+'&fl[]=identifier&fl[]=title&fl[]=year&fl[]=volume&fl[]=imagecount'
     for t in range(4):
-        try: d=json.load(urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'ClaudeBot/1.0'}),timeout=60))['response']; break
+        try: d=json.load(urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'manuscript-research-script/1.0'}),timeout=60))['response']; break
         except Exception as e: print('err',e); time.sleep(15); d={'docs':[],'numFound':-1}
     n=0
     for x in d['docs']:

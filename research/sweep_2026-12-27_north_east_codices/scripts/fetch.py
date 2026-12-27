@@ -9,7 +9,7 @@ for l in open(sys.argv[1],encoding='utf-8'):
     w=gap-(time.time()-last)
     if w>0: time.sleep(w)
     last=time.time()
-    r=subprocess.run(['curl','-sL','-m','90','-A','ClaudeBot/1.0','-o',f+'.part','-w','%{http_code}',u.replace(' ','%20')],capture_output=True,text=True).stdout
+    r=subprocess.run(['curl','-sL','-m','90','-A','manuscript-research-script/1.0','-o',f+'.part','-w','%{http_code}',u.replace(' ','%20')],capture_output=True,text=True).stdout
     if r in('403','429','405'): print('BLOCKED',r,u,flush=True); break
     if r!='200' or not os.path.exists(f+'.part'): print('fail',r,u,flush=True); continue
     os.replace(f+'.part',f)

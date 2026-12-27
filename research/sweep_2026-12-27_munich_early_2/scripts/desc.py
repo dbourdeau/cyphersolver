@@ -2,7 +2,7 @@ import json,subprocess,sys,urllib.parse,re,html,time,os
 sys.stdout.reconfigure(encoding='utf-8')
 sh,rx=sys.argv[1:3]
 def api(u):
-    time.sleep(1.5); return subprocess.run(['curl','-s','-L','-m','90','-A','ClaudeBot/1.0',u],capture_output=True).stdout.decode('utf-8','replace')
+    time.sleep(1.5); return subprocess.run(['curl','-s','-L','-m','90','-A','manuscript-research-script/1.0',u],capture_output=True).stdout.decode('utf-8','replace')
 d=json.loads(api('https://handschriftenportal.de/api/hspobjects/search?q=%s&rows=6&start=0'%urllib.parse.quote('"'+sh+'"')))
 for p in d['payload']:
     if p['hspObject'].get('idno-display')!=sh: continue

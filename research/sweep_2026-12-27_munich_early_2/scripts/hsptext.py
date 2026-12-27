@@ -3,7 +3,7 @@ import json,subprocess,sys,urllib.parse,re,html,time,os
 out=open(sys.argv[1],'a',encoding='utf-8'); os.makedirs('tei',exist_ok=True)
 fq=urllib.parse.quote(json.dumps({"orig-date-to-facet":{"from":400,"to":1120,"missing":False}},separators=(',',':')))
 def api(u):
-    time.sleep(2); r=subprocess.run(['curl','-s','-L','-m','90','-A','ClaudeBot/1.0','-w','\n%{http_code}',u],capture_output=True).stdout.decode('utf-8','replace'); b,c=r.rsplit('\n',1)
+    time.sleep(2); r=subprocess.run(['curl','-s','-L','-m','90','-A','manuscript-research-script/1.0','-w','\n%{http_code}',u],capture_output=True).stdout.decode('utf-8','replace'); b,c=r.rsplit('\n',1)
     if c in('403','429'): out.write('STOP '+c+'\n'); out.close(); sys.exit()
     return b
 for q in sys.argv[2:]:

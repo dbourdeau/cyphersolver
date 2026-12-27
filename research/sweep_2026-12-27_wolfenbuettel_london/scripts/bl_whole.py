@@ -5,7 +5,7 @@ b='BL_'+re.sub(r'\W+','_',r['reference']); m=f'blman/{b}.json'; last=[0]
 def get(u,o):
     if os.path.exists(o) and os.path.getsize(o)>500: return
     time.sleep(max(0,3-(time.time()-last[0]))); last[0]=time.time()
-    c=subprocess.run(['curl','-s','-L','-m','90','-A','ClaudeBot/1.0','-w','%{http_code}','-o',o,u],capture_output=True,text=True).stdout[-3:]
+    c=subprocess.run(['curl','-s','-L','-m','90','-A','manuscript-research-script/1.0','-w','%{http_code}','-o',o,u],capture_output=True,text=True).stdout[-3:]
     if c in('403','429'): print('STOP',c,u); sys.exit()
 get(r['man'][0],m); I=json.load(open(m,encoding='utf8'))['items']; os.makedirs('whole/'+b,exist_ok=True)
 for i,c in enumerate(I):

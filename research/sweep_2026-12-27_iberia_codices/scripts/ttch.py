@@ -1,6 +1,6 @@
 # ttch.py outdir maxfiles tsv... : every image of each small Digitarq record in the list (one request at a time)
 import json,time,urllib.request,urllib.error,sys,os
-out,mx=sys.argv[1],int(sys.argv[2]); H={'User-Agent':'ClaudeBot/1.0'}; A='https://digitarq.arquivos.pt/api/rdigital/'
+out,mx=sys.argv[1],int(sys.argv[2]); H={'User-Agent':'manuscript-research-script/1.0'}; A='https://digitarq.arquivos.pt/api/rdigital/'
 def get(u): time.sleep(2.1); return urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=90).read()
 R={}
 for t in sys.argv[3:]:

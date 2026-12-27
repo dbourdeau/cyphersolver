@@ -1,7 +1,7 @@
 # rget.py outdir first last shelf... : first/last N images of each Escorial codex, 700 px wide, one request at a time
 import urllib.request,json,time,sys,os
 out,F,L=sys.argv[1],int(sys.argv[2]),int(sys.argv[3])
-H={'User-Agent':'ClaudeBot/1.0'}
+H={'User-Agent':'manuscript-research-script/1.0'}
 def get(u,t=90):
     time.sleep(1.6); return urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=t).read()
 for s in sys.argv[4:]:

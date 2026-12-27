@@ -3,7 +3,7 @@ sys.stdout.reconfigure(encoding='utf8')
 END=sys.argv[1]
 def get(u,o,t=40):
     for k in range(3):
-        r=subprocess.run(['curl','-s','-L','-m',str(t),'-A','ClaudeBot/1.0','-w','%{http_code}','-o',o,u],capture_output=True,text=True).stdout
+        r=subprocess.run(['curl','-s','-L','-m',str(t),'-A','manuscript-research-script/1.0','-w','%{http_code}','-o',o,u],capture_output=True,text=True).stdout
         time.sleep(1.1)
         if r in('403','429'): print('BLOCKED',r,u); sys.exit()
         if r=='200' and os.path.getsize(o)>3000: return True

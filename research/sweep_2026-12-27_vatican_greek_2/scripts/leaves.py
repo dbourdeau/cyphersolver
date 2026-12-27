@@ -3,7 +3,7 @@ item = Shelfmark:label,label | Shelfmark:#i-j (canvas numbers from 1) | Shelfmar
 Cache (man/, pg/) sits in the current directory, which must be a scratch folder. One request every 10 s (Crawl-delay in robots.txt); stops at 403/429."""
 import json,sys,subprocess,os,re,time
 from PIL import Image,ImageDraw
-UA='ClaudeBot/1.0'
+UA='manuscript-research-script/1.0'
 os.makedirs('man',exist_ok=True); os.makedirs('pg',exist_ok=True); last=[0]
 def get(u,f):
     for k in range(2):

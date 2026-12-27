@@ -2,7 +2,7 @@
 import urllib.request,sys,re,time,io,math,site
 sys.path.append(site.getusersitepackages())
 from PIL import Image
-H={'User-Agent':'ClaudeBot/1.0'}
+H={'User-Agent':'manuscript-research-script/1.0'}
 def g(u):
     b=urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=90).read(); time.sleep(2.1); return b
 it,p,out=sys.argv[1:4]; box=[float(v) for v in sys.argv[4:8]] or [0,0,1,1]

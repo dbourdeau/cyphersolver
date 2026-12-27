@@ -1,6 +1,6 @@
 # ttbook.py outdir id:label:sel ... ; sel = all | a-b,c-d (1-based, negative from the end as e8 = last 8) ; downloads Digitarq dissemination images
 import json,time,urllib.request,urllib.error,sys,os
-out=sys.argv[1]; H={'User-Agent':'ClaudeBot/1.0'}; A='https://digitarq.arquivos.pt/api/rdigital/'
+out=sys.argv[1]; H={'User-Agent':'manuscript-research-script/1.0'}; A='https://digitarq.arquivos.pt/api/rdigital/'
 def get(u):
     time.sleep(2.1); return urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=90).read()
 for a in sys.argv[2:]:

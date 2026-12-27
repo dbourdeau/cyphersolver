@@ -2,7 +2,7 @@
 import urllib.request,urllib.error,time,os,sys,json,re
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from lane import lane
-H={'User-Agent':'ClaudeBot/1.0'}
+H={'User-Agent':'manuscript-research-script/1.0'}
 def get(u):
     time.sleep(.8)  # lets a waiting zoom go first
     with lane('cas'): return get1(u)

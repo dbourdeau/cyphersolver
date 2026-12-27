@@ -1,7 +1,7 @@
 # end leaves of BNC Rome books dated to 1150 or before; stops at the first 403/429
 import urllib.request,urllib.error,re,time,html,os,sys
 B='http://digitale.bnc.roma.sbn.it/tecadigitale/'
-H={'User-Agent':'ClaudeBot/1.0'}
+H={'User-Agent':'manuscript-research-script/1.0'}
 def get(u,n=0):
     try: return urllib.request.urlopen(urllib.request.Request(u.replace(' ','%20'),headers=H),timeout=90).read()
     except urllib.error.HTTPError as e:

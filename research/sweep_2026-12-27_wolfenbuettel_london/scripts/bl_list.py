@@ -3,7 +3,7 @@ import re,html,json,subprocess,time
 R=[];p=1
 while True:
     u=f"https://searcharchives.bl.uk/?f%5Burl_stub_si%5D%5B%5D=iiif.bl.uk&per_page=100&date_range%5Bfrom%5D=-500&date_range%5Bto%5D=1100&page={p}"
-    t=subprocess.run(['curl','-s','-m','90','-A','ClaudeBot/1.0',u],capture_output=True).stdout.decode('utf8','replace')
+    t=subprocess.run(['curl','-s','-m','90','-A','manuscript-research-script/1.0',u],capture_output=True).stdout.decode('utf8','replace')
     A=re.findall(r'<article data-document-id="([^"]+)".*?</article>',t,re.S); B=re.findall(r'<article data-document-id=.*?</article>',t,re.S)
     for i,b in zip(A,B):
         d={'id':i}

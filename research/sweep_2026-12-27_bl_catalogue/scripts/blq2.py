@@ -3,7 +3,7 @@ sys.stdout.reconfigure(encoding='utf8')
 S={}; old=json.load(open('blq.json',encoding='utf8'))
 def get(u):
     for k in range(3):
-        t=subprocess.run(['curl','-s','-m','90','-A','ClaudeBot/1.0',u],capture_output=True).stdout.decode('utf8','replace')
+        t=subprocess.run(['curl','-s','-m','90','-A','manuscript-research-script/1.0',u],capture_output=True).stdout.decode('utf8','replace')
         if len(t)>3000: return t
         time.sleep(20)
     return ''

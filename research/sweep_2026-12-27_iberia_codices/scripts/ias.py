@@ -4,7 +4,7 @@ Q=['title:(Collectanea Hispanica) AND creator:Clark','title:(bibliotheca patrum 
 for q in Q:
     u='https://archive.org/advancedsearch.php?'+urllib.parse.urlencode({'q':q+' AND mediatype:texts','rows':14,'output':'json'})+'&fl[]=identifier&fl[]=title&fl[]=year&fl[]=volume'
     try:
-        r=json.load(urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'ClaudeBot/1.0'}),timeout=60))
+        r=json.load(urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'manuscript-research-script/1.0'}),timeout=60))
         print('##',q,r['response']['numFound'])
         for d in r['response']['docs']: print('  ',d['identifier'],'|',str(d.get('title'))[:90],'|',d.get('year'),d.get('volume'))
     except Exception as e: print('##',q,e); 

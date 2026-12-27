@@ -10,7 +10,7 @@ time.sleep(2)
 n,W=sys.argv[1:3]; r=next(json.loads(l) for l in open('mm.jsonl',encoding='utf-8') if json.loads(l)['n']==n)
 def get(u,f):
     if os.path.exists(f) and os.path.getsize(f)>3000: return
-    x=subprocess.run(['curl','-s','-L','-m','60','-A','ClaudeBot/1.0','-o',f,'-w','%{http_code}',u],capture_output=True,text=True); time.sleep(1.5)
+    x=subprocess.run(['curl','-s','-L','-m','60','-A','manuscript-research-script/1.0','-o',f,'-w','%{http_code}',u],capture_output=True,text=True); time.sleep(1.5)
     if x.stdout!='200': print(x.stdout,u)
 cv=[]
 for u in r['u']:

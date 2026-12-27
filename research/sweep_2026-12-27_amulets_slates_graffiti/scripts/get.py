@@ -9,7 +9,7 @@ last = json.load(open(st)) if os.path.exists(st) else {}
 def curl(u, f):
     d = time.time() - last.get(host, 0); w = max(2, delay)
     if d < w: time.sleep(w - d)
-    r = subprocess.run(['curl', '-sL', '--compressed', '-m', '110', '-A', 'ClaudeBot/1.0', '-o', f, '-w', '%{http_code} %{content_type} %{size_download} %{url_effective}', u], capture_output=True, text=True)
+    r = subprocess.run(['curl', '-sL', '--compressed', '-m', '110', '-A', 'manuscript-research-script/1.0', '-o', f, '-w', '%{http_code} %{content_type} %{size_download} %{url_effective}', u], capture_output=True, text=True)
     last[host] = time.time(); json.dump(last, open(st, 'w')); return r.stdout
 delay = 0
 if not os.path.exists(rb):

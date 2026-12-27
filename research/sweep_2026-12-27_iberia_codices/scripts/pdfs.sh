@@ -1,4 +1,4 @@
-cd "$1"; UA="ClaudeBot/1.0"
+cd "$1"; UA="manuscript-research-script/1.0"
 while read -r n d u; do curl -skL -m 110 -A "$UA" -o pdf/$n.pdf -w "$n %{http_code} %{content_type} %{size_download}\n" "$u"; sleep $d; done <<'L'
 rylands83 5 https://ddd.uab.cat/pub/faventia/02107570v17n1/02107570v17n1p89.pdf
 mlc93053 5 https://revistes.iec.cat/index.php/MLC/article/download/93053.003/142784/166216

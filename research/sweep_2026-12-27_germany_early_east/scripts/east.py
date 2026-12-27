@@ -28,7 +28,7 @@ NO=re.compile(r'slub-dresden\.de|rosdok\.uni-rostock\.de|nli\.org\.il')   # robo
 def grab(u,f):
     if NO.search(u): print('ROBOTS refuses',u); sys.exit()
     if os.path.exists(f) and os.path.getsize(f)>1500: return 1
-    time.sleep(2); r=subprocess.run(['curl','-s','-L','-m','60','-A','ClaudeBot/1.0','-o',f,'-w','%{http_code}',u],capture_output=True,text=True)
+    time.sleep(2); r=subprocess.run(['curl','-s','-L','-m','60','-A','manuscript-research-script/1.0','-o',f,'-w','%{http_code}',u],capture_output=True,text=True)
     if r.stdout in ('403','429'): print('BLOCKED',u,r.stdout); sys.exit()
     if r.stdout!='200':
         print('fail',r.stdout,u); os.path.exists(f) and os.remove(f); return 0

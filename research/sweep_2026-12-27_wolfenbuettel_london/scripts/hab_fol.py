@@ -4,7 +4,7 @@ W=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(W); last
 def get(u,o):
     if os.path.exists(o) and os.path.getsize(o)>500: return 200
     time.sleep(max(0,2-(time.time()-last[0])))
-    c=subprocess.run(['curl','-s','-m','90','-A','ClaudeBot/1.0','-w','%{http_code}','-o',o,u],capture_output=True,text=True).stdout[-3:]; last[0]=time.time()
+    c=subprocess.run(['curl','-s','-m','90','-A','manuscript-research-script/1.0','-w','%{http_code}','-o',o,u],capture_output=True,text=True).stdout[-3:]; last[0]=time.time()
     if c in('403','429'): print('STOP',c,u); sys.exit()
     if c!='200' and os.path.exists(o): os.remove(o)
     return int(c or 0)

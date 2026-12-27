@@ -9,7 +9,7 @@ for i,x in enumerate(ids):
     if os.path.exists(f) or any(w in x for w in ('piatto','dorso','taglio','color')): continue
     time.sleep(.8)
     try:
-        with lane('cas'): b=urllib.request.urlopen(urllib.request.Request('https://omnes.dbseret.com/montecassino/iiif/2/%s/full/pct:%s/0/default.jpg'%(x,SZ),headers={'User-Agent':'ClaudeBot/1.0'}),timeout=60).read()
+        with lane('cas'): b=urllib.request.urlopen(urllib.request.Request('https://omnes.dbseret.com/montecassino/iiif/2/%s/full/pct:%s/0/default.jpg'%(x,SZ),headers={'User-Agent':'manuscript-research-script/1.0'}),timeout=60).read()
         open(f,'wb').write(b)
     except urllib.error.HTTPError as e:
         print(e.code,x,flush=True)

@@ -7,7 +7,7 @@ def get(u,f,mn=1500):
     w=gap-(time.time()-last)
     if w>0: time.sleep(w)
     last=time.time()
-    r=subprocess.run(['curl','-s','-L','-m','80','-A','ClaudeBot/1.0','-o',f+'.part','-w','%{http_code} %{content_type}',u],capture_output=True,text=True).stdout
+    r=subprocess.run(['curl','-s','-L','-m','80','-A','manuscript-research-script/1.0','-o',f+'.part','-w','%{http_code} %{content_type}',u],capture_output=True,text=True).stdout
     if r[:3] in('403','429'): print('BLOCKED',r,u,flush=True); sys.exit(1)
     if f.endswith('.jpg') and r[:3]=='200' and 'image' not in r: print('NOT IMAGE, stop',r,u,flush=True); sys.exit(1)
     if r[:3]=='200' and os.path.exists(f+'.part') and os.path.getsize(f+'.part')>mn: os.replace(f+'.part',f); return True

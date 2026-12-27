@@ -4,7 +4,7 @@ rx=re.compile(r'Geheim|[KkCc]r[yi][pt]t?ogr|verschlüssel|entziffert|[Cc]hiffr|P
 for k in sys.argv[1:]:
     f='desc/'+k.replace('/','_')+'.html'
     if not os.path.exists(f):
-        subprocess.run(['curl','-s','-L','-m','45','-A','ClaudeBot/1.0','-o',f,f'https://www.e-codices.unifr.ch/en/description/{k}']); time.sleep(1.6)
+        subprocess.run(['curl','-s','-L','-m','45','-A','manuscript-research-script/1.0','-o',f,f'https://www.e-codices.unifr.ch/en/description/{k}']); time.sleep(1.6)
     t=open(f,encoding='utf-8',errors='replace').read(); t=re.sub(r'<script.*?</script>','',t,flags=re.S)
     t=re.sub(r'\s+',' ',re.sub('<[^>]+>',' ',html.unescape(t)))
     print('##',k,len(t)); last=-999

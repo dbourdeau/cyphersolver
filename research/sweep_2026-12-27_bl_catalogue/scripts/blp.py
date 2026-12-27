@@ -5,7 +5,7 @@ W=['Add MS 21917','Add MS 46487','Burney MS 179','Egerton MS 2900','Royal MS 11 
 for i,d in S.items():
     if d.get('reference') not in W: continue
     f=f'blp/{i}.htm'
-    if not os.path.exists(f): subprocess.run(['curl','-s','-m','60','-A','ClaudeBot/1.0','-o',f,'https://searcharchives.bl.uk/catalog/'+i]); time.sleep(2.5)
+    if not os.path.exists(f): subprocess.run(['curl','-s','-m','60','-A','manuscript-research-script/1.0','-o',f,'https://searcharchives.bl.uk/catalog/'+i]); time.sleep(2.5)
     t=open(f,encoding='utf8',errors='replace').read(); x=re.sub(r'\s+',' ',html.unescape(re.sub(r'<script.*?</script>|<[^>]+>',' ',t,flags=re.S)))
     H=[x[max(0,m.start()-160):m.end()+220] for m in re.finditer(r'c[iy]pher|cryptic|cryptog|secret writ|undeciph|encoded|unidentified script|secret char',x,re.I)]
     print('##',d['reference'],d.get('date_range'),'IMG' if d['img'] else '',' // '.join(H[:3])[:900] or '-',flush=True)

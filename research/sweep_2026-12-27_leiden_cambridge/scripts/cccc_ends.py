@@ -5,7 +5,7 @@ from PIL import Image,ImageFilter,ImageChops
 os.makedirs('pk',exist_ok=True)
 def get(u,p):
     if os.path.exists(p) and os.path.getsize(p)>500: return '200'
-    c=subprocess.run(['curl','-s','-L','-m','60','-A','ClaudeBot/1.0','-o',p,'-w','%{http_code}',u],capture_output=True,text=True).stdout
+    c=subprocess.run(['curl','-s','-L','-m','60','-A','manuscript-research-script/1.0','-o',p,'-w','%{http_code}',u],capture_output=True,text=True).stdout
     time.sleep(1.8)
     if c in('403','429'): print('STOP',c,u,flush=True); sys.exit()
     if c!='200' and os.path.exists(p): os.remove(p)

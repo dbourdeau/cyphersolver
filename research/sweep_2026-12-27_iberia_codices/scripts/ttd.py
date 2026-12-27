@@ -5,7 +5,7 @@ a,b,mx=sys.argv[1:4]; seen=set()
 for q in sys.argv[4:]:
   for f in range(0,int(mx),50):
     u='https://digitarq.arquivos.pt/api/docs/search?'+urllib.parse.urlencode({'query':q,'hasImages':'true','dateInitial':a,'dateFinal':b,'fromIndex':f,'max':50})
-    d=json.load(urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'ClaudeBot/1.0','Accept':'application/json'}),timeout=60))
+    d=json.load(urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'manuscript-research-script/1.0','Accept':'application/json'}),timeout=60))
     if f==0: print('##',q,d['total'])
     for x in d['results']:
         if x['id'] in seen: continue

@@ -12,7 +12,7 @@ for f in sorted(glob.glob('k/*/done')):
             p=f'ki/{i}/{n:04d}.jpg'; os.makedirs(f'ki/{i}',exist_ok=True)
             if not os.path.exists(p):
                 t=time.time(); u=x['images'][0]['resource']['service']['@id']+'/full/600,/0/default.jpg'
-                r=subprocess.run(['curl','-s','-L','-m','60','-A','ClaudeBot/1.0','-o',p,'-w','%{http_code}',u],capture_output=True,text=True).stdout
+                r=subprocess.run(['curl','-s','-L','-m','60','-A','manuscript-research-script/1.0','-o',p,'-w','%{http_code}',u],capture_output=True,text=True).stdout
                 time.sleep(max(.8,2.1-(time.time()-t)))
                 if r in('403','429'): print('STOP',r); sys.exit()
                 if r!='200': print(sm,l,r,flush=True); os.path.exists(p) and os.remove(p); continue

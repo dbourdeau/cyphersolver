@@ -6,7 +6,7 @@ SKIP=re.compile(r'cover|spine|edge|view|ruler|card|scale|colou?r|digital|^tail$|
 def get(u,f,mn):
     if os.path.exists(f) and os.path.getsize(f)>mn: return True
     for a in range(2):
-        r=subprocess.run(['curl','-s','-L','-m','50','-A','ClaudeBot/1.0','-o',f,'-w','%{http_code}',u],capture_output=True,text=True); time.sleep(2)
+        r=subprocess.run(['curl','-s','-L','-m','50','-A','manuscript-research-script/1.0','-o',f,'-w','%{http_code}',u],capture_output=True,text=True); time.sleep(2)
         if r.stdout in('403','429'): sys.exit('BLOCKED '+r.stdout+' '+u)
         if os.path.exists(f) and os.path.getsize(f)>mn: return True
         time.sleep(4)
