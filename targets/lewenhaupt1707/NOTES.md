@@ -1,6 +1,6 @@
 # Paleographic, Structural, and Cryptographic Notes (`lewenhaupt1707`)
 
-Status: read in part, open avenues (669/719 cipher words read, 93.0 %, on 24 December 2026: 450/467 on 00182, 00183 and 00185 after the gloss pass of 17 December, and 219/252 on 00184, 00186 and the postscript 00187L, section 6).
+Status: read in part, open avenues (644/719 cipher words read, 89.6 %, by the strict recount of 27 December 2026, section 7: 413/467 on 00182, 00183 and 00185, and 231/252 on 00184, 00186 and the postscript 00187L; 669/719 before it).
 
 ## 1. Archival Context and Transparency on `00187R`–`00190`
 
@@ -94,9 +94,10 @@ The blind gloss readings of the duplicate contradict three probable values of se
 
 ## Remaining gaps
 
-- 00185: 15 holes in 147 words after the gloss pass of 17 December 2026 (section 5); section 6 proposes `682` = will, `442` = allezeit and `632` = printz (this last against section 5.4) and closes every hole but `57` - blocker: workable; the values are not in `key.tsv`, and the decision is left to the original contributor and the maintainers.
+- 00185: 27 holes in 147 words by the strict recount (section 7), 15 of them already counted after the gloss pass of 17 December 2026 (section 5); section 6 proposes `682` = will, `442` = allezeit and `632` = printz (this last against section 5.4) and closes every hole but `57` - blocker: workable; the values are not in `key.tsv`, and the decision is left to the original contributor and the maintainers.
+- 00182 (10 holes in 153 words) and 00183 (17 in 167): slips, letters the key does not give and masked groups, listed in `verification/gloss_promotion/recount_holes.tsv` (section 7) - blocker: workable.
 - 00183: unattested code 290 (gloss on `00188`: `zwantzig tausend Mann`; section 6.4 proposes *tausend*; not in `key.tsv`, so not counted). The blotted group is resolved (section 5.3) - blocker: workable.
-- 00184 (19 of 157 words), 00186 (11 of 64) and the postscript 00187L (3 of 31): 33 words need a value outside the key, a corrected slip, or a letter the key does not give - blocker: workable; 23 values are proposed in `verification_kubafracek/proposed_values.tsv` (section 6.4).
+- 00184 (11 of 157 words), 00186 (7 of 64) and the postscript 00187L (3 of 31): 21 words need a value outside the key, a corrected slip, or a letter the key does not give - blocker: workable; 23 values are proposed in `verification_kubafracek/proposed_values.tsv` (section 6.4).
 - Human check of the digits of all six files against the scan - blocker: workable; all transcribers were AI sessions (98.82% agreement on 00185, 6 positions masked `?`).
 
 ## Escalation
@@ -164,3 +165,36 @@ With these values and a new look at the masked places, every bracket in `reading
 `letter_00181_00187L.md` gives the complete reading and an English translation of 00181-00187 left in one place, with every changed word marked.
 
 Still open: the name of the major-general on 00183 (the cipher has "schiz", the gloss was read "Schyttet"), 57 on 00185, and a check by a person.
+
+## 7. Strict recount of all six files, 27 December 2026
+
+Added by Brice Dudout's agents. `key.tsv`, the transcriptions, the decryptions and the readings are unchanged. No image was opened for this section and no person has checked it. Files: `verification/gloss_promotion/`.
+
+### 7.1 One rule for the six files
+Section 6.2 counts a word as a hole when it needs a value outside `key.tsv`, or when the reading drops, adds or changes a letter of the key output. Spelling (umlaut, u/v, i/j, h, one or two consonants, word division) is not a hole. The rule had been applied to 00184, 00186 and 00187L only. Applied to the three older files it gives:
+
+| File | Before | Strict | Holes |
+|---|---:|---:|---:|
+| 00182 | 152/153 | 143/153 | 10 |
+| 00183 | 166/167 | 150/167 | 17 |
+| 00185 | 132/147 | 120/147 | 27 |
+| together | 450/467 | **413/467** (88.4 %) | 54 |
+
+`recount_holes.tsv` lists the 54 holes with their groups; `recount.py` finds each one in the transcription and prints what the key gives. The word totals 153, 167 and 147 are taken as they stood.
+
+- Fourteen words hold a group that gives another value than the word wants, a slip of the clerk or a misread number (`105` for `101` in *Mangel*, `75` for `74` in *contrahiren* and *resolviret*). The rule for one-digit slips in the README does not apply: this key is rebuilt, not the surviving key of the period.
+- Six words of 00185 with a masked group (*verschlagen, vonnöthen, so, geringer, er*, and the last group) were bracketed in the reading but had not been counted. Section 6.5 gives these groups from the original (101, 27, 216, 135, 323, 517). If a second reader confirms them and the transcription is corrected, five of the words close; *geringer* keeps the open 57.
+- `619` is *und* in the key. It is read *auch* four times ("sondern auch", "der Feind auch"). The blind gloss of 00188 also has *auch* in two of these places; a second value for 619 is a question for the key, so the four count as holes.
+- *[Sachsen?]* on 00183 is `213 10 12 24 33`, which the key gives as *sa-ck-e-n-s*, Sackens. It counts as a hole only because the reading marks a guess.
+
+### 7.2 Twelve words of 00184 and 00186 confirmed by the gloss
+The README counts a word as read when the key gives it "or the plain text beside it does". The gloss of the duplicate was read blind on 17 December 2026, a week before the values of `proposed_values.tsv` were written. A criterion for the 33 probable words was written and hashed before the script was run (`CRITERE-lewenhaupt.md`, SHA-256 `d7ca206a1d700e5a867db75b2742bb86bfa878df3ae200cc32aa99456d1a84b0`; local hash only, no timestamp). Its author had already read the word list, the proposed values and the gloss files, so it is a mechanical rule, not a blind test.
+
+- **Promoted, 12:** on 00184 *königliche, mich* (l. 3), *Curland, so* (l. 10 and l. 15), *disposition, mir* (right, l. 2), *hundert*; on 00186 *beherzigung, clemence, succurses, abwenden*. For 00186 at least two of the three blind readers hold the word.
+- **Held, 21:** 12 need more than a value (a slip, a dropped letter); 4 are not found with their groups in the duplicate (*Statscontoir, anweisungen*, and *mich* twice in the postscript, which the duplicate does not have); the blind gloss reading does not hold the word for 5 (*mir* twice, *magistrat, sofort, provintz*, whose gloss has *province*). `verdicts.tsv` gives the reason for each.
+- **A fault in the script.** The first run gave 5 words. It read the third column of `key.tsv`, which has two, so the key was empty. The column number was corrected after that run; nothing else in the script and nothing in the criterion was changed. If both neighbouring groups must match, *hundert* falls and 11 remain.
+
+### 7.3 Result
+413 + 219 + 12 = **644 of 719 cipher words, 89.6 %** (669, 93.0 %, before). The bar of 95 % needs 684. 00182 and 00183 go from read to read in part. The letter still reads as continuous German: most of the new holes are one wrong or missing sign in a word that the sentence makes plain, which the count does not accept.
+
+The 23 values of `proposed_values.tsv` remain proposals. Whether they enter the key is for Viktor Kvant and the maintainers.
