@@ -265,7 +265,8 @@
    ],
    "what": "Review: signs compared with the page images and decoded again by script.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-27", "kind": "verification", "technique": ["key matching"], "what": "Second copy of the cipher words of letter 329 on p. 106 by Claude agents for Brice Dudout (issue #4471): 50 of 50 numbers agree (groups 1 to 8 of 10) and key.tsv gives the same output. The print has 26 in the first word, where president needs 28. The agents had seen a few lines of this profile before, not key.tsv. The last two words of the letter and the other six letters were not checked.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -298,6 +299,14 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "The clear words written over six groups (Fraser II, pp. 103-104). Whose hand they are in is not stated here."
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-27",
+    "covers": "letter 329, p. 106",
+    "note": "The eight cipher words of letter 329 on p. 106 copied from the printed page, with Claude agents: 50 of 50 numbers and the key output agree, the wrong 26 in president included; no person looked at the image (issue #4471)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4471"
    }
   ],
   "contribution": [

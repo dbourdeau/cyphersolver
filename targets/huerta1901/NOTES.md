@@ -28,6 +28,8 @@ The key is not that of catalogue 11953 (targets/cardenas1903), targets/reyes1902
 ## Transcription doubts
 
 - 48 (page 1, line 2, *dable*) - read: 48; checked: image, decode; the second digit could be 3, but 43 is d elsewhere and gives no word.
+- 26 (page 1, line 1, last number, the s of *sea*) - read: 26; checked: image, decode; a second copy (issue #4464) has 36, which is h and gives no word. Enlarged in review: the first digit cannot be settled between 2 and 3. Kept as 26 and counted as read.
+- 31 (page 1, line 2, the first o of *Victoriano*) - read: 31; checked: image, decode; a second copy (issue #4464) has 21, which has no value in this key. Enlarged in review: the first digit cannot be settled between 2 and 3. The word is a hole already.
 - 30 (page 1, line 3, *mejor*) - read: 30; checked: image, decode; stands once, m by the sense.
 - 41 (page 2, line 1, *mayor*) - read: 41; checked: image, decode; clear, gives n; taken as a slip for m.
 - 3[.] and 1[.] (page 2, line 1, *operaciones*) - read: second digit not legible; checked: image, decode; counted as a hole.
@@ -40,6 +42,10 @@ The pages are pale. In review, lines 1 to 3 of page 1 and line 2 of page 2 were 
 ## Who read it before
 
 No reading found. The archive's card says only that the telegram is in cipher (contributor's report). Not checked: Narváez 2019.
+
+## Second copy (issue #4464, 27 December 2026)
+
+Claude agents for Brice Dudout copied the first two cipher lines of page 1 from the scan before they opened the key: 36 of 38 numbers agree with our transcription. The two others are the last number of line 1 (26 here, 36 there) and the twelfth of line 2 (31 here, 21 there); see Transcription doubts. The copy also has 59 and 48, which are marked doubtful here. That order is their own statement; the time-stamp is not from outside. One model, one pass. No person looked at the image. The other lines were not part of this check.
 
 ## Remaining gaps
 

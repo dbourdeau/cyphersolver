@@ -9,7 +9,7 @@ Polish intercept, Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, 
 
 ## What it says
 
-Brodowski should stop sending newspapers by courier and through Reval (Tallinn), because Moscow receives them faster by another way. The text ends with a date, a number and the name Berzin. The telegram gives only the surname. The contributor proposes Jan Karlovich Berzin of the military intelligence. For it: no. 409 of the same row asks for the establishment tables of a Polish regiment (`targets/solnze1921c2`, W2); no. 514, one number before this message, is answered by Berlin wire 636 on officers and soldiers interned in Poland (S18), and wire 637 says that 636 goes to Berzin (`targets/kopp1921no637`). The other known Berzin, the diplomat Jan Antonovich, was abroad in 1921 (Finland, then London; reported by the contributor, not checked here). It stays a proposal, because no source names the sender in full. `targets/solnze1921c3` has two earlier messages with this name, nos. 118 (11 February) and 379 (8 May), and 515 for 8 July fits the row.
+Brodowski should stop sending newspapers by courier and through Reval (Tallinn), because Moscow receives them faster by another way. The text ends with a date, a number and the name Berzin. The telegram gives only the surname. The contributor proposes Jan Karlovich Berzin of the military intelligence. For it: no. 409 of the same row asks for the establishment tables of a Polish regiment (`targets/solnze1921c2`, W2); no. 514, one number before this message, is answered by Berlin wire 636 on officers and soldiers interned in Poland (S18), and wire 637 says that 636 goes to Berzin (`targets/kopp1921no637`). The other known Berzin, the diplomat Jan Antonovich, was envoy in Finland from 16 February to 24 June 1921 and deputy representative in London from July 1921 ([biographical entry](http://www.knowbysight.info/BBB/01380.asp)). *Dokumenty vneshnei politiki SSSR* IV prints notes signed by him in Finland on 23 May (p. 132) and 1 June (p. 155), a telegram of Chicherin to him in London of 31 July (p. 250), and his note to Curzon of 5 August (p. 253). So he was in Finland when no. 409 left Moscow on 21 May, and he is very unlikely as the sender of this row. No source places him on 8 July itself. (Sources found by the contributor; the review opened them on 27 December 2026, the volume through the text on istmat.org.) It stays a proposal, because no source names the sender in full. `targets/solnze1921c3` has two earlier messages with this name, nos. 118 (11 February) and 379 (8 May), and 515 for 8 July fits the row.
 
 ## Key
 
@@ -24,7 +24,7 @@ Groups of four figures. The last two give a letter by a table of ten rows; the u
 
 ## Prior work
 
-None found: catalogue search. The printed Soviet documents were not searched in the review.
+None found: catalogue search. The printed Soviet documents were not searched for this telegram in the review; only the pages on Berzin named above were opened.
 
 ## Transcription doubts
 

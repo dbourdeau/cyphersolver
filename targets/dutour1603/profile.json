@@ -98,7 +98,7 @@
     "partial": true
    },
    "length": {
-    "tokens": 3088,
+    "tokens": 3087,
     "distinct": 145,
     "unit": "symbols",
     "measured": true,
@@ -251,7 +251,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Letters of 1603 over a quarter of the signs. The cipher itself was reconstructed before by Satoshi Tomokiyo (Maupas du Tour 1602-1603, from fr. 15972). No reading of this page found.",
+   "where": "Letters of 1603 over a quarter of the signs. The cipher itself was reconstructed before by Satoshi Tomokiyo (Maupas du Tour 1602-1603, from fr. 15972). No earlier reading of f. 81v found. For the two letters of 4 April the volume has decipherments of 1603 on ff. 72r-73v and from f. 77r on, found in the review of 27 December 2026, after the readings and not used for them except for the numbers 52 and 55.",
    "found": "before attempt",
    "used": true
   },
@@ -348,6 +348,18 @@
    "kind": "transcription",
    "what": "Ff. 69r-71r copied again from the scan by the contributor (Gemini) with one name for each shape. 892 of 1,008 words whole, before 738 of 1,011. The review ran the key again, laid the reading on the output and looked at 17 lines on the image: two sign names wrong, three words turned into holes.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "Third look at f. 69r and at the 23 repeat and cancel signs by the contributor (Gemini, issue #4133): six lines changed, 901 of 1,006 words. The review ran the key again and looked at the changed places of f. 69r on the scan.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "literature search",
+   "what": "The review found decipherments of 1603 of both letters of 4 April in the same volume: ff. 72r-73v (King) and from f. 77r on (Villeroy). They agree with the reading in the places compared and give 55 = besoing and 52 = ainsy: 3,151 of 3,482 words. Not transcribed yet.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -360,13 +372,13 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.9,
+  "fraction_read": 0.905,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "3,137 of 3,484 cipher words in the six reading files (check_words.py and f. 81v); words with a supplied, corrected or open letter are holes.",
+  "fraction_read_source": "3,151 of 3,482 cipher words in the six reading files (check_words.py and f. 81v); words with a supplied, corrected or open letter are holes.",
   "codes_open": {
-   "open": 6,
-   "tokens_open": 14
+   "open": 4,
+   "tokens_open": 9
   },
   "verification": [
    "key confirms",
@@ -408,7 +420,7 @@
   ],
   "gaps": [
    {
-    "item": "46, 52, 55, 24, 23 and the person xxxiiij",
+    "item": "46, 24, 23 and the person xxxiiij",
     "blocker": "no-key-material",
     "detail": "royaume fits 46 (ff. 25r, 81v), duc fits 23 (f. 26r)"
    },
@@ -418,14 +430,14 @@
     "detail": "three places"
    },
    {
-    "item": "ff. 69r-71r: 23 passages, 14 signs not named",
+    "item": "ff. 69r-71r: 19 passages, 15 signs not named",
     "blocker": "workable",
-    "detail": "copied again on 27 Dec 2026 with the look-alike shapes kept apart; the open places need the other letters or a second copy"
+    "detail": "copied again on 27 Dec 2026 with the look-alike shapes kept apart; compare with the decipherment of 1603 on ff. 72r-73v"
    },
    {
     "item": "ff. 74r-75v: 27 passages",
     "blocker": "workable",
-    "detail": "second transcriptions are done; the open signs u1, u2, kk and q_bar need places in other letters"
+    "detail": "second transcriptions are done; compare with the decipherment of 1603 from f. 77r on"
    },
    {
     "item": "words where the sign gives another letter than the word needs, or none (all letters)",
@@ -489,9 +501,9 @@
     "translation": "translation_f69.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.885,
-    "cipher_words": 1008,
-    "holes": 116,
+    "read_share": 0.8996,
+    "cipher_words": 1006,
+    "holes": 101,
     "floor_used": false,
     "cipher_markup": "⟦⟧",
     "summary": "With Elizabeth ill, Henri IV offers James VI help in the English succession, denies rumours, and tells du Tour to go with James if he leaves for England.",
@@ -500,7 +512,7 @@
      "by": "PR review of #4133 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-26",
-     "note": "Second transcription (27 December 2026): connected French from f. 69v to f. 71r with few holes; f. 69r still has most of the 23 passages not read. The values now follow from the shape of the sign. 17 lines were looked at on the image."
+     "note": "Second transcription (27 December 2026): connected French from f. 69v to f. 71r with few holes; f. 69r still has 8 of the 19 passages not read. The values now follow from the shape of the sign. 17 lines were looked at on the image."
     }
    },
    {
@@ -535,9 +547,9 @@
     "translation": "translation_f75.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.854,
+    "read_share": 0.857,
     "cipher_words": 314,
-    "holes": 46,
+    "holes": 45,
     "floor_used": false,
     "cipher_markup": "⟦⟧",
     "summary": "Villeroy tells du Tour to go with James VI if Elizabeth has died, fears for James's safety, and discusses who will govern Scotland.",

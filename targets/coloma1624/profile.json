@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "letter",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Madrid, Biblioteca Nacional de España, Mss/9373, ff. 235-236v",
    "date": "2 July 1624",
    "year": 1624,
@@ -45,7 +45,7 @@
    "homophonic",
    "nomenclator"
   ],
-  "summary": "Syllables written as other syllables with the same vowel, in rows; low numbers for letters; three-figure numbers and marked signs probably words, mostly without a value.",
+  "summary": "Philip IV's royal cipher of 1624-25: syllables written as other syllables with the same vowel, in rows; low numbers for letters; three-figure numbers, marked signs and letter groups for words.",
   "symbol_kind": "digits and letters",
   "word_division": "none",
   "distinct_symbols": 175,
@@ -85,10 +85,11 @@
    "shuffled-table tests"
   ],
   "models": [
-   "Claude (Claude Code), run by Carlos Ortega"
+   "Claude (Claude Code), run by Carlos Ortega",
+   "Claude, run by Andrew Sabo (key K8, 27 Dec 2026)"
   ],
   "first_date": "2026-12-25",
-  "last_date": "2026-12-26"
+  "last_date": "2026-12-27"
  },
  "solution": [
   {
@@ -136,21 +137,41 @@
    ],
    "what": "Maintainers' review: key applied to all 57 lines, 863 groups, gives the contributor's text; lines 1-4 of f. 235r compared with a published crop of the scan.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Andrew Sabo (issue #4449) compared the key of this letter with the others in the repository: 75 of 88 shared signs agree with Brice Dudout's K8 of santacruz1624, Philip IV's royal cipher of 1624-25. Repeated in the review: 75 of 88, at most 6 of 88 for 2,000 shuffles.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "Merged key (key_k8.tsv, 175 signs) applied to the same transcription. 287 of 363 words sure (79.1%); 313 of 369 by the contributor's own count. 28 signs without a value.",
+   "result": "partial"
   }
  ],
  "outcome": {
-  "class": "not read",
+  "class": "read in part",
   "key": "partial",
-  "method": "key recovered from ciphertext-only",
-  "method_basis": "Search on the signs with ten lines set aside, by the contributor's account.",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Andrew Sabo matched the letter with K8, Brice Dudout's key of Philip IV's letters of 1624-25 (santacruz1624). The match was possible because Carlos Ortega had first recovered most of the key from the signs of this letter alone.",
   "contribution": [
    "transcription",
-   "key recovered"
+   "key recovered",
+   "key extended or corrected"
   ],
-  "fraction_read": 0.725,
+  "fraction_read": 0.791,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "264 of 364 words have no mark. This is an upper limit: some unmarked strings are not words.",
+  "fraction_read_source": "decode_k8.py: 287 of 363 words of words_k8.txt are sure; a word with an open or doubtful sign, or cut by the inner margin, is a hole.",
   "verification": [
    "matched control",
    "key confirms"
@@ -171,21 +192,47 @@
    {
     "who": "coforfe",
     "role": "solution",
-    "note": "Transcription, key, reading and translation, with Claude Code; CC BY 4.0.",
+    "note": "Transcription and first key from the signs of this letter alone, with Claude Code; CC BY 4.0.",
     "date": "2026-12-25",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/3963"
+   },
+   {
+    "who": "sabo",
+    "role": "solution",
+    "note": "Identified the key as K8 of santacruz1624, merged the two keys and made the reading of 27 Dec 2026, with Claude; CC BY 4.0.",
+    "date": "2026-12-27",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4449"
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "note": "K8, the key of Philip IV's letters of 1624-25 (santacruz1624, PR #1631).",
+    "date": "2026-12-09",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1631"
+   },
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "note": "Two values (140 ello, tar año) from the key of the same papers.",
+    "date": "2026-12-09",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1625"
    }
   ],
   "gaps": [
    {
-    "item": "49 signs without a value, among them _xi_, 139 and 140",
+    "item": "28 signs without a value, 30 places, among them 275 and I",
     "blocker": "workable",
-    "detail": "other letters of Coloma of 1623-24 in this table would help"
+    "detail": "other letters in this key, also pairs below K8's filter"
    },
    {
-    "item": "29 probable values",
+    "item": "21 signs with a doubtful value",
     "blocker": "workable",
-    "detail": "added from context"
+    "detail": "grade C or B-, or probable in the first key"
+   },
+   {
+    "item": "line ends in the inner margin of f. 235v",
+    "blocker": "illegible",
+    "detail": "about ten lines"
    }
   ],
   "texts": [
@@ -193,19 +240,29 @@
     "doc": "letter",
     "label": "The cipher passages",
     "transcription": "transcription.txt",
-    "decryption": "decryption.txt",
+    "decryption": "decryption_k8.txt",
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "decoded, not read",
-    "read_share": 0.725,
-    "cipher_words": 364,
-    "holes": 100,
+    "state": "read in part",
+    "read_share": 0.791,
+    "cipher_words": 363,
+    "holes": 76,
     "floor_used": false,
-    "summary": "The writer complains of the freedom with which people write, and mentions subsidies and the clergy. Few sentences are complete."
+    "summary": "The writer doubts the safety of the person who is leaving, marvels at the freedom of the pens, finds that the subsidies and the clergy's money do not reach two and a half millions, does not want to carry the weight of a war, and would rather wait than strike when it suits the enemies.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4449 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "Long stretches are connected Spanish and can be translated. Several sentences break at open code words or at line ends hidden in the margin. Not compared with the image."
+    }
    }
   ],
-  "key_file": "key.tsv",
+  "key_file": [
+   "key_k8.tsv",
+   "key.tsv"
+  ],
   "notes": "No image in the repository. Contributor's repository: https://github.com/coforfe/carta-londres-1624"
  }
 }

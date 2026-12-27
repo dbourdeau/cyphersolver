@@ -1,0 +1,172 @@
+{
+ "12828": {
+  "date": "2026-12-27",
+  "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+  "seen": {
+   "kind": "facsimile",
+   "where": "angolohermes.com, crittogramma.html, redrawing by the author of that site (640 px wide, letters legible when enlarged); 1987 contest poster with a photograph of the plate (Barinedita, 762 px, legible in part)",
+   "extent": "624 letters: three rows above, 18 groups of four down each side, three rows below",
+   "cipher": "Rows of capital letters with no word division that make no words in Latin or Italian, every N mirrored; no solution stands on the plate. The maker's line of 1684 beside the last row is plain. The plate itself has not been seen in a sharp photograph."
+  },
+  "prior_art": {
+   "decode": "DECODE keyword Bari: one record, unrelated.",
+   "tomokiyo": "NOT YET READ for the Bari altar: cryptiana.web.fc2.com answered 503 three times on 27 Dec 2026. Indirect: a sweep recorded in COVERAGE.md found every item of its unsolved list in our catalogue, and the Bari altar is not there.",
+   "lasry": "GL.htm NOT YET READ for the Bari altar (same host, 503). A web search for work by Lasry on inscriptions of this kind found nothing.",
+   "edition": "No edition of the plate. The basilica's archivist G. Cioffari thinks the letters have no meaning; that is an opinion without a proof.",
+   "literature": "National contest of 1987-88: no winner. Dell'Aere and Rescio, Hera 45 (2003), print a Latin text without a method. Ciancio (2003) claims half of the text by pairs of letters and leaves the other half unread. Neither is accepted."
+  },
+  "key_check": "No key in the church or in print. The sweep found counts like those of word initials.",
+  "duplicates": "known.py on Bari and San Nicola: only this lead and its sweep.",
+  "searches": [
+   {
+    "query": "web: crittogramma Basilica San Nicola Bari altare d'argento decifrato soluzione iscrizione lettere iniziali preghiera",
+    "result": "the contest, the two claims of 2003, no accepted reading"
+   },
+   {
+    "query": "Ciancio's web page on the Bari cryptogram, read in full",
+    "result": "first half claimed, second half unread"
+   },
+   {
+    "query": "DECODE keyword search: Bari",
+    "result": "one record, unrelated"
+   }
+  ],
+  "verdict": "open"
+ },
+ "12867": {
+  "date": "2026-12-27",
+  "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+  "seen": {
+   "kind": "facsimile",
+   "where": "Nordby 2018 (Lønnruner, Oslo thesis, open PDF on arild-hauge.com), p. 354, drawing",
+   "extent": "26 runes, 13 of them without sense",
+   "cipher": "rathretthurunar, \"interpret the runes rightly\", then uhblintnsloat, ordinary clear runes that make no words; no solution is carved with them."
+  },
+  "prior_art": {
+   "decode": "DECODE keyword runes: no records.",
+   "tomokiyo": "NOT YET READ for a Borgund rune inscription: cryptiana.web.fc2.com answered 503 three times on 27 Dec 2026. Indirect: a sweep recorded in COVERAGE.md found every item of its unsolved list in our catalogue, and a Borgund rune inscription is not there.",
+   "lasry": "GL.htm NOT YET READ for a Borgund rune inscription (same host, 503). A web search for work by Lasry on inscriptions of this kind found nothing.",
+   "edition": "Norges innskrifter med de yngre runer IV, pp. 151-152 (Olsen: 'blind is the owl's food'), known only as quoted by Nordby, who rejects it as arbitrary.",
+   "literature": "Nordby 2018, pp. 80 and 354, gives no reading; web search found none later."
+  },
+  "key_check": "No key known. The common rune ciphers in Nordby's survey do not apply to plain runes.",
+  "duplicates": "known.py on N 352 and Borgund: only this lead and its sweep.",
+  "searches": [
+   {
+    "query": "web: Borgund stave church runic inscription \"N 352\" ráð rétt rúnar uhblint \"uglo\" interpretation cipher blint es ugla",
+    "result": "nothing on N 352"
+   },
+   {
+    "query": "Nordby 2018, full text: N 352, Borgund V",
+    "result": "one discussion, no reading"
+   },
+   {
+    "query": "DECODE keyword search: runes",
+    "result": "no records found"
+   }
+  ],
+  "verdict": "open"
+ },
+ "12869": {
+  "date": "2026-12-27",
+  "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+  "seen": {
+   "kind": "facsimile",
+   "where": "Nordby 2018 (Lønnruner, Oslo thesis, open PDF on arild-hauge.com), pp. 374-375, photograph and tracing; Södermanlands runinskrifter, Sö 151, pp. 113-115",
+   "extent": "five crosses, 15 or so values, inside a plain epitaph for Sveinn",
+   "cipher": "Five crosses with side strokes on their arms, the number form of twig runes, standing between plain runes; the stroke counts differ between three observers because the surface is worn."
+  },
+  "prior_art": {
+   "decode": "DECODE keyword rune: two records, unrelated.",
+   "tomokiyo": "NOT YET READ for the Lövsund stone: cryptiana.web.fc2.com answered 503 three times on 27 Dec 2026. Indirect: a sweep recorded in COVERAGE.md found every item of its unsolved list in our catalogue, and the Lövsund stone is not there.",
+   "lasry": "GL.htm NOT YET READ for the Lövsund stone (same host, 503). A web search for work by Lasry on inscriptions of this kind found nothing.",
+   "edition": "Södermanlands runinskrifter (Brate), opened: iunu unut nit, nb, st; he says the first two verses cannot be interpreted and guesses 'near the road may stand' for the rest. Boije and von Friesen counted other strokes.",
+   "literature": "Nordby 2018, pp. 194 and 373-376: no clear solution, and Brate's reading is fantasy."
+  },
+  "key_check": "The method (group and place in the rune row) is known, the order of the arms and the counts are not. The sweep tried the orders without a result.",
+  "duplicates": "known.py on Sö 151 and Lövsund: only this lead and its sweep.",
+  "searches": [
+   {
+    "query": "Södermanlands runinskrifter, Sö 151 (Rundata PDF), read in full",
+    "result": "no accepted reading of the crosses"
+   },
+   {
+    "query": "Nordby 2018, full text: Sö 151",
+    "result": "no solution is given"
+   },
+   {
+    "query": "runinskrifter.net, Sö 151",
+    "result": "date and plain epitaph; no later reading seen"
+   }
+  ],
+  "verdict": "open"
+ },
+ "12878": {
+  "date": "2026-12-27",
+  "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+  "seen": {
+   "kind": "scan",
+   "where": "Swedish National Heritage Board, Sl 91, version 0.3 of 3 Feb 2025 (PDF), photographs of both sides",
+   "extent": "nine runes on side B, complete; four number runes on side A",
+   "cipher": "Side A gives rathu, \"interpret!\", in number runes (3:5 2:4 3:3 3:2); side B has isiiiuuii in plain runes that make no word, with no solution on the bone."
+  },
+  "prior_art": {
+   "decode": "DECODE keyword Sigtuna: no records.",
+   "tomokiyo": "NOT YET READ for the Sigtuna rib bone: cryptiana.web.fc2.com answered 503 three times on 27 Dec 2026. Indirect: a sweep recorded in COVERAGE.md found every item of its unsolved list in our catalogue, and the Sigtuna rib bone is not there.",
+   "lasry": "GL.htm NOT YET READ for the Sigtuna rib bone (same host, 503). A web search for work by Lasry on inscriptions of this kind found nothing.",
+   "edition": "Gustavson, online edition of 2025, opened in full: side A points to a hidden meaning, but the systems tried give none.",
+   "literature": "Nordby 2018, pp. 399-400, agrees that side B is unread."
+  },
+  "key_check": "No key known; side A uses the ordinary number cipher, which does not apply to side B.",
+  "duplicates": "known.py on Sl 91 and Sigtuna 63943: only this lead and its sweep.",
+  "searches": [
+   {
+    "query": "Riksantikvarieämbetet, Sl 91 Sigtuna, online edition",
+    "result": "unread, version of Feb 2025"
+   },
+   {
+    "query": "Nordby 2018, full text: Sl 91",
+    "result": "unread, side A only is read"
+   },
+   {
+    "query": "DECODE keyword search: Sigtuna",
+    "result": "no records found"
+   }
+  ],
+  "verdict": "open"
+ },
+ "12879": {
+  "date": "2026-12-27",
+  "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+  "seen": {
+   "kind": "facsimile",
+   "where": "Östergötlands runinskrifter, Ög 63, pp. 61-62, with the old drawing (Bautil 876)",
+   "extent": "seven groups, about 30 runes, several damaged",
+   "cipher": "sathu + thati + tithtku + su[it] x [afh]l x Rtst x fa si: ordinary runes in marked groups that make no words except the last; the edition calls it \"en lönnskrift, vars nyckel vi ej känna\"."
+  },
+  "prior_art": {
+   "decode": "DECODE keyword runic: no records.",
+   "tomokiyo": "NOT YET READ for the Vistena stone: cryptiana.web.fc2.com answered 503 three times on 27 Dec 2026. Indirect: a sweep recorded in COVERAGE.md found every item of its unsolved list in our catalogue, and the Vistena stone is not there.",
+   "lasry": "GL.htm NOT YET READ for the Vistena stone (same host, 503). A web search for work by Lasry on inscriptions of this kind found nothing.",
+   "edition": "Östergötlands runinskrifter (Brate), opened: cipher with an unknown key. He guesses 'X set these stones after Y his father' from the number of runes and tries exchanges between groups; the names stay open.",
+   "literature": "Nordby 2018 does not treat it; runinskrifter.net gives no translation; web search found no later reading."
+  },
+  "key_check": "No key known. Brate's idea of exchange between neighbouring groups is untested as a system.",
+  "duplicates": "known.py on Ög 63 and Vistena: only this lead and its sweep.",
+  "searches": [
+   {
+    "query": "web: Vistena runsten \"Ög 63\" lönnskrift tolkning runinskrift",
+    "result": "no later reading"
+   },
+   {
+    "query": "Östergötlands runinskrifter, Ög 63 (Rundata PDF), read in full",
+    "result": "cipher, key unknown"
+   },
+   {
+    "query": "Nordby 2018, full text: Vistena",
+    "result": "not mentioned at all"
+   }
+  ],
+  "verdict": "open"
+ }
+}

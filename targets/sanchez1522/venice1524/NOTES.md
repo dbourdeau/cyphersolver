@@ -26,9 +26,20 @@ Bourbon) give 1524. The clear text of letter 1 is in `clear_text_letter1.txt`.
   code groups give a word of that decipherment (threshold 0.60), best shuffled key 0.36.
 - In the review `decode.py` gives the same 63 lines as the contributor's program.
 
+## Letter 1 copied again by sign form (contributor, 27 December 2026)
+
+Carlos Ortega copied the loose g signs of letter 1 again with the labels of `../sign_table_forms.tsv`, at about 1,000 px per page, the largest size the
+library gives: 90 `gl` (r), 22 `ql` (l), 20 `g9` (y), 7 `gq`, 7 undecided. Files: `transcription_letter1_forms.txt` and `decryption_letter1_forms.txt`.
+Nothing but the g signs is changed (checked line by line).
+
+- The five places where the first edition took *l* from the context are all `ql`. `ql` stands five times in *ellos* and seven times in *les*. Connected words in the output: "enbiar persona que les", "lo que de parte de Vuestra Magestad les pedia, que ellos".
+- A letter score does not show a gain: -3.096 against a median of -3.112 for 200 random shares of the same values (p = 0.42; contributor's figure, not repeated here).
+- The copyist knew the reading, so this is not a test. The class does not change: decoded, not read.
+- The next sign to keep apart is z (c or a).
+
 ## Transcription doubts
 
-- g: the copy uses it for the signs of r, l and y, and z for two signs (c and a). `../sign_table_forms.tsv` keeps such forms apart; the letters of 1522 became readable only when they were copied by form.
+- g: the first copy uses it for the signs of r, l and y, and z for two signs (c and a). `../sign_table_forms.tsv` keeps such forms apart; the letters of 1522 became readable only when they were copied by form.
 - The signs were not compared with the images in the review.
 - `gim` is *suyos* in the key of 1522; here it seems to be *suyços* (the Swiss). `suf` = *hasta* and the pair before some passages = null are proposals.
 - "amiengos" in the decipherment of letter 2 is doubtful.
@@ -40,7 +51,7 @@ dates (27 December 2026). The supplements, Kolosova's thesis and DECODE were not
 
 ## Remaining gaps
 
-- Letter 1, about 30 of 45 lines - blocker: workable; a copy by sign form from larger images is the next step.
+- Letter 1, about 30 of 45 lines - blocker: workable; the g signs are now copied by form; z is next. The library gives no larger image (contributor).
 - Letter 2, three words of the decipherment of the time ("a los amiengos") - blocker: illegible.
 
 ## Escalation
@@ -49,4 +60,5 @@ dates (27 December 2026). The supplements, Kolosova's thesis and DECODE were not
 - [x] clear-pages: clear text of letter 1 copied; it names the Swiss and Lope de Soria.
 - [x] known-keys: the key of 1522 fits both.
 - [x] print: CSP Spain vol. 2 checked by date, nothing.
-- [ ] retry: letter 1 by sign form with `../sign_table_forms.tsv`.
+- [x] retry: the g signs of letter 1 by form (contributor, 27 December 2026).
+- [ ] retry: the sign z of letter 1 by form.

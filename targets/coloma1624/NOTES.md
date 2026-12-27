@@ -1,22 +1,36 @@
 # The Spanish ambassador in London to Olivares, 2 July 1624 (BNE Mss/9373)
 
-Status: attempted, open. Decoded, not read: the key gives connected phrases, but many sentences have holes or do not parse.
-Key state: partial. 97 signs well supported, 29 probable, 49 without a value.
+Status: in progress. Read in part: 287 of 363 words of the cipher passages are sure (79.1%), with the royal key of 1624-25 (27 Dec 2026).
+Key state: partial. 147 of 175 signs have a value; 28 (30 places) have none.
 
 Catalogue 11987. Madrid, Biblioteca Nacional de España, Mss/9373, ff. 235-236v ([scan](https://bnedigital.bne.es/bd/card?oid=0000139724&site=bdh), images 238-240): 57 lines of cipher in a letter otherwise in clear. The library's record names the writer as Carlos Coloma; this was not checked further.
 
-[Signs](transcription.txt) · [key](key.tsv) · [script](decode.py) · [key output](decryption.txt) · [decoded text](reading.md) · [English](translation.md)
+[Signs](transcription.txt) · [key now used](key_k8.tsv) · [script](decode_k8.py) · [key output](decryption_k8.txt) · [division into words](words_k8.txt) · [reading](reading.md) · [English](translation.md)
 
-## What can be made out
+First key, from the signs of this letter alone (25 Dec 2026): [key.tsv](key.tsv), [decode.py](decode.py), [decryption.txt](decryption.txt).
 
-The writer complains of the freedom with which people write, mentions subsidies and the clergy, and seems to weigh whether to wait or to act. Clear phrases: *sin medios para defenderse*, *me confieso por más apto para ser empleado en*, *la ingratitud y atrevimien[t]o*, *que lo [h]an publicado y lo publican*.
+## The key is Philip IV's royal cipher of 1624-25
 
-## Key
+Andrew Sabo (issue #4449, 27 Dec 2026) compared Carlos Ortega's key of this letter with the other keys here. It agrees with Brice
+Dudout's K8 ([santacruz1624](../santacruz1624/NOTES.md), built from 20 letters of Philip IV with their decipherments of the time) on 75 of
+the 88 signs that both have. Repeated here: 75 of 88, and at most 6 of 88 when Ortega's values are shuffled among the signs (2,000 times).
+So this letter belongs to the key of `santacruz1624`; it keeps its own folder for now, with this pointer.
 
-- Syllables stand for other syllables with the same vowel, in rows (*san sen sin son sun* = la le li lo lu).
-- Low numbers are letters (6-8 a, 9-11 e, 12-13 d). Most three-figure numbers and marked signs have no value; many are probably words.
+Seven of the 13 signs that differ were marked secure in the first key. K8 has *que* for `fre`, `fri`, `fra` (first key: se, si, sa),
+*como* for `glu` (que), *i* for `29` (no), *de* for `A` (s); `y` is *l* (que). For `4` the first key's *yo* is kept against K8's *de*
+("mayores", "que yo lleve"). Other signs that K8 supplies: *aunque, era, enemigo, trato, seguridad, ocasion, paz, poder, conviene, el, Dios, mente*.
 
-## How it was found
+`key_k8.tsv` gives for each sign the value, a grade and the evidence. A: both keys agree. B: from K8 or from Craig Vander Galien's key of
+the same papers, or it stands in several clear words. O: only in Ortega's key. C and B-: from the sense of one or two places.
+
+## What the letter says
+
+The person who is leaving by Calais goes with little security from the malice of the people and the insolence of the Dutch. He could ask
+revenge for treatment so unworthy that it has offended even the greatest enemies. The writer wonders at the freedom of the pens. Parliament
+has concluded nothing, and with what the clergy has given the money does not come to two and a half millions. The writer does not want to
+carry the weight of a war, and would rather wait than strike when it suits the enemies. The last lines name don Francis Cottington.
+
+## How the first key was found
 
 Carlos Ortega (coforfe), with Claude Code, from the signs alone, with a search restricted to rows as in [ronquillo1687](../ronquillo1687/NOTES.md). The key of [coloma1622](../coloma1622/NOTES.md) does not fit. Ten lines (f. 235v, 21-30) were set aside; the frozen table beat all 2,000 shuffled tables on them (contributor's record; not repeated here). Twelve values were added afterwards from context.
 
@@ -24,7 +38,10 @@ Carlos Ortega (coforfe), with Claude Code, from the signs alone, with a search r
 
 - The review applied the key to all 57 lines: 863 groups, 175 different, the same output as the contributor's.
 - Lines 235r.1-4 agree with a crop of the scan published by the contributor. The rest was not compared: the library's site refused the review's script.
-- 264 of 364 words of the decoded text have no mark (72.5%). This is an upper limit, because some unmarked strings are not words.
+- 27 Dec 2026: the contributor's merged key gives the contributor's 57 lines again, without a difference, and all its quotations of K8 are
+  right. Words were divided here (`words_k8.txt`) and counted by rule (`decode_k8.py`): 287 of 363 sure, 79.1%. The contributor counts
+  313 of 369 (84.8%), with the values that the first key calls probable, and without the words cut by the inner margin as holes.
+- With the first key 264 of 364 words had no mark (72.5%), but many of them made no sense.
 
 No person has checked the signs or the text.
 
@@ -34,19 +51,24 @@ No reading found by the contributor in a brief web search. Simancas and printed 
 
 ## Remaining gaps
 
-- 49 signs without a value (_xi_, 139 and 140 occur several times; most of the others once) - blocker: workable
-- 29 probable values - blocker: workable
+- 28 signs without a value, 30 places (`275` twice, `I` twice, the others once) - blocker: workable; more letters in this key
+- 21 signs with a doubtful value (grade C or B-, or "probable" in the first key) - blocker: workable
 - line ends in the inner margin of f. 235v - blocker: illegible
+
+From the sense only, not used: `275` *rey* ("ofender al mayor [275]", "este [275] para dexarle en paz"); `t+` *i* ("no quiera Dios");
+`I` *e* ("el que acomete"); `228` *persona* as in K8 ("aun entre personas iguales").
 
 ## Escalation
 
-- [ ] siblings: other letters of Coloma of 1623-24 not searched
+- [ ] siblings: the letters of `santacruz1624` are in this key; other letters of Coloma of 1623-24 not searched
 - [x] clear-pages: the clear part of the letter does not repeat the cipher
-- [x] known-keys: coloma1622 does not fit
+- [x] known-keys: K8 of `santacruz1624` fits (issue #4449); coloma1622 does not
 - [ ] print: not searched
-- [ ] key-rebuild: open signs need more text
-- [x] retry: the transcription was checked again with the key known
+- [ ] key-rebuild: the 28 open signs in the other pairs of the Santa Cruz papers, below K8's filter of two attestations
+- [x] retry: read again with K8 on 27 Dec 2026
+- [ ] retry: the doubtful shapes (`fuz`, `y`/`v`, `4`/`4+`, `37^`, `9^`, `78^`) on the image
 
 ## Provenance and licence
 
 Transcription, key, decoded text and translation: Carlos Ortega (coforfe) with Claude Code, issue #3963, CC BY 4.0 (https://github.com/coforfe/carta-londres-1624).
+Identification of the key, merged key and new reading: Andrew Sabo (lessoteric) with Claude, issue #4449, CC BY 4.0. K8: Brice Dudout. Two values: Craig Vander Galien.

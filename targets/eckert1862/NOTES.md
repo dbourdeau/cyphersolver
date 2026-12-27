@@ -118,7 +118,8 @@ carry no hole, so they would not change the figure either way.
 - 1862 coded ledgers (mssEC 15, 01, 24, 22): code meanings not in the papers. Blocker: no key material in the
   papers; workable from the Official Records and the decoded Received ledgers. (22 Dec 2026: mssEC 22 and the No. 10
   part of mssEC 16 now have a rebuilt table, see the last section but one.)
-- 1864-65 coded ledgers (mssEC 25, 20, 23): Book #1 applies (mssEC 35, the "Dana" ledger, is in `targets/eckertdana1864`:
+- 1864-65 coded ledgers (mssEC 25, 20): Book #1 applies (27 Dec 2026: mssEC 23 is of 1863 and in Nos. 10 and 9 and a
+  field cipher, see the section of 27 Dec) (mssEC 35, the "Dana" ledger, is in `targets/eckertdana1864`:
   twelve telegrams in Book #2, four in Book #1, four in a book not held); code words missing from the book, header and
   signature false hits, and a per-telegram reading measure are still to do. Blocker: none.
 - mssEC 46/38 fillings not transcribed (Book #2 is whole in `targets/eckertdana1864`, Book #5 in `addition_2026-12-23/`). Blocker: none.
@@ -474,20 +475,29 @@ Folder [`addition_2026-12-22/`](addition_2026-12-22/README.md); its README has t
   Lincoln Papers near item 20219, and the telegram of 31 May 1865 in the Andrew Johnson Papers (Library of Congress).
   Blocker: the site asks for a check that a person has to pass.
 
-(26 Dec 2026: Roland, lamb, lady, white, reward and youth now have a clear text, and romance follows from reward; Opal, Irving, Growl and Topple stay
+(26 Dec 2026: Roland, lamb, lady, white, reward and youth now have a clear text, and romance follows from reward; Opal followed on 27 Dec; Irving, Growl and Topple stay
 open. See the section of 26 Dec below.)
 
 ## 26 Dec 2026: values of No. 10 from the War Department's drafts, and how Book No. 9 was corrected (Joshua Farrow, with Claude)
 
 Folder [`addition_2026-12-26/`](addition_2026-12-26/README.md); issues #4227, #4229 and #4249.
 
-- **Drafts on National Archives film M473** prove fourteen words of Cipher No. 10. New: Roland = Paymaster, Snow = steamers, Lamb and Lady = Norfolk, Reward = Lieutenant, White = arrest.
+- **Drafts on National Archives film M473** prove fifteen words of Cipher No. 10. New: Opal = General Martindale (27 Dec 2026, Hooker's telegram of 12 March 1863, roll 52 frame 330), Roland = Paymaster, Snow = steamers, Lamb and Lady = Norfolk, Reward = Lieutenant, White = arrest.
   Now with a further text: Flint, Madrid, Rusty, Ruffle, Quitman, Springs, Abner, and Youth (a word of No. 9). Romance follows from Reward by the printed pair.
-- **Eight of the twelve holes** in the nine telegrams "read in part" of 22 December are closed, and five of the nine have every code word (`addition_2026-12-26/readings.md`).
+- **Nine of the twelve holes** in the nine telegrams "read in part" of 22 December are closed, and six of the nine have every code word (`addition_2026-12-26/readings.md`).
   The counts in `profile.json` are those of 22 December.
 - **Three more telegrams in No. 10**: Burnside on the wharf at Aquia Creek, 5 September 1862; Halleck sends Burnside to Indianapolis, 21 March 1863; Halleck asks for steamers for Grant, 7 December 1862.
 - **Book No. 9.** Eight telegrams of July 1862 to June 1863 show words being given out by wire and a printing error, Jasper for both Culpeper and Chattanooga, that was never corrected in the surviving copy (mssEC 67).
 - Telegrams in Book No. 9 from the same issues are in `../eckertno9`; those in the books of May and autumn 1863 in `../eckertdana1864`.
+
+## 27 Dec 2026: mssEC 23, and a table for the field cipher of June 1863 (Brice Dudout, with Claude agents)
+
+Folder [`addition_2026-12-27/`](addition_2026-12-27/README.md); its README has the two measurements, the first of which failed, and the limits.
+
+- **mssEC 23 is in three keys**: No. 10, No. 9, and from 5 June 1863 a field cipher between Hooker's headquarters and Pleasonton, Buford, Reynolds and Howard. Book No. 1 does not fit it.
+- **Field cipher**: 29 words from telegrams that the Official Records print (Wreathe = General, Whist = enemy, Wharf = cavalry, Watchman = Pleasonton). On pages opened after the table was fixed, 43 of 45 places agree with the print; all three keys together 156 of 161.
+- **24 entries with no printed text found**: 17 telegrams read, 5 read in part, one in clear, one note of the operators. Most of the ledger is in print.
+- Open: the 12 unprinted telegrams on the pages used to set up the method, the War Department's received ledgers as a source of clear copies, and Official Records I/27 part 2.
 
 ## 23 Dec 2026: Cipher Book No. 5 (Brice Dudout, with Claude agents)
 

@@ -8,7 +8,7 @@ Reading by Joshua Farrow (issue #4134); brackets set by script from the raw deco
 
 ## f. 75r
 
-⟦n'a oncques seulement presté l'oreille à aucune ouverture qui luy ait esté faict[e] au desadv[a]ntage dudit {Roy d'Escosse} et n'a volonté qu[e]lconque de le faire⟧ a l'advenir, au contraire ⟦elle veult, si {Royne d'Angleterre} est decedee, que vous l'accompagnie[z], assistie[z] et [… se/es a u i e z …] en son nom par tout où il ira et en tout ce qu'il fera, <52> que {France} vous mande ./.
+⟦n'a oncques seulement presté l'oreille à aucune ouverture qui luy ait esté faict[e] au desadv[a]ntage dudit {Roy d'Escosse} et n'a volonté qu[e]lconque de le faire⟧ a l'advenir, au contraire ⟦elle veult, si {Royne d'Angleterre} est decedee, que vous l'accompagnie[z], assistie[z] et [… se/es a u i e z …] en son nom par tout où il ira et en tout ce qu'il fera, {ainsy} que {France} vous mande ./.
 
 ⟧J'ay sceu par v(ost)re l(ett)re du dernier de ce moys la bonne oppinion que led(it)? Roy d'Escosse a de ma fidelité au service du Roy, de quoy Je luy suis grandement obligé. Je vous ^prie^ le remercier et le conforter en Jcelle aux ocasions qui s'offriront, luy disant que Je ne puis bien servir nostre Maistre que Je ne serve aussy au bien de ses aff(ai)res tant Je les affectionne.
 

@@ -10,8 +10,8 @@ or whose struck or doubtful group was admitted, by an AI agent looking at the sc
 hole (probable at best), because an AI re-read is not blind: *Juan* (after the first capitán), *ayudante*, *Antonio*
 (José Antonio), *Suárez*, *Agüero*, *capitán* (before Juan Manuel), *Jefe* and *Jacinto*. (en) before *este estado*
 is a word the cipher does not have (`58 82 91 | 61 12 58 61` = *tán este*), supplied for sense: it is neither read nor
-a hole and is not counted (README: the read share counts cipher words only). **112 cipher words, 27 holes, 85 sure
-(0.759)**, after a person (warrofua, issue #4024, 26 Dec 2026) read *siete* and *Suárez* on the scan; 29 holes, 83 sure
+a hole and is not counted (README: the read share counts cipher words only). **111 cipher words, 26 holes, 85 sure
+(0.766; 112 and 27 before 27 Dec 2026, when the 19 before *Lorenzo* was corrected to 12 and joined to *subtenientes*)**, after a person (warrofua, issue #4024, 26 Dec 2026) read *siete* and *Suárez* on the scan; 29 holes, 83 sure
 (0.741) after the blind second copy of issue #4024 (decision of 26 Dec 2026) made *Jefe*, *Juan* (after the first
 capitán), *Atanasio* and *Ruvalcaba* sure; 33 holes, 79 sure (0.705) before it. Before the decision: 113 words (with [en] as a hole), 26 holes, 87 sure.
 
@@ -23,7 +23,7 @@ Batallón [?diez] y siete: [?capitán] Juan [...].
 [?Batallón] [?veintitrés]: capitán Manuel R. Tellez, teniente Agustín [?Flores], sub⟨te⟩niente Atanasio Sa⟨las⟩
 y [?Jacinto] Robleda.
 Batallón veinticinco: capitán Antonio Loredo, ⟨segundo⟩ [?ayudante] Mar⟨ti⟩n [?Guzmán], teniente Juan Caro [?García],
-[?subteniente] [...] Lorenzo Pedraza y Jo⟨se⟩ [?Antonio] Ruvalcaba, Jo⟨se⟩ Suárez [?Agüero].
+[?subtenientes] Lorenzo Pedraza y Jo⟨se⟩ [?Antonio] Ruvalcaba, Jo⟨se⟩ Suárez [?Agüero].
 Comandancia militar: [?capitán] Juan Manuel [?Gutiérrez].
 Sobran⟨te⟩s ⟨que⟩ regresan a ⟨es⟩a capital: comandan⟨te⟩ Ignacio Pérez, capitán Juan Or⟨te⟩ga.
 Como ⟨los⟩ [?oficiales] ⟨que han⟩ pasado a ⟨los⟩ cuerpos indicados ⟨no están⟩ pagados ⟨lo⟩ [?mismo] ⟨que la⟩
@@ -55,8 +55,8 @@ Groups as in `transcription_v2.txt`; values from `key_K2.tsv`.
 - Guzmán: `98 87 53 17 39 62 91` = *lguzman*, an extra l (or an initial L.).
 - Caro García: `83 62 24 27 | 87 62 24 6? 76 62`; the group after *gar* is crossed by a pencil stroke and reads 62 or
   63; only 63 (c) gives García.
-- [?subteniente] [...]: `12 13 89 68 61` + clear *mi* (*ni*?) + `61 31 58 71` = *sudbe-mi-ente*; then 19 (v) alone
-  before Lorenzo, not understood.
+- [?subtenientes]: `12 13 89 68 61` + clear *ni* + `61 31 58 71 12` = *sudbe-ni-entes*. The last group is 19 (v) in the frozen
+  transcription and 12 (s) in both later copies and in a person's look at the scan (issue #4024, 27 Dec 2026).
 - Jefe: first group `84?` in the frozen transcription, 24 in marcelolacanna's; settled as 84 on the image by an AI
   agent (not blind): a hole. Jacinto: `84?` likewise (24 in marcelolacanna's): a hole.
 - ayudante: `62 15 53 69 62 21 58 71`; the frozen transcription and marcelolacanna's both have 63 (c) for the u; 53 is

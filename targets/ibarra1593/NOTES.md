@@ -15,6 +15,9 @@ que ha de acudir", "Supuesto el numero de ese exercito en Flandes ..."): partial
 `texts/no68_reading_b28.md`, 0.258 clean / 0.355 explicit holes (before 0.000). The other three-letter groups (pra,
 xur, gar, dur, var, tor, vis ...) were blank for the 1593 French decipherer too. `texts/no68_reread_log.md`.
 
+**27 Dec 2026: a decipherment of the time of no. 68 itself found** (Andrew Sabo, issue #4445): BnF fr. 3986 no. 33, f. 75. It gives
+eight more places of word codes and the addressee, Count Charles of Mansfeld. See the last section. Class unchanged.
+
 Status: not read (decoded, not read; reading audit 22 Oct 2026). Earlier: read in part — 224 of 598 groups read as sense (37.5%) with Tomokiyo's Feria-Mansfeld table (keyM.tsv) and one
 value added (57 = li); the three-letter word codes, which carry much of the sense, have no published table.
 
@@ -109,6 +112,7 @@ transcription `ct68.txt`; sense count `sense68.tsv` (the no. 68 rows of sessa159
 - [x] key-rebuild: keyM tested against 200 value-shuffled keys (-2.500 vs at most -3.378); unconstrained hill-climb rejected (collapses onto que); constrained fill accepts 57 = li, 64 (ha by context) not separated (5 Oct 2026)
 - [x] siblings (13 Nov 2026, PR #548): Feria's f. 143 transcribed and aligned with its decipherment f. 131v: 89 = yu, 77 = pi, len = grand-; no other letter in this key is known in fr. 3984
 - [ ] still to try: the Feria correspondence in other volumes (AGS Estado K 1587-1589, BnF fr. 3983-3999) for a nomenclature or another deciphered letter in this key
+- [x] siblings (27 Dec 2026, issue #4445): the decipherment of the time of no. 68 itself is fr. 3986 f. 75; it leaves about half of the word codes as dots
 - [x] retry: all 20 cipher lines transcribed (ct68.txt) and decoded with keyM + 57 = li; each line scored for sense (sense68.tsv); b28 re-decode with the crib values, marks re-read on the image
 
 ## Next
@@ -155,3 +159,22 @@ beforehand. The control (`marks68.py`) gives 0.633 of the letters in Spanish wor
 times only, committed after the measure; one departure, 95 = ru and 30 = ju, stated in the reading file). 13 + v-mark is
 not always ze: on f. 130 L07 and L21 it is don ("a donde V.E.", "ira donde V.E."; review of PR #3029), and the image does
 not separate the two signs reliably. 77 occurs once in no. 68 (l. 17), not twice: the sign once read 77 in l. 14 is II.
+
+## 27 Dec 2026: the decipherment of the time, BnF fr. 3986 f. 75 (found by Andrew Sabo, issue #4445)
+
+Andrew Sabo found that no. 33 of fr. 3986 (f. 75, ink number 74; Gallica btv1b9060631k, view 139) is a decipherment of the time of
+no. 68. The BnF inventory gives its date as 20 July (quoted by the contributor); the leaf has "De Paris A 10 de Julio", and its text
+follows no. 68 from the first line to the last. A struck line, upside down, reads "Al conde Carlos de Mansfelt": the addressee.
+Checked here on the Gallica image; transcription `texts/f75_decipherment.txt`, reading with its words `texts/no68_reading_f75.md`.
+
+The clerk had the syllables but few word codes: unknown groups stand above a row of dots.
+
+- **Words he wrote:** var = para (L14, L20), denp° = franceses (L11), den + x = francesa (L20), çil° = cavallos (L12), ce = como (L17),
+  vir = Paris (L18), xur = mas, "but" (L12; dots at L18 and L19); xen = infanteria (all three places) and "dañaria" (L08) confirmed.
+- **Not settled:** mon = armada at L13, dots at L22 (gente also fits); vis = exercito at L14, dots at L19; pra = "nueva" at L07
+  (twice) and L09, dots at L19 and L21, which does not support V.S.a but does not fit the sentences either; ú = "castello", one place.
+- **Count:** 60 places of word codes, 42 different codes (II and 24= apart). With a word of the time: 9 before, 17 now.
+- **Share:** 300 of the 352 words of the cipher part have no open code and no doubtful syllable (85%), but nearly every sentence
+  still has a hole (1 of 18 is clean). The class was not changed.
+- **Checked by the contributor, negative:** A. Bernard, *Procès-verbaux des États généraux de 1593* (1842); fr. 3983 nos. 102, 103
+  and 109 are in a different table (23 = de).

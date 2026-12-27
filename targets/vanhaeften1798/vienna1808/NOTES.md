@@ -10,6 +10,11 @@ of No 48, read from the scan at the review, so where the text below says that it
 two places looked at again on scan 239R of No 55: L09.4, typed `88:`, stands as 88 with a ring, and L08.14, typed `93+`,
 may be `83+`. The transcription is left as typed, because the alignment and the key depend on it.
 
+**Added 27 December 2026 (B. Dudout, with a Claude agent).** Inv. 250 Nos 10, 17 and 19 are transcribed, with their
+decipherments, in `../merged/inv250/` (PR #4326), and a table that joins this key with the others is in `../merged/`
+(`merged_key_v2.tsv`). The places below that said otherwise are corrected and marked "27 Dec"; the machine counts and
+all other figures of Team CIARA are as they were.
+
 Dispatches of the Dutch envoy at Vienna, in a Croiset-style marked numerical code. Every coded letter found in the
 two volumes has a decipherment of the time filed with it, so the texts are not new: the class proposed is **already
 solved**, method **read from existing decipherment**. What this folder adds: the cipher and the decipherment of four
@@ -493,19 +498,21 @@ What this means:
   BY 4.0. By the shared values, about one in six of ours is a group off or under a misread mark, so some of these will
   be wrong too. The places each comes from are in `key-places.tsv`.
 - **`key-stage1.tsv` is not changed.** It is the key the hold-out test was run with, and its 122 values are the ones
-  of issue #3908 that PR #4013 compared. A key merging ours with v4 has not been made.
+  of issue #3908 that PR #4013 compared. A key merging ours with v4 was made for the No 17 comparison
+  (`no17-test/key-stage2.tsv`), and a table joining all the published ones is in `../merged/` (27 Dec).
 
 ## Other letters in this code
 
 Eight coded letters from Vienna, 1808-1809, are known in this code, all in inv. 249-250: the five above (No 48 as its
-cipher only) and these three. No 17 has since been typed for the comparison above (`no17-test/`); Nos 10 and 19 are
-not transcribed. Van Haeften's own letters, the rest of this entry, are not counted here.
+cipher only) and these three. No 17 has since been typed for the comparison above (`no17-test/`). All three, with
+their decipherments, are transcribed in `../merged/inv250/` (27 Dec). Van Haeften's own letters, the rest of this
+entry, are not counted here.
 
 | Letter | Scans | Groups | Decipherment of the time |
 |---|---|---|---|
-| 250 No 10, 18 Feb 1809 | 48R-52L | 1,031 (machine count) | Dutch |
+| 250 No 10, 18 Feb 1809 | 48R-52L | 1,017 typed in `../merged/inv250/` (machine count 1,031) | Dutch, 49R-50R, typed there |
 | 250 No 17, 4 Mar 1809 | 62R-63L | 453 typed (machine count 465) | Dutch, 63R-64R, typed |
-| 250 No 19, 11 Mar 1809 | 77R-81L | 834 (machine count) | Dutch |
+| 250 No 19, 11 Mar 1809 | 77R-81L | 829 typed in `../merged/inv250/` (machine count 834) | French, 78R-79R, typed there |
 
 Machine counts run about 10 percent low on left-hand pages (No 17's ran high: 465 against 453 typed). Every coded letter found has a decipherment of the time.
 No letter in this code without a decipherment has been found in inv. 249-250.
@@ -562,12 +569,14 @@ a place: 120 values. No other mark was looked at again.
 
 ## Remaining gaps
 
-- Inv. 250 Nos 10 and 19 (about 1,865 groups by machine count), each with a Dutch decipherment - blocker: workable.
-  Not transcribed or aligned. By the hold-out, each would share about 15 percent of its groups with the key and add
-  values of its own. No 17 is typed (`no17-test/`) and compared with a merged key, not aligned word by word; its 94
+- Inv. 250 Nos 10 and 19 (about 1,865 groups by machine count; 1,017 and 829 typed), with a Dutch (No 10) and a
+  French (No 19) decipherment - blocker: workable. Transcribed and aligned in `../merged/inv250/` (27 Dec), not with
+  the key of this folder alone. No 17 is typed (`no17-test/`) and compared with a merged key, not aligned word by word; its 94
   groups with no value in that key are open.
 - The No 17 comparison is not blind (section "No 17") - blocker: workable. A second typing of its cipher by an agent
-  that has not seen the strip, scored with the same key and scorer, would make it blind.
+  that has not seen the strip, scored with the same key and scorer, would make it blind. A second typing now exists,
+  `../merged/inv250/no17-cipher.txt`: 451 of the 453 groups are the same (27 Dec). They differ at L02.15 (120o here,
+  140o there) and L16.12 (781+ here, 751+ there), not settled on the scan. It has not been scored with `score.py`.
 - Table v4's 838v junij and 218: tia (both probable) fit none of their places in No 17, where 838v stands at weer
   three times (section "No 17") - blocker: workable. Found after the scoring; not checked on another letter.
 - Inv. 249 No 48's decipherment (the Dutch slip on 192R, 84 words) - blocker: workable. Typed since 26 Dec in
@@ -588,7 +597,7 @@ a place: 120 values. No other mark was looked at again.
 
 - [x] siblings: inv. 248-250 surveyed; eight coded letters in this code; four transcribed with their decipherments,
   No 48's cipher typed (its decipherment not typed), No 17 typed with its decipherment for the comparison (not
-  blind), Nos 10 and 19 not
+  blind), Nos 10 and 19 not by us; all three are in `../merged/inv250/` (27 Dec)
 - [x] clear-pages: every coded letter found has a decipherment of the time. No 48's is a full Dutch decipherment; we
   first misread it as a French extract only, and corrected that on 26 Dec
 - [x] known-keys: Croiset's 1803 St Petersburg key (item 34313) and the codebook R1035 compared: neither is this key.

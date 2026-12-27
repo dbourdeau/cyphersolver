@@ -100,3 +100,8 @@ Candidate frames, none verified:
 - Known keys: the Glagolitic alphabet itself; the four transformations above.
 - Print: Gorskii-Nevostruev 1917, Speranskii 1929, Svodnyi katalog 1984 and the 2009 survey all leave it unread.
 - Retry: a photograph of f. 176v from GIM would settle the shapes of signs 1, 9, 14 and 16.
+
+## Reading in print (noted 27 December 2026)
+
+N. V. Butskikh, *Drevnerusskaya kriptografiya* (2024), no. I.7, pp. 21 and 338, reads the note with gaps. A sign-by-sign comparison on the drawn copy
+(`research/sweep_2026-12-27_slavic_georgian_byzantine/README.md`) finds Butskikh's values better at eight signs, and three signs open. No photograph was seen.

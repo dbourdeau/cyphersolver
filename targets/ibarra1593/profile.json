@@ -10,15 +10,15 @@
    "date": "10 de julio 1593",
    "year": 1593,
    "country": "Spain",
-   "route": "Paris (Diego de Ibarra) -> the Duke of Feria's correspondence",
+   "route": "Paris (Diego de Ibarra) -> Count Charles of Mansfeld",
    "language": "Spanish",
    "pages": 1,
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
-     "none"
+     "separate collection"
     ],
-    "partial": false
+    "partial": true
    },
    "length": {
     "tokens": 598,
@@ -73,7 +73,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Tomokiyo's key image (cryptiana spanish3.htm) reconstructed from other letters, without the nomenclature; no published reading of this letter",
+   "where": "Tomokiyo's key image (cryptiana spanish3.htm) reconstructed from other letters, without the nomenclature; no published reading of this letter. A partial decipherment of the time (BnF fr. 3986 f. 75) was found on 27 Dec 2026 by Andrew Sabo, issue #4445, after the work on the key",
    "found": "during attempt",
    "used": true
   },
@@ -268,6 +268,15 @@
    ],
    "result": "partial",
    "what": "no. 68 transcribed again with the clerk's marks (texts/ct68_marks.txt). From f. 130 against f. 131: 13 + v-mark = ze (don at two places of f. 130, L07 and L21), 12 + v-mark = zi, 67 = qui (not quo); by the sense, pra = V.S.a (six places here, one in f. 143). Reading texts/no68_reading_marks.md. The measure failed (protocol and hash in protocol_marks/, added after review; dating by local file times only): 0.212 clean sentences (7/33) against 0.258 before and a bar of 0.358. Control marks68.py: 0.633 of the letters in Spanish words with the marks, 0.501 without, at most 0.327 for 200 shuffled keys. Class unchanged."
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "crib",
+   "technique": [
+    "crib testing"
+   ],
+   "result": "partial",
+   "what": "Andrew Sabo (issue #4445) found the decipherment of the time of no. 68, BnF fr. 3986 f. 75, with the addressee, Count Charles of Mansfeld. Transcribed from the Gallica image by the maintainers' AI agent (texts/f75_decipherment.txt). Words for var, denp, den, cil, ce, vir and, at one place, xur; mon, vis and pra not settled. 300 of 352 words of the cipher part without a hole (85%), 1 of 18 sentences clean (texts/no68_reading_f75.md). Class unchanged."
   }
  ],
  "outcome": {
@@ -291,7 +300,7 @@
    {
     "item": "no. 68, f. 145: 374 of 598 groups unread",
     "blocker": "no-key-material",
-    "detail": "the three-letter nomenclature (dur, hes, gar, rom, vul, cil, var, vis, tor, xur ...) is published nowhere and no crib fixes it (f. 130 and f. 143 with their 1593 decipherment fix xen, pun, mon, tel, fon, dir, Vas, len; ner and gur are placed by context only and count as holes); 77 = pi from f. 143, but its one occurrence in no. 68 (l. 17; the sign of l. 14 is II) gives no sense; 95, 200T, 800T unplaced; diacritic finals dropped in ct68.txt, restored in texts/ct68_marks.txt (22 Dec 2026)"
+    "detail": "the three-letter nomenclature (dur, hes, gar, rom, vul, cil, var, vis, tor, xur ...) is published nowhere and the decipherments of the time fix only part of it (fr. 3986 f. 75, found 27 Dec 2026: var, denp, den, cil, ce, vir and xur at one place; f. 130 and f. 143 with their 1593 decipherment fix xen, pun, mon, tel, fon, dir, Vas, len; ner and gur are placed by context only and count as holes); 77 = pi from f. 143, but its one occurrence in no. 68 (l. 17; the sign of l. 14 is II) gives no sense; 95, 200T, 800T unplaced; diacritic finals dropped in ct68.txt, restored in texts/ct68_marks.txt (22 Dec 2026)"
    }
   ],
   "provenance": "mixed",
@@ -315,6 +324,13 @@
     "date": "2026-11-13",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/548",
     "note": "Feria's letter f. 143 (150 cipher groups) transcribed in two passes and aligned with its 1593 decipherment f. 131v: 89 = yu, 77 = pi (with the loop, pli), len = grand- held by the decipherment; ner = necesidad and gur = -mente placed by context (texts/f143_alignment.md)"
+   },
+   {
+    "who": "sabo",
+    "role": "identification",
+    "date": "2026-12-27",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4445",
+    "note": "Found the decipherment of the time of no. 68 (BnF fr. 3986 f. 75) and the addressee; word codes var, denp, den, cil, ce, vir, xur from it; with Claude; CC BY 4.0"
    }
   ],
   "texts": [
@@ -326,7 +342,8 @@
     "decryption": [
      "texts/no68_decryption.md",
      "reading68.md",
-     "texts/no68_reading_marks.md"
+     "texts/no68_reading_marks.md",
+     "texts/no68_reading_f75.md"
     ],
     "summary": "Ibarra writes from Paris during the Estates of 1593 in the Feria-Mansfeld cipher: the messenger he is despatching, cavalry awaited, 'no estamos desesperados', peril, and help that might come with the cavalry. The three-letter word codes, which carry much of the sense, have no published table and stay unread.",
     "language": "es",

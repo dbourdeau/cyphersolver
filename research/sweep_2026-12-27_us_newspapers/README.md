@@ -66,7 +66,10 @@ Klaus Schmeh and colleagues say they have collected hundreds of encrypted advert
 
 - About 1,800 more Herald issues in the same collection. At the rate seen here, two in 223, that would bring roughly 15 more notices of this kind
   (a loose range of about 2 to 55), for about 1,800 image requests and a reading by eye.
-- Companions to the "101" notice: 1871 front pages, starting with 10-30 June. This is the best-aimed next step.
+- Companions to the "101" notice. **Will Williams (with Claude) read the front-page personals of 45 issues, 1 June to 20 July 1871, by eye and reports no
+  other notice to or from "101" or "MPL" and no other enciphered notice** (comment on PR #4395, 27 Dec 2026; not re-read here). Not covered by that reading:
+  26 June (personals not in column 1), the blurred start of 9 and 14 July, the cut right edge of 12 June, 5 and 8 July, and 4, 5, 11, 18 and 25 June (not in the
+  collection). What remains is 1871 before June and after 20 July.
 - **1887.** The Plainfield Evening News of November 1887 (archive.org `pevening_1887-11`) mentions "a series of cipher 'personals' in The Herald". That year is not in
   this collection; it needs another source for the Herald.
 - Inside-page personals of the 16 issues above and of 14-30 June 1869.

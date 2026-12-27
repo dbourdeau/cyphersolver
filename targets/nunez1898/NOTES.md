@@ -32,6 +32,10 @@ Ten words stand with their phrase on one line of the OCR. *Attributor*, *Adaly* 
 
 Pencil lines stand under two or three letters of most code words, and a cross above *afftandis*. Their purpose is not known. No person has checked the copy.
 
+## Second copy (issue #4466, 27 December 2026)
+
+Claude agents for Brice Dudout copied the coded cable from the scan before they opened the key. 10 of the 13 code words are spelled as here, among them the three slips *blendzeng*, *afftandis* and *abmitatote*. Three differ: *Armericz*, *arthonic* and *barricassi* there, *Armeriez*, *arthonie* and *bazzicassi* here. The code book has our three as entries, so nothing changes. They found ten words again with their phrase in the OCR text of the book. The three words matched by counting (*attributor*, *adaly*, *abmitatote*) were not checked. That order is their own statement; the time-stamp is not from outside. One model, one pass. No person looked at the image.
+
 ## Remaining gaps
 
 None.
