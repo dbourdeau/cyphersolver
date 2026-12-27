@@ -1,6 +1,6 @@
 # Seven Japanese Army telegrams, 1877-1878, in the Army's kana tables nos. 1, 2, 5, 9 and 18 (JACAR)
 
-Status: in progress. 234 of 259 enciphered words sure (90.3%). Leads 12326, 12327, 12328 and 12329; the other three were assessed in `research/sweep_2026-12-12_jacar_kana`. Contributed by Brice Dudout with Claude agents, 26 December 2026 (PRs #4162, #4164, #4169).
+Status: in progress. 240 of 259 enciphered words sure (92.7%; 234 before the second look of 27 December 2026). Leads 12326, 12327, 12328 and 12329; the other three were assessed in `research/sweep_2026-12-12_jacar_kana`. Contributed by Brice Dudout with Claude agents, 26 December 2026 (PRs #4162, #4164, #4169).
 
 To do before a write-up: open the neighbouring records and check the printed literature (see Escalation).
 
@@ -10,10 +10,10 @@ The 22 tables are one published key: one alphabet in 22 shifts. So the three sub
 |---|---|---|---|---|
 | A | C09083745600, Kumamoto to Nozu, 18 Feb 1877 | 1 | 24/27 | the Kuma River area is left aside; the day rests on the garrison; plan to draw the enemy in and catch him in a pincer with the Kokura troops |
 | B | C09083745700, Tani to Nozu, 17 Feb 1877 | 9 | 11/13 | a report of a move out by land is not yet certain; all well at Kumamoto for the present |
-| C | C08052416600, Watanabe to Ibi, June 1878 | 2 | 22/32 | a visitor, probably the Minister of the Army, comes about the 12th; have quiet and secure lodgings ready |
-| D | C09081642500, three written pages, spring 1877 | 18 | 137/142 | an unnamed officer has sounded Ōkubo about the anxiety of Sanjō and Kido: no sign of unrest, but great worry that Kumamoto cannot be reached; the castle has rice |
+| C | C08052416600, Watanabe to Ibi, June 1878 | 2 | 23/32 | a visitor, probably the Minister of the Army, comes about the 12th; have quiet and secure lodgings ready |
+| D | C09081642500, three written pages, spring 1877 | 18 | 140/142 | an unnamed officer has sounded Ōkubo about the anxiety of Sanjō and Kido: no sign of unrest, but great worry that Kumamoto cannot be reached; the castle has rice |
 | E | C09082601100, partly in clear, spring 1877 | 5 | 19/21 | form a second brigade, strike the rebels from behind, send it to Nagasaki; the landing place will be decided here |
-| F | C09082601200, spring 1877 | 9 | 14/15 | about 800 dead and wounded up to yesterday |
+| F | C09082601200, Shizuma (Nankan) to Torio, 6 Mar 1877 | 9 | 15/15 | about 800 dead and wounded up to yesterday |
 | G | C09084923400, Kawamura (Hiroshima) to Hiraga, 16 Dec 1877 | 1 | 7/9 | how to word the endorsement on the merit records of captains who were not wounded and did nothing exceptional |
 
 ## What was known before
@@ -27,7 +27,8 @@ The 22 tables are one published key: one alphabet in 22 shifts. So the three sub
 - **Dates.** JACAR dates A 11 April and B 17 April 1877. The forms say 18 February and 17 February.
 - **Nozu** is the addressee of A and B (box 届), not the sender.
 - **川山**, the sender of A (box 出), is unidentified. The telegram left the Kumamoto office. It may be 樺山 (Kabayama, chief of staff of the Kumamoto garrison) taken down by sound; that is a guess.
-- **D, E and F** are not dated. The volumes are: 電信其他原稿 大阪三橋楼, 13 March to 4 April 1877 (C09081642500), and 発翰 of the corps headquarters (軍団本営), 3 March to 1 April 1877 (the other two). D speaks of the siege of Kumamoto as going on. No sender or addressee has been read.
+- **F** is dated and its two officers are named by a plain copy of the time (C09081763800, C09081881300; found 27 Dec 2026): Lt-Col. 静間 at Nankan to Lt-Gen. 鳥尾, 6 March 1877.
+- **D and E** are not dated, nor is the sheet of F. The volumes are: 電信其他原稿 大阪三橋楼, 13 March to 4 April 1877 (C09081642500), and 発翰 of the corps headquarters (軍団本営), 3 March to 1 April 1877 (the other two). D speaks of the siege of Kumamoto as going on. No sender or addressee of D and E has been read.
 
 ## System
 
@@ -93,12 +94,23 @@ D, E, F: One model copied the signs from the page images. Another copied them bl
 
 G: One model copied the signs and the gloss; a second copied both without being told of tables or meaning. A third model, given only the kana, the date and the ranks and posts of the two men, divided the text into the same words. No person has checked the signs or the Japanese.
 
+## Second look, 27 December 2026 (`second_look_2026-12-27/`)
+
+The 25 words not counted were taken up again. The criterion was written and hashed on our machine before any page image was opened in this round (no outside timestamp). 240 of 259 are now sure, not the 95% we hoped for.
+
+- **Signs.** 20 doubtful places were cut out and mixed with 71 control signs, 91 boxes without text or names. Three separate AI readers read them. Controls right: 66 to 71 of 71 (one reader fell under the 85% bar on D and was left out there). Settled for the word: 内務卿, 十五日 (D), 場所 (C), 勲功 (G). Settled against it: 処, 別働隊, 取設ケ, 御周旋, アレタシ, 随行, 命ゼラレタリ, 陸軍卿, マデ. The transcriptions are hashed and stay as they were: the corrected signs are C col. 4 last sign エ and D p. 2 col. 2 ヲ; also C col. 2 and col. 6 ヌ.
+- **Words chosen from the sense.** Three readers got the raw kana of A, B, D (page 1) and G without our reading. 県官 (D) was given by all three with no other word; 突キ, 十分, 誘キ入レ and 負傷 were not. シユツセム (C) was put to three new readers under an added rule: not counted.
+- **Plain copies of the time.** This route was added after the count stood at 239, and after the copy of F had turned up; the rule was then hashed. It gives 貴官 (F). 45 searches of the JACAR catalogue found no plain copy of the other six; most asked for three or four words at once, so a badly transcribed record can have been missed.
+- **Limits.** The readers are AI models, two of the three of the same family as the first copyist. 場所, 内務卿 and 勲功 rest on readers who agreed but marked themselves unsure. No person has looked.
+- **One wrong sign seen on the sheet** (処, 別働隊, ヨリ, 閑静, 下官): the README's one-digit rule was written for number codes, so these are not counted. Whether it should reach kana is for the maintainers; it would give 245.
+
 ## Transcription doubts
 
 - `ロ` (C, after the header) - read: ロ; checked: image, count; it is rounded and is most likely the separating circle: without it the sheet has the 110 signs it declares.
 - `ソ` (C col. 1, signs 7 and 9; col. 8) - read: ソ; checked: image, decode; the sense wants メ, ナ゛ and メ.
-- `ヲ` (C col. 2 and col. 6) - read: ヲ, or ヌ; checked: image, decode; same shape twice; ヌ gives 周旋 in col. 6.
-- `ユ` (C end of col. 4, end of col. 6, col. 8) - read: ユ; checked: image, decode; the sense wants エ, コ, コ. Unresolved.
+- `ヲ` (C col. 2 and col. 6) - read: ヌ since 27 Dec 2026 (ヲ before); checked: image, decode, blind readers; gives 出船 in col. 2, 周旋 in col. 6.
+- `ユ` (C end of col. 4) - read: エ since 27 Dec 2026; checked: image, blind readers (2 of 3), JACAR record; gives ヨ in 場所.
+- `ユ` (C end of col. 6, col. 8) - read: ユ; checked: image, decode, blind readers; the sense wants コ twice. Unresolved.
 - `キ` (C col. 5) - read: キ, or ホ; checked: image, decode, blind copy; ホ gives 取設ケ.
 - `サ゛` (C col. 6) - read: サ゛; checked: image, decode; the sense wants タ゛.
 - `チ` (C col. 7) - read: チ, written over another sign; checked: image, decode; the sense wants ム.
@@ -107,7 +119,7 @@ G: One model copied the signs and the gloss; a second copied both without being 
 - `ス゛` (A col. 3) - read: ス with one dot; checked: image, decode; gives イ with a mark.
 - `チ` (B col. 1, sign 5) - read: チ, or ケ; checked: image, decode; チ gives リ in 突...ヨリ.
 - `ヱ` (A col. 1) - read: ヱ; checked: image, decode; not in the tables, taken as エ, gives ワ in 球磨川.
-- `テ` (C09081642500 p. 2 col. 2) - read: テ, or ヲ; checked: image, blind copy, decode; the blind copy had ヲ first; ヲ gives 内務卿.
+- `テ` (C09081642500 p. 2 col. 2) - read: ヲ since 27 Dec 2026 (テ before); checked: image, blind copy, blind readers, decode; gives 内務卿.
 - `ナ` (p. 2 col. 4) - read: ナ, written over another sign; checked: image, decode; gives カ in 下官.
 - `レ゛` (p. 2 col. 4) - read: レ゛; checked: image, decode; gives ゾ in 想像.
 - `ツ` (p. 1 col. 9) - read: ツ; checked: image, decode; gives タ in 只ダ.
@@ -118,20 +130,18 @@ G: One model copied the signs and the gloss; a second copied both without being 
 
 ## Remaining gaps
 
-- C, ten words - blocker: workable; signs listed in reading_c.md. The clear text may be in the neighbouring records.
+- C, nine words - blocker: workable; signs listed in reading_c.md. The four records next to it hold no clear text of it (catalogue, 27 Dec 2026).
 - A, 鎮台 / 地帯, 十分, 誘キ入レ - blocker: workable; a printed or draft copy would decide.
 - B, ヨリ and 突キ - blocker: workable; same.
 - A, the sender 川山 - blocker: workable.
-- C09081642500: 処, 県官, 十五日, 内務卿, 取リ敢エズ - blocker: workable; signs in reading_18.md. The heading in cursive is unread.
+- C09081642500: 処, 取リ敢エズ - blocker: workable; signs in reading_18.md. The heading in cursive is unread.
 - C09082601100: 別働隊, マデ, and one blotted verb in the clear part - blocker: workable; a printed copy would decide.
-- C09082601200: 貴官 - blocker: workable.
 - G, 負傷 - blocker: workable; the kana are certain, the word is chosen from context.
-- G, 勲功 - blocker: workable; one small kana of the gloss is unclear.
 - G, what the records were for is not stated - blocker: workable; the reply, if kept, may be in the same volume (陸軍省-西南戦役第３旅団-M10-11-403).
 
 ## Escalation
 
-- [ ] siblings: C08052416900 (15 June 1878, Watanabe in Osaka) was opened and is about another matter; the records next to the seven were not opened
+- [ ] siblings: C08052416900 (15 June 1878, Watanabe in Osaka) was opened and is about another matter; C08052416800 and C09081763800 opened on 27 Dec 2026 (see above); 12 neighbours read in the catalogue only
 - [x] clear-pages: F and G carry their plain text; E and G are partly in clear; none in A, B, C, D
 - [x] known-keys: the 1877 Army tables fit all seven
 - [ ] print: Nagata 1989, the papers of Tani and Kabayama, the Kido diary, the Ōkubo papers, the National Diet Library and DECODE not checked

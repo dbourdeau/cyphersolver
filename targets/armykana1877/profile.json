@@ -170,14 +170,14 @@
   },
   {
    "id": "jacar-c09082601200",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "JACAR C09082601200 (NIDS, Ministry of Defense), 陸軍省-西南戦役軍団本営-M10-33-276",
-   "date": "3 Mar - 1 Apr 1877 (dates of the volume)",
+   "date": "6 Mar 1877 (plain copy of the time, JACAR C09081763800)",
    "year": 1877,
    "country": "Japan",
-   "route": "corps headquarters (軍団本営), outgoing -> not named",
+   "route": "Lt-Col. Shizuma (静間中佐) -> Lt-Gen. Torio (鳥尾中将)",
    "places": {
-    "from": "not on the sheet",
+    "from": "Nankan (南ノ関)",
     "to": "not on the sheet"
    },
    "language": "Japanese",
@@ -187,7 +187,7 @@
     "location": [
      "interlinear"
     ],
-    "source": "plain text of the time in bold columns beside the cipher columns, on the same sheet"
+    "source": "plain text of the time in bold columns beside the cipher columns, on the same sheet; also in clear in JACAR C09081763800"
    },
    "length": {
     "tokens": 43,
@@ -271,7 +271,7 @@
   ],
   "attack": "key from archive",
   "first_date": "2026-12-26",
-  "last_date": "2026-12-26",
+  "last_date": "2026-12-27",
   "human_role": "Brice Dudout chose the targets and set the rules; Claude agents copied the signs, ran the test and wrote the readings. No human has checked the signs or the Japanese.",
   "models": [
    "Claude Opus 5.6 (Anthropic): first copy, test, reading",
@@ -382,6 +382,15 @@
    "kind": "verification",
    "what": "Review: the three folders of PRs #4162, #4169 and #4164 joined in one, because the 22 tables are one published key. All scripts rerun with the same output.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Second look at the 25 words not counted, by a criterion hashed first (second_look_2026-12-27/): 20 doubtful places read blind by three AI readers among 71 control signs; words chosen from the sense put to three readers of the raw kana; search of the JACAR catalogue for plain copies. Six words settled: 場所, 内務卿, 十五日, 県官, 勲功, and 貴官 by a plain copy of the time (C09081763800). 240 of 259; 視察 in C is withdrawn for 出船, not counted.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -400,10 +409,10 @@
    "catalogue correction",
    "sender or date identified"
   ],
-  "fraction_read": 0.903,
+  "fraction_read": 0.927,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Sure enciphered words only, from the reading files: 24/27, 11/13, 22/32, 137/142, 19/21, 14/15, 7/9 = 234/259.",
+  "fraction_read_source": "Sure enciphered words only, from the reading files: 24/27, 11/13, 23/32, 140/142, 19/21, 15/15, 8/9 = 240/259 (234 before the second look of 27 Dec 2026).",
   "verification": [
    "contemporary decipherment",
    "key confirms",
@@ -485,8 +494,8 @@
     "language": "ja",
     "state": "read in part",
     "cipher_words": 32,
-    "holes": 10,
-    "read_share": 0.688,
+    "holes": 9,
+    "read_share": 0.719,
     "summary": "A senior visitor, probably the Minister of the Army, is coming about the 12th; Ibi is asked to have quiet and secure lodgings ready.",
     "reading_review": {
      "grade": "B",
@@ -506,8 +515,8 @@
     "language": "ja",
     "state": "read",
     "cipher_words": 142,
-    "holes": 5,
-    "read_share": 0.965,
+    "holes": 2,
+    "read_share": 0.986,
     "summary": "An unnamed officer sounds Ōkubo in confidence: no sign of unrest, but great worry that Kumamoto cannot be reached; the castle has rice, and he sees nothing unusual in the ministers.",
     "reading_review": {
      "grade": "A",
@@ -540,16 +549,16 @@
    },
    {
     "doc": "jacar-c09082601200",
-    "label": "Corps headquarters: about 800 dead and wounded (table 9)",
+    "label": "Shizuma (Nankan) to Torio, 6 Mar 1877: about 800 dead and wounded (table 9)",
     "transcription": "seinan/no9_pairs.txt",
     "decryption": "seinan/decryption.txt",
     "reading": "seinan/reading_9.md",
     "translation": "seinan/translation_9.md",
     "language": "ja",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 15,
-    "holes": 1,
-    "read_share": 0.933,
+    "holes": 0,
+    "read_share": 1.0,
     "summary": "The dead and wounded up to the day before come to about eight hundred, reported for the addressee's own information.",
     "reading_review": {
      "grade": "A",
@@ -569,8 +578,8 @@
     "language": "ja",
     "state": "read in part",
     "cipher_words": 9,
-    "holes": 2,
-    "read_share": 0.778,
+    "holes": 1,
+    "read_share": 0.889,
     "summary": "Hiroshima asks how to word the endorsement on the merit records of captains who were not wounded and did nothing exceptional, and wants an urgent reply.",
     "reading_review": {
      "grade": "B",
@@ -584,9 +593,9 @@
   "key_file": "key.tsv",
   "gaps": [
    {
-    "item": "C: ten words need a changed sign or are uncertain, among them the visitor's title",
+    "item": "C: nine words need a changed sign or are uncertain, among them the visitor's title",
     "blocker": "workable",
-    "detail": "listed sign by sign in reading_c.md; a Japanese reader on the page image, or the clear text of the telegram in the neighbouring records, could settle them"
+    "detail": "listed sign by sign in reading_c.md; three blind readers of 27 Dec 2026 confirmed most of the signs that do not fit; the four neighbouring records hold no clear text of it"
    },
    {
     "item": "A: 鎮台 / 地帯, 十分, 誘キ入レ",
@@ -604,7 +613,7 @@
     "detail": "possibly 樺山 (Kabayama, chief of staff at Kumamoto) taken down by sound; not proved"
    },
    {
-    "item": "C09081642500: 処, 県官, 十五日, 内務卿, 取リ敢エズ; the cursive heading",
+    "item": "C09081642500: 処, 取リ敢エズ; the cursive heading",
     "blocker": "workable",
     "detail": "signs listed in reading_18.md; a Japanese reader on the page image could settle them"
    },
@@ -614,19 +623,9 @@
     "detail": "one sign off each; a printed copy would decide"
    },
    {
-    "item": "C09082601200: 貴官",
-    "blocker": "workable",
-    "detail": "the cipher sign beside キ is written over"
-   },
-   {
     "item": "Hiroshima: 負傷 (wounded)",
     "blocker": "workable",
     "detail": "kana certain, word chosen from context"
-   },
-   {
-    "item": "Hiroshima: 勲功 (merit)",
-    "blocker": "workable",
-    "detail": "the table gives ク; the small kana beside it looks like リ or a ク without its top bar"
    }
   ],
   "parts": [
