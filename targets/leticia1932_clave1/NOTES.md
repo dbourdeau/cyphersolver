@@ -2,7 +2,7 @@
 
 Status: in progress (maintainer review, 9 Dec 2026, round 28; 17 Dec 2026, PR #2622). No. 143, Pasto No. 17, Tunja No. 359 and,
 since 17 Dec 2026, Of. No. 13 (GARV..2.3.2 ff. 75r-76r) and No. 358 (GARV..2.4.1 f. 46r) are deciphered with the War Ministry's
-Clave No. 1: 231 of 246 cipher words certain (0.939), under the 95% bar. Still held in progress (17 Dec 2026): the RFC 3161 tokens
+Clave No. 1: 233 of 246 cipher words certain (0.947; 231 before 27 Dec 2026), one word under the 95% bar. Still held in progress (17 Dec 2026): the RFC 3161 tokens
 of the C02 test are not in the repository, and the readings of the two added telegrams have no second reading of the images.
 Split from `leticia1932` (one key, one entry).
 
@@ -50,13 +50,13 @@ reading), not an order of Paz.
 ## Transcription doubts
 
 - No. 359, '8/' (81 with the 1 struck out; q14 of ../leticia1932/proofreading_c03.txt) - read: 8 (i, 'actividad'), corrected from 'actlvidad'; checked: image (Brice Dudout, by eye, 9 Dec 2026), decode.
-- No. 359, '01' before '8,31' (q15 of ../leticia1932/proofreading_c03.txt) - read: 01 (= s), so the cipher gives 'sirigido' and 'dirigido' is made probable (was certain); checked: image (Brice Dudout, by eye, 9 Dec 2026), decode.
+- No. 359, '01' before '8,31' (q15 of ../leticia1932/proofreading_c03.txt) - read: 01 (= s), so the cipher gives 'sirigido' and 'dirigido' is made probable (was certain); checked: image (Brice Dudout, by eye, 9 Dec 2026), decode. Since 27 Dec 2026 counted as read by the one-digit rule (below).
 - No. 143 and Pasto No. 17 - none listed by the contributor; checked: image (contributor's agents), decode (every number gives a letter of a Spanish word); not re-checked in the review.
 
 ## Remaining gaps
 
-- No. 359: three probable words and one unresolved number; Pasto No. 17: two probable words - blocker: illegible; proofread by Brice Dudout (`../leticia1932/proofreading_c03.txt`).
-- Of. No. 13: 7 probable words; No. 358: 2 probable words - blocker: illegible; clerk's slips or doubtful numbers; no second reading of the images.
+- No. 359: two probable words and one unresolved number; Pasto No. 17: two probable words - blocker: illegible; proofread by Brice Dudout (`../leticia1932/proofreading_c03.txt`).
+- Of. No. 13: 7 probable words; No. 358: 1 probable word - blocker: illegible; clerk's slips or doubtful numbers; no second reading of the images.
 
 ## Escalation
 
@@ -89,6 +89,22 @@ In `profile.json` the two new texts were entered as "decoded, not read": the rep
 - `translation_ext.md` corrected: No. 358 read with its clear words ("needs watching because he likes drink"; "makes himself respected and liked by his subordinates"); in Of. No. 13 "del Diviso" is marked as probably the place El Diviso (Nariño), not "the Division" (not checked against a gazetteer).
 - `verification/GEL-TRANSCRIPTION.sha256`: the line for `scripts/segmentation_of13.py` (an earlier version of the script) is removed. The script is the word-by-word reading aid, not part of the shuffled-key measurement (`scripts/cles_melangees.py`); its committed hash is in `verification/SHA256-scripts-et-resultat.txt`.
 - The shuffled-key control without a held-out portion is accepted for these two short texts because the key was already validated on No. 143 and Pasto No. 17 (C02) and is a known key applied to siblings (maintainers' decision, 17 Dec 2026). It is not a general rule: it does not replace a held-out test when a key is recovered.
+
+## One-digit slips (27 Dec 2026)
+
+README Conventions, 14 Nov 2026: a group one digit off counts as read when the key is the surviving period key, a single
+digit changes, and the other groups of the word are read from the key; the slip must be seen on the image.
+
+| Piece | Word | Written | Wanted | Image | Count |
+|---|---|---|---|---|---|
+| No. 359 | dirigido | 01 = s | 91 = d | 0 confirmed by eye, 9 Dec 2026 | read |
+| No. 358 | cumplido | 01 = s | 91 = d | 0 confirmed on the sheet of 17 Dec 2026, 4 of 4 controls | read |
+| Of. No. 13 | dirigióse | 83 = h | 88 = s, or 81 = l (dirigióle) | 83 confirmed on the same sheet | hole: two one-digit corrections, two words |
+| No. 359 | tanto | 11 = l | 20, 49, 78 or 95 = t | not in doubt | hole: two digits off |
+| No. 359 | reglamentos | 41 = g | 4, 1 = o, s | one number, same sheet | hole: a group is missing |
+
+The 01 = 91 cases were left on 17 Dec 2026 as a decision to take; they are now taken by the rule, not by the sheet, whose own
+rule gave them nothing. 231 + 2 = 233 of 246 (0.947).
 
 ## Follow-up, 18 Dec 2026: RFC 3161 tokens and second reading (the two points left open after PR #2622)
 
