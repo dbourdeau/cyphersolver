@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "target": "ernst1539",
+  "title": "Dukes Ernst and Franz of Brunswick-Lüneburg to the Elector of Saxony and the Landgrave of Hesse, Celle, 14 and 16 April 1539: bands of soldiers and the Emperor, partly in cipher",
+  "documents": [
+    {
+      "id": "hstam-3-1495-april1539",
+      "read": "read in part",
+      "shelfmark": "Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv Landgraf Philipp) Nr. 1495, images 0013 to 0020",
+      "date": "14 and 16 April 1539",
+      "year": 1539,
+      "country": "Germany",
+      "route": "Duke Ernst (14 April) and Dukes Ernst and Franz (16 April) of Brunswick-Lüneburg -> Elector John Frederick of Saxony and Landgrave Philip of Hesse",
+      "places": {
+        "from": "Celle",
+        "to": "unknown"
+      },
+      "language": "German",
+      "pages": 10,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Notes of the time above the cipher words; their words are in copies.tsv.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 710,
+        "distinct": 28,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Hessisches Staatsarchiv Marburg, public viewer, images saved by hand; not reproduced",
+        "image_quality": "fair",
+        "notes": "Two AI copies of all words with the notes of the time in sight. The twelve figures that the second reader called doubtful were shown alone, among twelve clear ones, to a third AI reader without the notes. Settled by a fixed rule (decode.py). 11 words have an unsettled figure (doubts.tsv)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "nomenclator"
+    ],
+    "summary": "Each letter is a number from 2 to 40, rising with the alphabet but for small exchanges. Seven signs stand for whole words, the Emperor, the soldiers, the horsemen and the Protestant estates among them. The words are kept apart.",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": 28,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": 7,
+      "kinds": [
+        "names",
+        "common words"
+      ]
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "not applicable",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "Notes of the time above the cipher in Nr. 1495. No printed edition was found in a web search.",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "known plaintext"
+    ],
+    "attack": "known plaintext",
+    "human_role": "Andrew Beling directed the work and saved the images by hand from the archive's viewer. AI agents did the rest. No person has checked the signs against the images.",
+    "tools": [
+      "decode.py",
+      "count.py",
+      "holdout.py",
+      "replay.py (docs/_replay.py)"
+    ],
+    "models": [
+      "AI agents (model not named)"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-26",
+    "last_date": "2026-12-26"
+  },
+  "solution": [
+    {
+      "date": "2026-12-26",
+      "kind": "transcription",
+      "what": "Andrew Beling, with AI agents: all 140 cipher words and the notes above them copied twice, by two readers; the figures agree but for one missing dot.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "crib",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Andrew Beling, with AI agents: 21 number values and seven word signs taken from the notes of the time above the figures.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "sibling key",
+      "what": "Andrew Beling, with AI agents: the key sheet of October 1540 in the same file and Duke Ernst's key of 1534 compared; the values differ.",
+      "result": "ruled out"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "control",
+      "what": "Andrew Beling, with AI agents: values built again from the first letter alone read 34 of the 45 number words of the second exactly as the notes, 10 more but for spelling (holdout.py); 1000 shuffled keys give at most 19 of 128 words (count.py).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "verification",
+      "technique": [
+        "manual reconstruction"
+      ],
+      "what": "Andrew Beling, with AI agents: all 140 words and the clear text compared with the images by an agent that had built none of it; no figure changed, the notes corrected.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "reading",
+      "what": "Andrew Beling, with AI agents: 128 of 140 words from the image alone, 138 with a doubtful figure settled by the sentence, two from the notes of the time; both letters read in full, clear text included; English translation.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "already solved",
+    "key": "recovered",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "The values come from the notes of the time above the cipher words. 2 of the 140 words in the reading are known only from the notes, and are in brackets.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "first_break": false,
+    "fraction_read": 0.914,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "count.py: 128 of 140 cipher words with every figure settled on the image; 138 (0.986) with 10 words in which only one of the possible shapes of a doubtful figure makes sense; 2 known only from the note of the time.",
+    "verification": [
+      "contemporary decipherment"
+    ],
+    "provenance": "contributed",
+    "key_evidence": "Number values built from the letter of 14 April alone read 34 of the 45 number words of 16 April exactly as the notes, and 10 more but for spelling (holdout.py). 1000 keys with the values shuffled give at most 19 of the 128 words, mean 1.1 (count.py).",
+    "credits": [
+      {
+        "who": "contemporary",
+        "role": "prior solution",
+        "date": "1539",
+        "note": "the receiving side: notes above the cipher"
+      },
+      {
+        "who": "ajbeling",
+        "role": "new cipher",
+        "date": "2026-12-26",
+        "note": "Andrew Beling, with AI agents: the cipher located in the online images of Nr. 1495, saved by hand"
+      },
+      {
+        "who": "ajbeling",
+        "role": "key or decipherment used",
+        "date": "2026-12-26",
+        "note": "Andrew Beling, with AI agents: the key put together from the notes (key.tsv)"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-26",
+        "note": "Andrew Beling, with AI agents: transcription, reading and translation"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "11 words with one doubtful figure each",
+        "blocker": "needs-physical-access",
+        "detail": "Blotted figures, or figures crossed by the notes; the film shows no more at any enlargement. The words are known from the notes of the time."
+      },
+      {
+        "item": "the sign for the Bishop of Bremen",
+        "blocker": "too-short",
+        "detail": "It occurs once; its meaning rests on the note of the time."
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "texts": [
+      {
+        "doc": "hstam-3-1495-april1539",
+        "label": "Dukes Ernst and Franz to the Elector and the Landgrave, 14 and 16 April 1539",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "de",
+        "state": "read in part",
+        "read_share": 0.914,
+        "cipher_words": 140,
+        "holes": 12,
+        "cipher_markup": "⟦⟧",
+        "summary": "Bands of soldiers have overrun Lüneburg. The dukes report that the Emperor is said to be their lord, that there is word of 24,000 guilders for them, and that the Bishop of Bremen let them gather. They ask the Protestant princes for horsemen and advice.",
+        "note": "Read at the time. 0.914 is the count from the image alone: the holes are 10 words with a doubtful figure and two that only the note gives. With the doubtful figures settled by the sentence it is 138 of 140 (0.986)."
+      }
+    ]
+  }
+}
