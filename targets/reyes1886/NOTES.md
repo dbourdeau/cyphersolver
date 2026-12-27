@@ -205,3 +205,9 @@ the integration check of 12 Nov had already read (above): the attestation was on
 - `key_frozen.tsv`, `key.tsv` and the marks in `reading_634.md` are left as they are (the frozen key is the 524.1
   key; the marks show what it gives). The earlier sections keep the count of their day (5 of 12, 41.7%).
 - Still not attested: 12, 20, 40, 53, 82 (Remaining gaps).
+
+## Seven 1885 cipher/translation pairs (27 Dec 2026)
+
+See `siblings_1885/`: DLI.3.405-472 carry contemporary translations in the same key. The frozen key agrees with them
+on 918 of 943 sure occurrences; 14 more groups are confirmed (20 = p, 40 = g among them), 12 is in conflict, 53 is
+seen once, 82 is not met. Nothing above is recounted or regraded.
