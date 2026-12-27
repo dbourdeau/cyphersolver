@@ -2239,6 +2239,11 @@ PAGES = [
          blurb='The ambassador of Portugal hints that the King of France would make peace, if Ypres were given for Tournai. The Dutch ambassador in England will not hear of it, and asks Fagel to decipher the letter himself. Deciphered with the code book that survives in the Fagel family archive: 81 of 83 cipher words. Contributed by Jacob Houtrouw.',
          quote='&ldquo;om te sien of er kans om vast gestelde te esbranleren&rdquo;',
          rights='Text only: the scans (Nationaal Archief, The Hague) are linked, not reproduced; transcription, reading and translation by Jacob Houtrouw with Claude (issue #3900, CC BY 4.0)'),
+    dict(slug='heemskerck1676', footer_date='December 2026', label='Heemskerck and Chi&egrave;ze 1676', year='15 February 1676', y=1676.12, place='Madrid &rarr; the King of Spain', st='solved', stt='key from adjacent plaintext',
+         title='Heemskerck and Chi&egrave;ze to the King of Spain, Madrid, 15 February 1676 (NL-HaNA 3.01.18 inv. 387)',
+         blurb='The two Dutch envoys in Madrid end a memoir to the King in cipher: the States cannot pay the subsidies of the allies, and if the King cannot either, both should make a tolerable peace without showing their weakness. Key rebuilt from a memoir of the same volume deciphered in the margin at the time, tested on a third glossed page, then applied once: 76 of 76 cipher words. The same key opens Chi&egrave;ze&rsquo;s Spanish memorial of 6 April 1676, the instruction of 1675 and an extract of 1677. All were known in clear at the time; no first reading is claimed. By Brice Dudout and Andrew Beling, with AI agents.',
+         quote='&ldquo;l&rsquo;on tache &agrave; se sauver par une paix telle quellement raisonnable&rdquo;',
+         rights='Text only: the scans (Nationaal Archief, The Hague) are not reproduced; transcriptions, key and readings by Brice Dudout and Andrew Beling, with AI agents'),
     dict(slug='beuningen1676', label='Van Beuningen to Fagel', year='1676', y=1676.4, place='London &rarr; Gaspar Fagel', st='partial', stt='key from adjacent plaintext, partial',
          title='Coenraad van Beuningen to Gaspar Fagel, 23 May/2 June 1676',
          blurb='First partial reading of a letter without a contemporary decipherment. The key was rebuilt from sibling interlinear glosses in Nationaal Archief inv. 248, 249 and 250. The French plan against Den Briel and Hellevoetsluis, Du Plat and a doubtful informer emerge; strict coverage is 264/278 (94.96%), with 265/278 (95.32%) only conditionally. Five letters of 1674 were added later: 515 of 547 groups by the key alone, and four of them were deciphered at the time. A letter of October 1676 followed: 31 of 35 cipher words, no earlier reading known.',
@@ -7846,6 +7851,7 @@ IMAGES['leticia1932'] = None
 IMAGES['leticia1932-clave2'] = None
 IMAGES['hatzfeldt1641'] = None
 IMAGES['heemskerck1683'] = None
+IMAGES['heemskerck1676'] = None
 IMAGES['olivares1626'] = None
 IMAGES['nassau1620'] = None
 IMAGES['siguenza1554'] = None

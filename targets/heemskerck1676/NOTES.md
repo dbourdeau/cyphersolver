@@ -1,6 +1,6 @@
 # Heemskerck and Chièze to the King of Spain, Madrid, 15 February 1676
 
-A French memoir by the two Dutch envoys, Coenraad van Heemskerck and Sébastien de Chièze, sent in copy to Grand Pensionary Gaspar Fagel. Its last paragraph is in cipher: 370 numbers, 25 lines, with no decipherment on the page (Nationaal Archief, NL-HaNA 3.01.18 inv. 387, scan 0032).
+A French memoir by the two Dutch envoys, Coenraad van Heemskerck and Sébastien de Chièze, sent in copy to Grand Pensionary Gaspar Fagel. The King of Spain addressed is Charles II (Carlos II, king 1665–1700). Its last paragraph is in cipher: 370 numbers, 25 lines, with no decipherment on the page (Nationaal Archief, NL-HaNA 3.01.18 inv. 387, scan 0032).
 
 It says that the Dutch cannot pay the subsidies of the allies. If the King cannot pay them either, both should make a tolerable peace without letting their weakness show.
 

@@ -4926,6 +4926,14 @@
    "note": "Two to four neighbouring numbers for each letter, in alphabetical order from a = 6, 7 to z = 84, 85. targets/heemskerck1683/key.tsv."
   },
   {
+   "id": "k-heemskerck1676",
+   "label": "Number alphabet of the Dutch envoys in Madrid, 1676: 0-92, three numbers a consonant",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout (with Claude Opus agents)",
+   "year": 1676,
+   "note": "Rebuilt from the marginal decipherment of the time on NL-HaNA 3.01.18 inv. 387, scan 0048 (24 March 1676), eight values from the blocks of three; frozen and tested on scan 0045 (461 of 484 groups). targets/heemskerck1676/key.tsv."
+  },
+  {
    "id": "k-beuningen1676",
    "label": "Van Beuningen’s Dutch nomenclator, 1675–1677",
    "kind": "rebuilt here",
@@ -14390,6 +14398,12 @@
    "note": "Key recovered from the numbers alone; 301 of 311 cipher words. The writer’s letter book confirms it."
   },
   {
+   "key": "k-heemskerck1676",
+   "target": "heemskerck1676",
+   "how": "rebuilt from",
+   "note": "Key rebuilt from a glossed sibling page and applied unchanged: 76 of 76 cipher words of the memoir of 15 February 1676, 100 of 108 of the memorial of 6 April 1676, 53 of 58 of the extract of 5 May 1677."
+  },
+  {
    "key": "k-stuetzel-neuenstein-1",
    "target": "hatzfeldt1641",
    "how": "read unchanged",
@@ -19340,6 +19354,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-heemskerck1683"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-heemskerck1676"
   },
   {
    "source": "s-cyphersolver",
