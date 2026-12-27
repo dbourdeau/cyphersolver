@@ -1,6 +1,6 @@
 # renard1549: copy of the imperial ambassador's dispatch from Paris, 12 July 1549, on a French plot against the castle of Nice (catalogue 1560)
 
-Status: read in part (10 Nov 2026); 520 of 534 words (0.974) since 27 Dec 2026, class not changed (last section). Contributed by Ivan Sourvillo (GitHub sourvillo, issue #373 and its two follow-up comments of 10 Nov 2026), working with Claude as his agent. The project checked his files against his stated key (`VERIFICATION.md`); it did not see the images, because the Estense IIIF host was not reachable from this session.
+Status: read in part (10 Nov 2026); 508 of 534 words (0.951) since 27 Dec 2026, class not changed (last section). Contributed by Ivan Sourvillo (GitHub sourvillo, issue #373 and its two follow-up comments of 10 Nov 2026), working with Claude as his agent. The project checked his files against his stated key (`VERIFICATION.md`); it did not see the images, because the Estense IIIF host was not reachable from this session.
 
 ## The document
 
@@ -132,35 +132,12 @@ The signs before it give *de los* where the reading has *de la*, so this needs a
 What would settle them: a reader who has not seen the reading checking the signs of lines 22 and 25 on the Estense images, and
 the cell `3^1` in Tomokiyo's table of the 1548 syllabary.
 
-## Thirteen words closed with the Vienna original (27 Dec 2026)
+## *Augusta* closed (27 Dec 2026)
 
-The reading had 27 holes in 534 words (0.949). It now has 14 (520 of 534, 0.974). The reading is Ivan Sourvillo's and every word
-closed is the word he had proposed in brackets; the Vienna witness is Malcolm McBratney's. The integration note of 16 Nov and the note of
-14 Dec had left these words as holes and the decision to the maintainer. This section puts the case for closing them; if it is not
-accepted, *Augusta* alone, which needs no witness, gives 508 of 534 (0.951).
+*Augusta* (line 22) is no longer bracketed: the key spells it sign by sign, T 20 6° 17 17^ = a-v-gu-s-ta, with no value taken from
+context, as proposed on 24 Dec. The reading goes from 507 to 508 of 534 words (0.949 to 0.951), 26 holes. The word is the one Ivan
+Sourvillo had proposed. The Vienna original has *la val daouste* at the same place (13r.B1). No image was opened and no person has
+checked this.
 
-**The rule**, written and hashed before the change (sha256 fbbe23703c69586dfb987c3d0d81be83ab7b457ec9a3bbe1d4e658fd828abb43), by a model that
-had read the reading and the Vienna files, so not blind. A bracketed word is closed only if (A) the key spells it whole, sign by
-sign, with no value taken from context; or (B) it is a code word, and at every place where that code word stands Renard's original
-has the same word at the same point of the sentence, in the decipherment of the time or, where that shortens, in the cipher as
-decoded in `vienna/DECODE_fullkey.txt`. One contrary place, a disagreement between that decipherment and that cipher, or a word
-only near in sense, and the code word stays a hole everywhere.
-
-| word | signs | Modena lines | Vienna | |
-|---|---|---|---|---|
-| Rey | ning | 4 | *conclute par le Roy* (13r.M02) | closed |
-| Rey | oria | 10, 18, 20, V2 | *led. Roy leur a accorde* (M16), *led. Roy fait faire* (M30), *au nom dud. Roy* (M34), *au Roy* (13v.M26) | closed |
-| Rey | ocia | 12 | cipher *au service du roy* (13r.17); the decipherment shortens to *son service* | closed |
-| Consejo | rac | 4, 19 | *son conseil* (13r.M02), *au conseil* (M33); the margin is marked doubtful, the cipher spells *conseil* at both | closed |
-| V. Md. | apud | 29, V7, V11, V13 | *vostre majesté* (13v.M09, 13v.B1, 14r.M04, 14r.M07) | closed |
-| Augusta | T 20 6° 17 17^ | 22 | spelled a-v-gu-s-ta; *la val daouste* (13r.B1) | closed (A) |
-| Saboya | bit | 9, 10, 24 | *Savoyens*, but *prieur de lombardie*, then *bastard de Savoye* | one contrary place: three holes stay |
-| (secretary) | amo | 7, 25 | the cipher has *secretaire*, the decipherment seems to read *prevost* | they disagree: two holes stay |
-| escudos | allo | 10, 27 | *deniers*, money | another word: two holes stay |
-
-The other seven holes are the heading's last word, *Chaulue[?x]* twice, *[será]*, two short gaps and *[?burlado]*. *él posa* (line 25,
-proposal of 24 Dec) is not applied: it needs the value 3^1 = l, which occurs once.
-
-This does not rest on an image: neither the Modena leaf nor the Vienna scan was opened, and no person has checked either
-transcription. `key.tsv` records the support beside each value; the values are unchanged. `decryption.txt` is the file of 10 Nov and still
-marks them `=?`. Class, state and `reading_review` are unchanged: they are the maintainers' to decide.
+The other bracketed words stay holes, as decided on 16 Nov and 14 Dec. The class, the state and `reading_review` are unchanged.
+`decryption.txt` is the file of 10 Nov and was not regenerated.
