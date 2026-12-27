@@ -1,6 +1,6 @@
 # Avviso on Venice, Ferrara, Mantua and Siena, December 1554 (ASF, Mediceo del Principato 436, c. 900r; catalogue 2344)
 
-Status: read from an existing decipherment (76 of 80 cipher words sure from the figures, 95.0%). Key state: known for all 47 different groups of this sheet. The review could not compare the figures with the image.
+Status: read from an existing decipherment (76 of 80 cipher words sure with the finished key, 95.0%). Key state: known for all 47 different groups of this sheet. The review could not compare the figures with the image.
 
 Contributed by Yassin En Naimi (GitHub yakinopilsindaco) with Claude, issue #3093, 22 December 2026.
 

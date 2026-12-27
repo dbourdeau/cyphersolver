@@ -8192,7 +8192,7 @@
    "kind": "scholar's key",
    "by": "Brice Dudout (with Claude agents)",
    "year": 1625,
-   "note": "The key of k-vandergalien-santacruz-1624, rebuilt independently by monotone EM alignment of 20 contemporary cipher/decipherment pairs of 1624-1625 in AHNOB SANTA CRUZ C.49; 220 groups with at least two attestations and 60% agreement; 83 of the 98 signs shared with Vander Galien's key agree, 10 more up to spelling. Held-out on D.28 against D.29 (pre-registered, RFC 3161): 0.781 of words, under the 0.85 bar. targets/santacruz1624/dudout/key.tsv."
+   "note": "The key of k-vandergalien-santacruz-1624, rebuilt independently by monotone EM alignment of 20 contemporary cipher/decipherment pairs of 1624-1625 in AHNOB SANTA CRUZ C.49; 220 groups with at least two attestations and 60% agreement; 83 of the 98 signs shared with Vander Galien's key agree, 10 more up to spelling. Held-out on D.28 against D.29 (pre-registered, RFC 3161): 0.781 of words, under the 0.85 bar. targets/santacruz1624/dudout/key.tsv. Also reads part of the letter of coloma1624 (287 of 363 words, Andrew Sabo, issue #4449)."
   },
   {"id": "k-conger1900", "label": "Conger to Kempff, 1900: Vigenère, key CLITZ", "kind": "rebuilt here", "by": "Brice Dudout (with Claude agents)", "year": 1900, "note": "One key letter for each place in the group of five. Perhaps from Rear Admiral Clitz. targets/conger1900/key.tsv."},
   {
@@ -10930,7 +10930,7 @@
    "how": "rebuilt from",
    "note": "Values taken from the translation of the time; 22 of 22 code places."
   },
-  {"key": "k-avviso1554", "target": "avviso1554", "how": "rebuilt from", "note": "76 of 80 cipher words sure from the figures; the clear copy has all."},
+  {"key": "k-avviso1554", "target": "avviso1554", "how": "rebuilt from", "note": "76 of 80 cipher words sure with the finished key; the clear copy has all."},
   {
    "key": "k-pagni1544",
    "target": "pagni1544",
@@ -16126,12 +16126,6 @@
   },
   {
    "key": "k-dudout-santacruz-k8",
-   "target": "coloma1624",
-   "how": "adapted",
-   "note": "ambassador in London to Olivares, 2 July 1624: 75 of 88 signs shared with Carlos Ortega's key of the letter agree; merged by Andrew Sabo (issue #4449); 287 of 363 words"
-  },
-  {
-   "key": "k-dudout-santacruz-k8",
    "target": "santacruz1624",
    "how": "rebuilt from",
    "note": "rebuilt from 20 contemporary cipher/decipherment pairs of the fonds; applied to the second paragraph of D.94 (read in part, 59 of 72 words) and used to identify D.28 with its decipherment D.29 and D.86 with D.92 (deciphered in D.93)"
@@ -19924,6 +19918,7 @@
    "key": "k-puente1832"
   },
   {"source": "s-cyphersolver", "key": "k-dioikitikon1922"},
+  {"source": "s-cyphersolver", "key": "k-eckert-field1863"},
   {
    "source": "s-cyphersolver",
    "key": "k-diede1730"

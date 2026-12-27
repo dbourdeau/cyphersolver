@@ -616,7 +616,7 @@ PAGES = [
          rights='British Library, Harley MS 1582, via DECODE R8499; key The National Archives, SP 106/2 f. 162, via DECODE R354'),
     dict(slug='avviso1554', footer_date='December 2026', label='Unsigned report to Cosimo I 1554', year='December 1554', y=1554.98, place='Unnamed informant &rarr; Cosimo I', st='solved', stt='existing decipherment',
          title='An unsigned report to Cosimo I, December 1554',
-         blurb='Six lines of figures say that Venice, Ferrara and Mantua are pressing for a settlement of Siena, and that Mantua makes all the noise it can to get Don Ferrante back. A clear copy of the time lies three leaves away in the same volume; 76 of 80 cipher words are sure from the figures. Contributed by Yassin En Naimi.',
+         blurb='Six lines of figures say that Venice, Ferrara and Mantua are pressing for a settlement of Siena, and that Mantua makes all the noise it can to get Don Ferrante back. A clear copy of the time lies three leaves away in the same volume; 76 of 80 cipher words are sure with the key, which took its names and part of its codes from that copy. Contributed by Yassin En Naimi.',
          quote='&ldquo;metere pi&ugrave; rumori che po&rdquo;',
          rights='Text only: the images of the Archivio di Stato di Firenze are linked, not reproduced; transcription, key, reading and translation by Yassin En Naimi, with Claude, CC BY 4.0 (issue #3093)'),
     dict(slug='baldovino1555', footer_date='December 2026', label='Baldovino del Monte to Cosimo I 1555', year='14 March 1555', y=1555.2, place='Rome &rarr; Cosimo I', st='solved', stt='key from external plaintext',
