@@ -1,0 +1,26 @@
+Catalogue ID: #9171
+Target: swet1921no157a (SWET-RU Funkspruch Nr. 547, 20 June 1921, Novel Order 083, w=19)
+Archive Witness (directly verified on native scan): CAW-WBH (Warsaw), NDWP Division II, I.301.8.660 part 1, PDF p. 94 (purple-ribbon typed Polish intercept)
+Direction: Berlin/Nauen -> Moscow (Boris Stomonyakov, Nr. 157a & Nr. 156a, transmitted via Yuri Lutovinov -> Andrei Lezhava via Georgy Chicherin)
+Header (verified on scan): nr. 239 Naeun do Moskwy dnia 2[1]/6 / w 155 21/6 12 20 tschitcherin moskau .- / Funkspruch n 547 20 juns 1911 (swet) .-
+Closing (verified on scan): 92763 24588 11900 .0 Lutowinow .-
+Opener: 60608 (all-even -> SWET-RU Russian table)
+Indicators: early=78?33 14538 (L01 g4 is short 4-digit 1546 -> 15?46 missing middle indicator digit; early length c=668); late=92763 24588 -> order=083, length=668 (late quintets in order-then-length sequence; exact length agreement 668=668)
+Count markers: 00025, 00050, 00075, 00100, 00125 (all five exact after removing the adjacent duplicate 81140 on L08, splitting run-together 3566392321, and merging spaced 9574 9)
+Scan-Direct Notes: L01 g7 typed 11161 with struck-out 6th digit; L04 g8 double-struck 755531 (5-digit 75531); L05 g12 0541? (overstruck 5th digit); L06 g1 crisp 00409; L06 g4 short 4-digit 4664 (slot 46?64); L08 g11-g12 81140[3/] 81140 (adjacent retyped duplicate); L10 g12 4125? (blotted 5th digit).
+Payload length: 668 digits (334 two-digit Russian cipher pairs; raw length 670 ending in 11900 -> 2 trailing fill zeros stripped -> exact 668 payload digits; zero sense-based digit back-filling).
+
+Verbatim Scan-Direct Ciphertext (CAW-WBH I.301.8.660/1 p. 94):
+L01: 60608 19784 86884 1546 33343 17329 11161 51471 80585
+L02: 44399 45846 82776 41994 05709 81953 10604 02389 20528 65131 18510 02541
+L03: 38931 44141 35204 28992 00025 10163 71518 99090 21431 80303 90031 60891
+L04: 33386 19101 37937 78846 37955 29199 29134 755531 17091 22053 22533 70450
+L05: 15353 57298 76121 15049 72870 22213 00050 10049 63914 30780 68507 0541?
+L06: 00409 82325 10142 4664 39151 90187 30293 02052 44325 31164 61736 57918
+L07: 24805 18319 38233 51020 30401 01449 84585 79173 00075 95212 73346 94055
+L08: 41933 00412 03593 3566392321 28810 85170 20111 41891 73754 81140 81140
+L09: 33892 01417 35354 33900 10220 91611 80495 77273 48038 53948 10832 00100
+L10: 62123 21393 42381 11054 59359 73198 93054 55505 87510 69192 31080 4125?
+L11: 26174 41110 10411 25013 00925 99038 99507 97079 22276 01137 65041 74275 9574 9
+L12: 00125 52111 11640 26414 31401 02488 75769 15547 55179 48786 56971 80633
+L13: 92763 24588 11900
