@@ -201,10 +201,11 @@ The nine groups carry seven values, so this checks seven values in one letter, n
   the abbreviation "Ambr" that No 13's clerk wrote at all three of its places there ("Oostenrijkschen Ambr te Parijs"). The scorer
   compares letters, so it counts as a miss, as the rule says it should.
 - **Spelling.** Of the 58 groups whose value is not in the chain, 13 differ from the decipherment's word at their place
-  only in spelling or in the form of the word. 161# zich stands four times where this clerk writes zig: `make_key.py`
-  took v4's spelling where the two keys give the same word, and ours was zig. The others are gelooven, weeten, laaten,
-  vreede, naade, vreese, verklaar, zegt and brief, for geloven, weten, (uitge)laten, vredens, nademaal, gevreesd,
-  verklaren, gezegd and brieven.
+  only in spelling or in the form of the word. 161# zich stands four times where this clerk writes zig, another
+  spelling of the same word: a scribal variant, not an error in the key (`make_key.py` takes v4's spelling where the
+  two keys give the same word; our letters had zig). The others are gelooven, weeten, laaten, vreede, naade, vreese,
+  verklaar, zegt and brief, for geloven, weten, (uitge)laten, vredens, nademaal, gevreesd, verklaren, gezegd and
+  brieven.
 - **The head of the cipher.** The first 11 groups (L01.1-11) stand before "Myne brieven", where the decipherment's text
   begins. The clerk rendered nothing for them, as at the edges of the other letters ("Remaining gaps").
 - **218:** (v4 tia, probable) fits at none of its places. At L19.4 it stands where the decipherment has the single

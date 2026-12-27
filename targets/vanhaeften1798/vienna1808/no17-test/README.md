@@ -4,7 +4,8 @@ This folder was set up as a blind test of a merged key on inv. 250 No 17 (`PROTO
 It is reported as a comparison that is **not blind**. While the cipher was being typed, a strip loaded to find the
 page edge took in the first letters of about a dozen lines of the clerk's decipherment, at about one-seventh of full
 size, before the second cipher page was typed. We cannot show that nothing passed from it into the typing. The
-write-up, with the result and a timeline of what was seen, is the section "No 17" of `../NOTES.md`.
+write-up, with the result and a timeline of what was seen, is the section "No 17" of
+`targets/vanhaeften1798/vienna1808/NOTES.md` (`../NOTES.md` from here).
 
 Files, in the order they were made:
 
