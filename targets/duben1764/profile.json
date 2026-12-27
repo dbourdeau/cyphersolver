@@ -1137,6 +1137,10 @@
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on plaintext from external sources",
+  "fraction_read": 0.937,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "dudout/fraction_read/count.py over the eleven entries of documents[], cipher words, strict: 4259/4541. Holes: words marked probable, doubtful or unresolved, the closing formula of 5 Oct 1764 (10 words) and the 1771 printed fragments (13 words). Most words are read through the decipherments of the time, not by the rebuilt keys alone; the one long letter without such a decipherment, 90R-93L, is 641/858 (0.747). Rule: dudout/fraction_read/RULE.md (written before the count, not blind); output: count_out.txt.",
   "contribution": [
    "transcription",
    "key recovered"
