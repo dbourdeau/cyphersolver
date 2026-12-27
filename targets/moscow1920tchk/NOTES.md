@@ -1,6 +1,6 @@
 # Moscow to Tashkent, five-figure telegram on foreign policy, spring 1920 (catalogue 12166)
 
-Status: in progress. 226 of 322 words (70.2%) stand exactly in the output of the key; the sense of nearly all of it is clear.
+Status: in progress. 231 of 322 words (71.7%) stand exactly in the output of the key; the sense of nearly all of it is clear.
 Key state: recovered (98 of 100 pairs; 65 and 83 do not occur).
 
 Polish intercept, Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, I.301.8.657, part 2, PDF pp. [118](https://web.archive.org/web/20200705120104id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_2.pdf#page=118), [130](https://web.archive.org/web/20200705120104id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_2.pdf#page=130), [131](https://web.archive.org/web/20200705120104id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_2.pdf#page=131), [132](https://web.archive.org/web/20200705120104id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_2.pdf#page=132), [133](https://web.archive.org/web/20200705120104id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_2.pdf#page=133), [134](https://web.archive.org/web/20200705120104id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_2.pdf#page=134) and [135](https://web.archive.org/web/20200705120104id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_2.pdf#page=135): sheets 2 to 8 of one telegram, 750 groups of five figures. The scans are linked, not copied. Sheet 1 is lost.
@@ -26,21 +26,23 @@ The Polish bureau had written the letters over sheet 8 (p. 135, all but its firs
 ## What was checked
 
 - The review formed the pairs again from the 750 groups: the output is the same as the contributor's but for one place (p. 133: the first sending of two repeated groups is used, which gives *тем*).
-- Words were counted by a script against the reading: 226 of 322 exact.
+- Words were counted by a script against the reading: 231 of 322 exact.
 - p. 118 comes before p. 130: "нежела" + "ние". Four other sheet joins also run on.
-- Not checked: the figures against the scans, and the gloss on p. 135.
+- Second look at the scans (contributor, 27 December 2026): the groups under all 96 words then in brackets, cut out and read without the reading at hand. Four figures were wrong and are corrected (p. 131 L04 27255, L08 37461; p. 132 L01 96251, L03 15592). The other words are slips of the sender or of the Polish operator.
+- On p. 134 L12 the sender broke off after seven groups and started again; the first sending is now left out, which gives *не умаляется*.
+- Not checked by the review: the figures against the scans, and the gloss on p. 135.
 
 ## Prior work
 
-Sheet 8 was read by the Polish bureau at the time. No reading of the other sheets is known (catalogue search of 22 December 2026). The printed Soviet documents were not searched.
+Sheet 8 was read by the Polish bureau at the time. No reading of the other sheets is known (catalogue search of 22 December 2026). The contributor searched for a printed copy (Dokumenty vneshnei politiki SSSR, volume 2, and the collections on Central Asia, as far as they can be searched online; six phrases of the text) and found none.
 
 ## Transcription doubts
 
-- the figures under the 96 words in brackets - read: as in transcription.txt; checked: decode; the image has to be looked at: a slip of the sender or of the Polish operator, or a misreading here.
+- the figures under the 91 words in brackets - read: as in transcription.txt; checked: decode, image (by the contributor): slips of the sender or of the Polish operator.
 
 ## Remaining gaps
 
-- 96 words with a wrong or missing letter - blocker: workable (compare the figures with the scans; a figure misread here can be put right in the transcription)
+- 91 words with a wrong or missing letter - blocker: illegible (the figures stand so on the sheets; a second reception would be needed)
 - thirteen groups with a dot, a figure the operator missed - blocker: illegible (only one reception is known)
 - sheet 1 - blocker: needs-physical-access (not in this file)
 
@@ -49,9 +51,9 @@ Sheet 8 was read by the Polish bureau at the time. No reading of the other sheet
 - [x] siblings: the seven sheets are one telegram; no second telegram with this table is known
 - [x] clear-pages: the gloss on p. 135 used
 - [x] known-keys: not needed
-- [ ] print: not searched: Dokumenty vneshnei politiki SSSR and the papers of the Turkestan Commission
+- [x] print: no copy found online (see Prior work); the archives of the Foreign Ministry and the papers of the Turkestan Commission not seen
 - [x] key-rebuild: 98 pairs
-- [ ] retry: the words in brackets on enlarged images
+- [x] retry: the words in brackets on enlarged images: four figures corrected
 
 ## Provenance and licence
 

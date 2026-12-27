@@ -61,3 +61,7 @@ rule, with the effect of every answer, was hashed before any thumbnail existed (
   (gewehr, wan, aber, gewalt, geschehen, ungetrewe, entdeckt) → 42/49 = 85.7 %.
 - Together 89 words: 68 sure (76 %), 79 sure+probable = 88.8 % < 95 % → partial reading. Every word construes in
   context and no gap is left; the restored values (46=w, 29=b, 51=r, Sd=w, Sf=t, 10=c) are not in the 57 glosses.
+
+## Blind shape plate of 14 Dec 2026 (`sign_check_1412/`), added 27 Dec 2026
+Three words counted as sure in `reading_00055_00056.tsv` are contradicted: gewohnet (55 L6, 21 and not 31), wo (56 L4, 14 and not 84),
+geschehen (56 L5, 20 and not 30). The current count goes from 84 to **81 of 89 = 91.0 %**; see NOTES.md.

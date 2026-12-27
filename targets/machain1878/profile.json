@@ -1,0 +1,195 @@
+{
+ "schema_version": 1,
+ "target": "machain1878",
+ "title": "Raymundo Machain to Juan Silvano Godoi, Montevideo, 8 August 1878 (catalogue 1423, part b)",
+ "documents": [
+  {
+   "id": "letter",
+   "read": "read",
+   "shelfmark": "University of California, Riverside, Special Collections, Juan Silvano Godoi papers (MS 003), curivsc_003_005_046",
+   "date": "8 August 1878",
+   "year": 1878,
+   "country": "Uruguay",
+   "route": "Montevideo to Buenos Aires",
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 323,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://calisphere.org/item/a49b049d-f02c-43d2-a23e-e587084e63fd",
+    "image_quality": "good",
+    "notes": "Copied by the contributor's agent (issue #4386). The first page (21 words) was compared with the scan in the review: no difference."
+   },
+   "places": {
+    "from": "Montevideo",
+    "to": "Buenos Aires"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Vigenère of period 5 on a Spanish alphabet of 29 signs (ll, ñ and rr are single signs), started again at every word.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 28,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26",
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "Catalogue search of 28 October and 3 November 2026.",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Vincent Johansson directed the work (Google Gemini). No person has checked the reading.",
+  "models": [
+   "Gemini (Google)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "323 signs in 69 words copied by the contributor's agent.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "solver",
+   "what": "Vigenère of period 5, started again at every word, on an alphabet of 29 signs: Spanish.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "what": "Contributor: 10,000 random keys of five shifts reach at most 24 dictionary words of 69; this key reaches 66.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Review: decoded again with a separate script; the same output, 67 of 69 words exact.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "key_file": "key.json",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The five shifts and the alphabet were found from the enciphered words; no key or decipherment was known.",
+  "key_evidence": "Five shifts give 323 signs of connected Spanish.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "key confirms",
+   "matched control"
+  ],
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "pass",
+   "notes": "Five numbers for 323 signs; 67 of 69 words exact."
+  },
+  "fraction_read": 0.971,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md: 67 of 69 enciphered words exact in the output of the key.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 1423."
+   },
+   {
+    "who": "dudout",
+    "role": "pointer",
+    "note": "Split of catalogue 1423 and first tests of the signs, 5 November 2026."
+   },
+   {
+    "who": "johansson",
+    "role": "solution",
+    "note": "Transcription, key and reading, with Google Gemini; MIT licence.",
+    "date": "2026-12-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4386"
+   }
+  ],
+  "texts": [
+   {
+    "doc": [
+     "letter"
+    ],
+    "label": "Raymundo Machain to Juan Silvano Godoi, 8 August 1878",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "cipher_words": 69,
+    "holes": 2,
+    "read_share": 0.971,
+    "floor_used": false,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4386 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Every enciphered run gives plain Spanish that fits the clear text around it as described; two words have a slip of one letter."
+    },
+    "summary": "Machain hides the names and the business of a steamer: Brown fears a trick by Bravo and wants the goods in his name; an English house should hold the deposit."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "two words with one wrong letter",
+    "blocker": "illegible",
+    "detail": "slips of the writer; the sense is certain"
+   }
+  ],
+  "notes": "No image in the repository. No person has checked the reading."
+ }
+}

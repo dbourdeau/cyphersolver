@@ -6,13 +6,13 @@ Huntington Library, San Marino, Thomas T. Eckert Papers, mssEC 04, 16 and 17: le
 
 | | telegrams | words | code words | with a value |
 |---|---|---|---|---|
-| no clear copy found (T6, O1, O3, A1, A2, N3, W1, W7) | 8 | 374 | 33 | 33 |
-| a clear copy or draft survives (T1-T5, C1-C4, O2, O4, G2, N1, N2, R2, W2-W6, W8) | 21 | 1,413 | 160 | 160 |
+| no clear copy found (T6, A1, A2, N3, W1) | 5 | 244 | 20 | 20 |
+| a clear copy or draft survives (T1-T5, C1-C4, O1-O4, G2, N1, N2, R2, W2-W8) | 24 | 1,543 | 173 | 173 |
 | all | 29 | 1,787 | 193 | 193 |
 
 The book gives 191 of the 193. The other two are *Argus* (T2) and *Ague* (W2), each from the clear text of the same telegram.
 
-**The drafts (added later on 26 Dec 2026).** The War Department's own drafts of T1-T5 stand in clear on National Archives film M473, and the drafts of W3-W6 and W8 too. So those texts are not new as texts. The contributor found the frames after the first filing; before that T1-T5 were listed here as having no clear copy.
+**The drafts (added later on 26 Dec 2026).** The War Department's own drafts of T1-T5 stand in clear on National Archives film M473, and the drafts of O1, O3 and W3-W8 too. So those texts are not new as texts. The contributor found the frames after the first filing; before that T1-T5 were listed here as having no clear copy.
 
 **Little was hidden.** Nine words in ten stand in clear; the code covers names, places, ranks, hours and a few plain words such as spy and arrest.
 
@@ -24,7 +24,7 @@ Cipher Book No. 9, printed whole by W. R. Plum, *The Military Telegraph during t
 
 Spellings that differ from the print: Francis for Frances (C1, T5), Bennett for Bennet (C4). Plum prints Catherine, mssEC 67 has Catharine; both occur here. *Argus* (T2) is not in the list. It is General Schenck: Fry's draft is addressed "Major General Schenck, Commanding, Baltimore" (M473 roll 83, frame 543; seen by the maintainers' AI agent). A telegram to Argus of 4 July 1863 is also printed as Lincoln to Schenck (Official Records I/27/3, p. 528; reported by the contributor). *Ague* (W2) is not in the list either. It is Meade: the clear copy of the same telegram (mssEC 08, item 5421) has "Gen'l Meade".
 
-**Test.** In the 21 telegrams with a clear copy or draft every code word that has a counterpart there agrees with it. C4 is timed 10.25 a.m. in the clear copy and 10.30 in code. In W3 the code has Brigadier General and the draft "Genl".
+**Test.** In the 24 telegrams with a clear copy or draft every code word that has a counterpart there agrees with it. C4 is timed 10.25 a.m. in the clear copy and 10.30 in code. In W3 the code has Brigadier General and the draft "Genl".
 
 ### Where the drafts are
 
@@ -37,14 +37,24 @@ Spellings that differ from the print: Francis for Frances (C1, T5), Bennett for 
 | T3 | 83/561 | stamp COPIED |
 | T4 | 15/307 | "They should be arrested. & held"; the ledger leaves out "& held" |
 | T5 | 15/312 | |
+| O1 | 15/104* | word for word, 3.45 p.m.; stamp WAR RECORDS PRINTED |
+| O3 | 15/174* | word for word, 11.30 a.m.; the same stamp |
 | W3 | 15/226 | "Genl Sanborn"; the hour in pencil is 11.40 a.m., in the ledger noon |
 | W4 | 15/411* | word for word, 3 p.m. |
 | W5 | 82/316 | |
 | W6 | 83/391 | |
+| W7 | 84/716* | "Parrish & Co"; "sent you", in the ledger "sent to you" |
 | W8 | 15/410* | word for word, 12.30 p.m.; frame found by the maintainers' AI agent |
 | G2 | 83/770* | |
 
-COPIED is a stamp of the War Records Office, which printed the Official Records. So a print of T1 and T3 is possible, although none was found.
+COPIED is a stamp of the War Records Office, which printed the Official Records. So a print of T1 and T3 is possible, although none was found. The stamp PRINTED on O1 and O3 is no proof either: M. P. Musick ([*Prologue* 27/3, 1995](https://www.archives.gov/publications/prologue/1995/fall/honorable-reports-1.html), as quoted by the contributor) says that none of these stamps guarantees publication, and the contributor did not find the two telegrams in Official Records I/29/2, I/51/1 and III/3.
+
+**Searched on the film without a draft** (contributor, 27 December 2026, with Gemini and Codex; not repeated by the maintainers):
+
+- T6: the volume of Fort Monroe for 20 November 1863 to 29 January 1864 is missing (the pamphlet of the film, roll 54, frame 15). Roll 144, frames 135-150, does not have it.
+- A1, A2: not on roll 83 (frames 531-545) or in the index of roll 266. But three answers of Mowry to Gaither of 25 September 1863 stand in clear on roll 182, frames 694 (two) and 769: cars per day, axles, and ten new cars of five-foot gauge. They support the names, the date and the subject.
+- N3: not on rolls 62, 82 and 108 for 12 April 1863, nor on two pages of roll 261 that its index gives for Horner and Sheldon.
+- W1: not on roll 55 (frames 816-824) or roll 60 (frames 711-722).
 
 ## What they say
 
@@ -84,7 +94,7 @@ These are accusations and rumours of the time. They prove nothing against the pe
 
 ## Images checked
 
-For the telegrams added from #4227 and #4249 the maintainers' AI agent compared the text with the volunteers' text on the item records: the only differences of sense are "Adorn" for the volunteers' "Adam" (W1, the contributor's reading of the image) and "here" for "him" (W8, where the draft has "here"). The ledger images of W1-W8 were not opened. Four drafts were seen (table above).
+For the telegrams added from #4227 and #4249 the maintainers' AI agent compared the text with the volunteers' text on the item records: the only differences of sense are "Adorn" for the volunteers' "Adam" (W1, the contributor's reading of the image) and "here" for "him" (W8, where the draft has "here"). The ledger images of W1-W8 were not opened. Seven drafts were seen (table above, *).
 
 Items 8275 (T1), 4418 (T6) and 4241 (R2, X1) were compared with the text by the maintainers' AI agent and agree. For G2 the draft on NARA M473 roll 83, frame 770, was seen and has the same text. The 21 telegrams of the first filing were compared word by word with the volunteers' text on the item records; the differences are the first two above and small spellings. The contributor's AI models read every page on the image.
 
@@ -95,7 +105,7 @@ None. All 193 code words have a value.
 ## Escalation
 
 - [x] siblings - the other telegrams to Argus and the exchanges around each telegram, by the contributor
-- [x] clear-pages - clear copies or drafts were found for 21, eleven of them on the film M473; for T6, O1, O3, A1, A2 and N3 no search of the film is reported
+- [x] clear-pages - clear copies or drafts were found for 24, fourteen of them on the film M473; for T6, A1, A2, N3 and W1 the film was searched and has none
 - [x] known-keys - Books Nos. 1, 2, 5 and 9 are held; No. 9 fits
 - [x] print - see Prior art
 - [x] key-rebuild - not needed
@@ -103,7 +113,7 @@ None. All 193 code words have a value.
 
 ## Prior art
 
-Not found in print by the contributor for T1-T6, O1, O3, A1, A2, N3 and W1-W8: HathiTrust full text by phrases from each, scans of most Official Records volumes for 1862-64, the naval records, undeciphered.ca and other books named in the issues. The maintainers made one web search, for T2, and found nothing. The others could already be read in the volunteers' text of the clear copies or, for G2, in Stanton's draft. T1-T5, W3-W6 and W8 stand in clear in the drafts on the open film M473. Crawford's story is told from other papers by Edwin Fishel, *The Secret War for the Union* (1996), pp. 333, 340-341. Newspapers, by the contributor: the Baltimore *American* of 14 April 1863 pp. 1 and 4, 15 April pp. 1 and 4 and 16 April p. 1 were read on a faint film; the other pages and 13 April were not. No print of N2 in the *Boston Journal* was found. One of Rowe's telegrams of 12 April 1863 that is not among the 29 here (items 4218-4219) begins like one in the *Tunkhannock Democrat* of [15 April 1863, p. 2](https://panewsarchive.psu.edu/lccn/sn86081912/1863-04-15/ed-1/seq-2.pdf); only the opening was compared. The *New York Times* and *Tribune* were not seen. The maintainers did not open the newspapers.
+Not found in print by the contributor for T1-T6, O1, O3, A1, A2, N3 and W1-W8: HathiTrust full text by phrases from each, scans of most Official Records volumes for 1862-64, the naval records, undeciphered.ca and other books named in the issues. The maintainers made one web search, for T2, and found nothing. The others could already be read in the volunteers' text of the clear copies or, for G2, in Stanton's draft. T1-T5, O1, O3 and W3-W8 stand in clear in the drafts on the open film M473. For O1 the Official Records (I/29/2, pp. 230-231, as reported) print a later exchange of Foster and Stanton, of 25 September, on the Baltimore regiment. Crawford's story is told from other papers by Edwin Fishel, *The Secret War for the Union* (1996), pp. 333, 340-341. Newspapers, by the contributor: the Baltimore *American* of 14 April 1863 pp. 1 and 4, 15 April pp. 1 and 4 and 16 April p. 1 were read on a faint film; the other pages and 13 April were not. No print of N2 in the *Boston Journal* was found. One of Rowe's telegrams of 12 April 1863 that is not among the 29 here (items 4218-4219) begins like one in the *Tunkhannock Democrat* of [15 April 1863, p. 2](https://panewsarchive.psu.edu/lccn/sn86081912/1863-04-15/ed-1/seq-2.pdf); only the opening was compared. The *New York Times* and *Tribune* were not seen. The maintainers did not open the newspapers.
 
 ## Provenance and licence
 

@@ -1,0 +1,60 @@
+{
+  "catalogue_id": 6209,
+  "target": "kopp1921no243",
+  "elapsed_seconds": 41.88,
+  "observed": {
+    "german_4gram_logp": -1.942757,
+    "german_4gram_windows": 209,
+    "disjoint_swet_latin_pmi": 0.505596,
+    "complete_pairs": 315,
+    "half_column_digit_matches": 114,
+    "half_column_digit_total": 114
+  },
+  "control_1_random_w32_transposition_5000": {
+    "trials": 5000,
+    "german_4gram": {
+      "null_mean": -3.574713,
+      "null_std": 0.158792,
+      "null_max": -2.742661,
+      "z": 10.28,
+      "exceedances": 0
+    },
+    "disjoint_pmi": {
+      "null_mean": -0.358176,
+      "null_std": 0.055255,
+      "null_max": -0.13366,
+      "z": 15.63,
+      "exceedances": 0
+    }
+  },
+  "control_2_random_100cell_key_5000": {
+    "trials": 5000,
+    "german_4gram": {
+      "null_mean": -3.617313,
+      "null_std": 0.187837,
+      "null_max": -2.966812,
+      "z": 8.91,
+      "exceedances": 0
+    }
+  },
+  "control_3_search_matched_sa_refit_20": {
+    "trials": 20,
+    "real_sa_score": -25.9775,
+    "null_mean": -173.3271,
+    "null_std": 13.6052,
+    "null_max": -142.0311,
+    "margin_over_max_null": 116.0536,
+    "z": 10.83,
+    "exceedances": 0
+  },
+  "control_4_half_column_digits_5000": {
+    "trials": 5000,
+    "observed": 114,
+    "total": 114,
+    "null_mean": 16.5704,
+    "null_std": 3.6777,
+    "null_max": 30,
+    "z": 26.49,
+    "exceedances": 0
+  }
+}

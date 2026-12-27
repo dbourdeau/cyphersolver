@@ -309,6 +309,15 @@
       ],
       "what": "Blind transcription of the original leaves 00184 and 00186 (763 groups; second pass over two pages 500/500 by the same AI session), decoded with the unchanged key (742/763 groups covered) and collated with the glossed duplicate: 6 real differences between the two manuscripts. Postscript 00187L (89 groups, period gloss) found and transcribed. Lexicon coverage 0.6301 against a best of 0.5426 for 200 shuffled keys. Open values: 632 = printz confirmed (the gloss reading Fürst was a misreading), 682 = will, 442 = allezeit, 290 = tausend; proposed only, key.tsv unchanged (NOTES.md section 6).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "verification",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Strict recount of 00182, 00183 and 00185 (450 to 413 of 467), and a written criterion, hashed before its script was run, for the 33 probable words of 00184, 00186 and 00187L: 12 are held by the blind gloss readings of 17 December 2026, 21 are not. The first run of the script read the wrong column of key.tsv and was discarded (NOTES.md section 7). Six files: 669 to 644 of 719.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -351,23 +360,23 @@
       "transcription",
       "key extended or corrected"
     ],
-    "fraction_read": 0.9305,
+    "fraction_read": 0.8957,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "24 December 2026: 669 of 719 cipher words over six files: 450 of 467 on 00182, 00183 and 00185, and 219 of 252 on 00184 (138/157), 00186 (53/64) and the postscript 00187L (28/31); a word that needs a value outside key.tsv, or that drops or changes a letter of the key output, counts as a hole (five words recounted after Brice Dudout's review of PR #3554; the first three files were not recounted by that rule). Before, three reading files: 450 of 467 cipher words read without holes (152/153 on 00182, 166/167 on 00183, 132/147 on 00185). On 17 December 2026, eight holed words were promoted because the blind-read contemporary gloss of the duplicate (00188-00191) gave exactly the values fixed in advance. This followed a pre-registered v2 measurement (NOTES.md section 5). The key file is unchanged.",
+    "fraction_read_source": "27 December 2026: 644 of 719 cipher words over six files, by one strict rule: a word that needs a value outside key.tsv, or whose reading drops, adds or changes a letter of the key output, counts as a hole. 00182 143/153, 00183 150/167, 00185 120/147, 00184 146/157, 00186 57/64, postscript 00187L 28/31. The first three files were recounted by this rule for the first time (450 to 413 of 467); on 00184 and 00186, 12 words were added (219 to 231 of 252) because the gloss of the duplicate, read blind on 17 December 2026 before the values were proposed, holds the word (NOTES.md section 7, verification/gloss_promotion/). Before: 669 of 719 on 24 December 2026. The key file is unchanged.",
     "gaps": [
       {
-        "item": "00185: 15 holes in 147 words",
+        "item": "00185: 27 holes in 147 words",
         "blocker": "workable",
         "detail": "Section 6 of NOTES.md proposes 682 = will, 442 = allezeit and 632 = printz and closes every hole but 57; the values are not in key.tsv yet and are left for the original contributor and the maintainers."
       },
       {
-        "item": "00183: one unattested code (290)",
+        "item": "00183: 17 holes in 167 words, one of them an unattested code (290)",
         "blocker": "workable",
         "detail": "The gloss on 00188 reads 'zwantzig tausend Mann', and the new page 00184 has 289 under the gloss 'hundert': 290 = tausend is proposed (NOTES.md section 6.4), not in key.tsv yet, not counted."
       },
       {
-        "item": "00184, 00186 and 00187L: 33 of 252 words need a value outside the key, a corrected slip or a letter the key does not give",
+        "item": "00184, 00186 and 00187L: 21 of 252 words need a value outside the key, a corrected slip or a letter the key does not give",
         "blocker": "workable",
         "detail": "23 values are proposed in verification_kubafracek/proposed_values.tsv; none is in key.tsv."
       },
@@ -375,6 +384,11 @@
         "item": "No human check of the transcribed digits against the scan",
         "blocker": "workable",
         "detail": "Both blind readers were AI sessions."
+      },
+      {
+        "item": "00182: 10 holes in 153 words",
+        "blocker": "workable",
+        "detail": "Clerk's slips, letters the key does not give and one blotted group, listed one by one in verification/gloss_promotion/recount_holes.tsv."
       }
     ],
     "verification": [
@@ -413,6 +427,12 @@
         "role": "verification",
         "note": "KubaFracek with Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz: transcription, reading and translation of 00184, 00186 and the postscript 00187L; collation with the duplicate; proposed values for the open codes.",
         "date": "2026-12-24"
+      },
+      {
+        "who": "dudout",
+        "role": "verification",
+        "note": "strict recount of 00182, 00183 and 00185, and 12 words of 00184 and 00186 confirmed by the blind gloss readings of 17 December 2026 (with Claude agents); key.tsv and all readings unchanged",
+        "date": "2026-12-27"
       }
     ],
     "texts": [
@@ -424,10 +444,10 @@
         "reading": "reading_00182.md",
         "translation": "translation_00182.md",
         "language": "de",
-        "state": "read",
-        "read_share": 0.9935,
+        "state": "read in part",
+        "read_share": 0.9346,
         "cipher_words": 153,
-        "holes": 1,
+        "holes": 10,
         "reading_review": {
           "grade": "A",
           "by": "PR review of #2481 (AI agent, for the maintainers); not a person",
@@ -444,10 +464,10 @@
         "reading": "reading_00183.md",
         "translation": "translation_00183.md",
         "language": "de",
-        "state": "read",
-        "read_share": 0.994,
+        "state": "read in part",
+        "read_share": 0.8982,
         "cipher_words": 167,
-        "holes": 1,
+        "holes": 17,
         "reading_review": {
           "grade": "A",
           "by": "PR review of #2632 (AI agent, for the maintainers); not a person",
@@ -465,9 +485,9 @@
         "translation": "translation_00185.md",
         "language": "de",
         "state": "read in part",
-        "read_share": 0.898,
+        "read_share": 0.8163,
         "cipher_words": 147,
-        "holes": 15,
+        "holes": 27,
         "reading_review": {
           "grade": "B",
           "by": "PR review of #2632 (AI agent, for the maintainers); not a person",
@@ -485,9 +505,9 @@
         "translation": "translation_00184.md",
         "language": "de",
         "state": "read in part",
-        "read_share": 0.879,
+        "read_share": 0.9299,
         "cipher_words": 157,
-        "holes": 19,
+        "holes": 11,
         "reading_review": {
           "grade": "B",
           "by": "PR review of #3554 (AI agent, for the maintainers); not a person",
@@ -506,9 +526,9 @@
         "translation": "translation_00186.md",
         "language": "de",
         "state": "read in part",
-        "read_share": 0.8281,
+        "read_share": 0.8906,
         "cipher_words": 64,
-        "holes": 11,
+        "holes": 7,
         "reading_review": {
           "grade": "B",
           "by": "PR review of #3554 (AI agent, for the maintainers); not a person",

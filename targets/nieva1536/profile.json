@@ -122,7 +122,16 @@
    "what": "Maintainers' review: the key gives the contributor's output on all 16 lines; repository model es-golden-age-nospace: -2.41 per letter on lines 12-16, best of 500 shuffled tables -4.44.",
    "result": "worked"
   },
-  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 755 tokens, 22 types, es-golden-age-nospace order 4: reading -2.157 per letter; random keys -6.199 (z 6.6); key annealed onto shuffled ciphertext best -3.739 (mean -3.809, z 24.8); annealer on the real text -2.157. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 755 tokens, 22 types, es-golden-age-nospace order 4: reading -2.157 per letter; random keys -6.199 (z 6.6); key annealed onto shuffled ciphertext best -3.739 (mean -3.809, z 24.8); annealer on the real text -2.157. Verdict: pass.", "result": "worked"},
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "An AI agent (Claude Opus 5.6) for Brice Dudout, not blind to the text, compared all 16 lines with the image in the contributor's repository: no sign differs. The 13 open words, enlarged one by one, are slips of the writer, not misread signs; in four of them a letter was left in clear. The count does not change.",
+   "result": "worked"
+  }
  ],
  "outcome": {"validation": {"date": "2026-12-26", "model": "es-golden-age-nospace", "file": "validation.tsv", "tokens": 755, "types": 22, "tokens_per_type": 34.32, "score": -2.157, "nulls": {"random keys": {"n": 200, "mean": -6.199, "sd": 0.616, "max": -4.728, "z": 6.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.809, "sd": 0.067, "max": -3.739, "z": 24.8, "p": 0.1429}}, "power": -2.157, "verdict": "pass", "notes": "claimed per-occurrence score -2.157; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.157"}, 
   "class": "read in part",
@@ -158,9 +167,14 @@
   ],
   "gaps": [
    {
-    "item": "13 words with a slip or a missing letter (muoha, llamr, genral, dor, certficado, cfrecido, tomse, mqui, trenueua, m, ginba, gerr, sennria)",
-    "blocker": "workable",
-    "detail": "each to be looked at on the image: slip of the writer or misreading of the sign"
+    "item": "12 slips of the writer (muoha, llamr, genral, dor, certficado, cfrecido, tomse, mqui, trenueua, m, gerr, sennria)",
+    "blocker": "needs-physical-access",
+    "detail": "the signs are right as transcribed (image, 27 Dec 2026); only a draft or a decipherment by the addressee could show the words"
+   },
+   {
+    "item": "ginba",
+    "blocker": "needs-physical-access",
+    "detail": "a sign may lie under the blot before the word"
    }
   ],
   "texts": [

@@ -126,7 +126,7 @@
         "by": "llm from images",
         "source": "BNE Digital one-page PDFs (record 0000010219), fetched 3 Dec 2026",
         "image_quality": "good",
-        "notes": "Two blind AI readers (RA pivot, RB); 0.935 agreement; disputes marked in the reading; given a fresh third blind call on 21 Dec 2026 (reading/third_calls_2026-12-21.tsv: 13 words made plain, 11 places left unsettled)."
+        "notes": "Two blind AI readers (RA pivot, RB); 0.935 agreement; disputes marked in the reading; given a fresh third blind call on 21 Dec 2026 (reading/third_calls_2026-12-21.tsv: 13 words made plain, 11 places left unsettled). Read again on 26 Dec 2026 from the image by blind AI readers and joined by a written rule (transcription/reread_2026-12-26/)."
       },
       "plaintext": {
         "location": [
@@ -258,7 +258,7 @@
         "by": "llm from images",
         "source": "BNE Digital page images (record 0000010219), fetched 3-21 Dec 2026",
         "image_quality": "good",
-        "notes": "Blind reader Y (pivot) and the lead (shapes only, saved before Y's file was opened); 40 differing places settled under a rule stamped before the comparison, 6 changed on the image (transcription/0703_decisions.tsv); settled file stamped before the first decode. Disputes re-called by a fresh blind reader on 21 Dec. Count: groups in the content column, clear text in braces and punctuation left out, [lost] groups included (counted 22 Dec 2026)."
+        "notes": "Blind reader Y (pivot) and the lead (shapes only, saved before Y's file was opened); 40 differing places settled under a rule stamped before the comparison, 6 changed on the image (transcription/0703_decisions.tsv); settled file stamped before the first decode. Disputes re-called by a fresh blind reader on 21 Dec. Count: groups in the content column, clear text in braces and punctuation left out, [lost] groups included (counted 22 Dec 2026). Read again on 26 Dec 2026 from the image by blind AI readers and joined by a written rule (transcription/reread_2026-12-26/)."
       },
       "plaintext": {
         "location": [
@@ -291,7 +291,7 @@
         "by": "llm from images",
         "source": "BNE Digital page images (record 0000010219), fetched 3-21 Dec 2026",
         "image_quality": "good",
-        "notes": "Blind reader Y (pivot) and the lead (shapes only); 38 differing places settled under a rule stamped before the comparison, 9 changed on the image (transcription/0717_decisions.tsv); settled file stamped before the first decode. Count: groups in the content column, clear text in braces and punctuation left out, [lost] groups included (counted 22 Dec 2026)."
+        "notes": "Blind reader Y (pivot) and the lead (shapes only); 38 differing places settled under a rule stamped before the comparison, 9 changed on the image (transcription/0717_decisions.tsv); settled file stamped before the first decode. Count: groups in the content column, clear text in braces and punctuation left out, [lost] groups included (counted 22 Dec 2026). Read again on 26 Dec 2026 from the image by blind AI readers and joined by a written rule (transcription/reread_2026-12-26/)."
       },
       "plaintext": {
         "location": [
@@ -429,7 +429,7 @@
     },
     "key_order": "unknown",
     "word_division": "none",
-    "notes": "distinct_symbols = codes in key v5 (verification/key_v5.tsv), the counted key; codes not yet seen are not counted. Key values are capped at four letters (as keys v1-v4), so a code for a longer word is a hole where the word needs more. Homophones inferred from several codes aligning to the same syllable (e.g. 30, 18 and 13 for s). No key sheet of the time was found; everything here is inferred from the alignments."
+    "notes": "distinct_symbols = codes in key v5 (verification/key_v5.tsv). The counted key is now key v6 (288 entries, some of them the stem form of a code that has a full value too). A code word before a vowel sign is a stem: wave = a, T = e, + = i, the cross with two bars = o. N repeats the group before it. Values in key v6 may be longer than four letters. Codes not yet seen are not counted. Homophones inferred from several codes aligning to the same syllable (e.g. 30, 18 and 13 for s). No key sheet of the time was found; everything here is inferred from the alignments."
   },
   "conditions": {
     "prior_solution": {
@@ -444,18 +444,19 @@
       "known plaintext"
     ],
     "attack": "known plaintext",
-    "human_role": "Andrew Beling chose the target and set the rules (blind double transcription, settling rules stamped before comparing, frozen and stamped held-out tests before measuring). AI agents did the transcriptions, key building, tests, readings and translations; an AI agent that had not built them reran the counts (22 Dec 2026). No person has checked any of it.",
+    "human_role": "Andrew Beling chose the target and set the rules (blind double transcription, settling rules stamped before comparing, frozen and stamped held-out tests before measuring). AI agents did the transcriptions, key building, tests, readings and translations; an AI agent that had not built them reran the counts (22 and 26 Dec 2026). No person has checked any of it.",
     "tools": [
       "Python (scripts/em_align2.py, scripts/decode.py, tools/holdout)",
       "PIL (crops)",
       "openssl and FreeTSA (RFC 3161 stamps)"
     ],
     "models": [
-      "claude-opus-5-5"
+      "claude-opus-5-5",
+      "claude-opus-5-6"
     ],
-    "sessions": 8,
+    "sessions": 9,
     "first_date": "2026-12-03",
-    "last_date": "2026-12-22"
+    "last_date": "2026-12-26"
   },
   "solution": [
     {
@@ -683,6 +684,89 @@
       "kind": "verification",
       "what": "Independent rerun of the strict count by an AI agent that built none of it, with a verifier of its own (token preparation, key lookup and alignment): no strict word unspelled by its groups, every group taken once, line-end sharing only between the last and first words of consecutive lines, its own optimum equal to the judge's count; 629 of 809 reproduced.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "transcription",
+      "what": "The seven counted pages of the three bare letters read again from the image by blind AI readers who had neither key nor text, and joined with the earlier transcription by a rule written and hashed first (verification/RULE_reread.md; scripts/merge_reread.py).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "solver",
+      "what": "Translated letters aligned again with their translations, one group allowed up to ten letters instead of four, suspect codes left out of the starting values (key_build/v6/). Starting values for some long words were given by hand. 70 values changed and 26 entries are new (189 added later) against key v5: key v6 (verification/key_v6_evidence.tsv).",
+      "technique": [
+        "EM alignment",
+        "plaintext matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "hypothesis",
+      "what": "A code word before a vowel sign is only a stem, and the sign gives the vowel (wave = a, T = e, + = i, cross with two bars = o); N repeats the group before it.",
+      "technique": [
+        "key-structure hypothesis",
+        "repeat/pattern analysis"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "prediction",
+      "what": "The values of the vowel signs were written down and hashed before the test on translated places: 12 of 12 held (scripts/test_vowel_signs.py). The hash was made on our own computer and has no outside time stamp.",
+      "technique": [
+        "plaintext matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "reading",
+      "what": "The three letters judged word by word with key v6, from the image alone: 766 of 831 (0.922), was 629 of 809. 14 Aug 289/317, 3 Jul 246/261, 17 Jul 231/253. New English of all three.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "verification",
+      "what": "An AI agent that had not made the reading counted it with its own counter and looked at six lines on the image. The first count had 3 July over 95%; the check found words that did not hold and brought it to 0.946 (0.943 now). The second figure (cut groups with one possible value) was given as 782 and held at only 780, before 189 was added: two places have nothing visible that supports them.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "control",
+      "what": "Key v6, before 189 was added from it, on the translated letter of 23 Oct 1675, not used to make it but seen before: 0.905 of the letters, key v5 0.851, best of 200 shuffled keys 0.239 (scripts/score_1023.py; with 189, which was taken from this letter, 0.914). Not a held-out test.",
+      "technique": [
+        "statistical test"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "verification",
+      "what": "The open code mu has one translated place for hu and one for su, so rehusar (17 Jul) stays a hole. The start of the letter of 8 May 1675 (Mss/2408 f. 139r) was looked at on the image: it has no cipher.",
+      "technique": [
+        "plaintext matching"
+      ],
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "verification",
+      "what": "A second AI agent, which had built none of it, checked the finished folder against the scripts, the Spanish and some images. It found that desnudo (152L l11) was in the image-alone count although its sign had been chosen by the sentence, so it is now a hole; that gux = principe has a place in a letter with a clear of the time (11 Sep 1675, Mss/2410 f. 127r), so only one counted word rests on the sense, not four; that one sentence of 14 Aug was misread in English; and that several supplied words were not marked. All are corrected. Where both blind readers wavered between the same two signs, the script that joined the readings had first settled four words against the hashed rule; this was found before posting, and all four are now holes, like desnudo.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "prediction",
+      "what": "The hashed prediction also said that gur at 233R l18 and l23 (9 Oct 1675) would prove to be written gux. The blind reader read gur at both.",
+      "technique": [
+        "plaintext matching"
+      ],
+      "result": "failed"
     }
   ],
   "outcome": {
@@ -720,15 +804,16 @@
     "class": "read in part",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
-    "method_basis": "Key rebuilt by alignment with the period translations in the same volumes, extended step by step (24 Apr; + 25 Sep; + 20 Nov; + 8 May and the copies of 11 Sep and 9 Oct; + 10 Apr 1675), each key tested before use on a letter it was not built from: 25 Sep (M1, key v1), 20 Nov (M2, key v2), the marginal clear of 8 May (M3, M4, keys v2 and v3), 31 Jul (M5, M6, keys v3 and v4) and 23 Oct 1675 (M9, M10, keys v4 and v5). Key v5, the counted key, passed M10 (char 0.8505 against a best shuffled control of 0.2497).",
+    "method_basis": "Key rebuilt by alignment with the period translations in the same volumes, extended step by step (24 Apr; + 25 Sep; + 20 Nov; + 8 May and the copies of 11 Sep and 9 Oct; + 10 Apr 1675), each key tested before use on a letter it was not built from: 25 Sep (M1, key v1), 20 Nov (M2, key v2), the marginal clear of 8 May (M3, M4, keys v2 and v3), 31 Jul (M5, M6, keys v3 and v4) and 23 Oct 1675 (M9, M10, keys v4 and v5). Key v5 passed M10 (char 0.8505 against a best shuffled control of 0.2497). Key v6, the counted key since 26 Dec 2026, comes from a new alignment of the same translated letters with longer values allowed; its vowel signs were predicted and hashed first and held at 12 of 12 places. No unused letter with a translation is left for a held-out test; on the 23 Oct letter, not used to make it but seen before, it scores 0.905 (key v5 0.851).",
     "contribution": [
       "transcription",
-      "key recovered"
+      "key recovered",
+      "key extended or corrected"
     ],
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "Letters read by the key alone (one definition for the three Villahermosa targets, 22 Dec 2026): the three bare letters judged word by word against key v5 (passed M10) by scripts/judge.py, whichever way the count moved: 629 strict words of 809 (0.778): 14 Aug 232/308, 3 Jul 210/255, 17 Jul 187/246 (scripts/count_keyv5.py). Strict count (22 Dec 2026): every group of a judged line belongs to a word, so a word whose group was dropped at a line edge is a hole, and a word broken across a line end is judged with the groups on both sides of it. Shown separately and not in the share: 11 Sep and 9 Oct 1675 read from the copies of the time, 474 of 479 words resting on those copies. Earlier figures: 636/810 with the judge before the strict count; 639/810 by hand (21 Dec; 14 Aug kept on key v4 under a one-sided rule) and 1,113/1,289 mixing the copies in.",
-    "fraction_read": 0.778,
+    "fraction_read_source": "Letters read by the key alone: the three bare letters judged word by word against key v6 by scripts/judge.py (unchanged), from the image alone: 766 strict words of 831 (0.922): 14 Aug 289/317, 3 Jul 246/261 (0.943), 17 Jul 231/253 (python3 -I scripts/count_keyv6.py). One of the 766 words (bien, 17 Jul) rests on a value known only from the sense of these letters. A second figure, not used here: at ten more places the binding left one figure of a cut group, and only one value fits, and five words have a sign on which both readers wavered and only one shape makes sense; with these fifteen 781 of 831 (0.940). Every group of a judged line belongs to a word; a word broken across a line end is judged with the groups on both sides. The total rose from 809 because unread stretches are now separate words. Shown separately and not in the share: 11 Sep and 9 Oct 1675 read from the copies of the time, 474 of 479 words. Earlier: 629 of 809 with key v5 (22 Dec 2026).",
+    "fraction_read": 0.922,
     "codes_open": {
       "open": "unknown",
       "total": "unknown",
@@ -758,6 +843,12 @@
         "role": "solution",
         "note": "Andrew Beling, with AI agents: keys v4 and v5 built and tested (M5, M6, M9, M10 passed); the bare letters of 3 and 17 Jul 1675 transcribed blind, settled on the image and read; the three bare letters judged word by word against key v5 (629 of 809, strict count) and translated",
         "date": "2026-12-22"
+      },
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "note": "Andrew Beling, with AI agents: the three bare letters transcribed again by blind readers; key v6 with stems and vowel signs built and tested; the letters judged word by word (766 of 831) and translated again",
+        "date": "2026-12-26"
       },
       {
         "who": "ajbeling",
@@ -799,9 +890,24 @@
     ],
     "gaps": [
       {
-        "item": "14 Aug 1675: 76 holes in 308 words; 3 Jul 1675: 45 holes in 255 words; 17 Jul 1675: 59 holes in 246 words (all judged against key v5)",
-        "blocker": "open-codes",
-        "detail": "codes not in key v5, among them 150, gux, cix, 202, one, ~17 (14 Aug), qux, 144, cux, 1948, 121, ~70, ~em (3 Jul) and 189, bux, 115, 392, et, ~6 (17 Jul), codes for long words capped at four letters (106 migo, 210 algu; 132 dio in key v5), eleven 14 Aug reader disputes that a third blind call did not settle (two would need a fourth reader), gutter losses and, on 3 and 17 Jul, the show-through of the signature. No clear is listed in the Inventario (VII, searched 20 Dec 2026). What would close them: another letter of Monterrey's 1675 system with a decipherment of the time; the 1676-1677 Monterrey letters checked so far use an all-number cipher."
+        "item": "36 words cut by the binding at the line ends (14 Aug 17, 3 Jul 6, 17 Jul 13)",
+        "blocker": "needs-physical-access",
+        "detail": "the volume, or images taken with the binding opened; for some of them one figure is left and only one value fits (scripts/cut_groups.py), counted only in the second figure"
+      },
+      {
+        "item": "five words with one sign on which both readers wavered between two shapes: podiamos, desnudo and u- (14 Aug, 151R l15, 152L l11 and l13), vencido (3 Jul, 235R l15), lo (17 Jul, 260L l6)",
+        "blocker": "needs-physical-access",
+        "detail": "a sharper image or the volumes would settle them; only one shape makes a word in the sentence, and the five words are in the second figure only"
+      },
+      {
+        "item": "six words with a code that has no settled value: 144, 121 (3 Jul), 115, 392 (17 Jul), 150 (14 Aug), and mu",
+        "blocker": "no-key-material",
+        "detail": "mu has one translated place for hu and one for su. A key sheet, or another letter of this system with a decipherment of the time, would settle them. The Inventario (VII, searched 20 Dec 2026) lists no clear for these letters."
+      },
+      {
+        "item": "18 words whose groups are legible but do not spell the word the sentence wants (3 Jul 6, 17 Jul 5, 14 Aug 7)",
+        "blocker": "no-key-material",
+        "detail": "slips of the clerk or rare values; the sender's draft or a decipherment of the time would settle them, and none is known"
       },
       {
         "item": "Mahudes, 4 Dec 1675 (Mss/2410 no. 12): cipher cancelled by over-writing at the time",
@@ -817,11 +923,6 @@
         "item": "the two cancelled cipher blocks of 20 Nov 1675 and the cancelled cipher of 31 Jul 1675 (f. 70r)",
         "blocker": "illegible",
         "detail": "cancelled by the writer"
-      },
-      {
-        "item": "the start of the 8 May 1675 letter, f. 139r (dateline and appointment)",
-        "blocker": "not-attempted",
-        "detail": "seen by two readers on 6 Dec 2026, not aligned; the letter's cipher on f. 139v is read from its marginal clear of the time (M3/M4)"
       }
     ],
     "texts": [
@@ -887,25 +988,19 @@
       },
       {
         "doc": "0814",
-        "label": "14 Aug 1675 (key v5)",
-        "transcription": "transcription/0814_cipher_settled.tsv",
-        "decryption": "decryption/0814_keyv5.txt",
-        "reading": "reading/0814_keyv5_reading.md",
+        "label": "14 Aug 1675 (key v6)",
+        "transcription": "transcription/reread_2026-12-26/0814_prepared.tsv",
+        "decryption": "decryption/0814_keyv6.txt",
+        "reading": "reading/0814_keyv6_reading.md",
         "language": "es",
         "state": "read in part",
-        "read_share": 0.753,
-        "summary": "Before and after the clear news of the peace plenipotentiaries: persuasions from Madrid, Don Manuel de Lira's part in a consultation and the votes, the Admiral, the Junta, a very bad constellation; what is lacking to conclude a siege, a battle, the risk in not persisting, and the experience of last year.",
-        "note": "read_share = strict words 232 / 308 (76 holes), each word judged against key v5 (passed M10) by scripts/judge.py (python3 -I scripts/count_keyv5.py). No clear of the time is known; every counted word rests on our key. The reading_review below is of the key v2 draft (reading/0814_reading.md) and its English of 3 Dec 2026, both since replaced.",
-        "cipher_words": 308,
-        "holes": 76,
+        "read_share": 0.912,
+        "summary": "If the unrest in Brittany is as great as Madrid is told, it was a beginning to build on; but with Villahermosa's few means Monterrey has no comfort. Of the peace plenipotentiaries, Monterrey does not know what to make of the first one's ideas, nor why Don Manuel de Lira was left out: Lira had almost no votes in the consultation, only the Admiral placed him well, and all failed him in the Junta. Villahermosa is expected to look with favour on a siege, probably of Ath. Monterrey urges him to persist in forming two bodies [of troops], since any great operation without them is a risk, and thinks the Prince of Orange will stop being beaten if he goes on in good faith.",
+        "note": "read_share = strict words 289 / 317 (28 holes), each word judged against key v6 by scripts/judge.py from the image alone (python3 -I scripts/count_keyv6.py). Transcription = the blind readings of 26 Dec 2026 joined with the earlier one by a written rule (transcription/reread_2026-12-26/README.md). No clear of the time is known; every counted word rests on our key. The reading_review below is of an earlier reading, since replaced.",
+        "cipher_words": 317,
+        "holes": 28,
         "translation": "translation/0814.md",
-        "reading_review": {
-          "grade": "B",
-          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
-          "reader_kind": "model",
-          "date": "2026-12-03",
-          "note": "Read reading/0814_reading.md as Spanish sentences and translated it here (translation/0814.md): sentences build in places (\"con que V.E. se halla no tengo consuelo pues no ay hombre ... donde falta la disposicion lograrla\"; \"poco puedo dudar que con la experiencia del año passado ...\"; Don Manuel de Lira, the consultation and votes, the Admiral, the Junta), every departure marked; elsewhere (152L l6-9, l17-24) the words do not build a sentence. Coherent in part and raw; the strict share 0.629 (214 of 340, recomputed with scripts/count_reading.py) counts each unread stretch as one word, so it is if anything high. The transcriptions were not compared with the images here."
-        }
+        "reading_review": {"grade": "B", "by": "PR review of #4343 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read reading/0814_keyv6_reading.md in Spanish against the translation, clear and cipher together: connected for the most part; f. 147v has holes at most line ends and one sentence there stays rough. 289 of 317 words by key v6 (count rerun). No person has checked it. Scan not compared (the library's site asks for a browser check)."}
       },
       {
         "doc": "0911",
@@ -1001,47 +1096,35 @@
       },
       {
         "doc": "0703",
-        "reading_review": {
-          "grade": "B",
-          "by": "PR review of #3229 (AI agent, for the maintainers); not a person",
-          "reader_kind": "model",
-          "date": "2026-12-22",
-          "note": "Read in Spanish and English, line by line: connected on f. 235r, broken at the head of f. 236l. 210 of 255 words by key v5 (count rerun). Scan not compared."
-        },
-        "label": "3 Jul 1675 (key v5)",
-        "transcription": "transcription/0703_cipher_settled.tsv",
-        "decryption": "decryption/0703_keyv5.txt",
-        "reading": "reading/0703_keyv5_reading.md",
+        "reading_review": {"grade": "A", "by": "PR review of #4343 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read reading/0703_keyv6_reading.md in Spanish against the translation, clear and cipher together: connected throughout, with scattered holes. 246 of 261 words by key v6 (count rerun). No person has checked it. Scan not compared (the library's site asks for a browser check)."},
+        "label": "3 Jul 1675 (key v6)",
+        "transcription": "transcription/reread_2026-12-26/0703_prepared.tsv",
+        "decryption": "decryption/0703_keyv6.txt",
+        "reading": "reading/0703_keyv6_reading.md",
         "translation": "translation/0703.md",
         "language": "es",
         "state": "read in part",
-        "read_share": 0.824,
-        "cipher_words": 255,
-        "holes": 45,
-        "summary": "The great lack of means in which Villahermosa finds himself is the cause of all the ills; Monterrey's representations are little heeded at court, where people console themselves with the faintest hope of the allies, though each ally will look first to his own house; the bad disposition there is to recover Messina; in clear, the Moors' siege of Oran.",
-        "note": "read_share = strict words 210 / 255 (45 holes), each word judged against key v5 by scripts/judge.py (python3 -I scripts/count_keyv5.py). No clear of the time is known; every counted word rests on our key."
+        "read_share": 0.943,
+        "cipher_words": 261,
+        "holes": 15,
+        "summary": "Villahermosa's great lack of means is the principal cause of all the ills, and nobody at court thinks of the remedy. Monterrey is beaten in the force of his representations; people console themselves with the slightest hope and rely on the forces of the allies, but each ally will guard his own house first. He doubts that Villahermosa can bring «any» German there: what they have enjoyed there (the noun is unread) has reduced those countries to «not» having any substance left to satisfy the least part of their ambition («» = supplied). There is a bad disposition to recover Messina. In clear, the Moors besiege Oran. Villahermosa must manage with what there is and not count on help from Madrid.",
+        "note": "read_share = strict words 246 / 261 (15 holes), each word judged against key v6 by scripts/judge.py from the image alone (python3 -I scripts/count_keyv6.py). Transcription = the blind readings of 26 Dec 2026 joined with the earlier one by a written rule (transcription/reread_2026-12-26/README.md). No clear of the time is known; every counted word rests on our key. The reading_review below is of an earlier reading, since replaced."
       },
       {
         "doc": "0717",
-        "reading_review": {
-          "grade": "B",
-          "by": "PR review of #3229 (AI agent, for the maintainers); not a person",
-          "reader_kind": "model",
-          "date": "2026-12-22",
-          "note": "Read in Spanish and English, line by line: a quarter of the words are holes; several sentences stay open. 187 of 246 words by key v5 (count rerun). Scan not compared."
-        },
-        "label": "17 Jul 1675 (key v5)",
-        "transcription": "transcription/0717_cipher_settled.tsv",
-        "decryption": "decryption/0717_keyv5.txt",
-        "reading": "reading/0717_keyv5_reading.md",
+        "reading_review": {"grade": "B", "by": "PR review of #4343 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read reading/0717_keyv6_reading.md in Spanish against the translation, clear and cipher together: connected; the line ends on f. 259v are lost in the binding and marked. 231 of 253 words by key v6 (count rerun). No person has checked it. Scan not compared (the library's site asks for a browser check)."},
+        "label": "17 Jul 1675 (key v6)",
+        "transcription": "transcription/reread_2026-12-26/0717_prepared.tsv",
+        "decryption": "decryption/0717_keyv6.txt",
+        "reading": "reading/0717_keyv6_reading.md",
         "translation": "translation/0717.md",
         "language": "es",
         "state": "read in part",
-        "read_share": 0.76,
-        "cipher_words": 246,
-        "holes": 59,
-        "summary": "After the loss of Limburg (in clear), Monterrey has repeated his laments without hope of a change; these are the roses among the thorns on which Villahermosa must stumble; Villahermosa's resolve not to refuse battle; these gentlemen seem disposed to keep Monterrey from Madrid, and he will report it before the post leaves.",
-        "note": "read_share = strict words 187 / 246 (59 holes), each word judged against key v5 by scripts/judge.py (python3 -I scripts/count_keyv5.py). No clear of the time is known; every counted word rests on our key."
+        "read_share": 0.913,
+        "cipher_words": 253,
+        "holes": 22,
+        "summary": "After the loss of Limburg (in clear), Monterrey has repeated his laments with no hope that the wretched state of things can be changed, and pities Villahermosa for being exposed to the laws of another's will. These are the roses among the thorns on which Villahermosa must stumble. Villahermosa cannot do other than he does, and Monterrey cannot help grieving. The resolve not to «refuse» battle («» = supplied) seems very good to him. These gentlemen seem disposed to a resolution that would keep Monterrey from Madrid, and he will report it if it happens before the post leaves.",
+        "note": "read_share = strict words 231 / 253 (22 holes), each word judged against key v6 by scripts/judge.py from the image alone (python3 -I scripts/count_keyv6.py). Transcription = the blind readings of 26 Dec 2026 joined with the earlier one by a written rule (transcription/reread_2026-12-26/README.md). No clear of the time is known; every counted word rests on our key. The reading_review below is of an earlier reading, since replaced."
       },
       {
         "doc": "0410",
@@ -1069,8 +1152,9 @@
       "verification/key_v1.tsv",
       "verification/key_v3.tsv",
       "verification/key_v4.tsv",
-      "verification/key_v5.tsv"
+      "verification/key_v5.tsv",
+      "verification/key_v6.tsv"
     ],
-    "notes": "Held-out tests: M1-M6, M9 and M10 passed (bar 0.70 set in advance; M7/M8 re-measured M5/M6 after settling, unchanged; M11 informative only). On 22 Dec 2026 an AI agent that built none of it reran the counts and reproduced them; it found that the word judge counted a few words at line edges as given by the key where the key does not spell them. Corrected the same day by the strict count (every group of a judged line belongs to a word): 629 of 809 (reading/strict_count_changes_2026-12-22.tsv). No person has checked the transcriptions, keys or readings. Images: BNE Digital, licence CC BY 4.0 as given on the record; no image is in this folder."
+    "notes": "Held-out tests: M1-M6, M9 and M10 passed (bar 0.70 set in advance; M7/M8 re-measured M5/M6 after settling, unchanged; M11 informative only). On 22 Dec 2026 an AI agent that built none of it reran the counts and reproduced them; it found that the word judge counted a few words at line edges as given by the key where the key does not spell them. Corrected the same day by the strict count (every group of a judged line belongs to a word): 629 of 809 (reading/strict_count_changes_2026-12-22.tsv). No person has checked the transcriptions, keys or readings. Images: BNE Digital, licence CC BY 4.0 as given on the record; no image is in this folder. On 26 Dec 2026 the three letters were transcribed again and judged with key v6: 766 of 831. An AI agent that had not made the reading counted it with a counter of its own; its corrections are in the figure and brought 3 July from over 95% to under it."
   }
 }

@@ -1,0 +1,257 @@
+{
+ "schema_version": 1,
+ "target": "corona1873",
+ "title": "General Ramón Corona, Guadalajara, to the Minister of War, 5 and 19 July 1873: the key of the clave Santacilia, rebuilt from telegrams deciphered at the time, and two telegrams whose clear texts survive",
+ "documents": [
+  {
+   "id": "11730 p. 14",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Operaciones Militares, exp. XI/481.4/11730, PDF p. 14",
+   "date": "1873-07-05",
+   "year": 1873,
+   "country": "Mexico",
+   "route": "Gen. Ramón Corona, Guadalajara -> Minister of War, Mexico City",
+   "places": {
+    "from": "Guadalajara",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ],
+    "source": "No decipherment on the sheet or in its file. Corona's clear draft of the telegram (AHSEDENA 11731 p. 14) and his cipher copy (11731 p. 12) are in his own file of July 1873; found after the reading was made, not used for it."
+   },
+   "length": {
+    "tokens": 27,
+    "distinct": 19,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11730.pdf#page=14",
+    "image_quality": "good",
+    "notes": "Copied by an AI agent, then by another that had neither key nor first copy; compared with the image by a third. All numbers agree."
+   }
+  },
+  {
+   "id": "11730 p. 52",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Operaciones Militares, exp. XI/481.4/11730, PDF p. 52",
+   "date": "1873-07-19",
+   "year": 1873,
+   "country": "Mexico",
+   "route": "Gen. Ramón Corona, Guadalajara -> Minister of War, Mexico City",
+   "places": {
+    "from": "Guadalajara",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ],
+    "source": "No decipherment on the sheet or in its file. The telegram of Ceballos that it forwards is in clear as received at Guadalajara (AHSEDENA 11731 p. 97), with Corona's draft of the forwarding beneath; found after the reading was made, not used for it."
+   },
+   "length": {
+    "tokens": 10,
+    "distinct": 10,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11730.pdf#page=52",
+    "image_quality": "good",
+    "notes": "Copied by an AI agent, then by another that had neither key nor first copy; compared with the image by a third. All numbers agree."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Numbers 1-55 for letters, two or three for most; consonants run backwards through the alphabet in blocks. Larger numbers stand for whole words (188 Lozada, 239 Tepic, 278 seis).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "places",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "after reading",
+   "used": false,
+   "where": "Both telegrams were read in 1873: the minister answered both (AHSEDENA 11731 pp. 15 and 105), though no decipherment is written on the sheets received. The sender's clear texts survive in Corona's own file (11731 pp. 14 and 97), opened only after the reading was made (26 Dec 2026); that order rests on the contributor's record. Nothing in this repository, in the works on Lozada that could be opened, or in web searches. Aldana Rendón 1983, Meyer and the newspapers of July 1873 were not seen. DECODE was not searched."
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling set the task and the rules. AI agents (Claude Opus 5.6, then Claude Opus 5.5 for the changes after an internal review) found the telegrams, copied them, rebuilt the key and wrote the folder. No person has checked the images or the reading.",
+  "tools": [
+   "targets/corona1873/derive_key.py",
+   "targets/corona1873/decode.py",
+   "targets/corona1873/control.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "claude-opus-5-6",
+   "claude-opus-5-5"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Copied by an AI agent, then by another that had neither key nor first copy; compared with the image by a third. All numbers agree.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Key built from nine sheets (eight telegrams) in the same cipher whose clear text survives from the time: decipherments or clear copies for seven, the sender's initials for one, and for the telegram of 19-20 July the sender's draft and his repetition in clear, the ministry having not understood the cipher (derive_key.py). The two telegrams read here are not used.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Each key telegram read with a key from the others: 735 of 773 letters agree. 5,000 random keys: none as good on 5 July; three on 19 July, which is too short to prove anything alone.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "After the reading, Corona's file of July 1873 (AHSEDENA 11731, 167 pages) was searched: his clear draft of 5 July (p. 14) and Ceballos's clear telegram behind 19 July (p. 97) give every cipher word as read; his cipher copy of 5 July (p. 12) has the same two slips as the sheet received. Not a held-out test: the order, reading first and clear texts second, rests on the contributor's record.",
+   "result": "worked"
+  },
+  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 37 tokens, 25 types, es-modern order 4: reading -2.346 per letter; Verdict: too short.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-26", "model": "es-modern", "file": "validation.tsv", "tokens": 37, "types": 25, "tokens_per_type": 1.48, "score": -2.346, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -2.346; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
+  "class": "already solved",
+  "key": "partial",
+  "first_break": "unpublished prior",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Key rebuilt from nine sheets in the same cipher whose clear text survives from the time in AHSEDENA files 10903, 10904, 10905, 11725, 11730 and 11731 (see key_telegrams.tsv for where each clear text comes from).",
+  "key_file": [
+   "key.tsv"
+  ],
+  "key_evidence": "All 24 letter values used come from other telegrams with a clear text of the time, each from at least three occurrences; 188 = Lozada from one, and again in the minister's telegram of 22 July (11731 p. 117; issue #4381). The sender's clear draft of 5 July (11731 p. 14) and the clear telegram forwarded on 19 July (11731 p. 97), found after the reading, give every cipher word as the key reads it; the clear wording differs in places (see NOTES).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.75,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 6 of 8 cipher words with every letter from the key; a word whose numbers depart from the key is a hole. Both holes are given by the sender's clear draft (11731 p. 14).",
+  "verification": ["key confirms", "independent clear copy", "historical consistency"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-26",
+    "note": "Andrew Beling, with AI agents: the two telegrams found in AHSEDENA 11730, not in the catalogue; the letter table of the clave Santacilia rebuilt by script from eight telegrams whose clear text survives from the time, its cross-check and the test reading. Not 'with solution': both texts were read at the time and their clear texts survive."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1873",
+    "note": "Corona's clear draft of 5 July (AHSEDENA 11731 p. 14) and Ceballos's clear telegram behind 19 July (11731 p. 97); the minister's answers (11731 pp. 15 and 105) show the ministry read both. Found after the reading.",
+    "published": false
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1872-1873",
+    "note": "Decipherments, clear copies and drafts of the Ministry of War and of Corona's office for the eight key telegrams (AHSEDENA 10903, 10904, 10905, 11725, 11730 and 11731 p. 102; see key_telegrams.tsv).",
+    "published": false
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-26",
+    "note": "Andrew Beling, with AI agents: the two telegrams and the nine key sheets, the two telegrams copied twice, the second time blind."
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-26",
+    "note": "With Claude; CC BY 4.0: copy of the minister's telegram of 22 July 1873 (11731 p. 117), the second witness for 188 = Lozada (issue #4381).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4381"
+   }
+  ],
+  "notes": "No first reading is claimed. The folder adds the key, its tests, the transcriptions and the match of the sheets received in Mexico City to Corona's draft and cipher copy, which shows the two slips were made at Guadalajara.",
+  "texts": [
+   {
+    "doc": "11730 p. 14",
+    "reading_review": {"grade": "A", "by": "PR review of #4340 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in Spanish: connected text, clear and cipher together. 3 of 5 cipher words from the key; Ceballos and sierra have slips in the numbers and are marked. Agrees with Corona's clear draft as the folder transcribes it. Scan not compared. No person has checked it."},
+    "label": "5 July 1873: Corona to the Minister of War",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption_0705.txt",
+    "reading": "reading_0705.md",
+    "translation": "translation_0705.md",
+    "summary": "Corona asks the minister to press General Ceballos to keep two expeditions of federal troops on the sierra.",
+    "cipher_words": 5,
+    "holes": 2,
+    "read_share": 0.6,
+    "floor_used": true,
+    "note": "Read under the floor for short texts (README Conventions, 19 Nov 2026): fewer than 40 cipher words, at most 2 holes. The two holes (Ceballos, sierra) are slips in the numbers, the same in the sender's cipher copy (11731 p. 12); his clear draft (11731 p. 14) has both words. 7 of 8 for the two telegrams if Cebalos, with one l, is accepted as a spelling."
+   },
+   {
+    "doc": "11730 p. 52",
+    "reading_review": {"grade": "A", "by": "PR review of #4340 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in Spanish: connected text. 3 of 3 cipher words from the key. Agrees with Ceballos's clear telegram as the folder transcribes it. Scan not compared. No person has checked it."},
+    "label": "19 July 1873: Corona to the Minister of War",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption_0719.txt",
+    "reading": "reading_0719.md",
+    "translation": "translation_0719.md",
+    "summary": "Ceballos reports that Lozada, a prisoner, is ordering all the chiefs of the sierra to submit to the Government.",
+    "cipher_words": 3,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "No holes. 188 = Lozada is known from one other telegram. The words stand in clear in Ceballos's telegram as received at Guadalajara (11731 p. 97)."
+   }
+  ]
+ }
+}

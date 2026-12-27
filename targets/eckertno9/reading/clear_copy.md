@@ -1,4 +1,4 @@
-# Twenty-one telegrams in Book No. 9 that also survive in clear
+# Twenty-four telegrams in Book No. 9 that also survive in clear
 
 Sentences made from the look-up of `decode.py`. Punctuation is added; [ ] marks a word that the book does not give. T, C, O, A, G, N and R are the numbers of the issues; W1-W8 were added from issues #4227 and #4249.
 
@@ -38,9 +38,17 @@ For Rosecrans, Chattanooga: A woman named Celeste Swartz has come within our lin
 
 For J. G. Foster: Celeste Swartz was formerly employed by us but is not now. She is thought to be crazy. Signed Rosecrans, 10.30 a.m.
 
+## O1. Halleck to Foster, Fort Monroe, 23 September 1863 (mssEC 17, p. 248, item 9556)
+
+There is a colored regiment in Baltimore ready for the field. Can you use them to advantage? If so, where shall they be sent? Halleck.
+
 ## O2. Foster to Halleck, 23 September 1863 (mssEC 04, p. 249, item 4398)
 
 Halleck: Telegram received. I shall be glad to have the colored regiment now at Baltimore ordered to report to me at Fort Monroe. I need their services. Foster, Major General.
+
+## O3. Halleck to Foster, 6 October 1863 (mssEC 16, p. 313, item 8383)
+
+For Major General Foster: Another regiment of colored troops is ready in Pennsylvania. Do you want them sent to Fort Monroe? Halleck, 11.30 a.m.
 
 ## O4. Foster to Halleck, 6 October 1863 (mssEC 04, p. 251, item 4400)
 
@@ -81,6 +89,10 @@ General Dix: Can you, with a due regard to the exigencies of the military servic
 ## W6. J. A. Hardie to General Rosecrans, 3 September 1863 (mssEC 17, p. 316, item 9624)
 
 For Rosecrans: The requisition drawn by the Secretary of War for secret service fund is in the Treasury, and the funds will be transmitted to Cincinnati as soon as the requisition shall have passed the Treasury. By order of the Secretary of War, James A. Hardie.
+
+## W7. C. A. Dana to Dr. D. L. Magruder, Louisville, 23 January 1864 (mssEC 16, p. 389, item 8455)
+
+Washington, 11 a.m., the twenty-third. To Doctor D. L. Magruder, Medical Purveyor: The ice contract will be given to J. W. Parish and Company, but in strict accordance with your advertisement and their proposals. A new contract will be drawn by the Solicitor of the War Department and sent to you, closing the doors which the extraordinary articles of agreement that you have signed leave open for possible fraud. By order of the Secretary of War, signed C. A. Dana, Assistant Secretary of War.
 
 ## W8. Halleck to General Thomas, Chattanooga, 12 January 1864 (mssEC 16, p. 387, item 8453)
 

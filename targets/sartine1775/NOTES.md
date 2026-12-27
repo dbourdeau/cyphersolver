@@ -1,6 +1,11 @@
 # sartine1775: Sartine to consul de La Vallée at Algiers, 26 June 1775 (catalogue 7111)
 
-Status: in progress. Read in part. The [24 December supplement](supplement_2026-12-24/README.md) gives 1,735 of
+Status: in progress. The [27 December supplement](supplement_2026-12-27/README.md) gives 1,740 of 1,830 cipher words (95.1%),
+90 holes: three groups (355 *vaisseaux*, 8 *vant*, 626 *faut*) taken from a decipherment of the time on Vallière's letters
+of January 1765 in the same code (Archives nationales, AE/B/I/132) close five holes. It is over the 95% bar by two words. The class stays
+read in part: the margin is too small for a text in which many counted words keep a short or odd form of the code.
+
+**24 December.** Read in part. The [24 December supplement](supplement_2026-12-24/README.md) gives 1,735 of
 1,830 cipher words (94.8%), 95 holes, combining a consistent period-decipherment key
 (`313 = able`, `261 = gre`, `337 = a`, `431_// = mal`, `118 = verit`, `556_/ = sembl`, `665 = ger`, `305 = e` from
 1762 `139r.15-16` *représentée* with `447 = present`, `372 = pouvoir` / `372_// = pouvo`), the 1756 marginal
@@ -312,6 +317,8 @@ earlier choices of 361 and 2x7 at those two positions only.
 
 ## Remaining gaps
 
+- After the 27 December supplement 53 groups have no value (63 places). Blocker: open-codes. Its README lists five
+  proposals that are not counted (377, 80, 677, 437, 288); for 437 the June image of f. 141v line 1 (361 or 341) would decide.
 - All 101 occurrences of the 72 groups without values appear with locators in
   [contexts.tsv](beling_2026-12-20/contexts.tsv). Editorial supply, uncertain forms and probable
   values remain marked in [the French](beling_2026-12-20/reading_fr_diplomatic.md). Blocker: open-codes.
@@ -330,6 +337,8 @@ earlier choices of 361 and 2x7 at those two positions only.
   passed a pre-registered held-out test on them; 16 values added after it. 22PO/A/5 ff. 139r-141v (Choiseul, 4 Oct
   1762, cipher with its period decipherment): transcribed by Craig Vander Galien (PR #1889) and a second time blind by
   us; used for key_v3 (12 Dec 2026)
+- [x] siblings (27 Dec 2026): Vallière to Praslin, 11 and 25 January 1765, AN AE/B/I/132 ff. 36r, 36v, 42r, 45v, 46r, with the
+  decipherment of the time over the groups (`supplement_2026-12-27/witness_1765.txt`)
 - [x] siblings (round-18 review, 20 Dec 2026): catalogue 540 (issue #2819, Vallière to Praslin, Algiers 1767) is in the same
   consulate code. Brice Dudout's key for it, built without key_v3, keeps 170 = mon from 7 of 7 places (démontrer, montré,
   mon zèle), independent support for the 1762 clerk's value used at f. 144r; he reports 243 of 286 shared codes agreeing

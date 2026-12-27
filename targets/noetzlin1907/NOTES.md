@@ -54,6 +54,12 @@ tox5tox5, with Claude (CC BY 4.0), found that files 1907.18.3 to 18.6 are four c
 
 This section and the lines on 1907.18.3-6 were changed by the maintainers after the freeze of this folder.
 
+## The telegram forms of 1908 (issue #4337, 26 Dec 2026)
+
+tox5tox5, with Claude (CC BY 4.0), copied the handwritten forms of 1908.18.2 and set them against the typed lists from which `key_1908.tsv` was made. 59 telegrams have both: 3,784 of 3,981 words are the same (0.951), and most of the rest are spellings. So the lists are a faithful record. Ten forms have no list; their texts, the comparison and one new value, *altesse* = amplement, are in `telegrams_1908_forms/`. The key is not changed, and the forms are not documents of this profile. Added by the maintainers after the freeze of this folder.
+
+One more short cable in this code, of 19 March 1903 (no. 18, Paris, CDLIV.2a.1903.11.113; tox5tox5, issue #4250), has its clear written below it: "fatigue calchas maree delarde frontignan" = "Me suis occupé de votre dépêche 11 Mars. Ecris". *Calchas* (votre dépêche) and *delarde* (Ecris) agree with the key. *Fatigue* (me suis occupé) and *maree* (11 Mars) are new. In 1908 *fatigué* stands in clear. Seen on the scan in the review.
+
 ## Remaining gaps
 
 - 101 of 335 code words have no value in the 1908 lists; the 1907 lists give most of them (telegrams_1904/), 32 words still have no period value, 29 of them in no. 204 - blocker: open-codes; the code book is not in the fund.

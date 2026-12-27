@@ -1,0 +1,185 @@
+{
+ "schema_version": 1,
+ "target": "rocha1873",
+ "title": "G. García's telegram of 2 January 1873 as the Ministry of War sent it on to the minister at Veracruz, in General Rocha's cipher",
+ "documents": [
+  {
+   "id": "10908 p. 4",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Operaciones Militares, exp. XI/481.4/10908, PDF p. 4",
+   "date": "1873-01-03",
+   "year": 1873,
+   "country": "Mexico",
+   "route": "Benítez, Ministry of War, Mexico City -> Ignacio Mejía, Minister of War, Veracruz",
+   "places": {
+    "from": "Mexico City",
+    "to": "Veracruz"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment in the file; the same text in García's own cipher is on p. 3 (targets/garcia1873)."
+   },
+   "length": {
+    "tokens": 23,
+    "distinct": 16,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10908.pdf#page=4",
+    "image_quality": "good",
+    "notes": "The copy received at Veracruz was copied by one AI agent; Benítez's draft on p. 3 was copied by that agent and again by another that had neither key nor first copy; a third compared the received copy with the draft on the images. All numbers agree."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "nomenclator"
+  ],
+  "summary": "One number below 30 for each letter, roughly in reverse alphabetical order, and larger numbers for whole words, nearly in alphabetical order.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 16,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "The ministry made this text in 1873 but no clear text of it is in the file; nothing was found in this repository or in web searches on 26 Dec 2026. DECODE was not searched."
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling set the task and the rules. AI agents (Claude Opus 5.6, then Claude Opus 5.5 for the changes after an internal review) found the telegrams, copied them, rebuilt the key and wrote the folder. No person has checked the images or the reading.",
+  "tools": [
+   "targets/rocha1873/derive_key.py",
+   "targets/rocha1873/decode.py",
+   "targets/rocha1873/control.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "claude-opus-5-6",
+   "claude-opus-5-5"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "The copy received at Veracruz copied once; Benítez's draft copied twice, the second time without key or first copy; the two compared on the images.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Rocha's key from his telegram of 28 March 1874 with the ministry's clear copy (11019 pp. 3-5). One word not in the clear copy is listed but does not vote.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "5,000 random keys: none as good as the real one.",
+   "result": "worked"
+  },
+  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 22 tokens, 15 types, es-modern order 4: reading -1.769 per letter; Verdict: too short.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-26", "model": "es-modern", "file": "validation.tsv", "tokens": 22, "types": 15, "tokens_per_type": 1.47, "score": -1.769, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -1.769; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
+  "class": "read",
+  "key": "partial",
+  "first_break": true,
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Key rebuilt from General Sóstenes Rocha's telegram of 28 March 1874 with the ministry's own clear copy (AHSEDENA 11019 pp. 3-5).",
+  "key_file": [
+   "key_rocha.tsv"
+  ],
+  "key_evidence": "The governor's own version of the same text (targets/garcia1873), decoded with an unrelated key from another telegram, gives the same four words. 253 = se is glossed by a clerk on 11019 p. 3.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.8,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 4 of 5 cipher words from the key; the fifth, the code number 121, has no independent value.",
+  "verification": ["key confirms", "historical consistency"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-26",
+    "note": "Andrew Beling, with AI agents: transcription, key from a telegram read at the time, tests, reading, translation and history."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1874",
+    "note": "The Ministry of War's clear copy of General Rocha's telegram of 28 March 1874 (AHSEDENA 11019 p. 5), from which the key is rebuilt.",
+    "published": false
+   }
+  ],
+  "gaps": [
+   {
+    "item": "121, a whole-word number",
+    "blocker": "no-key-material",
+    "detail": "Met only here; the word list of Rocha's cipher, or another telegram that uses 121, would fix it."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "10908 p. 4",
+    "reading_review": {"grade": "A", "by": "PR review of #4340 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in Spanish: the same two sentences as targets/garcia1873. 4 of 5 cipher words from the key; the code 121 is marked. All 23 numbers compared with the ministry's draft on p. 3 of the scan. No person has checked it."},
+    "label": "The same text as sent on to the minister at Veracruz, Rocha's cipher",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption_rocha.txt",
+    "reading": "reading_rocha.md",
+    "translation": "translation_rocha.md",
+    "summary": "The ministry's chief clerk sends the governor's message on to the minister at Veracruz in another cipher.",
+    "cipher_words": 5,
+    "holes": 1,
+    "read_share": 0.8,
+    "floor_used": true,
+    "note": "Read under the floor for short texts (README Conventions, 19 Nov 2026): fewer than 40 cipher words, at most 2 holes. The hole is 121, read as fuerza from the governor's own version."
+   }
+  ]
+ }
+}

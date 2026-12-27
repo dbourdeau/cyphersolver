@@ -1,0 +1,187 @@
+{
+ "schema_version": 1,
+ "target": "berzin1921no515",
+ "title": "Berzin to Brodowski, Moscow to Berlin, no. 515, 8 July 1921 (catalogue 11216)",
+ "documents": [
+  {
+   "id": "no515",
+   "read": "read in part",
+   "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.660, part 1, PDF p. 107, upper message",
+   "date": "8 July 1921",
+   "year": 1921,
+   "country": "Soviet Russia",
+   "route": "Moscow to Berlin",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 129,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=107",
+    "image_quality": "fair",
+    "notes": "Copied by the contributor's agent (issue #4388). Not compared with the scan in the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "SOLNZE C3: groups of four figures; the last two give a letter by a table of ten rows; the use of the first two is not known.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 10,
+  "digit_groups": {
+   "separation": "spaces"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "keyword-derived",
+  "word_division": "none"
+ },
+ "conditions": {
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26",
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "Catalogue search; printed documents not searched.",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Vincent Johansson directed the work (Google Gemini). No person has checked the reading.",
+  "models": [
+   "Gemini (Google)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "129 groups copied by the contributor's agent.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "sibling key",
+   "what": "Table of targets/solnze1921c3, unchanged: Russian.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "what": "Contributor: 5,000 random tables, none scores as well.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Review: decoded again, the same output; 9 of 19 words exact.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "key_file": "key.json",
+  "method": "read with known key",
+  "method_basis": "The table was recovered on other messages (targets/solnze1921c3) and used here unchanged.",
+  "key_evidence": "The table was not fitted to this message and gives Russian.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "key confirms"
+  ],
+  "fraction_read": 0.4737,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md: 9 of 19 words exact in the output of the key.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 11216."
+   },
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "note": "SOLNZE C3 table, targets/solnze1921c3/key.json, unchanged."
+   },
+   {
+    "who": "johansson",
+    "role": "solution",
+    "note": "Transcription, use of the key, reading and translation, with Google Gemini; MIT licence.",
+    "date": "2026-12-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4388"
+   }
+  ],
+  "texts": [
+   {
+    "doc": [
+     "no515"
+    ],
+    "label": "Berzin to Brodowski, no. 515, 8 July 1921",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "ru",
+    "state": "read in part",
+    "cipher_words": 19,
+    "holes": 10,
+    "read_share": 0.4737,
+    "floor_used": false,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4388 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "The sense is clear, but half of the words have a wrong letter."
+    },
+    "summary": "Stop sending newspapers by courier and through Reval: Moscow receives them faster by another way."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "ten words with a wrong or missing letter",
+    "blocker": "workable",
+    "detail": "compare the figures with the scan; look for a second copy"
+   }
+  ],
+  "notes": "No image in the repository. No person has checked the reading."
+ }
+}

@@ -95,7 +95,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-09-22",
-  "last_date": "2026-12-24"
+  "last_date": "2026-12-26"
  },
  "solution": [
   {
@@ -408,6 +408,24 @@
    ],
    "what": "ff. 263r-263v re-read against the 1824 print with a blind shape test on 21 signs (158 controls, 156 exact): 129 of 159 cipher words; four sides 761 of 822 (0.926). Class stays read in part.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "The 61 holes of the four sides re-read on the R8010 images against the 1824 print (holes_2612/). Most were missing or mislabelled signs of the inherited transcription. Two values added by a rule hashed beforehand: lone bar = s, two uprights on one foot = x. Shuffled single-sign reading by the same AI agent: controls 178 of 180, targets 80 of 87. 761 -> 793 of 822 cipher words (0.965). Class stays read in part (14 holes workable).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Second reading of the 14 words left as holes for one failed or untested sign (second_reader_2612/): all their signs framed again on the R8010 images and named by a second AI reader among 159 controls (153 exact), blind to the expected signs but not to the words. Five words confirmed: 793 -> 798 of 822 cipher words (0.971). Class stays read in part (9 holes workable).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -442,7 +460,7 @@
    "notes": "claimed per-occurrence score -2.265; polyphony 0.0; 95 unread tokens left out; annealer on the real text from random keys reached -2.352"
   },
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Primary method: key recovered from ciphertext-only. The homophonic sign alphabet was rebuilt by annealing against a 1530-1600 French model (Sept 2026), with no crib and no plaintext; Brice Dudout read ff. 264r-264v with that key unchanged (29 Oct 2026), before the 1824 print was found (18 Dec 2026). The 20 Dec 2026 re-reading of ff. 264r-264v used the print as known plaintext: it settled the choice between look-alike signs and changed three of the about 50 values (F = x, a new sign Gh = h, bx = c), and the print fixed seven nomenclator codes. Those pieces are recorded as a separate part, key recovered based on plaintext from external sources; the rest of the key stands as recovered from the ciphertext, so the primary method stays ciphertext-only. Extent partial: ff. 264r-264v read at 632 of 663 cipher words (0.953, print-guided, look-alike shapes checked by a blind AI reader on 24 Dec 2026); ff. 263r-263v re-read against the print on 24 Dec 2026, 129 of 159 cipher words (print-guided, key unchanged; reread_263/); four sides 761 of 822.",
+  "method_basis": "Primary method: key recovered from ciphertext-only. The homophonic sign alphabet was rebuilt by annealing against a 1530-1600 French model (Sept 2026), with no crib and no plaintext; Brice Dudout read ff. 264r-264v with that key unchanged (29 Oct 2026), before the 1824 print was found (18 Dec 2026). The 20 Dec 2026 re-reading of ff. 264r-264v used the print as known plaintext: it settled the choice between look-alike signs and changed three of the about 50 values (F = x, a new sign Gh = h, bx = c), and the print fixed seven nomenclator codes. Those pieces are recorded as a separate part, key recovered based on plaintext from external sources; the rest of the key stands as recovered from the ciphertext, so the primary method stays ciphertext-only. Extent partial: ff. 264r-264v read at 632 of 663 cipher words (0.953, print-guided, look-alike shapes checked by a blind AI reader on 24 Dec 2026); ff. 263r-263v re-read against the print on 24 Dec 2026, 129 of 159 cipher words (print-guided, key unchanged; reread_263/); four sides 761 of 822. 26 Dec 2026: the holes re-read against the print and the images, two more values settled from the print (lone bar = s, two uprights on one foot = x; holes_2612/key_2612.json); 793 of 822 cipher words (0.965). A second AI reader then confirmed five more words (second_reader_2612/): 798 of 822 (0.971).",
   "contribution": [
    "transcription",
    "key recovered",
@@ -450,9 +468,9 @@
   ],
   "class": "read in part",
   "key": "recovered",
-  "fraction_read": 0.926,
+  "fraction_read": 0.971,
   "fraction_read_method": "measured",
-  "fraction_read_source": "24 Dec 2026, four sides: 761 of 822 cipher words (ff. 264r-264v 632 of 663, ff. 263r-263v 129 of 159, reread_263/). 24 Dec 2026: two blind shape tests on the R8010 images (blind_shapes/), each protocol, answer sheet and scoring script hashed before the reading (local hashes only, no outside timestamp; not a held-out test). A fresh AI reader, shown single signs and anonymous shape charts and no key, word or print, read 177/177 and 148/148 control signs; 74 of the 75 tested words that rested on a doubtful shape and 10 former holes came out as the key and the print require; a second test confirmed 44 of 45 further words and withdrew one. Result: 632 of 663 cipher words (0.953) on ff. 264r-264v. Before: 20 Dec 2026: the fols. 264r-264v cipher passages re-read against the 1824 print and the R8010 images (print_reread/reading_264.md): about 590 of 663 cipher words sure (0.89, cipher words only; probable, supplied and unresolved words are holes, and so are about 40 words whose look-alike sign only the 1824 print settles, not re-examined on the image); with those 40 the print-guided figure is 630 of 663 (0.950). Headline set to 0.89 on 23 Dec 2026 (review of PR #2838); fols. 263r-263v were not re-read and their entry stays decoded, not read, so the figure covers the two 264 pages only and the class stays read in part. Before: 16 Nov 2026, Brice Dudout's reading of the cipher passages of fols. 264r-264v (29 Oct 2026, dudout/reading.md), 533 of 666 cipher words sure (0.800, cipher words only, the probable, restored and unresolved words as holes); fols. 263r-263v were not re-read and their entry stays decoded, not read, so the figure covers the two 264 pages only. The class follows that entry (read in part). Before: 22 Oct 2026, reading audit: the one document does not build sentences, so nothing counts as read (0). Withdrawn as a reading figure: 0.951, the share of deciphered characters inside vocabulary words under Viterbi segmentation (final/f1..f4.txt with key.json, evalct.py), which a segmenter reaches on strings of short real words; it measured characters, not sentences. 23 Oct 2026 (b28): still 0; the one document stays decoded, not read (R8505_reading.md 0.518 clean sentences), though f. 263r alone reads. Second pass the same day: 0.530 clean sentences; still 0. Third pass, all clear text transcribed: 0.529 clean sentences; still 0.",
+  "fraction_read_source": "26 Dec 2026, second reading of 14 words (second_reader_2612/): 798 of 822 cipher words (ff. 263r-263v 155 of 159, ff. 264r-264v 643 of 663; holes_2612/words.tsv, holes_2612/check.py). A second AI reader named every sign of the 14 words among 159 controls (153 exact); the five words with all signs confirmed now count, nine stay holes and workable, so the class stays read in part. Before: 26 Dec 2026, four sides: 793 of 822 cipher words (ff. 263r-263v 151 of 159, ff. 264r-264v 642 of 663; holes_2612/words.tsv, holes_2612/check.py). The 61 holes re-read on the R8010 images; two key values added by a rule hashed beforehand (lone bar = s, two uprights on one foot = x); 87 signs read in random order among 180 controls (178 exact), 80 as expected; words with a failed or untested sign are holes. Print-guided; the reader was the AI agent that chose the places, so not an independent reading. The class stays read in part: 14 of the 29 holes are still workable. Before: 24 Dec 2026, four sides: 761 of 822 cipher words (ff. 264r-264v 632 of 663, ff. 263r-263v 129 of 159, reread_263/). 24 Dec 2026: two blind shape tests on the R8010 images (blind_shapes/), each protocol, answer sheet and scoring script hashed before the reading (local hashes only, no outside timestamp; not a held-out test). A fresh AI reader, shown single signs and anonymous shape charts and no key, word or print, read 177/177 and 148/148 control signs; 74 of the 75 tested words that rested on a doubtful shape and 10 former holes came out as the key and the print require; a second test confirmed 44 of 45 further words and withdrew one. Result: 632 of 663 cipher words (0.953) on ff. 264r-264v. Before: 20 Dec 2026: the fols. 264r-264v cipher passages re-read against the 1824 print and the R8010 images (print_reread/reading_264.md): about 590 of 663 cipher words sure (0.89, cipher words only; probable, supplied and unresolved words are holes, and so are about 40 words whose look-alike sign only the 1824 print settles, not re-examined on the image); with those 40 the print-guided figure is 630 of 663 (0.950). Headline set to 0.89 on 23 Dec 2026 (review of PR #2838); fols. 263r-263v were not re-read and their entry stays decoded, not read, so the figure covers the two 264 pages only and the class stays read in part. Before: 16 Nov 2026, Brice Dudout's reading of the cipher passages of fols. 264r-264v (29 Oct 2026, dudout/reading.md), 533 of 666 cipher words sure (0.800, cipher words only, the probable, restored and unresolved words as holes); fols. 263r-263v were not re-read and their entry stays decoded, not read, so the figure covers the two 264 pages only. The class follows that entry (read in part). Before: 22 Oct 2026, reading audit: the one document does not build sentences, so nothing counts as read (0). Withdrawn as a reading figure: 0.951, the share of deciphered characters inside vocabulary words under Viterbi segmentation (final/f1..f4.txt with key.json, evalct.py), which a segmenter reaches on strings of short real words; it measured characters, not sentences. 23 Oct 2026 (b28): still 0; the one document stays decoded, not read (R8505_reading.md 0.518 clean sentences), though f. 263r alone reads. Second pass the same day: 0.530 clean sentences; still 0. Third pass, all clear text transcribed: 0.529 clean sentences; still 0.",
   "codes_open": {
    "open": 1,
    "total": 8,
@@ -465,24 +483,19 @@
   ],
   "gaps": [
    {
-    "item": "30 words of ff. 263r-263v not counted (reread_263/reading_263.tsv)",
+    "item": "9 words where one sign or more was not confirmed (canes, barbets, esloigner, desquels, Belieure, defie, armee, n'y, sauoir)",
     "blocker": "workable",
-    "detail": "signs with no chart in the blind test (Gh, the q of Navarre and of one qu'ils), a dot chart below the control bar (fors, fonde), written doubts not put to the reader, and places where the signs seen do not give the printed word (Pezenas, Adge, Leucate, couvertement, principaulte, Orange)"
+    "detail": "the signs seem to give each word (holes_2612/words.tsv); two AI readers did not confirm every sign (second_reader_2612/README.md); a new test with corrected labels and better controls may settle several"
    },
    {
-    "item": "eight words of ff. 264r-264v made holes on 24 Dec 2026 (sauoir, tenoit, laissee, traitee, estats, armee 3.27, emploiee, ailleurs)",
-    "blocker": "workable",
-    "detail": "sauoir: sign illegible to the blind reader; armee: one sign read against the print; tenoit: a dot not found in place; laissee, traitee, estats: the lone-bar sign may be s, not the e of the key; emploiee, ailleurs: a letter the signs do not give"
-   },
-   {
-    "item": "unresolved words of f. 264v (exices, pernumieuq, Beluevre, roa, parta, eu, deefie, aparende, tau, suoset, baones, simcomoder, ces)",
-    "blocker": "workable",
-    "detail": "several sit in the manuscript-only clauses the print omits or rewords (3.1-3.5, 3.24, 3.39-3.47); signs seen, decode gives no word; a fresh look at P4 with the print's sense may settle some"
-   },
-   {
-    "item": "the x-sign (perple[x], au[x], ceu[x], e[x]ecuteur, pernicieux) and letters lost or slipped (conseil[s], desquel[s], [d]emeure, esloigne[r], [d]issuada, s[e]ul)",
+    "item": "13 words where the manuscript does not give the printed letters (quil 1.3b, Pezenas, perplex, demeure, aux, dissuada, ceux 3.23, seul, au, s'osent, emploiee, ailleurs, s'incommoder)",
     "blocker": "illegible",
-    "detail": "slips of the writer and signs in the gutter seen on the image; the x look-alikes cannot be told from Pi or the ne bar at the image's resolution"
+    "detail": "slips or spellings of the writer, seen on the image; the signs are read, the word is not what they spell"
+   },
+   {
+    "item": "exercices 3.1 and pernicieux 3.5",
+    "blocker": "illegible",
+    "detail": "one unknown sign and one effaced sign"
    },
    {
     "item": "code 6 ('[6] doit remedier', f. 264v 3.24, one token)",
@@ -514,24 +527,25 @@
     "transcription": [
      "dudout/transcription_f264r.txt",
      "dudout/transcription_f264v.txt",
-     "print_reread/corrections_264.tsv"
+     "print_reread/corrections_264.tsv",
+     "holes_2612/words.tsv"
     ],
     "decryption": "dudout/decryption.txt",
     "reading": "print_reread/reading_264.md",
     "translation": "dudout/translation_en.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.953,
+    "read_share": 0.97,
     "reading_review": {
      "grade": "B",
      "by": "PR review of #2701 (AI agent, for the maintainers); not a person",
      "date": "2026-12-18",
      "note": "Print identification checked on the archive.org text of Mémoires et correspondance II (XLIX dated May 1583; passages from all four sides match). Codes 81, 21, 51, 72, 99, 36, 57 and 721 = e+21 fixed by the print; 26 a ghost; 6 only probable (MS-only clause). Residual words tout and bagues/69 supported; lelent/alonrs loose. Earlier review (Claude Opus 5.5 (round 23 recount, 16 Nov 2026), 2026-11-16, grade B): Read the line-by-line French of dudout/reading.md against dudout/translation_en.md. Most cipher clauses build French sentences (the secret organisation of the churches, the causes of distrust and the surety towns on 264r; Monsieur, the Pope, the Antwerp affair, the Prince of Parma, the reproaches to the Queen on 264v), many of them on probable words in braces. The 31 unresolved words break several clauses (3.10-3.12, 3.16-3.17, 3.29-3.30, 3.43-3.44); the code numbers are not read. Coherent but raw: grade B, read in part (533/666 sure)."
     },
-    "note": "20 Dec 2026: Dudout's transcription re-read sign by sign on DECODE R8010 P3/P4 (full resolution) where its decode differs from the 1824 print (Mémoires et correspondance II, XLIX and XLVIII), the print used as known plaintext to pick between look-alike shapes, not to fill holes. 40 sign corrections (print_reread/corrections_264.tsv) and three key values (F = x, Gh = h, bx = c; print_reread/key_print.json). about 590 of 663 cipher words read (0.89); print-guided 630 (264r 252/259, 264v 378/404); holes are the writer's slips, signs lost in the gutter, unresolved words and the manuscript-only clauses of 264v. About 40 words rest on the reader's first-choice shape confirmed by the print and were not re-examined on the image; from 23 Dec 2026 they were held as holes. 24 Dec 2026, after the blind shape tests (blind_shapes/): 632 of 663 (264r 254/259, 264v 378/404), 31 holes. Before: 533 of 666 (0.800), Dudout's reading of 29 Oct. dudout/translation_en.md follows the earlier reading; the print gives the sense of the re-read clauses.",
+    "note": "20 Dec 2026: Dudout's transcription re-read sign by sign on DECODE R8010 P3/P4 (full resolution) where its decode differs from the 1824 print (Mémoires et correspondance II, XLIX and XLVIII), the print used as known plaintext to pick between look-alike shapes, not to fill holes. 40 sign corrections (print_reread/corrections_264.tsv) and three key values (F = x, Gh = h, bx = c; print_reread/key_print.json). about 590 of 663 cipher words read (0.89); print-guided 630 (264r 252/259, 264v 378/404); holes are the writer's slips, signs lost in the gutter, unresolved words and the manuscript-only clauses of 264v. About 40 words rest on the reader's first-choice shape confirmed by the print and were not re-examined on the image; from 23 Dec 2026 they were held as holes. 24 Dec 2026, after the blind shape tests (blind_shapes/): 632 of 663 (264r 254/259, 264v 378/404), 31 holes. Before: 533 of 666 (0.800), Dudout's reading of 29 Oct. dudout/translation_en.md follows the earlier reading; the print gives the sense of the re-read clauses. 26 Dec 2026 (holes_2612/): 642 of 663 (264r 255/259, 264v 387/404), 21 holes. Second reading (second_reader_2612/): bagues, 643 of 663, 20 holes.",
     "summary": "A memoir in French on “the state of the King of Navarre and of his party in France”, written in the first person by a man of the Reformed party (“our provinces”, “the letters have come into my hands”) and kept among the papers of an English secretary of state, slips some hundred lines of cipher into its plain text. These are the sensitive passages: the secret organisation of the churches, the reasons for keeping the surety towns, Monsieur’s dealings with the Prince of Parma, and reproaches to “the Queen”, who “has not spent a penny” on them since 1570. Daniel Bourdeau had recovered the alphabet; we re-read the signs on the image and read the text.",
     "cipher_words": 663,
-    "holes": 31
+    "holes": 20
    },
    {
     "doc": "R8505",
@@ -539,13 +553,14 @@
     "transcription": [
      "reread_263/reread_f263r.txt",
      "reread_263/reread_f263v.txt",
-     "reread_263/corrections_263.tsv"
+     "reread_263/corrections_263.tsv",
+     "holes_2612/words.tsv"
     ],
     "decryption": "reread_263/reading_263.tsv",
     "reading": "reread_263/reading_263.md",
     "translation": "reread_263/translation_263_en.md",
     "cipher_words": 159,
-    "holes": 30,
+    "holes": 4,
     "reading_review": {
      "grade": "B",
      "by": "PR review of #3714 (AI agent, for the maintainers); not a person",
@@ -555,7 +570,8 @@
     },
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.811
+    "read_share": 0.975,
+    "note": "26 Dec 2026 (holes_2612/): 151 of 159 cipher words (263r 73/77, 263v 78/82), 8 holes; 129 of 159 on 24 Dec 2026. Second reading (second_reader_2612/): quils, plusieurs, Navarre, principaute; 155 of 159 (263r 74/77, 263v 81/82), 4 holes."
    }
   ],
   "credits": [
@@ -576,7 +592,8 @@
   "key_file": [
    "key.json",
    "key_letters.txt",
-   "signs.md"
+   "signs.md",
+   "holes_2612/key_2612.json"
   ],
   "parts": [
    {
@@ -606,8 +623,15 @@
     "method": "key recovered based on plaintext from external sources",
     "extent": "partial",
     "basis": "24 Dec 2026: inherited transcriptions aligned with no. XLIX of the 1824 print, disputed places looked at on the images, 21 signs put to a blind AI reader; 129 of 159 cipher words (reread_263/)."
+   },
+   {
+    "label": "R8505, the holes of the four sides re-read (two key values)",
+    "records": "DECODE R8505 (images of R8010)",
+    "method": "key recovered based on plaintext from external sources",
+    "extent": "partial",
+    "basis": "26 Dec 2026: every hole looked at again on the images; rule for new values and for counting a word hashed before; 793 of 822 cipher words (0.965) (holes_2612/)."
    }
   ],
-  "key_evidence": "Two outside checks. (1) Held-out passage: the last two cipher lines of f. 264v, absent from the annealed transcription, decoded with key.json unchanged give coverage 0.886, rank 1 of 201 against 200 permuted keys (Dudout, 29 Oct 2026). (2) The 1824 print (found 18 Dec 2026, after the key): aligned letter by letter with the decode of ff. 264r-264v, each sign's value agrees with the printed letter in the great majority of its occurrences (e.g. L = e 187 of 190). Three values were changed after these tests and are not covered by the held-out one: F = x (3 of 3 against the print), Gh = h (a new sign split from G), bx = c (a single occurrence)."
+  "key_evidence": "Two outside checks. (1) Held-out passage: the last two cipher lines of f. 264v, absent from the annealed transcription, decoded with key.json unchanged give coverage 0.886, rank 1 of 201 against 200 permuted keys (Dudout, 29 Oct 2026). (2) The 1824 print (found 18 Dec 2026, after the key): aligned letter by letter with the decode of ff. 264r-264v, each sign's value agrees with the printed letter in the great majority of its occurrences (e.g. L = e 187 of 190). Three values were changed after these tests and are not covered by the held-out one: F = x (3 of 3 against the print), Gh = h (a new sign split from G), bx = c (a single occurrence). 26 Dec 2026: two values added from the print and not covered by the held-out test either: lone bar = s (7 of 8 places), two uprights on one foot = x (10 of 10)."
  }
 }

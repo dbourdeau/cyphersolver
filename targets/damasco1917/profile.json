@@ -131,6 +131,12 @@
    "kind": "verification",
    "what": "Review round 22 (issue #3047, AI agent review): Ben Hammersley's second AI transcription of both sheets agrees with ours at 685 of 687 group positions; it was not blind to this work. The first group of P2-09 is taken as 16 (guerra), so 112 of 119 cipher words are sure, 3 probable, 3 restored, 1 unresolved. The key and the rest of the reading are unchanged.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "Reading sheet of 17 Dec 2026 on the overstruck groups (Brice Dudout; rule hashed before, 6 of 6 hidden controls): the fainter digit at P1-14, first group, is 2, so 32 = s and solicitado is sure. The sheet gives nothing for injusto and escrúpulo; a second sheet on those two failed a control and is not used. Sure words 112 -> 113 of 119.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -143,9 +149,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.941,
+  "fraction_read": 0.949,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Cipher words, sure words only: 112 of 119 (0.941); with 3 probable 115 of 119 (0.966); with 3 restored 118 of 119 (0.992).",
+  "fraction_read_source": "Cipher words, sure words only: 113 of 119 (0.9496, rounded down); with 2 probable 115 of 119 (0.966); with 3 restored 118 of 119 (0.992).",
   "first_break": true,
   "verification": [
    "statistical test"
@@ -186,9 +192,9 @@
     "language": "es",
     "state": "read in part",
     "summary": "Confidential and personal: supporters of Joaquín complain of official pressure against his candidacy for deputy in the sixteenth electoral district; the sender will not solicit official help for a friend but asks that the authorities give freedom to the vote and not make war on a popular revolutionary candidate.",
-    "read_share": 0.941,
+    "read_share": 0.949,
     "cipher_words": 119,
-    "holes": 7,
+    "holes": 6,
     "reading_review": {
      "grade": "A",
      "by": "PR review of #2602 (AI agent, for the maintainers); not a person",
@@ -205,7 +211,7 @@
     "detail": "a name or place: a search of the 1917 Jalisco candidates and officials could name it"
    },
    {
-    "item": "Three restored letters (o[f]icial, rea[c]cionario, vot[o]) and the three probable words",
+    "item": "Three restored letters (o[f]icial, rea[c]cionario, vot[o]) and the two probable words",
     "blocker": "needs-physical-access",
     "detail": "the watermarked scan does not settle 17/27, the P2-10 group or the overstruck groups; a reading of the original would"
    }

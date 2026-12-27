@@ -2,4 +2,4 @@
 
 Probable words in [?brackets]; [...] = open.
 
-[?Last night] General Orellana arrived [?here]. Would he be bringing some commission?
+[?Last night] General Orellana arrived here. Would he be bringing some commission?

@@ -128,7 +128,8 @@
   "fraction_read_unit": "words",
   "fraction_read_source": "30 of 32 cipher words; two slips of the writer.",
   "verification": [
-   "independent clear copy"
+   "independent clear copy",
+   "independent verification"
   ],
   "validation": {
    "date": "2026-12-25",
@@ -150,6 +151,13 @@
     "note": "Clear copies in the register inv. 11672, and the dates.",
     "date": "2026-12-23",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/3243"
+   },
+   {
+    "who": "nithinnagarajan",
+    "role": "verification",
+    "note": "With Claude: blind second copy of all 162 numbers, and the register entry transcribed separately; one correction in the clear text.",
+    "date": "2026-12-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4323"
    }
   ],
   "gaps": [],

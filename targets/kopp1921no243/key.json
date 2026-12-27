@@ -1,0 +1,64 @@
+{
+  "target": "kopp1921no243",
+  "catalogue_id": 6209,
+  "dispatch": "Funkspruch Nr. 243 vom 18 April 1921 (Berlin/Nauen to Moscow, received 24 April 1921)",
+  "cipher_system": "SWET-Latin (Soviet NKID/Comintern 1921 dinome table + 32-column transposition Order 013)",
+  "opener": "15379",
+  "early_indicators": {
+    "raw_a": "27263",
+    "raw_c": "20238",
+    "decoded_order": "013",
+    "decoded_length": 918
+  },
+  "late_indicators": {
+    "status": "absent_truncated_witness",
+    "note": "Sole surviving Polish intercept sheet (CAW-WBH I.301.8.660/1 p. 50) terminates at group 155 (760 body digits after opener and 10 early-indicator extractions), mid-way through wire block 26 (grid col 25, rows 0..18). Final ~33 groups (rows 19..27 of col 25, wire blocks 27..31, and both late indicators) were not received/copied."
+  },
+  "swet_order": "013",
+  "order_status": "novel_ciphertext_only_partial_27_of_32",
+  "width": 32,
+  "declared_payload_digits": 918,
+  "grid_geometry": {
+    "full_rows": 28,
+    "remainder_long_cols": 22,
+    "long_col_len": 29,
+    "short_col_len": 28,
+    "check_total_digits": "22*29 + 10*28 = 918"
+  },
+  "block2_missing_group": {
+    "between_counters": "00025..00050",
+    "received_groups_in_block2": 24,
+    "missing_digits": 5,
+    "affected_wire_block": 4,
+    "affected_grid_column": 13,
+    "gap_rows_zero_based": [0, 1, 2, 3, 4],
+    "note": "Wire block 4 (raw positions 115..138, 24 digits) aligns with rows 5..28 of grid column 13 (Pair 6 units), matching 22/23 predicted German syllables across rows 6..27."
+  },
+  "wire_block_to_grid_col_recovered_0_to_26": [
+    4, 16, 20, 31, 13, 18, 7, 21, 8, 2,
+    6, 14, 28, 3, 11, 22, 30, 19, 5, 0,
+    29, 1, 10, 23, 26, 27, 25
+  ],
+  "truncated_grid_cols_27_to_31_unrecovered_order": [9, 12, 15, 17, 24],
+  "complete_dinome_pairs_zero_based": [0, 1, 2, 3, 5, 9, 10, 11, 13, 14, 15],
+  "half_recovered_dinome_pairs_zero_based": {
+    "4": {"known_col": 8, "slot": "tens", "missing_col": 9},
+    "6": {"known_col": 13, "slot": "units_rows_5_to_28", "missing_col": 12},
+    "7": {"known_col": 14, "slot": "tens", "missing_col": 15},
+    "8": {"known_col": 16, "slot": "tens", "missing_col": 17},
+    "12": {"known_col": 25, "slot": "units_rows_0_to_18", "missing_col": 24}
+  },
+  "substitution_table": {
+    "source": "targets/swet1921_latin/key.tsv",
+    "sha256": "f7c5266d59e693e62346112717aef20ae432c1e1a1de6043ed4df6ee9111009c",
+    "cells_modified": 0,
+    "provisional_cell_98_observation": "Cell 98 (left as '?' in frozen key.tsv) appears twice in complete pairs: at R00 P15 in Russian-transliterated 't[sch]et[y]re dwa' (confirming provisional 98=Y from swet1921_latin/NOTES.md) and at R25 P10 in 'U[.]S.P.D.' (single-digit wireless slip 97->98 from g[47]=43832)."
+  },
+  "raw_token_normalization": {
+    "counters_removed": ["00025", "00050", "00075", "00100", "00125", "00150"],
+    "stray_typist_letters_removed": {
+      "64265b": "64265",
+      "r": "removed (separate repeat/error marker before 00150)"
+    }
+  }
+}

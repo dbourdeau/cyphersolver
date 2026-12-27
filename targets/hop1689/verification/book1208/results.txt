@@ -1,0 +1,29 @@
+# 27 December 2026. Commands run from this folder.
+== measure2.py, annex D, 1,000 shuffled keys
+groupes 171, avec valeur 171 (1.000), egaux 153, accord 0.895; temoins 1000: mediane 0.205, meilleur 0.275
+REUSSI
+
+== measure2.py, annexes A-D, 5 shuffled keys (run once, output kept)
+groupes 1270, avec valeur 1270 (1.000), egaux 1091, accord 0.859; temoins 5: mediane 0.245, meilleur 0.253
+REUSSI
+
+== shift_test.py, annex D: shift, equal, groups, share
+-5 60 171 0.351
+-4 54 171 0.316
+-3 55 171 0.322
+-2 56 171 0.327
+-1 72 171 0.421
+0 153 171 0.895
+1 61 171 0.357
+2 57 171 0.333
+3 51 171 0.298
+4 51 171 0.298
+5 52 171 0.304
+
+== decode1208.py | compared with decryption.txt
+same
+
+== count_reading.py
+reading = decode, letter for letter: 7009 letters
+cipher words 1180 read 1148 not read 32 share 0.9728
+<colonnelck|oock> <eerder|ende> <behoudennyck|behoudenlyck> <roomp|rooms> <gegeven|gevalle> <wegen|by_wegen> <gesegent|gesegelt> <De|Ende> <geduydende|geduyrende> <eer|een> <eer|een> <opgeregte|oprechte> <onveqbrekelyke|onverbrekelyke> <neste|beste> <de|ende> <hevigel|hevigen> <vyandenxck|vyandlyck> <twyffelinge|tyd> <wandevoiren|wapenen> <partyeo|partyen> <nu|sal> <socde|soude> <bewiginge|bewilginge> <eenig|sal> <osnabrugks|osnabrugse> <negotiatiel|negotiatien> <alhier|tegens> <geen|haar> <gemaand|mainteneren> <descendenter|descendenten> <weynig|willen> <keyserlyk|ryk>

@@ -1,0 +1,201 @@
+{
+ "schema_version": 1,
+ "target": "swet1921no598",
+ "title": "SWET radiogram no. 598, Viktor Kopp (Berlin) to Georgy Chicherin (Moscow), 4 July 1921 (catalogue 11237)",
+ "documents": [
+  {
+   "id": "11237",
+   "read": "read in part",
+   "date": "1921-07-04",
+   "year": 1921,
+   "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 1, PDF p. 115 (f. 114, lower)",
+   "country": "Soviet Russia",
+   "route": "Viktor Kopp (Berlin) -> Georgy Chicherin (Moscow)",
+   "places": {
+    "from": "Berlin",
+    "to": "Moscow"
+   },
+   "language": "Russian",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Heading and signature in clear; no decipherment on the sheet."
+   },
+   "length": {
+    "tokens": 125,
+    "distinct": 125,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://wbh-wyszukiwarka.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=115",
+    "image_quality": "fair",
+    "notes": "Not compared with the scan by the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "transposition"
+  ],
+  "summary": "SWET cipher of 1921: two-figure Russian table (targets/swet1921/key.tsv, unchanged), then a columnar transposition of 24 columns (order 041).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 100,
+  "key_order": "not applicable",
+  "word_division": "none",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "after reading",
+   "used": false,
+   "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 Dec 2026): same order, transcript and English summary. Found by the review of PR #4396; the contributor does not mention it, and used = false rests only on that."
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Not stated by the contributor (João Costa, joaocpst-code) beyond the use of Antigravity (Gemini Neon).",
+  "models": [
+   "Antigravity (Gemini Neon)"
+  ],
+  "tools": [
+   "replay.py",
+   "control.py"
+  ],
+  "sessions": "unknown",
+  "first_date": "unknown",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "The 125 groups of the only copy transcribed from the scan of p. 115.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "key-structure hypothesis"
+   ],
+   "what": "Indicators give order 041 and length 576; width 24 and the order of the columns found from the ciphertext.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "5,000 random orders, 5,000 shuffled texts and 20 searches on shuffled text: none reaches the score of the solution (control_results.json).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "literature search",
+   "what": "Review of PR #4396: David Oranchak's page of 21 Dec 2026 has the same order and a summary of the message.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "first_break": false,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Order 041 (24 columns) found from the ciphertext, with the letter table of targets/swet1921 unchanged. David Oranchak had found and published the same order on 21 Dec 2026.",
+  "key_file": "order_041.txt",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "provenance": "contributed",
+  "fraction_read": 0.82,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "Counted by the review of PR #4396 from decryption.txt: 50 of 61 words stand whole. сем and восем (without the soft sign) are counted as whole.",
+  "gaps": [
+   {
+    "item": "11 of 61 words with a wrong or missing letter",
+    "blocker": "illegible",
+    "detail": "Single wrong figures on the only copy. With 48746 and 65716, as David Oranchak reads two groups on the same sheet, страхования and вознаграждение come out whole."
+   }
+  ],
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "date": "2026-12-14",
+    "note": "letter table, indicator table and language model of targets/swet1921, used unchanged"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "catalogue entry 11237"
+   },
+   {
+    "who": "oranchak",
+    "role": "prior solution",
+    "date": "2026-12-21",
+    "source": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen",
+    "note": "order 041, transcript and an English summary of this message, published before this solution"
+   },
+   {
+    "who": "joaocpst-code",
+    "role": "solution",
+    "date": "2026-12-27",
+    "source": "https://doi.org/10.5281/zenodo.25673602",
+    "note": "transcription, order 041 found again, Russian reading, translation and controls, with Antigravity (Gemini Neon)"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "11237",
+    "label": "Kopp to Chicherin, radiogram 598 (4 July 1921)",
+    "state": "read in part",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "Russian",
+    "cipher_words": 61,
+    "holes": 11,
+    "read_share": 0.82,
+    "summary": "Two messages of 2 July 1921 signed Zarkh. No. 179: Deutsche Luft-Reederei will not put in capital but agrees to equip the line for a fee. No. 180: asks Stomonyakov whether cargoes from Russia are to be insured after unloading.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4396 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Two connected messages in Russian; the sense is clear throughout. 50 of 61 words whole, the others with one or two wrong letters."
+    }
+   }
+  ]
+ }
+}

@@ -368,6 +368,15 @@
    ],
    "what": "Blind second reading of all the telegrams of the table from the JACAR pages by two model readers (criterion fixed and hashed before). Letters of 14 doubtful codes confirmed, 3 sure codes doubtful. Review: nine of the 14 give no sense and stay holes; sure codes 233 -> 235 of 266.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Letter sheet 230 v3, one person (Brice Dudout, who had seen an earlier version; not independent on these cells), 9 of 10 controls right, a q control missed. Examples and frames chosen by an AI agent that knew the expected letters. Up: 0131b #9, 0145 #9; sure codes 235 -> 237 of 266. 0160a #36: letter confirmed, but reading.md shows another character than the code's own, so it stays doubtful. Class unchanged.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -379,9 +388,9 @@
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "fraction_read": 0.883,
+  "fraction_read": 0.891,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Sure codes only: 235 of 266 (26 Dec 2026). A doubtful code counts as sure when two blind model readers both give the transcribed letters and the code's own character builds sense in the reading; a sure code both read otherwise became doubtful. Floor for short texts applied per telegram. Still read in part: 0115b (44/55), 0144a (12/15), 0145 (43/47), 0160a (35/40).",
+  "fraction_read_source": "Sure codes only: 237 of 266 (27 Dec 2026; 235 on 26 Dec). Two codes (0131b #9, 0145 #9) count since one person read their doubtful letter as transcribed on a letter sheet with known-answer controls. A doubtful code counts as sure when two blind model readers both give the transcribed letters and the code's own character builds sense in the reading; a sure code both read otherwise became doubtful. Floor for short texts applied per telegram. Still read in part: 0115b (44/55), 0144a (12/15), 0145 (44/47), 0160a (35/40).",
   "first_break": true,
   "verification": [
    "historical consistency"
@@ -506,11 +515,10 @@
      "date": "2026-10-27",
      "note": "9 Huang Xing telegrams, coherent; 0115b is the weak one (13 doubtful + 1 unread of 55, second half fragmentary), 0145 has a garbled middle explained as lost codes restored from 0152b (bracketed in the translation)."
     },
-    "read_share": 0.9,
-    "note": "26 Dec 2026, second reading: 18 of 20 codes sure (90.0%). Floor for short texts: 20 codes, 2 holes.",
-    "floor_used": true,
+    "read_share": 0.95,
+    "note": "27 Dec 2026, letter sheet: 19 of 20 codes sure (95.0%).",
     "cipher_words": 20,
-    "holes": 2
+    "holes": 1
    },
    {
     "doc": "0144a",
@@ -549,8 +557,8 @@
      "date": "2026-10-27",
      "note": "9 Huang Xing telegrams, coherent; 0115b is the weak one (13 doubtful + 1 unread of 55, second half fragmentary), 0145 has a garbled middle explained as lost codes restored from 0152b (bracketed in the translation)."
     },
-    "read_share": 0.915,
-    "note": "26 Dec 2026, second reading: 43 of 47 codes sure (91.5%)."
+    "read_share": 0.936,
+    "note": "27 Dec 2026, letter sheet: 44 of 47 codes sure (93.6%)."
    },
    {
     "doc": "0152b",

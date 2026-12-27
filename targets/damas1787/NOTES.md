@@ -1,6 +1,6 @@
 # Damas 1787: the governor of the Windward Islands to the minister of the Navy, Martinique, 2 Nov 1787
 
-Status: read in part, one word short of the 95% bar (Brice Dudout; recount of the maintainers, 22 Dec 2026, sure words only: 283 of 298 cipher words = 94.97%, the four clear words inside the cipher left out; 3 probable, 8 restored, 4 unresolved. Was given as 285 of 302 = 94.4% on 3 Dec 2026, with the clear words. Was 281 sure / 286 with probables = 94.7% on 5 Nov 2026; three numbers now come from cipher/clear pairs of the time, see "Three values from pairs of the time").
+Status: read (Brice Dudout, 27 Dec 2026, sure words only: 285 of 298 cipher words = 95.6%, the four clear words inside the cipher left out; 3 probable, 8 restored, 2 unresolved; bar 284; see "464 = outre and 190 = usage"). Before: read in part, 283 of 298 = 94.97% (recount of the maintainers, 22 Dec 2026). Was given as 285 of 302 = 94.4% on 3 Dec 2026, with the clear words. Was 281 sure / 286 with probables = 94.7% on 5 Nov 2026; three numbers came on 3 Dec from cipher/clear pairs of the time, see "Three values from pairs of the time".
 
 Contributed by Brice Dudout (Europe chiffrée), 28 Oct 2026. Not in the catalogue. Published write-up:
 https://bdudout.github.io/europe-chiffree/en/documents.html#damas-1787
@@ -16,7 +16,7 @@ In autumn 1787 the Dutch crisis raised fears of a new war with Britain. The gove
 
 “Chiffre du 25 avril 1778” (margin note), i.e. Bouillé’s cipher of 1778–1782: a numerical nomenclator of about 850 numbers, syllabic, with homophones and code names (138 Dominica, 428 Guadeloupe, 752 St Lucia). Checked before reading: the 1779 key covers 92%; most frequent numbers 361, 817, 607, 250 as in Bouillé; “M. le comte de Grasse” enciphered exactly as in 1779.
 
-Key: K6 of `targets/bouille1778` (490 values from the pencil glosses of seven letters of Bouillé, 1779-1780), frozen before validation, plus three values (208, 762, 493) from cipher/clear pairs of the time, recorded in `key.tsv` on 3 Dec 2026 (see below).
+Key: K6 of `targets/bouille1778` (490 values from the pencil glosses of seven letters of Bouillé, 1779-1780), frozen before validation, plus three values (208, 762, 493) from cipher/clear pairs of the time, recorded in `key.tsv` on 3 Dec 2026, 831 (22 Dec) and 190 and 464 (27 Dec 2026) (see below).
 
 ## Validation
 
@@ -24,7 +24,7 @@ K6 frozen, then tested on a held-out letter of the same cipher (Bouillé no. 415
 
 ## Reading
 
-First published decipherment, to our knowledge. Count of 22 Dec 2026 under the rule of 19 Nov 2026 (README Conventions: only sure words count as read): cipher part (463 numbers; 298 cipher words, the four words *du 4 août 1786*, in clear inside the cipher, being left out by the rule of 16 Nov 2026), 283 sure (94.97%), 3 probable {x}, 8 restored from the sense [x], 4 unresolved ‹…› (‹269›, ‹464›, ‹686›, ‹190›): one word short of the 95% bar (284), read in part. Tabago (831, twice) is now attested by two cipher/clear pairs of the time; before: 281 of 298 (94.3%; given then as 285 of 302, with the four clear words). The three numbers 208 = j'ai, 762 = tant and 493 = chacun now come from cipher/clear pairs of the time (key.tsv), so J’ai (2 words), tant and chacune are sure; before: 281 sure, 5 probable, 12 restored.
+First published decipherment, to our knowledge. Count of 27 Dec 2026 under the rule of 19 Nov 2026 (README Conventions: only sure words count as read): cipher part (463 numbers; 298 cipher words, the four words *du 4 août 1786*, in clear inside the cipher, being left out by the rule of 16 Nov 2026), 285 sure (95.6%), 3 probable {x}, 8 restored from the sense [x], 2 unresolved ‹…› (‹269›, ‹686›). The bar is 284. Before (22 Dec 2026): 283 sure (94.97%); 464 = outre and 190 = usage now come from two letters of Bouillé with their clear text of the time (key.tsv). Tabago (831, twice) is now attested by two cipher/clear pairs of the time; before: 281 of 298 (94.3%; given then as 285 of 302, with the four clear words). The three numbers 208 = j'ai, 762 = tant and 493 = chacun now come from cipher/clear pairs of the time (key.tsv), so J’ai (2 words), tant and chacune are sure; before: 281 sure, 5 probable, 12 restored.
 
 Files: `transcription.txt`, `decryption.txt`, `reading.md`, `translation.md`, `key.tsv`.
 
@@ -33,12 +33,12 @@ Files: `transcription.txt`, `decryption.txt`, `reading.md`, `translation.md`, `k
 - Context. In September–October 1787 the Prussian intervention in Holland, backed by Britain, raised fears of an Anglo-French war; France backed down at the end of October. Damas does not know it yet: he plans the defence of the islands France held after 1783 (St Lucia, Tobago) and thinks of retaking Dominica, returned to Britain at the peace of 1783 after Bouillé took it in 1778. The artillery he lacks had left with de Grasse’s squadron in 1781–1782; the rest of the name (Saint‹…›) is not written: the encipherer put only the number for “saint”.
 - Probable words {x}, with justification. {entièrement}: ent.788.e.ment, 788 = ièr not attested. {affûts}: af.90.s; 241 = af is glossed; 90 not attested. {attendant}: at.te.n.620, 620 = dant not attested.
 - Words restored [x], with justification. [guerre]: 300 (“si la 300 avec l’741 avoit lieu”); 710 = guerre is glossed, 300 would be a homophone; the same phrase recurs below with 710 (“si la guerre survient”). [Angleterre]: 741, the only possible country in 1787 against the “isles angloises”. [d’]: 808 (“je n’ai pas reçu 808 ordres”). [lieu]: 644 (“qu’il y ait 644 à craindre”). [et] (×4): 244, always between two coordinated terms (“munitions 244 artillerie”, “sa garnison 244 celle de la Martinique”, “deux cent trente 244 celle de…”). (Tabago, 831, twice, was restored here until 22 Dec 2026; see the pairs below.)
-- Unresolved. ‹269›s (“vous verrez par les 269.s que l’on prend dans cette isle”: “measures”, “dispositions”?); ‹464› (“il faut en 464 un approvisionnement”; 464 = “ar” in a 1779 gloss, which gives no sense here); ‹686› (“un approvisionnement de 686 et de boulets”: powder?); ‹190› (“à l’190 de la marine”: arsenal?).
+- Unresolved. ‹269›s (“vous verrez par les 269.s que l’on prend dans cette isle”: “measures”, “dispositions”?); ‹686› (“un approvisionnement de 686 et de boulets”: powder?). (464 = outre and 190 = usage were unresolved until 27 Dec 2026.)
 - Prior work. The inventory marks the piece “ciphered” without summarising the cipher; no decipherment on the images or the neighbouring leaves (store return of 1 November and Foulquier’s letter of 12 November, both in clear); nothing in Daniel Bourdeau’s repository (28 October 2026).
 
 ## Remaining gaps
 
-- Codes 269, 464, 686 and 190 (4 words, each once) - blocker: no-key-material; not glossed in the K6 key (464 = "ar" in a 1779 gloss gives no sense here)
+- Codes 269 and 686 (2 words, each once) - blocker: no-key-material; not glossed in the K6 key nor in the pairs of the time (464 and 190 were closed on 27 Dec 2026)
 - The 8 words restored from the sense (guerre 300, Angleterre 741, d' 808, lieu 644, et 244 four times) - blocker: no-key-material; the numbers are not attested in K6 nor in the pairs of the time and are forced by the syntax
 - The 3 probable words ({entièrement} 788, {affûts} 90, {attendant} 620) - blocker: no-key-material; one number in each word has no attested value (90 checked on the image, 18 Nov 2026: a clear 90, not 99); 90 = fût is a proposed value from isologue evidence (issue #2507, Brice Dudout: row T10 of the same table in another cipher, grassebouille1779 code M, gives af.fu at the place of af.90.s), not counted until a clear text or gloss confirms it (round 12 review, 17 Dec 2026), so {affûts} stays probable
 
@@ -133,5 +133,40 @@ prend dans cette isle"; he uses the word in the clear opening of the same letter
 The count does not change: **283 of 298 = 94.97%**, read in part, and ‹269› stays open in `reading.md`. If the maintainer accepts
 a modern transcription as evidence for this number: 284 of 298 = 95.3%, the smallest number that reaches 95%, with no
 margin. The same decision settles six words of grassebouille1779 (NOTES there, 24 Dec 2026).
+
+The images (ANOM IREL) carry no licence and are not included.
+
+## 464 = outre and 190 = usage, from clear text of the time (27 Dec 2026)
+
+Brice Dudout, with a Claude Opus 5.6 agent. Letters of Bouillé in the same code (ANOM COL C8 A 78-81) that had not been used for
+the key were searched for the numbers still open here. Two numbers are answered, each with a clear text of the time beside
+the cipher:
+
+| number | value | letter | cipher and clear |
+|---|---|---|---|
+| 464 | outre | C8 A 78 f. 113 (image FRANOM23_C8A_078_0181), Bouillé no. 353, 12 Sep 1779, with a decipherment in ink between the lines, in a hand of the time | `412.19..117.23.464.196.361.116.587.381` = "[du lieu.] il y a en outre beaucoup de malades" |
+| 190 | usage | C8 A 81 f. 12 v. (image FRANOM23_C8A_081_0019), Bouillé and Peynier no. 117, 20 Mar 1782, with its clear copy, f. 11 (image 0017) | `488.361.38.289.705.59.256.666.718.23.840.190.762.503.250.648.718.292` = "nous devons répugner à en faire usage, tant par l'augmentation" |
+
+Every other number of both lines already had its value in the key (23 en, 196 beaucoup; 840 faire, 762 tant), so *outre* and
+*usage* are the only words left for 464 and 190. Damas then writes "il faut en outre un approvisionnement de ‹686› et de boulets
+à l'usage de la marine". The second line is also a second use of 762 = tant.
+
+**464 = ar was a slip in the key.** It rested on one group of C8 A 78 f. 31 (image 0047, "nos magasins et ar-senaux"). Looked at
+again, that group is 404, the usual number for *ar* (21 glosses in K6); `targets/martinique1778/pairs1779_f3_f31_more.txt` already
+reads it `404=ar?`. The same row stands in the key files of bouille1778 and grassebouille1779; 464 does not occur in their
+texts, so no reading changes there and they are not touched here.
+
+How it was read: the rule for accepting a value was written and hashed before these letters were opened (SHA-256
+49a4ab0b5e6f29c126bede2c5cadb65cb722e5b9eb2d13863d7734a247585fd8, local, not timestamped outside): same code, clear text of the time, the number
+sharp on the image, known values on both sides, and the value must spell the word in Damas with nothing added. One model
+reader, who knew which numbers were wanted; no blind second reader and no person has checked these places. Each value rests
+on one use. The numbers 464 and 190 were also looked at again in Damas's letter (image FRANOM23_C8B_16_0261): both are sharp.
+
+Looked through for the other open numbers, without result: C8 A 78 f. 12, f. 19-20, f. 112-113; C8 A 79 f. 19, f. 25; C8 A 80
+f. 43; C8 A 81 f. 12. None has 244, 269, 300, 620, 644, 686, 741, 788, 808 or 90.
+
+Count: 283 -> **285 of 298 = 95.6%** (bar 284); 3 probable, 8 restored, 2 unresolved (269, 686). *précautions* (269, a modern
+slip only) is still not counted. With only one of the two values accepted the count is 284 of 298 = 95.3%, still at the bar. The
+`reading_review` in `profile.json` is of 3 Dec 2026 and is left as it is.
 
 The images (ANOM IREL) carry no licence and are not included.
