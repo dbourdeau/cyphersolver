@@ -1147,7 +1147,8 @@ have inherited its land!" Short rajaz, a a b a. عتيقة is also "freedwoman" 
   All 30 real verses score better than the cipher (-89.0 to -120.9 on letters), with the advantage of being in the training corpus.
 - Two later tests (27 Dec 2026) do not settle S15 or S17: their shapes never stand for د or ث in the other ciphers (0 of 46, 0 of 23; `shapes.py`; shape is a
   weak guide), and one versified law text joins freeing, tadbir and inheritance (`pun.py`). Both letters stay inferred. Blocker: each sign occurs once;
-  only the compiler's lost solution, another copy, or an Arabist's judgement could add to this.
+  only the compiler's lost solution, another copy, or an Arabist's judgement could add to this. 383 OpenITI works of about
+  750-925 AH have no copy (`outside_copy.py`); Safadi's *Najm al-dayaji*, which holds his riddles with Ibn al-Durayhim, is not digitised there and was not searched.
 - The verse on f. 99r is another text (62 or 50 letters, other group lengths, no repeated word). A quire ends at f. 98; a leaf may be
   lost there. That is an inference: the catchword cannot be read.
 - Not done: no Arabist has checked it; the printed Diwan was not opened. The compiler gives no solution in the volume as bound.

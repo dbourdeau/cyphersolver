@@ -77,7 +77,10 @@ Ibn Nubata's Diwan has an epigram on "al-imam al-fadil Ibn Durayhim" (`identity_
   shapes recur put the right letter at rank 11.2 of 28 on average (14.5 by chance), and ف, ع and ج are as badly placed as د.
 - **The pun elsewhere** (`pun.py`): one other poem in the corpora joins the three ideas, a versified law text (a slave wife "inherits if she was freed"
   in time; "if he made her *mudabbara*"). So inheritance belongs with عتق and تدبير in the law, but one poem is no statistical support for ث.
-- **No outside copy** of the verse itself in those corpora (`usage.py`), as expected of the compiler's own verse (من نظمي, f. 98v l.9).
+- **No copy in the wider Mamluk literature** (`outside_copy.py`): 383 OpenITI works of about 750-925 AH by some twenty authors (Safadi, Ibn Hajar, Maqrizi, Qalqashandi,
+  Ibn Hijja and others) were searched for the verse and its word pairs, with any letter at S17; none has it. Safadi's two lives of Ibn al-Durayhim say that the two
+  exchanged riddles, and that Safadi put them in his *Najm al-dayaji fi nazm al-ahaji*. That book is not in OpenITI and is the best place left to look.
+- **No outside copy** of the verse itself in the first corpora (`usage.py`), as expected of the compiler's own verse (من نظمي, f. 98v l.9).
 
 ## The verse on f. 99r is another text
 
