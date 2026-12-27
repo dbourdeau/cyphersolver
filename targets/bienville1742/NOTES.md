@@ -76,7 +76,8 @@ These are checks made by us after the key, on texts whose decipherment we had se
 
 - `3?` (line 1, last) - read: 30, de; checked: image, decode, transcription; one digit visible, the rest in the binding. See above.
 - `24?` (line 2, last) - read: 245, ro; checked: image, decode, transcription; two digits visible. See above.
-- `retardem[ent]` (clear text, f. 76v, line 1) - the end is in the binding.
+
+Outside the cipher: in `retardem[ent]` (clear text, f. 76v, line 1) the end is in the binding.
 
 ## Remaining gaps
 

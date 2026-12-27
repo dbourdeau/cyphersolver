@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Field Marshal Wrangel to Queen Christina, March 1648: nine stretches of cipher</title>
+<meta name="description" content="A Swedish army report in German, with 352 numbers for letters, syllables and words. The chancery deciphered it at the time; nine stretches have no solution beside them, and the key from the other lines opens them.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">18 9 371 347 364 564 348 56 76 29 47 35 90 511 110 734 21 543 805 56 330 21 375 15 14 500<br>schneiden durch welche der selbte seine Officierss und Reiters conseruire</div>
+  <p class="kicker">Franconia &rarr; Stockholm &middot; numbers for letters, syllables and words &middot; March 1648 &middot; key from the solved lines</p>
+  <h1>Field Marshal Wrangel to Queen Christina, March 1648</h1>
+  <p class="sub">Months before the peace, a field marshal wrote to his queen about a quarrel with Turenne. Her chancery wrote most of the solution between the lines. Nine stretches have none beside them.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key from adjacent plaintext &middot; complete for the nine stretches (71 of 72 words, 98.6%), about a tenth of the cipher</span></p>
+<dl>
+  <dt>The document</dt><dd>A German despatch of six leaves from Field Marshal Carl Gustaf Wrangel to Queen Christina, after the taking of Windsheim (1&ndash;3 March 1648).</dd>
+  <dt>Where</dt><dd>Riksarkivet, Stockholm, letters to Queen Christina, SE/RA/1133/1133.08, image series R0001371, images 94&ndash;99.</dd>
+  <dt>The cipher</dt><dd>352 numbers are known: 103 for letters and letter pairs, 184 for syllables and small words, and 65 for longer words and names. Each block runs in alphabetical order, except the letters.</dd>
+  <dt>How the key was found</dt><dd>From 172 lines of cipher with the German words that the chancery in Stockholm wrote over them.</dd>
+  <dt>What was deciphered here</dt><dd>Nine stretches, 256 numbers and 72 words. This is about a tenth of the cipher. The rest was deciphered in 1648.</dd>
+  <dt>Credit</dt><dd>Viktor Kvant, with an AI model: transcription, key and reading (<a href="https://github.com/dbourdeau/cyphersolver/pull/4319" rel="noopener">PR #4319</a>).</dd>
+</dl>
+</div>
+
+<h2 id="report"><span class="num">01</span> What Wrangel wrote</h2>
+<figure class="creveal" data-src="reveal/wrangel1648.json"></figure>
+<p>The report speaks of the storming of Windsheim, of a council of war with Marshal Turenne, and of a march to the Danube. The words in italics come from the nine stretches:</p>
+<ul>
+<li>A plan would bring the armies &ldquo;<i>unavoidable ruin, because those places are all desolate and laid waste</i>&rdquo;.</li>
+<li>Other places had suffered less for some time, &ldquo;<i>so that some food for horse and man would be found there</i>&rdquo;.</li>
+<li>The seat of war should be <i>carried</i> into the elector&rsquo;s land. That would <i>cut off</i> the means &ldquo;<i>by which he was to keep his officers and horsemen</i>&rdquo;, and <i>stop his recruits</i>.</li>
+<li>If need be, Wrangel would march alone to the Upper <i>Palatinate and Bohemia, as far as ever possible and where there is something to live on</i>.</li>
+<li>Then the Emperor&rsquo;s men and the Bavarians together might turn on the queen&rsquo;s army <i>and oppose it</i>.</li>
+</ul>
+
+<h2 id="drift"><span class="num">02</span> Glosses that run ahead</h2>
+<p>The clerk&rsquo;s German takes less room than the numbers. So on some leaves his words run one or two lines ahead of the cipher they belong to. A stretch then looks bare, although its solution stands higher on the same leaf. That is the case for five of the nine. Two others, on images 96 and 98, have no solution over much of their length.</p>
+<p>So most of this letter was deciphered in 1648. The nine stretches test the key, and they fit the solved lines around them.</p>
+
+<h2 id="key"><span class="num">03</span> The key</h2>
+<table>
+<tbody>
+<tr><td>1&ndash;127</td><td>letters, with several numbers for each, and pairs such as ch, sch, st, ll</td></tr>
+<tr><td>131&ndash;297</td><td>words from A to G: 131 <i>action</i>, 297 <i>Gott</i></td></tr>
+<tr><td>301&ndash;585</td><td>syllables and small words from A to Z: 301 <i>ab</i>, 585 <i>zwischen</i></td></tr>
+<tr><td>604&ndash;897</td><td>words from H to Z: 604 <i>Haubt</i>, 734 <i>Officiers</i>, 897 <i>Zeit</i></td></tr>
+</tbody>
+</table>
+<p>Five numbers are uncertain: 2, 37, 507, 525 and 877. An earlier letter on this site is by <a href="wrangel1628.html">Herman Wrangel, 1628</a>, the field marshal&rsquo;s father. It uses another cipher.</p>
+
+<h2 id="check"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li>All 256 numbers have a value. The solved lines alone, read separately, give 249 of them.</li>
+<li>Two AI passes copied the nine stretches and agreed on 98.4% of the numbers.</li>
+<li>89% of the decoded words are in a German word list. With the key shuffled 200 times the mean is 70%, and no shuffle did as well.</li>
+<li>A second test, on letter sequences alone, cannot decide: 256 numbers with 132 different values are too few for it. The key rests on the solutions of the time.</li>
+<li>One word is spoiled in the letter itself: the writer repeats a syllable at a line end (<i>derselbse|lbte</i>).</li>
+<li>The review for this site ran the script again. The archive&rsquo;s image server did not answer that day, so the numbers were not compared with the scans. No person has checked the reading.</li>
+</ul>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>Riksarkivet, Stockholm, Skrivelser till konungen, Drottning Kristina, SE/RA/1133/1133.08/~/6, R0001371, images 00094&ndash;00099.</li>
+<li>Viktor Kvant, <a href="https://github.com/dbourdeau/cyphersolver/pull/4319" rel="noopener">PR #4319</a>.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/wrangel1648">targets/wrangel1648</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

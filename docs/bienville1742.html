@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bienville to Maurepas, New Orleans, 18 June 1742: the empty warehouses</title>
+<meta name="description" content="The governor of Louisiana hides in cipher what his warehouses lack: guns, shirts, kettles and blankets. The key comes from another letter that clerks deciphered at the time. 5 of 7 cipher words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">199 172 479 353 &middot; 270 20 129 158 366<br>fu si l s &middot; ch e mi se s<br>117 = en &middot; 151 = re</div>
+  <p class="kicker">New Orleans &rarr; Versailles &middot; number code &middot; 18 June 1742 &middot; key from adjacent plaintext</p>
+  <h1>Bienville to Maurepas, New Orleans, 18 June 1742: the empty warehouses</h1>
+  <p class="sub">The governor of Louisiana says openly that his warehouses are bare, and in cipher what is missing.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key from adjacent plaintext &middot; complete, 5 of 7 cipher words, 2 holes</span></p>
+<dl>
+  <dt>The letter</dt><dd>Jean-Baptiste Le Moyne de Bienville, governor of Louisiana, to the comte de Maurepas, secretary of state for the navy. Three lines of it are in cipher.</dd>
+  <dt>Where</dt><dd>Archives nationales d&rsquo;outre-mer, Aix-en-Provence, COL C13A 27, ff. 75&ndash;77; the cipher is on f. 76v (<a href="https://recherche-anom.culture.gouv.fr/ark:/61561/bo755b2x11i" rel="noopener">record</a>).</dd>
+  <dt>The cipher</dt><dd>A code of numbers from 1 to about 499, for letters, syllables and words.</dd>
+  <dt>How it was deciphered</dt><dd>With values taken from another letter in the same volume, which clerks of the ministry deciphered at the time.</dd>
+  <dt>What it says</dt><dd>The goods that are missing: guns, shirts, kettles and blankets.</dd>
+  <dt>Still open</dt><dd>Two numbers run into the binding. The words <i>de</i> and <i>chaudrons</i> depend on them, so we count both as holes. A text this short may have two.</dd>
+  <dt>Credit</dt><dd><a href="contributors.html#ajbeling">Andrew Beling</a>, with AI agents: found the passage; transcription, key, reading and translation (<a href="https://github.com/dbourdeau/cyphersolver/pull/4311" rel="noopener">PR #4311</a>). The key values come from the ministry&rsquo;s clerks of 1742.</dd>
+</dl>
+</div>
+
+<h2 id="letter"><span class="num">01</span> What it says</h2>
+<figure class="creveal" data-src="reveal/bienville1742.json"></figure>
+<blockquote lang="fr" translate="no"><p>Le navire l&rsquo;Androm&egrave;de qui doit nous apporter le suplement des marchandises destin&eacute;es pour la traitte n&rsquo;est point encor arriv&eacute;; ce [retardement] m&rsquo;inquiette d&rsquo;autant plus que nos magazins sont denu&eacute;s de marchandises <b>entr&rsquo;autres [de] fusils, chemises, chaud[ro]ns et couvertes.</b></p></blockquote>
+<blockquote><p>The ship Androm&egrave;de, which is to bring us the additional goods meant for the trade, has not yet arrived. This delay worries me all the more because our warehouses are bare of goods, <b>among others guns, shirts, kettles and blankets.</b></p></blockquote>
+<p>Bold words are in cipher.</p>
+<ul>
+<li><b>What is new.</b> Only the four articles. The clear words already report the shortage. The ministry had the code and very probably read the passage, but that reading was not found.</li>
+<li><b>The printed edition.</b> <i>Mississippi Provincial Archives, French Dominion</i>, vol. III (1932), prints the letter in English and leaves the passage out. Its note says that, according to the copyist, it has not been deciphered.</li>
+<li><b>Why these goods.</b> They were what the French gave and sold to their Indian allies. Bienville does not say why he used cipher here. The contributor supposes that he feared the letter might be taken at sea.</li>
+<li><b>The ship came.</b> On 5 August he wrote that word of its arrival had just reached him.</li>
+</ul>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<p>Bienville&rsquo;s letter of 18 February 1742, in the same volume (ff. 38&ndash;42), has 132 lines in this code. The decipherment stands beside or above every line but one. It gives 187 values, and 23 of them are used for the June passage. These are the 21 that stand whole on the page; the other two, 30 = <i>de</i> and 245 = <i>ro</i>, are cut by the binding (section 03):</p>
+<table>
+<thead><tr><th>Kind</th><th>Values used here</th></tr></thead>
+<tbody translate="no">
+<tr><td>Letters</td><td>20 = e, 61 = t, 71 = n, 76 = u, 353 = s, 365 = r, 366 = s, 475 = a, 479 = l, 484 = d</td></tr>
+<tr><td>Syllables</td><td>117 = en, 129 = mi, 151 = re, 158 = se, 172 = si, 199 = fu, 229 = te, 232 = ve, 270 = ch, 327 = co, 457 = ra</td></tr>
+</tbody>
+</table>
+<p>Points divide the numbers, and nothing divides the words. The key is not the one of <a href="kerlerec1759.html">Kerl&eacute;rec&rsquo;s letters of 1759</a>, nor either of <a href="villeneuve1737.html">Villeneuve&rsquo;s</a> <a href="villeneuve1737maurepas.html">of 1737</a>.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>A program that was given only the numbers and the decipherment of February found the same 23 values.</li>
+<li>A later letter in the volume (ff. 83r&ndash;83v), also deciphered at the time, has 135 whole numbers. The February key has a value for 129 of them; by the contributor&rsquo;s count 125 agree, four of them loosely.</li>
+<li><b>3?</b> at the end of the first line: of the known values that begin with 3, only 30, <i>de</i>, gives a phrase. <b>24?</b> at the end of the second: only 245, <i>ro</i>, makes a word.</li>
+<li>We ran the decode and the test on the later letter again. We did not open the images or the printed edition. No person has checked the transcription.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<p>The hidden digits need the leaf with the binding opened, or a duplicate of the letter. About 310 numbers of the code are not in either letter. DECODE and HCPortal were not searched, so we do not claim that nobody has read the passage before.</p>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>Archives nationales d&rsquo;outre-mer, COL C13A 27, <a href="https://recherche-anom.culture.gouv.fr/ark:/61561/664435.2269367/daogrp/0" rel="noopener">the volume</a>, image 152 of 411. The scan is linked, not shown.</li>
+<li><i>Mississippi Provincial Archives, French Dominion</i>, vol. III, ed. Rowland and Sanders (1932), pp. 769&ndash;771.</li>
+<li>C. E. O&rsquo;Neill, <a href="https://www.biographi.ca/en/bio/le_moyne_de_bienville_jean_baptiste_3E.html" rel="noopener">Le Moyne de Bienville</a>, <i>Dictionary of Canadian Biography</i> III.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/bienville1742">targets/bienville1742</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Felix, Annchen and Mox: three enciphered notices in the Leipziger Tageblatt, March 1878</title>
+<meta name="description" content="A lover writes to Annchen in cipher in a Leipzig newspaper of March 1878. A stranger answers in the same cipher, and the editor bans secret writing. 66 of 77 cipher words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">Eppdkip &middot; Citvip Fepl gais moicip Csoig<br>Annchen &middot; Besten Dank fuer lieben Brief</div>
+  <p class="kicker">Leipzig newspaper notices &middot; letter cipher &middot; 15&ndash;23 March 1878 &middot; ciphertext-only break, partial</p>
+  <h1>Felix, Annchen and Mox: three enciphered notices in the Leipziger Tageblatt, March 1878</h1>
+  <p class="sub">A lover&rsquo;s notices in a daily paper, a stranger&rsquo;s reply in the same cipher, and an editor who puts a stop to it.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; partial, 66 of 77 cipher words</span></p>
+<dl>
+  <dt>Read in 1878</dt><dd>These notices were deciphered at the time. Mox, a stranger, replied in the same cipher the day after the second one, and the editor wrote that others had probably found the key too. No decipherment of the time in print, and no modern one, was found.</dd>
+  <dt>The notices</dt><dd>Three private notices in German in the <i>Leipziger Tageblatt</i>: Felix to Annchen on 15 and 22 March 1878, and Mox to Felix on 23 March.</dd>
+  <dt>Where</dt><dd>SLUB Dresden, <i>Leipziger Tageblatt und Anzeiger</i>: <a href="https://digital.slub-dresden.de/id453042023-18780315" rel="noopener">15 March, p. 1342</a>; <a href="https://digital.slub-dresden.de/id453042023-18780322" rel="noopener">22 March, p. 1476</a>; <a href="https://digital.slub-dresden.de/id453042023-18780323" rel="noopener">23 March, third supplement, p. 1493</a>.</dd>
+  <dt>The cipher</dt><dd>Each vowel becomes the next vowel, each consonant the next consonant.</dd>
+  <dt>How it was deciphered</dt><dd>The rule was found from the letters of the two later notices. The first one was found afterwards, and the same key opens it.</dd>
+  <dt>Still open</dt><dd>Eleven words that the newspaper misprinted. The sense of each is clear, but we count them as holes. Nobody has been identified.</dd>
+  <dt>Credit</dt><dd><a href="contributors.html#ajbeling">Andrew Beling</a>, with AI agents: finding, transcription, key, reading and translation (<a href="https://github.com/dbourdeau/cyphersolver/pull/4310" rel="noopener">PR #4310</a>). Mox came first, in 1878.</dd>
+</dl>
+</div>
+
+<h2 id="felix"><span class="num">01</span> Felix to Annchen</h2>
+<p><b>15 March.</b> Letters in square brackets put right a slip of the print.</p>
+<blockquote lang="de" translate="no"><p>Annchen I******. Besten Dank fuer lieben Brief. Bit[t]e hole mich heute Abend ab, da[m]it ich dir den sc[h]warzen fecher geben kann. Komme aber hinauf! Million Kuesse! Felix.</p></blockquote>
+<blockquote><p>Annchen I******. Many thanks for your dear letter. Please come and fetch me this evening, so that I can give you the black fan. But do come up! A million kisses! Felix.</p></blockquote>
+<p><b>22 March.</b></p>
+<blockquote lang="de" translate="no"><p>Annchen ....... Ich habe furchtbar steif. Komme. Felix, Wolfram v [E].......ch.</p></blockquote>
+<blockquote><p>Annchen ....... I am terribly stiff. Come. Felix, Wolfram v. E.......ch.</p></blockquote>
+<p>Word for word the sentence is &ldquo;I have terribly stiff&rdquo;, with no object. Most likely Felix says that he has an erection. That is an inference, from the reply and from the editor&rsquo;s words below. The second signature looks like a joke: Wolfram von Eschenbach was a medieval poet. That is an inference too.</p>
+
+<h2 id="mox"><span class="num">02</span> Mox answers</h2>
+<figure class="creveal" data-src="reveal/leipzig1878.json"></figure>
+<blockquote lang="de" translate="no"><p>Felix. Wolfram v. [E]........ch. Pfu[i] wie in[d]iskret! Wenn du gern de[i]n Annchen lieben willst, brauchst du doc[h] nicht oeffentlich ihr mitzutheilen, dasz du furch[tb]ar steif. Auch Andre entziff[e]rn deine Schrift. Also [i]n Zukunft vorsichtiger. Unbekannterweise dir und Annchen Grusz und gute V[e]rrichtung. Mox.</p></blockquote>
+<blockquote><p>Felix. Wolfram v. E........ch. Ugh, how indiscreet! If you like loving your Annchen, you surely need not tell her in public that you [are] terribly stiff. Others too can decipher your writing. So be more careful in future. Though a stranger to you both, I send you and Annchen greetings, and good success. Mox.</p></blockquote>
+<p>The next day, 24 March, the editor wrote in the paper&rsquo;s letter box (p. 1524):</p>
+<blockquote><p>The notices written in secret writing will no longer appear in the Tageblatt, now that we have satisfied ourselves that they contain most vulgar expressions. The key to the ciphers has probably been found already by various investigators.</p></blockquote>
+
+<h2 id="key"><span class="num">03</span> How the cipher works</h2>
+<table>
+<thead><tr><th>Series</th><th>Order</th></tr></thead>
+<tbody translate="no">
+<tr><td>Vowels</td><td>a e i o u, then a again</td></tr>
+<tr><td>Consonants</td><td>b c d f g h k l m n p q r s t v w x y z, then b again</td></tr>
+</tbody>
+</table>
+<p>To encipher, go one step forward; to decipher, one step back. The letter j is not in the series. Word division, stops and capitals are kept, so the notices look like a strange language: <i>Lunni</i> is <i>Komme</i>, come. Another German pair of notices, from <a href="linz1877.html">Linz in 1877</a>, is in a different cipher.</p>
+
+<h2 id="check"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li>The rule leaves nothing to choose, and all three texts are connected German.</li>
+<li>The first notice was found after the rule was fixed. 23 of its 26 words come out as printed.</li>
+<li>The count: 23 of 26 words, 9 of 9, and 34 of 42, together 66 of 77. Names cut short with stars or dots are not counted.</li>
+<li>Three AI agents of the contributor copied the notices from the scans; the second worked without seeing the first one&rsquo;s reading. We ran the scripts again but did not compare the letters with the scans. No person has checked them.</li>
+</ul>
+
+<h2 id="open"><span class="num">05</span> What is open</h2>
+<p>In eleven words a letter is wrong or missing in the newspaper itself, for example <i>Covoi</i> for <i>Covvi</i> (<i>bitte</i>, please). Whether Felix, Mox or the typesetter slipped cannot be known without the slips of paper handed in at the office, and none is known.</p>
+<p>The private notices of 1 to 27 March 1878 were looked through for more in this cipher, and none was found. February and April were not searched.</p>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li><i>Leipziger Tageblatt und Anzeiger</i>, SLUB Dresden, the issues of 15, 22, 23 and <a href="https://digital.slub-dresden.de/id453042023-18780324" rel="noopener">24 March 1878</a>. The library marks them as public domain. The scans are linked, not shown.</li>
+<li>For <i>steif</i>: <a href="https://www.dwds.de/wb/dwb/steif" rel="noopener">Grimm&rsquo;s German dictionary</a>.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/leipzig1878">targets/leipzig1878</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

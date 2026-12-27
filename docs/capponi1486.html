@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Piero Capponi to Lorenzo de’ Medici, 22 June 1486: money, dysentery and a peace he did not trust</title>
+<meta name="description" content="A Florentine commissioner writes in cipher from a hungry camp near Rome in the Barons’ War. The key comes from two solved letters of the same volume and a key sheet in Florence.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">ππ 33 100 p 8 7 ʠ 8 e 3 5 8 n 3 to ω b λ 3 ge b ω ʠ z<br>la pratica di monsignore</div>
+  <p class="kicker">Camp near Rome &rarr; Florence &middot; letters, numbers and signs &middot; 22 June 1486 &middot; key from solved letters</p>
+  <h1>Piero Capponi to Lorenzo de&rsquo; Medici, 22 June 1486</h1>
+  <p class="sub">The camp is sick and the bread is scarce, the soldiers have no pay, and the commissioner does not like the peace that others are making. He tells Lorenzo so, in seventy-nine lines of cipher.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered based on adjacent plaintext &middot; partial (1,055 of about 1,161 cipher words, 90.9%)</span></p>
+<dl>
+  <dt>The document</dt><dd>A letter of four pages in Italian from Piero Capponi, commissioner of Florence with the army of the League, to Lorenzo de&rsquo; Medici. 79 lines are in cipher and ten in clear.</dd>
+  <dt>Where</dt><dd>Archivio di Stato di Firenze, Mediceo avanti il Principato, XLIII, doc. 8, fols. 18&ndash;19. Catalogue 2554.</dd>
+  <dt>The cipher</dt><dd>Letters, numbers and signs for letters, with two signs for most common ones, signs without meaning, and signs for a few words such as <i>the Pope</i>, <i>Virginio</i> and <i>the duke</i>.</dd>
+  <dt>How the key was found</dt><dd>From documents 6 and 13 of the same volume, where a clerk of the time wrote the solution between the lines. It was then completed and corrected with key 21 in the first volume of Gabbrielli&rsquo;s keys.</dd>
+  <dt>What it says</dt><dd>Send money, or the war will lose its good name. The Pope refuses to let others judge the quarrel. The camp has dysentery, and so has the writer.</dd>
+  <dt>Credit</dt><dd>Viktor Kvant, with AI models: transcription, key and reading (<a href="https://github.com/dbourdeau/cyphersolver/pull/1715" rel="noopener">PR #1715</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/4322" rel="noopener">PR #4322</a>). Malcolm McBratney had an earlier key and a decode of 54% of this letter, and found Gabbrielli&rsquo;s key 21 (<a href="https://github.com/dbourdeau/cyphersolver/pull/1178" rel="noopener">PR #1178</a>).</dd>
+</dl>
+</div>
+
+<h2 id="camp"><span class="num">01</span> From a sick camp</h2>
+<figure class="creveal" data-src="reveal/capponi1486.json"></figure>
+<p>In 1486 Florence and Milan stood with the King of Naples against the Pope and the Neapolitan barons. (That is background, not from the letter.) Capponi opens in clear: he is worn out. Then the cipher begins. A few passages in our English, where [&hellip;] is a place not deciphered:</p>
+<blockquote>
+<p>I see many difficulties, because you do not send us money. [&hellip;] These Orsini promise things that they cannot keep afterwards.</p>
+<p>If you love this enterprise, by your faith arrange to provide us with money. [&hellip;] Otherwise the affair could sink into such low repute that you would regret it.</p>
+</blockquote>
+<p>He thinks little of the peace talks led by Monsignor Ascanio Sforza. The Pope does not want a compromise. If there must be one, Capponi wants a written promise that nothing will be decided before three demands of Florence are granted. He knows that he goes far:</p>
+<blockquote><p>It is presumption for me to advise, and against conscience to act as a citizen and not to speak my mind.</p></blockquote>
+<p>On the third page he reports that the whole camp has dysentery, and that he has had it too. The commanders came to his quarters at night, two hours after dark, to talk about the peace.</p>
+
+<h2 id="strong"><span class="num">02</span> &ldquo;Our cipher is stronger&rdquo;</h2>
+<p>On the third page Capponi writes in clear about the cipher itself. Time is short, and &ldquo;our cipher is stronger&rdquo;, so he will not write to the Ten, the war council of Florence. Lorenzo should tell them what he thinks fit, and change what is unsuitable when it is deciphered.</p>
+<p>Capponi used several ciphers that summer. His <a href="capponi1486august.html">letters of August 1486</a> are in the cipher of the Ten. Two letters of 25 June and 5 July (documents 14 and 4) use another key again; they are only decoded in part (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/capponi1486june">targets/capponi1486june</a>, <a href="https://github.com/dbourdeau/cyphersolver/issues/4384" rel="noopener">#4384</a>).</p>
+
+<h2 id="key"><span class="num">03</span> The key</h2>
+<p>The solved letters gave 34 signs. Gabbrielli&rsquo;s key 21 gave nine more, three of them without meaning. It also put right some values: a sign taken as <i>z</i> is <i>t</i>, and a sign like an <i>a</i> is <i>b</i>.</p>
+<table>
+<thead><tr><th>Page</th><th>Cipher words that stand</th></tr></thead>
+<tbody>
+<tr><td>Fol. 18r</td><td>358 of about 406 (88.2%)</td></tr>
+<tr><td>Fol. 18v</td><td>376 of 393 (95.7%)</td></tr>
+<tr><td>Fol. 19r</td><td>270 of 291 (92.8%)</td></tr>
+<tr><td>Fol. 19v</td><td>51 of 71 (71.8%)</td></tr>
+</tbody>
+</table>
+
+<h2 id="check"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li>The key from the solved letters was tested on six lines of this one that had been set aside. It scored 0.65 against 0.27 for shuffled keys, and none of 200 shuffled keys did as well.</li>
+<li>The review for this site ran both scripts again: the decode follows from the signs and the key without a difference.</li>
+<li>Most lines were copied once only, by an AI model that knew the key. Similar signs, such as 9 (<i>e</i>) and 5 (<i>c</i>), are easy to mix up.</li>
+<li>The review did not compare the signs with the images. No person has checked the reading.</li>
+</ul>
+
+<h2 id="open"><span class="num">05</span> What is still open</h2>
+<ul>
+<li>About 65 words stand where ink shows through or is blotted, most of them on fol. 18r and at the top of fol. 19v.</li>
+<li>Seven rare signs have no value. They are not on key 21 and may stand for names.</li>
+<li>A second copy of fol. 18r, made without the key, would test the text best.</li>
+</ul>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>Archivio di Stato di Firenze, Mediceo avanti il Principato, XLIII, doc. 8, fols. 18r&ndash;19v (<a href="https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=56217">viewer of the archive</a>); docs. 6 and 13 for the solved lines.</li>
+<li>Gabbrielli&rsquo;s keys, vol. 1, key 21, on Yale&rsquo;s Ilardi microfilm 58, frame 25, <a href="https://doi.org/10.60600/YU/XKVOWE">doi:10.60600/YU/XKVOWE</a>.</li>
+<li><i>Lettere di Lorenzo</i> IX cites this letter. The notes know of no printed edition of its text.</li>
+<li>Viktor Kvant, <a href="https://github.com/dbourdeau/cyphersolver/pull/1715" rel="noopener">PR #1715</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/1733" rel="noopener">PR #1733</a> and <a href="https://github.com/dbourdeau/cyphersolver/pull/4322" rel="noopener">PR #4322</a>; Malcolm McBratney, <a href="https://github.com/dbourdeau/cyphersolver/pull/1178" rel="noopener">PR #1178</a>.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/capponi1486">targets/capponi1486</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

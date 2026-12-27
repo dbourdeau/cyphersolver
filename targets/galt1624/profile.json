@@ -121,9 +121,10 @@
       "kind": "verification",
       "what": "Verified deterministic replay (599/599 = 100.00% bare signs) and Danish lexicon matched-control scoring against lang/lexicons/da.json.gz and 200 shuffled-key controls.",
       "result": "worked"
-    }
-  ],
-  "outcome": {
+    },
+    {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 596 tokens, 27 types, da-modern order 4: reading -2.776 per letter; random keys -5.779 (z 6.8); key annealed onto shuffled ciphertext best -4.008 (mean -4.077, z 30.6); annealer on the real text -2.729. Verdict: pass.", "result": "worked"}
+   ],
+  "outcome": {"validation": {"date": "2026-12-26", "model": "da-modern", "file": "validation.tsv", "tokens": 596, "types": 27, "tokens_per_type": 22.07, "score": -2.776, "nulls": {"random keys": {"n": 200, "mean": -5.779, "sd": 0.44, "max": -4.731, "z": 6.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.077, "sd": 0.043, "max": -4.008, "z": 30.6, "p": 0.1429}}, "power": -2.729, "verdict": "pass", "notes": "claimed per-occurrence score -2.776; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -2.729"}, 
     "class": "read",
     "method": "key recovered based on adjacent plaintext",
     "first_break": false,
@@ -134,10 +135,7 @@
     "fraction_read": 0.984,
     "fraction_read_method": "measured",
     "fraction_read_source": "Counted again by the maintainers' review: 127 of 129 cipher words (words broken over a line counted once, the null sign at the start left out). Holes: staks (549B_L09, one letter missing) and the sign for the sea read as ships (609_L08). 599 of 599 signs have a value.",
-    "verification": [
-      "matched control",
-      "historical consistency"
-    ],
+    "verification": ["matched control", "historical consistency", "statistical test"],
     "provenance": "contributed",
     "credits": [
       {

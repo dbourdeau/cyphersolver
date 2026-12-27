@@ -19,7 +19,7 @@ Context (general, not from this file): Charles V passed the winter of 1532-33 in
 
 ## The system and the key
 
-A homophonic substitution with a nomenclator, Early New High German, no word division. key.tsv lists 85 entries: 2-4 signs for most letters, signs for ch, ff, ll, sch, nn, rr, ss and st, word signs (ich, und, will, hab, hat, ist, auch, das), name signs (Babst, Kayser, Franckreich, Bayern, Sachsen, Hessen, K. Ferdinand, Wirtenberg, Engelland, Ungarn, Pfaltz, Meintz) and 14 nulls (one entry, NULL). 59 distinct signs occur in the letter.
+A homophonic substitution with a nomenclator, Early New High German, no word division. key.tsv lists 86 entries: 2-4 signs for most letters, signs for ch, ff, ll, sch, nn, rr, ss and st, word signs (ich, und, will, hab, hat, ist, auch, das), name signs (Babst, Kayser, Franckreich, Bayern, Sachsen, Hessen, K. Ferdinand, Wirtenberg, Engelland, Ungarn, Pfaltz, Meintz) and 14 nulls (one entry, NULL). 59 distinct signs occur in the letter.
 
 The key sheet is in the same file (scans 0006-0010, dated 11 February 1532). The crossed oval (θ), 58 times in the letter and always where the clear copy has s, is on the sheet as the main sign for s (scan 0009, column s), as Brice Dudout pointed out; it is entered as S3. An earlier version of this folder had it as taken from the clear copy only. Three 4-shaped signs (a, f, i) and the hooked ψ-sign (d, and ch) are told apart in places only by the clear copy; NOTES "Transcription" and the doubts below say where.
 

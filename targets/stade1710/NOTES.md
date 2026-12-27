@@ -1,6 +1,6 @@
 # Charles XII to the Council of the Realm and to his envoys, Bender, 26 April 1710 (catalogue 599)
 
-Status: read in part (16 Nov 2026, recounted over cipher words: 278 of 303, 91.7%; strict recount of 16 Dec 2026: 277 of 303, 91.4%; with the two Gyllenstierna dispatches of 6 Nov 1710 added on 20 Dec 2026, the target is 1,011 of 1,076 cipher words, 94.0%). Was read (Brice Dudout, 27 Oct 2026; 639 of 640 cipher groups read in their sense, 628 certain (by difference), 6 probable, 5 clerk's slips read from the sense, 1 unresolved (group 212); counted in groups, not words).
+Status: read in part (16 Nov 2026, recounted over cipher words: 278 of 303, 91.7%; strict recount of 16 Dec 2026: 277 of 303, 91.4%; with the two Gyllenstierna dispatches of 6 Nov 1710 added on 20 Dec 2026, the target was 1,011 of 1,076 cipher words, 94.0%; with PR #4378, 27 Dec 2026, it is 281 of 303, 92.7%, and 1,015 of 1,076, 94.3%). Was read (Brice Dudout, 27 Oct 2026; 639 of 640 cipher groups read in their sense, 628 certain (by difference), 6 probable, 5 clerk's slips read from the sense, 1 unresolved (group 212); counted in groups, not words).
 
 Contributed by Brice Dudout (Europe chiffrée), 27 Oct 2026. Write-up:
 https://bdudout.github.io/europe-chiffree/en/documents.html#stade-1710

@@ -170,7 +170,8 @@
       "result": "worked"
     }
   ],
-  "outcome": {
+  "outcome": {"validation": {"date": "2026-12-26", "verdict": "not applicable", "notes": "Short pieces inside German clear text: Swedish words spelled with letters next to German code words, so no single letter model fits; the letter table agrees with three other targets of the same chancery."}, 
+  "key": "partial",
     "class": "read in part",
     "method": "key recovered based on adjacent plaintext",
     "first_break": false,

@@ -19,7 +19,7 @@ Cross-checking the harvested key against `origin/main` confirms that `fegraeus16
 ## Transcription doubts
 All transcriptions and 5× crop adjudications were performed by AI vision sessions on MDZ 2400px microfilm scans (`bsb00116454`); **no human palaeographer has independently eye-checked the microfilm**.
 - `3168` (`284_L04`) - read: `3168`; checked: image, decode, transcription; Pass A read `9968?` and Pass B read `9168?` due to Fegraeus's closed upper loop on `3`, but 5× crop matches `3168` on `284_L06`/`L07` and Camerarius's gloss directly above reads *ihrer K. Mt.*
-- `187?` (`284_L05`) - read: `187?`; checked: image, transcription; squeezed at right binding gutter after `73 19` (*allesam*), final digit partly clipped; left unmapped.
+- `187?` (`284_L05`) - read: `187?`; checked: image, decode (no value in the key), transcription; squeezed at right binding gutter after `73 19` (*allesam*), final digit partly clipped; left unmapped.
 - `56?` (`284_L06`) - read: `56?`; checked: image, decode, transcription; Pass A read `46?` and Pass B read `16?` at left margin after a struck-out syllable; followed by `ll` before clear *erbodig*.
 - `22?` (`284_L06`) - read: `22?`; checked: image, decode, transcription; Pass A read `5?` and Pass B read `52?` clipped in right binding gutter after `29 53` (*li-*); `22 = f` completes Swedish *lif* (matching gloss *mitt Leib* and L07 *und Blut*).
 - `1726` (`284_L07`) - read: `1726`; checked: image, decode, transcription; both blind passes read `1426?` because the crossbar of `7` is thin, but 5× crop matches the `7` in `1745` two tokens left, sits in alphabetical G-range directly before `1727` (*Großfürst*), and is glossed *grosse*.

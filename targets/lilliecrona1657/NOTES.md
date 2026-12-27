@@ -1,6 +1,6 @@
 # Gustaf Lilliecrona at Czehryn (Chyhyryn) to Charles X Gustav, June-July 1657: a Swedish letter cipher of 1-109, key recovered blind (Riksarkivet 40006078)
 
-Status: in progress. Read in part: 928 of 999 cipher words stand whole (92.9%, 26 Dec 2026). The key was recovered from the
+Status: read in part. 928 of 999 cipher words stand whole (92.9%, 26 Dec 2026). The key was recovered from the
 ciphertext alone by the contributor (778 of 1,075 words, 72.4%) and revised on 14 Dec 2026 with the glosses in view (858 of
 1,075, 79.8%). History of the counts below
 
@@ -127,6 +127,18 @@ volume; not checked here (DECODE needs a login). Tomokiyo, Lasry and printed edi
 Lilliecrona embassy) not searched. A contemporary gloss over part of the cipher is in the volume itself: the chancery
 interpretation of 217 runs, partial and often wrong; the solver did not use it.
 
+**The letters are in print (found 26 Dec 2026, at the write-up).** *Архив Юго-Западной России*, part III, vol. 6 (Kiev 1908),
+"Акты Шведского государственного архива, относящиеся к истории Малороссии (1649-1660 г.)", archive.org `arhuzr_3_6`, prints
+three reports of Lilliecrona to Charles X Gustav from Chyhyryn in full, in Swedish with a Russian translation: no. CII (12 June
+1657, from p. 287), no. CVI (28 June 1657, old style, up to p. 312) and no. CVII (28 July 1657, pp. 318-319). The words in
+cipher are set in italics. The note on p. 287 says that the royal chancery deciphered them, sometimes not quite exactly, and
+that the key was not found. Pages 289, 290, 308-311, 318 and 319 were set beside `reading.txt` by an AI model: they carry the
+text of 071/088-091, 099-105 and 108-110. The solver did not have this edition (no session names it), so the key is
+independent of it, but the text was known: no claim of a first reading. The print gives several words that are holes here:
+*choquerat* (`*qhoqverat`, 088|H15), *thesse* (`*hhewe`, 088|H17), *andra* (`*agdra`, 090|21), *intagit* (`*intait`, 101|9),
+*inkastning* (101|7), *inbilla* (101|13), *expedition* (`*eqpedition`, 108|8), *bortlupit* (108|17), *twongin* (108|18). They
+are not counted as read here. A full comparison, word by word, is open.
+
 ---
 
 ## Wave 4 Full-Resolution Blind Image Upgrade (26 December 2026)
@@ -163,4 +175,7 @@ All visual checks in Wave 4 were performed by AI vision sessions on full-resolut
 - [x] siblings: duplicate page pairs (`069/087`, `071/089`, `074/091-092`, `075/092`) cross-checked across all 20 pages of `40006078`
 - [x] clear-pages: clear Swedish framing prose on all 20 pages read for context
 - [x] known-keys: matches the 1648 Cantersten key structure (65/69 frequent codes) and three-row 37-period columnar table with explicit null blocks (`1-3`, `21-30`, `51/53/57`, `109`, `500/503/508/600/700`)
+- [x] print: *Архив Юго-Западной России* III:6 (Kiev 1908), nos. CII, CVI, CVII, prints the three letters from the decipherment of the chancery (see Prior art); eight pages compared, the rest open
+- [x] key-rebuild: blind key of 4-5 Dec 2026, revised on 14 Dec (nulls, nine letters, 1000) and on 26 Dec (503 null, phantom 104 removed); no group in the letters is without a value
+- [x] retry: every page with a hole was looked at again at full resolution on 26 Dec 2026 (95 numbers changed) and the reading regraded: 928 of 999 words
 - [x] prior-art: prior Zenodo deposit (`10.5281/zenodo.24869549`), Cyphersolver issue `#1314`, and Wave 3 review incorporated cleanly

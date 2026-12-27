@@ -53,7 +53,7 @@ Context, not reading gaps: which Oxfordshire battalion this was, and who sent an
 
 ## Escalation
 
-- [x] siblings: message (4) on the same page, a different key; not read here (fragments only); see [cahir1921](../cahir1921/NOTES.md).
+- [x] siblings: message (4) on the same page, a different key; not read here (fragments only); see [cahir1921](../cahir1921/NOTES.md). PDF p. 100, the same key: [fermoy1921](../fermoy1921/NOTES.md) (Andrew Sabo, issue #4332).
 - [x] clear-pages: the clear messages in the same despatch were read for context.
 - [x] known-keys: the 19 R.I.C. keywords of 1921 from the Collins Papers are not this key.
 - [x] print: Mulcahy (BMH WS 1468 p. 8) on military Playfair; no printed reading of these messages found.

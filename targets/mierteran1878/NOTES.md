@@ -12,7 +12,7 @@ Status: read, under the floor for short texts. 22 of 25 cipher words straight fr
 | [XI/481.4/11838, PDF p. 77](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11838.pdf#page=77) | 22 August 1878 | 111 | 14 | 12 |
 | [XI/481.4/11838, PDF p. 119](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11838.pdf#page=119) | 24 August 1878 | 59 | 11 | 10 |
 
-The first asks for the troops of the State of Puebla at Teziutlán against Tlapacoyam. The second says that the steamer *Libertad* leaves the next day. Neither was in the catalogue. The folder is separate from mierteran1879 because the counts and frozen files there belong to the telegrams of 1879.
+The first asks for the troops of the State of Puebla at Teziutlán against Tlapacoyam. The second says that the steamer *Libertad* leaves the next day. Neither was in the catalogue. The folder is separate from mierteran1879 because the counts and frozen files there belong to the telegrams of 1879; both are on one page.
 
 ## One key, not two
 
@@ -30,6 +30,10 @@ In the issue 78 = g and 80 = o rest on *Gobierno* alone. In the key 78 is b, and
 - Both pages compared with the scans in the review: no difference. The pairs on pp. 152 and 154 were not compared.
 - The scans are linked, not copied. No person has checked the images or the texts.
 - Not searched: the printed Archivo del General Porfirio Díaz, DECODE. The second-cipher copy on 11838 p. 79 is reported by the contributor and was not opened.
+
+## Transcription doubts
+
+- none: the contributor marked no sign as doubtful, and the review found no difference from the scans on pp. 77 and 119. 78, 80 and the extra 82 are plain on the sheets and are slips.
 
 ## Remaining gaps
 

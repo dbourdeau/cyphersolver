@@ -69,9 +69,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "partial",
-   "where": "Contemporary chancery glosses over 217 of the 227 cipher runs in the volume, partial and often wrong; the same chancery letter table is in the 1648 Cantersten letters (targets/cantersten1648), whose table was built after this key was posted",
-   "found": "before attempt",
+   "exists": "in print",
+   "where": "In print: Archiv Jugo-Zapadnoj Rossii III:6 (Kiev 1908), nos. CII, CVI and CVII, prints the three letters (12 June, 28 June and 28 July 1657) in full from the decipherment of the royal chancery, the cipher words in italics; found on 26 Dec 2026 at the write-up, not used. Also: contemporary chancery glosses over 217 of the 227 cipher runs in the volume, partial and often wrong; the same chancery letter table is in the 1648 Cantersten letters (targets/cantersten1648), whose table was built after this key was posted",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -279,6 +279,7 @@
   ],
   "provenance": "mixed",
   "credits": [
+   {"who": "contemporary", "role": "prior solution", "note": "decipherment by the Swedish royal chancery, printed in Archiv Jugo-Zapadnoj Rossii III:6 (Kiev 1908), nos. CII, CVI, CVII; not used for the key"},
    {
     "who": "kvant",
     "role": "new cipher with solution",

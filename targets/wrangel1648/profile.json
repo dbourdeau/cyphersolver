@@ -44,7 +44,7 @@
       "homophonic",
       "nomenclator"
     ],
-    "summary": "Four-tier German Grand Nomenclator (352 verified codes, zero nulls): homophonic letters, umlauts, and digraphs (1-127, 97 codes), alphabetical Nomenclator Part 1 A-G (131-297, 20 codes), strictly alphabetical German core syllables and function words A-Z (301-585, 199 codes), and alphabetical Nomenclator Part 2 H-Z (604-897, 36 codes).",
+    "summary": "Four-tier German Grand Nomenclator (352 verified codes, zero nulls): homophonic letters, umlauts, and digraphs (1-127, 103 codes), alphabetical Nomenclator Part 1 A-G (131-297, 26 codes), strictly alphabetical German core syllables and function words A-Z (301-585, 184 codes), and alphabetical Nomenclator Part 2 H-Z (604-897, 39 codes).",
     "symbol_kind": "digits",
     "digit_groups": {
       "width": "1-3",
@@ -129,9 +129,10 @@
       "kind": "verification",
       "what": "Verified deterministic mechanical replay (256/256 = 100.00%) and German lexicon matched-control coverage against lang/lexicons/de.json.gz and 200 shuffled-key controls.",
       "result": "worked"
-    }
-  ],
-  "outcome": {
+    },
+    {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 256 tokens, 132 types, de-1640s order 4: reading -2.03 per letter; random keys -3.041 (z 9.5); key annealed onto shuffled ciphertext best -1.908 (mean -1.967, z -1.5); annealer on the real text -1.908. Verdict: underdetermined.", "result": "partial"}
+   ],
+  "outcome": {"validation": {"date": "2026-12-26", "model": "de-1640s", "file": "validation.tsv", "tokens": 256, "types": 132, "tokens_per_type": 1.94, "score": -2.03, "nulls": {"random keys": {"n": 200, "mean": -3.041, "sd": 0.106, "max": -2.768, "z": 9.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -1.967, "sd": 0.043, "max": -1.908, "z": -1.5, "p": 1.0}}, "power": -1.908, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.03; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -1.908"}, 
     "class": "read",
     "method": "key recovered based on adjacent plaintext",
     "first_break": false,
@@ -142,10 +143,7 @@
     "fraction_read": 0.986,
     "fraction_read_method": "measured",
     "fraction_read_source": "71 of 72 cipher words of blocks B1-B7c (derselbse|lbtee in B5 is garbled in the text itself); 256 of 256 tokens have a value. The share is of the nine blocks without a gloss beside them (256 tokens), about a tenth of the cipher of the letter; the other lines are deciphered between the lines by the chancery (glossed_lines_p1.txt, glossed_lines_p2.txt).",
-    "verification": [
-      "matched control",
-      "historical consistency"
-    ],
+    "verification": ["matched control", "historical consistency"],
     "provenance": "contributed",
     "credits": [
       {

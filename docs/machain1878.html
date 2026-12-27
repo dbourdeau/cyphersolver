@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raymundo Machain to Juan Silvano Godoi, Montevideo, 8 August 1878: goods, a steamer and a deposit</title>
+<meta name="description" content="A letter between two Paraguayans in Montevideo and Buenos Aires hides names, goods and a steamer in a cipher with five shifts. 67 of 69 cipher words. The other letters of the entry were solved in 1980.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">i b o o ll<br>B r a v o<br>&minus; 7 11 16 21 25</div>
+  <p class="kicker">Montevideo &rarr; Buenos Aires &middot; Vigen&egrave;re cipher &middot; 8 August 1878 &middot; ciphertext-only break</p>
+  <h1>Raymundo Machain to Juan Silvano Godoi, Montevideo, 8 August 1878: goods, a steamer and a deposit</h1>
+  <p class="sub">Two Paraguayans write about a shipment, and one of the men in it fears that another will cheat them.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; complete, 67 of 69 cipher words</span></p>
+<dl>
+  <dt>The letter</dt><dd>Raymundo Machain, in Montevideo, to Juan Silvano Godoi in Buenos Aires. Clear Spanish with 14 enciphered passages.</dd>
+  <dt>Where</dt><dd>University of California, Riverside, Special Collections, Juan Silvano Godoi papers (MS 003); <a href="https://calisphere.org/item/a49b049d-f02c-43d2-a23e-e587084e63fd" rel="noopener">Calisphere</a>.</dd>
+  <dt>The cipher</dt><dd>A Vigen&egrave;re cipher: five shifts in turn, on a Spanish alphabet of 29 signs. The count starts again at every word.</dd>
+  <dt>How it was deciphered</dt><dd>The alphabet and the five shifts were found from the enciphered words alone.</dd>
+  <dt>What it says</dt><dd>An invoice, a steamer and its crew, and goods that Brown wants in his own name in case somebody seizes them.</dd>
+  <dt>Solved before</dt><dd>Catalogue no. 1423 also held two other letters to Godoi, of 1883 and 1884, in a number cipher. Harris G. Warren had solved that one in 1980. With this letter the whole entry is closed.</dd>
+  <dt>Still open</dt><dd>Two words with one wrong letter each.</dd>
+  <dt>Credit</dt><dd><a href="contributors.html#johansson">Vincent Johansson</a>, with Google Gemini: transcription, key and reading (<a href="https://github.com/dbourdeau/cyphersolver/issues/4386" rel="noopener">issue #4386</a>, MIT licence). <a href="contributors.html#dudout">Brice Dudout</a> separated this letter from the two solved ones and first tested its signs. Daniel Bourdeau had listed the letters.</dd>
+</dl>
+</div>
+
+<h2 id="letter"><span class="num">01</span> What the hidden words say</h2>
+<figure class="creveal" data-src="reveal/machain1878.json"></figure>
+<p>The enciphered passages in order; / marks the clear text between them, which is not copied here:</p>
+<blockquote><p>Bravo / invoice / a true list of everything / the [steamer] / to pay the [crew] / Brown / the house of Folle did not want to take charge of it / instructions / formal / Brown is afraid that Bravo may play us a dirty trick / Bravo / Brown wants everything to go in his name, so that he has the right to claim if they want to take it away / that an English house take charge of the deposit, so that it can claim if they take them away. I will send the rest / Sosa</p></blockquote>
+<p>The words in brackets have a slip of the writer. What the goods were is not said in the enciphered words. The contributor connects the letter with an expedition of Paraguayan exiles on the steamer Galileo. That rests on the clear text and on other sources, and we did not check it.</p>
+
+<h2 id="key"><span class="num">02</span> How the cipher works</h2>
+<p>The alphabet has 29 signs, with ll and rr as signs of their own and x before w:</p>
+<p translate="no"><code>a b c d e f g h i j k l ll m n ñ o p q r rr s t u v x w y z</code></p>
+<p>To encipher, go 7 places forward for the first letter of a word, then 11, 16, 21 and 25, then 7 again; after z comes a. The next word starts again at 7. The name Bravo shows it:</p>
+<table>
+<thead><tr><th>Plain</th><td>b</td><td>r</td><td>a</td><td>v</td><td>o</td></tr></thead>
+<tbody><tr><th>Shift</th><td>7</td><td>11</td><td>16</td><td>21</td><td>25</td></tr>
+<tr><th>Cipher</th><td>i</td><td>b</td><td>o</td><td>o</td><td>ll</td></tr></tbody>
+</table>
+<p>An earlier test here had tried a Vigen&egrave;re that starts again at every word and failed, because it did not use this alphabet.</p>
+
+<h2 id="others"><span class="num">03</span> The two letters solved in 1980</h2>
+<p>H&eacute;ctor Francisco Decoud&rsquo;s letter of <a href="https://calisphere.org/item/cd42bc77-7600-420a-85f5-2d45175bbfc2" rel="noopener">2 November 1883</a> and Sofia Perousha&rsquo;s of <a href="https://calisphere.org/item/373fae5b-f04c-498a-b67d-da75e328f858" rel="noopener">23 April 1884</a> have a few words in numbers, one for each letter. The scan of Decoud&rsquo;s letter ends with a typed key: &ldquo;Decoded by Harris G. Warren May 29, 1980&rdquo;. It opens the numbers in both letters. It does not fit Machain&rsquo;s cipher.</p>
+
+<h2 id="check"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li>Five numbers turn 323 signs into connected Spanish. 67 of the 69 words are exact.</li>
+<li>By the contributor&rsquo;s test, the best of 10,000 random keys gives 24 dictionary words of 69, and this key gives 66.</li>
+<li>An AI reviewer compared the first page, 21 words, with the scan, and every sign agrees. The passages on the other pages were not compared. No person has checked the reading.</li>
+</ul>
+
+<h2 id="open"><span class="num">05</span> What is open</h2>
+<p>In <i>vapor</i> (steamer) and <i>tripulaci&oacute;n</i> (crew) one sign is wrong. Both signs are clear on the page, so these are slips of the writer. They count as holes, though the sense is certain. No earlier decipherment of this letter was found in the searches of October and November 2026.</p>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>UC Riverside, MS 003, <a href="https://oac.cdlib.org/findaid/ark:/13030/kt4779s0t4" rel="noopener">finding aid</a>. The scan is linked, not shown: Calisphere gives its copyright status as unknown.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/machain1878">targets/machain1878</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

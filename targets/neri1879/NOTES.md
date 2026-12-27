@@ -35,6 +35,10 @@ The review compared this key with the others in the repository. It is the letter
 - The scans are linked, not copied. No person has checked the images or the texts.
 - Not searched: the printed Archivo del General Porfirio Díaz, DECODE.
 
+## Transcription doubts
+
+- first number of telegram 2 (11678 p. 243) - read: 57; checked: image, decode; it can be 57 or 67, and both are n, so *Negrete* does not change.
+
 ## Remaining gaps
 
 None in the two telegrams.

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A letter partly in cipher from Turin, 1582</title>
+<meta name="description" content="A letter from Turin, 3 October 1582, partly in plain French and partly in signs. A captain wants a secret meeting. The key was found from the signs: 70 of 79 cipher words, with the surname, the writer and the addressee still open.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">3 ϙ x ≺ ϟ ∩ ≺ = + ϙ 9° ω ɸ ϙ = Y σ 9 3 ∩ Ƶ + ∧ ] ϙ □ ∩ = Y +<br>capitaine alisandre ca?eto a mande</div>
+  <p class="kicker">Turin &rarr; an unknown addressee &middot; signs for letters &middot; 3 October 1582 &middot; key from the ciphertext, partial</p>
+  <h1>A letter partly in cipher from Turin, 1582</h1>
+  <p class="sub">A captain has sent a man in secret and wants to talk. The letter about it is partly in signs, and most of them can now be understood; who wrote it is not known.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext &middot; read in part &middot; 70 of 79 cipher words</span></p>
+<dl>
+  <dt>The letter</dt><dd>An original letter in French from Turin, 3 October 1582. Fourteen lines mix plain words and cipher. Neither the writer nor the addressee is known.</dd>
+  <dt>Where</dt><dd>Paris, Biblioth&egrave;que nationale de France, Fran&ccedil;ais 15566, f. 50r (<a href="https://gallica.bnf.fr/ark:/12148/btv1b9063929g/f61.item" rel="noopener">Gallica, view 61</a>, right-hand page).</dd>
+  <dt>The cipher</dt><dd>One sign for one letter: 30 signs, of which six mean nothing.</dd>
+  <dt>How it was deciphered</dt><dd>From the signs themselves, with a computer model of sixteenth-century French and the plain words around them.</dd>
+  <dt>What it says</dt><dd>A Captain Alisandre Ca?eto wants to speak to the writer and the addressee, &ldquo;for our great advancement&rdquo;. The addressee should put his wishes in cipher.</dd>
+  <dt>Still open</dt><dd>The captain&rsquo;s surname, two words, and who wrote to whom.</dd>
+  <dt>Credit</dt><dd>Andrew Sabo, with Claude: find, transcription, key and translation (<a href="https://github.com/dbourdeau/cyphersolver/issues/4397" rel="noopener">#4397</a>). Seven signs were corrected in our review.</dd>
+</dl>
+</div>
+
+<h2 id="letter"><span class="num">01</span> The letter</h2>
+<figure data-credit="Biblioth&egrave;que nationale de France, Fran&ccedil;ais 15566 f. 50r, via Gallica"><img src="turin1582_lead.jpg" width="1100" height="393" alt="Five lines of handwriting in which plain French words stand between runs of cipher signs" loading="lazy"><figcaption>The first five lines. &ldquo;Monsieur, Je&rdquo;, &ldquo;Vous&rdquo;, &ldquo;disant&rdquo;, &ldquo;le font&rdquo; and &ldquo;selui&rdquo; stand in plain French.</figcaption></figure>
+<figure class="creveal" data-src="reveal/turin1582.json"></figure>
+<p>Words in italics are in cipher. Braces mark what the key does not give, or what is not understood:</p>
+<blockquote><p>Sir, <i>Captain Alisandre {Ca?eto}</i> has <i>sent Ian Anbrosio here</i> to you <i>on purpose with letters, and to me</i>, saying <i>{that} he needs to speak to the two of us for our great advancement and that of your children</i>. They are doing it <i>in secret</i>. The man who is <i>here gives great {urging?} about {what} is owed to you</i>, and yet he told me not to say a word of it. <i>He is waiting for a short answer.</i> We are waiting for you [?] at the hunt.</p>
+<p><i>I see {that} you cannot come to negotiate. Write what you want in cipher</i>, and do not forget <i>what is owed to you</i> as the first <i>item</i>. I shall say <i>{that} I have received only</i> my letter <i>from {Ca?eto}</i>; all the same it is better <i>to hide nothing from him, for he {will know?}</i>, and I shall ask him <i>for leave</i> to <i>go and speak to the aforesaid</i> when I have your answer.</p></blockquote>
+<p><i>Ian Anbrosio</i> is Gian Ambrogio, in a French writer&rsquo;s spelling. After the cipher the letter goes on in plain French about arms, money lent, and horses for sale: one for 350, &ldquo;the little bay&rdquo; for 250, &ldquo;the grey&rdquo; for 200. This last part is the contributor&rsquo;s rough reading.</p>
+
+<h2 id="who"><span class="num">02</span> Who wrote it?</h2>
+<p>We do not know. The letter opens &ldquo;Monsieur&rdquo; and ends &ldquo;Vre serviteur&rdquo;, &ldquo;your servant&rdquo;; the signature is not deciphered. On the left of the same image stands the name of Mandelot. But that page is f. 49v, the back of another letter, so it tells us nothing about this one.</p>
+
+<h2 id="key"><span class="num">03</span> The key</h2>
+<table>
+<thead><tr><th>Letters</th><th>Signs</th></tr></thead>
+<tbody>
+<tr><td>With one sign, for example</td><td>two strokes = n; cross with a small loop = s; open square = o; plain x = p; spiral 9 = l; tick = d; figure 6 = f</td></tr>
+<tr><td>With two signs</td><td>a, e, i, t, u, c</td></tr>
+<tr><td>Without meaning</td><td>six signs, mostly at the start or end of a run of cipher</td></tr>
+<tr><td>Open</td><td>one sign, an upright stroke over a Z, only in the surname, twice</td></tr>
+</tbody>
+</table>
+<p>One sign is a problem: a small ring on a long stem. It is <i>a</i>, but five times the word needs <i>q</i>: <i>qu&rsquo;il</i> twice, <i>que</i> twice, and <i>qui</i>. Even enlarged, the two look alike. These five words count as gaps, although their sense is clear.</p>
+
+<h2 id="check"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li>70 of 79 cipher words (88.6%) come whole from the key, and they join the plain French on both sides.</li>
+<li>For our review an AI model compared the 14 lines with the Gallica image, with the text in view. Seven places changed, and most of the odd words went away: <i>coucier</i> became <i>negoucier</i>, to negotiate, and <i>Antrosio</i> became <i>Anbrosio</i>.</li>
+<li>Our statistical test passes: the key scores &minus;2.20 per letter, the best key for shuffled signs &minus;3.02.</li>
+<li>The contributor tried five shuffled texts, which gave no word longer than five letters. Five invented letters in the same system were solved at 99.5 to 100 percent. We did not repeat these tests.</li>
+<li>No person has checked the signs or the French.</li>
+</ul>
+
+<h2 id="open-avenues">Open avenues</h2>
+<p>Read in part: 70 of 79 cipher words.</p>
+<ul>
+<li><b>The captain</b>, <i>Ca?eto</i>, twice. A list of captains who served Savoy or Mandelot in 1582, or a second letter with this key, could give the sign.</li>
+<li><b><i>Prense</i> and <i>esera</i>.</b> The signs are clear, the words are not. <i>Prense</i> may be <i>presse</i>, urging. For <i>esera</i> the contributor proposes <i>saura</i>, &ldquo;will know&rdquo;. A reader of old French could help.</li>
+<li><b>The q</b>, five words. Two values of one sign, or two signs that look the same.</li>
+<li><b>The writer and the addressee.</b> The same hand may stand elsewhere in Fran&ccedil;ais 15565 or 15566. Only the leaves next to this one were opened.</li>
+<li><b>Print.</b> The contributor searched our records, and our review made one web search for the captain and Gian Ambrogio; neither found an earlier decipherment. The printed letters of Mandelot and Villeroy have not been searched.</li>
+</ul>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>Biblioth&egrave;que nationale de France, Fran&ccedil;ais 15566, f. 50r, <a href="https://gallica.bnf.fr/ark:/12148/btv1b9063929g/f61.item" rel="noopener">Gallica, view 61</a>.</li>
+<li>Andrew Sabo, with Claude, <a href="https://github.com/dbourdeau/cyphersolver/issues/4397" rel="noopener">#4397</a>, text CC BY 4.0.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/turin1582">targets/turin1582</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

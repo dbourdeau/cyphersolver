@@ -36,6 +36,10 @@ Three more telegrams of the issue (11725 p. 166, 11731 pp. 12 and 117) are in th
 - Not searched: the printed literature, DECODE.
 - By the contributor, not opened in the review: Antonio Morelos, Tepic, used cover words, which a clerk wrote out between the lines (11725 p. 130: *Luis* Ceballos, *reparto* elecciones, *puerto* Ahuacatlan, *sigue* Flores; 11731 p. 7: *Pico* Altamirano, and "uno diez y seis quince cuatro doce once" for *Robles*).
 
+## Transcription doubts
+
+- signs after *con* (11731 p. 47) - read: n 9 8 (n98); checked: image, decode, the clear copy of the time; on the scan n9 and a scribbled figure, where the clear copy has 120. Unresolved: the number is taken from the clear copy.
+
 ## Remaining gaps
 
 None: the clear texts give every word.

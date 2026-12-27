@@ -7,10 +7,10 @@ Six-leaf German military campaign dispatch (`R0001371`, images `00094–00099`) 
 Initial inspection noted nine visually blank 1–4-line cipher blocks (`B1–B7c`, 256 tokens). Full-page harvesting of all 172 glossed cipher lines (`glossed_lines_p1.txt`, `glossed_lines_p2.txt`) revealed that the contemporary Stockholm chancery secretary wrote more compact German cleartext than the wide dotted number lines, causing the interlinear gloss to **drift 1–2 lines ahead of the cipher rows** on several leaves (`00095R`, `00098R`). Consequently, most of the nine visually blank blocks carry contemporary glosses 1–2 lines higher on the same leaf (`B1`, `B2`, `B3`, `B7a`, `B7b`), while `B4` (`00096L`) and `B6` (`00098L`) lack direct glosses over substantial spans. So the letter as a whole was deciphered at the time; the blocks counted here are about a tenth of its cipher. The primary contribution of this target is the machine-readable reconstruction of Carl Gustaf Wrangel's 352-code four-tier German Grand Nomenclator (`key.tsv`), previously uncatalogued on `origin/main`.
 
 ## Cipher Architecture (352 codes in `key.tsv`; 5 are marked tentative there: 2, 37, 507, 525, 877)
-1. **`1–127` (97 codes):** Homophonic German letter table + umlauts (`ä=30,80`, `ö=10,73`, `ü=40,83`, `ß=32,67`) + digraphs/geminates (`ch=39,63`, `ck=28,74`, `ff=16,65`, `ll=34`, `nn=48,87`, `sch=18,82`, `st=26,78`).
-2. **`131–297` (20 codes):** Alphabetical Nomenclator Part 1 (`A–G`: `131=action` .. `297=Gott`).
-3. **`301–585` (199 codes):** Strictly alphabetical German core syllables and function words (`A–Z`: `301=aber/ab` .. `585=zwischen`).
-4. **`604–897` (36 codes):** Alphabetical Nomenclator Part 2 (`H–Z`: `604=Haubt` .. `897=Zeit`).
+1. **`1–127` (103 codes):** Homophonic German letter table + umlauts (`ä=30,80`, `ö=10,73`, `ü=40,83`, `ß=32,67`) + digraphs/geminates (`ch=39,63`, `ck=28,74`, `ff=16,65`, `ll=34`, `nn=48,87`, `sch=18,82`, `st=26,78`).
+2. **`131–297` (26 codes):** Alphabetical Nomenclator Part 1 (`A–G`: `131=action` .. `297=Gott`).
+3. **`301–585` (184 codes):** Strictly alphabetical German core syllables and function words (`A–Z`: `301=aber/ab` .. `585=zwischen`).
+4. **`604–897` (39 codes):** Alphabetical Nomenclator Part 2 (`H–Z`: `604=Haubt` .. `897=Zeit`).
 
 ## Validation
 - **Dual blind transcription (`B1–B7c`, 256 tokens):** Two independent AI vision readers (`transcription_passA.txt` + addendum vs `transcription_passB.txt` + addendum) achieved **98.4% exact raw token agreement** (`100%` on `B3`, `B4`, `B7a`, `B7b`; `97.6%` on `B1`; `97.5%` on `B2`).

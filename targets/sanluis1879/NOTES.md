@@ -118,7 +118,8 @@ Matehuala could not read the telegram. Its answer reached San Luis Potosí the s
 - `83` (line 8, in *su busca*) - read: 83, u; checked: image, decode, transcription; the first figure is a heavy correction; 23 and 33 are possible (m, d). Only *su* makes sense.
 - `26` (line 10, in *aprehensión*) - read: 26, r; checked: image, decode, transcription; the first figure is a heavy correction; 16 is possible (j); 46 is also r.
 - `39` (line 11, in *aprehensión*) - read: 39, h; checked: image, decode, transcription; both figures are retouched; 89, 37 and 87 are possible (z, b, s). The word stands in clear on images 831, 832 and 835.
-- The clear papers: *Franquilino* may be *Tranquilino*; the initials F. of Bustamante and V. of Lozano are doubtful - read: as given with [?]; checked: image; they are outside the cipher.
+
+Outside the cipher, in the clear papers: *Franquilino* may be *Tranquilino*, and the initials F. of Bustamante and V. of Lozano are doubtful. They are given with [?] and were checked on the image.
 
 ## Remaining gaps
 

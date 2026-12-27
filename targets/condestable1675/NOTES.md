@@ -486,11 +486,11 @@ listed without knowing the text, the key does not rest on that place, and one sh
 - 16 words with a clear sign or code that has no value (27, 29, 92, 150, i, iz, con, ben, ae, min, cancelled or abbreviated signs) - blocker: open-codes. Each stands once or twice and in no
   letter with a translation. Every translated Constable item in Inventario VII has been looked at (`key_build/v9/inventario_translated.tsv`): all are in the key except three fragments that hold none of
   the missing codes (`verification/C13_RESULT.md`). What would settle them: a decipherment of the time of the bare letters, or a key sheet; none is listed.
-- 47 words of which the clear groups give only the beginning or the end, or nothing (*con-ce-r-ni-en-te* at the page edge of no. 156): the rest is past the edge of the page in the image, or the clerk left it out - blocker:
-  needs-physical-access; the volume or a gutter-safe image; 33 are in the two copies of 2 Jan 1675.
-- 115 words whose groups are clear and have values, but the values do not spell the word (*su-p-li-ci-do* for *suplicado*, *ca-n* for *con*, *orden-s* for *ordenes*)
-  - blocker: open-codes; slips of the clerk, or a second value nothing outside the letters can show. Another copy would settle them; only the letter of 2 Jan 1675 has one.
-- `25` *m* / *ta* still has two uses in the training letters.
+- 47 words cut off - blocker: needs-physical-access; the clear groups give only the beginning or the end, or nothing (*con-ce-r-ni-en-te* at the page edge of no. 156): the rest is past the edge of the page in the image, or the clerk left it out;
+  the volume or a gutter-safe image would show it; 33 are in the two copies of 2 Jan 1675.
+- 115 words not spelled by their clear groups - blocker: open-codes; the groups have values, but the values do not spell the word (*su-p-li-ci-do* for *suplicado*, *ca-n* for *con*, *orden-s* for *ordenes*):
+  slips of the clerk, or a second value nothing outside the letters can show. Another copy would settle them; only the letter of 2 Jan 1675 has one.
+- `25` *m* / *ta* - blocker: open-codes; it still has two uses in the training letters.
 
 ## Work still open (ours)
 
@@ -545,7 +545,7 @@ Integrated from PR #1218 (Andrew Beling), after PR #1217, by Claude (AI agent) f
 Naming rules:
 
 - marks above i-groups - read: the ordinary i-dot, dropped; checked: image, decode; key v9 has values for `ip` and `id` and no marked form; reader A writes marks above i-groups (`ip^`, `id^`); the C2 settler found them to be the ordinary i-dot. Marks above are dropped throughout.
-- (26 Dec 2026: the `ax` / `ox` entry above is superseded. They are two signs, *la* and *lo*; reader C was right. `verification/KEY_V9D.md`.)
+- `ax` and `ox` (since 26 Dec 2026) - read: two signs, *la* and *lo*; checked: image, decode; this supersedes the `ax` / `ox` entry above, reader C was right. `verification/KEY_V9D.md`.
 - `or` / `er` - read: `or` in the four training places looked at; checked: image, decode; key v9 has both, `or` lo and `er` le; the readers often differ; in training the lead agent read `or` on the image in four places.
 
 The barred c (€-like) is `#cbar` in reader A's names and `e` in reader B's; unified to `#cbar` where they align.

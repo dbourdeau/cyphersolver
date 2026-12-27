@@ -50,7 +50,7 @@ All transcriptions in both the original 13-line filing and the 26 Dec 2026 full 
 - `pos_030` L01–L03, L05 (blotted 20-sign span), L08 (13-sign bleed-through span) - read: left as `[...]` in `reading_full_pos_030.txt`; checked: image, decode; ink show-through and blotting obscure glyph shapes at 1272 px.
 - `pos_032` L01 (`alsoniedicaudbo`), L15 (brown stain over `idest [S_BPLUS]`), L16 (`ionho[?]auto`), L19 (`ri[?]erise`), L23 (`ogendere` for *ofendere* — looped ink slip in original) - read: transcribed literally in `transcription_full.txt`; checked: image, decode; stain and scribal loops leave single glyphs uncertain.
 - `pos_033` L01–L04 (`tespstaoo...`, `cansisiconsa...`, `fegiapa...`) - read: left as `[...]` in `reading_full_pos_033.txt`; checked: image, decode; severe two-way show-through directly behind `pos_032` L01–L03 prevents reliable separation of foreground strokes from mirror-reversed verso ink.
-- Seven rare signs (`S_K`, `S_EF`, `S_OBAR_DEG`, `S_ODOT`, `S_BPLUS`, `S_OCURL`, `S_NOM5`) - read: kept as distinct unvalued placeholders in `transcription_full.txt` and `[...]` in readings; checked: image, external key; none appears on the alphabetic grid of Gabbrielli key 21.
+- Seven rare signs (`S_K`, `S_EF`, `S_OBAR_DEG`, `S_ODOT`, `S_BPLUS`, `S_OCURL`, `S_NOM5`) - read: kept as distinct unvalued placeholders in `transcription_full.txt` and `[...]` in readings; checked: image, decode, external key; none appears on the alphabetic grid of Gabbrielli key 21.
 
 ## Remaining gaps
 
@@ -62,7 +62,7 @@ All transcriptions in both the original 13-line filing and the 26 Dec 2026 full 
 - [x] siblings: docs 6 and 13 (glossed) gave the 32-entry core key plus two newly harvested doc. 13 gloss entries (`S_DIV = nn`, `S_DUCA = duca`); doc. 3 used by McBratney; docs 10, 12, 14 use different keys (entries 2555–2557; docs 4 and 14 are in `targets/capponi1486june`).
 - [x] clear-pages: transcribed all 10 clear-text lines of doc. 8 (`pos_030` L01 salutation, `pos_032` L04–L12/L15 Naples news and cipher note, `pos_033` L05–L08 closing and Procaccino dateline) and confirmed `pos_033` lower half contains only mirror show-through plus address/docket.
 - [x] known-keys: compared sign by sign against ASF Gabbrielli vol. 1 key 21 (Ilardi reel 58 frame 58-25, Yale Dataverse `doi:10.60600/YU/XKVOWE`, CC0), recovering `a=b`, `C=t`, `M=l`, `S_I2/I=i`, `q_n=n`, `S_TRI=e`, and nulls `N_33`, `N_100`, `S_TTT`.
-- [ ] print: *Lettere di Lorenzo* IX cites doc. 8's dateline only; Pontieri prints only the glossed sister letters; archival inspection of remaining MAP XLIII folios could identify the 7 unvalued nomenclator signs.
+- [x] print: searched, no edition of doc. 8 found. *Lettere di Lorenzo* IX cites doc. 8's dateline only; Pontieri prints only the glossed sister letters; archival inspection of remaining MAP XLIII folios could identify the 7 unvalued nomenclator signs.
 - [x] key-rebuild: unified all 40 valued signs and 3 nulls in `key_full.tsv` with 0 context-inferred entries and 0 mechanical replay mismatches across all 79 cipher lines.
 - [x] retry: re-verified all 13 originally filed lines at zoomed strip resolution (79.9% → 96.0% strict) and completed transcription, mechanical decode, diplomatic reading, and English translation across all four pages (`pos_030`–`pos_033`).
 

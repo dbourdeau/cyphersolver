@@ -33,6 +33,10 @@ The six values taken from the words of this telegram (89 l, 37 i, 30 d, 65 u, 69
 - The scans are linked, not copied. No person has checked the images or the texts.
 - Not searched: the printed Archivo del General Porfirio Díaz, DECODE.
 
+## Transcription doubts
+
+- none: the contributor marked no sign as doubtful, and the review found no difference from the scan on p. 152. 84 (twice) and 86 are plain on the sheet and are slips.
+
 ## Remaining gaps
 
 - *Colima* (84 for o), *situacion* (84 for s, 48 turned round), *violenta* (86 for n) - blocker: needs-physical-access. Slips in the numbers; only the sender's draft could show more.

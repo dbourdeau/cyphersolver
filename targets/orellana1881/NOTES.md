@@ -40,6 +40,10 @@ All 18 new numbers keep the units figure of their letter. So 29 is *i*, and the 
 - The scans are linked, not copied. No person has checked the images or the texts.
 - Not searched: the printed literature, DECODE.
 
+## Transcription doubts
+
+- none: the contributor marked no sign as doubtful, and the review found no difference from the scans on pp. 170 and 174. The slips in the three words are plain on the sheet.
+
 ## Remaining gaps
 
 - *Ynclan* (27, c, for a), *corren* (one r missing), *caballerias* (69, i, for the last s) - blocker: needs-physical-access. Slips in the numbers, plain on the sheet. The telegram which the letter repeats was not found in the file.
