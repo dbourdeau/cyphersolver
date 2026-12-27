@@ -310,9 +310,9 @@
    "key recovered",
    "key extended or corrected"
   ],
-  "fraction_read": 0.94,
+  "fraction_read": 0.943,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Cipher words only across all three dispatches in K1710: 277/303 (91.4%, 26 holes) in Charles XII 26 Apr 1710 (fols. 83–85, Brice Dudout), plus 41/44 (93.2%, 3 holes) in Gyllenstierna -> Müllern 6 Nov 1710 (fols. 100–101) and 693/729 (95.1%, 36 holes) in Gyllenstierna -> Charles XII 6 Nov 1710 (fols. 76–80, tabulated in word_ledger_gyllenstierna_1710.tsv and verified by verify_gyllenstierna_1710.py); combined 1,011/1,076 (94.0%).",
+  "fraction_read_source": "Cipher words only across all three dispatches in K1710: 281/303 (92.7%, 22 holes; recount of 27 Dec 2026, 277 before) in Charles XII 26 Apr 1710 (fols. 83–85, Brice Dudout), plus 41/44 (93.2%, 3 holes) in Gyllenstierna -> Müllern 6 Nov 1710 (fols. 100–101) and 693/729 (95.1%, 36 holes) in Gyllenstierna -> Charles XII 6 Nov 1710 (fols. 76–80, tabulated in word_ledger_gyllenstierna_1710.tsv and verified by verify_gyllenstierna_1710.py); combined 1,015/1,076 (94.3%).",
   "first_break": true,
   "verification": [
    "matched control",
@@ -392,7 +392,7 @@
     "detail": "no table of this cipher survives in the file; 212 is the first ending of the table and the clear text before it is poorly read"
    },
    {
-    "item": "the probable values set from the table's alphabetical order and the sense (andra, allt, wilkor, Dansk, det, ge(r)na, sig, fort, emot, gärna, slut, ak, c, r, a, s) and five clerk's slips read from the sense",
+    "item": "the probable values set from the table's alphabetical order and the sense (ge(r)na, sig, fort, slut, ak, c, r, a, s), eight words with a letter the groups do not give (NOTES, 27 Dec 2026) and five clerk's slips read from the sense",
     "blocker": "no-key-material",
     "detail": "no table of this cipher survives; the Rådet's clear copy, probably in the Riksarkivet, was not consulted and its registers are not searchable online (notes of 27 Oct 2026)"
    },
@@ -429,8 +429,8 @@
      "date": "2026-10-27",
      "note": "Read both copies' group-by-group decryption against reading.md and translation.md: the number runs build Swedish sentences that join the clear text throughout. Weak passages: the Rådet copy's 'bo‹s-tag-are-i-212›t' (the one unread group, the clear before it poorly made out) and '‹slores› på ‹…› heelt års tid'; the (…) holes are in the fast clear hand, not in the cipher."
     },
-    "read_share": 0.914,
-    "note": "16 Dec 2026: 277 of 303 (91.4%), 26 holes, after 'allt' at L36 was marked as a hole (issue #2510). 16 Nov 2026, cipher words only: 278 of 303 cipher words read (91.7%), 25 holes (probable {x} values, clerk's slips read from the sense, the unread group 212, 'slores'); the bracketed words (clear in the copy) are neither read nor unread. Before: 639 of 640 cipher groups, counted in groups (0.998). v10_relabel.py cannot reproduce this: square brackets mark the clear words here, which is not a declarable markup, so it measures the whole reading (0.823, 'not split'). Whole letter, clear included, not the measure: the same tool, 0.823."
+    "read_share": 0.927,
+    "note": "27 Dec 2026: 281 of 303 (92.7%), 22 holes: 12 probable words settled by the period decipherments of 1712-14, 8 words with supplied letters taken out. 16 Dec 2026: 277 of 303 (91.4%), 26 holes, after 'allt' at L36 was marked as a hole (issue #2510). 16 Nov 2026, cipher words only: 278 of 303 cipher words read (91.7%), 25 holes (probable {x} values, clerk's slips read from the sense, the unread group 212, 'slores'); the bracketed words (clear in the copy) are neither read nor unread. Before: 639 of 640 cipher groups, counted in groups (0.998). v10_relabel.py cannot reproduce this: square brackets mark the clear words here, which is not a declarable markup, so it measures the whole reading (0.823, 'not split'). Whole letter, clear included, not the measure: the same tool, 0.823."
    },
    {
     "doc": "stade-rep5a-670-f100-101",
