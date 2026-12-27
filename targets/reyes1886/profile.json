@@ -215,6 +215,15 @@
    "result": "worked"
   },
   {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "PR #4475 (Brice Dudout, with Claude agents): seven telegrams of 27 Nov - 3 Dec 1885 with contemporary translations (DLI.3.405, 417, 432, 458, 461, 464, 472). The frozen key agrees on 918 of 943 sure occurrences (200 permuted keys 0.450 at best); 14 groups outside the key are confirmed, among them 20 = p and 40 = g. 12 is in conflict (ch 2, e 1), 53 = v is seen once, 82 is not met. The strict count of the letter goes from 7 to 9 of 12 words (viage, capital).",
+   "result": "worked"
+  },
+  {
    "date": "2026-12-14",
    "kind": "verification",
    "technique": [
@@ -263,9 +272,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.583,
+  "fraction_read": 0.75,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Strict count by the README read bar, since 14 Nov 2026: 7 of the 12 cipher words count as read. Five (su, miedo, conducta, dejar, eso) are read from the signs with the frozen key; two more (pendiente, señor) have one group each outside the frozen key, 23 = n and 65 = ñ, and both values are attested by the contemporary translation on DLI.4.631.1 (23 also on DLI.3.416.1). The other 5 (provechoso, viaje, capital, ranchero, dicho) rest on letters given by the context alone (groups 12, 20, 40, 53, 82) and count as not read: 7/12 = 0.583. It was 5/12 = 0.417 at the integration of 12 Nov 2026, which counted with the frozen key only. All 12 words are identified and none is a hole. The contributor's earlier field gave 1.0 (all runs given a value).",
+  "fraction_read_source": "Strict count by the README read bar, since 27 Dec 2026: 9 of the 12 cipher words count as read, 9/12 = 0.75. Two (viage, capital) were added by the pairs of 1885 in siblings_1885/ (PR #4475): 40 = g three times and 20 = p twice in contemporary translations; not read are provechoso (53, 82), ranchero (12) and dicho (82). Before, since 14 Nov 2026: 7 of the 12 cipher words count as read. Five (su, miedo, conducta, dejar, eso) are read from the signs with the frozen key; two more (pendiente, señor) have one group each outside the frozen key, 23 = n and 65 = ñ, and both values are attested by the contemporary translation on DLI.4.631.1 (23 also on DLI.3.416.1). The other 5 (provechoso, viaje, capital, ranchero, dicho) rest on letters given by the context alone (groups 12, 20, 40, 53, 82) and count as not read: 7/12 = 0.583. It was 5/12 = 0.417 at the integration of 12 Nov 2026, which counted with the frozen key only. All 12 words are identified and none is a hole. The contributor's earlier field gave 1.0 (all runs given a value).",
   "verification": [
    "contemporary decipherment",
    "matched control",
@@ -320,8 +329,8 @@
     "language": "es",
     "state": "not prose",
     "summary": "Garza Galán, since his arrival, is moving towards a reconciliation with General Cervantes, which shows Reyes how useful his journey to the capital was; but since Reyes fears a 'ranchero' more than a politician, he will keep watch on that gentleman's conduct, without ceasing to draw their relations closer.",
-    "note": "Not prose: 10 short cipher runs (one or two words each, 12 words) set into a letter written in clear Spanish; given with our decode with key_frozen.tsv and an English gloss. The runs form no sentence of their own; the sentence is carried by the clear text around them. Words: 5 verbatim from the signs (su, miedo, conducta, dejar, eso), 7 with letters filled from context on groups not in the frozen key (eight groups, two of them in provechoso: provechoso, viaje, capital, ranchero, pendiente, dicho, señor; 82 = ch holds at both of its places), ranchero also with the writer's dropped a restored. No holes. The cipher words carry Reyes's distrust of Garza Galán; the clear text carries the reconciliation news. Independent blind review (12 Nov 2026): 50 of 68 groups checked against the image, all agree; check_marks and the held-out test reproduced; set to not prose (grade B) on the ralamb1657 rule for short runs inside clear letters. Since 14 Nov 2026 pendiente and señor count as read (23 = n and 65 = ñ attested on DLI.4.631.1): 7 of 12 words.",
-    "read_share": 0.583
+    "note": "Not prose: 10 short cipher runs (one or two words each, 12 words) set into a letter written in clear Spanish; given with our decode with key_frozen.tsv and an English gloss. The runs form no sentence of their own; the sentence is carried by the clear text around them. Words: 5 verbatim from the signs (su, miedo, conducta, dejar, eso), 7 with letters filled from context on groups not in the frozen key (eight groups, two of them in provechoso: provechoso, viaje, capital, ranchero, pendiente, dicho, señor; 82 = ch holds at both of its places), ranchero also with the writer's dropped a restored. No holes. The cipher words carry Reyes's distrust of Garza Galán; the clear text carries the reconciliation news. Independent blind review (12 Nov 2026): 50 of 68 groups checked against the image, all agree; check_marks and the held-out test reproduced; set to not prose (grade B) on the ralamb1657 rule for short runs inside clear letters. Since 14 Nov 2026 pendiente and señor count as read (23 = n and 65 = ñ attested on DLI.4.631.1): 7 of 12 words. Since 27 Dec 2026 also viage and capital (40 = g, 20 = p attested in siblings_1885/): 9 of 12.",
+    "read_share": 0.75
    },
    {
     "doc": "dli_3_524_1",
@@ -339,9 +348,9 @@
   ],
   "gaps": [
    {
-    "item": "Groups 12, 20, 40, 53, 82",
+    "item": "Groups 12, 53, 82",
     "blocker": "open-codes",
-    "detail": "Values from context only (ch, p, j, v, ch). Two of the seven first listed are now attested by the translated telegram DLI.4.631.1 in the same key, one occurrence each: 23 = n and 65 = ñ (23 = n a second time on DLI.3.416.1, integration check 12 Nov 2026). Neither letter has any of the five groups left."
+    "detail": "12 = ch twice and e once, 53 = v once on the pairs of 1885, 82 = ch from context only (siblings_1885/). 20 = p and 40 = g are attested there since 27 Dec 2026. Two of the seven first listed are now attested by the translated telegram DLI.4.631.1 in the same key, one occurrence each: 23 = n and 65 = ñ (23 = n a second time on DLI.3.416.1, integration check 12 Nov 2026). Neither letter has any of the five groups left."
    },
    {
     "item": "r{+a}nchero",
