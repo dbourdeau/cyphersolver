@@ -10493,7 +10493,8 @@
    "by": "Claude (AI model) for Daniel Bourdeau",
    "year": null,
    "note": "29 signs with a letter, 49 of the 101 signs on the page being abjad digits; one joined sign open. targets/arabe2828signs/key.tsv."
-  }
+  },
+  {"id": "k-moermann-code", "label": "Code of the Bavarian legation in Vienna, 1719-1726 (M\u00f6rmann), 399 numbers as used on Wien 159", "kind": "rebuilt here", "by": "Claude agents run by Brice Dudout", "year": 1726, "note": "Numbers for letters, syllables, words and names, in alphabetical groups; first taken from the glossed letter of 1723 (mirandola1723) and extended volume by volume. targets/moermann1726c/key.tsv."}
  ],
  "links": [
   {"key": "k-madrid1628", "target": "madrid1628", "how": "rebuilt from", "note": "From f. 695r and the decipherment of the time on f. 696r."},
@@ -17818,7 +17819,8 @@
    "target": "arabe2828signs",
    "how": "rebuilt from",
    "note": "rebuilt from the clear recipe text around the signs, starting with sulphur on ff. 139r and 141r"
-  }
+  },
+  {"key": "k-moermann-code", "target": "moermann1726c", "how": "adapted", "note": "384 values from torring1726 and moermann1726, 15 added from the context"}
  ],
  "sources": [
   {
@@ -17857,6 +17859,7 @@
   {"source": "s-lasry", "key": "k-lasry-code97-1219-jul1918"},
   {"source": "s-lasry", "key": "k-lasry-code4401-1918"},
   {"source": "s-lasry", "key": "k-lasry-code12900-1918"},
+  {"source": "s-cyphersolver", "key": "k-moermann-code"},
   {"source": "s-cyphersolver", "key": "k-laredo1926"},
   {"source": "s-cyphersolver", "key": "k-coislin126"},
   {"source": "s-cyphersolver", "key": "k-supplgrec223"},

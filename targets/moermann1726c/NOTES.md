@@ -1,6 +1,6 @@
 # Vienna, 24 April 1726 (BayHStA, Gesandtschaft Wien 159): a long Bavarian draft on the alliance of Hanover, read in part with the key of `torring1726` and `moermann1726`
 
-Status: in progress; read in part. The volume has now been searched for pages with words written above the numbers (26 December 2026): five images have them, and the frozen key agrees with **206 of 217** of those words and syllables (0.949; best of 200 shuffled keys 0.087). Since then (27 December) Wien 156, 158 and 160 have been looked at in full as well, mostly on small images: none in 158, three images in 160, 92 in 156, of which 70 are not copied yet. Wien 138, 147, 149, 151, 152, 153, 154 and 161 have only been seen in part. A key frozen before any image of this volume was opened scores -2.598 on 1,619 pairs of neighbouring numbers (best of 200 shuffled keys -3.457). The next pages, images 091-114, were added later with their own frozen key and test: -2.494 on 1,130 pairs (best of 200 shuffled keys -3.317). Images 116-167 carry the report to its end and add two postscripts: -2.462 on 129 pairs (-3.183) and -2.275 on 101 pairs (-3.216). A third postscript, of 26 April (images 168-174), has only 17 pairs, too few to test. Sheets 2 to 55 and the three postscripts give 2,414 cipher words: 2,216 sure (0.917), 145 probable, 43 supplied, 10 open.
+Status: in progress; read in part. The volume has now been searched for pages with words written above the numbers (26 December 2026): five images have them, and the frozen key agrees with **206 of 217** of those words and syllables (0.949; best of 200 shuffled keys 0.087). Since then (27 December) Wien 156, 158 and 160 have been looked at in full as well, mostly on small images: none in 158, three images in 160, 92 in 156, of which 70 are not copied yet. Wien 138, 147, 149, 151, 152, 153, 154 and 161 have only been seen in part. A key frozen before any image of this volume was opened scores -2.598 on 1,619 pairs of neighbouring numbers (best of 200 shuffled keys -3.457). The next pages, images 091-114, were added later with their own frozen key and test: -2.494 on 1,130 pairs (best of 200 shuffled keys -3.317). Images 116-167 carry the report to its end and add two postscripts: -2.462 on 129 pairs (-3.183) and -2.275 on 101 pairs (-3.216). A third postscript, of 26 April (images 168-174), has only 17 pairs, too few to test. Sheets 2 to 55 and the three postscripts give 2,414 cipher words: 2,216 sure (0.917), 145 probable, 43 supplied, 10 open. Counted again on 27 December 2026 with 72 in grade D and 558 out of it (see *Recount of the whole code*): 2,212 sure (0.916), 149 probable.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images. This folder follows `moermann1726b` (PR #4009, images 019-054 of the same volume), which holds sheet 1 of this draft. The key comes from `torring1726` (PR #3991) and `moermann1726` (PR #3996), and through them from `moermann1725b` (#3970), `moermann1725` (#3965), `moermann1720b` (#3960) and `mirandola1723` (#3366).
 
@@ -204,6 +204,27 @@ In `reading/`, words in bold are in cipher. Every probable, supplied or open wor
 The postscript of 25 April is a piece of its own and is marked *read*. The report as a whole stays *read in part*, though images 116-134 alone pass 0.95.
 
 "Sure" means that every number of the word has a value published or written above it at the time, in a volume of the same code. It does not mean that a person has checked it. The clear words are less certain than the numbers. The English translation summarises some long passages without cipher and says where.
+
+## Recount of the whole code (27 December 2026)
+
+The folders from `mirandola1723` to `moermann1726e` and `torring1726` use one key. They have one page (`docs/moermann1726c.html`) and one record in `results.json`, and one count, kept here: `verification/whole-code/`.
+
+`recount.py` counts every reading by one rule and first gives back the published numbers. It then applies the two decisions of `moermann1726d` (PR #4433): 72 *s* in grade D, 558 *frau* out of it. `places.tsv` names each of the 15 words that this touches; the program checks that none is missing. Result in `RECOUNT.txt`:
+
+| Folder | Cipher words | Sure before | Sure after |
+|---|---|---|---|
+| `moermann1724_149` | 186 | 154 | 153 (0.822) |
+| `moermann1725` | 452 | 372 | 373 (0.825) |
+| `moermann1726b` | 645 | 568 | 566 (0.877) |
+| `moermann1726c` | 2,414 | 2,216 | 2,212 (0.916) |
+| the seven others | 5,370 | 4,880 | 4,880 |
+| together | 9,067 | 8,190 | 8,184 (0.902) |
+
+**Not changed:** the grades in the `key.tsv` files, the marks in the readings, the counts in the profiles, and the `reading_review` fields. They still show the state before the recount.
+
+**670 *JKM*.** In the copies of Wien 160 a word stands above it at six places: *J:K:M* once, *IhrK:M* four times, *IhrKhM?* once. `RULE-670.md` accepts these spellings. It was hashed (`SHA256SUMS`) before any copy of the 70 open images of Wien 156 existed. On the six known places `compare670.py` gives six for, none against (`KNOWN-670.txt`), but the rule was written with them in view, so this is no test. The grade stays C.
+
+**Number of images.** Wien 156 has 254 images: that is the number of pages in the METS file of the archive (https://www.gda.bayern.de/mets/d28854b8-c6f4-4ff1-a4d2-ff3156bd32f8). Wien 158 has 205, counted in the same way (https://www.gda.bayern.de/mets/96dc0ea3-bec4-42ef-b0e8-3f0caa9e3318). Both files were read on 27 December 2026.
 
 ## Prior work
 
