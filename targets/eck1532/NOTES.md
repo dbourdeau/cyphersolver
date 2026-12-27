@@ -1,6 +1,6 @@
 # eck1532: Leonhard von Eck to Philip of Hesse, Augsburg, 8 December 1532 (catalogue 563)
 
-Status: read in part, open avenues (275 of 290 words sure by a rule fixed beforehand, 94.8 %; the replay gives 278, 95.9 %: see Second copy; 12 marked words, none unread). 48 cipher lines on f.140r-140v, 1,239 signs; homophonic key with nomenclator from the 1532 key sheet in the same file. Letters 1,230 of 1,239 units exact (99.3 %).
+Status: read in part, open avenues (two counts, see Second copy: 275 of 290 words by the rule fixed beforehand, 94.8 %; 278 of 290, 95.9 %, with a human reader's later look at three signs, which is also what the replay gives; 12 marked words, none unread). 48 cipher lines on f.140r-140v, 1,239 signs; homophonic key with nomenclator from the 1532 key sheet in the same file. Letters 1,230 of 1,239 units exact (99.3 %).
 
 ## What it is
 
@@ -73,10 +73,10 @@ After the merge the two open lines and the marked words were read again on enlar
 
 Brice Dudout, with Claude agents. The key, the reading and the earlier transcription are the work of William L. L. Williams V.
 
-**Result by the rule fixed beforehand: 275 of 290 words sure (94.8 %), under the 95 % bar.** After the measurement one error in our own list of shapes was found; without it the count is 278 of 290 (95.9 %), which is what the replay prints. We do not claim the bar: `fraction_read` holds the lower figure.
+**Two counts. By the rule fixed beforehand: 275 of 290 words sure (94.8 %), under the 95 % bar. With a human reader's look at three signs, made after the measurement: 278 of 290 (95.9 %),** which is what the replay prints. The second count departs from the rule, which allowed no second round; it does not replace the first. `fraction_read` holds 0.959 and its source line gives both.
 
 - Material: colour scans, 300 dpi, of ff. 140r and 140v, received from the archive and not reproduced here. The earlier copies were made from the black and white film.
-- Method: the rules were written and hashed first (SHA-256 89bb98c77973b6ef9bce29837757eabb805d5c86537273816fa2df1e105be170). Two AI agents, separately, copied 22 lines by shape (the 14 lines with holes and 8 without) under neutral codes. They had no key, no text, no language, and were not told which signs were in doubt. Both are models of one family and can share an error; no person has checked the signs.
+- Method: the rules were written and hashed first (SHA-256 89bb98c77973b6ef9bce29837757eabb805d5c86537273816fa2df1e105be170). Two AI agents, separately, copied 22 lines by shape (the 14 lines with holes and 8 without) under neutral codes. They had no key, no text, no language, and were not told which signs were in doubt. Both are models of one family and can share an error; a person has looked at three of the signs only (below).
 - Not blind: the agent who prepared the strips and wrote the rules knew the text and had seen both pages reduced.
 - Controls: each copy gives the published sign at 211 of 218 places of the 8 lines without holes (96.8 %; the rule asked for 90 %).
 - Closed, both copies agreeing without a doubt mark: f140r.L08 U1 (*Mantua*), f140r.L14 S3 (*uormals*), f140r.L19 LL (*Sollen*), f140v.L18 I2 (*pite*, for the copy's *pitt*).
@@ -84,6 +84,8 @@ Brice Dudout, with Claude agents. The key, the reading and the earlier transcrip
 - Not closed: f140v.L14 *alle[s]*, both copies have the sign for s but one marks it doubtful. f140v.L07 *[in]*, both describe a long slanted stroke and a small n; it looks like the word *In* in ordinary writing, but neither copy calls it so.
 - The slips of the writer stay holes: both copies confirm the signs of *anhe[n]gig*, *erpiete[n]*, *[p]otschaft*, *[u]erloren*, *so[ll]e*, *N[u]n*, *mein[u]ng*, *furs[t]en*, *hochs[t]en*.
 - **Against us.** In three *e.f.g.* (f140r.L20, f140r.L28, f140v.L05) both copies gave the code of the *Franckreich* sign for the g. By the rule these three words are holes, hence 275. The cause is our list, which described *Franckreich* as "# with very long level bars, standing alone", after key.tsv. The key sheet (scans 0008 and 0010) has two uprights with **one** bar for *Franckreich* and two uprights with **two** bars for g. At the real *Franckreich* of f140r.L20 both copies describe "two short uprights crossed by one long level bar". So g stands in the transcription and the description in key.tsv is corrected. This was seen after the measurement.
+- **A human reader's look at the three signs, after the measurement (27 December 2026).** f140r.L20 sign 3, f140r.L28 sign 25 and f140v.L05 sign 20 were shown on the colour scan, among three control signs, with one example each of g (G1), *Franckreich* and h (H1) from the key sheet, and "none"; one pass, order shuffled, no values or words named. The rule for the answers was written and hashed before them (SHA-256 22c2b90c4035dd4d8c9a18b44107bd0b54f5cddb9e3a608906b1178cdb44b34d). The reader chose G1 at all three places, got the three controls right, and says the expected reading was not seen before answering. So the published G1 of William L. L. Williams V is kept. **This departs from our rule**, by which two agreeing copies change the sign.
+- Limits of that look: one person, on our side, not an outside check; the three places were chosen because the change broke a word we expected; the choice was between three shapes. The other signs of the second copy were not shown.
 - The i of f140r.L16 and f140r.L24 is drawn as a small box with a tail; it is on the key sheet under i (scans 0008, 0009).
 - At the end of f140v.L05 the last two signs of *zugegen* (E2 N1) are not visible on the colour scan, where the line runs into the binding; they rest on the earlier transcription.
 
@@ -107,7 +109,7 @@ Brice Dudout, with Claude agents. The key, the reading and the earlier transcrip
 
 ## Remaining gaps
 
-- 12 marked words, mostly one letter each (anhe[n]gig, erpiete[n], [p]otschaft, so[ll]e, [u]erloren, N[u]n, furs[t]en, [in], [c]ommissari, alle[s], mein[u]ng, hochs[t]en), and three e.f.g. counted as holes by the rule of the second copy - blocker: workable; most are letters the clerk left out or wrote with another sign, confirmed in four image rounds and by two copies of the colour scans.
+- 12 marked words, mostly one letter each (anhe[n]gig, erpiete[n], [p]otschaft, so[ll]e, [u]erloren, N[u]n, furs[t]en, [in], [c]ommissari, alle[s], mein[u]ng, hochs[t]en); by the strict rule of the second copy three e.f.g. are holes as well (15) - blocker: workable; most are letters the clerk left out or wrote with another sign, confirmed in four image rounds and by two copies of the colour scans.
 - clear_copy.txt is a first pass by one reader with holes - blocker: workable; a palaeographer's reading of f.142r-142v.
 
 ## Escalation
@@ -121,7 +123,7 @@ Brice Dudout, with Claude agents. The key, the reading and the earlier transcrip
 
 ## Open avenues
 
-275 of 290 words by the rule fixed beforehand (94.8 %), 278 by the replay (95.9 %). The 12 marked words are single letters or short pieces; most are the clerk's own slips, which no better reading of the ink can remove. What could still move: a person's look at the colour scan for the three e.f.g., f140v.L14 (the last sign of alles) and f140v.L07 (whether In is ordinary writing); and Wille 1882, which may quote the letter.
+275 of 290 words by the rule fixed beforehand (94.8 %), 278 with the human reader's later look at the three g signs (95.9 %; the replay gives the same). The 12 marked words are single letters or short pieces; most are the clerk's own slips, which no better reading of the ink can remove. What could still move: a person's look at the colour scan for f140v.L14 (the last sign of alles) and f140v.L07 (whether In is ordinary writing); and Wille 1882, which may quote the letter.
 
 ## Cross-check by Brice Dudout (PR #2804, 21 Dec 2026)
 
@@ -136,7 +138,7 @@ Brice Dudout read the key sheet of 11 February 1532 independently and compared i
 
 ## Credits
 
-- Brice Dudout (bdudout): independent reading of the key sheet and cross-check of key.tsv (PR #2804 review, 21 Dec 2026); second copy of 22 lines from colour scans, with Claude agents (27 Dec 2026).
+- Brice Dudout (bdudout): independent reading of the key sheet and cross-check of key.tsv (PR #2804 review, 21 Dec 2026); second copy of 22 lines from colour scans, with Claude agents, and a human reader's look at three signs (27 Dec 2026).
 
 William L. L. Williams V directed the work and answered the image questions. Google Gemini (AI Relay) made a blind transcription and searched the neighbouring files. Anthropic Claude made the first transcription, the clear-copy reading, the key table, the tie-breaker and blind passes, the reading, translation, control and this folder. Prior work: research/leads.json lead 1624 (the Eck "chiffrierter Briefwechsel", HStAM 3 Nr. 2550 and 2547) and the catalogue entry 563.
 

@@ -170,6 +170,12 @@
    ],
    "what": "Second copy (Brice Dudout, with Claude agents): two blind AI copies of 22 lines from colour scans, rules hashed first. Four holes closed (Mantua, uormals, sollen, pite), seven signs corrected (one of them added), 12 words still marked. By the rule three e.f.g. become holes: 275 of 290 (94.8 %). The cause was an error in the list of shapes, found after the measurement; without it 278 of 290.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "After that measurement, a human reader looked at the g of the three e.f.g. on the colour scan (f140r.L20, f140r.L28, f140v.L05), among three controls, with examples of g, Franckreich and h: G1 at all three, controls 3 of 3. The published G1 is kept. This departs from the rule fixed beforehand (275 of 290, 94.8 %); with it 278 of 290 (95.9 %).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -209,7 +215,7 @@
    {
     "who": "dudout",
     "role": "verification",
-    "note": "second copy of 22 lines from colour scans, with Claude agents; four holes closed",
+    "note": "second copy of 22 lines from colour scans, with Claude agents, four holes closed; a human reader's look at three signs",
     "date": "2026-12-27",
     "source": "pull request (this folder)"
    }
@@ -219,15 +225,15 @@
    "key recovered"
   ],
   "key_file": "key.tsv",
-  "fraction_read": 0.948,
+  "fraction_read": 0.959,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "275 of 290 words by the rule fixed before the second copy of 27 Dec 2026 (NOTES.md): docs/_replay.py gives 278 exact and 12 marked; three e.f.g. are counted as holes because both blind copies gave another code for the g.",
+  "fraction_read_source": "Two counts (NOTES.md, Second copy). 278 of 290 words (docs/_replay.py: 278 exact, 12 marked), with a human reader's look at the g of three e.f.g., made after the measurement. By the rule fixed before the second copy of 27 Dec 2026: 275 of 290 (0.948), because both blind copies gave another code for that g.",
   "gaps": [
    {
-    "item": "12 marked words, mostly one letter each, and three e.f.g. counted as holes (listed in NOTES.md, Remaining gaps)",
+    "item": "12 marked words, mostly one letter each (listed in NOTES.md, Remaining gaps); by the strict rule of the second copy three e.f.g. as well",
     "blocker": "workable",
-    "detail": "most are the clerk's slips, confirmed in four image rounds and by two copies of the colour scans; the e.f.g., f140v.L07 and L14 could move with a person's look at the colour scan."
+    "detail": "most are the clerk's slips, confirmed in four image rounds and by two copies of the colour scans; f140v.L07 and L14 could move with a person's look at the colour scan."
    },
    {
     "item": "clear_copy.txt is a first-pass reading by one reader with holes",
@@ -246,10 +252,10 @@
     "translation": "translation.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.948,
+    "read_share": 0.959,
     "summary": "Eck tells Philip of a Saxon-arranged meeting at Candlemas against Coburg and urges Hesse and Bavaria to confer first; Saxony has an embassy with the Emperor at Mantua, where Bavaria has been summoned to settle with Ferdinand and will not go; Poland mediates between Ferdinand and Hungary; a French embassy offered Bavaria the money and will bring it; the young prince of Württemberg has disappeared; the Palatinate's alliance with its neighbours, which Eck asks Philip to explain, with the princes in it, so he can advise Bavaria to join; the Emperor courts Bavaria and wants the Swabian League extended, which Bavaria refuses; Philip is to keep the letter secret.",
     "cipher_words": 290,
-    "holes": 15
+    "holes": 12
    }
   ],
   "human_check": {
