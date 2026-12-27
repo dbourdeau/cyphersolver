@@ -1,0 +1,14 @@
+# SWET 1921 Columnar Transposition Order 052 (width 24)
+# Indicators: early 83132 30104 -> a = 052, c = 634; late 72614 15642 -> e = 634, b = 052
+# Length: c = e = 634 digits (317 dinomes; 1 trailing fill 0 in final group 25290)
+# Bilingual mid-message switch at pair 246 (0-based index 245):
+#   - pairs 1..245 (490 digits): SWET-RU via targets/swet1921/key.tsv
+#   - pairs 246..317 (144 digits, immediately following "понемецки"): SWET-Latin via targets/swet1921_latin/key.tsv (and extended_key.tsv)
+# Format: columns in read-out order (0-based), i.e., ciphertext block b fills column order[b].
+# Unpublished permutation: absent from targets/swet1921/pool.tsv, targets/swet1921/catalogue.tsv,
+# targets/swet1921_latin/orders.tsv, and all merged targets/swet* permutations as of 27 Dec 2026.
+
+order_id: 052
+width: 24
+0-based: 1 9 15 19 22 21 3 0 13 16 4 10 20 5 11 14 23 17 6 2 18 12 7 8
+1-based: 2 10 16 20 23 22 4 1 14 17 5 11 21 6 12 15 24 18 7 3 19 13 8 9

@@ -1,0 +1,33 @@
+# Catalogue #6339 — Soviet Bilingual SWET Radiogram Nr. 659 (16 July 1921, Russian -> German)
+# Source: CAW-WBH (Warsaw), NDWP Division II, I.301.8.660 part 2, PDF p. 15 (sheet 154, L. 567)
+# Source PDF: https://web.archive.org/web/20200704063402id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_2.pdf#page=15
+# Companion wire sharing Order 052: Catalogue #9107 (CAW-WBH I.301.8.660/4 pp. 138-139, Funkspruch 398)
+# Visually verified directly on native JPEG scan (3042x1600) and zoomed crops (27 December 2026) with zero sense edits.
+# Notes:
+# - Typed Polish Cipher Bureau intercept; all five 25-group counters (00025, 00050, 00075, 00100, 00125) are preserved.
+# - A single cancelled character (0 overstruck with X) at the right end of L02 after 51123 is not a group and is omitted.
+# - L01 g3 reads 52353 clearly on the sheet (catalogue note gives 52363); L02 g3 reads 21226 clearly (fourth digit slightly raised).
+# - L04 g1 (00374) and L10 g4 (30025) are ordinary payload groups, not 25-group counters.
+# - Three genuinely overstruck/abraded digits are kept strictly as '?': L07 g7 (?7363, 7/8 overstrike),
+#   L07 g11 (89?13, 3/8 overstrike), and L08 g2 (67?51, abraded/faint 3 or 5).
+
+Header (p. 15, sheet 154, L.567):
+  -----5-----
+  Msp de Poz dnia 19/7 godzina 0905    154    L.567
+  nr 201 Berlin 148 18 5 s= Tschitszherin moskau funkspruch mummer 659 16 juli 1921 (swet)
+
+Closing (p. 15):
+  Kopp
+
+Verbatim Scan-Direct Ciphertext (CAW-WBH I.301.8.660/2 p. 15):
+L01: 42168 20857 52353 58114 23357 78228 32389 91082 08183 77066 35415 32265
+L02: 38044 93974 21226 13921 41837 71329 29342 54383 29335 21482 21790 93197 51123
+L03: 00025 40656 97014 07108 42220 59738 15608 11133 33443 68928 86819 63604 85107
+L04: 00374 42657 59877 99145 12050 11890 91235 35052 86465 34088 13113 39139 28062
+L05: 00050 61640 71028 53552 72531 08914 25646 52122 92009 53913 91541 65119 21900
+L06: 32809 07902 80918 66352 74413 22056 17134 03219 73134 68632 46448 01133 51150
+L07: 00075 19503 39862 15616 47107 80160 ?7363 46798 31718 33060 89?13 93592 81574
+L08: 55169 67?51 31675 13763 77149 52692 64647 53906 69145 12018 48880 29837 61111
+L09: 00100 14513 39112 70963 70141 38273 09985 04218 43991 79922 90036 10312 15100
+L10: 52234 27759 08929 30025 50901 08109 05080 34315 79202 12982 30006 19153 27353
+L11: 00125 03145 73811 01143 00822 72614 15642 25290.-

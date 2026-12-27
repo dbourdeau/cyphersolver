@@ -1,0 +1,160 @@
+{
+  "catalogue_id": 6339,
+  "target": "swet1921no659",
+  "order": "052",
+  "unpublished_order": true,
+  "width": 24,
+  "digits": 634,
+  "pairs": 317,
+  "bilingual_switch": {
+    "ru_pairs_1based": "1..245",
+    "de_pairs_1based": "246..317",
+    "cue_pairs_1based": "241..245 (понемецки)",
+    "unmapped_ru_pairs": 3,
+    "unmapped_de_pairs_80": 1,
+    "unmapped_de_pairs_90": 1
+  },
+  "external_models": {
+    "russian": "targets/swet1921/dvp.u32.gz + key.tsv + contacts.tsv",
+    "german": "lang/cache/de-modern.o4.ns.npy + targets/swet1921_latin/key.tsv (and extended_key.tsv)"
+  },
+  "key_b2c": [
+    1,
+    9,
+    15,
+    19,
+    22,
+    21,
+    3,
+    0,
+    13,
+    16,
+    4,
+    10,
+    20,
+    5,
+    11,
+    14,
+    23,
+    17,
+    6,
+    2,
+    18,
+    12,
+    7,
+    8
+  ],
+  "controls_basis": "strictly unmodified scan-direct CAW-WBH I.301.8.660/2 p. 15 (3 overstruck/faint digits masked as '?')",
+  "full_wire_ru_dvp": {
+    "pairs": "1..317",
+    "score": 0.468334,
+    "improving_2opt_swaps": "0/276",
+    "random_key_5000": {
+      "n": 5000,
+      "mean": -1.850657,
+      "std": 0.111859,
+      "max": -1.3731,
+      "exceed": 0,
+      "z": 20.73
+    },
+    "shuffled_ct_5000": {
+      "n": 5000,
+      "mean": -1.837039,
+      "std": 0.110236,
+      "max": -1.414902,
+      "exceed": 0,
+      "z": 20.91
+    },
+    "sa_refit_20": {
+      "restarts_per_null": 48,
+      "steps_per_restart": 25000,
+      "n": 20,
+      "mean": -0.984089,
+      "std": 0.029604,
+      "max": -0.921891,
+      "exceed": 0,
+      "z": 49.06
+    }
+  },
+  "russian_body_dvp": {
+    "pairs": "1..245",
+    "score": 1.329563,
+    "improving_2opt_swaps": "0/276",
+    "random_key_5000": {
+      "n": 5000,
+      "mean": -1.831586,
+      "std": 0.125783,
+      "max": -1.400378,
+      "exceed": 0,
+      "z": 25.13
+    },
+    "shuffled_ct_5000": {
+      "n": 5000,
+      "mean": -1.837767,
+      "std": 0.124104,
+      "max": -1.406581,
+      "exceed": 0,
+      "z": 25.52
+    }
+  },
+  "german_tail_de4gram": {
+    "pairs": "246..317",
+    "score_80_cell": -2.540328,
+    "score_90_cell_extended": -2.540328,
+    "contrast_ru_dvp_score_on_tail": -2.403775,
+    "random_key_5000": {
+      "n": 5000,
+      "mean": -4.551519,
+      "std": 0.474,
+      "max": -3.011371,
+      "exceed": 0,
+      "z": 4.24
+    },
+    "shuffled_ct_5000": {
+      "n": 5000,
+      "mean": -4.714962,
+      "std": 0.464819,
+      "max": -3.050673,
+      "exceed": 0,
+      "z": 4.68
+    },
+    "key_redeal_5000": {
+      "n": 5000,
+      "mean": -5.471302,
+      "std": 0.455547,
+      "max": -3.730463,
+      "exceed": 0,
+      "z": 6.43
+    }
+  },
+  "blind_confirmation_9107": {
+    "catalogue_id": 9107,
+    "dispatch": "Funkspruch Nr. 398 (19 May 1921, Berlin -> Moscow, Lutovinov/Stomonyakov)",
+    "source": "CAW-WBH I.301.8.660/4 pp. 138-139 (oranchak 9107.txt)",
+    "digits": 644,
+    "pairs": 322,
+    "unmapped_pairs": 1,
+    "score": 0.848012,
+    "improving_2opt_swaps": "0/276",
+    "random_key_5000": {
+      "n": 5000,
+      "mean": -1.863843,
+      "std": 0.110904,
+      "max": -1.492397,
+      "exceed": 0,
+      "z": 24.45
+    },
+    "shuffled_ct_5000": {
+      "n": 5000,
+      "mean": -1.862707,
+      "std": 0.109169,
+      "max": -1.418618,
+      "exceed": 0,
+      "z": 24.83
+    }
+  },
+  "plaintext_6339_ru": "чичеринулитвинову.самымрешительнымобразомпротестуюпротивобращениипятницкогокомнепокоминтерновскимделам.коминте[0?]номкаквсероисекретарьмиссииничегообщагонеимею.ихпорученииисполнятьнебуду.пустьадресуюттомасу.а[?4]зацполякиневизируютбезпредварзапротиваршавырусскихпаспортовнепос[0?]ужебнымделам.етотормозитработу.необходимопринятьмерыснятиюсеваограничения.мировпонемецки",
+  "plaintext_6339_de": "anlosowski.internationalermetallar?iterkongresstaggtachtenaugustinluzernschweiz.delegationsenden.rusch.",
+  "plaintext_9107_ru": "внешторглаправлениелмпорта.несмотрянаповторныезапросыдосихпорнетнарядовнаавиацлонныезакупкидлявыполнениякоторыхмесчцтомуназасоприсламгваиту.онговоритчтоденьгиотпущеныразработанныеспецифлкацлиимеютсяздесь[?0]телеграфнопришмтенаряды.моторыдаимлеримаибахсамолетыфоккерюспродаюшсяпоетомупромедлениелишитнасвозможностиклапитьих.лулированлинаряднааерофотографическоеимуществоотдевятогодекабрядополнениелекоторомуполученоелгодняотправленоспошекзакомчетвертогомая.стомоняков",
+  "elapsed_seconds": 29.84
+}
