@@ -105,7 +105,7 @@
     "by": "llm from images",
     "source": "https://hdl.handle.net/20.500.11986/COLMEX/10043989",
     "image_quality": "fair",
-    "notes": "Typed two-figure numbers with clear words between 44 runs; one number lost under a punch hole; 28 doubtful figures. Blind second reading by an AI agent from renders of the PDF images (6,120 and 5,040 px wide), doubtful figures listed with every shape the image allows before decoding."
+    "notes": "Typed two-figure numbers with clear words between 44 runs; one number lost under a punch hole; 29 doubtful figures. Blind second reading by an AI agent from renders of the PDF images (6,120 and 5,040 px wide), doubtful figures listed with every shape the image allows before decoding."
    }
   }
  ],
@@ -160,7 +160,7 @@
   {
    "date": "2026-12-27",
    "kind": "access",
-   "what": "An AI agent opened El Colegio de México's public repository in Andrew Beling's own Chrome browser, with his permission: one page at a time, at least 8 seconds apart, no script, and downloaded the PDF of CFCE_0020_0858 with the site's Descargar button. This repository decided on 23 Dec 2026 that El Colegio stays closed to scripts and agents (research/hunt_2026-12-23/mexico/README.md); the maintainers may weigh that.",
+   "what": "An AI agent opened El Colegio de México's public repository in Andrew Beling's own Chrome browser, with his permission: one page at a time, at least 8 seconds apart, no script, and downloaded the PDF of CFCE_0020_0858 with the site's Descargar button. This repository decided on 23 Dec 2026 that Colmex stays closed to scripts and agents; Daniel Bourdeau changed that on 27 Dec 2026 (research/hunt_2026-12-23/mexico/README.md): \"submissions from contributors that use Colmex files are accepted, whatever tool was used to open the files.\"",
    "result": "worked"
   },
   {
@@ -227,6 +227,15 @@
     "statistical test"
    ],
    "what": "Held-out test (keyvote.py): a key voted without each message gives its letters as aligned: no. 997 25 of 27, no. 79 211 of 218, no. 1 539 of 552.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Stricter held-out test, proposed in Brice Dudout's review of the pull request (a model review run for him, which first gave these figures), reproduced by no1_only_key.py: the key implied by the solver's raw output on no. 1 alone (solver/no1_LAM1.out, majority letter per number, 69 numbers, no ties, no hand finishing), applied unaided to no. 79, gives 180 of 222 of its aligned letters (81.1%); the same key with its letters shuffled among its numbers, 2,000 times (seed 1), gives a mean of 15.5 and at most 52.",
    "result": "worked"
   },
   {
