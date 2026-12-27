@@ -20,16 +20,13 @@ A Vigenère square on the alphabet `GONZALESBCDFHIJKMPQRTUVWXY`: *Gonzales*, the
 The key word covers each group of five. The last group has six letters, and the sixth takes K again. The table is in [key.tsv](key.tsv).
 
 ## Sender
-The form is signed only SEGUIN. He may be the consul Guillermo S. Seguín; this is an inference. The source is C. A. Marcial Campos, *Líneas de acción política* (doctoral thesis, UABC, 2022), by PDF page.
+The form is signed only SEGUIN. He is Guillermo S. Seguín, consul general of Mexico in New York. The evidence is in Calles's own file, MX CM_CFCE_0020_6554 ([record](https://hdl.handle.net/20.500.11986/COLMEX/10048716)), by PDF page:
 
-For it:
-- Obregón wrote on 7 August 1921 to Guillermo Seguín, "cónsul en Laredo, Texas" (p. 268, note 528, citing AHGE 6-14-155), and the key words are those of the Laredo consulate.
-- The last word of that list is SEGUI, which looks like his name cut to five letters.
-- He belonged to the trusted staff of Ramón P. De Negri (p. 147), who had been consul general in New York (p. 152).
+- **17 February 1922 (p. 8):** a letter to Calles on the paper of the consulate general at 7 Dey Street, New York, stamped "Gmo. S. Seguin, Consul General de Mexico".
+- **27 February 1922 (p. 11):** Calles's answer, addressed to "Señor Guillermo S. Seguín, Cónsul General de México, New York". The telegram came five weeks later.
+- **28 September 1921 (pp. 6-7):** Seguín writes from New York about their ciphers. The Foreign Ministry had given Calles "la clave 'fabuliveros'" for writing to that office; Seguín asks whether he did not bring a copy of the one left with "Chole", which is "especial y desconocida", while the earlier one is less safe. Chole is the short form of Soledad. The key he left with her may be the *Gonzales* square, whose worked example enciphers *soledadgonzalez*; this is an inference.
 
-Against it, or open:
-- The list is for the *consul general* at Laredo. The thesis gives that post to Arturo de Saracho in 1921 (p. 170) and to Enrique D. Ruiz in June 1922 (p. 157, note 311).
-- It also has a Guillermo S. Seguín at San Francisco (pp. 163, 165). Nothing found places him in New York in April 1922.
+**Open:** why the key words are those of the list for the consul general at Laredo. Obregón wrote to Guillermo Seguín as "cónsul en Laredo, Texas" on 7 August 1921 (C. A. Marcial Campos, *Líneas de acción política*, doctoral thesis, UABC, 2022, PDF p. 268, note 528, citing AHGE 6-14-155), so he may have brought the list with him. Its last word is SEGUI, which looks like his name cut to five letters.
 
 ## Context
 The same thesis says that in 1921 and 1922 Félix Díaz and other exiles were in contact with United States officials and oil companies, hoping to remove the Sonoran government (PDF p. 42; also p. 208, which has Díaz based in New Orleans). The telegram is a government agent's view of that movement. `felicista1922` holds three letters of Díaz's supporters inside Mexico from February and March 1922.
@@ -67,14 +64,14 @@ All under the archive's subject "Cifras y claves", MX CM_CFCE_0020_1061 to 1067.
 
 A four-number setting gives the numbers of one letter on the four number rings of such a wheel, the kind of table in `carranza1915`.
 
-**Tried on two open telegrams, without a reading:** catalogue 11471 (Enríquez, 20 February 1924) and 11473 (Vázquez, 28 October 1924). The letter keys and key words of the seven files give no Spanish, and neither does the key of `galvan1923`. A solver that broke 6 of 8 planted messages of the same length found nothing. They are too short, and the handwriting of 11471 is too doubtful, to say more. None of the filed letter keys is the key of `pardio1924`, `hegewisch1924`, `manjarrez1924`, `gonzalez1924` or `delahuerta1924no477`.
+**Tried on two open telegrams, without a reading:** catalogue 11471 (Enríquez, 20 February 1924) and 11473 (Vázquez, 28 October 1924). The letter keys and key words of the seven files give no Spanish, and neither does the key of `galvan1923`. *Fabuliveros*, from Seguín's letter, was also tried on both, as an alphabet and as a key word: no reading. A solver that broke 6 of 8 planted messages of the same length found nothing. They are too short, and the handwriting of 11471 is too doubtful, to say more. None of the filed letter keys is the key of `pardio1924`, `hegewisch1924`, `manjarrez1924`, `gonzalez1924` or `delahuerta1924no477`.
 
 ## Remaining gaps
 - *pretendn* (*pretenden* or *pretende*) - blocker: needs-physical-access; a slip in the original: the letters are clear on the form. The groups of five run on without a gap, so the letter was probably left out in enciphering. Only the sender's draft would settle it
 - *obteter* (*obtener*) - blocker: needs-physical-access; a slip in the original: the form has a clear U (CRUIT) where *obtener* needs Z
 
 ## Escalation
-- [x] siblings - no other telegram in this square was found in the seven key files, 0020_1061 to 1067
+- [x] siblings - no other telegram in this square was found in the seven key files, 0020_1061 to 1067, or in Seguín's own file, 0020_6554 (17 pages, no cipher)
 - [x] clear-pages - no clear copy in the file
 - [x] known-keys - the filed square and key word
 - [x] print - no edition or decipherment found on 27 Dec 2026
