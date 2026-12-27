@@ -24,20 +24,20 @@
     "source": "No decipherment in the volume; a later reader's key is on a yellow slip at leaf 0008."
    },
    "length": {
-    "tokens": 17411,
-    "distinct": 57,
+    "tokens": 18120,
+    "distinct": 58,
     "unit": "mixed",
     "measured": true,
     "file": "transcription.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "https://archive.org/details/journalofmoctezu1844moct (jp2 masters of leaves 0008-0157, read at full resolution in bands; Anthropic Claude, 24-25 Dec 2026)",
+    "source": "https://archive.org/details/journalofmoctezu1844moct (jp2 masters of leaves 0008-0157, read at full resolution in bands; Anthropic Claude, 24-26 Dec 2026; three copies)",
     "corrections": 0,
     "image_quality": "good",
-    "notes": "280 coded passages in the daily journal of the voyage (Jul 1844 - Apr 1847): homesickness, dreams, faith, quarrels aboard. One reader; not blind. His 6 (l) is often written like 8; c and 0, g and 9 are close; each doubt is listed in NOTES.md."
+    "notes": "298 coded passages in the daily journal of the voyage (Jul 1844 - Apr 1847): homesickness, dreams, faith, quarrels aboard. One reader; not blind. His 6 (l) is often written like 8; c and 0, g and 9 are close; each doubt is listed in NOTES.md."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "b",
@@ -60,7 +60,7 @@
     "source": "No decipherment in the volume; a later reader's key is on a yellow slip at leaf 0008."
    },
    "length": {
-    "tokens": 846,
+    "tokens": 857,
     "distinct": 38,
     "unit": "mixed",
     "measured": true,
@@ -68,12 +68,12 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "https://archive.org/details/journalofmoctezu1844moct (jp2 masters of leaves 0008-0157, read at full resolution in bands; Anthropic Claude, 24-25 Dec 2026)",
+    "source": "https://archive.org/details/journalofmoctezu1844moct (jp2 masters of leaves 0008-0157, read at full resolution in bands; Anthropic Claude, 24-26 Dec 2026; three copies)",
     "corrections": 0,
     "image_quality": "good",
     "notes": "18 short coded passages from a second voyage in the same hand, Oct 1847 - Jan 1848: his new wife, her miniature, home. One reader; not blind. His 6 (l) is often written like 8; c and 0, g and 9 are close; each doubt is listed in NOTES.md."
    },
-   "read": "read in part"
+   "read": "read"
   }
  ],
  "system": {
@@ -82,7 +82,7 @@
   ],
   "summary": "Nine letters written as digits (a e i o u l m n r = 1-9); all other letters written as themselves; word division kept.",
   "symbol_kind": "digits and letters",
-  "distinct_symbols": 57,
+  "distinct_symbols": 58,
   "diacritics": {
    "used": false
   },
@@ -118,9 +118,10 @@
    "docs/_validate.py"
   ],
   "models": [
-   "claude-opus-5.5"
+   "claude-opus-5.5",
+   "claude-opus-5.6"
   ],
-  "sessions": 4,
+  "sessions": 5,
   "first_date": "2026-12-24",
   "last_date": "2026-12-26"
  },
@@ -150,23 +151,29 @@
     "key matching",
     "contextual inference"
    ],
-   "what": "Key applied word by word (replay.py): 4,394 cipher words, 4,218 exactly as the key gives them, 152 with a marked emendation, 22 left unread (marked [..]), none unmarked.",
+   "what": "Key applied word by word (replay.py). After the third copy: 4,604 cipher words, 4,537 exactly as the key gives them, 62 with a marked emendation, 5 left unread, none unmarked.",
    "result": "worked"
   },
   {
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "kind": "verification",
    "technique": [
     "statistical test",
     "language-model scoring"
    ],
-   "what": "docs/_validate.py: 18,257 units, en-modern: reading -2.181; random keys -7.428 (z 8.7); shuffled refit best -4.274 (z 75.9); annealer from random start -2.176. Verdict: pass.",
+   "what": "docs/_validate.py after the third copy: 18,977 units, en-modern: reading -2.093; random keys -7.385 (z 8.7); shuffled refit best -4.238 (z 83.6); annealer from random start -2.104. Verdict: pass.",
    "result": "worked"
   },
   {
    "date": "2026-12-26",
    "kind": "transcription",
    "what": "Second sign-by-sign pass of every coded leaf against the scans, after review (PR #4084): 43 changes, including the five the maintainers found; replay and _validate.py rerun.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Third copy of all 119 coded leaves from the page images, without the second copy or the reading in view, after the second review of PR #4084; compared with the second by script, 509 differences looked at on the scan (431 third copy right, 41 neither, 37 not code on the page): diff_pass3.tsv. Same contributor and model, one working session.",
    "result": "worked"
   }
  ],
@@ -175,44 +182,44 @@
    "date": "2026-12-26",
    "model": "en-modern",
    "file": "validation.tsv",
-   "tokens": 18256,
-   "types": 57,
-   "tokens_per_type": 320.3,
-   "score": -2.172,
+   "tokens": 18977,
+   "types": 58,
+   "tokens_per_type": 327.2,
+   "score": -2.093,
    "nulls": {
     "random keys": {
      "n": 200,
-     "mean": -7.43,
-     "sd": 0.602,
-     "max": -5.951,
+     "mean": -7.385,
+     "sd": 0.608,
+     "max": -5.889,
      "z": 8.7,
      "p": 0.005
     },
     "shuffled refit": {
      "n": 6,
-     "mean": -4.313,
-     "sd": 0.03,
-     "max": -4.26,
-     "z": 71.9,
+     "mean": -4.277,
+     "sd": 0.026,
+     "max": -4.238,
+     "z": 83.6,
      "p": 0.1429
     }
    },
-   "power": -2.161,
+   "power": -2.104,
    "verdict": "pass",
    "notes": "key output, corrections not used; plain letters carry themselves; plain numbers left out"
   },
   "method": "read with known key",
-  "class": "read in part",
+  "class": "read",
   "key": "not applicable",
   "method_basis": "A later reader's key is on a slip in the same volume; it was applied as it stands.",
   "contribution": [
    "transcription"
   ],
   "key_evidence": "The key on the slip reads every passage as English; quotations in code match their sources (Psalm 107:29, Proverbs 30:2, Milton); dates and names in code agree with the plain journal; _validate.py pass.",
-  "fraction_read": 0.945,
+  "fraction_read": 0.979,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Over the 3,116 cipher words that hold at least one code digit (plain words written among them left out, as the maintainers asked on PR #4084), 170 are marked or unread: 0.945. research/reading_audit/v10_relabel.py on reading.md (all words between the markers): 4,191 words, 179 holes, 0.959. docs/_replay.py: 4,394 cipher words, 4,219 exact, 151 marked, 22 unread, none unmarked.",
+  "fraction_read_source": "Over the 3,286 cipher words that hold at least one code digit or an unclear sign (plain words among them left out, as the maintainers asked on PR #4084), 62 are marked and 7 unread: 0.979. research/reading_audit/v10_relabel.py on reading.md (all words between the markers): 4,504 words, 69 holes, 0.985. docs/_replay.py: 4,604 cipher words, 4,537 exact, 62 marked, 5 unread, none unmarked.",
   "verification": [
    "key confirms",
    "historical consistency",
@@ -230,9 +237,9 @@
   "key_file": "key.tsv",
   "gaps": [
    {
-    "item": "22 unread cipher words (listed in NOTES.md, Remaining gaps)",
+    "item": "7 unread cipher words or signs (listed in NOTES.md, Remaining gaps)",
     "blocker": "illegible",
-    "detail": "at a cut edge, under a whale stamp or written over; no better image"
+    "detail": "under a whale stamp, blotted or written over; no better image"
    }
   ],
   "texts": [
@@ -241,23 +248,23 @@
      "a",
      "b"
     ],
-    "label": "All 299 coded passages, in leaf order (m<leaf><letter>); voyage 1 leaves 0013-0142, voyage 2 leaves 0143-0157",
+    "label": "All 316 coded passages, in leaf order (m<leaf><letter>); voyage 1 leaves 0013-0142, voyage 2 leaves 0143-0157",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",
-    "state": "read in part",
+    "state": "read",
     "language": "en",
     "cipher_markup": "**",
-    "cipher_words": 4191,
-    "holes": 179,
-    "read_share": 0.959,
+    "cipher_words": 4504,
+    "holes": 69,
+    "read_share": 0.985,
     "summary": "The private side of a young officer's whaling voyage round the world, 1844-47, hidden from his shipmates: homesickness and lonely mast-heads, dreams of home and of death, his 24th birthday spent repenting a 'misspent life', quarrels with the officers, a growing religious conversion and the mockery it drew; then, on a second voyage, his new wife and her miniature.",
     "reading_review": {
      "grade": "A",
-     "by": "Anthropic Claude Opus 5.5, the contributor's model; not a person",
+     "by": "Anthropic Claude Opus 5.6, the contributor's model; not a person",
      "reader_kind": "model",
      "date": "2026-12-26",
-     "note": "Connected English throughout; emendations are slips of the pen (letters dropped or doubled, n for l, 5 for 8) forced by the sense; the keeper's own spellings are kept; unread groups are left as holes, not guessed."
+     "note": "Connected English throughout; marked letters are signs lost at a cut edge or blot, or slips of the pen, supplied where the sense forces them; the keeper's own spellings are kept; unread groups are left as holes, not guessed."
     }
    }
   ],
