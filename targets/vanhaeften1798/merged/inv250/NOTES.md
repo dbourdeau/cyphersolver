@@ -18,10 +18,12 @@ National Archives, The Hague, 2.01.08, inv. 250. Images 2,400 pixels wide; none 
 
 | letter | groups with a sure value, v5 | merged table | in place | added values in place | words of the clear copy covered in full |
 |---|---:|---:|---:|---:|---:|
-| N° 10 | 678 (0.667) | **842 (0.828)** | 0.919 | 162 of 181 | 370 → 466 of 705 |
+| N° 10 | 678 (0.667) | **842 (0.828)** | 0.919 | 162 of 181 | 372 → 468 of 709 |
 | N° 17 | 289 (0.638) | **369 (0.815)** | 0.905 | 71 of 81 | 161 → 196 of 304 |
 | N° 19 | 200 (0.241) | **581 (0.701)** | 0.916 | 361 of 387 | 38 → 271 of 561 |
-| all, 2,299 groups | 1,167 (0.508) | **1,792 (0.779)** | 0.915 | 594 of 649 | 569 → 933 of 1,570 |
+| all, 2,299 groups | 1,167 (0.508) | **1,792 (0.779)** | 0.915 | 594 of 649 | 571 → 935 of 1,574 |
+
+The words are counted on the clear copy as corrected on 27 December (see “The copies”); the first run had 569 → 933 of 1,570. Nothing else in this table changed.
 
 No letter reaches the 80 % of words asked for a partial reading.
 
@@ -37,24 +39,29 @@ The three letters and the four former test letters were then added to the 23 tra
 
 | letter left out | frozen table | extended | added values in place | words |
 |---|---:|---:|---:|---:|
-| N° 10 | 842 | 875 (0.860) | 35 of 37 | 466 → 490 |
+| N° 10 | 842 | 875 (0.860) | 35 of 37 | 468 → 492 |
 | N° 17 | 369 | 388 (0.857) | 18 of 20 | 196 → 210 |
 | N° 19 | 581 | 612 (0.738) | 34 of 42 | 271 → 290 |
-| all | 1,792 (0.779) | **1,875 (0.816)** | 87 of 99 | 933 → 990 of 1,570 |
+| all | 1,792 (0.779) | **1,875 (0.816)** | 87 of 99 | 935 → 992 of 1,574 |
 
 No permutation passes 0.200. This measures the rule. The table itself, made with all the letters, has not been tested on a page it has not seen.
 
-## Departure
+## Departures
+
+`PROTOCOL.md` says that the copies are not corrected after the run. We corrected six places in the clear copies after it (see “The copies”) and made every measure again with the same scripts. The copies and the test output of the frozen run are kept in `second-copy/first-*`; those are the files that `FREEZE.txt` names.
 
 The leave-out planned in `PROTOCOL.md` (`result_leaveout.txt`) used the 8 codes settled in `open.tsv`, and these had been judged on all three letters, the one left out included. We saw this after the run, and made it again without them (`leaveout_strict.py`, written after the first result). The planned run gives 1,894 groups and 105 of 118; the strict one is the one to quote.
 
 ## The copies
 
-- Cipher: N° 17 was read twice at two sizes, by the same model, with no difference; N° 10 and N° 19 once. The clear copies were read once.
-- The first page of each clear copy faces a cipher page and was seen before the copy of the cipher was finished. The key was not used while copying, and the copies were not changed after the test.
+- Cipher: N° 17 was read twice at two sizes, by the same model, with no difference; N° 10 and N° 19 once.
+- **Second copy, blind** (27 December 2026, `second-copy/`): another agent of the same model copied the three clear texts in full, and 14 lines of the cipher of N° 10 and N° 19 drawn with a seed written beforehand. It hashed its copy before it opened the first one. Agreement: **208 of 209 cipher groups; 1,516 of 1,536 words and 7,463 of 7,476 letters of the clear copies**, before any correction (`compare.py`).
+- The differences were settled on the scans by the same agent. For the first copy: `688+` (N° 10, L50) and *voor de Armée*. For the second: *grensen*, not *grenzen*; *Armée* with its accent (N° 17); *waar toe*, *daar door*, *na dat*, *waar onder* in two words, though the clerk’s spacing is loose. The rest is notation. The clerk struck out two words, one heavily (perhaps *meeste*) and *en*; neither is in our copies.
+- With these corrections the measures do not move, except the count of words of N° 10 and one place fewer for tables v4 and v5 (1,025 in place, not 1,026, for v5); `../merged_key_v2.tsv` comes out byte for byte the same. Two copies by the same model can share an error, and no person has checked either.
+- The first page of each clear copy faces a cipher page and was seen before the copy of the cipher was finished. The key was not used while copying, and nothing was changed from what the test showed.
 - Two doubtful digits agree with the clear copy as first read: `587-` (N° 17) is *kant* in two letters, `515+` is *Oostenrijk*.
 - `v`, `+`, `o`, `#` and `:` are the signs of Team CIARA’s files.
 
 ## Files
 
-`no10-`, `no17-`, `no19-cipher.txt` and `-decipher.txt`, `PROTOCOL.md`, `FREEZE.txt`, `inv250.py`, `leaveout_strict.py`, `open.tsv`, `result_*.txt`. To run again (needs numpy): `python3 inv250.py test`, `open`, `extend`, `leaveout`, then `python3 leaveout_strict.py`; about one hour. `open` and `extend` do not overwrite their files.
+`no10-`, `no17-`, `no19-cipher.txt` and `-decipher.txt`, `PROTOCOL.md`, `FREEZE.txt`, `inv250.py`, `leaveout_strict.py`, `open.tsv`, `result_*.txt`, `second-copy/`. To run again (needs numpy): `python3 inv250.py test`, `open`, `extend`, `leaveout`, then `python3 leaveout_strict.py`; about one hour. `open` and `extend` do not overwrite their files.
