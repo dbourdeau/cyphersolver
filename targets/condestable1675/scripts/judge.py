@@ -37,6 +37,8 @@ def load_key(p):
         k[c] = v
     return k
 def prep(t):
+    if re.fullmatch(r'~\?+', t): return None   # a struck group nobody can read under the strokes; until late on 26 Dec 2026 it was taken for an unread sign
+    if re.fullmatch(r'~\d+\?', t): t = t[:-1]   # a struck number with a doubtful figure is struck all the same
     if t in ('.', ',', '=', '-', ':', ';', '(', ')', '#lpar', '#rpar', '#paren', '\\(/', '\\)/'): return None
     if t.startswith('~') and t[1:].isdigit() and not os.environ.get('KEEP_TILDE'): return None
     if t in ('[cancelled]', '#insert', '~') or re.fullmatch(r'~[a-z]{1,2}', t) and t not in ('~x', '~z', '~e', '~o', '~t', '~al', '~ar'): return None   # a passage struck out by the writer; the mark that places an insertion

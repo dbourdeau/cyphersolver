@@ -91,7 +91,7 @@ The automatic alignment had cut some words short; the translation or the second 
 |---|---|---|
 | 82 | gouierno | eight passages in three letters (both copies of 2 Jan 1675 use the code) |
 | cin | auiso | four passages in two letters |
-| 20: | Don | before Juan, Pedro, Manuel; the two points tell it from 20 = d |
+| 20: | Don | before Juan, Pedro, Manuel; the two points tell it from 20 = d. **Later on 26 Dec: this one does have translations behind it** (*Don Pedro*, *Don Manuel de Lira* twice, 1676, two points seen on the image each time; NOTES, fifth follow-up), so four values rest on sense, not five |
 | ec | ye | *ayer*, *proyecto*, *constituye*, in three letters; one place does not fit (13 Sep 1673, 54R l21) |
 | 62 | chi | *los principes de Chi-may y Barbanzon*; the order 60 cha, 61 che, 63 cho. **One place is against it**: 11 Sep 1675, 125L l11, `up 62`, where the sentence wants *mu-cho*; the number is underlined and has a stroke after it, perhaps a correction to 63. A hole |
 

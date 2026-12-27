@@ -1,6 +1,6 @@
 # 2414n073: the Constable of Castile to the Duke of Villahermosa, 13 Feb 1675, Mss/2414 no. 73 (vol. 7 images 220 R-221 R), read with key v9d (the file keeps its old name)
 
-**Night of 26 Dec 2026: this is the reading with key v9d, 236 of 250 words (0.944).** Key and evidence: `verification/KEY_V9D.md`; every changed group: `transcription/v9d_changes_2026-12-26.tsv`; key output: `decryption/2414n073_keyv9d.txt`. With the sentence as well: 244 of 250 (`verification/edge_look_2414.tsv`). The notes below were written for earlier states.
+**Night of 26 Dec 2026: this is the reading with key v9d, 235 of 250 words (0.940) from the image alone, 244 (0.976) with the sentence.** Key and evidence: `verification/KEY_V9D.md`; every changed group: `transcription/v9d_changes_2026-12-26.tsv`; key output: `decryption/2414n073_keyv9d.txt`. The shapes behind the second figure: `verification/edge_look_2414.tsv`. The notes below were written for earlier states.
 
 26 Dec 2026, last: three signs that had no value (#vbar, #ploop, #tbar) are blanks (key v9c, `verification/KEY_V9C.md`), so the marks they left in this reading are gone. 68 = *ol* gives *oluida-* on 221L l20. *de* on 220R l11 has a blank written over its group, which cancels it (the text is "mil reales"), so it is a hole.
 
@@ -64,13 +64,13 @@ once per half.
 
 **221L l5** -nte adonde ellos doblare-
 
-**221L l6** -n sus prouisiones para que V.E. no se
+**221L l6** -n sus prouisiones para que V.E. no «se»[emend: ed|lost = readings differ in key v9d; se by sense]
 
 **221L l7** halle inposibilitado de «poder»
 
 **221L l8** ponerse en canpana por que lo que
 
-**221L l9** es menester «preuenir» es la an-
+**221L l9** es menester preuenir es la an-
 
 **221L l10** -ticipacion con que [?: el] «ellos»
 
@@ -86,11 +86,11 @@ once per half.
 
 **221L l16** preuengan con tienpo y «esta-»
 
-**221L l17** -r a la mira de que los [?: ben] no se a-
+**221L l17** -r a la mira de que los [?: ben] no se «a-»[emend: 17|lost = readings differ in key v9d; a by sense]
 
 **221L l18** -parten en distancia que no
 
-**221L l19** puedan unirse con V.E. para cu-
+**221L l19** puedan unirse con V.E. para «cu-»[emend: 44|lost = readings differ in key v9d; cu by sense]
 
 **221L l20** -alquier accidente no oluida-
 
@@ -110,4 +110,4 @@ once per half.
 
 **221R l5** a los generales de mar de lo que
 
-**221R l6** resultare auisare «a» V.E.
+**221R l6** resultare auisare a V.E.

@@ -1,6 +1,6 @@
 # 2410n040: the Constable of Castile to the Duke of Villahermosa, 11 Sep 1675, Mss/2410 no. 40 (vol. 3 images 123 R-126 R), read with key v9d (the file keeps its old name)
 
-**Night of 26 Dec 2026: this is the reading with key v9d, 864 of 910 words (0.949).** Key and evidence: `verification/KEY_V9D.md`; every changed group: `transcription/v9d_changes_2026-12-26.tsv`; key output: `decryption/2410n040_keyv9d.txt`. The notes below were written for earlier states.
+**Night of 26 Dec 2026: this is the reading with key v9d, 865 of 911 words (0.9495) from the image alone, 872 (0.957) with the sentence.** Key and evidence: `verification/KEY_V9D.md`; every changed group: `transcription/v9d_changes_2026-12-26.tsv`; key output: `decryption/2410n040_keyv9d.txt`. The notes below were written for earlier states.
 
 26 Dec 2026, later: the f with a bar across the stem is a sign of its own, i (key v9b, `verification/FBAR.md`); the words it gives are read here (`transcription/fbar_2026-12-26.tsv`).
 
@@ -134,13 +134,13 @@ once per half.
 
 **124R l12** para acauar esta campana lo meio-
 
-**124R l13** -r que se pueda que «yo»[emend: oc = yo ~ = not in key ~ = not in key ~ = not in key ~66 = not in key ~ = not in key in key v9d; yo by sense]
+**124R l13** -r que se pueda que yo
 
 **124R l14** {the whole line cancelled at the time}
 
-**124R l15** «de»[emend: ~ = not in key ~ = not in key ~ = not in key ~ = not in key ~120 = not in key 36 = de in key v9d; de by sense] lo que beneficiare
+**124R l15** de lo que beneficiare
 
-**124R l16** y enagenare «y»[emend: v = y l|( = readings differ in key v9d; y by sense] asi V.E. se ali-
+**124R l16** y enagenare y asi V.E. se ali-
 
 **124R l17** -ente y este cierto que por lo que toca
 
@@ -166,7 +166,7 @@ once per half.
 
 **124R l28** -on [?: a group lost]
 
-**125L l1** [?: opening flourish] [?: iz or ix] y segun el auiso de su partencia
+**125L l1** [?: opening flourish] [?: iz or ix] y segun el auiso de su «partencia»[emend: am = pa z = r 76 = te 5 = n 42 = ci p|f = readings differ in key v9d; partencia by sense]
 
 **125L l2** naturalmente podian estar a[?: a group lost]-
 
@@ -174,7 +174,7 @@ once per half.
 
 **125L l4** de que pueda hauer ocassionado esta «deten-»
 
-**125L l5** -cion alguna inteligencia de franceses
+**125L l5** -cion «alguna»[emend: 65 = al 49 = gu al|ol = readings differ in key v9d; alguna by sense] inteligencia de franceses
 
 **125L l6** por medio de Ingalatera o «Olanda»
 
@@ -184,7 +184,7 @@ once per half.
 
 **125L l9** -to hauian de atrasar esas asistencias
 
-**125L l10** aquellos aluorotos [?: l] que huuiera-
+**125L l10** aquellos aluorotos [?: l] que «huuiera-»[emend: 59 = hu 52 = ui l = e an|ar = readings differ in key v9d; huuiera by sense]
 
 **125L l11** -mos salido «mucho» a [?: a] hauer toma-
 
@@ -208,7 +208,7 @@ once per half.
 
 **125L l21** -entras no salieremos de es[?: a group lost]
 
-**125L l22** enuarazos puede atraher
+**125L l22** enuarazo (que puede atraher
 
 **125L l23** la ruyna de toda su duracion [?: a group lost]
 
