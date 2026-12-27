@@ -6,7 +6,7 @@ Working translation by an AI model, not checked by a person. [?] = not read.
 
 **[...] then, as to the diversion against France, I have thought it right to tell you that it is impossible to act in Italy with effect [...] if the Emperor does not break with France with a large army [...] public [...]**
 
-**As to the proposal that [...] Bruneau [...] occupy the whole [...] of the Lower Palatinate,**
+**As to the proposal that [...] Bruneau [...] occupy [...] all the men [...] places [...] than of the Lower Palatinate,**
 
 **it will be well that you always insist on the [...] without treating yourself as dismissed, because it matters that some benefit be drawn from the Palatinate for the [...] states, and with less**
 

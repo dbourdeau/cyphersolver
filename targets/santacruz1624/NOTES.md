@@ -33,6 +33,10 @@ cipher (`santacruz1635`). This key differs from all of them (compared here on th
 key B 0 of 18, the 1635 sheet 0 of 56, the 1634 key 4 of 26, the four being ad/ed/id/od = na/ne/ni/no). Both letters
 here use the same key: the two `key.json` give the same value for each of their 112 shared signs.
 
+**One more letter in this key (27 Dec 2026).** The Spanish ambassador in London to Olivares, 2 July 1624 (BNE Mss/9373, catalogue 11987) is in the
+same royal cipher: Andrew Sabo, issue #4449, 75 of 88 shared signs. It is in [coloma1624](../coloma1624/NOTES.md), read in part, with its own
+profile, and is not in the counts of this folder.
+
 ## Documents
 
 Archivo Histórico de la Nobleza (AHNOB), Toledo, SANTA CRUZ, C.49: unit D.111-131 (PARES 12874471, 61 frames) for D.114
