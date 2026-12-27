@@ -1,0 +1,248 @@
+{
+ "schema_version": 1,
+ "target": "servin1923/letters_1922",
+ "title": "Two letters of 1922 in \"Clave E\" (CEHM-Carso DCXXI.4.370.1 and 6.593.2) (addition to servin1923)",
+ "documents": [
+  {
+   "id": "DCXXI.4.370.1",
+   "read": "read in part",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.4.370.1, page 1",
+   "date": "13 February [1922, by its place in the box]",
+   "year": 1922,
+   "country": "Mexico",
+   "route": "\"El Dr.\" -> \"Watson\"",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": true,
+    "source": "Notes of the time (above the first runs, and typed text showing through); see glosses.tsv."
+   },
+   "length": {
+    "tokens": 143,
+    "distinct": 49,
+    "unit": "symbols",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/4/370/1/DCXXI.4.370.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Copied once, before any key was applied; doubtful signs were looked at again enlarged. No second copy was made."
+   }
+  },
+  {
+   "id": "DCXXI.6.593.2",
+   "read": "read in part",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.6.593.2, page 1",
+   "date": "8 September [1922: it speaks of the Lamont-De la Huerta agreement as awaiting Congress]",
+   "year": 1922,
+   "country": "Mexico",
+   "route": "unsigned on page 1 -> \"81\" (Félix Díaz)",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "partial": true,
+    "source": "Notes of the time (pencil letters above the signs and names in the margin); see glosses.tsv."
+   },
+   "length": {
+    "tokens": 87,
+    "distinct": 34,
+    "unit": "symbols",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/6/593/2/DCXXI.6.593.2.0001.jpg",
+    "image_quality": "good",
+    "notes": "Copied once, before any key was applied; doubtful signs were looked at again enlarged. No second copy was made."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "\"Clave E\", the key of targets/servin1923: two-figure numbers for letters, syllables and short words. Nothing was changed.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 51,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "during attempt",
+   "used": false,
+   "where": "Notes of the time on the page give the clear of some or all cipher words. Searched by shelfmark on 27 Dec 2026 in this repository (origin/main 55ad7a9c7ca: targets, catalogue, docs/keys.json, research) and in the diff of the open PR #3826: no hit. DECODE: not searched again; targets/mina1922/ariza_letters/NOTES.md reports no DCXXI record in its full public list of 23 Dec 2026. By the notes of catalogue 1445, Narváez 2015 treats only DCXXI.3.244.1, 3.250.2 and 6.588.1. Narváez's book of 2019 and HCPortal were not checked."
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Brice Dudout asked for the work. No person has checked the transcription or the reading.",
+  "tools": [
+   "Python scripts in this folder"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "The cipher runs of page 1. Copied once, before any key was applied; doubtful signs were looked at again enlarged. No second copy was made.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The key of targets/servin1923, applied unchanged.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "prediction",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Not blind: the copyist had recognised words and seen the notes of the time while copying. Criterion 1, hashed before any key was applied, was not met: Clave E gives a value to every sign and scores 0.694 (4.370.1) and 0.579 (6.593.2), but the best of 200 shuffled copies reach 0.611 and 0.648. The key holds whole words, so a shuffled copy still prints words; the control measured the word list. Criterion 2, written after that result and so post hoc, counts only letters from single-letter signs and shuffles letters and words apart: 0.658 against 0.100, and 0.577 against 0.155. The reading rests on the key being known, on the notes of the time and on the sense, not on this test.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The key of targets/servin1923, applied unchanged.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.966,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "58 clean cipher words of 60 (scripts/decrypt.py)",
+  "verification": [
+   "matched control",
+   "statistical test",
+   "contemporary decipherment"
+  ],
+  "validation": {
+   "date": "2026-12-27",
+   "verdict": "weak",
+   "notes": "Not blind: the copyist had recognised words and seen the notes of the time while copying. Criterion 1, hashed before any key was applied, was not met: Clave E gives a value to every sign and scores 0.694 (4.370.1) and 0.579 (6.593.2), but the best of 200 shuffled copies reach 0.611 and 0.648. The key holds whole words, so a shuffled copy still prints words; the control measured the word list. Criterion 2, written after that result and so post hoc, counts only letters from single-letter signs and shuffles letters and words apart: 0.658 against 0.100, and 0.577 against 0.155. The reading rests on the key being known, on the notes of the time and on the sense, not on this test."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "The hands that wrote letters over the signs, names in the margin and the typed clear showing through 4.370.1.",
+    "date": "1922"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "Catalogue entry 1445 and the sweep of 28 Oct 2026 point to the fonds.",
+    "date": "2026-10-28"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "The cipher runs, with Claude agents.",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "The letters decoded with the held key, with Claude agents.",
+    "date": "2026-12-27"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Page 2 of DCXXI.6.593.2",
+    "blocker": "workable",
+    "detail": "only page 1 was seen."
+   },
+   {
+    "item": "The typed clear of DCXXI.4.370.1",
+    "blocker": "workable",
+    "detail": "it shows through the page; the sheet itself was not seen."
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "DCXXI.4.370.1",
+    "label": "DCXXI.4.370.1, 13 February [1922, by its place in the box]",
+    "transcription": "transcription.txt",
+    "decryption": "texts/DCXXI.4.370.1_decryption.txt",
+    "reading": "texts/DCXXI.4.370.1_reading.md",
+    "translation": "texts/DCXXI.4.370.1_translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.947,
+    "cipher_words": 38,
+    "holes": 2,
+    "cipher_markup": "⟦⟧",
+    "summary": "Gonzalo Abaunza was commissioned by the Government to buy a warship, for which he had to become an American citizen; the Government of that nation, when it learnt of the deal, forbade all business for this one. In Chiapas the revolution is very hard, and in Tabasco the same. All wish that Mario may come back soon, with strong resources.",
+    "note": "36 of 38 cipher words clean. The letter ends on this page."
+   },
+   {
+    "doc": "DCXXI.6.593.2",
+    "label": "DCXXI.6.593.2, 8 September [1922: it speaks of the Lamont-De la Huerta agreement as awaiting Congress]",
+    "transcription": "transcription.txt",
+    "decryption": "texts/DCXXI.6.593.2_decryption.txt",
+    "reading": "texts/DCXXI.6.593.2_reading.md",
+    "translation": "texts/DCXXI.6.593.2_translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 1.0,
+    "cipher_words": 22,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "Calero is expected, and may use Ferrer Mac Gregor, his old friend, to unsettle Escudero. The writer hopes the addressee will soon be able to send resources for Mario and the other friends, who are harder pressed every day. Rodolfo has confirmed his offer; Peláez has spoken with the addressee; Marciano G. has offered Ismael resources to work with. Greetings from the writer's wife and Isabelita.",
+    "note": "22 of 22 cipher words clean. Only page 1 was seen; the letter goes on."
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked. The review of the reading is left to the reviewer."
+ }
+}

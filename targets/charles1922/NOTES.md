@@ -1,0 +1,46 @@
+# charles1922: Two letters of "Charles" and one of E. Torres to Félix Díaz, December 1921 and January 1922 (CEHM-Carso DCXXI, box 3): one number per letter
+
+Status: read in part. 130 of 139 cipher words are clean.
+
+CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz). Typed in clear, with names and some words in cipher.
+
+[Transcription](transcription.txt) · [key](key.tsv) · [readings](readings.tsv) · [notes of the time](glosses.tsv) · [checks](verification/README.md) · readings and English in [texts/](texts/)
+
+| Document | Date | From, to | Clean cipher words | State |
+|---|---|---|---|---|
+| [DCXXI.3.304.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/3/304/1/DCXXI.3.304.1.0001.jpg) | 11 December 1921 | E. Torres (signed in cipher), León -> The Gonzalez Mercantile Co., New Orleans | 15 of 15 | read |
+| [DCXXI.3.320.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/3/320/1/DCXXI.3.320.1.0001.jpg) | 10 January [1922, by its place in the box; stamped "JAN 23 ANS'D"] | "Charles" -> "Querido Jefe" (Félix Díaz) | 90 of 97 | read in part |
+| [DCXXI.3.324.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/3/324/2/DCXXI.3.324.2.0001.jpg) | 13 January [1922, by its place in the box; stamped "JAN 23 ANS'D"] | "Charles" -> "Estimado Caudillo" (Félix Díaz) | 25 of 27 | read in part |
+
+"Read" needs 0.95 clean words and a passed test, "read in part" 0.80. A word is clean when the key gives it letter for letter; every slip of the typist is a hole.
+
+## Key
+The key is the one the project already holds: `research/hunt_2026-12-23/mexico5/held.json` takes it from DCXXI.3.240.1 (Berber, 22 September 1921), deciphered between the lines at the time. We did not know this when we worked: we rebuilt a table of 26 values from DCXXI.3.320.1 alone, and found the held key afterwards. The 24 values both have are the same. Two are added here: 39 = Ñ (*montañas*, *campaña*) and 58 = X (*Mexico*, in both letters of Charles). 49 = Z and 29 = CH come from the held key.
+
+## Test
+Not blind. The copyist had recognised words while copying, before any table was opened. Criterion 1 was hashed before a key was applied. (a) Our table, built from 3.320.1 alone, on 3.324.2: score 0.554 against 0.126 for the best of 200 shuffled copies: pass, but 3.324.2 had been seen. (b) The held key, unchanged, afterwards: 3.304.1 0.703 against 0.266, 3.320.1 0.619 against 0.144, 3.324.2 0.541 against 0.129: all pass. See [verification](verification/README.md).
+
+## What the cipher words say
+- **DCXXI.3.304.1** (read). León. The writer is wholly surrounded by railways, so a rising there alone would fail; Jalisco and Michoacán should start first. The whole of the governor's guard would come over with him, although two of its leaders were made prisoners eight days before. All he needs is ammunition.
+- **DCXXI.3.320.1** (read in part). "Charles" sets out his plan from Guerrero: his sector is strategic not only for taking the capital but for cutting the government's retreat along the Acapulco road, which a good source says the enemy means to use. With arms his group could shut the enemy up in the mountains of Guerrero. If this "master stroke" is too much, there remains a march on the capital with twenty or thirty thousand men, once the support "of the colossus" comes. Of the other contingents, Ismael's group is the most interesting and that of the South is far off. Berber, a supporter of Félix Díaz, is disliked by the "abogado".
+- **DCXXI.3.324.2** (read in part). "Charles" reports that Joaquín Méndez, a leader from Guadalajara and the youngest nephew of "His Grace Mora y del Río", has come over after a long talk, and brings the state of Jalisco: ten to fifteen thousand men to gather in Michoacán. The promises of "Cantú and partners" are called childish tricks. Guerrero, Guanajuato and the State of Mexico will give thousands more, five states in all, and over 4,000 men will secure the landing. Berber brought Méndez in.
+
+These are short accounts of the cipher words and the clear next to them. The people named were not looked up.
+
+## Limits
+- 3.304.1: the clear of every run but the date line stands at the foot of the page in ink, so it was known then. For run 2 that note has *rodeado de fuerzas fieles*, "surrounded by loyal forces"; the cipher has *rodeado de ferrocarriles*, "surrounded by railways".
+- 3.320.1 and 3.324.2 have no clear on the page. Most of the cipher runs of 3.320.1 are struck through in ink, and the figures were read under the strokes.
+- 3.320.1, run 14: 48-18-38-27-28-47-13-47-89-19 gives *maredicion*. We take it as *la rendición* with two slips; *maldición* is not excluded.
+- The catalogue names a Charles Moneglia among Félix Díaz's agents (entry 1445). The letters are signed only "Charles"; we do not identify him.
+- Copied once, before any key was applied; doubtful signs were looked at again enlarged. No second copy was made. All readers are the same model; no person has checked the copy or the reading.
+- Hashes were made on our own machine, with no outside timestamp.
+
+## Remaining gaps
+- Slips of the typist in 3.320.1 and 3.324.2 - blocker: no-key-material; seven words of 3.320.1 and two of 3.324.2 are not letter for letter.
+- The sister letters - blocker: workable; DCXXI.3.305.1, 3.311.1 and 3.315.1, listed in the hunt, are long and in this key; they are not worked here.
+
+## Prior work
+Searched by shelfmark on 27 Dec 2026 in this repository (origin/main 55ad7a9c7ca: targets, catalogue, docs/keys.json, research) and in the diff of the open PR #3826: no hit. DECODE: not searched again; targets/mina1922/ariza_letters/NOTES.md reports no DCXXI record in its full public list of 23 Dec 2026. By the notes of catalogue 1445, Narváez 2015 treats only DCXXI.3.244.1, 3.250.2 and 6.588.1. Narváez's book of 2019 and HCPortal were not checked. No claim of priority.
+
+## Images
+CEHM's public viewer. The page says "Todos los derechos reservados". The scans are linked, not copied.

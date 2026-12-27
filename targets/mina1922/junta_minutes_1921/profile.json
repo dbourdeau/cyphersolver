@@ -1,0 +1,190 @@
+{
+ "schema_version": 1,
+ "target": "mina1922/junta_minutes_1921",
+ "title": "Minutes of the Central Junta of the \"Ejército Reorganizador Nacional\", Mexico City, 26 November 1921 (CEHM-Carso DCXXI.3.272.2) (addition to mina1922)",
+ "documents": [
+  {
+   "id": "DCXXI.3.272.2",
+   "read": "read in part",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.3.272.2, page 1",
+   "date": "26 November 1921",
+   "year": 1921,
+   "country": "Mexico",
+   "route": "minutes of a meeting, Mexico City",
+   "places": {
+    "from": "Mexico City",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": true,
+    "source": "No clear of the cipher words on page 1."
+   },
+   "length": {
+    "tokens": 383,
+    "distinct": 33,
+    "unit": "symbols",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/3/272/2/DCXXI.3.272.2.0001.jpg",
+    "image_quality": "good",
+    "notes": "Copied once, before any key was applied; doubtful signs were looked at again enlarged. No second copy was made."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "The key of mina1922, found by agp1p7 (PR #2860), with the three values of ariza_letters. Nothing was changed.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 32,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "during attempt",
+   "used": false,
+   "where": "Searched by shelfmark on 27 Dec 2026 in this repository (origin/main 55ad7a9c7ca: targets, catalogue, docs/keys.json, research) and in the diff of the open PR #3826: no hit. DECODE: not searched again; targets/mina1922/ariza_letters/NOTES.md reports no DCXXI record in its full public list of 23 Dec 2026. By the notes of catalogue 1445, Narváez 2015 treats only DCXXI.3.244.1, 3.250.2 and 6.588.1. Narváez's book of 2019 and HCPortal were not checked."
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Brice Dudout asked for the work. No person has checked the transcription or the reading.",
+  "tools": [
+   "Python scripts in this folder"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "The cipher runs of page 1. Copied once, before any key was applied; doubtful signs were looked at again enlarged. No second copy was made.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The key of targets/mina1922 (ariza_letters), applied unchanged.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "prediction",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Not blind: the copyist had recognised words while copying. The transcription and criterion 1 were hashed before any key was applied. The key of ariza_letters scores 0.561 against 0.133 for the best of 200 shuffled copies: pass. Of the 30 key files of the DCXXI targets, only this key and its copy in espinosa_letters_1924-1925 pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The key of targets/mina1922 (ariza_letters), applied unchanged.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.894,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "51 clean cipher words of 57 (scripts/decrypt.py)",
+  "verification": [
+   "matched control",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-27",
+   "verdict": "pass",
+   "notes": "Not blind: the copyist had recognised words while copying. The transcription and criterion 1 were hashed before any key was applied. The key of ariza_letters scores 0.561 against 0.133 for the best of 200 shuffled copies: pass. Of the 30 key files of the DCXXI targets, only this key and its copy in espinosa_letters_1924-1925 pass."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "agp1p7",
+    "role": "key or decipherment used",
+    "note": "The key of targets/mina1922.",
+    "date": "2026-12-20",
+    "source": "PR #2860"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "Catalogue entry 1445 and the sweep of 28 Oct 2026 point to the fonds.",
+    "date": "2026-10-28"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "The cipher runs, with Claude agents.",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "The letters decoded with the held key, with Claude agents.",
+    "date": "2026-12-27"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Runs 7, 13, 14, 16 and 26",
+    "blocker": "workable",
+    "detail": "names with an overtyped, missing or odd sign; a second copy from a sharper image may settle them."
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "DCXXI.3.272.2",
+    "label": "DCXXI.3.272.2, 26 November 1921",
+    "transcription": "transcription.txt",
+    "decryption": "texts/DCXXI.3.272.2_decryption.txt",
+    "reading": "texts/DCXXI.3.272.2_reading.md",
+    "translation": "texts/DCXXI.3.272.2_translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.894,
+    "cipher_words": 57,
+    "holes": 6,
+    "cipher_markup": "⟦⟧",
+    "summary": "Minutes of the Central Junta of the \"National Reorganising Army\", Mexico City, six in the evening. Present: General José María Servín, vice-president; Pablo Ariza, secretary; Antonio Cordero, treasurer; Guillermo Casas, second secretary; the members Arturo Enríquez de Rivera, the lawyer Ramón Meno and P. Poso Álvarez. Luis Fernández de Campos is away and represented. Miguel V. Gómez having died on the 2nd, Pablo Ariza is elected president, Arturo Enríquez de Rivera secretary, and Vélez is admitted as a member. A copy goes to General Félix Díaz.",
+    "note": "51 of 57 cipher words clean. The minutes end on this page."
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked. The review of the reading is left to the reviewer."
+ }
+}
