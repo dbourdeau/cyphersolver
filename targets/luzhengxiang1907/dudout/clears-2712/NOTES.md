@@ -42,14 +42,14 @@ The transcriptions in the folder were not changed.
 | telegram | codes | key.tsv | with the new values | with the five figures too |
 |---|---|---|---|---|
 | 8567 | 15 | 11 | 14 | 15 |
-| 8568 | 31 | 20 | 28 | 28 |
+| 8568 | 31 | 19 | 27 | 27 |
 | 8569 | 33 | 31 | 33 | 33 |
 | 8570 | 163 | 113 | 125 | 125 |
 | 8571 | 80 | 45 | 52 | 55 |
 | 8573 | 26 | 16 | 17 | 17 |
 | 8574 | 21 | 17 | 18 | 18 |
 
-8567-8569 rise because their own clear texts are among the pairs; that is no test. In 8568 one of the 28 is the wrong 誥.
+8567-8569 rise because their own clear texts are among the pairs; that is no test. In 8568 code 1 (6845) is left as a hole, as in the notes of the target.
 `decodes.txt` has the text of all seven. The counts of the second set are below.
 
 ## Second set: eight more pairs (`pairs2.py`)

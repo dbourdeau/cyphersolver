@@ -76,9 +76,9 @@ if __name__ == '__main__':
     # 3. counts
     out, D = [], ['# plain = grade C; {} probable; ‹code› no value. Key: key.tsv + the fifteen pairs; figures of plate.tsv applied.']
     for cat in ('8567', '8568', '8569', '8570', '8571', '8573', '8574'):
-        a = [c for c in P.codes(cat) if c != '3163']; b = [c for c in P.codes(cat, True) if c != '3163']
+        a, b = P.cut_slip(cat), P.cut_slip(cat, True)
         ch = [f'{i}:{c}{NEW4[c][0]}' for i, c in enumerate(P.codes(cat, True), 1) if c in NEW4]
         out.append((cat, len(a), sum(bool(key0(c)) for c in a), sum(bool(key1(c)) for c in b), sum(bool(key4(c)) for c in b), f'{100*sum(bool(key4(c)) for c in b)/len(b):.1f}'))
         print(*out[-1], ' '.join(ch))
-        D.append(f'= {cat}\n' + ''.join('洪' if c == '3163' else key4(c) or ('{%s}' % P.KEY[c][0] if c in P.KEY else f'‹{c}›') for c in P.codes(cat, True))); print(D[-1])
+        D.append(f'= {cat}\n' + ''.join('洪' if c == '3163' else f'‹{c}›' if (cat, c) in P.SLIP else key4(c) or ('{%s}' % P.KEY[c][0] if c in P.KEY else f'‹{c}›') for c in P.codes(cat, True))); print(D[-1])
     W('counts2.tsv', 'telegram\tcodes\tkey.tsv\t+ values.tsv and plate\t+ eight pairs\tpercent', out); open(H + '/decodes2.txt', 'w', encoding='utf-8').write('\n'.join(D) + '\n')

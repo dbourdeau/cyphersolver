@@ -64,6 +64,9 @@ for c, d in sorted(VAL.items()):
     assert len(d) == 1, (c, dict(d)); (ch, w), = d.items(); v, g = KEY.get(c, ('', ''))
     if g == 'C': assert v == ch or (ch, v) in SAME, (c, v, ch); continue
     NEW[c] = (ch, (v + ' ' + g).strip() or 'none', w)
+# 8568 code 1: form 6845 (誥), print 駐 = 7845. A slip on the form: never counted, shown as a hole
+SLIP = {('8568', '6845')}
+def cut_slip(cat, plate=False): return ['slip' if (cat, c) in SLIP else c for c in codes(cat, plate) if c != '3163']
 def grade(c, new): return 'C' if new and c in NEW else KEY.get(c, ('', '-'))[1]
 if __name__ == '__main__':
     with open(H + '/values.tsv', 'w', encoding='utf-8') as f:
@@ -79,7 +82,7 @@ if __name__ == '__main__':
     with open(H + '/counts.tsv', 'w', encoding='utf-8') as f, open(H + '/decodes.txt', 'w', encoding='utf-8') as D:
         f.write('telegram\tcodes\tkey.tsv\t+ new values\t+ figures of plate.tsv\n'); D.write('# plain = grade C; {} probable; ‹code› no value. With the new values and the five figures of plate.tsv\n')
         for cat in ('8567', '8568', '8569', '8570', '8571', '8573', '8574'):
-            a = [c for c in codes(cat) if c != '3163']; b = [c for c in codes(cat, True) if c != '3163']
+            a, b = cut_slip(cat), cut_slip(cat, True)
             r = [cat, len(a), sum(grade(c, 0) == 'C' for c in a), sum(grade(c, 1) == 'C' for c in a), sum(grade(c, 1) == 'C' for c in b)]
             f.write('\t'.join(map(str, r)) + '\n'); print(*r)
-            D.write(f'= {cat}\n' + ''.join('洪' if c == '3163' else NEW[c][0] if c in NEW else KEY[c][0] if grade(c, 0) == 'C' else '{%s}' % KEY[c][0] if c in KEY else f'‹{c}›' for c in codes(cat, True)) + '\n')
+            D.write(f'= {cat}\n' + ''.join('洪' if c == '3163' else f'‹{c}›' if (cat, c) in SLIP else NEW[c][0] if c in NEW else KEY[c][0] if grade(c, 0) == 'C' else '{%s}' % KEY[c][0] if c in KEY else f'‹{c}›' for c in codes(cat, True)) + '\n')
