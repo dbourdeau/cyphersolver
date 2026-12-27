@@ -58,10 +58,56 @@ Codes where the reading emends the code's character stay holes even where both r
 | 0629a | 7 | 7 | 1.000 | read |
 | 0629b | 37 | 34 | 0.919 | read in part |
 
-## Remaining gaps
-- Issue #2186: after the second reading of 26 December, the rows not confirmed by both readers (mostly g against q) stay douteux - blocker: workable
+## Two letter sheets read by two persons (27 Dec 2026)
 
-- Codes marked doubtful (status "douteux") or unread ([?]) in `decryption.txt` / `reading.md`.
+**Sheet 230 v3** (34 questions, 10 of them controls; valid at 9 controls right). Reader: Brice Dudout, who had already seen an
+earlier version of the sheet and is not an independent reader on these cells. Controls 9 of 10: the missed one is a q
+(0091a `toqo`) that he answered g. So one of the two q controls failed, in the direction q to g; the three g controls were right.
+
+**Sheet 231 v3** (18 questions, 8 of them controls; valid at 7 controls right). Reader: a different person, who had not seen
+the reading. Controls 8 of 8.
+
+The example letters and the frames of the sheets were chosen by an AI agent that knew the expected letters. Rules, keys and
+answers are in `sheets-2026-12-27/`; the order "rule first, answers after" rests on our own record. The two sheets share the g and q examples and the frames of the nine g/q letters.
+
+Rule of both: a doubtful code becomes sure only if the answer is the letter of `transcription.txt` and `reading.md` already
+takes the code's own character. The two persons agree on all nine g/q letters:
+
+- q, as transcribed: 0592 #2 悉, 0603 #10 望, 0616 #17 泄, #28 行, #30 念, #31 兄, #43 望, 0629b #12 遁. **8 codes become sure.**
+- q where the files read g: 0629b #14. The code stays doubtful and the transcription is corrected, `gudi` to `qudi` (3868 璆). The
+  reading keeps 江 by the sense (長江), now as an emendation.
+
+Against this: on 26 December both model readers read g, not q, in five of the eight (0592 #2, 0603 #10, 0616 #28, #30, #43). In
+the other three (0616 #17, #31, 0629b #12) one of the two read q.
+
+**Count: 155 -> 163 of 168 codes sure (97.0 %).**
+
+| telegram | codes | sure | share | state |
+|---|---|---|---|---|
+| 0590 | 25 | 24 | 0.960 | read |
+| 0592 | 29 | 29 | 1.000 | read |
+| 0603 | 25 | 25 | 1.000 | read |
+| 0616 | 45 | 43 | 0.956 | read |
+| 0629a | 7 | 7 | 1.000 | read |
+| 0629b | 37 | 35 | 0.946 | read (floor, 2 holes) |
+
+Every telegram is now at 95 % or, for 0629b (37 codes, 2 holes), read by the floor for short texts, so the class goes
+**read in part -> read**. The five holes are scattered single codes, and each was looked at again:
+
+- 0590 #23 噶, 0616 #11 于: letters confirmed by both model readers; the character gives no sense there.
+- 0616 #25 `gihi` (闚): letters confirmed by both model readers; the reading emends to 阻.
+- 0629b #14 `qudi` (璆): see above.
+- 0629b #6 `bina` (遻): sheet 230 answers o, not a, and so did one of the two model readers. `bino` would be 6656 逼, and
+  第一艦隊集逼粤浙 ("the First Squadron gathers and presses on Guangdong and Zhejiang") makes sense. By the rule of sheet 230 the
+  code stays as it is; the change is proposed, not applied. It was not asked on sheet 231.
+
+No `sign_check` record: sheet 230 missed a control, and the reader of sheet 231 is not named, which that level requires. The
+translation drops the question marks of the eight codes and now gives 第二逆遁 ("the Second, rebel, has fled").
+
+## Remaining gaps
+- 0590 #23, 0616 #11: letters confirmed, the character gives no sense (slip in the source) - blocker: illegible
+- 0616 #25, 0629b #14: letters confirmed, the reading emends the character (slip in the source) - blocker: illegible
+- 0629b #6: a or o not settled on the copy (`bina` 遻 or `bino` 逼) - blocker: illegible
 
 ## Read share with sure codes only (18 Nov 2026)
 
@@ -93,4 +139,4 @@ README rule of 19 Nov 2026 (owner's decision): a document of fewer than 40 ciphe
 - 0616: 45 codes, 13 holes -> stays read in part (40 or more)
 - 0629b: 37 codes, 6 holes -> stays read in part (more than 2 holes)
 
-The class stays **read in part**.
+The class stays **read in part** (on this date; read since 27 Dec 2026, see above).

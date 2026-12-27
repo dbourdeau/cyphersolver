@@ -13,3 +13,6 @@ Chinese text with punctuation; {x} doubtful code (reading or source); [?] unread
 ## 0382 | 16 March 1916 | Tokyo → “Junzaburo”, Shanghai | JACAR B03050088100, PDF page 47
 
 今日由正金{電}匯陳其美收，日金卄一萬元，請撥梓琴滬洋萬元。諸事望慎而圖之，務期萬全效果。文。銑。
+
+{電} (code 6): the transcription reads bida (7133 隔), as two persons read the last letter as a (16 and 27 Dec 2026); the
+reading takes bidu (7193 電) by the sense (電匯), an emendation.
