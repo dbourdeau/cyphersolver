@@ -201,21 +201,21 @@
     "location": [
      "separate folio"
     ],
-    "source": "Clear copy of the time on f. 75r-v (f. 75v not transcribed).",
-    "partial": true
+    "source": "Clear copy of the time on f. 75r-v.",
+    "partial": false
    },
    "length": {
-    "tokens": 1013,
-    "distinct": 58,
+    "tokens": 1020,
+    "distinct": 63,
     "unit": "symbols",
     "measured": true,
-    "file": "medellin_transcription_2.txt"
+    "file": "medellin_transcription_3.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "https://bnedigital.bne.es/bd/es/viewer?id=c2534ea7-8a02-47d4-bfb1-7e12fcc71fae&page=74",
     "image_quality": "good",
-    "notes": "One reader (a model), before the clear copy was read."
+    "notes": "Two copies by two separate readers (models), the second blind to the first; settled on enlarged strips."
    }
   },
   {
@@ -241,16 +241,16 @@
    },
    "length": {
     "tokens": 270,
-    "distinct": 54,
+    "distinct": 56,
     "unit": "symbols",
     "measured": true,
-    "file": "medellin_transcription_2.txt"
+    "file": "medellin_transcription_3.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "https://bnedigital.bne.es/bd/es/viewer?id=c2534ea7-8a02-47d4-bfb1-7e12fcc71fae&page=663",
     "image_quality": "good",
-    "notes": "One reader (a model); ga/ya, ge/ye, gi/yi chosen by the sense."
+    "notes": "Two copies by two separate readers (models), the second blind to the first; settled on enlarged strips."
    }
   }
  ],
@@ -402,6 +402,16 @@
    ],
    "what": "Maintainers' review: key applied to every line again; whole words counted by script against the reading. The signs were not compared with the scan.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "plaintext matching"
+   ],
+   "what": "Second copy of the signs of ff. 72r-74v and f. 660r by a separate reader blind to the first (0.964 agreement), settled on enlarged strips; Carlos Ortega's key unchanged. Ff. 72-73: 289 of 330 words, f. 660r: 91 of 100. Against the clear copy of ff. 75r-v: 0.958 of its letters; best of 200 shuffled tables 0.191.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -414,9 +424,9 @@
    "key recovered",
    "key extended or corrected"
   ],
-  "fraction_read": 0.895,
+  "fraction_read": 0.91,
   "fraction_read_method": "measured",
-  "fraction_read_source": "P. 0496: 82 of 95 margin words (41 certain, 41 probable). Four papers of 26 Dec 2026: 836 of 901 words from the key alone, words completed from the clear copy counted as holes. Together 918 of 996. 27 Dec 2026: ff. 72-73 277 of 330, f. 660r about 82 of 101. All together 1277 of 1427.",
+  "fraction_read_source": "P. 0496: 82 of 95 margin words (41 certain, 41 probable). Four papers of 26 Dec 2026: 836 of 901 words from the key alone, words completed from the clear copy counted as holes. Together 918 of 996. 27 Dec 2026, with a second copy of the signs (medellin_count_3.py): ff. 72-73 289 of 330 (277 before), f. 660r 91 of 100 (about 82 of 101 before). All together 1298 of 1426.",
   "verification": [
    "contemporary decipherment",
    "statistical test",
@@ -462,6 +472,12 @@
     "note": "Two more papers (ff. 72-73, 660) and a second transcription of p. 0496, with Claude Code, CC BY 4.0.",
     "date": "2026-12-27",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4392"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "second copy of the signs of ff. 72r-74v and f. 660r by a separate reader, compared with the first; fuller reading of these two papers with the key of coforfe, unchanged; end of the clear copy on f. 75v",
+    "date": "2026-12-27"
    }
   ],
   "gaps": [
@@ -496,14 +512,19 @@
     "detail": "clear in the cipher and in the copy; meaning not known"
    },
    {
-    "item": "ff. 72-73: 53 of 330 words with a sign misread or skipped",
-    "blocker": "workable",
-    "detail": "compare similar signs on the image; f. 75v gives the end of the clear copy"
+    "item": "ff. 72-73: line ends of ff. 72v and 73v in the fold, 28 of 330 words",
+    "blocker": "needs-physical-access",
+    "detail": "the clear copy gives the words; the signs need a photograph with the volume opened wider"
    },
    {
-    "item": "f. 660r: about 19 of 101 words, most in lines 6 and 8-11",
-    "blocker": "workable",
-    "detail": "a second transcription; ga/ya look alike in this hand"
+    "item": "ff. 72-73: 13 more words: doubtful signs (Justamente, estado, y twice, minutado, generica, con on f. 73r, en), 666 in vea, cu = bu in tribunal, slips or missing letters (han, o, obligacion)",
+    "blocker": "illegible",
+    "detail": "two separate copies and enlarged strips do not settle the doubtful signs; a better image might"
+   },
+   {
+    "item": "f. 660r: 9 of 100 words (Del, duque, Sogorbe, forma, ella, publicada, criados, quatro, dias)",
+    "blocker": "open-codes",
+    "detail": "do and the sign after du have no value in the key; the mark xe stands on the line after ella, criados and dias, where it may be a stop, but the key makes it cancel a letter; the heading runs into the fold; publicada is written without its d; one sign of quatro is doubtful"
    }
   ],
   "texts": [
@@ -627,17 +648,17 @@
    {
     "doc": "paper5",
     "label": "Paper 5, ff. 72r-73v",
-    "transcription": "medellin_transcription_2.txt",
-    "decryption": "medellin_decryption_2.txt",
+    "transcription": "medellin_transcription_3.txt",
+    "decryption": "medellin_decryption_3.txt",
     "contemporary": "medellin_clear_copy_f75r.txt",
-    "reading": "medellin_reading_2.md",
+    "reading": "medellin_reading_3.md",
     "reading_section": "Paper 5",
-    "translation": "medellin_translation_2.md",
+    "translation": "medellin_translation_3.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.839,
+    "read_share": 0.876,
     "cipher_words": 330,
-    "holes": 53,
+    "holes": 41,
     "floor_used": false,
     "summary": "Medellín has not seen the letter that Don Juan wrote to Zaragoza. He gave back a paper of Don Juan's for the King that had no proper address, and he is glad to be away from the palace.",
     "reading_review": {
@@ -651,18 +672,18 @@
    {
     "doc": "paper6",
     "label": "Paper 6, f. 660r",
-    "transcription": "medellin_transcription_2.txt",
-    "decryption": "medellin_decryption_2.txt",
-    "reading": "medellin_reading_2.md",
+    "transcription": "medellin_transcription_3.txt",
+    "decryption": "medellin_decryption_3.txt",
+    "reading": "medellin_reading_3.md",
     "reading_section": "Paper 6",
-    "translation": "medellin_translation_2.md",
+    "translation": "medellin_translation_3.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.812,
-    "cipher_words": 101,
-    "holes": 19,
+    "read_share": 0.91,
+    "cipher_words": 100,
+    "holes": 9,
     "floor_used": false,
-    "summary": "The writer has heard of the journey to Aragon. It is not announced, and the cardinal is pressed to come, even if only for three or four days.",
+    "summary": "The writer told the cardinal what he had heard of the journey to Aragon, and that the cardinal would be one of those to go. It is not announced yet, and the cardinal is pressed to come, even if only for three or four days.",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #4392 (AI agent, for the maintainers); not a person",
