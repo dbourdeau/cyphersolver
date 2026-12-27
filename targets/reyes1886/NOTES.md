@@ -226,3 +226,6 @@ key agrees with them on 566 of 576 sure occurrences (conditional agreement, same
 groups confirmed on the earlier pairs recur, 51 times, none contrary. Groups 12, 82 and 53 get no new sure occurrence.
 66 stands for "ll" (ellas, lleva, Valle; seen by eye, the script only takes "ch" as two letters). 58 is mostly s but not
 uniform. The count of 634.1 (7 of 12), the reading and the review are not changed.
+
+The same correspondence also used a second two-digit table, headed "Clave N° 1" (DLI.3.573, 576, 595, with
+contemporary translations): see `clave1_1885/`. It is not the table of 634.1.
