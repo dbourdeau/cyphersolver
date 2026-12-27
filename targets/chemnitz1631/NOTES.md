@@ -1,6 +1,6 @@
 # chemnitz1631: notes
 
-Status: in progress (maintainer review of 10 Dec 2026, round 33, PR #1679: Viktor Kvant's key table and reading give 84 of 89 cipher words (94.4%) with values from the row structure, 76 of 89 (85.4%) on glossed values alone (13 Dec 2026 update, PR #2174; 83 and 75 if sein on 00056 L2 stays siin as in the blind plate); under the bar either way, and his 18 relabels of the blind transcription are not yet checked on the images here, except the three signs on 00058L L3 checked on 13 Dec. Catalogue lead 2570 stays open.)
+Status: in progress, **81 of 89 cipher words (91.0%)** since 27 Dec 2026: our blind plate of 14 Dec contradicted three words counted as sure (*geschehen*, *wo*, *gewohnet*); see "Blind shape plate 14 Dec 2026". Before that (maintainer review of 10 Dec 2026, round 33, PR #1679: Viktor Kvant's key table and reading give 84 of 89 cipher words (94.4%) with values from the row structure, 76 of 89 (85.4%) on glossed values alone (13 Dec 2026 update, PR #2174; 83 and 75 if sein on 00056 L2 stays siin as in the blind plate); under the bar either way, and his 18 relabels of the blind transcription are not yet checked on the images here, except the three signs on 00058L L3 checked on 13 Dec. Catalogue lead 2570 stays open.)
 
 **Contributor's status: partial reading** (the outcome class in profile.json says the same). 89 cipher words in the two bare passages of images 55
 and 56: 68 sure, 11 probable, 10 on values restored from the sense. Sure + probable = 79/89 = 88.8 %, under the
@@ -131,9 +131,36 @@ tests in `verification/` (RFC 3161).
 - **Credits.** Kvant (with AI agents): key table, reading file, held-out tests, relabel list. The earlier transcription and
   reading are Brice Dudout's.
 
+## Blind shape plate 14 Dec 2026 (sign_check_1412/), reported 27 Dec 2026
+
+Brice Dudout answered a second blind plate on 14 Dec 2026; AI agents built and scored it. We did not report the result at the
+time, although it lowers the count. This section corrects that.
+
+- **Rule.** `REGLE-1412.md`, hashed before any thumbnail was cut (`MANIFEST-1412.sha256`; local record, no outside timestamp).
+  Ten figures, three hidden controls, values never shown. The rule says that each contradiction lowers the count by one word.
+- **Controls 3/3.** Rescored on 27 Dec from the raw letters and `POSITIONS-CH1412-1412.json`: `results.tsv`.
+- **Seven confirmed:** sein (18), wil (85), uerhanden (17), aufschlagen (78), uorath (36), aber on 56 L4 (24), nehmen (56).
+- **Three contradicted:**
+
+| word | place | reading file | blind answer | with that figure |
+|---|---|---|---|---|
+| gewohnet | 00055 L6 | 31 = g | 21 | s: the word breaks |
+| wo | 00056 L4 | 84 = o | 14 | i: the word breaks |
+| geschehen | 00056 L5 | 30 = c | 20 | q: the word breaks |
+
+  In all three places the blind transcription behind `holdout_v2.txt` had also given the contradicting figure, alone or as its first choice
+  (`relabel_checks.md`). The words may still be right in sense, with a slip of the writer or a blot; they are holes for the count.
+- **Count.** 84 - 3 = **81 of 89 = 91.0%** (image 55 38 of 40, image 56 43 of 49); **74 of 89 (83.1%)** on glossed values alone. Holes 5 to 8.
+- **Limits.** One reader. *sein* was read 14 on the plate of 27 Nov and 18 on this one, by the same reader; the rule of 14 Dec takes the
+  second answer. If *sein* is held as a hole, the count is 80 of 89 (89.9%). `build_1412.py` and `planche_lib.py`, also in the manifest, are
+  not included, nor are the images.
+- Viktor Kvant's files (`reading_00055_00056.tsv`, `relabel_checks.md`, `README.md`, `decryption.txt`) are his and are left as they are: they
+  still mark the three words as sure. The key and the held-out tests are not affected.
+
 ## Remaining gaps
 
-- image 55 and 56: 18 relabels of the blind transcription (relabel_checks.md) not checked on the images here - blocker: workable; Riksarkivet IIIF R0000624_00055, 00056 at full size
+- image 55 L6 gewohnet, image 56 L4 wo and L5 geschehen: contradicted by the blind plate of 14 Dec 2026 - blocker: illegible; one figure in each
+- image 55 and 56: of the 18 relabels of the blind transcription (relabel_checks.md), those not covered by the plates of 27 Nov and 14 Dec are not checked on the images here - blocker: workable; Riksarkivet IIIF R0000624_00055, 00056 at full size
 - image 56: ge{w}ehr, ungetre{w}e (the sign d for w, never glossed) - blocker: no-key-material; the sign is not glossed on 00057R or 00058L (fe{i}nd is sure since 13 Dec: t = i on 00058L L3)
 - unter{w}eilen (55), da{s}, d{e}m (56): the writer's slips, read as written - blocker: illegible
 - further Chemnitz letters in SE/RA/2106/F/XI/1392 - blocker: needs-physical-access; not digitised
