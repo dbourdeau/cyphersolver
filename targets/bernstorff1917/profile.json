@@ -447,6 +447,12 @@
    ],
    "what": "Checked all remaining doubtful glyphs, No. 207's 62 groups, and the pencil insertion 6064 5756 (429-430) on NARA M367 roll 166 frames 0785-0786 (plus Blue C cable [1]772, $173.37 fee, on frame 0789); verified double prefix 1+0+8609 = der Feinde at group 377, ran 240 permutation/block tests on Code 75 (no structure found by these tests; proposing a print slip 85753->85754 in Mendelsohn and [?geplant] for 85322, which conflicts with the FO gedraengt), collated No. 205 against Weimar National Assembly Inquiry Aktenstuecke I Nr. 56 and III Nr. 126, and inferred Code 75 cardinal-date and PA AA routing bounds (RZ 206 / RZ 207; dispatch on [?8] Jan 1917; Dec 1916 -> 1 Jan 1917 statutory candidates led by Mexico, a hypothesis) on No. 207.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "Read group 4003 of No. 205 as erst (key: erster) after the Berlin decipherment of 14 January 1917 (Aktenstücke zur Friedensaktion Wilsons, I, No. 56, OCR text). Rule hashed before applying it: of 25 marked words it accepts this one only. No. 205 144/151; Nos. 205, 206, 208, 209 together 462/486; No. 207 not counted.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -612,6 +618,13 @@
     "role": "historical research",
     "date": "2026-12-15",
     "note": "collated No. 205 against Weimar Inquiry Aktenstücke I Nr. 56 and III Nr. 126, FRUS 1917 Supp. 1 pp. 83/87, and NARA frame 0789; inferred Code 75 cardinal-date and PA AA routing bounds (RZ 206/207, 8 Jan dispatch, Dec 1916 -> 1 Jan 1917 statutory candidates led by Mexico, a hypothesis) on No. 207"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-27",
+    "note": "one word of No. 205: group 4003 read erst, after the Berlin decipherment of 14 January 1917 (Aktenstücke zur Friedensaktion Wilsons, I, No. 56); key unchanged (with AI assistance)",
+    "source": "https://archive.org/details/diedeutschenatio00germuoft"
    }
   ],
   "gaps": [
@@ -626,7 +639,7 @@
     "detail": "contemporary_tel208_de.txt (PAAA RZ 201/20380 page 298) gives the full Foreign Office text; remaining unvalued groups are two header groups (0229, 7759) and six multi-word phrase/stem groups (0200, 1083, 3003, 12681, 4117, 4109) awaiting a second Code 75 occurrence to fix their split"
    },
    {
-    "item": "No. 205: 4349, groups 125-128 and 131, and 4003 against the print's erst",
+    "item": "No. 205: 4349 and groups 125-128 and 131",
     "blocker": "workable",
     "detail": "more Code 75 text to confirm the split of 6436 0089 5051 5052 and 7325 on the 1917 decipherment phrase 'muß ich pflichtgemäß ... daß ich' (Weimar Inquiry Aktenstücke I Nr. 56)"
    }
@@ -650,9 +663,9 @@
      "note": "decode_code75.py reproduces 517 of 577 groups with a value (205: 141/147, 206: 129/130, 207: 32/62, 208: 63/86, 209: 152/152). One figure (group 152, 9782) checked on the NARA scan (M367 roll 166, frame 0785). The key for Nos. 207-208 is Lasry's reconstruction, not independently tested here. No. 205 read in part (0.947): German sentences, checked against Bernstorff's 1920 print; the holes are stated."
     },
     "summary": "Bernstorff reports that he has handed Lansing the memorandum on armed merchant ships and warns that acting on it before an understanding with Washington will wreck Wilson's peace mediation and bring a break with the United States; since Wilson decides everything, talks with Lansing are a formality. ww1ciphers.com record: https://www.ww1ciphers.com/message/nara-rg59-m367-r166-0785-no205-75 ; codebook: https://www.ww1ciphers.com/code/hat-75",
-    "read_share": 0.947,
+    "read_share": 0.954,
     "cipher_words": 151,
-    "holes": 8
+    "holes": 7
    },
    {
     "doc": "tel206",
