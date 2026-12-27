@@ -1,0 +1,227 @@
+{
+ "schema_version": 1,
+ "target": "louvreaf5158",
+ "title": "The lines of letters on two scribes' pen cases from Antinoé (Louvre AF 5158 and E 21249): not a cipher, a Roman calendar table",
+ "documents": [
+  {
+   "id": "AF5158",
+   "shelfmark": "Paris, Musée du Louvre, AF 5158 (X 3638), Antinoé tomb C 395",
+   "date": "500-599 (Louvre, on style)",
+   "year": 550,
+   "country": "Egypt",
+   "route": "unknown",
+   "language": "Greek",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Not a cipher: the letters are month initials and letter-numerals of the Roman calendar."
+   },
+   "length": {
+    "tokens": 60,
+    "distinct": 17,
+    "unit": "symbols",
+    "measured": false,
+    "file": "lines.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Omont's plate of 1898 (Internet Archive), the Louvre's web photographs and a Wikimedia Commons photograph",
+    "image_quality": "fair",
+    "notes": "60 entries: 12 months, five entries each. The unit counted is the entry (an initial or a numeral of one or two letters). The end of the December line is from Omont's print only."
+   },
+   "read": "not applicable"
+  },
+  {
+   "id": "E21249",
+   "shelfmark": "Paris, Musée du Louvre, E 21249 (MG 3750), Antinoé tomb C 494",
+   "date": "500-699 (Louvre)",
+   "year": 600,
+   "country": "Egypt",
+   "route": "unknown",
+   "language": "Greek",
+   "pages": 1,
+   "cleartext_in_document": "unknown",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "The same calendar table, legible in part."
+   },
+   "length": {
+    "tokens": "unknown",
+    "distinct": "unknown",
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "The Louvre's web photographs",
+    "image_quality": "poor",
+    "notes": "Very worn. Lines for July to December read in part after the hypothesis; the first four lines illegible."
+   },
+   "read": "not applicable"
+  }
+ ],
+ "system": {
+  "types": [
+   "not a cipher"
+  ],
+  "symbol_kind": "letters",
+  "distinct_symbols": 14,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "summary": "No cipher: one line for each Roman month, with its initial, its days, and the days counted to the Nones, the Ides and the next Kalends in Greek letter-numerals.",
+  "notes": "Printed since 1898 as a Gnostic litany, Ephesian letters, lines without sense, a cryptogram or magical words."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Omont 1898, Perdrizet 1903 and 1911, Lefebvre 1907, DACL, Doresse 1951 and Coptic Encyclopedia, Rogozhina: none reads it. Not seen: Calament 1989 and 2005, Durand and Calament 2013, the exhibition catalogues of 2000 and 2015.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "none",
+  "human_role": "Daniel Bourdeau asked for unsolved Coptic ciphertexts and named the Coptic Encyclopedia entry on cryptography as a place to start; the work was done by Claude.",
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27",
+  "tools": [
+   "Pillow contrast enhancement",
+   "Internet Archive full-text search",
+   "Python calendar check"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "literature search",
+   "what": "Doresse's Coptic Encyclopedia entry names a pen case from Antinoé as an unread cryptogram; the object was found on the Louvre site as AF 5158.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "Letters of lines 1, 2 and 4-12 noted from enhanced Louvre photographs before any hypothesis; several letters ambiguous.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "hypothesis",
+   "what": "The first letters are the initials of the Roman months, the second entries their lengths; the remaining three are the counts to the Nones, the Ides and the Kalends.",
+   "result": "worked",
+   "technique": [
+    "repeat/pattern analysis",
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "literature search",
+   "what": "Omont's 1898 transcription found, then checked on the page image; it does not know of a calendar. Later mentions read: Perdrizet, Lefebvre, DACL, Doresse, Rogozhina.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "check_calendar.py on Omont's letters: 8 of 8 initials, 12 of 12 month lengths, 10 of 12 last figures; none of 200,000 random line orders does as well.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "Two separate agents transcribed the image crops without being told the object or the hypothesis. On AF 5158 the open sign in the third entry stands in lines 3, 5, 7 and 10 only, the months with the Nones on the 7th; on E 21249 the reader gave Ν for November with high confidence and could not read the upper lines.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "June, August and December read again on the 1898 plate: June agrees, August has 18 for 19, the end of December is effaced.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not a cipher",
+  "key": "not applicable",
+  "method": "not applicable",
+  "first_break": false,
+  "method_basis": "The letters are a table of the Roman months in plain letter-numerals: 58 of 60 entries are what the Julian calendar requires, and Omont's letters of 1898, printed with no calendar in mind, agree with it.",
+  "contribution": [
+   "transcription",
+   "catalogue correction"
+  ],
+  "verification": [
+   "key confirms",
+   "historical consistency",
+   "matched control"
+  ],
+  "credits": [
+   {
+    "who": "omont",
+    "role": "transcription",
+    "date": "1898",
+    "note": "Henri Omont published the case with a plate and a transcription of the lines."
+   },
+   {
+    "who": "doresse",
+    "role": "pointer",
+    "note": "His Coptic Encyclopedia entry on cryptography names the case as an unread cryptogram; that is how it was found."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "AF5158",
+    "label": "AF 5158, the twelve lines",
+    "transcription": "lines.tsv",
+    "reading": "reading.txt",
+    "state": "not prose",
+    "language": "grc",
+    "summary": "A table for the twelve Roman months: length of the month and the days counted to the Nones, the Ides and the next Kalends. January: 31 days, 4, 8, 19.",
+    "read_share": 1.0
+   }
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "lines.tsv: 60 entries on AF 5158, one of them (the last of December) from Omont's print only. E 21249 is not counted.",
+  "gaps": [
+   {
+    "item": "E 21249: lines 1-4, the line ends and the band of letters at the top",
+    "blocker": "illegible",
+    "detail": "Worn on both photographs seen."
+   },
+   {
+    "item": "AF 5158: end of the December line",
+    "blocker": "illegible",
+    "detail": "Omont's 17 not verified; the calendar requires 19."
+   }
+  ],
+  "notes": "August is written 18 where the calendar requires 19; kept as written."
+ }
+}
