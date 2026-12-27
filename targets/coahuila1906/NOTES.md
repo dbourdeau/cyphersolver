@@ -1,6 +1,6 @@
 # coahuila1906: Coahuila state code telegrams on the Mexican Kickapoo affair, Múzquiz / Saltillo, 25 Jun - 27 Jul 1906 (NARA M862 roll 342)
 
-Status: read in part (Brice Dudout, 10 Nov 2026; partial reading explained: 82 coded words of the Guajardo/Cárdenas system, 43 certain, 34 probable, 3 restored, 2 unresolved, 77/82 = 93.9% read by sense without the restored words; by code groups 395/411 = 96.1%, 99.5% without T54 (recounted 2 Dec 2026 after the T35 reading of issue #1146); T54, 14 groups in another key, not read; key K1 partial by our protocol: held-out coverage 0.796 against at most 0.545 for 1,000 shuffled keys, pre-registered criterion > 0.80 not met).
+Status: read in part (Brice Dudout, 10 Nov 2026; partial reading explained: 82 coded words of the Guajardo/Cárdenas system, 46 certain, 31 probable, 3 restored, 2 unresolved; **46/82 = 56.1% sure words** (27 Dec 2026, see "Strict count and re-check" below; the earlier 77/82 = 93.9% counted the probable words as read); by code groups given a reading, probables included, 395/411 = 96.1%, 99.5% without T54 (2 Dec 2026, after the T35 reading of issue #1146); T54, 14 groups in another key, not read; key K1 partial by our protocol: held-out coverage 0.796 against at most 0.545 for 1,000 shuffled keys, pre-registered criterion > 0.80 not met).
 
 Contributed by Brice Dudout (L'Europe chiffrée), with Claude Opus 5.5 agents. Catalogue entry **758** (Daniel's: found in the
 slice L word-hit triage of RG 59, frame check of 30 Oct and vetting of 2 Nov 2026, verdict "open"). No target existed for it
@@ -73,7 +73,7 @@ translator's pieces to complete it; **restored** = a coded value contradicts the
 sense. By code groups (round C01): 386/411 = 93.9%, 386/397 = 97.2% without T54. The governor's telegram T36 and Guajardo's
 T104 read in full. Unresolved: a‹86› and "aomang", "any" in T35 (a second accused and a phrase after "Bought suit"),
 ‹28› in T67. (Since 2 Dec 2026, "aomang" and "any" are read: section "T35: Román Galán" below; 82 words, 43 certain, 34
-probable, 3 restored, 2 unresolved, 77/82 = 93.9%; 395/411 groups.) Restored: *advice* in Conine's English T99 (the copy has "advil"), *quien lo* in T124 (two transmission faults).
+probable, 3 restored, 2 unresolved, 77/82 = 93.9%; 395/411 groups. Since 27 Dec 2026: 46 sure words of 82 = 56.1%, section "Strict count and re-check".) Restored: *advice* in Conine's English T99 (the copy has "advil"), *quien lo* in T124 (two transmission faults).
 
 Content: Governor Cárdenas orders the Jefe Político of Múzquiz to act with prudence and impartiality, the recommendations in
 favour of the American government's commissioners being lawful; Guajardo reports that Bentley (the Kickapoo agent) and
@@ -86,6 +86,50 @@ insolent; and he reports a band of mule thieves, two of them Kickapoo, heading f
 - T54 (Judge Valdés Llano, 14 groups 0x/5x/6x) - blocker: no-key-material; another key, too short alone; needs other telegrams of the judge (Archivo General del Estado de Coahuila, Saltillo, or the federal telegraph originals)
 - T35 a‹86› and T67 ‹28› - blocker: open-codes; 86 and 28 occur once; the Spanish original of T35 would settle them ("aomang" and "any" read 2 Dec 2026, issue #1146)
 - K1 not validated (0.796 against the 0.80 set in advance) - blocker: too-short; a new test needs fresh telegrams of Guajardo or Cárdenas in the same system
+- 31 probable words, holes on the strict count - blocker: too-short; 21 need letters that only the translator's English or the reader supplies, 7 rest on a value the other words do not fix (11 in Bentley, 15, 81, 91), 2 are one-letter words beside a hole, 1 has no group of its own; the Spanish originals or fresh telegrams in this system would settle them
+
+## Strict count and re-check (27 Dec 2026)
+
+**The old figure.** 77/82 = 93.9% counted the 34 probable words (`{x}`) as read. The README rule "Only sure words count as
+read" (19 Nov 2026) makes a probable word a hole. On the marks as they stood that gave 43/82 = 52.4%.
+
+**The re-check.** We then went through the 34 probable words and the 43 sure ones again with one rule (`recheck/RULE.md`,
+SHA-256 in `recheck/RULE.sha256`), written before its test was run (`recheck/recheck.py`). It was not written blind: the writer had read
+the reading and knew which words were candidates. In short: every coded letter by the frozen key, or by a later value
+that the *other* words fix without the word being judged; no letter supplied; one group for one word.
+
+| telegram | sure before | sure now | coded words |
+|---|---|---|---|
+| T35 | 9 | 8 | 20 |
+| T36 | 11 | 11 | 11 |
+| T53 | 4 | 4 | 8 |
+| T67 = T82 | 6 | 6 | 22 |
+| T99 | 3 | 7 | 9 |
+| T104 | 9 | 9 | 9 |
+| T124 | 1 | 1 | 3 |
+| **total** | **43** | **46** | **82** |
+
+- **Gained, needed and proceeding (T99).** No new evidence: a re-sort. They were marked probable as words "completed by the
+  translator's English pieces", but Conine wrote this telegram in English, so "ee" and "pro" are clear letters as sent, and the
+  coded letters are all in the frozen key.
+- **Gained, your and you (T99).** Group 11 taken as unknown, the other words that contain it (Bentley, haya, and the other of the two)
+  leave only *y*. Random words in their place leave a single letter in 1.5% and 0.7% of 10,000 draws.
+- **Lost, *a* (T35, 33).** A one-letter word whose limits depend on Román, which is probable.
+- **Not gained.** Bentley (T35, twice): without Bentley itself the other words allow f, n, s or y for 11. Bentley (T53): 91 occurs only
+  in that name. Haya, hasta: *h* is the only letter that fits, but random words do as well in 9% and 18% of draws, over the 5% limit
+  set in advance. Farther: eight letters fit. Ahí: 81 occurs once. Words that need la, es, en, si and the like from the translator's
+  English stay holes, however plain the sense.
+- **Control.** The same leave-one-out test on the groups of the frozen key returned a single letter 44 times, right 44 times.
+- **An error found.** T35 opens with one group 11, and our reading used it twice, for the *y* of Bentley and for a separate word
+  *y*. That *y* has no group of its own. It was and stays a hole; we keep 82 as the denominator.
+
+**The copy.** Apple Vision text recognition on the NARA frames, a reader that knew nothing of our text, and the OCR of the Senate
+print (vol. 2 pp. 1006-1012), a separate typesetting, were compared with the groups of the four gained words. Vision agrees on
+all of them; the print agrees except where its OCR is garbled (35 as 36, 98 as 08). An AI agent then looked at the frame: the groups are clean. That
+last look was not blind. Elsewhere the print's OCR has 90 where the frames have 99 in *hasta*, in both copies (T67, T82). None of the
+probable words depends on a doubtful typed figure, so another reading of the images would not raise the count.
+
+No key value, no frozen file, no class and no `reading_review` changes. T54 stays outside the count.
 
 ## Escalation
 
