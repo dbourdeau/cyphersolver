@@ -1,7 +1,7 @@
 # charles1677 — reading
 
 Full power of Charles XI for Bengt Oxenstierna and Johan Paulin Olivecrantz ("Olive Krantz" in the document), Nääs, 6 May 1677
-(Riksarkivet SE/RA/25.3/4/II/7/B, item b). Latin. Nine cipher passages (445 groups, 169 distinct; 443 and 168 without P8a) set inside the clear text.
+(Riksarkivet SE/RA/25.3/4/II/7/B, item b). Latin. Nine cipher passages (444 groups, 169 distinct; 442 and 168 without P8a) set inside the clear text.
 
 **Where the plaintext comes from.** A loose sheet kept with the full power (image 0004, left; the date *6 Maij 1677* on it is in pencil, in a later hand),
 gives the Latin of every cipher passage, with the clear words of the full power underlined between them
@@ -12,16 +12,18 @@ Marks (from scripts/reading.py over the group-by-group alignment): plain = every
 at least twice; {probable} = a group of the word occurs only once; [restored] = letters the cipher skips, taken from the
 sheet; ‹unresolved› = a group whose value conflicts with the rest of the key (writer's slip or open alignment).
 Words read with our key alone: 44 sure of 93 (284 of 699 letters); 39 probable; 4 restored; 6 unresolved.
-The text itself is not in doubt where the contemporary sheet gives it. Maintainer recount (round 28): 88 of 94 words read;
-the holes are the four words outside the sheet resting on single groups ({Superioris} and {Inferioris} of Lusatia,
-[Sclavonicae], {penitus}), P8a and the slip in ‹Superioris› of Silesia.
+(The *et* of P7 has since proved to be a clear ampersand; see NOTES.)
+The text itself is not in doubt where the contemporary sheet gives it. Recount of 27 Dec 2026: 89 of 93 words read;
+the holes are [Sclavonicae], {penitus}, P8a and the slip in ‹Superioris› of Silesia. {Superioris} and {Inferioris} of
+Lusatia, outside the sheet and each with one group seen only once, count as read because texts of 1676 and 1679 print the
+same clause (period_parallel.md). Before: 88 of 94 (maintainer, round 28).
 
 ## Deviations of the cipher from the sheet (text the sheet does not give)
 - P1, v4.L01: the cipher has **ac** (code 43, also *ac Superioris*) where the sheet writes *et*: *Serenissimum ac Potentissimum*.
 - P1, v4.L13–14: the cipher has **ac Superioris et Inferioris Lusatiae, Dominum Marchiae Sclavonicae** where the sheet
   writes only *Schlavoniae*. This is the Emperor's official style; read with the key built on v4.L01–L12, aligned on the
   printed form of Leopold I's title.
-- P7: the cipher has **penitus** (279 pe, 210 ni, 318 tu, 329 s) between *Nostra* and *consentanea*; the sheet omits it.
+- P7: the cipher has **penitus** (279 pe, 210 ni, 316 tu, 329 s) between *Nostra* and *consentanea*; the sheet omits it.
 - P8a: **185.445** between clear *reducenda* and clear *et* is not on the sheet; 185 is aligned as *west* in P6
   (single occurrence), 445 occurs once. ‹unresolved›.
 - v4.L08: 179 (= in, 5 times) stands where *pe* of *Superioris* is wanted: writer's slip for 279 (pe).
@@ -37,7 +39,7 @@ Clear text of the full power around each passage in italics.
 *reducendae addictam constanter foveamus.* … *Eisque plenam facultatem ac potestatem conferimus, sive simul sive in unius absentia ipsorum alteri in supranominato Negotio cum*
 **P5** {altememorati} Imperatoris
 *et Ejus Confoederatorum plena itidem potestate munitis Ministris conjunctim vel seorsim congrediendi, atque de honesta et secura tranquillitate*
-**P6** {Legibus} {pacis} {Westphalicae} *praesertim* **P7** qua partem ‹et› jura Nostra {penitus} ‹consentanea› *reducenda* **P8a** ‹185.445› *et* **P8** {reducta} ‹specialique› {foedere} [firmanda] [stabiliendaque]
+**P6** {Legibus} {pacis} {Westphalicae} *praesertim* **P7** qua partem *&* jura Nostra {penitus} ‹consentanea› *reducenda* **P8a** ‹185.445› *et* **P8** {reducta} ‹specialique› {foedere} [firmanda] [stabiliendaque]
 *agendi tractandi et concludendi, eaque omnia perficiendi, quae ad exortorum dissidiorum plenam compositionem et dictae Pacis atque amicitiae pristinae sinceram et omnimodam redintegrationem eandemque in futurum roborandam conducere videantur. …
 Dabantur in Castris Nostris ad Nääs die 6 Mensis Maii Anno Millesimo Sexcentesimo Septuagesimo Septimo. Carolus.*
 

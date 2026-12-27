@@ -9,7 +9,7 @@ spread between Us and **P1 the Most Serene and Most Powerful Prince and Lord, Lo
 August, King of Germany, Hungary, Bohemia, Dalmatia, Croatia and Slavonia, Archduke of Austria, Duke of Burgundy,
 Brabant, Styria, Carinthia and Carniola, Margrave of Moravia, Duke of Luxemburg and of Upper and Lower Silesia, of
 Württemberg and Teck, Prince of Swabia, Count of Habsburg, Tyrol, Kyburg and Gorizia, Landgrave of Alsace, Margrave of
-the Holy Roman Empire, of Burgau and of {Upper} and {Lower} Lusatia, Lord of the March of {Slavonia}, of Port Naon and
+the Holy Roman Empire, of Burgau and of Upper and Lower Lusatia, Lord of the March of {Slavonia}, of Port Naon and
 of Salins, and the whole Empire**, and their other confederates, nevertheless keep constantly the same mind devoted to
 restoring tranquillity either **P2 with the Emperor alone** or **P3 together with the Emperor** and His
 **P4 confederates**. …

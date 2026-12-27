@@ -2,7 +2,8 @@
 
 Contributed by Brice Dudout (PR #1563), with Claude agents; lead: catalogue 454 (Daniel Bourdeau, Riksarkivet sweep).
 Outcome (maintainer review, 9 Dec 2026, round 28): key recovered based on adjacent plaintext (the contemporary sheet);
-read in part, 88 of 94 cipher words (0.936); every remaining hole is blocked from outside (see Remaining gaps).
+88 of 94 cipher words then, 89 of 93 (0.957) since 27 Dec 2026 (see Recount); every remaining hole is blocked from
+outside (see Remaining gaps).
 
 **Document.** Riksarkivet, Stockholm, Originaltraktater med främmande makter, Tyskland II (Kejsaren), Fredsfördrag med tillägg,
 SE/RA/25.3/4/II/7/B, item b: full power of Charles XI for Bengt Oxenstierna and Johan Paulin Olivecrantz (spelt "Johannem Paulin Olive Krantz" in the
@@ -14,11 +15,12 @@ ad Nääs", 6 May 1677. Latin, 3 pages, sealed, signed *Carolus*, countersigned 
 0002–0003 the 1676 power, 0004 left: a loose sheet; its date "6 Maij 1677" is in pencil, in a later hand (probably an archivist), not a date of the time; 0004 right and 0005: the 1677 power; 0006 back cover).
 Original in the Swedish National Archives (Riksarkivet), SE/RA/25.3/4/II/7/B. No image is included in this tree.
 
-**Cipher.** 445 numbered groups (1–3 figures, plus one written 1296) in nine passages inside the clear Latin, 169 distinct
-groups (transcription_charles1677.tsv). Without the two groups 185.445 of P8a, which the sheet does not give, 443 groups and
-168 distinct: the alignment and the counts below use these 443. A syllabic nomenclator with homophones: single letters, two- and three-letter syllables (ss, st, chi, iu, idu, eui,
+**Cipher.** 444 numbered groups (1–3 figures, plus one written 1296) in nine passages inside the clear Latin, 169 distinct
+groups (transcription_charles1677.tsv). Without the two groups 185.445 of P8a, which the sheet does not give, 442 groups and
+168 distinct. The alignment, the validation and the group counts below are of 9 Dec 2026 and use 443: they took the clear
+ampersand of P7 for a group 84. A syllabic nomenclator with homophones: single letters, two- and three-letter syllables (ss, st, chi, iu, idu, eui,
 yri), many nulls. Large parts follow alphabetical order (200 m, 201 ma, 202 me, 203 mi, 204 mo, 207 n, 208 na, 209 ne, 210 ni,
-211 no, 212 nu; 277 p, 278 pa, 279 pe, 283 po, 284 pr; 289 r, 290 ra, 291 re, 292 ri, 293 ro; 310 te, 311 ti, 312 to, 318 tu),
+211 no, 212 nu; 277 p, 278 pa, 279 pe, 283 po, 284 pr; 289 r, 290 ra, 291 re, 292 ri, 293 ro; 310 te, 311 ti, 312 to, 316 tu),
 with homophones elsewhere in the range (e.g. a = 11, 42, 72, 137; e = 76, 110; u = 322, 342). No Swedish chancery key of the 1670s
 is online (SE/RA/202 Chifferklaver not digitised), so the key was not checked against an archive key.
 
@@ -35,7 +37,7 @@ v4.L01–L14 only; held-out = v5.L01–L02 and P2–P8 (156 groups, 222 letters 
 (HOLDOUT-CHOICE.md, RFC 3161 timestamp DigiCert 2026-12-09 07:01:53 GMT); PREREG frozen and timestamped 07:14:18 GMT; one run.
 **Result: S = 0.581 (Levenshtein similarity), best of 200 shuffled keys 0.131 (mean 0.069); threshold 0.85 not met (FAIL).**
 Cause: homophony; only 69 % of the held-out groups had been seen in training. Most misses are unseen groups; three training values were wrong or
-incomplete in the held-out text (66 ca for c, 33 cri for c, 84 er for et). The key does not pass the bar on its own. The class therefore
+incomplete in the held-out text (66 ca for c, 33 cri for c, 84 er for et; the last was the ampersand, not a key fault). The key does not pass the bar on its own. The class therefore
 rests on the contemporary sheet: key recovered based on adjacent plaintext.
 
 **Counts** (scripts/reading.py, alignment_full.tsv): 443 groups (P8a excluded); 345 groups carry a value seen at least twice, 63 a value seen
@@ -43,8 +45,9 @@ once, 28 nulls, 7 conflicts. Words: 44 sure, 39 probable, 4 restored, 6 unresolv
 
 **Prior art** (checked 9 Dec 2026): not on DECODE (search to run there: "Nijmegen", "Nimwegen", "Oxenstierna", "Olivecrantz",
 "Karl XI"); no Cryptiana page; no Lasry item; no target or PR in this repository. Not checked: whether the 1677 power is
-printed in clear in *Actes et mémoires des négociations de la paix de Nimègue* (1679–1680) or in Dumont, *Corps universel
-diplomatique* VII/1 (with the Swedish–Imperial treaty of 5 Feb 1679), and the copies in Bodleian, MS Clarendon 110.
+printed in clear in *Actes et mémoires des négociations de la paix de Nimègue* (1679–1680), and the copies in Bodleian, MS
+Clarendon 110. Checked on 27 Dec 2026: Dumont, *Corps universel diplomatique* VII/1, prints with the Swedish–Imperial peace of
+5 Feb 1679 the power of 12 April 1676, not this one.
 
 **History.** In May 1677, at war with Denmark and Brandenburg and allied to France, Charles XI empowered his Nijmegen envoys to
 treat with the Emperor and his allies. The cipher does not hide a plan for a separate peace: the same power says in clear that the
@@ -79,17 +82,30 @@ validation/SHA256SUMS also covers em_align.py, align.py, slip.txt and slip_train
   letter, random keys at best -3.883, shuffled refits at best -2.527). It shows that the alignment is not chance; it
   does not replace the failed held-out test, because the key was fitted to the same text.
 
+## Recount (27 Dec 2026)
+
+- Down: Brice Dudout, given enlarged signs without the reading, saw a clear ampersand where the transcription had
+  "84?" (P7, *partem & jura*). It is not a cipher group, so *et* leaves the count: 87 of 93. On the same sheet he read 316,
+  not 318, in *penitus*; that word stays a hole. He answered 3 of 3 hidden controls correctly (16 Dec 2026, one reader; he also
+  noted a stroke joined to the ampersand).
+- Up: *Superioris* and *Inferioris* of the Lusatia clause have period parallels in the same words and order
+  (period_parallel.md, with the rule): 89 of 93 = 0.957.
+- *Sclavonicae* has the same parallels but lacks a letter in the cipher, *penitus* has none, P8a is unread and the first
+  *Superioris* is a writer's slip under a rebuilt key: four holes.
+- `scripts/`, `validation/` and `validation.tsv` are left as they were on 9 Dec 2026. The failed held-out test stands.
+
 ## Transcription doubts
 
 - 158 (v4.L05), first read 15θ - read: 158; checked: image (contributor, enlarged crop), decode (gives ge in Regem, as on the sheet); images not seen in the review.
 - 208? (v5.L01, twice) - read: 208 (na); checked: image (contributor, marked ?), decode (Naonis, Salinarum, as on the sheet); images not seen in the review.
-- 84? (v5.R03-05) - read: 84 (er, for et); checked: image (contributor, marked ?), decode (et jura, as on the sheet); images not seen in the review.
+- v5.R03-05, sign read 84? before - read: &, an ampersand in clear; checked: image (reading sheet, 16 Dec 2026), decode (et jura, as on the sheet); settled.
+- v5.R03-05, group of penitus read 318 before - read: 316 (tu); checked: image (same sheet), decode (between 312 to and 317 ty); settled.
 - 1296? (v4.L11, written without a dot) - read: one group valued lan, probably two groups 129.6; checked: image (contributor, marked ?), decode (the lan of Landtgravium, as on the sheet); images not seen in the review.
 
 ## Remaining gaps
 
-- Lusatia clause outside the sheet (P1, v4.L13-v5.L01): the second Superioris, Inferioris, Sclavonicae - blocker: needs-physical-access; each rests on one group seen only once (353, 90, 167); the Swedish chancery key registers (Riksarkivet SE/RA/202, Chifferklaver) are not digitised.
-- P7, penitus (318 tu, seen once) - blocker: needs-physical-access; not on the sheet; same key registers.
+- Sclavonicae, outside the sheet (P1, v5.L01) - blocker: needs-physical-access; one group seen only once (167) and no a before the last e; the Swedish chancery key registers (Riksarkivet SE/RA/202, Chifferklaver) are not digitised.
+- P7, penitus (316 tu, seen once) - blocker: needs-physical-access; not on the sheet; same key registers.
 - P8a, 185.445 - blocker: needs-physical-access; not on the sheet, 445 occurs once; extent unknown.
 - v4.L08, the first Superioris (179 for 279) - blocker: illegible; a writer's slip, clear on the image; the sheet gives the word.
 
@@ -99,7 +115,7 @@ validation/SHA256SUMS also covers em_align.py, align.py, slip.txt and slip_train
   this key in the folder.
 - [x] clear-pages: the loose sheet with the plaintext of every passage is the clear page, used.
 - [x] known-keys: no Swedish chancery key of the 1670s is online (SE/RA/202 not digitised); none on DECODE.
-- [n/a] print: a printed text of the power (*Actes et mémoires de la paix de Nimègue*, 1679-80; Dumont VII/1; not
-  checked) would give its clear Latin, which the sheet already gives, not the values of 353, 90, 167, 318, 185 and 445.
-- [x] key-rebuild: the key was rebuilt by EM alignment on the sheet; the partly alphabetical order supports 318 tu.
+- [x] print: Dumont VII/1 checked on 27 Dec 2026 (machine text): the power of 1677 is not with the peace of 5 Feb 1679, but
+  the peace and the power of 1676 print the Lusatia clause (period_parallel.md). The *Actes et mémoires* were not opened.
+- [x] key-rebuild: the key was rebuilt by EM alignment on the sheet; the partly alphabetical order supports 316 tu.
 - [n/a] retry: no other text in this key survives here to give the single groups a second occurrence.
