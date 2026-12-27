@@ -10,7 +10,7 @@ content is not a new reading. What this folder adds is the key.
 - Key fitted on the runs up to "para el" (24 groups, no conflict), then applied to the rest: 37 of 38 groups it
   knows agree with the clear text; 200 permuted keys reach 13 at best. 62 groups in the test part, 24 of them on
   groups the fit part did not hold. The one miss is 87 where "asuntos" needs a t (87 is v elsewhere; perhaps 89).
-- `key.tsv` is then refitted on the whole telegram (48 groups).
+- `key.tsv` is then refitted on the whole telegram (43 groups).
 - Numbers ending in the same figure give the same letter inside a set of rows (11, 21, 91 = a; 31, 81 = s;
   35, 85 = u), as in the 1891 table.
 
