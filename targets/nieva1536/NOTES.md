@@ -32,6 +32,7 @@ Carlos Ortega (coforfe), with Claude Code, set lines 12-16 aside, made the table
 - On lines 12-16 the repository's Spanish model gives -2.41 per letter; the best of 500 shuffled tables gives -4.44.
 - `docs/_validate.py` on all lines ([pairs](validation.tsv)): -2.16 per letter, verdict pass. The solver, started from random tables, reached the same score to two decimals; on shuffled signs its best was -3.74.
 - 27 December 2026: all 16 lines compared with the image of f. 36r in the contributor's repository (`docs/img/papel_en_cifra.jpg`, 1236 x 1400), by an AI agent for Brice Dudout that knew the text. No sign differs from `transcription.txt`. The 13 words were enlarged one by one; see the next section.
+- 27 December 2026: Carlos Ortega looked at the 13 words again on the BNE image, enlarged 3 to 4 times, separately from Brice Dudout's check (issue #4272, [figure](https://github.com/coforfe/carta-nieva-1536/blob/main/docs/img/revision_13_palabras.jpg)). The result is the same: all 13 are slips on the paper. On *ginba* the two differ a little: Ortega sees a stain over *g i* but no room for another sign.
 - No person has checked the signs or the reading.
 
 ## The 13 words on the image

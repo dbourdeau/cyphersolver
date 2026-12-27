@@ -30,7 +30,7 @@ Carlos Ortega (coforfe), with Claude Code, set f. 299v aside, solved f. 299r by 
 
 ## Guesses not used in the reading
 
-Made by the review from the key output, to be looked at on the image: *serrurfe* (299r.13) for *seruirle*; *asegurue* (299r.12) for *asegure*; *siemere* (299r.12) for *siempre*; *noades* (299v.03) for *nouedades*.
+Made by the review from the key output: *serrurfe* (299r.13) for *seruirle*; *asegurue* (299r.12) for *asegure*; *siemere* (299r.12) for *siempre*; *noades* (299v.03) for *nouedades*. The contributor looked at the four places on the image, enlarged 3 to 7 times (27 December 2026, issue #4274, [figure](https://github.com/coforfe/carta-saboya-1607/blob/main/docs/img/conjeturas_4274.jpg)): the signs are as transcribed. So each guess needs a slip on the paper, by the encipherer or by the copyist. They stay outside the count.
 
 ## Prior work
 
@@ -54,7 +54,7 @@ None found by the contributor. Archives and printed editions were not checked. T
 - [x] known-keys: the cipher of 1606 (Tomokiyo) is another system
 - [ ] print: archives and printed editions not checked
 - [x] key-rebuild: every sign has a value
-- [ ] retry: a second reading of the signs, blind to the first
+- [ ] retry: a second reading of the signs, blind to the first (four words looked at again on 27 December 2026: no sign changes; the contributor has seen the key, so somebody else must do it)
 
 ## Provenance and licence
 
