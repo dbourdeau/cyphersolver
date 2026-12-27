@@ -1,6 +1,6 @@
 # Amerongen to the Prince of Orange, October 1672 to February 1673: four letters with cipher (Nationaal Archief 1.01.02, inv. 8564)
 
-Status: read in part. By the letter rule of `crommon1672` and the word codes known before each letter: 168 of 215 cipher words (78.1%) in the two letters counted. The texts were already known: the clear words of the time stand beside the numbers, or in a draft on the facing scan. This is no first reading.
+Status: no write-up (the texts were known at the time). Read in part: by the letter rule of `crommon1672` and the word codes known before each letter: 168 of 215 cipher words (78.1%) in the two letters counted. The texts were already known: the clear words of the time stand beside the numbers, or in a draft on the facing scan. This is no first reading.
 Key state: partial. The letter rule is complete; 66 word codes are known, all from the clear words.
 
 Amerongen was envoy with the Elector of Brandenburg. These letters stood in `crommon1672` until 27 December 2026. They have a folder of their own because they use another word list: *van* is 750 here and 573 in the Maastricht letter, *doen* 469 and 371, *trouppes* 738 and 564. The letter rule is the same.
