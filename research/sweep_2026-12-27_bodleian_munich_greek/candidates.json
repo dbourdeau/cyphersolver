@@ -1,0 +1,74 @@
+[
+ {
+  "year": 1320,
+  "date": "after c. 1310-1325 (note by a later owner)",
+  "title": "Eight cipher signs written twice, Bodleian MS. Barocci 27 ff. 58r and 85r",
+  "correspondents": "unknown owner of a Greek book",
+  "place": "unknown (Cyprus?)",
+  "language": "Greek?",
+  "region": "Other",
+  "period": "unknown",
+  "shelfmark": "Oxford, Bodleian Library, MS. Barocci 27",
+  "folio_note": "ff. 58r and 85r, head of the page",
+  "cls": "C",
+  "status": "unread",
+  "why": "N. Wilson's catalogue calls it 'Unintelligible cryptography'; no reading found",
+  "importance": 2,
+  "solvability": 1,
+  "difficulty": 5,
+  "score_note": "eight signs, pattern ABCBDAEF, the same row twice: too short to solve alone",
+  "verify": "look for the same signs in other books of the same owner",
+  "links": [
+   {
+    "label": "Bodleian medieval catalogue",
+    "href": "https://medieval.bodleian.ox.ac.uk/"
+   }
+  ],
+  "seen": "image",
+  "source": "Bodleian medieval catalogue text search, 27 Dec 2026",
+  "prior_art": "catalogue only; listed here before in research/oldest/scan_2026-09-23/france_england_mss.md",
+  "needs_archive_scan": "no",
+  "access_note": "open images on Digital Bodleian",
+  "decode_ids": []
+ },
+ {
+  "year": 1500,
+  "date": "not established: notes by a later owner in a book of s. XV 3/4 (Pinakes; Hardt says s. XIV), before or after it came to J. J. Fugger",
+  "title": "Seven lines in Greek letters that are not words, Munich Cod.graec. 288, last written page",
+  "correspondents": "unknown owner of a Greek medical handbook (John the Archiater)",
+  "place": "unknown",
+  "language": "Greek? (vernacular)",
+  "region": "Other",
+  "period": "1497-1559",
+  "shelfmark": "München, Bayerische Staatsbibliothek, Cod.graec. 288",
+  "folio_note": "last written page, bsb00049972 image 224, lines 6-12; folio number not visible",
+  "cls": "A",
+  "status": "unread",
+  "why": "111 signs, 19 kinds, Greek letters and a few other signs, among plain cursive Greek notes of accounts and papers; no reading found",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 4,
+  "score_note": "simple substitution searched with two models and eight ways of taking the signs S and A: best -2.2 to -2.5 a letter, where a true text should give about -1.75; shuffled copies mostly -2.65 to -3.3. Different variants give different keys. Some signs doubtful (transcription with positions in codgraec288_transcription.tsv)",
+  "verify": "better image or the original (the scan is a 1703 px microfilm copy); the modern catalogue, Molin Pradel and Hajdu, vol. 5 (2019); an expert reading of the plain notes on images 219-224 for date and place",
+  "links": [
+   {
+    "label": "BSB image",
+    "href": "https://www.digitale-sammlungen.de/en/view/bsb00049972?page=224"
+   },
+   {
+    "label": "Biblissima record",
+    "href": "https://iiif.biblissima.fr/collections/manifest/18c8d532b31df2f95d7706ab8482f66964fb8fd0"
+   },
+   {
+    "label": "Pinakes",
+    "href": "https://pinakes.irht.cnrs.fr/notices/cote/44735/"
+   }
+  ],
+  "seen": "image",
+  "source": "end-leaf sweep, 27 Dec 2026",
+  "prior_art": "Pinakes (Diktyon 44735) and Hardt do not mention it; known.py no hit; DECODE search 0 rows. Not opened: Molin Pradel and Hajdu, Katalog vol. 5 (2019); Zipser 2009 pp. 18-19; Capone Ciollaro 2006; Repertoire 1763g",
+  "needs_archive_scan": "no",
+  "access_note": "open images, low resolution",
+  "decode_ids": []
+ }
+]

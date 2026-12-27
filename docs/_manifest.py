@@ -2539,6 +2539,26 @@ PAGES = [
          blurb='An undated cipher slip to the Signoria of Siena (Concistoro 2308 fasc. 2 no. 25, DECODE R4813), 496 signs in 22 shapes on a running stroke. No filed key fits; the key was recovered from the ciphertext alone, and 96.2% of the signs fall in words that make Italian sense: a lord will ride by Lajatico, Radicondoli and Casole, and Siena is to lay in bread and fodder.',
          quote='&ldquo;e l&rsquo;altro d&igrave; sarano a Radichondoli, e per quello paese e ancho a Chasole&rdquo;',
          rights='Manuscript images: Archivio di Stato di Siena, Concistoro 2308, via DECODE R4813'),
+    dict(slug='termini321', footer_date='December 2026', label='Gravestone in cipher, IG XIV 321', year='4th century?', y=350, place='Termini Imerese, Sicily', st='solved', stt='external key matched',
+         title='Pompeis Hagnos: a Greek gravestone in cipher (IG XIV 321)',
+         blurb='Nineteen letters on a marble slab from Sicily were called clear but beyond interpretation in 1890. In the usual Greek numeral cipher they are an epitaph for Pompeis Hagnos, who lived 18 years. An earlier solution was not found but is not excluded. No person has checked the reading.',
+         quote='Pompeis Hagnos lived 18 years',
+         rights='Notizie degli Scavi 1879 p. 20 and IG XIV (1890) p. 57, public domain'),
+    dict(slug='barocci233', footer_date='December 2026', label='Forty-five homilies, Barocci 233', year='about 1300 or later', y=1300.5, place='Unknown (Bodleian Library, Oxford)', st='solved', stt='external key matched',
+         title='Forty-five homilies: a cipher note in Barocci 233 (Oxford)',
+         blurb='On the last page of a Greek volume of sermons somebody wrote two sentences in the usual numeral cipher: a prayer, and a count of the homilies in the book, which is right. Small clear letters above part of the note agree. No person has checked the reading.',
+         quote='This book has forty-five homilies',
+         rights='Oxford, Bodleian Libraries, MS. Barocci 233, f. 379v (image detail via Digital Bodleian, CC BY-NC 4.0)'),
+    dict(slug='sinaigr362', footer_date='December 2026', label='Golden Rule in dots, Sinai gr. 362', year='undated (15th to 17th century?)', y=1550.6, place='Sinai, St Catherine&rsquo;s Monastery', st='solved', stt='key from adjacent plaintext',
+         title='The Golden Rule in dots: a cipher note in a Sinai manuscript (gr. 362)',
+         blurb='A line of Greek on a back flyleaf has a few letters replaced by dots. The plain letters around them give the key, and the verse is known in clear from a manuscript of 982: the Golden Rule. One torn sign stays open. No person has checked the reading.',
+         quote='Do not wish to do to another',
+         rights='St Catherine&rsquo;s Monastery, Sinai gr. 362, via the Library of Congress microfilm (linked, not reproduced)'),
+    dict(slug='reims1269', footer_date='December 2026', label='School couplet, Reims 1269', year='13th century', y=1250.4, place='Reims', st='solved', stt='external key matched',
+         title='As many flowers: a school couplet in two ciphers (Reims 1269)',
+         blurb='A catalogue of 1904 printed four odd lines from a 13th-century collection of school verse and thought of cryptography. Dots stand for the vowels in the first line, the next letter in the second. The couplet stands in plain Latin in the same column. No person has checked the reading.',
+         quote='As many flowers as rise from the earth in springtime',
+         rights='Reims, Biblioth&egrave;que Carnegie, ms. 1269; catalogue of 1904, p. 367, public domain'),
     dict(slug='vatgr909', footer_date='December 2026', label='Ananias the monk, Vat. gr. 909', year='15th century (note)', y=1450.3, place='Unknown (Vatican Library)', st='solved', stt='known key applied',
          title='Ananias the monk: a cipher note in a Euripides manuscript (Vat. gr. 909)',
          blurb='Under the end of the <i>Trojan Women</i> a 15th-century hand wrote two lines of doubled Greek numerals. The catalogue of 1988 named the system but not the sense. Each pair adds up to a letter: &ldquo;Ananias, monk&rdquo;. No person has checked the reading.',
@@ -8716,3 +8736,7 @@ IMAGES['latin2335'] = ('latin2335_line.jpg', 'The coded line at the foot of f. 1
 IMAGES['coislin126'] = ('coislin126_signs.jpg', 'The prayer in invented signs, nine short lines', 'Biblioth&egrave;que nationale de France, Coislin 126 f. 86r, via Gallica')
 IMAGES['supplgrec223'] = ('supplgrec223_lead.jpg', 'The first riddle, lines 1 and 2, left part', 'Biblioth&egrave;que nationale de France, Suppl&eacute;ment grec 223 f. I, via Gallica')
 IMAGES['supplgrec636'] = ('supplgrec636_fox.jpg', 'The remedy on f. 137r, with the animals in cipher', 'Biblioth&egrave;que nationale de France, Suppl&eacute;ment grec 636 f. 137r, via Gallica')
+IMAGES['termini321'] = ('termini321_notizie.jpg', 'The first report of 1879, with the 19 letters', 'Notizie degli Scavi di Antichit&agrave; 1879, p. 20, via the Internet Archive')
+IMAGES['barocci233'] = ('barocci233_note.jpg', 'The note on f. 379v, with contrast raised', 'Oxford, Bodleian Libraries, MS. Barocci 233, f. 379v, via Digital Bodleian (CC BY-NC 4.0)')
+IMAGES['sinaigr362'] = ('sinaigr362_signs.png', 'The six signs, redrawn', 'Drawn here from Library of Congress, Greek Manuscripts 362 (00279380034-ms), frame 0242')
+IMAGES['reims1269'] = ('reims1269_catalogue.jpg', 'The cipher lines as printed in 1904', 'Catalogue g&eacute;n&eacute;ral des manuscrits des biblioth&egrave;ques publiques de France XXXIX (1904), p. 367, via the Internet Archive')
