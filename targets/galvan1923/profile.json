@@ -1,0 +1,236 @@
+{
+ "schema_version": 1,
+ "target": "galvan1923",
+ "title": "Fernando Torreblanca, San Francisco, to Antonio Galván Duque, Palacio Nacional, telegram no. 463, June 1923 (date inferred)",
+ "documents": [
+  {
+   "id": "no. 463",
+   "read": "read in part",
+   "shelfmark": "El Colegio de México, Biblioteca Daniel Cosío Villegas, Fondo Fernando Torreblanca, 2.10 Telegramas, MX CM_FCE 0009_2_2.10_0780_3_3, PDF p. 31 (stamped 184)",
+   "date": "no date on the copy; June 1923, probably 15 June (inferred)",
+   "year": 1923,
+   "country": "Mexico",
+   "route": "Fernando Torreblanca, San Francisco -> Antonio Galván Duque, Secretaría Particular, Palacio Nacional, Mexico City",
+   "places": {
+    "from": "San Francisco",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the copy and no clear copy in the file (all 33 pages looked at). The key comes from another telegram, Galván to Torreblanca of 16 June 1923 (MX CM_FCE 0009_2_2.10_0781, PDF p. 18), which its receiver deciphered in pencil."
+   },
+   "length": {
+    "tokens": 66,
+    "distinct": 17,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://repositorio.colmex.mx/downloads/qn59q6069#page=31",
+    "image_quality": "good",
+    "notes": "Copied by an AI agent, then by another that had not seen the first copy: all 66 letters agree. Two overstruck letters checked on an enlargement."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Reciprocal letter substitution in 13 pairs (a-k b-t c-j d-v e-w f-x g-m h-y i-z l-n o-s p-u q-r), typed in groups of five, with clear words between the groups.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 17,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "This repository (main bd9239e28d7), its pull requests and issues searched for Torreblanca, Pesqueira, Galván and Toteco on 26 Dec 2026; two public cipher projects cloned locally; web searches. No reading of no. 463. The key telegram of 16 June was deciphered by its receiver in 1923."
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling set the task and the rules, and saved the two record pages and their PDFs by hand from El Colegio de México's public repository. AI agents found the telegram and the key telegram in the saved files, copied them, applied and tested the key and wrote the folder. No person has checked the image or the reading.",
+  "tools": [
+   "targets/galvan1923/decode.py",
+   "targets/galvan1923/control.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "access",
+   "what": "Andrew Beling opened the record pages 5425kc98x and gh93h152d of El Colegio de México's public repository and saved the pages and their PDFs by hand. No agent or script opened that site.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Copied by an AI agent, then by another that had not seen the first copy: all 66 letters agree; the overstruck m of rpwmw and n of tnwko checked on an enlargement.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "The 13 pairs taken from Galván's telegram of 16 June 1923, which its receiver deciphered in pencil: key.tsv gives the pencil letter for all 140 cipher letters (control.py). 16 of the 17 cipher letters of no. 463 are seen there in the direction they are used; cipher d = v follows from the pairing (cipher v = d four times) and is seen on the telegram of 17 October 1923 to Pani.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "reading",
+   "what": "The key applied unchanged: 9 of 10 cipher words; favorable has one wrong letter (r for k).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Under key.tsv no. 463 scores -4.42; 1,000 shuffles of its letters under the same key: best -5.60; 1,000 random reciprocal keys: best -6.43 (control.py).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Free search over all reciprocal keys on the 66 letters alone (no crib): -4.29, the value of key.tsv for 63 of 66 letters; 40 shuffled copies, same search: best -4.86 (mean -5.29, sd 0.16). The search recovers 63 to 66 of 66 letters on 10 planted texts (control.py).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The key applied to the machine-read letter groups of the 14 files: about ten more telegrams of May to October 1923 (de la Huerta, Calles, Obregón, the Secretaría Particular) decode to Spanish; each has its clear copy or a pencil decipherment in the file. One, of 17 October 1923 to Pani, was checked on the image. No other telegram in this key lacks a clear copy.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "literature search",
+   "what": "Web searches for Toteco, Roberto V. Pesqueira and the telegram; the repository and two public cipher projects. Nothing on no. 463 or on the Toteco matter.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 66 tokens, 17 types, es-modern order 4: reading -2.513 per letter; Verdict: too short.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-26",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 66,
+   "types": 17,
+   "tokens_per_type": 3.88,
+   "score": -2.513,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "claimed per-occurrence score -2.513; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "first_break": true,
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "The key is taken from another telegram of the same correspondence, Galván to Torreblanca of 16 June 1923, which its receiver deciphered in pencil (key_telegram.txt). No reading of no. 463 was used. The same key reads other telegrams of 1923 that have clear copies in the files.",
+  "key_file": "key.tsv",
+  "key_evidence": "key.tsv gives the receiver's pencil letter for all 140 cipher letters of the 16 June telegram. 16 of the 17 cipher letters of no. 463 are seen there in the direction they are used; d = v rests on the pairing (v = d four times) and is seen under the receiver's pencil in the telegram of 17 October 1923 to Pani. A free search on no. 463 alone gives the key's value for 63 of 66 letters, above 40 shuffled copies (control.py). Too short for docs/_validate.py.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "sender or date identified"
+  ],
+  "fraction_read": 0.9,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 9 of 10 cipher words with every letter from the key; favorable (one letter wrong) is a hole. General holds a letter of doubtful shape (m or n); the shape first chosen from the image, before decoding, gives it, so the count from the image alone is also 9 of 10; without that word, 8 of 10.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-26",
+    "note": "Andrew Beling, with AI agents: saved the record pages by hand; transcription, key from the 16 June telegram, tests, reading, translation and history."
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "date": "2026-12-24",
+    "note": "The hunt of 23 Dec 2026 (research/hunt_2026-12-23/mexico) listed records 5425kc98x and gh93h152d among the Colmex files flagged and not opened."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "The word favorable (cipher rdsqk, r where k is wanted)",
+    "blocker": "needs-physical-access",
+    "detail": "The wrong letter is typed plainly on the only known copy, the Mexico City office's carbon; Torreblanca's draft or the San Francisco form would settle it."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "no. 463",
+    "label": "No. 463, June 1923: Torreblanca, San Francisco, to Galván Duque",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "Torreblanca asks Galván Duque to tell Roberto Pesqueira that the General thinks it advisable to accept a favourable settlement in the Toteco matter.",
+    "cipher_words": 10,
+    "holes": 1,
+    "read_share": 0.9,
+    "note": "From the image alone also 9 of 10; without General (a letter of doubtful shape), 8 of 10."
+   }
+  ]
+ }
+}
