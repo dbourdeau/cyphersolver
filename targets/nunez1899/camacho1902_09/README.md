@@ -3,6 +3,7 @@
 Hacienda word code (the code of this folder). Found, copied and matched by tox5tox5, with Claude, on 26 December 2026 (CC BY 4.0). The readings are the translations of the time; no code was broken.
 
 - [values.tsv](values.tsv): 1741 entries, 1481 different code words, with the record of each
+- [codes_1904.tsv](codes_1904.tsv): the code texts of the 35 telegrams of 2a.1904.14, sent by tox5tox5 on 26 December 2026 (#4198). Of the 1,012 places where values.tsv gives a word for one of these records, 1,006 have the word in the text; the other six are spellings. 66, 92 and 93 were compared with the scans
 - [telegrams.md](telegrams.md): thirteen of the telegrams with code, translation of the time and English
 
 | records (CEHM-Carso, CDLIV) | what | issue |
@@ -13,7 +14,24 @@ Hacienda word code (the code of this folder). Found, copied and matched by tox5t
 | 2a.1906.11.19; 2a.1908.16.23, 27, 29, 31; 2a.1909.15.18 | mines in Sonora, silver, the illness of the agent, printing | #4199 |
 
 ## Without a translation
-Read in part by tox5tox5 with these tables; the texts are in the issues and were not checked: 1902.8.51 (#4193), 1906.11.20, 1909.15.17 (four cables) and 1909.15.14 (#4199). They are not counted here.
+tox5tox5 sent the code texts of the cables of 1906 and 1909 on 26 December 2026 (#4199). [untranslated.tsv](untranslated.tsv) has them word by word, with the values of all the tables of the folder above this one. "Known" = has a value, or is in clear. 1902.8.51 (#4193) is still in its issue only. None of these cables is counted in a profile.
+
+| cable | words | known | state |
+|---|---|---|---|
+| 1906.11.20, 7 March 1906 | 57 | 50 (88 %) | read in part |
+| 1909.15.17, no. 71, 30 June 1909 | 27 | 24 | decoded, not read |
+| 1909.15.17, no. 169 | 50 | 39 (78 %) | decoded, not read |
+| 1909.15.17, no. 162 | 35 | 29 | decoded, not read |
+| 1909.15.17, no. 90 | 32 | 27 | decoded, not read |
+| 1909.15.14, 2 December 1909 | 210 | 81 have a value; how many of the others are in clear was not counted | decoded, not read |
+
+**1906.11.20.** [ ] = no value in the tables; the word inside is a proposal by tox5tox5 from the order of the code or from another ending.
+
+> Algunos Bancos [interesados] [hánme] [preguntado] ya varias [veces] si es cierto Gobierno ó Comisión Cambios están haciendo ventas pesos, y si se hará una próximo viernes. Si así fuese, convendría avisar [yerba] cada vez, y en todo caso decirle desde luego condiciones venta, si por pliego cerrado y con límite ó [al] mejor postor, para poder informar [interesados] aquí.
+
+> Some interested banks have already asked me several times whether it is true that the Government or the Exchange Commission is selling pesos, and whether a sale will be held next Friday. If so, it would be well to give notice [...] each time, and in any case to state the terms of sale at once, whether by sealed bid and with a limit or to the highest bidder, so that I can inform those interested here.
+
+The Spanish and the counts are the work of AI agents; no person has checked them. The first sheet of 1906.11.20 and no. 71 agree with the scans; the other sheets were not compared.
 
 ## Changed in the review
 - 1908.16.31 has *traste* (su), not *haste*. *Traste* is "su" in 1902 and 1904 too, so *haste* keeps its value 7 %.

@@ -1,9 +1,9 @@
-# ogazon1877: the word code of the Mexican War Ministry, 1877-1879, and nine telegrams (catalogue 11497, 11498, 11482, 11484 p. 36 and others)
+# ogazon1877: the word code of the Mexican War Ministry, 1877-1879, and fifteen telegrams (catalogue 11497, 11498, 11482, 11484 p. 36 and others)
 
-Status: in progress. Decoded, not read: 141 of 203 cipher words sure (69.5%) in nine telegrams; the others are probable, by their place in an alphabetical list and by the sense, or open.
+Status: in progress. Decoded, not read: 303 of 420 cipher words sure (72.1%) in fifteen telegrams; the others are probable, by their place in an alphabetical list and by the sense, or open.
 The key itself rests on clear copies of the time. No person has checked the images or the texts.
 
-From issues #4237 and #4252 by Joshua Farrow (warrofua) with Anthropic Claude, 26 Dec 2026, CC BY 4.0.
+From issues #4237 and #4252 by Joshua Farrow (warrofua) with Anthropic Claude, and #4348 and #4349 by tox5tox5 with Claude, all of 26 Dec 2026, CC BY 4.0.
 
 ## The documents
 
@@ -11,15 +11,21 @@ AHSEDENA, Fondo Operaciones Militares, on Memórica México. The scans are linke
 
 | id | shelfmark | date | from, to | catalogue | words sure |
 |---|---|---|---|---|---|
-| 11826-107 | exp. XI/481.4/11826, [PDF p. 107](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11826.pdf#page=107) | 9 July 1877 | Minister Ogazón to General Tolentino, Tepic | 11497 | 13 of 26 |
+| 11826-107 | exp. XI/481.4/11826, [PDF p. 107](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11826.pdf#page=107) | 9 July 1877 | Minister Ogazón to General Tolentino, Tepic | 11497 | 15 of 26 |
 | 11826-108 | the same, p. 108 (answer p. 109) | 9 July 1877 | the same | 11498 | 5 of 9 |
 | 9920-36 | exp. XI/481.4/9920, p. 36 | 26 May 1878 | Mier y Terán, Veracruz, to the Minister | 11484, one of three | 2 of 3 |
 | 12075-9 | exp. XI/481.4/12075, [PDF p. 9](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12075.pdf#page=9) | 18 Jul 1878 | Gen. Francisco Tolentino (Guadalajara, by way of León) to Minister of War (Mexico City) | 11482 | 24 of 27 |
 | 9920-19 | exp. XI/481.4/9920, [PDF p. 19](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9920.pdf#page=19) | 21 Apr 1878 | Gen. Francisco Tolentino (Guadalajara) to Minister of War (Mexico City) | 11482 | 10 of 15 |
-| 12075-4 | exp. XI/481.4/12075, [PDF p. 4](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12075.pdf#page=4) | 27 Mar 1878 | Gen. Francisco Tolentino (Guadalajara, by way of León) to Minister of War (Mexico City) | - | 6 of 8 |
-| 11837-14 | exp. XI/481.4/11837, [PDF p. 14](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11837.pdf#page=14) | 25 Jan 1878 | Luis Mier y Terán (Veracruz) to Minister of War (Mexico City) | - | 48 of 63 |
-| 11838-42 | exp. XI/481.4/11838, [PDF p. 42-43](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11838.pdf#page=42) | 18 Aug 1878 | Luis Mier y Terán to Minister of War (Mexico City) | - | 27 of 35 |
-| 11686-53 | exp. XI/481.4/11686, [PDF p. 53](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11686.pdf#page=53) | 7 Sep 1878 | J. Alonso Flores (Tampico) to Minister of War (Mexico City) | - | 6 of 17 |
+| 12075-4 | exp. XI/481.4/12075, [PDF p. 4](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12075.pdf#page=4) | 27 Mar 1878 | Gen. Francisco Tolentino (Guadalajara, by way of León) to Minister of War (Mexico City) | - | 7 of 8 |
+| 11837-14 | exp. XI/481.4/11837, [PDF p. 14](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11837.pdf#page=14) | 25 Jan 1878 | Luis Mier y Terán (Veracruz) to Minister of War (Mexico City) | - | 50 of 63 |
+| 11838-42 | exp. XI/481.4/11838, [PDF p. 42-43](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11838.pdf#page=42) | 18 Aug 1878 | Luis Mier y Terán to Minister of War (Mexico City) | - | 35 of 35, with the clear copy on p. 44 |
+| 11686-53 | exp. XI/481.4/11686, [PDF p. 53](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11686.pdf#page=53) | 7 Sep 1878 | J. Alonso Flores (Tampico) to Minister of War (Mexico City) | - | 10 of 17 |
+| 11836-242 | exp. XI/481.4/11836, [PDF p. 242](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11836.pdf#page=242) | 13 August 1877 | Luis Mier y Terán, Veracruz, to the Minister of War | - | 23 of 29 |
+| 11836-255 | exp. XI/481.4/11836, [PDF p. 255](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11836.pdf#page=255) | 27 August 1877 | Luis Mier y Terán, Veracruz, to the Minister of War | - | 13 of 23 |
+| 11836-296 | exp. XI/481.4/11836, [PDF p. 296](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11836.pdf#page=296) | 5 November 1877 | Luis Mier y Terán, Veracruz, to the Minister of War | - | 12 of 18 |
+| 11837-34 | exp. XI/481.4/11837, [PDF p. 34](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11837.pdf#page=34) | 29 January 1878 | Miguel Cuesta, Veracruz, to the Minister of War | - | 61 of 78 |
+| 11837-60 | exp. XI/481.4/11837, [PDF p. 60](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11837.pdf#page=60) | 6 February 1878 | Luis Mier y Terán, Veracruz, to the Minister of War | - | 18 of 38 |
+| 11677-9 | exp. XI/481.4/11677, [PDF p. 9](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11677.pdf#page=9) | 13 July 1878 | Mauro F. de Córdova, Chilpancingo, to the Minister of War | - | 18 of 31 |
 
 12075-9 repeats the telegram of 15 July 1878 (exp. 9920 p. 55, catalogue 11482), which the Minister found "incomprensible". A clerk deciphered it in pencil on 22 July 1878 and left two gaps; it is read from his text (24 of 27 words).
 The answer to 11826-108 (p. 109, 14 July 1877), with six pencil glosses of the time, is copied in `witness_11826-109.txt` (PR #4265).
@@ -38,6 +44,18 @@ computed from the shift and not seen.
 - A small number with *cs* is a verb ending; *qs qs* is the plural.
 
 Grades in `key.tsv`: A and A2 from a clear copy or gloss of the time, B by counting along a list, C by place and sense (probable), D conjecture. C+ and C2 are C with a second support. Only A, A2 and B count as read.
+
+## Additions of 26 December 2026 (issues #4348, #4349)
+
+tox5tox5 found eight more telegrams of 1879 with clear copies (exps. 11678 and 11839) and more of 1878 (exps. 11677, 11837, 11838). They give over a hundred new words, in [key_additions.tsv](key_additions.tsv); `key.tsv` stays as posted.
+
+- The "Clave del Presidente" (Guerrero) and the "Clave del General Díaz" (Veracruz) are this code. It was still in use in June 1879.
+- *aquí*, *gobierno*, *dictar*, *saber*, *pormenor*, *extraordinario*, *auxiliar*, *piquete*, *mayor*, *cárcel*, *entender*, *expresar*, *nos* and *rural* were known by place and sense only. Clear copies now give them, all at the place that Joshua Farrow had set (*bandido* was set 15 places too high).
+- March and August are in clear copies, so the count of the months is right.
+- 11838-42 has a clear copy, 11838 p. 44.
+- *quedar* is 4916 in `key.tsv`; the list and 11836-296 ask for 4926. *obrar* is 4158.
+- By the contributor, of 93 words met again in the copies of 1879, 87 fall on the exact number; in exp. 11837, 84 fall on it and 5 do not. Counted after the pairs were made; the pairs are not posted one by one and were not counted again.
+- In 11677-9 the number 2096 is *ejército* in the key. The issue reads *elecciones*, which is 2101. It is a hole here.
 
 ## How far to trust it
 
@@ -68,7 +86,7 @@ Grades in `key.tsv`: A and A2 from a clear copy or gloss of the time, B by count
 
 ## Remaining gaps
 
-- 62 words known only by place and sense, with a changed figure, or without a value - blocker: workable; each needs a telegram with a clear copy that has the word (*parque*, *tiro*, *pieza*, *gobernador*, *castigar*, *justicia*, *rebelde* ...)
+- 117 words known only by place and sense, with a changed figure, or without a value - blocker: workable; each needs a telegram with a clear copy that has the word (*parque*, *tiro*, *pieza*, *gobernador*, *castigar*, *justicia*, *rebelde* ...)
 - López's telegram of 11 June 1878 (11484, p. 42) and Cuéllar's of 7 February 1878 (exp. 11676 p. 34) - blocker: workable; two more numberings, one short telegram each; the text proposed for Cuéllar is in issue #4252 and is not taken in
 
 ## Escalation
@@ -77,9 +95,9 @@ Grades in `key.tsv`: A and A2 from a clear copy or gloss of the time, B by count
 - [x] clear-pages: the answer of 14 July 1877 (exp. 11826 p. 109) used
 - [x] known-keys: patino1878, trevino1878b
 - [ ] print: Archivo del General Porfirio Díaz vols. 25 and 29 asked through a reading tool, not page by page
-- [ ] key-rebuild: the remaining clear copies: exps. 11836 and 12076 and the second half of 12075 were not opened
+- [ ] key-rebuild: exps. 11677, 11678, 11836 and 11839 used in part (issues #4348, #4349); exp. 12076 and the second half of 12075 not opened
 - [ ] retry: after the next clear copies
 
 ## Credit
 
-Joshua Farrow (warrofua) with Anthropic Claude: eight numberings, transcription, texts. Jakub Frąckiewicz with Gemini: the answer on p. 109, and an independent finding of the syllable list. Brice Dudout and Vincent Johansson: the partial keys and the rule it starts from. Daniel Bourdeau: catalogue entries. The clerks of the Ministry: the clear copies.
+Joshua Farrow (warrofua) with Anthropic Claude: eight numberings, transcription, texts. tox5tox5 with Claude: six telegrams, the clear copy of 11838-42 and over a hundred words (issues #4348, #4349). Jakub Frąckiewicz with Gemini: the answer on p. 109, and an independent finding of the syllable list. Brice Dudout and Vincent Johansson: the partial keys and the rule it starts from. Daniel Bourdeau: catalogue entries. The clerks of the Ministry: the clear copies.

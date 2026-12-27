@@ -12,4 +12,6 @@ Run `python3 -I -B vienna_contribution/verify.py` from this directory. It recons
 
 **December 1806.** The same code is in N° 46 of 13 December 1806 (inventory 247), filed with its period clear copy. The March 1807 table, unchanged, places 237 of its 260 predictions in that copy (610 letters; 1,000 permuted tables reach 290). A larger table rebuilt from the letter passed held-out tests after a corrected aligner. [Notes, limits and files](v549-1806/n46/NOTES.md)
 
+**The same code as the Dutch dispatches.** This is the code of [vanhaeften1798](../vanhaeften1798/), used at Vienna from 1796 to 1809 in Dutch and in French. Table v5 of that folder, made from Dutch letters only, puts 132 of its 175 sure values in place in Nos. 21 and 26 (best permuted table 0.246). One table now joins both. In Nos. 21 and 26, kept out of it, it gives a sure value to 525 of 787 groups, against 154 with the 93 entries. The letters stay decoded, not read. [Merged table and tests](../vanhaeften1798/merged/NOTES.md)
+
 AI agents did this work; no person has checked it.

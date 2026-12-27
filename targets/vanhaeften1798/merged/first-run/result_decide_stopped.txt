@@ -1,0 +1,32 @@
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File \"pool.py\", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ~~~~^^^^^^^^^^^^^^^
+  File \"pool.py\", line 48, in mapstar
+    return list(map(*args))
+  File \"merge.py\", line 44, in decide1
+    Q = windows(c); N = len(Q); X = {v: judge(Q, T, c, v) for v in cands if v}
+                                        ~~~~~^^^^^^^^^^^^
+  File \"merge.py\", line 40, in judge
+    A, f = hae.align(G, C, B, U); ok = A[r][3] == 'match'; s += f; n += ok; pl.append(p + '-+'[ok])
+           ~~~~~~~~~^^^^^^^^^^^^
+  File \"hae.py\", line 86, in align
+    S=np.full(n+1,NEG); S[k:]=P[:n+1-k]+pen[k]
+                        ~^^^^
+ValueError: could not broadcast input array from shape (9,) into shape (0,)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File \"merge.py\", line 100, in <module>
+    with Pool(8, init, (L, T)) as p: R = p.map(decide1, [(c, list(D[c]), T, vals) for c in sorted(D, key=key)], chunksize=1)
+                                         ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File \"pool.py\", line 367, in map
+    return self._map_async(func, iterable, mapstar, chunksize).get()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File \"pool.py\", line 774, in get
+    raise self._value
+ValueError: could not broadcast input array from shape (9,) into shape (0,)

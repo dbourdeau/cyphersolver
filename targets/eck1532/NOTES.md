@@ -19,7 +19,7 @@ Context (general, not from this file): Charles V passed the winter of 1532-33 in
 
 ## The system and the key
 
-A homophonic substitution with a nomenclator, Early New High German, no word division. key.tsv lists 85 entries: 2-4 signs for most letters, signs for ch, ff, ll, sch, nn, rr, ss and st, word signs (ich, und, will, hab, hat, ist, auch, das), name signs (Babst, Kayser, Franckreich, Bayern, Sachsen, Hessen, K. Ferdinand, Wirtenberg, Engelland, Ungarn, Pfaltz, Meintz) and 14 nulls (one entry, NULL). 59 distinct signs occur in the letter.
+A homophonic substitution with a nomenclator, Early New High German, no word division. key.tsv lists 86 entries: 2-4 signs for most letters, signs for ch, ff, ll, sch, nn, rr, ss and st, word signs (ich, und, will, hab, hat, ist, auch, das), name signs (Babst, Kayser, Franckreich, Bayern, Sachsen, Hessen, K. Ferdinand, Wirtenberg, Engelland, Ungarn, Pfaltz, Meintz) and 14 nulls (one entry, NULL). 59 distinct signs occur in the letter.
 
 The key sheet is in the same file (scans 0006-0010, dated 11 February 1532). The crossed oval (θ), 58 times in the letter and always where the clear copy has s, is on the sheet as the main sign for s (scan 0009, column s), as Brice Dudout pointed out; it is entered as S3. An earlier version of this folder had it as taken from the clear copy only. Three 4-shaped signs (a, f, i) and the hooked ψ-sign (d, and ch) are told apart in places only by the clear copy; NOTES "Transcription" and the doubts below say where.
 
@@ -108,6 +108,7 @@ After the merge the two open lines and the marked words were read again on enlar
 Brice Dudout read the key sheet of 11 February 1532 independently and compared it with key.tsv. The two agree on all 14 nulls, the 8 double-letter signs, the 12 name signs and most letters. On the points raised:
 
 - s: θ is on the sheet under s (scan 0009, checked). S3 now cites the sheet; the reading does not change.
+- i: the entry I3, first listed as one sign ("cross over a 6"), is two signs on the sheet, a small cross (I3) and a 6 with a thin closed loop (I4), almost like B2, which has a single stroke (seen by Andrew Beling, with AI agents, 26 Dec 2026). Neither is used in this letter. No change to the reading.
 - r / i: on the sheet a plain cross stands under i and a cross with a small loop under r. In this letter the cross is r throughout (as the clear copy shows); I3, the i form, is not used in the letter. No change to the reading.
 - auch: he confirms the word sign ‡o as *auch* from its six uses here.
 - w at f140r.L02: the sheet has a plain X for w, which gives weak support to *widerumb*. The doubt stays listed.

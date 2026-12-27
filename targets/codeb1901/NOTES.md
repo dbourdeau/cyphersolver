@@ -35,7 +35,17 @@ Four figures for one character, sent run together in groups of five. The code is
 - Lü Hai-huan (呂海寰), who received the telegrams, printed 12 of them in 庚子海外紀事, juan 2 ([Internet Archive 02082053.cn](https://archive.org/details/02082053.cn)). The telegram of image 160 is not there.
 - A German translation of the telegram of 29 April was made in 1901 (RZ 201/18453, images 42-44). George Lasry's page gives a summary; its six amounts agree with the reading.
 
-So the new results are the code, the reading of the telegrams as they were sent, and image 160.
+- The telegram of image 160 is in print too, as reported by Seitaro Nakagawa on 27 December 2026 ([Zenodo](https://doi.org/10.5281/zenodo.25669366), CC BY 4.0): 義和團運動 (盛宣懷檔案資料選輯 7, Shanghai 2001), p. 545, no. 1650. We have not seen the page. We said before that this text was new; that was wrong.
+
+So the new results are the code and the reading of the telegrams as they were sent.
+
+## A third key, and where the order of the code may come from
+
+Seitaro Nakagawa published a key of 653 numbers made from printed texts of all 13 telegrams ([Zenodo](https://doi.org/10.5281/zenodo.25669366), 27 December 2026). It does not claim to be the first reading. Compared by script (review of 27 December): 590 numbers are also in `key.tsv`, and 568 have the same character. The other 22: 11 are left open there, 5 are variant characters (卽/即, 减/減, 旣/既, 疊/迭, 鈔/抄), 6 differ. The 63 numbers that are only there occur once or twice each; `key.tsv` leaves such groups open or counts them as slips on the wire. Later on the same day Nakagawa withdrew three numbers and twenty slips and took over 止 for 2021, 尚 for 1555 and 盛 for 4371, as here (corrected key of 632 numbers in issue #3885, not opened here). This key also uses the printed texts, so it is not a separate source.
+
+For image 160 the key of Nakagawa has a character for each of the five open groups: 6593 豈, 2876 攬, 6698 越, 2943 急, 5433 答. 豈 and 答 are the two that issue #3885 had proposed from the order of the code. 攬 does not stand in the usual order (2876 comes before 攤 2882; 攙, as in 攙越, would fit), and 急 already has the number 2954. They are not in the key and not counted until the printed page is seen.
+
+**A hypothesis on the source.** Nakagawa proposes that the order of the characters was taken from the official secret code book with the mark 宙 (in use from 1900). Reasons given: Xia Weiqi (社會科學輯刊 2009, no. 4, p. 116, n. 4) quotes its first six entries, 0001 一, 0002 七, 0003 丁, 0004 下, 0005 上, 0006 丈, and `key.tsv` has the first five of them (0006 does not occur); the dates agree; drafts of Sheng of 1901 carry the mark 宙. The first group of image 117 is 1125 宙, before 盛電, which may be the same mark. Nakagawa calls this strongly suggested, not proved. The sources were not opened here.
 
 ## How it was solved
 
@@ -74,14 +84,14 @@ The transcriptions are not copied here. Each telegram is linked above.
 
 ## Remaining gaps
 
-- image 160, five groups (6593, 2876, 6698, 2943, 5433) - blocker: no-key-material; each number occurs only here, and the telegram is not in the printed book
+- image 160, five groups (6593, 2876, 6698, 2943, 5433) - blocker: open-codes; each number occurs only here. The text is reported in print (義和團運動, 2001, p. 545, no. 1650); the page has to be seen
 - the other 22 open groups, in seven telegrams - blocker: open-codes; the print has another character or none, and the number does not fit the block of that character
 - 48 slips on the wire - blocker: open-codes; the sense is known from the print, but the groups as sent give another character or none
 
 ## Escalation
 
 - [x] siblings - the 13 telegrams were read together; the three other telegrams of the legation on ww1ciphers.com (18442 image 204; 18443 images 74 and 102) are in code A and are not part of this key
-- [x] clear-pages - the printed book has 12 of the 13 telegrams; none of the open groups of image 160 can be taken from it
+- [x] clear-pages - the printed book has 12 of the 13 telegrams; none of the open groups of image 160 can be taken from it. A print of image 160 was reported on 27 December 2026 and is not seen yet
 - [x] known-keys - the public telegraph code and code A give the order inside the blocks; used for the values
 - [x] print - 庚子海外紀事, juan 2, compared telegram by telegram; the collected works of Chang Chih-tung were not reached as full text
 - [x] key-rebuild - 593 values; a second key made separately agrees on 283 of 315
@@ -92,4 +102,5 @@ The transcriptions are not copied here. Each telegram is linked above.
 - **George Lasry**, [The WWI Cipher Repository](https://www.ww1ciphers.com/): the transcriptions, the description of the code and the first 56 values. [All 13 telegrams on the site](https://www.ww1ciphers.com/messages/chinese-secret-code-b/x-chinese-legation-berlin-1900-1901).
 - **Andrew Sabo** (Sydney), with Claude agents, issue #3885: the key, the reading, and the find that the book prints the telegrams. Text CC BY 4.0, code MIT.
 - **Brice Dudout**, with Claude agents, PR #4045: the second key, the test on a telegram that was not used for the key, and the correction on page 97.
+- **Seitaro Nakagawa** (中川晴太郎): the print of image 160, a third key, and the hypothesis on the code book 宙 ([Zenodo](https://doi.org/10.5281/zenodo.25669366), CC BY 4.0; issue #3885, 27 December 2026).
 - Archive: Politisches Archiv des Auswärtigen Amts, Berlin.

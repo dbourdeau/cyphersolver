@@ -13,7 +13,11 @@ Three Warsaw intercepts preserve the same 28 October 1920 body under different n
 
 Part 1, f. 13, [PDF p. 14](https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=14) (catalogue 11185) is a typed copy of the whole message: Berlin 208, 205 words, no. 385 of 28 October 1920, received on 2 November, closed `30917 kopp`. Vincent Johansson (OrjanLax345), with Google Gemini, saw that it is this text and copied it (issue #4291, MIT licence): [typed-385](wires/typed-385.txt). The review looked at the sheet: it has the five groups `VVEGB AIHWY OEMMT NAPRG REOIS` between `WAXHM` and `LAPAI`, where the first copy lacks 25 letters.
 
-This copy was not used when the column order was found. `python third_copy.py` puts its letters into the 36 open places and leaves the order as it is: 32 are filled, 4 stay open ([output](decryption_third_copy.txt), new letters in lower case). They complete Russian words, for example `XPiLSUDSKO`, `XPeTLWRY`, `SKePTICHESLI`, `DEmOBILIZACII`, `ZRASTAWSCeE`, `SOVETSKOIROSSIeI`. So the order and the length now have an outside witness. (The contributor counts one open place; the script is stricter with groups that have a letter too few.) The frozen files and the strict reading above are unchanged; a new reading from the three copies is still to be made.
+This copy was not used when the column order was found. `python third_copy.py` puts its letters into the 36 open places and leaves the order as it is: 32 are filled, 4 stay open ([output](decryption_third_copy.txt), new letters in lower case). They complete Russian words, for example `XPiLSUDSKO`, `XPeTLWRY`, `SKePTICHESLI`, `DEmOBILIZACII`, `ZRASTAWSCeE`, `SOVETSKOIROSSIeI`. So the order and the length now have an outside witness. (The contributor counts one open place; the script is stricter with groups that have a letter too few.) The frozen files and the strict reading above are unchanged.
+
+**The three copies compared (27 December 2026).** The contributor compared all 917 places of the three copies. The review did this again with its own script: same result. In 13 places the other two copies agree against the first, and all 13 give Russian letters. With the letters for the open places, only one place stays open (*interesa*). [Collation](collation.tsv) · [script](three_copies.py) · [output](decryption_three_copies.txt) · [Russian](reading-three-copies.md). 94 of 125 words (75.2%) are exact; from the first copy alone it was 69 of 125 by the contributor's count.
+
+In 13 more places two copies differ and there is no third. Here we keep the first copy. The contributor also gives a count of 103 of 125 (82.4%), with the letter of the third copy at these 13 places; but these letters were chosen because they give Russian, so we do not use that count.
 
 ## Transcription doubts
 
@@ -35,7 +39,7 @@ Andrew Beling directed the work on the first two copies. GPT-6.3 Astra (high) co
 
 Gathered from the section above and the escalation list (maintainer edit, 18 Dec 2026).
 
-- The 36 masked positions: 32 filled from the third copy, 4 open. Workable: a new reading and word count from the three copies.
+- One open place, and 31 of 125 words with a wrong or missing letter after the comparison of the three copies: blocked, the copies known are used up.
 - The 22-letter strip comparison was made after the typescript fit and the pairing notes had been seen, so it is not an independent check. The third copy now has the same five groups, with small differences.
 - No. 384, named in the opening, has not been located: blocked until it is found.
 - No clear copy of the text is known (Soviet outgoing copy, HW 12 decrypt).

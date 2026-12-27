@@ -15,6 +15,8 @@ Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Op
 
 A word is *sure* when every group in it gives the word with the letter in key.tsv. Words are counted as sent, with the spelling of the sender (*defeciono*, *gutierriztas*). Part of a word that the sheet completes in clear counts as a word. t2, t3 have fewer than 40 cipher words and one or two holes, so the short-text floor of the README is used for them.
 
+**On ww1ciphers.com.** George Lasry, The WWI Cipher Repository, has a page for each telegram (links from George Lasry, 27 December 2026, #4142): [t1](https://www.ww1ciphers.com/message/ahsedena-34-1-272), [t2](https://www.ww1ciphers.com/message/ahsedena-34-1-294), [t3](https://www.ww1ciphers.com/message/ahsedena-34-1-296), [t4](https://www.ww1ciphers.com/message/ahsedena-78-11), [t5](https://www.ww1ciphers.com/message/ahsedena-78-204), [t6](https://www.ww1ciphers.com/message/ahsedena-78-244). The pages of t1 and t6, opened on that day, name Bernardo Montalvo for the decryption. Linked, not copied.
+
 ## The sheets
 **t1.** Typed on three sheets with the printed head "Jefatura de Operaciones de Oriente", without a signature or name. The sheets are numbered by hand 1 (p. 272), 1 bis (p. 273) and 2 (p. 274); p. 273 holds the end of the text, so the order read is 272, 274, 273. No letters over or under the numbers; a short series is struck out in the sixteenth run and one word before "cuyo lugar", and the fifth to twelfth groups of the eleventh run lie under the printed word TELEGRAMA.
 

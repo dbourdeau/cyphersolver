@@ -23,7 +23,7 @@ Status: read in part (strict word count: 68 of 73 cipher words verbatim from the
   - **1 dot:** `BR1=i`, `U1=k`, `BL1=l`, `C1=m`, `TL1=n`, `A1=o`, `TR1=p`, (`E1=q`, unattested on fol. 61r)
   - **2 dots:** `BR2=r`, `U2=s`, `BL2=t`, `C2=u`, `TL2=w`, (`A2=v/x`, unattested on fol. 61r), `TR2=y`, `E2=z`
 - **Ciphertext-only recovery:** Recovered purely from the ciphertext of fol. 61r with no external key or crib (the comparison table in `Loc. 08236/10 fol. 103r` is an unrelated French tabula recta and was not used to solve this leaf). A `de-1500s` 4-gram simulated-annealing pass immediately recovered the core mapping (`wie ewre churfurstliche gnaden ...`), revealing the exact +8 alphabetical step per dot count across all eight shapes; re-examining the high-resolution crops resolved every remaining dot count (`U1=k` vs `U2=s`, `BL1=l` vs `BL2=t`, `BR2=r` vs `E2=z`).
-- **Measured counts:** `docs/_check_profile.py --measure targets/rauchhaupt1580/transcription_1580.txt` and `decode.py` both measure **383 tokens, 22 distinct glyphs, IoC = 0.0801** across **19 lines and 73 cipher words** (0 unmapped tokens, 0 unused rows in `key.tsv`).
+- **Measured counts:** `docs/_check_profile.py --measure targets/rauchhaupt1580/transcription_1580.txt` and `decode.py` both measure **383 tokens, 22 distinct glyphs, IoC = 0.0805** across **19 lines and 73 cipher words** (0 unmapped tokens, 0 unused rows in `key.tsv`).
 - **Strict read share:** Entire leaf is enciphered (no clear text). Counting every word with any scribal slip as a hole: **68 of 73 cipher words verbatim sure (`read_share = 0.9315`, 5 holes)** → `read in part` (strictly under the 0.95 bar).
 
 ## Historical Content
@@ -36,12 +36,12 @@ Wolff von Rauchhaupt writes secretly to Elector August of Saxony recalling a rec
 - W41 (`L10`, `U1 BR0 C2 A0 A0 TL0 C2 BL2 TL0`) - read: `kauffeute` (9 glyphs, missing `BL1` = `l` for *Kauff[l]eute*); checked: image, decode; all 9 glyphs are sharp with no `l` between `ff` and `e`, an encipherer omission counted as a hole (`kauff[l]eute`).
 - W51-W52 crossed-out word (`L13`, between `dem` and `nieder`) - read: `[crossed-out]`; checked: image, decode; struck through by the scribe with two heavy horizontal bars; the sentence reads without it (`aus dem Niederlande`), so it is excluded from the 73-word count.
 - TL0 in W60 (`L15`, `TL0 A1 BL1`) - read: `TL0` (`e`, yielding `eol` for *[w]ol*); checked: image, decode; the 1st glyph shows no dots (`┌` rather than `┌:`), an encipherer slip counted as a hole (`[w]ol`).
-- TL1 in W71 (`L18`, `TL2 TL1 BR2 C0 TL0 TL1`) - read: `TL1` (`n`, yielding `wnrden` for *w[e]rden*); checked: image, decode; a distinct dot sits inside the 2nd glyph (`┌.`), counted as a hole (`w[e]rden`).
+- TL0 in W71 (`L18`, `TL2 TL0 BR2 C0 TL0 TL1`) - read: `TL0` (`e`, `werden`), changed from `TL1` on 27 Dec 2026; checked: image, decode, transcription; frame 0073 enlarged (Brice Dudout, with AI agents): between the 2nd and the 3rd sign there are two dots in all, one above the other, and the `BR2` of *r* needs both. The transcription had counted one of them for the 2nd sign as well. The word is read; it was a hole (`w[e]rden`).
 - TR0 TR0 in W73 (`L19`, `BR2 BR0 C2 BL0 TR0 TR0 TL0 C2 TR1 BL2 BL2`) - read: `TR0 TR0` (`gg`, yielding `raucggeuptt` for *Rauc[hh]euptt*); checked: image, decode; glyphs 5 and 6 clearly lack bottom bars (`┐ ┐` instead of `⊐ ⊐`), an encipherer slip in the signature counted as a hole (`Rauc[hh]euptt`).
 
 - U2 in `wegs` (`L3`, 4th sign) - read: `U2` (`s`, `wegs`, as transcribed); checked: image, decode, transcription; Brice Dudout's blind transcription (issue #2523, 16 Dec 2026) sees U1 = k ("wegk", one centred dot); the Dresden scan was not reachable here, so the reading stays `wegs` and the doubt stays open; outside the counted holes.
 - C0 in `landz` (`L5`, 4th sign) - read: `C0` (`d`, `landz`, as transcribed); checked: image, decode, transcription; Brice Dudout's blind transcription (issue #2523) sees BL2 = t ("lantz", no top bar); not re-checked on the scan here (not reachable), so the doubt stays open; outside the counted holes.
-- BR1 in `nieder` (`L13`, 2nd sign) - read: `BR1` (`i`, `nieder`, as transcribed); checked: image, decode, transcription; Brice Dudout's blind transcription (issue #2523) sees BR0 with no dot (`a`, "naeder" as written): if so it is a sixth writer's slip, `n[i]eder`, and the strict count becomes 67/73 = 0.918; the Dresden scan refused us, so this is recorded as a doubt only and the count stays 68/73 until someone else looks at the sign.
+- BR0 in `nieder` (`L13`, 2nd sign) - read: `BR0` (`a`, `naeder` as written), changed from `BR1` on 27 Dec 2026; checked: image, decode, transcription; frame 0073 enlarged: no dot of the writer's size or darkness in or near the sign. First seen in Brice Dudout's blind transcription (issue #2523) and looked at again by his agents, so this is not an independent second look. Counted as a hole (`n[i]eder`).
 
 Verification by Brice Dudout (issue #2523, 16 Dec 2026, with AI agents): lines 1-6 and 13 transcribed blind from
 the scan with the key read first: 139/143 signs and 26/29 words agree, no key value changed. The three sign-level
@@ -50,7 +50,7 @@ shows two faint marks inside and differs from z (E2) only by how dark they are.
 
 ## Remaining gaps
 
-- Five words with the writer's slips (`ko[n]ten` L10, `kauff[l]eute` L10, `[w]ol` L15, `w[e]rden` L18, `Rauc[hh]euptt` L19) - blocker: illegible; per the contributor the signs are clear on the scan and the writer drew a wrong dot count, a missing bar or left out a sign; there is no second copy, so the intended sign cannot be shown, and the rebuilt key does not qualify for the one-digit rule (README Conventions), so all five stay holes.
+- Five words with the writer's slips (`ko[n]ten` L10, `kauff[l]eute` L10, `n[i]eder` L13, `[w]ol` L15, `Rauc[hh]euptt` L19) - blocker: illegible; per the contributor the signs are clear on the scan and the writer drew a wrong dot count, a missing bar or left out a sign; there is no second copy, so the intended sign cannot be shown, and the rebuilt key does not qualify for the one-digit rule (README Conventions), so all five stay holes.
 - One word cancelled by the writer on L13 between `dem` and `nieder` - blocker: illegible; struck through with two heavy bars; outside the 73-word count.
 
 ## Escalation
@@ -78,3 +78,16 @@ shows two faint marks inside and differs from z (E2) only by how dark they are.
 - The vetting (7 Dec 2026) says frame 0074 shows a separate leaf with an alphabet. If it is this Pigpen grid, the key
   was held in the volume; the method stays ciphertext-only because the contributor recovered it without that leaf,
   but `prior_solution` would then need a line. Not checked (scan not reachable).
+
+## Two signs corrected, 27 Dec 2026
+
+By Brice Dudout, with AI agents, on frame 0073 (SHA-256 `3615916c291dbac153161b85df5ed97a7fc2636f579ebb59fc6afab36bcf0eb4`).
+The rule was written before the signs were enlarged: a hole closes only if the image shows that a dot was missed or counted
+wrongly and the unchanged key then spells the word; the sense is never a reason; a missing dot in *nieder* counts against the total.
+
+- L18, 2nd sign of W71: `TL1` to `TL0`. The key gives *werden*. One hole less.
+- L13, 2nd sign of W52: `BR1` to `BR0`. The key gives *naeder*. One hole more.
+- The other four slips (W39, W41, W60, W73) were enlarged too and are on the leaf as transcribed.
+
+The count stays **68 of 73 (0.9315)**, with other words in it; 95 % needs 70. No key value changed. The statistical validation in
+`profile.json` was made before these two signs were changed and was not run again. No person has checked the two signs.

@@ -1,4 +1,8 @@
-# 2409n054: the Constable of Castile to the Duke of Villahermosa, 1 Feb 1673, Mss/2409 no. 54 (vol. 2 image 84 R), read with key v9
+# 2409n054: the Constable of Castile to the Duke of Villahermosa, 1 Feb 1673, Mss/2409 no. 54 (vol. 2 image 84 R), read with key v9d (the file keeps its old name)
+
+**Night of 26 Dec 2026: this is the reading with key v9d, 25 of 25 words (1.000).** Key and evidence: `verification/KEY_V9D.md`; every changed group: `transcription/v9d_changes_2026-12-26.tsv`; key output: `decryption/2409n054_keyv9d.txt`. *del* and *suplira* had been marked as departures by mistake. The notes below were written for earlier states.
+
+26 Dec 2026, last: three signs that had no value (#vbar, #ploop, #tbar) are blanks (key v9c, `verification/KEY_V9C.md`), so the marks they left in this reading are gone. No other word changed.
 
 26 Dec 2026, later: the f with a bar across the stem is a sign of its own, i (key v9b, `verification/FBAR.md`); the words it gives are read here (`transcription/fbar_2026-12-26.tsv`).
 
@@ -16,12 +20,12 @@ once per half.
 
 ## Text
 
-**84R l5** [?: #vbar]
+**84R l5**
 
-**84R l6** a los cauos de «el»[emend: no group of this line gives it in key v8; el by sense] exercito la prouiden-
+**84R l6** a los cauos del exercito la prouiden-
 
-**84R l7** -cia de «el»[emend: 3 = l in key v8; el by sense] Conde de Monterei y su gran co-
+**84R l7** -cia del Conde de Monterei y su gran co-
 
-**84R l8** -nprehencion «supliran»[emend: ud = su 7 = p ix = li an = ra in key v8; supliran by sense] todos los de-
+**84R l8** -nprehencion suplira todos los de-
 
 **84R l9** -fetos que V.E. preuiene

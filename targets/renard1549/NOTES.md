@@ -1,6 +1,6 @@
 # renard1549: copy of the imperial ambassador's dispatch from Paris, 12 July 1549, on a French plot against the castle of Nice (catalogue 1560)
 
-Status: read in part (10 Nov 2026). Contributed by Ivan Sourvillo (GitHub sourvillo, issue #373 and its two follow-up comments of 10 Nov 2026), working with Claude as his agent. The project checked his files against his stated key (`VERIFICATION.md`); it did not see the images, because the Estense IIIF host was not reachable from this session.
+Status: read in part (10 Nov 2026); 508 of 534 words (0.951) since 27 Dec 2026, class not changed (last section). Contributed by Ivan Sourvillo (GitHub sourvillo, issue #373 and its two follow-up comments of 10 Nov 2026), working with Claude as his agent. The project checked his files against his stated key (`VERIFICATION.md`); it did not see the images, because the Estense IIIF host was not reachable from this session.
 
 ## The document
 
@@ -131,3 +131,13 @@ The signs before it give *de los* where the reading has *de la*, so this needs a
 
 What would settle them: a reader who has not seen the reading checking the signs of lines 22 and 25 on the Estense images, and
 the cell `3^1` in Tomokiyo's table of the 1548 syllabary.
+
+## *Augusta* closed (27 Dec 2026)
+
+*Augusta* (line 22) is no longer bracketed: the key spells it sign by sign, T 20 6° 17 17^ = a-v-gu-s-ta, with no value taken from
+context, as proposed on 24 Dec. The reading goes from 507 to 508 of 534 words (0.949 to 0.951), 26 holes. The word is the one Ivan
+Sourvillo had proposed. The Vienna original has *la val daouste* at the same place (13r.B1). No image was opened and no person has
+checked this.
+
+The other bracketed words stay holes, as decided on 16 Nov and 14 Dec. The class, the state and `reading_review` are unchanged.
+`decryption.txt` is the file of 10 Nov and was not regenerated.

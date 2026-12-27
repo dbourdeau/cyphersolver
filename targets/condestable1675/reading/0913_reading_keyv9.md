@@ -1,4 +1,6 @@
-# 0913 read with key v8: the Constable to Villahermosa, Madrid, 13 September 1673 (Mss/2408 f. 50r-v)
+# 0913 read with key v9d (the file keeps its old name): the Constable to Villahermosa, Madrid, 13 September 1673 (Mss/2408 f. 50r-v)
+
+**Night of 26 Dec 2026: this is the reading with key v9d, 117 of 124 words (0.944).** Key and evidence: `verification/KEY_V9D.md`; every changed group: `transcription/v9d_changes_2026-12-26.tsv`; key output: `decryption/0913_keyv9d.txt`. The notes below were written for earlier states.
 
 Recount of 22 Dec 2026, later (eighth round): judged again word by word against **key v9** (`verification/key_v9.tsv`, passed held-out C12: char 0.9071 against a best control of 0.2194) with `scripts/judge.py`, whichever way each word moved; departure marks whose words key v9 gives were removed, words it does not give were marked. Notes that cite key v8 are from the key v8 reading.
 
@@ -31,39 +33,39 @@ Conventions as in `0913_reading.md`: plain words = settled groups with key value
 
 Note of 21 Dec 2026 (sixth Villahermosa round, lead agent Claude Opus 5.5): reader disputes re-settled by a fresh third blind call (reader T, a helper AI agent, fifth round; rule stamped 21 Dec 2026 21:01:12 UTC: a call settles a place when it equals one of the two readings). Where it settled a place to the reading a word was built from, and the dispute was the word's only departure, the word is now plain (`reading/third_calls_2026-12-21.tsv`).
 
-**54R l9** [?: opening sign, then so quei re a ue r] buelto al Haya el dipu-
+**54R l9** sobre hauer buelto al Haya el dipu-
 
-**54R l10** tado [?: ue u ue r ni n g c] «Don»[supplied: d] Manuel de
+**54R l10** tado Ueuuerning y «Don» Manuel de
 
-**54R l11** «Lira»[emend: li pa; pa for ra] a «la»[emend: ax = lo in key v5] ultima conclusion de-
+**54R l11** «Lira» a la ultima conclusion de-
 
 **54R l12** l tratado de union y rompimiento
 
-**54R l13** con «Holanda»[emend: 87 = hola in key v8 (holandeses in training); Holanda by sense] y que dentro de [?: z] dias entrare-
+**54R l13** con holandeses y que dentro de 15 dias entrare-
 
-**54R l14** mos en una guerra que conoce V.E. es «voluntaria»[?: bo olu n ta + un a]
+**54R l14** mos en una guerra que conoce V.E. es «uoluntaria»
 
-**54R l15** y no de «necessidad»[emend: no group of this line gives it in key v8; necessidad by sense] «puedo»[emend: pu e o; disp 58/38, b do] decir
+**54R l15** y no de necesidad puedo decir
 
-**54R l16** a V.E. que [?: que a · ec not in key · r] se vieron en el Consejo
+**54R l16** a V.E. que ayer se vieron en el Consejo
 
-**54R l17** «unos»[supplied: u; code 24 null in key v5] despachos tocantes a este pu-
+**54R l17** «unos» despachos tocantes a este pu-
 
-**54R l18** nto [?: ui en] disparatados de todas ma-
+**54R l18** -nto uien disparatados de todas ma-
 
-**54R l19** neras por «las»[emend: ax = lo in key v5] respuestas que fuere-
+**54R l19** -neras por las respuestas que fuere-
 
-**54R l20** n de aca si el «Consejo»[supplied: tres] de «Monterrey»[emend: no group of this line gives it in key v8; Monterrey by sense] «las»[emend: ax = lo in key v5] co-
+**54R l20** -n de aca si el Conde de Monterey las co-
 
-**54R l21** municare a V.E. [?: ue p ue ra ue e u] an mal [?: ec not in key] «reci-»[supplied: ci; re lost to the code ec]
+**54R l21** -municare a V.E. uera V.E. «quan» mal «reci-»
 
-**54R l22** vidos «an»[emend: 55 = ha 5 = n in key v8; an by sense] sido y quan mal entendida-
+**54R l22** -uidos han sido y quan mal entendida-
 
-**54R l23** s tiene el «Consejo»[supplied: seio] «las»[emend: ax = lo in key v5] ordenes que le han
+**54R l23** -s tiene el Conde las ordenes que le han
 
-**55L l1** «ido»[?: hi do] pues se opone «tan»[?: nz] enteramente a
+**55L l1** hido pues se oponen enteramente a
 
-**55L l2** «todo»[emend: do; t lost] «lo»[emend: 38 = do ar = la in key v8; lo by sense] que «de alla»[?: de a s] se le ha ordenado [?: #4bar not in key] {clear: Espero que V.E. me continuará lo demas ...}
+**55L l2** «todo» lo que de aqui se le ha ordenado {clear: Espero que V.E. me continuará lo demas ...}
 
 ## Sense (draft)
 The Constable writes that the deputy (?) has gone back to The Hague (?), [...] Don Manuel de Lira, for the final conclusion of the treaty of union and rupture with [...], and that within [...] days "we shall enter a war which, as Your Excellency knows, is voluntary and not of necessity" (?); that dispatches touching this point, wholly ill-judged, were seen in the Council, through the answers that went from here; if Monterrey's Council passes them to Villahermosa, he will see how badly they were received and how badly the Council takes the orders given to it, since it is so wholly opposed to all that has been ordered from there. Firm words: Don Manuel de Lira, tratado de union, rompimiento, entraremos en una guerra, despachos, disparatados, respuestas, Consejo de Monterrey, ordenes, se opone enteramente.

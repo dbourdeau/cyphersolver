@@ -110,7 +110,7 @@ Pellegrin's catalogue, Everett 2006 on f. 97, Chekin 1999 on the Easter tables. 
 
 ## Checks
 
-* `known.py` on all ten shelfmarks: hits only in the plan and sweep files of this day, except Clm 6411 (catalogue 3905) and Reg. lat. 314 (lead 12805, `targets/reglat314`).
+* `known.py` on all ten shelfmarks: hits only in the plan and sweep files of this day, except Clm 6411 (catalogue 3905) and Reg. lat. 314 (lead 12799, `targets/reglat314`).
 * DECODE search on five terms ("Reg. lat. 338", "Reg.lat", "Clm", "Vat. lat. 6018", "Bayerische Staatsbibliothek"): no record of any of the ten.
 * Martinellus (index of Tironian notes) has only Clm 18628 and Reg. lat. 314 of the ten.
 

@@ -160,13 +160,13 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 461,
+   "entries": 792,
    "kinds": [
     "syllables",
     "common words",
     "names"
    ],
-   "unread_groups": 165
+   "unread_groups": 126
   },
   "nulls": {
    "present": true
@@ -192,14 +192,16 @@
   "tools": [
    "tools/compter.py",
    "tools/compter_new.py",
+   "tools/compter_reunie.py",
+   "tools/compter_ajouts.py",
    "tools/epreuve4.py"
   ],
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-26",
-  "last_date": "2026-12-26"
+  "last_date": "2026-12-27"
  },
  "solution": [
   {
@@ -236,14 +238,23 @@
    ],
    "what": "Key frozen, then tried once on nine openings that never served it (Wien 227, images 096 to 124): rank 1 of 2,001 for the whole key of moermann1735 (z 9.2), for its added values alone (z 7.0) and for the values added here alone (35 places, z 6.4).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "All words counted again with the joined key of moermann1735, same copies, same word division: 1,049 of 1,637 sure, against 847. 30 more sure words after open words were looked at again with that key (words-additions-3.tsv). No value was taken from the sense.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
-  "fraction_read": 0.517,
+  "fraction_read": 0.661,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "outcome.texts, cipher words, strict: 847/1637; probable, weak and open words are holes. With the probable ones 1316/1637 = 0.803. The count includes the control pages of Wien 227 (135/291), which are decoded, not read.",
+  "fraction_read_source": "outcome.texts, cipher words, strict: 1079/1630; probable, weak and open words are holes. With the probable ones 1366/1630 = 0.838. The count includes the control pages of Wien 227 (179/286), which are decoded, not read. Before the joined key of moermann1735: 847/1637.",
   "key": "partial",
   "method": "read with known key",
   "method_basis": "Key built by the same contributor on these drafts and extended on Wien 245, 246 and 253; corrected and extended here.",
@@ -270,7 +281,7 @@
    {
     "item": "persons and powers",
     "blocker": "workable",
-    "detail": "most names with a letter before the number, and 372, 1512, 1536, 3026; pages with words above the numbers may name them"
+    "detail": "most names with a letter before the number, and 1512; pages with words above the numbers may name them"
    },
    {
     "item": "disagreements between the old and the new copies",
@@ -319,16 +330,16 @@
     "translation": "reading/drafts_en.md",
     "summary": "Talk that the Emperor will attack the Elector; a man called 1512 on a division of the States of the Emperor after his death, on the agent Hart, dangerous and paid by others, and on an alliance between France and another power.",
     "cipher_markup": "**",
-    "cipher_words": 469,
-    "holes": 258,
-    "read_share": 0.449,
+    "cipher_words": 467,
+    "holes": 182,
+    "read_share": 0.61,
     "note": "Every word that needs a value found from the sense, is weak or is open counts as a hole. The English version is condensed.",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #4194 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-26",
-     "note": "Read in French and against the condensed English: the talk of an attack by the Emperor, the man called 1512 on the division of his States, and Hart can be followed. Only 45% of the cipher words are sure and many joining words are probable, so single sentences may change. The copy was not compared with the scan."
+     "note": "Read in French and against the condensed English: the talk of an attack by the Emperor, the man called 1512 on the division of his States, and Hart can be followed. Only 61% of the cipher words are sure (45% before the joined key of #4366) and many joining words are probable, so single sentences may change. The copy was not compared with the scan."
     }
    },
    {
@@ -370,15 +381,15 @@
     "summary": "The Princess of Brunswick repeats the talk that Törring draws a French pension that came as a dowry; the Elector is said to do himself wrong by his mistresses; Hart cannot always be trusted.",
     "cipher_markup": "**",
     "cipher_words": 496,
-    "holes": 226,
-    "read_share": 0.544,
+    "holes": 163,
+    "read_share": 0.671,
     "note": "Every word that needs a value found from the sense, is weak or is open counts as a hole. The English version is condensed.",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #4194 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-26",
-     "note": "Read in French and against the condensed English: connected sentences on the French pension, the Princess of Brunswick and the Elector's conduct. 54% of the cipher words are sure; many others are probable and some people have only a number. The copy was not compared with the scan."
+     "note": "Read in French and against the condensed English: connected sentences on the French pension, the Princess of Brunswick and the Elector's conduct. 67% of the cipher words are sure (54% before the joined key of #4366); many others are probable and some people have only a number. The copy was not compared with the scan."
     }
    },
    {
@@ -418,15 +429,15 @@
     "summary": "An interview Törring is thought to have had, its day and place known in Vienna; letters of the Emperor and other papers procured through Hart.",
     "cipher_markup": "**",
     "cipher_words": 381,
-    "holes": 150,
-    "read_share": 0.606,
+    "holes": 99,
+    "read_share": 0.74,
     "note": "Every word that needs a value found from the sense, is weak or is open counts as a hole. The English version is condensed.",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #4194 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-26",
-     "note": "Read in French and against the condensed English: connected sentences on letters and papers obtained through Hart and on an interview. 61% of the cipher words are sure; the rest are probable or open. The copy was not compared with the scan."
+     "note": "Read in French and against the condensed English: connected sentences on letters and papers obtained through Hart and on an interview. 74% of the cipher words are sure (61% before the joined key of #4366); the rest are probable or open. The copy was not compared with the scan."
     }
    },
    {
@@ -459,10 +470,10 @@
     "translation": "reading/drafts_en.md",
     "summary": "A letter to the Emperor of which a copy is hoped for; whether ministers should be told; an affair to be kept secret. Pages that never served the key.",
     "cipher_markup": "**",
-    "cipher_words": 291,
-    "holes": 156,
-    "read_share": 0.463,
-    "note": "Every word that needs a value found from the sense, is weak or is open counts as a hole. The English version is condensed. State set in the review of #4194 (AI agent, for the maintainers): 135 of 291 cipher words are sure and most sentences break at open numbers, so the pages give words and phrases, not a text. They stay the control of the key."
+    "cipher_words": 286,
+    "holes": 107,
+    "read_share": 0.625,
+    "note": "Every word that needs a value found from the sense, is weak or is open counts as a hole. The English version is condensed. State set in the review of #4194 (AI agent, for the maintainers): 135 of 291 cipher words were sure then (179 of 286 since the joined key of #4366) and most sentences break at open numbers, so the pages give words and phrases, not a text. They stay the control of the key."
    }
   ],
   "key_file": "key.tsv"

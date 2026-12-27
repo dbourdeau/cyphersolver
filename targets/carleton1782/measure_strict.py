@@ -8,7 +8,8 @@ Two rules are printed. "13 Nov 2026" is the original count (every occurrence of 
 "20 Dec 2026" (maintainer decisions in NOTES.md, 20 Dec 2026, as revised the same day by the coordinator):
   - every word code takes the value in the `value_20dec` column of key/word_codes.tsv (no value lives only in this
     script); `hole` there means the code is a hole at every occurrence: 11-1 an/any (not fixed) and the codes whose
-    clear-copy value contradicts the letter-column structure (23-6, 12-4, 8-13, 17-4, 46-8, 29-30);
+    clear-copy value contradicts the letter-column structure (23-6, 12-4, 8-13, 17-4, 29-30; 46-8 was a misread
+    of 46-3, corrected 26 Dec 2026);
   - a code whose clear copies give different words at different occurrences (`conflict` yes) is read only where the
     clear copy beside it gives the counted value (forms separated by | are one word written in full or abbreviated);
     elsewhere it is a hole (has/have, thence/there, on/in/near, this/the, who/whom, is just/has been, of/off,

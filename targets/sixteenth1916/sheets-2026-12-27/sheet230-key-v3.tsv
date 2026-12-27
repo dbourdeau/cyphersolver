@@ -1,0 +1,50 @@
+number	item	expected_or_transcribed	offered_in_order	page	frame_x0_y0_x1_y1
+1	ylchang 0115b c40 letter 3	transcribed n	1=n,2=r	B891-56.jpg	1579 2818 1614 2850
+2	ylchang 0145 c47 letter 3	transcribed x	1=x,2=c	B892-28.jpg	1078 2509 1119 2549
+3	sixteenth 0616 c28 letter 1	transcribed q	1=g,2=q	B886-12.jpg	1283 1279 1345 1358
+4	CONTROL g (0091a begecu)	g	1=g,2=q	B891-32.jpg	985 1153 1070 1243
+5	sixteenth 0629b c6 letter 4	transcribed a	1=o,2=a	B886-25.jpg	1418 2428 1449 2458
+6	CONTROL a (0160a vadu)	a	1=o,2=a	B892-43.jpg	1605 1197 1638 1225
+7	sixteenth 0603 c10 letter 3	transcribed q	1=g,2=q	B885-53.jpg	878 1233 935 1311
+8	CONTROL q (0091a toqo)	q	1=g,2=q	B891-32.jpg	1486 1225 1560 1316
+9	ylchang 0144a c4 letter 4	transcribed i	1=u,2=i	B892-27.jpg	1466 1140 1529 1184
+10	ylchang 0115b c29 letter 3	transcribed q	1=q,2=g	B891-56.jpg	1318 2687 1388 2763
+11	ylchang 0131b c9 letter 1	transcribed q	1=q,2=g	B892-14.jpg	1223 2389 1264 2456
+12	CONTROL a (0592 hika)	a	1=o,2=a	B885-42.jpg	1380 1123 1420 1157
+13	CONTROL g (0145 gilu)	g	1=q,2=g	B892-28.jpg	1529 1171 1615 1255
+14	ylchang 0160a c15 letter 3	transcribed g	1=q,2=g,3=z	B892-43.jpg	1828 1260 1874 1320
+15	ylchang 0160a c15 letter 2	transcribed i	1=i,2=u	B892-43.jpg	1800 1264 1840 1297
+16	sixteenth 0616 c31 letter 3	transcribed q	1=g,2=q	B886-12.jpg	619 1351 672 1420
+17	ylchang 0115b c50 letter 1 (before k)	transcribed w	1=w,2=i+u	B891-57.jpg	833 1188 915 1236
+18	CONTROL o (0603 tefo)	o	1=o,2=a	B885-53.jpg	755 1242 787 1266
+19	ylchang 0115b c23 letter 3	transcribed q	1=g,2=q	B891-56.jpg	1149 2618 1206 2697
+20	CONTROL g (0616 famutogihi)	g	1=g,2=q	B886-12.jpg	760 1288 836 1361
+21	ylchang 0115b c24 letter 3	transcribed q	1=g,2=q	B891-56.jpg	1310 2620 1376 2700
+22	CONTROL o (0616 xoyo)	o	1=o,2=a	B886-12.jpg	1056 1295 1086 1323
+23	sixteenth 0616 c17 letter 3	transcribed q	1=g,2=q	B886-12.jpg	788 1226 846 1301
+24	sixteenth 0629b c14 letter 1	transcribed g	1=g,2=q	B886-25.jpg	754 2550 805 2621
+25	sixteenth 0616 c43 letter 3	transcribed q	1=g,2=q	B886-12.jpg	1414 1396 1470 1479
+26	CONTROL q (0629a zexoqere)	q	1=g,2=q	B886-25.jpg	1472 1250 1545 1360
+27	CONTROL a (0616 saba)	a	1=a,2=o	B886-12.jpg	599 1230 635 1259
+28	sixteenth 0629b c12 letter 3	transcribed q	1=q,2=g	B886-25.jpg	1546 2479 1612 2567
+29	ylchang 0091a c12 letter 4	transcribed a	1=a,2=o	B891-32.jpg	1060 1222 1089 1255
+30	ylchang 0115b c23 letter 1	transcribed g	1=q,2=g	B891-56.jpg	1010 2626 1064 2702
+31	sixteenth 0592 c2 letter 1	transcribed q	1=q,2=g	B885-42.jpg	1417 1123 1467 1199
+32	sixteenth 0616 c30 letter 1	transcribed q	1=g,2=q	B886-12.jpg	1653 1268 1711 1354
+33	ylchang 0160a c36 letter 3	transcribed q	1=g,2=q	B892-43.jpg	1575 1462 1628 1541
+34	ylchang 0145 c9 letter 4	transcribed o	1=o,2=a,3=e	B892-28.jpg	1506 1168 1565 1205
+
+example	page	source	crop_then_blanked
+a	B886-12.jpg	0616	(729, 1101, 764, 1135) blanked [[(754, 1101), (766, 1101), (766, 1112), (754, 1112)]]
+c	B885-42.jpg	0592	(632, 1172, 678, 1223) blanked []
+e	B886-12.jpg	0616	(872, 1163, 912, 1197) blanked []
+g	B885-53.jpg	0603 c25 toge	(860, 1360, 932, 1444) blanked [[(856, 1356), (880, 1356), (880, 1386), (856, 1386)]]
+i	B886-12.jpg	0616	(804, 1149, 840, 1198) blanked [[(800, 1145), (813, 1145), (813, 1181), (800, 1181)]]
+n	B885-53.jpg	0603	(1435, 1220, 1486, 1266) blanked []
+o	B886-25.jpg	0629a	(1466, 1186, 1506, 1229) blanked []
+q	B885-53.jpg	0603 c1 xequ	(640, 1167, 690, 1248) blanked [[(636, 1163), (653, 1163), (653, 1190), (636, 1190)], [(661, 1232), (672, 1222), (694, 1206), (694, 1252), (655, 1252)]]
+r	B885-42.jpg	0592	(742, 1181, 784, 1224) blanked []
+u	B891-32.jpg	0091a	(1378, 1235, 1429, 1266) blanked []
+w	B891-32.jpg	0091a	(1684, 1160, 1763, 1207) blanked []
+x	B886-25.jpg	0629a	(1396, 1172, 1469, 1229) blanked []
+z	B886-25.jpg	0629a	(1192, 1229, 1292, 1350) blanked []

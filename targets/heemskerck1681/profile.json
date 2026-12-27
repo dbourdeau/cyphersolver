@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "heemskerck1681",
- "title": "Coenraad van Heemskerck to the burgomasters of Amsterdam, Madrid, 27 June, 24 July and 7 August 1681 (Stadsarchief Amsterdam 5027 inv. 225): second copies of letters deciphered at the time for Fagel, read in part with the key of the Fagel copies",
+ "title": "Coenraad van Heemskerck to the burgomasters of Amsterdam, Madrid, 27 June, 24 July and 7 August 1681 (Stadsarchief Amsterdam 5027 inv. 225): second copies of letters deciphered at the time for Fagel, read with the code book of 1.10.29 inv. 1208",
  "documents": [
   {
    "id": "1681-06-27",
@@ -22,7 +22,7 @@
     "location": [
      "separate collection"
     ],
-    "source": "Probably known in clear, not checked: glossed passages of the Fagel copies, NL-HaNA 3.01.18 inv. 397, scans 82 and 85. No decipherment on the Amsterdam page.",
+    "source": "Already known in clear: words over the numbers in the Fagel copy, NL-HaNA 3.01.18 inv. 397, scan 82 right. No decipherment on the Amsterdam page.",
     "partial": false
    },
    "length": {
@@ -41,7 +41,7 @@
   },
   {
    "id": "1681-07-24",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Stadsarchief Amsterdam, 5027 inv. 225, images 124 right and 125 left",
    "date": "1681-07-24",
    "year": 1681,
@@ -77,7 +77,7 @@
   },
   {
    "id": "1681-08-07",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Stadsarchief Amsterdam, 5027 inv. 225, images 127 right and 128 left",
    "date": "1681-08-07",
    "year": 1681,
@@ -94,7 +94,7 @@
     "location": [
      "separate collection"
     ],
-    "source": "Probably known in clear, not checked: marginal decipherment of the Fagel letter of 7 August 1681, NL-HaNA 3.01.18 inv. 397, scans 91-92.",
+    "source": "Already known in clear: marginal decipherment of the Fagel copy, NL-HaNA 3.01.18 inv. 397, scans 91 right and 92 left.",
     "partial": false
    },
    "length": {
@@ -168,7 +168,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-12-25",
-  "last_date": "2026-12-25"
+  "last_date": "2026-12-27"
  },
  "solution": [
   {
@@ -203,13 +203,28 @@
    "kind": "reading",
    "what": "Cipher words straight from the key: 57 of 67, 82 of 99, 60 of 97.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Open numbers looked up in the code book, NL-HaNA 1.10.29 inv. 1208; values hashed before they were put into the text.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "Fagel copies of 27 June and 7 August (inv. 397, scans 82, 91-92) compared: 139 of 146 and 191 of 195 numbers the same, and the clerk's words agree with the values looked up in the book. Sure words now 58 of 72, 97 of 99, 93 of 97.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "already solved",
   "key": "partial",
   "method": "read with known key",
-  "method_basis": "Key built by Daniel Bourdeau's hunt of 23 December 2026 from the glossed letters to Fagel (research/hunt_2026-12-23/nordic2/heemskerck1681_key.py), applied unchanged.",
+  "method_basis": "Key built by Daniel Bourdeau's hunt of 23 December 2026 from the glossed letters to Fagel (research/hunt_2026-12-23/nordic2/heemskerck1681_key.py), completed on 27 December from the code book itself, NL-HaNA 1.10.29 inv. 1208, found by Jacob Houtrouw (issue #3900).",
   "contribution": [
    "transcription"
   ],
@@ -221,14 +236,9 @@
   "first_break": false,
   "gaps": [
    {
-    "item": "27 June and 7 August not collated with NL-HaNA 3.01.18 inv. 397, scans 82, 85, 91-92",
-    "blocker": "not-attempted",
-    "detail": "The images were not at hand. The marginal decipherment of 7 August should fill most open words."
-   },
-   {
     "item": "Line ends in the gutter, images 115, 125 and 128",
     "blocker": "illegible",
-    "detail": "Only screen captures were used."
+    "detail": "Only screen captures were used. The words are known from the Fagel copies."
    }
   ],
   "texts": [
@@ -238,15 +248,15 @@
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading_nl.md",
-    "reading_review": {"grade": "B", "by": "PR review of #3997 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected Dutch; ten of 67 words are open or only probable. The count was run again; the images were not seen."},
+    "reading_review": {"grade": "B", "by": "PR review of #4365 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected Dutch; 14 of 72 words are lost in the gutter or only probable here, and the Fagel copy gives them. The count and the comparison were run again; the images of the letter were not seen."},
     "translation": "translation_en.md",
     "language": "nl",
     "state": "read in part",
-    "read_share": 0.85,
-    "cipher_words": 67,
-    "holes": 5,
-    "note": "57 words sure, 5 probable, 5 open or lost.",
-    "summary": "Madrid seems resolved to meet force with force if the French press their claim to the land of Aalst."
+    "read_share": 0.8055,
+    "cipher_words": 72,
+    "holes": 14,
+    "note": "58 words sure, 5 probable, 9 lost in the gutter; the Fagel copy gives them all.",
+    "summary": "Madrid seems resolved to meet force with force if the French press their claim to the land of Aalst, which would be a beginning of war."
    },
    {
     "doc": "1681-07-24",
@@ -254,14 +264,14 @@
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading_nl.md",
-    "reading_review": {"grade": "B", "by": "PR review of #3997 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected Dutch, the same text as the Fagel copy deciphered in 1681; 17 of 99 words are open or only probable. The count was run again; the images were not seen."},
+    "reading_review": {"grade": "A", "by": "PR review of #4365 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected Dutch, the same text as the Fagel copy deciphered in 1681; 97 of 99 words come from the key. The count was run again; the images of the letter were not seen."},
     "translation": "translation_en.md",
     "language": "nl",
-    "state": "read in part",
-    "read_share": 0.828,
+    "state": "read",
+    "read_share": 0.9797,
     "cipher_words": 99,
-    "holes": 15,
-    "note": "82 words sure, 2 probable, 15 open or lost.",
+    "holes": 2,
+    "note": "97 words sure, 1 probable, 1 lost in the gutter.",
     "summary": "Succours of eight thousand men may be claimed from the allies; England and the States must first settle with the Spanish court what each can do against the common enemy."
    },
    {
@@ -270,15 +280,15 @@
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading_nl.md",
-    "reading_review": {"grade": "B", "by": "PR review of #3997 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "The sense is there in parts; 37 of 97 words are open or only probable, so several sentences are broken. The count was run again; the images were not seen."},
+    "reading_review": {"grade": "A", "by": "PR review of #4365 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected Dutch in whole sentences, the same text as the Fagel copy; 93 of 97 words come from the key. The count and the comparison were run again; the images of the letter were not seen."},
     "translation": "translation_en.md",
     "language": "nl",
-    "state": "read in part",
-    "read_share": 0.618,
+    "state": "read",
+    "read_share": 0.9587,
     "cipher_words": 97,
-    "holes": 33,
-    "note": "60 words sure, 4 probable, 33 open or lost.",
-    "summary": "What the States would do for their part in a war, and what effort may be expected from Spain and England; a third of the words are open."
+    "holes": 4,
+    "note": "93 words sure, 1 probable, 3 lost in the gutter; the Fagel copy gives them.",
+    "summary": "If war cannot be avoided, Heemskerck must be told at once what the States will furnish and what effort they expect from Spain, the Emperor and England; no place is fitter for this than Madrid."
    }
   ],
   "key_file": [
@@ -289,7 +299,7 @@
     "who": "dudout",
     "role": "new cipher",
     "date": "2026-12-25",
-    "note": "Stadsarchief Amsterdam 5027 inv. 225, images 115, 124-125, 127-128, found by going through the volume. Not 'with solution': the 24 July text was deciphered at the time in the Fagel copy, and the other two probably were."
+    "note": "Stadsarchief Amsterdam 5027 inv. 225, images 115, 124-125, 127-128, found by going through the volume. Not 'with solution': the 24 July text was deciphered at the time in the Fagel copy, and so were the other two."
    },
    {
     "who": "contemporary",
@@ -308,7 +318,14 @@
     "who": "bourdeau",
     "role": "key or decipherment used",
     "date": "2026-12-23",
-    "note": "Table built from the glosses of the Fagel copies (research/hunt_2026-12-23/nordic2/heemskerck1681_key.py), used unchanged."
+    "note": "Table built from the glosses of the Fagel copies (research/hunt_2026-12-23/nordic2/heemskerck1681_key.py), used unchanged; completed from the code book on 27 December."
+   },
+   {
+    "who": "houtrouw",
+    "role": "key or decipherment used",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3900",
+    "note": "Found the code book, NL-HaNA 1.10.29 inv. 1208, and noted that it reads the letter of 24 July 1681."
    }
   ],
   "notes": "No first reading is claimed. DECODE and Japikse's edition were not consulted."

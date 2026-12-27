@@ -1,31 +1,29 @@
-# English translation of reading_passages.md (held-out set H2, views 169-193)
+# English translation of reading_passages.md (views 132-193), second version, 26 Dec 2026
 
-English of each passage; the clear words around the cipher (in «...» in reading_passages.md) are translated with it for the sense. Set A is not translated (decoded, not graded).
+The words written in cipher are in plain type; the clear words around them, abridged, are in «...». [x] = rests on a word with a supplied letter; [...] = lost.
 
-## View 169
+- **View 132.** «His Excellency appointed Don» Juan de Nueros «as» [captain]-lieutenant «of his guards ... he took away» four soldiers dressed «anew, who serve him as» muleteer, «as» groom, «to look after» horses, «as» cook, «as» servant ... «by the house of» Montalto.
+- **View 135.** «I know the temper of» San Martín «... asked for» a copy of the letter «... most attentive towards» Villena, «cold towards» San Martín.
+- **View 136.** «Conceit and meanness are» in [Benedid] «...» the letter.
+- **View 138.** «The lying swine» Benedid «... with» San [Martín] «... with» Ruiz «... the health of the» Abbot.
+- **View 140.** «...» of [San Martín] «... Friend,» Villena «took» [horses,] «the» guards «for his» [household], «even» cooks, «in whose sight» [...] «In such a» low state «they told» justifications.
+- **View 142.** «From here to» Gerona «there fled from the regiment of» Mercado twelve «men».
+- **View 149.** «Friend,» Villena «has given much to talk about, for on the said state there is» neither bleeding nor physician, «only a ridiculous» chemist.
+- **View 150.** «It is no small thing, in the state we are in.» That night neither generals nor orders were seen; nobody inspected the posts, nor were there, «as there should have been», sentries or patrols; the guards were [not even] visited, nor were they even ordered to take cover, «though some did so». There were no generals of battle «and» no lieutenants of the maestre de [campo] general: the fault of Madrid, which in order to create the first has [let] the second die out. «Also very» blameworthy are the said neglect «and» the shamelessness, the comfort in which the cavalry chose to rest; for «even» those who came did so without having finished dressing, «and» the horses without saddles, and nobody mounted, «as is the custom even at a greater distance» from the enemy.
+- **View 156.** «what can be said to» Don Juan de Torres «... security such as that of» these natives «towards» the one who [went away] «finds no road ... unless it were to the» want of justice, taught by the example of Villahermosa.
+- **View 157.** «T. was writing to» friend Dormer «what that letter contains; I read it, and it was from» Angulo «... about taking away» from here, out of his pay, the money there is; he took «, not agreeing to it,» His Majesty('s) «, offering rather to temper it from» another fund «...» and I «... the answer of» Angulo «... two letters to» Zaragoza «... the testimony that», so as not to lend, «he had advised» that his salary be taken from the money deposited from graces, «when it was certain that with» his master «and» with him «he had pressed most earnestly for them to go as» debtors.
+- **View 158.** «had arisen from» [the offices], «piqued that the» money «had not stayed in their hands ... and a packet» [...] «enclosed in the letter came» an order from [...], «a copy of the» deposit «and» his letter; «following a second» packet «you» danced in [it], but without coming to blood «... as» minister «in what did not concern him, because» this fund «being due under a» royal [order], the Treasury, «and set aside at the will» of «V., had nothing to command over» it, «nor had the» commissary «... had» the money «entered the» [royal] coffers «... what authority was left to the» chief «to order that it be» deposited «... over that» fund «... nor any» blame «in your having given» account; «the» money «was wholly at the disposal» of «V. ... exceeding the» [instructions] «and» royal orders «... and on this neither you» nor the chief are the «judges ... tonight» he writes «to the» chief «and to» Angulo «... and even» to his master «... tonight a letter goes to» Jovenazo «so that he may use» few «... for the» service «of one, by» fifty «they may call on you ... to undo that» deposit «...» Benedid.
+- **View 161.** «it is wise» to keep away from the beasts' feet «... one of two things:» either solemn foresight or solemn madness, «and all» shamelessly «... that it should pass» from Santa Engracia, «I mean» from the one in the Coso.
+- **View 164.** «all has been storm:» the City, the Diputación, Monforte, Otaza, La Rosa, Acuña, Ibáñez «... we shall see» that this comedy will soon be [over].
+- **View 165.** «Dearest friend,» the inspector general «made last post his» resignation «... for» war.
+- **View 167.** «order me what you please;» all this is vanity and madness.
+- **View 168.** «Friend,» Catalonia «is in such a state that, were it not for the memory of» past happiness «and because» the departure «must be» soon, «one could more than ever» fear «a great» labour.
+- **View 169.** «in that town this chief said:» I am an enemy of Bavaria, «and if it came to it, sooner than his» hand I would kiss the Turk's.
+- **View 180.** «One cannot» speak «because all is» tyranny; «see how the» [paper] «will go when there is no» safe letter.
+- **View 182.** «it is a useful fashion» to frighten Madrid «now and then».
+- **View 184.** «Friend,» this fellow, a coward, mad, proud, shameless, servile, «fickle in all but» madness and fear, «was born to undeceive our unhappy state, and after much more than I say» has turned scandalous.
+- **View 186.** «there are those who say that they are born» of fear.
+- **View 187.** «your» Montalto «is put at the head».
+- **View 193.** «The main» blame «lay with» the maestre de campo general, «because he held back all that body of» orders «said to have been» distributed «... and the supplies that were missing were also his» charge. «What we fear is that» the posts «are beginning to feel» Villena's drought.
 
-"I am an enemy of Bavaria … I would sooner kiss the Turk's hand."
-
-## View 180
-
-"… no talking … this tyranny … when no letter is safe."
-
-## View 182
-
-"useful to frighten Madrid now and then."
-
-## View 184
-
-"Friend, this man — a coward, mad, proud, shameless, servile, fickle in all but madness and fear — was born to undeceive our unhappy state, and after many ills has turned scandalous."
-
-## View 186
-
-"… born of fear."
-
-## View 187
-
-"they put Montalto at the head…"
-
-## View 193
-
-"The main blame lay with the maestre de campo general, who held back all that body of orders said to have been distributed … and the missing supplies were also his charge. What we fear is that the posts are starting to feel the drought … Villena."
+The letters of views 157 and 158 are translated from abridged clear text, so their links between clauses are ours.

@@ -67,7 +67,7 @@
 <p class="credits">With <a href="contributors.html#prabal">Prabal Gupta</a> (transcription) and <a href="contributors.html#murphy">Brandon Murphy</a> (transcription) and <a href="contributors.html#kvant">Viktor Kvant</a> (transcription) and <a href="contributors.html#dudout">Brice Dudout</a> (identification) and <a href="contributors.html#vandergalien">Craig Vander Galien</a> (identification) &middot; Also credited &middot; <a href="contributors.html#ottosson">Per-Gunnar Ottosson</a> (earlier solution) &middot; <a href="contributors.html#contemporary">Contemporary key or decipherment</a> (key or decipherment used)</p><!-- /credits -->
 <!-- op --></div><!-- /op --></section>
 <main>
-<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#letters">The letters of Salvius</a><a href="#oxenstierna">Two letters by Oxenstierna</a><a href="#gaps">What remains</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#letters">The letters of Salvius</a><a href="#oxenstierna">Two letters by Oxenstierna</a><a href="#fegraeus">The same code at Helsingør, July 1632</a><a href="#gaps">What remains</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
 <div class="callout glance">
 <p class="gl-top"><strong>At a glance</strong><span class="gl-res">Existing decipherment (four letters) and known key applied (one) &middot; partial (580 of 596 cipher words, 97.3%)</span></p>
 <dl>
@@ -76,6 +76,7 @@
   <dt>The cipher</dt><dd>One code for the five letters: a two-digit alphabet with three numbers per letter, a block of nulls (84&ndash;99), signs and letter pairs for common words (rr. <i>och</i>, aa. <i>medh</i>, ee. <i>intet</i>), and numbers of three and four digits for words in German alphabetical order.</dd>
   <dt>The key</dt><dd>Prabal Gupta built a key of 116 rows from the glosses of the time on R4338 and R4340 (25 November 2026). The key book itself is DECODE R4126, identified by Craig Vander Galien. Viktor Kvant added 164 codes from glosses on six sister pages, and others from the key book.</dd>
   <dt>Read before us</dt><dd>R4338 and R4340 are glossed at every group, and R4339 is printed deciphered in the 2012 edition of Salvius&rsquo;s letters (Per-Gunnar Ottosson). The letter of 1634 has its solution in plain Swedish on the same page. For the letter of 10 July 1633 no decipherment was found.</dd>
+  <dt>Also in this code</dt><dd>Two letters of Johan Fegraeus to Ludwig Camerarius, Helsing&oslash;r, July 1632: <a href="#fegraeus">158 of 171 cipher words</a>.</dd>
   <dt>Still open</dt><dd>16 words of the letter of 10 July 1633, and whether it is printed in clear in the edition of Oxenstierna&rsquo;s own letters, which was not seen.</dd>
   <dt>Credit</dt><dd>Prabal Gupta, Brandon Murphy, Brice Dudout, Craig Vander Galien and Viktor Kvant (<a href="https://github.com/dbourdeau/cyphersolver/pull/4176" rel="noopener">PR #4176</a>); Per-Gunnar Ottosson for the edition.</dd>
 </dl>
@@ -105,7 +106,13 @@
 <p><b>To Queen Christina, Mainz, 6 December 1634.</b> He has brought the scattered troops back on their feet, but does not see how they can be kept, and the enemy is spreading out on all sides. The solution stands in plain Swedish in the margin and under the cipher, as Brice Dudout pointed out. So the letter serves here as a check: the code gives the same text, apart from places where the chancery used other words, and 99 of 100 groups have a value. It also corrected one value, 2508, from <i>nennen</i> to <i>nemen</i>.</p>
 <p>Two AI readers copied the signs of both letters separately. The review for this site could not open the scans, because Riksarkivet&rsquo;s image server did not answer. No person has checked the reading of the 1633 letter.</p>
 
-<h2 id="gaps"><span class="num">03</span>What remains</h2>
+<h2 id="fegraeus"><span class="num">03</span>The same code at Helsing&oslash;r, July 1632</h2>
+<p>A year earlier the code was in use at the Sound. Johan Fegraeus, the Swedish resident at Helsing&oslash;r, wrote to Ludwig Camerarius in The Hague on 11 and 21 July 1632. His letters are in Munich (Bayerische Staatsbibliothek, Clm 10406, nos. 74 and 77). Camerarius wrote the German solution over 203 of the 404 numbers and signs, and left 201 bare.</p>
+<p>Viktor Kvant, with an AI model, took the key from those solutions and matched it with the letters on this page: 56 numbers for letters agree, without a contradiction (<a href="https://github.com/dbourdeau/cyphersolver/pull/4318" rel="noopener">PR #4318</a>). The letters are in German, but Fegraeus spelled his cipher words in Swedish. So the bare words test the key well, among them <i>erbodig w&aring;ga</i> (&ldquo;ready to venture&rdquo;) and <i>blef diit skickat</i> (&ldquo;was sent there&rdquo;).</p>
+<p>The first letter tells how pleased the envoys of the Tsar are with Sweden. The second passes on rumours: the Elector of Saxony is said to have made his peace with the Emperor, and the King of Denmark to be in correspondence with the Emperor. The king also has &ldquo;<i>a true and firm hope</i>&rdquo; of keeping &ldquo;<i>the bishoprics for his sons</i>&rdquo;.</p>
+<p>The key was recovered from adjacent plaintext. The extent is partial: 158 of 171 cipher words (92.4%), 40 of 46 in the first letter and 118 of 125 in the second. Still open are three words whose letters are clear but give no sense (<i>gunter</i>, <i>enhusen</i>, <i>kricks</i>), two garbled runs, a number cut off at the edge of the page, and a few signs that are in none of the related letters. The review for this site ran the scripts again but did not compare the numbers with the scans. No person has checked the reading. Notes and texts: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/fegraeus1632">targets/fegraeus1632/</a>.</p>
+
+<h2 id="gaps"><span class="num">04</span>What remains</h2>
 <ul>
 <li><b>The letter of 10 July 1633:</b> 16 words that are blotted, cramped or do not fit the sentence. They are marked [?&hellip;] in the text.</li>
 <li><b>Print:</b> the index of <i>Rikskansleren Axel Oxenstiernas skrifter och brefvexling</i>, series I, vol. 9 (1946) lists a letter of that day &ldquo;om danska giftermålshandeln&rdquo; (on the Danish marriage affair). The volume was not seen, nor vol. 12 (1977) for the letter of 1634. Either may print the text in clear.</li>
@@ -1575,24 +1582,25 @@ In sum, he draws all his force together to keep us hard pressed and to put his d
 <!-- replay:start -->
 <figure class="sreplay" data-src="steps/oxenstierna1633.json"></figure>
 <!-- replay:end -->
-<h2 id="sources"><span class="num">04</span>Sources</h2>
+<h2 id="sources"><span class="num">05</span>Sources</h2>
 <ul>
 <li>Riksarkivet, Stockholm, Oxenstiernska samlingen E 708: DECODE <a href="https://de-crypt.org/decrypt-web/RecordsView/4338">R4338</a>, <a href="https://de-crypt.org/decrypt-web/RecordsView/4339">R4339</a>, <a href="https://de-crypt.org/decrypt-web/RecordsView/4340">R4340</a> (and <a href="https://de-crypt.org/decrypt-web/RecordsView/4341">R4341</a>, now a separate target, <code translate="no">targets/salvius1635/</code>).</li>
 <li>Riksarkivet, Skrivelser till drottning Kristina, SE/RA/1133/1133.08: R0001374, images 31&ndash;32 (fols. 1208&ndash;1210), and R0001377, image 325 (fol. 901); glosses from R0001373 fols. 586&ndash;588, R0001374 fol. 1263 and R0001377 fols. 894&ndash;895.</li>
 <li>Riksarkivet catalogue records: <a href="https://data.riksarkivet.se/archive/ucDQuPya1QLMUpVXdAiro7">E 708 A</a> and <a href="https://data.riksarkivet.se/archive/2hhZg3ZsE4zMgKbE9OaND7">E 708 B</a> (&ldquo;Salvius, Johan Adler&rdquo;); <a href="https://data.riksarkivet.se/archive/uFzydVoaGf5iqAIHHtCyq3">E 744</a> (&ldquo;Tungel-T&ouml;rnsk&ouml;ld&rdquo;).</li>
 <li>Per-Gunnar Ottosson and Helmut Backhaus (eds.), <i>Rikskansleren Axel Oxenstiernas skrifter och brevv&auml;xling</i> II:14, <i>Brev fr&aring;n Johan Adler Salvius</i> (Stockholm, 2012); the letter of 27 June 1633 online as <a href="https://sok.riksarkivet.se/dokument/oxenstierna/04671/4671t.xml">no. 4671</a>, that of 15 August 1633 as <a href="https://sok.riksarkivet.se/dokument/oxenstierna/04673/4673t.xml">no. 4673</a>, and that of 8/18 June 1633 as <a href="https://sok.riksarkivet.se/dokument/oxenstierna/04667/4667t.xml">no. 4667</a> (identified by Craig Vander Galien, issue #1469).</li>
+<li>Bayerische Staatsbibliothek, Munich, Clm 10406, nos. 74 and 77 (digital copy bsb00116454, scans 283&ndash;284 and 289): the letters of Fegraeus.</li>
 <li>Key book: DECODE <a href="https://de-crypt.org/decrypt-web/RecordsView/4126">R4126</a> (Chifferklaver l&aring;da II:24, &ldquo;Camerarius&rdquo;), identified by Craig Vander Galien, issue <a href="https://github.com/dbourdeau/cyphersolver/issues/1469">#1469</a>.</li>
 </ul>
 <p class="muted">Notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/oxenstierna1633">targets/oxenstierna1633/</a>.</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Prabal Gupta, Brandon Murphy, Viktor Kvant, Brice Dudout and Craig Vander Galien, “Swedish letters to and from Axel Oxenstierna, 1633–1634”, Cyphersolver, posted 15 October 2026, updated 26 December 2026, repository commit aabae496d3, https://cyphersolver.com/oxenstierna1633.html.</p>
-<p class="citebtns"><button type="button" data-copy="Prabal Gupta, Brandon Murphy, Viktor Kvant, Brice Dudout and Craig Vander Galien, “Swedish letters to and from Axel Oxenstierna, 1633–1634”, Cyphersolver, posted 15 October 2026, updated 26 December 2026, repository commit aabae496d3, https://cyphersolver.com/oxenstierna1633.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-oxenstierna1633,
+<p class="citetext">Prabal Gupta, Brandon Murphy, Viktor Kvant, Brice Dudout and Craig Vander Galien, “Swedish letters to and from Axel Oxenstierna, 1633–1634”, Cyphersolver, posted 15 October 2026, updated 26 December 2026, repository commit 55ad7a9c7c, https://cyphersolver.com/oxenstierna1633.html.</p>
+<p class="citebtns"><button type="button" data-copy="Prabal Gupta, Brandon Murphy, Viktor Kvant, Brice Dudout and Craig Vander Galien, “Swedish letters to and from Axel Oxenstierna, 1633–1634”, Cyphersolver, posted 15 October 2026, updated 26 December 2026, repository commit 55ad7a9c7c, https://cyphersolver.com/oxenstierna1633.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-oxenstierna1633,
   author = {Prabal Gupta and Brandon Murphy and Viktor Kvant and Brice Dudout and Craig Vander Galien},
   title = {Swedish letters to and from Axel Oxenstierna, 1633–1634},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 15 October 2026, updated 26 December 2026, repository commit aabae496d3},
+  note = {posted 15 October 2026, updated 26 December 2026, repository commit 55ad7a9c7c},
   url = {https://cyphersolver.com/oxenstierna1633.html}
 }">Copy BibTeX</button></p>
 </details>

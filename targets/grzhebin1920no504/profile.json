@@ -106,6 +106,15 @@
    ],
    "what": "Review: grid built again, same output; 22 of 61 words exact.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Contributor: second look at both sheets, 19 groups corrected, key and gaps unchanged; 29 of 67 words exact (recounted in the review).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -122,10 +131,10 @@
    "key confirms",
    "matched control"
   ],
-  "fraction_read": 0.3607,
+  "fraction_read": 0.4328,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading.md: 22 of 61 words exact in the output of the key.",
+  "fraction_read_source": "reading.md: 29 of 67 words exact in the output of the key.",
   "key_evidence": "The order was found on another message and used here without a change.",
   "provenance": "contributed",
   "credits": [
@@ -160,25 +169,25 @@
     "translation": "translation.md",
     "language": "ru",
     "state": "read in part",
-    "cipher_words": 61,
-    "holes": 39,
-    "read_share": 0.3607,
+    "cipher_words": 67,
+    "holes": 38,
+    "read_share": 0.4328,
     "floor_used": false,
     "reading_review": {
      "grade": "B",
      "by": "PR review of #4291 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-26",
-     "note": "Connected Russian after the first sentence; the sense is clear. About one word in three is exact. Three passages are not read, one of them 34 letters long."
+     "note": "Connected Russian after the first sentence; the sense is clear. About two words in five are exact. Two short passages are not read."
     },
     "summary": "A publisher, probably Zinovy Grzhebin, tells Maxim Gorky that more than forty books and many school aids will be ready this month, and that about three million marks have to be paid."
    }
   ],
   "gaps": [
    {
-    "item": "39 words with a wrong or missing letter",
-    "blocker": "workable",
-    "detail": "compare each letter with the scan"
+    "item": "38 words with a wrong or missing letter",
+    "blocker": "illegible",
+    "detail": "read twice on the sheets by the contributor; one reception known"
    },
    {
     "item": "11 letters lost in the reception",

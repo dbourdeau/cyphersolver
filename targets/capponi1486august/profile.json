@@ -26,7 +26,7 @@
    },
    "length": {
     "tokens": 1280,
-    "distinct": 121,
+    "distinct": 123,
     "unit": "symbols",
     "measured": true,
     "file": "transcription_doc10.txt"
@@ -61,7 +61,7 @@
    },
    "length": {
     "tokens": 1454,
-    "distinct": 119,
+    "distinct": 121,
     "unit": "symbols",
     "measured": true,
     "file": "transcription_doc12.txt"
@@ -82,7 +82,7 @@
   "summary": "Cipher of the Ten (Dieci di Balìa): signs for letters, some with two or three signs, for double letters, for syllables, and for a few words and names. Key 24 of Gabbrielli's volume 1.",
   "symbol_kind": "letters and symbols",
   "word_division": "none",
-  "distinct_symbols": 137,
+  "distinct_symbols": 141,
   "diacritics": {
    "used": true
   },
@@ -152,6 +152,15 @@
    "what": "Maintainers' review: the key gives the contributor's output on all 72 lines; its 114 values are those of the separate copy of key 24 in targets/lorenzo1485. Repository model it-cinquecento, word signs left out: -2.02 and -1.94 per letter; best of 300 tables shuffled within their classes -3.38 and -3.45.",
    "result": "worked",
    "date": "2026-12-26"
+  },
+  {
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Contributor: second look at the weak lines on the images; about 50 signs corrected, the sign for io told apart from the sheet's Signorie Vostre. Decoded and counted again in the review: 969 of 1047 words.",
+   "result": "worked",
+   "date": "2026-12-27"
   }
  ],
  "outcome": {
@@ -163,10 +172,10 @@
    "transcription",
    "key extended or corrected"
   ],
-  "fraction_read": 0.906,
+  "fraction_read": 0.926,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "947 of 1045 cipher words in the two letters; words changed or supplied, values from the sense for Lo, and signs with no value are gaps.",
+  "fraction_read_source": "969 of 1047 cipher words in the two letters; words changed or supplied and signs with no value are gaps.",
   "verification": [
    "key confirms",
    "matched control",
@@ -205,19 +214,14 @@
   ],
   "gaps": [
    {
-    "item": "places that make no sense in doc. 10 (c. 22r lines 7-15) and doc. 12 (c. 27r lines 2-6), and words with a slip",
-    "blocker": "workable",
-    "detail": "a second reading of the signs on the images"
+    "item": "places that make no sense in doc. 10 (c. 22r lines 9, 11 and 15) and doc. 12 (end of c. 27r line 5), and words with a slip",
+    "blocker": "illegible",
+    "detail": "read twice on the images by the contributor"
    },
    {
-    "item": "signs with no value: M~ (8), H~ and M^a (3 each), K, S, Z^a (2 each), and nine used once",
+    "item": "signs with no value: M~ (8), H~, M^a and o/^o (3 each), K, S, Z^a (2 each), and those used once",
     "blocker": "no-key-material",
     "detail": "not on key 24; compare with MAP LXXII doc. 216 (targets/lorenzo1485)"
-   },
-   {
-    "item": "Lo (10 times), on the sheet 'Signorie Vostre', here always 'io'",
-    "blocker": "workable",
-    "detail": "look at the sheet and at the glossed letter MAP CXXXVII doc. 484"
    }
   ],
   "texts": [
@@ -230,9 +234,9 @@
     "translation": "translation_doc10.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.904,
-    "cipher_words": 491,
-    "holes": 47,
+    "read_share": 0.919,
+    "cipher_words": 496,
+    "holes": 40,
     "floor_used": false,
     "summary": "The Duke of Calabria begs Lorenzo not to let 'that heretic' go. Capponi advises Lorenzo on a yes or no to the king and the duke, complains that Florence is always put in the wrong, defends his conduct, and asks for money at once, since men-at-arms are deserting.",
     "reading_review": {
@@ -240,7 +244,7 @@
      "by": "PR review of #4289 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-26",
-     "note": "Connected Italian on the verso and at the foot of c. 22r; several places in lines 7-15 of c. 22r give no sense."
+     "note": "Connected Italian on the verso and at the foot of c. 22r; a few places in lines 9, 11 and 15 of c. 22r give no sense (after the corrections of 27 December)."
     }
    },
    {
@@ -252,9 +256,9 @@
     "translation": "translation_doc12.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.908,
-    "cipher_words": 554,
-    "holes": 51,
+    "read_share": 0.931,
+    "cipher_words": 551,
+    "holes": 38,
     "floor_used": false,
     "summary": "The king will not give Nola without an oath; Capponi advises giving it to the son, since men are held better by love than by force. On Sarzana he says that the time is now, or else that Milan and the king must first pledge their help.",
     "reading_review": {
@@ -262,12 +266,12 @@
      "by": "PR review of #4289 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-26",
-     "note": "Connected Italian on cc. 26r-26v; c. 27r lines 3-6 are broken."
+     "note": "Connected Italian throughout after the corrections of 27 December; the end of c. 27r line 5 is cramped."
     }
    }
   ],
   "key_file": "key.tsv",
   "key_evidence": "The key comes from a sheet made from other sources and named for Capponi, 1486. The clear postscript of 2 August says that the letter is in the cipher of the Ten, and the sheet cites the files of the Ten.",
-  "notes": "Four signs not on the sheet (3^s = fi, B^o = iu, LOOP = d, LOOP2 = n; 22 uses) have values from the sense and count as read. With those 22 words as gaps the share is 88.5%."
+  "notes": "Five signs not on the sheet (3^s = fi, B^o = iu, LOOP = d, LOOP2 = n, A^o = io; 32 uses) have values from the sense and count as read. With those words as gaps the share is about 89.5%."
  }
 }

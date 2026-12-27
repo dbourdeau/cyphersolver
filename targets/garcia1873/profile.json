@@ -1,0 +1,196 @@
+{
+ "schema_version": 1,
+ "target": "garcia1873",
+ "title": "G. García, Governor of Zacatecas, to the Minister of War, 2 January 1873, in his own cipher",
+ "documents": [
+  {
+   "id": "10908 p. 3",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Operaciones Militares, exp. XI/481.4/10908, PDF p. 3",
+   "date": "1873-01-02",
+   "year": 1873,
+   "country": "Mexico",
+   "route": "G. García, Governor of Zacatecas -> Minister of War, Mexico City",
+   "places": {
+    "from": "Zacatecas",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment in the file; the ministry's version in Rocha's cipher (targets/rocha1873) stands below it."
+   },
+   "length": {
+    "tokens": 29,
+    "distinct": 17,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10908.pdf#page=3",
+    "image_quality": "good",
+    "notes": "Copied by an AI agent, then by another that had neither key nor first copy; compared with the image by a third. All numbers agree."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "One number for a letter, a second number for a few (homophones), no order found.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 17,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "during attempt",
+   "used": true,
+   "where": "García's key is that of targets/garciaguerra1871 (Brice Dudout), found there from the ciphertext and marked proposed, not validated; 91 = z is taken from it. The telegram of 1873 itself: the ministry read it in 1873 but no clear text is in the file, and nothing was found in this repository or in web searches on 26 Dec 2026. DECODE was not searched."
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "sibling key"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling set the task and the rules. AI agents (Claude Opus 5.6, then Claude Opus 5.5 for the changes after an internal review) found the telegrams, copied them, rebuilt the key and wrote the folder. No person has checked the images or the reading.",
+  "tools": [
+   "targets/garcia1873/derive_key.py",
+   "targets/garcia1873/decode.py",
+   "targets/garcia1873/control.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "claude-opus-5-6",
+   "claude-opus-5-5"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Copied by an AI agent, then by another that had neither key nor first copy; compared with the image by a third. All numbers agree.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "García's key from his telegram of 24 January 1871 with the ministry's clear copy (10844 pp. 57-58); 91 = z from garciaguerra1871.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "García's key compared with targets/garciaguerra1871: 15 of 16 shared settled numbers agree; 16 is f, not a. Of the numbers met once, 44 and 92 agree, 75 and 76 do not.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "5,000 random keys: none as good as the real one.",
+   "result": "worked"
+  },
+  {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 28 tokens, 16 types, es-modern order 4: reading -1.798 per letter; Verdict: too short.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-26", "model": "es-modern", "file": "validation.tsv", "tokens": 28, "types": 16, "tokens_per_type": 1.75, "score": -1.798, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -1.798; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
+  "class": "read",
+  "key": "partial",
+  "first_break": true,
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Key rebuilt from García's telegram of 24 January 1871 with the ministry's own clear copy (AHSEDENA 10844 pp. 57-58), except 91 = z, which is taken from the ciphertext-only key of targets/garciaguerra1871 (Brice Dudout).",
+  "key_file": [
+   "key_garcia.tsv"
+  ],
+  "key_evidence": "The ministry's version of the same text in Rocha's cipher (targets/rocha1873), decoded with an unrelated key from another telegram, gives the same four words. The minister's answer of 5 January 1873 speaks of the governor's force and of federal help (10908 p. 5). 45 = g rests on two votes, one of them the initial G of a name, aligned by us.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "key extended or corrected"
+  ],
+  "fraction_read": 0.8,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 4 of 5 cipher words with every letter from the key; the fifth is a hole.",
+  "verification": ["key confirms", "historical consistency"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-26",
+    "note": "Andrew Beling, with AI agents: transcription, key from a telegram read at the time, tests, reading, translation and history."
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "date": "2026-12-22",
+    "note": "Brice Dudout first found García's key, from the ciphertext, in targets/garciaguerra1871; 91 = z is taken from it."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1871",
+    "note": "The Ministry of War's clear copy of García's telegram of 24 January 1871 (AHSEDENA 10844 p. 57), from which the key is rebuilt.",
+    "published": false
+   }
+  ],
+  "gaps": [
+   {
+    "item": "10 at the end of fuerza",
+    "blocker": "needs-physical-access",
+    "detail": "Plain on the sheet received. A draft or copy kept at Zacatecas might show whether the governor wrote 18. Not searched for: no catalogue of the Zacatecas state archive (Archivo Histórico del Estado de Zacatecas) or other Memórica collection was consulted; we do not know whether the governor's outgoing telegrams of 1873 survive. Searched: every page of AHSEDENA 10908, 10844 and 11019."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "10908 p. 3",
+    "reading_review": {"grade": "A", "by": "PR review of #4340 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in Spanish: two short sentences. 4 of 5 cipher words from the key; fuerza is marked. All 29 numbers compared with the scan. No person has checked it."},
+    "label": "2 January 1873: García to the Minister of War, his own cipher",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption_garcia.txt",
+    "reading": "reading_garcia.md",
+    "translation": "translation_garcia.md",
+    "summary": "The Governor of Zacatecas reports a conspiracy and asks for troops.",
+    "cipher_words": 5,
+    "holes": 1,
+    "read_share": 0.8,
+    "floor_used": true,
+    "note": "Read under the floor for short texts (README Conventions, 19 Nov 2026): fewer than 40 cipher words, at most 2 holes. The hole is fuerza, whose last number is 10 where 18 is wanted."
+   }
+  ]
+ }
+}

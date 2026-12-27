@@ -37,6 +37,7 @@ The Dutch wanted Spain to put 40,000 men into the Spanish Netherlands. Heemskerc
 - `python -I -B decode.py` decodes `transcription.txt` with `key.tsv`, compares every word with `reading_nl.md` and writes `decryption.txt`: 1,588 numbers, 301 of 311 words.
 - The review looked at the margin note, at the lines of *gene[r]alyck*, *gr[oo]ts*, *weeten[s]*, *[q]uae[l]yk* and *suffic[i]ent*, at the struck-out *Crusada heeft*, and at the letter book, scan 0249 (pp. 402-403): the numbers are as transcribed, and the book has the same text in clear with the cipher passages underlined.
 - Both copies of the numbers were made by the same reader; 1,586 of 1,588 numbers agree. No person has checked them.
+- Nithin Nagarajan, with Claude, had every page copied again blind, without key or transcription (issue #4325, 26 December 2026). By that report 1,580 of 1,588 numbers agree on the first blind copy. The review compared the copy printed in the issue (0079L, 0079R, 0080R): 971 of 976. No difference changes the key or a word. The seven open words on those pages that are not written over have the same numbers in both copies, so they are what the writer wrote.
 - The commas do not follow the words in three places: *particul,iere*, *nederlan,den* and *gaendete* (gaende te).
 
 ## Prior art
@@ -48,7 +49,7 @@ The Dutch wanted Spain to put 40,000 men into the Spanish Netherlands. Heemskerc
 
 ## Transcription doubts
 
-The ten open words, with the number that does not fit. Every number was copied twice from the scans by the contributor. The review looked again at the lines of the five words marked \*; the other five rest on the contributor's look at the scans.
+The ten open words, with the number that does not fit, and three places that the blind copies read differently. Every number was copied twice from the scans by the contributor. The review looked again at the lines of the five words marked \*; the other five rest on the contributor's look at the scans.
 
 - 16 (0078R line 11, `23.14.48.16.64...`, *gene[r]alyck*\*) - read: 16.64; checked: image, decode; the key gives *genesalyck*
 - 47.49 (0079L line 6, *gr[oo]ts*\*) - read: 47.49; checked: image, decode; the key gives *grnnts*
@@ -59,6 +60,9 @@ The ten open words, with the number that does not fit. Every number was copied t
 - 10 (0079R line 11, *parti[c]uliere*) - read: 10; checked: image (contributor only), decode; 10 and 18 are written over each other; 10 gives c
 - 54 (0079R line 22, *n[o]orden*) - read: 54; checked: image (contributor only), decode; the key gives *nporden*
 - 57, 41 (0080R line 4, *[q]uae[l]yk*\*) - read: 57.71.6.14.41.80.34; checked: image, decode; figures written over
+- 16 (0080R line 1, `6.38.40.16.65`, *alles*) - read: 16; checked: image (blind copies of issue #4325 and the review), decode; the 1 is very pale, and two blind copies have only 6 (*allas*); counted as read
+- 68 (0078R line 13, `68.6.48`, *van*) - read: 68; checked: image, decode, clear copy; the first figure is written over in dark ink, and two blind copies have 83 and 88
+- 51 (0078R line 8, `23.16.41.52.51.70.15.49`, *gelooven*) - read: 51; checked: image, decode, clear copy; two blind copies have 54, but the review sees 5 and a dotted 1
 - 10.14 (0080R line 5, *suffic[i]ent*\*) - read: 10.14; checked: image, decode; the key gives *sufficent*, with no i
 
 ## Remaining gaps

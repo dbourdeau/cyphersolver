@@ -483,7 +483,7 @@
   ],
   "prior_solution": {
    "exists": "in print",
-   "where": "呂海寰, 庚子海外紀事, juan 2, prints the text of 12 of the 13 telegrams; a German translation of one was made in 1901 (RZ 201/18453).",
+   "where": "呂海寰, 庚子海外紀事, juan 2, prints the text of 12 of the 13 telegrams; the thirteenth (image 160) is reported in 義和團運動 (Shanghai 2001), p. 545, no. 1650 (Seitaro Nakagawa, 27 December 2026; not seen here); a German translation of one was made in 1901 (RZ 201/18453).",
    "found": "during attempt",
    "used": true
   },
@@ -620,14 +620,21 @@
     "date": "2026-12-25",
     "note": "With Claude agents. Second key, a test on a telegram not used for it, and a correction to the text of the book (PR #4045).",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/4045"
+   },
+   {
+    "who": "nakagawa",
+    "role": "historical research",
+    "date": "2026-12-27",
+    "note": "Reported a print of image 160 (2001) and proposed the official code book with the mark 宙 as the source of the order; a third key from the printed texts (CC BY 4.0).",
+    "source": "https://doi.org/10.5281/zenodo.25669366"
    }
   ],
   "provenance": "contributed",
   "gaps": [
    {
     "item": "Image 160: five groups",
-    "blocker": "no-key-material",
-    "detail": "6593, 2876, 6698, 2943 and 5433 occur only here, and the telegram is not in the printed book."
+    "blocker": "open-codes",
+    "detail": "6593, 2876, 6698, 2943 and 5433 occur only here. The text is reported in print (義和團運動, 2001, p. 545, no. 1650, by Seitaro Nakagawa); the page has to be seen."
    },
    {
     "item": "22 other open groups in seven telegrams",

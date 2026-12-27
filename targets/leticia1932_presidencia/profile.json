@@ -105,6 +105,12 @@
    "kind": "verification",
    "what": "Issue #2542 (Brice Dudout, bdudout): the 22 open words re-read by Claude agents; shape sheet of 7 cells and 4 controls answered by Brice Dudout (not independent); 3 controls correct, the fourth a faulty crop. Confirmed: P15 10th letter c (general), P134 group of 10 letters, not 11 (tlnoobzpjo = gobernador, decoded exactly here), P15 'pr ra' as one word para. Not confirmed: cónsul, llegada, interinamente. Review of 17 Dec 2026 applied the three confirmed words: 298/316 = 0.943 (from 295/317). The contributor's informaciones and P33 re-segmentation (301/316) are not applied: they need the variant i = n, unconfirmed on the sheet, with a contrary n -> u correction in the margin gloss.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "Three more words certain, none needing the variant i = n: cónsul (4th letter p struck over g; at most one letter off either way), sinchiroca (read in another key of the same papers and in print) and emita (in print: Ospina Cubillos, Conflicto amazónico, 1932-1934). 301/316 = 0.9525.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -116,9 +122,9 @@
    "transcription",
    "decipherment with ambiguous key"
   ],
-  "fraction_read": 0.943,
+  "fraction_read": 0.952,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Words, probable and unresolved as holes: 316 words, 298 certain, 13 probable, 5 unresolved (reading_1932b.md, recount of 17 Dec 2026 after the shape sheet of issue #2542: general, gobernador, para) = 0.943. Before: 317, 295, 15, 7 = 0.931.",
+  "fraction_read_source": "Words, probable and unresolved as holes: 316 words, 301 certain, 10 probable, 5 unresolved (reading_1932b.md, recount of 27 Dec 2026: cónsul, sinchiroca, emita) = 0.9525. Before: 298 of 316 = 0.943 (17 Dec 2026), 295 of 317 = 0.931.",
   "verification": [
    "historical consistency"
   ],
@@ -148,7 +154,7 @@
     "translation": "translation_1932b.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.943,
+    "read_share": 0.952,
     "summary": "Rodríguez acknowledges the key (June); asks about launches and provisions bought at Manaos; the President limits him to keeping the troops fit and the supply of petrol and food, invites him to Bogotá leaving Colonel Rico in charge; Rodríguez reports supply by launch and the health of the troops; the President rebukes him for sending the Peruvian launch crews to Mocoa without consulting.",
     "reading_review": {
      "grade": "B",
@@ -162,12 +168,12 @@
   "key_file": "key_presidencia_1932.txt",
   "gaps": [
    {
-    "item": "GARV..2.2.1 f. 15r (very faint ink) and GARV..2.3.2 f. 133r: 5 unresolved words; f. 134r line 6 has a group read with 11 letters",
+    "item": "GARV..2.2.1 f. 15r (very faint ink) and GARV..2.3.2 f. 133r: 5 unresolved words",
     "blocker": "illegible",
     "detail": "a re-read at full resolution may settle them"
    },
    {
-    "item": "15 probable words",
+    "item": "10 probable words",
     "blocker": "not-attempted",
     "detail": "no re-read of the images or retry of the variants after the decode; the variant per telegram was chosen after the result"
    },

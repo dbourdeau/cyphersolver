@@ -58,7 +58,7 @@ Code: Reglilla rata cazandose indice 22 5/8 dirruido plazo.
 
 ### 92, 17 November 1904
 
-Code: Gives favor inherit tiro elijo formar sabio diferirase canario rafao tiro acunarase abatido overuno Reuter roturara ormesi monitor componente Paris agil Berlin
+Code: Hives favor inherit tiro elijo formar sabio diferirase canario rafao tiro acunarase abatido overuno Reuter roturara ormesi monitor componente Paris agil Berlin
 
 "Contestando su telegrama de ayer. Favor decirme por esta vía si debo entender que conservaráse actual peso ó si acuñaráse uno nuevo. Reuter publicará noticia mañana aquí, París y Berlín." (In answer to your telegram of yesterday. Please tell me by this route whether I am to understand that the present peso will be kept, or whether a new one will be coined. Reuter will publish the news tomorrow here, in Paris and in Berlin.)
 

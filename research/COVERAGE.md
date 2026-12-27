@@ -609,12 +609,12 @@ Five texts found and deciphered (Grec 1038, Grec 2228, Coislin 126, Supplément 
 
 ## Early medieval books outside the BnF: plan (26 Dec 2026, `strategy_2026-12-26_early_medieval`)
 
-- **First wave done (26 Dec 2026), three sweeps, leads 12805-12815.** No new unread ciphertext from before 1100 turned up on the outer leaves of 300 books. The pages Bischoff had already named gave the results.
+- **First wave done (26 Dec 2026), three sweeps, leads 12799-12809.** No new unread ciphertext from before 1100 turned up on the outer leaves of 300 books. The pages Bischoff had already named gave the results.
   - **Bischoff's eight unread or doubtful pages** (`sweep_2026-12-26_bischoff_unread`): 6 rows, 2 not leads. Reg. lat. 314 f. 117 (9th c.) is read in part, `targets/reglat314`. Not opened: Bischoff's 1981 reprint.
   - **Vatican** (`sweep_2026-12-26_vatican_early`): outer leaves of 150 books. Four later passages read and written up (`madrid1628`, `vatgr909`, `vatgr308`, `palgr385`); 5 rows known from catalogues only.
   - **Munich** (`sweep_2026-12-26_munich_early`): outer leaves of 150 Clm (Freising, Tegernsee, St. Emmeram, Benediktbeuern), 0 rows.
-- **Leads 12805-12815 vetted (26 Dec 2026, `vetting_2026-12-26_early_medieval`):** 1 open (12812, Vat. gr. 925 f. 1v), 4 closed, 6 waiting on a book or a photograph.
-- **Second wave done (26 Dec 2026), three sweeps, leads 12816-12817.**
+- **Leads 12799-12809 vetted (26 Dec 2026, `vetting_2026-12-26_early_medieval`):** 1 open (12806, Vat. gr. 925 f. 1v), 4 closed, 6 waiting on a book or a photograph.
+- **Second wave done (26 Dec 2026), three sweeps, leads 12810-12811.**
   - **St. Gallen, Bern, Karlsruhe** (`sweep_2026-12-26_stgallen_bern_karlsruhe`): pages already flagged in print or in catalogues only. Karlsruhe 340 p. 110 (800-825) read with the alphabet of Vienna 2223, `targets/karlsruhe340` (in progress: Bischoff 1952 not opened). 1 row: Karlsruhe, Aug. perg. 176 f. 32v, unread.
   - **Iberian charters before 1100** (`sweep_2026-12-26_spanish_charters_early`): pilot, about 160 charters seen, most of them Portuguese. Five cipher signatures, all read in print; 0 rows. PARES refused scripts and Chrome.
   - **Vatican and Munich inner leaves** (`sweep_2026-12-26_vatican_munich_inner`): ten books paged on contact sheets, no unknown system. 1 row: Clm 6411, glosses with dots for vowels, printed key: 98 Latin ones read (29 of them proposals, unchecked), 33 places unread; the German ones were printed in 1882.
@@ -653,6 +653,7 @@ Thirty-five folders over about eight hours, oldest material first. Library books
 - **Hosts that did not answer or showed a bot check:** e-codices (since about 03:00), Leipzig, Hannover, Düsseldorf, Würzburg, Leiden, Heidelberg, Jena, Kassel (large requests), Münster, Biblissima, BNE, PARES, Escorial (403 after 30 files), Torre do Tombo (429 after 93 charters).
 - **Left on the lists:** e-codices: 84 books before 1100 outside St. Gallen and all 405 of St. Gallen; French towns 1,307 of 1,496 (`books_arca.csv`); Munich 525 of 750; Sinai microfilms 271 of 350; Leipzig 95; Bobbio, Verona, Vercelli, Ivrea and Novara (no usable images); the inner leaves of nearly everything.
 - **One look by a person would settle:** Berlin gr. 173, images 0149-0150 of PPN68424277X; Fitzwilliam, McClean 159 f. 25v; Ivrea 24; Leiden VUL 104 fasc. 38 (cipher tables, 16th c.); Sinai gr. 362 frame 0242 at full size.
+- **Vetting, first pass (27 Dec 2026, `vetting_2026-12-27_oldest`, 31 of the leads 12818-12899):** 3 partly read, 1 not cipher, 27 unvetted. Five of the 27 (12828, 12867, 12869, 12878, 12879) lack only a look at Tomokiyo's pages and Lasry's GL.htm (host answered 503); their blocks wait in `open_pending.json`. Pearce 1982, Bianchi 2010, Imer 2017 and Moltke 1985 would settle most others. Hosts that also refused this pass, closed to scripts under any name: cryptiana.web.fc2.com (503), diva-portal, the Groningen repository and data.onb.ac.at (403).
 - **Corrections owed to the catalogue:** entry 3742 is read in print (хотѧ мало да мудро, Butskikh 2024); entry 3737 (Synodal 895) has a better reading of line 1 in the same book. See `sweep_2026-12-27_slavic_georgian_byzantine/README.md`.
 
 ## Einsiedeln, Stiftsbibliothek and Klosterarchiv (26 Dec 2026, `sweep_2026-12-26_einsiedeln`)

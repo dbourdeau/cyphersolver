@@ -35,6 +35,8 @@ The contributor also reports a program that compared the worn figures of 16968 w
 
 **The telegram 6589.** This project's sweep of 22 December (`research/hunt_2026-12-22/cehm/held.json`) named the key and read *Gral. Días* with it; Tarruck Wheeler read the rest (issue #3934). The telegram shows that f is 51. Page 2 has a decipherment of the time in pencil, very faint. On a contrast copy the review can follow "... y otros com[ien]zan a moverse Estoy pen[diente] de ellos y de su je[fe]". That supports the words marked as holes, but the figures of those words are not read.
 
+**The table is older than 1901.** General Canuto A. Neri used it from Chilpancingo in June 1879. 42 of the 43 values that tox5tox5 took from a clear copy of that time (issue #4377), without knowledge of this folder, are those of `key.tsv`; the other occurs once and is probably a slip. See [neri1879](../neri1879/NOTES.md).
+
 ## Limits
 
 - 6589: 5 of the 140 figures are not read and 35 were chosen with the key in hand. The review looked at a contrast copy: most groups that it could make out agree. It did not copy all 70 numbers again.

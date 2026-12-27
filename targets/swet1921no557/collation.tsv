@@ -1,0 +1,14 @@
+slot	witness_a_p26	witness_b_p28	collated	source	note
+g01	04560	64560	64560	B	Digit 1: B has 6 -> dinome 16 (ра) in номера; A miswrote 6 as 0
+g05	91743	81743	91743	A	Digit 1: A has 9 -> dinome 59 (ть) in пять; B miswrote 9 as 8
+dup	-	01812	(omitted)	A	B inserted premature duplicate of g12 (01812) between g05 and g06; confirmed absent by 25-group counter 00025
+g14	52105	52102	52105	A	Digit 5: A has 5 -> dinome 65 (та) in считая; B miswrote 5 as 2
+g34	01092	0092	01092	A	B dropped digit 2 (1) producing 4-digit group 0092; A preserves full 01092 -> dinome 51 (а) in михальскии
+g38	63359	03359	63359	A	Digit 1: A has 6 -> dinome 16 (ра) in французскои; B miswrote 6 as 0
+g41	73592	73929	73529	A+B	A preserves digit 3 (5 -> 54 ф in франкофильскои) but transposed 29->92; B preserves digits 4-5 (29 -> 12 с in бесспорно and 94 ли in усилия)
+g44-g49	(omitted)	10367 14226 66929 09213 41240 61043	10367 14226 66929 09213 41240 61043	B	Witness A jumped directly from g43 (31130) to g54 (17322), dropping 10 payload groups + counter 00050
+ctr50	(omitted)	00050	00050	B	25-group service counter 00050 preserved in B
+g50-g53	(omitted)	94942 41442 23213 23908	94942 41442 23213 23908	B	Remaining 4 groups of the 10-group block omitted by Witness A
+g63	47537	45751	45751	B	B's 45751 simultaneously resolves 4 words (25 но in номера, 78 ь in шесть, 15 з in французскои, 12 с in франкофильскои); A garbled 47537
+g72	62025	52025	62025	A	Digit 1: A has 6 -> dinome 46 (о) in опровержения; B miswrote 6 as 5
+ctr75	0075	00075	00075	B	A wrote 4-digit counter 0075; B preserves full 5-digit counter 00075
