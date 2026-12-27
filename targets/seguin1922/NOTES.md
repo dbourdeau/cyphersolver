@@ -35,12 +35,14 @@ Against it, or open:
 The same thesis says that in 1921 and 1922 Félix Díaz and other exiles were in contact with United States officials and oil companies, hoping to remove the Sonoran government (PDF p. 42; also p. 208, which has Díaz based in New Orleans). The telegram is a government agent's view of that movement. `felicista1922` holds three letters of Díaz's supporters inside Mexico from February and March 1922.
 
 ## Transcription doubts
-- Struck group (line 3, group 7) - read: left out; checked: image, second copy; X typed over each letter, and no underlining, unlike the groups around it. R can be seen under it, and perhaps K, J and D, so it looks like a failed start of the next group, RKJDL.
+- Struck group (line 3, group 7) - read: left out; checked: image, decode, second copy; X typed over each letter, and no underlining, unlike the groups around it. R can be seen under it, and perhaps K, J and D, so it looks like a failed start of the next group, RKJDL.
 - `O` (EESOS, BPOIZ, TJCOS) - read: O; checked: image, decode, second copy; first copied as Q.
 
 The form's word count "50/49" fits: 46 groups, three clear words and the signature make 50. The 49 is not explained. A pencilled note at the top, perhaps *isntycyhz*, is not part of the telegram, and none of the 15 key words gives sense on it.
 
 ## Reading doubts
+- The key gives *pretendn* and *obteter*. *Pretende* would also be possible for the first.
+- *Ésta* is "this city", New York. *Nueve* is the number of the key word. Accents, capitals and punctuation in the reading are editorial.
 - *con notados enemigos* could also be *connotados enemigos*, well-known enemies. The sense hardly changes; the count would be 30 words with two holes.
 
 ## Checks
@@ -50,7 +52,7 @@ The form's word count "50/49" fits: 46 groups, three clear words and the signatu
 - No person has compared the copy with the image.
 
 ## The seven key files
-All under the archive's subject "Cifras y claves", MX CM_CFCE_0020_1061 to 1067. Looked through on 27 Dec 2026, page by page in small views; the large ones were not copied.
+All under the archive's subject "Cifras y claves", MX CM_CFCE_0020_1061 to 1067. Saved on 27 Dec 2026 by an AI agent browsing slowly in Andrew Beling's own browser, with his permission, because the site bars automated tools. Looked through in small views; only the pages used here were read closely.
 
 | File | Pages | What is in it |
 |---|---|---|
