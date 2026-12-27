@@ -49,6 +49,7 @@ The form's word count "50/49" fits: 46 groups, three clear words and the signatu
 - A second AI agent copied the telegram from a crop without the key word. All 231 letters agree ([copy](verification/blind-copy.txt)).
 - `docs/_validate.py`: **pass**, 231 letters, each cipher letter taken with its place in the group. The reading scores -2.224, random keys average -6.304, and the best key fitted to shuffled text reaches -2.739 ([validation.tsv](validation.tsv)).
 - A third AI agent, which built none of this, compared every letter with the image and deciphered the text with its own table: no difference.
+- `docs/_check_reading.py` rates the reading *marginal* (0.5). Its word list lacks ordinary words of 1922 such as *conferencias*, *mexicanos*, *petroleros* and *informar*, and it counts the two marked words as holes.
 - No person has compared the copy with the image.
 
 ## The seven key files
