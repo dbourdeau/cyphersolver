@@ -1,6 +1,6 @@
 # rech1913: six cipher postcards to the musician Hermann Rech, 1913-1916 (catalogue 11875)
 
-Status: read in part, open avenues. Key recovered from the ciphertext alone. 399 of 424 cipher words sure (94.1%). Three cards are read (02, 10, 12); three are read in part (04: 93 of 96; 08: 55 of 58; 06, damaged: 54 of 70).
+Status: read in part, open avenues. Key recovered from the ciphertext alone. 405 of 423 cipher words sure (95.7%) since 27 Dec 2026, 399 of 424 (94.1%) before (see Third reading). Four cards are read (02, 08, 10, 12); two are read in part (04: 93 of 95, held back by our own rule; 06, damaged: 59 of 70).
 
 ## The documents
 
@@ -46,9 +46,31 @@ A second reader, given only the images and the frozen key, transcribed the six c
 
 (On card 06 the 5 destroyed words are not compared.) In all 385 of 419 (91.9%). Every difference was settled by the first reader on the shape of the sign, not the sense: for 16 words the second reader was right, for 5 the first reading stays, for 13 the shape is not plain and the word is a hole. If the 5 are also taken as holes, 394 of 424 (92.9%). On card 04 seven of the 14 differences are words that Luise wrote without a dot between them (wieich, mitnander). The rule asks for 90% of raw agreement before a card is called read, so card 04 stays "read in part". K and W are drawn very alike on card 06; words that hang on that choice are holes.
 
-## Holes (25)
+## Third reading (27 Dec 2026)
 
-04: weih (weis), verhprochen (versprochen), mitnander (einander). 12: "iht" (ist?). 10: "bend" (abend), gestern or gesteren. 08: Hermann (faint), "liesmal" (diesmal), "forgt" (folgt). 06: ja or da, "sreiben" (schreiben), bekomme, "nichtn" (nichts), war (twice), Litz, grosartig, wusste, Antwort, grüssen, and five words destroyed or not read (estimate; one is probably Hermann, one nicht).
+Tarruck Wheeler read the same cards separately (issue #3274; he used the same AI model as our readers, and checked his signs again after he had seen our reading). Every word on which his signs and ours differ was taken up by one rule in both directions (`third_reading_rule.md`): an open word becomes sure if he gives it without a mark and with the signs of one of our two readings; a sure word becomes a hole if he marks it or reads another sign, unless the museum's photograph (CC0) shows plainly which is right. The rule was written after the two texts had been compared, so this is a fixed rule, not a blind test.
+
+- Holes that become sure (9): Da, bekomme, war (twice), Litz, grosartig (06); diesmal, folgt (08); gestern (10).
+- Sure words that become holes (3): wieder (02; the first sign has the arc of her k), wohl (10; only the hook of the l is written), lieber (06; the r is under the glue).
+- One word, not two (04): she writes mitnander without a dot; it is a dialect form and reads as it stands. 95 words, not 96.
+- Corrected signs, plain on the photograph: the umlaut strokes of dafür (04), darüber (10) and hätte (06). Card 02 has kust, not küst.
+- Not taken: wuste and Grüsen (06), where his signs are neither of ours.
+
+| Card | Before | After |
+|---|---|---|
+| 02 | 40 of 40 | 39 of 40 |
+| 04 | 93 of 96 | 93 of 95 |
+| 06 | 54 of 70 | 59 of 70 |
+| 08 | 55 of 58 | 57 of 58 |
+| 10 | 98 of 100 | 98 of 100 |
+| 12 | 59 of 60 | 59 of 60 |
+| all | 399 of 424 | **405 of 423** |
+
+`validation.tsv` keeps the signs of 22 Dec 2026.
+
+## Holes (18)
+
+04: weih (weis), verhprochen (versprochen). 12: "iht" (ist?). 10: "bend" (abend), wohl. 08: Hermann (faint). 02: wieder. 06: lieber, "sreiben" (schreiben), "nichtn" (nichts), wusste, Antwort, grüssen, and five words destroyed or not read (estimate; one is probably Hermann, one nicht).
 
 ## Prior work
 
@@ -71,21 +93,21 @@ Pointed out by Andrew Beling (comment on PR #3173, 22 Dec 2026) and Tarruck Whee
 - Card 10: postmark Ulmet, 16.1.14, so January and not July 1914; the place is Erdesbach, next to Ulmet.
 - Card 04: 13 July 1913, not 1915. The last figure is not clear by itself; the 1911 stamp and the address at the circus Mark, as on card 12 of 1913, speak for 1913. "Spittel", not "Kittel"; "Kätche", not "Käthe".
 - Card 12: circus Mark, Dudweiler.
-- Card 06: "Litz" is more likely than "Ritz" (the first sign is as tall as an l); still counted as a hole.
+- Card 06: "Litz" is more likely than "Ritz" (the first sign is as tall as an l); counted as read since 27 Dec 2026.
 - Tarruck Wheeler reads the postmark of card 02 as 4 March 1916, a month after the written date, and that of card 06 as October 1915. The review could see the 4 and the year 15, not the months.
 
 ## Remaining gaps
 
 - Card 06, words under the glue scars - blocker: illegible
-- Card 08, probable words - blocker: workable; the two readers differ or see only a slip
+- Card 08, Hermann in the first line - blocker: illegible; the ink is gone at the a
 - Margins of cards 02-12 in clear, not transcribed - blocker: workable
 - Card of 8 December 1913, words lost at the damaged edge - blocker: illegible; a second, separate reading (issue #3274) gives the same text except "[me]in" for our "[d]ein"
 
 ## Transcription doubts
 
 - Card 06, K or W - read: as the shape allows, else a hole; checked: image, decode, transcription (second reader)
-- Card 04, "weih", "verhprochen", "mitnander" - read: as written, counted as holes; checked: image, decode, transcription
-- Cards 02, 08, 10, 12, words where the two readers differ - read: settled on the shape of the sign, else a hole (see Second reading); checked: image, decode, transcription
+- Card 04, "weih", "verhprochen" - read: as written, counted as holes; checked: image, decode, transcription
+- Cards 02, 08, 10, 12, words where the two readers differ - read: settled on the shape of the sign, else a hole (see Second reading and Third reading); checked: image, decode, transcription
 
 ## Escalation
 
