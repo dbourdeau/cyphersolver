@@ -166,6 +166,8 @@ Conventions). In short:
   transcription and decryption file of every document, and the key file, in `profile.json` `outcome.texts` /
   `outcome.key_file` (see `docs/_texts.py`); the site shows them in a "Full texts" section.
 - Large images stay out of git; link them (Gallica, DECODE, the archive's viewer) or describe where they are.
+- **Archives that do not allow bots.** A submission is not refused because the archive's site bars bots or AI agents
+  (decided 27 December 2026). Restricted images still stay out of the repository.
 - **Conditions of use of the images.** Read the conditions that came with the images before you give them to an AI
   assistant. Reproductions ordered from an archive or its photographer often carry conditions, and an image whose
   reuse terms you have not confirmed is linked, not committed. Say in the pull request what conditions came with the
