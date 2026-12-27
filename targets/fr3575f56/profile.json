@@ -54,9 +54,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "where": "none known to Lasry's report or to our spot-check; no literature search made here",
-      "found": "not found"
+      "exists": "online",
+      "where": "Read earlier by Descifrado, Cabinet Noir, result no. 8 (version 1.0, 29 Sept 2026, Zenodo 10.5281/zenodo.23039567; https://github.com/el-descifrador/cabinet-noir/tree/main/ventadour-1595): key found from the structure of the cipher, the whole page read, writer (Ventadour) and recipient (Montmorency as Constable) named from f. 56v; found on 26 Dec 2026. Not cited in Lasry's report (10 Oct 2026).",
+      "found": "after reading"
     },
     "inputs": [
       "images",
@@ -116,6 +116,20 @@
     ],
     "provenance": "contributed",
     "credits": [
+      {
+        "who": "descifrado",
+        "role": "prior solution",
+        "date": "2026-09-29",
+        "note": "Cabinet Noir result no. 8 (version 1.0): the two-alphabet homophone (18-39, 40-61) found from the structure of the cipher and the whole page read; published before George Lasry's report of 10 Oct 2026",
+        "source": "https://github.com/el-descifrador/cabinet-noir/tree/main/ventadour-1595"
+      },
+      {
+        "who": "descifrado",
+        "role": "identification",
+        "date": "2026-09-29",
+        "note": "Cabinet Noir named the writer (the Duke of Ventadour, from the docket on f. 56v) and the recipient (Montmorency as Constable, from the address) before the identification of 14 Dec 2026 here, and dated the letter late 1595 to 1596 from its place in the volume",
+        "source": "https://github.com/el-descifrador/cabinet-noir/tree/main/ventadour-1595"
+      },
       {
         "who": "lasry",
         "role": "solution",

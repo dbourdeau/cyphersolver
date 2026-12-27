@@ -133,3 +133,25 @@ AI agents under Andrew Beling's direction (Claude Opus 5.6) transcribed, read, c
 
 ## Provenance and licence
 Images: Bibliothèque nationale de France, Gallica, Baluze 178; not included here. Reading, additions to the key and notes: Andrew Beling (ajbeling), with AI agents.
+
+## Earlier reading: Cabinet Noir (found 26 Dec 2026)
+
+Descifrado's Cabinet Noir (https://github.com/el-descifrador/cabinet-noir, folder `croissy-mazarin-1660`, result no. 22;
+CC BY 4.0) read this letter first, with Tomokiyo's key. It was in version 1.0 of 29 September 2026 (Zenodo
+10.5281/zenodo.23039567, by the project's own changelog). Its verifier puts the reading at 85.7% of 1,550 tokens strictly and
+79.8% (about 80.3% after a check) blind, and the project lists it as a partial reading, just under its 80% bar; it leaves the
+first line of f. 74v unread. The reading here (21 December 2026) is independent: the "Who read it before" searches
+above did not find Cabinet Noir, the folder's working files do not cite it, and we first opened it on 26 December 2026.
+(Tomokiyo's page on AI decipherments, saved here on 21 December 2026, names el-descifrador only for BnF espagnol 132.)
+
+How the two compare (checked on 26 Dec 2026 against their `cle/croissy1660_complements.tsv` and README):
+- **Key.** Both apply Tomokiyo's table. Of the values added beyond it, these agree: 31 h, 37 q, 42^ interest, 53^ lu,
+  54^ le(s), 56^ luy, 36^ ju, 98 ca (its mark written " here, : there), 136- qu'il, 131- qua, 147- ru, 112- paix, 95- guerre, and the ambiguous ɱ (a or e).
+  Ours rest on the period decipherments of ff. 93-103 (column `source` G in `key.tsv`), theirs on the contexts in this
+  letter. One disagrees: 57- (theirs avec, here entre); and theirs has 56: es where `key.tsv` has 56- est. Theirs also has
+  38^ jo and a few sign assignments not in `key.tsv`.
+- **Reading.** The same matter: the Queen of Poland on the election of a successor in the King's lifetime and her nieces,
+  the Emperor wanting the crown for himself rather than his brother, and the Swedes' proposal of an alliance of France,
+  Sweden and Poland.
+
+Profile: credited as `prior solution` (descifrado); `conditions.prior_solution` now says `online`, found after the reading.

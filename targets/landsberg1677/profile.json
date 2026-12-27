@@ -72,9 +72,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "in archive",
-   "where": "The key sheet in the same volume (image 133); two later glosses on image 052 R. No decipherment of the passages in the volume or in print found. Lead 1696's vetting of 16 Nov 2026 read one word (KEIN) with the key as a spot test.",
-   "found": "before attempt",
+   "exists": "partial",
+   "where": "Two of the five letters (19 January and 23 February 1677, images 050-053 and 110-113) were read earlier with the same key sheet by Descifrado, Cabinet Noir, results nos. 79 and 78 (version 1.1.0, 29 Sept 2026, Zenodo 10.5281/zenodo.23069237; https://github.com/el-descifrador/cabinet-noir/tree/main/landsberg-1677); found here on 26 Dec 2026, after the reading here (2 Dec 2026), not used. The key sheet in the same volume (image 133); two later glosses on image 052 R. No decipherment of the passages in the volume or in print found. Lead 1696's vetting of 16 Nov 2026 read one word (KEIN) with the key as a spot test.",
+   "found": "after reading",
    "used": true
   },
   "inputs": [
@@ -205,6 +205,14 @@
   ],
   "provenance": "contributed",
   "credits": [
+   {
+    "who": "descifrado",
+    "role": "prior solution",
+    "date": "2026-09-29",
+    "covers": "the letters of 19 January and 23 February 1677",
+    "note": "Cabinet Noir results nos. 78 and 79 (version 1.1.0): found and applied the key sheet on image 133 and read the cipher passages of these two letters; published before the reading here, which was made without knowledge of it. The letter of 5 January, the letter of the 7th (no month) and the postscript of 5 March are not in Cabinet Noir.",
+    "source": "https://github.com/el-descifrador/cabinet-noir/tree/main/landsberg-1677"
+   },
    {
     "who": "ajbeling",
     "role": "solution",

@@ -61,9 +61,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "unknown",
-   "where": "Listed, not deciphered, by Daniel Bourdeau in targets/biermann1675/keyhunt.md line 84 (27 Oct 2026). Not in catalogue.json or research/leads.json (25 Nov 2026; searched 'Holger Vind', 'Mitto tibi', 'navem sine'); two web searches on 26 Nov 2026 found no edition or decipherment. Danish printed sources were not searched, so a first break is not claimed.",
-   "found": "not found",
+   "exists": "online",
+   "where": "Read earlier by Descifrado, Cabinet Noir, result no. 82 (version 1.2.0, 1 Oct 2026, Zenodo 10.5281/zenodo.23088750; https://github.com/el-descifrador/cabinet-noir/tree/main/vind-1647): the same reciprocal key of twelve pairs, broken from the cipher alone, and a reading of the twelve lines (64 of 76 words by its verifier). Found here on 26 Dec 2026, a month after the reading here (26 Nov 2026); not used. Before that: listed, not deciphered, by Daniel Bourdeau in targets/biermann1675/keyhunt.md line 84 (27 Oct 2026). Not in catalogue.json or research/leads.json (25 Nov 2026; searched 'Holger Vind', 'Mitto tibi', 'navem sine'); two web searches on 26 Nov 2026 found no edition or decipherment. Danish printed sources were not searched, so a first break is not claimed.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -238,9 +238,16 @@
   ],
   "credits": [
    {
+    "who": "descifrado",
+    "role": "prior solution",
+    "date": "2026-10-01",
+    "note": "Cabinet Noir result no. 82 (version 1.2.0): key broken from the cipher alone (the same twelve pairs as here), the twelve lines read and translated into French, and the address and note on the back read (the note provisionally); published before the reading here, which was made without knowledge of it",
+    "source": "https://github.com/el-descifrador/cabinet-noir/tree/main/vind-1647"
+   },
+   {
     "who": "ajbeling",
-    "role": "new cipher with solution",
-    "note": "with AI agents: came upon the leaf again in the key file 'Chiffer' of the chancery's foreign department (TKUA) while paging the unit (listed there by Daniel Bourdeau on 27 Oct 2026), transcribed twice (one blind), key recovered from the cipher text, read in part, English translation",
+    "role": "solution",
+    "note": "Andrew Beling, with AI agents, independent second reading (Cabinet Noir had published the key and a reading on 1 Oct 2026, unknown here until 26 Dec 2026): came upon the leaf again in the key file 'Chiffer' of the chancery's foreign department (TKUA) while paging the unit (listed there by Daniel Bourdeau on 27 Oct 2026), transcribed twice (one blind), key recovered from the cipher text, read in part, English translation",
     "date": "2026-11-26",
     "source": "pull request (this folder)"
    },
