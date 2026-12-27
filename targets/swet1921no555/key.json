@@ -1,0 +1,40 @@
+{
+  "catalogue_id": 9154,
+  "target": "swet1921no555",
+  "system": "SWET-RU (Soviet 1921 diplomatic two-digit Russian substitution + unpublished 28-column transposition Order 021)",
+  "order_code": "021",
+  "unpublished_order": true,
+  "order_source": "Unpublished 28-column SWET Order 021 (absent from targets/swet1921/pool.tsv, targets/swet1921/catalogue.tsv, targets/swet1921_latin/orders.tsv, and all merged targets/swet*), independently recovered ciphertext-only via pair-aware simulated annealing on #9154 and confirmed blind on companions #9008 (Nr. 642) and #9098 (Nr. 179).",
+  "width": 28,
+  "payload_digits": 796,
+  "pairs": 398,
+  "shape": "28 columns x 28..29 rows = 796 digits (12 columns of length 29, 16 columns of length 28)",
+  "indicators": {
+    "opener": "68024",
+    "early": "2734128496 (a=021, c=796)",
+    "late": "6088685911 (e=796, b=021)",
+    "trailing_fill_digits": "3 on p. 95 (6000); 4 on p. 100 (60000)"
+  },
+  "readout_order_0based_block_to_col": [
+    13, 20, 27, 14, 2, 7, 3, 17, 19, 0, 26, 12, 23, 6, 16, 15, 4, 10, 18, 22, 25, 9, 11, 5, 21, 24, 1, 8
+  ],
+  "external_substitution_table": "targets/swet1921/key.tsv (strictly external frozen table, zero edits)",
+  "blind_confirmations": [
+    {
+      "catalogue_id": 9008,
+      "dispatch": "Funkspruch Nr. 642 (14 July 1921, Kopp -> Chicherin)",
+      "digits": 798,
+      "score_dvp": 0.509132,
+      "random_key_5000_z": 22.21,
+      "shuffled_ct_5000_z": 21.9
+    },
+    {
+      "catalogue_id": 9098,
+      "dispatch": "Funkspruch Nr. 179 (7 May 1921, Karakhan -> Kopp)",
+      "digits": 402,
+      "score_dvp": 0.773311,
+      "random_key_5000_z": 18.33,
+      "shuffled_ct_5000_z": 18.43
+    }
+  ]
+}
