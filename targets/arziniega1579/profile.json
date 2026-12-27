@@ -1,0 +1,217 @@
+{
+ "schema_version": 1,
+ "target": "arziniega1579",
+ "title": "Juan de Arziniega to Lope de Arziniega, Arziniega, 19 May 1579: family and business news with the vowels in figures",
+ "documents": [
+  {
+   "id": "a",
+   "shelfmark": "Fundación Museo de las Ferias (Medina del Campo), Archivo Simón Ruiz, ASR, CC, C 47-7",
+   "date": "1579-05-19",
+   "year": 1579,
+   "country": "Spain",
+   "route": "Arziniega (Álava) to Lope de Arziniega; the address leaf points to Medina",
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "places": {
+    "from": "Arziniega",
+    "to": "Medina de Rioseco (?)"
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No key or decipherment on the letter. About half of the letter is in plain Spanish."
+   },
+   "length": {
+    "tokens": 1623,
+    "distinct": 24,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "four digital images supplied by the Archive (Fundación Museo de las Ferias), 21 Dec 2026; read by Anthropic Claude, 21-27 Dec 2026; the images are not published here",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "The coded words copied sign by sign from enlarged strips, twice. One reader; not blind. His 1 is a bare stroke, 2 is like z, 4 like q, 5 like long s. Doubts are listed in NOTES.md."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "The five vowels written as figures in their usual order (1 a, 2 e, 3 i or y, 4 o, 5 u); every consonant written as itself; word division kept.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 24,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "word_division": "kept",
+  "key_order": "alphabetical",
+  "notes": "He mixes coded and plain passages in the same sentence and once inside a word (en-pezar: en plain, pezar coded). Ordinary abbreviations stay in the coded words (dh4 dicho, nr4 nuestro, vm). Amounts such as 50U, 25, 161 are ordinary numbers."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Issue #3560: Vincent Johansson (GitHub OrjanLax345) proposed the vowel table from about two lines visible in the museum guide photograph; recorded in catalogue entry 7262.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "published key",
+  "human_role": "William L. L. Williams V obtained the images from the Archive, directed the work and checked six doubtful places on the images.",
+  "tools": [
+   "replay.py",
+   "mk_validation.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "claude-opus-5.6"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-21",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-21",
+   "kind": "access",
+   "what": "The Archive sent four images of the whole letter (recto, verso, address) at the contributor's request; until then only about two lines were visible in the printed guide.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The vowel table on record in catalogue entry 7262 (Vincent Johansson, issue #3560) was applied to the whole letter and reads every coded passage.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "Second copy of every coded line from enlarged strips; six doubtful places checked by the contributor on the images.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-27",
+   "model": "es-golden-age",
+   "file": "validation.tsv",
+   "tokens": 1623,
+   "types": 24,
+   "tokens_per_type": 67.62,
+   "score": -2.142,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -5.698,
+     "sd": 0.588,
+     "max": -4.441,
+     "z": 6.0,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.531,
+     "sd": 0.03,
+     "max": -3.492,
+     "z": 47.0,
+     "p": 0.1429
+    }
+   },
+   "power": -2.123,
+   "verdict": "pass",
+   "notes": "key output, corrections not used; plain letters carry themselves; unread signs and plain numbers left out"
+  },
+  "method": "read with known key",
+  "class": "read",
+  "key": "recovered",
+  "method_basis": "The five values read every coded passage as connected Spanish. The table was first proposed by Vincent Johansson (issue #3560) from the visible lines; the full letter confirms it.",
+  "contribution": [
+   "transcription"
+  ],
+  "key_evidence": "One fixed value for each figure reads all 432 coded words as connected Spanish; coded and plain passages continue each other in the same sentences and name the same people; _validate.py pass.",
+  "fraction_read": 0.952,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "research/reading_audit/v10_relabel.py on reading.md: 416 coded words, share 0.952. docs/_replay.py: 432 coded words, 387 exact, 24 differing only as i/y, 20 marked, 1 unread, none unmarked.",
+  "verification": [
+   "historical consistency",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "johansson",
+    "role": "key or decipherment used",
+    "note": "Vincent Johansson: proposed the vowel table from the two visible lines (issue #3560), with Google Gemini",
+    "date": "2026-12-08"
+   },
+   {
+    "who": "williamsv",
+    "role": "solution",
+    "note": "obtained the images of the whole letter; transcription and full reading, with Anthropic Claude",
+    "date": "2026-12-27"
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "r4 ?32s2",
+    "blocker": "illegible",
+    "detail": "the first sign is overwritten: hiziese or quisiese; the sense is the same"
+   }
+  ],
+  "texts": [
+   {
+    "doc": [
+     "a"
+    ],
+    "label": "The coded passages of the letter (r1-r4, v1-v3); the plain passages are given in reading.md",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "state": "read",
+    "language": "es",
+    "cipher_markup": "**",
+    "cipher_words": 416,
+    "holes": 21,
+    "read_share": 0.952,
+    "summary": "A Basque trader's letter with the private parts in code: papers sent through Bilbao; a marriage offer for Juan d'Espinosa's daughter; why his kinsman Agustin's partnership with Pedro de Muntiano failed; 50 thousand (maravedis) a year as the most that could be drawn; a pardon being sought at Logroño; 4 ducats and 161 reales to be paid.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Anthropic Claude Opus 5.6, the contributor's model; not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "Connected Spanish throughout; one word not made out (hiziese or quisiese); two names filled out from abbreviations."
+    },
+    "translation": "translation.md"
+   }
+  ],
+  "human_check": {
+   "date": "2026-12-27",
+   "by": "williamsv",
+   "passage": "six places: the 5 of 50U, the overwritten word before \"para adelante\", the end of Arz(inieg)a, the hooked stroke before \"un mes\", 161, and the plain name Ffets",
+   "result": "confirmed",
+   "note": "William L. L. Williams V looked at each place on the page image (red arrow, known examples beside it). He read 5 in 50U, 161 and Ffets; \"Ari, then a stroke\" for the abbreviated surname; \"a 1 with a hook\" before un mes; and could not tell the overwritten word, which stays unread. Not a blind reading."
+  }
+ }
+}
