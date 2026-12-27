@@ -23,15 +23,26 @@ import _methods as methods
 EXISTING = {"48r.8": "ljs51f48r", "106v.6": "qaysarani1350",
             "63v.trees": "ljs51-tree-script"}
 PARTIAL_KEY = set()   # 88v.10 moved to EXTERNAL on 13 Dec 2026 (issue #2070)
-UNALIGNED_PLAINTEXT = {"98v.10"}
+UNALIGNED_PLAINTEXT = set()   # 98v.10 moved to CIPHERTEXT on 27 Dec 2026
 # A proposed reading that is not adopted: the outcome stays "not solved", and the HTML fragment in
 # targets/ljs51corpus/writeups/<id>.html (reading_<id>.md has the full account) goes in the Reading section.
-PROPOSED = {"98v.10"}
+PROPOSED = set()
 # Read in part from a later reader's red letters over the signs, with no written copy (reading_<id>.md and an
 # HTML fragment in targets/ljs51corpus/writeups/<id>.html, placed in the Reading section): id -> (signs read, signs)
 PARTIAL_READ = {"1r.2": (40, 76)}
-LANDED = {"1r.2": "1 Dec 2026", "30v.7": "2 Dec 2026", "3v.12+49r.1": "2 Dec 2026", "88v.10": "13 Dec 2026"}   # a reading that landed after the pages of 29 Nov
-CATALOGUE = {"1r.2": 3938, "98v.10": 3942}
+LANDED = {"1r.2": "1 Dec 2026", "30v.7": "2 Dec 2026", "3v.12+49r.1": "2 Dec 2026", "88v.10": "13 Dec 2026", "98v.10": "27 Dec 2026"}   # a reading that landed after the pages of 29 Nov
+CATALOGUE = {"1r.2": 3938}
+# No written solution fits and no outside copy is known: the key came from the signs alone (reading_<id>.md, solve_98v/). Catalogue
+# 3942 was taken out with the page. The HTML fragment in targets/ljs51corpus/writeups/<id>.html goes in the Reading section.
+CIPHERTEXT = {
+    "98v.10": "Fifteen of the 17 signs were recovered from the ciphertext alone. The other two are inferred, one from a similar poem by "
+              "Ibn Nubāta and one from the sense. The text is a four-line joke about an old fur. The verse on the next page does not fit.",
+}
+CIPHERTEXT_READING = {
+    "98v.10": ('<p>That is the key applied to the 51 signs, with <span lang="ar">ة</span> written <span lang="ar">ه</span>. With vowels, '
+               'as four short lines of the metre rajaz, rhyming a a b a:</p>'
+               '<blockquote lang="ar" dir="rtl" translate="no">لي فروةٌ لم أرضَها<br>طولاً جعلتُ عرضَها<br>عتيقةٌ دبّرتُها<br>فاعجبْ ورثتُ أرضَها</blockquote>'),
+}
 # Key rebuilt by the project from a passage in clear beside the cipher, before the compiler's solution was found on a
 # displaced leaf (targets/ljs51corpus/solve_30v/REPORT.md, 2 Dec 2026). Catalogue 3943 was taken out with the page.
 ADJACENT = {
@@ -66,10 +77,16 @@ EXTERNAL_READING = {
     "88v.10": "<p>The verse as enciphered, letter for letter from the key below (44 signs, 44 letters; ة is written ه). The compiler&rsquo;s own written copy, on f. 89r l.1&ndash;2, is torn through its second line, so the end of the verse is supplied from the anthology below and is not read from the page.</p>",
 }
 EXTERNAL_ENGLISH = {
+    "98v.10": ("<h3>English translation</h3><blockquote><p>I have a fur that did not please me;<br>I turned its width to length.<br>"
+               "An old one, I made it do:<br>now marvel, I have inherited its land!</p></blockquote>"
+               "<p>The compiler calls the verse his own: &ldquo;of my difficult verse&rdquo; (<span lang=\"ar\">من نظمي الصعب</span>, f. 98v, line 9). "
+               "The manuscript as bound has no written solution. No Arabist has checked the text or the translation.</p>\n"),
     "88v.10": ("<h3>English translation</h3><p>Infatuated with contradicting me: if I said to her &ldquo;the day of al-Ghadīr&rdquo;, she would say &ldquo;the night of the Cave&rdquo;. The wording follows the verse as the contributor gave it; the translation has not been checked by an Arabist.</p>\n"
                "<p>The compiler introduces the cipher on f. 88v l.7&ndash;9: he dictated this verse from memory to Shaykh Shihāb al-Dīn al-Mutarjim, who enciphered it for the master; on l.13: he solved it and sent it. His own copy of the answer, on f. 89r l.1&ndash;2, has the first line and part of the second, with the hole; as transcribed it has <span lang=\"ar\" dir=\"rtl\" translate=\"no\">العذير</span> where the cipher gives <span lang=\"ar\" dir=\"rtl\" translate=\"no\">الغدير</span>, the same letters apart from the dots, which the transcription already marked as unclear. The catchword at the foot of 88v is <span lang=\"ar\" dir=\"rtl\" translate=\"no\">مشعوف</span>.</p>\n"),
 }
 EXTRA_SOURCES = {
+    "98v.10": ['<li><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/ljs51corpus/solve_98v">Search scripts, controls and their output</a></li>',
+               '<li><a href="https://raw.githubusercontent.com/OpenITI/0775AH/master/data/0768IbnNubataShacir/0768IbnNubataShacir.Diwan/0768IbnNubataShacir.Diwan.JK007636-ara1">OpenITI text of Ibn Nubāta, Dīwān (JK007636), page marker V01P1143: the epigram on the jubba</a></li>'],
     "88v.10": ['<li><a href="https://github.com/dbourdeau/cyphersolver/issues/2070">Issue #2070: the verse, the three corrections and the pattern-check script (Cameron Wendt)</a></li>',
                '<li><a href="https://github.com/OpenITI/0725AH/blob/1c14df8ff4ca37622d678a3a7e76f915848f3f88/data/0710IbnAydamurMustacsimi/0710IbnAydamurMustacsimi.DurrFarid/0710IbnAydamurMustacsimi.DurrFarid.Sham19Y0020762-ara1">OpenITI text of al-Durr al-farīd, revision used for the match</a></li>'],
 }
@@ -90,8 +107,9 @@ GLANCE = {
     "12v.11": [("What it says", "The second verse: she tells the poet to ask Yaḥyā ibn Aktham for a favour. He answers: ask his Lord."),
                ("Still open", "The last words of the translation need an Arabist. The verse has not been checked against a printed edition."),
                ("Credit", "Brice Dudout reviewed the page. His own solver had found five of the nine words before this result.")],
-    "98v.10": [("Proposed reading", "Four lines of short rajaz about an old fur cloak, found by a model-run search and checked by another model session directed by Brice Dudout. Not adopted: no Arabist has checked it."),
-               ("Still open", "Two signs (S15 and S17, the last verb) are unresolved. The result stays not solved.")],
+    "98v.10": [("What it says", "The poet has a fur he does not like. He turns its width to length, makes it do, and jokes that he has inherited its land."),
+               ("Still open", "The signs for د in “made it do” and ث in “inherited” occur once each and are inferred. No Arabist has checked the Arabic."),
+               ("Credit", "Brice Dudout, with a separate Claude session, checked the signs, the metre and the rhyme of the first proposal, ruled out one reading of the last verb and left two signs open.")],
     "1r.2": [("What it says", "Verse 1: at the gate of the Commander of the Faithful there is a lion."),
              ("Still open", "All of verse 2, and one word of verse 1 (“fury”)."),
              ("Credit", "Brice Dudout reviewed the page. His corrections are in the text.")],
@@ -322,6 +340,8 @@ def classification(identifier, open_states):
         return methods.EXT_PT, "complete", EXTERNAL[identifier]
     if identifier in ADJACENT:
         return methods.ADJ_PT, "complete", ADJACENT[identifier]
+    if identifier in CIPHERTEXT:
+        return methods.CT, "complete", CIPHERTEXT[identifier]
     if state is None and identifier in JOINED:
         return methods.DECIPH, "complete", JOINED[identifier]
     if state is None:
@@ -434,7 +454,7 @@ def aligned_details(identifier, cipher):
     reviewed = json.loads((CORPUS / "sign_catalogue.json").read_text(encoding="utf-8"))["chains"].get(identifier, {})
     rename = {r["label"]: r["to"] for r in fixes
               if r.get("chain") == identifier and r.get("to") and r["label"] not in reviewed}
-    if identifier in ADJACENT.keys() | JOINED.keys():          # labels the reviewed list joined ("merges")
+    if identifier in ADJACENT.keys() | JOINED.keys() | CIPHERTEXT.keys():          # labels the reviewed list joined ("merges")
         relabels = json.loads((CORPUS / "sign_relabels.json").read_text(encoding="utf-8"))
         rename.update({r["frm"]: r["to"] for r in relabels["merges"] if r.get("chain") == identifier})
     in_key = {a[2] for a in keys["alignment"]}        # a merge the key record already carries is not news
@@ -472,7 +492,7 @@ def aligned_details(identifier, cipher):
             label, letter = letters[(row, pos)]
             out.append(letter); labs.append(label)
         n = row.rsplit(".", 1)[-1]
-        if identifier in ADJACENT.keys() | JOINED.keys():      # line keys like 30v07, on two leaves
+        if identifier in ADJACENT.keys() | JOINED.keys() | CIPHERTEXT.keys():      # line keys like 30v07, on two leaves
             m = re.match(r"^(\d+[rv])(?:_l|\.|)(\d+)$", row)
             n = f"{m[1]} l.{int(m[2])}"
         rows += (f'<tr><td>{n}</td><td>{pos}</td><td lang="ar" dir="rtl">{escape(" ".join(out))}</td>'
@@ -480,7 +500,7 @@ def aligned_details(identifier, cipher):
     blocks += ("<h3>Signs and letters in reading order</h3>"
                "<p>Each sign on the page, right to left, with the letter the key gives it. | is a word divider (one at the "
                "start of a line closes the word on the line before). The sign labels give one label to each distinct shape, "
-               + ("" if identifier in ADJACENT.keys() | JOINED.keys() else "in order of first occurrence, ") + "so a label that recurs is the same sign"
+               + ("" if identifier in ADJACENT.keys() | JOINED.keys() | CIPHERTEXT.keys() else "in order of first occurrence, ") + "so a label that recurs is the same sign"
                + "".join(f"; there is no {a}, merged into {b}" for a, b in merged) + ".</p>"
                "<table><thead><tr><th>Line</th><th>Signs</th><th>Letters</th><th>Sign labels</th></tr></thead>"
                f"<tbody>{rows}</tbody></table>")
@@ -532,6 +552,8 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
         elif external_fragment:
             reading += ("<p>The verse as enciphered, letter for letter from the key below. The manuscript has no written "
                         "solution; the verse was found outside the volume, as told below.</p>")
+        elif identifier in CIPHERTEXT:
+            reading += CIPHERTEXT_READING[identifier]
         elif len(paragraphs) == 2:
             reading += f"<p>{escape(paragraphs[1])}</p>"
     related = ""
@@ -558,7 +580,7 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
                                    notes_shown=not (external_fragment or identifier in PARTIAL_READ))   # the fragment carries them
     fragment = ""
     if identifier in PARTIAL_READ or external_fragment or (
-            identifier in ADJACENT.keys() | JOINED.keys() | PROPOSED and (CORPUS / "writeups" / f"{identifier}.html").is_file()):
+            identifier in ADJACENT.keys() | JOINED.keys() | CIPHERTEXT.keys() | PROPOSED and (CORPUS / "writeups" / f"{identifier}.html").is_file()):
         fragment = (CORPUS / "writeups" / f"{identifier}.html").read_text(encoding="utf-8")
     signs = re.search(r"^- Signs: ([0-9]+)", cipher, re.M)
     measure = f" · {signs[1]} cipher signs" if signs else ""
@@ -600,7 +622,7 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
 <h2><span class="num">01</span> Manuscript and ciphertext</h2>
 {figures}
 <p>Open the full scans: {scan_links}</p>
-{partial_details(identifier, cipher) if identifier in PARTIAL_READ else aligned_details(identifier, cipher) if external_fragment or identifier in ADJACENT.keys() | JOINED.keys() else details(identifier, cipher)}
+{partial_details(identifier, cipher) if identifier in PARTIAL_READ else aligned_details(identifier, cipher) if external_fragment or identifier in ADJACENT.keys() | JOINED.keys() | CIPHERTEXT.keys() else details(identifier, cipher)}
 <h2><span class="num">02</span> Reading</h2>
 {reading}
 {english}
@@ -680,7 +702,7 @@ def main():
         raise ValueError("A correspondence entry does not match a cipher")
     WRITINGS.mkdir(exist_ok=True)
     data, links = [], []
-    rows = {method: [] for method in (methods.EXT_PT, methods.DECIPH, methods.ADJ_PT, methods.NOT)}
+    rows = {method: [] for method in (methods.CT, methods.EXT_PT, methods.DECIPH, methods.ADJ_PT, methods.NOT)}
     for identifier, (cipher, cfile) in ciphers.items():
         if identifier in EXISTING:
             continue
