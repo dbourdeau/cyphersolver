@@ -2,4 +2,4 @@
 
 […] clear text not reproduced; {x} probable; ‹x› slip or unresolved.
 
-Marszałek dosyć dobrze przyięty u krolestwa y na ‹z›udiencyach miewa […] kontentowania. […] staroscie spiskiemu […] u oyca kon‹36›idencyą z Bieykowskiem nic więcey tractować {n}ie kazano, tylko zeby po związku służył krolowi, a temu zeby przestrzegac iesli woysko czego złego nie mysli oyczyznie. […]
+Marszałek dosyć dobrze przyięty u krolestwa y na audiencyach miewa […] kontentowania. […] staroscie spiskiemu […] u oyca kon‹36›idencyą z Bieykowskiem nic więcey tractować {n}ie kazano, tylko zeby po związku służył krolowi, a temu zeby przestrze{g}ł, iesli woysko czego złego nie mysli oyczyznie. […]

@@ -2,4 +2,4 @@
 
 […] clear text not reproduced; {x} probable; ‹x› slip or unresolved.
 
-[…] widziec obroty iakie miał marszałek. […] zgodę z woyskiem dwor dotrzymawac usiłuie y […] piłne starania aby się kołu wolborskiemu [do]syc stało. Cała rzecz aby pieniądze zwieziono. […]
+[…] widziec obroty iakie miał marszałek. […] zgodę z woyskiem dwor dotrzymawac usiłuie y […] piłne starania aby się kołu wolborskiemu {d}osyc stało. Cała rzecz aby pieniądze zwieziono. […]

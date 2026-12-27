@@ -1,6 +1,6 @@
 # Ludwik Wąsowicz to Aleksander Michał Lubomirski, 1662-1663 (catalogue 439)
 
-Status: read in part (25 Nov 2026, after a blind sign sheet on R7508: 255 of 281 cipher words, 90.7%; 16 Nov 2026 recount 251 of 281, 89.3%; only R7509 reaches 95%). Was read (Brice Dudout, 27 Oct 2026; seven letters, cipher passages counted in number groups, not words: about 95% of the groups or more in each letter, R7504 100%, R7510 about 98.7%; certain, probable, restored and unresolved groups not counted separately (marked in reading.md); Daniel Bourdeau's 95% rule).
+Status: read in part (27 Dec 2026, after a second blind copy of all the numbers: 266 of 282 cipher words, 94.3%; last section). Before: read in part (25 Nov 2026, after a blind sign sheet on R7508: 255 of 281 cipher words, 90.7%; 16 Nov 2026 recount 251 of 281, 89.3%; only R7509 reaches 95%). Was read (Brice Dudout, 27 Oct 2026; seven letters, cipher passages counted in number groups, not words: about 95% of the groups or more in each letter, R7504 100%, R7510 about 98.7%; certain, probable, restored and unresolved groups not counted separately (marked in reading.md); Daniel Bourdeau's 95% rule).
 
 Contributed by Brice Dudout (Europe chiffrée), 27 Oct 2026. Write-up:
 https://bdudout.github.io/europe-chiffree/en/documents.html#krakow-1663
@@ -79,11 +79,12 @@ counts the `[…]` elisions as holes, so it cannot reproduce the counts.
 
 ## Remaining gaps
 
-- R7508: 8 of 48 cipher words carry a blotted or ambiguous number (12 before the sign sheet of 23 Nov 2026) (a flat-topped 3 read as 5, overwritten digits) - blocker: illegible; the DECODE images are restricted and not in the checkout, and the transcription was frozen for the blind test, its errors identified only afterwards
-- R7510: numbers lost in the tear of the right edge or cut off at line end (list[u], upo[do]bał, teraźnie[y]szych), the slips a{n}i, ‹d›ytności, d{a}no and the overwritten ‹z› - blocker: illegible; tear of the right edge, DECODE images restricted
-- R7507: oderwac, z{a}wiązku, ‹przezęidą› and the end of komendyrowani‹e› - blocker: illegible; blotted digits and a word outside the line crop
-- R7506, R7504, R7503, R7505: ‹z›udiencyach, kon‹36›idencyą (36 is not in the table), {n}ie, p[a]nem, Tekiel‹e›mu, ru‹y›ki, [do]syc - blocker: too-short; one copy of each letter and a table with no value for these numbers, so nothing to check them against
-- R7502 and R7511 not read; a few numbers without value (marked ‹n›) - blocker: no-key-material; R7502 is deciphered at the time between the lines and on R7511, outside this target
+Rewritten 27 Dec 2026 (16 holes in 282 cipher words).
+
+- one doubtful digit each: R7505 {d}osyc (p. 200, first digit under the archive stamp), R7506 przestrze{g}ł (41 or 21, inked over), R7507 {z}wiązku, R7508 od{e}rwie (25, retouched) and z{e}by (25, hole in the paper) - blocker: illegible; a second reader of the image could settle them
+- R7510: list[u], upo[do]bał, teraźnie[y]szych (tear of the right edge) and the overwritten ‹z› - blocker: illegible; DECODE images restricted
+- numbers clearly written but wrong or left out by the writer: ru‹y›ki, p[a]nem, kon‹36›idencyą, {n}ie, okoł[o], a{n}i, ‹d›ytności - blocker: too-short; both copies agree on the digits, and the table is a 19th-century reconstruction
+- R7502 and R7511 not read - blocker: no-key-material; R7502 is deciphered at the time between the lines and on R7511, outside this target
 
 ## Escalation
 
@@ -118,3 +119,41 @@ rule. The rule labels W3 "(rozumienia)"; it is the first group of line 6, the r 
 The sheet key (option order per question) is not committed. Page, README row, findings line and SOLVED_CATALOGUE row
 updated to 255 of 281. Not checked: the digits on the DECODE image.
 
+## Second blind copy of all the numbers (27 Dec 2026, Brice Dudout with Claude)
+
+A model reader that had seen no transcription, key or reading copied every cipher number of the eight records from the full-size DECODE images (private, none reproduced): 1,588 numbers, doubts marked. The rule for using it was written and hashed before the images were opened (`second_copy_2712/RULE.md`, SHA-256 in `RULE.sha256`; the order rests on our own record): a hole closes only if the copy gives, without a doubt mark, the number that spells the word with the R7501 table unchanged; a word counted sure on which the two copies differ is looked at again.
+
+**Control.** 1,561 of 1,590 aligned positions are the same (98.2%; the rule asked for 95% on the words already sure). Nearly all the differences stand at places already marked as doubtful. The places that change were then looked at on the images, this time knowing the reading: that look is not blind.
+
+| record | before | now | digits |
+|---|---|---|---|
+| R7504 | Tekiel‹e›mu | Tekielemu | (25) written above the line by the writer |
+| R7506 | ‹z›udiencyach | audiencyach | 53, not 13 |
+| R7506 | przestrzegac | przestrze{g}ł (**a new hole**) | after 25 one inked-over number (41 or 21), then 40; there is no 53. "should warn if the army" rather than "watch whether" |
+| R7507 | oderwac (blotted) | oderwac | 25 clear |
+| R7507 | im ‹przezęidą› | imprezę idą | 90 34 38 35 25 13 12, 90 33 68: "the men, however, are going, detached, on this expedition" (impreza) |
+| R7507 | komendyrowani‹e› | komendyrowani | the line ends with 90; the word is complete |
+| R7508 | {p}ilniey, cho{d}ził, Marszał{ek}, {iak}‹ł›, od | pilniey, chodził, Marszałek, iako, od | 38; 33; 25 23; 23 70; 33 |
+| R7510 | d{a}no | dano | 53 at the edge |
+| R7510 | zdaiąc, iuż | daiąc, iusz | no 13 before 33; 90 92 96 13 |
+| R7510 | (left out) | u (before Argenta) | 92, one more cipher word |
+
+Two of these digits (chodził, od) were left open by the sign sheet of 23 Nov 2026: the reviewer answered "cannot tell" and "other form, a 7". The new copy reads 33 at both places without a doubt mark, and so do we on the image; a human reader who wants to overrule this should look there first.
+
+**Count**, same basis as on 16 Nov 2026:
+
+| letter | before | now | share |
+|---|---|---|---|
+| R7503 | 1/2 | 1/2 | 0.50 |
+| R7504 | 20/22 | 21/22 | 0.955 |
+| R7505 | 18/19 | 18/19 | 0.947 |
+| R7506 | 26/29 | 26/29 | 0.897 |
+| R7507 | 25/29 | 28/29 | 0.966 |
+| R7508 | 40/48 | 45/48 | 0.938 |
+| R7509 | 6/6 | 6/6 | 1.0 |
+| R7510 | 119/126 | 121/127 | 0.953 |
+| all | 255/281 | 266/282 | 0.943 |
+
+The whole target stays under 0.95 and stays "read in part"; states and grades are left to the reviewer. Two more words would cross the bar, and five holes hang on one doubtful digit each (first line of Remaining gaps).
+
+**Clear text, not counted and not changed.** The name printed as "Born" in the reading of R7510 looks like "Thorn" on the image, at every place we looked (Thornem, Thornowi, Thornowscy); the blind reader wrote Thorn too. To be settled by the author of the reading before the name is used.
