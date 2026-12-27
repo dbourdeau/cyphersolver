@@ -202,7 +202,7 @@ All Gyllenstierna 6 Nov 1710 transcriptions were read from full-resolution Archi
 
 ## Seven values confirmed by period decipherments, and eight words taken out (27 Dec 2026)
 
-Rule written before the recount: (1) a probable value is settled when the period decipherment of the Swedish letters of
+Rule used (written down after the counts were known, so not a blind criterion): (1) a probable value is settled when the period decipherment of the Swedish letters of
 1712-14 in the same table (`targets/stenbock1714/gloss_count/words.tsv`, grade A) shows its group spelling the same word at
 two places or more; (2) a word with a letter the groups do not give is a hole, marked or not (README, 16 Nov 2026; issue #2510).
 
