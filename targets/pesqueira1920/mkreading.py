@@ -4,17 +4,18 @@ import sys, re, unicodedata, difflib
 sys.path.insert(0, '.')
 import decode
 exec(open(sys.argv[1], encoding='utf-8').read())          # defines R
-def fold(s): return ''.join(c for c in unicodedata.normalize('NFD', s.lower()) if 'a' <= c <= 'z')
+def fold(s): return ''.join(c for c in unicodedata.normalize('NFD', s.lower()) if 'a' <= c <= 'z').replace('v', 'u').replace('j', 'i')   # u/v and i/j folded, as in docs/_replay.py
 def mech(k):
     t = ''.join(decode.decode(k, decode.messages()[k])).lower()
-    return re.sub(r'x{3,}', '', t).rstrip('x?.')                 # padding X and trailing gaps of the last block
+    return re.sub(r'x{3,}', '', t).rstrip('x?.').replace('v', 'u').replace('j', 'i')                 # padding X and trailing gaps of the last block
 HEAD = {}
 for l in open('transcription.txt', encoding='utf-8'):
     if l.startswith('@'): HEAD[l[1:].split()[0]] = l[1:].strip()
 out = ['# pesqueira1920: reading', '',
  'The text the MASTUERZO key gives, word-divided. [ ] marks a word in which the key\'s output differs from the reading:',
- 'a letter garbled in sending, a lost or extra letter, or a group lost; the word is mended from the plain copy made at the',
- 'time (cited under each message). Clear words of the telegrams are left out. Padding X is left out.', '']
+ 'a letter garbled in sending, a lost or extra letter, or a group lost; the word is mended from the copy made in 1920 where',
+ 'it gives the word, otherwise from the cipher (marked.tsv lists all of them with the 1920 word and page). u/v and i/j are',
+ 'folded. Clear words of the telegrams are left out. Padding X is left out.', '']
 stats = []
 for k, txt in R.items():
     m = mech(k); words = txt.split(); f = [fold(w) for w in words]; r = ''.join(f)

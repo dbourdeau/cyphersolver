@@ -92,7 +92,7 @@
     "location": [
      "separate folio"
     ],
-    "source": "plain copy made in 1920, 2_3 pp. 43-45"
+    "source": "the sender's enciphering worksheet of 1920, 2_3 pp. 43-44 (p. 45 is a modern typed transcription by the archive)"
    },
    "length": {
     "tokens": 900,
@@ -267,7 +267,7 @@
     "location": [
      "separate folio"
     ],
-    "source": "plain copy made in 1920, 3_3 pp. 27-28"
+    "source": "the sender's text and worksheet of 1920, 3_3 pp. 27-28"
    },
    "length": {
     "tokens": 90,
@@ -302,7 +302,7 @@
     "location": [
      "separate folio"
     ],
-    "source": "plain copy made in 1920, 3_3 pp. 30-31"
+    "source": "the sender's enciphering worksheet of 1920, 3_3 p. 30 (p. 31 is a modern typed transcription by the archive)"
    },
    "length": {
     "tokens": 45,
@@ -337,7 +337,7 @@
     "location": [
      "separate folio"
     ],
-    "source": "plain copy made in 1920, 3_3 pp. 30-31"
+    "source": "the sender's enciphering worksheet of 1920, 3_3 p. 30 (p. 31 is a modern typed transcription by the archive)"
    },
    "length": {
     "tokens": 90,
@@ -442,7 +442,7 @@
     "location": [
      "separate folio"
     ],
-    "source": "plain copy made in 1920, 3_3 pp. 51-52"
+    "source": "the sender's enciphering worksheet of 1920, 3_3 p. 51 (p. 52 is a modern typed transcription by the archive)"
    },
    "length": {
     "tokens": 405,
@@ -493,14 +493,16 @@
    "key from archive"
   ],
   "attack": "key from archive",
-  "human_role": "Andrew Beling set the task and the rules and allowed an agent to browse El Colegio de México's repository in his own Chrome, slowly. AI agents (Claude Opus 5.6) found the key sheet and the telegrams, copied 1,884 groups, wrote the decoder, compared with the 1920 plain copies and wrote the folder. No person has checked the images or the reading.",
+  "human_role": "Andrew Beling set the task and the rules and allowed an agent to browse El Colegio de México's repository in his own Chrome, slowly. AI agents (Claude Opus 5.6) found the key sheet and the telegrams, copied 1,884 groups, wrote the decoder, compared with the 1920 plain copies and wrote the folder. No person has checked the images, the reading or the table of marked words.",
   "tools": [
    "targets/pesqueira1920/decode.py",
    "targets/pesqueira1920/mkreading.py",
+   "targets/pesqueira1920/mkmarked.py",
    "docs/_replay.py"
   ],
   "models": [
-   "claude-opus-5-6"
+   "claude-opus-5-6",
+   "claude-opus-5-5"
   ],
   "first_date": "2026-12-26",
   "last_date": "2026-12-27"
@@ -551,7 +553,16 @@
    "technique": [
     "plaintext matching"
    ],
-   "what": "The reading compared with the thirteen 1920 plain copies: 179 of the 190 marked words are given by them; 11 are mended from the cipher alone (Lodge for 'lo que', confianza for desconfianza, carta for Nota, and eight more; NOTES.md).",
+   "what": "The reading compared with the 1920 copies: see the review step of 27 Dec 2026 for the corrected count (first given as 179 of 190 marked words given by the copies, 11 holes).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Review round (#4423): the 1920 copies transcribed as text (plain1920.txt); mkmarked.py lines up each marked word with them (marked.tsv). Recount by the rule that a word is from the key only when the key's output gives it exactly (u/v, i/j folded): 1,543 of 1,743 exact, 200 marked (docs/_replay.py prints 1,553 and 190 because it does not count extra letters of the key's output beside a mark against the word, 10 words; mkreading.py had bracketed four exact words, PVNTO twice, EUITAR, QVE). 187 marked words given by the 1920 copies (3 as a full stop for PUNTO), 13 holes (the copy of I skips 'apropiado ese documento quedará de parte del gobierno'). Pages 2_3 p. 45 and 3_3 pp. 31, 52 found to be modern archival transcriptions, not 1920 copies. A second agent, blind to the table, read 51 of the marked places on the images (all holes, full stops and slips, 30 at random): all 1920 words agreed; two page numbers corrected. No person has checked them.",
    "result": "worked"
   }
  ],
@@ -567,10 +578,10 @@
    "transcription",
    "catalogue correction"
   ],
-  "fraction_read": 0.994,
+  "fraction_read": 0.993,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "docs/_replay.py: 1,743 words, 1,553 exact from the key, 190 marked; 179 of the marked words are given by the 1920 plain copies beside them; 11 mended from the cipher alone are holes: 1,732 of 1,743 read (99.4%). From the image alone 1,728 (99.1%): four words rest on an overstruck or faint letter (país, si, francamente, la).",
+  "fraction_read_source": "mkreading.py and mkmarked.py: 1,743 words, 1,543 exactly the key's output (u/v, i/j folded), 200 marked; 187 of the marked words are given by the 1920 copies (marked.tsv, plain1920.txt), 13 mended from the cipher alone are holes: 1,730 of 1,743 read (99.3%). docs/_replay.py prints 1,553 exact and 190 marked: it does not count against a word the extra letters of the key's output that the reading passes over beside a mark (10 words). From the image alone 1,726 (99.0%): four words rest on an overstruck or faint letter (país, si, francamente, la).",
   "verification": [
    "key confirms",
    "contemporary decipherment"
@@ -579,9 +590,15 @@
   "credits": [
    {
     "who": "ajbeling",
-    "role": "new cipher with solution",
+    "role": "new cipher",
     "date": "2026-12-27",
-    "note": "Andrew Beling, with AI agents: transcription, decoder, reading from the cipher, translation, comparison with the 1920 plain copies."
+    "note": "Andrew Beling, with AI agents: brought the MASTUERZO telegrams of Nov 1920 into the repository; decoder, reading from the cipher, translation, comparison with the 1920 copies."
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-27",
+    "note": "Andrew Beling, with AI agents: the 1,884 cipher groups from the telegraph forms, and the 1920 plain copies as text (plain1920.txt)."
    },
    {
     "who": "contemporary",
@@ -592,9 +609,9 @@
   ],
   "gaps": [
    {
-    "item": "11 words mended from the cipher alone",
+    "item": "13 words mended from the cipher alone",
     "blocker": "needs-physical-access",
-    "detail": "Original sending forms would show whose slip each is; the cipher letters fix the sense."
+    "detail": "The 1920 copies have another word or none (marked.tsv); the original sending forms would show whose slip each is; the cipher letters fix the sense."
    },
    {
     "item": "Lost group of 12 Nov",
@@ -651,7 +668,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "cipher_words": 257,
+    "cipher_words": 255,
     "holes": 3,
     "read_share": 0.988
    },
@@ -743,8 +760,8 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "cipher_words": 178,
-    "holes": 3,
-    "read_share": 0.983
+    "holes": 6,
+    "read_share": 0.966
    },
    {
     "doc": "J",
@@ -755,9 +772,9 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "cipher_words": 446,
-    "holes": 4,
-    "read_share": 0.991
+    "cipher_words": 448,
+    "holes": 3,
+    "read_share": 0.993
    },
    {
     "doc": "K",
