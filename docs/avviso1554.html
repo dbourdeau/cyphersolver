@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>An unsigned report to Cosimo I, December 1554: Venice, Ferrara, Mantua and Siena in cipher</title>
+<meta name="description" content="Six lines of figures tell Cosimo I who is pressing for a settlement of Siena. A clear copy of the time lies three leaves away in the same volume.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">81 2&#775; 88 2&#775; 86 2&#775; &nbsp; 7&#775;7 &nbsp; 86 5&#775; 81 4&#775; 86 3&#775; &nbsp; 43 &nbsp; 84 83<br>metere pi&ugrave; rumori che po</div>
+  <p class="kicker">Unnamed writer &rarr; Cosimo I &middot; numbers for letters, codes for words and names &middot; December 1554 &middot; read from an existing decipherment</p>
+  <h1>An unsigned report to Cosimo I, December 1554</h1>
+  <p class="sub">Venice, Ferrara and Mantua want the question of Siena settled, says an unnamed informant, and Mantua is making all the noise it can.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Read from existing decipherment &middot; 76 of 80 cipher words</span></p>
+<dl>
+  <dt>The document</dt><dd>A report without a name or a date, filed among letters of late December 1554: six lines of figures, then four lines in clear.</dd>
+  <dt>Where</dt><dd>Archivio di Stato di Firenze, Mediceo del Principato 436, c. 900r. The clear copy is c. 897r of the same volume.</dd>
+  <dt>The cipher</dt><dd>Numbers for letters, two for each vowel and one for each consonant, with codes for words and names. Dots and bars above the figures change the value.</dd>
+  <dt>How it was deciphered</dt><dd>Yassin En Naimi first found the letters from the figures alone, then recognised the clear copy, which gave the names and codes.</dd>
+  <dt>What it says</dt><dd>The three states press for an agreement on Siena. If it fails, they will help to relieve the city.</dd>
+  <dt>Still open</dt><dd>Four words that the figures alone do not give surely, the writer, and a comparison with the images.</dd>
+  <dt>Credit</dt><dd>Yassin En Naimi, with Claude: transcription, key, reading, translation, and the link between the two leaves (<a href="https://github.com/dbourdeau/cyphersolver/issues/3093" rel="noopener">issue #3093</a>).</dd>
+</dl>
+</div>
+
+<h2 id="report"><span class="num">01</span> What the figures hide</h2>
+<figure class="creveal" data-src="reveal/avviso1554.json"></figure>
+<p>In English. The words in square brackets are the four that the figures do not give surely; the clear copy has them.</p>
+<blockquote><p>It is understood that many dealings are going on among the Venetians, Ferrara and Mantua, and that they are pressing for a conclusion of the negotiation [opened] for a settlement of Siena, because, if it does not [follow], they mean to give every support so that it may be relieved; and that Mantua does not [fail] to make as much noise as it can to force His Majesty to send back Don Ferrante; and these people of His Excellency do not cease to keep very close dealings with the ambassador of Ferrara, and so the French [are] very well informed of affairs here.</p></blockquote>
+<p>Below the figures the writer goes on in clear. &ldquo;Rollo&rdquo; is said to have close dealings with the French ambassador in Switzerland. The writer does not know whether this is in the duke&rsquo;s service, and will ask elsewhere too.</p>
+<p>Yassin En Naimi explains the background as follows; it was not checked here. Siena was under siege. Don Ferrante is Ferrante Gonzaga, governor of Milan, who had been called to the imperial court early in 1554. Rollo is probably Walter Roll of Uri.</p>
+
+<h2 id="copy"><span class="num">02</span> The clear copy</h2>
+<p>C. 897r has the whole ciphered passage in clear, in seven lines, with a few words struck out and replaced. It does not have the lines on Rollo. The archive&rsquo;s inventory lists both leaves and does not connect them.</p>
+<p>So the text could always be read by anyone who put the two leaves together. New here are that link, the key, the transcription and the translation.</p>
+
+<h2 id="key"><span class="num">03</span> The key</h2>
+<table>
+<thead><tr><th>Signs</th><th>Values</th></tr></thead>
+<tbody>
+<tr><td>0&#775; 2&#775; 3&#775; 4&#775; 5&#775;</td><td>a, e, i, o, u</td></tr>
+<tr><td>10, 11, 12 to 17, 19, 21</td><td>i, h, b to g, a, z</td></tr>
+<tr><td>80 to 84, 86 to 89</td><td>l to p, r to u</td></tr>
+<tr><td>22, 43, 45, 6&#775;5, 7&#775;1</td><td><i>et</i>, <i>che</i>, <i>con</i>, <i>non</i>, <i>per</i></td></tr>
+<tr><td>91, 93, 97</td><td>the French, Ferrara, Don Ferrante</td></tr>
+<tr><td>10, 48, 51, 84 with a bar</td><td>the Venetians, Mantua, His Majesty, Siena</td></tr>
+</tbody>
+</table>
+<p>The contributor took the dotted figures for vowels, and a computer search then gave readable Italian. A second solver, not given the key, is reported to have found 23 of the 24 letter signs. That solver is not in our folder, so we did not repeat the test. The clear copy corrected five codes for words.</p>
+<p>The report to the same duke of <a href="vinta1554.html">9 June 1554</a> is in a different cipher, with its own page.</p>
+
+<h2 id="check"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li>A script applies the key to the 258 groups and gives the text as posted. Every group has a value.</li>
+<li>76 of 80 words (95.0%) are sure. Two of them, <i>lo</i> and <i>di</i>, are written with a figure that lacks its dot. Without them it is 74 of 80 (92.5%).</li>
+<li><b>The figures were not compared with the image for this site</b>, because the archive&rsquo;s image server did not answer. The transcription is by the contributor&rsquo;s AI agent, from the online image.</li>
+<li>No person has checked the reading.</li>
+</ul>
+
+<h2 id="open"><span class="num">05</span> What is still open</h2>
+<ul>
+<li><i>mossa</i> (opened): the figures give only <i>mos</i>.</li>
+<li><i>sono</i> (are): the figures give <i>nono</i>, and one of them is heavily inked.</li>
+<li><i>seguindo</i> (follow) and <i>mancha</i> (fail): uncertain signs at a fold and a blot.</li>
+<li>Who wrote the report, and who &ldquo;His Excellency&rdquo; in the figures is.</li>
+<li>No print of the text was found. The key tables of the Florence archive on DECODE were not compared.</li>
+</ul>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>Archivio di Stato di Firenze, Mediceo del Principato 436, <a href="https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=595075&amp;ua=436" rel="noopener">c. 900r</a> and <a href="https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=595069&amp;ua=436" rel="noopener">c. 897r</a>; inventory of the Carteggio universale, vol. VII, pp. 217&ndash;218. The images are linked, not shown.</li>
+<li>Yassin En Naimi, with Claude, <a href="https://github.com/dbourdeau/cyphersolver/issues/3093" rel="noopener">issue #3093</a> (December 2026). Transcription, key, reading and translation under CC BY 4.0; the licence does not cover the archive&rsquo;s images.</li>
+</ul>
+<p class="muted">Transcription, key, script, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/avviso1554">targets/avviso1554</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

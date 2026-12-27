@@ -106,7 +106,7 @@
   {
    "date": "2026-12-22",
    "kind": "key from source",
-   "what": "Period table DECODE R6089, which carries the number of the volume, matched to c. 521r: 43 of 45 words.",
+   "what": "Key table DECODE R6089, which carries the number of the volume, matched to c. 521r: 43 of 45 words.",
    "result": "worked"
   },
   {
@@ -129,8 +129,8 @@
   "class": "read",
   "key": "recovered",
   "method": "read from existing decipherment",
-  "method_basis": "C. 385r of the same volume, headed \"Dicifrato\", is the decipherment of the time. The contributor first read the passage with the period table DECODE R6089 and found c. 385r afterwards.",
-  "key_evidence": "The period table gives 145 of the 146 groups, ten of them without their dots; the decipherment of the time agrees.",
+  "method_basis": "C. 385r of the same volume, headed \"Dicifrato\", is the decipherment of the time. The contributor first read the passage with the key table DECODE R6089 and found c. 385r afterwards.",
+  "key_evidence": "The key table gives 145 of the 146 groups, ten of them without their dots; the decipherment of the time agrees.",
   "contribution": [
    "transcription",
    "sender or date identified",
@@ -165,6 +165,16 @@
     "date": "2026-12-22",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/3194",
     "note": "from the archive's online images, with an AI agent (Claude)"
+   },
+   {
+    "who": "decode",
+    "role": "key or decipherment used",
+    "note": "key record R6089 (ASFi_SIVol3_94)"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "decipherment of the time, ASF Mediceo del Principato 427, c. 385r"
    }
   ],
   "gaps": [

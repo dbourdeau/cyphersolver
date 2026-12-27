@@ -1094,6 +1094,23 @@
    "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Jacob Houtrouw, issue #3667).",
    "writeup": "https://cyphersolver.com/psrletter1908.html"
   },
+  "avviso1554": {
+   "writeup": "https://cyphersolver.com/avviso1554.html",
+   "hold": "HOLD: contributed transcription, key match and reading (Yassin En Naimi, issue #3093, CC BY 4.0). Do not send until the contributor agrees to DECODE use. No image may be sent.",
+   "cite": "Yassin En Naimi, with Claude, issue #3093 (22 Dec 2026): transcription, key, reading, translation, link of c. 900r with c. 897r.",
+   "records": {},
+   "new_records": [
+    {
+     "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 436, c. 900r",
+     "what": "Unsigned, undated report to Cosimo I, filed among letters of late December 1554. Italian: six lines of figure cipher (258 groups, homophonic with word codes), then four lines in clear. C. 897r of the same volume is a complete clear copy of the ciphered passage. 76 of 80 cipher words sure from the figures. Catalogue 2344 of dbourdeau/cyphersolver; the catalogue vetting of 6 Nov 2026 found no DECODE record. The key tables ASFi_SIVol3 were not compared. The transcription was not compared with the image by the review. Suggested as a new record, status Decrypted.",
+     "transcription": [
+      "targets/avviso1554/transcription.txt"
+     ],
+     "reading": "targets/avviso1554/reading.md",
+     "sent": false
+    }
+   ]
+  },
   "pagni1544": {
    "writeup": "https://cyphersolver.com/pagni1544.html",
    "skip": "The contributor sends the transcription and reading to DECODE directly; nothing to send from here. The key table is DECODE R6035; publish no image of it.",
@@ -1696,6 +1713,32 @@
       "targets/velada1640/transcription.txt"
      ],
      "reading": "targets/velada1640/reading.md",
+     "sent": false
+    }
+   ]
+  },
+  "vinta1554": {
+   "writeup": "https://cyphersolver.com/vinta1554.html",
+   "hold": "HOLD: contributed transcription, key match and reading (Yassin En Naimi, issue #3194, CC BY 4.0). Do not send until the contributor agrees to DECODE use. No image may be sent.",
+   "cite": "Yassin En Naimi, with Claude, issue #3194 (22 Dec 2026): transcription, match with R6089, reading, translation, link of cc. 383-385 and 521.",
+   "records": {
+    "R6089": {
+     "decode_status": "unknown (key record)",
+     "proposed": "(no change)",
+     "note": "Key table 'Cifra Anonimo' (ASFi_SIVol3_94), 1554, for Mediceo del Principato 427. A ciphertext is identified: Archivio di Stato di Firenze, Mediceo del Principato 427, c. 521r, the last leaf of a report to Cosimo I of a talk with the legate of Bologna, 9 June 1554. The table gives 145 of its 146 groups, ten of them without their dots on the leaf. The writer is perhaps Francesco Vinta (a proposal).",
+     "reading": null,
+     "reading_not_needed": true,
+     "sent": false
+    }
+   },
+   "new_records": [
+    {
+     "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 427, c. 521r",
+     "what": "Last leaf of a report to Cosimo I of a talk with the legate of Bologna, 9 June 1554 (first part cc. 383r-384v). Italian: clear text, then five lines of figure cipher (146 groups). Key DECODE R6089; decipherment of the time on c. 385r, headed 'Dicifrato'. 43 of 45 cipher words from the key. Catalogue 2342 of dbourdeau/cyphersolver; the catalogue vetting of 6 Nov 2026 found no DECODE record of the leaf. The transcription was not compared with the image by the review. Suggested as a new record, status Decrypted.",
+     "transcription": [
+      "targets/vinta1554/transcription.txt"
+     ],
+     "reading": "targets/vinta1554/reading.md",
      "sent": false
     }
    ]

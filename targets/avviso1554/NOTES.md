@@ -21,7 +21,7 @@ Because the full clear text exists in the archive, the method is "read from exis
 
 ## Key
 
-Homophones only for a and i (0. and 19; 3. and 10) and u (5. and 89). x. = dot above. Two-figure consonants run in alphabetical order: 12-17 b to g, 80-88 l to t. Words: see `key.tsv`.
+Each vowel has two signs (a 0. and 19; e 2. and 15; i 3. and 10; o 4. and 83; u 5. and 89), each consonant one. x. = dot above. Two-figure consonants run in alphabetical order: 12-17 b to g, 80-88 l to t. Words: see `key.tsv`.
 
 Four signs are written irregularly, once each: 1 with a dot (u), 4 and 3 without their dots (o, i), and the last figure of L3 (a), seen only through the verso.
 
@@ -40,13 +40,13 @@ Four signs are written irregularly, once each: 1 with a dot (u), 4 and 3 without
 
 All from the contributor; the review had no image.
 
-- L1 13 11 15 (che) - read: as given; checked: decode; a second transcription has one stroke fewer
-- L2 last group, 17 - read: 17; checked: decode; a fold hides part of it, and the first figure could be 8 on the recto
-- L3 1. 3. - read: two groups (u, i); checked: decode; first taken as one group, split after reading c. 897r
-- L3 last figure - read: 0 without a dot; checked: decode; seen only through the verso
-- L4 81 in *metere* - read: 81; checked: decode; a second transcription has 11
-- L5 88 3. (ti) - read: as given; checked: decode; a second transcription has a dotted 5
-- L5 82 4. (no) - read: 82; checked: decode; may be 87 (*so*, as in c. 897r)
+- L1 13 11 15 (che) - read: as given; checked: image (by the contributor's agents only), decode; a second transcription has one stroke fewer
+- L2 last group, 17 - read: 17; checked: image (by the contributor's agents only), decode; a fold hides part of it, and the first figure could be 8 on the recto
+- L3 1. 3. - read: two groups (u, i); checked: image (by the contributor's agents only), decode; first taken as one group, split after reading c. 897r
+- L3 last figure - read: 0 without a dot; checked: image (by the contributor's agents only), decode; seen only through the verso
+- L4 81 in *metere* - read: 81; checked: image (by the contributor's agents only), decode; a second transcription has 11
+- L5 88 3. (ti) - read: as given; checked: image (by the contributor's agents only), decode; a second transcription has a dotted 5
+- L5 82 4. (no) - read: 82; checked: image (by the contributor's agents only), decode; may be 87 (*so*, as in c. 897r)
 
 ## Context
 
@@ -64,7 +64,7 @@ By the contributor, not checked by the review: Siena was under siege in December
 
 ## Escalation
 
-- [x] siblings: neighbouring leaves are clear letters, apart from c. 897r
+- [x] siblings: vinta1554 (June 1554, DECODE R6089) uses another key: 80 is l here and e there, 91 *francesi* and i; neighbouring leaves are clear letters, apart from c. 897r
 - [x] clear-pages: c. 897r is the clear copy
 - [ ] known-keys: DECODE tables of ASFi_SIVol3 not compared
 - [x] print: nothing found

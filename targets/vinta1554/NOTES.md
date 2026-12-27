@@ -20,7 +20,7 @@ The inventory (vol. VI, pp. 131-132) lists them apart and takes c. 521 for a let
 
 ## Key
 
-The table is DECODE [R6089](https://de-crypt.org/decrypt-web/RecordsView/6089) (ASFi_SIVol3_94, "Cifra Anonimo", 1554), which carries the number of this volume. The contributor matched it to c. 521r. `key.tsv` has only the values that this leaf needs; the table and its images are not copied.
+The table is DECODE [R6089](https://de-crypt.org/decrypt-web/RecordsView/6089) (ASFi_SIVol3_94, "Cifra Anonimo", 1554), which carries the number of this volume. The age of the table is not known here: the contributor dates the volume of tables to 1865 (`targets/lanfredini1537`, from its title page, DECODE R5996, not opened here), and its table R6000 was probably drawn up from a letter by an earlier reader. So R6089 may be a later reconstruction and not the key of 1554. The contributor matched it to c. 521r. `key.tsv` has only the values that this leaf needs; the table and its images are not copied.
 
 146 groups. 135 stand in the table as written (four of them nulls). Ten lack their dots on the leaf (34 once, 50 three times, 82 six times) and take the value of the dotted form. One, 14, is not in the table.
 
@@ -34,8 +34,8 @@ The contributor read the passage from the table before c. 385r was found. The tw
 
 All from the contributor; the review had no image.
 
-- 34, 50, 82 in ten places - read: without dots; checked: decode; the table has dots
-- L4 98 32 80 82 82 6 20 6 82 (*conmesso lo s*) - read: as given; checked: decode; under a blot, compared by the contributor with the mirrored verso
+- 34, 50, 82 in ten places - read: without dots; checked: image (by the contributor's agents only), decode; the table has dots
+- L4 98 32 80 82 82 6 20 6 82 (*conmesso lo s*) - read: as given; checked: image (by the contributor's agents only), decode; under a blot, compared by the contributor with the mirrored verso
 
 ## Context
 
@@ -54,7 +54,7 @@ By the contributor, not checked by the review: "they" are the French and their t
 
 - [x] siblings: cc. 383-385 are the rest of the piece and its decipherment
 - [x] clear-pages: c. 385r
-- [x] known-keys: DECODE R6089
+- [x] known-keys: DECODE R6089; avviso1554 (December 1554) uses another key
 - [x] print: nothing found
 - [x] key-rebuild: not needed
 - [ ] retry: compare c. 521r and c. 385r with the images when the server answers

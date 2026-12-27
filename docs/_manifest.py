@@ -604,11 +604,21 @@ PAGES = [
          blurb='A dispatch of 9 April 1554 from the Florentine ambassador in Rome to Cosimo I, with a long insert in figures. Starting values from the interlinear decipherment of a 1552 insert were extended on the figures, and give 659 of at least 815 words (80.9%) over all five folios: a plan to seize French money near Montefiascone and Baccano, a report of ladders and bridges for an attack on a fort at Castro, and a messenger of Captain Franciosino at Montefiascone. The target stays open.',
          quote='&ldquo;si faceano gran provisioni di scale et ponti et altri instrumenti simili&rdquo;',
          rights='Archivio di Stato di Firenze, Mediceo del Principato 425 cc. 192v&ndash;195r (scans linked, not reproduced; reproduction subject to the archive&rsquo;s terms); key and reading by Craig Vander Galien with AI assistance'),
+    dict(slug='vinta1554', footer_date='December 2026', label='Talk with the legate of Bologna 1554', year='9 June 1554', y=1554.44, place='Bologna &rarr; Cosimo I', st='solved', stt='existing decipherment',
+         title='A talk with the legate of Bologna, 9 June 1554',
+         blurb='The Pope has ordered three thousand foot soldiers. Five lines of figures tell Cosimo I whom they really serve, and ask him to keep it to himself. A key table (DECODE R6089) and a decipherment of the time both survive; 43 of 45 cipher words come from the key. Contributed by Yassin En Naimi.',
+         quote='&ldquo;che V. Ecc.za tenga per se&rdquo;',
+         rights='Text only: the images of the Archivio di Stato di Firenze are linked, not reproduced; transcription, reading and translation by Yassin En Naimi, with Claude, CC BY 4.0 (issue #3194); key values from DECODE R6089, not under that licence'),
     dict(slug='harley1582r8499', label='Wotton to Queen Mary 1554', year='1554', y=1554.45, place='Soissons &rarr; Queen Mary', st='stuck', stt='key applied, not read',
          title='Nicholas Wotton to Queen Mary, Soissons, 13 June 1554',
          blurb='DECODE R8499, catalogued as &ldquo;N. Wottoy ?&rdquo; to an unknown recipient, is Wotton&rsquo;s holograph despatch to Mary I from the French court (BL Harley MS 1582 ff. 8&ndash;10), almost wholly in a homophonic cipher of graphic signs. The key sheet DECODE R354 (SP 106/2 f. 162, &ldquo;France 1554&rdquo;), filed in another series, was matched to it and applied: 75% of 2,801 signs decrypt firmly, 89% with tentative values. Carew and the rebels in France, and a plan to take the Isle of Wight and Plymouth.',
          quote='&ldquo;the ysle of Wight might be taken &hellip; and how it might be kept&rdquo;',
          rights='British Library, Harley MS 1582, via DECODE R8499; key The National Archives, SP 106/2 f. 162, via DECODE R354'),
+    dict(slug='avviso1554', footer_date='December 2026', label='Unsigned report to Cosimo I 1554', year='December 1554', y=1554.98, place='Unnamed informant &rarr; Cosimo I', st='solved', stt='existing decipherment',
+         title='An unsigned report to Cosimo I, December 1554',
+         blurb='Six lines of figures say that Venice, Ferrara and Mantua are pressing for a settlement of Siena, and that Mantua makes all the noise it can to get Don Ferrante back. A clear copy of the time lies three leaves away in the same volume; 76 of 80 cipher words are sure from the figures. Contributed by Yassin En Naimi.',
+         quote='&ldquo;metere pi&ugrave; rumori che po&rdquo;',
+         rights='Text only: the images of the Archivio di Stato di Firenze are linked, not reproduced; transcription, key, reading and translation by Yassin En Naimi, with Claude, CC BY 4.0 (issue #3093)'),
     dict(slug='baldovino1555', footer_date='December 2026', label='Baldovino del Monte to Cosimo I 1555', year='14 March 1555', y=1555.2, place='Rome &rarr; Cosimo I', st='solved', stt='key from external plaintext',
          title='Baldovino del Monte to Cosimo I, Rome, 14 March 1555 (ASF Mediceo del Principato 443)',
          blurb='The brother of Pope Julius III writes to Cosimo I nine days before the Pope&rsquo;s death, with two passages in a run-on figure cipher and no decipherment (catalogue 2345). Viktor Kvant rebuilt the key from two of Baldovino&rsquo;s letters deciphered at the time and tested it blind on this one. The cipher gives Ascanio della Corgna&rsquo;s view of the French plans for Siena and a plot in Piombino betrayed through &ldquo;mastro Ambrosio&rdquo;. 133 of 138 cipher words read.',
@@ -7957,6 +7967,7 @@ IMAGES['heemskerck1676'] = None
 IMAGES['olivares1626'] = None
 IMAGES['nassau1620'] = None
 IMAGES['siguenza1554'] = None
+IMAGES['vinta1554'] = None
 IMAGES['wilcox1834'] = None
 IMAGES['alfonso1576'] = ('alfonso1576_lead.jpg', 'The opening of c. 76r: the clear salutation, then the cipher, 14 April 1576', 'Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera E, Este (d&rsquo;), Alfonso II d&rsquo;Este, c. 76r (lines 1-5), via the Lodovico Media Library (CC BY-NC-SA)')
 IMAGES['marignano1546'] = None
@@ -8143,6 +8154,7 @@ IMAGES['jerash749'] = None
 IMAGES['breant1673'] = None
 
 IMAGES['charlesv1554'] = None
+IMAGES['avviso1554'] = None
 IMAGES['cervantes1876'] = None
 
 IMAGES['lorenzana1432'] = None

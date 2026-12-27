@@ -452,6 +452,7 @@
    "note": "Dictionary words for words, names and phrases; 20 values taken from the translation of the time, CEHM-Carso CDLIV.2a.1910.23.223. Book not identified. targets/pierce1911/key.tsv."
   },
   {"id": "k-psrletter1908", "label": "Krylov’s fable “The Liar”, line and letter, 1908", "kind": "rebuilt here", "by": "Jacob Houtrouw (with Claude)", "year": 1908, "note": "a/b is line a, letter b; every letter counts, the hard sign too. targets/psrletter1908/key.tsv."},
+  {"id": "k-avviso1554", "label": "Unsigned report to Cosimo I, December 1554", "kind": "rebuilt here", "by": "Yassin En Naimi (with Claude)", "year": 1554, "note": "Two signs for each vowel, one for each consonant, 19 codes for words and names; dots and bars count. Letters from the figures alone, codes from the clear copy, ASF Mediceo del Principato 436 c. 897r. targets/avviso1554/key.tsv."},
   {
    "id": "k-pagni1544",
    "label": "Cristiano Pagni – Cosimo I, 1544",
@@ -750,6 +751,7 @@
    "year": 1905,
    "note": "Dictionary words of several languages for words, phrases, names and sums; 42 values taken from the typed decode sheets of 30 October and 27 November 1905 (CEHM-Carso CDLIV.2a.1906.8.150 and 149). targets/scherer1905/key.tsv."
   },
+  {"id": "k-decode-r6089", "label": "Cifra Anonimo, 1554 (DECODE R6089)", "kind": "DECODE key record", "by": "Key table in the Archivio di Stato di Firenze (ASFi_SIVol3_94)", "year": 1554, "note": "Headed 1554; its age is not known and it may be a later reconstruction. Carries the number of Mediceo del Principato 427. The values that c. 521r needs are in targets/vinta1554/key.tsv; the table is not reproduced."},
   {
    "id": "k-campana1540",
    "label": "Niccolò Campana's cipher, 1539-1540",
@@ -10928,6 +10930,7 @@
    "how": "rebuilt from",
    "note": "Values taken from the translation of the time; 22 of 22 code places."
   },
+  {"key": "k-avviso1554", "target": "avviso1554", "how": "rebuilt from", "note": "76 of 80 cipher words sure from the figures; the clear copy has all."},
   {
    "key": "k-pagni1544",
    "target": "pagni1544",
@@ -11181,6 +11184,7 @@
    "how": "rebuilt from",
    "note": "Values taken from the decode sheets of the time: 14 of 14 code words of the Paris telegram, 6 of 15 of the Marienbad one."
   },
+  {"key": "k-decode-r6089", "target": "vinta1554", "how": "read unchanged", "note": "Matched by Yassin En Naimi: 43 of 45 cipher words; ten groups lack the dots of the table, one group is not in it."},
   {
    "key": "k-campana1540",
    "target": "campana1540",
@@ -18116,6 +18120,7 @@
    "source": "s-cyphersolver",
    "key": "k-pierce1911"
   },
+  {"source": "s-cyphersolver", "key": "k-avviso1554"},
   {
    "source": "s-cyphersolver",
    "key": "k-pagni1544"
@@ -18259,6 +18264,7 @@
    "source": "s-cyphersolver",
    "key": "k-scherer1905"
   },
+  {"source": "s-decode", "key": "k-decode-r6089"},
   {
    "source": "s-cyphersolver",
    "key": "k-campana1540"
