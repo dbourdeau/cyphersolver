@@ -74,8 +74,33 @@ controls. Scripts and outputs are in `work/`; details are in WORKLOG.md.
 | flexible split after the Delfino key (single-figure vowels and null; beam search) | `flexsolve.py` | degenerate or below the controls |
 | polyphonic, Elio type (each figure 2-3 letters, 0 null; beam search); Latin x2 and Italian | `polysolve.py` | real −2.08 to −2.12 per figure against shuffled −2.06 to −2.17; no signal; nonsense |
 
-None of the four kinds of system gives a reading. With 157 figures and the split into tokens unknown, a negative
-result does not rule the systems out. It shows that the text is too short for these searches without key material.
+None of the four kinds of system gives a reading.
+
+**Power test (27 December 2026, `power/RESULTS.md`).** Six Latin passages of Hosius's own letters of May-June 1560
+(not the cipher letter) were enciphered into 157 figures under each hypothesis with random keys. The solvers were then
+run at the settings above, each given the true null.
+
+| hypothesis | solver | letters recovered | real run beats all controls |
+|---|---|---|---|
+| two-figure homophones | `homsolve.py` | 0-16% | 0 of 6 |
+| one number per letter, column rule | `colsolve.py` | 0-14% | 1 of 6 |
+| Delfino type | `flexsolve.py` | 6-13% (chance about 10%) | 2 of 6 |
+| Elio polyphony | `polysolve.py` | 11, 58, 89, 80, 7, 84% | 6 of 6 |
+
+What this means for the table above:
+
+- **`homsolve`, `colsolve` and `flexsolve` had no power,** so their negative results carry no weight. Their outputs
+  collapse into strings such as *iiii*, which both order-4 Latin models score above real Latin (−1.13 per letter for
+  70 *i*, against −1.8 to −2.4 for the true texts). The likely cause is Roman numerals in the corpora. In every test the
+  true key scored below what the search found, so a longer search would not help.
+- **With a letter-frequency penalty added** (`power/homsolve_fix.py`), a key with one number per letter is solvable at
+  this length: 96, 99, 71 and 49% on four passages. That system does not fit the real figures, though: cut into
+  pairs, they give 38-50 types, not about 21.
+- **Free homophony is not testable at this length,** even with the penalty: 0-31%, inside the controls in 5 of 6
+  tests. The real figures are more homophonic than the test texts.
+- **`polysolve` has real power.** Its negative on the real figures (gaps of +0.007 and +0.001, and one inside the
+  controls; solved tests beat theirs by +0.075 to +0.21) counts against a plain Latin text in an Elio-type key.
+  It does not exclude one: two of six tests failed, and codes and the T signs were not modelled.
 
 ## Remaining gaps
 
@@ -88,7 +113,7 @@ result does not rule the systems out. It shows that the text is too short for th
 - [x] clear-pages: the copy at fol. 120 leaves the cipher out; the clear text around the passage gives the subject only
 - [x] known-keys: Meister's keys of 1539-1570 and the 1568 polyphonic key tried; none fits
 - [x] print: the edition prints the figures, no reading; Meister does not treat the letter
-- [x] key-rebuild: four ciphertext-only searches with controls, no signal
+- [x] key-rebuild: four ciphertext-only searches with controls, no signal; a power test on Hosius's own Latin shows only the polyphonic search could have succeeded (see Attacks)
 - [x] retry: rerun with Latin and Italian models; the degenerate optimum of the flexible search is noted for a rerun
 
 ## Prior art
@@ -97,4 +122,19 @@ result does not rule the systems out. It shows that the text is too short for th
   edition (1897) reports that the Vatican and Vienna cipher offices failed.
 - **This repository.** No earlier target, issue or PR for Hosius or catalogue 11843.
 - **Searched.** Meister (1906) does not treat the letter. Two web searches on 26 December 2026 found no reading.
-- **Not searched.** Tomokiyo, DECODE, and the Hosius literature (*Hosii epistolae*, Eichhorn).
+- **Hosius literature (27 December 2026).**
+  - H. D. Wojtyska (ed.), *Korespondencja Stanisława Hozjusza* 3,1 (Studia Warmińskie 17, 1980), no. 170, p. 294,
+    calendars this letter and says that four lines of cipher follow, "not decoded to this day". The introduction
+    (p. 18) says the same.
+  - Its no. 303 (Hosius, 31 July 1560) has a cipher part whose deciphered text, per the introduction (pp. 18-19), is
+    among the copies made for Cardinal Ippolito d'Este: Modena, Archivio di Stato, Cancelleria Ducale Estense,
+    Estero, Italia, b. 110/22. That is a possible deciphered text in Hosius's system of the same summer. Not seen.
+  - Theiner, *Vetera monumenta Poloniae* 2 (1861), pp. 600-609, prints the letters of 2 May and 5 June 1560 but not
+    the autograph. Raynaldus 1560 and Pallavicino do not treat the cipher. *Hosii epistolae* end in 1558.
+  - Cyprianus, *Tabularium* (1743), p. 139, prints the 13 January 1561 string as bare figures, with no reading.
+    Cyprianus guesses the Cardinal of Lorraine (p. 141). Hosius's answer of 6 February 1561 (edition pp. 205-206)
+    paraphrases the warning as being about the King of France (*rege Galliarum*), which makes him a candidate. Not
+    confirmed.
+  - Truchsess to Hosius, 11 May-1 June 1560 (Pogiani, *Epistolae* 2, pp. 50-61): Kromer's report that Maximilian
+    received communion in one kind proved false. That is the likely subject of the passage.
+- **Not searched.** Tomokiyo, DECODE.
