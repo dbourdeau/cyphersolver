@@ -66,6 +66,15 @@ were settled by the contributor on larger ones.
 Test: vol. 2 item 180 (catalogue 11402, printed clear text in vol. 31 no. 360) was kept out of the pairs. Without it the fourteen
 pairs and the key give 19 of its 25 characters, all right, and no wrong one; six codes have no value.
 
+### 8567, 8568 and 8569 are printed in clear (PR #4461, Brice Dudout, 27 Dec 2026)
+清代軍機處電報檔匯編, vol. 30 (Commons SSID-13737664), prints the clear text of three of the eight telegrams: 8567 = no. 838, p. 410
+(PDF p. 482); 8568 = no. 847 and 8569 = no. 848, p. 413 (PDF p. 485). The review opened both pages (27 Dec 2026): the three texts are
+there as copied in `dudout/clears-2712/clears.txt`, with 15, 31 and 33 characters for 15, 31 and 33 codes. So the content of 8569 was
+known before; the reading here was made without the print. The print confirms all 31 sure characters of 8569 and the two proposed ones
+(令 0391, 軫 6272). It has 駐 for 6845 at the start of 8568: a slip for 7845, as supposed. The counts in this file are still those of
+`key.tsv` without the new values. `dudout/clears-2712/` has seven more pairs and 138 further values (100 with one witness), not yet taken
+into `key.tsv`; with them 8570 has 125 of 163, 8571 55 of 80, 8573 17 of 26 and 8574 18 of 21: no state changes for these four.
+
 ## Book
 The Hong book of the Waiwubu (1902), rebuilt in `targets/qing1909t331` (Daniel Bourdeau) and `targets/qing1909t331/hong7150`
 (Andrew Beling, with AI agents). The receiving dockets of items 272 and 276 note 洪 in red by hand. The figure stream of
