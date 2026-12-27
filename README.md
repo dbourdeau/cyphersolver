@@ -28,8 +28,8 @@ reading was reached, which sources the model saw, and what remains uncertain.
 | [Read after matching with key from external sources](RESULTS.md#read-after-matching-with-key-from-external-sources) | 181 | 73 | 103 | 5 |
 | [Read with known key](RESULTS.md#read-with-known-key) | 272 | 123 | 138 | 11 |
 | [Read from existing decipherment](RESULTS.md#read-from-existing-decipherment) | 427 | 358 | 68 | 1 |
-| [Not solved](RESULTS.md#not-solved) | 98 | &mdash; | &mdash; | &mdash; |
-| [Not applicable](RESULTS.md#not-applicable) | 32 | &mdash; | &mdash; | &mdash; |
+| [Not solved](RESULTS.md#not-solved) | 97 | &mdash; | &mdash; | &mdash; |
+| [Not applicable](RESULTS.md#not-applicable) | 33 | &mdash; | &mdash; | &mdash; |
 | [In progress](RESULTS.md#in-progress) | 8 | &mdash; | &mdash; | &mdash; |
 <!-- glance:end -->
 
