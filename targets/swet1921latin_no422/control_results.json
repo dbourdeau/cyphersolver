@@ -1,0 +1,100 @@
+{
+  "catalogue_id": 9042,
+  "target": "swet1921latin_no422",
+  "order": "082",
+  "order_source": "targets/swet1921/pool.tsv (existing Russian SWET order 082, first application to SWET-Latin)",
+  "width": 19,
+  "digits": 226,
+  "pairs": 113,
+  "external_model": "lang/cache/de-modern.o4.ns.npy (order-4 German char LM, no spaces)",
+  "key_b2c": [
+    5,
+    0,
+    2,
+    6,
+    17,
+    18,
+    3,
+    10,
+    11,
+    14,
+    9,
+    15,
+    1,
+    7,
+    8,
+    13,
+    16,
+    12,
+    4
+  ],
+  "observed_scores": {
+    "frozen_80_cell": -3.159069,
+    "extended_90_cell": -3.640262
+  },
+  "unmapped_pairs": {
+    "frozen_80_cell": 8,
+    "extended_90_cell": 5
+  },
+  "controls_basis_frozen_80_cell": {
+    "random_key_5000": {
+      "n": 5000,
+      "mean": -4.41238,
+      "sd": 0.371036,
+      "max": -2.975905,
+      "ge": 1,
+      "z": 3.38
+    },
+    "shuffled_ct_5000": {
+      "n": 5000,
+      "mean": -4.414601,
+      "sd": 0.379863,
+      "max": -3.072175,
+      "ge": 1,
+      "z": 3.31
+    },
+    "key_redeal_5000": {
+      "n": 5000,
+      "mean": -5.455712,
+      "sd": 0.494493,
+      "max": -3.813719,
+      "ge": 0,
+      "z": 4.64
+    },
+    "sa_refit_20": {
+      "n": 20,
+      "restarts_per_null": 48,
+      "steps_per_restart": 25000,
+      "mean": -2.072675,
+      "sd": 0.088473,
+      "max": -1.841097,
+      "ge": 20,
+      "z": -12.28,
+      "scores": [
+        -2.06819,
+        -2.092267,
+        -2.128364,
+        -1.892446,
+        -2.067877,
+        -2.012731,
+        -2.266284,
+        -2.136753,
+        -2.034093,
+        -2.115402,
+        -2.109509,
+        -2.103589,
+        -2.077557,
+        -2.164099,
+        -2.080078,
+        -2.061932,
+        -2.093305,
+        -1.997298,
+        -1.841097,
+        -2.110638
+      ]
+    }
+  },
+  "plaintext_80": "telegrammschestdeviatsche?be?ref?sspanischrudelegirtenunleserlich.bittewieder?olen.nrtrichletiredevihatabza?va?isemtrisemisemtrivosemne?sschifrov?vaiutsia",
+  "plaintext_90": "telegrammschestdeviatsche?be?ref?sspanischrudelegirtenunleserlich.bittewieder?olen.nrtrichletiredevihatabzacva?isemtrisemisemtrivosemnequsschifrovyvaiutsia",
+  "elapsed_seconds": 11.21
+}
