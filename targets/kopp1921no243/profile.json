@@ -1,0 +1,38 @@
+{
+  "target": "kopp1921no243",
+  "catalogue_ids": [6209],
+  "title": "Viktor Kopp (Berlin) to Georgy Chicherin (Moscow), Funkspruch Nr. 243 of 18 April 1921: SWET-Latin 32-column Order 013 dispatch on Paul Levi's refusal to submit to the Zentralausschuss resolution, the revolutionary offensive, Hörsing's police action, USPD/SPD, and Blutjustiz",
+  "status": "read in part",
+  "date": "1921-04-18",
+  "language": "German (with Russian-in-Latin continuation header)",
+  "cipher_system": "SWET-Latin dinome substitution (frozen targets/swet1921_latin/key.tsv) + novel 32-column transposition Order 013 (27/32 columns recovered ciphertext-only from truncated witness)",
+  "author": "João Costa (joaocpst-code)",
+  "zenodo_url": "https://zenodo.org/records/25671349",
+  "zenodo_doi": "10.5281/zenodo.25671349",
+  "license": "CC BY 4.0",
+  "ai_disclosure": "Antigravity (Gemini Neon)",
+  "metrics": {
+    "recovered_columns": 27,
+    "total_columns": 32,
+    "complete_pairs": 315,
+    "exact_complete_pairs": 307,
+    "exact_complete_pair_share": 0.9746,
+    "half_column_digit_matches": 114,
+    "half_column_digit_total": 114,
+    "literal_words": 33,
+    "total_words": 105,
+    "unmarked_differences": 0
+  },
+  "controls": {
+    "random_w32_german_4gram_z": 10.28,
+    "random_w32_german_4gram_exc": "0/5000",
+    "random_w32_pmi_z": 15.63,
+    "random_w32_pmi_exc": "0/5000",
+    "random_key_german_4gram_z": 8.91,
+    "random_key_german_4gram_exc": "0/5000",
+    "search_matched_sa_refit_z": 10.83,
+    "search_matched_sa_refit_exc": "0/20",
+    "half_column_digits_z": 26.49,
+    "half_column_digits_exc": "0/5000"
+  }
+}
