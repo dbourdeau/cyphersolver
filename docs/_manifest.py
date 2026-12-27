@@ -5199,7 +5199,7 @@ PAGES = [
          title='The hidden words in a book of magic, Wolfenb&uuml;ttel',
          blurb='A magnet laid on a sleeping wife shows whether she is faithful; its smoke empties a house for a thief. The recipes hide just these words, 24 in all, in secret signs, and the table of signs is on the last leaf of the same book. Contributed by William L. L. Williams V.',
          quote='the head of his wife as she sleeps',
-         rights='Images: Herzog August Bibliothek Wolfenb&uuml;ttel, Cod. Guelf. 63 Aug. 8&deg;, scans 00015 and 00158 (CC BY-SA); transcription and reading by William L. L. Williams V, with Claude (PR #4480)'),
+         rights='Images: Herzog August Bibliothek Wolfenb&uuml;ttel, Cod. Guelf. 63 Aug. 8&deg;, scans 00015 and 00158 (public domain); transcription and reading by William L. L. Williams V, with Claude (PR #4480)'),
     dict(slug='hyde', label='Hyde', year='1659&ndash;60', y=1659, place='Brussels', st='found', stt='explained',
          title='Hyde&rsquo;s ciphered superscriptions to Barwick, 1659&ndash;60',
          blurb='The lines of figures written as superscriptions on four of Hyde&rsquo;s letters to John Barwick are nulls. The 1724 editor of Barwick&rsquo;s Life says so, and applying the full Hyde&ndash;Barwick key from the 1721 plate confirms it: one line decrypts to nonsense and the others use numbers outside the key.',
@@ -6473,7 +6473,7 @@ PAGES = [
          rights='Telegram: CEHM-Carso, Fondo CMXV, CMXV.18.1770.2-4; transcription and reading by Prabal Gupta (CC BY 4.0)'),
     dict(slug='dioikitikon1922', footer_date='December 2026', label='Greek code telegrams 1922', year='January and March 1922', y=1922.13, place='Athens &rarr; Adrianople; Kozani &rarr; Athens', st='solved', stt='existing decipherment',
          title='Who directs the post office? Two Greek code telegrams of 1922',
-         blurb='A minister replaces the head of the post office at Soufli. At Kozani two men of the same rank claim one post, and the acting governor asks who is to direct. The offices kept both telegrams in clear; new is part of the key, with 24 page labels of the code book of the Greek Interior Ministry. Contributed by Brice Dudout.',
+         blurb='A minister replaces the head of the post office at Soufli. At Kozani two men of the same rank have directed the same office, and the acting governor asks who is to go on. The offices kept both telegrams in clear; new is part of the key, with 24 page labels of the code book of the Greek Interior Ministry. Contributed by Brice Dudout.',
          quote='since both are now of the same rank, please let us know which of them is to direct',
          rights='Text only: the images (Philatelic and Postal Museum, Athens, CC BY-NC-ND 4.0) are linked, not reproduced; key and texts by Brice Dudout, with Claude agents (PR #4467)'),
     dict(slug='duron1911', label='Dur&oacute;n to Olliphant 1911', year='1911', y=1911.41, place='Mexico City &rarr; El Paso', st='partial', stt='read in part',
@@ -7732,7 +7732,7 @@ IMAGES['gronovius1807'] = None
 IMAGES['gondi1649'] = ('gondi1649_lead.jpg', 'c. 1r, cipher lines L07 and L08 with the decipherment of the time written above them', 'Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera G, Gondi, Giovanni Battista, c. 1r, via the Estense Digital Library (CC BY-NC-SA)')
 IMAGES['eaton1649'] = ('eaton1649_lead.jpg', 'Bell, p. 95: the 16 August cipher sentence whose clear text Bell prints after the signature, the source of the key', 'Robert Bell, Memorials of the Civil War (1849), vol. II, p. 95, via the Internet Archive')
 IMAGES['herbault1625'] = None
-IMAGES['habaug63'] = ('habaug63_magnet.jpg', 'Notes X and XI on the magnet, with the delicate words in signs', 'Herzog August Bibliothek Wolfenb&uuml;ttel, Cod. Guelf. 63 Aug. 8&deg;, scan 00015, cropped (CC BY-SA)')
+IMAGES['habaug63'] = ('habaug63_magnet.jpg', 'Notes X and XI on the magnet, with the delicate words in signs', 'Herzog August Bibliothek Wolfenb&uuml;ttel, Cod. Guelf. 63 Aug. 8&deg;, scan 00015, cropped (public domain)')
 IMAGES['jeannin1607'] = None
 IMAGES['laboderie1608'] = None
 IMAGES['lerouge'] = None
