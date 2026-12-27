@@ -67,7 +67,11 @@ The key is not the one of the other cipher letter in this file, [`../laski1532`]
 
 ## Source
 
-Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv des Landgrafen Philipp) Nr. 2985, f. 64r-v; images 0058 right and 0059 left of the archive's public viewer (digitalisate-he.arcinsys.de/hstam/3/2985/). Clear copy: f. 66r-v, images 0060 right and 0061 left. No image is reproduced here. The images are black and white, from a film. A statement of the licence for this file was not looked up.
+Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv des Landgrafen Philipp) Nr. 2985, f. 64r-v; images 0058 right and 0059 left of the archive's public viewer (digitalisate-he.arcinsys.de/hstam/3/2985/). Clear copy: f. 66r-v, images 0060 right and 0061 left. No image is reproduced here.
+
+**How the images were obtained.** The archive's image server asks automated programs not to fetch from it. Andrew Beling saved every page himself, in his own browser. For most pages a small script of ours had opened the browser tabs for him, several seconds apart. No program downloaded an image.
+
+The images are black and white, from a film. A statement of the licence for this file was not looked up.
 
 ## Who read it before
 
