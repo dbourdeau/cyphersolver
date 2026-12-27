@@ -1,0 +1,292 @@
+{
+ "schema_version": 1,
+ "target": "hernandez1876",
+ "title": "Governor Pascual M. Hernández, San Luis Potosí, to the Minister of War: two telegrams in a reciprocal letter cipher, 5 and 30 September 1876",
+ "documents": [
+  {
+   "id": "s0930",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11287, PDF p. 81 (stamp 000056); clear copy of the time p. 82",
+   "date": "30 September 1876 (received 1 October, 9.30 a.m.)",
+   "year": 1876,
+   "country": "Mexico",
+   "route": "P. M. Hernández, Potosí -> Minister of War (Gen. Mariano Escobedo), Mexico City",
+   "places": {
+    "from": "San Luis Potosí",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, PDF p. 82 (Ministry of War); it leaves out three words the cipher has (de; á Cruces)."
+   },
+   "length": {
+    "tokens": 104,
+    "distinct": 18,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11287.pdf#page=81",
+    "image_quality": "good",
+    "notes": "Telegraph form of the Palacio Nacional office, written out by the receiving clerk; copied by a Claude Opus 5.5 agent from the PDF rendered at 2,200 px and enlarged crops, after the clear copy was read (not blind). Doubtful shapes in NOTES.md."
+   }
+  },
+  {
+   "id": "s0905",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/10843, PDF p. 10 (stamp 000008)",
+   "date": "5 September 1876 (received 5.15 p.m.)",
+   "year": 1876,
+   "country": "Mexico",
+   "route": "Gov. Pascual M. Hernández, Potosí -> Minister of War (Gen. Mariano Escobedo), Mexico City",
+   "places": {
+    "from": "San Luis Potosí",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy; Escobedo's reply in clear on the same page is not a copy."
+   },
+   "length": {
+    "tokens": 41,
+    "distinct": 16,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10843.pdf#page=10",
+    "image_quality": "good",
+    "notes": "Telegraph form, each cipher letter followed by a dot; copied blind by a Claude Opus 5.5 agent before decoding, with every shape the image allows for doubtful signs (26 Dec 2026), and checked on the image again on 27 Dec. Doubtful shapes in NOTES.md."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Simple substitution by reciprocal pairs (a/h, d/e, o/x, i/ll, n/j, t/c, s/ñ, r/f, q/m, u/b, g/l; p, z, y for themselves); ll and ñ single signs; letters written one by one without word breaks.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 23,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "before attempt",
+   "used": true,
+   "where": "s0930: clear copy of the time, exp. 11287 p. 82, seen with the cipher and used to establish the key. s0905: none found. This repository's hunt of 23 Dec 2026 (research/hunt_2026-12-23/mexico/held.json) lists s0930 with its clear copy (\"Governor Pascual M. Hernández, San Luis Potosí, letter cipher, August-October 1876\") among held items, without a written-out key or reading. Searched 27 Dec 2026: gh search code and pull requests in this repository (Ortega, Saltillo, Hernández, Potosí, 10843, 11287, 11631, Escobedo), catalogue.json (no entry), upstream 1876 AHSEDENA folders bandala1876, carrillo1876, cervantes1876, escobedo1876, fuero1876 (other telegrams and keys)."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Andrew Beling set the task and the rules. AI agents (Claude Opus 5.5) found the telegrams on Memórica, copied them (s0905 blind before decoding), established the key from s0930 and its clear copy, applied it to s0905, and wrote the folder. No person has checked the images or the reading.",
+  "tools": [
+   "targets/hernandez1876/decode.py",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "access",
+   "what": "Memórica México: AHSEDENA PDFs of 1876 downloaded by script, one request at a time, at least 8 s apart; exp. 10843 then exp. 11287 (27 Dec). SHA-256 in sources.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "s0905 copied blind from the image by a second agent before decoding, with all shapes the image allows for five doubtful signs.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "s0905 alone: reciprocal pairs found from its nine words (de senador que mando a U. de); expedientes and Portugal one wrong sign each. Key rested on s0905 itself.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "s0930 (exp. 11287 p. 81) copied from the image at 1.6-2.8x crops, after its clear copy (p. 82) was read; shapes that could be read two ways listed in NOTES.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Cipher passages of s0930 set against the clear copy of the time: all fourteen pairs, four seen both ways (d/e, c/t, g/l, s/ñ). Faults on the form: a written p ten times (h five times), t written c r or r, a doubled p, a repeated f p, letters missing in muerto, no v in tuvo.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The key from s0930 applied unchanged to s0905: 7 of 9 words exact (5 from the image alone: que and U. rest on a b/t sign settled by context), expedientes and Portugal one wrong sign each.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "docs/_validate.py (es-modern) on both telegrams: 99 read signs, 80 letters; reading -2.422, random keys -6.651 (z 4.6), shuffled refits -3.163; annealer on real text -2.179: underdetermined.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "decode.py --check and docs/_replay.py: 28 words, 17 exact, 11 marked (9 given by the clear copy of s0930, 2 holes in s0905), 0 unmarked.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "literature search",
+   "what": "Searched 27 Dec 2026: gh search code and pull requests in this repository (Ortega, Saltillo, Hernández, Potosí, 10843, 11287, 11631, Escobedo), catalogue.json (no entry), upstream 1876 AHSEDENA folders bandala1876, carrillo1876, cervantes1876, escobedo1876, fuero1876 (other telegrams and keys). Found only the hunt listing of s0930.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-27",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 99,
+   "verdict": "underdetermined",
+   "notes": "80 letters: the letter model cannot tell the reading from a fitted key (annealer -2.179 above reading -2.422). The reading rests on the clear copy of the time. NOTES.md, How the key was established."
+  },
+  "class": "read",
+  "key": "recovered",
+  "first_break": false,
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The key was set out from s0930 against its clear copy of the time on the next page (p. 82); every pair occurs there. It was then applied unchanged to s0905, which has no clear copy. The nine faulty words of s0930 are given by the clear copy; the three words the copy leaves out (de, á Cruces) come from the key.",
+  "key_file": "key.tsv",
+  "key_evidence": "All fourteen pairs from s0930 and its clear copy; four pairs seen both ways inside s0930; applied to s0905 they give 7 of its 9 words exactly.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.929,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "docs/_replay.py: 28 cipher words, 17 exact, 9 marked and given by the clear copy of the time (s0930), 2 holes (s0905); 26 of 28 read. Image alone: 24 of 28 (que and U. in s0905 rest on a b/t sign settled by context). s0905 under the floor for short texts.",
+  "verification": [
+   "contemporary decipherment",
+   "key confirms"
+  ],
+  "provenance": "project",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-27",
+    "note": "Andrew Beling, with AI agents: transcription, key set out from s0930 and its clear copy, s0905 read with it."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1876-10-01",
+    "note": "Clear copy of s0930 by the Ministry of War, exp. 11287 p. 82.",
+    "published": false
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-23",
+    "note": "s0930 only: hunt of 23 Dec 2026 (research/hunt_2026-12-23/mexico/held.json) listed it with its clear copy, p. 174 of the same file and six more telegrams in the same key, matched by eye."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "s0905: expedientes and Portugal (one wrong sign each)",
+    "blocker": "needs-physical-access",
+    "detail": "No clear copy in exp. 10843; the sender's copy at Potosí or a decipherment in another file would settle them."
+   },
+   {
+    "item": "Other telegrams in this key: exp. 11287 p. 174; exp. 11522 pp. 118, 184, 195, 216; exp. 11640 p. 161; exp. 11641 p. 145",
+    "blocker": "workable",
+    "detail": "On Memórica; not yet transcribed. Listed by the hunt of 23 Dec 2026."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "s0930",
+    "label": "Hernández, Potosí, 30 September 1876",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "Ordóñez reported defeated and killed; Plomo reports from Cruces that Cadena was defeated at Santa Clara, which the Jefe Político of Salinas confirms.",
+    "cipher_words": 19,
+    "holes": 0,
+    "clear_markup": "{}",
+    "read_share": 1.0,
+    "note": "10 of 19 cipher words straight from the key; the other 9 have a fault on the form (a written p, t written c r, letters missing), marked, and are given by the clear copy of the time (p. 82). The copy leaves out de and á Cruces; the key gives them."
+   },
+   {
+    "doc": "s0905",
+    "label": "Hernández, Potosí, 5 September 1876",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "Files of senator come by Friday's coach, sent through Portugal.",
+    "cipher_words": 9,
+    "holes": 2,
+    "floor_used": true,
+    "clear_markup": "{}",
+    "read_share": 0.778,
+    "note": "7 of 9 straight from the key established on s0930; holes expedientes and Portugal (one wrong sign each). From the image alone 5 of 9: que and U. rest on a sign the image leaves as b or t, settled by context (project rule of 26 Dec 2026). Floor for short texts used."
+   }
+  ]
+ }
+}

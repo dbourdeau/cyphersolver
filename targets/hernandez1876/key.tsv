@@ -1,0 +1,33 @@
+# Hernández's key of 1876: simple substitution by reciprocal pairs (each letter of a pair stands for the other) and
+# three letters that stand for themselves. ll and ñ are single signs. Every pair occurs in the telegram of 30 September
+# 1876 (s0930, exp. 11287 p. 81), whose clear copy of the time is on p. 82; the evidence column names the words of
+# s0930 that show it. The key was taken from s0930 and its clear copy alone, then applied to the telegram of 5 September
+# (s0905), which has no clear copy. x for o is taken from the reciprocity (o is enciphered x in s0930; no plain x
+# occurs there): four pairs are seen both ways in s0930 (d/e, c/t, g/l, s/ñ).
+# The Hernández cipher is listed, with this telegram and its clear copy, in this repository's hunt of 23 Dec 2026
+# (research/hunt_2026-12-23/mexico/held.json); the letter values below were written out here.
+cipher	plain	evidence (s0930 unless stated)
+h	a	á (twice: before Cruces and before Zacatecas), Zacatecas (3); in derrotado, Cadena, Santa, Clara, lugar, acción the form has p (NOTES.md)
+a	h	reciprocal of a=h; no plain h in the cipher of s0930 or s0905
+e	d	sido, derrotado (2), Ordoñez, de, Cadena
+d	e	derrotado (2), Ordoñez, de, Cruces (2), Cadena, en, Zacatecas
+x	o	sido, derrotado (2), muerto, Ordoñez (2), Plomo (2), tuvo, acción
+o	x	reciprocal of x=o (s0905 expedientes)
+p	p	Plomo
+ll	i	sido, acción
+i	ll	reciprocal of ll=i; no plain ll in the cipher
+j	n	Cadena, en, Santa, acción
+n	j	reciprocal of j=n; no plain j in the cipher
+c	t	Zacatecas, tuvo; written c r in derrotado, muerto, Santa (NOTES.md)
+t	c	Cruces (2 each), Cadena, Clara, acción (2), Zacatecas (2)
+ñ	s	sido, Cruces (2), Zacatecas
+s	ñ	Ordoñez
+f	r	derrotado (4), muerto, Ordoñez, Cruces (2), Clara, lugar
+r	f	reciprocal of f=r; no plain f in the cipher
+q	m	muerto, Plomo
+m	q	reciprocal of q=m (s0905 que)
+b	u	muerto, Cruces (2), tuvo, lugar
+u	b	reciprocal of b=u; no plain b in the cipher
+g	l	Plomo, Clara
+l	g	lugar
+z	z	Ordoñez, Zacatecas
