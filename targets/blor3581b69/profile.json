@@ -1,0 +1,222 @@
+{
+ "schema_version": 1,
+ "target": "blor3581b69",
+ "title": "The scribe Victor's cipher in a White Monastery colophon (British Library Or. 3581 B (69))",
+ "documents": [
+  {
+   "id": "colophon",
+   "shelfmark": "London, British Library, Or. 3581 B (69), verso, col. 2",
+   "date": "A.M. 828, A.D. 1112 (Crum)",
+   "year": 1112,
+   "country": "Egypt",
+   "route": "unknown",
+   "language": "Coptic (Sahidic)",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaf. The scribe has the same words in clear earlier on the leaf."
+   },
+   "length": {
+    "tokens": 30,
+    "distinct": 15,
+    "unit": "symbols",
+    "measured": true,
+    "file": "signs.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "W. E. Crum, Catalogue of the Coptic Manuscripts in the British Museum (1905), p. 233, from the page scan on the Internet Archive",
+    "image_quality": "no images",
+    "notes": "Crum's type, with his queries. The leaf was not seen."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "symbol_kind": "letters",
+  "distinct_symbols": 15,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "summary": "Every letter is written as the next one in the alphabet, omega as alpha; ϩ is written ϭ and ϣ is written ϥ.",
+  "notes": "Not the numeral cipher usual with Coptic scribes."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "Wisse 1979 (Enchoria 9, p. 116, no. 19), reprinted and translated by Delattre 2023, p. 195: the whole text. Before them Crum 1905 (rule, opening words) and Lantschoot 1929 (names). The reading here used Crum and Lantschoot, not Wisse or Delattre.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "transcription",
+   "published key",
+   "published reading"
+  ],
+  "attack": "published key",
+  "human_role": "Daniel Bourdeau asked for unsolved Coptic ciphertexts and named Lantschoot's collection; the work was done by Claude.",
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27",
+  "tools": [
+   "Internet Archive page scan",
+   "Sahidic New Testament text (targets/blor3581b69/key_test.py)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "literature search",
+   "what": "Lantschoot's Recueil searched for the word cryptogramme (public preview): note 21 to no. LXXX leaves the end of Victor's cryptogram open; Crum no. 489 says that the system fails there.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "The two lines taken from the page scan of Crum's catalogue, with his queries.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "key from source",
+   "what": "Crum's rule applied to the last line, ⲁⲝⲃⲕⲍⲧⲡⲕ: ⲱⲛⲁⲓⲉⲥⲟⲓ.",
+   "result": "partial",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "reading",
+   "what": "The formula ⲕⲱ ⲛⲁⲓ ⲉⲃⲟⲗ, \"forgive me\", recognised: it needs ⲅ for Crum's queried ⲧ and ⲙ for his final ⲕ. The gap of 3 or 4 letters before it takes the end of Shinoute and the ⲕ of ⲕⲱ, three letters.",
+   "result": "worked",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "Lantschoot's three loose letters are a dotted ⲕ, an ⲁ and a dotted ⲃ, in the order of ⲕⲱ ⲛⲁⲓ ⲉⲃⲟⲗ, though he marks no gap for the two letters between ⲁ and ⲃ. The scribe writes the same words in clear earlier on the leaf.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "what": "Of all stretches of eight letters in the Sahidic New Testament (625,927 letters), three agree with the last line in six places and none in more; two of the three are ⲱⲛⲁⲓⲉⲃⲟⲗ (once \"forgive me\"). The other shifts agree with a closing formula in three places at most.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "A second reader (a separate model session) read the scan of the print blind. It corrected one letter of the transcription (ⲩ, not ⲧ, in Victor) and named an alternative ending, ⲉⲣⲟⲓ, \"to me\", which makes no known formula.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "literature search",
+   "what": "Delattre 2023 found in open access: he prints the whole decipherment after Wisse 1979. It agrees with the reading made here, the three letters changed against Crum's print included. No write-up.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read with known key",
+  "first_break": false,
+  "method_basis": "The rule printed by Crum in 1905 also gives the last line, which he and Lantschoot left undeciphered.",
+  "contribution": [
+   "none"
+  ],
+  "verification": [
+   "key confirms",
+   "matched control"
+  ],
+  "credits": [
+   {
+    "who": "crum",
+    "role": "key or decipherment used",
+    "date": "1905",
+    "note": "Printed the ciphertext, found the rule and deciphered the opening words."
+   },
+   {
+    "who": "lantschoot",
+    "role": "key or decipherment used",
+    "date": "1929",
+    "note": "Completed Victor's name, deciphered his father's, and gave three single letters after them."
+   },
+   {
+    "who": "wisse",
+    "role": "prior solution",
+    "date": "1979",
+    "note": "Published the whole decipherment."
+   },
+   {
+    "who": "delattre",
+    "role": "prior solution",
+    "date": "2023",
+    "note": "Reprinted and translated it."
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "colophon",
+    "label": "Or. 3581 B (69), the cryptogram",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.txt",
+    "translation": "translation.txt",
+    "language": "cop",
+    "state": "read",
+    "cipher_words": 8,
+    "holes": 2,
+    "read_share": 1.0,
+    "summary": "The scribe signs, I, the poor Victor, son of Shinoute, and asks: forgive me. Published by Wisse in 1979.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.6, the session that made the reading; not a person",
+     "date": "2026-12-27",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "A complete formula, which the scribe also writes in clear."
+    }
+   }
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "8 of 8 words; three lost letters (ⲣ, ⲧⲉ) supplied. The letters changed against Crum's print stand in Wisse's text.",
+  "gaps": [
+   {
+    "item": "The lost letters (ⲣ, ⲧⲉ)",
+    "blocker": "needs-physical-access",
+    "detail": "The leaf is damaged; the letters are supplied from the sense, here and by Wisse."
+   }
+  ],
+  "notes": "An independent re-solution of a text already read in print."
+ }
+}
