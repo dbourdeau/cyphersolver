@@ -42,8 +42,22 @@ Brice Dudout answered a blind shape sheet on 16 Dec 2026 (issue #2532): 23 doubt
 - 0348 #5, #6, #14, #15: the sheet confirms the letters as transcribed, but the codes give 割 田 汀 淅 where the reading and translation need 日 (or 內) and 江浙: a confirmed letter confirms a slip in the source, not the reading. They stay holes (0348 21 of 25), against the contributor's 25 of 25.
 - **94 of 100 codes sure (0.94)**, from 91; 0382 39 of 40. The class stays read in part (0348).
 
+## Letter sheet read by a second person (27 Dec 2026)
+
+**Sheet 231 v3** (18 questions, 8 of them controls; valid at 7 controls right). Reader: a different person, who had not seen
+the reading. Controls 8 of 8.
+
+The example letters and the frames of the sheets were chosen by an AI agent that knew the expected letters. Rules, keys and
+answers are in `sheets-2026-12-27/`; the order "rule first, answers after" rests on our own record.
+
+- 0382 #6: the answer is a, so `bida` (7133 隔), as Brice Dudout answered on 16 December. The rule says that the code stays doubtful
+  and the transcription is corrected: `bidu` (issue #2186) goes back to `bida`. The reading keeps 電 by the sense (電匯, wired), now as
+  an emendation.
+
+**Count unchanged: 94 of 100 codes sure.** The class stays read in part. No `sign_check` record: one letter only, reader not named.
+
 ## Remaining gaps
-- Issue #2186: four proposed upgrades held as douteux until a second reader has checked the scans - blocker: workable
+- 0382 #6: two persons read `bida` (隔) where the sense wants `bidu` (電); a slip in the source, by the look of it - blocker: illegible
 
 - Codes marked doubtful (status "douteux") or unread ([?]) in `decryption.txt` / `reading.md`.
 

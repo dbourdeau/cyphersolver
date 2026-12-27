@@ -1,6 +1,6 @@
 # Hieronymus Łaski to Landgrave Philip of Hesse, Königsberg, 23 May 1532: three pages in cipher
 
-Status: read in part by the image alone (264 of 298 cipher words, 0.886); 284 of 298 (0.953) when a doubtful sign is settled by the sentence. **It could be read long before us:** Łaski's own clear letter with the same text lies next to it, the Hessian chancery translated it into German at the time, and the archive deciphered it in 1878.
+Status: read in part by the image alone (266 of 298 cipher words, 0.893); 286 of 298 (0.960) when a doubtful sign is settled by the sentence. **It could be read long before us:** Łaski's own clear letter with the same text lies next to it, the Hessian chancery translated it into German at the time, and the archive deciphered it in 1878.
 
 **Two findings are new.** The key is one that is already in this repository: the key of 11 February 1532 between the Bavarian chancellor Leonhard von Eck and Landgrave Philip ([`../eck1532`](../eck1532)). And the file is online; catalogue 562 says "Not digitised".
 
@@ -24,11 +24,11 @@ Status: read in part by the image alone (264 of 298 cipher words, 0.886); 284 of
 | of these, the value agrees with the sheet | 31 (once *sch* on the sheet for our *sc*) |
 | wrong before, corrected | `L` is z, not s; `OO` is n, not i |
 | open before, settled by the sheet | `13` Ferdinand, `H` France, `T~` Hungary, `8` t, `Γ` rr, `+` r, `‡` nn |
-| does not fit | `6b`, see below |
+| settled by looking at the sheet itself (26 Dec 2026) | `6b` is i, see below |
 
-`key.tsv` gives the entry of `eck1532` for every sign and says how well it fits. **We compared descriptions, and the page of Eck's letter shown on this site. We have not seen the sheet itself.** For `Om` (e), `W8` (ch) and `ZD` (s) the value agrees, but the shape is not certain to be the one on the sheet.
+`key.tsv` gives the entry of `eck1532` for every sign and says how well it fits. We first compared descriptions. Andrew Beling then saved the four images of the sheet (0006, 0008, 0009, 0010), and we looked at them. Images 0006, 0008 and 0009 are three copies of the same table. The second d is a small square n without a tail, as `n'` here. The second s is a leaning stroke that ends in a small triangle, as `ZD` here (images 0006 and 0008; the third copy leaves it out). `ZD` and `n'` are thereby certain. For `Om` (e) and `W8` (ch) the value agrees, but the shape is not certain to be the one on the sheet.
 
-**One sign goes against it.** `6b` looks like the *b* of the sheet, but the two words where it stands need *i*: *pecuniis* and *maii*. The *i* of the sheet has a cross over the 6. Both words are counted as not given by the key.
+**`6b` is the fourth sign for *i*, not the *b*.** The maintainers asked us to look (PR #4280). The sheet has two signs that are almost alike. Under *b* stands a small 6 with one rising stroke. Under *i*, below a small cross, stands a small 6 whose stroke turns back in a thin closed loop, like a written b. `eck1532/key.tsv` had taken the cross and this sign together as one, "cross over a 6". In Łaski's letter both places (*pecuniis*, *maii*) have the thin loop. An AI agent that knew neither the key nor the question copied the three tables and described the same difference; the comparison with the two places in the letter was made by the agent that knew the words. The two words had been counted as not given by the key; the count was 264.
 
 So in May 1532 Łaski wrote to Philip with the key that Philip shared with the Bavarian chancellor. How he came to have it, the letter does not say.
 
@@ -45,15 +45,14 @@ Letters have one to three signs in this letter. Double letters (ll, ss, rr, nn) 
 
 | of 298 cipher words | | |
 |---|---|---|
-| every sign is plain on the image, and the key gives the word | **264** | **0.886** |
+| every sign is plain on the image, and the key gives the word | **266** | **0.893** |
 | one sign (once two) is doubtful, and only one of the possible shapes makes sense | 20 | |
-| together | **284** | **0.953** |
+| together | **286** | **0.960** |
 | the signs are plain, but the writer misspelled the word | 12 | |
-| the sign is plain, but the key does not give the word (*pecuniis*, *maii*) | 2 | |
 
-- In 232 of the 264 words the two blind copies agreed from the start. In the other 32 a third look at the untouched image settled the sign.
+- In 232 of the 266 words the two blind copies agreed from the start. In the other 34 a third look at the untouched image settled the sign.
 - The 20 doubtful words are marked `[?word]` in `reading.md`. **The writing is unclear there.** `doubts.tsv` lists every shape and what it would give: for example *nam* ("for") or *tam*, *Budam* or *bunam* or *butam*.
-- With the letter values shuffled 1000 times, no key gives more than 27 words (`count.py`).
+- With the letter values shuffled 1000 times, no key gives more than 26 words (`count.py`).
 - Four figures in clear (12000, 24, 23, 32), a spiral flourish for "etc." that stands twice (f40r.L01, f40v.L12; the clear letter has ".etc." at the second place), five groups struck out by the writer and a bold stroke are not counted.
 
 **Misspelled words** (the reading mends them in brackets): *constiturum* for constitutum, *Scesia* for Slesia, *ommia* for omnia, *ascie* for ascire, *nihelominus* for nihilominus, *quecunqe* for quecunque, *Transilua* for Transiluania, *Andrinoaoli* for Andrinopoli, *nim* for nam, *aosset* for posset, *nostis* for nostris, *scribim* for scribam. He also left out *inter* after "de concordia".
@@ -91,7 +90,11 @@ All in the same file:
 
 ## Source
 
-Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv des Landgrafen Philipp) Nr. 2985, ff. 40r, 40v and 41r; images 0036 right, 0037 left and 0037 right of the archive's public viewer (digitalisate-he.arcinsys.de/hstam/3/2985/). No image is reproduced here. The images are black and white, from a film. A statement of the licence for this file was not looked up.
+Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv des Landgrafen Philipp) Nr. 2985, ff. 40r, 40v and 41r; images 0036 right, 0037 left and 0037 right of the archive's public viewer (digitalisate-he.arcinsys.de/hstam/3/2985/). No image is reproduced here.
+
+**How the images were obtained.** The archive's image server asks automated programs not to fetch from it. Andrew Beling saved every page himself, in his own browser. For most pages a small script of ours had opened the browser tabs for him, several seconds apart. No program downloaded an image.
+
+The images are black and white, from a film. A statement of the licence for this file was not looked up.
 
 ## Who read it before
 
@@ -109,7 +112,6 @@ Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv des Landgrafen Phil
 
 ## Remaining gaps
 
-- the sign `6b` in *pecuniis* and *maii* (f40r.L13, f41r.L15) - blocker: needs-physical-access; the sheet as published has it as b. Whether the sheet also allows it for i can be seen only on the sheet itself, in Nr. 1450. The words are certain from the clear letter
 - 20 words with a doubtful sign - blocker: needs-physical-access; the film shows blots and broken strokes, and only the leaf or a colour photograph can show more. The words themselves are certain from the clear letter
 - 12 words misspelled by the writer - blocker: open-codes; the signs are plain on the image, and the clear letter shows what was meant. Nothing is left to settle
 
@@ -124,11 +126,10 @@ Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv des Landgrafen Phil
 
 ## Transcription doubts
 
-All 22 are in `doubts.tsv`. Those that matter most:
+All 20 are in `doubts.tsv`. Those that matter most:
 
-- `+` (f40r.L18, *declararem*) - read: + (r); checked: image, decode, transcription; or a plain cross (i), or a cross over a loop (e). The middle is a blot; the r on the sheet is said to have a small loop there
+- `+` (f40r.L18, *declararem*) - read: + (r); checked: image, decode, transcription; or a plain cross (i), or a cross over a loop (e). The middle is a blot; the r on the sheet has a small loop there, the i has none
 - `n'` (f40r.L16, *dominum*) - read: n' (d); checked: image, decode, transcription; or a small square (h)
-- `6b` (f40r.L13 *pecuniis*, f41r.L15 *maii*) - read: 6b (b); checked: image, decode, transcription; the word needs i, no cross is seen
 - *dominacionem* (f40r.L20) - read: Z 4 (m i); checked: image, decode, transcription; the ink of the two signs has gone but for traces; without them *donacionem*
 - `8` (f40r.L21, *tractantur*) - read: 8 (t); checked: image, decode, transcription; or B (r)
 - `OO` (f40v.L10, *nam*) - read: OO (n); checked: image, decode, transcription; broken; or g (*tam*)

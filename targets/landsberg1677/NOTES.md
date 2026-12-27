@@ -199,3 +199,24 @@ The images were used at the resolution offered; none is in this folder.
 - `decryption_landsberg1677.txt`: unedited output of `scripts/decrypt.py`.
 - `reading_landsberg1677.md`, `translation_landsberg1677.md`: every sentence that holds cipher, in German and English.
 - `scripts/decrypt.py`, `scripts/count_words.py`: rerun from this folder with `python scripts/decrypt.py` and `python scripts/count_words.py`.
+
+## Earlier reading of two letters: Cabinet Noir (found 26 Dec 2026)
+
+Descifrado's Cabinet Noir (https://github.com/el-descifrador/cabinet-noir, folder `landsberg-1677`, results nos. 78 and 79;
+CC BY 4.0) read the letters of 19 January (images 050-053) and 23 February 1677 (images 110-113) first, with the same key
+sheet on image 133. They came out in version 1.1.0, dated 29 September 2026 by the project and public on 30 September 2026 (its commit and
+Zenodo record 10.5281/zenodo.23069237 were made that day). The reading here was made on 2 December 2026 and is independent: the folder's working files do not cite
+Cabinet Noir, and we first opened it on 26 December 2026. The letter of 5 January 1677, the letter of the 7th (no month)
+and the postscript of 5 March (images 021-023, 027, 125) are not in Cabinet Noir.
+
+How the two compare (checked on 26 Dec 2026 against their `cle/cle_v133.tsv` and the two `dechiffrement.txt` files):
+- **Key.** The 24 alphabet numbers agree. Of 127 code numbers in both tables, 97 have the same word and most of the rest
+  differ in spelling only. Real differences: 111 (theirs "Fürsten", doubtful; here Heister, see the section of
+  5 December 2026), 112 (theirs "Caprara", noting "Caplirs" as likelier; here Caplirs), 115 (theirs Baden; here [?Düren], a
+  hole), and 35, 66, 70, 88-90, 92, 104 and 125, which the passages do not use.
+- **Reading.** The same text in substance in both letters (Kaiser, the Fürstenberg revenues in arrest, the coadjutorship of
+  Cologne, "ob ... lebbet oder todt", Münster; the commissary, de Grana, the Vice-Chancellor, Montecuccoli, "ist zu
+  bedauren"). Their verifier gives 85.7% of groups and 81.2% of words for 19 January and 83.2% and 62.5% for 23 February.
+
+Profile: credited as `prior solution` (descifrado) for these two letters (`covers`); `conditions.prior_solution` now says
+`partial`, found after the reading.

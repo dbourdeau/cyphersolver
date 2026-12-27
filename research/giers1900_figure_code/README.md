@@ -48,6 +48,16 @@ No telegram was found for no. 5. The volume begins on 28 May, the day after its 
 
 The exact text of one more telegram in this code that is in the volume. *Krasny Arkhiv* mentions a telegram of Giers of 23 May (5 June) without printing it; the Russian foreign ministry archive was not consulted.
 
+## Notes by Andrew Sabo, 26 December 2026
+
+Posted on PR #4266, CC BY 4.0. Work on the same two telegrams and [image 663](https://www.ww1ciphers.com/message/paaa-rz201-18497-img663), done separately. The match of the texts is George Lasry's. Nothing here is a reading, and nothing was run again by us. The post calls the telegram of 9 June image 706; the table above has it under image 705.
+
+- **Stops.** Three units fall at the end of sentences in the printed text: 390 at four places, 881 at two and 384 at one.
+- **Not alphabetical.** For 268 groups paired with a Russian value, the number of the group and the alphabetical order of the value have a rank correlation of 0.05 (p 0.44). So it does not look like a one-part code, and neighbours do not help.
+- **A lead.** 916 or 842, followed by 278 or 655, stands three times at "въ Пекинѣ". That could be *Пеки* + *нѣ*. The places were chosen after looking.
+- **Weak proposals, not a key.** From a segmentation model: 324 = и, 232 = и, 271 = что, 903 = но. By hand: 278 and 655 = нѣ, 577 = ное, 061 = желѣзно. The warning above on single alignments holds for these too.
+- **Why it stopped.** The right printed text fits worse (z about 3 to 6 against shuffles) than a planted code with homophones of the same shape (8 to 12). The code is probably larger, with phrases, nulls or variant spellings. The clear copies in the Russian foreign ministry archive (AVPRI, Китайский стол, 1900) or the code book would open it.
+
 ## The Russo-Chinese Bank's commercial code
 
 George Lasry's [page](https://www.ww1ciphers.com/code/russo-chinese-bank-1900) says the code book is not identified, and is neither ABC nor Western Union. We looked for 15 of its code words in uncorrected Internet Archive text of other books. None reaches our threshold of 8:

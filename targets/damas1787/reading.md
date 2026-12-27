@@ -10,7 +10,7 @@ Si la [guerre] avec l’[Angleterre] avoit lieu, il seroit intéressant de s’e
 
 J’ai attendu les ordres que vous m’avez annoncés par votre lettre ‹clear: du 4 août 1786› pour l’approvisionnement des bois de construction nécessaires, tant pour les {affûts} à remplacer que pour ceux qui manquent ; et non seulement je n’ai pas reçu [d’]ordres sur cette partie intéressante, mais vous avez réduit depuis les fonds de l’artillerie au simple entretien de paix.
 
-Si la guerre survient, il est nécessaire que vous envoyiez un équipage d’artillerie de siège et un de campagne ; je n’ai ici que des pièces du calibre de quatre. Du dernier objet il faut en ‹464› un approvisionnement de ‹686› et de boulets à l’‹190› de la marine.
+Si la guerre survient, il est nécessaire que vous envoyiez un équipage d’artillerie de siège et un de campagne ; je n’ai ici que des pièces du calibre de quatre. Du dernier objet il faut en outre un approvisionnement de ‹686› et de boulets à l’usage de la marine.
 
 Les isles de Sainte-Lucie et Tabago sont sans fortification ; en {attendant} qu’il y ait [lieu] à craindre qu’elles soient attaquées, elles se tiendront sur la défensive, à prévenir un coup de main ; [et] je leur en fournirai les moyens en munitions [et] artillerie.
 
@@ -18,7 +18,7 @@ La Guadeloupe a des moyens d’une longue résistance ; sa garnison [et] celle d
 
 ## State of the reading
 
-First published decipherment, to our knowledge. Count of 22 Dec 2026 under the rule of 19 Nov 2026 (README Conventions: only sure words count as read): cipher part (463 numbers; 298 cipher words, the four words *du 4 août 1786*, in clear inside the cipher, being left out by the rule of 16 Nov 2026), 283 sure (94.97%), 3 probable {x}, 8 restored from the sense [x], 4 unresolved ‹…› (‹269›, ‹464›, ‹686›, ‹190›): one word short of the 95% bar (284), read in part. Tabago (831, twice) is now attested by two cipher/clear pairs of the time; before: 281 of 298 (94.3%; given then as 285 of 302, with the four clear words). The three numbers 208 = j'ai, 762 = tant and 493 = chacun now come from cipher/clear pairs of the time (key.tsv), so J’ai (2 words), tant and chacune are sure; before: 281 sure, 5 probable, 12 restored.
+First published decipherment, to our knowledge. Count of 27 Dec 2026 under the rule of 19 Nov 2026 (README Conventions: only sure words count as read): cipher part (463 numbers; 298 cipher words, the four words *du 4 août 1786*, in clear inside the cipher, being left out by the rule of 16 Nov 2026), 285 sure (95.6%), 3 probable {x}, 8 restored from the sense [x], 2 unresolved ‹…› (‹269›, ‹686›). The bar is 284. Before (22 Dec 2026): 283 sure (94.97%); 464 = outre and 190 = usage now come from two letters of Bouillé with their clear text of the time (key.tsv). Tabago (831, twice) is now attested by two cipher/clear pairs of the time; before: 281 of 298 (94.3%; given then as 285 of 302, with the four clear words). The three numbers 208 = j'ai, 762 = tant and 493 = chacun now come from cipher/clear pairs of the time (key.tsv), so J’ai (2 words), tant and chacune are sure; before: 281 sure, 5 probable, 12 restored.
 
 ## Justifications
 
@@ -26,4 +26,4 @@ First published decipherment, to our knowledge. Count of 22 Dec 2026 under the r
 
 - Words restored [x], with justification. [guerre]: 300 (“si la 300 avec l’741 avoit lieu”); 710 = guerre is glossed, 300 would be a homophone; the same phrase recurs below with 710 (“si la guerre survient”). [Angleterre]: 741, the only possible country in 1787 against the “isles angloises”. [d’]: 808 (“je n’ai pas reçu 808 ordres”). [lieu]: 644 (“qu’il y ait 644 à craindre”). [et] (×4): 244, always between two coordinated terms (“munitions 244 artillerie”, “sa garnison 244 celle de la Martinique”, “deux cent trente 244 celle de…”). (Tabago, 831, twice, was restored here until 22 Dec 2026.)
 
-- Unresolved. ‹269›s (“vous verrez par les 269.s que l’on prend dans cette isle”: “measures”, “dispositions”?); ‹464› (“il faut en 464 un approvisionnement”; 464 = “ar” in a 1779 gloss, which gives no sense here); ‹686› (“un approvisionnement de 686 et de boulets”: powder?); ‹190› (“à l’190 de la marine”: arsenal?).
+- Unresolved. ‹269›s (“vous verrez par les 269.s que l’on prend dans cette isle”: “measures”, “dispositions”?); ‹686› (“un approvisionnement de 686 et de boulets”: powder?). (464 = outre and 190 = usage were unresolved until 27 Dec 2026.)

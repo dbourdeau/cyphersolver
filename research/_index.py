@@ -70,6 +70,8 @@ OVERRIDE = {
     'sweep_2026-11_internet_culturale': IT, 'sweep_2026-11-11_alvin_waller': SC, 'sweep_2026-11_ape': CROSS,
     'sweep_2026-11_canada_chrome': US, 'sweep_2026-11_canada_provincial': US, 'canada_latam': LATAM,
     'sweep_2026-11_us_blocked': US, 'chi_polish': US, 'sweep_2026-11_digital_ms_libraries': CROSS, 'sweep_2026-11_austria_german_states': DE,
+    'sweep_2026-12-26_bischoff_unread': CROSS, 'sweep_2026-12-26_munich_early': DE,
+    'sweep_2026-12-26_stgallen_bern_karlsruhe': DE, 'sweep_2026-12-26_spanish_charters_early': ES, 'sweep_2026-12-26_vatican_munich_inner': CROSS,
 }
 
 # First match wins; tested against the folder name without its "sweep_<date>_" prefix.

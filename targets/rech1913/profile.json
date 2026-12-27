@@ -89,7 +89,7 @@
   },
   {
    "id": "card08",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Burg Lichtenberg (Thallichtenberg), Pfälzer Musikantenland-Museum, inv. 1984-1195, image 08",
    "date": "19 Sep 1915",
    "year": 1915,
@@ -256,6 +256,12 @@
    "kind": "verification",
    "what": "Original key found by Tarruck Wheeler in Hermann Rech's hand in diaries 1984-1049 (image 145) and 1984-1048 (image 21); it agrees with the recovered key except P and Z, which Luise writes as ordinary letters, and the look-alike loops K and W.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "Tarruck Wheeler's separate reading (issue #3274) used as a third reading, by one rule in both directions (third_reading_rule.md), with the museum's photographs: 9 holes become sure, 3 sure words become holes, mitnander is one word. 405 of 423.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -270,10 +276,10 @@
    "key recovered",
    "sender or date identified"
   ],
-  "fraction_read": 0.941,
+  "fraction_read": 0.957,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "399 of 424 cipher words sure after a blind second reading; probable, destroyed and unread words are holes (the number of words destroyed on card 06 is an estimate, 5)",
+  "fraction_read_source": "405 of 423 cipher words sure after a blind second reading (399 of 424, 22 Dec 2026) and a third, separate one (27 Dec 2026); probable, destroyed and unread words are holes (the number of words destroyed on card 06 is an estimate, 5)",
   "verification": [
    "matched control",
    "historical consistency"
@@ -307,9 +313,9 @@
     "blocker": "illegible"
    },
    {
-    "item": "probable words of card 08",
-    "blocker": "workable",
-    "detail": "two readers of the same model differ or see only a slip"
+    "item": "card 08, Hermann in the first line",
+    "blocker": "illegible",
+    "detail": "the ink is gone at the a"
    },
    {
     "item": "clear notes in the margins",
@@ -365,9 +371,9 @@
     "language": "de",
     "state": "read in part",
     "summary": "Thanks for a card, travel plans, the promised pictures; she longs to see him.",
-    "read_share": 0.969,
-    "cipher_words": 96,
-    "holes": 3,
+    "read_share": 0.979,
+    "cipher_words": 95,
+    "holes": 2,
     "note": "strict count: probable, destroyed and unread words are holes"
    },
    {
@@ -379,11 +385,11 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "summary": "A card in place of a letter; she would like a photograph of the two of them.",
-    "read_share": 0.948,
+    "read_share": 0.983,
     "cipher_words": 58,
-    "holes": 3,
+    "holes": 1,
     "note": "strict count: probable, destroyed and unread words are holes"
    },
    {
@@ -396,10 +402,10 @@
     "translation": "translation.md",
     "language": "de",
     "state": "read in part",
-    "summary": "No letter from him this morning; a visit from Miss Litz (name probable).",
-    "read_share": 0.771,
+    "summary": "No letter from him this morning; a visit from Miss Litz.",
+    "read_share": 0.843,
     "cipher_words": 70,
-    "holes": 16,
+    "holes": 11,
     "note": "strict count: probable, destroyed and unread words are holes"
    },
    {
@@ -413,9 +419,9 @@
     "language": "de",
     "state": "read",
     "summary": "She asks for the promised letter by Monday.",
-    "read_share": 1.0,
+    "read_share": 0.975,
     "cipher_words": 40,
-    "holes": 0,
+    "holes": 1,
     "note": "strict count: probable, destroyed and unread words are holes"
    }
   ],

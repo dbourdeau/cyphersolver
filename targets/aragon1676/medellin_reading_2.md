@@ -1,0 +1,16 @@
+# Two more papers of about 1675 (BNE Mss/2043, ff. 72r-73v and f. 660r): Spanish
+
+Reading by Carlos Ortega (coforfe) with Claude Code, issue #4392, CC BY 4.0 (https://github.com/coforfe/cartas-aragon-1675).
+Every word in { } is a hole in the count: the key does not give all its letters. Letters in [ ] are supplied by the contributor, for ff. 72-73 from the clear copy (`medellin_clear_copy_f75r.txt`). The brackets { } are the review's, set by comparing the reading with the key output word by word. Spelling is modern in part (*habiéndome* for *hauiendome*).
+
+## Paper 5. The Count of Medellín to the cardinal (ff. 72r-73v)
+
+277 of 330 words from the key alone (83.9%).
+
+Señor. {[J]ustamente} se lastima V. Em. del {[estado]} de las cosas, y gracias a Dios V. Em. se {halla} resguardado su partido en el {tribunal} verdadero, como se sirve decirme. Yo {no} he sabido ni visto la carta que el señor don Juan escribió a Zaragoza, ni la {co[p]ia} que corre en el mundo, y he oído a muchos la {han} leído; y preguntando a don Diego de Velasco, dice no ha sabido tal {co[s]a} ni que {se[a]} de Su Alteza. Y porque V. Em. {vea} lo abstraído que me hallo {de} semejantes cosas, le {en[vío} {l]as} copias de los {pape[les]} que {[tu]ve} del duque de {Medina[celi]} y {el} que le {respondí}, y {con} el minuta a don {Diego}, {volviéndole} una que me había dado {[de]} don Juan para el Rey, {sin} sobrescrito ni nema, y {con} una {[o]} solo por {cortesía}, siendo capaz de {seis}; y {[no]} {habiéndome} podido {escusar}, por {decirme} de {palabra} Su Alteza me lo {encargaba} a mí, y teniendo el {impedimento} en el {consejo}, de donde había al {salir} pasar a la función, {volviéndole} la carta y la genérica le escribí el papel que me quedé con copia. Y Ramos me dijo lo que yo avisé a V. Em. Bendito sea Dios por todo, y yo estoy con lindo {des[a]hogo}, viendo las misericordias que Dios me ha hecho de lo que me ha librado con mi retiro de palacio, que con el Consejo de Estado del duque de Medinaceli les dé Dios luz y acierto. La carta que querían llevase yo era despidiéndose de Italia, y que iba a la {Car[tu]ja} de Zaragoza a encomendar a Dios al Rey, y que {por} obedecer a Dios {desobedecía} a las apariencias de órdenes del Rey. Don Juan ni Velasco no {consultan} conmigo sus resoluciones; antes, al {confesor} del Rey le dije una vez no se {entregase}. Todo Dios me ha {hecho} {[gran} bien, {quiera} se {lo} sepa {re]conocer} {en} {los} grillos con que me {ha} apartado de ser {obligado} con juramento…
+
+## Paper 6. The "Duke of Sogor[be]" to the cardinal (f. 660r)
+
+About 82 of 101 words from the key alone (81%); [?] and … stand for about 8 words that are not read (lines 6 and 8-11).
+
+{[De]l} señor duque de {Sogor[be]} al cardenal mi señor. No [?] puedo responder a V. Em. en {[lo]} que toca a la jornada de Aragón; es que luego que oí hablar en {ella} [?] a V. Em. en la {forma} que me permitía el silencio de entonces, a {nadie} [?] … que V. Em. sería uno de nos que fuesen … Y no está {publicada}, aunque hay orden de ir previniendo {[lo]} que toca a {criados}. Persuádome que hasta que V. Em. esté acá no se publicará, para lo cual se insta en que venga V. Em. siquiera por tres o {cuatro} {días}.

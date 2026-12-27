@@ -2,4 +2,4 @@
 
 Probable words in [?brackets]; [...] = open.
 
-[...] says by [?express] that a party of [?rebels] [?threatens] [...]; today the [?picket] of [...] [?rurales] left [?here] to [?help].
+[...] says by express that a party of [?rebels] [?threatens] [...]; today the [?picket] of [...] *rurales* left here to help.

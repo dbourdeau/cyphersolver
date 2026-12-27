@@ -64,7 +64,7 @@ On 25 Dec 2026 William L. L. Williams V looked at four signs on the images (not 
 
 - [x] siblings: every leaf of the volume screened (0000-0147); the leaves either side of each coded passage read in full; code only on leaves 0015, 0023, 0028.
 - [x] clear-pages: the plain log and narrative checked for the same events (Maio, Lahaina) in clear; the plain text gives the setting, not the coded words or the numbers.
-- [x] known-keys: the Moctezuma (1844) and Marcus (1844) keepers' digit codes tried; neither fits as it stands, but this code is the same kind (vowels first, then common consonants).
+- [x] known-keys: the Moctezuma (1844) code does not fit (6, 7 and 9 differ, and it has no 0). The code of the Marcus (1844) has the same ten values as this one; its key also has 10 for a capital R.
 - [n/a] print: no edition or transcription of this journal found; the library record gives only "contains entries in code".
 - [x] key-rebuild: all ten digit values fixed and used consistently across 102 words; E O read as 24 with the key turned round (letters for digits); E Po not settled (P is not a key letter).
 - [x] retry: every doubtful word reread at full resolution after the key was fixed; replay reproduces with every difference marked.

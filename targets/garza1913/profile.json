@@ -1,0 +1,188 @@
+{
+ "schema_version": 1,
+ "target": "garza1913",
+ "title": "P. A. de la Garza to Venustiano Carranza, Rancho La Purísima, 21 April 1913 (catalogue 10743)",
+ "documents": [
+  {
+   "id": "letter",
+   "read": "read",
+   "shelfmark": "Mexico City, Centro de Estudios de Historia de México Carso, Fondo XXI, XXI.1.112.1",
+   "date": "21 April 1913",
+   "year": 1913,
+   "country": "Mexico",
+   "route": "Rancho La Purísima to Piedras Negras",
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 18,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.cehm.org.mx/Buscador/FichaBasica/5689?Tipo=A",
+    "image_quality": "good",
+    "notes": "Copied by the contributor's agent (issue #4390); all 18 numbers compared with the images in the review: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "One number of two figures for one letter; a has two numbers. Only three short passages are in numbers.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 12,
+  "digit_groups": {
+   "separation": "dots"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26",
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "Catalogue check of 13 December 2026.",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "crib",
+  "human_role": "Vincent Johansson directed the work (Google Gemini). No person has checked the reading.",
+  "models": [
+   "Gemini (Google)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "18 numbers in three passages copied by the contributor's agent.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "crib",
+   "what": "The clear words round the passages ask for a verb and two river names; the repeated numbers allow pasé, Bravo, de Sabinas.",
+   "result": "worked",
+   "technique": [
+    "crib testing"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "what": "Contributor: of 19,266 combinations of verbs and rivers only this one agrees with all six repeats.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Review: all numbers compared with the images; the same output.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "partial",
+  "key_file": "key.tsv",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The words were found from the clear words beside them and from the repeated numbers; no key or decipherment was known.",
+  "key_evidence": "Six repeats across three passages agree; seven of the twelve values are used once.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-26",
+   "verdict": "not applicable",
+   "notes": "18 letters are too few for a letter statistics test; the repeats are the evidence."
+  },
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md: four of four words in numbers.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 10743."
+   },
+   {
+    "who": "johansson",
+    "role": "solution",
+    "note": "Transcription, key and reading, with Google Gemini; MIT licence.",
+    "date": "2026-12-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4390"
+   }
+  ],
+  "texts": [
+   {
+    "doc": [
+     "letter"
+    ],
+    "label": "P. A. de la Garza to Venustiano Carranza, 21 April 1913",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "cipher_words": 4,
+    "holes": 0,
+    "read_share": 1.0,
+    "floor_used": false,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4390 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "The words fit the clear sentences and the repeated numbers, but 18 numbers are very few and seven key values rest on one place."
+    },
+    "summary": "The writer crossed the Rio Bravo with nine men and marches along the Sabinas river."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "seven key values used once",
+    "blocker": "too-short",
+    "detail": "a second letter with the same numbers would prove them"
+   }
+  ],
+  "notes": "No image in the repository. No person has checked the reading."
+ }
+}

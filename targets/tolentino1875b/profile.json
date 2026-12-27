@@ -1,0 +1,219 @@
+{
+ "schema_version": 1,
+ "target": "tolentino1875b",
+ "title": "General Francisco Tolentino, Tepic, to the Minister of War, telegram of 21 September 1875",
+ "documents": [
+  {
+   "id": "21 September 1875",
+   "read": "read in part",
+   "shelfmark": "AHSEDENA, exp. XI/481.4/10844, PDF p. 30",
+   "date": "1875-09-21",
+   "year": 1875,
+   "country": "Mexico",
+   "route": "General Francisco Tolentino, Tepic -> Minister of War, Mexico City",
+   "places": {
+    "from": "Tepic",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the page or beside it."
+   },
+   "length": {
+    "tokens": 63,
+    "distinct": 15,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10844.pdf",
+    "image_quality": "good",
+    "notes": "Copied by an AI agent, then by another that had not seen the first copy; every difference looked at again on an enlargement. ll is counted as one letter. In reglcsa the 4th letter is an l written over another letter."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One letter for one letter; ll is a letter of its own.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 15,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "This repository (main e18c193ba73) and its issues on 26 Dec 2026: nothing on these telegrams. Newspapers of 1875-1876 in the Hemeroteca Nacional Digital de México: nothing on this telegram. Web searches: nothing. DECODE was not searched."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and the rules. AI agents (models in conditions.models) found the telegrams, copied them, found and tested the keys and wrote the folders; other AI agents reviewed them and checked the images. No person has checked the images or the reading.",
+  "tools": [
+   "targets/tolentino1875b/decode.py",
+   "targets/tolentino1875b/control.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (Anthropic), 26 Dec 2026: first copy of the three telegrams from the images, key search, tests, reading, translation and folder",
+   "Claude Opus 5.6 (Anthropic), 26 Dec 2026: blind second copy from the images, made before it saw the first copy, the keys or the readings",
+   "Claude Opus 5.5 (Anthropic), 26 Dec 2026: a cold review of the folders, and the fixes that followed it (re-examination of doubtful letters on enlargements, controls rerun)",
+   "Claude Opus 5.5 (Anthropic), 26 Dec 2026: a cold check of the doubtful places on its own enlargements, with its readings written down before it saw the package; the text fixes that followed"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Copied by an AI agent, then by another that had not seen the first copy; every difference looked at again on an enlargement.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "contextual inference"
+   ],
+   "what": "Search over all substitutions on Spanish letter groups, then the sense of each word. On the letters as written the search gives 9 of the 15 values (47 of 63 signs) and scores slightly better than the true key (-1.07 against -1.08); the sense of the words and the repeat of 6 September give the other six (c, t, m, n, i, ll).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "60 shuffled copies, the same free search with word ends and the same effort (30 starts each): best -1.21 (mean -1.35, sd 0.07) against -1.07 on the real letters (control.py). With 8 starts the search no longer found the key on the corrected transcription; the true key scores -1.08. The real text beats the best shuffled copy by only about 1.9 sd (3.9 sd above the mean): weak evidence on its own; the key rests mainly on the repeat of 6 September.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Eight words against the telegram of 6 September, in another key, unmended: one key fits 32 of 40 letters, 20 at most when shuffled (control.py). Not independent of the first key, which is tested against this text.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "literature search",
+   "what": "Newspapers of 1875-1876 searched for the colonel and the 23rd battalion: nothing on his request.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 63 tokens, 15 types, es-modern order 4: reading -2.637 per letter; Verdict: too short.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Known keys: this key applied to the letter groups of Tolentino's telegram of 3 June 1879 (catalogue 11503) gives ?a?ere pv?viro rerl?: not this key (control.py).",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-26",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 63,
+   "types": 15,
+   "tokens_per_type": 4.2,
+   "score": -2.637,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "claimed per-occurrence score -2.637; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "first_break": true,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "A solver on the ciphertext alone gives 9 of the 15 values (47 of 63 signs); the sense of the words and the repeat of 6 September in the other key give the rest, so the key rests mainly on that repeat.",
+  "key_file": "key.tsv",
+  "key_evidence": "The free search on the letters as written gets only 9 of the 15 values (47 of 63 signs) and scores slightly better than the true key (-1.07 against -1.08); it beats the best of 60 shuffled copies (-1.21) by only about 1.9 sd, so on its own it is weak evidence. The other six values (c, t, m, n, i, ll) come from the sense of the words and are confirmed by the repeat: the key rests mainly on it. The words of 6 September, as the first key gives them, fit one single key (32 of 40; control.py). The two keys support each other; the first key also rests on evidence of its own (the clear words of this telegram, the print, docs/_validate.py). This text is too short for docs/_validate.py. Two of the 15 values rest on mended words only and are marked in key.tsv.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.6923,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 9 of 13 cipher words with every letter from the key; a mended word is a hole. No word read holds a letter of doubtful shape, so the count from the image alone is also 9 of 13.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-26",
+    "note": "Andrew Beling, with AI agents: transcription, key, tests, reading, translation and history."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Four words with one wrong letter each",
+    "blocker": "needs-physical-access",
+    "detail": "coronel (an l written over another letter), Parra, separación, veintitrés; the wrong letters stand on the only known copy."
+   }
+  ],
+  "texts": [
+   {
+    "reading_review": {"grade": "B", "by": "PR review of #4341 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in Spanish, cipher and clear together, against the translation: connected sentences. 9 of 13 cipher words come from the key (count rerun); coronel, Parra, separación and veintitrés each have one wrong letter and are marked. All cipher words compared with the scan (PDF p. 30) and agree. No person has checked it."}, "doc": "21 September 1875",
+    "label": "21 September 1875: the telegram of 6 September repeated in the President's key",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "Colonel Yparra asks to be separated from the 23rd; if the Government refuses, it had better summon the colonel to Mexico City.",
+    "cipher_words": 13,
+    "holes": 4,
+    "read_share": 0.692308,
+    "note": "No word read holds a letter of doubtful shape: 9 of 13 from the image alone too."
+   }
+  ]
+ }
+}

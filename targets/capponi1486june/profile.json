@@ -1,0 +1,224 @@
+{
+ "schema_version": 1,
+ "target": "capponi1486june",
+ "title": "Piero Capponi to Lorenzo de' Medici, 25 June and 5 July 1486 (MAP XLIII docs. 14 and 4; catalogue 2557)",
+ "documents": [
+  {
+   "id": "doc14",
+   "read": "not read",
+   "shelfmark": "Florence, Archivio di Stato, Mediceo avanti il Principato XLIII, doc. 14, cc. 32r-33v",
+   "date": "25 June 1486",
+   "year": 1486,
+   "country": "Italy",
+   "route": "League camp near Rome to Florence",
+   "language": "Italian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 2507,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription-doc14.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=56237",
+    "image_quality": "fair",
+    "notes": "Copied by the contributor's agent (issue #4384). Not compared with the images in the review."
+   }
+  },
+  {
+   "id": "doc4",
+   "read": "not read",
+   "shelfmark": "Florence, Archivio di Stato, Mediceo avanti il Principato XLIII, doc. 4, c. 12r-v",
+   "date": "5 July 1486",
+   "year": 1486,
+   "country": "Italy",
+   "route": "League camp near Rome to Florence",
+   "language": "Italian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": true,
+    "source": "Old decipherment above line 1 and a part of line 2."
+   },
+   "length": {
+    "tokens": 717,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription-doc4.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=56237",
+    "image_quality": "fair",
+    "notes": "Copied by the contributor's agent (issue #4384). Not compared with the images in the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic"
+  ],
+  "summary": "Signs for letters, double letters, groups and syllables, from a relative of Gabbrielli's key 24; clear words between.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 106,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-26",
+  "prior_solution": {
+   "exists": "partial",
+   "found": "before attempt",
+   "where": "Old decipherment above the first lines of doc. 4. No printed text known.",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "sibling key",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Vincent Johansson directed the work (Google Gemini). No person has checked the reading.",
+  "models": [
+   "Gemini (Google)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Signs of docs. 14 and 4 copied by the contributor's agent.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "key from source",
+   "what": "Values of Gabbrielli's key 24, changed by the old decipherment on doc. 4.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "what": "Contributor: with the values of key 24 and doc. 4 alone, doc. 14 scores much better than 5,000 shuffled keys.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "verification",
+   "what": "Review: the same output; passages of good Italian, long stretches without words.",
+   "result": "partial",
+   "technique": [
+    "key matching"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "key_file": "key.tsv",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Gabbrielli's key 24 and the old decipherment above the first lines of doc. 4 gave most values; nine come from the sense.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 2557."
+   },
+   {
+    "who": "dudout",
+    "role": "pointer",
+    "note": "List of Gabbrielli's key sheets, #610."
+   },
+   {
+    "who": "fauxnatty",
+    "role": "key or decipherment used",
+    "note": "Copy of Gabbrielli's key 24, targets/lorenzo1485."
+   },
+   {
+    "who": "johansson",
+    "role": "solution",
+    "note": "Transcriptions, key and passages, with Google Gemini; MIT licence.",
+    "date": "2026-12-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4384"
+   }
+  ],
+  "texts": [
+   {
+    "doc": [
+     "doc14"
+    ],
+    "label": "Piero Capponi to Lorenzo de' Medici, 25 June 1486",
+    "transcription": "transcription-doc14.txt",
+    "decryption": "decryption-doc14.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "decoded, not read",
+    "summary": "Passages on hunger, money and a promise; no connected reading."
+   },
+   {
+    "doc": [
+     "doc4"
+    ],
+    "label": "Piero Capponi to Lorenzo de' Medici, 5 July 1486",
+    "transcription": "transcription-doc4.txt",
+    "decryption": "decryption-doc4.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "decoded, not read",
+    "summary": "Cipher letters caught and read by others, a secretary, Pontano; no connected reading."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "long stretches that give no words",
+    "blocker": "workable",
+    "detail": "second transcription made without the key; seven signs with two values"
+   },
+   {
+    "item": "20 kinds of signs without a value",
+    "blocker": "workable",
+    "detail": "some may be names"
+   }
+  ],
+  "notes": "No image in the repository. No person has checked the text."
+ }
+}

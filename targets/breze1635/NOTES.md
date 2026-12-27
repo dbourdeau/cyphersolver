@@ -35,13 +35,13 @@ contributor's first script, with the controls; `reproduce_5.py` is the fifth iss
 
 ## Seven more texts in the same jargon (issue #3681, 25-26 Dec 2026)
 
-Found by the contributor. They are in `reproduce_5.py` and are not counted here. They are the evidence for the values changed since 25 December.
+Found by the contributor. They are the evidence for the values changed since 25 December. All seven are in `reproduce_5.py`; D, E, F and S1-S3 also have a file each in [siblings/](siblings/), with the words as written, the French and the English (Andrew Sabo, posted 26 December 2026, CC BY 4.0). They are not counted: each is under 80%, and with these six the whole would be 437 of 604 code words (72.4%).
 
 | text | source | firm words |
 |---|---|---:|
 | C. Louis XIII to Richelieu, 25 January 1637 (jargon passages) | Beauchamp 1902, no. 350 | 35 of 65 |
 | D. Louis XIII to Brézé, 10 January 1635 | La Force 1950, p. 133 (Google Books snippets) | 72 of 105 |
-| E. the same, January 1634 | Pierre Bergé, 22 Nov 2010, lot 132 (small picture) | 43 of 74 |
+| E. the same, Versailles, Monday 30 January 1634 (the King wrote "feurier") | Pierre Bergé, 22 Nov 2010, lot 132 (small picture) | 43 of 74 |
 | F. the same, Assy, 22 October 1633 | Librairie Hérodote, Paris | 38 of 49 |
 | S1-S3. Claude de Saint-Simon to Brézé, 9 Feb and 8 Oct 1632, 20 Oct 1633 | Coutura, Cahiers Saint-Simon 15 (1987), nos. 20, 25, 34 | 106 of 160 |
 

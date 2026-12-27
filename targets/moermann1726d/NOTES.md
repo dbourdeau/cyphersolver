@@ -1,6 +1,6 @@
 # Vienna, January to March 1726 (BayHStA, Gesandtschaft Wien 160): Bavarian drafts on a marriage with the Emperor's first daughter, read in part with the key of `moermann1726c`
 
-Status: in progress; read in part. No page yet: the rest of the volume must first be searched for pages with words written above the numbers. A key frozen before any image of this volume was opened scores -2.434 on 1,003 pairs of neighbouring numbers of the draft of 7 January (best of 200 shuffled keys -3.325). A second batch of images, tested afresh in the same way, scores between -2.225 and -2.470 (best of 200: -3.069 to -3.327). Six pieces give 1,917 cipher words: 1,775 sure (0.925), 103 probable, 38 supplied, 1 open.
+Status: in progress; read in part. No page yet. The rest of the volume has now been searched on small images: only images 108-110 have words written above the numbers, and two blind copies of them are still to be made. A key frozen before any image of this volume was opened scores -2.434 on 1,003 pairs of neighbouring numbers of the draft of 7 January (best of 200 shuffled keys -3.325). A second batch of images, tested afresh in the same way, scores between -2.225 and -2.470 (best of 200: -3.069 to -3.327). Six pieces give 1,917 cipher words: 1,776 sure (0.926), 102 probable, 38 supplied, 1 open.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images. The key comes from `moermann1726c` (PR #4010), with three values of `moermann1726b` (#4009), and through them from `moermann1726` (#3996), `torring1726` (#3991), `moermann1725b` (#3970), `moermann1725` (#3965), `moermann1720b` (#3960) and `mirandola1723` (#3366).
 
@@ -21,9 +21,11 @@ Images 030, 101-103, 137-138, 140-146, 196-198 and 200-204 are the second batch.
 
 No. 29 bears two dates, 12 February at its head (137 right) and 11 February at its end (146 left). No. 40 is dated at its end (204 right).
 
-**Is there a clear text of the time?** None on these images: no words above the numbers, no decipherment. The dispatches received in Munich are filed elsewhere and may carry one.
+**Is there a clear text of the time?** None on the images read here: no words above the numbers, no decipherment. The dispatches received in Munich are filed elsewhere and may carry one.
 
-**Images at hand.** The volume has 207 images. We had 030-103, 137-146 and 187-204 at full size. **Missing: 001-029, 104-136, 147-186 and 205-207.** Small images of every sixth view show cipher also on 115, 121, 133, 163, 175 and 205. To fetch first: 147, where the postscript of no. 29 goes on.
+**Images at hand.** The volume has 207 images. We had 030-103, 137-146 and 187-204 at full size. The others (001-029, 104-136, 147-186, 205-207) were looked at on 27 December 2026 on small images, and 107-111 at full size. **They are not copied.** Cipher without words above it was seen on 015, 021-024, 104-105, 114-116, 120-122, 129-134, 147-150, 158-163, 175-186, 205-206 and some others. The postscript of no. 29 goes on at 147.
+
+**Pages with words above the numbers.** Images 108 left, 109 right and 110 (January 1726): the end of a letter, and a postscript to the Elector with a note in the margin, "Hannover: Allianz". It says what Sinzendorff had told of the reason for the alliance of Hanover: the guess that the Emperor's daughter was to marry into Spain. Someone of the time wrote the meaning above nearly every number, so this text was already known in clear. It is not counted here.
 
 **Not copied**, no cipher seen on small images: 034-042 (letters received and news), the rest of the draft of 9 January (059-089), 090-098 (a paper in articles, twice), 137 left (a slip seen from the back), 187-196 left (the first sheets of no. 40, in clear: talk with Sinzendorff on the late Elector's illness and death).
 
@@ -79,19 +81,23 @@ With a French model the scores are -3.031 to -3.200. The copies agree on 2,247 n
 
 ## Key (`key.tsv`)
 
-410 numbers: 402 from the sibling folders, 8 from this volume. **All 8 come from the context (grade D, no test).**
+410 numbers: 402 from the sibling folders, 8 from this volume. **All 8 came from the context (no test); 1130 has since been confirmed, the other 7 stay in grade D.**
 
 - 511 *eines*: three places, "aus der muethmassung [511] heurat-s"; it stands after 507 *ein*, 508 *einer*, 510 *eine*.
 - 9: no value, probably without meaning. It stands inside "vorerwehnte-n" and "i-a" here, and inside "solche-r" in `moermann1726c`. The second batch has it five times more, always where nothing is missing.
 - 1031 *sehr*: two places now, "gar [1031] exponieret" and "[1031] hoflich".
 - 723 *kayserisch*: "[723]-en hof" here and "der [723]-e hof" in Wien 161; it stands between 722 *kaiserlich* and 725 *könig*. The exact ending is not known.
-- One place each, weak: 551 *feind*, 782 *meinung*, 322 *op-* (*opera*), 1130 *vol-* (*volstendig*).
+- One place each, weak: 551 *feind*, 782 *meinung*, 322 *op-* (*opera*).
+
+**Four values confirmed (27 December 2026).** 21 *k*, 153 *ke*, 237 *za* and 1130 *voll* have words of the time above them in Wien 159, read alike by two blind copies (`moermann1726c`). They are now grade B. 21 and 153 already counted as sure, 237 does not occur here. 1130 was *vol* from the context; it is *voll*, so *vollstendig* becomes a sure word.
+
+**Three values waiting for a blind copy.** *frau* stands above 558 at five places and *eines* above 511 at one (Wien 160, images 109-110), and *niemahl* above 825 at one (Wien 161, image 068 left). They agree with the values given from the context. But only one agent read them, and it knew the key. The rule of this folder asks for two blind copies, so they stay in grade D. If confirmed, the count would be 1,803 of 1,917 (0.940), and the draft of 7 January 611 of 642 (0.951). List: `verification/glosses-108-110/glosses.tsv`.
 
 Older guesses that fit again here, still grade D: 558 *frau* (21 places), 356 *aller* ("auf aller fall", "aus aller sorg"), 380 *besser*, 415 *Befelch*, 1125 *umb*, 1122 *unter*, 667 *ich*. 357 has the value *anderer* in the key; "357-s" and "357-n" here suggest that it is *ander*.
 
 ## Readings
 
-In `reading/`, words in bold are in cipher. Every probable or supplied word is counted as a hole (`verification/images-030-204/COMPTES.txt`); shares are cut, not rounded.
+In `reading/`, words in bold are in cipher. Every probable or supplied word is counted as a hole (`verification/glosses-108-110/COMPTES.txt`); shares are cut, not rounded.
 
 | Piece | Cipher words | Sure | Probable | Supplied | Open | Share sure | With the probable ones |
 |---|---|---|---|---|---|---|---|
@@ -100,8 +106,8 @@ In `reading/`, words in bold are in cipher. Every probable or supplied word is c
 | 9 January | 3 | 3 | 0 | 0 | 0 | 1.000 | 1.000 |
 | 12 January | 173 | 162 | 5 | 6 | 0 | 0.936 | 0.965 |
 | no. 29 | 480 | 446 | 27 | 6 | 1 | 0.929 | 0.985 |
-| no. 40 | 476 | 439 | 30 | 7 | 0 | 0.922 | 0.985 |
-| together | 1,917 | 1,775 | 103 | 38 | 1 | 0.925 | 0.979 |
+| no. 40 | 476 | 440 | 29 | 7 | 0 | 0.924 | 0.985 |
+| together | 1,917 | 1,776 | 102 | 38 | 1 | 0.926 | 0.979 |
 
 "Sure" means that every number of the word has a value published or written above it at the time, in a volume of the same code. It does not mean that a person has checked it. The clear words are less certain than the numbers. The three words of 9 January are not called read, because they could not be tested.
 
@@ -121,20 +127,20 @@ Taken from the lists of settled places under `verification/`; the key was known 
 
 ## Remaining gaps
 
-- values given from the context (frau, eines, Befelch, umb, sehr ...) - blocker: workable; letters with words above the numbers may confirm them.
-- images 001-029, 104-136, 147-186, 205-207 - blocker: workable; not at hand; small images show further cipher; the postscript of no. 29 goes on at image 147.
+- values given from the context (frau, eines, Befelch, umb, sehr ...) - blocker: workable; two blind copies of Wien 160 images 109-110 and Wien 161 image 068 may confirm frau, eines and niemahls. No page with words above ich, umb or sehr was found; for Befelch, unter and wie see `moermann1726c`.
+- images 001-029, 104-136, 147-186, 205-207 - blocker: workable; seen on small images, much further cipher, not copied; the postscript of no. 29 goes on at image 147.
 - dispatches as received in Munich - blocker: needs-physical-access; not online; may carry a decipherment.
 - Printed studies not seen (Rosenlehner 1906, Braubach, Hüttl) - blocker: workable; Rosenlehner used originals received in Munich and may give parts of these texts.
 
 ## Escalation
 
 - [x] siblings: the other folders of this code in the Vienna legation, 1719 to 1726.
-- [ ] clear-pages: not finished, the volume was seen only in part. none on the images used; the pages with words above the numbers in Wien 156 (`torring1726`) were used. The dispatches received in Munich are not online.
+- [x] clear-pages: whole volume seen, most of the new images only small. Words above the numbers on 108-110 only, blind copies still to be made. None on the images read here; the pages with words above the numbers in Wien 156 (`torring1726`) were used. The dispatches received in Munich are not online.
 - [x] known-keys: the key of `mirandola1723` and its later extensions fit.
 - [x] print: 26 Dec 2026. DECODE public search (Mörmann, Moermann, Törring, Gesandtschaft Wien, Max Emanuel, Karl Albrecht and others), Tomokiyo's Cryptiana (German page, Habsburg page, code index; the other pages not one by one) and the AI register of HCPortal: nothing on these letters. Rosenlehner, *Kurfürst Karl Philipp von der Pfalz und die jülichsche Frage 1725–1729* (1906, archive.org, poor OCR), uses the originals received in Munich: it cites a report of Mörmann of 31 October 1725 as partly in cipher and tells of the talks with Saint-Saphorin and Richelieu. So part of the contents of 1725-26 has been known to historians since 1906. A. Philipp, *August der Starke und die pragmatische Sanktion* (archive.org), pp. 46-48, gives the instruction to Mörmann of 29 December 1725 on the marriage of an archduchess with an unborn Bavarian prince: the plan itself is known. Not seen: Rosenlehner's article "München und Wien 1725–1726" (*Forschungen zur Geschichte Bayerns* 14, 1906), Braubach's *Prinz Eugen*, Hüttl's *Max Emanuel*.
 - [x] key-rebuild: values added from words above the numbers and from the context; the latter count as holes.
-- [ ] retry: images 001-029, 104-136, 147-186 and 205-207 not seen.
+- [ ] retry: images 001-029, 104-136, 147-186 and 205-207 not copied.
 
 ## What remains
 
-The missing images listed above, the word ‹kor› on image 143 right, and the dispatches as received in Munich.
+Two blind copies of the pages with words above the numbers, the images not yet copied, the word ‹kor› on image 143 right, and the dispatches as received in Munich.

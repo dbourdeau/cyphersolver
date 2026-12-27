@@ -19,7 +19,8 @@ One number stands for a letter, a syllable, an ending, a word or a name. The num
 - 261 (29.1) - read: 261, where 281 "ta" is expected; checked: image, decode; the form has 261. With the 115 "es" before it the word is *es-ta-ré*.
 - 582 (27.1) - read: 582, "Ud", where 562 is expected; checked: image, decode.
 - 249 (38.8) - read: 249, "pu"; checked: image, decode; the last figure lies under the archive's watermark, but 249 also fits the order (248 *po*, 250 *pla*).
-- 276 (38.8) - read: 276, the "se" of *seis*; checked: image, decode; the last figure lies partly under the watermark.
+- 276 (38.8) - read: 276, the "se" of *seis*; checked: image, decode; the last figure lies partly under the watermark. tox5tox5 reads 271 (issue #4250). The strokes that can be seen allow both; 276 is taken for the sense.
+- 211 (38.1) - read: 211, the "ne" of *planes*; checked: image, decode; tox5tox5 reads 271 (issue #4250). The middle figure is a plain stroke, and the bar above it belongs to the line above.
 
 ## What was checked
 All five number sheets were compared with the scans by AI agents: 27.1 and the first sheet of 38.7 in the review, 29.1, 38.1 and the second sheet of 38.7 (38.8) for the write-up, 26 December 2026. The decipherments 29.2 and 38.9 were also compared. The second comparison changed four numbers of the copy: 115 for 116 (29.1), 211 for 271 (38.1), 249 for 241 and 276 for 271 (38.8). With these changes every number has one value. No person has checked the texts.
