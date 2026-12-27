@@ -14,6 +14,9 @@ out in 1885. What they give is key evidence. Scans: `https://visor.cehm.org.mx/a
 
 `key_frozen.tsv` (built from DLI.3.524.1 only) agrees with the translations on 918 of 943 sure occurrences (0.973).
 200 keys with the letters permuted reach 0.450 at best.
+This is a conditional agreement, not the accuracy of the key over these telegrams: an occurrence is "sure" only when at
+least 4 of its 6 neighbours already agree with the translation (`CRITERION.md`), so stretches where the key or the
+alignment fails are left out. The seven pieces have 1,103 groups in all.
 
 Not blind: page images of cipher and translation were read by the same reader, who knew the context values of
 `../NOTES.md`; one transcription pass, no second reader. `align.py` spells out Ud, qe, pa (decided after the

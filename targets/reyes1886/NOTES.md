@@ -205,7 +205,7 @@ the integration check of 12 Nov had already read (above): the attestation was on
   runs unchanged: not prose.
 - `key_frozen.tsv`, `key.tsv` and the marks in `reading_634.md` are left as they are (the frozen key is the 524.1
   key; the marks show what it gives). The earlier sections keep the count of their day (5 of 12, 41.7%).
-- Still not attested: 12, 20, 40, 53, 82 (Remaining gaps).
+- Still not attested on 14 Nov 2026: 12, 20, 40, 53, 82. Superseded for 20, 40 and 53 on 27 Dec 2026 (last section).
 
 ## Seven 1885 cipher/translation pairs (27 Dec 2026)
 
