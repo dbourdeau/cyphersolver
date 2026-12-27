@@ -1,0 +1,132 @@
+{
+ "letter": "17",
+ "groups": 453,
+ "letters_of_decipherment": 1523,
+ "shuffles": 1000,
+ "seed": 1809,
+ "chain": {
+  "all, 1+ letters": {
+   "groups_with_value": 359,
+   "letters_of_those": 1175,
+   "letters_in_order": 955,
+   "groups_in_order": 301,
+   "shuffle_mean": 261.2,
+   "shuffle_max": 295,
+   "shuffles_at_or_above": 0
+  },
+  "all, 3+ letters": {
+   "groups_with_value": 204,
+   "letters_of_those": 912,
+   "letters_in_order": 719,
+   "groups_in_order": 163,
+   "shuffle_mean": 158.6,
+   "shuffle_max": 195,
+   "shuffles_at_or_above": 0
+  },
+  "ours alone, 1+ letters": {
+   "groups_with_value": 9,
+   "letters_of_those": 32,
+   "letters_in_order": 28,
+   "groups_in_order": 8,
+   "shuffle_mean": 19.4,
+   "shuffle_max": 28,
+   "shuffles_at_or_above": 8
+  },
+  "ours alone, 3+ letters": {
+   "groups_with_value": 7,
+   "letters_of_those": 28,
+   "letters_in_order": 24,
+   "groups_in_order": 6,
+   "shuffle_mean": 16.5,
+   "shuffle_max": 24,
+   "shuffles_at_or_above": 20
+  },
+  "both, 1+ letters": {
+   "groups_with_value": 55,
+   "letters_of_those": 191,
+   "letters_in_order": 175,
+   "groups_in_order": 51,
+   "shuffle_mean": 84.6,
+   "shuffle_max": 112,
+   "shuffles_at_or_above": 0
+  },
+  "both, 3+ letters": {
+   "groups_with_value": 42,
+   "letters_of_those": 165,
+   "letters_in_order": 149,
+   "groups_in_order": 38,
+   "shuffle_mean": 64.5,
+   "shuffle_max": 90,
+   "shuffles_at_or_above": 0
+  },
+  "v4 alone, 1+ letters": {
+   "groups_with_value": 295,
+   "letters_of_those": 952,
+   "letters_in_order": 756,
+   "groups_in_order": 245,
+   "shuffle_mean": 231.6,
+   "shuffle_max": 266,
+   "shuffles_at_or_above": 0
+  },
+  "v4 alone, 3+ letters": {
+   "groups_with_value": 155,
+   "letters_of_those": 719,
+   "letters_in_order": 546,
+   "groups_in_order": 119,
+   "shuffle_mean": 134.8,
+   "shuffle_max": 167,
+   "shuffles_at_or_above": 0
+  },
+  "v4 as published, 1+ letters": {
+   "groups_with_value": 353,
+   "letters_of_those": 1157,
+   "letters_in_order": 930,
+   "groups_in_order": 295,
+   "shuffle_mean": 259.6,
+   "shuffle_max": 288,
+   "shuffles_at_or_above": 0
+  },
+  "v4 as published, 3+ letters": {
+   "groups_with_value": 199,
+   "letters_of_those": 897,
+   "letters_in_order": 695,
+   "groups_in_order": 157,
+   "shuffle_mean": 155.2,
+   "shuffle_max": 187,
+   "shuffles_at_or_above": 0
+  }
+ },
+ "fits_between_anchors": {
+  "ours": {
+   "groups": 9,
+   "anchors": 294,
+   "fit": 8,
+   "shuffle_mean": 2.3,
+   "shuffle_max": 7,
+   "shuffles_at_or_above": 0,
+   "replaced": {
+    "places": 3,
+    "ours_fits": 3,
+    "v4_fits": 1,
+    "ours_only": 2,
+    "v4_only": 0
+   }
+  },
+  "both": {
+   "groups": 55,
+   "anchors": 252,
+   "fit": 44,
+   "shuffle_mean": 5.3,
+   "shuffle_max": 12,
+   "shuffles_at_or_above": 0
+  },
+  "v4": {
+   "groups": 295,
+   "anchors": 58,
+   "fit": 249,
+   "shuffle_mean": 93.8,
+   "shuffle_max": 116,
+   "shuffles_at_or_above": 0
+  }
+ }
+}
