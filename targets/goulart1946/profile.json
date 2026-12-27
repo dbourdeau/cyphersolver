@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "gv1946_03_09_2",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "CPDOC/FGV, Arquivo Getúlio Vargas, GV c 1946.03.09/2 (DocReader bib CorrespGV3, pagfis 521)",
    "date": "March 1946 (catalogue: 9 Mar 1946; station stamp 1?.III.46; pencil receipt note 11/3/46)",
    "year": 1946,
@@ -151,7 +151,7 @@
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "read with known key",
   "method_basis": "The code list 'Cifra (Ladislau para João Goulart)', GV c 1946/1950.00.00/5, filed in the same fonds, applied to the bare telegram GV c 1946.03.09/2.",
@@ -195,9 +195,13 @@
     "reading": "reading_goulart1946.md",
     "translation": "translation_goulart1946.md",
     "language": "pt",
-    "state": "read in part",
+    "cipher_words": 18,
+    "holes": 1,
+    "read_share": 0.944444,
+    "state": "read",
+    "floor_used": true,
     "summary": "On 'our business': Goulart asks Ladislau Abreu to tell H. Borghi (cover name Bartolomeu) that he may handle the matter without making any commitment, since this will depend on a new understanding; the last code word, VIVILA, is open.",
-    "note": "20 words in the telegram text, 18 without the two PT (full stop). 15 read verbatim from the strips, 1 code word resolved with the filed list (BARTOLOMEU = H. Borghi), 1 abbreviation written out (SAUDS = saudações), 1 hole (VIVILA, boxed in ink on the form as code, not on the list). Sense from the signs 17/18 = 94.4%. NEGOCIO is not on the list and is read as the plain word. Dan's reading checker gives clean share 0/2 for the Portuguese text (hole rate 0.375): its Portuguese word list lacks words of the telegram (negócio, avise, assunto, assumir, compromisso, dependerá, novo, saudações, and the name Jango); the English translation scores 3/3.",
+    "note": "20 words in the telegram text, 18 without the two PT (full stop). 15 read verbatim from the strips, 1 code word resolved with the filed list (BARTOLOMEU = H. Borghi), 1 abbreviation written out (SAUDS = saudações), 1 hole (VIVILA, boxed in ink on the form as code, not on the list). Sense from the signs 17/18 = 94.4%. NEGOCIO is not on the list and is read as the plain word. Dan's reading checker gives clean share 0/2 for the Portuguese text (hole rate 0.375): its Portuguese word list lacks words of the telegram (negócio, avise, assunto, assumir, compromisso, dependerá, novo, saudações, and the name Jango); the English translation scores 3/3. 18 words, one hole: read under the short-text floor of 19 Nov 2026 (fewer than 40 cipher words, at most 2 holes).",
     "reading_review": {
      "grade": "A",
      "by": "independent AI language-model agent (blind review)",

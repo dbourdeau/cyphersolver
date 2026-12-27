@@ -5,7 +5,8 @@ text. An independent AI language-model agent that took no part in the solve revi
 "Independent review" below).
 
 Written up (integration, 12 Nov 2026) as docs/goulart1946.html. Read in part, 12 Nov 2026: 17 of 18 words read as sense; the one hole is
-the boxed code word VIVILA, which is not on the filed code list.
+the boxed code word VIVILA, which is not on the filed code list. 27 Dec 2026: read under the short-text floor, with
+that one hole (see "Short-text floor").
 
 ## Document
 
@@ -116,6 +117,14 @@ contributor's figures stand.
   `decode_ids`, so there is no DECODE record to correct.
 - **Not done here.** The ink and pencil additions of the list, the OCR searches of CorrespGV3 (taken from the notes), and a
   reading by a person who reads Portuguese.
+
+## Short-text floor (27 Dec 2026)
+
+The README rule of 19 Nov 2026 is later than the count above: a text of fewer than 40 cipher words is read when its
+holes are at most 5% of its words or at most 2 words, whichever allows more. This telegram has 18 words and one hole
+(VIVILA), so `profile.json` now gives *read* with `floor_used`. The share does not move (17 of 18, 94.4%) and nothing
+in the transcription, the key or the reading changes. To weigh: the telegram is open code, so only two words stand
+out as cover words, and one of the two is the hole. The key stays partial.
 
 ## Remaining gaps
 
