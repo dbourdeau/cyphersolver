@@ -1,0 +1,6 @@
+# Part 2 (25 Dec 2026, written after B2 was lined up with its clear copy, before B3 was copied or lined up)
+
+**Books.** Step 1 for inv. 1246: at most 73 of the 143 groups of B2 (51%) can have an entry; below 90%, so 1246 fails and is not looked up further. The others (1240 to 1262, sample pages) do not have the nine marks, or do not have 'aan' near unmarked 245 and 'de' at one-stroke 791. That check was not fixed in part 1; it is a comparison of layout.
+**Key K_B2** (keys/K_B2.tsv): made by hand from B2 and its clear copy. Not a test in itself.
+**Held-out test on B3.** Take every group of B3 that is in K_B2 (words of two letters or more; no letter signs). A group is a hit if its K_B2 word stands in the clear copy of B3 within 8 clear words of the place expected from its place in the letter (place in the cipher / length of the cipher x length of the clear text, after pinning only the first and last group). Pass: hits at least 60% and above every one of 1000 controls in which the K_B2 words are dealt out again at random among the same groups.
+**Second test, order.** Within each mark, the words of K_B2 with their numbers should run in alphabetical order (a one-part code). Kendall's tau per mark, against 1000 random orders.
