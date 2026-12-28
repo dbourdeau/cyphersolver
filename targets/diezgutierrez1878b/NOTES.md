@@ -35,6 +35,24 @@ Trained on lines 1-10 (training score 0.858); held out: lines 11-14 of the teleg
 
 Result, measured once: lexical coverage 0.949; 200 keys with shuffled values: best 0.407, mean 0.196, none at or above. Criterion (at least 0.80 and at least the best shuffled key + 0.30): MET.
 
+## A telegram of 9 June 1879 in the same key, with a clear copy
+
+Added on 28 December 2026 from issue #4505 (tox5tox5, with Claude Opus 5.6, CC BY 4.0). [Reading](reading_1879.md) · [English](translation_1879.md) · [numbers](transcription_1879.txt) · [word by word](words_1879.tsv) · [check](decode_1879.py)
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [11686 p. 136](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11686.pdf#page=136) | C. Díez Gutiérrez | San Luis Potosí, 1879-06-09 | 11686 p. 137 | 118 | 24 | 21 | 3 | 0 |
+
+The key, made in 2026 from the telegram of 1878 alone and not changed, gives 115 of the 118 numbers of this telegram; 2 are wrong and 1 is not in it. The clear copy of the time has the same words. This confirms the key from outside. By the contributor the copy has *puede ser* where the cipher has *puede*.
+
+The first telegram is not read again here, and its state is not changed.
+
+Words with a slip (in brackets what the numbers give):
+
+- 11686 p. 136: *de* (fe), *pretesto* (prebesto), *puede* (?uede)
+
+The numbers and the clear copies were not compared with the scans in the review. No person has checked them.
+
 ## Other keys of the same archive
 
 The ministry could not read this telegram: the file says the key used "se ha extraviado" and asks for it again in the President's key.

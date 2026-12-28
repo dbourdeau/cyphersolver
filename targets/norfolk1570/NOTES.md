@@ -96,16 +96,50 @@ this folder's rule is that no key value is adopted from one occurrence without t
 five unkeyed dash and plus signs (l. 2, 5, 11, 17) would get values, and the dating gains a second witness (Cecil's extract), which a
 page would need. Class unchanged: decoded, not read.
 
+## Cecil's item 4 read from the image (issue #4578, Andrew Sabo, 28 Dec 2026)
+
+Cotton MS Caligula C II f. 76v (BL IIIF image service `vdc_100163185275.0x000098`, region x 1300-6500, y 1950-3450). The review opened this
+region too and reads the same, with one change in the fifth line (*mentio[n]*, not *writeth*):
+
+> [1569] at Tutbury, y^e first of this instant.
+> She mentioneth y^e receipt of a frendly l[ett]re fro y^e D. of Norfolk.
+> She mentioneth y^t hir and his enemy is now gon. [margin: w^ch semeth to be y^e E[rle] Murray]
+> y^e lady Scroope is apoynted to gyve intelligence to Lyddyngton.
+> mentio[n] y^t Murray is dead, and y^t y^e L. Talbott had it wrytten y^t night fro York y^t Morton shuld be also gon, but it is not so.
+> She willeth y^t Banister may wryte to hir, for easyng of y^e Duke.
+
+These are the points of f. 74r in the same order, so the match proposed in issue #1406 holds. Values that the extract suggests for signs without a
+value. Each rests on one place and on a summary, not on a decipherment, so none is put into the key or the reading:
+
+| line | sign | value | grade |
+|---|---|---|---|
+| 1 | {3̲2}, {ꝗ} | received, letter: "I have, my oun good lord, received your friendli letter" | probable (Sabo) |
+| 9 | {rʒ} | Lethington, after "your sister Scrup" | probable (Vander Galien, Sabo) |
+| 11 | {o—} | enemy: "delyvring us of our enemy Murray" | probable (Vander Galien, Sabo) |
+| 5 | {a—} | enemy, by the order of Cecil's points; the sign differs from {o—} and the sentence does not build with it | possible |
+| 17 | {⊗} | Banister | probable (Vander Galien, Sabo) |
+| 16 | {∂} | had it [written], after "Lord Talbot" | possible (Sabo) |
+| 2 | {⊕} | whatsomever; not in the extract | possible (Vander Galien) |
+
+Open: {ʃ̊}, {⊔}, {∨}, {⊘}, {o°}, {ø}, {Ш—}.
+
+**The date does not agree.** Cecil has "the first of this instant"; the letter ends "The tventi of this instant", and the signs for *tventi* are clear in our
+transcription (l. 23). The letter is later than 23 January 1570. If Cecil is right it is of 1 February or 1 March 1570, if the letter is right of 20 February or 20 March.
+His copy may have had another date, or one of the two has a slip. Not settled. A word search in the scanned text of Wright, *Queen Elizabeth and her Times* (1838;
+archive.org) did not find the extract.
+
+The class does not change: the stained sentences (ll. 4-6) and the runs in ll. 11, 15, 17 and 20 are still unread.
+
 ## Remaining gaps
 
 - f. 74r ll. 11, 15, 17, 20: legible runs transcribed (texts/f74r_signs.tsv) but not resolved - blocker: not-attempted
 - stain and blots in ll. 4, 6, 8, 10-14 - blocker: illegible
-- unkeyed signs ⊕, ⊔, ∨, ⊘, o°, rʒ, ø, ⊗, three in l. 1, tail-dash family {a—} {o—} {Ш—} - blocker: no-key-material; each once on f. 74r; ff. 66, 69, 75 not yet searched for them
+- unkeyed signs ⊕, ⊔, ∨, ⊘, o°, rʒ, ø, ⊗, three in l. 1, tail-dash family {a—} {o—} {Ш—} - blocker: no-key-material; each once on f. 74r; five have a probable meaning from Cecil's extract (f. 76v, see above), none is adopted; ff. 66, 69, 75 looked at in part only (issue #4578: a sign like ⊗ on f. 66r and one like ꝗ on f. 69r l. 1, not decoded in context)
 
 ## Escalation
 
-- [ ] siblings: ff. 66, 69, 75 of Cotton Caligula C II not searched for the six unkeyed signs; f. 76v (Cecil's extract item 4) and f. 104v of C III (Grafton cipher list) named in issue #1406, not seen here
-- [ ] print: Cecil's extracts (f. 76v) against the proposals - needs the BL images
+- [ ] siblings: ff. 66, 69, 75 of Cotton Caligula C II searched only in part for the unkeyed signs (issue #4578); f. 76v (Cecil's extract item 4) read on 28 Dec 2026; f. 104v of C III (Grafton cipher list) named in issue #1406, not seen here
+- [x] print: Cecil's extract item 4 (f. 76v) read from the BL image and compared with the proposals (issue #4578)
 - [x] clear-pages: f. 66r's decipherment used to check Tomokiyo's key
 - [x] known-keys: Tomokiyo's Mary-Norfolk key applied
 - [x] print: CSP Scotland iii (Boyd 1903) searched 23 Oct 2026: siblings calendared, f. 74 not

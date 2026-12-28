@@ -1,0 +1,26 @@
+{
+  "target": "swet1921no344",
+  "catalogue_id": 6252,
+  "cipher_family": "SWET-RU (1921 Soviet diplomatic dinome substitution + columnar transposition)",
+  "dinome_table": "key.tsv (exact unchanged copy of frozen targets/swet1921/key.tsv, SHA-256 7d0a1868a08539f8b746fefc1df974ae98434e368f90f1a91cf604d671d90423)",
+  "opener": "26084",
+  "early_indicators_raw": "37146 51348",
+  "early_indicators_swet_decoded": {
+    "order_id": "066",
+    "length_raw": "128",
+    "length_true": 628,
+    "length_note": "Hundreds digit off by 5 (128 for 628), paralleling N387 (082 for 582) in targets/swet1921/indicators.tsv."
+  },
+  "order_id": "066",
+  "novel_order": true,
+  "width": 20,
+  "order": [5, 12, 17, 0, 7, 14, 16, 1, 8, 11, 4, 3, 6, 18, 19, 15, 13, 9, 2, 10],
+  "payload_digits": 628,
+  "visible_payload_digits": 590,
+  "cut_tail_digits": 38,
+  "six_digit_group_fixes": {
+    "f026": {"printed": "300094", "normalized": "30094"},
+    "f047": {"printed": "632023", "normalized": "62023"},
+    "f098": {"printed": "973409", "normalized": "73409"}
+  }
+}

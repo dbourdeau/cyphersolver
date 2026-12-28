@@ -1,6 +1,6 @@
 # naranjo1877: Naranjo, 5 November 1877, and Treviño, 29 November 1877, to the Minister of War
 
-Status: read in part. 39 of 53 cipher words sure (73.6%). Every hole is a wrong, extra or missing number on the form; no letter of the key is open. No person has checked the images or the texts.
+Status: read in part. A third telegram, of 9 November 1877, was added on 28 Dec 2026 and is read (section below). The first two: 40 of 53 cipher words sure (75.5%). Every hole is a wrong, extra or missing number on the form; no letter of the key is open. No person has checked the images or the texts.
 
 From issue #4238 by Joshua Farrow (warrofua) with Anthropic Claude, 26 Dec 2026, CC BY 4.0.
 
@@ -11,12 +11,12 @@ AHSEDENA, Fondo Operaciones Militares, exp. XI/481.4/11685, on Memórica México
 | id | pages | sender, date | cipher words | sure |
 |---|---|---|---|---|
 | 11685-85 | [PDF p. 85-86](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11685.pdf#page=85) | Francisco Naranjo, Monterrey, 5 Nov 1877 (received 8 Nov) | 34 | 24 (70.6%) |
-| 11685-137 | [PDF p. 137-138](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11685.pdf#page=137) | Gerónimo Treviño, San José Iturbide, 29 Nov 1877 | 19 | 15 (78.9%) |
+| 11685-137 | [PDF p. 137-138](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11685.pdf#page=137) | Gerónimo Treviño, San José Iturbide, 29 Nov 1877 | 19 | 16 (84.2%) |
 
 ## The key
 
-One number for one letter, 24 values (`key.tsv`). Naranjo's telegram of 10 November 1877 (PDF p. 103) has a clear copy of the time (p. 104), which gives 15 of them; the other 9 come from the two telegrams.
-The numbers 16, 21, 23, 27 and 71 are not in the key; each stands once or twice in place of another number.
+One number for one letter, 25 values (`key.tsv`), the last from the telegram of 9 November. Naranjo's telegram of 10 November 1877 (PDF p. 103) has a clear copy of the time (p. 104), which gives 15 of them; the other 9 come from the two telegrams.
+16 = *ll* was added on 28 December 2026 (below). The numbers 21, 23, 27 and 71 are not in the key; each stands once or twice in place of another number.
 
 It is not the key of [trevino1878](../trevino1878/NOTES.md) or [canales1878](../canales1878/NOTES.md) (numbers with several values per letter), nor the word code of [ogazon1877](../ogazon1877/NOTES.md).
 
@@ -28,6 +28,26 @@ It is not the key of [trevino1878](../trevino1878/NOTES.md) or [canales1878](../
 
 Other papers, by the contributor (not opened in the review): the same file, p. 87-89, Cuéllar, Matamoros, 3 November 1877; Archivo del General Porfirio Díaz, vol. 28, p. 36-37 and 70, letters of Canales to Díaz of
 18 November and 2 December 1877, which tell of the attack at Méndez and of the unknown persons from the New Orleans steamer. The contributor read these volumes through a reading tool and says that the page numbers need a look.
+
+## Naranjo, 9 November 1877, passing on Canales
+
+Added on 28 December 2026 from issue #4505 (tox5tox5, with Claude Opus 5.6, CC BY 4.0). [Reading](reading_11685-94.md) · [English](translation_11685-94.md) · [numbers](transcription_11685-94.txt) · [word by word](words_11685-94.tsv) · [check](decode_11685-94.py)
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [11685 pp. 94-95](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11685.pdf#page=94) | Gen. F. Naranjo | Monterrey, 1877-11-09 | 11685 pp. 96-97 | 421 | 78 | 68 | 10 | 0 |
+
+The key as it stood gave 401 of the 421 numbers, 14 wrong and 6 outside it. The clear copy adds one value: 16 is *ll* (*caballos*, *llegara*, *wronville*, *caballeria*). With it the key gives 405 or 406 (one number can be counted either way).
+
+The copy leaves a gap at *falta de caballos*, which the cipher gives. For *conbinasion* it has another word (contributor).
+
+The new value also settles one word of 29 November: 16 in *bronsvi16e* is *ll*, so *Brownsville* (*bronsville*) now comes from the key. With the telegram of 9 November the folder has 118 of 131 cipher words read (90.1%).
+
+Words with a slip (in brackets what the numbers give):
+
+- 11685 pp. 94-95: *las* (la), *existen* (ecedisten), *vista* (vischa), *efectuar* (ejecutar), *wronville* (vvronville), *vigilare* (bigilar?), *operaciones* (operasines), *saldre* (saldr?), *para* (paoa), *persiga* (persig)
+
+The numbers and the clear copies were not compared with the scans in the review. No person has checked them.
 
 ## How far to trust it
 
@@ -51,7 +71,7 @@ It belongs in a folder of its own with the telegram of exp. 11826 p. 277.
 
 ## Remaining gaps
 
-- 14 words with a wrong, extra or missing number (10 on 5 November, 4 on 29 November) - blocker: no-key-material; the figures are clear on the scan, the key is rebuilt, and no second copy of either telegram is known
+- 13 words with a wrong, extra or missing number (10 on 5 November, 3 on 29 November) - blocker: no-key-material; the figures are clear on the scan, the key is rebuilt, and no second copy of either telegram is known
 
 ## Escalation
 

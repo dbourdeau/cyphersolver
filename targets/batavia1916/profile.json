@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "target": "batavia1916",
+  "title": "Het Nieuws van den Dag voor Nederlandsch-Indië (Batavia), 20 September 1916: private Caesar+2 rendezvous notice (ad no. 11828)",
+  "documents": [
+    {
+      "id": "batavia1916_1",
+      "read": "read",
+      "shelfmark": "Het Nieuws van den Dag voor Nederlandsch-Indië (Batavia), No. 220 (21e Jaargang), 20 September 1916, p. 4, ad no. 11828 (KB Delpher ddd:010169219:mpeg21:a0048)",
+      "date": "20 September 1916",
+      "year": 1916,
+      "country": "Netherlands",
+      "route": "Batavia / Weltevreden (anonymous personal notice)",
+      "places": {
+        "from": "Batavia",
+        "to": "Batavia"
+      },
+      "language": "Dutch",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No contemporary reader solution or reprint found in KB Delpher (20 Sept – 31 Oct 1916).",
+        "partial": false
+      },
+      "length": {
+        "tokens": 44,
+        "distinct": 20,
+        "unit": "letters",
+        "measured": false,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "KB Delpher full-resolution page scan (ddd:010169219:mpeg21:p004:image, 3542x5315 px).",
+        "corrections": 1,
+        "image_quality": "good",
+        "notes": "Three blind AI passes from the native scan (two worker passes plus an independent blind review pass committed in ../review/blind.tsv before opening worker files) agreed 100% character-for-character; corrected KB OCR spacing 'o a' -> 'oa'. Not yet inspected by a human reader."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Uniform 26-letter Caesar shift +2 (plain a printed c), with the Dutch digraph ij written y (printed a); em-dashes separate words.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 20,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "separator symbol",
+    "doubled_letters": "written twice",
+    "notes": "Closing word 'Adieu!' and newspaper order number '11828' are in clear."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "No prior reading found in KB Delpher (1916 contemporary check), Cyphersolver, Klaus Schmeh's blogs, Cryptiana, Zenodo, Google Books, or open web; DECODE (cl.lingfil.uu.se) and cipherbrain.net direct TLS were unreachable.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Craig Vander Galien assigned the search and review briefs; Craig has not yet reviewed the page scan.",
+    "tools": [
+      "05_search_delpher.py",
+      "replay.py"
+    ],
+    "models": [
+      "Google Gemini 4 Neon (worker)",
+      "Google Gemini 4 Carbon (internal blind review)"
+    ],
+    "first_date": "2026-12-27",
+    "last_date": "2026-12-27"
+  },
+  "solution": [
+    {
+      "date": "2026-12-27",
+      "kind": "transcription",
+      "what": "Blind visual transcription from the 3542x5315 KB Delpher page scan (ddd:010169219:mpeg21:p004:image), fixing KB OCR's split token 'o a' -> 'oa'.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "hypothesis",
+      "technique": [
+        "exhaustive search"
+      ],
+      "what": "Tested all 25 Caesar shifts and Atbash; Caesar -2 decrypts all 9 cipher words (44 letters) into a grammatical Dutch sentence with y standing for ij in 6/6 occurrences.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "verification",
+      "technique": [
+        "plaintext matching",
+        "contextual inference"
+      ],
+      "what": "Internal blind review by a second model re-transcribed the KB scan from scratch before opening worker files (100% match), re-ran mechanical replay (9/9 words), verified Tel. 1685 Welt. in the 30 Oct 1916 issue of the same newspaper, and found 0 contemporary solutions or 1915-1917 Caesar siblings.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Testing all 25 Caesar shifts uniquely identifies shift +2, which reads all 9 cipher words (44 letters) as grammatical Dutch with zero letter repairs.",
+    "key_evidence": "One fixed shift (+2, with y = ij) produces a coherent 9-word Dutch sentence naming an attested 4-digit Weltevreden telephone number (1685).",
+    "key_file": "key.tsv",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "docs/_replay.py & replay.py --check: 9 of 9 cipher words (44 of 44 cipher letters) exact under Caesar -2, 0 holes.",
+    "verification": [
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-27",
+      "verdict": "not applicable",
+      "notes": "44 cipher letters (below docs/_validate.py's 80-letter monoalphabetic-refit floor) under a fixed 1-parameter Caesar shift; the 9-word Dutch reading reproduced mechanically by replay.py is the proof."
+    },
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "new cipher with solution",
+        "date": "2026-12-27",
+        "note": "With AI agents (Gemini 4 Neon and internal blind review by Gemini 4 Carbon): located in KB Delpher, transcribed from scan, solved, and translated. Human scan review by Craig Vander Galien pending."
+      }
+    ],
+    "gaps": [],
+    "texts": [
+      {
+        "doc": "batavia1916_1",
+        "label": "Het Nieuws van den Dag voor Nederlandsch-Indië (Batavia), 20 September 1916, p. 4, ad no. 11828",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #4538 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-28",
+          "note": "Plain Dutch, nine words: a telephone number and a short message. Every letter comes from the shift of two places. The 44 cipher letters were compared with the newspaper page at Delpher and agree."
+        },
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "nl",
+        "state": "read",
+        "cipher_markup": "⟦⟧",
+        "reading_section": "batavia1916_1",
+        "cipher_words": 9,
+        "holes": 0,
+        "read_share": 1.0,
+        "floor_used": false,
+        "summary": "Anonymous rendezvous notice giving telephone number 1685 ('zestien vijfentachtig') and reporting 'At my home we are free — Adieu!'",
+        "note": "9 of 9 cipher words read cleanly with 0 holes; maintainer reading_review and Craig Vander Galien human scan review pending."
+      }
+    ]
+  }
+}

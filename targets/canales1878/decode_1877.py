@@ -1,0 +1,40 @@
+"""Apply the key to transcription_1877.txt and count the words. Python standard library only.
+
+    python decode_1877.py           writes decryption_1877.txt, the unedited output of the key
+    python decode_1877.py --check   makes it again, compares, checks words_1877.tsv against it and prints the counts
+
+{ } = in clear on the sheet, not counted. ? = a number without a value.
+words_1877.tsv divides the cipher into words. status: read = the key gives every letter; mended = the key gives something else (a hole);
+clear copy = the clear copy of the time gives the word although a number departs from the key."""
+import csv, pathlib, re, sys, unicodedata
+H = pathlib.Path(__file__).resolve().parent
+def text(n): return (H / n).read_text(encoding='utf-8')
+def rows(n): return list(csv.DictReader([l for l in text(n).splitlines() if l[:1] != '#'], delimiter='\t', quoting=csv.QUOTE_NONE))
+KEY = {'': dict(l.split('\t')[:2] for l in text('key.tsv').splitlines() if l[:1] != '#' and '\t' in l)}
+def docs():
+    p = re.split(r'^@(.+?)(?: = key (\w+))?$', text('transcription_1877.txt'), flags=re.M)[1:]
+    return {p[i]: (KEY[p[i + 1] or ''], p[i + 2].strip()) for i in range(0, len(p), 3)}
+def fold(s): return ''.join(c for c in unicodedata.normalize('NFD', s.lower().replace('ñ', '#')) if c.isalnum() or c == '#')
+def output():
+    o = ['# Output of the key, not corrected. Words in { } stand in clear on the sheet. ? = no value.']
+    for d, (key, b) in docs().items():
+        o.append('@' + d)
+        parts = re.split(r'([{][^}]*[}])', ' '.join(b.split()))
+        o.append(' '.join(x if x[:1] == '{' else ''.join(key.get(u, '?') for u in x.split()) for x in parts if x.strip()))
+    return '\n'.join(o) + '\n'
+if __name__ == '__main__':
+    if '--check' not in sys.argv:
+        open(H / 'decryption_1877.txt', 'w', encoding='utf-8', newline='\n').write(output()); sys.exit()
+    assert text('decryption_1877.txt') == output(), 'decryption_1877.txt differs'
+    T = [0] * 5
+    for d, (key, b) in docs().items():
+        W = [r for r in rows('words_1877.tsv') if r['document'] == d]
+        assert [u for r in W for u in r['cipher'].split()] == re.sub(r'[{][^}]*[}]', ' ', b).split(), 'words_1877.tsv does not cover ' + d
+        for r in W:
+            got = ''.join(key.get(u, '?') for u in r['cipher'].split())
+            assert got == r['key output'], (d, r, got)
+            assert ('?' not in got and fold(got) == fold(r['word'])) == (r['status'] == 'read'), (d, r, got)
+        n = sum(len(r['cipher'].split()) for r in W); s = [r['status'] for r in W]
+        c = [n, len(W), s.count('read'), s.count('clear copy'), s.count('mended')]; T = [x + y for x, y in zip(T, c)]
+        print(f"{d}: {c[0]} numbers; {c[1]} cipher words: {c[2]} from the key, {c[3]} from the clear copy only, {c[4]} holes")
+    print(f"all: {T[0]} numbers; {T[1]} cipher words: {T[2]} from the key, {T[3]} from the clear copy only, {T[4]} holes")

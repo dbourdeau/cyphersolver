@@ -31,6 +31,14 @@ Made in the review, on another program and another language model: the search on
 ## Remaining gaps
 - enviaré, sí (one letter each) - blocker: no-key-material; the figures on the form do not give the letter
 
+## Left open in issue #3265 (closed as stale, 28 December 2026)
+
+These concern other documents of the same volume, not this telegram:
+
+- pp. 60 and 78, one text: a folder described as read from an existing decipherment (the letters over the groups of p. 60).
+- p. 81: a folder of its own, with the letters under the lines copied, and the date 15 February 1916 with a note.
+- the other cipher documents: the page, the type of cipher, and whether a translation covers the whole text.
+
 ## Escalation
 - [x] siblings - the cipher telegrams of the same volume that Montalvo lists (pp. 60, 61, 78, 81, 95) use other starting letters
 - [x] clear-pages - no clear text of this telegram in the volume, by Montalvo's survey of its 259 pages; not repeated here

@@ -1,7 +1,8 @@
 # Sternbach and Vellingk, Swedish envoys in Transylvania, 1655-57: two number ciphers, glossed and bare despatch pages (Riksarkivet R0003531-R0003532)
 
 Status: in progress (keys recovered from the interlinear glosses by the contributor; replayed here: system 2 held-out
-page decoded at SM 0.91; the cipher passages of the bare pages cut and counted, 157 of 215 cipher words read, 73.0%;
+page decoded at SM 0.91; system 2 is the Swedish chancery table of `adolfjohan1657`; the cipher passages of the bare pages
+cut and counted, 162 of 215 cipher words read, 75.3%;
 whether Szilágyi 1890-91 prints them not checked)
 
 Stockholm, Riksarkivet, *Diplomatica Turcica, Diplomatica Transsylvanica*, SE/RA/2119/2119.5/2 (image series R0003531,
@@ -65,6 +66,21 @@ replay of the issue #1314 deposits) from an own replay of his files.
   both passages agree with the corpus, except the third sign of *Ungarn* on 00026, which the image shows as 35 (key: *g*),
   not 36 (*n*): with 35 the word is *unga[47]n*.
 
+## System 2 is the Swedish chancery table (28 Dec 2026, Andrew Sabo, issue #4575)
+
+System 2 is the table of `targets/adolfjohan1657/key.tsv` (Prince Adolf Johan to De la Gardie, 1657-1658), a form of the Swedish
+chancery alphabet of `targets/kock1655`. That key was built from other letters. Recounted here: 58 numbers stand in both keys and 50
+have the same value; of the 49 that are not null in both, 41 agree. The best of 20,000 random pairings of the same values gives 8 letters
+right. The nulls 27 and 109 are those of `adolfjohan1657`, not of `kock1655`.
+
+- **Page 00026 is read.** The table gives the four values that were open here: 47 = r, 68 = h, 51 = null and 19 = w
+  (`key_sys2_additions.tsv`). The two passages are *nicht so sehr wieder Polen ... als wieder den König in Ungarn*, 11 of 11 words
+  (`replay/read_00026.py`). They are the words guessed from the context on 11 Dec, except *Polen* for *Pohlen*. *Ungarn* needs the third sign as 35,
+  as the image shows it; with the 36 of corpus D the key gives *unnarn*.
+- **Where the two keys differ** (4, 14, 19, 22, 57, 73, 87, 96) most values here come from one training place each. Only 19 was changed.
+  4 and 14 are nulls here and f and q there; 4 stands four times in the glossed pages, always null.
+- System 1 is another cipher and is not touched.
+
 ## Prior art and overlap
 
 - This repository: no target or catalogue entry for R0003531-R0003532 or SE/RA/2119/2119.5/2-3. Lead 2243 (Rákóczi's
@@ -82,9 +98,6 @@ replay of the issue #1314 deposits) from an own replay of his files.
   stretches and *lut*; the CT pages give more training text (his CT corpus D is not in the deposit: transcribe or ask
   him), and Szilágyi may print the passages
 - R0003531_00019 *elmerderogeitz* (15 signs, no sense) - blocker: workable; image not checked here
-- system 2 page 00026, 5 holes in 11 words - blocker: too-short; the unvalued signs 47, 51, 68 and 19 (*ia* in the key)
-  fit every place from context, but the page is the only bare system 2 text and no further system 2 page is known in
-  these volumes
 - system 1 held-out test (his 0.7711 / 0.7541) not replayed - blocker: workable; CT transcriptions not deposited
 - Szilágyi 1890-91 and the Hungaricana copy - blocker: workable; refused by this session's network only (the archive.org
   text and library.hungaricana.hu are reachable from an ordinary connection)
@@ -96,15 +109,15 @@ replay of the issue #1314 deposits) from an own replay of his files.
   compared with these keys. Other Sternbach or Vellingk despatches of 1655-57 outside 2119.5/2-3 not sought.
 - [x] clear-pages: the interlinear glosses of the 22 CT pages are the training text of both keys (his alignment; system 2
   replayed here).
-- [ ] known-keys: no other key of the embassy in the repository.
+- [x] known-keys: system 2 is the chancery table of `adolfjohan1657` (28 Dec 2026, issue #4575); system 1 matches no key looked at so far.
 - [ ] print: Szilágyi 1890-91 found on archive.org, text not reachable from this session.
-- [ ] key-rebuild: the context values for 00026 (47 r, 51 and 68 h, 19 w) noted, not added to the key.
+- [x] key-rebuild: system 2, the four open values of 00026 from the chancery table (47 r, 68 h, 51 null, 19 w).
 - [ ] retry: system 1 bare pages after more training text or the print check.
 
 ## Transcription doubts
 
 - R0003532_00026, line H17, third sign of *Ungarn* - read: 36 in corpus D; checked: image (crop, 11 Dec 2026), shows 35
-  (key *g*); kept as 36 in the corpus, counted as a hole for 47 either way
+  (key *g*); kept as 36 in the corpus, read as 35 in `reading_C_pages.txt`
 - R0003532_00026 first passage (H12-H13) and R0003532_00009 both passages - read: as in the corpora; checked: image,
   agree
 - system 2 signs marked `#` (corpus D, e.g. `#84`, `#400`) - read: as in corpus D; not checked here; meaning of the mark

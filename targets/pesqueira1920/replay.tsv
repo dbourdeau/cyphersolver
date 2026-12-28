@@ -1,0 +1,192 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+A	J O S E P S	joseps	[Joseph]	marked
+A	R E L A G I O N E S	relagiones	[relaciones]	marked
+B	J U S . O	jus{.}o	[justo]	marked
+B	D E T E R . I N A R L O	deter{.}inarlo	[determinarlo].	marked
+B	P U . T O	pu{.}to	[Punto].	marked
+B	R E F I R I . N D O M E	refiri{.}ndome	[Refiriéndome]	marked
+B	A . U N T O	a{.}unto	[asunto]	marked
+B	C U A H D O	cuahdo	[cuando]	marked
+C	C O M T E S T A R	comtestar	[contestar]	marked
+C	D E S E E	desee	[deseo]	marked
+C	D E B S	debs	[debe]	marked
+C	R E G O N O C I M I E N T O	regonocimiento	[reconocimiento]	marked
+C	R E C O G I C	recogic	[recogió]	marked
+D	E S N A D C	esnadc	[estado]	marked
+D	L L E V A T D O	llevatdo	[llevando]	marked
+D	A D O L E	adole	[Adolfo]	marked
+D	U A R S E	uarse	[usarse]	marked
+D	A B R I R L A B	abrirlab	[abrirlas]	marked
+D	S E S P U E S	sespues	[después]	marked
+D	C O M I H I O N	comihion	[comisión]	marked
+D	M C A T O O	mcatoo	[McAdoo]	marked
+D	P E R H O N A L I D A D E S	perhonalidades	[personalidades]	marked
+D	A M B O H	amboh	[ambos]	marked
+D	E C C N O M I C A S	eccnomicas	[económicas]	marked
+D	P R C Y E C T O	prcyecto	[proyecto]	marked
+D	I N D I V I D O O S	individoos	[individuos]	marked
+D	D O N F I A N Z A	donfianza	[confianza]	marked
+D	M C A B O O	mcaboo	[McAdoo]	marked
+D	O O M I S I O N	oomision	[comisión]	marked
+D	C C O P E R A R	ccoperar	[cooperar]	marked
+D	R E A U U S T E	reauuste	[reajuste]	marked
+D	E X T E L I O R	extelior	[exterior]	marked
+D	D E S E A R R A	desearra	[desearía]	marked
+D	R	r	[ir]	marked
+D	C A H O	caho	[caso]	marked
+D	H A B I E R A	habiera	[hubiera]	marked
+D	R E C O N C C I M I E N T O	reconccimiento	[reconocimiento]	marked
+D	P U N T C	puntc	[Punto].	marked
+D	R U N T O	runto	[Punto].	marked
+D	M A G N I F I O O	magnifioo	[magnífico]	marked
+D	T U V O S	tuvos	[tuyos]	marked
+D	V	v	[y]	marked
+D	R E C O M E N O A D O	recomenoado	[recomendado]	marked
+D	P I N T O	pinto	[Punto].	marked
+D	R O R	ror	[por]	marked
+E	C O M P E N I A	compenia	[compañía]	marked
+E	T O N S T R U O S A S	tonstruosas	[monstruosas].	marked
+E	P C S I B L E	pcsible	[posible]	marked
+E	O L P I D A R	olpidar	[olvidar]	marked
+E	P R O N T M	prontm	[pronto]	marked
+E	E O N T R A	eontra	[contra]	marked
+E	M C X I C O	mcxico	[México].	marked
+E	P A N A N A	panana	[Panamá].	marked
+E	H A R D I I N	hardiin	[Harding]	marked
+E	B R O J N S V I L L E	brojnsville	[Brownsville],	marked
+E	L C S	lcs	[Los]	marked
+E	A M E R I C A N M S	americanms	[americanos]	marked
+E	R P U B L I C A N O S	rpublicanos	[republicanos]	marked
+E	A L A R O A D O S	alaroados	[alarmados]	marked
+E	T R R B A J A R	trrbajar	[trabajar]	marked
+E	P C R	pcr	[por]	marked
+E	C O N N L I C T O	connlicto	[conflicto]	marked
+E	? E X I O M	{?}exiom	[México]	marked
+E	C	c	[o]	marked
+E	N A O I O N E S	naoiones	[Naciones]	marked
+E	T E N D E N C I A H	tendenciah	[tendencias]	marked
+E	I O P S R I A L I S T A N	iopsrialistan	[imperialistas]	marked
+E	P U E T O	pueto	[Punto].	marked
+E	C U A L Q U U E R	cualquuer	[cualquier]	marked
+E	A O E R C A M I B N T O	aoercamibnto	[acercamiento]	marked
+E	P A R Q	parq	[para]	marked
+E	O E X I C O	oexico	[México]	marked
+E	P E B E R	peber	[deber]	marked
+E	O B S O R V A C I O N E S	obsorvaciones	[observaciones]	marked
+F	A R	ar	[al]	marked
+F	L I C E N C I E D O	licenciedo	[licenciado]	marked
+F	P A R K E D	parked	[Parker]	marked
+F	Q U	qu	[que]	marked
+F	? E	{?}e	[de]	marked
+F	E J E M P L M	ejemplm	[ejemplo]	marked
+F	C A I B I A D A	caibiada	[cambiada]	marked
+F	C A I D E R O N	caideron	[Calderón].	marked
+F	C R E R D O	crerdo	[creído]	marked
+F	I N D E C O I O S O	indecoioso	[indecoroso]	marked
+F	? A	{?}a	[la]	marked
+F	C A	ca	[ha]	marked
+F	A H A R R E A N D O C E	aharreandoce	[acarreándose]	marked
+F	S E G U R A M M N T E	segurammnte	[seguramente]	marked
+F	I N D Y D A B L E	indydable	[indudable]	marked
+F	H E C S O	hecso	[hecho]	marked
+F	R A R A	rara	[para]	marked
+F	A S U N T ?	asunt{?}	[asunto]	marked
+F	Y O R D	yord	[York]	marked
+F	Q T E	qte	[que]	marked
+F	K E	ke	[de]	marked
+F	U S T E O E S	usteoes	[ustedes].	marked
+F	I N G R A P A	ingrapa	[ingrata]	marked
+F	S P M A N A	spmana	[semana]	marked
+F	R E G R L S A R	regrlsar	[regresar]	marked
+F	M E X S C O	mexsco	[México]	marked
+F	F A R A	fara	[para]	marked
+F	Q N E	qne	[que]	marked
+G	S E N O F	senof	[señor]	marked
+G	O I	oi	[mi]	marked
+G	P R S M E R	prsmer	[primer]	marked
+G	N O R M B N	normbn	[Norman]	marked
+G	S U A S E C R E T A R B O	suasecretarbo	[subsecretario]	marked
+G	S L N P	slnp	[sino]	marked
+G	M ? X ? C O	m{?}x{?}co	[México].	marked
+H1	O N R E G O N	onregon	[Obregón]	marked
+H1	G O N S I D E R A	gonsidera	[considera]	marked
+I	H U H	huh	[sus]	marked
+I	S S N O	ssno	[sino]	marked
+I	Q A E	qae	[que]	marked
+I	? E	{?}e	[de]	marked
+I	A S U N T M S	asuntms	[asuntos]	marked
+I	M E X I C W N O S	mexicwnos	[mexicanos]	marked
+I	Q R E	qre	[que]	marked
+I	V S T A	vsta	[vista]	marked
+I	O I S I O N	oision	[misión]	marked
+I	F E R A A N D D	feraandd	[Fernando]	marked
+I	L P B O R	lpbor	[labor]	marked
+I	? E	{?}e	[de]	marked
+I	D E S ? R E S T I G I O	des{?}restigio	[desprestigio]	marked
+I	Q H E	qhe	[que]	marked
+I	D E P U R T A M E N T O	depurtamento	[Departamento]	marked
+I	R N P R E S E N T A L T E	rnpresentalte	[representante]	marked
+I	G E N E R A ?	genera{?}	[General]	marked
+I	T E N S A	tensa	[tenía]	marked
+I	C O N O C I M I E M T O	conocimiemto	[conocimiento]	marked
+I	R N A N U D A R A N S E	rnanudaranse	[reanudáranse]	marked
+I	R E L A C I O N E H	relacioneh	[relaciones]	marked
+I	E S C A S I I I M A	escasiiima	[escasísima]	marked
+I	D E P A R T A M O	departamo	[Departamento]	marked
+I	D I R T U A L O E N T E	dirtualoente	[virtualmente]	marked
+I	E N O R E G A	enorega	[entrega]	marked
+I	N A R T A	narta	[carta]	marked
+I	B E I N T I O C H O	beintiocho	[veintiocho]	marked
+I	I N O E D I A T A M E N T E	inoediatamente	[inmediatamente].	marked
+I	A P R O P S A D O	apropsado	[apropiado]	marked
+I	D O C U O R N T O	docuornto	[documento]	marked
+I	G O B S E R N O	gobserno	[gobierno]	marked
+I	M E X I C A R O	mexicaro	[mexicano]	marked
+I	N E C O N O C I M I E N T O	neconocimiento	[reconocimiento]	marked
+I	B E S P U E S	bespues	[después]	marked
+J	P U N U O	punuo	[Punto].	marked
+J	D I G H A	digha	[dicha]	marked
+J	C O N V E E C I D O	conveecido	[convencido]	marked
+J	S E M A M A	semama	[semana]	marked
+J	E M	em	[en]	marked
+J	D E V E S	deves	[Debes]	marked
+J	A O E P T A N D O	aoeptando	[aceptando]	marked
+J	R E C O N O C I M I E N T Q	reconocimientq	[reconocimiento]	marked
+J	R E C O N O O I E N D O	reconooiendo	[reconociendo]	marked
+J	P R I N C I P I O H	principioh	[principios]	marked
+J	A C U S T A D O S	acustados	[ajustados]	marked
+J	A H U N T O	ahunto	[asunto]	marked
+J	H U P L I C O T E	huplicote	[suplícote]	marked
+J	D I R S G I D A	dirsgida	[dirigida]	marked
+J	M E T I A N T E	metiante	[mediante]	marked
+J	A R R I G L O	arriglo	[arreglo]	marked
+J	C U E S I I O N E S	cuesiiones	[cuestiones]	marked
+J	P R I N C L P I O S	princlpios	[principios]	marked
+J	R E F I E R N	refiern	[refiera]	marked
+J	A S U A T O	asuato	[asunto]	marked
+J	F O R M C	formc	[forma]	marked
+J	C A T E G O R I ? A	categori{?}a	[categórica]	marked
+J	P R S N C I P I O S	prsncipios	[principios]	marked
+J	W I L S O M	wilsom	[Wilson]	marked
+J	I A	ia	[la]	marked
+J	A D M I N I S T R A G I O N	administragion	[Administración]	marked
+J	S L N O	slno	[sino]	marked
+J	S C B E R A N I A	scberania	[soberanía]	marked
+J	A S E G U R A T E	asegurate	[asegúrame]	marked
+J	A D M I N I S T R A O I O N	administraoion	[Administración]	marked
+J	I N I I S T E	iniiste	[insiste]	marked
+J	H U S	hus	[sus]	marked
+J	A D Q U I R S R	adquirsr	[adquirir]	marked
+J	P U N T M	puntm	[Punto].	marked
+J	P R O H I B I Q	prohibiq	[prohibió].	marked
+J	O I R A	oira	[Otra]	marked
+J	P R E S E N T A R I E	presentarie	[presentarse]	marked
+J	L O B G E	lobge	[Lodge]	marked
+J	C B L I G A D C	cbligadc	[obligado]	marked
+J	T R S U N F O	trsunfo	[triunfo]	marked
+K	T C M A R I A	tcmaria	[tomaría]	marked
+K	V A S H I N G T O N	vashington	[Washington]	marked
+K	V	v	[y]	marked
+K	E S T A S	estas	[estos]	marked
+K	F O R M A	forma	[Firma]	marked

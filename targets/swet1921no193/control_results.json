@@ -1,0 +1,128 @@
+{
+  "catalogue_id": 11199,
+  "target": "swet1921no193",
+  "order": "071",
+  "order_source": "Independently recovered ciphertext-only via Numba SA over w=14..34; David Oranchak (Issue #3005, Dec 2026) previously reported Order 071 on #11199 without a merged PR.",
+  "width": 20,
+  "digits": 486,
+  "pairs": 243,
+  "external_model": "lang/cache/de-modern.o4.ns.npy (order-4 German char LM, no spaces)",
+  "key_b2c": [
+    18,
+    1,
+    13,
+    2,
+    14,
+    15,
+    16,
+    8,
+    11,
+    5,
+    9,
+    19,
+    6,
+    7,
+    10,
+    12,
+    3,
+    17,
+    4,
+    0
+  ],
+  "observed_scores": {
+    "frozen_80_cell": -2.091524,
+    "extended_90_cell": -2.19714,
+    "extended_plus_62fi": -2.199662
+  },
+  "unmapped_pairs": {
+    "frozen_80_cell": 6,
+    "extended_90_cell": 4,
+    "extended_plus_62fi": 3
+  },
+  "controls_basis": "strictly unmodified scan-direct CAW-WBH I.301.8.660/1 pp. 60-61 under frozen 80-cell targets/swet1921_latin/key.tsv against lang/cache/de-modern.o4.ns.npy",
+  "random_key_5000": {
+    "n": 5000,
+    "mean": -4.500217,
+    "std": 0.234727,
+    "max": -3.594263,
+    "exceed": 0,
+    "z": 10.26
+  },
+  "shuffled_ct_5000": {
+    "n": 5000,
+    "mean": -4.50347,
+    "std": 0.236749,
+    "max": -3.588823,
+    "exceed": 0,
+    "z": 10.19
+  },
+  "key_redeal_5000": {
+    "n": 5000,
+    "mean": -5.543282,
+    "std": 0.325636,
+    "max": -4.469794,
+    "exceed": 0,
+    "z": 10.6
+  },
+  "sa_refit_20": {
+    "n": 20,
+    "restarts_per_null": 48,
+    "steps_per_restart": 25000,
+    "mean": -2.99584,
+    "std": 0.038226,
+    "max": -2.89955,
+    "exceed": 0,
+    "z": 23.66
+  },
+  "blind_crosscheck_N419": {
+    "wire": "targets/swet1921/reserve.json N419",
+    "frame": "NARA M316-044-0824",
+    "catalogue_id": 669,
+    "date": "1921-08-16",
+    "table": "frozen 80-cell targets/swet1921_latin/key.tsv",
+    "payload_digits": 584,
+    "fill": 1,
+    "raw_reserve_score_80": -2.622461,
+    "raw_reserve_random_key_5000": {
+      "n": 5000,
+      "mean": -4.504187,
+      "std": 0.243088,
+      "max": -3.732719,
+      "exceed": 0,
+      "z": 7.74
+    },
+    "scan_resolved_score_80": -2.605379,
+    "scan_resolved_random_key_5000": {
+      "n": 5000,
+      "mean": -4.506423,
+      "std": 0.247064,
+      "max": -3.578811,
+      "exceed": 0,
+      "z": 7.69
+    },
+    "plaintext_90": "dliathomaskopiazentralehertha.nachgruendlicherdur_beratungentscheidu_dassunterkeine_umstaendenmoe_lichistinsbeson_reinanbetracht._lebensbemngu?_diesechsundis_nfzigpolit_schenfldachtling__ieherzubri__.hoechstmoeg__sindeiniiesel__ausserorden__nefaelae.es_ussunbedingtim_moeglichkeitge_affenwerdenei_gedutzendkom_romitiertekae_pferbeieuchzu_terbringen.no_sigeerfahrungen_ogarmitdenbe_ennegatmiv.em_fangbestaetigen.sokoly"
+  },
+  "blind_crosscheck_12696": {
+    "catalogue_id": 12696,
+    "frame": "NARA M316-043-1198",
+    "date": "1921-07-16",
+    "table": "frozen targets/swet1921/key.tsv (Russian)",
+    "declared_digits": 488,
+    "intact_digits": 320,
+    "intact_pairs": 76,
+    "unknown_pairs": 0,
+    "mean_base_LLR": 0.1535,
+    "random_key_5000": {
+      "n": 5000,
+      "mean": -0.384065,
+      "std": 0.103101,
+      "max": 0.024605,
+      "exceed": 0,
+      "z": 5.21
+    }
+  },
+  "plaintext_80": "ankobe?kivonthomastelegrammevomdrittenerhalten.beri?tka?ktschieffmitzweiletztenkurickrengesandau.?nanzbeckichtmitdemletztenkurirabgegangen.einzelheitenuberbronslaisauftreteningeorgischenfragemomenisdunbekandt.lautwiene?berichthateranderkommissionderzweiundhalbinternatonaleerklarungenzurgeorgraschenfrage?geben.tschechenienachrichtigt.thomas",
+  "plaintext_90": "ankobeckivonthomastelegrammevomdrittenerhalten.beri?tkabaktschieffmitzweiletztenkurickrengesandau.?nanzbeckichtmitdemletztenkurirabgegangen.einzelheitenuberbronslaisauftreteningeorgischenfragemomenisdunbekandt.lautwiene?berichthateranderkommissionderzweiundhalbinternatonaleerklarungenzurgeorgraschenfrage?geben.tschechenienachrichtigt.thomas",
+  "plaintext_91_plus_62fi": "ankobeckivonthomastelegrammevomdrittenerhalten.beri?tkabaktschieffmitzweiletztenkurickrengesandau.finanzbeckichtmitdemletztenkurirabgegangen.einzelheitenuberbronslaisauftreteningeorgischenfragemomenisdunbekandt.lautwiene?berichthateranderkommissionderzweiundhalbinternatonaleerklarungenzurgeorgraschenfrage?geben.tschechenienachrichtigt.thomas",
+  "elapsed_seconds": 30.95
+}

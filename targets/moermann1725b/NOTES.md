@@ -1,6 +1,6 @@
 # Vienna, June-November 1725 (BayHStA, Gesandtschaft Wien 154): four Bavarian drafts read in part with the key of `moermann1725`
 
-Status: in progress; read in part. No page yet: the rest of the volume must first be searched for pages with words written above the numbers. The key frozen in `targets/moermann1725` was tested on this volume before anything was read. It passes on German pages without decipherment (-2.711 on 123 pairs, best of 200 shuffled keys -3.023) and on a French draft without decipherment (-2.692 on 74 pairs, best shuffled key -3.184). It agrees with **554 of 580** words and syllables written above the numbers in a German rescript and with **400 of 403** in a French letter. The four drafts give 835 cipher words: 763 sure, 42 probable, 6 supplied, 24 open. Before the update of 25 December 2026, which came after the tests, the sure words were 704.
+Status: in progress; read in part. No page yet: the rest of the volume must first be searched for pages with words written above the numbers. The key frozen in `targets/moermann1725` was tested on this volume before anything was read. It passes on German pages without decipherment (-2.711 on 123 pairs, best of 200 shuffled keys -3.023) and on a French draft without decipherment (-2.692 on 74 pairs, best shuffled key -3.184). It agrees with **554 of 580** words and syllables written above the numbers in a German rescript and with **400 of 403** in a French letter. The four drafts give 835 cipher words: 784 sure, 25 probable, 6 supplied, 20 open (27 December 2026). After the tests, two updates from words written above the numbers in Wien 156 raised the sure words from 704 to 763, then to 784.
 
 **The French is in the same code.** With a French model the frozen key passes; with a German one it fails. The French letter with words above its numbers settles it: the same numbers stand for the same syllables in both languages.
 
@@ -44,6 +44,38 @@ Letters from Munich to Mörmann in Gesandtschaft Wien 156 (`torring1726`, PR #39
 
 **A count corrected.** {Ihro Drl.} in the draft of 16 June is two cipher words; one had been counted as sure. The first count, 705 sure and 99 probable, should have been 704 and 100. `verification/COMPTES.txt` is the first count, left as it was; `verification/COMPTES-WIEN156.txt` is the new one, written by `verification/tools/relire156.py`. With the old key that program gives back the published decryption line for line.
 
+## Second update: more letters of Wien 156 (27 December 2026)
+
+**784 of 835 cipher words are now sure (0.938), against 763 (0.913).** The frozen key, the first tests and their hashes are unchanged.
+
+1. **Values already published in `torring1726`, not carried over before: +16 words.** Its second pass (images at 2000 pixels, two blind copies) has 267 *at*, 423 *Churfürst* ("S.A.E."), 485 *durchleichtig* ("Serenissime") and 785 *ministerium* above the numbers.
+2. **A new search of Wien 156: +5 words.** Seventy images with words above the numbers had not been copied. We looked for the numbers still probable or open here on 95 page halves, then had 46 strips copied twice, by agents without key or context.
+
+| Number | Written above it | Result |
+|---|---|---|
+| 72 | "ss" at 5 places, both copies | *ss*, not *s*; grade A; "ac-ce-ss-i-on", 3 words. Elsewhere: "ss" once (Wien 160), "s" once (Wien 156 image 091) |
+| 386 | "Puehl" (165 right), "Beul" (219 left), both copies | *Buol*, grade B, 2 words; the guess of `moermann1726` is confirmed |
+| 381 | "particulierement" / "particulierem?" (203 right) | the copies differ: {particulierement}, probable |
+| 356 | "aller", "tout", but once "ut" (052 right) | one place against, so {aller} stays probable |
+
+The numbers 102, 157, 250, 405, 415, 462, 553, 562, 563, 587, 608, 610, 653, 678, 680, 760, 772, 787, 827, 828, 1021, 1065 and 1166 were not found with a word above them. Single signs shaped like an A stand between clauses without a word above; the 4 of the French draft may be this sign, which is not shown.
+
+**Control.** On the strips, 2,285 of 2,319 places follow the key of `torring1726` (0.985; best of 200 shuffled keys 0.084).
+
+| Draft | Cipher words | Sure | Probable | Supplied | Open | Share sure |
+|---|---|---|---|---|---|---|
+| 16 June | 130 | 125 | 2 | 2 | 1 | 0.961 |
+| 1 August | 332 | 307 | 10 | 2 | 13 | 0.924 |
+| to Malknecht | 207 | 192 | 7 | 2 | 6 | 0.927 |
+| 3 November | 166 | 160 | 6 | 0 | 0 | 0.963 |
+| together | 835 | 784 | 25 | 6 | 20 | 0.938 |
+
+**What to keep in mind**
+- The rule was hashed before any of the 70 images was opened (`verification/wien156-second-search/GEL-0.txt`). It was then changed twice, before any copy: a search for the numbers replaced a full copy of all pages, to save work. The search may have missed places.
+- The rule expected *s* for 72 and did not say what to do if the words above gave another value. We took the rule of `moermann1726c` for new values. If 72 is left as probable, the total is 781 (0.935) and the draft of 3 November 157 of 166 (0.945), below 95%.
+- The copyists are agents of the same model (Claude). No person has checked them. The author of the rule knew the key.
+- The two drafts above 95% keep the state "read in part"; changing it is left to the maintainers.
+
 ## Test
 
 Protocol, frozen key and programs were hashed before any image was opened (`verification/GEL-0.txt`), the copies before any program read them (`GEL-1.txt`, `GEL-2.txt`). Local hashes, no outside time stamp.
@@ -69,7 +101,7 @@ Agreement of the two blind copies: 1405 numbers of 1413 and 1414 on the drafts, 
 
 ## Key (`key.tsv`)
 
-336 numbers: the 300 of `moermann1725` and 36 new ones. The list below is the state at the time of the tests; the update above says what has changed since.
+338 numbers: the 300 of `moermann1725` and 38 new ones. The list below is the state at the time of the tests; the two updates above say what has changed since.
 
 - **Confirmed here by a word written at the time, eight guesses of `moermann1725`:** 37 *l*, 100 *y*, 150 *ho*, 225 *ua*, 265 *ar*, 275 *el*, 752 *leben*, **1082 *Sinzendorff***.
 - **New, from words above the numbers (22):** 68, 76, 80, 85, 88, 116, 155, 177, 185, 187, 268, 333, 351, 623, 661, 712, 754, 800, 1111 in this volume. Three more, 576 *geheim*, 756 *Lehen* and 781 *mein*, were first guessed from the drafts and then found above the numbers in other letters: Wien 136, image 28, and the letter of 30 December 1725 in Wien 153. 756 and 781 are pale and graded C.
@@ -84,7 +116,7 @@ Agreement of the two blind copies: 1405 numbers of 1413 and 1414 on the drafts, 
 
 ## Readings
 
-In `reading/`, words in bold are in cipher. Every probable or supplied word is counted as a hole (`verification/COMPTES-WIEN156.txt`):
+In `reading/`, words in bold are in cipher. Every probable or supplied word is counted as a hole. This table is the count of 25 December (`verification/COMPTES-WIEN156.txt`); the present count is in the second update above:
 
 | Draft | Cipher words | Sure | Probable | Supplied | Open | Share sure | With the probable ones |
 |---|---|---|---|---|---|---|---|
@@ -125,9 +157,10 @@ The doubtful numbers, each looked at on the enlarged image after two blind copie
 
 ## Remaining gaps
 
-- Values still given from the context (Befelch, Churfürst, durchleichtig, französisch, General, gnedigst, freind ...) - blocker: workable; letters with words above the numbers may confirm them.
-- 785 and 857, a blurred word and two readings that conflict - blocker: workable; larger images of Wien 156 may settle them.
-- 381, 386, 405, 462, 563, 608, 653, 678, 680, 772, 787, 827, 828, 1065, and 4 and 9 - blocker: open-codes.
+- Values still given from the context (Befelch, französisch, General, gnedigst, freind ...) - blocker: workable; letters with words above the numbers may confirm them.
+- 857, two readings that conflict - blocker: workable.
+- 381 and 356, probable - blocker: workable; a person who looks at Wien 156 images 203 right and 052 right may settle them.
+- 405, 462, 563, 608, 653, 678, 680, 772, 787, 827, 828, 1065, and 4 and 9 - blocker: open-codes.
 - Rest of Wien 154 (images 001-022, 026-033, 155 right-156, 157-193) - blocker: workable; not transcribed.
 - Dispatches as received in Munich - blocker: needs-physical-access; not online.
 - Printed studies not seen (Rosenlehner 1906, Braubach, Hüttl) - blocker: workable; Rosenlehner used originals received in Munich and may give parts of these texts.

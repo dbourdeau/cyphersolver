@@ -155,8 +155,17 @@
   "fraction_read_method": "measured",
   "fraction_read_source": "cipher.txt with key.tsv: 42 of 45 signs have a value",
   "fraction_read_unit": "tokens",
-  "verification": ["none"],
+  "verification": ["independent verification"],
   "provenance": "project",
+  "credits": [
+   {
+    "who": "nithinnagarajan",
+    "role": "verification",
+    "date": "2026-12-27",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4490",
+    "note": "With Claude: the 45 signs copied and the key sought again blind from the image; 41 of 45 signs and four of the words agree; the supplied sigma of the first word withdrawn on this advice."
+   }
+  ],
   "key_file": "key.tsv",
   "gaps": [
    {
@@ -190,6 +199,6 @@
     }
    }
   ],
-  "notes": "Nine words, one open: read under the rule for texts of fewer than 40 words (at most two holes). Transcription and reading by the model; no person has checked it."
+  "notes": "Nine words, one open: read under the rule for texts of fewer than 40 words (at most two holes). Transcription and reading by the model; checked again by a contributor's AI agent (issue #4490); no person has checked it."
  }
 }

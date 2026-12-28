@@ -1,0 +1,22 @@
+# SWET-Latin Radiogram No. 422 (8 August 1921) -- Catalogue #9042
+# Archival witness: CAW-WBH (Warsaw), NDWP Division II, I.301.8.660, part 3, PDF p. 34 and p. 33 (top line)
+#   (https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf#page=34)
+# Header on p. 34: Moscou nr. 132 w 65. le 8/8 15/20 polpred Berlin = nr. 422 swet
+# Closing on p. 33 (top line): 70000 8 august 1921 nr 4988/s przyjal st. szer. Kowalski
+# Visually verified against native CAW-WBH scans 660_3_p034.jpg and 660_3_p033.jpg (top line):
+#   - All-odd opener 71357 -> SWET-Latin table.
+#   - The 6-group run (40257 37126 26522 72708 13619 57565) is written twice consecutively (L01 g7..L02 g1
+#     and L02 g2..g7), leaving 31 groups before counter 00025 instead of 25; preserved verbatim here and
+#     deduplicated mechanically in replay.py.
+#   - L03 g4 is written with 4 digits (2475, with 4 written over a struck figure); replay.py pads 247?5.
+#   - L06 g3 (2?264, overwritten 2nd digit) and L06 g5 (3750?, stacked 2 over 5; 37502 -> b=082) kept as ?.
+
+Ciphertext groups:
+71357 94662 11520 25124 76652 56207 40257 37126 26522 72708 13619
+57565 40257 37126 26522 72708 13619 57565 01380 73926 85519
+92264 87558 25634 2475 28578 41200 04580 33706 68652 03778
+00025 77535 72007 92732 20277 36699 69321 44989 95965 35092
+09581 84509 55612 91335 67271 36692 44868 17743 89551 13734
+90851 22262 2?264 53557 3750? 34186 70000
+
+Signature: 8 august 1921 nr 4988/s przyjal st. szer. Kowalski
