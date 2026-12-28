@@ -1,0 +1,159 @@
+{
+ "schema_version": 1,
+ "target": "ohiggins1823",
+ "title": "Bernardo O'Higgins to Jose de San Martin, Valparaiso, 10 April 1823 (43 number groups in a printed letter): even numbers in alphabetical order, key rule found and the passage read",
+ "documents": [
+  {
+   "id": "10apr1823",
+   "read": "read",
+   "shelfmark": "Documentos del Archivo de San Martin, V, p. 522 (Internet Archive archivodesanmartin, volume 5, image 0529)",
+   "date": "10 April 1823",
+   "year": 1823,
+   "country": "Chile",
+   "route": "Bernardo O'Higgins (Valparaiso) to Jose de San Martin",
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "Neither a clear text nor a key is printed."
+   },
+   "length": {
+    "tokens": 43,
+    "distinct": 15,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Internet Archive scan of the printed edition, image 0529",
+    "image_quality": "good",
+    "notes": "All 43 groups checked on the page image by Claude agents (the OCR had 30 for 50 and 34 for 24); no person checked them."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Even numbers in alphabetical order: value = 16 + 2 x rank in the Spanish alphabet (a 16, b 18 ... z 68); one number per letter.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 15,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "partial",
+  "doubled_letters": "written twice",
+  "notes": "36 in \"los\" is probably a misprint for 56. Letters not used in the passage are deduced from the rule, not attested."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Draft of the repository hunt of 23 Dec 2026 (print_runs); no earlier reading known elsewhere",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Brice Dudout directed the work and supplied the sources; the reading and the measure were made by Claude agents.",
+  "tools": [
+   "hand analysis of the repeated groups",
+   "n-gram language model (measure)"
+  ],
+  "models": [
+   "unknown"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "access",
+   "what": "Page images of the Internet Archive scan of the printed edition looked at; all groups checked on them.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Groups transcribed from the page images (transcription.txt) and hashed before any measure.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "hypothesis",
+   "what": "Rule value = 16 + 2 x rank in the alphabet taken from \"los reales\" (9 groups), tested on the other 34 groups.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "A one-parameter alphabetical rule was taken from the nine groups of \"los reales\" and holds on the other 34.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md: 12 of 12 cipher words read",
+  "fraction_read": 1.0,
+  "verification": [
+   "matched control"
+  ],
+  "provenance": "project",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "transcription, key rule and reading prepared with Claude agents",
+    "date": "2026-12-28"
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "all",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "es",
+    "summary": "O'Higgins tells San Martin that what the go-between said about the \"known\" reales is true and that he will do as asked: half, and the other half for his journey.",
+    "read_share": 1.0,
+    "cipher_words": 12,
+    "holes": 0,
+    "floor_used": true,
+    "cipher_markup": "**"
+   }
+  ],
+  "notes": "Measure (CRITERION.md, hashed before, one pass): 34 of 34 groups agree, best control 0.265; word coverage 0.529 against 0.118. The rule had been noticed on the whole passage before the criterion, so the test was not blind. See NOTES.md."
+ }
+}
