@@ -1,0 +1,56 @@
+# Lbs 2121 4to f. 65r: blind copy, COPY ONLY. Labels as in l2121_sign_inventory.md (shared with 115v).
+# Line A = lineA_left + lineA_right_cursor (end checked in lineA_end, which has no cursor). Overlap: A.12 and A.13 appear at the right edge of _left and the left edge of _right_cursor; counted once. A.21 is under the cursor in _right_cursor and is read from _end.
+# Line B = lineB_left + lineB_mid + lineB_right. Overlaps: B.10-B.13 are in _left and _mid; B.13-B.20 are in _mid and _right; counted once. B.21-B.24 (in _right only) are in fainter ink.
+id	source	label	shape	alternatives / notes	confidence
+A.1	left	B	B		high
+A.2	left	I.	staff with a dot touching its top	alt: I with a knob	medium
+A.3	left	R	R		high
+A.4	left	I.	staff with a separate dot above; slight foot curl		high
+A.5	left	⋔	staff through an arch; the top of the staff looks split or forked		high
+A.6	left	7	7 with a crossbar		high
+A.7	left	Qℓ	staff with a loop on the left and a wide top bar		high
+A.8	left	Л	Л		high
+A.9	left	λ	staff (crossed top) with a leg from mid-height down-right		high
+A.10	left	λ	as A.9		high
+A.11	left	ᚴ~	staff with a curved arm rising from lower mid-height to the top right		high
+A.12	left+right	I	staff with a curl to the right at the foot	in both captures; counted once; alt: separate "staff with foot curl" sign	medium
+A.13	left+right	ψs	small Ψ- or w-like mark written at mid-height between signs (superscript?)	in both captures; may be an insertion or correction mark rather than a letter	low
+A.14	right	T	T		high
+A.15	right	Л	Л		high
+A.16	right	λ	staff with a leg from mid-height down-right; knob at the top		high
+A.17	right	7	7 whose crossbar is drawn as a small oval		high
+A.18	right	Л	Л with a top bar		high
+A.19	right/end	Λ	inverted V: a slanting stroke from top to bottom left, and a leg from its middle to bottom right	not λ: the main stroke slants and the junction is lower	medium-high
+A.20	right/end	2Lb	staff with two short bars on the left at mid-height		high
+A.21	end	⋔	staff through a small arch in its lower half	covered by the cursor in _right_cursor; clear in _end	high
+A.22	right/end	ϕ	staff with a ring at mid-height		high
+A.23	right/end	Ψ	Ψ		high
+A.24	right/end	B	staff with two faint bowls on the right	upper bowl very faint; alt: of / b	medium
+A.25	right/end	ϕ	staff with a large faint ring at mid-height		medium
+A.26	right/end	I	plain staff		high
+A.27	right	?	very faint stroke after A.26, near the gutter	possibly nothing	low
+B.1	left	ᚴ⊥	staff with an arm rising up-right from mid-height and a base bar running right from the foot		high
+B.2	left	þ	staff with a bowl on the right at mid-height and a short cross-stroke low on the staff		medium-high
+B.3	left	Л	Л (arc ending in a foot curl)		high
+B.4	left	ſ	staff whose top hooks over to the right (long-s-like)	alt: I with a top flourish	medium
+B.5	left	R	R		high
+B.6	left	Qℓ	staff with a loop on the left in the upper half and a curved top		high
+B.7	left	C	C-curve with a hook at the bottom	alt: Л without its staff	medium
+B.8	left	ᚴ⊥	staff, arm curving from the top right down to mid-staff, base bar to the right		medium-high
+B.9	left	Л	Л		high
+B.10	left+mid	I	plain staff, knob at the top		high
+B.11	left+mid	Z	Z: wavy top stroke ending in a short upright knob at the right, diagonal down to the left, base bar		high
+B.12	left+mid	R	R		high
+B.13	left+mid+right	ᚴ⊥	staff, base bar to the right, arm rising to the top right ending in a small hook		medium-high
+B.14	mid+right	ſ	stroke hooking over at the top right and running down, with a small blob/loop at its mid-left	the blob might be a separate dot	medium
+B.15	mid+right	Z	smaller Z/7: top stroke with a knob, diagonal down, foot curling right	alt: 7 without a crossbar	medium
+B.16	mid+right	R	R		high
+B.17	mid+right	R	R		high
+B.18	mid+right	þ	staff with a bowl at the upper right and a cross-stroke near the foot		medium-high
+B.19	mid+right	Л	Л		high
+B.20	mid+right	ſ	staff with a bulge or hook at the top right		high
+B.g1	right	gap	space before the fainter group		high
+B.21	right	8	two stacked loops with a tail (8- or &-like), fainter ink	alt: S / ß	medium
+B.22	right	7o	slanting stroke with a hook over the top to the left (7 without a crossbar), faint	alt: ſ	medium
+B.23	right	a?	very faint a/d-like loop with an ascender, a dot or star above, and a lead-in stroke from the lower left	alt: λ, d, ä	low
+B.24	right	⋔	large faint arch with an inner staff, just before the gutter	alt: ∩ / A-like	low

@@ -1,0 +1,75 @@
+# Lbs 2121 4to f. 115v: blind copy, COPY ONLY (no decoding). Inputs: blind_inputs/L2121_115v_line1/2/3.png. x = pixel position in the input image (2904 px wide).
+# Labels are defined in l2121_sign_inventory.md. The same label means I judge the shapes identical.
+# Seam: no repeated sign is visible at about 45% (x ~1300) on any line. Signs at the seam: 1.11 I., 2.9 I. and 3.9 ⋔. On line 2 a pixel discontinuity runs through 2.9 at x=1320, and its staff looks doubled: the two captures overlap there, and I count it once. Line 1 has a sharp pixel discontinuity at x~1662 (in 1.14). 1.13 and 1.14 are two adjacent ◇f signs; their diamonds differ in size, so I count them as two signs, not one sign shown twice. Possible seam duplicate: flagged.
+id	x	label	shape	alternatives / notes	confidence
+1.1	73	I	plain staff, faint, at the left edge	may be the remains of a damaged sign	low
+1.2	205	Lb	staff with one short bar on the left at mid-height		high
+1.3	315	λ	staff with a branch leaving it about one third down and running down-right to the baseline; small knob/cross at the top		high
+1.d1	370	⁝	three dots one above another (divider)		high
+1.4	455	◇f	staff with a large diamond at the foot		high
+1.5	590	T	T with a wide top bar		high
+1.6	740	ϕ	staff with a ring round it at mid-height; small top bar		high
+1.7	855	I	staff with a knobbed/small crossed top	could be a separate "staff with small cross at top" if the knob matters	medium
+1.8	960	λ	as 1.3, knobbed top		high
+1.d2	1010	⁝	three dots (divider)		high
+1.9	1085	P	staff with a bowl at the top right (bowl slightly detached); a dot inside or next to the bowl		high
+1.10	1215	R	R		high
+1.11	1310	I.	staff with a separate dot above	at the nominal seam	high
+1.12	1410	Ψ	Ψ: two arms rising from the staff		high
+1.13	1545	◇f	staff with a large diamond at the foot		high
+1.14	1650	◇f	staff with a smaller diamond at the foot	pixel discontinuity at x~1662: possible seam duplicate of 1.13, but the diamonds differ, so counted separately	medium
+1.15	1745	2Lb	staff with two short parallel bars on the left at mid-height (just crossing the staff)		high
+1.16	1830	λ	as 1.3		high
+1.d3	1930	⁝	three dots (divider)		high
+1.17	2030	Л	arc from the top of the staff curving down-left to a foot curl, plus the staff (Л shape)	two signs (reversed J + staff) is possible, but the arc and the staff join at the top	medium-high
+1.18	2190	Qℓ	staff with a loop on the LEFT at mid-height and a top bar (like a mirrored q / 9)		high
+1.19	2300	ϕ	staff with a ring round its lower middle	ring lower than at 1.6	high
+1.20	2380	of	staff with a ring at the foot (ring centred)		high
+1.21	2470	of	staff with a ring at the foot (ring a little to the right, b-like)		high
+1.22	2590	Л	as 1.17		high
+1.23	2720	of	staff (knob at the top) with a ring at the foot		high
+1.24	2830	Lb	staff with a short bar on the left at mid-height, faint, at the right edge		medium
+2.1	215	⋔	staff passing through an arch whose legs run down to the baseline (inverted-Ψ-like)		high
+2.g1	300-400	gap	wide space (word gap?)		high
+2.2	420	B	B		high
+2.3	540	Lb	staff with one short bar on the left at mid-height		high
+2.4	650	K	K: staff, arm curving up-right, leg down-right		high
+2.5	825	Ψ	Ψ		high
+2.6	955	ϕh	staff with a ring at mid-height, top cap, and a small L-shaped hook at the foot	possibly just ϕ with a foot flourish	medium
+2.7	1075	7	7 with a short crossbar on the stem		high
+2.8	1225	R	R		high
+2.9	1310	I.	staff with a dot above; staff looks doubled	AT THE SEAM: pixel discontinuity at x=1320; counted once; neither neighbour is a staff, so it is not a copy of one	medium
+2.10	1385	ϕ	staff with a ring at mid-height, top cap		high
+2.11	1490	T	T		high
+2.12	1610	T	T		high
+2.13	1730	⋔	staff through a wide arch (larger than 2.1)		high
+2.g2	1800-1900	gap	space (word gap?)		medium
+2.14	1935	2Lb	staff with two short bars on the left at mid-height		high
+2.15	2030	P	P (staff with a bowl at the top right)		high
+2.16	2200	star6	big six-armed star (X crossed by a horizontal bar; small ticks at the arm ends)		high
+2.17	2390	ϕ	staff with a ring at mid-height		high
+2.18	2510	ᚴ~	staff with a curved arm rising from mid-height to the top right (no lower leg)	Y-like / k-rune-like	high
+2.19	2620	⋔	staff through a small arch		high
+2.20	2770	R	R with a dark stem and a fainter bowl and leg	the bowl may not touch the stem: possibly I + R	medium
+3.0	130-160	?	faint traces at the torn left edge	possibly a lost sign	low
+3.1	230-300	Л	staff with a very faint arc on its left	alt: plain I (if the arc is a stain)	low
+3.2	420	λ	staff (top cap) with a leg from about one third down running down-right		high
+3.3	520	Л	Л		high
+3.d1	620	:	two dots (divider)		high
+3.4	710	of	staff (knob at the top) with a ring at the foot		high
+3.5	795	I	staff, thickened low, with a tiny hook at the foot	alt: separate "staff with small foot loop"	medium
+3.6	900	Л	Л, foot ending in a dot/curl		high
+3.7	1040	Ł⊥	slanting staff crossed near its top by a diagonal running from upper left to mid-right, and a base bar at the foot		medium-high
+3.8	1190	ᚴ~	staff with a curved arm rising from mid-height to the top right		high
+3.9	1310	⋔	staff (knob at the top) through an arch	at the nominal seam; no duplicate seen	high
+3.10	1460	R	R		high
+3.11	1610	of	staff (crossed knob at the top) with a ring at the foot		high
+3.12	1700	I	plain staff		high
+3.13	1775	C	C-curve: a hooked top, curving down-left, then running down-right to the baseline; not joined to 3.12	alt: 3.12 + 3.13 = one K with detached arms	medium
+3.14	1900	R	R		high
+3.15	1990	I	plain staff		high
+3.16	2100	ᚴ~	staff with a curved arm rising from mid-height to the top right, knob at the arm's end	alt: P with an open bowl	medium-high
+3.17	2215	Л	Л		high
+3.18	2340	7	7 with a crossbar		high
+3.g1	2400-2640	gap	wide space		high
+3.19	2710	mono	monogram: tall staff with a ring at the foot, an S/G-curve wound round the staff, and short bars at mid-left	may be a closing flourish or a ligature, not a letter	medium

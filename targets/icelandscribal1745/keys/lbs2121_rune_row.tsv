@@ -1,0 +1,29 @@
+# The rune row of Lbs 2121 4to (65r line A and 115v), with the source of each value. Labels are shape names used in transcription.tsv.
+# std  = the value of this shape in the standard later Icelandic rune row (keys/runes_standard.md)
+# ana2 = value by analogy of shape with a standard rune, supported by words on both leaves (except STAFF_BAR1L: 115v only)
+# rec2 = value recovered from non-crib words on both leaves (65r A and 115v)
+# rec1 = value recovered inside one passage only: NOT counted on the strict figure
+# crib = value fixed only by the record's name in the same passage: NOT counted
+label	shape	value	source	words that fix it
+STAFF / ᛁ	plain staff	i, j	std	byrjuð, fimtanda, Jón, Steingrímsson
+STAFF_BAR2L	staff with two short bars on the left (ᚮ)	o	std	Steingrímsson, nóvember, og
+STAFF_BAR1L	staff with one short bar on the left	ó	ana2 (one-branch ᚮ)	Jón, bók
+LAMBDA	staff with a stroke down-right (ᚿ)	n	std	þann, fimtanda, Jón, Stein, ana
+LAMBDA_M	Λ (symmetric)	n	rec1	nóvember (65r A 19)
+T	T (ᛏ)	t	std	fimtanda, Steingrímsson, rjettu
+R	R (ᚱ)	r	std	byrjuð, grím, rjettu, hefur, sjálfur, skrifað
+B	B (ᛒ)	b	std	byrjuð, nóvember, bók
+PSI	Ψ (ᛘ)	m	std	fimtanda, nóvember, grím, með
+FEOH	staff with two branches rising right (ᚠ)	f	std	fimtanda, hefur, sjálfur, skrifað
+STAR6	six-armed star (ᚼ)	h	std	hefur
+K	K	k	std	bók, skrifað
+RING_MID / RING_LOW	staff through a ring	e	ana2 (dotted i ᛂ, ring for the dot)	nóvember (65r); Stein, þessa, með, rjettu, hefur (115v)
+SEVEN_BAR	7 with a cross-bar	ð	ana2 (dotted t ᛑ)	fimtanda (65r); skrifað (115v)
+THORN_M	mirrored P with a top bar	þ	ana2 (mirrored ᚦ)	þann (65r); þessa (115v)
+SEVEN	7	ð	rec2	byrjuð (65r); með (115v)
+PI_A	Л: S-curve and staff	a	rec2	þann, fimtanda (65r); á, þessa, ana, sjálfur, skrifað (115v)
+ARCH_FOOT	staff standing in an arch	u, v	rec2	byrjuð, nóvember (65r); bók-u, rjettu, hefur, sjálfur (115v)
+RING_FOOT	staff ending in a round loop	s	rec1 (115v; the same shape is s in Lbs 526 8vo 137v, read there only by the sense)	þessa, sjálfur, skrifað
+P_DOT	P with a dot in the bowl	g	rec1	og (Steingrímsson is the crib)
+L_FOOT	staff with an up-left stroke and a foot bar	l	rec1	sjálfur
+DIAMOND_FOOT	staff ending in a diamond	s	crib	Steingrímsson only

@@ -1,0 +1,168 @@
+# Main transcription (Claude Opus 5.5, 28 Dec 2026), from the screen captures in sources/raw/iceland_scribal_2026-12-28/ and sources/raw/lang_century_scan2_2026-12-27/.
+# Sign labels (shape names, not values) are used for the non-Latin signs so that decode.py maps them by a named table:
+#   STAFF=plain vertical staff; STAFF_BAR1L=staff with one short bar on the left; STAFF_BAR2L=staff with two short bars on the left (ᚮ-like);
+#   LAMBDA=staff with a stroke from upper/mid staff down-right to the baseline (ᚿ-like); LAMBDA_M=the same mirrored (stroke down-left);
+#   DIAMOND_FOOT=staff ending in a diamond; RING_FOOT=staff ending in a round loop; RING_FOOT_DOT=the same with a dot above;
+#   RING_MID=staff through a ring at mid-height; RING_LOW=staff with a ring/half-ring low on the left and a cross-bar;
+#   ARCH_FOOT=staff standing in an arch (inverted-U foot); PI_A=Л-shape (S-curve + staff, an A without its bar);
+#   THORN_M=mirrored P / q-shape with a top bar (bowl on the left of the staff); P_DOT=P with a dot in the bowl; P=plain P;
+#   FEOH=staff with two branches rising right (ᚠ); PSI=Ψ (ᛘ); STAR6=six-armed star (staff crossed by an X); SEVEN=7-shape; SEVEN_BAR=7 with a cross-bar;
+#   ZIGZAG=step/zig-zag s (ᛋ); Latin capitals B, R, T, K as drawn.
+# Preferred reading first; alternatives the image allows after '|'. '?' = doubtful. '[...]' = damaged/lost. ':' = divider written by the scribe.
+# This file was written before decode.py was run. Note on process: while copying Lbs 2121 I recognised several words (Jón, Steingrímsson, skrifað) in my head; the sign shapes below were nonetheless copied from the image, and the blind copy by the helper agent (blind_out/) is the independent control.
+note	witness	line	pos	sign	alternatives	comment
+LBS526	137v	1	1	ᛁ	ᛏ?	first copy 27 Dec (lang_century_scan2 REPORT Part A), unchanged
+LBS526	137v	1	2	ᚮ	ᛂ	two strokes on the left of the staff
+LBS526	137v	1	3	ᚿ	ᛚ	λ shape
+LBS526	137v	2	1	ᚵ	ᚠ|crossed k|ᚦ	open top right, bar across the staff
+LBS526	137v	2	2	ᚢ
+LBS526	137v	2	3	ᛑ	ᛐ	staff, top branch, cross-stroke
+LBS526	137v	2	4	ᛘ
+LBS526	137v	2	5	ᚢ
+LBS526	137v	2	6	ᚿ	ᛚ
+LBS526	137v	2	7	ᛑ	ᛐ
+LBS526	137v	2	8	RING_FOOT		not in the standard rune table; one shape only
+LBS526	137v	3	1	ᛋ	ZIGZAG
+LBS526	137v	3	2	ᚮ	ᛂ
+LBS526	137v	3	3	ᚿ	ᛚ
+IB25	2v	1	1	Ι	I|l|J	clear "ritaði" before it
+IB25	2v	1	2	ω	w
+IB25	2v	1	3	ν	v|r	Greek cursive nu
+IB25	2v	2	1	ᛁ	/
+IB25	2v	2	2	ᚮ	ǂ|ᛂ	the first copy (27 Dec) read the pair 2.1+2.2 as "ǂH"
+IB25	2v	2	3	ᚿ	λ|ᛚ
+IB25	2v	2	4	ᛋ	5|ς
+IB25	2v	3	1	σ	S|s	with a curl above
+IB25	2v	3	2	ω	w|a
+IB25	2v	3	3	ν	v|r
+IB25	4v	1	1	Ι	I|l
+IB25	4v	1	2	ω	w
+IB25	4v	1	3	ν	v|r
+IB25	4v	2	1	ᛁ
+IB25	4v	2	2	ᚮ	ǂ
+IB25	4v	2	3	ᚿ	λ
+IB25	4v	2	4	ᛋ	5
+IB25	4v	3	1	σ	s̃|5	mark above
+IB25	4v	3	2	ο	a|ω
+IB25	4v	3	3	ν	r|v
+JS61	42r	1	*	7.4.1.17. S9.13̄.9. U1.6.9.13̄. Sú U1.17. k21.9.13̄=		"S9" may be "Sg"; "U" may be "C"; 13̄ = 13 with overline
+JS61	42r	2	*	1. u12̄. k21.1.4.1.17. m14.18. K1.12̄.2.1. S10.9.13=		"m14.18" could be "m14.1.8"? (read as 14 18); 12̄ overline
+JS61	42r	3	*	9. U1.6.9.13.13. — 2.D.18.		"D" = the looped 2 of 39v "2.2.18"? or D
+JS61	39v	sig	*	2.2.18.		after the Stökur
+JS61	42v	sig	*	2.2.		end of verse
+JS61	58v	sig	*	2.2. | 1+1.1+1		two verse signatures
+L2121	65r	A	1	B
+L2121	65r	A	2	ᛁ	i (dot above)
+L2121	65r	A	3	R
+L2121	65r	A	4	ᛁ	dotted staff (ᛂ?)
+L2121	65r	A	5	ARCH_FOOT
+L2121	65r	A	6	SEVEN
+L2121	65r	A	7	THORN_M	q|d
+L2121	65r	A	8	PI_A
+L2121	65r	A	9	LAMBDA	K without upper arm
+L2121	65r	A	10	LAMBDA
+L2121	65r	A	11	P	FEOH|P_DOT	bowl at the top right; dot not visible
+L2121	65r	A	12	ᛁ	small raised sign after it (w-like, perhaps a small PSI)
+L2121	65r	A	12a	PSI?	w|small mark	raised, small; doubtful
+L2121	65r	A	13	T
+L2121	65r	A	14	PI_A
+L2121	65r	A	15	LAMBDA	K
+L2121	65r	A	16	SEVEN_BAR
+L2121	65r	A	17	PI_A
+L2121	65r	A	18	ᛁ	divider?	tall capped staff before a gap
+L2121	65r	A	19	LAMBDA_M	Λ
+L2121	65r	A	20	STAFF_BAR2L
+L2121	65r	A	21	ARCH_FOOT	Ж (cursor in one capture)
+L2121	65r	A	22	RING_MID
+L2121	65r	A	23	PSI
+L2121	65r	A	24	B	faint
+L2121	65r	A	25	RING_MID	faint
+L2121	65r	A	26	R?	two faint staffs	faint
+L2121	65r	ANNO	*	A NN O (Fraktur capitals) ; small digits 1 7 4 5 under them		the 27 Dec scan took the NN for cipher numerals; they are Fraktur N (curl + stem), as in the Fraktur text above
+L2121	65r	B	1	L
+L2121	65r	B	2	þ	ꝥ
+L2121	65r	B	3	M
+L2121	65r	B	4	R
+L2121	65r	B	5	G	9
+L2121	65r	B	6	C
+L2121	65r	B	7	L
+L2121	65r	B	8	M
+L2121	65r	B	9	Z	T with hooked foot|Ʒ
+L2121	65r	B	10	R	K?
+L2121	65r	B	11	L	L with small flag
+L2121	65r	B	12	S?	ſ with top loop|P mirrored
+L2121	65r	B	13	N	ᴎ
+L2121	65r	B	14	R
+L2121	65r	B	15	R
+L2121	65r	B	16	þ	ꝥ
+L2121	65r	B	17	M
+L2121	65r	B	18-21	[faint group: Fraktur N? + 3 signs]		lighter ink, like the 1745 digits; not copied sign by sign
+L2121	115v	1	1	[STAFF]	faint	left edge, faded
+L2121	115v	1	2	STAFF_BAR1L
+L2121	115v	1	3	LAMBDA
+L2121	115v	1	:	:
+L2121	115v	1	4	DIAMOND_FOOT
+L2121	115v	1	5	T
+L2121	115v	1	6	RING_MID
+L2121	115v	1	7	ᛁ
+L2121	115v	1	8	LAMBDA
+L2121	115v	1	:	:
+L2121	115v	1	9	P_DOT	P
+L2121	115v	1	10	R
+L2121	115v	1	11	ᛁ	dotted
+L2121	115v	1	12	PSI
+L2121	115v	1	13	DIAMOND_FOOT
+L2121	115v	1	14	DIAMOND_FOOT	smaller
+L2121	115v	1	15	STAFF_BAR2L
+L2121	115v	1	16	LAMBDA
+L2121	115v	1	:	:
+L2121	115v	1	17	PI_A
+L2121	115v	1	18	THORN_M
+L2121	115v	1	19	RING_LOW	RING_MID
+L2121	115v	1	20	RING_FOOT
+L2121	115v	1	21	RING_FOOT
+L2121	115v	1	22	PI_A
+L2121	115v	1	23	RING_FOOT_DOT
+L2121	115v	1	24	[STAFF_BAR1L?]	faint	at the right edge
+L2121	115v	2	1	ARCH_FOOT
+L2121	115v	2	2	B
+L2121	115v	2	3	STAFF_BAR1L
+L2121	115v	2	4	K
+L2121	115v	2	5	PSI
+L2121	115v	2	6	RING_MID	with a bar below
+L2121	115v	2	7	SEVEN
+L2121	115v	2	8	R
+L2121	115v	2	9	ᛁ	dotted
+L2121	115v	2	10	RING_MID
+L2121	115v	2	11	T
+L2121	115v	2	12	T
+L2121	115v	2	13	ARCH_FOOT
+L2121	115v	2	14	STAFF_BAR2L
+L2121	115v	2	15	P_DOT
+L2121	115v	2	16	STAR6
+L2121	115v	2	17	RING_MID
+L2121	115v	2	18	FEOH
+L2121	115v	2	19	ARCH_FOOT
+L2121	115v	2	20	R
+L2121	115v	3	1	[PI_A?]	faint curve + staff	paper loss at the left edge; a sign before it may be lost
+L2121	115v	3	2	LAMBDA	K
+L2121	115v	3	3	PI_A
+L2121	115v	3	:	:
+L2121	115v	3	4	RING_FOOT
+L2121	115v	3	5	ᛁ
+L2121	115v	3	6	PI_A
+L2121	115v	3	7	L_FOOT	staff with a stroke up-left at the top and a foot bar
+L2121	115v	3	8	FEOH
+L2121	115v	3	9	ARCH_FOOT
+L2121	115v	3	10	R
+L2121	115v	3	11	RING_FOOT
+L2121	115v	3	12	K	ᛁ+K (staff then arms)
+L2121	115v	3	13	R
+L2121	115v	3	14	ᛁ
+L2121	115v	3	15	FEOH	P
+L2121	115v	3	16	PI_A
+L2121	115v	3	17	SEVEN_BAR
+L2121	115v	3	mono	monogram: staff with S-curl and ring foot		probably JS
+LBS1304	44r	1	*	G þ n x s	ṡ (dot over the s)	after "Anno 1821."
+LBS1304	44r	2	*	l þ m r ℛ	last sign an R-like flourish (abbreviation?)
+IB45	348r	grid	*	row1: 1? C D ʀ? | row2: ɋ(ornate a/q) x ç | row3: ꞓ	1 may be t/ſ; ʀ faded	8 signs set out as a cross under "Anno 1684 þann 7 Maij"
