@@ -1,4 +1,4 @@
-# Telegram of 22 June 1916, PDF p. 47
+# 22 June 1916, XI/481.5/73, PDF p. 47
 
 ⟦ ⟧ cipher, { } word restored by sense, [...] not read. Accents and capitals added.
 
