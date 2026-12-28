@@ -1,0 +1,174 @@
+{
+ "schema_version": 1,
+ "target": "vatar168",
+ "title": "A farewell verse in secret signs under the note of Akhijan of Mardin, 1632/33 (Vatican, Vat. ar. 168)",
+ "documents": [
+  {
+   "id": "a",
+   "shelfmark": "Biblioteca Apostolica Vaticana, Vat. ar. 168, p. 423 in Mai (of 426; digital view 215, right page)",
+   "date": "1944 of the Greeks (October 1632 to September 1633), from the note above",
+   "year": 1633,
+   "country": "Syria",
+   "route": "none (note in a book)",
+   "language": "Arabic",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the page. Only the last word, tamm, is repeated below in plain letters."
+   },
+   "length": {
+    "tokens": 94,
+    "distinct": 19,
+    "unit": "symbols",
+    "measured": true,
+    "file": "signs_only.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "digi.vatlib.it, MSS_Vat.ar.168, view 215 (black-and-white scan, 1648 x 1267 px)",
+    "image_quality": "good",
+    "notes": "Signs are given by names (key.tsv)."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "symbol_kind": "symbols",
+  "distinct_symbols": 19,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "summary": "One invented sign for each Arabic letter, from right to left, without word breaks.",
+  "notes": "q is f with a dot added; k and d have the same shape, long and short; d stands also for dh."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found. Mai 1831 records the plain note above and does not mention the signs. The verse itself is known from other manuscripts (McCollum 2015) and was looked up after the reading.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Daniel Bourdeau asked for unsolved Coptic ciphertexts and other very old finds; the work was done by Claude.",
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28",
+  "tools": [
+   "Vatican Library IIIF images",
+   "Python"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "access",
+   "what": "Found in a search of the last pages of the Arabic Christian books of the Vatican Library that are online.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Nine lines read from the scan, 94 signs.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "repeat/pattern analysis"
+   ],
+   "what": "Line 8 has the pattern of Allah; with the closing words bi-awn, kamal, tamm and the article al- most letters follow, and then the verse.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "The undotted q was first taken for dh (hadhi); it is f, and gives minni fi twice.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "what": "A second model instance with only two crops of the signs found the same 19 signs, key and text.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "literature search",
+   "what": "Mai 1831 (page images): the plain note is recorded, the signs are not. McCollum 2015 prints nearly the same verse from other manuscripts. No earlier reading found.",
+   "result": "worked"
+  },
+  {"date": "2026-12-28", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 94 tokens, 19 types, ar-mamluk order 4: reading -2.312 per letter; random keys -4.593 (z 5.3); key annealed onto shuffled ciphertext best -2.667 (mean -2.83, z 5.5); annealer on the real text -2.677. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-28", "model": "ar-mamluk", "file": "validation.tsv", "tokens": 94, "types": 19, "tokens_per_type": 4.95, "score": -2.312, "nulls": {"random keys": {"n": 200, "mean": -4.593, "sd": 0.432, "max": -3.421, "z": 5.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.83, "sd": 0.095, "max": -2.667, "z": 5.5, "p": 0.1429}}, "power": -2.677, "verdict": "pass", "notes": "claimed per-occurrence score -2.312; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.677"}, 
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "first_break": true,
+  "method_basis": "The key was worked out from the nine cipher lines, starting from the pattern of the word Allah and the usual closing words; no key is on the page, and no plain copy except the last word, tamm, which agrees.",
+  "key_evidence": "All 94 signs give a verse that is known from other manuscripts, with one value for each sign.",
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "verification": ["historical consistency", "statistical test"],
+  "credits": [],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "a",
+    "label": "Vat. ar. 168, the nine lines of signs",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.txt",
+    "translation": "translation.txt",
+    "language": "ar",
+    "state": "read",
+    "cipher_words": 24,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "A copyist's farewell: the writing will remain, the hand will perish; may the reader pray for his release from the torment.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.6, the session that made the reading; not a person",
+     "date": "2026-12-28",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "Every sign read; a known verse."
+    }
+   }
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "decode.py: 94 of 94 signs.",
+  "gaps": []
+ }
+}

@@ -12,15 +12,36 @@ A fixed series of 24 numbers was written as a protection on walls and amulets in
 | L | London, British Library, Or. 7029, ff. 73b-74a, Pseudo-Timothy, Discourse on Saint Michael, from Esna | late 10th c. | Budge 1915, Coptic pp. 519-520 (scan of the book) |
 | Q | Qasr Ibrim, tomb near the cathedral tower, north wall (lost); DBMNT 967, TM 369543 | not dated | I. Qasr Ibrim 91 g, pp. 271-274 (text) |
 | P | Qasr Ibrim, paper amulet 64/40; DBMNT 2393, TM 370897 | near D in date | Plumley 1982, p. 92 (only through the search box of the Internet Archive, Coptic garbled) |
+| C | Cairo, Coptic Orthodox Patriarchate, Miscellany, film COP 11-16, frame 110 (<https://archive.org/details/COP11-16/page/n109>) | 1746 (film record) | film; found 28 Dec 2026 |
 
 Also an unpublished ostrakon from Dongola, a corrupt modern version (Viaud 1978, p. 130) and Gotha, ms. orient. A 2877, f. 199b (*Catalogue Gotha 1997*, p. 217; named by the editors of 2010, n. 291, and 2017, p. 93); none of the three seen. The manuscript L itself was not seen, only the printed text.
+
+## The Cairo copy (found 28 Dec 2026)
+
+An Arabic miscellany with the Apocalypse has at its end the 24 Elders in clear and, on the facing page, 29 overlined groups under the heading "phylacteries (*qalfatirat*, for *qalfatiriyat*) of the chief of the angels, Michael". It is this series, probably copied by someone who no longer knew that the groups were numbers: ⲕⲟⲙⲉ for ⲱⲙⲉ,
+ⲙⲟⲛ for ⲁⲟⲏ, ⲙⲗⲉ for ⲁⲥⲗⲉ, and three numbers cut in two (nos. 10, 16, 18). All 24 places can be matched in order (`copies.tsv`; `transcription_cairo.txt`). No description of this page is known to us; the literature on Coptic magic was not searched for it beyond the works below. Not compared with Viaud's modern version.
+
+At six places it goes with the London book against Dongola, so the London readings there are not slips of its own scribe. Elsewhere it goes with Dongola (no. 19; nos. 4, 6, 7, 20, where London has ⲏ for other letters).
+
+| no. | Dongola | London | Cairo | |
+|---|---|---|---|---|
+| 9 | ⲯⲕⲏ 728 | ⲫⲕⲅ 523 | ⲫⲕⲋ or ⲫⲕⲅ | |
+| 15 | ⲫⲕⲅ 523 | ⲣⲓⲅ 113 | ⲣⲓⲋ or ⲣⲓⲅ | Dongola's 523 is no. 9 of the other branch |
+| 16 | ⲁⲯⲕⲃ 1722 | ⲁⲯⲕⲇ ⲃⲁ ⲯⲕⲃ | ⲁⲯ ⲕⲇ ⲃⲁ ⲯⲃ | see below |
+| 21 | ⲁⲗⲁ 1031 | ⲁⲯⲗⲁ 1731 | ⲯⲗⲁ | Dongola lost ⲯ |
+| 22 | ⲩⲓⲃ 412 | ⲭⲓⲃ 612 | ⲭⲃ | 612 also in P; 612 is Raguel |
+| 23 | ⲫⲛⲉ 555 | ⲣⲗⲉ 135 | ⲣⲗⲉ 135 | |
+
+**No. 16.** Two explanations. (1) A false start: a scribe wrote ⲁⲯⲕⲇ (1724) by mistake, put the right last letter ⲃ after it and wrote the number again: ⲁⲯⲕⲇ, ⲃ, ⲁⲯⲕⲃ. Then the number is 1722, as at Dongola, and the list always had 24. In the London print a dot stands over the ⲇ, which may be a sign of deletion,
+and ⲃⲁ has no line above it. This was the idea of the second reader and is the simpler one. (2) A slip of the eye at Dongola, from the first ⲯⲕ to the second: ⲁⲯⲕ[ⲇ ⲃⲁ ⲯⲕ]ⲃ. Then the list once had 26 numbers (1724, 2001, 722). Not decided; (1) is preferred. Whether the editors
+saw this was not checked again. The corrected numbers were run against the 355 magical texts: no more matches in a row than in shuffled texts (2 at most), and no new name.
 
 ## The new names
 
 The edition of the vault says elsewhere (2017, p. 61) that the Nubian tradition calls the Four Living Creatures ⲡⲁⲣⲁⲙⲩⲣⲁ, ⲡⲉⲓⲥⲟⲩⲣⲟⲩⲑⲓⲟⲛ, ⲙⲉⲗⲓⲧⲱⲛ and ⲁⲅⲣⲁⲙⲙⲁⲧⲁⲛ, in this order. They are written beside the Cross on wall paintings. The names are not Nubian only: Coptic magical texts of Egypt have them too, in varying order (Heidelberg Kopt. 686: Meliton, Akramata, Psourouthion, Paramera; others: Paramara, Psourouthion, Meliton, Akramata, the order of the edition).
 
-- **No. 9.** ⲡⲁⲣⲁⲙⲩⲣⲁ adds up to 723 = ⲯⲕⲅ. None of the three copies checked has just this (the amulet P could not be read here): D has ⲯⲕⲏ (728), L has ⲫⲕⲅ (523), Q has ⲫⲃⲅ, corrected by its editors to ⲫⲕⲅ. The ⲯ is in D, the ⲅ in L and Q. ⲯ and ⲫ look alike, and the copies are full of such slips.
-- **No. 10.** 2439 in D, L and Q. ⲥⲱⲣⲟⲩⲑⲓⲱⲛ or ⲥⲟⲩⲣⲱⲑⲓⲱⲛ gives exactly 2439. Neither spelling is known from a text; known are ⲡⲉⲓⲥⲟⲩⲣⲟⲩⲑⲓⲟⲛ, ⲡⲥⲟⲩⲣⲟⲩⲑⲓⲟⲩⲛ (Heidelberg Kopt. 686) and ⲍⲱⲣⲱⲑⲓⲟⲛ. ⲡ or ⲡⲉⲓ in front is probably the Coptic article ("the", "this").
+- **No. 9.** ⲡⲁⲣⲁⲙⲩⲣⲁ adds up to 723 = ⲯⲕⲅ. None of the four copies checked has just this (the amulet P could not be read here; C has ⲫⲕⲋ or ⲫⲕⲅ): D has ⲯⲕⲏ (728), L has ⲫⲕⲅ (523), Q has ⲫⲃⲅ, corrected by its editors to ⲫⲕⲅ. The ⲯ is in D, the ⲅ in L and Q. ⲯ and ⲫ look alike, and the copies are full of such slips.
+- **No. 10.** 2439 in D, L and Q, and in C, cut in two. ⲥⲱⲣⲟⲩⲑⲓⲱⲛ or ⲥⲟⲩⲣⲱⲑⲓⲱⲛ gives exactly 2439. Neither spelling is known from a text; known are ⲡⲉⲓⲥⲟⲩⲣⲟⲩⲑⲓⲟⲛ, ⲡⲥⲟⲩⲣⲟⲩⲑⲓⲟⲩⲛ (Heidelberg Kopt. 686) and ⲍⲱⲣⲱⲑⲓⲟⲛ. ⲡ or ⲡⲉⲓ in front is probably the Coptic article ("the", "this").
 - **No. 11.** ⲙⲉⲗⲓⲧⲱⲛ gives exactly 1235. Plumley (1982, p. 95) said it is "just possible"; I. Qasr Ibrim (2010) prints it with a question mark; the 2017 index has "meaning unknown".
 - **No. 12** should then be Agramatan, but no spelling found gives 721 (D) or 724 (L): 537, 497, 487, 464. Changing ⲯⲕⲇ to ⲩⲝⲇ (464) needs two wrong signs. Left open.
 - A parchment amulet from Qasr Ibrim also puts the Four Living Creatures straight after the archangels (seven there, four here); then come the Twenty-Four Elders and two apostles (2017 edition, p. 242).
@@ -36,6 +57,11 @@ One number alone proves little: more than half of all numbers of this size are t
 - L no. 16 - read: ⲁⲯⲕⲇ ⲃⲁ ⲯⲕⲃ, three groups for one number of D; checked: image, decode (against D); the dot above ⲇ may cancel it
 - D nos. 11 and 24 - read: ⲁ added by the scribe (no. 11), last sign ⲥ for ⲟ (no. 24); checked: decode (against the other copies), image not available (printed edition used)
 
+- C no. 1 - read: ⲱⲝⲉ; checked: image, decode, independent transcription (against D: ⲱⲝⲋ)
+- C nos. 3, 9, 15 - read: ⲋ, or ⲅ; checked: image, independent transcription
+- C no. 4 - read: ⲩⲓⲛⲋ, or ⲩⲛⲋ; checked: image, independent transcription
+- C no. 19 - read: ⲩⲗⲃ, written over another letter; checked: image, decode, independent transcription
+
 ## What was tried on nos. 12-24
 
 - Every run of consecutive words in 355 published Coptic magical texts (Kyprianos database, 58,958 words) was compared with the series, with changed vowels allowed. The longest run that fits is three, the same as in shuffled texts: none of them has this list in clear.
@@ -48,7 +74,7 @@ One number alone proves little: more than half of all numbers of this size are t
 
 ## Escalation
 
-- [x] siblings: four copies compared; the unpublished Dongola ostrakon and the modern version not reached
+- [x] siblings: five copies compared; the unpublished Dongola ostrakon and the modern version not reached
 - [x] clear-pages: the prayer beside Q names only the four archangels among the names tried
 - [x] known-keys: the letter values are the ordinary Greek ones
 - [x] print: 2017, 2010, 2012 and 1982 editions; Müller 2001 not seen
