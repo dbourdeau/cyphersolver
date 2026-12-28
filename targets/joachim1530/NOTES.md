@@ -1,6 +1,6 @@
 # Passano to Francis I on Wolsey's goods and Henry VIII's money, London, 5 March 1530
 
-Status: read — the whole cipher, from a fuller contemporary copy found on 28 Dec 2026 (BnF Français 3014 f. 80r-v): 1,870 signs, 422 words, 403 of them sure (95.5%); 16 words carry one letter changed by hand and 3 code signs rest on the sense.
+Status: read — the whole cipher, from a fuller contemporary copy found on 27 Dec 2026 and read on the 28th (BnF Français 3014 f. 80r-v): 1,870 signs, 423 words, 404 of them sure (95.5%); 16 words carry one letter changed by hand and 3 code signs rest on the sense.
 Key state: recovered (28 signs for letters and doubled letters, 6 code signs, 3 of these met once each).
 Method: key recovered from ciphertext-only (23 Sept 2026, from the shorter copy), then applied to the fuller one.
 
@@ -23,11 +23,11 @@ date of the addition. Bourrilly 1905 has it right: "J.-J. de Passano à Françoi
 
 **What the rest says** (`fr3014/reading.md`, `fr3014/english.md`). Henry VIII took over Wolsey's French pension and will grant it back to pay
 his debts. Wolsey secretly tells the envoy that Henry has little money put by, wants peace with France, has grown greedy for money and will not spend it
-on a war with Francis, and that Francis should trust the Emperor little. Passano asks that this be kept most secret. He then reports that Henry is
-naming trusted lords to raise men, county by county, not to attack but against risings and an attack through Scotland.
+on a war with Francis, and that Francis should trust the Emperor little. Passano asks that this be kept most secret. He then says of Henry's reported
+plan (Langey will have told the King of it) to name trusted lords who can raise men in the counties when needed, that it is not to attack but against risings, or a foreign attack through Scotland or some other way.
 
-**The key.** The September alphabet was applied unchanged to the 1,469 new signs (`fr3014/heldout.py`): 1,421 (96.7%) keep their value and read as
-Italian at once. It had to be corrected in one place and extended in others:
+**The key.** The September alphabet was applied unchanged to the 1,469 new signs (`fr3014/heldout.py`): 1,403 (95.5%) keep their value, and 18 more are the
+sign `T`, which is ss and not s. The text reads as Italian at once. The key had to be corrected in two places and extended in others:
 
 - `9` without a dot is **e**, not o. The two values had been mixed because `9` with a missing dot also stands for t.
 - `T` is **ss**, not s: *esso*, *cossi*, *assai*.
@@ -37,19 +37,20 @@ Italian at once. It had to be corrected in one place and extended in others:
 
 **The September doubts are settled.** Ten of the 13 letters then changed by hand in the account are written correctly on this copy
 (*quanto, si dice, pervenuti, intrate, de casa, abadia, rebatuti, insieme, assignati, circa*); *magesta*, *Vinchiestri* and *sancto* lack the dot here too. *Parutite* is *partite* broken at the line end. *De so* is *d'esso*. *Dese* is not "ten" but *d'esse*: "less 3,000 scudi of those
-revenues, assigned to the Cardinal together with York". That agrees with the settlement of February 1530, a pension of 1,000 marks out of Winchester:
+revenues, assigned to the Cardinal together with York". The sum is three joined strokes, like an m, with M over a bar: III thousand is the likely reading, not a sure
+one (September left it open). It agrees with the settlement of February 1530, a pension of 1,000 marks out of Winchester:
 at 4s. 8d. the crown (the rate in *Letters and Papers* IV no. 6271, 13 March 1530) 1,000 marks are 2,857 crowns. (The pension is from a search
 result quoting the calendar; its page was not opened.)
 
 **Checks.** Two readings of the 32 new lines were made apart, the second by a separate agent that had only the images and a list of sign names:
-1,466 of 1,469 signs agree (99.8%); the rest are the letters *se* at the edge of f. 80v line 13, which lay outside its strip, and one spot above an x
+1,466 of 1,469 signs agree (99.8%; 1,465 before the point settled below); the rest are the letters *se* at the edge of f. 80v line 13, which lay outside its strip, and one spot above an x
 that it doubted itself (`fr3014/compare_readings.py`). One disagreement (*excogitando*, dot or no dot) was settled on the enlarged scan for the second
 reader. The account (14 lines) was read once here, beside the September reading. `fr3014/check_reading.py`: the 1,989 letters of the reading are those of
-the decode. Key replay: 402 of 418 words exact, 16 marked, none unmarked.
+the decode. Key replay: 404 of 420 words exact, 16 marked, none unmarked.
 
 **Who read it before.** Nobody found. Bourrilly, *Guillaume du Bellay* (1905), cites the letter for the Paris faculty's verdict and says nothing of a
 cipher. *Letters and Papers, Henry VIII* IV, 2-15 March and 16-29 March 1530 (pages read on British History Online), has no entry for it. Tomokiyo's page on Francis I's
-ciphers lists only the Clairambault copy, as undeciphered. A web search on the shelfmark gave nothing. Le Grand 1688 was not opened.
+ciphers lists only the Clairambault copy, as undeciphered. A web search on the shelfmark gave nothing. Le Grand 1688 was not searched for this letter. A separate reviewer checked the page against these files on 28 Dec 2026; its corrections are in.
 
 **Siblings.** Passano to the French court, 2 April 1530, Français 3019 ff. 126-127, same hand: in clear on the pages seen (126v, 127r). A letter of 27-29 March that
 Bourrilly cites at "fr. 3126 f. 106-109" was not found: the BnF catalogue gives that volume papers of 1549-54, so the number is doubtful.
@@ -170,6 +171,7 @@ ciphertext, with no outside key.
 
 ## Remaining gaps
 
+- the sum on f. 80r line 11, three joined strokes under M, read as III thousand - blocker: too-short
 - `S8` (once, "al poco fidarse del ..."), read as Imperatore - blocker: no-key-material
 - `Q4` (once, "gli piace la ... com vostra magesta"), read as pace - blocker: no-key-material
 - `Qs` (once, "levare gente de ..."), read as guerra - blocker: no-key-material

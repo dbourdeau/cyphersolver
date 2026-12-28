@@ -9,7 +9,7 @@ def load(name):
     for s in (H / name).read_text(encoding='utf-8').splitlines():
         if s[:1] in 'RV' and ':' in s:
             k, v = s.split(':', 1)
-            d[k.strip()] = [t.rstrip('?') for t in v.replace('|', ' ').split() if t.rstrip('?') != ',']
+            d[k.strip()] = [t.rstrip('?') for t in v.replace('|', ' ').split() if t.rstrip('?') not in (',', '{,}')]
     return d
 
 

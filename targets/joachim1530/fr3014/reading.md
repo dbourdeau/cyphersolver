@@ -5,7 +5,7 @@ manuscript, which leaves gaps between words; only words it runs together are par
 Punctuation and capitals are added, u/v shown as v where needed. The 16 letters changed by hand stand in [ ] inside
 their word: 13 are a 9 without its dot (t written as e), two are n for m, one is a dotted s for a dotted 8; all are in
 `key.json`. A code sign is a whole word in ⟨ ⟩; a ? marks one that occurs once and rests on the sense alone. The sums
-are in clear in the manuscript, a Roman numeral with M over it.
+are in clear in the manuscript, a Roman numeral with M over it; IIIᴹ is written as three joined strokes, like an m, and is less sure than the others.
 
 ## Reading
 

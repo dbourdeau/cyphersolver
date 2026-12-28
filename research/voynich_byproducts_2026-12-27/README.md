@@ -7,14 +7,14 @@ Voynich manuscript. This folder vets that list, records what was read and what w
 
 | Item | Date | Length | Is it cipher? | Verdict |
 |---|---|---|---|---|
-| Paris, BnF, **Français 3014 f. 80r-v** | 5 Mar 1530 | 1,870 signs | yes | **Read in full** with our own key. It is the sender's copy of the letter in `targets/joachim1530`, with the page of cipher that the later copy leaves out. No earlier reading found. |
+| Paris, BnF, **Français 3014 f. 80r-v** | 5 Mar 1530 | 1,870 signs | yes | **Read in full** with our own key. It is the sender's copy of the letter in `targets/joachim1530`, with the page of cipher that the later copy leaves out: 404 of 423 words sure (95.5%). No earlier reading found. |
 | Heidelberg, **Cod. Pal. germ. 844 f. 11r** | 16th c. | 33 signs | yes | **Already read** in `targets/heidelberg844` (Tarruck Wheeler, issue #3598). Read again here before that folder was opened: six of seven words the same. All 33 signs now compared with the scan. The name *Mentzer* stays a hole. |
 | Karlsruhe, **Cod. Donaueschingen 77 p. 247** | about 1470 | 7 signs | hidden, not cipher in the strict sense | **Read: CRISPVS**, in turned and mirrored capitals, probably the scribe's name. New: `targets/donaueschingen77`. |
 | Munich, **Cod. graec. 253 f. 110r** | 1435-38 | 9 signs, not 12 | probably | **Not read, too short.** Lead 12974. The three large signs repeat the last three of the row. At most one sign repeats. New: `targets/graec253`. |
 | Karlsruhe, **Lichtenthal 77 f. 246v** | 15th c. | 2 lines, 16 words | yes | **Already in the repository** (`targets/lichtenthal77`, Luca Di Santo, issue #3486). Line 2 agrees. Line 1, *du liebest mir und dir ein ander*, as he proposed it, was tested with controls and is probable: 13 of 16 words sure. |
 | Marburg, **Ms. 22, slip at f. 106v** | 15th c. | 54 words | yes | **Already read** in `targets/marburg22` (Luca Di Santo, issue #3457), 52 of 54 words. The slip was read again here and agrees. For the open word `tzkknfn` a woman's surname in *-nen* is possible; still a hole. |
 | Munich, **Clm 14443 f. 88v** | early 1430s by its names | 15 signs | a key, no message | See "A key of Ludovico de Cavallis" below. |
-| Mainz, **Hs I 229 f. 75v** | 15th c. | about 130 letters | yes | Already catalogue 11865, open. The key of `targets/mainz310`, from the same house, has not been tried on it. |
+| Mainz, **Hs I 229 f. 75v** | 15th c. | about 130 letters | yes | Already catalogue 11865, open. Looked at here on the open scan and copied once: 130 letters. The key of `targets/mainz310`, from the same house, does not fit: it has no value for h, k, q, x, y and z, which make 27 of the 130. A free one-for-one substitution search (`mainz229_substitution.py`, words kept) finds nothing in Latin or German: the page scores -4.00 and -4.28 a letter, its own letters shuffled -3.83 and -4.16, while a known text of the same length is recovered in full (-1.46 and -1.11). So it is not a simple substitution in either language as copied. Limits: one rough copy, marks above the letters left out, no key that changes from line to line tried, German model of 1470-1610. Not solved. |
 | Munich, **Cgm 617**, front pastedown | 1461 | 2 entries | yes, by its record | Already catalogue 11872. Page not seen. |
 | Wolfenbüttel, **404.8 (27) Novi** | 15th c. | 2 sentences | yes, by its record | Already in the catalogue. |
 | Berlin, **Fragm. var. 575** | undated | 2 leaves | unknown script | Already catalogue 2173. Not online. |
@@ -66,6 +66,7 @@ The control lines come from the same corpus as the word list, so they are easier
 ## Sources and access
 
 - `api.digitale-sammlungen.de` (Munich) and `openapi.bnf.fr` (Paris) answer scripts; the Paris one only a few requests a minute. `digi.ub.uni-heidelberg.de` and `digital.blb-karlsruhe.de` do not, and need a browser.
+- Rough copy of Mainz Hs I 229 f. 75v, one look, not checked: `megb meffb hn k eqoe t ah hohara / an fqeqm byayk hsab fdezn qiep bk ecgseqr / smebt bbid . kk azs gdsa / cmeff kbamy gersl dcerg hmeny kasin da / oxyb mesi dcebmefb dbaqe`. Several letters have small raised letters or marks above, left out here.
 - Koblenz: `https://apertus.rlp.de/Bild/LHAKO_701_216.pdf` opens in a browser.
 - No manifest was found for Cgm 3898 and Cgm 5499, nor any scan of Subiaco 131.
 - The list came from `CIPHER_BYPRODUCTS.md` of the Voynich provenance session, which is kept outside this repository.

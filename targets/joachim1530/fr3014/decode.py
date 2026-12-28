@@ -50,10 +50,10 @@ def run():
         out.append(f'{k}: ' + ' '.join(row))
     if fix:
         raise SystemExit(f'emendations not placed: {list(fix)}')
-    (HERE / 'decode.txt').write_text('\n'.join(out) + '\n', encoding='utf-8')
+    (HERE / 'decode.txt').write_text('\n'.join(out) + '\n', encoding='utf-8', newline='\n')
     print('\n'.join(out))
     signs = [' '.join(t for w in ws if not w.startswith('{') for t in w.split() if t != ',') for ws in load().values()]
-    (HERE / 'signs.txt').write_text('\n'.join(signs) + '\n', encoding='utf-8')
+    (HERE / 'signs.txt').write_text('\n'.join(signs) + '\n', encoding='utf-8', newline='\n')
     print(f'signs {n}; by the alphabet {letters}; code signs {code}; signs changed by hand {changed}')
 
 
