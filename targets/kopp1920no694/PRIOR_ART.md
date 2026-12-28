@@ -4,7 +4,7 @@ Target:
 - **Catalogue 6636**: Viktor Kopp (Berlin) to Georgy Chicherin (Moscow), Funkspruch no. 694 of 9 December 1920 (relayed 10/12), indicator `10484` (484 cells), CAW-WBH NDWP Division II, `I.301.8.660`, part 5, PDF pp. 96–98 top (Toruń 5062, fols. 656–658).
 
 ## Prior cryptanalytic work (key reused)
-- **SALAMBO Key 10 (`W = 24`)** was first recovered and published by **Andrew Beling (`ajbeling`), 13 December 2026**, in `targets/kopp1920/supplement-771-772/data/772.key` (on Berlin dispatch no. 772 of 15 December 1920, indicator `10264`).
+- **SALAMBO Key 10 (`W = 24`)** was first recovered and published by **Andrew Beling (`ajbeling`), 13 December 2026**, in `targets/kopp1920/supplement-771-772/data/772.key` (on Berlin dispatch no. 772 of 17 December 1920, indicator `10264`).
 - The same unchanged order was subsequently confirmed on `targets/kopp1920no565` (dispatch no. 565 of 24 November 1920, indicator `10443`, catalogue 11188, issue `#4291`, 26 December 2026, Vincent Johansson).
 - The SALAMBO 5-digit indicator rule (`KKLLL`: first two digits = key number, last three = cell count) was formulated by **Feng-Yi (Hamilton) Wang (`agp1p7`)** in PR `#3206`.
 

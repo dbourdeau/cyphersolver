@@ -1,6 +1,6 @@
 # nawab10796: two Persian legation telegrams from Berlin in Mahmud Miftah al-Mulk's code book
 
-Status: read in part. Telegram no. 338 of 9 June 1918 (document b) and the telegram of 4 February 1916 (document a,
+Status: read in part, open avenues. Telegram no. 338 of 9 June 1918 (document b) and the telegram of 4 February 1916 (document a,
 catalogue 10796). Both were sent by Hussein Kuli Khan Nawab, Persian minister in Berlin, and passed through the
 German Foreign Office, which kept copies (PAAA, RZ 201). Readings in `reading_a.md` and `reading_b.md`.
 
@@ -59,15 +59,18 @@ the Persian against the images. The translation is the model's; a reader of Qaja
 
 ## Transcription doubts
 
-- 338, line 28, first letter (MAX) - read: M; checked: image 196 enlarged; the project transcription had "?". Gives
+- MAX (338, line 28, first letter) - read: M; checked: image 196 enlarged, decode; the project transcription had "?"; M gives
   تهیه "prepared".
-- 338, line 10, first letter (?SO) - left unread; checked: image; the letter is in the binding.
-- 338, lines 3, 4, 19 (14 letters) and 12 (16 letters) - read: as typed; checked: image; the clerk dropped or added
-  a letter, so the groups after it in the line are out of step (left as holes).
-- 338, line 1 EQE (for EQH, "او"), line 20 UNF (for JNF, "بر"), line 24 JNE FQH (for JNF EQH), line 26 JOF (for JNF)
-  - read: as typed; checked: image, decode; typing slips in the name Bravin, put right in [ ] in the reading.
-- 1916, all lines - not checked by eye: the letters come from the WWI Cipher Repository's copy of PAAA RZ 201/1755 (transcribed by George Lasry; https://www.ww1ciphers.com/message/paaa-rz201-1755-238-persian-berlin-bucharest). Credit for the 1916 letters goes to the Repository and George Lasry.
-  images 238-241. The decode is consistent throughout except where noted as holes.
+- ?SO (338, line 10, first letter) - read: not read; checked: image, decode; the letter is in the binding, so the group has no value.
+- lines of 14 letters (338, lines 3, 4, 19) and of 16 letters (line 12) - read: as typed; checked: image, decode; the clerk
+  dropped or added a letter, so the groups after it in the line are out of step (left as holes).
+- EQE (338, line 1; for EQH, "او"), UNF (line 20; for JNF, "بر"), JNE FQH (line 24; for JNF EQH), JOF (line 26; for JNF) - read: as typed; checked: image, decode; typing slips in the name Bravin, put right in [ ] in the reading.
+
+No sign of the 1916 telegram is marked doubtful in its source, and its letters were not compared with the images by eye
+(see the gaps). They come from the WWI Cipher
+  Repository's copy of PAAA RZ 201/1755, images 238-241, transcribed by George Lasry
+  (https://www.ww1ciphers.com/message/paaa-rz201-1755-238-persian-berlin-bucharest), and the credit for them goes to the
+  Repository and George Lasry. The decode is consistent throughout except where noted as holes.
 
 ## Code values in doubt
 
@@ -79,21 +82,23 @@ the Persian against the images. The translation is the model's; a reader of Qaja
 
 ## Remaining gaps
 
-- 338 lines 3, 4, 10, 12, 19: out of step after a dropped or added letter. Blocker: workable (try each position of
-  the slip).
-- 28 groups have no value (not valid codes, or not found): see `#` in the decryptions. Blocker: workable; some may be
-  in the 1881 edition, which may differ.
-- 1916 transcription not compared with the PAAA images by eye. Blocker: workable.
-- Not read: telegrams 354, 368/369 and 1235 of June-July 1918 (same sender, same form) and catalogue 12072 (1921).
-  The solver gives no clear table for them; they may use a different table per telegram and are short.
+- 338 lines 3, 4, 10, 12, 19: out of step after a dropped or added letter - blocker: workable; try each position of the slip
+- 28 groups with no value (not valid codes, or not found; `#` in the decryptions) - blocker: workable; look them up in the 1881 edition, which may differ
+- the 1916 transcription, not compared with the PAAA images by eye - blocker: workable; compare it with images 238-241
+- the leaves beside the 1916 telegram in RZ 201/1755, not opened for a clear copy or a German translation - blocker: workable; open them
+
+Not part of this reading: telegrams 354, 368/369 and 1235 of June-July 1918 (same sender, same form) and catalogue 12072
+(1921). The solver gives no clear table for them; they may use a different table per telegram and are short.
 
 ## Escalation
 
 - [x] siblings - 354, 368/369, 1235 (1918) and catalogue 12072 (1921) were tried with the solver; not read. Brice Dudout tried
   354, 368, 369 and 1235 again (PR #4629, 28 Dec 2026): a table learnt on 354 and 369 gave 5 of 11 on 1235, held out, against
   0.85 asked for in advance. 354, 369 and 1235 probably share one table; not proved.
-- [ ] clear-pages - the notes do not say whether RZ 201/1755 and RZ 201/20273 were searched for a clear copy or a German translation
+- [x] clear-pages - RZ 201/20273 images 1-214 were looked through whole on 23 Dec 2026 (research/hunt_2026-12-23/paaa/README.md);
+  no clear copy of 338 is recorded there. The leaves beside the 1916 telegram were not opened (see the gaps)
 - [x] known-keys - the printed code book *Nasikh al-rumuz* (1901)
-- [ ] print - the 1881 edition of the code book was not compared for the groups with no value
+- [x] print - two web searches on 28 Dec 2026 found neither telegram in print. The 1881 edition of the code book was not
+  compared for the groups with no value (see the gaps)
 - [x] key-rebuild - both letter tables recovered (25 letters each)
 - [ ] retry - the lines of b with a dropped or added letter (3, 4, 10, 12, 19) were not tried at each position of the slip
