@@ -9528,81 +9528,6 @@
    }
   },
   {
-   "id": 1253,
-   "counted": true,
-   "seen": "catalogue",
-   "prior_art": "open (checked 28 Oct 2026: web search; GEMMS/Biblissima list 'Rawley's cipher' as a language; no transcription or decipherment found)",
-   "year": 1635,
-   "date": "1620s-1640s (cipher entries at fols 1r, 3v, 4v, 9r)",
-   "title": "William Rawley's miscellany: entries in 'Rawley's cipher' (Greek letters + Arabic numerals), incl. Bacon anecdotes",
-   "correspondents": "William Rawley (Bacon's chaplain) → notebook",
-   "place": "England",
-   "language": "English",
-   "region": "England",
-   "period": "1611-1650",
-   "shelfmark": "Lambeth Palace Library MS 2086 (CUDL MS-LAMBETH-02086)",
-   "folio_note": "at least 4 short cipher entries, e.g. 'K. of σ3λλ6'",
-   "cls": "C",
-   "status": "CUDL page descriptions: 'Anecdotes, cipher'; no decipherment noted. Not in repo or DECODE. Checked 28 Oct 2026: Commonplace book of Rawley c.1626-41; cipher entries paired with anecdotes; digitised on CUDL and in a Biblissima IIIF manifest. No published reading found. Anecdotes may be cribbable from Bacon apophthegm collections.",
-   "why": "Concealed anecdotes about Francis Bacon and his circle by his chaplain.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Scored from the archive description during the Oct 2026 UK libraries sweep (research/uk_libraries/); not viewed (CUDL)",
-   "verify": "View on CUDL, transcribe symbols, test substitution with Latin/English anecdotes",
-   "links": [
-    {
-     "label": "CUDL",
-     "href": "https://cudl.lib.cam.ac.uk/view/MS-LAMBETH-02086/3"
-    }
-   ],
-   "source": "UK libraries sweep (CUDL)",
-   "ark": "",
-   "scored": "sweep",
-   "access": "online",
-   "access_note": "online (backfilled 28 Oct 2026 from the entry: ...of Rawley c.1626-41; cipher entries paired with anecdotes; digitised on CUDL and in a Biblissima IIIF manifest. No published rea...)",
-   "vetting": {
-    "date": "2026-11-03",
-    "by": "claude leads review batch b65",
-    "seen": {
-     "kind": "scan",
-     "where": "CUDL MS-LAMBETH-02086 via the IIIF manifest cudl.lib.cam.ac.uk/iiif/MS-LAMBETH-02086 and images.lib.cam.ac.uk, f. 1r viewed at 1000 px on 3 Nov 2026; item notes read from cudl.lib.cam.ac.uk/view/MS-LAMBETH-02086.json",
-     "extent": "f. 1r: five lines of cipher at the top of the page above a clear Bacon anecdote; CUDL notes further cipher entries on ff. 3v, 4v, 9r and an English-in-Greek-letters entry on f. 45r",
-     "cipher": "The top of f. 1r carries five lines of small characters mixing Greek-style consonant forms with the digits 1-6 (e.g. groups like '3 815 92', '35525'), word-spaced, no gloss on the leaf. The CUDL note reads 'two entries in Rawley's cipher (a mixture of Greek characters and Arabic numerals)'; f. 9r entry 'K. of σ3λλ6.'"
-    },
-    "searches": [
-     {
-      "query": "William Rawley miscellany Lambeth MS 2086 cipher Greek characters Arabic numerals deciphered Bacon anecdote",
-      "result": "Only GEMMS/CUDL/Biblissima catalogue records, Gallup biliteral-cipher claims (fringe), nothing deciphering it; CELM cites Spedding and Kiernan for selected apophthegms from this MS."
-     },
-     {
-      "query": "Scriptorium Rawley's miscellany Lambeth MS 2086 Todd Catalogue cipher Bacon anecdotes transcription",
-      "result": "Catalogue records; CUDL describes the two ciphers (Greek letters plus numerals; English in Greek characters on f. 45r) but gives no readings."
-     },
-     {
-      "query": "Robertson Oxford Francis Bacon Apophthegms Rawley miscellany Lambeth 2086 cipher entries deciphered",
-      "result": "Led to Spedding's Works vol. 7 section 'Some additional apophthegms selected from a common-place book of Dr. Rawley's' and Kiernan OFB (CELM); Taylor and Francis chapter by Robertson returned HTTP 403."
-     },
-     {
-      "query": "IA full text of Spedding Works vol. 13 (worksfrancisbac31rawlgoog) pp. 406-410: Rawley's common-place book, Lambeth MS 1034",
-      "result": "Opened: Spedding prints the f. 1r first entry deciphered and gives the key in a footnote: 'consonants being written in Greek characters, and the six vowels represented by the six numerals; 1=a, 2=e, 3=i, 4=o, 5=u, 6=y'; apophthegm 18 footnote 'written in cipher'."
-     }
-    ],
-    "prior_art": {
-     "decode": "Ran known.py (harvested DECODE dump) on 'Rawley' and 'Lambeth Palace Library MS 2086' on 3 Nov 2026: no DECODE record; hits are this lead, the uk_libraries sweep and a catalogue entry for a different Rawley commonplace book (Osborn).",
-     "tomokiyo": "Web searches for Rawley's cipher and MS 2086 found nothing in Tomokiyo's cryptiana.",
-     "lasry": "No Lasry or GL.htm item on Rawley's miscellany found in web search.",
-     "edition": "Spedding, Works of Francis Bacon vol. 13 pp. 406-410 (opened on IA, Lambeth 'MSS No. 1034' = now MS 2086): prints the first cipher entry (f. 1r) in plain English and states the key. Kiernan's OFB edition and Robertson's chapter could not be opened.",
-     "literature": "No Cryptologia or HistoCrypt paper found; only Baconian biliteral-cipher fringe writing; the 1860s Spedding note is the prior decipherment."
-    },
-    "key_check": "Spedding's printed key (consonants as Greek characters, vowels as numerals 1-6 = a, e, i, o, u, y) is on record; not yet tested here against the f. 1r signs; it explains the digit-plus-Greek look seen on the leaf.",
-    "key_held": "Key printed by Spedding (Works vol. 13, p. 407 note): vowels a e i o u y = digits 1-6, consonants = Greek letter forms; consonant table not given there.",
-    "duplicates": "known.py on 'Rawley' and 'Lambeth Palace Library MS 2086': only this lead, uk_libraries files and a catalogue entry for a different Rawley commonplace book (Osborn); not the same manuscript.",
-    "verdict": "partly_read",
-    "closed": "Spedding (Works of Francis Bacon vol. 13, 1872, pp. 406-410, from Lambeth 'MSS No. 1034') printed the f. 1r cipher entry deciphered as an apophthegm about Lord St Alban and stated the key; apophthegm 18 is also marked as in cipher. Other cipher entries (ff. 3v, 4v, 9r, 45r) are not shown to be printed, so the reading is partial."
-   }
-  },
-  {
    "id": 1254,
    "counted": true,
    "seen": "catalogue",
@@ -72798,93 +72723,6 @@
    }
   },
   {
-   "id": 10645,
-   "counted": true,
-   "year": 1928,
-   "date": "1928-09-05",
-   "title": "Two addresses in a book cipher attached to a Paris letter, 5 September 1928",
-   "correspondents": "Uncertain signature to an unnamed correspondent, reproduced by G. Carré",
-   "place": "Paris to western France, with Nantes and Brest addresses",
-   "language": "French",
-   "region": "France",
-   "period": "1901-1950",
-   "shelfmark": "L’Ouest-Éclair, 31 December 1928, G. Carré, L’organisation antimilitariste secrète du Parti, letter dated 5 September 1928",
-   "folio_note": "Compared the letter ending, both numbered address blocks and the explanation of the book cipher in three OCR witnesses. The newspaper identifies the leading number as the page and each pair as line and letter.",
-   "cls": "C",
-   "status": "The page 20 vessel pattern fits JEANNE D’ARC, giving RENE J??RDA?N in the preceding name. Tentative partial reading only. The book is unknown and the page 15 block remains unresolved.",
-   "why": "One enclosure with two addresses in a single reproduced letter. Three copies of the article are one source, with no additional calendar records. No matching project entry or claim by Gallica ID or initial groups.",
-   "importance": 2,
-   "solvability": 1,
-   "difficulty": 3,
-   "score_note": "A known method and repeated coordinates permit a partial test. The book and its edition are missing.",
-   "verify": "Compare the printed addresses across editions and locate the underlying book before assigning names.",
-   "source": "L’Ouest-Éclair, 31 December 1928, G. Carré, L’organisation antimilitariste secrète du Parti, letter dated 5 September 1928",
-   "links": [
-    {
-     "label": "Gallica, bpt6k498018j",
-     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k498018j"
-    },
-    {
-     "label": "Gallica, bpt6k612554s",
-     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k612554s"
-    },
-    {
-     "label": "Gallica, bpt6k6576833",
-     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k6576833"
-    },
-    {
-     "label": "Machine transcriptions, PleIAs",
-     "href": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/tree/b1ce8d95cb66432879a34cdedfda9a0dad478204"
-    }
-   ],
-   "seen": "transcription",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-13",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "partly_read",
-    "seen": {
-     "kind": "transcription",
-     "where": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/tree/b1ce8d95cb66432879a34cdedfda9a0dad478204",
-     "extent": "Compared the letter ending, both numbered address blocks and the explanation of the book cipher in three OCR witnesses. The newspaper identifies the leading number as the page and each pair as line and letter.",
-     "cipher": "Page 15 starts 1/2 1/5 1/14 2/3 3/5. Page 20 starts 2/7 1/2 4/1 1/2 1/31 before the damaged run. Both retain clear location text."
-    },
-    "prior_art": {
-     "decode": "No matching Gallica identifiers or first coordinate run in DECODE, HCPortal or Cryptoole.",
-     "tomokiyo": "No corresponding Cryptiana entry by identifier or sequence.",
-     "lasry": "No corresponding Lasry listing by identifier or sequence.",
-     "edition": "Compared the letter ending, both numbered address blocks and the explanation of the book cipher in three OCR witnesses. The newspaper identifies the leading number as the page and each pair as line and letter.",
-     "literature": "No independent reading identified in searches for the author, article, date and Nantes or Brest context, or by identifiers in HistoCrypt and Cryptologia metadata."
-    },
-    "key_check": "Carré describes the method without identifying the book. Applied a ship-name crib within page 20. Page 15 uses a different page and cannot reuse the resulting table.",
-    "duplicates": "One enclosure with two addresses in a single reproduced letter. Three copies of the article are one source, with no additional calendar records. No matching project entry or claim by Gallica ID or initial groups.",
-    "closed": "The page 20 vessel pattern fits JEANNE D’ARC, giving RENE J??RDA?N in the preceding name. Tentative partial reading only. The book is unknown and the page 15 block remains unresolved.",
-    "searches": [
-     {
-      "query": "\"René Jourdan\" \"Jeanne d’Arc\" Brest 1928 matelot chauffeur communiste",
-      "result": "No independent complete reading established."
-     },
-     {
-      "query": "\"René Jourdan\" \"Carré\" \"Ouest-Éclair\" PCF code chiffré 1928",
-      "result": "No independent complete reading established."
-     },
-     {
-      "query": "\"G. Carré\" \"Le code chiffré\" communiste 1928 Nantes correspondance Brest secret",
-      "result": "No independent complete reading established."
-     },
-     {
-      "query": "\"L’Ouest-Éclair\" \"Jeanne d’Arc\" déchiffrer 1928 antimilitariste chiffrement nom Nantes 5 septembre 1928",
-      "result": "No independent complete reading established."
-     },
-     {
-      "query": "Project, DECODE, HCPortal, Cryptoole, Cryptiana, Lasry, HistoCrypt, Cryptologia and claims by bpt6k498018j, bpt6k612554s, bpt6k6576833 and 1/2 1/5 1/14 2/3 3/5",
-      "result": "One enclosure with two addresses in a single reproduced letter. Three copies of the article are one source, with no additional calendar records. No matching project entry or claim by Gallica ID or initial groups."
-     }
-    ]
-   }
-  },
-  {
    "id": 10778,
    "counted": true,
    "year": 1934,
@@ -78439,10 +78277,10 @@
       "result": "see seen.cipher"
      }
     ],
-    "verdict": "partly_read",
+    "verdict": "duplicate",
     "date": "2026-12-19",
     "by": "dbourdeau with Claude (Ginori Conti paging)",
-    "closed": "Only the gloss word 'decifratamo' and a few words above the groups; the runs themselves are not read."
+    "closed": "Same sender and same signs as 11371, which now holds all six letters as one entry (27 Dec 2026). Only the gloss word 'decifratamo' and a few words above the groups; the runs themselves are not read."
    },
    "closed": "Only the gloss word 'decifratamo' and a few words above the groups; the runs themselves are not read."
   },
@@ -78523,10 +78361,10 @@
       "result": "see seen.cipher"
      }
     ],
-    "verdict": "partly_read",
+    "verdict": "duplicate",
     "date": "2026-12-19",
     "by": "dbourdeau with Claude (Ginori Conti paging)",
-    "closed": "Glosses cover phrases of all three lines (Latin and Italian words in a second hand), so most of the passage is rendered in part; no full plain text."
+    "closed": "Same sender and same signs as 11371, which now holds all six letters as one entry (27 Dec 2026). Glosses cover phrases of all three lines (Latin and Italian words in a second hand), so most of the passage is rendered in part; no full plain text."
    },
    "closed": "Glosses cover phrases of all three lines (Latin and Italian words in a second hand), so most of the passage is rendered in part; no full plain text."
   },
@@ -78607,10 +78445,10 @@
       "result": "see seen.cipher"
      }
     ],
-    "verdict": "partly_read",
+    "verdict": "duplicate",
     "date": "2026-12-19",
     "by": "dbourdeau with Claude (Ginori Conti paging)",
-    "closed": "Glosses cover many lines in part; no continuous plain text."
+    "closed": "Same sender and same signs as 11371, which now holds all six letters as one entry (27 Dec 2026). Glosses cover many lines in part; no continuous plain text."
    },
    "closed": "Glosses cover many lines in part; no continuous plain text."
   },
@@ -78691,96 +78529,12 @@
       "result": "see seen.cipher"
      }
     ],
-    "verdict": "partly_read",
+    "verdict": "duplicate",
     "date": "2026-12-19",
     "by": "dbourdeau with Claude (Ginori Conti paging)",
-    "closed": "Glosses give Latin phrases for the lines (peace with the Pope and others, in part); no continuous plain text."
+    "closed": "Same sender and same signs as 11371, which now holds all six letters as one entry (27 Dec 2026). Glosses give Latin phrases for the lines (peace with the Pope and others, in part); no continuous plain text."
    },
    "closed": "Glosses give Latin phrases for the lines (peace with the Pope and others, in part); no continuous plain text."
-  },
-  {
-   "id": 11371,
-   "counted": true,
-   "place": "Rome",
-   "language": "Italian",
-   "region": "Italy",
-   "seen": "image",
-   "source": "Visual paging of BNCF Ginori Conti 29, sweep_2026-12-19_ginori_conti_paging",
-   "needs_archive_scan": "no",
-   "access_note": "BNCF Teca viewer, public, no login; images by plain HTTP (curl), one size only (825-1,160 px)",
-   "prior_art": "open as far as checked (19 Dec 2026: known.py on the shelfmark, Manus not describing this piece as cipher; no edition, DECODE, Tomokiyo or Lasry hit found)",
-   "year": 1485,
-   "date": "Rome, 23 Aug 1485 ('xxiii Aug 1485')",
-   "title": "'Aloisius' to Niccolo Michelozzi (Rome, 23 Aug 1485): letter opening in cipher with a gloss over every line",
-   "correspondents": "'Aloisius' (signs 'Tuus Aloisius'; surname not read with confidence) -> Niccolo Michelozzi",
-   "period": "15th century",
-   "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.83, c. 29r (Manus record 612762; BNCF inv. 3421899)",
-   "folio_note": "c. 29r: after 'Salutem sis' the cipher begins and runs for 5 lines at the head of the letter, glosses above every line",
-   "cls": "C",
-   "status": "Manus (record 612762) gives no description for 29.83; no cipher mentioned anywhere I could see. Found by visual paging 19 Dec 2026.",
-   "why": "Ciphered passage with a second hand's interlinear glosses in a Rome letter to Michelozzi of the 1480s; the glossed words are cribs, and cc. 22r-33r (six leaves, 1484-86, one writer) share one sign system, so they can be solved together.",
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 3,
-   "score_note": "Scored from the image",
-   "verify": "Transcribe the sign runs of cc. 22r, 23r, 24r, 26r, 29r, 33r together with the glosses; build the key from the glossed words; the clear context (Roman and Neapolitan news, the Pope, Lorenzo) gives further cribs.",
-   "links": [
-    {
-     "label": "BNCF Teca image",
-     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003831625"
-    },
-    {
-     "label": "BNCF Teca volume",
-     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003831568"
-    },
-    {
-     "label": "Manus record",
-     "href": "https://manus.iccu.sbn.it/o/manus-api/title?id=612762"
-    }
-   ],
-   "ark": "",
-   "scored": "sweep",
-   "repository": "bncf",
-   "vetting": {
-    "seen": {
-     "kind": "scan",
-     "where": "BNCF Ginori Conti 29.83 (Teca idr BNCF0003831568, seq. 57), c. 29r viewed 19 Dec 2026 at 520 px and in enlarged crops; all 172 images of the volume paged",
-     "extent": "c. 29r: about 5 cipher lines (about 250 signs), each with a gloss",
-     "cipher": "The letter opens with about 5 lines (about 250 signs) of cipher with an interlinear gloss over each line in a small hand (words such as 'Albanese', 'di quel si parlato', 'offerta tutto vostro' read in part), followed by clear text."
-    },
-    "prior_art": {
-     "decode": "decode_search.py 'Aloisius' 'Michelozzi' Rome 1484 (19 Dec 2026): no record for this correspondent or for Ginori Conti; not on DECODE.",
-     "tomokiyo": "Tomokiyo's italian.htm and Lasry's GL.htm (fetched 18 Dec 2026, grepped again 19 Dec for the names and the year): no hit.",
-     "lasry": "GL.htm has no item for this correspondent or year; Lasry's Florentine items are Acciaiuoli 1478 and a 1597 Guicciardini letter.",
-     "edition": "No printed edition found: private curial/diplomatic letters to Michelozzi/Bonsi of the 1480s-90s are not in Desjardins-Canestrini (France) or Machiavelli, Legazioni (1498 on); the Lorenzo de' Medici Lettere end 1492 and print Lorenzo's own letters. The Warwick Lettere database cites Ginori Conti 29 letters to Michelozzi but not these.",
-     "literature": "Web search 19 Dec 2026 (see searches): only the BNCF Inventario topografico (Michelozzi papers described in Manus) and the Warwick Lettere database; nothing on this letter or a decipherment."
-    },
-    "key_check": "No key held. The glosses on the leaf give a few words; the six leaves of this volume use one sign family (digits, crosses, division and Greek-like signs). Not tested.",
-    "duplicates": "known.py 'Ginori Conti 29.83' and grep of leads.json and catalogue.json: no entry for this volume. The other 80 or so letters of the volume (1471-1520) are clear.",
-    "searches": [
-     {
-      "query": "known.py 'Ginori Conti 29.83'",
-      "result": "no hit for this letter; the hits are the neighbouring catalogue entries named in 'duplicates'"
-     },
-     {
-      "query": "decode_search.py Aloisius Michelozzi Rome 1484 1485",
-      "result": "no relevant DECODE record"
-     },
-     {
-      "query": "WebSearch Aloisius Michelozzi Rome 1484 1485 lettera cifra Ginori Conti",
-      "result": "BNCF inventory and Warwick database only; nothing on this letter"
-     },
-     {
-      "query": "inspection of the leaf and its neighbours for a key or gloss",
-      "result": "see seen.cipher"
-     }
-    ],
-    "verdict": "partly_read",
-    "date": "2026-12-19",
-    "by": "dbourdeau with Claude (Ginori Conti paging)",
-    "closed": "Each line carries a short gloss; the cipher is not read beyond those words."
-   },
-   "closed": "Each line carries a short gloss; the cipher is not read beyond those words."
   },
   {
    "id": 11372,
@@ -78859,10 +78613,10 @@
       "result": "see seen.cipher"
      }
     ],
-    "verdict": "partly_read",
+    "verdict": "duplicate",
     "date": "2026-12-19",
     "by": "dbourdeau with Claude (Ginori Conti paging)",
-    "closed": "Glosses give a few phrases ('col papa', 'amico ... intelligentia'); no continuous plain text."
+    "closed": "Same sender and same signs as 11371, which now holds all six letters as one entry (27 Dec 2026). Glosses give a few phrases ('col papa', 'amico ... intelligentia'); no continuous plain text."
    },
    "closed": "Glosses give a few phrases ('col papa', 'amico ... intelligentia'); no continuous plain text."
   },

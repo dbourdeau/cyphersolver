@@ -61,7 +61,7 @@ Counts are written right/left (right-hand branches, then left-hand branches) unl
 | Arabe 6134 v. 7 (btv1b10031475k) | 18th c., Zanzibar | "Syriac"; Abel son of Adam | irregular |
 | Princeton, Garrett 52B f. 38r (image 79) | 18th c. (Princeton) | Dioscorides | rows headed units, tens, hundreds, thousands; second tree alphabet in the margin |
 | Gotha 1373 (Pertsch 3, p. 34) | not seen | Plato; Dioscorides | said to differ from Hammer pp. 38, 46 |
-| Leiden Or. 14.482 | 1896; not seen | - | catalogue mention |
+| Leiden Or. 14.482 | about 1902; not seen, not digitized | - | ff. 115a-116a, Witkam inventory vol. 15 p. 223 |
 
 Also a catalogue mention only: Berlin, Sachau 163 ff. 58r-71v (1824, Syriac/Garshuni volume).
 Scope: a picture detector run on 944,484 stored page images of the BnF's Arabic manuscripts by the evening of 27 Dec 2026 (398,072 by 25 Dec), still running. It looks for rows of trees and missed at least one known page; Arabe 2675 and 6683 were found on its finished second pass and added last, so a miss is possible. No other library was searched this way.
@@ -119,3 +119,21 @@ Model reading of the page image (3,000 px); no specialist has checked it. Verdic
 Trees that write words, both written up on their own pages; here only the rule. 22 letters in six rows (abgd / hwz / hty / klmn / s'ps / qrst).
 - Paris, BnF Syriaque 173 f. 122r (16th c. or later), `targets/bnfsyr173/`: "Abraham, monk, sinner", 14 trees, plain letters below. Right = words before (hwz = 1), left = place, as Arabe 4609; but the first row has its place strokes on the right and nothing on the left.
 - Jerusalem, St Mark's, SMC 3.7 f. 176b (1724 or later), `targets/smc37trees/`: "Rabban Iliya, son of Amsih, from Mardin", 25 letters, letter values below. The LJS 51 rule (right = row from 1, left = place). One letter without a tree.
+
+## Earlier studies and collections (searched 28 Dec 2026)
+Question: has a collection of tree script this large been published? None found in a short search (web, Turkish, Persian and Arabic terms). All reading by Claude (a model).
+Our count: 22 manuscripts seen as page images = 16 BnF Arabic, Garrett 52B and 432L, Gotha A 2758, LJS 51, BnF Syriaque 173, SMC 3.7. Words are written in 11: Arabe 2405, 2714, 3048, 3052, 4609, 6683, Garrett 432L, Gotha A 2758, LJS 51, Syriaque 173, SMC 3.7. (Not in this count: Naraqi, a printed book, and the manuscript page of the Miftah reproduced on p. 313 of the 1987 edition.)
+- **B. Tas 2019**, RumeliDE 16, 328-342 (text layer read in full, pictures not seen). Largest earlier collection known. Seven manuscripts by shelfmark: Bursa Inebey 16 Or 348/2 ff. 40b-41a (tables, Plato; Dioscorides); Ankara DTCF, Mustafa Con A 416, f. 3a (the number 99 in trees, magic text) and f. 150b (table copied from Hafid Efendi, 1221 H); Milli Ktp. 06 Hk 3655 ff. 9a, 50a (riddle answers, dots for the left strokes); Milli Ktp. 06 Mil yz A 2714 f. 15a (table);
+  Millet, Ae Manzum 695 f. 86a (answer cekirge, "grasshopper"); Ataturk Kitapligi MC_Yz_K_0554_01 f. 102a; Millet, Ae Manzum 752 f. 2a. Eighth from Tokel 2002, no shelfmark given.
+  Turkish kind: words counted from 1. Iranian kind: words before. Dioscorides kind: right 1-4 = units to thousands, left = digit less one; he knows no use of it in a text. Main use in Turkish manuscripts: riddle answers; then magic texts, copyists' notes.
+- **E. Eguz 2010**, Turkiyat Arastirmalari Dergisi 27, 297-311 (text read, pictures not seen). Millet, Ali Emiri Manzum 470: five riddle answers (kantar, gemi, sada-yi kubbe, sunger, nargile) and the copyist's name Ali Beg, f. 87b. Rule from 1.
+- **J. A. Decourdemanche 1899**, Journal asiatique 9/14, 258-271 (HathiTrust machine text of all pages, page images not seen). Second system: right = word from 1, left = place, letters and numbers, "ordoui", army strengths; changed form "ordoui cheilu", supplies: right 1-4 = units to thousands, left = digit less one. Page 264: three forms of the word korvi, taken from Ph. Berger 1891, pp. 345-346, and called ogham by him, turn runes (three sections of eight) into strokes by an identical method. Most of his notations are in the book of 1221 H; his copy was dated 1251.
+- **M. Zakeri 2009**, Ayene-ye Miras 45, 121-141 (page images read by the model): rule pp. 124-125, words before on the right; example Ahmad; same method with puffs of a water pipe, moustache, knocks, winks. No manuscript specimen. Says there is surely no link with ogham.
+- **S. Mardini and D. McDavid 2005**: passage in the printed Rasa'il al-Hind, letter dated 425/1033 by them, read with Hammer's Dioscorides alphabet; same text in clear follows. The date and the trees in manuscripts of the letter: not checked.
+- **S. 'A. Kasa'i 2008**, Ayene-ye Miras 42, 186-199: abstract only (Noormags sign-in). Tas: two tables, two short notes.
+- Not seen: A. Celebioglu 1998 (no online copy found); D. A. Tokel 2002 (Academia sign-in; DergiPark file gone). S. Bingol, Osmanli Resmi Yazismalarinda Sifreler ve Kodlar (TTK, 2025), pp. 32-37 on this script: contents list seen only.
+- Leads for more passages: Milli Ktp. 06 Hk 3655 (a whole riddle collection), Ae Manzum 470, 695, 752.
+
+## The two manuscripts not seen: looked for scans (28 Dec 2026)
+- **Leiden Or. 14.482**: Witkam, Inventory vol. 15, p. 223: ff. 115a-116a, notes "on secret alphabets (al-qalam al-mushaggar)", by the copyist of no. 2, whose text ends f. 114b, dated 27 Rabi II 1320 (1902). The 1896 date belongs to no. 1 (another copyist). Not digitized: Leiden Digital Collections (Chrome, search box) gives 0 results for "Or. 14.482"; the control "Or. 14." Arabic finds neighbours such as Or. 14.036, 14.061, 14.100, 14.404. A scan would have to be ordered.
+- **Gotha no. 1373**: not among the 589 items of Gotha's "Orientalia digital" on 30 Nov 2026 (research/sweep_2026-11-30_gotha_arabic). Second look 28 Dec 2026 on dhb.thulb.uni-jena.de (the user cleared the security check): search "Ms. orient. A 1373" gives no results, "1373 orient" only Chart. A 159; the control "Ms. orient. A 2758" gives 1 hit. Not digitized there. Qalamos was down (503), so not checked. A scan would have to be ordered.
