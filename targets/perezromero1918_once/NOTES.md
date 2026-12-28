@@ -1,10 +1,13 @@
 # M. Pérez Romero (Tokyo) to President Venustiano Carranza, two letters in key "ONCE", 18 September 1918 (`perezromero1918_once`)
 
+Status: in progress
+
 - **Catalogue:** `#12996`
 - **Archive:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/101, tomo VIII, PDF pp. 270–275 (Memórica México; legation folios 1979–1984).
 - **Correspondents:** M. Pérez Romero (Mexican Legation, Tokyo) → President Venustiano Carranza (Mexico City).
 - **Date:** 18 September 1918 (stamped received Palacio Nacional 27 December 1918).
 - **Cipher system ("ONCE"):** Period-5 polyalphabetic substitution using five mixed alphabets (`K1..K5`) written without word breaks, with two polyphonic cipher letters (`K3:j = e/p` and `K5:j = o/s`). Both letters open with the key indicator `ONCE` and use the exact same five alphabets.
+- **Prior work:** `research/sweep_2026-12-27_ahsedena_4815/make.py` and catalogue `#12996` already record that Daniel Bourdeau solved the five alphabets on PDF p. 270 on 27 December 2026 with a draft of its opening. The present folder independently transcribes and deciphers all 5 cipher pages across both letters (4,735 cipher letters).
 
 ## Recovered five alphabets (cipher `a..z` → plain)
 
@@ -16,6 +19,19 @@
 
 ## Coverage and verification
 
-- **Transcription:** 4735 cipher letters across both letters (all 5 cipher pages, PDF pp. 270–274; p. 275 carries the signature of Letter 2), split into 16 segments at the 7 single-letter clerk phase slips (marked with pencil slashes on the original scans).
-- **Mechanical replay:** `replay.py` reproduces all 4735 cipher letters with 0.0% unmarked differences (`107` single-letter clerk slips marked in brackets, `2.26%`).
+- **Transcription:** 4,735 cipher letters across both letters (all 5 cipher pages, PDF pp. 270–274; p. 275 carries the signature of Letter 2), split into 16 segments at the 7 single-letter clerk phase slips (marked with pencil slashes on the original scans).
+- **Mechanical replay:** `docs/_replay.py perezromero1918_once --check` reproduces all 4,735 cipher letters with `0.0%` unmarked differences: `4,543` exact + `1` `i/y` + `106` declared polyphony = `4,650/4,735` units (`98.2%`), and `782` exact + `1` `i/y` + `96` declared polyphony = `879/957` cipher words (`91.8%`), with `78` bracket-marked words (`85` letters) recorded in both `reading.md` and `replay.tsv`. Because `879/957 = 91.8%` is below the 95% word-level read bar, the target is classified as `read in part`.
 - **Statistical control:** `control.py` runs 5,000 independent random permutations of the 5 mixed alphabets against `es-modern` 4-gram LM: real = -2.264800, null mean = -7.913787 (sd = 0.322698), z = +17.51, 0/5000 exceedances, p = 0.000200.
+
+## Remaining gaps
+
+- **78 bracket-marked words across Letters 1 and 2 (`85` single-letter differences, blocker: `clerical-error` / `transcription-doubt`):** All 78 words where the reading differs from the mechanical output of `key.tsv` are marked in square brackets in `reading.md` and enumerated in `replay.tsv`. Most are single-letter clerk/typist slips or OCR/visual misreads on the 5-page typescript (e.g. `Méndez` typed as `mendes`, `Nawashima` typed as `nazashima`/`nawassima`/`napaoima`, `usted` as `usved`/`usoed`, `había` as `hauia`/`sabia`, plus 7 single-letter phase slips marked by pencil slashes on the scans). Re-checking each of the 78 words against zoomed crops of PDF pp. 270–274 could resolve any remaining visual transcription slips.
+
+## Escalation
+
+- [x] `siblings`: Checked neighbouring leaves in `exp. XI/481.5/101` tomo VIII (both letters on pp. 270–275 transcribed in full).
+- [x] `clear-pages`: Checked p. 275 and headers/signatures; no contemporary decipherment is present in the file.
+- [x] `known-keys`: Noted Daniel Bourdeau's prior 27 December 2026 five-alphabet solution and draft opening on p. 270 (`research/sweep_2026-12-27_ahsedena_4815/make.py`, catalogue `#12996`).
+- [x] `print`: Checked DECODE, Cryptiana, Lasry WWI Cipher Repository, and Bernardo Montalvo's AHSEDENA index; no published edition found.
+- [ ] `key-rebuild`: All 130 mappings across `K1..K5` (including polyphonic `K3:j=e/p` and `K5:j=o/s`) are recovered; re-collating the 78 marked words against zoomed page crops remains open to separate typist slips from transcription slips.
+- [ ] `retry`: Re-grade the 78 marked words after scan re-collation to determine whether strict word-level agreement reaches the 95% read bar.
