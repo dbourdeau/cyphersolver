@@ -1916,6 +1916,11 @@ PAGES = [
          blurb='Two telegrams from the Mexican border during the Palomas rising of 1908 (SEDENA XI/481.4/14710; catalogue 11494). Sapi&eacute;n sees no arms smuggling and thinks the affair at Palomas has no importance. Viktor Kvant took the key from pencil letters of the time over the numbers; 14 of 16 cipher words.',
          quote='&ldquo;Lo de Palomas creo no tiene importancia&rdquo;',
          rights='Text only: the SEDENA scan (Mem&oacute;rica M&eacute;xico) is linked, not reproduced; transcription, key and readings by Viktor Kvant with AI agents (PR #3112)'),
+    dict(slug='trevino1878', footer_date='December 2026', label='Trevi&ntilde;o and Naranjo 1878', year='April 1878&ndash;January 1879', y=1878.35, place='Monterrey &rarr; Mexico City', st='partial', stt='key from adjacent plaintext, in part',
+         title='Generals Trevi&ntilde;o and Naranjo to the Minister of War, Monterrey, 1878&ndash;1879',
+         blurb='Nine telegrams from the northern border (SEDENA XI/481.4/9919, 9920, 9922 and 11652; catalogue 11481 and eight more): late pay, a convoy at risk, Amador at Villa de M&eacute;ndez, columns sent against the rebels. Brice Dudout found the key from the clear words of one telegram and tested it on others that the Ministry had written out in clear; five more telegrams were added on 24&ndash;25 December, checked against two clear texts of the time and copied twice more, blind, by AI agents without the key. 238 of 293 cipher words.',
+         quote='&ldquo;me piden dinero y a todos contesto que ya vendr&aacute;&rdquo;',
+         rights='Text only: the SEDENA scans (Mem&oacute;rica M&eacute;xico) are linked, not reproduced; transcription, key, test and readings by Brice Dudout with Claude Opus 5.6 agents (PRs #3213, #3327)'),
     dict(slug='canales1878', footer_date='December 2026', label='Canales 1878', year='April&ndash;July 1878', y=1878.4, place='Camargo and Matamoros &rarr; Mexico City', st='partial', stt='key from adjacent plaintext, in part',
          title='Servando Canales to the Ministry of War, Camargo and Matamoros, 1878 (SEDENA XI/481.4/9921)',
          blurb='Six cipher telegrams of General Servando Canales from the lower Rio Grande (catalogue 11485): Lerdist raids from Texas, no money to pay the troops, and on 13 July a warning that American forces were about to cross at Piedras Negras. The key comes from a telegram filed with its decipherment of the time. 187 of 215 cipher words.',
@@ -8623,6 +8628,7 @@ IMAGES['diaz1901'] = None
 IMAGES['charles1878'] = None
 IMAGES['corona1871'] = None
 IMAGES['sapien1908'] = None
+IMAGES['trevino1878'] = None
 IMAGES['ballesteros1908'] = None
 IMAGES['canales1878'] = None
 IMAGES['ubermann1558'] = None
