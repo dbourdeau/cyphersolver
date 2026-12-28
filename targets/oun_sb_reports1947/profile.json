@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "6490",
-   "read": "read",
+   "read": "not read",
    "shelfmark": "GDA SBU, Kyiv, f. 13, spr. 376, vol. 49, f. 318 (avr.org.ua/viewDoc/6490)",
    "date": "10 Feb 1947",
    "year": 1947,
@@ -14,7 +14,9 @@
    "pages": 1,
    "cleartext_in_document": "mostly clear",
    "plaintext": {
-    "location": ["none"]
+    "location": [
+     "none"
+    ]
    },
    "length": {
     "tokens": 187,
@@ -31,7 +33,7 @@
   },
   {
    "id": "6494",
-   "read": "read",
+   "read": "not read",
    "shelfmark": "GDA SBU, Kyiv, f. 13, spr. 376, vol. 49, f. 333 (avr.org.ua/viewDoc/6494)",
    "date": "8 Dec 1946",
    "year": 1946,
@@ -40,7 +42,9 @@
    "pages": 1,
    "cleartext_in_document": "interspersed",
    "plaintext": {
-    "location": ["none"]
+    "location": [
+     "none"
+    ]
    },
    "length": {
     "tokens": 637,
@@ -57,7 +61,7 @@
   },
   {
    "id": "6495",
-   "read": "read",
+   "read": "not read",
    "shelfmark": "GDA SBU, Kyiv, f. 13, spr. 376, vol. 49, f. 334 (avr.org.ua/viewDoc/6495)",
    "date": "Nov 1947",
    "year": 1947,
@@ -66,7 +70,9 @@
    "pages": 1,
    "cleartext_in_document": "interspersed",
    "plaintext": {
-    "location": ["none"]
+    "location": [
+     "none"
+    ]
    },
    "length": {
     "tokens": 690,
@@ -83,7 +89,7 @@
   },
   {
    "id": "6496",
-   "read": "read",
+   "read": "not read",
    "shelfmark": "GDA SBU, Kyiv, f. 13, spr. 376, vol. 49, f. 335 (avr.org.ua/viewDoc/6496)",
    "date": "Feb 1947",
    "year": 1947,
@@ -92,7 +98,9 @@
    "pages": 1,
    "cleartext_in_document": "interspersed",
    "plaintext": {
-    "location": ["none"]
+    "location": [
+     "none"
+    ]
    },
    "length": {
     "tokens": 112,
@@ -109,7 +117,7 @@
   },
   {
    "id": "6497",
-   "read": "read",
+   "read": "not read",
    "shelfmark": "GDA SBU, Kyiv, f. 13, spr. 376, vol. 49, f. 336 (avr.org.ua/viewDoc/6497)",
    "date": "1 Dec 1946",
    "year": 1946,
@@ -118,7 +126,9 @@
    "pages": 1,
    "cleartext_in_document": "interspersed",
    "plaintext": {
-    "location": ["none"]
+    "location": [
+     "none"
+    ]
    },
    "length": {
     "tokens": 484,
@@ -135,7 +145,10 @@
   }
  ],
  "system": {
-  "types": ["polyalphabetic", "monoalphabetic"],
+  "types": [
+   "polyalphabetic",
+   "monoalphabetic"
+  ],
   "summary": "Period-5 additive shift (0-1-9-4-8) on a 32-letter Ukrainian alphabet (no ґ, ь at end), paired with a 10-letter figure substitution table ДНІПРОСЛУЧ = 1234567890.",
   "symbol_kind": "letters",
   "distinct_symbols": 32,
@@ -156,18 +169,26 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
+   "exists": "unpublished",
+   "where": "catalogue.json #13071 (vetting.key_held): Daniel Bourdeau with Claude (Opus 5.6) recovered the period-5 shift key 0-1-9-4-8 and held an unpublished draft reading of sample words on 23 December 2026 (full texts not written out; figure table not worked out).",
+   "found": "after reading",
    "used": false
   },
-  "inputs": ["images", "cleartext context"],
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
   "attack": "ciphertext-only",
-  "human_role": "supplied catalogue entry and archive URLs",
-  "tools": ["Python decoder and bigram null-control script (control.py)"],
-  "models": ["gemini-3.1-pro"],
+  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7): supplied catalogue entry and archive URLs",
+  "tools": [
+   "Python decoder and bigram null-control script (control.py)"
+  ],
+  "models": [
+   "gemini-3.1-pro"
+  ],
   "sessions": 1,
   "first_date": "2026-12-28",
-  "last_date": "2026-12-28"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -179,42 +200,86 @@
   {
    "date": "2026-12-28",
    "kind": "hypothesis",
-   "technique": ["key-structure hypothesis", "repeat/pattern analysis"],
-   "what": "Confirmed 32-letter Ukrainian alphabet (ь at index 31, typewriter э = є) with continuous period-5 shift 0-1-9-4-8 across multi-word cipher runs.",
+   "technique": [
+    "key-structure hypothesis",
+    "repeat/pattern analysis"
+   ],
+   "what": "Independently confirmed 32-letter Ukrainian alphabet (ь at index 31, typewriter э = є) with continuous period-5 shift 0-1-9-4-8 across multi-word cipher runs.",
    "result": "worked"
   },
   {
    "date": "2026-12-28",
    "kind": "hypothesis",
-   "technique": ["contextual inference", "repeat/pattern analysis"],
+   "technique": [
+    "contextual inference",
+    "repeat/pattern analysis"
+   ],
    "what": "Recovered the previously unsolved 10-letter figure substitution table ДНІПРОСЛУЧ = 1234567890 from sequential item lists, the enciphered date 21.11.1946 on f. 336, and coverage inequalities on f. 335.",
    "result": "worked"
   },
   {
    "date": "2026-12-28",
    "kind": "control",
-   "technique": ["statistical test"],
+   "technique": [
+    "statistical test"
+   ],
    "what": "Ran out-of-sample Ukrainian bigram null control (control.py): Z = +16.60 over 2,000 random period-5 keys (0 exceedances, p = 0.0005), 202/202 figure glyphs in ДНІПРОСЛУЧ.",
    "result": "worked"
   },
   {
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "kind": "verification",
-   "what": "Verified 1-to-1 key replay on all 467 cipher words (2,110 units) via replay.py with 0.0% unmarked differences.",
-   "result": "worked"
+   "what": "Following PR #4713 review, recorded exact replay metrics (349/467 exact cipher words = 74.7%, 118 bracket-marked words = 118 holes, 0.0% unmarked), set status to in progress (outcome.class: not read), and credited D. Bourdeau's 23 Dec 2026 prior key and draft in catalogue #13071.",
+   "result": "partial"
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "not read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Period-5 shift key 0-1-9-4-8 and 10-letter river-pair figure table ДНІПРОСЛУЧ = 1234567890 recovered and verified directly from the five archival scans.",
-  "contribution": ["transcription", "key recovered"],
+  "method_basis": "Independent re-solution of period-5 shift key 0-1-9-4-8 and recovery of 10-letter figure table ДНІПРОСЛУЧ = 1234567890; 349 of 467 cipher words stand exact (74.7%, 118 marked words = 118 holes) pending scan re-check.",
+  "first_break": false,
+  "provenance": "contributed",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "replay.json: 2,110 cipher tokens across 467 cipher words, 0 unread",
-  "fraction_read_unit": "tokens",
-  "fraction_read": 1.0,
-  "verification": ["matched control", "historical consistency"],
+  "fraction_read_source": "replay.json: 349 of 467 cipher words exact (74.7%), 118 marked words (118 holes), 0 unmarked",
+  "fraction_read_unit": "words",
+  "fraction_read": 0.747,
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-23",
+    "published": false,
+    "note": "Catalogue #13071 (vetting.key_held): period-5 shift key 0-1-9-4-8 and unpublished draft reading of sample words (with Claude Opus 5.6)"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "date": "2026-12-28",
+    "note": "Independent re-solution of period-5 key, full transcription and write-up of all five reports, and recovery of the 10-letter figure table ДНІПРОСЛУЧ = 1234567890 (with Gemini 3.1 Pro, PR #4713)"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-28",
+    "note": "PR #4713 review (with Claude Sonnet 5.6): flagged 349/467 exact word share (74.7%, 118 holes), in-progress status, missing credits, and catalogue #13071 prior-work credit"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "118 bracket-marked cipher words across ff. 318 and 333-336 (records 6490, 6494-6497)",
+    "blocker": "workable",
+    "detail": "Bracketed letter corrections from faint carbon-copy ink, Cyrillic glyph confusions, or local key-phase slips count as holes under README Conventions (349/467 = 74.7% exact); re-checking those words against the five scans is workable."
+   }
+  ],
   "key_file": "key.tsv",
   "texts": [
    {
@@ -224,11 +289,13 @@
     "decryption": "decryption.txt",
     "reading": "reading.txt",
     "translation": "translation.txt",
-    "state": "read",
+    "state": "decoded, not read",
     "language": "uk",
     "cipher_markup": "⟦⟧",
-    "read_share": 1.0,
-    "summary": "Five 1946-1947 OUN Security Service reports detailing organizational networks, raion leaders, personnel statistics, and a 25-column network table for terrains Hory, Step, and Lis in Rivne, Volyn, and Polissia."
+    "read_share": 0.747,
+    "cipher_words": 467,
+    "holes": 118,
+    "summary": "Five 1946-1947 OUN Security Service reports detailing organizational networks, raion leaders, personnel statistics, and a 25-column network table for terrains Hory, Step, and Lis; 349 of 467 cipher words match the period-5 and ДНІПРОСЛУЧ keys exactly (74.7%, 118 holes) pending scan re-check."
    }
   ]
  }

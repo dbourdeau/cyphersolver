@@ -1,11 +1,16 @@
 # OUN Security Service Reports on Terrains "Hory", "Step", and "Lis" (1946–1947)
 
+- **Status**: in progress
 - **Catalogue ID**: `#13071`
 - **Shelfmark**: Sectoral State Archive of the Security Service of Ukraine (ГДА СБУ), Kyiv, f. 13, spr. 376, vol. 49, ff. 318 and 333–336
 - **Online scans**: Electronic Archive of the Ukrainian Liberation Movement (`avr.org.ua`), records `6490`, `6494`, `6495`, `6496`, `6497`
 - **Date**: October 1946 – November 1947
 - **Authors / Signatories**: OUN Security Service (SB) officers signing **"Вівчар"** (ff. 318, 334, 335) and **"Чор-енко"** (ff. 333, 336)
 - **Plaintext language**: Ukrainian (Northwestern Ukrainian Lands / PZUZ: Rivne, Volyn, and Polissia)
+
+## Prior Work
+
+`catalogue.json` `#13071` (`vetting.key_held`) records that **Daniel Bourdeau** (with Claude Opus 5.6) recovered the period-5 shift key (`0-1-9-4-8`) on **23 December 2026** and held an unpublished draft reading of sample words ("опанованих сіл", "юнаків", "симпатиків", "робітників", "надрайон"; full texts were not written out and the values of the figure table were not worked out). The present folder is an **independent re-solution and full write-up** of all five sheets, adding the recovery of the 10-letter figure substitution table (`ДНІПРОСЛУЧ = 1234567890`); it is not a first break of the alphabetic cipher.
 
 ## Cipher System
 
@@ -35,4 +40,14 @@ Two coupled substitution systems are used across all five sheets:
 ## Verification
 
 - **Statistical control** (`control.py`): Using an out-of-sample Ukrainian character bigram model trained strictly on the clear Ukrainian prose of the same five documents, the key `[0, 1, 9, 4, 8]` scores `-2.9827` vs. null mean `-4.3098 ± 0.0800` across 2,000 random period-5 keys (**Z = +16.60**, 0/2,000 exceedances, *p* = 0.0005). All 202/202 figure-cipher glyphs belong to `ДНІПРОСЛУЧ`.
-- **Key replay** (`replay.py` / `replay.json`): 467 cipher words (2,110 cipher tokens) verified 1-to-1 via deterministic Cyrillic→Latin transliteration; **0.0% unmarked differences** (all scribal/typewriter slips explicitly bracketed in `reading.txt`).
+- **Key replay** (`replay.py` / `replay.json`): `349` of `467` cipher words (`74.7%`) match the key output exactly, with `118` bracket-marked words (`118` holes; `1,890` of `2,110` cipher units exact = `89.6%`) and **0.0% unmarked differences**. Because the exact word share (`74.7%`) is below the 80% open-avenues threshold and the 95% read bar with workable gaps, this target is filed as **in progress** (`outcome.class: "not read"`).
+
+## Remaining gaps
+
+- **118 bracket-marked cipher words across ff. 318 and 333–336** (`blocker: workable`): Under README Conventions (19 Nov 2026), every word containing a bracket-corrected or supplied letter counts as a hole (`118` of `467` cipher words, leaving `349/467 = 74.7%` exact). Most of these arise from faint typewriter ink on carbon copies (`6495`, `6497`), Cyrillic glyph confusions (`и`/`й`, `о`/`с`, `п`/`н`, `ц`/`щ`), or local key-phase slips in multi-word cipher runs. Re-checking those 118 words against high-resolution crops of the five archival scans is workable and can separate scan-transcription slips from genuine archival typist errors.
+
+## Escalation
+
+1. Re-examine high-resolution crops for all 118 bracket-marked cipher words on ff. 318 and 333–336 (`avr.org.ua` records `6490`, `6494`, `6495`, `6496`, `6497`) to correct any transcription misreadings.
+2. Separate confirmed archival typist errors (verifiable on the scan) from remaining doubtful letters, and document every irreducible archival slip in a `## Transcription doubts` table.
+3. Re-run `replay.py`, `docs/_replay.py`, and `control.py` after the scan audit to determine whether exact word share reaches the 80% open-avenues tier or the 95% read bar.
