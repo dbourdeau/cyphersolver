@@ -160,7 +160,7 @@
     },
     {
       "id": "img454ps",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Stockholm, Riksarkivet, Diplomatica Hollandica, SE/RA/2109/I/5/7 (series R0003234), image 454 (left page, postscript)",
       "date": "13/23 Oct 1630",
       "year": 1630,
@@ -215,6 +215,66 @@
         "by": "llm from images",
         "image_quality": "good",
         "notes": "Transcribed from Riksarkivet IIIF scans A0038656_00082-00083 by AI agents directed by Viktor Kvant (Zenodo 10.5281/zenodo.25375526); no human palaeographic check yet. 109 letter/null tokens + 7 nomenclator codes."
+      }
+    },
+    {
+      "id": "img425",
+      "read": "read",
+      "shelfmark": "Stockholm, Riksarkivet, Diplomatica Hollandica, SE/RA/2109/I/5/7 (series R0003234), image 425R",
+      "date": "6/16 Sept 1630",
+      "year": 1630,
+      "country": "Netherlands",
+      "route": "Ludwig Camerarius, The Hague -> the \"vir amice\" (Lars Grubbe or Johan Skytte; not settled)",
+      "places": {
+        "from": "The Hague",
+        "to": "\"Cl. vir, amice singularis\""
+      },
+      "language": "Latin",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF R0003234, image 425, full resolution (Public Domain Mark 1.0)",
+        "image_quality": "good",
+        "notes": "Glossed original of the bare duplicate 426. Text and glosses transcribed on 28 Dec 2026 in one pass (transcription_425R.txt, codes_recheck_1228.tsv)."
+      },
+      "length": "unknown",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Contemporary glosses above most cipher groups.",
+        "partial": false
+      }
+    },
+    {
+      "id": "img431ps",
+      "read": "read",
+      "shelfmark": "Stockholm, Riksarkivet, Diplomatica Hollandica, SE/RA/2109/I/5/7 (series R0003234), image 431R (postscript)",
+      "date": "13/23 Sept 1630",
+      "year": 1630,
+      "country": "Netherlands",
+      "route": "Ludwig Camerarius, The Hague -> Lars Grubbe",
+      "places": {
+        "from": "The Hague",
+        "to": "Lars Grubbe"
+      },
+      "language": "Latin",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF R0003234, image 431, full resolution (Public Domain Mark 1.0)",
+        "image_quality": "good",
+        "notes": "Postscript of the glossed original 431R (the bare duplicate 432 lacks it); transcribed on 28 Dec 2026 in one pass (transcription_431Rps.txt)."
+      },
+      "length": "unknown",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Contemporary glosses above most cipher groups.",
+        "partial": false
       }
     }
   ],
@@ -406,13 +466,76 @@
       "kind": "verification",
       "what": "Review round 18 (PR #2895, AI agent review): verify_pillau_1628.py rerun (109 tokens, ledger 17/21); the Pillau 16 May 1628 text given cipher_words 21 and holes 4; fraction_read (image 442, 402/420) stated not to include it; grade B reading_review recorded on the Pillau text.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "verification",
+      "what": "Strict recount of image 442 by cipher words only (README Conventions, 16 Nov 2026): ledger_442.py over transcription_442.txt, 154 cipher words (125 codes, 29 spelled words); the contributor's 18 holes give 136/154 = 0.883, not 0.957 (that figure counted clear words).",
+      "result": "worked",
+      "technique": [
+        "other"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "Riksarkivet IIIF images 438, 439, 442, 444 fetched at full resolution in strips; the glosses over the probable and unresolved groups of 442 re-read on 439R/439L and the doubtful digits of 442 checked: 1572 (15?2), 72 (?2), 3239 Status, eorum, nihil, Infanta, Hispanicos (by elimination with 2132 milites), neutral-, Episcopatibus, contra, se, communis settled; uu, 3206, 2917, 3811 have no gloss; meam not settled (28 written over another digit). codes_recheck_1228.tsv.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "hypothesis",
+      "what": "Over 1843.2472 on 439R the gloss reads Princeps Regensburgu(m), not Princeps Neoburgicus; 2472 is glossed cambii (litteras cambii) on 438R. Regensburg fits the sense (the Emperor at the electoral diet, autumn 1630) but the code group cannot carry both values: left a hole as a conflict.",
+      "result": "failed",
+      "technique": [
+        "contextual inference"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "438R glosses re-read on the image: 552 1/2 persolvit (not promisit), delectus, Germaniam, per, Agentem legible; 444R: F Beth. gab. legible. reading_438R.md and reading_444R.md written with English translations: 86/86 and 40/40 cipher words.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "Sibling 425R (glossed original of 426) transcribed with its glosses (transcription_425R.txt, codes_recheck_1228.tsv): 2723 glossed pondo (closes the unglossed 2723 on 438R: viginti millia pondo sterlingicas), 1370^re glossed foedere (the notation of the 454 postscript), 828.71 Consul Bassius (gloss gives 71 = b outside the held-out letter). reading_425R.md: 40/41 cipher words (2244 unglossed).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "Postscript of 431R transcribed (transcription_431Rps.txt): 1949 Jesuitarum machinationes, 2106 Rex Daniae, 2109 R. Poloniae (new group), t, 2110; 6/6 cipher words, reading_431Rps.md.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "verification",
+      "what": "454 postscript regraded: foedere read from the 425R gloss of 1370^re; 5/7 cipher words, 2 holes, read under the short-text floor. The digit of 71 in subsidio re-examined on the image (between 4 and 7): not settled.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "control",
+      "what": "Pillau 1628 codes 1952, 1364, 208, 404 searched in all code lists including the new 425R and 431R glosses: not found (208 1/2 on 431R is a different group).",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "verification",
+      "what": "Print searched (web: printed editions of Camerarius's 1630 letters to Gustav II Adolf and Grubbe): none found; Schubert's biography (1955, reprint 2013) is not online. Overall strict count 342/355 = 0.963 over seven counted texts; Pillau 1628 (0.810) is the one document under the bar.",
+      "result": "worked",
+      "technique": [
+        "other"
+      ]
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "partial",
     "method": "read from existing decipherment",
-    "method_basis": "Every text read here carries a decipherment of the time: the glossed letters on their own leaves, and image 442 through its glossed original on 438-440 (found 13 Nov 2026, after the code-list test). The letter table and the code list were learned from the glosses of other letters and passed the contributor's held-out tests (498, 442), but no letter without a decipherment of the time has been read yet (432, 460, the postscript on 454). Update 10 Dec 2026: 432 (Duplicata 13/23 Sept) has its glossed original on 431R and 460 (19/29 Oct) on 457R-458, so both are existing; the body of 454 is glossed on its duplicate 455R-456L. The postscript on 454 has no copy and is decoded with key.tsv and the code list learned from the glosses of other letters (key recovered based on adjacent plaintext for that piece): 4 of 7 cipher words sure, 3 probable (grade B). The target's method stays 'read from existing decipherment' until the bare texts outweigh the glossed ones; to be settled at the write-up.",
+    "method_basis": "Every text read here carries a decipherment of the time: the glossed letters on their own leaves, and image 442 through its glossed original on 438-440 (found 13 Nov 2026, after the code-list test). The letter table and the code list were learned from the glosses of other letters and passed the contributor's held-out tests (498, 442), but no letter without a decipherment of the time has been read yet (432, 460, the postscript on 454). Update 10 Dec 2026: 432 (Duplicata 13/23 Sept) has its glossed original on 431R and 460 (19/29 Oct) on 457R-458, so both are existing; the body of 454 is glossed on its duplicate 455R-456L. The postscript on 454 has no copy and is decoded with key.tsv and the code list learned from the glosses of other letters (key recovered based on adjacent plaintext for that piece): 4 of 7 cipher words sure, 3 probable (grade B). The target's method stays 'read from existing decipherment' until the bare texts outweigh the glossed ones; to be settled at the write-up. 28 Dec 2026: 425R, the postscript of 431R, 438R and 444R read from their glosses; 442 recounted by cipher words and its probable units settled on the images. Of the 342 cipher words read, 320 carry a decipherment of the time; the method stays read from existing decipherment.",
     "contribution": [
       "transcription",
       "key recovered"
@@ -456,40 +579,52 @@
     ],
     "gaps": [
       {
-        "item": "image 442: 5 of 420 units unresolved (uu once, 3206, 2472, 2917, 3821; not glossed on the original either) and 12 probable",
+        "item": "Pillau 1628 (Salvius to Camerarius): nomenclator groups 1952, 1364, 208, 404, in no gloss of the leaves transcribed (402-427, 431, 438-444, 454, 498)",
         "blocker": "open-codes"
       },
       {
-        "item": "glosses of 425R (original of 426) not transcribed",
-        "blocker": "not-attempted"
-      },
-      {
-        "item": "uu has no fixed value (glossed ab, a se, est; sometimes not glossed)",
+        "item": "442: uu before 1914 (not glossed on 439R), 3206 (no gloss of its own), 2917 and 3821/3811 (not glossed)",
         "blocker": "open-codes"
       },
       {
-        "item": "the held-out tests' hashes, scripts and judge files are in the contributor's working folder, not in the repository: the order of events is by the contributor's record",
-        "blocker": "not-attempted"
-      },
-      {
-        "item": "one AI reader on the images (two passes); 3/7, 1/7, 0/9 and 5/8 easy to confuse; no human palaeographic check",
-        "blocker": "not-attempted"
-      },
-      {
-        "item": "postscript on 454: 3 of 7 cipher words probable (1370 with superscript ending as foedere; subsidio, 71 = b not glossed and first digit not clean; 3412.79 copiis, role of 79); no copy with glosses exists in images 445-470",
+        "item": "442: 2472 glossed Regensburgum on 439R and cambii on 438R; one of the two glosses is wrong or the group is misread",
         "blocker": "open-codes"
       },
       {
-        "item": "first part of the letter on 438R and letter 444R: decoded with the glosses, no reading or translation written",
+        "item": "442: spelled meam (20.26.72.28 decodes meal; the 28 written over another digit); original glossed nram",
+        "blocker": "illegible"
+      },
+      {
+        "item": "425R: 2244 not glossed (querelae would fit)",
+        "blocker": "open-codes"
+      },
+      {
+        "item": "454 postscript: subsidio (first digit of 71 between 4 and 7 in this hand) and copiis (role of 79 after 3412); no glossed copy",
+        "blocker": "illegible"
+      },
+      {
+        "item": "glossed letters of the volume not yet harvested for code groups (1626-1629 leaves; images 445-535 beyond those opened) could gloss the open groups",
         "blocker": "workable"
       },
       {
-        "item": "postscript of 431R ('Inter alias 1949 ...', partly glossed) not transcribed",
-        "blocker": "not-attempted"
+        "item": "the held-out tests' hashes, scripts and judge files are in the contributor's working folder, not in the repository",
+        "blocker": "workable"
       },
       {
-        "item": "Riksarkivet Chifferklaver I:22 and I:19 A: the contributor reports (PR #1769) that I:22 is a modern copy of a 1625 cipher to Oxenstierna and I:19 A holds no table of this system; how they were seen, and the test files, are not in the repository",
+        "item": "Riksarkivet Chifferklaver I:22 and I:19 A: the contributor's finding (PR #1769) is not documented in the repository",
         "blocker": "workable"
+      },
+      {
+        "item": "one AI reader on the images; 425R and 431R transcribed in one pass; no human palaeographic check (3/7, 0/9, 5/8 easy to confuse)",
+        "blocker": "workable"
+      },
+      {
+        "item": "print: F. H. Schubert, Ludwig Camerarius (1955; reprint 2013) and Stalhane 1934 not opened (not online; no printed edition of these letters found)",
+        "blocker": "needs-physical-access"
+      },
+      {
+        "item": "R0003234 images 99-111 (May-Aug 1627), a second system: the two-digit table is not keyed and the 47-code list failed its test (Brice Dudout's report, 2 Dec 2026)",
+        "blocker": "no-key-material"
       }
     ],
     "texts": [
@@ -498,22 +633,25 @@
         "label": "image 442, postscript and end of the letter of 20/30 Sept 1630 (duplicate of 438-440)",
         "transcription": "transcription_442.txt",
         "decryption": "decryption_442_v2.txt",
-        "reading": "reading_442_v2.md",
-        "translation": "reading_442_v2.md",
+        "reading": "reading_442_v3.md",
+        "translation": "reading_442_v3.md",
         "language": "la",
         "state": "read",
-        "read_share": 0.957,
+        "read_share": 0.961,
         "summary": "Frederick Henry offers his help; Camerarius asks that Count Wilhelm's troops be kept (diversion or pay under the King's name) rather than disbanded into enemy hands; the States General defer; Neuburg has the Spanish led out of Juelich and seeks the same from the Emperor; the King should send orders and a soldier to take the companies into his service; a secret warning that the Prussian tolls are used to set Denmark against Sweden; intrigues against Camerarius.",
         "reading_review": {
           "grade": "A",
           "note": "Read as sentences with the glosses of the original 438-440, aligned occurrence by occurrence; 5 code groups open; one AI reader, two transcription passes (second blind), no human review. docs/_check_reading.py on decryption_442_v2.txt: clean share 0.52 (names and period forms outside the word list). Integration check 14 Nov 2026: second decoder (own, from key.tsv) agrees on the spelled words; the strict share is 402/420 = 0.957 (probable units and the uncertain 'meam' are holes); 442R checked on the Riksarkivet image (about 110 elements agree, 7/3 confusions as declared) and the glosses of 439R top checked against reading_442_v2.md (all legible ones agree).",
           "by": "Claude Opus 5.5 agent for Brice Dudout",
           "date": "2026-11-13"
-        }
+        },
+        "cipher_words": 154,
+        "holes": 6,
+        "note": "Recount of 28 Dec 2026 (escalation pass by this project) by cipher words only (README Conventions, 16 Nov 2026), ledger_442.py / word_ledger_442.tsv: 154 cipher words (125 code occurrences and 29 spelled words; nulls and clear words not counted). Before the image checks: 18 holes, 136/154 = 0.883 (the 14 Nov figure 402/420 counted clear words too). Eleven of the contributor's twelve probable units were settled on the Riksarkivet images at full resolution (glosses of 439R/439L and digits of 442; codes_recheck_1228.tsv): 6 holes remain (meam; uu before 1914; 3206; 2472, glossed Regensburgum on 439R but cambii on 438R; 2917; 3821): 148/154 = 0.961. reading_442_v3.md is the contributor's v2 text with the marks revised."
       },
       {
         "doc": "img438-440",
-        "label": "images 438R, 439L, 439R, 440L: letter and postscript to Gustav II Adolf, 20/30 Sept 1630 (glossed original)",
+        "label": "images 439L, 439R, 440L: end of the letter and postscript to Gustav II Adolf, 20/30 Sept 1630 (glossed original; counted through its duplicate 442)",
         "transcription": [
           "transcription_438R.txt",
           "transcription_439L.txt",
@@ -525,7 +663,31 @@
         "language": "la",
         "state": "decoded, not read",
         "summary": "Camerarius to Gustav II Adolf: the English envoy reports that Charles I consents to levies in England and Scotland by the Marquis of Hamilton and promises money; Camerarius doubts English constancy without a Parliament; then the postscript and close that the duplicate on 441-443 repeats (read from image 442).",
-        "note": "A mechanical decode, written on 14 Nov 2026 by decode_glossed.py from the transcription, the letter table (key.tsv) and the glosses of the time (codes_438-444.tsv): it builds Latin sentences with the glosses in braces but nothing is inflected or repaired, and no reading as sentences or English translation was written in this pass. Nothing outside blocks one: the glosses are on the page. The postscript and the end of the letter are the text read from the duplicate (entry img442, reading_442_v2.md); the first part of the letter on 438R has no reading yet. alignment_439-442.txt compares original and duplicate."
+        "note": "A mechanical decode, written on 14 Nov 2026 by decode_glossed.py from the transcription, the letter table (key.tsv) and the glosses of the time (codes_438-444.tsv): it builds Latin sentences with the glosses in braces but nothing is inflected or repaired, and no reading as sentences or English translation was written in this pass. Nothing outside blocks one: the glosses are on the page. The postscript and the end of the letter are the text read from the duplicate (entry img442, reading_442_v2.md); the first part of the letter on 438R has no reading yet. alignment_439-442.txt compares original and duplicate. Update 28 Dec 2026: the first part of the letter, 438R, now has its own reading (entry img438R). The rest of this decode (439L-440L) is the text counted through its bare duplicate (entry img442), so it stays 'decoded, not read' here and is not counted twice. decode_glossed.py now also reads codes_recheck_1228.tsv."
+      },
+      {
+        "doc": "img438R",
+        "label": "image 438R: letter to Gustav II Adolf, 20 Sept 1630, first part (glossed original; duplicate 441R)",
+        "transcription": "transcription_438R.txt",
+        "decryption": "decryption_438-440.txt",
+        "contemporary": "codes_438-444.tsv",
+        "reading": "reading_438R.md",
+        "translation": "reading_438R.md",
+        "language": "la",
+        "state": "read",
+        "read_share": 1.0,
+        "cipher_words": 86,
+        "holes": 0,
+        "summary": "The English envoy's kinsman Carleton reports that Charles I consents to the Marquis of Hamilton's levies for Sweden in England and Scotland and has paid 20,000 pounds sterling; Camerarius doubts English constancy without a Parliament and proposes his son-in-law as Swedish agent in London.",
+        "reading_review": {
+          "grade": "A",
+          "by": "this project's escalation pass of 28 Dec 2026 (AI model, the session that made the reading)",
+          "date": "2026-12-28",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "Read as sentences from the glosses of the time (codes_438-444.tsv, re-read on the image: codes_recheck_1228.tsv) and key.tsv; English translation in reading_438R.md. 2723 takes the gloss pondo from 425R; 552 1/2 is glossed persolvit. Not independent: a separate review is owed."
+        },
+        "note": "Read from existing decipherment (glosses of the time). Ledger: ledger_glossed.py / word_ledger_glossed.tsv, 86 cipher words, 0 holes."
       },
       {
         "doc": "img444",
@@ -534,9 +696,22 @@
         "decryption": "decryption_444R.txt",
         "contemporary": "codes_438-444.tsv",
         "language": "la",
-        "state": "decoded, not read",
-        "summary": "Camerarius to Grubbe: he awaits letters, reports what is said of the King at Stralsund and of the troops sent towards Magdeburg, and refers to his letters to the Chancellor; the ciphered parts carry glosses of the time.",
-        "note": "A mechanical decode, written on 14 Nov 2026 by decode_glossed.py from the transcription, the letter table (key.tsv) and the glosses of the time (codes_438-444.tsv): it builds Latin sentences with the glosses in braces but nothing is inflected or repaired, and no reading as sentences or English translation was written in this pass. Nothing outside blocks one: the glosses are on the page."
+        "state": "read",
+        "summary": "Camerarius to Grubbe: news of the King at Stralsund, the troops towards Magdeburg and the plague at Gartz; Bethlen Gabor's envoys Dr Russell and a French baron; Bethlen's widow in danger from the Emperor's ministers and the Jesuits; doubts on French sincerity; when the King will return to Sweden.",
+        "note": "A mechanical decode, written on 14 Nov 2026 by decode_glossed.py from the transcription, the letter table (key.tsv) and the glosses of the time (codes_438-444.tsv): it builds Latin sentences with the glosses in braces but nothing is inflected or repaired, and no reading as sentences or English translation was written in this pass. Nothing outside blocks one: the glosses are on the page. Update 28 Dec 2026: read as sentences and translated (reading_444R.md); ledger_glossed.py, 40 cipher words, 0 holes.",
+        "reading": "reading_444R.md",
+        "translation": "reading_444R.md",
+        "read_share": 1.0,
+        "cipher_words": 40,
+        "holes": 0,
+        "reading_review": {
+          "grade": "A",
+          "by": "this project's escalation pass of 28 Dec 2026 (AI model, the session that made the reading)",
+          "date": "2026-12-28",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "Read as sentences from the glosses of the time and key.tsv; English translation in reading_444R.md; the gloss over F (Beth. gab.) re-read on the image. Not independent: a separate review is owed."
+        }
       },
       {
         "doc": [
@@ -558,17 +733,20 @@
         "decryption": "decryption_454ps.txt",
         "reading": "reading_454ps.md",
         "translation": "translation_454ps.txt",
-        "state": "read in part",
+        "state": "read",
         "language": "la",
-        "read_share": 0.571,
+        "read_share": 0.714,
         "reading_review": {
           "grade": "B",
           "by": "Claude Opus 5.5 (fresh agent, hostile second reading, independent of the reading session)",
           "date": "2026-12-10",
           "reader_kind": "model",
           "independent": true,
-          "note": "Accepted with corrections (Erico, addressee Grubbe, Wilhelmi glossed on 439R, superscript re). 63 words, 7 in cipher: sure 60/63, probable 3 (foedere ending, subsidio with 71 = b not glossed, copiis), none restored or unresolved. Review 10 Dec 2026: counted as cipher words (README), 4 read of 7 total cipher words (0.571); the 3 probable words are holes. The clear words instar, fuerint, reddita are marked uncertain in decryption_454ps.txt (transcription doubts, not counted)."
-        }
+          "note": "Accepted with corrections (Erico, addressee Grubbe, Wilhelmi glossed on 439R, superscript re). 63 words, 7 in cipher: sure 60/63, probable 3 (foedere ending, subsidio with 71 = b not glossed, copiis), none restored or unresolved. Review 10 Dec 2026: counted as cipher words (README), 4 read of 7 total cipher words (0.571); the 3 probable words are holes. The clear words instar, fuerint, reddita are marked uncertain in decryption_454ps.txt (transcription doubts, not counted). Update 28 Dec 2026: foedere is read (the same notation 1370^re is glossed foedere on 425R): 5 of 7 cipher words read, 2 holes (subsidio, copiis); read under the short-text floor (fewer than 40 cipher words, at most 2 holes), floor used."
+        },
+        "cipher_words": 7,
+        "holes": 2,
+        "floor_used": true
       },
       {
         "doc": "A0038656_00082-00083_pillau_1628",
@@ -589,12 +767,66 @@
           "date": "2026-12-20",
           "note": "Short bare Latin passage; 109/109 letter tokens decode with key.tsv; 17/21 words, 4 nomenclator codes open. Reads; 'deferant petatur' is weak. Image not opened."
         }
+      },
+      {
+        "doc": "img425",
+        "label": "image 425R: to the \"vir amice\", 6/16 Sept 1630 (glossed original of the bare duplicate 426)",
+        "transcription": "transcription_425R.txt",
+        "decryption": "decryption_425R.txt",
+        "contemporary": "codes_recheck_1228.tsv",
+        "reading": "reading_425R.md",
+        "translation": "reading_425R.md",
+        "language": "la",
+        "state": "read",
+        "read_share": 0.976,
+        "cipher_words": 41,
+        "holes": 1,
+        "summary": "Hope of the alliance and the monthly subsidy; complaints in Holland about the Swedish toll exactions (Consul Bas, a salt ship, Spiting); 3 1/2 per cent obtained from Amsterdam; a pamphlet against the King; the States General displeased over a writing under Usselincx's name; most towns of Holland willing to contribute money.",
+        "reading_review": {
+          "grade": "A",
+          "by": "this project's escalation pass of 28 Dec 2026 (AI model, the session that made the reading)",
+          "date": "2026-12-28",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "Transcribed and read on 28 Dec 2026 from the image at full resolution, one pass; glosses in codes_recheck_1228.tsv; English translation in reading_425R.md. One hole (2244, no gloss). Not independent: a separate review is owed."
+        },
+        "note": "Read from existing decipherment. Ledger: ledger_glossed.py, 41 cipher words, 1 hole."
+      },
+      {
+        "doc": "img431ps",
+        "label": "image 431R, postscript: to L. Grubbe, 13/23 Sept 1630 (glossed; not on the duplicate 432)",
+        "transcription": "transcription_431Rps.txt",
+        "decryption": "decryption_431Rps.txt",
+        "contemporary": "codes_recheck_1228.tsv",
+        "reading": "reading_431Rps.md",
+        "translation": "reading_431Rps.md",
+        "language": "la",
+        "state": "read",
+        "read_share": 1.0,
+        "cipher_words": 6,
+        "holes": 0,
+        "summary": "The Jesuits are working to set the Kings of Denmark and Poland against the King of Sweden; Camerarius closes in haste, his wife gravely ill with fever.",
+        "reading_review": {
+          "grade": "A",
+          "by": "this project's escalation pass of 28 Dec 2026 (AI model, the session that made the reading)",
+          "date": "2026-12-28",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "Six glossed cipher elements; read and translated in reading_431Rps.md. Not independent: a separate review is owed."
+        },
+        "note": "Read from existing decipherment. Ledger: ledger_glossed.py, 6 cipher words, 0 holes."
       }
     ],
     "key_file": "key.tsv",
     "notes": "The glossed letters were deciphered at the time; what is new is the letter table and the code list as validated reusable tables (now 225 groups). Image 442, first read as an unglossed held-out text, is a duplicate of the glossed 438-440: its content is existing. Not the 1621-22 Solms code of camerarius1621: the six code groups present in both lists all have different values (487, 722, 2095, 2472, 2503, 3143), so the two are separate entries (one key, one entry).",
-    "fraction_read": 0.957,
+    "fraction_read": 0.963,
     "fraction_read_method": "measured",
-    "fraction_read_source": "Image 442 (integration check 14 Nov 2026, README read bar, sure units only): 402/420 = 95.7%: the 403 units the contributor counts sure, less the spelled 'meam' (20.26.72.28, which the key decodes 'meal'; gloss 'nram' on the original; uncertain in both copies); the 12 probable and 5 unresolved units are holes. The contributor's figure, counting probable units: 415/420 = 0.988 (0.963 with the 11 probable nulls counted as unresolved). The bare letters 432, 460 and the postscript on 454 are not read; the target as a whole is read in part. The Pillau letter of 16 May 1628 (PR #2895; 17 of 21 cipher words, 4 nomenclator codes open, word_ledger_pillau_1628.tsv) is not included in this figure (round-18 review, 20 Dec 2026)."
+    "fraction_read_source": "Escalation pass of 28 Dec 2026 by this project, strict count by cipher words over the counted texts (README Conventions, 16 and 19 Nov 2026): 442 148/154 (ledger_442.py), 438R 86/86, 444R 40/40, 425R 40/41, 431R postscript 6/6 (ledger_glossed.py), 454 postscript 5/7 (floor), Pillau 1628 17/21 (word_ledger_pillau_1628.tsv): 342 of 355 cipher words = 0.963. Before this pass the figure was 402/420 = 0.957 for 442 alone, counted over clear and cipher words; recounted by cipher words only it was 136/154 = 0.883. Every text but the 454 postscript and Pillau 1628 carries a decipherment of the time (glosses on the leaf or on its original): most of the figure is read from existing decipherment. Per document, Pillau 1628 (0.810) is under the read bar: the target is read in part.",
+    "codes_open": {
+      "open": 10,
+      "tokens_open": 10
+    },
+    "key_evidence": "Held-out tests by the contributor (letter table 0.904 vs 0.277 on image 498; code list 59/59 vs 0.695 on 442, frozen before, by his record) and the glosses of the time on the glossed letters of the same volume (402-427, 431, 438-440, 444, 498), which give the values of the code groups and the letter table outside the bare texts read with them (454 postscript, Pillau 1628).",
+    "fraction_read_unit": "words"
   }
 }

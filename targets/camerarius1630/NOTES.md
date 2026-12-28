@@ -1,6 +1,6 @@
 # camerarius1630 — Ludwig Camerarius's letters from The Hague, 1630 (catalogue 2313)
 
-Status: in progress. Not written up: read in part with workable gaps. The bare letters 432 and 460 have glossed originals (431R; 457R-458) and the body of 454 is glossed on 455R-456L (PR #1769, checked on the images 10 Dec 2026), so their content exists; the one text with no decipherment of the time, the postscript on 454, is decoded 4 of 7 cipher words sure. Still workable: readings of 438R and 444R, the glosses of 425R, the postscript of 431R, print (Schubert 1955). Integration check of 14 Nov 2026 below: image 442 is read through its glossed original (read from existing decipherment), strict 402/420 = 95.7%.
+Status: read in part, open avenues. Escalation pass of 28 Dec 2026 by this project (below): strict count by cipher words over seven counted texts, **342 of 355 cipher words (96.3%)**; every text but Pillau 1628 (17 of 21) meets the read bar, most of it read from the glosses of the time (read from existing decipherment). Open: 10 code groups with no gloss anywhere yet (four in Pillau 1628, five in 442, one in 425R), two illegible digits, and the harvest of the rest of the volume's glossed letters. Earlier status (14 Nov / 10 Dec 2026): in progress. Not written up: read in part with workable gaps. The bare letters 432 and 460 have glossed originals (431R; 457R-458) and the body of 454 is glossed on 455R-456L (PR #1769, checked on the images 10 Dec 2026), so their content exists; the one text with no decipherment of the time, the postscript on 454, is decoded 4 of 7 cipher words sure. Still workable: readings of 438R and 444R, the glosses of 425R, the postscript of 431R, print (Schubert 1955). Integration check of 14 Nov 2026 below: image 442 is read through its glossed original (read from existing decipherment), strict 402/420 = 95.7%.
 
 Riksarkivet, Diplomatica Hollandica, SE/RA/2109/I/5/7 (series R0003234, 535 images; Public Domain Mark 1.0 in the
 IIIF manifest). Letters of Ludwig Camerarius, Swedish resident at The Hague, to Gustav II Adolf and to a
@@ -55,7 +55,7 @@ of the time. Several letters exist in two copies (402/404, 405/407, 409/411, 410
   duplicate 455R-456L: every bare letter of Sept-Oct 1630 known here is existing content. The postscript on 454 has no copy
   (update of 10 Dec 2026 below).
 - 425R glosses not transcribed yet (they would add the groups of 426); 431R has a partly glossed postscript ("Inter alias 1949 ...")
-  not in the duplicate 432, not transcribed.
+  not in the duplicate 432, not transcribed. [Done 28 Dec 2026, see the escalation pass.]
 - A contemporary key at Riksarkivet, Chifferklaver I:19 A ("L. Camerario 1 bok") and I:22: reported by Brice Dudout (10 Dec 2026)
   not to hold this system; not checked here.
 - One AI reader; no human palaeographic check.
@@ -147,33 +147,81 @@ cross-reference. His third item, BSB Clm 10420 (Rusdorf's letters to Camerarius,
 - `NOTES-addendum-1012.md` merged here; profile: `img454ps` set to read in part (read_share 0.571), plaintext location none, four
   solution steps and three gaps added.
 
+## Update 28 Dec 2026: escalation pass by this project
+
+Worked on the Riksarkivet IIIF images at full resolution (R0003234_00425, 431, 438, 439, 442, 444, 454; fetched in strips: the
+server answered `503` for a while and for single `full/max` requests, regions of 5410x720 worked). One AI reader; no browser needed.
+
+- **Strict recount first.** The 14 Nov figure for 442 (402/420 = 95.7%) counted clear words with the cipher. By cipher words only
+  (README Conventions, 16 Nov 2026; `ledger_442.py`, `word_ledger_442.tsv`): 154 cipher words (125 code occurrences, 29 spelled
+  words), and the contributor's 18 holes give **136/154 = 88.3%**: under the bar before this pass.
+- **442 holes re-read on the images** (`codes_recheck_1228.tsv`): the glosses of 439R/439L over the contributor's probable units are
+  legible for 3239 Status, 997 e(a/o)rum, 2524 nihil, 1976 Infanta, 3222 (gloss "milites Hispanicos" over 3222.2132, with 2132
+  milites, so 3222 Hispanicos), 2523 Neutra-/-los, 3798 c(on)tra, 3185 (gloss "a se" over uu.3185, uu glossed a on 439L); 879 and
+  156? in the copy are 579 Episcopatibus and 1561 communis on the original; 15?2 and ?2 in 442 are this hand's 7 (1572, 72). No gloss
+  over uu (before 1914), 3206, 2917, 3811. Over 1843.2472 the gloss reads **Princeps Regensburgu(m)**, not "Princeps Neoburgicus": it
+  would make the sentence "dictus Princeps Neoburgicus Regensburgum ... profectus sit, ut idem ab Imperatore impetret" (the Emperor
+  was at the Regensburg electoral diet in autumn 1630), but 2472 is glossed "cambii" on 438R ("litteras cambii", legible), so the
+  group stays a hole as a conflict. **442 now 148/154 = 96.1%** (`reading_442_v3.md`, the contributor's v2 text with the marks revised).
+- **438R and 444R read and translated** (`reading_438R.md`, `reading_444R.md`; `ledger_glossed.py`): 438R 86/86 (552½ is glossed
+  *persolvit*, not "promisit (?)": Charles I "has already paid" 20,000 pounds; 3782 delectus, 971 Germaniam, 1053 per, 190 Agent-
+  legible; 2723 from 425R), 444R 40/40 (F "Beth. gab." legible).
+- **425R transcribed** (glossed original of the "Duplicata" 426, 6/16 Sept 1630; `transcription_425R.txt`, `reading_425R.md`): 45
+  cipher elements with glosses, 40/41 cipher words (2244 unglossed). It glosses **2723 pondo** (the unglossed group of 438R:
+  "viginti millia pondo sterlingicas"), **1370^re foedere** (the notation of the 454 postscript) and **828.71 Consul Bassius** (71 = b
+  attested outside the held-out letter, the 7 written like a 3). Content: Swedish toll exactions resented in Holland, 3 1/2 per cent
+  obtained from Amsterdam, a pamphlet against the King, Usselincx.
+- **431R postscript transcribed** (`transcription_431Rps.txt`, `reading_431Rps.md`): "Inter alias Iesuitarum machinationes (1949) hoc
+  etiam agi moneor, ut Regem Daniae (2106) et Regem Poloniae (2109, new group) in Regem Sueciae (2110) ... incitent"; 6/6.
+- **454 postscript regraded**: foedere read from the 425R gloss; 5 of 7 cipher words, 2 holes, read under the short-text floor
+  (README, 19 Nov 2026; `floor_used`). The digit of 71 in subsidio was examined again on the image: between 4 and 7, not settled.
+- **Pillau 1628**: its four open groups (1952, 1364, 208, 404) are in none of the lists, the new ones included. Unchanged, 17/21.
+- **Overall**: 342 of 355 cipher words over seven counted texts (442 148/154, 438R 86/86, 444R 40/40, 425R 40/41, 431R ps 6/6,
+  454 ps 5/7, Pillau 17/21) = **96.3%**. Per document only Pillau 1628 (81.0%) is under the bar, so the target is **read in part**
+  and meets the open-avenues tier (README, 9 Dec 2026). 320 of the 342 words read carry a decipherment of the time (glosses on the
+  leaf or on its original); the 22 others are the bare 454 postscript (5) and Pillau 1628 (17). Method: read from existing
+  decipherment.
+- **Key state**: the new values are glosses of the time, not values inferred here, so no new held-out test was run; the
+  contributor's two tests cover the letter table and the 109-group list as frozen on 6 and 13 Nov, not the groups added since
+  (codes_438-444.tsv, codes_recheck_1228.tsv), which rest on the glosses.
+- `decode_glossed.py` reads `codes_recheck_1228.tsv` after `codes_438-444.tsv` and writes `decryption_425R.txt` and
+  `decryption_431Rps.txt`; regenerated `decryption_438-440.txt` and `decryption_444R.txt` now also use 67 = h (Pillau) and the
+  re-read glosses.
+
 ## Remaining gaps
 
-- Postscript on 454: 3 of 7 cipher words probable - blocker: open-codes; foedere (1370 with a superscript ending), subsidio (71 = b attested only in the held-out letter, first digit not clean), copiis (role of 79 after 3412); no glossed copy exists.
-- First part of the letter on 438R and letter 444R: decoded with the glosses, no reading or translation - blocker: workable.
-- Postscript of 431R ("Inter alias 1949 ...", partly glossed) not transcribed - blocker: not-attempted.
-- Chifferklaver I:22 and I:19 A: the contributor's finding is not documented in the repository (how they were seen, the test) - blocker: workable.
-- Glosses of 425R (original of 426) not transcribed - blocker: not-attempted.
-- 442: 5 unresolved units (uu before 1914, 3206, 2472, 2917, 3821; not glossed on the original either) and 12 probable - blocker: open-codes.
-- uu has no fixed value (glossed ab, a se, est) - blocker: open-codes.
+- Pillau 1628, nomenclator groups 1952, 1364, 208, 404 - blocker: open-codes; in no gloss of the leaves transcribed (402-427, 431, 438-444, 454-458, 498), searched again 28 Dec 2026 with the new 425R and 431R glosses (208½ on 431R is another group); the code is two-part, so its order does not bracket them.
+- 442: uu before 1914, 3206, 2917, 3821 (3811 on the original) - blocker: open-codes; no gloss over them on 439R (image checked 28 Dec 2026); uu is glossed est, ab, a elsewhere and nothing here.
+- 442: 2472 - blocker: open-codes; glossed Princeps Regensburgu(m) over 1843.2472 on 439R and cambii over 2472 on 438R (both legible): a conflict of the period glosses, or a misread group in one place.
+- 442: spelled "meam" (20.26.72.28 decodes meal) - blocker: illegible; the 28 is written over another digit (perhaps 18 = m); the original 20.16.72.18 is glossed nram.
+- 425R: 2244 - blocker: open-codes; not glossed (querelae would fit after "cumulantur nunc paucorum mercatorum et navium").
+- Postscript on 454: subsidio and copiis - blocker: illegible; the first digit of 71 in subsidio is between this hand's 4 and 7 (full-resolution image, 28 Dec 2026; 71 = b is now glossed on 425R, Bassius), and the role of 79 after 3412 in copiis is not fixed; no glossed copy exists. foedere is read since 28 Dec (1370^re glossed foedere on 425R).
+- Glossed letters of the volume not yet harvested for code groups (1626-1629 leaves, images 445-535 beyond those opened) - blocker: workable; they may gloss the open groups above.
 - The tests' files (hashes, decoys, judge answers) are not in the repository - blocker: workable; order of events by the contributor's record.
-- One AI reader, no human palaeographic check; 3/7, 0/9, 5/8 easy to confuse - blocker: workable.
+- Riksarkivet Chifferklaver I:22 and I:19 A: the contributor's finding is not documented in the repository (how they were seen, the test) - blocker: workable.
+- One AI reader, no human palaeographic check; 425R and the 431R postscript in one pass; 3/7, 0/9, 5/8 easy to confuse - blocker: workable.
+- Print: F. H. Schubert, *Ludwig Camerarius 1573-1651* (Kallmünz 1955, reprint 2013) and Stålhane 1934 - blocker: needs-physical-access; not online; searched 28 Dec 2026, no printed edition of these 1630 letters found.
 - R0003234 images 99-111 (May-Aug 1627), the second system (two-digit letter table and 3-4 digit nomenclator) - blocker: no-key-material; the two-digit table is not keyed, and the 47-code list from the ink glosses of 106-107 failed on 109-111 (0.353, Brice Dudout's report of 2 Dec 2026)
 
 ## Escalation
 
-- [x] siblings: glossed originals found for 426 (425R), 441-443 (438-440), 432 (431R), 460 (457R-458) and the body of 454 (455R-456L); the postscript on 454 has none (images 445-470 surveyed, PR #1769).
-- [x] clear-pages: the glosses of 109, 402-427, 438-440, 444, 498 used (codes.tsv, codes_438-444.tsv).
-- [x] known-keys: camerarius1621 checked (a different code); Riksarkivet Chifferklaver I:19 A and I:22 reported by Brice Dudout (PR #1769) not to hold this system (not checked here).
-- [ ] print: F. H. Schubert, *Ludwig Camerarius* (1955), and Stålhane 1934 not opened.
-- [x] key-rebuild: letter table and code list rebuilt from the glosses and tested (contributor's record).
-- [x] retry: 432 and 460 are existing (originals found); the postscript on 454, the one bare text with no original, decoded 4 of 7 cipher words sure (PR #1769).
+- [x] siblings: glossed originals found for 426 (425R), 441-443 (438-440), 432 (431R), 460 (457R-458) and the body of 454 (455R-456L); the postscript on 454 has none (images 445-470 surveyed, PR #1769). 28 Dec 2026: 425R and the 431R postscript transcribed and read with their glosses; 425R glosses 2723 pondo and 1370^re foedere.
+- [x] clear-pages: the glosses of 109, 402-427, 431, 438-440, 444, 498 used (codes.tsv, codes_438-444.tsv, codes_recheck_1228.tsv).
+- [x] known-keys: camerarius1621 checked (a different code); casimir1629's table is the 1627 letter's (Brice Dudout, 2 Dec); Riksarkivet Chifferklaver I:19 A and I:22 reported by Brice Dudout (PR #1769) not to hold this system (not checked here).
+- [x] print: searched 28 Dec 2026 (web search for printed editions of Camerarius's 1630 letters to Gustav II Adolf and Grubbe; Deutsche Biographie, Wikipedia literature lists, the Ernstberger edition of 1636-48): none found; Schubert 1955 and Stålhane 1934 not online (gap above).
+- [x] key-rebuild: letter table and code list rebuilt from the glosses and tested (contributor's record); 28 Dec 2026: 45 group glosses added from 425R and 431R, and 18 probable or doubtful glosses re-read (codes_recheck_1228.tsv). Not re-tested held-out: the new values are glosses of the time, not inferred values.
+- [x] retry: every hole of 442 re-examined on the images (18 -> 6); 454 postscript regraded (4 -> 5 of 7); Pillau codes searched in the new lists (none found).
 
 ## Transcription doubts
 
-- Postscript on 454: the superscript after 1370 (r or re); the first digit of 71 in the subsidio string (7, 9 or 4 by the contributor;
-  7 at review); the clear words instar, fuerint, reddita.
-- 442 and the glossed letters: 3/7, 1/7, 0/9 and 5/8 easy to confuse (see the integration check).
+- 15?2 (442, line 5) - read: 1572; checked: image, decode, transcription (original 439R has 1572); the third digit has this hand's 7 (as in 17 and 1710 on the same page), 28 Dec 2026.
+- ?2 in 2591½.26.?2.17.88 (442) - read: 72 (a, eas); checked: image, decode, original (72); this hand's 7, 28 Dec 2026.
+- 28 in 2503.24.19.20.26.72.28.99 (442, meam) - read: 28 written over another digit; checked: image, decode, original (20.16.72.18, glossed nram); unresolved, hole.
+- 828.71 (425R) - read: 71 (written like 31); checked: image, decode, gloss Bassius gives b; one pass.
+- first digit of 71 in subsidio (454 postscript) - read: 7 or 4; checked: image (full resolution, 28 Dec 2026), decode (41 = q gives no word, 91 not in key); unresolved, hole.
+- superscript after 1370 (454 postscript) - read: re (ending, foedere); checked: image, decode; review of 10 Dec 2026, and the same notation 1370^re glossed foedere on 425R (28 Dec 2026).
+- clear words instar, fuerint, reddita (454 postscript) - read: as written; checked: image, decode; "recte [fu]int" is cramped (review 10 Dec 2026); clear words, not counted.
+- 3/7, 1/7, 0/9, 5/8 (442 and the glossed letters) - read: as in the transcriptions; checked: image, decode, transcription (the glossed original 438-440 for 442: 352 of 361 elements identical, alignment_439-442.txt); the differing digits are listed above and in codes_recheck_1228.tsv.
 
 ## 14 Nov 2026: full-texts pass, the glossed letters listed
 

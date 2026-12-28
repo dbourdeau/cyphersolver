@@ -1,6 +1,9 @@
 """Decode the glossed letters 438R-440L and 444R mechanically (14 Nov 2026). Standard library only.
 
-    python decode_glossed.py        writes decryption_438-440.txt and decryption_444R.txt
+    python decode_glossed.py        writes decryption_438-440.txt, decryption_444R.txt and (28 Dec 2026) decryption_425R.txt, decryption_431Rps.txt
+
+28 Dec 2026: codes_recheck_1228.tsv (glosses of 425R and 431R, and a re-reading of the probable glosses of 438R-444R) is read
+after codes_438-444.tsv; its "recheck" rows replace the earlier reading for their image.
 
 Each cipher element (# followed by numbers or signs, joined by dots) of transcription_438R/439L/439R/440L/444R.txt is replaced:
 a number 10-99 by its letter in key.tsv (nulls dropped), a code group or sign by the gloss of the time recorded for it on the same image in
@@ -20,6 +23,12 @@ G = {}   # (code, image) -> (gloss, status)
 for l in (H / 'codes_438-444.tsv').read_text(encoding='utf8').splitlines():
     if l.startswith('#') or l.startswith('code\t') or not l.strip(): continue
     c, g, im, st = (l.split('\t') + ['', '', ''])[:4]
+    G.setdefault((c, im), (g, st)); G.setdefault((c, None), (g, st))
+for l in (H / 'codes_recheck_1228.tsv').read_text(encoding='utf8').splitlines():   # added 28 Dec 2026 (glosses of 425R and 431R)
+    if l.startswith('#') or l.startswith('code\t') or not l.strip(): continue
+    c, g, im, st, note = (l.split('\t') + ['', '', '', ''])[:5]
+    if note.startswith('recheck') and st != 'unglossed': G[(c, im)] = (g, st)   # a later reading of the same gloss replaces codes_438-444.tsv for that image
+    if st == 'unglossed': continue
     G.setdefault((c, im), (g, st)); G.setdefault((c, None), (g, st))
 G2 = {}
 for l in (H / 'codes.tsv').read_text(encoding='utf8').splitlines():
@@ -63,6 +72,9 @@ def run(files, dst, title):
     (H / dst).write_text('\n'.join(out) + '\n', encoding='utf8', newline='')
 
 
-run(['transcription_438R.txt', 'transcription_439L.txt', 'transcription_439R.txt', 'transcription_440L.txt'], 'decryption_438-440.txt',
-    'Images 438R, 439L, 439R, 440L: letter and postscript to Gustav II Adolf, The Hague, 20/30 Sept 1630 (glossed original)')
-run(['transcription_444R.txt'], 'decryption_444R.txt', 'Image 444R: to the Swedish secretary L. Grubbe, 20/30 Sept 1630 (glossed)')
+if __name__ == '__main__':
+  run(['transcription_438R.txt', 'transcription_439L.txt', 'transcription_439R.txt', 'transcription_440L.txt'], 'decryption_438-440.txt',
+      'Images 438R, 439L, 439R, 440L: letter and postscript to Gustav II Adolf, The Hague, 20/30 Sept 1630 (glossed original)')
+  run(['transcription_444R.txt'], 'decryption_444R.txt', 'Image 444R: to the Swedish secretary L. Grubbe, 20/30 Sept 1630 (glossed)')
+  run(['transcription_425R.txt'], 'decryption_425R.txt', 'Image 425R: to the "vir amice", 6/16 Sept 1630 (glossed original of 426)')
+  run(['transcription_431Rps.txt'], 'decryption_431Rps.txt', 'Image 431R, postscript: to L. Grubbe, 13/23 Sept 1630 (glossed; not on the duplicate 432)')

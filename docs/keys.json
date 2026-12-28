@@ -5981,6 +5981,14 @@
    "note": "Three consecutive numbers per letter (14-16 a, 17-19 g ...), 86 and up nulls; learnt on the glosses of scan 470, measured once on scans 476-477: 0.873 of characters against 0.170."
   },
   {
+   "id": "k-camerarius1630",
+   "label": "Camerarius - Gustav II Adolf Latin nomenclator, 1630: letters 10-99, three consecutive numbers a letter, and a two-part code of 3-4 digit groups (key.tsv, codes*.tsv)",
+   "kind": "rebuilt here",
+   "by": "cyphersolver (Brice Dudout, with AI agents)",
+   "year": 1630,
+   "note": "Letter table learnt on the contemporary glosses of images 409, 414, 423 and 427, frozen, measured once on image 498: 0.904 against 0.277 for the best of 200 shuffled tables; code list from the glosses of eleven images, tested once on 442 (59 of 59). Groups added on 28 Dec 2026 are period glosses read off the leaves, not covered by that test."
+  },
+  {
    "id": "k-salvius1627",
    "label": "Salvius - Camerarius Latin letter cipher, 1627: groups 14-85 in a grid of six rows by four columns, three consecutive groups a letter, dummies outside 14-85 (key.tsv)",
    "kind": "rebuilt here",
@@ -14485,6 +14493,12 @@
    "note": "learnt on the contemporary glosses of scan 470, frozen, measured once on scans 476-477"
   },
   {
+   "key": "k-camerarius1630",
+   "target": "camerarius1630",
+   "how": "rebuilt from",
+   "note": "letter table and code list rebuilt from the contemporary glosses of the volume; read the bare postscript on 454 and Salvius's letter from Pillau, 1628"
+  },
+  {
    "key": "k-salvius1627",
    "target": "salvius1627",
    "how": "rebuilt from",
@@ -18406,6 +18420,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-salvius1627"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-camerarius1630"
   },
   {
    "source": "s-cyphersolver",

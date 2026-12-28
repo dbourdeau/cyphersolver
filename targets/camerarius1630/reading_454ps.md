@@ -8,7 +8,7 @@ therefore existing and are not claimed here.
 **Cipher groups (7 cipher words in 63 words).**
 | groups | value | status | ground |
 |---|---|---|---|
-| 1370^re | foedere | {probable} | 1370 = foedus (glosses 402L, 414, 418R); superscript read « re » (ending), slightly unclear |
+| 1370^re | foedere | sure (28 Dec 2026) | 1370 = foedus (glosses 402L, 414, 418R); superscript read « re » (ending); the same notation 1370^re is glossed « foedere » on 425R (6/16 Sept 1630, codes_recheck_1228.tsv) |
 | aa | cum | sure | sign, glosses 402L, 414 |
 | 1572 | Ordinibus Gen. | sure | glosses 418R, 439R (« cum Statibus Generalibus ») |
 | 10 17 62 71 15 52 47 53 64 88 | subsidio | {probable} | 10, 88 nulls; s u _ s i d i o from key.tsv; 71 = b (key.tsv: 69-71 b, held-out only), not glossed; the first digit of 71 is not clean (7, 9 or 4); cf. 1551 = subsidia (438R) |
@@ -27,3 +27,13 @@ subsidy, and lastly about the troops of Count Wilhelm. »
 
 
 Hostile second reading (fresh agent, 10 Dec 2026): accepted with corrections (Erico, addressee Grubbe, Wilhelmi attested on 439R, superscript re), grade B.
+
+**Update 28 Dec 2026 (escalation pass by this project).** On 425R (the glossed original of 426, 6/16 Sept 1630) the group 1370 with the
+same raised ending « re » is glossed « foedere » ("de 1370^re aa 2110": de foedere cum Rege Sueciae). The code list therefore gives
+foedere for 1370^re, and the word is read. Count by cipher words: **5 read of 7** (aa, 1572, 1659, Wilhelmi, foedere); holes 2
+(subsidio, copiis). Under the short-text floor (README Conventions, 19 Nov 2026: fewer than 40 cipher words, at most 2 holes) the
+postscript counts as read, with the floor used. Also on 425R: the gloss « Bassius » over 828.71... (written like 31) gives 71 = b
+outside the held-out letter; the doubt on the first digit of 71 in this postscript (another hand) remains, so subsidio stays a hole.
+The image of 454 was opened again at full resolution: the digit before 1 in 10.17.62.?1 has a crossed form between this hand's 4 and
+7, not settled.
+
