@@ -1,6 +1,6 @@
 # Reading: Vogelsangh to De Witt, 13 September 1659 and 29 March 1660
 
-Clear text as in the print of 1723. Words from the numbers in bold; a letter in [ ] is not what the number gives (or has no number) and the word is counted as a hole. The line in double brackets is the same for the checker.
+Clear text as in the print of 1725. Words from the numbers in bold; a letter in [ ] is not what the number gives (or has no number) and the word is counted as a hole. The line in double brackets is the same for the checker.
 
 ## sept1659: 13 September 1659 (vol. VI pp. 175-176)
 

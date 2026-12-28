@@ -4,8 +4,9 @@
 
 ## Earlier work
 
-- **De Witt's side, 1659-1660.** Both letters carry a short decipherment, on the blank page or at the foot (we have not identified the hand) ([contemporary.txt](contemporary.txt)). Vogelsangh had written beside the numbers that De Witt should decipher them himself ("te ontcijfferen bij U Wel Ed. selffs"). So the passages were deciphered at the time; the print of 1723 left the numbers bare.
+- **De Witt's side, 1659-1660.** Both letters carry a short decipherment, on the blank page or at the foot (we have not identified the hand) ([contemporary.txt](contemporary.txt)). Vogelsangh had written beside the numbers that De Witt should decipher them himself ("te ontcijfferen bij U Wel Ed. selffs"). So the passages were deciphered at the time; the print of 1725 left the numbers bare.
 - **This project (D. Bourdeau), 23 December 2026.** The hunt of that day (`research/hunt_2026-12-23/print_runs2/held.json`) recovered the key from the print alone: the 24-letter alphabet, the settings A, M and T, the setting letter S behind the printed G, and a draft of all the passages. The key is that result. Our copy was made with the draft known, so this is not a blind reading.
+- **Pull request #4649 (opened earlier on the same catalogue entry 13092, 28 December 2026, 16:43 UTC; ours 17:19 UTC).** Its description announces 119 cipher numbers; our transcription has 117 (80 for 1659, 37 for 1660). It uses the same sliding 24-letter rule, and its state is `read` with 17 of 23 words exact and 6 marked; ours is 17 of 24 words, decoded, not read. What we add: the originals, the contemporary decipherments, and a test on three more letters (374 of 389 letters). The key goes back to the hunt of D. Bourdeau (credited above).
 - **What we add.** The originals, the decipherments of the time, the cause of the odd letters, a test of the key on other letters, and one short rule for all settings.
 
 ## What the letters say
@@ -41,10 +42,11 @@ The three passages are too short to test a key by themselves: 117 numbers under 
 - **Result:** 374 of 389 letters agree (96.1%), in 79 words and eight settings (A B H K M N O S). The best of 200 shuffled alphabets gives 34.5%, the mean 16.4%. The bar was 85% and 30 points above the best control.
 - Four words were left out before the run because a number or the first letter of the gloss was in doubt.
 - **Limits.** One model copied these numbers, and it knew the rule and saw the words above them. No second copy was made of them. The setting T is not in the test.
-- The 1723 print gives two of the three notes in clear (vol. VI pp. 201 and following), without their names: "den Heer T....", "den Heer M....". The numbers give Terlon, De Thou and Meadows (written Meadouw).
+- The 1725 print gives two of the three notes in clear (vol. VI pp. 201 and following), without their names: "den Heer T....", "den Heer M....". The numbers give Terlon, De Thou and Meadows (written Meadouw).
 
 ## Checks of the copy
 
+- Erratum: test/PROTOCOL.md, written before the check, says 1723; the volume is of 1725. The file is hashed and left as it was.
 - All 117 numbers were copied from the print and from the originals; the two agree throughout.
 - A second model copied both without the key, the reading or our copy: no difference in any of the 117 numbers. It read the first setting letter in the original as S, perhaps G.
 
