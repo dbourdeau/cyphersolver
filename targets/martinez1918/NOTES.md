@@ -40,6 +40,7 @@ Bernardo Montalvo searched for the starting letters of the rows on each telegram
 - All 676 keys for the two rows in use were tried on each telegram alone. O, K is the best for each of the three: t1 -2.792, t2 -2.479, t3 -2.261.
 - Score of the three with the key: -2.504. Second best key: O, E, -5.311. Best of 2000 shuffled keys: -6.923. Details in [verification/MEASURE.txt](verification/MEASURE.txt).
 - **The same message in another key.** On 6 June Martínez sent a copy of t2 to General González, in the key of martinez1918c (its t1). The two sheets do not put the same words in cipher, so each can be compared with the other: see [PARALLEL.tsv](../martinez1918c/verification/PARALLEL.tsv).
+- **The same rows elsewhere.** The open pull request #4654 gives the rows O, K to a telegram of Martínez of 29 December 1917 to General Pablo González (XI/481.5/76, part 6, PDF p. 13). We saw it on 28 Dec 2026, after our key was found, and did not use it or check it.
 - **A clear telegram of the next day.** PDF p. 149 (folio 134) is a message of Martínez of 6 June, no. 1658, typed all in clear, to Lt. Col. Pablo C. García at Santa Rosalía. It orders "los veinticinco hombres que dejó el Coronel Rodriguez, en la Boquilla" to join him, because the General "que le indiqué" could not arrive in time. The key gives *veinticinco* in t2 and *la boquilla* in t1 and t3.
 - **The press.** *El Pueblo* (Mexico City), 13 June 1918, p. 4, in a letter from Camargo of 8 June, says that Villa held Valle de Zaragoza and that the forces of General Alfredo Rueda Quijano attacked the place for more than six hours. The issue of 18 June, p. 4, also from Camargo, says that the forces of General Ernesto García, which had left Parral to join Rueda Quijano, came near to catching Villa there. The key gives Rueda Quijano and Zaragoza in t1 and t2, and García in t2. The paper does not print the telegrams. It was read after the decipherment (Hemeroteca Nacional Digital de México, pages 558a33037d1ed64f168e8abe and 558a33037d1ed64f168e9004).
 - To repeat it: `python verification/key_test.py quijote.txt` (Python with numpy, a few seconds).
@@ -47,18 +48,33 @@ Bernardo Montalvo searched for the starting letters of the rows on each telegram
 ## Transcription doubts
 - t1: 13 (fourth run, group 10) - read: 13, the first figure under an ink blot; checked: image, second reading, decode; it gives the a of *boquilla*
 - t1: 05 (third run, group 3) - read: 05, the nought under ink; checked: image, second reading, decode; it gives the s of *resendis*
+- t1: 01 (fifth run, group 5) - read: 01, the nought typed over another figure; checked: image on 28 Dec 2026, decode; it gives the o of *llevo*
+- t1: 13 (eighth run, group 5) - read: 13, the first figure typed over; checked: image on 28 Dec 2026, decode; it gives the a of *fracaso*
 - t1: 05 (eighth run, group 8) - read: 05, the 5 typed over; checked: image, second reading, decode; it gives the s of *fracaso*
 - t1: 21 (ninth run, group 7) - read: 21, blotted; checked: image, second reading, decode; it gives the i of *resendis*
 - t1: *Coronel Castañeda* and *Teniente Coronel Resendis* - read: as on the sheet; checked: image, second reading, decode; the last group of *castañeda* is 52, clear, which gives z where a (13 or 43) is wanted
 - t2: 19 (first run, group 1) - read: 19, the second figure typed over, could be 18; checked: image, second reading, decode; it gives the g of *gral*
 - t2: 45 (first run, group 12) - read: 45, the 5 typed over; checked: image, second reading, decode; it gives the c of *francisco*
+- t2: 30 (fourth run, group 4) - read: 30, the first figure typed over; checked: image on 28 Dec 2026, decode; it gives the n of *veinticinco*
 - t2: 26 (sixth run, group 23) - read: 26, the 6 typed over; checked: image, second reading, decode; it gives the n of *no*
+- t2: 13 (seventh run, group 53) - read: 13, the second figure typed over; checked: image on 28 Dec 2026, decode; it gives the a of *garcia*
 - t2: 21 (seventh run, group 85) - read: 21, the first figure typed over; checked: image, second reading, decode; it gives the i of *caballeria*
 - t2: 16 (ninth run, group 1) - read: 16, the first figure blotted; checked: image, second reading, decode; it gives the d of *dia*
 - t2: 20 (tenth run, group 15) - read: 20, a 2 and a 3 typed one over the other, could be 30; the Zenodo record has 30 and the second reading gave 20, which is followed; checked: image, second reading, decode; it gives the h of *dicho*
 - t2: 15 (eighteenth run, group 8) - read: 15, the 5 typed over another figure; checked: image, second reading, decode; it gives the c of *garcia*
 - t2: *doce* (before the fourth run) - read: "doce dejará Ud."; checked: image, second reading, decode; the sense wants *donde*, and the same message in martinez1918c t1 has "En este lugar dejará Ud."
-- t3: 15 (first run, group 25) - read: 15, a pencil stroke over the first figure, could be 45; checked: image, second reading, decode; it gives the c of *con*
+- t3: 01 (first run, group 8) - read: 01, the nought typed over another figure; checked: image on 28 Dec 2026, decode; it gives the o of *camargo*
+- t3: 15 (first run, group 25) - read: 15, a pencil stroke over the first figure, could be 45; checked: image, second reading, decode; both give the c of *con*
+
+**Sure words that rest on a doubtful number.** Fifteen of the 123 sure words hold a number listed above that is typed over, blotted or under ink. The two copies agree on them, except for the 20 of *dicho*, but the readers could guess the word, so we cannot rule out that the word helped to choose the figure. Without these words the count is 108 of 129 (83.7 %):
+
+| | Sure | Without the doubtful numbers | Words left out |
+|---|---|---|---|
+| t1 | 21 of 23 | 16 of 23 | *resendis* (twice), *boquilla*, *llevo*, *fracaso* |
+| t2 | 86 of 89 | 77 of 89 | *gral*, *francisco*, *veinticinco*, *no*, *garcia* (twice), *caballeria*, *dia*, *dicho* |
+| t3 | 16 of 17 | 15 of 17 | *camargo* |
+
+They are weak evidence for the key by themselves. Other sheets give most of the words again: *boquilla* and *resendis* are in t3 with clear numbers, and eight of the nine words of t2 (all but *no*) are in martinez1918c t1, in clear or in its own key, with no doubtful number. *Con* in t3 is not counted here, because 15 and 45 are both c.
 
 ## Limits
 - An AI model read the groups from the scans for the Zenodo record. On 27 Dec 2026 a model of the same family copied the 659 groups again from the scans without opening that transcription. It differed in one: t2, tenth run, group 15, where two figures are typed one over the other (20 for 30); 20 was followed, and it completes *dicho*. That second reader had already seen the Spanish text of the telegrams, so it was not fully blind, and two models of one family can share an error. No person has checked the transcriptions or the readings.
@@ -79,7 +95,7 @@ Bernardo Montalvo searched for the starting letters of the rows on each telegram
 - [n/a] retry - the figures of the open places are clear on the sheets
 
 ## Prior work
-Searched on 27 Dec 2026 in this repository: the shelfmark XI/481.5/77 and the names in targets/, research/ and catalogue.json; nothing found (martinez1923 is another matter of the same general, five years later, in another cipher). Not checked: DECODE and Cryptiana live, HCPortal, www.ww1ciphers.com. Print: the names Rueda Quijano and Elpidio Rodríguez, Valle de Zaragoza and the date were searched by program in texts downloaded on 25 and 26 Dec 2026: Barragán, Historia del Ejército y de la Revolución Constitucionalista (vols. I to III), Valadés on Murguía (1935, in the INEHRM reprint of 2007), Loyo's thesis on Amaro, FRUS and the OCR of some pages of El Pueblo. Only the two newspaper letters named under Test in NOTES.md were found, and they do not print the telegrams. Fabela's Documentos históricos and Narváez's book of 2019 were not searched for these. This does not show that they are unpublished. No claim of a first reading.
+Searched on 27 Dec 2026 in this repository: the shelfmark XI/481.5/77 and the names in targets/, research/ and catalogue.json; nothing found (martinez1923 is another matter of the same general, five years later, in another cipher). Searched again on 28 Dec 2026 on main: murguia1917 t17 to t19 are now there, from the same file but from other pages; none of the telegrams of this folder was found. Not checked: DECODE and Cryptiana live, HCPortal, www.ww1ciphers.com. Print: the names Rueda Quijano and Elpidio Rodríguez, Valle de Zaragoza and the date were searched by program in texts downloaded on 25 and 26 Dec 2026: Barragán, Historia del Ejército y de la Revolución Constitucionalista (vols. I to III), Valadés on Murguía (1935, in the INEHRM reprint of 2007), Loyo's thesis on Amaro, FRUS and the OCR of some pages of El Pueblo. Only the two newspaper letters named under Test in NOTES.md were found, and they do not print the telegrams. Fabela's Documentos históricos and Narváez's book of 2019 were not searched for these. This does not show that they are unpublished. No claim of a first reading.
 
 ## Credit
 Bernardo Montalvo (0xmontalvo), issue #3298: found the telegrams, transcription, key and readings, made with Claude (Anthropic). Zenodo, https://doi.org/10.5281/zenodo.25595075, CC BY 4.0.

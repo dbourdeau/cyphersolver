@@ -134,7 +134,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "unknown",
-   "where": "Searched on 27 Dec 2026 in this repository: the shelfmark XI/481.5/77 and the names in targets/, research/ and catalogue.json; nothing found (martinez1923 is another matter of the same general, five years later, in another cipher). Not checked: DECODE and Cryptiana live, HCPortal, www.ww1ciphers.com. Print: the names Rueda Quijano and Elpidio Rodríguez, Valle de Zaragoza and the date were searched by program in texts downloaded on 25 and 26 Dec 2026: Barragán, Historia del Ejército y de la Revolución Constitucionalista (vols. I to III), Valadés on Murguía (1935, in the INEHRM reprint of 2007), Loyo's thesis on Amaro, FRUS and the OCR of some pages of El Pueblo. Only the two newspaper letters named under Test in NOTES.md were found, and they do not print the telegrams. Fabela's Documentos históricos and Narváez's book of 2019 were not searched for these. This does not show that they are unpublished.",
+   "where": "Searched on 27 Dec 2026 in this repository: the shelfmark XI/481.5/77 and the names in targets/, research/ and catalogue.json; nothing found (martinez1923 is another matter of the same general, five years later, in another cipher). Searched again on 28 Dec 2026 on main: murguia1917 t17 to t19 are now there, from the same file but from other pages; none of the telegrams of this folder was found. Not checked: DECODE and Cryptiana live, HCPortal, www.ww1ciphers.com. Print: the names Rueda Quijano and Elpidio Rodríguez, Valle de Zaragoza and the date were searched by program in texts downloaded on 25 and 26 Dec 2026: Barragán, Historia del Ejército y de la Revolución Constitucionalista (vols. I to III), Valadés on Murguía (1935, in the INEHRM reprint of 2007), Loyo's thesis on Amaro, FRUS and the OCR of some pages of El Pueblo. Only the two newspaper letters named under Test in NOTES.md were found, and they do not print the telegrams. Fabela's Documentos históricos and Narváez's book of 2019 were not searched for these. This does not show that they are unpublished.",
    "found": "not found",
    "used": false
   },
@@ -150,7 +150,7 @@
    "Claude Fable 5.2 and Claude Opus 5.6, run by Bernardo Montalvo"
   ],
   "first_date": "2026-12-23",
-  "last_date": "2026-12-27"
+  "last_date": "2026-12-28"
  },
  "solution": [
   {
@@ -231,7 +231,8 @@
     "holes": 2,
     "floor_used": true,
     "cipher_markup": "⟦⟧",
-    "summary": "Martínez orders a column of the forces at Santa Rosalía and La Boquilla to march at once against the enemy at Zaragoza and to act together with General Rueda Quijano."
+    "summary": "Martínez orders a column of the forces at Santa Rosalía and La Boquilla to march at once against the enemy at Zaragoza and to act together with General Rueda Quijano.",
+    "note": "21 of 23 cipher words with every letter from the key; Castañeda and trescientos have one wrong letter each and are holes. 5 of the 21 hold a number that is typed over, blotted or under ink, and the word may have helped to choose the figure; 16 of 23 without them."
    },
    {
     "doc": "t2",
@@ -247,7 +248,8 @@
     "holes": 3,
     "floor_used": false,
     "cipher_markup": "⟦⟧",
-    "summary": "Martínez gives Colonel Rodríguez the plan of the attack on Zaragoza for the early morning of 8 June 1918: García first at four, his own column half an hour later, and Rueda Quijano across the river."
+    "summary": "Martínez gives Colonel Rodríguez the plan of the attack on Zaragoza for the early morning of 8 June 1918: García first at four, his own column half an hour later, and Rueda Quijano across the river.",
+    "note": "86 of 89 cipher words with every letter from the key; González, enemigo and cuatro have one wrong letter each and are holes. 9 of the 86 hold a number that is typed over, and the word may have helped to choose the figure; 77 of 89 without them. Eight of the nine words are also in martinez1918c t1, with no doubtful number."
    },
    {
     "doc": "t3",
@@ -263,7 +265,8 @@
     "holes": 1,
     "floor_used": true,
     "cipher_markup": "⟦⟧",
-    "summary": "Martínez has Lieutenant Colonel Resendis gather at Camargo so that more mounted men can be taken from there, and tells Rodríguez to wait at La Boquilla."
+    "summary": "Martínez has Lieutenant Colonel Resendis gather at Camargo so that more mounted men can be taken from there, and tells Rodríguez to wait at La Boquilla.",
+    "note": "16 of 17 cipher words with every letter from the key; Tte. has one wrong letter and is a hole. 1 of the 16 (Camargo) holds a number that is typed over, and the word may have helped to choose the figure; 15 of 17 without it."
    }
   ],
   "key_file": "key.tsv",

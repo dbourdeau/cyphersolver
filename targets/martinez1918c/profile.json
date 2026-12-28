@@ -99,7 +99,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "unknown",
-   "where": "Searched on 27 Dec 2026 in this repository: the shelfmark XI/481.5/77 and the names in targets/, research/ and catalogue.json; nothing found (martinez1923 is another matter of the same general, five years later, in another cipher). Not checked: DECODE and Cryptiana live, HCPortal, www.ww1ciphers.com. Print: the names Rueda Quijano and Elpidio Rodríguez, Valle de Zaragoza and the date were searched by program in texts downloaded on 25 and 26 Dec 2026: Barragán, Historia del Ejército y de la Revolución Constitucionalista (vols. I to III), Valadés on Murguía (1935, in the INEHRM reprint of 2007), Loyo's thesis on Amaro, FRUS and the OCR of some pages of El Pueblo. Only the two newspaper letters named under Test in NOTES.md were found, and they do not print the telegrams. Fabela's Documentos históricos and Narváez's book of 2019 were not searched for these. This does not show that they are unpublished.",
+   "where": "Searched on 27 Dec 2026 in this repository: the shelfmark XI/481.5/77 and the names in targets/, research/ and catalogue.json; nothing found (martinez1923 is another matter of the same general, five years later, in another cipher). Searched again on 28 Dec 2026 on main: murguia1917 t17 to t19 are now there, from the same file but from other pages; none of the telegrams of this folder was found. Not checked: DECODE and Cryptiana live, HCPortal, www.ww1ciphers.com. Print: the names Rueda Quijano and Elpidio Rodríguez, Valle de Zaragoza and the date were searched by program in texts downloaded on 25 and 26 Dec 2026: Barragán, Historia del Ejército y de la Revolución Constitucionalista (vols. I to III), Valadés on Murguía (1935, in the INEHRM reprint of 2007), Loyo's thesis on Amaro, FRUS and the OCR of some pages of El Pueblo. Only the two newspaper letters named under Test in NOTES.md were found, and they do not print the telegrams. Fabela's Documentos históricos and Narváez's book of 2019 were not searched for these. This does not show that they are unpublished.",
    "found": "not found",
    "used": false
   },
@@ -115,7 +115,7 @@
    "Claude Fable 5.2 and Claude Opus 5.6, run by Bernardo Montalvo"
   ],
   "first_date": "2026-12-23",
-  "last_date": "2026-12-27"
+  "last_date": "2026-12-28"
  },
  "solution": [
   {
@@ -196,7 +196,8 @@
     "holes": 4,
     "floor_used": false,
     "cipher_markup": "⟦⟧",
-    "summary": "Martínez has General Muñoz hand to General Francisco González, who arrives at Jiménez by train, a copy of the plan of attack on Zaragoza that he had sent the day before to Colonel Rodríguez."
+    "summary": "Martínez has General Muñoz hand to General Francisco González, who arrives at Jiménez by train, a copy of the plan of attack on Zaragoza that he had sent the day before to Colonel Rodríguez.",
+    "note": "92 of 96 cipher words with every letter from the key; columna, Camargo, hombres and ataque have one wrong or missing letter each, once, and are holes. 7 of the 92 hold a number that is typed over, and the word may have helped to choose the figure; 85 of 96 without them. All seven words are also in martinez1918 t2, with no doubtful number."
    },
    {
     "doc": "t2",
@@ -212,7 +213,8 @@
     "holes": 1,
     "floor_used": false,
     "cipher_markup": "⟦⟧",
-    "summary": "Martínez passes on an order of the General in Chief of the Zone: González is to make ready as many men as he can at Camargo and say how many he has besides the garrison."
+    "summary": "Martínez passes on an order of the General in Chief of the Zone: González is to make ready as many men as he can at Camargo and say how many he has besides the garrison.",
+    "note": "21 of 22 cipher words with every letter from the key; fuerza lacks a letter and is a hole. No sure word rests on a doubtful number."
    }
   ],
   "key_file": "key.tsv",
