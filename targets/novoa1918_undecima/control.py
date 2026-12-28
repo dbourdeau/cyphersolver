@@ -12,9 +12,6 @@ def find_repo_root():
     for p in [HERE] + list(HERE.parents):
         if (p / "lang" / "lm.py").exists():
             return p
-    vm = pathlib.Path(r"C:\Users\agp1p\.gemini\antigravity\brain\71da382a-6e97-411a-9c21-a5a36d18b095\scratch\val_mirror")
-    if (vm / "lang" / "lm.py").exists():
-        return vm
     return None
 
 

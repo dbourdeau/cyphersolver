@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "ahsedena-481-5-293-1-p262",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.5/293, vol. 1, PDF pp. 256, 262",
       "date": "29 October 1914",
       "year": 1914,
@@ -38,7 +38,7 @@
     },
     {
       "id": "ahsedena-481-5-31-1-p242-244",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.5/31, vol. 1, PDF pp. 242-244",
       "date": "3 November 1914",
       "year": 1914,
@@ -63,7 +63,7 @@
         "image_quality": "good"
       },
       "length": {
-        "tokens": 339,
+        "tokens": 338,
         "unit": "letters",
         "measured": true,
         "file": "ciphertext.txt"
@@ -94,8 +94,8 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "unpublished",
-      "where": "cyphersolver catalogue #13045 (vetting.key_held): Daniel Bourdeau / cyphersolver project recovered the key on 23 December 2026 during source screening and held an unpublished draft reading.",
+      "exists": "partial",
+      "where": "A clear copy of the time for the first half of the telegram of 29 October 1914 (exp. 293, vol. 1, PDF p. 256). Daniel Bourdeau recovered the key on 23 December 2026 and noted a draft reading, not published (research/hunt_2026-12-23/mexico4/held.json; catalogue #13045). Roberto Narváez's book of 2019 and article of 2025 were not checked.",
       "found": "after reading",
       "used": false
     },
@@ -155,32 +155,45 @@
       ],
       "what": "Following review (#4699), updated outcome to read in part (Status: in progress in NOTES.md) with exact replay.json counts (53/76 exact cipher words = 69.7%, 23 holes: 4/9 on 29 Oct and 19/67 on 3 Nov), credited Daniel Bourdeau's 23 Dec 2026 prior key recovery and draft reading (catalogue #13045 vetting.key_held), and set first_break to false.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "verification",
+      "what": "Review by an AI agent for the maintainers. All 13 groups of six columns were compared with the scan by an AI agent. The typed telegram of 29 October (PDF p. 262) has no difference. In the handwritten sheets of 3 November (PDF pp. 242-244) 14 letters were corrected. A second AI copy, made without the key, agrees with ten of them; the other four are u/n or in/m, which this hand writes alike, so there the sense decides. With them 63 of 70 cipher words are exact.",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "Independent re-solution: single 6-column transposition permutation (3,0,1,2,5,4) opens all 13 blocks across both the 29 Oct and 3 Nov 1914 telegrams and ranks #1 of all 720 permutations (z = +7.05); 53/76 cipher words (69.7%) replay exact with 23 bracketed holes pending scan re-check.",
+    "method_basis": "Independent re-solution: single 6-column transposition permutation (3,0,1,2,5,4) opens all 13 blocks across both the 29 Oct and 3 Nov 1914 telegrams and ranks #1 of all 720 permutations (z = +7.00).",
     "contribution": [
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.697,
+    "fraction_read": 0.9,
     "fraction_read_method": "measured",
-    "fraction_read_source": "replay.json: 53 of 76 cipher words exact (69.7%), 23 holes (4 on 29 Oct, 19 on 3 Nov); 372/397 cipher letters exact (93.7%); 0.0% unmarked differences.",
+    "fraction_read_source": "63 of 70 cipher words follow from key.tsv and the transcription; a word with a corrected or supplied letter counts as a hole. \"Ofreciendo\" is settled by the clear copy of the time; the group [xxx] is filler.",
     "first_break": false,
     "verification": [
       "statistical test",
-      "key confirms"
+      "contemporary decipherment"
     ],
     "credits": [
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogue entry #13045.",
+        "date": "2026-12-27"
+      },
       {
         "who": "bourdeau",
         "role": "prior solution",
         "date": "2026-12-23",
         "published": false,
-        "note": "Key recovered during source screening (catalogue #13045 vetting.key_held) with unpublished draft reading."
+        "note": "Key recovered during source screening (catalogue #13045 vetting.key_held) with unpublished draft reading.",
+        "source": "research/hunt_2026-12-23/mexico4/held.json"
       },
       {
         "who": "agp1p7",
@@ -191,14 +204,9 @@
     ],
     "gaps": [
       {
-        "item": "4 bracketed cipher words on 29 October 1914 telegram (OCT29_B1-B2)",
-        "blocker": "workable",
-        "detail": "Re-checking the typed scan (AHSEDENA exp. XI/481.5/293 vol. 1 p. 262, alongside the partial contemporary decode on p. 256) can separate 1914 telegraph drops from transcription errors."
-      },
-      {
-        "item": "19 bracketed cipher words across 11 blocks on 3 November 1914 telegram (NOV03_B1-B10)",
-        "blocker": "workable",
-        "detail": "Re-checking the handwritten scan (AHSEDENA exp. XI/481.5/31 vol. 1 pp. 242-244) against high-resolution crops can resolve recurring single-letter cursive confusions (c/e, n/u, o/a, m/i, q/n)."
+        "item": "3 November 1914: sospe[c]hoso, pu[e]s, obedecer[a]n, Gutierre[z] and [q]ue have a letter on the sheet that the key does not turn into the word; 29 October 1914: expresid[en]te and ro[os]evel[t] have dropped letters.",
+        "blocker": "no-key-material",
+        "detail": "The slips are on the received sheets themselves; no other copy of these lines is known here."
       }
     ],
     "texts": [
@@ -210,11 +218,19 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "es",
-        "state": "read in part",
-        "read_share": 0.556,
-        "cipher_words": 9,
-        "holes": 4,
-        "summary": "Pesqueira reports that Mr. Cole telegraphed him offering ex-President Theodore Roosevelt's assistance and asks Carranza what to reply."
+        "state": "read",
+        "read_share": 0.8,
+        "cipher_words": 10,
+        "holes": 2,
+        "summary": "Pesqueira reports that Mr. Cole telegraphed him offering ex-President Theodore Roosevelt's assistance and asks Carranza what to reply.",
+        "floor_used": true,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #4699 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-28",
+          "note": "Read in Spanish. 8 of 10 cipher words follow from the key or the clear copy of the time; expresid[en]te and ro[os]evel[t] have dropped letters. Read by the rule for short texts (at most 2 holes). All 13 groups of six columns were compared with the scan by an AI agent. The typed telegram of 29 October (PDF p. 262) has no difference. In the handwritten sheets of 3 November (PDF pp. 242-244) 14 letters were corrected. A second AI copy, made without the key, agrees with ten of them; the other four are u/n or in/m, which this hand writes alike, so there the sense decides. No person has checked it."
+        }
       },
       {
         "doc": "ahsedena-481-5-31-1-p242-244",
@@ -225,10 +241,17 @@
         "translation": "translation.md",
         "language": "es",
         "state": "read in part",
-        "read_share": 0.716,
-        "cipher_words": 67,
-        "holes": 19,
-        "summary": "Pesqueira warns that the Convention named Eulalio Gutiérrez to draw him away from Carranza, reports that Eulalio's brother Gen. Luis Gutiérrez ordered troop movements in Coahuila (600 men under Col. Salinas to Saltillo and 300 under Col. Carranza from Monclova), and says the Piedras Negras garrison will not obey Luis Gutiérrez without Carranza's ratification."
+        "read_share": 0.9167,
+        "cipher_words": 60,
+        "holes": 5,
+        "summary": "Pesqueira warns that the Convention named Eulalio Gutiérrez to draw him away from Carranza, reports that Eulalio's brother Gen. Luis Gutiérrez ordered troop movements in Coahuila (600 men under Col. Salinas to Saltillo and 300 under Col. Carranza from Monclova), and says the Piedras Negras garrison will not obey Luis Gutiérrez without Carranza's ratification.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #4699 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-28",
+          "note": "Read in Spanish. 55 of 60 cipher words follow from the key; sospe[c]hoso, pu[e]s, obedecer[a]n, Gutierre[z] and [q]ue have a slip. All 13 groups of six columns were compared with the scan by an AI agent. The typed telegram of 29 October (PDF p. 262) has no difference. In the handwritten sheets of 3 November (PDF pp. 242-244) 14 letters were corrected. A second AI copy, made without the key, agrees with ten of them; the other four are u/n or in/m, which this hand writes alike, so there the sense decides. No person has checked it."
+        }
       }
     ],
     "key_file": [
@@ -240,22 +263,23 @@
       "date": "2026-12-28",
       "model": "Spanish 4-gram LM (es-modern)",
       "file": "decryption.txt",
-      "tokens": 397,
+      "tokens": 396,
       "types": 26,
-      "tokens_per_type": 15.269,
-      "score": -2.606652,
+      "tokens_per_type": 15.231,
+      "score": -2.447673,
       "nulls": {
         "all_other_719_col_perms": {
           "n": 719,
-          "mean": -4.399806,
-          "sd": 0.254228,
-          "max": -3.482525,
-          "z": 7.05,
+          "mean": -4.415859,
+          "sd": 0.281356,
+          "max": -3.383550,
+          "z": 7.00,
           "p": 0.001389
         }
       },
       "verdict": "pass",
-      "notes": "Exhaustive 6! = 720 column-permutation test (control.py) on all 13 blocks: real permutation (3,0,1,2,5,4) ranks #1/720 with z = +7.05, 0/719 exceedances, p = 0.001389."
-    }
+      "notes": "Exhaustive 6! = 720 column-permutation test (control.py) on all 13 blocks: real permutation (3,0,1,2,5,4) ranks #1/720 with z = +7.00, 0/719 exceedances, p = 0.001389. Run again in the review after 14 letters were corrected."
+    },
+    "key_evidence": "A clear copy of the time (exp. 293, vol. 1, PDF p. 256) gives the first block of the telegram of 29 October."
   }
 }

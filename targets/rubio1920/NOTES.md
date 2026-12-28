@@ -1,12 +1,15 @@
 # rubio1920 (Catalogue #13013)
 
+Status: read in part. 65 of 72 cipher words come straight from the key (90.3%). Six words have a wrong number on the sheet and one has a number blacked out.
+
 ## Identification
 - **Catalogue ID:** 13013
 - **Archive & shelfmark:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/134, PDF pp. 53–55.
-- **Date:** 18 April 1920, No. 4 (the receiving office stamp at Ciudad Bravos reads `ABR 17 1920`, and the `8` on the form is written in darker ink).
+- **Date:** 17 or 18 April 1920, No. 4 (the receiving office stamp at Ciudad Bravos reads `ABR 17 1920`, and the `8` on the form is written in darker ink).
 - **Correspondents:** Major M. Rubio (Chilapa, Guerrero) → General Fortunato Maycotte (Ciudad Bravos, Guerrero).
 - **Cipher named on sheet:** `"Clave Gral. Maycotte con Mayor Estrada"`.
-- **Status:** in progress (`read in part`: 65/72 cipher words exact = 90.3%, 7 holes; 395/402 legible units exact = 98.3% + 1 blacked-out token, 0.0% unmarked).
+- **Two independent solutions:** Tarruck Wheeler (issue #4683, first to post: solution) and Feng-Yi (Hamilton) Wang (PR #4725: verification, and the folder).
+- **Status:** read in part (65/72 cipher words exact = 90.3%, 7 holes; 395/402 legible units exact = 98.3% + 1 blacked-out token, 0.0% unmarked).
 
 ## Priority & Overlap
 - **Issue #4683** (Tarruck Wheeler, with Claude) was opened on `2026-12-28T16:57:38Z` — 18 minutes before PR #4725 — with an independent ciphertext-only recovery of the same 3×10 homophonic grid (including `34 = ch`) and the same 65/72 exact cipher-word reading.
@@ -32,7 +35,11 @@ Collapsing the 69 two-digit codes via the three row triples reduces the cipherte
 Major Rubio at Chilapa reports directly to General Maycotte on Governor Francisco Figueroa's circular regarding the Sonora rising (compare `perez1920`, catalogue `#13015`, in the same expediente), stating that he asked the local volunteer chief to postpone making the text known to the towns to avoid public unrest while awaiting Maycotte's orders.
 
 ## Remaining gaps
-7 of 72 cipher words carry bracketed emendations (holes), keeping the exact word share at 90.3% (under the 95% `read` bar):
+
+- e[n], [d]e[f]ina, cono[c]er, [p]úblico, h[o]y, [je]fe (third time), co[n]ocimiento (second time) - blocker: no-key-material; wrong, missing or blacked-out numbers on the only copy; the sense gives the words.
+
+## The seven words
+
 1. `e[n]` (Run 2, p. 53 line 5): the token between `71` (`e`) and `65` (`s`) is physically blacked out under pencil hatching and pen strokes (`??`).
 2. `[d]e[f]ina` (Run 3, p. 53 lines 9–10): clear `43` (`n`, slip for `d`) and `88` (`o`, slip for `f`).
 3. `cono[c]er` (Run 4, p. 54 line 5): clear `40` (`l`, slip for `30`/`10`/`70` `c`).
@@ -42,7 +49,13 @@ Major Rubio at Chilapa reports directly to General Maycotte on Governor Francisc
 7. `co[n]ocimiento` (Run 8, p. 55 line 4): clear `24` (`m`, slip for `23`/`43`/`83` `n`).
 
 ## Escalation
-All 7 remaining holes have been visually verified on high-resolution crops of PDF pp. 53–55: one token is physically obscured (`??`), and the other six are legible single-digit telegraph/encipherment slips on the received sheet. Further mechanical reduction of these 7 holes is not possible from this scan alone and would require locating Major Rubio's outgoing draft or original encipherment sheet in AHSEDENA.
+
+- [x] siblings: the other Guerrero telegrams of April 1920 in this volume (Pérez, Noriega) were tried; they have other keys.
+- [x] clear-pages: no clear copy was found by the two contributors; the neighbouring pages were not searched page by page in the review.
+- [x] known-keys: compared by script with the key files of the repository on 28 December 2026; none fits.
+- [x] print: one search by each contributor; no printed text was found.
+- [x] key-rebuild: every number that stands on the sheet has a value.
+- [x] retry: all seven words were looked at again on the scan by the author of PR #4725; the slips are on the sheet.
 
 ## Verification
 - `docs/_replay.py rubio1920 --check`: 65/72 cipher words exact (90.3%, 7 marked holes), 395/402 legible units exact (98.3%, 1 blacked-out open code), 0.0% unmarked.

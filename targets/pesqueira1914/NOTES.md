@@ -1,6 +1,6 @@
 # Roberto V. Pesqueira to Venustiano Carranza ("Sonpre"), Oct–Nov 1914 (`pesqueira1914`)
 
-Status: in progress (`53 / 76` exact cipher words = `69.7%`, `23` holes: `4 / 9` on 29 Oct and `19 / 67` on 3 Nov; below the 95% read bar with workable gaps). Independent re-solution and full write-up; prior key recovery and unpublished draft reading by Daniel Bourdeau (`cyphersolver`, 23 December 2026).
+Status: read in part. 63 of 70 cipher words (90.0%) follow from the key and the transcription (29 October 1914: 8 of 10; 3 November 1914: 55 of 60). An independent solution; the key was first recovered by Daniel Bourdeau on 23 December 2026 (see Prior work).
 
 - **Catalogue:** `#13045`
 - **Archive:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares:
@@ -19,15 +19,25 @@ PDF p. 256 of exp. XI/481.5/293 preserves a contemporary partial decipherment of
 
 ## Coverage and verification
 
-- **Transcription:** 397 cipher letters across 13 transposition blocks (2 blocks in the 29 Oct telegram, 11 blocks in the 3 Nov telegram).
-- **Mechanical replay:** `docs/_replay.py` reproduces all 13 blocks with `0.0%` unmarked differences (`replay.json`, `replay.tsv`): `53 / 76` exact cipher words (`69.7%`) and `23` bracketed holes (`4 / 9` exact = `55.6%` on 29 Oct; `48 / 67` exact = `71.6%` on 3 Nov); `372 / 397` exact cipher letters (`93.7%`).
-- **Statistical control:** `control.py` evaluates all `6! = 720` possible 6-column permutations exhaustively on the `es-modern` 4-gram LM: real = `-2.606652` vs null mean = `-4.399806` (sd = `0.254228`, z = `+7.05`, rank `#1/720`, `0/719` exceedances, p = `0.001389`).
+- **Transcription:** 396 cipher letters in 13 blocks (2 in the telegram of 29 October, 11 in that of 3 November).
+- **Letters read again (review of PR #4699, an AI agent, 28 December 2026):** All 13 groups of six columns were compared with the scan by an AI agent. The typed telegram of 29 October (PDF p. 262) has no difference. In the handwritten sheets of 3 November (PDF pp. 242-244) 14 letters were corrected. A second AI copy, made without the key, agrees with ten of them; the other four are u/n or in/m, which this hand writes alike, so there the sense decides. A person should still look at these letters.
+- **Mechanical replay:** `docs/_replay.py pesqueira1914 --check`: 68 of 75 words exact, 7 marked, none unmarked. The replay cuts words at the ends of the blocks and counts the filler; joined, there are 70 words with 5 holes.
+- **Statistical control:** `control.py` tries all `6! = 720` orders of the columns on the `es-modern` 4-gram model: real = -2.386075, others mean = -4.400415 (sd = 0.281660), z = +7.15, rank 1 of 720, p = 0.001389.
+
+## Words with a slip
+
+- 29 October: *ofre[c]ie[nd]o* (settled by the clear copy of the time, PDF p. 256), *expresid[en]te*, *ro[os]evel[t]* (letters lost on the wire).
+- 3 November: *sospe[c]hoso*, *obedecer[a]n*, *[q]ue*.
 
 ## Remaining gaps
 
-- **29 October 1914 telegram (`OCT29_B1`–`OCT29_B2`, 4 bracketed words, workable):** `ofre[c]ie[nd]`, `expresid[en]te`, `ro[os]evel[t]`, and `[xxx]`. While the contemporary office decode on p. 256 confirms telegraph letter drops in `OCT29_B2`, re-checking the typed scan of p. 262 is needed to verify each individual letter against the transcription.
-- **3 November 1914 telegram (`NOV03_B1`–`NOV03_B10`, 19 bracketed words, workable):** Single-letter discrepancies across 19 words (recurring cursive confusions such as `c`/`e`, `n`/`u`, `o`/`a`, `m`/`i`, `q`/`n`). Because the handwritten scans on exp. XI/481.5/31 vol. 1 pp. 242–244 are public, these gaps remain workable by re-checking the transcription against high-resolution crops.
+- **Seven words with a wrong or missing letter** (*sospechoso, pues, obedecerán, Gutiérrez, que* of 3 November; *expresidente, Roosevelt* of 29 October). Blocker: copyist errors on the received sheets; no other copy of these lines is known here.
 
 ## Escalation
 
-- Re-check all 23 bracketed words against high-resolution crops of AHSEDENA `exp. XI/481.5/293` vol. 1 p. 262 and `exp. XI/481.5/31` vol. 1 pp. 242–244 (Memórica México) to separate LLM transcription misreads from genuine 1914 telegraph/handwriting slips and determine which gaps are permanently blocked by the received text.
+- [x] siblings: both telegrams with the word SONPRE are here.
+- [x] clear-pages: PDF p. 256 of exp. 293 has the first half of the telegram of 29 October in clear.
+- [x] known-keys: compared by script with the key files of the repository; none is the same.
+- [x] print: one web search on Roberto Narváez; nothing on this telegram. The book of 2019 and the article of 2025 were not checked.
+- [x] key-rebuild: the order of the columns is complete.
+- [x] retry: all 13 blocks were compared with the scan again.

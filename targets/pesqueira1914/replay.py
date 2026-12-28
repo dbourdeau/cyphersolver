@@ -15,17 +15,17 @@ PERM = (3, 0, 1, 2, 5, 4)
 READINGS = {
     "OCT29_B1": "senor cole telegrafiome ofre[c]ie[nd]",
     "OCT29_B2": "o ayuda expresid[en]te ro[os]evel[t] [xxx]",
-    "NOV03_B1": "conven[c]ional nombrar e[u]lalio guti",
-    "NOV03_B2": "errez fue restar [e]ste y s[u] gent[e] [e]n causa [a]",
-    "NOV03_B3": "sostener acuerdo conven[c]ion esto [x]",
-    "NOV03_B4": "sospe[c]h[o]so de que gral luis gutierr",
-    "NOV03_B5": "ez herma[n]o de e[u]lalio y j[e]fe armas [xx]",
-    "NOV03_B6": "coro[n]el salinas mover seiscientos",
-    "NOV03_B7A": "hombres a saltillo y a coro[n]el carranza",
+    "NOV03_B1": "convencional nombrar eulalio guti",
+    "NOV03_B2": "errez fue restar este y su gente a causa",
+    "NOV03_B3": "sostener acuerdo convencion esto [x]",
+    "NOV03_B4": "sospe[c]hoso de que gral luis gutierr",
+    "NOV03_B5": "ez hermano de eulalio y jefe armas [xx]",
+    "NOV03_B6": "coronel salinas mover seiscientos",
+    "NOV03_B7A": "hombres a saltillo y a coronel carranza",
     "NOV03_B7B": "coronel carranza ya movia trescientos",
-    "NOV03_B8": "pidiendole sus o[r]denes pu[e]s no obed",
-    "NOV03_B9": "ecer[a]n las de gral l[u]is gutierre[z] [xx]",
-    "NOV03_B10": "sospechosa [m]encionada salvo [q]ue ud",
+    "NOV03_B8": "pidiendole sus ordenes pu[e]s no obed",
+    "NOV03_B9": "ecer[a]n las de gral luis gutierre[z] [xx]",
+    "NOV03_B10": "sospechosa mencionada salvo [q]ue ud",
 }
 
 
