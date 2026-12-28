@@ -40,3 +40,6 @@ Status: read in part (71 of 98 cipher words read across four 1885 codebook teleg
 - [x] key-rebuild: added 28 sentence-confirmed `shift` entries and `DLI.3.409.1` draft entries into `key_1885.tsv`; verified `docs/_replay.py reyes1885 --check` reproduces 100%.
 - [x] retry: retried every open code in `2.283.1`, `2.292.1`, `2.299.1` under the 1885/1886 shift law, demoted unsupported alphabetical guesses (`1446`, `3689`, `6369`, `4945`), and kept `DLI.2.283.1`/`2.292.1`/`2.299.1` honestly graded.
 - [ ] physical: remaining `no-key-material` not present in `diaz1886/KEY_FROZEN.tsv` require additional 1885 Reyes–Díaz correspondence or the 1885 codebook in Mexican archives.
+
+## Addition of 28 Dec 2026
+Two telegrams of Díaz to Reyes of 27 November 1885, `DLI.3.410.1` and `DLI.3.411.1`, decoded with this table, are in [dli3_410_411/](dli3_410_411/README.md) (*decoded, not read*). The counts, the key and the status above are not changed.

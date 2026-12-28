@@ -1,0 +1,273 @@
+{
+ "schema_version": 1,
+ "target": "escudero1923",
+ "title": "Two letters signed Escudero, March and May 1923 (CEHM-Carso DCXXI): a reversed letter alphabet",
+ "documents": [
+  {
+   "id": "DCXXI.8.791.1",
+   "read": "not read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.8.791.1",
+   "date": "18 March [1923]",
+   "year": 1923,
+   "country": "Mexico",
+   "route": "Escudero -> \"Señor D. W. R\"",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "partial": true,
+    "source": "Slips of the time with the clear words, images .0003 to .0005."
+   },
+   "length": {
+    "tokens": 591,
+    "distinct": 25,
+    "unit": "letters",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/8/791/1/DCXXI.8.791.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Copied again without the key by a second agent: 1217 signs over both letters, one disagreement, settled on the image."
+   }
+  },
+  {
+   "id": "DCXXI.9.858.1",
+   "read": "not read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.9.858.1",
+   "date": "22 May [1923]",
+   "year": 1923,
+   "country": "Mexico",
+   "route": "Escudero -> \"Señor P. H. Suarez\" (Félix Díaz)",
+   "places": {
+    "from": "Mexico City",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "partial": true,
+    "source": "Slips of the time with the clear words, images .0004 to .0006; the CEHM record summarises the letter."
+   },
+   "length": {
+    "tokens": 626,
+    "distinct": 24,
+    "unit": "letters",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/9/858/1/DCXXI.9.858.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Copied again without the key by a second agent: 1217 signs over both letters, one disagreement, settled on the image."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "The 24-letter alphabet A to W (with K and Ñ) turned round, W = a to A = w; 9 = x, 8 = y, 7 = z.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "during attempt",
+   "used": false,
+   "where": "Period slips filed with both letters. The alphabet was already in research/hunt_2026-12-23/mexico5 for other letters of Escudero; noticed after the reading. DECODE not searched by query; HCPortal and Narváez's book of 2019 not checked."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Brice Dudout asked for the work. No person has checked the transcription or the reading.",
+  "tools": [
+   "Python scripts in this folder"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ],
+   "what": "Names after \"Señores\" on DCXXI.8.791.1 give the reversed alphabet, by eye.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "prediction",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Key and protocol hashed, then DCXXI.9.858.1 pp. 1-2 opened and deciphered once: -2.408 against -3.802 for the best of 200 shuffled keys; 61 of 68 words as typed clean.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "hill climbing"
+   ],
+   "what": "A climb without the key finds 19 of 26 signs; it does not fix the rare ones.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Compared with the period slips: they agree, but for Contratados, Hernández, Carsnat and Westroup.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Second blind copy: 1217 signs, one disagreement (T for our F in Miranda); the second copy is right.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Found by eye on one letter, tested frozen on the other; the same alphabet was already in research/hunt_2026-12-23/mexico5. Not counted as read: no reader has graded the text.",
+  "key_evidence": "Held-out pages of DCXXI.9.858.1; the period slips.",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "fraction_read": 0.902,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "194 clean cipher words of 215 (decrypt.py)",
+  "verification": [
+   "matched control",
+   "contemporary decipherment"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "pass",
+   "notes": "On DCXXI.9.858.1 pp. 1-2, by verification/PROTOCOL.md. docs/_validate.py was not run."
+  },
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "Lead 12920.",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "note": "The alphabet, from other letters of Escudero: research/hunt_2026-12-23/mexico5. Noticed after our reading.",
+    "date": "2026-12-23"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "The unknown hands of the slips filed with both letters; no part in the key or its test.",
+    "date": "1923"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "Copies of both letters, their decipherment with the reversed alphabet, and A = w, 9 = x. With Claude agents.",
+    "date": "2026-12-28"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Carsnas (DCXXI.8.791.1, p2.03)",
+    "blocker": "no-key-material",
+    "detail": "The slip has Carsnat."
+   },
+   {
+    "item": "Perez or Hernández (DCXXI.8.791.1, p2.13)",
+    "blocker": "no-key-material",
+    "detail": "Cipher and slip differ."
+   },
+   {
+    "item": "a reader's grade",
+    "blocker": "workable",
+    "detail": "No reader outside this work has seen the text."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "DCXXI.8.791.1",
+    "label": "DCXXI.8.791.1, 18 March [1923]",
+    "transcription": "transcription.txt",
+    "decryption": "texts/DCXXI.8.791.1_decryption.txt",
+    "reading": "texts/DCXXI.8.791.1_reading.md",
+    "translation": "texts/DCXXI.8.791.1_translation.md",
+    "language": "es",
+    "state": "decoded, not read",
+    "read_share": 0.878,
+    "cipher_words": 98,
+    "holes": 12,
+    "cipher_markup": "⟦⟧",
+    "reading_review": {"grade": "B", "by": "PR review of #4621 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "86 of 98 cipher words clean. Single names and short phrases that fit the clear text around them and the slips of 1923; two places stay open (Carsnas, Perez). The scan was not opened."},
+    "summary": "A plan for a rising with Félix Díaz as chief: the oil region, the communications of the capital, Tampico.",
+    "note": "Deciphered at the time (period_slips.tsv)."
+   },
+   {
+    "doc": "DCXXI.9.858.1",
+    "label": "DCXXI.9.858.1, 22 May [1923]",
+    "transcription": "transcription.txt",
+    "decryption": "texts/DCXXI.9.858.1_decryption.txt",
+    "reading": "texts/DCXXI.9.858.1_reading.md",
+    "translation": "texts/DCXXI.9.858.1_translation.md",
+    "language": "es",
+    "state": "decoded, not read",
+    "read_share": 0.923,
+    "cipher_words": 117,
+    "holes": 9,
+    "cipher_markup": "⟦⟧",
+    "reading_review": {"grade": "A", "by": "PR review of #4621 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "108 of 117 cipher words clean. Whole clauses in Spanish that join the clear text; the nine holes are typing slips with a clear sense. Agrees with the slips of 1923. The scan was not opened."},
+    "summary": "The writer reports a bomb at the American Embassy and speaks of plans in the capital and in Tampico.",
+    "note": "Deciphered at the time (period_slips.tsv)."
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked. No reading_review: it is for the reviewer."
+ }
+}
