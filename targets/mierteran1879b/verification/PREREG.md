@@ -1,0 +1,7 @@
+# Protocole, vol. AHSEDENA XI/481.4/9926 (28/12/2026), écrit avant toute mesure
+Données : passages_t1/t2/t3.txt (gelés, GEL.sha256). Un passage n'est aligné que si le nombre de groupes égale le nombre de lettres du clair d'époque (accents ôtés ; « ll » = un signe en T2 et T3 ; ñ = n). Passages non littéraux, groupes douteux (« ? ») et bords perdus : exclus de la mesure.
+Aveu : la transcription a été faite en connaissant le clair, par un seul lecteur ; plusieurs correspondances ont été vues à l'oeil en alignant. Les tables publiées pacheco1879, mierteran1879, trevino1879 n'ont pas été ouvertes (sauf en-têtes et deux premières lignes : 62=a, 82=a, 10=j, 10=h).
+M1 (interne, par télégramme) : clé = lettre majoritaire par nombre sur la première moitié des groupes sûrs alignés (coupe à la limite de passage la plus proche de 50 %) ; score sur la seconde moitié ; un nombre absent de la clé compte comme échec.
+M2 (externe) : clé publiée du même expéditeur, inchangée (mierteran1879/key.tsv sur T1, trevino1879/key.tsv sur T2, pacheco1879/key.tsv sur T3), score sur tous les groupes sûrs alignés, absent = échec. Les six croisements sont rapportés pour dire si une même clé sert aux trois.
+Critère, pour chaque mesure : score >= 0,85 ET écart au meilleur de 200 témoins (valeurs de la clé permutées, graine 9926) >= 0,30.
+L'exactitude sur les seuls nombres couverts est donnée pour information et ne vaut jamais réussite. T3 n'a que 38 groupes : M1 y est peu puissante. Mesure unique, critères non modifiables.

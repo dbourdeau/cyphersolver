@@ -1,0 +1,192 @@
+{
+ "schema_version": 1,
+ "target": "ptg1919no1540",
+ "title": "Moscow (PTG) to OXE, dispatch 1540, 11 December 1919, in Russian: Red Army operational news (catalogue 8528)",
+ "documents": [
+  {
+   "id": "8528",
+   "read": "not read",
+   "shelfmark": "Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, I.301.8.665, part 1, PDF p. 94; Nowoświęciany relay 1135",
+   "date": "11 December 1919",
+   "year": 1919,
+   "country": "Soviet Russia",
+   "route": "Moscow (station PTG) → OXE, relayed by Nowoświęciany 14 December 1919",
+   "places": {
+    "from": "Moscow",
+    "to": "unknown"
+   },
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 418,
+    "distinct": "unknown",
+    "unit": "letters",
+    "measured": true,
+    "file": "ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=94",
+    "image_quality": "unknown",
+    "notes": "The received groups were transcribed by the contributor's agent (in the contributor's public bundle, not in the issue). ciphertext.txt here is the aligned tape rebuilt from the issue's grid with the key; the received transcription is still to be added."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "Single columnar transposition of Russian in Latin letters, width 22, a full rectangle of 19 rows (418 letters, indicator 28418).",
+  "symbol_kind": "letters",
+  "distinct_symbols": "unknown",
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "diacritics": {
+   "used": false
+  }
+ },
+ "conditions": {
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28",
+  "human_role": "Lance Skarada directed the work with Antigravity (Gemini). No person has compared the reading with the scan.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No reading found in this repository, its issues and pull requests (contributor, Brice Dudout, review, 28 Dec 2026). The contributor's literature check timed out (gate0 verdict BLOCKED_UNVERIFIED_NETWORK); printed Soviet series not searched."
+  },
+  "attack": "sibling key",
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "tools": [
+   "Contributor's repro.py (Python), the published order of chicherin1919no1499"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Transcription of p. 94; alignment: one fused group split, two false starts and a stray k dropped, three doubled strokes trimmed, six short groups padded with ?.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The 22-column order of chicherin1919no1499 (catalogue 6238; also 9475) applied unchanged to the 418-letter tape.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Contributor: 0 of 2,000 random 22-column orders, 0 of 500 shuffled tapes, 0 of 231 swaps as high (z about +9.8).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Brice Dudout: the alignment and the order give the issue's 19 rows. Review: reading.tsv, 20 of 64 words as received.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "not applicable",
+  "method": "read with known key",
+  "method_basis": "The order recovered for catalogue 6238 (chicherin1919no1499) applied unchanged.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "decipherment with ambiguous key",
+   "transcription"
+  ],
+  "fraction_read": 0.3125,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.tsv: 20 of 64 words as received; 44 corrected words are holes.",
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "lskarada",
+    "role": "solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4633",
+    "note": "Transcription, alignment, reading and translation, with Antigravity (Gemini); CC BY 4.0."
+   },
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "note": "The 22-column order of chicherin1919no1499."
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "Replay of the alignment and key (issue #4633)."
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue 8528."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "44 corrected words",
+    "blocker": "workable",
+    "detail": "Many letters of the typed stream; re-read on the scan, and the Field Staff communiqué of about 11 December 1919 in the Moscow press."
+   },
+   {
+    "item": "taigat (Kargat?)",
+    "blocker": "workable",
+    "detail": "Two letters of a place name changed; probable."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "8528",
+    "label": "catalogue 8528",
+    "transcription": [
+     "transcription.md",
+     "ciphertext.txt"
+    ],
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "decoded, not read",
+    "language": "ru",
+    "summary": "Red Army news: an enemy unit routed with trophies; on the Tsaritsyn sector the 1st Zaporozhian Kuban cavalry regiment routed and Dubovka and Sadki taken; Turkestan front unchanged; on the Eastern front contact with partisans near Semipalatinsk; stations taken in the Kainsk district.",
+    "cipher_words": 64,
+    "holes": 44,
+    "read_share": 0.312
+   }
+  ]
+ }
+}

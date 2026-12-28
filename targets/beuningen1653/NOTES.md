@@ -201,6 +201,34 @@ as proposed or does not have: *alliancie* and *ouverture* (2 December 1653), *wa
   volumes of *Werken* dated 1906 and 1907 are other works.
 
 
+## Three passages of 1653-1654 on Christina's resignation of the crown: added 28 Dec 2026
+
+By Brice Dudout, with Claude agents. Three passages in number cipher without a gloss in these copies, read with the table of this folder
+(`supplement_2026-12-25/key_1653_1654.tsv`, Craig Vander Galien's, which extends Chen-Yu Chu's) **unchanged**; we add no value to it. Files in
+[states_holland_1653_1654/](states_holland_1653_1654/): `transcription.txt`, `decode.py`, `decryption.txt`, `reading.md`. We reproduce no image: shelfmark and view only.
+
+| Letter | Shelfmark | Numbers | Words sure | State we propose |
+|---|---|---:|---:|---|
+| Stockholm, 22 February 1653, "Mijn Heer" | 3.01.17 inv. 2007, view 23 right | 142 | 24 of 27 (88.9%) | read in part |
+| Uppsala, 9 January 1654, States of Holland | 3.01.17 inv. 2008, view 13 left | 21 | 5 of 5 | read |
+| undated, received 11 February 1654, States of Holland | 3.01.17 inv. 2008, view 28 right | 22 | 4 of 4 | read |
+
+- **Reading.** In 1653 the Queen says that nothing in the Dutch state is secret, that she could show Van Beuningen a copy of his most secret letters, and that he is
+  suborning her admirals and naval officers. In January 1654 she means to convoke the estates of the realm or their chief members to resign the crown (*om de croon te
+  resigneren*); in February the councillors are summoned about the *resignatie van haer croon*.
+- **Count.** 33 of 36 words sure (91.7%). The three not counted: *zeeofficiren* (65 = z has only its place in the alphabet), *haee* for *haer* (the figure is a clear 18),
+  *ken* where the sentence asks for *kent*. With 65 admitted as in the usual count of this folder, 25 of 27 for 1653.
+- **Test.** The rule and the scoring script were fixed and hashed before the run, and none of the three passages was used to build the table. Sure words: 33 of 36 against a bar
+  of 85%. Share of letter words found in a Dutch word list that takes nothing from this folder: 0.800; the best of 400 shuffled tables (200 with values shuffled, 200 with
+  whole letter blocks shuffled) 0.343; margin 0.457, bar 0.30. Test passed.
+- **Limits.** The criterion of sure words is not blind: we had seen the table and the images before we wrote the rule, and we judged ourselves whether a word fits.
+  No person has checked the images. The second copy of the numbers was made by an agent without the key; no number differs, but it is one more AI reading. The clear
+  text around the cipher was read quickly. The 1653 letter is read in part only.
+- **Not consulted:** the 1725 *Brieven* (vol. V), Fruin and Japikse, DECODE, the States General registers (1.01.02), where a second copy with a gloss may exist. We found no
+  reading of these passages in this repository, its pull requests or its issues (by name, shelfmark and date).
+- **The folder's count.** With the 36 words, 404 of 428 becomes 437 of 464 (94.2%), counted as in the sections above (sure words only); 95% needs 441. `key.tsv`, the state
+  and the grade of each letter are for the maintainers.
+
 ## Prior art
 
 None found by the contributor in this repository's ledger, leads or the public issues and PRs; other Van Beuningen
@@ -254,3 +282,4 @@ Source of the checks: the contributor only (issue #1206); no image was seen in t
 - `key.tsv`: group, value, tier, basis.
 - `decode.py`, `decode_output.txt`: the mechanical decode and the tier counts.
 - `profile.json`: the fixed-field record.
+- `states_holland_1653_1654/`: three passages of 1653-1654 (transcription, decode, decryption, reading).

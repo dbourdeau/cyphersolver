@@ -1,0 +1,10 @@
+copy	page	raw_token	action	grid_result	reason
+s10	p032	ivseli	mask	?????	Malformed 6-letter group on p. 32 line 2 col 6; masked per 9484/witness.md (Krakow supplies 5-letter ivsel).
+s10	p032	tsoo.	placeholder	tsoo?	Four letters plus operator dot on p. 32 line 3 col 5.
+s10	p032	-- yiite	drop	(omitted)	Operator break marker '--' and repeated/crossed group 'yiite' (absent in Krakow); dropping restores 192 groups = 960 cells.
+s10	p033	--viv	placeholder	??viv	Two operator dashes on p. 33 line 5 col 5.
+s10	p033	anoe	placeholder	anoe?	Four letters plus blank space before margin on p. 33 line 7 col 1 (matches 9484/comparison.txt anoa?).
+s10	p033	oors	placeholder	oors?	Four letters on p. 33 last line col 3 (confirmed by Krakow 'oors?').
+krakow	p016	mtii	mask	?????	Malformed 4-letter group on p. 16 line 2; masked per 9484/witness.md (Station 10 has 5-letter mtiii).
+krakow	p016	(omitted psett)	pad_group	?????	Krakow omitted group 50 ('psett' on Station 10); padded at slot 50 so 'rktot' aligns with 'rktat' at slot 49 (4/5 match).
+krakow	p016	(middle 96 groups)	pad_groups	?????x96	Krakow jumps from group 77 ('nocsa') to group 174 ('spkxo'); padded with 96 '?????' groups.

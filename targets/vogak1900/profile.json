@@ -1,0 +1,143 @@
+{
+ "schema_version": 1,
+ "target": "vogak1900",
+ "title": "Thirteen code telegrams of N. K. Giers to Colonel Vogak, Peking to Tientsin, 28 May to 10 June 1900 (PAAA RZ 201/18497, catalogue 12611 to 12623)",
+ "documents": [
+  {
+   "id": "12611-12623",
+   "read": "not read",
+   "shelfmark": "Politisches Archiv des Auswärtigen Amts, RZ 201/18497, images 618 to 709",
+   "date": "28 May to 10 June 1900",
+   "year": 1900,
+   "country": "Russian Empire",
+   "route": "N. K. Giers (Russian Legation, Peking) → Colonel K. I. Vogak (Tientsin)",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 411,
+    "distinct": 247,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PAAA RZ 201/18497, images 618-709 (archive's own viewer)",
+    "image_quality": "unknown",
+    "notes": "Tarruck Wheeler with Claude (issue #4460); five telegrams compared with George Lasry's transcription in the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Three-letter code groups, one code value each; not the letter cipher of targets/giers1900.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 23,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "none"
+ },
+ "conditions": {
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-28",
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "George Lasry's WWI Cipher Repository lists the thirteen telegrams as undeciphered and gives no code value (checked 27 Dec 2026)."
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "None: the contributor states that the transcription and counts were made with an AI assistant.",
+  "models": [
+   "Claude (Anthropic)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "Tarruck Wheeler with Claude transcribed the thirteen telegrams from the scans (issue #4460).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "hypothesis",
+   "what": "The giers1900 letter cipher tested: no c, q or w in 1,233 letters where about 50 would be expected; ruled out.",
+   "result": "ruled out",
+   "technique": [
+    "frequency analysis"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "crib",
+   "what": "12616 proposed as Giers's order to Vogak to send Cossacks for the Europeans of Paotingfu (telegram 415, giers1900); not tested against the groups.",
+   "result": "partial",
+   "technique": [
+    "crib testing"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "Review of #4460: counts reproduced (411 groups, 247 different, no c, q, w); five telegrams agree with Lasry's transcription.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "unknown",
+  "method": "not solved",
+  "verification": [
+   "none"
+  ],
+  "contribution": [
+   "transcription",
+   "sender or date identified"
+  ],
+  "provenance": "contributed",
+  "gaps": [
+   {
+    "item": "The code values",
+    "blocker": "no-key-material",
+    "detail": "No code book and no clear copy by Giers or Vogak is known."
+   }
+  ],
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "transcription",
+    "date": "2026-12-27",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4460",
+    "note": "Transcription, correspondents and the crib for 12616, with Claude; CC BY 4.0 (comment of 28 Dec 2026)."
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue 12611 to 12623."
+   }
+  ],
+  "notes": "Thirteen telegrams, not read; the WWI Cipher Repository has a separate transcription."
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "schema_version": 1,
+ "target": "perez1923/letter_1923-05-18",
+ "title": "Benito Pérez and Pascual Juárez to Félix Díaz, Orizaba, 18 May 1923 (CEHM-Carso DCXXI.9.855.1) (addition to perez1923)",
+ "documents": [
+  {
+   "id": "DCXXI.9.855.1",
+   "read": "not read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.9.855.1",
+   "date": "18 May 1923",
+   "year": 1923,
+   "country": "Mexico",
+   "route": "Benito Pérez and Pascual Juárez -> Félix Díaz",
+   "places": {
+    "from": "Orizaba, Veracruz",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": true,
+    "source": "The rest of the letter is in clear."
+   },
+   "length": {
+    "tokens": 21,
+    "distinct": 12,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/9/855/1/DCXXI.9.855.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Copied once by one agent."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "The 25-letter alphabet (Ñ, no K or W) in order from A = 18, the day of the month.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "digit_groups": {
+   "separation": "mixed"
+  },
+  "sibling_key": "perez1923: same alphabet, other starts."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Repository, pull requests and web searched on 28 Dec 2026; DECODE by query, HCPortal and Narváez's book of 2019 not checked."
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout asked for the work. No person has checked the transcription or the reading.",
+  "tools": [
+   "decrypt.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The alphabet of perez1923 with A = the day of the month (rule of research/hunt_2026-12-23/mexico5): four words of four. The other 24 starts give none.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Key of perez1923, start fixed by the date.",
+  "first_break": false,
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "4 clean cipher words of 4 (decrypt.py)",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "too short",
+   "notes": "21 signs."
+  },
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "Lead 12921.",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "bourdeau",
+    "role": "key or decipherment used",
+    "note": "The rule of the date: research/hunt_2026-12-23/mexico5/held.json.",
+    "date": "2026-12-23"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "With Claude agents.",
+    "date": "2026-12-28"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "a reader's grade",
+    "blocker": "workable",
+    "detail": "No reader outside this work has seen the text."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "DCXXI.9.855.1",
+    "label": "DCXXI.9.855.1, 18 May 1923",
+    "transcription": "transcription.txt",
+    "decryption": "texts/DCXXI.9.855.1_decryption.txt",
+    "reading": "texts/DCXXI.9.855.1_reading.md",
+    "translation": "texts/DCXXI.9.855.1_translation.md",
+    "language": "es",
+    "state": "decoded, not read",
+    "read_share": 1.0,
+    "cipher_words": 4,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "The Junta asks Félix Díaz for instructions about the conferences with Harding's delegates.",
+    "note": "Short: four cipher words."
+   }
+  ],
+  "notes": "No reading_review: it is for the reviewer."
+ }
+}

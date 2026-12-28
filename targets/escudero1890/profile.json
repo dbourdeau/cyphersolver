@@ -111,14 +111,15 @@
    "result": "worked"
   },
   {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 28 tokens, 21 types, es-modern order 4: reading -3.57 per letter; Verdict: too short.", "result": "partial"},
-  {"date": "2026-12-24", "kind": "sibling key", "technique": ["key matching"], "what": "Write-up check: the held keys reyes1886, reyes1890, reyes1902, escontria1902 and escudero1891, and the new ones of berriozabal1896, huerta1901 and cardenas1903, applied to the numbers. None gives Spanish.", "result": "failed"}
+  {"date": "2026-12-24", "kind": "sibling key", "technique": ["key matching"], "what": "Write-up check: the held keys reyes1886, reyes1890, reyes1902, escontria1902 and escudero1891, and the new ones of berriozabal1896, huerta1901 and cardenas1903, applied to the numbers. None gives Spanish.", "result": "failed"},
+  {"date": "2026-12-28", "kind": "crib", "technique": ["plaintext matching"], "what": "Second telegram in the same table with a clear copy, DLI.10.1917.1 of 9 July 1889 (issue #4636): 54 numbers, 21 of 21 values of 2267 and 10 of 11 uses of the four rule values agree; 13 new values, among them 74 = g and 16 = v. Reyes's message of 10 June 1890 (DLI-1.3.1479) names Lieutenant Enrique García. The scans were opened in the review. The count stays 3 of 6.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-24", "model": "es-modern", "file": "validation.tsv", "tokens": 28, "types": 21, "tokens_per_type": 1.33, "score": -3.57, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -3.57; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Rebuilt from a telegram of five days before, headed with the same key number, whose clear copy is filed with it.",
-  "key_evidence": "28 values from 94 numbers without a clash; the heading Clave nº 2 on both.",
+  "key_evidence": "28 values from 94 numbers without a clash; the heading Clave nº 2 on both. A second telegram with a clear copy (1889, 54 numbers) agrees at 31 of 32 places and adds 13 values.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -139,6 +140,12 @@
     "date": "2026-12-24"
    },
    {
+    "who": "tarruckwheeler",
+    "role": "identification",
+    "note": "The second telegram in the key with its clear copy, and the message of 10 June 1890 that names Enrique García, with Claude Opus 5.6 (issue #4636)",
+    "date": "2026-12-28"
+   },
+   {
     "who": "dudout",
     "role": "transcription",
     "note": "First copy of the 29 numbers (PR #2733).",
@@ -148,8 +155,8 @@
   "gaps": [
    {
     "item": "que, García, grave",
-    "blocker": "no-key-material",
-    "detail": "g and v do not occur in the telegram with a clear copy; two slips of the clerk supposed"
+    "blocker": "too-short",
+    "detail": "One wrong number in each word (53, 52, 72), probably slips of the clerk; q, g and v are known from the clear copies"
    }
   ],
   "texts": [
