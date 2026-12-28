@@ -1,16 +1,82 @@
-# ENA 4100.7b: secret passage in a letter from Qus (catalogue 2883)
+# JTS ENA 4100.7b: the "secret" lines in a letter from Qus are probably Berber in Hebrew letters (catalogue 2883)
 
-Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked)
+Status: finished (28 Dec 2026). Not a cipher: probably Berber written in Hebrew letters. 22 of 28 words have a form and a sense that fit, 3 are doubtful, 3 are not explained. Not yet seen by a Berberist or a reader of Geniza hands.
 
-Jewish Theological Seminary Library, ENA 4100.7b, recto (Princeton Geniza Project 11951). Letter of a son in Qus to
-his mother, Judaeo-Arabic in Hebrew script, undated. PGP: lines 7-12 are "a cipher ... probably this is also in
-Judaeo-Arabic ... Needs examination/decipherment" (noticed by Oded Zinger). No reading is known (prior-art check of
-15 Nov 2026 in the catalogue entry; PGP page re-read 17 Nov 2026, still no transcription).
+Jewish Theological Seminary Library, New York, ENA 4100.7b, recto (Princeton Geniza Project 11951). Letter of a son in Qus
+(Upper Egypt) to his mother, Judaeo-Arabic, undated; the usual range of such letters is the 11th to the 13th century. PGP: lines 7-12 are "a cipher ... probably this is also
+in Judaeo-Arabic ... Needs examination/decipherment" (noticed by Oded Zinger). Alan Elbaum's blog post of 2022 calls the passage
+incomprehensible and notes that almost all the words begin with alef. No earlier reading known (searches of 15 and 17 Nov and 28 Dec 2026).
 
 Image: `https://iiif-cloud.princeton.edu/iiif/2/9b%2Fdc%2Fd9%2F9bdcd9be1aed4b108412a7faffee4438%2Fintermediate_file/full/full/0/default.jpg`
-(5428 x 7230 px, plain curl). Images are not kept in the repository.
+(5428 x 7230 px). Two crops are kept for the page (docs/ena4100_lines.jpg, docs/ena4100_lead.jpg).
 
-## Session 17 Nov 2026: first attempt, not solved
+## Reading
+
+Lines 7b-12 (`transcription_d.txt`, `reading.txt`, `translation.txt`, word by word with evidence in `words.tsv`):
+
+    7b  אדאך אמאלג                          ad-ak ammal-egh                      I will tell you
+    8   איס אוזנגך אדוכלת תכור אן אל         is uzn-egh-ak [adukelt?] tkur n      that I have sent you [...], it is full of
+    9   אלכרקטאר אד אדירת אן אלמרקד          al-[kharqata.?] ad [adirt?] n al-marqad   [...] and [...] of the bed
+    10  אד סנאת אן אלמכדאת אדתן תאגט         ad snat n al-mikhaddat ad-ten t-agh-ed    and two pillows. You will get them
+    11  אזג אודאי או יאוי תדארט איו          zzeg uday [u/an] yawi taddart-iw     from the Jew [...] he brings (to) my house
+    12  אויתן גורך אל אוצלג                  awi-ten ghur-ek al awsel-egh         take them to your place until I arrive
+        אין שא אללה                          (Arabic) in sha Allah                God willing
+
+The passage sits between "may God bring near the meeting" and "if a letter to us is sent, send it to Qus", and ends in the Arabic "God willing".
+
+Spelling: gimel is gh, full vowels are written (alef, yod, vav). The writer spells gh the same way in his Arabic: גטבאן = ghadban "angry" (line 15), ואבלג = ablagh (line 2).
+Tet stands for the emphatic d in גטבאן, but אפצל = afdal (line 2) has tsade, and in the Berber lines tet has that value only in the retouched word תאגט; in תדארט it is a plain t. So tet proves little.
+The אל at the end of line 8 is repeated at the start of line 9 and is counted once. "Who" and "to" in line 11 are supplied in the translation; a Berber relative clause would normally have a participle.
+A word that begins with a vowel
+must begin with alef in Hebrew letters; many Berber verbs and particles do, others (n "of", d "and", zzeg "from") need a short vowel before the consonant, and three alefs are the Arabic article. That explains the alefs.
+
+## Why Berber
+
+1. **Endings that come back.** The ending -gh "I" three times (אמאלג, אוזנגך, אוצלג), -k "you" three times
+   (אדאך, אוזנגך, גורך), -ten "them" twice (אדתן, אויתן), the frame t-...-d "you (do)" once, n "of" three times (אן), once after the numeral "two".
+2. **Blind transcription.** A separate AI reader (`transcription_blind.md`), given only the image and not told of any language, read
+   nearly the same letters. Its text was used for the test below.
+3. **Language test** (`language_test.py`, `language_test_output.txt`). 20 words of three or more letters of the blind text, in its own word division, were matched with the
+   30,000 commonest forms (single words and joined pairs) of 21 language samples from Tatoeba, against 60 shuffled copies. Matched / shuffled mean / z: Standard Moroccan
+   Tamazight 9 / 4.0 / 3.9; Kabyle 7 / 3.3 / 3.2; mixed Berber 7 / 3.5 / 2.9; Tashelhit 7 / 4.4 / 2.0; Tarifit (small list) 4 / 2.7 / 1.1.
+   Best of the 16 others: Kurdish 4 / 1.6 / 2.5, Azeri 2.0, Turkish 1.6, Indonesian 1.4; Hebrew 0.6, Arabic 0.5.
+   Caveats: Kurdish and Azeri come close to the weaker Berber samples; the spelling rules of the test were written after Berber had been proposed; some matched forms are not the
+   words read here (tajjt and udggi for tagh-et and uday in the Moroccan sample). A first run had used our word division in line 11 (10 of 21, z 4.1).
+   Control on the clear lines of the same letter (51 words, 40 shuffled copies, `language_test_clear_lines.txt`): Arabic 28 / 7.3 / 9.3, Hebrew 14 / 8.2 / 2.6, mixed Berber 5 / 3.6 / 1.0,
+   Kurdish 1.0, Standard Moroccan Tamazight 0.1, Turkish -0.8. So the test finds the right language there, and Berber does not score by itself.
+4. **Letters** (`letters_blind.md`). Loose signs sorted by a reader who did not know the question: all ten known alefs and gimels sorted
+   right, and the nine doubtful ones fell as the Berber reading needs; of nine known he's and tavs all five he's were sorted right but only two of four tavs; the seven tavs of the passage went with the tavs.
+5. **Dictionaries and grammars** (`dictionary_notes.txt`, `words.tsv`), checked by an agent told to look for objections: most words are attested with the
+   sense given. It put the language at about 80 %, and the wording of lines 8-10 well below that of lines 11-12. These are its estimates, not a measurement.
+
+## What changed since 17 Nov 2026
+
+On 17 November Berber was proposed, tested and withdrawn. The transcription then had אויהן for אויתן, אועלג for אוצלג, האגה for תאגט, and did not separate the second
+form of alef from gimel. The test then gave Berber no more than Turkish or Indonesian. With the new letters lines 7b-10 give words as well.
+
+## Against it
+
+- **"You" is masculine.** -k in אדאך, אוזנגך and גורך. Berber says -m to a woman, and every variety opened keeps the difference (Siwa, Awjila, Nafusa, Ghadames).
+  The letter is to the mother. Perhaps these lines speak to a man of her household, or to the man who read the letter to her. Not solved.
+- **No one variety fits every word.** *is* "that" and *zzeg* "from" are Moroccan; *tkur* and the way the endings are joined look eastern (Ghadames, Awjila, Djerba). Siwa and Awjila
+  are excluded by "house" and "until". No dialect is claimed.
+- *ad* normally takes another stem than *ammal*; after *is* the pronoun should stand before the verb.
+- **No Berber written by Jews is known before the early 19th century** (Chetrit). This would be older by centuries.
+- *adukelt*, *al-kharqata.* and *adirt* are not explained. Guesses only: Arabic *dawkhalla* "palm-leaf basket"; *khirqa* "cloth".
+
+## Transcription doubts
+
+- lines 7b, 11 and 12, second alef or gimel (nine places) - read: as in `transcription_d.txt`; checked: image, decode, independent transcription, blind sorting of loose signs
+- line 12, אויתן - read: ת, not ה; checked: image, decode, independent transcription, blind sorting (the foot lies flat and long)
+- line 9, last letter of אלכרקטא. - read: ר, or ד or ך; checked: image, decode (no word either way), independent transcription
+- line 10, second alef of אלמכדאת - read: א, may be נ; checked: image, decode (mikhaddat, "pillows"), independent transcription
+- line 10, last word תאגט - read: ט retouched and blotted; checked: image, decode, independent transcription (also תאלגט possible)
+- line 11, או - read: ו or final ן; checked: image, decode (doubtful either way), independent transcription
+- line 11, תדארט - read: ד and ר nearly alike here; checked: image, decode, independent transcription (which has תרארטא)
+
+## History: the attempt of 17 Nov 2026 (superseded)
+
+The transcriptions a, b and c below read several letters wrongly; see "What changed" above.
 
 ### Transcription (`transcription.txt`), a first reading, NOT reliable
 
@@ -61,7 +127,7 @@ Known weak points of this reading:
 
 No test was run by script: the transcription is too uncertain for a wordlist test to mean anything.
 
-## Same day, second pass: tests on a word list, a second transcription, and a Berber hypothesis
+### Same day, second pass: tests on a word list, a second transcription, and a Berber hypothesis
 
 ### Scripted tests (negative)
 
@@ -206,25 +272,17 @@ Which language, or whether it is a word game after all, is open.
 
 ## Remaining gaps
 
-- The whole passage (about 31 words, 127 letters) is unread. Blocker for this session: no reliable transcription.
-  Not an outside blocker; the image is good.
+- lines 8-9, *adukelt*, *al-kharqata.*, *adirt* - blocker: no-key-material (not in the Berber and Arabic dictionaries opened; needs a Berberist)
+- line 11, the short word before *yawi* - blocker: illegible (vav or final nun; the tail of another letter crosses it)
 
 ## Escalation
 
-Next steps, in order:
+- [x] siblings: no other letter of this hand found in PGP (15 Nov 2026); ENA 4100.7a not compared
+- [x] clear-pages: clear lines 1-7 and 12-16 read; they give the spelling of gh and of the emphatic d
+- [n/a] known-keys: no cipher
+- [x] print: PGP, Elbaum 2022; Berber grammars and glossaries of Nafusa, Siwa, Ghadames, Awjila, central Morocco; Chetrit and Beider on Jews and Berber
+- [n/a] key-rebuild: no cipher
+- [x] retry: lines 7b-10 read again on a cleaned image, 28 Dec 2026
 
-0a. Use `transcription_c.txt` from now on. Still to try: Coptic, Nubian and Beja with the same matcher (no word list
-   was at hand; a subagent listed the test words: Coptic auo, an, ebol, je; Nubian -ka, -lo, an-en; Beja baruuk,
-   batuuk); compare the hand of ENA 4100.7a and of ENA 3907.9; ask PGP what Elbaum's 2020 edition contains.
-0. (Done in the fourth pass by measurement; a specialist's view is still worth having.) A Berberist (Tashelhit / Tamazight, ideally with medieval Berber, e.g. the Arabic-script
-   Berber of the Almohad period) reads `transcription_b.txt` against the image; check each proposed word in a
-   dictionary (Taifi, Destaing); look in PGP for other Berber or Sijilmasa / Dar'a family letters.
-
-1. A transcription by a reader of Geniza hands (ask the Princeton Geniza Project: Zinger, Elbaum; the 15 Nov sweep
-   notes also ask that PGP be written to before anything on this fragment is published).
-2. Read the clear lines and the verso fully for names and subject (Abu Mansur; what the son could want hidden).
-3. With a firm text: test content words against a Judaeo-Arabic word list under each word-game rule, and check the
-   Hebrew-jargon reading (Hebrew words with the Arabic article, the "lashon" of Geniza merchants).
-4. Search the literature on medieval Arabic argots (Banu Sasan vocabulary, al-Jawbari) for a rule that yields
-   alef-initial words.
-5. Siblings: other letters by this hand or family in ENA 4100 and PGP (none found in the 15 Nov sweep).
+Not reached: Brugnatelli 2011 again in full, Souag's thesis, Beguinot 1931, Mitchell on Zuwara; Goitein and Friedman not opened for Berber.
+Worth asking: a Berberist, and the Princeton Geniza Project.

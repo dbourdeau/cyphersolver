@@ -10537,9 +10537,45 @@
    "by": "Claude (Anthropic), run by Daniel Bourdeau",
    "year": 700,
    "note": "From the same text in Latin letters on the same wall. Undated; the year is a placeholder. δ θ ξ ρ ψ not known. targets/saqqara331/key.tsv."
+  },
+  {
+   "id": "k-bnfarabe44",
+   "label": "The copyist Irmiya's signs, Paris: 22 signs",
+   "kind": "rebuilt here",
+   "by": "Claude (Anthropic), run by Daniel Bourdeau",
+   "year": 1635,
+   "note": "One sign for a letter. targets/bnfarabe44/key.tsv."
+  },
+  {
+   "id": "k-bnfarabe63",
+   "label": "The copyist Ahmad ibn Ali's signs, Paris: 19 letters",
+   "kind": "rebuilt here",
+   "by": "Claude (Anthropic), run by Daniel Bourdeau",
+   "year": 1340,
+   "note": "Several signs for some letters; some shapes change after the first signatures. targets/bnfarabe63/key.tsv."
+  },
+  {
+   "id": "k-vatar168",
+   "label": "The signs in Vat. ar. 168: 19 signs",
+   "kind": "rebuilt here",
+   "by": "Claude (Anthropic), run by Daniel Bourdeau",
+   "year": 1633,
+   "note": "One sign for a letter. targets/vatar168/key.tsv."
+  },
+  {
+   "id": "k-bnfsyr173",
+   "label": "Tree alphabet in BnF Syriaque 173: rows and places",
+   "kind": "rebuilt here",
+   "by": "Claude (Anthropic), run by Daniel Bourdeau",
+   "year": 1600,
+   "note": "Strokes on the right give the row, on the left the place. targets/bnfsyr173/tree_key.txt."
   }
  ],
  "links": [
+  {"key": "k-bnfsyr173", "target": "bnfsyr173", "how": "rebuilt from", "note": "From the strokes and the letters written below the signs in the manuscript."},
+  {"key": "k-vatar168", "target": "vatar168", "how": "rebuilt from", "note": "From the signs themselves, with the usual closing words of a text."},
+  {"key": "k-bnfarabe63", "target": "bnfarabe63", "how": "rebuilt from", "note": "From the signs themselves, with the set phrases of copyists."},
+  {"key": "k-bnfarabe44", "target": "bnfarabe44", "how": "rebuilt from", "note": "From the signs themselves, with the set phrases of copyists."},
   {"key": "k-mastuerzo1920", "target": "pesqueira1920", "how": "read unchanged", "note": "Thirteen passages of 10 to 23 November 1920; 1,543 of 1,743 words straight from the key."},
   {"key": "k-hernandez1876", "target": "hernandez1876", "how": "rebuilt from", "note": "Nine telegrams of August to October 1876; 132 of 161 cipher words."},
   {"key": "k-ortega1876", "target": "hernandez1876", "how": "rebuilt from", "note": "Five telegrams of August to October 1876; 63 of 71 cipher words."},
@@ -21467,6 +21503,10 @@
    "source": "s-cyphersolver",
    "key": "k-arabe1224"
   },
+  {"source": "s-cyphersolver", "key": "k-bnfarabe44"},
+  {"source": "s-cyphersolver", "key": "k-bnfsyr173"},
+  {"source": "s-cyphersolver", "key": "k-vatar168"},
+  {"source": "s-cyphersolver", "key": "k-bnfarabe63"},
   {"source": "s-cyphersolver", "key": "k-averroes1350"},
   {
    "source": "s-cyphersolver",
@@ -21474,11 +21514,15 @@
   }
  ],
  "unlinked": {
+  "smc29riddle": "No secret key: each number is the sum of the ordinary Syriac letter values of a word (28 Dec 2026).",
+  "smc37trees": "The tree alphabet is a known one, and the page itself gives the number value of each letter (28 Dec 2026).",
+  "nubiannames": "No secret key: each number is the sum of the ordinary Greek letter values of a name (28 Dec 2026).",
   "brock1814": "The key of the time kept in the same archive file; no catalogued key entry yet (26 Dec 2026).",
   "brock1814b": "A codebook of the time in L0221/0003 of the same collection; no catalogued key entry yet (26 Dec 2026).",
   "burtsev1900": "A number puzzle: the letters count as Church Slavonic numerals, and there is no key sheet (24 Dec 2026).",
   "gruenemberg1487": "No secret key: German written in the ordinary Hebrew alphabet, each letter for its own sound (25 Dec 2026).",
   "schaffhausen1150": "Not a cipher: Hebrew letters used as numbers in a calendar table; no key exists (25 Dec 2026).",
+  "ena4100": "Not a cipher: probably Berber in ordinary Hebrew letters; no key exists.",
   "louvreaf5158": "Not a cipher: month initials and Greek letter-numerals in a table of the Roman calendar; no key exists.",
   "wissbier1405": "Not a cipher: the row is the solution of the Josephus problem for thirty men counted by tens; no key exists.",
   "ernestomadero1911": "Read from the contemporary decipherment filed with the tape (CEHM-Carso CDLIV.2a.1910.19.89); the code book is not held and the aligned code values are taken from that decipherment. Only the signature, a Caesar shift of ten, was decoded from the tape.",
