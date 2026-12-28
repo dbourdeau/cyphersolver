@@ -468,6 +468,12 @@
    "kind": "verification",
    "what": "Review of PR #3826 (Brice Dudout): the 12 words where the two copies differ or either doubts a figure were classed illegible, while trevino1879 classes doubtful digits awaiting the same check workable; and 9919-25 is 15 of 32 (0.47), under the 60% per-document floor of the 'read in part, open avenues' tier. Decision of the session (delegated by the maintainer): those gaps reclassed workable (a third blind copy of the 25 places, or a person on the existing scans, can settle them); the stain of 9919-25 stays illegible. With workable gaps, 229 of 293 (0.782) and one telegram under 0.60, the target meets no tier: status in progress, the write-up (page and ledger rows) withdrawn as for seggerde1540, catalogue entry 11481 restored. Figures, key and collation unchanged.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Third blind copy of the five pages (9919 PDF p. 9, 21-22, 32-33; 9922 p. 37; 11652 p. 7) by an AI agent with no repository access, no key and no sight of copies 1 and 2, from 300 dpi renders (verification/blind_copy_2026-12-28/, 14 doubtful figures marked). Three-way collation (collate3.py, COLLATION3.md): 850 places, 816 the same in all three, 8 where copies 1 and 2 agree undoubted and copy 3 alone differs or doubts (kept), 14 settled two of three, 12 unsettled. Rule (maintainer decision of 28 Dec): a place the first two copies read differently or doubt is settled when copy 3 reads it undoubted and agrees with an undoubted reading of one of them. 9 words from hole to sure (caballos, competente; reforzándolas; persecución, el, se, á, obligar; treinta; persecución and obligar because copies 2 and 3 read 53 and 57 where copy 1 read 33 and 37). 9919-06 11 -> 13 of 19, 9919-15 82 -> 83 of 94, 9919-25 15 -> 20 of 32, 9922-37 3 of 6 (under the 60% floor: decoded, not read, left out), 11652-07 6 -> 7 of 8. The five 117 -> 126 of 159; the nine 229 -> 238 of 293 (0.812); counted for the open-avenues tier 235 of 287 (0.819). Five words stay on unsettled figures (workable). Key unchanged.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -520,14 +526,14 @@
   ],
   "gaps": [
    {
-    "item": "51 words of 293 rest on a wrong, missing, extra or unvalued number (22 in the four first telegrams, 29 in the five added on 24-25 Dec)",
+    "item": "49 words of 293 rest on a wrong, missing, extra or unvalued number (22 in the four first telegrams, 27 in the five added on 24-25 Dec, the stain of 9919-25 included)",
     "blocker": "no-key-material",
     "detail": "The slips are on the forms. Senders' drafts or Ministry copies exist only for 9919 f. 6 and f. 15-16, and they give the words but not the numbers, so the words stay holes by the read bar. The other telegrams have no clear text in files 9919, 9920, 9922 and 11652 (all pages viewed) and the printed Archivo del General Porfirio Díaz vol. XXIX does not carry them. Unvalued: 14, 41, 52, 87 (first in the added telegrams) and 39 (already in 9919-18), 96, 84, 54."
    },
    {
-    "item": "12 words of the five added telegrams where the key-aware first copy and the blind copy of 25 Dec 2026 differ, or either doubts a figure (caballos, competente; reforzándolas; fuerzas, en, el, se, á, salte; que, acompañan; treinta)",
+    "item": "5 words of the five added telegrams on figures the three copies do not settle: fuerzas, en, salte (9919-25); que, acompañan (9922-37)",
     "blocker": "workable",
-    "detail": "Reclassed from illegible on 27 Dec 2026 (review of PR #3826), as trevino1879 classes its doubtful digits: a third blind copy of the 25 places that differ or are doubted (verification/blind_copy_2026-12-25/COLLATION.md), made without the key, the decodes or the clear texts, or a person reading them on the existing 300 dpi Memórica scans, would settle them; nothing outside the scans is needed. Up to 12 words; 9919-25 up to 6 (15 to 21 of 32)."
+    "detail": "Two-of-three rule of 28 Dec 2026 (verification/blind_copy_2026-12-28/COLLATION3.md): no two copies agree on these figures undoubted. A person reading the five figures on the existing 300 dpi Memórica scans, or a further blind copy made without the key, the decodes or the clear texts, would settle them; nothing outside the scans is needed. Up to 5 words; 9919-25 up to 23 of 32, 9922-37 up to 5 of 6."
    },
    {
     "item": "á in 'obligará á esperar' (9919-15): one a in the cipher for the two words, a word supplied with no group",
@@ -537,14 +543,14 @@
    {
     "item": "9919-25 line 1: a stain covers two or three numbers of one word",
     "blocker": "illegible",
-    "detail": "Seen at 300 dpi on the Memórica scan by both copies; the original would be needed."
+    "detail": "Seen at 300 dpi on the Memórica scan by all three copies, none undoubted; the original would be needed."
    }
   ],
   "notes": "No image in the repository; the scans are linked.",
-  "fraction_read": 0.782,
+  "fraction_read": 0.812,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "Strict count by the README word rule, with the two-copy rule of 25 Dec 2026 for the five added telegrams: 229 of 293 cipher words over nine telegrams (the four of 22-23 Dec: 112 of 134, unchanged; the five added on 24-25 Dec: 117 of 159, 130 before the collation with the blind copy). Words given only by a period clear text, a slip, an unvalued number, a figure the two copies read differently or either doubts, or supplied, are holes.",
+  "fraction_read_source": "Strict count by the README word rule, with the two-of-three rule of 28 Dec 2026 for the five added telegrams: 238 of 293 cipher words over nine telegrams (the four of 22-23 Dec: 112 of 134, unchanged; the five added on 24-25 Dec: 126 of 159, 117 by the two-copy rule of 25 Dec, 130 before any collation). 9922-37 (3 of 6, under the 60% floor per document) is decoded, not read and left out of the tier's count: the other eight 235 of 287 (0.819). Words given only by a period clear text, a slip, an unvalued number, a figure the three copies do not settle (verification/blind_copy_2026-12-28/COLLATION3.md), or supplied, are holes.",
   "key_file": "key.tsv",
   "texts": [
    {
@@ -646,17 +652,17 @@
     "translation": "texts/translation_9919-06.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.579,
+    "read_share": 0.684,
     "cipher_words": 19,
-    "holes": 8,
+    "holes": 6,
     "cipher_markup": "⟦⟧",
-    "summary": "Naranjo passes on Colonel Mier's report from Linares: Amador has occupied Villa de Méndez with a hundred horse; a force is sent after the rebels. 11 of 19 cipher words. (two-copy rule of 25 Dec 2026)",
+    "summary": "Naranjo passes on Colonel Mier's report from Linares: Amador has occupied Villa de Méndez with a hundred horse; a force is sent after the rebels. 13 of 19 cipher words. (two-of-three rule of 28 Dec 2026)",
     "reading_review": {
      "grade": "B",
      "by": "escalation pass of 24 Dec 2026 (AI agent, the same that decoded); not a person, not independent",
      "reader_kind": "model",
      "date": "2026-12-24",
-     "note": "Connected Spanish where the key gives the words; 6 of 19 cipher words are holes, all confirmed in sense by the Ministry's clear copy on f. 7, opened after the decode. After the collation with the blind copy (25 Dec 2026): 11 of 19."
+     "note": "Connected Spanish where the key gives the words; 6 of 19 cipher words are holes, all confirmed in sense by the Ministry's clear copy on f. 7, opened after the decode. After the collation with the blind copy (25 Dec 2026): 11 of 19. After the three-way collation with a third blind copy (28 Dec 2026): 13 of 19."
     }
    },
    {
@@ -668,17 +674,17 @@
     "translation": "texts/translation_9919-15.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.872,
+    "read_share": 0.883,
     "cipher_words": 94,
-    "holes": 12,
+    "holes": 11,
     "cipher_markup": "⟦⟧",
-    "summary": "Naranjo on the Piedras Negras corps and Colonel Nuncio, Monroy and Amador moving inland and against Linares, and the funds that keep his troops idle. 82 of 94 cipher words. (two-copy rule of 25 Dec 2026)",
+    "summary": "Naranjo on the Piedras Negras corps and Colonel Nuncio, Monroy and Amador moving inland and against Linares, and the funds that keep his troops idle. 83 of 94 cipher words. (two-of-three rule of 28 Dec 2026)",
     "reading_review": {
      "grade": "A",
      "by": "escalation pass of 24 Dec 2026 (AI agent, the same that decoded); not a person, not independent",
      "reader_kind": "model",
      "date": "2026-12-24",
-     "note": "Long connected cipher text, 84 of 94; agrees with Naranjo's signed clear draft on f. 17, opened after the decode (0.944 of letters). After the collation with the blind copy (25 Dec 2026): 82 of 94."
+     "note": "Long connected cipher text, 84 of 94; agrees with Naranjo's signed clear draft on f. 17, opened after the decode (0.944 of letters). After the collation with the blind copy (25 Dec 2026): 82 of 94. After the three-way collation with a third blind copy (28 Dec 2026): 83 of 94."
     }
    },
    {
@@ -690,17 +696,17 @@
     "translation": "texts/translation_9919-25.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.469,
+    "read_share": 0.625,
     "cipher_words": 32,
-    "holes": 17,
+    "holes": 12,
     "cipher_markup": "⟦⟧",
-    "summary": "Naranjo waits for the convoy to send forces after the rebels who crossed the Bravo, occupy the Sierra and bring Pedro Martínez to heel. 15 of 32 cipher words. (two-copy rule of 25 Dec 2026)",
+    "summary": "Naranjo waits for the convoy to send forces in pursuit of the rebels who crossed the Bravo, occupy the Sierra and bring Pedro Martínez to heel. 20 of 32 cipher words. (two-of-three rule of 28 Dec 2026)",
     "reading_review": {
      "grade": "B",
      "by": "escalation pass of 24 Dec 2026 (AI agent, the same that decoded); not a person, not independent",
      "reader_kind": "model",
      "date": "2026-12-24",
-     "note": "Sentences follow the clear text around them; 11 of 32 cipher words are holes (slips, unvalued numbers, a stain); no clear text of the time. After the collation with the blind copy (25 Dec 2026): 15 of 32."
+     "note": "Sentences follow the clear text around them; 11 of 32 cipher words are holes (slips, unvalued numbers, a stain); no clear text of the time. After the collation with the blind copy (25 Dec 2026): 15 of 32. After the three-way collation with a third blind copy (28 Dec 2026): 20 of 32."
     }
    },
    {
@@ -711,19 +717,13 @@
     "reading": "texts/reading_9922-37.md",
     "translation": "texts/translation_9922-37.md",
     "language": "es",
-    "state": "read in part",
+    "state": "decoded, not read",
     "read_share": 0.5,
     "cipher_words": 6,
     "holes": 3,
     "cipher_markup": "⟦⟧",
-    "summary": "Treviño acknowledges the Ministry's telegram about Escobedo and those with him. 3 of 6 cipher words. (two-copy rule of 25 Dec 2026)",
-    "reading_review": {
-     "grade": "B",
-     "by": "escalation pass of 24 Dec 2026 (AI agent, the same that decoded); not a person, not independent",
-     "reader_kind": "model",
-     "date": "2026-12-24",
-     "note": "One phrase, 5 of 6; Escobedo is named in the clear text of 9920-50 and 9919-25. After the collation with the blind copy (25 Dec 2026): 3 of 6."
-    }
+    "summary": "Treviño acknowledges the Ministry's telegram about Escobedo and those with him. 3 of 6 cipher words: under the 60% floor per document, so decoded, not read and left out of the count (28 Dec 2026).",
+    "note": "28 Dec 2026: the third blind copy does not settle 48 (que) or 51 (acompañan): 3 of 6, under the 60% floor of the 'read in part, open avenues' tier; marked decoded, not read and left out of the count, as README Conventions provide."
    },
    {
     "doc": "11652-07",
@@ -734,20 +734,21 @@
     "translation": "texts/translation_11652-07.md",
     "language": "es",
     "state": "read",
-    "read_share": 0.75,
+    "read_share": 0.875,
     "cipher_words": 8,
-    "holes": 2,
+    "holes": 1,
     "cipher_markup": "⟦⟧",
-    "summary": "Naranjo has only thirty-two unserviceable horses; the hundred horses will be sent when the forces arrive. 6 of 8 cipher words; the floor for short texts applies. (two-copy rule of 25 Dec 2026)",
+    "summary": "Naranjo has only thirty-two unserviceable horses; the hundred horses will be sent when the forces arrive. 7 of 8 cipher words; the floor for short texts applies. (two-of-three rule of 28 Dec 2026)",
     "floor_used": true,
     "reading_review": {
      "grade": "A",
      "by": "escalation pass of 24 Dec 2026 (AI agent, the same that decoded); not a person, not independent",
      "reader_kind": "model",
      "date": "2026-12-24",
-     "note": "One phrase in each passage, 7 of 8; the foot notes of the time give the same words. After the collation with the blind copy (25 Dec 2026): 6 of 8."
+     "note": "One phrase in each passage, 7 of 8; the foot notes of the time give the same words. After the collation with the blind copy (25 Dec 2026): 6 of 8. After the three-way collation with a third blind copy (28 Dec 2026): 7 of 8."
     }
    }
-  ]
+  ],
+  "key_evidence": "Held-out test of 23 Dec 2026 against period clear texts written out by the Ministry (9922 f. 29 and 34: 0.910 of letters over 747 numbers; 9919 f. 13: 0.937 over 237; best of 200 shuffled keys 0.360 and 0.353; verification/heldout/), and the unchanged key on fresh material on 24 Dec against the Ministry's copy of 9919 f. 6 and Naranjo's draft of f. 15-16 (0.927 and 0.944; verification/check_2026-12-24/)."
  }
 }

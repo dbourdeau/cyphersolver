@@ -1,6 +1,6 @@
 # trevino1878: Generals Treviño and Naranjo to the Minister of War, Monterrey, 1878–1879: part-cipher telegrams in one key (nine counted, eight of April to June 1878 and one of January 1879)
 
-Status: in progress (27 Dec 2026). 229 of 293 cipher words are sure (78.2 %) over nine telegrams; the four first telegrams 112 of 134 (83.6 %), the five added on 24-25 Dec 2026 117 of 159 (73.6 %) by the two-copy rule (130 before the collation with a blind second copy on 25 Dec); 9 May (9919-25) is 15 of 32 (47 %). The key passed a held-out test and, unchanged, a second check on fresh material (24 Dec). The 12 words where the two copies differ or either doubts a figure are workable, not illegible (review of PR #3826, 27 Dec 2026): a third blind copy of the places that differ, or a person reading the 300 dpi scans, can settle them. With workable gaps, under 80 % overall and one telegram under 60 %, the target does not meet the "read in part, open avenues" tier, so it is not finished: the write-up (docs/trevino1878.html and its ledger rows) was withdrawn on 27 Dec 2026, as seggerde1540's was on 25 Dec; it comes back when the target reaches a tier. The other holes are slips on the forms, unvalued numbers and a stain (outside blockers). No person has checked the images or the readings.
+Status: read in part, open avenues (28 Dec 2026). 238 of 293 cipher words are sure (81.2 %) over nine telegrams; counted for the tier, with 24 May (9922-37, 3 of 6, under the 60 % floor per document) marked decoded, not read and left out, 235 of 287 (81.9 %). The four first telegrams 112 of 134 (83.6 %); the five added on 24-25 Dec 2026 126 of 159 (79.2 %) by the two-of-three rule of 28 Dec (a third independent blind copy; 117 by the two-copy rule of 25 Dec, 130 before any collation); 9 May (9919-25) is 20 of 32 (62.5 %). The key passed a held-out test and, unchanged, a second check on fresh material (24 Dec). Five words still rest on figures the three copies do not settle (workable: a person on the 300 dpi scans); the other holes are slips on the forms, unvalued numbers, a supplied word and a stain (outside blockers). The write-up withdrawn on 27 Dec 2026 is restored. All three copies are by AI agents; no person has checked the images or the readings.
 
 Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, on Memórica México. The scans are linked,
 not copied. The Memórica records of files 9919 and 9922 give the licence « Uso educativo no comercial »; the licences of files 9920 and 11652 were not noted.
@@ -11,17 +11,19 @@ not copied. The Memórica records of files 9919 and 9922 give the licence « Uso
 | [16 May 1878](texts/reading_9922-16.md) ([English](texts/translation_9922-16.md)) | Treviño | [exp. 9922, p. 21](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9922.pdf#page=21) | 227 | 45 | 41 | 4 |
 | [5 April 1878](texts/reading_9919-04.md) ([English](texts/translation_9919-04.md)) | Naranjo | [exp. 9919, p. 6](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9919.pdf#page=6) | 91 | 18 | 13 | 5 |
 | [7 May 1878](texts/reading_9919-18.md) ([English](texts/translation_9919-18.md)) | Naranjo | [exp. 9919, p. 24](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9919.pdf#page=24) | 151 | 33 | 22 | 11 |
-| [30 April 1878](texts/reading_9919-06.md) ([English](texts/translation_9919-06.md)) | Naranjo | [exp. 9919, p. 9](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9919.pdf#page=9) | 108 | 19 | 11 | 8 |
-| [4 May 1878](texts/reading_9919-15.md) ([English](texts/translation_9919-15.md)) | Naranjo | [exp. 9919, p. 21-22](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9919.pdf#page=21) | 502 | 94 | 82 | 12 |
-| [9 May 1878](texts/reading_9919-25.md) ([English](texts/translation_9919-25.md)) | Naranjo | [exp. 9919, p. 32](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9919.pdf#page=32) | 169 | 32 | 15 | 17 |
+| [30 April 1878](texts/reading_9919-06.md) ([English](texts/translation_9919-06.md)) | Naranjo | [exp. 9919, p. 9](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9919.pdf#page=9) | 108 | 19 | 13 | 6 |
+| [4 May 1878](texts/reading_9919-15.md) ([English](texts/translation_9919-15.md)) | Naranjo | [exp. 9919, p. 21-22](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9919.pdf#page=21) | 502 | 94 | 83 | 11 |
+| [9 May 1878](texts/reading_9919-25.md) ([English](texts/translation_9919-25.md)) | Naranjo | [exp. 9919, p. 32](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9919.pdf#page=32) | 169 | 32 | 20 | 12 |
 | [24 May 1878](texts/reading_9922-37.md) ([English](texts/translation_9922-37.md)) | Treviño | [exp. 9922, p. 37](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9922.pdf#page=37) | 26 | 6 | 3 | 3 |
-| [21 January 1879](texts/reading_11652-07.md) ([English](texts/translation_11652-07.md)) | Naranjo | [exp. 11652, p. 7](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11652.pdf#page=7) | 43 | 8 | 6 | 2 |
-| **Nine telegrams** | | | **1,515** | **293** | **229** | **64** |
+| [21 January 1879](texts/reading_11652-07.md) ([English](texts/translation_11652-07.md)) | Naranjo | [exp. 11652, p. 7](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11652.pdf#page=7) | 43 | 8 | 7 | 1 |
+| **Nine telegrams** | | | **1,515** | **293** | **238** | **55** |
 
 A word is *sure* when the key gives it with no wrong, missing, extra or unvalued number. All others are in `[?...]` in the readings, also where a
-clear text of the time gives the word (9919 f. 6 and f. 15-16). In the five added telegrams a word is also a hole when the two copies read one of its
-numbers differently or either doubts it (`verification/blind_copy_2026-12-25/COLLATION.md`). Each telegram is counted on its own: 9920-50 (38 words, 2 holes) and
-11652-07 (8, 2) meet the short-text floor of the README; 9922-37 (6, 3) no longer does; the others do not reach 95 %.
+clear text of the time gives the word (9919 f. 6 and f. 15-16). In the five added telegrams a word is also a hole when one of its
+numbers is not settled by the three copies: copies 1 and 2 agree on it undoubted, or else the third blind copy reads it undoubted and agrees with an
+undoubted reading of copy 1 or 2 (two of three; `verification/blind_copy_2026-12-28/COLLATION3.md`). Each telegram is counted on its own: 9920-50 (38 words, 2 holes) and
+11652-07 (8, 1) meet the short-text floor of the README; 9922-37 (6, 3) does not, and at 50 % it is under the 60 % floor per document of the
+"read in part, open avenues" tier, so it is marked decoded, not read and left out of the tier's count (235 of 287); the others do not reach 95 %.
 
 The first telegram (catalogue 11481) was published here on 22 December 2026 as decoded, not read, because nothing was left to test the key on.
 The other three, and the test, were added on 23 December. The five of the escalation pass of 24-25 December (below) are counted apart in the table.
@@ -89,6 +91,18 @@ esperar*, 4 May): 9919-06 13 -> 11 of 19, 9919-15 84 -> 82 of 94, 9919-25 21 -> 
 242 -> 229 of 293. In four places the blind reading gives sense where the first does not (9 May: 53 for 33 in *persecución*, 57 for 37 in
 *obligar*; 30 April: 76 = z in *Méndez*, still a hole for its *2 7*); they are recorded and stay holes, since the copies disagree. The key was not changed.
 
+## Third blind copy, 28 December 2026
+
+On 28 December a third AI agent, with no repository access, no key and no sight of the other two copies, copied the same five pages from 300 dpi renders
+of the Memórica PDFs (`verification/blind_copy_2026-12-28/`, not edited; its own notes in `README.txt`, 14 doubtful figures marked). `collate3.py`
+aligns copies 2 and 3 with copy 1 group by group (`COLLATION3.md`, `result_collation3.txt`): 850 places (the 849 of 25 Dec plus the second mark
+under the stain), 816 the same in all three, 8 where copies 1 and 2 agree undoubted and copy 3 alone differs or doubts (kept: two of three still
+agree), 14 settled two of three, 12 unsettled. By the rule of 28 Dec (Maintainer decisions, below) nine words change from hole to sure: *caballos*,
+*competente* (9919-06), *reforzándolas* (9919-15), *el*, *se*, *á* (9919-25), *treinta* (11652-07), and *persecución* and *obligar* (9919-25),
+where copy 1 read 33 and 37 and copies 2 and 3 both read 53 (n) and 57 (l), which give the words. In *Méndez* (30 April) copy 3 reads 46 with copy 1, so 76 = z
+is not taken. 9919-06 11 -> 13 of 19, 9919-15 82 -> 83 of 94, 9919-25 15 -> 20 of 32, 9922-37 3 of 6 unchanged, 11652-07 6 -> 7 of 8; the nine 229 -> 238 of
+293. The key was not changed.
+
 ## Checks from the files
 
 - 16 May: the Ministry's order of the same day (9922, p. 23) sends columns by Linares and Galeana against Amador. Its answer on the back of the
@@ -108,23 +122,23 @@ esperar*, 4 May): 9919-06 13 -> 11 of 19, 9919-15 84 -> 82 of 94, 9919-25 21 -> 
 - `50` in *pronto* (9920-50) - read: 50, the 0 a filled blot; checked: image, decode, transcription; gives *prpnto*; the blind second transcription gives 5 (*o*) as the alternative
 - `1` in *fondos* (9920-50) - read: 1; checked: image, decode, transcription; the second transcription notes a paper hole before it that may hide a figure
 - `48` or `18`, line 2, first number (9922-37) - read: 48; checked: image (250 dpi), decode; gives the *q* of *que*
-- `2 29` or `229`, line 1 (11652-07) - read: 2 29; checked: image, decode; gives *i n* of *treinta*
+- `2 29` or `229`, line 1 (11652-07) - read: 2 29; checked: image, decode, independent transcription (copies 2 and 3 of 25 and 28 Dec read 2 29 undoubted: settled); gives *i n* of *treinta*
 - `89` or `87`, line 6 (9919-06) - read: 89; checked: image (400 dpi), decode; gives the *z* of *fuehza*, a hole either way
-- `17` or `19` after *muy* (9919-06) - read: 17; checked: image, decode; gives the *c* of *competente*
+- `17` or `19` after *muy* (9919-06) - read: 17; checked: image, decode, independent transcription (copies 2 and 3 read 17 undoubted: settled); gives the *c* of *competente*
 - `42` written over, perhaps over `12` (9919-06) - read: 42; checked: image, decode; gives *v* where *que* wants *e*: hole
 - `41` or `4 1`, f. 15 line 13 (9919-15) - read: 41, noted before the decode; checked: image, decode; `4 1` would give *io* of *atención*, chosen only after the decode, so a hole
 - `21` or `27`, f. 16 line 11 (9919-15) - read: 21; checked: image, decode; in *puntualidad*, a hole either way
 - stain over two or three numbers, line 1 (9919-25) - read: [?5] [?]; checked: image (300 dpi), decode; one word lost (the key gives d e ? ? i a c a r)
 - `10` or `90` before 46, line 1 (9919-25) - read: 10; checked: image, decode; gives the *e* of *fuerzas*
-- `19` or `11`, lines 4, 11 and 12 (9919-25) - read: 19; checked: image, decode; gives *e* in *el*, *gobierno*, *ve[z]* and *salte*
-- the 13 figures of the five added telegrams that the blind copy of 25 Dec reads differently and the 12 that either copy doubts (`verification/blind_copy_2026-12-25/COLLATION.md`) - read: as the first copy, with the blind reading recorded; checked: image (both copies), decode, independent transcription; their words are holes
+- `19` or `11`, lines 4, 11 and 12 (9919-25) - read: 19; checked: image, decode, independent transcription; gives *e* in *el*, *gobierno*, *ve[z]* and *salte*. Copies 2 and 3 read 19 undoubted in *el*, *se* and *gobierno* (settled); in *vez* copy 2 reads 11 and copy 3 doubts 19/11, in *salte* copy 2 reads 17: unsettled
+- the 13 figures of the five added telegrams that the blind copy of 25 Dec reads differently and the 12 that either copy doubts (`verification/blind_copy_2026-12-25/COLLATION.md`) - read: by the third blind copy of 28 Dec, two of three (`verification/blind_copy_2026-12-28/COLLATION3.md`): 14 places settled (among them 53 for copy 1's 33 in *persecución* and *gobierno*, 57 for 37 in *obligar*, 46 not 76 in *Méndez*, 17 not 14 in *caballos*, 29 not 27 in *reforzándolas*, 6 not 8 in *á*), 12 unsettled; checked: image (three copies), decode, independent transcription; the words on unsettled places are holes
 
 ## Remaining gaps
 
 - 22 words in the four first telegrams, each with a slip on the form or an unvalued number (96, 84, 39, 54) - blocker: no-key-material; tried: every hole retried in context on 24 Dec; the files 9919, 9920, 9922 and 11652 viewed page by page for a clear copy (none for 9919 f. 4, f. 18-19, 9920 p. 50, 9922 p. 21); Archivo del General Porfirio Díaz vol. XXIX (review of #3327). The key is rebuilt, so the one-digit rule does not apply
-- 29 words in the five added telegrams (9919-06: 6, 9919-15: 10, 9919-25: 11, 9922-37: 1, 11652-07: 1) - blocker: no-key-material; slips on the forms (e.g. *2 7* for 27 in Méndez, *33* for 29 in *persecución*, *32* for 36 in *retraso*) and the unvalued numbers 14, 41, 52, 87 (first seen in these telegrams) and 39 (already in 9919-18). The clear texts of f. 7 and f. 17 give 16 of these words but not their numbers, so they stay holes by the read bar; values they suggest (39 b, 14 o, 87 z) were not added to the key, which would then no longer be the tested one
-- 9919-25 line 1: a stain covers two or three numbers of one word - blocker: illegible; tried: the Memórica scan at 300 dpi, by both copies; the original would be needed
-- 12 words of the five added telegrams where the key-aware first copy and the blind copy of 25 Dec differ, or either doubts a figure: *caballos*, *competente* (9919-06), *reforzándolas* (9919-15), *fuerzas*, *en*, *el*, *se*, *á*, *salte* (9919-25), *que*, *acompañan* (9922-37), *treinta* (11652-07) - blocker: workable (reclassed from illegible on 27 Dec 2026, as trevino1879 classes its doubtful digits); what would settle them: a third blind copy of the 25 places that differ or are doubted (`verification/blind_copy_2026-12-25/COLLATION.md`), made without the key, the decodes or the clear texts, or a person reading those figures on the existing 300 dpi Memórica scans; nothing outside the scans is needed. Not to be settled by a look made with the decode in view. Up to 12 words (9919-25 alone up to 6, which would bring it from 15 to 21 of 32)
+- 27 words in the five added telegrams (9919-06: 6, 9919-15: 10, 9919-25: 9 with the stain, 9922-37: 1, 11652-07: 1) - blocker: no-key-material; slips on the forms (e.g. *2 7* for 27 in Méndez, *4* for 34 in *gobierno*, *32* for 36 in *retraso*) and the unvalued numbers 14, 41, 52, 87 (first seen in these telegrams) and 39 (already in 9919-18). The clear texts of f. 7 and f. 17 give 16 of these words but not their numbers, so they stay holes by the read bar; values they suggest (39 b, 14 o, 87 z) were not added to the key, which would then no longer be the tested one
+- 9919-25 line 1: a stain covers two or three numbers of one word - blocker: illegible; tried: the Memórica scan at 300 dpi, by all three copies (none reads the figures under it undoubted); the original would be needed
+- 5 words of the five added telegrams on figures the three copies do not settle: *fuerzas* (10, doubted 10/90 by copy 1 and 40/10 by copy 3), *en* (19, 19/12 in copies 2 and 3), *salte* (19 doubted by copy 1, 17 in copy 2, 19 in copy 3), all 9919-25; *que* (48, doubted 48/18 by copies 1 and 2, 48 in copy 3) and *acompañan* (51, 51/57 in copies 2 and 3), 9922-37 - blocker: workable; what would settle them: a person reading those five figures on the existing 300 dpi Memórica scans (`verification/blind_copy_2026-12-28/COLLATION3.md` lists them), or a further blind copy made without the key, the decodes or the clear texts; nothing outside the scans is needed. Not to be settled by a look made with the decode in view. Up to 5 words (9919-25 up to 23 of 32; 9922-37 up to 5 of 6, which would bring it back into the count). The other 7 unsettled places (*fuerza*, *que* of 9919-06; *atención*, *puntualidad*; *vez*; the two under the stain) fall in words that are holes whichever reading holds
 - *á* in *obligará á esperar* (9919-15): the cipher has one *a* for the two words (Naranjo's draft f. 17: "obligara a esperar") - blocker: no-key-material; the writer's omission
 
 ## Escalation
@@ -137,7 +151,8 @@ esperar*, 4 May): 9919-06 13 -> 11 of 19, 9919-15 84 -> 82 of 94, 9919-25 21 -> 
 - [x] retry: the added telegrams were decoded with the extended key; the holes left are slips on the forms
 - [x] escalation pass by this project, 24-25 Dec 2026: strict recount (9922-16 *que* rests on 32 = q, a value of the tested key 2, and is now counted: 111 to 112 of 134); files 9919 (33 pp.) and 11652 (165 pp.) viewed in full as contact sheets; five more telegrams in this key transcribed, decoded with the frozen key and counted apart (9919 f. 6, f. 15-16, f. 25; 9922 p. 37; 11652 p. 7, the last named by the trevino1879 pass); two of them checked against period clear texts (0.927, 0.944). The cipher telegrams of 11652 from other senders (Altamirano, Guzmán, Díez Gutiérrez, Cravioto) were not tried with this key. Not done: Cryptiana live, other volumes of the Archivo del General Porfirio Díaz
 - [x] second copy, 25 Dec 2026: a blind copy of the five added telegrams by an AI agent without the key, collated group by group (see above; 242 -> 229 of 293)
-- [ ] third blind copy, or a person on the scans: the 25 places of the five added telegrams that the two copies read differently or doubt (Remaining gaps, workable). Not done; it is the open step before a tier can be claimed
+- [x] third blind copy, 28 Dec 2026: an AI agent with no repository access, no key and no sight of the other copies copied the five pages again; three-way collation (`verification/blind_copy_2026-12-28/COLLATION3.md`): 14 places settled two of three, 12 unsettled; 229 -> 238 of 293
+- [ ] a person on the scans: the 5 unsettled figures in words that could still be read (Remaining gaps, workable). Open avenue
 - [x] review of PR #3826, 27 Dec 2026: the doubtful figures reclassed from illegible to workable (consistent with trevino1879); the target is in progress and the write-up withdrawn (Maintainer decisions, below)
 
 
@@ -147,6 +162,13 @@ Daniel Bourdeau delegated these decisions to the session on 20 Dec 2026 and aske
 
 - Brice Dudout's review of PR #3826 noted that the 12 words where the two copies differ, and the doubted figures, were marked `blocker: illegible` ("left for a person to settle on the scan"), while trevino1879 in the same PR marks doubtful digits awaiting that kind of check `workable`; and that texts/reading_9919-25.md has 15 of 32 (47 %), under the 60 % per-document floor of the "read in part, open avenues" tier. Decision: the gaps are workable (a person, or a third blind copy, can settle them on the existing scans; nothing outside blocks them), consistently with trevino1879. The stain of 9919-25 line 1 stays illegible (the original would be needed).
 - With workable gaps, 229 of 293 (78.2 %) and 9919-25 at 47 %, the target meets neither the read bar nor the open-avenues tier. Decision: status in progress; the write-up is withdrawn as for seggerde1540 (commit b992467be35) and mierteran1879; the work, the figures and the collation stay here and in profile.json; catalogue entry 11481, removed when the target was written up on 23 Dec, is restored.
+
+## Maintainer decisions, 28 Dec 2026
+
+Daniel Bourdeau delegated these decisions to the session on 20 Dec 2026 and asked that no one be contacted.
+
+- A third independent blind copy of the five telegrams added on 24-25 Dec was made on 28 Dec 2026 by an AI agent with no repository access, no key and no sight of the other copies (300 dpi renders of the same PDF pages). Decision (the two-of-three rule): a place where the first two copies differ, or where one of them doubts, is settled when the third copy reads it undoubted and agrees with one of the two copies' undoubted readings, so that two of three copies agree undoubted; otherwise it stays a hole. A place where copies 1 and 2 agree undoubted is not unsettled by a different or doubtful reading of copy 3 alone (two of three still agree). A word is sure when every one of its groups is settled this way or agreed by both first copies, and the key gives it. This is disclosed on the page.
+- Result: 238 of 293 (81.2 %); 9922-37 at 3 of 6 is under the 60 % floor per document and is marked decoded, not read, as README Conventions provide; the other eight are 235 of 287 (81.9 %), none under 60 % (9919-25 20 of 32, 62.5 %); the key has evidence from outside the text (held-out test, period clear texts); the five gaps left on unsettled figures are workable. Decision: status read in part, open avenues; the write-up withdrawn on 27 Dec is restored with these figures, and catalogue entry 11481 is removed again.
 
 ## Prior work
 
@@ -165,13 +187,13 @@ Treviño's telegram of 11 June 1879 (catalogue 11502), read by 0xmontalvo in #32
 - `docs/_check_reading.py` rates the four readings below its 0.70 line (0.25 for 9922-16, 0.50 to 0.60 for the others): the unsure words are spread over most sentences.
 - The freezes were not posted on #1023.
 - `32` = q was learned from a Naranjo telegram after 9922-16 had been decoded. Until 24 Dec the word *que* it gives there was not counted as sure; since key 2, which has 32 = q, passed the held-out test (32 occurs 5 times in the held-out f. 13), the recount of 24 Dec counts it.
-- The five telegrams added on 24-25 Dec were first copied by the AI agent that then decoded them, which knew the key; the doubtful figures were settled before the decode but not blind to the key. For 21 Jan 1879 the clerk's foot notes and the trevino1879 pass's finding that the key fits were known before the decode; the hunt of 23 Dec (`research/hunt_2026-12-23/mexico/held.json`) had listed the 9919 telegrams as this key; the 40 dpi thumbnails of their clear texts had been seen. On 25 Dec a blind second copy was made by an AI agent with no repository access and collated (`verification/blind_copy_2026-12-25/COLLATION.md`): 13 words became holes. Both copies are by AI agents; no person has compared them with the scans. The check of 24 Dec was not preregistered.
+- The five telegrams added on 24-25 Dec were first copied by the AI agent that then decoded them, which knew the key; the doubtful figures were settled before the decode but not blind to the key. For 21 Jan 1879 the clerk's foot notes and the trevino1879 pass's finding that the key fits were known before the decode; the hunt of 23 Dec (`research/hunt_2026-12-23/mexico/held.json`) had listed the 9919 telegrams as this key; the 40 dpi thumbnails of their clear texts had been seen. On 25 Dec a blind second copy was made by an AI agent with no repository access and collated (`verification/blind_copy_2026-12-25/COLLATION.md`): 13 words became holes. On 28 Dec a third blind copy by another AI agent settled 14 places two of three (`verification/blind_copy_2026-12-28/COLLATION3.md`): 9 words became sure. All three copies are by AI agents; no person has compared them with the scans. Two of three agreeing copies can still share an error a person would see. The check of 24 Dec was not preregistered.
 - The first transcriber had the key when he transcribed. The second reader had only the images: 469 numbers of 469 agree. Both are the same model.
 - The comparison with other Mexican keys is in `verification/key_comparison.txt` (made for the first table).
 
 ## Credit
 
-Escalation pass of 24-25 Dec 2026 by this project (an AI agent): the five added telegrams, their transcriptions and readings, the check on fresh material and the recount; on 25 Dec a blind second copy by another AI agent without the key, and the collation.
+Escalation pass of 24-25 Dec 2026 by this project (an AI agent): the five added telegrams, their transcriptions and readings, the check on fresh material and the recount; on 25 Dec a blind second copy by another AI agent without the key, and the collation; on 28 Dec a third blind copy by a third AI agent without the key or the other copies, and the three-way collation.
 
 The Ministry of War's clerks of 1878-1879: the clear texts written out at the time (9919 f. 1, f. 7, f. 12; 9922 f. 28, f. 33) and the notes at the foot of 11652 p. 7, used to extend, test and check the key. 9919 f. 17 is Naranjo's own signed draft, not a clerk's text.
 
