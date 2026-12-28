@@ -1,0 +1,164 @@
+{
+ "schema_version": 1,
+ "target": "barragan1920_estrada",
+ "title": "General Juan Barragán, National Palace, to Major E. Estrada, telegram in \"Clave Sría. de Guerra\" on prisoners, 19 April 1920",
+ "documents": [
+  {
+   "id": "t1",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/134, PDF p. 58",
+   "date": "19 April 1920",
+   "year": 1920,
+   "country": "Mexico",
+   "route": "Mexico City -> Ciudad Bravos (Chilpancingo), Guerrero",
+   "places": {
+    "from": "Mexico City",
+    "to": "Ciudad Bravos (Chilpancingo), Guerrero"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 107,
+    "distinct": 45,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_134.pdf#page=58",
+    "image_quality": "fair",
+    "notes": "Handwritten received telegraph form with partial pencilled letters by the recipient; 107 two-digit tokens verified on cropped high-resolution scan."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Four consecutive 26-letter shifted alphabets (Clave Sría. de Guerra): 01-26 starting at o (13=a), 27-52 starting at t (34=a), 53-78 starting at z (54=a), 79-99 starting at s (87=a).",
+  "symbol_kind": "digits",
+  "word_division": "none",
+  "distinct_symbols": 45,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Catalogue #13017 notes partial pencilled letters on the sheet and a key published by Bernardo Montalvo (0xmontalvo); independently recovered here from the 4-band structure.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Automated cryptanalysis and visual transcription from Memórica PDF scan.",
+  "tools": [
+   "Python 4-band shift solver",
+   "Python bigram control script"
+  ],
+  "models": [
+   "Gemini"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis",
+    "crib testing"
+   ],
+   "what": "Recovered all four consecutive band shifts (01=o, 27=t, 53=z, 79=s) and confirmed 102/107 tokens mechanically, with 5 single-letter telegraph slips marked.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "2,000 shuffled-key trials in control.py; real key strongly separates from null (p <= 0.0005).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Four-band shifted-alphabet recovery verified on high-resolution scan crop.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.953,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "pass",
+   "notes": "Passed docs/_replay.py --check (95.3% unit exact, 0% unmarked), docs/_check_profile.py, and control.py."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry #13017.",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "note": "Transcription, 4-band key recovery, replay, control, reading, and translation.",
+    "date": "2026-12-28"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "t1",
+    "label": "Telegram no. 16, PDF p. 58",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.953,
+    "cipher_words": 19,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "Barragán orders the prisoners mentioned two days earlier sent to Mexico City under proper guard, with their names."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository; linked to Memórica México scan."
+ }
+}
