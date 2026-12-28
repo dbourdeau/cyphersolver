@@ -1,0 +1,204 @@
+{
+  "target": "chicherin1919no43",
+  "schema_version": 1,
+  "title": "Petrograd to Litvinov (Copenhagen), series 43 (1919-12-09)",
+  "documents": [
+    {
+      "id": "12151",
+      "read": "read in part",
+      "date": "1919-12-09",
+      "year": 1919,
+      "shelfmark": "CAW-WBH I.301.8.653/2, PDF pp. 65–66 (Station 1, L. 896, Cpl. K. Wilner, 9 December 1919 06:45).",
+      "country": "Soviet Russia",
+      "route": "Petrograd (NKID) → Maxim Litvinov (Copenhagen)",
+      "language": "Russian in Latin transliteration (w for Cyrillic v)",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear radio header and Polish operator break-off note survive. No printed copy of this dispatch was located."
+      },
+      "length": {
+        "tokens": 335,
+        "distinct": 25,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=65",
+        "corrections": 3,
+        "notes": "page065.txt and page066.txt record all 67 received five-letter groups (335 letters); initial blind reading is in initial/blind_transcription.txt with three ink-verified changes in collation.tsv; ciphertext.txt appends 33 '?' cells for the break-off to restore the 16x23 = 368 cell grid of indicator 20368."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Single columnar transposition (width 23, indicator 20368) of Latin-script Russian using 'w' for Cyrillic 'в' and 'x' as separator; 335 of 368 cells received before break-off.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 25,
+    "key_order": "not applicable",
+    "word_division": "separator symbol",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "unknown",
+      "used": false,
+      "where": "No prior decipherment or matching key found in Cyphersolver, DVP SSSR Vol. II, DECODE, Cryptiana, ww1ciphers.com, Zenodo, GitHub, or Polish/Russian searches (PRIOR_ART.md). UK HW 12 and Moscow AVP RF remain unchecked."
+    },
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission. No person has checked the full reading yet.",
+    "models": [
+      "Google Gemini 4 Neon",
+      "Google Gemini 4 Carbon"
+    ],
+    "tools": [
+      "Columnar transposition simulated-annealing solver (w->v normalized, x-masked out-of-sample Russian 4-gram LM) inspired by tttzqw with Gemini 4 Carbon"
+    ],
+    "first_date": "2026-12-27",
+    "last_date": "2026-12-27"
+  },
+  "solution": [
+    {
+      "date": "2026-12-27",
+      "kind": "transcription",
+      "what": "Transcribed all 67 received groups (335 letters) blind from native scans of CAW I.301.8.653/2 pp. 65–66 before key search (initial/blind_transcription.txt).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "Screened widths 12–30 with locked 3-row blind holdout and five letter-shuffled controls, recovering contiguous width-23 column blocks via simulated annealing and unwrapping them across the two unreceived '?' columns by language-model reading (21 columns fixed by evidence; 2 unreceived '?' columns exchangeable without loss).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "transcription",
+      "what": "Collated all 67 groups cell by cell on native crops of pp. 65–66, recording three ink-verified corrections in collation.tsv while retaining eowbo at group 60.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "reading",
+      "what": "Built full 368-cell replay, alignment.tsv, reading_ru.md, and translation_en.md: 26 of 65 cipher words exact (40.0% overall; 26 of 32 = 81.2% among intact words), with all 39 holes bracketed 1-to-1, every zero-letter/multi-repair guess and possible proper name marked with [?], and konkretno + [stop] separated cleanly at 255:268.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "literature search",
+      "what": "Checked all key and order files across targets/ on upstream/main (zero matches), DVP SSSR Vol. II, DECODE, Cryptiana, ww1ciphers.com, Zenodo, GitHub, and Polish/Russian literature (PRIOR_ART.md); no prior reading found.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "verification",
+      "what": "Internal model review and checks: blind re-transcription of all 67 groups (332/335 agreement), replay.py --check, check_order.py (2,000 random width-23 orders and 253 swaps), locked 3-row blind holdout, and five shuffled-ciphertext solver controls.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Width-23 column order recovered from 335 of 368 received letters: ciphertext-only simulated annealing recovered the contiguous column blocks (beating five letter-shuffled controls by +0.231 and scoring -1.281 on a locked 3-row holdout), and language-model reading across the two one-letter '?' gaps unwrapped the blocks; 21 wire columns are fixed by evidence and 2 unreceived '?' columns are exchangeable without loss.",
+    "key_evidence": "Locked 3-row blind holdout (-1.281 vs random -1.968), five letter-shuffled solver controls (+0.231 margin), 2,000 random width-23 orders (z = 11.34 on DVP IV–VI model; reproduced on Stomoniakov Wikipedia corpus in check_order.py), and historical consistency with Julian Marchlewski's early December 1919 Mikaszewicze talks.",
+    "key_file": "key.json",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.4,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "26 of 65 cipher words exact as received (measured in alignment.tsv and replay.py; 26 of 32 = 81.2% among words untouched by the 33-cell break-off); 39 holes (33 words hit by the unreceived tail and 6 single-copy slips). Name/word delimiters ('x') and clear routing text are excluded.",
+    "verification": [
+      "key confirms",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-27",
+      "verdict": "not applicable",
+      "notes": "Single columnar transposition permutes positions rather than substituting symbols, so docs/_validate.py cannot score it. Verified internally by replay.py --check, check_order.py (2,000 random orders and 253 swaps), locked 3-row holdout, and five shuffled-ciphertext solver controls (controls.json)."
+    },
+    "provenance": "contributed",
+    "gaps": [
+      {
+        "item": "33 unreceived trailing cells hitting 33 words across plaintext columns 14 and 22 plus row 15 column 3",
+        "blocker": "illegible",
+        "detail": "Petrograd broke off transmission after group 67 ('st. ptg nagle przerwala nadawanie'); no second reception or retransmission was found in CAW I.301.8.653 or 665/1."
+      },
+      {
+        "item": "6 single-copy Morse or copying-slipped words on intact positions (mardlewskii, mukermanom, eerlin, weinbengu, ab, obmeme), including conjectural names [?Zuckermann] and [?Weinberg]",
+        "blocker": "needs-physical-access",
+        "detail": "Ink readings are verified on the sole surviving Station 1 sheet; UK TNA HW 12 or the Moscow AVP RF sending copy is required to confirm original spellings and identities."
+      }
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-27",
+        "note": "AI-assisted ciphertext-only recovery of the 23-column order and partial reading (read and packaged with Google Gemini 4 Neon; internal model review by Google Gemini 4 Carbon)."
+      },
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "note": "Catalogued the Polish intercept (catalogue 12151)."
+      },
+      {
+        "who": "gemini4carbon",
+        "role": "pointer",
+        "note": "Stomoniakov columnar transposition solver pattern and Russian Wikipedia corpus reused in check_order.py (tttzqw with Gemini 4 Carbon)."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "12151",
+        "label": "Catalogue 12151 · 1919-12-09 · Petrograd (NKID) → Maxim Litvinov (Copenhagen)",
+        "state": "read in part",
+        "language": "ru",
+        "clear_markup": ">",
+        "transcription": [
+          "page065.txt",
+          "page066.txt",
+          "ciphertext.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading_ru.md",
+        "translation": "translation_en.md",
+        "summary": "Secret wire on Polish-Soviet Red Cross and exchange contacts: a heavily restored opening states the possible name [?Marchlewski] [?agreed] with the possible name [?Zuckermann] (marked guess), who [is going] to [?Berlin] to [?hand over] to the possible name [?Weinberg] (marked guess) [...] to [?Poland]; the Poles asked Moscow not to [?send] radio [about] this lest the Entente [?find out]; asks Litvinov to [inform] specifically on [an exchange] [?of Frenchmen], [?Dutchmen], etc., and promises word on what [?England] [?demands] for a transit pass [?of medical supplies].",
+        "cipher_words": 65,
+        "holes": 39,
+        "read_share": 0.4,
+        "note": "23-column order (21 columns fixed by evidence; 2 unreceived '?' columns exchangeable without loss); 26 of 65 cipher words exact overall, 26 of 32 exact among intact words."
+      }
+    ]
+  }
+}
