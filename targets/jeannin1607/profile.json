@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "jeannin1607",
-      "read": "read",
+      "read": "read in part",
       "shelfmark": "BnF Français 3516",
       "date": "1607",
       "year": 1607,
@@ -177,7 +177,7 @@
       "technique": [
         "key-structure hypothesis"
       ],
-      "what": "Order of the code (recount/structure.py): the barred numbers run in initial-letter blocks (21-27 g, 38-52 i/j, 53-58 l, 68-77 m, 84-90 n, 94-98 o), the dotted numbers 59-83 a and 84-89 b, the dotted letters are e-words, the comma signs c/d words. Built from corroborated values only; each value seen once placed by its neighbours without the gloss: 16 of 20 fit (all nine testable barred numbers but barred 8 princ; dotted 69 aduis, 84 bruxelles; dotted iii, k, o, r; q-comma conseil). Not fitting: barred 8 (princ, between faut and guerre), dotted 5, 56 and 83, which are titles and names (the low dotted numbers hold persons: 11, 15, 20, 21, 22, 38).",
+      "what": "Order of the code (recount/structure.py): the barred numbers run in initial-letter blocks (corroborated anchors: 23 g, 41-52 i/j, 53-58 l, 68-71 and 76-77 m, 84-85 n, 94-98 o), the dotted numbers 59-82 a and 88-89 b, the dotted letters are e-words, the comma signs c/d words. Built from corroborated values only; of the 28 values seen once, 20 are testable, each placed by its neighbours without the gloss: 16 of 20 fit (all nine testable barred numbers but barred 8 princ; dotted 69 aduis, 84 bruxelles; dotted iii, k, o, r; q-comma conseil). Not fitting: barred 8 (princ, between faut and guerre), dotted 5, 56 and 83, which are titles and names (the low dotted numbers hold persons: 11, 15, 20, 21, 22, 38).",
       "result": "worked"
     },
     {
@@ -186,7 +186,7 @@
       "technique": [
         "key-structure hypothesis"
       ],
-      "what": "Dotted 68, no value in attempt_fauxnatty/ (glossed ma at 196.03.12 and amis at 198.17.21): it lies in the a-block of the dotted numbers (65 armes, 69 aduis), so amis; recount/key_project.tsv. At 196.03.12 the gloss ma is barred 68 (ten places): dots for the bar, a slip, still a hole. Henri IV +1 word.",
+      "what": "Dotted 68, no value in attempt_fauxnatty/ (glossed ma at 196.03.12 and amis at 198.17.21): it lies in the a-block of the dotted numbers (corroborated neighbours 65 armes and 73 auoir; 69 aduis is itself seen once), so amis; recount/key_project.tsv. At 196.03.12 the gloss ma is barred 68 (ten places): dots for the bar. Henri IV +1 word in the first run; in the strict recount (below) both words stay holes.",
       "result": "worked"
     },
     {
@@ -195,7 +195,7 @@
       "technique": [
         "other"
       ],
-      "what": "Doubtful signs looked at again on the Gallica IIIF image (openapi.bnf.fr, views 148, 151, 193; AI agent, gloss visible): 148.10.4 matches the p of Lasry's chart (4-shaped head, long descender), as Lasry's reading has trop: settled, +1 Villeroy word. 148.05.23 is the two-minim u (uoit; the gloss writer first wrote voiant, then soit): a slip. 151.20.10 fh is an h with a crossed ascender, glossed d (entendent), one place. 151.21.14 a plain c or a gamma, and 193.05.23 at the gutter: not settled.",
+      "what": "Doubtful signs looked at again on the Gallica IIIF image (openapi.bnf.fr, views 148, 151, 193; AI agent, gloss visible): 148.10.4 matches the p of Lasry's chart (4-shaped head, long descender), as Lasry's reading has trop: settled by an AI image check, gloss visible; no human call; +1 Villeroy word. 148.05.23 is the two-minim u (uoit; the gloss writer first wrote voiant, then soit): a slip. 151.20.10 fh is an h with a crossed ascender, glossed d (entendent), one place. 151.21.14 a plain c or a gamma, and 193.05.23 at the gutter: not settled.",
       "result": "partial"
     },
     {
@@ -204,13 +204,23 @@
       "technique": [
         "other"
       ],
-      "what": "Final count (recount/counts.txt): Villeroy 745/780 (0.955), Henri IV 1,509/1,566 (0.964), together 2,254/2,346 (0.961); repository measure 0.956 and 0.962. Remaining holes: 70 words on clerk's slips, 9 signs in doubt, 8 words on signs with no value, 4 commun(e) on a second value of gComma, 1 word left out. Class moved from read in part to read. No new held-out test: the freeze would have to reach GitHub before the measure, which this session cannot push.",
+      "what": "Count of the first run, values seen once counted (now recount/counts_if_singles.txt): Villeroy 745/780 (0.955), Henri IV 1,509/1,566 (0.964), together 2,254/2,346 (0.961). Class moved from read in part to read; reverted the same day (next step). No new held-out test: the freeze would have to reach GitHub before the measure, which this session cannot push.",
       "result": "worked"
     },
-    {"date": "2026-12-28", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 6335 tokens, 165 types, fr-1750-nospace order 4: reading -2.181 per letter; random keys -4.295 (z 8.9); key annealed onto shuffled ciphertext best -2.855 (mean -2.878, z 52.9); annealer on the real text -2.221. Verdict: pass.", "result": "worked"}
+    {"date": "2026-12-28", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 6335 tokens, 165 types, fr-1750-nospace order 4: reading -2.181 per letter; random keys -4.295 (z 8.9); key annealed onto shuffled ciphertext best -2.855 (mean -2.878, z 52.9); annealer on the real text -2.221. Verdict: pass.", "result": "worked"},
+    {
+      "date": "2026-12-28",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Claims review (a separate read-only AI agent) and revert, under the maintainer's delegation of 20 Dec 2026: the class read is not earned, because the values seen once were marked provisional by both contributors who set them and the code-order check is inferred (grade I). recount/recount.py --strict keeps values seen once (barred 90 included) as holes: Villeroy 738/780 (0.946, trop kept), Henri IV 1,483/1,566 (0.947), together 2,221/2,346 (0.947); the earlier figure, 2,254/2,346, kept as recount/counts_if_singles.txt. Holes recounted: 38 words on values seen once (193.12.7 gens de guerre among them, of uncertain extent, no longer a slip), 67 clerk's slips (84 and 54 without their bar included), 12 illegible (gutter fragments included), 3 on signs with no value (barred 5, plain c), 4 commun(e), 1 left out. Every gap has an outside blocker, so plain read in part, not the open-avenues tier. Credits of EscalatorStudios (PR #270) and of fauxnatty (key extended) added from their own records.",
+      "result": "partial"
+    },
+    {"date": "2026-12-28", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation rerun on the strict holes (docs/_validate.py, validation.tsv from recount/mk_validation.py): 6282 tokens, 138 types, fr-1750-nospace order 4: reading -2.183 per letter; random keys -4.371 (z 9.3); key annealed onto shuffled ciphertext best -2.933 (mean -2.963, n = 6, p = 0.143, a weak control); annealer on the real text -2.379. Verdict: pass.", "result": "worked"}
    ],
-  "outcome": {"validation": {"date": "2026-12-28", "model": "fr-1750-nospace", "file": "validation.tsv", "tokens": 6335, "types": 165, "tokens_per_type": 38.39, "score": -2.181, "nulls": {"random keys": {"n": 200, "mean": -4.295, "sd": 0.237, "max": -3.779, "z": 8.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.878, "sd": 0.013, "max": -2.855, "z": 52.9, "p": 0.1429}}, "power": -2.221, "verdict": "pass", "notes": "claimed per-occurrence score -2.197; polyphony 0.0; 546 unread tokens left out; annealer on the real text from random keys reached -2.221"}, 
-    "class": "read",
+  "outcome": {"validation": {"date": "2026-12-28", "model": "fr-1750-nospace", "file": "validation.tsv", "tokens": 6282, "types": 138, "tokens_per_type": 45.52, "score": -2.183, "nulls": {"random keys": {"n": 200, "mean": -4.371, "sd": 0.236, "max": -3.76, "z": 9.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.963, "sd": 0.017, "max": -2.933, "z": 46.8, "p": 0.1429}}, "power": -2.379, "verdict": "pass", "notes": "rerun on the strict holes (recount/holes.tsv, recount.py --strict) after the claims review; claimed per-occurrence score -2.193; polyphony 0.0; 599 unread tokens left out; annealer on the real text from random keys reached -2.379; the shuffled-refit null has n = 6 (p = 0.143), a weak control"}, 
+    "class": "read in part",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
     "parts": [
@@ -223,8 +233,8 @@
       {
         "label": "Both whole letters (ff. 86r-88r, 112r-116v)",
         "method": "key recovered based on adjacent plaintext",
-        "extent": "complete",
-        "basis": "Lasry's key extended from the period gloss by Brice Dudout (rest/) and fauxnatty (attempt_fauxnatty/); recount of 28 Dec 2026 by the README word rule (recount/): 2,254 of 2,346 cipher words."
+        "extent": "partial",
+        "basis": "Lasry's key with EscalatorStudios' additions, extended from the period gloss by Brice Dudout (rest/) and fauxnatty (attempt_fauxnatty/); strict recount of 28 Dec 2026 (recount/recount.py --strict, values seen once as holes): 2,221 of 2,346 cipher words (0.947)."
       }
     ],
     "method_basis": "George Lasry's report PDF (24 Oct 2026, lasry/report/): ciphertext-only No; his key with the plaintext beside the cipher (key recovered based on adjacent plaintext).",
@@ -241,6 +251,13 @@
         "note": "with ChatGPT Astra 6 and Anthropic Opus 5.5; BnF cipher research",
         "date": "2026-10-10",
         "source": "BnF cipher research (report sent to Daniel Bourdeau, 13 Oct 2026)"
+      },
+      {
+        "who": "escalatorstudios",
+        "role": "key corrected",
+        "note": "with ChatGPT/Codex and Python, by their own account: sign-by-sign collation of selected passages (f. 87r, f. 113r, f. 116v) with the print, adding six corroborated values to Lasry's chart (barred 3, 50, 97; dotted 11, 15, 20) and barred 90 as a provisional value (key_additions.md, CONTRIBUTION_NOTE.md, verify.py)",
+        "date": "2026-11-05",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/270"
       },
       {
         "who": "vandergalien",
@@ -272,9 +289,16 @@
         "role": "transcription",
         "note": "second sign transcription of all fifteen pages, English translation of both letters, list of sign differences from rest/signs.txt, comparison with the 1656 and 1875 page images; AI-assisted with OpenAI Codex and Anthropic Claude (attempt_fauxnatty/)",
         "date": "2026-12-22"
+      },
+      {
+        "who": "fauxnatty",
+        "role": "key corrected",
+        "note": "key extended from the gloss on all fifteen pages (attempt_fauxnatty/key_added.tsv), values seen once marked single and counted as holes",
+        "date": "2026-12-22",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/3411"
       }
     ],
-    "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch B): confirmed. Only 2/15 pages deciphered (+2 in part). Interlinear on ff86 and 112. Jeannin negotiations 1607 printed (Negociations du president Jeannin, 1656) - likely in print. 22 Dec 2026: the eleven open pages added in rest/. A second reading of both whole letters, with English translations, is in attempt_fauxnatty/. 28 Dec 2026, escalation pass by this project: recount of both whole letters by the README word rule (recount/), key order check, image checks; class read.",
+    "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch B): confirmed. Only 2/15 pages deciphered (+2 in part). Interlinear on ff86 and 112. Jeannin negotiations 1607 printed (Negociations du president Jeannin, 1656) - likely in print. 22 Dec 2026: the eleven open pages added in rest/. A second reading of both whole letters, with English translations, is in attempt_fauxnatty/. 28 Dec 2026, escalation pass by this project: recount of both whole letters (recount/), key order check, image checks; class read set, then reverted to read in part the same day after the claims review (values seen once stay holes; strict count 2,221 of 2,346).",
     "first_break": false,
     "key_file": [
       "lasry_p084_1.png",
@@ -294,7 +318,7 @@
         "translation": "lasry/report/translation_excerpt.md",
         "language": "fr",
         "read_share": 0.986,
-        "state": "read",
+        "state": "read in part",
         "note": "George Lasry's report PDF (24 Oct 2026), extracted to lasry/report/ (lasry_pdf_extract.py): his full Readable text by folio is the reading; he gives a translation of the excerpt only (lasry/report/translation_excerpt.md), no full translation. Report status: 2/15 pages transcribed; 2 more in part; 2/15 pages deciphered; 2 more in part. Measured 24 Oct 2026: whole text 0.986 (v10_relabel.measure, 689 words); deciphered passages alone 0.968 (394 words, 10 unread groups, 3 doubtful words; a bare ? counted as unread). State: read in part. 28 Dec 2026: his passages read at 0.985 of their words; they are part of the two whole letters counted below, which carry the read bar for the document.",
         "reading_review": {
           "grade": "B",
@@ -312,7 +336,7 @@
         "reading": "rest/reading.txt",
         "translation": "attempt_fauxnatty/translation_ff87v-88r_112v-116v.md",
         "language": "fr",
-        "state": "read",
+        "state": "read in part",
         "read_share": 0.964,
         "cipher_words": 1855,
         "holes": 67,
@@ -324,7 +348,7 @@
           "note": "The eleven pages read as sentences in French and in the English of attempt_fauxnatty. 1,793 of 1,855 words are given whole by the key; five of these rest on signs that the second transcription reads otherwise (volontiers, assurer, nous, les, ma)."
         },
         "summary": "Villeroy asks what the States will do with the cautionary towns, Prince Maurice and their government if there is peace, and says that France will not go beyond 375,000 livres nor enter open war with Spain. Henri IV doubts that Spain will accept the terms, prefers a long truce to nothing, distrusts the king of England, will not carry the cost of the war alone, and proposes a defensive league with the States and a second, secret and offensive one.",
-        "note": "Already deciphered at the time and in print (1656, 1819, 1875). 1,855 cipher words: 1,793 given whole by the key, 26 worded from the gloss, 11 with letters supplied, 25 slips of the cipher clerk. By the word rule 1,793 of 1,855 = 0.967. The share given here, 1,788 of 1,855 = 0.964, leaves out five words that rest on signs the second transcription reads otherwise (attempt_fauxnatty/differences_from_rest.md, section 1). Kept at read in part: with every value seen only once left out, the count of the second transcription for these pages is 1,655 of 1,751 = 0.945. The English was made from the second French reading (fauxnatty, PR #3411); its header lists the five places where the two readings differ in sense. In reading.txt <a:b> = the sign gives a, the gloss has b; ~a:b~ = slip of the clerk. 28 Dec 2026: filed as read, as are the two whole letters it is part of (recount/); 1,788 of 1,855 = 0.964 meets the bar."
+        "note": "Already deciphered at the time and in print (1656, 1819, 1875). 1,855 cipher words: 1,793 given whole by the key, 26 worded from the gloss, 11 with letters supplied, 25 slips of the cipher clerk. By the word rule 1,793 of 1,855 = 0.967. The share given here, 1,788 of 1,855 = 0.964, leaves out five words that rest on signs the second transcription reads otherwise (attempt_fauxnatty/differences_from_rest.md, section 1). Kept at read in part: with every value seen only once left out, the count of the second transcription for these pages is 1,655 of 1,751 = 0.945. The English was made from the second French reading (fauxnatty, PR #3411); its header lists the five places where the two readings differ in sense. In reading.txt <a:b> = the sign gives a, the gloss has b; ~a:b~ = slip of the clerk. Read in part: Brice Dudout's own record declines \"read\" (rest/REST.md: \"One reader only, so this is not offered as read\"), and the two whole letters it is part of are read in part on the strict recount (recount/)."
       },
       {
         "doc": "jeannin1607",
@@ -335,18 +359,18 @@
         "translation": "attempt_fauxnatty/translation_villeroy.md",
         "language": "fr",
         "cipher_markup": "**",
-        "read_share": 0.956,
-        "state": "read",
+        "read_share": 0.95,
+        "state": "read in part",
         "summary": "Instructions for Dutch negotiations with Spain, protecting the States and their French alliance, and the limits on French aid.",
-        "note": "Recount of 28 Dec 2026 by this project (recount/recount.py, README word rule): 745 of 780 cipher words (95.5%) on the contributor's word division; repository measure on recount/reading_villeroy.md 785 of 821 (0.956). Moved: seven words on values seen once and trop (148.10.4, settled on the image). The contributor's own count, values seen once as holes, stays in attempt_fauxnatty/reading_villeroy.md: Repository v10_relabel.measure_text: 779/821 counted cipher words, share 0.949. Strict count 737/780 (94.49%). The complete sign and decryption files contain both letters by view. AI-assisted comparison with one selected glyph confirmed by the contributor (151.19.21); full human sign review pending.",
+        "note": "Strict recount of 28 Dec 2026 by this project (recount/recount.py --strict, values seen once as holes): 738 of 780 cipher words (94.6%) on the contributor's word division; repository measure on recount/reading_villeroy.md 780 of 821 (0.950). Moved against the contributor's count: trop (148.10.4, settled by an AI image check). If values seen once were counted: 745 of 780 (recount/counts_if_singles.txt). The contributor's own count, values seen once as holes, stays in attempt_fauxnatty/reading_villeroy.md: Repository v10_relabel.measure_text: 779/821 counted cipher words, share 0.949. Strict count 737/780 (94.49%). The complete sign and decryption files contain both letters by view. AI-assisted comparison with one selected glyph confirmed by the contributor (151.19.21); full human sign review pending.",
         "cipher_words": 821,
-        "holes": 36,
+        "holes": 41,
         "reading_review": {
           "grade": "B",
           "by": "escalation pass of 28 Dec 2026 (AI agent, for the maintainers); not a person",
           "reader_kind": "model",
           "date": "2026-12-28",
-          "note": "The recount reading read again as French sentences against the English of attempt_fauxnatty; the words moved out of brackets are the ones the key now gives (holes in recount/holes.tsv). Earlier review: Whole French text and English read. Running sentences on the talks with the States, the cautionary towns and the limits of French aid. 42 of 821 counted words are holes (clerk's slips, values seen once, signs in doubt); the period gloss gives most of them, and they stay in brackets."
+          "note": "The recount reading read again as French sentences against the English of attempt_fauxnatty; the strict recount moves no word out of brackets but trop (holes in recount/holes.tsv). Earlier review: Whole French text and English read. Running sentences on the talks with the States, the cautionary towns and the limits of French aid. 42 of 821 counted words are holes (clerk's slips, values seen once, signs in doubt); the period gloss gives most of them, and they stay in brackets."
         }
       },
       {
@@ -358,40 +382,45 @@
         "translation": "attempt_fauxnatty/translation_henri.md",
         "language": "fr",
         "cipher_markup": "**",
-        "read_share": 0.962,
-        "state": "read",
+        "read_share": 0.951,
+        "state": "read in part",
         "summary": "The king accepts the possibility of a long truce, doubts Spanish and English promises, discusses French and allied financing, and proposes defensive and secret offensive leagues.",
-        "note": "Recount of 28 Dec 2026 by this project (recount/recount.py, README word rule): 1,509 of 1,566 cipher words (96.4%) on the contributor's word division; repository measure on recount/reading_henri.md 1,616 of 1,679 (0.962). Moved: 25 words on values seen once and amis (dotted 68, placed by the order of the code). The contributor's own count, values seen once as holes, stays in attempt_fauxnatty/reading_henri.md: Repository v10_relabel.measure_text: 1596/1679 counted cipher words, share 0.951. Strict count 1483/1566 (94.70%). The complete sign and decryption files contain both letters by view. AI-assisted comparison; the contributor identified two of three selected glyphs, with the third unclear. Full human sign review pending.",
+        "note": "Strict recount of 28 Dec 2026 by this project (recount/recount.py --strict, values seen once as holes): 1,483 of 1,566 cipher words (94.7%) on the contributor's word division; repository measure on recount/reading_henri.md 1,596 of 1,679 (0.951). If values seen once were counted: 1,509 of 1,566 (recount/counts_if_singles.txt). The contributor's own count, values seen once as holes, stays in attempt_fauxnatty/reading_henri.md: Repository v10_relabel.measure_text: 1596/1679 counted cipher words, share 0.951. Strict count 1483/1566 (94.70%). The complete sign and decryption files contain both letters by view. AI-assisted comparison; the contributor identified two of three selected glyphs, with the third unclear. Full human sign review pending.",
         "cipher_words": 1679,
-        "holes": 63,
+        "holes": 83,
         "reading_review": {
           "grade": "B",
           "by": "escalation pass of 28 Dec 2026 (AI agent, for the maintainers); not a person",
           "reader_kind": "model",
           "date": "2026-12-28",
-          "note": "The recount reading read again as French sentences against the English of attempt_fauxnatty; the words moved out of brackets are the ones the key now gives (holes in recount/holes.tsv). Earlier review: Whole French text and English read. Running sentences on the truce, the league with the States and the cost of the war. 83 of 1,679 counted words are holes; the period gloss gives most of them, and they stay in brackets. Two of the disputed signs on f. 114r (114r.03.12, 114r.10.23) agree with the contributor on the BnF image."
+          "note": "The recount reading read again as French sentences against the English of attempt_fauxnatty; the strict recount moves no word out of brackets (holes in recount/holes.tsv). Earlier review: Whole French text and English read. Running sentences on the truce, the league with the States and the cost of the war. 83 of 1,679 counted words are holes; the period gloss gives most of them, and they stay in brackets. Two of the disputed signs on f. 114r (114r.03.12, 114r.10.23) agree with the contributor on the BnF image."
         }
       }
     ],
-    "fraction_read": 0.961,
+    "fraction_read": 0.947,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "recount/counts.txt (recount/recount.py, 28 Dec 2026): cipher words of the two whole letters on the second transcription (attempt_fauxnatty/signs.txt, its word division in attempt_fauxnatty/words/), by the README word rule: 745 of 780 (Villeroy, 15 June 1607, ff. 86r-88r) and 1,509 of 1,566 (Henri IV, 8 July 1607, ff. 112r-116v), together 2,254 of 2,346 = 0.961. Clerk's slips, a second value of a sign, signs with no value, signs in doubt and a word left out are holes; key values seen at one place count. The repository measure on recount/reading_*.md: 785 of 821 (0.956) and 1,616 of 1,679 (0.962). Before the recount: 737 of 780 and 1,483 of 1,566 (the contributor's count, values seen once as holes); 0.968 was the share of George Lasry's passages.",
+    "fraction_read_source": "recount/counts.txt (recount/recount.py --strict, 28 Dec 2026): cipher words of the two whole letters on the second transcription (attempt_fauxnatty/signs.txt, its word division in attempt_fauxnatty/words/), by the README word rule with values seen once as holes: 738 of 780 (Villeroy, 15 June 1607, ff. 86r-88r) and 1,483 of 1,566 (Henri IV, 8 July 1607, ff. 112r-116v), together 2,221 of 2,346 = 0.947. Clerk's slips, values seen once (barred 90 included), a second value of a sign, signs with no value, signs in doubt or cut and a word left out are holes. The repository measure on recount/reading_*.md: 780 of 821 (0.950) and 1,596 of 1,679 (0.951). If values seen once were counted: 745 of 780 and 1,509 of 1,566, 2,254 of 2,346 = 0.961 (recount/counts_if_singles.txt; the class read set on that count was reverted the same day). The contributor's own count: 737 of 780 and 1,483 of 1,566; 0.968 was the share of George Lasry's passages.",
     "gaps": [
       {
-        "item": "Clerk's slips: 70 cipher words (27 Villeroy, 43 Henri IV) where the signs give another word or form (reuolution, agent for argent, de for et, au for aux, dots for the bar of 68 ma, ...)",
+        "item": "Values seen once: 38 cipher words at 30 places (7 Villeroy, 31 Henri IV): 28 values set by the contributors from the gloss (36 words; barred 90 nauire included) and dotted 68 amis (2 words); 193.12.7 barred 27, glossed gens de guerre, signs give gens, of uncertain extent (three words)",
         "blocker": "no-key-material",
-        "detail": "The signs are as written; the period gloss and the print give the word. Checked on the image where in question (148.05.23 uoit: the gloss writer himself first wrote voiant); most are marked as slips in rest/ too. No key settles a slip of the time."
+        "detail": "Another letter in the same System A would test the values seen once. Both contributors marked them provisional (attempt_fauxnatty/key_added.tsv: single = one place only, a hole in the count; rest/REST.md; key_additions.md for barred 90). The code-order check (recount/structure.py, inferred, grade I) fits 16 of 20 testable; the four that do not (barred 8 princ; dotted 5, 56, 83) carry 10 of the 36 words; 8 words rest on signs the order cannot test."
       },
       {
-        "item": "Signs in doubt: 9 words (149.02.21, 149.17.8, 151.21.13; 193.05.23, 193.18.22, 195.21.21, 196.22.13, 197.14.22, 199.22.14)",
+        "item": "Clerk's slips: 67 cipher words (28 Villeroy, 39 Henri IV) where the signs give another word or form (reuolution, agent for argent, de for et, au or aui for aux, 84 and 54 without their bar for nous and les, ...)",
+        "blocker": "no-key-material",
+        "detail": "The key is known; the cipher as written is wrong. The period gloss and the print give the word. Checked on the image where in question (148.05.23 uoit: the gloss writer first wrote voiant, then soit); most are marked as slips in rest/ too. No key settles a slip of the time."
+      },
+      {
+        "item": "Signs in doubt or cut: 12 words (149.02.21, 149.17.8, 151.21.13; 193.05.23, 193.18.22, 195.21.21, 196.22.13, 197.14.22, 199.22.14; gutter fragments 193.07.20, 193.11.24, 193.13.24)",
         "blocker": "illegible",
         "detail": "Gutter, paper patch, blot, cramped line ends; looked at again on the Gallica IIIF image on 28 Dec 2026 (151.21.14 a plain c or a gamma, 193.05 at the gutter): not settled. Only a better image or the leaf would settle them; a blind copy is asked for in NOTES.md."
       },
       {
-        "item": "Signs with no value: 5^ and plain c (148.04.12 fruict, 150.14.13-14 cognoistre), plain 84 and 54 written without their bar (151.20.17 nous, 195.26.17 les), gutter fragments (193.07.20, 193.11.24, 193.13.24): 8 words",
-        "blocker": "open-codes",
-        "detail": "Each code is seen at one or two places with no order that places it; another letter in System A would be needed."
+        "item": "Signs with no value: barred 5 (150.14.13, a word not determined) and plain c (148.04.12 fruict, 150.14.14 cognoistre): 3 words",
+        "blocker": "no-key-material",
+        "detail": "Each is seen at one or two places and the order of the code does not place barred 5; another letter in System A would be needed."
       },
       {
         "item": "gComma used for comm- in commun(e): 4 words (192.14.10, 198.14.2, 199.09.11, 199.20.21)",
@@ -404,11 +433,11 @@
         "detail": "Nothing in the cipher."
       }
     ],
-    "key_evidence": "The period's interlinear decipherment on every cipher page and the printed text (Jeannin, Négociations, 1656 and 1875), both outside the key; the held-out page f. 115r of rest/ (0.928 against 0.290 for the best of 200 shuffled keys; the order frozen-then-measured rests on the contributor's record, rest/FREEZE.txt); and the order of the code (recount/structure.py): 16 of 20 values seen once fall in the initial-letter block of their series, with no gloss used. The values added after the f. 115r measure, including every value seen once, are not covered by that test.",
+    "key_evidence": "The period's interlinear decipherment on every cipher page and the printed text (Jeannin, Négociations, 1656 and 1875), both outside the key; the held-out page f. 115r of rest/ (0.928 against 0.290 for the best of 200 shuffled keys; the order frozen-then-measured rests on the contributor's record, rest/FREEZE.txt); and the order of the code (recount/structure.py, inferred): 28 values seen once (36 words); 20 testable against the order of the code, 16 fit; the four that do not (barred 8 princ; dotted 5, 56, 83) carry 10 of the 36 words; 8 words rest on untestable signs; no gloss used. The values added after the f. 115r measure, including every value seen once, are not covered by that test.",
     "codes_open": {
-      "open": 2,
+      "open": 1,
       "total": 110,
-      "tokens_open": 3
+      "tokens_open": 1
     }
   }
 }
