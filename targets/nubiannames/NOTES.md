@@ -58,8 +58,8 @@ One number alone proves little: more than half of all numbers of this size are t
 - D nos. 11 and 24 - read: ⲁ added by the scribe (no. 11), last sign ⲥ for ⲟ (no. 24); checked: decode (against the other copies), image not available (printed edition used)
 
 - C no. 1 - read: ⲱⲝⲉ; checked: image, decode, independent transcription (against D: ⲱⲝⲋ)
-- C nos. 3, 9, 15 - read: ⲋ, or ⲅ; checked: image, independent transcription
-- C no. 4 - read: ⲩⲓⲛⲋ, or ⲩⲛⲋ; checked: image, independent transcription
+- C nos. 3, 9, 15 - read: ⲋ, or ⲅ; checked: image, decode (compared with the other copies), independent transcription
+- C no. 4 - read: ⲩⲓⲛⲋ, or ⲩⲛⲋ; checked: image, decode (compared with the other copies), independent transcription
 - C no. 19 - read: ⲩⲗⲃ, written over another letter; checked: image, decode, independent transcription
 
 ## What was tried on nos. 12-24
