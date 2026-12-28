@@ -35,6 +35,9 @@ The five key-B sheets and how they map to the catalogue:
   Vander Galien posted the key A candidate on 28 December 2026 in
   [#1978](https://github.com/dbourdeau/cyphersolver/pull/1978), where yrasool had posted transcriptions of 6915 and of
   PDF pp. 18, 20, 22, 61 and 63 of part 1 (CC BY 4.0). It is still a candidate: every sheet was used in making it.
+  In the same thread (28 December 2026) yrasool reports a blind fit that gives the same letter as the table for 74 to 85% of the groups of a
+  telegram left out, and proposes 348 = ظ, which the table has no group for (*منتظر* in no. 2582, *ظننده‌یم* in no. 2244): probable, not yet
+  confirmed by Craig. A blind fit of key D (6913, 6912) did not read.
 
 ## The system
 

@@ -103,16 +103,16 @@
    "key extended or corrected",
    "catalogue correction"
   ],
-  "fraction_read": 0.99,
+  "fraction_read": 0.847,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading.md: 98 words, 83 sure, 14 probable, 1 restored.",
+  "fraction_read_source": "reading.md: 83 of 98 words sure; 14 probable and 1 restored are not counted.",
   "first_break": false,
   "verification": [
    "contemporary decipherment",
    "key confirms"
   ],
-  "credits": [
+  "credits": [ {"who": "bourdeau", "role": "pointer", "date": "2026-12-27", "note": "Catalogue entry 13079: the rows without interlinear text."},
    {
     "who": "tomokiyo",
     "role": "key or decipherment used",
@@ -147,7 +147,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "fr",
-    "state": "decoded, not read"
+    "state": "decoded, not read", "cipher_words": 98, "holes": 15, "read_share": 0.847
    }
   ],
   "key_file": "key.tsv",

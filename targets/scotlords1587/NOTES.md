@@ -1,5 +1,7 @@
 # scotlords1587: memoir on Scottish lords declaring for the King, BnF fr. 15972, ff. 40r-41r (catalogue 13079)
 
+Status: decoded, not read (the period decipherment covers the whole memoir; 83 of the 98 words decoded here are sure, 84.7%)
+
 ## Earlier work
 - **Key: Satoshi Tomokiyo**, Cryptiana, "Ciphers of Henry III", section "A Cipher used in Memoires concerning Scotland (Undated)" (henryiii.htm, table henryiii_Scotland.png). He rebuilt the key from the period decipherment of this memoir. We used his table unchanged. It is his work and is not copied here: see it at http://cryptiana.web.fc2.com/code/henryiii.htm
 - **Decipherment: contemporary**, written between the cipher rows by a clerk of the time.
@@ -23,7 +25,7 @@
 - Period gloss, f. 40r last five lines and f. 41r lines 13-17 (second_reading/gloss_copy.txt), with 4 uncertain words.
 
 ## Reading
-98 words in the decoded rows: 83 sure, 14 probable, 1 restored, 0 gaps (sure + probable 0.99). State: decoded, not read. No one outside the project has reviewed it.
+98 words in the decoded rows: 83 sure (84.7%), 14 probable, 1 restored, 0 gaps. Probable and restored words are not counted as read. State: decoded, not read. No one outside the project has reviewed it.
 
 ## Printed?
 One web search (28 Dec 2026) for the title and for phrases of the memoir found no printed text. Teulet's *Relations politiques* and the *Calendars of State Papers, Scotland* were not checked page by page.

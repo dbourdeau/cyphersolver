@@ -80,4 +80,4 @@ The three passages are too short to test a key by themselves: 117 numbers under 
 
 ## Who
 
-D. Bourdeau with Claude: the find in the print, the key, the first draft. Brice Dudout with Claude agents: the originals and the decipherments of the time located, the copy, the test. No image is reproduced; the scans are on the site of the Nationaal Archief.
+Feng-Yi (Hamilton) Wang (agp1p7), PR #4649: the first pull request on these letters (28 December 2026, 16:43 UTC), from the print alone. It has the same 117 numbers, the same rule and the same words; its description says 119, but its file has 117. Its control (10,000 random alphabets, none better) also passes. D. Bourdeau with Claude: the find in the print, the key, the first draft. Brice Dudout with Claude agents: the originals and the decipherments of the time located, the copy, the test. No image is reproduced; the scans are on the site of the Nationaal Archief.

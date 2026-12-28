@@ -6,7 +6,7 @@ Source: Archivum Rakoczianum, Bercsenyi's letters, last volume (ed. Thaly), pp. 
 
 ## Reading
 
-See `reading.md` (Hungarian, spelling normalised) and `translation.md`. All 46 words make sense; no sign is open. 46 signs, one value each (83 = i/j), except two probable slips: 57 for 51 ("Kglm") and 51 for 41 ("kedvetlenseggel"). Ten values rest on a single occurrence (11, 19, 28, 29, 32, 38, 71, 112, 202, 303). "nyughatatlankodnek" replaces the hunt draft's "alkalmatlankodnek".
+See `reading.md` (Hungarian, spelling normalised) and `translation.md`. All 46 words make sense; no sign is open. 44 of 46 follow from the key (95.7%); Kgl[m] and ke[d]vetlenséggel have a corrected letter and count as holes. 46 signs, one value each (83 = i/j), except two probable slips: 57 for 51 ("Kglm") and 51 for 41 ("kedvetlenseggel"). Ten values rest on a single occurrence (11, 19, 28, 29, 32, 38, 71, 112, 202, 303). "nyughatatlankodnek" replaces the hunt draft's "alkalmatlankodnek".
 
 ## Measure (CRITERION.md, hashed before, one pass)
 
@@ -23,7 +23,7 @@ Two solver runs gave degenerate keys (OCR corpus; then a score without a letter-
 
 ## Prior work
 
-A draft of the repository's hunt of 23 December 2026 (print_runs2) is credited. No target folder and no pull request were found. No web search was made here.
+The hunt of Daniel Bourdeau of 23 December 2026 (`research/hunt_2026-12-23/print_runs2/held.json`) had already found the key and noted a draft reading; it is credited, and this is not a first break. No target folder and no pull request were found. No web search was made here.
 
 ## Remaining gaps
 

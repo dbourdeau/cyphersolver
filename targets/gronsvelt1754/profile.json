@@ -172,7 +172,7 @@
  "outcome": {
   "class": "read in part",
   "key": "partial",
-  "method": "key recovered based on plaintext from external sources",
+  "method": "key recovered based on adjacent plaintext",
   "method_basis": "The key was rebuilt by setting the cipher against its own draft in the same volume. The whole text was already in clear there, so nothing unknown is read; the result is a partial key.",
   "contribution": [
    "transcription",

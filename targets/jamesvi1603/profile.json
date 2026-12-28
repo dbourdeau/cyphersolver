@@ -65,7 +65,7 @@
    "exists": "online",
    "where": "Draft key and reading of 22 Dec 2026 in this repository, research/hunt_2026-12-22/paging_bnf2/readings/dutour1603_f57_*",
    "found": "before attempt",
-   "used": false
+   "used": true
   },
   "inputs": [
    "images"
@@ -144,10 +144,10 @@
    "transcription",
    "key extended or corrected"
   ],
-  "fraction_read": 0.971,
+  "fraction_read": 0.957,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading.md: 276 words, 264 sure, 4 probable, 1 restored, 7 gaps",
+  "fraction_read_source": "reading.md: 264 of 276 words sure; 4 probable, 1 restored and 7 gaps are not counted",
   "first_break": false,
   "verification": ["statistical test", "historical consistency"],
   "credits": [
@@ -200,7 +200,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "fr",
-    "state": "decoded, not read"
+    "state": "decoded, not read", "cipher_words": 276, "holes": 12, "read_share": 0.957
    }
   ],
   "key_file": "key.tsv",

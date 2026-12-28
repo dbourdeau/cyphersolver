@@ -1,12 +1,12 @@
 # The Visconde de Asseca, London, to the Visconde de Santarem, 15 October 1828 (catalogue 13090)
 
-Status: read in part (key partial; the preset test was failed, see Measure)
+Status: in progress (decoded, not read: 29 of 42 cipher words sure, 69.0%; key partial; the preset test was failed, see Measure)
 
 Source: Correspondencia do 2.o Visconde de Santarem, vol. I, pp. 419-420 (Internet Archive, correspondenciac01sant, images n448-n449). 191 number groups, checked on the page images. The edition prints no clear text and no key ("Indicifravel").
 
 ## Reading
 
-See `reading.md` (Portuguese) and `translation.md`. 34 of 41 words (82.9%) are read; "prince" is doubtful and counted as open, as a doubtful word is a hole. Six signs stay open (32, 15, 100, 132, 105, 155), plus 190, alone in the clear text.
+See `reading.md` (Portuguese) and `translation.md`. 29 of 42 cipher words (69.0%) are sure. The 13 holes: seven numbers without a value (32, 15, 100, 132, 105, 155, and 190, alone in the clear text), the doubtful "prince", and five words with a letter the key does not give in first place: aos (18 is r everywhere else), houve and Johnson (117 = h, against t three times), parecer (one e missing), obedecesse (written obedececesse). The first count of this folder, 34 of 41, took these five as read and left 190 out.
 
 - 24, 44, 84 and 240: probable nulls, each between two doubled letters.
 - 117 stands for t (3 times) and h (twice): not explained. 18 is s once ("aos"); "parcer" for parecer and "obedececesse" are probable slips.
@@ -27,11 +27,12 @@ The same volume, pp. 439-440, has Asseca's reserved letter no. 23 of 29 October 
 
 ## Prior work
 
-A draft of the repository's hunt of 23 December 2026 (print_runs2) found the key in outline and was not written up; it is credited. No target folder and no pull request were found. No web search was made here; the Franca edition the repository mentions was not seen.
+A draft of the repository's hunt of 23 December 2026 (Daniel Bourdeau, `research/hunt_2026-12-23/print_runs2/held.json`) found the key in outline and was not written up; it is credited, and this is not a first break. No target folder and no pull request were found. No web search was made here; the Franca edition the repository mentions was not seen.
 
 ## Remaining gaps
 
 - The six open signs, and 190: no further evidence in the passage (workable only with a second reader or the letter of 30 May 1829, catalogue 2265, not scanned).
+- To try: 32 as "da" with "prince" short for princeza. The sentence would then be "o que quer é ver se livre da prince[za]; lord Welington já disse aos mentores que a levassem", which gives "a" its noun (review of PR #4688, not tested).
 - The original was not seen; a second reader of the page images is needed.
 
 ## Escalation

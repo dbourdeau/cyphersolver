@@ -17,7 +17,7 @@ else is a hole, also a value whose code has a doubtful figure (`C?` or `P?` in t
 | no. | received | characters | sure | probable | doubtful figure | by place and sense | doubtful | unread | sure share | state |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 8567 | 21 May 1907 | 15 | 14 | 0 | 0 | 1 | 0 | 0 | 93.3 % | read (short-text floor) |
-| 8568 | 23 May 1907 | 31 | 26 | 0 | 2 | 3 | 0 | 0 | 83.9 % | read in part |
+| 8568 | 23 May 1907 | 31 | 25 | 0 | 2 | 4 | 0 | 0 | 80.6 % | read in part |
 | 8570 | 20 Oct 1909 | 163 | 133 | 3 | 0 | 25 | 2 | 0 | 81.6 % | read in part |
 | 8571 | 23 Oct 1909 | 80 | 54 | 0 | 4 | 14 | 6 | 2 | 67.5 % | decoded, not read |
 | 8573 | 6 Jan 1910 | 26 | 15 | 0 | 4 | 3 | 3 | 1 | 57.7 % | decoded, not read |
@@ -107,6 +107,7 @@ Groups that differ from the repository's transcriptions (`[ab]` = doubtful, firs
 Slips on the forms (the figures are clear, the sense wants another code):
 
 - 8568 code 1: 6845 (誥 in V5-025) for 7845 駐 (printed clear text; noted before in the target and in #4461); a hole of the key
+- 8568 code 17: 2774 (probably 欲) where the printed clear text has 敕; the figures are clear, and the place of 敕 in the book is between 效 2882 and 敝 2892. A hole since 28 Dec 2026 (PR #4588)
 - 8568 group 20: the target keeps 30300 as not decided on the image; here 0305 前 with #2596, because the printed clear text has 前
 - 8570 code 70: 3972 for 2972 本 (the clerk underlined it)
 - 8570 code 161: 7756 for 6756 辦
@@ -128,7 +129,7 @@ Conflicts of order that remain: 戰 1965 after 戴 1962 (V2-182); 詫 6817 besid
 ## Credit
 
 The key is the work of Daniel Bourdeau, Andrew Beling, Craig Vander Galien, Luxia (#2596), Vincent Johansson (#4387, #4568) and Brice Dudout (#4461).
-The witnesses of every value are in `key.tsv`. The sure value is not yet in `../../key.tsv`, and comes from the merged pairs of PR #4461 or the printed clear texts, for 3 characters of 8567, 8 characters of 8568, 20 characters of 8570, 10 characters of 8571, 1 character of 8573.
+The witnesses of every value are in `key.tsv`. The sure value is not yet in `../../key.tsv`, and comes from the merged pairs of PR #4461 or the printed clear texts, for 3 characters of 8567, 7 characters of 8568, 20 characters of 8570, 10 characters of 8571, 1 character of 8573.
 All 243 codes of `parallels.tsv` were compared with the values used here: no conflict.
 In 8570 most values by place and sense were proposed first by Luxia (#2596) and Jason Yao (#2182): see the column "first proposed" in `key_changes.tsv`.
 New here: 既 1923, 客 1339, 貝 6361, the slips 本, 辦 and 云, the corrections above, and the doubtful 鈔, 詫異, 惶悚.

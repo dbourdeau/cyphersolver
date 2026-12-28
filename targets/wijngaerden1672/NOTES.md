@@ -40,6 +40,7 @@ Indicator 11, then `46 65 78 97 50 / 76 71 35 76 83 30 30 95 84 47 / 46 94 52 69
 - The indicator, two dotted 1s, was first read as 22; that gives nothing. Of the 24 possible indicators only 11 gives Dutch.
 - No gloss in this volume uses indicator 11: this reading rests on the rule, not on the learned table.
 - The text itself calls Ritz the Chancellor of the Realm. Who he was has not been verified: no source in this folder identifies him, and an earlier guess made from memory has been withdrawn.
+- The clear words around it fit: the envoy had "d'eere gehad van een visite t'ontfangen van den Heer" [the 19 numbers] "die seer wel scheen geinclineert te wesen tot den staet van H. Ho. Mo." (scan 15 left).
 - Nineteen numbers, three words: too short for a statistical test of its own.
 
 ## Differences from the glosses

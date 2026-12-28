@@ -67,7 +67,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Draft of the repository hunt of 23 Dec 2026 (print_runs); no earlier reading known elsewhere",
+   "where": "Draft of the repository hunt of 23 Dec 2026 (print_runs2); no earlier reading known elsewhere",
    "found": "before attempt",
    "used": true
   },
@@ -123,7 +123,7 @@
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "not read",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
   "method_basis": "A solver learned a key on 133 groups; the key was completed by reading the passage, which makes sense as Portuguese.",
@@ -133,14 +133,16 @@
   ],
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading.md: 34 of 41 cipher words read, bracketed signs, supplied words and the doubtful word prince counted as open",
-  "fraction_read": 0.829,
+  "fraction_read_source": "reading.md: 29 of 42 cipher words sure; holes: seven numbers without a value (190 included), the doubtful prince, and five words with a letter the key does not give in first place",
+  "fraction_read": 0.69,
   "verification": [
    "matched control",
    "historical consistency"
   ],
-  "provenance": "project",
+  "provenance": "mixed",
+  "first_break": false,
   "credits": [
+   {"who": "bourdeau", "role": "prior solution", "date": "2026-12-23", "source": "research/hunt_2026-12-23/print_runs2/held.json", "note": "Key recovered from the ciphertext and a draft reading noted on 23 December 2026."},
    {
     "who": "dudout",
     "role": "transcription",
@@ -163,10 +165,12 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "decoded, not read",
     "language": "pt",
     "summary": "Asseca, Dom Miguel's envoy in London, reports that Lord Wellington told the mentors to take the young Queen away, that they took counsel, and that Barbacena decided it was better to stay.",
-    "read_share": 0.829,
+    "read_share": 0.69,
+    "cipher_words": 42,
+    "holes": 13,
     "cipher_markup": "**"
    }
   ],

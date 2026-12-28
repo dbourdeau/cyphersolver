@@ -1,6 +1,6 @@
 # jamesvi1603: unsigned report on James VI, the ministers and the Scottish Catholics, BnF Français 20651, f. 57r (catalogue 13077)
 
-**State: decoded, not read.** 276 words: 264 sure, 4 probable, 1 restored, 7 gaps (97.1 % sure or probable, `reading.md`). No reader outside the work has reviewed it.
+**Status: decoded, not read.** 276 words: 264 sure (95.7 %), 4 probable, 1 restored, 7 gaps (`reading.md`). Only sure words are counted. No reader outside the work has reviewed it.
 
 One page, 26 lines, wholly in cipher, endorsed *Dup.ta*. No writer, addressee or date. It is bound with the papers of the baron du Tour, French ambassador in Scotland, between letters of February and March 1603.
 
