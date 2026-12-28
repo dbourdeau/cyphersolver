@@ -22,18 +22,19 @@
     "location": [
      "none"
     ],
-    "source": "Recovered and verified across 879 cipher tokens in 7 telegrams (13 cipher passages interspersed with clear Spanish)."
+    "source": "No contemporary decipherment on the 11 scanned sheets; Roberto Narváez (2015) notes delivering unpublished decipherments of 16/18 telegrams of exp. 9288 to SEDENA on 7 Dec 2013 (not seen here)."
    },
    "length": {
     "tokens": 879,
-    "distinct": 28,
+    "distinct": 33,
     "unit": "symbols",
     "measured": true,
     "file": "transcription.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Transcribed from high-resolution renders of Memórica México scans of AHSEDENA XI/481.4/9288 (PDF pp. 2, 11, 15, 16, 17) and XI/481.4/10846 (PDF pp. 6-7, 12-15).",
+    "source": "Transcribed from high-resolution renders of Memórica México scans of AHSEDENA XI/481.4/9288 (PDF pp. 2, 11, 15, 16, 17) and XI/481.4/10846 (PDF pp. 6-7, 12-15); collated against Brice Dudout's independent transcription (870/879 initial agreement, 9 sheet-verified token corrections).",
+    "corrections": 9,
     "image_quality": "good"
    }
   }
@@ -41,11 +42,12 @@
  "system": {
   "types": [
    "homophonic",
+   "polyphonic",
    "monoalphabetic"
   ],
-  "summary": "Two-digit numerical substitution (12-95, 26 mapped entries including digraph 62=ll and homophones 26/86=y and 38/39=t), period- or hyphen-separated without word divisions, interspersed with clear Spanish.",
+  "summary": "Two-digit numerical substitution (12-95, 27 mapped entries including digraph 62=ll, homophones 32/42=a, 26/45/86=y, 38/39=t, and polyphones 45=u/y, 74=g/n), period- or hyphen-separated without word divisions, interspersed with clear Spanish.",
   "symbol_kind": "digits",
-  "distinct_symbols": 26,
+  "distinct_symbols": 27,
   "diacritics": {
    "used": false
   },
@@ -63,16 +65,17 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
-   "used": false,
-   "where": "Checked dbourdeau/cyphersolver catalogue.json, targets/, PRs, and issues on 2026-12-28. Roberto Narváez (Historia Mexicana 65/2, 2015) read other Sept 1869 telegrams in Larrañaga's key, but none of these seven telegrams; catalogue #13019 notes an unpublished screening draft from 21 Dec 2026."
+   "exists": "partial",
+   "found": "after reading",
+   "used": true,
+   "where": "Roberto Narváez published Larrañaga's key table in Historia Mexicana 65/2 (2015), p. 856 (https://doi.org/10.24201/hm.v65i2.3164), covering 22 of our original 26 values plus 42=a, 45=y, and 74=n (26, 38, 62, 92 are not in his table). He also reports deciphering 16 of the 18 telegrams of AHSEDENA exp. 9288 and submitting the results to SEDENA on 7 Dec 2013 (unpublished, not seen here; likely covers T1-T5, while T6-T7 are from exp. 10846). Catalogue #13019 also notes an unpublished screening draft from 21 Dec 2026."
   },
   "inputs": [
-   "images"
+   "images",
+   "published key"
   ],
-  "attack": "ciphertext-only",
-  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival decipherment and verification; AI collaborator (Gemini) downloaded AHSEDENA XI/481.4/9288 and XI/481.4/10846 from Memórica México, transcribed all 11 pages (7 telegrams, 879 tokens), verified the 26-entry numerical key, and ran replay and 5,000-trial permutation controls.",
+  "attack": "published key",
+  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival decipherment and verification; AI collaborator (Gemini) downloaded AHSEDENA XI/481.4/9288 and XI/481.4/10846 from Memórica México, transcribed all 11 pages (7 telegrams, 879 tokens), reconciled the 27-entry key with Narváez (2015, p. 856) and Brice Dudout's independent collation (PR #4721), and ran replay and 5,000-trial permutation controls.",
   "models": [
    "Gemini"
   ],
@@ -80,9 +83,9 @@
    "targets/larranaga1869/replay.py",
    "targets/larranaga1869/control.py"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-28",
-  "last_date": "2026-12-28"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -98,29 +101,38 @@
     "frequency analysis",
     "repeat/pattern analysis"
    ],
-   "what": "Transcribed all 879 tokens across 13 interspersed cipher passages in 7 telegrams and verified all 26 key values (including digraph 62=ll and homophones 26/86=y, 38/39=t).",
+   "what": "Transcribed all 879 tokens across 13 interspersed cipher passages in 7 telegrams and reconstructed 26 key values from ciphertext-only (including digraph 62=ll and homophones 26/86=y, 38/39=t).",
    "result": "worked"
   },
   {
-   "date": "2026-12-28",
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Collated against Brice Dudout's independent transcription (870/879 initial agreement), verified 9 sheet token corrections and 'Gral Eguiluz' (T7) on high-resolution renders, and reconciled key.tsv and replay.py with Roberto Narváez's published table (Historia Mexicana 65/2, 2015, p. 856: adding 42=a and polyphones 45=y, 74=n, while retaining 26=y, 38=t, 62=ll, 92=z absent from his table).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
    "kind": "control",
    "technique": [
     "statistical test"
    ],
-   "what": "Verified mechanical replay (877/879 mapped, 0.0% unmarked diff) and 5,000-trial Spanish trigram permutation control (Z = +9.57, 0/5000).",
+   "what": "Verified mechanical replay (872/879 mapped, 861 exact + 3 polyphony = 99.1% on mapped units, 0.0% unmarked diff) and 5,000-trial Spanish trigram permutation control (Z = +8.53, 0/5000).",
    "result": "worked"
   }
  ],
  "outcome": {
   "class": "read",
   "key": "recovered",
-  "first_break": true,
-  "method": "key recovered from ciphertext-only",
-  "method_basis": "All 26 entries of Larrañaga's two-digit numerical key were recovered and verified across 879 cipher tokens in seven telegrams (June 1869 - Jan 1870), confirmed by a 5,000-trial Spanish trigram permutation control (Z = +9.57, 0/5000).",
+  "first_break": "unpublished prior",
+  "method": "read with known key",
+  "method_basis": "Initial 26-entry key was recovered from ciphertext-only across 879 tokens, then reconciled with Roberto Narváez's published table of Larrañaga's key (Historia Mexicana 65/2, 2015, p. 856), which already contained 22 of those values plus 42=a, 45=y, and 74=n, while this corpus extends the key with 26=y, 38=t, 62=ll, and 92=z.",
   "key_file": "key.tsv",
   "contribution": [
    "transcription",
-   "key recovered"
+   "key extended or corrected"
   ],
   "credits": [
    {
@@ -130,42 +142,67 @@
     "note": "Catalogue entry 13019 and screening note from the hunt of 21 Dec 2026"
    },
    {
+    "who": "narvaez",
+    "role": "key or decipherment used",
+    "date": "2015",
+    "source": "https://doi.org/10.24201/hm.v65i2.3164",
+    "note": "Published Larrañaga's key table in Historia Mexicana 65/2 (2015), p. 856 (22 of the original 26 values plus 42=a, 45=y, 74=n)"
+   },
+   {
+    "who": "narvaez",
+    "role": "prior solution",
+    "date": "2013-12-07",
+    "source": "https://doi.org/10.24201/hm.v65i2.3164",
+    "published": false,
+    "covers": "AHSEDENA exp. 9288 (16 of 18 telegrams, likely including T1-T5)",
+    "note": "Submitted unpublished decipherments of 16/18 telegrams of exp. 9288 to SEDENA on 7 Dec 2013 (not seen here)"
+   },
+   {
     "who": "agp1p7",
     "role": "solution",
     "date": "2026-12-28",
-    "note": "Full 879-token transcription across 7 telegrams, 26-entry key verification, Spanish reading, English translation, replay, and 5,000-trial control, with Gemini"
+    "note": "Full 879-token transcription across 7 telegrams, key verification and extension (26=y, 38=t, 62=ll, 92=z), Spanish reading, English translation, replay, and 5,000-trial control, with Gemini"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-28",
+    "source": "PR #4721",
+    "note": "Independent collation of all 7 telegrams (870/879 initial agreement), 9 sheet-verified token corrections, Gral Eguiluz reading in T7, and Narváez (2015) key/prior-work references"
    }
   ],
-  "fraction_read": 0.9977,
+  "fraction_read": 0.992,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "877 of 879 cipher tokens decoded verbatim by key.tsv (2 unmapped single-occurrence telegraphist slips: 11, 72).",
+  "fraction_read_source": "872 of 879 cipher tokens mapped by key.tsv (861 exact + 3 polyphony = 864/872 = 99.1% on mapped units; 7 unmapped single/double-occurrence telegraphist slips: 11, 14, 46, 59 x2, 70, 72).",
   "verification": [
    "statistical test",
-   "historical consistency"
+   "historical consistency",
+   "key confirms",
+   "independent verification"
   ],
   "validation": {
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "model": "5,000-trial Spanish character-trigram permutation control (control.py)",
    "file": "decryption.txt",
    "tokens": 879,
-   "types": 28,
-   "tokens_per_type": 31.39,
-   "score": -7.9907,
+   "types": 33,
+   "tokens_per_type": 26.64,
+   "score": -8.0252,
    "nulls": {
     "permutation": {
      "n": 5000,
-     "mean": -12.3938,
-     "sd": 0.4599,
-     "max": -9.6911,
-     "z": 9.57,
+     "mean": -12.2365,
+     "sd": 0.4939,
+     "max": -10.3317,
+     "z": 8.53,
      "p": 0.0
     }
    },
    "verdict": "pass",
-   "notes": "5,000 random permutations of the 26 plaintext values in key.tsv on #13019: Z = +9.57, 0/5000 (es.json.gz)."
+   "notes": "5,000 random permutations of the 27 plaintext values in key.tsv on #13019 (872 mapped tokens, 873 chars): Z = +8.53, 0/5000 (es.json.gz)."
   },
-  "key_evidence": "Verified 26-entry numerical key decodes 877/879 tokens verbatim across all 13 cipher passages in 7 telegrams.",
+  "key_evidence": "27-entry numerical key (reconciled with Narváez 2015 p. 856 table and extended with 26=y, 38=t, 62=ll, 92=z) maps 872/879 tokens (861 exact + 3 polyphony) across all 13 cipher passages in 7 telegrams.",
   "provenance": "contributed",
   "texts": [
    {
@@ -181,8 +218,8 @@
     "translation": "translation.md",
     "summary": "Seven telegrams from San Luis Potosí and Dolores (June 1869 – Jan 1870) reporting the arrest of Juan Bustamante, garrison unrest for lack of pay, insurgent movements in Moctezuma, local conspirators in San Luis Potosí, and General Escobedo's urgent assessment of General Rocha's isolated 700-man column.",
     "cipher_words": 173,
-    "holes": 2,
-    "read_share": 0.9884
+    "holes": 7,
+    "read_share": 0.9595
    }
   ]
  }

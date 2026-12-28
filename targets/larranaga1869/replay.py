@@ -4,7 +4,7 @@ import re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DIVIDED = False
-POLYPHONY = {}
+POLYPHONY = {"45": ["y"], "74": ["n"]}
 SOURCES = {"key": "key.tsv", "transcription": "transcription.txt", "reading": "reading.md"}
 
 
