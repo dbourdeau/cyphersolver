@@ -1,6 +1,6 @@
 # Gustaf Lilliecrona at Czehryn (Chyhyryn) to Charles X Gustav, June-July 1657: a Swedish letter cipher of 1-109, key recovered blind (Riksarkivet 40006078)
 
-Status: read in part. 926 of 998 cipher words stand whole (92.8%, strict recount of 28 Dec 2026; 928 of 999 on 26 Dec). The key was recovered from the
+Status: read in part. 817 of 998 cipher words stand whole (81.9%, after the doubtful-digit audit of 28 Dec 2026; 926 of 998 after the strict recount the same day, 928 of 999 on 26 Dec). The key was recovered from the
 ciphertext alone by the contributor (778 of 1,075 words, 72.4%) and revised on 14 Dec 2026 with the glosses in view (858 of
 1,075, 79.8%). History of the counts below
 
@@ -181,7 +181,38 @@ Upgraded from `read in part` (`858 / 1,003 = 85.5%` in Wave 3) to `928 / 999 = 9
   So the digits of the slips and the two `89?` groups (*här* 105|16, *ähr* 110|12; 89 = ä is in no sibling table and both
   of its places carry a doubtful digit) were not looked at again.
 - **Doubtful digits in read words.** About 120 read words contain a group written with `?` in the transcription (Kvant's
-  marks) that has no line under Transcription doubts; they are counted as read, as before. For the maintainer to decide.
+  marks) that has no line under Transcription doubts. Audited the same day, below.
+
+## Doubtful-digit audit (28 Dec 2026)
+
+- **What was audited.** `transcription.txt` marks 167 groups with `?` (Kvant's marks for groups not certainly legible, e.g.
+  `37?`). Each group was placed in its word of `reading.txt` (letter-for-letter alignment with `key.tsv`): 117 words counted
+  read contain at least one; 22 are in words already holes; 12 are nulls between words (in no word) and were left as they are.
+  The list, word by word: `verification/qmarks_2026-12-28.tsv` (word, place, group, decision, reason).
+- **The test.** For each doubtful group, every code of the key one digit away from it was put in its place. No word reads
+  the same with all of them (the key's homophones of one letter are not one digit apart). In 13 words an alternative also gives
+  another word of the text. So each word depends on its doubtful group, and stays read only where a second copy settles it.
+- **Settled by a duplicate page (8, stay read):** *conference* 069|11 (087|10), *emot* 071|13 (089|10), *chamen* and *fält*
+  075|11 (092|15), *wåld* 092|6 (075|1), *stor* and *förbitterheet* 092|8 (075|3), *man* 092|17 (075|12): the same word at the
+  aligned place of the other copy, with no doubtful group. *fältherren* 089|20 has no aligned passage on 071 and is a hole.
+- **Holes (109):** the word depends on the doubtful group, no second copy, and the image check is blocked (Riksarkivet IIIF
+  answered 503 on 28 Dec 2026). README word rule: a probable word is a hole. Marked `*` in `reading.txt`; `reading.md` keeps
+  them in its text (it corrects by sense), so its 980 of 998 is not a reading of record.
+- **Count:** 926 - 109 = **817 of 998 (81.9%)**; 817 of 1,075 on the old base (76.0%). By page the lowest are 096 (8 of 14,
+  57%), 108 (70%), 110 (73%) and 098 (73%). The 89? groups of *här* 105|16 and *ähr* 110|12 are among the holes.
+
+## Decisions of 28 Dec 2026 (session, under the maintainer's delegation of 20 Dec)
+
+Daniel Bourdeau delegated these decisions to the session on 20 Dec 2026 and asked that no one be contacted.
+
+- **Slips given by a gloss or the print stay holes.** The 16 slip words for which an unhedged chancery gloss gives the
+  intended word (*Nådigste*, *och*, *Tartarske*, *resolvera*, *att*, *proponerat*, *migh*, *försäkrat*, *satisfaction*,
+  *strömen*, *inbilla*, *expedition*, *Cosakerne*, *conditioner*, *Antonium*), and the 7 the 1908 print gives (*choquerat*,
+  *thesse*, *andra*, *intagit*, *inkastning*, *bortlupit*, *twongin*), stay holes: a slip on the original form stays a hole
+  whatever the gloss or print says (the same rule as for the other targets of this session). The gloss and print values are
+  recorded as the intended words (`reading.md`, this file), not counted. The 949 of 998 of the pass above is not applied.
+- **Doubtful digits.** A read word that rests on a group marked `?` is a hole unless a second copy or the image settles the
+  group (audit above).
 
 ## Transcription doubts
 
@@ -193,14 +224,18 @@ All visual checks in Wave 4 were performed by AI vision sessions on full-resolut
 - 31 (098|9 ohh) - read: 31 as written; checked: image, decode, transcription; clear 31 in ink, scribal slip for 16 (c)
 - 101 (105|5 förebrinna) - read: 101 as written; checked: image, decode, transcription; two identical 101 groups in ink, scribal slip for 101 100 (ng)
 - 14 (108|8 eqpedition) - read: 14 as written; checked: image, decode, transcription; clear 14 in ink, scribal slip for adjacent 15 (x)
+- 109 read words resting on a group marked `?` in the transcription (Kvant's marks; 167 such groups, 117 in read words) - read: the digit as written, counted as holes; checked: decode, transcription, duplicate pages (8 settled, stay read); not checked: image (IIIF 503, 28 Dec 2026); list in `verification/qmarks_2026-12-28.tsv`
 - 503 (091|H3) - read: 503 (merged from 5? 10?); checked: image, decode, transcription; single three-digit 503 group before chamen, same 500-series null class as 500 and 508
 
 ## Remaining gaps
 
+- 109 words that rest on a group marked doubtful (`?`) in the transcription - blocker: illegible
+  the transcriber marked the groups as not certainly legible and no second copy settles them (`verification/qmarks_2026-12-28.tsv`); the full-resolution image re-check is the open route (lbiiif.riksarkivet.se answered 503 on 28 Dec 2026).
+
 - 17 fragmentary or obscure words in `reading.md` (`rlwar`, `qhoqverat`, `hhewe`, `intait`, and isolated 1-2 letter border fragments) - blocker: illegible
   verified at full native Riksarkivet IIIF resolution on 26 Dec 2026; obscured by faded ink, overwrites, or scribal garbling. Several are given by the chancery gloss or the 1908 print; a word the key does not spell is not counted.
 - 54 one-digit scribal slips by Lilliecrona, plus *behygat* (091|V1) and *vnderånigheet* (091|H19) from the sibling-key check of 28 Dec 2026 (kept as `*words` in `reading.txt`, normalized in `reading.md`) - blocker: no-key-material
-  the one-digit rule needs the surviving key of the period; none is known (the 1648, 1655 and 1657 sibling tables are rebuilt from glosses). 16 of these words are given by an unhedged gloss of the time (pass of 28 Dec 2026 above). The image re-check of the digits and of the two `89?` groups was blocked on 28 Dec 2026 (lbiiif.riksarkivet.se 503).
+  the one-digit rule needs the surviving key of the period; none is known (the 1648, 1655 and 1657 sibling tables are rebuilt from glosses). 16 of these words are given by an unhedged gloss of the time and 7 by the print; they stay holes (Decisions of 28 Dec 2026). The image re-check of the digits and of the two `89?` groups was blocked on 28 Dec 2026 (lbiiif.riksarkivet.se 503).
 
 ## Escalation
 
