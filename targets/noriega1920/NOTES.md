@@ -18,7 +18,7 @@ Status: read (`25/26` cipher words exact = `96.2%`, `1` hole; `148/149` cipher t
   5. **p. 44, L2 no. 6 (`voluntarios`):** `85` → **`89`** (`s`). Clear `89` before `conocedores` (row `2/6/8`, col `9` = `s`).
   6. **p. 44, L6 no. 1 (`citado`):** `65` → **`85`** (`o`). Clear `85` before `Resp.`.
   - On p. 44 L4 no. 3 (`c[a]mpaña`), the scan has `97` (`g`, crossed by a descender loop from the line above) where `91` (`a`) is needed; kept as `97` and bracketed as `c[a]mpaña`.
-  - Clear-text re-check on p. 43–44 also confirmed `San Luis Allende` (split across the line break as `Allen / de` under the folio stamp `40`) and `aprovecharán en ayuda` (ending under a dark pen flourish).
+  - Clear-text re-check on p. 43–44 also confirmed `San Luis Allende` (split across the line break as `Allen / de` under the folio stamp `40`) and `aprovechar[án] su ayuda` (ending under a dark pen flourish).
 
 ## Cipher System
 Two-digit homophonic substitution arranged as a 3-row alphabetical table (second digit = column `1..9, 0`; first digit = row), with all 39 attested codes fitting the table cleanly (zero non-table homophones). Tarruck Wheeler (issue `#4729`) gave the table in this form first:
