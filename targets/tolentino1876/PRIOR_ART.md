@@ -1,0 +1,6 @@
+# Prior Art — tolentino1876 (Catalogue #13027)
+
+- **DECODE database:** Checked stored DECODE lists (27 Dec 2026) by sender (`Tolentino`), place (`Tepic`), and shelfmark (`XI/481.4/11632`): no record.
+- **Cryptiana / Tomokiyo & Lasry lists:** Not listed on Cryptiana's unsolved ciphers page or George Lasry's `GL.htm` (checked 27 Dec 2026).
+- **Published literature:** Roberto Narváez, *Historia Mexicana* 65/2 (2015), pp. 841–886, prints six 1869–1870 telegrams and none of these 1876 dispatches. Earlier Tolentino telegrams of 1875 (`targets/tolentino1875`, `targets/tolentino1875b`) use different keys.
+- **Repository / archival check:** The Ministry of War explicitly did not hold the key in March 1876 (Tolentino writes on p. 15 *"Mañana por correo remito clave"*, and Mejía endorses *"Espero clave"*). The project hunt lane (`21/digital`, 21 Dec 2026) screened the scans and recorded a draft excerpt of the March telegram in `catalogue.json` (`key_held`) without writing up a target package. This package provides the complete transcription of all three telegrams (including the 28 February dispatch), 21-entry key table, mechanical replay, readings, English translations, and 5,000-trial permutation control.
