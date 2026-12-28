@@ -427,7 +427,7 @@ Folder names are historical and are cited by path from `merge.py`, `COVERAGE.md`
 | [`sweep_2026-12-25_bnf_hebrew/`](sweep_2026-12-25_bnf_hebrew/) | 0 | BnF Hebrew manuscripts sweep (25 Dec 2026) |
 | [`sweep_2026-12-26_bischoff_unread/`](sweep_2026-12-26_bischoff_unread/) | 6 | Bischoff's unread early pages sweep (2026-12-26) |
 | [`sweep_2026-12-26_vatican_munich_inner/`](sweep_2026-12-26_vatican_munich_inner/) | 1 | Vatican and Munich, inner leaves of ten early books (26 Dec 2026) |
-| [`voynich_byproducts_2026-12-27/`](voynich_byproducts_2026-12-27/) | 7 | By-products of the Voynich catalogue searches, 27-28 December 2026 |
+| [`voynich_byproducts_2026-12-27/`](voynich_byproducts_2026-12-27/) | 12 | By-products of the Voynich catalogue searches, 27-28 December 2026 |
 
 ## Shared tooling
 
@@ -1898,7 +1898,7 @@ Add a rule or an `OVERRIDE` entry in `_index.py` for these.
 | [`sweep_2026-12-27_bl_catalogue/`](sweep_2026-12-27_bl_catalogue/) | 9 | British Library catalogue sweep (27 Dec 2026) |
 | [`sweep_2026-12-27_bnf_greek_early/`](sweep_2026-12-27_bnf_greek_early/) | 1 | BnF Greek manuscripts, end leaves, oldest first (27 Dec 2026) |
 | [`sweep_2026-12-27_cologne_2/`](sweep_2026-12-27_cologne_2/) | 0 | Cologne cathedral library, second part: the computus Cod. 83-II and end leaves (27 Dec 2026) |
-| [`sweep_2026-12-27_coptic/`](sweep_2026-12-27_coptic/) | 3 | Coptic ciphertexts, search of 27 Dec 2026 |
+| [`sweep_2026-12-27_coptic/`](sweep_2026-12-27_coptic/) | 4 | Coptic ciphertexts, search of 27 Dec 2026 |
 | [`sweep_2026-12-27_ecodices/`](sweep_2026-12-27_ecodices/) | 0 | e-codices sweep (27 Dec 2026) |
 | [`sweep_2026-12-27_ethiopic_numerals/`](sweep_2026-12-27_ethiopic_numerals/) | 0 | Ethiopic manuscripts: names written in numerals sweep (27 Dec 2026) |
 | [`sweep_2026-12-27_french_towns/`](sweep_2026-12-27_french_towns/) | 0 | French town libraries (IRHT, ARCA) sweep (27 Dec 2026) |

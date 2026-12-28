@@ -98,6 +98,68 @@
    "kind": "transcription",
    "what": "Sign labels fixed on the first two cipher lines (legend.md); the thin light strokes look like the decipherer's word dividers.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Two separate readings of all 44 cipher lines by two agents with the same labels (transcription_A.md, transcription_B.md): 1,380 and 1,377 positions; 86.7% of signs the same (compare.py). The bottom of f. 7r and all of f. 7v from low-resolution page images.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "crib",
+   "what": "Checked the gloss placement on the image: glosses stand above the line they explain; 'a lempereur pour' over 'b {Bellum} x N' of line 11, so {Bellum} is a code word for l'Empereur.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing"
+   ],
+   "what": "One-letter-per-sign homophonic anneal of f. 7r lines 1-21 (636 signs, 47 kinds), fr-1530-despatches 5-gram, 12 restarts x 150,000 steps: best -2.72 a sign, no French, restarts disagree. Glosses show word or syllable signs (pour over two signs, payement over five).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Letter-level alignment of the interlinear glosses of f. 7r lines 8-23 with the numbered signs, by a third agent from the sharp crops (gloss_alignment_C.md). Recurring pairs: ME under the first letter of p-words (pour, parcy, pardonne..., payement), x under o (pour, dont), DEL under r (pour, parcy), 5 under a (parcy, pay...). Most other signs drew several different letters: the glosses are written smaller than the signs and run about two letters to a sign, so letter-over-sign placement is loose.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Syllable anneal (anneal_syl.py): each sign a letter or one of 50 common bigrams, at most a quarter of the kinds bigrams, scored by mean 5-gram log-probability per letter (fr-1530-despatches), f. 7r lines 1-21, two runs of 6 restarts x 100,000 steps, one with b=a, x=po, N=ur fixed. Best -2.16 and -2.31 a letter, but the text is repeated high-frequency groups ('ententes...'), not French.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "crib testing"
+   ],
+   "what": "One-letter anneal with the gloss cribs fixed (b=a, ME=p, x=o, N=u, DEL=r; and with 5=a), 8 restarts x 150,000 steps each: best -2.85 and -2.72 a sign, no French. For scale, the clear part of the same letter scores -2.02 a letter with this model. So the cipher is not one letter to a sign with these values.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "key from source",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "Compared Raince's 1529 key (Tomokiyo, targets/raince/img/francis_Raince1529.png; same correspondence, word-signs for pour, par, que ...). Different alphabet: only the word-sign for 'et' looks like the Malines rc sign.",
+   "result": "failed"
   }
  ],
  "outcome": {
