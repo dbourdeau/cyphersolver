@@ -11382,7 +11382,7 @@
    "id": 531,
    "counted": true,
    "year": 1698,
-   "date": "1698; 1701-1702",
+   "date": "1698; 1701-1704",
    "title": "Landgrave Ernst Ludwig of Hesse-Darmstadt, diaries partly ciphered",
    "correspondents": "Ernst Ludwig, Landgrave of Hesse-Darmstadt (own diary)",
    "place": "Darmstadt",
@@ -11390,9 +11390,9 @@
    "region": "Germany",
    "period": "1651-1700",
    "shelfmark": "Hessisches Staatsarchiv Darmstadt, D 4 Nr. 343/1",
-   "folio_note": "3 volumes; Jan-Mar 1698 and Jan 1701 - Jun 1702 'teilweise chiffriert'",
+   "folio_note": "3 volumes, 140 images. By issue #4606: 1 Jan-1 Apr 1698 (images 130-139); Jan-Feb 1701, Jan 1702 and Jan-28 Jun 1704 (images 1-29); a printed almanac for 1703 with entries (images 30-129). The archive says 'teilweise chiffriert' for Jan-Mar 1698 and Jan 1701-Jun 1702.",
    "cls": "C",
-   "status": "Archivportal-D: 'Tagebuch, teilweise chiffriert'; no decipherment noted.",
+   "status": "Archivportal-D: 'Tagebuch, teilweise chiffriert'; no decipherment noted. Update 28 Dec 2026 (issue #4606, Vincent Johansson with Google Gemini, who reports viewing all images): signs for names and words in clear German. Proposed for six routine signs: afternoon, evening, to bed, table, church service, church; not proved. About 65 signs are open. Not compared with the scans in the review.",
    "why": "A ruling prince's private diary.",
    "importance": 2,
    "solvability": 2,
@@ -11421,7 +11421,7 @@
     "seen": {
      "kind": "scan",
      "where": "Archivportal-D item HPVPDMGL7RLOHV5NSUORWMAZQOPRAOBN (HStA Darmstadt D 4 Nr. 343/1, CC BY 4.0, 140 images); DDB IIIF images 4 and 6 fetched by curl and viewed 2 Nov 2026",
-     "extent": "3 volumes; Jan-Mar 1698 and 1 Jan 1701-28 Jun 1702 'teilweise chiffriert'; in the 1698 volume (images 4, 6) many words and phrases of each daily entry are replaced by symbols",
+     "extent": "3 volumes; Jan-Mar 1698 and 1 Jan 1701-28 Jun 1702 'teilweise chiffriert'; in the volume of 1701-1704 (images 4, 6; corrected by issue #4606) many words and phrases of each daily entry are replaced by symbols",
      "cipher": "Microfilm scan of a German diary in cursive with interspersed planetary/astrological-style signs and small pictograms (names and words of the day replaced by symbols, ordinary German text between); no key or decipherment written on or beside these pages"
     },
     "prior_art": {
@@ -24831,7 +24831,7 @@
    "shelfmark": "TNA PRO 30/57/4/119 (Kitchener papers)",
    "folio_note": "one telegram",
    "cls": "C",
-   "status": "Annotation says Gordon could not read it. The Kitchener papers also hold decodes of Gordon-relief telegrams (PRO 30/57/4/134-135). Not on DECODE.",
+   "status": "Annotation says Gordon could not read it. The Kitchener papers also hold decodes of Gordon-relief telegrams (PRO 30/57/4/134-135). Not on DECODE. Nicoll 2005 (see 2937) prints on p. 16 a Wolseley telegram to Gordon in Cypher O, read but for about 40 groups. By issue #4618 it is very likely this one; no shelfmark is given there.",
    "why": "Khartoum relief; the cipher Gordon could not read (Hansard 27 Feb 1885).",
    "importance": 3,
    "solvability": 2,
@@ -85508,7 +85508,7 @@
   },
   {
    "id": 2937,
-   "counted": true,
+   "counted": false,
    "year": 1884,
    "date": "20 Aug 1884 (heading 'Cairo, August 20th, 10.30 P.M.' as printed in Hake; the sweep's first reading '30 Aug' was a misread of the OCR)",
    "title": "Egerton (Cairo) → Gordon (Khartoum), numeric cipher telegram that Gordon could not read: 23 six-digit groups printed in Hake's edition",
@@ -85520,7 +85520,7 @@
    "shelfmark": "Printed: A. E. Hake (ed.), The Journals of Major-Gen. C. G. Gordon, C.B., at Kartoum (London 1885), Book I, p. 50, footnote 67 (archive.org journalsmajorge00hakegoog; Gutenberg 49224). Original: Gordon's journal MS with the telegram pasted in, location not verified (British Library, unconfirmed)",
    "folio_note": "23 groups of 6 digits, headed 'Cairo, August 20th, 10.30 P.M.', printed in full in the footnote; Gordon: 'Egerton's cipher telegram, which I cannot decipher'; a clear note written on its back is also printed",
    "cls": "C",
-   "status": "Seen on the printed page (page image of the archive.org scan, 14 Nov 2026) and in the OCR of two editions. Digits: 445737 905309 185115 417291 552676 792996 271381 511906 689363 945242 226739 648255 102037 626054 535222 672318 277535 134971 467430 203151 804960 483289 681510. No decipherment in the book: Gordon says Stewart took the cipher books. Plaintext may survive in the Foreign Office / Egypt papers (not searched). Not in the repo (known.py 445737, Khartoum, Egerton: no match). Not on DECODE (2 searches). Related and distinct: PRO 30/57/4/119 (Wolseley, 19 Oct 1884) is already in the catalogue; Durham SAD.250/1/550 (Gordon's Arabic-numeral note) is a lead of the north-east literature sweep.",
+   "status": "Seen on the printed page (page image of the archive.org scan, 14 Nov 2026) and in the OCR of two editions. Digits: 445737 905309 185115 417291 552676 792996 271381 511906 689363 945242 226739 648255 102037 626054 535222 672318 277535 134971 467430 203151 804960 483289 681510. No decipherment in the book: Gordon says Stewart took the cipher books. Plaintext may survive in the Foreign Office / Egypt papers (not searched). Not in the repo (known.py 445737, Khartoum, Egerton: no match). Not on DECODE (2 searches). Related and distinct: PRO 30/57/4/119 (Wolseley, 19 Oct 1884) is already in the catalogue; Durham SAD.250/1/550 (Gordon's Arabic-numeral note) is a lead of the north-east literature sweep. Update 28 Dec 2026 (issue #4618, Andrew Sabo): read by Fergus Nicoll, '3000=Mahdi; 3260=Gordon', Sudan Studies 33 (Nov 2005), pp. 2-17, p. 8, in the Foreign Office's Cypher O: four-figure groups sent as six-figure groups. The page was opened in the review and prints the digits and the decoded text. Three groups differ from Hake (226734, 534222, 672618).",
    "why": "A British Foreign Office numeric code of 1884 in use on the Khartoum line; Gordon's journal names two more such telegrams (Wolseley's and Nubar/Baring's) that he also could not read, so the code groups could be compared if the originals are found.",
    "importance": 3,
    "solvability": 1,
@@ -85582,7 +85582,8 @@
     ],
     "verdict": "open"
    },
-   "repository": "bl"
+   "repository": "bl",
+   "outcome": "read elsewhere: decoded by Fergus Nicoll, Sudan Studies 33 (November 2005), p. 8 (read from existing decipherment)"
   },
   {
    "id": 2939,
@@ -263712,7 +263713,7 @@
    "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 5, original radiogram 696, relay 142, Toruń file 5063",
    "folio_note": "PDF p. 98. Middle of the three separate telegrams on p. 98. Ends with its own Kopp signature before the no. 701 heading.",
    "cls": "B",
-   "status": "Original archival intercept visually verified. No exact reading located in the sources checked.",
+   "status": "Decoded, not read: 7 of 36 words with the new SALAMBO order of no. 717 (Craig Vander Galien, PR #4616, 28 Dec 2026, targets/kopp1920no717). Original archival intercept visually verified. No exact reading located in the sources checked.",
    "why": "An original number, date, routing header and identifiable ciphertext distinguish this diplomatic dispatch from adjacent messages.",
    "importance": 3,
    "solvability": 2,
@@ -263769,7 +263770,8 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "attempted, open: decoded, not read (targets/kopp1920no717)"
   },
   {
    "id": 6638,
@@ -268862,7 +268864,7 @@
    "shelfmark": "CAW-WBH I.301.8.660, part 6, PDF p. 19, Moscow dispatch 11115",
    "folio_note": "PDF pp. 19, lower–20, upper. Radio serial 496, station 5319, opens below the previous dispatch and closes with 41275 and Chicherin's dated no. 11115 on p. 20.",
    "cls": "B",
-   "status": "Cipher body and routing details visually verified. No exact reading located in the sources checked.",
+   "status": "Key 41 of targets/kopp1920no467 (Andrew Beling, PR #2143) applies. A second transcription made with the key in view (Bryce Adams, issue #4635, 28 Dec 2026) gives 22 of 33 words; read in part. Cipher body and routing details visually verified. No exact reading located in the sources checked.",
    "why": "Signed and dated dispatch with an identifiable cipher body and documented relay or original serial.",
    "importance": 3,
    "solvability": 2,
@@ -268919,7 +268921,8 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "attempted, open: deciphered in part (targets/kopp1920no467)"
   },
   {
    "id": 6719,
@@ -280941,7 +280944,7 @@
    "shelfmark": "CAW-WBH I.301.8.660, part 6, PDF p. 58, Berlin dispatch 751",
    "folio_note": "PDF pp. 58 lower–61 upper. Berlin relay 216, station 5233, begins after the closing of no. 752. Its following leaves bear the same station docket until a new docket at the foot of p. 61.",
    "cls": "B",
-   "status": "Cipher body and routing details visually verified. No exact reading located in the sources checked.",
+   "status": "SALAMBO key 34, width 25, recovered by Bryce Adams (issue #4645, 28 Dec 2026); it continues no. 750. Read in part, 55 of 129 words (targets/kopp1920no751). Cipher body and routing details visually verified. No exact reading located in the sources checked.",
    "why": "Signed and dated dispatch with an identifiable cipher body and documented relay or original serial.",
    "importance": 3,
    "solvability": 2,
@@ -280998,7 +281001,8 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "attempted, open: deciphered in part (targets/kopp1920no751)"
   },
   {
    "id": 6892,
@@ -293983,7 +293987,7 @@
    "access": "image",
    "needs_archive_scan": "no",
    "seen": "image",
-   "status": "Key recovered and decoded in part 13 Dec 2026 (issue #2169, Maksym Sniezhko, targets/majkop1920): table rebuilt from the key word MAJKOP, additive 164320/023461; 11 of 25 cipher words read (шесть рация, три семь семь, прибыла, один три часов, нач радио, военком); opening, place name and names open.",
+   "status": "Key recovered and decoded in part 13 Dec 2026 (issue #2169, Maksym Sniezhko, targets/majkop1920): table rebuilt from the key word MAJKOP, additive 164320/023461; 13 of 27 cipher words read, with нр and the signature Журов added 28 Dec 2026 (Tarruck Wheeler, issue #4634); opening, place name and names open.",
    "why": "The opening reads `MAJKOP`, with the first complete groups `237230 284489` and `065589 366526 205168 307030`. The second strip gives `285476 287027 295478 344434 195262 305247 223685 285327`. There is no continuous interlinear on the witness.",
    "verify": "Check the numbered radio heading and extended cipher groups against additional intercept copies, period readings and surviving cipher tables.",
    "links": [
@@ -301892,7 +301896,7 @@
    "year": 1905,
    "date": "December 1905 (dates differ in the published accounts)",
    "title": "Encoded closing on the Stenay postcard to the Lemaire family, December 1905",
-   "correspondents": "Lemaire, given name uncertain → M. and Mme Lemaire",
+   "correspondents": "Anatole Decerf (signs A.D.) → his parents, M. and Mme Lemaire",
    "place": "Stenay → Lille",
    "shelfmark": "Stenay Rue des Orfèvres postcard to the Lemaire family; L’Est Républicain photograph 8CE4824B-796D-4692-A440-345C249C56ED",
    "source": "L’Est Républicain, 25 December 2023; Le Petit Vert no. 160, pp. 40–42",
@@ -301903,7 +301907,7 @@
    "importance": 2,
    "solvability": 3,
    "difficulty": 3,
-   "status": "Original photographed ciphertext inspected; no exact published reading located. Proposal by chikchikchak (issue #4287, 26 Dec 2026): initials of a closing formula, J V E T = Je vous embrasse tous, A T L F = à toute la famille; the other letters open, not proven. They read BABEAC, not BEBEAC.",
+   "status": "Original photographed ciphertext inspected; no exact published reading located. Proposal by chikchikchak (issue #4287, 26 and 28 Dec 2026): initials of a closing formula, JVETLT = Je vous embrasse tous les trois, AATLF = Amitiés à toute la famille; BABEAC open, nothing proven. They read BABEAC on both cards of the writer (22 and 24 December 1905), not BEBEAC. The writer A.D. is Anatole Decerf (1884-1963), later a teacher of mathematics, by the address on the cards and in the military register (reported by chikchikchak; cards and register not opened by us).",
    "folio_note": "Photograph of the illustrated front shows clear French and two lines of block letters before the initials A.D.",
    "why": "A short, tightly spaced uppercase sequence ending in BABEAC on the newspaper image. The alternate published transcription differs, and the mechanism is unknown.",
    "verify": "Le Petit Vert no. 160 tested several hypotheses, including Caesar and Vigenère, and gave no decipherment. The newspaper’s holiday-greeting interpretation is conjectural.",
@@ -393169,13 +393173,13 @@
    "title": "Dispatch 1540, Nowoświęciany relay 1135",
    "correspondents": "PTG to OXE, principals unidentified",
    "place": "Nowoświęciany (now Švenčionėliai, Lithuania)",
-   "language": "Polish reception record, enciphered language unconfirmed",
+   "language": "Russian",
    "region": "Central Europe",
    "period": "1901-1950",
    "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.665, part 1, PDF pp. 94",
    "folio_note": "WBH scan, part 1, PDF pages 94. First surviving groups read as ayint akkke ussip.",
    "cls": "C",
-   "status": "A typewritten five-letter stream follows a doubtful 28419. The close repeats the uncertainty and supplies 28418, numer 1540 and onze dezember 1919. Relay dated 14 December. No interlinear reading or paired clear copy identified for Dispatch 1540, Nowoświęciany relay 1135 on the inspected sheets. The WWI Cipher Repository Soviet transposition feature concerns German courier letters.",
+   "status": "The 22-column order of chicherin1919no1499 applies (Lance Skarada, issue #4633, 28 Dec 2026). Decoded, not read, 20 of 64 words (targets/ptg1919no1540). A typewritten five-letter stream follows a doubtful 28419. The close repeats the uncertainty and supplies 28418, numer 1540 and onze dezember 1919. Relay dated 14 December. No interlinear reading or paired clear copy identified for Dispatch 1540, Nowoświęciany relay 1135 on the inspected sheets. The WWI Cipher Repository Soviet transposition feature concerns German courier letters.",
    "why": "Relay 1134 addresses Litvinov and has 36420. The labels and body here differ. No attribution from the adjacent sheet. Dispatches 1499, 1576 and 1586 have different serials. No matching group sequence found in catalogue, leads or issue snapshot.",
    "importance": 3,
    "solvability": 2,
@@ -393244,7 +393248,8 @@
     ]
    },
    "repository": "unidentified",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "attempted, open: decoded, not read (targets/ptg1919no1540)"
   },
   {
    "id": 8529,
@@ -393254,13 +393259,13 @@
    "title": "Dispatch 1545 to Krassin at the Russian delegation, series 25",
    "correspondents": "PTG to the Russian delegation, marked for Krassine via Reval",
    "place": "Reval and Yourieff (Tallinn and Tartu, Estonia)",
-   "language": "Polish reception record, enciphered language unconfirmed",
+   "language": "Russian",
    "region": "Central Europe",
    "period": "1901-1950",
    "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.665, part 1, PDF pp. 99–100",
    "folio_note": "WBH scan, part 1, PDF pages 99–100. First surviving groups read as awnet aluee epiri.",
    "cls": "C",
-   "status": "Minsk relay of 14 December. The typed address names Yourieff. The next side closes the letter groups with 11441, mir, serial 1545 and a 12 December 1919 date. The operator reports interference. No interlinear reading or paired clear copy identified for Dispatch 1545 to Krassin at the Russian delegation, series 25 on the inspected sheets. The WWI Cipher Repository Soviet transposition feature concerns German courier letters.",
+   "status": "21-column order recovered by Lance Skarada (issue #4637, 28 Dec 2026). Read in part, 35 of 64 words (targets/krassin1919no1545). Minsk relay of 14 December. The typed address names Yourieff. The next side closes the letter groups with 11441, mir, serial 1545 and a 12 December 1919 date. The operator reports interference. No interlinear reading or paired clear copy identified for Dispatch 1545 to Krassin at the Russian delegation, series 25 on the inspected sheets. The WWI Cipher Repository Soviet transposition feature concerns German courier letters.",
    "why": "The short tail on p. 100 completes p. 99. The neighboring reception on p. 101 starts nubce kanok. The Ioffe cases 6212 and 6213 concern the same negotiations but different addressees and serials. No matching group sequence found in catalogue, leads or issue snapshot.",
    "importance": 3,
    "solvability": 2,
@@ -393329,7 +393334,8 @@
     ]
    },
    "repository": "unidentified",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "attempted, open: deciphered in part (targets/krassin1919no1545)"
   },
   {
    "id": 8530,
@@ -443149,7 +443155,7 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.660, part 2, PDF 133–134, Funkspruch 612",
    "folio_note": "Polish intercept, PDF 133–134, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Berlin relay 73, count written 131/130. SWET to Chicherin. Begins 08204 50110 and includes 53286 14045. The short top line on 134 ends 94000 stop. No sender signature identified.",
    "cls": "C",
-   "status": "Read in part, 40 of 69 words; new order 002, 29 columns. Vincent Johansson, issue #4564, 27 Dec 2026.",
+   "status": "Read in part, 41 of 69 words; new order 002, 29 columns. Vincent Johansson, issue #4564, 27 Dec 2026. One figure corrected from the sheet, issue #4607, 28 Dec 2026.",
    "why": "Catalogue 8998 is the neighboring 611, starting 59721. The rest of 134 has a new Berlin relay numbered 74.",
    "importance": 2,
    "solvability": 2,
@@ -451056,7 +451062,7 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 3, PDF 19,20, dispatch 378 (probable), radio 1445, series 256",
    "folio_note": "PDF 19,20, inspected at 1500 pixels across. No interlinear or accompanying plaintext found. Five-letter groups, indicator 43639 at the head, apparently 4369 at the foot. Lower p. 19 at 18:30 to upper p. 20, before an Archangel wire. Eight handwritten columns. The middle digit of the dispatch number is overwritten.",
    "cls": "C",
-   "status": "Five-letter groups, indicator 43639 at the head, apparently 4369 at the foot. Lower p. 19 at 18:30 to upper p. 20, before an Archangel wire. Eight handwritten columns. The middle digit of the dispatch number is overwritten. No reading found for 378 (probable) on radio 1445 in searches of HistoCrypt, Cryptologia, project records and the web. The related ROSSIA work is not a reading of this dispatch.",
+   "status": "Decoded with the ROSSIA order of no. 6217 (minimumnz, issue #4604, 28 Dec 2026, targets/chicherin1920no378): the English of Lenin's answers 9 and 10 to Karl von Wiegand; 40 of 118 words whole; decoded, not read. Five-letter groups, indicator 43639 at the head, apparently 4369 at the foot. Lower p. 19 at 18:30 to upper p. 20, before an Archangel wire. Eight handwritten columns. The middle digit of the dispatch number is overwritten. No reading found for 378 (probable) on radio 1445 in searches of HistoCrypt, Cryptologia, project records and the web. The related ROSSIA work is not a reading of this dispatch.",
    "why": "Checked catalogue, leads, issues, target notes and the 17 entries in rossia1920/sources.tsv. No match for radio 1445 and dispatch 378 (probable). Dispatch 326 on PDF 47–48 already has a partial reading as 6217.",
    "importance": 2,
    "solvability": 2,
@@ -451145,7 +451151,8 @@
     "key_held": "Related ROSSIA column orders in targets/rossia1920/keys.json, applicability unverified."
    },
    "repository": "unidentified",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "attempted, open: decoded, not read (targets/chicherin1920no378)"
   },
   {
    "id": 9491,
@@ -462378,7 +462385,7 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.664, part 2, PDF 54, Lwów reception 1651, fragment ending no. 5",
    "folio_note": "PDF 54, checked by overview, 1500-pixel details and line spacing. No interlinear or accompanying reading identified for this block. Numeric groups include 395218 540767 366125. Six typewritten lines with figures. The opening is explicitly missing. After the punctuation and enciphering credit the last three groups read 385217 322951 386233. Laskowski reports day 23 at 12:42. The large pencil stroke crosses digits. Hunt of 23 Dec 2026, related pieces found (research/hunt_2026-12-23/wbh_rest/attach.json): Another reception of the RAK de 1RV message (CAW-WBH I.301.8.664, part 1, PDF p. 120).",
    "cls": "C",
-   "status": "Keyword ПОЕЗД with the Kursk additives 245013/310542 (Tarruck Wheeler, issue #3608, 24 Dec 2026). Read in part, 11 of 21 words (targets/poezd1920).",
+   "status": "Keyword ПОЕЗД with the Kursk additives 245013/310542 (Tarruck Wheeler, issue #3608, 24 Dec 2026). Read in part, 13 of 15 words (86.7%), after the rules for final groups in 33 (update of 28 Dec 2026) (targets/poezd1920).",
    "why": "Compared project catalogue, leads, issues and target notes by groups and headers. No matching sequence for 395218 540767 366125. The heading is missing, but the no. 5 close and final groups differ from reception 1637 on the same circuit. A short OCR match in 655 part 4 p. 23 is confined to a run of threes and adjacent digits.",
    "importance": 2,
    "solvability": 2,
@@ -462483,7 +462490,7 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.664, part 2, PDF 60,61, Lwów reception 1637, radio 3 with palxba",
    "folio_note": "PDF 60,61, checked by overview, 1500-pixel details and line spacing. No interlinear or accompanying reading identified for this block. Numeric groups include 295135 285135 463244 463244. After a short repeat instruction the header gives no. 3, 129 groups and 1222, then palxba and no. 2. The two sheets end with 255434 430868 385933 before numbers 4 and 3. Jurkiewicz reports day 23 at 09:17. The header may refer to transmission on the 22nd.",
    "cls": "C",
-   "status": "Keyword ПАЛЬБА, the header word palxba, with the Kursk additives (Tarruck Wheeler, issue #3615, 24 Dec 2026). Read in part, 20 of 76 words (targets/palba1920).",
+   "status": "Keyword ПАЛЬБА, the header word palxba, with the Kursk additives (Tarruck Wheeler, issue #3615, 24 Dec 2026). Read in part, 26 of 67 words (38.8%), after the rules for final groups in 3333 and 33 (update of 28 Dec 2026) (targets/palba1920).",
    "why": "Compared project catalogue, leads, issues and target notes by groups and headers. No matching sequence for 295135 285135 463244 463244. Counted once including the repeat and nested numbering. Reception 1651 closes with no. 5 and a different signature. A short OCR match in part 3 p. 59 belongs to RAK to 5ss no. 606 on 19 November, labelled kwadrat.",
    "importance": 2,
    "solvability": 2,
@@ -505821,7 +505828,7 @@
    "scored": "vetted",
    "repository": "unidentified",
    "source": "Polish Military Historical Bureau, Central Military Archive",
-   "status": "Open as far as checked. No matching reading identified.",
+   "status": "SALAMBO key 76, width 19, recovered by Bryce Adams (issue #4630, 28 Dec 2026). Read in part, 32 of 70 words (targets/kopp1920no744). Open as far as checked. No matching reading identified.",
    "why": "Letter groups start directly after the dated heading. The second sheet opens approximately odmop otxez ylsvo. A dotted omission occurs on the preceding sheet.",
    "verify": "Compare Toruń 5248, Berlin 213 W95, No. 744, ff. 783–784 and the run odmop otxez with other stations’ copies and any surviving diplomatic register before claiming a new solution.",
    "score_note": "The intercept preserves a distinctive group sequence and service markings for locating other copies.",
@@ -505885,7 +505892,8 @@
     ],
     "verdict": "open"
    },
-   "needs_archive_scan": "no"
+   "needs_archive_scan": "no",
+   "outcome": "attempted, open: deciphered in part (targets/kopp1920no744)"
   },
   {
    "id": 11236,
@@ -557146,7 +557154,7 @@
    "date": "26 November 1799",
    "correspondents": "Paul I, Emperor of Russia → Count Semyon Romanovich Vorontsov, ambassador in London",
    "place": "Gatchina → London",
-   "language": "Russian (code; language of the plaintext not known)",
+   "language": "Russian",
    "region": "Russia",
    "period": "1701-1800",
    "shelfmark": "Arkhiv knyazya Vorontsova, kn. 28 (Moscow 1883), no. 29, pp. 207-208 (original in the Vorontsov archive; manuscript shelfmark not given in the print)",
@@ -557155,7 +557163,7 @@
    "importance": 4,
    "solvability": 2,
    "difficulty": 4,
-   "status": "Printed in code with no decipherment, note or key in the volume.",
+   "status": "Printed in code as no. 29. The clear text is no. 30 on the next page (p. 209), without address or date. Vorontsov's reply of 28 Jan (8 Feb) 1800 (kn. 10, no. 15, pp. 344-345) says that the order of 26 November came in cipher and quotes its second half. Found by minimumnz (issue #4605, 28 Dec 2026). The code is not recovered: 393 groups against 153 words are a pair for a rebuild.",
    "why": "A personal letter of the Emperor to his ambassador in London in the last weeks of the Second Coalition, when Paul was breaking with Austria and turning against Britain; Vorontsov was recalled in 1800.",
    "score_note": "Long, and a code of mixed figures and letter groups with raised indices; the italic setting may mark one of two tables. Needs a Russian code of 1799 or a clear minute.",
    "verify": "Look for the clear minute in the Collegium of Foreign Affairs papers (AVPRI, fond Snosheniya Rossii s Angliei, 1799) and for Vorontsov's own decipherment among his papers. Check whether italic and roman groups belong to different tables. A web search result (the RGADA guide on guides.eastview.com; the page itself was not opened) mentions Rostopchin's notes to S. R. Vorontsov with 'цифровой шифр и русский текст' and Paul's rescripts to Vorontsov of 1799: possible key material, not checked.",
@@ -557174,7 +557182,7 @@
    "seen": "image",
    "needs_archive_scan": "no",
    "scored": "vetted",
-   "counted": true,
+   "counted": false,
    "vetting": {
     "date": "2026-12-23",
     "by": "Claude Opus 5.6 swarm, lane print_runs",
@@ -557189,7 +557197,7 @@
      "decode": "known.py (catalogue, leads, notes, DECODE dumps) on Vorontsov, Woronzow, Gatchina, 26 Nov 1799, Paul I: no record of this letter (DECODE has only Add MS 32292 Woronzow letters of 1763-64).",
      "tomokiyo": "The cached Cryptiana pages in the repo do not mention it; the site was not queried.",
      "lasry": "Not found in the repo's Lasry material; not checked further.",
-     "edition": "The volume text was searched for 'шифр', 'ключ', 'цифр' and 'chiffre': the only hit is an unrelated letter of 1774; no note on this letter. Second reader, 23 Dec 2026: pages 207-208 have no footnote; nos. 28 and 30 beside it are clear letters with no stated relation to it. The OCR of kn. 8, 11, 14, 18 and 20 shows no other text in this mixed code; other volumes not checked.",
+     "edition": "The volume text was searched for 'шифр', 'ключ', 'цифр' and 'chiffre': the only hit is an unrelated letter of 1774; no note on this letter. Second reader, 23 Dec 2026: pages 207-208 have no footnote; no. 28 is a clear letter; no. 30 is the clear text of this one (issue #4605). The OCR of kn. 8, 11, 14, 18 and 20 shows no other text in this mixed code; other volumes not checked.",
      "literature": "Three web searches (Russian) found nothing on this letter or its decipherment. Milyutin and Russkii arkhiv were not opened."
     },
     "key_check": "No Russian diplomatic key of 1799 is held in the project. Not tested.",
@@ -557214,7 +557222,8 @@
     ]
    },
    "hunt_lane": "print_runs",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "read elsewhere: the clear text is printed in the same volume, no. 30 (read from existing decipherment)"
   },
   {
    "id": 12211,
@@ -569043,7 +569052,7 @@
    "difficulty": 2,
    "scored": "rule",
    "score_note": "Provisional score by rule from the source listing, carried over from grouped lead 12266 (research/sweep_2026-12-24_ww1ciphers/). The message was not viewed.",
-   "known": "Three-letter code (each group one code value), not the letter cipher of targets/giers1900: that key does not apply. The WWI Cipher Repository has a transcription and knows no value (27 Dec 2026). Checked by Tarruck Wheeler, issue #4460."
+   "known": "Three-letter code (each group one code value), not the letter cipher of targets/giers1900: that key does not apply. The WWI Cipher Repository has a transcription and knows no value (27 Dec 2026). Checked by Tarruck Wheeler, issue #4460. Transcription in targets/vogak1900 (Tarruck Wheeler, CC BY 4.0, issue #4460)."
   },
   {
    "id": 12612,
@@ -569078,7 +569087,7 @@
    "difficulty": 2,
    "scored": "rule",
    "score_note": "Provisional score by rule from the source listing, carried over from grouped lead 12266 (research/sweep_2026-12-24_ww1ciphers/). The message was not viewed.",
-   "known": "Three-letter code (each group one code value), not the letter cipher of targets/giers1900: that key does not apply. The WWI Cipher Repository has a transcription and knows no value (27 Dec 2026). Checked by Tarruck Wheeler, issue #4460."
+   "known": "Three-letter code (each group one code value), not the letter cipher of targets/giers1900: that key does not apply. The WWI Cipher Repository has a transcription and knows no value (27 Dec 2026). Checked by Tarruck Wheeler, issue #4460. Transcription in targets/vogak1900 (Tarruck Wheeler, CC BY 4.0, issue #4460)."
   },
   {
    "id": 12613,
@@ -569113,7 +569122,7 @@
    "difficulty": 2,
    "scored": "rule",
    "score_note": "Provisional score by rule from the source listing, carried over from grouped lead 12266 (research/sweep_2026-12-24_ww1ciphers/). The message was not viewed.",
-   "known": "Three-letter code (each group one code value), not the letter cipher of targets/giers1900: that key does not apply. The WWI Cipher Repository has a transcription and knows no value (27 Dec 2026). Checked by Tarruck Wheeler, issue #4460."
+   "known": "Three-letter code (each group one code value), not the letter cipher of targets/giers1900: that key does not apply. The WWI Cipher Repository has a transcription and knows no value (27 Dec 2026). Checked by Tarruck Wheeler, issue #4460. Transcription in targets/vogak1900 (Tarruck Wheeler, CC BY 4.0, issue #4460)."
   },
   {
    "id": 12614,
@@ -569148,7 +569157,7 @@
    "difficulty": 2,
    "scored": "rule",
    "score_note": "Provisional score by rule from the source listing, carried over from grouped lead 12266 (research/sweep_2026-12-24_ww1ciphers/). The message was not viewed.",
-   "known": "Three-letter code (each group one code value), not the letter cipher of targets/giers1900: that key does not apply. The WWI Cipher Repository has a transcription and knows no value (27 Dec 2026). Checked by Tarruck Wheeler, issue #4460."
+   "known": "Three-letter code (each group one code value), not the letter cipher of targets/giers1900: that key does not apply. The WWI Cipher Repository has a transcription and knows no value (27 Dec 2026). Checked by Tarruck Wheeler, issue #4460. Transcription in targets/vogak1900 (Tarruck Wheeler, CC BY 4.0, issue #4460)."
   },
   {
    "id": 12615,
@@ -569183,7 +569192,7 @@
    "difficulty": 2,
    "scored": "rule",
    "score_note": "Provisional score by rule from the source listing, carried over from grouped lead 12266 (research/sweep_2026-12-24_ww1ciphers/). The message was not viewed.",
-   "known": "Three-letter code (each group one code value), not the letter cipher of targets/giers1900: that key does not apply. The WWI Cipher Repository has a transcription and knows no value (27 Dec 2026). Checked by Tarruck Wheeler, issue #4460."
+   "known": "Three-letter code (each group one code value), not the letter cipher of targets/giers1900: that key does not apply. The WWI Cipher Repository has a transcription and knows no value (27 Dec 2026). Checked by Tarruck Wheeler, issue #4460. Transcription in targets/vogak1900 (Tarruck Wheeler, CC BY 4.0, issue #4460)."
   },
   {
    "id": 12616,
@@ -569218,7 +569227,7 @@
    "difficulty": 2,
    "scored": "rule",
    "score_note": "Provisional score by rule from the source listing, carried over from grouped lead 12266 (research/sweep_2026-12-24_ww1ciphers/). The message was not viewed.",
-   "known": "Three-letter code (each group one code value), not the letter cipher of targets/giers1900: that key does not apply. The WWI Cipher Repository has a transcription and knows no value (27 Dec 2026). Likely content: the order to send Cossacks for the Europeans who fled from Paotingfu, which image 650 (targets/giers1900) announces the same day. Checked by Tarruck Wheeler, issue #4460."
+   "known": "Three-letter code (each group one code value), not the letter cipher of targets/giers1900: that key does not apply. The WWI Cipher Repository has a transcription and knows no value (27 Dec 2026). Likely content: the order to send Cossacks for the Europeans who fled from Paotingfu, which image 650 (targets/giers1900) announces the same day. Checked by Tarruck Wheeler, issue #4460. Transcription in targets/vogak1900 (Tarruck Wheeler, CC BY 4.0, issue #4460)."
   },
   {
    "id": 12617,
@@ -569253,7 +569262,7 @@
    "difficulty": 2,
    "scored": "rule",
    "score_note": "Provisional score by rule from the source listing, carried over from grouped lead 12266 (research/sweep_2026-12-24_ww1ciphers/). The message was not viewed.",
-   "known": "Three-letter code (each group one code value), not the letter cipher of targets/giers1900: that key does not apply. The WWI Cipher Repository has a transcription and knows no value (27 Dec 2026). Checked by Tarruck Wheeler, issue #4460."
+   "known": "Three-letter code (each group one code value), not the letter cipher of targets/giers1900: that key does not apply. The WWI Cipher Repository has a transcription and knows no value (27 Dec 2026). Checked by Tarruck Wheeler, issue #4460. Transcription in targets/vogak1900 (Tarruck Wheeler, CC BY 4.0, issue #4460)."
   },
   {
    "id": 12618,
@@ -569288,7 +569297,7 @@
    "difficulty": 2,
    "scored": "rule",
    "score_note": "Provisional score by rule from the source listing, carried over from grouped lead 12266 (research/sweep_2026-12-24_ww1ciphers/). The message was not viewed.",
-   "known": "Three-letter code (each group one code value), not the letter cipher of targets/giers1900: that key does not apply. The WWI Cipher Repository has a transcription and knows no value (27 Dec 2026). Checked by Tarruck Wheeler, issue #4460."
+   "known": "Three-letter code (each group one code value), not the letter cipher of targets/giers1900: that key does not apply. The WWI Cipher Repository has a transcription and knows no value (27 Dec 2026). Checked by Tarruck Wheeler, issue #4460. Transcription in targets/vogak1900 (Tarruck Wheeler, CC BY 4.0, issue #4460)."
   },
   {
    "id": 12619,
@@ -569323,7 +569332,7 @@
    "difficulty": 2,
    "scored": "rule",
    "score_note": "Provisional score by rule from the source listing, carried over from grouped lead 12266 (research/sweep_2026-12-24_ww1ciphers/). The message was not viewed.",
-   "known": "Three-letter code (each group one code value), not the letter cipher of targets/giers1900: that key does not apply. The WWI Cipher Repository has a transcription and knows no value (27 Dec 2026). Checked by Tarruck Wheeler, issue #4460."
+   "known": "Three-letter code (each group one code value), not the letter cipher of targets/giers1900: that key does not apply. The WWI Cipher Repository has a transcription and knows no value (27 Dec 2026). Checked by Tarruck Wheeler, issue #4460. Transcription in targets/vogak1900 (Tarruck Wheeler, CC BY 4.0, issue #4460)."
   },
   {
    "id": 12620,
@@ -569358,7 +569367,7 @@
    "difficulty": 2,
    "scored": "rule",
    "score_note": "Provisional score by rule from the source listing, carried over from grouped lead 12266 (research/sweep_2026-12-24_ww1ciphers/). The message was not viewed.",
-   "known": "Three-letter code (each group one code value), not the letter cipher of targets/giers1900: that key does not apply. The WWI Cipher Repository has a transcription and knows no value (27 Dec 2026). Checked by Tarruck Wheeler, issue #4460."
+   "known": "Three-letter code (each group one code value), not the letter cipher of targets/giers1900: that key does not apply. The WWI Cipher Repository has a transcription and knows no value (27 Dec 2026). Checked by Tarruck Wheeler, issue #4460. Transcription in targets/vogak1900 (Tarruck Wheeler, CC BY 4.0, issue #4460)."
   },
   {
    "id": 12621,
@@ -569393,7 +569402,7 @@
    "difficulty": 2,
    "scored": "rule",
    "score_note": "Provisional score by rule from the source listing, carried over from grouped lead 12266 (research/sweep_2026-12-24_ww1ciphers/). The message was not viewed.",
-   "known": "Three-letter code (each group one code value), not the letter cipher of targets/giers1900: that key does not apply. The WWI Cipher Repository has a transcription and knows no value (27 Dec 2026). Checked by Tarruck Wheeler, issue #4460."
+   "known": "Three-letter code (each group one code value), not the letter cipher of targets/giers1900: that key does not apply. The WWI Cipher Repository has a transcription and knows no value (27 Dec 2026). Checked by Tarruck Wheeler, issue #4460. Transcription in targets/vogak1900 (Tarruck Wheeler, CC BY 4.0, issue #4460)."
   },
   {
    "id": 12622,
@@ -569428,7 +569437,7 @@
    "difficulty": 2,
    "scored": "rule",
    "score_note": "Provisional score by rule from the source listing, carried over from grouped lead 12266 (research/sweep_2026-12-24_ww1ciphers/). The message was not viewed.",
-   "known": "Three-letter code (each group one code value), not the letter cipher of targets/giers1900: that key does not apply. The WWI Cipher Repository has a transcription and knows no value (27 Dec 2026). Checked by Tarruck Wheeler, issue #4460."
+   "known": "Three-letter code (each group one code value), not the letter cipher of targets/giers1900: that key does not apply. The WWI Cipher Repository has a transcription and knows no value (27 Dec 2026). Checked by Tarruck Wheeler, issue #4460. Transcription in targets/vogak1900 (Tarruck Wheeler, CC BY 4.0, issue #4460)."
   },
   {
    "id": 12623,
@@ -569463,7 +569472,7 @@
    "difficulty": 2,
    "scored": "rule",
    "score_note": "Provisional score by rule from the source listing, carried over from grouped lead 12266 (research/sweep_2026-12-24_ww1ciphers/). The message was not viewed.",
-   "known": "Three-letter code (each group one code value), not the letter cipher of targets/giers1900: that key does not apply. The WWI Cipher Repository has a transcription and knows no value (27 Dec 2026). Checked by Tarruck Wheeler, issue #4460."
+   "known": "Three-letter code (each group one code value), not the letter cipher of targets/giers1900: that key does not apply. The WWI Cipher Repository has a transcription and knows no value (27 Dec 2026). Checked by Tarruck Wheeler, issue #4460. Transcription in targets/vogak1900 (Tarruck Wheeler, CC BY 4.0, issue #4460)."
   },
   {
    "id": 12624,

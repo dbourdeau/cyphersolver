@@ -1,0 +1,35 @@
+# Thirteen telegrams of Giers to Colonel Vogak, Peking to Tientsin, 28 May to 10 June 1900 (catalogue 12611 to 12623)
+
+Status: attempted, open. A three-letter code: 411 groups, 247 different; no value of the code is known. Transcribed by Tarruck Wheeler with Claude (issue #4460, CC BY 4.0); not read.
+
+[Transcription](transcription.txt) · [count script](count.py)
+
+## The documents
+
+Politisches Archiv des Auswärtigen Amts, RZ 201/18497, images 618 to 709: thirteen telegrams of the Russian minister in Peking, N. K. Giers, to Colonel K. I. Vogak (Wogack) in Tientsin, intercepted during the Boxer rising. 12616 runs over images 643 to 645, 12611 over 618 and 619, 12615 over 631 and 632. Each telegram matches the number of words the clerk charged for (contributor's count). George Lasry's WWI Cipher Repository lists them as undeciphered and has its own transcription, for example [12616](https://www.ww1ciphers.com/message/paaa-rz201-18497-img643).
+
+## The system
+
+Not the letter cipher of `targets/giers1900`: the 1,233 letters hold no c, q or w (in the five giers1900 telegrams q and w are 56 of 1,375 letters, so about 50 would be expected). Each group is taken as one code value. `python count.py` gives 411 groups, 247 different, 1,233 letters; the most frequent groups are rin (15), yng (14) and jpv (12).
+
+Words sent in clear: soobschu (12614), beretsia and telegrafiruite chto sdelaete (12616), vozstanolenii (12619), ostavim (12622).
+
+## Transcription doubts
+
+- Five letters - read: (l or e)ih, o(v or r)x, (e or l)ye, (l or e)dd as in transcription.txt; checked: the review of #4460 compared five telegrams (images 618, 631, 643, 654, 693) with Lasry's transcription: the groups agree, and Lasry has lih, ovx, lye and ldd.
+
+## Remaining gaps
+
+- The code values - blocker: no-key-material; no code book, and no clear copy by Giers or Vogak, is known.
+
+## Escalation
+
+- [x] siblings: telegram 415 of 2 June (image 650, read in targets/giers1900) tells the admiral that Giers is telegraphing Vogak to send Cossacks for the Europeans who fled Paotingfu; 12616 (No. 412, taken in about 3:25 pm) is very likely that order (contributor's crib, not tested against the groups). The Belgian minister's telegram of 3 June (targets/joostens1900) names Ossent, Madame Astier and two Italians as missing.
+- [x] clear-pages: the clear words above; no gloss on the sheets.
+- [x] known-keys: the giers1900 key fails (no c, q, w).
+- [ ] print: Russian printed collections of Giers's telegrams of 1900 not searched.
+- [ ] key-rebuild: the contributor's guesses (jpv a stop or "and"; groups in r mostly endings or small words; uxk the Cossacks or the missing people) are not confirmed.
+
+## Credit
+
+Tarruck Wheeler with Claude: transcription, the correspondents and the crib (issue #4460, CC BY 4.0 for the transcription; the scans are not covered). Daniel Bourdeau: catalogue 12611 to 12623.

@@ -31,16 +31,17 @@ The probable first reference is 467 continuing 466, and 468 (kopp1920no468) refe
 
 The 25-column order for 467 recurs in separate traffic. Dispatch 468 on the same sheet has a different key; its match with Chicherin 7295 is in kopp1920no468.
 
-* **467 → Chicherin 11115.** The unchanged order gives Russian fragments on both 275-position tapes. The first pass scores 0.368696, above the strongest randomized order at −0.253139 and the strongest letter shuffle at −0.325687. The message appears to concern specialist recruitment and a possible allowance. The percentage clause remains uncertain. [Image evidence](evidence-11115/NOTES.md) · [Controls](evidence-11115/RECOVERY.md) · [Reading](evidence-11115/translation.md)
+* **467 → Chicherin 11115.** The unchanged order gives Russian fragments on both 275-position tapes. The first pass scores 0.368696, above the strongest randomized order at −0.253139 and the strongest letter shuffle at −0.325687. The message appears to concern specialist recruitment and a possible allowance. The percentage clause remains uncertain. A [second transcription layer](evidence-11115/collation-4635/README.md) (Bryce Adams, issue #4635, 28 December 2026), made with the key in view, changes 37 letters and gives 22 of 33 words exactly (66.7%), against 13 of 36 on the first layer; on it 11115 is read in part. No blind reading of the changed letters has been made. [Image evidence](evidence-11115/NOTES.md) · [Controls](evidence-11115/RECOVERY.md) · [Reading](evidence-11115/translation.md)
 * **467 → Kopp 313.** The literal 1,002-position transfer failed. A later reconstruction of 990 cells produces connected text on a Red Cross agreement. Its controls condition on the selected layout. Preserve both the opening 41990 and the closing 41999. [Failed and revised tests](evidence-313/README.md) · [Contemporary publication](evidence-313/reading/CONTEXT.md)
 
 Daniel Bourdeau catalogued 11115 and 313. Andrew Beling with AI agents contributed the additional transcriptions and provisional readings. The recovery claim remains the original 467 order.
 
 ## Remaining gaps
 
+- 11115: a blind reading of the eight changed groups of the second layer - blocker: workable. A reader who has not seen the output should copy them from the scan.
 - The exact earlier wire 466 remains unidentified - blocker: workable. Page 106 repeats 41999 on an independently headed and dated October wire with a different body.
 - Restorations in the political argument, personal names, continuation formulas and several group joins remain uncertain - blocker: workable. Stronger fixed-rank placements do not settle the ink.
-- No period key sheet has been identified - blocker: workable. The 11115 projection is partial and the 313 reading depends on a retrospectively selected layout. The 467 layout and wording remain provisional.
+- No period key sheet has been identified - blocker: workable. The 11115 reading is partial and the 313 reading depends on a retrospectively selected layout. The 467 layout and wording remain provisional.
 
 ## Escalation
 

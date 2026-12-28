@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "DCXXI.4.427.2",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.4.427.2",
    "date": "26 March 1922",
    "year": 1922,
@@ -42,7 +42,7 @@
   },
   {
    "id": "DCXXI.5.487.1",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.5.487.1",
    "date": "20 May 1922",
    "year": 1922,
@@ -164,10 +164,10 @@
   }
  ],
  "outcome": {
-  "class": "not read",
+  "class": "already solved",
   "key": "recovered",
   "method": "read from existing decipherment",
-  "method_basis": "Table taken from the period gloss, tested on a page not used for it. Not counted as read: no reader has graded the text.",
+  "method_basis": "Table taken from the period gloss, tested on a page not used for it. Class already solved: both letters were deciphered in 1922. The review of PR #4621 graded both texts A.",
   "key_evidence": "Page 2 of DCXXI.4.427.2; DCXXI.4.428.1.",
   "first_break": false,
   "contribution": [
@@ -222,9 +222,9 @@
     "detail": "They do not occur; values from the order of the circle."
    },
    {
-    "item": "a reader's grade",
+    "item": "no check by a person",
     "blocker": "workable",
-    "detail": "No reader outside this work has seen the text."
+    "detail": "An AI reviewer graded both texts A (PR #4621); no person has checked them."
    }
   ],
   "texts": [
@@ -236,7 +236,7 @@
     "reading": "texts/DCXXI.4.427.2_reading.md",
     "translation": "texts/DCXXI.4.427.2_translation.md",
     "language": "es",
-    "state": "decoded, not read",
+    "state": "read",
     "read_share": 0.986,
     "cipher_words": 146,
     "holes": 2,
@@ -253,7 +253,7 @@
     "reading": "texts/DCXXI.5.487.1_reading.md",
     "translation": "texts/DCXXI.5.487.1_translation.md",
     "language": "es",
-    "state": "decoded, not read",
+    "state": "read",
     "read_share": 0.966,
     "cipher_words": 59,
     "holes": 2,
@@ -263,6 +263,6 @@
     "note": "Glossed at the time."
    }
   ],
-  "notes": "No image in the repository; the scans are linked. No reading_review: it is for the reviewer."
+  "notes": "No image in the repository; the scans are linked. The reading reviews are by the review of PR #4621."
  }
 }

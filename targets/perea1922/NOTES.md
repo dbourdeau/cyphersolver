@@ -1,6 +1,6 @@
 # perea1922: two letters from Minatitlán to Félix Díaz, March and May 1922
 
-Status: **decoded, not read**. The key gives 201 of 205 cipher words letter for letter. Every cipher run has its clear written over it by a hand of the time, so the content was already known in 1922. No reader outside this work has graded the text.
+Status: **already solved** (deciphered in 1922). The key gives 201 of 205 cipher words letter for letter. Every cipher run has its clear written over it by a hand of the time, so the content was already known in 1922. An AI reviewer graded both texts A at the merge (PR #4621); no person has checked them.
 
 CEHM-Carso, Mexico City, Fondo DCXXI (Archivo de Félix Díaz). Typed letters in clear; names and key words are in two-digit numbers. From lead 12919.
 
@@ -8,8 +8,8 @@ CEHM-Carso, Mexico City, Fondo DCXXI (Archivo de Félix Díaz). Typed letters in
 
 | Letter | Date | Clean cipher words | State |
 |---|---|---|---|
-| [DCXXI.4.427.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/4/427/2/DCXXI.4.427.2.0001.jpg) | Minatitlán, 26 March 1922 (date in cipher) | 144 of 146 | decoded, not read |
-| [DCXXI.5.487.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/5/487/1/DCXXI.5.487.1.0001.jpg) | Minatitlán, 20 May 1922 | 57 of 59 | decoded, not read |
+| [DCXXI.4.427.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/4/427/2/DCXXI.4.427.2.0001.jpg) | Minatitlán, 26 March 1922 (date in cipher) | 144 of 146 | already solved |
+| [DCXXI.5.487.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/5/487/1/DCXXI.5.487.1.0001.jpg) | Minatitlán, 20 May 1922 | 57 of 59 | already solved |
 
 **The writer.** The CEHM record of [DCXXI.4.428.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/4/428/1/DCXXI.4.428.1.0001.jpg) names Carlos Perea in square brackets. That sheet is a decipherment of 4.427.2. We could not read the signatures with certainty. 5.487.1 has the same table and the same place; that it is the same writer is our inference.
 
@@ -67,7 +67,7 @@ This is what the letters say; it was not checked against other sources.
 ## Remaining gaps
 - four slips of the typist (*minatlan, toruco, arma2, mrvimiento*) - blocker: no-key-material; the gloss has the right word
 - 33, 20 and 21 - blocker: no-key-material; they do not occur
-- a reader's grade - blocker: workable
+- no check by a person - blocker: workable
 
 ## Escalation
 - [ ] siblings: other letters from Minatitlán were not searched for

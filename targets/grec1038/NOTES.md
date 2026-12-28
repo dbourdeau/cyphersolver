@@ -23,7 +23,7 @@ vernacular Greek spelled by sound (κε = και, λισιν = λύσιν). 390 
 4. **C, lines 22-24: for ague (ῥῖγος),** write on three cloves of garlic and eat them.
 5. **Lines 25-26, plain letters:** for snakebite (υς δαχμα οφηδηου), magic words and an invocation.
 
-Doubtful in the translation: μανάρα "axe" (looked at "through the hole"; no parallel found) and μ. ζʹ after "7 times" ("7 days"?). "Bowl" (καυκίν, written κα-ι-κιν) and one text per
+Doubtful in the translation: μανάρα "axe" (looked at "through the hole"; no parallel found) and ν ζʹ after "7 times" (not explained). "Bowl" (καυκίν, written κα-ι-κιν) and one text per
 clove are supported by the parallels below.
 
 Line numbers jump from 19 to 22 at the four rows of ringed characters: the note has 24 lines of writing, the last numbered 26.
@@ -83,6 +83,7 @@ Both are separate AI agents of the same model family, so this checks the work an
   ὑμαίρᾳ (= ἡμέρᾳ), τὰς χαλκᾶς, τὰς πύλας, ζωήν, θαῦμα, δάγμα. γλίθες (ancient ἀγλῖθες "cloves") and σκέρδο (σκόρδο) were not found
   elsewhere in these forms; βέρσο is an Italian loan (Kriaras), which suggests a date later than the codex, not proved.
 - **Key replay** (`docs/_replay.py`): the reading respelled by sound is the key's output, word for word, except the places marked in `reading.txt`.
+- **Third reading of lines B11 to B16, 28 Dec 2026** (Brice Dudout, with a Claude agent, issue #4628): copied from the image before any file of this folder was opened. All 158 cipher signs are the same. It corrected the ν of line 14. Also an AI agent of the same family, so not a full outside check.
 
 ## Earlier work
 
@@ -112,7 +113,8 @@ Not opened: the studies of the literary texts cited by Pinakes, and Delatte's *A
 
 - first sign (line 17, before -α) - read: ?; checked: image, decode; long stroke with a bar on top, the usual ν is forked.
 - two signs (line 17, after ας ένι) - read: ?; checked: image, decode; no other occurrence.
-- numbers (line 14, end) - read: ζʹ, μ. ζʹ; checked: image, decode (plain numerals, not enciphered), transcription; first taken as 47, but the second overline covers ζ only.
+- numbers (line 14, end) - read: ζʹ, ν ζʹ; checked: image, decode (plain numerals, not enciphered), transcription; first taken as 47, then as μ. ζʹ ("7 days"?). On 28 Dec 2026 the letter was read as ν: a straight stem and one cup, like the ν of ονοματυ in the last line and unlike its μ. The second overline covers ζ only.
+- κα ι κιν (line 11) - read: as given; checked: image; a wide gap and no point between κα and ι.
 - θ of καθένα (line 23) - read: θ; checked: image, decode, transcription; the blind reader saw a ring with a faint second ring and left it open; the word requires θ.
 - third group (line 1) - read: σιν; checked: image, decode; first typed σαν by mistake, corrected.
 

@@ -32,6 +32,11 @@ As reported by the contributor: the Heidelberg catalogue of 2016 (p. 665) mentio
 
 - third sign of the third word - read: n; checked: image (contributor), decode (the key gives *mentzer* with n); only the right half is left, at a seam in the paper
 - last word, komer - read: kom er, "may he come"; checked: image (contributor), decode; clumsy, but similar questions of the volume end in *kumb*
+- first sign of the sixth word - read: II (g); checked: image, decode; blotted, and a blind reader saw one upright only; on a second look two uprights run together with ink. The pattern of *gefengknus* uses this sign as the same as the sixth
+- *gefengknüs* - read: ü in the reading; checked: image; two small dots stand above this o sign and not above the same sign in *aus*. The transcription and the decryption do not show them
+- the last word is written as one, without a point; *kom er* is our division
+
+**Second reading of the signs, 28 December 2026** (Brice Dudout, with a Claude agent, issue #4628): the whole line, copied from the scan before any file of this folder was opened. 32 of 33 signs are the same; the other is the first sign of the sixth word, above. No key value changes. No person has looked at the image, and both readings were made with Claude.
 
 ## Remaining gaps
 

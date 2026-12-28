@@ -11,6 +11,15 @@ CEHM-Carso, Mexico City, Fondo DLI, [DLI.16.3108.1](https://visor.cehm.org.mx/as
 
 Eight numbers stand where the clear text has the eight letters of *libertad*. The long number 4520 stands where it has *Tente. Corl. Alejo Sánchez*. Each number occurs once, so nothing confirms a value a second time.
 
+## The days before
+
+Two telegrams found by Tarruck Wheeler (issue #4584, 28 December 2026); the scans were not opened in the review:
+
+- 24 March 1892, Reyes to President Díaz ([DLI-1.8.4926](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI-1/8/4926/DLI-1.8.4926.0001.jpg)): the case over the murder of the Castillo brothers was being dropped, so Lieutenant Colonel Alejo Sánchez would have to be set free, and Reyes thinks his presence in Matamoros "muy inconveniente".
+- 25 March 1892, Díaz to Reyes ([DLI.16.3106.1, image 2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/16/3106/1/DLI.16.3106.1.0002.jpg)), partly in a number code with the clear text on the form: the Ministry will summon Alejo Sánchez. That code was not worked on.
+
+The name, the rank, the town and *libertad* fit this exchange. It supports the clear text, but does not show how much of the phrase 4520 covers. The Castillo brothers are those of DLI-1.7.3788 in [reyes1890](../reyes1890/NOTES.md).
+
 ## Not the older key
 
 - [reyes1890](../reyes1890/NOTES.md), the key of Lojero and Reyes in 1890 and 1891, gives none of the eight letters. By the finder, a telegram of Lojero of 3 December 1891 (DLI.15.2891.1) still has the older key. So the key changed between that day and 26 March 1892.

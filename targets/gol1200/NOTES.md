@@ -23,6 +23,22 @@ The photographs and printed facsimile plates are linked (`frames.tsv`); republic
    - **Prior 23-corpus Sweep Context (`corpus_manifest.tsv`):** Consecutive-word *notarikon* and character-level substitution were ruled out across 23 public corpora (`2,787,704` cleaned lexical words, including `612,942` pure-Latin Nidaros words) before the verse-initial search succeeded.
    - **In-repo `--full` negative controls:** Power-calibrated 1-parameter shift controls (Caesar, Atbash, Futhark-16, Futhark-21, Bonifatii) achieve `20/20` synthetic recovery on both Latin and Old Norse and are negative on `N 569` (Latin Olsen `z = -1.94`, Nordby `z = -0.99`, Old Norse `z = +0.78`); step-1 runic-Latin consonant-skeleton gives Olsen `z = -0.29` and Nordby `z = +0.88`.
 
+## A runologist's opinion (28 December 2026)
+
+The contributor wrote to K. Jonas Nordby (Ph.d. runology, Senior Curator, MiA - Museums in Akershus), whose 2018 reading of the line is used here. Nordby answered with a full assessment. The contributor reports permission to post it in the thread of PR #3127 and to give the name here; we did not write to Nordby ourselves.
+
+Nordby finds the solution convincing for line A, and natural for `N 572` and `N 574`: "I am convinced that you have found the right solution" (contributor's translation from Norwegian). The points of the letter, in our words:
+
+- `r. 21` and `r. 34`: the verses begin with U, but the runes are forms of k and the line has no u-rune. The letter has no good explanation. The carver may have confused the two, since both are a stave and a curved branch.
+- `r. 36 s`: no explanation.
+- `r. 35`: can be read as a bind-rune of d and p, which would fit *Domini* and *Pedes*.
+- `r. 39`, `41`, `43`, `60`: whether the rune is dotted can only be settled on the wall.
+- `r. 53`: perhaps a d that the carver corrected to e; a stave above the line looks dotted. It would fit *Et*.
+- `r. 54`: a. The n in the 2018 reading was a mistake.
+- `r. 56`: a single stroke above the a may correct it to i, which would fit *Irruat*.
+
+Nordby worked from Aslak Liestøl's photographs and has not examined the carving itself. This is an opinion on the solution, not a new reading from the wall, so the counts stay as they are (54 of 61). The letter advises an article and an examination of the carving in Oslo.
+
 ## Transcription doubts
 
 - `r. 9 k, r. 11 g` (`del_1`, M2 / A.2) - read: `k`, `g` (Olsen) vs low-branched `k/g` resembling inverted `u` (Liestol); checked: image, decode, transcription; Isa 38:11 *Quesiui* and Isa 38:12 *Generatio* confirm Olsen `k` and `g`.
