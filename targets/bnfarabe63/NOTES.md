@@ -44,7 +44,7 @@ On f. 134v another person wrote in Coptic letters, in clear: "the least, Gabriel
 
 ## Transcription doubts
 
-- f. 29r, signs 1-2; f. 60v, signs 1-7; f. 136r, signs 7-10 - open; checked: image at full size, decode (no value given); rubbed out or lost in the gutter; the other signatures show what stood there
+- f. 29r, signs 1-2; f. 60v, signs 1-7; f. 136r, signs 7-10 - read: no letters (rubbed or lost); checked: image at full size, decode (no value given), independent transcription; rubbed out or lost in the gutter; the other signatures show what stood there
 - f. 85v, six signs after "ibn Abu" - read: الفتوح, probable; checked: image at full size, rotated, decode, independent transcription. ا ل ف stand above the line, ف without a visible dot; ت has the shape of the second م with two dots, and is known only from them (elsewhere ت is another sign); و and ح are clear
 - f. 87v, start - read: وهو; checked: image at full size, decode, independent transcription. An earlier transcription had two signs before it (specks) and took it for خ, ل and a ring
 - f. 87v, ring in "Nasr" - read: ص; checked: image, decode; the only one in the book, from the word

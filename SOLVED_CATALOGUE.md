@@ -1631,4 +1631,6 @@ Two lines below a wheat receipt from Oxyrhynchus, 179-180 AD, British Library Pa
 
 ## Two pen cases from Antinoé: a Roman calendar table, not a cipher (27 December 2026)
 
+Six lines taken for a cipher in a letter from a son in Qus to his mother (Cairo Geniza, JTS ENA 4100.7b, PGP 11951; catalogue 2883). **Not a cipher; no cryptanalytic solution, difficulty score or solve credit.** Listed as an unread cipher, the lines are probably Berber in Hebrew letters: 22 of 28 words fit in form and sense, 3 are doubtful and 3 are not explained. Not checked by a Berberist. [`targets/ena4100/`](targets/ena4100/) · [write-up](https://cyphersolver.com/ena4100.html)
+
 The lines on two scribes' pen cases from Antinoé, AF 5158 (the scribe Pamio, 6th century) and E 21249 (6th-7th century), Musée du Louvre. **Not a cipher; no cryptanalytic solution, difficulty score or solve credit.** Printed since 1898 as a Gnostic litany, Ephesian letters or a cryptogram, the twelve lines give for each Roman month its initial, its days, and the days counted to the Nones, the Ides and the next Kalends; 58 of 60 entries on AF 5158 are what the calendar requires. No published reading was found, but Calament 2005 and the exhibition catalogues of 2000 and 2015 were not seen. [`targets/louvreaf5158/`](targets/louvreaf5158/) · [write-up](https://cyphersolver.com/louvreaf5158.html)

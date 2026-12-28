@@ -34,7 +34,7 @@ One number alone proves little: more than half of all numbers of this size are t
 - L no. 1 - read: ⲱⲝ (860), without the last sign of 866; checked: image of the printed page, decode (866 = Adonai)
 - L nos. 4, 5, 6, 7, 20 - read: ⲏ where other copies have ⲛ, ⲡ, ⲛ, ⲙ, ⲡ; checked: image of the printed page, decode (against the other copies); slips of the manuscript or of the print
 - L no. 16 - read: ⲁⲯⲕⲇ ⲃⲁ ⲯⲕⲃ, three groups for one number of D; checked: image, decode (against D); the dot above ⲇ may cancel it
-- D nos. 11 and 24 - read: ⲁ added by the scribe; last sign ⲥ for ⲟ; checked: the edition only, no image compared; decode (against the other copies)
+- D nos. 11 and 24 - read: ⲁ added by the scribe (no. 11), last sign ⲥ for ⲟ (no. 24); checked: decode (against the other copies), image not available (printed edition used)
 
 ## What was tried on nos. 12-24
 
