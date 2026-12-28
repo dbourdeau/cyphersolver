@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "target": "macdonald1900_consular",
+  "title": "Two four-figure consular-code telegrams of Sir Claude MacDonald, Peking, via Kiachta, 11-12 June 1900 (PAAA RZ 201/18497)",
+  "documents": [
+    {
+      "id": "img255",
+      "read": "read in part",
+      "shelfmark": "PAAA, RZ 201/18497, images 255-257",
+      "date": "11 June 1900",
+      "year": 1900,
+      "country": "United Kingdom",
+      "route": "Sir Claude MacDonald (Peking) to Marquess of Salisbury (Foreign Office, London), Telegram No. 108 via Kiachta",
+      "places": {
+        "from": "Peking",
+        "to": "London"
+      },
+      "language": "English",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Blue Book China No. 3 (1900), No. 112 (Peking, 11 June 1900, p. 51)"
+      },
+      "length": {
+        "tokens": 88,
+        "distinct": 76,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_img255.txt"
+      },
+      "transcription": {
+        "by": "published",
+        "source": "https://www.ww1ciphers.com/message/paaa-rz201-18497-img255",
+        "image_quality": "no images",
+        "notes": "George Lasry, The WWI Cipher Repository. Original PAAA scans not re-imaged locally."
+      }
+    },
+    {
+      "id": "img259",
+      "read": "read in part",
+      "shelfmark": "PAAA, RZ 201/18497, images 259-261",
+      "date": "12 June 1900",
+      "year": 1900,
+      "country": "United Kingdom",
+      "route": "Sir Claude MacDonald (Peking) to Marquess of Salisbury (Foreign Office, London), Telegram No. 109 via Kiachta",
+      "places": {
+        "from": "Peking",
+        "to": "London"
+      },
+      "language": "English",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Blue Book China No. 3 (1900), No. 116 (Peking, 12 June 1900, p. 52)"
+      },
+      "length": {
+        "tokens": 57,
+        "distinct": 55,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_img259.txt"
+      },
+      "transcription": {
+        "by": "published",
+        "source": "https://www.ww1ciphers.com/message/paaa-rz201-18497-img259",
+        "image_quality": "no images",
+        "notes": "George Lasry, The WWI Cipher Repository. Original PAAA scans not re-imaged locally."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "code"
+    ],
+    "summary": "British Legation Peking four-figure consular two-part codebook (0000-9569), transmitted in 5-figure telegraph groups and re-segmented into 4-figure code units.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 94,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "where": "George Lasry published the re-segmented 4-figure transcriptions and interlinear partial readings on The WWI Cipher Repository (ww1ciphers.com).",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "transcription",
+      "known plaintext",
+      "published reading"
+    ],
+    "attack": "known plaintext",
+    "human_role": "Automated Task E pipeline extracted the unified consular codebook, cross-verified against Blue Book China No. 3 (1900) Nos. 112 and 116, and packaged deterministic replay and permutation control.",
+    "tools": [
+      "Python scripts"
+    ],
+    "models": [
+      "Gemini"
+    ],
+    "first_date": "2026-12-28",
+    "last_date": "2026-12-28"
+  },
+  "solution": [
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "Imported George Lasry's published 4-figure consular-code transcriptions for PAAA RZ 201/18497 images 255 and 259.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "verification",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Consolidated 94 consistent four-figure consular entries across Nos. 108 and 109 (8 units confirmed identically in both telegrams) against Blue Book China No. 3 (1900) Nos. 112 and 116; left all unattested/structural units as [...].",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran 5,000 random permutations of active code-to-plaintext assignments (fitted-table control, not blind) scoring ordered LCS alignment against Blue Book Nos. 112 and 116.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-28",
+      "verdict": "pass",
+      "file": "control.txt",
+      "notes": "Fitted-table 5,000-permutation control (not a blind or held-out test); confirms exact mechanical replay (unmarked 0) and strong sequential alignment against Blue Book Nos. 112 and 116."
+    },
+    "class": "read in part",
+    "key": "partial",
+    "first_break": false,
+    "method": "key recovered based on plaintext from external sources",
+    "method_basis": "4-figure consular partial vocabulary published on ww1ciphers.com and cross-verified against Blue Book China No. 3 (1900) Nos. 112 and 116.",
+    "key_evidence": "Blue Book China No. 3 (1900) Nos. 112 and 116 parallel plaintexts; 8 shared code units confirmed identically across both telegrams.",
+    "contribution": [
+      "none"
+    ],
+    "fraction_read": 0.7586,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "tokens",
+    "fraction_read_source": "reading_*.md: 110 of 145 four-figure consular code units decoded directly by key.tsv; every unattested unit marked [...].",
+    "verification": [
+      "matched control",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "lasry",
+        "role": "new cipher",
+        "date": "2026-12-24",
+        "note": "Published the PAAA RZ 201/18497 British 4-figure consular code series on The WWI Cipher Repository."
+      },
+      {
+        "who": "lasry",
+        "role": "transcription",
+        "date": "2026-12-24",
+        "note": "Transcribed and re-segmented images 255 and 259 from PAAA RZ 201/18497."
+      },
+      {
+        "who": "lasry",
+        "role": "prior solution",
+        "date": "2026-12-24",
+        "note": "Published interlinear partial readings of Telegrams No. 108 and No. 109 on ww1ciphers.com."
+      },
+      {
+        "who": "agp1p7",
+        "role": "verification",
+        "date": "2026-12-28",
+        "note": "Consolidated unified 4-figure consular key.tsv, cross-verified against Blue Book China No. 3 (1900) Nos. 112 and 116, and added deterministic replay and fitted-table permutation control."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "16 unattested four-figure units in img255 and 17 in img259 (including repeated structural/control units 1323, 7121, 8738, 5800, 0918, 1084, 1086)",
+        "blocker": "open-codes",
+        "detail": "Not uniquely determined without the original British 4-figure consular codebook; left bracketed as [...]."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "img255",
+        "label": "11 June 1900, Catalogue #12480",
+        "transcription": "transcription_img255.txt",
+        "decryption": "decryption_img255.txt",
+        "reading": "reading_img255.md",
+        "language": "en",
+        "state": "read in part",
+        "read_share": 0.8068,
+        "cipher_words": 88,
+        "holes": 17,
+        "summary": "Reports Admiral's party half-way from Tientsin, telegraph interruption, Boxer attack on student interpreters on 8 June, assault on Belgian Legation Secretary, destruction by fire of the summer Legation at the hills, sent via Kiachta.",
+        "note": "Strict count of four-figure consular code units; all unattested units remain [...]."
+      },
+      {
+        "doc": "img259",
+        "label": "12 June 1900, Catalogue #12481",
+        "transcription": "transcription_img259.txt",
+        "decryption": "decryption_img259.txt",
+        "reading": "reading_img259.md",
+        "language": "en",
+        "state": "read in part",
+        "read_share": 0.6842,
+        "cipher_words": 57,
+        "holes": 18,
+        "summary": "Pressing message warning that mutinous Kansu soldiers hold the Peking railway terminus and may resist the relief party; Chinese Government seems powerless; useless to wait for troops from Singapore; urges Admirals not to hesitate.",
+        "note": "Strict count of four-figure consular code units; all unattested units remain [...]."
+      }
+    ],
+    "key_file": "key.tsv",
+    "notes": "Covers Catalogue #12480 (img255) and #12481 (img259). Maintainer review fields are intentionally left blank."
+  }
+}
