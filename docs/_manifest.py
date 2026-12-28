@@ -3547,7 +3547,7 @@ PAGES = [
          rights='Letters: Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettere S (Selvatico Estense, Starhemberg) and O (Olivazzi) (CC BY-NC-SA, via the Estense Digital Library); reading by Malcolm McBratney'),
     dict(slug='moermann1726c', label='Bavarian legation code 1719&ndash;1726', year='1719&ndash;1726', y=1726.31, place='Vienna &rarr; Munich', st='partial', stt='read in part with a known key',
          title='The code of the Bavarian legation in Vienna, 1719&ndash;1726',
-         blurb='One key for the drafts of the Bavarian legation in many volumes, among them Franz Hannibal von M&ouml;rmann&rsquo;s report of April 1726 on joining the alliance of Hanover. Read in part: 8,245 of 9,067 cipher words sure in eleven folders. No person has checked the copies.',
+         blurb='One key for the drafts of the Bavarian legation in many volumes, among them Franz Hannibal von M&ouml;rmann&rsquo;s report of April 1726 on joining the alliance of Hanover. Read in part: 8,186 of 8,999 cipher words sure in eleven folders. No person has checked the copies.',
          quote='&ldquo;&hellip; ohne printzen sterben solten: und hernach bayern von oesterreich sich bem&auml;chtigen k&ouml;nte&rdquo;',
          rights='Bayerisches Hauptstaatsarchiv (no image reproduced)'),
     dict(slug='palm1727', label='Palm 1726', year='1726', y=1726.1, place='London &rarr; Starhemberg', st='partial', stt='ciphertext-only break, partial',

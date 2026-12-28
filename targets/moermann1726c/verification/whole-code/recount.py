@@ -2,6 +2,8 @@
 # (and 381, open before, now probable).
 # Usage: python3 -I -B recount.py TARGETS_DIR
 # A word is what blanks part inside **...**: {..} probable, [..] supplied, ‹..› open, else sure. Shares are cut, not rounded.
+# Two first fragments of moermann1724 (TWICE) are kept in its reading/ but belong to whole drafts that are counted; they are left
+# out. Until 28 December 2026 they were counted a second time, which gave 9,067 words in all; the last line shows this.
 # The files are only read. "now" is counted in the readings; "published" is worked back from it with places.tsv and must
 # give the numbers published before (PUBLISHED). places.tsv names each word that holds one of the values changed in its folder.
 import re, sys, os, glob
@@ -10,8 +12,9 @@ ST = ["sure", "probable", "supplied", "open"]
 # number: value, grade now. SETTLED: folders whose key.tsv already had the value in grade A or B (nothing to list there)
 VALUES = {"72": ("ss", "A"), "386": ("Buol", "B"), "558": ("frau", "A"), "267": ("at", "B"), "423": ("Churfürst", "B"), "485": ("durchleichtig", "B"), "785": ("ministerium", "B"), "381": ("particulierement", "D")}
 SETTLED = {"558": ["moermann1726d"]} | {n: ["moermann1724", "moermann1724_149", "moermann1726b", "moermann1726c", "moermann1726d", "moermann1726e"] for n in ("267", "423", "485", "785")}
-PUBLISHED = {"moermann1719": (6, 4), "moermann1720b": (344, 282), "moermann1724": (551, 493), "moermann1724_149": (186, 154), "moermann1725": (452, 372), "moermann1725b": (835, 763),
+PUBLISHED = {"moermann1719": (6, 4), "moermann1720b": (344, 282), "moermann1724": (483, 434), "moermann1724_149": (186, 154), "moermann1725": (452, 372), "moermann1725b": (835, 763),
              "moermann1726": (1221, 1090), "moermann1726b": (645, 568), "moermann1726c": (2414, 2216), "moermann1726d": (1917, 1788), "moermann1726e": (496, 460)}
+TWICE = ["wien147-image133-june1724", "wien147-image277-1724"]
 def state(w): return 3 if "‹" in w else 2 if "[" in w else 1 if "{" in w else 0
 def words(f):
     s = open(f, encoding="utf-8").read().split("\n\n", 2)[2]
@@ -19,7 +22,7 @@ def words(f):
 def key(t): return {c[0]: (c[1], c[2].split()[-1]) for c in (l.split("\t") for l in open(f"{R}/{t}/key.tsv", encoding="utf-8").read().splitlines()[1:])}
 def share(a, n): return f"{int(1000 * a / n) / 1000:.3f}"
 P = [l.split("\t") for l in open(f"{HERE}/places.tsv", encoding="utf-8").read().splitlines()[1:]]
-used, tot0, tot1 = 0, [0] * 4, [0] * 4
+used, tot0, tot1, twice = 0, [0] * 4, [0] * 4, [0] * 4
 print("folder / document | words | published: sure probable supplied open share | now: sure probable supplied open share")
 for t in PUBLISHED:
     A, B, K = [0] * 4, [0] * 4, key(t)
@@ -31,6 +34,8 @@ for t in PUBLISHED:
         if d.endswith("_en") or d == "wien151-sentences": continue
         W = words(f); b = [0] * 4
         for w in W: b[state(w)] += 1
+        if d in TWICE:
+            assert not any(p[1] == d for p in P); twice = [i + j for i, j in zip(twice, b)]; continue
         a = b[:]
         # every place of a changed value that is not struck out must be listed
         found = []
@@ -57,3 +62,5 @@ print(f"together | {sum(tot0)} |", *tot0, share(tot0[0], sum(tot0)), "|", *tot1,
 by = {n: sum(1 for p in P if p[3] == n and p[5] != "sure" == p[6]) for n in VALUES if VALUES[n][1] != "D"}
 print("words that are now sure, by number:", ", ".join(f"{n} {VALUES[n][0]} {k}" for n, k in by.items()))
 print("places of 72 that are sure and were sure before:", sum(1 for p in P if p[3] == "72" and p[5] == p[6] == "sure"))
+old, new = ([i + j for i, j in zip(t, twice)] for t in (tot0, tot1))
+print(f"with the two fragments counted twice, as before: {sum(old)} words |", *old, "|", *new)

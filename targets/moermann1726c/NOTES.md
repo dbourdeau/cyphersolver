@@ -209,7 +209,7 @@ The postscript of 25 April is a piece of its own and is marked *read*. The repor
 
 The folders from `mirandola1723` to `moermann1726e` and `torring1726` use one key. They have one page (`docs/moermann1726c.html`) and one count, kept here: `verification/whole-code/`. Two records in `results.json` link the page, because the folders have two methods: `mirandola1723`, `moermann1720b` and `torring1726` recovered values from words written above the numbers; the twelve others were read with the key so made. The same key was still used in 1731 (`moermann1731`, Wien 196/1); that folder is not in this count.
 
-**8,245 of 9,067 cipher words are sure (0.909); 575 are probable, 186 supplied, 61 open.** Before, the folders gave 8,190. Seven values have words of the time above them and are now the same, with the same grade, in every folder that has them:
+**8,186 of 8,999 cipher words are sure (0.909); 572 are probable, 181 supplied, 60 open.** Before, the folders gave 8,131. Seven values have words of the time above them and are now the same, with the same grade, in every folder that has them:
 
 | Number | Value | Grade | Source | Words now sure |
 |---|---|---|---|---|
@@ -230,10 +230,12 @@ The folders from `mirandola1723` to `moermann1726e` and `torring1726` use one ke
 | `moermann1726b` | 645 | 568 | 569 (0.882) |
 | `moermann1726c` | 2,414 | 2,216 | 2,219 (0.919) |
 | `moermann1726d` | 1,917 | 1,788 | 1,798 (0.937) |
-| the four others | 1,239 | 1,111 | 1,111 |
-| together | 9,067 | 8,190 | 8,245 (0.909) |
+| the four others | 1,171 | 1,052 | 1,052 |
+| together | 8,999 | 8,131 | 8,186 (0.909) |
 
-**The nine words with 72.** A first recount, of 27 December, had 72 *s* in grade D and gave 8,184. Nine words that were sure had moved to probable; all nine are sure again, now with *ss* (*accession*, *verlassen*, *einlassen* and others; one in `moermann1724_149`, two in `moermann1726b`, six here).
+**Two pages were counted twice.** Until now the total was 9,067 words. It held images 133 and 277 of Wien 147 twice (68 words, 59 of them sure): once as the first fragments in `moermann1724/reading/`, and once inside the whole drafts that replace them. The profile of `moermann1724` always had 483 words, without the fragments; the common count now has 483 too. No other two texts of the eleven folders overlap (compared by runs of eight numbers). With the fragments the numbers would be 8,245 of 9,067, before 8,190.
+
+**The nine words with 72.** A first recount, of 27 December, had 72 *s* in grade D and gave 8,184 of 9,067 words. Nine words that were sure had moved to probable; all nine are sure again, now with *ss* (*accession*, *verlassen*, *einlassen* and others; one in `moermann1724_149`, two in `moermann1726b`, six here).
 
 The new state is entered in the `key.tsv` files, the decryptions, the readings, the notes and the profiles. `recount.py` counts the readings and works back to the earlier numbers with `places.tsv`, which names every word that holds a changed value; it stops if a place is missing, if a grade differs or if the earlier numbers do not come out (`RECOUNT.txt`). The first counts (`COMPTES.txt`), the frozen keys, the tests and the `reading_review` fields are unchanged; some review notes quote the older counts.
 
