@@ -56,12 +56,25 @@ Raince's key.
 5. Print: Champollion-Figeac 1847 (above); BnF archives search for Bayard's originals (Fr. 2945 holds the 1525
    Toledo procès-verbaux, a copy). No decipherment found.
 
+## The original found (28 Dec 2026)
+
+- **BnF Français 2976 f. 4r** (Gallica ark `btv1b9059844d`, view 8) is the original letter, signed by Bayard,
+  "A Tollede le v.e jo. de Janvier". The copy's margin "V. 41 f. 4" fits its folio. Found from the machine-text
+  cipher flags of the Voynich provenance session (`research/voynich_byproducts_2026-12-27/README.md`).
+- Its two cipher lines were read from sharp crops before comparing with `ct.txt`: 56 signs, one for one with the
+  copy's 56 (the copyist broke them into three lines and drew some shapes differently: his L is the original's ɗ, his
+  Pt is φ̂, his CM a circled m). So the copy is faithful and the transcription stands.
+- **No decipherment on the original.** A later hand wrote a two-word note in the right margin beside the lines (not
+  read).
+- The same volume holds Bayard's letter from Malines, 27 Dec 1530 (f. 7, `targets/bayard1530`): about 1,380 signs
+  from the same pool, with a partial contemporary interlinear decipherment. That is now the best route to the key.
+
 ## Remaining gaps
 - cipher passage, f. 84r ll. 17-19 (56 signs) - blocker: no-key-material; no key for Bayard's cipher on DECODE, in Tomokiyo or in print, and the Calvimont and Raince keys do not fit
 - same passage - blocker: too-short; 56 signs of 29 kinds, which a ciphertext-only homophonic attack cannot settle
 
 ## Escalation
-- [x] siblings: Clairambault 325 f. 67 (Calvimont, Biermann key) and Raince fr. 2984 checked; neither key fits. BnF catalogue search for Gilbert Bayard's original letters: fr. 3005 no. 60, fr. 3010 no. 30, fr. 3046 no. 35 (Malines 1530, to Montmorency), fr. 2968 no. 49, fr. 3921 no. 30; none is the Toledo 1526 original and Tomokiyo reports no cipher in them. The original ("V. 41 f. 4") was not identified
+- [x] siblings: Clairambault 325 f. 67 (Calvimont, Biermann key) and Raince fr. 2984 checked; neither key fits. BnF catalogue search for Gilbert Bayard's original letters: fr. 3005 no. 60, fr. 3010 no. 30, fr. 3046 no. 35 (Malines 1530, to Montmorency), fr. 2968 no. 49, fr. 3921 no. 30; none is the Toledo 1526 original and Tomokiyo reports no cipher in them. The original was found on 28 Dec 2026: fr. 2976 f. 4r (above), with no decipherment
 - [x] clear-pages: f. 84v is clear text (the letter continues); no decipherment on either image
 - [x] known-keys: Calvimont 1525/26 (Biermann) and Raince 1526 (Tomokiyo) tried, both ruled out
 - [x] print: Champollion-Figeac 1847 CCXVIII prints the letter and omits the cipher; Tomokiyo lists it as unsolved
@@ -70,6 +83,6 @@ Raince's key.
 
 ## What would move it
 
-- The original letter ("V. 41 f. 4": probably a Béthune or Brienne volume). The original signs would be cleaner
-  than the copyist's imitations, and a decipherment might be written on it.
+- The key of the Malines 1530 letter (fr. 2976 f. 7, `targets/bayard1530`), rebuilt from its interlinear glosses,
+  if Bayard kept the same key from 1526 to 1530. The original (fr. 2976 f. 4r) is found and has no decipherment.
 - Another Bayard letter from the 1525–26 Spanish embassy in cipher, or Montmorency's key for Bayard.
