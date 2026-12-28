@@ -308,6 +308,74 @@
     "image_quality": "good",
     "notes": "One copy by an agent who knew part of the key. A second copy without the key covers 17 texts of both volumes and both codes; see DISAGREEMENTS.md in moermann1731/verification/late-1731."
    }
+  },
+  {
+   "id": "wien196-2-1731-late-second",
+   "read": "not read",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 196/2, images 004, 017, 056, 057",
+   "date": "3 October to December 1731",
+   "year": 1731,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 145,
+    "distinct": 78,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/numbers-late-1731-second-wien196-2.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images, full size; not in this repository",
+    "image_quality": "good",
+    "notes": "One copy by an agent who knew much of the key. A second copy without the key covers image 17. See DISAGREEMENTS.md in moermann1731/verification/late-1731-second."
+   }
+  },
+  {
+   "id": "wien197-1731-11-seinsheim",
+   "read": "not read",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 197, images 165, 166",
+   "date": "13 or 18 November 1731",
+   "year": 1731,
+   "country": "Bavaria",
+   "route": "C. de Seinsheim, Schwetzingen -> an Excellency, by the place in the volume Mörmann, Vienna",
+   "places": {
+    "from": "Schwetzingen",
+    "to": "Vienna"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 11,
+    "distinct": 10,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/numbers-late-1731-second-seinsheim.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images, full size; not in this repository",
+    "image_quality": "good",
+    "notes": "One copy by an agent who knew much of the key. No second copy. See DISAGREEMENTS.md in moermann1731/verification/late-1731-second."
+   }
   }
  ],
  "system": {
@@ -414,6 +482,17 @@
    ],
    "what": "Published key unchanged on drafts of August to December 1731 (Wien 196/2 and 197): all six lots pass, 1,882 numbers. Image 123 of Wien 197 alone does not. 866 cipher words: 728 sure, 110 probable, 0 supplied, 28 open.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Published key unchanged on what was left of Wien 196/2 and 197: 118 pairs, -2.427, best of 400 shuffled keys -3.245. 71 cipher words: 51 sure, 19 probable, 1 open. A clear paper in the same volume tells the matter of images 22 and 23 and gives numerals.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -421,7 +500,7 @@
   "fraction_read": 0.781,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "outcome.texts, cipher words, strict: 382/489; probable, supplied and open words are holes. Not included: the texts of Wien 196/2 and 197 (728/866), decoded, not read; see NOTES-late-1731.md.",
+  "fraction_read_source": "outcome.texts, cipher words, strict: 382/489; probable, supplied and open words are holes. Not included: the texts of Wien 196/2 and 197 (728/866, and 51/71 in a second lot), decoded, not read; see NOTES-late-1731.md.",
   "key": "partial",
   "method": "read with known key",
   "method_basis": "416 values from the sibling folders; three meanings added from the context, one changed.",
@@ -472,7 +551,7 @@
    {
     "item": "Wien 196/2 and 197",
     "blocker": "workable",
-    "detail": "one copy only outside 17 texts; proposed values not validated; 1007, 1117, 1180, 836, 704, 1330, 1332 open"
+    "detail": "one copy only outside 18 texts; proposed values not validated; 1007, 1117, 1180, 836, 565 open"
    }
   ],
   "texts": [
@@ -678,6 +757,48 @@
     "holes": 80,
     "read_share": 0.819,
     "note": "Every probable, supplied or open word counts as a hole; 65 are probable. The English file is a condensed summary. Not in outcome.fraction_read. No review yet."
+   },
+   {
+    "doc": "wien196-2-1731-late-second",
+    "transcription": [
+     "transcription/wien196-2-image004-1731-10-03.txt",
+     "transcription/wien196-2-image017-1731-12-12.txt",
+     "transcription/wien196-2-image056-057.txt"
+    ],
+    "decryption": [
+     "decryption/wien196-2-image004-1731-10-03.txt",
+     "decryption/wien196-2-image017-1731-12-12.txt",
+     "decryption/wien196-2-image056-057.txt"
+    ],
+    "language": "de",
+    "state": "decoded, not read",
+    "reading": "reading/wien196-2-german-second.md",
+    "translation": "reading/wien196-2-german-second_en.md",
+    "summary": "The new Palatine envoy sounds Mörmann; an extract on the failure of Count Kuefstein's negotiation; headings of two secret papers.",
+    "cipher_markup": "**",
+    "cipher_words": 60,
+    "holes": 17,
+    "read_share": 0.716,
+    "note": "Every probable, supplied or open word counts as a hole; 17 are probable. The English file is a condensed summary. Not in outcome.fraction_read. No review yet."
+   },
+   {
+    "doc": "wien197-1731-11-seinsheim",
+    "transcription": [
+     "transcription/wien197-image165-1731-11.txt"
+    ],
+    "decryption": [
+     "decryption/wien197-image165-1731-11.txt"
+    ],
+    "language": "fr",
+    "state": "decoded, not read",
+    "reading": "reading/wien197-seinsheim-second.md",
+    "translation": "reading/wien197-seinsheim-second_en.md",
+    "summary": "French letter with eleven numbers of the German code: the Imperial envoy reproaches Seinsheim with a meeting of Unertl and the French envoy.",
+    "cipher_markup": "**",
+    "cipher_words": 11,
+    "holes": 3,
+    "read_share": 0.727,
+    "note": "Every probable, supplied or open word counts as a hole; 2 are probable. The English file is a condensed summary. Not in outcome.fraction_read. No review yet."
    }
   ],
   "key_file": "key.tsv"

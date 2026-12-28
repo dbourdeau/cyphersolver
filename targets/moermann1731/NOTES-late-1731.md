@@ -76,6 +76,36 @@ This is what an envoy reports of talks, not established facts. Words in {braces}
 - **8 December.** French letters from Munich are said to show that the court there has long known almost whole passages of what the Imperial envoys are to negotiate.
 - **29 December.** After the Bavarian vote the Emperor's {confessor} tells Mörmann that it held unseemly things and hurts the Emperor.
 
+## Second lot (28 December 2026, later the same day)
+
+Status: decoded, not read. 71 more cipher words in the small code: 51 sure (71.8 %), 19 probable, 1 open. The published key is unchanged. No person has checked the copies against the images.
+
+**All views of both volumes have now been looked at**, on images 1,167 pixels wide, or full size where there is cipher: the 67 views of Wien 196/2 and the 238 of Wien 197. On those small images a single number inside a clear text can be missed. Only one word stands in clear beside its numbers: on image 131 of Wien 197 *bedencklich* is struck out and 106 118 51 12 21 737 written over it, which agrees with six published values of the small code (`moermann1731/verification/late-1731-second/LATE-IMAGE-131.txt`; found after the tests, not counted). What was left is in this lot: here the small code, in `../moermann1733/NOTES.md` the large one.
+
+| Volume and piece | Cipher words | Sure | Probable | Supplied | Open |
+|---|---|---|---|---|---|
+| Wien 196/2, image 4, 3 October 1731 (beginning of the draft of images 5-8) | 13 | 13 | 0 | 0 | 0 |
+| Wien 196/2, image 17, extract sent on 12 December 1731 | 34 | 23 | 11 | 0 | 0 |
+| Wien 196/2, image 56, heading of paper "F" | 5 | 2 | 3 | 0 | 0 |
+| Wien 196/2, image 57, heading of paper "G" | 8 | 5 | 3 | 0 | 0 |
+| Wien 197, image 165, C. de Seinsheim, Schwetzingen, 13 or 18 November 1731, letter in French | 11 | 8 | 2 | 0 | 1 |
+| together | 71 | 51 | 19 | 0 | 1 |
+
+Files: `reading/wien196-2-german-second.md`, `reading/wien197-seinsheim-second.md`, with an English summary (`_en`) each; copies in `transcription/`, everything else in `verification/late-1731-second/`.
+
+**Test.** The same as above, protocol and keys hashed before the copies, each copy before the key was applied. Wien 196/2, images 4, 17, 56 and 57: 146 numbers, 135 with a sure value, 118 pairs, key -2.427, best of 400 shuffled keys -3.245: passes. Image 17 alone passes (57 pairs); the others have too few pairs to be judged alone. The first call of the program was given a wrong argument and scored nothing; the protocol asks for one run, this was the second call. The letter of image 165 has 11 numbers and was not tested.
+
+**A clear text beside the cipher.** Image 26 right of Wien 196/2 is a paper in clear German, headed in cipher as coming from the informant by Hartmann, Vienna, 8 December 1731. It tells the same thing as our cipher draft on images 22 right and 23 left: a letter "sub N. 198" of the French correspondent in Munich, of 1 December, on what is known there of the Imperial envoys' orders, "secret news from Vienna", and the advice to take every precaution. The draft follows it closely in other words. It supports the reading of these two pages and gives numerals: 1332 1330 is 198 and 1230 is 1. With them the date on image 17 reads as a day of December 1731. **This corrects our earlier rule "number minus 1229" and the value *tausend* for 1332**; see `verification/late-1731-second/proposed-values-second.tsv`. The day of the extract on image 18 right (1238) is then the 7th, not the 9th, and the reward on image 19 left (1235 1332 gulden) would be four hundred gulden. The readings of the first lot are left as they were.
+
+**What they say.** Reports of an envoy, not established facts.
+
+- 3 October: the beginning of the draft of images 5 to 8. The new Palatine envoy dined with Mörmann and asked about Count Starhemberg's mission in Munich; Mörmann hid that he knew more.
+- 12 December: extract of a letter of Baron {Halberg} to {Hartmann}. He is sorry that Count {Kuefstein}'s negotiation has not had the wished-for {outcome}. A cover on image 15 says in clear "extract from Mannheim", and the clear papers name the Palatine chancellor von Hallberg.
+- Papers "F" and "G", in clear below headings in cipher: what {Bartenstein} told {Hartmann} of the Bavarian conduct in the matter of the guarantee, and news to {Hartmann} from Baron {Francken} at {Regensburg}.
+- November 1731, Wien 197, images 165 right and 166: C. de Seinsheim, from Schwetzingen, in French with eleven numbers of the *German* code. The Imperial envoy reproached him with a meeting of Unertl and the {French} envoy.
+
+**Copies.** A second copy without the key covers image 17, and in the large code images 66 and 106: 230 numbers, no clear figure different, one blot read in two ways ([DISAGREEMENTS.md](verification/late-1731-second/DISAGREEMENTS.md)). The other pages stand in one copy, by an agent who knew much of the key.
+
 ## Values
 
 The key is not changed. Proposals and contradictions, "proposed, not validated", are in `verification/late-1731/proposed-values-small-code.tsv`.
@@ -90,7 +120,8 @@ The key is not changed. Proposals and contradictions, "proposed, not validated",
 
 ## Remaining gaps
 
-- open numbers, among them 1007, 1117, 1180, 836, 704, 1330, 1332, and 401 with a fraction - blocker: workable.
+- open numbers, among them 1007, 1117, 1180, 836, 565, and 401 with a fraction - blocker: workable; for 704, 1330 and 1332 there are now proposals from a clear text (second lot).
 - a second copy of the images outside the 17 texts - blocker: workable.
-- the month sign of a few drafts, and the pages of both volumes not looked at - blocker: workable.
+- the month sign of a few drafts - blocker: workable.
+- the clear German papers of the Imperial conference in Wien 197, headed in cipher: looked at, not copied - blocker: workable.
 - letters as received in Munich - blocker: needs-physical-access.
