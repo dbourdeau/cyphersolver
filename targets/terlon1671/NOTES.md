@@ -4,7 +4,8 @@ Status: decoded, not read. The key is **not validated**: it was rebuilt from the
 period clears, and its one held-out test failed (0.740 against a bar of 0.85). Despatch B has no clear. 98 cipher words:
 **58 sure (0.592, strict count, recount of 24 Dec 2026**; 69 = 0.704 before the recount, see "Escalation pass"), under the
 60% of a counted document. By letters, 360 of 444 are sure (0.811) and 410 give sense with the probable ones (0.923). No
-new held-out test was possible: no fresh material could be reached from this session. Brice Dudout, with Claude agents.
+new held-out test was possible: the images of the whole collection were searched on 28 Dec 2026 and hold no other
+despatch in this key (second escalation pass, below). Brice Dudout, with Claude agents.
 
 ## Sources
 
@@ -14,7 +15,10 @@ new held-out test was possible: no fresh material could be reached from this ses
     ff. 289-290 ("Lettere communi"), not in t. 4.
   - **B**, 24 January 1671, ff. 375-376 (views 393-394): **this target**. No clear known.
   - **C**, 10 March 1671, ff. 377-378 (views 395-396). Its period clear is t. 4 f. 379 (view 397).
-- Foli@ 3642 (H 258 t. 4): https://folia.scdi-montpellier.fr/recherche-folia/3642. Calames notice of no. 268:
+- Foli@ 3642 (H 258 t. 4): https://folia.scdi-montpellier.fr/recherche-folia/3642; IIIF manifest
+  https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/3642/manifest.json (t. 5 is 3643, t. 8 3646,
+  bis 1 3648, bis 2 3649). The 19th-century index of t. 4 (view 5) gives "Lettres ... de M. de Terlon" at ff. 369-384
+  (views 385-403). Calames notice of no. 268:
   https://calames.abes.fr/pub/ms/Calames-201911811411115657.
 - The scans are of a microfilm. The IIIF manifests say "Domaine public", but Calames says reproduction needs
   permission, so **no image or crop is committed here**. Several final digits sit in the binding fold of the volume.
@@ -97,24 +101,26 @@ a hole here.
 - 393|d|7, 393|d|4, 394|g|8, 394|g|10, 394|g|16, 394|g|20, 394|g|24 (B, six digits) - read: as transcribed; checked: image (blind sheet), decode.
 - 394|g|5 {75}, 394|g|3 {55}, 394|g|19 {19} (B) - read: as transcribed (t, la, s); checked: image (blind sheet of 2 Dec), decode.
 - 394|g|24 97 of {c}hose, 394|g|16 {74}, 394|g|17 56 (B) - read: as transcribed; checked: image (blind sheet), decode; the sense is not given.
-- 394|g|2 and 22 {39} (B) - read: unresolved (39 has no value; 394|g|2 read probable d by the model reading); checked: decode only; not on the image. Open.
+- 393|d|7-8 09 02 (B) - read: 09 02 as transcribed, not 04 04; checked: image (look after the decode, 28 Dec 2026, so probable only), decode. "Sa Sa" stays a hole.
+- 393|d|10 {17} (B) - read: unresolved; the second digit has the shape of the 4 of the 04 before it, not of the 7 of the 70 in the same line, so 14 is possible; checked: image (look after the decode, 28 Dec 2026), decode. Open.
+- 394|g|25 17 (B) - read: 17 as transcribed (the same 7 as the 97 beside it); checked: image (look after the decode, 28 Dec 2026), decode.
+- 394|g|2 and 22 {39} (B) - read: unresolved (39 has no value; 394|g|2 read probable d by the model reading); checked: decode; image look of 28 Dec 2026 at 394|g|22: a 3, unlike the 5 of the 57 beside it (after the decode, so probable only). Open.
 - 394|g|24 {96} (B) - read: as transcribed ("des" where "tenir" wants i); checked: decode only. Open.
 - 393|d|8 {61} and 394|g|21 {97} (B) - read: 61 = de, 97 = o as transcribed; checked: decode only (both give the sense); not on the image. Open; "de" stays a hole, "porteray" is a hole for its 14 anyway.
-- 394|g|14 6? (B) - read: unresolved, inside "plaind?rois" (62 = e likely); checked: decode; the earlier reading had dropped the group. Open.
+- 394|g|14 6? (B) - read: unresolved, inside "plaind?rois" (62 = e likely); checked: image (28 Dec 2026: the second digit is under the dark band of the binding on the microfilm), decode; the earlier reading had dropped the group. Open.
 - final digits in the binding fold (394|g|1, 3, 8, 9, 13, 14, 16, 17, 18, 24, 25) - read: `?`; checked: image, illegible on the microfilm.
 
 ## Remaining gaps
 
 - The key is not validated: fitted on A and C, the one held-out test failed, and B has no clear - blocker: no-key-material; another Terlon despatch in this cipher with a period clear would allow a test.
-- Codes with no value in the key: 17 (twice), 39 (twice), 177 (read Paris by alphabetical place) - blocker: no-key-material.
+- Codes with no value in the key: 17 (twice; the one at 393|d|10 looks more like 14 on the image), 39 (twice), 177 (read Paris by alphabetical place; Terlon's clear of 24 Sept 1670 speaks of "le nonce qui est en France", context only) - blocker: no-key-material.
 - Final digits lost in the binding fold of the microfilmed volume (eleven places) - blocker: illegible; the original volume, not the microfilm, may show them.
 - ‹pettass› and ‹ejepsif› (394|g|16-17): digits confirmed on the image, values in the key, no sense - blocker: workable.
-- The two `{39}` and the `9?` of 394|g|16: a small blind digit sheet (gain at most 11 letters, so not to 95%) - blocker: workable.
-- Probable words read by sense against the decode ({Sa Sa}inteté 09 02, ten{i}r with {96}, prev{ile}i{g}e 96 90, {desire}, {c}hose with 97) - blocker: workable.
-- No person has read the reading; no second transcription of the digits - blocker: workable.
+- The two `{39}`, the `{17}` of 393|d|10 and the `9?` of 394|g|16: a small blind digit sheet (gain at most 13 letters, so not to 95%); my looks of 28 Dec 2026 came after the decode and count as probable only - blocker: workable.
+- Probable words read by sense against the decode ({Sa Sa}inteté 09 02, written so on the image, ten{i}r with {96}, prev{ile}i{g}e 96 90, {desire}, {c}hose with 97) - blocker: workable.
+- No person has read the reading; no second transcription of the digits - blocker: workable. Runs for a blind copyist (no key, no reading shown): Foli@ 3642 view 393, right page, cipher lines 3-13; view 394, left page, lines 1-25 (image URLs under "Escalation pass 2"); the doubtful groups are 393|d|8 `{61}`, 393|d|10 `{17}`, 394|g|2 and 22 `{39}`, 394|g|8 `{69}`, 394|g|16 `{74}` and `9?`, 394|g|21 `{97}`, 394|g|24 `{96}`.
 - Choices by sense between the two values of 14 (s/y) and 99 (f/z) in ten words: marked since 24 Dec 2026; a rule of the encipherer's use (in A and C, 14 after a is always y, 7 of 7) is a regularity of French spelling, not a key value, so it was not put in the key - blocker: workable; the maintainer may rule that a choice between two values the key lists is not marked (then 69 of 98).
-- More siblings in H 258 t. 4 (Terlon's other despatches of 1670-1671 and any clear of B): the Foli@ record page loads, but its images (IIIF manifest on ged.scdi-montpellier.fr, viewer on mirador.scdi-montpellier.fr) and the Calames notice of the volume (calames.abes.fr) were refused by this session's network on 24 Dec 2026 - blocker: workable; a session that can reach those hosts (or Chrome) can list and transcribe them.
-- A new held-out test of key v4: needs a Terlon despatch in this key, with a clear, not used so far - blocker: workable; depends on the sibling search above (no fresh material, so nothing was frozen).
+- More siblings and a new held-out test of key v4 (Terlon's other despatches in this key, any clear of B, any reply): searched on the Foli@ images on 28 Dec 2026 (see "Escalation pass 2"): the collection holds no other despatch in this cipher and no clear of B - blocker: no-key-material; another archive (Terlon's own papers, the nunciature in Paris, the Danish Rigsarkivet) might hold a copy, not identified; the Calames notices (calames.abes.fr, refused by this session's network) were not read.
 - Print: Arckenholtz, *Mémoires concernant Christine* (1751-1760), not reached (archive.org and the Google Books API refused from this session, 24 Dec 2026); two web searches found no print of despatch B or of a reply to it - blocker: workable. Terlon's own printed *Mémoires* (1681) are said to cover his negotiations up to 1661, before these despatches (not checked here).
 
 ## Escalation
@@ -123,7 +129,7 @@ a hole here.
 - [x] clear-pages: clears found for A (no. 233, t. 5) and C (t. 4 f. 379); none found for B.
 - [x] known-keys: the five period tables of H 258 t. 10 (ff. 257-261) compared: none is this cipher (it is Terlon's own table, sent by Christina).
 - [ ] print: two web searches (24 Dec 2026) found no print of B; Arckenholtz's *Mémoires concernant Christine* could not be opened from this session (archive.org, Google Books API refused). Open.
-- [ ] siblings, second round (24 Dec 2026): the other despatches in H 258 t. 4 not reached (Foli@ images on ged.scdi-montpellier.fr and mirador.scdi-montpellier.fr, Calames refused by the session's network). Open.
+- [x] siblings, second round (24 Dec 2026, images refused; done 28 Dec 2026): the Terlon run of H 258 t. 4 (ff. 369-384), the unsigned letters of t. 5, the index of t. 8 and thumbnails of bis 1 and 2 searched: no other despatch in this key, no clear of B (see "Escalation pass 2").
 - [x] key-rebuild: v1 (A), v2 (A + C), v3 and v4 (after the digit checks).
 - [x] retry: B re-decoded with each key version and after each digit check; one independent model reading.
 - [x] retry, 24 Dec 2026: every hole retried in context (see "Escalation pass"); none could be closed from the files alone.
@@ -162,6 +168,37 @@ An escalation pass by this project on the files in the repository, with the imag
   French either; *{desire}* (s e s r e i e), *{gardaer}*, *prev{ile}i{g}e* (96 90), *ten{i}r* (`{96}` for 56, the same 9-for-5
   misreading corrected once in B by the image check), *{c}hose* (97 confirmed, one digit from 57; the one-digit rule
   does not apply to a rebuilt key): none can be closed without the image or new key material.
+
+## Escalation pass 2, 28 Dec 2026 (this project)
+
+A second escalation pass by this project, with the Foli@ images now reachable (IIIF manifests on
+ged.scdi-montpellier.fr; full scans 3200x2352 of the microfilm, kept outside the repository). Every look at the image
+was made after the decode, so what it suggests is probable, not sure, and the count does not change: **58 of 98
+(0.592)**.
+
+- **Images of B.** View 393: https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/013286926/doc/first/original;
+  view 394: https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/013286927/doc/first/original.
+  (1) 393|d|7-8 is written **09 02**, a clear 9 then 02, so the guess of the first pass (04 04 misread, as in A's "sa sa
+  inteté") is refuted; *{Sa Sa}inteté* stays a hole. (2) 393|d|10 `{17}`: its second digit has the shape of the 4 of
+  the 04 just before it, not of the 7 of the 70 in the same line; 14 (s/y) would give "a sa S." or "sa Y.", and "sa
+  {M}" stays a probable reading by sense. (3) 394|g|25 17 has the same 7 as the 97 beside it. (4) 394|g|22 `{39}` is
+  written with a 3, unlike the 5 of the 57 beside it. (5) The `6?` of 394|g|14 lies under the dark band of the binding:
+  illegible on the microfilm.
+- **Siblings.** The index of t. 4 (view 5) gives Terlon's letters at ff. 369-384 (views 385-403). They are three
+  cipher despatches (A, B, C, all used already) and clear letters: Hamburg 24 Sept 1670 (views 386-387), Copenhagen
+  27 Dec 1670 (views 392-393), 20 Nov 1671 (views 387-388), 5 Jan 1672 (view 398) and later ones to view 403. The index
+  of t. 5 lists signed letters and "24 lettres séparées" whose signatures were unknown; that run (views 293-321)
+  holds A's clear (no. 233) and no clear of B. The index of t. 8 (Christina's letters to her ministers) has no Terlon.
+  bis 1 and bis 2 have no index; their thumbnails show no cipher pages, and bis 1 view 102 is Christina's letter to
+  Terlon of 1686 (a clear copy). **No fresh material in this key exists in the collection, so no new held-out test was
+  built and nothing was frozen.** Key v4 is still not covered by any test.
+- **Clear letters as context.** The Hamburg letter of 24 Sept 1670 asks Christina to send him a cipher and says he
+  has "un chiffre avec le nonce qui est en France" (so the nuncio of B, "qui est a {Paris}", is the nuncio in France);
+  the letter of 20 Nov 1671 says the King of Denmark has granted him the privilege of building a house and a church
+  for Catholic worship in his capital, a design that may take him to Rome. Both fit the reading of B; neither gives a
+  key value, so no word moves.
+- **Hosts.** Reached: folia.scdi-montpellier.fr, ged.scdi-montpellier.fr (IIIF), mirador.scdi-montpellier.fr. Still
+  refused by this session's network: calames.abes.fr.
 
 ## Prior art
 

@@ -63,16 +63,16 @@ Neither count reaches 80%.
 
 | where (line) | word | why it is not sure |
 |---|---|---|
-| 393\|d\|7-8 | `{Sa Sa}inteté` | 09 02 decodes "ou se"; the sense ("reponce de Sa Sainteté") wants "Sa Sa". 09 has two values in A (ou, z). Despatch A writes the same words "de sa sa inteté" with 04 04 (389\|d\|6, aligned on its clear), so 09 02 may be 04 04 misread (4 read as 9 is the slip found 18 times in 24 in A and C); not checked on the image. |
+| 393\|d\|7-8 | `{Sa Sa}inteté` | 09 02 decodes "ou se"; the sense ("reponce de Sa Sainteté") wants "Sa Sa". 09 has two values in A (ou, z). Despatch A writes the same words "de sa sa inteté" with 04 04 (389\|d\|6, aligned on its clear), so 09 02 might have been 04 04 misread; the image (looked at on 28 Dec 2026, after the decode) shows 09 02 as transcribed, so the guess is refuted and the word stays probable. |
 | 393\|d\|8 | `{de}` | 61 is in braces in the transcription (doubtful digits). |
 | 393\|d\|9 | `{Paris}` | Nomenclator 177 is not in the key. Read from its alphabetical place between 176 Pape and 195 Prince, and from "nonce qui est a ...". |
-| 393\|d\|10 | `sa {M}[ajesté]` | 04 {17}: 17 is not in the key; "sa M." (an abbreviation) fits. |
+| 393\|d\|10 | `sa {M}[ajesté]` | 04 {17}: 17 is not in the key; "sa M." (an abbreviation) fits. On the image (28 Dec 2026, after the decode) the second digit looks more like the 4 of the 04 before it than a 7, so the group may be 14 (s/y). |
 | 393\|d\|12-13 | `l[o]btiens` | "je l btiens": no group for o. |
 | 394\|g\|1-3 | `apr[e]s`, `{d}'aller`, `[a]` | 394\|g\|1 ends in a digit lost in the fold (?); `{39}` has no value in the key (A's only `{39}` is glossed c); read as a misread 54 = d by an independent model reading (see NOTES.md). The a before Rome is supplied. |
 | 394\|g\|3 | `laffa[i]re` | The line ends with a digit lost in the fold. |
 | 393\|d\|3, 10; 394\|g\|2, 3, 5, 9, 15, 21, 22 | `j'a{y}`, `vai{s}`, `{y}`, `j'ava{y}`, `nant{y}`, `reviendra{y}`, `j'{y}`, `portera{y}`, `mo{y}` | 14 = s/y: the letter is chosen by sense between the two values in the key (counted sure before the recount of 24 Dec 2026). |
 | 394\|g\|7 | `{f}ait` | 99 = f/z, f chosen by sense. |
-| 394\|g\|14 | `plaind‹?›rois` | p la i n d `6?` r o i s: the group `6?` (second digit in the fold) was dropped from the earlier reading; 62 = e (*plainderois*) is likely, not seen. |
+| 394\|g\|14 | `plaind‹?›rois` | p la i n d `6?` r o i s: the group `6?` (second digit in the fold) was dropped from the earlier reading; 62 = e (*plainderois*) is likely, not seen: on the image the second digit is under the dark band of the binding. |
 | 394\|g\|8 | `c{h}oses` | `{69}` (de) where the sense wants h (65); doubtful digits. |
 | 394\|g\|8 | `‹?›` | A digit lost in the fold before Rome. |
 | 394\|g\|9 | `ic[y]` | Final `1?`, second digit in the fold. |

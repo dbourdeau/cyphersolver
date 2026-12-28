@@ -189,6 +189,33 @@
    ],
    "what": "lang model fr-grand-siecle scored every letter and short syllable for codes 39 and 17 in their four contexts; it did not rank d (d'aller) or m (moy) at the top, so it settles neither. 'pettass' tried with every key value for the lost 9? and 'ejepsif' with both values of 14 and 99: no French word.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Looks at despatch B on the Foli@ images (views 393-394, 3200x2352 microfilm scans, reached through the IIIF manifest on ged.scdi-montpellier.fr), made after the decode, so probable only: 393|d|7-8 is written 09 02 as transcribed (a clear 9 with a long tail, then 02), not 04 04, so the misreading hypothesis for '{Sa Sa}inteté' is refuted and the word stays a hole; the second group of 393|d|10 ('a 04 {17}') has the shape of the 4 of the 04 before it, not of the 7 of the 70 in the same line, so it may be 14; 394|g|25 '17' has the 7 of the 97 beside it (17 stands); 394|g|22 '{39}' has a 3 unlike the 5 of the 57 beside it (39 stands); the 6? of 394|g|14 ('plaind‹?›rois') is cut by the dark band of the binding on the microfilm (second digit illegible).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "literature search",
+   "technique": [
+    "other"
+   ],
+   "what": "Sibling search on the Foli@ images: the 19th-century index of H 258 t. 4 (view 5) gives Terlon's letters at ff. 369-384 only; views 385-403 hold three cipher despatches (A, B, C, all used) and clear letters (Hamburg 24 Sept 1670, views 386-387; Copenhagen 27 Dec 1670, views 392-393; Copenhagen 20 Nov 1671, views 387-388; Copenhagen 5 Jan 1672, view 398; later letters to view 403). H 258 t. 5: its index lists signed letters and '24 lettres séparées' unsigned; the unsigned run (views 293-321) holds A's clear (no. 233) and no clear of B. H 258 t. 8 index: no Terlon. H 258 bis 1 and bis 2 (no index) scanned at thumbnail scale: no cipher pages seen; bis 1 view 102 is Christina's 1686 letter to Terlon (clear copy). No fresh material in this key, so no new held-out test was possible and nothing was frozen. Calames (calames.abes.fr) still refused by the session's network.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "crib",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Terlon's clear letters in t. 4 read as context: Hamburg 24 Sept 1670 (view 386) asks Christina for a cipher and says he has 'un chiffre avec le nonce qui est en France'; Copenhagen 20 Nov 1671 (views 387-388) says the King of Denmark has granted him the privilege to build a house and church for Catholic worship in Copenhagen, a design that may oblige him to travel to Rome. Both fit B's reading ('nonce ... a {Paris}', 'sa {M}', the privilege and the journey to Rome) but give no key value: the probable words stay holes.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -236,7 +263,7 @@
     "detail": "another Terlon despatch in this cipher with a period clear would allow a test"
    },
    {
-    "item": "codes with no value in the key: 17 (twice), 39 (twice), 177 (read Paris by alphabetical place)",
+    "item": "codes with no value in the key: 17 (twice; on the image of 28 Dec 2026 the one at 393|d|10 looks more like 14), 39 (twice), 177 (read Paris by alphabetical place)",
     "blocker": "no-key-material"
    },
    {
@@ -250,15 +277,18 @@
    },
    {
     "item": "the two {39} (394|g|2 and 22) and the 9? of 394|g|16: a small blind digit sheet (gain at most 11 letters)",
-    "blocker": "workable"
+    "blocker": "workable",
+    "detail": "image look of 28 Dec 2026 (after the decode, so probable only): 394|g|22 is written with a 3, unlike the 5 beside it; a blind sheet is still owed"
    },
    {
     "item": "probable words read by sense against the decode (Sa Sainteté 09 02, tenir with {96}, previleige 96 90, desire, chose with 97)",
-    "blocker": "workable"
+    "blocker": "workable",
+    "detail": "image look of 28 Dec 2026: 393|d|7-8 is written 09 02 as transcribed, not 04 04, so 'Sa Sa' is not a misread and stays a hole"
    },
    {
     "item": "no person has read the reading; no second transcription of the digits",
-    "blocker": "workable"
+    "blocker": "workable",
+    "detail": "a blind copyist could copy the cipher runs of views 393 (right page, lines 3-13) and 394 (left page, lines 1-25) of Foli@ 3642; the doubtful groups are 393|d|8, 10 and 394|g|2, 8, 16, 21, 22, 24"
    },
    {
     "item": "letters chosen by sense between the two values of 14 (s/y) and 99 (f/z) in ten words (marked since the recount of 24 Dec 2026)",
@@ -268,12 +298,12 @@
    {
     "item": "the group 6? inside 'plaind?rois' (394|g|14), dropped by the earlier reading",
     "blocker": "illegible",
-    "detail": "second digit in the binding fold of the microfilm"
+    "detail": "second digit covered by the dark band of the binding on the microfilm (seen on the image, 28 Dec 2026)"
    },
    {
-    "item": "more siblings in H 258 t. 4 (Terlon's other despatches of 1670-1671, any clear or reply for B) and a new held-out test of key v4",
-    "blocker": "workable",
-    "detail": "Foli@ images (ged.scdi-montpellier.fr, mirador.scdi-montpellier.fr) and Calames (calames.abes.fr) refused by this session's network on 24 Dec 2026; no fresh material, nothing frozen"
+    "item": "more siblings and a new held-out test of key v4: Terlon's other despatches in this key, any clear of B or any reply",
+    "blocker": "no-key-material",
+    "detail": "searched on the Foli@ images on 28 Dec 2026: the index of H 258 t. 4 gives Terlon ff. 369-384 only, which hold A, B, C (all used) and clear letters; the unsigned letters of t. 5 hold A's clear only; t. 8 has no Terlon; bis 1 and 2 show no cipher pages at thumbnail scale. No fresh material in this key, nothing frozen. The Calames notices (calames.abes.fr) were not reached"
    },
    {
     "item": "print: Arckenholtz, Mémoires concernant Christine, for despatch B or a reply",
