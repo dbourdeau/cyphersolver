@@ -1,0 +1,3 @@
+# Reading, T2, March 1916 (day overtyped), PDF p. 12-13 (disk, a = 15, 45, 59, 95). ⟦ ⟧ = words in cipher; [..] = a slip of the sender or the copyist, mended from the sense (the numbers give the letters inside the brackets only with that mending). Punctuation and accents are ours.
+
+El C. Primer Jefe dice a V. ⟦Muy delicadas nuestras relaci[o]nes con Estados Unidos⟧ con motivo ⟦incidente Villa⟧ que supongo ya conocerá. V. ⟦marche⟧ inmediatamente ⟦a Veracruz y tome toda clase de precauciones⟧ para el caso de que ⟦intenten desembarcar marinos americanos los bata V.⟧ Salúdolo afmte. Y me honro en transcribirlo á V. para que ⟦ya de acuerdo con G[ra]les. Jara y Urquizo⟧ procedo á cumplir lo indicado.

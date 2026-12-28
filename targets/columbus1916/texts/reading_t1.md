@@ -1,0 +1,3 @@
+# Reading, T1, 11 March 1916, PDF p. 10-11 and p. 14 (two copies; clave 43). ⟦ ⟧ = words in cipher; [..] = a slip of the sender or the copyist, mended from the sense (the numbers give the letters inside the brackets only with that mending). Punctuation and accents are ours.
+
+⟦Cónsul a[m]ericano⟧ presentóse C. Gral. Jara mostrando telegrama en que ⟦Pdte. Wilson⟧ comunicaba haber ordenado que fuerzas ⟦su nación pasaran la fronter[a]⟧ con objeto de cooperar á la captura del bandolero ⟦F. Vil[l]a⟧; como este acto entraña en sí ⟦ataque a nu[e]stra [lib]ertad y soberanía⟧ de ⟦pu[e]blo [c]ivilizado, protestamos enérgicamente contra⟧ tal determinación, que creemos firmemente no habrá ⟦auto[r]iz[a]do Primera Jefat[u]ra⟧.

@@ -52,6 +52,9 @@ targets/sfondrato1582/MEASURE.txt -text
 # hua215 sign board: the hashed key has rows ending in a tab
 research/sweep_2026-12-24_hua215_portroyal/sign_board/key.tsv whitespace=-blank-at-eol
 
+# columbus1916: hashed copies of the gloss end empty cells with a tab; the bytes stay
+targets/columbus1916/verification/*.tsv whitespace=-trailing-space
+
 # hashed:start (tools/frozen_attributes.py --write; do not edit by hand)
 lang/* -text
 lang/lexicons/* -text
@@ -369,6 +372,7 @@ targets/chicherin1920no360/evidence-711/model/* -text
 targets/chicherin1920no7950/evidence/frozen-reading/* -text
 targets/cistarelli1520/dudout/fable-0312/* -text
 targets/coahuila1906/recheck/* -text
+targets/columbus1916/verification/* -text
 targets/conde1651/prereg/* -text
 targets/condestable1675/key_build/* -text
 targets/condestable1675/key_build/v8/* -text
