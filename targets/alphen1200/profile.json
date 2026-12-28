@@ -19,17 +19,17 @@
     "source": "No accepted reading; van Hasselt 2012 reads BENEDOXO as Benedicto Christo and MTINIUSCS as Martinius Sanctus, rest unexplained."
    },
    "length": {
-    "tokens": 79,
-    "distinct": 16,
+    "tokens": 78,
+    "distinct": 14,
     "unit": "letters",
     "measured": true,
     "file": "inscription.txt"
    },
    "transcription": {
-    "by": "published",
-    "source": "van Hasselt, Madoc 28/2 (2014) afb. 1 drawing from photographs; checked against Madoc and Wagner 2013 photographs",
-    "image_quality": "poor",
-    "notes": "Corroded inlay; photographs viewed, not reproduced. The sign printed as 7 is read Z."
+    "by": "mixed",
+    "source": "Re-read on the Provincial Depot Zuid-Holland photographs (object 8888), starting from van Hasselt's text in Madoc 28/2 (2014); second reading by a separate agent",
+    "image_quality": "fair",
+    "notes": "Face A clear; end of face B corroded: three uprights before U S undetermined (N I by spacing). A 10 (F) and A 21 (loop sign) doubtful. Photographs not reproduced."
    },
    "read": "not read"
   }
@@ -38,11 +38,12 @@
   "types": [
    "unknown"
   ],
-  "summary": "Two faces of capital letters inlaid on a sword blade; Latin-like benediction formula with a repeated group MTINIUSCSD; system unknown, no cipher shown.",
+  "summary": "Two faces of capital letters inlaid on a sword blade: Latin invocation with marked abbreviations (SCS, SES, CEC, BEN) and repeated MTINIUS; no cipher shown. Possibly a garbled Psalm 143:1, on weak evidence.",
   "symbol_kind": "letters",
-  "distinct_symbols": 16,
+  "distinct_symbols": 14,
   "diacritics": {
-   "used": false
+   "used": true,
+   "note": "Bar beneath six letters, marking an abbreviation: A 3, 14, 25, 34; B 12, 24."
   },
   "homophones": {
    "used": false
@@ -57,7 +58,7 @@
   "word_division": "none",
   "doubled_letters": "not applicable",
   "sibling_key": "unknown",
-  "notes": "Vowels 32% (face A) and 41% (face B), so not an initials-only string; repeat MTINIUSCSD across faces."
+  "notes": "Vowels 34% (face A) and 40% (face B), so not an initials-only string; repeat MTINIUSCSD across faces."
  },
  "conditions": {
   "prior_solution": {
@@ -77,14 +78,17 @@
    "web search",
    "PyMuPDF",
    "difflib alignment",
-   "n-gram language ID"
+   "n-gram language ID",
+   "longest-common-subsequence test (rapidfuzz)",
+   "image enhancement (Pillow)"
   ],
   "models": [
-   "unknown"
+   "unknown",
+   "claude-opus-5-6"
   ],
   "sessions": "unknown",
   "first_date": "2026-11-09",
-  "last_date": "2026-11-11"
+  "last_date": "2026-12-28"
  },
  "solution": [
   {
@@ -158,11 +162,79 @@
    ],
    "what": "Longest common subsequence against shuffles of each face (3000): with Fyris 74 20/38 (A) p 0.033, 20/41 (B) p 0.026; with Marburg 14/38 p 0.008, 12/41 p 0.017; about 0.03-0.13 after Bonferroni over 2 references x 2 faces. Consistent with the SDX family, weaker than Witham. Two hypotheses, not checkable on the published images: the printed 7 is the Tironian et-sign, and face A ends in DNI = domini (witham1250/dudout/README.md).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "access",
+   "what": "Found the Provincial Depot object page for no. 8888 with close-up photographs of the whole inscription (3840 px wide), listed until now as not online.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Both faces re-read on those photographs, with a second reading by a separate agent (not fully blind). A 9-10 F T becomes E F; the end of face B, DICII7ISI, becomes DIC, three uprights, U S I; bars under N, E and C recorded. A first reading of T near the end was withdrawn.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "hypothesis",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Garbled copy of Psalm 143:1, as on the Paczkow and Seewen blades. Letter-order score against 35,813 Vulgate verse starts: both faces p 0.0006-0.0007, without BENED 0.02-0.05, face B 0.004-0.009. One of five control blades (Karlstad) also passes, 6 of 113 other \"benedi-\" verses fit at least as well, and the idea was formed after seeing the text: a lead only.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "hypothesis",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "MTINIUS as worn (do)minus: DIOMTINIUS and DIOXMTINIUS contain dominus, the only such Vulgate word of 7+ letters besides dominis; face A has MTINIUS without DIO. Undecided against Martinius.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "hypothesis",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "DICEC as docet and DICITIUS as digitos: neither is among the nearest frequent Vulgate words (ranks 28 and 14).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Claims review of page, notes and profile by a separate read-only agent; psalm evidence restated as weak, November text marked superseded.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Blind search of all 611,765 Vulgate word-start windows (full letters, initials, first+last letters) against 99 shuffles. Psalm 143:1 ranks 1 for the control blades Paczkow and Seewen, 191 for Alphen at 72 letters; no passage stands out consistently.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Same blind search on the Latin Office and Mass (Divinum Officium, 1.08 million words, two window lengths): p 0.14 at 72 letters, only stock benedictus phrases at 40; control blades Paczkow and Seewen find the psalm.",
+   "result": "failed"
   }
  ],
  "outcome": {
   "method": "not solved",
-  "method_basis": "No key exists: the text is an invocation in abbreviations. A family-level parse (56 of 79 (71%) letters in formula elements, using sibling authors' expansions) is not a decipherment; the rest has no accepted expansion.",
+  "method_basis": "No key exists: the text is an invocation in abbreviations, partly garbled. A family-level parse of the 2014 text (56 of 79 letters) and a weak match in letter order to Psalm 143:1 are not a decipherment.",
   "contribution": [
    "none"
   ],
@@ -171,20 +243,20 @@
   "verification": [
    "none"
   ],
-  "notes": "Formula-level parse from the SDX family; remaining groups need the conservation report and an agreed expansion of the formulae.",
+  "notes": "Re-read on the Provincial Depot photographs, 27-28 Dec 2026. Three uprights at the end of face B are illegible; the groups outside SCS, IS and BENED have no secure expansion.",
   "credits": [
    {
     "who": "vanhasselt",
     "role": "transcription",
     "date": "2014",
     "source": "Madoc 28/2 (2014), afb. 1",
-    "note": "the transcription in inscription.txt (drawing from the photographs)"
+    "note": "the 2014 transcription from which the text in inscription.txt starts"
    },
    {
     "who": "dudout",
     "role": "identification",
     "date": "2026-11-11",
-    "note": "family test (LCS with Fyris 74 and Marburg against shuffles), prayer-fit test, Tironian-note and DNI hypotheses (targets/witham1250/dudout/)"
+    "note": "family test (LCS with Fyris 74 and Marburg against shuffles), prayer-fit test, DNI hypothesis; Tironian-note hypothesis, since withdrawn by the re-reading (targets/witham1250/dudout/)"
    }
   ]
  }
