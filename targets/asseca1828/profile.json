@@ -1,0 +1,175 @@
+{
+ "schema_version": 1,
+ "target": "asseca1828",
+ "title": "The Visconde de Asseca, London, to the Visconde de Santarem, 15 October 1828 (191 number groups printed as \"Indicifravel\"): a homophonic number cipher; key recovered in part, read in part (35 of 41 words); preset test failed",
+ "documents": [
+  {
+   "id": "15oct1828",
+   "read": "read in part",
+   "shelfmark": "Correspondencia do 2.o Visconde de Santarem, I, pp. 419-420 (Internet Archive correspondenciac01sant, images n448-n449)",
+   "date": "15 October 1828",
+   "year": 1828,
+   "country": "Portugal",
+   "route": "Visconde de Asseca (London) to the 2nd Visconde de Santarem",
+   "language": "Portuguese",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "The edition prints no clear text (\"Indicifravel\"); Asseca's reserved letter no. 23 of 29 Oct 1828 in the same volume (pp. 439-440) is clear but is not a copy of this passage."
+   },
+   "length": {
+    "tokens": 191,
+    "distinct": 37,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Internet Archive scan of the printed edition, images n448-n449",
+    "image_quality": "good",
+    "notes": "All 191 groups checked on the page images by Claude agents; no person checked them."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Numbers 1-871 stand for single letters, several for each letter (871 e, 287 a, 1 o, 26 s ...), a few probable nulls; word division is not marked.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 37,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true,
+   "count": 4
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "doubled_letters": "written twice",
+  "notes": "24, 44, 84 and 240 are probable nulls. 117 stands for t and h, unexplained. 891 is probably a misprint for 871."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Draft of the repository hunt of 23 Dec 2026 (print_runs); no earlier reading known elsewhere",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Brice Dudout directed the work and supplied the sources; the reading and the measure were made by Claude agents.",
+  "tools": [
+   "simulated annealing (solver in C, 5-gram model of the volume)",
+   "n-gram language model"
+  ],
+  "models": [
+   "unknown"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "access",
+   "what": "Page images of the Internet Archive scan of the printed edition looked at; all groups checked on them.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Groups transcribed from the page images (transcription.txt) and hashed before any measure.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "what": "Homophonic annealing on lines M1-M10 (133 groups), 200 starts, no value given; frozen as keyA.tsv before the reading was written.",
+   "result": "partial",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "reading",
+   "what": "Reading made with the key and the clear words (R.txt, hashed), then one measure on the held-out 58 groups against 200 permuted keys: 0.768 against 0.375, failed; word coverage passed.",
+   "result": "partial",
+   "technique": [
+    "statistical test"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "A solver learned a key on 133 groups; the key was completed by reading the passage, which makes sense as Portuguese.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md: 35 of 41 cipher words read, bracketed signs and supplied words counted as open",
+  "fraction_read": 0.854,
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "provenance": "project",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "transcription, key and reading prepared with Claude agents",
+    "date": "2026-12-28"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Signs 32, 15, 100, 132, 105, 155 and 190",
+    "blocker": "workable",
+    "detail": "Open in the passage; a second reader or the key on the letter of 30 May 1829 (catalogue 2265, not scanned) may fix them."
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "all",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "pt",
+    "summary": "Asseca, Dom Miguel's envoy in London, reports that Lord Wellington told the mentors to take the young Queen away, that they took counsel, and that Barbacena decided it was better to stay.",
+    "read_share": 0.854,
+    "cipher_markup": "**"
+   }
+  ],
+  "notes": "Measure (CRITERION.md, hashed before, one pass): agreement on the held-out part 0.768 against a best control of 0.375, threshold 0.85, failed; word coverage 0.155 against 0.138, passed narrowly. Exploratory only: key completed from the first part, 0.911 (EXPLORATORY.json). See NOTES.md."
+ }
+}
