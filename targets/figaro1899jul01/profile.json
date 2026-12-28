@@ -12,13 +12,13 @@
     "location": [
      "none"
     ],
-    "source": "Signature initial 'P.' in clear; no decipherment printed in the notice."
+    "source": "Signature initial 'P.' in clear; no decipherment printed in the notice. Prior reading published online in Didier Müller's Le Figaro index (1 July 1899, marked '(dm)')."
    },
-   "read": "read in part",
+   "read": "not read",
    "date": "1899-07-01",
    "year": 1899,
    "shelfmark": "Le Figaro, Correspondances personnelles, 1899-07-01, 18990701-P.jpg",
-   "route": "P. -> addressee (Brussels poste restante)",
+   "route": "P. -> addressee (Brussels)",
    "places": {
     "from": "Paris",
     "to": "Brussels"
@@ -47,7 +47,7 @@
   "summary": "26-letter Caesar shift -5 (each ciphertext letter shifts back five places in the 26-letter alphabet) over heavily abbreviated telegraphic French with three 'ii' (-> 'dd') word-separator bigrams in the first clause and clear signature 'P.'.",
   "symbol_kind": "letters",
   "distinct_symbols": 26,
-  "key_order": "not applicable",
+  "key_order": "alphabetical",
   "word_division": "none",
   "diacritics": {
    "used": false
@@ -65,17 +65,17 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
+   "exists": "online",
+   "found": "after reading",
    "used": false,
-   "where": "Catalogue #7225 is previously unread everywhere: unresolved on Didier Müller's Le Figaro index, explicitly listed under 'Le Figaro Unsolved/Samedi 1.7.1899 - 18990701-P.md' in Dani-Navarr0/Ciphers, absent from aureleindicia/figaro-cryptogrammes, and absent from targets/, results.json, and open GitHub issues/PRs. Shares the same Caesar -5 key and 'P.' signature as later sibling notice #7227 (targets/figaro1899oct14)."
+   "where": "Didier Müller's Le Figaro cipher index (https://www.apprendre-en-ligne.net/crypto/Figaro/index.php, date 1 July 1899, marked '(dm)'); also archived in Aurèle Reinhard's archive of Müller's pages."
   },
   "inputs": [
    "images",
    "sibling key"
   ],
   "attack": "ciphertext-only",
-  "human_role": "João Costa (joaocpst-code) directed target screening, visual verification, prior-art audit, and package validation; Antigravity (Gemini Neon) transcribed the 3x zoomed crop, ran exhaustive 26-shift ciphertext-only ranking and 5,000-trial French 4-gram controls, documented the 'ii'->'dd' separators and 'vwjxy'->'qrest' slip, and verified sibling-key identity with #7227.",
+  "human_role": "João Costa (joaocpst-code) directed target screening, visual verification, prior-art audit, and package validation; Antigravity (Gemini Neon) transcribed the 3x zoomed crop, ran exhaustive 26-shift Caesar ranking and 5,000-trial French 4-gram controls, documented the 'ii'->'dd' separators, and compared Didier Müller's prior reading ('q[ui] rest[e]') alongside the '[p.] rest[ante]' alternative.",
   "models": [
    "Antigravity (Gemini Neon)"
   ],
@@ -85,7 +85,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-12-27",
-  "last_date": "2026-12-27"
+  "last_date": "2026-12-28"
  },
  "solution": [
   {
@@ -97,7 +97,7 @@
   {
    "date": "2026-12-27",
    "kind": "solver",
-   "what": "Exhaustive 26-shift Caesar sweep scored against frozen external lang/cache/fr-modern.o4.ns.npy ranked shift -5 #1/26 by +1.8023 log-prob/4-gram (+2.3237 excl. 'ii' separators), confirmed by exact sibling-key identity with correspondent P.'s Oct 14, 1899 notice (#7227, targets/figaro1899oct14).",
+   "what": "Exhaustive 26-shift Caesar sweep scored against frozen external lang/cache/fr-modern.o4.ns.npy ranked shift -5 #1/26 by +1.8023 log-prob/4-gram (+2.3237 excl. 'ii' separators), matching correspondent P.'s Oct 14, 1899 notice (#7227, targets/figaro1899oct14) and Didier Müller's prior '(dm)' reading.",
    "result": "worked",
    "technique": [
     "key matching",
@@ -115,28 +115,27 @@
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "not read",
   "key": "recovered",
-  "first_break": true,
-  "method": "key recovered from ciphertext-only",
-  "method_basis": "Exhaustive 26-shift ciphertext-only sweep against frozen external fr-modern.o4.ns.npy selects Caesar shift -5 as rank #1/26 (+1.8023 log-prob/4g margin; 0/5,000 random mono keys, z=+3.898 full / +4.351 excl. 'ii'), confirmed by exact key identity with correspondent P.'s later sibling notice #7227 (targets/figaro1899oct14).",
+  "first_break": false,
+  "method": "read from existing decipherment",
+  "method_basis": "Didier Müller's Le Figaro index already gives a Caesar -5 reading marked '(dm)' (1 July 1899, https://www.apprendre-en-ligne.net/crypto/Figaro/index.php); mechanical replay confirms the shift -5 decode (4 of 13 words exact = 30.8%, below the 60% threshold, hence state 'decoded, not read').",
   "key_file": [
    "key.tsv"
   ],
   "contribution": [
-   "key recovered",
    "transcription"
   ],
   "provenance": "contributed",
   "fraction_read": 0.3077,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "4 of 13 words exact in replay.json (30.8%; 9 marked telegraphic abbreviations / single-letter slip; 0 silent, 0 dropped, 0.0% unmarked; 31/38 = 81.6% units exact).",
+  "fraction_read_source": "4 of 13 words exact in replay.json (30.8%, under the 60% read-in-part bar; 9 marked telegraphic abbreviations / editorial expansions; 0 silent, 0 dropped, 0.0% unmarked; 31/38 = 81.6% units exact).",
   "gaps": [
    {
-    "item": "9 abbreviated telegraphic words (including 'vwjxy'->'qrest' compositor u/v slip for 'p. rest.') and 3 'ii'->'dd' separator bigrams",
+    "item": "9 abbreviated telegraphic words (including 'qrest' and '?itu?') and 3 'ii'->'dd' separator bigrams",
     "blocker": "open-codes",
-    "detail": "Abbreviated French stems expanded in brackets in reading.md; 'ii'->'dd' bigrams act as word separators in the unspaced first clause; 'v' in 'vwjxy' is a probable compositor u/v misread for 'u' ('p+5')."
+    "detail": "Heavily abbreviated French telegraphic stems keep exact word share at 4/13 (30.8% < 60%), so state is 'decoded, not read'. Both Didier Müller's zero-emendation reading ('t[u] es ... q[ui] rest[e] ... ?itu?') and our alternative ('tes [lettres] [p.] rest[ante] ... t[o]u[t]') are presented side by side."
    }
   ],
   "verification": [
@@ -197,19 +196,20 @@
    },
    {
     "who": "didier-muller",
-    "role": "pointer",
-    "note": "Cropped and indexed the Gallica facsimile (18990701-P.jpg) as unresolved."
+    "role": "key or decipherment used",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
+    "note": "Cropped the Gallica facsimile (18990701-P.jpg) and published the prior Caesar -5 reading marked '(dm)' for 1 July 1899 on his Le Figaro cipher index."
    },
    {
     "who": "aureleindicia",
-    "role": "key or decipherment used",
+    "role": "pointer",
     "date": "2026-11-29",
-    "note": "Prior reading of later sibling notice #7227 (1899-10-14, targets/figaro1899oct14) sharing the same Caesar -5 key and 'P.' signature; #7225 itself is absent from figaro-cryptogrammes."
+    "note": "Archived Didier Müller's Le Figaro pages (containing the '(dm)' reading of #7225) and published a prior reading of sibling notice #7227 (targets/figaro1899oct14)."
    },
    {
     "who": "daniel-navarro-leiva",
     "role": "pointer",
-    "note": "Listed #7225 as unsolved in Dani-Navarr0/Ciphers (Le Figaro Unsolved/Samedi 1.7.1899 - 18990701-P.md) and published a prior reading of sibling notice #7227."
+    "note": "Listed #7225 under Le Figaro Unsolved/Samedi 1.7.1899 - 18990701-P.md in Dani-Navarr0/Ciphers and published a prior reading of sibling notice #7227."
    },
    {
     "who": "agp1p7",
@@ -221,14 +221,14 @@
     "who": "joaocpst-code",
     "role": "solution",
     "date": "2026-12-27",
-    "note": "First visual transcription and decipherment of Catalogue #7225 (Le Figaro P., 1899-07-01), independent ciphertext-only Caesar -5 recovery, separator ('ii'->'dd') and compositor slip ('vwjxy'->'qrest') analysis, reading, translation, and 5,000-trial external French 4-gram controls, with Antigravity (Gemini Neon)."
+    "note": "Visual transcription of Catalogue #7225 (Le Figaro P., 1899-07-01), mechanical Caesar -5 replay, separator ('ii'->'dd') and reading comparison with Didier Müller's '(dm)' text, and 5,000-trial external French 4-gram controls, with Antigravity (Gemini Neon)."
    }
   ],
   "texts": [
    {
     "doc": "7225",
     "label": "Le Figaro personal notice 'P.', 1 July 1899 (Catalogue #7225)",
-    "state": "read in part",
+    "state": "decoded, not read",
     "transcription": [
      "transcription.txt"
     ],
@@ -239,8 +239,8 @@
     "cipher_words": 13,
     "holes": 9,
     "read_share": 0.3077,
-    "note": "4 of 13 words exact (30.8%; 9 marked telegraphic abbreviations / single-letter slip; 0 silent, 0 dropped, 0.0% unmarked; 31/38 = 81.6% units exact in replay.json).",
-    "summary": "Very worried — your [letters] poste restante in Brussels; I will be all [eager] to see you, kisses. P."
+    "note": "4 of 13 words exact (30.8%, below 60% -> state 'decoded, not read'; 9 marked telegraphic abbreviations / editorial expansions; 0 silent, 0 dropped, 0.0% unmarked; 31/38 = 81.6% units exact in replay.json). Presents Didier Müller's prior '(dm)' reading alongside our alternative.",
+    "summary": "Very worried that you are staying in Brussels (or: your [letters] poste restante in Brussels); I will be [?itu?] to see you, kisses. P."
    }
   ]
  }
