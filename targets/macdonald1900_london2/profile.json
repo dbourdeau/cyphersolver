@@ -179,7 +179,7 @@
     "statistical test",
     "plaintext matching"
    ],
-   "what": "Mechanical key replay reproduces 131/131 lexical units with 0 unmarked differences (0.0%). Fitted-table (non-blind) 5,000-trial permutation control against Blue Book Nos. 52, 53, and 66 gives observed LCS = 109 vs. null mean 21.94 (sd 2.59, max 31), z = 33.62, 0/5,000 exceedances.",
+   "what": "Mechanical key replay reproduces 131/131 lexical units with 0 unmarked differences (0.0%). Fitted-table (non-blind) 5,000-trial permutation control against Blue Book Nos. 52, 53, and 66 gives observed LCS = 109 vs. null mean 21.94 (sd 2.59, max 31), z = 33.62, 0/5,000 exceedances; because 110 of the 120 entries occur only once, this z-score shows alignment of a fitted table rather than independent support for individual values.",
    "result": "worked"
   }
  ],
@@ -188,14 +188,14 @@
    "date": "2026-12-28",
    "verdict": "pass",
    "file": "control.py",
-   "notes": "Fitted-table (non-blind) 5,000-trial permutation control: observed LCS 109 vs null mean 21.94 (sd 2.59), z = 33.62, 0/5,000 exceedances; docs/_replay.py --check passes with 0 unmarked differences."
+   "notes": "Fitted-table (non-blind) 5,000-trial permutation control: observed LCS 109 vs null mean 21.94 (sd 2.59), z = 33.62, 0/5,000 exceedances. 110 of 120 entries occur only once, so z = 33.62 shows alignment of a fitted table rather than independent support for individual values; docs/_replay.py --check passes with 0 unmarked differences."
   },
   "class": "read in part",
   "key": "partial",
   "first_break": false,
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "120 distinct four-figure codegroups recovered by aligning PAAA RZ 201/18497 images 15, 17, and 93 against the printed contemporary paraphrases in Blue Book China No. 3 (1900), Nos. 52, 53, and 66.",
-  "key_evidence": "Zero conflicts across 120 distinct mapped codegroups; 10 repeated codegroups (23 occurrences) including 5562 1141 7360 ('miles from Peking') and 9995 1623 ('on the') across Nos. 83 and 94, 9995 ('on') in all three telegrams, and within-message pairs 8186 ('line' x2), 3942 ('meeting' x2), and 8211 ('Chinese' x2).",
+  "key_evidence": "Zero conflicts across 120 distinct mapped codegroups, though 110 of 120 occur only once (including doubtful singleton 7889 'saw' in img093 'he has [saw?] his body', which may be 'seen' or reflect an error in 1638/3834). The 10 repeated codegroups (23 occurrences) — including 5562 1141 7360 ('miles from Peking') and 9995 1623 ('on the') across Nos. 83 and 94, 9995 ('on') in all three telegrams, and within-message pairs 8186 ('line' x2), 3942 ('meeting' x2), and 8211 ('Chinese' x2) — provide the internal cross-checks.",
   "contribution": [
    "key recovered"
   ],
@@ -291,6 +291,6 @@
    }
   ],
   "key_file": "key.tsv",
-  "notes": "Covers catalogue IDs 12453 (img015), 12454 (img017), and 12457 (img093). Sibling unread telegrams 12455 (img057) and 12456 (img061) use the same Second London Code but lack printed Blue Book parallels."
+  "notes": "Covers catalogue IDs 12453 (img015), 12454 (img017), and 12457 (img093). Singleton 7889 in img093 ('he has [saw?] his body' vs. Blue Book 'he saw his body') is flagged doubtful in key.tsv and marked [saw?] in notices/img093_reading.txt. Sibling unread telegrams 12455 (img057) and 12456 (img061) use the same Second London Code but lack printed Blue Book parallels and are listed as open follow-up telegrams."
  }
 }

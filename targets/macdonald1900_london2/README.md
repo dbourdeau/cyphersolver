@@ -28,4 +28,14 @@ Three enciphered diplomatic telegrams sent by Sir Claude MacDonald (British Mini
   - `1257` ("to") twice in `img017` and once in `img093`; `3834` ("has") in `img015` and `img093`
   - Within-message repetitions: `8186` ("line") ×2 in `img015`, `3942` ("meeting") ×2 in `img017`, `8211` ("Chinese") ×2 in `img093`.
 - **Replay check** (`python docs/_replay.py macdonald1900_london2 --check`): 131/131 lexical units exact (100.0%), 0 unmarked differences (`0.0%`), 2 punctuation units (`2537`, `4713` = full stop), 51 unmapped 4-digit codegroups + 2 trailing pads marked as open codes.
-- **Permutation control** (`python targets/macdonald1900_london2/control.py`): 5,000 random permutations of the fitted 120-entry codegroup table scored by summed word-order LCS against Blue Book Nos. 52, 53, and 66 yield observed LCS = 109 vs. null mean = 21.94 (SD = 2.59, max = 31), **z = 33.62**, **0/5,000** exceedances. **Honest caveat**: this is a fitted-table (non-blind) consistency control over the same three telegrams and printed paraphrases used to assign the table, not an independent blind holdout test.
+- **Uncertain reading (`img093`, `1638 3834 7889`)**: `img093` yields *"he has [saw?] his body"* where Blue Book No. 66 prints *"he saw his body"*. Because `7889` is a singleton occurring only here, it is flagged `doubtful` in `key.tsv` and marked `[saw?]` in `notices/img093_reading.txt`: `7889` may be *"seen"*, or one of `1638` (*"he"*) / `3834` (*"has"*) is off; Lasry's 4-digit cut should be checked against the archival scan.
+- **Permutation control** (`python targets/macdonald1900_london2/control.py`): 5,000 random permutations of the fitted 120-entry codegroup table scored by summed word-order LCS against Blue Book Nos. 52, 53, and 66 yield observed LCS = 109 vs. null mean = 21.94 (SD = 2.59, max = 31), **z = 33.62**, **0/5,000** exceedances. **Honest caveat**: 110 of the 120 mapped entries occur only once (only 10 codegroups repeat across or within these three telegrams), so `z = 33.62` shows consistent alignment of a fitted table rather than independent support for individual singleton values; it is not a blind holdout test.
+
+## Open Follow-up Telegrams
+
+Two additional telegrams in **PAAA RZ 201/18497** use the same Second London Code but have no printed counterpart in Blue Book China No. 3 (1900), so they remain open follow-up targets outside this read corpus:
+
+- **`#12455` (`img057`, 31 May 1900, MacDonald No. 88, 42 five-figure groups)**
+- **`#12456` (`img061`, 31 May 1900, MacDonald No. 89, 68 five-figure groups)**
+
+Only isolated known words (`7360` Peking, `8211` Chinese, `0981` foreign, `0684` Mission, `1623` the, `1257` to, `8186` line, `3834` has, `7923` that, `9455` together with) currently appear in them; locating Foreign Office or Admiralty clear copies, or expanding the codebook, would enable partial readings later.
