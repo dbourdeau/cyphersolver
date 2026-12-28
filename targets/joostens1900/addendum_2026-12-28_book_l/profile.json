@@ -103,7 +103,7 @@
    "technique": [
     "key matching"
    ],
-   "what": "Cross-matched the 53 unknown Book L tables in #12351 against the 1,265 verified Sittler entries by fixed line number and French syntactic context, recovering 10 additional table mappings (08=25, 11=21, 14=63, 34=90, 38=13, 52=41, 54=64, 69=52, 78=94, 97=50) adding 23 verified units.",
+   "what": "Cross-matched the 53 unknown Book L tables in #12351 against the 1,265 verified Sittler entries by fixed line number and French syntactic context, recovering 10 additional table mappings adding 23 units: 5 verified tables (14=63, 34=90, 54=64, 78=94, 97=50; 13 occurrences) and 5 single-line tables marked probable until a second line supports each (08=25, 11=21, 38=13, 52=41, 69=52; 10 occurrences).",
    "result": "worked"
   },
   {
@@ -112,7 +112,7 @@
    "technique": [
     "statistical test"
    ],
-   "what": "5,000-permutation fitted-table bigram control (not a blind test): real score 94 vs null mean 32.304 (std 5.835, max 71), z = 10.57, 0/5,000 exceedances.",
+   "what": "5,000-permutation fitted-table control (not a blind test) scored strictly across adjacent unit boundaries on 1,901 closed-class French grammatical bigrams (zero proper nouns or content words): real score 15 vs null mean 4.358 (std 2.032, max 13), z = 5.24, 0/5,000 exceedances.",
    "result": "worked"
   },
   {
@@ -130,13 +130,13 @@
    "date": "2026-12-28",
    "verdict": "pass",
    "file": "control.py",
-   "notes": "Fitted-table 5,000-permutation bigram control (not a blind test) and docs/_replay.py --check."
+   "notes": "Fitted-table 5,000-permutation cross-unit closed-class French grammatical bigram control (z = 5.24, 0/5,000; not a blind test) and docs/_replay.py --check."
   },
   "class": "read in part",
   "key": "partial",
   "method": "read after matching with key from external sources",
-  "method_basis": "Sittler 1879 is a printed dictionary; 33 Book L tables were established by George Lasry and 10 additional tables were matched from verified Sittler entries in repository TSVs.",
-  "key_evidence": "190/293 four-digit units decoded (64.8%) across 43 mapped tables; 5,000-permutation fitted-table bigram control gives z = 10.57 with 0/5,000 exceedances.",
+  "method_basis": "Sittler 1879 is a printed dictionary; 33 Book L tables were established by George Lasry and 10 additional tables (5 verified, 5 single-line probable) were matched from verified Sittler entries in repository TSVs.",
+  "key_evidence": "190/293 four-digit units decoded (64.8%) across 43 mapped tables (38 verified, 5 single-line probable); 5,000-permutation fitted-table cross-unit closed-class French grammar control gives z = 5.24 with 0/5,000 exceedances.",
   "contribution": [
    "key extended or corrected"
   ],

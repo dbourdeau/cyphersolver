@@ -3,12 +3,18 @@
 
 Methodology note (honest disclosure):
 This is a within-message permutation control over the fitted Book L reading (43 mapped tables,
-190 decoded 4-digit units, 130 distinct decoded codegroups). It is NOT a blind held-out test:
-the 10 newly added tables were selected using Sittler 1879 line matches in French context.
-Under each of 5,000 random permutations, the bijection from the 130 distinct decoded codegroups
-to their 130 decoded French values is randomly shuffled (preserving exact unigram frequencies
-and all 19 clear words in place), and the resulting sequence is scored by counting exact
-French grammatical/collocational bigrams from an independent list of standard French bigrams.
+190 decoded 4-digit units, 128 distinct decoded codegroups). It is NOT a blind held-out test:
+the 10 newly added tables (5 verified, 5 single-line probable) were selected using Sittler 1879
+line matches in French context.
+
+Under each of 5,000 random permutations, the bijection from the 128 distinct decoded codegroups
+to their 128 decoded French values is randomly shuffled (preserving exact unigram frequencies
+and all 19 clear words in place). To avoid circularity, the scoring bigram set is generated
+purely from closed-class French grammatical categories (subject pronouns, auxiliaries/modals,
+clitics, prepositions, determiners, conjunctions, and negation adverbs — zero proper nouns,
+zero content words, and zero pairs extracted from this telegram) and evaluated strictly across
+adjacent unit boundaries (last word of unit i -> first word of unit i+1) so that intra-codegroup
+multi-word Sittler entries cannot inflate either the real or null score.
 """
 import csv
 import math
@@ -19,40 +25,71 @@ import unicodedata
 
 HERE = pathlib.Path(__file__).resolve().parent
 
-# Independent list of standard French grammatical / collocation bigrams (folded, lowercase)
-FRENCH_BIGRAMS = {
-    ("pas", "encore"), ("faire", "connaitre"), ("connaitre", "situation"),
-    ("voie", "couper"), ("nous", "etre"), ("etre", "deborder"),
-    ("soir", "a"), ("a", "liouliho"), ("liouliho", "incendier"),
-    ("matin", "les"), ("les", "magasin"), ("voie", "materiaux"),
-    ("materiaux", "traverse"), ("chef", "section"), ("section", "gare"),
-    ("incendier", "mais"), ("atelier", "resister"), ("resister", "boxeus"),
-    ("boxeu", "revenir"), ("revenir", "les"), ("les", "chercher"),
-    ("chercher", "a"), ("a", "nous"), ("nous", "attaquer"),
-    ("nous", "en"), ("en", "avoir"), ("avoir", "tue"),
-    ("situation", "tres"), ("dans", "ma"), ("ma", "maison"),
-    ("qui", "arriver"), ("arriver", "pas"), ("mais", "mes"),
-    ("que", "quitter"), ("aux", "flamme"), ("neuf", "femme"),
-    ("sept", "enfant"), ("enfant", "qui"), ("qui", "etre"),
-    ("etre", "tue"), ("mais", "ou"), ("est", "ce"),
-    ("ce", "possible"), ("etre", "parti"), ("parti", "voir"),
-    ("rentrer", "et"), ("ce", "midi"), ("par", "chamot"),
-    ("chamot", "et"), ("et", "parrot"), ("nous", "organiser"),
-    ("a", "cheval"), ("apres", "long"), ("long", "incident"),
-    ("incident", "de"), ("de", "les"), ("aussitot", "notre"),
-    ("notre", "depart"), ("et", "maison"), ("maison", "incendier"),
-    ("arriver", "a"), ("etre", "avec"), ("partir", "pour"),
-    ("quant", "a"), ("et", "femme"), ("avoir", "nouvelle"),
-    ("il", "falloir"), ("falloir", "au"), ("au", "moins"),
-    ("en", "occuper"), ("six", "huit"), ("huit", "mois"),
-    ("mois", "avant"), ("avant", "pouvoir"), ("pouvoir", "reprendre"),
-    ("chercher", "rentrer"), ("si", "il"), ("il", "reussir"),
-    ("nous", "nous"), ("du", "reste"), ("pas", "mieux"),
-    ("mieux", "faire"), ("faire", "et"), ("pour", "venir"),
-    ("il", "en"), ("en", "etre"), ("etre", "ainsi"),
-    ("ainsi", "sur"), ("un", "cokeril"), ("hors", "d"),
-    ("d", "etat"), ("etat", "de"), ("mais", "pas"),
-}
+
+def build_french_grammar_bigrams():
+    """Pure closed-class French grammatical bigrams (lemma-compatible, zero content words)."""
+    subj = ["je", "tu", "il", "elle", "on", "nous", "vous", "ils", "elles", "qui"]
+    aux_mod = [
+        "etre", "avoir", "faire", "pouvoir", "falloir", "devoir", "vouloir",
+        "savoir", "aller", "venir", "en", "y", "ne", "me", "te", "se", "nous", "vous",
+    ]
+    preps = [
+        "a", "de", "dans", "sur", "pour", "par", "avec", "sans", "sous",
+        "vers", "entre", "avant", "apres", "chez", "contre", "depuis", "pendant",
+    ]
+    dets = [
+        "le", "la", "les", "l", "un", "une", "des", "du", "au", "aux",
+        "ce", "cet", "cette", "ces", "mon", "ma", "mes", "ton", "ta", "tes",
+        "son", "sa", "ses", "notre", "nos", "votre", "vos", "leur", "leurs",
+        "tout", "tous", "toute", "toutes", "quelque", "chaque", "plusieurs",
+        "autre", "autres",
+    ]
+    conjs = [
+        "et", "ou", "mais", "donc", "or", "ni", "car", "que", "si",
+        "comme", "quand", "lorsque", "puisque",
+    ]
+    obj_pron = [
+        "me", "te", "se", "nous", "vous", "le", "la", "les",
+        "lui", "leur", "eux", "moi", "toi",
+    ]
+    neg_adv = [
+        "ne", "pas", "plus", "jamais", "rien", "encore", "toujours",
+        "bien", "mal", "mieux", "tres", "trop", "peu", "assez",
+        "beaucoup", "aussi", "deja", "point", "guere",
+    ]
+
+    bigrams = set()
+    # 1. Subject pronoun / relative 'qui' + auxiliary/modal/clitic
+    for s in subj:
+        for v in aux_mod:
+            bigrams.add((s, v))
+    # 2. Clitic 'en'/'y' + auxiliary/motion verb
+    for cl in ("en", "y"):
+        for v in ("etre", "avoir", "faire", "aller", "venir"):
+            bigrams.add((cl, v))
+    # 3. Preposition + determiner / pronoun / modal-infinitive
+    for p in preps:
+        for d in dets + obj_pron:
+            bigrams.add((p, d))
+        if p in ("a", "de", "pour", "sans", "avant", "apres"):
+            for v in aux_mod[:10]:
+                bigrams.add((p, v))
+    # 4. Conjunction + subject / determiner / negation / clitic
+    for c in conjs:
+        for s in subj + dets + ["pas", "ne", "ou", "non", "oui", "bien", "en", "y"]:
+            bigrams.add((c, s))
+    # 5. Negation / polarity adverb + adverb / auxiliary
+    for a in ("ne", "pas", "plus", "non"):
+        for b in neg_adv + aux_mod[:10]:
+            if a != b:
+                bigrams.add((a, b))
+    # 6. Copula 'etre' + preposition
+    for p in ("a", "de", "dans", "sur", "pour", "par", "avec", "sans", "en", "sous", "chez"):
+        bigrams.add(("etre", p))
+    return bigrams
+
+
+FRENCH_GRAMMAR_BIGRAMS = build_french_grammar_bigrams()
 
 
 def fold_words(s):
@@ -76,18 +113,21 @@ def load_sequence():
 
 
 def score_sequence(toks, mapping):
-    seq = []
+    """Count closed-class French grammatical bigrams strictly across adjacent unit boundaries."""
+    units = []
     for t in toks:
         if re.fullmatch(r"\d{4}", t):
             if t in mapping:
-                seq.extend(fold_words(mapping[t]))
+                w = fold_words(mapping[t])
+                units.append(w if w else None)
             else:
-                seq.append(None)  # break bigram across unread gap
+                units.append(None)  # break bigram across unread gap
         else:
-            seq.extend(fold_words(t))
+            w = fold_words(t)
+            units.append(w if w else None)
     hits = 0
-    for a, b in zip(seq, seq[1:]):
-        if a is not None and b is not None and (a, b) in FRENCH_BIGRAMS:
+    for u1, u2 in zip(units, units[1:]):
+        if u1 is not None and u2 is not None and (u1[-1], u2[0]) in FRENCH_GRAMMAR_BIGRAMS:
             hits += 1
     return hits
 
@@ -116,7 +156,8 @@ def main():
     std = math.sqrt(var) if var > 0 else 1e-9
     z = (real_score - mean) / std
     print(f"Book L (#12351) fitted-table permutation control ({n_perm} permutations, NOT a blind test)")
-    print(f"Real score (French grammatical bigrams): {real_score}")
+    print(f"Closed-class French grammatical bigrams (cross-unit only, {len(FRENCH_GRAMMAR_BIGRAMS)} pairs, zero content words)")
+    print(f"Real score: {real_score}")
     print(f"Null mean: {mean:.3f}, std: {std:.3f}, max: {max(scores)}")
     print(f"z-score: {z:.2f}, exceedances: {exceed}/{n_perm}")
     assert z >= 4.0 and exceed == 0, f"Control failed: z={z:.2f}, exceed={exceed}"
