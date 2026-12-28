@@ -396,7 +396,7 @@
     "by": "llm from images",
     "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/8/825/1/DCXXI.8.825.1.0001.jpg",
     "image_quality": "good",
-    "notes": "Copied twice by separate agents of the same model, both without the key. Pages 6, 7 and 9 copied once, by the agent who knew the reading. Their words are counted as holes (two-copy rule, 25 Dec 2026)."
+    "notes": "Copied twice by separate agents of the same model, both without the key. Pages 6, 7 and 9 copied first by the agent who knew the reading only (their words holes by the two-copy rule of 25 Dec 2026), and again on 28 Dec 2026 by a blind copyist (copy D, verification/blind_copy_d_2026-12-28/); 10 of their 11 words are now sure."
    }
   },
   {
@@ -1215,7 +1215,7 @@
    },
    "length": {
     "tokens": 551,
-    "distinct": 64,
+    "distinct": 65,
     "unit": "code groups",
     "measured": true,
     "file": "transcription.txt"
@@ -1251,7 +1251,7 @@
    },
    "length": {
     "tokens": 255,
-    "distinct": 40,
+    "distinct": 39,
     "unit": "code groups",
     "measured": true,
     "file": "transcription.txt"
@@ -1287,7 +1287,7 @@
    },
    "length": {
     "tokens": 206,
-    "distinct": 39,
+    "distinct": 38,
     "unit": "code groups",
     "measured": true,
     "file": "transcription.txt"
@@ -1431,7 +1431,7 @@
    },
    "length": {
     "tokens": 318,
-    "distinct": 44,
+    "distinct": 43,
     "unit": "code groups",
     "measured": true,
     "file": "transcription.txt"
@@ -3181,6 +3181,12 @@
    "kind": "control",
    "what": "Combination of the two lines of work merged on 27 Dec 2026 (this folder, 24-25 Dec 2026; letters_1924-1927, letters_1922 and diaz_letters_1921_1922 of Brice Dudout, PRs #4004, #4427, #4432). Every shelfmark compared across the sets: no document in two sets (11.1080.1/11.1080.2 and 15.1523.1/15.1523.2 are different documents). verification/combined_2026-12-27/count.py takes each document's count from its own line (scripts/decrypt.py here, result_words.txt and the profiles there) and recounts nothing; the four papers of 6df8095add9 in other keys (charles1922, mina1922) are left out. 81 documents, 76 counted: 2,946 of 3,161 (0.932); all 81: 3,092 of 3,347 (0.924). Lowest counted DCXXI.11.1091.2 at 0.600. The 40 documents of the three sets were added to documents and outcome.texts; their lengths were measured again with _check_profile.py --measure --digits --width 2 on the groups of each: 32 agree, 8 differ by the placeholders and doubt marks of their transcription, and their own figures were kept.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "A third copy, D, made blind by an AI agent with no repository access, no key and no sight of the other copies, from the CEHM images: DCXXI.2.175.2 and 10.961.2 (all), the later pages of 11.1064.1, 11.1080.1, 12.1151.2, 12.1172.1, 12.1175.2, 12.1182.2 and 12.1187.2, and DCXXI.8.825.1 pages 6, 7 and 9 (verification/blind_copy_d_2026-12-28/, unedited; 28 doubtful groups). Collated with the key-aware copy and copy C (collate_d.py, result_collation_d.txt): 1,138 places, 1,043 alike in every copy, 62 settled (two undoubted copies agree and no other reading has as many), 33 not settled; for 8.825.1 the two-copy rule. 39 groups where C and D agree against the key-aware copy written into transcription.txt. Of the 16 words made holes on 25 Dec 2026, 10 settled and 6 not; 7 more words settled; 10 of the 11 words of 8.825.1 pages 6, 7, 9 sure. 27 words gained: this folder 1,826 -> 1,853 of 1,982 (0.935); all 81 documents 3,119 of 3,347 (0.932); the 76 counted 2,973 of 3,161 (0.941), was 2,946 (0.932). Lowest counted DCXXI.11.1091.2 at 0.600, unchanged. Below 95%: still read in part, open avenues.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -3199,7 +3205,7 @@
   "validation": {
    "date": "2026-12-23",
    "verdict": "pass",
-   "notes": "Two held-out tests with 1,000 shuffled keys, see verification/README.md and verification/six_letters/README.md; in the second, two of six letters miss the word bar. docs/_validate.py was not run. A third held-out test on 21 letters of 1923-1926 (verification/letters_1923-1926/README.md): 0.687 against 0.016; two of the five letters read then miss their own control. On 24 Dec 2026 the table was applied to 26 of those letters (and DCXXI.2.175.2 and 10.961.2) to write them up; 48, 52 and 72 were added from their period clear texts after all the tests, so they are not covered by a held-out test. On 25 Dec 2026 the pages copied only by the key-aware agent were collated with a blind second copy (1,098 groups: 1,010 agree, 10 differ, 75 doubted in one copy or both, 3 missing and 3 extra in the blind copy); 16 words became holes."
+   "notes": "Two held-out tests with 1,000 shuffled keys, see verification/README.md and verification/six_letters/README.md; in the second, two of six letters miss the word bar. docs/_validate.py was not run. A third held-out test on 21 letters of 1923-1926 (verification/letters_1923-1926/README.md): 0.687 against 0.016; two of the five letters read then miss their own control. On 24 Dec 2026 the table was applied to 26 of those letters (and DCXXI.2.175.2 and 10.961.2) to write them up; 48, 52 and 72 were added from their period clear texts after all the tests, so they are not covered by a held-out test. On 25 Dec 2026 the pages copied only by the key-aware agent were collated with a blind second copy (1,098 groups: 1,010 agree, 10 differ, 75 doubted in one copy or both, 3 missing and 3 extra in the blind copy); 16 words became holes. On 28 Dec 2026 a third blind copy D of the same pages and of DCXXI.8.825.1 pages 6, 7 and 9 was collated (verification/blind_copy_d_2026-12-28/collate_d.py): 1,138 places, 62 settled by two undoubted copies, 33 not settled; 27 words gained."
   },
   "provenance": "contributed",
   "credits": [
@@ -3304,22 +3310,22 @@
     "detail": "Nine groups written over or under the library mark; the word they suggest is given in braces and counted as a hole."
    },
    {
-    "item": "Groups under the CEHM mark on the scans: DCXXI.11.1064.1 p2 (república, hombres, revolución, pero, está, the word after carne de), 12.1151.2 p2 (requiza, fue), 12.1172.1 p2 (graves)",
+    "item": "Groups under the CEHM mark on the scans: DCXXI.11.1064.1 p2 (república, revolución, pero, the word after carne de), 12.1172.1 p2 (graves); hombres, está (11.1064.1) and fue (12.1151.2) were settled by the blind copies C and D on 28 Dec 2026, and requiza waits on 75",
     "blocker": "illegible",
     "detail": "The library's mark is printed over the top right corner of every scan; contrast stretching on the full-size image (24 Dec 2026) does not bring the figures out. Needs the original or an unmarked scan from CEHM."
    },
    {
-    "item": "Groups under later pencil writing on DCXXI.12.1151.2 page 2 (hacía, encontraba, las monedas como premio, su, todo, and at least eleven groups before qui en tanto)",
+    "item": "Groups under later pencil writing on DCXXI.12.1151.2 page 2 (traicion, encontraba, monedas, como, premio, su, con, todo, and three words not read before qui en tanto; primo, hacía, las and hijo were settled by the blind copies C and D on 28 Dec 2026)",
     "blocker": "illegible",
     "detail": "A hand of the time wrote the clear over the figures in pencil; tried at 2x on the full-size scan. The typed clear on page 3 gives the sense but not the groups."
    },
    {
-    "item": "Groups under typed notes on DCXXI.12.1172.1, 12.1175.2 and 12.1187.2 page 2 (para, Puebla, obscuras, embajador, americano, al, Hoz, para, amigos)",
+    "item": "Groups under typed notes on DCXXI.12.1172.1 and 12.1175.2 page 2 (para, obscuras, embajador, americano, al, Hoz; on 28 Dec 2026 copies C and D settled Puebla, and gave 13 = que where the note of 12.1175.2 has para and 22 = y in amigos of 12.1187.2, holes as slips)",
     "blocker": "illegible",
     "detail": "The decipherer of the time typed the clear over the handwritten figures; the typed note gives the word, but a word is counted only when the figures can be read."
    },
    {
-    "item": "Figures doubted in either copy, or read differently in them: page 1 of 15 of the added letters (about 30 words), and the later pages collated on 25 Dec 2026 (16 more words)",
+    "item": "Figures doubted in either copy, or read differently in them: page 1 of 15 of the added letters (about 30 words), and the later pages collated on 25 Dec 2026 and again on 28 Dec 2026 with a third copy (6 words: militares, traicion, con, fuera, con, gobierno)",
     "blocker": "illegible",
     "detail": "Overtyped, inked over, at a torn edge, or doubted by one copyist. Counted as holes, never settled by a look at the scan after the decode was known; left for a person to settle (verification/letters_1923-1926/result_collation_c.txt)."
    },
@@ -3339,9 +3345,9 @@
     "detail": "Not transcribed. They may give 98."
    },
    {
-    "item": "DCXXI.8.825.1 pages 6, 7 and 9 (7 runs, 11 cipher words)",
+    "item": "dape, DCXXI.8.825.1 p6.02",
     "blocker": "workable",
-    "detail": "Copied once, by the agent that knew the reading; holes by the two-copy rule until a blind second copy is made."
+    "detail": "Pages 6, 7 and 9 have two copies since 28 Dec 2026 (the key-aware copy and the blind copy D); they differ in one group of dape, 64 against 44 (both a), so by the two-copy rule the word is a hole. A third blind copy would settle it. The other 10 words of those pages are sure."
    },
    {
     "item": "37 = K, 71 = X and 75 = Q, proposed in letters_1924-1927 (key_additions.tsv)",
@@ -3364,10 +3370,10 @@
     "detail": "The notes give the words, not the figures."
    }
   ],
-  "fraction_read": 0.932,
+  "fraction_read": 0.941,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Combined count of 27 Dec 2026 (verification/combined_2026-12-27/count.py and COUNTS.md), each document taken from its own line, nothing recounted: 2,946 clean cipher words of 3,161 over the 76 counted documents (0.932); 3,092 of 3,347 (0.924) over all 81 Clave E documents, the five decoded, not read included (DCXXI.9.875.2, 10.980.1, 12.1199.1, 12.1214.2, 13.1257.1). By set: this folder, 41 letters, 1,826 of 1,982 (scripts/decrypt.py, 25 Dec 2026), 1,739 of 1,889 counted; letters_1924-1927, 27 letters, 1,009 of 1,102 (its verification/result_words.txt), 950 of 1,009 counted; letters_1922, 58 of 60; diaz_letters_1921_1922, 199 of 203. This folder is counted with key.tsv as it stands; the three others with the key before 48, 52 and 72, which would add 8 words in letters_1924-1927 (2,954 of 3,161). Lowest counted document DCXXI.11.1091.2, 18 of 30 (0.600). Earlier figures of this folder: 1,853 of 1,982 before the collation of 25 Dec 2026; 552 of 584 (465 of 491 without 9.875.2 and 10.980.1) before the pass of 24 Dec 2026.",
+  "fraction_read_source": "Combined count of 27 Dec 2026, made again on 28 Dec 2026 after the collation with the blind copy D (verification/combined_2026-12-27/count.py and COUNTS.md), each document taken from its own line, nothing recounted: 2,973 clean cipher words of 3,161 over the 76 counted documents (0.941); 3,119 of 3,347 (0.932) over all 81 Clave E documents, the five decoded, not read included (DCXXI.9.875.2, 10.980.1, 12.1199.1, 12.1214.2, 13.1257.1). By set: this folder, 41 letters, 1,853 of 1,982 (scripts/decrypt.py, 28 Dec 2026), 1,766 of 1,889 counted; letters_1924-1927, 27 letters, 1,009 of 1,102 (its verification/result_words.txt), 950 of 1,009 counted; letters_1922, 58 of 60; diaz_letters_1921_1922, 199 of 203. This folder is counted with key.tsv as it stands; the three others with the key before 48, 52 and 72, which would add 8 words in letters_1924-1927 (2,981 of 3,161). Lowest counted document DCXXI.11.1091.2, 18 of 30 (0.600). Earlier figures of this folder: 1,826 of 1,982 after the collation of 25 Dec 2026 and before copy D (2,946 of 3,161 counted over the 76); 1,853 of 1,982 before the collation of 25 Dec 2026; 552 of 584 (465 of 491 without 9.875.2 and 10.980.1) before the pass of 24 Dec 2026.",
   "key_file": "key.tsv",
   "texts": [
    {
@@ -3572,12 +3578,12 @@
     "translation": "texts/DCXXI.8.825.1_translation.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.659,
+    "read_share": 0.902,
     "cipher_words": 41,
-    "holes": 14,
+    "holes": 4,
     "cipher_markup": "⟦⟧",
     "summary": "A long talk with Ocón, Villar, Esquivel and Garza Aldape in New York: two representatives stand in each other's way over the 'political' and the 'financial' problem; the bonds of 1865; a paper of April 1922 sent to Hughes. The writer asks Díaz to keep a single representative.",
-    "note": "Pages 6, 7 and 9 (seven runs, 11 cipher words) were copied once only, by the agent that knew the reading; by the two-copy rule of 25 Dec 2026 their words are holes. No reading_review: it is for the reviewer."
+    "note": "Pages 6, 7 and 9 (seven runs, 11 cipher words) were first copied only by the agent that knew the reading, and their words were holes by the two-copy rule of 25 Dec 2026. On 28 Dec 2026 a blind copy D of them was made (verification/blind_copy_d_2026-12-28/collate_d.py): 10 of the 11 words agree in every group and neither copy doubts; dape (64 against 44) stays a hole. No reading_review: it is for the reviewer."
    },
    {
     "doc": "DCXXI.9.875.2",
@@ -3973,12 +3979,12 @@
     "translation": "texts/DCXXI.11.1064.1_translation.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.824,
+    "read_share": 0.873,
     "cipher_words": 102,
-    "holes": 18,
+    "holes": 13,
     "cipher_markup": "⟦⟧",
     "summary": "The governor squanders money on a stadium while teachers go unpaid; risings near by; F. González in Oaxaca; the braggart of Tucson writes to the students of the republic.",
-    "note": "Added on 24 Dec 2026. A figure doubted in both blind copies, or read differently in them, makes its word a hole; so does a group under the library's mark or under later writing. On 25 Dec 2026 its later pages were collated with a blind second copy (verification/letters_1923-1926/collate_c.py): a group that differs in the two copies, or is doubted in either, makes its word a hole."
+    "note": "Added on 24 Dec 2026. A figure doubted in both blind copies, or read differently in them, makes its word a hole; so does a group under the library's mark or under later writing. On 25 Dec 2026 its later pages were collated with a blind second copy (verification/letters_1923-1926/collate_c.py): a group that differs in the two copies, or is doubted in either, makes its word a hole. On 28 Dec 2026 they were collated with a third blind copy D as well (verification/blind_copy_d_2026-12-28/collate_d.py): a group is settled when two of the three copies read it undoubted and agree and no other reading has as many; 5 words settled (del, todos, hombres, en, esta)."
    },
    {
     "doc": "DCXXI.11.1069.2",
@@ -4111,12 +4117,12 @@
     "translation": "texts/DCXXI.12.1151.2_translation.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.812,
+    "read_share": 0.882,
     "cipher_words": 144,
-    "holes": 27,
+    "holes": 17,
     "cipher_markup": "⟦⟧",
     "summary": "\"El alijador\" to Chemita: his capture and two months of captivity; the cargo lost in a search; the treason of the cousin.",
-    "note": "Added on 24 Dec 2026. A figure doubted in both blind copies, or read differently in them, makes its word a hole; so does a group under the library's mark or under later writing. On 25 Dec 2026 its later pages were collated with a blind second copy (verification/letters_1923-1926/collate_c.py): a group that differs in the two copies, or is doubted in either, makes its word a hole."
+    "note": "Added on 24 Dec 2026. A figure doubted in both blind copies, or read differently in them, makes its word a hole; so does a group under the library's mark or under later writing. On 25 Dec 2026 its later pages were collated with a blind second copy (verification/letters_1923-1926/collate_c.py): a group that differs in the two copies, or is doubted in either, makes its word a hole. On 28 Dec 2026 they were collated with a third blind copy D as well (verification/blind_copy_d_2026-12-28/collate_d.py): a group is settled when two of the three copies read it undoubted and agree and no other reading has as many; 10 words settled (fue, supongo, primo, riesgo, hacia, se, las, hijo, Guay, de)."
    },
    {
     "doc": "DCXXI.12.1172.1",
@@ -4134,12 +4140,12 @@
     "translation": "texts/DCXXI.12.1172.1_translation.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.87,
+    "read_share": 0.889,
     "cipher_words": 54,
-    "holes": 7,
+    "holes": 6,
     "cipher_markup": "⟦⟧",
     "summary": "The generals, among them Servín, de la Fuente, Maure, Díaz, Arellano and others, want to see the chief as supreme leader; Mario Pineda, Olarte and Aureliano Hernández; the American ambassador.",
-    "note": "Added on 24 Dec 2026. A figure doubted in both blind copies, or read differently in them, makes its word a hole; so does a group under the library's mark or under later writing. On 25 Dec 2026 its later pages were collated with a blind second copy (verification/letters_1923-1926/collate_c.py): a group that differs in the two copies, or is doubted in either, makes its word a hole. No word of this letter changed."
+    "note": "Added on 24 Dec 2026. A figure doubted in both blind copies, or read differently in them, makes its word a hole; so does a group under the library's mark or under later writing. On 25 Dec 2026 its later pages were collated with a blind second copy (verification/letters_1923-1926/collate_c.py): a group that differs in the two copies, or is doubted in either, makes its word a hole. No word of this letter changed then. On 28 Dec 2026 they were collated with a third blind copy D as well (verification/blind_copy_d_2026-12-28/collate_d.py): a group is settled when two of the three copies read it undoubted and agree and no other reading has as many; 1 word settled (Puebla)."
    },
    {
     "doc": "DCXXI.12.1175.2",
@@ -4157,12 +4163,12 @@
     "translation": "texts/DCXXI.12.1175.2_translation.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.893,
+    "read_share": 0.911,
     "cipher_words": 56,
-    "holes": 6,
+    "holes": 5,
     "cipher_markup": "⟦⟧",
     "summary": "Letters to go to Isabel Espinosa and Pedro Sánchez; Almazán; the son-in-law of Calles, Caraveo and Gabay.",
-    "note": "Added on 24 Dec 2026. A figure doubted in both blind copies, or read differently in them, makes its word a hole; so does a group under the library's mark or under later writing. On 25 Dec 2026 its later pages were collated with a blind second copy (verification/letters_1923-1926/collate_c.py): a group that differs in the two copies, or is doubted in either, makes its word a hole."
+    "note": "Added on 24 Dec 2026. A figure doubted in both blind copies, or read differently in them, makes its word a hole; so does a group under the library's mark or under later writing. On 25 Dec 2026 its later pages were collated with a blind second copy (verification/letters_1923-1926/collate_c.py): a group that differs in the two copies, or is doubted in either, makes its word a hole. On 28 Dec 2026 they were collated with a third blind copy D as well (verification/blind_copy_d_2026-12-28/collate_d.py): a group is settled when two of the three copies read it undoubted and agree and no other reading has as many; 1 word settled (dinero)."
    },
    {
     "doc": "DCXXI.12.1182.1",

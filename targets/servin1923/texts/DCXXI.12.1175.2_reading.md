@@ -6,6 +6,8 @@ Scan: https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/12/1175/2/DCXXI.12.
 
 Collated on 25 Dec 2026 with a blind second copy (`verification/letters_1923-1926/collate_c.py`): a word whose groups differ between the two copies, or that either copy doubts, is a hole.
 
+Collated again on 28 Dec 2026 with a third copy, D, made blind (`verification/blind_copy_d_2026-12-28/collate_d.py`): a group is settled when at least two of the three copies read it undoubted and agree and no other reading has as many; a word with a group not settled is a hole. Where copies C and D agree against the key-aware copy, their groups are now in `transcription.txt`.
+
 | run | clear before | cipher | clear after |
 |---|---|---|---|
 | p1.01 | ciones, para que | ⟦me vengan⟧ | direc |
@@ -20,11 +22,11 @@ Collated on 25 Dec 2026 with a blind second copy (`verification/letters_1923-192
 | p2.01 |  | ⟦{a·/al} jefe dentro⟧ |  |
 | p2.02 |  | ⟦emba(j)ador⟧ |  |
 | p2.03 |  | ⟦{fuera/fuera}⟧ |  |
-| p2.04 |  | ⟦contemos {con/con} {dinero/dinero}⟧ |  |
+| p2.04 |  | ⟦contemos {con/con} dinero⟧ |  |
 | p2.05 |  | ⟦noble de⟧ |  |
 | p2.06 |  | ⟦causa⟧ |  |
 | p2.07 |  | ⟦de la {h·z/Hoz}⟧ |  |
 | p2.08 |  | ⟦del jefe⟧ |  |
 | p2.09 |  | ⟦al hombre que⟧ |  |
 | p2.10 |  | ⟦isabelita⟧ |  |
-| p2.11 |  | ⟦{·/para} el jefe⟧ |  |
+| p2.11 |  | ⟦{que/para} el jefe⟧ |  |
