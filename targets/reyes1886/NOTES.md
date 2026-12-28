@@ -218,3 +218,15 @@ copied. 20 = p ("pasando", "por") and 40 = g ("Garcia", "infringio", "digan") ar
 two more words count as read by the same rule: capital, and viage. The word is spelled *viage*, not *viaje*: the j was the reader's. Strict count
 **9 of 12 = 75.0%** (su, viage, capital, miedo, pendiente, conducta, señor, dejar, eso). Not read: provechoso (53, 82), ranchero (12, and the
 dropped a), dicho (82). Class unchanged: read in part. `key_frozen.tsv` and `decryption_634.txt` stay as they are.
+
+## Five more 1885 pairs, 5-12 Dec 1885 (27 Dec 2026)
+
+See `siblings_1885_dec/`: DLI.3.496, 499, 533, 551 and 555 carry contemporary translations in the same key. The frozen
+key agrees with them on 566 of 576 sure occurrences (a conditional agreement: "sure" asks that at least 4 of the 6
+neighbours already agree), and 10 of the 14 groups confirmed on the earlier pairs recur, 51 times, none contrary. Groups 12,
+82 and 53 get no new sure occurrence. 66 stands for "ll" (ellas, lleva, Valle; seen by eye, the script only takes "ch" as
+two letters). 58 is mostly s but not uniform. The count of 634.1 (9 of 12, above), the reading and the review are not changed.
+
+The same correspondence also used a second two-digit table, headed "Clave N° 1" (DLI.3.573, 576, 595, with
+contemporary translations): see `clave1_1885/`. It is not the table of 634.1, and not the "Clave Nº 1" of Escudero of
+1891-92 (`targets/escudero1891/`): there 19 = o and 25 = i, here 19 = r and 25 = d.

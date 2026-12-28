@@ -125,9 +125,9 @@
   },
   {
    "id": "b130",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Athens, Benaki Museum, Historical Archives, Collection of documents of the Philiki Etaireia (acc. no. 1), Αρ. Εισ. 1/30 (portal 1821.digitalarchive.gr, item 2338)",
-   "date": "not read",
+   "date": "not dated in the museum record; the date line at the foot is not established",
    "year": "unknown",
    "country": "Greece (ephorate of Zante of the Philiki Etaireia; Zante was then in the United States of the Ionian Islands)",
    "route": "unknown",
@@ -137,18 +137,20 @@
     "location": [
      "none"
     ],
-    "source": "No clear copy or published decipherment found. The museum's notice gives the writer, the addressee, the date and the nature of the piece, so a reading, at least partial, exists at the museum; it was not found published."
+    "source": "No clear copy or published decipherment found. The museum's record of 1/30 describes it as an enciphered text of a secret society, probably an oath, undated, and names no writer or addressee."
    },
    "length": {
-    "tokens": 1587,
+    "tokens": 1080,
     "unit": "symbols",
-    "measured": false
+    "measured": true,
+    "distinct": 22,
+    "file": "transcription_1.30.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Images of the Benaki Museum (portal item 2338); private, not committed.",
-    "image_quality": "poor",
-    "notes": "Another hand. Blind transcription of test 4 under the v3 inventory (validation/aveugle4/TRANSCRIPTION-130.txt, French header): 778 signs outside the inventory or illegible, 461 coded as doubtful; second pass partial. The result file counts 1 587 signs, the transcriber's notes 1 573. Not checked by a person."
+    "source": "Images of the Benaki Museum (portal item 2338), page turned 180 degrees; private, not committed.",
+    "image_quality": "fair",
+    "notes": "Main text of the recto (heading, 15 lines, signature), 27 Dec 2026: blind copy by a fresh AI session for the 15 lines and the signature, compared with a first copy and settled on the enlarged image; the heading in one copy only. 53 signs doubtful, 2 illegible. Foot of the page, large writing at the head and verso not transcribed. The blind transcription of test 4 (1 587 signs, validation/aveugle4) was made with the page upside down. Not checked by a person."
    }
   },
   {
@@ -186,9 +188,9 @@
   "types": [
    "monoalphabetic"
   ],
-  "summary": "Simple substitution, one invented cursive sign for one letter, on Greek spelt phonetically (ι also for η, υ, ει, οι; ε for αι; ο for ω), words divided, numbers in clear; 41 tokens on 24 base shapes in the partial key; 1/30 uses another repertoire of signs.",
+  "summary": "Simple substitution, one invented cursive sign for one letter, on Greek spelt phonetically (ι also for η, υ, ει, οι; ε for αι; ο for ω), words divided, numbers in clear; 42 tokens on 25 base shapes in the partial key; 1/30, once turned upright, uses the same signs with one more (ψ).",
   "symbol_kind": "symbols",
-  "distinct_symbols": 24,
+  "distinct_symbols": 25,
   "diacritics": {
    "used": true,
    "note": "Dots, hooks, rings and bars above or below the signs; noted as seen. In the training pieces only one changes the letter (flat x S08 / S08.1b = ρ, narrow antenna form S08.ta = ε); the others behave as variants of writing."
@@ -206,7 +208,7 @@
   "word_division": "kept",
   "doubled_letters": "written once",
   "sibling_key": "None found. The alphabet of the Philiki Etaireia kept in the same collection (Benaki 1/22, dated 1818, Greek letters and numerals) is a different system and was not used.",
-  "notes": "Several tokens share a value (S02, S03 = ο; S06, S07 = ι; S08, S32 = ρ): taken as variants of shape, not as deliberate homophones. No sign met for η, ω, ψ. One sign (S18) has no value. Piece 1/30, in another hand, has about nineteen recurrent shapes outside this inventory (49 % of its signs in the blind transcription of test 4)."
+  "notes": "Several tokens share a value (S02, S03 = ο; S06, S07 = ι; S08, S32 = ρ): taken as variants of shape, not as deliberate homophones. No sign met for η, ω. ψ (S42) is known from two words of 1/30 only. One sign (S18) has no value. Piece 1/30 was first transcribed upside down, which made 49 % of its signs look foreign to this inventory (test 4)."
  },
  "conditions": {
   "prior_solution": {
@@ -221,19 +223,21 @@
    "crib"
   ],
   "attack": "crib",
-  "human_role": "The contributor supplied the images, asked for the second pass and for the test on 1/30, and, after test 1, answered a sheet of twenty doubtful signs of the test portion (shapes only); those answers were not given to the agents of test 2 and are not carried into the files. No person checked the transcriptions, the key or the readings given here.",
+  "human_role": "The contributor supplied the images, asked for the second pass and for the test on 1/30, and, after test 1, answered a sheet of twenty doubtful signs of the test portion (shapes only); those answers were not given to the agents of test 2 and are not carried into the files. No person checked the transcriptions, the key or the readings given here. For 1/30 (27 Dec 2026) the second contributor (joelbraun) chose and directed the work, asked whether the result was independent, and asked for the blind second copy, but did not check signs or Greek.",
   "tools": [
    "python (Pillow, numpy): line straightening, segmentation, shape descriptors and clustering",
    "decoder dec_v3.py",
    "scoring script score_benaki.py",
-   "RFC 3161 timestamps (DigiCert)"
+   "RFC 3161 timestamps (DigiCert)",
+   "blind-copy scoring script (validation/upright130/score.py)"
   ],
   "models": [
    "claude-fable-5-2",
-   "claude-opus-5-5"
+   "claude-opus-5-5",
+   "claude-opus-5-6"
   ],
   "first_date": "2026-12-07",
-  "last_date": "2026-12-08"
+  "last_date": "2026-12-27"
  },
  "solution": [
   {
@@ -322,22 +326,65 @@
    "kind": "verification",
    "what": "Maintainer review of PR #1482 (round 23): the twelve RFC 3161 tokens re-read with openssl, imprints match the stamped files (17:33:14 to 23:23:08 GMT, 7 Dec 2026; chain not verified). Failures kept: tests 1 and 2 under the 0.80 bar (key not validated), test 4 another repertoire (1/30 unread). 1/28 re-classed 'decoded, not read' (16 of 28 items unmarked); the four other readings are of training pieces and measure the fit. Status set to in progress (literature, 1/26 l. 12-14 and 1/30 open, not blocked from outside).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "The museum's image of 1/30 shows the page upside down, and the transcription of test 4 followed it. Turned 180 degrees, the page shows the signs of the v3 inventory. The conclusion of test 4 ('another repertoire of signs') is corrected; its measurement stands for the page as then transcribed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Key v3, values unchanged, applied to the main text of 1/30 (piece not used to build the key): running Greek throughout. One sign outside the key, S42, takes the value ψ from two words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "First copy, made knowing the key: share of the text in words of four letters or more found in a phonetic Greek word list 64.5 %, against 5.6 % for the best of 1000 shuffled keys (14.5 % with vowels kept as vowels). Same copy against the upside-down blind transcription of test 4, signs matched on held-out lines: 68.3 % agree, against 24.0 % for the best wrong pairing of lines. Not pre-registered; scripts not committed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "Blind second copy of the 15 main lines and the signature by a fresh AI session given sign shapes under scrambled codes only; rule and first reading fixed beforehand (local record, not registered). 1005 of 1041 letters agree (0.9654), bar 0.90 (validation/upright130). The disagreements were then settled on the enlarged image.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Reading and translation of the main text of 1/30 from the unedited decryption: 219 words, 198 unmarked. Foot of the page, large writing at the head and verso not read.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Partial key built from the ciphertext of the receipts (repeated formula and signature), with the names Metaxas and Kalyvas known beforehand from the museum's notices used as cribs; no key or clear copy was available. The key is not validated: 0.5929 and 0.7015 in two pre-registered tests against a bar of 0.80.",
+  "method_basis": "Partial key built from the ciphertext of the receipts (repeated formula and signature), with the names Metaxas and Kalyvas known beforehand from the museum's notices used as cribs; no key or clear copy was available. The key is not validated: 0.5929 and 0.7015 in two pre-registered tests against a bar of 0.80. The main text of 1/30, not used to build it, reads with the same values; that was not a registered test.",
   "first_break": false,
   "contribution": [
    "transcription",
-   "key recovered"
+   "key recovered",
+   "key extended or corrected"
   ],
-  "fraction_read": 0.31,
+  "fraction_read": 0.63,
   "fraction_read_method": "estimated",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Estimate: 215 unmarked items of 284 in the five reading files (author's count; [?word], supplied letters, unexpanded abbreviations and [...] counted as marked), over about 700 words for the six pieces, 1/30 (1 587 signs, not read) being taken as about 390 words at four signs a word and 1/26 l. 12-14 as about 20. Most of the words read are in pieces the key was fitted on.",
+  "fraction_read_source": "Estimate: 413 unmarked words or items (215 of 284 in the five earlier reading files, 198 of 219 in reading_1.30.md) over about 656 for the six pieces: about 310 for the five others (1/26 l. 12-14 taken as about 20) and about 346 for 1/30 (219 in the main text, about 127 for the rest at four signs a word, from the 1 587 signs of the first transcription). [?word], supplied letters, unexpanded abbreviations and [...] counted as marked.",
   "verification": [
    "historical consistency"
   ],
@@ -354,6 +401,24 @@
     "role": "transcription",
     "date": "2026-12-07",
     "note": "Sign inventory, sign-by-sign transcriptions of 1/26, 1/27, 1/28, 1/29, 1/31 and blind transcription of 1/30 (Claude agents, Fable 5.2); not checked by a person."
+   },
+   {
+    "who": "joelbraun",
+    "role": "solution",
+    "date": "2026-12-27",
+    "note": "Benaki 1/30: page found to be upside down, main text read in part with Brice Dudout's key v3 (values unchanged), sign for ψ added; with Claude (Opus 5.6). Not an independent recovery of the key."
+   },
+   {
+    "who": "joelbraun",
+    "role": "transcription",
+    "date": "2026-12-27",
+    "note": "Benaki 1/30, main text, page upright, with a blind second copy (Claude agents, Opus 5.6); not checked by a person."
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "date": "2026-12-27",
+    "note": "Key v3, sign inventory and decoder (PR #1482) used to read Benaki 1/30."
    }
   ],
   "texts": [
@@ -442,6 +507,26 @@
     }
    },
    {
+    "doc": "b130",
+    "label": "Benaki 1/30, recto, main text (heading, 15 lines, signature)",
+    "transcription": "transcription_1.30.txt",
+    "decryption": "decryption_1.30.txt",
+    "reading": "reading_1.30.md",
+    "translation": "translation_1.30.md",
+    "language": "el",
+    "state": "read in part",
+    "read_share": 0.57,
+    "summary": "Declaration of the secret society 'Sacred Body' to its sworn brothers outside Russia, signed by 'the brother Miltiades [?Nitis]': it calls them to keep their oath, the fighters to defend their fortresses and the men of affairs to hearten them, and announces the support of allies of the same faith.",
+    "note": "Main text: 219 words, 198 unmarked (0.90), author's count over reading_1.30.md. read_share is for the whole document, the unread foot, large writing and verso being taken as about 127 words. Read with key v3, values unchanged, plus one sign (ψ) from two words. AI transcription and reading (Claude Opus 5.6), not checked by a person. State against share: 'read in part' follows the schema's test, coherent sentences, which the main text meets from first line to last (198 of 219 words); the 0.57 comes from parts of the page not yet transcribed, not from holes in the sentences. 1/28 has the same figure for the opposite reason, about five unread words in the middle of a short text, and stays 'decoded, not read'. The README's 60 % floor is a condition of the 'read in part, open avenues' tier, which is not claimed here; the maintainer may prefer 'decoded, not read'.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4581 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Main text only: continuous Greek sentences from the address to the close, 198 of 219 words unmarked. The marked words are thickest in lines 12 to 15. The spelling is normalised from a phonetic decryption."
+    }
+   },
+   {
     "doc": "b131",
     "label": "Benaki 1/31 (three receipts)",
     "transcription": "transcription_1.31.txt",
@@ -466,9 +551,9 @@
   "key_file": "key.tsv",
   "gaps": [
    {
-    "item": "1/30, recto and verso (about 1 570 to 1 590 signs, another hand)",
-    "blocker": "no-key-material",
-    "detail": "About nineteen recurrent shapes outside the v3 inventory, mixed with signs shared with the other pieces; the key does not apply (pre-registered test 4). A frequency attack of its own has not been tried."
+    "item": "1/30: date line and notes at the foot, large writing at the head, verso (about 500 signs)",
+    "blocker": "workable",
+    "detail": "Same signs where they can be made out; the hand is small or hurried and no careful transcription has been made."
    },
    {
     "item": "1/26 l. 12-14",
@@ -482,8 +567,8 @@
    },
    {
     "item": "Validation of the key",
-    "blocker": "no-key-material",
-    "detail": "Both pre-registered scores are under the bar; no piece by the same hand is left that has never been decoded. A fresh piece by Metaxas, or better images of 1/26, would be needed."
+    "blocker": "workable",
+    "detail": "Both pre-registered scores are under the bar. 1/30 reads with the key but was no longer fresh and was not a registered test; its foot and verso, never decoded in full, could serve for one."
    },
    {
     "item": "Philimon 1834, Mexas 1937, Konomos (Eranistis), the edition of the Romas archive, a question to the museum",
@@ -491,6 +576,6 @@
     "detail": "The Zante alphabet or a transcription of these notes may be published there."
    }
   ],
-  "notes": "Key partial and NOT validated: two pre-registered, timestamped tests on the lower part of 1/26 gave 0.5929 (key v2) and 0.7015 (key v3) against a bar of 0.80; a third found that 1/30 uses another repertoire of signs. 'historical consistency' means only that the dates and the nature of the pieces as read agree with the museum's notices, from which two names were also taken as cribs. The museum's notices show that the pieces had been read before; nothing is claimed about priority, and several works were not consulted. All work by AI agents, not checked by a person. The tests were run with the contributor's own kit, not with tools/holdout, and no freeze was posted to the registry issue before the runs."
+  "notes": "Key partial and NOT validated: two pre-registered, timestamped tests on the lower part of 1/26 gave 0.5929 (key v2) and 0.7015 (key v3) against a bar of 0.80; a third, on 1/30, was run on a transcription made upside down and gave no score; turned upright, the main text of 1/30 reads with the key (27 Dec 2026). 'historical consistency' means only that the dates and the nature of the pieces as read agree with the museum's notices, from which two names were also taken as cribs. The museum's notices show that the pieces had been read before; nothing is claimed about priority, and several works were not consulted. All work by AI agents, not checked by a person. The tests were run with the contributor's own kit, not with tools/holdout, and no freeze was posted to the registry issue before the runs."
  }
 }

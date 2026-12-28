@@ -1,6 +1,6 @@
 # idiaquez1577: Juan de Idiáquez and Pedro de Mendoza to Philip II, Genoa, 24 November 1577 (catalogue 754, AGS Estado 1410,115), cipher read in part
 
-Status: read in part, open avenues. Folder integrated 13 Nov 2026; page written 23 Dec 2026. Images 3-6 (78 cipher lines) were transcribed on 23 Dec 2026 (`dudout/images_3_6/`); the whole cipher is read in part (640 of 703 words given by the frozen key, 91.0 %).
+Status: read in part, open avenues. Folder integrated 13 Nov 2026; page written 23 Dec 2026. Images 3-6 (78 cipher lines) were transcribed on 23 Dec 2026 (`dudout/images_3_6/`); the whole cipher is read in part (650 of 703 words, 92.5 %: 640 by the frozen key alone, the rest with two sign rules tested on another letter, 27 Dec 2026).
 
 ## Document
 
@@ -145,8 +145,8 @@ values cannot be rerun, because the 1410,77 transcription it used is not in the 
 
 ## Remaining gaps
 
-- Images 3-6: 39 words that need a proposed sign rule, 8 probable, 2 holes - blocker: workable; three rules passed on the
-  glossed pair 1410,65-66, the other three need more glossed letters (`dudout/images_3_6/rule_test_1410_65/`).
+- Images 3-6: 31 words that need a sign rule not yet secure, 8 probable, 2 holes - blocker: workable; of the rules tested on two glossed
+  letters, two are counted (small 2, dot before 7); the others need a third letter, such as 1410,72-73 (`dudout/rule_test_1410_69/`).
 - Unidentified marks - blocker: open-codes; tilde over 33; underline (3 times); small 2 over 7+ (L08) and over
   6 + hook (L20); dot after vowel 2 (L13); code 30. underlined (L18). None is in the key.
 - Guesses on images 1-2 - blocker: workable; *Fiesco* (signs: *fiesbo*), *acá llaman* (signs: *a? quilaman*; the blind
@@ -244,3 +244,9 @@ cipher (104 lines, not about 130) this makes 640 of 703 words, 91.0 %, with the 
 period decipherment 1410,66: small 2 above = sign cancelled (5 of 6), tilde = r (3 of 3, final *r* only) and underline = l (3 of 3) pass.
 2 with a vowel mark = f, dot before 7 = ch and two dots above 15 = ll had too few occurrences to be tested. The headline is unchanged (467 of
 516, 640 of 703), because the protocol of images 3-6 fixed that count. With the three rules, a second count that departs from it is 490 of 516.
+
+**Second rule test, 27 Dec 2026** (`dudout/rule_test_1410_69/`; criterion hashed before the images were opened for it). On 1410,69 (4 August 1577) against its
+period decipherment 1410,70: small 2 above = sign cancelled (7 of 7) and dot before 7 = ch (7 of 7) pass. 2 with a vowel mark = f (4 of 6), tilde = r
+(9 of 12), underline = l (7 of 9) and two dots above 15 = ll (8 of 11) are far above chance but under the 80 % fixed beforehand. The two rules that passed
+are now counted: 475 of 516 words on images 3-6 and 175 of 187 on images 1-2 (*aquí*, *llaman*, *recato* gained, *mudable* lost), 650 of 703, 92.5 %.
+With the tilde and the underline, which passed on 1410,65 only, it would be 665 (94.6 %); that figure is not used. The key files are unchanged.

@@ -8,4 +8,4 @@ It was certain that **the Empress** would go to **Carlsbad next {May}**, unless 
 
 Meanwhile they were at work, in case **the Emperor** should **get no prince**, **to {regulate} the succession** and make **the {lands} accept** it. These would then have **to take the oath to the prince who** would **marry the Emperor's {eldest} [princess]**; but on the one and the other **no resolution would {follow}** so soon.
 
-What **he, the {confessor}**, further said about **the Emperor's {succession} in {Hungary}** I shall humbly report next time, as it was not possible for me to write more in cipher before today. Vienna, 2 March 1720.
+What **he, the {confessor}**, further said about **the Emperor's succession in {Hungary}** I shall humbly report next time, as it was not possible for me to write more in cipher before today. Vienna, 2 March 1720.

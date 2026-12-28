@@ -115,6 +115,12 @@ None. All 193 code words have a value.
 
 Not found in print by the contributor for T1-T6, O1, O3, A1, A2, N3 and W1-W8: HathiTrust full text by phrases from each, scans of most Official Records volumes for 1862-64, the naval records, undeciphered.ca and other books named in the issues. The maintainers made one web search, for T2, and found nothing. The others could already be read in the volunteers' text of the clear copies or, for G2, in Stanton's draft. T1-T5, O1, O3 and W3-W8 stand in clear in the drafts on the open film M473. For O1 the Official Records (I/29/2, pp. 230-231, as reported) print a later exchange of Foster and Stanton, of 25 September, on the Baltimore regiment. Crawford's story is told from other papers by Edwin Fishel, *The Secret War for the Union* (1996), pp. 333, 340-341. Newspapers, by the contributor: the Baltimore *American* of 14 April 1863 pp. 1 and 4, 15 April pp. 1 and 4 and 16 April p. 1 were read on a faint film; the other pages and 13 April were not. No print of N2 in the *Boston Journal* was found. One of Rowe's telegrams of 12 April 1863 that is not among the 29 here (items 4218-4219) begins like one in the *Tunkhannock Democrat* of [15 April 1863, p. 2](https://panewsarchive.psu.edu/lccn/sn86081912/1863-04-15/ed-1/seq-2.pdf); only the opening was compared. The *New York Times* and *Tribune* were not seen. The maintainers did not open the newspapers.
 
+## A draft for Venus (27 December 2026, issue #4249)
+
+Item 9453, mssEC 17 p. 145, 11 May 1863, is not one of the telegrams counted here. "For Venus Charles Anderson Cincin" stands in the draft as
+"Col Charles Anderson, Cincinnatti Ohio" (M473 roll 134, frame 127, signed J. B. Fry): Venus = Colonel, as the code book prints it. Venus is the only code word
+in the telegram. Found by Joshua Farrow; the maintainers' AI agent opened both pictures and they agree word for word.
+
 ## Provenance and licence
 
 Readings, notes and the marking of the text by Joshua Farrow (warrofua), with Claude, CC BY 4.0 (stated in issues #4103, #4104, #4227 and #4249, and in #3719 for all of the contributor's issues). The licence does not cover the ledger text, which rests on the transcription by the volunteers of *Decoding the Civil War*. Terms of the Library: see `eckert1862/NOTES.md`. Images: The Huntington Library; none is in this folder. Filed by the maintainers. No person has checked the readings.

@@ -1,0 +1,11 @@
+# SWET-Latin 26-column transposition key: Order 011 (Catalogue #11247, Nr. 381, 27 July 1921)
+# Source of permutation: targets/swet1921/pool.tsv (existing Russian SWET Order 011, w=26).
+# Novelty: First application of Order 011 to the SWET-Latin table (absent from targets/swet1921_latin/orders.tsv);
+#          Catalogue #11247 was marked 'not read' on David Oranchak's Dec 21, 2026 SWET page (first_break: true).
+# Indicators on #11247: early a=010 (1-digit slip on L02 g3 '54401' 3rd digit 4 vs 6), late b=011; length c=e=562.
+# Grid geometry: 562 digits = 21 * 26 + 16 (columns 0..15 have 22 digits; columns 16..25 have 21 digits).
+# Format: 0-indexed block-to-column read-off order (col = ORDER_011[block]).
+
+order_code: 011
+width: 26
+order_b2c: 4 12 19 23 25 10 0 14 21 1 15 7 18 24 3 11 8 9 22 6 17 16 2 5 13 20

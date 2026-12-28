@@ -1,0 +1,5 @@
+# Prior art: Viktor Kopp to Georgy Chicherin, SALAMBO radiogram 453, 6 November 1920
+
+Searched on 22 Dec 2026: the upstream targets at ccb218cfa39 (by serial, indicator and catalogue number 6698), the open and closed pull requests and issues (search for the catalogue numbers 6864, 6698, 6812 and 6905 and for Karakhan, SALAMBO 483, Kopp 453, Kopp 707 and Schleswig), and the text layers of Dokumenty vneshnei politiki SSSR vols. II and III for the serial, date and names. No decipherment, clear copy or printed text of this wire was found. Our 12 Dec 2026 ink pass recorded the witness; our 22 Dec 2026 screen of held orders found the order.
+
+Searched again on 27 Dec 2026 at upstream main 5025c5fad8e (targets, open and closed pull requests and issues, by catalogue number, serial and name): nothing on this wire. Two wires of the same search have since been published by Feng-Yi Wang (agp1p7): SALAMBO 483 (6905, `salambo1920no483`) and Karakhan 340 (6864, #3206); they are not part of this target.

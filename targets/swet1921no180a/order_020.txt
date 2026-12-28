@@ -1,0 +1,12 @@
+# SWET 1921 Columnar Transposition Order 020 (width 29)
+# Indicators on #6672 (Relay No. 180): early 27740 53364 -> a = 020, c = 644; late 72224 65570 -> e = 644, b = 020
+# Length: c = e = 644 digits (322 dinomes; final group 0455 omits the 1 trailing fill zero)
+# Format: columns in read-out order (0-based), i.e., ciphertext block b fills column order[b].
+# Permutation public since 21 Dec 2026 (David Oranchak, swet_open/new_orders.tsv); absent from targets/swet1921/pool.tsv, targets/swet1921/catalogue.tsv,
+# targets/swet1921_latin/orders.tsv, and all merged targets/swet* permutations as of 27 Dec 2026.
+# Shared with scan-verified companion #9214 (targets/swet1921no400, 956 digits) and #9069 (Nr. 265, 998 digits).
+
+order_id: 020
+width: 29
+0-based: 1 6 24 2 5 8 13 0 10 17 23 9 18 28 21 22 20 25 7 12 3 11 14 16 15 4 19 27 26
+1-based: 2 7 25 3 6 9 14 1 11 18 24 10 19 29 22 23 21 26 8 13 4 12 15 17 16 5 20 28 27

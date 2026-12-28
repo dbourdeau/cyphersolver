@@ -1,6 +1,6 @@
 # Postscript of Mörmann to the Elector Max Emanuel, Vienna, 4 January 1726, whole (BayHStA, Gesandtschaft Wien 160, images 030 right-033 right)
 
-Working translation by a Claude agent. **Bold** = in cipher. {word} = probable (a value given from the context, grade D). [word] = supplied or corrected. A single {s} in the German text (number 72) is not marked here. ‹word› = open. H.I.M. = His Imperial Majesty; Y.E.H. = Your Electoral Highness. Formal phrases are shortened. An envoy reports talks and rumours here, not established facts.
+Working translation by a Claude agent. **Bold** = in cipher. {word} = probable (a value given from the context, grade D). [word] = supplied or corrected. ‹word› = open. H.I.M. = His Imperial Majesty; Y.E.H. = Your Electoral Highness. Formal phrases are shortened. An envoy reports talks and rumours here, not established facts.
 
 [030 right] Postscript. **The English envoy, who had been in Munich, has arrived here.** I have **kept free company with him**, and also **dined with him at the {French} ambassador's**. I did consider that **this would cause jealousy here**, but have all this time looked to whether it **might turn to the good of Y.E.H.**
 

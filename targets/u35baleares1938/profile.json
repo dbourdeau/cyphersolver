@@ -1,0 +1,272 @@
+{
+ "schema_version": 1,
+ "target": "u35baleares1938",
+ "title": "U 35 to Admiral Scheer on the sinking of the cruiser Baleares, two naval Enigma messages, 6 March 1938",
+ "documents": [
+  {
+   "id": "FT 1132",
+   "read": "read",
+   "shelfmark": "NARA, RG 242, T1022, roll 3414, frame 44, FT 1132",
+   "date": "6 March 1938",
+   "year": 1938,
+   "country": "Germany",
+   "route": "U 35, western Mediterranean -> Admiral Scheer, commander of the German forces off Spain",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment in the file; a letter of 15 March 1938 (frame 39) speaks of the content."
+   },
+   "length": {
+    "tokens": 148,
+    "distinct": 26,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "NARA scans; nara242c-014 and -015 of research/hunt_2026-12-22, and the finder's copy from the master scans",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "Typed log. Ten letters do not fit the key (slips.tsv); they are kept as typed."
+   }
+  },
+  {
+   "id": "FT 1140",
+   "read": "read in part",
+   "shelfmark": "NARA, RG 242, T1022, roll 3414, frame 44-45, FT 1140",
+   "date": "6 March 1938",
+   "year": 1938,
+   "country": "Germany",
+   "route": "U 35, western Mediterranean -> Admiral Scheer, commander of the German forces off Spain",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment in the file; a letter of 15 March 1938 (frame 39) speaks of the content."
+   },
+   "length": {
+    "tokens": 96,
+    "distinct": 26,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "NARA scans; nara242c-014 and -015 of research/hunt_2026-12-22, and the finder's copy from the master scans",
+    "corrections": 1,
+    "image_quality": "good",
+    "notes": "Typed log. Ten letters do not fit the key (slips.tsv); they are kept as typed."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Naval Enigma (Funkschlüssel M): wheels III II I, reflector B, rings AAY, six plugs, one start position per message.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true,
+   "count": 2
+  },
+  "key_order": "not applicable",
+  "word_division": "partial",
+  "doubled_letters": "written twice",
+  "notes": "X is a stop, J a quotation mark, Y...Y figures by the top row of the keyboard. EB at the end of FT 1132 fills the group."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "None found in the file, the project or one web search.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Bryce Adams directed the work and checked the transcription at full size.",
+  "tools": [
+   "Enigma solver in Blood v0.0.25 (not public)",
+   "Python sweep of start positions",
+   "decode.py"
+  ],
+  "models": [
+   "Antigravity (Gemini)"
+  ],
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "what": "The key list 'Dora' on roll 3480 was tried for the catalogue entry.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "hill climbing",
+    "language-model scoring"
+   ],
+   "what": "FT 1132: 60 wheel orders, all start positions, ranked by index of coincidence, then rings, then hill climbing on the plugs with German n-grams. Whole key found.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "FT 1140 with the same wheels, rings and plugs: German at start QYB.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "FT 1910 of the same evening tried with this key.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Review: own simulator gives the same output. All 17,576 start positions by index of coincidence: FT 1132 VSZ first (0.0612, next 0.0487), FT 1140 QYB second (0.0529, first 0.0531).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "first_break": true,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Wheels, rings, plugs and start found from the letters of FT 1132 alone; FT 1140 opens with the same key.",
+  "key_file": "key.tsv",
+  "key_evidence": "234 of 244 letters give German with one key for two messages; the ten others are one-letter slips of the log. Reproduced with a second simulator.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "key confirms",
+   "matched control",
+   "historical consistency"
+  ],
+  "fraction_read": 0.8333,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 30 of 36 cipher words straight from the key (FT 1132 20 of 22, FT 1140 10 of 14).",
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "not applicable",
+   "notes": "A machine cipher: the substitution test of docs/_validate.py does not apply. decode.py --control ranks all start positions instead."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "solution",
+    "date": "2026-12-27",
+    "note": "Key from the ciphertext alone, reading and translation. With Antigravity (Gemini); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4533"
+   },
+   {
+    "who": "bryceadams",
+    "role": "transcription",
+    "date": "2026-12-27",
+    "note": "Copy from the master scans; three letters read again. CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4533"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "Catalogue 12042 and the first transcription."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "haben, Offiziere, Ausschiffung, und, Palma (third), 6.3. (second)",
+    "blocker": "no-key-material",
+    "detail": "One or two wrong letters in the log in each word; no second copy of the messages is known."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "FT 1132",
+    "label": "FT 1132, 11.32",
+    "state": "read",
+    "language": "de",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## FT 1132, 11.32",
+    "translation": "translation.md",
+    "cipher_words": 22,
+    "holes": 2,
+    "read_share": 0.9091,
+    "floor_used": true,
+    "summary": "\"Strauch\" reports the Baleares sunk at 06.40 in grid square HV 2328; four British destroyers have recovered ten officers and 350 men.",
+    "note": "20 of 22 words straight from the key; 2 with one wrong letter in the log (floor for short texts).",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4533 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Plain naval German, checked with a second simulator: 20 of 22 words come whole from the key, haben and Offiziere have one wrong letter each. No person has checked it."
+    }
+   },
+   {
+    "doc": "FT 1140",
+    "label": "FT 1140, 11.40",
+    "state": "read in part",
+    "language": "de",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## FT 1140, 11.40",
+    "translation": "translation.md",
+    "cipher_words": 14,
+    "holes": 4,
+    "read_share": 0.7143,
+    "floor_used": false,
+    "summary": "The survivors are landed at Palma; the cruisers Canarias and Cervera arrive there at midday.",
+    "note": "10 of 14 words straight from the key; 4 with one or two wrong letters in the log.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4533 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Plain naval German that goes on from FT 1132: 10 of 14 words come whole from the key; Ausschiffung, und, the third Palma and the second date have wrong letters in the log. No person has checked it."
+    }
+   }
+  ]
+ }
+}

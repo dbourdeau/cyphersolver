@@ -71,11 +71,16 @@
   {"date": "2026-09-16", "kind": "control", "what": "Calibrated the climber on real 1945 ciphertext and 40 synthetic 97-letter texts: 67 % with E-starts, 81-86 % with N-starts and ILS; failures are low-IC plaintexts at the unicity edge.", "result": "worked"},
   {"date": "2026-09-16", "kind": "verification", "what": "Indicator check (analyze.py) validated on Huppenkothen parts 1-3: returns the published rings and message keys.", "result": "worked"},
   {"date": "2026-09-16", "kind": "solver", "technique": ["exhaustive search"], "what": "Exhaustive pass main97: Enigma I, UKW B, no left step, 60 wheel orders x 17,576 x 26 locations; 32 of 60 orders completed before interruption on 17 Sept, no convincing plaintext.", "result": "failed"},
-  {"date": "2026-10-28", "kind": "hypothesis", "technique": ["statistical test"], "what": "Issue #182 (AyushAg1002, AI-assisted): the 97 letters hold 15 alphabet-ascending adjacent pairs (HI QR AB QR RS KL LM EF AB BC AB PQ QR TU UV) against 3.7 expected; he suggests the form is human-made rather than Enigma output. Recounted here: 15 pairs, 14-15 under the alternative readings of three doubtful glyphs; shuffle test p about 5e-06, uniform-letter test p about 1e-05. His 17 control messages (48 ascending pairs in 1,255 letters) were not re-run.", "result": "partial"}
+  {"date": "2026-10-28", "kind": "hypothesis", "technique": ["statistical test"], "what": "Issue #182 (AyushAg1002, AI-assisted): the 97 letters hold 15 alphabet-ascending adjacent pairs (HI QR AB QR RS KL LM EF AB BC AB PQ QR TU UV) against 3.7 expected; he suggests the form is human-made rather than Enigma output. Recounted here: 15 pairs, 14-15 under the alternative readings of three doubtful glyphs; shuffle test p about 5e-06, uniform-letter test p about 1e-05. His 17 control messages (48 ascending pairs in 1,255 letters) were not re-run.", "result": "partial"},
+  {"date": "2026-12-27", "kind": "hypothesis", "technique": ["statistical test"], "what": "Issue #182, Krzysztof Atlasiewicz with Claude: 4,000,000 simulated Enigma I / UKW B messages of 97 letters have 7.4 neighbours one alphabet place apart on average; the text has 21 (7-26 messages per million reach that). Checked by the maintainers with a separate simulator: 4 of 600,000, mean 7.4-7.5, whatever the plaintext. The letters are very unlikely to be output of this machine; the photo of the form shows nothing wrong.", "result": "partial"}
  ],
  "outcome": {
   "method": "not solved",
   "method_basis": "Ciphertext-only exhaustive Enigma I / UKW B search over 32 of 60 wheel orders found no German plaintext; no key or plaintext exists (Schmeh lists it unsolved).",
+  "credits": [
+   {"who": "ayushagarwal", "role": "historical research", "date": "2026-10-28", "note": "Issue #182: neighbour counts against simulated Enigma output"},
+   {"who": "atlasiewicz", "role": "historical research", "date": "2026-12-27", "note": "Issue #182: image check of the form and a larger simulation"}
+  ],
   "contribution": ["transcription"],
   "class": "not read",
   "key": "none",

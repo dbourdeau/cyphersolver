@@ -1,0 +1,62 @@
+# Catalogue #9214 — Soviet SWET-RU Funkspruch Nr. 400 (19 May 1921)
+# Source: CAW-WBH (Warsaw), NDWP Division II, I.301.8.660 part 1, PDF pp. 85-87 (folios 84-86, reception 3492)
+# Source PDF: https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=85
+# Companion wires sharing Order 020 (w=29): Catalogue #6672 (D=4, relay 180, 16 June 1921) and #9069 (Nr. 265, 20 April 1921).
+# Visually verified directly on native JPEG scans of pp. 85-87 (27 December 2026) with zero sense edits.
+# Notes:
+# - Three handwritten Polish Radjotelegram forms (sierz. Pietron / kpr. Szymanski, reception 3492).
+# - Opener line shows "2460! 2640" (two four-digit opener attempts occupying a single opener slot before
+#   24 body groups + counter 00025); the first (2460) is tokenized at L01 and the variant 2640 noted here.
+# - All seven 25-group counters (00025..00175) are preserved verbatim.
+# - Counter audit proves:
+#   * Only 24 groups stand between 00125 and 00150 (1 group lost on the air; masked as ????? at ins_idx=141,
+#     i.e., 16 groups after 00125, between L22 g3 05992 and L22 g4 62368).
+#   * 27 groups stand between 00150 and 00175 due to two consecutive copyist doublings written verbatim on
+#     the sheet: L24 "10595 10595" and L26 "81226 81226". Deduplicating both restores exact 25-group spacing
+#     and exact length c = e = 956 (960 raw digits ending in 90000 -> 4 trailing fill zeros).
+# - Four genuinely blotted/overwritten/faint digits are kept strictly as '?': L14 g2 (2?913), L15 g4 (9685?),
+#   L22 g7 (873?9), and L25 g5 (09?93).
+
+Header (p. 85, folio 84):
+  Radjotelegram.    I.    84    3492
+  z poz  do msp  odebrano dnia 21. V. 1921  20 godz. 25 min. przez Pietron sierz. / przep. Szymanski kapr.
+  nr 258 berlin w 214 - tschitscherin moskau - funkspruch nr 400 vom 19 mai 1921 (swet) 2460! 2640
+
+Closing (p. 87, folio 86):
+  lutowinoff ar -
+
+Verbatim Scan-Direct Ciphertext (CAW-WBH I.301.8.660/1 pp. 85-87):
+# p. 85 (folio 84)
+L01: 2460
+L02: 53311 00788 79265 79105 24020 14121 63284
+L03: 24011 28947 41620 81230 62553 48240 43759
+L04: 87424 95364 28481 68477 38212 39202 39135
+L05: 00091 66421 71034 00025 10801 50119 05975
+L06: 27273 49385 84880 43189 38981 42271 16140
+L07: 26424 40427 20532 44105 93345 33368 79585
+L08: 64321 08433 14974 54401 36942 05440 84008
+L09: 72203 00050 47548 53500 33257 71921 47991
+L10: 00719 60706 20177 90131 31882 32553 90524
+L11: 13685 01240 15081 13358 08322 41601 52128
+L12: 99447 40153 81144 00939 33934 47175 00075
+# p. 86 (folio 85)
+L13: 89465 04237 43961 65792 19225 61170 41190
+L14: 88024 2?913 72409 31827 52530 44852 31041
+L15: 22180 22228 14275 9685? 10146 52256 00210
+L16: 99506 08238 10844 11553 00100 38715 14920
+L17: 28190 43410 75229 39253 46415 84143 36211
+L18: 76039 42539 43557 08055 82143 41841 13714 17072
+L19: 20704 48157 46338 41862 39159 48611 82828
+L20: 93904 00125 05570 01657 86198 38447 21336
+L21: 50024 15514 21526 08830 61000 56833 62100
+L22: 44340 52159 05992 62368 02060 25771 873?9
+L23: 28735 45230 53019 55629 31247 00150 15892
+L24: 10595 10595 13683 71511 75362 30146 09157
+L25: 67901 85324 18229 21792 09?93 39280 04059
+# p. 87 (folio 86)
+L26: 29503 26130 81226 81226 43070 52613
+L27: 60430 73481 96179 10012 80869 68404
+L28: 00175 83816 22811 88164 75556 90949 51180
+L29: 21527 50121 60883 22653 93854 69823 49078
+L30: 62455 11063 07907 15427 10607 48353 49256
+L31: 78570 90000

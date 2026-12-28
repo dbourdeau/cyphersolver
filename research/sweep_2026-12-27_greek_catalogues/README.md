@@ -31,7 +31,7 @@ writing in Greek, Latin, Italian and French; every hit that mattered was then re
 | Item | Date | Print | Seen |
 |---|---|---|---|
 | Sinai gr. 97, f. 108v | 1517 | "Cryptographica in fine non intellego" (1886, p. 21) | yes; not a message, see below. Row removed |
-| Athos, Iviron 496, no. 17 | 1518 | 29 letters, "= ?" (Lambros II, p. 157) | printed page |
+| Athos, Iviron 496, no. 17 | 1618 (Lambros printed 1518) | 30 letters, "= ?" (Lambros II, p. 157); read, see `targets/iviron496/` | printed page |
 | Athos, Panteleimon 793, f. 156v | 1770 | hard to make out (Lambros II, p. 435) | no |
 | Sinai gr. 739, front | 14th c. or later | "litteris ignotis fortasse cryptographicis" (p. 161) | no |
 

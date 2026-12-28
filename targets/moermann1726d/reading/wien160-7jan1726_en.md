@@ -1,6 +1,6 @@
 # Draft no. 9 of Mörmann to the Elector Max Emanuel, Vienna, 7 January 1726, with its postscript (BayHStA, Gesandtschaft Wien 160, images 043 right-058 right), in English
 
-Working translation by a Claude agent. **Bold** = in cipher. {word} = probable (a value given from the context, grade D). [word] = supplied or corrected. A single {s} in the German text (number 72) is not marked here. H.I.M. = His Imperial Majesty; Y.E.H. = Your Electoral Highness. Formal phrases are shortened. An envoy reports talks and rumours here, not established facts. The first daughter of the Emperor is Maria Theresa, born in 1717; "Josephine" is most likely the wife of the Electoral Prince, Maria Amalia, daughter of the late Emperor Joseph I. Both names are our inference: the draft gives neither.
+Working translation by a Claude agent. **Bold** = in cipher. {word} = probable (a value given from the context, grade D). [word] = supplied or corrected. H.I.M. = His Imperial Majesty; Y.E.H. = Your Electoral Highness. Formal phrases are shortened. An envoy reports talks and rumours here, not established facts. The first daughter of the Emperor is Maria Theresa, born in 1717; "Josephine" is most likely the wife of the Electoral Prince, Maria Amalia, daughter of the late Emperor Joseph I. Both names are our inference: the draft gives neither.
 
 [043 right] To His Electoral Highness in Bavaria. 7 January 1726.
 

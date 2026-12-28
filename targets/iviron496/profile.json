@@ -1,0 +1,204 @@
+{
+ "schema_version": 1,
+ "target": "iviron496",
+ "title": "Athos, Iviron 496, item 17: a signed note of 1618 in shifted Greek letters",
+ "documents": [
+  {
+   "id": "item17",
+   "read": "read",
+   "shelfmark": "Athos, Monastery of Iviron, codex 496 (Lambros 4616), end of item 17",
+   "date": "25 January 1618 (year 7126; Lambros printed 1518)",
+   "year": 1618,
+   "country": "unknown",
+   "language": "Greek",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy. The date before the note is in clear.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 30,
+    "distinct": 14,
+    "unit": "letters",
+    "measured": true,
+    "file": "cipher.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "Lambros, Catalogue of the Greek Manuscripts on Mount Athos II (1900), p. 157, page image on archive.org",
+    "corrections": 0,
+    "image_quality": "no images",
+    "notes": "The leaf was not seen. One printed letter, eta, is probably a kappa."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "symbol_kind": "letters",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "doubled_letters": "unknown",
+  "sibling_key": "none",
+  "summary": "Every letter is moved twelve places in the Greek alphabet of 24 letters, so the same table writes and reads.",
+  "distinct_symbols": 14
+ },
+ "conditions": {
+  "attack": "ciphertext-only",
+  "human_role": "Asked for sweeps of old manuscripts for unread ciphertext and then for the leads to be vetted. No hint on this target.",
+  "tools": [
+   "decode.py",
+   "shift_test.py",
+   "docs/_replay.py"
+  ],
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27",
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "Lambros 1900 printed it with a question mark. No later reading found in web searches. Not opened: Van Deun 2000, pp. xliv-xlv (describes the book as ms. B of the Liber asceticus), Politis and Politi 1994, p. 465, and Lambros's article on Greek cryptography.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "transcription"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "access",
+   "what": "Note found in Lambros's catalogue in the sweep of Greek catalogues; the leaf is not online.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "hypothesis",
+   "what": "The usual Greek numeral cipher tried: no words.",
+   "result": "ruled out",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "solver",
+   "what": "All shifts of the Greek alphabet tried, forwards and reversed; only the shift of twelve gives words.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "reading",
+   "what": "Name, title and town of the writer; one letter changed, the last two letters not explained.",
+   "result": "partial",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "The note of 1621 in the same book, in another cipher and read by Lambros, names Arsenios hiero- (the title breaks off).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "what": "Of 47 shifts the shift of twelve scores best (-3.27 per letter, next -4.49); 13 of 1,000 shuffles of the letters do as well under their own best shift.",
+   "result": "partial",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "literature search",
+   "what": "Three web searches, DECODE, Tomokiyo and Lasry: no earlier reading. Lambros's article on Greek cryptography, Van Deun 2000 and Politis and Politi 1994 not opened.",
+   "result": "partial"
+  },
+  {"date": "2026-12-27", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 30 tokens, 14 types, el-phonetic order 4: reading -3.267 per letter; Verdict: too short.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-27", "model": "el-phonetic", "file": "validation.tsv", "tokens": 30, "types": 14, "tokens_per_type": 2.14, "score": -3.267, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -3.267; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
+  "class": "read",
+  "key": "recovered",
+  "contribution": [
+   "key recovered"
+  ],
+  "fraction_read": 0.933,
+  "fraction_read_method": "measured",
+  "verification": ["key confirms", "historical consistency"],
+  "provenance": "project",
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "the last two letters",
+    "blocker": "needs-physical-access",
+    "detail": "The key gives gamma theta, no word; no image of the leaf is online."
+   },
+   {
+    "item": "eta for kappa in the word hieromonk",
+    "blocker": "needs-physical-access",
+    "detail": "The leaf would show which letter was written."
+   }
+  ],
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "All shifts of the Greek alphabet were tried on the printed letters; only one gives words. The name in the note of 1621 was used afterwards, as a check.",
+  "fraction_read_source": "cipher.txt with key.tsv: 28 of 30 letters stand in words (the key gives a value for all 30)",
+  "fraction_read_unit": "tokens",
+  "credits": [
+   {
+    "who": "lambros",
+    "role": "transcription",
+    "note": "printed the 30 letters, and the note of 1621 with its reading, in his Athos catalogue II (1900), p. 157"
+   }
+  ],
+  "texts": [
+   {
+    "transcription": "cipher.txt",
+    "decryption": "decrypt.txt",
+    "reading": "reading.txt",
+    "translation": "translation.txt",
+    "state": "read",
+    "language": "Greek",
+    "doc": "item17",
+    "label": "End of item 17",
+    "cipher_words": 6,
+    "holes": 2,
+    "floor_used": true,
+    "read_share": 0.667,
+    "summary": "A signature in cipher: Arsenios, hieromonk, from Veria. The date before it, in clear, is 25 January of the year 7126, that is 1618.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4522 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "A name, a title and a town in their usual order. Four of six words come whole from the key; one letter is supplied in the title, and the last two letters are not explained. The name agrees with the note of 1621 in the same book. Read from the print; the leaf was not seen."
+    }
+   }
+  ],
+  "notes": "6 words, counting the unexplained end as one; 2 holes: read under the rule for texts of fewer than 40 words. No person has checked it."
+ }
+}

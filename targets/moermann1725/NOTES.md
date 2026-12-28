@@ -1,6 +1,6 @@
 # Vienna, January-April 1725 (BayHStA, Gesandtschaft Wien 153): three Bavarian drafts and parts of two more, read with the key of `moermann1720b`
 
-Status: in progress; read in part. No page yet: the rest of the volume must first be searched for pages with words written above the numbers. The key frozen in `targets/moermann1720b` was tested on this volume before anything was read. It passes on pages without any decipherment (score -2.513 on 124 pairs, best of 200 shuffled keys -3.080). It also agrees with **224 of 245** syllables and words written above the numbers in a letter of 30 December 1725 (0.914; best shuffled key 0.069). Five drafts, two of them only in part, then give 452 cipher words: 372 sure, 54 resting on a value given from the context, 16 supplied, 10 open.
+Status: in progress; read in part. No page yet: the rest of the volume must first be searched for pages with words written above the numbers. The key frozen in `targets/moermann1720b` was tested on this volume before anything was read. It passes on pages without any decipherment (score -2.513 on 124 pairs, best of 200 shuffled keys -3.080). It also agrees with **224 of 245** syllables and words written above the numbers in a letter of 30 December 1725 (0.914; best shuffled key 0.069). Five drafts, two of them only in part, then give 452 cipher words: 373 sure, 53 resting on a value given from the context, 16 supplied, 10 open.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images. This folder depends on `moermann1720b` (PR #3960) and through it on `mirandola1723` (PR #3366).
 
@@ -72,11 +72,13 @@ In `reading/`, words in bold are in cipher. Every probable or supplied word is c
 | January, part | 44 | 31 | 13 | 0 | 0 | 0.704 | 1.000 |
 | 27 January, part | 56 | 48 | 5 | 2 | 1 | 0.857 | 0.946 |
 | 2 February | 61 | 52 | 8 | 1 | 0 | 0.852 | 0.983 |
-| 17 February | 149 | 122 | 16 | 9 | 2 | 0.818 | 0.926 |
+| 17 February | 149 | 123 | 15 | 9 | 2 | 0.825 | 0.926 |
 | 4 April | 142 | 119 | 12 | 4 | 7 | 0.838 | 0.922 |
-| together | 452 | 372 | 54 | 16 | 10 | 0.823 | 0.942 |
+| together | 452 | 373 | 53 | 16 | 10 | 0.825 | 0.942 |
 
 Most supplied words are endings: 481 is *dieselbe* in the key where the sentence wants *derselben*. "Sure" means that every number of the word has a value published or written above it at the time; it does not mean that a person has checked it. In the draft of 4 April one *Kaiser* is supplied because 715 stands there with a stroke through it.
+
+**Counted again on 28 December 2026: 373 of 452 cipher words sure (0.825), before 372 (0.823).** 558 is *frau* (grade A, words of the time in Wien 160, `moermann1726d`), so *Frau* in the draft of 17 February is a sure word. 72 and 267 are settled too (`moermann1725b`, `torring1726`); 72 does not occur here, and 267 only in *Cardinalat*, which also needs 431 and stays in braces. The table shows the new count; the first one stays in `verification/COMPTES.txt`. Frozen key and tests are unchanged. The count of the whole code is in `moermann1726c/verification/whole-code/`.
 
 ## Prior work
 

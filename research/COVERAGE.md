@@ -19,7 +19,7 @@ done, and search with `research/archive_sweep_2026-10/known.py` before starting.
 
 | Area | Archives | Found in the repo |
 |---|---|---|
-| Bodleian and British Library | Greek manuscripts: end leaves and flyleaves | Reserved by Andrew Beling (issue #4424) from 27 Dec 2026 to 26 Jan 2027; Barocci first, about 100 books |
+| Bodleian and British Library | Greek manuscripts: end leaves and flyleaves | Reserved by Andrew Beling (issue #4424) from 27 Dec 2026 to 26 Jan 2027. First part done (`sweep_2026-12-27_bodleian_bl_greek`): Barocci 1-87, end leaves; two leads. Left: Barocci 88-244, Laud Gr., Canon. Gr., Roe, Cromwell, Auct. T. and the few digitised Holkham books. British Library images are offline |
 | Malta | The Order's archive, National Library | One passing mention in sweep notes, no entries |
 | Balkans | Dubrovnik/Ragusa, Croatia, Slovenia, Serbia, Bulgaria, Greece | No entries |
 | Russia | RGADA, AVPRI | No sweep notes or shelfmarks match |
@@ -95,7 +95,9 @@ These need browsing by volume, because descriptions rarely note cipher: Riksarki
 digitised Diplomatica volume was sheeted 5-6 Nov 2026, `sweep_2026-11_riksarkivet_turcica`, `_west` and `_consuls`; the other
 105 Stedingk volumes and the Barthelemy, De la Gardie, Tessin and Reuterholm papers were not), the Oxenstiernska
 samlingen and the Kanslikollegium series, and Rigsarkivet TKUA envoy reports (`scandinavia`); TNA State Papers (`uk_tna`);
-AGATHA's envoy series (`belgium_lux`).
+AGATHA's envoy series (`belgium_lux`); Torre do Tombo's Colecção de São Vicente (liv. 1, 1540-1557, paged in full on 11 Dec 2026
+with no cipher seen, `sweep_2026-12-11_antt_csv1`; liv. 2-26 and later not looked at; liv. 3, 6, 7, 8 and 10, 1499-1568, are digitised),
+Corpo Cronológico, Gavetas and Cartas Missivas (`torre_do_tombo`).
 
 ## Needs Daniel
 
@@ -595,8 +597,9 @@ Five texts found and deciphered (Grec 1038, Grec 2228, Coislin 126, Supplément 
 
 ## Coptic cryptograms in print and in open databases (27 Dec 2026, `sweep_2026-12-27_coptic`)
 
-- **Swept:** the open Internet Archive text of about 1,000 books on Coptic and Christian Egypt and Nubia, searched for *cryptogram* and like words; about 83,000 papyri transcriptions; Kyprianos; the British Museum, Michigan and Louvre collections by keyword. The German catalogue VOHD XXI, vols. 1-7, full text. The last five and first two written views of about 145 bound Coptic books in Paris, at 700 px. Eleven targets came out of it, one of them already read in print; 3 rows. Start from Delattre 2023 (open access, linked in the sweep's README). OCR garbles Coptic, so a cryptogram that its editor does not name would be missed.
-- **Still unswept:** the Hamuli colophons in the Morgan Library, the bulletin *Christian Inscriptions from Egypt and Nubia* 1-10 and 12 on, Doresse and Wisse 1979, Wadi El Natrun and Coptic Museum books (no images found).
+- **Swept:** the open Internet Archive text of about 1,000 books on Coptic and Christian Egypt and Nubia, searched for *cryptogram* and like words; about 83,000 papyri transcriptions; Kyprianos; the British Museum, Michigan and Louvre collections by keyword. The German catalogue VOHD XXI, vols. 1-7, full text. The last five and first two written views of about 145 bound Coptic books in Paris, at 700 px. Second night: the 263 PAThs colophon texts (scored for both ciphers) and helper searches of American, Italian, British, Strasbourg and Vatican books (list in the README, items 11-12). Also the last pages of 377 Arabic and most Syriac books in Paris, of Arabic Christian books in the Vatican, and the Arabic films of the Cairo libraries (items 13-21; figures there). About eighteen targets came out of it, one of them already read in print; 3 rows. Start from Delattre 2023 (open access, linked in the sweep's README). OCR garbles Coptic, so a cryptogram that its editor does not name would be missed.
+- **Also swept (28 Dec 2026):** the outer pages of about 300 Arabic films of the Cairo libraries, 31 films of St Mark's, Jerusalem, and 115 of St Thomas, Mosul (Internet Archive); W. F. Macomber's film inventories as text. Inner pages mostly unseen.
+- **Still unswept:** the Hamuli colophons in the Morgan Library, the bulletin *Christian Inscriptions from Egypt and Nubia* 1-10 and 12 on, Doresse and Wisse 1979, Wadi El Natrun and Coptic Museum books (no images found). Syriac leads named in print without a reading: BL Add. 14,471 f. 108a (AD 615), BL Add. 21,580 f. 198b (1478). The inner pages of nearly all these books: scribes' names in invented signs also stand at the ends of chapters.
 
 ## BnF Hebrew manuscripts (25 Dec 2026, `sweep_2026-12-25_bnf_hebrew`)
 
@@ -621,7 +624,7 @@ Five texts found and deciphered (Grec 1038, Grec 2228, Coislin 126, Supplément 
   - **Munich** (`sweep_2026-12-26_munich_early`): outer leaves of 150 Clm (Freising, Tegernsee, St. Emmeram, Benediktbeuern), 0 rows.
 - **Leads 12799-12809 vetted (26 Dec 2026, `vetting_2026-12-26_early_medieval`):** 1 open (12806, Vat. gr. 925 f. 1v), 4 closed, 6 waiting on a book or a photograph.
 - **Second wave done (26 Dec 2026), three sweeps, leads 12810-12811.**
-  - **St. Gallen, Bern, Karlsruhe** (`sweep_2026-12-26_stgallen_bern_karlsruhe`): pages already flagged in print or in catalogues only. Karlsruhe 340 p. 110 (800-825) read with the alphabet of Vienna 2223, `targets/karlsruhe340` (written up 27 Dec 2026; Bischoff 1952, who had probably read it, not opened). 1 row: Karlsruhe, Aug. perg. 176 f. 32v, unread.
+  - **St. Gallen, Bern, Karlsruhe** (`sweep_2026-12-26_stgallen_bern_karlsruhe`): pages already flagged in print or in catalogues only. Karlsruhe 340 p. 110 (800-825) read with the alphabet of Vienna 2223, `targets/karlsruhe340` (written up 27 Dec 2026; first read by Bischoff 1952, opened 28 Dec 2026, reading corrected from his). 1 row: Karlsruhe, Aug. perg. 176 f. 32v, unread.
   - **Iberian charters before 1100** (`sweep_2026-12-26_spanish_charters_early`): pilot, about 160 charters seen, most of them Portuguese. Five cipher signatures, all read in print; 0 rows. PARES refused scripts and Chrome.
   - **Vatican and Munich inner leaves** (`sweep_2026-12-26_vatican_munich_inner`): ten books paged on contact sheets, no unknown system. 1 row: Clm 6411, glosses with dots for vowels, printed key: 98 Latin ones read (29 of them proposals, unchecked), 33 places unread; the German ones were printed in 1882.
 - **Still unswept, 7th to 11th century:** the Spanish charters flagged for cipher signatures (Madrid, León) and the Catalan, Galician and Leonese collections; unflagged pages of St. Gallen, Bern and Karlsruhe; Heidelberg's Palatine books (the site refuses scripts and Chrome).
@@ -660,7 +663,7 @@ Thirty-five folders over about eight hours, oldest material first. Library books
 - **Hosts that did not answer or showed a bot check:** e-codices (since about 03:00), Leipzig, Hannover, Düsseldorf, Würzburg, Leiden, Heidelberg, Jena, Kassel (large requests), Münster, Biblissima, BNE, PARES, Escorial (403 after 30 files), Torre do Tombo (429 after 93 charters).
 - **Left on the lists:** e-codices: 84 books before 1100 outside St. Gallen and all 405 of St. Gallen; French towns 1,307 of 1,496 (`books_arca.csv`); Munich 525 of 750; Sinai microfilms 271 of 350; Leipzig 95; Bobbio, Verona, Vercelli, Ivrea and Novara (no usable images); the inner leaves of nearly everything.
 - **One look by a person would settle:** Berlin gr. 173, images 0149-0150 of PPN68424277X; Fitzwilliam, McClean 159 f. 25v; Ivrea 24; Leiden VUL 104 fasc. 38 (cipher tables, 16th c.); Sinai gr. 362 frame 0242 at full size.
-- **Vetting, first pass (27 Dec 2026, `vetting_2026-12-27_oldest`, 31 of the leads 12818-12899):** 3 partly read, 1 not cipher, 27 unvetted. Five of the 27 (12828, 12867, 12869, 12878, 12879) lack only a look at Tomokiyo's pages and Lasry's GL.htm (host answered 503); their blocks wait in `open_pending.json`. Pearce 1982, Bianchi 2010, Imer 2017 and Moltke 1985 would settle most others. Hosts that also refused this pass, closed to scripts under any name: cryptiana.web.fc2.com (503), diva-portal, the Groningen repository and data.onb.ac.at (403).
+- **Vetting (27 Dec 2026, `vetting_2026-12-27_oldest`, two passes, all 82 leads 12818-12899):** 9 promoted to the catalogue, 6 read, 6 partly read, 11 not cipher, 50 not settled and still leads. `second_pass.json` says for each open question which book or leaf would settle it; Pearce 1982, Bianchi 2010, Imer 2017, Moltke 1985, Åmark 1960 and Köster 1979 come first. Hosts that also refused, closed to scripts under any name: cryptiana.web.fc2.com (503), diva-portal, the Groningen repository, data.onb.ac.at, medieval.bodleian.ox.ac.uk, core.ac.uk, azbyka.ru, academia.edu, dimev.net, the Keele and UCL repositories, lavoceditrieste.net and Persée.
 - **Corrections owed to the catalogue:** entry 3742 is read in print (хотѧ мало да мудро, Butskikh 2024); entry 3737 (Synodal 895) has a better reading of line 1 in the same book. Both entries updated 27 Dec 2026. See `sweep_2026-12-27_slavic_georgian_byzantine/README.md`.
 
 ## Einsiedeln, Stiftsbibliothek and Klosterarchiv (26 Dec 2026, `sweep_2026-12-26_einsiedeln`)
@@ -669,3 +672,14 @@ Thirty-five folders over about eight hours, oldest material first. Library books
 - **Still unswept:** codd. 501-1318 (Lang 2009, print only), codices not digitised beyond Meier's notes, inner leaves of the other 57 digitised books, the charter images.
 - Whaling journals on archive.org, second pass (`research/sweep_2026-12-27_whaling_journals`): 7 more journals opened, 5 of them paged in full; 0 rows. The machine text does not show digit codes, so only paging finds them. Left: 14 journals listed in the sweep's README, and the inner pages of the other 5,400 or so.
 - OPenn PACSCL Diaries (`research/sweep_2026-12-27_openn_diaries`): the descriptions of all 83 volumes searched, 10 volumes paged in full (1,735 images), one sampled; 0 rows. Left: 72 volumes not opened; the sweep's README names the ones to try first.
+
+## Mexican army archive, series XI/481.5 (27 Dec 2026, `sweep_2026-12-27_ahsedena_4815`)
+
+- **Done:** all 571 PDF volumes on Memórica México, screened by OCR; flagged pages viewed. 34 entries promoted, one per key (12986-13017, 13098, 13099). Most other cipher telegrams have a clear copy beside them, or are in Bernardo Montalvo’s index (Zenodo 10.5281/zenodo.25595075, 473 telegrams).
+- **Left:** OCR misses most handwritten pages, so handwritten cipher telegrams that nobody has listed can still be there. "Clave Tabasco" and "Vigésima Segunda", named by Montalvo, were not located.
+
+## Messages set aside for a key at hand (27 Dec 2026, `sweep_2026-12-27_held_recheck`)
+
+- **Done:** 80 entries promoted (13018-13097) and three leads reopened (1253, 10645, 11371). A key at hand no longer rules a message out; a known decipherment does.
+- **WWI Cipher Repository:** the General Staff entries 12028-12033, 12195-12199 were compared with its deciphered lists. Seven more were already read there and no longer count as open. The other World War I entries whose vetting used only the site’s undeciphered list still need this check.
+- **Left:** BnF fr. 3837 no. 15 (lead 2739) needs a reader in Paris.

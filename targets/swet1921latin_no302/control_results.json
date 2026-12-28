@@ -1,0 +1,151 @@
+{
+  "catalogue_id": 9082,
+  "target": "swet1921latin_no302",
+  "order": "056",
+  "width": 21,
+  "digits": 314,
+  "pairs": 157,
+  "external_model": "lang/cache/de-modern.o4.ns.npy (order-4 German char LM, no spaces)",
+  "key_b2c": [
+    4,
+    15,
+    11,
+    0,
+    10,
+    6,
+    13,
+    18,
+    12,
+    19,
+    3,
+    8,
+    5,
+    9,
+    2,
+    17,
+    7,
+    1,
+    14,
+    20,
+    16
+  ],
+  "observed_scores": {
+    "frozen_80_cell": -2.688485,
+    "extended_90_cell": -2.951036
+  },
+  "unmapped_pairs": {
+    "frozen_80_cell": 7,
+    "extended_90_cell": 1
+  },
+  "controls_basis_frozen_80_cell": {
+    "random_key_5000": {
+      "n": 5000,
+      "mean": -4.57413,
+      "sd": 0.307384,
+      "max": -3.515952,
+      "ge": 0,
+      "z": 6.13
+    },
+    "shuffled_ct_5000": {
+      "n": 5000,
+      "mean": -4.611399,
+      "sd": 0.300625,
+      "max": -3.637215,
+      "ge": 0,
+      "z": 6.4
+    },
+    "key_redeal_5000": {
+      "n": 5000,
+      "mean": -5.516932,
+      "sd": 0.359678,
+      "max": -4.271065,
+      "ge": 0,
+      "z": 7.86
+    },
+    "sa_refit_20": {
+      "n": 20,
+      "restarts_per_null": 48,
+      "steps_per_restart": 25000,
+      "mean": -2.598596,
+      "sd": 0.069658,
+      "max": -2.472934,
+      "ge": 17,
+      "z": -1.29,
+      "scores": [
+        -2.642535,
+        -2.472934,
+        -2.690103,
+        -2.615535,
+        -2.554924,
+        -2.572073,
+        -2.568815,
+        -2.691558,
+        -2.547514,
+        -2.605992,
+        -2.594977,
+        -2.626044,
+        -2.710603,
+        -2.675578,
+        -2.487093,
+        -2.660034,
+        -2.496875,
+        -2.652113,
+        -2.592673,
+        -2.513941
+      ]
+    }
+  },
+  "controls_comparison_extended_90_cell": {
+    "random_key_5000": {
+      "n": 5000,
+      "mean": -4.979637,
+      "sd": 0.276048,
+      "max": -3.961865,
+      "ge": 0,
+      "z": 7.35
+    },
+    "shuffled_ct_5000": {
+      "n": 5000,
+      "mean": -4.975299,
+      "sd": 0.271058,
+      "max": -3.99881,
+      "ge": 0,
+      "z": 7.47
+    },
+    "key_redeal_5000": {
+      "n": 5000,
+      "mean": -5.858898,
+      "sd": 0.336911,
+      "max": -4.652102,
+      "ge": 0,
+      "z": 8.63
+    }
+  },
+  "russian_blind_cross_check_9152": {
+    "catalogue_id": 9152,
+    "target": "swet1921no159a",
+    "dispatch": "SWET-RU Nr. 552 (21 June 1921, Stomonyakov via Lutovinov Berlin -> Chicherin Moscow, Witness 2 p. 101 unmodified)",
+    "length": 444,
+    "model": "Frozen external targets/swet1921 PMI+contacts+DVP SSSR 4-gram",
+    "observed_score": 0.626854,
+    "random_key_5000": {
+      "n": 5000,
+      "mean": -1.803376,
+      "sd": 0.126723,
+      "max": -1.339112,
+      "ge": 0,
+      "z": 19.18
+    },
+    "shuffled_ct_5000": {
+      "n": 5000,
+      "mean": -1.810042,
+      "sd": 0.128156,
+      "max": -1.323676,
+      "ge": 0,
+      "z": 19.02
+    }
+  },
+  "plaintext_80": "fuernuortevaodermartens.kostellotelegra?iertauschi?aisodop?lpunktteilebillha?woodmos?aumitdassdashoechstegerichtder?reigtenstaatenseinerueckkernachleavenworthbefohlenhat.wannkehtereduru?ck.loschisp.lochnerfederpressberlin",
+  "plaintext_90": "fuernuortevaodermartens.kostellotelegraphiertauschicaisodoppelpunktteilebillhaywoodmosphaumitdassdashoechstegerichtder?reigtenstaatenseinerueckkernachleavenworthbefohlenhat.wannkehteredurucck.loschisp.lochnerfederpressberlin",
+  "elapsed_seconds": 14.45
+}

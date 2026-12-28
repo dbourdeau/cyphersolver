@@ -67,9 +67,8 @@ the name ("Milan [4]" = Anjou).
 1. **3 = the Queen.** Walsingham to Burghley, 26 Nov 1572: the letter-book (R8361) has "entertain the [3] with good words".
    Read, *Mr Secretary Walsingham* i (1925), p. 247, prints the same clause from Vespasian F VI f. 194 with "her Majesty". The
    four uses of [3] in R8361 had already been graded as the Queen here in September, before Read was found. Digges p. 283 also has "if 3 would be so content". Against: in R8364
-   "yf <3> shoulde soe doe" falls where the summary has Alençon, and 3 is left unread there. (Read 1925 dates the November letter 26 Nov;
-   targets/r8361 has 27 Nov.)
-2. **9 = Alençon.** In R8364 [9] is Alençon (grade I there: Folger summary after Read 1960, pp. 94-95, not a key). In Burghley's letter of 3 Nov 1572
+   "yf <3> shoulde soe doe" is Alençon in Read (1960, pp. 94-95), perhaps a copyist's 3 for 9; the other three uses there are the Queen.
+2. **9 = Alençon.** In R8364 [9] is Alençon (Read 1960, pp. 94-95). In Burghley's letter of 3 Nov 1572
    Digges p. 283 has "the party himself, that is to say, of Glasco |o|" and "necessary for 3 in honour, and for ⧧ |9| in
    safety" (a crossed double bar before the box); Read 1960, p. 93, has Alençon for the first, and Read 1925, p. 246, gives the second as the honour of Elizabeth and the
    safety of the young Duke.
@@ -103,18 +102,15 @@ Inference only (grade I, not counted): in these letters a boxed figure often fol
 p. 283 "Glasco |o|", "⧧ |9|"), so ⅋B and F. may belong to the name after them.
 
 ## Escalation
-- [x] siblings: R8361, R8364 and R8363 compared; [3] is the Queen in R8361, [9] Alençon in R8364 (grade I); a lone 3 in R8364 is unread
+- [x] siblings: R8361, R8364 and R8363 compared; [3] is the Queen in R8361, [9] Alençon in R8364; a lone 3 in R8364 is Alençon
 - [x] clear-pages: both pages are clear text; no decipherment or interlinear glosses
 - [x] known-keys: the 1571 key is TNA SP 106/2 f. 141A (see targets/r8364), not online; Cecil–Norris 1568 fails (walsingham1572)
 - [x] print: Read 1960 p. 77 has the passage deciphered; Digges 1655 p. 219; Read 1925; Stählin 1908 (OCR searched, letter not found deciphered); CSP Foreign x silent
 - [x] key-rebuild: values set by position; the run gives five signs for "match" and no second text to test letters on
 - [x] retry: every item regraded against Read's text
 
-## Leads for other targets (not worked here)
-- R8361: the run after "The partie" (7 Nov 1572) and the run after "one York" (3 Nov, Digges p. 283) should both be
-  **Maisonfleur**, the messenger Read names in those letters. The end of the Digges p. 283 run, "1 ✢ 6 p ɔ", would be F-L-E-U-R, and ✢ = L, 6 = E, ɔ = R
-  agree with VALERY in R8364. Not tested.
-- R8364: Read 1960 pp. 94-95 prints that letter deciphered; the nine-sign run stands where he has the words about marrying.
+## Leads for other targets
+- R8361 and R8364 were worked on 27 Dec 2026 from the same books: see `targets/r8361/` (the run is Maisonfleur) and `targets/r8364/`.
 
 ## Sources
 - DECODE R8358 (images by login; the login cookie was not available on 27 Dec 2026, so the retained crop of f. 262r was used)
