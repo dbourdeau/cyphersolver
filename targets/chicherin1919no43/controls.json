@@ -1,0 +1,87 @@
+{
+  "catalogue_id": "12151",
+  "width": 23,
+  "order": [
+    7,
+    16,
+    18,
+    20,
+    2,
+    11,
+    1,
+    5,
+    12,
+    8,
+    15,
+    0,
+    9,
+    4,
+    21,
+    10,
+    17,
+    6,
+    19,
+    13,
+    3,
+    22,
+    14
+  ],
+  "scoring_model": "Out-of-sample Russian NKID 4-gram log10 LM trained on DVP SSSR Vols. IV-VI (1921-1923, 4.65M 4-grams), w->v normalized and x-separator masked.",
+  "collated_score": -1.15012,
+  "collated_n_4grams": 199,
+  "random_order_control_collated": {
+    "n_random": 2000,
+    "seed": 12151,
+    "generator": "Python random.Random(12151).shuffle of list(range(23)), one draw per order",
+    "mean": -1.97296,
+    "sd": 0.06743,
+    "z": 12.2,
+    "beats": "2000/2000"
+  },
+  "two_opt_swap_control_collated": {
+    "total_pairs": 253,
+    "better_than_key20": 0,
+    "best_swap_delta_received_columns_only": -0.02019,
+    "best_swap_delta_with_one_unreceived_column": -0.00625
+  },
+  "blind_holdout_on_initial_transcription": {
+    "real_hold0_score": -1.14564,
+    "real_hold3_train_score": -1.13796,
+    "real_hold3_holdout3_score": -1.28113,
+    "real_hold3_holdout3_n": 39,
+    "blind_random_2000_z": 12.57,
+    "blind_two_opt_better": 0
+  },
+  "shuffled_ciphertext_controls": {
+    "n_shuffled": 5,
+    "solver": "identical columnar simulated annealing (W=23, 40 restarts, 500k steps, x-masked)",
+    "runs": [
+      {
+        "full_sc": -1.41001
+      },
+      {
+        "full_sc": -1.39148
+      },
+      {
+        "full_sc": -1.38594
+      },
+      {
+        "full_sc": -1.37686
+      },
+      {
+        "full_sc": -1.43173
+      }
+    ],
+    "shuffled_max": -1.37686,
+    "shuffled_mean": -1.3992,
+    "real_margin_over_best_shuffled": 0.23122
+  },
+  "column_identifiability": {
+    "fixed_wire_columns": 21,
+    "exchangeable_zero_loss_wire_columns": [
+      21,
+      22
+    ],
+    "note": "Wire columns 0..20 are fixed by received letters and Russian word bridges across the two '?' columns. Wire columns 21 and 22 were never received and can be exchanged without loss. Because '?' breaks cross-gap 4-grams, automated annealing alone converges to a cross-row block-wrapped permutation (-1.14564) holding the exact contiguous blocks [10,1,16,2,18,3,14], [7,17,0,9,12,15,5,8], [11,6,4,20,13], and [19]; reading across the two one-letter '?' gaps unwraps them."
+  }
+}
