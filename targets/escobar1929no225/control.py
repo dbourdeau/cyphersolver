@@ -18,7 +18,6 @@ def load_spanish_lexicon() -> dict:
     candidates = [
         HERE.parent.parent / "lang" / "lexicons" / "es.json.gz",
         Path.cwd() / "lang" / "lexicons" / "es.json.gz",
-        Path(r"C:\Users\agp1p\.gemini\antigravity\brain\71da382a-6e97-411a-9c21-a5a36d18b095\scratch\val_mirror\lang\lexicons\es.json.gz"),
     ]
     for p in candidates:
         if p.exists():
