@@ -2,8 +2,8 @@
 
 Probable words in [?brackets] and unread words [...], as in the reading; (in) is supplied for sense and is not in
 the cipher. Under the maintainer decision of 24 Dec 2026, words whose figures an AI agent changed or admitted on the
-scan after the decode was known are marked probable, unless the collation of 28 Dec 2026 settles them
-(`verification/blind_copy_2026-12-28/COLLATION.md`).
+scan after the decode was known are marked probable, unless the collation of the copies of 28 Dec 2026 settles them
+(COLLATION.md in the verification folder).
 
 The commander and officers of the force of the 18th, which came to this [?place] to [?be merged] [...], [?were distributed]
 among the units garrisoning this State in the following [?manner].
