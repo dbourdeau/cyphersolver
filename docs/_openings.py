@@ -67,9 +67,9 @@ def quote(page, s):
     return ''
 
 def card_line(page):
-    """The line for a card: the same line and English as the opening."""
-    en = english(page['slug'])
-    return (quote(page, '') or page.get('quote', '')) + (f' <span class="en" lang="en">{html.escape(en, quote=False)}</span>' if en else '')
+    """The line for a card: the same line as the opening, but the English first, since a card has room for little else."""
+    en, q = english(page['slug']), quote(page, '') or page.get('quote', '')
+    return f'<span class="en" lang="en">&ldquo;{html.escape(en, quote=False)}&rdquo;</span> <span class="orig">{q}</span>' if en else q
 
 # ---------------------------------------------------------------- the verdict
 HOW = {
