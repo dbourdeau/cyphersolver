@@ -1,0 +1,188 @@
+{
+ "schema_version": 1,
+ "target": "zenea1871",
+ "title": "B. S. de Zenea, Querétaro, to General Mariano Escobedo, San Luis Potosí, letter with cipher passages on the governorship, 12 June 1871 (catalogue 13038)",
+ "documents": [
+  {
+   "id": "13038",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/14609, vol. 7, PDF pp. 283-286 (ff. 01373-01374)",
+   "year": 1871,
+   "date": "1871-06-12",
+   "country": "Mexico",
+   "route": "B. S. de Zenea (Querétaro) -> Gen. Mariano Escobedo (San Luis Potosí)",
+   "places": {
+    "from": "Querétaro",
+    "to": "San Luis Potosí"
+   },
+   "language": "Spanish",
+   "pages": 4,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 172,
+    "distinct": 21,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Directly transcribed at 220 DPI from Memórica México scan of AHSEDENA XI/481.4/14609 vol. 7, PDF pp. 283-286.",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Pure 1-to-1 monoalphabetic numerical substitution using 21 attested arbitrary 1- and 2-digit integers in 0..99, dot-separated inside a clear Spanish letter.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Catalogue #13038 is open; hunt lane 23/mexico2 noted a draft reading on 23 Dec 2026 without write-up; no contemporary decipherment on pp. 283-286."
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival transcription and verification; AI collaborator (Gemini) downloaded AHSEDENA XI/481.4/14609 vol. 7 from Memórica México, transcribed all 172 tokens, recovered the 21-symbol monoalphabetic key, and ran mechanical replay and 5,000-trial permutation controls.",
+  "models": [
+   "Gemini"
+  ],
+  "tools": [
+   "targets/zenea1871/replay.py",
+   "targets/zenea1871/control.py"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "access",
+   "what": "Downloaded AHSEDENA XI/481.4/14609 vol. 7 (pp. 283-286) from Memórica México and recorded URL and SHA-256 hash in sources.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "repeat/pattern analysis",
+    "frequency analysis"
+   ],
+   "what": "Transcribed all 172 tokens across 13 cipher runs and recovered all 21 attested monoalphabetic key values (30/32 words exact, 2 single-digit author slips bracketed).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Verified mechanical replay (170/172 tokens exact, 2 marked slips, 0.0% unmarked diff) and 5,000-trial Spanish trigram permutation control (Z = +18.00, 0/5000).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "first_break": true,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "All 172 tokens across 13 cipher passages decode to fluent Spanish (30/32 words exact, 2 single-digit author slips); 5,000-trial permutation control yields Z = +18.00 (0/5000).",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-23",
+    "note": "Catalogue entry 13038 and initial hunt screening (23/mexico2)"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "date": "2026-12-28",
+    "note": "Full transcription of pp. 283-286, 21-symbol key recovery, Spanish reading, English translation, replay, and 5,000-trial control, with Gemini"
+   }
+  ],
+  "fraction_read": 0.9375,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "30 of 32 cipher words exact; 2 words have single-digit author slips (gobern[a]dor, partida[r]io).",
+  "verification": [
+   "statistical test",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "model": "5,000-trial Spanish character-trigram permutation control (control.py)",
+   "file": "decryption.txt",
+   "tokens": 172,
+   "types": 21,
+   "tokens_per_type": 8.19,
+   "score": -9.043,
+   "nulls": {
+    "permutation": {
+     "n": 5000,
+     "mean": -9.802,
+     "sd": 0.0422,
+     "max": -9.5417,
+     "z": 18.0,
+     "p": 0.0
+    }
+   },
+   "verdict": "pass",
+   "notes": "5,000 random permutations of the 21 plaintext values in key.tsv on #13038 (embedded_es_corpus): Z = +18.00, 0/5000."
+  },
+  "key_evidence": "Pure 1-to-1 numerical substitution decodes all 13 passages inside Zenea's clear letter to coherent political Spanish matching the clear context (Muzquiz, Lerdo, Rubio, election of governor).",
+  "provenance": "contributed",
+  "texts": [
+   {
+    "doc": "13038",
+    "label": "Catalogue 13038 · 1871-06-12 · B. S. de Zenea (Querétaro) -> Gen. M. Escobedo (San Luis Potosí)",
+    "state": "read",
+    "language": "es",
+    "transcription": [
+     "transcription.txt"
+    ],
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "B. S. de Zenea writes from Querétaro on 12 June 1871 requesting financial aid (an order to Rubio), armed officers, and a letter from Escobedo to win over Múzquiz during the 1871 gubernatorial and presidential election contest.",
+    "cipher_words": 32,
+    "holes": 2,
+    "read_share": 0.9375,
+    "floor_used": false
+   }
+  ]
+ }
+}
