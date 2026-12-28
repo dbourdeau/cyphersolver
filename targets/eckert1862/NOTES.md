@@ -475,7 +475,7 @@ Folder [`addition_2026-12-22/`](addition_2026-12-22/README.md); its README has t
   Lincoln Papers near item 20219, and the telegram of 31 May 1865 in the Andrew Johnson Papers (Library of Congress).
   Blocker: the site asks for a check that a person has to pass.
 
-(26 Dec 2026: Roland, lamb, lady, white, reward and youth now have a clear text, and romance follows from reward; Opal followed on 27 Dec; Irving, Growl and Topple stay
+(26 Dec 2026: Roland, lamb, lady, white, reward and youth now have a clear text, and romance follows from reward; Opal followed on 27 Dec, and Sutton = front and Indus = Culpeper have a second telegram, of 13 Aug 1862; Irving, Growl and Topple stay
 open. See the section of 26 Dec below.)
 
 ## 26 Dec 2026: values of No. 10 from the War Department's drafts, and how Book No. 9 was corrected (Joshua Farrow, with Claude)

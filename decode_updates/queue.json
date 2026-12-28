@@ -4244,7 +4244,7 @@
     "R9633": {
      "decode_status": "Non-decrypted",
      "proposed": "Partially decrypted",
-     "note": "Alonso Sánchez to Charles V, Venice, 1522, ff. 4r-7v; clear postscripts 'somos a iiij del dicho y esta es treslado de otras embiadas por genova y por inglaterra' and 'Cerrada a v del dicho' (month not named; the content suggests early September 1522, not checked). Not in CSP Spain 2. Read in part with Tomokiyo's key (credit his key) and the sign table by form of 24 Dec 2026 (Brice Dudout, sign_table_forms.tsv): 1,559 of 1,734 (89.9%) cipher words sure. Signs copied from the images by AI agents, not checked by a person.",
+     "note": "Alonso Sánchez to Charles V, Venice, 1522, ff. 4r-7v; clear postscripts 'somos a iiij del dicho y esta es treslado de otras embiadas por genova y por inglaterra' and 'Cerrada a v del dicho' (month not named). The printed inventory of the Salazar y Castro collection, entry 3264, gives 5 September 1522, Venice. Not in CSP Spain 2. Read in part with Tomokiyo's key (credit his key) and the sign table by form of 24 Dec 2026 (Brice Dudout, sign_table_forms.tsv): 1,559 of 1,734 (89.9%) cipher words sure. Signs copied from the images by AI agents, not checked by a person.",
      "reading": [
       {
        "file": "targets/sanchez1522/dudout/R9633_forms_text_es.md"
@@ -4258,7 +4258,9 @@
      "fields": {
       "sender": "Alonso Sánchez",
       "recipient": "Charles V",
-      "start_year": 1522
+      "start_year": 1522,
+      "start_month": 9,
+      "start_day": 5
      }
     },
     "R9651": {
