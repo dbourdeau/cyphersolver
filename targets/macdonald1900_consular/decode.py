@@ -29,6 +29,10 @@ def load_tokens(path):
 def decode_tokens(tokens, key, slug=""):
     out = []
     for idx, tok in enumerate(tokens):
+        # In img259 (Telegram No. 109), the leading 4-digit token `1091` precedes the
+        # opening enciphered word (`8304` = "pressing" in Blue Book No. 116) and is the
+        # unenciphered telegram serial/header prefix (matching Lasry's segmentation), not
+        # a consular codebook entry. Setting it aside yields 57 body code units (vs. 58).
         if slug == "img259" and idx == 0 and tok == "1091":
             out.append((None, "HEADER_1091"))
             continue

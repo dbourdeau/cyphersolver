@@ -150,7 +150,7 @@
       "date": "2026-12-28",
       "verdict": "pass",
       "file": "control.txt",
-      "notes": "Fitted-table 5,000-permutation control (not a blind or held-out test); confirms exact mechanical replay (unmarked 0) and strong sequential alignment against Blue Book Nos. 112 and 116."
+      "notes": "Fitted-table 5,000-permutation control (not a blind or held-out test): LCS = 102, z = 32.47 (0/5000 exceedances). Because 84 of 94 entries occur once, this shows consistent alignment of a fitted table; the 8 codes shared across both telegrams provide the strongest cross-wire evidence."
     },
     "class": "read in part",
     "key": "partial",
@@ -164,7 +164,7 @@
     "fraction_read": 0.7586,
     "fraction_read_method": "measured",
     "fraction_read_unit": "tokens",
-    "fraction_read_source": "reading_*.md: 110 of 145 four-figure consular code units decoded directly by key.tsv; every unattested unit marked [...].",
+    "fraction_read_source": "reading_*.md: 110 of 145 four-figure consular code units decoded directly by key.tsv (71/88 in img255 and 39/57 in img259, excluding opening header 1091 in img259); every unattested unit marked [...].",
     "verification": [
       "matched control",
       "historical consistency"
@@ -198,7 +198,7 @@
     ],
     "gaps": [
       {
-        "item": "16 unattested four-figure units in img255 and 17 in img259 (including repeated structural/control units 1323, 7121, 8738, 5800, 0918, 1084, 1086)",
+        "item": "17 unattested four-figure units in img255 and 18 in img259 (including repeated structural/control units 1323, 7121, 8738, 5800, 0918, 1084, 1086)",
         "blocker": "open-codes",
         "detail": "Not uniquely determined without the original British 4-figure consular codebook; left bracketed as [...]."
       }
@@ -216,7 +216,7 @@
         "cipher_words": 88,
         "holes": 17,
         "summary": "Reports Admiral's party half-way from Tientsin, telegraph interruption, Boxer attack on student interpreters on 8 June, assault on Belgian Legation Secretary, destruction by fire of the summer Legation at the hills, sent via Kiachta.",
-        "note": "Strict count of four-figure consular code units; all unattested units remain [...]."
+        "note": "Strict count of 88 four-figure consular code units (71/88 decoded); all unattested units remain [...]."
       },
       {
         "doc": "img259",
@@ -230,7 +230,7 @@
         "cipher_words": 57,
         "holes": 18,
         "summary": "Pressing message warning that mutinous Kansu soldiers hold the Peking railway terminus and may resist the relief party; Chinese Government seems powerless; useless to wait for troops from Singapore; urges Admirals not to hesitate.",
-        "note": "Strict count of four-figure consular code units; all unattested units remain [...]."
+        "note": "Strict count of 57 body four-figure consular code units (39/57 decoded; opening telegram header 1091 excluded from denominator); all unattested units remain [...]."
       }
     ],
     "key_file": "key.tsv",
