@@ -1898,7 +1898,7 @@ Add a rule or an `OVERRIDE` entry in `_index.py` for these.
 | [`sweep_2026-12-27_bl_catalogue/`](sweep_2026-12-27_bl_catalogue/) | 9 | British Library catalogue sweep (27 Dec 2026) |
 | [`sweep_2026-12-27_bnf_greek_early/`](sweep_2026-12-27_bnf_greek_early/) | 1 | BnF Greek manuscripts, end leaves, oldest first (27 Dec 2026) |
 | [`sweep_2026-12-27_cologne_2/`](sweep_2026-12-27_cologne_2/) | 0 | Cologne cathedral library, second part: the computus Cod. 83-II and end leaves (27 Dec 2026) |
-| [`sweep_2026-12-27_coptic/`](sweep_2026-12-27_coptic/) | 4 | Coptic ciphertexts, search of 27 Dec 2026 |
+| [`sweep_2026-12-27_coptic/`](sweep_2026-12-27_coptic/) | 10 | Coptic ciphertexts, search of 27 Dec 2026 |
 | [`sweep_2026-12-27_ecodices/`](sweep_2026-12-27_ecodices/) | 0 | e-codices sweep (27 Dec 2026) |
 | [`sweep_2026-12-27_ethiopic_numerals/`](sweep_2026-12-27_ethiopic_numerals/) | 0 | Ethiopic manuscripts: names written in numerals sweep (27 Dec 2026) |
 | [`sweep_2026-12-27_french_towns/`](sweep_2026-12-27_french_towns/) | 0 | French town libraries (IRHT, ARCA) sweep (27 Dec 2026) |

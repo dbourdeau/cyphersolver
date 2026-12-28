@@ -132,6 +132,9 @@ M588 f. 31v (letters in pairs and in rows of about ten: a writing exercise, *ten
 
 ## Still open
 
+**Catalogue and leads (28 Dec 2026).** Vetted and in `catalogue.json`: Louvre N 2406 (12974) and Berlin oct. 228 (12978). In `research/leads.json`: TT 367 (12975), Louvre E 6550 (12976), Cairo Bible 174 (12977), Vienna HT 3 (12979), Cairo CG 8224/8252 (12980), SMC 2.9 (12981),
+Gotha A 47 (12982), Gotha A 1355 (12983); from other sweeps the Nubian numbers (12883) and BL Or. 4721 (19) (12888). Vienna HT 3 was not promoted: PGM II, T 1 is not opened and the text is probably not a cipher.
+
 - **TT 367 (Paser), graffito 8**: Fathy and Magdi, *Journal of Coptic Studies* 25 (2023) 153, fig. 8, printed ϥⲕⲩⲟⲣⲭ? "(cryptographic?)". The figure was seen on 27 Dec 2026 (the user cleared the robot check). It shows seven signs: ϥ, ⲕ, ⲩ,
   a C-shaped sign in a damaged patch, a sign like ⲩ or ⲕ, a three-stroke sign that the print leaves out, and a small raised cross. The usual key begins ⲓⲡⲭ, the shifted key ⲡⲓⲧⲣ if the fourth sign is ⲥ (Peter?), but neither goes on to the end. Unread; too short to prove a reading.
 - **Cairo CG 8224 and 8252** (Crum, *Coptic Monuments*, 1902, pp. 57, 62, [Internet Archive](https://archive.org/details/copticmonuments00crum_0)): ostraca with "cryptographic writing", no plate and no decipherment there. No later edition was searched for beyond Delattre 2023, which does not name them.
