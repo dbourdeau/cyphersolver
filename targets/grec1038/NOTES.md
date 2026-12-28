@@ -114,7 +114,7 @@ Not opened: the studies of the literary texts cited by Pinakes, and Delatte's *A
 - first sign (line 17, before -α) - read: ?; checked: image, decode; long stroke with a bar on top, the usual ν is forked.
 - two signs (line 17, after ας ένι) - read: ?; checked: image, decode; no other occurrence.
 - numbers (line 14, end) - read: ζʹ, ν ζʹ; checked: image, decode (plain numerals, not enciphered), transcription; first taken as 47, then as μ. ζʹ ("7 days"?). On 28 Dec 2026 the letter was read as ν: a straight stem and one cup, like the ν of ονοματυ in the last line and unlike its μ. The second overline covers ζ only.
-- κα ι κιν (line 11) - read: as given; checked: image; a wide gap and no point between κα and ι.
+- κα ι κιν (line 11) - read: as given; checked: image, decode (the ι sign, as in reading.txt); a wide gap and no point between κα and ι.
 - θ of καθένα (line 23) - read: θ; checked: image, decode, transcription; the blind reader saw a ring with a faint second ring and left it open; the word requires θ.
 - third group (line 1) - read: σιν; checked: image, decode; first typed σαν by mistake, corrected.
 

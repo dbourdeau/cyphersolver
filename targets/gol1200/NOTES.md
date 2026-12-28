@@ -15,7 +15,7 @@ The photographs and printed facsimile plates are linked (`frames.tsv`); republic
    - `M2` (`A.2 + A.3`, runes 8-22 + `+`): **Tuesday (`Feria III`) - *Canticum Ezechiae* (Isa 38:10-20)** (`14/15` exact; `r. 21` has a base-joining branch resembling an inverted `u`-rune matching *Uiuens*).
    - `M3` (`A.4 + A.5 + A.6`, runes 23-38 + `+`): **Wednesday (`Feria IV`) - *Canticum Annae* (1 Sam 2:1-10)** (`13/16` exact on Olsen, `14/16` on `LATTICE_61`; `A.5` `arddd` matches `5/5` *Arcus, Repleti, Donec, Dominus, Dominus*, confirming Arild Hauge's online `ardd` dropped the final `d`).
    - `M4` (`A.7`, runes 39-61 + `+`): **Thursday (`Feria V`) - *Canticum Moysi* (Exod 15:1-19)** (`20/23` exact on Olsen, `21/23` on `LATTICE_61`).
-   - **Line `B` (`t : o/a : t : a : s`, cut off by the 130 cm restoration timber):** Aligns `4/5` to **Friday (`Feria VI`) - *Canticum Habacuc* (Hab 3:2-5)** under the single-verse Hab 3:2 split (*Domine / [In medio] / Deus / Operuit / Splendor*).
+   - **Line `B` (`t : o/a : t : a : s`, cut off by the 130 cm restoration timber):** Aligns `4/5` to **Friday (`Feria VI`) - *Canticum Habacuc* (Hab 3:2-5)** under the single-verse Hab 3:2 split (*Domine / [In medio] / Deus / Operuit / Splendor*). This holds only if t may stand for d and a for o; as carved, only the s fits.
    - **Line `C` (`: ego : dini :`, upper annotation above runes 23-24):** Expanded by Magnus Olsen (*NIyR* V, 1960, p. 182) as *ego D(om)ini* ("I am the Lord's").
 
 2. **Statistical Proof & Negative Controls (`reproduce_controls.py`):**

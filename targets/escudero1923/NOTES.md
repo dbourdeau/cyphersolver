@@ -1,6 +1,6 @@
 # escudero1923: two letters signed Escudero to the circle of Félix Díaz, March and May 1923
 
-Status: **decoded, not read**. The key gives 194 of 215 cipher words letter for letter. Both letters were deciphered at the time, and the system was already known in this repository. No reader outside this work has graded the text.
+Status: **decoded, not read**. The key gives 194 of 215 cipher words letter for letter. Both letters were deciphered at the time, and the system was already known in this repository. An AI reviewer graded the texts at the merge, B and A (PR #4621); no person has checked them.
 
 CEHM-Carso, Mexico City, Fondo DCXXI (Archivo de Félix Díaz). Typed letters in clear; names and key words are in a letter cipher. Lead 12920. Years in square brackets are not on the letter.
 
@@ -78,7 +78,7 @@ This is what the letters say. We did not check any of it against other sources, 
 - *Carsnas* (791, p2.03) - blocker: no-key-material; perhaps *Cárdenas*, a railway division, which is our guess
 - *Perez* or *Hernández* (791, p2.13) - blocker: no-key-material; cipher and slip differ
 - the typist's slips, marked in the readings - blocker: no-key-material; both copies have the same letters
-- a reader's grade - blocker: workable; a person or another model that reads Spanish, with the images
+- no check by a person - blocker: workable; a person or another model that reads Spanish, with the images
 
 ## Escalation
 - [ ] siblings: the other letters in this alphabet, listed in `mexico5`, were not gone through here

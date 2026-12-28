@@ -77,7 +77,7 @@
   <dt>The cipher</dt><dd>Two figures for one letter, from a table with three rows.</dd>
   <dt>How it was deciphered</dt><dd>By a computer search for a table that gives Spanish. No clear copy or key sheet was found.</dd>
   <dt>What it says</dt><dd>If the detachment marches by night, the men may scatter. By day it cannot finish the stage.</dd>
-  <dt>How sure</dt><dd>The text is short: 92 numbers. It reads as Spanish and fits the clear words, but our statistical test is only partly in its favour. See <a href="#check">below</a>.</dd>
+  <dt>How sure</dt><dd>The text is short: 92 numbers. It reads as Spanish and fits the clear words, but our statistical test is only partly in its favour. A new run of the search found the same table. See <a href="#check">below</a>.</dd>
   <dt>Still open</dt><dd>Two words with one wrong letter each.</dd>
   <dt>Credit</dt><dd>tox5tox5, with Claude Opus 5.6: find, copy, key and Spanish reading (<a href="https://github.com/dbourdeau/cyphersolver/issues/4569" rel="noopener">#4569</a>, CC BY 4.0).</dd>
 </dl>
@@ -109,7 +109,7 @@
 <li><b>For it.</b> The 92 numbers are of 40 kinds, but they fall into only 18 cells of the table. 90 of the 92 agree with the text. All five passages are plain Spanish, and they join the clear words before and after them.</li>
 <li><b>The statistical test.</b> We asked whether a key fitted to the same numbers in a random order gives text that looks as Spanish as this one. If every number may have any letter, the result is weak: the reading is better (&minus;2.095 for each letter) than the best of six such keys (&minus;2.246), but not by much.</li>
 <li><b>The same test with the table.</b> If the numbers of one cell must have the same letter, the reading passes clearly (the best random result is &minus;3.267). This test takes the three groups of first figures as known.</li>
-<li><b>What was not published.</b> The search program is not in the contributor&rsquo;s post, so we could not run the search again. We ran the key over the numbers and got the same words.</li>
+<li><b>The search again.</b> On 28 December 2026 the contributor posted the program. An AI agent for this site ran it with 400,000 letters of Spanish books: 9 of 24 starts gave this text, except for 20 (<i>ch</i>) and 26 (<i>p</i>), which occur once each and rest on the sense. The next different text scored clearly lower (&minus;217.2 against &minus;195.5), and the same numbers in random order gave &minus;278.7 at best. In one of the contributor&rsquo;s own runs, with a smaller sample of Spanish, two other tables came close to the best score.</li>
 <li><b>The scans.</b> The contributor&rsquo;s AI model compared every number with the scan a second time. For this site nobody did: the archive&rsquo;s server refused our request. The reading was reviewed by an AI model. No person has checked the numbers or the text.</li>
 </ul>
 
@@ -164,7 +164,7 @@ because otherwise, if it makes the march by night, the darkness [,] harm [no lin
 <h2 id="sources"><span class="num">05</span> Sources</h2>
 <ul>
 <li>AHSEDENA, Operaciones Militares, XI/481.4/11796, on <a href="https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11796.pdf#page=23" rel="noopener">Mem&oacute;rica M&eacute;xico</a>. The scan is linked, not reproduced.</li>
-<li>tox5tox5, with Claude Opus 5.6, <a href="https://github.com/dbourdeau/cyphersolver/issues/4569" rel="noopener">#4569</a>, CC BY 4.0.</li>
+<li>tox5tox5, with Claude Opus 5.6, <a href="https://github.com/dbourdeau/cyphersolver/issues/4569" rel="noopener">#4569</a>, CC BY 4.0. The search program is <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/galvan1887/search.py">search.py</a>.</li>
 </ul>
 <p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/galvan1887">targets/galvan1887</a>.</p>
 <!-- cite:start -->

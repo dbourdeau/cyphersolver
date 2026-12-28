@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M 98 on two aircraft with German markings: a naval Enigma message, 23 March 1941</title>
+<meta name="description" content="An Enigma message of 23 March 1941 that the German station at Bergen could not decipher. The key was recovered from the ciphertext alone: 25 of 30 words. The sender was M 98.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">gdxw ciqp aphv sgam<br>KR KR VON VON MMM NEU(N)</div>
+  <p class="kicker">M 98 &rarr; western Norway &middot; naval Enigma &middot; 23 March 1941 &middot; key from the ciphertext alone, partial</p>
+  <h1>M 98 on two aircraft with German markings, 23 March 1941</h1>
+  <p class="sub">An urgent message that the German radio station at Bergen could not decipher, from a sender it could not name. The text gives the name.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext alone &middot; partial (25 of 30 words)</span></p>
+<dl>
+  <dt>The message</dt><dd>FT 1942/97, logged at Bergen at 20.24 on 23 March 1941, on the coastal short wave of western Norway. It was sent by M 98.</dd>
+  <dt>Where</dt><dd>US National Archives, RG 242, microfilm T1022, roll 2706, <a href="https://catalog.archives.gov/id/338404991?objectPage=617" rel="noopener">frame 617</a>. It was no. 12034 of our catalogue.</dd>
+  <dt>The cipher</dt><dd>The Enigma of the German navy (<i>Funkschl&uuml;ssel M</i>), with three wheels and ten plugs.</dd>
+  <dt>How it was deciphered</dt><dd>By a computer search on the 180 letters of the message.</dd>
+  <dt>What it says</dt><dd>Two unidentified aircraft with German markings circle over M 98 in spite of recognition signals and heavy anti-aircraft fire.</dd>
+  <dt>Still open</dt><dd>Four words with one letter that does not fit, the last three letters, and the left ring of the machine.</dd>
+  <dt>Credit</dt><dd>Bryce Adams, with Amp (Claude) and Antigravity (Gemini): key, transcription, reading and translation (<a href="https://github.com/dbourdeau/cyphersolver/issues/4641" rel="noopener">issue #4641</a>). The catalogue entry and a first transcription were made in this project.</dd>
+</dl>
+</div>
+
+<h2 id="says"><span class="num">01</span> What the message says</h2>
+<figure data-credit="US National Archives, RG 242, T1022, roll 2706, frame 617, via catalog.archives.gov (use unrestricted)"><img src="m98norwegen1941_log.jpg" alt="Typed page of a radio log with four-letter groups, beginning cmcv qypj qdxw ciqp" width="1100" height="1010" loading="lazy"><figcaption>FT 1942/97 in the extract from the radio log of Bergen. The groups <i>cmcv qypj</i> at the start and the end are the indicator; the message lies between them.</figcaption></figure>
+<blockquote><p>Urgent. From M 98. Two unidentified aircraft with German markings are circling over me in spite of repeated recognition signals and heavy anti-aircraft fire, with four approach runs at the escorted steamer. Position &ldquo;Hitter&ouml;y&rdquo;.</p></blockquote>
+<p>The German has odd spellings that are the sender&rsquo;s own, such as <i>Fleugzeuge</i> for <i>Flugzeuge</i> and <i>trtz</i> for <i>trotz</i>. Three points are interpretation:</p>
+<ul>
+<li><i>Hitteroy</i> is taken for the island of Hidra near Flekkefjord, once called Hitter&oslash;. Hitra, farther north, had a similar name.</li>
+<li><i>unb</i> is taken for <i>unbekannte</i>, unidentified.</li>
+<li>The words about the four approach runs stand loosely in the sentence.</li>
+</ul>
+
+<h2 id="bergen"><span class="num">02</span> A message nobody could place</h2>
+<p>The naval signals officer at Bergen later reported on the message (<a href="https://catalog.archives.gov/id/338404991?objectPage=616" rel="noopener">frame 616</a>). It could not be deciphered there &ldquo;in spite of the use of various procedures&rdquo;. Bergen supposed that it had been enciphered with a wrong message key. Kristiansand and Lister had asked for groups to be repeated, which Bergen took as a sign that it was unclear there too. At 21.06 the sender was asked to send it again in another form.</p>
+<p>The sender could not be identified. The report adds that an urgent message should have been marked &ldquo;Kr.&rdquo; after its time group, and this one was not. The text answers both points: it begins <i>KR KR</i>, the sign of an urgent message, and names M 98.</p>
+<p>Was the message key really wrong? We cannot tell. The indicator groups <i>cmcv qypj</i> lead to the start position through a secret table and a ground setting of the day, and we have neither.</p>
+
+<h2 id="machine"><span class="num">03</span> The machine and its key</h2>
+<table>
+<tr><th>Part</th><th>Setting</th></tr>
+<tr><td>Reflector</td><td>B</td></tr>
+<tr><td>Wheels, left to right</td><td>V, II, VI</td></tr>
+<tr><td>Rings</td><td>not known, G, Y</td></tr>
+<tr><td>Plugs</td><td>BM CJ DK EO GT HL IN PU QX RW</td></tr>
+<tr><td>Start</td><td>IYV, if the left ring is put at A</td></tr>
+</table>
+<p>One message cannot show the left ring. With the ring at B and the start at JYV the text is the same, and so on through the alphabet. The right ring could also be L, with the start IYI, because wheel VI has two notches 13 letters apart.</p>
+
+<h2 id="key"><span class="num">04</span> How the key was found</h2>
+<p>Bryce Adams ran a program over 276 orders of the wheels I to VIII, all those with at least one of the wheels VI to VIII, which only the navy had. It looked for the plugs step by step. A first pass assumed that the left wheel did not move during the message, and found nothing. A second pass allowed it one step and gave the key after 71 minutes. The left wheel does move, at letter 71. The program is not public.</p>
+<p>The key is not the one of <a href="ujaeger1941.html">U-J&auml;ger 171</a>, five weeks earlier on the same radio net. A third naval Enigma key found by the same contributor is on the page about <a href="u35baleares1938.html">U 35 and the <i>Baleares</i></a>.</p>
+
+<h2 id="check"><span class="num">05</span> How sure it is</h2>
+<ul>
+<li><b>The count.</b> 176 of the 180 letters come straight from the key, and 25 of 30 words (83.3%).</li>
+<li><b>The text itself.</b> There is no second message in this key to test it on. The evidence is that one setting gives consistent German through the whole message.</li>
+<li><b>A second machine.</b> We wrote our own small Enigma program. It gives the same text.</li>
+<li><b>All start positions.</b> With wheels, rings and plugs fixed, we ran all 17,576 and ranked them by how uneven the letter counts are (the index of coincidence). IYV comes first, with 0.0601 against 0.0471 for the next.</li>
+<li><b>The scans.</b> An AI model compared every group with the scan, at reduced size, and agrees with the transcription. The reading was reviewed by an AI model; no person has checked it.</li>
+</ul>
+<p>No published reading was found. British decrypts of the time were not searched.</p>
+
+<h2 id="open"><span class="num">06</span> What is still open</h2>
+<p>Four letters of the log do not fit the key. Each damages one word, which we count as not read:</p>
+<table>
+<tr><th>In the log</th><th>Would fit</th><th>The key gives</th><th>Word</th></tr>
+<tr><td>ku<b>a</b>i</td><td>ku<b>n</b>i</td><td>ASHT</td><td><i>acht</i></td></tr>
+<tr><td>ho<b>g</b>w</td><td>ho<b>z</b>w</td><td>FLEUGZBUGE</td><td><i>Fleugzeuge</i></td></tr>
+<tr><td><b>e</b>tmn</td><td><b>a</b>tmn</td><td>DEUTSCHAM</td><td><i>deutschem</i></td></tr>
+<tr><td>q<b>r</b>mw</td><td>q<b>e</b>mw</td><td>KEEISEN</td><td><i>kreisen</i></td></tr>
+</table>
+<p>The number of the ship, 98, rests on the first of these: <i>neun</i> is sure, <i>acht</i> has the wrong letter. In <i>hogw</i> the <i>g</i> is typed over another letter that looks like a <i>z</i>, the letter that would fit. The page does not show which one was meant, so we still count the word as not read.</p>
+<p>The last three letters, NSH, are not read. They may be a signature or only fill the last group.</p>
+<p>Two groups were first logged wrongly, and we use them as the stations repeated them: <i>gdxw</i> (first <i>qdxw</i>) and <i>kamr</i> (first <i>kamx</i>), on frame 617 and <a href="https://catalog.archives.gov/id/338404991?objectPage=618" rel="noopener">frame 618</a>.</p>
+
+<h2 id="sources"><span class="num">07</span> Sources</h2>
+<ul>
+<li>US National Archives, RG 242, microfilm T1022, roll 2706, <a href="https://catalog.archives.gov/id/338404991?objectPage=616" rel="noopener">frames 616&ndash;618</a> (NAID 338404991): report of the naval signals officer at Bergen, with the extract from the radio log.</li>
+<li>Bryce Adams, with Amp (Claude) and Antigravity (Gemini), <a href="https://github.com/dbourdeau/cyphersolver/issues/4641" rel="noopener">issue #4641</a>, 28 December 2026, CC BY 4.0.</li>
+</ul>
+<p class="muted">Transcription, key, reading and the Enigma program: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/m98norwegen1941">targets/m98norwegen1941</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

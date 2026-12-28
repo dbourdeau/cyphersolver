@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>U-J&auml;ger 171 reports an air attack: two naval Enigma messages, 16 February 1941</title>
+<meta name="description" content="Two Enigma messages from the German submarine chaser U-J&auml;ger 171 off western Norway, 16 February 1941. The key was recovered from the ciphertext alone: 32 of 35 words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">bazu obzj ljll ndfi<br>HEISEN SOFI JOD MAX</div>
+  <p class="kicker">U-J&auml;ger 171 &rarr; Bergen &middot; naval Enigma &middot; 16 February 1941 &middot; key from the ciphertext alone, partial</p>
+  <h1>U-J&auml;ger 171 reports an air attack, 16 February 1941</h1>
+  <p class="sub">A German submarine chaser is bombed off Norway and reports it with the wrong indicator groups. Its next message gives away the key of the first.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext alone &middot; partial (32 of 35 words)</span></p>
+<dl>
+  <dt>The messages</dt><dd>FT 1328 and FT 1340, sent by U-J&auml;ger 171, a submarine chaser of the 17th flotilla (<i>17. U-Jagdflottille</i>), on 16 February 1941 and logged at Bergen.</dd>
+  <dt>Where</dt><dd>US National Archives, RG 242, microfilm T1022, roll 2706, frames <a href="https://catalog.archives.gov/id/338404991?objectPage=667" rel="noopener">667</a> and <a href="https://catalog.archives.gov/id/338404991?objectPage=668" rel="noopener">668</a>. It was no. 12035 of our catalogue.</dd>
+  <dt>The cipher</dt><dd>The Enigma of the German navy (<i>Funkschl&uuml;ssel M</i>), with three wheels and ten plugs.</dd>
+  <dt>How it was deciphered</dt><dd>By a computer search on the letters of the two messages.</dd>
+  <dt>What it says</dt><dd>An aircraft has dropped five bombs without effect. The second message says which message key belongs to the first.</dd>
+  <dt>Still open</dt><dd>Three words of FT 1328 have one letter that does not fit. Their sense is clear.</dd>
+  <dt>Credit</dt><dd>Bryce Adams, with Amp (Claude) and Antigravity (Gemini): key, transcription, reading and translation (<a href="https://github.com/dbourdeau/cyphersolver/issues/4632" rel="noopener">issue #4632</a>). The catalogue entry and a first transcription were made in this project.</dd>
+</dl>
+</div>
+
+<h2 id="says"><span class="num">01</span> What the messages say</h2>
+<figure data-credit="US National Archives, RG 242, T1022, roll 2706, frame 667, via catalog.archives.gov (use unrestricted)"><img src="ujaeger1941_log.jpg" alt="Typed page of a radio log with four-letter groups, beginning agwz fmpz htze" width="1100" height="778" loading="lazy"><figcaption>FT 1328 in the radio log of Bergen. The groups <i>agwz fmpz</i> at the start and the end are the indicator; the message lies between them. The heading has 16.11. for 16 February (16.II.).</figcaption></figure>
+<p>FT 1328 was logged at 13.45:</p>
+<blockquote><p>Urgent. From U-J&auml;ger 171. Square 3165: bombing attack by a &ldquo;Looked&rdquo;. Five bombs dropped without effect.</p></blockquote>
+<p>&ldquo;Looked&rdquo; is probably how the crew wrote Lockheed. That would fit a Lockheed Hudson of the RAF, but it is an inference. The last figure of the square, five, could also belong to the next phrase.</p>
+<p>FT 1340 was logged at 14.25:</p>
+<blockquote><p>In serial number 51 the message key must read S J M. U-J&auml;ger 171.</p></blockquote>
+<p>Number 51 was FT 1328. The letters are spelled with names, <i>Sofi Jod Max</i>.</p>
+
+<h2 id="bergen"><span class="num">02</span> Why Bergen was stuck</h2>
+<p>The next day the naval signals officer at Bergen reported a breach of radio rules (<a href="https://catalog.archives.gov/id/338404991?objectPage=666" rel="noopener">frame 666</a>). FT 1328 &ldquo;could not be solved&rdquo; (&ldquo;war nicht zu l&ouml;sen&rdquo;).</p>
+<p>A navy message carried two indicator groups that told the receiver how to find the message key. They were taken from a book and then had to be enciphered with a secret table. U-J&auml;ger 171 had sent the groups of the book, <i>agwz fmpz</i>. When Bergen asked, the boat began to repeat them, signalled an error, and gave the right ones: <i>zchl</i> and <i>tolt</i>.</p>
+<p>On 3 March the flotilla explained the mistake (<a href="https://catalog.archives.gov/id/338404991?objectPage=672" rel="noopener">frame 672</a>). The leader of the watch had prepared the message on a slate instead of the proper form, and the two kinds of groups were mixed up when it was dictated. The enciphered text itself had been dictated correctly.</p>
+<p>Bergen may have read FT 1328 once it had FT 1340 or the right groups. The file does not say so, and it holds no clear text: the key slips were enclosed with the report but are not on the film.</p>
+
+<h2 id="machine"><span class="num">03</span> The machine and its key</h2>
+<table>
+<tr><th>Part</th><th>Setting</th></tr>
+<tr><td>Reflector</td><td>B</td></tr>
+<tr><td>Wheels, left to right</td><td>II, IV, VII</td></tr>
+<tr><td>Rings</td><td>J E Q</td></tr>
+<tr><td>Plugs</td><td>AW BQ CT DK EY FI HV LO MR PZ</td></tr>
+<tr><td>Start, FT 1328</td><td>SJM</td></tr>
+<tr><td>Start, FT 1340</td><td>AEZ</td></tr>
+</table>
+<p>The letters fix the wheels, the plugs and the middle ring. They cannot fix the left ring, because another ring with another first start letter gives the same text. They also leave two choices for the right ring, Q or D. The sentence in FT 1340 settles both: only with the rings J and Q does FT 1328 start at S J M.</p>
+<p>The wrong and the right indicator groups together give four entries of the secret table of that day: AF = ZC, GM = HL, WP = TO, ZZ = LT.</p>
+
+<h2 id="key"><span class="num">04</span> How the key was found</h2>
+<p>Bryce Adams ran a program that tried 276 orders of the wheels I to VIII, all those with at least one of the wheels VI to VIII, which only the navy had. For each it looked for the plugs step by step, keeping those that made the output look more like German. FT 1340 was searched first, and FT 1328 served as the test. The key came within the first hour, on one of four machines. The program is not public.</p>
+<p>Two other naval Enigma keys on this site were found by the same contributor in a similar way: <a href="u35baleares1938.html">U 35 on the loss of the <i>Baleares</i></a>, 1938, and <a href="m98norwegen1941.html">M 98 on two aircraft</a>, five weeks after this one.</p>
+
+<h2 id="check"><span class="num">05</span> How sure it is</h2>
+<table>
+<tr><th>Message</th><th>Letters straight from the key</th><th>Words straight from the key</th></tr>
+<tr><td>FT 1328</td><td>105 of 108</td><td>17 of 20 (85.0%)</td></tr>
+<tr><td>FT 1340</td><td>80 of 80</td><td>15 of 15 (100%)</td></tr>
+<tr><td>Together</td><td>185 of 188</td><td>32 of 35 (91.4%)</td></tr>
+</table>
+<ul>
+<li><b>The text confirms the key.</b> With the right ring at Q, the search had already given J and M as the last two start letters of FT 1328. FT 1340 then names S J M.</li>
+<li><b>A second machine.</b> We wrote our own small Enigma program. It gives the same text for both messages. Brice Dudout did the same check with another program.</li>
+<li><b>All start positions.</b> With wheels, rings and plugs fixed, we ran all 17,576 and ranked them by how uneven the letter counts are (the index of coincidence). SJM comes first for FT 1328, with 0.0623. SIM, one step away, has 0.0621, and the next 0.0537. AEZ comes first for FT 1340, with 0.0791 against 0.0566.</li>
+<li><b>The scans.</b> An AI model compared every group of both messages with the scans, at reduced size, and found no difference. The reading was reviewed by an AI model; no person has checked it.</li>
+</ul>
+<p>No published reading was found. British decrypts of the time were not searched.</p>
+
+<h2 id="open"><span class="num">06</span> What is still open</h2>
+<p>Three letters of FT 1328 do not fit the key. Each damages one word, which we count as not read:</p>
+<table>
+<tr><th>In the log</th><th>Would fit</th><th>The key gives</th><th>Word</th></tr>
+<tr><td>htz<b>e</b></td><td>htz<b>o</b></td><td>KT</td><td>the second <i>KR</i> (urgent)</td></tr>
+<tr><td>j<b>r</b>ge</td><td>j<b>v</b>ge</td><td>SAEBEN</td><td><i>sieben</i></td></tr>
+<tr><td>jxc<b>v</b></td><td>jxc<b>w</b></td><td>ABGEWERFEN</td><td><i>abgeworfen</i></td></tr>
+</table>
+<p>The <i>r</i> of <i>jrge</i> is typed over another letter and is hard to make out. The <i>e</i> of <i>htze</i> is heavily inked: Bryce Adams sees an <i>e</i> and an <i>o</i> typed over each other, and we read <i>e</i>. The <i>v</i> of <i>jxcv</i> is clear. The clear text could settle them, but it is not on the film.</p>
+<p>In FT 1340 two groups were first logged wrongly, and we use them as the station repeated them: <i>ljll</i> (first <i>ljlr</i>) and <i>cdbz</i> (first <i>trdpz</i>).</p>
+
+<h2 id="sources"><span class="num">07</span> Sources</h2>
+<ul>
+<li>US National Archives, RG 242, microfilm T1022, roll 2706, <a href="https://catalog.archives.gov/id/338404991?objectPage=666" rel="noopener">frames 666&ndash;669 and 672</a> (NAID 338404991): report of the naval signals officer at Bergen, 17 February 1941, with the extract from the radio log, and answer of the flotilla, 3 March 1941.</li>
+<li>Bryce Adams, with Amp (Claude) and Antigravity (Gemini), <a href="https://github.com/dbourdeau/cyphersolver/issues/4632" rel="noopener">issue #4632</a>, 28 December 2026, CC BY 4.0.</li>
+</ul>
+<p class="muted">Transcription, key, reading and the Enigma program: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/ujaeger1941">targets/ujaeger1941</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

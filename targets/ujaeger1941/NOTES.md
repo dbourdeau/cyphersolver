@@ -27,7 +27,7 @@ Enigma with three wheels, reflector B, wheels II, IV, VII from left to right, ri
 
 ## Why Bergen could not read FT 1328
 
-The boat sent the indicator groups of the book, *agwz fmpz*, and not the enciphered ones. On request it gave *zchl* and *tolt* (frame 668). By the finder's report the file says "Der F.T. war nicht zu lösen" (frame 666), and the flotilla explained on 3 March 1941 that the groups had been confused when they were dictated from a slate (frame 672).
+The boat sent the indicator groups of the book, *agwz fmpz*, and not the enciphered ones. On request it gave *zchl* and *tolt* (frame 668). The report of 17 February says "Der F.T. war nicht zu lösen" (frame 666), and the flotilla explained on 3 March 1941 that the groups had been confused when they were dictated from a slate (frame 672).
 
 The two pairs together give four entries of the bigram table of that day: AF = ZC, GM = HL, WP = TO, ZZ = LT. With this key FMP becomes SJM at two of the 17,576 positions, ENU and WRA; one of them should be the ground setting of the day.
 
@@ -39,12 +39,12 @@ The two pairs together give four entries of the bigram table of that day: AF = Z
 
 ## Transcription doubts
 
-- last letter of FT 1328 body group 1 (e or o, typed over) - read: e (*htze*); checked: decode, transcription; *htzo* gives the expected second KR. Counted as a hole.
-- second letter of FT 1328 body group 6 (typed over) - read: r (*jrge*); checked: decode, transcription; *jvge* gives *sieben*. Counted as a hole.
-- FT 1340 body group 13 - read: *ljll*; checked: decode, transcription; first typed *ljlr*, given twice as *ljll* (frame 669, 14:36 and 14:40), and as *lwll* at 14:50.
-- FT 1340 body group 16 - read: *cdbz*; checked: decode, transcription; first typed *trdp(z)*, repeated on request as *cdbz* (frame 668).
+- last letter of FT 1328 body group 1 (e or o) - read: e (*htze*); checked: image, decode, transcription; on frame 667 enlarged it has the filled upper loop and the bar of the e in *jrge*; *htzo* gives the expected second KR. Counted as a hole.
+- second letter of FT 1328 body group 6 (typed over) - read: r (*jrge*); checked: image, decode, transcription; a blot of two letters on frame 667, the feet of an r can be seen; *jvge* gives *sieben*. Counted as a hole.
+- FT 1340 body group 13 - read: *ljll*; checked: image, decode, transcription; first typed *ljlr*, given twice as *ljll* (frame 669, 14:36 and 14:40), and as *lwll* at 14:50.
+- FT 1340 body group 16 - read: *cdbz*; checked: image, decode, transcription; first typed *trdp(z)*, repeated on request as *cdbz* (frame 668).
 
-The finder compared the groups with the master scans. The frames were not opened in the review of the issue. No person outside the finder's work has checked the reading.
+The finder compared the groups with the master scans. The frames were not opened in the review of the issue. For the write-up, on 28 December 2026, an AI model compared every body group with frames 667 to 669 (whole pages at reduced size, *htze* and *jrge* enlarged) and found no difference; it also read the letters on frames 666 and 672. No person outside the finder's work has checked the reading.
 
 ## Doubts in the reading
 

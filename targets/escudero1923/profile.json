@@ -167,7 +167,7 @@
   "class": "not read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Found by eye on one letter, tested frozen on the other; the same alphabet was already in research/hunt_2026-12-23/mexico5. Not counted as read: no reader has graded the text.",
+  "method_basis": "Found by eye on one letter, tested frozen on the other; the same alphabet was already in research/hunt_2026-12-23/mexico5. Not counted as read: 194 of 215 words are clean, under the bar of 95%.",
   "key_evidence": "Held-out pages of DCXXI.9.858.1; the period slips.",
   "first_break": false,
   "contribution": [
@@ -227,9 +227,9 @@
     "detail": "Cipher and slip differ."
    },
    {
-    "item": "a reader's grade",
+    "item": "no check by a person",
     "blocker": "workable",
-    "detail": "No reader outside this work has seen the text."
+    "detail": "An AI reviewer graded the texts B and A (PR #4621); no person has checked them."
    }
   ],
   "texts": [
@@ -268,6 +268,6 @@
     "note": "Deciphered at the time (period_slips.tsv)."
    }
   ],
-  "notes": "No image in the repository; the scans are linked. No reading_review: it is for the reviewer."
+  "notes": "No image in the repository; the scans are linked. The reading reviews are by the review of PR #4621."
  }
 }

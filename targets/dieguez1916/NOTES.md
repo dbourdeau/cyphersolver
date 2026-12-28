@@ -44,7 +44,7 @@ Bernardo Montalvo searched for the starting letters of the four rows on each tel
 - t1: 54 (second run, group 19) - read: 54, clear on the sheet; checked: image, blind second reading, decode; it gives f where *de* wants e (53); the word is counted as restored
 - t1: 91 (second run, group 29) - read: 91, the first figure written over another, could be 41; checked: image, blind second reading, decode; it gives the e of *venga*
 - t1: 26 62 32 43 68 (second run, groups 23 to 27) - read: as given, clear on the sheet; checked: image, blind second reading, decode; they give *untet*. **Taken as *usted*, with two wrong figures:** 62 for 67 (s) and 68 for 78 (d), one figure in each number. *Intervenga* for *untetvenga* also needs two wrong letters (i for u, r for t), but no number for i shares a figure in its place with 26. *Usted venga* also fits t2. The Zenodo record gives the letters without a choice. The word is counted as restored
-- t1: *acabaran salir* and *movilizacion nuestra continuacion* (clear text) - read: as on the sheet; checked: image; *de* is missing in the first, and the second seems to stand for *continúa*
+- t1: *acabaran salir* and *movilizacion nuestra continuacion* (clear text) - read: as on the sheet; checked: image, decode (clear words, so the key does not bear on them); *de* is missing in the first, and the second seems to stand for *continúa*
 - t2: 91 (fifth line, the group before 00 10) - read: 91, the first figure badly printed, could be 21 or 81; checked: image, second reading, decode; it gives the e of *en* (the earlier note said *ese*)
 - t2: 00 (third line) - read: 00, clear, with a pencil stroke beside it; checked: image, second reading, decode; it gives the n of *mando*
 

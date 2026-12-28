@@ -28,14 +28,15 @@ Enigma with three wheels, reflector B, wheels V, II, VI from left to right, ring
 
 ## The four slips
 
-Letters 19 (*kuai*, a for n), 35 (*hogw*, g for z), 49 (*etmn*, e for a) and 66 (*qrmw*, r for e) do not fit (`slips.tsv`). The finder reports that all four are clearly typed on frame 617. The words *acht*, *Fleugzeuge*, *deutschem* and *kreisen* count as holes.
+Letters 19 (*kuai*, a for n), 35 (*hogw*, g for z), 49 (*etmn*, e for a) and 66 (*qrmw*, r for e) do not fit (`slips.tsv`). The finder reports that all four are clearly typed on frame 617. Seen enlarged for the write-up, three are clear, but the g of *hogw* is typed over another letter that looks like a z, the letter the key needs. Which of the two was meant cannot be told from the page, so the word stays a hole. The words *acht*, *Fleugzeuge*, *deutschem* and *kreisen* count as holes.
 
 ## Transcription doubts
 
-- body group 1 - read: *gdxw*; checked: decode, transcription; first typed *qdxw*, repeated as *gdxw* at 2028 (frame 617) and 2041 (frame 618)
-- body group 44 - read: *kamr*; checked: decode, transcription; first typed *kamx*, repeated as *kamr* at 2050 (frame 618)
+- body group 1 - read: *gdxw*; checked: image, decode, transcription; first typed *qdxw*, repeated as *gdxw* at 2028 (frame 617) and 2041 (frame 618)
+- body group 44 - read: *kamr*; checked: image, decode, transcription; first typed *kamx*, repeated as *kamr* at 2050 (frame 618)
+- body group 9 - read: *hogw*; checked: image, decode, transcription; the g is typed over what looks like a z (frame 617, enlarged); *hozw* gives *Fleugzeuge*. Counted as a hole.
 
-The finder compared the groups with the master scans. The frames were not opened in the review of the issue. No person outside the finder's work has checked the reading.
+The finder compared the groups with the master scans. The frames were not opened in the review of the issue. For the write-up, on 28 December 2026, an AI model compared every body group with frames 617 and 618 (whole pages at reduced size, the four slips enlarged) and found no difference but the overtyped g; it also read the report on frame 616. No person outside the finder's work has checked the reading.
 
 ## Doubts in the reading
 

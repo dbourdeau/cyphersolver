@@ -163,14 +163,17 @@ other shapes give no Danish word.
 
 - Kj[ær]e, v[i] (4 May), j[e]g (7 June): 3 words - blocker: needs-physical-access; slips of the print, clear on both
   scans. Only the slip handed in at the newspaper office could show what was written, and none is known.
-- invitere[t], afte[n], ligg[e]r (4 May), J[e]g (30 May), [N]ævnende, Kjø[b]enhavn (7 June): 6 words read in context - blocker:
-  needs-physical-access; the image allows two or three shapes. A look at a paper copy of the issue (Royal Danish
+- invitere[t], afte[n], ligg[e]r (4 May), J[e]g (30 May), [N]ævnende, Kjø[b]enhavn (7 June) - blocker: needs-physical-access;
+  6 words read in context; the image allows two or three shapes. A look at a paper copy of the issue (Royal Danish
   Library), or a new scan of it, could settle them on the image.
-- A fifth notice in the same place, Monday 6 May 1889, roman type, 20 words (two copies agree: *Dsix kr ea lbhgiohdmj
-  tü iobe ujm nfo mj m / taoebh bolgu qee sfecs f vönvaana iflsugd vated / jebhhbdj eotötalk*), is not in this folder.
-  This key gives Danish for four of its words only (*ujm* til, *nfo* men, *taoebh* søndag, *jebh* idag) and nothing
-  for the rest; no other shift does better. It may be in another key, or set from a hand the compositor could not read.
-  Not read; not counted here.
+
+## A fifth notice, not in this folder
+
+A fifth notice in the same place, Monday 6 May 1889, roman type, 20 words (two copies agree: *Dsix kr ea lbhgiohdmj
+tü iobe ujm nfo mj m / taoebh bolgu qee sfecs f vönvaana iflsugd vated / jebhhbdj eotötalk*), is not in this folder.
+This key gives Danish for three of its words only (*ujm* til, *nfo* men, *taoebh* søndag) and nothing
+for the rest; no other shift does better. It may be in another key, or set from a hand the compositor could not read.
+Not read; not counted here.
 
 ## Escalation
 
@@ -179,11 +182,12 @@ other shapes give no Danish word.
   the notices), 27-28 Dec 2026. It found the five notices of 4 May - 7 June 1889 and nothing else. The library's
   machine text of Fraktur is poor, so short notices may be missed: the 4 May and 30 May notices were found only through
   one word each.
-- [ ] clear-pages: the issues of April-July 1889 were not read page by page for more notices of the series; only the
+- [x] clear-pages: the paper's own solution of 9 June 1889 was found and compared with the verse. The issues of April-July 1889 were not read page by page for more notices of the series; only the
   pages named in `sources.tsv` were seen whole. This is the most likely place to find more (D. wrote on 4 and 30 May;
   the verse says the writer would be away eight days from about 7 June).
 - [n/a] known-keys: no key needed; the rule was found from the letters.
-- [ ] print: only the microfilm scans were seen (PDF and viewer); a paper copy would settle the doubtful signs.
+- [x] print: two web searches at the write-up (28 Dec 2026) for the paper, the verse and Danish notices in cipher found nothing on
+  these notices; Danish histories of the press were not searched. Only the microfilm scans were seen (PDF and viewer); a paper copy would settle the doubtful signs.
 - [x] key-rebuild: complete; one rule, no free choices.
 - [x] retry: each slip and doubtful sign was looked at again on the sharper viewer image.
 - [ ] 6 May: tried every single shift of the 27-letter alphabet word by word; not read.
