@@ -22,6 +22,18 @@ Those who do not comply [...] I shall hold responsible. [No.?] 69. Radio [...], 
 
 "Radio [...], 12th[?] Army. [Report?] whether [...] have left [...]. Head of radio, 616."
 
+**6975** (8 UQ to 7 OV, 16 July 1920, 18:55; 93% of 27 groups)
+
+> Начальнику радиостанции. [117] комиссар с ме с ь ю [вы?]ехал вчера через Коростень. Начрадио, комиссар.
+
+"To the head of the radio station. [...] commissar [...] left yesterday by way of Korosten. Head of radio, commissar."
+
+**6989** (8 UQ to 7 OV, no. 7, 16 July 1920; 70% of 30 groups): fragments.
+
+> [992]. Срочно [282]те от се[104] радиотелеграммы[?] 2, [...], 4, 5, 8 и [211] [...]. Исполн[?] недоста[...] рад. Начрадио [981]
+
+**6990** (8 UQ, no. 6, 16 July 1920; 62% of 13 groups): only "Начальнику радиостанции и ... пере... чин... начрадио" is read.
+
 **6992** (Kowel relay 481, no. 94, 10 July 1920; 61% of 38 groups): fragments only.
 
 > [...] прин[?] прибыла конной [...] а [...] о пере[...]ра[...] к [...] т[...]. с о [...]аб рата ть [...] о [...] инсп. рад. [...] ц

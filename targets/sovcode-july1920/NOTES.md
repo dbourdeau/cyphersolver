@@ -1,9 +1,9 @@
-# Soviet four-figure code messages of July 1920 (catalogue 6983, 6987, 6988, 6992)
+# Soviet four-figure code messages of July 1920 (catalogue 6975, 6983, 6987, 6988, 6989, 6990, 6992)
 
-Status: **partial**. 6987 is nearly complete (93% of 71 groups against the bar of 95%); 6988 reads to 83% and 85% in its two copies; 6983 to 65%; 6992 to
-61%, in fragments only.
+Status: **partial**. Share of groups read, repairs included: 6987 94% of 71 (the bar is 95%); 6975 93% of 27; 6988 83% and 85% in its two copies;
+6989 70% of 30; 6983 65% of 20; 6990 62% of 13; 6992 61% of 38, in fragments only.
 
-- Documents: CAW-WBH I.301.8.671, part 1 PDF pp. 7, 13-14, 130; part 2 PDF pp. 9, 72-73.
+- Documents: CAW-WBH I.301.8.671, part 1 PDF pp. 7, 13-14, 130; part 2 PDF pp. 9, 19, 20, 72-73. 6975: I.301.8.670, part 2, PDF p. 48.
 - Images: https://web.archive.org/web/2020id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_671_1.pdf and `..._671_2.pdf`. Not committed.
 
 ## System and key
@@ -16,6 +16,11 @@ These messages did supply some book entries, marked "from running text" in `book
 644 полн, 734 свое, 773 сп, 781 сто, 901 щ, 948 ющ, 996 end sign. Each fits its place in the alphabet. They count as read in the shares above;
 without them 6987 stands at 80% (57 of 71).
 
+6975 and 6989 added 428 кор, 587 ос, 851 ха, 37 ар, 737 се. 428 and 587 rest on one place name, кор-ос-те-н-ь (Korosten), and on the signature
+...ос-ов in catalogue 6997.
+
+One-digit repairs are listed in `repairs.tsv`.
+
 ## Doubts
 
 - 1326 (index 248, between даю and де) follows "арм" three times. "12-й" (двенадцатой) is a guess from the 12th Army context, not a proof.
@@ -25,6 +30,8 @@ without them 6987 stands at 80% (57 of 71).
 
 ## Remaining gaps
 
+- 6975: entry 117 (between временно and ваше), and "с ме с ь ю", which reads clearly but is not understood; 8572 is damaged.
+- 6989: entries 104, 211, 282, 688, 981, 992. 6990: entries 298 and 686, three damaged groups.
 - 6992: "прин- прибыла конной ... пере- ... ра- ... о- инсп. рад ...". No connected sense; nine groups are damaged.
 - Entries 324, 414, 501, 639, 979 and the damaged groups listed in `decryption.txt`.
 
