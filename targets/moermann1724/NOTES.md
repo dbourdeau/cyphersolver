@@ -118,6 +118,8 @@ The two blind copies agree on all 148 numbers. Of the 29 places settled on the i
 
 The 407 numbers of `moermann1726e` (PR #4033), unchanged, and two new ones, both from the context and grade D: 551 *freund* and 782 *meinung*. The last column but one counts the places in the four drafts and the rescript, which hold 161 different numbers; 607 and 728 are not in the key. `verification/key-frozen.tsv` is the copy that was hashed.
 
+**Values carried over on 28 December 2026.** 72 is *ss*, grade A (`moermann1725b`, PR #4510); 386 *Buol*, grade B (the same); 558 *frau*, grade A (`moermann1726d`, PR #4433). None of them stands in these drafts, so no count changes.
+
 ## Prior work
 
 - In this repository: `mirandola1723` (key, PR #3366) and the folders of the same code from 1719 to 1726. A search of files, issues and pull requests found nothing on Wien 147.

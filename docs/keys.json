@@ -35,6 +35,7 @@
   {"id": "k-schlesien1530", "label": "Reciprocal letter key of the report to Duke Ulrich, HStAM 3 Nr. 3054 ff. 45r-46r (key.tsv)", "kind": "rebuilt here", "by": "Claude (AI model) for Daniel Bourdeau", "year": 1530, "note": "22 letters, reciprocal pairs a/g, b/f, c/e, h/o, i/n, k/m, r/t; q=u/v, x=p, 7=s, 8=l, 9=d; ten person signs without value. targets/schlesien1530/key.tsv."},
   {"id": "k-hacienda1928", "label": "Treasury five-alphabet cipher, Mexico City and New York, 1928-1930: indicator E + five alphabet letters", "kind": "rebuilt here", "by": "cyphersolver (Claude Opus 5.5 agents)", "year": 1928, "note": "Nine mixed alphabets (C, O, P, I, R, S, H, A and an unnamed X), 189 cells; C, O, P, I, R from the clear copy of 18534, X and A from the clear text 8841, S and H from 8912 alone. targets/hacienda1928/key.tsv."},
   {"id": "k-mendez1926", "label": "Justo Méndez's letter pairs, El Paso, 1926", "kind": "rebuilt here", "by": "cyphersolver (Claude Opus 5.5 agents)", "year": 1926, "note": "Seven pairs exchanged both ways: A-M, E-R, I-L, O-N, D-K, S-U, T-X; the other letters stand for themselves. An eighth pair, B-W, is proposed from later letters. targets/mendez1926/key.tsv."},
+  {"id": "k-u35baleares1938", "label": "Naval Enigma settings of U 35, 6 March 1938", "kind": "rebuilt here", "by": "Bryce Adams (with Antigravity, Gemini)", "year": 1938, "note": "Reflector B, wheels III II I, rings A A Y, plugs BP CV EY KU NR QS. The settings U 35 used; they may not be those laid down for the day, because the naval command wrote that the plug connections were wrong. Only the right ring (Y) is fixed by the messages; the two A are a convention. targets/u35baleares1938/key.tsv."},
   {"id": "k-uriburu1925", "label": "J. G. Uriburu's letter pairs, Los Angeles, 1925", "kind": "rebuilt here", "by": "cyphersolver (Claude Opus 5.5 agents)", "year": 1925, "note": "Eight pairs exchanged both ways: A-L, E-M, I-C, O-S, U-B, N-W, D-X, G-Z; the other letters stand for themselves. targets/uriburu1925/key.tsv."},
   {"id": "k-ubermann1558", "label": "Barber surgeons’ sign alphabet, Heidelberg Cod. Pal. germ. 541, 556, 755", "kind": "rebuilt here", "by": "Tarruck Wheeler (with Claude Opus 5.6)", "year": 1558, "note": "23 signs, one for each letter, and a second alphabet from a 3 by 3 grid with dots. targets/ubermann1558/key.tsv."},
   {"id": "k-shiba1900", "label": "Kana table of the Japanese military attaché at Peking, 1900: the iroha in columns of ten", "kind": "rebuilt here", "by": "Andrew Sabo (with Claude)", "year": 1900, "note": "Two figures for one kana, 69 signs from 02 to 88, 60 ends the message; 48 signs occur, 21 come from the rule only. targets/shiba1900/key.tsv."},
@@ -79,6 +80,8 @@
   {"id": "k-kassel1548", "label": "Kassel 4° Ms. chem. 30, f. 63r: key of the hidden writing", "kind": "contemporary key", "by": "The key page of the volume", "year": 1548, "note": "In a copy of the early 17th century of a text dated 1548. One sign for one letter, 22 in use; headed “Der Schlussell und Alphabett der verborgenen schrifft”. targets/kassel1548/key.tsv."},
   {"id": "k-nieuws1896", "label": "Het Nieuws van den Dag, 1896: each letter three steps on", "kind": "rebuilt here", "by": "Luca Di Santo (with Claude)", "year": 1896, "note": "To read, go three letters back: d = a. targets/nieuws1896/key.tsv."},
   {"id": "k-nieuws1880", "label": "Het Nieuws van den Dag, 1880: alphabet reversed", "kind": "rebuilt here", "by": "Luca Di Santo (with Claude)", "year": 1880, "note": "z = a, y = b, and so on. targets/nieuws1880/key.tsv."},
+  {"id": "k-karlshamn1881", "label": "Karlshamn, 1881 and 1882: each letter one step on, Swedish alphabet with w", "kind": "rebuilt here", "by": "Andrew Beling (with AI agents)", "year": 1881, "note": "To read, take the letter before in a–z, å, ä, ö; a printed ö is ä or ö. targets/karlshamn1881/key.tsv."},
+  {"id": "k-phill1577b", "label": "Berlin, Phill. 1577, f. 137v: five signs for the vowels", "kind": "rebuilt here", "by": "Brice Dudout (with Claude agents)", "year": null, "note": "Consonants are plain; η is α, θι is ι, ου with a tall stroke is ο, plain ου is ου, a sign like ζ with a foot is ε. targets/phill1577b/key.tsv."},
   {"id": "k-aftonbladet1873", "label": "Aftonbladet, 1873: each letter one step on, Swedish alphabet", "kind": "rebuilt here", "by": "Luca Di Santo (with Claude)", "year": 1873, "note": "To read, take the letter before in a–v, x, y, z, å, ä, ö; a is ö. targets/aftonbladet1873/key.tsv."},
   {"id": "k-wolhouden1879", "label": "WOLHOUDEN notices, Rotterdam, 1879–1880: shift of 13", "kind": "rebuilt here", "by": "Luca Di Santo (with Claude)", "year": 1879, "note": "d and k are not moved; the printed ij is one letter and stands for l. targets/wolhouden1879/key.tsv."},
   {"id": "k-linz1877", "label": "Tages-Post, Linz, 1877: each letter one step back", "kind": "rebuilt here", "by": "Luca Di Santo (with Claude)", "year": 1877, "note": "To read, take the next letter; z is a. ü is written ui. targets/linz1877/key.tsv."},
@@ -1986,7 +1989,7 @@
   },
   {"id": "k-abscourse1951", "label": "Czechoslovak course, about 1951: four Vigenere keys of 13 letters in steps of two", "kind": "rebuilt here", "by": "Gustav Fagerlind with Claude", "year": 1951, "note": "NLJHFDBZXVTRP, PNLJHFDBZXVTR, EGIKMOQSUWYAC, IKMOQSUWYACEG. targets/abscourse1951/key.tsv."},
   {"id": "k-abscourse1951-grilles", "label": "Czechoslovak course, about 1951: turning grilles for ten squares", "kind": "rebuilt here", "by": "Gustav Fagerlind with Claude", "year": 1951, "note": "Holes for squares of 7 x 7, 8 x 8, 9 x 9 and 15 x 15 cells. targets/abscourse1951_grilles/key.tsv."},
-  {"id": "k-colonias1916", "label": "Portuguese Ministry of the Colonies, 1916-17: alphabetical code book, 438 words rebuilt", "kind": "rebuilt here", "by": "Jacob Houtrouw with Claude; first 414 values by cyphersolver", "year": 1916, "note": "Page label and line; after July 1916 new labels and line = 99 less the last two figures, swapped. targets/colonias1916/key.tsv."},
+  {"id": "k-colonias1916", "label": "Portuguese Ministry of the Colonies, 1916-17: alphabetical code book, 696 words rebuilt", "kind": "rebuilt here", "by": "Jacob Houtrouw with Claude; extended by cclodty with Claude; first 414 values by cyphersolver", "year": 1916, "note": "Page label and line; after July 1916 new labels and line = 99 less the last two figures, swapped. targets/colonias1916/key.tsv (438 rows) and key_extended.tsv (696 rows); 398 more words, not proved by a second telegram, in key_one_telegram.tsv."},
   {"id": "k-ormiston1697", "label": "Cockburn of Ormiston to Carstares, 1697-1700: alphabet of 24 signs and numbers for persons", "kind": "contemporary key", "by": "Printed by Joseph McCormick, State-Papers and Letters (1774), p. 477", "year": 1697, "note": "Alphabet on p. 477; persons from the editor’s notes. targets/ormiston1697carstares/key.tsv."},
   {
    "id": "k-murray1797",
@@ -10523,6 +10526,7 @@
    "year": null,
    "note": "29 signs with a letter, 49 of the 101 signs on the page being abjad digits; one joined sign open. targets/arabe2828signs/key.tsv."
   },
+  {"id": "k-moermann-code", "label": "Code of the Bavarian legation in Vienna, 1719-1726 (M\u00f6rmann)", "kind": "rebuilt here", "by": "Claude agents run by Brice Dudout", "year": 1726, "note": "Numbers for letters, syllables, words and names, in alphabetical groups; first taken from the glossed letter of 1723 (mirandola1723) and extended volume by volume. targets/moermann1726c/key.tsv."},
   {
    "id": "k-berlinq474",
    "label": "Signs of the note in Berlin quart. 474: 17 Arabic letters",
@@ -10665,6 +10669,7 @@
   {"key": "k-schlesien1530", "target": "schlesien1530", "how": "rebuilt from", "note": "rebuilt by the hessen lane of 24 Dec 2026, which had seen the struck interlinear decipherment of f. 45r; checked on ff. 45v-46r"},
   {"key": "k-hacienda1928", "target": "hacienda1928", "how": "rebuilt from", "note": "alphabets rebuilt from two clear texts of the time (18534 image 4, 88.8841) and the words of 8848 and 8912; 289 of 308 cipher words exact"},
   {"key": "k-mendez1926", "target": "mendez1926", "how": "rebuilt from", "note": "pairs read from the names Caraveo and Estrada, named in clear in the same letters; 6 of 7 cipher words exact"},
+  {"key": "k-u35baleares1938", "target": "u35baleares1938", "how": "rebuilt from", "note": "From the ciphertext of FT 1132 alone; it then opened FT 1140."},
   {"key": "k-uriburu1925", "target": "uriburu1925", "how": "rebuilt from", "note": "pairs from the pencil glosses under the cipher words; 42 of 50 cipher words exact"},
   {"key": "k-ubermann1558", "target": "ubermann1558", "how": "rebuilt from", "note": "Key recovered from two words written in clear and three printed headings; 281 of 284 hidden words in three books."},
   {"key": "k-shiba1900", "target": "shiba1900", "how": "rebuilt from", "note": "Key recovered from the ciphertext of the two telegrams alone; 58 of 60 cipher words."},
@@ -10710,6 +10715,8 @@
   {"key": "k-kassel1548", "target": "kassel1548", "how": "read unchanged", "note": "195 of 200 cipher words."},
   {"key": "k-nieuws1896", "target": "nieuws1896", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone; 71 of 89 words."},
   {"key": "k-nieuws1880", "target": "nieuws1880", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone; 9 of 11 words as printed."},
+  {"key": "k-karlshamn1881", "target": "karlshamn1881", "how": "rebuilt from", "note": "From the ciphertext alone; 154 of 165 words in two notices."},
+  {"key": "k-phill1577b", "target": "phill1577b", "how": "rebuilt from", "note": "From the ciphertext alone, by the sense; 12 of 13 cipher words."},
   {"key": "k-aftonbladet1873", "target": "aftonbladet1873", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone; all 15 coded words."},
   {"key": "k-wolhouden1879", "target": "wolhouden1879", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone; 391 of 429 words."},
   {"key": "k-linz1877", "target": "linz1877", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone; 423 of 431 words."},
@@ -12223,7 +12230,7 @@
   },
   {"key": "k-abscourse1951", "target": "abscourse1951", "how": "rebuilt from", "note": "all 967 letters of HCPortal 725-728"},
   {"key": "k-abscourse1951-grilles", "target": "abscourse1951-grilles", "how": "rebuilt from", "note": "133 of 135 words of HCPortal 770, 771, 772, 847, 848 and 850"},
-  {"key": "k-colonias1916", "target": "colonias1916", "how": "rebuilt from", "note": "32 telegrams, 731 of 765 groups; 58 more telegrams in the same code are open"},
+  {"key": "k-colonias1916", "target": "colonias1916", "how": "rebuilt from", "note": "91 telegrams; 948 of 1,057 groups in the 49 counted ones, 42 decoded, not read"},
   {"key": "k-murray1797", "target": "murray1799adams", "how": "partial", "note": "same code; values from words by the clerk on M42 rolls 4 and 5 and a block rule from WE025; 420 of 447 words of the letter to Adams, 1,520 of 1,656 in all seven documents"},
   {"key": "k-ormiston1697", "target": "ormiston1697carstares", "how": "read unchanged", "note": "582 of 690 cipher words; 20 numbers for persons and things not identified"},
   {
@@ -16442,7 +16449,7 @@
    "key": "k-qing-hong-lu1907",
    "target": "luzhengxiang1907",
    "how": "rebuilt from",
-   "note": "135 values in the eight telegrams (120 C, 14 P): the strict table plus fourteen parallel clear/numeric pairs found by Luxia (#2596) and Vincent Johansson (#4387); 8572 (9 of 10) and 8569 (31 of 33) read under the short-text rule, 8574 in part"
+   "note": "135 values in the eight telegrams (120 C, 14 P): the strict table plus fourteen parallel clear/numeric pairs found by Luxia (#2596) and Vincent Johansson (#4387); 8567 (14 of 15), 8569 (31 of 33) and 8572 (9 of 10) read under the short-text rule, 8568, 8570 and 8574 in part; five telegrams with further values from printed clear texts (PR #4461; cclodty/five-2812/key.tsv, issue #4586)"
   },
   {
    "key": "k-qing-hong1902",
@@ -17979,7 +17986,8 @@
    "target": "arabe2828signs",
    "how": "rebuilt from",
    "note": "rebuilt from the clear recipe text around the signs, starting with sulphur on ff. 139r and 141r"
-  }
+  },
+  {"key": "k-moermann-code", "target": "moermann1726c", "how": "adapted", "note": "384 values from torring1726 and moermann1726, 15 added from the context"}
  ],
  "sources": [
   {
@@ -18037,6 +18045,7 @@
   {"source": "s-lasry", "key": "k-lasry-code97-1219-jul1918"},
   {"source": "s-lasry", "key": "k-lasry-code4401-1918"},
   {"source": "s-lasry", "key": "k-lasry-code12900-1918"},
+  {"source": "s-cyphersolver", "key": "k-moermann-code"},
   {"source": "s-cyphersolver", "key": "k-laredo1926"},
   {"source": "s-cyphersolver", "key": "k-vienna2223-karlsruhe340"},
   {"source": "s-cyphersolver", "key": "k-coislin126"},
@@ -18046,6 +18055,7 @@
   {"source": "s-cyphersolver", "key": "k-eck1532mar"},
   {"source": "s-cyphersolver", "key": "k-hacienda1928"},
   {"source": "s-cyphersolver", "key": "k-mendez1926"},
+  {"source": "s-cyphersolver", "key": "k-u35baleares1938"},
   {"source": "s-cyphersolver", "key": "k-uriburu1925"},
   {"source": "s-cyphersolver", "key": "k-ubermann1558"},
   {"source": "s-cyphersolver", "key": "k-shiba1900"},
@@ -18082,6 +18092,8 @@
   {"source": "s-cyphersolver", "key": "k-nieuws1896"},
   {"source": "s-cyphersolver", "key": "k-nieuws1880"},
   {"source": "s-cyphersolver", "key": "k-aftonbladet1873"},
+  {"source": "s-cyphersolver", "key": "k-phill1577b"},
+  {"source": "s-cyphersolver", "key": "k-karlshamn1881"},
   {"source": "s-cyphersolver", "key": "k-wolhouden1879"},
   {"source": "s-cyphersolver", "key": "k-linz1877"},
   {"source": "s-lasry", "key": "k-lasry-mackensen"},
@@ -21509,6 +21521,7 @@
  "unlinked": {
   "smc29riddle": "No secret key: each number is the sum of the ordinary Syriac letter values of a word (28 Dec 2026).",
   "smc37trees": "The tree alphabet is a known one, and the page itself gives the number value of each letter (28 Dec 2026).",
+  "cairobible211": "The usual cipher of Coptic scribes: the letters of each row of nine numerals change places in reverse order (28 Dec 2026).",
   "nubiannames": "No secret key: each number is the sum of the ordinary Greek letter values of a name (28 Dec 2026).",
   "brock1814": "The key of the time kept in the same archive file; no catalogued key entry yet (26 Dec 2026).",
   "brock1814b": "A codebook of the time in L0221/0003 of the same collection; no catalogued key entry yet (26 Dec 2026).",

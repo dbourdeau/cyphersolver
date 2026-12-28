@@ -28,6 +28,7 @@ Work that became a target is written up in its own folder; this file records the
 | `bnfsyr173` | Paris, BnF Syriaque 173 f. 122r, a dummy-syllable cipher and a row of tree signs | read in full: Abd al-Aziz, monk; Abraham, monk, sinner (glossed) |
 | `smc29riddle` | Jerusalem, St Mark's Monastery 2.9 f. 222b, a riddle in Syriac with numbers for words (17th c. or later) | read in part, 5 of 8 numbers: "O God, whom the angels worship, have pity on the day of judgment on the wretched Gabriel" |
 | `smc37trees` | Jerusalem, St Mark's Monastery 3.7 f. 176b, a row of tree signs and numbers (1724 or later) | read in full: Rabban Iliya, son of Amsih, from Mardin |
+| `cairobible211` | Cairo, Coptic Orthodox Patriarchate, Bible 211 (Apocalypse, 1381/2), f. 113b, a small cipher line under the scribe's name and date | read: "God have mercy on him, amen", for the calligrapher Petros. The Rylands Apocalypse of 1375 (Coptic 423) is very probably by the same man |
 
 ## How the search was done
 
@@ -119,6 +120,16 @@ Work that became a target is written up in its own folder; this file records the
 - **P.Mich. inv. 4297** (unpublished; the record says "Cryptogram or shorthand?" and "Fake?"). Seen at full size, about 18 lines. No stable set of signs: the shapes change from line to line and the ink seems to follow old damage. It looks like imitation writing.
 - **P.Duk. inv. 311 verso** ("Cryptograph or tachygraph(?)", 12 lines, 2nd c.). The image shows main signs with small ones beside them, as in Greek shorthand. Not a letter cipher; not read.
 
+### Checked on 28 Dec 2026 (second day), nothing new
+
+- **PAThs colophon database** (atlas.paths-erc.eu, 269 colophons): the field "Cryptography" is set for 8 records (48, 104, 196, 216, 221, 246, 256, 257), all known here or read in print. Record 221 (Copte 131, f. 2r) gives no translation; van Lantschoot, Appendix 1, reads it.
+- **Nesma Ibrahim Mohammed, survey of Coptic cryptography, 2023** (31 texts, [journal page](https://bcps.journals.ekb.eg/article_306540_8a43e3bad730f5202de8f32ca28d9773.pdf), read in the Web Archive copy): all known or read in print. Coptic Museum ostracon 4563 and NMEC 408 (Salah el-Din, *Abgadiyat* 8, 2013, 60-67) are exercises for learning the cipher.
+- **Manchester, Rylands Coptic 379**, verso l. 4 (Crum 1909, pp. 176-177, "does not yield to the usual keys"): ⲕⲑⲡⲟⲗⲭⲫ≡|||ⲏ, last letter uncertain, perhaps ⲃ. The usual key gives ⲡⲁⲕⲗⲟⲩⲫⲉⲛⲃ (or ⲏ at the end). The writer spells ϥ as ⲃ (ⲛⲁⲃ, ⲡⲉⲃⲣⲱⲙⲉ), so the end may be -ϥ, "him, it". It stands after ⲛⲁⲃ, "to him", where a name or a thing is expected. No word found. Open.
+- **Haverford, Harris 49** (1845, Arabic part ff. 1-51, alchemy, [Internet Archive](https://archive.org/details/harris_049)): three substance names in made-up signs, ff. 35v, 44r and 44v, 12 signs of about 10 kinds. The contexts ("a little of ... the white", "ten dirhams of ... the purified, quench it twenty times in oil", "burn it ... the red") suggest arsenic, lead or copper, and red vitriol or realgar, but too few signs repeat to prove anything. Open; more text in the same signs is needed.
+- **COP12-4** (Gospels of 1752/3, image n167, after Mark): a further copy of the cipher note of Gabriel of 1257 that Horner reads (I, p. xc).
+- An ordinary letter, not cipher: O. Coptic Museum 4555 (2025). "Riddle" in N. al-Kashki's study of Arabic colophons means bad handwriting.
+- Not reachable: Koptoo (Munich, the host name does not resolve), bibalex.org, the British Museum's object pages (robot check), the film of the Samaritan-script words at St Saviour's, Jerusalem (not online).
+
 ## Dropped: already read by their editors, or not cipher
 
 London-Leiden verso XVII; Vienna K.O. 645; MMA 1152; P.Ryl.Copt. 379; Brooklyn 40.301; Gebel Tjauti 36-41; Crum BM 669, 727;
@@ -131,6 +142,9 @@ Morgan M595 ff. 64v and 148r (the Library's [record](https://www.themorgan.org/m
 M588 f. 31v (letters in pairs and in rows of about ten: a writing exercise, *tentamenta calami* in the 1922 index); Bawit XXXVII; PSI XVI 1643; PERF 844 (`targets/vindob11016`); the seven cryptograms seen in Lantschoot; Oslo and Michigan Greek cryptogram (Hunt 1929, Eitrem).
 
 ## Still open
+
+**Catalogue and leads (28 Dec 2026).** Vetted and in `catalogue.json`: Louvre N 2406 (12974) and Berlin oct. 228 (12978). In `research/leads.json`: TT 367 (12975), Louvre E 6550 (12976), Cairo Bible 174 (12977), Vienna HT 3 (12979), Cairo CG 8224/8252 (12980), SMC 2.9 (12981),
+Gotha A 47 (12982), Gotha A 1355 (12983); from other sweeps the Nubian numbers (12883) and BL Or. 4721 (19) (12888). Vienna HT 3 was not promoted: PGM II, T 1 is not opened and the text is probably not a cipher.
 
 - **TT 367 (Paser), graffito 8**: Fathy and Magdi, *Journal of Coptic Studies* 25 (2023) 153, fig. 8, printed ϥⲕⲩⲟⲣⲭ? "(cryptographic?)". The figure was seen on 27 Dec 2026 (the user cleared the robot check). It shows seven signs: ϥ, ⲕ, ⲩ,
   a C-shaped sign in a damaged patch, a sign like ⲩ or ⲕ, a three-stroke sign that the print leaves out, and a small raised cross. The usual key begins ⲓⲡⲭ, the shifted key ⲡⲓⲧⲣ if the fourth sign is ⲥ (Peter?), but neither goes on to the end. Unread; too short to prove a reading.

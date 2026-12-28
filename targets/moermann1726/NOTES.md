@@ -1,6 +1,6 @@
 # Vienna, March 1726 (BayHStA, Gesandtschaft Wien 158): three Bavarian drafts read in part with the key of `moermann1725b`
 
-Status: in progress; read in part. No page yet: the rest of the volume must first be searched for pages with words written above the numbers. A key frozen before any image of this volume was opened passes on both long drafts: -2.541 on 988 pairs of neighbouring numbers (best of 200 shuffled keys -3.337) and -2.505 on 562 pairs (-3.320). The three drafts give 1221 cipher words: 1090 sure (0.892), 116 probable, 11 supplied, 4 open.
+Status: in progress; read in part. No page yet: the rest of the volume must first be searched for pages with words written above the numbers. A key frozen before any image of this volume was opened passes on both long drafts: -2.541 on 988 pairs of neighbouring numbers (best of 200 shuffled keys -3.337) and -2.505 on 562 pairs (-3.320). The three drafts give 1221 cipher words: 1105 sure (0.904), 101 probable, 11 supplied, 4 open.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images. This folder depends on `moermann1725b` (PR #3970) and `torring1726` (PR #3991), and through them on `moermann1725` (#3965), `moermann1720b` (#3960) and `mirandola1723` (#3366).
 
@@ -23,7 +23,7 @@ Bayerisches Hauptstaatsarchiv (BayHStA), München, Gesandtschaft Wien 158 (1725-
 These are reports and rumours passed on by an envoy, not established facts.
 
 - **24 March.** Karl Albrecht, Elector for a month, has told his envoy to break off the talks on joining the alliance of Hanover and to stay on good terms. The English minister Saint-Saphorin takes the matter as lost. By his instruction Bavaria can only accede "purely and simply"; he had shown it as the means to the {great} house and to the crown of the Empire. He and Mörmann argue over {subsidies}, {troops} and Bavaria's weakness: almost no {artillery} and no fortress against Austria, poor finances, a country the Emperor could overrun. Saint-Saphorin speaks of the second treaty of Vienna and Spain, by which the Emperor is said to have promised armed help over Gibraltar, and says Sinzendorff did not deny it. English couriers held at Belgrade; the Duke of Wharton and the Pretender. A courier Mörmann received in secret, and dissembled.
-- **27 March.** The {French} ambassador says the same, more sharply: not to fight the Emperor is "offensive", two million German {guilders} are "a pure impossibility". Whoever wrote the points had read an "analysis" and not the treaty. The Dutch envoy says Ripperda has been used to lying from his youth. A quarrel with {Buol}, laid in part on the wine. At the end Mörmann says why he used cipher: so that his own people should not be {fully} informed.
+- **27 March.** The {French} ambassador says the same, more sharply: not to fight the Emperor is "offensive", two million German {guilders} are "a pure impossibility". Whoever wrote the points had read an "analysis" and not the treaty. The Dutch envoy says Ripperda has been used to lying from his youth. A quarrel with Buol, laid in part on the wine. At the end Mörmann says why he used cipher: so that his own people should not be {fully} informed.
 - **29 March.** Mörmann met the imperial physician Garelli at the {French} ambassador's and expects him to report it to the Emperor.
 
 ## Test
@@ -55,7 +55,7 @@ Of 2,299 numbers on which the two blind copies agree, 2,156 have a value outside
 - Words: 353 *absonderlich*, 365 *Artillerie*, 366 *Armee*, 377 *bald*, 380 *besser*, 383 *Bischof*, 577 *geheimer Rath*, 583 *Geld*, 825 *niemahls*, 850 *oft*, 1100 *Trouppen*, 1132 *vollständig*, 1136 *Vatter*.
 - Names: 386 *Buol*, 656 *Holland*, 832 *Niderland*, 1022 *Regensburg*, 1057 *Schwaben*, 1068 *Schweden*, 1083 *Starhemberg*, 1113 *Teutschland*.
 
-The firmest are those used several times (583, 7 places; 1100, 6 places). The weakest: 365 and 366 (artillery or army), 383, 1057, 1068, and 386 *Buol*, a name taken from the order of the code and from outside history.
+The firmest are those used several times (583, 7 places; 1100, 6 places). The weakest: 365 and 366 (artillery or army), 383, 1057, 1068, and 386 *Buol*, a name taken from the order of the code and from outside history. (386 was confirmed on 27 December 2026: two letters in Wien 156 have "Puehl" and "Beul" above it, `moermann1725b`.)
 
 **They also fit places left open in other folders**, which are not changed here: 36 in `moermann1725`, 30 December 1725 ("zu ru-c-[36]-ha-l-te"); 380 in 4 April 1725 ("[380] in-fo-r-mi-er-t"); 825 in the same draft ("das Römreich [825] unter Spanien wurdte kommen wollen"); 386 and 1083 in `moermann1720b`, June 1725 (persons; the second treats with Ripperda), and 386 in `moermann1725b`, 1 August 1725, at a conference with Sinzendorff. This is agreement, not proof.
 
@@ -67,12 +67,14 @@ In `reading/`, words in bold are in cipher. Every probable, supplied or open wor
 
 | Draft | Cipher words | Sure | Probable | Supplied | Open | Share sure | With the probable ones |
 |---|---|---|---|---|---|---|---|
-| 24 March | 835 | 751 | 74 | 6 | 4 | 0.899 | 0.988 |
-| 27 March | 370 | 325 | 40 | 5 | 0 | 0.878 | 0.986 |
+| 24 March | 835 | 759 | 66 | 6 | 4 | 0.908 | 0.988 |
+| 27 March | 370 | 332 | 33 | 5 | 0 | 0.897 | 0.986 |
 | 29 March | 16 | 14 | 2 | 0 | 0 | 0.875 | 1.000 |
-| together | 1221 | 1090 | 116 | 11 | 4 | 0.892 | 0.987 |
+| together | 1221 | 1105 | 101 | 11 | 4 | 0.904 | 0.987 |
 
 "Sure" means that every number of the word has a value published or written above it at the time, in a volume of the same code. It does not mean that a person has checked it. The clear words are less certain than the numbers: the marginal hand is rough, and titles and endings are written out. The English translation summarises some long passages without cipher and says where.
+
+**Counted again on 28 December 2026: 1,105 of 1,221 cipher words sure (0.904), before 1,090 (0.892).** Words of the time in Wien 156 settle six values that rested on the context here: 72 is *ss*, not *s* (grade A: six places for, one against) and 386 *Buol* (`moermann1725b`), 267 *at*, 423 *Churfürst*, 485 *durchleichtig* and 785 *ministerium* (`torring1726`). Fifteen words leave the braces: *succession* twice, *gross*, *eusseret*, *access*, *spat*, *situation*, *situaon*, *Churfürst*, *durchleichtiges*, *Ministerium* and *Buol* four times. The table shows the new count; the first one stays in `verification/COMPTES.txt`. Frozen key and tests are unchanged. The count of the whole code is in `moermann1726c/verification/whole-code/`.
 
 ## Prior work
 
@@ -89,7 +91,7 @@ Taken from the lists of settled places under `verification/`; the key was known 
 
 ## Remaining gaps
 
-- values given from the context (Geld, Trouppen, französisch, Holland, Buol ...) - blocker: workable; letters with words above the numbers may confirm them.
+- values given from the context (Geld, Trouppen, französisch, Holland ...) - blocker: workable; letters with words above the numbers may confirm them.
 - 9, 4, 242, 1181 - blocker: open-codes.
 - images 067-073, and the volume outside images 017-080 - blocker: workable; not transcribed.
 - dispatches as received in Munich - blocker: needs-physical-access; not online; may carry a decipherment.

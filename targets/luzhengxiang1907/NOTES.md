@@ -1,4 +1,4 @@
-# Lu Zhengxiang (陸徵祥) at The Hague, Hong (洪) book: 8569 and 8572 read, 8574 read in part; 8567, 8568, 8570, 8571, 8573 decoded, not read
+# Lu Zhengxiang (陸徵祥) at The Hague, Hong (洪) book: 8567, 8569 and 8572 read; 8568, 8570 and 8574 read in part; 8571 and 8573 decoded, not read
 
 Status: read in part, open avenues
 
@@ -75,6 +75,21 @@ known before; the reading here was made without the print. The print confirms al
 `key.tsv` without the new values. `dudout/clears-2712/` has seven more pairs and 138 further values (100 with one witness), not yet taken
 into `key.tsv`; with them 8570 has 125 of 163, 8571 55 of 80, 8573 17 of 26 and 8574 18 of 21: no state changes for these four.
 
+### Fuller reading of five telegrams (issue #4586, cclodty with Claude, 28 Dec 2026)
+`cclodty/five-2812/` has new copies, decryptions, readings and translations of 8567, 8568, 8570, 8571 and 8573, with their own `key.tsv` and `decode.py`. They use `key.tsv` of this folder
+(grade C) and the merged values of PR #4461; values from context stay holes. The files of 17 to 27 Dec 2026 in this folder are kept as they were. Counts by the README read bar:
+
+| no. | received | characters | sure | probable | doubtful figure | by place and sense | doubtful | unread | sure share | state |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 8567 | 21 May 1907 | 15 | 14 | 0 | 0 | 1 | 0 | 0 | 93.3 % | read (short-text floor) |
+| 8568 | 23 May 1907 | 31 | 26 | 0 | 2 | 3 | 0 | 0 | 83.9 % | read in part |
+| 8570 | 20 Oct 1909 | 163 | 133 | 3 | 0 | 25 | 2 | 0 | 81.6 % | read in part |
+| 8571 | 23 Oct 1909 | 80 | 54 | 0 | 4 | 14 | 6 | 2 | 67.5 % | decoded, not read |
+| 8573 | 6 Jan 1910 | 26 | 15 | 0 | 4 | 3 | 3 | 1 | 57.7 % | decoded, not read |
+
+Counted texts (read or read in part), with 8572, 8569 and 8574: 230 of 273 words (84.2 %). 8567 (by the short-text floor) and 8568 (in part) are also printed in clear (PR #4461). For 8570 the maintainers
+may prefer another state: it is over 80 %, but many clauses still have a character known by place and sense only. The table further down has the counts of 27 Dec 2026.
+
 ## Book
 The Hong book of the Waiwubu (1902), rebuilt in `targets/qing1909t331` (Daniel Bourdeau) and `targets/qing1909t331/hong7150`
 (Andrew Beling, with AI agents). The receiving dockets of items 272 and 276 note 洪 in red by hand. The figure stream of
@@ -133,6 +148,8 @@ here, not checked against a printed table), the day before the receiving date �
 The docket of 8573 is dated 宣統元年十一月二十五日: about 6 January 1910 (conversion made here, assuming 十月 has 30 days; not checked against a printed table; the catalogue entry gives 1910-01-06).
 
 ## The eight telegrams
+This section is the state of 27 Dec 2026. For 8567, 8568, 8570, 8571 and 8573 the counts and states of "Fuller reading of five telegrams" above replace it.
+
 Files: `transcription-<cat>.txt`, `decryption-<cat>.txt` (`python3 decode.py transcription-<cat>.txt key.tsv`), `reading-<cat>.md`
 (marked text, grades, counts) and `translation-<cat>.md` (8569, 8570 fragments, 8574; 8572 in `translation.md`).
 Counts (one code = one character = one word; sure = grade C; probable, proposed and valueless codes are holes; padding not counted):
@@ -166,15 +183,19 @@ not read. 8571 is under 60 %; 8567, 8568 and 8573 are between 60 and 75 %, under
   decoding; no value is taken from them. 会 is kept as written on the dockets.
 - **One-digit neighbours.** 0318 (8567, 續 5318), 6845 (its own value 誥, from V5-025, gives no sense here) and 0279 (8568, 駐 7845, 到 0299), 7756 (8570, 辦 6756), 3473 and 2421
   (8571, 會 3493, 時 3421) are each one figure from a sure value that the sense wants. The key is rebuilt, not the period book,
-  so the one-digit rule (README Conventions, 14 Nov 2026) does not apply: they stay holes.
+  so the one-digit rule (README Conventions, 14 Nov 2026) does not apply: they stay holes. (In the copy of 28 Dec 2026 the figure at 3473 and at 2421 can be read either way, [32]493 and [32]421. 會 and 時 are still counted as holes.)
 
 ## Remaining gaps
 - 8569: [令] 0391 and the day [軫] 6272 (proposed) - blocker: workable; a parallel clear text with these codes in the same edition (vols. 2-9)
 - 8574: [補] 4888, [送] 6653, [第] 5873 (proposed) and 餘 7636 (probable) - blocker: workable; a parallel clear text with these codes; 4888 and 6653 are also in 8570
 - 8572: the day 江 2311 (probable) - blocker: workable; a parallel with 2311, or a settled order of the 水 zone
-- 8567, 8568, 8570, 8571, 8573: decoded, not read (holes in most clauses) - blocker: workable; more parallel clear texts in the edition; the convention titles of 8570 need a clear copy of a Hong telegram that names them
-- 8573 group 9 (three figures under tick marks) - blocker: illegible; two human shape sheets (LZ1, LZ2) applied, this group left open
-- 8571 row 3 col. 1 (the faded group) and 8571 g26 c1 - blocker: illegible; faded on the facsimile
+- 8567: 續 (first figure not legible) - blocker: illegible; the printed clear text has 續
+- 8568: 駐 (sent as 6845), 洽 (2419), 到 (second figure unclear), 預 (7462, last figure faint) and 畢 (last figure 3 or 8) - blocker: workable; the printed clear text has them; a second telegram with 2419 = 洽 or 7462 = 預 would settle that code
+- 8570: 30 characters: 必, 地, 預 (probable), 25 by place and sense, 本 and 辦 (slips) - blocker: workable; more parallel clear texts; the convention titles need a clear copy of a Hong telegram that names them
+- 8571: 26 characters; 會, 約, 此 and 時 have a doubtful figure, 3543 (or 3573) and 0759 after 和外部 have no value, and the sense of codes 59-62 is open - blocker: workable; the Waiwubu files (保和會) at the Institute of Modern History, Academia Sinica, may have the clear text
+- 8573: 11 characters; codes 3, 5 and 8 have figures under brush strokes, 遵, 未, 文 and 副 a doubtful figure - blocker: illegible; the Waiwubu files may have the clear text
+- 8573 group 9 (three figures under tick marks) - blocker: illegible; two human shape sheets (LZ1, LZ2) applied, this group left open; the copy of 28 Dec 2026 has [0?]7141
+- 8571 row 3 col. 1 (the faded group) and 8571 g26 c1 - blocker: illegible; faded on the facsimile; the copy of 28 Dec 2026 has _745[27] and [32]3167, both still counted as holes
 
 ## Escalation
 - [x] siblings: dockets 272-278 of vol. 3 and of vol. 2 items 91, 94, 96 read; six clear/numeric pairs in vols. 2 and 5 (issue #2596) checked on the images and used as key evidence; eight more pairs, five of them with the clear text printed in 清代軍機處電報檔匯編 vol. 31 (issue #4387, 27 Dec 2026)
@@ -202,3 +223,25 @@ not read. 8571 is under 60 %; 8567, 8568 and 8573 are between 60 and 75 %, under
 - 8571 row 4 col. 4 (12033) - read: 12933 (17 Dec 2026, proposed in #2596); checked: image, decode, transcription; the long stroke is the tail of a 9; gives 此 2933
 - 8571 g26 c1 (?3167) - read: ? (unread); checked: image, decode, transcription; left open
 - V2-106 row 3 group 4 (parallel form, 43516) - read: 43516 as in #2596; checked: image, decode; the third figure may be 7 (43576); the clear form of V2-182 has 43516 for the same name (27 Dec 2026), so 5167 紹 is sure
+- 8567 g9 (76360) - read: 7636?; checked: image, decode, transcription (the printed clear text); the last figure is not legible (28 Dec 2026, issue #4586)
+- 8568 g7 (02211) - read: 02241; checked: image, decode, transcription (the printed clear text); gives 2419, which stands for 洽 in V3-206 too; the print has 洽 (28 Dec 2026, issue #4586)
+- 8568 g11 (67349) - read: 6[23]349; checked: image, decode, transcription (the printed clear text); the second figure is faint: 2 by three of four AI readers who had only the scan, X by the fourth, 7 by none (cclodty/five-2812/plate.tsv); gives 7462 預, before 頒 7463 in stroke order, still counted as a hole; the print has 預 (28 Dec 2026, issue #4586)
+- 8568 g16 (47468) - read: 47463; checked: image, decode, transcription (the printed clear text); four AI readers who had only the scan read 3 (cclodty/five-2812/plate.tsv); gives 7463 頒; the print has 頒 (28 Dec 2026, issue #4586)
+- 8568 g20 (30300) - read: [38]0305; checked: image, decode, transcription (the printed clear text); gives 0305 前; the print has 前 (28 Dec 2026, issue #4586)
+- 8568 g22 (27900) - read: 2[79]900; checked: image, decode, transcription (the printed clear text); the print has 到 (0299) (28 Dec 2026, issue #4586)
+- 8571 g5 (34730) - read: [32]493[50]; checked: image, decode, transcription; [ab] = both figures possible, the first is used (28 Dec 2026, issue #4586)
+- 8571 row 3 col. 1 (?????) - read: _745[27]; checked: image, decode, transcription; four figures only, underlined by the clerk; [ab] = both figures possible, the first is used (28 Dec 2026, issue #4586)
+- 8571 g13 (35430) - read: 35[47]30; checked: image, decode, transcription; [ab] = both figures possible, the first is used (28 Dec 2026, issue #4586)
+- 8571 g27 (?3167) - read: [32]3167; checked: image, decode, transcription; gives 此; [ab] = both figures possible, the first is used (28 Dec 2026, issue #4586)
+- 8571 g36 (42421) - read: 4[32]421; checked: image, decode, transcription; gives 時; [ab] = both figures possible, the first is used (28 Dec 2026, issue #4586)
+- 8573 g2 (89415) - read: 894[21]5; checked: image, decode, transcription; [ab] = both figures possible, the first is used (28 Dec 2026, issue #4586)
+- 8573 g3 (57671) - read: [85]7671; checked: image, decode, transcription; [ab] = both figures possible, the first is used (28 Dec 2026, issue #4586)
+- 8573 g4 (87134) - read: [85]7[21]34; checked: image, decode, transcription; [ab] = both figures possible, the first is used (28 Dec 2026, issue #4586)
+- 8573 g6 (35350) - read: 353[53][90]; checked: image, decode, transcription; [ab] = both figures possible, the first is used (28 Dec 2026, issue #4586)
+- 8573 g7 (31698) - read: [32][17]698; checked: image, decode, transcription; [ab] = both figures possible, the first is used (28 Dec 2026, issue #4586)
+- 8573 g9 (?71??) - read: [0?]7141; checked: image, decode, transcription; [ab] = both figures possible, the first is used (28 Dec 2026, issue #4586)
+- 8573 g10 (67165) - read: 67265; checked: image, decode, transcription; two copies made apart agree (28 Dec 2026, issue #4586)
+- 8573 g12 (46611) - read: [49]6611; checked: image, decode, transcription; [ab] = both figures possible, the first is used (28 Dec 2026, issue #4586)
+- 8573 g13 (13290) - read: 13[32]90; checked: image, decode, transcription; [ab] = both figures possible, the first is used (28 Dec 2026, issue #4586)
+- 8573 g16 (42298) - read: [43]229[18]; checked: image, decode, transcription; [ab] = both figures possible, the first is used (28 Dec 2026, issue #4586)
+- 8573 g18 (67403) - read: 6740[38]; checked: image, decode, transcription; [ab] = both figures possible, the first is used (28 Dec 2026, issue #4586)
