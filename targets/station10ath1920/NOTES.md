@@ -1,8 +1,8 @@
 # Station 10 reports 108 and 109, four-figure traffic to ATH, 28 February 1920 (catalogue 10629)
 
-Status: **partial**. The system and the label key of the day are recovered. Of the 165 groups of the two reports, 105 (64%) are read
-straight from the rebuilt code book, 21 more (76% together) after repairing damaged digits; 6 are conjectures, 15 are valid groups whose
-word is not known, 18 are damaged beyond repair. The bar for "complete" (95%) is not met.
+Status: **partial**. The system and the label key of the day are recovered. Of the 165 groups of the two reports, 112 (68%) are read
+straight from the rebuilt code book, 23 more (82% together) after repairing damaged digits; 13 are valid groups whose word is not known,
+17 are damaged beyond repair. The bar for "complete" (95%) is not met.
 
 - Document: Central Military Archive, Warsaw-Rembertów (CAW-WBH), I.301.8.653 part 3, PDF pp. 54-55.
 - Images: https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf (SHA-256
@@ -23,8 +23,10 @@ The bureau knew this check: on the sheet of January 1921 it underlined groups th
 
 1. **The book** (`book.tsv`) comes from outside this target: the interlinear glosses the Polish cipher bureau wrote on other sheets
    (654/1, 654/2, 654/4; January 1920 to January 1921). They fall into one alphabetical list once the labels of each period are set.
-   22 entries are corrected or added from running text on those sheets and on 671/1. None rests on the target alone; 773 "сп" was noticed
-   there and settled by catalogue 6992. Conjectures taken from the target are marked as such and were not used in the solver.
+   48 entries are corrected or added from running text on glossed sheets and other messages. None rests on the target alone; 773 "сп" was
+   noticed there and settled by catalogue 6992. Conjectures are marked as such and are not used in the solver.
+   A first version had two page labels of September 1920 swapped (55 and 81), which put about 20 glosses in the wrong place. With the swap
+   undone, 11 of the 13 September glosses that can be compared with another period agree (before: 0 of 6).
 2. **The labels in force on this target** (`key.txt`, feb23-1920) come from the ciphertext alone: `search/ann.cpp` tries label orders and
    scores the text through the book. No plaintext, crib or gloss for this date was used.
 
@@ -34,13 +36,13 @@ So: ciphertext-only break of the daily labels, on a code book taken from adjacen
 
 | Text | Best score | Next different key | Key found |
 |---|---|---|---|
-| target (107, 108, 109) | 135.2 | 64.6 (earlier run, see below) | - |
-| text enciphered here, random labels, 21% damaged groups | 104.8 | 38.4 | exact |
-| F43 (4 Feb 1920), left out of the training | 112.5 | 60.4 | exact |
-| F47 (Feb 1920), left out of the training | 118.6 | 71.5 | exact |
-| six shuffled targets | -5.6 to -22.0 | | none |
+| target (107, 108, 109) | 148.1 | 64.6 (earlier run, see below) | - |
+| text enciphered here, random labels, 21% damaged groups | 127.3 | 36.4 | exact |
+| F43 (4 Feb 1920), left out of the training | 117.6 | 60.4 (earlier run) | exact |
+| F47 (Feb 1920), left out of the training | 145.8 | 71.5 (earlier run) | exact |
+| six shuffled targets | -9.0 to -22.4 | | none |
 
-- The six best restarts on the target all give the same key, so the last run shows no second key. The run before it, with nearly the same book,
+- The six best restarts on the target all give the same key, so the last run shows no second key. An earlier run, with a smaller book,
   gave 134.5 with 64.6 as the next different key.
 - With a smaller book (before the glosses of September 1920 and January 1921 were added) the target gave the same key (124.1, next 62.5),
   F43 passed and **F47 failed** (best 66.0, true key 45.7). It passes with the present book.
@@ -54,12 +56,12 @@ So: ciphertext-only break of the daily labels, on a code book taken from adjacen
 
 - 108 and 109 are **not one message sent twice**. Without the line 108 received twice they have 85 and 80 groups, which are the counts in their
   own headers. Address, date and close agree; the middles differ.
-- Catalogue 10628 (lower grid of report 107) is in the same key; 59% of report 107 reads.
+- Catalogue 10628 (lower grid of report 107) is in the same key; 68% of report 107 reads.
 - ATH is not shown to be Athens. ATH no. 57 of 13 February (654/1 p. 40) opens "начрад Астрахан...", which points to Astrakhan.
 
 ## Remaining gaps
 
-- Unknown entries, with their alphabetical neighbours: 140, 241, 256, 514, 549, 597, 602, 659, 738, 750, 903, 999, 123.
+- Unknown entries, with their alphabetical neighbours: 123, 140, 241, 514, 549 (begins with о), 597, 659, 738, 750, 770, 903, 999.
 - After "представител-" the reports have 8329 9322 .097 and 7329 3322 0977. 8329 = ин and 3322 = 773 are taken, because catalogue 6992 has
   "ин - 773 - рад" and 773 lies between "сообщите" and "срочн": "инсп[ра]дио". "ра" itself is not in the groups.
 - More glossed sheets of any date in 1920 would fill these, since the book does not change.
@@ -72,8 +74,8 @@ copy and 6975 in the second; 0975 is used. The first group of that line is `644.
 ## Files
 
 `transcription.txt`, `repairs.tsv`, `key.txt`, `book.tsv`, `decode.py` (writes `decryption.txt`), `reading.md`, `translation.md`, `search/`
-(solver, controls, the training messages), `WORKLOG.md`. The July 1920 messages of catalogue 6983, 6987, 6988 and 6992 read with the same book:
-`targets/sovcode-july1920/`.
+(solver, controls, the training messages), `WORKLOG.md`. Other messages of 1920 read with the same book: `targets/sovcode-may1920/`,
+`targets/sovcode-july1920/`, `targets/sovcode-aug1920/`.
 
 ## Prior work
 

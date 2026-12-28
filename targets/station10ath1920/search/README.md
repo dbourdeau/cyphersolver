@@ -14,15 +14,13 @@ Runs of 28 December 2026 (24 restarts, 300,000 steps):
 
 | Text | Tables | Best | Restarts among the six best with that key | Next different key |
 |---|---|---|---|---|
-| target | all | 135.23 | 6 of 6 | below the six listed |
-| self | without BRZ | 104.78 | 1 of 6 | 38.43 |
-| F43 | without F43 | 112.53 | 3 of 6 | 60.40 |
-| F47 | without F47 | 118.60 | 3 of 6 | 71.52 |
-| shuffled0 | all | -14.40 | 1 of 6 | -20.63 |
-| shuffled1 | all | -5.56 | 1 of 6 | -11.94 |
-| shuffled2 | all | -18.21 | 1 of 6 | -18.76 |
-| shuffled3 | all | -11.23 | 1 of 6 | -15.32 |
-| shuffled4 | all | -7.53 | 1 of 6 | -13.34 |
-| shuffled5 | all | -22.01 | 1 of 6 | -23.28 |
+| target | all | 148.14 | 6 of 6 | below the six listed |
+| self | without BRZ | 127.32 | 1 or more | 36.35 |
+| F43 | without F43 | 117.62 | 6 of 6 | below the six listed |
+| F47 | without F47 | 145.78 | 6 of 6 | below the six listed |
+| shuffled0-5 | all | -14.9, -12.3, -22.4, -9.0, -17.8, -17.3 | | |
 
-The book had one entry fewer (773) in these runs than it has now.
+These are the runs with the present book and 45 lines of known messages. With the first book (two September page labels swapped, 23 messages) the
+same keys came out: target 135.23, self 104.78, F43 112.53 (next 60.40), F47 118.60 (next 71.52), shuffled -5.6 to -22.0.
+
+The August 1920 key (`../../sovcode-aug1920`) was found with the same program; its runs are in that folder's NOTES.md.

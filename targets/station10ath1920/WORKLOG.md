@@ -19,3 +19,5 @@
 - 2026-12-28 Repaired one-digit errors where the page table or the parallel report allows it (`repairs.tsv`). Result 76% of 165 groups: partial.
 - 2026-12-28 Entry 773 = "сп" found through catalogue 6992; this closes "представител- инсп[ра]дио" in both reports.
 - 2026-12-28 Tried and failed: the first two groups; the signature. Web search for a staff at Millerovo: nothing.
+- 2026-12-28 Second pass on the book with more glossed sheets: two September page labels were swapped; corrected, about 60 entries changed or added.
+  All decodes and controls run again. Target 82% of 165 groups with repairs (was 76%).
