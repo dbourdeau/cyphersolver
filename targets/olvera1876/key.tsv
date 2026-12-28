@@ -1,35 +1,39 @@
-# Reversed-alphabet numerical substitution (1..28) + nomenclator word codes (Col. A. F. Valle, Gen. Rafael Olvera & Minister Ignacio Mejía, May-June 1876)
-# Reversed Spanish alphabet (1=z .. 28=a, with vowels interleaved at 28=a, 26=e, 13=i, 10=o, 6=u).
-# Open nomenclator codes (60, 77, 98, 99, 110, 121, 149, 150, 158, 161, 229, 252, 253, 285, 304) are left unmapped.
+# Reversed-alphabet numerical substitution (1..28) + alphabetical nomenclator word codes (Col. A. F. Valle, Gen. Rafael Olvera & Minister Ignacio Mejía, May-June 1876)
+# Same key as targets/rocha1873 (Andrew Beling, PR #4341): 23=c, 148=la, 150=los, 229=que, 253=se, and 121=fuerza (inferred in rocha1873 from garcia1873, confirmed here).
+# Open codes (25, 60, 77, 98, 99, 110, 129 [sheet slip for 229=que], 149, 158, 161, 252, 285, 304) and obscured token (?) are left unmapped.
 cipher	plain	source
 1	z	11355 p.179 Mejía reply (Martinez: 16-28-9-7-13-14-26-1)
-2	y	11355 p.161 (Reyes: 9-26-2-26-8; y a: 2-28)
+2	y	11355 p.161 (Reyes: 9-26-2-26-8; y a: 2-28), p.179
 3	x	11355 p.179 (existe: 26-3-13-8-7-26)
-5	v	11355 p.161 (Vega), p.178 (Olvera, entrevista), p.179 (viene, visto, Olvera)
-6	u	11355 p.179 (aqui: 28-11-6-13)
-7	t	11355 p.161 (batir, Toliman, Sostenes), p.178 (entrevista), p.179 (trabaja, visto, inteligencia, Martinez)
-8	s	11355 p.161 (salir, Sostenes, Reyes, dragones), p.178 (sobre, entrevista), p.179 (visto)
-9	r	11355 p.161 (salir, batir, Reyes, dragones, para), p.178 (Olvera, sobre, entrevista), p.179 (trabaja, Olvera, Martinez)
-10	o	11355 p.161 (Toliman, Sostenes, dragones), p.178 (Olvera, abandono, enemigo, sobre, con), p.179
+5	v	11355 p.161 (Vega), p.178 (Olvera, entrevista), p.179 (viene, lleve, visto, Olvera)
+6	u	11355 p.179 (aqui: 28-11-6-13; un: 6-14; actual: 23-7-6-28-18)
+7	t	11355 p.161 (batir, Toliman, Sostenes), p.178 (entrevista), p.179 (trabaja, actual, atendidos, visto, inteligencia, Martinez)
+8	s	11355 p.161 (salir, Sostenes, Reyes, dragones), p.178 (sobre, entrevista), p.179 (las, atendidos, los, visto); rocha1873
+9	r	11355 p.161 (salir, batir, Reyes, dragones, para), p.178 (Olvera, sobre, entrevista), p.179 (trabaja, dieron, Olvera, Martinez); rocha1873
+10	o	11355 p.161 (Toliman, Sostenes, dragones), p.178 (Olvera, abandono, enemigo, sobre, con), p.179 (dieron, atendidos, los, visto); rocha1873
 11	q	11355 p.179 (aqui: 28-11-6-13)
-12	p	11355 p.161 (para: 12-28-9-28), p.178 (para: 12-28-9-28)
-13	i	11355 p.161 (salir, batir, Toliman), p.178 (enemigo, entrevista), p.179 (existe, aqui, sin, viene, visto, inteligencia, Martinez)
-14	n	11355 p.161 (Toliman, Sostenes, dragones), p.178 (abandono, enemigo, entrevista, con), p.179
-16	m	11355 p.161 (Toliman), p.178 (enemigo), p.179 (armas, Martinez)
-18	l	11355 p.161 (salir, Toliman), p.178 (Olvera), p.179 (Olvera, inteligencia)
+12	p	11355 p.161 (para: 12-28-9-28), p.178 (para: 12-28-9-28); rocha1873
+13	i	11355 p.161 (salir, batir, Toliman), p.178 (enemigo, entrevista), p.179 (existe, aqui, sin, viene, dieron, atendidos, visto, inteligencia, Martinez); rocha1873
+14	n	11355 p.161 (Toliman, Sostenes, dragones), p.178 (abandono, enemigo, entrevista, con), p.179 (un, sin, viene, dieron, atendidos, inteligencia, con, Martinez); rocha1873
+16	m	11355 p.161 (Toliman), p.178 (enemigo), p.179 (armas, Martinez); rocha1873
+17	ll	11355 p.179 (lleve: 17-26-5-26)
+18	l	11355 p.161 (salir, Toliman), p.178 (Olvera), p.179 (Olvera, actual, las, los, inteligencia); rocha1873
 19	j	11355 p.179 (trabaja: 7-9-28-27-28-19-28)
 20	h	11355 p.179 (he visto: 20-26-5-13-8-7-10)
-22	g	11355 p.161 (Vega, dragones), p.178 (enemigo), p.179 (inteligencia)
-24	d	11355 p.161 (dragones), p.178 (abandono), p.179 (de: 24-26)
-25	c	11355 p.178 (con: 25-10-14), p.179 (inteligencia, con)
-26	e	11355 p.161 (en, Sostenes, Vega, Reyes, dragones), p.178 (Olvera, enemigo, sobre, entrevista), p.179
+22	g	11355 p.161 (Vega, dragones), p.178 (enemigo), p.179 (inteligencia); rocha1873
+23	c	targets/rocha1873 (Andrew Beling); 11355 p.178 (con: 23-10-14), p.179 (actual: 23-7-6-28-18; inteligencia, con)
+24	d	11355 p.161 (dragones), p.178 (abandono), p.179 (dieron, atendidos, de); rocha1873
+26	e	11355 p.161 (en, Sostenes, Vega, Reyes, dragones), p.178 (Olvera, enemigo, sobre, entrevista), p.179; rocha1873
 27	b	11355 p.161 (batir), p.178 (abandono, sobre), p.179 (trabaja)
-28	a	11355 p.161 (batir, Toliman, Vega, dragones, para), p.178 (Olvera, abandono, entrevista), p.179
+28	a	11355 p.161 (batir, Toliman, Vega, dragones, para), p.178 (Olvera, abandono, entrevista), p.179; rocha1873
 29	al	11355 p.161 (ordene al coronel Reyes), p.178 (y aun al Gral. Olvera), p.179 (al Gral. Olvera)
 64	coronel	11355 p.161 (ordene al coronel Reyes; confirmed by Mejía's clear reply 'coronel Reyes')
-76	de	11355 p.161 (de [150] dragones), p.178 (antes de que el enemigo)
+76	de	11355 p.161 (de los dragones), p.178 (antes de [que] el enemigo)
 95	el	11355 p.178 (el Gral. Olvera; el enemigo), p.179 (el Gral. Olvera)
-127	gral	11355 p.178 (el Gral. Olvera x2), p.179 (el Gral. Olvera x2)
-129	que	11355 p.178 (antes de que el enemigo)
-148	la	11355 p.178 (abandono la Sierra), p.179
+121	fuerza	targets/rocha1873 (inferred from garcia1873); confirmed by 11355 p.179 ('la fuerza que he visto ... pues no tiene ni aspecto de fuerza regularizada')
+127	gral	11355 p.178 (el Gral. Olvera x2), p.179 (el Gral. Olvera x2, Gral.)
+148	la	targets/rocha1873 (Andrew Beling); 11355 p.178 (abandono la Sierra), p.179 (la fuerza que he visto)
+150	los	targets/rocha1873 (Andrew Beling); 11355 p.161 (de los dragones)
+229	que	targets/rocha1873 (Andrew Beling); 11355 p.161 (que [99] en Toliman; que [285]), p.179 (que trabaja sin; que [158]; que se las lleve; que he visto)
+253	se	targets/rocha1873 (Andrew Beling); 11355 p.179 (se [149] dieron; que se las lleve)
 308	una	11355 p.178 (Tuvo una entrevista con Dn. Joaquin Martinez)

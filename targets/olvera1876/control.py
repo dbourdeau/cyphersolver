@@ -90,7 +90,7 @@ def load_letter_key() -> tuple[list[str], list[str]]:
         if parts[0].strip() == "cipher":
             continue
         c, p = parts[0].strip(), parts[1].strip()
-        if len(p) == 1:
+        if c.isdigit() and int(c) <= 28:
             syms.append(c)
             vals.append(p)
     return syms, vals
