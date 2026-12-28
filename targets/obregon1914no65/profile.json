@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "target": "obregon1914no65",
+  "title": "General Álvaro Obregón, Mexico City, to Venustiano Carranza, no. 65, a plan to give up the capital to Villa, 16 October 1914",
+  "documents": [
+    {
+      "id": "ahsedena-481-5-315-3-p155-157",
+      "read": "read",
+      "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.5/315, vol. 3, PDF pp. 155-157",
+      "date": "16 October 1914",
+      "year": 1914,
+      "country": "Mexico",
+      "route": "Mexico City -> Carranza headquarters",
+      "places": {
+        "from": "Mexico City",
+        "to": "Mexico"
+      },
+      "language": "Spanish",
+      "pages": 3,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Typed telegram (no. 65, 3 sheets) with hyphen-separated two-digit numbers interleaved with clear Spanish; no contemporary decipherment."
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Memórica México (AHSEDENA exp. XI/481.5/315, vol. 3, PDF pp. 155-157)",
+        "image_quality": "good"
+      },
+      "length": {
+        "tokens": 976,
+        "unit": "code groups",
+        "measured": true,
+        "file": "ciphertext.txt"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Four-alphabet homophonic two-digit numerical substitution (01-99, 74 distinct codes in use), interleaved with clear Spanish",
+    "symbol_kind": "digits",
+    "distinct_symbols": 74,
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "diacritics": {
+      "used": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Not in DECODE, Cryptiana, Lasry WWI Cipher Repository, or Bernardo Montalvo's AHSEDENA index; catalogue #13047.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "first_date": "2026-12-28",
+    "last_date": "2026-12-28",
+    "human_role": "Target selection and quality standards; AI agent visually transcribed all 3 pages, recovered all 74 two-digit homophonic codes, and ran statistical and mechanical replay controls.",
+    "models": [
+      "Gemini (Antigravity)"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "Visually transcribed all 93 cipher runs (976 two-digit numbers, 74 distinct) from Memórica scans of exp. XI/481.5/315, vol. 3, PDF pp. 155-157.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "solver",
+      "technique": [
+        "crib testing",
+        "key-structure hypothesis"
+      ],
+      "what": "Recovered all 74/74 distinct two-digit codes (976/976 tokens = 100%) across all 4 homophonic alphabets.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "control",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "5,000-trial permutation null control (control.py) on es-modern 4-gram LM: real = -1.537481 vs null mean = -5.203731 (sd = 0.315639, z = +11.62, 0/5000 exceedances, p = 0.000200).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Mechanical replay (docs/_replay.py) reproduces all 93 runs with 0.0% unmarked differences.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "All 74/74 distinct two-digit codes (976/976 tokens = 100%) recovered from ciphertext patterns and clear-Spanish context.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "All 976 cipher numbers (74 distinct) mapped and all cipher words read; 0.0% unmarked differences in replay.json.",
+    "first_break": true,
+    "verification": [
+      "statistical test",
+      "key confirms"
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-28",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): transcription from AHSEDENA Memórica scans (exp. XI/481.5/315 vol. 3 pp. 155-157), 74-code homophonic key recovery, reading, translation, control.py, and replay."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "ahsedena-481-5-315-3-p155-157",
+        "label": "16 Oct 1914, Gen. Álvaro Obregón to Venustiano Carranza, no. 65 (exp. XI/481.5/315, vol. 3, pp. 155-157)",
+        "transcription": "ciphertext.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "es",
+        "state": "read",
+        "cipher_words": 152,
+        "holes": 0,
+        "summary": "Gen. Álvaro Obregón urges Carranza not to abandon Mexico City immediately, proposing a 40-day phased withdrawal to Puebla while Obregón moves via Salina Cruz and Manzanillo to Guadalajara, predicting that once Villa, Zapata, and Ángeles occupy the capital their coalition will fracture politically and collapse."
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "provenance": "contributed",
+    "fraction_read_unit": "words",
+    "validation": {
+      "date": "2026-12-28",
+      "model": "Spanish 4-gram LM (es-modern)",
+      "file": "decryption.txt",
+      "tokens": 976,
+      "types": 74,
+      "tokens_per_type": 13.189,
+      "score": -1.537481,
+      "nulls": {
+        "shuffled_74_codes": {
+          "n": 5000,
+          "mean": -5.203731,
+          "sd": 0.315639,
+          "max": -4.011267,
+          "z": 11.62,
+          "p": 0.0002
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000-trial random permutation of the 74 mapped codes in key.tsv (control.py): z = +11.62, 0/5000 exceedances, p = 0.000200."
+    }
+  }
+}
