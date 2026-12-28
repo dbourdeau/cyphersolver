@@ -14,6 +14,22 @@
    ],
    "rows": [
     {
+     "target": "**A scribe's name in turned capitals**, Karlsruhe, Badische Landesbibliothek, Cod. Donaueschingen 77, p. 247 (not a catalogue entry; found in the Voynich by-products sweep)",
+     "date": "about 1470",
+     "landed": "28 Dec 2026",
+     "extent": "complete (one word, 7 signs)",
+     "result": "**Key recovered from ciphertext-only**: seven red signs under a closing note are Latin capitals mirrored, turned over or decorated, and give CRISPVS, probably the scribe’s name in Latin form. Of 20,698 seven-letter Latin and German forms only *crispus* fits the shapes, and made-up rows with the same freedom hit a word in 16 of 20,000 tries. The second and sixth letters rest on their shape and on the word. The scribe was not identified, and no person has checked it.",
+     "where": "[`targets/donaueschingen77/`](targets/donaueschingen77/)"
+    },
+    {
+     "target": "**Giovan Gioacchino da Passano (London) → Francis I**, BnF Français 3014 f. 80r–v and, shorter, Clairambault 331 f. 157 (catalogue 281)",
+     "date": "5 Mar 1530",
+     "landed": "23 Sept 2026; fuller copy 28 Dec 2026",
+     "extent": "complete (404 of 423 cipher words sure, 95.5%)",
+     "result": "**Key recovered from ciphertext-only** in September 2026 from the 402 signs of an eighteenth-century copy that leaves out the last page of cipher. The sender’s own copy, found on 27 Dec 2026, has all 1,870 signs, and the same key reads the 32 lines it had never seen: 1,403 of 1,469 new signs keep their value (95.5%). It corrected two values (9 without a dot is e, T is ss) and the date, 5 March with an addition of 15 March. The letter lists about 750,000 scudi in goods and revenues that Henry VIII has from Wolsey; Wolsey secretly tells the French that Henry has little money put by and will not spend it on a war with them unless forced; Henry is said to have named lords who can raise men in the counties, against risings or a foreign attack. Sixteen words carry one letter changed by hand, and three signs met once (Emperor, peace, war) are read by the sense. No earlier reading found; no person has checked it.",
+     "where": "[`targets/joachim1530/`](targets/joachim1530/) · [write-up](https://cyphersolver.com/joachim1530.html)"
+    },
+    {
      "target": "**What the mother-in-law owes: seven lines in altered Greek letters**, Munich, BSB, Cod.graec. 288, last page (lead 12844; not a catalogue entry)",
      "date": "undated, in a 15th-century book",
      "landed": "28 Dec 2026",
@@ -978,7 +994,7 @@
      "date": "16th century",
      "landed": "24 Dec 2026",
      "extent": "complete (6 of 7 cipher words; short-text rule)",
-     "result": "**Key recovered from ciphertext-only**: one sign for one letter, 33 signs, 15 different. The way in was the ten-sign word *gefengknus*, the only one of 43,778 old German word forms that fits its pattern (the contributor’s test, not repeated). The line asks whether the man from Mainz, or a man called Mentzer, will get out of prison; the same question stands in plain German on f. 87v, found afterwards. Too short for the statistical test. The signs were not compared with the scan by us. A second AI reading by Brice Dudout agrees on 32 of 33 signs (issue #4628). Open: the name, *Mentzer*, with one sign half lost and two that occur only there.",
+     "result": "**Key recovered from ciphertext-only**: one sign for one letter, 33 signs, 15 different. The way in was the ten-sign word *gefengknus*, the only one of 43,778 old German word forms that fits its pattern (the contributor’s test; a second list of 20,926 ten-letter forms leaves only its spellings). The line asks whether the man from Mainz, or a man called Mentzer, will get out of prison; the same question stands in plain German on f. 87v, found afterwards. Too short for the statistical test. All 33 signs were compared with the scan on 28 Dec 2026 and agree. A second AI reading by Brice Dudout agrees on 32 of 33 signs (issue #4628). Open: the name, *Mentzer*, with one sign half lost and two that occur only there.",
      "where": "[`targets/heidelberg844/`](targets/heidelberg844/) · [write-up](https://cyphersolver.com/heidelberg844.html)"
     },
     {
@@ -1185,8 +1201,8 @@
      "target": "**Two coded lines in Cod. Lichtenthal 77**, Karlsruhe, Badische Landesbibliothek, f. 246v (found and contributed by Luca Di Santo, issue #3486; not a catalogue entry)",
      "date": "15th century",
      "landed": "24 Dec 2026",
-     "extent": "partial (9 of 16 words, 56.2%)",
-     "result": "**Key recovered from ciphertext-only** for the second line: each vowel is written as the next letter, the common medieval rule, and all nine words come out: *das muies got er barmen uon huß zu huß*, “May God have mercy on it, from house to house”. The first line, seven words in 26 invented signs of about 13 kinds, is not deciphered: the contributor’s pattern test leaves 54 fits, which agree only in *du*, *und dir* and *ander*. An AI agent compared line 2 with the scan; the signs of line 1 were not settled one by one.",
+     "extent": "partial (13 of 16 words, 81.2%)",
+     "result": "**Key recovered from ciphertext-only** for the second line: each vowel is written as the next letter, the common medieval rule, and all nine words come out: *das muies got er barmen uon huß zu huß*, “May God have mercy on it, from house to house”. The first line, seven words in 26 invented signs, is probably *du liebest mir und dir ein ander*, “you are dear to me, and to you another”, as the contributor proposed: on 28 Dec 2026 its signs were compared one by one with the scan, and a search over old German with controls found it again. *liebest*, *mir* and *ein* stay open.",
      "where": "[`targets/lichtenthal77/`](targets/lichtenthal77/) · [write-up](https://cyphersolver.com/lichtenthal77.html)"
     },
     {
@@ -3620,14 +3636,6 @@
      "extent": "complete",
      "result": "Both short passages; all 125 cipher tokens proposed, 119/125 (95.2%) excluding six tentative assignments. Homophonic key rebuilt by annealing and image resegmentation. The world ending or the king dying by September, and Ponte/Aponte with Escudero. No independent key; punctuation and name segmentation editorial. Previously the last item listed undeciphered in Tomokiyo’s es. 336 list after Lasry’s 2023 solutions (ff. 69/81 printed keys, f. 101 interlinear decipherment, f. 148 near-monoalphabetic); Devos 1950 full tables not obtained.",
      "where": "[`targets/segura1596/`](targets/segura1596/) · [write-up](https://cyphersolver.com/segura1596.html)"
-    },
-    {
-     "target": "Giovan Gioacchino da Passano (attributed), London → Francis I, BnF Clairambault 331 ff. 156–157 (catalogue 281, class C)",
-     "date": "15 Mar 1530 (copy heading)",
-     "landed": "23 Sept 2026",
-     "extent": "partial",
-     "result": "**Read bar, 24 Oct 2026** (a document counts as read only when 95% of its words read as sense): read in part; the account (Clairambault 331 ff. 156–157) reads at 91.0% of words, under 95%. **Surviving account deciphered.** Dotted re-transcription overturned the failed attempt: cash, credits, annual revenues, jewels, gold/silver vessels, furnishings, Winchester, St Albans and York. 395/402 signs assigned; 386/402 coherent (96.0%) after 13 explicit emendations. Three rare signs remain open; a page and three lines omitted by the historical copyist are absent and unread, outside the denominator. Partial key; no independent plaintext.",
-     "where": "[`targets/joachim1530/`](targets/joachim1530/) · [write-up](https://cyphersolver.com/joachim1530.html)"
     },
     {
      "target": "**Unknown Catholic gentleman of the Agenais → the connétable de Montmorency**, \"Mémoire en chiffre du XIIe decembre 1560\", BnF fr. 3157 no. 67, ff. 152r–156v (catalogue gives f. 158; Gallica btv1b90598645 views 153–158; catalogue 276, class C)",
@@ -9225,6 +9233,22 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**The answers of an Ottoman riddle book in swapped letters**, Ankara, Adnan Ötüken İl Halk Kütüphanesi, 06 Hk 3655 (not a catalogue entry)",
+     "date": "20 Sept 1801",
+     "landed": "28 Dec 2026",
+     "extent": "complete (90 of 92 headings)",
+     "result": "**Read with the known kemsalâ key** (k-m, ṣ-lâ, l-h, d-r, s-ʿ, a-w, ḥ-ṭ change places; dotted letters stay): the red headings above the riddles are their answers. 90 of 92 read; one name (Bâlî?) is uncertain and one word unread. The book's own index of answers, all but four of its 203 entries, is in the same key; it agrees letter for letter with 65 of 82 headings in tree script (random keys: at best 43 in 5,000) and 31 of 43 in digits. The key is in Egüz 2010 and al-Qalqashandî. Anbar's thesis on the book (2016) says the coded words could not be solved. Not checked by a reader of Ottoman Turkish.",
+     "where": "[`targets/ankara3655/`](targets/ankara3655/) · [write-up](https://cyphersolver.com/ankara3655.html)"
+    },
+    {
+     "target": "**The answers of an Ottoman riddle book in dotted digits**, Ankara, Adnan Ötüken İl Halk Kütüphanesi, 06 Hk 3655 (not a catalogue entry)",
+     "date": "20 Sept 1801",
+     "landed": "28 Dec 2026",
+     "extent": "complete",
+     "result": "**Read with the known abjad digits, dots for zeros** (in print since Hammer 1806): 45 of 45 headings, 277 numbers, from coffee and henna to pilav and yoghurt. The book's index, in another cipher, agrees letter for letter at 31 of 43 (one without its last word); shuffled values reach at most 2 in 5,000 trials. The riddle of one answer, chestnut, does not seem to fit. Anbar's thesis on the book (2016) says the coded words could not be solved. Not checked by a reader of Ottoman Turkish.",
+     "where": "[`targets/ankara3655digits/`](targets/ankara3655digits/) · [write-up](https://cyphersolver.com/ankara3655digits.html)"
+    },
     {
      "target": "**Secrets for Qasim (Asrār-i Qāsimī), hidden words of Ḥusayn Vāʿiẓ Kāshifī's book of tricks**, Paris, BULAC, MS.PERS.110 (not a catalogue entry)",
      "date": "composed 1501–02; copy of 1808 or about 1834",

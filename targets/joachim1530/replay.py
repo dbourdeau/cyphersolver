@@ -1,37 +1,46 @@
-"""Adapter for docs/_replay.py: key.json's alphabet applied to ciphertext_rechecked.txt, against clair331_reading.md.
+"""Adapter for docs/_replay.py: fr3014/key.json applied to fr3014/ciphertext.txt, against fr3014/reading.md.
 
-The decode rule is decode.py's literal one (reading_literal.txt): one sign, one alphabet value; D, Q and S2 have no
-value in key.json (open codes). key.json's 13 local emendations are not applied: the reading prints each as a letter
-in [ ], so they show as marked differences. The account is one run (the reading joins the sixteen cipher lines into
-paragraphs). The clear amounts in the margin (Roman numerals with a raised m, "scuti", "[m/m notation]", the
-"Somma" line) have no sign in the transcription and are left out of the reading. In the reading [D], [Q], [S2] are
-holes; [partite] (the copy's "parutite") and [?dese] keep their letters in [ ] and compare as marked or as they stand.
-The cipher writes no word division, so words are counted over the reading.
+Since 28 Dec 2026 the text of record is the contemporary copy BnF Français 3014 f. 80r-v, which is complete. (Until then
+the adapter compared key.json with the shorter Clairambault 331 copy; that result is in NOTES, "Key replay (1 Dec 2026)".)
+One sign, one value. The 16 hand changes of fr3014/key.json are not applied: the reading prints each as a letter in [ ].
+The code signs D, Q1 and S2 have a value (each met more than once); S8, Q4 and Qs occur once each, so they have none here
+and are holes in the reading (⟨... ?⟩). The clear sums (Roman numeral with M above, "scuti", "Summa") are left out of both.
+The manuscript leaves gaps between words; a word broken at a line end (",") is joined.
 """
 import os, re, json
 
-HERE = os.path.dirname(os.path.abspath(__file__))
-DIVIDED = False
+HERE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fr3014')
+DIVIDED = True
 POLYPHONY = {}
-SOURCES = {'key': 'key.json (alphabet)', 'transcription': 'ciphertext_rechecked.txt', 'reading': 'clair331_reading.md'}
+SOURCES = {'key': 'fr3014/key.json', 'transcription': 'fr3014/ciphertext.txt', 'reading': 'fr3014/reading.md'}
 
 
 def mechanical():
-    alpha = json.load(open(os.path.join(HERE, 'key.json'), encoding='utf8'))['alphabet']
-    word = []
-    for s in open(os.path.join(HERE, SOURCES['transcription']), encoding='utf8'):
-        if s.startswith('#'):
+    key = json.load(open(os.path.join(HERE, 'key.json'), encoding='utf8'))
+    val = dict(key['alphabet'])
+    val.update({k: c['meaning'] for k, c in key['codes'].items() if c['grade'] == 'I'})
+    words, carry = [], None
+    for s in open(os.path.join(HERE, 'ciphertext.txt'), encoding='utf8'):
+        if s.startswith('#') or not s.strip():
             continue
-        for sign in s.split():
-            word.append((sign, alpha.get(sign)))
-    return [('clair331', [word])]
+        for w in s.split(':', 1)[1].split('|'):
+            w = w.split()
+            if w[0].startswith('{'):
+                continue
+            broken = w[-1] == ','
+            word = (carry or []) + [(t, val.get(t)) for t in w if t != ',']
+            carry = None
+            if broken and w is not None and s.rstrip().endswith(','):
+                carry = word
+            else:
+                words.append(word)
+    return [('fr3014', words)]
 
 
 def reading():
-    t = open(os.path.join(HERE, SOURCES['reading']), encoding='utf8').read().split('## Reading', 1)[1]
-    t = t.split('Somma:')[0]
-    t = re.sub(r'\[(D|Q|S2)\]', ' # ', t)
-    t = re.sub(r'\[m/m notation\]', ' ', t)
-    t = re.sub(r'\b[MDCLXVI]+ᵐ?\s+scuti\b', ' ', t)
-    t = re.sub(r'\bscuti\b', ' ', t)
-    return {'clair331': ' '.join(t.split())}
+    t = open(os.path.join(HERE, 'reading.md'), encoding='utf8').read().split('## Reading', 1)[1]
+    t = t.split('## In clear')[0].split('\n', 1)[1]
+    t = re.sub(r'⟨[^⟩]*\?⟩', ' # ', t)
+    t = re.sub(r'\b[MDCLXVI]+ᴹ\s*scuti', ' ', t).replace('Summa', ' ').replace('.\n', '\n')
+    t = re.sub(r'[⟨⟩]', '', t)
+    return {'fr3014': ' '.join(t.split())}
