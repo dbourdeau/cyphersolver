@@ -26,13 +26,13 @@
   <dt>How it was deciphered</dt><dd>By a computer search on the letters of FT 1132. The same key then opened FT 1140.</dd>
   <dt>What it says</dt><dd>The <i>Baleares</i> is sunk. Four British destroyers have picked up ten officers and 350 men, who are being landed at Palma.</dd>
   <dt>Still open</dt><dd>Six words have one or two wrong letters in the log. Their sense is clear.</dd>
-  <dt>Credit</dt><dd>Bryce Adams, with Antigravity (Gemini): key, transcription, reading and translation (<a href="https://github.com/dbourdeau/cyphersolver/issues/4533" rel="noopener">issue #4533</a>).</dd>
+  <dt>Credit</dt><dd>Bryce Adams, with Antigravity (Gemini): key, transcription, reading and translation (<a href="https://github.com/dbourdeau/cyphersolver/issues/4533" rel="noopener">issue #4533</a>). The catalogue entry and a first transcription were made in this project.</dd>
 </dl>
 </div>
 
 <h2 id="says"><span class="num">01</span> What the messages say</h2>
 <figure data-credit="US National Archives, RG 242, T1022, roll 3414, frame 44, via catalog.archives.gov (use unrestricted)"><img src="u35baleares1938_log.jpg" alt="Typed page of a radio log with four-letter groups, beginning aiid rjdg zwvc" width="1100" height="794" loading="lazy"><figcaption>FT 1132 in the typed extract from the radio log of the <i>Admiral Scheer</i>. The groups <i>aiid rjdg</i> at the start and the end are the indicator; the message lies between them.</figcaption></figure>
-<p>The heavy cruiser <i>Baleares</i> of the Spanish Nationalists was sunk in the night of 5 to 6 March 1938 off Cape Palos. U 35 passed on a report by &ldquo;Strauch&rdquo;. We do not know who that was. The report is in two parts, and names and figures are sent twice. In English:</p>
+<p>The heavy cruiser <i>Baleares</i> of the Spanish Nationalists was sunk in the night of 5 to 6 March 1938 off Cape Palos. U 35 passed on a report by &ldquo;Strauch&rdquo;. We do not know who that was. The report is in two parts, and the figures and some of the names are sent twice. In English:</p>
 <blockquote><p>&ldquo;Strauch&rdquo; reports: A. &ldquo;Baleares&rdquo; sunk at 06.40 in grid square HV 2328. B. Four British destroyers have so far recovered ten officers and 350 men. Continued.</p>
 <p>Disembarkation takes place in Palma. C. &ldquo;Canarias&rdquo; and &ldquo;Cervera&rdquo; arrive at Palma on 6 March at midday.</p></blockquote>
 <p>The <i>Canarias</i> and the <i>Cervera</i> were two other cruisers.</p>
@@ -41,7 +41,7 @@
 <p>The extract from the log was made because of a complaint. On 15 March the naval command in Berlin wrote to the commander off Spain (<a href="https://catalog.archives.gov/id/338986211?objectPage=39" rel="noopener">frames 39 and 40</a>). It had the news only at 21.00 on 6 March, later than the air ministry, the German news agency and even the foreign press.</p>
 <ul>
 <li>The messages carry the times 11.32 and 11.40. By the log, U 35 called the <i>Admiral Scheer</i> only at 15.11, almost four hours later.</li>
-<li>The officer who enciphered them had used <b>wrong plug connections</b> (&ldquo;mit falscher Steckerverbindung&rdquo;), so that U 35 had to be asked to check them.</li>
+<li>The letter says that the officer who enciphered them had used <b>wrong plug connections</b> (&ldquo;mit falscher Steckerverbindung&rdquo;), and that U 35 had to be asked to check them.</li>
 </ul>
 <p>The commander answered from Palermo on 7 April (<a href="https://catalog.archives.gov/id/338986211?objectPage=42" rel="noopener">frames 42 and 43</a>). The answer blames a copying error when the key papers were passed between U 35 and its &ldquo;Partner&rdquo;, and bad weather, which had forced the submarine to anchor.</p>
 <p>The command puts the sinking at about 04.00, but the message has 0640 before the grid square. The file does not explain the difference.</p>
@@ -56,7 +56,8 @@
 <tr><td>Start, FT 1132</td><td>VSZ</td></tr>
 <tr><td>Start, FT 1140</td><td>QYB</td></tr>
 </table>
-<p>These are the settings that U 35 used. If the letter from Berlin is right, the plugs are not the ones laid down for that day. The letter does not say what was wrong with them.</p>
+<p>The reflector, the wheels, the plugs and the right-hand ring (Y) are those that U 35 used. The two A are only a convention: with the start moved to match, any left-hand ring and 15 of the 26 middle rings give the same two texts, so the messages cannot show which ones were set.</p>
+<p>If the letter from Berlin is right, the plugs are not the ones laid down for that day. The letter does not say what was wrong with them.</p>
 <p>In the text X is a stop and J a quotation mark. Figures stand between two Y and are written with the top row of the keyboard: Q is 1, W is 2, and so on to P, which is 0. So YETPY is 350.</p>
 <p>The navy hid the start position in the two indicator groups with the help of secret tables. We do not have the tables of 1938, so we cannot say how <i>aiid rjdg</i> leads to VSZ.</p>
 
@@ -80,12 +81,12 @@
 <li><b>A second machine.</b> We wrote our own small Enigma program. It gives the same text for both messages.</li>
 <li><b>A second message.</b> Wheels, rings and plugs come from FT 1132 alone, and they give German in FT 1140 too.</li>
 <li><b>All start positions.</b> With wheels, rings and plugs fixed, we ran all 17,576. For FT 1132, VSZ comes first by the index of coincidence, with 0.0612 against 0.0487 for the next. FT 1140 is short, and there QYB is only second, with 0.0529 against 0.0531. But QYB is the one that gives German.</li>
-<li><b>The scans.</b> An AI model compared every group of both messages with the scans and found no difference. The reading was reviewed by an AI model; no person has checked it.</li>
+<li><b>The scans.</b> An AI model compared every group of both messages with the scans, at reduced size, and found no difference. The reading was reviewed by an AI model; no person has checked it.</li>
 </ul>
 <p>We found no earlier decipherment, but we made only one web search.</p>
 
 <h2 id="open"><span class="num">06</span> What is still open</h2>
-<p>Ten letters in the log do not fit the key. Five times the log has <i>y</i> where <i>g</i> fits. The typist made the same slip in the indicator on frame 45, with <i>rjdy</i> for <i>rjdg</i>. Two of the ten letters touch only a quotation mark. The others damage six words, which we count as not read:</p>
+<p>Ten letters in the log do not fit the key. Five times the log has <i>y</i> where <i>g</i> fits. By Bryce Adams&rsquo;s report the typist made the same slip in the indicator on frame 45, with <i>rjdy</i> for <i>rjdg</i>. Two of the ten letters touch only a quotation mark. The others damage six words, which we count as not read:</p>
 <ul>
 <li>FT 1132: <i>haben</i>, <i>Offiziere</i></li>
 <li>FT 1140: <i>Ausschiffung</i>, <i>und</i>, the third <i>Palma</i>, the second <i>6.3.</i></li>

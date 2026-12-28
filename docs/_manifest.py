@@ -6938,6 +6938,11 @@ PAGES = [
          blurb='The administrator of Suzana knows of no unusual events at S. Domingos and is going there to find out. Seven groups from a printed Portuguese code book of 1890, used here with its printed page numbers, as Vincent Johansson recognised. Six of seven groups are sure. The page was not seen by the project.',
          quote='&ldquo;N&atilde;o me consta ter havido acontecimento[s] anorma[is]&rdquo;',
          rights='Text only: the page (Casa Comum, INEP Guinea-Bissau, 10429.111) is linked, not reproduced; copy of the text, book and page rule by Vincent Johansson (issue #3722, MIT licence)'),
+    dict(slug='u35baleares1938', footer_date='December 2026', label='U 35 on the Baleares 1938', year='6 March 1938', y=1938.18, place='U 35 &rarr; Admiral Scheer', st='partial', stt='key recovered from the ciphertext alone, partial',
+         title='U 35 reports the sinking of the Baleares, 6 March 1938',
+         blurb='The submarine U 35 tells the Admiral Scheer that the Spanish cruiser Baleares is sunk and that British destroyers have picked up 360 survivors. The Enigma key was found from the letters alone and gives 30 of 36 words. Berlin complained afterwards that the messages had been enciphered with the wrong plugs. Contributed by Bryce Adams.',
+         quote='Vier engl. Zerst&ouml;rer haben bis jetzt zehn Offiziere, 350 Mann geborgen',
+         rights='Images: National Archives (USA), RG 242, T1022 roll 3414, via catalog.archives.gov (use unrestricted); key, transcription and reading by Bryce Adams, CC BY 4.0 (issue #4533)'),
     dict(slug='sanzi1938', footer_date='December 2026', label='The 三字密碼 and its quotient table 1938', year='October 1938', y=1938.83, place='Chiang Kai-shek papers', st='found', stt='explained',
          title='The 三字密碼 (&ldquo;three-character code&rdquo;) and its quotient table, Chiang Kai-shek papers, October 1938',
          blurb='Instructions for a 1938 code, filed with Guo Chan&rsquo;s telegram to Chiang Kai-shek of 31 October (Academia Historica 002-080102-00083-004): the telegram in standard telegraph code is run together as one number and divided by an agreed divisor, and the remainder is sent with a table reference for the quotient in a 商數表. Andrew Beling, with AI agents, rebuilt the three worked examples from their cipher side with the filed table, 13 of 13 characters; the frozen control bound failed and is kept as failed. The filed table is a specimen, and no telegram in the system has been found.',
@@ -8255,6 +8260,7 @@ IMAGES['zhongxun1939'] = None
 IMAGES['zuniga1575'] = ('zuniga1575_f597r.jpg', 'Three lines of cipher signs with vowel marks, f. 597r', 'Biblioteca Nacional de Espa&ntilde;a, Mss/783, f. 597r, CC BY 4.0; crop by Carlos Ortega (coforfe)')
 IMAGES['wangqinquan1933'] = None
 IMAGES['sanzi1938'] = None
+IMAGES['u35baleares1938'] = ('u35baleares1938_log.jpg', 'FT 1132 in the radio log of the Admiral Scheer, 6 March 1938', 'US National Archives, RG 242, T1022, roll 3414, frame 44, via catalog.archives.gov (use unrestricted)')
 IMAGES['fengyuxiang1931'] = None
 IMAGES['obregon1923'] = None
 IMAGES['gutierrez1923'] = None

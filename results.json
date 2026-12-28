@@ -14,6 +14,14 @@
    ],
    "rows": [
     {
+     "target": "**U 35 → Admiral Scheer on the sinking of the cruiser Baleares**, two naval Enigma messages, NARA, RG 242, T1022, roll 3414, frames 44–45 (catalogue 12042; contributed by Bryce Adams, issue #4533)",
+     "date": "6 Mar 1938",
+     "landed": "28 Dec 2026",
+     "extent": "partial (30 of 36 words, 83.3%)",
+     "result": "**Key recovered from ciphertext-only**: naval Enigma, reflector B, wheels III II I, rings AAY (only the right ring is fixed by the messages), six plugs, found from the 148 letters of FT 1132 by index of coincidence and hill climbing; the same key opens FT 1140. 234 of 244 letters come straight from the key (FT 1132 20 of 22 words, FT 1140 10 of 14); the ten others are slips in the log. The Baleares is sunk, and four British destroyers have picked up ten officers and 350 men, who are landed at Palma. The naval command complained that the messages had been enciphered with wrong plug connections, so these plugs may not be those laid down for the day. FT 1910 of the same evening does not open. A second simulator gives the same text; groups compared with the scans by an AI model; no person has checked the reading.",
+     "where": "[`targets/u35baleares1938/`](targets/u35baleares1938/) · [write-up](https://cyphersolver.com/u35baleares1938.html)"
+    },
+    {
      "target": "**A recipe for the stone in a vowel cipher**, in a Greek astrological book, Berlin, Staatsbibliothek, Ms. Phill. 1577 (gr. 173), f. 137v (contributed by Brice Dudout with Claude agents, PR #4600; not a catalogue entry; lead 12892 names the book)",
      "date": "15th century (the book)",
      "landed": "28 Dec 2026",
@@ -3881,7 +3889,7 @@
      "date": "15th century",
      "landed": "28 Dec 2026",
      "extent": "none (decoded, not read: 6 of 7 cipher words sure, 1 probable)",
-     "result": "**Key recovered based on plaintext from external sources**: 36 signs with 16 values, from the clear text of the same hour in Paris gr. 2316 and the scribe’s own gloss ἐναντίον. The hour is good for love, enmity and {bonds}, and for every hostile matter. Boll (1908) and Nau (1907) had already printed the sense from the parallels; the values of the signs were not found in print. Five values are used once and rest on the sense, and the ending of δεσμὰ does not fit the grammar. The test was not blind; the review did not open the page, and no person who reads Greek has checked it. The cipher on f. 137v is another key (phill1577b). No page.",
+     "result": "**Key recovered based on plaintext from external sources**: 36 signs with 16 values, from the clear text of the same hour in Paris gr. 2316 and the scribe’s own gloss ἐναντίον. The hour is good for love, enmity and {bonds}, and for every hostile matter. Boll (1908) and Nau (1907) had already printed the sense from the parallels; the values of the signs were not found in print, but several books were not opened and DECODE was not queried. Using the text of gr. 2316 as the crib was Daniel Bourdeau’s idea (lead 12892). Five values are used once and rest on the sense, and the ending of δεσμὰ does not fit the grammar. The test was not blind; the review did not open the page, and no person who reads Greek has checked it. The cipher on f. 137v is another key (phill1577b). No page.",
      "where": "[`targets/phill1577/`](targets/phill1577/)"
     },
     {
@@ -11341,7 +11349,7 @@
      "date": "1 Jul 1899",
      "landed": "28 Dec 2026",
      "extent": "none (decoded, not read: 4 of 13 cipher words, 30.8%)",
-     "result": "**Read from existing decipherment**: Didier Müller’s Figaro index already gives a reading, marked “dm”. The key is a Caesar shift of five letters back, as in P.’s notice of 14 October 1899 (figaro1899oct14). *Tr[ès] inq[uiet] ... à Brux[elles]*. The other nine words are abbreviated and expanded in brackets, and *itu* is open. The package adds a transcription from Müller’s crop, a second suggestion for two words and a test: the shift is the best of 26. No person has checked the reading; no write-up.",
+     "result": "**Read from existing decipherment**: Didier Müller’s Figaro index already gives a reading, marked “dm”. The key is a Caesar shift of five letters back, as in P.’s notice of 14 October 1899 (figaro1899oct14). *Tr[ès] inq[uiet] ... à Brux[elles]*. The other nine words are abbreviated; *itu* is one of them and stays open. The package adds a transcription from Müller’s crop, a second suggestion for *tes*, *qrest* and *itu* and a test: the shift is the best of 26. No person has checked the reading; no write-up.",
      "where": "[`targets/figaro1899jul01/`](targets/figaro1899jul01/)"
     },
     {
