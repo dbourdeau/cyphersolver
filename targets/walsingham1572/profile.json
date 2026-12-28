@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "walsingham1572",
- "title": "Walsingham to Burghley, Paris, 20 January 1572/3, letter-book copy, BL Harley MS 260 ff. 398-399 (DECODE R8363, catalogue item 123)",
+ "title": "Walsingham to Burghley, Paris, 20 January 1573, letter-book copy, BL Harley MS 260 ff. 398-399 (DECODE R8363, catalogue item 123, removed)",
  "documents": [
   {
    "id": "R8363",
@@ -17,41 +17,40 @@
     "location": [
      "none"
     ],
-    "source": "No decipherment in the letter-book, in Digges 1655 (prints the cipher as cipher) or in CSP Foreign x.",
+    "source": "No decipherment of this passage was found. Digges 1655 p. 313 prints the cipher as cipher; Conyers Read (1925, p. 248) quotes other sentences of the letter. The values come from sibling letters he printed deciphered.",
     "partial": false
    },
    "length": {
-    "tokens": 12,
+    "tokens": 7,
+    "distinct": 7,
     "unit": "symbols",
     "measured": true,
     "file": "cipher.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "DECODE full-resolution images (R8363, R8364)",
+    "source": "DECODE full-resolution images (R8363), 22 Sept 2026; the crop kept in docs/ enlarged, 27 Dec 2026",
     "image_quality": "good",
-    "notes": "cipher.txt holds the target group (6 signs) and the one same-system group from Burghley's reply R8364 (6 signs). The letter is otherwise clear English."
+    "notes": "One boxed name code and a six-sign port name. The port was transcribed again on 27 Dec 2026: 2 ) ‡ ε ɔ 4, not 2 1 ⌘ ε 9 4."
    }
   }
  ],
  "system": {
   "types": [
+   "nomenclator",
    "homophonic"
   ],
-  "summary": "Place name written in digits and signs (2 1 ⌘ ε 9 4) inside a clear letter; a bracketed mark [9] stands where the copyist omitted another cipher name.",
+  "summary": "A boxed figure for a person ([9], the Duke of Alençon) and a place name spelled in figures and signs (2 ) ‡ ε ɔ 4, Valery), inside a clear letter.",
   "symbol_kind": "digits and symbols",
-  "distinct_symbols": 9,
+  "distinct_symbols": 7,
   "diacritics": {
    "used": false
   },
   "homophones": {
-   "used": "unknown"
+   "used": true
   },
   "nomenclator": {
-   "present": "unknown",
-   "entries": "unknown",
-   "kinds": [],
-   "unread_groups": "unknown"
+   "present": true
   },
   "nulls": {
    "present": "unknown",
@@ -60,29 +59,34 @@
   "key_order": "unknown",
   "word_division": "none",
   "doubled_letters": "unknown",
-  "sibling_key": "Cecil-Norris 1567-68 table (norreys1567, Tomokiyo) tried: nonsense.",
-  "notes": "Type 'homophonic' is inferred from the two groups (same first sign and third sign, different others); 12 signs cannot settle it."
+  "sibling_key": "Values from the sibling letters R8358, R8361 and R8364, which Conyers Read printed deciphered, and from Walsingham's letter of 22 December 1572 (Digges p. 303; Read 1925, p. 248). Cecil-Norris 1567-68 (nonsense) and Stafford 1586 (no 2 or 4) were tried and ruled out.",
+  "notes": "Type 'homophonic' is carried over from the comparison of the copies of the port in the sibling letters, whose signs differ; many of the differences are copyists' errors, and the six signs here cannot settle it."
  },
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "Digges, The Compleat Ambassador (1655) p. 313 prints the letter with the cipher left in cipher type; CSP Foreign x no. 725 summarises a same-day letter without the passage.",
+   "where": "No decipherment of this passage found in print. Conyers Read had deciphered the correspondence: he cites this letter (1925, p. 248 n. 2) and prints Burghley's reply deciphered (1960, pp. 94-95), with the same port and the same code for Alençon.",
    "found": "during attempt",
-   "used": false
+   "used": true
   },
   "inputs": [
    "images",
-   "cleartext context"
+   "cleartext context",
+   "crib"
   ],
-  "attack": "ciphertext-only",
+  "attack": "sibling key",
   "human_role": "Project-level: set up Claude Code with Opus 5 and posed the catalogue entry with /goal. No target-specific intervention recorded.",
-  "tools": [],
-  "models": [
-   "claude-opus-5"
+  "tools": [
+   "image cropping",
+   "print search"
   ],
-  "sessions": 1,
+  "models": [
+   "claude-opus-5",
+   "claude-opus-5-6"
+  ],
+  "sessions": 2,
   "first_date": "2026-09-22",
-  "last_date": "2026-09-22"
+  "last_date": "2026-12-27"
  },
  "solution": [
   {
@@ -129,7 +133,10 @@
   },
   {
    "date": "2026-09-22",
-   "kind": "hypothesis", "technique": ["key-structure hypothesis"],
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis"
+   ],
    "what": "Tested six-letter ports against the two groups under a homophonic alphabet: Dieppe, Calais, Nantes, Brest(e), Rouen(s) all fit; no reading can be chosen.",
    "result": "failed"
   },
@@ -141,23 +148,101 @@
    ],
    "what": "Lead from research/patterns/DEEPER.md: Stafford's 1586 key tried on the six-sign place name. The group is mostly figures (2 1 ⌘ ε 9 4); the Stafford alphabet has no figure signs but 24 and 6. Ruled out.",
    "result": "ruled out"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "Port group transcribed again from the kept crop, enlarged: 2 ) ‡ ε ɔ 4 (was 2 1 ⌘ ε 9 4); compared with Digges p. 313 (scan n328). The Cecil-Norris table tried again on the corrected signs (2 = r, 4 = p): still nonsense.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "literature search",
+   "what": "Read 1925 (OCR of the whole volume) cites this letter as Vespasian F VI f. 266 and quotes other sentences, not the cipher passage; he names the port Saint-Valery (p. 247). Digges p. 306, Walsingham to Burghley 2 Jan 1573: \"one sent for the purpose, who imbarqueth at B. his name is R.\", probably one of the two letters this one repeats.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "repeat/pattern analysis"
+   ],
+   "what": "Values of R8358, R8361 and R8364 applied: [9] = Alençon, 2 ) ‡ ε ɔ 4 = Valery. Walsingham's letter of 22 Dec 1572 (Digges p. 303, scan n318) has both items: |9| \"meaneth to send a Gentleman\", and the ship is to stay at the port; Read 1925 p. 248 retells it with Alençon and Saint-Valery.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Withdrawn: Dieppe, Calais, Nantes, Brest or Rouen fit the port equally well; [9] marks a name the copyist left out. The gentleman is not identified: Folger (after Read 1960) names La Mole, but Read 1925 pp. 247-248 gives as La Mole's what Walsingham reports of Steward, who had gone to La Rochelle.",
+   "result": "failed"
   }
  ],
  "outcome": {
-  "method": "not solved",
-  "method_basis": "The one six-sign place group in the letter-book copy was not read: no Walsingham-Burghley key of 1572-73 is extant and 12 signs in two letters are too few.",
-  "contribution": ["transcription", "sender or date identified"],
-  "class": "not read",
-  "verification": [],
-  "notes": "Closed unread: 12 cipher signs in two letters, no key extant; Dieppe fits the context best but only as a guess (I).",
-  "gaps": [
+  "method": "read after matching with key from external sources",
+  "method_basis": "The two values were fixed in sibling letters by matching them with the text Conyers Read printed deciphered (R8358, R8361, R8364), and were applied here. The letter of 22 December 1572, which Read (1925) retells with the names, announces the same gentleman and names the same port. There is no key sheet, and no decipherment of this passage was found in print.",
+  "contribution": [
+   "transcription",
+   "sender or date identified",
+   "catalogue correction"
+  ],
+  "class": "read",
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "decryption.txt, items written in cipher: 2 of 2 have a value",
+  "grades": {
+   "C": 2
+  },
+  "key": "partial",
+  "key_evidence": "Walsingham to Burghley, 22 December 1572 (Digges p. 303): |9| means to send a gentleman, the ship to stay at the port; Read (1925, p. 248) gives Alençon and Saint-Valery. Burghley's reply of 29 January 1573, printed deciphered by Read (1960, pp. 94-95): the party sent from Alençon, the ship sent to Valery.",
+  "verification": [
+   "historical consistency"
+  ],
+  "notes": "The gentleman of Alençon is not named. The 1571 key (TNA SP 106/2 f. 141A) and the draft (Cotton Vespasian F VI, Read f. 266) were not seen.",
+  "gaps": [],
+  "credits": [
    {
-    "item": "f. 398r group '2 1 ⌘ ε 9 4'",
-    "blocker": "too-short"
+    "who": "conyersread",
+    "role": "key or decipherment used",
+    "note": "printed the sibling letters deciphered, among them Burghley's reply to this one",
+    "date": "1960",
+    "source": "Conyers Read, Mr Secretary Walsingham and the Policy of Queen Elizabeth, i (1925), pp. 246-249; Lord Burghley and Queen Elizabeth (1960), pp. 77, 94-95"
    },
    {
-    "item": "f. 398r '[9]' placeholder",
-    "blocker": "no-key-material"
+    "who": "wright",
+    "role": "pointer",
+    "note": "pointed to the Folger 'Elizabethan Court Day by Day, 1573' summary of Burghley's reply, which cites Read's book",
+    "date": "2026-10-01",
+    "source": "email, 1 Oct 2026",
+    "published": false
+   }
+  ],
+  "texts": [
+   {
+    "doc": "R8363",
+    "label": "Harley MS 260 ff. 398r-399v, 20 Jan 1573",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.txt",
+    "summary": "Walsingham repeats that a gentleman of the Duke of Alençon left Paris for Saint-Valery to take ship for England. He complains that Steward, his contact on the Duke's side, went to La Rochelle without seeing him, and that the men in the affair are too young for it.",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 2,
+    "holes": 0,
+    "cipher_markup": "<>",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.6, the session that made the reading",
+     "date": "2026-12-27",
+     "independent": false,
+     "reader_kind": "model",
+     "note": "Coherent sentences. The text is that of Digges p. 313, checked on the scan."
+    },
+    "note": "Counted by item written in cipher (decryption.txt): 2 of 2. The text around them is that of Digges 1655, p. 313."
    }
   ]
  }
