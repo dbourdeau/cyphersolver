@@ -1,0 +1,181 @@
+{
+ "schema_version": 1,
+ "target": "carlos1924/letter_1922-03-13",
+ "title": "\"Ch.\", 13 March [1922] (CEHM-Carso DCXXI.4.406.1) (addition to carlos1924)",
+ "documents": [
+  {
+   "id": "DCXXI.4.406.1",
+   "read": "not read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.4.406.1",
+   "date": "13 March [1922, by its place in the box]",
+   "year": 1922,
+   "country": "Mexico",
+   "route": "\"Ch.\" -> \"Muy querido y fino amigo\"",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "partial": true,
+    "source": "Blue ink in the margin beside both runs."
+   },
+   "length": {
+    "tokens": 15,
+    "distinct": 14,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/4/406/1/DCXXI.4.406.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Copied twice; the second copy was made from images with the period notes painted over."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "The number table of carlos1924, with two signs that only the 1922 table of mexico5 has.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 14,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "partial",
+  "digit_groups": {
+   "separation": "mixed"
+  },
+  "sibling_key": "carlos1924; mexico5 \"Charles March 1922\"."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "before attempt",
+   "used": true,
+   "where": "Notes of the time on the page. Repository and pull requests searched on 28 Dec 2026. DECODE by query, HCPortal, Cryptiana and Narváez's book of 2019 not checked for these letters."
+  },
+  "inputs": [
+   "images",
+   "sibling key",
+   "known plaintext"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout asked for the work. No person has checked the transcription or the reading.",
+  "tools": [
+   "decrypt.py",
+   "targets/amaya1922/verification/test.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The mexico5 table applied unchanged: 0.933 on 15 letters; the carlos1924 table alone 0.800.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Published table of the same papers. The words were also written on the page at the time.",
+  "first_break": false,
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.5,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "1 clean cipher words of 2 (decrypt.py)",
+  "verification": [
+   "key confirms",
+   "contemporary decipherment"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "pass",
+   "notes": "By ../../amaya1922/verification/PROTOCOL.md, on 15 letters only. Not blind."
+  },
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "Lead 12919.",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "bourdeau",
+    "role": "key or decipherment used",
+    "note": "The table in research/hunt_2026-12-23/mexico5/felicista_keys.py.",
+    "date": "2026-12-23"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "The unknown hand of the notes on the page.",
+    "date": "1922"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "Copies, comparison with the published tables, and the test. With Claude agents.",
+    "date": "2026-12-28"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "a reader's grade",
+    "blocker": "workable",
+    "detail": "No reader outside this work has seen the text."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "DCXXI.4.406.1",
+    "label": "DCXXI.4.406.1, 13 March [1922, by its place in the box]",
+    "transcription": "transcription.txt",
+    "decryption": "texts/DCXXI.4.406.1_decryption.txt",
+    "reading": "texts/DCXXI.4.406.1_reading.md",
+    "translation": "texts/DCXXI.4.406.1_translation.md",
+    "language": "es",
+    "state": "decoded, not read",
+    "read_share": 0.5,
+    "cipher_words": 2,
+    "holes": 1,
+    "cipher_markup": "⟦⟧",
+    "summary": "The Michoacán business is called the axis of the movement; Berber is said to have fallen into a bottomless pit.",
+    "note": "Glossed at the time."
+   }
+  ],
+  "notes": "No reading_review: it is for the reviewer. No image in the repository; the scans are linked."
+ }
+}
