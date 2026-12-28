@@ -22,7 +22,7 @@
     "location": [
      "unrelated source"
     ],
-    "source": "No clear copy of Nishi's No. 39 (4 June 1900) located. Corroborated in part by Aoki to Komura No. 38 (8 June 1900, JACAR B02031941800, reel A-0824, frame 0359) on the 7 missing railway engineers (3 French, 1 Italian, Belgians and Swiss).",
+    "source": "No clear copy of Nishi's No. 39 (4 June 1900) located. Seven values (egauler=seven, kransprop=French, aljerites=1, hyarbita=Italian, ensucieis=rest, placeaba=Belgians, diemiten=Swiss) are graded probable in research/japan1900_nishi_values/ (proposed from reverse-alphabetical order and Aoki to Komura No. 38, 8 June 1900, JACAR B02031941800, reel A-0824, frame 0359; not a blind test and not confirmed by No. 44).",
     "partial": true
    },
    "length": {
@@ -58,7 +58,7 @@
     "location": [
      "none"
     ],
-    "source": "No clear copy of Nishi's No. 42 (5 June 1900) located. Key entries come from 8 other JACAR English clear copies of the same code plus Lasry and Dudout's published partial reading."
+    "source": "No clear copy of Nishi's No. 42 (5 June 1900) located. Key entries come from George Lasry's codebook reconstruction and partial reading plus Brice Dudout's 29 added values in research/japan1900_nishi_values/."
    },
    "length": {
     "tokens": 48,
@@ -111,7 +111,7 @@
    "published reading"
   ],
   "attack": "published key",
-  "human_role": "Automated Task H packaging and verification using published transcriptions and codebook by George Lasry and Brice Dudout; no human checked the PAAA originals.",
+  "human_role": "Automated packaging and verification using George Lasry's published transcriptions, partial readings, and codebook reconstruction, together with Brice Dudout's 29 added values in research/japan1900_nishi_values/; no human checked the PAAA originals.",
   "tools": [
    "Python script (decode.py, replay.py, control.py)"
   ],
@@ -125,7 +125,7 @@
   {
    "date": "2026-12-28",
    "kind": "literature search",
-   "what": "Verified zero overlap with targets/shiba1900 (2-digit kana table) and confirmed the 423-entry Japanese Legation Code 1 codebook and partial readings of img 597 (33/41) and img 604 (29/48) published by George Lasry and Brice Dudout on The WWI Cipher Repository.",
+   "what": "Verified zero overlap with targets/shiba1900 (2-digit kana table) and confirmed the 423-entry Japanese Legation Code 1 codebook (reconstructed by George Lasry from JACAR clear copies and extended by Brice Dudout's 29 values in research/japan1900_nishi_values/) and partial readings of img 597 (33/41, including 7 probable values marked [word?]) and img 604 (29/48).",
    "result": "worked"
   },
   {
@@ -152,8 +152,8 @@
   "key": "partial",
   "method": "read with known key",
   "first_break": false,
-  "method_basis": "Applied the 423-entry Japanese Legation Code 1 codebook published by George Lasry and Brice Dudout on The WWI Cipher Repository, leaving all 26 distinct unmapped codewords strictly bracketed as [...].",
-  "key_evidence": "389 of the 423 codebook entries derive from 8 independent English clear copies of Nishi-Aoki telegrams in JACAR (B02031921100, B02031921200, B02031921300, B02031926400); img 597 is independently corroborated by Aoki to Komura No. 38 (8 June 1900, JACAR B02031941800, fr.0359).",
+  "method_basis": "Applied the 423-entry Japanese Legation Code 1 codebook (reconstructed by George Lasry on The WWI Cipher Repository, together with Brice Dudout's 29 added values in research/japan1900_nishi_values/), carrying the probable grade on the 7 img597 values and the doubtful grade on ditative=support, and leaving all 26 distinct unmapped codewords strictly bracketed as [...].",
+  "key_evidence": "Most codebook entries derive from English clear copies of Nishi-Aoki telegrams in JACAR (B02031921100, B02031921200, B02031921300, B02031926400). In img597, 7 values (egauler=seven, kransprop=French, aljerites=1, hyarbita=Italian, ensucieis=rest, placeaba=Belgians, diemiten=Swiss) are graded probable (proposed from reverse-alphabetical order and Aoki No. 38, JACAR B02031941800, fr.0359; not a blind test and not confirmed by No. 44); in key.tsv, ditative=support (from No. 44) is graded doubtful because it falls out of reverse-alphabetical order.",
   "contribution": [
    "none"
   ],
@@ -220,14 +220,14 @@
     "role": "key or decipherment used",
     "date": "2026-12",
     "source": "https://www.ww1ciphers.com/code/japanese-legation-1900",
-    "note": "Reconstructed the 423-entry Japanese Legation Code 1 codebook from JACAR clear copies and partial readings."
+    "note": "Reconstructed the Japanese Legation Code 1 codebook from JACAR clear copies and published the partial readings of images 597 and 604."
    },
    {
     "who": "dudout",
     "role": "prior solution",
     "date": "2026-12",
-    "source": "https://www.ww1ciphers.com/message/paaa-rz201-18497-img597",
-    "note": "Joint partial readings of images 597 and 604 with George Lasry and reverse-alphabetical values in research/japan1900_nishi_values/."
+    "source": "research/japan1900_nishi_values/",
+    "note": "Added 29 codebook values in research/japan1900_nishi_values/ (22 from matching No. 44 / image 611 to its JACAR clear copy, including ditative=support graded doubtful, and 7 probable values for image 597)."
    },
    {
     "who": "agp1p7",
@@ -277,6 +277,6 @@
    }
   ],
   "key_file": "key.tsv",
-  "notes": "Both telegrams share the same Japanese Legation Code 1 codebook and are grouped under one parent directory. Every unmapped codeword is strictly bracketed as [...] with zero forced guessing."
+  "notes": "Both telegrams share the same Japanese Legation Code 1 codebook and are grouped under one parent directory. Every unmapped codeword is strictly bracketed as [...] with zero forced guessing; the 7 probable img597 values from research/japan1900_nishi_values/ are marked [word?] in reading_img597.txt and graded probable in key.tsv, and ditative=support (from No. 44) is graded doubtful in key.tsv. No. 44 (img611) is a natural third follow-up document."
  }
 }
