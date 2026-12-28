@@ -1,0 +1,279 @@
+{
+ "schema_version": 1,
+ "target": "nawab10796",
+ "title": "Two Persian legation telegrams from Berlin (1916, 1918) in Mahmud Miftah al-Mulk's printed code book",
+ "documents": [
+  {
+   "id": "a",
+   "shelfmark": "Politisches Archiv des Auswaertigen Amts (PAAA), RZ 201/1755, images 238-241",
+   "date": "4 February 1916 (received 5 February)",
+   "year": 1916,
+   "country": "Germany",
+   "route": "Berlin -> Bucharest",
+   "language": "Persian",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy found. The code book (Nasikh al-rumuz) is printed and public."
+   },
+   "length": {
+    "tokens": 477,
+    "distinct": 25,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_a.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "Letters from the WWI Cipher Repository page of the message (repository listing), checked against PAAA images 238-241 only through that page; not re-checked by eye",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "Lines of 14 and 16 letters are so on the sheet (clerk's slips)."
+   },
+   "read": "read in part"
+  },
+  {
+   "id": "b",
+   "shelfmark": "Politisches Archiv des Auswaertigen Amts (PAAA), RZ 201/20273, image 196 (covering sheet 195)",
+   "date": "9 June 1918, no. 338",
+   "year": 1918,
+   "country": "Germany",
+   "route": "Berlin -> Petrograd",
+   "language": "Persian",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy found. The code book (Nasikh al-rumuz) is printed and public."
+   },
+   "length": {
+    "tokens": 637,
+    "distinct": 25,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_b.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "research/hunt_2026-12-23/paaa/messages.json, checked line by line against PAAA RZ 201/20273 image 196 by Anthropic Claude, 27 Dec 2026; one letter added (line 28, M)",
+    "corrections": 1,
+    "image_quality": "good",
+    "notes": "Lines of 14 and 16 letters are so on the sheet (clerk's slips)."
+   },
+   "read": "read in part"
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "superencipherment"
+  ],
+  "summary": "A one-part code of 13,800 three-letter groups (every ordered triple of 25 Persian letters without a repeat, words in alphabetical order), printed in Nasikh al-rumuz (Tehran 1881, 1901); each Persian group is then written left to right in Latin letters through a table of 25 letters (no W), which changes from telegram to telegram.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "word parts",
+    "names",
+    "phrases"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "word_division": "none",
+  "key_order": "alphabetical",
+  "notes": "Same system as the worked example in Kashf al-asrar-e Naseri (1895), pp. 11-14. Names are spelt in pieces: br + aw + yn = Bravin."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found"
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "William L. L. Williams V asked for the search for Mahmud Miftah al-Mulk's code books and directed the work.",
+  "tools": [
+   "persia scripts (hill climbing in C, word-order model from the code book)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "literature search",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Found scans of Mahmud Khan Miftah al-Mulk's books: Kashf al-asrar-e Naseri (1895, Google Books ExFLQI7KtvEC) and Nasikh al-rumuz (1881 and 1901, HathiTrust full view). The 1895 book shows three-letter word groups and a letter table.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "statistics",
+   "technique": [
+    "repeat/pattern analysis"
+   ],
+   "what": "Telegram 338 cut in threes from each 15-letter group: 91 repeated pairs against 14 and 19 at the other two offsets; repeated letters inside a group 1% against 11% by chance; no W in any of the Persian legation telegrams. Matches the book's groups of three different letters from 25.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "solver",
+   "technique": [
+    "hill climbing",
+    "language-model scoring"
+   ],
+   "what": "Score = how likely each decoded group is under a word-order model: Persian word frequencies placed at their alphabetical position in the book, anchored on code values read on its pages. 338: best 276 when groups are turned back, 111 left as written; 1916: 156 against 74. Controls with letters shuffled in each position: 17 or less.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "prediction",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "For 338, four words were predicted from context before their pages were opened (government, they have, may be, sincere); all four were where the key put them.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Every group used was looked up on the page images of the 1901 edition (239 values). Groups that are not valid codes (a letter repeated) or sit after a dropped letter are left as holes.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "solver",
+   "technique": [
+    "hill climbing"
+   ],
+   "what": "Telegrams 354, 368/369 and 1235 (June-July 1918) and catalogue 12072 (1921) were run the same way, with and without the two solved telegrams as a prior: no key stands out (best 105 against about 80 for wrong orders). Not read.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-27",
+   "verdict": "not applicable",
+   "notes": "docs/_validate.py has no Persian model; the solver scores and controls are in the solution steps."
+  },
+  "method": "key recovered from ciphertext-only",
+  "class": "read in part",
+  "key": "recovered",
+  "method_basis": "The code book is printed; the letter table of each telegram was recovered by hill climbing on the book's alphabetical order and checked on its pages.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "sender or date identified"
+  ],
+  "key_evidence": "Both telegrams give connected Persian with names of the time (Bravin, Etter, Qazvin, Hamadan, the Bolshevik government; Bucharest, the Austrian frontier, the Bosporus) and close with sender, place and date as written in clear on the sheet (338) or in the record (1916: Husseinkuli, Berlin, 4 February, no. 5).",
+  "fraction_read": 0.875,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading_a.md 147 of 166 words without a mark; reading_b.md 174 of 201.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "williamsv",
+    "role": "solution",
+    "note": "with Anthropic Claude (search for the code book, key, reading)",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "lasry",
+    "role": "transcription",
+    "note": "Letters of the 1916 telegram, from the WWI Cipher Repository",
+    "source": "https://www.ww1ciphers.com/message/paaa-rz201-1755-238-persian-berlin-bucharest"
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "338 lines 3, 4, 10, 12, 19 (14- or 16-letter lines)",
+    "blocker": "workable",
+    "detail": "a letter is dropped or added; the groups after it are out of step"
+   },
+   {
+    "item": "groups not valid codes or not found (28 in all, listed as # in the decryptions)",
+    "blocker": "workable",
+    "detail": "some are typing slips; some may need the 1881 edition"
+   },
+   {
+    "item": "1916 transcription",
+    "blocker": "workable",
+    "detail": "taken from the repository listing; not compared with the PAAA images by eye"
+   },
+   {
+    "item": "leaves beside the 1916 telegram in RZ 201/1755",
+    "blocker": "workable",
+    "detail": "not opened for a clear copy or a German translation"
+   }
+  ],
+  "texts": [
+   {
+    "doc": [
+     "a"
+    ],
+    "label": "Telegram of 4 February 1916",
+    "transcription": "transcription_a.txt",
+    "decryption": "decryption_a.txt",
+    "reading": "reading_a.md",
+    "translation": "reading_a.md",
+    "state": "read in part",
+    "language": "fa",
+    "cipher_words": 166,
+    "holes": 19,
+    "read_share": 0.886,
+    "reading_review": {"grade": "B", "by": "PR review of #4629 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Connected Persian with 19 holes in 166 words; the opening lines are loose, the rest runs in sentences. The translation needs a reader of Qajar Persian."},
+    "summary": "Hussein Kuli Khan in Berlin corrects hostile reports about Germany: prices, calm, end of recruiting, the surrender of Qara[...] (Montenegro, inferred), failed Russian attacks on the Austrian front, Ottoman troops freed at the Straits."
+   },
+   {
+    "doc": [
+     "b"
+    ],
+    "label": "Telegram no. 338 of 9 June 1918",
+    "transcription": "transcription_b.txt",
+    "decryption": "decryption_b.txt",
+    "reading": "reading_b.md",
+    "translation": "reading_b.md",
+    "state": "read in part",
+    "language": "fa",
+    "cipher_words": 201,
+    "holes": 27,
+    "read_share": 0.866,
+    "reading_review": {"grade": "B", "by": "PR review of #4629 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Connected Persian with 27 holes in 201 words, most of them in lines 3-12; the second half runs in full sentences. The translation needs a reader of Qajar Persian."},
+    "summary": "Why the Persian government is careful with Bravin, the first Soviet envoy in Tehran: Russian troops and consuls still follow Etter, the British hold Hamadan and Qazvin; Persia gave Bravin a house, guards and leave to fly the red flag, and asks the Bolsheviks not to press it."
+   }
+  ]
+ }
+}

@@ -1,0 +1,250 @@
+{
+ "schema_version": 1,
+ "target": "dieguez1916",
+ "title": "Gen. Enrique Estrada and Gen. M. M. Diéguez, two telegrams, 20 and 22 June 1916 (AHSEDENA, exp. XI/481.5/98 and 73): shifted alphabets starting at V, O, E, S, read",
+ "documents": [
+  {
+   "id": "t1",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/98, vol. 1, PDF p. 211",
+   "date": "20 June 1916",
+   "year": 1916,
+   "country": "Mexico",
+   "route": "Empalme -> Guadalajara",
+   "places": {
+    "from": "Empalme",
+    "to": "Guadalajara"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 51,
+    "distinct": 39,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/t1.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_98_1.pdf#page=211",
+    "image_quality": "good",
+    "notes": "Telegraph form in pencil, as received, no. 2. Read from the scan by an AI model and copied again from the scan alone by another AI agent on 27 Dec 2026, with no difference. Short ink strokes at nearly every group. No letters are written over or under the numbers."
+   }
+  },
+  {
+   "id": "t2",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/73, PDF p. 47",
+   "date": "22 June 1916",
+   "year": 1916,
+   "country": "Mexico",
+   "route": "Guadalajara -> Empalme",
+   "places": {
+    "from": "Guadalajara",
+    "to": "Empalme"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 84,
+    "distinct": 38,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/t2.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_73.pdf#page=47",
+    "image_quality": "good",
+    "notes": "Typed copy. Read from the scan by an AI model and compared with it again by a second agent, and copied again from the scan on 27 Dec 2026 with no difference; the maintainers also compared it in the review of issue #3298. One group is struck out in ink and not counted. No letters are written over or under the numbers."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Four runs of the alphabet a to z over 1-26, 27-52, 53-78 and 79-100 (00 = 100), starting at v, o, e and s.",
+  "symbol_kind": "digits",
+  "word_division": "none",
+  "distinct_symbols": 100,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "Searched on 27 Dec 2026 in the whole repository: the shelfmarks, \"Empalme\", the letters V, O, E, S and the first words of t1. t2 was here already, from issue #3298. t1 was found only as the sibling named in ahsedena1914; the sweep of 23 December 2026 (research/hunt_2026-12-23/mexico/held.json) lists other pages of the same volume, not p. 211. Not checked: DECODE and Cryptiana live, HCPortal, www.ww1ciphers.com. Print: on 25 Dec 2026 the Spanish texts of the Zenodo collection were compared by program with the full text of, among others, Á. Obregón, Ocho mil kilómetros en campaña, J. Barragán, Historia del Ejército y de la Revolución Constitucionalista, vols. I to III, and Papers Relating to the Foreign Relations of the United States, 1914 to 1918, and with 90 newspaper pages of 1914 to 1919. Neither telegram was found. Most of these texts are OCR of poor quality. Isidro Fabela's Documentos históricos de la Revolución Mexicana, vol. XII (Punitive Expedition), the likeliest place for telegrams of June 1916, could not be consulted; of its index (vol. XXVIII) only Google Books snippets were seen, five of the eight pages for \"Diéguez\", and they name neither telegram. R. Narváez's articles of 2015 and 2025 were read and that of 2013 was searched by program; neither the telegrams nor this key was found there. His book of 2019 was not available. This does not show that they are unpublished.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Bernardo Montalvo directed the work. The author compared the numbers of t2 with the scan on 23 Dec 2026 (not blind; see outcome.human_check). No person has checked the transcription of t1, or either reading.",
+  "tools": [
+   "Node.js search over the four starting letters, scored with Spanish quadgrams",
+   "Python exhaustive search over the 456,976 keys, scored with Spanish letter sequences (verification/key_test.py)"
+  ],
+  "models": [
+   "Claude Fable 5.2 and Claude Opus 5.6, run by Bernardo Montalvo"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "solver",
+   "technique": [
+    "hill climbing",
+    "key-structure hypothesis",
+    "language-model scoring"
+   ],
+   "what": "Search over the four starting letters of the table on t2, scored with Spanish quadgrams.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "solver",
+   "technique": [
+    "hill climbing",
+    "key-structure hypothesis",
+    "language-model scoring"
+   ],
+   "what": "The same search on t1 gives the same four letters (Zenodo 10.5281/zenodo.25595075).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "technique": [
+    "exhaustive search",
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "All 456,976 keys on each telegram alone: V, O, E, S is the best for both (t1 -3.003, next -3.777; t2 -1.889, next -3.199). Both together -2.287; best of 2000 random keys -5.690, best of 2000 shuffled keys -6.998.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "An AI model copied the 135 groups again from the scans before opening the transcriptions: no difference.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Search over the starting letters of the four rows, scored with Spanish letter sequences; repeated by the contributor over every key on each telegram alone.",
+  "contribution": [
+   "none"
+  ],
+  "fraction_read": 0.933,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "28 of 30 cipher words in two telegrams with every letter from the key as written (t1 8 of 10, t2 20 of 20).",
+  "verification": [
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-27",
+   "verdict": "pass",
+   "notes": "Contributor check, not docs/_validate.py: see verification/."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "montalvo",
+    "role": "new cipher with solution",
+    "note": "Issue #3298: found the telegrams; transcription, key and readings, made with Claude. Zenodo 10.5281/zenodo.25549248 (t2) and 10.5281/zenodo.25595075 (t1), CC BY 4.0. t2 came in with PR #3438.",
+    "date": "2026-12-22"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "de, usted (t1)",
+    "blocker": "no-key-material",
+    "detail": "one and two letters; the figures are clear on the sheet and do not give the word"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "t1",
+    "reading_review": {"grade": "B", "by": "PR review of #4625 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Two short Spanish clauses that join the clear words. Two of ten cipher words are restored ({de}, {usted}); the second carries the sense of the last clause."},
+    "label": "Telegram, 20 June 1916, XI/481.5/98, vol. 1, PDF p. 211",
+    "transcription": "transcriptions/t1.txt",
+    "decryption": "texts/t1_decryption.txt",
+    "reading": "texts/t1_reading.md",
+    "translation": "texts/t1_translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.8,
+    "cipher_words": 10,
+    "holes": 2,
+    "floor_used": true,
+    "cipher_markup": "⟦⟧",
+    "summary": "Estrada writes from Sonora that war seems a fact, that the Americans will all have left the region the next day, that the mobilisation goes on, and that there is a likelihood that Diéguez will come (you, usted, is restored)."
+   },
+   {
+    "doc": "t2",
+    "label": "Telegram, 22 June 1916, XI/481.5/73, PDF p. 47",
+    "transcription": "transcriptions/t2.txt",
+    "decryption": "texts/t2_decryption.txt",
+    "reading": "texts/t2_reading.md",
+    "translation": "texts/t2_translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 1,
+    "cipher_words": 20,
+    "holes": 0,
+    "floor_used": true,
+    "cipher_markup": "⟦⟧",
+    "summary": "Diéguez tells Estrada that the Ministry of War has informed him that, in case of war with the United States, he, Diéguez, will take command of the forces in that State (Sonora). Sent the day after the fight at Carrizal.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3438 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "One continuous Spanish sentence that follows from the committed key and groups with no letter changed, and joins the clear words before it (\"Me han comunicado de la Secretaría de Guerra y Marina que\"). The 84 groups were compared with the scan in the review of issue #3298. Review made when the telegram was ahsedena1914/73-p047."
+    }
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository. The scans are linked.",
+  "human_check": {
+   "date": "2026-12-23",
+   "by": "montalvo",
+   "passage": "t2: the 84 groups against the scan",
+   "result": "confirmed",
+   "note": "Bernardo Montalvo compared every group of t2 (then ahsedena1914/73-p047) with the page image and changed none. Not a blind reading: the sheet, made with Claude, showed each group as transcribed beside the page. t1 was not checked by a person."
+  }
+ }
+}

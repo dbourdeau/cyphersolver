@@ -240,6 +240,74 @@
     "image_quality": "good",
     "notes": "One Claude agent, one copy, not blind: it had seen the key table. Only lines with cipher are copied."
    }
+  },
+  {
+   "id": "wien197-1731-late",
+   "read": "not read",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 197, images 115, 117-123, 127-130, 170-173",
+   "date": "25 August to 21 November 1731",
+   "year": 1731,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Elector Karl Albrecht of Bavaria, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 959,
+    "distinct": 231,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/numbers-wien197-1731.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images, full size; not in this repository",
+    "image_quality": "good",
+    "notes": "One copy by an agent who knew part of the key. A second copy without the key covers 17 texts of both volumes and both codes; see DISAGREEMENTS.md in moermann1731/verification/late-1731."
+   }
+  },
+  {
+   "id": "wien196-2-1731-late",
+   "read": "not read",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 196/2, images 005-008, 011, 012, 018, 019, 022, 023, 059-064",
+   "date": "3 October to 29 December 1731",
+   "year": 1731,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Elector Karl Albrecht of Bavaria, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 924,
+    "distinct": 212,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/numbers-wien196-2-1731.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images, full size; not in this repository",
+    "image_quality": "good",
+    "notes": "One copy by an agent who knew part of the key. A second copy without the key covers 17 texts of both volumes and both codes; see DISAGREEMENTS.md in moermann1731/verification/late-1731."
+   }
   }
  ],
  "system": {
@@ -299,9 +367,9 @@
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-27",
-  "last_date": "2026-12-27"
+  "last_date": "2026-12-28"
  },
  "solution": [
   {
@@ -335,6 +403,17 @@
    "kind": "literature search",
    "what": "Repository, pull requests, issues and a short web search: nothing found on these letters. DECODE and printed studies not consulted for this volume.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Published key unchanged on drafts of August to December 1731 (Wien 196/2 and 197): all six lots pass, 1,882 numbers. Image 123 of Wien 197 alone does not. 866 cipher words: 728 sure, 110 probable, 0 supplied, 28 open.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -342,7 +421,7 @@
   "fraction_read": 0.781,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "outcome.texts, cipher words, strict: 382/489; probable, supplied and open words are holes.",
+  "fraction_read_source": "outcome.texts, cipher words, strict: 382/489; probable, supplied and open words are holes. Not included: the texts of Wien 196/2 and 197 (728/866), decoded, not read; see NOTES-late-1731.md.",
   "key": "partial",
   "method": "read with known key",
   "method_basis": "416 values from the sibling folders; three meanings added from the context, one changed.",
@@ -389,6 +468,11 @@
     "item": "letters as received in Munich",
     "blocker": "needs-physical-access",
     "detail": "not consulted; may carry a decipherment"
+   },
+   {
+    "item": "Wien 196/2 and 197",
+    "blocker": "workable",
+    "detail": "one copy only outside 17 texts; proposed values not validated; 1007, 1117, 1180, 836, 704, 1330, 1332 open"
    }
   ],
   "texts": [
@@ -510,6 +594,90 @@
     "reading_review": {"grade": "B", "by": "PR review of #4416 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-27", "note": "12 of 19 cipher words sure. Two full sentences; four words are probable, two supplied and one number is open."},
     "read_share": 0.631,
     "note": "Every probable, supplied or open word counts as a hole. The review is left to the reviewer."
+   },
+   {
+    "doc": "wien197-1731-late",
+    "transcription": [
+     "transcription/wien197-image115.txt",
+     "transcription/wien197-image117.txt",
+     "transcription/wien197-image118.txt",
+     "transcription/wien197-image119.txt",
+     "transcription/wien197-image120.txt",
+     "transcription/wien197-image121.txt",
+     "transcription/wien197-image122.txt",
+     "transcription/wien197-image123.txt",
+     "transcription/wien197-image127.txt",
+     "transcription/wien197-image128.txt",
+     "transcription/wien197-image129.txt",
+     "transcription/wien197-image130.txt",
+     "transcription/wien197-image170-173-1731-11-21.txt",
+     "transcription/wien197-image171.txt"
+    ],
+    "decryption": [
+     "decryption/wien197-image115.txt",
+     "decryption/wien197-image117.txt",
+     "decryption/wien197-image118.txt",
+     "decryption/wien197-image119.txt",
+     "decryption/wien197-image120.txt",
+     "decryption/wien197-image121.txt",
+     "decryption/wien197-image122.txt",
+     "decryption/wien197-image123.txt",
+     "decryption/wien197-image127.txt",
+     "decryption/wien197-image128.txt",
+     "decryption/wien197-image129.txt",
+     "decryption/wien197-image130.txt",
+     "decryption/wien197-image170-173-1731-11-21.txt",
+     "decryption/wien197-image171.txt"
+    ],
+    "language": "de",
+    "state": "decoded, not read",
+    "reading": "reading/wien197-german.md",
+    "translation": "reading/wien197-german_en.md",
+    "summary": "The renunciation of the Archduchesses, the Emperor's settlement of his succession, and a printed work on war cited for the case.",
+    "cipher_markup": "**",
+    "cipher_words": 423,
+    "holes": 58,
+    "read_share": 0.863,
+    "note": "Every probable, supplied or open word counts as a hole; 45 are probable. The English file is a condensed summary. Not in outcome.fraction_read. No review yet."
+   },
+   {
+    "doc": "wien196-2-1731-late",
+    "transcription": [
+     "transcription/wien196-2-image005-008-1731-10-03.txt",
+     "transcription/wien196-2-image007.txt",
+     "transcription/wien196-2-image011.txt",
+     "transcription/wien196-2-image012R.txt",
+     "transcription/wien196-2-image018.txt",
+     "transcription/wien196-2-image019L.txt",
+     "transcription/wien196-2-image022R.txt",
+     "transcription/wien196-2-image023L.txt",
+     "transcription/wien196-2-image059.txt",
+     "transcription/wien196-2-image060-064-1731-12-29.txt",
+     "transcription/wien196-2-image063.txt"
+    ],
+    "decryption": [
+     "decryption/wien196-2-image005-008-1731-10-03.txt",
+     "decryption/wien196-2-image007.txt",
+     "decryption/wien196-2-image011.txt",
+     "decryption/wien196-2-image012R.txt",
+     "decryption/wien196-2-image018.txt",
+     "decryption/wien196-2-image019L.txt",
+     "decryption/wien196-2-image022R.txt",
+     "decryption/wien196-2-image023L.txt",
+     "decryption/wien196-2-image059.txt",
+     "decryption/wien196-2-image060-064-1731-12-29.txt",
+     "decryption/wien196-2-image063.txt"
+    ],
+    "language": "de",
+    "state": "decoded, not read",
+    "reading": "reading/wien196-2-german.md",
+    "translation": "reading/wien196-2-german_en.md",
+    "summary": "The Palatine court and Jülich and Berg; the Bavarian vote and the displeasure of the Emperor.",
+    "cipher_markup": "**",
+    "cipher_words": 443,
+    "holes": 80,
+    "read_share": 0.819,
+    "note": "Every probable, supplied or open word counts as a hole; 65 are probable. The English file is a condensed summary. Not in outcome.fraction_read. No review yet."
    }
   ],
   "key_file": "key.tsv"

@@ -291,7 +291,8 @@ def supplements(write):
     for n, ops in (("327", "R16=44390 R18=00529 R25=43480"),
                    ("534", "R26=07183 R31=46218 R43=52224"),
                    ("354", "D37 D52"),
-                   ("458", "R117=29457 R156=97450")):
+                   ("458", "R117=29457 R156=97450"),
+                   ("590", "R26=47977 R42=34467 R43=99138 R52=30890 R81=10754")):
         w = WIRES[n]
         fields = groups(n)[1:]
         alt = invert(unwrap(fields, {"edits": ops}), w["order"], w["fill"])
@@ -314,7 +315,7 @@ def state(n, counts):
 
 def check_index(counts):
     index = list(csv.DictReader(read("catalogue.tsv").splitlines(), delimiter="\t"))
-    assert len(index) == len(counts) == 116
+    assert len(index) == len(counts) == 117
     assert {r["doc"] for r in index} == set(counts)
     individual = set()
     for row in index:
@@ -330,7 +331,7 @@ def check_index(counts):
         assert (int(row["words"]), int(row["holes"])) == (c["cipher_words"], c["holes"])
         assert float(row["read_share"]) == c["read_share"]
     assert len(individual) == 72
-    assert sum(r["extent"] == "continuous" for r in index) == 81
+    assert sum(r["extent"] == "continuous" for r in index) == 83
 
 
 def audit(write=False):
@@ -350,7 +351,7 @@ def audit(write=False):
     counted = [r for n, r in counts.items() if state(n, r) != "decoded, not read"]
     total = sum(r["cipher_words"] for r in counted)
     holes = sum(r["holes"] for r in counted)
-    assert (len(counted), total - holes, total) == (109, 6034, 7698)
+    assert (len(counted), total - holes, total) == (110, 6127, 7754)
     print(f"{total - holes}/{total} words, {holes} holes")
     if not write:
         check_index(counts)
