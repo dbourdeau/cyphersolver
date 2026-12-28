@@ -1,0 +1,205 @@
+{
+ "schema_version": 1,
+ "target": "phill1577b",
+ "title": "Berlin, Phill. 1577, f. 137v: a recipe for the stone in a vowel cipher",
+ "documents": [
+  {
+   "id": "f137v",
+   "read": "read",
+   "shelfmark": "Staatsbibliothek zu Berlin, Ms. Phill. 1577 (gr. 173), f. 137v, last three lines (scan 278)",
+   "date": "15th century (the book)",
+   "year": 1450,
+   "country": "unknown",
+   "language": "Greek",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy; four words of the recipe are in clear.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 80,
+    "distinct": 19,
+    "unit": "symbols",
+    "measured": true,
+    "file": "cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Viewer of the Staatsbibliothek zu Berlin, on screen",
+    "image_quality": "fair",
+    "notes": "Copied by one model that recognised the words; copied again by shape by another agent (../phill1577/second_copy.txt). Count: consonants and vowel signs, struck-out letters left out."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Only the vowels are changed: each vowel sound has one sign, some of them ordinary letters; the consonants stand for themselves.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 5,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "sibling_key": "The invented signs of f. 73v (phill1577) are another key."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "None found. Boll, CCAG VII (1908), p. 58, did not know the script. Several books were not opened (NOTES.md), and DECODE was not queried.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Brice Dudout set the task and the rules. AI agents looked at the pages, copied the signs, found the values, ran the counts and wrote the text. No person has checked them.",
+  "tools": [
+   "decode.py",
+   "controls.py"
+  ],
+  "models": [
+   "Claude Opus (the reader)",
+   "Claude Opus (the second copy)"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "access",
+   "what": "Page looked at in the free viewer of the library.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "80 signs, 40 of them vowel signs; the words were recognised during the copy.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Consonants are plain and the five other signs are vowels: the clear opening and the plain consonants give the words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "what": "All 120 orders of the five values scored by letters: the order used is on top, narrowly (-2.38 against -2.44, which swaps the two rare values ε and ου). Not blind.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Second copy by shape, by another agent that did not see the reading but thought of the opening words and of λίθον: the same vowel signs, the same weak places.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "literature search",
+   "what": "No reading and no key found. Not opened: list in NOTES.md of both folders.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "No clear copy of the enciphered words is known. The consonants stand for themselves, and the sense of the words fixes the five vowel signs. Graded in the review of PR #4600 (AI agent) and raised to read by decision of the maintainer Daniel Bourdeau, 28 Dec 2026; no person who reads Greek has checked it.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.923,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.txt: 12 of 13 cipher words sure, 1 probable (δυσουρίας)",
+  "verification": [
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "not applicable",
+   "notes": "Half of the signs are plain consonants; the project's letter model was not run. Our own count is in controls.py; its margin is narrow."
+  },
+  "gaps": [
+   {
+    "item": "first letters of δυσουρίας",
+    "blocker": "illegible",
+    "detail": "written over and struck out"
+   },
+   {
+    "item": "the sign for ε",
+    "blocker": "too-short",
+    "detail": "occurs twice"
+   },
+   {
+    "item": "a reader's grade",
+    "blocker": "workable",
+    "detail": "a person who reads medical Greek, with the page"
+   }
+  ],
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "Lead 12892 pointed to the book and its cipher passages; f. 137v is not named in it.",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "Signs, key and reading, with Claude agents.",
+    "date": "2026-12-28"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f137v",
+    "label": "f. 137v, last three lines",
+    "transcription": "cipher.txt",
+    "decryption": "decrypt.txt",
+    "reading": "reading.txt",
+    "translation": "translation.txt",
+    "state": "read",
+    "read_share": 0.923,
+    "floor_used": true,
+    "language": "Greek",
+    "cipher_markup": "⟦⟧",
+    "reading_review": {"grade": "A", "by": "PR review of #4600 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Late Greek recipe in connected sentences, spelled by sound: a little henbane root against the stone, only a little because it makes dizzy. The consonants stand in clear and five vowel signs give 12 of 13 words. The page was not opened. No person who reads Greek has checked it."},
+    "cipher_words": 13,
+    "holes": 1,
+    "summary": "A short recipe against the stone: a little henbane root, and only a little because it makes one dizzy. A historical text, not a remedy: henbane is poisonous."
+   }
+  ],
+  "notes": "The author did not grade the text and asked for a reader. The review of PR #4600 (AI agent) gave grade A. No person who reads Greek has checked it."
+ }
+}

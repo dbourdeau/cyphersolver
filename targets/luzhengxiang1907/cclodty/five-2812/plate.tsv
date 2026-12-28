@@ -1,0 +1,23 @@
+# Second blind reading of two figures of 8568, 28 Dec 2026, asked for in the review of PR #4588. The 2 figures and 16 undisputed ones of the same form
+# were boxed, cut out of the page image (vol. 2 part 04, PDF page 25, 2360x3307) and mixed. Two AI readers (Claude Opus 5.6 and Claude Sonnet 5.6) saw only the cuts,
+# each in another order; answer 0-9 or X, with a second choice and how sure. Undisputed figures: reader A 16 of 16, reader B 15 of 16 (one X). No person read them.
+# group = number in transcription-8568.txt counted row by row, figure = 1 to 5; x0 y0 x1 y1 = the box in page pixels.
+telegram	group	figure	x0	y0	x1	y1	undisputed	reader A	second	how sure	reader B	second	how sure
+8568	11	2	1376	1762	1409	1818	asked	2	3	low	X	2	low
+8568	16	5	1846	1866	1900	1936	asked	3	-	high	3	0	low
+8568	1	2	494	1574	532	1646	8	8	-	high	8	-	high
+8568	3	5	1464	1568	1528	1626	8	8	-	high	8	-	high
+8568	4	1	1654	1584	1686	1622	2	2	0	low	X	2	low
+8568	4	3	1764	1576	1818	1656	7	7	-	high	7	-	high
+8568	8	4	1794	1678	1844	1742	8	8	-	high	8	-	high
+8568	9	4	614	1774	648	1828	5	5	8	medium	5	8	medium
+8568	12	2	1676	1772	1722	1834	3	3	-	high	3	-	high
+8568	13	2	516	1842	570	1928	8	8	-	high	8	-	high
+8568	13	4	638	1876	678	1906	2	2	-	high	2	-	medium
+8568	13	5	698	1870	738	1904	2	2	-	high	2	-	medium
+8568	15	1	1258	1858	1318	1938	7	7	-	high	7	-	high
+8568	15	2	1332	1858	1368	1916	3	3	-	high	3	-	high
+8568	16	2	1716	1864	1770	1942	7	7	1	medium	7	-	medium
+8568	17	5	639	1970	678	2008	0	0	2	medium	0	-	medium
+8568	19	2	1319	1956	1361	2016	3	3	-	high	3	-	high
+8568	25	4	602	2134	664	2236	7	7	-	high	7	-	high

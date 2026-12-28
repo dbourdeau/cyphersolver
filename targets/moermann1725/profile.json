@@ -233,9 +233,9 @@
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-25",
-  "last_date": "2026-12-25"
+  "last_date": "2026-12-28"
  },
  "solution": [
   {
@@ -279,17 +279,26 @@
    "kind": "literature search",
    "what": "Repository, pull requests, issues, two web searches: archive finding aids only. DECODE, Cryptiana and printed works not consulted.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Words written above the numbers in Wien 156 (moermann1725b, torring1726) and Wien 160 (moermann1726d) carried over: 558 frau, 72 ss, 267 at. One word leaves the braces (Frau); Cardinalat stays there, its first number rests on the context. Now 373 sure, 53 probable, 16 supplied, 10 open of 452 cipher words; before: 372 sure. Frozen key and tests unchanged. Counted with moermann1726c/verification/whole-code/recount.py.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
-  "fraction_read": 0.823,
+  "fraction_read": 0.825,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "outcome.texts, cipher words, strict: 372/452; probable, supplied and open words are holes.",
+  "fraction_read_source": "outcome.texts, cipher words, strict: 373/452; probable, supplied and open words are holes.",
   "key": "partial",
   "method": "read with known key",
-  "method_basis": "272 of 300 values from moermann1720b, itself built on mirandola1723 and on syllables written above the numbers; 11 from words written above the numbers in 1725; 17 from context.",
+  "method_basis": "272 of 300 values from moermann1720b, itself built on mirandola1723 and on syllables written above the numbers; 11 from words written above the numbers in 1725; 17 from context, one of them (558) since confirmed by a word of the time in Wien 160.",
   "first_break": false,
   "key_evidence": "The frozen key agrees with 224 of 245 words and syllables written above the numbers in a letter of 30 December 1725 (best shuffled key 0.069) and scores -2.513 on 124 pairs of numbers without decipherment (best of 200 shuffled keys -3.080). The values from context have no such evidence.",
   "contribution": [
@@ -411,8 +420,8 @@
     "summary": "The Empress suggests exile for Count Cifuentes and a letter of the Emperor as satisfaction; the Emperor does not esteem him, but he staked his {life} for him. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 149,
-    "holes": 27,
-    "read_share": 0.818,
+    "holes": 26,
+    "read_share": 0.825,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. reading_review is left to the reviewer."
    },
    {

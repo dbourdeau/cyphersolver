@@ -70,6 +70,8 @@ The two copies give a common reading for every cipher number; a few carried a qu
 
 The 407 numbers of `moermann1726e` (PR #4033), two of `moermann1724` (PR #4070: 551, 782) and three new ones, 433, 858 and 1033, all five from the context and grade D. The last column but one counts the places in these two drafts. `verification/key-frozen.tsv` is the copy that was hashed.
 
+**Values carried over on 28 December 2026.** 72 is *ss*, grade A (`moermann1725b`, PR #4510); 386 *Buol*, grade B (the same); 558 *frau*, grade A (`moermann1726d`, PR #4433). Only 72 stands here, once, in a word that was already sure, now *wissen*; no count changes.
+
 ## Prior work
 
 - In this repository: `mirandola1723` (key, PR #3366) and the folders of the same code from 1719 to 1726. A search of files, issues and pull requests found nothing on Wien 149.

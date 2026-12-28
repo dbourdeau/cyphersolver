@@ -1,0 +1,230 @@
+{
+ "schema_version": 1,
+ "target": "phill1577",
+ "title": "Berlin, Phill. 1577, f. 73v: love, enmity and bonds, a line in invented signs in the hours of Apollonius",
+ "documents": [
+  {
+   "id": "f73v",
+   "read": "not read",
+   "shelfmark": "Staatsbibliothek zu Berlin, Ms. Phill. 1577 (gr. 173), f. 73v (scan 150)",
+   "date": "15th century (the book)",
+   "year": 1450,
+   "country": "unknown",
+   "language": "Greek",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "separate collection",
+     "printed edition"
+    ],
+    "source": "The scribe's gloss over 8 of the 36 signs; the same hour in clear in Paris gr. 2316, f. 325r, quoted by Nau (1907) and Boll (1908).",
+    "partial": true
+   },
+   "length": {
+    "tokens": 36,
+    "distinct": 16,
+    "unit": "symbols",
+    "measured": true,
+    "file": "cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Viewer of the Staatsbibliothek zu Berlin, on screen",
+    "image_quality": "fair",
+    "notes": "Copied by one model that recognised the words; copied again by shape by another agent (second_copy.txt)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Simple substitution with invented signs, one sign for one letter; the καὶ and εἰς πᾶν between the two groups are in clear.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 16,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "sibling_key": "The vowel cipher of f. 137v (phill1577b) is another key."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "The sense was in print: Boll, CCAG VII (1908), p. 178, with the parallel of Paris gr. 2316 after Nau (1907). Neither read the signs. No reading sign by sign was found; several books were not opened (NOTES.md), and DECODE was not queried.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "crib"
+  ],
+  "attack": "crib",
+  "human_role": "Brice Dudout set the task and the rules. AI agents looked at the pages, copied the signs, found the values, ran the counts and wrote the text. No person has checked them.",
+  "tools": [
+   "decode.py",
+   "controls.py",
+   "compare.py"
+  ],
+  "models": [
+   "Claude Opus (the reader)",
+   "Claude Opus (the second copy)"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "access",
+   "what": "Pages looked at one by one in the free viewer of the library.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "23 and 13 signs of 16 kinds; the words were recognised during the copy.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "contextual inference"
+   ],
+   "what": "The scribe's gloss ἐναντίον fixes six values; the text of Paris gr. 2316 (the crib named in lead 12892 and the sweep note of 27 December 2026) and the sense give the other ten.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Reversed alphabet, and the scribe's tables on ff. 84v-85r: none is the alphabet of f. 73v.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "The six values of the gloss fit all 10 signs they cover in the first group (best of 200 shuffled alphabets: 8). Letter score -2.21, against -3.60 for the best shuffled one. Not blind.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Second copy by shape, by another agent that did not see the reading but saw the gloss: 36 signs; 45 like pairs in common (47 in the copy, 52 in the reading; best of 20,000 shuffles 22). Compared after the fact.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "literature search",
+   "what": "The sense is in Boll and Nau; no values and no reading sign by sign found. Not opened: list in NOTES.md.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Values from the clear text of the same hour in Paris gr. 2316 and from the scribe's own gloss over eight signs. Not counted as read: no outside reader has graded the text.",
+  "key_evidence": "The scribe's gloss ἐναντίον and the parallel text in Paris gr. 2316; controls.py.",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.857,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.txt: 6 of 7 cipher words sure, 1 probable (δεσμὰ)",
+  "verification": [
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "not applicable",
+   "notes": "36 signs, too short for the project's letter model, which was not run. Our own count is in controls.py."
+  },
+  "gaps": [
+   {
+    "item": "ending of δεσμὰ",
+    "blocker": "too-short",
+    "detail": "the sign is α, the grammar wants another ending"
+   },
+   {
+    "item": "γ, η, χ, θ, δ",
+    "blocker": "too-short",
+    "detail": "used once each; fixed by the sense and the parallels"
+   },
+   {
+    "item": "a reader's grade",
+    "blocker": "workable",
+    "detail": "a person who reads Greek, with the page and Paris gr. 2316"
+   }
+  ],
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Lead 12892.",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "The crib: the text of Paris gr. 2316 set against the number of signs (sweep note of 27 December 2026).",
+    "date": "2026-12-27",
+    "source": "research/sweep_2026-12-27_unread_in_print/README.md"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "The scribe's gloss ἐναντίον over the second group."
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "Signs, values and reading sign by sign, with Claude agents. The sense was already in Boll (1908) and Nau (1907).",
+    "date": "2026-12-28"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f73v",
+    "label": "f. 73v, fourth hour of the night",
+    "transcription": "cipher.txt",
+    "decryption": "decrypt.txt",
+    "reading": "reading.txt",
+    "translation": "translation.txt",
+    "state": "decoded, not read",
+    "language": "Greek",
+    "cipher_markup": "⟦⟧",
+    "reading_review": {"grade": "B", "by": "PR review of #4600 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Late Greek, one clause: \"of love and enmity and bonds ... hostile matter\". It follows from the signs and values, but five values are used once and rest on the sense, and the end of δεσμὰ does not fit the grammar. The page was not opened. No person who reads Greek has checked it."},
+    "cipher_words": 7,
+    "holes": 1,
+    "summary": "In the list of what each hour of the night is good for, the fourth hour is said to be effective for love, enmity and bonds, and for every hostile matter. The scribe hid these words in invented signs."
+   }
+  ],
+  "notes": "The author did not grade the text and asked for a reader. The review of PR #4600 (AI agent) gave grade B. No person who reads Greek has checked it."
+ }
+}

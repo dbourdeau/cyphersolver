@@ -1,10 +1,10 @@
 # Zante committee notes of 1825-26 in an invented sign alphabet (Benaki Museum, acc. no. 1/26 to 1/31)
 
 Status: in progress. Read in part; key partial and **not validated**. Two pre-registered tests on the lower part of 1/26 gave
-0.5929 and then 0.7015 against a bar of 0.80; a third pre-registered test found that 1/30 is written with another
-repertoire of signs, so the key does not apply to it and 1/30 is not read. Next step: a better transcription of the
-doubtful signs against the images, and a test on a piece by the same hand that has never been decoded (none is left
-among the six pieces).
+0.5929 and then 0.7015 against a bar of 0.80. A third found 1/30 to be in another repertoire of signs; that was because
+the page had been transcribed upside down. Turned upright, the main text of 1/30 reads with the same key (27 Dec 2026,
+section "1/30 turned upright"). Next step: the foot and verso of 1/30, the doubtful signs of 1/26, and a check of the
+readings by a person who knows Greek.
 
 **No claim of priority is made.** The museum's notices already give the writer, the addressee, the dates and the
 nature of these pieces, so somebody read them or had a key. What this folder adds is a sign table, sign-by-sign
@@ -25,7 +25,7 @@ writer is Spyridon Metaxas and the addressee N. Kalyvas, of the ephorate (commit
 | 1/27 | 2335 | receipt, 21 May, year not read | 110 |
 | 1/28 | 2336 | receipt, 15 January 1825 | 110 |
 | 1/29 | 2337 | receipt, 2 February 1826 (the museum gives the same date) | 178 |
-| 1/30, recto and verso | 2338 | another hand; **not read** | 1 587 in the blind transcription of test 4 |
+| 1/30, recto and verso | 2338 | declaration of the "Sacred Body" to its sworn brothers, signed Miltiades [?Nitis]; the museum: enciphered text of a secret society, probably an oath, undated | 1 080 (main text; about 500 more not transcribed) |
 | 1/31 | 2339 | three receipts for travel expenses, 10 February, 6 April, 18 May, year not read (the museum: receipts for travel expenses) | 278 |
 
 **Images.** Images of the Benaki Museum, used for private study; their conditions of reuse were not confirmed, so no
@@ -35,13 +35,14 @@ folders named in the French working files are private and are not part of this f
 ## The system
 
 - Simple substitution, one sign for one letter, on Greek written phonetically: ι also for η, υ, ει, οι; ε for αι; ο
-  for ω; no separate sign met for η, ω or ψ; γκ written νκ. ου is written ο + a two-lobed sign (S40).
+  for ω; no separate sign met for η or ω; ψ (S42) met only in 1/30, in two words; γκ written νκ. ου is written ο + a two-lobed sign (S40).
 - Words are separated by blanks, and groups often by a dot on the line. Numbers are Arabic numerals in clear, framed
   by small dots. Each receipt ends with a drawn frame holding digits (3 8 2 2 and the like) and the signature.
 - Signs are cursive invented shapes (hooks, "fractions" with a dot, loops), several with a mark above or below. The
   marks are noted as seen; in the training pieces only one of them changes the letter (the flat x S08 / S08.1b = ρ
   against the narrow antenna form S08.ta = ε).
-- 41 tokens (24 base shapes) in `key.tsv`: 26 sure, 14 probable, 1 open (S18).
+- 42 tokens (25 base shapes) in `key.tsv`: 26 sure, 15 probable, 1 open (S18). S42 was added on 27 Dec 2026; the other 41 are
+  the frozen key v3.
 
 ## How the key was obtained
 
@@ -88,7 +89,8 @@ the reading files.
   keep them, and whatever they appoint me I will do ..."); unread: `μοζ` (l. 19), `τοζ` (l. 21), `γαραχι` (l. 23),
   `ζακιρο` (l. 24), the closing line 25 after the drawings, and the verso. 83 words as divided by the test's reader:
   61 read, 11 doubtful, 11 unread.
-- **1/30**: not read (see test 4).
+- **1/30**, main text (`reading_1.30.md`): the heading "The Sacred Body", fifteen lines of continuous Greek and the
+  signature. 219 words, 198 unmarked. The foot of the page, the large writing at the head and the verso are not read.
 
 The training readings (1/27, 1/28, 1/29, 1/31, 1/26 l. 1-11) are readings of the pieces the key was fitted on: the
 share of words read there measures the fit, not a test.
@@ -199,9 +201,33 @@ cross-shaped S11, θ; `ναμιν`; a numeral at the head of the verso); four ch
 given to the agents of test 2 and are not carried into the files of this folder. Selection rule and controls were
 not recorded in the form the repository asks for a `sign_check`, so none is declared.
 
+## 1/30 turned upright (27 Dec 2026)
+
+Work of joelbraun with Claude (Opus 5.6), using key v3 and the sign inventory of PR #1482 (Brice Dudout).
+
+- **The page is upside down in the museum's image**, and the transcription of test 4 followed the image. A cursive sign turned
+  180 degrees looks like a different sign, which explains the 49 % found outside the inventory. The score of test 4 stands as
+  measured; its verdict ("another repertoire of signs") does not hold.
+- **Upright, the page has the signs of the other five pieces**, and key v3 reads it with no value changed. 1/30 was not among the
+  pieces the key was fitted on. One sign is new: S42, like S16 (π) with a second foot; it occurs in `ριψετε` and `ανιψι`, hence ψ.
+- **Controls on the first copy**, which was made knowing the key: 64.5 % of the text falls in words of four letters or more found
+  in a phonetic Greek word list, against 5.6 % for the best of 1000 shuffled keys (14.5 % if vowels stay vowels). The upside-down
+  blind transcription of test 4, matched sign for sign on held-out lines, agrees at 68.3 %, against 24.0 % for the best wrong
+  pairing of lines (that transcription was made without the key's letters in view).
+- **Blind second copy** (`validation/upright130/`): 1005 of 1041 letters agree (0.9654; bar fixed beforehand 0.90). The
+  transcription given here is the blind copy, with the differences settled on the enlarged image; in most of them the blind copy
+  was right and the first copy had followed the expected spelling (`πατιριδοσ`, `αλοτιριι`, `ομοθισκον`).
+- **None of this is a registered held-out test**, and it does not validate the key by the rule of 7 December: the piece was not
+  fresh, the freeze was local, and the same AI model made both copies.
+- **The society.** The heading and the signature name the "Ἱερὸν Σῶμα", the society to which the inventory attaches N. Kalyvas.
+  The year is not read. Whether the hand is that of Metaxas was not studied.
+- **Seen but not claimed**: at the foot, one reader made out `ο ιπουργοσ` ("the minister"), `απριλιου` ("of April") and a few
+  words of news. They have not been copied a second time and are not in the files.
+- **Prior work**: two web searches found no printed text of this declaration. The works under "Not consulted" remain so.
+
 ## Transcription doubts
 
-Signs marked `?` or `??` in the transcriptions; none has been settled against the enlarged image by a second pass
+Signs marked `?` or `??` in the transcriptions. In the five pieces of PR #1482 none has been settled against the enlarged image by a second pass
 or by a person.
 
 - 1/27 l. 1 position 12 (`S08.ta?`) - read: ε (ἔφορον); checked: image, decode. Badly formed. Unresolved.
@@ -219,6 +245,33 @@ or by a person.
   of their base shape.
 - marks above or below (all pieces, where the line above carries a mark below) - read: attributed by eye, sign by sign; checked: image, decode; the program could not decide them.
 - badly cut signs (training pieces, about 25 of 967) - read: by the transcriber's shape call; checked: image, decode; the segmentation cut them, not the hand.
+
+1/30, main text. "Blind" = the blind copy, "first" = the copy made knowing the key; a blind copy counts as the independent
+transcription. The tokens marked `?` and not named below (41) have the same letter in both copies.
+
+- `??` (1/30 L02 position 9; L14 position 1) - read: none; checked: image. Blots; L14 may be a cancelled sign.
+- S19? (1/30 L04, ε.προσθεν) - read: μ; checked: image, decode, transcription; first μ, blind S18; the long oblique of S19 on the image.
+- S42 (1/30 L06, L14) - read: ψ; checked: image, decode, transcription; blind S16 (no other code offered); a second foot below the line that no certain S16 shows.
+- S20 (1/30 L06, υποσχεσεοσ ασ) - read: one σ; checked: image, transcription; first had two; one on the image.
+- S05 (1/30 L07, φοβον) - read: β; checked: image, decode, transcription; blind S08; the wide low cup of S05 on the image.
+- S06 (1/30 L05 πατιριδοσ, L09 πατιριοτιν, L10 αλοτιριι) - read: ι before ρ; checked: image, transcription; first omitted it; clear on the image.
+- S20? (1/30 L08, ισ καθε) - read: σ; checked: image, decode, transcription; blind S08.ta; a detached hook above the bar.
+- S13? (1/30 L09, πολεμνκι) - read: ν, corrected in the reading; checked: image, transcription; first ι; the crossed form of S13 on the image.
+- S10? (1/30 L09, διφεντ-) - read: φ; checked: image, decode, transcription; heavy ink, perhaps α written into it.
+- S13? (1/30 L10, αρπασουν) - read: ν; checked: image, decode, transcription; blind S08.ta; a blotted crossed stroke.
+- S06? (1/30 L10, πολιτικι) - read: ι; checked: image, decode, transcription; blind S31; blotted.
+- S08? (1/30 L12, χαρα) - read: ρ; checked: image, decode, transcription; blind S11 and a doubtful S15. Unresolved.
+- S31? (1/30 L13, καρζετε) - read: ζ; checked: image, transcription; first left it open; loop on the line, not below it.
+- S08.ta? and the sign before it (1/30 L14, ασιβιε) - read: ε; checked: image, transcription; first had α, ν. Unresolved.
+- S31? (1/30 L14, κζραυγε) - read: ζ, not used in the reading; checked: image, transcription; first had ε, κ. Blotted. Unresolved.
+- S20? (1/30 L14, last sign) - read: σ; checked: image, decode, transcription; blind S31; cut by the edge.
+- S06? (1/30 L15, κιριτουν) - read: ι; checked: image, decode, transcription; blind S08.ta.
+- S11 (1/30 L04, σταθεροτιτοσ) - read: θ; checked: image, transcription; first omitted it; on the image.
+- S20 (1/30 L07, ενεσσπιρον) - read: two σ; checked: transcription; first had one; not enlarged. Unresolved, no effect on the word.
+- S14 (1/30 L16, ελλινεσ) - read: two λ; checked: image, transcription; first had one.
+- S08 (1/30 L16, ομοθιρσκουσ) - read: ρ after ι; checked: image, transcription; first had the usual order.
+- S11 S08.ta S13 S01 S15 (1/30 L02, ορκισθεντασ) - read: θεντα; checked: image; a first look gave ορκισμενουσ, the enlarged image θεντα; one copy only.
+- S01 S02 S06 and the rest of the heading (1/30 L01-L02) - read: as given; checked: image, decode; one copy only, made knowing the key.
 
 ## Limits
 
@@ -239,10 +292,10 @@ or by a person.
 
 ## Remaining gaps
 
-- 1/30, recto and verso (about 1 570 to 1 590 signs, another hand, about nineteen recurrent shapes of its own mixed with signs shared with the other pieces) - blocker: no-key-material; a frequency attack of its own has not been tried.
+- 1/30, date line and notes at the foot, large writing at the head, verso (about 500 signs) - blocker: workable; no careful transcription has been made.
 - 1/26 l. 12-14 - blocker: not-attempted; never transcribed under the v3 inventory.
 - 1/26 l. 19, 21, 23, 24, the closing line 25 and the verso; 1/28 l. 2-3 - blocker: illegible; doubtful signs on images of limited definition, and the sign S18 without a value.
-- Validation of the key - blocker: no-key-material; a fresh piece by the same hand is needed, or better images of 1/26.
+- Validation of the key - blocker: workable; the foot and verso of 1/30 have never been decoded in full and could serve for a registered test.
 - The literature listed under "Not consulted", and a question to the museum - blocker: not-attempted.
 
 ## Escalation
@@ -252,7 +305,7 @@ or by a person.
 - [x] known-keys: Rangos 1902 p. 266 and Benaki 1/22 tried; different systems.
 - [ ] print: Philimon (1834), Mexas (1937), Kandiloros, Protopsaltis, Zois, the Romas archive edition, Konomos (Ο Ερανιστής), Kargakos (2019), HistoCrypt 2025-2026 not consulted; the museum not asked.
 - [x] key-rebuild: key v1, v2, v3 rebuilt from the training pieces; v3 tested (0.7015, under the bar).
-- [ ] retry: settle the doubtful signs of 1/26 l. 15-26 against the enlarged image (a person), transcribe 1/26 l. 12-14, attack 1/30 on its own frequencies.
+- [ ] retry: settle the doubtful signs of 1/26 l. 15-26 against the enlarged image (a person), transcribe 1/26 l. 12-14 and the foot and verso of 1/30, have the readings checked by a person who knows Greek.
 
 ## Maintainer review of PR #1482 (round 23, 8 Dec 2026)
 
@@ -273,9 +326,9 @@ or by a person.
 
 ## Files
 
-- `key.tsv`: key v3 (token, value, status, shape, evidence).
+- `key.tsv`: key v3 (token, value, status, shape, evidence), with S42 added from 1/30.
 - `transcription_<piece>.txt`, `decryption_<piece>.txt`, `reading_<piece>.md`, `translation_<piece>.md` for 1.26,
-  1.27, 1.28, 1.29, 1.31.
+  1.27, 1.28, 1.29, 1.30, 1.31.
 - `validation/`: the working files of the three tests, in French, unchanged, laid out so that the paths written in
   the `.sha256` files resolve from this folder:
   - `validation/validation/` (test 1): `PREREG-BENAKI.md`, key and inventory v2, `dec_v2.py`, the blind
@@ -286,7 +339,8 @@ or by a person.
   - `validation/validation4/` (test 4): `PREREG-BENAKI-4.md`, `RESULTAT-BENAKI-4.txt`, freeze, requests and replies;
   - `validation/v3/`: the frozen `CLE-V3.tsv`, `INVENTAIRE-V3.md` (shapes only) and `dec_v3.py`;
   - `validation/lecteur/`, `validation/lecteur3/`: the decoded strings given to the two readers and their readings;
-  - `validation/aveugle4/`: the blind transcription of 1/30 and the transcriber's notes.
+  - `validation/aveugle4/`: the blind transcription of 1/30 (page upside down) and the transcriber's notes;
+  - `validation/upright130/`: the blind second copy of 1/30, page upright, in English, with its own README (27 Dec 2026).
   To re-run a score: `python3 validation/validation/score_benaki.py validation/lecteur3/CHAINE.txt
   validation/lecteur3/LECTURE-INDEPENDANTE.tsv`. These tests were made with the contributor's own kit, not with
   `tools/holdout`, and no freeze was posted to the registry issue before the runs: by the repository's rule they are

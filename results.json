@@ -14,6 +14,30 @@
    ],
    "rows": [
     {
+     "target": "**U 35 → Admiral Scheer on the sinking of the cruiser Baleares**, two naval Enigma messages, NARA, RG 242, T1022, roll 3414, frames 44–45 (catalogue 12042; contributed by Bryce Adams, issue #4533)",
+     "date": "6 Mar 1938",
+     "landed": "28 Dec 2026",
+     "extent": "partial (30 of 36 words, 83.3%)",
+     "result": "**Key recovered from ciphertext-only**: naval Enigma, reflector B, wheels III II I, rings AAY (only the right ring is fixed by the messages), six plugs, found from the 148 letters of FT 1132 by index of coincidence and hill climbing; the same key opens FT 1140. 234 of 244 letters come straight from the key (FT 1132 20 of 22 words, FT 1140 10 of 14); the ten others are slips in the log. The Baleares is sunk, and four British destroyers have picked up ten officers and 350 men, who are landed at Palma. The naval command complained that the messages had been enciphered with wrong plug connections, so these plugs may not be those laid down for the day. FT 1910 of the same evening does not open. A second simulator gives the same text; groups compared with the scans by an AI model; no person has checked the reading.",
+     "where": "[`targets/u35baleares1938/`](targets/u35baleares1938/) · [write-up](https://cyphersolver.com/u35baleares1938.html)"
+    },
+    {
+     "target": "**A recipe for the stone in a vowel cipher**, in a Greek astrological book, Berlin, Staatsbibliothek, Ms. Phill. 1577 (gr. 173), f. 137v (contributed by Brice Dudout with Claude agents, PR #4600; not a catalogue entry; lead 12892 names the book)",
+     "date": "15th century (the book)",
+     "landed": "28 Dec 2026",
+     "extent": "complete (12 of 13 cipher words, 1 hole; short-text floor)",
+     "result": "**Key recovered from ciphertext-only**: the consonants are plain and five signs stand for the vowels, found from the sense of the words. A little henbane root against the stone, and only a little because it makes one dizzy; a historical text, not a remedy: henbane is poisonous. The test was not blind, and the order of the five values wins only narrowly (-2.38 against -2.44, best of 120). δυσουρίας is only probable. Boll (1908) printed the opening words and did not know the script; no reading was found, but Touwaide’s catalogues and collections of Greek recipes were not opened, and DECODE was not searched. Counted as read by the maintainer’s decision of 28 Dec 2026. The review could not open the page; no person who reads Greek has checked it.",
+     "where": "[`targets/phill1577b/`](targets/phill1577b/) · [write-up](https://cyphersolver.com/phill1577b.html)"
+    },
+    {
+     "target": "**Kalle and the Prophet Jonah: two coded notices in the weekly Karlshamn**, 23 April 1881, part 1, p. 4, and 29 April 1882, p. 3 (Kungliga biblioteket) (contributed by Andrew Beling with AI agents, PR #4601; not a catalogue entry)",
+     "date": "1881–1882",
+     "landed": "28 Dec 2026",
+     "extent": "partial (154 of 165 words, 93.3%)",
+     "result": "**Key recovered from ciphertext-only**: every letter printed one step on in the Swedish alphabet with w; ö is not wrapped round, so a printed ö is ä or ö. The key gives 151 words exactly, the second value of ö two more, and one rests on a doubtful sign (153 of 165, 92.7%, without it); 121 of 128 words in 1881 and 33 of 37 in 1882. Kalle tells a friend of a drunken Easter at the workshop; a year later the Prophet Jonah asks for a sample and jokes about the Good Templars. Open: 11 words, eight with a slip of the print and a marked guess, three without a guess. Nobody is identified. The review could not compare the letters with the scans; no person has checked the transcription or the reading.",
+     "where": "[`targets/karlshamn1881/`](targets/karlshamn1881/) · [write-up](https://cyphersolver.com/karlshamn1881.html)"
+    },
+    {
      "target": "**Two monks' names in cipher in a Syriac hymn book**, Paris, BnF, Syriaque 173, f. 122r (not a catalogue entry)",
      "date": "16th century or later",
      "landed": "28 Dec 2026",
@@ -3861,6 +3885,14 @@
    ],
    "rows": [
     {
+     "target": "**Love, enmity and bonds: a line in invented signs in the hours of Apollonius**, Berlin, Staatsbibliothek, Ms. Phill. 1577 (gr. 173), f. 73v (lead 12892; contributed by Brice Dudout, PR #4600)",
+     "date": "15th century",
+     "landed": "28 Dec 2026",
+     "extent": "none (decoded, not read: 6 of 7 cipher words sure, 1 probable)",
+     "result": "**Key recovered based on plaintext from external sources**: 36 signs with 16 values, from the clear text of the same hour in Paris gr. 2316 and the scribe’s own gloss ἐναντίον. The hour is good for love, enmity and {bonds}, and for every hostile matter. Boll (1908) and Nau (1907) had already printed the sense from the parallels; the values of the signs were not found in print, but several books were not opened and DECODE was not queried. Using the text of gr. 2316 as the crib was Daniel Bourdeau’s idea (lead 12892). Five values are used once and rest on the sense, and the ending of δεσμὰ does not fit the grammar. The test was not blind; the review did not open the page, and no person who reads Greek has checked it. The cipher on f. 137v is another key (phill1577b). No page.",
+     "where": "[`targets/phill1577/`](targets/phill1577/)"
+    },
+    {
      "target": "**Two notes from Wollaston in cipher in Mary Smith’s recipe book**, Folger Shakespeare Library, V.a.682, leaf [136] verso (catalogue 824; contributed by William L. L. Williams V, PR #4544)",
      "date": "after 1722",
      "landed": "28 Dec 2026",
@@ -4628,6 +4660,22 @@
    ],
    "rows": [
     {
+     "target": "**General Emiliano Lojero (Matamoros) → General Bernardo Reyes (Monterrey)**, telegram, CEHM-Carso, Fondo DLI, DLI.16.3108.1 (not in the catalogue; contributed by Tarruck Wheeler, issue #4584)",
+     "date": "26 Mar 1892",
+     "landed": "28 Dec 2026",
+     "extent": "already deciphered at the time (2 of 2 cipher words)",
+     "result": "**Key recovered based on adjacent plaintext**, partial: eight numbers for letters and one code number, from the clear text on the same form. The text is not new: Lojero will report the release of Lieutenant Colonel Alejo Sánchez. Each number occurs once, so nothing confirms a value a second time. The older key of Lojero and Reyes (reyes1890) gives none of the eight letters, and no other key table here fits. Numbers and clear text compared with the scan by an AI reviewer; no person besides the finder has checked them. No page: one telegram of nine numbers.",
+     "where": "[`targets/lojero1892/`](targets/lojero1892/)"
+    },
+    {
+     "target": "**Three pieces of the Bavarian legation in Vienna with the words of the time above the numbers**: Mörmann to the Elector Max Emanuel, March 1720 (Wien 138); Max Emanuel to Vienna, 12 February 1723 (Wien 144); letters from Munich, 1725–1726 (Wien 156), BayHStA, Gesandtschaft Wien (not in the catalogue; contributed by Brice Dudout, PRs #3366, #3960 and #3991)",
+     "date": "1720–1726",
+     "landed": "27 Dec 2026",
+     "extent": "partial (286 of 344 cipher words in the three letters of 1720, 83.1%; the other two folders were already known in clear)",
+     "result": "**Key recovered based on adjacent plaintext**: syllables and words stand above the numbers in the letter of 1723, on other pages of Wien 138 and in the letters of Wien 156. They gave the first key of the legation's code and many later values. The three letters of March 1720 have no such words; read with that key: 51 words probable, 7 supplied, none open. The letters of 1723 and of Wien 156 were already known in clear from the words above the numbers. The drafts read with this key have their own record, on the same page. No person has checked the copies against the images.",
+     "where": "[`targets/moermann1720b/`](targets/moermann1720b/) · [`targets/mirandola1723/`](targets/mirandola1723/) · [`targets/torring1726/`](targets/torring1726/) · [write-up](https://cyphersolver.com/moermann1726c.html)"
+    },
+    {
      "target": "**Governor Pascual M. Hernández (San Luis Potosí) → General Mariano Escobedo, Minister of War**, nine telegrams, AHSEDENA XI/481.4/10843, PDF p. 10, 11287, pp. 81 and 174, 11522, pp. 118–216, 11640, p. 161, and 11641, p. 145 (not in the catalogue; contributed by Andrew Beling, PR #4562)",
      "date": "31 Aug to 31 Oct 1876",
      "landed": "28 Dec 2026",
@@ -5156,11 +5204,11 @@
      "where": "[`targets/ekeblad1768/`](targets/ekeblad1768/) · [write-up](https://cyphersolver.com/ekeblad1768.html)"
     },
     {
-     "target": "**Portuguese colonies → the Minister of the Colonies, Lisbon**, 32 code telegrams from Cape Verde, Angola, Guinea, Macau and Mozambique, Museu da Presidência da República, PT/MPR/AAJA (21 telegrams of catalogue 11715, which stays open for the others; contributed by Jacob Houtrouw, issue #3757)",
-     "date": "7 July 1916 to 16 April 1917",
+     "target": "**Portuguese colonies → the Minister of the Colonies, Lisbon**, 91 code telegrams from Cape Verde, Angola, Guinea, Macau, São Tomé and Príncipe and Mozambique, Museu da Presidência da República, PT/MPR/AAJA (79 of catalogue 11715, which stays open; contributed by Jacob Houtrouw, issue #3757, and cclodty with Claude, issue #4577)",
+     "date": "7 April 1916 to 23 April 1917",
      "landed": "25 Dec 2026",
-     "extent": "partial (731 of 765 code groups, 95.6%; 27 of 32 telegrams complete, five in part; open avenues)",
-     "result": "**Key recovered based on adjacent plaintext**: from 414 values that this project had collected from copies in clear in the same archive, Jacob Houtrouw found that the code book is alphabetical and that its page numbers changed and its lines were turned round after July 1916, and placed the other words by their neighbours. Submarines off Cape Verde, a column beaten in Angola, a quarrel with Canton over Lapa, empty treasuries. The 21 telegrams of the catalogue entry give 527 of 560 groups (94.1%), the 11 known before 204 of 205. 744 of 761 groups agree with the project’s own copy; the scans were not opened here. 180 of the 438 words stand in one telegram only. Another 58 telegrams are open.",
+     "extent": "partial (948 of 1,057 code groups, 89.7%, in 49 counted telegrams; 42 more decoded, not read; open avenues)",
+     "result": "**Key recovered based on adjacent plaintext**: from 414 values that this project had collected from copies in clear in the same archive, Jacob Houtrouw found that the code book is alphabetical and that its page numbers changed and its lines were turned round after July 1916, and placed the other words by their neighbours. Submarines off Cape Verde, a column beaten in Angola, a quarrel with Canton over Lapa, empty treasuries. The first 32 telegrams give 731 of 765 groups (95.6%); 744 of 761 groups agree with the project’s own copy. cclodty with Claude extended the code book over the other 59 telegrams: 9 reach the read bar, 8 in part, 42 decoded but not read; 674 of their 1,265 groups are sure, and 440 have a word that no second telegram proves. For 13 sure groups of the first 32 another word is proposed. George Lasry’s WWI Cipher Repository has partial decryptions of some of the telegrams, not used here. The scans were not opened here; AI review only.",
      "where": "[`targets/colonias1916/`](targets/colonias1916/) · [write-up](https://cyphersolver.com/colonias1916.html)"
     },
     {
@@ -8243,11 +8291,11 @@
      "where": "[`targets/lewenhaupt1707/`](targets/lewenhaupt1707/) · [write-up](https://cyphersolver.com/lewenhaupt1707.html)"
     },
     {
-     "target": "Lu Zhengxiang (The Hague) → the Qing Foreign Ministry (Waiwubu), eight telegrams of the Chinese minister 陸徵祥 in the Hong (洪) code book of 1902, First Historical Archives of China, 晚清國際會議檔案 vol. 2 items 91, 94, 96 and vol. 3 items 272-278 (catalogue 8567-8574; first work by Brice Dudout, PRs #2311 and #2316; parallels by Luxia, issue #2596, and Vincent Johansson, issue #4387)",
+     "target": "Lu Zhengxiang (The Hague) → the Qing Foreign Ministry (Waiwubu), eight telegrams of the Chinese minister 陸徵祥 in the Hong (洪) code book of 1902, First Historical Archives of China, 晚清國際會議檔案 vol. 2 items 91, 94, 96 and vol. 3 items 272-278 (catalogue 8567-8574; first work by Brice Dudout, PRs #2311 and #2316; parallels by Luxia, issue #2596, and Vincent Johansson, issue #4387; second reading of five telegrams by cclodty with Claude, issue #4586)",
      "date": "1907-1910",
      "landed": "14 Dec 2026 (parallels 17 Dec 2026)",
-     "extent": "partial (57 of 64 words of the three counted telegrams)",
-     "result": "**Read after matching with key from external sources**: the Hong values rebuilt by Daniel Bourdeau (t331), Andrew Beling (7150, Sa Yintu 2199) and Craig Vander Galien (strict table, Paris 7157), tested on these telegrams before decoding (RFC 3161 stamp, p = 0.001), extended with six clear/numeric pairs from the same edition found by Luxia (133 codes, 91 new; checked on the images 17 Dec 2026) and eight more by Vincent Johansson with Google Gemini (166 codes, 27 Dec 2026). 8572 complete (three ratified copies received; 9 of 10, short-text floor), 8569 complete (31 of 33, short-text floor: a request for Shi Shaochang to assist the Conference; the clear texts of 8567, 8568 and 8569 were later found in print, 清代軍機處電報檔匯編 vol. 30 nos. 838, 847, 848, by Brice Dudout, PR #4461), 8574 in part (17 of 21: apart from Convention XII, thirteen instruments ratified and deposited). 8567, 8568, 8570, 8571, 8573 decoded, not read (56-73% sure). Open: 江, 餘 probable; 46 proposed values (Yao #2182, #2596 context) not counted; a holdout check on three other Hong telegrams (12 of 34 docket characters) is not double-blind.",
+     "extent": "partial (230 of 273 words of the six counted telegrams, 84.2%)",
+     "result": "**Read after matching with key from external sources**: the Hong values rebuilt by Daniel Bourdeau (t331), Andrew Beling (7150, Sa Yintu 2199) and Craig Vander Galien (strict table, Paris 7157), tested on these telegrams before decoding (RFC 3161 stamp, p = 0.001), extended with six clear/numeric pairs from the same edition found by Luxia (133 codes, 91 new; checked on the images 17 Dec 2026) and eight more by Vincent Johansson with Google Gemini (166 codes, 27 Dec 2026). 8572 complete (three ratified copies received; 9 of 10, short-text floor), 8569 complete (31 of 33, short-text floor: a request for Shi Shaochang to assist the Conference; the clear texts of 8567, 8568 and 8569 were later found in print, 清代軍機處電報檔匯編 vol. 30 nos. 838, 847, 848, by Brice Dudout, PR #4461), 8574 in part (17 of 21: apart from Convention XII, thirteen instruments ratified and deposited). cclodty with Claude (issue #4586, 28 Dec 2026): 8567 complete (14 of 15, short-text floor) and 8568 in part (26 of 31), both also in print; 8570 in part (133 of 163: the term for signing has passed, so five conventions go by accession, and the ratifications of the three signed last year should be sent); 8571 and 8573 decoded, not read (54 of 80 and 15 of 26 sure). Open: 江, 餘 probable; 46 proposed values (Yao #2182, #2596 context) not counted; a holdout check on three other Hong telegrams (12 of 34 docket characters) is not double-blind.",
      "where": "[`targets/luzhengxiang1907/`](targets/luzhengxiang1907/) · [write-up](https://cyphersolver.com/luzhengxiang1907.html)"
     },
     {
@@ -9026,6 +9074,14 @@
    ],
    "rows": [
     {
+     "target": "**A cipher prayer for the calligrapher Petros**, Cairo, Coptic Orthodox Patriarchate, Bible 211, f. 113b (not a catalogue entry)",
+     "date": "1098 of the Martyrs (1381/82)",
+     "landed": "28 Dec 2026",
+     "extent": "complete",
+     "result": "**Read with the usual Coptic numeral cipher**: ⲫϯ ⲛⲁⲓ ⲛⲁϥ ⲁⲙⲏⲛ, \"God have mercy on him, amen\", ten signs and an opening figure taken as ⲫϯ. It stands under the scribe's name and the date at the end of a Bohairic-Arabic Apocalypse. Macomber's inventory gives the name and the date, not this line; no other notice found. Not checked by a person who reads Coptic.",
+     "where": "[`targets/cairobible211/`](targets/cairobible211/) · [write-up](https://cyphersolver.com/cairobible211.html)"
+    },
+    {
      "target": "**A monk's name in tree signs**, Jerusalem, St Mark's Monastery, SMC 3.7, f. 176b (not a catalogue entry)",
      "date": "1724 or later",
      "landed": "28 Dec 2026",
@@ -9048,6 +9104,14 @@
      "extent": "partial (11 of 24 numbers)",
      "result": "**Known principle applied; two new names.** Each number is the sum of the letters of a holy name. Plumley (1982) read nos. 1-8 and suggested Meliton for 1235. New as far as we found, and plausible rather than proved: no. 10 (2439) is Sourouthion and no. 9 (723, split over the copies) is Paramyra, so nos. 9-11 would be names of the Four Living Creatures. Three such neighbours turn up in 1 of about 1,500 random lists. The spelling behind 2439 is not yet found in a text. Nos. 12-24 are open. Müller (2001) not seen; not checked by a Coptologist.",
      "where": "[`targets/nubiannames/`](targets/nubiannames/) · [write-up](https://cyphersolver.com/nubiannames.html)"
+    },
+    {
+     "target": "**The Bavarian legation in Vienna (Franz Hannibal von Mörmann and others) ↔ Munich**, drafts and letters in one code, BayHStA, Gesandtschaft Wien 136–161; main text: Mörmann to the Elector Karl Albrecht, 24 April 1726, with postscripts to 26 April, Wien 159, images 055–174 (not in the catalogue; contributed by Brice Dudout, PRs #3366 to #4510)",
+     "date": "1719–1726",
+     "landed": "27 Dec 2026",
+     "extent": "partial (7,900 of 8,655 cipher words in ten folders, 91.2%; whole code with `moermann1720b`: 8,186 of 8,999, 90.9%)",
+     "result": "**Read with known key**: one key for the whole code, first taken from a letter of 1723 whose syllables stand above the numbers, then tested and extended volume by volume. 521 words probable, 174 supplied, 60 open. Main text: a draft report on ten conditions for Bavaria to join the alliance of Hanover, which the English and French ministers call impossible: 2,219 of 2,414 words sure (91.9%). On three other letters of its volume the key agrees with 206 of 217 words and syllables written above the numbers at the time. Two folders are decoded, not read, and are not in the count, nor are letters already known in clear. Open: 70 images of Wien 156 with words above the numbers have been searched only for some numbers (46 strips copied). The three folders that gave values from such words have their own record. The same key was still used in 1731. Part of the talks of 1725–26 has been known since Rosenlehner (1906). No person has checked the copies against the images.",
+     "where": "[`targets/moermann1726c/`](targets/moermann1726c/) · [`targets/moermann1719/`](targets/moermann1719/) · [`targets/moermann1720/`](targets/moermann1720/) · [`targets/moermann1723/`](targets/moermann1723/) · [`targets/moermann1724/`](targets/moermann1724/) · [`targets/moermann1724_149/`](targets/moermann1724_149/) · [`targets/moermann1725/`](targets/moermann1725/) · [`targets/moermann1725b/`](targets/moermann1725b/) · [`targets/moermann1726/`](targets/moermann1726/) · [`targets/moermann1726b/`](targets/moermann1726b/) · [`targets/moermann1726d/`](targets/moermann1726d/) · [`targets/moermann1726e/`](targets/moermann1726e/) · [write-up](https://cyphersolver.com/moermann1726c.html)"
     },
     {
      "target": "**Roberto V. Pesqueira (New York and Washington) ↔ General Álvaro Obregón and Fernando Torreblanca (Mexico City)**, thirteen cipher passages, El Colegio de México, Fondo Fernando Torreblanca, MX CM_FCE_0011_2654_2_3 and 3_3 (not in the catalogue; contributed by Andrew Beling, PR #4423)",
@@ -11305,6 +11369,14 @@
    ],
    "rows": [
     {
+     "target": "**P. (anonymous advertiser) → an unnamed correspondent**, personal notice, Le Figaro, Paris, 1 July 1899, Müller crop (catalogue 7225; reading by Didier Müller; package by João Costa, PR #4536)",
+     "date": "1 Jul 1899",
+     "landed": "28 Dec 2026",
+     "extent": "none (decoded, not read: 4 of 13 cipher words, 30.8%)",
+     "result": "**Read from existing decipherment**: Didier Müller’s Figaro index already gives a reading, marked “dm”. The key is a Caesar shift of five letters back, as in P.’s notice of 14 October 1899 (figaro1899oct14). *Tr[ès] inq[uiet] ... à Brux[elles]*. The other nine words are abbreviated; *itu* is one of them and stays open. The package adds a transcription from Müller’s crop, a second suggestion for *tes*, *qrest* and *itu* and a test: the shift is the best of 26. No person has checked the reading; no write-up.",
+     "where": "[`targets/figaro1899jul01/`](targets/figaro1899jul01/)"
+    },
+    {
      "target": "Walsingham letter-book, Burghley/Leicester ↔ Walsingham, London–Paris Nov 1572, BL Harley MS 260 ff. 367–369 (DECODE R8361; catalogue 125, removed)",
      "date": "7 and 26 Nov 1572",
      "landed": "27 Dec 2026",
@@ -11380,8 +11452,8 @@
      "target": "**Mattheus Lestevenon van Berkenrode, Dutch ambassador (Paris and Compiègne) → The Hague**, two letters in his code, Nationaal Archief, The Hague, 1.10.29 inv. 4266, scans 15–16, and inv. 4241, scans 5–6 (not in the catalogue; contributed by Andrew Beling, PR #4457, issue #3990)",
      "date": "19 Oct 1755 and 8 Aug 1756",
      "landed": "27 Dec 2026",
-     "extent": "partial (8 Aug 1756 complete, 272 words from the clerk’s copy of the time; 19 Oct 1755 decoded, not read, 162 of 409 groups)",
-     "result": "**Read from existing decipherment** (8 Aug 1756): the clerk of the States General entered the letter in clear in the register of secret letters (1.01.02 inv. 11787). It tells of Hawke before Port Mahon with nineteen ships of the line and of fears for Corsica. The 284 values from two other letters with clear copies give 85 of its 272 words; of the 91 units in which every group has such a value, 83 agree with the clerk. The letter of 19 Oct 1755 to Grand Pensionary Steyn has no clear copy: with the values of the other letters 162 of 409 groups have a value, so it is decoded, not read. A one-part code of three-figure numbers in nine marked series; the code book is lost, and the table for spelling changes from letter to letter. Berkenrode’s copy-book of 1755 and Steyn’s papers could settle the second letter; neither is digitised. Not compared with the scans by the reviewer; no person has checked the transcriptions.",
+     "extent": "partial (8 Aug 1756 complete, 272 words from the clerk’s copy of the time; 19 Oct 1755 decoded, not read, 252 of 409 groups)",
+     "result": "**Read from existing decipherment** (8 Aug 1756): the clerk of the States General entered the letter in clear in the register of secret letters (1.01.02 inv. 11787). It tells of Hawke before Port Mahon with nineteen ships of the line and of fears for Corsica. The 284 values from two other letters with clear copies give 85 of its 272 words; of the 91 units in which every group has such a value, 83 agree with the clerk. The letter of 19 Oct 1755 to Grand Pensionary Steyn has no clear copy: with the values of the other letters 252 of 409 groups have a value, so it is decoded, not read. The key now has 784 values; 380 of them, and three corrections, come from Brice Dudout (PR #4547), who found the States General’s volume of these letters (1.01.02 inv. 6881). A one-part code of three-figure numbers in nine marked series; the code book is lost, and the table for spelling changes from letter to letter. Berkenrode’s copy-book of 1755 and Steyn’s papers could settle the second letter; neither is digitised. Not compared with the scans by the reviewer; no person has checked the transcriptions.",
      "where": "[`targets/berkenrode1755/`](targets/berkenrode1755/)"
     },
     {
