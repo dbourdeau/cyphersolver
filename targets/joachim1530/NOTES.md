@@ -1,8 +1,60 @@
-# Passano's account of Wolsey's assets, London, March 1530
+# Passano to Francis I on Wolsey's goods and Henry VIII's money, London, 5 March 1530
 
-Status: read — surviving account substantially deciphered, 386/402 tokens coherent (96.02%) with 13 explicit emendations; key partial. The copyist's omitted page and three lines remain unavailable and unread.
+Status: read — the whole cipher, from a fuller contemporary copy found on 28 Dec 2026 (BnF Français 3014 f. 80r-v): 1,870 signs, 422 words, 403 of them sure (95.5%); 16 words carry one letter changed by hand and 3 code signs rest on the sense.
+Key state: recovered (28 signs for letters and doubled letters, 6 code signs, 3 of these met once each).
+Method: key recovered from ciphertext-only (23 Sept 2026, from the shorter copy), then applied to the fuller one.
 
-## Result, 23 September 2026
+The folder began with the eighteenth-century copy in Clairambault 331, whose copyist left out "une page 3 lignes en chiffre". The missing
+page is in Français 3014. The files of record are now in `fr3014/`; everything outside it belongs to the September work.
+
+## The fuller copy, 28 December 2026
+
+**Where it is.** BnF Français 3014, ff. 78r-81v ([Gallica, views 122-129](https://gallica.bnf.fr/ark:/12148/btv1b90599366/f126.item)), item 34
+of the volume. The cipher is on f. 80r (view 126: the account, then seven lines) and f. 80v (view 127: twenty-five lines). It came up in the
+Voynich provenance session's scan of the CoMMA corpus on 27 Dec 2026 and was passed to the by-products sweep (`research/voynich_byproducts_2026-12-27/`).
+
+**What it is.** The sender's own copy, made for the Grand Master, Montmorency. The back (f. 81v) says: "Copia della l[ette]ra alla M[aes]ta
+Chr[istianissi]ma de V. con la gionta del XV. Mandata a Mons[ignor] Ill[ustrissi]mo Gran M[aest]ro." F. 81r opens "L'original di questa el soprascritto
+giorno per la posta ordinaria a V. M.ta fu inviato".
+
+**The date is 5 March 1530, not 15 March.** The letter closes "Da Londra el V marzo MDXXX" (f. 80v) and says its last was of the 3rd (f. 78r).
+The added page (f. 81r, all in clear) is dated "Londra el XV marcio MDXXX". The Clairambault heading and the BnF catalogue give the letter the
+date of the addition. Bourrilly 1905 has it right: "J.-J. de Passano à François Ier, 5-15 mars ... B. N., fr. 3014, f. 78-81".
+
+**What the rest says** (`fr3014/reading.md`, `fr3014/english.md`). Henry VIII took over Wolsey's French pension and will grant it back to pay
+his debts. Wolsey secretly tells the envoy that Henry has little money put by, wants peace with France, has grown greedy for money and will not spend it
+on a war with Francis, and that Francis should trust the Emperor little. Passano asks that this be kept most secret. He then reports that Henry is
+naming trusted lords to raise men, county by county, not to attack but against risings and an attack through Scotland.
+
+**The key.** The September alphabet was applied unchanged to the 1,469 new signs (`fr3014/heldout.py`): 1,421 (96.7%) keep their value and read as
+Italian at once. It had to be corrected in one place and extended in others:
+
+- `9` without a dot is **e**, not o. The two values had been mixed because `9` with a missing dot also stands for t.
+- `T` is **ss**, not s: *esso*, *cossi*, *assai*.
+- New signs: `a` = x (*maxime, externa, excogitando*), `c` = z (*mezo*), `G` = tt (*detto*), `O+` = rr (*Angliterra, guerra*).
+- Code signs met more than once: `D` = Cardinale (7 times), `Q1` = el Re (5), `S2` = Re (4: *questo serenissimo Re*). In September they were open.
+- Code signs met once, so by the sense only: `S8` = Imperatore, `Q4` = pace, `Qs` = guerra. *Papa*, *amicitia* and *arme* are not excluded.
+
+**The September doubts are settled.** Ten of the 13 letters then changed by hand in the account are written correctly on this copy
+(*quanto, si dice, pervenuti, intrate, de casa, abadia, rebatuti, insieme, assignati, circa*); *magesta*, *Vinchiestri* and *sancto* lack the dot here too. *Parutite* is *partite* broken at the line end. *De so* is *d'esso*. *Dese* is not "ten" but *d'esse*: "less 3,000 scudi of those
+revenues, assigned to the Cardinal together with York". That agrees with the settlement of February 1530, a pension of 1,000 marks out of Winchester:
+at 4s. 8d. the crown (the rate in *Letters and Papers* IV no. 6271, 13 March 1530) 1,000 marks are 2,857 crowns. (The pension is from a search
+result quoting the calendar; its page was not opened.)
+
+**Checks.** Two readings of the 32 new lines were made apart, the second by a separate agent that had only the images and a list of sign names:
+1,466 of 1,469 signs agree (99.8%); the rest are the letters *se* at the edge of f. 80v line 13, which lay outside its strip, and one spot above an x
+that it doubted itself (`fr3014/compare_readings.py`). One disagreement (*excogitando*, dot or no dot) was settled on the enlarged scan for the second
+reader. The account (14 lines) was read once here, beside the September reading. `fr3014/check_reading.py`: the 1,989 letters of the reading are those of
+the decode. Key replay: 402 of 418 words exact, 16 marked, none unmarked.
+
+**Who read it before.** Nobody found. Bourrilly, *Guillaume du Bellay* (1905), cites the letter for the Paris faculty's verdict and says nothing of a
+cipher. *Letters and Papers, Henry VIII* IV, 2-15 March and 16-29 March 1530 (pages read on British History Online), has no entry for it. Tomokiyo's page on Francis I's
+ciphers lists only the Clairambault copy, as undeciphered. A web search on the shelfmark gave nothing. Le Grand 1688 was not opened.
+
+**Siblings.** Passano to the French court, 2 April 1530, Français 3019 ff. 126-127, same hand: in clear on the pages seen (126v, 127r). A letter of 27-29 March that
+Bourrilly cites at "fr. 3126 f. 106-109" was not found: the BnF catalogue gives that volume papers of 1549-54, so the number is doubtful.
+
+## Result, 23 September 2026 (the Clairambault copy; superseded above where they differ)
 
 The 22 September negative was overturned by re-transcription. Dots distinguish plaintext letters: `3=i / 3d=d`, `7=o / 7d=p`, `8=i / 8d=q`, `9=o / 9d=t`, and `S=a / Sd=g`. Straight strokes (`1`, `1d`) were separated from curved `2`, `2d`. A many-to-one substitution search on this inventory immediately gave connected Italian. The account lists ready cash, credits, one year's revenues, baghe (probably jewels/rings), gold and silver vessels, and household furnishings; its last passage names Winchester, St Albans and York.
 
@@ -110,13 +162,21 @@ and S2. Units: 381 of 395 valued signs exact (96.5%), 14 marked. None differ wit
 the 16 Nov marking already covers every difference. The check is weak: the alphabet was recovered from this same
 ciphertext, with no outside key.
 
+## Transcription doubts
+
+- f. 80v line 14, dot over the 9 of *excogitando* - read: no dot; checked: image (enlarged), two readings, decode
+- f. 80v line 14, spot above the x of *denari* (L8) - read: plain x; checked: image, two readings, decode
+- f. 80v line 16, last sign at the edge - read: 7; checked: image (enlarged), two readings, decode
+
 ## Remaining gaps
 
-- `[D]` (four occurrences), `[Q]` (two), `[S2]` (one): blocker: no-key-material. Wolsey and a royal title are plausible for D and S2; Q may be a pronoun or title. None has a verified expansion. Do not substitute whole words as if recovered from a key.
-- `so [D]` twice, the extra stroke in `parutite`, and the `dese`/stacked-sum junction: blocker: no-key-material. All occurrences were inspected and decoded; an independent copy or original is needed to settle abbreviation, copy errors, segmentation and numerical phrasing. Nine additional tokens are excluded from coherent coverage despite assigned letter values. The 13 emendations elsewhere are separately audited.
-- A page and three lines explicitly omitted by the copyist: blocker: needs-physical-access (or an independent complete digital copy). These are not present in the supplied manuscript. No token denominator or plaintext can be manufactured for them.
+- `S8` (once, "al poco fidarse del ..."), read as Imperatore - blocker: no-key-material
+- `Q4` (once, "gli piace la ... com vostra magesta"), read as pace - blocker: no-key-material
+- `Qs` (once, "levare gente de ..."), read as guerra - blocker: no-key-material
 
 ## Escalation
+
+28 Dec 2026: the page the Clairambault copyist left out was found and read; the lines below are the September steps.
 
 - [x] siblings: reopened manuscript f. 149, Gallica f141; its Greek/geometric inventory is different. Its heading/body dating is inconsistent. It does not supply this account's key. Neighbouring clear material is not a decipherment.
 - [x] clear-pages: the full f148–f150 opening was inspected. After the account are a declared omission, valediction and accompanying clear letter, not a plaintext of the account.

@@ -19,10 +19,22 @@ One sign for one letter, 15 signs, dots between the words. The contributor took 
 
 - `python decode.py --check`: 33 signs, 7 words, the text as given.
 - Ten letters come two or more times and fit each time. a, b and f come once, in words that leave no other choice.
-- Mentzer: the n is half lost at a seam, and t and z occur only here. Meltzer, Mentler or Menzler would also fit. Counted as a hole.
+- Mentzer: the n is half lost at a seam, and t and z occur only here. Mentler or Menzler would also fit. Counted as a hole.
 - The same question stands in plain German in the same volume (f. 87v, no. 24, *Ob der gefangenn leddig werdt*), found by the contributor after the reading. This supports the sense.
-- Too short for `docs/_validate.py`. The word list test was not run again by us.
-- The signs were not compared with the scan by us: the library's site showed a bot check.
+- Too short for `docs/_validate.py`.
+
+## Checked again, 28 December 2026
+
+By the Voynich by-products sweep (Claude Opus 5.6; `research/voynich_byproducts_2026-12-27/`). The line came up there without our knowing it was filed here.
+
+- **A second reading, made apart.** The line was transcribed and read from the scan before this folder was opened: *ob der meister auss der gefencknuss kome*. Six of the
+  seven words are the same; the third differed, and the last sign of the line was left open.
+- **Against the scan.** All 33 signs were then compared at up to 16 times, in Chrome (the library's site does not serve scripts). They agree with `transcription.txt`. The last sign of
+  *komer* is the r sign. In the third word the half that is left matches the right half of the *n* sign, so *Mentzer* stands against *meister*; *Meltzer* is excluded, *Mentler* and
+  *Menzler* are not.
+- **Word list, run again.** Of 20,926 ten-letter forms in prints of 1470-1610 only *gefengknus* (3 times) and *gefengknis* (once) fit the sixth word.
+- **Search and control.** A program that fits whole lines to the pattern gives *ob der ... aus der gefengknus ...* unaided. On 100 real lines with the same word lengths it had 690 of 700
+  words right. On 200 shuffles of the signs it found nothing at all.
 
 ## Who read it before
 
@@ -30,8 +42,8 @@ As reported by the contributor: the Heidelberg catalogue of 2016 (p. 665) mentio
 
 ## Transcription doubts
 
-- third sign of the third word - read: n; checked: image (contributor), decode (the key gives *mentzer* with n); only the right half is left, at a seam in the paper
-- last word, komer - read: kom er, "may he come"; checked: image (contributor), decode; clumsy, but similar questions of the volume end in *kumb*
+- third sign of the third word - read: n; checked: image (two readings, enlarged), decode; only the right half is left, at a seam in the paper
+- last word, komer - read: kom er, "may he come"; checked: image (two readings, enlarged), decode; clumsy, but similar questions of the volume end in *kumb*
 
 ## Remaining gaps
 
@@ -44,7 +56,7 @@ As reported by the contributor: the Heidelberg catalogue of 2016 (p. 665) mentio
 - [x] known-keys: not one of the alphabets of Cod. Pal. germ. 597 (contributor)
 - [x] print: Bartsch, Bolte, Jungbluth, the catalogue of 2016
 - [x] key-rebuild: 15 signs, all with a value
-- [x] retry: replayed in the review
+- [x] retry: replayed in the review; read again apart and compared with the scan on 28 Dec 2026
 
 ## Provenance and licence
 

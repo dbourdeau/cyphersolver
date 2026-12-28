@@ -68,7 +68,7 @@
    "Claude Opus 5.6, Dec 2026: transcription, key, reading, translation"
   ],
   "first_date": "2026-12-24",
-  "last_date": "2026-12-24"
+  "last_date": "2026-12-28"
  },
  "solution": [
   {
@@ -86,9 +86,20 @@
    "kind": "verification",
    "what": "Review: key replayed on the 33 signs as sent. The scan was not opened and the word list test was not run again.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Read again from the scan before the folder was opened: six of seven words the same. All 33 signs compared at up to 16 times: they agree. Word list run again: of 20,926 ten-letter forms of 1470-1610 only gefengknus and gefengknis fit. Pattern search on 100 real lines of the same word lengths: 690 of 700 words right; on 200 shuffles: no solution.",
+   "result": "worked"
   }
  ],
- "outcome": {"validation": {"date": "2026-12-24", "verdict": "not applicable", "notes": "33 signs are too few for docs/_validate.py (it needs 40 tokens). The word pattern test of the contributor (one of 43,778 old German word forms fits) was not run again."}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-12-24",
+   "verdict": "not applicable",
+   "notes": "33 signs are too few for docs/_validate.py (it needs 40 tokens). The word pattern test of the contributor (one of 43,778 old German word forms fits) was repeated on 28 Dec 2026 with another list, with the same result."
+  },
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -142,7 +153,7 @@
      "by": "PR review of #3598 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-24",
-     "note": "One German question that fits the page of oracle charts. The name rests on sense, and the last two words are clumsy. The scan was not opened."
+     "note": "One German question that fits the page of oracle charts. The name rests on sense, and the last two words are clumsy. Compared with the scan on 28 Dec 2026."
     }
    }
   ]

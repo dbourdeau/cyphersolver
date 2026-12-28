@@ -60,22 +60,22 @@
   <p class="kicker">Karlsruhe, Cod. Lichtenthal 77 &middot; two small codes &middot; 15th century &middot; key of one line recovered from the ciphertext alone</p>
   <h1>Two coded lines in Cod. Lichtenthal 77</h1><!-- op --><blockquote class="op-quote short" dir="auto" translate="no"><p>&ldquo;das muies got er barmen uon hu&szlig; zu hu&szlig;&rdquo;</p></blockquote><!-- /op -->
 <p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
-  <p class="sub">Someone wrote two coded lines on the last page of a book. One asks God for mercy from house to house. The other is still open.</p>
-  <!-- op --><p class="op-verdict v-part"><b>Deciphered in part: 56% of the cipher words are sure.</b> <a href="glossary.html#ct">The key was recovered from the ciphertext alone</a>.</p></div><div class="op-record"><!-- /op --><p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-12-23">23 December 2026</time></p>
-<p class="outcome">Method: <a href="glossary.html#ct" title="key recovered from ciphertext-only">ciphertext-only break</a> &middot; Extent: partial (56% of cipher words sure, not the sign count)</p><!-- /outcome -->
+  <p class="sub">Someone wrote two coded lines on the last page of a book. One asks God for mercy from house to house. The other probably says &ldquo;you are dear to me, and to you another&rdquo;.</p>
+  <!-- op --><p class="op-verdict v-part"><b>Deciphered in part: 81% of the cipher words are sure.</b> <a href="glossary.html#ct">The key was recovered from the ciphertext alone</a>.</p></div><div class="op-record"><!-- /op --><p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-12-23">23 December 2026</time></p>
+<p class="outcome">Method: <a href="glossary.html#ct" title="key recovered from ciphertext-only">ciphertext-only break</a> &middot; Extent: partial (81% of cipher words sure, not the sign count)</p><!-- /outcome -->
 <p class="credits">Contributed by <a href="contributors.html#disanto">Luca Di Santo</a> (new cipher with solution)</p><!-- /credits -->
 <!-- op --></div><!-- /op --></section>
 <main>
 <nav class="toc" aria-label="On this page"><span>On this page</span><a href="#lines">The second line</a><a href="#open">The first line</a><a href="#known">What was known</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
 <div class="callout glance">
-<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; partial (56% of cipher words sure, not the sign count)</span></p>
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; partial (81% of cipher words sure, not the sign count)</span></p>
 <dl>
   <dt>The text</dt><dd>Two lines in German under a proverb in clear, 15th century. The book is of about 1430. The writer is not known.</dd>
   <dt>Where</dt><dd>Karlsruhe, Badische Landesbibliothek, Cod. Lichtenthal 77, f. 246v, the last page (<a href="https://digital.blb-karlsruhe.de/download/webcache/1000/1248267" rel="noopener">scan</a>).</dd>
   <dt>The cipher</dt><dd>Line 2 writes each vowel as the next letter of the alphabet. Line 1 is in invented signs, with a different key.</dd>
   <dt>How the key was found</dt><dd>The vowel rule, common in medieval books, was tried on line 2 and fits every word.</dd>
-  <dt>What it says</dt><dd>Line 2: &ldquo;May God have mercy on it, from house to house.&rdquo;</dd>
-  <dt>Still open</dt><dd>All seven words of line 1.</dd>
+  <dt>What it says</dt><dd>Line 1, probably: &ldquo;You are dear to me, and to you another.&rdquo; Line 2: &ldquo;May God have mercy on it, from house to house.&rdquo;</dd>
+  <dt>Still open</dt><dd>Three words of line 1: <i lang="de" translate="no">liebest</i>, <i lang="de" translate="no">mir</i> and <i lang="de" translate="no">ein</i>.</dd>
   <dt>Credit</dt><dd>Find, transcription, key and translation: Luca Di Santo, with Claude (<a href="https://github.com/dbourdeau/cyphersolver/issues/3486" rel="noopener">issue #3486</a>, CC BY 4.0).</dd>
 </dl>
 </div>
@@ -94,8 +94,13 @@
 <h2 id="open"><span class="num">02</span> The first line</h2>
 <p>The first line has seven words in 26 signs of about 13 kinds. Here each sign is a letter in the order of its first appearance, and ? is a sign that matches no other:</p>
 <p translate="no"><code translate="no">ab &middot; cdefegh &middot; idj &middot; bka &middot; adj &middot; ?dk &middot; mkaej</code></p>
-<p>The pattern suggests <i lang="de" translate="no">du &hellip; mir und dir &hellip; ander</i>, &ldquo;you &hellip; me and to you another &hellip;&rdquo;. This is a proposal, not a decipherment. The contributor tested the pattern against a list of modern German words. It fits in 54 ways, which agree only in <i lang="de" translate="no">du</i>, <i lang="de" translate="no">und dir</i> and <i lang="de" translate="no">ander</i>. So few signs cannot decide between them.</p>
-<p>Which signs are the same is also a judgement on the scan. It was not settled sign by sign. More writing in the same signs would be needed.</p>
+<p>Luca Di Santo proposed this sentence, and called it not fully solved:</p>
+<blockquote lang="de" translate="no"><p>du liebest mir und dir ein ander</p></blockquote>
+<blockquote><p>You are dear to me, and to you another.</p></blockquote>
+<p>It would be a lover&rsquo;s complaint. <i lang="de" translate="no">Lieben</i> with <i lang="de" translate="no">mir</i> or <i lang="de" translate="no">dir</i>, &ldquo;to be dear to me, to you&rdquo;, is old usage.</p>
+<p>In December 2026 we tested it. All 26 signs were compared one by one with an enlarged scan and agree with the contributor&rsquo;s list. A computer search then fitted whole lines of sixteenth-century German to the pattern, without being told the proposal. It came out second, after the same line with <i lang="de" translate="no">wir</i> for <i lang="de" translate="no">mir</i>. With the next best verb, <i lang="de" translate="no">giebest</i>, the line scores much lower. <i lang="de" translate="no">Liegest</i>, the other verb the contributor named, does not occur in those texts at all.</p>
+<p>The same search was tried on 150 real lines with the same word lengths. It got 984 of their 1,050 words right, but it is weak where two answers score almost the same, as <i lang="de" translate="no">wir</i> and <i lang="de" translate="no">mir</i> do here. The real lines came from the same texts as the search&rsquo;s word list, so the test is easier than the case.</p>
+<p>We count <i lang="de" translate="no">du</i>, <i lang="de" translate="no">und</i>, <i lang="de" translate="no">dir</i> and <i lang="de" translate="no">ander</i> as sure. <i lang="de" translate="no">Liebest</i> and <i lang="de" translate="no">mir</i> rest on signs that occur once, and the first sign of <i lang="de" translate="no">ein</i> is not quite the usual e. More writing in the same signs would settle them.</p>
 
 <h2 id="known"><span class="num">03</span> What was known</h2>
 <p>Heinzer and Stamm (1987, p. 191) say only that the page is partly in secret writing. The contributor found no earlier reading in web searches, in this repository or in the AI Decipherment Register.</p>

@@ -609,7 +609,7 @@ PAGES = [
          title='Dresden cipher recipes', blurb='A German book of secrets in a symbol alphabet that the manuscript copies on the facing leaf: a cure for leprosy, angels and their seals, gold out of lead, a mist, rings and a steel mirror.', quote='', rights='Archive images linked in Sources', footer_date='November 2026'),
     dict(slug='heidelberg844', footer_date='December 2026', label='A question to the oracle, Heidelberg', year='16th century', y=1550.0, place='Universit&auml;tsbibliothek Heidelberg', st='solved', stt='key recovered from the ciphertext alone',
          title='A question to the oracle in cipher, Heidelberg, 16th century',
-         blurb='Above three fortune-telling charts in a German handbook (Cod. Pal. germ. 844, f. 11r) stands one line of 33 secret signs. It asks whether a man will get out of prison. Key recovered from the ciphertext alone, from the pattern of one long word; 6 of 7 words, the name is uncertain. Not compared with the scan by us. Contributed by Tarruck Wheeler.',
+         blurb='Above three fortune-telling charts in a German handbook (Cod. Pal. germ. 844, f. 11r) stands one line of 33 secret signs. It asks whether a man will get out of prison. Key recovered from the ciphertext alone, from the pattern of one long word; 6 of 7 words, the name is uncertain. Contributed by Tarruck Wheeler.',
          quote='&ldquo;Ob der [Mentzer] aus der gefengkn&uuml;s kom er&rdquo;',
          rights='Text only: the scan of the Universit&auml;tsbibliothek Heidelberg is linked, not reproduced; transcription, key, reading and translation by Tarruck Wheeler with Claude (issue #3598, CC BY 4.0)'),
     dict(slug='philadelphia10a132', label='Latin conjuration in MS 10a 132', year='c. 1550', y=1550, place='Philadelphia manuscript', st='partial', stt='read in part',
@@ -2591,7 +2591,7 @@ PAGES = [
          rights='Text from Bernhard Bischoff, MI&Ouml;G 62 (1954), p. 6, &sect;16c (no image of the leaf online); key and reading contributed by William L. L. Williams V (PR #2714)'),
     dict(slug='lichtenthal77', footer_date='December 2026', label='Lichtenthal 77, two coded lines', year='15th century', y=1450, place='Badische Landesbibliothek, Karlsruhe', st='partial', stt='key recovered from the ciphertext alone &middot; partial',
          title='Two coded lines in Cod. Lichtenthal 77, Karlsruhe, 15th century',
-         blurb='Under a proverb on the last page of a Karlsruhe book stand two coded lines in German. The second writes each vowel as the next letter and asks God&rsquo;s mercy from house to house. The first, 26 invented signs, is too short to settle. Found and contributed by Luca Di Santo.',
+         blurb='Under a proverb on the last page of a Karlsruhe book stand two coded lines in German. The second writes each vowel as the next letter and asks God&rsquo;s mercy from house to house. The first, 26 invented signs, probably says &ldquo;you are dear to me, and to you another&rdquo;. Found and contributed by Luca Di Santo.',
          quote='&ldquo;das muies got er barmen uon hu&szlig; zu hu&szlig;&rdquo;',
          rights='Text only: the scan of the Badische Landesbibliothek is linked, not reproduced; transcription, key and reading by Luca Di Santo, with Claude (issue #3486, CC BY 4.0)'),
     dict(slug='wolfenbuettel80', label='Wolfenb&uuml;ttel alchemical note', year='Undated note in a 15th-century volume', y=1450, place='Herzog August Bibliothek, Wolfenb&uuml;ttel', st='partial', stt='read in part',
@@ -3169,10 +3169,10 @@ PAGES = [
          blurb='Two short cipher passages in Rangone&rsquo;s Italian letters from Venice (BnF fr. 3070 f. 81 and its sibling fr. 3082 f. 42), in a homophonic substitution of about fifty invented signs; no key or decipherment is known. The key was recovered from the ciphertext alone by simulated annealing, and 243 of 265 signs (91.7%) give sense. Both passages concern Cesare Fregoso, Rangone&rsquo;s brother-in-law, and the offers Venice made him.',
          quote='&ldquo;ha mandato a dirlo al signore Cesare e farli grande oferte&rdquo;',
          rights='Manuscript images: Biblioth&egrave;que nationale de France / Gallica'),
-    dict(slug='joachim1530', label='Passano, London 1530', year='1530', y=1530.21, place='London &rarr; Francis I', st='partial', stt='read in part',
-         title='Passano to Francis I on Wolsey&rsquo;s assets, 1530',
-         blurb='A ciphered Italian account of Cardinal Wolsey&rsquo;s cash, credits, plate and revenues, in an eighteenth-century copy of a London letter of March 1530 (BnF Clairambault 331 f. 157). The key of this letter substitution, where a dot over a sign makes a different letter, was recovered from the ciphertext alone; 386 of 402 surviving signs (96%) give coherent Italian. A page of cipher omitted by the copyist is lost.',
-         quote='In denari contanti &hellip; in vasele d’oro et d’argento',
+    dict(slug='joachim1530', label='Passano, London 1530', year='1530', y=1530.18, place='London &rarr; Francis I', st='solved', stt='read',
+         title='Passano to Francis I on Wolsey&rsquo;s goods and Henry VIII&rsquo;s money, 1530',
+         blurb='The French envoy in London, 5 March 1530, partly in cipher (BnF Fran&ccedil;ais 3014 f. 80). He lists what Henry VIII has taken from Cardinal Wolsey, about 750,000 scudi, and reports what Wolsey tells him in secret: Henry has little money put by and will not spend it on a war with France. The key, in which a dot over a sign makes a different letter, was recovered from the ciphertext alone in a shorter copy; the fuller copy confirms it, and all 1,870 signs are read.',
+         quote='Esso Cardinale mi fa intendere secretamente che Re non habia molti denari amassati',
          rights='Manuscript images: Biblioth&egrave;que nationale de France / Gallica'),
     dict(slug='schlesien1530', footer_date='December 2026', label='Report to Ulrich, Silesia 1530', year='3 May [1530]', y=1530.34, place='An agent on the road &rarr; Duke Ulrich of W&uuml;rttemberg', st='partial', stt='key from adjacent plaintext &middot; partial',
          title='A report to Duke Ulrich of W&uuml;rttemberg on a journey through Silesia, 3 May [1530]',
@@ -7610,7 +7610,7 @@ IMAGES['szembek1689'] = ('szembek1689_lead.jpg', 'The opening of the postscript:
 IMAGES['ilten1697'] = ('ilten1697_lead.jpg', 'Hattorf to Ilten, 7 November 1697: code runs with their decipherment written above (Barfus, gagner, l&rsquo;amiti&eacute;)', 'Gottfried Wilhelm Leibniz Bibliothek Hannover, Ms XXIII 1245:4 f. 212v, via the GWLB digital library')
 IMAGES['ilten1705'] = ('ilten1705_heusch.jpg', 'Heusch to Ilten, Berlin, 10 October 1705: &ldquo;le point de Mariage&rdquo;, &ldquo;au Gr. Chambellan&rdquo;, written over code B', 'Gottfried Wilhelm Leibniz Bibliothek Hannover, Ms XXIII 1245:7 f. 202r, via the GWLB digital library')
 IMAGES['ilten1743'] = ('ilten1743_lead.jpg', 'The unsigned London letter of 15/26 February 1743: German clear text, then the code that no one deciphered', 'Gottfried Wilhelm Leibniz Bibliothek Hannover, Ms XXIII 1234:29,2 p. 73, via the GWLB digital library')
-IMAGES['joachim1530'] = ('joachim1530_lead.jpg', 'The dotted cipher account on Clairambault 331 f. 157r', 'Biblioth&egrave;que nationale de France / Gallica')
+IMAGES['joachim1530'] = ('joachim1530_fr3014v.jpg', 'Cipher lines at the top of BnF Fran&ccedil;ais 3014 f. 80v', 'Biblioth&egrave;que nationale de France / Gallica')
 IMAGES['rohan1636'] = None
 IMAGES['smith824'] = None
 IMAGES['emery1636'] = None
