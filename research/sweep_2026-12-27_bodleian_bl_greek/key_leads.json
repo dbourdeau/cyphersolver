@@ -1,0 +1,53 @@
+[
+ {
+  "shelfmark": "Bodleian Library, MS. Barocci 118, f. 193r",
+  "date": "codex c. 1290-1300; alphabet in the lower margin, probably 14th century",
+  "what": "Byzantine cryptographic alphabet of 24 signs in alphabet order (α ... ω) plus a closing circle, written as one line under the end of the text; a later plain note under it. No ciphertext on the page. Most signs are Greek letters turned through 180° or mirrored (ε as a mirrored lunate with a dot, θ ringed with a dot, μ as an inverted wave, π inverted, ρ as '6', σ as a lunate with a stroke, τ as ⊥, υ as ∩, ψ and ω inverted); η is a barred upright (工), ζ and ξ are crossed uprights with two and three bars. A small red cross between ν and ξ belongs to the red decoration. Order confirmed by a blind second reader; table: data/barocci118_f193r_alphabet.tsv. Coxe 1853 col. 197 prints it (\"Alphabetum arcanum, sive cryptographicum\"). Also noted in research/sweep_2026-12-27_bodleian_munich_greek/.",
+  "why": "The same family as the turned letters of targets/barocci122 (Barocci 122 f. 22v, probably 1291), but not the same key: ε θ π ρ σ τ υ agree; η, κ, ω differ. A blind check of the barocci122 places with this alphabet is in this folder's README.",
+  "links": [
+   {
+    "label": "f. 193r alphabet line (native)",
+    "href": "https://iiif.bodleian.ox.ac.uk/iiif/image/67c5f26b-34f6-4035-a0b7-68a1d2aca187/400,4750,3100,550/full/0/default.jpg"
+   },
+   {
+    "label": "Digital Bodleian, MS. Barocci 118",
+    "href": "https://digital.bodleian.ox.ac.uk/objects/7cab5a17-1085-4647-a9f3-d7ce165a6e72/"
+   }
+  ],
+  "catalogue": "Wilson's TEI: 'There is a cryptographic alphabet on fol. 193r.' Already in Coxe 1853, col. 197 ('Alphabetum arcanum, sive cryptographicum', after Gregory's tetrastichs)."
+ },
+ {
+  "shelfmark": "Bodleian Library, MS. Barocci 115, f. 181v",
+  "date": "15th century (codex)",
+  "what": "'kryptographische Alphabete' (Gardthausen 1913, II, cryptography section; Coxe 1853 col. 192). Four alphabets under the end of the text, fixed sign by sign at native resolution: A (no label) 24 signs, many of them letters turned round (L for γ, ⊥⊥ for π, ʌ for ν, ɔ for σ, ε mirrored); B (red label before it, cursive, read Ἑλληνικά by Coxe) 23 signs, mostly ordinary Greek forms; C (Ῥωμαϊκά) Latin capitals for the Greek order (A B . D E . H . I C L M N X O P R S T V F); D (Ἱερογλυφικά) 24 invented and turned signs. Each red label stands after the colon that closes one alphabet and before the next, so it is taken to name the alphabet after it. Table: data/barocci115_f181v_alphabets.tsv. Under them two lines of signs (candidates.json), at least partly a practice copy of alphabet D.",
+  "why": "A set of four named Byzantine alphabets from one page; a reference for the invented signs of other Bodleian notes (tried here on Barocci 27 without result).",
+  "links": [
+   {
+    "label": "f. 181v alphabets (native)",
+    "href": "https://iiif.bodleian.ox.ac.uk/iiif/image/69f17a8b-acc2-4ade-85b9-5207464da5cb/1000,4550,3900,1000/full/0/default.jpg"
+   },
+   {
+    "label": "Bodleian TEI",
+    "href": "https://raw.githubusercontent.com/bodleian/medieval-mss/master/collections/Barocci/MS_Barocci_115.xml"
+   }
+  ],
+  "catalogue": "Gardthausen 1913"
+ },
+ {
+  "shelfmark": "Bodleian Library, MS. Barocci 50 (vol. 50.2), f. 321v, foot of the page",
+  "date": "10th century (codex); alphabet later",
+  "what": "A cryptographic alphabet reproduced by Gardthausen (vol. 2, fig. 72) and by Ruelle 1913 (his alphabet VI). Located and seen 27 Dec 2026 (round 4): Coxe 1853 ('sequitur in calce paginae alphabetum istud', after item 38, f. 321v). One line of about 26 signs between crosses, glossed letter by letter above in a lighter hand (β ... ω); several signs are turned or mirrored letters (V, ∩, ∇, ʎ). Key only; no ciphertext on the leaf.",
+  "why": "Printed alphabet; partial parallel to barocci122 (noted by that session).",
+  "links": [
+   {
+    "label": "f. 321v alphabet (native)",
+    "href": "https://iiif.bodleian.ox.ac.uk/iiif/image/5519471a-1128-48c0-b857-2d9acc9f8383/1850,4380,2700,280/full/0/default.jpg"
+   },
+   {
+    "label": "Bodleian TEI",
+    "href": "https://raw.githubusercontent.com/bodleian/medieval-mss/master/collections/Barocci/MS_Barocci_50.xml"
+   }
+  ],
+  "catalogue": "Gardthausen 1913; Ruelle 1913"
+ }
+]
