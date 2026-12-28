@@ -1,0 +1,164 @@
+{
+ "schema_version": 1,
+ "target": "gonzalez1916_mariscal",
+ "title": "General Pablo González, Tacubaya, to General Silvestre G. Mariscal, Atoyac, telegram no. 946 in \"Clave circular\", 31 December 1916",
+ "documents": [
+  {
+   "id": "t1",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/130, PDF p. 50",
+   "date": "31 December 1916",
+   "year": 1916,
+   "country": "Mexico",
+   "route": "Tacubaya, D.F. -> Atoyac, Guerrero",
+   "places": {
+    "from": "Tacubaya, D.F.",
+    "to": "Atoyac, Guerrero"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 90,
+    "distinct": 38,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_130.pdf#page=50",
+    "image_quality": "good",
+    "notes": "Typed carbon copy, fully legible; 90 two-digit cipher tokens across 7 runs."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Four consecutive 26-letter shifted alphabets (Clave circular): 01-26 starting at i (19=a), 27-52 starting at s (35=a), 53-78 starting at q (63=a), 79-99 starting at y (81=a).",
+  "symbol_kind": "digits",
+  "word_division": "none",
+  "distinct_symbols": 38,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Catalogue #13016 notes no full decipherment on the sheet; a Clave circular key was published by Bernardo Montalvo (0xmontalvo), independently recovered here from ciphertext.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Automated cryptanalysis and visual transcription from Memórica PDF scan.",
+  "tools": [
+   "Python 4-band shift solver",
+   "Python bigram control script"
+  ],
+  "models": [
+   "Gemini"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis",
+    "crib testing"
+   ],
+   "what": "Recovered all four band shifts (01=i, 27=s, 53=q, 79=y) from the interspersed Spanish context ('en el Estado [de Morelos]') and exhaustive band-4 check.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "2,000 shuffled-key trials in control.py; real key strongly separates from null (p <= 0.0005).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Four-band shifted-alphabet recovery from interspersed Spanish context.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "pass",
+   "notes": "Passed docs/_replay.py --check (100% exact, 0% unmarked), docs/_check_profile.py, and control.py."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry #13016.",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "note": "Transcription, 4-band key recovery, replay, control, reading, and translation.",
+    "date": "2026-12-28"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "t1",
+    "label": "Telegram no. 946, PDF p. 50",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 21,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "González informs Mariscal that General Amaro's and Morelos's forces are moving north and will evacuate the zone for about forty days."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository; linked to Memórica México scan."
+ }
+}
