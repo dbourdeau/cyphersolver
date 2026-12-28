@@ -1,0 +1,27 @@
+# SWET Radiogram No. 690 (21 July 1921) -- Catalogue #6337
+# Archival witness: CAW-WBH (Warsaw), NDWP Division II, I.301.8.660, part 2, PDF p. 13 (lowest of three messages)
+#   (https://web.archive.org/web/20200704063402id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_2.pdf#page=13)
+# Header on p. 13: poz do msp dn 24.7. godz 0900.- / nr 252 berlin w 128 22/7 tschitscherin moscau
+#   funkspruch no 690 vom 21 juli 1921 swet
+# Closing: kopp. -
+# Visually verified against high-resolution zoomed crop of native CAW-WBH scan 660_2_p013.jpg:
+#   - 116 typed groups (all-even opener 60002, 4 counters 00025..00100, 111 non-counter body groups).
+#   - 4 heavily overstruck digits kept strictly as ? (L02 g1 2302?, L03 g1 53?57, L08 g1 41?14, L09 g2 ?1863).
+#   - L01 g4 clearly reads 91735 (catalogue note 91738 is incorrect); L02 struck-through "023" and right-margin
+#     cancelled line-wrap starts after L05 ("8") and L08 ("5") are omitted.
+#   - Only 12 groups follow counter 00100 where length indicator c=e=536 requires 13 (one 5-digit group lost
+#     in the final block; replay.py inserts ????? at body index 108 immediately before late indicators 56826 65878).
+
+Ciphertext groups:
+60002 27940 56219 91735 59653 02899 41149 87351 15440
+2302? 91637 02502 14287 03451 29685 60680 10012 29585 35853 11310 53067 80552
+53?57 71504 57184 00025 81823 11104 86414 81736 03162 45818 59638 98287 29852
+65370 17898 53222 91864 18382 21101 11713 08111 92263 80139 08314 82121 36850
+07022 61736 96187 00050 42164 55453 29448 39105 90054 44133 12008 96230 92317
+81747 77007 10737 27131 93159 14663 65176 10697 19150 59135 90999 90101 09087
+10521 72634 33571 00075 71252 01621 92744 27215 14307 53292 10046 14134 34734
+41?14 07454 51815 11654 82480 64631 32181 83616 19042 22920 49822 49098 16160
+52186 ?1863 92606 00100 91249 37990 87620 03704 01452 82493 10533 55710 88145
+56826 65878 70000
+
+Signature: kopp. -
