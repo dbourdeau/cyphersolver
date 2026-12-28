@@ -5,9 +5,10 @@ usage: python collate.py [ISSUE_3198_BODY_JSON ISSUE_3198_COMMENTS_JSON] > colla
 Copies (each made without sight of the others, except v2, which is the frozen copy with AI re-reads):
   frozen  ../../transcription.txt (22 Dec 2026, hashed)
   v2      ../../transcription_v2.txt (the counted copy; reference for the alignment, not an independent vote)
-  mlc     marcelolacanna's transcription in the body of issue #3198 (22 Dec 2026), all four telegrams
-  tc      two-cool's transcription frozen before seeing issue #3198 (comment on #3198, 23 Dec 2026), T1 T2 T4
-          only (its T3 stops after five lines and is not used)
+  mlc     marcelolacanna's transcription in the body of issue #3198 (22 Dec 2026), all four telegrams; made with
+          the key and an AI assistant, decryption interleaved: compared, not a vote
+  tc      twocool's transcription frozen before seeing issue #3198 (comment on #3198, 23 Dec 2026), T1 T2 T4
+          only (its T3 stops after five lines and is not used); frozen together with the key: compared, not a vote
   w4024   the blind copy of issue #4024 (../blind_copy_4024/, 25 Dec 2026)
   b1228   this blind copy (28 Dec 2026)
 The two issue texts are read from the JSON files given (gh api repos/dbourdeau/cyphersolver/issues/3198 and
@@ -20,8 +21,11 @@ A gap counts as the reading '-' (no group there), except where mlc leaves out a 
 struck (mlc drops struck groups) and where a copy records the group in a note (NOTED_GAPS).
 
 Rule of 28 Dec 2026: a place where the copies differ is settled when at least two independent copies agree
-undoubted and no other reading has as many undoubted copies. v2 does not vote. The person's figures for six
-words of T3 (warrofua, issue #4024) are added by hand in COLLATION.md, not here.
+undoubted and no other reading has as many undoubted copies; a place that only one voting copy reads without
+doubt, and no voting copy reads otherwise without doubt, also counts (marked '*'). v2 does not vote. mlc and tc were made with the key
+or the decode in hand (session decision of 28 Dec 2026, after the claims review): they are printed for comparison
+but do not vote (VOTERS). The person's figures for six words of T3 (Joshua Farrow, issue #4024) are added by hand
+in COLLATION.md, not here.
 """
 import json, os, re, sys
 
@@ -30,6 +34,8 @@ ROOT = os.path.normpath(os.path.join(HERE, '..', '..'))
 TELS = ['T1', 'T2', 'T3', 'T4']
 # gaps that are not readings: the copy records the group in a note (T3 p. 29, the 65 written above the line in Jefatura)
 NOTED_GAPS = {('T3', 548): ('frozen', 'b1228')}
+# copies that vote; mlc and tc were made with the key in hand and are compared only
+VOTERS = ('frozen', 'w4024', 'b1228')
 
 
 def G(fig, doubt=False):
@@ -227,7 +233,7 @@ def main():
             vf = ref[i] if ins == 0 else '-'
             vline = v2[t][i][0] if i >= 0 else 0
             figs = set(g['f'] for g in d.values())
-            und = {}
+            und, vote = {}, {}
             for c, g in d.items():
                 if g['f'] == '-' and c == 'mlc' and ins == 0 and frozen_struck.get(i):
                     continue  # mlc leaves out the struck groups: no reading
@@ -235,21 +241,26 @@ def main():
                     continue  # the copy records the group in a note, not in the line
                 if not g['d']:
                     und.setdefault(g['f'], []).append(c)
+                    if c in VOTERS:
+                        vote.setdefault(g['f'], []).append(c)
             dbt = any(g['d'] for g in d.values())
             if len(figs) == 1 and not dbt and vf in figs:
                 counts['agree'] += 1
                 continue
+            # kind is judged on every copy (comparison); settled on the voting copies only
             kind = 'differ' if len(und) > 1 or (len(figs) > 1 and not dbt) or (vf not in figs and und) else 'doubted'
             counts[kind] += 1
-            best = sorted(und.items(), key=lambda x: -len(x[1]))
+            best = sorted(vote.items(), key=lambda x: -len(x[1]))
             settled = ''
             if best and len(best[0][1]) >= 2 and (len(best) == 1 or len(best[1][1]) < len(best[0][1])):
                 settled = best[0][0]
+            elif len(best) == 1:
+                settled = best[0][0] + '*'  # one voting copy reads it without doubt and none reads otherwise
             ctx = ''.join(k.get(x, '·') for x in ref[max(0, i - 4):i]) + '[' + (k.get(vf, '?') if ins == 0 else '+') + ']' + ''.join(k.get(x, '·') for x in ref[i + 1:i + 5])
             print('  %-7s v2 line %2d grp %3d  v2=%-3s %s  %s  -> %s' % (
                 kind, vline, i + 1, vf + ('+' * ins), ctx,
                 ' '.join('%s=%s%s' % (c, d[c]['f'], '?' if d[c]['d'] else '') for c in present),
-                ('settled %s (%s)' % (settled, k.get(settled, 'gap' if settled == '-' else 'not in key'))) if settled else 'not settled'))
+                ('settled %s (%s)' % (settled, k.get(settled.rstrip('*'), 'gap' if settled == '-' else 'not in key'))) if settled else 'not settled'))
         print('  %s: agree %d, differ %d, doubted %d' % (t, counts['agree'], counts['differ'], counts['doubted']))
         for c in present:
             if c == 'frozen':
