@@ -1,0 +1,150 @@
+{
+  "catalogue_id": 6487,
+  "target": "swet1921latin_no195",
+  "order": "061",
+  "width": 21,
+  "digits": 152,
+  "pairs": 76,
+  "external_model": "lang/cache/en-modern.o4.ns.npy (order-4 English char LM, no spaces)",
+  "key_b2c": [
+    1,
+    16,
+    15,
+    18,
+    9,
+    14,
+    5,
+    2,
+    0,
+    7,
+    12,
+    8,
+    13,
+    3,
+    6,
+    20,
+    17,
+    10,
+    19,
+    11,
+    4
+  ],
+  "observed_scores": {
+    "frozen_80_cell": -3.068075,
+    "extended_90_cell": -3.140743
+  },
+  "unmapped_pairs": {
+    "frozen_80_cell": 6,
+    "extended_90_cell": 1
+  },
+  "controls_basis_frozen_80_cell": {
+    "random_key_5000": {
+      "n": 5000,
+      "mean": -4.570873,
+      "sd": 0.415337,
+      "max": -3.154533,
+      "ge": 0,
+      "z": 3.62
+    },
+    "shuffled_ct_5000": {
+      "n": 5000,
+      "mean": -4.571867,
+      "sd": 0.437901,
+      "max": -3.129018,
+      "ge": 0,
+      "z": 3.43
+    },
+    "key_redeal_5000": {
+      "n": 5000,
+      "mean": -5.976128,
+      "sd": 0.56711,
+      "max": -4.021135,
+      "ge": 0,
+      "z": 5.13
+    },
+    "sa_refit_20": {
+      "n": 20,
+      "restarts_per_null": 48,
+      "steps_per_restart": 25000,
+      "mean": -1.912923,
+      "sd": 0.085446,
+      "max": -1.671025,
+      "ge": 20,
+      "z": -13.52,
+      "scores": [
+        -1.990116,
+        -1.899173,
+        -1.970652,
+        -1.888985,
+        -1.882967,
+        -1.938244,
+        -1.830093,
+        -1.971944,
+        -1.819776,
+        -1.959532,
+        -1.902971,
+        -2.019035,
+        -1.884992,
+        -1.960849,
+        -1.913475,
+        -2.034847,
+        -1.671025,
+        -1.919084,
+        -2.012293,
+        -1.7884
+      ]
+    }
+  },
+  "controls_comparison_extended_90_cell": {
+    "random_key_5000": {
+      "n": 5000,
+      "mean": -4.696536,
+      "sd": 0.364567,
+      "max": -3.53196,
+      "ge": 0,
+      "z": 4.27
+    },
+    "shuffled_ct_5000": {
+      "n": 5000,
+      "mean": -4.708636,
+      "sd": 0.369214,
+      "max": -3.592184,
+      "ge": 0,
+      "z": 4.25
+    },
+    "key_redeal_5000": {
+      "n": 5000,
+      "mean": -5.997602,
+      "sd": 0.525973,
+      "max": -4.348418,
+      "ge": 0,
+      "z": 5.43
+    }
+  },
+  "russian_blind_cross_check_9109": {
+    "catalogue_id": 9109,
+    "dispatch": "SWET-RU Nr. 396 (19 May 1921, Lutovinov Berlin -> Chicherin Moscow)",
+    "length": 378,
+    "model": "Frozen external targets/swet1921 PMI+contacts+DVP SSSR 4-gram",
+    "observed_score": 1.291851,
+    "random_key_5000": {
+      "n": 5000,
+      "mean": -1.801374,
+      "sd": 0.146624,
+      "max": -1.333759,
+      "ge": 0,
+      "z": 21.1
+    },
+    "shuffled_ct_5000": {
+      "n": 5000,
+      "mean": -1.808001,
+      "sd": 0.146013,
+      "max": -1.256047,
+      "ge": 0,
+      "z": 21.23
+    }
+  },
+  "plaintext_80": "dliabrodowskowo.ofkomradechattopadh?aandpar??havenotleftjetewleaseaskth?toleave?mediatel?.luhavi.",
+  "plaintext_90": "dliabrodowskowo.ofkomradechattopadhyaandpar?yhavenotleftjetewleaseaskthimtoleaveimmediately.luhavi.",
+  "elapsed_seconds": 24.53
+}
