@@ -1,0 +1,190 @@
+{
+ "schema_version": 1,
+ "target": "obregon1923k564",
+ "title": "President Álvaro Obregón, El Fuerte, to General Rómulo Figueroa, SP.K.564, 12 November 1923 (FAPECFT MX CM_FCE 0009_2_2.10_0786_8_12, scans 35-37)",
+ "documents": [
+  {
+   "id": "SP.K.564",
+   "read": "read",
+   "shelfmark": "El Colegio de México / Archivo Fernando Torreblanca, Fondo Álvaro Obregón, MX CM_FCE 0009_2_2.10_0786_8_12, scans 35-37",
+   "date": "12 November 1923",
+   "year": 1923,
+   "country": "Mexico",
+   "route": "El Fuerte -> Iguala",
+   "places": {
+    "from": "El Fuerte",
+    "to": "Iguala"
+   },
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 265,
+    "distinct": 24,
+    "unit": "letters",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://repositorio.colmex.mx/concern/archival_documents/v692t8190",
+    "image_quality": "good",
+    "notes": "Transcribed from scan 35 (original) and cross-checked against scans 36 (minuta) and 37 (original copy)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "polyphonic"
+  ],
+  "summary": "Monoalphabetic letter substitution in 5-letter groups over a 24-letter alphabet (including ñ->h, M polyphonic for v/b, G homophone of Q for t, final V padding).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 24,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true,
+   "max_per_consonant": 2
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true,
+   "count": 1
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No published reading known (catalogue #13055 vetting, 27 Dec 2026).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed the cryptanalysis and validation.",
+  "tools": [
+   "Python scripts (control.py, replay.py)"
+  ],
+  "models": [
+   "Gemini (Antigravity agent)"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Transcribed all 53 five-letter groups (265 letters) across scans 35-37.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "crib",
+   "technique": [
+    "frequency analysis",
+    "manual reconstruction"
+   ],
+   "what": "Recovered the 24-letter monoalphabetic substitution (with M=v/b), reading all 265 letters with 2 typing slips and 1 trailing padding character.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Ran 5,000-trial key-permutation test (control.py) and mechanical replay (replay.py).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "24-letter monoalphabetic substitution recovered and verified on all 265 cipher letters (98.9% exact/polyphony, 0.0% unmarked).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.989,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "replay.json: 262 of 265 exact/polyphony + 3 marked slips/padding (0 unread, 0 unmarked)",
+  "verification": [
+   "matched control",
+   "statistical test",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "Catalogue entry #13055",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "note": "Transcription, key recovery, reading, translation, replay and statistical control with Gemini.",
+    "date": "2026-12-28"
+   }
+  ],
+  "gaps": [],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "SP.K.564",
+    "label": "SP.K.564, 12 November 1923",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 44,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "President Obregón informs Gen. Rómulo Figueroa that he is expediting Figueroa's removal as Chief of Operations in Guerrero and that Gen. Serrano will issue a press clarification explaining that the Executive accepted Figueroa's own request."
+   }
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "model": "Spanish 4-gram log-probability (lang/lexicons/es.json.gz)",
+   "file": "transcription.txt",
+   "tokens": 265,
+   "types": 24,
+   "tokens_per_type": 11.04,
+   "score": -12.481427,
+   "nulls": {
+    "key_permutation": {
+     "n": 5000,
+     "mean": -16.859415,
+     "sd": 0.245508,
+     "max": -15.022848,
+     "z": 17.83,
+     "p": 0.0002
+    }
+   },
+   "verdict": "pass",
+   "notes": "5,000-trial permutation test via control.py: real=-12.4814 vs null mean=-16.8594 (sd=0.2455, max=-15.0228), z=17.83, ge=0/5000, p=0.000200."
+  }
+ }
+}
