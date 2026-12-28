@@ -17,7 +17,7 @@ Es wird sich vielleicht erreichen lassen, daß Amerikaner davor gewarnt werden, 
 zu Angriffszwecken bewaffnet sind. Hierzu muß aber jedenfalls der hiesigen Regierung Zeit gelassen werden.
 
 Da [4349] alles von Wilson entschieden wird, ist Besprechung mit Lansing reine Formsache. Er antwortet niemals, bis
-er Instruktionen von Wilson hat. Im vorliegenden Fall muß letzterer [?erst] Denkschrift lesen.
+er Instruktionen von Wilson hat. Im vorliegenden Fall muß letzterer erst Denkschrift lesen.
 
 Wieviel Wert Euere Exzellenz auf Wilsons Friedensvermittlung legen, kann ich von hier [aus] nicht ermessen. Davon
 abgesehen, [?muß] [?ich] [?pflichtgemäß] bestimmt erklären, [?daß] [?ich] Bruch mit Vereinigten Staaten für
@@ -29,9 +29,13 @@ unvermeidlich halte, wenn ohne weiteres im Sinne des Memorandums vorgegangen wir
   728 Antwort auf Telegr., 229 Nummer 148); 0705 is the indicator of Code 75 and is not a word (Lasry, https://www.ww1ciphers.com/message/nara-rg59-m367-r166-0785-no205-75).
 - 4349 has no value in the key; in No. 206 the Foreign Office decipherment also gives it no word, so it may be a null.
   It is counted as one hole.
-- 4003 is "1." (erster) in the key (Foreign Office decipherments); the print has "erst" here: marked `[?erst]`.
+- 4003 is "1." (erster) in the key (Foreign Office decipherments). Here it is read "erst": same stem, and the Berlin
+  decipherment of this telegram of 14 January 1917 has "muß letzterer erst Denkschrift lesen" (Aktenstücke zur
+  Friedensaktion Wilsons 1916/17, I, No. 56, seen in the volume's OCR text,
+  https://archive.org/details/diedeutschenatio00germuoft). The key is unchanged.
 - "aus" in "von hier aus" has no group of its own (1589 hier, 1354 nicht, 0321 ermessen).
 - Groups 125-128 (6436 0089 5051 5052) and 131 (7325) have no value; the words of the print that sit there
   (muß ich pflichtgemäß; daß ich) are marked, five holes. 0089 and 0280 (zum), 8096 (unvermeidlich) have doubtful
   figures on the scan.
-- Counted: 151 words of the reading (header included), 8 holes; read_share 0.947, just under the 95% bar: read in part.
+- Counted: 151 words of the reading (header included), 7 holes; read_share 0.954. The state and the reading review in
+  profile.json are left to the maintainers.
