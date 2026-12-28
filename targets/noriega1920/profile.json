@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "target": "noriega1920",
+ "title": "Col. Luis Noriega C., Tlapa, to General Fortunato Maycotte, part-cipher telegram no. 264, 14 April 1920",
+ "documents": [
+  {
+   "id": "t1",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/134, PDF p. 43-44",
+   "date": "14 April 1920",
+   "year": 1920,
+   "country": "Mexico",
+   "route": "Tlapa, Guerrero -> Ciudad Bravos (Chilpancingo), Guerrero",
+   "places": {
+    "from": "Tlapa, Guerrero",
+    "to": "Ciudad Bravos (Chilpancingo), Guerrero"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 149,
+    "distinct": 39,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_134.pdf#page=43",
+    "image_quality": "fair",
+    "notes": "Handwritten two-sheet received telegram, 149 two-digit tokens across 9 runs."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-digit homophonic substitution using 39 distinct codes with systematic +40 homophone pairings.",
+  "symbol_kind": "digits",
+  "word_division": "none",
+  "distinct_symbols": 39,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Catalogue #13012 notes unread (listed as unsolved by Bernardo Montalvo); previously unsolved.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Automated cryptanalysis and visual transcription from Memórica PDF scans.",
+  "tools": [
+   "Row-group collapse + Spanish 4-gram SA + +40 homophone structure",
+   "Python bigram control script"
+  ],
+  "models": [
+   "Gemini"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis",
+    "simulated annealing",
+    "crib testing"
+   ],
+   "what": "Collapsed row groups and ran Spanish 4-gram SA, recovering 'el cabecilla Enrique Rodríguez se internó' and the +40 homophonic table (148/149 tokens exact).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "2,000 shuffled-key trials in control.py; real key strongly separates from null (p <= 0.0005).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Row-group collapse, Spanish 4-gram SA, and +40 homophone pairing recovery.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.993,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "pass",
+   "notes": "Passed docs/_replay.py --check (99.3% unit exact, 0% unmarked), docs/_check_profile.py, and control.py."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry #13012.",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "note": "First decipherment: transcription, +40 homophonic key recovery, replay, control, reading, and translation.",
+    "date": "2026-12-28"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "t1",
+    "label": "Telegram no. 264, PDF pp. 43-44",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.993,
+    "cipher_words": 24,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "Col. Noriega reports from Tlapa that Enrique Rodríguez has retreated into the mountains via Buena Vista de San Luis and requests supplies to distribute to local volunteers."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository; linked to Memórica México scans."
+ }
+}
