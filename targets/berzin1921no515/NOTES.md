@@ -1,11 +1,13 @@
 # Berzin to Brodowski, Moscow to Berlin, no. 515, 8 July 1921 (catalogue 11216)
 
-Status: in progress. 9 of 19 words (47.4%) stand exactly in the output of the key; the sense is clear.
+Status: read. 18 of 19 words (94.7%) stand exactly in the output of the key when the two known copies are put together; one hole, under the rule for short texts.
 Key state: known (SOLNZE C3, `targets/solnze1921c3`, unchanged).
 
-Polish intercept, Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, I.301.8.660, part 1, [PDF p. 107](https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=107), upper message; sent on 10 July, received on 11 July 1921, no. 4191/spe. The scan is linked, not copied. The sheet has 328 as the wire number, by the contributor's reading; the catalogue has 323. The contributor now thinks that 323 is right and 328 a slip, because 324 and 325 were sent on the same day and 328 is another message of 11 July (not checked here).
+Polish intercept, Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, I.301.8.660, part 1, [PDF p. 107](https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=107), upper message; sent on 10 July, received on 11 July 1921, no. 4191/spe. The scan is linked, not copied. The sheet has 328 as the wire number; 323 is right.
 
-[Transcription](transcription.txt) · [key](key.json) · [script](decode.py) · [output](decryption.txt) · [Russian](reading.md) · [English](translation.md)
+Second copy, found by Vincent Johansson ([issue #4573](https://github.com/dbourdeau/cyphersolver/issues/4573)): the same file, part 2, PDF [p. 130](https://web.archive.org/web/20200704063402id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_2.pdf#page=130), lower half, and [p. 131](https://web.archive.org/web/20200704063402id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_2.pdf#page=131), upper half, written by hand, 123 groups, no. 323, close 4191/s. Wire 324 follows it on the sheet. Nine groups (*скорее*, full stop) are missing there.
+
+[First copy](transcription.txt) · [second copy](transcription_2.txt) · [both together](collation.tsv) · [key](key.json) · [script](decode.py) · [output](decryption.txt) · [Russian](reading.md) · [English](translation.md)
 
 ## What it says
 
@@ -17,10 +19,11 @@ Groups of four figures. The last two give a letter by a table of ten rows; the u
 
 ## What was checked
 
-- The review decoded the 129 groups again: the output is the contributor's, letter for letter.
-- 9 of 19 words are exact by a script. In the other ten, mostly one letter is wrong. The contributor lists twelve wrong letters; eleven of them are one figure away from the right one, so they are errors on the air or in the copy.
+- The review decoded both copies and the text made from them: the output is the contributor's, letter for letter.
+- Alone, the first copy gives 9 of 19 words and the second 13 (the second by the contributor's count). Together they give 18.
+- Every group in the text stands on at least one of the two sheets; `decode.py` tests this. At 21 places the copies give different letters. There the letter that makes the word was taken: 12 times from the second copy, 9 times from the first. One group of each copy is left out (8690, a doubled letter; 1435, no sense).
 - The table was not fitted to this message, so the Russian is a test of the key.
-- The review did not compare the figures with the scan.
+- The review compared all 131 groups of the first copy with the sheet: they agree. The second copy was not compared with its sheet.
 
 ## Prior work
 
@@ -28,11 +31,11 @@ None found: catalogue search. The printed Soviet documents were not searched for
 
 ## Transcription doubts
 
-- the groups under the ten words in brackets - read: as typed; checked: decode; the contributor looked at the twelve groups on an enlarged image and found them clear.
+- the 21 places where the copies differ - read: as in `collation.tsv`; checked: decode; the first copy also on the image.
 
 ## Remaining gaps
 
-- ten words with a wrong or missing letter - blocker: workable (only a second copy of the telegram can help; place to look: I.301.8.660 part 2, PDF pp. 124-140, and NARA M316 roll 43)
+- *восем* for *восемь* in both copies - blocker: illegible (the letter was not received or not sent)
 
 ## Escalation
 
@@ -41,8 +44,8 @@ None found: catalogue search. The printed Soviet documents were not searched for
 - [x] known-keys: solved in this way
 - [ ] print: *Dokumenty vneshnei politiki SSSR* IV
 - [x] key-rebuild: not needed
-- [ ] retry: a second copy of the message; the contributor found none in part 1 (pp. 99-118) and in the parts of part 3 that were looked at (27 December 2026); part 2 not searched
+- [x] retry: a second copy found in part 2, pp. 130-131, and used (28 December 2026)
 
 ## Provenance and licence
 
-Transcription, use of the key, reading and translation: Vincent Johansson (OrjanLax345) with Google Gemini, issue #4388, MIT licence. Key: `targets/solnze1921c3` (its credits are there). Catalogue entry: Daniel Bourdeau. Edition and count: review with Claude. No person has checked the reading.
+Transcription, use of the key, reading and translation: Vincent Johansson (OrjanLax345) with Google Gemini, issues #4388 and #4573, MIT licence. Key: `targets/solnze1921c3` (its credits are there). Catalogue entry: Daniel Bourdeau. Edition and count: review with Claude. No person has checked the reading.

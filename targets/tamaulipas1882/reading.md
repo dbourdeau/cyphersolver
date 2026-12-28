@@ -1,6 +1,6 @@
 # Reading
 
-Cipher words in bold, by tox5tox5 (issue #4428), in the spelling of the cipher; the rest is in clear on the sheets. ° = the numbers have a slip in this word and the clear copy of the time gives it. [ ] = not settled or supplied: the numbers do not give it.
+Cipher words in bold, by tox5tox5 (issues #4428 and #4505), in the spelling of the cipher; the rest is in clear on the sheets. ° = the numbers have a slip in this word and the clear copy of the time gives it. [ ] = not settled or supplied: the numbers do not give it.
 
 ## 15 January 1882, Flores: the company at Tamazunchale
 
@@ -10,9 +10,9 @@ Será cumplida órden [so]bre **relevo° se° da a to batallon°**. Suplico se s
 
 ## About 19 January 1882, draft of the answer: it stays until the 31st is in Tampico
 
-La compañia que esta en tamazunchale [marked as cipher in the issue, numbers not posted] debe permanecer **alli hasta** que todo **el** 31 **este en tampico**. Entonces **se relevara**.
+**La compañia que esta en tamazunchale** debe permanecer **alli hasta** que todo **el** 31 **este en tampico**. Entonces **se relevara**.
 
-The first six words, *La compañia que esta en tamazunchale*, are marked as cipher in the issue, but their numbers are not listed. They are not counted. 31 is the number of the battalion, in clear.
+31 is the number of the battalion, in clear.
 
 ## 14 October 1882, Cuéllar: rebels at El Mesquite
 
@@ -37,3 +37,7 @@ The end was sent twice. In both, *persecu* is followed by 82 (*c*) and 46, which
 Ayer mandé destacamento á Presas **quedando muy reducido el servicio de esta plaza**. Avisado por mí á tiempo **al señor gobernador** de este **estado de los desordenes** que **se estaban cometiendo en aquella** municipalidad **por causa de elecciones dijo** que **ya habia tomado medidas** para **evitarlos** y que **no se nesecitava fuerza federal** que el **gobierno** la **pediria°** conforme **a la ley cuando° fuera** necesario.
 
 The cipher spells *nesecitava*.
+
+## 29 July 1879, Flores: the rising at Presas put down
+
+**Movimiento en presas** favor de **negrete sofocado muertos° los cabecillas°** = No hay novedad. J. A. Flores

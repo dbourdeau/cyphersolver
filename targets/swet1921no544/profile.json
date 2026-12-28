@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "swet1921no544",
- "title": "SWET radiogram no. 544, Yuri Lutovinov (Berlin) to Georgy Chicherin, Andrei Lezhava, and Ignaty Yakubovich (Moscow), 8 June 1921 (catalogue 9170)",
+ "title": "SWET radiogram no. 544, Yuri Lutovinov (Berlin) to Georgy Chicherin, Andrei Lezhava, and Ignaty Yakubovich (Moscow), 18 June 1921 (catalogue 9170)",
  "documents": [
   {
    "id": "9170",
@@ -14,10 +14,10 @@
     ],
     "source": "Polish relay header, German service heading, and Lutovinov closing signature in clear; no decipherment on the intercept sheet."
    },
-   "read": "read in part",
-   "date": "1921-06-08",
+   "read": "read",
+   "date": "1921-06-18",
    "year": 1921,
-   "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660 part 1, PDF p. 93 (forwarding docket L 328)",
+   "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660 part 1, PDF p. 93 (forwarding docket L 328); second copy PDF p. 40, upper half (L. 313)",
    "route": "Yuri Lutovinov (Berlin, via Nauen) -> Georgy Chicherin / Andrei Lezhava / copy Ignaty Yakubovich (Moscow)",
    "places": {
     "from": "Berlin",
@@ -131,28 +131,38 @@
    "technique": [
     "key matching"
    ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "Second copy found on PDF p. 40 and compared with p. 93 (Vincent Johansson with Google Gemini, issue #4571): eight more words whole, date 18 June 1921. The review checked the groups on the scan and rebuilt the text with another script.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "first_break": true,
   "method": "read with known key",
   "method_basis": "The letter table of targets/swet1921 and order 076, both known (David Oranchak, 21 Dec 2026; targets/kopp1921no313, 22 Dec 2026) and applied without a change. The contributor reports finding the order again from this message alone. First reading of this message.",
   "key_file": "key.json",
   "contribution": [
-   "transcription"
+   "transcription",
+   "sender or date identified"
   ],
   "provenance": "contributed",
-  "fraction_read": 0.859,
+  "fraction_read": 0.972,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decryption.txt and reading.md: 61/71 Russian cipher words stand whole verbatim (85.92%, 10 holes: 5 from unknown placeholders L03g10 6?106 + missing group ????? at 00075+15, 4 from cleanly typed 1-digit wire slips, and 1 from 'лежавы' counted conservatively); 273/278 pairs mapped (98.20%).",
+  "fraction_read_source": "reading.md and decryption_collated.txt: 69 of 71 words whole on the two copies together; 61 of 71 on PDF p. 93 alone (decryption.txt).",
   "gaps": [
    {
-    "item": "10 of 71 words (5 from short sheet group 6106 + counter-proved missing group between 00075 and 00100; 4 from cleanly typed 1-digit wire slips; 1 from 'лежавы')",
+    "item": "2 of 71 words (чродаваться, лежавы)",
     "blocker": "illegible",
-    "detail": "Verified verbatim on CAW-WBH I.301.8.660/1 p. 93; resolving the dropped digit in 6106, the single missing group in block 00075..00100, and the 4 single-digit wire slips would require a second intercept copy."
+    "detail": "One wrong digit in group 04249, which only PDF p. 40 has, and a form of the name Lezhava that may be a genitive."
    }
   ],
   "verification": [
@@ -195,30 +205,37 @@
     "role": "solution",
     "date": "2026-12-27",
     "note": "first decipherment of virgin Catalogue #9170 (first_break: true), independent ciphertext-only recovery of 21-column Order 076 (matching targets/kopp1921no313), scan-direct audit of 660/1 p. 93, Russian reading, English translation, and external controls, with Antigravity (Gemini Neon)"
+   },
+   {
+    "who": "johansson",
+    "role": "transcription",
+    "date": "2026-12-27",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4571",
+    "note": "Found and transcribed the second copy (PDF p. 40), compared the two copies, fuller reading (69 of 71 words) and corrected date, with Google Gemini."
    }
   ],
   "texts": [
    {
     "doc": "9170",
-    "label": "Berlin to Moscow, Funkspruch Nr. 544 (8 June 1921, Lutovinov to Chicherin/Lezhava/Yakubovich)",
-    "state": "read in part",
-    "transcription": "transcription.txt",
-    "decryption": "decryption.txt",
+    "label": "Berlin to Moscow, Funkspruch Nr. 544 (18 June 1921, Lutovinov to Chicherin, for Lezhava and Yakubovich)",
+    "state": "read",
+    "transcription": "transcription_collated.txt",
+    "decryption": "decryption_collated.txt",
     "reading": "reading.md",
     "translation": "translation_en.txt",
     "language": "ru",
     "cipher_words": 71,
-    "holes": 10,
-    "read_share": 0.859,
+    "holes": 2,
+    "read_share": 0.972,
     "clear_markup": "⟨⟩",
-    "note": "61/71 Russian cipher words stand whole verbatim (85.92%, 10 holes); 273/278 pairs mapped (98.20%) under 21-column Order 076.",
+    "note": "69 of 71 words whole on the two copies together; 61 of 71 on PDF p. 93 alone (decryption.txt).",
     "summary": "Yuri Lutovinov reports from Berlin to Deputy Foreign Trade Commissar Andrei Lezhava (copy to Ignaty Yakubovich, routed via Chicherin) that, following talks with Leonid Krasin in Berlin and wires of 24 and 26 May, Moscow refused entry visas to foreign fur merchants because Soviet furs will be sold abroad and at international auctions with trial consignments already arriving in Germany; after lengthy negotiations, the merchants themselves abandoned the trip.",
     "reading_review": {
      "grade": "A",
-     "by": "PR review of #4531 (AI agent, for the maintainers); not a person",
+     "by": "PR review of #4531 and #4571 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-28",
-     "note": "Connected Russian from beginning to end: the furriers are refused a journey to Moscow, because the furs will be sold at auctions abroad. 61 of 71 words whole; the damaged words are not in doubt."
+     "note": "Connected Russian from beginning to end. 69 of 71 words whole on the two copies together; the other two are not in doubt."
     }
    }
   ]

@@ -1,4 +1,6 @@
-# Catalogue #9170 — SWET Funkspruch Nr. 544 (8 June 1921, 21-Column Order `076`)
+# Catalogue #9170 — SWET Funkspruch Nr. 544 (18 June 1921, 21-Column Order `076`)
+
+**Now read on two copies: 69 of 71 words (97.2%), date 18 June 1921.** The second copy (PDF p. 40) was found by Vincent Johansson (issue #4571); see NOTES.md. The text below describes PDF p. 93 alone, whose heading has "08 juni 1921".
 
 **Target slug:** `swet1921no544`  
 **Catalogue ID:** `#9170` (`D=3, S=2`, `first_break: true`)  

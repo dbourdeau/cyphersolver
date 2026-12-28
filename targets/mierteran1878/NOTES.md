@@ -1,6 +1,6 @@
 # mierteran1878: Luis Mier y Terán, Veracruz, to the Minister of War, 22 and 24 August 1878, and two telegrams of 9 May 1879
 
-Status: read. August 1878, no clear copies, under the floor for short texts: 22 of 25 cipher words straight from the key; 12 of 14 and 10 of 11. May 1879, clear copies in the file: 62 of 68 straight from the key, 5 more with a slip that the copies settle, 1 not settled.
+Status: read. August 1878, no clear copies, under the floor for short texts: 22 of 25 cipher words straight from the key; 12 of 14 and 10 of 11. May 1879, clear copies in the file: 62 of 68 straight from the key, 5 more with a slip that the copies settle, 1 not settled. 15 November 1878, clear copy in the file: 28 of 32 straight from the key, 4 with a slip that the copy settles.
 **The key is that of [mierteran1879](../mierteran1879/NOTES.md): not a new key.** Found by tox5tox5 (issue #4350, 26 December 2026).
 
 August 1878: [reading](reading.md) · [English](translation.md) · [word by word](words.tsv). May 1879: [reading](reading_1879.md) · [English](translation_1879.md) · [word by word](words_1879.tsv). [Key](key.tsv).
@@ -34,6 +34,26 @@ Words with a slip (in brackets what the numbers give):
 - 11850 pp. 68-69, not settled: *toma[ron]* (toma)
 
 For *tomaron rumbo* the numbers give *tomarumbo*; *ron* is supplied from the copy and counted as one hole. The first telegram has *no sera eficaz*, the copy *no era eficaz* (contributor).
+
+## A telegram of 15 November 1878
+
+Added on 28 December 2026 from issue #4569 (tox5tox5, with Claude Opus 5.6, CC BY 4.0). [Reading](reading_1878-11.md) · [English](translation_1878-11.md) · [numbers](transcription_1878-11.txt) · [word by word](words_1878-11.tsv) · [check](decode_1878-11.py)
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [11915 p. 120](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11915.pdf#page=120) | Gen. L. Mier y Terán | Veracruz, 1878-11-15 | 11915 p. 121 | 174 | 32 | 28 | 4 | 0 |
+
+To General Manuel González. The key as it stood gives 169 of the 174 numbers; 4 are wrong and one, 80, was not in it. The clear copy gives 80 = *h* (*he tomado*), as the table predicts, and it is now in [key.tsv](key.tsv). The key of mierteran1879 (key.tsv) gives 165 (contributor).
+
+González answered, by the draft on the form (contributor): "Enterado de su telégrama en cifra. Como Vd. no doy crédito á lo que se dice; sin embargo dicto providencias." He did not believe it either, but took measures.
+
+With it the folder has 121 of 125 cipher words read (96.8%).
+
+Words with a slip (in brackets what the numbers give):
+
+- 11915 p. 120: *denuncia* (ddnuncia), *combinacion* (combinacioo), *de* (ae), *la* (aa)
+
+The numbers and the clear copies were not compared with the scans in the review. No person has checked them.
 
 ## One key, not two
 

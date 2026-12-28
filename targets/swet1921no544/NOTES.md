@@ -1,6 +1,25 @@
 # Research Notes — Catalogue #9170 (`swet1921no544`, Order `076`, `w=21`)
 
-Status: no write-up (one of the Soviet radiograms of 1921, listed on the page of targets/swet1921). Read in part: 61 of 71 cipher words stand whole (85.9%).
+Status: no write-up (one of the Soviet radiograms of 1921, listed on the page of targets/swet1921). Read: 69 of 71 cipher words stand whole on the two copies together (97.2%). João Costa read the message first, from PDF p. 93 (61 of 71 words, PR #4531). Vincent Johansson then found the second copy on PDF p. 40, which repairs eight words and gives the right date, 18 June 1921 (issue #4571).
+
+## The second copy (issue #4571; checked in the review of 28 December 2026)
+
+PDF p. 40 of the same volume, upper half, docket L. 313, has the same radiogram, typed by another clerk and signed Lutowinoff. The review looked at the scan of p. 40 and confirms the header "18 juni 1921" and the groups below.
+
+| PDF p. 40 | PDF p. 93 | Taken | Effect |
+|---|---|---|---|
+| `19068` | `19058` | p. 40 | меховщики |
+| `57476` | `57478` | p. 40 | вчера |
+| `69106` | `6106` | p. 40 | one digit restored in *продаваться* |
+| `18529` | `28529` | p. 40 | переписки |
+| `33194` | `33184` | p. 93 | наше два |
+| `62821` | `62921` | p. 40 | шифровка |
+| `04249` | missing | p. 40 | поездке, указав, границеи, аукционах |
+| `0000` | `00000` | p. 93 | no change |
+
+Files: [transcription_p40.txt](transcription_p40.txt), [transcription_collated.txt](transcription_collated.txt), [decryption_collated.txt](decryption_collated.txt), [replay_collated.py](replay_collated.py).
+
+**Date.** P. 93 has "08 juni 1921". It should be 18 June: p. 40 says so, no. 545 below it on the same sheet has the same date and begins "continuation of no. 544", and nos. 498 and 499 are already of 9 June. Sections 1 to 4 below are the contributor's notes on p. 93 alone and keep the date and the count of that copy.
 
 ## 1. Archival Provenance & Visual Scan Audit
 
@@ -76,10 +95,11 @@ All scores use the strictly frozen external Russian model `targets/swet1921/{dvp
 
 ## Remaining gaps
 
-- 10 of 71 words: five from the short group `6106` and the lost group after `00075`, four from wrong digits, and *лежавы*. Blocker: illegible on this copy.
+- 2 of 71 words: *чродаваться* for *продаваться* (a clear 2 for a 3 in `04249`) and *лежавы*, perhaps a genitive. Blocker: illegible (the error is in the message as received; both copies are used).
 
 ## Escalation
 
-- [x] siblings: order 076 also reads nos. 313 and 191.
+- [x] siblings: order 076 also reads nos. 313 and 191; no. 545 continues this message.
+- [x] second copy: PDF p. 40, compared group by group.
 - [x] known keys: the letter table of `targets/swet1921`, unchanged.
 - [x] prior art: David Oranchak's page lists the message as not read.

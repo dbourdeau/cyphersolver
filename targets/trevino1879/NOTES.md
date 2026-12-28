@@ -2,7 +2,7 @@
 
 Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9924 (catalogue 11502). The scans are linked, not copied.
 
-**Decoded, not read; test failed** (5 of 2000 shuffled keys score higher on the 13 held-out groups). 13 of 16 cipher words are sure under the proposed key (81 %).
+**The telegram of 11 June: decoded, not read; test failed. Four later telegrams with clear copies, added on 28 December 2026, confirm the key** (below). For the telegram of June: 5 of 2000 shuffled keys score higher on the 13 held-out groups. 13 of 16 cipher words are sure under the proposed key (81 %).
 
 [Corrected telegram, PDF p. 107](texts/t1_reading.md) ([English](texts/t1_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9924.pdf#page=107))
 
@@ -19,7 +19,7 @@ Units 2, 8, 3, 9, 1, 5, 7, 0, 6, 4 stand for a to j when the tens figure is 1, 3
 
 Found by machine on the first 59 groups: annealing over a table of three alphabetical rows (order of the units, row of each tens figure), scored with Spanish five-letter sequences. The order of the units is the one of the Mier y Terán key of the same year (pull request #3059); only the rows of the tens differ. That was noticed after the search, not used in it.
 
-## Test
+## Test on the telegram of June
 | Held-out passage | |
 |---|---|
 | Groups (in the key) | 13 (13) |
@@ -29,6 +29,36 @@ Found by machine on the first 59 groups: annealing over a table of three alphabe
 | Words read strictly | 2 of 3 (bar 60 %) |
 
 **The test failed**: 5 of the 2000 shuffled keys score higher. The passage has only 13 groups, too few for this test. Details in [verification/README.md](verification/README.md).
+
+## Four telegrams of October and November 1879: the key confirmed
+
+Added on 28 December 2026 from issue #4553 (tox5tox5, with Claude Opus 5.6, CC BY 4.0). [Reading](reading_11665.md) · [English](translation_11665.md) · [numbers](transcription_11665.txt) · [word by word](words_11665.tsv) · [check](decode_11665.py)
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [11665 pp. 97-98](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11665.pdf#page=97) | Gen. G. Treviño | Durango, 1879-10-18 | 11665 p. 99 | 221 | 46 | 28 | 18 | 0 |
+| [11665 pp. 115-116](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11665.pdf#page=115) | Gen. G. Treviño | Durango, 1879-10-31 | 11665 p. 117 | 175 | 34 | 23 | 9 | 2 |
+| [11665 pp. 120-121](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11665.pdf#page=120) | Gen. G. Treviño | Durango, 1879-10-31 | 11665 pp. 122-123 | 237 | 53 | 45 | 8 | 0 |
+| [11665 p. 150](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11665.pdf#page=150) | J. M. Flores, for Gen. Treviño | Durango, 1879-11-26 | 11665 p. 153 | 40 | 8 | 6 | 2 | 0 |
+| all | | | | 673 | 141 | 102 | 37 | 2 |
+
+The clear copies of the time are in the file. The key above, not changed, gives 614 of the 673 numbers of these telegrams; 39 are wrong and 20 are not in it. So the key is right, though the test on 13 groups below failed. The failed test stands as it was made.
+
+Most of the 20 have the tens figure 6, which does not occur in the telegram of June. It belongs to the row *s* to *z*, with 5 and 9: 62 = *s* (ten times), 63 = *u* (four times), 68 = *t* (once). With these the key gives 629 (contributor; 628 by our count). They are in [key_11665.tsv](key_11665.tsv).
+
+This also decides the point that issue #3264 left open: the tens figure 5 is in the row *s* to *z* (52 = *s* 15 times, 53 = *u* 11 times, 58 = *t* 7 times).
+
+In the telegram of 31 October the copy says *hasta ahora que se han sabido estos sucesos*; the cipher has 27 32 39 82, *oada*, which the contributor reads as *nada* (nothing has been known). It is counted as not settled, like *cabo* (*acab*): a man or a place, Guerrero.
+
+Words with a slip (in brackets what the numbers give):
+
+- 11665 pp. 97-98: *sublevados* (sublevads), *chihuahua* (chieuahsa), *esos* (esaza), *hechos* (hechss), *luego* (buego), *ese* (es?e), *columna* (colurna), *que* (pue), *emprendan* (empredan), *chihuahua* (chihuahu), *falta* (a?ba), *caballeria* (cabacerck), *2º* (xo), *disponer* (diasponjr), *gobdor* (gojdor), *compra* (comnra), *caballos* (cabcallos), *ejecutivo* (ejecu?ivo)
+- 11665 pp. 115-116: *chihuahua* (chihsahua), *acaban* (acabann), *plaza* (plazs), *haciendo* (hacieedo), *al* (kl), *estos* (sstos), *sucesos* (succesos), *derrota* (merrota), *completa* (comleta)
+- 11665 pp. 115-116, not settled: *cabo* (acab), *nada* (oada)
+- 11665 pp. 120-121: *de* (re), *por* (hor), *presencia* (presenncia), *bage* (brage), *chihuahua* (chihxahua), *toma* (t?ma), *aquel* (aqueq), *observacion* (llvervacinn)
+- 11665 p. 150: *llevaron* (lleyaron), *rescatarlo* (rscatarlo)
+
+The numbers and the clear copies were not compared with the scans in the review. No person has checked them.
 
 ## A second solution
 Bernardo Montalvo (0xmontalvo, issue #3264, 22 Dec 2026) found the table separately and reads the same text. The units and the rows of the tens 1, 2, 3, 4, 7, 8 and 9 are the same. Montalvo puts the tens figure 5 in the row a to j; we have it in the row s to z. Only 53 and 59 decide it: our row gives the u of *ninguno* and the v of *va*, the other gives *ningcno* and *da*. 71 of 72 groups agree; the tenth is 36 on the scan, not 56. This supports the key, but it is not a held-out test, and the failed test stands. The scan has *dé* with its accent before *U.*
