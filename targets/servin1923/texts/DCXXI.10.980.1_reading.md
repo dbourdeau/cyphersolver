@@ -37,10 +37,10 @@
 | p2.02 | trayendo | ⟦mas que⟧ | una |
 | p2.03 | carta | ⟦para⟧ | Don |
 | p2.04 | Don | ⟦carlos⟧ | . Con la franqueza que |
-| p2.05 | Los | ⟦{·s/?}⟧ | tienen muy poco contacto directo |
+| p2.05 | Los | ⟦enviados⟧ | tienen muy poco contacto directo |
 | p2.06 | bido á que | ⟦mata⟧ | , |
 | p2.07 | , | ⟦el colorado⟧ | , y Don |
 | p2.08 | , y Don | ⟦carlos⟧ | , han controlado ese asunto, |
-| p2.09 | que sin recato anuncian el | ⟦arribo de los {·s/?}⟧ | con sus respectivas fechas. Creo |
+| p2.09 | que sin recato anuncian el | ⟦arribo de los enviados⟧ | con sus respectivas fechas. Creo |
 | p2.10 | con Chema, ya que la | ⟦distribucion⟧ | por los mismos |
-| p2.11 | por los mismos | ⟦{·s/?}⟧ | sería trabajosa, en determi- |
+| p2.11 | por los mismos | ⟦enviados⟧ | sería trabajosa, en determi- |

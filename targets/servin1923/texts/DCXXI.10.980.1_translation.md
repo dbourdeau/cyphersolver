@@ -37,10 +37,10 @@
 | p2.02 | (bringing) more than |
 | p2.03 | for |
 | p2.04 | Carlos |
-| p2.05 | [...] |
+| p2.05 | the envoys |
 | p2.06 | Mata |
 | p2.07 | El Colorado |
 | p2.08 | Carlos |
-| p2.09 | arrival of the [...] |
+| p2.09 | arrival of the envoys |
 | p2.10 | distribution |
-| p2.11 | [...] |
+| p2.11 | the envoys |
