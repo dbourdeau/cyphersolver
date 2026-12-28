@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "brieven-witt-v6-p175-176-cat13092",
-      "read": "read",
+      "read": "read in part",
       "shelfmark": "Brieven geschreven ende gewisselt tusschen den Heer Johan de Witt, Vol. VI (The Hague, 1725), pp. 175-176",
       "date": "13 Sep 1659",
       "year": 1659,
@@ -41,7 +41,7 @@
     },
     {
       "id": "brieven-witt-v6-p409-cat13092",
-      "read": "read",
+      "read": "read in part",
       "shelfmark": "Brieven geschreven ende gewisselt tusschen den Heer Johan de Witt, Vol. VI (The Hague, 1725), p. 409",
       "date": "29 Mar 1660",
       "year": 1660,
@@ -107,8 +107,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "found": "not found",
+      "exists": "unpublished",
+      "where": "Catalogue #13092 records Daniel Bourdeau's key and draft reading of 23 December 2026 (not consulted during this independent recovery).",
+      "found": "after reading",
       "used": false
     },
     "inputs": [
@@ -121,7 +122,7 @@
       "Gemini (Google), 28 Dec 2026"
     ],
     "first_date": "2026-12-28",
-    "last_date": "2026-12-28"
+    "last_date": "2026-12-29"
   },
   "solution": [
     {
@@ -137,7 +138,7 @@
         "exhaustive search",
         "key-structure hypothesis"
       ],
-      "what": "Exhaustively searched mod-L affine sliding alphabets across L=22..26 and recovered the exact closed-form rule plaintext = ALPH[(ALPH.index(K) + 90 - n) % 24] over the 24-letter Dutch alphabet (90=K), unlocking all 4 passages (114/119 numbers literal exact = 95.8%) and diagnosing printed G as S.",
+      "what": "Exhaustively searched mod-L affine sliding alphabets across L=22..26 and recovered the exact closed-form rule plaintext = ALPH[(ALPH.index(K) + 90 - n) % 24] over the 24-letter Dutch alphabet (90=K), unlocking all 4 passages (17/23 exact cipher words = 73.9%, 6 marked words; 112/117 counted units exact = 95.7%) and diagnosing printed G as S.",
       "result": "worked"
     },
     {
@@ -151,16 +152,17 @@
     }
   ],
   "outcome": {
-    "class": "read",
+    "class": "read in part",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "Recovered the exact 1-parameter sliding reverse-numbered 24-letter cipher rule idx = (alph.index(K) + 90 - n) mod 24 directly from the 119 printed numbers in Brieven VI pp. 175-176 and 409; 114/119 numbers (95.8%) decode literally without emendation, 20/20 words read, 0.0% unmarked.",
+    "method_basis": "Independently recovered the 1-parameter sliding reverse-numbered 24-letter cipher rule idx = (alph.index(K) + 90 - n) mod 24 from the 119 printed numbers in Brieven VI pp. 175-176 and 409; 17/23 cipher words (73.9%) decode literally without emendation and 6 words carry bracketed print/copy slips (0.0% unmarked).",
+    "key_evidence": "Single 1-parameter sliding reverse-numbered 24-letter cipher rule holds across four passages in two separate letters (13 Sep 1659 and 29 Mar 1660) with four distinct key indicators (S, T, A, M), confirmed by 10,000-trial permutation control (0/10,000 exceedances, p < 0.0001).",
     "contribution": [
       "transcription",
       "key recovered"
     ],
     "provenance": "contributed",
-    "first_break": true,
+    "first_break": false,
     "verification": [
       "matched control",
       "statistical test",
@@ -169,25 +171,50 @@
     "validation": {
       "date": "2026-12-28",
       "verdict": "pass",
-      "notes": "10,000-trial random 24-letter alphabet permutation control in control.py passes with 0/10,000 exceedances (p < 0.0001); docs/_replay.py --check passes with 0.0% unmarked differences."
+      "notes": "10,000-trial random 24-letter alphabet permutation control in control.py passes with 0/10,000 exceedances (p < 0.0001); docs/_replay.py --check passes with 73.9% exact words (17/23, 6 marked), 95.7% exact units (112/117), and 0.0% unmarked differences."
     },
     "credits": [
       {
         "who": "bourdeau",
-        "role": "pointer",
-        "note": "Catalogue entry #13092"
+        "role": "new cipher",
+        "date": "2026-12-23",
+        "note": "Catalogue entry #13092."
+      },
+      {
+        "who": "bourdeau",
+        "role": "prior solution",
+        "published": false,
+        "date": "2026-12-23",
+        "note": "Key and draft reading of 23 December 2026 recorded in catalogue #13092."
       },
       {
         "who": "agp1p7",
         "role": "solution",
         "date": "2026-12-28",
-        "note": "Visual verification of Brieven VI pp. 175-176 & 409, ciphertext-only recovery of sliding mod-24 key, replay, and 10,000-trial control (with AI assistance (Gemini))"
+        "note": "Visual verification of Brieven VI pp. 175-176 & 409, independent ciphertext-only recovery of sliding mod-24 key, replay, and 10,000-trial control (with AI assistance (Gemini))."
       }
     ],
-    "fraction_read": 1.0,
-    "fraction_read_unit": "tokens",
+    "gaps": [
+      {
+        "item": "L1_P1 (pp. 175-176): b[e]ter, [e]en, Swe[e]d (3 marked words)",
+        "blocker": "needs-physical-access",
+        "detail": "Number 23 is printed three times where 32 (e) is required; consulting the manuscript original in the Nationaal Archief (3.01.17) would confirm whether this is a 1725 typesetter transposition."
+      },
+      {
+        "item": "L1_P2 (p. 176): ruii[m] (1 marked word)",
+        "blocker": "needs-physical-access",
+        "detail": "Number 76 (p) is printed for 79 (m); without a surviving period key sheet, this word counts as a hole under README Conventions."
+      },
+      {
+        "item": "L2_P1 (p. 409): g[e]corrumpeerde, Sid[n]ei (2 marked words)",
+        "blocker": "needs-physical-access",
+        "detail": "One letter omitted in each word in the 1725 print; consulting the manuscript original is required to distinguish typesetter drops from encipherer slips."
+      }
+    ],
+    "fraction_read": 0.739,
+    "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md: 119/119 tokens decoded (114/119 = 95.8% literal exact, 5 printer/copy slips bracketed), 20/20 words read, 0.0% unmarked.",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md: 17/23 cipher words exact (73.9%, 6 marked words = 6 holes: b[e]ter, [e]en, Swe[e]d, ruii[m], g[e]corrumpeerde, Sid[n]ei); 112/117 counted units exact (95.7%), 0.0% unmarked.",
     "key_file": [
       "key.tsv"
     ],
@@ -201,11 +228,12 @@
         "decryption": "decryption.txt",
         "reading": "reading.md",
         "translation": "translation.md",
-        "language": "Dutch",
-        "state": "read",
-        "read_share": 1.0,
-        "cipher_words": 15,
-        "holes": 0,
+        "language": "nl",
+        "state": "read in part",
+        "read_share": 0.778,
+        "cipher_words": 18,
+        "holes": 4,
+        "note": "14/18 exact cipher words in replay.tsv (4 marked words = 4 holes: b[e]ter, [e]en, Swe[e]d, ruii[m]); combined with p. 409: 17/23 = 73.9% (6 holes).",
         "summary": "Vogelsangh warns De Witt that he holds Admiral Montagu no better than a Swede himself, notes grain supplies will not be abundant, and reports that had certain letters gained a hearing, complaints would have been lodged against De Witt's conduct."
       },
       {
@@ -217,13 +245,15 @@
         "decryption": "decryption.txt",
         "reading": "reading.md",
         "translation": "translation.md",
-        "language": "Dutch",
-        "state": "read",
-        "read_share": 1.0,
+        "language": "nl",
+        "state": "read in part",
+        "read_share": 0.6,
         "cipher_words": 5,
-        "holes": 0,
+        "holes": 2,
+        "note": "3/5 exact cipher words in replay.tsv (2 marked words = 2 holes: g[e]corrumpeerde, Sid[n]ei); combined with pp. 175-176: 17/23 = 73.9% (6 holes).",
         "summary": "Vogelsangh blames almost the whole cause of the slights against Dutch envoys on a corrupted Chevalier de Terlon and notes that the Lords Principals are complaining about Algernon Sidney."
       }
-    ]
+    ],
+    "notes": "PR #4732 covers the same item (opened after PR #4649); grading and selection left to maintainer."
   }
 }
