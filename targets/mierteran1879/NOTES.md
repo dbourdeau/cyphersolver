@@ -3,14 +3,15 @@
 Status: read in part, open avenues (158 of 195 cipher words, 81.0%). Written up on 26 Dec 2026 on the page of the same key,
 [mierteran1878](../mierteran1878/NOTES.md). Maintainer decision of 24 Dec 2026 (below): a word is sure only if it is sure on the frozen `transcription.txt` or on an independent transcription;
 words whose figures an AI agent changed or admitted on the scan after the decode was known are holes. Strict count of
-the v2 readings: 158 of 195 cipher words sure (0.810) after a further blind copy (b1228c) of 28 Dec 2026 voted
-(`verification/blind_copy3_2026-12-28/COLLATION3.md`); 160 of 195 (0.821) in the collation of the blind copy of 28 Dec 2026,
+the v2 readings: 158 of 195 cipher words sure (0.810) after a fourth blind copy (b1228d) of 28 Dec 2026 voted
+(`verification/blind_copy4_2026-12-28/COLLATION4.md`: *repartieron* a hole, *Robleda* sure, the totals unchanged), as
+after a further blind copy (b1228c) of the same day (`verification/blind_copy3_2026-12-28/COLLATION3.md`); 160 of 195 (0.821) in the collation of the blind copy of 28 Dec 2026,
 recounted the same day with the copies made with the key (marcelolacanna's, twocool's) compared but not voting
 (`verification/blind_copy_2026-12-28/COLLATION.md`, decisions of 28 Dec below); the first collation of 28 Dec, with those two voting, also gave 160 of 195 by other words; 157 of 196 (0.801) on 26 Dec, 155 before a person read six words on the scan on 26 Dec 2026, 151 before the second copy; 27 Feb 1.40 p.m. 27/34, 27 Feb 2.10 p.m. 21/23 (read by the
 short-text floor, 2 holes in 23 words, not at 95%), 20 Mar 87/111, 16 Apr 23/27. Over the 80% floor of the open-avenues tier by two words; no telegram under 78%. Before the decision: 159 of 197
 (0.807); before the escalation pass: 149 of 198 (0.753). The pre-registered held-out test on the telegram of 16 April
 **failed its absolute bar** (0.806 < 0.85) while clearing the margin over shuffled keys; key K2 of 24 Dec 2026 is not
-covered by it. Scan re-readings are by AI agents, not blind; three blind AI copies of all four telegrams (issue #4024, 25 Dec; two of 28 Dec 2026) are collated with the frozen one, and marcelolacanna's and twocool's copies (made with the key) are compared with them; a person (Joshua Farrow, warrofua, issue #4024) has read six words of T3 on the scan, and no person has compared the rest.
+covered by it. Scan re-readings are by AI agents, not blind; four blind AI copies of all four telegrams (issue #4024, 25 Dec; three of 28 Dec 2026) are collated with the frozen one, and marcelolacanna's and twocool's copies (made with the key) are compared with them; a person (Joshua Farrow, warrofua, issue #4024) has read six words of T3 on the scan, and no person has compared the rest.
 A first page, its ledger entries and its catalogue removal were withdrawn on 24 Dec 2026, when the count was under the floor. It has been over it since 26 Dec 2026.
 
 ## The documents
@@ -92,8 +93,9 @@ half clear and half cipher counting as cipher:
 | T4 | 23 | 4 | 27 | 0.852 | read in part |
 | all | 158 (81.0%) | 37 | 195 | | read in part, open avenues |
 
-Counted under the maintainer decision of 24 Dec 2026 and the decisions of 28 Dec 2026 (below), with the further blind
-copy b1228c voting (`verification/blind_copy3_2026-12-28/COLLATION3.md`). Recount of 28 Dec before it (marcelolacanna's
+Counted under the maintainer decision of 24 Dec 2026 and the decisions of 28 Dec 2026 (below), with the blind copies
+b1228c and b1228d voting (`verification/blind_copy4_2026-12-28/COLLATION4.md`; with b1228c alone the same figures, by
+*repartieron* sure and *Robleda* a hole, `verification/blind_copy3_2026-12-28/COLLATION3.md`). Recount of 28 Dec before it (marcelolacanna's
 and twocool's copies not voting): T1 28/34, T3 88/111, all 160 of 195 (82.1%). First collation of 28 Dec 2026 (both voting): T1 29/34, T3 86/111,
 T4 24/27, all 160 of 195. On 26 Dec 2026: T1 27/34, T3 85/112, T4 24/27, all 157 of 196 (80.1%). Before it (escalation pass of 24 Dec 2026): T3 87 of 113,
 all 159 of 197 (0.807).
@@ -143,12 +145,12 @@ one of them is a hole.
 - `84? 85? 88? 93? 78?` (T3, p. 28) - read: as given; checked: image, decode; each compared with the 8, 2, 4 and 9 of the same lines: the forms are those of hand B's 8, 4, 3. Settled as transcribed by the AI agent (jefe, fuerza, refundirse's 85, batallón, subteniente, Jacinto); 88 in *capitán* (b for a) stays a slip on the form. fuerza (85), batallón (88, 93) and subteniente (88) are sure on marcelolacanna's independent transcription; jefe and Jacinto are 24 there, so both are holes.
 - `24` (T3, p. 28 line 9, last group) - read: 84; checked: image, decode (84 = j gives *Juan*). Corrected in `transcription_v2.txt` (14 in marcelolacanna's): *Juan* is a hole.
 - struck groups `[52] [97] [47] [37] [30] [86] [63]` (T3, p. 28-29) - read: written by the writer and crossed by thin grey pencil strokes like the word-division strokes of p. 19 and 26; checked: image (colour, 5x), decode. Read as written (`nn^`) in `transcription_v2.txt`; Antonio, Suárez, Agüero and capitán (before Juan Manuel) rest on this alone and are holes.
-- `[63?]` (T3, p. 29 line 2, García) - read: 62 or 63 under a pencil stroke; checked: image, decode (only 63 = c gives García). Unresolved: a hole. 28 Dec 2026: 68 (b) without doubt in the further blind copy b1228c, doubtful in the others: settled as 68, a slip or misreading; still a hole.
+- `[63?]` (T3, p. 29 line 2, García) - read: 62 or 63 under a pencil stroke; checked: image, decode (only 63 = c gives García). Unresolved: a hole. 28 Dec 2026: 68 (b) without doubt in the further blind copy b1228c, doubtful in the others: settled as 68, a slip or misreading; still a hole. With b1228d (62, a, without doubt) one against one: not settled, a hole.
 - `[6?]` (T3, p. 29 line 5, Ruvalcaba) - read: 6 and a figure under two pencil strokes; checked: image, decode (68 = b wanted). Unresolved: a hole.
 - first group of p. 28 line 14 (Flores) - read: 86 or 85 under a pencil stroke; checked: image, decode (85 = f gives *Flores*). Unresolved: a hole.
 - `??` (T4, p. 27 line 1) - read: torn corner after 24; one group may be lost; checked: image, decode. Unresolved.
-Three blind AI copies were made later (issue #4024, 25 Dec; two of 28 Dec 2026) and are collated in
-`verification/blind_copy_2026-12-28/COLLATION.md` and `verification/blind_copy3_2026-12-28/COLLATION3.md`; no person compared the whole transcription with the scan.
+Four blind AI copies were made later (issue #4024, 25 Dec; three of 28 Dec 2026) and are collated in
+`verification/blind_copy_2026-12-28/COLLATION.md`, `verification/blind_copy3_2026-12-28/COLLATION3.md` and `verification/blind_copy4_2026-12-28/COLLATION4.md`; no person compared the whole transcription with the scan.
 
 ## A second copy of the four telegrams (issue #4024, warrofua with Anthropic Claude, 25 Dec 2026)
 
@@ -242,10 +244,10 @@ Checked on the scan by an AI agent in the review; no count above is changed by t
 ## Remaining gaps
 
 - 20 Mar 1879 (hand B): 24 holes in 111 cipher words, mostly single slips on the form in names and common words, the same in every copy - blocker: workable; a second hand-B telegram in this key; slips on the form stay holes under a rebuilt key
-- 20 Mar 1879: places where the voting copies split (Robleda 98/38 one against one; Batallón veinticinco 68/69 and Pérez 90/40, two against two since b1228c voted) or are settled at a figure that does not give the wanted letter (García 68 in one copy only) - blocker: workable; a person's blind reading of those groups on the scan, or a sharper image than the 150 ppi scan from AHSEDENA
+- 20 Mar 1879: places where the voting copies split (repartieron 94/92, Batallón veinticinco 68/69 with a third reading 67 in b1228d, Pérez 90/40, each two against two; García 68/62 one against one since b1228d voted) - blocker: workable; a person's blind reading of those groups on the scan, or a sharper image than the 150 ppi scan from AHSEDENA
 - Unread runs uastrn (a surname), 12 77, anlolos (T3), 25 in batallones (T4) - blocker: workable; the language-model retry settles none; the two telegrams of 9 May 1879 (exp. 11850, in [mierteran1878](../mierteran1878/NOTES.md)) are in this key: they confirm 77 as g, so *de aquel* and 12 77 stay slips, and they have no 25
-- 27 Feb 1879, 1.40 p.m.: de aquel (the lone figure 7, not in the key, and 77 = g where a is wanted), pueden (the overwritten first group of p. 20: 38 without doubt only in b1228c, after a "#"-like mark, doubtful in the other voting copies) and presencia (90 in two voting copies, 70 in two) - blocker: workable; a higher-resolution image from AHSEDENA or a person at the scan
-- 16 Apr 1879: vestuario (84, j, in both blind copies of 28 Dec against 82 in the frozen copy: settled as a slip, or a misreading the two share) - blocker: workable; a person at the scan or a sharper image
+- 27 Feb 1879, 1.40 p.m.: de aquel (the lone figure 7, not in the key, and 77 = g where a is wanted), pueden (the overwritten first group of p. 20: 38 without doubt only in b1228c, after a "#"-like mark, doubtful in the other voting copies) and presencia (90 in two voting copies, 70 in two; b1228d doubtful between 90 and 70) - blocker: workable; a higher-resolution image from AHSEDENA or a person at the scan
+- 16 Apr 1879: vestuario (84, j, in the three blind copies of 28 Dec against 82 in the frozen copy: settled as a slip, or a misreading they share) - blocker: workable; a person at the scan or a sharper image
 - 16 Apr 1879: Arroyo - blocker: illegible; torn corner after 24 on p. 27, no other copy known; every copy marks the group lost
 
 ## Escalation
@@ -255,7 +257,7 @@ Checked on the scan by an AI agent in the review; no count above is changed by t
 - [x] known-keys: K0 from the pair; the June 1879 Mier y Terán table (exp. 9924) does not fit; the keys of canales1878, trevino1879, diezgutierrez1878b, ballesteros1908 compared in those folders: other rows (trevino1879 shares the order of the units)
 - [x] print: Narváez, "Algunos ejemplos de criptografía militar mexicana (1860-1879)", Historia Mexicana 65/2 (2015), reads telegrams of exp. 9288, 11632 and 9924, not these (catalogue vetting of 21 Dec 2026); historiamexicana.colmex.mx needs a browser (Cloudflare check, canales1878 NOTES); web search of 21 Dec 2026 found no edition of these telegrams
 - [x] key-rebuild: table of three alphabetical rows from K0; K2 adds 74, 45, 55, 36 (not covered by the held-out test)
-- [x] retry: every unread run and doubtful figure re-read on the scan and scored with one-digit variants (scripts/retry_lm.py); T2 19 = V.; 28 Dec 2026 a third blind copy of all four telegrams collated with the frozen copy and the copy of issue #4024, marcelolacanna's and twocool's compared (verification/blind_copy_2026-12-28/COLLATION.md): esto, Antonio, Agüero, capitán, siete, repartieron and Jacinto settled; pueden, Robleda and vestuario not settled; the same day a further blind copy (b1228c, verification/blind_copy3_2026-12-28/COLLATION3.md) voted: Jefatura settled and sure; presencia, Batallón veinticinco and Pérez split two against two (holes); vestuario and García settled at slips
+- [x] retry: every unread run and doubtful figure re-read on the scan and scored with one-digit variants (scripts/retry_lm.py); T2 19 = V.; 28 Dec 2026 a third blind copy of all four telegrams collated with the frozen copy and the copy of issue #4024, marcelolacanna's and twocool's compared (verification/blind_copy_2026-12-28/COLLATION.md): esto, Antonio, Agüero, capitán, siete, repartieron and Jacinto settled; pueden, Robleda and vestuario not settled; the same day a further blind copy (b1228c, verification/blind_copy3_2026-12-28/COLLATION3.md) voted: Jefatura settled and sure; presencia, Batallón veinticinco and Pérez split two against two (holes); vestuario and García settled at slips; then a fourth blind copy (b1228d, verification/blind_copy4_2026-12-28/COLLATION4.md) voted: none of the three two-against-two places broken; Robleda settled and sure; repartieron split two against two (a hole); García unsettled; 158 of 195 unchanged
 
 ## Credits
 
@@ -263,7 +265,7 @@ Daniel Bourdeau found and vetted the entry (catalogue 11486, hunt of 21 Dec 2026
 The key comes from the decipherment of the time on p. 32. Transcription, key recovery, test and readings: an AI agent
 working with Brice Dudout, 22 Dec 2026. Checks: marcelolacanna (issue #3198) and twocool (comment there), both made with the key in hand. `reading_review` is left to the reviewer.
 The escalation pass of 24 Dec 2026 (recount, table key K2, pencil strokes, siblings in exp. 9924, retry) was made by this project with an AI agent. Both independent transcribers (marcelolacanna, twocool) worked with AI models.
-The blind copies of 28 Dec 2026 (b1228, b1228c) and the collations were made by this project with AI agents.
+The blind copies of 28 Dec 2026 (b1228, b1228c, b1228d) and the collations were made by this project with AI agents.
 
 ## Maintainer decisions, 24 Dec 2026
 
@@ -385,4 +387,26 @@ person has checked it. `COLLATION3.md` lists every place whose class changed.
 - Settled, the word staying a hole: *vestuario* (T4; 84 in both copies of 28 Dec, a slip; `transcription_v2.txt`
   82>84), *pueden* (38 in b1228c only), *García* (68 in b1228c only).
 - Count: T1 27/34, T2 21/23, T3 87/111, T4 23/27; all 158 of 195 (81.0%), 37 holes. Over the 80% floor by two words.
+- Applied by an AI agent for this project under the maintainer's delegation of 20 Dec 2026.
+
+## A fourth blind copy, b1228d, and the recount (28 Dec 2026)
+
+A fourth AI agent with no repository access, no key, no sight of the key page and no sight of the other copies copied
+all four telegrams again on 28 Dec 2026 from 300 dpi renders: 19 doubtful figures; the last group of p. 27 line 17 (the
+group after 24 that every copy marks lost) unreadable under a worn patch. The copy is in
+`verification/blind_copy4_2026-12-28/` as written; `collate.py` reads it as `b1228d` and counts it as a voter, under the
+same rule (decisions of 28 Dec 2026). It has the frozen copy's figures at 1,090 of 1,118 places; no person has checked
+it. `COLLATION4.md` lists every place whose class changed.
+
+- The three two-against-two places of the last recount stay split: *presencia* (b1228d `90/70?`, doubtful),
+  *Batallón* before *veinticinco* (b1228d 67, g, a third reading) and *Pérez* (b1228d `40/90?`, doubtful): holes.
+- Becomes a hole: *repartieron* (T3; 94 frozen and issue #4024, 92 in b1228 and b1228d, b1228c 92 doubtful): two
+  voting copies against two.
+- Becomes sure: *Robleda* (T3; 98 in the frozen copy and b1228d against 38 in issue #4024, b1228 and b1228c doubtful).
+- Settled, the word as before: *Independencia*'s n (T2; 91, a hole for the stray 67), *guarnecen*'s c (73) and
+  *ciertos*' s (42), sure either way; *subtenientes*' t (58) and *Gutiérrez*' 68 (a slip), holes. *siete* stays sure
+  (66 in issue #4024, b1228c and Farrow's reading against 60 in the frozen copy and b1228d). *García* is no longer
+  settled (68 in b1228c, 62 in b1228d): a hole, as before.
+- `transcription_v2.txt` unchanged (every settled group already has its figure there).
+- Count: T1 27/34, T2 21/23, T3 87/111, T4 23/27; all 158 of 195 (81.0%), 37 holes, as before.
 - Applied by an AI agent for this project under the maintainer's delegation of 20 Dec 2026.

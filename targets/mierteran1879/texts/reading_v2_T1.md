@@ -3,7 +3,8 @@
 Conventions (24 Dec 2026): normalised Spanish, accents modern. ⟨x⟩ = written in clear on the form (not counted).
 Every other word is written in cipher and counted. [?x] = probable word (a slip, an extra or missing letter, or a
 doubtful figure): a hole. [...] = unread: a hole. Key: `key_K2.tsv`; decryption: `decryption_v2_T1.txt`;
-transcription: `transcription_v2.txt`. 34 cipher words, 7 holes, 27 sure (28 Dec 2026, after a further blind copy,
+transcription: `transcription_v2.txt`. 34 cipher words, 7 holes, 27 sure (28 Dec 2026, unchanged when a fourth blind
+copy, b1228d, voted, `verification/blind_copy4_2026-12-28/COLLATION4.md`; after a further blind copy,
 b1228c, voted: *presencia* became a hole, `verification/blind_copy3_2026-12-28/COLLATION3.md`; 6 holes, 28 sure in the
 recount after the claims review: marcelolacanna's and twocool's copies, made with the key, are compared but do not vote; 5 holes, 29 sure in the
 first collation of the same day in `verification/blind_copy_2026-12-28/COLLATION.md`; 7 holes, 27 sure before it).
@@ -33,7 +34,8 @@ capital ⟨con licencia⟩; comandante ⟨no puede⟩ disponer de fondos ⟨sin�
   two copies against 47 in the frozen one, and 77 is g where a is wanted: both words stay holes.
 - presencia: its first group is 90 (p) in the copy of issue #4024 and the blind copy of 28 Dec 2026, 70 (h) in the
   frozen copy and in the further blind copy b1228c, all without doubt: two voting copies against two, not settled, a
-  hole (28 Dec 2026; sure before). marcelolacanna's and twocool's copies have 90 and do not vote.
+  hole (28 Dec 2026; sure before). marcelolacanna's and twocool's copies have 90 and do not vote. The fourth blind copy
+  b1228d writes `90/70?`, a doubt between the two: still two against two, a hole.
 - pueden (b1228c): 38 without doubt after a "#"-like mark, the other voting copies doubtful: settled as 38 (l), *lueden*;
-  a hole, as before.
+  a hole, as before (b1228d has the same mark and 38 with a doubt).
 - Félix: 11 = x (K1), also the cell the table built from the period pair alone gives (row s-z, units 1).

@@ -1,5 +1,9 @@
 # Collation of a further blind copy (b1228c, 28 Dec 2026) with the other copies (mierteran1879)
 
+A fourth blind copy (b1228d, 28 Dec 2026) votes since `../blind_copy4_2026-12-28/COLLATION4.md`, which supersedes the
+list of places below (the count stays 158 of 195: *repartieron* a hole, *Robleda* sure). The appendix here is
+`collate.py --without-b1228d`.
+
 ## The copy
 
 Made on 28 Dec 2026 by an AI agent with no access to this repository, no key, no sight of the key page (PDF p. 31-32)

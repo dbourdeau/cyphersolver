@@ -2,7 +2,8 @@
 
 A further blind copy (b1228c, 28 Dec 2026) votes since `../blind_copy3_2026-12-28/COLLATION3.md`, which supersedes the count
 below (158 of 195). The appendix here is the recount before it; `collate.py --without-b1228c` reproduces it, except the
-v2 column at T3 group 551 and T4 group 29, changed after COLLATION3.md.
+v2 column at T3 group 551 and T4 group 29, changed after COLLATION3.md. A fourth blind copy (b1228d) votes since
+`../blind_copy4_2026-12-28/COLLATION4.md` (still 158 of 195); the recount here is `collate.py --without-b1228c --without-b1228d`.
 
 ## The blind copy
 
