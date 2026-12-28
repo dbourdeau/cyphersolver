@@ -1766,7 +1766,7 @@ PAGES = [
          rights='British Library, via DECODE'),
     dict(slug='mantua1685', footer_date='December 2026', label='Mantua and Guastalla, about 1685', year='about 1685', y=1685, place='probably &rarr; Guastalla', st='partial', stt='key recovered from the ciphertext alone',
          title='A letter on Mantua and Guastalla, about 1685',
-         blurb='Two pages in numbers, unsigned and undated: a frightened Duke fortifies a place for the French, quarrels with Venice and Saxony over a singer, and has inherited a million. Letters and syllables recovered from the numbers alone, six words from letters of 1683 with the same table; 294 of 320 words. Contributed by Lance Skarada.',
+         blurb='Two pages in numbers, unsigned and undated: a frightened Duke fortifies Guastalla for the French, quarrels with Venice and Saxony over a singer, and has inherited a million. Letters and syllables recovered from the numbers alone, ten words from other letters with the same table; 303 of 319 words. Contributed by Lance Skarada, with a second copy by Brice Dudout.',
          quote='&ldquo;a causa di una cantatrice&rdquo;',
          rights='Text only: the scans (Fundaci&oacute;n Hospital de Benasque, via DARA, CC BY-NC-SA 4.0) are linked, not reproduced; transcription, key, reading and first translation by Lance Skarada with Antigravity/Gemini (issue #2953, CC BY 4.0)'),
     dict(slug='marinus1641', label='Marinus to Oxenstierna 1637&ndash;44', year='20 April 1637, 3/13 June 1641 and 6 May 1644', footer_date='December 2026', y=1641.45, place='Zurich &rarr; Axel Oxenstierna', st='partial', stt='key from the ciphertext &middot; partial',
