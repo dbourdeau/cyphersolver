@@ -1,0 +1,191 @@
+{
+ "schema_version": 1,
+ "target": "escobedo1880palacios",
+ "title": "Letters in the \"Cifra Palacios\" to General Mariano Escobedo in New York, July to August 1880 (catalogue 13040)",
+ "documents": [
+  {
+   "id": "13040",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/14609, vol. 20, PDF pp. 189-192 (ff. 03913-03914); vol. 21, PDF pp. 49-50 (f. 04027)",
+   "year": 1880,
+   "date": "1880-07-27/1880-08-14",
+   "country": "Mexico",
+   "route": "Juan Sustaita; Y. J. Monroy (Mexico City) -> Gen. Mariano Escobedo (New York)",
+   "places": {
+    "from": "Mexico City",
+    "to": "New York"
+   },
+   "language": "Spanish",
+   "pages": 6,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Partial contemporary pencil glosses by Gen. Mariano Escobedo under cipher words on vol. 20 p. 189 and vol. 21 pp. 49-50."
+   },
+   "length": {
+    "tokens": 108,
+    "distinct": 30,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Directly transcribed from 220 DPI renders and zoomed crops of AHSEDENA XI/481.4/14609 vol. 20 pp. 189-192 and vol. 21 pp. 49-50.",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Mixed-symbol homophonic substitution ('Cifra Palacios') using Arabic numerals (1..42), lowercase letters, Roman numerals (VI, VII), and '!' for single letters in proper names and phrases.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 30,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "before attempt",
+   "used": true,
+   "where": "Gen. Mariano Escobedo penciled partial letters under several cipher groups on vol. 20 p. 189 and vol. 21 pp. 49-50; catalogue #13040 is open."
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival transcription and verification; AI collaborator (Gemini) downloaded AHSEDENA XI/481.4/14609 vols. 20-21, transcribed all 108 cipher tokens across 9 passages, extracted the 26-symbol Cifra Palacios key from Escobedo's pencil glosses and context, and ran replay and 5,000-trial permutation controls.",
+  "models": [
+   "Gemini"
+  ],
+  "tools": [
+   "targets/escobedo1880palacios/replay.py",
+   "targets/escobedo1880palacios/control.py"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "access",
+   "what": "Downloaded AHSEDENA XI/481.4/14609 vol. 20 (pp. 189-192) and vol. 21 (pp. 49-50) from Memórica México and recorded URLs and SHA-256 hashes in sources.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "plaintext matching",
+    "repeat/pattern analysis"
+   ],
+   "what": "Transcribed 108 cipher tokens across 9 passages and reconstructed 26 mapped symbols of Cifra Palacios from Escobedo's pencil glosses and 1880 historical context (all of Letter 2 read; 4 rare symbols in Letter 1 proper names left open).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Verified mechanical replay (0.0% unmarked diff) and 5,000-trial Spanish trigram permutation control (Z = +7.29, 0/5000).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "first_break": false,
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "26 symbols of Cifra Palacios recovered from Escobedo's contemporary pencil glosses and applied across both letters (103/108 tokens mapped, 10/16 words read, 100% of Letter 2 read); 5,000-trial permutation control yields Z = +7.29 (0/5000).",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-23",
+    "note": "Catalogue entry 13040 and initial hunt screening (23/mexico2)"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "date": "2026-12-28",
+    "note": "Full transcription of the 6 catalogue pages, Cifra Palacios key table, Spanish reading, English translation, replay, and 5,000-trial control, with Gemini"
+   }
+  ],
+  "fraction_read": 0.625,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "10 of 16 cipher words read (Juan Bustamante, Garcia Cadena, Palacios los, arreglado con Raigosa, Palacios, Trevino, Cepeda); 4 proper names in L1 and L3 remain open due to 4 unattested symbols (C, h, ñ, 10).",
+  "verification": [
+   "key confirms",
+   "statistical test",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "model": "5,000-trial Spanish character-trigram permutation control (control.py)",
+   "file": "decryption.txt",
+   "tokens": 103,
+   "types": 26,
+   "tokens_per_type": 3.96,
+   "score": -9.2933,
+   "nulls": {
+    "permutation": {
+     "n": 5000,
+     "mean": -9.7351,
+     "sd": 0.0606,
+     "max": -9.4657,
+     "z": 7.29,
+     "p": 0.0
+    }
+   },
+   "verdict": "pass",
+   "notes": "5,000 random permutations of the 26 mapped values in key.tsv on #13040 (embedded_es_corpus): Z = +7.29, 0/5000."
+  },
+  "key_evidence": "Escobedo's pencil glosses and historical 1880 political context confirm Juan Bustamante, García Cadena, Palacios, Raigosa, Treviño, and Cepeda.",
+  "provenance": "contributed",
+  "texts": [
+   {
+    "doc": "13040",
+    "label": "Catalogue 13040 · 1880-07-27 & 1880-08-14 · Sustaita & Monroy (Mexico City) -> Gen. M. Escobedo (New York)",
+    "state": "read in part",
+    "language": "es",
+    "transcription": [
+     "transcription.txt"
+    ],
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "Letters in 'Cifra Palacios' to exiled Gen. Mariano Escobedo in New York reporting Don Juan Bustamante's letters and plotting by García de la Cadena, Palacios, Raigosa, Treviño, and Cepeda after the 1880 election.",
+    "cipher_words": 16,
+    "holes": 6,
+    "read_share": 0.625,
+    "floor_used": false
+   }
+  ]
+ }
+}
