@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "target": "gerbier1653",
+  "title": "George Gerbier (London) to Sir Balthazar Gerbier, 15/25 July 1653: 44 homophonic number-cipher passages in an intercepted letter (Birch, Thurloe State Papers I, pp. 352-354, cat. 13086)",
+  "documents": [
+    {
+      "id": "thurloe-1742-v1-p352-354-cat13086",
+      "read": "read",
+      "shelfmark": "Thomas Birch (ed.), A Collection of the State Papers of John Thurloe, Esq., Vol. I (London, 1742), pp. 352-354 (Thurloe vol. iv, p. 212)",
+      "date": "15/25 Jul 1653",
+      "year": 1653,
+      "country": "England",
+      "route": "London -> Middelburg",
+      "places": {
+        "from": "London",
+        "to": "Middelburg"
+      },
+      "language": "English",
+      "pages": 3,
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "Printed bare in Birch (1742), Thurloe State Papers Vol. I, pp. 352-354."
+      },
+      "length": {
+        "tokens": 344,
+        "distinct": 52,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://archive.org/details/collectionofstat01thur/page/352/mode/1up",
+        "image_quality": "good",
+        "notes": "Transcribed and verified visually against high-resolution scans of leaves 384-386 (pp. 352-354) of Birch (1742) Vol. I."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "Alphabetical homophonic number substitution (1-8 for g,h,i; 10-56 monotonically for a-f and k-y, 4 homophones per vowel and 2 per consonant) plus 4 open three-digit person codes (109, 115, 124, 229) and two personal symbols.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "1-2",
+      "separation": "dots"
+    },
+    "distinct_symbols": 49,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true,
+      "max_per_vowel": 4,
+      "max_per_consonant": 2
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": 4,
+      "kinds": [
+        "names"
+      ],
+      "unread_groups": 4
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 28 Dec 2026"
+    ],
+    "first_date": "2026-12-28",
+    "last_date": "2026-12-28"
+  },
+  "solution": [
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "Located the letter on pp. 352-354 of Birch (1742) Vol. I (correcting the catalogue citation pp. 367-369), identified the writer as George Gerbier writing to his father Sir Balthazar Gerbier, and visually transcribed all 44 alphabetic cipher runs (345 numbers).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "hypothesis",
+      "technique": [
+        "crib testing",
+        "key-structure hypothesis"
+      ],
+      "what": "Recovered the complete alphabetical homophonic key (1-8=g,h,i; 10-56=a-f,k-y) from contextual cribs (notes, order, treaty, credit, parliament, nature, safeconducte), decoding all 44 runs.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "10,000-trial random value-permutation control over all 345 alphabetic cipher numbers (matched homophone multiplicity) scored by English bigram log-likelihood (0/10,000 exceedances).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Recovered the complete 1-56 alphabetical homophonic key directly from the 44 printed cipher runs in Birch (1742) I pp. 352-354; all 345 alphabetic tokens decoded (0.0% unmarked differences), with 4 three-digit person codes (109, 115, 124, 229) open.",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "sender or date identified",
+      "catalogue correction"
+    ],
+    "provenance": "contributed",
+    "first_break": true,
+    "verification": [
+      "matched control",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-28",
+      "verdict": "pass",
+      "notes": "10,000-trial permutation control in control.py passes with 0/10,000 exceedances (p < 0.0001); docs/_replay.py --check passes with 0.0% unmarked differences."
+    },
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #13086"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-28",
+        "note": "Visual transcription of Birch (1742) I pp. 352-354, sender identification (George Gerbier to Sir Balthazar Gerbier), ciphertext-only recovery of 1-56 homophonic key, replay, and 10,000-trial control (with AI assistance (Gemini))"
+      }
+    ],
+    "codes_open": {
+      "open": 4,
+      "total": 4,
+      "tokens_open": 9
+    },
+    "fraction_read": 1.0,
+    "fraction_read_unit": "tokens",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md: 344/345 alphabetic cipher numbers mapped by key.tsv (1 print slip 77->27), 53/53 cipher words read, 0.0% unmarked; 4 three-digit person codes counted in codes_open.",
+    "key_file": [
+      "key.tsv"
+    ],
+    "texts": [
+      {
+        "doc": "thurloe-1742-v1-p352-354-cat13086",
+        "label": "George Gerbier to Sir Balthazar Gerbier, London, 15/25 July 1653 (Birch I, pp. 352-354)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "English",
+        "state": "read",
+        "read_share": 1.0,
+        "cipher_words": 53,
+        "holes": 0,
+        "summary": "George Gerbier reports to his father Sir Balthazar Gerbier on failed approaches to London contacts wary of Parliament's order and the Anglo-Dutch treaty, lodging options at Bromley for his mother and sisters, warnings that Sir Balthazar's books make returning to England dangerous, and an urgent request for an allowance and notarized original copies of bonds to obtain a safe-conduct."
+      }
+    ]
+  }
+}
