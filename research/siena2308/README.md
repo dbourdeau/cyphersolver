@@ -32,7 +32,7 @@ Piece numbers are the pencil numbers on the sheets (Meister's numbering). "Lasry
 | **H. Pieces with an interlinear or separate plaintext** | 9 | R4798 | [`targets/siena9/`](../../targets/siena9/NOTES.md) | key from the decipherment below the lines (Lasry) |
 | | 13, 16 | R4801, R4804 | [`targets/siena13/`](../../targets/siena13/NOTES.md) | key from the clear copy no. 16 (Lasry with CTTS and Claude Fable 5.1) |
 | | 10 | R4799 | [`targets/siena10/`](../../targets/siena10/NOTES.md) | deciphered at the time, interlinear |
-| | 7 | R4796 | [`targets/siena7/`](../../targets/siena7/NOTES.md) | not solved; nine values from the gloss |
+| | 7 | R4796 | [`targets/siena7/`](../../targets/siena7/NOTES.md) | key recovered ciphertext-only, 28 Dec 2026 (this project); read in part |
 | | 8 | R4797 | [`targets/siena8/`](../../targets/siena8/NOTES.md) | deciphered at the time: the memorandum on the sheet is the decipherment (aligned here 18 Oct 2026; Lasry had it unsolved) |
 | **I. Cleartext pieces and pieces not photographed** | 5, 3, 22-23 | R4791, R4792, R4810 | (none) | clear letters; R4810 = no. 22, drafts with numbers as code words, its clear drafts are the key |
 | | 29 | R4814 | (none) | fragment of a key / word list ("Ungaria", "Giovan[ni]", "Lodyo") |
@@ -42,7 +42,7 @@ Headings D, G and H are not keys: under them each piece has its own key (D says 
 values contradict each other). The report's general line "Pieces under one heading share a cipher key" holds for A, B, C,
 E and F.
 
-Open in the fascicle: nos. 7, 19, 21 (no key, too short), the unread parts of nos. 14, 15, 17 (see their entries), and
+Open in the fascicle: nos. 19, 21 (no key, too short), the unread parts of nos. 7, 14, 15, 17 (see their entries), and
 no. 1 of 1421 with nos. 2 and 26-28 (not photographed). Catalogue item 336 now covers only these unsolved pieces.
 
 ## 20 Oct 2026: George Lasry's keys checked on this project's transcriptions
@@ -68,7 +68,7 @@ ours), no. 9 (46 tokens), no. 15 (his partial reading), no. 23 (same key as no. 
 independent alignment with the memorandum agrees with `targets/siena8/decode.py` (`targets/siena8/NOTES.md`).
 
 His recoveries of pieces of 160-393 signs show that the 24 Sept survey's "too short" was too pessimistic for this
-fascicle; it now stands only for nos. 7, 19 and 21, where he failed too.
+fascicle; it now stands only for nos. 19 and 21, where he failed too (no. 7 gave way on 28 Dec 2026).
 
 ## Disagreements between the report and this repository
 
@@ -127,7 +127,7 @@ these anchors hold, so the pencil numbers are his numbering. The fascicle cover 
 | R4755 | "Cifra cum Christofano ..." (Papa, Fiorentini, Veneziani, Duca di Milano, Niccolò Piccinino, Conte Francesco, Lucca, Pisa, Pistoia, Siena ...): the key of nos. 6 and 24 (`targets/siena1431/`) | c. 1431-40 |
 | R4756 | "Lucensibus": Papa, Cardinales, Rex Aragonum, Dux Calabrie, Dux Mediolani, Florentini, Marchio Ferrarie, Senenses, Lucenses, Comes Jacobus Piccininus, Dominus Sigismundus | 1450s |
 | R4757 | "Data domino ... Venetiis" | 15th c. |
-| R4758 | "Cu d(omi)no Antonio de Petrucciis" (Senesi = papa, Fiorentini = dux, S. di Piombino = Rex, Balduccio = mons) | 15th c. |
+| R4758 | "Cu d(omi)no Antonio de Petrucciis" (Senesi = papa, Fiorentini = dux, S. di Piombino = Rex, Balduccio = mons); a second slip (pencil 16), "Cifra con li signori di Siena di messer Antonio", docketed "Cu(m) Leonardo", has its own alphabet (seen 28 Dec 2026) | 15th c. |
 | R4759 | "cu ipso magistro ..." Papa, Duca Valentino, Re de' Romani, Re di Francia, Pandolfo | c. 1500-03 |
 | R4760 | "Cifra con m. ..." 1536 | 1536 |
 | R4762 | "Data a Luca di Niccolò mandato a Napoli ambasciadore" (Conte Everso, Conte Jacomo, Pitigliano, Patriarcha, Orsino ...) | c. 1455-58 |

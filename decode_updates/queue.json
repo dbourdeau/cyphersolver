@@ -14791,22 +14791,27 @@
   "siena7": {
    "writeup": "https://cyphersolver.com/siena7.html",
    "key": {
-    "none": "no key known: the Milan embassy key of 1454 (R4750) and R4753, R4754, R4756, R4757, R4762 contradict the letter's own interlinear gloss, which gives nine values"
+    "file": "targets/siena7/key.tsv",
+    "lang": "IT",
+    "how": "recovered ciphertext-only (likelihood annealing), completed from context; the interlinear gloss agrees in 8 of 12 letters"
    },
-   "cite": "George Lasry, 'The cipher documents of Concistoro 2308, fasc. 2' (report to Daniel Bourdeau, 17 Oct 2026), contents p. 3: unsolved",
+   "cite": "George Lasry, 'The cipher documents of Concistoro 2308, fasc. 2' (report to Daniel Bourdeau, 17 Oct 2026), contents p. 3, listed the piece as unsolved",
    "fields": {
     "cleartext_lang": "Italian"
    },
    "records": {
     "R4796": {
      "decode_status": "N/A",
-     "proposed": "Non-decrypted",
-     "note": "Concistoro 2308 fasc. 2 no. 7: despatch of a Sienese orator at Milan (names Lionardo Benvoglienti and the Duke of Milan) to the Officiales Balie, 1450s, not 1500-1599; an 11-line cipher block (363 signs as transcribed here) with faint interlinear letter glosses over two lines (7=l, q=a, 6=n, +=o, 2=e, x=r ...). Attempted, not deciphered: filed keys R4750, R4753, R4754, R4756, R4757, R4762 fail the gloss; annealing with the gloss values fixed does not converge. Transcription attached.",
-     "reading": null,
+     "proposed": "Partially decrypted",
+     "note": "Concistoro 2308 fasc. 2 no. 7: despatch of the Sienese orator at Naples (signature perhaps Lucas Nicol[..]; cf. the docket of R4762), to the Officiales Balie, probably 1456 from the content, not 1500-1599; an 11-line block of homophonic cipher (320 signs, 47 types, nulls), key recovered from the ciphertext, completed from the clear words around it, 28 Dec 2026; 53 of 68 cipher words come out of the key with nothing supplied. From Naples: the king's fleet, meant for Genoa, will not be ready before mid-July; the Doge may, before he leaves, give the Castelletto and other fortresses to the King of France; if the exiles came in, the fleet might turn towards others.",
+     "reading": [
+      {
+       "file": "targets/siena7/text_it.txt"
+      }
+     ],
      "sent": false,
-     "reading_not_needed": true,
      "transcription": [
-      "targets/siena7/transcripts/no07.txt"
+      "targets/siena7/transcripts/no07_v4.txt"
      ]
     }
    }
