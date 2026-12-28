@@ -5950,6 +5950,11 @@ PAGES = [
          blurb="A Soviet radio dispatch of 7 December 1919 from Georgy Chicherin to Maxim Litvinov in Copenhagen, copied by a Polish field station and filed unread: a single columnar transposition of Russian in Latin letters, width 22, with the column order recovered from the ciphertext alone. The date of a decree on the export of art and antiquities, General Glazenap at Narva, a proposal to move the talks, the British consul at Reval forwarding radio messages. 51 of 90 cipher words stand as received, 28 are corrected and 11 are doubtful or unread. The same order gives 74 of 96 words of the opening of dispatch 1577.",
          quote='&ldquo;General Glazenap in Narva is putting the army in order.&rdquo;',
          rights='Central Military Archive of the Military Historical Bureau, Warsaw (CAW-WBH), I.301.8.653/2, public PDF, linked in Sources (no scan shown); transcription, column order and reading by Craig Vander Galien with AI tools (PR #2006)'),
+    dict(slug='chicherin1919no43', footer_date='December 2026', label='Petrograd to Litvinov, series 43', year='9 December 1919', y=1919.937, place='Petrograd &rarr; Copenhagen', st='partial', stt='key recovered from the ciphertext alone, partial',
+         title='Petrograd to Litvinov, series 43, 9 December 1919',
+         blurb='A Soviet radio telegram to Maxim Litvinov in Copenhagen: the Poles asked that something not be sent by radio, and Litvinov must say what he means by an exchange. A transposition of 23 columns, recovered from the ciphertext alone. The station broke off, so 33 of 368 letters were never received; 28 of 65 words as received, and most names in the opening are guesses. Contributed by Craig Vander Galien.',
+         quote='Поляки просили',
+         rights='Central Military Archive, Military Historical Bureau, Warsaw (CAW-WBH), I.301.8.653/2 (scans linked, not reproduced); transcription, key and reading by Craig Vander Galien with AI tools (PR #4613)'),
     dict(slug='mir1919no159', footer_date='December 2026', label='MIR 95420, radio 159 for Krasin', year='10 December 1919', y=1919.94, place='Reval &rarr; Jurieff', st='stuck', stt='key recovered, not read', title='MIR 95420: radio 159 for Krasin via Reval, 10 December 1919', blurb='A Soviet radio telegram for Leonid Krasin and the Russian delegation at Jurieff, sent via Reval on 10 December [1919] and copied by Polish radio intelligence until interference cut it off. A 21-column transposition order recovered from the cipher letters alone shows an extract from an order of the Northwestern Army, printed in its bulletin of 3 December, assigning a rear area from the Narova through Narva to Lake Peipus. Only 10 of an estimated 61 words come out exact, so the text is decoded, not read.', quote='&ldquo;[from] the order of [the Northwestern] [Army], [published] in the Bulletin&rdquo;', rights='Central Military Archive (CAW-WBH), Warsaw, I.301.8.665/1, public PDF (no image shown); transcription, column order and comparison with print by Craig Vander Galien with AI tools (PR #2275)'),
     dict(slug='chicherin1919no1586', footer_date='December 2026', label='Chicherin to Litvinov no. 1586', year='16 December 1919', y=1919.96, place='Moscow &rarr; Copenhagen', st='partial', stt='key from the ciphertext',
          title='Chicherin to Litvinov: dispatch no. 1586, 16 December 1919',
@@ -8894,6 +8899,7 @@ IMAGES['nieuws1896'] = None
 IMAGES['nieuws1880'] = None
 IMAGES['aftonbladet1873'] = None
 IMAGES['kopp1920no717'] = None
+IMAGES['chicherin1919no43'] = None
 IMAGES['kopp1920no694'] = None
 IMAGES['nawab10796'] = None
 IMAGES['psrfinland1907'] = None

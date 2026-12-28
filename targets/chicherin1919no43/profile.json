@@ -10,7 +10,7 @@
       "year": 1919,
       "shelfmark": "CAW-WBH I.301.8.653/2, PDF pp. 65–66 (Station 1, L. 896, Cpl. K. Wilner, 9 December 1919 06:45).",
       "country": "Soviet Russia",
-      "route": "Petrograd (NKID) → Maxim Litvinov (Copenhagen)",
+      "route": "Petrograd → Maxim Litvinov (Copenhagen)",
       "language": "Russian in Latin transliteration (w for Cyrillic v)",
       "pages": 2,
       "cleartext_in_document": "separate passages",
@@ -149,7 +149,7 @@
     "fraction_read": 0.430769,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "28 of 65 cipher words exact as received (measured in alignment.tsv and replay.py; 28 of 32 = 87.5% among words untouched by the 33-cell break-off); 37 holes (33 words hit by the unreceived tail and 4 single-copy slips). Name/word delimiters ('x') and clear routing text are excluded.",
+    "fraction_read_source": "28 of 65 cipher words exact as received (measured in alignment.tsv and replay.py; 28 of 33 = 84.8% among words untouched by the 33-cell break-off); 37 holes (32 words hit by the unreceived tail, 4 single-copy slips and the unread single letter d). Name/word delimiters ('x') and clear routing text are excluded.",
     "verification": [
       "key confirms",
       "statistical test",
@@ -163,7 +163,7 @@
     "provenance": "contributed",
     "gaps": [
       {
-        "item": "33 unreceived trailing cells hitting 33 words across plaintext columns 14 and 22 plus row 15 column 3",
+        "item": "33 unreceived trailing cells hitting 32 words across plaintext columns 14 and 22 plus row 15 column 3",
         "blocker": "illegible",
         "detail": "Petrograd broke off transmission after group 67 ('st. ptg nagle przerwala nadawanie'); no second reception or retransmission was found in CAW I.301.8.653 or 665/1."
       },
@@ -194,7 +194,7 @@
     "texts": [
       {
         "doc": "12151",
-        "label": "Catalogue 12151 · 1919-12-09 · Petrograd (NKID) → Maxim Litvinov (Copenhagen)",
+        "label": "Catalogue 12151 · 1919-12-09 · Petrograd → Maxim Litvinov (Copenhagen)",
         "state": "read in part",
         "language": "ru",
         "clear_markup": ">",
@@ -206,11 +206,12 @@
         "decryption": "decryption.txt",
         "reading": "reading_ru.md",
         "translation": "translation_en.md",
-        "summary": "Secret wire on Polish-Soviet Red Cross and exchange contacts: a heavily restored opening states the possible name [?Marchlewski] [?agreed] with the possible name [?Zuckermann] (marked guess), who [is going] to [?Berlin] and there [?tells] Weinberg (name received in full, person not identified) [?that] [?Poland] lets [...] through to [us]; the Poles asked Moscow not to [?send] radio [about] this lest the Entente [?find out]; asks Litvinov to [inform] specifically on [an exchange] [of Frenchmen], [?Dutchmen], etc., and promises word on what [?England] [?demands] for a transit pass [of medical supplies].",
+        "summary": "Telegram on a Polish request and an exchange: a heavily restored opening states the possible name [?Marchlewski] [?agreed] with the possible name [?Zuckermann] (marked guess), who [is going] to [?Berlin] and there [?tells] Weinberg (name received in full, person not identified) [?that] [?Poland] lets [...] through to [us]; the Poles asked that 'we' not [?send] radio [about] this, or [else] the Entente [?would find out]; asks Litvinov to [inform] specifically on [an exchange] [of Frenchmen], [?Dutchmen], etc., and promises word on what [?England] [?demands] for a transit pass [of medical supplies].",
         "cipher_words": 65,
         "holes": 37,
+        "reading_review": {"grade": "B", "by": "PR review of #4613 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "28 of 65 cipher words stand exactly, 28 of the 33 that the break-off did not touch. Both pages were compared with the scan in the review; the author then corrected six letters. The middle is connected Russian. The opening is mostly restored, its names are guesses, and [?что] rests on one letter seen again only by the author."},
         "read_share": 0.430769,
-        "note": "23-column order (21 columns fixed by evidence; 2 unreceived '?' columns exchangeable without loss); 28 of 65 cipher words exact overall, 28 of 32 exact among intact words."
+        "note": "23-column order (21 columns fixed by evidence; 2 unreceived '?' columns exchangeable without loss); 28 of 65 cipher words exact overall, 28 of 33 exact among the words that lost no letter."
       }
     ]
   }
