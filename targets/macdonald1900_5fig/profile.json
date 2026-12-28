@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "target": "macdonald1900_5fig",
+  "title": "Three five-figure China-code telegrams of Sir Claude MacDonald, Peking, 31 May - 2 June 1900 (PAAA RZ 201/18497)",
+  "documents": [
+    {
+      "id": "img049",
+      "read": "read in part",
+      "shelfmark": "PAAA, RZ 201/18497, image 49",
+      "date": "31 May 1900",
+      "year": 1900,
+      "country": "United Kingdom",
+      "route": "Sir Claude MacDonald (Peking) to Vice-Admiral Sir Edward Seymour (Taku)",
+      "places": {
+        "from": "Peking",
+        "to": "Taku"
+      },
+      "language": "English",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Blue Book China No. 3 (1900), No. 56 (Peking, 31 May 1900)"
+      },
+      "length": {
+        "tokens": 43,
+        "distinct": 38,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_img049.txt"
+      },
+      "transcription": {
+        "by": "published",
+        "source": "https://www.ww1ciphers.com/message/paaa-rz201-18497-img049",
+        "image_quality": "no images",
+        "notes": "George Lasry, The WWI Cipher Repository. Original PAAA scans not re-imaged locally."
+      }
+    },
+    {
+      "id": "img069",
+      "read": "read in part",
+      "shelfmark": "PAAA, RZ 201/18497, images 69-71",
+      "date": "2 June 1900",
+      "year": 1900,
+      "country": "United Kingdom",
+      "route": "Sir Claude MacDonald (Peking) to Vice-Admiral Sir Edward Seymour (Taku)",
+      "places": {
+        "from": "Peking",
+        "to": "Taku"
+      },
+      "language": "English",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Blue Book China No. 3 (1900), No. 61 (Peking, 2 June 1900, paragraphs reversed; closing 20 groups omitted in Blue Book)"
+      },
+      "length": {
+        "tokens": 77,
+        "distinct": 73,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_img069.txt"
+      },
+      "transcription": {
+        "by": "published",
+        "source": "https://www.ww1ciphers.com/message/paaa-rz201-18497-img069",
+        "image_quality": "no images",
+        "notes": "George Lasry, The WWI Cipher Repository. Original PAAA scans not re-imaged locally."
+      }
+    },
+    {
+      "id": "img073",
+      "read": "read in part",
+      "shelfmark": "PAAA, RZ 201/18497, images 73-75",
+      "date": "2 June 1900",
+      "year": 1900,
+      "country": "United Kingdom",
+      "route": "Sir Claude MacDonald (Peking) to Marquess of Salisbury (Foreign Office, London), Telegram No. 91",
+      "places": {
+        "from": "Peking",
+        "to": "London"
+      },
+      "language": "English",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Blue Book China No. 3 (1900), No. 61 (Peking, 2 June 1900, paragraphs reversed; closing 20 groups omitted in Blue Book)"
+      },
+      "length": {
+        "tokens": 80,
+        "distinct": 73,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_img073.txt"
+      },
+      "transcription": {
+        "by": "published",
+        "source": "https://www.ww1ciphers.com/message/paaa-rz201-18497-img073",
+        "image_quality": "no images",
+        "notes": "George Lasry, The WWI Cipher Repository. Original PAAA scans not re-imaged locally."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "code"
+    ],
+    "summary": "British Legation Peking five-figure two-part diplomatic codebook (10001-22870), unsuperenciphered, with occasional homophones and multi-group phrases.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 122,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "where": "George Lasry published the 122-entry partial codebook and interlinear partial readings on The WWI Cipher Repository (ww1ciphers.com/code/british-china-1900).",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "transcription",
+      "known plaintext",
+      "published reading"
+    ],
+    "attack": "known plaintext",
+    "human_role": "Automated Task E pipeline verified transcriptions against Blue Book China No. 3 (1900), packaged deterministic decoder, replay, and permutation control.",
+    "tools": [
+      "Python scripts"
+    ],
+    "models": [
+      "Gemini"
+    ],
+    "first_date": "2026-12-28",
+    "last_date": "2026-12-28"
+  },
+  "solution": [
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "Imported George Lasry's published five-figure transcriptions for PAAA RZ 201/18497 images 49, 69, and 73.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "verification",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Cross-checked all 122 codebook entries and the three telegrams against verbatim OCR of Blue Book China No. 3 (1900) Nos. 56 and 61; kept all unattested groups as bracketed gaps.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran 5,000 random permutations of active code-to-plaintext assignments (fitted-table control, not blind) scoring ordered LCS alignment against Blue Book Nos. 56 and 61.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-28",
+      "verdict": "pass",
+      "file": "control.txt",
+      "notes": "Fitted-table 5,000-permutation control (not a blind or held-out test); confirms exact mechanical replay (unmarked 0) and strong sequential alignment against Blue Book Nos. 56 and 61."
+    },
+    "class": "read in part",
+    "key": "partial",
+    "first_break": false,
+    "method": "key recovered based on plaintext from external sources",
+    "method_basis": "122-entry partial codebook published on ww1ciphers.com and verified against Blue Book China No. 3 (1900) Nos. 56 and 61.",
+    "key_evidence": "Blue Book China No. 3 (1900) Nos. 56 and 61 parallel plaintexts; shared vocabulary across sister telegrams img069 and img073.",
+    "contribution": [
+      "none"
+    ],
+    "fraction_read": 0.665,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "tokens",
+    "fraction_read_source": "reading_*.md: 133 of 200 five-figure cipher groups decoded directly by key.tsv; every unattested group marked [...].",
+    "verification": [
+      "matched control",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "lasry",
+        "role": "new cipher",
+        "date": "2026-12-24",
+        "note": "Published the PAAA RZ 201/18497 British 5-figure China code series on The WWI Cipher Repository."
+      },
+      {
+        "who": "lasry",
+        "role": "transcription",
+        "date": "2026-12-24",
+        "note": "Transcribed images 49, 69, and 73 from PAAA RZ 201/18497."
+      },
+      {
+        "who": "lasry",
+        "role": "prior solution",
+        "date": "2026-12-24",
+        "note": "Established the 122-entry partial five-figure codebook and interlinear partial readings on ww1ciphers.com."
+      },
+      {
+        "who": "agp1p7",
+        "role": "verification",
+        "date": "2026-12-28",
+        "note": "Packaged into cyphersolver format, cross-verified against Blue Book China No. 3 (1900) Nos. 56 and 61, and added deterministic replay and fitted-table permutation control."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "7 unattested five-figure groups in img049 (21188 x2, 20263 x2, 15842, 18682, 21941)",
+        "blocker": "open-codes",
+        "detail": "Not uniquely determined without the original British 5-figure China codebook or additional parallel plaintexts."
+      },
+      {
+        "item": "Closing 20 cipher groups (20589..20991) of img069 and img073 plus 8-9 internal gaps",
+        "blocker": "open-codes",
+        "detail": "The closing paragraph of Telegram No. 91 was omitted from printed Blue Book No. 61; requires TNA FO 17/405 archival plaintext."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "img049",
+        "label": "31 May 1900, Catalogue #12490",
+        "transcription": "transcription_img049.txt",
+        "decryption": "decryption_img049.txt",
+        "reading": "reading_img049.md",
+        "language": "en",
+        "state": "read in part",
+        "read_share": 0.8372,
+        "cipher_words": 43,
+        "holes": 7,
+        "summary": "Yamen have agreed to guards coming provided the number does not exceed thirty for each Legation as on the last occasion; unconfirmed report that French and Russian guards turned back; foreign Representatives decided to bring up the ready guards (British, Japanese, etc.).",
+        "note": "Strict count of five-figure cipher groups; all unattested groups remain [...]."
+      },
+      {
+        "doc": "img069",
+        "label": "2 June 1900, Catalogue #12492",
+        "transcription": "transcription_img069.txt",
+        "decryption": "decryption_img069.txt",
+        "reading": "reading_img069.md",
+        "language": "en",
+        "state": "read in part",
+        "read_share": 0.6364,
+        "cipher_words": 77,
+        "holes": 28,
+        "summary": "Situation at the Palace is very strained: Empress-Dowager does not dare put down Boxers on account of Prince Tuan and conservative Manchus. Peking is comparatively quiet, but situation remains very serious owing to daily murders of Christian converts and destruction of missionary property in outlying districts.",
+        "note": "Strict count of five-figure cipher groups; all unattested groups remain [...]."
+      },
+      {
+        "doc": "img073",
+        "label": "2 June 1900, Catalogue #12493",
+        "transcription": "transcription_img073.txt",
+        "decryption": "decryption_img073.txt",
+        "reading": "reading_img073.md",
+        "language": "en",
+        "state": "read in part",
+        "read_share": 0.6,
+        "cipher_words": 80,
+        "holes": 32,
+        "summary": "London copy (No. 91) of the 2 June telegram on the strained Palace situation, Prince Tuan's support for the Boxers, and daily attacks on converts and missionary property outside Peking; repeats 3 groups across sheet break.",
+        "note": "Strict count of five-figure cipher groups; all unattested groups remain [...]."
+      }
+    ],
+    "key_file": "key.tsv",
+    "notes": "Covers Catalogue #12490 (img049), #12492 (img069), and #12493 (img073). Maintainer review fields are intentionally left blank."
+  }
+}
