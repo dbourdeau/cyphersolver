@@ -1,6 +1,6 @@
 # Villeroy; Henri IV → Pierre Jeannin and fellow envoys, 1607, BnF Français 3516 — Villeroy / royal cipher
 
-Status: in progress (all pages now transcribed; ff. 87v-88r and 112v-116v added 22 Dec 2026 in `rest/`, one reader; a second blind reading is open; a second AI reading of all 15 pages with English translations is in `attempt_fauxnatty/`, with the translation of the eleven pages of `rest/` as one file and the list of sign differences from `rest/signs.txt`; four selected signs compared by the contributor)
+Status: read (escalation pass of 28 Dec 2026 by this project: both whole letters recounted by the README word rule in `recount/`, Villeroy 745 of 780 cipher words, Henri IV 1,509 of 1,566, together 2,254 of 2,346 = 0.961; the holes left are the clerk's slips, signs in doubt, two codes with no value and a second value of one sign; key partial). Earlier status: all pages transcribed 22 Dec 2026 in `rest/` (one reader) and a second AI reading of all 15 pages with English translations in `attempt_fauxnatty/`; four selected signs compared by the contributor.
 
 **24 Oct 2026, DECODE check** (Claude Opus 5.5): George Lasry's permission of 24 Oct 2026 covers his decryptions on DECODE. Searched the full DECODE record list (10,606 records, fetched 24 Oct 2026 with the project cookie) for this shelfmark (Français 3516 — Villeroy / royal cipher): no record, so DECODE holds no decryption of it; his full text exists only in his BnF cipher research report files. The excerpt state is kept.
 
@@ -92,19 +92,39 @@ Our look (15 Dec 2026, an AI agent for the maintainers, one reader, crops of row
 
 ## Remaining gaps
 
-- ff86r-87r, f112r: 10 unread groups, 3 doubtful words (1,099 of 1,145 elements identified) - blocker: no-key-material; interlinear plaintext only at ff86r-86v and 112r.
-- ff87v-88r, ff112v-116v: transcribed and read on 22 Dec 2026 (see below); 11 words with letters supplied, 25 slips of the cipher clerk, 5 signs not read, 24 key values seen once - blocker: workable; a second blind reader is needed, and ff86r-87r, f112r have not been re-read with the longer key.
-- Second reading of all 15 pages (`attempt_fauxnatty/`, 22 Dec 2026; ff. 86r-87r and 112r re-read there with a longer key), values seen once and signs with no value - blocker: open-codes. Another letter in System A could settle them (`attempt_fauxnatty/attestations.tsv`, `holes.tsv`).
-- Second reading, signs in doubt (gutter, paper patch, blot, cramped line ends) - blocker: illegible. See Transcription doubts below. Clerk's slips stay holes.
+Counted on the recount of 28 Dec 2026 (`recount/holes.tsv`, 92 words: 35 Villeroy, 57 Henri IV). The earlier lists (Lasry's 10 unread groups; the counts of `rest/` and of `attempt_fauxnatty/`) are kept in their own files.
+
+- Clerk's slips, 70 words (27 Villeroy, 43 Henri IV) - blocker: no-key-material; the signs are as written and give another word or form (*reuolution*, *agent* for *argent*, `rComma` *de* where the gloss has *et* five times, *au* for *aux*, dots for the bar of 68 *ma* at 196.03.12). The period gloss and the print give the word. Checked on the image where in question (148.05.23 *uoit*: the gloss writer first wrote *voiant*, then *soit*); `rest/reading.txt` marks the same slips on the pages it covers. No key settles a slip of the time.
+- Signs in doubt, 9 words (149.02.21, 149.17.8, 151.21.13; 193.05.23, 193.18.22, 195.21.21, 196.22.13, 197.14.22, 199.22.14) - blocker: illegible; gutter, paper patch, blot, cramped line ends. Looked at again on 28 Dec 2026 on the Gallica IIIF image: 151.21.14 is a plain c or a short gamma, 193.05 is cut at the gutter; not settled. A blind copy is asked for below; beyond that only the leaf would settle them.
+- Signs with no value, 8 words: barred 5 and plain c (148.04.12 *fruict*, 150.14.13-14 *cognoistre*), plain 84 and 54 written without their bar (151.20.17 *nous*, 195.26.17 *les*), gutter fragments (193.07.20, 193.11.24, 193.13.24) - blocker: open-codes; each code is seen at one or two places and the order of the code does not place it (barred 5 sits among 3 *quilz*, 4 *fin*, 6 *faut*, 8 *princ*, which follow no initial). Another letter in System A would be needed.
+- `gComma` for *comm-* in *commun(e)*, 4 words (192.14.10, 198.14.2, 199.09.11, 199.20.21) - blocker: no-key-material; the sign is *comme* elsewhere, and taking *comm* here is a second value, a hole by the README rule. Another letter in the same key would show whether the table had *com*/*comm*.
+- One word left out by the clerk (152.04.6, *a*) - blocker: no-key-material; nothing in the cipher.
 
 ## Escalation
 
-- [x] siblings: the volume belongs to Lasry's BnF survey; no sibling key on DECODE known (24 Oct 2026)
-- [x] clear-pages: the plaintext beside the cipher is the one he used (see his summary); no further decipherment known
+- [x] siblings: the volume belongs to Lasry's BnF survey; no sibling key on DECODE known (24 Oct 2026). 28 Dec 2026: Lasry's chart for La Boderie to Jeannin, 1608 (`../laboderie1608/lasry/report/images/key_1.png`), the other letter to Jeannin in Fr. 3516 written up here, is another system (74 *nous*, 56 *la*, 84 *pro*, against 84 *nous* and 53 *la* in System A), so it gives no values here; its code is laid out the same way, by initial letter (49-52 j/i, 56-59 l, 62-66 m, 72-75 n, 80-84 p, 87-88 q), which supports the order used in key-rebuild below. Berny's key (81 symbols) was not compared sign by sign. No other letter in System A is in the repository
+- [x] clear-pages: the period's interlinear decipherment stands on every cipher page (ff. 86r-88r, 112r-116v); it is the plaintext the key was built from
 - [x] known-keys: Lasry's reconstructed key is the only key; shown on the page
-- [x] print: the sampled passages are in the 1656, 1819 and 1875 editions of Jeannin's Négociations (see Passage verification and key additions; the 24 Oct 2026 entry here said no edition was known)
-- [n/a] key-rebuild: the key reconstruction is George Lasry's, not this project's work
-- [x] retry: his full Readable text (24 Oct 2026) read and measured; holes left as he marks them
+- [x] print: the passages are in the 1656, 1819 and 1875 editions of Jeannin's Négociations (see Passage verification and key additions; `attempt_fauxnatty/print_differences.md`)
+- [x] key-rebuild: 28 Dec 2026, this project: the order of the code (`recount/structure.py`): 16 of 20 values seen once fall in the initial-letter block of their series, set from corroborated values only, no gloss; dotted 68 placed as *amis* by the same order (`recount/key_project.tsv`). Barred 5 and plain c are not placed by it
+- [x] retry: 28 Dec 2026: every hole of `attempt_fauxnatty/holes.tsv` recounted by the README word rule (`recount/recount.py`); the doubtful signs retried on the Gallica IIIF image (148.10.4 settled as p, *trop*); the slips confirmed against the gloss and `rest/`
+
+## Escalation pass, 28 Dec 2026 (this project)
+
+An AI agent for the maintainers. Credits above are unchanged; nothing in `attempt_fauxnatty/` or `rest/` was edited.
+
+1. **Recount by the README word rule.** The contributor's count makes a word a hole when one of its signs has a value seen at one place only. The README read bar has no such rule: a word is read when the key gives it, or the plain text beside it does, with nothing supplied. `recount/recount.py` reruns `attempt_fauxnatty/tools/count.py` and `build_reading.py`, unchanged, on a copy in which the values marked `single` count; everything else stays a hole. Villeroy 737 &rarr; 744 of 780, Henri IV 1,483 &rarr; 1,508 of 1,566. Outputs in `recount/`: `holes.tsv`, `decryption.txt` (the key applied unedited, with this project's additions), `reading_villeroy.md`, `reading_henri.md` (the English stays `attempt_fauxnatty/translation_*.md`, which keeps the contributor's brackets: the words the recount moved are translated there, still in brackets), `counts.txt`.
+2. **The order of the code** (`recount/structure.py`). Built from corroborated values only: barred numbers 21-27 are g-words, 38-52 i/j, 53-58 l, 68-77 m, 84-90 n, 94-98 o (3, 4, 6 are *quilz*, *fin*, *faut*); dotted numbers 59-83 are a-words and 84-89 b-words, below them titles and names (5 *Sa Majesté*, 11, 15, 20, 21, 22, 38); dotted letters are e-words (x.. *faict* the exception); letters with a comma are c/d words. Each value seen once was placed between its corroborated neighbours without the gloss: 16 of 20 fit their block (barred 21, 26, 27, 38, 46, 75, 86, 87, 90; dotted 69, 84; dotted iii, k, o, r; q-comma *conseil*). Barred 8 *princ* does not (between 6 *faut* and 23 *guerre*); dotted 5, 56 and 83 are a title and two names, among the names. The singles are thus not only the gloss restated: their numbers agree with the layout of the table.
+3. **Dotted 68.** No value in `attempt_fauxnatty/` (glossed *ma* once, *amis* once). It lies between 65 *armes* and 69 *aduis* in the a-block, so *amis* (as `rest/key.tsv` has it, provisional); at 196.03.12 the gloss *ma* is barred 68, which has ten places: the clerk put dots for the bar, a slip. Henri IV 1,509.
+4. **Image checks** (Gallica IIIF, `openapi.bnf.fr`, views 148, 151, 193; script-friendly, no browser needed). 148.10.4 matches the p of Lasry's chart, and Lasry's reading has *trop*: settled (Villeroy 745). 148.05.23 is the two-minim u: *uoit*, and the gloss writer first wrote *voiant* before *soit*, so the slip is the clerk's. 151.20.10 `fh` is an h with a crossed ascender, glossed *d* in *entendent* (two rows above the same word has the plain h). 151.21.14 and 193.05.23: not settled.
+5. **Statistical validation** (`docs/_validate.py`, pairs `validation.tsv` from `recount/mk_validation.py`): 6,335 read signs (repeat signs left out), 165 types; reading -2.181 per letter, random keys -4.295 (z 8.9), a key annealed onto shuffled ciphertext at best -2.855: pass. A first run that counted the repeat signs (6,514 signs) also passed; it was redone because a repeat sign takes the value of the sign before it, which the pairs file cannot show. Model fr-1750-nospace, because the corpus of fr-1600-letters is fetched from archive.org download servers, which this session's network refuses (`dn760006.eu.archive.org`, `ia600801.us.archive.org`); rerun with fr-1600-letters where that host is open.
+6. **Not done.** No new held-out test: `tools/holdout/` needs the freeze to reach GitHub before the measure, and this session does not push. The values added after the f. 115r measure of `rest/`, the singles included, are therefore not covered by a held-out test; the evidence for them is the gloss, the print and the order of the code.
+
+Result: Villeroy 745 of 780 (95.5%), Henri IV 1,509 of 1,566 (96.4%), together 2,254 of 2,346 (96.1%); repository measure on `recount/reading_*.md` 785 of 821 (0.956) and 1,616 of 1,679 (0.962). Class read in part &rarr; read; key partial.
+
+## Blind copy wanted
+
+For the nine signs in doubt (Remaining gaps), a copy by a reader who has not seen the key or the decode, with the gloss masked where possible. Pages and images (Gallica IIIF, full page): view 149 `https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9059630p/f149/full/2000,/0/default.jpg`, and likewise f151, f193, f195, f196, f197, f199. Places (view.row.sign, rows counted over all dark rows from the top, signs over all row tokens as in `attempt_fauxnatty/signs.txt`): 149.02.27, 149.17.8, 151.21.14, 193.05.25, 193.18.26, 195.22.1, 196.22.15, 197.14.22, 199.22.18. Format: one line per place, `place | label` with the labels of `attempt_fauxnatty/SIGN_GUIDE.md`, `?` for doubt, `[?]` for unreadable. A result moves the count only where it removes a `?` and the key then gives the word.
 
 ## Passage verification and key additions
 
@@ -140,11 +160,11 @@ The 20 randomly chosen cipher rows comprise 419 reference signs. On a further AI
 
 References include clear-text groups when numbering signs. Each entry gives the current reading and its evidence. The gloss was visible in the AI image checks.
 
-- `yFour?` (148.10.4) - read: p/de doubtful; checked: image, decode; the tail is joined but the value is a single occurrence of the chart shape, so *trop* remains a hole.
+- `yFour?` (148.10.4) - read: p (yFour); checked: image, decode, transcription; 28 Dec 2026, Gallica IIIF crop: the 4-shaped head and long descender of the p on Lasry's chart, and Lasry's reading has *trop*; settled, *trop* read (`recount/recount.py`, SETTLED).
 - `rFoot?` (149.02.27) - read: uncertain r; checked: image, decode; clipped at leaf edge, word remains a hole.
 - `fComma?` (149.17.8) - read: uncertain *ce*; checked: image, decode; patch obscures the sign and possible comma.
 - `cFlag` (151.19.21) - read: l; checked: image, decode; contributor selected B (cFlag) against the gamma example on 22 Dec 2026. *l'avoir* restored.
-- plain c / gamma (151.21.14) - read: doubtful f; checked: image, decode; arc is similar to both exemplars, *offencive* remains a hole.
+- plain c / gamma (151.21.14) - read: doubtful f; checked: image, decode; arc is similar to both exemplars, *offencive* remains a hole. Looked at again 28 Dec 2026 (IIIF crop): a short c with a slight hook at the top, not settled.
 - gutter signs (193.05.25, 193.07.24, 193.11.26, 193.13.27) - read: unresolved; checked: image, decode, transcription; cut off or obscured, words remain holes.
 - `eq?` (193.18.26) - read: probable s; checked: image, decode, transcription; left strokes at the gutter only. Contributor could not tell in the four-glyph comparison; *desdites* remains a hole.
 - `[?]` (193.19.25) - read: stray mark or clipped sign; checked: image, decode, transcription; isolated edge speck with no securely assignable word.

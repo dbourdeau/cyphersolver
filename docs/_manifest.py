@@ -7162,7 +7162,7 @@ PAGES = [
          blurb='Royal instructions concerning an attack on the Milanese, Savoyard preparations, and an attack on Rives.',
          quote='croions que les forces presentes des [Ennemis] et les considerations de M. de Savoye pour',
          author='George Lasry'),
-    dict(slug='jeannin1607', label='Villeroy; Henri IV to Pierre Jeannin&hellip;', year='1607', y=1607.0, place='BnF Français 3516', st='partial', stt='read in part',
+    dict(slug='jeannin1607', label='Villeroy; Henri IV to Pierre Jeannin&hellip;', year='1607', y=1607.0, place='BnF Français 3516', st='solved', stt='key from adjacent plaintext',
          title='Villeroy; Henri IV to Pierre Jeannin and fellow envoys, 1607',
          blurb='Instructions on negotiations with England and the United Provinces, support for Prince Maurice, and the choice between peace and a truce with Spain.',
          quote='comme à tous ceux qui affectionnent ceste union, sans toutefois par trop vous fonder ou co',
