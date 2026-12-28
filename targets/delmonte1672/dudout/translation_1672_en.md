@@ -14,7 +14,7 @@ not* **to visit him** *without receiving* **the hand from him** *and entirely �
 
 ## f. 113, copy of the letter of 16 July 1672
 
-*… to carry them* **to Antwerp** *I cannot … to fear* **that Flanders** *still … reduced* **‹221›** *I would like …
+*… to carry them* **to Antwerp** *I cannot … to fear* **that Flanders** *still … reduced* **{Holland}** *I would like …
 to hand them* **to the Internuncio at Bru{sse}ls** *in a small casket … of those of* **and prelate** *that, being a*
 **minister** *public* **ecclesiastic**, *he will … on his return* **to Rome** *to go … to bring* **{them to me}** *in all
 safety …*
@@ -26,6 +26,12 @@ there unless I am granted the exercise of [my] religion …*
 
 ## f. 133, 8 October 1672
 
-*As regards* **the {Catholic Religion}** *I have … as they say, so long as* **the King** *stays on the* **throne**.
-*After … against our* **{Catholic Religion}** *and … ever be able* **with my friends** *… to anger all* **the Catholic
-princes** *and … help us also* **with France, friends ‹de›** *to prevent …*
+*Marquis del Monte. As regards* **the {Catholic Religion}**, *I have thought it well not to speak of it, as they say,
+so long as* **the King** *stays on the* **throne**. *After that it will be understood when he is declared of age, nor do I
+believe it can be in any other form. But take care that no declaration prejudicial to our* **{Catholic Religion}** *is
+made in this Diet, and protest as loudly as you can* **with my friends** *to prevent it, and try to make it known that it
+would anger all* **the Catholic princes**, *and help us also* **with France, friends ‹de›** *to prevent all the prejudices
+that may be done on this point, making every possible effort to this end. And God prosper you. Rome, 8 October 1672. The
+Queen.*
+
+(Clear text of f. 133 read in full on the image on 24 Dec 2026, second round; see the reading.)

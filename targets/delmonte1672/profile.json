@@ -283,6 +283,36 @@
    "kind": "control",
    "what": "Retest considered and not run: the failed test of 1 Dec 2026 is not shown to be mis-specified in a way a new measurement on the same four letters could fairly repair (the nomenclator tokens were already cut out of its denominator), and no fresh material in this key exists for a held-out test (the other cipher letters of H 258 are not in it). The failure stands as reported.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "access",
+   "what": "Second round. folia.scdi-montpellier.fr serves only record pages; the IIIF manifests and views are on mirador.scdi-montpellier.fr and ged.scdi-montpellier.fr, first refused by the session's network and then allowed. Manifests 3647 (t. 9) and 3634 (t. 10) fetched; views t. 9 118-194 and t. 10 260 downloaded (not committed).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Null-after-name rule checked on all 18 three-digit tokens (tools/null_rule.py): f. 133 run 7 (04 202 81 111 07 88, 'con Francia amici de') is the one exception besides the uncorrected 691. Its only rule-keeping parse, 04 202 81 11 107 88, needs a name 107; the table image (t. 10 view 260) has no entry between 106 and 111, so that parse is rejected. The image of f. 133 confirms the digits 04202811110788. De stays unresolved (likeliest a writer's slip, 07 for the null 87).",
+   "result": "ruled out",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "Name 221: the table image shows '[..]landa' with the first letters in the gutter; the clear text of f. 113 read on view 131 ('come è da temere che la Fiandra ancora possa ridursi alle istesse estremità alle quali si è ridotta l'[221]'; the same letter names Amsterdam) and the place in the list point to Hollanda. Moved from unresolved to probable (look by an agent that knew the reading). 420: the blot on the table is opaque; not read. The clear text of f. 133 transcribed in full from view 151: de does not join it. Count 61 sure, 8 probable, 1 unresolved of 70.",
+   "result": "partial",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "sibling key",
+   "what": "t. 9 views 118-194 (ff. 101-176, letters to del Monte July 1672 - May 1677) looked through on the images for more letters with figures in this table: only the four known (views 128, 131, 149, 151). Views 195-251 not looked at. No fresh material, so no held-out test: nothing frozen, nothing run. Runs and pages for a blind copyist listed in NOTES.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -296,7 +326,7 @@
   "fraction_read": 0.871,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "dudout/reading_1672.md: 61 sure of 70 cipher words (7 probable, 2 unresolved); 0.971 with the probable words. Recounted 24 Dec 2026 by the strict word rule (README Conventions, 19 Nov 2026: probable and unresolved words are holes): 61 of 70 stands; by letter f. 110 28/28 (read), f. 113 13/16, f. 130v 7/8 (read under the short-text floor, 1 hole of 8), f. 133 13/18.",
+  "fraction_read_source": "dudout/reading_1672.md: 61 sure of 70 cipher words (7 probable, 2 unresolved); 0.971 with the probable words. Recounted 24 Dec 2026 by the strict word rule (README Conventions, 19 Nov 2026: probable and unresolved words are holes): 61 of 70 stands; by letter f. 110 28/28 (read), f. 113 13/16, f. 130v 7/8 (read under the short-text floor, 1 hole of 8), f. 133 13/18. Second round (24 Dec 2026): name 221 moved from unresolved to probable (Hollanda) after a look at the table image and the clear text; 61 sure, 8 probable, 1 unresolved of 70; f. 113 13/16 (3 probable).",
   "verification": [
    "key confirms",
    "historical consistency"
@@ -408,23 +438,23 @@
   ],
   "gaps": [
    {
-    "item": "Nomenclator 221 '[..]landa' (f. 113 run 3, 'ridotta l'[..]landa'): first letters lost in the binding of the microfilmed table. Tried 24 Dec 2026: key rebuild from the order of the name list (220 Hamburgo, 221, 224 [?], 225 Imperio puts it under H or early I; with 'temere che la Fiandra ancora ... ridotta' in July 1672 it points to (Ho)llanda, but 212 is transcribed Hollanda, out of alphabetical place, so either 212 or 221 is misread); not settled without the table image (Foli@ 3634 view 260, host refused in that session) or the original volume",
-    "blocker": "illegible"
+    "item": "Nomenclator 221 (f. 113 run 3), probable {Hollanda} since the second round of 24 Dec 2026: on the table image (t. 10 f. 259r, Foli@ 3634 view 260) the entry reads '[..]landa', the first letters in the gutter of the microfilm; the place in the list (220 Hamburgo < 221 < 225 Imperio) and the clear text ('alle quali si è ridotta l'[221]', in a letter of 16 July 1672 that names Amsterdam) point to Hollanda. 212 also reads '[.]olanda', out of order; not explained. The original volume might show the first letters",
+    "blocker": "needs-physical-access"
    },
    {
-    "item": "'de' (07 88) at the end of f. 133 ('con Francia amici de ... per impedire'): both values sure, no sense with the clear words transcribed; the fourth 1 of 1111 is short and slanted (if it is not a 1 the run gives 11 07 = et de, no better). Needs the clear text of f. 133 (Foli@ 3647 view 151, host refused in the 24 Dec 2026 session)",
+    "item": "'de' (07 88) at the end of f. 133 ('aiutateci anche con Francia amici de per impedire tutti li pregiuditij'). Second round of 24 Dec 2026: the image (view 151) confirms the digits; the clear text, now transcribed in full, does not take it; the one parse that keeps the null-after-name rule (04 202 81 11 107 88) needs a name 107 that the table image does not have, so it is rejected. Likeliest a writer's slip, 07 for the null 87 (run 5 has 111 87); only a decipherment of the time or a reply quoting the passage could settle it, and none is in H 258 t. 9",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "Two digit corrections made after the measurement by the main agent, who was not blind (f. 113 run 9 'mele', f. 130v run 1 'temer'); no second blind reading. The images are reachable since the second round of 24 Dec 2026, but the agent of that pass knew the reading and did not look at these runs; NOTES lists the runs and positions for a blind copyist. Both corrections rest on signs the blind transcriber flagged (the sign before 9142691; for temer, a vertical stroke before 1159, not counted, and a last digit '5 or 9' in the binding)",
     "blocker": "workable"
    },
    {
-    "item": "Two digit corrections made after the measurement by the main agent, who was not blind (f. 113 run 9 'mele', f. 130v run 1 'temer'); no second blind reading. A blind second copy of these runs needs the images (Foli@ host refused in the 24 Dec 2026 session; requested from the coordinator)",
-    "blocker": "workable"
-   },
-   {
-    "item": "Nomenclator 420 Religione Cattolica: third digit under an ink blot on the table (424 possible). Tried 24 Dec 2026: no other entry between 419 Re and 425 Regno is transcribed, and the letters use 420 twice and 424 never, which favours 420; the key sheet itself does not settle it on the microfilm",
+    "item": "Nomenclator 420 Religione Cattolica: third digit under an ink blot on the table (424 possible). Tried 24 Dec 2026: no other entry between 419 Re and 425 Regno is transcribed, and the letters use 420 twice and 424 never, which favours 420; the key sheet itself does not settle it on the microfilm. Second round: the table image (view 260) looked at; the third digit is under an opaque blot; the letter writes 420 both times",
     "blocker": "illegible"
    },
    {
-    "item": "Clear text of the four letters not transcribed in full; one blind transcription of the digits only (with the review agent's comparison of f. 110 runs 1-8 and Brice Dudout's check of f. 113 run 4); no person has read the reading",
+    "item": "Clear text of ff. 110, 113 and 130v not transcribed in full (f. 133 transcribed from view 151 in the second round of 24 Dec 2026, by an agent that knew the reading); one blind transcription of the digits only (with the review agent's comparison of f. 110 runs 1-8 and Brice Dudout's check of f. 113 run 4); no person has read the reading",
     "blocker": "workable"
    }
   ],
