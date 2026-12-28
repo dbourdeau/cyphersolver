@@ -1,0 +1,227 @@
+{
+ "schema_version": 1,
+ "target": "gronsvelt1754",
+ "title": "States General to Count Gronsvelt, secret minute of 28 May 1754: the Meuse trade and the toll office at Well, a numbered code with stroke, caret, caron, bar and dot marks; partial key rebuilt from the draft, text already known in clear",
+ "documents": [
+  {
+   "id": "gronsvelt-1754",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (States General), inv. 4430, scan 86 right page (cipher), scan 86 left page and scan 87 right page (Dutch draft)",
+   "date": "28 May 1754",
+   "year": 1754,
+   "country": "Dutch Republic",
+   "route": "The Hague -> Count Gronsvelt (destination inferred from the text, not read on the page)",
+   "places": {
+    "from": "The Hague",
+    "to": "unknown"
+   },
+   "language": "Dutch",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The draft of the same minute: scan 86 left page, 20 lines marked by a vertical line and a margin note that the passage must be put in cipher (cipher lines 1-20, 235 groups), continued at the top of scan 87 right page (the last 77 groups).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 312,
+    "distinct": 241,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans; first copy from an image 1100 pixels wide, second copy blind from the full-size scan (5000 x 3958), differences settled by an AI arbiter on the full-size image",
+    "image_quality": "fair",
+    "notes": "Two AI copies. 17 of 19 differences settled by the arbiter, who had made the first copy; two last figures left open (L11 g7 and L24 g12) and then settled by a human reader on plate 236 (885 and 161, not applied to the files). Stroke, caret, caron, bar and dot marks are part of the group."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator"
+  ],
+  "summary": "Numbered code: groups of one to three digits with a mark above (one to three strokes, caret, caron, bar, two dots) or none. The marked series are alphabetical word lists; the low unmarked numbers stand for letters and syllables used to spell words out. 53 numbers repeat; three carry more than one value.",
+  "symbol_kind": "digits and symbols",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 241,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown",
+   "kinds": [
+    "common words",
+    "names",
+    "syllables"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "notes": "Six marked series and one unmarked series were found by setting the cipher against the draft. No code book of this cipher was found; larrey1748, deswart1748, deswart1745, keppel1728 (letter table without its shifts) and berkenrode1755 do not fit."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The whole minute is in clear in the draft on scans 86 and 87 of inv. 4430, in the same volume as the cipher. No printed edition was searched; DECODE was not searched.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout directed the work and, on plate 236, read eight digit disagreements and two open figures blind, visual reading only; he does not read Dutch and did not judge any alignment or language question. AI agents transcribed the images, aligned cipher and draft, built the key, ran the tests and arbitrated. No person has checked the alignment of lines 1-20 or the clear text of scan 87.",
+  "tools": [
+   "score.py",
+   "mesure2.py",
+   "mesure3.py"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "sessions": 3,
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "First AI copy of the cipher (scan 86 right, 26 lines, 312 groups) and of the draft, from an image 1100 pixels wide.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Cipher lines 1-20 (235 groups) aligned by hand with the draft word by word (pairs.tsv), hashed before any score; key of 191 values from it.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Test 1, hashed criterion: half of the segments held out at random (seed 4430), numbers without a value counted as wrong. Agreement 0.152 against 0.069 for the best of 200 shuffled keys; the 0.85 threshold is missed. Published as it stands; the low score comes mostly from coverage (19 of 117 held-out groups had a value).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "what": "Existing keys tried on the first copy (series chosen mark by mark, a choice favourable to the key): larrey1748 0.069, deswart1748 0.119, deswart1745 0.054, keppel1728 without its shifts 0.020, berkenrode1755 0.031 (0.013 with identical marks); each close to its shuffled control. Not retried on the arbitrated copy.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Second copy, blind to the first, from the full-size scan; arbitration of the 19 differences or doubts on the full-size image by shape only: 17 settled, all in favour of the second copy; two figures left open. The arbiter made the first copy and its key.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Test 2, criterion CRITERION-2.md hashed before the score: key from odd lines tried on even lines, only on numbers the key has (25 of 119 held-out groups; 94 absent, counted apart). Agreement 0.915 against 0.305 for the best of 200 shuffled keys (seed 4431); threshold met. Weak: repeated numbers were already known to agree, and the first result and the first sentence of scan 87 were known when the criterion was written.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "prediction",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Test 3: key of lines 1-20 frozen (hashed) before scan 87 was opened; its values for the last 77 groups placed in order in the first paragraph of scan 87 (read once, hashed before the measure): 32 groups have a value (94 characters), 45 none. Score 0.947 against 0.439 for the best of 200 shuffled keys (seed 4431); threshold met. One predicted value is not placed: '''464 (predicted 'de een', scan 87 'een'), corrected after the measure, with '787 = 'op de'.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "key from source",
+   "what": "Final key: 235 values cover 307 of 312 groups; 44 values taken from scan 87 after test 3 are not tested. Without a value: ''857 and the four groups of the year of the tariff (1683).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Plate 236 (hashed rule, answers by Brice Dudout, blind, visual reading only): 4 of 4 witnesses right; the 8 digit disagreements between the copies all settled in favour of the second copy and the arbiter; L11 g7 = 885 and L24 g12 = 161; vowel of 'Grave' in scan 87 line 1 = a. The seven alignment and language questions were left unanswered: not settled, neither confirmed nor refuted.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "The key was rebuilt by setting the cipher against its own draft in the same volume. The whole text was already in clear there, so nothing unknown is read; the result is a partial key.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "first_break": false,
+  "fraction_read": 0.984,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "key.tsv gives a value for 307 of 312 code groups; the five without a value are ''857 and the four groups of the year 1683. The whole text is known from the draft; 44 of the 235 values were taken from scan 87 after test 3 and are untested.",
+  "codes_open": {
+   "open": 2,
+   "total": 241,
+   "tokens_open": 5
+  },
+  "verification": [
+   "independent clear copy"
+  ],
+  "provenance": "contributed",
+  "key_evidence": "Test 3: 0.947 against 0.439 (best of 200 shuffled keys), key frozen before scan 87 was opened; test 2: 0.915 against 0.305; test 1 failed at 0.152 against 0.069 and is published as it stands. No person has checked the alignment.",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-28",
+    "note": "Brice Dudout, with AI agents: the minute located, transcribed twice, aligned with its draft, key rebuilt and tested; plate 236 read by Brice Dudout"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "The clerk of the States General: the Dutch draft of the same minute on scans 86 and 87 of inv. 4430",
+    "date": "1754"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "''857 and the four groups of the year of the tariff (1683 in the draft)",
+    "blocker": "too-short",
+    "detail": "Seen once each; the year may be written differently in the cipher."
+   },
+   {
+    "item": "alignment of cipher lines 1-20 with the draft and the clear text of scan 87",
+    "blocker": "workable",
+    "detail": "Rests on one AI reader and one blind AI copy; the human reader on plate 236 could not judge alignment or Dutch. A reader of Dutch is needed."
+   }
+  ],
+  "key_file": [
+   "key.tsv"
+  ],
+  "notes": "No images are included; the scans are open on the site of the Nationaal Archief."
+ }
+}
