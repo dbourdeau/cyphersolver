@@ -7202,7 +7202,7 @@
    "kind": "rebuilt here",
    "by": "cyphersolver",
    "year": null,
-   "note": "One alphabet per cipher, never shared, each rebuilt from the compiler's own plaintext after the cipher (keys.tsv, keys_eye/ in targets/ljs51corpus). The tree script, the tashifi alphabet, the f. 57v alphabet and the riddle cipher have nodes of their own."
+   "note": "One alphabet per cipher, never shared, nearly all rebuilt from the compiler's own plaintext after the cipher (keys.tsv, keys_eye/ in targets/ljs51corpus); the key of 98v.10 was recovered from its signs alone (27 December 2026). The tree script, the tashifi alphabet, the f. 57v alphabet and the riddle cipher have nodes of their own."
   },
   {"id": "k-creel1903", "label": "“Código X” with a private list of Z words, 1903 (Creel, de la Garza, Limantour)", "kind": "contemporary key", "by": "Enrique C. Creel and Emeterio de la Garza jr. (Z words)", "year": 1903, "note": "187 Z words from the letter of 4 January 1903 and later lists; 145 words of the printed book matched from the translations by tox5tox5. targets/creel1903/key_z.tsv, key_codigo_x.tsv."},
   {
@@ -10502,6 +10502,14 @@
    "note": "29 signs with a letter, 49 of the 101 signs on the page being abjad digits; one joined sign open. targets/arabe2828signs/key.tsv."
   },
   {
+   "id": "k-berlinq474",
+   "label": "Signs of the note in Berlin quart. 474: 17 Arabic letters",
+   "kind": "rebuilt here",
+   "by": "Claude (Anthropic), run by Daniel Bourdeau",
+   "year": 1848,
+   "note": "From the plain text on the same page. Year probable. targets/berlinq474/key.tsv."
+  },
+  {
    "id": "k-saqqara331",
    "label": "The monk Chael's signs, Saqqara: 19 letters",
    "kind": "rebuilt here",
@@ -10513,9 +10521,21 @@
  "links": [
   {
    "key": "k-greek-numeral-complement",
+   "target": "pischoihorol15",
+   "how": "read unchanged",
+   "note": "Burmester's reading of 1975 uses it; middle letters written as strokes."
+  },
+  {
+   "key": "k-greek-numeral-complement",
    "target": "bawitxvii13",
    "how": "read unchanged",
    "note": "Letters as printed in 1904; a few differ from the key and are marked."
+  },
+  {
+   "key": "k-berlinq474",
+   "target": "berlinq474",
+   "how": "rebuilt from",
+   "note": "From the plain text beside the cipher."
   },
   {
    "key": "k-greek-numeral-complement",
@@ -17907,6 +17927,10 @@
   }
  ],
  "source_links": [
+  {
+   "source": "s-cyphersolver",
+   "key": "k-berlinq474"
+  },
   {"source": "s-cyphersolver", "key": "k-saqqara331"},
   {"source": "s-cyphersolver", "key": "k-madrid1628"},
   {"source": "s-cyphersolver", "key": "k-vatgr308"},

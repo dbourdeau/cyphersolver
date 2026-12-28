@@ -5480,20 +5480,20 @@
   },
   {
    "id": "98v.10",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "University of Pennsylvania, Kislak Center, LJS 51, f. 98v, f. 99r (OPenn image 0084_0201)",
    "date": "text c. 1330-1361 (this project: f. 62r is after Safar 760/1359; the compiler died in 762/1361); copy 15th century (Penn: \"14--\")",
    "year": 1350,
    "country": "Egypt or Syria (Mamluk sultanate)",
    "language": "Arabic",
    "pages": 2,
-   "cleartext_in_document": "separate passages",
+   "cleartext_in_document": "none",
    "plaintext": {
     "location": [
-     "separate paragraph"
+     "none"
     ],
-    "partial": true,
-    "source": "The compiler's plaintext after the cipher: 99r l.2-3 and l.5-6; certainty medium-high (كامنا خفوق read on the master, the draft's 'كان مخفوقا' is not what is written; خفوق may carry tanwin)"
+    "partial": false,
+    "source": "No plaintext in the volume as bound: the verse on the next leaf is another text. Deciphered from the signs (reading_98v.10.md; keys_eye/98v.10.json)."
    },
    "length": {
     "tokens": 51,
@@ -7498,6 +7498,70 @@
    ],
    "what": "88v.10: dots checked by eye on the 1,800-px derivative of image 0181 at the contributor's boxes (given on the 2339 x 2959 master): sign 27 a cup with a dot above it, sign 42 a cup with a dot inside it, sign 3 a plain cup. The master TIFF was not opened. keys_eye/88v.10.json rewritten (S3 = ع once; S16 = the dotted cup = غ, twice; S13 = د), unresolved_positions emptied, texts and keys.tsv rebuilt with build_texts.py. The damaged clear copy on 89r l.2 is filled from the anthology, not read from the page.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "98v.10: the four lines re-read on the 1,800 x 2,600 px image of f. 98v: 51 signs, 17 shapes, 12 groups, no change. F. 98 ends a quire and f. 99 opens the next; the catchword of 98v is rubbed away, so a lost leaf between them is possible but not shown.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "98v.10: new letter 5-gram search (solve_98v/solve.py real, 300 restarts, one letter per sign and one sign per letter), scored also by a word model: لي فروه لم ارضها طولا جعلت عرضها عتيقه خبرتها فاعجب وردت ارضها first on both (-122.5 / -124.3), next text -123.3 / -125.2. Same first text with Ibn Nubata's epigram removed from the training corpus (solve_without_parallel.py).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "98v.10 controls: 30 real verses of 48-55 letters enciphered the same way (18 of 30 recovered at 90% or better by the combined score; they are in the training corpus) and 30 shuffles with groups 4, 7 and 12 kept (best -129.1 / -129.5 against -122.5 / -124.3 for the cipher; none as good on any measure). All 30 real verses score better than the cipher (-89.0 to -120.9 on letters).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "reading",
+   "technique": [
+    "plaintext matching",
+    "contextual inference"
+   ],
+   "what": "98v.10, S15: an epigram of Ibn Nubata al-Misri (d. 768/1366; Diwan, OpenITI JK007636, V01P1143) has the metre, the rhyme, the garment joke and لم أرضها, طول, عرضها, فاعجب, عتيقة, followed at once by دبّرت. S15 = د (دبّرتها). The models do not favour it (on letters seven unused letters score better, خ best), so the sign rests on the parallel. In 810,795 verses no other run of three verses shares three of the decrypt's seven rarer undisputed words (parallel.py).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference",
+    "statistical test"
+   ],
+   "what": "98v.10, S17: ث (ورثت) taken over د (وردت), since د now has a sign and in the keyed ciphers a letter occurring twice has two signs in 46 of 839 cases (homophones.py); the verb also completes the pun on عتيقة and دبّر (freedwoman; freedom promised at the master's death). Inferred from the sense; no Arabist has checked it.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "statistics",
+   "technique": [
+    "statistical test",
+    "repeat/pattern analysis"
+   ],
+   "what": "98v.10, S15 and S17: letters of the same drawn shapes in the other ciphers of the volume (shapes.py): S15's shape 46 keyed uses, none dal; S17's 23, none tha; shape is a weak guide (undisputed signs rank 11.2 of 28 on average, 14.5 by chance). Search of the corpora for the freedom/tadbir/inheritance pun (pun.py): one other poem, a versified law text. Neither letter is confirmed; both stay inferred.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "literature search",
+   "what": "98v.10: 383 OpenITI works of about 750-925 AH searched for a copy of the verse (outside_copy.py), to confirm S15 and S17: none. Safadi's Najm al-dayaji, which held his riddles with Ibn al-Durayhim, is reported lost. Ibn al-Durayhim's own record of the exchange, al-Muhawara al-Salahiyya (Escorial 432, ed. Ayish), was searched in full (160 pp., OCR text, also with dots ignored): no copy.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -7534,7 +7598,7 @@
   "class": "read in part",
   "key": "partial",
   "method": "read from existing decipherment",
-  "method_basis": "The compiler's own decipherment stands after nearly every cipher and was transcribed from the master TIFFs; for the chains keyed so far the project also rebuilt each alphabet from that adjacent plaintext (by-eye keys, checked against the red glosses where there are any), and decoded the tree script by its branch-count rule. Two ciphers whose solution the compiler did not write down (12v.8, 12v.11) were read on 1 Dec 2026 from an external plaintext, the two verses of Abd al-Samad ibn al-Muadhdhal found by isomorph search in the classical Arabic poetry corpus (aldiwan.net via the Ashaar dataset; also poetry.dctabudhabi.ae poem 53826). 30v.7 was read on 2 Dec 2026 from a line in clear on the same page, and the compiler's solution was then found on f. 4r. 88v.10 was read on 13 Dec 2026 differently: its repeat pattern, with the cups regrouped, matches one verse of al-Durr al-farid (a key recovered from an external plaintext, issue #2070), and 41 of 44 letters agree with the by-eye key from the compiler's own clear copy.",
+  "method_basis": "The compiler's own decipherment stands after nearly every cipher and was transcribed from the master TIFFs; for the chains keyed so far the project also rebuilt each alphabet from that adjacent plaintext (by-eye keys, checked against the red glosses where there are any), and decoded the tree script by its branch-count rule. Two ciphers whose solution the compiler did not write down (12v.8, 12v.11) were read on 1 Dec 2026 from an external plaintext, the two verses of Abd al-Samad ibn al-Muadhdhal found by isomorph search in the classical Arabic poetry corpus (aldiwan.net via the Ashaar dataset; also poetry.dctabudhabi.ae poem 53826). 30v.7 was read on 2 Dec 2026 from a line in clear on the same page, and the compiler's solution was then found on f. 4r. 88v.10 was read on 13 Dec 2026 differently: its repeat pattern, with the cups regrouped, matches one verse of al-Durr al-farid (a key recovered from an external plaintext, issue #2070), and 41 of 44 letters agree with the by-eye key from the compiler's own clear copy. 98v.10 was deciphered on 27 Dec 2026 from its ciphertext alone: a letter 5-gram search gives 15 of its 17 signs, S15 rests on a parallel epigram of Ibn Nubata and S17 is inferred.",
   "contribution": [
    "transcription",
    "key recovered",
@@ -7545,7 +7609,7 @@
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
   "fraction_read_source": "texts/stats.json, from chains_all.json and keys_eye/*.json: signs of the ciphers answered in full (by the compiler, or for 12v.8/12v.11 by an external text; 30v.7 by the key from its clear line and then the compiler) over all signs of the documents (by-eye counts); ciphers answered in part counted as unread",
-  "fraction_read": 0.9916,
+  "fraction_read": 0.995,
   "verification": [
    "contemporary decipherment",
    "key confirms",
@@ -7567,8 +7631,8 @@
    {
     "who": "dudout",
     "role": "verification",
-    "covers": "98v.10 (proposed reading)",
-    "note": "Check of the proposed reading in PR 1184, 3 Dec 2026, with a separate Claude session that transcribed the four lines blind: signs, groups, metre and rhyme confirmed; رثّت rejected on the rhyme; S15 and S17 left open. Another model's review, no Arabist.",
+    "covers": "98v.10",
+    "note": "Check of the reading as proposed (S15 and S17 open) in PR 1184, 3 Dec 2026, with a separate Claude session that transcribed the four lines blind: signs, groups, metre and rhyme confirmed; رثّت rejected on the rhyme; S15 and S17 left open. Another model's review, no Arabist.",
     "date": "2026-12-03",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1184",
     "published": false
@@ -7587,11 +7651,6 @@
     "item": "1r.2 verse 2 (f. 1r l.4-7, signs 4.12-7.9, 36 of 76 signs)",
     "blocker": "illegible",
     "detail": "Verse 1 is read. Verse 2 has no written plaintext, the red letters over about a quarter of its signs are gone or reduced to dots on the only online image, and nine of its signs are shapes verse 1 does not use. Catalogue 3938."
-   },
-   {
-    "item": "98v.10 (f. 98v, 51 signs)",
-    "blocker": "no-key-material",
-    "detail": "No written solution: the verse is given in a full and a shortened form on f. 99r and the cipher fits neither. A model search proposed a text for all 51 signs (3 Dec 2026, reading_98v.10.md), checked as to signs, groups, metre and rhyme by Dudout's model session; not adopted: S15 (خ, ص or س) and S17 (ث or د) are unresolved, five shapes occur once, the Arabic has had no Arabist, and no outside copy is known. Catalogue 3942."
    }
   ],
   "texts": [
@@ -7969,8 +8028,8 @@
      "translation_0198_0217.md"
     ],
     "language": "ar",
-    "state": "read in part",
-    "read_share": 0.9647,
+    "state": "read",
+    "read_share": 1.0,
     "reading_review": {
      "grade": "B",
      "by": "Claude (model), translation pass over every chain",
@@ -7979,7 +8038,7 @@
      "independent": false,
      "note": "Every plaintext was read as sentences and translated into English; readings are model readings checked on the master TIFFs; no human Arabist has checked them; doubtful words are marked [?]."
     },
-    "summary": "Ff. 97r-106r: three red-glossed pieces, the maqlub (letter-reordering) cipher of the nazir of Qatya with the compiler's mention of 'my book Miftah al-kunuz' (102v-103r), and a riddle in deliberately odd words (105v); neither candidate for 98v.10 fits its repeated groups, and no substitution key was recovered. The last cipher in the volume (106v) has its own page."
+    "summary": "Ff. 97r-106r: three red-glossed pieces, the maqlub (letter-reordering) cipher of the nazir of Qatya with the compiler's mention of 'my book Miftah al-kunuz' (102v-103r), and a riddle in deliberately odd words (105v); 98v.10 is deciphered from the ciphertext: a four-line joke about an old fur, with two single signs inferred; the verse on f. 99r that follows it is another text. The last cipher in the volume (106v) has its own page."
    }
   ],
   "key_file": [

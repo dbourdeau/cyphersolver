@@ -120156,64 +120156,6 @@
    "outcome": "attempted, open"
   },
   {
-   "id": 3942,
-   "counted": true,
-   "year": 1360,
-   "date": "text c. 1330-1361 (a cipher in the volume dates after Safar 760/1359); copy 15th c. per Penn ('14--')",
-   "title": "Cipher that matches neither form of its verse: Penn LJS 51, f. 98v",
-   "correspondents": "unnamed correspondent -> the compiler (very probably Taj al-Din Ibn al-Durayhim)",
-   "place": "Mamluk Syria or Egypt (the circle of the Cairo chancery)",
-   "language": "Arabic",
-   "region": "Other",
-   "period": "unknown",
-   "shelfmark": "University of Pennsylvania, Kislak Center, LJS 51, f. 98v l.10-13 (OPenn image 0084_0201)",
-   "folio_note": "f. 98v, lines 10-13: 51 signs in 12 groups of numeral-like glyphs; the count fits the shortened verse on f. 99r (50 letters, 12 words) but the group lengths match neither form, a 5-sign group repeats, and a letter-by-letter test fails.",
-   "cls": "B",
-   "status": "Answered only in part: the verse written after it does not fit letter by letter (targets/ljs51corpus/chains_0198_0217.jsonl, 98v.10). Proposed reading, not adopted (4 Dec 2026): four lines of short rajaz found by a model-run search and checked by a second model session directed by Brice Dudout, with S15 and S17 unresolved and no Arabist check; the entry stays open (targets/ljs51corpus/reading_98v.10.md).",
-   "why": "The compiler's own verse does not decode it: possibly a rearranged text. Short, single-use alphabet.",
-   "importance": 2,
-   "solvability": 1,
-   "difficulty": 5,
-   "score_note": "Very short ciphertext in an alphabet used nowhere else in the volume.",
-   "verify": "Re-read the signs on the master TIFF and test against the volume's solved alphabets and any verse on neighbouring leaves.",
-   "links": [
-    {
-     "label": "OPenn LJS 51",
-     "href": "https://openn.library.upenn.edu/Data/0001/html/ljs51.html"
-    },
-    {
-     "label": "f. 98v, master TIFF",
-     "href": "https://openn.library.upenn.edu/Data/0001/ljs51/data/master/0084_0201.tif"
-    }
-   ],
-   "seen": "image",
-   "source": "Penn LJS 51 corpus work, targets/ljs51corpus/ (28 Nov 2026)",
-   "access": "online",
-   "vetting": {
-    "date": "2026-11-28",
-    "by": "Claude (cyphersolver session, LJS 51 corpus work in targets/ljs51corpus/)",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "OPenn master TIFF https://openn.library.upenn.edu/Data/0001/ljs51/data/master/0084_0201.tif (2339 x 2959 px), read at 2-3x",
-     "extent": "f. 98v, lines 10-13: 51 signs in 12 groups of numeral-like glyphs; the count fits the shortened verse on f. 99r (50 letters, 12 words) but the group lengths match neither form, a 5-sign group repeats, and a letter-by-letter test fails.",
-     "cipher": "Numeral-like glyphs (3, crossed double bar, 6-hook) with dividers; the offered verse does not fit."
-    },
-    "prior_art": {
-     "decode": "Not on DECODE: none of the 10,106 DECODE record summaries (dumped 27 Nov 2026) is Arabic, Mamluk, Penn or Schoenberg.",
-     "tomokiyo": "No LJS 51 entry in Cryptiana (unsolved.htm, crypto.htm, GL.htm), per the 15 Nov 2026 sweep and the 27 Nov prior-art search.",
-     "lasry": "No LJS 51 item in Lasry's lists or pages (search of 27 Nov 2026).",
-     "edition": "No edition or study of LJS 51 known: Penn TEI, Digital Scriptorium DS738, the Schoenberg Database (three records), Penn's facsimile; the Mrayati et al. edition of Ibn al-Durayhim's Miftah (Arabic vol. 1, 1987) does not mention the manuscript.",
-     "literature": "Web searches in English and Arabic; Voynich Ninja thread 4685 (glyph comparison only); Qalqashandi, Subh 9:229-232; Mrayati Arabic vols. 1-2 and Mir Alam 2018: nothing on this block (research/ljs51_pass/prior_art.md, targets/ljs51corpus/prior_art_2.md)."
-    },
-    "key_check": "The compiler's verse (both forms) was tried as known plaintext and fails; no other key known.",
-    "duplicates": "Searched catalogue.json and research/leads.json for LJS 51 and the folio: only no. 2882 (f. 106v, read and removed). Not on DECODE. The 211 chain records of targets/ljs51corpus/chains_all.json list this block once."
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "penn"
-  },
-  {
    "id": 3951,
    "counted": true,
    "region": "Other",

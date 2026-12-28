@@ -1,8 +1,8 @@
 # LJS 51, chains 97r.1 to 106v.6 (images 198-217): English translation
 
-Source: `chains_0198_0217.jsonl` only (master-TIFF readings), with `targets/qaysarani1350/reading.md` and
+Source: `chains_0198_0217.jsonl` (master-TIFF readings), `reading_98v.10.md` for 98v.10, and `targets/qaysarani1350/reading.md` and
 `translation_en.md` for 106v.6, as the record directs. The range has 24 chains. Twenty-two have a plaintext on the page;
-98v.10 has one that does not fit its cipher, and 106v.6 has none (the volume as photographed breaks off). Seven things
+98v.10 is read from its key, since the verse that follows it is another text, and 106v.6 has none (the volume as photographed breaks off). Seven things
 need a word before they are read:
 
 - **Red glosses.** Three chains (97r.1, 97v.2, 97v.9) carry one red Arabic letter over every sign; in all three the red
@@ -10,8 +10,8 @@ need a word before they are read:
 - **102v.11 is not a sign cipher.** It is written in ordinary Arabic letters, as a *maqlub* ("inverted") text: each word
   is written as its even-position letters in order, then its odd-position letters in reverse, and the words are run
   together and re-spaced so that the result looks like a substitution. The rule and a worked example are under the chain.
-- **98v.10 is answered only in part.** The page gives the verse in a full and a shortened form ("if the middle is dropped,
-  there remains"), but the cipher fits neither: it may encode a rearranged text. Both forms are translated.
+- **98v.10 is read from its key** (27 Dec 2026), not from a written solution: the verse on 99r, in a full and a shortened form
+  ("if the middle is dropped, there remains"), fits neither its groups nor its repeats and is another text. All are translated.
 - **106r.11** is given in the cipher's own spelling, which fits the signs exactly; the page's plaintext is shorter by four
   letters. The compiler's remark on the jim/ha misreading (aflajtu / aflahtu) is translated under it.
 - **106v.6** has no plaintext in the manuscript. Its reading and translation are the project's, from
@@ -45,7 +45,7 @@ Places: Alexandria (99r-99v), the Quwayq, river of Aleppo (102r), Qatya (102v). 
 | 97v.9 | 97v | high | high |
 | 98r.2 | 98r | high | medium |
 | 98r.13 | 98r-98v (plaintext 98v) | high | high |
-| 98v.10 | 98v (plaintext 99r) | medium-high; cipher fits neither form (answered in part) | medium |
+| 98v.10 | 98v (from the key; the 99r verse is another text) | medium-high; two single signs inferred | medium |
 | 99r.10 | 99r-99v (plaintext 99v) | high | high |
 | 99v.13 | 99v-100r (plaintext 100r) | high | high |
 | 100r.8 | 100r (plaintext 100v) | high | high |
@@ -182,37 +182,38 @@ it writes as one group over the line end (record). Poet: not stated; the tribe i
 **Technique note:** 98r l.12: "then he wrote to me, may God let Islam and the Muslims enjoy his life"; 98v l.6: "I solved
 it and sent it, and it is".
 
-## 98v.10 (cipher 98v l.10-13; the two forms of the verse 99r l.2-3 and 99r l.5-6)
+## 98v.10 (cipher 98v l.10-13; no written solution in the volume as bound)
 
-**Arabic (record), full form (99r l.2-3):**
-حديث قديم زوى نشر اريج شذا مندل عاطر / فحرك لي ساكنا كامنا خفوق على قلبي الطاير
+**Arabic (from the key, keys_eye/98v.10.json):**
+لي فروة لم أرضها / طولا جعلت عرضها / عتيقة دبرتها / فاعجب ورثت أرضها
 
-**Arabic (record), shortened form (99r l.5-6):**
-حديث قديم زوى شذا المندل العاطر / فحرك لي ساكنا على قلبي الطاير
+**English:**
+- I have a fur that did not please me;
+- I turned its width to length.
+- An old one, I made it do:
+- now marvel, I have inherited its land!
 
-**English (full form):**
-- An old story gathered in (zawa) the spreading (nashr) of the fragrance,
-- the scent of perfumed sandalwood (mandal),
-- and stirred in me something still and hidden,
-- a throbbing (khufuq) over my fluttering heart.
+**Metre:** short rajaz, two feet to the line, rhyme a a b a (-ḍahā).
 
-**English (shortened form):**
-- An old story gathered in the scent of the perfumed sandalwood,
-- and stirred in me what was still, over my fluttering heart.
+**Note:** The last two lines also read as a joke in the law of slavery: "a freedwoman ('atiqa) whom I had promised
+her freedom at my death (dabbartuha): now marvel, I have inherited her land". The joke is that the master who makes that promise
+normally dies first. أرض is the ground of a cloth as well as land, and أرضها in lines 1 and 4 is a pun (from رضي, then the
+noun). The puns are this project's reading, by analogy with Ibn Nubata's epigram on a patched jubba (reading_98v.10.md). The words
+دبرتها and ورثت each rest on a sign that occurs once and are inferred. No Arabist has checked the text or the translation.
 
-**Metre:** not scanned.
+**Technique note:** 98v l.9: "and of what I wrote to him, may God make his shade ample, of my difficult verse". The verse that
+now follows on 99r is another text, whose cipher is not in the volume; it is translated here for the record.
 
-**Note:** "of my difficult verse", the compiler says. Its device is that the verse still stands when its middle words
-(نشر اريج, كامنا خفوق) are dropped, like the optional words of 94v.5. The master solved it, wrote it out and sent it,
-and the page gives both forms. But the cipher does not fit either (record): its 51 signs and 12 groups match the count
-of the shortened form but not its group lengths, it repeats one five-sign group exactly where neither form repeats a
-word, and a letter-by-letter test fails forwards and backwards. The record suggests a rearranged text or a different
-text of about 51 letters, and leaves it open. زوى ("folded up, gathered in") is as written; I am not sure of the image
-(روى, "told", would make the story "tell" of the scent). كامنا خفوق is read on the master; خفوق may carry tanwin
-(record). The answer stands as partial. Poet: the compiler.
+*The 99r verse, full form (99r l.2-3):* حديث قديم زوى نشر اريج شذا مندل عاطر / فحرك لي ساكنا كامنا خفوق على قلبي الطاير
 
-**Technique note:** 98v l.9: "and of what I wrote to him, may God make his shade ample, of my difficult verse"; 99r l.1:
-"he solved it, wrote it out and sent it"; 99r l.4: "if the middle is dropped, there remains".
+> An old story gathered in the spreading of the fragrance, the scent of perfumed sandalwood, and stirred in me something still
+> and hidden, a throbbing over my fluttering heart.
+
+*Shortened form (99r l.5-6):* حديث قديم زوى شذا المندل العاطر / فحرك لي ساكنا على قلبي الطاير
+
+> An old story gathered in the scent of the perfumed sandalwood, and stirred in me what was still, over my fluttering heart.
+
+99r l.1: "he solved it, wrote it out and sent it"; 99r l.4: "if the middle is dropped, there remains".
 
 ## 99r.10 (cipher 99r l.10-13, 99v l.1-3; plaintext 99v l.5-8)
 
@@ -827,7 +828,7 @@ None of these readings has been changed above; each is a suspicion for the next 
    the piece as sent. Moderate for the sense, weak as a copying error.
 7. **105v.6** عبيص (عويص?), النجمت (ألجمت?), ولا الست (not understood), and العكروا, whose -وا the compiler says was added to
    hide the text. Open; the start of 106r l.7 is lost in a paper repair (physical).
-8. **98v.10** the cipher fits neither the full nor the shortened verse (record); زوى (روى?), كامنا خفوق. Open.
+8. **98v.10** دبرتها and ورثت each hang on a sign that occurs once. In the separate verse of 99r: زوى (روى?), كامنا خفوق. Open.
 9. **101v.2** دشا (page) for رشا (cipher grouping 4+2+3; record). Weak.
 10. **102r.1** اذجا وزحده: the space is in the wrong place on the page (record). Weak (spacing only).
 11. **100r.8** ولما فه for ولم افه (spacing only; the cipher groups 3+3; record). Weak.
