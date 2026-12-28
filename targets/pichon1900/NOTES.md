@@ -10,10 +10,10 @@ Two cipher telegrams sent on **4 June 1900** by Stephen Pichon, French Minister 
 
 ## Key provenance and verification
 
-- **Base codebook (156 entries)**: George Lasry, *The WWI Cipher Repository* (`https://www.ww1ciphers.com/code/french-diplomatic-1900`), who reconstructed 154 System 1 word groups plus `9156` (*Ta-kou*) and `9597` (*Tché-fou*) from a contemporary French copy of the 30 May 1900 Tientsin telegram (`PAAA RZ 201/18309`, images 131–132) and parallel French Yellow Book texts (`Documents diplomatiques: Chine, 1899–1900`, Nos. 36–39, 41, 50, 52, 57, 61).
-- **Newly verified entry (1 entry)**: `3303` = *et que le*, directly attested verbatim in both `img473` (pos. 27) and `img475` (pos. 27) by *Documents diplomatiques français (1871–1914)*, 1re série, Tome XVI, T. 149 (5 June 1900, parallel to Yellow Book No. 41): *"avec les lignes chemin de fer et télégraphe coupées, **et que le** gouvernement insurrectionnel peut devenir maître de la capitale."*
+- **Base codebook (156 of 157 entries in `key.tsv`)**: George Lasry, *The WWI Cipher Repository* (`https://www.ww1ciphers.com/code/french-diplomatic-1900`), who reconstructed 154 System 1 word groups plus `9156` (*Ta-kou*) and `9597` (*Tché-fou*) from a contemporary French copy of the 30 May 1900 Tientsin telegram (`PAAA RZ 201/18309`, images 131–132) and parallel French Yellow Book texts (`Documents diplomatiques: Chine, 1899–1900`, Nos. 36–39, 41, 50, 52, 57, 61).
+- **Newly confirmed entry (1 of 157 entries in `key.tsv`)**: `3303` = *et que le*, directly attested verbatim in both `img473` (pos. 27) and `img475` (pos. 27) by *Documents diplomatiques français (1871–1914)*, 1re série, Tome XVI, T. 149 (5 June 1900, parallel to Yellow Book No. 41): *"avec les lignes chemin de fer et télégraphe coupées, **et que le** gouvernement insurrectionnel peut devenir maître de la capitale."* Thus 156 of 157 entries in `key.tsv` are George Lasry's, and `3303 = et que le` is the 1 newly confirmed entry.
 - **Historical corroboration**: Baron Albert d'Anthouard (First Secretary of the French Legation in Peking), *La Chine contre l'étranger : Les Boxeurs* (Paris, 1902), p. 27, independently summarizes the exact 4 June decision (*"remettre aux amiraux le soin de prendre toutes les décisions que comportera la situation et de délivrer éventuellement Pékin"*).
-- **Statistical control (`control.py`)**: Fitted-table permutation control (5,000 random shuffles of the 157 codebook values scored on an independent French word-bigram LM from Anthouard 1902 pp. 61–200). Explicitly a fitted-table control, not a blind test.
+- **Statistical control (`control.py`)**: Fitted-table permutation control (5,000 random shuffles of the 157 codebook values scored on an independent French word-bigram LM from Anthouard 1902 pp. 61–200; `z = 6.11`, `0/5,000` exceedances). Explicitly a fitted-table control, not a blind test — and because 156 of 157 entries are Lasry's, it measures mostly Lasry's reconstructed table.
 
 ## Remaining gaps
 
@@ -26,7 +26,7 @@ Two cipher telegrams sent on **4 June 1900** by Stephen Pichon, French Minister 
 
 ## Transcription doubts
 
-The original PAAA archival scans (`PAAA RZ 201/18497, images 473–475`) are not publicly hosted online and were not inspected directly; all code groups follow George Lasry's published transcriptions on The WWI Cipher Repository (linked, not copied verbatim). In `img473` pos. 19–20 (`2957 3919`, *pouvons Pékin*) and `img475` pos. 18–20 (`2957 2373 3919`, *pouvons être Pékin*), the phrase *bloqués dans* from DDF T. 149 is absent from the cipher stream.
+The original PAAA archival scans (`PAAA RZ 201/18497, images 473–475`) are not publicly hosted online and were not inspected directly. The four-digit code groups in `decryption_473.txt` and `decryption_475.txt` are listed position by position from George Lasry's published transcriptions on The WWI Cipher Repository (`https://www.ww1ciphers.com/message/paaa-rz201-18497-img473` and `https://www.ww1ciphers.com/message/paaa-rz201-18497-img475`) with full attribution. In `img473` pos. 19–20 (`2957 3919`, *pouvons Pékin*) and `img475` pos. 18–20 (`2957 2373 3919`, *pouvons être Pékin*), the phrase *bloqués dans* from DDF T. 149 is absent from the cipher stream.
 
 ## Escalation
 
