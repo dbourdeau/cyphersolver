@@ -1,0 +1,204 @@
+{
+ "schema_version": 1,
+ "target": "bnfcopte70",
+ "title": "Two lines of cipher at the end of a Coptic Holy Week book, 1319 (Paris, BnF Copte 70)",
+ "documents": [
+  {
+   "id": "a",
+   "shelfmark": "Bibliothèque nationale de France, Copte 70, f. 334v",
+   "date": "Choiak 1036 of the Martyrs (November or December 1319)",
+   "year": 1319,
+   "country": "Egypt",
+   "route": "none (note in a book)",
+   "language": "Coptic (Bohairic)",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the page. Only the date below is in clear."
+   },
+   "length": {
+    "tokens": 52,
+    "distinct": 21,
+    "unit": "symbols",
+    "measured": true,
+    "file": "signs_only.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica btv1b100872043, view 343 (black-and-white microfilm)",
+    "image_quality": "fair",
+    "notes": "One sign rubbed out; eight more are settled by the word, not by shape alone. Checked by a blind second reading."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "symbol_kind": "letters",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "partial",
+  "summary": "The usual cipher of the Coptic scribes: each row of nine letter-numerals is reversed.",
+  "notes": "Epsilon has two forms, three strokes and a tall letter. Many letters are bent out of shape, so that the lines look like an unknown script. Three letters stand for themselves."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found. Amélineau (1890) says some of the letters seem secret and others are undecipherable; Chabot 1906, Delaporte 1910, Burmester 1933 and the survey of Delattre 2023 do not mention them.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Daniel Bourdeau asked for unsolved Coptic ciphertexts and pointed to unedited Bohairic colophons and marginalia; the work was done by Claude.",
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27",
+  "tools": [
+   "Gallica IIIF images"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "literature search",
+   "what": "The last and first written pages of about 145 digitised Coptic books in Paris viewed; two lines of odd signs at the end of Copte 70.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "key from source",
+   "what": "The usual table of the Coptic scribes tried: the first signs give 'for God's sake, remember me'.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "52 signs in two lines. The word for 'the sinner' runs over the line end and fixes the disguised signs for e, r, f, n, o and b.",
+   "result": "worked",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "reading",
+   "what": "The whole note read; last word first taken as 'with us'.",
+   "result": "worked",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "literature search",
+   "what": "Catalogues of 1890, 1906 and 1910, the edition of 1933 and the survey of 2023 searched: the lines are called secret in 1890, and no reading was found.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "A separate model session read the crops blind, with only the table: the same 52 signs and the same text, but 'to you' for the last word. The foot of one sign and the grammar favour it; corrected.",
+   "result": "worked",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "A claims review by a third model session, with the images and the catalogues, confirmed the text and the counts and had two signs of the last word added to the doubtful ones.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "first_break": true,
+  "method_basis": "The usual cipher of the Coptic scribes, known from many texts but not tied to these lines before, fits them without a change.",
+  "key_evidence": "The same key stands written out in another Paris book, Copte 77, f. 207r.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "The scribes' own table; written out in Copte 77, f. 207r."
+   },
+   {
+    "who": "amelineau",
+    "role": "historical research",
+    "date": "1890",
+    "note": "Noted the lines as secret letters and read the date."
+   },
+   {
+    "who": "delaporte",
+    "role": "historical research",
+    "date": "1910",
+    "note": "Described and dated the book in print."
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "a",
+    "label": "Copte 70, f. 334v, cipher lines",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.txt",
+    "translation": "translation.txt",
+    "language": "cop",
+    "state": "read",
+    "cipher_words": 10,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Raphael, probably the scribe, asks the readers to remember him and wishes them a reward from God. The line below, in clear, dates the note to Choiak 1036 of the Martyrs, late in 1319.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.6, the session that made the reading; not a person",
+     "date": "2026-12-27",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "Two complete sentences in ordinary Bohairic; confirmed by a blind second model reading."
+    }
+   }
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.txt: 10 of 10 words. One sign is rubbed out and eight are settled by the word they stand in.",
+  "gaps": []
+ }
+}

@@ -16,6 +16,7 @@ Work that became a target is written up in its own folder; this file records the
 | `louvre2406` | Four papyrus fragments in an unknown script, Louvre inv. 2406 (Pierret 1871) | not deciphered; transcribed twice, tested, in progress |
 | `berlinq474` | Berlin, Ms. or. quart. 474 f. 1r, two cipher lines in a Coptic psalmody; the language is Arabic | read in full: key from the plain text on the page |
 | `pischoihorol15` | Hamburg, Pischoi Horol. 15, a scribe's note of 1262 in Bohairic, one word left open by Burmester in 1975 | three more letters of the open word; name not identified |
+| `bnfcopte70` | Paris, BnF Copte 70 f. 334v, two lines at the end of a Holy Week book of 1319, "indéchiffrables" for Amélineau (1890) | read in full with the usual key: "remember me, the sinner Raphael" |
 | `berlino228` | Berlin, Ms. or. oct. 228 f. 12r, two lines of Arabic figures in a Bohairic hymn book | not deciphered; tested, in progress |
 
 ## How the search was done
@@ -33,6 +34,17 @@ Work that became a target is written up in its own folder; this file records the
 
 6. **The German catalogue of Oriental manuscripts, Coptic part** (VOHD XXI, vols. 1-7, 1975-2002 and later; open access at the Göttingen Academy, [volume 4](https://rep.adw-goe.de/handle/11858/2336)). Full text searched for *Kryptogr-, Geheimschr-, cryptogram, Zahlenschrift, Chiffre*:
    the last three rows of the table came from it. The Berlin and Hamburg scans are open (IIIF, public domain). The search finds only what the cataloguers name.
+
+7. **The bound Coptic books in Paris** (BnF, Copte). For about 145 digitised books the last five and the first two written views were fetched at 700 px (`openapi.bnf.fr`) and looked at on contact sheets, odd items enlarged.
+   Not whole books, and faint notes can be missed at that size. `bnfcopte70` came out of it. Also found:
+   - **Two pages with cipher keys.** Copte 77, f. 207r (view 210): the usual key in pairs after a Bohairic word list. Copte 26, f. 233v (view 237): two keys with Arabic headings, the usual one ("... of the church") and
+     *al-qalam al-musaqqaṭ*, in which each letter is written as the next one, with ϣ ϧ ϩ ϫ ϭ ϯ unchanged ("Amen" is ⲃⲛⲑⲝ). Delattre 2023, p. 195, has this type from BL Or. 3581 B (69), 1112, where the Coptic letters move too.
+     Delaporte's entries for the two books do not mention the keys.
+   - Copte 21, end: the owner's name ⲅⲉⲱⲣⲅⲓ in the usual cipher, already read by Horner (1905).
+   - Copte 66 view 166 and Copte 74 view 90 are plain alphabets; Copte 57, 58, 59, 69 and 73 have plain notes.
+   - Copte 43, views 268-271: strange words in Coptic letters with Arabic glosses. Not a cipher but the known Arabic and Old French phrase book (C. Aslanov, 2006).
+   - Copte 13, 44 and 68 end in blank leaves and bindings. Their last written pages were fetched as well: plain Coptic, no cipher.
+   - About 82,800 texts (papyri, inscriptions and other transcriptions) were searched for 35 common words in the shifted key: one hit, an accident.
 
 ## Tested and closed without a reading
 
@@ -58,8 +70,8 @@ M588 f. 31v (letters in pairs and in rows of about ten: a writing exercise, *ten
 
 ## Still open
 
-- **TT 367 (Paser), graffito 8**: Fathy and Magdi, *Journal of Coptic Studies* 25 (2023) 153, fig. 8. The bulletin *Christian Inscriptions from Egypt and Nubia* 11 (2023), no. 27, agrees that it may be cryptographic and says that one letter is missing from the printed text. The figure was not seen: the authors' copy at scholar.cu.edu.eg and the one on academia.edu are behind robot checks that a person has to clear.
-  A search listing gives the text in an old Coptic font as "qk yopx?", perhaps ⲑⲕ ⲯⲟⲡⲭ; in the usual cipher ⲑⲕ would be ⲁⲡ. Too short and uncertain to read without the figure.
+- **TT 367 (Paser), graffito 8**: Fathy and Magdi, *Journal of Coptic Studies* 25 (2023) 153, fig. 8, printed ϥⲕⲩⲟⲣⲭ? "(cryptographic?)". The figure was seen on 27 Dec 2026 (the user cleared the robot check). It shows seven signs: ϥ, ⲕ, ⲩ,
+  a C-shaped sign in a damaged patch, a sign like ⲩ or ⲕ, a three-stroke sign that the print leaves out, and a small raised cross. The usual key begins ⲓⲡⲭ, the shifted key ⲡⲓⲧⲣ if the fourth sign is ⲥ (Peter?), but neither goes on to the end. Unread; too short to prove a reading.
 - **Cairo CG 8224 and 8252** (Crum, *Coptic Monuments*, 1902, pp. 57, 62, [Internet Archive](https://archive.org/details/copticmonuments00crum_0)): ostraca with "cryptographic writing", no plate and no decipherment there. No later edition was searched for beyond Delattre 2023, which does not name them.
   CG 8224 has several cipher lines, but Crum prints only two of its signs. Of the one cipher line on CG 8252 he prints three bars, ⲑ, a cross-shaped sign, three bars, then a break: with the usual key ⲉⲁⲧⲉ[ (the cross taken as ⲯ = ⲧ) or ⲉⲁϯⲉ[ (taken as plain ϯ). Too short to test. Photographs from the Cairo museum are needed; 8224 is the better lead.
 - **Koptoo** (Munich, database of the Deir el-Bachit ostraca, with cipher entries such as O. DAN kopt 103): offline for security updates since October 2026. Check when it is back.

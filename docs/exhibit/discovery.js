@@ -55,7 +55,7 @@ export async function home(){
   const featured=$('.cards.featured')
   featured?.classList.add('x-editorial')
   const cover=$('.x-editorial .card:first-child img.thumb')
-  if(cover)cover.sizes='(min-width:950px) 88vw, 95vw'
+  if(cover)cover.sizes='(min-width:950px) 40vw, 95vw'
   for(const a of all('.featured a.card'))if(!$('img',a))a.prepend(make('span','x-cover',picture(data,slug(a.href))))
   for(const row of all('.findings li')){
     const a=$('a',row)
