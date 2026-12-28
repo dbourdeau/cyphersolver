@@ -1,0 +1,198 @@
+{
+ "schema_version": 1,
+ "target": "psrfinland1907",
+ "title": "Contacts of the Socialist Revolutionary Party in the garrisons of Finland, 15 December 1907",
+ "documents": [
+  {
+   "id": "strip",
+   "read": "read in part",
+   "shelfmark": "IISG Amsterdam, ARCH01038, inv. 743, images 111-113",
+   "date": "15 December 1907",
+   "year": 1907,
+   "country": "Russia",
+   "route": "not known",
+   "language": "Russian",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment known."
+   },
+   "length": {
+    "tokens": 402,
+    "distinct": 127,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://hdl.handle.net/10622/ARCH01038.743",
+    "image_quality": "unknown",
+    "notes": "Copied by the contributor's model; not compared with the scans here."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Fractions: the numerator is a letter of the keyword ЕЛИЗАВЕТА, the denominator counts from it in an alphabet of 28 letters, without going round.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "fractions",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 127,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "word_division": "partial",
+  "key_order": "alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found by the contributor or in the catalogue's vetting.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Lance Skarada directed the work. No person has compared the fractions with the scans.",
+  "tools": [
+   "shifted-alphabet solver of the contributor (Python)",
+   "decode.py"
+  ],
+  "models": [
+   "Antigravity (Gemini)"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Contributor: the 402 legible fractions copied from the scans.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "hill climbing",
+    "language-model scoring"
+   ],
+   "what": "Contributor: shifts of the rows found with a Russian letter model; they spell ЕЛИЗАВЕТА.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: own script gives the same text; no fraction goes past the end of the alphabet, and five rows reach it exactly. 50 of 62 words whole.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The shifts of the rows were found from the fractions alone and spell a keyword.",
+  "key_file": "key.tsv",
+  "key_evidence": "One keyword of nine letters serves all 402 fractions and gives Russian words, surnames and three towns of Finland.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "fraction_read": 0.8065,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 50 of 62 words straight from the key; 11 with a slip, one struck line not read.",
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "not applicable",
+   "notes": "No Russian model in lang/; the contributor reports 200 random keywords and 200 random alphabets, all below the reading."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "lskarada",
+    "role": "solution",
+    "date": "2026-12-28",
+    "note": "Key from the ciphertext alone, reading and translation. With Antigravity (Gemini); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4631"
+   },
+   {
+    "who": "lskarada",
+    "role": "transcription",
+    "date": "2026-12-28",
+    "note": "Copy of the strip. With Antigravity (Gemini); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4631"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-21",
+    "note": "Catalogue entry 11850."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Eleven words with a slip",
+    "blocker": "no-key-material",
+    "detail": "The key gives another letter, or a letter is missing; no second copy is known."
+   },
+   {
+    "item": "Struck line under Манди",
+    "blocker": "illegible",
+    "detail": "About five fractions."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "strip",
+    "label": "The strip, front and back",
+    "state": "read in part",
+    "language": "ru",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "cipher_words": 62,
+    "holes": 12,
+    "read_share": 0.8065,
+    "summary": "Contacts in the artillery and two regiments, and addresses and passwords in Tusby, Åbo and Tavastehus.",
+    "note": "50 of 62 words straight from the key; 11 with a slip; one struck line not read.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4631 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "A list, not sentences: units, towns, orderlies, a shoemaker and passwords read in full; the surnames have no control. The scans were not opened. No person has checked it."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked and the rights remain with the institute."
+ }
+}

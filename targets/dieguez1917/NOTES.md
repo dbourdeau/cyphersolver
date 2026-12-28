@@ -40,7 +40,7 @@ Four runs of the alphabet a to z, k and w included, over the numbers 1 to 100 (0
 | 53-78 | rstuvwxyzabcdefghijklmnopq |
 | 79-00 | lmnopqrstuvwxyzabcdefg |
 
-Every row is fixed by the texts; the fourth is used in 135 groups of 1633. The sheets do not name the key. It was in use at Saltillo in December 1917 and in Chihuahua in 1919, so it lasted at least two years. It is not the key of dieguez1916 (now in ahsedena1914, V, O, E, S).
+Every row is fixed by the texts; the fourth is used in 135 groups of 1633. The sheets do not name the key. It was in use at Saltillo in December 1917 and in Chihuahua in 1919, so it lasted at least two years. It is not the key of dieguez1916 (V, O, E, S).
 
 ## How it was found
 Bernardo Montalvo searched for the starting letters of the four rows on each telegram, scoring the output with Spanish letter sequences. The telegrams were found to share the same letters. No sheet has a decipherment.

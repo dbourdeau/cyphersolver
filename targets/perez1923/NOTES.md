@@ -47,3 +47,6 @@ Checked on 23 Dec 2026: this repository (targets, catalogue, research), its open
 
 ## Images
 CEHM's public viewer, no login. The footer says "Todos los derechos reservados"; no robots.txt and no terms of use were found (23 Dec 2026). The scans are linked, not copied.
+
+## Addition of 28 Dec 2026
+A letter of 18 May 1923, DCXXI.9.855.1, in the same alphabet with A = 18, is in [letter_1923-05-18/](letter_1923-05-18/README.md) (*decoded, not read*). The counts and the status above are not changed.

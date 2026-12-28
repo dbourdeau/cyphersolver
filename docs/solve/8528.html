@@ -52,14 +52,14 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 8528 · class C · priority 3.5 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 8528 · class C · priority 3.5 · attempted, open</p>
   <h1>Dispatch 1540, Nowoświęciany relay 1135</h1>
   <p class="sub">Relay 1134 addresses Litvinov and has 36420. The labels and body here differ. No attribution from the adjacent sheet. Dispatches 1499, 1576 and 1586 have different serials. No matching group sequence found in catalogue, leads or issue snapshot.</p>
   <dl class="facts">
     <dt>Date</dt><dd>1919-12-11</dd>
     <dt>Correspondents</dt><dd>PTG to OXE, principals unidentified</dd>
     <dt>Place</dt><dd>Nowoświęciany (now Švenčionėliai, Lithuania)</dd>
-    <dt>Language</dt><dd>Polish reception record, enciphered language unconfirmed</dd>
+    <dt>Language</dt><dd>Russian</dd>
     <dt>Held at</dt><dd>Central Military Archive (CAW), Division II NDWP, I.301.8.665, part 1, PDF pp. 94 · WBH scan, part 1, PDF pages 94. First surviving groups read as ayint akkke ussip.</dd>
     <dt>Images</dt><dd><a href="https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=94" rel="noopener">Archived WBH scan, page 94</a> · <a href="https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf" rel="noopener">WBH original PDF</a></dd>
   </dl>
@@ -83,26 +83,27 @@ THE CIPHER
   Date:           1919-12-11
   Correspondents: PTG to OXE, principals unidentified
   Place:          Nowoświęciany (now Švenčionėliai, Lithuania)
-  Language:       Polish reception record, enciphered language unconfirmed (expected)
+  Language:       Russian (expected)
   Held at:        Central Military Archive (CAW), Division II NDWP, I.301.8.665, part 1, PDF pp. 94; WBH scan, part 1, PDF pages 94. First surviving groups read as ayint akkke ussip.
   Images/records:
     - Archived WBH scan, page 94: https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=94
     - WBH original PDF: https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf
 
 WHAT IS KNOWN
-  Status: A typewritten five-letter stream follows a doubtful 28419. The close repeats the uncertainty and supplies 28418, numer 1540 and onze dezember 1919. Relay dated 14 December. No interlinear reading or paired clear copy identified for Dispatch 1540, Nowoświęciany relay 1135 on the inspected sheets. The WWI Cipher Repository Soviet transposition feature concerns German courier letters.
-  Outcome so far: not yet attempted by the project
+  Status: The 22-column order of chicherin1919no1499 applies (Lance Skarada, issue #4633, 28 Dec 2026). Decoded, not read, 20 of 64 words (targets/ptg1919no1540). A typewritten five-letter stream follows a doubtful 28419. The close repeats the uncertainty and supplies 28418, numer 1540 and onze dezember 1919. Relay dated 14 December. No interlinear reading or paired clear copy identified for Dispatch 1540, Nowoświęciany relay 1135 on the inspected sheets. The WWI Cipher Repository Soviet transposition feature concerns German courier letters.
+  Outcome so far: attempted, open: decoded, not read (targets/ptg1919no1540)
   Check first: Collate ayint akkke ussip against parallel intercepts and Polish solution files. Preserve the printed gaps. Test 418 positions under the final indicator before trying column orders from the Copenhagen traffic. The known 300-position grid of 1586 does not fit directly. Tried the 22-column order of 1499 and 20-column order of 1586 on a provisional 271-letter prefix using 418 cells. Neither gave a continuous reading. Unaligned gaps prevent exclusion.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/ptg1919no1540/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/ptg1919no1540/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/ptg1919no1540/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -121,7 +122,7 @@ STEPS
    numbers, unclear signs marked with ?. Keep the transcription as a file. It is worth sending even if nothing else works.
 5. If no key exists, identify the system (count the distinct symbols, tokens and repeats: simple or homophonic
    substitution, nomenclator with code words, syllabary, two-digit figures) and recover the key from the ciphertext
-   with a solver scored on a language model of the period (Polish reception record, enciphered language unconfirmed). In the clone, use the shared models in lang/
+   with a solver scored on a language model of the period (Russian). In the clone, use the shared models in lang/
    (from lang import lm; lm.load('&lt;model&gt;'), lm.best_language(text)) rather than building your own; add a corpus there
    if none fits. Before trusting a result, run the same solver on a control text you encipher yourself in the same
    system and at the same length. If it cannot solve the control, its output on the real letter means nothing.
@@ -142,7 +143,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/ptg1919no1540/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+8528&amp;target=catalogue+8528
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -160,10 +161,10 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>What is known</h2>
 
 
-<p><b>Status and prior art.</b> A typewritten five-letter stream follows a doubtful 28419. The close repeats the uncertainty and supplies 28418, numer 1540 and onze dezember 1919. Relay dated 14 December. No interlinear reading or paired clear copy identified for Dispatch 1540, Nowoświęciany relay 1135 on the inspected sheets. The WWI Cipher Repository Soviet transposition feature concerns German courier letters.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><b>Status and prior art.</b> The 22-column order of chicherin1919no1499 applies (Lance Skarada, issue #4633, 28 Dec 2026). Decoded, not read, 20 of 64 words (targets/ptg1919no1540). A typewritten five-letter stream follows a doubtful 28419. The close repeats the uncertainty and supplies 28418, numer 1540 and onze dezember 1919. Relay dated 14 December. No interlinear reading or paired clear copy identified for Dispatch 1540, Nowoświęciany relay 1135 on the inspected sheets. The WWI Cipher Repository Soviet transposition feature concerns German courier letters.</p>
+<p><b>Outcome so far.</b> attempted, open: decoded, not read (targets/ptg1919no1540)</p>
 <p><b>Check first.</b> Collate ayint akkke ussip against parallel intercepts and Polish solution files. Preserve the printed gaps. Test 418 positions under the final indicator before trying column orders from the Copenhagen traffic. The known 300-position grid of 1586 does not fit directly. Tried the 22-column order of 1499 and 20-column order of 1586 on a provisional 271-letter prefix using 418 cells. Neither gave a continuous reading. Unaligned gaps prevent exclusion.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ptg1919no1540/NOTES.md" rel="noopener">targets/ptg1919no1540/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/ptg1919no1540" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -186,7 +187,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=b08e1425"></script>
+<script src="catalogue-data.js?v=4ff5f7b5"></script>
 <script src="site.js?v=9e65eb37"></script>
 </body>
 </html>

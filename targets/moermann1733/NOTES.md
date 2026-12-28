@@ -88,6 +88,56 @@ The protocol was hashed before any count (`verification/PROTOCOLE.md`, `PROTOCOL
 
 The third line rests on 29 of the 191 tested additions; the others are not tested by it. On these pages the unchanged key of `moermann1735` gives 135 sure and 44 probable words of 291, the new key 135 and 64.
 
+## Late 1731 (Wien 196/2 and 197)
+
+Status: decoded, not read. 1010 cipher words: 624 sure (61.8 %), 274 probable, 5 supplied, 107 open; sure and probable together 88.9 %. **The French is well under 95 %, even with the probable words.** These words are not in the counts at the head of this file. `key.tsv` is applied unchanged; nothing in it comes from 1731.
+
+Drafts of Mörmann to Count Törring, without words of the time above the numbers: Wien 197 (lead 12907, https://www.gda.bayern.de/mets/0739aff4-0611-4096-8691-6a240eb3c407), images 62-65, 142-147, 150-153, 206-211, from 26 September to November 1731; Wien 196/2 (lead 12906, https://www.gda.bayern.de/mets/d22cf328-4793-411a-bab4-45bc780d8a30), images 18-22, 24, 25, 65, December 1731. The German passages of the same volumes are in the small code, see `../moermann1731/NOTES-late-1731.md`.
+
+**Test.** The same score as in "Control" above, 2,000 keys shuffled inside each grade:
+
+| Lot | Numbers | With a value | Rank, all grades | z | Rank, grades A and B only | Pass mark (rank 1 of 2,001, z at least 3) |
+|---|---|---|---|---|---|---|
+| Wien 197, images 62-63 | 72 | 61 | 1 | 4.02 | 31 | met; not with A and B alone |
+| Wien 197, images 64, 143, 147, 151, 207, 211 | 350 | 294 | 1 | 5.99 | 1 | met |
+| Wien 196/2, image 19 right | 54 | 50 | 1 | 3.14 | 19 | met; not with A and B alone |
+| **Wien 197, image 65** | 53 | 47 | **60** | 1.90 | 12 | **not met** |
+| Wien 197, images 142, 144-146 | 193 | 166 | 1 | 5.11 | 2 | met; with A and B alone second of 2,001 |
+| Wien 197, images 150, 152, 153, 206, 208-210 | 457 | 399 | 1 | 5.52 | 1 | met |
+| Wien 196/2, images 18, 20-22, 24, 25, 65 | 411 | 352 | 1 | 5.55 | 1 | met; image 65 alone (48 numbers): rank 5 of 201, z 1.97 |
+
+**Image 65 of Wien 197 fails the pass mark.** Its words are given with that warning. Two texts, images 62-63 of Wien 197 and image 19 right of Wien 196/2, do not pass with the values of grade A and B alone; for them the support rests in part on grade C and D. Images 142-146 come second of 2,001 with A and B alone, so by the strict rule they do not pass that way either.
+
+Protocol, keys and programs were hashed before the numbers were copied (`FREEZE-0.txt`), and each copy before a program applied the key (`FREEZE-1.txt` to `FREEZE-7.txt`). These are local hashes, with no outside time stamp. Each lot was tested once. In `FREEZE-0.txt` two folder names of the working computer are cut from the paths of the corpora; the hashes are as they were.
+
+**Not blind.** One agent made our copy, knew some values from the older folders and, for the last lot, much of the key. A second copy without the key covers 17 of the texts ([DISAGREEMENTS.md](../moermann1731/verification/late-1731/DISAGREEMENTS.md)): 950 numbers against 941, 896 the same; ten places differ in a figure, the rest is notation. The other images stand in one copy. The tests stand on the copies as hashed, before the corrections. All files are in `../moermann1731/verification/late-1731/`, for both codes.
+
+| Volume | Piece | Cipher words | Sure | Probable | Supplied | Open | Share sure | With probable |
+|---|---|---|---|---|---|---|---|---|
+| 197 | A: images 62-63, 26 September 1731 | 40 | 26 | 12 | 0 | 2 | 0.650 | 0.950 |
+| 197 | B: images 64-65 | 55 | 43 | 8 | 0 | 4 | 0.782 | 0.927 |
+| 197 | C: image 142-146, Vienna, 24 September or November 1731 (month sign not settled) | 120 | 62 | 34 | 5 | 19 | 0.517 | 0.800 |
+| 197 | C': image 143 | 38 | 19 | 11 | 0 | 8 | 0.500 | 0.789 |
+| 197 | D: image 147 | 13 | 6 | 5 | 0 | 2 | 0.462 | 0.846 |
+| 197 | E: images 150-153, Vienna 17 November 1731 | 145 | 89 | 40 | 0 | 16 | 0.614 | 0.890 |
+| 197 | F: images 206-211, about 21-24 November 1731 | 297 | 185 | 81 | 0 | 31 | 0.623 | 0.896 |
+| 196/2 | G: image 19 right | 36 | 27 | 7 | 0 | 2 | 0.750 | 0.944 |
+| 196/2 | H: images 18 (four lines), 20-22, 24-25, Vienna 8 and 12 December 1731 | 235 | 146 | 68 | 0 | 21 | 0.621 | 0.911 |
+| 196/2 | I: image 65 right, beginning of a letter written after the 14th of a month | 31 | 21 | 8 | 0 | 2 | 0.677 | 0.935 |
+| both | together | 1010 | 624 | 274 | 5 | 107 | **0.618** | 0.889 |
+
+**In short.** Hartmann, who works for Bavaria in Vienna, asks for money and wants no one to know what he passes on. Count {Kuefstein} leaves the court of e.91 {without success}. A paper on an {alliance} between the Elector and France is offered. The {espion} at u.138 has a {cachet}, and *connu*, the usual informant, is to give his {chiffre}. This is talk reported by an envoy. Summaries: `reading/wien197-french_en.md`, `reading/wien196-2-french_en.md`.
+
+**Values.** `key.tsv` is not changed. Proposals and contradictions, "proposed, not validated", are in `verification/proposed-values-late-1731.tsv`. The most useful: O.117 *baron*, 21 *f*, 1350 *voy*. On image 142 of Wien 197 the clear word "detacher" is struck out and replaced by 382 1256 662, which supports *tac* and *her* (both grade C). Against the key: 484 (*eg*, not *éga*), 473, 756, and 1276 with one stroke. e.91, e.92, e.98, e.24, u.138, b.31, b.40 and b.55 stay open.
+
+**Prior work for these two volumes**
+
+- **In this repository** (main, pull requests, issues): the two volumes stand in `research/leads.json` (leads 12906 and 12907) and as a gap in `moermann1731`. We found no copy or reading of these pages.
+- **DECODE** (public record list, 28 Dec 2026, no account): no record for "Mörmann" or "Wien197". The first of eight pages for "Bavaria" (154 records) and the first page for "1731" and "Gesandtschaft" show nothing of this legation; the further pages were not opened.
+- **Cryptiana** (S. Tomokiyo): no title in the list of articles names Bavaria or this envoy. "Some German Ciphers: 1540-1815" has Bavarian ciphers of the 16th century and of the Napoleonic years, none of 1700-1745.
+- **Print:** a web search found no edition or decipherment of these drafts. It shows that M. Braubach, *Prinz Eugen von Savoyen*, vol. 4, cites reports of Mörmann of 1730 and 1731. We could not open those notes, so we do not know whether he used the same letters, perhaps in their deciphered form at Munich.
+- **Not searched:** the letters as received in Munich, where a decipherment may stand; Google Books in full text (it asked for a check that we are human, and we stopped); Rockinger and other printed studies of the Bavarian chancery; French and Austrian editions for 1731.
+
 ## Limits
 
 - The copies, the word division and the reading are by Claude agents. The word division was made with the reading in view and is the same for all three lines of the before-and-after table.

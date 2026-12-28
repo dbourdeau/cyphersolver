@@ -453,7 +453,7 @@ def run_two_receptions():
 
 
 MORE = {'9493': '6246', '9504': '6244', '9502': '6607', '9472': None, '9485': '6283', '9505': '6607', '9477': '6607', '6609': None,
-        '10618': '6283', '9484': None}
+        '10618': '6283', '9484': None, '9491': '9484'}
 FOLLOWUP = {**MORE, '9488': '6607', '9496': '6607', '9473': '6244',
             '9498': '6276', '9497': '6607'}
 
@@ -699,6 +699,37 @@ def more_streams(folder, fields):
         assert y[-2:] == ['srjae', 'otbia'] and z[20:25] == ['thihr', 'ihlsa', 'pkiyp', 'ovc?i', 'o?lsi']
         missing = {*range(38, 57), *range(88, 109), 122, *range(140, 147), 153, 156}
         return [aligned(typed, 999, losses), aligned(x + y + z + w, 999, missing)]
+    if ident == '9491':
+        s10, kr = fields['s10'], fields['krakow']
+        init = read_fields(folder / 'initial' / 'transcription.txt')
+        expected = list(init['s10'])
+        for row in rows(folder / 'collation.tsv'):
+            idx = int(row['group_idx']) - 1
+            # collation indices count the 192 body groups (after dropping -- and yiite at raw positions 42-43)
+            raw_i = idx if idx < 41 else idx + 2
+            assert expected[raw_i] == row['blind_first'] and row['blind_first'] != row['collated'], row
+            expected[raw_i] = row['collated']
+        assert s10 == expected and s10[41:44] == ['--', 'yiite', 'yised']
+        a = []
+        for i, g in enumerate(s10, 1):
+            if i in (42, 43):
+                continue
+            if g == 'ivseli':
+                a.append('?????')
+            elif g in ('tsoo.', 'anoe', 'oors'):
+                a.append(g.rstrip('.') + '?')
+            else:
+                assert len(g) == 5, (i, g)
+                a.append(g)
+        b = []
+        for i, g in enumerate(kr, 1):
+            b.append('?????' if g == 'mtii' else g)
+            if i == 49:
+                b.append('?????')
+            if i == 76:
+                b.extend(['?????'] * 96)
+        assert len(a) == len(b) == 192
+        return [''.join(a), ''.join(b)]
     assert ident == '9477'
     t = [g for i, g in enumerate(fields['s6'], 1) if i not in (20, 25, 36, 129, 130)]
     slot = t.pop(155)
@@ -711,12 +742,36 @@ def more_streams(folder, fields):
         if i in (63, 157):
             m.append('?')
         m.extend(['?'] * 14 if i == 158 else [g])
-    return [aligned(t, 998), aligned(m + ['?'], 998)]
+    s6_s, s10_s = aligned(t, 998), aligned(m + ['?'], 998)
+    # Third copy (CAW 653/2 p. 36, St. Rdt. Lwow): verify each placed field comes in order from [s_lwow]
+    # and satisfies >=3/5 letter match against s6/s10 or is bracketed double-missing f51=rileo.
+    st_rows = rows(folder / 'stations.tsv')
+    lwow_raw = list(fields['s_lwow'])
+    it = iter(lwow_raw)
+    c_fields = []
+    for fi, r in enumerate(st_rows):
+        cf = r['s_lwow']
+        c_fields.append(cf)
+        if set(cf) == {'?'}:
+            continue
+        L = len(cf)
+        found = False
+        for tok in it:
+            norm = tok[-L:] if len(tok) > L and tok.startswith('?') else tok[:L]
+            if len(norm) < L:
+                norm += '?' * (L - len(norm))
+            if norm == cf:
+                found = True
+                break
+        assert found, (fi + 1, cf)
+        hits = sum(1 for k in range(L) if cf[k] != '?' and cf[k] in (r['s6'][k], r['s10'][k]))
+        assert hits >= 3 or (fi == 50 and cf == 'rileo' and r['s6'] == '?????' and r['s10'] == '?????'), (fi + 1, cf, hits)
+    return [s6_s, s10_s, ''.join(c_fields)]
 
 
 def check_stations(folder, joined, copies):
     labels = {'9502': ('s6', 's10'), '6609': ('s22', 's9'), '9485': ('s10', 's3'),
-              '9505': ('ms', 's3'), '9477': ('s6', 's10')}
+              '9505': ('ms', 's3'), '9477': ('s6', 's10'), '9491': ('s10', 'krakow')}
     if folder.name not in labels:
         assert len(copies) == 1
         return
@@ -727,6 +782,8 @@ def check_stations(folder, joined, copies):
         span = slice(5*i, 5*i+5)
         assert int(row['field_1']) == i+1 and row['joint'] == joined[span]
         assert (row[left], row[right]) == (copies[0][span], copies[1][span])
+        if folder.name == '9477':
+            assert row['s_lwow'] == copies[2][span]
         pairs = [(a, b) for a, b in zip(row[left], row[right], strict=True) if '?' not in (a, b)]
         assert len(pairs) == int(row['common_letters'])
         assert sum(a != b for a, b in pairs) == int(row['disagreements'])
@@ -812,7 +869,11 @@ def followup_cells(ident):
     if sibling:
         assert order == keys[sibling]['readout_order_zero_based']
     else:
-        assert all(order != other['readout_order_zero_based'] for k, other in keys.items() if k != ident)
+        assert all(
+            order != other['readout_order_zero_based']
+            for k, other in keys.items()
+            if k != ident and other.get('same_order_as') != ident
+        )
     assert sorted(order) == list(range(key['width']))
     copies = followup_streams(folder)
     joined = ''.join(next((c for c in col if c != '?'), '?') for col in zip(*copies, strict=True))
@@ -861,18 +922,35 @@ def run_followup():
             end = b
             assert r['copy_a'] == copies[0][a:b]
             assert r['copy_b'] == (copies[1][a:b] if len(copies) > 1 else '')
+            if len(copies) > 2:
+                assert r['copy_c'] == copies[2][a:b]
             latin = r['latin']
             if latin and set(latin) == {'x'}:
                 assert len(latin) == b - a and r['strict'] == 'marker'
                 continue
             displayed.append(r['reading'])
-            assert not latin or len(latin) == b - a
-            supported = bool(latin) and all(c in {s[i] for s in copies} for i, c in enumerate(latin, a))
+            assert not latin or len(latin) == b - a or ident == '9491'
+            if ident == '9491':
+                no_dis = all(x == y or x == '?' or y == '?' for x, y in zip(copies[0][a:b], copies[1][a:b]))
+                supported = bool(latin) and len(latin) == b - a and no_dis and (copies[0][a:b] == latin or copies[1][a:b] == latin)
+            elif ident == '9477':
+                # Strict rule for added 3rd copy: preserve earlier 2-copy (s6, s10) exact words and count
+                # new words from s_lwow only when every letter has strict 2-of-3 majority / zero disagreement.
+                ab_ok = bool(latin) and all(c in {copies[0][i], copies[1][i]} for i, c in enumerate(latin, a))
+                maj_ok = bool(latin) and all(
+                    [s[i] for s in copies if s[i] != '?'].count(c)
+                    > max(([s[i] for s in copies if s[i] != '?'].count(v)
+                           for v in {s[i] for s in copies if s[i] != '?' and s[i] != c}), default=0)
+                    for i, c in enumerate(latin, a)
+                )
+                supported = ab_ok or maj_ok
+            else:
+                supported = bool(latin) and all(c in {s[i] for s in copies} for i, c in enumerate(latin, a))
             sure = supported and not (ident == '9473' and latin == 'sem')
             if ident in MORE:
                 assert r['status'] in ('exact', 'corrected', 'unread')
                 if r['status'] != 'unread':
-                    assert supported == (r['status'] == 'exact')
+                    assert supported == (r['status'] == 'exact'), (ident, a, b, latin, supported, r['status'])
                 sure = supported and r['status'] == 'exact'
             assert str(int(sure)) == r['strict'] and sure == ('[' not in r['reading'])
             read += int(sure)
@@ -911,23 +989,27 @@ def _latin_folders():
 
 def _cells(ident):
     if ident in FOLLOWUP:
-        _, a, *b = followup_cells(ident)
-        return a, b[0] if b else None
+        _, *copies = followup_cells(ident)
+        return tuple(copies)
     if ident in TWO_RECEPTIONS:
         return tuple(stream(HERE / ident / f'decryption_{which}.txt') for which in ('typed', 'manuscript'))
     plain = stream(HERE / ident / 'decryption.txt')
     second = stream(HERE / ident / 'copy_b' / 'decryption.txt') if (HERE / ident / 'copy_b').is_dir() else None
-    return plain, second
+    return (plain, second) if second else (plain,)
 
 
 def _poly():
     poly = {}
     for ident in _latin_folders():
-        plain, second = _cells(ident)
-        if second:
-            for i, (a, b) in enumerate(zip(plain, second)):
-                if a != '?' and b != '?' and a != b:
-                    poly[f'{ident}:{i}'] = [b]
+        copies = _cells(ident)
+        if len(copies) > 1:
+            for i, col in enumerate(zip(*copies)):
+                primary = next((c for c in col if c != '?'), None)
+                if primary is None:
+                    continue
+                alts = list(dict.fromkeys(c for c in col if c != '?' and c != primary))
+                if alts:
+                    poly[f'{ident}:{i}'] = alts
     return poly
 
 
@@ -937,7 +1019,7 @@ POLYPHONY = {}  # filled after TELEGRAMS is defined
 def mechanical():
     out = []
     for ident in _latin_folders():
-        plain, second = _cells(ident)
+        copies = _cells(ident)
         words = []
         for row in rows(HERE / ident / 'alignment.tsv'):
             a, b = int(row['start']), int(row['end'])
@@ -945,24 +1027,25 @@ def mechanical():
                 continue
             word = []
             for i in range(a, b):
-                v = plain[i] if plain[i] != '?' else (second[i] if second and second[i] != '?' else None)
+                v = next((c[i] for c in copies if c[i] != '?'), None)
                 word.append((f'{ident}:{i}', v))
             words.append(word)
         out.append((ident, words))
     return out
 
 
-def _bracket(latin, cells, alt):
-    """latin with every letter that does not stand in its cell (or the other copy's cell) in brackets."""
+def _bracket(latin, spans):
+    """latin with every letter that does not stand in any copy's cell in brackets."""
     import difflib
-    if len(latin) == len(cells):
-        bad = [x != c and x != o for x, c, o in zip(latin, cells, alt)]
+    primary = ''.join(next((c for c in col if c != '?'), '?') for col in zip(*spans))
+    if len(latin) == len(primary):
+        bad = [x not in col for x, col in zip(latin, zip(*spans))]
     else:
         bad = [True] * len(latin)
-        for i, j, n in difflib.SequenceMatcher(None, cells, latin, autojunk=False).get_matching_blocks():
+        for i, j, n in difflib.SequenceMatcher(None, primary, latin, autojunk=False).get_matching_blocks():
             for k in range(n):
                 bad[j + k] = False
-        for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, cells, latin, autojunk=False).get_opcodes():
+        for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, primary, latin, autojunk=False).get_opcodes():
             if tag == 'delete':                         # a cell the reading leaves out: mark its neighbours
                 for j in (j1 - 1, j1):
                     if 0 <= j < len(latin):
@@ -982,24 +1065,27 @@ def _bracket(latin, cells, alt):
 def reading():
     out = {}
     for ident in _latin_folders():
-        plain, second = _cells(ident)
+        copies = _cells(ident)
         words = []
         for row in rows(HERE / ident / 'alignment.tsv'):
             a, b = int(row['start']), int(row['end'])
-            cells = plain[a:b]
-            alt = second[a:b] if second else cells
+            spans = [c[a:b] for c in copies]
             if a == b:
                 continue                       # a word supplied with no cell: nothing for the key to give
-            if row['strict'] == 'separator':
-                words.append('x' if 'x' in (cells + alt) else '[x]')
+            if row['strict'] in ('separator', 'marker'):
+                words.append('x' * (b - a) if all('x' in col for col in zip(*spans)) else '[' + 'x' * (b - a) + ']')
             elif not row['latin']:
                 words.append('#' * (b - a))     # an unread stretch: one hole per cell
             elif ident in MORE and row['status'] == 'unread':
                 words.append('[' + row['latin'] + ']')
             elif ident in TWO_RECEPTIONS and row['latin'] == 'tavronskih':
                 words.append('[tavronskih]')
+            elif ident == '9491' and row['strict'] == '0':
+                words.append('[' + row['latin'] + ']')
+            elif ident == '6217' and row['strict'] == '0':
+                words.append('[' + row['latin'] + ']')
             else:
-                words.append(_bracket(row['latin'], cells, alt))
+                words.append(_bracket(row['latin'], spans))
         out[ident] = ' '.join(words)
     return out
 

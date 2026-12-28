@@ -34,7 +34,7 @@ Order 028 is known in two forms, which differ in the last two columns. This mess
 
 ## Transcription doubts
 
-- 18 of the 148 groups - read: as in the contributor's copy; David Oranchak's copy has another or an open figure in 73875, 20439, 31011, 18200, 18401, 56045, 09665, 61210, 01401, 37353, 20161, 55220, 48275, 85128, 07251, 33881, 24241 or 51588; checked: decode, not the sheet.
+- 18 of the 148 groups - read: as in the contributor's copy; David Oranchak's copy has another or an open figure in 73875, 20439, 31011, 18200, 18401, 56045, 09665, 61210, 01401, 37353, 20161, 55220, 48275, 85128, 07251, 33881, 24241 or 51588; checked: decode; all 18 compared with the sheet by Vincent Johansson with Google Gemini ([issue #4607](https://github.com/dbourdeau/cyphersolver/issues/4607), 28 Dec 2026): 12 as in the contributor's copy, 6 overwritten and left as they are, none changed. 51588 stands as written (the sense wants 57588, *также*): a slip of the period, not a misreading here. Not checked on the sheet by the review.
 - 0007 and 00110 - read: counters for 00075 and 00100, by their place; checked: decode.
 
 ## Remaining gaps

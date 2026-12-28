@@ -110,6 +110,12 @@
    "kind": "verification",
    "what": "Review re-implemented the table rule and the additives from the issue text and reproduced the contributor's decryption exactly; the rule also gives the bureau's Kursk table.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "reading",
+   "what": "Tarruck Wheeler (follow-up on issue #3608): groups ending in 33 read as two letters and a filler (571133 ль, 432633 ом under 310542; 275933 ин and 386233 ко under 245013 by the sense, with the cross-check of Помазкин in 9604); the typed copy checked again on the scan. Review: applied in rules.tsv and decode.py; 13 of 15 words.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -159,31 +165,36 @@
     "state": "read in part",
     "reading": "reading.md",
     "translation": "translation.md",
-    "cipher_words": 21,
-    "holes": 10,
-    "read_share": 0.52381,
+    "cipher_words": 15,
+    "holes": 2,
+    "read_share": 0.866667,
     "summary": "End of a message: the guard of the sugar factories unchanged; signed by the chief of staff of the 60th Division (Pomazkin); enciphered by Karpenko.",
     "reading_review": {
      "grade": "B",
-     "by": "Issue review of #3608 (AI agent, for the maintainers); not a person",
+     "by": "Follow-up review of #3608 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "date": "2026-12-24",
-     "note": "Short but clearly Russian: декабря сг, охрана сахзаводов без изменении, наштадив шесть …, помазкину врид военко[м], карпенко. 11 of 21 words read as the figures stand; the start is lost."
+     "date": "2026-12-28",
+     "note": "Short but clearly Russian: декабря сг, охрана сахзаводов без изменении, наштадив шесть ноль, помазкин, врид военком, карпенко. 13 of 15 words as the figures stand under rules.tsv; Помазкин and Карпенко rest on reading a final 33 as filler under 245013. The start is lost."
     },
-    "note": "Counted on reading.md: a word with any bracketed letter, a lost group or a garbled stretch is a hole; тчк and тире count as words; clear words are left out."
+    "note": "Counted on reading.md: a word with any bracketed letter, a lost group or a garbled stretch is a hole; fillers (|) are not words; clear words are left out."
    }
   ],
   "key_file": "key.json",
   "gaps": [
    {
-    "item": "Garbled and lost groups",
+    "item": "The name Рубо and the lost first group",
     "blocker": "workable",
-    "detail": "Other receptions of the same message in I.301.8.664/665 not yet collated; corrected figures count as holes because the keyword is rebuilt here."
+    "detail": "Other receptions of the same message in I.301.8.664/665 not yet collated; no list of the division's commissars checked."
+   },
+   {
+    "item": "The start of the message",
+    "blocker": "illegible",
+    "detail": "Missing on both copies."
    }
   ],
-  "fraction_read": 0.52381,
+  "fraction_read": 0.866667,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "11 of 21 cipher words in reading.md read as the figures stand (review count, 24 Dec 2026; garbled stretches in brackets count as one hole each; тчк counts as a word)."
+  "fraction_read_source": "13 of 15 cipher words in reading.md read as the figures stand (review count, 28 Dec 2026, after rules.tsv; the lost first group and the name Рубо are holes)."
  }
 }

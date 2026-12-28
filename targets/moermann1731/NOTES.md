@@ -108,7 +108,7 @@ Every probable, supplied or open word counts as a hole. "Sure" means that every 
 - values given from the context, and weak published values - blocker: workable; a page of 1731 with words above the numbers would confirm them. Brice Dudout reports one, Wien 195 image 040 (comment on #4416, 27 Dec 2026); it is not yet copied here.
 - a second, blind copy - blocker: workable.
 - the rest of Wien 196/1 - blocker: workable; outside images 128-170 only one image in four was looked at.
-- Wien 194, 195, 196/2 and 197 (March to December 1731) - blocker: workable; cipher without words above it was seen in all four, in this code and in the larger French one of `moermann1735`.
+- Wien 194, 195, 196/2 and 197 (March to December 1731) - blocker: workable; cipher without words above it was seen in all four, in this code and in the larger French one of `moermann1735`. **Since 28 December 2026** the drafts of Wien 196/2 and 197 in this code are decoded, not read: 728 of 866 cipher words sure, see [NOTES-late-1731.md](NOTES-late-1731.md).
 - letters as received in Munich - blocker: needs-physical-access; may carry a decipherment.
 
 ## Escalation

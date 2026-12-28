@@ -109,6 +109,12 @@
    "kind": "verification",
    "what": "Review: decoded with another script, the same text letter for letter; 40 of 69 words exact.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Vincent Johansson with Google Gemini compared the 16 groups where David Oranchak's copy differs with the sheet (issue #4607): 26368 is 86368 (line 7, group 2), as in Oranchak's copy; the other 15 unchanged. The review saw the group on the scan. 41 of 69 words exact.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -127,13 +133,13 @@
    "sender or date identified"
   ],
   "provenance": "contributed",
-  "fraction_read": 0.58,
+  "fraction_read": 0.594203,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading.md: 40 of 69 words exact in the output of the key.",
+  "fraction_read_source": "reading.md: 41 of 69 words exact in the output of the key.",
   "gaps": [
    {
-    "item": "29 of 69 words with a wrong, missing or supplied letter",
+    "item": "28 of 69 words with a wrong, missing or supplied letter",
     "blocker": "illegible",
     "detail": "Lost or wrongly received figures; only one copy is known."
    }
@@ -172,15 +178,15 @@
     "translation": "translation_en.md",
     "language": "ru",
     "cipher_words": 69,
-    "holes": 29,
-    "read_share": 0.58,
+    "holes": 28,
+    "read_share": 0.594203,
     "summary": "Zarkh to Lezhava: from August 1920 to 1 June 1921 purchases came to 380 million marks; 298 are paid, 82 remain. Stomonyakov brings the detailed statement.",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #4564 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-28",
-     "note": "The sense is clear and the sum agrees (298 + 82 = 380), but 29 of 69 words have a wrong or missing letter."
+     "note": "The sense is clear and the sum agrees (298 + 82 = 380), but 28 of 69 words have a wrong or missing letter (recounted 28 Dec 2026 after the fix of 86368, #4607)."
     }
    }
   ]

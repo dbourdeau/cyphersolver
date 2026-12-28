@@ -31,13 +31,15 @@ Made in the review, on another program and another language model: the search on
 ## Remaining gaps
 - enviaré, sí (one letter each) - blocker: no-key-material; the figures on the form do not give the letter
 
-## Left open in issue #3265 (closed as stale, 28 December 2026)
+## Other documents of the volume (issue #3265)
 
-These concern other documents of the same volume, not this telegram:
+These concern other documents of the same volume, not this telegram. All three points were answered by Bernardo Montalvo:
 
-- pp. 60 and 78, one text: a folder described as read from an existing decipherment (the letters over the groups of p. 60).
-- p. 81: a folder of its own, with the letters under the lines copied, and the date 15 February 1916 with a note.
-- the other cipher documents: the page, the type of cipher, and whether a translation covers the whole text.
+- pp. 60 and 78 are in [caracas1915](../caracas1915/NOTES.md), on main since 24 December 2026.
+- p. 81 is in [ahsedena1914](../ahsedena1914/NOTES.md) (files `316_1-p081`), on main since 24 December 2026.
+- the other cipher documents, by page, type and translation in the file: list of 28 December 2026 in issue #3265. By that list
+  pp. 15-17, 29-34, 36-38, 94, 101, 133, 146, 149 and 184 have an office translation, complete or nearly so except p. 146 (in
+  part); pp. 61-62, 95-96 and 159 are in galindo1915, aguilar1915 and carranza1915. The pages were not opened in the review.
 
 ## Escalation
 - [x] siblings - the cipher telegrams of the same volume that Montalvo lists (pp. 60, 61, 78, 81, 95) use other starting letters

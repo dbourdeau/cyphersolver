@@ -1,0 +1,5 @@
+# Protocol C
+1. The key was found by eye while reading the image of 791 (probable names after Señores; W=A S=E I=O), no search by program. It is the alphabet A..W (24 letters with K, Ñ) reversed, and 9 7 for X Z. This file is written after that and before the image of DCXXI.9.858.1 is opened.
+2. Held-out test: 858. Its cipher words are transcribed and hashed, then deciphered once with key.tsv unchanged.
+3. Score: share of cipher words that are, letter for letter, a Spanish word or a known name; and mean log bigram score of the letters. Witnesses: 200 random substitutions of the 24 letters, digits fixed. Pass if at least 70 % of the words are clean and no witness reaches the bigram score of the key.
+4. If 858 is in another system, it fails and is said so. On 791 the same bigram measure is given as a check, not as a test (the key was learned there). A second check on 791: hill climbing from random starts, to see whether the same key comes back, and the same climb on the text with its letters shuffled.
