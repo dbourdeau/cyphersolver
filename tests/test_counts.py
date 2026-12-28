@@ -92,7 +92,8 @@ class Years(unittest.TestCase):
     def test_numbers_that_are_not_the_documents_year(self):
         for cell, year in [('Arabe 2702: 16th century; Arabe 2718: 1052 H (1642-43)', 1550), ('found 2015', None),
                            ('undated (volume catalogued 16th century; 17th in Zellmann-Rohrer 2016)', 1550),
-                           ('c.1950s', 1955), ('17th c.', 1650), ('30 May 1893; 2 Jun 1893', 1893), ('c. 2600–1900 BCE', None)]:
+                           ('c.1950s', 1955), ('17th c.', 1650), ('30 May 1893; 2 Jun 1893', 1893), ('c. 2600–1900 BCE', -2600),
+                           ('9th c.', 850), ('c. 800', 800), ('Before 749 CE', 749), ('179–180 AD', 179)]:
             self.assertEqual(B.parse_year(cell), year, cell)
 
 
