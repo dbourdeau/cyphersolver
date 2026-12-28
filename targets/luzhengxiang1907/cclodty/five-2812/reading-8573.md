@@ -1,6 +1,6 @@
 # Catalogue 8573: reading, 28 Dec 2026
 
-Marks: plain = value fixed by a clear text beside the cipher (grade C in `key.tsv`); {x} = a hole: probable value (grade P), or a sure value on a doubtful figure (C? in the decryption); [x] = value from the sense and the place of the
+Marks: plain = value fixed by a clear text beside the cipher (grade C in `key.tsv`); {x} = a hole: probable value (grade P), or a value on a doubtful figure (C? or P? in the decryption); [x] = value from the sense and the place of the
 code in the book (or, in 8567 and 8568, from the printed clear text of the telegram); [?x] = doubtful; [1234] = no value. One code = one character. The punctuation is mine.
 
 敬[?悉]。{遵}[?鈔]先寄[5931]電。因[?和]外部{未}見[客]，先已[備]{文}[面]交{副}外部。祥。迥。

@@ -7,25 +7,25 @@ checked it. No person has. [VERIFICATION.md](VERIFICATION.md) says how it was ch
 
 For each telegram: `transcription-<n>.txt`, `decryption-<n>.txt` (unedited output of `decode.py`), `reading-<n>.md`, `translation-<n>.md`; for 8567 and 8568 also the
 printed clear text, `contemporary-<n>.txt`. `key.tsv` has the values used, with their source. `key_changes.tsv` has the proposed values with their basis; `decode.py` does
-not read it. `python3 decode.py --check` compares the files.
+not read it. `plate.tsv` is the second blind reading of two figures of 8568. `python3 decode.py --check` compares the files.
 
 ## Counts
 
 One code = one character = one word. **Sure**: a clear text stands beside the cipher (grade C of `../../key.tsv`, the merged pairs of PR #4461, or the print of 8568). Everything
-else is a hole, also a sure value whose code has a doubtful figure (`C?` in the decryptions). The states follow the README read bar and the remarks in `../../NOTES.md`.
+else is a hole, also a value whose code has a doubtful figure (`C?` or `P?` in the decryptions). The states follow the README read bar and the remarks in `../../NOTES.md`.
 
 | no. | received | characters | sure | probable | doubtful figure | by place and sense | doubtful | unread | sure share | state |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 8567 | 21 May 1907 | 15 | 14 | 0 | 0 | 1 | 0 | 0 | 93.3 % | read (short-text floor) |
-| 8568 | 23 May 1907 | 31 | 27 | 0 | 1 | 3 | 0 | 0 | 87.1 % | read in part |
-| 8570 | 20 Oct 1909 | 163 | 134 | 2 | 0 | 25 | 2 | 0 | 82.2 % | read in part |
+| 8568 | 23 May 1907 | 31 | 26 | 0 | 2 | 3 | 0 | 0 | 83.9 % | read in part |
+| 8570 | 20 Oct 1909 | 163 | 133 | 3 | 0 | 25 | 2 | 0 | 81.6 % | read in part |
 | 8571 | 23 Oct 1909 | 80 | 54 | 0 | 4 | 14 | 6 | 2 | 67.5 % | decoded, not read |
 | 8573 | 6 Jan 1910 | 26 | 15 | 0 | 4 | 3 | 3 | 1 | 57.7 % | decoded, not read |
 
 - 8570 is over 80 % and builds sentences from end to end, but many clauses still have a character that is known by place and sense only. The maintainers may grade it otherwise.
 - 8571 is over 60 %, but it has a hole in most clauses and places where the sense is open; 8573 is under 60 %. Both stay "decoded, not read".
 - Issue #4586 counted 136 sure characters in 8570 and called 8571 and 8573 "read in part". Both are corrected here: 必 (3502) and 地 (1730) are grade P in `../../key.tsv` and are
-  holes by the rule of the target. 地 would become sure with the quotation of 7157 in the open issue #4568 (Vincent Johansson). No other character depends on that issue alone.
+  holes by the rule of the target. 預 (7462) was counted as sure at first; since the second blind reading (`plate.tsv`) it is a hole too, because the last figure of its code is doubtful in 8568. 地 would become sure with the quotation of 7157 in the open issue #4568 (Vincent Johansson). No other character depends on that issue alone.
 - In 8567 今 餘 佳, and in 8568 又 預 敕 諭 頒 遲 陌, have no witness but the print of the same telegram. 8567 is read by the short-text floor, 8568 read in part. Both are printed in
   clear, so they are no test of the key.
 
@@ -63,8 +63,9 @@ No printed clear text of 8570, 8571 or 8573 was found. Searched: 清代軍機處
 
 ## Corrections proposed for the target
 
-- 8568 row 3 group 3 is **62349**, not 67349, and row 4 group 4 is **47463**, not 47468 (two copies made apart agree). So 預 = **7462** and 頒 = **7463**, not 7467 and
-  7468. In the book they then stand in stroke order: 項 7457, 預 7462, 頒 7463, 頓 7464, 領 7466. This also gives 預[備] in 8570.
+- 8568 row 4 group 4 is **47463**, not 47468 (two copies made apart and two blind readers agree): 頒 = **7463**, not 7468.
+- 8568 row 3 group 3 is not 67349. 6**2**349 is the best reading, but the figure is faint and stays doubtful (`plate.tsv`): 預 = 7462 is probable. No reader saw the 7 of 7467.
+  In the book the two then stand in stroke order: 項 7457, 預 7462, 頒 7463, 頓 7464, 領 7466. 7462 also gives good sense in 8570 (預備).
 - 8568 row 2 group 3 is 02241, not 02211: code 2419 for 洽. V3-206 has 2419 too, left out in #4387 as a slip for 2417 (V2-120, V5-025); twice the same figure may be more than a slip.
 - 3659 is **not 感** (proposal of #2596): 感 is 3661 beside five clear texts.
 - 0553: 備 (Jason Yao, from the quotation in 7157), not 催.
@@ -82,7 +83,7 @@ Groups that differ from the repository's transcriptions (`[ab]` = doubtful, firs
 
 - 8567, group 9: repository `76360`, here `7636?`
 - 8568, group 7: repository `02211`, here `02241`
-- 8568, group 11: repository `67349`, here `62349`
+- 8568, group 11: repository `67349`, here `6[23]349`
 - 8568, group 16: repository `47468`, here `47463`
 - 8568, group 20: repository `30300`, here `[38]0305`
 - 8568, group 22: repository `27900`, here `2[79]900`
@@ -127,7 +128,7 @@ Conflicts of order that remain: 戰 1965 after 戴 1962 (V2-182); 詫 6817 besid
 ## Credit
 
 The key is the work of Daniel Bourdeau, Andrew Beling, Craig Vander Galien, Luxia (#2596), Vincent Johansson (#4387, #4568) and Brice Dudout (#4461).
-The witnesses of every value are in `key.tsv`. The sure value is not yet in `../../key.tsv`, and comes from the merged pairs of PR #4461 or the printed clear texts, for 3 characters of 8567, 9 characters of 8568, 21 characters of 8570, 10 characters of 8571, 1 character of 8573.
+The witnesses of every value are in `key.tsv`. The sure value is not yet in `../../key.tsv`, and comes from the merged pairs of PR #4461 or the printed clear texts, for 3 characters of 8567, 8 characters of 8568, 20 characters of 8570, 10 characters of 8571, 1 character of 8573.
 All 243 codes of `parallels.tsv` were compared with the values used here: no conflict.
 In 8570 most values by place and sense were proposed first by Luxia (#2596) and Jason Yao (#2182): see the column "first proposed" in `key_changes.tsv`.
 New here: 既 1923, 客 1339, 貝 6361, the slips 本, 辦 and 云, the corrections above, and the doubtful 鈔, 詫異, 惶悚.

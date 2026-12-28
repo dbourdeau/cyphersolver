@@ -1,11 +1,11 @@
 # Catalogue 8570: reading, 28 Dec 2026
 
-Marks: plain = value fixed by a clear text beside the cipher (grade C in `key.tsv`); {x} = a hole: probable value (grade P), or a sure value on a doubtful figure (C? in the decryption); [x] = value from the sense and the place of the
+Marks: plain = value fixed by a clear text beside the cipher (grade C in `key.tsv`); {x} = a hole: probable value (grade P), or a value on a doubtful figure (C? or P? in the decryption); [x] = value from the sense and the place of the
 code in the book (or, in 8567 and 8568, from the printed clear text of the telegram); [?x] = doubtful; [1234] = no value. One code = one character. The punctuation is mine.
 
-歌悉。和會[條]約，畫押定有期[限]。在期[內]畫押者，應請批准；其[逾]期續願[補]押者，名[曰]入約，[祇]須[備]文並[附]入約文件，咨送和政府，不{必}批准。上次[補]押之陸{地}[戰][例]約，即未送批准[?本]，是其[例][也]。此次擬續押五約，[既]於期[內]未經畫押在先，即應照入約辦法辦理。如一並將批准本送[去]，和政府轉難接[受]。請將上年畫押三約預[備]批准本咨寄；其續押五約，查照入約辦法，如和[解]國際[紛][爭]約第九十三[條]第二[節]所[載][?辦]理。祥。魚。
+歌悉。和會[條]約，畫押定有期[限]。在期[內]畫押者，應請批准；其[逾]期續願[補]押者，名[曰]入約，[祇]須[備]文並[附]入約文件，咨送和政府，不{必}批准。上次[補]押之陸{地}[戰][例]約，即未送批准[?本]，是其[例][也]。此次擬續押五約，[既]於期[內]未經畫押在先，即應照入約辦法辦理。如一並將批准本送[去]，和政府轉難接[受]。請將上年畫押三約{預}[備]批准本咨寄；其續押五約，查照入約辦法，如和[解]國際[紛][爭]約第九十三[條]第二[節]所[載][?辦]理。祥。魚。
 
-Count by the README read bar: 163 characters; 134 sure (82.2 %), 29 holes: 2 probable, 0 with a doubtful figure, 25 by place and sense, 2 doubtful, 0 unread. State: read in part.
+Count by the README read bar: 163 characters; 133 sure (81.6 %), 30 holes: 3 probable, 0 with a doubtful figure, 25 by place and sense, 2 doubtful, 0 unread. State: read in part.
 
 | place | code | character | grade | basis |
 |---|---|---|---|---|

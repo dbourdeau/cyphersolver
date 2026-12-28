@@ -82,12 +82,12 @@ into `key.tsv`; with them 8570 has 125 of 163, 8571 55 of 80, 8573 17 of 26 and 
 | no. | received | characters | sure | probable | doubtful figure | by place and sense | doubtful | unread | sure share | state |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 8567 | 21 May 1907 | 15 | 14 | 0 | 0 | 1 | 0 | 0 | 93.3 % | read (short-text floor) |
-| 8568 | 23 May 1907 | 31 | 27 | 0 | 1 | 3 | 0 | 0 | 87.1 % | read in part |
-| 8570 | 20 Oct 1909 | 163 | 134 | 2 | 0 | 25 | 2 | 0 | 82.2 % | read in part |
+| 8568 | 23 May 1907 | 31 | 26 | 0 | 2 | 3 | 0 | 0 | 83.9 % | read in part |
+| 8570 | 20 Oct 1909 | 163 | 133 | 3 | 0 | 25 | 2 | 0 | 81.6 % | read in part |
 | 8571 | 23 Oct 1909 | 80 | 54 | 0 | 4 | 14 | 6 | 2 | 67.5 % | decoded, not read |
 | 8573 | 6 Jan 1910 | 26 | 15 | 0 | 4 | 3 | 3 | 1 | 57.7 % | decoded, not read |
 
-Counted texts (read or read in part), with 8572, 8569 and 8574: 232 of 273 words (85.0 %). 8567 (by the short-text floor) and 8568 (in part) are also printed in clear (PR #4461). For 8570 the maintainers
+Counted texts (read or read in part), with 8572, 8569 and 8574: 230 of 273 words (84.2 %). 8567 (by the short-text floor) and 8568 (in part) are also printed in clear (PR #4461). For 8570 the maintainers
 may prefer another state: it is over 80 %, but many clauses still have a character known by place and sense only. The table further down has the counts of 27 Dec 2026.
 
 ## Book
@@ -190,8 +190,8 @@ not read. 8571 is under 60 %; 8567, 8568 and 8573 are between 60 and 75 %, under
 - 8574: [補] 4888, [送] 6653, [第] 5873 (proposed) and 餘 7636 (probable) - blocker: workable; a parallel clear text with these codes; 4888 and 6653 are also in 8570
 - 8572: the day 江 2311 (probable) - blocker: workable; a parallel with 2311, or a settled order of the 水 zone
 - 8567: 續 (first figure not legible) - blocker: illegible; the printed clear text has 續
-- 8568: 駐 (sent as 6845), 洽 (2419), 到 (second figure unclear) and 畢 (last figure 3 or 8) - blocker: workable; the printed clear text has them; a second telegram with 2419 = 洽 would settle that code
-- 8570: 29 characters: 必, 地 (probable), 25 by place and sense, 本 and 辦 (slips) - blocker: workable; more parallel clear texts; the convention titles need a clear copy of a Hong telegram that names them
+- 8568: 駐 (sent as 6845), 洽 (2419), 到 (second figure unclear), 預 (7462, last figure faint) and 畢 (last figure 3 or 8) - blocker: workable; the printed clear text has them; a second telegram with 2419 = 洽 or 7462 = 預 would settle that code
+- 8570: 30 characters: 必, 地, 預 (probable), 25 by place and sense, 本 and 辦 (slips) - blocker: workable; more parallel clear texts; the convention titles need a clear copy of a Hong telegram that names them
 - 8571: 26 characters; 會, 約, 此 and 時 have a doubtful figure, 3543 (or 3573) and 0759 after 和外部 have no value, and the sense of codes 59-62 is open - blocker: workable; the Waiwubu files (保和會) at the Institute of Modern History, Academia Sinica, may have the clear text
 - 8573: 11 characters; codes 3, 5 and 8 have figures under brush strokes, 遵, 未, 文 and 副 a doubtful figure - blocker: illegible; the Waiwubu files may have the clear text
 - 8573 group 9 (three figures under tick marks) - blocker: illegible; two human shape sheets (LZ1, LZ2) applied, this group left open; the copy of 28 Dec 2026 has [0?]7141
@@ -225,8 +225,8 @@ not read. 8571 is under 60 %; 8567, 8568 and 8573 are between 60 and 75 %, under
 - V2-106 row 3 group 4 (parallel form, 43516) - read: 43516 as in #2596; checked: image, decode; the third figure may be 7 (43576); the clear form of V2-182 has 43516 for the same name (27 Dec 2026), so 5167 紹 is sure
 - 8567 g9 (76360) - read: 7636?; checked: image, decode, transcription (the printed clear text); the last figure is not legible (28 Dec 2026, issue #4586)
 - 8568 g7 (02211) - read: 02241; checked: image, decode, transcription (the printed clear text); gives 2419, which stands for 洽 in V3-206 too; the print has 洽 (28 Dec 2026, issue #4586)
-- 8568 g11 (67349) - read: 62349; checked: image, decode, transcription (the printed clear text); gives 7462 預, before 頒 7463 in stroke order; the print has 預 (28 Dec 2026, issue #4586)
-- 8568 g16 (47468) - read: 47463; checked: image, decode, transcription (the printed clear text); gives 7463 頒; the print has 頒 (28 Dec 2026, issue #4586)
+- 8568 g11 (67349) - read: 6[23]349; checked: image, decode, transcription (the printed clear text); the second figure is faint: 2 by three of four AI readers who had only the scan, X by the fourth, 7 by none (cclodty/five-2812/plate.tsv); gives 7462 預, before 頒 7463 in stroke order, still counted as a hole; the print has 預 (28 Dec 2026, issue #4586)
+- 8568 g16 (47468) - read: 47463; checked: image, decode, transcription (the printed clear text); four AI readers who had only the scan read 3 (cclodty/five-2812/plate.tsv); gives 7463 頒; the print has 頒 (28 Dec 2026, issue #4586)
 - 8568 g20 (30300) - read: [38]0305; checked: image, decode, transcription (the printed clear text); gives 0305 前; the print has 前 (28 Dec 2026, issue #4586)
 - 8568 g22 (27900) - read: 2[79]900; checked: image, decode, transcription (the printed clear text); the print has 到 (0299) (28 Dec 2026, issue #4586)
 - 8571 g5 (34730) - read: [32]493[50]; checked: image, decode, transcription; [ab] = both figures possible, the first is used (28 Dec 2026, issue #4586)

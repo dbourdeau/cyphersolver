@@ -1,11 +1,11 @@
 # Catalogue 8568: reading, 28 Dec 2026
 
-Marks: plain = value fixed by a clear text beside the cipher (grade C in `key.tsv`); {x} = a hole: probable value (grade P), or a sure value on a doubtful figure (C? in the decryption); [x] = value from the sense and the place of the
+Marks: plain = value fixed by a clear text beside the cipher (grade C in `key.tsv`); {x} = a hole: probable value (grade P), or a value on a doubtful figure (C? or P? in the decryption); [x] = value from the sense and the place of the
 code in the book (or, in 8567 and 8568, from the printed clear text of the telegram); [?x] = doubtful; [1234] = no value. One code = one character. The punctuation is mine.
 
-[駐]使事已遵陽電接[洽]。又，駐使預會，應有敕諭。如頒發，儘會{畢}前寄[到]不遲。祥。陌。
+[駐]使事已遵陽電接[洽]。又，駐使{預}會，應有敕諭。如頒發，儘會{畢}前寄[到]不遲。祥。陌。
 
-Count by the README read bar: 31 characters; 27 sure (87.1 %), 4 holes: 0 probable, 1 with a doubtful figure, 3 by place and sense, 0 doubtful, 0 unread. State: read in part.
+Count by the README read bar: 31 characters; 26 sure (83.9 %), 5 holes: 0 probable, 2 with a doubtful figure, 3 by place and sense, 0 doubtful, 0 unread. State: read in part.
 
 | place | code | character | grade | basis |
 |---|---|---|---|---|

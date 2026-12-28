@@ -1,6 +1,6 @@
 # Catalogue 8571: reading, 28 Dec 2026
 
-Marks: plain = value fixed by a clear text beside the cipher (grade C in `key.tsv`); {x} = a hole: probable value (grade P), or a sure value on a doubtful figure (C? in the decryption); [x] = value from the sense and the place of the
+Marks: plain = value fixed by a clear text beside the cipher (grade C in `key.tsv`); {x} = a hole: probable value (grade P), or a value on a doubtful figure (C? or P? in the decryption); [x] = value from the sense and the place of the
 code in the book (or, in 8567 and 8568, from the printed clear text of the telegram); [?x] = doubtful; [1234] = no value. One code = one character. The punctuation is mine.
 
 庚敬悉。和{會}{約}本[事]，[頃]又詢和外部[3543][0759]，據稱：此次係接收期[內]畫押之批准本，{此}外實難同[受]；如果將[八]約同{時}交[去]，殊不合[式][?云]。詢以[貝]使之[言]，[?大]有[?詫][?異]。特聞，請酌。餘詳[函]。初七日電，[過][承][獎][飾]，[?惶][?悚]。祥。佳。

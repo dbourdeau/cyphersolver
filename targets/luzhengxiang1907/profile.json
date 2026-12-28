@@ -477,7 +477,7 @@
     "key matching",
     "contextual inference"
    ],
-   "what": "Issue #4586 (cclodty with Claude): five telegrams copied again and read with the key and the merged values of PR #4461: 8567 14 of 15, 8568 27 of 31, 8570 134 of 163, 8571 54 of 80, 8573 15 of 26 characters sure. 預 and 頒 corrected to 7462 and 7463. Values from context stay holes; a blind reader chose the same character in 27 of 27 places of 8570 and 17 of 19 of 8571.",
+   "what": "Issue #4586 (cclodty with Claude): five telegrams copied again and read with the key and the merged values of PR #4461: 8567 14 of 15, 8568 26 of 31, 8570 133 of 163, 8571 54 of 80, 8573 15 of 26 characters sure. 頒 corrected to 7463; 預 is probably 7462 (the figure is faint, a hole), not 7467. Values from context stay holes; a blind reader chose the same character in 27 of 27 places of 8570 and 17 of 19 of 8571.",
    "result": "partial"
   }
  ],
@@ -496,10 +496,10 @@
    "independent clear copy",
    "statistical test"
   ],
-  "fraction_read": 0.85,
+  "fraction_read": 0.842,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Strict read share over the counted telegrams (read or read in part): 8572 9 of 10, 8569 31 of 33, 8574 17 of 21, 8567 14 of 15, 8568 27 of 31, 8570 134 of 163; 232 of 273 words (0.850). 8571 and 8573 are decoded, not read and are not counted.",
+  "fraction_read_source": "Strict read share over the counted telegrams (read or read in part): 8572 9 of 10, 8569 31 of 33, 8574 17 of 21, 8567 14 of 15, 8568 26 of 31, 8570 133 of 163; 230 of 273 words (0.842). 8571 and 8573 are decoded, not read and are not counted.",
   "key_file": [
    "key.tsv",
    "cclodty/five-2812/key.tsv"
@@ -560,10 +560,10 @@
     "reading": "cclodty/five-2812/reading-8568.md",
     "language": "zh",
     "state": "read in part",
-    "read_share": 0.871,
+    "read_share": 0.839,
     "cipher_words": 31,
-    "holes": 4,
-    "note": "31 characters: 27 sure, 4 holes (0 probable, 1 with a doubtful figure, 3 by place and sense, 0 doubtful, 0 unread). Key: cclodty/five-2812/key.tsv (28 Dec 2026, issue #4586). Printed in clear, no test of the key.",
+    "holes": 5,
+    "note": "31 characters: 26 sure, 5 holes (0 probable, 2 with a doubtful figure, 3 by place and sense, 0 doubtful, 0 unread). Key: cclodty/five-2812/key.tsv (28 Dec 2026, issue #4586). Printed in clear, no test of the key.",
     "translation": "cclodty/five-2812/translation-8568.md",
     "summary": "Lu answers about the post of the resident minister and says that the minister should have an imperial letter of instruction for the Peace Conference; it is in time if it arrives before the conference ends.",
     "contemporary": "cclodty/five-2812/contemporary-8568.txt"
@@ -604,10 +604,10 @@
     "translation": "cclodty/five-2812/translation-8570.md",
     "language": "zh",
     "state": "read in part",
-    "read_share": 0.822,
+    "read_share": 0.816,
     "cipher_words": 163,
-    "holes": 29,
-    "note": "163 characters: 134 sure, 29 holes (2 probable, 0 with a doubtful figure, 25 by place and sense, 2 doubtful, 0 unread). Key: cclodty/five-2812/key.tsv (28 Dec 2026, issue #4586). Sentences from end to end, but many clauses have a character known by place and sense only. 0000 at the end is padding.",
+    "holes": 30,
+    "note": "163 characters: 133 sure, 30 holes (3 probable, 0 with a doubtful figure, 25 by place and sense, 2 doubtful, 0 unread). Key: cclodty/five-2812/key.tsv (28 Dec 2026, issue #4586). Sentences from end to end, but many clauses have a character known by place and sense only. 0000 at the end is padding.",
     "summary": "China wished to sign five more conventions of the Second Peace Conference and to send ratifications with them. Lu answers that the term for signature has passed: they should be joined by accession, which needs a note and no ratification. He asks for the ratifications of the three conventions signed the year before."
    },
    {
@@ -692,12 +692,12 @@
     "detail": "the printed clear text has 續"
    },
    {
-    "item": "8568: 駐 (sent as 6845), 洽 (2419), 到 (second figure unclear), 畢 (last figure 3 or 8)",
+    "item": "8568: 駐 (sent as 6845), 洽 (2419), 到 (second figure unclear), 預 (7462, last figure faint), 畢 (last figure 3 or 8)",
     "blocker": "workable",
-    "detail": "the printed clear text has them; a second telegram with 2419 = 洽 would settle that code"
+    "detail": "the printed clear text has them; a second telegram with 2419 = 洽 or 7462 = 預 would settle that code"
    },
    {
-    "item": "8570: 29 characters (2 probable, 25 by place and sense, 2 slips)",
+    "item": "8570: 30 characters (3 probable, 25 by place and sense, 2 slips)",
     "blocker": "workable",
     "detail": "more parallel clear texts; the convention titles need a clear copy that names them"
    },
@@ -779,7 +779,7 @@
    {
     "who": "cclodty",
     "role": "solution",
-    "note": "Fuller reading of 8567, 8568, 8570, 8571 and 8573 by Claude (Anthropic) for cclodty: new copies, corrected figures (預 7462, 頒 7463), readings, translations and outside sources; issue #4586",
+    "note": "Fuller reading of 8567, 8568, 8570, 8571 and 8573 by Claude (Anthropic) for cclodty: new copies, corrected figures (頒 7463; 預 probably 7462), readings, translations and outside sources; issue #4586",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4586",
     "date": "2026-12-28"
    }
