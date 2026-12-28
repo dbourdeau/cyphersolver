@@ -1,6 +1,6 @@
 # Gustaf Lilliecrona i Czehryn till Karl X Gustav, juni–juli 1657 (Riksarkivet 40006078)
 
-In this text 54 words with one wrong letter are corrected by the sense without a mark. The words exactly as deciphered are in `reading.txt`, where each of them has a star.
+In this text 54 words with one wrong letter are corrected by the sense without a mark. The words exactly as deciphered are in `reading.txt`, where each of them has a star. Two words that the sibling-key check of 28 Dec 2026 made holes are marked: [?behagat] (091 V1, 48 = y) and vnder[d]ånigheet (091 H19, 52 = NULL).
 
 ## Bild 069
 
@@ -60,7 +60,7 @@ In this text 54 words with one wrong letter are corrected by the sense without a
 - Rad H4: uti sin svagheet regementet honom.
 - Rad H5: öfvergivit.
 - Rad H7: congratulerat.
-- Rad H7: fadren [?d] wäl uptogh.
+- Rad H7: fadren wäl uptogh.
 - Rad H10: hans dödh.
 - Rad H11: hans son.
 - Rad H11: förtrogne vänskapen.
@@ -124,7 +124,7 @@ In this text 54 words with one wrong letter are corrected by the sense without a
 
 ## Bild 091
 
-- Rad V1: behagat det goda förtroenndet.
+- Rad V1: [?behagat] det goda förtroenndet.
 - Rad V2: till fältherren chmilnici.
 - Rad V2: heela militien fattat.
 - Rad V4: ingen heller til medlare brukat.
@@ -153,7 +153,7 @@ In this text 54 words with one wrong letter are corrected by the sense without a
 - Rad H18: teras med fölie ey.
 - Rad H18: hos chamen.
 - Rad H19: prestera.
-- Rad H19: iag uti vnderdånigheet.
+- Rad H19: iag uti vnder[d]ånigheet.
 - Rad H20: nådig.
 - Rad H21: ordre afvänta.
 - Rad H21: iag sakerne.

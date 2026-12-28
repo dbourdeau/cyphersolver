@@ -1,6 +1,6 @@
 # Gustaf Lilliecrona at Czehryn (Chyhyryn) to Charles X Gustav, June-July 1657: a Swedish letter cipher of 1-109, key recovered blind (Riksarkivet 40006078)
 
-Status: read in part. 928 of 999 cipher words stand whole (92.9%, 26 Dec 2026). The key was recovered from the
+Status: read in part. 926 of 998 cipher words stand whole (92.8%, strict recount of 28 Dec 2026; 928 of 999 on 26 Dec). The key was recovered from the
 ciphertext alone by the contributor (778 of 1,075 words, 72.4%) and revised on 14 Dec 2026 with the glosses in view (858 of
 1,075, 79.8%). History of the counts below
 
@@ -153,6 +153,36 @@ Upgraded from `read in part` (`858 / 1,003 = 85.5%` in Wave 3) to `928 / 999 = 9
 - **Ink-verified scribal slips:** Direct high-zoom inspection of `071|19`, `074|8`, `087|9`, `087|10`, `090|21`, `098|9`, `105|5`, and `108|8` confirmed that Lilliecrona himself occasionally wrote adjacent key-table numbers (`69` for `68` in *oafwer/toe/oco*, `77` for `37` in *aöt*, `76` for `36` in *propoäerat*, `72` for `73` in *agdra*, `31` for `16` in *ohh*, `101` for `100` in *förebrinna*, `14` for `15` in *eqpedition*). These are kept verbatim in `transcription.txt` and `reading.txt` (zero gloss-fitting) and normalized transparently in `reading.md`.
 - **Deterministic replay (`verify_replay.py`):** `227 / 227` runs replay with `0` mismatches (`5,709` groups); `68 / 68` Swedish anchors match (`1.0000`) against `0 / 200` random-key permutations.
 
+## Strict recount and sibling keys: escalation pass by this project (28 Dec 2026)
+
+- **Strict recount.** Each code's places were counted over the read words of `reading.txt`. Values at one place only:
+  1000 (*tusend*; the clear 60000 of the duplicate 075 is a second attestation), 14 (*beqwemligh*; the q of *choquerat*
+  in the print is a second), 26 (*coniecturerat*; the c of *satisfaction* 090|17 is a second), 63 and 65 (*racoci*,
+  *praetendera*; attested in the 1648 Cantersten table, 8 and 4 times) stand; 48 (*behagat*, 091|V1) and 52
+  (*vnderdånigheet*, 091|H19) were values seen at one place only.
+- **Sibling keys.** `key.tsv` set cell by cell beside the two other Royal Swedish Chancery tables in the repository,
+  `targets/kock1655/key.tsv` (1655) and `targets/adolfjohan1657/key.tsv` (1657). Every shared letter cell agrees (u/v/w,
+  i/j folded) except 26 (c here, NULL in adolfjohan1657), 48 (a here, y in both; y also by the table's order: 47 r, 48,
+  49 d as 10 r, 11 y, 12 d and 84 r, 85 y, 86 d) and 52 (d here, NULL observed in adolfjohan1657, in the 51-59 band this
+  key already reads as nulls: 51, 53, 57). **48 = y and 52 = NULL adopted.** *behagat* reads *behygat* (hole);
+  *vnderdånigheet* loses its second d (hole either way); the stray *d* of 088|H7 is a null (*fadren wäl uptogh*) and
+  leaves the count. 26 = c kept (c fits at two places, one a doubtful 26?); the conflict stands. **926 of 998 (92.8%)**,
+  926 of 1,075 on the old base (86.1%). The key change is not covered by any held-out test (none has been frozen for
+  this target).
+- **Chancery glosses against the holes** (tolkning column of the Kvant corpus D). An unhedged gloss gives the intended
+  word for 16 slip words (*Nådigste*, *och*, *Tartarske*, *resolvera*, *att*, *proponerat*, *migh*, *försäkrat*,
+  *satisfaction*, *strömen*, *inbilla*, *expedition*, *Cosakerne*, *conditioner*, *Antonium*). This confirms the
+  corrections of `reading.md` from a witness of the time, but the key does not spell these words: not counted. If
+  the maintainer decides that a gloss of the time reads a slipped word, these 16 and the print's *choquerat*, *thesse*,
+  *andra*, *intagit*, *inkastning*, *bortlupit*, *twongin* would give about 949 of 998 (95.1%); not applied here.
+- **Outside routes, 28 Dec 2026.** The 1908 print (archive.org `arhuzr_3_6`): metadata answers, the text file sits on
+  `ia802808.us.archive.org` and `dn760107.eu.archive.org`, both refused by this session's network allowlist. Riksarkivet
+  IIIF (`lbiiif.riksarkivet.se`, manifest and images) answered HTTP 503 twice. DECODE (`de-crypt.org`) asks for a login.
+  So the digits of the slips and the two `89?` groups (*här* 105|16, *ähr* 110|12; 89 = ä is in no sibling table and both
+  of its places carry a doubtful digit) were not looked at again.
+- **Doubtful digits in read words.** About 120 read words contain a group written with `?` in the transcription (Kvant's
+  marks) that has no line under Transcription doubts; they are counted as read, as before. For the maintainer to decide.
+
 ## Transcription doubts
 
 All visual checks in Wave 4 were performed by AI vision sessions on full-resolution Riksarkivet IIIF scans (`40006078`); no human paleographer re-checked the crops.
@@ -167,15 +197,17 @@ All visual checks in Wave 4 were performed by AI vision sessions on full-resolut
 
 ## Remaining gaps
 
-- 17 fragmentary or obscure words in `reading.md` (`rlwar`, `qhoqverat`, `hhewe`, `intait`, and isolated 1-2 letter border fragments) - blocker: illegible; verified at full native Riksarkivet IIIF resolution; obscured by faded ink, overwrites, or scribal garbling
-- 54 ink-verified 1-digit adjacent-cell scribal slips by Lilliecrona (kept as `*words` in strict zero-emendation `reading.txt`, normalized in `reading.md`) - blocker: open-codes; the digits are confirmed as written in the manuscript
+- 17 fragmentary or obscure words in `reading.md` (`rlwar`, `qhoqverat`, `hhewe`, `intait`, and isolated 1-2 letter border fragments) - blocker: illegible
+  verified at full native Riksarkivet IIIF resolution on 26 Dec 2026; obscured by faded ink, overwrites, or scribal garbling. Several are given by the chancery gloss or the 1908 print; a word the key does not spell is not counted.
+- 54 one-digit scribal slips by Lilliecrona, plus *behygat* (091|V1) and *vnderånigheet* (091|H19) from the sibling-key check of 28 Dec 2026 (kept as `*words` in `reading.txt`, normalized in `reading.md`) - blocker: no-key-material
+  the one-digit rule needs the surviving key of the period; none is known (the 1648, 1655 and 1657 sibling tables are rebuilt from glosses). 16 of these words are given by an unhedged gloss of the time (pass of 28 Dec 2026 above). The image re-check of the digits and of the two `89?` groups was blocked on 28 Dec 2026 (lbiiif.riksarkivet.se 503).
 
 ## Escalation
 
 - [x] siblings: duplicate page pairs (`069/087`, `071/089`, `074/091-092`, `075/092`) cross-checked across all 20 pages of `40006078`
 - [x] clear-pages: clear Swedish framing prose on all 20 pages read for context
-- [x] known-keys: matches the 1648 Cantersten key structure (65/69 frequent codes) and three-row 37-period columnar table with explicit null blocks (`1-3`, `21-30`, `51/53/57`, `109`, `500/503/508/600/700`)
-- [x] print: *Архив Юго-Западной России* III:6 (Kiev 1908), nos. CII, CVI, CVII, prints the three letters from the decipherment of the chancery (see Prior art); eight pages compared, the rest open
+- [x] known-keys: sibling tables `targets/kock1655` and `targets/adolfjohan1657` compared cell by cell on 28 Dec 2026 (48 = y, 52 = NULL adopted; 26 in conflict, kept); matches the 1648 Cantersten key structure (65/69 frequent codes) and three-row 37-period columnar table with explicit null blocks (`1-3`, `21-30`, `51/53/57`, `109`, `500/503/508/600/700`)
+- [x] print: *Архив Юго-Западной России* III:6 (Kiev 1908), nos. CII, CVI, CVII, prints the three letters from the decipherment of the chancery (see Prior art); eight pages compared, the rest open (28 Dec 2026: the text file on archive.org refused by this session's network)
 - [x] key-rebuild: blind key of 4-5 Dec 2026, revised on 14 Dec (nulls, nine letters, 1000) and on 26 Dec (503 null, phantom 104 removed); no group in the letters is without a value
 - [x] retry: every page with a hole was looked at again at full resolution on 26 Dec 2026 (95 numbers changed) and the reading regraded: 928 of 999 words
 - [x] prior-art: prior Zenodo deposit (`10.5281/zenodo.24869549`), Cyphersolver issue `#1314`, and Wave 3 review incorporated cleanly

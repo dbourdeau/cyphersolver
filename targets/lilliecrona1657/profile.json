@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "lilliecrona1657",
- "title": "Gustaf Lilliecrona at Czehryn (Chyhyryn) to Charles X Gustav, June-July 1657: Swedish 1-109 letter cipher on 20 pages, 92.9% of the words as written (Riksarkivet 40006078)",
+ "title": "Gustaf Lilliecrona at Czehryn (Chyhyryn) to Charles X Gustav, June-July 1657: Swedish 1-109 letter cipher on 20 pages, 92.8% of the words as written (Riksarkivet 40006078)",
  "documents": [
   {
    "id": "letters_069-110",
@@ -226,6 +226,43 @@
    ],
    "what": "Wave 4 full-resolution blind image-only verification by Viktor Kvant (4 parallel AI vision batches, 100% blind to key.tsv and glosses, inspecting zoomed crops of all 19 hole-bearing pages of Riksarkivet 40006078): 95 strictly image-verified numeral fixes applied (replay/transcription_fixes_C_3600px_blind.tsv) plus 503 added to the 500-series null class (and phantom 104 removed after 074|8 tok 56 verified as 101). Zero-emendation mechanical replay (reading.txt) rises from 858/1,003 (85.5%) to 928/999 (92.9%, cutting *words in half from 145 to 71); 53 of the remaining 71 *words are ink-verified 1-digit adjacent-cell scribal slips by Lilliecrona (e.g. 69 for 68 in oafwer/toe/oco, 14 for 15 in eqpedition, 72 for 73 in agdra, 101 for 100 in förebrinna). Diplomatic reading (reading.md) reads 982/999 words (98.3%, 17 remaining fragmentary/obscure holes); verify_replay.py confirms 0 replay mismatches across all 227 runs and 68/68 Swedish anchors (0/200 random-key permutations).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Strict recount by the README word rule (escalation pass by this project): value seen at one place only, value marked provisional by its maker, or value inferred only from code order counted as a hole. Code places counted over the read words of reading.txt: 1000 (tusend; second attestation in the clear 60000 of the duplicate 075), 14 (beqwemligh; the q of choquerat in the print is a second), 26 (coniecturerat; the c of satisfaction 090|17 is a second), 63 and 65 (racoci, praetendera; attested in the 1648 Cantersten table, 8 and 4 occurrences) stand; 48 (behagat, 091|V1) and 52 (vnderdånigheet, 091|H19) are values seen at one place only. Starting figure 928 of 999 before the key check below.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "key-structure hypothesis"
+   ],
+   "what": "The 1657 key compared cell by cell with two sibling Royal Swedish Chancery tables in the repository, targets/kock1655/key.tsv (1655) and targets/adolfjohan1657/key.tsv (1657): all shared letter cells agree (folding u/v/w, i/j) except 26 (c here, NULL in adolfjohan1657), 48 (a here, y in both siblings, and y by the table's own order 47 r, 48, 49 d as 10 r, 11 y, 12 d and 84 r, 85 y, 86 d) and 52 (d here, NULL observed in adolfjohan1657, inside the 51-59 band that this key already treats as nulls: 51, 53, 57). 48 = y and 52 = NULL adopted in key.tsv. Effect: behagat (091|V1) reads behygat, a hole; vnderdånigheet (091|H19) loses its second d, a hole either way; the stray *d of 088|H7 is a null and leaves the word count (fadren wäl uptogh). 26 = c kept (c fits at two places, one of them a doubtful digit 26?); the conflict is recorded. Count: 926 of 998 words (92.8%, was 928 of 999).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "The 71 holes set beside the chancery's interlinear glosses (tolkning column of research/kvant_zenodo_2026-12-05/lilliecrona1657/D_corpus). An unhedged gloss gives the intended word for 16 of the slip words (Nådigste, och, Tartarske, resolvera, att, proponerat, migh, försäkrat, satisfaction, strömen, inbilla, expedition, Cosakerne, conditioner, Antonium; hedged ones such as förorsakat?, hafwer?, fullkomligen? left out). This confirms the sense corrections of reading.md independently of this project, but the letters are not given by the key, so the words stay holes (README: marked letters are holes; the one-digit rule needs a surviving period key, and the sibling tables are rebuilt keys). Not counted.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "access",
+   "technique": [
+    "other"
+   ],
+   "what": "Outside routes tried: the 1908 print (Arkhiv Yugo-Zapadnoi Rossii III:6, archive.org arhuzr_3_6): the metadata answers, the text file is on ia802808.us.archive.org and dn760107.eu.archive.org, both refused by this session's network allowlist; Riksarkivet IIIF (lbiiif.riksarkivet.se, manifest and images of 40006078) answered HTTP 503 Service Unavailable twice; DECODE (de-crypt.org) search asks for a login. No image re-check of the 89? and slip digits was possible.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -270,9 +307,9 @@
    "key recovered"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading.txt: 928 of 999 cipher words stand whole with the key and the transcription (92.9%); on the older base of 1,075 words, which counts groups of nulls as words, 928 of 1,075 (86.3%). reading.md also corrects 54 words with one wrong letter (982 of 999, 98.3%); those corrections rest on the sense and are not counted.",
+  "fraction_read_source": "reading.txt: 926 of 998 cipher words stand whole with the key and the transcription (92.8%, strict recount and sibling-key check of 28 Dec 2026; 928 of 999 before); on the older base of 1,075 words, which counts groups of nulls as words, 926 of 1,075 (86.1%). reading.md also corrects 54 words with one wrong letter (980 of 998, 98.2%); those corrections rest on the sense and are not counted.",
   "fraction_read_unit": "words",
-  "fraction_read": 0.929,
+  "fraction_read": 0.928,
   "verification": [
    "contemporary decipherment",
    "statistical test"
@@ -305,12 +342,12 @@
    {
     "item": "17 fragmentary or obscure cipher words in reading.md (e.g. rlwar on 088|V20, qhoqverat on 088|H15, hhewe on 088|H17, intait on 101|9, plus isolated 1-2 letter border fragments)",
     "blocker": "illegible",
-    "detail": "Verified at full native Riksarkivet IIIF resolution; remaining obscurity stems from faded/overwritten ink, torn/cramped margins, or scribal garbling rather than missing key entries."
+    "detail": "Verified at full native Riksarkivet IIIF resolution on 26 Dec 2026; remaining obscurity stems from faded/overwritten ink, torn/cramped margins, or scribal garbling rather than missing key entries. 28 Dec 2026: set beside the chancery glosses; several (choquerat, thesse, inbilla, intagit, expedition) are given by the gloss or the 1908 print, but a word the key does not spell is not counted."
    },
    {
-    "item": "54 ink-verified 1-digit scribal slips by Lilliecrona (counted as *words in strict zero-emendation reading.txt, normalized in reading.md)",
-    "blocker": "open-codes",
-    "detail": "Full-res zoom inspection confirms Lilliecrona literally wrote adjacent key-table numbers on ~0.9% of groups (e.g. 69 for 68 in oafwer/toe/oco, 77 for 37 in aöt, 76 for 36 in propoäerat, 72 for 73 in agdra, 14 for 15 in eqpedition, 101 for 100 in förebrinna)."
+    "item": "54 one-digit scribal slips by Lilliecrona (counted as *words in strict zero-emendation reading.txt, normalized in reading.md), and behygat (091|V1, 48 = y) and vnderånigheet (091|H19, 52 = NULL), which became holes in the sibling-key check of 28 Dec 2026",
+    "blocker": "no-key-material",
+    "detail": "The one-digit rule (README) needs the actual surviving key of the period; none is known: the sibling tables (cantersten1648, kock1655, adolfjohan1657) are rebuilt from glosses, not surviving keys (searched 28 Dec 2026). An unhedged chancery gloss gives the intended word for 16 of these words; not counted (marked letters are holes). The image check of the digits and of the two 89? groups (här 105|16, ähr 110|12) could not be repeated on 28 Dec 2026: lbiiif.riksarkivet.se answered 503."
    }
   ],
   "texts": [
@@ -323,16 +360,16 @@
     "translation": "translation_en.txt",
     "language": "sv",
     "state": "read in part",
-    "cipher_words": 999,
-    "holes": 71,
-    "read_share": 0.929,
+    "cipher_words": 998,
+    "holes": 72,
+    "read_share": 0.928,
     "summary": "Twenty pages of Swedish diplomatic despatches from Gustaf Lilliecrona at Bohdan Chmielnicki's headquarters in Czehryn (June-July 1657) reporting on Cossack-Swedish-Transylvanian negotiations, Gotthard Vellingk's proposals, Chancellor Wyhowski, Prince Rákóczi's defeat near Międzybóż and Vinnytsia, Tatar and Muscovite envoys, and Cossack grievances.",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #4321 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-26",
-     "note": "Connected Swedish on most pages, broken by the clear text between the runs. 928 of 999 words stand whole; 54 more are corrected by sense in reading.md."
+     "note": "Connected Swedish on most pages, broken by the clear text between the runs. 928 of 999 words stood whole at this review (926 of 998 after the strict recount of 28 Dec 2026); 54 more are corrected by sense in reading.md."
     }
    }
   ],
