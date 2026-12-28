@@ -1,42 +1,72 @@
-# R8362: Burghley to Walsingham, 24 January 1572/3 (BL Harley MS 260 f. 395; DECODE R8362; catalogue entry "W. Baurleighs?")
+# R8362: Burghley to Walsingham, Westminster, 12 January 1573 (BL Harley MS 260 f. 395; DECODE R8362)
 
-Status: not a cipher, explained (written up 22 Sept 2026). The letter is clear, and Digges printed it in 1655. The only "cipher" on
-the page is two boxed 9s, which mark cover-names. There is no letter cipher or code to read.
+Catalogue item 124 (removed 22 Sept 2026). Sessions 2026-09-22 and 2026-12-27.
+
+Status: read (27 Dec 2026). A clear letter with two cipher items, `[9]` twice, and both are the Duke of **Alençon**. The September
+result, "not a cipher; the boxed 9s only mark cover-names", is withdrawn. So is the date of 24 January: the letter is of **12 January 1573**.
 
 ## What the record is
 
 DECODE R8362 (one image, "W. Baurleighs? to unknown recipient, 27 Jan 1572") is f. 395r of **Walsingham's embassy
 letter-book** (Harley MS 260, a fair copy; running head "Januarie 1572"). The letter is signed "Your assured frind
-William Baurleighe", that is, **William Cecil, Lord Burghley**. It is addressed to **Sir Francis Walsingham**,
-ambassador in France. It is dated "from Westm the 24th of Januarie 1572", which is **24 Jan 1573** in modern
-reckoning. DECODE's "27" is a misreading of "24th", and its "Baurleighs" is the copyist's spelling of Burghley.
-The following folio begins "To my verie ...".
+William Baurleighe", that is, **William Cecil, Lord Burghley**, and is addressed to **Sir Francis Walsingham**, ambassador in France.
+The next letter begins "To my verie ..." at the foot of the page.
 
-Printed in Dudley Digges, *The Compleat Ambassador* (1655), under "To the Right Honourable Francis Walsingham"
-(`targets/burghley1572/lit/digges1655.txt` l. 24938-24965; the OCR is garbled around a page break). Digges prints
-"Glisco Davison longeth to hear from Lyons [s]". CSP Foreign has no decipherment, and none is needed.
+**Date.** Our copy was transcribed on 22 Sept 2026 as "from Westm the 24th of Januarie 1572"; DECODE has 27. That part of the page was not looked at
+again on 27 Dec (the image needs a login, and the crop kept here does not show it). Three other witnesses have the 12th:
+- Digges, *The Compleat Ambassador* (1655), p. 311 (scan n326): "From Westminster the 12 of January, 1572."
+- the original, Cotton MS Vespasian F VI f. 233: "Ld. Burleigh, to Fr. Walsingham. (Orig.) Westm. Jan. 12, 1572-3" (Planta 1802, item 120);
+- Conyers Read, *Mr Secretary Walsingham* i (1925), p. 248 n. 3, for the ship's twenty-three days: "Burghley to Walsingham, 12 Jan. 1572/3, Vespasian F vi, f. 255".
 
-## The "cipher" (`transcription.txt`)
+A fourth sign: Walsingham's letter of 20 January in CSP Foreign x no. 725 answers Burghley's "letter of the 12th".
 
-- "Glascoe Davison longeth to heare from Lyons **[9]**"
-- "Steward tould you that one should come from Roome **[9]**"
+Read numbers the folios of this volume some 20 to 30 higher than the catalogue, so f. 255 and f. 233 are probably one letter. In Digges the letters before and after it (Smith and Leicester)
+are of 12 January too.
 
-These are the same boxed-9 markers that R8361 has after "Florence" and "Rome", and R8364 has after "Glasgow".
-The inventory in `targets/r8361/digges_codes.txt` shows that a box *after* a word marks that word as a cover-name (a
-person or party written as a place name), and the digit inside the box varies. The letter is in plain words, so
-all of it reads. Who "Lyons" and "Roome" stand for is a question of historical identification, not a cipher.
-Glasgow is a cover-name for the Duke of Alençon, not the Archbishop of Glasgow (corrected 1 Oct 2026, see targets/r8364/NOTES.md: Folger summary of the 29 Jan letter; the ship that waited 23 days is Alençon's). The Rome/Florence party
-comes from the same 1572-73 ship-plot correspondence as R8361/R8364.
+## The cipher items (`transcription.txt`, `decryption.txt`)
 
-Cipher tokens (measured): 2 markers, both explained. Every word of the letter reads.
+| # | Harley 260 f. 395r | Digges p. 311 | value | grade |
+|---|---|---|---|---|
+| 1 | "Glascoe Davison longeth to heare from Lyons **[9]**" | Lyons \|9\| | Alençon | C |
+| 2 | "Steward tould you that one should come from Roome **[9]**" | left out | Alençon | C |
+
+Items with a value: 2 of 2.
+
+- **9 is Alençon** in three other letters of this correspondence that Conyers Read printed or summarised deciphered: 5 July 1572 (`targets/r8358/`), 26 November
+  1572 (`targets/r8361/`) and 29 January 1573 (`targets/r8364/`). His 1925 book does not quote the sentences with the two 9s of this letter
+  (whole OCR searched). Of the 1960 book only the pages cited here were seen.
+- **The sense fits.** Davison is Maisonfleur, the Duke's agent in London (Read 1960, pp. 94-95, as collated in `targets/r8364/`). He longs to hear from his master.
+- **Item 2 probably repeats a letter we have.** On 22 December 1572 Walsingham wrote to Burghley, from Steward, "that |9| meaneth to send a Gentleman expresly with full mind unto Davison"
+  (Digges p. 303, scan n318). Read (1925, p. 248) retells it with the name: "Alençon would shortly send another envoy to Elizabeth with 'his full mind'". That is probably what Burghley repeats
+  here: "Steward tould you that one should come from Roome [9]". The letter of 2 January (Digges p. 306, "one sent for the purpose, who imbarqueth at B.") had not reached Burghley when he
+  wrote (CSP Foreign x no. 725). The letters of 20 January ("a Gentleman of [9]", `targets/walsingham1572/`) and 29 January ("sent from [9]", Alençon in Read) are on the same errand.
+  Burghley cites only "your last tickett", and a letter between 22 December and 2 January may be lost.
+- **The cover word does not carry the name.** Lyons and Roome both go with 9 here; in the other letters Florence, Rome and Glasgow go with 9 as well, and Glasgow goes with 3 for the Queen.
+  The September reasoning took the box for a mark on the word before it, because one word has different figures. It is the figure that carries the name, though the copies sometimes confuse
+  one figure with another.
+- "Steward" is probably La Mole: Read (1925, pp. 247-248) gives as La Mole's what Walsingham reports of Steward. He does not say so in as many words.
+- "Glascoe" stands before "Davison" with no figure. It is a word in clear and is not explained.
+
+The ship that "aboad in the place appointed the space of 23 daies" is the one sent to Saint-Valery for the Duke (Read 1925, pp. 247-248).
+
+## Transcription doubts
+- [9] twice (f. 395r) - read: 9; checked: image, decode, independent transcription; closed loop and long tail in both on the enlarged crop, Digges |9| for the first
 
 ## Remaining gaps
-- identity behind the cover-names "Lyons" and "Roome" - blocker: no-key-material; the letter-book never glosses them, and neither do Digges or CSP
+- none in the cipher items: both have a value
 
 ## Escalation
-- [x] siblings: R8361, R8364, R8357 and R8363 (same volume) were checked; the boxed digit is always a cover-name marker
-- [x] clear-pages: the whole page is clear
-- [x] known-keys: no Walsingham–Burghley 1572-73 key on DECODE or cryptiana
-- [x] print: Digges 1655 prints the letter
-- [x] key-rebuild: nothing to rebuild; there is no substitution text
-- [x] retry: not applicable
+- [x] siblings: R8356-R8364 compared; R8358, R8361 and R8364 give 9 = Alençon; R8363 has the next letter in the affair
+- [x] clear-pages: the whole page is clear but for the two items
+- [x] known-keys: the 1571 key is TNA SP 106/2 f. 141A, not online; no Walsingham-Burghley key of 1572-73 on DECODE or cryptiana
+- [x] print: Digges 1655 pp. 303, 306 and 310-311; Read 1925 pp. 246-249; Planta 1802
+- [x] key-rebuild: two name codes; there is no text in letters to rebuild from
+- [x] retry: both items graded again with the value from the sibling letters
+
+## Sources
+- DECODE R8362 (image, login, seen 22 Sept 2026; on 27 Dec 2026 only the crop kept in `docs/`)
+- Digges 1655, pp. 303, 306, 310-311: archive.org `bim_early-english-books-1641-1700_the-compleat-ambassador_digges-dudley-elder_1655`, images n318, n321, n325, n326
+- Conyers Read, *Mr Secretary Walsingham* i (1925), pp. 246-249: archive.org `mrsecretarywalsi0001cony` (OCR text); *Lord Burghley and Queen Elizabeth* (1960), pp. 77, 94-95, as collated
+  in `targets/r8358/` and `targets/r8364/`
+- J. Planta, *Catalogue of the Manuscripts in the Cottonian Library* (1802), Vespasian F VI, item 120: archive.org `10798611bsb` (OCR text)
+- CSP Foreign, Elizabeth, x (1572-74), no. 725 (BHO `cal-state-papers/foreign/vol10/pp225-243`)
