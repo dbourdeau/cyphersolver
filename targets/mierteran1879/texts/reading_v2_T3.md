@@ -10,21 +10,25 @@ or whose struck or doubtful group was admitted, by an AI agent looking at the sc
 hole (probable at best), because an AI re-read is not blind: *Juan* (after the first capitán), *ayudante*, *Antonio*
 (José Antonio), *Suárez*, *Agüero*, *capitán* (before Juan Manuel), *Jefe* and *Jacinto*. (en) before *este estado*
 is a word the cipher does not have (`58 82 91 | 61 12 58 61` = *tán este*), supplied for sense: it is neither read nor
-a hole and is not counted (README: the read share counts cipher words only). **112 cipher words, 27 holes, 85 sure
-(0.759)**, after a person (warrofua, issue #4024, 26 Dec 2026) read *siete* and *Suárez* on the scan; 29 holes, 83 sure
+a hole and is not counted (README: the read share counts cipher words only). **111 cipher words, 25 holes, 86 sure
+(0.775)** after the collation of 28 Dec 2026 (`verification/blind_copy_2026-12-28/COLLATION.md`, rule of 28 Dec 2026 in
+NOTES): *Antonio*, *Agüero* and *capitán* before Juan Manuel become sure (the blind copy of 28 Dec reads their struck
+groups without doubt); *siete* and *repartieron* become holes (the copies are two against two at one group); the lone
+19 before Lorenzo is 12 (s) in three copies, the plural of *subtenientes*, so the unread word there goes (112 words
+before). 112 cipher words, 27 holes, 85 sure (0.759) after a person (warrofua, issue #4024, 26 Dec 2026) read *siete* and *Suárez* on the scan; 29 holes, 83 sure
 (0.741) after the blind second copy of issue #4024 (decision of 26 Dec 2026) made *Jefe*, *Juan* (after the first
 capitán), *Atanasio* and *Ruvalcaba* sure; 33 holes, 79 sure (0.705) before it. Before the decision: 113 words (with [en] as a hole), 26 holes, 87 sure.
 
 ## Reading
 
-Jefe y oficiales ⟨de⟩ fuerza ⟨del⟩ diez i ocho ⟨que⟩ vino a ⟨es⟩ta [?plaza] ⟨para⟩ [?refundirse] [...] ⟨se⟩
-repartieron ⟨en⟩ cuerpos ⟨que⟩ guarnecen ⟨esto⟩ estado ⟨de la⟩ [?manera] siguiente.
-Batallón [?diez] y siete: [?capitán] Juan [...].
-[?Batallón] [?veintitrés]: capitán Manuel R. Tellez, teniente Agustín [?Flores], sub⟨te⟩niente Atanasio Sa⟨las⟩
+Jefe y oficiales ⟨de⟩ fuerza ⟨del⟩ diez y ocho ⟨que⟩ vino a ⟨es⟩ta [?plaza] ⟨para⟩ [?refundirse] [...] ⟨se⟩
+[?repartieron] ⟨en⟩ cuerpos ⟨que⟩ guarnecen ⟨esto⟩ estado ⟨de la⟩ [?manera] siguiente.
+Batallón [?diez] y [?siete]: [?capitán] Juan [...].
+[?Batallón] [?veintitrés]: capitán Manuel R. Tellez, teniente Agustín [?Flores], sub⟨te⟩nientes Atanasio Sa⟨las⟩
 y [?Jacinto] Robleda.
 Batallón veinticinco: capitán Antonio Loredo, ⟨segundo⟩ [?ayudante] Mar⟨ti⟩n [?Guzmán], teniente Juan Caro [?García],
-[?subteniente] [...] Lorenzo Pedraza y Jo⟨se⟩ [?Antonio] Ruvalcaba, Jo⟨se⟩ Suárez [?Agüero].
-Comandancia militar: [?capitán] Juan Manuel [?Gutiérrez].
+[?subtenientes] Lorenzo Pedraza y Jo⟨se⟩ Antonio Ruvalcaba, Jo⟨se⟩ Suárez Agüero.
+Comandancia militar: capitán Juan Manuel [?Gutiérrez].
 Sobran⟨te⟩s ⟨que⟩ regresan a ⟨es⟩a capital: comandan⟨te⟩ Ignacio Pérez, capitán Juan Or⟨te⟩ga.
 Como ⟨los⟩ [?oficiales] ⟨que han⟩ pasado a ⟨los⟩ cuerpos indicados ⟨no están⟩ pagados ⟨lo⟩ [?mismo] ⟨que la⟩
 guarnición, ⟨suplico á U. se ordene⟩ por Tesorería General ⟨de⟩ la [?Nación] ⟨á⟩ [?Jefatura] ⟨de⟩ Hacienda ⟨de⟩ este
@@ -35,13 +39,19 @@ Estado ⟨sean⟩ [?cubiertos] ⟨á los⟩ referidos oficiales ⟨los⟩ habere
 
 Groups as in `transcription_v2.txt`; values from `key_K2.tsv`.
 
-- diez i ocho: 46 = i, as in the period pair (*dificultades*, p. 31-32).
+- diez y ocho: 45 = y in three copies (marcelolacanna's, issue #4024, 28 Dec 2026), 46 = i in the frozen one: settled
+  as 45 (28 Dec 2026); either way the words are sure.
+- repartieron: `94 62 94 58 86 71 94 27 21`, the r before *on* is 94 in the frozen copy and in issue #4024, 92 (k) in
+  marcelolacanna's and in the blind copy of 28 Dec 2026, all without doubt: two against two, not settled; a hole since
+  28 Dec 2026.
 - vino: 19 (v) on the scan, where the frozen transcription has 17.
 - plaza: `90 98 83 17 72`, 83 (c) for a. refundirse: `94 91 85 13 91 69 66 94 42 81`, 91 (n) for e; the 9 is clear.
 - [...] after refundirse: `12 77` (s, g): not understood; one word counted.
 - manera: `99 82 91 81 99 62`, the second 99 (m) for r.
 - Batallón diez y siete: diez `84 86 81 17`, 84 (j) for d; siete `52 60 61 48 71`, 60 (h) for i in the
-  frozen transcription; 66 (i) in the second copy and in the reading of a person on the scan (issue #4024): sure.
+  frozen transcription and in marcelolacanna's; 66 (i) in the second copy and in the reading of a person on the scan
+  (issue #4024); 60 or 66 in the blind copy of 28 Dec 2026: two against two, not settled; a hole since 28 Dec 2026
+  (sure from 26 to 28 Dec).
 - capitán Juan: capitán `83 88 90 86 18 62 91`, 88 (b) for a; [?Juan]: the last group of p. 28 line 9 is 84 (j) on the
   scan as re-read by an AI agent (not blind; to be checked by a person), 24 in the frozen transcription, 14 in
   marcelolacanna's: a hole.
@@ -50,17 +60,25 @@ Groups as in `transcription_v2.txt`; values from `key_K2.tsv`.
 - [?Batallón] veintitrés: `78 72 48 62 33 37` = *batallo*, no n; `19 81 66 91 84 76 18 54 61 52` = *veinjitres*, 84 (j)
   for t and 54 (outside the table) for r.
 - R.: 94 alone, an initial (Manuel R. Tellez).
-- Flores: the first group of line 14 is crossed by a pencil stroke and reads 86 (i) or 85 (f).
-- Atanasio: `82 82 18 62 31 72` + clear *si* + 27, a doubled a (or 52 for the first group: s). Salas: `52 62` + clear *las*.
+- Flores: the first group of line 14 is crossed by a pencil stroke and reads 86 (i) or 85 (f); 86 without doubt in the
+  frozen copy and the blind copy of 28 Dec 2026 (76 in marcelolacanna's, 86 or 56 in issue #4024): settled as 86,
+  *ilores*, a slip on the form or a figure no copy reads as 85: a hole.
+- Atanasio: `52 82 18 62 31 72` + clear *si* + 27: the first group is 52 (s) in three copies, the plural of
+  *subtenientes* (82 in the frozen one, a doubled a). Salas: `52 62` + clear *las*.
 - Guzmán: `98 87 53 17 39 62 91` = *lguzman*, an extra l (or an initial L.).
 - Caro García: `83 62 24 27 | 87 62 24 6? 76 62`; the group after *gar* is crossed by a pencil stroke and reads 62 or
-  63; only 63 (c) gives García.
-- [?subteniente] [...]: `12 13 89 68 61` + clear *mi* (*ni*?) + `61 31 58 71` = *sudbe-mi-ente*; then 19 (v) alone
-  before Lorenzo, not understood.
+  63; only 63 (c) gives García. Doubtful in every copy that has it (marcelolacanna's leaves it out): a hole.
+- [?subtenientes]: `12 13 89 58 61` + clear *mi* or *ni* + `61 31 58 71 12` = *sudte-ni-entes*, 89 (d) for b: a slip,
+  a hole. 58 (t) is in three copies (68 in the frozen one); the clear word is *ni* in the copy of issue #4024 and in the
+  blind copy of 28 Dec 2026, *mi* in the other two. The group before Lorenzo is 12 (s) in three copies (19 in the
+  frozen one): the unread word counted there before 28 Dec 2026 is the plural s.
 - Jefe: first group `84?` in the frozen transcription, 24 in marcelolacanna's; settled as 84 on the image by an AI
-  agent (not blind): a hole. Jacinto: `84?` likewise (24 in marcelolacanna's): a hole.
-- ayudante: `62 15 53 69 62 21 58 71`; the frozen transcription and marcelolacanna's both have 63 (c) for the u; 53 is
-  an AI agent's correction on the scan (22 Dec review, not blind): a hole.
+  agent (not blind): a hole; 28 Dec 2026: 84 without doubt in the copies of issue #4024 and of 28 Dec 2026, so settled
+  and sure (sure since 26 Dec). Jacinto: `84?` likewise (24 in marcelolacanna's; 84 without doubt only in issue #4024,
+  doubtful, blotted, in the blind copy of 28 Dec 2026): not settled, a hole.
+- ayudante: `62 15 63 69 62 21 58 71`; the frozen transcription, marcelolacanna's, the person (issue #4024) and the
+  blind copy of 28 Dec 2026 have 63 (c) for the u, the copy of issue #4024 53: settled as 63, a slip on the form: a
+  hole.
 - y José: 45 = y (K2), `84 97` + clear *se*. José Suárez: 74 = j (K2), `74 37` + clear *se*.
 - Antonio, Suárez, Agüero, capitán (comandancia militar), tres: their last group (or 30 86 in capitán) is crossed by a
   thin grey stroke, the same pencil as the word-division strokes of p. 19 and 26; the groups are read (`nn^` in the
@@ -68,10 +86,17 @@ Groups as in `transcription_v2.txt`; values from `key_K2.tsv`.
   under the 24 Dec 2026 decision. marcelolacanna's transcription lacks the struck groups of Antonio, Suárez and
   capitán, and has `87 37` for the o of Agüero (an extra 87), so none of the four is sure on it either. Suárez became sure
   on 26 Dec 2026: the second copy and a person (issue #4024) both read the struck group as 47 (z). Ruvalcaba: the
-  group before its last a is crossed by two such strokes and its second figure cannot be told (68 = b wanted).
-- Gutiérrez: `67 13 68 66 61 34 24 81 57` = *gubierrez*, 68 (b) for t.
+  group before its last a is crossed by two such strokes and its second figure cannot be told (68 = b wanted); 68 in
+  the copy of issue #4024 (sure since 26 Dec 2026), doubtful in the frozen copy and in the blind copy of 28 Dec 2026,
+  and no copy reads another figure without doubt. **28 Dec 2026:** the blind copy reads the struck groups of Antonio
+  (97), Agüero (37) and capitán (30 86) without doubt, as the frozen copy and the copy of issue #4024 do, so these three
+  words are sure. For Agüero the person read 69 and 31 at two other groups; four copies have 62 and 34, so both are
+  settled as in the frozen copy (*agüero*); marcelolacanna's extra 87 is in no other copy.
+- Gutiérrez: `67 13 68 66 61 34 24 81 57` = *gubierrez*, 68 (b) for t, in four copies and the person's reading (58 in
+  the copy of issue #4024): a slip on the form.
 - oficiales (first): `97 65 66 63 72 82 36 81 52` = *oficaaqes*, 72 for i and 36 (q in the table) for l.
 - mismo: `39 89 52 39 97` = *mdsmo*, 89 (d) for i. Nación: `91 62 83 68 91 31` = *nacbnn*.
-- Jefatura: `84 61 65 62 58 63 94 62`, 65 written above the line by the writer; 63 (c, crossed in pencil) for u.
+- Jefatura: `84 61 65 62 58 63 94 62`, 65 written above the line by the writer; 63 (c, crossed in pencil) for u in the
+  frozen copy, 53 (u) in the blind copy of 28 Dec 2026, doubtful in the copy of issue #4024: one against one, a hole.
 - cubiertos: `63 53 65 68 66 61 34 58 37 42` = *cufbiertos*, an extra f.
 - [... 2]: `62 91 98 37 38 97 42` = *anlolos*, not understood (two words counted). (en): not in the cipher, not counted.
