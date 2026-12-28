@@ -1,0 +1,9 @@
+# Critère, écrit et haché AVANT l'application aux groupes de 116-010108-0478-062 (28/12/2026)
+**Objet.** Appliquer UNE fois, sans modification, les tables gelées aux 20 groupes de CIBLE-0478-062-groupes.txt.
+Tables : TABLE-jinmi.tsv (今密) et TABLE-pingmi.tsv (平密), tirées de 0725-028 ; TABLE-beimi.tsv (備密), tirée de 0564-004. Seuls les groupes entièrement lus (certitude « lu ») comptent. Chaque table est appliquée seule, puis leur réunion.
+**Mesure.** (a) Couverture = groupes de la cible présents dans la table / 20. (b) Sens : les caractères obtenus forment-ils une phrase chinoise plausible ? Jugement à la lecture, sans lexique automatique, seulement si (a) atteint le seuil.
+**Témoins.** 200 tables permutées (mêmes groupes, caractères rebattus), graine 2812. AVERTISSEMENT : permuter ne change pas la couverture, donc ce témoin ne discrimine que par le sens et l'écart de 0,30 ne peut pas être atteint sur (a) contre lui. On ajoute donc 200 tables de même taille à groupes tirés au hasard dans 0000-9999 ; l'écart de 0,30 se mesure contre celles-ci.
+**Seuil.** Couverture >= 0,85 ET >= meilleur témoin à groupes aléatoires + 0,30 ET phrase plausible. Sinon : « non lu ».
+**Variante de lecture.** 2830 est la lecture principale ; 2870 est rapportée à part, sans changer le verdict.
+**Fragilité écrite d'avance.** 20 groupes = test très fragile. Le code 真密 (Zhang Xiyuan -> Wu Peifu, 1924) n'est peut-être ni 今密/平密 (1930) ni 備密 (1926) : couverture attendue très faible. Un échec ne dit rien de la solidité des tables ; il dit seulement que ces tables ne lisent pas ce passage. Une présence isolée n'est pas une lecture.
+**Non-aveugle.** Le lecteur (un modèle) avait vu les groupes de la cible avant de geler les tables, et avait remarqué que 1731 figure des deux côtés. Le seuil venait de la consigne et n'a pas été changé.
