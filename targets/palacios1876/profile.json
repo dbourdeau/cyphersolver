@@ -1,0 +1,188 @@
+{
+ "schema_version": 1,
+ "target": "palacios1876",
+ "title": "General M. Palacios (and General M. Escobedo), San Luis Potosi, to the Minister of War: eight telegrams in one letter cipher, 21 January - 2 April 1876 (catalogue 13025)",
+ "documents": [
+  {
+   "id": "13025",
+   "read": "read",
+   "shelfmark": "Archivo Historico de la Secretaria de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11632, PDF pp. 2, 3, 5, 6, 7, 10, 23 (ff. 1, 2, 4, 5, 6, 9, 20); exp. XI/481.4/11530, PDF p. 2 (f. 1); exp. XI/481.4/11282 pp. 2-3 unavailable (HTTP 404)",
+   "year": 1876,
+   "date": "1876-01-21/1876-04-02",
+   "country": "Mexico",
+   "route": "Gen. M. Palacios and Gen. M. Escobedo (San Luis Potosi) -> Minister of War Ignacio Mejia (Mexico City)",
+   "places": {
+    "from": "San Luis Potosi",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 8,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Solved directly from the ciphertext."
+   },
+   "length": {
+    "tokens": 835,
+    "distinct": 26,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Directly transcribed at 250-350 DPI from Memorica Mexico scans of AHSEDENA XI/481.4/11632 (PDF pp. 2, 3, 5, 6, 7, 10, 23) and XI/481.4/11530 (PDF p. 2); XI/481.4/11282 returned HTTP 404.",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "1-to-1 monoalphabetic letter substitution using 24 single letters, digraph ll = ll, and explicit word separator w (26 attested symbols).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "separator symbol"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Checked catalogue.json, DECODE, Cryptiana, and Narvaez (2015). The project hunt lane (21/digital, 21 Dec 2026) recorded three brief draft excerpts in catalogue.json without writing up a target package."
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival transcription, key recovery, and verification; AI collaborator (Gemini) downloaded AHSEDENA XI/481.4/11632 and XI/481.4/11530 from Memorica Mexico, transcribed all 8 available pages, recovered the 26-symbol key (including digraph ll=ll and word separator w), and ran mechanical replay and 5,000-trial permutation controls.",
+  "models": [
+   "Gemini"
+  ],
+  "tools": [
+   "docs/_check_profile.py",
+   "docs/_replay.py",
+   "targets/palacios1876/replay.py",
+   "targets/palacios1876/control.py"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "access",
+   "what": "Downloaded AHSEDENA XI/481.4/11632 and XI/481.4/11530 from Memorica Mexico, rendered all 8 available pages (pp. 2, 3, 5, 6, 7, 10, 23 and p. 2), recorded URLs and SHA-256 hashes in sources.tsv, and documented HTTP 404 for XI/481.4/11282.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "repeat/pattern analysis",
+    "crib testing"
+   ],
+   "what": "Recovered all 26 symbols (24 single letters, digraph ll=ll, and explicit word separator w) across all 8 telegrams (21 Jan - 2 Apr 1876).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Verified mechanical replay (docs/_replay.py, 0.0% unmarked diffs) and 5,000-trial Spanish trigram permutation control against es.json.gz (Z = +8.73, 0/5000).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "first_break": true,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "All 26 symbols (24 single letters, digraph ll=ll, word separator w) recovered across 8 telegrams (835 total tokens, 697 letter tokens); 5,000-trial Spanish trigram permutation control Z = +8.73 (0/5000).",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-21",
+    "note": "Catalogue entry 13025 and hunt-lane screening (21/digital, 21 Dec 2026)"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "date": "2026-12-28",
+    "note": "Transcription of all 8 available telegrams (AHSEDENA XI/481.4/11632 pp. 2, 3, 5, 6, 7, 10, 23 and XI/481.4/11530 p. 2), 26-symbol key table, Spanish readings, English translations, mechanical replay, and 5,000-trial control, with Gemini"
+   }
+  ],
+  "fraction_read": 0.9,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "149 of 166 cipher words match the key output verbatim (89.8%), 15 marked, 0 unmarked, 2 unread; 676 of 697 letter units exact (97.0%) (docs/_replay.py).",
+  "verification": [
+   "key confirms",
+   "statistical test",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "model": "5,000-trial Spanish character-trigram permutation control against es.json.gz (control.py)",
+   "file": "decryption.txt",
+   "tokens": 697,
+   "types": 25,
+   "tokens_per_type": 27.88,
+   "score": -8.2852,
+   "nulls": {
+    "permutation": {
+     "n": 5000,
+     "mean": -12.4332,
+     "sd": 0.475,
+     "max": -10.2479,
+     "z": 8.73,
+     "p": 0.0
+    }
+   },
+   "verdict": "pass",
+   "notes": "5,000 random permutations of the 25 letter values in key.tsv (excluding word separator w) on #13025 (697 letter tokens): Z = +8.73, 0/5000."
+  },
+  "key_evidence": "Decodes all 8 available San Luis Potosi telegrams of Gen. M. Palacios (21 Jan - 17 Mar 1876) and Gen. M. Escobedo (2 Apr 1876) reporting on Donato Guerra, Trevino, Muriel, Sostenes Rocha, Orellana, and Martinez.",
+  "provenance": "contributed",
+  "texts": [
+   {
+    "doc": "13025",
+    "label": "Catalogue 13025 · 1876-01-21/04-02 · Gen. M. Palacios & Gen. M. Escobedo (San Luis Potosi) -> Minister of War (Mexico City)",
+    "state": "read",
+    "language": "es",
+    "transcription": [
+     "transcription.txt"
+    ],
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "Eight ciphered telegrams from San Luis Potosi to the Minister of War (Jan-Apr 1876) reporting Porfirista movements and officers (Donato Guerra, Trevino, Muriel, Sostenes Rocha, Orellana, Martinez, and a Porfirista fund-raising commissioner)."
+   }
+  ]
+ }
+}
