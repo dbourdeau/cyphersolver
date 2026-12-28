@@ -1,0 +1,164 @@
+{
+ "schema_version": 1,
+ "target": "martinez1917_no726",
+ "title": "General Eugenio Martínez, Chihuahua, to General José C. Murguía, Ojinaga, telegram no. 726, 30 December 1917",
+ "documents": [
+  {
+   "id": "t1",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/76, tomo VI, PDF p. 19",
+   "date": "30 December 1917",
+   "year": 1917,
+   "country": "Mexico",
+   "route": "Chihuahua -> Ojinaga, Chihuahua (via United States)",
+   "places": {
+    "from": "Chihuahua",
+    "to": "Ojinaga, Chihuahua"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 192,
+    "distinct": 54,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_76_6.pdf#page=19",
+    "image_quality": "good",
+    "notes": "Typed telegram No. 726, 192 two-digit tokens across 18 runs."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Four consecutive 26-letter shifted alphabets: 01-26 (15=a), 27-52 (41=a), 53-78 (57=a), 79-99+00 (80=a, 00=u).",
+  "symbol_kind": "digits",
+  "word_division": "none",
+  "distinct_symbols": 54,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Catalogue #13009 notes no prior decipherment on the sheet or elsewhere.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Automated cryptanalysis and visual transcription from Memórica PDF scan.",
+  "tools": [
+   "Python 4-band shift solver",
+   "Python bigram control script"
+  ],
+  "models": [
+   "Gemini"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis",
+    "crib testing"
+   ],
+   "what": "Recovered all four consecutive band shifts (A=15, 41, 57, 80) yielding 186/192 exact tokens.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "2,000 shuffled-key trials in control.py; real key strongly separates from null (p <= 0.0005).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Four-band shifted-alphabet recovery from ciphertext.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.969,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "pass",
+   "notes": "Passed docs/_replay.py --check (96.9% unit exact, 0% unmarked), docs/_check_profile.py, and control.py."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry #13009.",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "note": "Transcription, 4-band key recovery, replay, control, reading, and translation.",
+    "date": "2026-12-28"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "t1",
+    "label": "Telegram no. 726, PDF p. 19",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.969,
+    "cipher_words": 28,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "Eugenio Martínez instructs Gen. José C. Murguía at Ojinaga to send escorted wagons to San Sostenes for provisions while Consul Andrés G. García arranges border passage."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository; linked to Memórica México scan."
+ }
+}
