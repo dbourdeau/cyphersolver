@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "target": "perezromero1918_once",
+  "title": "M. Pérez Romero, Mexican legation in Tokyo, to President Carranza, two long letters in key \"ONCE\", 18 September 1918",
+  "documents": [
+    {
+      "id": "ahsedena-481-5-101-8-p270-275",
+      "read": "read",
+      "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.5/101, tomo VIII, PDF pp. 270-275",
+      "date": "18 September 1918",
+      "year": 1918,
+      "country": "Mexico",
+      "route": "Tokyo -> Mexico City",
+      "places": {
+        "from": "Tokyo",
+        "to": "Mexico City"
+      },
+      "language": "Spanish",
+      "pages": 6,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Two typed diplomatic letters on Mexican Legation in Tokyo letterhead (5 full pages of unbroken cipher letters plus signature page), both opening with key indicator 'ONCE'; no contemporary decipherment."
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Memórica México (AHSEDENA exp. XI/481.5/101, tomo VIII, PDF pp. 270-275)",
+        "image_quality": "good"
+      },
+      "length": {
+        "tokens": 4735,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "polyalphabetic"
+    ],
+    "summary": "Period-5 polyalphabetic substitution using five mixed alphabets ('ONCE', K1..K5) with two polyphonic cipher letters (K3:j=e/p, K5:j=o/s), written without word breaks",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "diacritics": {
+      "used": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Not in DECODE, Cryptiana, Lasry WWI Cipher Repository, or Bernardo Montalvo's AHSEDENA index; catalogue #12996.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "first_date": "2026-12-28",
+    "last_date": "2026-12-28",
+    "human_role": "Target selection and quality standards; AI agent visually transcribed all 5 cipher pages of both letters, recovered all 5 mixed alphabets ('ONCE') including the two polyphonic 'j' collisions, and ran statistical and mechanical replay controls.",
+    "models": [
+      "Gemini (Antigravity)"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "Visually transcribed all 5 cipher pages of both letters (4735 cipher letters across 16 phase-aligned segments) from Memórica scans of exp. XI/481.5/101, tomo VIII, PDF pp. 270-275.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "hill climbing"
+      ],
+      "what": "Recovered all 5 mixed alphabets (130 mappings, including declared polyphony K3:j=e/p and K5:j=o/s) via period-5 IC detection, SA, and 2-opt hill climbing on es-modern 4-gram LM.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "control",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "5,000-trial independent 5-alphabet permutation null control (control.py) on es-modern 4-gram LM: real = -2.264800 vs null mean = -7.913787 (sd = 0.322698, z = +17.51, 0/5000 exceedances, p = 0.000200).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Mechanical replay (docs/_replay.py) reproduces all 16 segments across both letters with 0.0% unmarked differences.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "All 5 mixed alphabets of key 'ONCE' recovered from ciphertext alone and verified across both letters (4735 cipher letters, 100% read).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "All 4735 cipher letters across both letters read; 0.0% unmarked differences in replay.json.",
+    "first_break": true,
+    "verification": [
+      "statistical test",
+      "key confirms"
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-28",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): full 5-page transcription from AHSEDENA Memórica scans (exp. XI/481.5/101 t. VIII pp. 270-275), period-5 mixed-alphabet ('ONCE') key recovery, reading, translation, control.py, and replay."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "ahsedena-481-5-101-8-p270-275",
+        "label": "18 Sep 1918, M. Pérez Romero (Tokyo) to President Carranza, two letters in key 'ONCE' (exp. XI/481.5/101, t. VIII, pp. 270-275)",
+        "transcription": "ciphertext.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "es",
+        "state": "read",
+        "cipher_words": 957,
+        "holes": 0,
+        "summary": "In two confidential dispatches from Tokyo, Mexican Minister M. Pérez Romero warns President Carranza that interpreter Nawashima falsely claimed to have delivered Méndez's cipher to the Japanese Navy Minister, notes that the 1917 Ishii-Lansing understanding cooled Japan's stance toward Mexico and that Japan lacks a wireless station able to reach Mexico, and reports that the Japanese Embassy in Washington cleared Lt. Col. Cirlos's machinery export with the US government while Cirlos keeps the Legation in the dark."
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "provenance": "contributed",
+    "fraction_read_unit": "words",
+    "validation": {
+      "date": "2026-12-28",
+      "model": "Spanish 4-gram LM (es-modern)",
+      "file": "decryption.txt",
+      "tokens": 4735,
+      "types": 130,
+      "tokens_per_type": 36.423,
+      "score": -2.2648,
+      "nulls": {
+        "shuffled_5_alphabets": {
+          "n": 5000,
+          "mean": -7.913787,
+          "sd": 0.322698,
+          "max": -6.703918,
+          "z": 17.51,
+          "p": 0.0002
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000-trial independent random permutation of the 5 mixed alphabets in key.tsv (control.py): z = +17.51, 0/5000 exceedances, p = 0.000200."
+    }
+  }
+}
