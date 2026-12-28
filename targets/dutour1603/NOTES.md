@@ -1,12 +1,12 @@
 # Henri IV and Villeroy to the baron du Tour, October 1602 to April 1603 (BnF, Français 20651)
 
-**Status: read in part, open avenues.** 3,151 of 3,482 cipher words in five letters (90.5 %). Readings by Joshua Farrow (warrofua) with Claude and
+**Status: read in part, open avenues.** 3,154 of 3,482 cipher words in five letters (90.6 %). Readings by Joshua Farrow (warrofua) with Claude and
 Gemini, issues #3974, #4131, #4132, #4133, #4134, CC BY 4.0. No person has checked them.
 
 | letter | leaves | cipher signs | cipher words | whole | share | files |
 |---|---|---|---|---|---|---|
 | Henri IV, Paris, 5 Oct 1602 | ff. 25r-26v | 1,425 | 425 | 385 | 90.6 % | `*_f25.*` |
-| Henri IV, Moulins, 13 Mar 1603 | ff. 60r-62r | 3,031 | 1,071 | 1,017 | 94.96 % | `*_f60.*` |
+| Henri IV, Moulins, 13 Mar 1603 | ff. 60r-62r | 3,031 | 1,071 | 1,020 | 95.2 % | `*_f60.*` |
 | Henri IV, Nancy, 4 Apr 1603 | ff. 69r-71r | 3,087 | 1,006 | 905 | 90.0 % | `*_f69.*` |
 | Villeroy, Nancy, 4 Apr 1603 | ff. 74r-74v | 1,321 | 448 | 375 | 83.7 % | `*_f74.*` |
 | the same letter | ff. 75r-75v (f. 76r is in clear) | 937 | 314 | 269 | 85.7 % | `*_f75.*` |
@@ -57,6 +57,14 @@ The other 17 open words of f. 81v are slips, blots and unclear signs of that pag
 **How the words were counted.** `check_words.py` counts from the markup of the readings; the brackets were set by a script that lays the reading on the raw decode.
 A word with one letter that the signs do not give is a hole, also where the word is plain (*ca[u]se*). A passage not read counts as its letters divided by 4.5.
 The contributor proposed "read" (about 99 %) for ff. 25-26 and 60-62: that counts plain slips of the clerk as read.
+
+**Fourth look at ff. 60r-61v, 29 December 2026 (Brice Dudout with Claude agents).** The holes were listed and the list hashed before the image was opened. Native scans of views 72-74; f. 62r was not looked at. A second reader (AI agent) saw crops only, without key or reading.
+
+- *Banderoit* (61r20, sign 5). On the image the sign has the square head and short bar of ga (*a*), not the loop of g (*r*). The sign lists had g; they now have ga. The letters of 1603 over the word give *a* as well, and the second reader found that *a* too, "likely"; the shape itself was not put to the second reader. One hole closed.
+- *L'avancement* (61r05, signs 14-19). The passage had been set aside. The six signs LA 11 ga mj 57 MENT are plain and not cancelled, and each has its usual value: *lauancement*. The clerk writes the word a second time, after "en procurer l'avancement" one line above. The words are read; the repetition is his. Two holes closed.
+- So 1,020 of 1,071 words are whole (95.2 %), and 51 holes are left.
+- Looked at and left as holes: 60v09, 60v18, 60v21 (gutter), 60v24, 61r01 *cel[l]e*, 61r05 *[m]on*, 61r26, 61v02, 61v12 and 61v19. The sign gives another letter than the word needs, or cannot be read. The person xxxiiij stays open.
+- Not changed: the last sign of 61v22 looks more like 12 (*p*) than a2 (*y*); *partant* follows in clear.
 
 **Ff. 69r-71r, second transcription (27 December 2026).** In the first one eleven sign names each stood for two or three shapes that look alike (399 signs), and only 738 of 1,011 words were whole.
 Joshua Farrow, with Gemini, copied the five pages again from the scan (issue #4133) and gave each shape its own name: 144 signs, one value each, 14 signs not named. It replaces the first one, which is in the history of the repository with its table of choices.
