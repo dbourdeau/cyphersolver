@@ -1,0 +1,60 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+12674	23 77 47 88 25 95 46 14 03 01	apaeafacabbnapaqbkakaqbcbaak	[############################]	unread
+12674	12 34 76 07 94 14 25 91	bbabbqananakbcapaqae	[##############]	unread
+12674	12 34 76 07 94 14 25 91	bbabbqananakbcapaqae	[####]	unread
+12674	12 34 76 07 94 14 25 91	bbabbqananakbcapaqae	[##]	unread
+12674	14 03 01 48 91 21 46 97 55 63 14 86 03 48 91 81 51 97 53 95 82 59 48 91 21 51 97 55 51 98 50 07 82 21 16 23 21 93 16	bcbaakapaaaebgaqbcaqadaqbhafbcbnbaapaaaeblafaabcaqaoaabkakbrbcboapaaaebgaabcaqadaqaaamaabaafanbrbgbaaaapbgarbaaa	[########################]	unread
+12674	14 03 01 48 91 21 46 97 55 63 14 86 03 48 91 81 51 97 53 95 82 59 48 91 21 51 97 55 51 98 50 07 82 21 16 23 21 93 16	bcbaakapaaaebgaqbcaqadaqbhafbcbnbaapaaaeblafaabcaqaoaabkakbrbcboapaaaebgaabcaqadaqaaamaabaafanbrbgbaaaapbgarbaaa	[##########################]	unread
+12674	14 03 01 48 91 21 46 97 55 63 14 86 03 48 91 81 51 97 53 95 82 59 48 91 21 51 97 55 51 98 50 07 82 21 16 23 21 93 16	bcbaakapaaaebgaqbcaqadaqbhafbcbnbaapaaaeblafaabcaqaoaabkakbrbcboapaaaebgaabcaqadaqaaamaabaafanbrbgbaaaapbgarbaaa	[################################]	unread
+12674	14 03 01 48 91 21 46 97 55 63 14 86 03 48 91 81 51 97 53 95 82 59 48 91 21 51 97 55 51 98 50 07 82 21 16 23 21 93 16	bcbaakapaaaebgaqbcaqadaqbhafbcbnbaapaaaeblafaabcaqaoaabkakbrbcboapaaaebgaabcaqadaqaaamaabaafanbrbgbaaaapbgarbaaa	[##############]	unread
+12674	14 03 01 48 91 21 46 97 55 63 14 86 03 48 91 81 51 97 53 95 82 59 48 91 21 51 97 55 51 98 50 07 82 21 16 23 21 93 16	bcbaakapaaaebgaqbcaqadaqbhafbcbnbaapaaaeblafaabcaqaoaabkakbrbcboapaaaebgaabcaqadaqaaamaabaafanbrbgbaaaapbgarbaaa	[################]	unread
+12674	40 55 05 45 01 92 02 01	afadaqacbnadakbhapbnak	[######################]	unread
+12674	55 72 93 16	adaqanboarbaaa	[##############]	unread
+12674	21 40 78 76 86 85 51 49 59	bgafbobqbnbbbcaaacakbcbo	[########]	unread
+12674	21 40 78 76 86 85 51 49 59	bgafbobqbnbbbcaaacakbcbo	[################]	unread
+12674	33 72 13 11	araqanboaqabbd	[##############]	unread
+12674	53 97 72 56	aoaabcaqanbobbak	[################]	unread
+12674	06 64 40 48	bcafanafafapaa	[##############]	unread
+12674	96 03 09 33 01 36 64 15 01 01	acafbabfaraqakamaqanafahakak	[##############]	unread
+12674	96 03 09 33 01 36 64 15 01 01	acafbabfaraqakamaqanafahakak	[##############]	unread
+12674	66 98 13 51 17 12 78	aqbcamaaaqabaaanaabbbo	[######################]	unread
+12674	86 93 51 91 25 01	bnaraaaeapaqak	[##############]	unread
+12674	50	baaf	[####]	unread
+12674	18 07 11 44 40 55 78 41 39 07 11 92 01 17	akahanbdbhaaafadaqbobkaaaeaqanbdbhakanaa	[##############]	unread
+12674	18 07 11 44 40 55 78 41 39 07 11 92 01 17	akahanbdbhaaafadaqbobkaaaeaqanbdbhakanaa	[##########]	unread
+12674	18 07 11 44 40 55 78 41 39 07 11 92 01 17	akahanbdbhaaafadaqbobkaaaeaqanbdbhakanaa	[################]	unread
+12674	43 16 08 21 11	abafbaaaapakbgbd	[################]	unread
+12674	96 25 43 03 01 40 01	acafapaqabafbaakafak	[####################]	unread
+12674	31 15 89 60 68 27 23 47 11	bbaqahbfaqanaqblaqbbapacbd	[##############]	unread
+12674	31 15 89 60 68 27 23 47 11	bbaqahbfaqanaqblaqbbapacbd	[############]	unread
+12674	79 62 21 56 97 03 86 71 76 14 48 15 48 65 23	arakaobdbgbbakbcaqbabnabbdbqbcapaaahapaabcaaap	[##############]	unread
+12674	79 62 21 56 97 03 86 71 76 14 48 15 48 65 23	arakaobdbgbbakbcaqbabnabbdbqbcapaaahapaabcaaap	[################]	unread
+12674	79 62 21 56 97 03 86 71 76 14 48 15 48 65 23	arakaobdbgbbakbcaqbabnabbdbqbcapaaahapaabcaaap	[################]	unread
+12674	54 51 09 35 48 35 91 77 03 75 01 58 01 14 14 50 20 38 08 40 54 16 85 21 01 01 40 97 12	beaabfapafapaaapafaeaeafbaabaaakacaaakbcbcbaafaoakbaaqapakafbebaaabbbcbgakakafbcaqbb	[##############]	unread
+12674	54 51 09 35 48 35 91 77 03 75 01 58 01 14 14 50 20 38 08 40 54 16 85 21 01 01 40 97 12	beaabfapafapaaapafaeaeafbaabaaakacaaakbcbcbaafaoakbaaqapakafbebaaabbbcbgakakafbcaqbb	[##########################]	unread
+12674	54 51 09 35 48 35 91 77 03 75 01 58 01 14 14 50 20 38 08 40 54 16 85 21 01 01 40 97 12	beaabfapafapaaapafaeaeafbaabaaakacaaakbcbcbaafaoakbaaqapakafbebaaabbbcbgakakafbcaqbb	[####################]	unread
+12674	54 51 09 35 48 35 91 77 03 75 01 58 01 14 14 50 20 38 08 40 54 16 85 21 01 01 40 97 12	beaabfapafapaaapafaeaeafbaabaaakacaaakbcbcbaafaoakbaaqapakafbebaaabbbcbgakakafbcaqbb	[################]	unread
+12674	54 51 09 35 48 35 91 77 03 75 01 58 01 14 14 50 20 38 08 40 54 16 85 21 01 01 40 97 12	beaabfapafapaaapafaeaeafbaabaaakacaaakbcbcbaafaoakbaaqapakafbebaaabbbcbgakakafbcaqbb	[########]	unread
+12674	51 48 23 31 82 40 55 60 37 08 48	aaapaaapbbaqbrafadaqanaqagafapakapaa	[################]	unread
+12674	51 48 23 31 82 40 55 60 37 08 48	aaapaaapbbaqbrafadaqanaqagafapakapaa	[####################]	unread
+12674	34 51 65 78 02 24 48 97 12 50 95 06 72 33 01 95 24 15 18 15 46 24 37 11 73 99 50 97 03 55 05 81 39 53 22 03	abaabcaaboapbnaoapaabcaqbbbaafbkakbcafanboaraqakbkakaoahakahahaqaoagafbdagaeaabaafbcaqbaadaqacbnblafaeaqaoaaacaqba	[################]	unread
+12674	34 51 65 78 02 24 48 97 12 50 95 06 72 33 01 95 24 15 18 15 46 24 37 11 73 99 50 97 03 55 05 81 39 53 22 03	abaabcaaboapbnaoapaabcaqbbbaafbkakbcafanboaraqakbkakaoahakahahaqaoagafbdagaeaabaafbcaqbaadaqacbnblafaeaqaoaaacaqba	[##########]	unread
+12674	34 51 65 78 02 24 48 97 12 50 95 06 72 33 01 95 24 15 18 15 46 24 37 11 73 99 50 97 03 55 05 81 39 53 22 03	abaabcaaboapbnaoapaabcaqbbbaafbkakbcafanboaraqakbkakaoahakahahaqaoagafbdagaeaabaafbcaqbaadaqacbnblafaeaqaoaaacaqba	[####################]	unread
+12674	34 51 65 78 02 24 48 97 12 50 95 06 72 33 01 95 24 15 18 15 46 24 37 11 73 99 50 97 03 55 05 81 39 53 22 03	abaabcaaboapbnaoapaabcaqbbbaafbkakbcafanboaraqakbkakaoahakahahaqaoagafbdagaeaabaafbcaqbaadaqacbnblafaeaqaoaaacaqba	[####################################]	unread
+12674	34 51 65 78 02 24 48 97 12 50 95 06 72 33 01 95 24 15 18 15 46 24 37 11 73 99 50 97 03 55 05 81 39 53 22 03	abaabcaaboapbnaoapaabcaqbbbaafbkakbcafanboaraqakbkakaoahakahahaqaoagafbdagaeaabaafbcaqbaadaqacbnblafaeaqaoaaacaqba	[##################]	unread
+12674	34 51 65 78 02 24 48 97 12 50 95 06 72 33 01 95 24 15 18 15 46 24 37 11 73 99 50 97 03 55 05 81 39 53 22 03	abaabcaaboapbnaoapaabcaqbbbaafbkakbcafanboaraqakbkakaoahakahahaqaoagafbdagaeaabaafbcaqbaadaqacbnblafaeaqaoaaacaqba	[##############]	unread
+12674	34 16 23 21 01 40 01 19 70 85 12 12 86 17 50 04	abbaaaapbgakafakbbaaarafbbbcbbbbbnanaabaafbbbr	[################]	unread
+12674	34 16 23 21 01 40 01 19 70 85 12 12 86 17 50 04	abbaaaapbgakafakbbaaarafbbbcbbbbbnanaabaafbbbr	[############]	unread
+12674	34 16 23 21 01 40 01 19 70 85 12 12 86 17 50 04	abbaaaapbgakafakbbaaarafbbbcbbbbbnanaabaafbbbr	[##################]	unread
+12674	98 57 34 03 01 31 23 38 85 65 49 07 86 69 07 76 65 08 40 39 35 22 16 11 72 29 53 89 47 02 24 11 18 60 49 40 24 35 91 79 19	amaaaoaqabbaakbbaqapbaaqbbbcbcaaacakanbnamanbqbcaaapakafaeaqapafacaqbaaabdanbobcakaoaabfaqacapbnaobdakahanaqacakafaoapafaearakbbaa	[########]	unread
+12674	98 57 34 03 01 31 23 38 85 65 49 07 86 69 07 76 65 08 40 39 35 22 16 11 72 29 53 89 47 02 24 11 18 60 49 40 24 35 91 79 19	amaaaoaqabbaakbbaqapbaaqbbbcbcaaacakanbnamanbqbcaaapakafaeaqapafacaqbaaabdanbobcakaoaabfaqacapbnaobdakahanaqacakafaoapafaearakbbaa	[############]	unread
+12674	98 57 34 03 01 31 23 38 85 65 49 07 86 69 07 76 65 08 40 39 35 22 16 11 72 29 53 89 47 02 24 11 18 60 49 40 24 35 91 79 19	amaaaoaqabbaakbbaqapbaaqbbbcbcaaacakanbnamanbqbcaaapakafaeaqapafacaqbaaabdanbobcakaoaabfaqacapbnaobdakahanaqacakafaoapafaearakbbaa	[##################]	unread
+12674	98 57 34 03 01 31 23 38 85 65 49 07 86 69 07 76 65 08 40 39 35 22 16 11 72 29 53 89 47 02 24 11 18 60 49 40 24 35 91 79 19	amaaaoaqabbaakbbaqapbaaqbbbcbcaaacakanbnamanbqbcaaapakafaeaqapafacaqbaaabdanbobcakaoaabfaqacapbnaobdakahanaqacakafaoapafaearakbbaa	[##################]	unread
+12674	98 57 34 03 01 31 23 38 85 65 49 07 86 69 07 76 65 08 40 39 35 22 16 11 72 29 53 89 47 02 24 11 18 60 49 40 24 35 91 79 19	amaaaoaqabbaakbbaqapbaaqbbbcbcaaacakanbnamanbqbcaaapakafaeaqapafacaqbaaabdanbobcakaoaabfaqacapbnaobdakahanaqacakafaoapafaearakbbaa	[################]	unread
+12674	98 57 34 03 01 31 23 38 85 65 49 07 86 69 07 76 65 08 40 39 35 22 16 11 72 29 53 89 47 02 24 11 18 60 49 40 24 35 91 79 19	amaaaoaqabbaakbbaqapbaaqbbbcbcaaacakanbnamanbqbcaaapakafaeaqapafacaqbaaabdanbobcakaoaabfaqacapbnaobdakahanaqacakafaoapafaearakbbaa	[##########################]	unread
+12674	98 57 34 03 01 31 23 38 85 65 49 07 86 69 07 76 65 08 40 39 35 22 16 11 72 29 53 89 47 02 24 11 18 60 49 40 24 35 91 79 19	amaaaoaqabbaakbbaqapbaaqbbbcbcaaacakanbnamanbqbcaaapakafaeaqapafacaqbaaabdanbobcakaoaabfaqacapbnaobdakahanaqacakafaoapafaearakbbaa	[##################]	unread
+12674	98 57 34 03 01 31 23 38 85 65 49 07 86 69 07 76 65 08 40 39 35 22 16 11 72 29 53 89 47 02 24 11 18 60 49 40 24 35 91 79 19	amaaaoaqabbaakbbaqapbaaqbbbcbcaaacakanbnamanbqbcaaapakafaeaqapafacaqbaaabdanbobcakaoaabfaqacapbnaobdakahanaqacakafaoapafaearakbbaa	[###################]	unread
+12674	62 38 94 59 65 12 36 55	aobdbaaqanakbcbobcaabbamaqadaq	[##########################]	unread
+12674	22 40 23 85 55 59 55 22 16	acaqafapbbbcadaqbcboadaqacaqbaaa	[################]	unread
+12674	22 40 23 85 55 59 55 22 16	acaqafapbbbcadaqbcboadaqacaqbaaa	[################]	unread

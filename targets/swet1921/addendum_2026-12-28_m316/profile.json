@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "target": "swet1921/addendum_2026-12-28_m316",
+  "title": "SWET Addendum · NARA M316 Roll 41 Frame 0873 (#12674, Kopp to Chicherin, 16 April 1921)",
+  "documents": [
+    {
+      "id": "12674",
+      "read": "not read",
+      "shelfmark": "NARA RG 59, 861.00 · M316-041-0873 (catalogue #12674)",
+      "date": "16 April 1921",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin to Moscow",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 196,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_12674.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-041/M316-041-0873.jpg",
+        "notes": "196 body five-digit groups excluding opener 42886 and service counters 00025..00175; body group 5 read as 42459 directly from M316-041-0873.jpg."
+      },
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "syllabic",
+      "transposition"
+    ],
+    "summary": "SWET Russian dinome substitution table (../key.tsv) with ragged columnar transposition Order 034 (width 27, ../pool.tsv) and 4 fill digits.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "not applicable",
+    "word_division": "none",
+    "notes": "Reuses parent swet1921 key.tsv (SHA-256 7d0a1868a08539f8b746fefc1df974ae98434e368f90f1a91cf604d671d90423) and pool.tsv Order 034 without duplication."
+  },
+  "conditions": {
+    "attack": "sibling key",
+    "prior_solution": {
+      "exists": "partial",
+      "where": "The WWI Cipher Repository, message page: proposed partial reading by George Lasry (27 December 2026) with decoded text, reconstruction and English version. The contributor states that it was not used.",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "human_role": "Automated scan verification, decoding under parent swet1921 tables, replay, and permutation control; human review pending.",
+    "models": [
+      "Google Gemini"
+    ],
+    "first_date": "2026-12-28",
+    "last_date": "2026-12-28"
+  },
+  "solution": [
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "Collated ww1ciphers.com #12674 against high-resolution NARA scan M316-041-0873.jpg, resolving body group 5 from 4.4.. to 42459.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "prediction",
+      "what": "Decoded late indicator groups 71566 80484 to Order 034 and length 956 (fill 4) using parent ../decimal.txt and applied ../pool.tsv Order 034 and ../key.tsv without refitting.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "control",
+      "what": "Ran 5,000 random width-27 column permutations in control.py under fixed parent ../key.tsv (known-table control, not a blind key recovery).",
+      "technique": [
+        "statistical test"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "reading",
+      "what": "Segmented 478 dinomes into 107 estimated Russian words (49 literal, 58 bracketed holes) and produced English translation.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "key_file": [
+      "../key.tsv",
+      "../pool.tsv"
+    ],
+    "method": "read with known key",
+    "method_basis": "Applied existing frozen parent swet1921 Russian dinome table (../key.tsv) and Order 034 (../pool.tsv) indicated by the dispatch's own indicator groups.",
+    "key_evidence": "Indicator groups select Order 034 (width 27, fill 4) from ../pool.tsv without search; 5,000 random width-27 permutation control yields 0/5,000 exceedances.",
+    "contribution": [
+      "transcription"
+    ],
+    "verification": [
+      "matched control",
+      "historical consistency"
+    ],
+    "provenance": "project",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Parent swet1921 Russian substitution table (../key.tsv, SHA-256 7d0a1868...) and Order 034 (../pool.tsv) applied unchanged."
+      },
+      {
+        "who": "lasry",
+        "role": "prior solution",
+        "date": "2026-12-27",
+        "source": "https://www.ww1ciphers.com/message/nara-rg59-m316-r41-0873-1-unidentified",
+        "note": "Proposed partial reading noted on ww1ciphers.com (27 December 2026), with decoded text and an English version."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "12674",
+        "label": "No. 23? (16 April 1921) · catalogue #12674",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "transcription_12674.txt",
+        "decryption": [
+          "decryption_12674.txt"
+        ],
+        "reading": "reading_12674.txt",
+        "translation": "translation_12674_en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Michalski's 12–15 April 1921 bulletins on French pressure over Teschen, Upper Silesia, Slovakia, Hungary, and Briand's ultimatum linking the Franco-Polish commercial and political-military treaties.",
+        "cipher_words": 107,
+        "holes": 58,
+        "read_share": 0.457944,
+        "note": "Every non-literal word is bracketed in reading_12674.txt and counted as a hole."
+      }
+    ],
+    "fraction_read": 0.457944,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "49/107 estimated cipher words literal under ../key.tsv and Order 034; all 58 emended or illegible words counted as holes.",
+    "gaps": [
+      {
+        "item": "Opening group, telegraph digit errors, and dinome 451 (00)",
+        "blocker": "illegible",
+        "detail": "Constantinople radio-intercept carbon copy contains single-digit transmission/typing errors (e.g. 3/5, 2/3, 8/9) and one unassigned 00 dinome; all affected words are bracketed and counted as holes."
+      }
+    ],
+    "notes": "Parent-directory addendum under targets/swet1921/; no upstream parent files modified or duplicated."
+  }
+}
