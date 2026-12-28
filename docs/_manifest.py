@@ -914,7 +914,7 @@ PAGES = [
          rights='Manuscripts: Veneranda Biblioteca Ambrosiana, Milan (previews not reproduced)'),
     dict(slug='suriname1743', footer_date='December 2026', label='Suriname governors&rsquo; cipher 1743&ndash;68', year='1743&ndash;1768', y=1743.99, place='Paramaribo &rarr; Amsterdam', st='partial', stt='known key &middot; partial',
          title='The Suriname governors&rsquo; cipher: five military reports, 1743&ndash;1768',
-         blurb='Muskets, guns and a report of 1768 that says 2,300 men cannot hold the colony. Five papers in the secret alphabet of 1739, deciphered with the known key: 4,373 of 4,608 words. Contributed by Andrew Beling.',
+         blurb='Muskets, guns and a report of 1768 that says 2,300 men cannot hold the colony. Five papers in the secret alphabet of 1739, deciphered with the known key: 4,383 of 4,608 words. Contributed by Andrew Beling.',
          quote='Five or six thousand men are not too many',
          rights='Nationaal Archief, The Hague, 1.05.03, inv. 274 and 86 (CC0); transcription and reading by Andrew Beling (PR #4069)'),
     dict(slug='sperantio1534', label='King John to Bavaria 1533&ndash;34', year='1533&ndash;1534', y=1534, place='Buda &rarr; Munich', st='partial', stt='read in part',
