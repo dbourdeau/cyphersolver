@@ -183,7 +183,8 @@ def unit_of(step, b):
     return CANON.get(u, u)
 
 
-def main():
+def build():
+    """The alignment and the mapping test; used by main() and by ../blind_copy3_2026-12-28/collate3.py."""
     B, dropped = blind()
     A = {r: [s for s in FIRST[r].replace('/', ' ').split()] for r in WORDS}
     for r in WORDS:
@@ -262,7 +263,14 @@ def main():
             confirms[u] = None
         else:
             confirms[u] = top
+    return dict(A=A, B=B, AL=AL, places=places, unit_to=unit_to, ours_to=ours_to, confirms=confirms, merges=merges,
+                dropped=dropped)
 
+
+def main():
+    g = build()
+    A, B, AL, places = g['A'], g['B'], g['AL'], g['places']
+    unit_to, ours_to, confirms, dropped = g['unit_to'], g['ours_to'], g['confirms'], g['dropped']
     out = []
     pr = out.append
     pr('# result of collate.py (seggerde1540, blind copy of 25 Dec 2026)\n')

@@ -1,0 +1,160 @@
+# result of collate3.py (seggerde1540, three-way collation, 28 Dec 2026)
+
+## Copy 3 mapping test (unambiguous places): its unit -> our signs (count)
+  S3         -> Qe=e x36   [ok]
+  S17+S10    -> En=n x18   [ok]
+  S12        -> 9=t x17   [ok]
+  S7         -> ell=i x16   [ok]
+  S6         -> 4=a x13, Qe=e x1   [ok, with differences]
+  S8         -> 5=s x13, 3=u x1   [ok, with differences]
+  S9         -> 2=r x12   [ok]
+  S14        -> sig=f x9, th=h x1   [ok, with differences]
+  S11        -> th=h x9   [ok]
+  S10        -> 7=c x6, En=n x2   [ok, with differences]
+  S15+S16    -> Hg=g x8   [ok]
+  S13        -> Fo=o x7   [ok]
+  S2         -> pi=d x6   [ok]
+  S25        -> 3=u x6   [ok]
+  S21        -> beta=l x5   [ok]
+  S24        -> Cb=b x5   [ok]
+  S26        -> phi=m x3, beta=l x1   [ok, with differences]
+  S27        -> Delta=v x4   [ok]
+  S5         -> Kk=k x4   [ok]
+  S15        -> Hg=g x2, 2=r x1   [ok, with differences]
+  S18+S10    -> En=n x2   [ok]
+  S23        -> xi=w x1   [ok]
+  S28        -> En=n x1   [ok]
+  S4         -> phi=m x1   [ok]
+
+## Our signs -> copy 3 units (count)
+  4      (a) -> S6 x13
+  Cb     (b) -> S24 x5
+  7      (c) -> S10 x6
+  pi     (d) -> S2 x6
+  Qe     (e) -> S3 x36, S6 x1
+  sig    (f) -> S14 x9
+  Hg     (g) -> S15+S16 x8, S15 x2
+  th     (h) -> S11 x9, S14 x1
+  ell    (i) -> S7 x16
+  Kk     (k) -> S5 x4
+  beta   (l) -> S21 x5, S26 x1
+  phi    (m) -> S26 x3, S4 x1
+  En     (n) -> S17+S10 x18, S10 x2, S18+S10 x2, S28 x1
+  Fo     (o) -> S13 x7
+  2      (r) -> S9 x12, S15 x1
+  5      (s) -> S8 x13
+  9      (t) -> S12 x17
+  3      (u) -> S25 x6, S8 x1
+  Delta  (v) -> S27 x4
+  xi     (w) -> S23 x1
+
+## Copy 3 signs with no sign of ours (extra)
+
+## Copy 3 not signs (dropped): S1, S22, free S17
+  M1 35/17 S1
+  M1 35/17 S17
+  M1 35/17 S22?
+  M1 35/17 S22?
+  M2 35/18 S17
+  M2 35/18 S17
+  R11 46/7 S17
+
+## Copy 2 signs with no sign of ours (extra): R11 46/7 S19
+
+## Places that are not agree3 (copy 1 / copy 2 / copy 3 -> class)
+  R11 widerabgreiffung sign 1: copy 1 xi=w; copy 2 S5 (merge w/h/k); copy 3 S23 (no other undoubted place: no value) -> unsettled
+  R11 widerabgreiffung sign 6: copy 1 4=a; copy 2 S7=a, next to the extra sign of copy 2; copy 3 S6 -> settled 2-of-3, value 4=a
+  R11 widerabgreiffung sign 7: copy 1 Cb=b; copy 2 S19=b, next to the extra sign of copy 2; copy 3 S24 -> settled 2-of-3, value Cb=b
+  R11 widerabgreiffung sign 9: copy 1 2=r; copy 2 S10; copy 3 S15 -> agree12 (copy 3 alone differs or doubts: still settled), value 2=r
+  R11 widerabgreiffung sign 15: copy 1 En=n; copy 2 S11; copy 3 S17+S10? -> agree12 (copy 3 alone differs or doubts: still settled), value En=n
+  R11 bur[g]er sign 3: copy 1 2=r (doubted); copy 2 S10; copy 3 S9 -> settled 2-of-3, value 2=r
+  R11 bur[g]er sign 4: copy 1 2=r (doubted); copy 2 S10+S17 ?; copy 3 S15+S20 (no undoubted place elsewhere: no value) ? -> unsettled
+  R11 bur[g]er sign 6: copy 1 2=r; copy 2 S10 ?; copy 3 S9 -> settled 2-of-3, value 2=r
+  R12 holen sign 1: copy 1 th=h; copy 2 S5 (merge w/h/k); copy 3 S14 -> unsettled
+  R12 holen sign 3: copy 1 beta=l; copy 2 S4; copy 3 S26 -> settled 2-of-3, value phi=m (the word needs beta=l)
+  R12 holen sign 5: copy 1 En=n; copy 2 S11; copy 3 S18+S10? -> agree12 (copy 3 alone differs or doubts: still settled), value En=n
+  R12 gar sign 1: copy 1 Hg=g; copy 2 S10; copy 3 S15 (other places tie r x1, g x1: no value) -> unsettled
+  R12 wenig sign 1: copy 1 xi=w; copy 2 S5 (merge w/h/k); copy 3 S5? -> unsettled
+  R12 wenig sign 5: copy 1 Hg=g; copy 2 S10+S17; copy 3 S15+S20 (no undoubted place elsewhere: no value) ? -> agree12 (copy 3 alone differs or doubts: still settled), value Hg=g
+  R13 im sign 2: copy 1 phi=m; copy 2 S4; copy 3 S19 (no undoubted place elsewhere: no value) ? -> agree12 (copy 3 alone differs or doubts: still settled), value phi=m
+  R13 furstentumb sign 9: copy 1 3=u; copy 2 S9 ("maybe same" pair at issue) ?; copy 3 S8 -> unsettled
+  R13 furstentumb sign 11: copy 1 Cb=b; copy 2 S19; copy 3 S24? -> agree12 (copy 3 alone differs or doubts: still settled), value Cb=b
+  R13 betretten sign 1: copy 1 Cb=b; copy 2 S19 ?; copy 3 S7? -> unsettled
+  R13 betretten sign 9: copy 1 En=n; copy 2 S11; copy 3 S28 (no other undoubted place: no value) -> agree12 (copy 3 alone differs or doubts: still settled), value En=n
+  R14 knecht sign 1: copy 1 Kk=k; copy 2 S5 (merge w/h/k); copy 3 S5 -> settled 2-of-3, value Kk=k
+  R14 knecht sign 2: copy 1 En=n; copy 2 S11; copy 3 S18+S10? -> agree12 (copy 3 alone differs or doubts: still settled), value En=n
+  R14 vberfeld sign 1: copy 1 Delta=v; copy 2 S24 ?; copy 3 S29 (no undoubted place elsewhere: no value) ? -> unsettled
+  R15 bleiben sign 1: copy 1 Cb=b; copy 2 S19; copy 3 S20 (no undoubted place elsewhere: no value) ? -> agree12 (copy 3 alone differs or doubts: still settled), value Cb=b
+  R16 vmbligenden sign 2: copy 1 phi=m; copy 2 S4; copy 3 S4? -> agree12 (copy 3 alone differs or doubts: still settled), value phi=m
+  R16 vmbligenden sign 3: copy 1 Cb=b; copy 2 S19; copy 3 S24? -> agree12 (copy 3 alone differs or doubts: still settled), value Cb=b
+  R16 stetten sign 3: copy 1 Qe=e; copy 2 S3 ?; copy 3 S6 -> unsettled
+  R16 kuntschafft sign 1: copy 1 Kk=k; copy 2 S5 (merge w/h/k); copy 3 S5 -> settled 2-of-3, value Kk=k
+  R16 zerung sign 1: copy 1 Hz=z; copy 2 S10+S17; copy 3 S15+S16? -> unsettled
+  R17 gebhart sign 1: copy 1 Hg=g; copy 2 S10+S17; copy 3 S15 (other places tie r x1, g x1: no value) -> agree12 (copy 3 alone differs or doubts: still settled), value Hg=g
+  R17 schencken sign 7: copy 1 Kk=k; copy 2 S5 (merge w/h/k); copy 3 S5 -> settled 2-of-3, value Kk=k
+  R18 monnichhausen sign 4: copy 1 En=n; copy 2 S11; copy 3 S10 -> agree12 (copy 3 alone differs or doubts: still settled), value En=n
+  R18 monnichhausen sign 6: copy 1 7=c; copy 2 S12; copy 3 S17+S10? -> agree12 (copy 3 alone differs or doubts: still settled), value 7=c
+  R19 [J]ost sign 1: copy 1 Cb=b (doubted); copy 2 S8 ("maybe same" pair at issue); copy 3 S7 -> unsettled
+  M1 dem sign 2: copy 1 Qe=e; copy 2 S3; copy 3 S3? -> agree12 (copy 3 alone differs or doubts: still settled), value Qe=e
+  M1 dem sign 3: copy 1 phi=m; copy 2 S4; copy 3 S4 (no other undoubted place: no value) -> agree12 (copy 3 alone differs or doubts: still settled), value phi=m
+  M1 kaiser sign 1: copy 1 Kk=k; copy 2 S5 (merge w/h/k); copy 3 S5 -> settled 2-of-3, value Kk=k
+  M1 kaiser sign 4: copy 1 5=s; copy 2 S9; copy 3 S8? -> agree12 (copy 3 alone differs or doubts: still settled), value 5=s
+  M1 [n]icht sign 1: copy 1 7=c (doubted); copy 2 S11 ("maybe same" pair at issue); copy 3 S10 -> unsettled
+  M2 a[n][g]elegen sign 2: copy 1 7=c (doubted); copy 2 S11 ("maybe same" pair at issue); copy 3 S17+S10? -> unsettled
+  M2 a[n][g]elegen sign 3: copy 1 Hz=z (doubted); copy 2 S10+S17; copy 3 S15+S20 (no undoubted place elsewhere: no value) -> unsettled
+  M2 a[n][g]elegen sign 5: copy 1 beta=l; copy 2 S18; copy 3 S21? -> agree12 (copy 3 alone differs or doubts: still settled), value beta=l
+  M2 seine sign 4: copy 1 En=n; copy 2 S11; copy 3 S10 -> agree12 (copy 3 alone differs or doubts: still settled), value En=n
+  M2 aig[en] sign 4: copy 1 En=n (doubted); copy 2 S11; copy 3 S17+S10 -> settled 2-of-3, value En=n
+  M2 aig[en] sign 5: copy 1 9=t (doubted); copy 2 S3; copy 3 S19 (no undoubted place elsewhere: no value) -> unsettled
+
+## Words
+  R11 widerabgreiffung   copy 3 by the key: _iderabggeiffung after 2 copies: hole; now: hole
+  R11 bur[g]er           copy 3 by the key: bur_er           after 2 copies: hole; now: hole
+  R12 sie                copy 3 by the key: sie              after 2 copies: sure; now: SURE
+  R12 holen              copy 3 by the key: fomen            after 2 copies: hole; now: hole
+  R12 gar                copy 3 by the key: _ar              after 2 copies: hole; now: hole
+  R12 wenig              copy 3 by the key: keni_            after 2 copies: hole; now: hole
+  R12 vor                copy 3 by the key: vor              after 2 copies: sure; now: SURE
+  R12 die                copy 3 by the key: die              after 2 copies: sure; now: SURE
+  R12 stat               copy 3 by the key: stat             after 2 copies: sure; now: SURE
+  R13 im                 copy 3 by the key: i_               after 2 copies: sure; now: SURE
+  R13 furstentumb        copy 3 by the key: furstentsmb      after 2 copies: hole; now: hole
+  R13 betretten          copy 3 by the key: ietrette_        after 2 copies: hole; now: hole
+  R14 ire                copy 3 by the key: ire              after 2 copies: sure; now: SURE
+  R14 knecht             copy 3 by the key: knecht           after 2 copies: hole; now: SURE  <- becomes sure
+  R14 vberfeld           copy 3 by the key: _berfeld         after 2 copies: hole; now: hole
+  R15 darinnen           copy 3 by the key: darinnen         after 2 copies: sure; now: SURE
+  R15 bleiben            copy 3 by the key: _leiben          after 2 copies: sure; now: SURE
+  R16 vmbligenden        copy 3 by the key: vmbligenden      after 2 copies: sure; now: SURE
+  R16 stetten            copy 3 by the key: statten          after 2 copies: hole; now: hole
+  R16 vf                 copy 3 by the key: vf               after 2 copies: sure; now: SURE
+  R16 kuntschafft        copy 3 by the key: kuntschafft      after 2 copies: hole; now: SURE  <- becomes sure
+  R16 zerung             copy 3 by the key: gerung           after 2 copies: hole; now: hole
+  R17 gebhart            copy 3 by the key: _ebhart          after 2 copies: sure; now: SURE
+  R17 schencken          copy 3 by the key: schencken        after 2 copies: hole; now: SURE  <- becomes sure
+  R18 von                copy 3 by the key: von              after 2 copies: sure; now: SURE
+  R18 monnichhausen      copy 3 by the key: moncinhhausen    after 2 copies: sure; now: SURE
+  R18 amelongsen         copy 3 by the key: amelongsen       after 2 copies: sure; now: SURE
+  R19 [J]ost             copy 3 by the key: iost             after 2 copies: hole; now: hole
+  M1  dem                copy 3 by the key: de_              after 2 copies: sure; now: SURE
+  M1  kaiser             copy 3 by the key: kaiser           after 2 copies: hole; now: SURE  <- becomes sure
+  M1  [n]icht            copy 3 by the key: cicht            after 2 copies: hole; now: hole
+  M1  so                 copy 3 by the key: so               after 2 copies: sure; now: SURE
+  M1  hefftig            copy 3 by the key: hefftig          after 2 copies: sure; now: SURE
+  M2  a[n][g]elegen      copy 3 by the key: an_elegen        after 2 copies: hole; now: hole
+  M2  als                copy 3 by the key: als              after 2 copies: sure; now: SURE
+  M2  seine              copy 3 by the key: seice            after 2 copies: sure; now: SURE
+  M2  aig[en]            copy 3 by the key: aign_            after 2 copies: hole; now: hole
+  M2  sachen             copy 3 by the key: sachen           after 2 copies: sure; now: SURE
+
+## Places
+  agree3: 192
+  agree12: 19
+  settled: 10
+  unsettled: 15
+  copy3_only: 19
+  (agree12 = copies 1 and 2 agree undoubted, copy 3 differs or doubts; settled = settled 2-of-3; copy3_only = agree12 places, a disagreement brought in by copy 3 alone)
+
+## Counts of the covered runs (R11-R19, M1-M2)
+  July: 28 words; read in the first count 26; sure after two copies 14; sure after three copies 17
+  May: 10 words; read in the first count 7; sure after two copies 6; sure after three copies 7
