@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "13025",
-   "read": "read",
+   "read": "read in part",
    "shelfmark": "Archivo Historico de la Secretaria de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11632, PDF pp. 2, 3, 5, 6, 7, 10, 23 (ff. 1, 2, 4, 5, 6, 9, 20); exp. XI/481.4/11530, PDF p. 2 (f. 1); exp. XI/481.4/11282 pp. 2-3 unavailable (HTTP 404)",
    "year": 1876,
    "date": "1876-01-21/1876-04-02",
@@ -22,10 +22,10 @@
     "location": [
      "none"
     ],
-    "source": "Solved directly from the ciphertext."
+    "source": "Solved directly from the ciphertext (same key as targets/tolentino1875b and condey1876 #4670); Telegram 7 (17 March) is independently corroborated by Lt. Col. Ramirez's own cipher telegram in issue #4766."
    },
    "length": {
-    "tokens": 835,
+    "tokens": 839,
     "distinct": 26,
     "unit": "symbols",
     "measured": true,
@@ -33,7 +33,7 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Directly transcribed at 250-350 DPI from Memorica Mexico scans of AHSEDENA XI/481.4/11632 (PDF pp. 2, 3, 5, 6, 7, 10, 23) and XI/481.4/11530 (PDF p. 2); XI/481.4/11282 returned HTTP 404.",
+    "source": "Directly transcribed letter-by-letter at 250-350 DPI from Memorica Mexico scans of AHSEDENA XI/481.4/11632 (PDF pp. 2, 3, 5, 6, 7, 10, 23) and XI/481.4/11530 (PDF p. 2); XI/481.4/11282 returned HTTP 404.",
     "image_quality": "good"
    }
   }
@@ -42,7 +42,7 @@
   "types": [
    "monoalphabetic"
   ],
-  "summary": "1-to-1 monoalphabetic letter substitution using 24 single letters, digraph ll = ll, and explicit word separator w (26 attested symbols).",
+  "summary": "1-to-1 monoalphabetic letter substitution using 24 single letters, digraph ll = ll, and explicit word separator w (26 attested symbols), identical to targets/tolentino1875b and condey1876 (#4670).",
   "symbol_kind": "letters",
   "distinct_symbols": 26,
   "diacritics": {
@@ -62,16 +62,16 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
+   "exists": "online",
+   "found": "after reading",
    "used": false,
-   "where": "Checked catalogue.json, DECODE, Cryptiana, and Narvaez (2015). The project hunt lane (21/digital, 21 Dec 2026) recorded three brief draft excerpts in catalogue.json without writing up a target package."
+   "where": "Identical key to targets/tolentino1875b (already in repository, Andrew Beling) and condey1876 (PR #4670); the project (bourdeau) also noted this key for catalogue 13025 on 21 December 2026 (vetting.key_held, hunt lane 21/digital)."
   },
   "inputs": [
    "images"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival transcription, key recovery, and verification; AI collaborator (Gemini) downloaded AHSEDENA XI/481.4/11632 and XI/481.4/11530 from Memorica Mexico, transcribed all 8 available pages, recovered the 26-symbol key (including digraph ll=ll and word separator w), and ran mechanical replay and 5,000-trial permutation controls.",
+  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival transcription, key recovery, and verification; AI collaborator (Gemini) downloaded AHSEDENA XI/481.4/11632 and XI/481.4/11530 from Memorica Mexico, transcribed all 8 available pages letter-by-letter without key bias, recovered the 26-symbol key (identical to targets/tolentino1875b and condey1876), and ran mechanical replay and 5,000-trial permutation controls.",
   "models": [
    "Gemini"
   ],
@@ -81,7 +81,7 @@
    "targets/palacios1876/replay.py",
    "targets/palacios1876/control.py"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-28",
   "last_date": "2026-12-28"
  },
@@ -99,7 +99,7 @@
     "repeat/pattern analysis",
     "crib testing"
    ],
-   "what": "Recovered all 26 symbols (24 single letters, digraph ll=ll, and explicit word separator w) across all 8 telegrams (21 Jan - 2 Apr 1876).",
+   "what": "Transcribed all 839 tokens letter-by-letter from the scans and recovered all 26 symbols (24 single letters, digraph ll=ll, and explicit word separator w) across all 8 telegrams (21 Jan - 2 Apr 1876), matching targets/tolentino1875b and condey1876 (#4670).",
    "result": "worked"
   },
   {
@@ -108,16 +108,16 @@
    "technique": [
     "statistical test"
    ],
-   "what": "Verified mechanical replay (docs/_replay.py, 0.0% unmarked diffs) and 5,000-trial Spanish trigram permutation control against es.json.gz (Z = +8.73, 0/5000).",
+   "what": "Verified mechanical replay (docs/_replay.py: 141/166 cipher words exact = 84.9%, 23 marked, 2 unread, 0.0% unmarked diffs) and 5,000-trial Spanish trigram permutation control (Z = +19.83, 0/5000).",
    "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
-  "first_break": true,
+  "first_break": false,
   "method": "key recovered from ciphertext-only",
-  "method_basis": "All 26 symbols (24 single letters, digraph ll=ll, word separator w) recovered across 8 telegrams (835 total tokens, 697 letter tokens); 5,000-trial Spanish trigram permutation control Z = +8.73 (0/5000).",
+  "method_basis": "All 26 symbols (24 single letters, digraph ll=ll, word separator w) recovered across 8 telegrams (identical to targets/tolentino1875b and condey1876 #4670; project noted key on 21 Dec 2026): 141/166 cipher words exact (84.9%, 25 holes), 671/701 letter units exact (95.7%), Z = +19.83 (0/5000).",
   "key_file": "key.tsv",
   "contribution": [
    "transcription",
@@ -126,21 +126,27 @@
   "credits": [
    {
     "who": "bourdeau",
-    "role": "new cipher",
+    "role": "new cipher with solution",
     "date": "2026-12-21",
-    "note": "Catalogue entry 13025 and hunt-lane screening (21/digital, 21 Dec 2026)"
+    "note": "Catalogue entry 13025 and earlier key note / hunt-lane screening (21/digital, 21 Dec 2026)"
+   },
+   {
+    "who": "ajbeling",
+    "role": "prior solution",
+    "date": "2026-12-27",
+    "note": "Same 1-to-1 letter substitution key already in repository under targets/tolentino1875b"
    },
    {
     "who": "agp1p7",
     "role": "solution",
     "date": "2026-12-28",
-    "note": "Transcription of all 8 available telegrams (AHSEDENA XI/481.4/11632 pp. 2, 3, 5, 6, 7, 10, 23 and XI/481.4/11530 p. 2), 26-symbol key table, Spanish readings, English translations, mechanical replay, and 5,000-trial control, with Gemini"
+    "note": "Letter-by-letter transcription of all 8 available telegrams (AHSEDENA XI/481.4/11632 pp. 2, 3, 5, 6, 7, 10, 23 and XI/481.4/11530 p. 2), 26-symbol key table, Spanish readings, English translations, mechanical replay, and 5,000-trial control, with Gemini"
    }
   ],
-  "fraction_read": 0.9,
+  "fraction_read": 0.8494,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "149 of 166 cipher words match the key output verbatim (89.8%), 15 marked, 0 unmarked, 2 unread; 676 of 697 letter units exact (97.0%) (docs/_replay.py).",
+  "fraction_read_source": "141 of 166 cipher words match the key output verbatim (84.9%), 23 marked sheet slips, 0 unmarked, 2 unread (25 holes total); 671 of 701 letter units exact (95.7%) (docs/_replay.py).",
   "verification": [
    "key confirms",
    "statistical test",
@@ -148,32 +154,32 @@
   ],
   "validation": {
    "date": "2026-12-28",
-   "model": "5,000-trial Spanish character-trigram permutation control against es.json.gz (control.py)",
+   "model": "5,000-trial Spanish character-trigram permutation control (control.py)",
    "file": "decryption.txt",
-   "tokens": 697,
+   "tokens": 701,
    "types": 25,
-   "tokens_per_type": 27.88,
-   "score": -8.2852,
+   "tokens_per_type": 28.04,
+   "score": -9.0869,
    "nulls": {
     "permutation": {
      "n": 5000,
-     "mean": -12.4332,
-     "sd": 0.475,
-     "max": -10.2479,
-     "z": 8.73,
+     "mean": -9.8135,
+     "sd": 0.0366,
+     "max": -9.6085,
+     "z": 19.83,
      "p": 0.0
     }
    },
    "verdict": "pass",
-   "notes": "5,000 random permutations of the 25 letter values in key.tsv (excluding word separator w) on #13025 (697 letter tokens): Z = +8.73, 0/5000."
+   "notes": "5,000 random permutations of the 25 letter values in key.tsv (excluding word separator w) on #13025 (701 letter tokens / 705 chars): Z = +19.83, 0/5000 (embedded_es_corpus)."
   },
-  "key_evidence": "Decodes all 8 available San Luis Potosi telegrams of Gen. M. Palacios (21 Jan - 17 Mar 1876) and Gen. M. Escobedo (2 Apr 1876) reporting on Donato Guerra, Trevino, Muriel, Sostenes Rocha, Orellana, and Martinez.",
+  "key_evidence": "Decodes all 8 available San Luis Potosi telegrams of Gen. M. Palacios (21 Jan - 17 Mar 1876) and Gen. M. Escobedo (2 Apr 1876) using the same key as targets/tolentino1875b and condey1876 (#4670); Telegram 7 (17 March) is independently corroborated by Lt. Col. Ramirez's own cipher dispatch in issue #4766.",
   "provenance": "contributed",
   "texts": [
    {
     "doc": "13025",
     "label": "Catalogue 13025 · 1876-01-21/04-02 · Gen. M. Palacios & Gen. M. Escobedo (San Luis Potosi) -> Minister of War (Mexico City)",
-    "state": "read",
+    "state": "read in part",
     "language": "es",
     "transcription": [
      "transcription.txt"
@@ -181,7 +187,10 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "summary": "Eight ciphered telegrams from San Luis Potosi to the Minister of War (Jan-Apr 1876) reporting Porfirista movements and officers (Donato Guerra, Trevino, Muriel, Sostenes Rocha, Orellana, Martinez, and a Porfirista fund-raising commissioner)."
+    "summary": "Eight ciphered telegrams from San Luis Potosi to the Minister of War (Jan-Apr 1876) reporting Porfirista movements and officers (Donato Guerra, Trevino, Muriel, Sostenes Rocha, Orellana, Martinez — corroborated by Ramirez's cipher dispatch in issue #4766 — and a Porfirista fund-raising commissioner).",
+    "cipher_words": 166,
+    "holes": 25,
+    "read_share": 0.8494
    }
   ]
  }
