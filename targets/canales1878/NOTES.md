@@ -1,6 +1,6 @@
 # canales1878: Servando Canales to the Ministry of War, Camargo and Matamoros, April-July 1878 (catalogue 11485)
 
-Status: read in part, open avenues. 187 of 215 cipher words read (87.0%, strict count of 24 Dec 2026; no counted telegram under 60%). The Canales telegrams of exp. 9925 were tried on 24 Dec 2026 (rerun): all are of 1879 and in another number table, so none is a sibling in this key and none is the rectified telegram of 13 July 1878.
+Status: read in part, open avenues. Five telegrams of 1877 were added on 28 Dec 2026 and are read (section below). The six of 1878: 187 of 215 cipher words read (87.0%, strict count of 24 Dec 2026; no counted telegram under 60%). The Canales telegrams of exp. 9925 were tried on 24 Dec 2026 (rerun): all are of 1879 and in another number table, so none is a sibling in this key and none is the rectified telegram of 13 July 1878.
 
 Six cipher telegrams of General Servando Canales are decoded with
 every slip marked: by the key alone 177 of 215 cipher words sure (82.3%), 34 probable, 4 holes. Two of the six have a decipherment of the
@@ -172,6 +172,35 @@ Washington.
 **Proposed and not taken over.** S14, 2 33 13: *á tí* (one wrong figure). A, 33 30 6 33 9 26 40 1: *trayendo* for *tratando*. S29, 4 5 9: *le*, already noted. They rest on the sense only. The run of A before "el resto" stays open.
 
 **Around the telegrams, from the issue, not checked by us.** Exp. 9921 p. 4 answers the telegrams of 27 April; p. 3 (Reynosa, 29 April) says that a cipher telegram of the minister was wrong or in a key other than that "del Sr. Gral. Díaz"; exp. 9920 p. 73 answers the telegram of 2 August. The corrected copy of 13 July was not found in exp. 9920, 9921 or 9923, nor on pp. 61-80 of exp. 9922.
+
+## Five telegrams of September to November 1877, in the same key
+
+Added on 28 December 2026 from issue #4505 (tox5tox5, with Claude Opus 5.6, CC BY 4.0). [Reading](reading_1877.md) · [English](translation_1877.md) · [numbers](transcription_1877.txt) · [word by word](words_1877.tsv) · [check](decode_1877.py)
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [11685 p. 64](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11685.pdf#page=64) | Gen. S. Canales | Matamoros, 1877-09-20 | 11685 p. 66 | 42 | 9 | 7 | 2 | 0 |
+| [11685 p. 91](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11685.pdf#page=91) | Gen. S. Canales | Matamoros, 1877-11-06 | 11685 p. 93 | 160 | 30 | 26 | 4 | 0 |
+| [11685 p. 106](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11685.pdf#page=106) | Gen. S. Canales | Matamoros, 1877-11-12 | 11685 p. 105 | 46 | 8 | 6 | 2 | 0 |
+| [11685 p. 115](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11685.pdf#page=115) | Gen. S. Canales | Matamoros, 1877-11-12 | 11685 p. 114 | 40 | 7 | 6 | 1 | 0 |
+| [11685 p. 112](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11685.pdf#page=112) | Gen. S. Canales | Matamoros, 1877-11-14 | 11685 p. 111 | 89 | 18 | 15 | 3 | 0 |
+| all | | | | 377 | 72 | 60 | 12 | 0 |
+
+The clear copies of the time are in the file. The key, made from telegrams of 1878 and not changed, gives 364 of the 377 numbers; 13 are wrong and none is outside the key. So the key was in use seven months before the first telegram above, and this is a second test of it on texts that were not used to make it. The failed pre-registered test above stands as it is.
+
+They are about the band of Amador. Canales asked to resign, but will not leave his post before he is relieved (20 September). He raises fifty local men under Colonel Arcadio Falcón (6 November) and asks for a hundred (14 November). The telegram of 9 November that Naranjo sent about the same events is in [naranjo1877](../naranjo1877/NOTES.md), and that of Cuéllar of 3 November in [cuellar1877](../cuellar1877/NOTES.md).
+
+With them the folder has 259 of 287 cipher words read (90.2%); 187 of 215 (87.0%) in the six telegrams of 1878.
+
+Words with a slip (in brackets what the numbers give):
+
+- 11685 p. 64: *no* (n), *abandonada* (qaandonada)
+- 11685 p. 91: *localidades* (loilidades), *clases* (claces), *mayor* (macr), *arcadio* (arcadie)
+- 11685 p. 106: *naranjo* (naranso), *emprendidas* (emprendioeas)
+- 11685 p. 115: *plaza* (plarra)
+- 11685 p. 112: *coronel* (corojel), *persiguiendo* (peersiguiendo), *fuerza* (fuersa)
+
+The numbers and the clear copies were not compared with the scans in the review. No person has checked them.
 
 ## Remaining gaps
 

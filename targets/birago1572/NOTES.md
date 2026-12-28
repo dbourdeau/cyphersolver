@@ -4,6 +4,8 @@ Status: read in part (30 Nov 2026). Nine cipher letters of 1572 read with S. Tom
 
 Recount of 24 Dec 2026, after corrected passages were carried into `texts/*_reading.md` (last section): 758 of 836 measured words (0.907). The figures above and in the table below are those of 1 Dec 2026.
 
+Recount of 27 Dec 2026 (last section): 774 of 835 measured words (0.927); no. 87 0.964, the other long letters still under 0.95.
+
 Contributed by Brice Dudout (L'Europe chiffrée), with Claude Opus 5.5 agents. **The key is Tomokiyo's**, not ours: Satoshi Tomokiyo, Cryptiana, `nevers.htm`, "Nevers-Birago Cipher (1572)", reconstructed from the decipherment attached to no. 87. What is ours: the transcription, the corrections to the key listed below, and the readings of the letters no one had read.
 
 ## Documents
@@ -235,3 +237,35 @@ The two "servigio" (nos. 87 and 90) are not in the table of `readings_revised.md
 The measured total changes because some unread groups are now several words. `fraction_read` is set to 0.907. No. 77 (24 cipher words) now has two holes, which is within the floor for short texts, so it is "read" (decided at the review of PR #3515); the other five stay "read in part". The review grades of the six letters were renewed at that review.
 
 **Still open:** codes 53, 58, 67 and 15; the cross with four dots (no. 71); the blotted sign after "sii", the sign before "osa" and the r of "reruigio" (no. 85); `y` (no. 90 § 6); "se mai ..." (§ 2) and "se si [...]" (§ 7) of no. 90; the blot after "habbi"; the letters in the gutter. The lines under Remaining gaps were rewritten to match on 24 Dec 2026.
+
+## Probable words tested against the key (27 Dec 2026, Brice Dudout with Claude)
+
+**Question.** Many words of nos. 86, 87 and 90 were marked `[?word]` although the key gives every sign (Sua Maestà, questo, non...). The README bar says "a word is read when the key gives it [...] with nothing supplied". We applied that sentence in both directions, by a rule written and hashed before the measure (`verification_p95_2712/RULE.md`, SHA-256 in `RULE.sha256`; the order rests on our own record). The readings, the key and the existing sign files were known: this is not a blind test of the reading.
+
+**Rule, in short.** A probable word becomes sure only if every sign is written, every sign has a value from Tomokiyo, from the word signs the slip of no. 87 gives, or from at least two other sure words, the values spell the word unedited, the sign forms agree with KubaFracek's blind transcription, and no other word fits. Run the other way, a word counted sure that fails this becomes a hole.
+
+**Slip of no. 87: control failed, not used.** A model reader that had seen no reading copied the slip again (`slip_copy_B.txt`). It agrees with 167 of the 192 sure words of no. 87 (87.0%); the rule asked for 90%. The differences are mostly the abbreviated "car^la", the clerk's i for o, and letters the cipher itself lacks, but the threshold was fixed, so [?Cardè], [?ciò], [assicurare] and [Il], which only the slip supports, stay holes. The five word signs (Sua Maestà, questo, questi, non, ancor) are given by the slip at every one of their places.
+
+| letter | no longer marked | newly marked |
+|---|---|---|
+| 87 | openione, havere, Sua Maestà, questo (2), questi, non (2), fratello, ancor, male, effetto, laudarei | go[v]erni (written "goerni"), n[on]dimeno ("ndimeno"), qu[e]sta ("qufsta") |
+| 86 | anzi, ei, sii, megio, Sua Maestà, Sanfrè | Lomb[a]rdia, dimo[s]tra, Nondim[e]no (letters in the gutter), [?sarà] (the = sign as s, once only), [?bene] (the sign for b in one other word only) |
+| 90 | Sua Maestà, questo (section 1), se (section 2), difficultà | none |
+| 77 | none | [?metermi] (R with a stroke = m, once only) |
+
+Also corrected: no. 87 has "meco dimostrare", without the "di" the reading supplied; "ubedientisimo", "Genevra" and "voler fare" follow the spelling of the cipher.
+
+**Kept as holes on purpose:** the dotted delta = questo (no. 86 V16, no. 90 B5: the slip shows only the slashed form), the barred 8 = come, the bracket alone = del, the fork = si, codes 53, 58, 67, 15, and every letter in the gutter.
+
+**Count** (`verification_kubafracek/count_words.py`, unchanged; it gives 758 of 836 on the former files):
+
+| letter | before | now | share |
+|---|---|---|---|
+| no. 87 | 202 / 221 | 212 / 220 | 0.964 |
+| no. 86 | 196 / 219 | 198 / 219 | 0.904 |
+| no. 90 | 241 / 264 | 246 / 264 | 0.932 |
+| no. 77 | 31 / 33 | 30 / 33 | 0.909 |
+| nos. 71, 85, 82, f. 166 | unchanged | unchanged | |
+| all | 758 / 836 | 774 / 835 | 0.927 |
+
+The class stays "read in part". No. 87 passes 0.95, and its passage already has a decipherment of the time; its state and grade are left to the reviewer. No. 77 now has three holes in 24 cipher words, over the short-text floor of two, so its state is set to "read in part"; the maintainers may judge that the stroked R is simply R (m), which would restore it. The remaining gap in nos. 71, 85, 86 and 90 is mostly letters in the binding and open codes: we see no honest way to 0.95 for the whole target without a photograph of the opened volume.

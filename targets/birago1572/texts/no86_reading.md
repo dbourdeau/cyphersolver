@@ -4,36 +4,36 @@ Cipher passages: f. 174r (3 lines, after "...ne tampoco"), f. 174v (22 lines, af
 No contemporary decipherment is known for this letter. Marks as in no. 87; clear text around the cipher in ⟨angle brackets⟩. Spelling of the cipher kept.
 
 ## Reading (Italian)
-f. 174r: ⟨ne tampoco⟩ credo vi pensi, [?anzi] per contrario ch'[?ei] [?sii] in qualche pratica et forsi stretta con [47 = Bellegarde] per conto dil governo di Carmagnola.
+f. 174r: ⟨ne tampoco⟩ credo vi pensi, anzi per contrario ch'ei sii in qualche pratica et forsi stretta con [47 = Bellegarde] per conto dil governo di Carmagnola.
 
-f. 174v: ⟨habbi col mezo dil figliolo⟩ di deto baro[n]e a negotiar e questa pratica. Io [?conosco] bene che ei non è savio abbastanza.
+f. 174v: ⟨habbi col mezo dil figliolo⟩ di deto baro[n]e a negotiar e questa pratica. Io [?conosco] [?bene] che ei non è savio abbastanza.
 et di già gli homini di Carmagnola ne restano travagliati, con tuto che la collera di [47 = Bellegarde] gi[un]ta alle altre sue qualità
-è incompatibile; nondimeno li Ugonotti di Carmagnola sono [?tristissimi], con il [?megio] delli suoi capitan[i], che sono la ambidoi
+è incompatibile; nondimeno li Ugonotti di Carmagnola sono [?tristissimi], con il megio delli suoi capitan[i], che sono la ambidoi
 sono Ugonotti; hano di maniera praticato le cose che lui res[ta] domestico loro; et deti Ugonotti sono poi u[ni]ti con Costanzo Cordero,
-di manie[ra] che li huomini da beni et [88 = cattolici] non posono che p[a]tire, e alla fine Carmagnola sarà [?sì] una nuova Ginevra, oltra che nelle
-parti di Lombardia. [?questo] nome del baron de Sadres per le co[se] pasate si rende sì odioso che il [8 = Re] ne [?è] malvolsuto; quanto a me
-ei si dimostra dil tuto affetionatisimo. Nondimeno quello che io dico è per il servigio di [?Sua Maestà]; ho bene a caro le cose [?si]
-governano di mo[do] che per volere fare il servigio del [8 = Re] io non
+di manie[ra] che li huomini da beni et [88 = cattolici] non posono che p[a]tire, e alla fine Carmagnola [?sarà] [?sì] una nuova Genevra, oltra che nelle
+parti di Lomb[a]rdia. [?questo] nome del baron de Sadres per le co[se] pasate si rende sì odioso che il [8 = Re] ne [?è] malvolsuto; quanto a me
+ei si dimo[s]tra dil tuto affetionatisimo. Nondim[e]no quello che io dico è per il servigio di Sua Maestà; ho bene a caro le cose [?si]
+governano di mo[do] che per voler fare il servigio del [8 = Re] io non
 
 f. 175r: aquisti la mala gratia d'altri.
 
-f. 175v: ⟨et con ho scritto al⟩ pratica strettamente per conto dil governo con il baron; credo anche c[on] [?Sanfrè].
+f. 175v: ⟨et con ho scritto al⟩ pratica strettamente per conto dil governo con il baron; credo anche c[on] Sanfrè.
 
 ## Translation (English)
-f. 174r: ⟨nor⟩ do I believe he thinks of it, [?rather] on the contrary that [?he] [?is] in some dealing, and perhaps a close one, with [47 = Bellegarde] about the government of Carmagnola.
+f. 174r: ⟨nor⟩ do I believe he thinks of it, rather on the contrary that he is in some dealing, and perhaps a close one, with [47 = Bellegarde] about the government of Carmagnola.
 
-f. 174v: ⟨has, through the son⟩ of the said baron, to negotiate this dealing. I [?know] well that he is not wise enough.
+f. 174v: ⟨has, through the son⟩ of the said baron, to negotiate this dealing. I [?know] [?well] that he is not wise enough.
 And already the men of Carmagnola are left sorely troubled by it, although Bellegarde's temper added to his other qualities is unbearable;
-nevertheless the Huguenots of Carmagnola are [?most wicked], with the [?best] of his captains, both of whom are Huguenots there;
+nevertheless the Huguenots of Carmagnola are [?most wicked], with the best of his captains, both of whom are Huguenots there;
 they have handled things in such a way that he remains on familiar terms with them; and the said Huguenots are then united with Costanzo Cordero,
-so that the good men and the [88 = Catholics] can only suffer, and in the end Carmagnola will [?indeed] be a new Geneva, besides the
+so that the good men and the [88 = Catholics] can only suffer, and in the end Carmagnola [?will] [?indeed] be a new Geneva, besides the
 parts of Lombardy. [?This] name of the baron de Sadres has made himself so hateful by past [deeds] that the [8 = King] [?is] ill-disposed to him for it; towards me
-he shows himself most affectionate in everything. Nevertheless what I say is for the service of [?His Majesty]; I am glad that things [?are]
+he shows himself most affectionate in everything. Nevertheless what I say is for the service of His Majesty; I am glad that things [?are]
 governed so that, in wishing to do the service of the [8 = King], I do not earn
 
 f. 175r: the ill will of others.
 
-f. 175v: ⟨and as I wrote to⟩ he deals closely about the government with the baron; I believe also with [?Sanfrè].
+f. 175v: ⟨and as I wrote to⟩ he deals closely about the government with the baron; I believe also with Sanfrè.
 
 ## Notes
 - [47 = Bellegarde] = code 47 (value from the no. 87 slip); [88 = cattolici] = 88, [8 = Re] = 8 (same slip); [?Sua Maestà] = the barred A with a cross, "sua mta" on the no. 87 slip.
@@ -57,3 +57,5 @@ f. 175v: ⟨and as I wrote to⟩ he deals closely about the government with the 
 Read bar (README Conventions, 19 Nov 2026: sure words only; measured with research/reading_audit/v10_relabel.py, clear text in ⟨⟩ left out): 36 holes in 217 measured words, read share 0.834 (after the inventory of forms and plate 161, 1 Dec 2026).
 
 Recount 24 Dec 2026 (same bar and script; `verification_kubafracek/count_words.py`): 23 holes in 219 measured words, read share 0.895 (before: 36 in 217, 0.834).
+
+Recount 27 Dec 2026 (same bar and script; rule in `verification_p95_2712/RULE.md`; words changed listed in NOTES.md, last section, which replaces what the notes above say of their marks): 21 holes in 219 measured words, read share 0.904 (before: 23 in 219, 0.895).

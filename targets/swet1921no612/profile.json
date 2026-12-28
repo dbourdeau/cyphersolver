@@ -1,0 +1,188 @@
+{
+ "schema_version": 1,
+ "target": "swet1921no612",
+ "title": "SWET radiogram no. 612, Zarkh (Berlin) to Andrei Lezhava, through Georgy Chicherin (Moscow), 7 July 1921 (catalogue 9161)",
+ "documents": [
+  {
+   "id": "9161",
+   "country": "Soviet Russia",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Heading and signature in clear; no decipherment on the sheet."
+   },
+   "read": "read in part",
+   "date": "1921-07-07",
+   "year": 1921,
+   "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.660, part 2, PDF pp. 133-134",
+   "route": "Zarkh (Berlin) -> Andrei Lezhava, through Georgy Chicherin (Moscow)",
+   "places": {
+    "from": "Berlin",
+    "to": "Moscow"
+   },
+   "pages": 2,
+   "length": {
+    "tokens": 492,
+    "distinct": 10,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200704063402id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_2.pdf#page=133",
+    "image_quality": "fair",
+    "notes": "Not compared with the sheet in the review. Compared with the separate transcription on David Oranchak's page: 16 of 107 groups differ, mostly in one figure. 492 figures of text after the opener, counters, indicators and filling are taken off, lost figures included."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "transposition"
+  ],
+  "summary": "SWET cipher of 1921: two-figure Russian table, then a columnar transposition of 29 columns (order 002).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 100,
+  "key_order": "not applicable",
+  "word_division": "none",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "David Oranchak's page of 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen) has a transcription and lists the message as not read; its search at 29 columns did not find the order (swet_open/results)."
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Vincent Johansson directed the work of Google Gemini (Antigravity); the division of work is not stated. No person has checked the reading.",
+  "models": [
+   "Gemini (Google)"
+  ],
+  "tools": [
+   "decode.py"
+  ],
+  "sessions": "unknown",
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "solver",
+   "what": "Letter table of targets/swet1921 unchanged. One group lost before the first counter; its place was fitted so that both pairs of indicators agree (002, 492). Column order of 29 found by simulated annealing on pair statistics over 17 to 36 columns.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "what": "Review: letter trigrams of the other SWET texts give -2.47 a letter; mean of 2,000 random orders -3.52, best -3.25; the best single exchange or move of columns -2.58. The separate transcription of David Oranchak gives the same text with this order.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "Review: decoded with another script, the same text letter for letter; 40 of 69 words exact.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "first_break": true,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The column order was found on this message alone; the letter table was known from other radiograms (targets/swet1921).",
+  "key_file": [
+   "key.tsv",
+   "key.json"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "sender or date identified"
+  ],
+  "provenance": "contributed",
+  "fraction_read": 0.58,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md: 40 of 69 words exact in the output of the key.",
+  "gaps": [
+   {
+    "item": "29 of 69 words with a wrong, missing or supplied letter",
+    "blocker": "illegible",
+    "detail": "Lost or wrongly received figures; only one copy is known."
+   }
+  ],
+  "verification": [
+   "matched control",
+   "key confirms"
+  ],
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 9161."
+   },
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "note": "letter table of targets/swet1921, unchanged"
+   },
+   {
+    "who": "johansson",
+    "role": "solution",
+    "date": "2026-12-27",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4564",
+    "note": "transcription, column order, reading and translation, with Google Gemini; MIT licence"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "9161",
+    "label": "Berlin to Moscow, radiogram 612 (7 July 1921)",
+    "state": "read in part",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation_en.md",
+    "language": "ru",
+    "cipher_words": 69,
+    "holes": 29,
+    "read_share": 0.58,
+    "summary": "Zarkh to Lezhava: from August 1920 to 1 June 1921 purchases came to 380 million marks; 298 are paid, 82 remain. Stomonyakov brings the detailed statement.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4564 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "The sense is clear and the sum agrees (298 + 82 = 380), but 29 of 69 words have a wrong or missing letter."
+    }
+   }
+  ]
+ }
+}

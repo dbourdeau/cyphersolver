@@ -1,0 +1,173 @@
+{
+ "schema_version": 1,
+ "target": "almaraz1880",
+ "title": "José M. Almaraz, Mexican consul at Rio Grande City, Texas, to the Secretary of War, 2 June 1880",
+ "documents": [
+  {
+   "id": "11687 p. 34",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11687, PDF p. 34",
+   "date": "1880-06-02",
+   "year": 1880,
+   "country": "United States",
+   "route": "Rio Grande City -> Mexico City",
+   "places": {
+    "from": "Rio Grande City",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 11687 p. 33.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 342,
+    "distinct": 56,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11687.pdf#page=34",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the image in the review. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-digit numbers for letters. The tens figure picks one of three rows, the units figure the letter in the row, in alphabetical order; three numbers for each letter.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 63,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The War Ministry's clear copies are in the same files. Whether the telegrams are printed was not searched.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "tox5tox5 directed the work; Claude Opus 5.6 found the items, copied and read them. No person has checked the images or the texts.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "key from source",
+   "what": "Contributor: the telegrams set against the clear copies of the time in the same files; one value for each number.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Repeated in the review by script: 76 of 77 cipher words straight from the key, 1 with a slip settled by the clear copies, 0 not settled. Compared with 1757 key files of the repository, none fits. The scans were not compared.",
+   "result": "worked"
+  },
+  {"date": "2026-12-27", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 342 tokens, 56 types, es-modern order 4: reading -1.861 per letter; random keys -6.783 (z 12.1); key annealed onto shuffled ciphertext best -3.223 (mean -3.468, z 13.1); annealer on the real text -2.825. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-27", "model": "es-modern", "file": "validation.tsv", "tokens": 342, "types": 56, "tokens_per_type": 6.11, "score": -1.861, "nulls": {"random keys": {"n": 200, "mean": -6.783, "sd": 0.407, "max": -5.811, "z": 12.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.468, "sd": 0.123, "max": -3.223, "z": 13.1, "p": 0.1429}}, "power": -2.825, "verdict": "pass", "notes": "claimed per-occurrence score -1.861; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.825"}, 
+  "class": "already solved",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Clear copies of the time in the same files.",
+  "key_file": "key.tsv",
+  "key_evidence": "The clear copy of the time (11687 p. 33): 341 of 342 numbers agree. Each half reads the other (contributor: 165 right, 0 wrong; 156 right, 1 wrong).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": ["contemporary decipherment", "statistical test"],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 77 of 77 cipher words; 76 straight from the key, 1 with a slip from the clear copies, 0 not settled.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tox5tox5",
+    "role": "new cipher",
+    "date": "2026-12-27",
+    "note": "The item, the key and the readings. With Claude Opus 5.6; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4569"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-27",
+    "note": "Copies of the telegrams. With Claude Opus 5.6; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4569"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copy in the same files (11687 p. 33).",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11687.pdf#page=33"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "11687 p. 34",
+    "label": "2 June 1880, Almaraz: the garrison of Fort Ringgold",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 2 June 1880, Almaraz: the garrison of Fort Ringgold",
+    "translation": "translation.md",
+    "summary": "All the infantry of Fort Ringgold, Black soldiers, has left for Fort Concha; white soldiers are to replace it.",
+    "cipher_words": 77,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "76 of 77 cipher words straight from the key, 1 with a slip in the numbers from the clear copy, 0 not settled.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4569 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Read in Spanish: clear and cipher together. 76 of 77 cipher words straight from the key, 1 with a slip in the numbers from the clear copy, 0 not settled. Not compared with the scan. No person has checked it."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked.",
+  "gaps": []
+ }
+}

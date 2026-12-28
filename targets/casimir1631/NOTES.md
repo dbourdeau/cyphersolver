@@ -164,6 +164,23 @@ Builds on Viktor Kvant's original transcriptions and polyphony hypothesis (issue
   - **Post-diagnostic finding (`key_k6.tsv`, NOT tested on a fresh held-out):** Inspecting the 9 missed German words in `0107R` immediately revealed `45 = k` (*erstrecken*, *kupfer*, *zuruck*) and `29 = z` (*bezalt*, *ietzigen*, *muntz* — note `29=z` was already present in Dudout's raw 0305 counts `{'p': 4, 'i': 1, 'z': 1}` but omitted from `key_k5.tsv`). Because all bare Casimir-cipher letters in `R0002222` are now spent, `key_k6.tsv` is filed strictly as post-diagnostic and the combined `S_seg` test stands as **NOT VALIDATED** (`FAIL`).
 - **Marked reading of catalogue 5349 (`reading_5349.md`, `translation_5349.md`, `word_ledger_5349.tsv`).** With `364 = Bischoff` attested by the 20 February 1632 French Rosetta, `52 = w` attested by *Hagenaw* on `0158L`, `842 = Königs` attested by the 5 March 1632 Rosetta, and `36`/`49` verified on the 4982x3957 px scan of `R0002222_00173`, **12 of 13 cipher words (92.3%)** of catalogue `5349` decode directly from Rosetta-attested values (leaving only `[393]` unread, blocker: no-key-material): *"[393] wie die sag, sich des [Bischoff]thumb Bremen, impatroniren, will [Königs] werden, solte"*. The six longer dispatches (`5436, 5437, 5392, 5348, 0104R, 0107R`) are mechanically decoded in `decoded_k6_all.txt` but remain honestly classed **`decoded, not read`** because 12-30% of their cipher words are unattested 3-4 digit nomenclator codes and the combined `S_seg` bar was not cleared.
 
+## The Doublet cipher is the Swedish chancery table of 1632-1633 (28 Dec 2026, Andrew Sabo, issue #4576)
+
+The second cipher, in which the two glossed copies ("Doublets") are written, is the table of `targets/fegraeus1632/key.tsv` (also in
+`oxenstierna1633`, `delagardie1632` and `grubbe1632`): three numbers in a row for each letter, 12-14 z, 15-17 s, and so on to 81-83 t.
+`scripts/doublet_chancery.py` applies it, unchanged, to the Doublet of 5 March 1632:
+
+- 1,290 of 1,298 groups have a value. 1,213 of 1,255 letters (96.7%) are those learned here from the glosses, and 35 open places are filled.
+- The other 42 letters are mistakes of the learned key: 22 is f and not d, 50 is c and not i, 19 is m and not z, 21 is f and not l, 56 is p and not i.
+  So *dranikreich* is *franckreych*. The column with the learned reading in the alignment file is left as it was, because the later steps used it.
+- In the two places where the bare copy has 1537 or the gloss has *zu* and the Doublet has 19 (`166d_L40_2`, `167g_L23_2`) the table gives *mu*: 19 is
+  probably a misreading of 12, 13 or 14 there. To check on the image.
+- In the Doublet of 20 February 1632 the place names come out: *speyer, hagenaw, ostereych, ryngaw, bingen*.
+- **1454 is probably Worms, not Mainz.** The group 57.62.31.20.17 of that Doublet (`160L_top_L3`) is *wurms*, with the learned key as with this
+  table, while the gloss was copied as *Maintz*. `nomenclator_attested.tsv` now has a warning. No counted word uses 1454.
+
+This does not read Johan Casimir's own cipher. The six long dispatches stay as they are.
+
 ## Open avenues
 
 - **Uncovered nomenclator codes in the six longer dispatches (`5436, 5437, 5392, 5348, 0104R, 0107R`):** Roughly 45 three- and four-digit nomenclator codes recur across the six unglossed letters (most frequent: `503` x5 in `5348`, `887` x3 and `1221` x2 in `0104R`, `1554` x3 and `1607` x3 in `5437`, `393` x4 across `5349`/`5348`/`5392`/`0104R`, `1086` x3 in `0107R`, `451` x3, `843` x3). Any surviving contemporary chancery key in Riksarkivet *Kanslichiffer* (`SE/RA/202/1`, DECODE *Chifferklaver låda II*) or a glossed copy of the 1631-1632 dispatches in Gustav II Adolf's field chancery or Oxenstierna's papers would close them immediately and upgrade all six dispatches to full readings.
@@ -179,7 +196,7 @@ Builds on Viktor Kvant's original transcriptions and polyphony hypothesis (issue
 
 - [x] siblings: two glossed Doublets in `R0002222` aligned with their bare originals — 5 March 1632 German (`0163`-`0164` vs `0166`-`0168`, Dudout 9 Dec 2026) and 20 February 1632 French (`0158` vs `0159R`-`0160L`, Kvant 20 Dec 2026); all 228 frames of `R0002222` swept with Vision OCR and digit-bearing pages inspected at high resolution.
 - [n/a] clear-pages: the letters are clear apart from the cipher runs.
-- [x] known-keys: the 1629 Casimir-Camerarius key (`casimir1629`) does not fit (catalogue vetting).
+- [x] known-keys: the 1629 Casimir-Camerarius key (`casimir1629`) does not fit (catalogue vetting). The Doublets are in the chancery table of `fegraeus1632` (issue #4576), a different cipher from the one of the letters.
 - [x] print: checked in catalogue vetting (`research/sweep_2026-12-08_scans100_casimir/candidates.json`: *AOSB* and published Casimir correspondence contain no printed reading of these 1631-1632 cipher passages).
 - [x] key-rebuild: K5 built from both Rosetta pairs + spent letters and pre-registered/tested blind on fresh `0104R` + `0107R`; post-diagnostic K6 adds `45=k` and `29=z` (untested on fresh held-out).
 - [x] retry: every unread two-digit group and doubtful sign retried with K5/K6 and checked on full-resolution scans; catalogue `5349` upgraded to read in part (12/13 = 92.3%), while the six longer letters remain honestly classed decoded, not read pending a chancery nomenclator list (`SE/RA/202/1`).

@@ -13,11 +13,11 @@ Found on 26 Dec 2026 in the sweep `research/sweep_2026-12-26_vatican_early/`.
 
 45 signs of 19 kinds, 42 with a value, some endings cut short by a mark above:
 
-> [.]η[.]ί[σ]αμεν τὴν δυάδα, ἵνα εὕρωμεν τὴν τριάδα.  πλήρωμα  ἐντελέχια
+> [.]η[.]ί[.]αμεν τὴν δυάδα, ἵνα εὕρωμεν τὴν τριάδα.  πλήρωμα  ἐντελέχια
 
 "We [..] the dyad, so that we may find the triad." Then "fullness" and "entelechy" (written for ἐντελέχεια). Entelechy is Aristotle's word for a thing's completed state. 8 of 9 words are read.
 
-The first word is a verb ending in -ίσαμεν, "we ...ed". It has two signs that stand nowhere else.
+The first word is probably a verb in -αμεν, "we ...ed". It has two signs that stand nowhere else, and one of them stands twice (third and fifth). No letter is supplied: -ίσαμεν would need σ for the fifth sign, and then the third, which looks the same, would be σ too. Both candidates below take the two for different letters.
 
 - **ψηφίσαμεν**, "we reckoned (counted with pebbles)", is the only stem that fits, spelled correctly, with no letter that already has another sign, among the 113,510 Greek word forms searched (`first_word.py`; it matches stems ?η?ισ- with the usual endings).
   It needs the third and fifth signs, which look alike, to be two signs, φ and σ.
@@ -34,6 +34,8 @@ Both lack the augment ἐ- of the past tense. If the third and fifth signs are b
 **Second transcription**: a separate AI agent of the same model family got only the images and sorted the signs by shape. It agrees on the division into signs and on the repeats that carry the reading, with these differences: it is not sure that
 the η of πλήρωμα lacks the left leg (60% for the μ sign), it takes the second sign of ἐντελέχια as ω rather than ν (55 to 45), χ as ε and ρ joined (60%), and the open sign 3 as probably the ρ sign (75%).
 
+**Check from outside** (issue #4490, 27 December 2026): Nithin Nagarajan, with Claude, had the 45 signs copied and the key sought again by an AI agent that saw only the image. It found the same division into signs and the same places for the accents, 41 of the 45 signs, and the words τὴν, δυάδα, ἵνα and τριάδα before it opened this folder. It started from δυάδα, as we did, so it is not a second route to the key. Where it differed (ω, μ) it gave way on a second look. It advised against supplying a σ in the first word, because `cipher.txt` has the same sign in the third and fifth places; the reading was changed on 28 December 2026. It also looked for a form with the same letter in both places among 13,570 word forms of the New Testament and found none.
+
 ## Earlier work
 
 Stevenson 1885 could not read it. DECODE keyword search, `known.py` and web searches of 26 Dec 2026, one of them for the sentence: nothing. The nearest thing found is Gregory of Nazianzus, Oration 29.2, where the monad moves to the dyad and stops at the triad;
@@ -45,10 +47,10 @@ the wording is not his. The commentaries on the *Categories* were not searched.
 
 ## Transcription doubts
 
-- first sign - read: open; checked: image, decode, transcription; no verb was settled with μ or any other value; like the μ sign but larger, its left end curled in; the second transcriber was undecided between a sign of its own and a large μ.
+- first sign - read: open; checked: image, decode, transcription; no verb was settled with μ or any other value; like the μ sign but larger, its left end curled in; the second transcriber was undecided between a sign of its own and a large μ, and so was Nithin Nagarajan's (issue #4490).
 - third and fifth signs - read: open; checked: image, decode, transcription; larger and rounder than the ρ sign; the second transcriber took them as alike and probably ρ.
 - second sign of ἐντελέχια - read: ν; checked: image, decode, transcription; a filled blot with a point at the top.
-- C3 (ἐντελέχια) - read: χ; checked: image, decode, transcription; perhaps two signs joined; ε + ρ would give no word.
+- C3 (ἐντελέχια) - read: χ, from this one place only; checked: image, decode, transcription; perhaps two signs joined; ε + ρ would give no word. In the check of issue #4490 the second part looked more like the μ sign than like a 9.
 - first sign of πλήρωμα - read: π; checked: image, decode, transcription; two level strokes; the second transcriber thought it might be a reference mark; λήρωμα is no word.
 
 ## Escalation

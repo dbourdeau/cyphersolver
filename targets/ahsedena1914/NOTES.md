@@ -132,7 +132,7 @@ Typed in purple, headed "COPIA DEL TELEGRAFO" and "URGENTE", with a typed name a
 ## Key
 Four runs of the alphabet a to z over the numbers 1-26, 27-52, 53-78 and 79-100 (00 = 100). Starting at 1 = q, 27 = g, 53 = q. The text has no number above 78, so the fourth row is not determined. The Zenodo record prints M for it, which nothing in the text supports.
 
-The four rows are used by 42, 45, 17 and 0 groups. Full list in [keys/118-p065.tsv](keys/118-p065.tsv).
+The four rows are used by 42, 45, 17 and 0 groups. The three rows agree with Prabal Gupta's key for two telegrams of Carranza's headquarters to Obregón, 17 May 1915 (Q, G, Q, K: 1.24.1 and 1.33.1 in [carranza1915](../carranza1915/NOTES.md)), so the fourth row is probably K. Bernardo Montalvo noticed this (issue #3298). Full list in [keys/118-p065.tsv](keys/118-p065.tsv).
 
 ## Test
 All 456,976 keys were scored on the telegram as Spanish. The best is Q, G, Q, – (-2.121); the next is Q, G, K, – (-3.384), a margin of 1.263. An exhaustive search on the first 52 groups alone gives the same letters, and the other 52 groups score -1.985 with them. The best of 2,000 keys with random starting letters scores -4.193 and the best of 2,000 shuffled keys -6.712. The test says nothing about the fourth row. Details in [verification/118-p065_MEASURE.txt](verification/118-p065_MEASURE.txt).

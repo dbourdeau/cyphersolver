@@ -115,7 +115,7 @@ deeren
 by koomen of het raakt vast en moet rvym tien of
 twaalf [?kettingeen] daar vandaen blyven en aande
 svydelyke oever wel dertig kettingen
-8 dat een vyand [?met/net] syne [?scheepen] langs de noordly
+8 dat een vyand [?met/net] syne scheepen langs de noordly
 ke oever de commowyne by dag of [?nagt] sonder gevaar
 sovde [...] of in sylen is voor af verklaart
 niet te kvnnen doen maer den directevr dirks
@@ -125,7 +125,7 @@ lands syde kan attaqveeren om volgende reeden
 [...] al wan hy de eerste plantagie soelen en wilde van
 daar een weg baanen tot aan de fort Amsterdam is onmoglyk
 terwyl de ontoeganklyke bossen gedvrig by hoog
-waater [?onderloopen] en by reegen tyden altoos
+waater onderloopen en by reegen tyden altoos
 [...] waater staan
 2 wat sovde het een vyand baaten als hy met
 geen canon daar door kan koomen om svlks
@@ -182,7 +182,7 @@ stellen
 ## 0140L
 aangaande de [?lienie] van de battery by de ovde
 landing plaats tot aan de nievwe landing plaats
-welke niet meer als vyf ketting in de [?lengte] bedra
+welke niet meer als vyf ketting in de lengte bedra
 agt seer noodig geoordeelt word om reeden dat
 de batteryen daar [...] soodaanig kvnnen aangelegt
 worden dat men met drie en ses ponds canons [...]
@@ -224,7 +224,7 @@ sende dieden mond der rievier svriename en sara
 maka sovden [?dekken]
 aangaande het getal der man schappen tot defen sie deeser
 hoofd fortres en de gedet acheerde batteryen vyftien
-hondert man genoeg sovde syn aps meede hondert vyftig
+hondert man genoeg sovde syn als meede hondert vyftig
 artileristen en nog agt hondert die tot compleet
 maaking sovden dienen stemt den dierectevr dirks
 ten [?vollen] toe byaldien wy hier het cliemaat van
@@ -320,7 +320,7 @@ verders
 ## 0142L
 verders segt den directevr dirks desweegen geen vaste
 verseekering te kvnne geeven door de sterktens deeser landen
-aps waaren sy met alle behoorlyke manschappen voorsien
+als waaren sy met alle behoorlyke manschappen voorsien
 een bvyten lands vyand den ingang deeser colonie te
 betwisten terwyl de sterkste steeden in evropa meenig
 maal voor haare vyanden moetten bvkken voornaamlyk
@@ -333,7 +333,7 @@ colonie te vermeesteren maar de verseekering van
 svrpriesen is hem onmooglyk te beletten en
 hoopt dat haar eedle groot achtbaare geen ree
 kenschap [?svllen] vraagen ten synen verantwoordinge
-aps een bvyten lands oorlog voor qvam en deese colo
+[?als] een bvyten lands oorlog voor qvam en deese colo
 n [...] word ingenoomen
 verders heeft den directevr dirks een plan van de
 nievwe fortres als meede van de byde redovten en
@@ -417,18 +417,18 @@ de een is als men in de groote reegentyd een beleegering
 ondergaan moeste waar men loosing sovde maaken als de
 slvys toegedamt was terwyl men in de reegentyd in eene
 dag [?of] by ider [...] waater deese slvys moet oopen
-setten soo het binne fort niet [?geheel] onder waater
+setten soo het binne fort niet geheel onder waater
 sal loopen
 de [...] swaarighyd is deese dat in de droogentyd de
 geheele [...] sovde verdroogen dvs mogt men [?alle+maanden/allen+aan+den]
 de slvys oopen setten by hoog waater om de gragt te doen
 vvllen
-wat [?belangt] de groothyd van de militaire baraqven opde
-fort Zeelandia [?segt] dirks dat deselve niet [?meer/neer] als [?driehondert]
+wat belangt de groothyd van de militaire baraqven opde
+fort Zeelandia [?segt] dirks dat deselve niet [?meer/neer] als driehondert
 sestig [?man] met officiers en arteleristen als meede iet
 gvarnisoen der infanterie bevatten konnen en dan moe
 ten nog een derde daar van in dienst gereekent worden
-terwyl yder kaamer niet [?meer/neer] als [?driehondert] man kan
+terwyl yder kaamer niet [?meer/neer] als driehondert man kan
 bergen maar soo deese baraqven besoldert wierden als
 dan nog onder het dak drie hondert sestig man konnen
 plaats neemen om te slaapen dvs seeven hondert en twintig
@@ -438,7 +438,7 @@ een vlevgel aan te bovwen soo sovde het beeter syn dat men
 in tyd van nood eenige binne hvysies bovwde om de
 rest in te logieeren en dat om reeden dat in tyd van vreede
 demeeste baraqven sovden leedig staan en seer veel
-van [?onderhovd] kosten
+van onderhovd kosten
 aangaande iet geproponeerde van een waater koorn moolen
 is den directevr dirks van advies dat deselve op gemelde
 geproiec
@@ -453,11 +453,11 @@ het geadvieseerde der klyne pvlver magasyns segt den
 directevr dirks seer wel weetende dat in geenen deele
 gebrviklyk is deselven in de bedekte weg teplaatsen
 indien hy niet met reeden konde oovertvygen dat het
-[?hier] op deese [?fortres] [?geschieden] konde
+hier op deese [?fortres] geschieden konde
 [?soo] den geadvieseerden ingenievr te begrypen
 dat de werken hier te lande soo favoraabil vooreen
-vyand niet leggen aps in het vaaderland daar men ten
-allen tyden door [?approcheeren] de bedekte weg kan
+vyand niet leggen [?als] in het vaaderland daar men ten
+allen tyden door approcheeren de bedekte weg kan
 in neemen of de schildwagt ooverrompelen en het [?maga]
 syn in brand te steeken of het krvit bederven maar
 deese bedekte weg is soodaanig bewaard aan de lands
@@ -480,7 +480,7 @@ hier in voorraad syn en in tyd van oorlog sovde
 men hondert ton daar in kvnnen bergen het
 welk de teekening alles aantoont maar om de magasyne
 binnen in het fort te plaatsen kan niet geschieden om
-dat in yder bastion een gebovw staat [?naamlyk] het
+dat in yder bastion een gebovw staat naamlyk het
 groot arsenaal in het eerste de bakkery in het tweede
 de moole in het derde het groote pvlver magasyn in het
 vierde en de regter vlevgel van de militairen baraqven

@@ -1,0 +1,22 @@
+{
+  "catalogue_id": 9167,
+  "target": "swet1921no687",
+  "system": "SWET-RU (Soviet 1921 diplomatic two-digit Russian substitution + columnar transposition)",
+  "order_code": "087",
+  "order_in_repo_tables": false,
+  "prior_art_note": "Order 087 (w=22) is absent from targets/swet1921/pool.tsv, targets/swet1921/catalogue.tsv, targets/swet1921_latin/orders.tsv, all merged targets, and all open GitHub issues/PRs. David Oranchak's Dec 21, 2026 blog page (doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/) listed #9167 with an English summary noting 'new 087 (9167)' and hosted transcript 9167.txt, together with the complete order (new_orders.tsv) and the literal Russian output, not divided into words (results/summary.json), but no divided Russian reading and no pull request. The contributor reports finding the same order again from the ciphertext, audited every group on the native CAW-WBH p. 118 scan, and supplies the complete reproducible package.",
+  "width": 22,
+  "payload_digits": 836,
+  "fill_digits": 4,
+  "shape": "22 columns x 38 rows = 836 digits (exact rectangle: 22 x 38 = 836)",
+  "indicators": {
+    "opener": "26480 (all-even -> SWET-RU; excluded from payload)",
+    "early": "3776733326 (a=087, c=836)",
+    "late": "4559678877 (e=836, b=087)"
+  },
+  "readout_order_0based_block_to_col": [
+    18, 12, 0, 8, 6, 9, 11, 16, 17, 14, 20, 21, 3, 7, 15, 13, 1, 2, 4, 10, 5, 19
+  ],
+  "short_field_handling": "Following targets/swet1921 convention, the four-digit short field L11 g8 = 3312 is masked in full as ????? during scoring and decryption (zero sense-based placement); NOTES.md notes that a single dropped leading '3' (33312) restores four of the five affected words.",
+  "external_substitution_table": "targets/swet1921/key.tsv (strictly external frozen table, zero edits)"
+}

@@ -1,0 +1,42 @@
+{
+  "catalogue_id": 6672,
+  "target": "swet1921no180a",
+  "system": "SWET-RU (Soviet 1921 diplomatic two-digit Russian substitution + 29-column transposition Order 020)",
+  "order_code": "020",
+  "unpublished_order": false,
+  "order_source": "29-column SWET Order 020 (absent from targets/swet1921/pool.tsv, targets/swet1921/catalogue.tsv, targets/swet1921_latin/orders.tsv, and all merged targets/swet*), shared with scan-verified companion #9214 (targets/swet1921no400) and #9069 (Nr. 265).",
+  "width": 29,
+  "payload_digits": 644,
+  "pairs": 322,
+  "shape": "29 columns x 22..23 rows = 644 digits (6 columns of length 23, 23 columns of length 22)",
+  "indicators": {
+    "opener": "28640",
+    "early": "2774053364 (a=020, c=644)",
+    "late": "7222465570 (e=644, b=020)",
+    "garbled_counter_00100": "L18 g1 90160 (exact 25-group spacing between 00075 and 00125)",
+    "final_group": "0455 (4 digits as written; omits 1 trailing fill zero)"
+  },
+  "readout_order_0based_block_to_col": [
+    1, 6, 24, 2, 5, 8, 13, 0, 10, 17, 23, 9, 18, 28, 21, 22, 20, 25, 7, 12, 3, 11, 14, 16, 15, 4, 19, 27, 26
+  ],
+  "external_substitution_table": "targets/swet1921/key.tsv (strictly external frozen table, zero edits)",
+  "blind_confirmations": [
+    {
+      "catalogue_id": 9214,
+      "target": "swet1921no400",
+      "dispatch": "Funkspruch Nr. 400 (19 May 1921, Lutovinov/Michalski -> Chicherin)",
+      "digits": 956,
+      "score_dvp": 1.022608,
+      "random_key_5000_z": 31.0,
+      "shuffled_ct_5000_z": 31.13
+    },
+    {
+      "catalogue_id": 9069,
+      "dispatch": "Funkspruch Nr. 265 (20 April 1921, Kopp -> Chicherin)",
+      "digits": 998,
+      "score_dvp": 0.947342,
+      "random_key_5000_z": 31.07,
+      "shuffled_ct_5000_z": 31.32
+    }
+  ]
+}
