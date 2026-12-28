@@ -40,3 +40,8 @@ Two-digit homophonic substitution arranged as a 3-row alphabetical table (second
 
 - `97` in *c[a]mpaña* (p. 44, line 4) - read: 97; checked: image, decode, transcription; a stroke from the line above crosses it; the key needs 91.
 - the six numbers listed above - read: 22, 41, 28, 85, 89, 85; checked: image, decode, transcription; the scan agrees with issue #4729.
+
+## Correction of 28 December 2026
+
+- p. 44, third written line, clear text: *y aprovechar[án] su ayuda*, not *en ayuda*. Brice Dudout (model review on PR #4727) compared the sheet; no cipher word changes.
+- The first figure of p. 43, line 6 can be taken for 52, 92 or 22; the table needs 22 (same review).

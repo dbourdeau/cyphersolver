@@ -79,6 +79,12 @@ The letter of 30 Nov 1690 (decoded, not read) has two blind passes (agreement 0.
 Not part of this target: the second system (3-digit code, D.139, D.140, images 14, 15, 21 of 3962173). Only the dorsal
 summaries are a crib for it, and it is not attacked here.
 
+Addition, 28 December 2026 (Carlos Ortega, issue #4743; not checked by us): this second system does have translations in the
+same unit. D.146 (view 24) translates D.145 (view 21); D.143 (views 17-18) very probably translates D.142 (views 14-15).
+The letters are of 1690. A table of 101 numbers made from D.145 alone and sealed beforehand failed on D.142: it covers 23%
+of it and does no better than 1,000 shuffled tables; the two letters share 55 of 277 numbers. So D.139 and D.140 stay unread.
+Copies, translations, table and test: https://github.com/coforfe/cartas-fuensalida-1688.
+
 ## Escalation
 - [x] siblings: every image of 3962172 (1-69) and 3962173 (1-65) opened; 3962184 (FRIAS C.60) opened; 3962171's other units listed.
 - [x] clear-pages: every traducción paired with its cipher; this found D.141's translation (D.144) and showed that images 28-29 are not the translation of images 25-26.

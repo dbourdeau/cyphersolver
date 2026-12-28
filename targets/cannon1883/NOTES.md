@@ -25,7 +25,7 @@ The last word is ORVYLE on the sheet after FAV: two wrong letters in “favorabl
 - [x] siblings - the two other telegrams of 1882-1885 have their own key words
 - [x] clear-pages - no decipherment on the sheets (contributor)
 - [x] known-keys - the key word covers every letter
-- [x] print - Cannon’s journal online read by the contributor; web searches of 27 December 2026 found no text
+- [x] print - William L. L. Williams V reports (issue #4765, 28 December 2026) that Cannon's letter to John Taylor of 12 November 1883, printed in the Church Historian's Press edition of the journal (https://www.churchhistorianspress.org/george-q-cannon/1880s/1883/11-1883), quotes the telegram in clear, ending "Indications rather favorable", and agrees with the reading word for word. We did not open the page. It was reported after the reading
 - [x] key-rebuild - complete
 - [x] retry - each doubtful letter looked at again by the contributor at 4 to 5 times size
 
