@@ -117,7 +117,8 @@
    ]
   },
   {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 111 tokens, 38 types, es-modern order 4: reading -1.958 per letter; random keys -5.576 (z 7.8); key annealed onto shuffled ciphertext best -2.353 (mean -2.446, z 4.6); annealer on the real text -2.238. Verdict: pass.", "result": "worked"},
-  {"date": "2026-12-24", "kind": "sibling key", "technique": ["key matching"], "what": "Write-up check: the held keys reyes1886, reyes1890, reyes1902, escontria1902 and escudero1891, and the new ones of berriozabal1896, cardenas1903 and escudero1890, applied to the numbers. None gives Spanish.", "result": "failed"}
+  {"date": "2026-12-24", "kind": "sibling key", "technique": ["key matching"], "what": "Write-up check: the held keys reyes1886, reyes1890, reyes1902, escontria1902 and escudero1891, and the new ones of berriozabal1896, cardenas1903 and escudero1890, applied to the numbers. None gives Spanish.", "result": "failed"},
+  {"date": "2026-12-27", "kind": "verification", "technique": ["key matching"], "what": "Second copy of the first two cipher lines from the CEHM scan by Claude agents for Brice Dudout, made before key.tsv was opened (issue #4464): 36 of 38 numbers agree. It has 36 for 26 (sea) and 21 for 31 (Victoriano); an AI reviewer for the maintainers enlarged both places and could not settle the first digits. Transcription, key and count unchanged.", "result": "partial"}
  ],
  "outcome": {"validation": {"date": "2026-12-24", "model": "es-modern", "file": "validation.tsv", "tokens": 111, "types": 38, "tokens_per_type": 2.92, "score": -1.958, "nulls": {"random keys": {"n": 200, "mean": -5.576, "sd": 0.465, "max": -4.258, "z": 7.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.446, "sd": 0.105, "max": -2.353, "z": 4.6, "p": 0.1429}}, "power": -2.238, "verdict": "pass", "notes": "claimed per-occurrence score -1.958; polyphony 0.0; 5 unread tokens left out; annealer on the real text from random keys reached -2.238"}, 
   "class": "read in part",
@@ -149,6 +150,14 @@
     "role": "new cipher",
     "note": "Catalogue entry 11952 with a first copy of the numbers.",
     "date": "2026-12-22"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-27",
+    "covers": "page 1, the first two cipher lines",
+    "note": "38 numbers copied from the scan before the key was opened, with Claude agents: 36 agree, two (26 and 31 in the file) left open on the faint page; no person looked at the image (issue #4464)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4464"
    }
   ],
   "gaps": [

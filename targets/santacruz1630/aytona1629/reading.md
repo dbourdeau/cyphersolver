@@ -9,7 +9,7 @@ Clear beginning: the king again asks Aytona to thank the Emperor and the King of
 
 **[?] pues a la diuersion de Francia, me a parecido de[c]i[r]os que [?] inposible es que se obre en Italia con efecto a esta [?] [?cordado] si el emperador n[o] rompe con exercito gru[es]o con Francia que [?] lo to[do]s obrar[emos] [?] [?] publicos, i [?] [?]**
 
-**Lo que toca a la proposicion que [?] [?] que [?] Bruneau [?] [?] de que el [?] [?] ocupe toda la [?] [?] [?] [?] [?] [?] [?] que del Palatinato infer[i]o[r]**
+**Lo que toca a la proposicion que [?] [?] que [?] Bruneau [?] [?] de que el [?] [?] ocupe toda la gente [?] [?] [?] [?] plaças [?] que del Palatinato inferior**
 
 **sera bien que insista[is] siempre en la [?] sin daros por despe[di]do, por lo que importa que del Pala[ti]na[to] se saque alguna utilidad para los [?] estados i con me[no]s**
 

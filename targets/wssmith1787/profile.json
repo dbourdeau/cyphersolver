@@ -111,7 +111,8 @@
    ],
    "what": "Maintainers' review: signs compared with the page; search repeated with another word list: the 21 best rows have the same form; 1 of 40 shuffled texts gives any row, far worse.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-27", "kind": "verification", "technique": ["key matching"], "what": "Second copy of the whole sentence from the page image of the edition of 1841 by Claude agents for Brice Dudout (issue #4472): 32 of 32 signs agree and key.tsv gives the same ten words. The agents had seen a few lines of this profile before, not key.tsv. The copy is checked, not the choice of am and king.", "result": "worked"}
  ],
  "outcome": {
   "class": "read",
@@ -141,6 +142,14 @@
     "note": "Find, key and reading, with Claude; CC BY 4.0.",
     "date": "2026-12-26",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4254"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-27",
+    "covers": "whole cipher sentence",
+    "note": "The whole sentence copied from the printed page, with Claude agents: 32 of 32 signs and all ten words agree; no person looked at the image (issue #4472)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4472"
    }
   ],
   "gaps": [],

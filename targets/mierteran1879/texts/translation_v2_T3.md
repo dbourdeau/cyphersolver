@@ -10,7 +10,7 @@ Battalion [?10] and 7 (the 17th): [?Captain] Juan [...].
 [?Battalion] [?23]: Captain Manuel R. Tellez, Lieutenant Agustín [?Flores], Second Lieutenant Atanasio Salas and
 [?Jacinto] Robleda.
 Battalion 25: Captain Antonio Loredo, Second [?Adjutant] Martín [?Guzmán], Lieutenant Juan Caro [?García], [?Second
-Lieutenant] [...] Lorenzo Pedraza and José [?Antonio] Ruvalcaba, José Suárez [?Agüero].
+Lieutenants] Lorenzo Pedraza and José [?Antonio] Ruvalcaba, José Suárez [?Agüero].
 Military command: [?Captain] Juan Manuel [?Gutiérrez].
 Supernumeraries returning to that capital: Commander Ignacio Pérez, Captain Juan Ortega.
 As the [?officers] who have gone over to the units named are not paid the [?same] as the garrison, I beg you to order,

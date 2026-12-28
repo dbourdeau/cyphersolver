@@ -1,13 +1,13 @@
 # mierteran1879: Luis Mier y Terán to the Ministry of War, Veracruz, February-April 1879 (catalogue 11486)
 
-Status: read in part, open avenues (157 of 196 cipher words, 80.1%). Written up on 26 Dec 2026 on the page of the same key,
+Status: read in part, open avenues (157 of 195 cipher words, 80.5%). Written up on 26 Dec 2026 on the page of the same key,
 [mierteran1878](../mierteran1878/NOTES.md). Maintainer decision of 24 Dec 2026 (below): a word is sure only if it is sure on the frozen `transcription.txt` or on an independent transcription;
 words whose figures an AI agent changed or admitted on the scan after the decode was known are holes. Strict count of
-the v2 readings: 157 of 196 cipher words sure (0.801; 155 before a person read six words on the scan on 26 Dec 2026, 151 before the second copy, both below); 27 Feb 1.40 p.m. 27/34, 27 Feb 2.10 p.m. 21/23 (read by the
-short-text floor, 2 holes in 23 words, not at 95%), 20 Mar 85/112, 16 Apr 24/27. That is one word over the 80% floor of the open-avenues tier. Before the decision: 159 of 197
+the v2 readings: 157 of 195 cipher words sure (0.805; of 196 words before 27 Dec 2026, when a sign taken for a word of its own was joined to its word; 155 before a person read six words on the scan on 26 Dec 2026, 151 before the second copy, both below); 27 Feb 1.40 p.m. 27/34, 27 Feb 2.10 p.m. 21/23 (read by the
+short-text floor, 2 holes in 23 words, not at 95%), 20 Mar 85/111, 16 Apr 24/27. That is one word over the 80% floor of the open-avenues tier. Before the decision: 159 of 197
 (0.807); before the escalation pass: 149 of 198 (0.753). The pre-registered held-out test on the telegram of 16 April
 **failed its absolute bar** (0.806 < 0.85) while clearing the margin over shuffled keys; key K2 of 24 Dec 2026 is not
-covered by it. Scan re-readings are by AI agents, not blind; a person (warrofua, issue #4024) has read six words of T3 on the scan, and nobody has compared the rest.
+covered by it. Scan re-readings are by AI agents, not blind; a person (warrofua, issue #4024) has read six words of T3 on the scan (26 Dec 2026) and looked at seven more places of it on enlarged crops (27 Dec 2026), and nobody has compared the rest.
 A first page, its ledger entries and its catalogue removal were withdrawn on 24 Dec 2026, when the count was under the floor. It has been over it since 26 Dec 2026.
 
 ## The documents
@@ -85,9 +85,9 @@ half clear and half cipher counting as cipher:
 |---|---|---|---|---|---|
 | T1 | 27 | 7 | 34 | 0.794 | read in part |
 | T2 | 21 | 2 | 23 | 0.913 | read (short-text floor: under 40 words, 2 holes) |
-| T3 | 85 | 27 | 112 | 0.759 | read in part |
+| T3 | 85 | 26 | 111 | 0.766 | read in part |
 | T4 | 24 | 3 | 27 | 0.889 | read in part |
-| all | 157 (80.1%) | 39 | 196 | | read in part, open avenues (one word over the 80% floor) |
+| all | 157 (80.5%) | 38 | 195 | | read in part, open avenues (one word over the 80% floor) |
 
 Counted under the maintainer decision of 24 Dec 2026 (below). Before it (escalation pass of 24 Dec 2026): T3 87 of 113,
 all 159 of 197 (0.807).
@@ -179,6 +179,28 @@ larger; the doubtful 66 of *siete* was already in the first answer.
 The count goes from 155 to 157 of 196 (80.1%), T3 to 85 of 112. For *Gutiérrez* (68) and *ayudante* (63) the person agrees with the two older copies against the
 second copy: slips on the form, or a 5 and a 6 that cannot be told apart.
 
+**The copy of marcelolacanna compared (issue #4024, 27 Dec 2026).** Joshua Farrow, with Gemini, compared the copy of T3 in issue #3198 with the frozen
+transcription group by group and looked at every difference on the scan. The review repeated the count by script: 644 groups in the frozen copy, 639 in the other, 609 equal.
+The other copy has 28 other figures, leaves out 7 struck groups, and has two groups more: a wrong 87 (p. 29 line 6) and the interlinear 65 of *Jefatura* (p. 29 line 20).
+None of the 85 sure words becomes weaker by this check of the scan.
+
+- **p. 29 line 2.** The last group before *Lorenzo* is 12 (s) in both later copies, not 19 (v). So the text has *subtenientes*, and there is no separate unread word: T3 has 111 cipher words, not 112. *Subtenientes* stays a hole (89 = d stands where b is wanted: *sudte-ni-entes*, or *sudbe-* with 68).
+- 45 (y) for 46 in *diez y ocho*, 52 (s) before *Atanasio* (so *subtenientes* there too) are in both later copies. No count changes.
+
+**A person at seven places (warrofua, 27 Dec 2026, 18:08 UTC; CC BY 4.0).** Joshua Farrow read seven places on crops at 250%, after having seen the comparison above. So this is a person's check of the image, not a blind reading.
+
+| place | word | the person's figures | effect |
+|---|---|---|---|
+| p. 28 line 14, 1-2 | Flores | 65 (struck), 98 | f, l; the first figure 6 is in no copy (8 or 7 there): stays a hole |
+| p. 28 line 15, 1-2 | subtenientes Atanasio | 81 (struck), 52 | agrees with the two later copies |
+| p. 29 line 2, 5-15 | subtenientes | 13 89 68 61 *ni* 61 31 48 71 12 98 | 12 and the clear *ni* confirmed; 68 as in the frozen copy, so the word stays a hole |
+| p. 29 line 20, 6-8 | Jefatura | 58, 53 (struck; at first 52), 94 | 53 = u gives the word; it stays a hole, because the first look gave 52 and the second copy marks the figure as doubtful |
+| p. 29 line 21, 13-14 | Estado | (6)9, 27 | same letter as 37 |
+| p. 30 line 1, 10-11 | cubiertos | 37, 52 | same letter as 42 |
+| p. 30 line 4, 5-7 | corresponden | 37, 24, 34 | as the frozen copy |
+
+With *Jefatura* and *Jacinto* the count would be 159 of 195; they are not counted.
+
 Names from print, not checked in the review: Cuesta is Colonel Miguel Cuesta, military commander at Veracruz; a second lieutenant Jacinto Robleda of the 23rd Battalion is
 named in a telegram of the War Minister of 11 June 1879 (Carlos Tello Díaz, "Mátalos en caliente", Letras Libres, October 2018, pp. 50-51).
 
@@ -227,17 +249,16 @@ Checked on the scan by an AI agent in the review; no count above is changed by t
 - p. 29 lines 1-2, `83 62 24 27 | 87 62 24 63 76 62` = *Caro García*, every group at its key value. First proposed by marcelolacanna (#3198).
 - p. 29 lines 5-6: *José* is `74 37 se`; then `52 53 62 34 61 47 | 62 67 53 71 34 37` = *Suárez Agüero* (47 = z).
 - p. 30 lines 5-6, `62 91 98 37 38 97 42 63 37 31 98 97 52` after *igual*: *igualándolos con los*, with 98 (l) for 89 (d). It explains the unread run *anlolos*; the word stays a hole.
-- p. 29 line 2 may have 12 (s) before *Lorenzo*, not 19: *subtenientes*. The 12 was first given in #3198.
+- p. 29 line 2 may have 12 (s) before *Lorenzo*, not 19: *subtenientes*. The 12 was first given in #3198 (taken over on 27 Dec 2026, see above).
 - The crossed-out groups are not deletions: on p. 57 almost every cipher group is crossed out and p. 59 has the decipherment.
 - **The officers of the 25th Battalion.** Tello Díaz ("Mátalos en caliente", Letras Libres, October 2018) names Lieutenant Juan Caro and Second Lieutenant Antonio Rubalcaba of the 25th as shot at Veracruz on 25 June 1879 under Mier y Terán, and Captain Antonio Loredo as arrested with them and spared. The preliminary note to vol. 25 of the Archivo del General Porfirio Díaz (UNAM) has "J. A. Rubalcaba" and "Juan Caro y García". They match the names, ranks and battalion of T3.
 - The telegram of Canales, 13 June 1879 (p. 56, decipherment on p. 35), is in another key and needs its own folder.
 
 ## Remaining gaps
 
-- 20 Mar 1879 (hand B): 27 holes in 112 cipher words, mostly single slips on the form in names and common words - blocker: workable; a person reading the scan blind at Flores, García, Ruvalcaba, and a second hand-B telegram in this key; slips on the form stay holes under a rebuilt key
+- 20 Mar 1879 (hand B): 26 holes in 111 cipher words, mostly single slips on the form in names and common words - blocker: workable; a person reading the scan blind at Flores, García, Ruvalcaba, and a second hand-B telegram in this key; slips on the form stay holes under a rebuilt key
 - 20 Mar 1879: five words that rest on an AI agent's re-read of the scan (ayudante, Antonio, Agüero, capitán before Juan Manuel, Jacinto; ayudante and Agüero were read by a person on 26 Dec 2026 and stay holes) - blocker: workable; a person's blind check of those figures against the scan
-- 20 Mar 1879: marcelolacanna's transcription of T3 (issue #3198) never collated with the frozen one - blocker: workable; collate the places where they differ (listed under the maintainer decisions below)
-- Unread runs uastrn (a surname), 12 77, the 19 before Lorenzo, anlolos (T3), 25 in batallones (T4) - blocker: workable; the language-model retry settles none; another Mier y Terán telegram of Feb-Apr 1879 in this key would test 25 and 77, none in exp. 9925 or 9924
+- Unread runs uastrn (a surname), 12 77, anlolos (T3), 25 in batallones (T4) - blocker: workable; the language-model retry settles none; another Mier y Terán telegram of Feb-Apr 1879 in this key would test 25 and 77, none in exp. 9925 or 9924
 - 27 Feb 1879, 1.40 p.m.: de aquel (the lone 7 and 77), esto (34/37), pueden (38/30 overwritten) - blocker: workable; a higher-resolution image from AHSEDENA or a person at the scan
 - 16 Apr 1879: Arroyo - blocker: illegible; torn corner after 24 on p. 27, no other copy known
 
@@ -296,7 +317,7 @@ coordinator the same day and are not recreated.
 - The key-source telegram is dated 8 April here and 9 April in marcelolacanna's issue #3198: not checked on the form.
 - Profile: `conditions.last_date` 2026-12-24; tools `scripts/dec2.py`, `scripts/retry_lm.py`.
 
-**Open avenue: marcelolacanna's T3 was never collated.** The "463 of 471 groups agree" figure covers T1, T2 and T4 only.
+**Open avenue then, done on 27 Dec 2026 (see above): marcelolacanna's T3 was never collated.** The "463 of 471 groups agree" figure covers T1, T2 and T4 only.
 marcelolacanna's T3 (issue #3198, marked low-confidence there) differs from the frozen transcription at least at:
 repartieron 94/92, capitán (Batallón veintitrés) 83/23, Batallón veinticinco 68/64, capitán before Antonio Loredo 83/88,
 militar 99/44 and 58/52, la 98/97, este 58/52 (frozen/marcelolacanna), besides Juan, Jefe, Jacinto and the struck groups

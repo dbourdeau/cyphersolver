@@ -308,9 +308,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "No decode found; catalogue 8572 open (sweep_2026-12-12_qing_lu, vetted 12 Dec 2026). The docket summary is printed in the edition but the telegram itself was not decoded.",
-   "found": "not found",
+   "exists": "partial",
+   "where": "The clear texts of 8567, 8568 and 8569 are printed in 清代軍機處電報檔匯編 vol. 30, nos. 838, 847 and 848 (pp. 410 and 413; Commons SSID-13737664, PDF pp. 482 and 485), found by Brice Dudout's agents (PR #4461) after 8569 had been read here. For the other five no decode was found; catalogue 8572 open (sweep_2026-12-12_qing_lu, vetted 12 Dec 2026). The docket summary is printed in the edition but the telegram itself was not decoded.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -716,7 +716,7 @@
    {
     "who": "johansson",
     "role": "key corrected",
-    "note": "Vincent Johansson, with Google Gemini: eight more pairs of form and clear text, five of them through the print 清代軍機處電報檔匯編 vol. 31 (14 more sure values for these telegrams); issue #4387 (licence asked for on 27 Dec 2026)",
+    "note": "Vincent Johansson, with Google Gemini: eight more pairs of form and clear text, five of them through the print 清代軍機處電報檔匯編 vol. 31 (14 more sure values for these telegrams); issue #4387, MIT licence (confirmed 27 Dec 2026)",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4387",
     "date": "2026-12-27"
    },
