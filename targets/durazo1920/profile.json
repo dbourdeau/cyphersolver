@@ -1,0 +1,174 @@
+{
+ "schema_version": 1,
+ "target": "durazo1920",
+ "title": "Col. F. R. Durazo, Orizaba, four part-cipher telegrams, 16-21 April 1920",
+ "documents": [
+  {
+   "id": "t1",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/156, tomo II, PDF pp. 16-19, 22",
+   "date": "16-21 April 1920",
+   "year": 1920,
+   "country": "Mexico",
+   "route": "Orizaba, Veracruz -> Mexico City",
+   "places": {
+    "from": "Orizaba, Veracruz",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 5,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 498,
+    "distinct": 49,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_156_2.pdf#page=16",
+    "image_quality": "good",
+    "notes": "Four typed received telegrams across 5 sheets; 498 numeric cipher tokens in 23 interspersed runs."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Two-figure homophonic letter substitution (20-67) with +10 paired rows (30-38 and 40-48) and 3-digit prefix homophones (220-228, 344, 463), plus a small set of open nomenclator/numeral codes.",
+  "symbol_kind": "digits",
+  "word_division": "none",
+  "distinct_symbols": 49,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 8
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Catalogue #13002 and Bernardo Montalvo's Zenodo index (v4) list these telegrams as unsolved.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Automated cryptanalysis and visual transcription from Memórica PDF scans.",
+  "tools": [
+   "Frequency-penalized Spanish quadgram simulated annealing",
+   "Homophone-structure analysis (+10 and 3-digit prefix pairs)",
+   "Python bigram control script"
+  ],
+  "models": [
+   "Gemini"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "repeat/pattern analysis"
+   ],
+   "what": "Anchored 49.63=QU and ran frequency-penalized Spanish quadgram SA across all four telegrams, recovering all 41 letter codes (+10 paired rows and 3-digit prefix homophones).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "2,000 shuffled-key trials on all 490 letter tokens in control.py; real key strongly separates from null (p <= 0.0005).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "41 letter codes covering 490 of 498 numeric tokens recovered via SA and homophone-structure analysis; 8 single-use nomenclator codes left open.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9839,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "pass",
+   "notes": "Passed docs/_replay.py --check (0.0% unmarked), docs/_check_profile.py (0 unknown), and control.py."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry #13002.",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "note": "Transcription, homophonic key recovery, replay, control, reading, and translation.",
+    "date": "2026-12-28"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "t1",
+    "label": "Four telegrams from Orizaba, PDF pp. 16-19, 22",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.9839,
+    "cipher_words": 79,
+    "holes": 8,
+    "cipher_markup": "⟦⟧",
+    "summary": "Four operational and intelligence telegrams from Col. Durazo in Orizaba regarding recruit training, detachments at San Andrés and Esperanza, and a suspicious meeting in Nogales."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository; linked to Memórica México scans.",
+  "gaps": [
+   {
+    "item": "8 open codes (9 token occurrences across the 4 telegrams)",
+    "blocker": "no-key-material",
+    "detail": "Eight rare/nomenclator codes occur without enough recurrence or external key sheet to fix uniquely; all 489 letter tokens are decoded."
+   }
+  ]
+ }
+}
