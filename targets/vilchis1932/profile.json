@@ -1,0 +1,190 @@
+{
+ "schema_version": 1,
+ "target": "vilchis1932",
+ "title": "Major Carlos Vilchis, Nogales, to Plutarco Elías Calles, number-cipher telegram on Japanese boats at Ensenada, 5 March 1932 (FAPECFT inv. 559 (2), fols. 200-201)",
+ "documents": [
+  {
+   "id": "UNM_8386_p80-81",
+   "read": "read",
+   "shelfmark": "FAPECFT, Fondo Plutarco Elías Calles, inv. 559 (2), fols. 200-201; UNM item 8386, PDF pp. 80-81",
+   "date": "5 March 1932",
+   "year": 1932,
+   "country": "Mexico",
+   "route": "Nogales -> Mexico City",
+   "places": {
+    "from": "Nogales",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 393,
+    "distinct": 29,
+    "unit": "symbols",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/8386/download#page=80",
+    "image_quality": "good",
+    "notes": "Transcribed directly from UNM item 8386 PDF pp. 80-81."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "War Ministry 27-letter reversed Beaufort number table (01-27 over A-Z with Ñ), keyword SOL (period 3) resetting at each guión.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2",
+   "separation": "mixed"
+  },
+  "distinct_symbols": 27,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No published reading known (catalogue #13057 vetting, 27 Dec 2026).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed the cryptanalysis and validation.",
+  "tools": [
+   "Python scripts (control.py, replay.py)"
+  ],
+  "models": [
+   "Gemini (Antigravity agent)"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Transcribed all 28 cipher runs (393 two-digit numbers) from UNM item 8386 PDF pp. 80-81.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "statistics",
+   "technique": [
+    "frequency analysis",
+    "key-structure hypothesis"
+   ],
+   "what": "Periodic IC peaked at period 3 resetting per guión (IC=0.0702 vs 0.0539 overall), recovering keyword SOL on the 27-letter reversed Beaufort table.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Ran 5,000-trial random-keyword null control (control.py) and mechanical replay (replay.py).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Periodic IC and frequency analysis recovered keyword SOL on the War Ministry 27-letter reversed Beaufort table from the ciphertext alone.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.95,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "replay.json: all 28 runs read cleanly (0 unread, 0 unmarked; 3 garbled >27 tokens and phase-shifted segments bracketed)",
+  "verification": [
+   "matched control",
+   "statistical test",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "Catalogue entry #13057",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "note": "Transcription, key recovery, reading, translation, replay and statistical control with Gemini.",
+    "date": "2026-12-28"
+   }
+  ],
+  "gaps": [],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "UNM_8386_p80-81",
+    "label": "UNM 8386 pp. 80-81, 5 March 1932",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.96,
+    "cipher_words": 57,
+    "holes": 2,
+    "cipher_markup": "⟦⟧",
+    "summary": "Maj. Carlos Vilchis reports that Japanese fishing vessels (Kumano 1-3 and 5-7) surveyed and photographed the Baja California coast around Ensenada, San Felipe, Bahía Tortugas, and Manzanillo."
+   }
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "model": "Spanish 4-gram log-probability (lang/lexicons/es.json.gz)",
+   "file": "transcription.txt",
+   "tokens": 393,
+   "types": 29,
+   "tokens_per_type": 13.55,
+   "score": -11.402167,
+   "nulls": {
+    "key_permutation": {
+     "n": 5000,
+     "mean": -16.963939,
+     "sd": 0.160929,
+     "max": -15.207195,
+     "z": 34.56,
+     "p": 0.0002
+    }
+   },
+   "verdict": "pass",
+   "notes": "5,000-trial permutation test via control.py: real=-11.4022 vs null mean=-16.9639 (sd=0.1609, max=-15.2072), z=34.56, ge=0/5000, p=0.000200."
+  }
+ }
+}
