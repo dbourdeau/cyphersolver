@@ -1,0 +1,5 @@
+Five picture plates (plate1.png to plate5.png in the folder plates2/ beside this file) show 91 numbered boxes. Each box holds one handwritten katakana sign of the 1870s, cut from old scans. 子 is an old form of ネ. Vertical rules of the paper, bits of the sign above or below, and small thin kana at the right edge may show: ignore them and read the main sign in the middle of the box. The signs are cipher: they follow no text, so nothing can be guessed from an order. Some boxes may hold no legible sign.
+
+For every number give: first choice (one katakana, add ゛ if a voicing mark stands at its upper right), second choice or "-", and s (sure) or u (unsure). If a sign has been blotted out or cancelled so that no sign is left, write X. If two signs run together, write both. Judge by the strokes alone: where they cross, where they start, how the ends lie. Look with care at look-alikes: ソ/ン/メ/ノ, コ/ユ/エ, ヌ/ス/ヲ/フ, テ/ヲ/ラ, ム/マ, ア/テ/ヤ, ツ/ワ/ウ, ク/リ/ケ/タ, ホ/キ, ミ/シ.
+
+Answer format, one line per number: 1 ケ - s
