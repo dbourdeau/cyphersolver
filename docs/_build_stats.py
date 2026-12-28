@@ -27,7 +27,7 @@ SECTIONS = [(M.KEY[m], M.SECTION[m]) for m in M.METHODS] + [('active', '### In p
 # Rows whose date carries no year but can be bracketed: placed at the latest possible year. Egmond: to the grand maître (Montmorency, from 1526); Charles died June 1538.
 # St. Gall: "early medieval", at the year its write-up is listed under (_manifest.py).
 YEAR_BRACKET = {'Charles of Egmond': 1537, 'Cryptic colophon of the St. Gall Incantations': 850}
-OFF_TIMELINE = ('Kaliningrad bottle post',)  # counted in the ledger, not drawn on the timeline
+OFF_TIMELINE = ('Kaliningrad bottle post', 'Indus script', 'Linear A')  # counted in the ledger, not drawn on the timeline
 OVERRIDE = {}  # ledger row text -> category, for rows filed in a table that does not match their outcome
 LABEL = {M.KEY[m]: M.LABEL[m] for m in M.METHODS}
 LABEL.update(na='not a cipher or not reachable', active='in progress')
@@ -125,11 +125,11 @@ FAMILIES = [('key', ('ct', 'extpt', 'adjpt'), 'Key recovered'),
             ('no', ('notsolved', 'active', 'na'), 'Not solved, open or not a cipher')]
 ORDER = [c for _, cats, _ in FAMILIES for c in cats]
 LANE = {c: k for k, cats, _ in FAMILIES for c in cats}
-# The axis is even in steps, not in years: a step is a millennium BC, a century to 1300 and a decade from there on, so the
+# The axis is even in steps, not in years: a step is a century to 1300 and a decade from there on, so the
 # few early entries get room without squeezing the crowded centuries. A century is drawn wider
 # than a decade, three dots across. (first year, year after the last, years a step, width of a step in decades, dots across, name)
-SCALES = [(-3000, 0, 1000, 1, 2, 'millennia'), (0, 1300, 100, 1.6, 3, 'centuries'), (1300, 2000, 10, 1, 2, 'decades')]
-TICKS = [(-3000, '3000 BC'), (0, 'AD 1'), (500, '500'), (1000, '1000')] + [(y, str(y)) for y in range(1300, 2001, 100)]
+SCALES = [(0, 1300, 100, 1.6, 3, 'centuries'), (1300, 2000, 10, 1, 2, 'decades')]
+TICKS = [(0, 'AD 1'), (500, '500'), (1000, '1000')] + [(y, str(y)) for y in range(1300, 2001, 100)]
 SPREAD_MIN = 10                   # this many entries dated to one and the same span of years are spread over it
 
 nth = lambda n: f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
@@ -140,13 +140,12 @@ def step_of(y):
     return y // size * size
 
 def step_name(y0):
-    return f'{nth(-y0 // 1000)} millennium BC' if y0 < 0 else f'{nth(y0 // 100 + 1)} century' if y0 < 1300 else f'{y0}s'
+    return f'{nth(y0 // 100 + 1)} century' if y0 < 1300 else f'{y0}s'
 
 def year_text(it):
     """What the cursor on the axis says for an entry."""
     y, span = it['year'], it.get('span')
     if span: return f'{span[0]}–{span[1] % 100:02d}' if span[0] // 100 == span[1] // 100 else f'{span[0]}–{span[1]}'
-    if y < 0: return f'{-y} BC'
     return f'{nth(y // 100 + 1)} c.' if y < 1300 and loosely_dated(it) else str(y)
 
 def place(items):
@@ -331,8 +330,7 @@ def build(items):
     attacked = total - n['na'] - n['active']
     unread = sum(it['read'] == 'none' for it in items)
     drawn = on_timeline(items)
-    era = lambda y: f'{-y} BC' if y < 0 else str(y)
-    span = '&ndash;'.join(era(f(it['year'] for it in drawn)) for f in (min, max))
+    span = '&ndash;'.join(str(f(it['year'] for it in drawn)) for f in (min, max))
     loose = sum(map(loosely_dated, drawn))
     lines = []
     lines.append('<!-- stats:start -->')
@@ -347,7 +345,7 @@ def build(items):
                  'The methods are defined in the <a href="glossary.html">glossary</a>. Choose any to filter the chart.</p>')
     lines.append('<div class="sb-chart">')      # a phone puts the drawing above the key
     lines.append(method_key(items, attacked))
-    lines.append(f'<p class="sb-note lg-only">One dot is one entry, {span}, stacked by decade from 1300, by century before that and by millennium BC. Point at a dot for its story and click to read it. <button type="button" class="sb-all" hidden>Show all methods</button></p>')
+    lines.append(f'<p class="sb-note lg-only">One dot is one entry, {span}, stacked by decade from 1300 and by century before that. Point at a dot for its story and click to read it. <button type="button" class="sb-all" hidden>Show all methods</button></p>')
     lines.append(f'<p class="sb-note sm-only">Entries by century, {span}. Tap a century for its write-ups. <button type="button" class="sb-all" hidden>Show all methods</button></p>')
     lines.append(timeline_svg(items))                       # marks the entries it spreads over a span
     spread = sum('span' in it for it in drawn)
