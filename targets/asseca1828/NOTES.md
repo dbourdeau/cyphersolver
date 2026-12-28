@@ -6,7 +6,7 @@ Source: Correspondencia do 2.o Visconde de Santarem, vol. I, pp. 419-420 (Intern
 
 ## Reading
 
-See `reading.md` (Portuguese) and `translation.md`. 35 of 41 words (85%) are read, "prince" included although doubtful. Six signs stay open (32, 15, 100, 132, 105, 155), plus 190, alone in the clear text.
+See `reading.md` (Portuguese) and `translation.md`. 34 of 41 words (82.9%) are read; "prince" is doubtful and counted as open, as a doubtful word is a hole. Six signs stay open (32, 15, 100, 132, 105, 155), plus 190, alone in the clear text.
 
 - 24, 44, 84 and 240: probable nulls, each between two doubled letters.
 - 117 stands for t (3 times) and h (twice): not explained. 18 is s once ("aos"); "parcer" for parecer and "obedececesse" are probable slips.
