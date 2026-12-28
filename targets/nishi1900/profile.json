@@ -1,0 +1,282 @@
+{
+ "schema_version": 1,
+ "target": "nishi1900",
+ "title": "Nishi Tokujiro, Japanese Minister in Peking, to Aoki Shuzo, Foreign Minister in Tokyo, 4-5 June 1900 (PAAA RZ 201/18497, images 597 and 604)",
+ "documents": [
+  {
+   "id": "img597",
+   "read": "read in part",
+   "shelfmark": "PAAA, RZ 201/18497, image 597",
+   "date": "4 June 1900",
+   "year": 1900,
+   "country": "Japan",
+   "route": "Nishi Tokujiro, Japanese Minister in Peking -> Aoki Shuzo, Foreign Minister in Tokyo",
+   "places": {
+    "from": "Beijing",
+    "to": "Tokyo"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "unrelated source"
+    ],
+    "source": "No clear copy of Nishi's No. 39 (4 June 1900) located. Corroborated in part by Aoki to Komura No. 38 (8 June 1900, JACAR B02031941800, reel A-0824, frame 0359) on the 7 missing railway engineers (3 French, 1 Italian, Belgians and Swiss).",
+    "partial": true
+   },
+   "length": {
+    "tokens": 41,
+    "distinct": 39,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_img597.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://www.ww1ciphers.com/message/paaa-rz201-18497-img597",
+    "image_quality": "no images",
+    "notes": "Published transcription by George Lasry on The WWI Cipher Repository. Original PAAA image not seen."
+   }
+  },
+  {
+   "id": "img604",
+   "read": "read in part",
+   "shelfmark": "PAAA, RZ 201/18497, image 604",
+   "date": "5 June 1900",
+   "year": 1900,
+   "country": "Japan",
+   "route": "Nishi Tokujiro, Japanese Minister in Peking -> Aoki Shuzo, Foreign Minister in Tokyo",
+   "places": {
+    "from": "Beijing",
+    "to": "Tokyo"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of Nishi's No. 42 (5 June 1900) located. Key entries come from 8 other JACAR English clear copies of the same code plus Lasry and Dudout's published partial reading."
+   },
+   "length": {
+    "tokens": 48,
+    "distinct": 47,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_img604.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://www.ww1ciphers.com/message/paaa-rz201-18497-img604",
+    "image_quality": "no images",
+    "notes": "Published transcription by George Lasry on The WWI Cipher Repository (with documented transmission spelling variants exstrantem for exstantem and enstig for einstig). Original PAAA image not seen."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "One-part reverse-alphabetical codebook of the Japanese Legation in Peking (1894 Berne Vocabulaire officiel words A->Z mapping to English meanings Z->A), with dedicated front sections for punctuation, dates, numbers, telegram numbers, and East Asian diplomatic/place names; no superencipherment.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 423,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept",
+  "notes": "Distinct from targets/shiba1900 (two-digit Iroha kana military cipher). Telegram numbers alkanet..alkuin (33..47) follow Lieber's 1896 code offset by 12637."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "The WWI Cipher Repository (https://www.ww1ciphers.com/code/japanese-legation-1900, img 597 and img 604) and cyphersolver research/japan1900_nishi_values/",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "transcription",
+   "published key",
+   "published reading"
+  ],
+  "attack": "published key",
+  "human_role": "Automated Task H packaging and verification using published transcriptions and codebook by George Lasry and Brice Dudout; no human checked the PAAA originals.",
+  "tools": [
+   "Python script (decode.py, replay.py, control.py)"
+  ],
+  "models": [
+   "Gemini agent (Task H packaging and verification)"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "literature search",
+   "what": "Verified zero overlap with targets/shiba1900 (2-digit kana table) and confirmed the 423-entry Japanese Legation Code 1 codebook and partial readings of img 597 (33/41) and img 604 (29/48) published by George Lasry and Brice Dudout on The WWI Cipher Repository.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Applied the 423-entry codebook (plus 2 documented transmission spelling variants exstrantem and enstig in img 604) mechanically via decode.py to transcription_img597.txt and transcription_img604.txt, marking all 27 unmapped occurrences (26 distinct open codewords) as [...].",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Ran docs/_replay.py nishi1900 --check (62/62 mapped words exact, 0 unmarked differences, 27 open codes) and control.py (5,000 fixed-seed permutations of English meanings in reverse-alphabetical order: target telegrams n=46 lexical codewords, tau=0.9573, z=9.44, 0/5,000 beats; full lexical codebook n=384, tau=0.8154, z=24.14, 0/5,000 beats; fitted-key structural control, not blind).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "read with known key",
+  "first_break": false,
+  "method_basis": "Applied the 423-entry Japanese Legation Code 1 codebook published by George Lasry and Brice Dudout on The WWI Cipher Repository, leaving all 26 distinct unmapped codewords strictly bracketed as [...].",
+  "key_evidence": "389 of the 423 codebook entries derive from 8 independent English clear copies of Nishi-Aoki telegrams in JACAR (B02031921100, B02031921200, B02031921300, B02031926400); img 597 is independently corroborated by Aoki to Komura No. 38 (8 June 1900, JACAR B02031941800, fr.0359).",
+  "contribution": [
+   "none"
+  ],
+  "fraction_read": 0.6966,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decryption_img597.txt (33/41) and decryption_img604.txt (29/48): 62/89 enciphered codewords directly mapped by key.tsv, 27 open-code holes marked [...].",
+  "codes_open": {
+   "open": 26,
+   "total": 84,
+   "tokens_open": 27
+  },
+  "verification": [
+   "key confirms",
+   "historical consistency",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "file": "control.py",
+   "tokens": 89,
+   "types": 84,
+   "tokens_per_type": 1.06,
+   "score": 0.9573,
+   "nulls": {
+    "target_reverse_alpha_5000": {
+     "n": 5000,
+     "mean": -0.002,
+     "sd": 0.1017,
+     "max": 0.3612,
+     "z": 9.44,
+     "p": 0.0002
+    },
+    "codebook_reverse_alpha_5000": {
+     "n": 5000,
+     "mean": -0.0005,
+     "sd": 0.0338,
+     "max": 0.1315,
+     "z": 24.14,
+     "p": 0.0002
+    }
+   },
+   "verdict": "pass",
+   "notes": "Own structural control (control.py), not docs/_validate.py: 5,000-permutation Kendall tau test of reverse-alphabetical codebook order on the fitted key (non-blind). Target telegrams (n=46 lexical codewords): z=9.44, 0/5,000 beats; full lexical codebook (n=384): z=24.14, 0/5,000 beats."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "lasry",
+    "role": "new cipher",
+    "date": "2026-12",
+    "source": "https://www.ww1ciphers.com/code/japanese-legation-1900",
+    "note": "Published the PAAA RZ 201/18497 Japanese Legation telegrams on The WWI Cipher Repository."
+   },
+   {
+    "who": "lasry",
+    "role": "transcription",
+    "date": "2026-12",
+    "source": "https://www.ww1ciphers.com/message/paaa-rz201-18497-img597",
+    "note": "Published transcriptions of images 597 and 604."
+   },
+   {
+    "who": "lasry",
+    "role": "key or decipherment used",
+    "date": "2026-12",
+    "source": "https://www.ww1ciphers.com/code/japanese-legation-1900",
+    "note": "Reconstructed the 423-entry Japanese Legation Code 1 codebook from JACAR clear copies and partial readings."
+   },
+   {
+    "who": "dudout",
+    "role": "prior solution",
+    "date": "2026-12",
+    "source": "https://www.ww1ciphers.com/message/paaa-rz201-18497-img597",
+    "note": "Joint partial readings of images 597 and 604 with George Lasry and reverse-alphabetical values in research/japan1900_nishi_values/."
+   },
+   {
+    "who": "agp1p7",
+    "role": "verification",
+    "date": "2026-12-28",
+    "note": "Packaged target folder, ran docs/_replay.py check, 5,000-permutation structural control, and computed exact reverse-alphabetical gap bounds (gaps.tsv)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "img597 (8 open codewords: dearling, infitiabor, furfatore, jenachdem, deteniais, ereticato, monerum, laerche)",
+    "blocker": "open-codes",
+    "detail": "Not present in the 423-entry codebook recovered from 8 JACAR clear copies; exact reverse-alphabetical windows recorded in gaps.tsv. Clear copy of Nishi No. 39 (4 June 1900) not yet located."
+   },
+   {
+    "item": "img604 (19 open codewords: laerche, eudame, obsianum, falserebbe, afdunnen, incubada, sannyrion, guantada, kunkeladel, epithesis, cloaculis, maquinaria, polnischer, esbarrar, desclavaba, cyrtandre, jaracatie, falsidicos, opdracht)",
+    "blocker": "open-codes",
+    "detail": "Not present in the 423-entry codebook recovered from 8 JACAR clear copies; exact reverse-alphabetical windows recorded in gaps.tsv. Clear copy of Nishi No. 42 (5 June 1900) not yet located."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "img597",
+    "label": "Nishi No. 39 to Aoki, 4 June 1900 (image 597)",
+    "transcription": "transcription_img597.txt",
+    "decryption": "decryption_img597.txt",
+    "reading": "reading_img597.txt",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.805,
+    "cipher_words": 41,
+    "holes": 8,
+    "summary": "Nishi passes on the Japanese Tientsin consul's report (citing the Viceroy) that seven persons are missing from Paoting on their way to Tientsin (3 French, 1 Italian, rest Belgians and Swiss), requests 2000 in telegraph money, and notes a guard accompanied Europeans."
+   },
+   {
+    "doc": "img604",
+    "label": "Nishi No. 42 to Aoki, 5 June 1900 (image 604)",
+    "transcription": "transcription_img604.txt",
+    "decryption": "decryption_img604.txt",
+    "reading": "reading_img604.txt",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.604,
+    "cipher_words": 48,
+    "holes": 19,
+    "summary": "Nishi reports demands presented to the Tsungli Yamen with the other Ministers despite all endeavours, notes their promise to send, asks for more Japanese to be sent now as more are wanted in Peking, and reports another railway station burnt that day."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "Both telegrams share the same Japanese Legation Code 1 codebook and are grouped under one parent directory. Every unmapped codeword is strictly bracketed as [...] with zero forced guessing."
+ }
+}
