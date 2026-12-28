@@ -19,11 +19,11 @@
           "none"
         ],
         "partial": false,
-        "source": "Headers, table indices (ч. III-а to V), dates, and signatures are in clear Ukrainian; all 103 numerical entries are disguised with 3 leading dummy digits."
+        "source": "Headers, table indices (ч. III-а to V), dates, and signatures are in clear Ukrainian; all 104 numerical entries are disguised with 3 leading dummy digits."
       },
       "length": {
-        "tokens": 103,
-        "distinct": 102,
+        "tokens": 104,
+        "distinct": 103,
         "unit": "code groups",
         "measured": true,
         "file": "transcription.txt"
@@ -32,7 +32,7 @@
         "by": "llm from images",
         "source": "https://avr.org.ua/viewDoc/28227 and https://avr.org.ua/viewDoc/28228",
         "image_quality": "good",
-        "notes": "Transcribed 103 disguised numerical cells from 220-DPI PDF renders and high-res crops of ЦДВР acdvr-31-12-021 (record 28227), cross-checked against duplicate copy acdvr-31-12-022 (record 28228)."
+        "notes": "Transcribed 104 disguised numerical cells from zoomed crops of both copies — ЦДВР acdvr-31-12-021 (record 28227) and acdvr-31-12-022 (record 28228) — with all copy-1 vs copy-2 differences documented in NOTES.md."
       }
     }
   ],
@@ -65,10 +65,10 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "found": "not found",
+      "exists": "unpublished",
+      "found": "after reading",
       "used": false,
-      "where": "Checked catalogue.json, dbourdeau/cyphersolver targets/issues/PRs, and Ukrainian web sources on 2026-12-28; no published decipherment found."
+      "where": "D. Bourdeau noted the 3-dummy-digit prefix rule on 23 December 2026 in research/hunt_2026-12-23/east_db/held.json (catalogue #13075); this submission is an independent re-solution and full write-up."
     },
     "inputs": [
       "images",
@@ -77,7 +77,7 @@
     "attack": "ciphertext-only",
     "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
     "models": [
-      "Gemini (Google), 28 Dec 2026: transcribed 103 disguised numerical cells across both copies (avr.org.ua records 28227 and 28228), proved the 3-dummy-digit prefix rule via 19/19 exact accounting column balances, and built replay and 5,000-trial null control."
+      "Gemini (Google), 28 Dec 2026: transcribed 104 disguised numerical cells across both copies (avr.org.ua records 28227 and 28228), proved the 3-dummy-digit prefix rule via 19/19 exact accounting column balances, and built replay and 5,000-trial null control."
     ],
     "first_date": "2026-12-28",
     "last_date": "2026-12-28"
@@ -86,7 +86,7 @@
     {
       "date": "2026-12-28",
       "kind": "transcription",
-      "what": "Downloaded avr.org.ua records 28227 and 28228 (two manuscript copies of the same return) and transcribed all 103 disguised numerical entries across tables ч. III-а through ч. V.",
+      "what": "Downloaded avr.org.ua records 28227 and 28228 (two manuscript copies of the same return) and transcribed all 104 disguised numerical entries across tables ч. III-а through ч. V, verifying every uncontrolled cell on zoomed crops of both copies.",
       "result": "worked"
     },
     {
@@ -113,13 +113,13 @@
     "class": "read",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "Three-dummy-digit prefix rule (raw[3:]) proved by 19/19 exact multi-row accounting column balances across both copies (103/103 transcribed disguised cells decoded).",
+    "method_basis": "Three-dummy-digit prefix rule (raw[3:]) proved by 19/19 exact multi-row accounting column balances across both copies (104/104 transcribed disguised cells decoded).",
     "contribution": [
       "transcription",
       "key recovered"
     ],
     "fraction_read_method": "measured",
-    "fraction_read_source": "decryption.txt: 103/103 transcribed disguised numerical cells decoded",
+    "fraction_read_source": "decryption.txt: 104/104 transcribed disguised numerical cells decoded",
     "fraction_read_unit": "tokens",
     "fraction_read": 1.0,
     "provenance": "contributed",
@@ -149,11 +149,20 @@
         "note": "Catalogue entry #13075 (avr.org.ua records 28227 and 28228)"
       },
       {
+        "who": "bourdeau",
+        "role": "prior solution",
+        "date": "2026-12-23",
+        "source": "research/hunt_2026-12-23/east_db/held.json",
+        "published": false,
+        "note": "Noted the 3-dummy-digit prefix rule on 23 December 2026"
+      },
+      {
         "who": "agp1p7",
         "role": "solution",
         "date": "2026-12-28",
-        "note": "Transcribed 103 disguised numerical cells from avr.org.ua records 28227 and 28228, proved the 3-dummy-digit prefix rule via 19/19 exact accounting balances, and built replay and 5,000-trial null control (with AI assistance (Gemini))"
+        "note": "Independent re-solution and full write-up: transcribed 104 disguised numerical cells from zoomed crops of both avr.org.ua records 28227 and 28228, proved the 3-dummy-digit prefix rule via 19/19 exact accounting balances, and built replay and 5,000-trial null control (with AI assistance (Gemini))"
       }
-    ]
+    ],
+    "first_break": false
   }
 }

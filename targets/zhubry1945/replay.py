@@ -1,6 +1,6 @@
 """Adapter for docs/_replay.py: zhubry1945 (Catalogue #13075).
 
-Applies the 3-dummy-digit prefix-stripping rule (raw[3:]) to all 103 disguised
+Applies the 3-dummy-digit prefix-stripping rule (raw[3:]) to all 104 disguised
 cells in transcription.txt and compares against decryption.txt. Because
 docs/_replay.py folds ASCII letters only, digits 0-9 are encoded deterministically
 as a-j (and '.' as 'p') in both mechanical() and reading().
