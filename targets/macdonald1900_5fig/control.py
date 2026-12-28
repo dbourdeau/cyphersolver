@@ -20,31 +20,32 @@ N_TRIALS = 5000
 SEED = 1900
 
 # Verbatim parallel plaintext word sequences from Blue Book China No. 3 (1900)
+# in exact printed order and wording (Cd. 257, Nos. 56 & 61).
 BLUE_BOOK = {
     "img049": (
-        "yamen have given their consent to the guards coming to peking provided that the number "
-        "does not exceed that of thirty for each legation as on the last occasion a report which "
-        "has however not been confirmed has come from tien tsin that the french and russian guard "
-        "coming up the river to tien tsin turned back owing to threats on the part of the chinese "
-        "that they would open fire on them it was decided this morning at a meeting of the foreign "
-        "representatives to at once bring up the guards that are ready these probably include the "
-        "british american italian and japanese"
+        "legation guards my telegram of to day provided that the number does not exceed that of "
+        "thirty for each legation as on the last occasion the yamen have given their consent to "
+        "the guards coming to peking a report which has however not been confirmed has come from "
+        "tien tsin that the french and russian guard coming up the river to tien tsin turned back "
+        "owing to threats on the part of the chinese that they would open fire on them it was "
+        "decided this morning at a meeting of the foreign representatives to at once bring up "
+        "the guards that are ready these probably include the british american italian and japanese"
     ).split(),
     "img069": (
-        "the situation at the palace is i learn from a reliable authority very strained the "
-        "empress dowager does not dare to put down the boxerson account of the support given them "
-        "by prince tuan father of the hereditary prince and other conservative manchus and also "
-        "because of their numbers the city is comparatively quiet the situation still remains "
-        "very serious murders of christian converts and the destruction of missionary property in "
-        "outlying districts occur every day"
-    ).replace("boxerson", "boxers on").split(),
+        "the city is comparatively quiet but murders of christian converts and the destruction of "
+        "missionary property in outlying districts occur every day and the situation still remains "
+        "serious the situation at the palace is i learn from a reliable authority very strained "
+        "the empress dowager does not dare to put down the boxers although wishing to do so on "
+        "account of the support given them by prince tuan father of the hereditary prince and "
+        "other conservative manchus and also because of their numbers"
+    ).split(),
     "img073": (
-        "the situation at the palace is i learn from a reliable authority very strained the "
-        "empress dowager does not dare to put down the boxers on account of the support given them "
-        "by prince tuan father of the hereditary prince and other conservative manchus and also "
-        "because of their numbers the city is comparatively quiet the situation still remains "
-        "very serious murders of christian converts and the destruction of missionary property in "
-        "outlying districts occur every day"
+        "the city is comparatively quiet but murders of christian converts and the destruction of "
+        "missionary property in outlying districts occur every day and the situation still remains "
+        "serious the situation at the palace is i learn from a reliable authority very strained "
+        "the empress dowager does not dare to put down the boxers although wishing to do so on "
+        "account of the support given them by prince tuan father of the hereditary prince and "
+        "other conservative manchus and also because of their numbers"
     ).split(),
 }
 

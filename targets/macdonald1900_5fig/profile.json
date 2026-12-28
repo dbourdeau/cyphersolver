@@ -176,7 +176,7 @@
       "technique": [
         "statistical test"
       ],
-      "what": "Ran 5,000 random permutations of active code-to-plaintext assignments (fitted-table control, not blind) scoring ordered LCS alignment against Blue Book Nos. 56 and 61.",
+      "what": "Ran 5,000 random permutations of the 72 active code-to-plaintext assignments (fitted-table control, not blind; 50 of 122 key entries do not occur in these three telegrams) scoring ordered LCS alignment against the exact printed order and wording of Blue Book Nos. 56 and 61 (LCS = 95, z = 14.22, 0/5000 exceedances).",
       "result": "worked"
     }
   ],
@@ -185,7 +185,7 @@
       "date": "2026-12-28",
       "verdict": "pass",
       "file": "control.txt",
-      "notes": "Fitted-table 5,000-permutation control (not a blind or held-out test); confirms exact mechanical replay (unmarked 0) and strong sequential alignment against Blue Book Nos. 56 and 61."
+      "notes": "Fitted-table 5,000-permutation control (not a blind or held-out test) against the exact printed order and wording of Blue Book Nos. 56 and 61: LCS = 95, z = 14.22 (0/5000 exceedances). Tests the 72 active key entries present in these three telegrams (50 of 122 entries in key.tsv do not occur here); confirms exact mechanical replay (unmarked 0)."
     },
     "class": "read in part",
     "key": "partial",
