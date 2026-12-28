@@ -1,5 +1,6 @@
 {
  "keys": [
+  {"id": "k-abbadie96", "label": "Speech of the scholars, Ethiopian letters exchanged in pairs", "kind": "contemporary key", "by": "Unknown writer, on the leaf", "year": 1859, "note": "Ten pairs, h-ʾ, l-m, s-ṣ and so on; vowels stay. Undated, before 1859. Paris, BnF, Éthiopien d'Abbadie 96, f. 2r. targets/abbadie96/key.tsv."},
   {"id": "k-mastuerzo1920", "label": "MASTUERZO, key word of Pesqueira and Obregón, November 1920", "kind": "contemporary key", "by": "Key sheet of 1920 in the Torreblanca papers", "year": 1920, "note": "Columnar transposition, columns numbered 3 1 6 7 8 2 5 9 4, blocks of five rows. El Colegio de México, MX CM_FCE_0011_2654_2_3, PDF p. 32. targets/pesqueira1920/key.txt."},
   {"id": "k-hernandez1876", "label": "Governor Hernández’s letter pairs, San Luis Potosí, 1876", "kind": "rebuilt here", "by": "Andrew Beling (with AI agents)", "year": 1876, "note": "Twelve reciprocal pairs; p, y and z stand for themselves. From two telegrams and their clear copies. targets/hernandez1876/key.tsv."},
   {"id": "k-ortega1876", "label": "Colonel Ortega’s letter pairs, Saltillo, 1876", "kind": "rebuilt here", "by": "Andrew Beling (with AI agents)", "year": 1876, "note": "Eleven reciprocal pairs; q, y and z stand for themselves. From the minister’s answer in clear and one clear copy. targets/ortega1876/key.tsv."},
@@ -10551,6 +10552,14 @@
    "note": "From the same text in Latin letters on the same wall. Undated; the year is a placeholder. δ θ ξ ρ ψ not known. targets/saqqara331/key.tsv."
   },
   {
+   "id": "k-cairobible218",
+   "label": "Ethiopic letters by their place in the alphabet, Cairo 1831",
+   "kind": "rebuilt here",
+   "by": "Claude (Anthropic), run by Daniel Bourdeau",
+   "year": 1831,
+   "note": "1-10, 20-100, 200-800 along the usual letter order; vowels left out. targets/cairobible218/key.tsv."
+  },
+  {
    "id": "k-bnfarabe44",
    "label": "The copyist Irmiya's signs, Paris: 22 signs",
    "kind": "rebuilt here",
@@ -10584,9 +10593,11 @@
   }
  ],
  "links": [
+  {"key": "k-abbadie96", "target": "abbadie96", "how": "read unchanged", "note": "The pair k-w is blotted in the key."},
   {"key": "k-bnfsyr173", "target": "bnfsyr173", "how": "rebuilt from", "note": "From the strokes and the letters written below the signs in the manuscript."},
   {"key": "k-vatar168", "target": "vatar168", "how": "rebuilt from", "note": "From the signs themselves, with the usual closing words of a text."},
   {"key": "k-bnfarabe63", "target": "bnfarabe63", "how": "rebuilt from", "note": "From the signs themselves, with the set phrases of copyists."},
+  {"key": "k-cairobible218", "target": "cairobible218", "how": "rebuilt from", "note": "From the numbers alone; four of 28 are one step too low."},
   {"key": "k-bnfarabe44", "target": "bnfarabe44", "how": "rebuilt from", "note": "From the signs themselves, with the set phrases of copyists."},
   {"key": "k-mastuerzo1920", "target": "pesqueira1920", "how": "read unchanged", "note": "Thirteen passages of 10 to 23 November 1920; 1,543 of 1,743 words straight from the key."},
   {"key": "k-hernandez1876", "target": "hernandez1876", "how": "rebuilt from", "note": "Nine telegrams of August to October 1876; 132 of 161 cipher words."},
@@ -18041,6 +18052,7 @@
   }
  ],
  "source_links": [
+  {"source": "s-cyphersolver", "key": "k-cairobible218"},
   {"source": "s-cyphersolver", "key": "k-hernandez1876"},
   {"source": "s-cyphersolver", "key": "k-ortega1876"},
   {"source": "s-cyphersolver", "key": "k-cuellar1877"},
@@ -21547,6 +21559,7 @@
   "smc29riddle": "No secret key: each number is the sum of the ordinary Syriac letter values of a word (28 Dec 2026).",
   "smc37trees": "The tree alphabet is a known one, and the page itself gives the number value of each letter (28 Dec 2026).",
   "cairobible211": "The usual cipher of Coptic scribes: the letters of each row of nine numerals change places in reverse order (28 Dec 2026).",
+  "latin2819": "Not a cipher: plain Old Occitan; no key exists.",
   "nubiannames": "No secret key: each number is the sum of the ordinary Greek letter values of a name (28 Dec 2026).",
   "brock1814": "The key of the time kept in the same archive file; no catalogued key entry yet (26 Dec 2026).",
   "brock1814b": "A codebook of the time in L0221/0003 of the same collection; no catalogued key entry yet (26 Dec 2026).",
