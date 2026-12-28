@@ -9,12 +9,12 @@
 
 01  in antwoord op U Wel Edele Gestrenge [...] [2L] [...] hebbe de eer te melden dat dag [...] [1L] vertrek
 02  van Fontainebleau aan Rouillé hebbe vragen na de [...] heer [8L]
-03  naar [...] zoude vertrekken als mede of het [...] waar was dat die [...]
-04  [...] plaats van den marquis de [1L] on [3L] aldaar zoude [...] die
+03  naar Holland zoude vertrekken als mede of het [...] waar was dat die [...]
+04  in de plaats van den marquis de [1L] on [3L] aldaar zoude [...] die
 05  minister mij daar op hebbende antwoorden dat [...] van heer [8L]
 06  misschien in [...] maand zoude [...] en dat dezelve tot [...]
 07  had niet [...] tegenwoordig [1L] Fransch [1L] ambassadeur [...] staat te remplaceren [...] wel om
-08  een particulier commissie aldaar uit te [...] hebbe ik [...] [...] gelegentheid nemen om Rouillé
+08  een particulier commissie aldaar uit te [...] hebbe ik [...] ook gelegentheid nemen om Rouillé
 09  te vragen waarin die particulier commissie zoude [...] aan die minister heeft mij tot
 10  antwoord geven dat bij de tegenwoordig [1L] [...] men alhier voor [...] [...] om
 11  die heer naar [...] te zenden ten [...] te vernemen [1L] sentiment van [...]

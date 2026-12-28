@@ -29,7 +29,7 @@ HERE = Path(__file__).resolve().parent
 LETTERS = ['1756aug', '1755oct']
 LETTER_SECTION = re.compile(r'n(\d+)$')
 KEY_SOURCES = {'1756aug': {'1755nov', '1756feb'}}        # 8 Aug 1756: the key of the held-out test only
-SINGLE_COPY = {'1755jul24', '1755jul27', '1755mar16'}    # letters transcribed once (shown apart in the counts)
+SINGLE_COPY = {'1755jul24', '1755jul27', '1755mar16', '1755jun05', '1755feb13'}    # letters transcribed once (shown apart in the counts)
 DOUBT = {'c322': ['c322', 'c332'], 's313': ['s313', 's323'], 'd600': ['d600', '1600', 's600'],
          's11': ['s11', 's13', 's15']}
 

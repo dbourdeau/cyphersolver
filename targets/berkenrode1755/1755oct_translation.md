@@ -1,6 +1,6 @@
 # Berkenrode to Steyn, 19 October 1755: English of the stretches the key gives
 
-This letter is not read. 249 of its 409 groups have a value from the other letters (60.9%, from the image alone; 250 with the one doubtful shape that context settles). The table follows `1755oct_reading.md` line by line. "[—]" is a word group, a run of letter groups or a doubtful shape with no value; "[name]" is a run of letter groups after *heer* (a spelled name, open). Words in ( ) are added in English for sense; they are not in the decode. Nothing here is a reading: the holes are not scattered, and the sense of a line can turn on a word that is open.
+This letter is not read. 252 of its 409 groups have a value from the other letters (61.6%, from the image alone; 253 with the one doubtful shape that context settles). The table follows `1755oct_reading.md` line by line. "[—]" is a word group, a run of letter groups or a doubtful shape with no value; "[name]" is a run of letter groups after *heer* (a spelled name, open). Words in ( ) are added in English for sense; they are not in the decode. Nothing here is a reading: the holes are not scattered, and the sense of a line can turn on a word that is open.
 
 ## Scan 5 right
 
@@ -8,12 +8,12 @@ This letter is not read. 249 of its 409 groups have a value from the other lette
 |---|---|
 | 1 | In answer to Your Honour's [—] [—] [—], I have the honour to report that (the) day [—] [—] departure |
 | 2 | from Fontainebleau, I asked Rouillé about the [—] (of) Mr [name] |
-| 3 | (whether he) would leave for [—], and also whether it [—] was true that that [—] |
-| 4 | [—] the post of the Marquis de [—]on[—] there would [—]. That |
+| 3 | (whether he) would leave for Holland, and also whether it [—] was true that that [—] |
+| 4 | in the post of the Marquis de [—]on[—] there would [—]. That |
 | 5 | minister, having answered me thereupon that [—] of Mr [name] |
 | 6 | perhaps in [—] month would [—], and that he, until [—], |
 | 7 | had not [—] the present [—] French [—] ambassador [—] (in his) post to replace [—], but rather to |
-| 8 | (carry) out a particular commission there [—], I [—] [—] took the opportunity to |
+| 8 | (carry) out a particular commission there [—], I [—] also took the opportunity to |
 | 9 | ask Rouillé what that particular commission would [—]. The minister has given me |
 | 10 | in answer that, in the present [—] [—], one here [—] [—] to |
 | 11 | send that gentleman to [—], in order to learn [—] the sentiment of [—] |

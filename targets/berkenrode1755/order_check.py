@@ -25,7 +25,7 @@ HERE = Path(__file__).parent
 NAMES = {'n': 'no mark', '1': 'one stroke', '2': 'two strokes', '3': 'three strokes', 'b': 'bar', 't': 'tilde',
          'c': 'caret', 'v': 'caron', 'd': 'two dots', 's': 'struck figure'}
 EXPECT = {'b': (36, 35), 't': (26, 25)}   # 3-figure numbers: (values, in order), the 380 values of #4457
-EXPECT_ALL = {'b': (73, 66), 't': (63, 58)}   # the same, all 781 values of key.tsv (27 Dec 2026)
+EXPECT_ALL = {'b': (74, 66), 't': (63, 58)}   # the same, all 784 values of key.tsv (28 Dec 2026)
 FIRST = 'Andrew Beling, #4457'           # source column of the 380 values of #4457 (three corrected 27 Dec 2026)
 SHUFFLES, SEED = 1000, 1755
 

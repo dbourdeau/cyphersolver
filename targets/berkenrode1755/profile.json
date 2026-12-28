@@ -128,14 +128,15 @@
    "decode.py",
    "replay.py (docs/_replay.py)",
    "docs/_validate.py",
-   "order_check.py"
+   "order_check.py",
+   "key_test_1755.py"
   ],
   "models": [
    "Claude Opus 5.5"
   ],
-  "sessions": 4,
+  "sessions": 5,
   "first_date": "2026-12-24",
-  "last_date": "2026-12-27"
+  "last_date": "2026-12-28"
  },
  "solution": [
   {
@@ -301,6 +302,31 @@
    "kind": "access",
    "what": "Andrew Beling ordered scans of Berkenrode's copy-book of 1755 (NA 1.02.14 inv. 42) and of Steyn's papers (3.01.24 inv. 15); delivery eight weeks or more.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Andrew Beling, with AI agents: key test on the last untested 1755 letters of inv. 6881 with clear copies, each copied once from the images and hashed before the key was applied (5 June by the analysing agent after a first identifying decode): 5 June 1755 (79 groups), 13 March 1755 (190) and 13 February 1755 (715) are in this code; existing key values found among the clerk's words near their place: 32 of 50 (by eye 48 of 50), 94 of 99 and 332 of 369, against shuffled-value controls of at most 26, 56 and 147 (key_test_1755.py). 20 February 1755 (scans 359-363) is in the common cipher.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Andrew Beling, with AI agents: three values for open groups of 19 Oct 1755 read off those letters and checked on the image: b815 ook (5 June and 13 Feb 1755), 3103 Holland and 3228 in de (13 Feb 1755). No other value taken from them.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "reading",
+   "what": "Andrew Beling, with AI agents: 19 Oct 1755 decoded with the key of 784 values: 252 of 409 groups from the image alone (61.6%), 253 with context (61.9%); 230 without the values of letters copied once; 94 letter-section groups and 60 word groups open. Recounted by an agent that had not built the count. Still decoded, not read.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -349,7 +375,7 @@
     "label": "19 Oct 1755",
     "method": "key recovered based on plaintext from external sources",
     "extent": "partial",
-    "basis": "values from the clear copies of eight other letters (13 Nov 1755, 12 Feb 1756 and 8 Aug 1756; with Brice Dudout's #4547, 24 and 27 Jul and 2 Oct 1755, 17 Oct and 18 Nov 1756; 16 Mar 1755): 249 of 409 groups from the image alone, 250 with context"
+    "basis": "values from the clear copies of eleven other letters (13 Nov 1755, 12 Feb 1756 and 8 Aug 1756; with Brice Dudout's #4547, 24 and 27 Jul and 2 Oct 1755, 17 Oct and 18 Nov 1756; 16 Mar, 5 Jun and 13 Feb 1755): 252 of 409 groups from the image alone, 253 with context"
    }
   ],
   "contribution": [
@@ -357,20 +383,20 @@
    "key recovered"
   ],
   "first_break": false,
-  "fraction_read": 0.782,
+  "fraction_read": 0.786,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "decode.py: 8 Aug 1756, 325 of 325 groups (read through the clerk's copy; the key of the two key-source letters alone gives 85 of its 272 words); 19 Oct 1755, 249 of 409 groups with a value from the other letters, from the image alone (250 with the doubtful c322? that context settles). 574 of 734 groups (575 with context).",
+  "fraction_read_source": "decode.py: 8 Aug 1756, 325 of 325 groups (read through the clerk's copy; the key of the two key-source letters alone gives 85 of its 272 words); 19 Oct 1755, 252 of 409 groups with a value from the other letters, from the image alone (253 with the doubtful c322? that context settles). 577 of 734 groups (578 with context).",
   "codes_open": {
-   "open": 127,
+   "open": 124,
    "total": 295,
-   "tokens_open": 160
+   "tokens_open": 157
   },
   "verification": [
    "contemporary decipherment"
   ],
   "provenance": "contributed",
-  "key_evidence": "Held-out test of 25 Dec 2026 (frozen/): the key from 13 Nov 1755 and 12 Feb 1756 gives 75 of 87 testable groups of 8 Aug 1756 as in the clerk's copy (best of 1,000 shuffled keys 40.2%). The word values stand in alphabetical order within their series (order_check.py: bar 75 of 85 values of the whole key, shuffled max 22). Brice Dudout's values from inv. 6881 passed his own hashed rules (#4547) and were checked here on the scans with two blind copies.",
+  "key_evidence": "Held-out test of 25 Dec 2026 (frozen/): the key from 13 Nov 1755 and 12 Feb 1756 gives 75 of 87 testable groups of 8 Aug 1756 as in the clerk's copy (best of 1,000 shuffled keys 40.2%). The word values stand in alphabetical order within their series (order_check.py: bar 75 of 86 values of the whole key, shuffled max 21). Brice Dudout's values from inv. 6881 passed his own hashed rules (#4547) and were checked here on the scans with two blind copies. On three more letters of inv. 6881 copied blind (28 Dec 2026), the existing key agrees with the clerk's copy in 94 of 99 and 332 of 369 valued groups (shuffled controls at most 56 and 147; key_test_1755.py).",
   "credits": [
    {
     "who": "contemporary",
@@ -400,7 +426,7 @@
     "who": "dudout",
     "role": "key or decipherment used",
     "date": "2026-12-27",
-    "note": "Brice Dudout, with AI agents (#4547): inv. 6881 found for this code, five letters transcribed against their clear copies, 380 key values (source 'Brice Dudout, #4547' in key.tsv) and 4 more in his open.tsv; his copies of the July 1755 and 1756 letters gave 15 further values. In 19 Oct 1755, 86 of the 249 valued groups rest on his values or his copies (61 on his additions)."
+    "note": "Brice Dudout, with AI agents (#4547): inv. 6881 found for this code, five letters transcribed against their clear copies, 380 key values (source 'Brice Dudout, #4547' in key.tsv) and 4 more in his open.tsv; his copies of the July 1755 and 1756 letters gave 15 further values. In 19 Oct 1755, 86 of the 252 valued groups rest on his values or his copies (61 on his additions)."
    },
    {
     "who": "dudout",
@@ -412,7 +438,7 @@
     "who": "ajbeling",
     "role": "solution",
     "date": "2026-12-27",
-    "note": "Andrew Beling, with AI agents: second round: Brice Dudout's values checked on the scans, three corrections, 21 more values, 16 Mar 1755 found in this code, 19 Oct 1755 decoded again (249 of 409 groups, image only)."
+    "note": "Andrew Beling, with AI agents: second round: Brice Dudout's values checked on the scans, three corrections, 24 more values, 16 Mar 1755 found in this code, 19 Oct 1755 decoded again (252 of 409 groups, image only). Three more letters of inv. 6881 tested on 28 Dec 2026."
    }
   ],
   "gaps": [
@@ -422,9 +448,9 @@
     "detail": "Its table changes from letter to letter (tested across eight letters); only a clear copy of this letter can give it: Berkenrode's copy-book of 1755 (NA 1.02.14 inv. 42) or Steyn's papers (3.01.24 inv. 15), neither digitised; scans of both ordered by Andrew Beling on 27 Dec 2026, delivery eight weeks or more."
    },
    {
-    "item": "19 Oct 1755: 63 word groups without a value",
+    "item": "19 Oct 1755: 60 word groups without a value",
     "blocker": "needs-physical-access",
-    "detail": "No value in the letters read so far; the same copy-book or Steyn's papers (ordered) would settle them. Other 1755 letters of inv. 6881 with clear copies (scans 332, 361, 363, 373, 378-381) are untested and could give a few."
+    "detail": "No value in any of the eleven letters of this code with clear copies (the last untested 1755 letters of inv. 6881 were tested on 28 Dec 2026: three in this code gave three values, 20 Feb 1755 is the common cipher); Berkenrode's copy-book (NA 1.02.14 inv. 42) or Steyn's papers (3.01.24 inv. 15), both ordered, would settle them."
    },
    {
     "item": "19 Oct 1755: s313?, d600?",
@@ -473,9 +499,9 @@
     "translation": "1755oct_translation.md",
     "language": "nl",
     "state": "decoded, not read",
-    "read_share": 0.609,
-    "summary": "Decoded in long stretches, not read: Berkenrode reports that he asked Rouillé whether a gentleman (name spelled, open) would leave, and about the post of the Marquis de [—]on[—]; Rouillé answered that he was not to replace the French ambassador but was sent on a particular commission, to learn the sentiment [—] in the public affairs and the differences with England; France has asked Sweden for warships and men; preparations for war. That the gentleman is d'Affry, sent to The Hague, is an inference (NOTES.md).",
-    "note": "No clear copy found. The share is groups with a value from the other letters: 249 of 409 from the image alone, 250 with the doubtful c322? that context settles (NOTES.md); 230 without the values of letters copied once. The number of words is unknown."
+    "read_share": 0.616,
+    "summary": "Decoded in long stretches, not read: Berkenrode reports that he asked Rouillé whether a gentleman (name spelled, open) would leave for Holland, and about the post of the Marquis de [—]on[—]; Rouillé answered that he was not to replace the French ambassador but was sent on a particular commission, to learn the sentiment [—] in the public affairs and the differences with England; France has asked Sweden for warships and men; preparations for war. That the gentleman is d'Affry, sent to The Hague, is an inference (NOTES.md).",
+    "note": "No clear copy found. The share is groups with a value from the other letters: 252 of 409 from the image alone, 253 with the doubtful c322? that context settles (NOTES.md); 230 without the values of letters copied once. The number of words is unknown."
    }
   ],
   "notes": "One folder for the one code. The key-source letters (13 Nov 1755, 12 Feb 1756, 16 Mar 1755) are included as source_* files, not as documents; the five letters of inv. 6881 transcribed by Brice Dudout are in #4547. AI checks are described in NOTES.md (What was checked); no outside person has checked the work. codes_open counts 19 Oct 1755 only: distinct groups with no value from the other letters, of its 295 distinct groups."
