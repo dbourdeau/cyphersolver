@@ -1,6 +1,6 @@
 # Series 43 (9 December 1919) · English translation
 
-Square brackets mirror the holes of the Russian reading (39 of 65 cipher words; 26 of 65 exact, 26 of 32 intact). Every zero-letter or multi-repair/missing restoration and every possible proper name (`[?Marchlewski]`, `[?Zuckermann]`, `[?Berlin]`, `[?Weinberg]`, `[?Poland]`, `[?England]`) carries `[?]`.
+Square brackets mirror the holes of the Russian reading (37 of 65 cipher words; 28 of 65 exact, 28 of 32 intact). Every zero-letter or multi-repair/missing restoration and every restored proper name (`[?Marchlewski]`, `[?Zuckermann]`, `[?Berlin]`, `[?Poland]`, `[?England]`) carries `[?]`. Weinberg is received in full, but the person is not identified.
 
 ## Clear heading
 
@@ -9,7 +9,7 @@ Square brackets mirror the holes of the Russian reading (39 of 65 cipher words; 
 
 ## Cipher body
 
-[?Marchlewski] [?agreed] with [?Zuckermann]. [The latter] [is going] to [?Berlin], where he [himself] [?hands over] to [?Weinberg] […] [?Poland]. Lets through […] to [us]. The Poles asked [that] we not [?send] radio [about] this, or [else] the Entente [?would find out], stop. [?What] do you have in mind [when] [you speak] [about] [an exchange] [?of Frenchmen], [?Dutchmen], and so [forth]? [Inform] specifically, [stop]. […] […] We will inform [?in] the [nearest] days what [?England] [?demands] for a transit pass [?of medical supplies], [stop]. […] […] [tomorrow].
+[?Marchlewski] [?agreed] with [?Zuckermann]. [The latter] [is going] to [?Berlin], where he [himself] [?tells] Weinberg [?that] [?Poland] lets […] through to [us]. The Poles asked [that] we not [?send] radio [about] this, or [else] the Entente [?would find out], stop. [?What] do you have in mind [when] [you speak] about [an exchange] [of Frenchmen], [?Dutchmen], and so [forth]? [Inform] specifically, [stop]. […] […] We will inform [?in] the [nearest] days what [?England] [?demands] for a transit pass [of medical supplies], [stop]. […] […] [tomorrow].
 
 ## Clear closing
 

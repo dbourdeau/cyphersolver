@@ -1,6 +1,6 @@
 # Series 43 (9 December 1919) · Russian reading
 
-Square brackets mark every word with a repaired letter or a cell lost in the transmission cutoff (39 of 65 cipher words). A question mark inside brackets marks every zero-letter, length-changing, or multi-repair/missing restoration and every possible proper name; […] marks an open stretch. Clear headings and Polish operator notes are blockquoted (`>`) and excluded from cipher word counts.
+Square brackets mark every word with a repaired letter or a cell lost in the transmission cutoff (37 of 65 cipher words). A question mark inside brackets marks every zero-letter, length-changing, or multi-repair/missing restoration and every proper name that is itself restored (`Вейнбергу` is received in full, but the person is not identified); […] marks an open stretch. Clear headings and Polish operator notes are blockquoted (`>`) and excluded from cipher word counts.
 
 ## Clear heading
 
@@ -9,7 +9,7 @@ Square brackets mark every word with a repaired letter or a cell lost in the tra
 
 ## Cipher body
 
-[?Мархлевский] [?условился] с [?Цукерманом]. [Последний] [едет] в [?Берлин], где [сам] [?передаёт] [?Вейнбергу] […] [?Польшу]. Пропускает […] к [нам]. Поляки просили, [чтобы] мы [об] этом не [?посылали] радио, а [то] Антанта [?узнала], стоп. [?Что] вы имеете в виду, [когда] [говорите] [об] [обмене] [?французов], [?голландцев] и так [далее]? [Сообщите] конкретно, [стоп]. […] […] Сообщим [?в] [ближайшие] дни, что [?требует] [?Англия] за пропуск [?медикаментов], [стоп]. […] […] [завтра].
+[?Мархлевский] [?условился] с [?Цукерманом]. [Последний] [едет] в [?Берлин], где [сам] [?передаёт] Вейнбергу, [?что] [?Польша] пропускает […] к [нам]. Поляки просили, [чтобы] мы [об] этом не [?посылали] радио, а [то] Антанта [?узнала], стоп. [?Что] вы имеете в виду, [когда] [говорите] об [обмене] [французов], [?голландцев] и так [далее]? [Сообщите] конкретно, [стоп]. […] […] Сообщим [?в] [ближайшие] дни, что [?требует] [?Англия] за пропуск [медикаментов], [стоп]. […] […] [завтра].
 
 ## Clear closing
 

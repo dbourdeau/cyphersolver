@@ -27,20 +27,22 @@
     14
   ],
   "scoring_model": "Out-of-sample Russian NKID 4-gram log10 LM trained on DVP SSSR Vols. IV-VI (1921-1923, 4.65M 4-grams), w->v normalized and x-separator masked.",
-  "collated_score": -1.18654,
+  "collated_score": -1.15012,
   "collated_n_4grams": 199,
   "random_order_control_collated": {
     "n_random": 2000,
     "seed": 12151,
-    "mean": -1.97325,
-    "sd": 0.06937,
-    "z": 11.34,
+    "generator": "Python random.Random(12151).shuffle of list(range(23)), one draw per order",
+    "mean": -1.97296,
+    "sd": 0.06743,
+    "z": 12.2,
     "beats": "2000/2000"
   },
   "two_opt_swap_control_collated": {
     "total_pairs": 253,
     "better_than_key20": 0,
-    "best_non_placeholder_swap_delta": -0.0083
+    "best_swap_delta_received_columns_only": -0.02019,
+    "best_swap_delta_with_one_unreceived_column": -0.00625
   },
   "blind_holdout_on_initial_transcription": {
     "real_hold0_score": -1.14564,

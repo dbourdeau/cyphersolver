@@ -30,8 +30,8 @@
       "transcription": {
         "by": "llm from images",
         "source": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=65",
-        "corrections": 3,
-        "notes": "page065.txt and page066.txt record all 67 received five-letter groups (335 letters); initial blind reading is in initial/blind_transcription.txt with three ink-verified changes in collation.tsv; ciphertext.txt appends 33 '?' cells for the break-off to restore the 16x23 = 368 cell grid of indicator 20368."
+        "corrections": 9,
+        "notes": "page065.txt and page066.txt record all 67 received five-letter groups (335 letters); initial blind reading is in initial/blind_transcription.txt with nine changes in collation.tsv (three before submission, six after the maintainers' review of 28 December 2026); ciphertext.txt appends 33 '?' cells for the break-off to restore the 16x23 = 368 cell grid of indicator 20368."
       }
     }
   ],
@@ -72,13 +72,14 @@
     "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission. No person has checked the full reading yet.",
     "models": [
       "Google Gemini 4 Neon",
-      "Google Gemini 4 Carbon"
+      "Google Gemini 4 Carbon",
+      "Anthropic Claude Opus 5.6"
     ],
     "tools": [
       "Columnar transposition simulated-annealing solver (w->v normalized, x-masked out-of-sample Russian 4-gram LM) inspired by tttzqw with Gemini 4 Carbon"
     ],
     "first_date": "2026-12-27",
-    "last_date": "2026-12-27"
+    "last_date": "2026-12-28"
   },
   "solution": [
     {
@@ -120,6 +121,18 @@
       "kind": "verification",
       "what": "Internal model review and checks: blind re-transcription of all 67 groups (332/335 agreement), replay.py --check, check_order.py (2,000 random width-23 orders and 253 swaps), locked 3-row blind holdout, and five shuffled-ciphertext solver controls.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "After the maintainers' review, compared every n, r and u on both pages with sure examples in the same hand. Six letters changed (groups 28, 30, 33, 46, 64, 66; collation.tsv): five as the maintainers read or questioned them, and v to o in group 33.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "reading",
+      "what": "Rebuilt all files on the corrected letters: 28 of 65 cipher words exact (28 of 32 among intact words). weinbergu and ob now stand as received, francuzow and medikamentow lack only the letter that was never sent, and eh?o is read [?chto]. The order scores higher than before on both language models.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -127,16 +140,16 @@
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "Width-23 column order recovered from 335 of 368 received letters: ciphertext-only simulated annealing recovered the contiguous column blocks (beating five letter-shuffled controls by +0.231 and scoring -1.281 on a locked 3-row holdout), and language-model reading across the two one-letter '?' gaps unwrapped the blocks; 21 wire columns are fixed by evidence and 2 unreceived '?' columns are exchangeable without loss.",
-    "key_evidence": "Locked 3-row blind holdout (-1.281 vs random -1.968), five letter-shuffled solver controls (+0.231 margin), 2,000 random width-23 orders (z = 11.34 on DVP IV–VI model; reproduced on Stomoniakov Wikipedia corpus in check_order.py), and historical consistency with Julian Marchlewski's early December 1919 Mikaszewicze talks.",
+    "key_evidence": "Locked 3-row blind holdout (-1.281 vs random -1.968), five letter-shuffled solver controls (+0.231 margin), 2,000 random width-23 orders (z = 12.20 on DVP IV–VI model; reproduced on Stomoniakov Wikipedia corpus in check_order.py), and historical consistency with Julian Marchlewski's early December 1919 Mikaszewicze talks.",
     "key_file": "key.json",
     "contribution": [
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.4,
+    "fraction_read": 0.430769,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "26 of 65 cipher words exact as received (measured in alignment.tsv and replay.py; 26 of 32 = 81.2% among words untouched by the 33-cell break-off); 39 holes (33 words hit by the unreceived tail and 6 single-copy slips). Name/word delimiters ('x') and clear routing text are excluded.",
+    "fraction_read_source": "28 of 65 cipher words exact as received (measured in alignment.tsv and replay.py; 28 of 32 = 87.5% among words untouched by the 33-cell break-off); 37 holes (33 words hit by the unreceived tail and 4 single-copy slips). Name/word delimiters ('x') and clear routing text are excluded.",
     "verification": [
       "key confirms",
       "statistical test",
@@ -155,9 +168,9 @@
         "detail": "Petrograd broke off transmission after group 67 ('st. ptg nagle przerwala nadawanie'); no second reception or retransmission was found in CAW I.301.8.653 or 665/1."
       },
       {
-        "item": "6 single-copy Morse or copying-slipped words on intact positions (mardlewskii, mukermanom, eerlin, weinbengu, ab, obmeme), including conjectural names [?Zuckermann] and [?Weinberg]",
+        "item": "4 single-copy Morse or copying-slipped words on intact positions (mardlewskii, mukermanom, eerlin, obmeme), including the conjectural name [?Zuckermann]",
         "blocker": "needs-physical-access",
-        "detail": "Ink readings are verified on the sole surviving Station 1 sheet; UK TNA HW 12 or the Moscow AVP RF sending copy is required to confirm original spellings and identities."
+        "detail": "The letters are read as written on the only sheet found (doubts in NOTES.md); UK TNA HW 12 or the Moscow AVP RF sending copy is required to confirm original spellings and identities."
       }
     ],
     "credits": [
@@ -193,11 +206,11 @@
         "decryption": "decryption.txt",
         "reading": "reading_ru.md",
         "translation": "translation_en.md",
-        "summary": "Secret wire on Polish-Soviet Red Cross and exchange contacts: a heavily restored opening states the possible name [?Marchlewski] [?agreed] with the possible name [?Zuckermann] (marked guess), who [is going] to [?Berlin] to [?hand over] to the possible name [?Weinberg] (marked guess) [...] to [?Poland]; the Poles asked Moscow not to [?send] radio [about] this lest the Entente [?find out]; asks Litvinov to [inform] specifically on [an exchange] [?of Frenchmen], [?Dutchmen], etc., and promises word on what [?England] [?demands] for a transit pass [?of medical supplies].",
+        "summary": "Secret wire on Polish-Soviet Red Cross and exchange contacts: a heavily restored opening states the possible name [?Marchlewski] [?agreed] with the possible name [?Zuckermann] (marked guess), who [is going] to [?Berlin] and there [?tells] Weinberg (name received in full, person not identified) [?that] [?Poland] lets [...] through to [us]; the Poles asked Moscow not to [?send] radio [about] this lest the Entente [?find out]; asks Litvinov to [inform] specifically on [an exchange] [of Frenchmen], [?Dutchmen], etc., and promises word on what [?England] [?demands] for a transit pass [of medical supplies].",
         "cipher_words": 65,
-        "holes": 39,
-        "read_share": 0.4,
-        "note": "23-column order (21 columns fixed by evidence; 2 unreceived '?' columns exchangeable without loss); 26 of 65 cipher words exact overall, 26 of 32 exact among intact words."
+        "holes": 37,
+        "read_share": 0.430769,
+        "note": "23-column order (21 columns fixed by evidence; 2 unreceived '?' columns exchangeable without loss); 28 of 65 cipher words exact overall, 28 of 32 exact among intact words."
       }
     ]
   }

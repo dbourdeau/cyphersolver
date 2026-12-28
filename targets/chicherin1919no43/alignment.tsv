@@ -13,13 +13,13 @@ start	end	received	edition	russian	status	note
 50	56	eerlin	[berlin]	[?Берлин]	repaired	e<-b (repaired place name)
 56	59	gde	gde	где	exact	
 59	62	s?m	[sam]	[сам]	gap	missing col 14 (a)
-62	70	pcredn?t	[peredaet]	[?передаёт]	gap	missing col 22 (e) + c<-e, n<-a (3 diffs)
+62	70	pcredr?t	[peredaet]	[?передаёт]	gap	missing col 22 (e) + c<-e, r<-a (3 diffs; peredast, "will tell", is equally possible)
 70	71	x	x		marker	separator
-71	80	weinbengu	[weinbergu]	[?Вейнбергу]	repaired	n<-r (unattested possible name)
+71	80	weinbergu	weinbergu	Вейнбергу	exact	received in full; person not identified
 80	81	x	x		marker	separator
-81	85	eh?v	[...]	[…]	gap	missing col 14 + v<-t/w (broken syntax)
+81	85	eh?o	[chto]	[?что]	gap	e<-c + missing col 14 (t); 2 diffs
 85	86	x	x		marker	separator
-86	92	polsh?	[polshu]	[?Польшу]	gap	missing col 22 (u); place name
+86	92	polsh?	[polsha]	[?Польша]	gap	missing col 22 (a, nominative with propuskaet; or u); place name
 92	93	x	x		marker	separator
 93	103	propuskaet	propuskaet	пропускает	exact	
 103	110	ola?eka	[...]	[…]	gap	missing col 14 + corrupted word before k nam
@@ -49,9 +49,9 @@ start	end	received	edition	russian	status	note
 193	197	widu	widu	виду	exact	w=в
 197	202	k?gda	[kogda]	[когда]	gap	missing col 14 (o)
 202	210	gowo?ite	[goworite]	[говорите]	gap	missing col 22 (r)
-210	212	ab	[ob]	[об]	repaired	a<-o
+210	212	ob	ob	об	exact	
 212	218	obmeme	[obmene]	[обмене]	repaired	m<-n
-218	227	fna?cuzow	[francuzow]	[?французов]	gap	n<-r + missing col 14 (n); 2 diffs
+218	227	fra?cuzow	[francuzow]	[французов]	gap	missing col 14 (n)
 227	237	go?landeew	[gollandcew]	[?голландцев]	gap	missing col 22 (l) + e<-c; 2 diffs
 237	238	i	i	и	exact	
 238	241	tak	tak	так	exact	
@@ -74,7 +74,7 @@ start	end	received	edition	russian	status	note
 322	323	x	x		marker	separator
 323	325	za	za	за	exact	
 325	332	propusk	propusk	пропуск	exact	
-332	344	medr?amentow	[medikamentow]	[?медикаментов]	gap	r<-i + missing col 14 (k); 2 diffs
+332	344	medi?amentow	[medikamentow]	[медикаментов]	gap	missing col 14 (k)
 344	348	?top	[stop]	[стоп]	gap	missing col 22 (s)
 348	355	?rortha	[...]	[…]	gap	missing wire col 20 row 15 (?) + corrupted span
 355	356	x	x		marker	separator
