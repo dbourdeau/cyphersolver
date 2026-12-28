@@ -4445,14 +4445,6 @@
      "where": "[`targets/feuquieres/`](targets/feuquieres/) · [write-up](https://cyphersolver.com/feuquieres.html)"
     },
     {
-     "target": "Burghley (Westminster) → Walsingham (Paris), letter-book copy, BL Harley MS 260 f. 419r–v (DECODE R8364, catalogued as \"Unknown sender to ...\", Feb 1572; catalogue 122, class C)",
-     "date": "29 Jan 1573 (Feb 1572 o.s.)",
-     "landed": "22 Sept 2026",
-     "extent": "partial",
-     "result": "(6 of 26 cipher tokens, grade M). The six-sign place name \"a Shipp sent to 2 0 ‡ H 6 1\" is the word Digges 1655 prints in four letters of Nov 1572–Feb 1573 about the ship for the Duke of Alençon's escape (pp. 301, 303, 313, 327; also R8363): six signs every time, constant 1st and 3rd, reads VALERY, the St Valery of a French letter in Walsingham's file asking for a ship to be kept waiting (Cotton Vespasian F VI f. 197, 11 Dec 1572). About 45 cipher passages located in Digges. **1 Oct 2026:** a Folger chronology (after Read 1960, pp. 94–95), pointed out by Adam Wright, summarises this letter under 29 Jan 1573: Davison = Maisonfleur, Hall = the Queen, Glasgow = Alençon (not the Archbishop; corrected here and on R8362), [9] and tt read as Alençon, the last gentleman = La Mole (grade I, by sense). Open: a nine-sign run and person codes 3, II, tt; the 1571 key (TNA SP 106/2 f. 141A, per Tu 2012) and the sent original (Cotton Vespasian F VI, not digitised) are not online.",
-     "where": "[`targets/r8364/`](targets/r8364/) · [write-up](https://cyphersolver.com/r8364.html)"
-    },
-    {
      "target": "Giuliano Caprile (Buda, Esztergom) → Bonaventura Pistofilo / Alfonso I d'Este: the 1520–21 sign cipher, ASMo Ambasciatori Ungheria b. 4 (DECODE R1136, R1138, R1139; Vestigia 1920, 1921; catalogue item 157, class B)",
      "date": "Mar 1520 – Apr 1521",
      "landed": "21 Sept 2026",
@@ -11081,6 +11073,22 @@
    ],
    "rows": [
     {
+     "target": "Walsingham letter-book, Burghley/Leicester ↔ Walsingham, London–Paris Nov 1572, BL Harley MS 260 ff. 367–369 (DECODE R8361; catalogue 125, removed)",
+     "date": "7 and 26 Nov 1572",
+     "landed": "27 Dec 2026",
+     "extent": "partial (10 of 11 cipher items)",
+     "result": "(10 of 11 cipher items). Burghley on a suspect messenger from the Duke of Alençon; Walsingham's reply on the French king's vow against the reformed religion. The fourteen-sign run is the name **Maisonfleur**, matched here in three copies. The name codes follow Conyers Read, who quoted or summarised the letters deciphered in 1925: [3] the Queen, [9] Alençon, [7] once the King of France. The letter H is open",
+     "where": "[`targets/r8361/`](targets/r8361/) · [write-up](https://cyphersolver.com/r8361.html)"
+    },
+    {
+     "target": "Burghley (Westminster) → Walsingham (Paris), letter-book copy, BL Harley MS 260 f. 419r–v (DECODE R8364; catalogue 122)",
+     "date": "29 Jan 1573",
+     "landed": "22 Sept 2026; in full 27 Dec 2026",
+     "extent": "complete",
+     "result": "(all 13 cipher items, grade C). A ship sent to St Valery made the Duke of Alençon think the Queen was inviting him to England; his envoy came to ask whether she would marry him. Conyers Read printed the letter deciphered in 1960 (*Lord Burghley and Queen Elizabeth*, pp. 94–95). The port, VALERY, was worked out here in September from six copies of the word, without knowing that Read had named it in 1925 and 1960; Adam Wright's pointer to a Folger summary led to his book. The nine-sign run is \"she would marry him\", by phrase only; no key",
+     "where": "[`targets/r8364/`](targets/r8364/) · [write-up](https://cyphersolver.com/r8364.html)"
+    },
+    {
      "target": "**Lord Burghley → Francis Walsingham**, Westminster to Paris, BL Harley MS 260 f. 262, letter-book copy (DECODE R8358; catalogue 127, removed)",
      "date": "5 July 1572",
      "landed": "27 Dec 2026",
@@ -14990,14 +14998,6 @@
      "extent": "&mdash;",
      "result": "The Queen's letter is clear; the cipher is in Walsingham → Burghley, printed in Digges 1655 p. 106 with the cipher as figures. Nine-sign run `6174aH6HH` and codes [12], [E4] unread: too short, no key",
      "where": "[`targets/r8356/`](targets/r8356/) · [write-up](https://cyphersolver.com/r8356.html)"
-    },
-    {
-     "target": "Walsingham letter-book, Burghley/Leicester ↔ Walsingham, London–Paris Nov 1572, BL Harley MS 260 ff. 367–369 (DECODE R8361; catalogue 125, C)",
-     "date": "7–27 Nov 1572",
-     "landed": "22 Sept 2026",
-     "extent": "&mdash;",
-     "result": "'Unknown sender/recipient' = Walsingham's letter-book: four clear letters, printed in Digges 1655 pp. 297–301 with the cipher left as figures. [3] = the Queen by context (4 uses); codes [7], [9], H and a nine-sign letter run unread, no key known",
-     "where": "[`targets/r8361/`](targets/r8361/) · [write-up](https://cyphersolver.com/r8361.html)"
     },
     {
      "target": "Fabrizio Ruffo, principe di Castelcicala → Naples, two undated letters in a second code, ASNa Esteri busta 2337 (DECODE R9586, R9588; catalogue items 167 and 166, class C)",
