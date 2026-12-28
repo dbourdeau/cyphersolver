@@ -1,0 +1,28 @@
+# escobedo1876apr: General Mariano Escobedo (via A. López de Nava) to General Ceballos, 6 April 1876 (Catalogue #13030)
+
+Status: **read** (64/66 letter tokens = 97.0% decoded mechanically; 10/14 cipher words exact and 4 bracketed clerk/polyphone slips; 5,000-trial Spanish trigram permutation control: `Z = +4.95`, `1/5000`, `p < 0.00040`).
+
+## Provenance & Image Conditions
+- **Archive:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, `exp. XI/481.4/10833`, PDF p. 631, via Memórica México.
+- **Image conditions:** Clean 220 DPI render and zoomed crop of the Zacatecas state telegraph form; linked by URL and SHA-256 in `sources.tsv`, not copied into this repository.
+
+## Cipher System & Key Recovery
+- **System:** Simple 1-to-1 monoalphabetic letter substitution titled *"Clave gral. Martínez que tiene el Teniente Montes de Oca"*, with `vv` (written `w` once at the start of line 2) acting as an explicit word divider. Several letters are self-mapped (`a, e, i, m, n, r, t`), while others are permuted (`f=u, g=s, j=p, k=o, ñ=l, p=j, u=f, v=d, x=c`).
+- **Recovery:** Recovered directly from the ciphertext and surrounding clear Spanish clauses (*"Dispone el C. Presidente que por camino mas corto, ... inmediatamente marche gral Martinez ... a Zacatecas"*).
+
+## Clerk Slips & Transcription Doubts
+- **L1 tokens 10–11 (`v, o`):** Clearly written `v, o` between `Matamoros` and `k, z, f, j, a, v, k` (*o[c]upado*); `v`=`d` and `o` is unmapped in `key.tsv`. Context requires *fue* (*"Matamoros [fue] ocupado por Porfirio el 2 del actual"*), indicating a 2-letter telegraphic/clerk corruption.
+- **L1 token 13 (`z` in `k z f j a v k`):** Clerk slip for `x`=`c` in *o[c]upado*; left unmapped in `key.tsv`.
+- **L3 token 1 (`j` in `j f e` = `[q]ue`) and token 9 (`g` in `p f x g i j i ñ a` = `Juc[h]ipila`):** Single-letter slips or polyphonic reuses of `j`=`p` and `g`=`s`, bracketed in `reading.md`.
+- **L4 final token (`á`):** Written with an acute accent on the scan (`a` in *columna*); normalized to `a` in `transcription.txt`.
+
+## Statistical Control (`control.py`)
+- 5,000 random permutations of the 16 plaintext values in `key.tsv` evaluated on the 64 mapped letter tokens of `#13030` under the embedded Spanish character-trigram log-likelihood model: real = `-9.3850`, null = `-9.7396 ± 0.0716` (max `-9.3818`), **`Z = +4.95`**, **`1/5000`** (`p < 0.00040`).
+
+## Remaining gaps
+- Two unmapped clerk-slip tokens (`o` in `v o` = `[fue]`, `z` in `o[c]upado`) and two bracketed single-letter slips/polyphones (`j`=`[q]` in `[q]ue`, `g`=`[h]` in `Juc[h]ipila`); full sense of the telegram is completely clear.
+
+## Escalation
+- [x] Checked `dbourdeau/cyphersolver` `catalogue.json`, `targets/`, PRs, and issues (no prior write-up).
+- [x] Downloaded `SEDENA_AH_XI_481_4_10833.pdf` and recorded URL and SHA-256 in `sources.tsv`.
+- [x] Verified mechanical replay (`0.0%` unmarked diff) and 5,000-trial Spanish trigram permutation control (`Z = +4.95`, `1/5000`).
