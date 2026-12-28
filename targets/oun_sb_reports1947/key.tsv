@@ -1,0 +1,51 @@
+# Key for OUN Security Service reports on terrains 'Hory', 'Step', and 'Lis' (cat. #13071)
+# Part 1: 32-letter Ukrainian alphabet (no ґ; soft sign ь at end; typewriter э = є) with period-5 shift 0-1-9-4-8.
+# Part 2: 10-letter figure substitution table ДНІПРОСЛУЧ -> 1234567890 (Dnipro + Sluch rivers).
+section	index_or_pos	plain	cipher_or_shift	note
+alphabet	0	а	0	32-letter Ukrainian alphabet (no ґ, ь at index 31)
+alphabet	1	б	1	32-letter Ukrainian alphabet (no ґ, ь at index 31)
+alphabet	2	в	2	32-letter Ukrainian alphabet (no ґ, ь at index 31)
+alphabet	3	г	3	32-letter Ukrainian alphabet (no ґ, ь at index 31)
+alphabet	4	д	4	32-letter Ukrainian alphabet (no ґ, ь at index 31)
+alphabet	5	е	5	32-letter Ukrainian alphabet (no ґ, ь at index 31)
+alphabet	6	є	6	32-letter Ukrainian alphabet (no ґ, ь at index 31)
+alphabet	7	ж	7	32-letter Ukrainian alphabet (no ґ, ь at index 31)
+alphabet	8	з	8	32-letter Ukrainian alphabet (no ґ, ь at index 31)
+alphabet	9	и	9	32-letter Ukrainian alphabet (no ґ, ь at index 31)
+alphabet	10	і	10	32-letter Ukrainian alphabet (no ґ, ь at index 31)
+alphabet	11	ї	11	32-letter Ukrainian alphabet (no ґ, ь at index 31)
+alphabet	12	й	12	32-letter Ukrainian alphabet (no ґ, ь at index 31)
+alphabet	13	к	13	32-letter Ukrainian alphabet (no ґ, ь at index 31)
+alphabet	14	л	14	32-letter Ukrainian alphabet (no ґ, ь at index 31)
+alphabet	15	м	15	32-letter Ukrainian alphabet (no ґ, ь at index 31)
+alphabet	16	н	16	32-letter Ukrainian alphabet (no ґ, ь at index 31)
+alphabet	17	о	17	32-letter Ukrainian alphabet (no ґ, ь at index 31)
+alphabet	18	п	18	32-letter Ukrainian alphabet (no ґ, ь at index 31)
+alphabet	19	р	19	32-letter Ukrainian alphabet (no ґ, ь at index 31)
+alphabet	20	с	20	32-letter Ukrainian alphabet (no ґ, ь at index 31)
+alphabet	21	т	21	32-letter Ukrainian alphabet (no ґ, ь at index 31)
+alphabet	22	у	22	32-letter Ukrainian alphabet (no ґ, ь at index 31)
+alphabet	23	ф	23	32-letter Ukrainian alphabet (no ґ, ь at index 31)
+alphabet	24	х	24	32-letter Ukrainian alphabet (no ґ, ь at index 31)
+alphabet	25	ц	25	32-letter Ukrainian alphabet (no ґ, ь at index 31)
+alphabet	26	ч	26	32-letter Ukrainian alphabet (no ґ, ь at index 31)
+alphabet	27	ш	27	32-letter Ukrainian alphabet (no ґ, ь at index 31)
+alphabet	28	щ	28	32-letter Ukrainian alphabet (no ґ, ь at index 31)
+alphabet	29	ю	29	32-letter Ukrainian alphabet (no ґ, ь at index 31)
+alphabet	30	я	30	32-letter Ukrainian alphabet (no ґ, ь at index 31)
+alphabet	31	ь	31	32-letter Ukrainian alphabet (no ґ, ь at index 31)
+shift_key	0	pos_0	+0	C = (P + 0) mod 32
+shift_key	1	pos_1	+1	C = (P + 1) mod 32
+shift_key	2	pos_2	+9	C = (P + 9) mod 32
+shift_key	3	pos_3	+4	C = (P + 4) mod 32
+shift_key	4	pos_4	+8	C = (P + 8) mod 32
+figure_table	1	1	д	keyword ДНІПРОСЛУЧ
+figure_table	2	2	н	keyword ДНІПРОСЛУЧ
+figure_table	3	3	і	keyword ДНІПРОСЛУЧ
+figure_table	4	4	п	keyword ДНІПРОСЛУЧ
+figure_table	5	5	р	keyword ДНІПРОСЛУЧ
+figure_table	6	6	о	keyword ДНІПРОСЛУЧ
+figure_table	7	7	с	keyword ДНІПРОСЛУЧ
+figure_table	8	8	л	keyword ДНІПРОСЛУЧ
+figure_table	9	9	у	keyword ДНІПРОСЛУЧ
+figure_table	0	0	ч	keyword ДНІПРОСЛУЧ
