@@ -131,7 +131,7 @@ NEW_PLACES = {
     'Qaen': [33.726, 59.184], 'Isfahan': [32.655, 51.668],  # kain1915: telegram from Kain (Qaen) to the German consulate at Isfahan, about 27 Jul 1915
     'Anklam': [53.856, 13.689],  # tocht1676: Van der Tocht at the headquarters near Anklam to Fagel, 21/31 Aug 1676
     'Bourg-sur-Gironde': [45.041, -0.559],  # colbert1650: relation dated Bourg, 12 Sept 1650
-    'Mobile, Alabama': [30.695, -88.040], 'Tuscumbia, Alabama': [34.731, -87.703],  # maury1864: Maury at Mobile to Beauregard at Tuscumbia, 13 Nov 1864 (both places are on the telegram form)
+    'Mobile, Alabama': [30.695, -88.040], 'Atlanta, Georgia': [33.749, -84.388], 'Charleston, South Carolina': [32.776, -79.931], 'Tuscumbia, Alabama': [34.731, -87.703],  # maury1864: Maury at Mobile to Beauregard at Tuscumbia, 13 Nov 1864 (both places are on the telegram form)
     'Sanaa': [15.369, 44.191],  # hpbk1896: Yildiz Palace telegrams to the Yemen vilayet (seat at Sanaa)
     'Carillon': [43.842, -73.388],  # montcalm1758c: Montcalm at the camp of Fort Carillon (Ticonderoga), 1 Sep 1758
     'Eagle Pass': [28.709, -100.499],  # eaglepass1917: Mexican embassy, Washington, to the consul at Eagle Pass, Texas, 1917
