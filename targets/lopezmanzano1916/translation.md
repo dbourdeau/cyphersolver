@@ -1,0 +1,10 @@
+# English Translation: Lt. Col. A. López Manzano to Gen. Cándido Aguilar, 16 February 1916
+
+> From Veracruz to Guadalajara, Jalisco, 16 February 1916.
+> To Citizen General Cándido Aguilar.
+>
+> Key 43. — Citizen Colonel Adalberto Tejeda, in a telegram of yesterday from Chicontepec, says: "I have received word that several [?] reactionaries who recently surrendered, such as the Hernándezes of Zacualpan—currently with General Lechuga—Carbajo, Melo, and others of Tenango de Doria who surrendered with General Azuara, as well as the Márquezes of Puebla, are in secret communication with the enemy bands operating in this region, and that united they are awaiting supplies to rise again and lead a new insurrection in this zone; recently I have learned that the Luceros, through the aforementioned individuals, have smuggled ammunition and war supplies to the enemy; I have received word of the foregoing through various channels." And I forward this to you for your superior information.
+>
+> Very respectfully,
+> Lt. Col. Chief of Staff
+> A. López Manzano
