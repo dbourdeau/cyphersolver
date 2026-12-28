@@ -12,7 +12,7 @@
    "route": "Rome -> addressee not settled (del Monte in Sweden or Texeira in Hamburg)",
    "language": "Italian",
    "pages": 1,
-   "read": "read in part",
+   "read": "read",
    "cleartext_in_document": "mostly clear",
    "places": {
     "from": "Rome",
@@ -82,7 +82,7 @@
    "route": "Rome -> addressee not settled (del Monte in Sweden or Texeira in Hamburg)",
    "language": "Italian",
    "pages": 1,
-   "read": "read in part",
+   "read": "read",
    "cleartext_in_document": "mostly clear",
    "places": {
     "from": "Rome",
@@ -246,6 +246,43 @@
    "kind": "verification",
    "what": "Review round 20 (PR #2963, AI agent review): nulls 3, 80-82, 84-88 and 83 = start of chapter checked against key.tsv; NOTES 55 47 doubt line given a comma for the semicolon so the writeup check reads its checked: field again; outcome.human_check removed (sheet DM1-1912 was built by an agent and checks 4 digits with 1 control: neither human_check nor sign_check by the schema; it stays in NOTES and the 19 Dec step).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Escalation pass by this project: strict recount by the README word rule (19 Nov 2026). 61 of 70 cipher words sure stands (7 probable and 2 unresolved are holes; 0.871). By letter, f. 110 is 28 of 28 and f. 130v 7 of 8 (one hole, within the short-text floor of 2 holes for under 40 words): both set to state 'read' (floor_used on f. 130v). f. 113 (3 holes of 16) and f. 133 (5 of 18) stay read in part. The overall class does not change.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "access",
+   "what": "Tried to fetch the Foli@ views (folia.scdi-montpellier.fr: H 258 t. 9 views 128, 131, 149, 151; t. 10 view 260) for a second blind copy of f. 113 run 9 and f. 130v run 1, the clear text of f. 133 and the blot on 420 / the binding at 221: the host is refused by this session's network allowlist. No image read in this pass.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "statistics",
+   "what": "Descriptive language-model check (tools/lm_check.py, lang model it-modern; not pre-registered, not a held-out test): the unedited table decode, 20 runs of 4 letters or more, 238 letters, nomenclator tokens and nulls removed, scores -2.054 per letter against -4.761 for the best of 50 letter-shuffled controls (mean -5.718). The period models it-cinquecento could not be built (archive.org download hosts refused).",
+   "result": "worked",
+   "technique": [
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "what": "Key rebuild from the order of the name list for the two doubtful entries. 221 '[..]landa' sits between 220 Hamburgo and 225 Imperio, so H or early I; the sense of f. 113 ('temere che la Fiandra ancora ... ridotta l'...', July 1672) points to Hollanda, but 212 is transcribed Hollanda, out of place between 211 Governo and 217 [Gu]erra, so one of the two readings of the table is wrong; not settled without the image. 420: no other entry between 419 Re and 425 Regno is transcribed and the letters use 420 twice, 424 never; favours 420 but the blot is not read. Both stay holes.",
+   "result": "partial",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "what": "Retest considered and not run: the failed test of 1 Dec 2026 is not shown to be mis-specified in a way a new measurement on the same four letters could fairly repair (the nomenclator tokens were already cut out of its denominator), and no fresh material in this key exists for a held-out test (the other cipher letters of H 258 are not in it). The failure stands as reported.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -259,7 +296,7 @@
   "fraction_read": 0.871,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "dudout/reading_1672.md: 61 sure of 70 cipher words (7 probable, 2 unresolved); 0.971 with the probable words.",
+  "fraction_read_source": "dudout/reading_1672.md: 61 sure of 70 cipher words (7 probable, 2 unresolved); 0.971 with the probable words. Recounted 24 Dec 2026 by the strict word rule (README Conventions, 19 Nov 2026: probable and unresolved words are holes): 61 of 70 stands; by letter f. 110 28/28 (read), f. 113 13/16, f. 130v 7/8 (read under the short-text floor, 1 hole of 8), f. 133 13/18.",
   "verification": [
    "key confirms",
    "historical consistency"
@@ -281,7 +318,7 @@
     "reading": "dudout/reading_1672.md",
     "translation": "dudout/translation_1672_en.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 1.0,
     "summary": "Christina's jewels are to be handed to the internuncio at Brussels, safer there if Flanders is disturbed, and the prelate will bring them to her in Rome; Texeira; the visit of the French ambassador, whom the cardinal will not visit without being given the hand.",
     "cipher_words": 28,
@@ -323,7 +360,7 @@
     "reading": "dudout/reading_1672.md",
     "translation": "dudout/translation_1672_en.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.875,
     "summary": "Give the friends hope and the enemies fear, while telling the friends that she cannot come without the exercise of her religion.",
     "cipher_words": 8,
@@ -334,7 +371,8 @@
      "reader_kind": "model",
      "date": "2026-12-17",
      "note": "Read the cipher runs with their clear context (dudout/reading_1672.md): the runs build Italian clauses that fit the clear words around them (the jewels to the Internuncio at Brussels, disturbances in Flanders, the French ambassador's visit, friends and enemies, the Catholic religion). Only the runs are read; the clear text is only partly transcribed. The probable words (Bruxelles in the copy, mele, temer, Religione Cattolica) are marked. Checked on the Montpellier image (view 128) for f. 110: the digits of runs 1-8 match the blind transcription. 61 of 70 cipher words sure (0.871)."
-    }
+    },
+    "floor_used": true
    },
    {
     "doc": "h258-t9-f133",
@@ -370,23 +408,23 @@
   ],
   "gaps": [
    {
-    "item": "Nomenclator 221 '[..]landa': first letters lost in the binding of the table (f. 113, run 3)",
-    "blocker": "open-codes"
+    "item": "Nomenclator 221 '[..]landa' (f. 113 run 3, 'ridotta l'[..]landa'): first letters lost in the binding of the microfilmed table. Tried 24 Dec 2026: key rebuild from the order of the name list (220 Hamburgo, 221, 224 [?], 225 Imperio puts it under H or early I; with 'temere che la Fiandra ancora ... ridotta' in July 1672 it points to (Ho)llanda, but 212 is transcribed Hollanda, out of alphabetical place, so either 212 or 221 is misread); not settled without the table image (Foli@ 3634 view 260, host refused in that session) or the original volume",
+    "blocker": "illegible"
    },
    {
-    "item": "'de' (07 88) at the end of f. 133: decoded, no sense with the clear text we have",
-    "blocker": "open-codes"
-   },
-   {
-    "item": "Two digit corrections made after the measurement by the main agent, who was not blind (f. 113 run 9 'mele', f. 130v run 1 'temer'); no second blind reading",
+    "item": "'de' (07 88) at the end of f. 133 ('con Francia amici de ... per impedire'): both values sure, no sense with the clear words transcribed; the fourth 1 of 1111 is short and slanted (if it is not a 1 the run gives 11 07 = et de, no better). Needs the clear text of f. 133 (Foli@ 3647 view 151, host refused in the 24 Dec 2026 session)",
     "blocker": "workable"
    },
    {
-    "item": "Nomenclator 420 Religione Cattolica: third digit under an ink blot on the table (424 possible)",
-    "blocker": "open-codes"
+    "item": "Two digit corrections made after the measurement by the main agent, who was not blind (f. 113 run 9 'mele', f. 130v run 1 'temer'); no second blind reading. A blind second copy of these runs needs the images (Foli@ host refused in the 24 Dec 2026 session; requested from the coordinator)",
+    "blocker": "workable"
    },
    {
-    "item": "Clear text of the four letters not transcribed in full; no second transcription of the digits; no person has read the reading",
+    "item": "Nomenclator 420 Religione Cattolica: third digit under an ink blot on the table (424 possible). Tried 24 Dec 2026: no other entry between 419 Re and 425 Regno is transcribed, and the letters use 420 twice and 424 never, which favours 420; the key sheet itself does not settle it on the microfilm",
+    "blocker": "illegible"
+   },
+   {
+    "item": "Clear text of the four letters not transcribed in full; one blind transcription of the digits only (with the review agent's comparison of f. 110 runs 1-8 and Brice Dudout's check of f. 113 run 4); no person has read the reading",
     "blocker": "workable"
    }
   ],

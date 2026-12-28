@@ -1,8 +1,10 @@
 # Queen Christina to the marquis del Monte and Texeira, Rome, 16 July - 8 October 1672 (Montpellier H 258 t. 9; catalogue 1172)
 
 Status: read in part, open avenues. Read with the period key found in the same collection. 70 cipher words: 61 sure, 7 probable,
-2 unresolved (sure share 0.871). The pre-registered lexical test **failed** (0.505 against a bar of 0.567). Brice
-Dudout, with Claude agents; written up 15 Dec 2026 as asked in issue #1135.
+2 unresolved (sure share 0.871; recounted by the strict word rule on 24 Dec 2026, unchanged). By letter: f. 110 28/28 and
+f. 130v 7/8 are read (f. 130v under the short-text floor), f. 113 13/16 and f. 133 13/18 are read in part. The
+pre-registered lexical test **failed** (0.505 against a bar of 0.567). Brice Dudout, with Claude agents; written up
+15 Dec 2026 as asked in issue #1135; escalation pass by this project 24 Dec 2026 (below).
 
 ## Sources
 
@@ -75,12 +77,12 @@ the words they give are marked probable.
 
 ## Remaining gaps
 
-- Nomenclator 221 "[..]landa" (f. 113, run 3): first letters lost in the binding of the microfilmed table - blocker: illegible; the original volume (not the microfilm) might show them.
-- "de" (07 88) at the end of f. 133: decoded, no sense with the clear words we have - blocker: workable; a full transcription of the clear text of f. 133 may settle it.
-- The two digit corrections made after the measurement by the main agent, who was not blind ({mele}, {temer}) - blocker: workable; a second blind reading of these two runs (a shape sheet) would settle them.
-- Nomenclator 420 Religione Cattolica, third digit under a blot (424 possible) - blocker: illegible.
-- The clear text of the four letters is not transcribed in full; no second transcription of the digits; no person has checked the transcription or read the reading - blocker: workable.
-- No decipherment of the time and no clear copy of these letters was found - blocker: no-key-material (for a held-out test on clear text).
+- Nomenclator 221 "[..]landa" (f. 113, run 3): first letters lost in the binding of the microfilmed table. Tried 24 Dec 2026: key rebuild from the order of the name list (220 Hamburgo < 221 < 224 [?] < 225 Imperio: H or early I) and the sense in July 1672 point to (Ho)llanda, but 212 is transcribed Hollanda out of alphabetical place (between 211 Governo and 217 [Gu]erra), so one of the two table readings is wrong. Stays unresolved - blocker: illegible (the table image, Foli@ 3634 view 260, could not be fetched in this session; the original volume, not the microfilm, might show the letters).
+- "de" (07 88) at the end of f. 133: both values sure, no sense with the clear words we have ("con Francia amici de ... per impedire"). Tried 24 Dec 2026: the transcriber's doubt (the fourth 1 of 1111 short and slanted) gives 11 07 = "et de" if that sign is not a 1, no better - blocker: workable; the clear text of f. 133 (Foli@ 3647 view 151) may settle it; the host was refused in this session.
+- The two digit corrections made after the measurement by the main agent, who was not blind ({mele}, {temer}) - blocker: workable; a second blind reading of f. 113 run 9 and f. 130v run 1 (a shape sheet, or a blind copy by an agent with no repository access) would settle them. Not made on 24 Dec 2026: the images could not be fetched; requested from the coordinator.
+- Nomenclator 420 Religione Cattolica, third digit under a blot (424 possible). Tried 24 Dec 2026: no other entry between 419 Re and 425 Regno is transcribed, and the letters use 420 twice and 424 never, which favours 420; the blot itself is not read - blocker: illegible.
+- The clear text of the four letters is not transcribed in full; one blind transcription of the digits (with the review agent's comparison of f. 110 runs 1-8 on view 128 and Brice Dudout's check of f. 113 run 4); no person has read the reading - blocker: workable.
+- No decipherment of the time and no clear copy of these letters was found, and no other letter in this key, so there is no fresh material for a held-out test - blocker: no-key-material.
 
 ## Escalation
 
@@ -88,8 +90,29 @@ the words they give are marked probable.
 - [x] clear-pages: no period decipherment or clear copy of these four letters found in H 258 t. 9 (the clear copies there are of 1668 Hacki and nuncio letters).
 - [x] known-keys: the five period tables of t. 10 (ff. 257-261) were tried; only f. 261 with f. 259 fits.
 - [x] print: Arckenholtz t. III-IV (catalogue 1172 vetting): the four letters are not printed.
-- [n/a] key-rebuild: the key is the period table, not rebuilt.
-- [x] retry: unread runs retried with the nomenclator f. 259r added after the measurement; all three-digit groups but 221 now have a value.
+- [x] key-rebuild: the key is the period table; on 24 Dec 2026 the two doubtful name-list entries (221, 420) were rebuilt from the alphabetical order of the list as far as it goes (see Remaining gaps); neither is settled.
+- [x] retry: unread runs retried with the nomenclator f. 259r added after the measurement; all three-digit groups but 221 now have a value. On 24 Dec 2026 the 9 holes were retried in context (221, de, mele, temer, Bru{xe}lles, 420 twice): no value changes without the images.
+
+### Escalation pass, 24 Dec 2026 (this project)
+
+1. **Strict recount** by the README word rule (19 Nov 2026: probable and unresolved words are holes): 61 of 70 stands
+   (0.871). By letter, f. 110 is 28 of 28 and f. 130v 7 of 8 (one hole, within the short-text floor of 2 holes for a
+   text under 40 words): both now have state `read` in `profile.json` (`floor_used` on f. 130v). f. 113 (3 holes of 16)
+   and f. 133 (5 of 18) stay read in part. The class of the target does not change.
+2. **Blindness of the transcription.** There is one blind transcription of the digits (sub-agent, 1 Dec 2026). Checks
+   since: the review agent of PR #2479 compared f. 110 runs 1-8 with view 128 (match), Brice Dudout read f. 113 run 4
+   on the image (DM1-1912). The two post-measurement corrections ({mele}, {temer}) have no blind second reading. A blind
+   second copy of the 29 runs by an agent with no repository access is asked of the coordinator; it was not made here.
+3. **Images.** `folia.scdi-montpellier.fr` (Foli@) is refused by this session's network allowlist, so no view could be
+   read (t. 9 views 128, 131, 149, 151; t. 10 view 260). Every image-dependent gap stays as it was.
+4. **Language-model check** (descriptive, not pre-registered, not a held-out test; `tools/lm_check.py`): the unedited
+   table decode (20 runs of 4 letters or more, 238 letters, names and nulls removed) scores -2.054 per letter with
+   `it-modern`, against -4.761 for the best of 50 letter-shuffled controls (mean -5.718). The period model
+   `it-cinquecento` could not be built (archive.org download hosts refused).
+5. **Key rebuild from the name list's order** for 221 and 420: see Remaining gaps. Neither moves to read.
+6. **Retest.** Not run. The failed test of 1 Dec 2026 is not shown to be mis-specified in a way that a new measurement
+   on the same four letters could fairly repair (its three-digit tokens were already cut out of the denominator), and
+   there is no fresh material in this key for a held-out test. The failure stands as reported.
 
 ## Prior art
 
