@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "target": "ohiggins1823",
+  "title": "Bernardo O'Higgins (Valparaíso) to José de San Martín, 10 April 1823: three even-number cipher passages on dividing funds for his voyage into exile (Archivo de San Martín V, pp. 521-522, cat. 13093)",
+  "documents": [
+    {
+      "id": "archivo-san-martin-v5-p522-cat13093",
+      "read": "read",
+      "shelfmark": "Documentos del Archivo de San Martín, Vol. V (Buenos Aires, 1910), pp. 521-522",
+      "date": "10 Apr 1823",
+      "year": 1823,
+      "country": "Chile",
+      "route": "Valparaíso -> Mendoza",
+      "places": {
+        "from": "Valparaíso",
+        "to": "Mendoza"
+      },
+      "language": "Spanish",
+      "pages": 2,
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "Printed bare in Documentos del Archivo de San Martín Vol. V (1910), p. 522."
+      },
+      "length": {
+        "tokens": 43,
+        "distinct": 15,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://archive.org/details/archivodesanmartin",
+        "image_quality": "good",
+        "notes": "Verified visually against high-resolution scan of Volumen 5, leaf 529 (p. 522), resolving OCR errors (30->50, 34->24) while confirming printed 36 in P1."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Even-numbered monoalphabetic substitution in alphabetical order over the 26-letter Spanish alphabet (a..y including ll and ñ, omitting ch, w, z): code = 16 + 2*index (16=a through 66=y).",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "2",
+      "separation": "mixed"
+    },
+    "distinct_symbols": 26,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unpublished",
+      "found": "after reading",
+      "used": false,
+      "where": "Project draft in research/hunt_2026-12-23/print_runs/held.json (23 Dec 2026, catalogue #13093), recording 11 values (a=16, d=22, e=24, i=32, l=38, m=42, o=48, p=50, r=54, s=56/36, t=58) and 'los consabidos reales … por mitad'."
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 28 Dec 2026"
+    ],
+    "first_date": "2026-12-28",
+    "last_date": "2026-12-28"
+  },
+  "solution": [
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "Verified all 43 even-numbered cipher tokens visually against the high-resolution scan of Archivo de San Martín Vol. V, p. 522 (leaf 529).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "solver",
+      "technique": [
+        "exhaustive search",
+        "key-structure hypothesis"
+      ],
+      "what": "Tested alphabetical even-number mappings (code = 16 + 2*idx) across Spanish alphabet variants and recovered the exact 26-letter alphabet (including ll and ñ) yielding 42/43 literal exact tokens (97.7%).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "10,000-trial random value-permutation control over the 15 observed cipher codes scored by Spanish bigram log-likelihood (0/10,000 exceedances).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Recovered the exact alphabetical even-number key (16=a .. 66=y, step +2, including ll and ñ) directly from the 43 printed numbers on p. 522; 42/43 tokens (97.7%) decode literally, 12/12 words read, 0.0% unmarked.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-28",
+      "verdict": "pass",
+      "notes": "10,000-trial permutation control in control.py passes with 0/10,000 exceedances (p < 0.0001); docs/_replay.py --check passes with 0.0% unmarked (11/12 exact, 1 marked lo[s])."
+    },
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "date": "2026-12-23",
+        "note": "Catalogue entry #13093 and prior draft in research/hunt_2026-12-23/print_runs/held.json (11 values a=16..t=58 and 'los consabidos reales … por mitad')"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-28",
+        "note": "Visual verification of Archivo de San Martín Vol. V p. 522, ciphertext-only recovery of even-number Spanish alphabet key, replay, and 10,000-trial control (with AI assistance (Gemini))"
+      },
+      {
+        "who": "bourdeau",
+        "role": "prior solution",
+        "date": "2026-12-23",
+        "source": "research/hunt_2026-12-23/print_runs/held.json",
+        "note": "Key recovered from the ciphertext and a draft reading noted on 23 December 2026."
+      },
+      {
+        "who": "dudout",
+        "role": "verification",
+        "date": "2026-12-28",
+        "source": "PR #4680",
+        "note": "Second solution with the same transcription, rule and reading (with Claude agents); test of the rule on 34 held-out numbers, not blind."
+      }
+    ],
+    "fraction_read": 0.917,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "docs/_replay.py over reading.md: 11 of 12 cipher words exact; lo[s] has a corrected letter (printed 36 for 56).",
+    "key_file": [
+      "key.tsv"
+    ],
+    "texts": [
+      {
+        "doc": "archivo-san-martin-v5-p522-cat13093",
+        "label": "Bernardo O'Higgins to José de San Martín, 10 April 1823 (Archivo de San Martín V, p. 522)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Spanish",
+        "state": "read",
+        "read_share": 0.917,
+        "cipher_words": 12,
+        "holes": 1,
+        "summary": "O'Higgins confirms what was reported to San Martín about the well-known reales and agrees to split them in half, taking the other half for his voyage into exile.",
+        "floor_used": true,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #4657 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-28",
+          "note": "One coherent Spanish sentence that fits the clear words around it; one corrected letter. The page image was not opened in the review; two separate transcriptions from it agree."
+        }
+      }
+    ]
+  }
+}
