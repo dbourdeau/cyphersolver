@@ -1,0 +1,18 @@
+CRITERION.md: OK
+key.tsv: OK
+key_ext_predicted.tsv: OK
+alignement_img008.tsv: OK
+measure2.py: OK
+lib.py: OK
+es.json.gz: OK
+p7_chiffre_aveugle.txt ext=False groupes=131 couverture=0.817 M1=0.641 temoins M1 median=0.489 max=0.618 -> ECHOUE
+   M2 (LCS avec la marge)=0.766 temoins median=0.387 max=0.426 -> ECHOUE
+   lecture machine : en [#] [#] [s] part esse espe [#] me [n] [t] a [#] [#] no [s] me [s] pasmo [t] i [#] [s] de [#] [s] con [#] el oien la [#] [#] [u] e [#] [s] a [#] [p] o [s] [#] [r] a de las cosas [#] loqe da la esperanca de [#] se pueda hacerla [p] asco [n] el [#] [r] [c] o [#] hallandose el [#] [t] a [#] a [#] la [#] tado es de temer qe no [s] [t] al te iqe no le haia [#] [p] [r] e [u] e [#] [#] las operaciones de
+   signes absents : ['16', '217', '218', '34', '55', '56', '65', '67', '9', '94', '@', 'in', 'ix', 'og', 'oy', 'uy']
+
+ANNEXE cases predites
+p7_chiffre_aveugle.txt ext=True groupes=131 couverture=0.870 M1=0.710 temoins M1 median=0.427 max=0.603 -> ECHOUE
+   M2 (LCS avec la marge)=0.827 temoins median=0.369 max=0.411 -> ECHOUE
+   lecture machine : en [#] [#] [s] part esse espe [r] i me [n] [t] a [#] [#] no [s] [m] espa [s] motiuos de [#] [s] consuelo i en la [#] [n] i [u] e [#] [s] a [#] [p] o [s] [#] [r] a de las cosas solo qeda la esperanca de [#] se pueda hacerla [p] asco [n] el turco [#] hallandose el [#] [t] a [#] a [#] la [#] tado es de temer qe no [s] [t] al te iqe no le haia [#] [p] [r] euen i [#] las operaciones de
+   signes absents : ['16', '217', '218', '34', '55', '56', '65', '67', '9', '@']
+Mon Dec 28 21:58:34 CET 2026
