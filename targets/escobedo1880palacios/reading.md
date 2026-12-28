@@ -3,12 +3,12 @@
 ## Letter 1 — Juan Sustaita, Mexico City, 27 July 1880 (vol. 20, PDF pp. 189–192, ff. 03913–03914)
 
 > México, Julio 27 de 1880. — Muy querido Padrino: ...
-> Hace tres días llegó á ésta Pedro Martínez con objeto de arreglar un negocio del embargo de efectos de una tienda que abrió en Matehuala y le decomisaron como contrabando desde Diciembre anterior por valor de $14,000. Me encarga diga á V. que *(Cifra Palacios)* **[?]enardpa y asvgardiaro[?]es** han traicionado, entregando este último cartas de Don **Juan Bustamante**. Él parece que está bien y mañana lo presentaré con **da[?]e[?]o y i[?]al** y demás amigos, que puedan servirle en su negocio...
+> Hace tres días llegó á ésta Pedro Martínez con objeto de arreglar un negocio del embargo de efectos de una tienda que abrió en Matehuala y le decomisaron como contrabando desde Diciembre anterior por valor de $14,000. Me encarga diga á V. que *(Cifra Palacios)* **[?]enardpavasv Gar[c]ía Ro[h]es** han traicionado, entregando este último cartas de Don **Juan Bustamante**. Él parece que está bien y mañana lo presentaré con **[?C]añedo Vidal** y demás amigos, que puedan servirle en su negocio...
 > Juan Sustaita.
 
-# @L1: [?]enardpa y asvgardiaro[?]es
+# @L1: [?]enardpavasv Gar[c]ía Ro[h]es
 # @L2: Juan Bustamante
-# @L3: da[?]e[?]o y i[?]al
+# @L3: [?C]añedo Vidal
 
 ## Letter 2 — Y. J. Monroy, Mexico City, 14 August 1880 (vol. 21, PDF pp. 49–50, f. 04027)
 
