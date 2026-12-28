@@ -3171,7 +3171,7 @@ PAGES = [
          rights='Manuscript images: Biblioth&egrave;que nationale de France / Gallica'),
     dict(slug='joachim1530', label='Passano, London 1530', year='1530', y=1530.18, place='London &rarr; Francis I', st='solved', stt='read',
          title='Passano to Francis I on Wolsey&rsquo;s goods and Henry VIII&rsquo;s money, 1530',
-         blurb='The French envoy in London, 5 March 1530, partly in cipher (BnF Fran&ccedil;ais 3014 f. 80). He lists what Henry VIII has taken from Cardinal Wolsey, about 750,000 scudi, and reports what Wolsey tells him in secret: Henry has little money put by and will not spend it on a war with France. The key, in which a dot over a sign makes a different letter, was recovered from the ciphertext alone in a shorter copy; the fuller copy confirms it, and all 1,870 signs are read.',
+         blurb='The French envoy in London, 5 March 1530, partly in cipher (BnF Fran&ccedil;ais 3014 f. 80). He lists what Henry VIII has from Cardinal Wolsey, about 750,000 scudi, and reports what Wolsey tells him in secret: Henry has little money put by and will not spend it on a war with France unless forced. The key, in which a dot over a sign makes a different letter, was recovered from the ciphertext alone in a shorter copy, and the fuller copy confirms it.',
          quote='Esso Cardinale mi fa intendere secretamente che Re non habia molti denari amassati',
          rights='Manuscript images: Biblioth&egrave;que nationale de France / Gallica'),
     dict(slug='schlesien1530', footer_date='December 2026', label='Report to Ulrich, Silesia 1530', year='3 May [1530]', y=1530.34, place='An agent on the road &rarr; Duke Ulrich of W&uuml;rttemberg', st='partial', stt='key from adjacent plaintext &middot; partial',
