@@ -1,6 +1,6 @@
-# seggerde1540 - cipher passages of two letters of May and July 1540 (HStAM 3 Nr. 774), deciphered with the archival key on f. 4: read in part, 48 of 70 cipher words
+# seggerde1540 - cipher passages of two letters of May and July 1540 (HStAM 3 Nr. 774), deciphered with the archival key on f. 4: read in part, 52 of 70 cipher words
 
-Status: in progress (25 Dec 2026, after the collation with a blind second copy: 48 of 70 cipher words by the strict count, the July letter 42 of 60 and Schmidt's May letter 6 of 10; before it 61 of 70, written up in the "read in part, open avenues" tier. The overall figure is now under that tier's 80%, and gaps are still workable: a fresh text with p, and the w/k signs that the blind copy does not separate. The write-up (docs/seggerde1540.html and its ledger rows) was withdrawn the same day, as mierteran1879's was on 24 Dec 2026; it comes back when the target reaches a tier.)
+Status: in progress (28 Dec 2026, after a three-way collation with a third independent blind copy of images 35, 46 and 47: 52 of 70 cipher words by the strict count, two of three copies agreeing undoubted, the July letter 45 of 60 and Schmidt's May letter 7 of 10; after the second copy of 25 Dec 2026 48 of 70; before it 61 of 70, written up in the "read in part, open avenues" tier. The overall figure (0.743) is still under that tier's 80%, and one gap is still workable: a fresh text with p for the flat Z sign. The write-up (docs/seggerde1540.html and its ledger rows) was withdrawn on 25 Dec 2026, as mierteran1879's was on 24 Dec 2026; it comes back when the target reaches a tier.)
 
 **Document.** Joachim von Seggerde (court marshal) and Balthasar von Stechau (Großvogt of Wolfenbüttel) to Duke Heinrich the Younger of Brunswick-Wolfenbüttel, dated at the end "Montag nach Margarethe" (pencil date on f. 22: 15 July 1540). Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv Landgraf Philipps), Nr. 774, ff. 22-27, Arcinsys images 41-50 (https://arcinsys.hessen.de/arcinsys/detailAction.action?detailid=v3200165). The file is part of the papers of Duke Heinrich captured by Hesse in 1542/1545 ("Aktenbeute"). Images are not copied into this repository; links only.
 
@@ -28,13 +28,16 @@ Status: in progress (25 Dec 2026, after the collation with a blind second copy: 
 - The key is a simple substitution and the July passages are mostly names and short phrases: while matching the letter signs to the key signs (needed to transcribe at all) the decoder could read words in his head before the transcription was frozen. The transcription was nevertheless frozen before any machine decoding, and the frozen file was not changed afterwards (the misreading "2 2" for "bürger" stays in it).
 - The p sign: the key leaves p blank. A flat Z-shaped sign (noted Zp) occurs in "Rauens-p-urg" (three times) and "Plato"; the value p is inferred from these names (probable). It may be only a variant of r (2); the distinction is weak on the images.
 - Short text: no portion held out from the July letter itself; Test 1 on the sister letter plays that part.
-- Copies (25 Dec 2026): R11-R19 and the May passage have two copies, the first key-aware and a blind one, both by AI
-  agents; no person has compared them with the images. R01-R10 have the key-aware copy only (see "Blind second copy
-  and collation", item 6).
+- Copies (25 and 28 Dec 2026): R11-R19 and the May passage have three copies, the first key-aware and two blind ones,
+  all by AI agents; no person has compared them with the images. R01-R10 have the key-aware copy only (see "Blind
+  second copy and collation", item 6).
 
 ## Word ledger (cipher words of the July letter)
 
-**After the collation of 25 Dec 2026: 60 cipher words, 42 read, 18 holes (0.700)**; the 12 words that became holes are
+**After the three-way collation of 28 Dec 2026: 60 cipher words, 45 read, 15 holes (0.750)** (knecht, kuntschafft and
+Schencken sure again; section "Third copy and three-way collation" below).
+
+After the collation of 25 Dec 2026: 60 cipher words, 42 read, 18 holes (0.700); the 12 words that became holes are
 marked `[?word]` in `reading.txt` (section "Blind second copy and collation" below). The ledger of 24 Dec follows.
 
 **Strict recount, 24 Dec 2026** (README word rule of 19 Nov 2026: a word is read when the key gives every letter for the
@@ -172,24 +175,57 @@ By an AI agent of this project; credits above unchanged.
    applied, as on trevino1878, only where a second copy exists. R01-R10 (28 read words, images 41-44) rest on the
    one key-aware copy. That is a disclosed limitation, not a hole.
 
+## Maintainer decisions, 28 Dec 2026
+
+Daniel Bourdeau delegated these decisions to the session on 20 Dec 2026 and asked that no one be contacted.
+
+- A place where the first two copies differ, or where one of them doubts, is settled when the third independent blind
+  copy reads it undoubted and agrees with one of the two copies' undoubted readings, so that two of three copies agree
+  undoubted; otherwise it stays a hole. A word is sure when every one of its groups is settled this way or agreed by
+  both first copies. A disagreement brought in by the third copy alone, where the first two agree undoubted, does not
+  unsettle a place. This rule is disclosed on any page that carries these figures.
+
+## Third copy and three-way collation, 28 Dec 2026
+
+By an AI agent of this project; credits above unchanged.
+
+1. **The copy.** An AI agent with no repository access, no key and no sight of the other copies copied the cipher
+   stretches of Arcinsys images 35, 46 and 47 (f. 18r, 24v, 25r) in labels of its own, S1-S29, told to keep look-alike
+   signs apart (`verification/blind_copy3_2026-12-28/`, its files not edited; its image-35 lines 17-18 are our 13-14).
+   R01-R10 were not copied again.
+2. **Mapping** (`collate3.py`, `COLLATION3.md`, `result_collation3.txt`; `collate.py` of 25 Dec was refactored into a
+   `build()` that `collate3.py` imports, with its output unchanged). Built from the aligned sequences and checked against
+   its SIGNS.md: one label per sign of ours, with n as a dot or colon + 7 (S17+S10, S18+S10) and g as flat z + loop
+   (S15+S16). It **keeps k (S5, four places) and w (S23, one place, an S with a bar like the key's ξ) apart**, which
+   the second copy did not. The value of a label at a place is taken from its other undoubted places (leave one out).
+3. **Places** (236 signs of R11-R19 and May): 192 agree in all three copies undoubted; 19 agreed undoubted by copies 1
+   and 2 where copy 3 alone differs, doubts or gives no value (still settled: two of three agree); 10 settled 2-of-3;
+   15 unsettled.
+4. **Words.** Sure again: July *knecht*, *kuntschafft*, *schencken*, May *kaiser* (the k). No word sure after two
+   copies became a hole. Still holes: *widerabgreiffung* (its w is S23, a label with no other place), *bur[g]er*,
+   *holen* (copies 2 and 3 read m for its l; h, S5 and f for its h), *gar* (copy 3's lone S15 ties g and r),
+   *wenig* (S5 doubted), *furstentumb* (copies 2 and 3 s, copy 2 doubted), *betretten*, *vberfeld* (both blind copies
+   doubt), *stetten* (copy 3 a), *zerung* (both blind copies g, copy 3 doubted), *[J]ost* (copies 2 and 3 read i, but
+   copy 2's i is a reading of its "maybe same" pair S8/S19 and counts as doubted under the 25 Dec rule; taken as
+   undoubted it would give 53 of 70, not used); May *[n]icht* (copy 3 c), *a[n][g]elegen*, *aig[en]* (its n now
+   settled; the last sign unsettled).
+5. **Counts.** July R11-R19 14 -> 17 of 28, R01-R10 28 of 32 (one copy, unchanged): July 42 -> 45 of 60 (0.750); May
+   6 -> 7 of 10 (0.700); overall 48 -> 52 of 70 (0.686 -> 0.743). Under the 80% of the "read in part, open avenues"
+   tier, and the flat Z gap is workable: status stays in progress; the write-up is not restored.
+
 ## Remaining gaps
 
 - Flat Z sign in Rauens[p?]urg x3 (R01, R04, R07) and [P?]lato (R10): 4 words - blocker: workable; p by elimination and
   by the `de-1500s` model, not covered by a held-out test; the May passage has no flat Z sign. To settle: a fresh text
   in this key with p (Samtarchiv III 116, 63, where Küch puts part of the May papers, and III 114, 62, are not located:
   the Arcinsys search needs a browser session).
-- Six words under the blind copy's label S5, which does not separate w and k - blocker: workable; wenig, knecht,
-  kuntschafft, schencken (July), kaiser (May) and widerabgreiffung (also an extra sign in the blind copy); a person,
-  or a further blind copy asked to keep the S-shaped signs apart, could settle them.
-- Seven July words where the two copies differ or either doubts a sign - blocker: illegible; holen, gar, furstentumb,
-  betretten, vberfeld, stetten, zerung (`verification/blind_copy_2026-12-25/COLLATION.md`): doubtful or read
-  differently at the resolution of the Arcinsys image, left for a person to settle on the image or the original, not
-  settled by an AI look after the decode.
-- R11 bur[g]er and R19 [J]ost: 2 words - blocker: illegible; the blind copy shows the g compound (doubted) and the i
-  sign (a pair it calls "maybe same" with the b), as the look after the decode; left for a person.
+- Eleven July words of R11-R19 that three copies do not settle two of three (widerabgreiffung, bur[g]er, holen, gar,
+  wenig, furstentumb, betretten, vberfeld, stetten, zerung, [J]ost) - blocker: illegible; at the resolution of the
+  Arcinsys images the three copies differ or doubt at one sign of each (`verification/blind_copy3_2026-12-28/COLLATION3.md`),
+  left for a person on the original or a sharper image, not settled by an AI look after the decode.
 - May [n]icht, a[n][g]elegen, aig[en]: 3 words - blocker: illegible; the margin decipherment of the time gives the
-  words; the blind copy reads nicht, angelegen and aigne, but differs from the first copy and calls the n/c pair
-  "maybe same"; left for a person.
+  words; the three copies do not agree two of three undoubted on the n of nicht, the n and z/g of angelegen and the
+  last sign of aig[en]; left for a person.
 
 ## Escalation
 
@@ -212,6 +248,9 @@ By an AI agent of this project; credits above unchanged.
   decode and are recorded, not counted.
 - [x] second copy, 25 Dec 2026: a blind copy of images 35, 46 and 47 by an AI agent without the key, collated sign by
   sign (61 -> 48 of 70; see "Blind second copy and collation"); images 41-44 not copied again.
+- [x] third copy, 28 Dec 2026: a further blind copy of images 35, 46 and 47, told to keep look-alike signs apart,
+  collated three ways under the maintainer decision of 28 Dec 2026 (48 -> 52 of 70; see "Third copy and three-way
+  collation"); images 41-44 not copied again.
 
 ## Transcription doubts
 
@@ -220,6 +259,9 @@ By an AI agent of this project; credits above unchanged.
 - "2 2" in R11 (24v l. 7) - read: bur[g]er, a hole; checked: decode, transcription, image 46 (after the decode: the g compound); blind copy: the g compound S10+S22, doubted.
 - first sign of R19 (25r l. 30) - read: [J]ost, a hole; checked: decode, transcription, image 47 (after the decode: like the i sign); blind copy: S8 (the i sign), which it calls "maybe same" as S19 (the b sign).
 - May M1 sign 9 and M2 signs 2-4 and 8-9 - read: holes; checked: image 35 (after the decode), decode, transcription, margin decipherment; blind copy of 25 Dec 2026: n, the g compound and e (nicht, angelegen, aigne), with the n/c pair called "maybe same": holes.
+- third copy of 28 Dec 2026 (`verification/blind_copy3_2026-12-28/COLLATION3.md`): R11 sign 4 S15+S20? (doubted); R19
+  sign 1 S7 (i); May [n]icht S10 (c), a[n][g]elegen S17?+S10 (n, dot doubted) and S15+S20 (no value), aig[en] n and S19
+  (no value): none of these holes is settled two of three.
 - the 10 signs that the blind copy of 25 Dec 2026 reads differently, the 6 it doubts and the 7 under its label S5 (R11-R19, May; `verification/blind_copy_2026-12-25/COLLATION.md`) - read: as the first copy, with the blind reading recorded; checked: image (both copies were made from it, no look after the decode settled them), decode, independent transcription (blind copy); their words are holes, not settled by a look at the image.
 
 ## Open (22 Dec 2026, kept)

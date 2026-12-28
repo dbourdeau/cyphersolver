@@ -287,6 +287,15 @@
    "kind": "reading",
    "what": "Write-up withdrawn: at 48 of 70 cipher words (0.686) after the blind second copy, the target is under the 80% of the 'read in part, open avenues' tier and its gaps are workable (a fresh text with p; the w/k signs the blind copy does not separate). The page and its ledger rows were removed; the target is in progress.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Third independent copy and three-way collation. An AI agent with no repository access, no key and no sight of the other copies copied the cipher stretches of images 35, 46 and 47 in labels of its own, S1-S29, told to keep look-alike signs apart (verification/blind_copy3_2026-12-28/). collate3.py aligned it with the first copy as collate.py did for the second (whose alignment it imports unchanged) and built its label mapping from the aligned sequences and its SIGNS.md: it keeps k (S5) and w (S23) apart, which the second copy did not; label values taken leave one out. Maintainer decision of 28 Dec 2026: a place where copies 1 and 2 differ or either doubts is settled when copy 3 reads it undoubted and agrees with an undoubted reading of one of them (two of three agree); a disagreement brought in by copy 3 alone does not unsettle a place. 236 places: 192 agree in all three, 19 agreed by copies 1 and 2 with copy 3 alone differing or doubting (still settled), 10 settled 2-of-3, 15 unsettled. Sure again: knecht, kuntschafft, schencken (July), kaiser (May); no word became a hole. July 42 -> 45 of 60 (R11-R19 14 -> 17 of 28), May 6 -> 7 of 10, overall 48 -> 52 of 70 (0.686 -> 0.743); with copy 2's i in [J]ost taken as undoubted 53 of 70 (not used). Still under the 80% of the 'read in part, open avenues' tier, and the flat Z gap is workable: in progress, write-up not restored.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -296,35 +305,27 @@
    "transcription"
   ],
   "class": "read in part",
-  "fraction_read": 0.686,
+  "fraction_read": 0.743,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Strict count of 25 Dec 2026 after the collation with a blind second copy (verification/blind_copy_2026-12-25/COLLATION.md), each document separately: July letter (reading.txt) 60 cipher words, 42 read, 18 holes (Rauens[p?]urg x3, [P?]lato, bur[g]er, [J]ost and 12 words where the copies differ, either doubts a sign, or the blind copy's label S5 does not separate w and k); May letter (reading-mai.txt) 10 cipher words, 6 read, 4 holes ([?kaiser], [n]icht, a[n][g]elegen, aig[en]). Overall 48 of 70 (0.686); before the collation 61 of 70 (0.871).",
+  "fraction_read_source": "Strict count of 28 Dec 2026 after the three-way collation with a third independent blind copy (verification/blind_copy3_2026-12-28/COLLATION3.md; two of three copies agreeing undoubted, maintainer decision of 28 Dec 2026), each document separately: July letter (reading.txt) 60 cipher words, 45 read, 15 holes (Rauens[p?]urg x3, [P?]lato, bur[g]er, [J]ost and 9 words where the three copies do not agree two of three undoubted); May letter (reading-mai.txt) 10 cipher words, 7 read, 3 holes ([n]icht, a[n][g]elegen, aig[en]). Overall 52 of 70 (0.743); after the second copy 48 of 70 (0.686); before it 61 of 70 (0.871).",
   "key": "partial",
   "key_evidence": "key table in the same file; held-out test on the April sister letter against the f. 3 reading (22 Dec 2026); the May 1540 passage, transcribed and frozen before decoding, decodes with the frozen key into the words of the margin decipherment of the time (25 Dec 2026).",
   "verification": [
    "key confirms",
    "historical consistency"
   ],
-  "notes": "Short texts (60 + 10 cipher words); key from the archive, checked on the April sister letter against the f. 3 reading and with shuffled keys, and on the May 1540 passage against its margin decipherment of the time. A blind second copy of images 35, 46 and 47 by an AI agent without the key, collated on 25 Dec 2026, brought the count from 61 to 48 of 70: 13 words became holes where the copies differ, either doubts a sign, or the blind copy's one label for w and k cannot confirm either; none of the earlier holes became sure. R01-R10 (images 41-44) have the key-aware copy only. Under the 80% of the 'read in part, open avenues' tier: in progress. The May passage has no flat Z sign, so p is still untested.",
+  "notes": "Short texts (60 + 10 cipher words); key from the archive, checked on the April sister letter against the f. 3 reading and with shuffled keys, and on the May 1540 passage against its margin decipherment of the time. A blind second copy of images 35, 46 and 47 by an AI agent without the key, collated on 25 Dec 2026, brought the count from 61 to 48 of 70; a third independent blind copy of the same images, collated three ways on 28 Dec 2026 (a place is settled when two of three copies agree undoubted), brought it to 52 of 70: the third copy keeps k and w apart, so knecht, kuntschafft, schencken and kaiser are sure again. R01-R10 (images 41-44) have the key-aware copy only. Under the 80% of the 'read in part, open avenues' tier: in progress. The May passage has no flat Z sign, so p is still untested.",
   "gaps": [
    {
     "item": "flat Z sign (p by elimination) in Rauens[p?]urg x3 and [P?]lato: 4 words of the July letter; not covered by a held-out test (the May passage has no flat Z sign)",
     "blocker": "workable"
    },
    {
-    "item": "6 words under the blind copy's label S5, which does not separate w and k: wenig, knecht, kuntschafft, schencken (July), kaiser (May), widerabgreiffung (also an extra sign in the blind copy); a person or a further blind copy could settle them",
-    "blocker": "workable"
-   },
-   {
-    "item": "7 July words where the two copies differ or either doubts a sign (holen, gar, furstentumb, betretten, vberfeld, stetten, zerung); left for a person on the image, not settled by an AI look after the decode",
+    "item": "11 July words of R11-R19 that three copies do not settle two of three undoubted (widerabgreiffung, bur[g]er, holen, gar, wenig, furstentumb, betretten, vberfeld, stetten, zerung, [J]ost); left for a person on the original or a sharper image, not settled by an AI look after the decode",
     "blocker": "illegible"
    },
    {
-    "item": "R11 bur[g]er and R19 [J]ost: the blind copy shows the g compound (doubted) and the i sign (a pair it calls 'maybe same' with the b), as the look after the decode; left for a person",
-    "blocker": "illegible"
-   },
-   {
-    "item": "May [n]icht, a[n][g]elegen, aig[en] (3 words): the margin decipherment of the time gives the words; the blind copy reads nicht, angelegen and aigne but differs from the first copy and calls the n/c pair 'maybe same'; left for a person",
+    "item": "May [n]icht, a[n][g]elegen, aig[en] (3 words): the margin decipherment of the time gives the words; the three copies do not agree two of three undoubted on the n of nicht, the n and z/g of angelegen and the last sign of aig[en]; left for a person",
     "blocker": "illegible"
    }
   ],
@@ -362,10 +363,10 @@
     "language": "de",
     "state": "read in part",
     "cipher_words": 60,
-    "holes": 18,
+    "holes": 15,
     "reading": "reading.txt",
     "translation": "translation.md",
-    "read_share": 0.7,
+    "read_share": 0.75,
     "clear_markup": "⟨⟩",
     "reading_review": {
      "grade": "A",
@@ -373,7 +374,7 @@
      "reader_kind": "model",
      "independent": false,
      "date": "2026-12-24",
-     "note": "Read in the clear context of ff. 22-27: every passage builds into its sentence; holes in four name tokens (one sign), one common noun (bürger) and one first name (Jost). After the collation of 25 Dec 2026 the reading has 18 holes of 60 (12 more, marked [?word]); the sentences still build in their clear context."
+     "note": "Read in the clear context of ff. 22-27: every passage builds into its sentence; holes in four name tokens (one sign), one common noun (bürger) and one first name (Jost). After the collation of 25 Dec 2026 the reading has 18 holes of 60 (12 more, marked [?word]); the sentences still build in their clear context. After the three-way collation of 28 Dec 2026, 15 holes of 60 (knecht, kuntschafft, Schencken read again)."
     }
    },
    {
@@ -387,10 +388,10 @@
     "language": "de",
     "state": "read in part",
     "cipher_words": 10,
-    "holes": 4,
+    "holes": 3,
     "reading": "reading-mai.txt",
     "translation": "translation.md",
-    "read_share": 0.6,
+    "read_share": 0.7,
     "clear_markup": "⟨⟩",
     "reading_review": {
      "grade": "A",
@@ -398,7 +399,7 @@
      "reader_kind": "model",
      "independent": false,
      "date": "2026-12-25",
-     "note": "One sentence, coherent in its clear context and identical in sense to the margin decipherment of the time; three words with letters the key does not give for the frozen signs. After the collation of 25 Dec 2026, kaiser is a hole too (4 of 10)."
+     "note": "One sentence, coherent in its clear context and identical in sense to the margin decipherment of the time; three words with letters the key does not give for the frozen signs. After the collation of 25 Dec 2026, kaiser is a hole too (4 of 10). After the three-way collation of 28 Dec 2026, kaiser is read again (3 holes of 10)."
     }
    }
   ]
