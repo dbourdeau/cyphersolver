@@ -1,8 +1,9 @@
 """Adapter for docs/_replay.py: register_ivan1946 (Catalogue #13065).
 
 Applies the word-resetting period-8 shift [2, 3, 4, 1, 2, 3, 2, 3] over the
-33-letter Ukrainian alphabet (абвгґдеєжзиіїйклмнопрстуфхцчшщюяь) to all 67
-verified birthplace entries in transcription.txt and compares against reading.md.
+33-letter Ukrainian alphabet (абвгґдеєжзиіїйклмнопрстуфхцчшщюяь) to all 118
+ciphered birthplace entries on complete pages 1-6 in transcription.txt and
+compares against reading.md.
 """
 import os
 import re
@@ -54,11 +55,16 @@ def mechanical():
         mwords = []
         for part in ct.split():
             units = []
-            for i, ch in enumerate(part.lower()):
+            i = 0
+            for ch in part.lower():
+                if ch not in ALPH:
+                    continue
                 k = KEY[i % 8]
                 pt = ALPH[(ALPH.index(ch) - k) % N]
                 units.append((f"{ch}@{k}", cyr_to_ascii(pt)))
-            mwords.append(units)
+                i += 1
+            if units:
+                mwords.append(units)
         out.append((lid, mwords))
     return out
 
