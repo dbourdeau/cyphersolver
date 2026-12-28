@@ -1,6 +1,7 @@
 {
  "keys": [
   {"id": "k-arabe44", "label": "Key to the prayer in BnF Arabe 44 (key.tsv)", "kind": "rebuilt here", "by": "Claude (AI model) for Daniel Bourdeau", "year": 1635, "note": "22 signs, one for each letter; one sign serves for d and dh. targets/arabe44/key.tsv."},
+  {"id": "k-monacgr288", "label": "Altered letters of the note in Munich Cod.graec. 288, last page", "kind": "rebuilt here", "by": "Claude (AI model) for Daniel Bourdeau", "year": null, "note": "14 of 16 signs have a value; Greek spelled by ear. It may be an odd hand and not a secret alphabet. targets/monacgr288/key.txt."},
   {"id": "k-bulacpers110", "label": "Secret alphabet of the Asrar-i Qasimi", "kind": "contemporary key", "by": "In the volume; the alphabet is that of Husayn Va'iz Kashifi's book", "year": 1501, "note": "One sign for each of the 28 Arabic letters. Paris, BULAC, MS.PERS.110, images n162 and n168; the same table in BULAC MS.PERS.93, n215 and n250. targets/bulacpers110/key.tsv."},
   {"id": "k-abbadie96", "label": "Speech of the scholars, Ethiopian letters exchanged in pairs", "kind": "contemporary key", "by": "Unknown writer, on the leaf", "year": 1859, "note": "Ten pairs, h-ʾ, l-m, s-ṣ and so on; vowels stay. Undated, before 1859. Paris, BnF, Éthiopien d'Abbadie 96, f. 2r. targets/abbadie96/key.tsv."},
   {"id": "k-mastuerzo1920", "label": "MASTUERZO, key word of Pesqueira and Obregón, November 1920", "kind": "contemporary key", "by": "Key sheet of 1920 in the Torreblanca papers", "year": 1920, "note": "Columnar transposition, columns numbered 3 1 6 7 8 2 5 9 4, blocks of five rows. El Colegio de México, MX CM_FCE_0011_2654_2_3, PDF p. 32. targets/pesqueira1920/key.txt."},
@@ -10680,6 +10681,7 @@
   {"key": "k-greek-numeral-complement", "target": "barocci233", "how": "read unchanged", "note": "All 55 letters."},
   {"key": "k-dots-vowels", "target": "reims1269", "how": "read unchanged", "note": "First line of the couplet."},
   {"key": "k-medieval-next-letter-vowels", "target": "reims1269", "how": "read unchanged", "note": "Second line of the couplet."},
+  {"key": "k-monacgr288", "target": "monacgr288", "how": "rebuilt from", "note": "From the seven lines alone."},
   {"key": "k-iviron496", "target": "iviron496", "how": "rebuilt from", "note": "From the ciphertext alone: the only shift that gives words."},
   {"key": "k-sinaigr362", "target": "sinaigr362", "how": "rebuilt from", "note": "From the plain letters of the line itself."},
   {"key": "k-lasry-code97-1219-jul1918", "target": "stockholm1918", "how": "partial", "note": "w763 and w765 deciphered in part (82% and 78% of the code groups have a meaning); w735 gives one word; w2635, with the same indicator, is not deciphered, the additive of 2 July being unknown"},
@@ -18090,6 +18092,7 @@
   {"source": "s-cyphersolver", "key": "k-madrid1628"},
   {"source": "s-cyphersolver", "key": "k-vatgr308"},
   {"source": "s-cyphersolver", "key": "k-palgr385"},
+  {"source": "s-cyphersolver", "key": "k-monacgr288"},
   {"source": "s-cyphersolver", "key": "k-iviron496"},
   {"source": "s-cyphersolver", "key": "k-sinaigr362"},
   {"source": "s-lasry", "key": "k-lasry-code97-1219-jul1918"},

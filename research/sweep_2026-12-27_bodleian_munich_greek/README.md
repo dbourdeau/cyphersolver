@@ -28,7 +28,7 @@ For each book the flyleaves, f. 1r and the last written pages, seen on contact s
 
 ### Find: Munich Cod.graec. 288, last written page (bsb00049972, image 224)
 
-Paper book of medicine, ff. 1r-v remedies, ff. 2-92 John the Archiater, *Therapeutica* (Pinakes, Diktyon 44735: s. XV 3/4; Hardt: s. XIV, 104 ff.). The leaves after the text (images 217-224) carry later cursive Greek notes. On image 224, between two plain notes, stand **seven lines, 111 signs, 19 kinds**, in Greek letters and a few other signs that make no words. **Not read.**
+Paper book of medicine, ff. 1r-v remedies, ff. 2-92 John the Archiater, *Therapeutica* (Pinakes, Diktyon 44735: s. XV 3/4; Hardt: s. XIV, 104 ff.). The leaves after the text (images 217-224) carry later cursive Greek notes. On image 224, between two plain notes, stand **seven lines, 111 signs, 19 kinds**, in Greek letters and a few other signs that make no words. **Read in part on 28 Dec 2026: a household list in Greek spelled by ear, `targets/monacgr288/`.** The rest of this section is the state of 27 Dec; signs τ and ζ here are ι and ε there, "δτηζηS" is d? + ινενα.
 
 **My transcription**, made from the native scan (1703 x 2442 px, a microfilm copy) before the coordinator's was opened; every sign with its x position is in `codgraec288_transcription.tsv`. S = blob with a cup or tilde after it; A = arch with a loop at both feet; ( = tall open bracket; th = loop crossed by a backslash (cursive theta?); Q = odd sign; ~ = doubtful; [bl] = blot.
 
