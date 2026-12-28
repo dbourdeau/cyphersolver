@@ -1,0 +1,173 @@
+{
+ "schema_version": 1,
+ "target": "ruiz1916",
+ "title": "L. G. Ruiz, Veracruz, to Col. Salvador Herrejón, chief of the railway security force, part-cipher telegram, 12 November 1916",
+ "documents": [
+  {
+   "id": "t1",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/320, tomo I, PDF pp. 99-100",
+   "date": "12 November 1916",
+   "year": 1916,
+   "country": "Mexico",
+   "route": "Veracruz -> Mexico City",
+   "places": {
+    "from": "Veracruz",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 79,
+    "distinct": 27,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_320_1.pdf#page=99",
+    "image_quality": "good",
+    "notes": "Typed received telegram on two sheets, fully legible; 70 two-figure tokens across 10 interspersed runs."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Two-figure homophonic letter substitution (20-99, with homophones spaced by +/-3 or +/-6 within tens rows: 26/29=e, 36/39=a, 52/58=r, 72/78=s, 73/76/79=c) combined with five two-figure nomenclator word codes (<20: 07, 09, 12, 17, 19).",
+  "symbol_kind": "digits",
+  "word_division": "none",
+  "distinct_symbols": 27,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 5
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Catalogue #12999 notes no prior decipherment on the sheets or elsewhere.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Automated cryptanalysis and visual transcription from Memórica PDF scans.",
+  "tools": [
+   "Crib testing and homophone-structure analysis",
+   "Python bigram control script"
+  ],
+  "models": [
+   "Gemini"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "crib testing",
+    "repeat/pattern analysis"
+   ],
+   "what": "Anchored 'datos' (99.39.92.57.72) and 'acontecimientos' from clear Spanish context, uncovering all 22 letter codes (including +/-3/+/-6 homophones) and geographic stations Varas and Chichicaxtle.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "2,000 shuffled-key trials on the 65 letter tokens in control.py; real key strongly separates from null (p <= 0.0005).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "All 65 letter tokens (22 codes) recovered from ciphertext and Spanish context; 5 single-use nomenclator codes (<20) left open.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9367,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "pass",
+   "notes": "Passed docs/_replay.py --check (100% exact on all 65 letter tokens, 5 open codes, 0.0% unmarked), docs/_check_profile.py (0 unknown), and control.py."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry #12999.",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "note": "Transcription, homophonic key recovery, replay, control, reading, and translation.",
+    "date": "2026-12-28"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "t1",
+    "label": "Telegram from Veracruz, PDF pp. 99-100",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.9367,
+    "cipher_words": 12,
+    "holes": 5,
+    "cipher_markup": "⟦⟧",
+    "summary": "Report on the derailment of Interoceanic Railway Train No. 2 between Varas and Chichicaxtle and subsequent inquiry."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository; linked to Memórica México scans.",
+  "gaps": [
+   {
+    "item": "5 single-occurrence nomenclator codes (<20: 07, 09, 12, 17, 19)",
+    "blocker": "no-key-material",
+    "detail": "Each code appears once in the telegram; no external codebook or sibling message in this key was located in exp. XI/481.5/320."
+   }
+  ]
+ }
+}
