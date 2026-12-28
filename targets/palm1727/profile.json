@@ -101,9 +101,9 @@
    "claude-opus-5",
    "gemini-3"
   ],
-  "sessions": 2,
+  "sessions": 3,
   "first_date": "2026-09-21",
-  "last_date": "2026-12-24"
+  "last_date": "2026-12-28"
  },
  "solution": [
   {
@@ -206,7 +206,13 @@
    "what": "An AI agent compared the first three cipher lines of f. 16v on the published crop: all 43 numbers agree with ct.txt; three clear words corrected (seith, hier, kommt). The other 142 numbers were not compared; no person has checked them.",
    "result": "partial"
   },
-  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 181 tokens, 53 types, de-1740s order 4: reading -2.054 per letter; random keys -5.315 (z 9.7); key annealed onto shuffled ciphertext best -2.749 (mean -2.828, z 14.9); annealer on the real text -2.763. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 181 tokens, 53 types, de-1740s order 4: reading -2.054 per letter; random keys -5.315 (z 9.7); key annealed onto shuffled ciphertext best -2.749 (mean -2.828, z 14.9); annealer on the real text -2.763. Verdict: pass.", "result": "worked"},
+  {"date": "2026-12-28", "kind": "reading", "what": "Strict recount by the README word rule: 26 cipher words in reading.md, 4 holes ([474], se[799]nr, [432], [423]), 22 read (84.6%); 181 of 185 numbers. Under 40 words, so the short-text floor (at most 2 holes) applies; 4 holes do not meet it.", "result": "partial"},
+  {"date": "2026-12-28", "kind": "access", "what": "Listed DECODE R7916-R8048 (the keys of BL Add MS 32270) by their public metadata and downloaded, without login, the images of R7916-R7926, R7928, R7980 and the full-size R7927 pages. R7929 still has no images.", "result": "worked"},
+  {"date": "2026-12-28", "kind": "sibling key", "technique": ["key matching"], "what": "Compared the letter tables of every Imperial key on ff. 2-18 and f. 141 with R7927's (2=a, 4=b, 10=e, 23=n, 33=e, 40=r): R7916 (1=r, 2=c), R7920 Vienna-Hoffmann (2=b, 3=a, 4=z), R7921 Pentenried-Starhemberg (10=w, 21=l), R7922 Koenigsegg-Palm (French nomenclator), R7923 Palm-Koenigsegg worksheet, R7924 Vienna-Palm (letters 105-192, one-part vocabulary from 201: 342 Engelland, 431 Hannover, 492 Koenig), R7925 Emperor-Starhemberg (syllabary), R7926 Emperor-Palm (syllabary), R7928 (2=b, 10=i, 48=c), R7917-R7919 and R7980 (worksheets, 1000-2400 codes). None is this key.", "result": "failed"},
+  {"date": "2026-12-28", "kind": "transcription", "what": "Read the glosses on the full-size DECODE images P2 and P3. The pale hand (same ink as the letter) gives 23=n, 33=e, 9=u, 24=m, agreeing with the key; the darker hand's tall marks over 40, 10, 8 disagree. 474 and 799 carry the same small pale '2'-shaped mark over a bar (the shape of the u-bogen); 432, 423 and 380 are underlined. No value read from the marks; 799 is clearly written 799.", "result": "partial"},
+  {"date": "2026-12-28", "kind": "hypothesis", "technique": ["key-structure hypothesis", "contextual inference"], "what": "Key rebuild for the four codes: the letter homophones above 100 (124 a, 138 i, 170 e, 210 u, 230 e, 380 v) are out of alphabetical order, so the key has no one-part vocabulary and neighbouring numbers fix nothing; for 799, s e ? n r cannot spell seiner with any value (i gives seinr, ei seeinr, ine seinenr), so the word stays a hole.", "result": "failed"},
+  {"date": "2026-12-28", "kind": "crib", "technique": ["language-model scoring", "crib testing"], "what": "Scored candidate values in context with lang de-1740s (per letter): 799 no letter -3.17, i -3.23, iner/ine -3.29 (no decision); 474 er -2.61, der koenig -2.68; 432 hannover -2.70, wien -2.73; 423 engelland -2.85, hannover -2.98. Agrees with the historical guesses (George I, Hanover, England) but leaves them probable: holes under the read bar.", "result": "partial"}
  ],
  "outcome": {"validation": {"date": "2026-12-24", "model": "de-1740s", "file": "validation.tsv", "tokens": 181, "types": 53, "tokens_per_type": 3.42, "score": -2.054, "nulls": {"random keys": {"n": 200, "mean": -5.315, "sd": 0.337, "max": -4.499, "z": 9.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.828, "sd": 0.052, "max": -2.749, "z": 14.9, "p": 0.1429}}, "power": -2.763, "verdict": "pass", "notes": "claimed per-occurrence score -2.054; polyphony 0.0; 4 unread tokens left out; annealer on the real text from random keys reached -2.763"}, 
   "method": "key recovered from ciphertext-only",
@@ -235,22 +241,22 @@
    {
     "item": "Code 474 (line 4, 1 occurrence)",
     "blocker": "open-codes",
-    "detail": "Single-occurrence underlined nomenclator code before 'selbst ist'; historically King George I, needs key sheet or second occurrence."
+    "detail": "Single-occurrence code before 'selbst ist'; probably der Koenig / er (George I), not sure. 28 Dec 2026: no Imperial key in Add MS 32270 ff. 2-18 is this key; the key has no one-part order; LM gives probable values only. Needs Palm's key or a decipherment of the time (HHStA Vienna, or BL)."
    },
    {
     "item": "Code 799 (line 4, 1 occurrence)",
     "blocker": "open-codes",
-    "detail": "Single-occurrence underlined code inside se[799]nr ankunft; needs image check or key sheet."
+    "detail": "Single-occurrence code inside se[799]nr ankunft; checked on the full-size image (clearly 799); no value spells seiner (s e ? n r), so the word is a hole whatever 799 is. Needs the key or the BL 300 dpi images."
    },
    {
     "item": "Code 432 (line 8, 1 occurrence)",
     "blocker": "open-codes",
-    "detail": "Single-occurrence underlined nomenclator code for place of Countess Platen's death; historically Hanover (23 Jan 1726), needs key sheet."
+    "detail": "Single-occurrence code for the place of Countess Platen's death; probably Hanover (23 Jan 1726), not sure; R7924's 431 Hannover is an unrelated table. Needs Palm's key."
    },
    {
     "item": "Code 423 (line 11, 1 occurrence)",
     "blocker": "open-codes",
-    "detail": "Single-occurrence underlined nomenclator code in 'man um [423] in die aeusserste zerrittung und verderben zu bringen'; contextually England / the King, needs key sheet."
+    "detail": "Single-occurrence code in 'man um [423] in die aeusserste zerrittung und verderben zu bringen'; probably England (LM engelland) or the King, not sure. Needs Palm's key."
    }
   ],
   "texts": [
