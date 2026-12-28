@@ -1,0 +1,164 @@
+{
+ "schema_version": 1,
+ "target": "leon1917",
+ "title": "Col. Fernando de León G., Chihuahua, to Lt. Col. Luis Castro, Irapuato, telegram no. 1445, 21 December 1917",
+ "documents": [
+  {
+   "id": "t1",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/76, tomo V, PDF p. 257",
+   "date": "21 December 1917",
+   "year": 1917,
+   "country": "Mexico",
+   "route": "Chihuahua -> Irapuato, Guanajuato",
+   "places": {
+    "from": "Chihuahua",
+    "to": "Irapuato, Guanajuato"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 324,
+    "distinct": 36,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_76_5.pdf#page=257",
+    "image_quality": "good",
+    "notes": "Typed telegram No. 1445, 324 two-digit tokens across 9 runs (excluding crossed-out lines)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Plain-order numeric alphabet 01=a..26=z with 13 extra homophones above 26.",
+  "symbol_kind": "digits",
+  "word_division": "none",
+  "distinct_symbols": 36,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Catalogue #13007 notes no prior decipherment on the sheet or elsewhere.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Automated cryptanalysis and visual transcription from Memórica PDF scan.",
+  "tools": [
+   "Plain-alphabet + homophone recovery",
+   "Python bigram control script"
+  ],
+  "models": [
+   "Gemini"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ],
+   "what": "Applied 01=a..26=z and identified all 13 homophones above 26 (323/324 tokens exact).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "2,000 shuffled-key trials in control.py; real key strongly separates from null (p <= 0.0005).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Plain numeric alphabet plus 13 homophones recovered from ciphertext.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.997,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "pass",
+   "notes": "Passed docs/_replay.py --check (99.7% unit exact, 0% unmarked), docs/_check_profile.py, and control.py."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry #13007.",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "note": "Transcription, key recovery, replay, control, reading, and translation.",
+    "date": "2026-12-28"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "t1",
+    "label": "Telegram no. 1445, PDF p. 257",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.997,
+    "cipher_words": 57,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "Private errands from Chihuahua headquarters to Irapuato about goods brought from El Paso, a $100 check denominated in pesos instead of American gold, and an automobile."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository; linked to Memórica México scan."
+ }
+}
