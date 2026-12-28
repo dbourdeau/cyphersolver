@@ -68,14 +68,14 @@ Not counted as slips: in Memminger's reply a superfluous i after TSPUC and a str
 
 The Ingersoll telegram was copied twice: by the agent that decoded it, at full size, and blind by a second agent from the images alone before any decoding (doubts with all the shapes the ink allows, written before decoding). The Duncan and Wagner telegrams are given here as the blind second reader copied them, first shape throughout. Memminger's reply has one reader.
 
-- Ingersoll, first group, first letter: A (blind reader's first shape) or u (first reader). Two open strokes, the first taller. u gives *sell*; the key is COMPLETE VICTORY, established elsewhere, and the decipherment of the time has *sell*. Counted as read under the project's context rule; not counted in the image-only figure.
-- Ingersoll, CW (*of*): C or b, "really open" on the blind copy. C gives *of*; same reasoning; not counted in the image-only figure.
-- Ingersoll, other doubtful signs (I/J at the start of ICUHD... and IHJVP..., q/g, s/e/o in XHSKMP, h written over s): the first shape gives the word.
-- Duncan, group 10 (I, written over or blotted as e; i/e/c) and the g/q of groups 4 and 11: first shape used; the word in which the I stands (*bonds*) is mended in any case.
-- Wagner: the blind reader's first shapes (c/e, q/g, u/a, r/z distinctions explained in the copy) give every word except the two slips. The first reader at full size differed at nine letters (e.g. UGZOVWU for UQZOVWU), all at letters the blind copy lists as doubtful; the blind copy is used.
-- Memminger: struck letter after UXCRV (a v or t with a stroke through it); "2d" (?) struck through before the first group.
+- A/u (Ingersoll, first group, first letter) - read: u; checked: image, decode, transcription; A is the blind reader's first shape, u the first reader's. Two open strokes, the first taller. u gives *sell*; the key is COMPLETE VICTORY, established elsewhere, and the decipherment of the time has *sell*. Counted as read under the project's context rule; not counted in the image-only figure.
+- C/b (Ingersoll, CW, *of*) - read: C; checked: image, decode, transcription; "really open" on the blind copy. C gives *of*; same reasoning; not counted in the image-only figure.
+- I/J, q/g, s/e/o, h over s (Ingersoll, the start of ICUHD... and IHJVP..., XHSKMP) - read: the first shape; checked: image, decode, transcription; it gives the word.
+- i/e/c and g/q (Duncan, group 10, I written over or blotted as e; groups 4 and 11) - read: the first shape; checked: image, decode, transcription; the word in which the I stands (*bonds*) is mended in any case.
+- c/e, q/g, u/a, r/z (Wagner, throughout) - read: the blind reader's first shapes; checked: image, decode, transcription; the distinctions are explained in the copy. They give every word except the two slips. The first reader at full size differed at nine letters (e.g. UGZOVWU for UQZOVWU), all at letters the blind copy lists as doubtful; the blind copy is used.
+- v/t struck through (Memminger, after UXCRV) - read: struck, not counted; checked: image, decode; a v or t with a stroke through it; "2d" (?) struck through before the first group.
 
-**What the image-only figure rests on.** The 62 of 73 uses the blind first reader's rules for the Wagner and Duncan hands: q where the return stroke rises on the right of the stem and ends free, g where it loops left and crosses it; r a "2" with a pointed or round top, z one with a flat top bar. The independent checker did not find q and g reliably distinct at first look. If those shapes are treated as open, the image-only figure falls further (at least *danger*, *Welsman*, *in* and *the*); the key picks the transcription's shape in every such place.
+What the image-only figure rests on: the 62 of 73 uses the blind first reader's rules for the Wagner and Duncan hands: q where the return stroke rises on the right of the stem and ends free, g where it loops left and crosses it; r a "2" with a pointed or round top, z one with a flat top bar. The independent checker did not find q and g reliably distinct at first look. If those shapes are treated as open, the image-only figure falls further (at least *danger*, *Welsman*, *in* and *the*); the key picks the transcription's shape in every such place.
 
 ## Differences from the period copies
 

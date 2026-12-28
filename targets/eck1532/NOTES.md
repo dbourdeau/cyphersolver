@@ -1,6 +1,6 @@
 # eck1532: Leonhard von Eck to Philip of Hesse, Augsburg, 8 December 1532 (catalogue 563)
 
-Status: read in part, open avenues (two counts, see Second copy: 275 of 290 words by the rule fixed beforehand, 94.8 %; 278 of 290, 95.9 %, with a human reader's later look at three signs, which is also what the replay gives; 12 marked words, none unread). 48 cipher lines on f.140r-140v, 1,239 signs; homophonic key with nomenclator from the 1532 key sheet in the same file. Letters 1,230 of 1,239 units exact (99.3 %).
+Status: read, 278 of 290 words, 95.9 % (Daniel Bourdeau's decision, 28 Dec 2026; two counts, see Second copy: 275 of 290 words by the rule fixed beforehand, 94.8 %; 278, with a human reader's later look at three signs, which is also what the replay gives; 12 marked words, none unread). 48 cipher lines on f.140r-140v, 1,239 signs; homophonic key with nomenclator from the 1532 key sheet in the same file. Letters 1,230 of 1,239 units exact (99.3 %).
 
 ## What it is
 
@@ -121,7 +121,7 @@ Brice Dudout, with Claude agents. The key, the reading and the earlier transcrip
 - [ ] key-rebuild: one sign added (θ = s); the ll forms and the g-like e are open.
 - [x] retry: the doubtful signs were tried again in four blind image rounds; f140v.L06 and L11 were read again on 21 Dec 2026 and now read.
 
-## Open avenues
+## What could still move
 
 275 of 290 words by the rule fixed beforehand (94.8 %), 278 with the human reader's later look at the three g signs (95.9 %; the replay gives the same). The 12 marked words are single letters or short pieces; most are the clerk's own slips, which no better reading of the ink can remove. What could still move: a person's look at the colour scan for f140v.L14 (the last sign of alles) and f140v.L07 (whether In is ordinary writing); and Wille 1882, which may quote the letter.
 

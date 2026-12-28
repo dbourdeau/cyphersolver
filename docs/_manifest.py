@@ -424,9 +424,9 @@ PAGES = [
          blurb='The chancellor of Bavaria on peace with Ulrich of W&uuml;rttemberg and on resisting the election of King Ferdinand, which gives the Empire two heads. The key sheet of 17 December 1530 fits: 1,389 of 1,434 cipher words. Wille knew the April letter in 1882. Contributed by Jacob Houtrouw.',
          quote='And so are to have, and must have, two heads.',
          rights='Hessisches Staatsarchiv Marburg, Best. 3 Nr. 1448 and 1449 (images not reproduced); transcription and reading contributed by Jacob Houtrouw (issue #3836, CC BY 4.0)'),
-    dict(slug='eck1532', footer_date='December 2026', label='Eck to Philip of Hesse 1532', year='8 December 1532', y=1532.94, place='Augsburg &rarr; Philip of Hesse', st='partial', stt='key from adjacent plaintext &middot; partial',
+    dict(slug='eck1532', footer_date='December 2026', label='Eck to Philip of Hesse 1532', year='8 December 1532', y=1532.94, place='Augsburg &rarr; Philip of Hesse', st='solved', stt='key from adjacent plaintext',
          title='Leonhard von Eck to Philip of Hesse, 8 December 1532',
-         blurb='Two pages of drawn signs from the chancellor of Bavaria to the Landgrave of Hesse, deciphered in part with the key sheet and the clear copy kept in the same file: 278 of 290 words come out exactly as the key gives them. The Emperor is courting Bavaria, a French embassy has promised the money, the young prince of W&uuml;rttemberg has disappeared, and Philip must let no one know that Eck wrote. Contributed by William L. L. Williams V; key sheet cross-checked by Brice Dudout.',
+         blurb='Two pages of drawn signs from the chancellor of Bavaria to the Landgrave of Hesse, deciphered with the key sheet and the clear copy kept in the same file: 278 of 290 words come out exactly as the key gives them. The Emperor is courting Bavaria, a French embassy has promised the money, the young prince of W&uuml;rttemberg has disappeared, and Philip must let no one know that Eck wrote. Contributed by William L. L. Williams V; key sheet cross-checked by Brice Dudout.',
          quote='&ldquo;aber Bayern hat es abgeschlagen&rdquo;',
          rights='Hessisches Staatsarchiv Marburg, Best. 3 Nr. 1450, via Arcinsys Hessen (crops on the page); transcription, key table and reading by William L. L. Williams V with Google Gemini and Anthropic Claude (PRs #2804, #3018)'),
     dict(slug='augurelio1535', label='Weinmeister 1533', year='1533', y=1533.35, place='Hungary &rarr; the Dukes of Bavaria', st='partial', stt='read in part',
@@ -2594,6 +2594,11 @@ PAGES = [
          blurb='On the last page of a Greek volume of sermons somebody wrote two sentences in the usual numeral cipher: a prayer, and a count of the homilies in the book, which is right. Small clear letters above part of the note agree. No person has checked the reading.',
          quote='This book has forty-five homilies',
          rights='Oxford, Bodleian Libraries, MS. Barocci 233, f. 379v (image detail via Digital Bodleian, CC BY-NC 4.0)'),
+    dict(slug='iviron496', footer_date='December 2026', label='Arsenios signs in cipher, Iviron 496', year='25 January 1618', y=1618.07, place='Mount Athos, Iviron Monastery', st='solved', stt='key from the ciphertext',
+         title='Arsenios signs in cipher: a note of 1618 in an Athos manuscript (Iviron 496)',
+         blurb='A catalogue of 1900 printed thirty Greek letters from a book on Mount Athos with a question mark. Moved twelve places in the alphabet, they are a signature: Arsenios, hieromonk, from Veria. One letter is changed and the last two are not explained. The leaf was not seen, and no person has checked the reading.',
+         quote='Arsenios, hieromonk, from Veria',
+         rights='Sp. Lambros, Catalogue of the Greek Manuscripts on Mount Athos II (1900), p. 157, public domain, via the Internet Archive'),
     dict(slug='sinaigr362', footer_date='December 2026', label='Golden Rule in dots, Sinai gr. 362', year='undated (15th to 17th century?)', y=1550.6, place='Sinai, St Catherine&rsquo;s Monastery', st='solved', stt='key from adjacent plaintext',
          title='The Golden Rule in dots: a cipher note in a Sinai manuscript (gr. 362)',
          blurb='A line of Greek on a back flyleaf has a few letters replaced by dots. The plain letters around them give the key, and the verse is known in clear from a manuscript of 982: the Golden Rule. One torn sign stays open. No person has checked the reading.',
@@ -8803,5 +8808,6 @@ IMAGES['supplgrec223'] = ('supplgrec223_lead.jpg', 'The first riddle, lines 1 an
 IMAGES['supplgrec636'] = ('supplgrec636_fox.jpg', 'The remedy on f. 137r, with the animals in cipher', 'Biblioth&egrave;que nationale de France, Suppl&eacute;ment grec 636 f. 137r, via Gallica')
 IMAGES['termini321'] = ('termini321_notizie.jpg', 'The first report of 1879, with the 19 letters', 'Notizie degli Scavi di Antichit&agrave; 1879, p. 20, via the Internet Archive')
 IMAGES['barocci233'] = ('barocci233_note.jpg', 'The note on f. 379v, with contrast raised', 'Oxford, Bodleian Libraries, MS. Barocci 233, f. 379v, via Digital Bodleian (CC BY-NC 4.0)')
+IMAGES['iviron496'] = ('iviron496_lambros.jpg', 'The two cipher notes as printed by Lambros', 'Sp. Lambros, Catalogue of the Greek Manuscripts on Mount Athos II (1900), p. 157, via the Internet Archive (public domain)')
 IMAGES['sinaigr362'] = ('sinaigr362_signs.png', 'The six signs, redrawn', 'Drawn here from Library of Congress, Greek Manuscripts 362 (00279380034-ms), frame 0242')
 IMAGES['reims1269'] = ('reims1269_catalogue.jpg', 'The cipher lines as printed in 1904', 'Catalogue g&eacute;n&eacute;ral des manuscrits des biblioth&egrave;ques publiques de France XXXIX (1904), p. 367, via the Internet Archive')
