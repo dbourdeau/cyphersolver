@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "target": "hernandez1910",
+  "title": "General Juan A. Hernández, Chihuahua, to Vice-President Ramón Corral, telegram in \"Clave 3\" on the first rebels, 6 December 1910",
+  "documents": [
+    {
+      "id": "ahsedena-481-5-60-1-p125",
+      "read": "read",
+      "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.5/60, vol. 1, PDF p. 125",
+      "date": "6 December 1910",
+      "year": 1910,
+      "country": "Mexico",
+      "route": "Chihuahua -> Mexico City",
+      "places": {
+        "from": "Chihuahua",
+        "to": "Mexico City"
+      },
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Typed minuta (Número 658, marked Clave 3) with dot-separated two-digit numbers interleaved with clear Spanish; no contemporary decipherment."
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Memórica México (AHSEDENA exp. XI/481.5/60, vol. 1, PDF p. 125)",
+        "image_quality": "good"
+      },
+      "length": {
+        "tokens": 237,
+        "unit": "code groups",
+        "measured": true,
+        "file": "ciphertext.txt"
+      }
+    },
+    {
+      "id": "ahsedena-481-5-60-1-p192",
+      "read": "read",
+      "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.5/60, vol. 1, PDF p. 192",
+      "date": "8 December 1910",
+      "year": 1910,
+      "country": "Mexico",
+      "route": "Mexico City -> Chihuahua",
+      "places": {
+        "from": "Mexico City",
+        "to": "Chihuahua"
+      },
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Handwritten received telegram from Ramón Corral with two short hyphen-separated number runs carrying faint contemporary pencil glosses."
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Memórica México (AHSEDENA exp. XI/481.5/60, vol. 1, PDF p. 192)",
+        "image_quality": "good"
+      },
+      "length": {
+        "tokens": 20,
+        "unit": "code groups",
+        "measured": true,
+        "file": "ciphertext.txt"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Homophonic two-digit numerical substitution (Clave 3, numbers 10-99) structured as a 3-row x 30-column periodic table (period 30, three homophones per letter spaced by +30)",
+    "symbol_kind": "digits",
+    "distinct_symbols": 52,
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "diacritics": {
+      "used": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Not in DECODE, Cryptiana, Lasry WWI Cipher Repository, or Bernardo Montalvo's AHSEDENA index; catalogue #13043.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "known plaintext"
+    ],
+    "attack": "ciphertext-only",
+    "first_date": "2026-12-28",
+    "last_date": "2026-12-28",
+    "human_role": "Target selection and quality standards; AI agent visually transcribed scans, recovered the period-30 homophonic table, cross-checked against Corral's glossed reply on p. 192, and ran statistical and mechanical replay controls.",
+    "models": [
+      "Gemini (Antigravity)"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "Visually transcribed all 21 cipher runs (257 two-digit numbers: 237 on p. 125 and 20 on p. 192) from Memórica scans of exp. XI/481.5/60, vol. 1.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "solver",
+      "technique": [
+        "crib testing",
+        "repeat/pattern analysis"
+      ],
+      "what": "Recovered all 52 distinct two-digit cipher numbers and identified the underlying 3x30 periodic structure (homophones spaced by +30), corroborated 20/20 by the contemporary pencil glosses on Corral's reply (p. 192).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "control",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "5,000-trial permutation null control (control.py) on es-modern 4-gram LM: real = -1.701115 vs null mean = -5.012225 (sd = 0.349410, z = +9.48, 0/5,000 exceedances, p = 0.0002).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Mechanical replay (docs/_replay.py) reproduces all cipher words with 0.0% unmarked differences.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "52-entry homophonic key recovered from the 3x30 periodic structure and clear-Spanish context, confirmed 20/20 by contemporary pencil glosses on Corral's 8 Dec 1910 reply (p. 192).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "All 257 cipher numbers (52 distinct) mapped and all cipher words read; 0.0% unmarked differences in replay.json.",
+    "first_break": true,
+    "verification": [
+      "statistical test",
+      "key confirms"
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-28",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): transcription from AHSEDENA Memórica scans (pp. 125, 192), period-30 homophonic key recovery, reading, translation, control.py, and replay."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "ahsedena-481-5-60-1-p125",
+        "label": "6 Dec 1910, Gen. Juan A. Hernández to Ramón Corral (exp. XI/481.5/60, vol. 1, p. 125)",
+        "transcription": "ciphertext.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "es",
+        "state": "read",
+        "cipher_words": 43,
+        "holes": 0,
+        "summary": "Gen. Hernández reports from Chihuahua that rebels were given time to organize, consider themselves strong, and besieged and captured Ciudad Guerrero on 4 December; he has dispatched a 1,000-man column of all three arms to retake the town and notes Durango also has points held by rebels."
+      },
+      {
+        "doc": "ahsedena-481-5-60-1-p192",
+        "label": "8 Dec 1910, Ramón Corral to Gen. Juan A. Hernández (exp. XI/481.5/60, vol. 1, p. 192)",
+        "transcription": "ciphertext.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "es",
+        "state": "read",
+        "cipher_words": 3,
+        "holes": 0,
+        "summary": "Vice-President Corral acknowledges Hernández's report and says the local government will place the Rural Corps under his orders, asking to be notified of any difficulty so he can issue orders."
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "provenance": "contributed",
+    "fraction_read_unit": "words",
+    "validation": {
+      "date": "2026-12-28",
+      "model": "Spanish 4-gram LM (es-modern)",
+      "file": "decryption.txt",
+      "tokens": 257,
+      "types": 52,
+      "tokens_per_type": 4.942,
+      "score": -1.701115,
+      "nulls": {
+        "shuffled_52_numbers": {
+          "n": 5000,
+          "mean": -5.012225,
+          "sd": 0.34941,
+          "max": -3.867824,
+          "z": 9.48,
+          "p": 0.0002
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000-trial random permutation of the 52 two-digit number assignments in key.tsv (control.py): z = +9.48, 0/5,000 exceedances, p = 0.0002."
+    }
+  }
+}
