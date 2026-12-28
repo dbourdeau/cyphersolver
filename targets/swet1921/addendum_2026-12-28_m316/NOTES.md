@@ -1,6 +1,6 @@
 # SWET Addendum · NARA RG 59 M316 Roll 41 Frame 0873 (`#12674`)
 
-**Read in part under the existing parent SWET Russian table (`../key.tsv`) and Order `034` (`../pool.tsv`).**
+**Decoded, not read (49/107 literal words, 45.8%, below the 60% floor for `read in part` — matching No. 241 on the same sheet in `targets/swet1921/profile.json`) under the existing parent SWET Russian table (`../key.tsv`) and Order `034` (`../pool.tsv`).**
 
 ## Source and Relationship to Parent `swet1921`
 - **Archive**: NARA RG 59, Central Decimal File 861.00, Microfilm M316, Roll 41, Frame 0873 (`M316-041-0873.jpg`).
@@ -20,4 +20,4 @@
 
 ## Verification Summary
 - **Literal word count**: **49/107** estimated Russian words (45.79%), with **58** bracketed/emended holes and **0** unmarked differences under `docs/_replay.py --check`.
-- **Control test**: `control.py` compares Order `034` against 5,000 random width-27 column permutations using the existing parent `../key.tsv` table (this is a known-table permutation control, not a blind key recovery).
+- **Control test**: `control.py` compares Order `034` against 5,000 random width-27 column permutations using the existing parent `../key.tsv` table and a fixed Russian character-bigram model (`z = 6.09`, `0/5,000` exceedances; known-table permutation control, not a blind key recovery).
