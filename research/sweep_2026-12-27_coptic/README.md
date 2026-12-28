@@ -32,6 +32,8 @@ Work that became a target is written up in its own folder; this file records the
 | `cairobible218` | Cairo, Coptic Orthodox Patriarchate, Bible 218 (Luke and John in Amharic and Arabic, 1831), f. 247b, three lines of Ethiopic numerals without bars | key found from the signs: places in the Ethiopic alphabet. "This book is from Peter, patriarch of Egypt and Ethiopia"; about seven signs before it inked out |
 | `latin2819` | Paris, BnF Latin 2819 f. 84v, thirty red letters in a margin, "formule magique cryptographique" for the library (not Coptic) | not a cipher: a line of Old Occitan |
 | `abbadie96` | Paris, BnF, Éthiopien d'Abbadie 96, f. 2r, "speech of the scholars", a secret writing with its key (not Coptic) | read with the key on the page: consonants change places in pairs. Chain, Christ, virgin, bread, food; two short words open |
+| `abbadie59` | Paris, BnF, Éthiopien d'Abbadie 59, first page of the text, three lines at the foot (not Coptic) | read: the opening words of the book, written from right to left |
+| `enarya1840` | Paris, BnF, Éthiopien d'Abbadie 249, a scroll in an unknown script said to be a letter from Enarya, before 1841 (not Coptic) | not deciphered; the signs repeat far less than the Arabic letter in Oromo should |
 
 ## How the search was done
 
@@ -127,6 +129,8 @@ Work that became a target is written up in its own folder; this file records the
    - d'Abbadie 86, view 3: ten rows of charm signs with instructions in Amharic. d'Abbadie 95, view 3: the Lord's Prayer in Coptic in Ethiopic letters (d'Abbadie's own catalogue has it). Éthiopien 35, view 3: Arabic in Ethiopic letters, partly read. Not ciphers.
    - Not seen: d'Abbadie 82, 276, 279 and Éthiopien 32 (errors), 676, 690, 697.
 30. **The last unopened books** (28 Dec 2026, by contact sheet): 66 Cairo, 30 Mosul and one Jerusalem book, and BnF Copte 19, 61, 62, 91 and 153 whole. No cipher. Weak: CMA812 frame 229 right (a short group of unjoined strokes before the copyist's name), STC68-71 frame 265 right (clumsy Syriac letters), COP15-1 (one name).
+31. **The Enarya letter** (d'Abbadie 249; lead of item 29) was worked on the same day: `enarya1840`. The lithograph of 1842 is far clearer than the plate of 1987. Not deciphered; the signs hardly repeat; perhaps for show.
+   In the same collection, d'Abbadie 59 f. 9r (view 12) has, below the text, two faint rows of about eight and two clumsy signs, some of them like Ethiopic letters. Too few to read. The other faint notes at the page heads of that book (views 15, 25, 28, 34) are plain headings for the Sundays after Pentecost.
 
 ## Tested and closed without a reading
 
