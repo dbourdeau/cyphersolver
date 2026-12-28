@@ -154,13 +154,14 @@ NEW_PLACES = {
     'San Antonio': [29.424, -98.494], 'Austin': [30.267, -97.743], 'Chicago': [41.878, -87.630],  # augur1874
     'Gualdo Tadino': [43.230, 12.784], 'Pavia': [45.185, 9.155], 'Rimini': [44.060, 12.566], 'Pesaro': [43.910, 12.913],  # barbavara1447 (Sforza at Pesaro, 1447)
     'Cusago': [45.448, 9.035], 'Abbiategrasso': [45.398, 8.918],  # visconti1446, visconti1447 (the Duke's residences, 1446-47)
-    'Salamanca': [40.965, -5.664], 'Tordesillas': [41.500, -5.000], 'Worms': [49.632, 8.359], 'Bender': [46.83, 29.48], 'Estremoz': [38.844, -7.586],  # Dudout PRs, Oct 2026
+    'Salamanca': [40.965, -5.664], 'Tordesillas': [41.500, -5.000], 'Worms': [49.632, 8.359], 'Bender': [46.83, 29.48], 'Estremoz': [38.844, -7.586], 'Elvas': [38.881, -7.163],  # Dudout PRs, Oct 2026
     'Monte Estoril': [38.705, -9.397], 'Oran': [35.697, -0.633], 'Bussaco': [40.3775, -8.3692], 'Sintra': [38.7876, -9.3906],  # Portuguese royal telegrams 1903-10
     'Martinique': [14.602, -61.071],  # Fort-Royal (Fort-de-France), seat of the governor and intendant of the Windward Islands
     'Mexico City': [19.433, -99.133],  # US legation, Ellis 1836-39
     'Monterrey': [25.671, -100.309],  # Madero family, 1910 (madero1910)
     'Camargo': [26.316, -98.833],  # canales1878: Camargo, Tamaulipas, on the Rio Grande
     'Batavia': [-6.13, 106.81],  # batavia1800: Batavia (today Jakarta), seat of the Governor-General
+    'Buitenzorg': [-6.597, 106.8], 'Willemstad': [12.105, -68.933], 'Paramaribo': [5.852, -55.204],  # kolonien1872
     'Fürstenau': [49.664, 9.003],  # Schloss Fürstenau, Michelstadt (Odenwald)
     'Montevideo': [-34.906, -56.191],  # machain1878
     'Potsdam': [52.391, 13.065], 'Emmerich': [51.835, 6.245], 'Lyon': [45.764, 4.836], 'Prague': [50.088, 14.42], 'Breslau': [51.11, 17.03], 'Danzig': [54.35, 18.65],

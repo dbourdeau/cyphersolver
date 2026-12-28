@@ -1,6 +1,6 @@
 # MAJKOP radiogram no. 1, 22 November 1920, catalogue 7094
 
-Status: in progress. Key recovered (table from the key word MAJKOP, additive 164320 / 023461), message decoded and read in part: 11 exact words of 25 cipher words (44%); the opening, the place name, the second half and the names are open. The table, the additive and the first reading are by ragEWHeG (Maksym Sniezhko), issue #2169, 13 Dec 2026.
+Status: in progress. Key recovered (table from the key word MAJKOP, additive 164320 / 023461), message decoded and read in part: 13 exact words of 27 cipher words (48.1%); the opening, the place name, the second half and one name are open. The words нр and Журов were added by Tarruck Wheeler with Claude ([issue #4634](https://github.com/dbourdeau/cyphersolver/issues/4634), 28 Dec 2026). The table, the additive and the first reading are by ragEWHeG (Maksym Sniezhko), issue #2169, 13 Dec 2026.
 
 Central Military Archive of the Military Historical Bureau (CAW), Division II NDWP, I.301.8.655 part 4, PDF p. 75 (folio 434): Polish Second Army relay 3026 of 22 November 1920, 14:50, of a Soviet radiogram, heading in clear `9- ao do 1.- ac ur 1.- 38 gr 22 11 2211 1415 = majkop` (MAJKOP circled in red), Polish intercept no. 1668. 38 groups are announced and 37 printed, two of them with five digits. [Scan](https://web.archive.org/web/20200703143502id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_655_4.pdf#page=75) · [sources.tsv](sources.tsv) · [ciphertext.tsv](ciphertext.tsv) · catalogue [7094](https://cyphersolver.com/solve/7094.html)
 
@@ -23,9 +23,16 @@ Run `python replay.py`. All 109 readable pairs land in 01-29 (a random pair does
 - Row 4, `44489` and `24489`, five digits each - read: ?44489 (first digit lost) and 294489 (a 9 lost); checked: image, decode; both are the contributor's conjectures, made on one group each, and the decode of the other pairs of each group gives ад and ра. The repaired 294489 carries the end of рад|иоп: the word радио depends on it.
 - The decode's `воснком` for военком - read: pair 17 where 18 is meant; checked: decode; a one-digit slip by the sender or the operator, not corrected in decryption.tsv.
 
+## Readings added 28 Dec 2026 (issue #4634)
+
+- Groups 21 to 24 give мчк нрд евя тьд: *нр* (номер, "number") stands before девять, as in the headings of these radiograms. *мчк* stays open.
+- The last group, 355433, gives ов and then ф (pair 13) under 164320; it is the only group of the message that ends in 33. Read as о, в and a filler, the signature is Журов. Under this additive 33 can also be a letter, so the figures do not settle the ф: Журов rests on the name after военком, not on a rule. The ф is counted as one hole. (Brice Dudout's test in the same issue found no general rule that a final group in 33 holds two letters and a filler.)
+- Four one-figure changes the contributor proposes (287027 > 387027 нрт, 035090 > 095090 тчк, 065589 > 065389 уод, 266531 > 366531 инв) are not taken into the reading: the typing is clear on the scan, and each group has 21 to 32 other triples one figure away.
+- Count by the rule above (mean word 4.31 letters): 13 words read; holes 3, 1, 2, 1, 2, 4 and 1 for the ф, 14 in all; 13 of 27 (48.1%).
+
 ## Remaining gaps
 
-- The opening ткацада?бугдин, лр, тарканы, мчкнр, д?адробфцп, пронан, журов ф (14 holes) - blocker: too-short; names, abbreviations and numbers in a 111-letter message; the table is fixed and gives no other values, so only parallel traffic of the same key (the other MAJKOP messages, if they exist) could settle them.
+- The opening ткацада?бугдин, лр, тарканы, мчк, д?адробфцп, пронан, the ф after журов (14 holes) - blocker: too-short; names, abbreviations and numbers in a 111-letter message; the table is fixed and gives no other values, so only parallel traffic of the same key (the other MAJKOP messages, if they exist) could settle them.
 - The two five-digit groups and the lost digit of group 3 - blocker: illegible; no other copy of the radiogram is known; the Polish relay on p. 75 is the only witness found.
 - The rule of the table: the book's 13-table claim and the typo in the N = 6 line - blocker: workable; open CAW I.301.8.631 part 1 pp. 78-81 and compare tables with the rule.
 - Other MAJKOP-keyed traffic in the I.301.8.655 volumes - blocker: not-attempted.

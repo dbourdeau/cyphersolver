@@ -216,7 +216,7 @@ The class of each word is computed from its numbers (`verification/alignment-wie
 ## Remaining gaps
 
 - Persons and powers with a letter before the number (e.23, e.25, e.26, e.36, e.41, e.43, e.45, e.57, e.90 to e.93, e.110, e.111, b.31, b.34, b.40, b.42, u.78, u.80, u.91, u.105, u.138, u.148, O.49, O.106, O.111, O.112, O.114, O.126, O.160, J.47, J.110) and the man written 321.128.449.930 - blocker: workable; other pages with words above the numbers may name them.
-- The second code between `/:*` and `:/` - blocker: workable; words above such numbers stand in Wien 219, 220 and 234, and seventeen in Wien 245 and 253.
+- The second code between `/:*` and `:/` - blocker: workable; words above such numbers stand in Wien 219, 220 and 234, and seventeen in Wien 245 and 253. Wien 219 and 234 are leads 12908 and 12909: images 45 and 73 of Wien 219 (German) and image 21 of Wien 234 (French) have words above the numbers (Brice Dudout, 28 December 2026); whether these are the pages meant here is not known.
 - Numbers without a sure value: 281, 282, 352, 357, 397, 404, 506, 523, 567 with 1084, 628 with 278, 738, 774, 796, 819 with 827, 987 with 926 and 881, 999, 1108, 1142, 1150, 1173, 1424, 1556, 1701, 1792, 1793, 1871, 1938, 3091, 4143, 4300 and a few more; two values each for 785 and 1790 - blocker: workable; no sense found that fits the order.
 - The other images of the three volumes - blocker: workable; not seen.
 - Letters as received in Munich - blocker: needs-physical-access; not seen, may carry a decipherment.
