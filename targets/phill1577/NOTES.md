@@ -52,7 +52,7 @@ It is one sign for one letter: 36 signs, 16 values. It is not the reversed alpha
   The comparison was thought of after both were known. The copy splits ε into three shapes, π, κ and ν into two each, and gives η and μ one shape.
 - **No person has checked anything.**
 
-We ask the maintainers for a reader. We have not written a `reading_review` for our own work.
+The review of PR #4600 (AI agent, 28 Dec 2026) graded the text B. A person who reads late Greek is still wanted.
 
 ## Other places in the book
 

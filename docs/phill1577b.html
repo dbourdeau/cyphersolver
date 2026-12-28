@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A recipe in a vowel cipher in a Greek astrological book (Berlin, Phill. 1577)</title>
+<meta name="description" content="Three lines in a 15th-century Greek astrological book in Berlin hide a recipe against the stone by changing only the vowels. Key recovered from the ciphertext; 12 of 13 cipher words read. No person who reads Greek has checked it.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no"><span lang="grc" translate="no">λ θι θ ου′ ν</span><br><span lang="grc" translate="no">λ ι θ ο ν</span> (the stone)<br><span lang="grc" translate="no">η</span> = <span lang="grc" translate="no">α</span> &middot; <span lang="grc" translate="no">θι</span> = <span lang="grc" translate="no">ι</span> &middot; <span lang="grc" translate="no">ου</span> with a tall stroke (here <span lang="grc" translate="no">ου′</span>) = <span lang="grc" translate="no">ο</span></div>
+  <p class="kicker">Berlin, Phill. 1577 &middot; vowel cipher &middot; 15th-century book &middot; key recovered from the ciphertext alone</p>
+  <h1>A recipe in a vowel cipher in a Greek astrological book</h1>
+  <p class="sub">Someone wrote a remedy for the stone in a book of astrology and disguised the vowels. The recipe warns that its herb makes you dizzy.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; 12 of 13 cipher words</span></p>
+<dl>
+  <dt>The text</dt><dd>Three lines of Greek, partly in cipher. The writer is not known, and the date of the lines is not settled.</dd>
+  <dt>Where</dt><dd>Staatsbibliothek zu Berlin, <a href="https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN68424277X" rel="noopener">Ms. Phill. 1577</a> (gr. 173), f. 137v, scan 278. The book is an astrological one of the 15th century.</dd>
+  <dt>The cipher</dt><dd>The consonants are plain. Five signs stand for the vowels.</dd>
+  <dt>How the key was found</dt><dd>From the sense: with the consonants plain, the words can be recognised.</dd>
+  <dt>What it says</dt><dd>&ldquo;A little henbane root. But it makes one dizzy, and for that reason a little.&rdquo;</dd>
+  <dt>Warning</dt><dd><strong>This is a historical text, not a remedy. Henbane is poisonous.</strong></dd>
+  <dt>Still open</dt><dd>One word is only probable. No person who reads Greek has checked the text.</dd>
+  <dt>Credit</dt><dd>Brice Dudout, with Claude agents: signs, key and reading (<a href="https://github.com/dbourdeau/cyphersolver/pull/4600" rel="noopener">pull request #4600</a>). Daniel Bourdeau pointed to the book.</dd>
+</dl>
+</div>
+
+<h2 id="text"><span class="num">01</span> What it says</h2>
+<figure class="creveal" data-src="reveal/phill1577b.json"></figure>
+<p>Words in bold are in cipher. The word in braces is only probable. The spelling is the normal one; the writer spells by sound.</p>
+<blockquote lang="grc" translate="no"><p>Περὶ τοῦ θρίψαι <b>λίθον {δυσουρίας}, ἀπαράβατον· ὑοσκυάμου ῥίζιον ὀλίγον· πλὴν σκοτίζει</b>, καὶ <b>διὰ τοῦτο ὀλίγον· ἐξουρεῖ παρευθύς.</b></p></blockquote>
+<blockquote><p>On crushing <b>the stone of {dysuria}, unfailing: a little henbane root. But it makes one dizzy</b>, and <b>for that reason a little. He passes it in the urine at once.</b></p></blockquote>
+<p>Dysuria is painful or difficult urination. Henbane is a poisonous plant, and nothing here should be tried.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<div class="tw"><table>
+<thead><tr><th>Written</th><th>Means</th><th>Times</th></tr></thead>
+<tbody>
+<tr><td><span lang="grc" translate="no">η</span></td><td><span lang="grc" translate="no">α</span></td><td>8</td></tr>
+<tr><td><span lang="grc" translate="no">θι</span></td><td><span lang="grc" translate="no">ι</span>, and <span lang="grc" translate="no">η, υ, ει</span>, which sound the same</td><td>16</td></tr>
+<tr><td><span lang="grc" translate="no">ου</span> with a tall stroke</td><td><span lang="grc" translate="no">ο</span></td><td>10</td></tr>
+<tr><td>plain <span lang="grc" translate="no">ου</span></td><td><span lang="grc" translate="no">ου</span></td><td>4</td></tr>
+<tr><td>a sign like <span lang="grc" translate="no">ζ</span> with a foot</td><td><span lang="grc" translate="no">ε</span></td><td>2</td></tr>
+</tbody></table></div>
+<p>The invented signs on f. 73v of the same book are a different cipher, with <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/phill1577">its own notes</a>.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li><b>The test was not blind.</b> The AI model that copied the signs recognised the words while it copied them.</li>
+<li><b>The order of the five vowels wins only narrowly.</b> All 120 ways of giving the five values to the five signs were scored. The one used here comes first with &minus;2.38, against &minus;2.44 for the order that swaps the two rarest values.</li>
+<li><b>A second copy agrees.</b> Another AI agent copied the shapes without seeing the reading, though it guessed the opening words and &ldquo;stone&rdquo;. It found the same vowel signs. It warns that the two forms of <span lang="grc" translate="no">ου</span> may be one sign.</li>
+<li><b>One word is a hole.</b> In <span lang="grc" translate="no">δυσουρίας</span> the first letter is written over another, and letters are struck out.</li>
+<li><b>No person has checked it.</b> The review was by an AI model, which could not open the pages: the library&rsquo;s server refused its script.</li>
+</ul>
+<p>With 12 of 13 words, the text counts as read under this site&rsquo;s rule for texts of fewer than 40 cipher words, which allows two holes. Daniel Bourdeau decided this on 28 December 2026.</p>
+<p>Franz Boll printed the opening words in 1908 and wrote that he did not know the script. No reading or key was found in print, but the search was not complete: the DECODE database was not searched, and Alain Touwaide&rsquo;s catalogues of medical manuscripts and the collections of Greek recipes were not opened.</p>
+
+<h2 id="sources"><span class="num">04</span> Sources</h2>
+<ul>
+<li>Staatsbibliothek zu Berlin, Ms. Phill. 1577 (gr. 173), f. 137v: <a href="https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN68424277X" rel="noopener">digital library</a>, scan 278. The page is linked, not shown.</li>
+<li>Franz Boll, <i>Catalogus codicum astrologorum Graecorum</i> VII (1908), p. 58: <a href="https://archive.org/details/cataloguscodicu00bassgoog" rel="noopener">Internet Archive</a>.</li>
+</ul>
+<p class="muted">Signs, key, decoder, count and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/phill1577b">targets/phill1577b</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

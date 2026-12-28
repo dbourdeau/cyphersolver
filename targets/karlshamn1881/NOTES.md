@@ -124,9 +124,9 @@ unwrapped ö are the same.
 ## Escalation
 
 - [x] siblings: the full text of all Swedish papers at tidningar.kb.se was searched for this cipher and its neighbours (260 queries, 27-28 Dec 2026); no third Karlshamn notice was found. The library's machine text is poor, so short notices may be missed. Karlshamn issues around the two dates were not read page by page.
-- [ ] clear-pages: only the notices next to the two on the same pages were seen (on the crops); the other pages of the issues and the issues around them were not read for answers or names.
+- [n/a] clear-pages: could not be done at write-up (28 Dec 2026). The library's image service gives a placeholder for pp. 3 and 4 of 23 April 1881, its word search inside that issue answers 403, and its list of the paper's issues (526) has none from April or May of 1881 or 1882. Only the notices next to the two were seen (on the crops), so a reply or a clear copy in these or the neighbouring issues is not excluded.
 - [n/a] known-keys: no key needed; the rule was found from the letters.
-- [ ] print: only the one scan of each issue was seen; another copy of the issue would not differ in the setting, but a sharper scan would settle qå and Omf.
+- [x] print: web searches in Swedish and English for the notices and for cipher notices in Karlshamn found nothing (see Prior art; local histories not seen). Only the one scan of each issue was seen; another copy of the issue would not differ in the setting, but a sharper scan would settle qå and Omf.
 - [x] key-rebuild: complete; 24 of the 28 key letters occur in the words read. Cipher r, w and y never occur (the clear text has no q, v or x; v is written w), and cipher å only in *qå*; their values follow from the rule.
 - [x] retry: each slip was looked at again on enlarged crops; none is our misreading.
 

@@ -46,7 +46,7 @@ A plain θ is still θ (λίθον, παρευθύς).
 - **Second copy.** Another AI agent, a Claude Opus model, copied the lines by shape without seeing our reading. While copying it thought of "περὶ τοῦ θρίψαι" and "λίθον". It has the same forms for η, for θι, for the two ligatures and, in both places, for the sign of ε. It warns that the two ligatures may be one sign. It has the same weak places as we do.
 - **No person has checked anything.**
 
-We ask the maintainers for a reader. We have not written a `reading_review` for our own work.
+The review of PR #4600 (AI agent, 28 Dec 2026) graded the text A. A person who reads late Greek is still wanted.
 
 ## Transcription doubts
 

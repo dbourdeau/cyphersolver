@@ -37,15 +37,23 @@ Ten letters of the log do not fit (`slips.tsv`). At five places the log has *y* 
 
 ## Transcription doubts
 
-- FT 1140 group 3: *giyj* or *gsyj*. The second letter is typed over another; our first copy had *gsyj*. With *i* the key gives *Ausschiff-*.
-- FT 1132 group 26: *epyh*, the *e* typed over another letter; with *e* the key gives the *s* of *bis*.
-- FT 1132 group 19: *oomo* or *como*; the key confirms *oomo* (*Vier*).
+- second letter of FT 1140 group 3 (i or s) - read: i (*giyj*); checked: image, decode, transcription; it is typed over another letter, and our first copy had *gsyj*. With *i* the key gives *Ausschiff-*.
+- first letter of FT 1132 group 26 (e, typed over another letter) - read: e (*epyh*); checked: image, decode, transcription; with *e* the key gives the *s* of *bis*.
+- first letter of FT 1132 group 19 (o or c) - read: o (*oomo*); checked: image, decode, transcription; the key confirms it (*Vier*).
 
-The groups were read from the frames twice by AI agents for the catalogue and again by the finder. The frames were not opened again in the review. No person has checked the reading.
+The groups were read from the frames twice by AI agents for the catalogue and again by the finder. The frames were not opened in the review of the issue. For the write-up (28 December 2026) an AI agent opened frames 39 to 45 at reduced size and compared every group of both messages with the transcription: no difference. No person has checked the reading.
 
 ## Prior work
 
 None found: one web search, the catalogue, and the issues of this project. The file itself has no decipherment. A letter of the naval command of 15 March 1938 on the same roll (frame 39) speaks of these two messages and agrees with their content.
+
+## What the file says about the messages (frames 39 to 45, opened 28 December 2026)
+
+- Naval command (O.K.M.) to the commander off Spain, 15 March 1938 (frames 39-40): the *Baleares* was sunk "on 6.3. towards 0400". The news reached the O.K.M. only at 2100, later than the air ministry, the news agency D.N.B. and the foreign press. Point 5: the messages were enciphered by the officer responsible "mit falscher Steckerverbindung", with wrong plug connections, and U 35 had to be asked with FT 1605 to check them. FT 1910 is the answer (point 6).
+- The commander's answer, Palermo, 7 April 1938 (frames 42-43): the delay came from a copying error when the key papers were passed between U 35 and "Partner", and from bad weather, which forced U 35 to anchor in the roads.
+- The log (frames 44-45, times in MGZ): U 35 called at 1511; FT 1132 was understood at 1515 and FT 1140 at 1518. Kiel asked for a repeat, and had understood it at 1539.
+- **What this means for the key.** The six plugs found here are those that U 35 used. If the letter is right, they are not the ones laid down for that day. The letter does not say what was wrong. It may also be why FT 1910 does not open with this key; that is a guess and was not tested.
+- The text gives 0640 before the grid square, the letter "towards 0400"; the file does not explain the difference.
 
 ## Remaining gaps
 
