@@ -669,3 +669,14 @@ Thirty-five folders over about eight hours, oldest material first. Library books
 - **Still unswept:** codd. 501-1318 (Lang 2009, print only), codices not digitised beyond Meier's notes, inner leaves of the other 57 digitised books, the charter images.
 - Whaling journals on archive.org, second pass (`research/sweep_2026-12-27_whaling_journals`): 7 more journals opened, 5 of them paged in full; 0 rows. The machine text does not show digit codes, so only paging finds them. Left: 14 journals listed in the sweep's README, and the inner pages of the other 5,400 or so.
 - OPenn PACSCL Diaries (`research/sweep_2026-12-27_openn_diaries`): the descriptions of all 83 volumes searched, 10 volumes paged in full (1,735 images), one sampled; 0 rows. Left: 72 volumes not opened; the sweep's README names the ones to try first.
+
+## Mexican army archive, series XI/481.5 (27 Dec 2026, `sweep_2026-12-27_ahsedena_4815`)
+
+- **Done:** all 571 PDF volumes on Memórica México, screened by OCR; flagged pages viewed. 34 entries promoted, one per key (12902-12933, 13014, 13015). Most other cipher telegrams have a clear copy beside them, or are in Bernardo Montalvo’s index (Zenodo 10.5281/zenodo.25595075, 473 telegrams).
+- **Left:** OCR misses most handwritten pages, so handwritten cipher telegrams that nobody has listed can still be there. "Clave Tabasco" and "Vigésima Segunda", named by Montalvo, were not located.
+
+## Messages set aside for a key at hand (27 Dec 2026, `sweep_2026-12-27_held_recheck`)
+
+- **Done:** 80 entries promoted (12934-13013) and three leads reopened (1253, 10645, 11371). A key at hand no longer rules a message out; a known decipherment does.
+- **WWI Cipher Repository:** the General Staff entries 12028-12033, 12195-12199 were compared with its deciphered lists. Seven more were already read there and no longer count as open. The other World War I entries whose vetting used only the site’s undeciphered list still need this check.
+- **Left:** BnF fr. 3837 no. 15 (lead 2739) needs a reader in Paris.
