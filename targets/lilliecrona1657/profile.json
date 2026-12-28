@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "lilliecrona1657",
- "title": "Gustaf Lilliecrona at Czehryn (Chyhyryn) to Charles X Gustav, June-July 1657: Swedish 1-109 letter cipher on 20 pages, 92.8% of the words as written (Riksarkivet 40006078)",
+ "title": "Gustaf Lilliecrona at Czehryn (Chyhyryn) to Charles X Gustav, June-July 1657: Swedish 1-109 letter cipher on 20 pages, 81.9% of the words as written (Riksarkivet 40006078)",
  "documents": [
   {
    "id": "letters_069-110",
@@ -263,6 +263,15 @@
    ],
    "what": "Outside routes tried: the 1908 print (Arkhiv Yugo-Zapadnoi Rossii III:6, archive.org arhuzr_3_6): the metadata answers, the text file is on ia802808.us.archive.org and dn760107.eu.archive.org, both refused by this session's network allowlist; Riksarkivet IIIF (lbiiif.riksarkivet.se, manifest and images of 40006078) answered HTTP 503 Service Unavailable twice; DECODE (de-crypt.org) search asks for a login. No image re-check of the 89? and slip digits was possible.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Audit of the read words that rest on a group marked doubtful in the transcription (Kvant's `37?` marks; verification/qmarks_2026-12-28.tsv). 117 read words contain such a group. For each, every code one digit away from the doubtful group was put in its place: in no word did all of them give the same word; in 13 words one also gives another word of the text. 8 words keep their reading because only the written value gives a word and the duplicate page has the same word at the aligned place with no doubtful group (conference 069|11, emot 071|13, chamen and fält 075|11, wåld 092|6, stor and förbitterheet 092|8, man 092|17); 109 words depend on the doubtful group with no second copy, and the image check was blocked (Riksarkivet IIIF 503), so they are holes (README word rule: a probable word is a hole). Count 926 of 998 -> 817 of 998 (81.9%).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -307,9 +316,9 @@
    "key recovered"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading.txt: 926 of 998 cipher words stand whole with the key and the transcription (92.8%, strict recount and sibling-key check of 28 Dec 2026; 928 of 999 before); on the older base of 1,075 words, which counts groups of nulls as words, 926 of 1,075 (86.1%). reading.md also corrects 54 words with one wrong letter (980 of 998, 98.2%); those corrections rest on the sense and are not counted.",
+  "fraction_read_source": "reading.txt: 817 of 998 cipher words stand whole with the key and the transcription (81.9%, after the doubtful-digit audit of 28 Dec 2026, which made 109 words that rest on a group marked doubtful holes; 926 of 998 after the strict recount and sibling-key check the same day, 928 of 999 before); on the older base of 1,075 words, which counts groups of nulls as words, 817 of 1,075 (76.0%). reading.md also corrects 54 words with one wrong letter (980 of 998, 98.2%); those corrections rest on the sense and are not counted.",
   "fraction_read_unit": "words",
-  "fraction_read": 0.928,
+  "fraction_read": 0.819,
   "verification": [
    "contemporary decipherment",
    "statistical test"
@@ -347,7 +356,12 @@
    {
     "item": "54 one-digit scribal slips by Lilliecrona (counted as *words in strict zero-emendation reading.txt, normalized in reading.md), and behygat (091|V1, 48 = y) and vnderånigheet (091|H19, 52 = NULL), which became holes in the sibling-key check of 28 Dec 2026",
     "blocker": "no-key-material",
-    "detail": "The one-digit rule (README) needs the actual surviving key of the period; none is known: the sibling tables (cantersten1648, kock1655, adolfjohan1657) are rebuilt from glosses, not surviving keys (searched 28 Dec 2026). An unhedged chancery gloss gives the intended word for 16 of these words; not counted (marked letters are holes). The image check of the digits and of the two 89? groups (här 105|16, ähr 110|12) could not be repeated on 28 Dec 2026: lbiiif.riksarkivet.se answered 503."
+    "detail": "Decision of 28 Dec 2026 (session, under the maintainer's delegation of 20 Dec): a slip on the original form stays a hole whatever the gloss or the print says; the 16 gloss words and the 7 print words are recorded as the intended words, not counted. The one-digit rule (README) needs the actual surviving key of the period; none is known: the sibling tables (cantersten1648, kock1655, adolfjohan1657) are rebuilt from glosses, not surviving keys (searched 28 Dec 2026). An unhedged chancery gloss gives the intended word for 16 of these words; not counted (marked letters are holes). The image check of the digits and of the two 89? groups (här 105|16, ähr 110|12) could not be repeated on 28 Dec 2026: lbiiif.riksarkivet.se answered 503."
+   },
+   {
+    "item": "109 words that rest on a group marked doubtful in the transcription (Kvant's ? marks), each listed in verification/qmarks_2026-12-28.tsv; they read as Swedish with the digit as written, but another digit gives another word",
+    "blocker": "illegible",
+    "detail": "The transcriber marked the groups as not certainly legible; no second copy settles them (the 8 that a duplicate page settles stay read). The image re-check at full resolution is the open route: lbiiif.riksarkivet.se answered 503 on 28 Dec 2026."
    }
   ],
   "texts": [
@@ -361,15 +375,15 @@
     "language": "sv",
     "state": "read in part",
     "cipher_words": 998,
-    "holes": 72,
-    "read_share": 0.928,
+    "holes": 181,
+    "read_share": 0.819,
     "summary": "Twenty pages of Swedish diplomatic despatches from Gustaf Lilliecrona at Bohdan Chmielnicki's headquarters in Czehryn (June-July 1657) reporting on Cossack-Swedish-Transylvanian negotiations, Gotthard Vellingk's proposals, Chancellor Wyhowski, Prince Rákóczi's defeat near Międzybóż and Vinnytsia, Tatar and Muscovite envoys, and Cossack grievances.",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #4321 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-26",
-     "note": "Connected Swedish on most pages, broken by the clear text between the runs. 928 of 999 words stood whole at this review (926 of 998 after the strict recount of 28 Dec 2026); 54 more are corrected by sense in reading.md."
+     "note": "Connected Swedish on most pages, broken by the clear text between the runs. 928 of 999 words stood whole at this review (926 of 998 after the strict recount of 28 Dec 2026, 817 of 998 after the doubtful-digit audit the same day); 54 more are corrected by sense in reading.md."
     }
    }
   ],

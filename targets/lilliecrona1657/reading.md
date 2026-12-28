@@ -1,6 +1,6 @@
 # Gustaf Lilliecrona i Czehryn till Karl X Gustav, juni–juli 1657 (Riksarkivet 40006078)
 
-In this text 54 words with one wrong letter are corrected by the sense without a mark. The words exactly as deciphered are in `reading.txt`, where each of them has a star. Two words that the sibling-key check of 28 Dec 2026 made holes are marked: [?behagat] (091 V1, 48 = y) and vnder[d]ånigheet (091 H19, 52 = NULL).
+In this text 54 words with one wrong letter are corrected by the sense without a mark. The words exactly as deciphered are in `reading.txt`, where each of them has a star. Two words that the sibling-key check of 28 Dec 2026 made holes are marked: [?behagat] (091 V1, 48 = y) and vnder[d]ånigheet (091 H19, 52 = NULL). 28 Dec 2026: 109 further words rest on a group marked doubtful in the transcription and are holes in `reading.txt` (`verification/qmarks_2026-12-28.tsv`); they are left unmarked here.
 
 ## Bild 069
 
