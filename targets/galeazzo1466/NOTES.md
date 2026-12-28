@@ -32,9 +32,11 @@ No. 186 of the same box has another key and stands in `targets/panigarola1466` (
 - With these, no. 149 scores -562.88 with the same reading.
 
 ## Transcription doubts
-- No. 149: the numeral of the date of her letter (*iiij*?) and the clear word before the first long cipher passage (*che*, or *ne*).
-- *soni* (line 6) is what the signs give; we do not know the word here and did not correct it.
-- One reader; no blind second transcription.
+- numeral of the date of her letter (clear text) - read: *iiij*?; checked: image (the contributor's one reading, not opened again at the merge), decode; stays open.
+- clear word before the first long cipher passage - read: *che*, or *ne*; checked: image (the contributor's one reading, not opened again at the merge), decode; stays open.
+- *soni* (line 6) - read: soni, as the signs give it; checked: image (the contributor's one reading, not opened again at the merge), decode; we do not know the word here and did not correct it.
+
+One reader; no blind second transcription.
 
 ## Content and date
 Francesco Sforza was raising more troops for France early in 1466 (P. Ghinzoni, "Spedizione sforzesca in Francia (1465-1466)", *Archivio storico lombardo* 17, 1890, p. 344). The letter fits that: the unread sign `ff` stands where a word such as "men" is expected. This is an inference; the sign is not counted as read.
