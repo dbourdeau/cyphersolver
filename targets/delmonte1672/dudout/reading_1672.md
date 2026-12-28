@@ -9,21 +9,22 @@ them is given only as far as our transcriber noted it (the words before and afte
 not a full transcription of the letters. `…` marks clear text we did not transcribe.
 
 Marks: **bold** = cipher, read with the period table of t. 10 f. 261r and the nomenclator of f. 259r; `{…}` probable;
-`‹…›` unresolved; `[?…]` = a word whose digits the two copies read differently, or that either copy doubts
-(collation with the blind second copy of 28 Dec 2026, `verification/blind_copy_2026-12-28/COLLATION.md`; f. 133 has
+`‹…›` unresolved; `[?…]` = a word with a digit that the three blind copies leave unsettled (the first two differ or
+one doubts, and the third does not make two of three agree undoubted; collations of 28 Dec 2026,
+`verification/blind_copy_2026-12-28/COLLATION.md` and `verification/blind_copy3_2026-12-28/COLLATION3.md`; f. 133 has
 one copy only); *italic* = clear in the letter. No word is restored by sense alone.
 
 ## f. 110, 6 August 1672 (view 128)
 
-*… in ordine* **alle gioie** *per magg. sicurezza …* *fossero* **[?consegnate] all'Internunzio [?di] [?Bruxelles]** *nelle mani
+*… in ordine* **alle gioie** *per magg. sicurezza …* *fossero* **consegnate all'Internunzio [?di] [?Bruxelles]** *nelle mani
 del quale sariano* **state più sicure** *in caso di* **turbolenze nella Fiandra** *… et il med.°* **prelato** *potrà poi*
 **recarmele** *nel suo ritorno à Roma … se sarà aggiustato* **il Texeira** *come … questo fastidio* **di portarmele**
-*come vi haveo ordinato. … Intorno* **alla [?visita] dell'Ambasciatore di Francia** *il sig. card. … presa di non*
-**visitarlo** *senza ricever* **da [?lui] [?la] [?mano]** *e intieramente …*
+*come vi haveo ordinato. … Intorno* **alla visita dell'Ambasciatore di Francia** *il sig. card. … presa di non*
+**visitarlo** *senza ricever* **da lui [?la] mano** *e intieramente …*
 
 ## f. 113, copy of the letter of 16 July 1672 (view 131)
 
-*… (tras)portarle* **in [?Anversa]** *non posso … temere* **che la Fiandra** *ancora … ridotta* **l'{Hollanda}** *io vorrei …
+*… (tras)portarle* **in Anversa** *non posso … temere* **che la Fiandra** *ancora … ridotta* **l'{Hollanda}** *io vorrei …
 consegnarle* **[?all'Internunzio] [?di] Bru{xe}lles** *in un scrignetto (blind copy: cofanetto) … di quelle di* **[?e] prelato** *che esser un* **ministro**
 *publico* **ecclesiastico** *sarà … nel suo ritorno* **a Roma** *portarsi (blind copy: portarli) … portar***{mele}** *con ogni sicurezza …*
 
@@ -49,25 +50,34 @@ readings of the hand). The clear word after run 7 is *per impedire*, so the stra
 
 ## Count (cipher words only; a word partly in clear, like *portar***{mele}**, counts once)
 
-| letter | cipher words | sure | two copies differ or doubt | probable | unresolved | sure share |
+| letter | cipher words | sure | copies leave a digit unsettled | probable | unresolved | sure share |
 |---|---|---|---|---|---|---|
-| f. 110, 6 Aug | 28 | 21 | 7 | 0 | 0 | 0.750 |
-| f. 113, copy of 16 Jul | 16 | 9 | 4 | 3 | 0 | 0.563 |
+| f. 110, 6 Aug | 28 | 25 | 3 | 0 | 0 | 0.893 |
+| f. 113, copy of 16 Jul | 16 | 10 | 3 | 3 | 0 | 0.625 |
 | f. 130v, Oct | 8 | 6 | 1 | 1 | 0 | 0.750 |
 | f. 133, 8 Oct (one copy) | 18 | 13 | - | 4 | 1 | 0.722 |
-| **all four** | **70** | **49** | **12** | **8** | **1** | **0.700** |
+| **all four** | **70** | **54** | **7** | **8** | **1** | **0.771** |
 
 Since the collation with the blind second copy of 28 Dec 2026 (`verification/blind_copy_2026-12-28/COLLATION.md`):
 61 of 70 (0.871) before it. A word is sure only if both copies agree on every digit of its groups and neither doubts
 one; 12 words became holes (`[?…]` above). The blind copy agrees with neither correction made after the measurement,
 so {mele} and {temer} stay probable. f. 133 has one copy only (not collated), a disclosed limitation.
 
-With the probable words, and the 12 words of the collation as the first copy reads them: 69 of 70 (0.986; 68 of 70
+Since the third blind copy of 28 Dec 2026 (`verification/blind_copy3_2026-12-28/COLLATION3.md`; 49 of 70 before it):
+by the maintainer decision of 28 Dec 2026 (NOTES.md), a digit the first two copies read differently or that one of
+them doubts is settled when the third copy reads it undoubted and agrees with an undoubted reading of one of the two,
+so that two of three copies agree undoubted. 5 of the 12 words are settled that way (f. 110 consegnate, visita, lui,
+mano; f. 113 Anversa); 7 stay holes. The third copy writes no 1 before 9142691 on f. 113 (so two copies are now
+against {mele}) and writes the third 1 before 1159 on f. 130v that {temer} needs, but there both other copies doubt
+that stroke, so it stays unsettled. If one remark of the third copy (a dotted 1 on f. 113 run 4) is not counted as a
+doubt, f. 113 *di* is settled too: 55 of 70 (0.786).
+
+With the probable words, and the 7 words of the collations as the first copy reads them: 69 of 70 (0.986; 68 of 70
 before name 221 was read as probable on 24 Dec 2026, second round). 380 characters are deciphered (467 digits).
 
 ## The 8 probable words and the 1 unresolved word
 
-The 12 words that the collation of 28 Dec 2026 made holes are listed in `verification/blind_copy_2026-12-28/COLLATION.md` (section Words).
+The 7 words that the collations of 28 Dec 2026 leave holes are listed in `verification/blind_copy3_2026-12-28/COLLATION3.md` (section Words; the 12 of the two-copy collation in `verification/blind_copy_2026-12-28/COLLATION.md`).
 
 | where | word | why it is not sure |
 |---|---|---|

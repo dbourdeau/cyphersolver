@@ -1,15 +1,15 @@
 # Queen Christina to the marquis del Monte and Texeira, Rome, 16 July - 8 October 1672 (Montpellier H 258 t. 9; catalogue 1172)
 
-Status: in progress (28 Dec 2026). Read with the period key found in the same collection. 70 cipher words: **49 sure**
-(0.700) by the two-copy rule after a blind second copy of ff. 110, 113 and 130v (28 Dec 2026, below); 61 sure (0.871)
-before it. By letter: f. 110 21/28, f. 113 9/16, f. 130v 6/8 (read under the short-text floor), f. 133 13/18 (one copy,
-not collated). The 12 words that became holes rest on digits the two copies read differently or that either doubts;
-they are workable (a third blind copy, or a person on the Foli@ images, can settle them). Under 80% overall and with
-f. 113 under 60%, the target meets no tier: the write-up (docs/delmonte1672.html and its ledger rows) was withdrawn on
-28 Dec 2026, as trevino1878's was on 27 Dec, and catalogue entry 1172 restored; it comes back when the target reaches
-a tier. The pre-registered lexical test **failed** (0.505 against a bar of 0.567). Brice Dudout, with Claude agents;
+Status: in progress (28 Dec 2026). Read with the period key found in the same collection. 70 cipher words: **54 sure**
+(0.771) after a blind third copy of ff. 110, 113 and 130v and the two-of-three rule (maintainer decision of 28 Dec
+2026, below); 49 (0.700) by the two-copy rule after the blind second copy, 61 (0.871) before it. By letter: f. 110
+25/28, f. 113 10/16, f. 130v 6/8 (read under the short-text floor), f. 133 13/18 (one copy, not collated). 7 words rest
+on digits the three copies leave unsettled; 4 of them are workable (a fourth blind copy or a person on the Foli@
+images). Under 80% overall, the target meets no tier: the write-up (docs/delmonte1672.html and its ledger rows) was
+withdrawn on 28 Dec 2026, as trevino1878's was on 27 Dec, and catalogue entry 1172 restored; it comes back when the
+target reaches a tier. The pre-registered lexical test **failed** (0.505 against a bar of 0.567). Brice Dudout, with Claude agents;
 written up 15 Dec 2026 as asked in issue #1135 (withdrawn 28 Dec 2026); escalation pass by this project, two rounds
-(27 and 28 Dec 2026), and the blind second copy with its collation (28 Dec 2026) (below).
+(27 and 28 Dec 2026), and the blind second and third copies with their collations (28 Dec 2026) (below).
 
 ## Sources
 
@@ -85,16 +85,17 @@ the words they give are marked probable.
 - 04202811110788 (f. 133, run 7) - read: 04 202 81 111 07 88 = con Francia amici ‹de›; checked: image (view 151, second round of 28 Dec 2026, by an agent that knew the reading: the digits are as transcribed), decode, the null-after-name rule (the only rule-keeping parse, 04 202 81 11 107 88, needs a name 107 that the table does not have), the clear text (followed by "per impedire tutti li pregiuditij"). "de" unresolved; likeliest a slip of the writer, 07 for the null 87 that follows 111 in run 5.
 - Struck-out run (f. 130v, run 1) - read: struck "agli nemici" replaced by 111 82 written above the line; checked: image, decode; the final form is transcribed.
 
-- the 27 digits of ff. 110, 113 and 130v that the blind second copy of 28 Dec 2026 reads differently (3) or that either copy doubts (24) (`verification/blind_copy_2026-12-28/COLLATION.md`) - read: as the first copy, with the blind reading recorded; checked: image (both copies, made blind to the key), decode, independent transcription; not settled by a look made with the decode in view; their 12 words are holes (f. 110 consegnate, di, Bruxelles, visita, lui, la, mano; f. 113 Anversa, all'Internunzio, di, e; f. 130v et).
+- the 27 digits of ff. 110, 113 and 130v that the blind second copy of 28 Dec 2026 reads differently (3) or that either copy doubts (24) (`verification/blind_copy_2026-12-28/COLLATION.md`), and the 2 digits the third copy has more - read: as the first copy, with the blind readings recorded; checked: image (three copies, made blind to the key), decode, independent transcription, three-way collation (`verification/blind_copy3_2026-12-28/COLLATION3.md`); not settled by a look made with the decode in view; 17 are settled two of three (5 words become sure: f. 110 consegnate, visita, lui, mano; f. 113 Anversa), 11 places stay unsettled and their 7 words are holes (f. 110 di, Bruxelles, la; f. 113 all'Internunzio, di, e; f. 130v et).
 ## Remaining gaps
 
-- Nomenclator 221 (f. 113, run 3), now probable {Hollanda}: on the table image (Foli@ 3634 view 260, looked at in the second round of 28 Dec 2026) the first letters are in the gutter of the microfilm; place in the list and the clear text ("alle quali si è ridotta l'[221]", Amsterdam named in the same letter, July 1672) point to Hollanda. Why 212 also ends "-olanda" is not explained (out of order, a struck entry under it). Stays probable - blocker: needs-physical-access (the original volume at Montpellier, BU historique de médecine, H 258 t. 10 f. 259r, where the gutter of the microfilm may show the first letters). The blind second copy of 28 Dec 2026 reads the entry "[..]rlanda" (r before -landa), which does not support the l; stays probable at most.
+- Nomenclator 221 (f. 113, run 3), now probable {Hollanda}: on the table image (Foli@ 3634 view 260, looked at in the second round of 28 Dec 2026) the first letters are in the gutter of the microfilm; place in the list and the clear text ("alle quali si è ridotta l'[221]", Amsterdam named in the same letter, July 1672) point to Hollanda. Why 212 also ends "-olanda" is not explained (out of order, a struck entry under it). Stays probable - blocker: needs-physical-access (the original volume at Montpellier, BU historique de médecine, H 258 t. 10 f. 259r, where the gutter of the microfilm may show the first letters). The blind second copy of 28 Dec 2026 reads the entry "[..]rlanda" (r before -landa), which does not support the l; the third copy reads "[..]rlanda (or [..]landa)"; unsettled, stays probable at most.
 - "de" (07 88) at the end of f. 133 ("aiutateci anche con Francia amici de per impedire tutti li pregiuditij"). Tried in the second round of 28 Dec 2026: the image (view 151) confirms the digits; the clear text, now transcribed in full (`dudout/reading_1672.md`), does not take it; the one parse that keeps the null-after-name rule (11 107) needs a name 107 that the table image does not have. Likeliest a writer's slip, 07 for the null 87 (as in run 5, 111 87); not counted as read - blocker: no-key-material (only a decipherment of the time, or del Monte's reply quoting the passage, could settle a slip in the original; none is in H 258 t. 9).
-- The two digit corrections made after the measurement by the main agent, who was not blind ({mele}, {temer}) - blocker: workable; the blind second copy of 28 Dec 2026 (an agent with no key) supports neither: it reads 9142691 after a clear *portarli* (no 1 for 19 14 26 91 = mele) and 11591191 45 on f. 130v (no third 1 and no 9 for 11 15 91 19 14 5[9] = temer), doubting the first 1 after the strike and digits lost at the gutter. Both stay probable. What would settle them: a person reading f. 113 run 9 and f. 130v lines 3-4 on the images (t. 9 views 131 and 149), or the original at Montpellier for the gutter of f. 130v.
-- 12 words of ff. 110, 113 and 130v where the two copies of the digits differ or either doubts a digit (blind second copy of 28 Dec 2026, `verification/blind_copy_2026-12-28/COLLATION.md`): f. 110 *consegnate*, *di*, *Bruxelles*, *visita*, *lui*, *la*, *mano*; f. 113 *Anversa*, *all'Internunzio*, *di*, *e*; f. 130v *et* - blocker: workable; a third blind copy of the 27 digits (made without the key, the decodes or the readings), or a person reading them on the Foli@ images (t. 9 views 128, 131, 149), would settle them; nothing outside the images is needed. Not to be settled by a look made with the decode in view. Up to 12 words (f. 110 up to 7, f. 113 up to 4, which would bring it from 9 to 13 of 16).
+- The two digit corrections made after the measurement by the main agent, who was not blind ({mele}, {temer}). {mele}: the second and third blind copies both write 9142691 after the clear word with no 1 before it, so two of three copies are against the correction; the run as written (91 42 691) does not decode - blocker: no-key-material (the copy has no 1 there; only another copy of the 16 July letter could give the intended digits, and none is in H 258 t. 9). {temer}: the third copy writes the third 1 before 1159 that the correction needs (11159119145), but the first two copies doubt that stroke, so it is unsettled; the 9 it needs is in the binding in all three - blocker: needs-physical-access (the original at Montpellier, H 258 t. 9 f. 130v, for the stroke and the gutter). Both stay probable.
+- 4 words where the three blind copies split and no two agree undoubted (`verification/blind_copy3_2026-12-28/COLLATION3.md`): f. 110 *Bruxelles* (run 2, the dotted 1 between 7 and 9: A 1 doubted, B none, C 1), *la* (run 11, the fourth 4 of 454454: A and B doubt, C does not); f. 113 *di* (run 4, the second 1 of 4411: C's dotted 1; settled if that remark is not counted, `collate3.py --lenient`), *e* (run 5: the 1 is settled against the first copy, B and C read a colon, and whether the 9 before it is a digit or the q of "q:" is split, A 9, C q, B doubting) - blocker: workable; a fourth blind copy of these places, made without the key, the decodes or the readings, or a person reading them on the Foli@ images (t. 9 views 128, 131), would settle them; not to be settled by a look made with the decode in view. Up to 4 words (f. 110 to 27 of 28, f. 113 to 12 of 16 if *e* proves a cipher word): 58 of 70 (0.829) at most.
+- 3 words whose digits all three blind copies doubt: f. 110 *di* (run 2, the 1 of "10", a hook, "lo", "io"), f. 113 *all'Internunzio* (run 4, the blotted 4 after 629), f. 130v *et* (run 1, the 1 at the end of the strike, and the third 1 that only the third copy writes) - blocker: needs-physical-access (the scan of the microfilm does not resolve them for three independent readers; the original volume at Montpellier, H 258 t. 9, ff. 110r, 113r, 130v).
 - f. 133 (18 words, 13 sure) has one copy of the digits only - blocker: workable; a blind second copy of view 151 was not asked for on 28 Dec 2026. Not a hole: README Conventions have no two-copy rule, and as on trevino1878 and seggerde1540 the rule is applied only where a second copy exists (a disclosed limitation).
 - Nomenclator 420 Religione Cattolica, third digit under a blot (424 possible). Tried 27 Dec 2026: no other entry between 419 Re and 425 Regno is transcribed, and the letters use 420 twice and 424 never, which favours 420. Second round: the table image (view 260) was looked at; the third digit is covered by an opaque ink blot, and the letter itself (view 151) clearly writes 420 both times. The blot is not read - blocker: illegible.
-- The clear text of ff. 110r, 113r and 130v is transcribed in full only in the blind second copy of 28 Dec 2026 (`verification/blind_copy_2026-12-28/t9_v*.txt`), not yet carried into `dudout/reading_1672.md`; f. 133 is, since the second round, read on the image by an agent that knew the reading. Two blind transcriptions of the digits of ff. 110, 113 and 130v (1 and 28 Dec 2026), one of f. 133 (with the review agent's comparison of f. 110 runs 1-8 on view 128 and Brice Dudout's check of f. 113 run 4); no person has read the reading - blocker: workable.
+- The clear text of ff. 110r, 113r and 130v is transcribed in full only in the blind second and third copies of 28 Dec 2026 (`verification/blind_copy_2026-12-28/t9_v*.txt`, `verification/blind_copy3_2026-12-28/t9_v*.txt`), not yet carried into `dudout/reading_1672.md`; f. 133 is, since the second round, read on the image by an agent that knew the reading. Three blind transcriptions of the digits of ff. 110, 113 and 130v (1 Dec and twice on 28 Dec 2026), one of f. 133 (with the review agent's comparison of f. 110 runs 1-8 on view 128 and Brice Dudout's check of f. 113 run 4); no person has read the reading - blocker: workable.
 - No decipherment of the time and no clear copy of these letters was found, and no other letter in this key, so there is no fresh material for a held-out test. Second round of 28 Dec 2026: views 118-194 of t. 9 (ff. 101-176, the letters to del Monte from July 1672 to May 1677) were looked through on the images; only the four known letters (views 128, 131, 149, 151) carry figures - blocker: no-key-material.
 
 ## Escalation
@@ -108,7 +109,8 @@ the words they give are marked probable.
 - [x] clear-pages (second round): the clear text of f. 133 transcribed from view 151; the clear context of f. 113 run 3 read on view 131.
 - [x] retry: unread runs retried with the nomenclator f. 259r added after the measurement; all three-digit groups but 221 now have a value. On 27 Dec 2026 the 9 holes were retried in context (221, de, mele, temer, Bru{xe}lles, 420 twice): no value changes without the images.
 - [x] second copy, 28 Dec 2026: a blind copy of ff. 110r, 113r, 130v and of name-list entries 101-111, 204-225 by an AI agent without the key, collated digit by digit (see "Blind second copy"; 61 -> 49 of 70)
-- [ ] third blind copy, or a person on the images: the 27 digits that the two copies read differently or doubt, and a blind second copy of f. 133 (Remaining gaps, workable). Not done; it is the open step before a tier can be claimed
+- [x] third copy, 28 Dec 2026: a blind copy of ff. 110r, 113r, 130v and of name-list entries 101-111, 206-225 by a third AI agent without the key or the other copies, collated three ways (see "Blind third copy"; 49 -> 54 of 70)
+- [ ] fourth blind copy, or a person on the images: the 4 places where the three copies split (Remaining gaps, workable), and a blind second copy of f. 133. Not done; with all 4 settled the target reaches 58 of 70 (0.829), which with the cheap steps done and key evidence from outside the text would meet the "open avenues" tier
 
 ## Escalation pass, 27 Dec 2026 (this project)
 
@@ -214,6 +216,51 @@ words, 13 sure) rests on the first copy only: a disclosed limitation, not a hole
 tier (left out, the other three give 40 of 54, 0.741). The new holes are workable, not blocked from outside. So the
 target is in progress and its write-up was withdrawn (28 Dec 2026).
 
+## Maintainer decisions, 28 Dec 2026
+
+Daniel Bourdeau delegated these decisions to the session on 20 Dec 2026 and asked that no one be contacted.
+
+- **Two of three.** A place (a digit, or a digit one copy has and another lacks) where the first two blind copies of
+  the digits differ, or where one of them doubts, is settled when a third independent blind copy reads it undoubted
+  and agrees with one of the two copies' undoubted readings, so that two of three copies agree undoubted; otherwise it
+  stays a hole. A word is sure when every one of its groups is settled this way or agreed by both first copies. A new
+  disagreement or doubt brought only by the third copy where the first two agreed undoubted does not unsettle that
+  place (two of three still agree). This rule is disclosed on any page that reports these figures.
+
+## Blind third copy, 28 December 2026
+
+**The third copy.** On 28 Dec 2026 a third AI agent, with no repository access, no key and no sight of the first two
+copies, copied f. 110r (t. 9 view 128), f. 113r (view 131), f. 130v (view 149, left page) and entries 101-111 and
+206-225 of the name list f. 259r (t. 10 view 260) from the Foli@ IIIF images: digits as written, without grouping, and
+the clear text (`verification/blind_copy3_2026-12-28/`, not edited; its notes in `README.txt`). f. 133 was not asked
+for and keeps one copy.
+
+**Collation.** `collate3.py` (output `result_collation3.txt`, summary `COLLATION3.md`) aligns the three digit strings
+on the first copy's and maps every place onto its groups: 390 places (388 digits of the first copy and 2 digits the
+third copy has more); 361 agree3, 1 where the first two agree undoubted and the third alone differs (f. 110 run 2, a 1
+more in 401591,159, inside *all'Internunzio*: still settled), 17 settled two of three, 11 unsettled.
+
+**Result.** 5 of the 12 holes of the two-copy collation become sure: f. 110 *consegnate*, *visita*, *lui*, *mano*;
+f. 113 *Anversa*. By letter: f. 110 21 -> 25 of 28 (0.893), f. 113 9 -> 10 of 16 (0.625), f. 130v 6 of 8 (0.750, read
+under the short-text floor), f. 133 13 of 18 (0.722, one copy). All four: **49 -> 54 of 70 (0.771)**. If the third
+copy's remark on a dotted 1 in f. 113 run 4 is not counted as a doubt (it does not list it among its doubtful
+readings), f. 113 *di* is settled too: 55 of 70 (0.786). On f. 113 run 5 the second and third copies both read a colon
+where the first read a 1, so the *e* (91) of the reading is settled against the first copy; the word stays a hole.
+
+**The corrections.** {mele}: the third copy, like the second, writes 9142691 after the clear word with no 1 before it.
+{temer}: the third copy writes 11159119145, the third 1 that the correction 11 15 91 19 14 5[9] needs, and nothing at
+the gutter after the final 5; the first copy noted a stroke there and did not count it, the second doubts the 1 after
+the strike, so the place is unsettled. Both stay probable.
+
+**Name list.** 106 and 111 agree in all three copies (106 as in the first two, the third doubting only the first
+visible letter); none of them has a name 107-110. 221: the third copy reads "[..]rlanda (or [..]landa)"; unsettled,
+{Hollanda} stays probable. 212 reads "-olanda" in all three.
+
+**Tier.** 54 of 70 (0.771, or 0.786) is under 80%. Of the 7 holes left by the collations, 3 are doubted by all three
+copies (an outside blocker: the scan of the microfilm; the original would settle them) and 4 are split between the
+copies (workable: a fourth blind copy or a person on the images). So the target meets neither "read in part" (not every
+gap is blocked from outside) nor "read in part, open avenues" (under 80%), and stays in progress, its write-up withdrawn.
+
 ## Prior art
 
 - Catalogue 1172 (Daniel Bourdeau, vetting of 2 Dec 2026): not on DECODE, nothing on Cryptiana or in Lasry's
@@ -229,4 +276,5 @@ Images found online on Foli@, the table of t. 10 matched to these letters, trans
 reading and translation: Claude agents (Anthropic, Opus 5.5) run by Brice Dudout (`dudout`), issue #1135.
 Catalogue entry and its prior-art checks: Daniel Bourdeau's catalogue (1172).
 Escalation pass of 27-28 Dec 2026 by this project (an AI agent); on 28 Dec 2026 a blind second copy of ff. 110r, 113r,
-130v and of part of the name list by another AI agent without the key, and the collation.
+130v and of part of the name list by another AI agent without the key, and the collation; on 28 Dec 2026 a blind
+third copy of the same pages by a third AI agent without the key or the other copies, and the three-way collation.
