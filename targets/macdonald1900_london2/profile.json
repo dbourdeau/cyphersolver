@@ -1,0 +1,296 @@
+{
+ "schema_version": 1,
+ "target": "macdonald1900_london2",
+ "title": "Sir Claude MacDonald, British Minister at Peking, to the Foreign Office, London, 29 May – 4 June 1900: Boxer attacks and Legation guards (Second London Code, PAAA RZ 201/18497)",
+ "documents": [
+  {
+   "id": "img015",
+   "read": "read in part",
+   "shelfmark": "PAAA, RZ 201/18497, images 15, 17",
+   "date": "29 May 1900",
+   "year": 1900,
+   "country": "United Kingdom",
+   "route": "Sir Claude MacDonald, British Minister, Peking, to the Foreign Office, London",
+   "places": {
+    "from": "Beijing",
+    "to": "London"
+   },
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Blue Book China No. 3 (1900), No. 52, p. 30 (paraphrase); copy in PAAA, RZ 201/18298, image 126."
+   },
+   "length": {
+    "tokens": 67,
+    "distinct": 65,
+    "unit": "code groups",
+    "measured": true,
+    "file": "notices/img015_decryption.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://www.ww1ciphers.com/message/paaa-rz201-18497-img015",
+    "image_quality": "no images",
+    "notes": "George Lasry, The WWI Cipher Repository. 54 five-figure telegraph groups cut into 67 four-figure codegroups plus 2-digit pad (19). Archival scan images not hosted on ww1ciphers.com."
+   }
+  },
+  {
+   "id": "img017",
+   "read": "read in part",
+   "shelfmark": "PAAA, RZ 201/18497, image 17",
+   "date": "29 May 1900",
+   "year": 1900,
+   "country": "United Kingdom",
+   "route": "Sir Claude MacDonald, British Minister, Peking, to the Foreign Office, London",
+   "places": {
+    "from": "Beijing",
+    "to": "London"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Blue Book China No. 3 (1900), No. 53, p. 30 (paraphrase); copy in PAAA, RZ 201/18298, image 126."
+   },
+   "length": {
+    "tokens": 52,
+    "distinct": 49,
+    "unit": "code groups",
+    "measured": true,
+    "file": "notices/img017_decryption.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://www.ww1ciphers.com/message/paaa-rz201-18497-img017",
+    "image_quality": "no images",
+    "notes": "George Lasry, The WWI Cipher Repository. 42 five-figure telegraph groups cut into 52 four-figure codegroups plus 2-digit pad (10). Archival scan images not hosted on ww1ciphers.com."
+   }
+  },
+  {
+   "id": "img093",
+   "read": "read in part",
+   "shelfmark": "PAAA, RZ 201/18497, images 93, 95",
+   "date": "4 June 1900",
+   "year": 1900,
+   "country": "United Kingdom",
+   "route": "Sir Claude MacDonald, British Minister, Peking, to the Foreign Office, London",
+   "places": {
+    "from": "Beijing",
+    "to": "London"
+   },
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Blue Book China No. 3 (1900), No. 66, p. 34 (paraphrase); copy in PAAA, RZ 201/18298, image 130."
+   },
+   "length": {
+    "tokens": 65,
+    "distinct": 60,
+    "unit": "code groups",
+    "measured": true,
+    "file": "notices/img093_decryption.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://www.ww1ciphers.com/message/paaa-rz201-18497-img093",
+    "image_quality": "no images",
+    "notes": "George Lasry, The WWI Cipher Repository. 52 five-figure telegraph groups cut into 65 four-figure codegroups. Archival scan images not hosted on ww1ciphers.com."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "British four-figure diplomatic code (Second London Code, 0000-9999), two-part non-alphabetical, unenciphered, serialized in five-figure telegraph groups and cut in units of four from the first digit.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 10,
+  "digit_groups": {
+   "separation": "contiguous"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "where": "The WWI Cipher Repository (George Lasry, December 2026), aligned against British Blue Book China No. 3 (1900), Nos. 52, 53, and 66.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "transcription",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Automated verification and replay packaging of George Lasry's published Second London Code alignment against Blue Book China No. 3 (1900); no human has independently checked the archival scans.",
+  "tools": [
+   "Python script"
+  ],
+  "models": [
+   "Gemini automated verification agent"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Ingested George Lasry's published 5-figure telegraph transcriptions and 4-digit unit cuts for PAAA RZ 201/18497 images 15 (No. 83), 17 (No. 84), and 93 (No. 94) from ww1ciphers.com (148 five-figure groups -> 184 full 4-digit units plus 2 trailing pads).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Verified all 120 distinct 4-digit codegroup assignments (133/184 full 4-digit units = 72.3%, 0 conflicts) against the primary printed texts of Blue Book China No. 3 (1900), Nos. 52, 53, and 66, confirming 10 repeated cross-message and within-message anchors.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "plaintext matching"
+   ],
+   "what": "Mechanical key replay reproduces 131/131 lexical units with 0 unmarked differences (0.0%). Fitted-table (non-blind) 5,000-trial permutation control against Blue Book Nos. 52, 53, and 66 gives observed LCS = 109 vs. null mean 21.94 (sd 2.59, max 31), z = 33.62, 0/5,000 exceedances.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "pass",
+   "file": "control.py",
+   "notes": "Fitted-table (non-blind) 5,000-trial permutation control: observed LCS 109 vs null mean 21.94 (sd 2.59), z = 33.62, 0/5,000 exceedances; docs/_replay.py --check passes with 0 unmarked differences."
+  },
+  "class": "read in part",
+  "key": "partial",
+  "first_break": false,
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "120 distinct four-figure codegroups recovered by aligning PAAA RZ 201/18497 images 15, 17, and 93 against the printed contemporary paraphrases in Blue Book China No. 3 (1900), Nos. 52, 53, and 66.",
+  "key_evidence": "Zero conflicts across 120 distinct mapped codegroups; 10 repeated codegroups (23 occurrences) including 5562 1141 7360 ('miles from Peking') and 9995 1623 ('on the') across Nos. 83 and 94, 9995 ('on') in all three telegrams, and within-message pairs 8186 ('line' x2), 3942 ('meeting' x2), and 8211 ('Chinese' x2).",
+  "contribution": [
+   "key recovered"
+  ],
+  "fraction_read": 0.7228,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "notices/img015_decryption.txt, notices/img017_decryption.txt, notices/img093_decryption.txt: 133/184 full 4-digit units mapped (133/186 = 71.5% including two 2-digit trailing pads).",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "lasry",
+    "role": "new cipher",
+    "date": "2026-12-26",
+    "source": "https://www.ww1ciphers.com/messages/british-foreign-office-1900/x-british-legation-peking-may-june-1900-second-london-code",
+    "note": "Published the five Second London Code telegrams from PAAA RZ 201/18497 on The WWI Cipher Repository."
+   },
+   {
+    "who": "lasry",
+    "role": "transcription",
+    "date": "2026-12-26",
+    "source": "https://www.ww1ciphers.com/messages/british-foreign-office-1900/x-british-legation-peking-may-june-1900-second-london-code",
+    "note": "Published five-figure transcriptions and four-figure unit cuts."
+   },
+   {
+    "who": "lasry",
+    "role": "prior solution",
+    "date": "2026-12-26",
+    "source": "https://www.ww1ciphers.com/messages/british-foreign-office-1900/x-british-legation-peking-may-june-1900-second-london-code",
+    "note": "Aligned Nos. 83, 84, and 94 against Blue Book China No. 3 (1900) Nos. 52, 53, and 66."
+   },
+   {
+    "who": "agp1p7",
+    "role": "verification",
+    "date": "2026-12-28",
+    "note": "Cross-checked against primary Blue Book text, packaged key.tsv, replay.py, and fitted-table 5,000-trial permutation control."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "51 unmapped 4-digit codegroups across Nos. 83, 84, and 94",
+    "blocker": "open-codes",
+    "detail": "Blue Book China No. 3 (1900) prints paraphrases rather than verbatim telegraph wording; unmapped groups are bracketed [..] without guessing."
+   },
+   {
+    "item": "Sibling telegrams cat. 12455 (img057, No. 88) and cat. 12456 (img061, No. 89)",
+    "blocker": "no-key-material",
+    "detail": "Same Second London Code but no printed Blue Book parallel; only isolated shared words are readable."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "img015",
+    "label": "MacDonald to Salisbury, No. 83, 29 May 1900",
+    "transcription": "notices/img015_transcription.txt",
+    "decryption": "notices/img015_decryption.txt",
+    "reading": "notices/img015_reading.txt",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.7761,
+    "cipher_words": 67,
+    "holes": 15,
+    "summary": "MacDonald reports that Boxers attacked and burnt Fengtai station, machine sheds, and houses, tore up the line, and stopped trains between Peking and Tientsin while Imperial troops did nothing."
+   },
+   {
+    "doc": "img017",
+    "label": "MacDonald to Salisbury, No. 84, 29 May 1900",
+    "transcription": "notices/img017_transcription.txt",
+    "decryption": "notices/img017_decryption.txt",
+    "reading": "notices/img017_reading.txt",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.75,
+    "cipher_words": 52,
+    "holes": 13,
+    "summary": "MacDonald reports that the foreign Representatives unanimously decided to send for Legation guards, the French Minister having already sent for his own guard from Taku and Tientsin."
+   },
+   {
+    "doc": "img093",
+    "label": "MacDonald to Salisbury, No. 94, 4 June 1900",
+    "transcription": "notices/img093_transcription.txt",
+    "decryption": "notices/img093_decryption.txt",
+    "reading": "notices/img093_reading.txt",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.6462,
+    "cipher_words": 65,
+    "holes": 23,
+    "summary": "MacDonald reports from a Chinese courier that the Church of England Mission at Yung-Ching was attacked, Mr. Robinson was murdered, and Mr. Norman was carried off."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "Covers catalogue IDs 12453 (img015), 12454 (img017), and 12457 (img093). Sibling unread telegrams 12455 (img057) and 12456 (img061) use the same Second London Code but lack printed Blue Book parallels."
+ }
+}
