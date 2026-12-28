@@ -1,4 +1,4 @@
-# September 1918 (probably the 8th), XI/481.5/184, PDF pp. 62 and 63
+# 7 September 1918, XI/481.5/184, PDF pp. 62 and 63
 
 ⟦ ⟧ cipher, { } word restored by sense, [...] not read. Accents, capitals and punctuation added; spelling in cipher as sent.
 

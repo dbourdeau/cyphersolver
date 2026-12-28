@@ -14,7 +14,7 @@ To Obregón at Estación Trinidad (17 May): the line is being reinforced as far 
 
 ## The cipher
 
-**Number telegrams** (1.17.1, 1.22.1, 1.23.1, 1.24.1, 1.33.1, 1.42.1): each number stands for one letter; the numbers 1-26, 27-52, 53-78 and 79-104 each run through the alphabet from their own start letter. 1.17.1, 1.22.1 and 1.23.1: Y, U, A, Q; 1.24.1 and 1.33.1: Q, G, Q, K; 1.42.1: W, G, E, M (`key.tsv`). **Letter telegrams** (1.29.1, 1.32.1, 1.39.1, 1.40.1): thirteen pairs of letters swap; the clear word "lunes" or "miércoles" stands before the coded text, and these are the true weekdays of 17 May and 9 June 1915, so the contributor takes the word to name the day's table; that is his inference. The table of 1.32.1 is partial.
+**Number telegrams** (1.17.1, 1.22.1, 1.23.1, 1.24.1, 1.33.1, 1.42.1): each number stands for one letter; the numbers 1-26, 27-52, 53-78 and 79-104 each run through the alphabet from their own start letter. 1.17.1, 1.22.1 and 1.23.1: Y, U, A, Q; 1.24.1 and 1.33.1: Q, G, Q, K (Obregón's telegram to Carranza of 20 April 1915 has the same first three rows and no number of the fourth: 118-p065 in [ahsedena1914](../ahsedena1914/NOTES.md); noticed by Bernardo Montalvo, issue #3298); 1.42.1: W, G, E, M (`key.tsv`). **Letter telegrams** (1.29.1, 1.32.1, 1.39.1, 1.40.1): thirteen pairs of letters swap; the clear word "lunes" or "miércoles" stands before the coded text, and these are the true weekdays of 17 May and 9 June 1915, so the contributor takes the word to name the day's table; that is his inference. The table of 1.32.1 is partial.
 
 ## A telegram in the "lunes" table outside the ten (23 Dec 2026)
 

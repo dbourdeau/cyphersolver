@@ -9,7 +9,7 @@ Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Op
 | t1 | 4 February 1917, Gen. P. González, General in Chief, to Gen. F. A. Espinosa, XI/481.5/100, part 2, PDF p. 76 | 73 | 16 | 14 | 2 | [reading](texts/t1_reading.md), [English](texts/t1_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_100_2.pdf#page=76) |
 | t2 | 18 January 1918, Gen. Francisco Cosío Robelo, commander of the 4th Division, to Gen. Carlos Tejada, XI/481.5/184, PDF pp. 7 and 8 | 93 | 19 | 17 | 2 | [reading](texts/t2_reading.md), [English](texts/t2_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_184.pdf#page=7) |
 | t3 | 16 January 1918, Gen. Francisco Cosío Robelo, commander of the 4th Division, to Gen. Salvador González, XI/481.5/164, PDF pp. 80 and 81 | 255 | 45 | 44 | 1 | [reading](texts/t3_reading.md), [English](texts/t3_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_164.pdf#page=80) |
-| t4 | September 1918 (probably the 8th), Lt. Col. J. Ramírez, Chief of Staff, to Brig. Gen. Jesús S. Novoa, commander of the 4th Division, XI/481.5/184, PDF pp. 62 and 63 | 94 | 20 | 19 | 1 | [reading](texts/t4_reading.md), [English](texts/t4_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_184.pdf#page=62) |
+| t4 | 7 September 1918, Lt. Col. J. Ramírez, Chief of Staff, to Brig. Gen. Jesús S. Novoa, commander of the 4th Division, XI/481.5/184, PDF pp. 62 and 63 | 94 | 20 | 19 | 1 | [reading](texts/t4_reading.md), [English](texts/t4_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_184.pdf#page=62) |
 
 A word is *sure* when every group in it gives the word with the letter in key.tsv. Words are counted as sent, with the spelling of the sender. t1 and t2 have fewer than 40 cipher words and two holes each, so the short-text floor of the README is used for them.
 
@@ -20,7 +20,7 @@ A word is *sure* when every group in it gives the word with the letter in key.ts
 
 **t3.** Handwritten in pencil, in two hands, on two forms of the Telegraph Section of the 4th Division of the East, no. 7; signed "F. Cosio Robelo". The key is named: "Clave "Especial"." A pencil line round two groups of the third and fourth runs leads to a rubbed note in the margin. No letters over or under the numbers.
 
-**t4.** Handwritten in purple pencil on two plain sheets, no. 488, marked "Urgente"; signed "J Ramirez". The key is named: "(clave especial)". No letters over or under the numbers. The sheet is dated "Sept. 8"; the year 1918 is a pencil note in another hand.
+**t4.** Handwritten in purple pencil on two plain sheets, no. 488, marked "Urgente"; signed "J Ramirez". The key is named: "(clave especial)". No letters over or under the numbers. The sheet is dated "7 Sept. 8": the 7 is faint, and the 8 is the end of the year. The year 1918 is also a pencil note in another hand. (The date was "probably the 8th" here until 28 December 2026; Bernardo Montalvo read it again on the sheet, issue #3298. The review did not see the sheet.)
 
 ## Key
 Four series of letters, each on two tens: the number 17 and the number 87 are both t. Full list in [key.tsv](key.tsv).
