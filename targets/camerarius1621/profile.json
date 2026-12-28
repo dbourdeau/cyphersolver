@@ -464,9 +464,10 @@
     "note": "Read share 0.921 by the README rule (858 words, 74 holes; 14 Nov 2026); 796 of 844 tokens (94.3%) by check_marks.py, below the 95% bar either way. Open: 1513 and 2472 (no legible gloss), [2]858 (under a pasted slip), 1682 (gloss K. i. B., King of Bohemia; earlier read as Denmark), 43 (von Dohna, doubtful), 43 clear-text words.",
     "reading_review": {
      "grade": "B",
-     "by": "AI language-model agent (for WAINUT; a model reading, not a person), independent of the solver",
-     "date": "2026-11-03",
-     "note": "Mostly coherent sense. Weak places: l.3-4 '[?de] [?Morz]'; l.22-23 '[?seiner] [?Bleib] ... [?resignat]' does not parse; l.28 1513 unread; l.36 '[?...] in hoc p[unct]o'; l.72 'violentia zuerhalten', with 1682 disputed (Denmark or Bohemia); l.78-81 under the pasted slip, and 'Oberpfalz mit verlang[en]' unsure; l.83 'Herr Grosshofmeister wie auch von Dohna hinaus' has no verb and 43 is doubtful. Translation also graded B: it filled holes by interpretation ('to keep off violence', '[i.e. Solms himself]', '[go] out', '[?Imperial governor]'); these are now marked as conjectures. Decryption graded B: mechanical output, rebuilt byte-identical by check_marks.py."
+     "by": "PR review of #4546 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Second reading (PR #4546): connected German in every paragraph; the weak places of the first reading (l. 3-4, 22-23, 28, 72, 83) are mended or marked. Still broken: the lines under the pasted slip (ll. 78-82) and the clause on Dohna, which has no verb. 86 of 91 words in the code groups are sure; Creistag (672, twice) and Achatius von Dohna (43) are open."
     }
    },
    {
