@@ -78,9 +78,9 @@
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-24",
-  "last_date": "2026-12-24"
+  "last_date": "2026-12-28"
  },
  "solution": [
   {
@@ -147,6 +147,40 @@
    ],
    "what": "Upright as a null: unlikely by the same test (17th of 21, controls 6 of 6). Upright joined to a neighbour: not decided, too many classes (decide2.py).",
    "result": "ruled out"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "statistics",
+   "technique": [
+    "repeat/pattern analysis"
+   ],
+   "what": "Self-spacing of the upright against 2,603 sets of Arabic letters (prefix/subs.py): no letter or set of letters under one sign behaves so. Gaps fit a prefix to the next sign.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "statistics",
+   "technique": [
+    "repeat/pattern analysis"
+   ],
+   "what": "Doubled units, 16 against 4.4 expected in Arabic (prefix/dbl3.py); half are pairs of the hook sign, which may be two signs, so not decided.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Upright + next sign as one unit, 244 units of 73 kinds, five-letter model (prefix/solve.py): last of 21 against shuffles; controls recover only 2-23 % of letters, so the test cannot decide.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "literature search",
+   "what": "Two web searches on the two titles: only the Penn copy.",
+   "result": "failed"
   }
  ],
  "outcome": {

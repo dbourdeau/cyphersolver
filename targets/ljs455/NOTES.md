@@ -2,7 +2,7 @@
 
 Status: attempted, open
 
-Worked 24 Dec 2026 (one session). **Not read.** The signs behave like text, but not like Arabic written one sign for one letter.
+Worked 24 Dec 2026 and 27-28 Dec 2026 (two sessions). **Not read.** The signs behave like text, but not like Arabic written one sign for one letter.
 No reader of Arabic has checked the clear text quoted here; it is a model reading.
 
 ## The document
@@ -44,6 +44,22 @@ So the good score of the simple model comes only from the pair upright + hook lo
 alphabet and with several signs per letter, is unlikely unless many signs are
 miscopied: with as many sign classes as the real text the test put 9 of 12 controls first and none below 4th of 21.
 
+## Second session, 27-28 Dec 2026: the upright as a prefix (`prefix/`)
+Still **not read**. What was added is about structure, not text.
+- **The upright is not a letter of Arabic, nor several letters under one sign.** It stands next to itself in 8 of 96 places (8 %) and at distance two in 34 of 88 (39 %).
+  Of 2,603 sets of one to five of the 16 commonest letters making up 24-35 % of a text, none does both: sets that avoid themselves as much (up to 14 %) reach at most 28 % at distance two, and sets that
+  reach 35 % at distance two stand next to themselves at least 24 % of the time (`subs.py`, al-Jildaki, al-Jawbari, al-Razi).
+- **It behaves like a prefix to the next sign.** If a unit is either one sign or upright + sign, with a share of 0.42 upright units, the gaps 2, 3, 4, 5 between uprights should number
+  about 30, 17, 10, 6; they number 32, 18, 12, 3. The plain cross (12 examples) never follows an upright. An upright put in at random before letters (a null) would give the same gaps, but that was tested on 24 Dec and did not fit.
+- Spacing on the page (`gaps2.py`): from an upright to the next sign the median gap is 27 px, from a sign to the next upright 42 px (p < 0.0001). Letter shapes can cause this. For the hook sign alone the direction is the same, but
+  p = 0.05 and 0.22 (`gaps3.py`): suggestive only.
+- In such units the passage is 244 units of 73 kinds, index of coincidence 0.026 (Arabic about 0.074).
+- **Doubles:** the same unit stands twice running 16 times, 6 expected from shuffles; Arabic letters give 4.4 on average, 16 or more in 0.05 % of passages (`dbl3.py`). This speaks against any letter cipher in these units, **but 8 of the
+  16 are pairs of the hook sign**, whose form runs from an angular to a rounded head and may be two signs. Without them 8 are left, which Arabic reaches in 10 % of passages. Not decided.
+- **Solver on the units** (`solve.py`, five-letter model): the real text is 21st of 21 against shuffles, reversed 18th. **This proves nothing:** on 16 artificial ciphers of the same length and number of signs the solver found only 2-23 % of the letters, and they
+  ranked anywhere from first to sixth of seven. If the units are right, the passage is too short for its number of signs, and no key found by such a search can be trusted.
+- Two more web searches on the two titles: only the Penn copy.
+
 ## Still possible, not tested
 - Pairs of signs for one letter, signs for words or substances, or a rearranged text.
 - A language other than Arabic (Coptic, Greek and Hebrew letters share some shapes: T, V, inverted V, 9, cross, psi). An idea only.
@@ -56,7 +72,7 @@ miscopied: with as many sign classes as the real text the test put 9 of 12 contr
 - The slanted groups in the margin of f. 60v and the series on ff. 166v-167r: not read.
 
 ## Second copy
-Three web searches on both titles and the author: only Penn's own records. *Transformation of Knowledge* (2006), p. 110, not seen.
+Five web searches (24 and 27 Dec 2026) on both titles and the author: only Penn's own records. *Transformation of Knowledge* (2006), p. 110, not seen.
 
 ## Remaining gaps
 - the whole passage - blocker: no-key-material; no key in the volume (all 477 images seen by the `penn3` reader), no second copy found
@@ -66,7 +82,7 @@ Three web searches on both titles and the author: only Penn's own records. *Tran
 - [x] clear-pages: none; the margin marks beside the passage are not a decipherment as far as can be seen
 - [x] known-keys: letters at face value, reversed abjad, the partial Arabe 2562 key and LJS 456 run as keys by the two earlier sessions; LJS 51 and 441 compared by sign shape only; of 82 Ibn Wahshiyya alphabets (Hammer 1806) two covered enough signs to be tested; none fits
 - [x] print: no edition or study found
-- [x] key-rebuild: the annealing runs above
+- [x] key-rebuild: the annealing runs above; upright + sign as one unit run 27-28 Dec 2026, controls fail at this length
 - [n/a] retry: no key to retry with
 
 ## Transcription doubts
