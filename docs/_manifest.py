@@ -7059,7 +7059,7 @@ PAGES = [
          author='George Lasry'),
     dict(slug='birago1572', footer_date='December 2026', label='Birago to the Duke of Nevers 1572', year='1572', y=1572.4, place='Saluzzo &rarr; Duke of Nevers', st='partial', stt='read in part',
          title='Lodovico Birago to the Duke of Nevers, February&ndash;October 1572',
-         blurb='Nine cipher letters from the lieutenant-general at Saluzzo (BnF fr. 3251), read with S. Tomokiyo&rsquo;s published key as corrected here: 758 of 836 measured words read as sure in eight letters, one letter decoded but not read. No. 87 follows the St Bartholomew&rsquo;s Day massacre and checks the key against the decipherment of the time.',
+         blurb='Nine cipher letters from the lieutenant-general at Saluzzo (BnF fr. 3251), read with S. Tomokiyo&rsquo;s published key as corrected here: 774 of 835 measured words read as sure in eight letters, one letter decoded but not read. No. 87 follows the St Bartholomew&rsquo;s Day massacre and checks the key against the decipherment of the time.',
          quote="&ldquo;il baron des Adres, ancor che se renda ubbidientissimo et trovi bono tutto quello che io gli comando per il servigio dil Re&rdquo; &middot; no. 87, 8 September 1572",
          rights='Manuscript rights: Biblioth&egrave;que nationale de France (crop via Gallica)'),
     dict(slug='blasco1597', label='Juan Blasco de Aragon to an&hellip;', year='1597', y=1597.0, place='BnF Français 23054', st='partial', stt='read in part',

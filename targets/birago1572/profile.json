@@ -442,6 +442,12 @@
    "kind": "verification",
    "what": "Corrected passages carried into the main reading files (KubaFracek with Claude), as asked in the comment on PR #3441. Each changed sign of nos. 71, 77, 85, 86, 87 and 90 was looked at again on the Gallica images, knowing the reading; none was refused, two words are kept as only probable (no. 85 'servigio', no. 86 'è'). Words counted again with the script of the former figure, which gives 721 of 831 on the former files and 758 of 836 on the new ones (0.868 to 0.907). By letter: no. 71 0.780/0.860, no. 77 0.879/0.939, no. 85 0.784/0.892, no. 86 0.834/0.895, no. 87 0.900/0.914, no. 90 0.889/0.913. Every changed line is in NOTES.md (24 Dec 2026).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "Probable words tested against the key by a rule written and hashed first (verification_p95_2712/RULE.md, sha256 c79a87c1...; order on our own record). Words spelled entirely by Tomokiyo's values, by the word signs the slip of no. 87 gives, or by values that stand in at least two other sure words, on signs that agree with KubaFracek's blind transcription, are no longer marked probable (nos. 86, 87, 90). The same rule run the other way marks nine words that carried an unmarked supplied letter or a value seen too rarely (nos. 77, 86, 87) and removes a 'di' the cipher of no. 87 does not have. A new blind copy of the slip agrees with only 167 of 192 sure words of no. 87 (87.0%, 90% asked), so the slip was not used for the count. By letter: no. 87 0.914/0.964, no. 86 0.895/0.904, no. 90 0.913/0.932, no. 77 0.939/0.909; all 758 of 836 to 774 of 835 (0.907 to 0.927).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -454,9 +460,9 @@
    "key extended or corrected",
    "decipherment with ambiguous key"
   ],
-  "fraction_read": 0.907,
+  "fraction_read": 0.927,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Sure words only, v10_relabel measure with clear text left out, eight read or read-in-part letters: 758 read words of 836 measured (no. 73, decoded not read, left out). Recounted on 24 Dec 2026 after the corrected passages were carried into texts/*_reading.md; the same script gives the former 721 of 831 on the former files (verification_kubafracek/count_words.py).",
+  "fraction_read_source": "Sure words only, v10_relabel measure with clear text left out, eight read or read-in-part letters: 774 read words of 835 measured (no. 73, decoded not read, left out), 27 Dec 2026, by a rule hashed before the measure (verification_p95_2712/RULE.md). Before: 758 of 836. Recounted on 24 Dec 2026 after the corrected passages were carried into texts/*_reading.md; the same script gives the former 721 of 831 on the former files (verification_kubafracek/count_words.py).",
   "codes_open": {
    "open": 3,
    "total": 10,
@@ -555,9 +561,9 @@
     "language": "it",
     "state": "read in part",
     "clear_markup": "⟨⟩",
-    "read_share": 0.914,
+    "read_share": 0.964,
     "summary": "Bellegarde, who meant to leave for Gascony, went back to Carmagnola on the news (the St Bartholomew's Day massacre) and stays there, favouring the Huguenots and depending on the Montmorency; he holds the castles of Carmagnola and Revello with Huguenot garrisons. The King should give these governments to Catholics who are neither Bellegarde's brother nor his dependants. He and his wife are of the Huguenot opinion. The baron des Adrets shows his discontent at the event in France; Birago would rather be rid of these men.",
-    "note": "Sure words only (README 19 Nov 2026): 19 holes in 221 measured words. Before the corrections of 24 Dec 2026 there were 22, and 13 of the 21 probable words are given by the slip of the time (codes, word signs, Carde); counted as holes all the same. The slip is the existing decipherment; this reading checks the key against it (no. 87 slip readings of the o-sign as i are wrong: the sense needs o, 10 cases).",
+    "note": "27 Dec 2026: 8 holes in 220 measured words, by a rule hashed first (verification_p95_2712/): words that the key spells with nothing supplied are no longer marked probable; three words that had an unmarked supplied letter are now holes. The slip of the time was NOT used for the count (its control failed). State and grade left to the reviewer. Earlier note: Sure words only (README 19 Nov 2026): 19 holes in 221 measured words. Before the corrections of 24 Dec 2026 there were 22, and 13 of the 21 probable words are given by the slip of the time (codes, word signs, Carde); counted as holes all the same. The slip is the existing decipherment; this reading checks the key against it (no. 87 slip readings of the o-sign as i are wrong: the sense needs o, 10 cases).",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #3515 (AI agent, for the maintainers); not a person",
@@ -576,9 +582,9 @@
     "language": "it",
     "state": "read in part",
     "clear_markup": "⟨⟩",
-    "read_share": 0.895,
+    "read_share": 0.904,
     "summary": "Birago suspects the baron's son of dealing closely with Bellegarde over the government of Carmagnola; the men of Carmagnola are harassed; the Huguenots there are very bad, with their two captains, both Huguenots; he names Costanzo Cordero and Sanfre and warns the duke on the government of the place.",
-    "note": "Sure words only: 23 holes in 219 (24 Dec 2026; before, 36 in 217) measured words. By sense (sure + probable) 201 of 208 cipher words (96.6%), the count used before 19 Nov 2026.",
+    "note": "27 Dec 2026: 21 holes in 219 measured words (seven words unmarked, five words newly marked). Earlier note: Sure words only: 23 holes in 219 (24 Dec 2026; before, 36 in 217) measured words. By sense (sure + probable) 201 of 208 cipher words (96.6%), the count used before 19 Nov 2026.",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #3515 (AI agent, for the maintainers); not a person",
@@ -597,9 +603,9 @@
     "language": "it",
     "state": "read in part",
     "clear_markup": "⟨⟩",
-    "read_share": 0.913,
+    "read_share": 0.932,
     "summary": "Birago reports his dealings with the Count of Millesimo to bring him to the King's side and the Cengio fort; Bellegarde, after the execution of the Admiral (Coligny), is shaken, his letters to the Admiral in favour of the Huguenots are said to be found; Birago asks that the governments be given to men who are not dependent on the Montmorency.",
-    "note": "Sure words only: 23 holes in 264 measured words (24 Dec 2026; before, 29 in 261); codes 53, 58, 67 and 15 have no value. By sense 220 of 233 cipher words (94.4%).",
+    "note": "27 Dec 2026: 18 holes in 264 measured words. Earlier note: Sure words only: 23 holes in 264 measured words (24 Dec 2026; before, 29 in 261); codes 53, 58, 67 and 15 have no value. By sense 220 of 233 cipher words (94.4%).",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #3515 (AI agent, for the maintainers); not a person",
@@ -658,14 +664,13 @@
     "reading": "texts/no77_reading.md",
     "translation": "texts/no77_reading.md",
     "language": "it",
-    "state": "read",
+    "state": "read in part",
     "clear_markup": "⟨⟩",
-    "read_share": 0.917,
-    "floor_used": true,
+    "read_share": 0.875,
     "cipher_words": 24,
-    "holes": 2,
+    "holes": 3,
     "summary": "Birago must dissemble, since Bellegarde has, without occasion, tried to take away his reputation and put his honour in jeopardy; he lets the Huguenots show themselves.",
-    "note": "24 cipher words, 2 holes since the corrections of 24 Dec 2026 (before, 4): within the short-text floor (2), so read (maintainers, 24 Dec 2026). Share 22 of 24 cipher words; by the measure of the count above it is 31 of 33, 0.939. A modern slip (Gallica view 154) reads part of the f. 152r passage; this reading agrees and fills its gaps.",
+    "note": "27 Dec 2026: 3 holes in 24 cipher words: \"metermi\" rests on a sign seen once (R with a stroke), so by the rule of verification_p95_2712/ it is a hole and the short-text floor (2) no longer holds; for the maintainers to judge. Earlier note: 24 cipher words, 2 holes since the corrections of 24 Dec 2026 (before, 4): within the short-text floor (2), so read (maintainers, 24 Dec 2026). Share 22 of 24 cipher words; by the measure of the count above it is 31 of 33, 0.939. A modern slip (Gallica view 154) reads part of the f. 152r passage; this reading agrees and fills its gaps.",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #3515 (AI agent, for the maintainers); not a person",

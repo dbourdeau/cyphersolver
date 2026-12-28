@@ -4,18 +4,18 @@ Cipher passages: f. 184r (three blocks), f. 184v (4 lines), f. 185r (block A, 11
 Marks as in no. 87; clear text around the cipher in ⟨angle brackets⟩. Spelling of the cipher kept.
 
 ## Reading (Italian)
-1. f. 184r: ⟨et perche già scrissi a V.ra Ecc.a⟩ d'esere venuto a qualche prattica con il conte di Milesimo per acordarlo con [?Sua Maestà], onde gli mandai li articoli, sapendo che il mandato da lui a me per [?questo] effetto. ⟨È venuto hora dal l'Imperatore...⟩
-2. f. 184r: ⟨che non sarebbe senza proposito;⟩ [?se] mai [...] saranno alle cose de [...53], masime verso [...67], havendo lui il loco del Cenchio molto abile a fortificarsi, ⟨come intendo.⟩
+1. f. 184r: ⟨et perche già scrissi a V.ra Ecc.a⟩ d'esere venuto a qualche prattica con il conte di Milesimo per acordarlo con Sua Maestà, onde gli mandai li articoli, sapendo che il mandato da lui a me per questo effetto. ⟨È venuto hora dal l'Imperatore...⟩
+2. f. 184r: ⟨che non sarebbe senza proposito;⟩ se mai [...] saranno alle cose de [...53], masime verso [...67], havendo lui il loco del Cenchio molto abile a fortificarsi, ⟨come intendo.⟩
 3. f. 184r: ⟨secondo l'ecc.ne⟩ e il capitano Sipione Caretto, ⟨mentre no sij suspetto in questo caso, sarebbe buonissimo instromento.⟩
 4. f. 184v: ⟨mandarò il tutto a V.E.⟩ [47 = M. di Bellegarde] dopo l'esecutione d'Amirallio e havere inteso [...] che la cas[a] Memoransi resta in qualche sospetto con i [...]; sta molto stordito et dubita per [...]
 5. f. 185r A: intendo si trovino lettere sue a detto Amiraglio in favore delli Ugonotti da di qua, [?come] già l'avisai, havere scritto per Francesco Gallatero; non ha mai presentato le lettere di sopraintendente, meno venutone, scrittomi cosa alcuna, manco hare chiesto danari per sovventione, di maniera che sta [?del] tutto appartato. ⟨Mons. di Sanfrè debbe partirsi... dice domandato dal re;⟩
 6. f. 185r A: credo pensi al governo di Carmagnola di consentimento di [47 = Bellegarde], che sarebbe pur men male di lui, [...] non anche buono, sendo sogetto del [...15]. ⟨Che non si sà che porti il tempo...⟩
-7. f. 185r B: ⟨cose sue da di qua, che⟩ né lui né altri de soi habbi [...] acuna auttorità in ⟨queste parti.⟩ Altramente [?sì] per conto di religione, [?come] altrovi, saranno sempre confusioni e di[ff]icultà, il tutto a pregiuditio del servigio del [8 = Re], et che facese intendere alla regina et [...58] che [?questo] del tutto depende da la casa di Memoransi e favorise li [89 = Ugonotti] a ogni suo potere, non sarebbe fuori di proposito, acciò per una volta se si [...] della openione c'hano di costui. ⟨Ch'io nò sò poi in somma quello che vagli...⟩
+7. f. 185r B: ⟨cose sue da di qua, che⟩ né lui né altri de soi habbi [...] acuna auttorità in ⟨queste parti.⟩ Altramente [?sì] per conto di religione, [?come] altrovi, saranno sempre confusioni e difficultà, il tutto a pregiuditio del servigio del [8 = Re], et che facese intendere alla regina et [...58] che [?questo] del tutto depende da la casa di Memoransi e favorise li [89 = Ugonotti] a ogni suo potere, non sarebbe fuori di proposito, acciò per una volta se si [...] della openione c'hano di costui. ⟨Ch'io nò sò poi in somma quello che vagli...⟩
 8. f. 185v: ⟨con tutto ciò⟩ Carmagnola è sempre nelle sue man[i] ⟨; non gli provede da di là...⟩
 
 ## Translation (English)
-1. ⟨and since I already wrote to Your Excellency⟩ that I had come to some dealing with the Count of Millesimo to bring him to an agreement with [?His Majesty], whereupon I sent him the articles, knowing that the man sent by him to me for [?this] purpose ⟨has now come from the Emperor...⟩
-2. ⟨which would not be out of place;⟩ [?if] ever [...] they will be at the affairs of [...53], above all towards [...67], since he holds the place of Cengio, very fit to be fortified, ⟨as I hear.⟩
+1. ⟨and since I already wrote to Your Excellency⟩ that I had come to some dealing with the Count of Millesimo to bring him to an agreement with His Majesty, whereupon I sent him the articles, knowing that the man sent by him to me for this purpose ⟨has now come from the Emperor...⟩
+2. ⟨which would not be out of place;⟩ if ever [...] they will be at the affairs of [...53], above all towards [...67], since he holds the place of Cengio, very fit to be fortified, ⟨as I hear.⟩
 3. ⟨according to Your Excellency⟩ [?and] Captain Scipione Caretto ⟨while he is not suspect in this matter, would be a very good instrument.⟩
 4. ⟨I will send everything to Your Excellency.⟩ [47 = M. de Bellegarde], after the execution of the Admiral [?and] having heard [...] that the house of Montmorency remains under some suspicion with the [...], is much bewildered and fears for [...]
 5. I hear that letters of his to the said Admiral, in favour of the Huguenots over here, are being found, [?as] I told you already, written through Francesco Gallatero; he has never presented the letters of superintendent, still less come here for it, nor written me anything, nor asked for money as a subsidy, so that he keeps [?quite] apart. ⟨Mons. de Sanfrè is to leave...⟩
@@ -46,3 +46,5 @@ Marks as in no. 87; clear text around the cipher in ⟨angle brackets⟩. Spelli
 Read bar (README Conventions, 19 Nov 2026: sure words only; measured with research/reading_audit/v10_relabel.py, clear text in ⟨⟩ left out): 29 holes in 261 measured words, read share 0.889 (after the inventory of forms and plate 161, 1 Dec 2026).
 
 Recount 24 Dec 2026 (same bar and script; `verification_kubafracek/count_words.py`): 23 holes in 264 measured words, read share 0.913 (before: 29 in 261, 0.889).
+
+Recount 27 Dec 2026 (same bar and script; rule in `verification_p95_2712/RULE.md`; words changed listed in NOTES.md, last section, which replaces what the notes above say of their marks): 18 holes in 264 measured words, read share 0.932 (before: 23 in 264, 0.913).
