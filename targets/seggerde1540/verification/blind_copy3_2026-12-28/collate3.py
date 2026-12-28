@@ -27,7 +27,8 @@ separate at this resolution"), its reading of that pair (the 25 Dec 2026 rule). 
 "maybe same" notes are listed in its README as pairs with a stroke difference seen and are kept apart at each place;
 they are not counted as doubts, but a label that stands for two signs of ours is a merge (step 4).
 
-Rule (maintainer decision of 28 Dec 2026). A place where copies 1 and 2 agree undoubted is settled (a different or
+Rule (set on 28 Dec 2026 by this project's session, under the maintainer's delegation of 20 Dec 2026).
+A place where copies 1 and 2 agree undoubted is settled (a different or
 doubted reading in copy 3 alone does not unsettle it: two of three still agree). A place where copies 1 and 2 differ,
 or where either doubts, is settled when copy 3 reads it undoubted (confirming unit, not next to a missing sign) and
 agrees with an undoubted reading of copy 1 or copy 2; otherwise it stays unsettled. A word is sure when every sign of

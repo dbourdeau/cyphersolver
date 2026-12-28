@@ -7,7 +7,7 @@ other reading as many, the July letter 50 of 60 (0.833) and Schmidt's May letter
 restored in this tier; the target stays open: the flat Z sign (p) and six July words are workable gaps, listed under
 "Open avenues" on the page.)
 
-**Document.** Joachim von Seggerde (court marshal) and Balthasar von Stechau (Großvogt of Wolfenbüttel) to Duke Heinrich the Younger of Brunswick-Wolfenbüttel, dated at the end "Montag nach Margarethe" (pencil date on f. 22: 15 July 1540). Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv Landgraf Philipps), Nr. 774, ff. 22-27, Arcinsys images 41-50 (https://arcinsys.hessen.de/arcinsys/detailAction.action?detailid=v3200165). The file is part of the papers of Duke Heinrich captured by Hesse in 1542/1545 ("Aktenbeute"). Images are not copied into this repository; links only.
+**Document.** Joachim von Seggerde (court marshal) and Balthasar von Stechau (Großvogt of Wolfenbüttel) to Duke Heinrich the Younger of Brunswick-Wolfenbüttel, dated at the end "Montag nach Margarethe" (read "Donnerstag nach Margarethe" in the addendum of 26 Dec 2026, below; pencil date on f. 22: 15 July 1540). Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv Landgraf Philipps), Nr. 774, ff. 22-27, Arcinsys images 41-50 (https://arcinsys.hessen.de/arcinsys/detailAction.action?detailid=v3200165). The file is part of the papers of Duke Heinrich captured by Hesse in 1542/1545 ("Aktenbeute"). Images are not copied into this repository; links only.
 
 **Lead.** Catalogue 11646, Germany lane of the hunt of 21 Dec 2026 (Daniel Bourdeau's catalogue), which pointed to the key on f. 4 and the reading on f. 3.
 
@@ -183,7 +183,7 @@ By an AI agent of this project; credits above unchanged.
    applied, as on trevino1878, only where a second copy exists. R01-R10 (28 read words, images 41-44) rest on the
    one key-aware copy. That is a disclosed limitation, not a hole.
 
-## Maintainer decisions, 28 Dec 2026
+## Decisions of 28 Dec 2026 (session, under the maintainer's delegation of 20 Dec)
 
 Daniel Bourdeau delegated these decisions to the session on 20 Dec 2026 and asked that no one be contacted.
 
@@ -256,6 +256,16 @@ By an AI agent of this project; credits above unchanged.
    against f. 3, the margin decipherment of the May passage), and the flat Z gap and six July words still workable:
    status read in part, open avenues; the write-up is restored.
 
+## Addendum of 26 Dec 2026, not yet folded in
+
+An addendum of 26 December 2026 by Nithin Nagarajan with an AI agent (`addendum_2026-12-26/`, its README and WORKLOG;
+not edited here) is still to be folded in, at his request after this pass. It reads the date line as "Donnerstag
+nach Margarethe" (15 July 1540, the pencil date; one look at image 50, not blind), gives a second copy of R01-R19 that
+saw the key sheet (blind to the transcription and decodes, not to the key; it reads the flat Z as r in all four places),
+compares April passages 9-24 with f. 3 (550 of 556 letters agree, 98.9%; no p, q, x or y), and notes a possible cipher
+group on f. 19r ("buben"?, one copy, first sign doubted). It changes no count here: its copy of R01-R10 saw the key
+sheet and is not counted as an independent copy, and the f. 19r group is not counted.
+
 ## Remaining gaps
 
 - Flat Z sign in Rauens[p?]urg x3 (R01, R04, R07) and [P?]lato (R10): 4 words - blocker: workable; p by elimination and
@@ -276,7 +286,7 @@ By an AI agent of this project; credits above unchanged.
 - [x] siblings: the April sister letter (f. 2) opened on 22 Dec 2026 (passages 1-8, the held-out test; its f. 3 reading of
   all 24 passages has no p, j, q, x or y); Schmidt's May 1540 letter to Stopler (ff. 18-19) opened on 25 Dec 2026: one
   cipher passage, transcribed and frozen before decoding, read 7 of 10 with a margin decipherment of the time; it has no
-  p. Not done: April passages 9-24 (image 8; f. 3 reading, no p); Samtarchiv III 116, 63 and III 114, 62 (not located);
+  p. April passages 9-24 (image 8; f. 3 reading, no p): compared with f. 3 in the addendum of 26 Dec 2026, not yet folded in; Samtarchiv III 116, 63 and III 114, 62 (not located);
   DECODE not searched for this key.
 - [x] clear-pages: f. 3 is the archivist's reading of the April letter; the margin glosses of f. 25r (Gebhart Schenck,
   von Mönnichhausen / Amelunxen) and the margin decipherment of f. 18r agree with the decodes; no clear copy of the July
@@ -293,7 +303,7 @@ By an AI agent of this project; credits above unchanged.
 - [x] second copy, 25 Dec 2026: a blind copy of images 35, 46 and 47 by an AI agent without the key, collated sign by
   sign (61 -> 48 of 70; see "Blind second copy and collation"); images 41-44 not copied again.
 - [x] third copy, 28 Dec 2026: a further blind copy of images 35, 46 and 47, told to keep look-alike signs apart,
-  collated three ways under the maintainer decision of 28 Dec 2026 (48 -> 52 of 70; see "Third copy and three-way
+  collated three ways under the session decision of 28 Dec 2026 (48 -> 52 of 70; see "Third copy and three-way
   collation"); images 41-44 not copied again.
 - [x] fourth copy, 28 Dec 2026: a further blind copy of images 35, 46 and 47, collated four ways under the four-copy
   extension of that decision (52 -> 58 of 70; see "Fourth copy and four-way collation"); images 41-44 not copied again.
