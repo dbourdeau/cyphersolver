@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "target": "novoa1918_undecima",
+  "title": "G. Novoa, Toluca, to General Pablo González, long telegram in key \"undécima\", 9 January 1918",
+  "documents": [
+    {
+      "id": "ahsedena-481-5-143-p23-29",
+      "read": "read",
+      "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.5/143, PDF pp. 23-29",
+      "date": "9 January 1918",
+      "year": 1918,
+      "country": "Mexico",
+      "route": "Toluca -> Zimapán",
+      "places": {
+        "from": "Toluca",
+        "to": "Zimapán"
+      },
+      "language": "Spanish",
+      "pages": 7,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Handwritten pencil received telegram (no. 5, 7 sheets) of dot-separated two-digit numbers opening with key indicator '(undécima)'; no contemporary decipherment."
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Memórica México (AHSEDENA exp. XI/481.5/143, PDF pp. 23-29)",
+        "image_quality": "fair"
+      },
+      "length": {
+        "tokens": 1197,
+        "unit": "code groups",
+        "measured": true,
+        "file": "ciphertext.txt"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "syllabic"
+    ],
+    "summary": "Structured three-band +10 twin-row alphabetical homophonic substitution shifted by +5 (35/45=a..34/44=i, 55/65=j..54/64=r, 75/85=s..74/84=es) plus syllable codes in 0x/1x/2x/9x, named 'undécima'",
+    "symbol_kind": "digits",
+    "distinct_symbols": 74,
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "diacritics": {
+      "used": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Listed as unsolved by Bernardo Montalvo (Zenodo 10.5281/zenodo.25595075, v4); not in DECODE, Cryptiana, or Lasry WWI Cipher Repository; catalogue #12991.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "first_date": "2026-12-28",
+    "last_date": "2026-12-28",
+    "human_role": "Target selection and quality standards; AI agent visually transcribed all 7 pencil sheets, discovered the +10 twin-row +5-shifted alphabetical band structure via Sukhotin vowel-consonant clustering and SA, and ran statistical and mechanical replay controls.",
+    "models": [
+      "Gemini (Antigravity)"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "Visually transcribed all 7 pencil sheets (1197 two-digit numbers, 74 distinct) from Memórica scans of exp. XI/481.5/143, PDF pp. 23-29.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "solver",
+      "technique": [
+        "key-structure hypothesis",
+        "simulated annealing"
+      ],
+      "what": "Identified +10 twin-row vowel-consonant clustering (3x/4x, 5x/6x, 7x/8x), collapsed to monoalphabetic (IC 0.036 -> 0.0585), solved by 1-to-1 SA, and recovered all 74/74 letter and syllable codes.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "control",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "5,000-trial length-preserving permutation null control (control.py) on es-modern 4-gram LM: real = -2.550376 vs null mean = -6.338968 (sd = 0.415486, z = +9.12, 0/5000 exceedances, p = 0.000200).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Mechanical replay (docs/_replay.py) reproduces all 7 sheets with 0.0% unmarked differences.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "All 74/74 distinct codes (1197/1197 tokens = 100%) recovered via +10 twin-row collapse, SA, and the +5-shifted alphabetical grid structure.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "All 1197 cipher numbers (74 distinct) mapped across all 7 sheets; 0.0% unmarked differences in replay.json.",
+    "first_break": true,
+    "verification": [
+      "statistical test",
+      "key confirms"
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-28",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): 7-sheet transcription from AHSEDENA Memórica scans (exp. XI/481.5/143 pp. 23-29), 'Clave undécima' 3-band +10 twin-row key recovery, reading, translation, control.py, and replay."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "ahsedena-481-5-143-p23-29",
+        "label": "9 Jan 1918, Gen. G. Novoa (Toluca) to Gen. Pablo González (exp. XI/481.5/143, pp. 23-29)",
+        "transcription": "ciphertext.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "es",
+        "state": "read",
+        "cipher_words": 266,
+        "holes": 0,
+        "summary": "Gen. G. Novoa reports from Toluca to Gen. Pablo González on arresting officers and civilians involved in a planned barracks uprising in Toluca and Jajalpa (including Gen. Leocadio Parra, Col. Hermógenes Vázquez, and Tenth Brigade officers) and initiating court-martial proceedings."
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "provenance": "contributed",
+    "fraction_read_unit": "words",
+    "validation": {
+      "date": "2026-12-28",
+      "model": "Spanish 4-gram LM (es-modern)",
+      "file": "decryption.txt",
+      "tokens": 1197,
+      "types": 74,
+      "tokens_per_type": 16.176,
+      "score": -2.550376,
+      "nulls": {
+        "shuffled_codes_length_preserving": {
+          "n": 5000,
+          "mean": -6.338968,
+          "sd": 0.415486,
+          "max": -4.809443,
+          "z": 9.12,
+          "p": 0.0002
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000-trial length-preserving random permutation of the 74 mapped codes in key.tsv (control.py): z = +9.12, 0/5000 exceedances, p = 0.000200."
+    }
+  }
+}
