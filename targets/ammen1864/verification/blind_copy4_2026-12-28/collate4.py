@@ -14,9 +14,11 @@ Alignment: all four copies give the body in the same 13 lines and 107 words (wit
 alignment is word by word; the script asserts that each copy has 107 words.
 
 Rule (maintainer decision of 28 Dec 2026, NOTES.md, four copies): a place is settled when at least two copies read it
-undoubted and agree, and no other reading has as many undoubted copies; otherwise it stays a hole. A cipher word is
-sure when it was sure in the first count (not a code word, a probable or an emended word) and its place is settled
-with A's word (the word the reading uses).
+undoubted and agree, and no other reading has as many undoubted copies; otherwise it stays a hole. The copy rule
+settles places on the sheet, whatever the first copy read (session decision of 28 Dec 2026): a settled place is
+counted with its settled reading. Where that is A's word, the word is sure when it was sure in the first count (not a
+code word, a probable or an emended word). Where it is another word, the first count's verdict on A's word does not
+apply; the settled word is judged on its own (SETTLED_READINGS below), and a settled word not listed there is a hole.
 
 Words are compared without regard to capitals. A doubt on a word is one whose alternative is another word or another
 letter; I/J (one form in this hand), the place of an i-dot, a capital only and "+" / "&" (one sign) are not doubts on
@@ -76,6 +78,12 @@ D_DOUBTS = {
     106: ('L13 w1 "M"', 'M / No / Mr / Me', 'word'),
     107: ('L13 w2 "are."', 'are. / arc.', 'word'),
 }
+
+
+# Places settled with a reading other than A's word, by token: {settled word: hole reason, or None = read as written}
+# 38: "sig." = Sig. (signed), the abbreviation before "W. T. Sherman", read as written (C and D undoubted; with --strict
+# the place is unsettled and A's word keeps its first-count hole, rig. = probable Sig.).
+SETTLED_READINGS = {38: {'sig.': None}}
 
 
 def d_tokens():
@@ -161,16 +169,24 @@ def main():
         for i in sorted(states):
             if states[i][0] == kind:
                 out.append(f'  token {i:3d} {A[i-1]:12s} {"cipher" if i in cell else "null  "}  {states[i][2]}')
-    sure, holes, sure_set = 0, [], set()
+    sure, holes, sure_set, settled_other = 0, [], set(), []
     for i in sorted(cell):
         st, val, note = states[i]
         why = []
-        if i in C2.FIRST_HOLES:
-            why.append('first count: ' + C2.FIRST_HOLES[i])
-        if st == 'unsettled':
-            why.append('unsettled')
-        elif norm(val) != norm(A[i - 1]):
-            why.append(f'settled as {val!r}, not the first copy\'s word')
+        if st != 'unsettled' and norm(val) != norm(A[i - 1]):
+            # the sheet is read with the settled word; the first count's verdict on A's word does not apply
+            judged = SETTLED_READINGS.get(i, {})
+            if norm(val) not in judged:
+                why.append(f'settled as {val!r}, not the first copy\'s word; not judged')
+            elif judged[norm(val)]:
+                why.append(f'settled as {val!r}: ' + judged[norm(val)])
+            else:
+                settled_other.append(f'  token {i:3d} {A[i-1]:12s} -> {val!r} (settled reading, read as written)')
+        else:
+            if i in C2.FIRST_HOLES:
+                why.append('first count: ' + C2.FIRST_HOLES[i])
+            if st == 'unsettled':
+                why.append('unsettled')
         if why:
             holes.append(f'  token {i:3d} {A[i-1]:12s} grid {cell[i][0]} r{cell[i][1]} c{cell[i][2]}  ' + '; '.join(why))
         else:
@@ -188,6 +204,8 @@ def main():
                + (', '.join(f'{i} {A[i-1]}' for i in sorted(sure_set - three)) or 'none'))
     out.append('sure -> hole against the three-copy count: '
                + (', '.join(f'{i} {A[i-1]}' for i in sorted(three - sure_set)) or 'none'))
+    out.append('sure with a settled reading other than the first copy\'s word: ' + (str(len(settled_other)) if settled_other else 'none'))
+    out += settled_other
     out.append('holes:')
     out += holes
     out.append('heading, foot and docket (outside the count):')
