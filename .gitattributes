@@ -1112,6 +1112,7 @@ targets/prague1611/verification/blind_2026-12-18/* -text
 targets/prague1611/verification/kurrent_exam_2026-12-18/* -text
 targets/prague1611/verification/kurrent_exam_2026-12-18/exam/* -text
 targets/prague1611/verification/kurrent_exam_2026-12-18/scripts/* -text
+targets/psriisg764_1910/* -text
 targets/qingwu1909/finish_2026-12-20/tests/abba/* -text
 targets/qingwu1909/finish_2026-12-20/tests/k4b_k5/* -text
 targets/qingwu1909/item10_k4/freeze/* -text
@@ -1532,3 +1533,7 @@ targets/moermann1733/** -text -whitespace
 targets/charles1922/** -text -whitespace
 targets/mina1922/junta_minutes_1921/** -text -whitespace
 targets/servin1923/letters_1922/** -text -whitespace
+# psriisg764_1910: hashed tables end with an empty column; keep them as hashed
+targets/psriisg764_1910/key.tsv -whitespace
+targets/psriisg764_1910/pairs-v017.tsv -whitespace
+targets/psriisg764_1910/pairs-v027.tsv -whitespace
