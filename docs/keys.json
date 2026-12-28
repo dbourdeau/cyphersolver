@@ -1,5 +1,6 @@
 {
  "keys": [
+  {"id": "k-ammen1864", "label": "Route of the Department of the Ohio dispatch to Ammen, 29 Sept 1864", "kind": "rebuilt here", "by": "Brice Dudout, with an AI agent", "year": 1864, "note": "Two blocks of six columns, up 6, down 1, up 5, down 2, up 4, down 3; check words; code words ink, muscle, maxim, was valued from the printed Official Records text only. targets/ammen1864/key.json."},
   {"id": "k-madrid1628", "label": "Key to the Madrid newsletters of 1628 in Vatican Urb. lat. 1114", "kind": "rebuilt here", "by": "Claude (AI model) for Daniel Bourdeau", "year": 1628, "note": "20 letters, one sign each, and a second sign for o. targets/madrid1628/key.tsv."},
   {"id": "k-greek-numeral-sums", "label": "Greek letters written as two numbers that add up to their value", "kind": "contemporary key", "by": "Greek scribal convention, described by Carl Wessely, 1904", "year": null, "note": "Dated uses of 1020, 1105 and 1107 in V. Gardthausen, Griechische Palaeographie II (1913), pp. 314-316."},
   {"id": "k-vatgr308", "label": "Key to the invented signs in Vatican Vat. gr. 308, f. 361r", "kind": "rebuilt here", "by": "Claude (AI model) for Daniel Bourdeau", "year": null, "note": "11 of 15 signs have a value; spelled by sound. targets/vatgr308/key.tsv."},
@@ -10498,6 +10499,7 @@
   {"id": "k-lozano1908", "label": "Lozano to the 2nd Military Zone, 1908: rows by tens figure (1–3 a–j, 4–6 r and l–q, 7–9 r–z), cells counted 0, 9 … 1", "kind": "rebuilt here", "by": "Brice Dudout (with Claude Opus 5.6 agents); compared with Noriega's table by this project", "year": 1908, "note": "Each letter has three numbers. Noriega's table renumbered gives 76 of its 79 values. targets/lozano1908/key.tsv."}
  ],
  "links": [
+  {"key": "k-ammen1864", "target": "ammen1864", "how": "rebuilt from", "note": "Rebuilt from the sheet with the clear text printed in the Official Records at hand."},
   {"key": "k-madrid1628", "target": "madrid1628", "how": "rebuilt from", "note": "From f. 695r and the decipherment of the time on f. 696r."},
   {"key": "k-greek-numeral-sums", "target": "vatgr909", "how": "read unchanged", "note": "All 14 pairs."},
   {"key": "k-vatgr308", "target": "vatgr308", "how": "rebuilt from", "note": "From the repeated signs of the note itself."},
@@ -17850,6 +17852,7 @@
   }
  ],
  "source_links": [
+  {"source": "s-cyphersolver", "key": "k-ammen1864"},
   {"source": "s-cyphersolver", "key": "k-madrid1628"},
   {"source": "s-cyphersolver", "key": "k-vatgr308"},
   {"source": "s-cyphersolver", "key": "k-palgr385"},
@@ -21431,6 +21434,12 @@
   "bourdeaux1806": "Read from the ministry's French clear copies, not by a key: no Berlin key of 1806-07 was recovered or rebuilt, and Dudout's St Petersburg table of 1808 (k-bourdeaux1808) reads isolated groups only (0.8302 and 0.8065, under 0.85)."
  },
  "tried": [
+  {"key": "k-eckert-book1", "target": "ammen1864", "note": "Ink = President, Maxim = Gillmore/Boyle: not this card"},
+  {"key": "k-eckert-book2", "target": "ammen1864", "note": "Ink = Beauregard, Maxim = J. J. Reynolds: not this card"},
+  {"key": "k-eckert-book4", "target": "ammen1864", "note": "Maxim = Department; no ink or muscle: not this card"},
+  {"key": "k-eckert-book5", "target": "ammen1864", "note": "Maxim = south/skirmish; no ink or muscle: not this card"},
+  {"key": "k-eckert-book9", "target": "ammen1864", "note": "Ink = Abingdon; no muscle: not this card"},
+  {"key": "k-stager-first1861", "target": "ammen1864", "note": "the same route, none of the code words: not this card"},
   {"key": "k-greek-numeral-complement", "target": "vatgr308", "note": "not this cipher; the signs are invented"},
   {"key": "k-coislin126", "target": "vatgr308", "note": "tried; the signs are different"},
   {"key": "k-supplgrec223", "target": "vatgr308", "note": "tried; the signs are different"},
