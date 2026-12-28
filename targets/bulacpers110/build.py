@@ -48,11 +48,24 @@ for r in R:
 print(f"key against gloss, n1-n129: {ok} of {tot} = {ok/max(tot,1):.1%}; letters checked {len(seen)} of {len(KEY)}; differences {conf.most_common(20)}")
 print("letters used", len(set(signs) & KEY), "unused", sorted(KEY - set(signs)))
 if "--write" in sys.argv:
-    with open(os.path.join(H, "transcription.txt"), "w", encoding="utf-8", newline="\n") as f, \
-         open(os.path.join(H, "decryption.txt"), "w", encoding="utf-8", newline="\n") as o:
-        last = None
-        for r in R:
-            if r["page"] != last:
-                last = r["page"]; f.write(f"# n{last}\n"); o.write(f"# n{last}\n")
-            f.write(r["signs"] + "\n")
-            o.write(("[...]" if r["grade"] in ("X", "L") or r["word"] == "?" else r["word"]) + "\n")
+    # one line per page; words in the order of the page; corrections in the margin stay in words.tsv only
+    import itertools
+    HEAD = {"transcription.txt": "# The letter each sign stands for by its shape; ? = not legible; / between words",
+            "decryption.txt": "# The enciphered words as meant; * = differs in some letter from the signs, see words.tsv; [...] = not read or doubtful",
+            "translation.txt": "# The same words in English; [...] = not read or doubtful"}
+    for f in HEAD:
+        with open(os.path.join(H, f), "w", encoding="utf-8", newline="\n") as o:
+            o.write(HEAD[f] + "\n")
+            for p, g_ in itertools.groupby(W, key=lambda r: r["page"]):
+                out = []
+                for r in g_:
+                    hole = r["grade"] in "LX"
+                    exact = "".join(r["signs"].split()) == norm(r["word"])
+                    out.append(r["signs"] if f == "transcription.txt" else
+                               "[...]" if hole else r["sense"] if f == "translation.txt" else r["word"] + ("" if exact else "*"))
+                o.write(f"n{p}: " + " / ".join(out) + "\n")
+            if f == "transcription.txt":
+                o.write("# Lines that give no words, not counted\n")
+                for r in R:
+                    if r["part"] == "added":
+                        o.write(f"n{r['page']}: {r['signs']}\n")

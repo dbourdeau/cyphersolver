@@ -1,9 +1,9 @@
 # Paris, BULAC, MS.PERS.110: the secret alphabet of the *Asrār-i Qāsimī*
 
-Status: in progress (28 Dec 2026). The deciphering is done: read with known key, 762 of 787 enciphered words (96.8%). The key is written in the volume and small letters under the signs give most of the reading, so nothing was broken here. No page, ledger entry or DECODE edit has been made; these wait for Daniel Bourdeau's go-ahead. Not checked by a person who reads Persian.
+Status: read (28 Dec 2026) with the key written in the volume: 762 of 787 enciphered words (96.8%). Small letters under the signs give most of the reading, so nothing was broken here. Not checked by a person who reads Persian.
 
 - Scans: <https://archive.org/details/MS.PERS.110>. Page numbers "n7" are the archive.org image numbers; n162 = f. 82, n168 = f. 85.
-- The book: *Asrār-i Qāsimī* (Secrets, for Qāsim), a Persian book on tricks, talismans and marvels by Ḥusayn b. ʿAlī Wāʿiẓ al-Kāshifī. Author on n5-n6, title on n7, date of composition AH 907 (1501-2) in words on n161. This agrees with the BULAC record.
+- The book: *Asrār-i Qāsimī* (Secrets, for Qāsim), a Persian book on tricks, talismans and marvels by Ḥusayn b. ʿAlī Wāʿiẓ al-Kāshifī. Author and the patron, Sayyid Qāsim, on n5-n6, title on n7, date of composition AH 907 (1501-2) in words on n161. This agrees with the BULAC record.
 - The copy: 86 leaves, nastaʿliq, 15 lines to the page. Its date is unclear: f. 81v has 125[0], f. 82 has 1[2]23 (1808), which BULAC thinks more likely; a seal has 1238 (1822).
 
 ## What is in cipher
@@ -16,7 +16,7 @@ There are 787 enciphered words, 3,128 signs, on 128 pages from n7 to n160; 448 d
 
 - **It was deciphered in the 1520s.** The author's son ʿAlī (Ṣafī) rewrote the book in clear, shortened, for Durmish Khān; the work is the *Tuḥfa-yi khānī*. W. Ivanow, *Concise Descriptive Catalogue of the Persian Manuscripts in the Curzon Collection* (1926), no. 639, pp. 437-438, says the father's book was "transcribed in a secret script, called ʿilm-i-kashifi". Ivanow reports this of the work; it is not a note about the Paris copy.
 - W. Ivanow, *Concise Descriptive Catalogue of the Persian Manuscripts in the Collection of the Asiatic Society of Bengal* (1924), no. 1525, p. 712: a copy "partly written in special magical script", some of it deciphered between the lines at the beginning.
-- E. G. Browne's catalogue of Cambridge manuscripts, Q. 3 (9): "cabbalistic secret writing" to disguise words (`research/sweep_2026-11-15_arabic/part_C.md`).
+- Cambridge University Library, Browne Coll. Q. 3 (9), dated 14 Shawwāl 1268 (1852): "cabbalistic secret writing" to hide words (`research/sweep_2026-11-15_arabic/part_C.md`). A sibling session read the description copied in Fihrist (<https://www.fihrist.org.uk/catalog/manuscript_2592>) on 28 Dec 2026: the writing is credited to the translators named in the preface, among them Ḥakīm Abū l-Qāsim Aḥmad as-Samāwī, and a table of letters at the end is headed *qalam-i yūnānī* and *qalam-i suryānī*. No scan found, so it is not known whether that table is the key used here; in this volume those two names stand over other alphabets (n163-n168). The description also names the Bombay lithograph of 1302/1885, which prints the words in cipher (below).
 - P. Lory, "Kashifi's *Asrār-i Qāsimī* and Timurid magic", *Iranian Studies* 36/4 (2003) 531-541, read in the HAL preprint: mentions "a graphic code, a sort of secret alphabet"; prints no key.
 - Lithograph, Bombay 1885, Princeton copy, HathiTrust njp.32101046490411: prints the words in the same signs, without the small letters.
 - **Not seen:** M. Subtelny's chapter in *Islamicate Occult Sciences in Theory and Practice* (Brill, 2020), which may give the alphabet; any printed text of the *Tuḥfa-yi khānī*; the Tehran copies; the "code-opener" copies sold on Persian sites. So we do not claim that this key is unpublished.
@@ -69,7 +69,7 @@ Five model readers took the pages in shares. Each gave the letter of every sign 
 
 ## Cover names
 
-Under the cipher some words are the usual cover names: مشتری (Jupiter) for tin, زحل (Saturn) for lead, عقرب (scorpion) for sulphur. Only the last is explained on the page (n143, margin). علم with "yellow" is perhaps orpiment.
+Under the cipher some words are the usual cover names: مشتری (Jupiter) for tin, زحل (Saturn) for lead, عقرب (scorpion) for sulphur. The margin of n143 explains عقرب as sulphur; the other two are our explanation. علم ("sign") seems to be orpiment (the margin of n143 ends with زرنیخ); علم with "yellow" is perhaps the same.
 
 ## Not this cipher, and not counted
 
@@ -81,7 +81,50 @@ Some recipes name poisons or drugs. Only the single words are recorded here, not
 
 ## Files
 
-`key.tsv` the key; `words.tsv` every word with place, signs, small letters, reading, grade (H sure, M probable, L doubtful, X not read) and remark; `transcription.txt` and `decryption.txt` written by `python build.py --write`. Rows marked `correction` or `added` are not counted as words.
+`key.tsv` the key; `words.tsv` every word with place, signs, small letters, reading, grade (H sure, M probable, L doubtful, X not read) and remark; `transcription.txt`, `decryption.txt` and `translation.txt` (one line per page) written by `python build.py --write`. Rows marked `correction` or `added` are not counted as words.
+
+## A passage in full (n144, lines 1-5)
+
+The words in brackets are in cipher; the rest is written openly.
+
+    کبوتربازان عراق عرب حمامات مردم را صید بدین حیله میکنند و عملش چنانست که [زیره کرمانی] بگیرند و در [شراب انگوری عتیق] می آغازند سه شبانه روز
+
+"The pigeon-fanciers of Arab Iraq catch other people's pigeons by this trick. It is done so: they take [cumin of Kerman] and steep it in [old wine of grapes] for three days and nights."
+Then the cumin is dried and fed to trained pigeons; when these fly, the other pigeons follow them.
+
+## Transcription doubts
+
+Checked by the readers against the page image and the key; reasons are in the remark column of `words.tsv`.
+
+- ب ر ر ه ش م غ ت ? و د ا ه ه ک (n1 l. 1) - read: no word; checked: image, decode; kept open
+- ب ا ب ? ت ت ا و ط ا ض و ا ض ت (n1 l. 2) - read: no word; checked: image, decode; kept open
+- ک س ث ی (n32 l. 13) - read: perhaps کسی; checked: image, decode; doubtful, marked [...] in the reading
+- د ک (n45 l. 2) - read: perhaps دک; checked: image, decode; doubtful, marked [...] in the reading
+- ک ب (n64 l. 12) - read: no word; checked: image, decode; kept open
+- ک و ر ب ر ر ? ش ح ا ه ه د و (n64 margin) - read: no word; checked: image, decode; kept open
+- ا ط ه ک ث ب (n64 margin) - read: no word; checked: image, decode; kept open
+- ج ر ع (n68 l. 5) - read: perhaps جغد; checked: image, decode; doubtful, marked [...] in the reading
+- ع ل م (n72 l. 15) - read: perhaps علم; checked: image, decode; doubtful, marked [...] in the reading
+- د ث و د (n75 l. 7) - read: perhaps دود; checked: image, decode; doubtful, marked [...] in the reading
+- ا ل ح ل (n80 l. 3) - read: perhaps الخل; checked: image, decode; doubtful, marked [...] in the reading
+- ه ا ض ل ب ی (n84 l. 4) - read: no word; checked: image, decode; kept open
+- ع م ا ض ف ر (n84 l. 14) - read: perhaps علم اصفر; checked: image, decode; doubtful, marked [...] in the reading
+- س ج (n93 l. 2) - read: no word; checked: image, decode; kept open
+- س ن و ب (n93 l. 11) - read: perhaps سنوب; checked: image, decode; doubtful, marked [...] in the reading
+- د ل ش (n94 l. 10) - read: perhaps دلش; checked: image, decode; doubtful, marked [...] in the reading
+- خ ه م (n98 l. 2) - read: perhaps چه هم; checked: image, decode; doubtful, marked [...] in the reading
+- ق ی د ا ن (n99 l. 11) - read: perhaps قطران; checked: image, decode; doubtful, marked [...] in the reading
+- س (n112 l. 14) - read: no word; checked: image, decode; kept open
+- ن ف ح (n115 l. 9) - read: perhaps نیلوفر; checked: image, decode; doubtful, marked [...] in the reading
+- م ک ا ن (n120 margin) - read: perhaps مکان; checked: image, decode; doubtful, marked [...] in the reading
+- ل ح د ق (n133 l. 6) - read: perhaps خل حاذق; checked: image, decode; doubtful, marked [...] in the reading
+- ا ز ا ز (n138 l. 8) - read: perhaps ارز; checked: image, decode; doubtful, marked [...] in the reading
+- ل ب ا ب ن (n141 l. 7) - read: perhaps لبن اتن; checked: image, decode; doubtful, marked [...] in the reading
+- ا ن ب (n151 margin) - read: perhaps ارنب; checked: image, decode; doubtful, marked [...] in the reading
+- م ا ز ا ک (n155 l. 4) - read: perhaps مازو; checked: image, decode; doubtful, marked [...] in the reading
+- ا ج ی ف ز (n159 l. 14) - read: no word; checked: image, decode; kept open
+- ر ا ن (n160 l. 8) - read: perhaps ران; checked: image, decode; doubtful, marked [...] in the reading
+- ق ن د س ی (n160 l. 10) - read: perhaps قند سی; checked: image, decode; doubtful, marked [...] in the reading
 
 ## Remaining gaps
 

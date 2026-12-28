@@ -31,7 +31,7 @@
     "by": "llm from images",
     "source": "archive.org MS.PERS.110, colour",
     "image_quality": "good",
-    "notes": "3,128 signs in 787 words, counted by build.py. transcription.txt has 3,227 with corrections and added lines."
+    "notes": "3,128 signs in 787 words, counted by build.py. transcription.txt also has four lines that give no words."
    },
    "read": "read"
   }
@@ -180,7 +180,7 @@
     "cipher_words": 787,
     "holes": 25,
     "read_share": 0.968,
-    "summary": "Names of animals, parts of the body, plants, minerals and liquids in a book of tricks and talismans.",
+    "summary": "The hidden words of a Persian book of tricks and talismans, page by page: names of animals, parts of the body, plants, minerals and liquids. The text around them is in clear and is not copied here.",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.6, the session that made the reading; not a person",
@@ -188,7 +188,8 @@
      "reader_kind": "model",
      "independent": false,
      "note": "Small letters and margin notes confirm most words. No plain-text copy was compared."
-    }
+    },
+    "translation": "translation.txt"
    }
   ],
   "fraction_read": 0.968,
