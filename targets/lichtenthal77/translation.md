@@ -6,4 +6,4 @@ May God have mercy on it, from house to house.
 
 ## line 1
 
-Not read. The word pattern suggests "du ... mir und dir ... ander" (you ... me and to you another ...).
+"You are [dear?] [to me?], and to you [an]other." Probable, not sure: "du", "und dir" and "ander" are firm, and the verb, "mir" and "ein" are holes.
