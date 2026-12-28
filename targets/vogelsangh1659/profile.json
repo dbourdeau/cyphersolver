@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "target": "vogelsangh1659",
+  "title": "Pieter Vogelsangh (Copenhagen) to Johan de Witt, 13 September 1659 and 29 March 1660: four number-cipher passages on Montagu, Terlon, and Sidney (Brieven VI, pp. 175-176 and 409, cat. 13092)",
+  "documents": [
+    {
+      "id": "brieven-witt-v6-p175-176-cat13092",
+      "read": "read",
+      "shelfmark": "Brieven geschreven ende gewisselt tusschen den Heer Johan de Witt, Vol. VI (The Hague, 1725), pp. 175-176",
+      "date": "13 Sep 1659",
+      "year": 1659,
+      "country": "Dutch Republic",
+      "route": "Copenhagen -> The Hague",
+      "places": {
+        "from": "Copenhagen",
+        "to": "The Hague"
+      },
+      "language": "Dutch",
+      "pages": 2,
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "Printed bare in Brieven VI (1725), pp. 175-176."
+      },
+      "length": {
+        "tokens": 80,
+        "distinct": 40,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://archive.org/details/brievengeschreve06witt/page/n182/mode/1up",
+        "image_quality": "good",
+        "notes": "Verified visually against Internet Archive scans leaves 183-184 (pp. 175-176)."
+      }
+    },
+    {
+      "id": "brieven-witt-v6-p409-cat13092",
+      "read": "read",
+      "shelfmark": "Brieven geschreven ende gewisselt tusschen den Heer Johan de Witt, Vol. VI (The Hague, 1725), p. 409",
+      "date": "29 Mar 1660",
+      "year": 1660,
+      "country": "Dutch Republic",
+      "route": "Copenhagen -> The Hague",
+      "places": {
+        "from": "Copenhagen",
+        "to": "The Hague"
+      },
+      "language": "Dutch",
+      "pages": 1,
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "Printed bare in Brieven VI (1725), p. 409."
+      },
+      "length": {
+        "tokens": 39,
+        "distinct": 25,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://archive.org/details/brievengeschreve06witt/page/n417/mode/1up",
+        "image_quality": "good",
+        "notes": "Verified visually against Internet Archive scan leaf 417 (p. 409)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "polyalphabetic"
+    ],
+    "summary": "24-letter sliding reverse-numbered homophonic alphabet (a-z omitting j,u) keyed by a capital indicator letter K where 90 (and 66, 42, 18 mod 24) maps to K and descending integers step forward through the alphabet: idx = (alph.index(K) + 90 - n) mod 24.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "2",
+      "separation": "commas"
+    },
+    "distinct_symbols": 71,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true,
+      "max_per_vowel": 4,
+      "max_per_consonant": 4
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "separator symbol"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 28 Dec 2026"
+    ],
+    "first_date": "2026-12-28",
+    "last_date": "2026-12-28"
+  },
+  "solution": [
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "Verified all 119 cipher numbers across 4 passages directly against Internet Archive scans of Brieven VI (1725), pp. 175-176 and 409.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "solver",
+      "technique": [
+        "exhaustive search",
+        "key-structure hypothesis"
+      ],
+      "what": "Exhaustively searched mod-L affine sliding alphabets across L=22..26 and recovered the exact closed-form rule plaintext = ALPH[(ALPH.index(K) + 90 - n) % 24] over the 24-letter Dutch alphabet (90=K), unlocking all 4 passages (114/119 numbers literal exact = 95.8%) and diagnosing printed G as S.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "10,000-trial random 24-letter alphabet permutation control with matched mod-24 homophonic structure scored by Dutch bigram log-likelihood (0/10,000 exceedances).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Recovered the exact 1-parameter sliding reverse-numbered 24-letter cipher rule idx = (alph.index(K) + 90 - n) mod 24 directly from the 119 printed numbers in Brieven VI pp. 175-176 and 409; 114/119 numbers (95.8%) decode literally without emendation, 20/20 words read, 0.0% unmarked.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "provenance": "contributed",
+    "first_break": true,
+    "verification": [
+      "matched control",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-28",
+      "verdict": "pass",
+      "notes": "10,000-trial random 24-letter alphabet permutation control in control.py passes with 0/10,000 exceedances (p < 0.0001); docs/_replay.py --check passes with 0.0% unmarked differences."
+    },
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #13092"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-28",
+        "note": "Visual verification of Brieven VI pp. 175-176 & 409, ciphertext-only recovery of sliding mod-24 key, replay, and 10,000-trial control (with AI assistance (Gemini))"
+      }
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_unit": "tokens",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md: 119/119 tokens decoded (114/119 = 95.8% literal exact, 5 printer/copy slips bracketed), 20/20 words read, 0.0% unmarked.",
+    "key_file": [
+      "key.tsv"
+    ],
+    "texts": [
+      {
+        "doc": "brieven-witt-v6-p175-176-cat13092",
+        "label": "Pieter Vogelsangh to Johan de Witt, 13 September 1659 (Brieven VI, pp. 175-176)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Dutch",
+        "state": "read",
+        "read_share": 1.0,
+        "cipher_words": 15,
+        "holes": 0,
+        "summary": "Vogelsangh warns De Witt that he holds Admiral Montagu no better than a Swede himself, notes grain supplies will not be abundant, and reports that had certain letters gained a hearing, complaints would have been lodged against De Witt's conduct."
+      },
+      {
+        "doc": "brieven-witt-v6-p409-cat13092",
+        "label": "Pieter Vogelsangh to Johan de Witt, 29 March 1660 (Brieven VI, p. 409)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Dutch",
+        "state": "read",
+        "read_share": 1.0,
+        "cipher_words": 5,
+        "holes": 0,
+        "summary": "Vogelsangh blames almost the whole cause of the slights against Dutch envoys on a corrupted Chevalier de Terlon and notes that the Lords Principals are complaining about Algernon Sidney."
+      }
+    ]
+  }
+}
