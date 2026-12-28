@@ -95,30 +95,82 @@ Preserving the surrounding clear German words in `ct.txt` as fixed 5-gram bounda
 
 Token counts (`verify_replay.py`): **181 of 185 cipher tokens decoded (`97.8%`)** — 165 letter tokens + 16 nulls — leaving 4 single-occurrence underlined codes open (`474`, `799`, `432`, `423`). Cipher-word share: **22 of 26 cipher words read as sure (`84.6%`)**, 4 open-code holes.
 
+## Pass of 28 Dec 2026 (this project): sibling keys, glosses and the four codes
+
+Aim: take the four open codes past the read bar. Result: **no change to the reading.** The figures stay 22 of 26
+cipher words (84.6%) and 181 of 185 numbers (97.8%).
+
+- **Strict recount (README word rule).** `reading.md` has 26 cipher words (the `«»` spans). Four are holes: `[474]`,
+  `se[799]nr`, `[432]` and `[423]`, so 22 of 26 are read (84.6%). The letter has fewer than 40 cipher words, so the
+  short-text floor applies: it would be *read* with at most 2 holes. Two of the four codes would have to be sure.
+  None is (below).
+- **Sibling keys in the same volume.** Add MS 32270 ff. 2–41 holds the Deciphering Branch's keys for the Imperial
+  court. DECODE R7916–R8048 were listed (metadata only, one request each), and the images of every Imperial key on
+  ff. 2–18 were downloaded and read, together with R7980 (f. 141, "Starh? & Collorado"). Image access needs no
+  login. None has R7927's letter table (2 = a, 4 = b, 10 = e, 23 = n, 33 = e, 40 = r):
+  - R7916 (f. 2, no names, "ao 1721?"): 1 = r, 2 = c, 3 = u, 115 König, 201 Hannover.
+  - R7920 (f. 8, Court of Vienna ↔ Resident Hoffmann, Palm's predecessor in London): 2 = b, 3 = a, 4 = z, going down.
+  - R7921 (f. 9, Pentenried ↔ Starhemberg, 1724): symbols and numbers, 10 = w, 20 = o, 21 = l, 22 = i, 72 Engelland.
+  - R7922 (f. 10, endorsed "Count … with Königsegg-Erps / Palm / 1726"): a French nomenclator (Electeur, France, Portugal, Roy, Stanhope).
+  - R7923 (f. 11, Palm ↔ Königsegg): a 1–1000 worksheet in German and French, with no letter rows like R7927's.
+  - R7924 (f. 12, "The Court of Vienna with Palm / Rabutin"): letters in two runs over 105–192 (132 = a going down, 133 = a going up),
+    then a one-part alphabetical vocabulary from 201 (ab, aber … 342 Engelland, 431 Hannover, 492 König, 494 Königseck, 496 Krieg).
+    It has the same kind of design (alphabet laid both ways, words in alphabetical order) but other numbers.
+    R7927's 474 ≠ 492 König and 423 ≠ 342 Engelland. The two values that lie close (432 and 431 Hannover) are a coincidence of an unrelated table.
+  - R7925 (f. 13, "The Emperor & Ct. Staremberg, Sinzendorff &c."): a syllabic nomenclator (2 zero, 8 bri, 21 alliantz, 411 Ihro Kayserl. Mayt, 417 der König).
+  - R7926 (f. 15, Emperor ↔ Palm): a 1–1100 syllabary (1 zero, 2 bro, 4 za, 5 ab, 6 fle).
+  - R7928 (f. 18, Windischgrätz ↔ Starhemberg): checked on the image again, with 2 = b, 3 = w, 10 = i, 40 = r, 48 = c.
+    It is not R7927's key (2 = a, 10 = e, 48 = n).
+  - R7917–R7919 are French and Italian syllable worksheets and large 1000–2400 codes. R7980 is a 1000–2400 code.
+  - R7929 (ff. 19–40, the Emperor to Starhemberg, "Decrypted") still has **no images** on DECODE (0 files).
+  So the volume does not hold R7927's key. It was not found among the branch's rebuilt Imperial keys.
+- **The leaf itself (DECODE images P2, P3 at full size, 2,900 px).** Two hands wrote above the numbers.
+  The pale hand, in the same ink as the letter, wrote 23 = n, 33 = e, 9 = u (ũ), 24 = m and *der* over 230. The first four
+  agree with the key. The darker hand wrote tall ſ/h marks over 40, 10 and 8, and these disagree with it. **474 and 799 carry the
+  same small pale mark**, a "2"-shaped curl over a short bar. It has the shape of the u-bogen in *zũ* and *ũnd*. 432, 423
+  and 380 are underlined and carry no mark. The mark over 474 and 799 is read here as no value: as a letter it gives no sense
+  in either place. It may be a class mark of the code. The dark mark over *erfolgen* belongs to the clear word, not to 432.
+- **Alphabetical order.** R7927's key does not have a one-part vocabulary. Its letter homophones above 100 run
+  124 a, 138 i, 170 e, 210 u, 230 e, 380 v, which is out of alphabetical order. So neighbouring numbers say nothing about 423, 432
+  and 474. (Under such an order, E < H < K would fit 423 < 432 < 474, but it cannot be tested.)
+- **799, structurally.** `38 33 [799] 48 40` gives s e ? n r. No value of 799 spells *seiner*. One letter (*i*) gives
+  *seinr*, which still needs a supplied *e*. *ei* gives *seeinr*. A value *ine* gives *seinenr*. So the word stays a hole
+  whatever 799 is. Either the writer slipped or a number is misread. Sure value: none.
+- **474, 432 and 423 in context.** By the sense and the history they are George I (or "der König"), Hanover (Countess Platen
+  died there on 23 Jan 1726) and England or the King. Each occurs once, so all three are values from context and stay holes
+  under the read bar. They are probable, not sure.
+- **Language-model check** (`lang` `de-1740s`, per-letter score in the clear context). For 799 the best fill is no letter at all (−3.17), then *i* (−3.23) and *iner*/*ine* (−3.29); the spread is too small to decide. For 474, *er* (−2.61) and *der koenig* (−2.68) lead. For 432, *hannover* (−2.70) narrowly beats *wien* (−2.73). For 423, *engelland* (−2.85) beats *hannover* (−2.98). The model agrees with the historical guesses but cannot make them sure: they stay probable.
+- **Print and web.** Google is refused by this session's network (`www.google.com`). Google Books' API answered 429.
+  Earlier print searches (21 Sept, 3 Nov 2026) stand.
+
 ## Transcription doubts
 
 Note: `ct.txt` was transcribed by an earlier LLM session from DECODE images (`IMG_R7927_I35710_P1-P4`); no new image check was performed in the pass of 24 Dec 2026 by the contributor; the first three cipher lines were compared on the published crop afterwards (item 8 above). BL high-res photography was ordered 26 Oct 2026.
 
 - `799` (line 4, `38 33 799 48 40 49 23 20 210 48 35 36`) - read: open (`se[799]nr ankunft`); checked: image, decode, transcription; the number is written 799 and underlined on the crop, inside `seith se[799]nr ankunft hier` (seit seiner Ankunft hier); one occurrence, so the value is not fixed.
-- `ms kaui` (line 10, clear text `bey denen ms kaui geringes nachdencken`) - read: clear text left as transcribed; checked: transcription; probable Kurrent misreading of `ministern kein` or `uns kein` in the clear passage.
+- `ms kaui` (line 10, clear text `bey denen ms kaui geringes nachdencken`) - read: clear text left as transcribed; checked: transcription, image (28 Dec 2026, DECODE P2 at full size); the leaf has `M.s` (an abbreviation with a raised s, probably *Ministres*/*Messieurs*) and then a Kurrent word that reads *kein* (k, e written like n, i, n written like u). So the phrase is probably *bey denen M.s kein geringes nachdencken*. This is clear text, outside the cipher count, and the transcription files are left unchanged until a person checks it.
 
 ## Remaining gaps
 
-- `474` (line 4, 1 occurrence, underlined) — blocker: open-codes; single-occurrence nomenclator code before `selbst ist ...` (historically King George I, unverified without a second occurrence or key sheet).
-- `799` (line 4, 1 occurrence, underlined) — blocker: open-codes; single-occurrence underlined code inside `se[799]nr ankunft` (needs image check or key sheet).
-- `432` (line 8, 1 occurrence, underlined) — blocker: open-codes; single-occurrence nomenclator code in `die zu [432] erfolgen todtfall der graeffin von platten` (historically Hanover, where Countess Platen died 23 Jan 1726, unverified without a key sheet).
-- `423` (line 11, 1 occurrence, underlined) — blocker: open-codes; single-occurrence nomenclator code in `man um [423] in die aeusserste zerrittung und verderben zu bringen` (contextually England / King George I, unverified without a key sheet).
+- `474` (line 4, 1 occurrence, carries the pale "2" mark) — blocker: open-codes;
+  Single-occurrence nomenclator code before `selbst ist ...`; probably *der König* / *er* (George I) by sense and LM, not sure. Tried 28 Dec 2026: every Imperial key on Add MS 32270 ff. 2–18 and f. 141 (none is this key), alphabetical order (the key has no one-part vocabulary), LM. Blocked by the missing key: Palm's own key, or a decipherment of the time, is not on DECODE (R7929 has no images) and would be in Vienna (HHStA, England Berichte 1726) or the BL.
+- `799` (line 4, 1 occurrence, underlined, same pale "2" mark) — blocker: open-codes;
+  Inside `se[799]nr ankunft`; no value spells *seiner* (s e ? n r), so the word is a hole whatever 799 is. Tried: image at full size (the number is clearly 799), structural fill, LM (no decision). Blocked by the missing key; the BL 300 dpi order (26 Oct 2026) can confirm the digits of 48 40.
+- `432` (line 8, 1 occurrence, underlined) — blocker: open-codes;
+  Probably Hannover (Countess Platen died there 23 Jan 1726; LM agrees narrowly), not sure. Tried as for 474. The 431 Hannover of R7924 is an unrelated table. Blocked by the missing key.
+- `423` (line 11, 1 occurrence, underlined) — blocker: open-codes;
+  Probably England (LM *engelland*), or the King, not sure. Tried as for 474. Blocked by the missing key.
 
 ## Escalation
 
-- [x] siblings (checked `R7928` Windischgrätz–Starhemberg fragment: shares `40=r`, differs on `23=u` vs `23=n`; checked `R7930` French/Italian worksheet: different system)
+- [x] siblings (checked `R7928` Windischgrätz–Starhemberg fragment: shares `40=r`, differs on `23=u` vs `23=n`; checked `R7930` French/Italian worksheet: different system). 28 Dec 2026: every key image of R7916–R7926 and R7980 (the Imperial keys of Add MS 32270, incl. Vienna–Palm R7924, Emperor–Palm R7926, Palm–Königsegg R7922/R7923, Emperor–Starhemberg R7925, Pentenried–Starhemberg R7921) read; none is this key
 - [x] clear-pages (interspersed clear German passages in `ct.txt` used as 5-gram boundary context; no clear copy of the enciphered words on DECODE)
-- [x] known-keys: R7928 (Windischgrätz and Starhemberg) tested and does not fit; R7930's worksheet is another system; no other key for this letter known on DECODE
+- [x] known-keys: R7928 (Windischgrätz and Starhemberg) tested and does not fit; R7930's worksheet is another system; 28 Dec 2026, the 14 other key records on ff. 2–18 and R7980 compared on the images: none fits (see the pass of 28 Dec 2026)
 - [x] print: web searches of 21 Sept and 3 Nov 2026 (BHO, Cryptiana, the literature on the Deciphering Branch): no printed decipherment of this letter
-- [x] key-rebuild: the rule gives every number from 1 to 48; the four open codes occur once each and no context fixes them
-- [x] retry: the whole letter was decoded again with the finished key (`verify_replay.py`), 181 of 185 numbers
+- [x] key-rebuild: the rule gives every number from 1 to 48; the four open codes occur once each and no context fixes them; 28 Dec 2026, alphabetical order tested (the key has no one-part vocabulary) and 799 tested structurally (no value spells *seiner*)
+- [x] retry: the whole letter was decoded again with the finished key (`verify_replay.py`), 181 of 185 numbers; 28 Dec 2026, the four codes retried in context with the `de-1740s` model (probable values only)
 - [x] key-structure (24-letter parity-interleaved boustrophedon `1–48` + extra homophones + `51–79` null band completely recovered)
-- [ ] images (waiting on the 26 Oct 2026 BL 300 dpi imaging order for ff. 16v–17r to verify `799` and Kurrent clear passages)
-- [ ] archives (Vienna HHStA England Berichte 1726 or BL Add MS 32270 `R7929` ff. 19–40 not yet inspected for the 4 single-occurrence nomenclator codes)
+- [ ] images (28 Dec 2026: the full-size DECODE images P2 and P3 were read for the glosses and the four codes. 799 is clearly written. Still waiting on the 26 Oct 2026 BL 300 dpi order for a check of every number and the Kurrent clear passages)
+- [ ] archives (Vienna HHStA England Berichte 1726 not inspected (needs the archive); BL Add MS 32270 `R7929` ff. 19–40 has no images on DECODE (checked 28 Dec 2026); the keys on ff. 2–41 are not this key)
 
 
