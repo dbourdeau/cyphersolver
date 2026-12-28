@@ -10306,9 +10306,9 @@
   "r8361": {
    "writeup": "https://cyphersolver.com/r8361.html",
    "key": {
-    "none": "Walsingham-Burghley 1572 key not known to survive; not on DECODE or in print"
+    "none": "values of the name codes set by position from passages printed deciphered by Conyers Read (1925, 1960); the name Maisonfleur matched to the letter run; no key sheet online"
    },
-   "cite": "Dudley Digges, The Compleat Ambassador (London 1655), pp. 297-301",
+   "cite": "Conyers Read, Mr Secretary Walsingham and the Policy of Queen Elizabeth i (1925), pp. 246-247; Dudley Digges, The Compleat Ambassador (London 1655), pp. 283, 299-301 (cipher left as figures)",
    "fields": {
     "sender": "Robert Dudley, Earl of Leicester; William Cecil, Lord Burghley; Sir Francis Walsingham",
     "receiver": "Walsingham; Sir Thomas Smith; Burghley",
@@ -10320,11 +10320,10 @@
    "records": {
     "R8361": {
      "decode_status": "Non-decrypted",
-     "proposed": "Non-decrypted",
-     "note": "Walsingham's Paris letter-book, ff. 367r-369v: end of Leicester to Walsingham (Nov 1572), Burghley to Walsingham 7 Nov 1572, Walsingham to Smith and to Burghley 27 Nov 1572. Clear English, printed in Digges 1655 pp. 297-301 with the cipher left as figures. Boxed code [3] = the Queen (context, 4 uses); [7], [9], H and a nine-sign letter run on f. 367r unread. Images P5/P6 are in reverse folio order (P6 = f. 369r). Siblings R8357, R8363.",
-     "reading": null,
+     "proposed": "Partially decrypted",
+     "note": "Walsingham's Paris letter-book, ff. 367r-369v: end of Leicester to Walsingham (Nov 1572), Burghley to Walsingham 7 Nov 1572, Walsingham to Smith 27 Nov and to Burghley 26 Nov 1572. Clear English with 11 items in cipher; 10 have a value. The fourteen-sign run on f. 367r is the name Maisonfleur, an agent of the Duke of Alencon; [3] = the Queen, [9] = Alencon, [7] once the King of France (after Read 1925). The letter H is open. Images P5/P6 are in reverse folio order (P6 = f. 369r). Siblings R8358, R8363, R8364.",
+     "reading": "decode_updates/decryptions/R8361.txt",
      "sent": false,
-     "reading_not_needed": true,
      "transcription": [
       "targets/r8361/transcription.txt"
      ]
@@ -11148,14 +11147,14 @@
   "r8364": {
    "writeup": "https://cyphersolver.com/r8364.html",
    "key": {
-    "none": "Walsingham's cipher of 1571 (TNA SP 106/2 f. 141A, cited by Tu 2012) is not on DECODE; the place name was read from its repetitions, not from a key"
+    "none": "no key sheet online (Walsingham's cipher of 1571 is TNA SP 106/2 f. 141A, cited by Tu 2012); values by position from the decipherment printed by Conyers Read (1960)"
    },
-   "cite": "D. Digges, The Compleat Ambassador (London 1655), pp. 301, 303, 313, 327; BL Cotton MS Vespasian F VI f. 197 (catalogue: French letter asking that a ship be kept waiting at St Valery, 11 Dec 1572); H.-Y. Tu, PhD thesis, York 2012; Folger Shakespeare Library, Elizabethan Court Day by Day 1573 (entry for 29 Jan, after C. Read, Lord Burghley and Queen Elizabeth, 1960, pp. 94-95)",
+   "cite": "Conyers Read, Lord Burghley and Queen Elizabeth (1960), pp. 94-95 (deciphered); D. Digges, The Compleat Ambassador (London 1655), pp. 301, 303, 313, 327 (cipher left as signs); BL Cotton MS Vespasian F VI f. 197",
    "fields": {
     "author": "William Cecil, Lord Burghley (letter-book copy)",
     "receiver": "Sir Francis Walsingham, ambassador in France",
     "origin_city": "London (Westminster)",
-    "start_year": "1573 (29 Jan 1573 per Folger/Read; dated Feb 1572 old style in the letter-book)",
+    "start_year": "1573 (29 Jan 1573, Read 1960; Feb 1572 old style in the letter-book)",
     "cleartext_lang": "English",
     "plaintext_lang": "English",
     "cipher_types": "homophonic substitution with nomenclator (name codes, cover-names with boxed markers)"
@@ -11163,8 +11162,8 @@
    "records": {
     "R8364": {
      "decode_status": "Non-decrypted",
-     "proposed": "Partially decrypted",
-     "note": "Walsingham's embassy letter-book (Harley MS 260), not an original: end of Walsingham's letter of 6 Feb 1572/3, then Burghley to Walsingham, early 1573, printed in Digges 1655 p. 327 with the cipher undeciphered. The six-sign place name '2 0 ‡ H 6 1' reads VALERY (St Valery): the same word appears in four letters of Nov 1572-Feb 1573 printed by Digges (pp. 301, 303, 313, 327; also R8363 f. 398), and Cotton Vespasian F VI f. 197 is a letter asking for a ship to be kept waiting at St Valery. Unread: a nine-sign run on f. 419v and person codes 3, II, tt; the boxed 9s mark cover-names. Key: TNA SP 106/2 f. 141A (not on DECODE). Original: Cotton Vespasian F VI (f. 245?). Added 1 Oct 2026: a Folger chronology (after Read 1960, pp. 94-95), pointed out by Adam Wright, summarises this letter under 29 Jan 1573 and gives the date and the people: Davison = Maisonfleur, Hall = the Queen, Glasgow = the Duke of Alencon (not the Archbishop of Glasgow), [9] and tt read as Alencon, 'this last gentleman' = La Mole; the ship is the one sent to bring Alencon to England. By sense, not from a key.",
+     "proposed": "Decrypted",
+     "note": "Walsingham's embassy letter-book (Harley MS 260), not an original: end of Walsingham's letter of 6 Feb 1572/3, then Burghley to Walsingham, 29 Jan 1573. Clear English with 13 items in cipher, all with a value, by position from the decipherment printed by Conyers Read in 1960: [9], a crossed double stroke and once 3 = the Duke of Alencon; 3 after 'Glascoe' and 'Hall' = the Queen; II = the French King; 2 0 ‡ H 6 ) = Valery (St Valery; also in R8363); the nine-sign run on f. 419v = 'she would marry him' (phrase only). 'Davison' = Maisonfleur. Original probably Cotton Vespasian F VI f. 245.",
      "reading": "decode_updates/decryptions/R8364.txt",
      "sent": false,
      "transcription": [

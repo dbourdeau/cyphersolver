@@ -25,7 +25,7 @@
   {"id": "k-ors1964", "label": "Örs's key to the two Topkapı scrolls: 27 signs, one for each letter", "kind": "scholar's key", "by": "Hayrullah Örs", "year": null, "found": 1964, "note": "Belleten 28/109 (1964), plate 3; found by counting the signs of the Turkish and the Persian scroll. Numbered copy in targets/ors1964/key.tsv."},
   {"id": "k-medieval-next-letter-vowels", "label": "Medieval vowel cipher: a e i o u written b f k p x (Bischoff no. 11a)", "kind": "contemporary key", "by": "Medieval scribal convention, described by Bischoff (1954)", "year": null, "note": "Each vowel is written as the letter after it; the other letters stand for themselves. A Carolingian treatise ascribes it to Boniface. Bischoff, MIÖG 62 (1954), p. 4, no. 11a."},
   {"id": "k-laredo1926", "label": "The Laredo letter pairs, 1926 (\"Chema\" and \"Dr. Martines\")", "kind": "rebuilt here", "by": "cyphersolver (Claude Opus 5.5 agents)", "year": 1926, "note": "Seven pairs exchanged both ways: A-M, E-L, I-S, O-T, U-R, B-Y, D-X; H-Z as well in the letters signed Chema. targets/laredo1926/key.tsv."},
-  {"id": "k-vienna2223-karlsruhe340", "label": "Mixed alphabet of Vienna Cod. 2223 and Karlsruhe 340", "kind": "rebuilt here", "by": "Claude (AI model) for Daniel Bourdeau", "year": 815, "note": "Letters of several alphabets, more than one sign for some letters. Values from five known openings in Vienna 2223, completed from the sense of the Karlsruhe lines. Script described by Bischoff, MIÖG 62 (1954), no. 28. targets/karlsruhe340/key.tsv."},
+  {"id": "k-vienna2223-karlsruhe340", "label": "Mixed alphabet of Vienna Cod. 2223 and Karlsruhe 340", "kind": "rebuilt here", "by": "Claude (AI model) for Daniel Bourdeau", "year": 815, "note": "Letters of several alphabets, more than one sign for some letters. Values from five known openings in Vienna 2223, completed from the sense of the Karlsruhe lines and corrected from the reading Bischoff printed in 1952 (Libri Sancti Kyliani, 52 f.). targets/karlsruhe340/key.tsv."},
   {"id": "k-coislin126", "label": "Key to the invented signs in BnF Coislin 126, f. 86r", "kind": "rebuilt here", "by": "Claude (AI model) for Daniel Bourdeau", "year": null, "note": "20 signs, some of them turned or disguised Greek letters. targets/coislin126/key.tsv."},
   {"id": "k-supplgrec223", "label": "Key to the invented signs in BnF Supplément grec 223, f. I and f. 64v", "kind": "rebuilt here", "by": "Claude (AI model) for Daniel Bourdeau", "year": null, "note": "25 signs, spelled by sound, vowels stacked on consonants. targets/supplgrec223/key.tsv."},
   {"id": "k-grec1038", "label": "Key to the invented signs in BnF Grec 1038, f. 152v", "kind": "rebuilt here", "by": "Claude (AI model) for Daniel Bourdeau", "year": null, "note": "23 signs, one for each sound of spoken Greek; many are Greek letters turned over, mirrored or taken apart. targets/grec1038/key.tsv."},
@@ -10537,9 +10537,45 @@
    "by": "Claude (Anthropic), run by Daniel Bourdeau",
    "year": 700,
    "note": "From the same text in Latin letters on the same wall. Undated; the year is a placeholder. δ θ ξ ρ ψ not known. targets/saqqara331/key.tsv."
+  },
+  {
+   "id": "k-bnfarabe44",
+   "label": "The copyist Irmiya's signs, Paris: 22 signs",
+   "kind": "rebuilt here",
+   "by": "Claude (Anthropic), run by Daniel Bourdeau",
+   "year": 1635,
+   "note": "One sign for a letter. targets/bnfarabe44/key.tsv."
+  },
+  {
+   "id": "k-bnfarabe63",
+   "label": "The copyist Ahmad ibn Ali's signs, Paris: 19 letters",
+   "kind": "rebuilt here",
+   "by": "Claude (Anthropic), run by Daniel Bourdeau",
+   "year": 1340,
+   "note": "Several signs for some letters; some shapes change after the first signatures. targets/bnfarabe63/key.tsv."
+  },
+  {
+   "id": "k-vatar168",
+   "label": "The signs in Vat. ar. 168: 19 signs",
+   "kind": "rebuilt here",
+   "by": "Claude (Anthropic), run by Daniel Bourdeau",
+   "year": 1633,
+   "note": "One sign for a letter. targets/vatar168/key.tsv."
+  },
+  {
+   "id": "k-bnfsyr173",
+   "label": "Tree alphabet in BnF Syriaque 173: rows and places",
+   "kind": "rebuilt here",
+   "by": "Claude (Anthropic), run by Daniel Bourdeau",
+   "year": 1600,
+   "note": "Strokes on the right give the row, on the left the place. targets/bnfsyr173/tree_key.txt."
   }
  ],
  "links": [
+  {"key": "k-bnfsyr173", "target": "bnfsyr173", "how": "rebuilt from", "note": "From the strokes and the letters written below the signs in the manuscript."},
+  {"key": "k-vatar168", "target": "vatar168", "how": "rebuilt from", "note": "From the signs themselves, with the usual closing words of a text."},
+  {"key": "k-bnfarabe63", "target": "bnfarabe63", "how": "rebuilt from", "note": "From the signs themselves, with the set phrases of copyists."},
+  {"key": "k-bnfarabe44", "target": "bnfarabe44", "how": "rebuilt from", "note": "From the signs themselves, with the set phrases of copyists."},
   {"key": "k-mastuerzo1920", "target": "pesqueira1920", "how": "read unchanged", "note": "Thirteen passages of 10 to 23 November 1920; 1,543 of 1,743 words straight from the key."},
   {"key": "k-hernandez1876", "target": "hernandez1876", "how": "rebuilt from", "note": "Nine telegrams of August to October 1876; 132 of 161 cipher words."},
   {"key": "k-ortega1876", "target": "hernandez1876", "how": "rebuilt from", "note": "Five telegrams of August to October 1876; 63 of 71 cipher words."},
@@ -10552,6 +10588,12 @@
   {"key": "k-almaraz1880", "target": "cuellar1877", "how": "rebuilt from", "note": "The letter of 2 June 1880; 76 of 77 cipher words from the key."},
   {"key": "k-valdes1882", "target": "cuellar1877", "how": "rebuilt from", "note": "The telegram of 18 January 1882; its 4 cipher words."},
   {"key": "k-galvan1887", "target": "galvan1887", "how": "rebuilt from", "note": "From the ciphertext alone; 16 of 18 cipher words."},
+  {
+   "key": "k-greek-numeral-complement",
+   "target": "bodlmarshallor23",
+   "how": "read unchanged",
+   "note": "Date line only, with a year written as six numerals to be added; the other two lines use the letter-before cipher."
+  },
   {
    "key": "k-greek-numeral-complement",
    "target": "bnfcopte70",
@@ -10622,7 +10664,7 @@
   {"key": "k-laredo1926", "target": "laredo1926", "how": "rebuilt from", "note": "pairs from the pencil glosses and the clear version of DCXXI.13.1305.2; 58 of 78 cipher words exact"},
   {"key": "k-greek-numeral-complement", "target": "supplgrec636", "how": "read unchanged", "note": "All 33 cipher letters."},
   {"key": "k-grec2228", "target": "grec2228", "how": "adapted", "note": "Written just above the text; one value corrected from the text, two unlisted signs added."},
-  {"key": "k-vienna2223-karlsruhe340", "target": "karlsruhe340", "how": "rebuilt from", "note": "14 of 34 signs fixed by the known openings in Vienna 2223, the rest from the sense."},
+  {"key": "k-vienna2223-karlsruhe340", "target": "karlsruhe340", "how": "rebuilt from", "note": "14 of 33 letter signs fixed by the known openings in Vienna 2223, the rest from the sense and from Bischoff's reading of 1952."},
   {"key": "k-coislin126", "target": "coislin126", "how": "rebuilt from", "note": "From the clear copy of the prayer beside the signs; 69 of 73 signs."},
   {"key": "k-supplgrec223", "target": "supplgrec223", "how": "rebuilt from", "note": "From small Greek letters above part of the third line; confirmed by the clear copy on f. 64v."},
   {"key": "k-grec1038", "target": "grec1038", "how": "rebuilt from", "note": "From the plain-letter lines of the note, one word of which is half in cipher; 390 of 393 signs."},
@@ -21461,6 +21503,10 @@
    "source": "s-cyphersolver",
    "key": "k-arabe1224"
   },
+  {"source": "s-cyphersolver", "key": "k-bnfarabe44"},
+  {"source": "s-cyphersolver", "key": "k-bnfsyr173"},
+  {"source": "s-cyphersolver", "key": "k-vatar168"},
+  {"source": "s-cyphersolver", "key": "k-bnfarabe63"},
   {"source": "s-cyphersolver", "key": "k-averroes1350"},
   {
    "source": "s-cyphersolver",
@@ -21468,11 +21514,15 @@
   }
  ],
  "unlinked": {
+  "smc29riddle": "No secret key: each number is the sum of the ordinary Syriac letter values of a word (28 Dec 2026).",
+  "smc37trees": "The tree alphabet is a known one, and the page itself gives the number value of each letter (28 Dec 2026).",
+  "nubiannames": "No secret key: each number is the sum of the ordinary Greek letter values of a name (28 Dec 2026).",
   "brock1814": "The key of the time kept in the same archive file; no catalogued key entry yet (26 Dec 2026).",
   "brock1814b": "A codebook of the time in L0221/0003 of the same collection; no catalogued key entry yet (26 Dec 2026).",
   "burtsev1900": "A number puzzle: the letters count as Church Slavonic numerals, and there is no key sheet (24 Dec 2026).",
   "gruenemberg1487": "No secret key: German written in the ordinary Hebrew alphabet, each letter for its own sound (25 Dec 2026).",
   "schaffhausen1150": "Not a cipher: Hebrew letters used as numbers in a calendar table; no key exists (25 Dec 2026).",
+  "ena4100": "Not a cipher: probably Berber in ordinary Hebrew letters; no key exists.",
   "louvreaf5158": "Not a cipher: month initials and Greek letter-numerals in a table of the Roman calendar; no key exists.",
   "wissbier1405": "Not a cipher: the row is the solution of the Josephus problem for thirty men counted by tens; no key exists.",
   "ernestomadero1911": "Read from the contemporary decipherment filed with the tape (CEHM-Carso CDLIV.2a.1910.19.89); the code book is not held and the aligned code values are taken from that decipherment. Only the signature, a Caesar shift of ten, was decoded from the tape.",
@@ -21554,9 +21604,9 @@
   "r1873": "read from Paolo Bonavoglia's published decipherment; key not rebuilt here",
   "r1871": "not solved: no key reachable (not on DECODE; Bonavoglia's decipherment offline); no values rebuilt",
   "jantini1517": "No key found; Caprile's 1519 values (the only sibling key) tried and do not fit",
-  "r8361": "no key found; one code identified from context",
+  "r8361": "no key sheet; name codes from passages printed deciphered by Conyers Read (1925, 1960), and the name Maisonfleur matched to the run of signs",
   "walsingham1572": "no key of 1572-73 found; Cecil-Norris 1568 tried and failed",
-  "r8358": "no key found; one code identified from context",
+  "r8358": "no key sheet; values by position from the decipherment printed by Conyers Read (1960)",
   "r8356": "no key found; run too short",
   "r8362": "no key: nothing enciphered; boxed digits are cover-name markers",
   "bayard1526": "no key read it; Calvimont and Raince 1526 keys tested and ruled out",
@@ -21564,7 +21614,7 @@
   "r7707": "not read; no key known (contemporary worksheets stop at frequency analysis)",
   "toulon1803": "key identified (Croiset Correspondentiecijffer, NA 2.21.045/34313) but not digitised; rebuilt in part from St Petersburg dispatches of 1801-1804 with decipherments of the time (NA 2.01.08 inv. 317-318), 35 of 67 groups",
   "mellon29": "not read; no key known (Alberti's published ring tested and rejected)",
-  "r8364": "place name read from five copies across four letters and an archive catalogue entry; the Walsingham key of 1571 (SP 106/2 f. 141A) not consulted",
+  "r8364": "values by position from the decipherment printed by Conyers Read (1960); the place name worked out here from six copies; the Walsingham key of 1571 (SP 106/2 f. 141A) not consulted",
   "nevers1595": "not read: key not identified; fr. 3995 no. 76 shares the sign family but not the values",
   "nevers1574": "read from the target manuscript's own interlinear decipherment and clear copies; the related Nevers no. 2 key of 1584 is not identical and did not read it",
   "schiner1516": "Read by Büchi and Schiess (1925) with keys they rebuilt for Schiner's correspondence and never printed; no key sheet is known, and the leaf is not digitised.",

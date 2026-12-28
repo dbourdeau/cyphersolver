@@ -12,8 +12,8 @@ None (`candidates.json` is empty).
 The mixed alphabet of Karlsruhe 340 p. 110 and Vienna 2223 (`targets/karlsruhe340/NOTES.md`): the same signs were not
 found in any Würzburg page seen, nor in Bodleian Laud Misc. 442 (Würzburg, Bede on the Catholic Epistles), which was
 looked at from cover to cover. The Bodleian record of Laud Misc. 442 cites Bischoff and Hofmann, Libri Sancti Kyliani,
-pp. 50-4, and links its third hand with Karlsruhe 340 and Vienna 2223. The hand changes at f. 118r. The text of Bischoff
-and Hofmann pp. 52 f. is not online; it needs the printed book.
+pp. 50-4, and links its third hand with Karlsruhe 340 and Vienna 2223. The hand changes at f. 118r. Bischoff
+and Hofmann is online after all: https://archive.org/details/librisanctikylia00bisc (found 28 Dec 2026; pp. 52 f. read for `karlsruhe340`).
 
 Siblings of Clm 6411 f. 1r (`research/clm6411/NOTES.md`): none met in these books. No separate search was made.
 

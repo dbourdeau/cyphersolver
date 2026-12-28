@@ -178,7 +178,8 @@ hand, and the language is as likely Persian as Arabic.
 ## Key leads (no ciphertext, or keys that could read other items)
 
 - **BnF Arabe 238, f. 384v**: "Clef d'un chiffre dont se servaient les écrivains coptes" (de Slane; Gallica
-  btv1b11004021j per the Archives et manuscrits facet; not opened). Relevant to Vat. ar. 34.
+  btv1b11004021j, view 392). Opened 28 Dec 2026: headed "the secret script of the Church" (qalam sirr al-kanisa); letters whose
+  values add up to 10, 100 or 1000 change places (Coptic and Arabic letters, with the numeral signs). To be tried on Vat. ar. 34.
 - **Vat. ar. 28**: key added to the scribe's cryptogram (digitised, not opened).
 - **Durham, Abbas Hilmi II papers, codebooks, digitised:** HIL/152/1-154 (two identical Arabic codebooks: names, past,
   present and imperative verb forms, terms, and a table giving each Arabic letter a code number), HIL/154/1-131
