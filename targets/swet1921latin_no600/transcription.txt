@@ -1,0 +1,51 @@
+# Catalogue #9002 - SWET-Latin radiogram Nr. 600 (4 July 1921)
+# Source: CAW-WBH, NDWP Division II, I.301.8.660, part 2, PDF pp. 39 (lower), 40, 41 (top two rows) (ff. 178-180)
+# Route: Berlin -> Moscow (Tschitscherin), signed Kopp (relaying Jakob Reich 'Thomas' -> Zinoviev, Radek, Kobetsky, German delegation)
+# Hand: handwritten ink (neat cursive; pp. 39-41)
+# Header on p. 39 (lower block): nr 36 Berlin w 188 5/7 11 m = tschitscherin moskau = funkspruch nummer 600 vom 4 juli 1921 swet =
+# Opener: 75737 (ALL-ODD -> SWET-Latin table)
+# Counters as written on the sheets: 0025 (L06 g2, 4-digit 00025), 00?0 (L11 g3, 4-char 00050 with hook-5), 00075 (L15 g6), 00100 (L20 g2), 00125 (L24 g4), 00150 (L28 g5).
+# Scan-direct verification notes:
+#   - L05 g1-g2: 58089 written twice in succession on p. 39 (giving 26 fields before counter 0025; one duplicate copy dropped in replay.py).
+#   - L12 g4: 4870 written with four digits on p. 40 top row (aligned as 4?870 in replay.py).
+#   - L20 g6 1189?, L22 g4 469?3, L27 g1 66?28: heavily overstruck single digits on p. 40, preserved strictly as '?'.
+#   - Counter 00150 (L28 g5) was placed 1 group early by the clerk (24 body groups after 00125 instead of 25); no group is missing:
+#     the 170 deduplicated body groups yield exactly 10*4 + 158*5 = 830 digits = 828 exact payload digits + '00' padding on final group 95900.
+
+Ciphertext groups:
+L01: 75737 91325 01786 41295 62226
+L02: 18193 81511 69028 62799 94468
+L03: 54861 54752 12529 68236 64426
+L04: 65764 49019 56056 33919 69627
+L05: 58089 58089 64892 64263 19111
+L06: 31130 0025 90519 66594 56571
+L07: 02710 66646 89011 98034 15975
+L08: 86111 41274 43613 48826 16116
+L09: 02964 52263 46696 78662 69462
+L10: 85719 71212 27556 82576 60711
+L11: 91392 28938 00?0 25066 18102
+L12: 89999 84194 99284 4870 31832 71077
+L13: 61787 55478 26269 24524 62526 91870
+L14: 99842 22625 62959 58632 65271 17802
+L15: 68677 06523 20981 26118 49829 00075
+L16: 82878 68872 98474 20731 66623 62108
+L17: 90840 93242 56475 47843 48157 76725
+L18: 93563 56849 38141 93689 62283 40984
+L19: 74408 31648 54756 35524 16978 45630
+L20: 28441 00100 31356 66648 19440 1189?
+L21: 99883 10891 99323 89364 02165 99403
+L22: 88692 49165 98353 469?3 45140 93169
+L23: 42226 63611 22290 33731 22432 49605
+L24: 87819 38495 19165 00125 88898 68503
+L25: 16405 10556 22929 50048 15924 59929
+L26: 03321 13146 56380 92627 52588 02926
+L27: 66?28 61832 59766 48725 41988 16383
+L28: 84446 55418 91759 93998 00150 41852
+L29: 85012 26608 81304 29595 32412 37400
+L30: 19696 65163 68077 46521 24244 73229
+L31: 99425 25415 62263 39962 28028
+L32: 69326 33218 85731 95900
+
+Signature:
+Kopp ar
+Przyjal Kapl. Kocinierski

@@ -1,0 +1,157 @@
+{
+ "schema_version": 1,
+ "target": "louvre2406",
+ "title": "Unknown signs on the backs of Coptic papyri (Louvre N 2406, Pierret 1871)",
+ "documents": [
+  {
+   "id": "fragments-a-d",
+   "shelfmark": "Paris, Louvre, old inventory no. 2406, four fragments (Pierret 1871, pl. II)",
+   "date": "7th century (from the letters on the other side)",
+   "year": 620,
+   "country": "Egypt",
+   "route": "unknown",
+   "language": "unknown",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "none known"
+   },
+   "length": {
+    "tokens": 179,
+    "distinct": 29,
+    "unit": "symbols",
+    "measured": true,
+    "file": "signs_only.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Drawn facsimile, CRAI 15 (1871), pl. II, from the Persee page viewer",
+    "image_quality": "good",
+    "notes": "Two independent readings agree in 178 of 183 places. The papyri were not seen."
+   },
+   "read": "not read"
+  }
+ ],
+ "system": {
+  "types": [
+   "unknown"
+  ],
+  "symbol_kind": "symbols",
+  "distinct_symbols": 29,
+  "diacritics": {
+   "used": "unknown"
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "summary": "Unknown signs, some like Coptic letters, some like strokes of Greek shorthand. Too many kinds for one sign per letter.",
+  "notes": "It is not certain that this is a cipher."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found. Maspero 1871 thought of a Coptic text written with a key. The edition of the Louvre Pesynthios papyri (Leuven, in press 2026) was not seen.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Daniel Bourdeau asked for unsolved Coptic ciphertexts; the work was done by Claude.",
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27",
+  "tools": [
+   "Persee page viewer",
+   "targets/louvre2406/run.js",
+   "targets/louvre2406/rob.js",
+   "targets/louvre2406/hom.js"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "literature search",
+   "what": "Crum's note on Epiphanius no. 555 led to Pierret's article and plate of 1871 and to Maspero's reply. No reading found.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "Four fragments copied sign by sign from the plate; a second reader copied them blind: 178 of 183 places agree.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "what": "Repeats of three-sign groups: 9 against 1.4 on average in 20,000 shuffles; as many in 0.015% of them.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "solver",
+   "what": "Letter substitution, several signs allowed for one letter, Sahidic, Bohairic and Greek models, both directions, several merges of signs: no text; scores at or near those of shuffled signs.",
+   "result": "failed",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "what": "Texts of the same layout: 5 to 9 of 10 solved when clean, about half with 5% wrong signs or with two signs for the commonest letters.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "literature search",
+   "what": "The Louvre's online collection searched: 51 records of Pesynthios papyri and N 2406, about 140 photographs seen small; the signs were not recognised.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "hypothesis",
+   "what": "Signs read as turned or deformed Coptic letters, after O. Frangé 484: Z = ⲛ, ring = ⲟ and others fixed in nine combinations, the rest left to the solver. Scores fall from -410 to between -427 and -469 for all but Z = ⲛ alone; no text.",
+   "result": "failed",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  }
+ ],
+ "outcome": {
+  "method": "not solved",
+  "method_basis": "Two transcriptions, statistics and solver runs in Sahidic, Bohairic and Greek; no key or text was found.",
+  "contribution": [
+   "none"
+  ],
+  "class": "not read",
+  "fraction_read": 0,
+  "grades": "unknown",
+  "verification": [
+   "none"
+  ]
+ }
+}

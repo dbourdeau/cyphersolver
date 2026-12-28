@@ -1,0 +1,25 @@
+{
+  "catalogue_id": 12683,
+  "target": "swet1921no184",
+  "system": "SWET-RU (Soviet 1921 diplomatic two-digit Russian substitution + columnar transposition)",
+  "order_code": "059",
+  "novel_order": false,
+  "order_source": "Already present in targets/swet1921/pool.tsv (code 059, source M42-0869_02, Craig Vander Galien); read with known key.",
+  "width": 23,
+  "payload_digits": 180,
+  "shape": "23 columns x 7..8 rows = 180 digits (19 columns of length 8, 4 columns of length 7)",
+  "indicators": {
+    "opener": "20068",
+    "early": "1500906160",
+    "late": "1909923330",
+    "a_order": "059",
+    "c_length": "180",
+    "late_first_order": "059",
+    "late_second_length": "180",
+    "note": "Late indicator quintets appear in order-then-length sequence (19099 -> 059, 23330 -> 180), matching early indicators 059 / 180."
+  },
+  "readout_order_0based_block_to_col": [
+    0, 19, 2, 10, 11, 14, 22, 7, 17, 12, 20, 5, 8, 13, 16, 18, 21, 3, 4, 1, 9, 15, 6
+  ],
+  "external_substitution_table": "targets/swet1921/key.tsv (strictly external frozen table, zero edits)"
+}

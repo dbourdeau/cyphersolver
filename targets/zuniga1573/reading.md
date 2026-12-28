@@ -1,6 +1,6 @@
 # Juan de Zúñiga to Don John of Austria, Rome, 9 March 1573 (BNE Mss/783, f. 324r): Spanish
 
-Reading by Carlos Ortega (coforfe) with Claude Code, issue #4196 with its two later comments, CC BY 4.0. 200 of 209 cipher words (95.7%).
+Reading by Carlos Ortega (coforfe) with Claude Code, issue #4196 with its two later comments, CC BY 4.0. 199 of 209 cipher words (95.2%).
 Spelling is that of the cipher; punctuation, capitals, word division, ñ, ç and double letters are the reader's. ( ) = missing from the cipher, or an abbreviation expanded in the clear parts; { } = a letter too many; [?x] = a word sign from the sense and the order of the key; [cumplir] = one syllable (pli) from the sense. Each of these nine words is a hole in the count.
 
 **In clear**
@@ -15,7 +15,7 @@ La relacion que Vuestra Excelencia acusa en {e}sta carta no vino con ella, y yo 
 
 Ha ablado algunas vezes a estos turcos, y para traerlos a que heziessen el rescate que han ofrecido, ha sido menester usar de mucho artificio y saberlos muy bien engañar; y en esto se ha mostrado hombre tan astuto que se puede creer que sabria, quando quisiesse, usar de la mesma arte con los [?christiano]s.
 
-Pareceme [?amigo] de su negocio y del dinero, y un Francisco Acida, que dize que es agente de Vuestra Excelencia en [?Levante], que passo por aqui el sabado, me ha puesto algunas sospechas deste cavallero. Vuestra Excelencia podra mandar ynfor(mar) del de lo que sabe; y [?hasta] que yo viesse otra cosa, sienpre creere que fray Juan Vareli trata como deve; pero, por [cumplir] lo que Vuestra Excelencia me manda, he querido dezir [?quanto] he podido entender.
+Pareceme [?amigo] de su negocio y del [?dinero], y un Francisco Acida, que dize que es agente de Vuestra Excelencia en [?Levante], que passo por aqui el sabado, me ha puesto algunas sospechas deste cavallero. Vuestra Excelencia podra mandar ynfor(mar) del de lo que sabe; y [?hasta] que yo viesse otra cosa, sienpre creere que fray Juan Vareli trata como deve; pero, por [cumplir] lo que Vuestra Excelencia me manda, he querido dezir [?quanto] he podido entender.
 
 **In clear**
 

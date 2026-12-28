@@ -1,0 +1,38 @@
+Catalogue ID: #9176
+Target: swet1921no614 (SWET-RU Funkspruch Nr. 614, 7 July 1921, Novel Order 014, w=29 — Blind Confirmation)
+Archive Witness (directly verified on native scans): CAW-WBH (Warsaw), NDWP Division II, I.301.8.660 part 2, PDF pp. 120-121 (folios 259-260, handwritten Polish intercept signed "Przyjął sierż. Wierzcholski")
+Direction: Berlin -> Moscow (Viktor Kopp / Zarkh -> Georgy Chicherin / Litvinov / Lezhava / Stomonyakov)
+Header (p. 120, visually verified): nr 71 berlin w 145 8- / tschitscherin moskau - / funkspruch nr 614 vom 7 juli 1921 swet
+Closing (p. 121, visually verified): 08000 - Kopp ar / Przyjął sierż. Wierzcholski
+Opener: 2648: (4-digit all-even opener followed by colon on sheet -> SWET-RU Russian table; ignored in payload)
+Indicators: early=27774 14422 -> a=014 (order), c=622 (length); late=41182 65554 -> e=622 (length), b=014 (order) (exact match: a=b=014, c=e=622)
+Count markers: 00025, .0050 (faint leading zero on sheet), 00075, 00100, 00125 (all five exact after 25-group intervals)
+Payload length: 622 digits (311 two-digit Russian cipher pairs; raw length 625 ending in 08000 -> 3 trailing fill zeros stripped -> exact 622 payload digits; single missing digit at p. 121 L06 g4 written ".9719" preserved verbatim as "?9719")
+Transcription Provenance: Independent scan-direct transcription from native JPEG pages extracted from CAW-WBH I.301.8.660/2 pp. 120-121 (zero sense edits).
+
+Verbatim Scan-Direct Ciphertext (CAW-WBH I.301.8.660/2 pp. 120-121):
+P120_L01: 2648: 13221 16710 64733 96720 18404
+P120_L02: 82167 58434 91481 97248 98213 60825
+P120_L03: 06222 15453 55274 22771 93310 81088
+P120_L04: 77924 83467 54166 51322 13020 44362
+P120_L05: 79085 00025 08777 58301 15519 29351
+P120_L06: 50217 46508 29403 09317 08550 45192
+P120_L07: 77916 08213 45488 04129 40335 93912
+P120_L08: 38864 26015 27980 35371 12380 48208
+P120_L09: 65456 06333 32290 .0050 97009 08393
+P120_L10: 35001 10911 77570 57591 06104 53207
+P120_L11: 23996 84740 28101 01981 33628 97218
+P121_L01: 15138 29821 00517 48534 20725
+P121_L02: 00992 63186 74014 43401 23115
+P121_L03: 71702 00075 52521 84983 47410
+P121_L04: 60525 13528 94230 76444 91190
+P121_L05: 24286 94243 71144 83350 42103
+P121_L06: 12831 61220 14627 ?9719 03279
+P121_L07: 42337 33276 82525 14796 20943
+P121_L08: 14430 89838 00100 32306 80978
+P121_L09: 52899 11347 35952 06870 68835
+P121_L10: 58558 21311 21054 78401 60150
+P121_L11: 61418 02432 88184 70140 68698
+P121_L12: 23840 11856 34311 39269 79581
+P121_L13: 75029 15061 87391 00125 29595
+P121_L14: 48744 41182 65554 08000

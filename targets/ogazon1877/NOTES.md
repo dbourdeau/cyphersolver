@@ -1,6 +1,6 @@
-# ogazon1877: the word code of the Mexican War Ministry, 1877-1879, and fifteen telegrams (catalogue 11497, 11498, 11482, 11484 p. 36 and others)
+# ogazon1877: the word code of the Mexican War Ministry, 1877-1879, and sixteen telegrams (catalogue 11497, 11498, 11482, 11484 p. 36 and others)
 
-Status: in progress. Decoded, not read: 303 of 420 cipher words sure (72.1%) in fifteen telegrams; the others are probable, by their place in an alphabetical list and by the sense, or open.
+Status: in progress. Decoded, not read: 306 of 423 cipher words sure (72.3%) in sixteen telegrams; the others are probable, by their place in an alphabetical list and by the sense, or open.
 The key itself rests on clear copies of the time. No person has checked the images or the texts.
 
 From issues #4237 and #4252 by Joshua Farrow (warrofua) with Anthropic Claude, and #4348 and #4349 by tox5tox5 with Claude, all of 26 Dec 2026, CC BY 4.0.
@@ -26,6 +26,7 @@ AHSEDENA, Fondo Operaciones Militares, on Memórica México. The scans are linke
 | 11837-34 | exp. XI/481.4/11837, [PDF p. 34](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11837.pdf#page=34) | 29 January 1878 | Miguel Cuesta, Veracruz, to the Minister of War | - | 61 of 78 |
 | 11837-60 | exp. XI/481.4/11837, [PDF p. 60](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11837.pdf#page=60) | 6 February 1878 | Luis Mier y Terán, Veracruz, to the Minister of War | - | 18 of 38 |
 | 11677-9 | exp. XI/481.4/11677, [PDF p. 9](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11677.pdf#page=9) | 13 July 1878 | Mauro F. de Córdova, Chilpancingo, to the Minister of War | - | 18 of 31 |
+| 11686-148 | exp. XI/481.4/11686, [PDF p. 148](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11686.pdf#page=148) | 13 June 1879 | J. A. Flores, Tampico, to the Minister of War | - | 3 of 3, decipherment on the telegram |
 
 12075-9 repeats the telegram of 15 July 1878 (exp. 9920 p. 55, catalogue 11482), which the Minister found "incomprensible". A clerk deciphered it in pencil on 22 July 1878 and left two gaps; it is read from his text (24 of 27 words).
 The answer to 11826-108 (p. 109, 14 July 1877), with six pencil glosses of the time, is copied in `witness_11826-109.txt` (PR #4265).
@@ -56,6 +57,8 @@ tox5tox5 found eight more telegrams of 1879 with clear copies (exps. 11678 and 1
 - *quedar* is 4916 in `key.tsv`; the list and 11836-296 ask for 4926. *obrar* is 4158.
 - By the contributor, of 93 words met again in the copies of 1879, 87 fall on the exact number; in exp. 11837, 84 fall on it and 5 do not. Counted after the pairs were made; the pairs are not posted one by one and were not counted again.
 - In 11677-9 the number 2096 is *ejército* in the key. The issue reads *elecciones*, which is 2101. It is a hole here.
+
+On 28 December 2026 (issue #4505, tox5tox5) a sixteenth telegram was added, 11686-148, in the numbering of Flores (F). It has 5715 = *ser*, which stood in the key as computed only, and one new word, 604 = *atacar* (614 in F).
 
 ## How far to trust it
 
@@ -100,4 +103,4 @@ tox5tox5 found eight more telegrams of 1879 with clear copies (exps. 11678 and 1
 
 ## Credit
 
-Joshua Farrow (warrofua) with Anthropic Claude: eight numberings, transcription, texts. tox5tox5 with Claude: six telegrams, the clear copy of 11838-42 and over a hundred words (issues #4348, #4349). Jakub Frąckiewicz with Gemini: the answer on p. 109, and an independent finding of the syllable list. Brice Dudout and Vincent Johansson: the partial keys and the rule it starts from. Daniel Bourdeau: catalogue entries. The clerks of the Ministry: the clear copies.
+Joshua Farrow (warrofua) with Anthropic Claude: eight numberings, transcription, texts. tox5tox5 with Claude: six telegrams, the clear copy of 11838-42 and over a hundred words (issues #4348, #4349), and one telegram and the word *atacar* (issue #4505). Jakub Frąckiewicz with Gemini: the answer on p. 109, and an independent finding of the syllable list. Brice Dudout and Vincent Johansson: the partial keys and the rule it starts from. Daniel Bourdeau: catalogue entries. The clerks of the Ministry: the clear copies.

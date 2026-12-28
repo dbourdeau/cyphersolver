@@ -12,7 +12,7 @@ It may perhaps be possible to have Americans warned against taking service on sh
 attack. For this, however, the government here must in any case be given time.
 
 Since [4349] everything is decided by Wilson, a discussion with Lansing is a mere formality. He never answers until he
-has instructions from Wilson. In the present case the latter must [?first] read the memorandum.
+has instructions from Wilson. In the present case the latter must first read the memorandum.
 
 How much weight Your Excellency places on Wilson's peace mediation I cannot judge from here. Apart from that, [?I]
 [?must] [?in duty] state positively [?that] [?I] consider a break with the United States unavoidable if action is taken

@@ -1,6 +1,6 @@
 # A letter on Mantua and Guastalla, about 1685 (Benasque, Alcort D/0086)
 
-Status: read in part, open avenues. 294 of 320 words (91.9%); 12 numbers for words have no value yet.
+Status: read in part, open avenues. 303 of 319 words (0.9498, just under 95%); 6 numbers for words have no value yet.
 Key state: recovered for letters and syllables; partial for the code words.
 
 Catalogue 2864. Fundación Hospital de Benasque, Fundación Alcort, ES/FHB - CD/ALCORT/D/0086 ([DARA](https://dara.aragon.es/opac/app/item?i=764907), [PDF](https://opacaraimagenes.aragon.es/1b/60/FHB_CD_ALCORT_D_0086.pdf)), two pages wholly in numbers, no date, address or signature. The images are CC BY-NC-SA 4.0 and are linked, not copied.
@@ -29,7 +29,8 @@ Two days later Brice Dudout set out the table of 1683 from the decipherments of 
 
 - The review rebuilt the table from its description. It gives the contributor's text for all 32 lines: 861 numbers, 15 now without a value.
 - Compared with the scan: lines 1 and 3 of page 1, lines 1, 3 and 7 of page 2. They agree.
-- The words were counted by script: 15 words with an open number and 11 words that are slips, cut off or unclear are holes.
+- The words were counted by script: 6 words with an open number and 10 words that are slips, cut off or unclear are holes (27 December 2026; 15 and 11 before).
+- Second copy, 27 December 2026 (Brice Dudout, `second_look_2712/`): two blind copies of both pages agree on corrections to six numbers, made in the transcription.
 
 ## Date
 
@@ -41,7 +42,8 @@ No reading of D/0086 found (catalogue vetting; GitHub). The key sheet D/0042 doe
 
 ## Transcription doubts
 
-- P1_L03, 53 3 1 97 95 15 60 - read: goiatitalla; checked: image, decode; no sense found.
+- P1_L03, 14 17 53 3 1 97 45 15 60 - read: ingoiati dalla; checked: image, decode, second transcription (24 and 95 before).
+- P2_L03, an overwritten number after 22 91 - read: left out; checked: image, second transcription; 21 in both new copies, with a doubt mark. It would give *per essersi il duca ingelosito*. Open.
 - P1_L09, 102 21 102 3 - read: virvi; checked: image (contributor), decode; perhaps *ivi*.
 - P1_L11 peblicamente, P1_L12 soldatasche, P2_L01 que - read: as written; checked: image (contributor), decode; *que* for *qui* also in D/0040.
 - P1_L13 and P1_L15, right edge - read: 62 and 47 cut off; checked: image (contributor), decode (*li* and *di* are wanted); left as ? in the transcription.
@@ -49,14 +51,16 @@ No reading of D/0086 found (catalogue vetting; GitHub). The key sheet D/0042 doe
 
 ## Remaining gaps
 
-- 28, 111, 165, 169, 178, 187, 196, 199, 211, 213, 221, 222 - blocker: workable (see Open avenues)
+- 111, 121, 165, 169, 199, 211 - blocker: workable (see Open avenues)
 - slips, cut-off numbers and the unclear places above - blocker: illegible (one copy)
 
-Guesses, not counted: 187 *Italia*, 196 *Milano* and 222 *se* rest on two places each; 28 *quale*, 111 *poiché*, 165 *Elettore*, 178 *Guastalla*, 199 *Modena*, 211 *presidio*, 213 *questo*, 221 *sua* on one. 169 has no guess.
+Guesses, not counted: 111 *perché* (also in D/0047 and D/0051), 165 *Elettore*, 199 *Modena*, 211 *presidio*, 121 *sua*; 169 *esse* (*essere ingoiati*).
+
+178 *Guastalla*, 187 *Italia*, 196 *Milano* and 213 *questo* are now counted. They come from the sense of D/0047 and D/0051, given alike by two solvers who did not see this letter (`second_look_2712/`). Without them the count is 297 of 319 (93.1%).
 
 ## Open avenues
 
-The same series has two more cipher letters with decipherments of the time that are not aligned yet: D/0047 with D/0048, and D/0051 with D/0054 (see guastalla1683). They may give some of the 12 open words.
+D/0047 and D/0051 are copied and decoded in `second_look_2712/`, but not yet compared with their decipherments of the time, D/0048 and D/0054. That would confirm or correct the four words above and settle 111. The other five open numbers do not occur in them.
 
 ## Escalation
 
@@ -64,9 +68,9 @@ The same series has two more cipher letters with decipherments of the time that 
 - [x] clear-pages: none in the piece
 - [x] known-keys: D/0042 does not fit; the table of 1683 does
 - [x] print: no edition known
-- [ ] key-rebuild: letters and syllables complete; the words of D/0047 and D/0051 are still to be added
+- [ ] key-rebuild: letters and syllables complete; four words taken from the sense of D/0047 and D/0051; their decipherments are still to be compared
 - [x] retry: the open words tried in their places in the alphabet
 
 ## Provenance and licence
 
-Transcription, key, reading and first translation: Lance Skarada with Antigravity (Gemini), issue #2953, CC BY 4.0 (github.com/lskarada/code-breaking). Six code words from Brice Dudout's guastalla1683. The review added these words, counted again and revised the translation.
+Transcription, key, reading and first translation: Lance Skarada with Antigravity (Gemini), issue #2953, CC BY 4.0 (github.com/lskarada/code-breaking). Six code words from Brice Dudout's guastalla1683. The review added these words, counted again and revised the translation. Second copy and four more code words: Brice Dudout with Claude agents, 27 December 2026.

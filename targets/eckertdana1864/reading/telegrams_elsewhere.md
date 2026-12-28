@@ -14,7 +14,7 @@ Found and read by Joshua Farrow, with Claude. They are not counted among the twe
 
 ## In the book of autumn 1863 (`work/key_nov1863.tsv`)
 
-**P. H. Watson to Stanton, Louisville, 20 October 1863** (mssEC 16 p. 339, item 8409). For the Secretary of War: Owing to the neglect of the New York telegraph office I did not receive your dispatch of Thursday until late on Sunday night. I found everything going on smoothly at the Department, nothing of importance having transpired except what has been telegraphed by Mr. Eckert. Signed P. H. Watson.
+**P. H. Watson to Stanton, Louisville, 20 October 1863** (mssEC 16 p. 339, item 8409). For the Secretary of War: Owing to the neglect of the New York telegraph office I did not receive your dispatch of Thursday until late on Sunday night. I found everything going on smoothly at the Department, nothing of importance having transpired except what has been telegraphed by Mr. Eckert. Signed P. H. Watson. *Note of the operator:* He says get copy from Louisville office of message from [General] Burnside Oct 19th to the Secretary of War about appointing Colonel Saunders a Brigadier General and deliver it; apparent matter importance. (The message is on film M473 roll 111, frame 416: Burnside asks for a brigadier's rank for Colonel William P. Sanders. Issue #4249, 27 December 2026.)
 
 *Watson's draft* (roll 83, frame 773) has the same text. After the signature and an hour word the ledger has a note for the operator: "He says get copy from Globe Office of message from Austria Oct 19th to Claudius about appointing Optic Saunders a Oyster Randolph and deliver it apparent matter importance". Globe is Louisville, Claudius the Secretary of War and Randolph General; Austria, Optic and Oyster are open.
 

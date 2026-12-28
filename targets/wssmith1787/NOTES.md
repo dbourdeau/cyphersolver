@@ -41,6 +41,10 @@ The edition of 1841 has no reading. The contributor found none in Katharine Metc
 
 - none: clear print; all 32 signs compared with the page of 1841 (the scan text has "urn" where the page has "um")
 
+## Second copy (issue #4472, 27 December 2026)
+
+Claude agents for Brice Dudout copied the sentence from the image of p. 172 before they opened `key.tsv`. All 32 signs and the stops agree, and the key gives the same ten words. They had seen a few lines of `profile.json` before. That order is their own statement; the time-stamp is not from outside. One model, one pass. No person looked at the image. This checks the copy, not the choice of *am* and *king*.
+
 ## Remaining gaps
 
 None in the text.

@@ -434,6 +434,12 @@ body:has(.ms-bg) .cards.featured .card .thumb[src="perf844_papyrus.jpg"] {
 .featured .card h3 {font:400 clamp(1.45rem,2vw,1.85rem)/1.15 var(--display);letter-spacing:-.018em;margin:.5rem 0}
 .featured .card p:not(.quote) {font:.95rem/1.62 var(--ui);color:var(--ink2)}
 .featured .card .quote {font:italic 1.04rem/1.5 var(--display);color:var(--ink);border-left:2px solid var(--gold);padding-left:.9rem;margin:1rem 0 .5rem}
+/* the English first and whole, one line of the original under it, then who contributed it */
+.featured .card .quote {display:block;overflow:visible}
+.featured .card .quote .en {margin:0;font-size:1em;font-style:italic;color:var(--ink)}
+.featured .card .quote .orig {display:block;margin-top:.3rem;font-size:.88em;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.featured .card p.by {display:block;font:600 .84rem/1.5 var(--ui);color:var(--gold);margin:.8rem 0 .3rem}
+body:has(.ms-bg) .cards.featured .card .thumb[src="coislin126_page.jpg"] {object-position:right center}
 .featured .card .go {font:600 .72rem var(--ui);letter-spacing:.15em;color:var(--gold2);text-transform:uppercase;opacity:1;bottom:1.25rem}
 body:has(.ms-bg) ul.findings {margin:0}
 body:has(.ms-bg) ul.findings li[data-mirror],body:has(.ms-bg) ul.findings li[data-mirror]:has(> .fth) {

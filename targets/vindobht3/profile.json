@@ -1,0 +1,143 @@
+{
+ "schema_version": 1,
+ "target": "vindobht3",
+ "title": "A wooden tablet with words that make no sense (Vienna, P.Vindob. G. HT 3)",
+ "documents": [
+  {
+   "id": "tablet",
+   "shelfmark": "Vienna, Austrian National Library, P.Vindob. G. HT 3",
+   "date": "4th-5th century (library)",
+   "year": 400,
+   "country": "Egypt",
+   "route": "none (wooden tablet)",
+   "language": "unknown",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None on the tablet."
+   },
+   "length": {
+    "tokens": 584,
+    "distinct": 21,
+    "unit": "letters",
+    "measured": true,
+    "file": "wessely1889.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "C. Wessely, MPER V, pp. 19-20, no. 8; second reading by an llm from the library photographs",
+    "image_quality": "poor",
+    "notes": "About half the letters are not sure; the second reading confirms the recurring groups."
+   },
+   "read": "not read"
+  }
+ ],
+ "system": {
+  "types": [
+   "unknown"
+  ],
+  "symbol_kind": "letters",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": "unknown"
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "unknown",
+  "summary": "Plain Greek cursive letters that make no words; probably invented words, not a cipher."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "Wessely prints the text without an explanation. PGM II T 1 and later studies were not reached.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Daniel Bourdeau asked for the tablet to be worked on; the work was done by Claude.",
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27",
+  "tools": [
+   "library photographs (IIIF)",
+   "Greek papyri n-gram model",
+   "Latin prose sample"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "Wessely's text typed from the scan; blind second reading of enhanced photographs.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "solver",
+   "what": "One-to-one key against a four-letter Greek model: nothing better than the text as written; enciphered and shuffled controls run.",
+   "result": "failed",
+   "technique": [
+    "hill climbing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "hypothesis",
+   "what": "Substitution or transposition of Greek or Latin prose: letter counts too uneven (1 of 20,000 Greek windows, 0 of 20,000 Latin).",
+   "result": "failed",
+   "technique": [
+    "frequency analysis"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "hypothesis",
+   "what": "Adjuration (orkizo se ... kai se): the second reading does not support it.",
+   "result": "failed",
+   "technique": [
+    "contextual inference"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "none",
+  "method": "not solved",
+  "method_basis": "No reading; the counts speak against a cipher of Greek or Latin prose.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "none"
+  ],
+  "credits": [],
+  "texts": [],
+  "gaps": [
+   {
+    "item": "The whole text",
+    "blocker": "illegible",
+    "detail": "About half the letters are not sure on the photographs."
+   }
+  ],
+  "notes": "In progress."
+ }
+}

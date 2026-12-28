@@ -26,7 +26,7 @@ prescribed changes very hard to follow, and would use only "'t Alphabet van de I
 
 Those words are in article 15 of the instruction for the director of Curaçao (inv. 94 scan 271, read on the image; text in `key_source.txt`): "... soo wel in | tyde van vreede als oorlog, en geduurig wel op zyne
 hoede zyn ... haar ordinaris verblyff | in de Fortresse". Written down in the order in which they first occur, ij and y as one, the letters of the passage are *t ij d e v a n r l s o g u i w p z h m c k b f*:
-the cipher line above (`derive_key.py`). The passage has no j, q or x, which is why j has a sign of its own and q and x none. So both sides could make the key from
+the cipher line above (`derive_key.py`). The alphabet starts with the first letter after "soo wel in", the t of *tyde*; with those words in it, a would be s. The passage has no j, q or x, which is why j has a sign of its own and q and x none. So both sides could make the key from
 a text each had in the office, with nothing secret on paper but a reference. Roell's letter itself was not found.
 
 ## How it was found
@@ -70,6 +70,8 @@ No word was unintelligible to it. It did not look at the images.
 
 Made from the scans at 5,000 pixels. Three transcriptions were made: one by the agent that found the letter, a blind second one for it, and the frozen one described above. They differed in about ten signs (b or l, o or a, h or k, t or a) and in the
 spacing of a few words. Every difference was settled on the image, by comparing the sign with sure ones of the same hand; by then the sense was known. No person has checked the signs yet.
+
+Nithin Nagarajan, with Claude, had the whole enciphered part copied again blind from the scans and the key sought from that copy (issue #4497, 27 December 2026). All 24 signs of the key agree, and 1,032 of 1,038 signs of the text, marks included; the six differences went the way of `transcription.txt` on a second look. The three places where l and b were hard to tell apart (*is*, lines R06, R15 and L25) are the ones a person should look at. Both sources of the alphabet (inv. 611 scan 501, inv. 94 scan 271) were read again on the images and agree. The search for the scan numbers in these notes had also shown the five words not counted, so the agreement on those is not independent.
 ij is written with or without dots. Two words with a very small gap (*diggvpdlv hrtuz*, *ntuhzdr tuevpz*) are taken as two each.
 
 ## The rest of the letter, and the time
@@ -100,7 +102,7 @@ All machine-read pages of 1.05.01.02 were searched for text in this alphabet; on
 
 - 4th sign of *convooy* (R03) - read: c, or e; checked: image, decode, transcription (three AI transcriptions); not counted
 - 2nd sign of *overige* (R13) - read: c, or e; checked: image, decode, transcription (three AI transcriptions); not counted
-- last sign of *zull* (R16), for *zulk* - read: o, or a drawn triangle; checked: image, decode, transcription; blotted or corrected; not counted
+- last sign of *zull* (R16), for *zulk* - read: o, or a drawn triangle; checked: image, decode, transcription; blotted or corrected; the check of issue #4497 found it unlike the o before it; not counted
 
 ## Remaining gaps
 

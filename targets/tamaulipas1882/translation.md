@@ -29,3 +29,7 @@ Colonel Justo Robles, correcting his telegram on the matter, tells me that the p
 ## 14 December 1886, Gómez: disorders over elections at Presas
 
 Yesterday I sent a detachment to Presas, and the service of this town is left very reduced. When I warned the Governor of this State in time of the disorders that were being committed in that municipality on account of elections, he said that he had already taken measures to prevent them, and that no federal force was needed; that the Government would ask for it according to the law when it was necessary.
+
+## 29 July 1879, Flores: the rising at Presas put down
+
+Movement at Presas in favour of Negrete put down; the leaders dead. Nothing else to report. J. A. Flores

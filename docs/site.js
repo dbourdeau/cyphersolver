@@ -234,6 +234,8 @@ document.querySelectorAll('.showmore').forEach(b=>b.dataset.label=b.textContent)
     state.f={}; state.q='';
     location.hash.slice(1).split('&').forEach(kv=>{ if(!kv) return; const i=kv.indexOf('='); const k=i<0?kv:kv.slice(0,i), v=i<0?'':decodeURIComponent(kv.slice(i+1));
       if(k==='q') state.q=v; else if(k) state.f[k]=v.split(',').filter(Boolean); });
+    const c=state.f.century, i=c?c.indexOf('early'):-1;       // links from when everything before 1400 was one choice
+    if(i>=0) c.splice(i,1,'bc','first','1000s','1100s','1200s','1300s');
   }
   function match(li,needle,skip){
     if(needle && !text(li).includes(needle)) return false;
@@ -496,14 +498,14 @@ document.querySelectorAll('.showmore').forEach(b=>b.dataset.label=b.textContent)
   let pinned=null, hot=null, TL=null, asked=false, touch=false;
   const load=()=>{ if(asked) return; asked=true; fetch('timeline.json').then(r=>r.json()).then(t=>{ TL=t; if(hot) show(hot); }).catch(()=>{}); };
   ['pointerover','focusin','touchstart'].forEach(n=>svg.addEventListener(n,load,{once:true,passive:true}));
-  const binText=b=>`${b.name==='ljs51'?'LJS 51':b.name==='early'?'Before 1400':b.name}: ${b.shown.length} ${laneName[b.lane]}`;
+  const binText=b=>`${b.name}: ${b.shown.length} ${laneName[b.lane]}`;
   function show(d){
     load();
     const p=d.p, t=TL&&TL[p.dataset.i];
     if(hot && hot!==d) hot.p.classList.remove('hot'); hot=d; p.classList.add('hot'); svg.classList.toggle('link',p.hasAttribute('href'));
     const at=d.at||[d.x,d.y];
     cur.setAttribute('transform',`translate(${at[0]},0)`); cur.classList.add('on');
-    curYr.textContent=d.b.name==='ljs51'?'1330–61':t?t.year:d.b.name==='early'?'':d.b.name;
+    curYr.textContent=t?t.year:/^\d+s$/.test(d.b.name)?d.b.name:'';
     if(!t) return;
     p.setAttribute('aria-label',`${t.name} (${t.date}): ${t.label}${READ[t.read]?', '+READ[t.read]:''}`);
     tip.style.setProperty('--c',getComputedStyle(p.firstElementChild).fill);

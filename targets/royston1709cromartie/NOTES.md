@@ -35,6 +35,10 @@ Numbers 11 to 32 for the letters in order; i and j are 19, u, v and w are 30. 0 
 - `14` (l327.g04, first number of "delaying") - read: d; checked: image, decode, transcription; the scanned text has U, the page image has 14, and Fraser prints "d e l a y i n g" above it.
 - The manuscripts were not seen - read: as printed by Fraser; checked: image of the printed pages, decode; the three wrong numbers are listed under Remaining gaps.
 
+## Second copy (issue #4471, 27 December 2026)
+
+Claude agents for Brice Dudout copied the cipher words of letter 329 on p. 106 from the page image before they opened `key.tsv`: groups 1 to 8 of the ten in the letter. All 50 numbers agree, and the key gives the same output. They too read 26 in the first word, where *president* needs 28; the hole stays. They had seen a few lines of `profile.json` before. That order is their own statement; the time-stamp is not from outside. One model, one pass. No person looked at the image. The last two words of the letter and the other six letters were not part of this check.
+
 ## Remaining gaps
 
 - l327.g01 `25 27 15 25 24 28 15 28 28 15 12` (prepo[s]sesse[d]) - blocker: needs-physical-access: one s is missing, and the last number is 12 (b) where 14 (d) is needed

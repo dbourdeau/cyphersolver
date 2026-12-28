@@ -4,7 +4,7 @@ English by Joshua Farrow (issue #4134), checked against the reading in the revie
 
 ## f. 75r
 
-has never even lent an ear to any overture made to the disadvantage of the said King of Scots and has no intention whatever of doing so in the future; on the contrary, he wishes—if Queen Elizabeth has died—that you accompany, assist, and [?support/serve] him in his name wherever he goes and in all he does, <52> [?as] `<xlij>` [?His Majesty] instructs you.
+has never even lent an ear to any overture made to the disadvantage of the said King of Scots and has no intention whatever of doing so in the future; on the contrary, he wishes—if Queen Elizabeth has died—that you accompany, assist, and [?support/serve] him in his name wherever he goes and in all he does, as `<xlij>` [?His Majesty] instructs you.
 
 I learned by your letter of the last of the month the good opinion the said King of Scots holds of my fidelity in the King's service, for which I am deeply obliged to him. I beg you to thank him and strengthen him in it as occasions arise, telling him that I cannot serve our master well without also serving the good of his affairs, so deeply do I care for them.
 

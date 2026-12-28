@@ -1,0 +1,12 @@
+# SWET 1921 Columnar Transposition Order 028 (width 29, tail ..., 2, 5)
+# Indicators on #9173 (Nr. 593): early 65078 16088 -> a = 028, c = 898; late 99888 78188 -> e = 898, b = 028
+# Length: c = e = 898 digits (449 dinomes; 2 trailing fill zeros in final group 80100)
+# Format: columns in read-out order (0-based), i.e., ciphertext block b fills column order[b].
+# Variant note: Catalogue #9173 (1 July 1921) and companion Catalogue #12697 / #9187 (swet1921no725, 2 Aug 1921)
+# use tail (..., 2, 5); targets/brodowski1921no582 (nos. 582 & 586, 29 June 1921) uses swapped tail (..., 5, 2).
+# Order 028 is absent from targets/swet1921/pool.tsv, targets/swet1921/catalogue.tsv, and targets/swet1921_latin/orders.tsv.
+
+order_id: 028 (tail ..., 2, 5)
+width: 29
+0-based: 12 17 22 7 18 20 26 15 0 4 9 1 23 6 13 16 21 24 27 10 14 28 8 3 19 25 11 2 5
+1-based: 13 18 23 8 19 21 27 16 1 5 10 2 24 7 14 17 22 25 28 11 15 29 9 4 20 26 12 3 6

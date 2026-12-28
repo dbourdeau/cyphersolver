@@ -146,6 +146,42 @@
     "image_quality": "good",
     "notes": "Copied once from the image by the contributor's agent. Not compared with the image in the review. No person has checked it."
    }
+  },
+  {
+   "id": "11915 p. 120",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11915, PDF p. 120",
+   "date": "1878-11-15",
+   "year": 1878,
+   "country": "Mexico",
+   "route": "Veracruz -> Mexico City",
+   "places": {
+    "from": "Veracruz",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 11915 p. 121.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 174,
+    "distinct": 51,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1878-11.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11915.pdf#page=120",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the image in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -191,7 +227,7 @@
    "claude-opus-5-6"
   ],
   "first_date": "2026-12-26",
-  "last_date": "2026-12-27"
+  "last_date": "2026-12-28"
  },
  "solution": [
   {
@@ -223,6 +259,12 @@
    "kind": "verification",
    "what": "Two telegrams of 9 May 1879 with clear copies (issue #4425): the later key of mierteran1879, unchanged, gives 376 of 389 letters. 36 corrected from l to q; 32, 55, 64, 75, 77 added; 35 = ñ from a second word.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Issue #4569, repeated by script: the key as it stood gives 169 of 174 numbers of the telegram of 15 November 1878; the clear copy adds 80 = h.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -246,10 +288,10 @@
    "verdict": "too short",
    "notes": "The key comes from other texts; see mierteran1879 for its tests."
   },
-  "fraction_read": 0.957,
+  "fraction_read": 0.968,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "89 of 93 cipher words: 22 of 25 in the first telegrams; in those of issue #4425 62 straight from the key, 5 with a slip from the clear copies and 1 not settled, of 68.",
+  "fraction_read_source": "121 of 125 cipher words: 22 of 25 in the telegrams of August 1878, 67 of 68 in those of May 1879 (issue #4425), 32 of 32 in that of 15 November 1878 (issue #4569; 28 straight from the key, 4 from the clear copy).",
   "provenance": "contributed",
   "credits": [
    {
@@ -291,6 +333,26 @@
     "role": "key or decipherment used",
     "note": "Clear copies of the telegrams of 9 May 1879 (exp. 11850 pp. 66-67 and 70).",
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11850.pdf#page=66"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher",
+    "date": "2026-12-27",
+    "note": "Telegram of 15 November 1878 with its clear copy; the value 80 = h. With Claude Opus 5.6; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4569"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-27",
+    "note": "Copies of the telegrams. With Claude Opus 5.6; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4569"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copy in the same files (11915 p. 121).",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11915.pdf#page=121"
    }
   ],
   "texts": [
@@ -385,6 +447,29 @@
      "reader_kind": "model",
      "date": "2026-12-27",
      "note": "Read in Spanish: connected text, clear and cipher together. 10 of 13 cipher words straight from the key, 2 with a slip in the numbers from the clear copy, 1 not settled. Not compared with the scan. No person has checked it."
+    }
+   },
+   {
+    "doc": "11915 p. 120",
+    "label": "15 November 1878, Mier y Terán: a plot in four towns",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_1878-11.txt",
+    "decryption": "decryption_1878-11.txt",
+    "reading": "reading_1878-11.md",
+    "reading_section": "## 15 November 1878, Mier y Terán: a plot in four towns",
+    "translation": "translation_1878-11.md",
+    "summary": "The district chiefs of Córdoba and Orizaba report a plot to disturb order the next day in Mexico City, Puebla, Orizaba and Córdoba.",
+    "cipher_words": 32,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "28 of 32 cipher words straight from the key, 4 with a slip in the numbers from the clear copy, 0 not settled.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4569 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Read in Spanish: clear and cipher together. 28 of 32 cipher words straight from the key, 4 with a slip in the numbers from the clear copy, 0 not settled. Not compared with the scan. No person has checked it."
     }
    }
   ],

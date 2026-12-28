@@ -995,7 +995,10 @@ longer a hole. The csv file is left as it was, because `beling/SHA256SUMS.txt` f
 
 Two more coded letters of Morris are not in this folder. Both have a clear copy of the time: Sanlucar, 8 November 1813 (M37 roll 2 frames 0389-0390,
 0393-0394 and M31 roll 14 frame 0032; clear copy M31 roll 14 frames 0020-0023), and Puerto de Santa Maria, 26 November 1813 (M37 roll 2 frames 0391 left and
-0394; clear copy M31 roll 14 frames 0023-0025). Not transcribed, not counted.
+0394; clear copy M31 roll 14 frames 0023-0025). Joshua Farrow copied both line by line on 27 December 2026 (issue #4114): `letters_nov1813/`.
+All 752 and 299 groups have a value on the sheet; it does not give 4 of 517 and 5 of 202 cipher words (slips of the encoder or copyist, and one short form).
+The clear copies were known, so the two letters are a test of the sheet and are not in the counts above. There is a third coded copy of 26 November on
+M31 roll 14 frames 0033 (bottom) and 0034, and the 8 November copy runs on to the top of frame 0033.
 
 ## Two more letters of the series: 17 December 1813 and 14 January 1814 (Triplicates), 19 December 2026 (round 2)
 
