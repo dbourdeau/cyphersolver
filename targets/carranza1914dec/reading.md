@@ -1,0 +1,13 @@
+# Reading: Gen. Jesús Carranza to Venustiano Carranza, 29 December 1914
+
+**Source:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/209, tomo I, PDF pp. 286–289 (telegram no. 14, Salina Cruz to Veracruz, 29 December 1914, received 12:30 PM).
+
+Clear Spanish on the sheets is printed in roman; deciphered passages are in **bold**; bracketed letters `[…]` mark the two minor clerk slips relative to the mechanical key output.
+
+> 14 Salina Cruz 29 Dic 914.
+> Venustiano Carranza, Primer Jefe del E. C.
+>
+> Acabo de llegar a esta, procedente de Mazatlán, y a reserva de informarle más extensamente sobre las condiciones en que se encuentra la región que he visitado me apresuro a darle algunas noticias de interés: **El Gral. Iturbe no ha podido avanzar sobre Sonora por falta de elementos** suficientes para hacer una buena campaña **y puede contar con ellos; fue a** la Baja California y recuperó la paz donde había 900 villistas, **regresando** después, **no siéndole posible** avanzar más allá **de Estación Don**, donde se encuentra el Gral. Ángel Flores quien derrotó **a Macario Gaxiola** que pretendía avanzar **sobre Sinaloa**. En vista de esto creo muy necesario proporcionar **a Gral. Iturbe un contingente de dos mil hombres**, con lo cual sería suficiente **y tomar Guaymas y avanzar al norte**. Si estás de acuerdo y me autorizas para **enviar** dicho **contingente**, suplícote ordenes vengan a Salina Cruz las fuerzas de los coroneles Morín y López **y con las que tengo en el Istmo** puedo **complet[a]r** la cantidad de fuerzas que me refiero. La situación general de esta región es buena. El Gral. Domingo Arrieta me dijo en conferencia telegráfica desde **Topia, Durango**, que desea saber **cuándo comienzan las operaciones sobre Torreón y poder avanzar a Durango**, pues que el día 11 de este mes derrotó al enemigo en Tepehuanes y avanzó **hasta Santiago Papasquiaro pero llegó refuerzo al enemigo y que se vi[o] obligado a retirarse**. Díceme además **que cuenta con dos mil hombres**. El Gral. Diéguez en telegrama de antier me dice que la situación en el Estado es halagadora y que **muy** pronto estará **en Guadalajara**, pues el enemigo no ha ocupado dicha plaza de una manera formal. Díceme **que el Gral. Novoa** se encuentra **en Cotija** y que ya procura ponerse en contacto con él. Creo que ya tendrá conocimiento de que Chilpancingo cayó en poder de nuestras fuerzas desde el jueves último y espero que la campaña en esta región siga con toda felicidad. Ordena lo que gustes. Saludos afectuosos.
+>
+> El Gral. en Jefe,
+> Jesús Carranza.
