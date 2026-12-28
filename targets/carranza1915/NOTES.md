@@ -14,7 +14,7 @@ To Obregón at Estación Trinidad (17 May): the line is being reinforced as far 
 
 ## The cipher
 
-**Number telegrams** (1.17.1, 1.22.1, 1.23.1, 1.24.1, 1.33.1, 1.42.1): each number stands for one letter; the numbers 1-26, 27-52, 53-78 and 79-104 each run through the alphabet from their own start letter. 1.17.1, 1.22.1 and 1.23.1: Y, U, A, Q; 1.24.1 and 1.33.1: Q, G, Q, K (Obregón's telegram to Carranza of 20 April 1915 has the same first three rows and no number of the fourth: 118-p065 in [ahsedena1914](../ahsedena1914/NOTES.md); noticed by Bernardo Montalvo, issue #3298); 1.42.1: W, G, E, M (`key.tsv`). **Letter telegrams** (1.29.1, 1.32.1, 1.39.1, 1.40.1): thirteen pairs of letters swap; the clear word "lunes" or "miércoles" stands before the coded text, and these are the true weekdays of 17 May and 9 June 1915, so the contributor takes the word to name the day's table; that is his inference. The table of 1.32.1 is partial.
+**Number telegrams** (1.17.1, 1.22.1, 1.23.1, 1.24.1, 1.33.1, 1.42.1): each number stands for one letter; the numbers 1-26, 27-52, 53-78 and 79-104 each run through the alphabet from their own start letter. 1.17.1, 1.22.1 and 1.23.1: Y, U, A, Q; 1.24.1 and 1.33.1: Q, G, Q, K (Obregón's telegram to Carranza of 20 April 1915 has the same first three rows and no number of the fourth: 118-p065 in [ahsedena1914](../ahsedena1914/NOTES.md); noticed by Bernardo Montalvo, issue #3298); 1.42.1: W, G, E, M (`key.tsv`). **Letter telegrams** (1.29.1, 1.32.1, 1.39.1, 1.40.1): thirteen pairs of letters swap; the clear word "lunes" or "miércoles" stands before the coded text, and these are the true weekdays of 17 May and 9 June 1915, so the contributor takes the word to name the day's table; that is his inference. The table of 1.32.1 is partial; a cable of Denegri adds three pairs (section of 15 May 1915 below).
 
 ## A telegram in the "lunes" table outside the ten (23 Dec 2026)
 
@@ -111,7 +111,52 @@ Telegram and office sheet, compared word by word ([word table](words_obregon_191
 
 **Earlier work.** On 28 December 2026 we made two web searches with phrases of the office sheets and found neither telegram. Obregón's *Ocho mil kilómetros en campaña*, Fabela's documents and Narváez's 2019 book were not consulted. George Lasry's WWI Cipher Repository: not checked. They are not counted in the figures for the ten telegrams.
 
+## Denegri's cable of 15 May 1915 and the table of 1.32.1 (28 Dec 2026)
+
+R. P. Denegri, San Francisco, to Carranza, Veracruz: AHSEDENA, Operaciones Militares, exp. XI/481.5/316, vol. I, [PDF p. 184](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_316_1.pdf#page=184), 53 cipher letters, stamped 16 May. In front of it lies the decipherment typed in the office of Carranza's staff on 16 May ([p. 183](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_316_1.pdf#page=183)). **It was read in 1915; this is not a first reading.** Bernardo Montalvo, with Claude, sends it at the maintainers' request (issue #3265). 1.32.1 is a message of Carranza to Denegri three days later.
+
+- **What it says.** Two engineers, Pillsbury and Tomlinson, have reported on the ship *Manila*, and the Government engineers will report on Monday. Both reports are favourable; there are six days of option left, until the 22nd. Denegri asks whether to telegraph the reports.
+- **The table is that of 1.32.1.** Prabal Gupta found eight pairs from the 21 letters of 1.32.1, without this cable: a-y, c-p, d-w, e-n, f-m, h-l, o-s, r-x. All eight occur in the cable, in 41 of its letters; 39 give the letter of the office sheet. The other two are the N's below.
+- **Three new pairs, from the office sheet:**
+
+| Pair | Words that give it |
+|---|---|
+| b-q | *barco* (Q is b), *quedan* (B is q) |
+| i-k | *Manila, seis, días, opción, día, veintidós* (K is i, seven times); I does not occur in the cipher |
+| u-v | *quedan* (V is u), *veintidós* (U is v) |
+
+- **Count: 8 of 11 cipher words straight from the eleven pairs (73%).** 50 of 53 letters are as on the office sheet. Read in part. The office sheet gives the other three words: *queda[n], has[t]a, vein[t]idós*. No letter is doubtful on the image, so the count is the same with and without doubtful letters.
+- **The count leans on the office sheet,** because the three new pairs come from it. With the eight pairs alone only *nos* and *de* come out whole (2 of 11).
+- **The key is named** in the cable: "CLAVE NUESA RELACIONES". We take NUESA for *nueva*; *nuestra* is possible. The office sheet leaves the phrase out. The two messages are of a Saturday and a Tuesday and neither gives a weekday as the name of a key.
+
+**The letter t: an inference, not applied.** Twice the cable has N, which is e, where the text needs *t* (*hasta, veintidós*). In 1.32.1 the sign where *t* is needed looks like ñ. The pair may be t-ñ, with ñ sent as N by the cable company. Against a simple rule, *quedan* has T where E (n) is expected: under t-ñ, T would be ñ. It could also be a telegraph slip. Two places in the cable and one in 1.32.1 do not prove the pair. The pairs of g, j and z are not seen.
+
+**1.32.1 with the eleven pairs.** None of the three new pairs occurs in its 21 letters, so no word changes:
+
+| Cipher | Eleven pairs | Reading of Prabal Gupta | |
+|---|---|---|---|
+| CNXÑXNPLSO | per[ñ]rechos | PERTRECHOS | t only by the inference t-ñ; the sign has a "?" in the transcription |
+| A | y | Y | the same |
+| MSEWSO | fondos | FONDOS | the same |
+| CYXY | para | PARA | the same |
+
+- **Better:** the eight pairs no longer rest on 21 letters alone; a second message with a decipherment of the time bears them out. The sense agrees with the reading of Prabal Gupta: {war supplies} and funds for the Arrieta generals (braces: word with a restored letter).
+- **Worse:** nothing. **Not better:** *pertrechos* stays a hole, so 3 of 4 words, and 233 of 273 for the ten telegrams, do not change. With t-ñ it would be 4 of 4.
+- His transcription, decryption, reading and translation are not changed. We did not look at the scan of 1.32.1.
+
+[Reading](reading_denegri_1915-05-15.md) · [English](translation_denegri_1915-05-15.md) · [output of the key](decryption_denegri_1915-05-15.txt) · [letters](transcription_denegri_1915-05-15.txt) · [office sheet](office_copy_denegri_1915-05-15.txt) · [word table](words_denegri_1915-05.tsv) · [1.32.1, output of the key](decryption_1.32.1_1915-05-18.txt) · `python decode_denegri.py --check`
+
+**How the letters were copied.** Twice, by one AI agent (Claude), first from the whole page, then from enlarged crops, line by line from the last. The second copy was closed with a sha256 before it was compared, and before the agent opened the office sheet. It was not blind: the same agent had just made the first, and knew the pairs and the words *hasta* and *veintidós* from issue #3265. The 53 letters agree. No person has compared them with the scan or reviewed the reading.
+
+**Earlier work.** Two web searches on 28 December 2026, with the names and a phrase of the office sheet, did not find the cable. No printed edition was consulted. George Lasry's WWI Cipher Repository: not checked. The cable is not counted in the figures for the ten telegrams.
+
 ## Transcription doubts
+
+For Denegri's cable of 15 May 1915: no cipher letter is doubtful on the image.
+
+- T (*quedan*) - read: T; checked: image, decode, office sheet; plain on the image, wrong for the sense, left as typed
+- N twice (*hasta, veintidós*) - read: N; checked: image, decode, office sheet; plain on the image; see the inference on t-ñ
+- the C of PARENCENME, in clear - read: C; checked: image; typed over another letter
 
 For the two telegrams of Obregón. On this typewriter 3 has a flat top, like 5, and the clerk's pen ticks cross many digits. A doubtful number carries a "?" in the transcription.
 
@@ -136,7 +181,8 @@ Craig Vander Galien (issue #2379, 14 Dec 2026; Gemini and OpenAI Codex as tools 
 
 - The name of the general in 1.42.1, "[Cosío Rovelo?]", the contributor's guess from the letters ICLNEO GENERAL CIOCIOROVEOO - blocker: illegible; the sheet carries no other occurrence and the typed letters do not fix it
 - A short run at the end of the first page of 1.22.1 (marked [...] in the reading) - blocker: illegible; the second page continues the sentence but the run is not settled
-- 1.32.1 (shown as typed in `decryption.txt`, without a decryption), read from its own 21 letters by the pattern of "para" and the pair key, with one sign that looks like ñ where t is needed - blocker: too-short; 21 letters give no second occurrence to confirm it
+- 1.32.1 (shown as typed in `decryption.txt`, without a decryption), read from its own 21 letters by the pattern of "para" and the pair key, with one sign that looks like ñ where t is needed - blocker: too-short; 21 letters give no second occurrence to confirm it. Denegri's cable of 15 May 1915 has the same table and bears out the eight pairs; t-ñ stays an inference
+- Denegri, 15 May 1915: three cipher words with a wrong letter (queda[n], has[t]a, vein[t]idós) - blocker: needs-physical-access; on the only copy known; a key sheet or another message in this table could settle t. The office sheet gives the three words
 - 15 cipher words the reading repairs without a bracket (`decryption.txt` gives other letters: gralen, ricauf, pertrechoi, dispocion, dollores and others), counted as holes - blocker: needs-physical-access; only the CEHM scans can show whether each is the clerk's slip (a hole under the read bar, the keys being rebuilt) or a typing slip in the transcription; the scans were reached on 15 Dec 2026 (visor.cehm.org.mx) but these words have not been re-read on them, so the blocker type is owed a review
 - A human check of the transcription against the CEHM scans (the contributor compared sample pages, not every difference) - blocker: needs-physical-access; the scans were reached on 15 Dec 2026 and may not be redistributed, and the full comparison has not been made, so the blocker type is owed a review
 - Narváez (2019), Ángel and Morales-Luna (2008), the CEHM fondo XXI key sheets and Obregón (1917) for the same tables - blocker: needs-physical-access; not checked by the contributor and not available to the project
@@ -163,5 +209,6 @@ Craig Vander Galien (issue #2379, 14 Dec 2026; Gemini and OpenAI Codex as tools 
 | `contributor_readme.md` | the contributor's notes |
 | `VERIFICATION.md` | what the project re-checked |
 | `profile.json` | the target profile |
+| `*_denegri_1915-05*`, `decryption_1.32.1_1915-05-18.txt`, `decode_denegri.py` | Denegri's cable of 15 May 1915: letters, output of the key, word table, reading, English, the office sheet; 1.32.1 with the eleven pairs; and the script that checks them |
 | `*_obregon_1915-04*`, `decode_obregon.py` | the two telegrams of Obregón of 23 and 30 April 1915: numbers, output of the key, word table, readings, English, the office sheets, and the script that checks them |
 | `*_ricaut_1915-01-09.*`, `decode_ricaut.py` | the telegram of 9 January 1915: numbers, output of the key, word table, reading, English, the office sheet, and the script that checks them |
