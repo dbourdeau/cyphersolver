@@ -46,6 +46,13 @@ Work that became a target is written up in its own folder; this file records the
    - Copte 13, 44 and 68 end in blank leaves and bindings. Their last written pages were fetched as well: plain Coptic, no cipher.
    - About 82,800 texts (papyri, inscriptions and other transcriptions) were searched for 35 common words in the shifted key: one hit, an accident.
 
+8. **Papyrus catalogues (night of 27 to 28 Dec 2026).** The Vienna papyrus catalogue (ÖNB, `ONB_papyri`) was searched for *Geheimschrift, Krypt\*, Sator, magische Zeichen* and similar words, the Berlin papyrus database for *Kryptogramm, Geheimschrift, Chiffre*,
+   and the American records (APIS, about ten collections, in the papyri.info data) for *cryptogr-, cipher, secret writ-, undecipher-, unidentified script*. All hits were known or already read, except one side lead (Vienna G. HT 3, below).
+9. **Chassinat, *Un papyrus médical copte* (MIFAO 32, 1921)**, the medical papyrus with many drug names in a cipher close to the usual one (key on pp. 17-21). The first download of its text had failed, so it had not been searched. Chassinat reads nearly all the cipher words.
+   Left open there: a word of three letters in l. 222, which is black on plate X and cannot be read from the print, and *kos* (l. 170), which he suspects of being partly in cipher. Later work on these words (Till 1951, Crum's dictionary) was not checked.
+
+10. **Papyrus database (DCLP), by its own keywords and notes** (*cryptogr-, cipher, nonsense, undecipher-, unknown script*): 13 records. New to this sweep: P.Oxy. I 90 (already in the project, read by Litinas in 2023) and Louvain no. 29 (TM 108456, 6th-7th c., "unknown literary text (not deciphered)", Lefort, *Le Muséon* 53, 1940; not followed up).
+
 ## Tested and closed without a reading
 
 - **Inscription of Santa Maria la Nova, Naples** (580 signs, 27 kinds; proposed by others as Coptic or Czech). Index of coincidence times 27 = 1.755, but only
@@ -64,7 +71,7 @@ London-Leiden verso XVII; Vienna K.O. 645; MMA 1152; P.Ryl.Copt. 379; Brooklyn 4
 Crum BM 1102 verso (Crum: "perhaps a cryptogram, but not soluble by the usual systems"; it is the Greek school pangram κναξ ζβιχ θυπτης φλεγμο δρωψ, identified in *GRBS* 57 (2017) 162-190);
 Crum BM 369 (spell to bind a dog, cipher read by Erman, *ZÄS* 33 (1895) 132-135); the Pezin ostracon (read by Delattre 2023, pp. 200-203); Epiphanius 211, 281, 616, 701, 702; Rylands 410; Saqqara 105, 141;
 O.Crum 488, 489 (EA33001; Crum prints the letters, ⲉⲛⲛⲛⲟ[ and ⲙⲁⲑⲏ[), 490; O.Crum 431 (EA32792, a school list of words in alphabetical order) and 318 (EA32947, a receipt), not cipher;
-Topos of Apa Tyrannos, Darb Rayayna ("I, Shenoute", read by J. C. and D. Darnell, *Oriental Institute 1994-1995 Annual Report*, fig. 11, [archived page](https://web.archive.org/web/20080720032810/http://oi.uchicago.edu/research/pubs/ar/94-95/desert_road.html)); O.Frange 140, 484, 654, 747, 798; Paris Copte 131(1) f. 2r (Lantschoot, App. 1); Saqqara 141; BM EA33109; Qasr Ibrim 91b; Deir el-Bachit key alphabets; BKT X 28; P.Oxy. I 90; O.TT29 484; Horner's Bohairic Gospels (Thomas, Gabriel); Crum *Short Texts* 409; Vatican Borg. copt. f. 78v;
+Topos of Apa Tyrannos, Darb Rayayna ("I, Shenoute", read by J. C. and D. Darnell, *Oriental Institute 1994-1995 Annual Report*, fig. 11, [archived page](https://web.archive.org/web/20080720032810/http://oi.uchicago.edu/research/pubs/ar/94-95/desert_road.html)); O.Frange 140, 484, 654, 747, 798; Paris Copte 131(1) f. 2r (Lantschoot, App. 1); Vienna G 40906 (the Sator square in secret writing); Saqqara 141; BM EA33109; Qasr Ibrim 91b; Deir el-Bachit key alphabets; BKT X 28; P.Oxy. I 90; O.TT29 484; Horner's Bohairic Gospels (Thomas, Gabriel); Crum *Short Texts* 409; Vatican Borg. copt. f. 78v;
 Morgan M595 ff. 64v and 148r (the Library's [record](https://www.themorgan.org/manuscript/77466) gives both; f. 148r, dated 855, was deciphered here from the photograph before the record was seen, with the same names: Cyril the deacon and Apa Kyri his son; f. 64v is not in the online copy);
 M588 f. 31v (letters in pairs and in rows of about ten: a writing exercise, *tentamenta calami* in the 1922 index); Bawit XXXVII; PSI XVI 1643; PERF 844 (`targets/vindob11016`); the seven cryptograms seen in Lantschoot; Oslo and Michigan Greek cryptogram (Hunt 1929, Eitrem).
 
@@ -78,6 +85,8 @@ M588 f. 31v (letters in pairs and in rows of about ten: a writing exercise, *ten
 - Bir Umm Fawakhir 11; BL Or. 4721 (19) (Crum BM 705); Epiphanius 555; Morgan M506 f. 37r, M633 (not in the 1922 edition); BL Or. 7024 endpaper; P.Berol. 1042 verso (Crum compares it with Epiphanius 555; record 01042 of the Berlin database is another papyrus): images needed.
 - **Louvre E 6550** (7th c., Heracleopolis?): five lines in "unknown" writing, each after a cross, beside Greek subscriptions to a contract. Only the back is photographed online. It may be shorthand.
 - **Not Coptic, a side lead:** the Arabic military manuscript Gotha 258 ends with a recipe in a second cipher, about 15 signs, that F. Wüstenfeld printed in 1879 and could not decipher (*Nachrichten ... Göttingen*, pp. 349-355 with a plate, [EuDML](https://eudml.org/doc/179873)). Later literature not searched.
+- **Not Coptic, a side lead:** the wooden tablet Vienna G. HT 3 (4th-5th c., *PGM* II T 1), 12 and 11 lines of Greek letters that make no connected sense, with a ruled column of signs at the right. The library's record says "Geheimschrift(?)". K. Wessely printed the letters in
+  *Mittheilungen aus der Sammlung der Papyrus Erzherzog Rainer* 5 (1889) no. 8 ([Internet Archive](https://archive.org/details/mittheilungenausoste_0)); both sides are online ([ÖNB](https://viewer.onb.ac.at/1020149D)). Worked on the same day, not solved: `targets/vindobht3`. The letter counts speak against a cipher of Greek or Latin prose; probably invented words.
 - Bawit, MIFAO 111 (1999), p. 97, no. I, in the usual cipher (Delattre 2023, n. 18): not seen, so not known whether it is deciphered there.
 - *P.Pesynthios Louvre* (in press, 2026) and Wisse 1979 itself: not seen.
 
