@@ -178,6 +178,10 @@ The 14 December 2026 review compared the scans with the mechanical output and Ho
 - `251` (950, p. 1, l. 4) - read: 251 (avise), checked: image, decode, transcription. 251 both copies, compare 870 and 1059.
 - `372 or 3172` (950, p. 1, l. 4) - read: 372 (avise), checked: image, decode, transcription. Descender of refiere crosses 372, no extra digit.
 
+## Second edition of the code (28 Dec 2026)
+
+- (issue #4783, tox5tox5): `targets/guadalajara1886` has another edition of this code, the same table with 255 added to every number, with clear texts in the same file. It gives 7614 *doscientos*, and clear texts for 7307 *García de la Cadena* and 6355 *Zacatecas*, listed below as open or known from context only. 46 values new to this table are in `guadalajara1886/key.tsv`. The frozen key here is not changed.
+
 ## Remaining gaps
 
 - Numbers with no clear text found yet: 699, 7614, 2059, 4093 (1886); 5600, 3182, 1251, 1498, 2879, 2123, 4654, 1651, 4610, 1242, 2174, 1971 (1889-1909); 5953, 4113, 5725, 1434, 1399, 5527, 2271, 4125 (further documents) - blocker: workable. The expected word is in braces in each reading. Other telegrams of the archive with a clerk’s text may have the number.
@@ -185,8 +189,6 @@ The 14 December 2026 review compared the scans with the mechanical output and Ho
 - Garbled numbers: 185 (910), 4702 (924), eight in 12.2364.1, 3953 (13.2446.1), 411 (14.2648.1), six in 19.3627.1, two in 24.4649.1, 214 (12.2373.1), 2013, 5489 and 437 (19.3604.1), 4026 (25.4806.1), 360 (26.5128.1) - blocker: open-codes. Most are one figure away from a number that fits. The sheet has them as copied.
 - Damaged numbers in 14.2648.1, 27.5326.1 and 19.3627.1 - blocker: illegible. A hole in the paper, a very faint form and faint pencil.
 - datos (10.1904.1), deseo and ayudar (19.3627.1), manos (19.3604.1) - blocker: no-key-material. The number gives dato, desear, ayuda and mano; the mark for the ending is not on the sheet.
-
-- Addition, 28 Dec 2026 (issue #4783, tox5tox5): `targets/guadalajara1886` has another edition of this code, the same table with 255 added to every number, with clear texts in the same file. It gives 7614 *doscientos*, and clear texts for 7307 *García de la Cadena* and 6355 *Zacatecas*, which stood above as open or known from context only. 46 values new to this table are in `guadalajara1886/key.tsv`. The frozen key here is not changed.
 
 ## Escalation
 

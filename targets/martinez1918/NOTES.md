@@ -66,7 +66,8 @@ Bernardo Montalvo searched for the starting letters of the rows on each telegram
 - t3: 01 (first run, group 8) - read: 01, the nought typed over another figure; checked: image on 28 Dec 2026, decode; it gives the o of *camargo*
 - t3: 15 (first run, group 25) - read: 15, a pencil stroke over the first figure, could be 45; checked: image, second reading, decode; both give the c of *con*
 
-**Sure words that rest on a doubtful number.** Fifteen of the 123 sure words hold a number listed above that is typed over, blotted or under ink. The two copies agree on them, except for the 20 of *dicho*, but the readers could guess the word, so we cannot rule out that the word helped to choose the figure. Without these words the count is 108 of 129 (83.7 %):
+## Sure words that rest on a doubtful number
+Fifteen of the 123 sure words hold a number listed above that is typed over, blotted or under ink. The two copies agree on them, except for the 20 of *dicho*, but the readers could guess the word, so we cannot rule out that the word helped to choose the figure. Without these words the count is 108 of 129 (83.7 %):
 
 | | Sure | Without the doubtful numbers | Words left out |
 |---|---|---|---|

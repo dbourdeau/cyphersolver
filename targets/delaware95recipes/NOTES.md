@@ -28,9 +28,9 @@ This project found the key on 23 December 2026 from the cipher and the clear wor
 
 ## Transcription doubts
 
-- `q^qs^s^ndt^nts^`, f. 21r column a - read: not read; checked: image; the signs look as copied, no word found.
-- `sp^l?t^trp^`, f. 18v column b - read: sal?itra; checked: transcription; ink from the other side.
-- `q^chs^`, f. 24v column b - read: oche; checked: transcription; last letter unclear.
+- `q^qs^s^ndt^nts^`, f. 21r column a - read: not read; checked: image, decode; the signs look as copied, no word found.
+- `sp^l?t^trp^`, f. 18v column b - read: sal?itra; checked: image (the contributor's second pass, not the review), decode; ink from the other side.
+- `q^chs^`, f. 24v column b - read: oche; checked: image (the contributor's second pass, not the review), decode; last letter unclear.
 
 ## Words counted as holes
 

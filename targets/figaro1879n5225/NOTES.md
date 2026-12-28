@@ -73,8 +73,8 @@ All 30 notices: 327 code words, 265 sure, 35 doubtful, 27 open. A notice is call
 
 ## Transcription doubts
 
-- 48309, 28 August 1886 - read: 3 as the third figure; checked: image; the figure is damaged on the scan, and the 3 was chosen for the sense (pardonner), so the word counts as a hole.
-- 66115, 13 July 1886 - read: 66115; checked: image; the second 6 is worn. The earlier copy has 65115. The same number stands clearly on 28 August 1886.
+- 48309, 28 August 1886 - read: 3 as the third figure; checked: image, decode; the figure is damaged on the scan, and the 3 was chosen for the sense (pardonner), so the word counts as a hole.
+- 66115, 13 July 1886 - read: 66115; checked: image, decode (tendresse), transcription; the second 6 is worn. The earlier copy has 65115. The same number stands clearly on 28 August 1886.
 
 ## Remaining gaps
 
