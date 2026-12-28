@@ -16,7 +16,7 @@ Claude session, model claude-opus-5-6. Sister sweep for the 5th to 9th centuries
    Made after Ovid, *Metamorphoses* 9.516 ("littera celatos arcana fatebitur ignes"). Written up as [`targets/latin2335/`](../../targets/latin2335/). The initial L is not visible: the stroke
    first taken for its top is the upright of the k.
    **Already deciphered in print:** É. Pellegrin, *Bulletin d'information de l'IRHT* 9 (1960), 1961, pp. 31-32, found after the reading here (see Prior art).
-2. **Latin 2819 f. 84v** (13th c. addition). Thirty single red letters down the margin: `e R a v a d a F/P a s c a n t a z s e i o n/r h(x?) e e/F f/e s t a e/f s`.
+2. **Latin 2819 f. 84v** (13th c. addition). Thirty single red letters down the margin: `e R a v a d a F/P a s c a n t a z s e i o n/r h(x?) e e/F f/e s t a e/f s`. **Read on 28 Dec 2026 as Old Occitan, not a cipher:** *Era va d'a pas: cantaz, seior, ke festa es* (`targets/latin2819`).
    The BnF notice: "probablement formule magique cryptographique : Era, vada, pascant [...]". **Unread**, and perhaps not a cipher. The openings before and after have no
    matching column, so it is not a text split over neighbouring margins as in Bischoff no. 4.
 
@@ -50,7 +50,7 @@ known to be visible at this size. It shows that the readers looked, not that the
 
 ## Other catalogue entries under cryptography, not rows
 - Latin 3277 f. 62v (13th c.): the notice prints "Df rfbts Lkxp"; no digital copy found.
-- Latin 3528 f. 119v: "deux exemples de cryptographie a resoudre", but the volume was copied in 1469/70. Out of range, not viewed (`btv1b9067644c`).
+- Latin 3528 f. 119v: "deux exemples de cryptographie a resoudre", but the volume was copied in 1469/70. Out of range (`btv1b9067644c`). Viewed on 28 Dec 2026: the notice gives the sentence itself (*Pica habet tot pennas albas ...*); see `sweep_2026-12-27_coptic`.
 - Latin 1877 f. 12v: a 13th-century key, no text. Latin 10207 (14th c.): "codes cryptographiques" on the back pastedown, not seen online.
 
 ## Prior art

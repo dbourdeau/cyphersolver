@@ -29,6 +29,8 @@ Work that became a target is written up in its own folder; this file records the
 | `smc29riddle` | Jerusalem, St Mark's Monastery 2.9 f. 222b, a riddle in Syriac with numbers for words (17th c. or later) | read in part, 5 of 8 numbers: "O God, whom the angels worship, have pity on the day of judgment on the wretched Gabriel" |
 | `smc37trees` | Jerusalem, St Mark's Monastery 3.7 f. 176b, a row of tree signs and numbers (1724 or later) | read in full: Rabban Iliya, son of Amsih, from Mardin |
 | `cairobible211` | Cairo, Coptic Orthodox Patriarchate, Bible 211 (Apocalypse, 1381/2), f. 113b, a small cipher line under the scribe's name and date | read: "God have mercy on him, amen", for the calligrapher Petros. The Rylands Apocalypse of 1375 (Coptic 423) is very probably by the same man |
+| `cairobible218` | Cairo, Coptic Orthodox Patriarchate, Bible 218 (Luke and John in Amharic and Arabic, 1831), f. 247b, three lines of Ethiopic numerals without bars | key found from the signs: places in the Ethiopic alphabet. "This book is from Peter, patriarch of Egypt and Ethiopia"; about seven signs before it inked out |
+| `latin2819` | Paris, BnF Latin 2819 f. 84v, thirty red letters in a margin, "formule magique cryptographique" for the library (not Coptic) | not a cipher: a line of Old Occitan |
 
 ## How the search was done
 
@@ -110,6 +112,10 @@ Work that became a target is written up in its own folder; this file records the
      (about 1% by chance). So it looks like the numbers 1 to 100 in mixed order, as in a book of lots. The film is not online.
    - Not followed up: Coptic Museum roll A, a leaf (f. 108b) with Arabic numerals of unclear purpose; Ethiopian church, Jerusalem, EPJ 1-10 p. 99, a table with an obscure Amharic note; St Saviour's 2-5, words in Samaritan script.
 
+25. **The inside pages of the BYU microfilms and other digitised books** (28 Dec 2026, by helper agents with contact sheets; a sheet shows a leaf small, so a short line can be missed): the Coptic books of the Patriarchate, the Coptic Museum and the Catholic Patriarchate in Cairo (about 215 films, among them all those that Macomber gives as Coptic), then the Arabic books of the same libraries,
+   St Mark's in Jerusalem, St Thomas in Mosul, BnF Copte, and the Vatican's Coptic and Christian Arabic books. Counts at the end of the day are in `research/COVERAGE.md`. They gave `cairobible211` and `cairobible218`.
+26. **W. F. Macomber's list of Ethiopic writing in the Patriarchate's books**: Bible 220 (film COP17-14, 1830/31) has a plain colophon in Ge'ez and Arabic that names Patriarch Peter in the words of the cipher in Bible 218. COP18-7 (Theology 7), frame n4: the row of eight signs is plain Amharic, የኦሪት ትርጓሜ, "commentary on the Torah", the title of the book.
+
 ## Tested and closed without a reading
 
 - **Inscription of Santa Maria la Nova, Naples** (580 signs, 27 kinds; proposed by others as Coptic or Czech). Index of coincidence times 27 = 1.755, but only
@@ -129,6 +135,18 @@ Work that became a target is written up in its own folder; this file records the
 - **COP12-4** (Gospels of 1752/3, image n167, after Mark): a further copy of the cipher note of Gabriel of 1257 that Horner reads (I, p. xc).
 - An ordinary letter, not cipher: O. Coptic Museum 4555 (2025). "Riddle" in N. al-Kashki's study of Arabic colophons means bad handwriting.
 - Not reachable: Koptoo (Munich, the host name does not resolve), bibalex.org, the British Museum's object pages (robot check), the film of the Samaritan-script words at St Saviour's, Jerusalem (not online).
+
+- **Slavonic books of the Pontifical Oriental Institute, Rome** (Slavo 1-54, first, last and odd pages): calendars with weekday letters, psalters, chant books with neumes (demestvenny notation in Slavo 49). No secret writing.
+- **BnF Copte 21, f. 200v** (view 47): a line of Arabic in disguised letters, اغفر لي يا رب سائر ذنوبي امين, "forgive me, Lord, all my sins, amen". Already read by G. Horner, *The Coptic Version of the New Testament*, III (1905), p. xxx. His letter values are useful for like alphabets.
+- **Vat. sir. 59**, last written leaf (view 413): about a dozen drawn marks, written sideways and hardly repeated. Not letters.
+- **Cairo films, plain after a look at full size:** COP27-7 frame 173 (the Greek alphabet and figures, pen trials); COP22-4 n139-140 (a clumsy Coptic prayer for the peace of the Church); COP22-8 f. 3l (Arabic in Coptic letters: remember me in your prayers); COP3-10 n10 (Ethiopic notes);
+  COP14-3 ff. 137v, 149v (prayer for David, son of Gabriel); COP14-9 f. 278r (Joseph the hegumen); COP14-11 n6 (a seal with numbers); COP4-6 frame 425 (a talisman); COP14-5 n138, COP14-6 n147, COP13-5 f. 96l (pen trials);
+  COP2-5, COP3-3, COP7-13, COP11-5, COP15-1 n87, COP15-7, COP16-4, COP16-7, COP17-8, COP17-11, COP19-1, COP19-3, COP19-13, COP20-5, COP28-9, CMB11-4, CMB11-8 (plain). SMC3-1 n41 (doodle); STC83 n2 (plain Arabic); STC110 (Greek names of the hours).
+- **COP14-10** (Bible 172, f. 257v, 4 Tubah 1459 = January 1743): three barred signs ⲍ-ϥ-ⲥ under the colophon; the usual key gives ⲅⲓⲱ, perhaps George. Too short to prove. Weak or in a stain: COP12-7 frame 167, COP1-2 frame 264, CMA7-15 frame 212, CMB12-2 f. 188; CM A1-5 frame 284 was not seen.
+- **Other Arabic books:** Sbath 144 f. 1v (a small account), Sbath 201 and 220 (sums, doodles), Vat. sir. 198 (pen notes), Vat. Borg. ar. 265 f. 46v (ornamental script).
+- **Penn, CAJS** mss 164, 169-172, 175, 176, 180-183, 189, 192-197, 199; Free Library, Lewis O 126, O 151 and a Coptic leaf; Columbia, two Coptic items: no cipher.
+- **Esna:** Abubakr Saad, "Coptic numerical cryptograms from Esna", *Göttinger Miszellen* 257 (2019) 165-175, is behind a robot check; not seen. E. Falduto announced new readings of two cipher texts in Hamuli colophons (Göttingen, 2026, [abstracts](https://events.gwdg.de/event/712/attachments/688/3404/Book%20of%20Abstracts%2022_7.pdf)).
+- **Not Coptic, BnF Latin 3528 f. 119v** (1469/70): the notice's "deux exemples de cryptographie à résoudre". The notice itself gives the sentence, *Pica habet tot pennas albas quas habet nigras*. It is there twice: once with the syllables mixed (... pi pen ca bas tot habet ni nas ... gras), once in the vowel cipher (pkcb hbbft tpt pfnnbs blbbs qxpt hbbft nkgrbs, so *quot*, not *quas*). No write-up.
 
 ## Dropped: already read by their editors, or not cipher
 
@@ -160,6 +178,7 @@ Gotha A 47 (12982), Gotha A 1355 (12983); from other sweeps the Nubian numbers (
   *Mittheilungen aus der Sammlung der Papyrus Erzherzog Rainer* 5 (1889) no. 8 ([Internet Archive](https://archive.org/details/mittheilungenausoste_0)); both sides are online ([ÖNB](https://viewer.onb.ac.at/1020149D)). Worked on the same day, not solved: `targets/vindobht3`. The letter counts speak against a cipher of Greek or Latin prose; probably invented words.
 - Bawit, MIFAO 111 (1999), p. 97, no. I, in the usual cipher (Delattre 2023, n. 18): not seen, so not known whether it is deciphered there.
 - **Vat. copt. 73, ff. 161-167v** (15th c.): Arabic notes on grammar and on reading cryptograms, with examples (Hebbelynck and van Lantschoot I, p. 544). Not digitised. Vat. copt. 72 f. 51v (five cipher alphabets for Arabic) and 101 f. 243v (a few words not understood) are not digitised either.
+- H. Coquin's article in *BIFAO* 75 (1975) 241-284 is free at the IFAO site for a person; the site bars AI programs. L. Th. Lefort, *Les manuscrits coptes de l'Université de Louvain* (1940), no. 29, is for lending only ([Internet Archive](https://archive.org/details/lesmanuscritscop0000univ)).
 - Not reached: Institut catholique, Paris, copte-arabe 1, 3, 4, 10; Mazarine 4479; Lyon 5839; Bollandists 53; the Bohairic books of the Bodleian (almost none digitised); Cambridge, Chester Beatty and Manchester (robot checks or no connection); Borg. copt. 109, most of Vat. ar. and Borg. ar.
 - *P.Pesynthios Louvre* (in press, 2026) and Wisse 1979 itself: not seen.
 

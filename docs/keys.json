@@ -10544,6 +10544,14 @@
    "note": "From the same text in Latin letters on the same wall. Undated; the year is a placeholder. δ θ ξ ρ ψ not known. targets/saqqara331/key.tsv."
   },
   {
+   "id": "k-cairobible218",
+   "label": "Ethiopic letters by their place in the alphabet, Cairo 1831",
+   "kind": "rebuilt here",
+   "by": "Claude (Anthropic), run by Daniel Bourdeau",
+   "year": 1831,
+   "note": "1-10, 20-100, 200-800 along the usual letter order; vowels left out. targets/cairobible218/key.tsv."
+  },
+  {
    "id": "k-bnfarabe63",
    "label": "The copyist Ahmad ibn Ali's signs, Paris: 19 letters",
    "kind": "rebuilt here",
@@ -10573,6 +10581,7 @@
   {"key": "k-bnfsyr173", "target": "bnfsyr173", "how": "rebuilt from", "note": "From the strokes and the letters written below the signs in the manuscript."},
   {"key": "k-vatar168", "target": "vatar168", "how": "rebuilt from", "note": "From the signs themselves, with the usual closing words of a text."},
   {"key": "k-bnfarabe63", "target": "bnfarabe63", "how": "rebuilt from", "note": "From the signs themselves, with the set phrases of copyists."},
+  {"key": "k-cairobible218", "target": "cairobible218", "how": "rebuilt from", "note": "From the numbers alone; four of 28 are one step too low."},
   {"key": "k-mastuerzo1920", "target": "pesqueira1920", "how": "read unchanged", "note": "Thirteen passages of 10 to 23 November 1920; 1,543 of 1,743 words straight from the key."},
   {"key": "k-hernandez1876", "target": "hernandez1876", "how": "rebuilt from", "note": "Nine telegrams of August to October 1876; 132 of 161 cipher words."},
   {"key": "k-ortega1876", "target": "hernandez1876", "how": "rebuilt from", "note": "Five telegrams of August to October 1876; 63 of 71 cipher words."},
@@ -21522,6 +21531,7 @@
   "smc29riddle": "No secret key: each number is the sum of the ordinary Syriac letter values of a word (28 Dec 2026).",
   "smc37trees": "The tree alphabet is a known one, and the page itself gives the number value of each letter (28 Dec 2026).",
   "cairobible211": "The usual cipher of Coptic scribes: the letters of each row of nine numerals change places in reverse order (28 Dec 2026).",
+  "latin2819": "Not a cipher: plain Old Occitan; no key exists.",
   "nubiannames": "No secret key: each number is the sum of the ordinary Greek letter values of a name (28 Dec 2026).",
   "brock1814": "The key of the time kept in the same archive file; no catalogued key entry yet (26 Dec 2026).",
   "brock1814b": "A codebook of the time in L0221/0003 of the same collection; no catalogued key entry yet (26 Dec 2026).",
