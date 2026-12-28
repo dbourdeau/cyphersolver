@@ -1,0 +1,185 @@
+{
+ "schema_version": 1,
+ "target": "lopezmanzano1916",
+ "title": "Lieutenant Colonel A. López Manzano, Veracruz, to General Cándido Aguilar, Guadalajara, telegram in \"Clave 43\", 16 February 1916",
+ "documents": [
+  {
+   "id": "ahsedena-481-5-317-1-p171",
+   "read": "read",
+   "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.5/317, vol. 1, PDF p. 171",
+   "date": "16 February 1916",
+   "year": 1916,
+   "country": "Mexico",
+   "route": "Veracruz -> Guadalajara",
+   "places": {
+    "from": "Veracruz",
+    "to": "Guadalajara"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Typed telegram (marked Clave 43) relaying a 15 Feb 1916 telegram from Col. Adalberto Tejeda in Chicontepec, with hyphen-separated two-digit numbers interleaved with clear Spanish; no contemporary decipherment."
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Memórica México (AHSEDENA exp. XI/481.5/317, vol. 1, PDF p. 171)",
+    "image_quality": "good"
+   },
+   "length": {
+    "tokens": 436,
+    "unit": "code groups",
+    "measured": true,
+    "file": "ciphertext.txt"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic"
+  ],
+  "summary": "Homophonic two-digit numerical substitution (Clave 43, numbers 01-99) with three-letter syllabic codes (47=que, 84=con, 44=con, 87=que) interleaved with clear Spanish",
+  "symbol_kind": "digits",
+  "distinct_symbols": 54,
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "diacritics": {
+   "used": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Not in DECODE, Cryptiana, Lasry WWI Cipher Repository, or Bernardo Montalvo's AHSEDENA index; catalogue #13044.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28",
+  "human_role": "Target selection and quality standards; AI agent visually transcribed the scan, recovered the 53-entry homophonic+syllabic key, verified Huasteca/Hidalgo proper names, and ran statistical and mechanical replay controls.",
+  "models": [
+   "Gemini (Antigravity)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Visually transcribed all 5 cipher runs (436 two-digit numbers, 54 distinct) from Memórica scan of exp. XI/481.5/317, vol. 1, PDF p. 171.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "crib testing",
+    "repeat/pattern analysis"
+   ],
+   "what": "Recovered 53 of 54 distinct two-digit codes (435/436 tokens = 99.8%), including three-letter syllabic codes 47=que, 84=con, 44=con, and 87=que; only the single opening token 97 is left open.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "5,000-trial length-preserving permutation null control (control.py) on es-modern 4-gram LM: real = -2.140291 vs null mean = -5.557828 (sd = 0.387346, z = +8.82, 0/5,000 exceedances, p = 0.0002).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Mechanical replay (docs/_replay.py) reproduces the reading with 0.0% unmarked differences.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "53 of 54 distinct codes (435/436 tokens = 99.8%) recovered from ciphertext patterns and clear-Spanish context; only the single opening code 97 before reaccionarios remains open.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9977,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "435 of 436 cipher tokens mapped (99.77%); 1 open token (97) at start of R01; 0.0% unmarked differences in replay.json.",
+  "first_break": true,
+  "verification": [
+   "statistical test",
+   "key confirms"
+  ],
+  "credits": [
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "date": "2026-12-28",
+    "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): transcription from AHSEDENA Memórica scan (exp. XI/481.5/317 vol. 1 p. 171), homophonic+syllabic key recovery, reading, translation, control.py, and replay."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "ahsedena-481-5-317-1-p171",
+    "label": "16 Feb 1916, Lt. Col. A. López Manzano to Gen. Cándido Aguilar (exp. XI/481.5/317, vol. 1, p. 171)",
+    "transcription": "ciphertext.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "cipher_words": 87,
+    "holes": 1,
+    "summary": "López Manzano relays a report from Col. Adalberto Tejeda in Chicontepec warning that recently surrendered reactionaries (the Hernándezes of Zacualpan, Carbajo, Melo, others of Tenango de Doria, and the Márquezes of Puebla) are in secret communication with enemy bands and awaiting supplies to launch a new insurrection, while the Luceros have been smuggling ammunition and war materiel to the enemy."
+   }
+  ],
+  "key_file": [
+   "key.tsv"
+  ],
+  "provenance": "contributed",
+  "fraction_read_unit": "tokens",
+  "validation": {
+   "date": "2026-12-28",
+   "model": "Spanish 4-gram LM (es-modern)",
+   "file": "decryption.txt",
+   "tokens": 436,
+   "types": 54,
+   "tokens_per_type": 8.074,
+   "score": -2.140291,
+   "nulls": {
+    "shuffled_53_codes_length_preserving": {
+     "n": 5000,
+     "mean": -5.557828,
+     "sd": 0.387346,
+     "max": -4.27004,
+     "z": 8.82,
+     "p": 0.0002
+    }
+   },
+   "verdict": "pass",
+   "notes": "5,000-trial length-preserving random permutation of the 53 mapped codes in key.tsv (control.py): z = +8.82, 0/5,000 exceedances, p = 0.0002."
+  }
+ }
+}
