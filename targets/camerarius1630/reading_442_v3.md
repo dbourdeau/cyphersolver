@@ -2,8 +2,8 @@
 
 **Version 3 (28 Dec 2026, escalation pass by this project).** The text of `reading_442_v2.md` (Brice Dudout, 13 Nov 2026) with the
 marks revised after the glosses of 439R/439L and the digits of 442 were re-read on the Riksarkivet images at full resolution
-(`codes_recheck_1228.tsv`; the count is `ledger_442.py` / `word_ledger_442.tsv`). Eleven of the contributor's twelve probable units
-are settled and lose their mark; 2472 now carries the gloss *Regensburgum* read on 439R, which conflicts with *cambii* over the same
+(`codes_recheck_1228.tsv`; the count is `ledger_442.py` / `word_ledger_442.tsv`). All twelve of the contributor's probable units
+are settled and lose their mark (ten by legible glosses, two because the doubtful digit is this hand's 7); of the five unresolved, 2472 now carries the gloss *Regensburgum* read on 439R, which conflicts with *cambii* over the same
 group on 438R, so it stays a hole. Existing decipherment (the glosses of 439), not claimed as new content.
 
 Notation: plain = clear text, spelled words, and code groups whose gloss on the original is legible (sure); {x} = probable (a hole);

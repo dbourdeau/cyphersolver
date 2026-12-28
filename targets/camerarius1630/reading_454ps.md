@@ -11,7 +11,7 @@ therefore existing and are not claimed here.
 | 1370^re | foedere | sure (28 Dec 2026) | 1370 = foedus (glosses 402L, 414, 418R); superscript read « re » (ending); the same notation 1370^re is glossed « foedere » on 425R (6/16 Sept 1630, codes_recheck_1228.tsv) |
 | aa | cum | sure | sign, glosses 402L, 414 |
 | 1572 | Ordinibus Gen. | sure | glosses 418R, 439R (« cum Statibus Generalibus ») |
-| 10 17 62 71 15 52 47 53 64 88 | subsidio | {probable} | 10, 88 nulls; s u _ s i d i o from key.tsv; 71 = b (key.tsv: 69-71 b, held-out only), not glossed; the first digit of 71 is not clean (7, 9 or 4); cf. 1551 = subsidia (438R) |
+| 10 17 62 71 15 52 47 53 64 88 | subsidio | {probable} | 10, 88 nulls; s u _ s i d i o from key.tsv; 71 = b (key.tsv: 69-71 b, held-out only), not glossed; the first digit of 71 is not clean (7, 9 or 4; re-examined on the full-resolution image on 28 Dec 2026: between this hand's 4 and 7); cf. 1551 = subsidia (438R) |
 | 3412 79 | copiis | {probable} | 3412 glossed « Copijs / copias » (439R); 79 (= n in key.tsv) follows the code as in « 3417.79 » glossed « Copiis » (419L); its role is unclear, so the form is probable |
 | 1659 | Comitis | sure | glosses 419L, 427, 439R (« Comitis »), 498 |
 | 57 51 28 67 26 27 18 53 88 | Wilhelmi | sure | the same string 1659.57.51.28.67… is glossed « Comite wilhelmi » on the original 439R (also in the duplicate 442); 67 = h, 57 = W by that gloss |
