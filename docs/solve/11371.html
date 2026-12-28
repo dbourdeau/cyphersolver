@@ -57,7 +57,7 @@
   <p class="sub">Ciphered passage with a second hand's interlinear glosses in a Rome letter to Michelozzi of the 1480s; the glossed words are cribs, and cc. 22r-33r (six leaves, 1484-86, one writer) share one sign system, so they can be solved together.</p>
   <dl class="facts">
     <dt>Date</dt><dd>February 1484 to 10 November 1486</dd>
-    <dt>Correspondents</dt><dd>'Aloisius' (signs 'Tuus Aloisius'; surname not read with confidence) -&gt; Niccolo Michelozzi</dd>
+    <dt>Correspondents</dt><dd>Luigi di Andrea Lotti (signs 'Tuus Loisius Andree Lott..' on cc. 23r and 24r, 'Loisius' on c. 29r) -&gt; Niccolo Michelozzi</dd>
     <dt>Place</dt><dd>Rome</dd>
     <dt>Language</dt><dd>Italian</dd>
     <dt>Held at</dt><dd>Florence, Biblioteca nazionale centrale, Ginori Conti 29.83, cc. 22r, 23r, 24r, 26r, 29r and 33r · About 1,000 signs in all, one sign family: c. 22r two runs of 15-25 signs; c. 23r 3 lines, about 130; c. 24r 5 lines, about 250; c. 26r 5 lines, about 200; c. 29r 5 lines, about 250; c. 33r 3 lines, about 150. Was leads 11367-11372.</dd>
@@ -81,7 +81,7 @@ BEFORE YOU START: say you are working on it, so nobody else repeats the work: ht
 THE CIPHER
   Title:          ‘Aloisius’, Rome, to Niccolò Michelozzi: six letters with cipher passages, partly glossed, 1484-1486
   Date:           February 1484 to 10 November 1486
-  Correspondents: 'Aloisius' (signs 'Tuus Aloisius'; surname not read with confidence) -&gt; Niccolo Michelozzi
+  Correspondents: Luigi di Andrea Lotti (signs 'Tuus Loisius Andree Lott..' on cc. 23r and 24r, 'Loisius' on c. 29r) -&gt; Niccolo Michelozzi
   Place:          Rome
   Language:       Italian (expected)
   Held at:        Florence, Biblioteca nazionale centrale, Ginori Conti 29.83, cc. 22r, 23r, 24r, 26r, 29r and 33r; About 1,000 signs in all, one sign family: c. 22r two runs of 15-25 signs; c. 23r 3 lines, about 130; c. 24r 5 lines, about 250; c. 26r 5 lines, about 200; c. 29r 5 lines, about 250; c. 33r 3 lines, about 150. Was leads 11367-11372.
@@ -96,20 +96,21 @@ THE CIPHER
     - BNCF Teca, c. 33r: https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003831633
 
 WHAT IS KNOWN
-  Status: No full decipherment is known. Small notes between the lines give words and phrases of the hidden text. They stand over every line on c. 29r and over most of c. 23r, and give only a few words on the other leaves. The rest is unread.
+  Status: No full decipherment is known. Small notes between the lines give words and phrases of the hidden text. They stand over every line on c. 29r and over most of c. 23r, and give only a few words on the other leaves. 28 Dec 2026 (Tarruck Wheeler, issue #4782): the writer is Luigi Lotti; cc. 22r to 29r use the key of targets/lotti1485, and c. 33r (10 November 1486) another key, taken from the notes between the lines. The review ran the key over the first line of c. 29r and it agrees with the note above it. A reading is in the issue; the sign-by-sign copy has been asked for.
   Outcome so far: not yet attempted by the project
   Prior-art check: open as far as checked (19 Dec 2026: known.py on the shelfmark, Manus not describing this piece as cipher; no edition, DECODE, Tomokiyo or Lasry hit found)
   Check first: Transcribe the sign runs of cc. 22r, 23r, 24r, 26r, 29r, 33r together with the glosses; build the key from the glossed words; the clear context (Roman and Neapolitan news, the Pope, Lorenzo) gives further cribs.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/lotti1485/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/lotti1485/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/lotti1485/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -149,7 +150,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/lotti1485/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+11371&amp;target=catalogue+11371
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -167,10 +168,10 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>What is known</h2>
 
 
-<p><b>Status and prior art.</b> No full decipherment is known. Small notes between the lines give words and phrases of the hidden text. They stand over every line on c. 29r and over most of c. 23r, and give only a few words on the other leaves. The rest is unread.</p>
+<p><b>Status and prior art.</b> No full decipherment is known. Small notes between the lines give words and phrases of the hidden text. They stand over every line on c. 29r and over most of c. 23r, and give only a few words on the other leaves. 28 Dec 2026 (Tarruck Wheeler, issue #4782): the writer is Luigi Lotti; cc. 22r to 29r use the key of targets/lotti1485, and c. 33r (10 November 1486) another key, taken from the notes between the lines. The review ran the key over the first line of c. 29r and it agrees with the note above it. A reading is in the issue; the sign-by-sign copy has been asked for.</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: open as far as checked (19 Dec 2026: known.py on the shelfmark, Manus not describing this piece as cipher; no edition, DECODE, Tomokiyo or Lasry hit found).</p>
 <p><b>Check first.</b> Transcribe the sign runs of cc. 22r, 23r, 24r, 26r, 29r, 33r together with the glosses; build the key from the glossed words; the clear context (Roman and Neapolitan news, the Pope, Lorenzo) gives further cribs.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/lotti1485/NOTES.md" rel="noopener">targets/lotti1485/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/lotti1485" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -193,7 +194,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=4ff5f7b5"></script>
+<script src="catalogue-data.js?v=6c377eec"></script>
 <script src="site.js?v=9e65eb37"></script>
 </body>
 </html>
