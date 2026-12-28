@@ -58,7 +58,7 @@ signs). Its "maybe same" notes are pairs it kept apart with a stroke difference 
 **Leave one out.** The value of a copy-4 unit at a place comes from its other undoubted places, so that no place
 settles itself (as for copy 3).
 
-## Rule (maintainer decision of 28 Dec 2026, extended to four copies, as for delmonte1672)
+## Rule (set on 28 Dec 2026 by this project's session, under the maintainer's delegation of 20 Dec 2026; extended to four copies, as for delmonte1672)
 
 A place where copies 1 and 2 agree undoubted is settled; a disagreement or doubt brought in by copy 3 or copy 4 alone
 does not unsettle it. A place where copies 1 and 2 differ, or where either doubts, is settled when at least two copies

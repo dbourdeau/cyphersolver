@@ -62,7 +62,7 @@ each place; they are not counted as doubts, but a label standing for two signs o
 settles itself. This takes the value from S23 in *widerabgreiffung* (its only place) and from S15 alone in *gar* (its
 other places tie: g in *gebhart*, r in *widerabgreiffung*).
 
-## Rule (maintainer decision of 28 Dec 2026)
+## Rule (set on 28 Dec 2026 by this project's session, under the maintainer's delegation of 20 Dec 2026)
 
 A place where copies 1 and 2 differ, or where either doubts, is settled when copy 3 reads it undoubted and agrees with
 an undoubted reading of copy 1 or copy 2, so that two of three copies agree undoubted; otherwise it stays a hole

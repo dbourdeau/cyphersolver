@@ -19,7 +19,7 @@ Cipher words in **bold**; words with a hole (a letter the key does not give, see
 - R16: which many **surrounding towns** (*stetten*) must bear **in spying and in provisions (?)** ("zerung").
 - R17: we have taken much trouble and sent spies after **Gebhart Schenck** (*Schencken*).
 - R18: Your Grace's decision about the three brothers **von Münchhausen** and **Amelungsen** (written Amelongsen; the margin gloss has Amelunxen): we have written to them.
-- R19: none of them except **Jost** (written Iost) was at home (transcribed b-o-s-t in the first copy; the second, third and fourth copies read the i sign; most likely Jobst von Münchhausen, an elder brother of Hilmar, in Heinrich's service).
+- R19: none of them except **Jost** (written Iost) was at home (transcribed b-o-s-t in the first copy; the third and fourth copies read the i sign (the second copy's i is counted as doubted); most likely Jobst von Münchhausen, an elder brother of Hilmar, in Heinrich's service).
 
 ## Stephan Schmidt to Johann Stopler, May 1540 (HStAM 3 Nr. 774, f. 18r ll. 13-14)
 

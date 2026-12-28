@@ -21,8 +21,8 @@ Method for copy 4 (as collate3.py for copy 3).
 Doubt. Copies 1-3 as in collate3.py. Copy 4: a "?" or "a/b?" mark. Its "maybe same" pairs are listed in its README as
 pairs kept apart with a stroke difference seen; they are not counted as doubts.
 
-Rule (maintainer decision of 28 Dec 2026, four copies, as delmonte1672). A place where copies 1 and 2 agree undoubted
-is settled (a disagreement or doubt brought only by copy 3 or copy 4 does not unsettle it). A place where copies 1 and
+Rule (set on 28 Dec 2026 by this project's session, under the maintainer's delegation of 20 Dec 2026; four copies,
+as delmonte1672). A place where copies 1 and 2 agree undoubted is settled (a disagreement or doubt brought only by copy 3 or copy 4 does not unsettle it). A place where copies 1 and
 2 differ, or where either doubts, is settled when at least two copies read it undoubted and agree, and no other
 reading has as many undoubted copies; otherwise it stays unsettled. A word is sure when every sign of it is settled
 and the settled signs give the word by the key (for a word that was a hole, the sign the word needs, NEED of
