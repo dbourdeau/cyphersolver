@@ -585,7 +585,11 @@ of the file and not applied to the key files. The key is Andrew Beling's; these 
 - **Lear, 31 December 1807:** oblige 313, sor 1549, work 268, bu 195, out 197 were guesses and now have a source. 178 of 191 (0.932).
 - **Eaton, 25 May 1801:** "discriminate", not "distinguish" (957 1112 1093 1465 782).
 - By the contributor, not repeated here: over 29 texts and frames, 4,970 numbers, 4,390 had a value before and 4,459 have one now. Words closed in Pinckney's letters of 5 July and 15 August 1793, and frame 0305 (23 February 1795) with one number open.
-- Seen on the film in the review: M466 frames 0362 (partly, the page is blotted), 0363 (left) and 0459; T303 frame 0350; T217 frame 0130; M30 roll 2 frame 0140. The numbers marked "seen" in the file agree. The other places, Newkirk and Founders Online were not opened.
+- **Frame 0305, line by line** (issue #4235, 27 Dec 2026): `frame_0305_decode.txt`, Pinckney's letter of 23 February 1795 in 178 numbers. 172 have a value from another letter; 89 (once), and 618 (twice), 1576, 1169 and 1202,
+  which rest on the sense of this letter only, do not. The word 89 stands in "the [89] reason of this delay". Six numbers of `transcription/pinckney_m30.tsv` are corrected or added. The review decoded it again by script and saw the left page and lines 14-16 on the film.
+  It is not one of the fifteen counted texts.
+- **Newkirk p. 153** (same post): `newkirk_1901_p153.tsv` gives the printed words for the 24 values taken from the print. The review found each phrase in the archive.org text of the book. It also has the words for 447, 313, 1549 and, across pp. 153-154, 1496.
+- Seen on the film in the review: M466 frames 0362 (partly, the page is blotted), 0363 (left) and 0459; T303 frame 0350; T217 frame 0130; M30 roll 2 frame 0140. The numbers marked "seen" in the file agree. The other places and Founders Online were not opened; Newkirk was opened on 27 Dec 2026.
 - Not settled: 1326 (*met*, sense only), 991, 783, 946, 89, 258.
 
 ## William Eaton, Tunis, 2 September 1800 (warrofua, issue #4141, 26 Dec 2026)

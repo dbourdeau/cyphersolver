@@ -433,7 +433,7 @@ By-eye key from the compiler's plaintext, not independently confirmed. The signs
 | 97v.9 | 34 | 34 | 34 | 15 | 9 | 100.0% / 100.0% (25 occ.) | 34/34 | consistent: the three ذهاب groups repeat their letters in the same order. |
 | 98r.2 | 76 | 76 | 76 | 20 | 5 | 100.0% / 100.0% (71 occ.) | n/a | consistent: the two matching forked forms in بمسمن are the mīm of من and دايما. |
 | 98r.13 | 69 | 70 | 69 | 16 | 5 | 100.0% / 100.0% (64 occ.) | n/a | consistent: 69 signs align to 70 letters, identifying the absent mīm of أبوكم. |
-| 98v.10 | 51 | 50 shortened / 62 full | 0 | 17 | 5 | — | n/a | not keyed: the two written forms on f. 99r do not fit the observed groups under ordinary letter substitution. Catalogue 3942 remains open. |
+| 98v.10 | 51 | 50 shortened / 62 full | 0 | 17 | 5 | — | n/a | not keyed from f. 99r: the two written forms there do not fit the observed groups. Keyed on 27 Dec 2026 from the ciphertext alone (`../reading_98v.10.md`); S15 and S17 inferred. |
 | 99r.10 | 86 | 86 | 86 | 22 | 6 | 100.0% / 100.0% (80 occ.) | n/a | consistent: dāl and dhāl differ by the internal dot in the angle. |
 | 99v.13 | 26 | 26 | 26 | 13 | 6 | 100.0% / 100.0% (20 occ.) | n/a | consistent: 26 signs when the sublinear insertion is counted. |
 | 100r.8 | 47 | 47 | 47 | 17 | 6 | 97.6% / 97.6% (41 occ.) | n/a | partly consistent: the tailed left-loop family has readings bāʾ and ʿayn if treated as one form. |

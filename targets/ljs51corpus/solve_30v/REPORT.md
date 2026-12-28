@@ -87,6 +87,8 @@ So f. 49 followed f. 3.
 
 ## 98v.10: tried, not read
 
+(Deciphered later, on 27 Dec 2026: `../reading_98v.10.md`.)
+
 - Transcription checked against the master at 1.2x: no change (51 signs, 17 shapes, 12 groups; groups 4 and 12
   equal, group 7 differing from them in its first sign).
 - The stain at the head of 98v matches the one at the head of 99r, so the two pages have faced each other since the

@@ -1,7 +1,8 @@
 # James Semple to John Forsyth, Bogotá, 1840: three coded passages on New Granada, Páez, Flores and the British
 
 Status: read (101 of 103 cipher words from the State Department code sheet, 0.981). Not a first reading: the State
-Department deciphered the passages in 1840 and wrote the words on the despatches.
+Department deciphered the passages in 1840 and wrote the words on the despatches, and W. R. Manning printed No. 29's passage
+decoded in 1935 (found on 27 Dec 2026, after this reading; see "Who read it before").
 
 **Result.** James Semple, American chargé d'affaires to New Granada, put one passage into code in each of three despatches.
 They are 155 groups of the State Department code in which 1385 = the (Weber's WE028). The sheet transcribed in
@@ -54,9 +55,15 @@ NARA, RG 59, Despatches from U.S. Ministers to Colombia, microfilm T33 roll 9, c
 ## Who read it before
 - **The State Department, 1840.** A clerk, not named, wrote the words over the lines of Nos. 25 and 29 and in the margin of
   No. 26 (`period_decipherment.txt`).
-- **In print:** none found in web searches. Not seen: W. R. Manning, *Diplomatic Correspondence of the United States:
-  Inter-American Affairs, 1831-1860*, vol. V (Chile and Colombia, 1935), which may print these despatches. The one scan found
-  (archive.org, `diplomaticcorres0005will`) is a lending copy and was not opened.
+- **In print: W. R. Manning, 1935.** *Diplomatic Correspondence of the United States: Inter-American Affairs, 1831-1860*,
+  vol. V, *Chile and Colombia* (Washington, 1935), doc. 1981, p. 570, prints an extract of No. 29 with the coded passage
+  decoded between "[In code.]" and "[End of code.]". Nos. 25 and 26 are not printed (for 1840 the list of documents has Semple's
+  despatches of 25 April, 17 July, 2 October and 21 November only). Read on 27 Dec 2026 on HathiTrust
+  ([uc1.b3612688](https://babel.hathitrust.org/cgi/pt?id=uc1.b3612688&seq=618), full view), after this reading was finished
+  and merged (PR 3764); it was not used for it.
+  - Manning prints "in favor", the word this reading put in the hole [favor], and agrees with the rest of the passage.
+    Where the code differs from the clerk, he has the clerk's *Chargé d'Affaires* (the code: *charge des affairs*), so he
+    printed the Department's decipherment.
 - The clerk's words were seen while the groups were transcribed. The count takes only what the code sheet gives.
 
 ## What the code corrects in the clerk's words
@@ -82,13 +89,13 @@ Páez is spelt `1102 1401 665`, *pa-i-z*.
 
 ## Remaining gaps
 - `222` with the plural mark (No. 26, line 3), *produces* where the sense wants *produced* - blocker: illegible; the figures and the mark are clear and the fault is the writer's, so the leaf cannot settle it (the checker has no blocker type for a writer's error); the clerk has *produced*
-- `1318` (No. 29, line 3), *before* where the sense wants *favor* (318) - blocker: illegible; a whole word, so the slip rule does not cover it. The first stroke is thin and may not be a figure, which the volume at the National Archives would show; the clerk has *favor*
+- `1318` (No. 29, line 3), *before* where the sense wants *favor* (318) - blocker: illegible; a whole word, so the slip rule does not cover it. The first stroke is thin and may not be a figure, which the volume at the National Archives would show; the clerk has *favor*, and so has Manning's print (vol. V, p. 570)
 
 ## Escalation
 - [x] siblings: machine text of the roll searched for number groups; the pages found are these. That text is rough, so a short group elsewhere could be missed
 - [x] clear-pages: the clerk's words are on the same pages
 - [x] known-keys: the WE028 sheet (morris1813/beling/key) gives every group
-- [x] print: web searches; Manning vol. V not seen
+- [x] print: web searches; Manning vol. V (1935) read on 27 Dec 2026 after the reading: it prints No. 29 decoded, from the clerk's decipherment, with *favor*
 - [n/a] key-rebuild: the period sheet is used unchanged
 - [x] retry: the three words read again on the enlarged image
 

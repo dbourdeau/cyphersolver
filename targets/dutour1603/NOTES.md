@@ -1,15 +1,15 @@
 # Henri IV and Villeroy to the baron du Tour, October 1602 to April 1603 (BnF, Français 20651)
 
-**Status: read in part, open avenues.** 3,137 of 3,484 cipher words in five letters (90.0 %). Readings by Joshua Farrow (warrofua) with Claude and
+**Status: read in part, open avenues.** 3,151 of 3,482 cipher words in five letters (90.5 %). Readings by Joshua Farrow (warrofua) with Claude and
 Gemini, issues #3974, #4131, #4132, #4133, #4134, CC BY 4.0. No person has checked them.
 
 | letter | leaves | cipher signs | cipher words | whole | share | files |
 |---|---|---|---|---|---|---|
 | Henri IV, Paris, 5 Oct 1602 | ff. 25r-26v | 1,425 | 425 | 385 | 90.6 % | `*_f25.*` |
 | Henri IV, Moulins, 13 Mar 1603 | ff. 60r-62r | 3,031 | 1,071 | 1,017 | 94.96 % | `*_f60.*` |
-| Henri IV, Nancy, 4 Apr 1603 | ff. 69r-71r | 3,088 | 1,008 | 892 | 88.5 % | `*_f69.*` |
+| Henri IV, Nancy, 4 Apr 1603 | ff. 69r-71r | 3,087 | 1,006 | 905 | 90.0 % | `*_f69.*` |
 | Villeroy, Nancy, 4 Apr 1603 | ff. 74r-74v | 1,321 | 448 | 375 | 83.7 % | `*_f74.*` |
-| the same letter | ff. 75r-75v (f. 76r is in clear) | 937 | 314 | 268 | 85.4 % | `*_f75.*` |
+| the same letter | ff. 75r-75v (f. 76r is in clear) | 937 | 314 | 269 | 85.7 % | `*_f75.*` |
 | Henri IV, Monglat, 14 Apr 1603 | f. 81v | 650 | 218 | 200 | 91.7 % | `*_f81v.*` |
 
 ## The four letters added on 26 December 2026 (#4131-#4134)
@@ -64,7 +64,21 @@ What the review did (AI agent):
 - The key was put on the signs again: the words marked as whole follow from the output, with two exceptions, now holes: *o[n]t* (70v line 3) and *inpressi[on]s* (70r line 21), where the sign OU gives *ou*.
 - Lines 11-21 of f. 69r and lines 5-10 of f. 70v were looked at on the Gallica image. The pairs of shapes are really different: g with a flat top (*a*) and with a loop (*r*); y plain (*r*) and with a wide bowl (*u*); the "repeat" sign with one bar and the "cancel" sign with two. The letters of 1603 written over these lines agree (*favorable*, *congnoistra*, *dignes de nostre amit[ee]*, *d'acquerir*).
 - Two names were wrong there. 69r line 21, sign 13, is the cross with two bars, OU: "dure encorres ou dieu en avoyt ... disposé" (changed). 69r line 11, sign 17, has one bar, like the repeat sign, but *conseilz* needs a cancel sign: the word is now a hole.
-- So 892 of 1,008 words are whole, where the contributor counts 895. The other lines were not compared.
+- So 892 of 1,008 words were whole at that point, where the contributor counted 895. The other lines were not compared.
+
+**Third look, 27 December 2026, evening (Joshua Farrow with Gemini, issue #4133).** All 23 "repeat" and "cancel" signs were judged by the number of bars only: 21 stay, 69r11 is now REP3 (one bar) and 70v06 DEL2 (two bars).
+On f. 69r: *lj* (Escosse), *preparatifz*, *effectz* and *que* in lines 8, 11 and 18, and four places where the key already gave the word (*en*, *esmeu*, *voz*, *son endroict*). The review ran the key again and looked at f. 69r lines 6-8, 10-13, 17-18 and 20-22 on the scan: nothing against the changes. The sign 77 (*u* in *ouverture*, *e* in *lettre*) stays as it was. That gives 901 of 1,006.
+
+## The decipherments of 1603 on ff. 72r-73v and 77r (found in the review, 27 December 2026)
+
+Nobody had noted that the volume holds the plain text of both letters of 4 April. Ff. 72r-73v ([Gallica views 85-87](https://gallica.bnf.fr/ark:/12148/btv1b9062224p/f85.item)) are a decipherment of the time of the King's letter, from "Monsieur du Tour la maladie de la Royne d'Angleterre" to "De Nancy le iiij avril 603".
+F. 77r (view 90) begins that of Villeroy's letter: "Monsieur nous avons icy la puce en l'aureille fort avant". So the contents of these two letters were deciphered in 1603. The readings here were made without these leaves, which makes them an outside test:
+
+- they have *preparatifz* and *effectz*, *esmeu en Angleterre et en Escosse*, *voz premieres lettres*, *en son endroict*, *ce que je veulx*: every change of the third look that was compared.
+- 55 = *besoing* (three places: "qu'il en aura besoing", "avoir besoing", "plus grand besoing de eulx") and 52 = *ainsy* ("ainsy qu'il est advenu"). Both are now in `names.tsv` and in the readings: 905 of 1,006 and 269 of 314 words.
+- passages that the signs leave open have these words there: "quil mesadvienne de sa personne", "nayt esmeu", "dont je m'attendz", "suivant les arrestz de commandement", "cordiallement en mon nom", "mon intention est de prester la main". They are not put into the reading, and they stay holes in the count.
+
+Only the pages 72r-73v and 77r were seen, by an AI agent, in a quick reading. They are not transcribed, and f. 77v and the following leaves were not opened.
 - The King's news here: du Tour's letter of the last of February came on 27 March; Henri protects "certains prestres Angloix, seculiers contre les Yesuistes"; and somebody has written "en divers lieux" that they trust wholly in him, to make Elizabeth and James suspicious.
 
 **Second transcriptions** (contributor's counts, not repeated here): ff. 25-26 whole, 1,364 of 1,423 signs agree; ff. 60-62, 36 of 157 lines, 819 of 833; ff. 69-71, see above; f. 74r lines 13-18, 154 of 166; f. 75r whole. The copies and difference lists are in the issues.
@@ -119,7 +133,7 @@ No person has checked the signs or the reading.
 
 ## Prior work
 
-No printing or decipherment of these letters found by the contributor (Berger de Xivrey VI, Guadet VIII-IX, Kermaingant, Teulet IV-V, CSP Venetian X, the BnF catalogue).
+The decipherments of 1603 on ff. 72r-73v and 77r give the two letters of 4 April in clear (see above). No printing of these letters found by the contributor (Berger de Xivrey VI, Guadet VIII-IX, Kermaingant, Teulet IV-V, CSP Venetian X, the BnF catalogue).
 The King's letter to Beaumont of the same day gives the same instruction in short (Laffleur de Kermaingant, *Mission de Beaumont*, 1895, pièces justificatives, p. 109).
 Not checked: Teulet's lists under "Maupas" or "Thour", the index of Guadet IX, HMC Salisbury XV, CSP Scotland XIII, BnF fr. 15972-15976, DECODE.
 
@@ -140,25 +154,25 @@ All other places where the two transcriptions differ give the same value (`diffe
 
 ## Remaining gaps
 
-- 46 (ff. 25r, 81v; *royaume* would fit), 52, 55, 24, 23 (*duc* would fit) and the person xxxiiij - blocker: no-key-material
+- 46 (ff. 25r, 81v; *royaume* would fit), 24, 23 (*duc* would fit) and the person xxxiiij - blocker: no-key-material
 - single letter at line 17, sign 1, and the blots in lines 14 and 15 - blocker: illegible
-- ff. 69r-71r: 23 passages not read, 14 signs not named (three of them hidden in the gutter) and single letters - blocker: workable (the open places against the other letters, or a second copy)
-- ff. 74r-75v: 27 passages not read - blocker: workable (the second transcriptions of ff. 74v and 75v are done; next, the open signs u1, u2, kk and q_bar against the other letters)
+- ff. 69r-71r: 19 passages not read, 15 signs not named (three of them hidden in the gutter) and single letters - blocker: workable (compare with the decipherment of 1603 on ff. 72r-73v)
+- ff. 74r-75v: 27 passages not read - blocker: workable (compare with the decipherment of 1603 from f. 77r on)
 - ff. 25r-26v and 60r-62r: about 100 words with a slip of the clerk or a missing sign - blocker: workable (a second copy of the letters)
 - f. 81v: 14 words where the clerk's sign gives another letter than the word needs, or none - blocker: workable (a second copy of the letter, if one is in fr. 15972-15976)
 
 ## Open avenues
 
 - A second copy of this letter, for the fourteen words with a wrong or missing sign and for 46.
-- The 23 open passages of ff. 69r-71r, most of them on f. 69r.
+- The decipherments of 1603 on ff. 72r-73v and from f. 77r on, copied line by line: they should settle most of the 46 open passages of ff. 69r-71r and 74r-75v, and the values of the signs there.
 - The letters of 1602-1603 in cipher on views 12-13 and 96 of this volume, not read.
-- Du Tour's own letters in fr. 15972, with words over the cipher, for 46, 52, 55, 24 and xxxiiij.
+- Du Tour's own letters in fr. 15972, with words over the cipher, for 46, 24 and xxxiiij.
 
 ## Escalation
 
 - [x] siblings: ff. 82r-82v, with the words of 1603, gave the key; ff. 25-26, 60-62, 69-71 and 74-76 read in part on 26 Dec 2026; views 12-13 and 96 not read (open avenue)
 - [x] clear-pages: ff. 81r-82v and the clear parts of the other letters
-- [x] known-keys: Tomokiyo's table compared on 26 Dec 2026: same cipher, 46, 52, 55, 24, 23 and lj not in it, four of the ten values from the sense confirmed; 26, 27 and 49 taken from it
+- [x] known-keys: Tomokiyo's table compared on 26 Dec 2026: same cipher, 46, 52, 55, 24, 23 and lj not in it (52 and 55 since from f. 72v), four of the ten values from the sense confirmed; 26, 27 and 49 taken from it
 - [x] print: see Prior work
 - [x] key-rebuild: f. 81v 90 of 91 shapes have a value; the other lists say "open" where none is proved
 - [x] retry: f. 81v second transcription, 19 differences, none changes a word that is counted as whole; ff. 60-62 and 74-75 looked at again on 26 Dec 2026, 13 words more; ff. 69-71 copied again on 27 Dec 2026, 154 words more; the other letters in part, see above

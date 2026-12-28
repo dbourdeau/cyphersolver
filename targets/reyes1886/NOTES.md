@@ -1,6 +1,6 @@
 # reyes1886: Bernardo Reyes to Ignacio Revueltas, Monterrey, 1 April 1886 (catalogue 1447)
 
-Read in part (strict share 7 of 12 cipher words, 58.3%, since 14 Nov 2026; 5 of 12, 41.7%, at the integration of 12 Nov 2026). Written up on the site (reyes1886.html) at the
+Read in part (strict share 9 of 12 cipher words, 75.0%, since 27 Dec 2026; 7 of 12, 58.3%, since 14 Nov 2026; 5 of 12, 41.7%, at the integration of 12 Nov 2026). Written up on the site (reyes1886.html) at the
 integration of PR #472.
 
 ## Document
@@ -124,7 +124,8 @@ One error in a comment is corrected: the doubtful 1[3|0] settled as 13 is group 
 
 ## Remaining gaps
 
-- Groups 12, 20, 40, 53, 82 - blocker: open-codes; values from context only (ch, p, j, v, ch). 23 = n and 65 = ñ were
+- Groups 12, 53, 82 - blocker: open-codes; 12 = ch twice and e once on the pairs of 1885, 53 = v once, 82 not met (`siblings_1885/`). 20 = p and
+  40 = g are attested there since 27 Dec 2026. 23 = n and 65 = ñ were
   first on this list; the integration check confirmed them on DLI.4.631.1 and DLI.3.416.1 (above). More "cifrada y
   traducción" letters of the channel (Dec 1885 - Apr 1886) in Fondo DLI would confirm the rest. The fondo's other
   cipher items found in the sweep list (Díaz letters) are in the President's key.
@@ -204,4 +205,16 @@ the integration check of 12 Nov had already read (above): the attestation was on
   runs unchanged: not prose.
 - `key_frozen.tsv`, `key.tsv` and the marks in `reading_634.md` are left as they are (the frozen key is the 524.1
   key; the marks show what it gives). The earlier sections keep the count of their day (5 of 12, 41.7%).
-- Still not attested: 12, 20, 40, 53, 82 (Remaining gaps).
+- Still not attested on 14 Nov 2026: 12, 20, 40, 53, 82. Superseded for 20, 40 and 53 on 27 Dec 2026 (last section).
+
+## Seven 1885 cipher/translation pairs (27 Dec 2026)
+
+See `siblings_1885/`: DLI.3.405-472 carry contemporary translations in the same key. The frozen key agrees with them
+on 918 of 943 sure occurrences; 14 more groups are confirmed (20 = p, 40 = g among them), 12 is in conflict, 53 is
+seen once, 82 is not met. Nothing above is recounted or regraded.
+
+**Recount (review of PR #4475, 27 Dec 2026).** The review compared the 40 on 464 and the 20 and 40 on 472 (page 1) with the scans: they stand as
+copied. 20 = p ("pasando", "por") and 40 = g ("Garcia", "infringio", "digan") are values of the time, as 23 = n and 65 = ñ were on 14 Nov 2026, so
+two more words count as read by the same rule: capital, and viage. The word is spelled *viage*, not *viaje*: the j was the reader's. Strict count
+**9 of 12 = 75.0%** (su, viage, capital, miedo, pendiente, conducta, señor, dejar, eso). Not read: provechoso (53, 82), ranchero (12, and the
+dropped a), dicho (82). Class unchanged: read in part. `key_frozen.tsv` and `decryption_634.txt` stay as they are.

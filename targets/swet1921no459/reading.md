@@ -1,0 +1,6 @@
+# Russian reading: SWET radiogram no. 459, 30 May 1921 (catalogue 12689)
+
+Reading by Neil (GitHub collierneil) with Claude (Anthropic), issue #4444, CC BY 4.0. Three more repaired words were marked in the review, with the author's agreement.
+86 of 93 words (92.5%) stand exactly in the output of the key. A word in [ ] has a wrong, missing or supplied letter. The key gives for them: групои, определено, трны, рсокою, представляя, силеском, слоеях. The table has one sign for и and й, and none for э (*этих* is sent as етих); such words count as whole, as in the other radiograms.
+
+> Прод. нр. четыре пять восемь. Наоборот, трещина между "Брианом" и [группой] Пуанкаре [определенно] углубилась, что неизбежно отразится и на политике Польпра. Намечается разделение Силезии на [три] зоны. Среднюю, спорную, заняли бы союзные силы. Решение ее участи было бы оттянуто. По последним сведениям, в Силезию в ближайшие дни будет сведена целая английская дивизия, возглавляемая видным генералом. Только незначительные отряды Оргеша проникли в Силезию. Теперь Гермпра твердою [рукою] прекратило дальнейшие транспорты, [предоставляя] весь почин в [силезском] вопросе союзникам. В этих [условиях] нет почвы для военного столкновения. Сведения из германских военных источников считайте абсолютно недостоверными. Михальский.

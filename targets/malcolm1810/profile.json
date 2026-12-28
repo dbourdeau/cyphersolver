@@ -205,6 +205,15 @@
    ],
    "what": "Review of #4258: decode.py repeats the 43 lines of 67/74. The other copies and the images were not seen.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Issue #4258: the contributor's copies of 67/74, 67/89, 67/90 and 67/92 (sister_letters/) decoded again with key.tsv and compared with the clerk's words: 1,452 of 1,646 equal, 1,572 with doubles written once and short forms. No value changes. Images not seen.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -276,7 +285,7 @@
     "who": "warrofua",
     "role": "solution",
     "date": "2026-12-26",
-    "note": "the passage of 67/74 and the tests on 67/89, 67/90, 67/92 and 67/41, with Anthropic Claude (CC BY 4.0)",
+    "note": "the passage of 67/74, the copies of 67/74, 67/89, 67/90, 67/92 and 67/41 and the tests on them, with Anthropic Claude (CC BY 4.0)",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4258"
    }
   ],

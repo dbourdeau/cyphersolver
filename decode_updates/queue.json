@@ -3,6 +3,10 @@
  "targets": {
   "chieze1676_1678": {"skip": "No DECODE record: the public search for Chieze, Chièze and Chiese found none (26 Dec 2026); nothing to correct. If proposed as a new record: Sébastien de Chièze (Madrid) to Gaspar Fagel, twelve French letters with passages in figures, 20 May 1676 - 8 Oct 1678, Nationaal Archief 3.01.18 inv. 388 (21 scans); numerical homophonic cipher with three-digit codes, the 1676 key of the Dutch envoys in Madrid (targets/heemskerck1676/key.tsv) applied unchanged; decipherments of the time over nearly every group; transcription targets/chieze1676_1678/transcription.txt, reading reading_fr.md (1,200 of 1,204 cipher words), codes codes.tsv.", "writeup": "https://cyphersolver.com/chieze1676_1678.html"},
   "roncho1546": {"skip": "No DECODE record for SLUB Dresden Mscr.Dresd.App.1599 in the local dumps (no SLUB manuscript record at all). If proposed as a new record: Latin alchemical treatise signed Jo. Jacobus de Roncho, 3 April 1546, later copy, ff. 135r-159r; four cipher passages (ff. 144v, 151r, 154r, 154v), 38 words, five-letter exchange a/p e/q i/r o/s u/t; key and decipherment of three passages in glosses in the volume; reading targets/roncho1546/reading_la.md (37 of 38 words); images Public Domain Mark on digital.slub-dresden.de/id494040572.", "writeup": "https://cyphersolver.com/roncho1546.html"},
+  "garciavigil1924": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (Andrew Beling, PR #4451).",
+   "writeup": "https://cyphersolver.com/garciavigil1924.html"
+  },
   "schlesien1530": {"skip": "Not a DECODE record: known.py on '3054', 'Ulrich' and the Marburg shelfmark found none (24 Dec 2026); nothing to correct. The transcription, key and reading are in targets/schlesien1530/ if a new record is proposed later.", "writeup": "https://cyphersolver.com/schlesien1530.html"},
   "zarkh1921no618": {
    "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #3146)."
@@ -288,6 +292,9 @@
   "canales1879": {
    "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributors agree (Pablo Martínez Bernal, issue #3534; tox5tox5, issue #4428, the telegram of 1882).",
    "writeup": "https://cyphersolver.com/canales1879.html"
+  },
+  "berkenrode1755": {
+   "skip": "Not DECODE records: the project’s index of 11 Dec 2026 (10,106 records) has no ciphertext record of these letters; record 2831 is another key of Berkenrode’s, which does not fit them. The two ciphertexts and the rebuilt key (targets/berkenrode1755/key.tsv) could be offered as new records. HOLD: do not send until the contributor agrees (Andrew Beling, PR #4457)."
   },
   "burtsev1900": {
    "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #3587).",
@@ -1087,6 +1094,23 @@
    "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Jacob Houtrouw, issue #3667).",
    "writeup": "https://cyphersolver.com/psrletter1908.html"
   },
+  "avviso1554": {
+   "writeup": "https://cyphersolver.com/avviso1554.html",
+   "hold": "HOLD: contributed transcription, key match and reading (Yassin En Naimi, issue #3093, CC BY 4.0). Do not send until the contributor agrees to DECODE use. No image may be sent.",
+   "cite": "Yassin En Naimi, with Claude, issue #3093 (22 Dec 2026): transcription, key, reading, translation, link of c. 900r with c. 897r.",
+   "records": {},
+   "new_records": [
+    {
+     "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 436, c. 900r",
+     "what": "Unsigned, undated report to Cosimo I, filed among letters of late December 1554. Italian: six lines of figure cipher (258 groups, homophonic with word codes), then four lines in clear. C. 897r of the same volume is a complete clear copy of the ciphered passage. 76 of 80 cipher words sure with the finished key. Catalogue 2344 of dbourdeau/cyphersolver; the catalogue vetting of 6 Nov 2026 found no DECODE record. The key tables ASFi_SIVol3 were not compared. The transcription was not compared with the image by the review. Suggested as a new record, status Decrypted.",
+     "transcription": [
+      "targets/avviso1554/transcription.txt"
+     ],
+     "reading": "targets/avviso1554/reading.md",
+     "sent": false
+    }
+   ]
+  },
   "pagni1544": {
    "writeup": "https://cyphersolver.com/pagni1544.html",
    "skip": "The contributor sends the transcription and reading to DECODE directly; nothing to send from here. The key table is DECODE R6035; publish no image of it.",
@@ -1689,6 +1713,32 @@
       "targets/velada1640/transcription.txt"
      ],
      "reading": "targets/velada1640/reading.md",
+     "sent": false
+    }
+   ]
+  },
+  "vinta1554": {
+   "writeup": "https://cyphersolver.com/vinta1554.html",
+   "hold": "HOLD: contributed transcription, key match and reading (Yassin En Naimi, issue #3194, CC BY 4.0). Do not send until the contributor agrees to DECODE use. No image may be sent.",
+   "cite": "Yassin En Naimi, with Claude, issue #3194 (22 Dec 2026): transcription, match with R6089, reading, translation, link of cc. 383-385 and 521.",
+   "records": {
+    "R6089": {
+     "decode_status": "unknown (key record)",
+     "proposed": "(no change)",
+     "note": "Key table 'Cifra Anonimo' (ASFi_SIVol3_94), 1554, for Mediceo del Principato 427. A ciphertext is identified: Archivio di Stato di Firenze, Mediceo del Principato 427, c. 521r, the last leaf of a report to Cosimo I of a talk with the legate of Bologna, 9 June 1554. The table gives 145 of its 146 groups, ten of them without their dots on the leaf. The writer is perhaps Francesco Vinta (a proposal).",
+     "reading": null,
+     "reading_not_needed": true,
+     "sent": false
+    }
+   },
+   "new_records": [
+    {
+     "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 427, c. 521r",
+     "what": "Last leaf of a report to Cosimo I of a talk with the legate of Bologna, 9 June 1554 (first part cc. 383r-384v). Italian: clear text, then five lines of figure cipher (146 groups). Key DECODE R6089; decipherment of the time on c. 385r, headed 'Dicifrato'. 43 of 45 cipher words from the key. Catalogue 2342 of dbourdeau/cyphersolver; the catalogue vetting of 6 Nov 2026 found no DECODE record of the leaf. The transcription was not compared with the image by the review. Suggested as a new record, status Decrypted.",
+     "transcription": [
+      "targets/vinta1554/transcription.txt"
+     ],
+     "reading": "targets/vinta1554/reading.md",
      "sent": false
     }
    ]
@@ -10279,9 +10329,9 @@
   "r8358": {
    "writeup": "https://cyphersolver.com/r8358.html",
    "key": {
-    "none": "Walsingham-Burghley 1572 key not known to survive; not on DECODE or in print"
+    "none": "values of the name codes set by position from the decipherment printed by Conyers Read (1960), p. 77; no key sheet online"
    },
-   "cite": "Dudley Digges, The Compleat Ambassador (London 1655), July 1572 (Burghley 5 July; Walsingham's reply 13 July)",
+   "cite": "Conyers Read, Lord Burghley and Queen Elizabeth (1960), p. 77 (deciphered); Dudley Digges, The Compleat Ambassador (London 1655), p. 219 (cipher left as figures)",
    "fields": {
     "start_day": "5",
     "receiver": "Sir Francis Walsingham, ambassador in France",
@@ -10293,11 +10343,10 @@
    "records": {
     "R8358": {
      "decode_status": "Non-decrypted",
-     "proposed": "Non-decrypted",
-     "note": "Walsingham's Paris letter-book, f. 262r-v: end of an earlier Burghley letter, then Burghley to Walsingham, Westminster 5 July 1572, then the address of Walsingham's reply. Images P1/P2 are in reverse order (P2 = f. 262r). Clear English, printed in Digges 1655 with the cipher left as figures. Codes [3] (x2) = the French King by context; [2], [4], [5], a monogram, A, F and the run 'm o R. d A.' unread. Siblings R8356-R8364.",
-     "reading": null,
+     "proposed": "Partially decrypted",
+     "note": "Walsingham's Paris letter-book, f. 262r-v: end of an earlier Burghley letter, then Burghley to Walsingham, Westminster 5 July 1572, then the address of Walsingham's reply. Images P1/P2 are in reverse order (P2 = f. 262r). Clear English with 11 items in cipher, 8 with a value from Conyers Read (1960), p. 77: [3] the Queen, [4] Anjou, [9] and [2] Alencon, m o R d ff = match; a ligature, A and F have no counterpart. Signed original: BL Cotton MS Vespasian F VI item 51. Siblings R8356-R8364.",
+     "reading": "targets/r8358/reading.txt",
      "sent": false,
-     "reading_not_needed": true,
      "transcription": [
       "targets/r8358/transcription.txt"
      ]
@@ -20821,6 +20870,10 @@
   "kobe1918": {
    "skip": "no DECODE record exists for the NARA M367 Kobe telegrams of 1918 (763.72/8789a-8802; the folder's prior-art check found none), so there is no status, metadata or sibling record to correct; the transcription, key and readings are in targets/kobe1918/ and linked from the write-up"
   },
+  "dioikitikon1922": {
+   "skip": "No DECODE record: the vetting of 21 Dec 2026 found none for these two telegrams in the project’s DECODE files. The transcription is Brice Dudout’s (PR #4467).",
+   "writeup": "https://cyphersolver.com/dioikitikon1922.html"
+  },
   "delastelle1893": {
    "skip": "Not a DECODE record: a challenge printed in Delastelle's brochure of 1893 (Internet Archive BR43743). A DECODE basic search on 9 Dec 2026 for Delastelle, trifid, trifide, Cryptographie nouvelle and Traité élémentaire found no record (control: Charost returns R2734), so there is nothing to correct or add there."
   },
@@ -23118,6 +23171,10 @@
      "sent": false
     }
    }
+  },
+  "habaug63": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (William L. L. Williams V, PR #4480).",
+   "writeup": "https://cyphersolver.com/habaug63.html"
   },
   "henter1707": {
    "writeup": "https://cyphersolver.com/henter1707.html",

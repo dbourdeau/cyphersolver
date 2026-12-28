@@ -872,8 +872,9 @@ def build_library():
 # writeups.html: every write-up, filterable, followed by the results that exist only as notes in the repository.
 # The second list is read from ../results.json (through _results.py), the ledger every session keeps: a row whose
 # "Where" column links to a site page is a write-up (checked against PAGES), any other row is notes only.
-# century keys are the ones the catalogue.html Century facet uses, so a #century=1600s link works on both pages
-CENTURIES = [('early', 'before 1400')] + [(f'{c}00s', f'{c}00s') for c in range(14, 20)] + [('undated', 'undated')]
+# the century keys from 1400 are the ones the catalogue.html Century facet uses, so a #century=1600s link works on both pages
+import _centuries as CT
+CENTURIES = [(k, name) for k, name, _ in CT.CENTURIES] + [('undated', 'undated')]
 KINDS = [(M.KEY[m], M.LABEL[m]) for m in M.METHODS] + [('active', 'in progress'), ('other', 'not yet classified'), ('survey', 'survey')]
 EXTENTS = [('complete', 'complete'), ('partial', 'partial'), ('none', 'text not obtained')]
 # README section heading, status class, badge text
@@ -882,7 +883,7 @@ README_SECTIONS = [(M.SECTION[m], M.status_class(m, 'complete'), M.LABEL[m]) for
 
 def century_of(y):
     if not y or y >= 2000: return 'undated'           # surveys carry 9999, undatable notes 0
-    return 'early' if y < 1400 else f'{int(y) // 100}00s'
+    return CT.key_of(y)
 
 # the writeups.html Language facet: plaintext languages from profile documents[].language, matched by the first words
 # ('Latin with Catalan and Castilian phrases' counts as Latin, 'French and German' as both); the rest is 'other'
@@ -921,6 +922,7 @@ def plain(s):
     return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', s))).strip()
 
 def year_of(date):
+    if m := re.search(r'(\d{1,4})[^\d]*(?:\d{1,4}\s*)?BCE?\b', date): return -int(m.group(1))
     m = re.search(r'(\d{4})', date)
     if m: return int(m.group(1))
     m = re.search(r'(\d{2})th c', date)
@@ -1371,6 +1373,14 @@ def join_txt():
     (HERE / 'join.txt').write_text('\n'.join(out), encoding='utf-8')
     return len(out)
 
+def card_by(p):
+    """The card's own credit: who solved or transcribed a contributed text. The blurb is clipped, so a name in it may not show."""
+    who = [w for w in lead_contributors(p) if any(c['who'] == w and c['role'] in ('solution', 'new cipher with solution', 'transcription')
+                                                  for c in writeup_credits(p))]
+    if not who: return ''
+    names = [html.escape(CONTRIB[w]['name']) for w in who]
+    return '    <p class="by">Contributed by ' + (', '.join(names[:-1]) + ' and ' if names[1:] else '') + f'{names[-1]}</p>\n'
+
 def card_html(p):
     im = IMAGES.get(p['slug'])
     # A card can reuse an illustration from the article without adding a second lead image.
@@ -1380,7 +1390,7 @@ def card_html(p):
     thumb = f'    <img class="thumb" src="{src}" alt="" loading="lazy">\n' if src else ''
     return (f'  <a class="card{" hasthumb" if src else ""}" href="{p["slug"]}.html">\n' + thumb +
             f'    <div class="eyebrow"><span>{p["place"]} &middot; {p["year"]}</span><span class="st {p["st"]}">{p["stt"]}</span></div>\n'
-            f'    <h3>{p["title"]}</h3>\n    <p>{p["blurb"]}</p>\n    <p class="quote">{OP.card_line(p)}</p>\n    {avatars_html(p["slug"])}<span class="go">read &rarr;</span>\n  </a>\n')
+            f'    <h3>{p["title"]}</h3>\n    <p>{p["blurb"]}</p>\n    <p class="quote">{OP.card_line(p)}</p>\n{card_by(p)}    {avatars_html(p["slug"])}<span class="go">read &rarr;</span>\n  </a>\n')
 
 PORTRAITS = json.loads((HERE / '_portraits.json').read_text(encoding='utf-8')) if (HERE / '_portraits.json').exists() else {}
 # entries with no image are names only: the atlas shows them as a lettered circle, the pages and cards leave them out
@@ -1451,7 +1461,7 @@ def mirror_findings(s, n=RECENT_VISIBLE):
             f'<p class="allws"><a href="writeups.html">All {N_WRITEUPS:,} write-ups &rarr;</a></p>')
     return s[:m.start(2)] + head + s[m.end(2):]
 
-FEATURED = ['perf844', 'barocci122', 'burr1804', 'siena12', 'stade1710', 'lejava1921', 'army1902']   # four project findings and three contributed
+FEATURED = ['coislin126', 'tegernsee1512', 'medici733', 'bagno1652', 'mcclellan1862', 'chenmi1916', 'ludendorff1918']   # one project finding and six contributed
 BROWSE_LANGS = 6        # languages listed under "Browse the write-ups"; the filter on writeups.html has the rest
 
 def press_html():

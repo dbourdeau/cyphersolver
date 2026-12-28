@@ -64,10 +64,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
+   "exists": "partial",
+   "found": "after reading",
    "used": false,
-   "where": "Listed as undeciphered by the WWI Cipher Repository. The column order was already in targets/swet1921/pool.tsv (045)."
+   "where": "research/hunt_2026-12-22/nara_other/held.json (this project, 22 Dec 2026), frame 042-0961a: it has the order and the opening of the text. Listed as undeciphered by the WWI Cipher Repository. The column order was already in targets/swet1921/pool.tsv (045)."
   },
   "inputs": [
    "transcription",
@@ -120,7 +120,7 @@
  "outcome": {
   "class": "read in part",
   "key": "recovered",
-  "first_break": true,
+  "first_break": false,
   "method": "key recovered from ciphertext-only",
   "method_basis": "Order of 26 columns found from the ciphertext by the account of the contributor, with the letter table of targets/swet1921 unchanged. The same order was already in targets/swet1921/pool.tsv under 045 (Craig Vander Galien).",
   "key_file": "key.json",

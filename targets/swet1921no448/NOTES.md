@@ -34,5 +34,5 @@ Letter table of `targets/swet1921` (Craig Vander Galien), unchanged, and a colum
 
 - [x] siblings: no second copy of this message is known here.
 - [x] known keys: letter table and order are both held in this repository.
-- [x] prior art: the WWI Cipher Repository lists the message as undeciphered. David Oranchak's page (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, 21 December 2026) does not have this message.
+- [x] prior art: the WWI Cipher Repository lists the message as undeciphered. This project had already read it in part with the held order on 22 December 2026 (`research/hunt_2026-12-22/nara_other/held.json`, frame 042-1260a): it has the order and the sense of the whole message. This was noticed only after the merge. David Oranchak's page (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, 21 December 2026) does not have this message.
 - [ ] second look at the wrong figures on the film (NARA M316).

@@ -1,0 +1,8 @@
+# Russian reading: catalogue 6455 (SWET radiogram 183, 5 April 1921)
+
+Reading by João Costa (`joaocpst-code`) with Antigravity (Gemini Neon), recovering **novel 29-column SWET Order `014`** strictly ciphertext-only with the frozen Russian SWET letter table (`targets/swet1921/key.tsv`, unchanged). A word in `[ ]` has at least one letter that the key does not give for the two copies together (`decryption_collated.txt`); on the typed copy alone (`decryption.txt`) nine more words are damaged. The table shares one sign (`01`) for `и` and `й`.
+
+- **Unmodified primary typed witness (`CAW-WBH I.301.8.660/4 p. 65`):** **55 / 71 Russian cipher words stand whole verbatim (77.5%, 16 holes)**; `332 / 334` pairs mapped (`2` unmapped).
+- **Two-witness archival collation (`660/4 p. 65` + directly scan-verified `CAW-WBH I.301.8.660/1 pp. 66–67`, zero sense edits):** **64 / 71 words verbatim (90.1%, 7 holes)** (or **65 / 71 = 91.5%** counting Soviet Berlin shorthand *Аусамта* = *Auswärtiges Amt* whole), resolving *кругов*, *перед*, *Германии*, *о*, *запятая*, *согласие*, *отношению*, *фактами*, and *подтверждающими* directly from the handwritten Polish intercept.
+
+> Из кругов [Аусамта] имею [следующие] сведения [:] в [бытность] Бриана в [Лондоне] перед конференцией им был заключен оборонительный [англо-французский] союз, направленный [против] Соединенных Штатов, обгоняющих Англию в морских вооружениях. По договору Франция получает свободные руки в Германии, а Англия — в России и Передней Азии. Уступка [Ллойд-Джорджа] Бриану по вопросу о контрибуции, запятая согласие Франции на подписание русско-английского торгового договора и ее политика по отношению к Врангелю считаются фактами, подтверждающими сообщение. Прод. след.

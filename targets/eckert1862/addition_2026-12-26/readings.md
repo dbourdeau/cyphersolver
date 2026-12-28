@@ -26,5 +26,8 @@ Read by Joshua Farrow, with Claude. **Bold** = the value of a code word. Punctua
 | 16-8295-2, 17 June 1863 | Roland | Paymaster (Whitall) |
 | 16-8374-2, 26 September 1863 | youth | troops, a word of No. 9 |
 | 19-9220-3, 26 April 1865 | white | arrest |
+| 22-6100-1, 12 March 1863 | Opal | General Martindale (John H. Martindale, military governor of Washington) |
 
-So eight of the twelve holes are closed, and five of the nine telegrams have every code word: 16-8228-1b, 16-8256-1, 16-8295-2, 16-8374-2 and 19-9220-3. Opal, Irving, Growl and Topple stay open.
+So nine of the twelve holes are closed, and six of the nine telegrams have every code word: 16-8228-1b, 16-8256-1, 16-8295-2, 16-8374-2, 19-9220-3 and 22-6100-1. Irving, Growl and Topple stay open.
+
+**Opal** (27 December 2026, issue #4249). Hooker's telegram to Stanton of 12 March 1863, received at 9.50 a.m., stands in clear on roll 52, frames 330-332: "The latter never saw or heard of Tully until he was sent here. It was supposed with the knowledge of Gen Martindale to regulate the importation of newspapers to our camp" (frame 330, seen by the maintainers' AI agent). The ledger has "with the knowledge of Opal to regulate" at this place. By the contributor, not checked: the extract for the two senators leaves out Hooker's "damned" and a clause about McClellan and Burnside; Meigs's sent telegrams are not on this film before 1869; Halleck to Couch, 1 July 1863 (item 9495), is not on roll 14, frames 735-742.
