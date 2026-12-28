@@ -1,0 +1,261 @@
+{
+  "schema_version": 1,
+  "target": "pesqueira1914",
+  "title": "Roberto V. Pesqueira, Piedras Negras, to Venustiano Carranza (\"Sonpre\"): messages in a transposition cipher, October-November 1914",
+  "documents": [
+    {
+      "id": "ahsedena-481-5-293-1-p262",
+      "read": "read in part",
+      "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.5/293, vol. 1, PDF pp. 256, 262",
+      "date": "29 October 1914",
+      "year": 1914,
+      "country": "Mexico",
+      "route": "Laredo (from Douglas, Ariz.) -> Mexico City",
+      "places": {
+        "from": "Laredo",
+        "to": "Mexico City"
+      },
+      "language": "Spanish",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Typed received telegram (p. 262) in 6-column transposition blocks (SONPRE); contemporary partial decipherment on p. 256 leaves the second block scrambled (EXPRESI DOSTE ROT XEVEL)."
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Memórica México (AHSEDENA exp. XI/481.5/293, vol. 1, PDF pp. 256, 262)",
+        "image_quality": "good"
+      },
+      "length": {
+        "tokens": 58,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      }
+    },
+    {
+      "id": "ahsedena-481-5-31-1-p242-244",
+      "read": "read in part",
+      "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.5/31, vol. 1, PDF pp. 242-244",
+      "date": "3 November 1914",
+      "year": 1914,
+      "country": "Mexico",
+      "route": "Piedras Negras -> Puebla",
+      "places": {
+        "from": "Piedras Negras",
+        "to": "Puebla"
+      },
+      "language": "Spanish",
+      "pages": 3,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Handwritten received telegram (no. 34, 3 sheets) with 11 transposition blocks interleaved with clear Spanish; no contemporary decipherment."
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Memórica México (AHSEDENA exp. XI/481.5/31, vol. 1, PDF pp. 242-244)",
+        "image_quality": "good"
+      },
+      "length": {
+        "tokens": 339,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "6-column columnar transposition in blocks of 30 (5x6) or 33-34 (6x6) letters, indicator SONPRE, column readout order 2-3-4-1-6-5 (decrypt permutation 4-1-2-3-6-5) with trailing X padding",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true
+    },
+    "diacritics": {
+      "used": false
+    },
+    "key_order": "not applicable",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unpublished",
+      "where": "cyphersolver catalogue #13045 (vetting.key_held): Daniel Bourdeau / cyphersolver project recovered the key on 23 December 2026 during source screening and held an unpublished draft reading.",
+      "found": "after reading",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "known plaintext"
+    ],
+    "attack": "ciphertext-only",
+    "first_date": "2026-12-28",
+    "last_date": "2026-12-29",
+    "human_role": "Target selection and quality standards; AI agent visually transcribed all 5 pages, recovered the 6-column transposition key across all 13 blocks, and ran exhaustive 6! permutation control and mechanical replay.",
+    "models": [
+      "Gemini (Antigravity)"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "Visually transcribed all 13 transposition blocks (397 letters) from Memórica scans of exp. XI/481.5/293 vol. 1 p. 262 and exp. XI/481.5/31 vol. 1 pp. 242-244.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "solver",
+      "technique": [
+        "crib testing",
+        "repeat/pattern analysis"
+      ],
+      "what": "Recovered the single 6-column transposition key (decrypt permutation 4-1-2-3-6-5, 0-indexed (3,0,1,2,5,4)) opening all 13 blocks across both telegrams, corroborated by the partial contemporary decode on p. 256.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "control",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Exhaustive 6! = 720 column-permutation control (control.py) on es-modern 4-gram LM: real = -2.606652 vs null mean = -4.399806 (sd = 0.254228, z = +7.05, 0/719 exceedances, rank #1/720, p = 0.001389).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Mechanical replay (docs/_replay.py) reproduces all 13 blocks with 0.0% unmarked differences.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Following review (#4699), updated outcome to read in part (Status: in progress in NOTES.md) with exact replay.json counts (53/76 exact cipher words = 69.7%, 23 holes: 4/9 on 29 Oct and 19/67 on 3 Nov), credited Daniel Bourdeau's 23 Dec 2026 prior key recovery and draft reading (catalogue #13045 vetting.key_held), and set first_break to false.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Independent re-solution: single 6-column transposition permutation (3,0,1,2,5,4) opens all 13 blocks across both the 29 Oct and 3 Nov 1914 telegrams and ranks #1 of all 720 permutations (z = +7.05); 53/76 cipher words (69.7%) replay exact with 23 bracketed holes pending scan re-check.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.697,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "replay.json: 53 of 76 cipher words exact (69.7%), 23 holes (4 on 29 Oct, 19 on 3 Nov); 372/397 cipher letters exact (93.7%); 0.0% unmarked differences.",
+    "first_break": false,
+    "verification": [
+      "statistical test",
+      "key confirms"
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "prior solution",
+        "date": "2026-12-23",
+        "published": false,
+        "note": "Key recovered during source screening (catalogue #13045 vetting.key_held) with unpublished draft reading."
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-28",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): independent re-solution and full write-up — transcription from AHSEDENA Memórica scans (exp. 293 pp. 256, 262; exp. 31 pp. 242-244), 6-column transposition key recovery, draft reading, translation, exhaustive 6! control.py, and replay."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "4 bracketed cipher words on 29 October 1914 telegram (OCT29_B1-B2)",
+        "blocker": "workable",
+        "detail": "Re-checking the typed scan (AHSEDENA exp. XI/481.5/293 vol. 1 p. 262, alongside the partial contemporary decode on p. 256) can separate 1914 telegraph drops from transcription errors."
+      },
+      {
+        "item": "19 bracketed cipher words across 11 blocks on 3 November 1914 telegram (NOV03_B1-B10)",
+        "blocker": "workable",
+        "detail": "Re-checking the handwritten scan (AHSEDENA exp. XI/481.5/31 vol. 1 pp. 242-244) against high-resolution crops can resolve recurring single-letter cursive confusions (c/e, n/u, o/a, m/i, q/n)."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "ahsedena-481-5-293-1-p262",
+        "label": "29 Oct 1914, R. V. Pesqueira to V. Carranza (exp. XI/481.5/293, vol. 1, p. 262)",
+        "transcription": "ciphertext.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "es",
+        "state": "read in part",
+        "read_share": 0.556,
+        "cipher_words": 9,
+        "holes": 4,
+        "summary": "Pesqueira reports that Mr. Cole telegraphed him offering ex-President Theodore Roosevelt's assistance and asks Carranza what to reply."
+      },
+      {
+        "doc": "ahsedena-481-5-31-1-p242-244",
+        "label": "3 Nov 1914, R. V. Pesqueira to V. Carranza (exp. XI/481.5/31, vol. 1, pp. 242-244)",
+        "transcription": "ciphertext.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "es",
+        "state": "read in part",
+        "read_share": 0.716,
+        "cipher_words": 67,
+        "holes": 19,
+        "summary": "Pesqueira warns that the Convention named Eulalio Gutiérrez to draw him away from Carranza, reports that Eulalio's brother Gen. Luis Gutiérrez ordered troop movements in Coahuila (600 men under Col. Salinas to Saltillo and 300 under Col. Carranza from Monclova), and says the Piedras Negras garrison will not obey Luis Gutiérrez without Carranza's ratification."
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "provenance": "contributed",
+    "fraction_read_unit": "words",
+    "validation": {
+      "date": "2026-12-28",
+      "model": "Spanish 4-gram LM (es-modern)",
+      "file": "decryption.txt",
+      "tokens": 397,
+      "types": 26,
+      "tokens_per_type": 15.269,
+      "score": -2.606652,
+      "nulls": {
+        "all_other_719_col_perms": {
+          "n": 719,
+          "mean": -4.399806,
+          "sd": 0.254228,
+          "max": -3.482525,
+          "z": 7.05,
+          "p": 0.001389
+        }
+      },
+      "verdict": "pass",
+      "notes": "Exhaustive 6! = 720 column-permutation test (control.py) on all 13 blocks: real permutation (3,0,1,2,5,4) ranks #1/720 with z = +7.05, 0/719 exceedances, p = 0.001389."
+    }
+  }
+}
