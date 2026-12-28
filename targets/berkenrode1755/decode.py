@@ -4,7 +4,7 @@ key.tsv says for every value in which letters it was found, by setting the ciphe
 (see the head of key.tsv for the letter labels), and who took it. A value found only in the letter being decoded is not
 used. 8 Aug 1756 is decoded, as in #4457, with the values of the two key-source letters only (1755nov = 13 Nov 1755,
 1756feb = 12 Feb 1756), so its count stays that of the held-out test. 19 Oct 1755 is decoded with every value of
-key.tsv (it gives none itself), including the 401 values added on 27 Dec 2026.
+key.tsv (it gives none itself), including the 404 values added on 27-28 Dec 2026.
 
 Units. 1756aug: the units of 1756aug_words.tsv, one per clear word or group of clear words of the clerk's copy (one
 group may stand for a phrase, several groups for one word). 1755oct: no clear copy, so each group is a unit, except
