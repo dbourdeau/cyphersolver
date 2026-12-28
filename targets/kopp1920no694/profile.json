@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "target": "kopp1920no694",
+  "title": "Viktor Kopp (Berlin) to Chicherin (Moscow), no. 694 of 9 December 1920 (SALAMBO Key 10, catalogue 6636)",
+  "documents": [
+    {
+      "id": "6636",
+      "read": "read in part",
+      "shelfmark": "Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, I.301.8.660, part 5, PDF pp. 96-98 top (Torun 5062, fols. 656-658)",
+      "date": "9 December 1920 (relayed 10/12)",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Viktor Kopp (Berlin) -> Georgy Chicherin (Moscow)",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 3,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear routing preamble and closing survive; no contemporary decipherment or printed text found."
+      },
+      "length": {
+        "tokens": 483,
+        "distinct": 25,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=96",
+        "image_quality": "good",
+        "notes": "97 groups: 483 received letters plus 1 '?' padding 4-letter group essm (e?ssm) = 484 cells matching indicator 10484. Multi-pass transcription plus independent internal blind review and 4x-5x scan adjudication recorded in transcription.tsv."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Single 24-column ragged columnar transposition of Latin-transliterated Russian (SALAMBO Key 10, width 24, 484 cells; x as separator).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 25,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "separator symbol"
+  },
+  "conditions": {
+    "first_date": "2026-12-27",
+    "last_date": "2026-12-28",
+    "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission. No person has checked this reading yet.",
+    "models": [
+      "Google Gemini 4 Neon",
+      "Google Gemini 4 Carbon"
+    ],
+    "tools": [
+      "targets/kopp1920no694/replay.py",
+      "targets/kopp1920no694/control.py"
+    ],
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "Checked upstream/main targets, research sweep notes, CAW 660/5 scans, DVP SSSR Vols. II-III, Google Books volume feed, Polish print index, DECODE, Cryptiana, ww1ciphers.com, Zenodo, and GitHub (PRIOR_ART.md). UK TNA HW 12 and Moscow AVP RF/RGASPI remain offline and unchecked."
+    },
+    "attack": "sibling key",
+    "inputs": [
+      "images",
+      "transcription",
+      "sibling key"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-27",
+      "kind": "transcription",
+      "what": "Transcribed catalogue 6636 (97 groups, 483 letters + 1 '?' in 4-letter group essm) blind from native CAW-WBH I.301.8.660/5 pp. 96-98 scans.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "sibling key",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Applied Andrew Beling's published 24-column SALAMBO Key 10 (targets/kopp1920/supplement-771-772/data/772.key) unchanged to indicator 10484, recovering continuous Russian text.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "manual reconstruction"
+      ],
+      "what": "Internal adversarial model review: independent blind transcription, held-out Russian Wikipedia 4-gram controls (framed z=+17.64 vs 200 shuffles, z=+15.81 vs 2,000 random orders; unframed 483-char stream z=+7.35 vs 200 shuffles), and 4x-5x scan adjudication of Hand 2 cursive z, d, v, e/c, and u-breve.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "reading",
+      "what": "Built full 484-cell alignment, Russian reading, and English translation: 47/77 strict exact words (61.0%, 30 holes, 0 unread stretches), counting shcst ([?шесть]) strictly as a hole and keeping damaged numeral dvenoa?atg ([?двенадцать]) marked with '?'.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read after matching with key from external sources",
+    "method_basis": "Indicator 10484 pointed to Andrew Beling's published 24-column SALAMBO Key 10 (targets/kopp1920/supplement-771-772/data/772.key), applied unchanged with 1 '?' padding 4-letter group e?ssm.",
+    "key_evidence": "Published column order from targets/kopp1920/supplement-771-772/data/772.key (also confirmed on targets/kopp1920no565) applied unchanged: z=+16.71 vs 2,000 random orders (0/2,000) and 0/276 better swaps on the held-out Russian Wikipedia 4-gram model; z=+8.08 vs 5,000 random orders (0/5,000) on the external 58-bigram control.",
+    "key_file": "key.json",
+    "contribution": [
+      "transcription"
+    ],
+    "fraction_read": 0.61039,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "alignment.tsv via replay.py measure(): 47 of 77 cipher words exact (61.0%), 30 single-word repairs, 0 unread stretches (x separators excluded, shcst counted strictly as a hole).",
+    "verification": [
+      "matched control",
+      "statistical test",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-28",
+      "verdict": "not applicable",
+      "notes": "Single columnar transposition permutes positions rather than substituting symbols, so docs/_validate.py does not apply. Verified via control.py (controls.json) against 5,000 random orders and 276 swaps."
+    },
+    "provenance": "contributed",
+    "gaps": [
+      {
+        "item": "30 single-copy repaired words (including damaged numeral dvenoa?atg -> [?двенадцать] and shcst -> [?шесть]) and 1 missing letter in 4-letter group essm",
+        "blocker": "illegible",
+        "detail": "Verified on the sole surviving Torun 5062 copy."
+      },
+      {
+        "item": "Preceding dispatch no. 693 (catalogue 6635) and any second reception or sending file copy of no. 694",
+        "blocker": "needs-physical-access",
+        "detail": "No parallel reception found in digitized CAW I.301.8.660/5; UK TNA HW 12 and Moscow AVP RF/RGASPI copies are offline."
+      }
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-28",
+        "note": "AI-assisted transcription, key match, reading and translation (Google Gemini 4 Neon; internal adversarial review by Google Gemini 4 Carbon; no human check yet)."
+      },
+      {
+        "who": "ajbeling",
+        "role": "key or decipherment used",
+        "date": "2026-12-13",
+        "note": "SALAMBO Key 10 (width 24), targets/kopp1920/supplement-771-772/data/772.key."
+      },
+      {
+        "who": "agp1p7",
+        "role": "pointer",
+        "date": "2026-12-23",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/3206",
+        "note": "SALAMBO 5-digit indicator rule (KKLLL: key number + cell count), PR #3206."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogue entry 6636."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6636",
+        "label": "Catalogue 6636 · Berlin no. 694, 9 December 1920 (indicator 10484)",
+        "transcription": [
+          "transcription.tsv",
+          "ciphertext.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading_ru.md",
+        "translation": "translation_en.md",
+        "language": "ru",
+        "clear_markup": ">",
+        "state": "read in part",
+        "cipher_words": 77,
+        "holes": 30,
+        "read_share": 0.61039,
+        "summary": "Continuation of Berlin no. 693: Kopp reports 20 million marks in orders and prior obligations (subtotal [112?] million marks, 172 million marks needed immediately), states that from 50 million marks transferred but not yet received 90 million must cover Eiduk's purchases, requests urgent funds, and warns delay will disorganize work and put him in a critical position.",
+        "note": "47 of 77 cipher words exact by measure() under unchanged Key 10 (x separators excluded, shcst counted strictly as a hole)."
+      }
+    ]
+  }
+}
