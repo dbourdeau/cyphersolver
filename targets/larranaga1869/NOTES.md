@@ -1,0 +1,33 @@
+# larranaga1869: Gen. Manuel Larrañaga and Gen. Mariano Escobedo to the Minister of War, June 1869 – 11 January 1870 (Catalogue #13019)
+
+Status: **read** (872 of 879 cipher tokens = 99.2% decoded mechanically by a 27-entry two-digit numerical key, 99.1% exact+polyphony on mapped units; 5,000-trial Spanish trigram permutation control: `Z = +8.53`, `0/5000`).
+
+## Provenance & Image Conditions
+- **Archive:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, `exp. XI/481.4/9288`, PDF pp. 2, 11, 15, 16, 17 (ff. 1, 7, 11, 12, 13) and `exp. XI/481.4/10846`, PDF pp. 6–7, 12–15 (ff. 4r–v, 8r–9v), via Memórica México.
+- **Image conditions:** Clean calligraphic telegraph sheets; every page was verified at high resolution and linked by URL and SHA-256 in `sources.tsv`.
+
+## Cipher System & Prior Key Publication
+- **System:** Homophonic and polyphonic two-digit numerical substitution (`12`–`95`, 27 mapped entries in `key.tsv`), period- or hyphen-separated without word divisions, interspersed with clear Spanish. Includes the Spanish digraph `62=ll` (in `ellos`, L7), homophones `32`/`42`=`a`, `26`/`45`/`86`=`y`, and `38`/`39`=`t`, and polyphones `45`=`u`/`y` and `74`=`g`/`n`. Standard 19th-century Mexican orthography (`ecsasperada`, `Moctesuma`, `piesas`, `montana`, `concerbar`) is preserved verbatim.
+- **Prior work (Roberto Narváez, 2015):** Roberto Narváez published Larrañaga's key as a table in *Historia Mexicana* 65/2 (2015), p. 856 (`https://doi.org/10.24201/hm.v65i2.3164`). Of our original 26 ciphertext-only values, 22 appear in his printed table, while four (`26=y`, `38=t`, `62=ll`, `92=z`) do not. His table also gives `42=a`, `45=y`, and `74=n`, which we incorporate into `key.tsv` and `replay.py` (`POLYPHONY = {"45": ["y"], "74": ["n"]}`), so `Juan` (L1), `Bustamante y` (L1), `conspiración` (L1), and `no hay ni` (L3) decode directly without emendation. Narváez also reports deciphering 16 of the 18 telegrams of `exp. 9288` and submitting those unpublished results to the SEDENA archive on 7 December 2013 (not seen here; likely covering T1–T5, while T6–T7 are from `exp. 10846`).
+
+## Independent Verification & Sheet Collation
+- **Brice Dudout (`@bdudout`, PR #4721, 2026-12-28):** Independent collation of all seven telegrams from the same Memórica PDFs agreed at 870 of 879 cipher positions initially (T2, T3, T4 in full) and identified 9 sheet-verified token corrections plus the clear-text name `Gral Eguiluz` in T7 (`10846` p. 12, correcting `Gral. Sánchez`). All 9 numbers and `Gral Eguiluz` were re-verified directly against high-resolution renders of `9288` pp. 2, 17 and `10846` pp. 6, 12, 13:
+  - T1 (`9288` p. 2): L2 no. 4 `57` -> `59` (`apresad[o]`); L2 no. 10 `32` -> `42` (`Juan`); L7 no. 6 `73` -> `70` (`u[n]a`); L8 no. 4 `73` -> `74` (`conspiración`); L8 no. 8 `57` -> `59` (`sid[o]`).
+  - T5 (`9288` p. 17): L4 no. 6 `48` -> `45` (`ve[i]nte`, sheet slip `y` for `i`).
+  - T6 (`10846` p. 6): L10 no. 7 `44` -> `46` (`or[d]en`).
+  - T7 (`10846` p. 13): L4 no. 9 `18` -> `14` (`[q]ue`); L16 no. 9 `94` -> `44` (`des[p]render`).
+
+## Statistical Control (`control.py`)
+- 5,000 random permutations of the 27 plaintext values in `key.tsv` evaluated on the 872 mapped tokens (873 characters) under `es.json.gz` Spanish character-trigram log-likelihood: real = `-8.0252`, null = `-12.2365 +/- 0.4939` (max `-10.3317`), **`Z = +8.53`**, **`0/5000`** hits (`p < 0.0002`).
+
+## Transcription doubts
+- **Unmapped telegraphist slips (7 tokens across 6 distinct numbers):** `59` for `57=o` in L1 (`apresad[o]`) and L2 (`sid[o]`); `70` for `73=n` in L1 (`u[n]a`); `46` for `44=d` in L7 (`or[d]en`); `11` for `32=a` in L10 (`confi[a]ndo`); `14` for `18=q` in L11 (`[q]ue`); and `72` for `73=n` in L12 (`dispo[n]ible`). All seven are clearly written on the sheets, left unmapped in `key.tsv`, and bracketed in `reading.md`.
+- **Mapped clerk slips & dittographies:** L1 `26=y` for `p` (`[p]or`); L6 `45=u/y` for `i` (`ve[i]nte`, slip `y` for `i`) and stray `33=f` (`ca[f]ballos`); L7 dittography `39 66 45 66` (`[teue]`), slip `rest[h]stablecer`, and `73=n` for `c` (`mu[c]hos`); L10 `38=t` for `18=q` (`en [q]ue`) and omitted `o` (`dispuest[o]`); L11 `set[e]ci[e]ntos`; L12 `cu[y]a`, `44=d` for `94=p` (`des[p]render`), and `r[u]mbo`; L13 `lleg[u]e`. All are faithfully transcribed and bracketed in `reading.md`.
+
+## Remaining gaps
+- None in the message sense; all 13 cipher passages across all 7 telegrams are read in full.
+
+## Escalation
+- [x] Checked `dbourdeau/cyphersolver` `catalogue.json`, `targets/`, open/closed PRs, and issues, and reconciled with Roberto Narváez (*Historia Mexicana* 65/2, 2015, p. 856) and his 7 Dec 2013 SEDENA submission of 16/18 telegrams of `exp. 9288`.
+- [x] Verified high-resolution renders of all 11 archival pages (`9288` pp. 2, 11, 15, 16, 17; `10846` pp. 6–7, 12–15), incorporated all 9 sheet-verified token corrections and `Gral Eguiluz` from Brice Dudout's independent collation, and recorded PDF SHA-256 hashes in `sources.tsv`.
+- [x] Verified mechanical replay (`_replay.py --check`, 872/879 mapped, 99.1% exact+polyphony on units, 0.0% unmarked diff) and 5,000-trial Spanish trigram permutation control (`Z = +8.53`, `0/5000`).
