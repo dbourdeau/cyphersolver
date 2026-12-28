@@ -10553,9 +10553,27 @@
    "by": "Claude (Anthropic), run by Daniel Bourdeau",
    "year": 1340,
    "note": "Several signs for some letters; some shapes change after the first signatures. targets/bnfarabe63/key.tsv."
+  },
+  {
+   "id": "k-vatar168",
+   "label": "The signs in Vat. ar. 168: 19 signs",
+   "kind": "rebuilt here",
+   "by": "Claude (Anthropic), run by Daniel Bourdeau",
+   "year": 1633,
+   "note": "One sign for a letter. targets/vatar168/key.tsv."
+  },
+  {
+   "id": "k-bnfsyr173",
+   "label": "Tree alphabet in BnF Syriaque 173: rows and places",
+   "kind": "rebuilt here",
+   "by": "Claude (Anthropic), run by Daniel Bourdeau",
+   "year": 1600,
+   "note": "Strokes on the right give the row, on the left the place. targets/bnfsyr173/tree_key.txt."
   }
  ],
  "links": [
+  {"key": "k-bnfsyr173", "target": "bnfsyr173", "how": "rebuilt from", "note": "From the strokes and the letters written below the signs in the manuscript."},
+  {"key": "k-vatar168", "target": "vatar168", "how": "rebuilt from", "note": "From the signs themselves, with the usual closing words of a text."},
   {"key": "k-bnfarabe63", "target": "bnfarabe63", "how": "rebuilt from", "note": "From the signs themselves, with the set phrases of copyists."},
   {"key": "k-bnfarabe44", "target": "bnfarabe44", "how": "rebuilt from", "note": "From the signs themselves, with the set phrases of copyists."},
   {"key": "k-mastuerzo1920", "target": "pesqueira1920", "how": "read unchanged", "note": "Thirteen passages of 10 to 23 November 1920; 1,543 of 1,743 words straight from the key."},
@@ -21486,6 +21504,8 @@
    "key": "k-arabe1224"
   },
   {"source": "s-cyphersolver", "key": "k-bnfarabe44"},
+  {"source": "s-cyphersolver", "key": "k-bnfsyr173"},
+  {"source": "s-cyphersolver", "key": "k-vatar168"},
   {"source": "s-cyphersolver", "key": "k-bnfarabe63"},
   {"source": "s-cyphersolver", "key": "k-averroes1350"},
   {
