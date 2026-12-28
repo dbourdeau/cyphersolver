@@ -12,7 +12,7 @@ PROPOSED = {"F": "g", "E": "k", "J": "s", "j": "s"}
 
 PASSAGES = {
     "103v.1": "7T25 3KL2D 96yV",
-    "103v.2": "39J 3Ty4y 34B B425D4",
+    "103v.2": "39y 3Ty4y 34B B425D4",
     "103v.3": "O42FE TyD 34B 85T6V",
     "103v.4": "jV854T",
     "103v below, first two groups": "924DV 3TyDT6",
