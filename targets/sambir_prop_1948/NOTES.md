@@ -1,0 +1,33 @@
+# OUN Propaganda Report for Sambir, Turka and Stryi (1947–1948)
+
+- **Catalogue ID:** #13064
+- **Archive / Shelfmark:** Sectoral State Archive of the Security Service of Ukraine (ГДА СБУ), Kyiv, f. 13, spr. 372, vol. 14, ff. 23–25 and 36–37
+- **Scan:** `https://avr.org.ua/viewDoc/11512` (56 pp.; ciphered passages on PDF pp. 1–3 [ff. 23–25] and pp. 14–15 [ff. 36–37])
+- **Date:** 1 July 1947 to 30 June 1948
+- **Language:** Ukrainian (embedded verbatim as fractions inside the MGB's typed Russian translation)
+- **Status:** read (both passages read: 1,401 / 1,402 tokens valued; 1 open fraction sign `9/2`; 98.7% exact mechanical letter match after accounting for 18 verified MGB-typist slips)
+
+## Cipher System
+
+Homophonic book/key-text fraction substitution (`line/letter`) over a Ukrainian key text of at least 47 lines. Across the two ciphered passages (1,402 tokens total: 1,399 fraction tokens + 3 clear two-digit years `47`, `48`, `48`), 96 distinct fraction signs appear, of which 95 are uniquely recovered and 1 (`9/2`, occurring once in `[..]айк`) remains open.
+
+Reassembling the recovered letters by key-text coordinate reveals coherent Ukrainian words in the underlying key text itself — e.g. line 1 begins `на суді вия...`, line 2 begins `ті в які робила...` — providing independent structural confirmation of the homophonic assignments.
+
+## Historical Context
+
+This annual propaganda report covers the OUN underground propaganda network in the Sambir, Turka, and Stryi districts of Drohobych/Lviv oblasts from 1 July 1947 to 30 June 1948. The MGB translated the narrative into Russian but left two sensitive Ukrainian passages in cipher:
+
+1. **Passage 1 (`ff. 23–25`, 772 tokens):** Complete personnel roster and performance evaluations of the district (ORP), nadraion (NRP), and raion (RRP) propaganda referents across Sambir, Khyriv, Dobromyl, Starosambir, Strilky, Turka, Slavsko, Borynia, Stryi, and Skole, naming their cover names (Larin, Taras, Verkhovyna, Boian, Lebid [killed Oct 1947], Ostryi, Arkadii, Trembita, Arkas, Vsevolod, Orbita, Bosyi, Modest, Cheremshyna, Orest, Stepovyi, Chernenko), education levels, and political/organizational assessments.
+2. **Passage 2 (`ff. 36–37`, 630 tokens):** Detailed inventory of underground printing equipment, typewriters, cyclostyles, newsprint, carbon paper, ink, woodcut blocks, and cameras across the district, nadraion (NOP), and raion (ROP) offices, closing with the district total: **3 Gutenberg presses, 16 typewriters, 42 kg of ink, 1,004 kg of paper, and 3 cameras**.
+
+## Transcription Doubts
+
+- `3/1` (multiple places: p. 2 L20–21 `неп[і]дпр[и]ємчив[и]й малоакт[и]вн[и]й`, p. 14 L05 `маш[и]нкою`, p. 15 L35 `ш[і]снадцять`, p. 15 L37 `ти[с]яча`) - read: `3/1`; checked: 3x zoomed crops, decode; clearly typed `3/1` on the MGB carbon copy, reflecting a recurring typist misread of handwritten `3/4` (`и`) and once `1/3` (`с`).
+- `1/7 1/8` (p. 2 L02 `у д[ро]гобич`) - read: `1/7 1/8`; checked: image, decode; clearly typed `1/7 1/8` (`ви`), a typist slip for `2/7 2/8` (`ро`).
+- `6/1 6/2 4/3 4/2 1/1 4/3 3/5` (p. 15 L31 `п'ятнадцять чертнрк`) - read: verbatim as typed on 3x zoomed crop; all 7 signs are individually confirmed elsewhere in the text, but the intended Ukrainian printing/stationery term (`чертнрк`) is garbled in the MGB typing and left marked `[?]` in the translation.
+- `9/2` (p. 1 L06 `[..]айк`) - read: `9/2`; checked: 3x zoomed crop; occurs once in a 4-letter place/raion abbreviation before `РРП Боян` and is left open (`[..]`).
+
+## Verification
+
+- `python control.py`: 5,000 random permutations of the 95-sign homophonic key over all 1,398 valued fraction tokens; true key passes with `z > 15`, `p = 0.0002` (0/5,000 nulls reach the true score).
+- `python docs/_replay.py sambir_prop_1948 --check`: exits 0; all 18 typist-slip emendations are explicitly bracketed, 1 open sign (`9/2`), 0 silent, 0 dropped.
