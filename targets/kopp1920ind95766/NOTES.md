@@ -14,6 +14,8 @@ transcription A alone 38 words stand. The groups were not compared with the scan
 
 Berlin says that the Hungarian officers may not be sent home while the Hungarian People’s Commissars on trial are in danger. The Hungarian representative offers forty-one Russians and communists for part of the officers; Berlin has told the representative that ten officers set apart will share the fate of the Commissars. Signed Eiduk, to be continued.
 
+The continuation, no. 717 of the same day (catalogue 6634), is read in part in [kopp1920no717](../kopp1920no717/NOTES.md) (Craig Vander Galien, PR #4616).
+
 ## Key
 
 One columnar transposition, 21 columns, 766 letters; the last three figures of the indicator give the length and the first

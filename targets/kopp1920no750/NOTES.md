@@ -17,6 +17,8 @@ corrections are not slips of the transcribers.
 
 Thirty-first report from Łapiński: the constitutional commission has changed the paragraphs on the Senate, and Korfanty advises waiting for the plebiscite. Then a quotation from the bulletins of the Polish foreign ministry: Take Ionescu works in London for the Katowice district to go to Poland, which should then join the Little Entente and give up Teschen Silesia.
 
+The continuation, no. 751 (catalogue 6891), is read in part in [kopp1920no751](../kopp1920no751/NOTES.md) (Bryce Adams, issue #4645).
+
 ## Key
 
 One columnar transposition, 26 columns, 971 letters; the last three figures of the indicator give the length and the first

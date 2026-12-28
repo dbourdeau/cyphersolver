@@ -110,6 +110,12 @@
    "kind": "verification",
    "what": "Review re-implemented the table rule and the additives from the issue text and reproduced the contributor's decryption exactly; the rule also gives the bureau's Kursk table.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "reading",
+   "what": "Tarruck Wheeler (follow-up on issue #3615): final groups in 33 under 310542 read as two letters and a filler (eight groups), 385933 as ин and a filler by the cross-check with 9603, 431617 with its last pair taken off alone, 363333 under 245013; the 121 typed groups checked again on the scan. Review: applied in rules.tsv and decode.py, reading re-marked; 26 of 67 words.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -159,18 +165,18 @@
     "state": "read in part",
     "reading": "reading.md",
     "translation": "translation.md",
-    "cipher_words": 76,
-    "holes": 56,
-    "read_share": 0.263158,
+    "cipher_words": 67,
+    "holes": 41,
+    "read_share": 0.38806,
     "summary": "Operational report of the staff of the 60th Division to 18 hours on 22 December: positions of the 180th Brigade's regiments, no news from the 179th Brigade, signed Pomazkin.",
     "reading_review": {
      "grade": "B",
-     "by": "Issue review of #3615 (AI agent, for the maintainers); not a person",
+     "by": "Follow-up review of #3615 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "date": "2026-12-24",
-     "note": "The frame reads as Russian (штадива шесть ноль, расположение полков, бригада следующее, отсутствием связи, не поступало, остальном без изменении, помазкин), but the copy is badly garbled: 20 of 76 words come out letter for letter."
+     "date": "2026-12-28",
+     "note": "The frame reads as Russian (штадива шесть ноль, расположение полков, ноль бригада, полка, бригады не поступало, остальн[ом] без изменени[и], помазкин), but the copy is badly garbled: 26 of 67 words come out letter for letter under rules.tsv."
     },
-    "note": "Counted on reading.md: a word with any bracketed letter, a lost group or a garbled stretch is a hole; тчк and тире count as words; clear words are left out."
+    "note": "Counted on reading.md: a word with any bracketed letter, a lost group or a garbled stretch is a hole; fillers (|) are not words; clear words are left out."
    }
   ],
   "key_file": "key.json",
@@ -181,9 +187,9 @@
     "detail": "Other receptions of the same message in I.301.8.664/665 not yet collated; corrected figures count as holes because the keyword is rebuilt here."
    }
   ],
-  "fraction_read": 0.263158,
+  "fraction_read": 0.38806,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "20 of 76 cipher words in reading.md read as the figures stand (review count, 24 Dec 2026; garbled stretches in brackets count as one hole each; тчк counts as a word)."
+  "fraction_read_source": "26 of 67 cipher words in reading.md read as the figures stand (review count, 28 Dec 2026, after rules.tsv; garbled stretches in brackets count as one hole each)."
  }
 }

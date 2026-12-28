@@ -8,4 +8,6 @@ English, by a Claude agent: "That in the German Empire in particular very many p
 
 Count: 21 cipher words, 20 sure. The one probable word is *inuerende*. The letters are certain, the word is not: *innuerende* (hinting) with one n, or a slip for *infererende*. The sense is the same.
 
+**Added 28 December 2026.** Hop's letter of the same day to the Prince of Orange, printed in 1866 (*Urkunden und Actenstücke*, vol. 3, [p. 785](https://archive.org/details/urkundenundacten03berluoft/page/785)), has the same sentence in clear, with *innuerende*. The first explanation is right. All 21 words agree with the print; see `../NOTES.md`. The count above is left as it was reviewed.
+
 Two readers divided the words: the first with the page, the second with only the letters and the clear words around them. They agree on all 21 divisions. No person has checked it.

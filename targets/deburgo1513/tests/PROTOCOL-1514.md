@@ -1,0 +1,6 @@
+# Second held-out test: 32-2-6 (Milan, 11 August 1514 or "ij Aug."), written before any sign of it was copied (27 Dec 2026)
+State of knowledge: the key builder has looked at views 15, 16 and 10 at page size and at crops of view 16; he noticed "qui" in view 16 and the opening and closing words of the matching passage in view 10. No sign of view 15 was transcribed or decoded.
+Key: key_v2.tsv as frozen in GEL-3 (built from 33-2-29 only, January 1515). No value is changed for this test.
+Held out: 32-2-6 view 15, all the cipher lines above "[In] controversia Marchionis Montis ferrati". Cipher copy: one agent, images and shape legend LEGEND2 only. Clear copy: view 10, one other agent who sees neither cipher nor key.
+Measure: run.py and score.c as in GEL-1, once. Controls: 200 shuffled keys, seed 1513. Pass: score >= 0.85 and >= best control + 0.30. A fail is reported as a fail.
+Then, pass or fail, the last cipher passage of view 16 (15 lines, no clear text seen) is decoded from the copy made blind by the same agent in the same sitting. If the test fails, it is given as decoded, not read. If it passes, words are graded: sure = the blind copy decodes to it with at most one sign changed, unread or skipped as a vowel, and it fits its neighbours; probable = more than that; open = the rest.

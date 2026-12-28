@@ -40,7 +40,7 @@
     },
     {
       "id": "6718",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 6, ff. 719–720, PDF pp. 19 lower–20 upper",
       "date": "18 December 1920",
       "year": 1920,
@@ -217,7 +217,7 @@
     }
   ],
   "outcome": {
-    "class": "not read",
+    "class": "read in part",
     "key": "partial",
     "method": "key recovered from ciphertext-only",
     "method_basis": "A candidate column order was fitted from the transcribed wire groups under explicit framing hypotheses and a general reference corpus.",
@@ -290,9 +290,22 @@
         "covers": "11115 and 313",
         "note": "With AI agents, contributed image readings and comparisons for the two related dispatches.",
         "source": "NOTES.md"
+      },
+      {
+        "who": "bryceadams",
+        "role": "transcription",
+        "date": "2026-12-28",
+        "covers": "11115, second layer",
+        "note": "With Antigravity (Gemini), read the 55 groups again with the key in view: 37 letters changed, 22 of 33 words exact (issue #4635).",
+        "source": "evidence-11115/collation-4635/README.md"
       }
     ],
     "gaps": [
+      {
+        "item": "11115: a blind reading of the eight changed groups",
+        "blocker": "workable",
+        "detail": "The 37 changed letters of the second layer were chosen with the key in view. A reader who has not seen the output should copy DPOHE, HLSPI, HKGVI, NIMHV, SOOHP, AHXIF, NHGEN and CPOHR from the scan."
+      },
       {
         "item": "Antecedent and later continuation",
         "blocker": "workable",
@@ -326,15 +339,17 @@
         "doc": "6718",
         "label": "Chicherin’s SALAMBO dispatch 11115",
         "language": "ru",
-        "state": "decoded, not read",
-        "transcription": "evidence-11115/ciphertext.txt",
-        "decryption": "evidence-11115/decryption.txt",
-        "reading": "evidence-11115/reading-ru.md",
-        "translation": "evidence-11115/translation.md",
-        "cipher_words": 36,
-        "holes": 23,
-        "summary": "Provisional fragments concern inviting specialists for a first group and issuing an allowance before departure for Russia. The twenty-percent clause is incomplete.",
-        "note": "Conservative editorial segmentation of the cold projection: 13 exact spans, 19 proposed repairs and 4 unresolved spans, excluding eight protocol and ten separator spans. Unresolved spans can contain more than one word. This is a replay inventory, not a share read as sense."
+        "state": "read in part",
+        "transcription": "evidence-11115/collation-4635/ciphertext.txt",
+        "decryption": "evidence-11115/collation-4635/decryption.txt",
+        "reading": "evidence-11115/collation-4635/reading-ru.md",
+        "translation": "evidence-11115/collation-4635/translation.md",
+        "cipher_words": 33,
+        "holes": 11,
+        "read_share": 0.667,
+        "reading_review": {"grade": "B", "by": "PR review of #4635 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "22 of 33 lexical spans exact on the second transcription layer; 10 repaired, 1 unread. Connected Russian with an instruction, a condition and a close. The changed letters were chosen with the key in view; no blind reading of them yet."},
+        "summary": "Permission to include up to twenty per cent with families among the specialists invited in the first group, with a monthly allowance to the family until departure for Russia, on condition of the highest qualification.",
+        "note": "Second transcription layer (Bryce Adams, issue #4635), read with the key in view, not blind: 22 of 33 lexical spans exact. The first, cold layer (evidence-11115/ciphertext.txt) gives 13 of 36 and stays beside it. Counted at the decision of Daniel Bourdeau, 28 December 2026; Brice Dudout asks for a blind reading of the eight changed groups, which is still open."
       },
       {
         "doc": "6818",

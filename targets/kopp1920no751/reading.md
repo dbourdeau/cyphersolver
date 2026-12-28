@@ -1,0 +1,15 @@
+# Reading of catalogue 6891 (SALAMBO key 34, indicator 34900)
+
+Reading by Bryce Adams with Antigravity (Gemini) (issue #4645, CC BY 4.0), re-marked in the review. 55 of 129 words stand as received (42.6%), with the transmitted stops counted as words; 71 corrected, 3 unread.
+
+## Marked, in the transliteration of the cipher
+
+A word in [ ] has at least one letter the key does not give for the groups as transcribed (the normalised form is shown); […] is unread. The name markers x are left out. `reading.tsv` has every word with its received letters.
+
+> prod [nomerom] [piatq] odin [stop] [angliiskoe] [predlojenie] [nepriemlemo] [otvergaetsia] [vsemi] [rukovodiashimi] [ministerami] [stop] vopros o [vilno] [prodoljaet] [zaputyvatqsia] stop nado [schitatqsia] s [kompromisnym] ishodom [stop] […] [staugaitis] […] […] ne jelaet kompromissa [stop] ego [ssylki] na [russkolitovskii] [dogovor] [schitawtsia] [priznakom] [jelania] [rassoritq] [polqshu] s [rossiei] stop estq [dannye] chto litovskaia [delegaciia] [deistvuet] po [naushcheniu] sovetskogo [posla] v kovne stop [rijskie] [peregovory] veroiatnee vsego ne [zakonchatsia] do [plebiscita] stop odnako [instrukcii] [dannye] [dombskomu] dawt emu vozmojnostq [sdelatq] vse dlia [uskorenia] mira stop po [predlojeniw] [seimovoi] komissii inodel [deviatogo] [ianvaria] budet [obrazovan] pri [prezidiume] ministrov komitet po inodelam v [sostave] [predsedatelia] [mininodela] zpt [predsedatelia] [seimovoi] [komissii] [zpt] [predsedatelia] [zagranichnyh] [posolqstv] stop po [porucheniw] mininodela russkii [posol] [kameneckii] [prosil] [latyshskogo] [mininodela] [poinformirovatq] [polqpra] na [osnove] [dokladov] [latyshskogo] posla v [moskve] o [polojenii]
+
+## The contributor's reading in Russian
+
+Square brackets as the contributor set them (inferred letters, the 1920 slips, unresolved fragments); not the count above.
+
+> Прод. ном[е]р[о]м пя[т]ь один. [С]топ. Анг[л]ийское предлож[е]н[и]е [н]еприем[л]емо, отвергает[с]я вс[е]ми руководящ[ими] [м]инистерами. С[т]оп. Вопрос о Вильн[о] продолжа[е]т запутыва[т]ься. Стоп. Надо [с]ч[и]татьс[я] с к[о]мпромисным исходом. [С]т[о]п. Ксён[дз? / ?] С[т]а[у]гайтис [по-видимому?] не желает компромисса. Ст[о]п. Его [с]сыл[ки] на русс[к]о-литов[с]ки[й] до[г]овор сч[и]таются призн[а]ком же[л]ания ра[з]орит[ь] Поль[ш]у с Рос[с]ией. Стоп. Есть данны[е], что литовская делег[а]ция дей[с]твует по н[а]у[щ]ению советского по[с]ла в Ковне. Стоп. [Р]и[ж]ские пере[г]оворы вероятнее всего не закон[ч]атся до пл[е]б[и]сцита. Стоп. Однако инструк[ц]ии, дан[н]ые [Д]омбскому, дают ему возможность с[д]ела[т]ь все для ус[к]орения мира. Стоп. По пред[л]ожен[ию] сеймовой комиссии инодел де[в]ятого ян[ва]ря будет о[б]ра[зо]ван при пр[е]зидиум[е] министров комитет по иноделам в [с]оставе председа[т]е[л]я минин[о]д[е]л[а], з[п]т пр[е]дс[е]дателя [с]еймовой коми[сси]и, з[п]т пр[е]дсе[д]ателя за[г]рани[ч]ных по[с]о[л]ьств. Стоп. По пору[ч]ению минин[о]дела русский пос[о]л Каменецк[и]й про[с]ил ла[т]ыш[ск]ого минин[о]дела поинформировать По[л]ьпра[вительство] на основе [д]оклад[о]в л[а]тыш[ск]ого посла в Мо[с]к[в]е о полож[е]нии.
