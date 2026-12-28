@@ -118,9 +118,10 @@
    "kind": "verification",
    "what": "Review: key applied by script; 303 of 308 signs have a value as written, 125 of 146 cipher words rest only on sure values.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-28", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 303 tokens, 99 types, fr-1600-letters order 4: reading -2.075 per letter; random keys -3.259 (z 9.3); key annealed onto shuffled ciphertext best -2.196 (mean -2.214, z 10.2); annealer on the real text -2.152. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-28", "model": "fr-1600-letters", "file": "validation.tsv", "tokens": 303, "types": 99, "tokens_per_type": 3.06, "score": -2.075, "nulls": {"random keys": {"n": 200, "mean": -3.259, "sd": 0.128, "max": -2.939, "z": 9.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.214, "sd": 0.014, "max": -2.196, "z": 10.2, "p": 0.1429}}, "power": -2.152, "verdict": "pass", "notes": "claimed per-occurrence score -2.075; polyphony 0.0; 5 unread tokens left out; annealer on the real text from random keys reached -2.152"}, 
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -130,10 +131,7 @@
    "transcription",
    "key extended or corrected"
   ],
-  "verification": [
-   "key confirms",
-   "historical consistency"
-  ],
+  "verification": ["key confirms", "historical consistency", "statistical test"],
   "provenance": "mixed",
   "key_file": "key.tsv",
   "fraction_read": 0.8562,

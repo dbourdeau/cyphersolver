@@ -33,7 +33,8 @@ A repeating period-7 additive key **`7, 3, 8, 4, 2, 5, 0`** is added to each val
 - `29` (f. 44, line 8, group 3) - read: `29` (decrypts to `ж` in `до г[о]ри`); checked: image (3x zoomed crop), decode; clearly typed `29` on the scan, a single-digit original typist slip for `39` (`о`).
 - `33` (f. 44, line 12, group 4) - read: `33` (decrypts to `и` in `мойо[г]о`); checked: image (3x zoomed crop), decode; clearly typed `33` on the scan, an original encipherer/typist slip for `27` (`г`).
 - `43` (f. 45, line 10, group 4) - read: `43` (decrypts to `о` in `н[н]чфнн`, i.e., `52 р.`); checked: image (3x zoomed crop), decode; clearly typed `43` on the scan, an original slip for `42` (`н`).
-- Cross-check of letter 2/50 across records `3304` (f. 235), `3305` (ff. 77–78), and `3313` (p. 4): all 113 two-digit groups agree across all three MGB copies; zero transcription doubts remain.
+
+Letter 2/50 in the three copies `3304` (f. 235), `3305` (ff. 77–78) and `3313` (p. 4): all 113 two-digit groups agree, so there is no doubt to list.
 
 ## Verification
 

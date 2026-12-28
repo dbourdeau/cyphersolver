@@ -26,7 +26,7 @@
    },
    "length": {
     "tokens": 27,
-    "distinct": 12,
+    "distinct": 13,
     "unit": "symbols",
     "measured": true,
     "file": "transcription.txt"
@@ -114,12 +114,12 @@
   "class": "read",
   "key": "recovered",
   "first_break": false,
-  "method": "key recovered based on plaintext from external sources",
+  "method": "read with known key",
   "method_basis": "25 of 27 tokens decode blindly using Gen. Rocha's independent 23 April 1871 key (#13022), with 15=ñ and 35=y completing 'mañana al amanecer doy el asalto', confirmed by a 5,000-trial Spanish trigram permutation control (Z = +4.67, 0/5000).",
   "key_file": "key.tsv",
   "contribution": [
    "transcription",
-   "key recovered"
+   "key extended or corrected"
   ],
   "credits": [
    {

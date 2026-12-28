@@ -43,3 +43,9 @@ This project recovered the key on 22 December 2026 and drafted the text (`resear
 ## Credit
 
 Vincent Johansson, with Google Gemini (issue #4767, MIT licence): transcription, texts, translation, the proposal for H. This project: find, key and draft. No person has checked the reading. The scan is not licensed with this folder.
+
+## Transcription doubts
+
+- `9` (76 places) - read: 9, with two values, *e* and *c*; checked: image (f. 171r, lines 3-11), decode, transcription (own copy of 22 December 2026); the contributor explains the second value by a *g* that the clerk writes in the same shape.
+
+The copy here and this project’s copy of 22 December 2026 differ in two of 1,042 signs; the reading follows `transcription.tsv`.

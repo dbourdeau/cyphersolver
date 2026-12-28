@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O&rsquo;Higgins to San Mart&iacute;n, cipher passages in a letter of 10 April 1823</title>
+<meta name="description" content="Bernardo O&rsquo;Higgins, waiting at Valpara&iacute;so to go into exile, writes to Jos&eacute; de San Mart&iacute;n about money, in 43 numbers printed without a key in 1910. Even numbers for the letters in order; 11 of 12 cipher words exact, one with a misprint.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">54 24 16 38 24 56 &middot; 50 48 54 &middot; 42 32 58 16 22<br>reales &middot; por &middot; mitad<br>16 = a &middot; 18 = b &middot; 20 = c &middot; 22 = d</div>
+  <p class="kicker">Valpara&iacute;so &rarr; Mendoza &middot; even numbers for the letters in order &middot; 10 April 1823 &middot; key recovered from the ciphertext alone</p>
+  <h1>O&rsquo;Higgins to San Mart&iacute;n: half the money, April 1823</h1>
+  <p class="sub">Three short passages in a letter between two liberators, both out of power. The secret is about money.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext alone &middot; 11 of 12 cipher words exact, one misprint</span></p>
+<dl>
+  <dt>The letter</dt><dd>Bernardo O&rsquo;Higgins at Valpara&iacute;so to Jos&eacute; de San Mart&iacute;n at Mendoza, 10 April 1823. Three passages, 43 numbers in all, are in cipher.</dd>
+  <dt>Where</dt><dd><i>Documentos del Archivo de San Mart&iacute;n</i>, vol. 5 (Buenos Aires, 1910), pp. 521&ndash;522, <a href="https://archive.org/details/archivodesanmartin" rel="noopener">on the Internet Archive</a>. The numbers are printed there without a decipherment.</dd>
+  <dt>The cipher</dt><dd>An even number for each letter, in the order of the alphabet: <i>a</i> is 16, <i>b</i> is 18, <i>c</i> is 20.</dd>
+  <dt>What it says</dt><dd>He will divide some money by halves, as San Mart&iacute;n asks, and take the other half for his voyage.</dd>
+  <dt>Still open</dt><dd>One number: the print has 36 where the rule wants 56. The original letter was not seen.</dd>
+  <dt>Credit</dt><dd>Feng-Yi (Hamilton) Wang, with Gemini (<a href="https://github.com/dbourdeau/cyphersolver/pull/4657" rel="noopener">PR #4657</a>). Brice Dudout, with Claude, reached the same rule and the same text separately, the same day (<a href="https://github.com/dbourdeau/cyphersolver/pull/4680" rel="noopener">PR #4680</a>). This project (Daniel Bourdeau) had 11 of the values and part of the text in a note of 23 December 2026, which neither used.</dd>
+</dl>
+</div>
+
+<h2 id="text"><span class="num">01</span> What the passages say</h2>
+<p>The words in italics were in cipher. Dots are in the print.</p>
+<blockquote lang="es" translate="no"><p>Es cierto lo que dijo &aacute; usted el sujeto acerca de <i>lo[s]</i> consabidos <i>reales</i> y har&eacute; como usted me encarga <i>por mitad y la otra la tomar&eacute;&hellip; para mi viage&hellip;</i></p></blockquote>
+<blockquote><p>What that person told you about the <i>reales</i> we know of is true, and I will do as you ask me: by halves, and the other I will take&hellip; for my voyage&hellip;</p></blockquote>
+<p>O&rsquo;Higgins had given up the government of Chile in January 1823 and was waiting at Valpara&iacute;so for leave to go abroad. The <i>reales</i> are money, the old Spanish coin. What money it was, the passage does not say.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<div class="tw"><table>
+<tbody translate="no">
+<tr><td>16 a</td><td>18 b</td><td>20 c</td><td>22 d</td><td>24 e</td><td>26 f</td><td>28 g</td><td>30 h</td><td>32 i</td></tr>
+<tr><td>34 j</td><td>36 k</td><td>38 l</td><td>40 ll</td><td>42 m</td><td>44 n</td><td>46 &ntilde;</td><td>48 o</td><td>50 p</td></tr>
+<tr><td>52 q</td><td>54 r</td><td>56 s</td><td>58 t</td><td>60 u</td><td>62 v</td><td>64 x</td><td>66 y</td><td></td></tr>
+</tbody>
+</table></div>
+<p>The alphabet counts <i>ll</i> and <i>&ntilde;</i> as letters. Only 15 different numbers occur in the letter. The rest of the table follows from the rule.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li><b>One rule for all.</b> 43 numbers would be few for a cipher with a free key. Here one simple rule gives 42 of them, and the words join the clear sentence.</li>
+<li><b>A test by Dudout.</b> The rule can be found from the nine numbers of &ldquo;los reales&rdquo; alone. It then gives sense in all the other 34. The best of 200 shuffled keys fits about a quarter of them. The text was already known when this test was made.</li>
+<li><b>Two solutions, two copies.</b> Wang and Dudout each worked from the page image and agree in every number. Our own review relied on these two copies and did not open the page again.</li>
+<li><b>No person</b> has checked the reading. An AI model reviewed it for this project.</li>
+</ul>
+<p>The collection <i>San Mart&iacute;n, su correspondencia</i> was not checked. It may have the letter with a decipherment.</p>
+
+<h2 id="sources"><span class="num">04</span> Sources</h2>
+<ul>
+<li><i>Documentos del Archivo de San Mart&iacute;n</i>, vol. 5 (Buenos Aires: Coni Hermanos, 1910), pp. 521&ndash;522 (Internet Archive, vol. 5, leaf 529 is p. 522).</li>
+<li>Feng-Yi (Hamilton) Wang, with Gemini, <a href="https://github.com/dbourdeau/cyphersolver/pull/4657" rel="noopener">PR #4657</a>.</li>
+<li>Brice Dudout, with Claude, <a href="https://github.com/dbourdeau/cyphersolver/pull/4680" rel="noopener">PR #4680</a>.</li>
+</ul>
+<p class="muted">Transcription, key, reading, translation and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/ohiggins1823">targets/ohiggins1823</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

@@ -1,6 +1,6 @@
 # Cornelis Moeringh, Copenhagen, to Gaspar Fagel: cipher passages in three letters, 1681-1684 (catalogue 13080)
 
-Status: read in part. 16 of 21 cipher words (76.2%) rest on values from outside these passages. Three more fit the sense and the order of the table; two are unread.
+Status: read in part. 16 of 21 cipher words (76.2%) rest on words written at the time over other letters (two letters on the order of the alphabet) or, for *selven*, *tot* and *Hollant*, beside the numbers on scan 355_0101. Three more fit the sense and the order of the table; two are unread.
 
 ## Documents
 

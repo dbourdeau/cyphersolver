@@ -47,7 +47,7 @@ Made by the contributor, not made again: on the numbers shuffled three times the
 
 ## Transcription doubts
 
-- The number after 71 93 is typed over (81 or 31). 81 = t gives *militar*.
+- 81 after 71 93 (typed over, 81 or 31) - read: 81 = t, *militar*; checked: image, decode; 31 has no value in the key.
 
 ## Remaining gaps
 

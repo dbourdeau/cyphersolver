@@ -18,3 +18,12 @@ Status: **read** (1,118 tokens across 62 cipher runs in 7 letters from 4 volumes
 - **L49 (`vol. 3 p. 52`):** `P[a]dilla` omits `11` (`a`).
 - **L59 (`vol. 4 p. 47`):** `ven[c]ido` has `11` (`a`) written for `44` (`c`).
 - **19th-century orthography:** `Yera` (Llera), `espedicionar`, `forze`, `Acebedo`, `Grangeno`, `sublebados`, `ausilio`.
+
+## Transcription doubts
+- **L8 (vol. 1 p. 231), `12 83 39`** - read: `[zdl]`, not used; checked: image, decode; an uncancelled false start or a slip before `encuentran`.
+- **L18 (vol. 3 p. 51) and L49 (vol. 3 p. 52)** - read: `cab[a]llos`, `P[a]dilla`; checked: image, decode; `11` (`a`) is left out.
+- **L59 (vol. 4 p. 47), `11`** - read: `ven[c]ido`; checked: image, decode; `11` (`a`) stands for `44` (`c`).
+
+## Remaining gaps
+- None in the seven letters; the four slips above are the only holes.
+- The other pages of catalogue 13034 (vol. 3 pp. 50, 53, 81-82, 168, 171, 289-290, 303 and 325-328; vol. 4 pp. 45, 48, 53-54, 164 and 167) are not transcribed here; the catalogue entry stays open for them.

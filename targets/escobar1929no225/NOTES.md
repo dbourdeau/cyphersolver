@@ -15,5 +15,9 @@ All 58 enciphered numbers across four runs were decoded (57 of 58 exact, 1 singl
 ## Key
 Mexican War Ministry 27-letter reversed Beaufort number table (`ABCDEFGHIJKLMNÑOPQRSTUVWXYZ`, `p = (k - (c - 1)) mod 27`), keyword **`ONAR`** (`k = [15, 13, 0, 18]`) resetting to position 1 at the start of every cipher run. Full table in [key.tsv](key.tsv).
 
+## Transcription doubts
+
+- none: all 58 numbers were compared with the scan in the review, with no difference; the slip in *pertrecho[s]* stands on the sheet.
+
 ## Historical context
 During the March 1929 Escobar rebellion, Escobar informs Governor/General Marcelo Caraveo in Chihuahua that he is sending 100,000 pesos for the urgent purchase of war supplies.

@@ -25,6 +25,13 @@ Status: read in part, open avenues
 - **Mechanical replay:** `docs/_replay.py perezromero1918_once --check` reproduces all 4,735 cipher letters with `0.0%` unmarked differences: `4,545` exact + `1` `i/y` + `106` declared polyphony = `4,652/4,735` units (`98.2%`), and `784` exact + `1` `i/y` + `96` declared polyphony = `881/957` cipher words (`92.1%`), with `76` bracket-marked words (`83` letters) recorded in both `reading.md` and `replay.tsv`. Because `881/957 = 92.1%` is below the 95% word-level read bar, the target is classified as `read in part`.
 - **Statistical control:** `control.py` runs 5,000 independent random permutations of the 5 mixed alphabets against `es-modern` 4-gram LM: real = -2.259439, null mean = -7.913821 (sd = 0.322890), z = +17.51, 0/5000 exceedances, p = 0.000200.
 
+- **Test on the second letter (`letter2_test.py`, write-up of 28 December 2026):** the five alphabets were solved again from letter 1 alone (2,561 letters), without `key.tsv`. Applied unchanged to letter 2, they give the same letter as `key.tsv` in 2,151 of 2,174 places (98.9%); the best of 1,000 shuffled keys scores -6.89 against -2.38. The test was not announced beforehand.
+
+## Transcription doubts
+
+- one letter on PDF p. 270 (c or e) - read: as in ciphertext.txt; checked: image, decode; noted in the review of PR #4742, which compared seven lines of that page.
+- the letters of the 76 bracketed words - read: as in ciphertext.txt; checked: image, decode; only those in the 700 letters of p. 271 were compared with the scan a second time (two corrected), the rest are open (see Remaining gaps).
+
 ## Remaining gaps
 
 - **76 bracket-marked words across Letters 1 and 2 (`83` single-letter differences, blocker: workable):** All 76 words where the reading differs from the mechanical output of `key.tsv` are marked in square brackets in `reading.md` and enumerated in `replay.tsv`. Most are single-letter clerk/typist slips or OCR/visual misreads on the 5-page typescript (e.g. `Méndez` typed as `mendes`, `Nawashima` typed as `nazashima`/`nawassima`/`napaoima`, `usted` as `usved`/`usoed`, `había` as `hauia`/`sabia`, plus 7 single-letter phase slips marked by pencil slashes on the scans). In the review of PR #4742 (an AI agent, 28 December 2026) 700 letters of p. 271 were compared with the scan: two were copied wrong (`r` for `b`, `c` for `d`), and each had made a bracketed word (*de*, *con*); both are corrected. So some of the 76 are slips of the copy and not of the clerk.

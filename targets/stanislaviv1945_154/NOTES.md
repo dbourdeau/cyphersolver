@@ -19,9 +19,9 @@
 An OUN Security Service (SB OUN) vetting/compromise report dated 21 August 1945 concerning **Vasyl Vorona**, son of Matvii, pseudonym **"Ihor"** (born 1914 in Komariv, Halych district, Stanislaviv region), district organizational referent (`V-121 — V`). The report documents his pre-war embezzlement of 700 zlotys from the Komariv cooperative and ties with Polish school director **Cherniak**; his 1939–1940 employment under **Terpeliak** in **Zalukva** and as state-farm secretary in **Komariv** under manager **Tsorevych** from **Serednie** (Voinyliv district), whom Vorona replaced after Tsorevych was jailed for three years; his 1943–1945 embezzlement of UNS supplies and organizational funds despite transfer orders from leader **Vsevolod**; breaches of conspiracy (opening courier mail and leaking leader "R"'s planned visit to the Komariv schoolteacher Kovakivna); and his suspicious dealings with the miller Tytur of Chetverky, identified as a major Soviet informer (*seksot*).
 
 ## Transcription doubts
-- `Гал[и]чського` (S03, para. 1): enlarged 3x scan clearly shows `д з м и я ц б л ц д ч`; letter 4 (`и`) decodes mechanically to `а` (`галачського`), a single-letter typist slip (unshifted `и` instead of `п`). Checked: image, decode.
-- `Цоревич[а]` (S12, para. 4): enlarged 3x scan clearly shows `ш п ш э ї к ь б`; final `б` decodes mechanically to `ь` (`цоревичь`), a 1-step typist slip for `в` (`а` + 2). Checked: image, decode.
-- `Комарови` (S17, para. 9): enlarged 3x scan clearly shows `м п ф б щ т ж ї` (final `ї` rather than `й` as in S03/S04/S08/S15/S22), decoding mechanically to `комарови` (dialectal genitive/locative form, preserved unemended). Checked: image, decode.
+- `Гал[и]чського` (S03, para. 1) - read: `д з м и я ц б л ц д ч`; checked: image (enlarged 3x), decode; letter 4 (`и`) decodes to `а` (`галачського`), a single-letter typist slip (unshifted `и` instead of `п`).
+- `Цоревич[а]` (S12, para. 4) - read: `ш п ш э ї к ь б`; checked: image (enlarged 3x), decode; final `б` decodes to `ь` (`цоревичь`), a 1-step typist slip for `в` (`а` + 2).
+- `Комарови` (S17, para. 9) - read: `м п ф б щ т ж ї`; checked: image (enlarged 3x), decode; final `ї` rather than `й` as in S03/S04/S08/S15/S22, which gives `комарови` (dialectal form, preserved unemended).
 
 ## Verification
 - **Replay:** `docs/_replay.py stanislaviv1945_154 --check` confirms 100% mechanical reproducibility with 0.0% unmarked differences.

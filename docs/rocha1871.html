@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>General Rocha to the Minister of War, 1871: two telegrams in one cipher</title>
+<meta name="description" content="Two short telegrams of General S&oacute;stenes Rocha, 23 April and 10 June 1871, in one number cipher: a forced loan at Galeana, and the assault before Tampico. 7 of 9 and 6 of 6 cipher words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">11 88 15 88 13 88 &middot; 88 20 &middot; 88 11 88 13 80 84 80 23<br>ma&ntilde;ana al amanecer</div>
+  <p class="kicker">San Luis Potos&iacute; and Pueblo Viejo &rarr; Mexico City &middot; one number for each letter &middot; 23 April and 10 June 1871 &middot; key recovered from the ciphertext</p>
+  <h1>General Rocha to the Minister of War, 1871</h1>
+  <p class="sub">&ldquo;Tomorrow at dawn I launch the assault.&rdquo; Two short telegrams of a government general, seven weeks apart, share one cipher.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">April: key recovered from ciphertext-only, 7 of 9 cipher words &middot; June: known key applied, 6 of 6 (short texts)</span></p>
+<dl>
+  <dt>The telegrams</dt><dd>Two, from General S&oacute;stenes Rocha to the Minister of War, Ignacio Mej&iacute;a: San Luis Potos&iacute;, 23 April 1871, and Pueblo Viejo, 10 June 1871.</dd>
+  <dt>Where</dt><dd>Archivo Hist&oacute;rico de la Secretar&iacute;a de la Defensa Nacional, Operaciones Militares, <a href="https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10846.pdf#page=28" rel="noopener">XI/481.4/10846, PDF p. 28</a>, and <a href="https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9884.pdf#page=216" rel="noopener">XI/481.4/9884, PDF p. 216</a>, on Mem&oacute;rica M&eacute;xico.</dd>
+  <dt>The cipher</dt><dd>One two-figure number for each letter, between words in clear.</dd>
+  <dt>How it was deciphered</dt><dd>The key was worked out from the April telegram. It gives 25 of the 27 numbers of the June telegram.</dd>
+  <dt>Still open</dt><dd>Nothing in the sense. Two words of April lack one letter on the sheet.</dd>
+  <dt>Credit</dt><dd>Feng-Yi (Hamilton) Wang, with Gemini: transcription, key, readings and translations (<a href="https://github.com/dbourdeau/cyphersolver/pull/4668" rel="noopener">PR #4668</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/4669" rel="noopener">PR #4669</a>). This project (Daniel Bourdeau) had found the key and noted drafts on 21 and 23 December 2026; Wang&rsquo;s work was done without them.</dd>
+</dl>
+</div>
+
+<h2 id="june"><span class="num">01</span> Before the assault, 10 June 1871</h2>
+<blockquote><p>Our cannonades have been very heavy and have had terrible effects. The breaches can be passed; <i>tomorrow at dawn I launch the assault.</i> No news on the lines.</p></blockquote>
+<p>The words in italics are in cipher. The minister&rsquo;s answer is on the same sheet, in clear: &ldquo;Informed of the effect of the cannonade and of your disposition. Mej&iacute;a.&rdquo;</p>
+<p>By the contributor&rsquo;s note, the assault of 11 June took Tampico and ended the mutiny there. We did not check this.</p>
+
+<h2 id="april"><span class="num">02</span> A forced loan, 23 April 1871</h2>
+<blockquote><p>Through the lawyer M. L. G&oacute;mez, General Escobedo and I have learned that <i>Pedro Mart&iacute;nez</i> has imposed a <i>loan</i> at <i>Galeana</i> in order to <i>move against</i> this <i>state</i>. Tell me whether I should agree with the Governor on how to <i>repel</i> this <i>invasion</i>.</p></blockquote>
+<p>The minister&rsquo;s draft answer, in clear at the foot of the sheet, tells Rocha to act with the governor of the state.</p>
+
+<h2 id="key"><span class="num">03</span> The key</h2>
+<p>a 88, b 86, c 84, d 82, e 80, g 12, h 14, i 16, l 20, m 11, n 13, &ntilde; 15, o 17, p 19, r 23, s 25, t 27, v 31, y 35, z 37.</p>
+<p>From <i>a</i> to <i>e</i> the numbers go down by two, from 88 to 80. The other letters have numbers from 11 to 37.</p>
+<p><b>How it was found.</b> The April telegram has 60 numbers and gives 18 letters. Used unchanged on the June telegram, the key gives <i>ma?ana al amanecer do? el asalto</i>. The two gaps are <i>&ntilde;</i> (15) and <i>y</i> (35).</p>
+
+<h2 id="check"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li><b>Counts.</b> April: 7 of 9 cipher words are exact. Two lack a letter on the sheet: <i>Galean[a]</i> and <i>sob[r]e</i>. June: 6 of 6. Under this project&rsquo;s rule a text of fewer than 40 cipher words may have two such words and still count as fully deciphered. We used that rule here.</li>
+<li><b>One key, two telegrams.</b> The key of one gives sense in the other.</li>
+<li><b>The statistical test</b> of the contributor passes: none of 5,000 shuffled keys does as well, for either telegram.</li>
+<li><b>The scans.</b> In the review an AI model compared both sheets whole. All 60 and all 27 numbers agree.</li>
+<li><b>No person</b> has checked the readings.</li>
+</ul>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>AHSEDENA, Operaciones Militares, XI/481.4/10846 and 9884, on Mem&oacute;rica M&eacute;xico. The scans are linked, not reproduced.</li>
+<li>Feng-Yi (Hamilton) Wang, with Gemini, <a href="https://github.com/dbourdeau/cyphersolver/pull/4668" rel="noopener">PR #4668</a> and <a href="https://github.com/dbourdeau/cyphersolver/pull/4669" rel="noopener">PR #4669</a>.</li>
+<li>Roberto Narv&aacute;ez, <i>Historia Mexicana</i> 65/2 (2015), prints telegrams of 1869&ndash;70 and of 1876, but not these. His book of 2019 was not checked. No printed text of the two telegrams is known to us.</li>
+<li>Notes and files for the June telegram: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/rocha1871jun">targets/rocha1871jun</a>.</li>
+</ul>
+
+<p class="muted">Transcription, key, reading and notes for the April telegram: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/rocha1871apr">targets/rocha1871apr</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

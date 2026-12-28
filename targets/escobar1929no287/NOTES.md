@@ -16,5 +16,9 @@ All 65 enciphered numbers across five runs decode with 100.0% exactness (zero sl
 Mexican War Ministry 27-letter reversed Beaufort number table (`ABCDEFGHIJKLMNÑOPQRSTUVWXYZ`, indexed `A=0..Z=26`):
 `p = (k - (c - 1)) mod 27`, with 4-letter keyword **`LUCI`** (`k = [11, 21, 2, 8]`) resetting to position 1 at the start of every cipher run (after each clear word or `GUION`/`COMA`). Full table in [key.tsv](key.tsv).
 
+## Transcription doubts
+
+- none: all 65 numbers were compared with the scan in the review, with no difference; every word follows from the key.
+
 ## Historical context
 During the March 1929 Escobar rebellion, rebel Supreme Chief José Gonzalo Escobar urges General Francisco R. Manzo in Sonora to spend whatever money is needed to bring back into the rebel fold the troops involved in the Naco border incident.

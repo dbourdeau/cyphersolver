@@ -22,7 +22,7 @@
    },
    "length": {
     "tokens": 271,
-    "distinct": 45,
+    "distinct": 46,
     "unit": "code groups",
     "measured": false,
     "file": "transcription.txt"
@@ -45,7 +45,7 @@
    "width": "1-3",
    "separation": "spaces"
   },
-  "distinct_symbols": 45,
+  "distinct_symbols": 46,
   "diacritics": {
    "used": false
   },
@@ -119,9 +119,16 @@
    "technique": [
     "statistical test"
    ]
-  }
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "sibling key",
+   "what": "Siblings and known keys, by an AI agent for the maintainers: OCR of the volume, stored MNL and catalogue records, and 89 key transcriptions (77 DECODE records) compared with key.tsv. No second letter in this cipher; no key fits (best 3 of 46 signs).",
+   "result": "failed"
+  },
+  {"date": "2026-12-28", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 271 tokens, 46 types, hu-modern order 4: reading -2.622 per letter; random keys -5.963 (z 10.4); key annealed onto shuffled ciphertext best -3.325 (mean -3.388, z 14.9); annealer on the real text -2.925. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-28", "model": "hu-modern", "file": "transcription.txt", "tokens": 271, "types": 46, "tokens_per_type": 5.89, "score": -2.622, "nulls": {"random keys": {"n": 200, "mean": -5.963, "sd": 0.32, "max": -5.168, "z": 10.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.388, "sd": 0.051, "max": -3.325, "z": 14.9, "p": 0.1429}}, "power": -2.925, "verdict": "pass", "notes": "input built from transcription.txt and key.tsv, run after the reading was known; claimed per-occurrence score -2.622; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.925"}, 
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -134,9 +141,7 @@
   "fraction_read_unit": "words",
   "fraction_read_source": "reading.md: 44 of 46 cipher words follow from the key; two have a corrected letter (57 for 51, 51 for 41)",
   "fraction_read": 0.957,
-  "verification": [
-   "matched control"
-  ],
+  "verification": ["matched control", "statistical test"],
   "provenance": "mixed",
   "first_break": false,
   "key_evidence": "Values taken from the first passage alone agree with the reading on 54 of the 55 numbers of the second passage that also occur in the first (exploratory, after the preset test had failed at 43 of 64).",
@@ -151,9 +156,19 @@
   ],
   "gaps": [
    {
-    "item": "Whole text: reading rests on one reader",
+    "item": "Whole text: no reader of eighteenth-century Hungarian has checked it",
     "blocker": "workable",
-    "detail": "A Hungarian reader should check the text; ten key values rest on one occurrence each."
+    "detail": "Ten key values rest on one occurrence each."
+   },
+   {
+    "item": "Kgl[m] and ke[d]vetlenseggel: one number wrong in each (57 for 51, 51 for 41)",
+    "blocker": "needs-physical-access",
+    "detail": "The print has these numbers; only the original letter can show whose slip it is."
+   },
+   {
+    "item": "The key sheet for Ebeczky, MNL OL G 15, Caps. C, Fasc. 43, fol. 69",
+    "blocker": "workable",
+    "detail": "Whether it is the DECODE sheet R629, which does not fit, is not settled; the image was not opened."
    }
   ],
   "key_file": "key.tsv",

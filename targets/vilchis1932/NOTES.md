@@ -20,6 +20,10 @@ All 28 cipher runs (393 two-digit groups across two sheets) decode under the War
 ## Historical context
 Major Carlos Vilchis reports intelligence to War Secretary Calles on Japanese fishing vessels (*Kumano* 1, 2, 3, 5, 6, and 7) allegedly conducting scientific coastal surveys and photography along Baja California (Ensenada, San Felipe, Bahía Tortugas, San Luis, and Manzanillo) with local concessionaire Yamaguchi and Japanese commissioner Kobayashi.
 
+## Transcription doubts
+
+- none: all 393 numbers were compared with the scan in the review, with no difference; the slips stand on the sheet.
+
 ## Remaining gaps
 - fo[t]ografi[as plano] and [sur California Kobayashi] (R04, R06) - blocker: no-key-material; the clerk lost the place in the key after 42, 14-14 and 30-42; 42 and 30 are not in the table
 - ja[p]oneses, [h]asta, Jap[ó]n, q[u]edó, Ca[l], s[i]endo, f[o]ndeado, ca[t]orce, b[ah]ía, u[n]o, tri[p]ulantes, Manz[an]illo - blocker: no-key-material; one or two letters each; the figures on the sheet are clear and do not give the word

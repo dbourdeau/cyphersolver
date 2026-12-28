@@ -34,3 +34,7 @@ The 30 groups use 14 distinct two-digit numbers (`10, 14, 15, 23, 24, 25, 26, 31
 - **Key replay (`docs/_replay.py`):** 4/4 cipher words accounted for (2 exact, 1 i/y `Stepney`, 1 marked `l'ar[m]ée`, 0 unmarked = 0.0%).
 - **Statistical null control (`control.py`):** 10,000 random value-permutation trials over the exact multiset of 14 plaintext values produce a French bigram score separation of z = 3.13 with 2/10,000 exceedances (p = 0.0003).
 - **Historical consistency:** Independently confirmed by the November 1703 diplomatic context (Stepney's mission, Wratislaw in London, Sinzendorff's negotiations at The Hague on the command of the Allied army prior to the 1704 Blenheim campaign).
+
+## Transcription doubts
+
+- `36 36` (P4, end) - read: 36 36; checked: image, decode; the print has *laree* with no 32 (m), so the missing letter is in the print or in the letter itself.

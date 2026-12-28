@@ -52,7 +52,7 @@ The Oliver American Trading Company sued Mexico in New York; the case reached th
 
 ## Transcription doubts
 
-- Second sheet, first number after "compuesta de 25": 72, beside a small tear; the word needs 73 or 03 (h).
+- 72, the first number after "compuesta de 25" (second sheet) - read: *[h]ombres*, open; checked: image, decode; it stands beside a small tear, and the word needs 73 or 03 (h).
 
 ## Remaining gaps
 

@@ -17,8 +17,8 @@ Status: **read** (60 of 60 cipher tokens = 100.0% decoded mechanically by an 18-
 - 5,000 random permutations of the 18 plaintext values in `key.tsv` evaluated on the 60 tokens (60 characters) under `lang/lexicons/es.json.gz` Spanish character-trigram log-likelihood: real = `-8.0561`, null = `-11.9189 +/- 0.5797` (max `-9.2808`), **`Z = +6.66`**, **`0/5000`** hits (`p < 0.0002`).
 
 ## Transcription doubts
-- **L4 (`12 88 20 80 88 13`, `Galean[a]`)** — clearly 6 tokens on p. 28; clerk omitted final `88` (`a`).
-- **L5 (`25 17 86 80`, `sob[r]e`)** — clearly 4 tokens on p. 28; clerk omitted `23` (`r`).
+- **L4 (`12 88 20 80 88 13`)** - read: `Galean[a]`; checked: image, decode; clearly 6 tokens on p. 28, the clerk omitted the final `88` (`a`).
+- **L5 (`25 17 86 80`)** - read: `sob[r]e`; checked: image, decode; clearly 4 tokens on p. 28, the clerk omitted `23` (`r`).
 
 ## Remaining gaps
 - None; all 60 tokens are mapped and all 9 cipher words are read in full context.

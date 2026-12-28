@@ -1,6 +1,6 @@
 # cabanas1869: Colonel Lorenzo Cabañas, San Fernando, to General Mariano Escobedo, two letters in a private step-of-3 cipher, June–July 1869 (Catalogue #13035)
 
-Status: **read** (153 of 156 cipher words = **98.1%** exact; 825 of 828 cipher tokens = **99.6%** exact with 3 single-token scribe slips bracketed; 5,000-trial Spanish character-trigram permutation control: `Z = +18.40`, `0/5000` random keys match or beat the real key).
+Status: **read** (182 of 185 cipher words = **98.4%** exact; 825 of 828 cipher tokens = **99.6%** exact with 3 single-token scribe slips bracketed; 5,000-trial Spanish character-trigram permutation control: `Z = +18.40`, `0/5000` random keys match or beat the real key).
 
 **Not a first break (`first_break: false`).** Daniel Bourdeau (23 December 2026) recovered this key from the ciphertext and noted a draft reading in `research/hunt_2026-12-23/mexico2/held.json`. The work in this folder was done without it.
 
@@ -24,7 +24,7 @@ Status: **read** (153 of 156 cipher words = **98.1%** exact; 825 of 828 cipher t
 - 5,000 random permutations of the 23 plaintext values in `key.tsv` evaluated on all 828 tokens under Spanish character-trigram log-likelihood (`embedded_es_corpus`): real = `-9.0904`, null = `-9.8012 ± 0.0386` (max `-9.5873`), **`Z = +18.40`**, **`0/5000`** hits (`p < 0.00020`).
 
 ## Transcription doubts
-- **L3, tokens 1 & 21 (`v4 p. 29`):** Left margin clips the tens digit of `24` and `54`, leaving `4` visible; context (*hace cuatro noches están viniendo*) fixes both unambiguously.
+- **L3, tokens 1 and 21 (vol. 4 p. 29)** - read: `24` and `54`; checked: image, decode; the left margin clips the tens digit and leaves `4` visible; the sense (*hace cuatro noches están viniendo*) fixes both.
 
 ## Remaining gaps
 - None; all 828 tokens across both letters are decoded.

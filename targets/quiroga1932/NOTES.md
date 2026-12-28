@@ -20,6 +20,10 @@ All 31 cipher runs (307 two-digit groups across two sheets) were decoded under t
 ## Historical context
 Undersecretary of War Gen. Pablo Quiroga forwards to War Secretary Calles a report from Veracruz Operations Headquarters detailing the summary court-martial and sentences of rebel leaders captured in the Coscomatepec–Tepatlaxco–Icaxtla district.
 
+## Transcription doubts
+
+- one number near the end of R06 (25 or 23) - read: *co[nd]enó*, open either way; checked: image, decode; the figure is faint.
+
 ## Remaining gaps
 - [se], co[nd]enó, gav[i]lla, Romual[d]o, M[a]ría, [en], a[r]mas - blocker: no-key-material; one or two letters each; the figures on the sheet do not give the word
 

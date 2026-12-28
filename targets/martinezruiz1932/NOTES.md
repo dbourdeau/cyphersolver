@@ -15,6 +15,10 @@ All 176 enciphered two-digit numbers across 14 runs were decoded under the War M
 ## Historical context
 Garrison commander Gen. Ezequiel Martínez Ruiz in Nogales protests to War Secretary Calles against the humiliating manner of his dismissal, asking for another post (noting that the Agua Prieta garrison is vacant) to prove his loyalty as an old revolutionary.
 
+## Transcription doubts
+
+- none: all 176 numbers were compared with the scan in the review, with no difference; the slips stand on the sheet.
+
 ## Remaining gaps
 - ust[e]d, sorprendi[do], r[e]volucionario, guar[n]ición, re[c]to - blocker: no-key-material; one or two letters each; the figures on the sheet are clear and do not give the word
 

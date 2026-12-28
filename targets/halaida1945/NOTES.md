@@ -18,9 +18,9 @@
 A weapons and ammunition return for UPA sub-unit **Halaida II** as of 21 November 1945 (billet 22 November 1945). Stripping the first and last dummy digits from the 19 columns yields the unit's real armament: 5 Russian light machine guns, 1 German machine gun, 13 Russian rifles, `[?]` German rifles (stained middle digit), 10 PPSh and 2 PPD submachine guns, 6 pistols, 2,850 rounds of Russian ammunition, 2,190 rounds of German ammunition, 1,920 rounds of submachine-gun (Schmeisser) ammunition, 11 defensive and 17 offensive grenades, 1 ten-round semi-automatic rifle (SVT), 1 flare pistol, 8 flares, 12 entrenching shovels, 1 bayonet, 5 compasses, and 1 pair of binoculars.
 
 ## Transcription doubts
-- `амуні[ц]ія` (C10): 2x rotated crop shows `2/4` (`у`) instead of `12/4` (`ц`), a clear scribal omission of the leading `1` (C08 and C09 both write `12/4`). Checked: image, decode.
-- `обор[он]ні` (C11): physical tear on the paper fold removes two fractions between `2/1` (`р`) and `1/7 3/2` (`ні`). Checked: image, decode.
-- Column 4 raw figure (`1[?]9`): a dark brown stain obscures the middle digit(s) of the German rifles count. Checked: image.
+- `амуні[ц]ія` (C10) - read: `2/4` (`у`) where `12/4` (`ц`) is wanted; checked: image (2x rotated crop), decode; a slip of the writer, who left out the leading `1` (C08 and C09 both write `12/4`).
+- `обор[он]ні` (C11) - read: two fractions lost in a tear on the fold between `2/1` (`р`) and `1/7 3/2` (`ні`); checked: image, decode.
+- Column 4 raw figure (`1[?]9`) - read: the middle digit(s) of the German rifles count lie under a dark brown stain; checked: image, decode (a plain figure, the key does not help).
 
 ## Remaining gaps
 

@@ -1,6 +1,6 @@
 # larranaga1869: Gen. Manuel Larrañaga and Gen. Mariano Escobedo to the Minister of War, June 1869 – 11 January 1870 (Catalogue #13019)
 
-Status: **read in part, open avenues** (156 of 173 cipher words = 90.2% exact; 17 words have a corrected or supplied letter; 872 of 879 cipher tokens have a value; 5,000-trial Spanish trigram permutation control: `Z = +8.53`, `0/5000`).
+Status: **read in part, open avenues** (153 of 173 cipher words = 88.4% exact; 20 words have a corrected, supplied or extra letter (`replay.json` counts 17, without `ca[f]ballos`, `rest[h]stablecer` and the stray `[teue]`); 872 of 879 cipher tokens have a value; 5,000-trial Spanish trigram permutation control: `Z = +8.53`, `0/5000`).
 
 **Same key as `monroy1869`** (catalogue 13036; 21 of 21 shared values). One key, one entry: the two folders belong together.
 
@@ -23,11 +23,11 @@ Status: **read in part, open avenues** (156 of 173 cipher words = 90.2% exact; 1
 - 5,000 random permutations of the 27 plaintext values in `key.tsv` evaluated on the 872 mapped tokens (873 characters) under `es.json.gz` Spanish character-trigram log-likelihood: real = `-8.0252`, null = `-12.2365 +/- 0.4939` (max `-10.3317`), **`Z = +8.53`**, **`0/5000`** hits (`p < 0.0002`).
 
 ## Transcription doubts
-- **Unmapped telegraphist slips (7 tokens across 6 distinct numbers):** `59` for `57=o` in L1 (`apresad[o]`) and L2 (`sid[o]`); `70` for `73=n` in L1 (`u[n]a`); `46` for `44=d` in L7 (`or[d]en`); `11` for `32=a` in L10 (`confi[a]ndo`); `14` for `18=q` in L11 (`[q]ue`); and `72` for `73=n` in L12 (`dispo[n]ible`). All seven are clearly written on the sheets, left unmapped in `key.tsv`, and bracketed in `reading.md`.
-- **Mapped clerk slips & dittographies:** L1 `26=y` for `p` (`[p]or`); L6 `45=u/y` for `i` (`ve[i]nte`, slip `y` for `i`) and stray `33=f` (`ca[f]ballos`); L7 dittography `39 66 45 66` (`[teue]`), slip `rest[h]stablecer`, and `73=n` for `c` (`mu[c]hos`); L10 `38=t` for `18=q` (`en [q]ue`) and omitted `o` (`dispuest[o]`); L11 `set[e]ci[e]ntos`; L12 `cu[y]a`, `44=d` for `94=p` (`des[p]render`), and `r[u]mbo`; L13 `lleg[u]e`. All are faithfully transcribed and bracketed in `reading.md`.
+- **Unmapped telegraphist slips (7 tokens across 6 distinct numbers)** - read: `59` for `57=o` in L1 (`apresad[o]`) and L2 (`sid[o]`); `70` for `73=n` in L1 (`u[n]a`), `46` for `44=d` in L7 (`or[d]en`), `11` for `32=a` in L10 (`confi[a]ndo`), `14` for `18=q` in L11 (`[q]ue`) and `72` for `73=n` in L12 (`dispo[n]ible`); checked: image, decode, transcription; clearly written on the sheets, left unmapped in `key.tsv`, bracketed in `reading.md`.
+- **Mapped clerk slips and dittographies** - read: L1 `26=y` for `p` (`[p]or`); L6 `45=u/y` for `i` (`ve[i]nte`, slip `y` for `i`) and stray `33=f` (`ca[f]ballos`); L7 dittography `39 66 45 66` (`[teue]`), slip `rest[h]stablecer`, and `73=n` for `c` (`mu[c]hos`); L10 `38=t` for `18=q` (`en [q]ue`) and omitted `o` (`dispuest[o]`); L11 `set[e]ci[e]ntos`; L12 `cu[y]a`, `44=d` for `94=p` (`des[p]render`), and `r[u]mbo`; L13 `lleg[u]e`; checked: image, decode, transcription; faithfully transcribed and bracketed in `reading.md`.
 
 ## Remaining gaps
-- 17 words with a telegraphist's slip - blocker: workable; listed under Transcription doubts; a second copy could settle them
+- 20 words with a telegraphist's slip - blocker: workable; listed under Transcription doubts; a second copy could settle them
 
 ## Escalation
 - [x] siblings: the other telegrams of the same key and file are in this folder or in the folder named above.

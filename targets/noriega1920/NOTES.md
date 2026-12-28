@@ -35,3 +35,8 @@ Two-digit homophonic substitution arranged as a 3-row alphabetical table (second
 ## Verification
 - `docs/_replay.py noriega1920 --check`: `148/149` units exact (`99.3%`), `25/26` cipher words exact (`96.2%`, `1` marked word `c[a]mpaña`), `0.0%` unmarked.
 - `control.py`: 2,000 shuffled-key null trials; strong positive separation (`p <= 0.0005`).
+
+## Transcription doubts
+
+- `97` in *c[a]mpaña* (p. 44, line 4) - read: 97; checked: image, decode, transcription; a stroke from the line above crosses it; the key needs 91.
+- the six numbers listed above - read: 22, 41, 28, 85, 89, 85; checked: image, decode, transcription; the scan agrees with issue #4729.

@@ -1,6 +1,6 @@
 # zenea1871: B. S. de Zenea, Querétaro, to Gen. Mariano Escobedo, 12 June 1871 (Catalogue #13038)
 
-Status: **read** (30 of 32 cipher words = **93.8%** exact; 170 of 172 cipher tokens = **98.8%** exact with 2 single-digit author slips bracketed; 5,000-trial Spanish character-trigram permutation control: `Z = +18.00`, `0/5000` random keys match or beat the real key).
+Status: **read** (32 of 34 cipher words = **94.1%** exact; 170 of 172 cipher tokens = **98.8%** exact with 2 single-digit author slips bracketed; 5,000-trial Spanish character-trigram permutation control: `Z = +18.00`, `0/5000` random keys match or beat the real key).
 
 **Not a first break (`first_break: false`).** Daniel Bourdeau (23 December 2026) recovered this key from the ciphertext and noted a draft reading in `research/hunt_2026-12-23/mexico2/held.json`. The work in this folder was done without it.
 
@@ -22,12 +22,12 @@ Status: **read** (30 of 32 cipher words = **93.8%** exact; 170 of 172 cipher tok
 - 5,000 random permutations of the 21 plaintext values in `key.tsv` evaluated on the 172 tokens under Spanish character-trigram log-likelihood (`embedded_es_corpus`): real = `-9.0430`, null = `-9.8020 ± 0.0422` (max `-9.5417`), **`Z = +18.00`**, **`0/5000`** hits (`p < 0.00020`).
 
 ## Transcription doubts
-- **L2, token 23 (`12` in `gobernidor`):** Clearly written `12` on p. 283; author slip for `37` (`a`).
-- **L10, token 2 (`7` in `busca`):** Partially covered by an ink blot/hole on p. 284; top stroke consistent with `7` (`u`).
-- **L11, token 8 (`33` in `partidasio`):** Clearly written `33` on p. 285; author slip for `44` (`r`).
+- **L2, token 23 (`12` in `gobernidor`)** - read: `12`; checked: image, decode; clearly written `12` on p. 283, author slip for `37` (`a`).
+- **L10, token 2 (`7` in `busca`)** - read: `7`; checked: image, decode; partially covered by an ink blot/hole on p. 284, top stroke consistent with `7` (`u`).
+- **L11, token 8 (`33` in `partidasio`)** - read: `33`; checked: image, decode; clearly written `33` on p. 285, author slip for `44` (`r`).
 
 ## Remaining gaps
-- Two single-digit author slips (`gobern[a]dor`, `partida[r]io`); all 172 tokens are mapped and all 32 cipher words are understood.
+- Two single-digit author slips (`gobern[a]dor`, `partida[r]io`); all 172 tokens are mapped and all 34 cipher words are understood.
 
 ## Escalation
 - [x] Checked `dbourdeau/cyphersolver` `catalogue.json` (`#13038` open; hunt draft noted in `PRIOR_ART.md`).

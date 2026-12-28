@@ -22,6 +22,10 @@ Status: **read in part, open avenues** (63 of 71 cipher words = 88.7% exact; 8 w
 - **L9 (`n`=`g` in `Ta[m]pico`):** Missing tilde on `ñ`=`m`.
 - **L12 (`á` in `que á v g y f g b x?`):** Cipher `a`=`c` of `continúe`, given an acute accent by the receiving telegraph clerk who mistook it for the clear Spanish preposition *á*.
 
+## Transcription doubts
+- The eight words listed under "Clerk Slips & Transcription Doubts" - read: `tomada[s]`, `[q]ue`, `par[a la]`, `[vapor otra]`, `e[n]`, `Ta[m]pico`; checked: image, decode; the slips stand on the forms in the contributor's transcription; the review compared pp. 210 and 233 (all signs equal) and did not compare p. 229.
+- **L12, the `á` before `v g y f g b x`** - read: cipher `a` = `c` of *continúe*; checked: image, decode; the receiving clerk gave it an accent, as if it were the clear word *á*.
+
 ## Statistical Control (`control.py`)
 - 5,000 random permutations of the 22 plaintext values in `key.tsv` evaluated on the 315 mapped tokens of `#13033`: real = `-9.1713`, null = `-9.8072 ± 0.0409` (max `-9.5659`), **`Z = +15.53`**, **`0/5000`** (`p < 0.00020`).
 

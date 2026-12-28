@@ -66,7 +66,7 @@
 <dt>The cipher</dt><dd>A lower-case monoalphabetic substitution, 20 cipher letters; W is written as two v; r stands for h and for t.</dd>
 <dt>How it was read</dt><dd>Annealing with Spanish 4-grams on the 216 letters, guided by the clear words around them, then four rare letters set by hand. A key frozen on the cipher words of lines 1-6 read 110 of the 112 letters of lines 7-13 correctly, none wrong.</dd>
 <dt>What it says</dt><dd>&ldquo;Se&ntilde;or Long, jefe secci&oacute;n asuntos latino-americanos departamento estado&rdquo; (identified as Boaz W. Long by the contributor, not by the telegram) came from Washington to see De la Barra, surely sent by Wilson and Bryan; if formally invited he will confer with them, otherwise he sails for Europe; the ministry is to set out the case for immediate recognition.</dd>
-<dt>Still open</dt><dd>Three words carry a marked repair (vv for W twice, rr for y in Bryan), so the strict share is 88.9%, under the 95% bar. s = x and l = f rest on one word each. The freezing order rests on the contributor&rsquo;s record.</dd>
+<dt>Still open</dt><dd>Three words carry a marked repair (vv for W twice, rr for y in Bryan), so the strict share is 88.9%, under the 95% bar. A second telegram in the same key also writes y as rr. The freezing order rests on the contributor&rsquo;s record.</dd>
 <dt>Credit</dt><dd>Transcription, solve and reading by WAINUT with AI language-model agents, from the CEHM images; no human palaeographer checked the text. The project re-ran the scripts, ran its own controls and compared the pencil copy with the transcription (groups compared on the images; the number of letters compared was not recorded).</dd>
 </dl></div>
 
@@ -75,7 +75,7 @@
 <figure data-credit="CEHM-Carso, Fondo X-1, X-1.4.310.1, image 0001, via the CEHM viewer (visor.cehm.org.mx)"><img src="delabarra1913_lead.jpg" srcset="thumbs/delabarra1913_lead-480.webp 480w, thumbs/delabarra1913_lead-800.webp 800w, delabarra1913_lead.jpg 1100w" sizes="(max-width: 1000px) 100vw, 940px" width="1100" height="1048" alt="Handwritten telegram text in pencil, some words in clear Spanish and some in cipher, signed Delabarra" loading="lazy"><figcaption>The pencil copy: cipher words (&ldquo;bizp&rdquo;, &ldquo;muhheiz&rdquo;) alternate with clear words (&ldquo;Se&ntilde;or&rdquo;, &ldquo;jefe&rdquo;, &ldquo;ayer&rdquo;, &ldquo;manif&eacute;stele&rdquo;). <span class="credit">Image: CEHM-Carso, Fondo X-1, X-1.4.310.1, image 0001, via the CEHM viewer (visor.cehm.org.mx).</span></figcaption></figure>
 
 <h2 id="key"><span class="num">02</span> The key</h2>
-<p>A one-to-one letter substitution with three oddities: W has no letter and is written as two v (qq in <i>Washington</i> and <i>Wilson</i>); r stands for h in <i>Washington</i> and for t in <i>latino</i> and <i>reconocimiento</i>, while n is t in nine other places; and rr stands for the y of <i>Bryan</i>, a repair that has no second place to test. The fonds&rsquo; key sheet X-1.5.466.1 was tried both ways and reads no Spanish; the key of the 1912 &ldquo;Mundic&rdquo; telegrams (<a href="mundic1912.html">its own page</a>) is a different one.</p>
+<p>A one-to-one letter substitution with three oddities: W has no letter and is written as two v (qq in <i>Washington</i> and <i>Wilson</i>); r stands for h in <i>Washington</i> and for t in <i>latino</i> and <i>reconocimiento</i>, while n is t in nine other places; and rr stands for the y of <i>Bryan</i>. Carlos Pereyra&rsquo;s telegram to F&eacute;lix D&iacute;az of 28 July 1913 is in the same key, and its <i>mayor</i> has rr for y too (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/pereyra1913">targets/pereyra1913</a>, by Feng-Yi (Hamilton) Wang). The fonds&rsquo; key sheet X-1.5.466.1 was tried both ways and reads no Spanish; the key of the 1912 &ldquo;Mundic&rdquo; telegrams (<a href="mundic1912.html">its own page</a>) is a different one.</p>
 <figure class="creveal" data-src="reveal/delabarra1913.json"></figure>
 
 <h2 id="test"><span class="num">03</span> The test</h2>
@@ -89,8 +89,9 @@
 
 <h2 id="open"><span class="num">05</span> What remains uncertain</h2>
 <ul>
-<li>Bryan: the group <span translate="no">xgrroz</span> gives b-r-r-r-a-n; rr for y has no support (no other y in the telegram) and the typed copy has the same letters, so it is the encoder&rsquo;s own spelling; marked as a repair (too short to test).</li>
-<li>s = x (<i>pr&oacute;ximo</i>) and l = f (<i>conferenciar</i>) each rest on one word (too short).</li>
+<li>Bryan: the group <span translate="no">xgrroz</span> gives b-r-r-r-a-n. The Pereyra telegram, in the same key, spells <i>mayor</i> with rr, so rr for y is the way this key writes the letter. The word still counts as a marked repair.</li>
+<li>W written as two v, in <i>Washington</i> and <i>Wilson</i>, is a marked repair: neither telegram has another W.</li>
+<li>s = x (<i>pr&oacute;ximo</i>) and l = f (<i>conferenciar</i>) rest on one word each here. The Pereyra telegram has the same values, in <i>M&eacute;xico</i> and <i>California</i>.</li>
 <li>The typed copy was fetched at the integration and not compared letter by letter; the pencil copy was compared line by line on the images and the groups agree (the number of letters compared was not recorded). A second AI reader checked all 7 typed lines and pencil lines 3, 6, 7 and 13 and found no difference.</li>
 <li>The archive&rsquo;s own catalogue summary of the item was not compared with the reading. No decipherment is on either copy; the contributor&rsquo;s search of the literature (Foreign Relations of the United States 1913 and press on De la Barra&rsquo;s journey) found nothing on this telegram.</li>
 </ul>

@@ -50,3 +50,8 @@ This project recovered most of the key on 22 December 2026 from the letter itsel
 ## Credit
 
 Vincent Johansson, with Google Gemini (issue #4768, MIT licence): transcription, the rest of the key, text and translation. This project: find, most of the key, draft. No person has checked the reading. The scan is not licensed with this folder.
+
+## Transcription doubts
+
+- `0/` (f. 72r line 7) - read: a crossed zero, no value; checked: image, decode; one sign, seen once.
+- `73`, `18`, `13¨`, `57¨`, `9`, `20`, `68` - read: as written, each without its mark or with a wrong one; checked: image, decode; the contributor looked at the seven at full size, and the reading marks the changed letters.

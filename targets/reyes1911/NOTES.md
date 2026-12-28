@@ -20,8 +20,12 @@ Status: read in part. 83 of 88 cipher words fit the key (94.3%). One figure stan
   - `8`: h, q
   - `9`: i, r
   - `0`: j, rr
-- **Extent**: 389 ciphertext digits across 31 interspersed runs on 3 handwritten sheets.
+- **Extent**: 454 ciphertext digits in 37 runs between clear words on 3 handwritten sheets (counted in transcription.txt, 28 December 2026).
 - **Historical context**: Written during the early Madero uprising in western Chihuahua (Chínipas and Témoris, January 1911), reporting the detention of National Guard officer Teodoro López and suspected complicity of Judge Pedro Ortiz.
+
+## Transcription doubts
+
+- 129111411 (*atrasadas*), 8176 (*hago*), 2564596 (*Teod[o]ro*) - read: as given; checked: image, decode; three numbers copied wrong at first and corrected from the scan (PDF pp. 18-20) in the review of PR #4741.
 
 ## Remaining gaps
 

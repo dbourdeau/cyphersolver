@@ -1,6 +1,6 @@
 # monroy1869: Y. J. Monroy, Linares, two messages in the "cifra del N." to Gen. Escobedo and Lic. Joaquín M. Escoto, 7 October 1869 (Catalogue #13036)
 
-Status: **read** (36 of 36 cipher words = **100.0%** exact; 171 of 171 cipher tokens = **100.0%** decoded verbatim with zero slips and zero holes; 5,000-trial Spanish character-trigram permutation control: `Z = +13.65`, `0/5000` random keys match or beat the real key).
+Status: **read** (39 of 39 cipher words = **100.0%** exact; 171 of 171 cipher tokens = **100.0%** decoded verbatim with zero slips and zero holes; 5,000-trial Spanish character-trigram permutation control: `Z = +13.65`, `0/5000` random keys match or beat the real key).
 
 **Not a first break (`first_break: false`).** Daniel Bourdeau (23 December 2026) recovered this key from the ciphertext and noted a draft reading in `research/hunt_2026-12-23/mexico2/held.json`. The work in this folder was done without it.
 
@@ -21,7 +21,7 @@ Status: **read** (36 of 36 cipher words = **100.0%** exact; 171 of 171 cipher to
 - None. Two small ink cancellations by the scribe on p. 136 (immediately before `44.57.27.48.32` = *Doria* and before `86.32.12.48` = *y así*) are clearly struck through and omitted.
 
 ## Remaining gaps
-- None; all 171 tokens (36 cipher words) are read verbatim. Rare Spanish letters (`k, ñ, v, w, x, z`) do not occur in these two messages.
+- None; all 171 tokens (39 cipher words) are read verbatim. Rare Spanish letters (`k, ñ, v, w, x, z`) do not occur in these two messages.
 
 ## Escalation
 - [x] Checked `dbourdeau/cyphersolver` `catalogue.json` (`#13036` open; hunt draft noted in `PRIOR_ART.md`).

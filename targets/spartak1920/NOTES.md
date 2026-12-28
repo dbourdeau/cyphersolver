@@ -48,7 +48,7 @@ Made by the contributor, not made again: the readable passages score better on a
 
 - 65.6, 78881 or 75881 - read: 78881; checked: image, decode (*января*)
 - 56.1, 68272: a 2 written over the line - read: 68272; checked: image, decode (*не ме д*)
-- 65.3 to 65.5, 1879 and 7, underlined with a wavy line - read: not used; checked: image; uncertain already for the receiving station
+- 65.3 to 65.5, 1879 and 7, underlined with a wavy line - read: not used; checked: image, decode (a number of four figures and a single figure do not fit the pairs); uncertain already for the receiving station
 
 ## Remaining gaps
 

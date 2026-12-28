@@ -4,7 +4,7 @@
 
 > Linares, October 7, 1869.
 > General Escobedo, San Luis Potosí or wherever he may be.
-> Only today at 5 in the afternoon have I just received your message dated the 23rd of last month; I communicated it immediately to Señor Benítez. *(cipher of the N.)* **[He] spoke with the doctor who leaves at dawn**, and he instructs me to tell you that **I informed him how the sick man is doing**, for which purpose a special courier remains waiting in Matehuala. Around here there is nothing new to report.
+> Only today at 5 in the afternoon have I just received your message dated the 23rd of last month; I communicated it immediately to Señor Benítez. *(cipher of the N.)* **[He] spoke with the doctor who leaves at dawn**, and he instructs me to tell you to **let him know how the sick man is doing**, for which purpose a special courier remains waiting in Matehuala. Around here there is nothing new to report.
 > Your subordinate, Y. J. Monroy.
 
 ## Message 2 — to Lic. Joaquín M. Escoto (Mexico City)

@@ -52,7 +52,7 @@ Made by the contributor, not made again: on the numbers shuffled three times the
 
 ## Transcription doubts
 
-- exp. 225 p. 81: 76 stands between two pen marks before 54; it may be struck out.
+- 76 before 54 (exp. 225 p. 81) - read: not read, *habe[r]* stands open; checked: image, decode; it stands between two pen marks and may be struck out.
 
 ## Remaining gaps
 

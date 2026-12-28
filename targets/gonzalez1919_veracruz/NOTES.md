@@ -47,7 +47,7 @@ Made by the contributor, not made again: a key found from the first three runs o
 
 ## Transcription doubts
 
-- none marked.
+- none: all 132 numbers were compared with the scan in the review, with no difference and no doubtful figure.
 
 ## Remaining gaps
 

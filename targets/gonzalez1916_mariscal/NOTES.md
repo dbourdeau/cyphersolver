@@ -30,3 +30,7 @@ General Pablo González informs General Silvestre G. Mariscal in Guerrero that b
 ## Verification
 - `docs/_replay.py gonzalez1916_mariscal --check`: `90/90` units exact (`100.0%`), `20/20` cipher words exact (`100.0%`), `0.0%` unmarked.
 - `control.py`: 2,000 shuffled-key null trials; strong positive separation (`p <= 0.0005`).
+
+## Transcription doubts
+
+- none: all 90 numbers on PDF p. 50 were compared with the scan by an AI agent (review of PR #4650); no difference.

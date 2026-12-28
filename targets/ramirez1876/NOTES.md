@@ -5,7 +5,7 @@ Key state: recovered.
 
 Catalogue 13026. Transcription, key and reading by Tarruck Wheeler with Claude (issue #4766, 28 December 2026, CC BY 4.0).
 
-**Not a first break (`first_break: false`).** Daniel Bourdeau recovered this key on 23 December 2026 and noted a draft reading of some lines (`research/hunt_2026-12-23/mexico4/held.json`). Tarruck Wheeler had seen the two lines quoted in the catalogue, worked out the values from the scans, and then compared them with the project's list: they agree. The telegram of 30 April had not been run before.
+**Not a first break (`first_break: false`).** Daniel Bourdeau recovered this key on 21 and 23 December 2026 and noted a draft reading of some lines (`research/hunt_2026-12-21/digital/held.json`, `research/hunt_2026-12-23/mexico4/held.json`). Tarruck Wheeler had seen the two lines quoted in the catalogue, worked out the values from the scans, and then compared them with the project's list: they agree. The telegram of 30 April had not been run before.
 
 ## Sources
 

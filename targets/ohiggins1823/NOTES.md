@@ -17,6 +17,11 @@ A simple monoalphabetic even-numbered substitution in alphabetical order over th
 - **P2:** `54, 24. 16. 38. 24. 56` -> **reales** (6/6 exact).
 - **P3:** `50. 48. 54. 42. 32. 58. 16. 22. 66. 38. 16. 48. 58. 54, 16. 38. 16. 58. 48. 42. 16. 54. 24... 50. 16. 54 16.. 42. 32. 62, 32, 16. 28. 24...` -> **por mitad y la otra la tomaré... para mi viage...** (34/34 exact!).
 
+## Transcription doubts
+
+- `36` in the first passage (print, p. 522) - read: 36; checked: image, decode, transcription; so printed; the rule needs 56 = *s*. Whether the letter itself has 36 or 56 was not seen.
+- 30 or 50, 34 or 24 in the machine text of the print - read: 50 and 24; checked: image, decode, transcription; both copies (PRs #4657 and #4680) agree.
+
 ## Remaining gaps
 - The third number of P1 is printed 36 where the rule wants 56 - blocker: needs-physical-access (the original letter was not seen).
 - The compilation *San Martín, su correspondencia* was not checked - blocker: not-attempted.

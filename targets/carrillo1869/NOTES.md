@@ -62,6 +62,11 @@ Under the strict replay count (`29` holes, `173/202 = 85.6%`), the state is **`r
 - **`esto` on sheet (Telegram 5, `10846 p. 18`):** The clear text reads *esto* before `noc[h]e` where the sense requires *esta noche*; recorded as `esto [sic: esta]` in `reading.md`.
 - **Interlinear insertion:** On `10846_p10` line 9 (L6), a caret `^67-27-` inserts `la` (`67 27`) into `de la ley`.
 
+## Transcription doubts
+
+- `49` (`10846` p. 10, line 5, first number) - read: 49; checked: image, decode, transcription; the first figure is overwritten, 1 or 4; the key needs 19 = *m*. Left open.
+- the six numbers where Brice Dudout's copy differed at first - read: as in transcription.txt; checked: image, decode, transcription; settled on the page scans (PR #4734).
+
 ## Remaining gaps
 - **29 bracket-marked words across the 8 telegrams (`173/202 = 85.6%` exact, blocker: workable):** Every cipher span is read in full in sense, but 29 words contain telegraph-transmission or clerk slips on the fair copies (23 single-token one-digit slips + 6 multi-digit/transposition/omission/garble errors, listed above). No further cipher tokens remain undeciphered; all 29 spots have been verified on zoomed crops of the Memórica scans and independently collated against Brice Dudout's transcription.
 

@@ -168,13 +168,13 @@
       "total": 4,
       "tokens_open": 9
     },
-    "fraction_read": 0.8889,
+    "fraction_read": 0.8333,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "docs/_replay.py over reading.md: 48 of 54 cipher words exact, 6 with a corrected letter; 4 three-digit person codes counted in codes_open.",
+    "fraction_read_source": "reading.md: 45 of 54 cipher words exact, 9 with a wrong, missing or extra letter (replay.json counts 48, taking three extra letters as spelling); 4 three-digit person codes counted in codes_open.",
     "gaps": [
       {
-        "item": "6 words with a corrected letter (proffer, prejuditial, charitable, Sackvill, there, ripe)",
+        "item": "9 words with a wrong, missing or extra letter (proffer, prejuditial, charitable, Sackvill, there, ripe, reaceave, parilament, sheddding)",
         "blocker": "needs-physical-access",
         "detail": "Slips of the 1742 print or of the letter; the manuscript in the Bodleian would show which."
       },
@@ -199,10 +199,10 @@
         "translation": "translation.md",
         "language": "English",
         "state": "read in part",
-        "read_share": 0.8889,
+        "read_share": 0.8333,
         "cipher_words": 54,
-        "holes": 6,
-        "reading_review": {"grade": "A", "by": "PR review of #4666 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Decrypted again with key.tsv and compared with pp. 352-353 of the print: the numbers of R05 to R44 are equal. 48 of 54 words exact, six with a corrected letter. Each word fits the English sentence around it."},
+        "holes": 9,
+        "reading_review": {"grade": "A", "by": "PR review of #4666 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Decrypted again with key.tsv and compared with pp. 352-353 of the print: the numbers of R05 to R44 are equal. 45 of 54 words exact, nine with a wrong, missing or extra letter. Each word fits the English sentence around it."},
         "summary": "George Gerbier reports to his father Sir Balthazar Gerbier on failed approaches to London contacts wary of Parliament's order and the Anglo-Dutch treaty, lodging options at Bromley for his mother and sisters, warnings that Sir Balthazar's books make returning to England dangerous, and an urgent request for an allowance and notarized original copies of bonds to obtain a safe-conduct."
       }
     ]

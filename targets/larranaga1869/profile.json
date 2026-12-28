@@ -171,10 +171,10 @@
     "note": "Independent collation of all 7 telegrams (870/879 initial agreement), 9 sheet-verified token corrections, Gral Eguiluz reading in T7, and Narváez (2015) key/prior-work references"
    }
   ],
-  "fraction_read": 0.9017,
+  "fraction_read": 0.8844,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "156 of 173 cipher words exact with key.tsv; a word with a corrected or supplied letter counts as a hole.",
+  "fraction_read_source": "153 of 173 cipher words exact with key.tsv; a word with a corrected, supplied or extra letter counts as a hole (20).",
   "verification": [
    "statistical test",
    "historical consistency",
@@ -218,20 +218,20 @@
     "translation": "translation.md",
     "summary": "Seven telegrams from San Luis Potosí and Dolores (June 1869 – Jan 1870) reporting the arrest of Juan Bustamante, garrison unrest for lack of pay, insurgent movements in Moctezuma, local conspirators in San Luis Potosí, and General Escobedo's urgent assessment of General Rocha's isolated 700-man column.",
     "cipher_words": 173,
-    "holes": 17,
-    "read_share": 0.9017,
+    "holes": 20,
+    "read_share": 0.8844,
     "reading_review": {
      "grade": "A",
      "by": "PR review of #4721 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-28",
-     "note": "Decrypted again with key.tsv: 156 of 173 words exact. Continuous Spanish. The scans were compared by Brice Dudout (PR #4721), not again here."
+     "note": "Decrypted again with key.tsv: 153 of 173 words exact. Continuous Spanish. The scans were compared by Brice Dudout (PR #4721), not again here."
     }
    }
   ],
   "gaps": [
    {
-    "item": "17 words with a telegraphist's slip",
+    "item": "20 words with a telegraphist's slip",
     "blocker": "workable",
     "detail": "listed under Transcription doubts; a second copy could settle them"
    }

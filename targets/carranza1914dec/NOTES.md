@@ -15,3 +15,7 @@ Earlier key: Daniel Bourdeau recovered this key from the ciphertext on 27 Decemb
 - **Transcription:** 467 two-digit cipher numbers across 21 runs (47 distinct numbers), 467/467 mapped (100%).
 - **Mechanical replay:** `replay.py` reproduces the entire 4-page telegram with 0.0% unmarked differences (only 2 single-letter clerk slips: `completer` → `complet[a]r` and `viy` → `vi[o]`).
 - **Statistical control:** `control.py` runs 5,000 length-preserving random permutations of the 47 mapped codes in `key.tsv` against the `es-modern` character 4-gram LM.
+
+## Transcription doubts
+
+- none: the 447 numbers of pp. 286-288 were compared with the scan by an AI agent (review of PR #4705) and none differs; the 20 numbers of p. 289 were not compared, and both runs there make sense with the key.

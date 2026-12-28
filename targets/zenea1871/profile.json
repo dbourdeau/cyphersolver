@@ -96,7 +96,7 @@
     "repeat/pattern analysis",
     "frequency analysis"
    ],
-   "what": "Transcribed all 172 tokens across 13 cipher runs and recovered all 21 attested monoalphabetic key values (30/32 words exact, 2 single-digit author slips bracketed).",
+   "what": "Transcribed all 172 tokens across 13 cipher runs and recovered all 21 attested monoalphabetic key values (32/34 words exact, 2 single-digit author slips bracketed).",
    "result": "worked"
   },
   {
@@ -114,7 +114,7 @@
   "key": "recovered",
   "first_break": false,
   "method": "key recovered from ciphertext-only",
-  "method_basis": "All 172 tokens across 13 cipher passages decode to fluent Spanish (30/32 words exact, 2 single-digit author slips); 5,000-trial permutation control yields Z = +18.00 (0/5000).",
+  "method_basis": "All 172 tokens across 13 cipher passages decode to fluent Spanish (32/34 words exact, 2 single-digit author slips); 5,000-trial permutation control yields Z = +18.00 (0/5000).",
   "key_file": "key.tsv",
   "contribution": [
    "transcription",
@@ -141,10 +141,10 @@
     "note": "Recovered the key from the ciphertext and noted a draft reading on 23 December 2026."
    }
   ],
-  "fraction_read": 0.9375,
+  "fraction_read": 0.9412,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "30 of 32 cipher words exact; 2 words have single-digit author slips (gobern[a]dor, partida[r]io).",
+  "fraction_read_source": "32 of 34 cipher words exact; 2 words have single-digit author slips (gobern[a]dor, partida[r]io).",
   "verification": [
    "statistical test",
    "historical consistency"
@@ -185,16 +185,16 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "summary": "B. S. de Zenea writes from Querétaro on 12 June 1871 requesting financial aid (an order to Rubio), armed officers, and a letter from Escobedo to win over Múzquiz during the 1871 gubernatorial and presidential election contest.",
-    "cipher_words": 32,
+    "cipher_words": 34,
     "holes": 2,
-    "read_share": 0.9375,
+    "read_share": 0.9412,
     "floor_used": true,
     "reading_review": {
      "grade": "A",
      "by": "PR review of #4660 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-28",
-     "note": "Decrypted again with key.tsv and compared with the scan of vol. 7 p. 284 (all numbers equal). 30 of 32 words exact; two one-digit slips are bracketed. The words fit the clear text around them."
+     "note": "Decrypted again with key.tsv and compared with the scan of vol. 7 p. 284 (all numbers equal). 32 of 34 words exact; two one-digit slips are bracketed. The words fit the clear text around them."
     }
    }
   ]

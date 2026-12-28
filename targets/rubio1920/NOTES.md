@@ -34,6 +34,12 @@ Collapsing the 69 two-digit codes via the three row triples reduces the cipherte
 ## Historical Context
 Major Rubio at Chilapa reports directly to General Maycotte on Governor Francisco Figueroa's circular regarding the Sonora rising (compare `perez1920`, catalogue `#13015`, in the same expediente), stating that he asked the local volunteer chief to postpone making the text known to the towns to avoid public unrest while awaiting Maycotte's orders.
 
+## Transcription doubts
+
+- the blacked-out number between 71 and 65 (p. 53, line 5) - read: `??`; checked: image, decode, transcription; it cannot be seen; the sense needs *n* and then *en*.
+- the six places where the two copies differed - read: as in transcription.txt; checked: image, decode, transcription; the scan agrees with issue #4683.
+- the day in the date (17 or 18 April, in clear) - read: open; checked: image, decode; no cipher word settles it; the stamp has 17, and the 8 on the form is in darker ink.
+
 ## Remaining gaps
 
 - e[n], [d]e[f]ina, cono[c]er, [p]úblico, h[o]y, [je]fe (third time), co[n]ocimiento (second time) - blocker: no-key-material; wrong, missing or blacked-out numbers on the only copy; the sense gives the words.

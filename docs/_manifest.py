@@ -102,6 +102,11 @@ PAGES = [
          blurb='An unnamed sender at Estremoz asks the commander of Cavalry 1 at Elvas to bring men for an attack on &Eacute;vora, and to answer with a name. The code is a printed Portuguese book of 1890; its page rule came from a telegram of 1926 with the words written over the groups. 25 of 29 cipher words. The date is inferred. Contributed by Lance Skarada.',
          quote='&ldquo;com algumas for&ccedil;as que [&hellip;] ir&atilde;o atacar &Eacute;vora&rdquo;',
          rights='Text only: the scan (Museu da Presid&ecirc;ncia da Rep&uacute;blica, Lisbon) is linked, not reproduced; transcription, key, reading and translation by Lance Skarada (issue #4627, CC BY 4.0)'),
+    dict(slug='gonzalez1919_states', footer_date='December 2026', label='Pablo Gonz&aacute;lez, four state keys 1919', year='March to September 1919', y=1919.46, place='Cuautla, Puebla and Tacubaya', st='solved', stt='key recovered from the ciphertext alone',
+         title='General Pablo Gonz&aacute;lez&rsquo;s headquarters, four keys named after states, 1919',
+         blurb='Six part-cipher telegrams of 1919 in keys called Sonora, Veracruz, Durango and Tabasco: machine gunners without pay, a train for 200 horses, a dead rebel leader, and an escort for three cars of explosives. Each key was recovered from its own numbers; 74 of 79 cipher words. Contributed by Tarruck Wheeler.',
+         quote='&ldquo;nunca han ministradole forajes&rdquo;',
+         rights='Text only: the SEDENA scans (Mem&oacute;rica M&eacute;xico) are linked, not reproduced; transcriptions, keys and readings by Tarruck Wheeler, CC BY 4.0'),
     dict(slug='bushire1918', footer_date='December 2026', label='Bushire telegram 1918', year='18 October 1918', y=1918.8, place='Bushire &rarr; Bahrain', st='solved', stt='key recovered from the ciphertext alone',
          title='Bushire to Bahrain, telegram 1421, 18 October 1918',
          blurb='Thirteen strange words turn out to be plain English, written from the last letter to the first: someone is trying to get hold of Howson&rsquo;s ciphers. 30 of 30 words; the office in Bahrain had deciphered it the next day. Contributed by Andrew Beling.',
@@ -3369,6 +3374,51 @@ PAGES = [
          blurb='BnF fr. 3854 no. 43, a syllabic number code whose contemporary interlinear decipherment omits the first twelve lines. The key was rebuilt from about 3,300 of the clerk&rsquo;s glosses and those 264 groups were deciphered: Conti to his envoy with the Archduke, the day after the Rueil conference opened. 3,300 of 3,367 groups have a value or are nulls.',
          quote='&ldquo;d&egrave;s le moment qu&rsquo;il entrera en France, cette conf&eacute;rence se rompra&rdquo;',
          rights='Manuscript images: Biblioth&egrave;que nationale de France'),
+    dict(slug='larranaga1869', footer_date='December 2026', label='Larra&ntilde;aga&rsquo;s cipher 1869&ndash;70', year='June 1869 to January 1870', y=1869.48, place='San Luis Potos&iacute; &rarr; Mexico City', st='partial', stt='known key, telegrams partial',
+         title='General Larra&ntilde;aga&rsquo;s cipher, 1869&ndash;1870',
+         blurb='Unpaid troops, arrests at San Luis Potos&iacute;, and General Escobedo&rsquo;s surprise that no soldiers are at hand: seven telegrams and two private messages in one number cipher. Roberto Narv&aacute;ez printed its table in 2015. Contributed by Feng-Yi (Hamilton) Wang.',
+         quote='With surprise I have seen that in this direction there is no force available',
+         rights='Text only: the scans (AHSEDENA, on Mem&oacute;rica M&eacute;xico, educational and non-commercial use) are linked, not reproduced; transcription, key, reading and translation by Feng-Yi (Hamilton) Wang, with Gemini (PRs #4721 and #4659); key table printed by Roberto Narv&aacute;ez (2015)'),
+    dict(slug='rocha1871', footer_date='December 2026', label='Rocha to Mej&iacute;a 1871', year='April and June 1871', y=1871.31, place='San Luis Potos&iacute; and Pueblo Viejo &rarr; Mexico City', st='solved', stt='key recovered from the ciphertext',
+         title='General Rocha to the Minister of War, 1871',
+         blurb='&ldquo;Tomorrow at dawn I launch the assault.&rdquo; Two short telegrams of General S&oacute;stenes Rocha, on a forced loan at Galeana and on the attack before Tampico, share one number cipher. Contributed by Feng-Yi (Hamilton) Wang.',
+         quote='Tomorrow at dawn I launch the assault',
+         rights='Text only: the scans (AHSEDENA, on Mem&oacute;rica M&eacute;xico, educational and non-commercial use) are linked, not reproduced; transcription, key, reading and translation by Feng-Yi (Hamilton) Wang, with Gemini (PRs #4668 and #4669)'),
+    dict(slug='cueto1876', footer_date='December 2026', label='Cueto on General Rocha 1876', year='20 and 21 October 1876', y=1876.8, place='Veracruz &rarr; Mexico City', st='partial', stt='key recovered from the ciphertext, partial',
+         title='Colonel Cueto at Veracruz: watching General Rocha, 1876',
+         blurb='General Rocha wants to sail for Tampico and New Orleans, and Colonel Cueto asks whether to let him go. Three telegrams in a cipher of exchanged letters, with the minister&rsquo;s answers in clear. Contributed by Feng-Yi (Hamilton) Wang.',
+         quote='If he tries to stay there, are orders given to General Flores to arrest him?',
+         rights='Text only: the scans (AHSEDENA, on Mem&oacute;rica M&eacute;xico, educational and non-commercial use) are linked, not reproduced; transcription, key, reading and translation by Feng-Yi (Hamilton) Wang, with Gemini (PR #4687)'),
+    dict(slug='hernandez1871', footer_date='December 2026', label='Hern&aacute;ndez to Escobedo 1871', year='August and September 1871', y=1871.6, place='Mexico City &rarr; General Escobedo', st='partial', stt='key recovered from the ciphertext, partial',
+         title='Pascual M. Hern&aacute;ndez to General Escobedo, 1871',
+         blurb='A friend in the capital warns General Escobedo that the Minister of War is setting General Rocha against him. He writes in clear and puts the names and the hard words in cipher. Contributed by Feng-Yi (Hamilton) Wang.',
+         quote='So that you may know the men and see with what weapons the game is played here',
+         rights='Text only: the scans (AHSEDENA, on Mem&oacute;rica M&eacute;xico, educational and non-commercial use) are linked, not reproduced; transcription, key, reading and translation by Feng-Yi (Hamilton) Wang, with Gemini (PR #4707)'),
+    dict(slug='zenea1871', footer_date='December 2026', label='Zenea to Escobedo 1871', year='12 June 1871', y=1871.45, place='Quer&eacute;taro &rarr; San Luis Potos&iacute;', st='solved', stt='key recovered from the ciphertext',
+         title='B. S. de Zenea to General Escobedo, 1871',
+         blurb='Before an election at Quer&eacute;taro, B. S. de Zenea asks General Escobedo for money, a few armed officers and a letter that will win M&uacute;zquiz over. The passages are in a number cipher that &ldquo;Pancho and I made in Mexico City&rdquo;. Contributed by Feng-Yi (Hamilton) Wang.',
+         quote='M&uacute;zquiz is resolved to join us',
+         rights='Text only: the scans (AHSEDENA, on Mem&oacute;rica M&eacute;xico, educational and non-commercial use) are linked, not reproduced; transcription, key, reading and translation by Feng-Yi (Hamilton) Wang, with Gemini (PR #4660)'),
+    dict(slug='cabanas1869', footer_date='December 2026', label='Caba&ntilde;as to Escobedo 1869', year='June and July 1869', y=1869.46, place='San Fernando, Tamaulipas &rarr; Linares', st='solved', stt='key recovered from the ciphertext',
+         title='Colonel Caba&ntilde;as at San Fernando, 1869',
+         blurb='With about a hundred men, Colonel Lorenzo Caba&ntilde;as promises to defend San Fernando &ldquo;until we burn the last cartridge&rdquo;. His cipher goes through the alphabet in steps of three. Contributed by Feng-Yi (Hamilton) Wang.',
+         quote='We shall defend ourselves until we burn the last cartridge',
+         rights='Text only: the scans (AHSEDENA, on Mem&oacute;rica M&eacute;xico, educational and non-commercial use) are linked, not reproduced; transcription, key, reading and translation by Feng-Yi (Hamilton) Wang, with Gemini (PR #4661)'),
+    dict(slug='revueltas1876', footer_date='December 2026', label='Revueltas to Escobedo 1876', year='22 November 1876', y=1876.89, place='Matamoros &rarr; Mexico City', st='solved', stt='key recovered from the ciphertext',
+         title='General Revueltas at Matamoros, 1876',
+         blurb='After four months under siege General Revueltas has almost no shells left, and Cortina has bought cannon from Americans for stolen cattle. The passages are in a letter cipher with w between the words. Contributed by Feng-Yi (Hamilton) Wang.',
+         quote='Cortina will soon have cannon that he bought from Americans for stolen cattle',
+         rights='Text only: the scans (AHSEDENA, on Mem&oacute;rica M&eacute;xico, educational and non-commercial use) are linked, not reproduced; transcription, key, reading and translation by Feng-Yi (Hamilton) Wang, with Gemini (PR #4686)'),
+    dict(slug='escobedo1869div3', footer_date='December 2026', label='3rd Division to Escobedo 1869', year='December 1868 to May 1869', y=1868.99, place='Tamaulipas &rarr; General Escobedo', st='solved', stt='key recovered from the ciphertext',
+         title='The cipher of the 3rd Division, 1868&ndash;1869',
+         blurb='Juan N. Cortina and other officers in Tamaulipas write to General Escobedo about prisoners, uncovered passes and a beaten detachment, all in one number cipher. Seven letters are deciphered; other pages wait. Contributed by Feng-Yi (Hamilton) Wang.',
+         quote='The Ca&ntilde;&oacute;n del Diablo is left uncovered for me',
+         rights='Text only: the scans (AHSEDENA, on Mem&oacute;rica M&eacute;xico, educational and non-commercial use) are linked, not reproduced; transcription, key, reading and translation by Feng-Yi (Hamilton) Wang, with Gemini (PR #4714)'),
+    dict(slug='ramirez1876', footer_date='December 2026', label='Ram&iacute;rez at Tula de Tamaulipas 1876', year='January to April 1876', y=1876.01, place='Tula de Tamaulipas &rarr; Mexico City', st='partial', stt='key recovered from the ciphertext, partial',
+         title='Lieutenant Colonel Ram&iacute;rez at Tula de Tamaulipas, 1876',
+         blurb='Six telegrams warn the Minister of War of a rising: one Canales who helps the rebels in secret, Doctor Mart&iacute;nez near Jaumave, and arms on the road. A note and an answer of the time confirm the sense. Contributed by Tarruck Wheeler.',
+         quote='I leave tonight to prevent it. I answer for the success',
+         rights='Text only: the scans (AHSEDENA, on Mem&oacute;rica M&eacute;xico, educational and non-commercial use) are linked, not reproduced; transcription, key, reading and translation by Tarruck Wheeler, with Claude (issue #4766, CC BY 4.0)'),
     dict(slug='hernandez1876', footer_date='December 2026', label='Hern&aacute;ndez and Ortega 1876', year='August to October 1876', y=1876.66, place='San Luis Potos&iacute; and Saltillo &rarr; Mexico City', st='partial', stt='keys recovered from adjacent plaintext, partial',
          title='San Luis Potos&iacute; and Saltillo to the Minister of War, 1876',
          blurb='Governor Hern&aacute;ndez fears for his city, and Colonel Ortega has no money for his garrison. Each has a cipher of his own, in which letters change places in pairs. The keys come from clear texts in the ministry&rsquo;s files and give 132 of 161 and 63 of 71 cipher words. Most of the rest have a wrong or missing letter on the form. Contributed by Andrew Beling.',
@@ -4059,6 +4109,13 @@ PAGES = [
          blurb='A Soviet official in Berlin advises Moscow to choose more Hungarian officers from its prisoners, while the People&rsquo;s Commissars stand trial in Budapest. A transposition of 24 columns, recovered from the ciphertext alone. 42 of 131 words as received; the names are uncertain. Contributed by Craig Vander Galien.',
          quote='выеду в Москву',
          rights='Central Military Archive, Military Historical Bureau, Warsaw (CAW-WBH), I.301.8.660/5 (scans linked, not reproduced); transcription, key and reading by Craig Vander Galien with AI tools (PR #4616)'),
+    dict(slug='marlborough1703', footer_date='December 2026', label='Marlborough&rsquo;s hidden words, 1703', year='30 November 1703', y=1703.91, place='London &rarr; Vienna', st='solved', stt='key recovered', title='Marlborough to Sinzendorff, 30 November 1703', blurb='The Duke of Marlborough waits for Stepney, will not say a word to Wratislau, and gives thanks for help over the command of the army. Four words in thirty numbers, printed bare in 1845. Contributed by Feng-Yi (Hamilton) Wang.', quote='On n’en dira pas le moindre mot à Wratislau', rights='George Murray (ed.), Letters and Dispatches of Marlborough, vol. I (London, 1845), p. 214 (Internet Archive, linked, not reproduced); transcription and reading by Feng-Yi (Hamilton) Wang with AI tools (PR #4648)'),
+    dict(slug='gerbier1653', footer_date='December 2026', label='George Gerbier to his father, 1653', year='15/25 July 1653', y=1653.56, place='London &rarr; Sir Balthazar Gerbier', st='partial', stt='key recovered, partial', title='George Gerbier to his father, July 1653', blurb='A son in London tells Sir Balthazar Gerbier that his offer was refused, that some took it for a bribe, and that his books make England unsafe for him. From Thurloe&rsquo;s papers, printed in 1742 with the numbers bare. 45 of 54 words exact. Contributed by Feng-Yi (Hamilton) Wang.', quote='there is noe faith nor credit', rights='Thomas Birch (ed.), State Papers of John Thurloe, vol. I (London, 1742), pp. 352-354 (Internet Archive, linked, not reproduced); transcription and reading by Feng-Yi (Hamilton) Wang with AI tools (PR #4666)'),
+    dict(slug='upa1945', footer_date='December 2026', label='Five papers of the Ukrainian underground', year='1945&ndash;1950', y=1945.64, place='Western Ukraine', st='partial', stt='keys recovered, partial', title='Five papers of the Ukrainian underground, 1945&ndash;1950', blurb='A meeting in a Lviv street with its password, a list of weapons with false figures, a stock of secret presses, charges against a leader and a medic&rsquo;s life. Five ciphers, five keys. Contributed by Feng-Yi (Hamilton) Wang.', quote='Це год. вчорашнього дня', rights='Electronic Archive of the Ukrainian Liberation Movement, avr.org.ua (scans linked, not reproduced); transcriptions and readings by Feng-Yi (Hamilton) Wang with AI tools (PRs #4694, #4710, #4665, #4673, #4702)'),
+    dict(slug='bercsenyi1711', footer_date='December 2026', label='Bercs&eacute;nyi to Ebeczky, 1711', year='24 January 1711', y=1711.07, place='Konyuska &rarr; Istv&aacute;n Ebeczky', st='partial', stt='key recovered, partial', title='Bercs&eacute;nyi to Ebeczky, 24 January 1711', blurb='R&aacute;k&oacute;czi&rsquo;s chief general lets a restless commander go and trusts in the Tsar. The editor of the letters had tried several keys in vain. 44 of 46 words follow from the key, but a preset test failed. By Brice Dudout, after a key found here.', quote='már kezére vette ügyünket', rights='K. Thaly (ed.), Archivum Rákóczianum, letters of Bercsényi, last volume, pp. 442-443 (Internet Archive, linked, not reproduced); transcription and reading by Brice Dudout with AI agents (PR #4693)'),
+    dict(slug='spartak1920', footer_date='December 2026', label='The Spartak radiograms, 1920', year='27 January&ndash;1 February 1920', y=1920.08, place='Station ATH &rarr; station 3IR', st='partial', stt='external key matched, partial', title='The Spartak radiograms, January 1920', blurb='A Soviet staff calls back the cipher Spartak and forbids its use, in a message written in Spartak. A Polish key sheet had the syllables; the rule of its two tables was missing. 39 of 53 words. Contributed by Lance Skarada.', quote='Немедленно сообщите, где ваш', rights='Central Military Archive, Military Historical Bureau, Warsaw (CAW-WBH), I.301.8.654/4 and I.301.8.631/5 (scans linked, not reproduced); transcription and reading by Lance Skarada with AI tools, CC BY 4.0 (issue #4758)'),
+    dict(slug='maurice1618', footer_date='December 2026', label='Maurice of Nassau to Vosbergen, 1618', year='13 December 1618', y=1618.95, place='The Hague &rarr; Orange', st='partial', stt='key recovered, partial', title='Maurice of Nassau to Vosbergen, 13 December 1618', blurb='The Prince of Orange buys the loyalty of a man at Orange with money and a lordship, pays nothing in advance, and would rather see him go. 171 of 187 cipher words, with a French enclosure. Contributed by Vincent Johansson, after a key found here.', quote='syn vertrec liever sagen', rights='Bibliothèque nationale de France, Français 15955 (Gallica, linked, not reproduced); transcription and reading by Vincent Johansson with AI tools, MIT licence (issue #4767)'),
+    dict(slug='montereul1646', footer_date='December 2026', label='Montereul to Mazarin, 1646', year='11 June 1646', y=1646.44, place='Newcastle &rarr; Paris', st='partial', stt='key recovered, partial', title='Montereul to Mazarin, Newcastle, 11 June 1646', blurb='The French agent beside Charles I: the King and the Scots agree on little, the Prince should cross to France, and a Scottish lord offers recruits. 125 of 146 cipher words on sure values. Contributed by Vincent Johansson, after a key found here.', quote='le Roy et les Ecossois', rights='Bibliothèque nationale de France, Français 15994 (Gallica, linked, not reproduced); transcription and reading by Vincent Johansson with AI tools, MIT licence (issue #4768)'),
     dict(slug='kopp1920no534', footer_date='December 2026', label='Kopp&rsquo;s radiogram 534, 1920', year='20 November 1920', y=1920.89, place='Berlin &rarr; Moscow', st='partial', stt='key from the ciphertext, partial', title='Kopp to Chicherin: radiogram 534, 20 November 1920', blurb='Viktor Kopp&rsquo;s urgent radiogram from Berlin to Moscow, taken down twice by Polish radio intelligence: a single columnar transposition of Russian in Latin letters, width 25, the order recovered from the ciphertext alone. Kopp asks for a quick answer on Simons&rsquo;s proposal to send an official trade agent and advises accepting, with a veto over an unacceptable person. 21 of 26 cipher words are deciphered exactly.', quote='&ldquo;I advise replying in the affirmative&rdquo;', rights='Central Military Archive, Military Historical Bureau, Warsaw (CAW-WBH), I.301.8.660/7; recovery and reading by Craig Vander Galien with AI tools; column solver from the Stomoniakov study by tttzqw with Gemini 4 Carbon'),
     dict(slug='pesqueira1920', footer_date='December 2026', label='Pesqueira and Obreg&oacute;n 1920', year='November 1920', y=1920.87, place='New York and Washington &harr; Mexico City', st='solved', stt='known key applied',
          title='Pesqueira and Obreg&oacute;n, November 1920: the MASTUERZO telegrams',
@@ -6947,6 +7004,11 @@ PAGES = [
          blurb='The method section of a report sent to Chiang Kai-shek from Tianjin (Academia Historica 002-080200-00050-030) sets out how the lithographed code books of Feng Yuxiang&rsquo;s camp worked: page, column and row labels, and three marks that reverse or move the figures, with an English-letter form. Andrew Beling, with AI agents, transcribed the rules, the two specimen pages and the six worked examples; all six come back from the rules, 6 of 6 decoded and re-encoded. No Feng telegram in the system is in the file, so there is nothing hidden to decipher.',
          quote='木 = 7842 &middot; 一反 7824 &middot; 二反 8742 &middot; 三反 4782',
          rights='Academia Historica (國史館), Taipei (images not reproduced); transcription and replay by Andrew Beling with AI agents'),
+    dict(slug='guerra1932', footer_date='December 2026', label='War Ministry number table 1929&ndash;32', year='1929 and 1932', y=1932.3, place='Torre&oacute;n, Nogales and Mexico City', st='partial', stt='key words recovered from the ciphertext alone',
+         title='The Mexican War Ministry&rsquo;s number table, five telegrams, 1929 and 1932',
+         blurb='One number table, five key words. In March 1929 General Escobar sends money for arms and wants the troops of Naco back; in 1932 General Calles gets a dismissed general&rsquo;s protest, a report of Japanese boats off the coast, and the news of nine men executed in Veracruz. 137 of 166 cipher words. Contributed by Feng-Yi (Hamilton) Wang.',
+         quote='&ldquo;ese espect&aacute;culo bochornoso en Naco&rdquo;',
+         rights='Text only: the FAPECFT scans (El Colegio de M&eacute;xico; University of New Mexico) are linked, not reproduced; transcriptions, keys and readings by Feng-Yi (Hamilton) Wang'),
     dict(slug='tokyo1932', label='Tokyo reads the State Department 1932', year='1932', y=1932.4, place='China, Tokyo &rarr; Washington (intercepted in Japan)', st='partial', stt='read in part',
          title='Tokyo reads the State Department, 1932 (Japanese Navy copies of American telegrams)',
          blurb='Sixteen bundles of the Japanese Navy Minister&rsquo;s records for 1932 hold about 850 intercepted American telegrams, copied as the clear text the Navy&rsquo;s cryptanalysts had recovered, with no cipher groups (JACAR C05022467800&ndash;C05022469300). Brice Dudout inventoried them, transcribed eight bundles and compared 53 State Department telegrams with FRUS: about 77% of the words recovered, 45&ndash;95% by telegram, and the confidential passages not read. The wrong words are alphabetical neighbours of the true ones (63 of 137 share the initial against 6.3% for shuffled controls), which fits a one-part code and is compatible with the Gray code. Contributed by Brice Dudout.',
@@ -8928,6 +8990,13 @@ IMAGES['blackseal1874'] = None
 IMAGES['nieuws1896'] = None
 IMAGES['nieuws1880'] = None
 IMAGES['aftonbladet1873'] = None
+IMAGES['montereul1646'] = None
+IMAGES['maurice1618'] = None
+IMAGES['spartak1920'] = None
+IMAGES['bercsenyi1711'] = None
+IMAGES['upa1945'] = None
+IMAGES['gerbier1653'] = None
+IMAGES['marlborough1703'] = None
 IMAGES['kopp1920no717'] = None
 IMAGES['chicherin1919no43'] = None
 IMAGES['kopp1920no694'] = None
@@ -9068,5 +9137,16 @@ IMAGES['hernandez1876'] = None
 IMAGES['pesqueira1920'] = None
 IMAGES['dieguez1916'] = None
 IMAGES['estremoz1918'] = None
+IMAGES['larranaga1869'] = None
+IMAGES['rocha1871'] = None
+IMAGES['cueto1876'] = None
+IMAGES['hernandez1871'] = None
+IMAGES['zenea1871'] = None
+IMAGES['cabanas1869'] = None
+IMAGES['revueltas1876'] = None
+IMAGES['escobedo1869div3'] = None
+IMAGES['ramirez1876'] = None
+IMAGES['gonzalez1919_states'] = None
+IMAGES['guerra1932'] = None
 IMAGES['reims1269'] = ('reims1269_catalogue.jpg', 'The cipher lines as printed in 1904', 'Catalogue g&eacute;n&eacute;ral des manuscrits des biblioth&egrave;ques publiques de France XXXIX (1904), p. 367, via the Internet Archive')
 IMAGES['moermann1726c'] = None

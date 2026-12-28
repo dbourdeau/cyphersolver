@@ -171,9 +171,10 @@
    "kind": "verification",
    "what": "Review by an AI agent: the key was run over the transcription by script, 19 of 21 cipher words come from it. All numbers compared with the scans (exp. 185 p. 86; exp. 225 pp. 73 and 81): no difference. PDF p. 82 was not opened in the review.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-28", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 112 tokens, 37 types, es-modern order 4: reading -2.537 per letter; random keys -6.479 (z 8.0); key annealed onto shuffled ciphertext best -2.708 (mean -2.917, z 2.2); annealer on the real text -2.639. Verdict: weak.", "result": "partial"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-28", "model": "es-modern", "file": "validation.tsv", "tokens": 112, "types": 37, "tokens_per_type": 3.03, "score": -2.537, "nulls": {"random keys": {"n": 200, "mean": -6.479, "sd": 0.492, "max": -5.279, "z": 8.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.917, "sd": 0.172, "max": -2.708, "z": 2.2, "p": 0.1429}}, "power": -2.639, "verdict": "weak", "notes": "claimed per-occurrence score -2.537; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached -2.639"}, 
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -188,10 +189,7 @@
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "fraction_read_source": "replay.json: 19 of 21 cipher words.",
-  "verification": [
-   "key confirms",
-   "historical consistency"
-  ],
+  "verification": ["key confirms", "historical consistency"],
   "provenance": "contributed",
   "credits": [
    {

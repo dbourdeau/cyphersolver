@@ -20,6 +20,10 @@ Days before Guerrero went over to Obregón under the Plan de Agua Prieta, Govern
 - `docs/_replay.py perez1920 --check`: 507/522 units exact (97.1%), 0.0% unmarked.
 - `control.py`: 2,000 shuffled-key null trials; strong positive separation (`p <= 0.0005`).
 
+## Transcription doubts
+
+- none: all 522 numbers were compared with the scan (PDF pp. 61-64) by an AI agent in the review of PR #4717; no difference changes a word.
+
 ## Remaining gaps
 
 - Gerónim[o], in[quietos], pa[z], di[s]frutando, volunta[r]io[s], dist[r]ito, prime[r], concerba[r], auto[r]idades, [República], a[f]tte., F[r]ancisco - blocker: no-key-material; slips on the only copy; several write 03 (s) for 07 (r). The sense gives the words.

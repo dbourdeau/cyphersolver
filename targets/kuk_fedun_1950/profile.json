@@ -150,6 +150,7 @@
     }
   ],
   "outcome": {
+    "validation": {"date": "2026-12-28", "verdict": "pass", "notes": "Bigram score -2.535; 5,000 random shifts of 0 to 9: mean -3.630, z = 8.9, none as high; 5,000 random shifts of 0 to 31: z = 11.7, none as high (control.py, run again for the write-up, 28 December 2026)."},
     "class": "read",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",

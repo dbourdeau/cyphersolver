@@ -70,7 +70,7 @@
    "images"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival transcription and verification; AI collaborator (Gemini) downloaded AHSEDENA XI/481.4/14609 vol. 14 from Memórica México, transcribed all 351 signs, recovered the 22-symbol key (including polyphonic t=t/l and w=space), and ran replay and 5,000-trial permutation controls.",
+  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival transcription and verification; AI collaborator (Gemini) downloaded AHSEDENA XI/481.4/14609 vol. 14 from Memórica México, transcribed all 350 signs, recovered the 22-symbol key (including polyphonic t=t/l and w=space), and ran replay and 5,000-trial permutation controls.",
   "models": [
    "Gemini"
   ],
@@ -96,7 +96,7 @@
     "repeat/pattern analysis",
     "frequency analysis"
    ],
-   "what": "Transcribed all 351 signs (300 letters + 51 w dividers) and recovered all 22 key values (including polyphonic t=t/l).",
+   "what": "Transcribed all 350 signs (296 letters + 54 w dividers) and recovered all 22 key values (including polyphonic t=t/l).",
    "result": "worked"
   },
   {
@@ -114,7 +114,7 @@
   "key": "recovered",
   "first_break": false,
   "method": "key recovered from ciphertext-only",
-  "method_basis": "All 351 signs across 4 cipher passages decode to fluent Spanish (60/62 words exact/polyphonic, 1 slip, 1 dittography); 5,000-trial permutation control yields Z = +16.67 (0/5000).",
+  "method_basis": "All 350 signs across 4 cipher passages decode to fluent Spanish (63/65 words exact/polyphonic, 1 slip, 1 dittography); 5,000-trial permutation control yields Z = +16.67 (0/5000).",
   "key_file": "key.tsv",
   "contribution": [
    "transcription",
@@ -141,10 +141,10 @@
     "note": "Recovered the key from the ciphertext and noted a draft reading on 23 December 2026."
    }
   ],
-  "fraction_read": 0.9677,
+  "fraction_read": 0.9692,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "60 of 62 cipher words exact (with declared polyphony t=t/l); 1 single-letter slip ([q]ue) and 1 dittography ([anto]).",
+  "fraction_read_source": "63 of 65 cipher words exact (with declared polyphony t=t/l); 1 single-letter slip ([q]ue) and 1 dittography ([anto]).",
   "verification": [
    "statistical test",
    "historical consistency"
@@ -170,7 +170,7 @@
    "verdict": "pass",
    "notes": "5,000 random permutations of the 21 letter values in key.tsv on #13039 (embedded_es_corpus): Z = +16.67, 0/5000."
   },
-  "key_evidence": "Letter substitution with w word dividers decodes all 351 signs to coherent military Spanish reporting Cortina's 4-month siege of Matamoros and purchase of American cannons.",
+  "key_evidence": "Letter substitution with w word dividers decodes all 350 signs to coherent military Spanish reporting Cortina's 4-month siege of Matamoros and purchase of American cannons.",
   "provenance": "contributed",
   "texts": [
    {
@@ -185,16 +185,16 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "summary": "General J. Revueltas writes from besieged Matamoros on 22 November 1876 pleading for reinforcements and artillery shells, reporting that Cortina has 2,000 men and has purchased cannons from Americans with stolen cattle.",
-    "cipher_words": 62,
+    "cipher_words": 65,
     "holes": 2,
-    "read_share": 0.9677,
+    "read_share": 0.9692,
     "floor_used": false,
     "reading_review": {
      "grade": "A",
      "by": "PR review of #4686 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-28",
-     "note": "Decrypted again with key.tsv: 60 of 62 words follow from the key when t stands for t and l, as declared. Continuous Spanish. Not compared with the scan (the download was cut off twice)."
+     "note": "Decrypted again with key.tsv: 63 of 65 words follow from the key when t stands for t and l, as declared. Continuous Spanish. Not compared with the scan (the download was cut off twice)."
     }
    }
   ]

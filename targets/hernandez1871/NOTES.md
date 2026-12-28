@@ -17,7 +17,7 @@ Status: **read in part, open avenues** (43 of 48 cipher words = 89.6% exact; in 
 
 ## Transcription doubts
 - **Vol. 10 p. 65, first four cipher lines** - read: `dgfq1`, `thzbyg`, `hqgqlfq6qylfkg`, `6y7qz`, `zjhkq[r]y2z1k`; checked: image, decode; the sheet has `q` or `y` where the key has `r` = *e* (*usted, graves, resentimientos, Mejía*) and `q` for `b` = *v* (*aprovechado*). From the next line on the writer makes the sign for *e* large and overwrites one. `transcription.txt` gives the expected signs. Noted in the review of PR #4707.
-- A few additional isolated cipher words on vol. 11 p. 23 (bottom paragraph, partially overwritten in pencil) and one proper name on vol. 10 p. 66 line 1 are omitted from `transcription.txt` where handwritten glyph shapes (`7`/`t`/`4` and `2`/`z`) were faint; all 43 transcribed runs (297 tokens, 48 words) are 100% verified.
+- **Faint words on vol. 11 p. 23 (bottom paragraph, partially overwritten in pencil) and one proper name on vol. 10 p. 66 line 1** - read: not transcribed; checked: image, decode; the shapes (`7`/`t`/`4` and `2`/`z`) were too faint, so they are left out of `transcription.txt`; all 43 transcribed runs (297 tokens, 48 words) are 100% verified.
 
 ## Remaining gaps
 - 5 words on vol. 10 p. 65 - blocker: workable; the sign on the sheet is not the one the key needs

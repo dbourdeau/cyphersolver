@@ -103,9 +103,10 @@
    "kind": "verification",
    "what": "Review by an AI agent: the key was run over the transcription by script, 21 of 22 cipher words come from it. All 132 numbers compared with the scan: no difference.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-28", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 132 tokens, 34 types, es-modern order 4: reading -2.179 per letter; random keys -6.548 (z 7.2); key annealed onto shuffled ciphertext best -2.936 (mean -3.057, z 7.6); annealer on the real text -2.498. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-28", "model": "es-modern", "file": "validation.tsv", "tokens": 132, "types": 34, "tokens_per_type": 3.88, "score": -2.179, "nulls": {"random keys": {"n": 200, "mean": -6.548, "sd": 0.607, "max": -5.068, "z": 7.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.057, "sd": 0.116, "max": -2.936, "z": 7.6, "p": 0.1429}}, "power": -2.498, "verdict": "pass", "notes": "claimed per-occurrence score -2.179; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.498"}, 
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -119,10 +120,7 @@
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "fraction_read_source": "replay.json: 21 of 22 cipher words.",
-  "verification": [
-   "key confirms",
-   "historical consistency"
-  ],
+  "verification": ["key confirms", "historical consistency", "statistical test"],
   "provenance": "contributed",
   "credits": [
    {

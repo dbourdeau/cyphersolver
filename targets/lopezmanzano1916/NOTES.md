@@ -28,12 +28,22 @@ Seven words carry a slip against the key. The same words stand in Tejeda's teleg
 
 **Compared with the scan** (review of PR #4703, an AI agent, 28 December 2026): 404 of the 436 numbers on p. 171, no difference.
 
+## Transcription doubts
+
+- none: 404 of the 436 numbers on p. 171 were compared with the scan by an AI agent (review of PR #4703) and none differs. The doubt about the name *Lucero* is on the other sheet: the pencil letters on Tejeda's p. 159 look like *lusirua*.
+
 ## Remaining gaps
 
 - The seven words above - blocker: no-key-material: the slips stand on the sheet. Tejeda's telegram confirms them, but it is a parallel text and not a copy, so they count as holes.
 
 ## Escalation
 
+- [x] siblings: Tejeda's own telegram on the same matter, PDF pp. 156-159 of the volume, was found and opened.
+- [x] clear-pages: the letters of the time over the numbers on pp. 156-159 give almost the same text.
+- [x] known-keys: the table was compared by script with the number keys of the repository (28 December 2026); none agrees in more than a fifth of the numbers they share.
+- [x] print: searched when the catalogue entry was made (27 December 2026); nothing found. Narváez's article of 2015 does not have it; his book of 2019 was not checked.
+- [x] key-rebuild: all 54 numbers have a value.
+- [x] retry: the seven words were checked against Tejeda's sheets and p. 171.
 - [x] Checked `dbourdeau/cyphersolver` `catalogue.json` (`#13044`, `vetting.key_held`, 23 Dec 2026) and issue `#4746` (`@Tarrucks`).
 - [x] Visually inspected Col. Adalberto Tejeda's original telegram with contemporary handwritten decipherment on AHSEDENA `XI/481.5/317` vol. 1, PDF pp. 156–159 (stamped 148–151), confirming `97 = jefes`, `13 = ll` (*Carvallo*), and `de que po[r] Lucero [y] por conducto`.
 - [x] Verified mechanical replay (`0.0%` unmarked diff, `82/89` exact = `92.1%`) and 5,000-trial `es-modern` 4-gram permutation control (`Z = +8.76`, `0/5000`).

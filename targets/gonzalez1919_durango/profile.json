@@ -103,9 +103,10 @@
    "kind": "verification",
    "what": "Review by an AI agent: the key was run over the transcription by script, 13 of 13 cipher words come from it. All 71 numbers compared with the scan. One is typed over: after 71 93 it is 81 or 31; the word needs 81.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-28", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 71 tokens, 30 types, es-modern order 4: reading -2.219 per letter; Verdict: too short.", "result": "partial"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-28", "model": "es-modern", "file": "validation.tsv", "tokens": 71, "types": 30, "tokens_per_type": 2.37, "score": -2.219, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -2.219; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -119,10 +120,7 @@
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "fraction_read_source": "replay.json: 13 of 13 cipher words.",
-  "verification": [
-   "key confirms",
-   "historical consistency"
-  ],
+  "verification": ["key confirms", "historical consistency"],
   "provenance": "contributed",
   "credits": [
    {
