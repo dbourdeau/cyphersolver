@@ -5350,11 +5350,6 @@ PAGES = [
          blurb='Twenty-one entries of a young Ohioan&rsquo;s diary, 25 June &ndash; 16 September 1864, in a code where the figures 1&ndash;9 stand for a e i o u l m n r and every other letter is plain. Andrew Beling, with AI agents, had the scans from the Clements Library transcribed twice, blind, and recovered the nine values from the ciphertext alone; a key recovered from the June&ndash;July entries read those of August&ndash;September (held-out test, passed). 822 of 828 coded words are read; six names or single words are doubtful. The Clements Library blog had published the system and seven values from his letters in 2018, not the diary. He courts Hattie, goes to Massillon on the Fourth of July and notes that the National Guards return from the war. No person has checked the reading.',
          quote='&ldquo;National Guards return from the war&rdquo;',
          rights='Scans supplied by the William L. Clements Library, University of Michigan (not reproduced)'),
-    dict(slug='ammen1864', footer_date='December 2026', label='Schofield to Ammen 1864', year='29 September 1864', y=1864.74, place='Knoxville &rarr; Brig. Gen. Ammen', st='partial', stt='key from printed clear text, partial',
-         title='Schofield&rsquo;s headquarters to General Ammen, Knoxville, 29 September 1864: a Union route-cipher dispatch',
-         blurb='A dispatch in cypher of the Department of the Ohio relays Sherman&rsquo;s order to recall General Burbridge and asks Ammen to forward it. The words were written in lines of six and sent column by column; the route was rebuilt with the clear text printed in the Official Records. 82 of 90 cipher words; the code words ink, muscle and maxim have no surviving key. Contributed by Brice Dudout.',
-         quote='&ldquo;I do not know that he has this cypher&rdquo;',
-         rights='Henry County Historical Society, Ammen Civil War Collection, via Ball State University Digital Media Repository (not reproduced); transcription, route and reading by Brice Dudout, with an AI agent (PR #562)'),
     dict(slug='malaise1866', footer_date='December 2026', label='Malais&eacute; from K&ouml;niggr&auml;tz 1866', year='2 July 1866', y=1866.5, place='K&ouml;niggr&auml;tz &rarr; Vienna', st='read', stt='key recovered from ciphertext-only',
          title='General von Malais&eacute; from K&ouml;niggr&auml;tz, 2 July 1866',
          blurb='On the eve of the battle of K&ouml;niggr&auml;tz a Bavarian general reports that Austria has not broken through and is moving south. Vigen&egrave;re, key word HOLZ; 8 of 9 cipher words. Contributed by Jacob Houtrouw.',
@@ -8189,7 +8184,6 @@ IMAGES['nucci1549'] = ('nucci1549_lead.jpg', '395 c. 130r, Nucci to Cosimo I, 8 
 IMAGES['navarro1911'] = None
 
 IMAGES['musty1864'] = None
-IMAGES['ammen1864'] = None
 IMAGES['gonzaga1439'] = ('gonzaga1439_lead.jpg', 'c. 215, the first lines: clear Italian and cipher', 'Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XI, c. 215, via the archive\'s digital image (A0000432)')
 IMAGES['genova1580'] = None
 IMAGES['medici1521'] = ('medici1521_lead.jpg', 'c. 742r, the salutation and the first three lines of the cipher', 'Archivio di Stato di Firenze, Mediceo avanti il Principato, filza 137, c. 742r, via the archive\'s digital image')

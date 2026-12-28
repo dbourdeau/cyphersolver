@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "ammen1864",
- "title": "Headquarters Department of the Ohio to Brig. Gen. Ammen, Knoxville, 29 Sept 1864 (Ball State DMR LSTACivWar 2072): Union route cipher reconstructed and read, 85 of 90 words sure",
+ "title": "Headquarters Department of the Ohio to Brig. Gen. Ammen, Knoxville, 29 Sept 1864 (Ball State DMR LSTACivWar 2072): Union route cipher reconstructed and read in part, 70 of 90 cipher words sure by the two-copy rule",
  "documents": [
   {
    "id": "ammen-1864-09-29",
@@ -34,7 +34,7 @@
     "by": "llm from images",
     "source": "Ball State DMR image (1025 px wide, NoC-US 1.0)",
     "image_quality": "fair",
-    "notes": "one AI transcriber; one word per token, frozen before the calculation; all 107 words compared with the Ball State image (IIIF) on 14 Nov 2026: agree; no blind second copy (28 Dec 2026)"
+    "notes": "one AI transcriber (the contributor's agent, 3 Nov 2026); one word per token, frozen before the calculation; all 107 words compared with the Ball State image (IIIF) on 14 Nov 2026: agree; blind second copy by an AI agent with no repository access and no key, 28 Dec 2026 (verification/blind_copy_2026-12-28/): 101 of 107 tokens the same, 1 capital only, 5 differ, 28 doubted"
    }
   }
  ],
@@ -171,6 +171,15 @@
    ],
    "what": "Retry of every hole against American Morse letter forms: rig. = Sig. (S three dots, R dot-space-dot-dot: one space) and T. = L. (dash vs long dash) fit telegraph slips in the part relayed from Nashville; or = N. and me = M. are not explained that way. No hole becomes a sure word; rig moves from unresolved to probable.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Blind second copy of pages 2070-2071 made by an AI agent with no repository access, no key and no reading, from the Ball State IIIF images (verification/blind_copy_2026-12-28/, 29 letter-shape doubts), collated token by token with transcription.txt (collate.py, COLLATION.md): 107 body tokens, 101 same, 1 capital only (know/Know), 5 differ (following/follwing, rig./sig., me/M, and the nulls newer/never, are/are.); 28 tokens doubted by the blind copy, 23 counted on the word (I/J, i-dot and capital entries not). Two-copy rule (sure only if both copies agree and neither doubts): 70 of 90 cipher words sure (0.778), 20 holes, 12 new (tokens 3, 7, 9, 22, 30, 44, 53, 58, 66, 74, 82, 88); literal count 66/90. Of the six hard words only I (token 35) settles; rig., both T., or and me stay holes; the blind copy reads sig. and M and offers n for or, as the grid and the print want. No reading word changed. The new holes are workable, so neither the 'read in part' tier (every gap blocked from outside) nor 'read in part, open avenues' (80%) holds: status in progress, write-up withdrawn.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -193,9 +202,9 @@
    "independent clear copy",
    "statistical test"
   ],
-  "fraction_read": 0.911,
+  "fraction_read": 0.778,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Escalation pass 28 Dec 2026, README read bar strict count: 90 cipher words, 82 sure (0.911); holes: 3 code words valued from the printed text only (ink, muscle, maxim), 2 probable (was = forces, rig = Sig.), 3 words emended from the grid and the printed text (or = N., T. = L., me = M.). Earlier: 83/90 (integration check 14 Nov 2026, me not counted), 85/90 (contributor).",
+  "fraction_read_source": "Two-copy count, 28 Dec 2026 (verification/blind_copy_2026-12-28/COLLATION.md): 90 cipher words, 70 sure (0.778); holes: 3 code words valued from the printed text only (ink, muscle, maxim), 2 probable (was = forces, rig = Sig.), 3 emended (or = N., T. = L., me = M.), 12 where the blind second copy differs or doubts a letter. Earlier: 82/90 (escalation pass 28 Dec 2026, one copy), 83/90 (integration check 14 Nov 2026, me not counted), 85/90 (contributor).",
   "provenance": "project",
   "credits": [
    {
@@ -227,6 +236,11 @@
    {
     "item": "three words emended from the grid and the printed text ('T.' = L., 'or' = N., 'me' = M.); only the sender's copy (NARA RG 393) can show what was meant",
     "blocker": "needs-physical-access"
+   },
+   {
+    "item": "12 words where the blind second copy of 28 Dec 2026 differs from the first copy or doubts a letter (following, recd, Capt, G of A. A. G., the, T. of W. T., D of J. D., will, acknowledge, he, G of G. M., the second A. of A. A.)",
+    "blocker": "workable",
+    "detail": "A third blind copy of those places, or a person reading the Ball State images (LSTACivWar 2070), can settle them; the scan is not said to be illegible there (verification/blind_copy_2026-12-28/COLLATION.md). The blind copy also reads sig. and M and offers n for or: a person on the image could turn those emendations into readings."
    }
   ],
   "texts": [
@@ -239,7 +253,7 @@
     "translation": "reading.md",
     "language": "en",
     "state": "read in part",
-    "read_share": 0.911,
+    "read_share": 0.778,
     "summary": "Sherman's order of 28 Sept, relayed from Nashville, recalls Burbridge with his forces to Nashville or the nearest convenient point on the L. & N. rail road; Schofield's headquarters ask Ammen to forward it, acknowledge receipt and report, adding that Burbridge may not have this cypher.",
     "reading_review": {
      "grade": "B",
@@ -248,7 +262,7 @@
      "note": "read as sentences; clear text printed in the Official Records; one word unresolved"
     },
     "cipher_words": 90,
-    "holes": 8
+    "holes": 20
    }
   ],
   "key_file": "key.json",

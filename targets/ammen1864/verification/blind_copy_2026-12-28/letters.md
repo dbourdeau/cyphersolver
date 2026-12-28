@@ -1,0 +1,33 @@
+# Letter doubts (p2070 unless stated)
+- H1 date: "29" 64" — a ditto-like mark (") between 29 and 64; 64/'64.
+- H4 "T." : capital T (same top bar as T in "Tenn" L3, "That" L8 is a different T) / J? ; a small raised "r"/"x" mark after the T, read as full stop+flourish. T/J?
+- H4 "+" : plus/ampersand sign, same as L6, L11.
+- L1 "G" (word 2): same shape as G of "Genl." L3/L9 and "Gen" H2; G / 4? (open loop, resembles a 4). G/4?
+- L1 "follwing": no clear o between ll and w; follwing / following?
+- L1 "I" : capital I (same as L4 "I send", L7 "I has", L9 "G I not"); I/J?
+- L1 "ink": i-n-k clear; ink / inh?
+- L2 "or": r looks like n; or / n?
+- L2 "W. T." : W clear; second initial T (as H4) / J? ; T/J?
+- L2 "the": h unlooped, might be "tre"; the / tre?
+- L3 "Capt": C (same capital as "Comdg" H3, "Cypher" L11); C/L?
+- L3 "this": dot of i to right like an apostrophe; same in L9 "this"; this / thi's?
+- L4 "sig.": s-i-g with full stop; sig. / rig.?
+- L4 "recd": r-e-c-d, no superscript seen; recd / reed?
+- L5 "D": capital D like "Dickson" L5; D / to?
+- L6 "he": he / be?
+- L7 "acknowledge": n written like m ("ackmwledge" look); spelled acknowledge? / ackmowledge?
+- L7 "G": as L1; G/4?
+- L7 "Odd": O capital, dd; Odd / Odd.?
+- L7 "all a": small gap; all a / alla?
+- L8 "hell": h-e-l-l; hell / hill?
+- L9 "will": w-i-l-l (dot uncertain); will / well?
+- L9 "G I not": G as L1; I as L1.
+- L10 "well": e not i; well / will?
+- L10 "Know": capital K (same as Knoxville H1); Know / Know?
+- L10 "never": interlinear above "the", with caret below line.
+- L12 "M": capital M (same as no other capital M on sheet); M / me? / Mr?
+- L12 "are." : dot after are, full stop?
+- FOOT "54": first figure 5 with loop (resembles S/8); 54 / S4?
+# p2071
+- D1 "Sep 29" 64": ditto mark between 29 and 64.
+- D2 "No": N + small o, No / M?
