@@ -1,0 +1,234 @@
+{
+ "schema_version": 1,
+ "target": "murguia1917_ceniceros",
+ "title": "General Francisco Murguía, Chihuahua, three part-cipher telegrams in \"Clave Corl. Ceniceros\", 21 December 1917",
+ "documents": [
+  {
+   "id": "t515",
+   "read": "read",
+   "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.5/76, tomo V, PDF p. 246",
+   "date": "21 December 1917",
+   "year": 1917,
+   "country": "Mexico",
+   "route": "Chihuahua -> Balsequillo, Chihuahua",
+   "places": {
+    "from": "Chihuahua",
+    "to": "Balsequillo, Chihuahua"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 64,
+    "distinct": 31,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_76_5.pdf#page=246",
+    "image_quality": "good",
+    "notes": "Typed telegram No. 515, 64 tokens across 3 runs."
+   }
+  },
+  {
+   "id": "t491",
+   "read": "read",
+   "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.5/76, tomo V, PDF p. 248",
+   "date": "21 December 1917",
+   "year": 1917,
+   "country": "Mexico",
+   "route": "Chihuahua -> Corralitos / Valle de Allende, Chihuahua",
+   "places": {
+    "from": "Chihuahua",
+    "to": "Valle de Allende, Chihuahua"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 374,
+    "distinct": 45,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_76_5.pdf#page=248",
+    "image_quality": "good",
+    "notes": "Typed telegram No. 491, 374 tokens across 10 runs."
+   }
+  },
+  {
+   "id": "t493",
+   "read": "read",
+   "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.5/76, tomo V, PDF p. 254",
+   "date": "21 December 1917",
+   "year": 1917,
+   "country": "Mexico",
+   "route": "Chihuahua -> Rosario, Durango",
+   "places": {
+    "from": "Chihuahua",
+    "to": "Rosario, Durango"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 299,
+    "distinct": 45,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_76_5.pdf#page=254",
+    "image_quality": "good",
+    "notes": "Typed telegram No. 493, 299 tokens across 10 runs."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-digit homophonic substitution ('Clave Corl. Ceniceros') using 52 distinct codes with systematic +20 homophone pairings.",
+  "symbol_kind": "digits",
+  "word_division": "none",
+  "distinct_symbols": 52,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Catalogue #13005 notes no prior decipherment on the sheets or elsewhere.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Automated cryptanalysis and visual transcription from Memórica PDF scans.",
+  "tools": [
+   "Crib propagation + +20 homophone periodicity",
+   "Python bigram control script"
+  ],
+  "models": [
+   "Gemini"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "crib testing",
+    "key-structure hypothesis"
+   ],
+   "what": "Anchored on 'Gral. Pablo González' and 'Gral. Francisco González' across the pooled 737-token corpus, uncovering the +20 homophone pairing structure and reading all three telegrams.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "2,000 shuffled-key trials in control.py; real key strongly separates from null (p <= 0.0005).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Pooled 3-telegram crib and +20 homophone recovery.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.984,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "pass",
+   "notes": "Passed docs/_replay.py --check (98.4% unit exact, 0% unmarked), docs/_check_profile.py, and control.py."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry #13005.",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "note": "Transcription of all three telegrams, key recovery, replay, control, reading, and translation.",
+    "date": "2026-12-28"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "t515",
+    "label": "Telegrams nos. 515, 491, 493, PDF pp. 246, 248, 254",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.984,
+    "cipher_words": 122,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "Murguía coordinates Colonels Cano and Ceniceros with Generals Francisco González and Pablo González for a sweep through Río Florido, San Andrés, La Parida, Las Nieves, and northern Durango against Villista bands including Canuto Reyes."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository; linked to Memórica México scans."
+ }
+}
