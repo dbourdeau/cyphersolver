@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "6269",
-   "read": "read",
+   "read": "not read",
    "shelfmark": "GDA SBU, Kyiv, f. 13, spr. 376, vol. 47, ff. 232-235 (avr.org.ua/viewDoc/6269)",
    "date": "1944-1945",
    "year": 1945,
@@ -14,7 +14,9 @@
    "pages": 4,
    "cleartext_in_document": "mostly clear",
    "plaintext": {
-    "location": ["none"]
+    "location": [
+     "none"
+    ]
    },
    "length": {
     "tokens": 1192,
@@ -31,7 +33,7 @@
   },
   {
    "id": "6271",
-   "read": "read",
+   "read": "not read",
    "shelfmark": "GDA SBU, Kyiv, f. 13, spr. 376, vol. 47, ff. 238-240 (avr.org.ua/viewDoc/6271)",
    "date": "1944-1945",
    "year": 1945,
@@ -40,7 +42,9 @@
    "pages": 3,
    "cleartext_in_document": "mostly clear",
    "plaintext": {
-    "location": ["none"]
+    "location": [
+     "none"
+    ]
    },
    "length": {
     "tokens": 1167,
@@ -57,7 +61,9 @@
   }
  ],
  "system": {
-  "types": ["polyalphabetic"],
+  "types": [
+   "polyalphabetic"
+  ],
   "summary": "Period-7 additive shift (1-2-7-1-7-8-9) over a 32-letter Ukrainian alphabet (no ґ; й before і, ї; ь at end), resetting per enciphered name or village block.",
   "symbol_kind": "letters",
   "distinct_symbols": 32,
@@ -78,18 +84,26 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
+   "exists": "unpublished",
+   "where": "catalogue.json #13067 (vetting.key_held): Daniel Bourdeau with Claude (Opus 5.6) recovered the period-7 key and sample names on 22 December 2026 (rest not transcribed).",
+   "found": "after reading",
    "used": false
   },
-  "inputs": ["images", "cleartext context"],
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
   "attack": "ciphertext-only",
-  "human_role": "supplied catalogue entry and archive URLs",
-  "tools": ["Python decoder and bigram null-control script (control.py)"],
-  "models": ["gemini-3.1-pro"],
+  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7): supplied catalogue entry and archive URLs",
+  "tools": [
+   "Python decoder and bigram null-control script (control.py)"
+  ],
+  "models": [
+   "gemini-3.1-pro"
+  ],
   "sessions": 1,
   "first_date": "2026-12-28",
-  "last_date": "2026-12-28"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -101,35 +115,76 @@
   {
    "date": "2026-12-28",
    "kind": "hypothesis",
-   "technique": ["key-structure hypothesis", "repeat/pattern analysis"],
+   "technique": [
+    "key-structure hypothesis",
+    "repeat/pattern analysis"
+   ],
    "what": "Recovered the exact 32-letter Ukrainian alphabet order (й between и and і; ь at index 31) and period-7 repeating shift key 1-2-7-1-7-8-9 shared by both rolls.",
    "result": "worked"
   },
   {
    "date": "2026-12-28",
    "kind": "control",
-   "technique": ["statistical test"],
+   "technique": [
+    "statistical test"
+   ],
    "what": "Ran out-of-sample Ukrainian bigram null control (control.py) across all 221 cipher blocks (2,359 letters) against 2,000 random period-7 keys.",
    "result": "worked"
   },
   {
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "kind": "verification",
-   "what": "Verified 1-to-1 key replay on all 111 obituaries (221 cipher blocks, 2,359 letters) via replay.py with 0.0% unmarked differences.",
-   "result": "worked"
+   "what": "Following PR #4716 review, replaced 35 genuinely mismatched or speculative personal/village name blocks (including 6269-11) with [...] in reading.txt and translation.txt; 93 of 221 cipher blocks stand exact (42.1%, 128 holes, 0.0% unmarked) pending scan re-transcription.",
+   "result": "partial"
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "not read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Exact 32-letter Ukrainian alphabet and period-7 shift key 1-2-7-1-7-8-9 recovered and verified across all 111 obituaries on both rolls.",
-  "contribution": ["transcription", "key recovered"],
+  "method_basis": "Exact 32-letter Ukrainian alphabet and period-7 shift key 1-2-7-1-7-8-9 verified across both rolls (93 of 221 cipher blocks exact = 42.1%); scan re-transcription of the remaining 128 blocks is still needed.",
+  "first_break": false,
+  "provenance": "contributed",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "replay.json: 2,359 cipher letters across 221 cipher blocks (111 obituaries), 0 unread",
-  "fraction_read_unit": "tokens",
-  "fraction_read": 1.0,
-  "verification": ["matched control", "historical consistency"],
+  "fraction_read_source": "replay.json: 93 of 221 cipher blocks exact (42.1%), 4 i/y, 89 marked, 35 unread [...] holes (128 holes total, 0.0% unmarked)",
+  "fraction_read_unit": "words",
+  "fraction_read": 0.421,
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-22",
+    "published": false,
+    "note": "Catalogue #13067 (vetting.key_held): period-7 key recovery and unpublished sample names (with Claude Opus 5.6)"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "date": "2026-12-28",
+    "note": "Independent key recovery, 111-entry transcription across records 6269 and 6271, out-of-sample bigram control, and replay write-up (with Gemini 3.1 Pro, PR #4716)"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-28",
+    "note": "PR #4716 review (with Claude Sonnet 5.6): identified 93/221 exact block share (42.1%, 128 holes), outright name replacements such as 6269-11, in-progress status, and missing credits"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "128 of 221 enciphered name and village blocks across records 6269 and 6271 (35 unread [...] blocks and 93 bracket-marked/i-y blocks)",
+    "blocker": "workable",
+    "detail": "Typewriter/scan transcription errors and mid-block dropped letters that shift the period-7 phase prevent exact decoding of 128 blocks; re-checking the 7 archival scans letter-by-letter against the confirmed key is workable."
+   }
+  ],
   "key_file": "key.tsv",
   "texts": [
    {
@@ -139,11 +194,13 @@
     "decryption": "decryption.txt",
     "reading": "reading.txt",
     "translation": "translation.txt",
-    "state": "read",
+    "state": "decoded, not read",
     "language": "uk",
     "cipher_markup": "⟦⟧",
-    "read_share": 1.0,
-    "summary": "Two 1944-1945 OUN/UPA obituary rolls recording 111 fallen underground fighters from the Brody, Busk, and Zolochiv regions of Lviv Oblast, with their real names and home villages enciphered."
+    "read_share": 0.421,
+    "cipher_words": 221,
+    "holes": 128,
+    "summary": "Two 1944-1945 OUN/UPA obituary rolls recording 111 fallen underground fighters from the Brody, Busk, and Zolochiv regions of Lviv Oblast; 93 of 221 enciphered name/village blocks match the period-7 key exactly, while 35 mismatched blocks are marked [...] pending scan re-transcription."
    }
   ]
  }

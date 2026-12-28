@@ -32,7 +32,7 @@ MAP = {
 def tr_text(s):
     out = []
     for ch in s:
-        if ch in "[]":
+        if ch in "[].…":
             out.append(ch)
         else:
             low = ch.lower()
