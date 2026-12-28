@@ -1,26 +1,55 @@
 A. index words against tree and digit headings at the same riddle
-  trees: real 18 of 23 exact; control mean 0.355, best 10; 0 of 5000 reach it
+  trees: real 65 of 82 exact; control mean 2.61, best 43; 0 of 5000 reach it
+     not exact: قادبوغی -> قورباغی | heading قورباغه
+     not exact: بشیم -> بشیك | heading بشك
+     not exact: چاجق -> جوجق | heading اناقرنندهولد
+     not exact: طونرد -> حاندر | heading طاندر
+     not exact: تید -> تیر | heading تیركمان
+     not exact: قكجی -> قمجی | heading قامجی
+     not exact: حهاكبل -> طلومبه | heading طلمبه
+     not exact: راصوب -> دولااب | heading دولاب
+     not exact: یهبوززل -> یلباززه | heading یلبازه
+     not exact: لاوغون -> صاغان | heading صوغان
+     not exact: كقدولا -> مقراص | heading مقاص
+     not exact: پدانل -> برونه | heading بروانه
      not exact: جكدوت -> جمرات | heading جمره
      not exact: كحودل -> مطاره | heading مطره
      not exact: پدانل -> برونه | heading بروانه
      not exact: قاال -> قووه | heading قوه
      not exact: قویق -> قایق | heading قامش
-  digits: real 4 of 8 exact; control mean 0.0062, best 2; 0 of 5000 reach it
+  digits: real 31 of 43 exact; control mean 0.613, best 16; 0 of 5000 reach it
+     not exact: كهبدون -> ملبران | heading كولابدانبحوردان
+     not exact: قل اال -> قهووه | heading قهوه
+     not exact: بهایغادت -> بلویغورت | heading بلاویوغورت
+     not exact: عپادمل -> سبوركه | heading سوبوركه
+     not exact: طوجی یتكوز -> حاجییتماز | heading حاجییاتماز
+     not exact: بیهمی -> بیلكی | heading بلهكی
+     not exact: بیهمی حوشی -> بیلكیطاشی | heading بلهكیطاشی
+     not exact: طهوج حقكغی -> حلاجطقمغی | heading حلاجطوقماغی
      not exact: حقل حافل -> طقهطوفه | heading تقهتوقه
      not exact: ماصوبرون -> كولاابدان | heading كلابدان
      not exact: خصوه -> حلاال | heading حلال
      not exact: قپهكبوغی -> قبلمباغی | heading قبلومباغی
-  mean similarity, both: real 0.939 of 31 (0-1); control mean 0.468, best 0.858; 0 of 1000 reach it
+  mean similarity, both: real 0.953 of 125 (0-1); control mean 0.504, best 0.882; 0 of 1000 reach it
 B. kemsala page headings found among the words of the tree and digit headings
-  distinct forms, list of 108: real 14 of 70 exact; control mean 0.371, best 7; 0 of 5000 reach it
-     found: جبوق حاتم ذهب شمع فلقه قنطار قندیل قایق مروحه مناره كستانه نعلجه اورهكه جادر
+  distinct forms, list of 113: real 15 of 74 exact; control mean 0.362, best 7; 0 of 5000 reach it
+     found: جبوق حاتم ذهب شمع شمعدان فلقه قنطار قندیل قایق مروحه مناره كستانه نعلجه اورهكه جادر
 C. digit headings against the index word at the same riddle
-  exact: real 4 of 8 exact; control mean 0, best 0; 0 of 5000 reach it
-  dots ignored (every digit a unit): 0 of 8
+  index words written in digits, against the tree heading: 3 80 400 = جفت | جفت, 400 10 1000 = تیغ | تیغ
+  exact: real 31 of 43 exact; control mean 0.001, best 1; 0 of 5000 reach it
+  dots ignored (every digit a unit): 0 of 43
+     not exact: كولابدانبحوردان | index ملبران
+     not exact: قهوه | index قهووه
+     not exact: بلاویوغورت | index بلویغورت
+     not exact: سوبوركه | index سبوركه
+     not exact: حاجییاتماز | index حاجییتماز
+     not exact: بلهكی | index بیلكی
+     not exact: بلهكیطاشی | index بیلكیطاشی
+     not exact: حلاجطوقماغی | index حلاجطقمغی
      not exact: تقهتوقه | index طقهطوفه
      not exact: كلابدانبحوردان | index كولاابدان
      not exact: حلال | index حلاال
      not exact: قبلومباغی | index قبلمباغی
 D. counts
-  kemsala.tsv 84 headings: {'good': 69, 'riddle': 10, 'uncertain': 2, 'medium': 2, 'unread': 1}
-  digits.tsv 44 headings: {'good': 39, 'medium': 3, 'uncertain': 1, 'unread': 1}
+  kemsala.tsv 92 headings: {'good': 79, 'riddle': 11, 'uncertain': 1, 'unread': 1}
+  digits.tsv 45 headings: {'good': 44, 'medium': 1}

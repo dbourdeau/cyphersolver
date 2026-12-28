@@ -31,7 +31,7 @@ def report(name, n, real, null, unit='exact'):
 I = rows('index_f0.tsv')
 T = [r[1] for r in (l.rstrip('\n').split('\t') for l in open('trees_for_control.tsv', encoding='utf-8')) if r[0] != 'place']
 A = [(r['cipher'], fold(r['heading_word']), r['heading_system']) for r in I
-     if r['heading_system'] in ('trees', 'digits') and r['cipher'] != '—']
+     if r['heading_system'] in ('trees', 'digits') and r['cipher'] != '—' and not r['cipher'][0].isdigit()]
 print('A. index words against tree and digit headings at the same riddle')
 for sysname in ('trees', 'digits'):
     S = [(c, w) for c, w, s in A if s == sysname]
@@ -53,6 +53,8 @@ print('     found:', ' '.join(dec(c, REAL) for c in K if dec(c, REAL) in V))
 print('C. digit headings against the index word at the same riddle')
 place = {r['place']: r['cipher'] for r in rows('digits.tsv')}
 P = [(place[r['heading_place']], dec(r['cipher'], REAL)) for r in I if r['heading_system'] == 'digits']
+W = [(r['cipher'], fold(r['heading_word'])) for r in I if r['cipher'][0].isdigit()]
+print('  index words written in digits, against the tree heading:', ', '.join(f"{c} = {fold(digits(c))} | {w}" for c, w in W))
 def score(tab, first=True):
     n = 0
     for c, w in P:

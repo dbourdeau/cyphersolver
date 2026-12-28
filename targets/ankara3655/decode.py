@@ -29,7 +29,8 @@ def rows(name):
 if __name__ == '__main__':
     for name, dec in (('kemsala.tsv', kemsala), ('index_f0.tsv', kemsala), ('digits.tsv', digits)):
         R = [r for r in rows(name) if r['reading'] not in ('—', '?')]
-        bad = [(r, dec(r['cipher'])) for r in R if fold(dec(r['cipher'])) != fold(r['reading'])]
+        one = lambda c: digits(c) if c[0].isdigit() else dec(c)          # the index writes two words in digits
+        bad = [(r, one(r['cipher'])) for r in R if r.get('heading_system') != 'clear' and fold(one(r['cipher'])) != fold(r['reading'])]
         print(f"{name}: {len(R)} readings, {len(R)-len(bad)} letter for letter")
         for r, d in bad:
             print('  ', r.get('place') or 'f. ' + r['folio'], r['cipher'], '->', d, '| read as', r['reading'])

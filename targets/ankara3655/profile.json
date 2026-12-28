@@ -5,11 +5,11 @@
  "documents": [
   {
    "id": "headings",
-   "read": "read in part",
-   "shelfmark": "Ankara Adnan Otuken Il Halk Kutuphanesi 06 Hk 3655, images 9-57 (portal.yek.gov.tr/works/detail/588875)",
-   "date": "unknown",
-   "year": "unknown",
-   "country": "unknown",
+   "read": "read",
+   "shelfmark": "Ankara Adnan Otuken Il Halk Kutuphanesi 06 Hk 3655, images 8-58 (portal.yek.gov.tr/works/detail/588875)",
+   "date": "12 Jumada I 1216 (20 September 1801)",
+   "year": 1801,
+   "country": "Ottoman Empire",
    "language": "Turkish",
    "cleartext_in_document": "mostly clear",
    "plaintext": {
@@ -18,16 +18,16 @@
     ]
    },
    "length": {
-    "tokens": 660,
+    "tokens": 711,
     "unit": "mixed",
     "measured": true,
     "file": "kemsala.tsv"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "screenshots of the portal's viewer taken by the parent session, enlarged",
-    "image_quality": "fair",
-    "notes": "128 headings: 84 kemsala (kemsala.tsv) and 44 digit groups (digits.tsv); tree headings belong to another record. Index on image 6 in index_f0.tsv. Length counts letters of the kemsala headings plus numbers of the digit headings."
+    "source": "screenshots of the portal's viewer, then the facsimile of images 4-58 in E. N. Anbar's thesis (Gazi 2016, YÖK 440992)",
+    "image_quality": "good",
+    "notes": "137 headings: 92 kemsala (kemsala.tsv) and 45 digit groups (digits.tsv); tree headings belong to another record. Index on images 4-6 in index_f0.tsv. Length counts letters of the kemsala headings plus numbers of the digit headings."
    }
   }
  ],
@@ -56,8 +56,8 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "unknown",
-   "found": "not found",
+   "exists": "partial",
+   "found": "after reading",
    "used": false
   },
   "attack": "published key",
@@ -125,6 +125,27 @@
    "kind": "literature search",
    "what": "Key found in al-Qalqashandi (from Ibn al-Durayhim) and Eguz 2010. Nothing found on these headings, but the MA thesis on the manuscript (Anbar, Gazi) was not reached.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "literature search",
+   "what": "Anbar's thesis (Gazi 2016) obtained and read: it leaves the coded headings unsolved and calls the index mostly unreadable; it gives three answers from other riddle manuscripts, one of them for a heading of this record (9R1), all agreeing.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Facsimile in the thesis: whole index (images 4-6) copied, nine headings added, doubtful ones checked again; 13L2, 19L2, 20R4 and 37L1 read.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "what": "Whole index against tree headings: 65 of 82 exact, random pairings at best 43 in 5,000 (mean 2.6); against digit headings 31 of 43, random at best 16. Digits with shuffled letter values: at best 1 of 43.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
   }
  ],
  "outcome": {
@@ -133,17 +154,17 @@
    "verdict": "not applicable",
    "notes": "Single words, no running text for the letter model; control.py tests the keys instead (control.txt)."
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read with known key",
   "method_basis": "The kemsala key was known from another manuscript and from print. The digit rule was worked out from the headings as ordinary abjad values.",
   "contribution": [
    "transcription"
   ],
-  "fraction_read": 0.922,
+  "fraction_read": 0.978,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "control.txt section D: 118 of 128 headings marked good or stated by the riddle",
+  "fraction_read_source": "control.txt section D: 134 of 137 headings marked good or stated by the riddle",
   "key_evidence": "Millet, Ali Emiri Manzum 470 f. 87b; Eguz 2010, 309-310; Subh al-a'sha IX 231. Index and tree headings of the same book agree.",
   "verification": [
    "matched control",
@@ -152,19 +173,9 @@
   "key_file": "key.tsv",
   "gaps": [
    {
-    "item": "12R2, 13L2, 19L2",
-    "blocker": "illegible",
-    "detail": "Letter forms uncertain on the captures."
-   },
-   {
-    "item": "digit headings 20R4 (end), 23R1, 37L1",
-    "blocker": "illegible",
-    "detail": "Digits or dots uncertain on the captures."
-   },
-   {
-    "item": "image 50L",
-    "blocker": "needs-physical-access",
-    "detail": "Page not captured; the portal shows it only in its own viewer."
+    "item": "12R2, 36L1",
+    "blocker": "too-short",
+    "detail": "Single words: a personal name not certain, and one heading with no word found."
    }
   ],
   "credits": [
@@ -172,6 +183,13 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "The kemsala key page in Millet, Ali Emiri Manzum 470 f. 87b; explained in print by Esra Egüz, 2010.",
+    "date": "2026-12-28",
+    "source": "targets/ankara3655/NOTES.md"
+   },
+   {
+    "who": "anbar",
+    "role": "transcription",
+    "note": "MA thesis, Gazi Üniversitesi 2016: transcription of the riddles, and the facsimile the headings were checked in.",
     "date": "2026-12-28",
     "source": "targets/ankara3655/NOTES.md"
    }
