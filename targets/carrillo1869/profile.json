@@ -22,7 +22,7 @@
     "location": [
      "none"
     ],
-    "source": "Recovered directly from 1,097 cipher tokens across 8 telegrams (7 interspersed with clear Spanish, 1 wholly enciphered)."
+    "source": "Decoded from 1,097 cipher tokens across 8 telegrams (7 interspersed with clear Spanish, 1 wholly enciphered) using Carrillo's 27-entry numerical key (24 entries in Narváez 2015 p. 854, extended with 29=ñ, 45=ll, 58=j)."
    },
    "length": {
     "tokens": 1097,
@@ -33,7 +33,7 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Transcribed from high-resolution renders of Memórica México scans of AHSEDENA XI/481.4/9288 (pp. 9-10, 19, 21) and XI/481.4/10846 (pp. 5, 8-11, 18-19).",
+    "source": "Transcribed from high-resolution renders of Memórica México scans of AHSEDENA XI/481.4/9288 (pp. 9-10, 19, 21) and XI/481.4/10846 (pp. 5, 8-11, 18-19), collated against Brice Dudout's independent Claude transcription (1,091/1,097 initial agreement + 6 sheet-verified corrections).",
     "image_quality": "good"
    }
   }
@@ -42,14 +42,14 @@
   "types": [
    "monoalphabetic"
   ],
-  "summary": "Pure 1-to-1 monoalphabetic numerical substitution using 26 arbitrary 2-digit numbers (15-95, including Spanish digraphs 45=ll and 69=rr, plus 29=ñ and 58=j), separated by periods, hyphens, or spaces without consistent word divisions.",
+  "summary": "Numerical substitution using 27 arbitrary 2-digit numbers (15-95, including Spanish digraphs 45=ll and 69=rr, 29=ñ, and homophones 58=j and 88=j), separated by periods, hyphens, or spaces without consistent word divisions.",
   "symbol_kind": "digits",
-  "distinct_symbols": 26,
+  "distinct_symbols": 27,
   "diacritics": {
    "used": false
   },
   "homophones": {
-   "used": false
+   "used": true
   },
   "nomenclator": {
    "present": false
@@ -62,16 +62,17 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
+   "exists": "unpublished",
+   "found": "after reading",
    "used": false,
-   "where": "Checked dbourdeau/cyphersolver catalogue.json, targets/, PRs, and issues on 2026-12-28. Roberto Narváez (Historia Mexicana 65/2, 2015, p. 854) prints Carrillo's key table with two other telegrams, but none of these eight appear in his article; catalogue #13020 notes an unpublished screening draft from 21 Dec 2026."
+   "where": "Roberto Narváez (Historia Mexicana 65/2, 2015, p. 854, https://doi.org/10.24201/hm.v65i2.3164) prints Carrillo's numerical key table (24 of our 27 values, including 88=j; 29=ñ, 45=ll, 58=j are not in his table) and reports delivering decipherments of 16 of the 18 telegrams of exp. 9288 to the SEDENA archive on 7 December 2013 (likely including Telegrams 3, 6, and 8 here; unpublished and not seen). Catalogue #13020 also notes an unpublished screening draft from 21 Dec 2026."
   },
   "inputs": [
-   "images"
+   "images",
+   "published key"
   ],
-  "attack": "ciphertext-only",
-  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival decipherment and verification; AI collaborator (Gemini) transcribed all 11 scan pages from AHSEDENA XI/481.4/9288 and XI/481.4/10846, independently recovered and verified all 26 entries of Carrillo's numerical key, and ran replay and 5,000-trial permutation controls.",
+  "attack": "published key",
+  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival decipherment and verification; AI collaborator (Gemini) transcribed all 11 scan pages from AHSEDENA XI/481.4/9288 and XI/481.4/10846, independently recovered 26 key entries (including 29=ñ, 45=ll, 58=j outside Narváez's 2015 table), incorporated 88=j from Narváez (2015) and 6 sheet-verified corrections from Brice Dudout's collation, and ran replay and 5,000-trial permutation controls.",
   "models": [
    "Gemini"
   ],
@@ -79,7 +80,7 @@
    "targets/carrillo1869/replay.py",
    "targets/carrillo1869/control.py"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-28",
   "last_date": "2026-12-28"
  },
@@ -97,7 +98,7 @@
     "frequency analysis",
     "repeat/pattern analysis"
    ],
-   "what": "Transcribed all 1,097 tokens across 71 cipher spans in 8 telegrams and recovered/verified all 26 monoalphabetic key values (including 45=ll, 69=rr, 29=ñ).",
+   "what": "Transcribed all 1,097 tokens across 71 cipher spans in 8 telegrams, independently recovered 26 key values (extending Narváez's 2015 table with 29=ñ, 45=ll, 58=j), and adopted 88=j from Narváez (2015, p. 854) for 27 total entries.",
    "result": "worked"
   },
   {
@@ -106,20 +107,20 @@
    "technique": [
     "statistical test"
    ],
-   "what": "Verified mechanical replay (1,080/1,097 mapped, 0.0% unmarked diff) and 5,000-trial Spanish trigram permutation control (Z = +8.52, 0/5000).",
+   "what": "Collated transcription against Brice Dudout's independent copy (1,091/1,097 initial agreement + 6 sheet-verified updates), verified mechanical replay (1,082/1,097 mapped, 1,064 exact, 0.0% unmarked diff), and ran 5,000-trial Spanish trigram permutation control (Z = +9.22, 0/5000).",
    "result": "worked"
   }
  ],
  "outcome": {
   "class": "read",
   "key": "recovered",
-  "first_break": true,
-  "method": "key recovered from ciphertext-only",
-  "method_basis": "All 26 entries of Carrillo's numerical key were independently recovered and verified from the 1,097-token corpus across 8 telegrams, confirmed by a 5,000-trial Spanish trigram permutation control (Z = +8.52, 0/5000).",
+  "first_break": "unpublished prior",
+  "method": "read with known key",
+  "method_basis": "Twenty-four of the 27 key entries (including 88=j) appear in Roberto Narváez's published table of Carrillo's key (Historia Mexicana 65/2, 2015, p. 854); three entries (29=ñ, 45=ll, 58=j) are not in his table and were recovered directly from the 8 telegrams, alongside independent recovery of all 26 original entries. Confirmed by mechanical replay (1,064/1,082 mapped tokens exact, 0.0% unmarked diff) and a 5,000-trial Spanish trigram permutation control (Z = +9.22, 0/5000).",
   "key_file": "key.tsv",
   "contribution": [
    "transcription",
-   "key recovered"
+   "key extended or corrected"
   ],
   "credits": [
    {
@@ -129,16 +130,30 @@
     "note": "Catalogue entry 13020 and screening note from the hunt of 21 Dec 2026"
    },
    {
+    "who": "narvaez",
+    "role": "key or decipherment used",
+    "date": "2015",
+    "source": "https://doi.org/10.24201/hm.v65i2.3164",
+    "published": true,
+    "note": "Published Carrillo's numerical key table in Historia Mexicana 65/2 (2015), p. 854 (24 of 27 entries here, including 88=j; 29=ñ, 45=ll, 58=j are not in his table), and reported delivering decipherments of 16 of 18 telegrams of exp. 9288 to SEDENA on 7 December 2013 (unpublished, not seen)."
+   },
+   {
     "who": "agp1p7",
     "role": "solution",
     "date": "2026-12-28",
-    "note": "Full 1,097-token transcription of all 8 telegrams, 26-entry key recovery/verification, Spanish reading, English translation, replay, and 5,000-trial control, with Gemini"
+    "note": "Full 1,097-token transcription of all 8 telegrams, independent recovery and extension of Carrillo's key (adding 29=ñ, 45=ll, 58=j to Narváez's 2015 table), Spanish reading, English translation, replay, and 5,000-trial control, with Gemini"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-28",
+    "note": "Independent collation of all 8 telegrams with Claude agents (1,091/1,097 initial token agreement), 6 sheet-verified transcription updates, clear-text notes (F. Carrillo, G. Cuervo, esto), and Narváez (2015) table/SEDENA submission citation"
    }
   ],
-  "fraction_read": 0.9845,
+  "fraction_read": 0.9863,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "1,080 of 1,097 cipher tokens decoded verbatim by key.tsv (17 single-token clerical slips left unmapped).",
+  "fraction_read_source": "1,082 of 1,097 cipher tokens decoded verbatim by key.tsv (1,064 exact in replay; 18 marked in-key slips; 15 single-token slips left unmapped, including overwritten 19/49 left open as 49).",
   "verification": [
    "statistical test",
    "historical consistency"
@@ -150,21 +165,21 @@
    "tokens": 1097,
    "types": 40,
    "tokens_per_type": 27.43,
-   "score": -7.9672,
+   "score": -7.9806,
    "nulls": {
     "permutation": {
      "n": 5000,
-     "mean": -12.2571,
-     "sd": 0.5038,
-     "max": -10.1396,
-     "z": 8.52,
+     "mean": -12.3906,
+     "sd": 0.4784,
+     "max": -10.3218,
+     "z": 9.22,
      "p": 0.0
     }
    },
    "verdict": "pass",
-   "notes": "5,000 random permutations of the 26 plaintext values in key.tsv on #13020: Z = +8.52, 0/5000 (es.json.gz)."
+   "notes": "5,000 random permutations of the 27 plaintext values in key.tsv on #13020 (1,082 mapped tokens, 1,091 chars): Z = +9.22, 0/5000 (es.json.gz)."
   },
-  "key_evidence": "Recovered 26-entry numerical key decodes 1,080/1,097 tokens verbatim across all 71 cipher spans in 8 telegrams.",
+  "key_evidence": "27-entry numerical key (24 from Narváez 2015 p. 854, 3 extended from these telegrams) decodes 1,082/1,097 tokens verbatim (1,064 exact) across all 71 cipher spans in 8 telegrams.",
   "provenance": "contributed",
   "texts": [
    {
@@ -180,8 +195,8 @@
     "translation": "translation.md",
     "summary": "Eight operational telegrams from Guadalajara, León, Charcas, and Saltillo (June 1869–October 1871) reporting arrests of Imperialist officers, a Jalisco conspiracy and state-of-siege request, a cavalry desertion attempt, and rebel movements in Coahuila and Nuevo León before the Plan de la Noria.",
     "cipher_words": 202,
-    "holes": 17,
-    "read_share": 0.9845
+    "holes": 15,
+    "read_share": 0.9863
    }
   ]
  }

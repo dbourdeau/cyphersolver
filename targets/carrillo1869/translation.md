@@ -14,7 +14,7 @@ Deposited at Guadalajara on 19 June 1869; received in Mexico City on 21 June 186
 
 > I have arrested four Imperialist military officers accused of attempting to suborn the force under my command [repeated: one of my command], one of them caught in the act. They fall under section four of the Law of 15 September [repeated], and if not, to whom should I turn them over?
 
-J. Carrillo
+F. Carrillo *(signed F. Carrillo on the sheet; catalogued as Col. José de Jesús Carrillo)*
 
 ---
 
@@ -32,7 +32,7 @@ Deposited at Guadalajara on 8 January 1870; received in Mexico City on the same 
 
 > The day before yesterday an extraordinary courier departed from here. The Government is requested to authorize Carrillo to organize a battalion and a cavalry corps, and to summon to that capital by order of the Ministry the most pernicious officers on inactive status; I consider both measures indispensable, as peace threatens to be disturbed. I am prepared to supply the contingent, but the Legislature directs that it be filled with convicts; neither is the number sufficient nor can they be trusted. The State has no funds to recruit. It requests that recruitment be carried out at Federal expense. All of this is urgent, for owing to the lack of cavalry nothing is guarded except this garrison, and the agitators are organizing their efforts in the rest of the State.
 
-J. Cuervo
+G. Cuervo
 
 ---
 
@@ -50,7 +50,7 @@ Sent on the 22nd of the current month; received from Guadalajara on 23 June 1870
 
 > Some soldiers attempted to desert in the 14th Cavalry; once subdued, proceedings are underway against them to provide a salutary and exemplary lesson. Nothing apparently of any other kind of plotting.
 
-J. Carrillo
+F. Carrillo *(signed F. Carrillo on the sheet; catalogued as Col. José de Jesús Carrillo)*
 
 ---
 
@@ -59,7 +59,7 @@ Sent from Charcas on 27 September 1871; received in Mexico City on the same day 
 
 > Vague reports regarding the uprising of Martínez. I will soon notify you of its significance. I continue my march; if they attack me I will fight the rebels. Rumors concerning Coahuila and understandings between Treviño and Martínez; I will clarify them. I am heading toward Zepeda.
 
-J. Carrillo
+F. Carrillo *(signed F. Carrillo on the sheet; catalogued as Col. José de Jesús Carrillo)*
 
 ---
 
@@ -68,4 +68,4 @@ Sent from Saltillo on 8 October 1871; received in Mexico City on 9 October 1871 
 
 > More war materiel and troops are urgently needed to suppress the rebellion promptly. On this frontier, Parras and Río Grande have pronounced; Monclova will soon follow as well; I am facing the enemy in sight. I expect to be attacked if Cortina and Corella do not threaten Monterrey soon. I have insufficient resources for a prolonged resistance. Cavalry and artillery have not arrived.
 
-J. Carrillo
+F. Carrillo *(signed F. Carrillo on the sheet; catalogued as Col. José de Jesús Carrillo)*
