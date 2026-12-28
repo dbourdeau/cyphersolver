@@ -4,6 +4,8 @@ Three cipher passages in letters of the Dutch envoy in Copenhagen, D. van Wijnga
 
 **Status: read in part, with a single reader.** The key is confirmed by contemporary glosses; the one passage without a gloss is read by the rule alone and no second reader has seen it.
 
+**Prior solution: used.** The two glossed letters were already deciphered at the time (the words written between the lines). The contemporary gloss was used to read them: `reading.md` follows the spelling of the gloss and puts the glossed words in square brackets. They are not new readings. Only the three words of scan 15 left, read by the rule alone, are not covered by a gloss. See `PRIOR_ART.md`.
+
 ## System
 
 As in `wijngaerden1673`: a 24-letter alphabet, three consecutive numbers per letter (28 to 99), shifted by an indicator from 1 to 24 written before the passage (here 14, 1 and 11); three-digit numbers are names. The table `key.tsv` lists the three indicators in use. Entries marked "glossed" were seen in a glossed word; "rule only" ones follow from the rule, and indicator 11 has no gloss at all in this volume.
@@ -37,7 +39,7 @@ Indicator 11, then `46 65 78 97 50 / 76 71 35 76 83 30 30 95 84 47 / 46 94 52 69
 
 - The indicator, two dotted 1s, was first read as 22; that gives nothing. Of the 24 possible indicators only 11 gives Dutch.
 - No gloss in this volume uses indicator 11: this reading rests on the rule, not on the learned table.
-- Ritz is probably Peder Reedtz, chancellor of the realm of Denmark. This is an identification from memory, to be sourced.
+- The text itself calls Ritz the Chancellor of the Realm. Who he was has not been verified: no source in this folder identifies him, and an earlier guess made from memory has been withdrawn.
 - Nineteen numbers, three words: too short for a statistical test of its own.
 
 ## Differences from the glosses
@@ -48,6 +50,7 @@ Indicator 11, then `46 65 78 97 50 / 76 71 35 76 83 30 30 95 84 47 / 46 94 52 69
 
 - One transcription, by a Claude agent that knew the key. No second reader, and no person has checked the numbers or the reading. A second, blind reader is still to do, scan 15 left first.
 - The test is not blind (see above).
+- The last sentence of the 13/23 July letter was re-translated after a reading by the maintainers: the Dutch names no subject, so "he" is supplied in `translation.md`.
 - On the 67 words used for learning, 17 were skipped because the number of numbers and the number of letters differ.
 - Prior work not searched: DECODE, printed editions, the 1672 registers of the States General (NL-HaNA 1.01.02). This repository holds nothing on inv. 1566 as of 28 December 2026; no open pull request does.
 - `lecture.py` (the decryption, run after the measurement) was started without `-I`; the measurement was started with `python3 -I -B`.
@@ -55,4 +58,4 @@ Indicator 11, then `46 65 78 97 50 / 76 71 35 76 83 30 30 95 84 47 / 46 94 52 69
 
 ## Files
 
-`transcription.tsv`, `key.tsv`, `decryption.txt`, `ecarts.tsv`, `reading.md`, `translation.md`; the hashed test: `CRITERION.md`, `CRITERION.sha256`, `mesure.py`, `resultats.json`, `lecture.py`.
+`transcription.tsv`, `key.tsv`, `decryption.txt`, `ecarts.tsv`, `reading.md`, `translation.md`, `PRIOR_ART.md`; the hashed test: `CRITERION.md`, `CRITERION.sha256`, `mesure.py`, `resultats.json`, `lecture.py`.

@@ -147,13 +147,14 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Two of the three letters carry a decipherment of the time between the lines (scans 30-33). Nothing found for scan 15 left. DECODE, printed editions and the 1672 registers were not searched.",
+   "where": "Two of the three letters carry a decipherment of the time between the lines (scans 30-33), and the two glossed letters were already deciphered at the time: the contemporary gloss was used to read them (reading.md follows its spelling and puts the glossed words in square brackets), so they are not new readings. Nothing found for scan 15 left. DECODE, printed editions and the 1672 registers were not searched.",
    "found": "during attempt",
-   "used": false
+   "used": true
   },
   "inputs": [
    "images",
    "transcription",
+   "cleartext context",
    "sibling key"
   ],
   "attack": "sibling key",
@@ -224,9 +225,9 @@
     "detail": "No second transcription; the test was not blind."
    },
    {
-    "item": "Identification of Ritz (Peder Reedtz?)",
+    "item": "Identification of Ritz",
     "blocker": "workable",
-    "detail": "From memory, to be sourced."
+    "detail": "The text names him Chancellor of the Realm; who he is has not been verified."
    },
    {
     "item": "Prior work: DECODE, editions, 1672 registers of the States General",
@@ -244,8 +245,8 @@
     "language": "nl",
     "state": "read in part",
     "cipher_markup": "*",
-    "note": "Indicator 11, no gloss: read by the 1673 rule alone, one reader, three words. Probable identification of Ritz not yet sourced.",
-    "summary": "The Chancellor of the Realm, Ritz (probably Peder Reedtz of Denmark, to be sourced)."
+    "note": "Indicator 11, no gloss: read by the 1673 rule alone, one reader, three words. Identification of Ritz not verified.",
+    "summary": "The Chancellor of the Realm, Ritz (identification not verified)."
    },
    {
     "doc": "1672-07-23",
