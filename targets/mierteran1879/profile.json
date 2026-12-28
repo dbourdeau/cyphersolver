@@ -298,7 +298,8 @@
   },
     {"date": "2026-12-26", "kind": "transcription", "what": "Issue #4024 (warrofua, with Anthropic Claude): blind AI copy of the four telegrams, filed in verification/blind_copy_4024 with its hashes. Review: hashes recomputed, copy decoded with key_K2.tsv. It would raise the sure words from 151 to 155 (cautious) or 161 (every word without a doubt mark) of 196. Maintainer decision of 26 Dec 2026: the copy counts as independent, cautious count 155 of 196 (0.791), T3 83 of 112; under the 80% floor, status in progress.", "result": "partial"},
     {"date": "2026-12-26", "kind": "transcription", "what": "Issue #4024 (warrofua): a person, the contributor, read the six left-out words of T3 on enlarged pictures of the scan without the figures of any copy. siete and Suárez agree with the second copy and give the word: sure. Agüero, diez, Gutiérrez and ayudante stay holes. 157 of 196 (0.801), T3 85 of 112.", "result": "partial"},
-    {"date": "2026-12-28", "kind": "transcription", "what": "Verification: a third blind copy of all four telegrams by an AI agent with no repository access, no key and no sight of the key page (300 dpi renders of the 150 ppi scan; 19 doubtful figures, one group lost to the hole on p. 27), filed in verification/blind_copy_2026-12-28. collate.py aligns it group by group with the frozen transcription, transcription_v2, marcelolacanna's copy (#3198), two-cool's first copy (T1, T2, T4) and the copy of #4024: of 1,118 places 1,013 agree undoubted, 56 differ, 49 are doubted only; the blind copy has the frozen figures at 1,091. Decisions of 28 Dec 2026 (session, by Daniel Bourdeau's delegation of 20 Dec): the blind copy is independent; a word with AI-admitted struck groups is sure when the blind copy reads them without doubt; a disputed place is settled by at least two undoubted independent copies with no other reading as many; two against two is a hole; slips on the form stay holes. Sure: T1 esto (37, three copies against two) and pueden (30, marcelolacanna's and two-cool's; doubtful elsewhere), T3 Antonio, Agüero, capitán before Juan Manuel. Holes: T3 siete (60/66) and repartieron (94/92), two against two. The lone 19 before Lorenzo is 12 (s) in three copies, the plural of subtenientes: one word fewer. Nine settled groups put in transcription_v2. Recount: T1 29 of 34, T2 21 of 23, T3 86 of 111, T4 24 of 27; 160 of 195 (0.821).", "result": "partial"}
+    {"date": "2026-12-28", "kind": "transcription", "what": "Verification: a third blind copy of all four telegrams by an AI agent with no repository access, no key and no sight of the key page (300 dpi renders of the 150 ppi scan; 19 doubtful figures, one group lost to the hole on p. 27), filed in verification/blind_copy_2026-12-28. collate.py aligns it group by group with the frozen transcription, transcription_v2, marcelolacanna's copy (#3198), two-cool's first copy (T1, T2, T4) and the copy of #4024: of 1,118 places 1,013 agree undoubted, 56 differ, 49 are doubted only; the blind copy has the frozen figures at 1,091. Decisions of 28 Dec 2026 (session, by Daniel Bourdeau's delegation of 20 Dec): the blind copy is independent; a word with AI-admitted struck groups is sure when the blind copy reads them without doubt; a disputed place is settled by at least two undoubted independent copies with no other reading as many; two against two is a hole; slips on the form stay holes. Sure: T1 esto (37, three copies against two) and pueden (30, marcelolacanna's and two-cool's; doubtful elsewhere), T3 Antonio, Agüero, capitán before Juan Manuel. Holes: T3 siete (60/66) and repartieron (94/92), two against two. The lone 19 before Lorenzo is 12 (s) in three copies, the plural of subtenientes: one word fewer. Nine settled groups put in transcription_v2. Recount: T1 29 of 34, T2 21 of 23, T3 86 of 111, T4 24 of 27; 160 of 195 (0.821).", "result": "partial"},
+    {"date": "2026-12-28", "kind": "reading", "what": "Recount after a read-only claims review: marcelolacanna's copy (made with an AI assistant, decryption interleaved) and twocool's first copy (frozen together with the key) were made with the key in hand, so they are compared but do not vote (session decision of 28 Dec 2026 under Daniel Bourdeau's delegation of 20 Dec). Voting copies: the frozen transcription, the blind copy of #4024 (its first agent told six names), Joshua Farrow's six readings and the blind copy of 28 Dec; a place one voting copy reads without doubt and none contradicts also counts. collate.py re-run with VOTERS. Holes: T1 pueden (doubtful in every voting copy), T3 Robleda (98/38), T4 vestuario (82/84). Sure: T3 repartieron (94, two against one), siete (66, the copy of #4024 and Farrow against the frozen 60; transcription_v2 60>66), Jacinto (84, one undoubted copy, none against); esto stays sure (37, two against one). The reviewer's own run gave 158 of 195 with esto a hole; the rule as written settles esto. Recount: T1 28 of 34, T2 21 of 23, T3 88 of 111, T4 23 of 27; 160 of 195 (0.821); lowest telegram 0.793.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -342,13 +343,13 @@
    {
     "who": "marcelolacanna",
     "role": "verification",
-    "note": "Issue #3198: the same key from the same pair, independently; corrections, among them the name Abelardo Pinto.",
+    "note": "Issue #3198: the same key from the same pair, independently; corrections, among them the name Abelardo Pinto. The transcription was made with the key and an AI assistant, so it is compared but does not vote in the collation of 28 Dec 2026.",
     "date": "2026-12-22"
    },
    {
     "who": "two-cool",
     "role": "verification",
-    "note": "Comment on issue #3198: own transcription of the telegrams of 27 February and 16 April and own key; read *de aquel* in the first telegram.",
+    "note": "Comment on issue #3198 (credited as twocool, as he asked): own transcription of the telegrams of 27 February and 16 April, frozen together with his own key; read *de aquel* in the first telegram.",
     "date": "2026-12-23"
    },
    {
@@ -367,24 +368,29 @@
   ],
   "gaps": [
    {
-    "item": "20 Mar 1879 (hand B): 25 holes in 111 cipher words, most of them single slips on the form (8/2, 1/7, 4/9, 6/5 and others: plaza 83 for a, Gutiérrez 68 for t) in names and common words, the same in every copy",
+    "item": "20 Mar 1879 (hand B): 23 holes in 111 cipher words, most of them single slips on the form (8/2, 1/7, 4/9, 6/5 and others: plaza 83 for a, Gutiérrez 68 for t) in names and common words, the same in every copy",
     "blocker": "workable",
     "detail": "A second telegram of hand B in this key would settle some; slips written on the form stay holes under the key we have (it is rebuilt, so the one-digit rule does not apply), and no copy settles them."
    },
    {
-    "item": "20 Mar 1879: places where the independent copies split: siete 60/66 and repartieron 94/92 (two against two), Jacinto 84/24 and Jefatura 63/53 (one against one), García (doubtful in every copy)",
+    "item": "20 Mar 1879: places where the voting copies split one against one (Robleda 98/38, Jefatura 63/53) or are doubtful in every copy (García)",
     "blocker": "workable",
-    "detail": "Collation of 28 Dec 2026 (verification/blind_copy_2026-12-28/COLLATION.md). A person's blind reading of those groups on the scan, or a sharper image than the 150 ppi scan from AHSEDENA, would settle them."
+    "detail": "Collation of 28 Dec 2026 and its recount (verification/blind_copy_2026-12-28/COLLATION.md). A person's blind reading of those groups on the scan, or a sharper image than the 150 ppi scan from AHSEDENA, would settle them."
    },
    {
     "item": "Unread runs: 'uastrn' (a surname, T3), 12 77 after refundirse, 'anlolos' (T3), 25 in batallones (T4)",
     "blocker": "workable",
-    "detail": "Language-model retry of one-digit variants settles none (scripts/retry_lm.py). Another telegram of Mier y Terán of February-April 1879 in this key would test 25 and 77; none in exp. 9925 or 9924."
+    "detail": "Language-model retry of one-digit variants settles none (scripts/retry_lm.py). The two telegrams of 9 May 1879 (exp. 11850, in mierteran1878) are in this key: they confirm 77 as g, so de aquel and 12 77 stay slips, and they have no 25."
    },
    {
-    "item": "27 Feb 1879, 1.40 p.m.: de aquel (the lone figure 7 or 4, and 77/47 two against two)",
+    "item": "27 Feb 1879, 1.40 p.m.: de aquel (the lone figure 7, not in the key; 77 = g where a is wanted) and pueden (overwritten 38 or 30, doubtful in every voting copy)",
     "blocker": "workable",
-    "detail": "Not settled by the five copies; 77 would still be g where a is wanted. A higher-resolution image from AHSEDENA, or a person reading the scan, would settle the figures."
+    "detail": "Not settled by the voting copies (the two copies made with the key read 30 for pueden but do not vote); 77 is g where a is wanted. A higher-resolution image from AHSEDENA, or a person reading the scan, would settle the figures."
+   },
+   {
+    "item": "16 Apr 1879: vestuario (82/84, one voting copy against one)",
+    "blocker": "workable",
+    "detail": "Recount of 28 Dec 2026: 82 in the frozen copy, 84 in the blind copy of 28 Dec, 82 with a doubt in the copy of #4024. A person at the scan or a sharper image would settle it."
    },
    {
     "item": "16 Apr 1879: Arroyo (torn corner on p. 27)",
@@ -392,11 +398,11 @@
     "detail": "A group may be lost in the tear after 24; every copy marks it lost and no other copy of the telegram is known."
    }
   ],
-  "notes": "Read in part, open avenues: 160 of 195 cipher words sure (0.821) after the collation of a third blind copy on 28 Dec 2026 (157 of 196, 0.801, on 26 Dec; 155 before a person read six words on the scan, 151 before the blind second copy, both issue #4024), over the 80% floor of the open-avenues tier, after the maintainer decision of 24 Dec 2026 made the words resting on AI re-reads of the scan holes. T2 is read by the short-text floor (21 of 23). The pre-registered test failed its absolute bar (0.806 < 0.85) and is reported as such. Scan re-readings by AI agents, not blind and not a person; a person (the contributor of #4024) read six words of T3 on the scan; two blind AI copies (#4024, 28 Dec 2026) are collated with the frozen one, marcelolacanna's and two-cool's, and no person has compared the rest. A first page was withdrawn on 24 Dec 2026, under the floor; written up on 26 Dec 2026 on the page of mierteran1878, the same key.",
+  "notes": "Read in part, open avenues: 160 of 195 cipher words sure (0.821) after the collation of a third blind copy on 28 Dec 2026 and its recount the same day; every telegram over 79% (157 of 196, 0.801, on 26 Dec; 155 before a person read six words on the scan, 151 before the blind second copy, both issue #4024), over the 80% floor of the open-avenues tier, after the maintainer decision of 24 Dec 2026 made the words resting on AI re-reads of the scan holes. T2 is read by the short-text floor (21 of 23). The pre-registered test failed its absolute bar (0.806 < 0.85) and is reported as such. Scan re-readings by AI agents, not blind and not a person; a person (the contributor of #4024) read six words of T3 on the scan; two blind AI copies (#4024, 28 Dec 2026) are collated with the frozen one, and marcelolacanna's and twocool's copies, made with the key, are compared but do not vote (recount of 28 Dec 2026, after the claims review); no person has compared the rest. A first page was withdrawn on 24 Dec 2026, under the floor; written up on 26 Dec 2026 on the page of mierteran1878, the same key.",
   "fraction_read": 0.821,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "Strict count of the four v2 readings (texts/reading_v2_T*.md) under the maintainer decision of 24 Dec 2026 (a word is sure only if sure on the frozen transcription or on an independent one; words resting on an AI agent's re-read of the scan are holes) and the decisions of 28 Dec 2026 (a disputed place is settled by at least two undoubted independent copies with no other reading as many; two against two is a hole; verification/blind_copy_2026-12-28/COLLATION.md): sure words (29 + 21 + 86 + 24) of (34 + 23 + 111 + 27) cipher words = 160 of 195 (0.821). On 26 Dec 2026: 157 of 196 (0.801), with Jefe, Juan, Atanasio and Ruvalcaba in T3 sure on the blind copy of issue #4024 (151, 0.770, before it) and siete and Suárez on that copy and a person's reading of the scan (same issue). The 'en' supplied in T3 is not in the cipher and is not counted (with it as a hole: 151 of 197, 0.766). Before the decision: 159 of 197 (0.807); before the escalation pass: 149 of 198 (0.753).",
+  "fraction_read_source": "Strict count of the four v2 readings (texts/reading_v2_T*.md) under the maintainer decision of 24 Dec 2026 (a word is sure only if sure on the frozen transcription or on an independent one; words resting on an AI agent's re-read of the scan are holes) and the decisions of 28 Dec 2026 (a disputed place is settled by at least two undoubted independent copies with no other reading as many, or by one undoubted copy that no other contradicts; copies made with the key, marcelolacanna's and twocool's, are compared but do not vote; verification/blind_copy_2026-12-28/COLLATION.md): sure words (28 + 21 + 88 + 23) of (34 + 23 + 111 + 27) cipher words = 160 of 195 (0.821). First collation of 28 Dec 2026 (those two copies voting): (29 + 21 + 86 + 24) = 160 of 195. On 26 Dec 2026: 157 of 196 (0.801), with Jefe, Juan, Atanasio and Ruvalcaba in T3 sure on the blind copy of issue #4024 (151, 0.770, before it) and siete and Suárez on that copy and a person's reading of the scan (same issue). The 'en' supplied in T3 is not in the cipher and is not counted (with it as a hole: 151 of 197, 0.766). Before the decision: 159 of 197 (0.807); before the escalation pass: 149 of 198 (0.753).",
   "key_file": "key_K2.tsv",
   "texts": [
    {
@@ -406,13 +412,13 @@
     "decryption": "texts/decryption_v2_T1.txt",
     "reading": "texts/reading_v2_T1.md",
     "language": "es",
-    "summary": "The steamer Independencia is without pay or rations because its paymaster Félix Carrasco is on leave in the capital; he must leave that night for Veracruz. 29 of 34 cipher words sure (28 Dec 2026).",
+    "summary": "The steamer Independencia is without pay or rations because its paymaster Félix [Carrasco] is on leave in the capital; he must leave that night for Veracruz. 28 of 34 cipher words sure (recount of 28 Dec 2026).",
     "translation": "texts/translation_v2_T1.md",
     "state": "read in part",
     "clear_markup": "⟨⟩",
     "cipher_words": 34,
-    "holes": 5,
-    "read_share": 0.853,
+    "holes": 6,
+    "read_share": 0.824,
     "reading_review": {
      "grade": "B",
      "by": "Claude agent (escalation pass of 24 Dec 2026, the session that wrote the v2 readings); not a person",
@@ -449,18 +455,18 @@
    },
    {
     "doc": "9925-T3",
-    "label": "20 Mar 1879: officers of the 18th distributed among the battalions",
+    "label": "20 Mar 1879: officers of the 18th distributed among the units",
     "transcription": "transcription_v2.txt",
     "decryption": "texts/decryption_v2_T3.txt",
     "reading": "texts/reading_v2_T3.md",
     "language": "es",
-    "summary": "How the officers of the 18th were distributed among the 17th, 23rd and 25th battalions and the military command, with their names; asks that they be paid like the garrison. 86 of 111 cipher words sure (28 Dec 2026; the supplied 'en' is not counted).",
+    "summary": "How the officers of the 18th were distributed among the units garrisoning the State and the military command, with their names (the 25th battalion is sure here; the numbers of the 17th and 23rd are holes in this telegram and sure only in the telegram of 16 April); asks that they be paid like the garrison. 88 of 111 cipher words sure (recount of 28 Dec 2026; the supplied 'en' is not counted).",
     "translation": "texts/translation_v2_T3.md",
     "state": "read in part",
     "clear_markup": "⟨⟩",
     "cipher_words": 111,
-    "holes": 25,
-    "read_share": 0.775,
+    "holes": 23,
+    "read_share": 0.793,
     "reading_review": {
      "grade": "B",
      "by": "Claude agent (escalation pass of 24 Dec 2026, the session that wrote the v2 readings); not a person",
@@ -469,7 +475,7 @@
      "date": "2026-12-24",
      "note": "Read as sentences against decryption_v2_T3.txt: coherent from end to end, every hole marked, hence B. 85 of 112 cipher words sure on 26 Dec 2026 (79 after the maintainer decision of 24 Dec 2026). No person has reviewed the sentences."
     },
-    "note": "Counted under the maintainer decisions of 24 and 26 Dec 2026 and the decisions of 28 Dec 2026: Antonio, Agüero and capitán (before Juan Manuel) are sure on the blind copy of 28 Dec 2026, siete and repartieron are holes (two copies against two), ayudante and Jacinto stay holes; Jefe and Juan are sure on two copies, Suárez on the copies and a person's reading; the 19 before Lorenzo is 12 (s), so the unread word there goes; 'en' before 'este estado' is not in the cipher and is not counted."
+    "note": "Counted under the maintainer decisions of 24 and 26 Dec 2026 and the decisions of 28 Dec 2026, in the recount with the copies made with the key (marcelolacanna's, twocool's) compared but not voting: Antonio, Agüero and capitán (before Juan Manuel) are sure on the blind copy of 28 Dec 2026; repartieron (94, two voting copies against one), siete (66, the copy of #4024 and Joshua Farrow against the frozen 60) and Jacinto (84, one voting copy without doubt, none against) are sure; Robleda (98/38) is a hole; ayudante stays a hole (a slip on the form); Jefe and Juan are sure on two copies, Suárez on the copies and a person's reading; the 19 before Lorenzo is 12 (s), the plural of subtenientes, so the unread word there goes; 'en' before 'este estado' is not in the cipher and is not counted. 23 holes in 111 cipher words."
    },
    {
     "doc": "9925-T4",
@@ -478,13 +484,13 @@
     "decryption": "texts/decryption_v2_T4.txt",
     "reading": "texts/reading_v2_T4.md",
     "language": "es",
-    "summary": "Asks that the 17th, 23rd and 25th battalions be remembered in the distribution of clothing; the returns are with commander Agustín Camacho y Arroyo. Held out from the key; 24 of 27 cipher words sure.",
+    "summary": "Asks that the 17th, 23rd and 25th battalions be remembered in the distribution of [clothing] (the garments they lack); the returns are with commander Agustín Camacho y [Arroyo]. Held out from the key; 23 of 27 cipher words sure (recount of 28 Dec 2026).",
     "translation": "texts/translation_v2_T4.md",
     "state": "read in part",
-    "read_share": 0.889,
+    "read_share": 0.852,
     "clear_markup": "⟨⟩",
     "cipher_words": 27,
-    "holes": 3,
+    "holes": 4,
     "reading_review": {
      "grade": "B",
      "by": "Claude agent (escalation pass of 24 Dec 2026, the session that wrote the v2 readings); not a person",

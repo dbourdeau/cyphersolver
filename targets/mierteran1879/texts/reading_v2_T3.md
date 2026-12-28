@@ -10,8 +10,12 @@ or whose struck or doubtful group was admitted, by an AI agent looking at the sc
 hole (probable at best), because an AI re-read is not blind: *Juan* (after the first capitán), *ayudante*, *Antonio*
 (José Antonio), *Suárez*, *Agüero*, *capitán* (before Juan Manuel), *Jefe* and *Jacinto*. (en) before *este estado*
 is a word the cipher does not have (`58 82 91 | 61 12 58 61` = *tán este*), supplied for sense: it is neither read nor
-a hole and is not counted (README: the read share counts cipher words only). **111 cipher words, 25 holes, 86 sure
-(0.775)** after the collation of 28 Dec 2026 (`verification/blind_copy_2026-12-28/COLLATION.md`, rule of 28 Dec 2026 in
+a hole and is not counted (README: the read share counts cipher words only). **111 cipher words, 23 holes, 88 sure
+(0.793)** after the recount of 28 Dec 2026 that follows the claims review: marcelolacanna's copy, made with the key, is
+compared but does not vote; *repartieron* (94 in the frozen copy and in issue #4024, 92 in the blind copy of 28 Dec),
+*siete* (66 in issue #4024 and in Joshua Farrow's reading, 60 in the frozen copy) and *Jacinto* (84 without doubt in
+issue #4024 only, the same figure doubtful in the other two voting copies) become sure, *Robleda* (98 frozen, 38 issue
+#4024, one against one) becomes a hole. 111 words, 25 holes, 86 sure (0.775) after the first collation of 28 Dec 2026 (`verification/blind_copy_2026-12-28/COLLATION.md`, rule of 28 Dec 2026 in
 NOTES): *Antonio*, *Agüero* and *capitán* before Juan Manuel become sure (the blind copy of 28 Dec reads their struck
 groups without doubt); *siete* and *repartieron* become holes (the copies are two against two at one group); the lone
 19 before Lorenzo is 12 (s) in three copies, the plural of *subtenientes*, so the unread word there goes (112 words
@@ -22,10 +26,10 @@ capitán), *Atanasio* and *Ruvalcaba* sure; 33 holes, 79 sure (0.705) before it.
 ## Reading
 
 Jefe y oficiales ⟨de⟩ fuerza ⟨del⟩ diez y ocho ⟨que⟩ vino a ⟨es⟩ta [?plaza] ⟨para⟩ [?refundirse] [...] ⟨se⟩
-[?repartieron] ⟨en⟩ cuerpos ⟨que⟩ guarnecen ⟨esto⟩ estado ⟨de la⟩ [?manera] siguiente.
-Batallón [?diez] y [?siete]: [?capitán] Juan [...].
+repartieron ⟨en⟩ cuerpos ⟨que⟩ guarnecen ⟨esto⟩ estado ⟨de la⟩ [?manera] siguiente.
+Batallón [?diez] y siete: [?capitán] Juan [...].
 [?Batallón] [?veintitrés]: capitán Manuel R. Tellez, teniente Agustín [?Flores], sub⟨te⟩nientes Atanasio Sa⟨las⟩
-y [?Jacinto] Robleda.
+y Jacinto [?Robleda].
 Batallón veinticinco: capitán Antonio Loredo, ⟨segundo⟩ [?ayudante] Mar⟨ti⟩n [?Guzmán], teniente Juan Caro [?García],
 [?subtenientes] Lorenzo Pedraza y Jo⟨se⟩ Antonio Ruvalcaba, Jo⟨se⟩ Suárez Agüero.
 Comandancia militar: capitán Juan Manuel [?Gutiérrez].
@@ -42,16 +46,16 @@ Groups as in `transcription_v2.txt`; values from `key_K2.tsv`.
 - diez y ocho: 45 = y in three copies (marcelolacanna's, issue #4024, 28 Dec 2026), 46 = i in the frozen one: settled
   as 45 (28 Dec 2026); either way the words are sure.
 - repartieron: `94 62 94 58 86 71 94 27 21`, the r before *on* is 94 in the frozen copy and in issue #4024, 92 (k) in
-  marcelolacanna's and in the blind copy of 28 Dec 2026, all without doubt: two against two, not settled; a hole since
-  28 Dec 2026.
+  the blind copy of 28 Dec 2026 (and in marcelolacanna's, which does not vote), all without doubt: two voting copies
+  against one, settled as 94; sure (a hole in the first collation of 28 Dec, when marcelolacanna's copy voted).
 - vino: 19 (v) on the scan, where the frozen transcription has 17.
 - plaza: `90 98 83 17 72`, 83 (c) for a. refundirse: `94 91 85 13 91 69 66 94 42 81`, 91 (n) for e; the 9 is clear.
 - [...] after refundirse: `12 77` (s, g): not understood; one word counted.
 - manera: `99 82 91 81 99 62`, the second 99 (m) for r.
 - Batallón diez y siete: diez `84 86 81 17`, 84 (j) for d; siete `52 60 61 48 71`, 60 (h) for i in the
-  frozen transcription and in marcelolacanna's; 66 (i) in the second copy and in the reading of a person on the scan
-  (issue #4024); 60 or 66 in the blind copy of 28 Dec 2026: two against two, not settled; a hole since 28 Dec 2026
-  (sure from 26 to 28 Dec).
+  frozen transcription (and in marcelolacanna's, which does not vote); 66 (i) in the second copy and in Joshua Farrow's
+  reading on the scan (issue #4024); 60 or 66 in the blind copy of 28 Dec 2026: two against one, settled as 66
+  (`transcription_v2.txt` 60>66); sure (sure from 26 Dec, a hole in the first collation of 28 Dec).
 - capitán Juan: capitán `83 88 90 86 18 62 91`, 88 (b) for a; [?Juan]: the last group of p. 28 line 9 is 84 (j) on the
   scan as re-read by an AI agent (not blind; to be checked by a person), 24 in the frozen transcription, 14 in
   marcelolacanna's: a hole.
@@ -74,10 +78,14 @@ Groups as in `transcription_v2.txt`; values from `key_K2.tsv`.
   frozen one): the unread word counted there before 28 Dec 2026 is the plural s.
 - Jefe: first group `84?` in the frozen transcription, 24 in marcelolacanna's; settled as 84 on the image by an AI
   agent (not blind): a hole; 28 Dec 2026: 84 without doubt in the copies of issue #4024 and of 28 Dec 2026, so settled
-  and sure (sure since 26 Dec). Jacinto: `84?` likewise (24 in marcelolacanna's; 84 without doubt only in issue #4024,
-  doubtful, blotted, in the blind copy of 28 Dec 2026): not settled, a hole.
-- ayudante: `62 15 63 69 62 21 58 71`; the frozen transcription, marcelolacanna's, the person (issue #4024) and the
-  blind copy of 28 Dec 2026 have 63 (c) for the u, the copy of issue #4024 53: settled as 63, a slip on the form: a
+  and sure (sure since 26 Dec). Jacinto: `84?` likewise (24 in marcelolacanna's, which does not vote; 84 without doubt
+  only in issue #4024, doubtful, blotted, in the blind copy of 28 Dec 2026): one voting copy reads it without doubt and
+  none reads otherwise, so it counts (recount of 28 Dec 2026; a hole before).
+- Robleda: the l (`98`) is 98 in the frozen copy, 38 (ll) in the copy of issue #4024 and 98 with a doubt in the blind
+  copy of 28 Dec 2026: one voting copy against one, not settled, a hole (recount of 28 Dec 2026; marcelolacanna's 98 does
+  not vote).
+- ayudante: `62 15 63 69 62 21 58 71`; the frozen transcription, marcelolacanna's and the blind copy of 28 Dec 2026
+  (three copies) and Joshua Farrow (issue #4024) have 63 (c) for the u, the copy of issue #4024 53: settled as 63, a slip on the form: a
   hole.
 - y José: 45 = y (K2), `84 97` + clear *se*. José Suárez: 74 = j (K2), `74 37` + clear *se*.
 - Antonio, Suárez, Agüero, capitán (comandancia militar), tres: their last group (or 30 86 in capitán) is crossed by a
@@ -91,9 +99,12 @@ Groups as in `transcription_v2.txt`; values from `key_K2.tsv`.
   and no copy reads another figure without doubt. **28 Dec 2026:** the blind copy reads the struck groups of Antonio
   (97), Agüero (37) and capitán (30 86) without doubt, as the frozen copy and the copy of issue #4024 do, so these three
   words are sure. For Agüero the person read 69 and 31 at two other groups; four copies have 62 and 34, so both are
-  settled as in the frozen copy (*agüero*); marcelolacanna's extra 87 is in no other copy.
-- Gutiérrez: `67 13 68 66 61 34 24 81 57` = *gubierrez*, 68 (b) for t, in four copies and the person's reading (58 in
-  the copy of issue #4024): a slip on the form.
+  settled as in the frozen copy (*agüero*); marcelolacanna's extra 87 is in no other copy. (The first agent of issue
+  #4024 had been told six names: Suárez, Agüero, Carogaria, Flores, Salas, Camacho; Suárez and Agüero are settled by the
+  frozen copy and the blind copy of 28 Dec 2026 without it.)
+- Gutiérrez: `67 13 68 66 61 34 24 81 57` = *gubierrez*, 68 (b) for t, in three copies (the frozen one,
+  marcelolacanna's, the blind copy of 28 Dec 2026) and Joshua Farrow's reading (58 in the copy of issue #4024): a slip
+  on the form.
 - oficiales (first): `97 65 66 63 72 82 36 81 52` = *oficaaqes*, 72 for i and 36 (q in the table) for l.
 - mismo: `39 89 52 39 97` = *mdsmo*, 89 (d) for i. Nación: `91 62 83 68 91 31` = *nacbnn*.
 - Jefatura: `84 61 65 62 58 63 94 62`, 65 written above the line by the writer; 63 (c, crossed in pencil) for u in the
