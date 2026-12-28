@@ -99,7 +99,7 @@ With a French model the scores are -3.031 to -3.200. The copies agree on 2,247 n
 - **72 *s*: back from grade B to grade D.** Both copies read "ss" above it ("a-c-ce-ss"), and before this only one place had *s* ("am-ba-s-a-de", Wien 156). The sound is the same and no reading changes, but by the rule the nine words that need it now count as probable. (Since then: *ss*, grade A, in every folder; see *Readings*.)
 - For all numbers of grade A and B: 227 of 262 places agree with the key, against 15 for the best of 200 shuffled keys. Most of the 35 others are letters of this hand taken for each other by both copies (*se* read "fr", *he* read "hr", *nit* read "mit") short forms ("dz", "v") or a spelling ("Sintzendorff"). 255 *ac* ("al" once) and 1082 *Sinzendorff* keep grade B, because earlier copies have more places for them than there are misses here. No value of grade A was changed.
 
-The earlier forecast of 1,803 words, and of 611 of 642 (0.951) for the draft of 7 January, does not hold. That draft had 605 of 642 (0.942) on 27 December and has 608 (0.947) now.
+The earlier forecast of 1,803 words, and of 611 of 642 (0.951) for the draft of 7 January, does not hold. That draft had 605 of 642 (0.942) on 27 December, 608 (0.947) on 28 December and has 609 (0.948) now.
 
 Older guesses that fit again here, still grade D: 356 *aller* ("auf aller fall", "aus aller sorg"), 380 *besser*, 415 *Befelch*, 1125 *umb*, 1122 *unter*, 667 *ich*. 357 has the value *anderer* in the key; "357-s" and "357-n" here suggest that it is *ander*, and both blind copies read "ander" above it at one place (110 left).
 
@@ -110,16 +110,25 @@ In `reading/`, words in bold are in cipher. Every probable or supplied word is c
 | Piece | Cipher words | Sure | Probable | Supplied | Open | Share sure | With the probable ones |
 |---|---|---|---|---|---|---|---|
 | 4 January | 143 | 133 | 6 | 4 | 0 | 0.930 | 0.972 |
-| 7 January | 642 | 608 | 19 | 15 | 0 | 0.947 | 0.976 |
+| 7 January | 642 | 609 | 19 | 14 | 0 | 0.948 | 0.978 |
 | 9 January | 3 | 3 | 0 | 0 | 0 | 1.000 | 1.000 |
-| 12 January | 173 | 164 | 3 | 6 | 0 | 0.947 | 0.965 |
+| 12 January | 173 | 165 | 3 | 5 | 0 | 0.953 | 0.971 |
 | no. 29 | 480 | 446 | 27 | 6 | 1 | 0.929 | 0.985 |
 | no. 40 | 476 | 444 | 25 | 7 | 0 | 0.932 | 0.985 |
-| together | 1,917 | 1,798 | 80 | 38 | 1 | 0.937 | 0.979 |
+| together | 1,917 | 1,800 | 80 | 36 | 1 | 0.938 | 0.980 |
 
 "Sure" means that every number of the word has a value published or written above it at the time, in a volume of the same code. It does not mean that a person has checked it. The clear words are less certain than the numbers. The three words of 9 January are not called read, because they could not be tested.
 
-**Counted again on 28 December 2026: 1,798 of 1,917 cipher words sure (0.937), before 1,788 (0.932).** 72 leaves grade D again, with another value: it is *ss*, not *s*. The search of Wien 156 (`moermann1725b`) has "ss" above it at five places; with the "ss" of image 110 here that makes six for and one against. The nine words that needed it are sure: *accession*, *access*, *anlass* twice, *lassen*, *lasse*, *hinterlassung*, *gefasset*, *cessierte*. 386 *Buol* is confirmed by the same search: one word more. The table shows the new count; the first one stays in `verification/COMPTES.txt` and `verification/glosses-108-110/blind/COUNTS.txt`. Frozen key and tests are unchanged. The count of the whole code is in `moermann1726c/verification/whole-code/`.
+**Counted again on 28 December 2026: 1,798 of 1,917 cipher words sure (0.937), before 1,788 (0.932).** 72 leaves grade D again, with another value: it is *ss*, not *s*. The search of Wien 156 (`moermann1725b`) has "ss" above it at five places; with the "ss" of image 110 here that makes six for and one against. The nine words that needed it are sure: *accession*, *access*, *anlass* twice, *lassen*, *lasse*, *hinterlassung*, *gefasset*, *cessierte*. 386 *Buol* is confirmed by the same search: one word more. The table showed that count until the one of 29 December below; the first one stays in `verification/COMPTES.txt` and `verification/glosses-108-110/blind/COUNTS.txt`. Frozen key and tests are unchanged. The count of the whole code is in `moermann1726c/verification/whole-code/`.
+
+**Holes looked at again on 29 December 2026: 1,800 of 1,917 cipher words sure (0.938), before 1,798.** The list of holes was written and hashed before the images were opened again. Two holes close, neither by a new value:
+
+- 12 January, *beisambehaltung* (images 102 left, line 20, to 102 right): 470 376 206 50 106 136 22 | 223 51 17, all of grade A. The page mark stood inside the bold text and its bracket was counted as a supplied word. The mark now stands outside. 165 of 173 (0.953); with the word counted once and not as two parts, 164 of 172 (0.953).
+- 7 January, 050 left, line 8: 137 280 give *he-er*. *heer* now stands in the reading, not the modern *hier* in brackets. The postscript (image 109 right, line 23) has the same two numbers with *he* and *er* above them, "heer sein müesse"; twelve lines below, 050 left, line 20, the same sentence has 138 280, *hi-er*. 609 of 642 (0.948).
+
+A second blind reading was made of the words above 102, 511, 825 and others on small cuttings, by a rule fixed beforehand. It confirms none of them, so all stay in grade D: `verification/holes-dec29/`. Where the drafts of 4 and 12 January leave out or change a syllable, the images show the numbers as copied, so those holes stay.
+
+`moermann1726c/verification/whole-code/recount.py` works back to the count published before (1,788) and stops on these two words until its figure for this folder is 1,790. It is left alone here.
 
 ## Prior work
 
