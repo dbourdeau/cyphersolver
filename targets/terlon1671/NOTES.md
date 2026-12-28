@@ -2,8 +2,9 @@
 
 Status: decoded, not read. The key is **not validated**: it was rebuilt from the two sibling despatches A and C and their
 period clears, and its one held-out test failed (0.740 against a bar of 0.85). Despatch B has no clear. 98 cipher words:
-69 sure (0.704, strict count), so under the 80% of the "read in part, open avenues" tier, with workable gaps left. By
-letters, 370 of 444 are sure (0.833) and 410 give sense with the probable ones (0.923). Brice Dudout, with Claude agents.
+**58 sure (0.592, strict count, recount of 24 Dec 2026**; 69 = 0.704 before the recount, see "Escalation pass"), under the
+60% of a counted document. By letters, 360 of 444 are sure (0.811) and 410 give sense with the probable ones (0.923). No
+new held-out test was possible: no fresh material could be reached from this session. Brice Dudout, with Claude agents.
 
 ## Sources
 
@@ -81,9 +82,10 @@ former cloister for a church). Once it succeeds he means to go to Rome and pay h
 bringing the "previleige" with him, and to keep his post until all is carried out. He asks for secrecy. The full text,
 the count and every hole with its reason are in `reading_B.md`.
 
-The count, strict (a word with any probable, supplied or unresolved letter is a hole): **69 of 98 cipher words sure =
-0.704**. Our working sheet had counted "tenir" sure; its `{96}` decodes "des" where the sense wants i, so it is a hole
-here (370 sure letters, not 371).
+The count, strict (a word with any probable, supplied or unresolved letter is a hole): **58 of 98 cipher words sure =
+0.592** since the recount of 24 Dec 2026 (it was 69 of 98 = 0.704; the eleven words it moved are listed under
+"Escalation pass"). Our working sheet had counted "tenir" sure; its `{96}` decodes "des" where the sense wants i, so it is
+a hole here.
 
 ## Transcription doubts
 
@@ -97,6 +99,8 @@ here (370 sure letters, not 371).
 - 394|g|24 97 of {c}hose, 394|g|16 {74}, 394|g|17 56 (B) - read: as transcribed; checked: image (blind sheet), decode; the sense is not given.
 - 394|g|2 and 22 {39} (B) - read: unresolved (39 has no value; 394|g|2 read probable d by the model reading); checked: decode only; not on the image. Open.
 - 394|g|24 {96} (B) - read: as transcribed ("des" where "tenir" wants i); checked: decode only. Open.
+- 393|d|8 {61} and 394|g|21 {97} (B) - read: 61 = de, 97 = o as transcribed; checked: decode only (both give the sense); not on the image. Open; "de" stays a hole, "porteray" is a hole for its 14 anyway.
+- 394|g|14 6? (B) - read: unresolved, inside "plaind?rois" (62 = e likely); checked: decode; the earlier reading had dropped the group. Open.
 - final digits in the binding fold (394|g|1, 3, 8, 9, 13, 14, 16, 17, 18, 24, 25) - read: `?`; checked: image, illegible on the microfilm.
 
 ## Remaining gaps
@@ -108,16 +112,56 @@ here (370 sure letters, not 371).
 - The two `{39}` and the `9?` of 394|g|16: a small blind digit sheet (gain at most 11 letters, so not to 95%) - blocker: workable.
 - Probable words read by sense against the decode ({Sa Sa}inteté 09 02, ten{i}r with {96}, prev{ile}i{g}e 96 90, {desire}, {c}hose with 97) - blocker: workable.
 - No person has read the reading; no second transcription of the digits - blocker: workable.
-- Printed editions of Terlon's papers and Arckenholtz not searched for despatch B - blocker: not-attempted.
+- Choices by sense between the two values of 14 (s/y) and 99 (f/z) in ten words: marked since 24 Dec 2026; a rule of the encipherer's use (in A and C, 14 after a is always y, 7 of 7) is a regularity of French spelling, not a key value, so it was not put in the key - blocker: workable; the maintainer may rule that a choice between two values the key lists is not marked (then 69 of 98).
+- More siblings in H 258 t. 4 (Terlon's other despatches of 1670-1671 and any clear of B): the Foli@ record page loads, but its images (IIIF manifest on ged.scdi-montpellier.fr, viewer on mirador.scdi-montpellier.fr) and the Calames notice of the volume (calames.abes.fr) were refused by this session's network on 24 Dec 2026 - blocker: workable; a session that can reach those hosts (or Chrome) can list and transcribe them.
+- A new held-out test of key v4: needs a Terlon despatch in this key, with a clear, not used so far - blocker: workable; depends on the sibling search above (no fresh material, so nothing was frozen).
+- Print: Arckenholtz, *Mémoires concernant Christine* (1751-1760), not reached (archive.org and the Google Books API refused from this session, 24 Dec 2026); two web searches found no print of despatch B or of a reply to it - blocker: workable. Terlon's own printed *Mémoires* (1681) are said to cover his negotiations up to 1661, before these despatches (not checked here).
 
 ## Escalation
 
 - [x] siblings: A and C, the two other Terlon despatches of the series, gave the key; Christina's own 1668 letters to Rosenbach (t. 8 no. 176; bis 1 ff. 110-111; bis 2 no. 30) are in another system, which neither this key nor the five t. 10 tables read.
 - [x] clear-pages: clears found for A (no. 233, t. 5) and C (t. 4 f. 379); none found for B.
 - [x] known-keys: the five period tables of H 258 t. 10 (ff. 257-261) compared: none is this cipher (it is Terlon's own table, sent by Christina).
-- [ ] print: Arckenholtz, *Mémoires concernant Christine*, and the printed *Mémoires* of Terlon not searched for B.
+- [ ] print: two web searches (24 Dec 2026) found no print of B; Arckenholtz's *Mémoires concernant Christine* could not be opened from this session (archive.org, Google Books API refused). Open.
+- [ ] siblings, second round (24 Dec 2026): the other despatches in H 258 t. 4 not reached (Foli@ images on ged.scdi-montpellier.fr and mirador.scdi-montpellier.fr, Calames refused by the session's network). Open.
 - [x] key-rebuild: v1 (A), v2 (A + C), v3 and v4 (after the digit checks).
 - [x] retry: B re-decoded with each key version and after each digit check; one independent model reading.
+- [x] retry, 24 Dec 2026: every hole retried in context (see "Escalation pass"); none could be closed from the files alone.
+
+## Escalation pass, 24 Dec 2026 (this project)
+
+An escalation pass by this project on the files in the repository, with the images out of reach.
+
+- **Strict recount.** The 98 cipher words were recounted on `reading_B.md` by script (every word of the bold runs with
+  `{`, `}`, `[` or `‹` is a hole). The 29 marked holes were confirmed, but eleven words counted sure were not sure by the
+  README rule: nine take by sense one of the two values of 14 (s/y) - *j'ay*, *vais*, *y* (394|g|2), *j'avay*, *nanty*,
+  *reviendray*, *j'y*, *porteray*, *moy* - and *fait* one of the two of 99 (f/z); the file had marked the same choice
+  once (*pa{ye}*). *plaindrois* (394|g|14) had silently dropped the group `6?` at the line end. All eleven are now marked:
+  **58 of 98 = 0.592** (letters 360 of 444 sure). Counted the other way (a choice between two key values unmarked),
+  69 of 98 = 0.704 with *paye* sure and *plaind‹?›rois* a hole. Either way under 80%; the class does not change.
+- **Siblings and clears.** The Foli@ record page of H 258 t. 4 loads, but its images (IIIF on ged.scdi-montpellier.fr,
+  viewer on mirador.scdi-montpellier.fr) and the Calames notice (calames.abes.fr) were refused by this session's network.
+  No new despatch, clear or reply was reached; **no new held-out test** could be built, so nothing was frozen. Key v4 is
+  unchanged and still not covered by any test (the 1 Dec test was of key v1).
+- **Print.** Two web searches found no print of despatch B or of a reply; a Danish church-history article (Kirkehistoriske
+  Samlinger, on tidsskrift.dk, not reachable here) is reported in a search summary to cite a royal grant to Terlon of
+  26 Sept 1671 for a chapel, which fits the "privilege" of B (not checked here). Arckenholtz could not be opened.
+- **Key rebuild from A and C.** (1) Despatch A writes "de sa sa inteté" with 04 04 (389|d|6): B's `09 02` before
+  *inteté* may be 04 04 misread; that needs the image. (2) 39 is glossed c once in A (`{39}` in *suspect*, 390|g|30) and
+  gives no consistent value in B (d? in *d'aller*, nothing in *?cate*): all three are braced as doubtful digits, so they
+  may be different codes misread. (3) 17 (twice in B, never in A or C) would be m in both places (*sa M.*, *moy*), a
+  homophone beside 16 = m; a value taken from B's own context, so not added. (4) 177 stays "Paris" by alphabetical place
+  (Pa- right after 176 Pape; Pologne would also fall before 195 Prince). (5) 14 after a is y in all 7 cases of A and C,
+  never s: a regularity of the spelling, not of the key, so not used to unmark anything.
+- **Language model.** `lang` model `fr-grand-siecle` (the only French model whose corpus could be fetched here;
+  fr-1650-rome needs archive.org) scored every letter and short syllable for 39 and 17 in their contexts: it did not pick
+  d for *d'aller* nor m for *moy* in its top choices, so it gives no evidence either way. Failure recorded.
+- **Retry in context.** ‹pettass›: with each key value for the lost `9?` (90 du, 91 u, 92 e, 94 qu, 95 f, 96 des,
+  97 o, 99 f/z) it gives *pettaudes*, *pettaedes*, *pettaodes* ... and no French word; 93 and 98 have no value.
+  ‹ejepsif›: its four spellings by the two values of 14 and 99 (*ejepsif*, *ejepyif*, *ejepsiz*, *ejepyiz*) are not
+  French either; *{desire}* (s e s r e i e), *{gardaer}*, *prev{ile}i{g}e* (96 90), *ten{i}r* (`{96}` for 56, the same 9-for-5
+  misreading corrected once in B by the image check), *{c}hose* (97 confirmed, one digit from 57; the one-digit rule
+  does not apply to a rebuilt key): none can be closed without the image or new key material.
 
 ## Prior art
 

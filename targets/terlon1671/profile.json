@@ -148,6 +148,47 @@
    "kind": "literature search",
    "what": "dbourdeau/cyphersolver (main 10b6e5b): pull requests and issues searched for Terlon, Montpellier and 1171; only our own notes (#1135, #1215) and krag1660, another document.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "statistics",
+   "technique": [
+    "other"
+   ],
+   "what": "Escalation pass (this project): strict recount of reading_B.md by script. The 29 marked holes confirmed; eleven words counted sure were holes by the README rule: nine letters chosen by sense between the two values of 14 (s/y), one of 99 (f/z), and 'plaindrois' had dropped the illegible group 6? (394|g|14). Marked: 58 of 98 = 0.592 (was 0.704); 360 of 444 letters sure.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "access",
+   "what": "Sibling search in H 258 t. 4: the Foli@ record page 3642 loads; its IIIF manifest and images (ged.scdi-montpellier.fr), the Mirador viewer (mirador.scdi-montpellier.fr) and the Calames notice (calames.abes.fr) were refused by this session's network. No new despatch or clear reached; no new held-out test could be frozen.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "what": "Two web searches for a print of despatch B or a reply (Arckenholtz, Terlon's Mémoires, Danish church history): nothing on B; a search summary cites a royal grant to Terlon of 26 Sept 1671 for a chapel (Kirkehistoriske Samlinger, tidsskrift.dk not reachable, not checked). Arckenholtz not opened (archive.org and Google Books API refused).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ],
+   "what": "Key rebuild from A and C: A writes 'de sa sa inteté' with 04 04 (389|d|6), so B's 09 02 may be 04 04 misread (image needed); 39 = c once in A, no consistent value in B; 17 = m in both places in B (value from B's own context, not added); 177 kept Paris by alphabetical place; 14 after a = y in 7 of 7 in A and C (a spelling regularity, not used). Key v4 unchanged.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "solver",
+   "technique": [
+    "language-model scoring",
+    "exhaustive search"
+   ],
+   "what": "lang model fr-grand-siecle scored every letter and short syllable for codes 39 and 17 in their four contexts; it did not rank d (d'aller) or m (moy) at the top, so it settles neither. 'pettass' tried with every key value for the lost 9? and 'ejepsif' with both values of 14 and 99: no French word.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -160,10 +201,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.704,
+  "fraction_read": 0.592,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading_B.md: 69 sure of 98 cipher words (strict count: a word with any probable, supplied or unresolved letter is a hole); 370 of 444 cipher letters sure (0.833), 410 with the probable letters (0.923).",
+  "fraction_read_source": "reading_B.md: 58 sure of 98 cipher words (strict count, recount of 24 Dec 2026: a word with any probable, supplied or unresolved letter, or a letter chosen by sense between the two values of 14 s/y or 99 f/z, is a hole; 69 of 98 = 0.704 before the recount); 360 of 444 cipher letters sure (0.811), 410 with the probable letters (0.923).",
   "verification": [
    "key confirms",
    "historical consistency"
@@ -220,8 +261,24 @@
     "blocker": "workable"
    },
    {
-    "item": "printed editions of Terlon's papers and Arckenholtz not searched for despatch B",
-    "blocker": "not-attempted"
+    "item": "letters chosen by sense between the two values of 14 (s/y) and 99 (f/z) in ten words (marked since the recount of 24 Dec 2026)",
+    "blocker": "workable",
+    "detail": "the maintainer may rule that a choice between two values the key itself lists is not marked: then 69 of 98"
+   },
+   {
+    "item": "the group 6? inside 'plaind?rois' (394|g|14), dropped by the earlier reading",
+    "blocker": "illegible",
+    "detail": "second digit in the binding fold of the microfilm"
+   },
+   {
+    "item": "more siblings in H 258 t. 4 (Terlon's other despatches of 1670-1671, any clear or reply for B) and a new held-out test of key v4",
+    "blocker": "workable",
+    "detail": "Foli@ images (ged.scdi-montpellier.fr, mirador.scdi-montpellier.fr) and Calames (calames.abes.fr) refused by this session's network on 24 Dec 2026; no fresh material, nothing frozen"
+   },
+   {
+    "item": "print: Arckenholtz, Mémoires concernant Christine, for despatch B or a reply",
+    "blocker": "workable",
+    "detail": "two web searches found nothing; archive.org and the Google Books API refused from this session on 24 Dec 2026"
    }
   ],
   "texts": [
@@ -235,12 +292,17 @@
     "language": "fr",
     "state": "decoded, not read",
     "cipher_words": 98,
-    "holes": 29,
+    "holes": 40,
     "summary": "Decode, not read: Terlon has favourable answers from the Pope, from the nuncio (at Paris?) and from 'Sa M.' (the King of Denmark?); he will work skilfully for the success of the affair (by the sibling clears, the Catholics' worship in Copenhagen), then go to Rome to pay his respects to Christina and the Pope and bring the privilege with him, keeping his post until it is carried out; he asks for secrecy.",
-    "note": "Key not validated (fitted on the sibling despatches A and C and their period clears; the one held-out test failed). 69 of 98 cipher words sure (0.704), under the 80% of the 'read in part, open avenues' tier, with workable gaps: decoded, not read."
+    "note": "Key not validated (fitted on the sibling despatches A and C and their period clears; the one held-out test failed). 58 of 98 cipher words sure (0.592, strict recount of 24 Dec 2026; 0.704 before it), under 60%: decoded, not read."
    }
   ],
   "key_file": "key/key.tsv",
-  "notes": "No image in the repository: Calames says reproduction of H 258 needs permission, although the IIIF manifests say 'Domaine public'. Images on Foli@ 3642."
+  "notes": "No image in the repository: Calames says reproduction of H 258 needs permission, although the IIIF manifests say 'Domaine public'. Images on Foli@ 3642. Escalation pass of 24 Dec 2026: strict recount 58 of 98 (0.592, was 0.704); siblings, Calames and print not reachable from that session (hosts refused); no new held-out test.",
+  "codes_open": {
+   "open": 3,
+   "total": 55,
+   "tokens_open": 5
+  }
  }
 }
