@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "ahsedena-481-5-293-1-p262",
-      "read": "read",
+      "read": "read in part",
       "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.5/293, vol. 1, PDF pp. 256, 262",
       "date": "29 October 1914",
       "year": 1914,
@@ -38,7 +38,7 @@
     },
     {
       "id": "ahsedena-481-5-31-1-p242-244",
-      "read": "read",
+      "read": "read in part",
       "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.5/31, vol. 1, PDF pp. 242-244",
       "date": "3 November 1914",
       "year": 1914,
@@ -94,9 +94,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "where": "Not in DECODE, Cryptiana, Lasry WWI Cipher Repository, or Bernardo Montalvo's AHSEDENA index; catalogue #13045.",
-      "found": "not found",
+      "exists": "unpublished",
+      "where": "cyphersolver catalogue #13045 (vetting.key_held): Daniel Bourdeau / cyphersolver project recovered the key on 23 December 2026 during source screening and held an unpublished draft reading.",
+      "found": "after reading",
       "used": false
     },
     "inputs": [
@@ -105,7 +105,7 @@
     ],
     "attack": "ciphertext-only",
     "first_date": "2026-12-28",
-    "last_date": "2026-12-28",
+    "last_date": "2026-12-29",
     "human_role": "Target selection and quality standards; AI agent visually transcribed all 5 pages, recovered the 6-column transposition key across all 13 blocks, and ran exhaustive 6! permutation control and mechanical replay.",
     "models": [
       "Gemini (Antigravity)"
@@ -146,31 +146,59 @@
       ],
       "what": "Mechanical replay (docs/_replay.py) reproduces all 13 blocks with 0.0% unmarked differences.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Following review (#4699), updated outcome to read in part (Status: in progress in NOTES.md) with exact replay.json counts (53/76 exact cipher words = 69.7%, 23 holes: 4/9 on 29 Oct and 19/67 on 3 Nov), credited Daniel Bourdeau's 23 Dec 2026 prior key recovery and draft reading (catalogue #13045 vetting.key_held), and set first_break to false.",
+      "result": "partial"
     }
   ],
   "outcome": {
-    "class": "read",
+    "class": "read in part",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "Single 6-column transposition permutation (3,0,1,2,5,4) opens all 13 blocks across both the 29 Oct and 3 Nov 1914 telegrams and ranks #1 of all 720 permutations (z = +7.05).",
+    "method_basis": "Independent re-solution: single 6-column transposition permutation (3,0,1,2,5,4) opens all 13 blocks across both the 29 Oct and 3 Nov 1914 telegrams and ranks #1 of all 720 permutations (z = +7.05); 53/76 cipher words (69.7%) replay exact with 23 bracketed holes pending scan re-check.",
     "contribution": [
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 1.0,
+    "fraction_read": 0.697,
     "fraction_read_method": "measured",
-    "fraction_read_source": "All 13 transposition blocks (397 letters) read in full; 0.0% unmarked differences in replay.json.",
-    "first_break": true,
+    "fraction_read_source": "replay.json: 53 of 76 cipher words exact (69.7%), 23 holes (4 on 29 Oct, 19 on 3 Nov); 372/397 cipher letters exact (93.7%); 0.0% unmarked differences.",
+    "first_break": false,
     "verification": [
       "statistical test",
       "key confirms"
     ],
     "credits": [
       {
+        "who": "bourdeau",
+        "role": "prior solution",
+        "date": "2026-12-23",
+        "published": false,
+        "note": "Key recovered during source screening (catalogue #13045 vetting.key_held) with unpublished draft reading."
+      },
+      {
         "who": "agp1p7",
         "role": "solution",
         "date": "2026-12-28",
-        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): transcription from AHSEDENA Memórica scans (exp. 293 pp. 256, 262; exp. 31 pp. 242-244), 6-column transposition key recovery, reading, translation, exhaustive 6! control.py, and replay."
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): independent re-solution and full write-up — transcription from AHSEDENA Memórica scans (exp. 293 pp. 256, 262; exp. 31 pp. 242-244), 6-column transposition key recovery, draft reading, translation, exhaustive 6! control.py, and replay."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "4 bracketed cipher words on 29 October 1914 telegram (OCT29_B1-B2)",
+        "blocker": "workable",
+        "detail": "Re-checking the typed scan (AHSEDENA exp. XI/481.5/293 vol. 1 p. 262, alongside the partial contemporary decode on p. 256) can separate 1914 telegraph drops from transcription errors."
+      },
+      {
+        "item": "19 bracketed cipher words across 11 blocks on 3 November 1914 telegram (NOV03_B1-B10)",
+        "blocker": "workable",
+        "detail": "Re-checking the handwritten scan (AHSEDENA exp. XI/481.5/31 vol. 1 pp. 242-244) against high-resolution crops can resolve recurring single-letter cursive confusions (c/e, n/u, o/a, m/i, q/n)."
       }
     ],
     "texts": [
@@ -182,9 +210,10 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "es",
-        "state": "read",
-        "cipher_words": 10,
-        "holes": 0,
+        "state": "read in part",
+        "read_share": 0.556,
+        "cipher_words": 9,
+        "holes": 4,
         "summary": "Pesqueira reports that Mr. Cole telegraphed him offering ex-President Theodore Roosevelt's assistance and asks Carranza what to reply."
       },
       {
@@ -195,9 +224,10 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "es",
-        "state": "read",
-        "cipher_words": 62,
-        "holes": 0,
+        "state": "read in part",
+        "read_share": 0.716,
+        "cipher_words": 67,
+        "holes": 19,
         "summary": "Pesqueira warns that the Convention named Eulalio Gutiérrez to draw him away from Carranza, reports that Eulalio's brother Gen. Luis Gutiérrez ordered troop movements in Coahuila (600 men under Col. Salinas to Saltillo and 300 under Col. Carranza from Monclova), and says the Piedras Negras garrison will not obey Luis Gutiérrez without Carranza's ratification."
       }
     ],
