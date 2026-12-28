@@ -1,0 +1,157 @@
+{
+ "schema_version": 1,
+ "target": "scotlords1587",
+ "title": "Memoir on Scottish lords declaring for the King, undated (filed after 1587), BnF Français 15972, ff. 40r-41r: the rows at the foot of the pages are covered by the contemporary decipherment",
+ "documents": [
+  {
+   "id": "fr15972_f40-41",
+   "read": "not read",
+   "shelfmark": "Paris, Bibliothèque nationale de France, Français 15972, ff. 40r-41r (Gallica btv1b10721410g, views 89-91)",
+   "date": "undated, filed after 1587",
+   "year": 1587,
+   "country": "France",
+   "places": {
+    "from": "Scotland",
+    "to": "French court"
+   },
+   "language": "French",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Contemporary decipherment written between the cipher rows; it runs ahead of the cipher and covers the rows at the foot of each page."
+   },
+   "length": {
+    "tokens": 310,
+    "unit": "mixed",
+    "measured": true,
+    "file": "frozen/transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica IIIF, full size 2346 x 3200",
+    "image_quality": "good",
+    "notes": "Ten cipher rows (f. 40r rows 11-16, f. 41r rows 18-21) copied by shape labels; f. 40r rows 11-16 copied again by a second AI reader with no key and no sight of our copy (6 real disagreements on 225 tokens)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Letter signs with one or two homophones each, plus numbers (some barred) for syllables and common words; Tomokiyo's table.",
+  "symbol_kind": "digits and symbols",
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "key_order": "not applicable",
+  "word_division": "partial",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": true
+  },
+  "nulls": {
+   "present": "unknown"
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Interlinear decipherment in the manuscript; key published by S. Tomokiyo (Cryptiana, henryiii.htm).",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "cleartext context"
+  ],
+  "attack": "published key",
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28",
+  "human_role": "Brice Dudout set the project rules; Claude agents transcribed, decoded and measured.",
+  "models": [
+   "Claude (Anthropic) agents"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Tomokiyo's key, frozen, applied to the ten cipher rows without interlinear text: character agreement 0.849 with the period gloss written above earlier rows, best of 200 shuffled keys 0.291; preregistered bar 0.85 missed by 0.001.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "The contemporary decipherment covers the whole memoir; Tomokiyo's key confirms it on the rows that have no interlinear text.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected",
+   "catalogue correction"
+  ],
+  "fraction_read": 0.99,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md: 98 words, 83 sure, 14 probable, 1 restored.",
+  "first_break": false,
+  "verification": [
+   "contemporary decipherment",
+   "key confirms"
+  ],
+  "credits": [
+   {
+    "who": "tomokiyo",
+    "role": "key or decipherment used",
+    "note": "key rebuilt from this memoir (Cryptiana, henryiii.htm)",
+    "date": "2026-12-28"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "transcription, alignment with the gloss, six code values (with Claude agents)",
+    "date": "2026-12-28"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "six code numbers (11, 16, 25, 59 barred, 82 barred, 96) valued from the gloss only",
+    "blocker": "open-codes",
+    "detail": "values fit the gloss; not seen elsewhere"
+   },
+   {
+    "item": "f. 40v rows 12-15 and f. 41r rows 1-17 not transcribed here",
+    "blocker": "not-attempted",
+    "detail": "covered by the interlinear decipherment"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "fr15972_f40-41",
+    "label": "Memoir on Scottish lords, foot of ff. 40r and 41r",
+    "transcription": "frozen/transcription.tsv",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "fr",
+    "state": "decoded, not read"
+   }
+  ],
+  "key_file": "key.tsv",
+  "provenance": "project",
+  "notes": "Catalogue 13079 counts about eleven lines without decipherment; they have their clear in the period gloss, which runs ahead of the cipher rows. The single measurement missed its bar by 0.001 and is reported as it stood."
+ }
+}
