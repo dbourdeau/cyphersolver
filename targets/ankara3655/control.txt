@@ -1,0 +1,26 @@
+A. index words against tree and digit headings at the same riddle
+  trees: real 18 of 23 exact; control mean 0.355, best 10; 0 of 5000 reach it
+     not exact: جكدوت -> جمرات | heading جمره
+     not exact: كحودل -> مطاره | heading مطره
+     not exact: پدانل -> برونه | heading بروانه
+     not exact: قاال -> قووه | heading قوه
+     not exact: قویق -> قایق | heading قامش
+  digits: real 4 of 8 exact; control mean 0.0062, best 2; 0 of 5000 reach it
+     not exact: حقل حافل -> طقهطوفه | heading تقهتوقه
+     not exact: ماصوبرون -> كولاابدان | heading كلابدان
+     not exact: خصوه -> حلاال | heading حلال
+     not exact: قپهكبوغی -> قبلمباغی | heading قبلومباغی
+  mean similarity, both: real 0.939 of 31 (0-1); control mean 0.468, best 0.858; 0 of 1000 reach it
+B. kemsala page headings found among the words of the tree and digit headings
+  distinct forms, list of 108: real 14 of 70 exact; control mean 0.371, best 7; 0 of 5000 reach it
+     found: جبوق حاتم ذهب شمع فلقه قنطار قندیل قایق مروحه مناره كستانه نعلجه اورهكه جادر
+C. digit headings against the index word at the same riddle
+  exact: real 4 of 8 exact; control mean 0, best 0; 0 of 5000 reach it
+  dots ignored (every digit a unit): 0 of 8
+     not exact: تقهتوقه | index طقهطوفه
+     not exact: كلابدانبحوردان | index كولاابدان
+     not exact: حلال | index حلاال
+     not exact: قبلومباغی | index قبلمباغی
+D. counts
+  kemsala.tsv 84 headings: {'good': 69, 'riddle': 10, 'uncertain': 2, 'medium': 2, 'unread': 1}
+  digits.tsv 44 headings: {'good': 39, 'medium': 3, 'uncertain': 1, 'unread': 1}

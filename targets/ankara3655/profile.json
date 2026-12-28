@@ -1,0 +1,171 @@
+{
+ "schema_version": 1,
+ "target": "ankara3655",
+ "title": "Ankara 06 Hk 3655: riddle answers enciphered as red headings in kemsala letters and dotted digits, with an index in kemsala",
+ "documents": [
+  {
+   "id": "headings",
+   "read": "read in part",
+   "shelfmark": "Ankara Adnan Otuken Il Halk Kutuphanesi 06 Hk 3655, images 9-57 (portal.yek.gov.tr/works/detail/588875)",
+   "date": "unknown",
+   "year": "unknown",
+   "country": "unknown",
+   "language": "Turkish",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 660,
+    "unit": "mixed",
+    "measured": true,
+    "file": "targets/ankara3655/kemsala.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "screenshots of the portal's viewer taken by the parent session, enlarged",
+    "image_quality": "fair",
+    "notes": "128 headings: 84 kemsala (kemsala.tsv) and 44 digit groups (digits.tsv); tree headings belong to another record. Index on image 6 in index_f0.tsv. Length counts letters of the kemsala headings plus numbers of the digit headings."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Kemsala: undotted letters exchanged in seven fixed pairs, dotted letters unchanged. Digits: abjad value of each letter, the number of dots giving the rank.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "unknown",
+  "word_division": "kept",
+  "notes": "Two systems used side by side, one word per heading; a third (trees) in the same book is recorded elsewhere."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false
+  },
+  "attack": "published key",
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published key"
+  ],
+  "human_role": "Asked for the headings to be read and checked with a control; did not work on the signs. No reader of Ottoman Turkish has checked the readings.",
+  "tools": [
+   "decode.py",
+   "control.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Red headings on images 8-57 (50L not seen) and the index on image 6 read by eye from enlarged screenshots.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "key from source",
+   "what": "Kemsala key of Millet, Ali Emiri Manzum 470 f. 87b applied unchanged.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "hypothesis",
+   "what": "Digit groups taken as abjad values with dots for tens, hundreds and thousand.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Readings compared with the riddles; ten riddles state or spell the word.",
+   "result": "worked",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "what": "Index (kemsala) against tree headings at the same riddle: 18 of 23 exact, random pairings at best 10 in 5,000; against digit headings 4 of 8, random at best 2. Digits with shuffled letter values: 0 of 8.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "literature search",
+   "what": "Key found in al-Qalqashandi (from Ibn al-Durayhim) and Eguz 2010. Nothing found on these headings, but the MA thesis on the manuscript (Anbar, Gazi) was not reached.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "not applicable",
+   "notes": "Single words, no running text for the letter model; control.py tests the keys instead (control.txt)."
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "The kemsala key was known from another manuscript and from print. The digit rule was worked out from the headings as ordinary abjad values.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.922,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "control.txt section D: 118 of 128 headings marked good or stated by the riddle",
+  "key_evidence": "Millet, Ali Emiri Manzum 470 f. 87b; Eguz 2010, 309-310; Subh al-a'sha IX 231. Index and tree headings of the same book agree.",
+  "verification": [
+   "matched control",
+   "statistical test"
+  ],
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "12R2, 13L2, 19L2",
+    "blocker": "illegible",
+    "detail": "Letter forms uncertain on the captures."
+   },
+   {
+    "item": "digit headings 20R4 (end), 23R1, 37L1",
+    "blocker": "illegible",
+    "detail": "Digits or dots uncertain on the captures."
+   },
+   {
+    "item": "image 50L",
+    "blocker": "needs-physical-access",
+    "detail": "Page not captured; the portal shows it only in its own viewer."
+   }
+  ]
+ }
+}
