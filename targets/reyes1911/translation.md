@@ -1,0 +1,7 @@
+# Translation — Lt. Col. Manuel Reyes (Chínipas) to Gen. Juan A. Hernández (Chihuahua), 13 January 1911
+
+No. 6. From Chínipas, 13 January 1911. Received in Chihuahua. To General Juan A. Hernández.
+
+National Guard officer Teodoro López having been detained in the barracks at the disposal of that general headquarters — because, upon receiving reliable reports that he had received a letter from the rebel leader Rufino Soya via the post, he was required upon receiving them to produce them, showing willingness to do so while claiming they were not for Soya but for his brother; when searched in his pocket he produced other letters of earlier dates, giving evasions. Going afterward to his house to look for them, he returned saying his wife had burned them. Most of the re-electionists assert he is a dangerous man, the letters being compromising for him, not only Pedro Ortiz and perhaps other persons, since Ortiz, in defending him, has become suspected of complicity, as both have fallen into contradictions that do not leave them in a good light. In the uprising of Témoris, López was with the insurgents. Without having suffered personal harm, he has a very bad record; on several occasions he has been accused of three homicides, having been accepted in society out of fear, as is claimed. Judge Ortiz still continues in his office; please instruct me what to do with them.
+
+Lieutenant Colonel Manuel Reyes.
