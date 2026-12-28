@@ -35,6 +35,10 @@ changed to make the word.
 Two readers: Claude's image transcription and the Gemini agent's agree group for group. No blind sheet: clean print.
 - none other: every other group gives, with the key, a word that fits its sentence.
 
+## Second copy (issue #4469, 27 December 2026)
+
+Claude agents for Brice Dudout copied groups 1 to 7 from the image of p. 40 before they opened `key.tsv`. All 41 numbers and the Roman numerals agree, and the key gives the same output. They too read VLL. in g01, so the two numbers after it stay without a value. The letters of `key.tsv`, lines 1 to 7, agree with the verses quoted in it. They had seen a few lines of `profile.json` before. That order is their own statement; the time-stamp is not from outside. One model, one pass. No person looked at the image. Groups 8 to 19, with the holes g16 and g17, were not part of this check.
+
 ## Remaining gaps
 
 - g01, g16, g17 - blocker: needs-physical-access. The edition used a copy held by the R. Commissione; that copy or the

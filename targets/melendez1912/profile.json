@@ -137,7 +137,8 @@
       ],
       "what": "Statistical validation (docs/_validate.py): 137 tokens, 38 types, es-modern order 4: reading -2.425 per letter; random keys -6.738 (z 8.3); key annealed onto shuffled ciphertext best -3.002 (mean -3.192, z 6.2); annealer on the real text -2.482. Verdict: pass.",
       "result": "worked"
-    }
+    },
+    {"date": "2026-12-27", "kind": "verification", "technique": ["key matching"], "what": "Second copy of all nine runs from the CEHM scan by Claude agents for Brice Dudout, made before key.tsv was opened (issue #4463): 137 of 137 numbers agree, also 3 4 at the start, the faint 8 and the last 47. key.tsv gives the same words; ramires stays a hole.", "result": "worked"}
   ],
   "outcome": {
     "validation": {
@@ -240,6 +241,14 @@
         "who": "contemporary",
         "role": "key or decipherment used",
         "note": "The numbered alphabets on CEHM-Carso CMXV.16.1557.1, image 0021."
+      },
+      {
+        "who": "dudout",
+        "role": "verification",
+        "date": "2026-12-27",
+        "covers": "whole telegram",
+        "note": "All nine runs copied from the scan before the key was opened, with Claude agents: 137 of 137 numbers and all words agree; no person looked at the image (issue #4463)",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/4463"
       }
     ],
     "gaps": [

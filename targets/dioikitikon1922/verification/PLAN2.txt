@@ -1,0 +1,19 @@
+PLAN 2 - 11880 and 11879, key "Dioikitikon 1922" against the dictionary of 1937 and the key of 1925
+Written 27 Dec 2026 after PLAN-11880 was scored: 3 of 8 scorable words on the same row (amesos 49, s 34, on 79). Pass mark of plan 1 (4 hits, 60 percent) NOT MET. That result stands and is reported.
+Seen since: entries.tsv lines printed by a grep (among them 4982 diefthyntis p21 r22 +10; 5064 diatheto, diathetis p20 r93 +9; 3298 antithetos p8 r97 -1; 5367 gi p17 r94 +7; 5393 G p16 r39 +6; 9942 ni, 1273 ko, 9513 os).
+Not seen: any page of the 1937 printing (item 95422), the images of E17-166, E17-164 and E19-84.
+
+TEST A (held out: 4 words looked up in the 1937 printing).
+Prediction rule fixed now: 1922 row index = 1937 row index + offset of the nearest listed 1925 entry on the same page (offsets as in KEY.md).
+ 2097 antikathisto: predicted from page of the word, nearest entry antithetos (-1); observed row 97 = index 47
+ 6785 diefthyno/diefthynsis (the entry that holds the verb): nearest diefthyntis (+10); observed row 85 = index 69
+ 8168 grafeion (entry holding it): nearest entry on its page; observed row 68 = index 6
+ 6863 diathesimos (entry holding it, or if none diathesis/diatheto): nearest diatheto (+9); observed row 63 = index 11
+Hit = predicted and observed index differ by at most 2 steps (the tolerance that KEY.md gives for neighbouring entries), counted round the page end into the next page.
+PASS A: at least 3 of 4. Random-row chance per word is 5 in 100, so 3 of 4 is about 5 in 10,000.
+Also reported: exact hits; the same four words with rows drawn from the other groups of the telegram (all 24 orders).
+
+TEST B (order of the labels). Labels of the 1922 key must follow the pages in runs as in 1925 (fall by one per page). Reported for all placed groups, no pass mark.
+
+TEST C (11879, groups to be copied from the image before any look-up). Labels tied by plan 1 or test A are applied with the 1925 rows. Reported: every group on a tied label, its word, and whether the clear words around admit it. No pass mark; a word is sure only if its label is tied by a hit in 11880 AND its row is an exact 1925 entry or the exact predicted 1937 entry AND the clear context admits it.
+If test A fails, no key is claimed and test C is not run.

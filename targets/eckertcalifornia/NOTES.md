@@ -51,6 +51,9 @@ The contributor wrote down 27 expected meanings before opening a draft or a prin
 
 K6, K7, K8 and K13 are in print in clear. For K1, K9 and K12 the contributor found no print (HathiTrust, Official Records I/50). No copy or list of this code is known. Not searched: the letter books of the Treasury, newspapers.
 
+A second search by the contributor (issue #4253, 27 Dec 2026; not repeated here): the ledgers of the Huntington Library have no other telegram in this code. No draft of K12 on film M473 roll 87, frames 388-391, none of K4 on roll 133, frames 328-340, and roll 134, frames 47-53, and neither K3, K4 nor K12 in Official Records I/50 part 2.
+Two related texts in clear are in the ledgers: Low's answer to K8 of 7 November 1863 (item 7520) and the clear copy (item 10236) of Wright's telegram 11217, which is enciphered by route only. A later code called "New California", of 1865-67, is another book (issue #4483).
+
 ## Transcription doubts
 
 - negus (K8) - read: negus, not "negro" as in the volunteers' text; checked: image, decode, transcription; the print has Oregon
@@ -59,7 +62,7 @@ K6, K7, K8 and K13 are in print in clear. For K1, K9 and K12 the contributor fou
 ## Remaining gaps
 
 - the hours Georgiana, Fanny and Florence - blocker: no-key-material (the code book is not known)
-- Monarchs, Clifton, Quiver and the hours Bertha, Eugenia and Emily are likely, not proved - blocker: no-key-material (no draft of K3 or K12 was found; page 35 of the War Department's volume is not on the film)
+- Monarchs, Clifton, Quiver and the hours Bertha, Eugenia and Emily are likely, not proved - blocker: no-key-material (no draft of K3 or K12 was found in two searches; page 35 of the War Department's volume is not on the film)
 
 ## Escalation
 

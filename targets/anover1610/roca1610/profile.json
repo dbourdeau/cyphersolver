@@ -1,0 +1,285 @@
+{
+ "schema_version": 1,
+ "target": "anover1610/roca1610",
+ "title": "Philip III about Carlos Roca, April 1610, two letters in the cipher of 1610 (BNE Mss/775, ff. 294r-v and 298r-v)",
+ "documents": [
+  {
+   "id": "letter-1",
+   "shelfmark": "Madrid, Biblioteca Nacional de España, Mss/775, f. 294r-v",
+   "date": "undated; April 1610 by the other letter",
+   "year": 1610,
+   "country": "Spain",
+   "places": {
+    "from": "Valladolid",
+    "to": "Milan"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy known."
+   },
+   "length": {
+    "tokens": 324,
+    "distinct": 95,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_letter1.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://bnedigital.bne.es/bd/es/viewer?id=7724863e-fb85-4429-b04b-6184d1052a87&page=297",
+    "image_quality": "good",
+    "notes": "One copy by the contributor's agent, who knew a table of the key. Not compared with the image in the review. No person has checked it."
+   },
+   "read": "read in part"
+  },
+  {
+   "id": "letter-2",
+   "shelfmark": "Madrid, Biblioteca Nacional de España, Mss/775, f. 298r-v",
+   "date": "1610-04-10",
+   "year": 1610,
+   "country": "Spain",
+   "places": {
+    "from": "Valladolid",
+    "to": "Milan"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, f. 296r-v of the same volume.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 493,
+    "distinct": 118,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_letter2.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://bnedigital.bne.es/bd/es/viewer?id=7724863e-fb85-4429-b04b-6184d1052a87&page=301",
+    "image_quality": "good",
+    "notes": "One copy by the contributor's agent, who knew a table of the key. Not compared with the image in the review. No person has checked it."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "The cipher of Philip III of 1610 (anover1610): numbers for letters and syllables, letter groups that keep the vowel and change the consonant, three-figure numbers and letter groups for words.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 153,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "names",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Letter 2 only: the clear copy of the time on f. 296r-v. None known for letter 1.",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Carlos Ortega (coforfe) directed the work. No person has checked the copy or the reading.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude (Anthropic), sessions run by coforfe",
+   "Claude Opus 5.6 (review)"
+  ],
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching",
+    "EM alignment"
+   ],
+   "what": "Table rebuilt by the contributor from Mss/8695 f. 40 and the clear text bound beside it, without knowing the key of anover1610.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "prediction",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Contributor's record: the table applied to letter 1, then to letter 2, each time with the prediction saved before; both score above the best of 200 shuffled tables.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "The clear copy of letter 2 on f. 296 was found after the test: 0.673 of its letters, at most 0.253 for shuffled tables (contributor).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The contributor found that the cipher is that of anover1610. Review: ../key.tsv unchanged gives 0.743 of the letters of the clear copy, at most 0.358 for 200 shuffled keys (not sealed).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "reading",
+   "technique": [
+    "plaintext matching",
+    "contextual inference"
+   ],
+   "what": "27 rows added (key_additions.tsv), most from the clear copy; G = s and i = cho from letter 1. Letter 1: 122 of 147 words sure. Letter 2: 202 of 225 from the signs, 220 with the copy.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "method": "read with known key",
+  "method_basis": "Key of the parent folder anover1610 (Alberto Garvía García, extended by Damien Bauchau and Brice Dudout). The contributor had first rebuilt a table of the same cipher from another letter with its clear text.",
+  "key": "partial",
+  "key_file": "key_additions.tsv",
+  "key_evidence": "The key of the parent folder, unchanged, gives 0.743 of the letters of the clear copy of letter 2 in order, against at most 0.358 for 200 shuffled keys.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "provenance": "contributed",
+  "verification": [
+   "contemporary decipherment",
+   "matched control"
+  ],
+  "fraction_read": 0.919,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py: letter 1 122 of 147; letter 2 220 of 225 with the clear copy of the time (202 from the signs alone).",
+  "credits": [
+   {
+    "who": "coforfe",
+    "role": "new cipher with solution",
+    "note": "found the two letters and the clear copy, transcribed them, rebuilt a table and read them, with Anthropic Claude (issue #4479); identified the cipher as that of anover1610",
+    "date": "2026-12-27",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4479"
+   },
+   {
+    "who": "garvia",
+    "role": "key or decipherment used",
+    "note": "key of anover1610",
+    "date": "2026-11-12"
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "note": "key of anover1610",
+    "date": "2026-11-13"
+   },
+   {
+    "who": "bauchau",
+    "role": "key or decipherment used",
+    "note": "key of anover1610",
+    "date": "2026-12-16"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Letter 1: 25 words",
+    "blocker": "workable",
+    "detail": "A second copy of the signs from the image, with this key, is the next step."
+   },
+   {
+    "item": "Letter 2: C22?, 1? and line ends of f. 298v",
+    "blocker": "illegible",
+    "detail": "inner margin; the clear copy is cut at the edge too"
+   }
+  ],
+  "texts": [
+   {
+    "doc": [
+     "letter-1"
+    ],
+    "label": "Letter 1, the answer to the man sent by Carlos Roca",
+    "transcription": "transcription_letter1.txt",
+    "decryption": "decryption_letter1.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.83,
+    "cipher_words": 147,
+    "holes": 25,
+    "summary": "Roca is to go to the Count and tell him everything. The king will protect him and his companions, and will not hand them over even if the King of France asks.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4479 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "Connected Spanish; the sentences on the protection and on the Count are clear. About one word in six is a hole or needs another sign than the one copied. Not compared with the image."
+    }
+   },
+   {
+    "doc": [
+     "letter-2"
+    ],
+    "label": "Letter 2, Philip III to Carlos Roca, 10 April 1610",
+    "transcription": "transcription_letter2.txt",
+    "decryption": "decryption_letter2.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.978,
+    "cipher_words": 225,
+    "holes": 5,
+    "summary": "Philip III thanks Carlos Roca for his zeal, sends him to the Count of Fuentes to settle what is to be done, and promises a reward. A note says that the signed original stays in Spain for safety.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4479 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "Connected Spanish. The signs alone give nine words in ten, and the clear copy of the time gives the same text."
+    }
+   }
+  ]
+ }
+}

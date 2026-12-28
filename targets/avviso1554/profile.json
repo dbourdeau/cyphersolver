@@ -1,0 +1,215 @@
+{
+ "schema_version": 1,
+ "target": "avviso1554",
+ "title": "Avviso on Venice, Ferrara, Mantua and Siena, December 1554 (ASF, Mediceo del Principato 436, c. 900r; catalogue 2344)",
+ "documents": [
+  {
+   "id": "c900r",
+   "read": "read",
+   "shelfmark": "ASF, Mediceo del Principato 436, c. 900r",
+   "date": "[c. 24 December 1554]",
+   "year": 1554,
+   "country": "Florence",
+   "route": "unnamed writer -> Cosimo I",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "ASF, Mediceo del Principato 436, c. 897r: complete clear copy of the ciphered passage, from the time"
+   },
+   "length": {
+    "tokens": 258,
+    "distinct": 47,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mdp_carteggio_universale/436/1810_C_900_R.ptif/full/2000,/0/default.jpg",
+    "image_quality": "fair",
+    "notes": "By the contributor's AI agent from the archive's 2000 px image. Not compared with the image by the review: the archive's image server did not answer on 22-23 December and on 27 December 2026. Length counted by decode.py."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Homophonic substitution: dotted figures and two-figure groups for vowels, two-figure groups for consonants; dotted and barred groups for words and names",
+  "symbol_kind": "digits and symbols",
+  "digit_groups": {
+   "width": "1-2",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 47,
+  "diacritics": {
+   "used": true,
+   "note": "dots and bars over the figures choose the value"
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 2,
+   "max_per_consonant": 1
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 19,
+   "kinds": [
+    "common words",
+    "names",
+    "places",
+    "titles"
+   ],
+   "unread_groups": 0
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "sibling_key": "none known; DECODE tables of ASFi_SIVol3 not compared"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "ASF, Mediceo del Principato 436, c. 897r: complete clear copy of the ciphered passage, from the time",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Yassin En Naimi directed the work and posted it (issue #3093). No person among the maintainers has checked it.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude (the contributor's AI agent)",
+   "Claude Opus 5.6 (review and this folder)"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "The contributor transcribed c. 900r from the online image; line ends under a fold from the mirrored verso.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing"
+   ],
+   "what": "Homophonic substitution on the figures alone: readable Italian. As reported, a second solver without the key found 23 of 24 letter groups; shuffled groups scored far lower. The solver is not in this folder.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "C. 897r recognised as the clear text of the passage: names and word groups, five values corrected, three places of the transcription revised.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "Review: decode.py written and run on the posted groups; output as posted. Images not seen, because the archive's image server did not answer on 22-23 December and on 27 December 2026.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read from existing decipherment",
+  "method_basis": "C. 897r of the same volume is a complete clear copy of the ciphered passage. Before it was recognised, the contributor had found the letters of the key from the figures alone; the names, the word groups and five corrected values come from c. 897r.",
+  "key_evidence": "By the contributor's report all 24 regular letter values were found from the figures alone; they agree with c. 897r, which fixes the word groups and the four irregular signs.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.95,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "76 of 80 cipher words; the 4 bracketed words of reading.md are holes",
+  "codes_open": {
+   "open": 0,
+   "total": 47,
+   "tokens_open": 0
+  },
+  "verification": [
+   "key confirms",
+   "independent clear copy"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "ennaimi",
+    "role": "solution",
+    "date": "2026-12-22",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3093",
+    "note": "key (letters from the figures alone, the rest from the clear copy that the contributor recognised), reading and translation, with an AI agent (Claude)"
+   },
+   {
+    "who": "ennaimi",
+    "role": "transcription",
+    "date": "2026-12-22",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3093",
+    "note": "from the archive's online images, with an AI agent (Claude)"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "clear copy of the time, ASF Mediceo del Principato 436, c. 897r"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "mossa, sono",
+    "blocker": "too-short",
+    "detail": "the figures do not give the word; c. 897r does"
+   },
+   {
+    "item": "seguindo, mancha",
+    "blocker": "illegible",
+    "detail": "fold and blot, by the contributor's description"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "c900r",
+    "label": "Avviso on Venice, Ferrara, Mantua and Siena, December 1554",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read",
+    "read_share": 0.95,
+    "cipher_words": 80,
+    "holes": 4,
+    "cipher_markup": "*",
+    "summary": "Report to Cosimo I: Venice, Ferrara and Mantua press for a settlement of Siena or will help to relieve it; Mantua wants the emperor to send Don Ferrante back; the French are well informed.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3093 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-27",
+     "note": "Decode reproduced from the posted groups. One connected Italian text, and it agrees with the clear copy of c. 897r. Four of 80 words are holes. Signs not compared with the image."
+    }
+   }
+  ]
+ }
+}

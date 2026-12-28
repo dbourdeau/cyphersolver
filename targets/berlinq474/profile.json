@@ -1,0 +1,210 @@
+{
+ "schema_version": 1,
+ "target": "berlinq474",
+ "title": "Owner's note in cipher in a Coptic psalmody (Berlin, Ms. or. quart. 474, f. 1r)",
+ "documents": [
+  {
+   "id": "f1r",
+   "shelfmark": "Staatsbibliothek zu Berlin, Ms. or. quart. 474, f. 1r",
+   "date": "1264, probably AH (1847/48), perhaps 26 Shawwal (about 25 September 1848)",
+   "year": 1848,
+   "country": "Egypt",
+   "route": "none (note in a book)",
+   "language": "Arabic",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate paragraph"
+    ],
+    "source": "The scribe's explanation stands under the cipher, with the scribe's name in small words at its left."
+   },
+   "length": {
+    "tokens": 48,
+    "distinct": 16,
+    "unit": "symbols",
+    "measured": true,
+    "file": "signs_only.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Scan of the Staatsbibliothek zu Berlin, PPN87614802X, image 5",
+    "image_quality": "good",
+    "notes": "Signs named by their shape; dots counted as part of the sign."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 16,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "separator symbol",
+  "summary": "One sign for a letter, dots as in ordinary Arabic; dal and dhal share a sign. A dot divides the words.",
+  "notes": "17 of the 28 letters occur."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The catalogue (Störk 2002) prints a photograph and points to Wüstenfeld 1879, whose alphabet is another one; it gives no reading. The scribe's own explanation stands under the cipher. No published decipherment found; Qalamos was offline.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Daniel Bourdeau asked for unsolved Coptic ciphertexts; the work was done by Claude.",
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27",
+  "tools": [
+   "library scan (IIIF)",
+   "targets/berlinq474/key_test.py"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "literature search",
+   "what": "The Coptic volumes 2 to 7 of the catalogue VOHD XXI searched for words for cipher: two Berlin manuscripts have a cipher note and neither has a reading in the catalogue. This is one of them.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "The two cipher lines, the plain line and the small words at the left transcribed from the library's scan.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "hypothesis",
+   "what": "The alphabet in Wüstenfeld's article of 1879, to which the catalogue points, compared: a different one.",
+   "result": "failed",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "crib",
+   "what": "The plain line set under the first six cipher words, sign for letter.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "reading",
+   "what": "The other four words come out with the key so far as 'its scribe', then a name, and the small words at the left give the same: Jirjis Abd al-Malak.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "what": "With each sign at its commonest value 47 of 48 agree with the plain text; with the letters shuffled 100,000 times 20.1 on average and 27 at most.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "A second reader (a separate model session, not told the result) transcribed cipher and plain text from the scan: the same 48 signs and the same names. It showed that dal and dhal are one sign.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-27",
+   "verdict": "not applicable",
+   "notes": "The plaintext stands beside the cipher in the same hand; the check is the sign-for-sign alignment in key_test.py (47 of 48, shuffled at most 27), not a language model."
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The scribe wrote the explanation under the cipher; the signs were matched to it one by one.",
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "verification": [
+   "contemporary decipherment",
+   "matched control"
+  ],
+  "credits": [
+   {
+    "who": "stoerk",
+    "role": "historical research",
+    "date": "2002",
+    "note": "Described the manuscript, printed a photograph of the page and noted the cipher."
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "f1r",
+    "label": "F. 1r",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.txt",
+    "translation": "translation.txt",
+    "language": "ar",
+    "state": "read",
+    "cipher_words": 10,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "The book belongs to the cantor Buqtur; the scribe Jirjis Abd al-Malak signs. The plain text beside it adds a date, probably 26 Shawwal 1264 (September 1848).",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.6, the session that made the reading; not a person",
+     "date": "2026-12-27",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "One complete sentence and a signature, the same in clear beside the cipher."
+    }
+   }
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decryption.txt: 10 of 10 words.",
+  "gaps": [
+   {
+    "item": "Two marks and a dash under the scribe's name",
+    "blocker": "too-short",
+    "detail": "Perhaps a flourish."
+   },
+   {
+    "item": "Signs for eleven letters that the text does not use",
+    "blocker": "no-key-material",
+    "detail": "Not in the text."
+   }
+  ],
+  "notes": "The text is Arabic; the book is a Coptic and Arabic psalmody."
+ }
+}
