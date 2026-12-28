@@ -4628,6 +4628,14 @@
    ],
    "rows": [
     {
+     "target": "**Three pieces of the Bavarian legation in Vienna with the words of the time above the numbers**: Mörmann to the Elector Max Emanuel, March 1720 (Wien 138); Max Emanuel to Vienna, 12 February 1723 (Wien 144); letters from Munich, 1725–1726 (Wien 156), BayHStA, Gesandtschaft Wien (not in the catalogue; contributed by Brice Dudout, PRs #3366, #3960 and #3991)",
+     "date": "1720–1726",
+     "landed": "27 Dec 2026",
+     "extent": "partial (286 of 344 cipher words in the three letters of 1720, 83.1%; the other two folders were already known in clear)",
+     "result": "**Key recovered based on adjacent plaintext**: syllables and words stand above the numbers in the letter of 1723, on other pages of Wien 138 and in the letters of Wien 156. They gave the first key of the legation's code and many later values. The three letters of March 1720 have no such words; read with that key: 51 words probable, 7 supplied, none open. The letters of 1723 and of Wien 156 were already known in clear from the words above the numbers. The drafts read with this key have their own record, on the same page. No person has checked the copies against the images.",
+     "where": "[`targets/moermann1720b/`](targets/moermann1720b/) · [`targets/mirandola1723/`](targets/mirandola1723/) · [`targets/torring1726/`](targets/torring1726/) · [write-up](https://cyphersolver.com/moermann1726c.html)"
+    },
+    {
      "target": "**Governor Pascual M. Hernández (San Luis Potosí) → General Mariano Escobedo, Minister of War**, nine telegrams, AHSEDENA XI/481.4/10843, PDF p. 10, 11287, pp. 81 and 174, 11522, pp. 118–216, 11640, p. 161, and 11641, p. 145 (not in the catalogue; contributed by Andrew Beling, PR #4562)",
      "date": "31 Aug to 31 Oct 1876",
      "landed": "28 Dec 2026",
@@ -9032,6 +9040,14 @@
      "extent": "partial (11 of 24 numbers)",
      "result": "**Known principle applied; two new names.** Each number is the sum of the letters of a holy name. Plumley (1982) read nos. 1-8 and suggested Meliton for 1235. New as far as we found, and plausible rather than proved: no. 10 (2439) is Sourouthion and no. 9 (723, split over the copies) is Paramyra, so nos. 9-11 would be names of the Four Living Creatures. Three such neighbours turn up in 1 of about 1,500 random lists. The spelling behind 2439 is not yet found in a text. Nos. 12-24 are open. Müller (2001) not seen; not checked by a Coptologist.",
      "where": "[`targets/nubiannames/`](targets/nubiannames/) · [write-up](https://cyphersolver.com/nubiannames.html)"
+    },
+    {
+     "target": "**The Bavarian legation in Vienna (Franz Hannibal von Mörmann and others) ↔ Munich**, drafts and letters in one code, BayHStA, Gesandtschaft Wien 136–161; main text: Mörmann to the Elector Karl Albrecht, 24 April 1726, with postscripts to 26 April, Wien 159, images 055–174 (not in the catalogue; contributed by Brice Dudout, PRs #3366 to #4510)",
+     "date": "1719–1726",
+     "landed": "27 Dec 2026",
+     "extent": "partial (7,900 of 8,655 cipher words in ten folders, 91.2%; whole code with `moermann1720b`: 8,186 of 8,999, 90.9%)",
+     "result": "**Read with known key**: one key for the whole code, first taken from a letter of 1723 whose syllables stand above the numbers, then tested and extended volume by volume. 521 words probable, 174 supplied, 60 open. Main text: a draft report on ten conditions for Bavaria to join the alliance of Hanover, which the English and French ministers call impossible: 2,219 of 2,414 words sure (91.9%). On three other letters of its volume the key agrees with 206 of 217 words and syllables written above the numbers at the time. Two folders are decoded, not read, and are not in the count, nor are letters already known in clear. Open: 70 images of Wien 156 with words above the numbers have been searched only for some numbers (46 strips copied). The three folders that gave values from such words have their own record. The same key was still used in 1731. Part of the talks of 1725–26 has been known since Rosenlehner (1906). No person has checked the copies against the images.",
+     "where": "[`targets/moermann1726c/`](targets/moermann1726c/) · [`targets/moermann1719/`](targets/moermann1719/) · [`targets/moermann1720/`](targets/moermann1720/) · [`targets/moermann1723/`](targets/moermann1723/) · [`targets/moermann1724/`](targets/moermann1724/) · [`targets/moermann1724_149/`](targets/moermann1724_149/) · [`targets/moermann1725/`](targets/moermann1725/) · [`targets/moermann1725b/`](targets/moermann1725b/) · [`targets/moermann1726/`](targets/moermann1726/) · [`targets/moermann1726b/`](targets/moermann1726b/) · [`targets/moermann1726d/`](targets/moermann1726d/) · [`targets/moermann1726e/`](targets/moermann1726e/) · [write-up](https://cyphersolver.com/moermann1726c.html)"
     },
     {
      "target": "**Roberto V. Pesqueira (New York and Washington) ↔ General Álvaro Obregón and Fernando Torreblanca (Mexico City)**, thirteen cipher passages, El Colegio de México, Fondo Fernando Torreblanca, MX CM_FCE_0011_2654_2_3 and 3_3 (not in the catalogue; contributed by Andrew Beling, PR #4423)",

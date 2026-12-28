@@ -199,9 +199,9 @@
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-25",
-  "last_date": "2026-12-25"
+  "last_date": "2026-12-28"
  },
  "solution": [
   {
@@ -264,19 +264,28 @@
    "kind": "literature search",
    "what": "Repository, pull requests, issues, two web searches: archive finding aids only. DECODE, Cryptiana and printed works not consulted.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Words written above the numbers in Wien 156 (moermann1725b, torring1726) and Wien 160 (moermann1726d) carried over: 72 is ss, 267 at. Four words leave the braces (succession twice, declaration, renuntiationen). Now 286 sure, 51 probable, 7 supplied, 0 open of 344 cipher words; before: 282 sure. Frozen key and tests unchanged. Counted with moermann1726c/verification/whole-code/recount.py.",
+   "result": "worked"
   }
  ],
  "outcome": {"validation": {"date": "2026-12-25", "verdict": "not applicable", "notes": "The code is syllabic with word numbers and the reading was tested on syllables written above the numbers at the time: 888 of 909 with the key taken unchanged from mirandola1723 (best shuffled key 0.059), and 368 of 388 on another volume with the completed key."}, 
   "class": "read in part",
-  "fraction_read": 0.819,
+  "fraction_read": 0.831,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "outcome.texts, cipher words, strict: 282/344; probable, supplied and open words are holes. Excludes the draft of June 1725 (Wien 151), decoded, not read: 94 numbers, 23 of them open.",
+  "fraction_read_source": "outcome.texts, cipher words, strict: 286/344; probable, supplied and open words are holes. Excludes the draft of June 1725 (Wien 151), decoded, not read: 94 numbers, 23 of them open.",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "156 of 272 values from the published key of mirandola1723, itself taken from a decipherment of the time; 89 from syllables written above the numbers in Wien 138 and 152; 27 from context.",
+  "method_basis": "156 of 272 values from the published key of mirandola1723, itself taken from a decipherment of the time; 89 from syllables written above the numbers in Wien 138 and 152; 27 from context, two of them (72, 267) since confirmed by words of the time in Wien 156.",
   "first_break": false,
-  "key_evidence": "Syllables written above the numbers in 1720: the published key agrees in 888 of 909 places (best shuffled key 0.059); a key rebuilt from the syllables agrees in 237 of 242 places on two images kept out (best 0.083). The completed key agrees in 368 of 388 places with the syllables of 1725 in Wien 152 (best 0.067). The 27 values from context have no such evidence.",
+  "key_evidence": "Syllables written above the numbers in 1720: the published key agrees in 888 of 909 places (best shuffled key 0.059); a key rebuilt from the syllables agrees in 237 of 242 places on two images kept out (best 0.083). The completed key agrees in 368 of 388 places with the syllables of 1725 in Wien 152 (best 0.067). The other 25 values from context have no such evidence.",
   "contribution": [
    "transcription",
    "key extended or corrected"
@@ -307,7 +316,7 @@
   ],
   "gaps": [
    {
-    "item": "27 values given from the context (Hungarn, Landstände, Beichtvatter ...)",
+    "item": "25 values given from the context (Hungarn, Landstände, Beichtvatter ...)",
     "blocker": "workable",
     "detail": "more pages of Wien 138 with syllables may confirm them"
    },
@@ -345,8 +354,8 @@
     "summary": "From the Emperor's {confessor}: a prince from Portugal might be brought to Vienna, educated there and married to the eldest princess, more likely one of Lorraine; the {lands} to accept the succession. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 116,
-    "holes": 17,
-    "read_share": 0.853,
+    "holes": 16,
+    "read_share": 0.862,
     "note": "Every word that needs a value given from the context counts as a hole. reading_review is left to the reviewer."
    },
    {
@@ -362,8 +371,8 @@
     "summary": "The {Hungarian} {Estates} declined to declare the Archduchess hereditary princess; the governess does not confirm a pregnancy; many of them seem {well} disposed to the Elector. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 118,
-    "holes": 28,
-    "read_share": 0.762,
+    "holes": 27,
+    "read_share": 0.771,
     "note": "Every word that needs a value given from the context counts as a hole. reading_review is left to the reviewer."
    },
    {
@@ -376,11 +385,11 @@
     "reading": "reading/wien138-9mar1720.md",
     "reading_review": {"grade": "A", "by": "PR review of #3960 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected German: the Estates to receive the renunciations; a prince of Lorraine nearer to the crown than one of Portugal."},
     "translation": "reading/wien138-9mar1720_en.md",
-    "summary": "{Renunciations} to be put to the assembled {Estates}, then to {Hungary}; a prince of Lorraine against one of Portugal; what this means for Austria, {Hungary} and Bavaria. Words in braces rest on context.",
+    "summary": "Renunciations to be put to the assembled {Estates}, then to {Hungary}; a prince of Lorraine against one of Portugal; what this means for Austria, {Hungary} and Bavaria. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 110,
-    "holes": 17,
-    "read_share": 0.845,
+    "holes": 15,
+    "read_share": 0.863,
     "note": "Every word that needs a value given from the context counts as a hole. reading_review is left to the reviewer."
    },
    {

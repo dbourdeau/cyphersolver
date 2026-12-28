@@ -3625,6 +3625,11 @@ PAGES = [
          blurb='Nine letters to Giuseppe Riva, the Duke of Modena&rsquo;s agent in London, from the Duke&rsquo;s envoy Benedetto Selvatico Estense, from Count Starhemberg and from Giorgio Olivazzi in Milan, share one syllabic number table. Malcolm McBratney read it off the interlinear decipherment of two further Starhemberg letters of 1726 and corrected it from the 1722 letters. All nine read in part: 2,175 of 2,540 groups give a value that stands (85.6%), between 73.7% and 90.9% per letter; no letter is near the 95% bar.',
          quote='&ldquo;Tutto sin qua &egrave; fi[n]ta, ma Sua [264] pre[g]a [?V.S.] di osservare &hellip; particolarmente con Palm&rdquo;',
          rights='Letters: Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettere S (Selvatico Estense, Starhemberg) and O (Olivazzi) (CC BY-NC-SA, via the Estense Digital Library); reading by Malcolm McBratney'),
+    dict(slug='moermann1726c', label='Bavarian legation code 1719&ndash;1726', year='1719&ndash;1726', y=1726.31, place='Vienna &rarr; Munich', st='partial', stt='read in part with a known key',
+         title='The code of the Bavarian legation in Vienna, 1719&ndash;1726',
+         blurb='One key for the drafts of the Bavarian legation in many volumes, among them Franz Hannibal von M&ouml;rmann&rsquo;s report of April 1726 on joining the alliance of Hanover. Read in part: 8,186 of 8,999 cipher words sure in eleven folders. No person has checked the copies.',
+         quote='&ldquo;&hellip; ohne printzen sterben solten: und hernach bayern von oesterreich sich bem&auml;chtigen k&ouml;nte&rdquo;',
+         rights='Bayerisches Hauptstaatsarchiv (no image reproduced)'),
     dict(slug='palm1727', label='Palm 1726', year='1726', y=1726.1, place='London &rarr; Starhemberg', st='partial', stt='ciphertext-only break, partial',
          title='Palm to Starhemberg, London, early 1726',
          blurb='A German letter of Karl Joseph von Palm, the Emperor&rsquo;s resident in London, with seventeen passages in numbers. Viktor Kvant recovered the key from the ciphertext alone: the alphabet twice over the numbers 1 to 48, in a fixed pattern. Someone, by the sense George I, is restless after a dangerous crossing, and London talks of giving the Netherlands to the Pretender. 22 of 26 cipher words are deciphered; four code numbers stay open.',
@@ -8933,3 +8938,4 @@ IMAGES['cuellar1877'] = None
 IMAGES['hernandez1876'] = None
 IMAGES['pesqueira1920'] = None
 IMAGES['reims1269'] = ('reims1269_catalogue.jpg', 'The cipher lines as printed in 1904', 'Catalogue g&eacute;n&eacute;ral des manuscrits des biblioth&egrave;ques publiques de France XXXIX (1904), p. 367, via the Internet Archive')
+IMAGES['moermann1726c'] = None

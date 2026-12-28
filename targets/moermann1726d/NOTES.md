@@ -1,6 +1,6 @@
 # Vienna, January to March 1726 (BayHStA, Gesandtschaft Wien 160): Bavarian drafts on a marriage with the Emperor's first daughter, read in part with the key of `moermann1726c`
 
-Status: in progress; read in part. No page yet. The rest of the volume has now been searched on small images: only images 108-110 have words written above the numbers. Two blind copies of them, made since, confirm *frau* but neither *eines* nor *niemahls*. A key frozen before any image of this volume was opened scores -2.434 on 1,003 pairs of neighbouring numbers of the draft of 7 January (best of 200 shuffled keys -3.325). A second batch of images, tested afresh in the same way, scores between -2.225 and -2.470 (best of 200: -3.069 to -3.327). Six pieces give 1,917 cipher words: 1,788 sure (0.932), 90 probable, 38 supplied, 1 open.
+Status: in progress; read in part. No page yet. The rest of the volume has now been searched on small images: only images 108-110 have words written above the numbers. Two blind copies of them, made since, confirm *frau* but neither *eines* nor *niemahls*. A key frozen before any image of this volume was opened scores -2.434 on 1,003 pairs of neighbouring numbers of the draft of 7 January (best of 200 shuffled keys -3.325). A second batch of images, tested afresh in the same way, scores between -2.225 and -2.470 (best of 200: -3.069 to -3.327). Six pieces give 1,917 cipher words: 1,798 sure (0.937), 80 probable, 38 supplied, 1 open.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images. The key comes from `moermann1726c` (PR #4010), with three values of `moermann1726b` (#4009), and through them from `moermann1726` (#3996), `torring1726` (#3991), `moermann1725b` (#3970), `moermann1725` (#3965), `moermann1720b` (#3960) and `mirandola1723` (#3366).
 
@@ -81,7 +81,7 @@ With a French model the scores are -3.031 to -3.200. The copies agree on 2,247 n
 
 ## Key (`key.tsv`)
 
-410 numbers: 402 from the sibling folders, 8 from this volume. **All 8 came from the context (no test); 1130 has since been confirmed, the other 7 stay in grade D.** One older value, 72, has gone back to grade D (below).
+410 numbers: 402 from the sibling folders, 8 from this volume. **All 8 came from the context (no test); 1130 has since been confirmed, the other 7 stay in grade D.** One older value, 72, went back to grade D on 27 December and is *ss*, grade A, since 28 December (see *Readings*).
 
 - 511 *eines*: three places, "aus der muethmassung [511] heurat-s"; it stands after 507 *ein*, 508 *einer*, 510 *eine*.
 - 9: no value, probably without meaning. It stands inside "vorerwehnte-n" and "i-a" here, and inside "solche-r" in `moermann1726c`. The second batch has it five times more, always where nothing is missing.
@@ -96,10 +96,10 @@ With a French model the scores are -3.031 to -3.200. The copies agree on 2,247 n
 - **558 *frau*: confirmed.** Both copies read "Fraw" at four places, none contradicts. Grade A. At a fifth place one copy has 358 and the other 3 or 5 for the first figure, so it does not count. 21 words become sure.
 - **511 *eines*: not confirmed.** Both copies read "einer". With the key known the last letter can be taken for an *s*, and the sentence ("aus der muethmassung [511] heurat-s") asks for *eines*. It stays in grade D, as disputed.
 - **825 *niemahls*: not confirmed.** The copies read "vermuth" and "vermuthe?". With the key known one reads "niemahl". It stays in grade D.
-- **72 *s*: back from grade B to grade D.** Both copies read "ss" above it ("a-c-ce-ss"), and before this only one place had *s* ("am-ba-s-a-de", Wien 156). The sound is the same and no reading changes, but by the rule the nine words that need it now count as probable. The other folders of this code still have it in grade B.
+- **72 *s*: back from grade B to grade D.** Both copies read "ss" above it ("a-c-ce-ss"), and before this only one place had *s* ("am-ba-s-a-de", Wien 156). The sound is the same and no reading changes, but by the rule the nine words that need it now count as probable. (Since then: *ss*, grade A, in every folder; see *Readings*.)
 - For all numbers of grade A and B: 227 of 262 places agree with the key, against 15 for the best of 200 shuffled keys. Most of the 35 others are letters of this hand taken for each other by both copies (*se* read "fr", *he* read "hr", *nit* read "mit") short forms ("dz", "v") or a spelling ("Sintzendorff"). 255 *ac* ("al" once) and 1082 *Sinzendorff* keep grade B, because earlier copies have more places for them than there are misses here. No value of grade A was changed.
 
-The earlier forecast of 1,803 words, and of 611 of 642 (0.951) for the draft of 7 January, does not hold. That draft has 605 of 642 (0.942).
+The earlier forecast of 1,803 words, and of 611 of 642 (0.951) for the draft of 7 January, does not hold. That draft had 605 of 642 (0.942) on 27 December and has 608 (0.947) now.
 
 Older guesses that fit again here, still grade D: 356 *aller* ("auf aller fall", "aus aller sorg"), 380 *besser*, 415 *Befelch*, 1125 *umb*, 1122 *unter*, 667 *ich*. 357 has the value *anderer* in the key; "357-s" and "357-n" here suggest that it is *ander*, and both blind copies read "ander" above it at one place (110 left).
 
@@ -109,15 +109,17 @@ In `reading/`, words in bold are in cipher. Every probable or supplied word is c
 
 | Piece | Cipher words | Sure | Probable | Supplied | Open | Share sure | With the probable ones |
 |---|---|---|---|---|---|---|---|
-| 4 January | 143 | 132 | 7 | 4 | 0 | 0.923 | 0.972 |
-| 7 January | 642 | 605 | 22 | 15 | 0 | 0.942 | 0.976 |
+| 4 January | 143 | 133 | 6 | 4 | 0 | 0.930 | 0.972 |
+| 7 January | 642 | 608 | 19 | 15 | 0 | 0.947 | 0.976 |
 | 9 January | 3 | 3 | 0 | 0 | 0 | 1.000 | 1.000 |
-| 12 January | 173 | 163 | 4 | 6 | 0 | 0.942 | 0.965 |
-| no. 29 | 480 | 444 | 29 | 6 | 1 | 0.925 | 0.985 |
-| no. 40 | 476 | 441 | 28 | 7 | 0 | 0.926 | 0.985 |
-| together | 1,917 | 1,788 | 90 | 38 | 1 | 0.932 | 0.979 |
+| 12 January | 173 | 164 | 3 | 6 | 0 | 0.947 | 0.965 |
+| no. 29 | 480 | 446 | 27 | 6 | 1 | 0.929 | 0.985 |
+| no. 40 | 476 | 444 | 25 | 7 | 0 | 0.932 | 0.985 |
+| together | 1,917 | 1,798 | 80 | 38 | 1 | 0.937 | 0.979 |
 
 "Sure" means that every number of the word has a value published or written above it at the time, in a volume of the same code. It does not mean that a person has checked it. The clear words are less certain than the numbers. The three words of 9 January are not called read, because they could not be tested.
+
+**Counted again on 28 December 2026: 1,798 of 1,917 cipher words sure (0.937), before 1,788 (0.932).** 72 leaves grade D again, with another value: it is *ss*, not *s*. The search of Wien 156 (`moermann1725b`) has "ss" above it at five places; with the "ss" of image 110 here that makes six for and one against. The nine words that needed it are sure: *accession*, *access*, *anlass* twice, *lassen*, *lasse*, *hinterlassung*, *gefasset*, *cessierte*. 386 *Buol* is confirmed by the same search: one word more. The table shows the new count; the first one stays in `verification/COMPTES.txt` and `verification/glosses-108-110/blind/COUNTS.txt`. Frozen key and tests are unchanged. The count of the whole code is in `moermann1726c/verification/whole-code/`.
 
 ## Prior work
 
