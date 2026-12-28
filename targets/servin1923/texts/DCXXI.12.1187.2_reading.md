@@ -6,6 +6,8 @@ Scan: https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/12/1187/2/DCXXI.12.
 
 Collated on 25 Dec 2026 with a blind second copy (`verification/letters_1923-1926/collate_c.py`): a word whose groups differ between the two copies, or that either copy doubts, is a hole.
 
+Collated again on 28 Dec 2026 with a third copy, D, made blind (`verification/blind_copy_d_2026-12-28/collate_d.py`): a group is settled when at least two of the three copies read it undoubted and agree and no other reading has as many; a word with a group not settled is a hole. Where copies C and D agree against the key-aware copy, their groups are now in `transcription.txt`.
+
 | run | clear before | cipher | clear after |
 |---|---|---|---|
 | p1.01 | o dias.- La epidemia se resolvió, con el | ⟦cese de ramon mena⟧ | en sus dos ocupacioncitas; |
@@ -38,6 +40,6 @@ Collated on 25 Dec 2026 with a blind second copy (`verification/letters_1923-192
 | p2.17 |  | ⟦estos momentos⟧ |  |
 | p2.18 |  | ⟦pesa⟧ |  |
 | p2.19 |  | ⟦mi⟧ |  |
-| p2.20 |  | ⟦de mu(ch)os {a·gos/amigos}⟧ |  |
+| p2.20 |  | ⟦de mu(ch)os {aygos/amigos}⟧ |  |
 | p2.21 |  | ⟦isabelita⟧ |  |
 | p2.22 |  | ⟦el jefe⟧ |  |

@@ -6,6 +6,8 @@ Scan: https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/12/1151/2/DCXXI.12.
 
 Collated on 25 Dec 2026 with a blind second copy (`verification/letters_1923-1926/collate_c.py`): a word whose groups differ between the two copies, or that either copy doubts, is a hole.
 
+Collated again on 28 Dec 2026 with a third copy, D, made blind (`verification/blind_copy_d_2026-12-28/collate_d.py`): a group is settled when at least two of the three copies read it undoubted and agree and no other reading has as many; a word with a group not settled is a hole. Where copies C and D agree against the key-aware copy, their groups are now in `transcription.txt`.
+
 | run | clear before | cipher | clear after |
 |---|---|---|---|
 | p1.01 | que la recibas. | ⟦el fracaso⟧ | de tu ultimo viaje,lo toqué co |
@@ -19,16 +21,16 @@ Collated on 25 Dec 2026 with a blind second copy (`verification/letters_1923-192
 | p1.09 | así es que | ⟦los dos meses que estuvistes en cautiverio fueron para nosotros de lo mas crueles no volviendo en nosotros⟧ | hasta el dia que recibimos el cable |
 | p1.10 | hasta el dia que recibimos el cable | ⟦que ya te vimos sano y salvo⟧ | Al dia siguiente me llevé á tu |
 | p2.01 |  | ⟦asi se lo habia ofrecido⟧ |  |
-| p2.02 |  | ⟦la {re·u···/requiza} que hicieron nada encontraron⟧ |  |
+| p2.02 |  | ⟦la {re·uiza/requiza} que hicieron nada encontraron⟧ |  |
 | p2.03 |  | ⟦malditos⟧ |  |
-| p2.04 |  | ⟦adonde {f··/fue} a parar el cargamento que me {supongo/supongo}⟧ |  |
+| p2.04 |  | ⟦adonde fue a parar el cargamento que me supongo⟧ |  |
 | p2.05 |  | ⟦el fondo del mar⟧ |  |
-| p2.06 |  | ⟦la {traicion/traicion} del {primo/primo}⟧ |  |
-| p2.07 |  | ⟦del {grandismo/grandísimo} {riesgo/riesgo} en que {ha·ias/habías}⟧ |  |
-| p2.08 |  | ⟦que {h··ia/hacía} {se/se} {··c··tr·ba/encontraba} aqui⟧ |  |
-| p2.09 |  | ⟦{la·/las} {m··edas/monedas} {c···/como} {p··mi·/premio} de {·u/su} infamia⟧ |  |
-| p2.10 |  | ⟦{con/con} {·odo/todo} y que es {hijo/hijo} de {····/?} {····/?} {···/?}⟧ |  |
+| p2.06 |  | ⟦la {traicion/traicion} del primo⟧ |  |
+| p2.07 |  | ⟦del {grandismo/grandísimo} riesgo en que {ha·ias/habías}⟧ |  |
+| p2.08 |  | ⟦que hacia se {·ncontraba/encontraba} aqui⟧ |  |
+| p2.09 |  | ⟦las {m··edas/monedas} {c·mo/como} {premi·/premio} de {·u/su} infamia⟧ |  |
+| p2.10 |  | ⟦{con/con} {·odo/todo} y que es hijo de {·ape/?} {·so·/?} {aa·/?}⟧ |  |
 | p2.11 |  | ⟦quiero y le debo tanto⟧ |  |
 | p2.12 |  | ⟦{conpañeros/compañeros} de este ingrato⟧ |  |
-| p2.13 |  | ⟦{guay/guay} {de/de} los vencidos⟧ |  |
+| p2.13 |  | ⟦guay de los vencidos⟧ |  |
 | p2.14 |  | ⟦por la razon la justicia y el derecho⟧ |  |
