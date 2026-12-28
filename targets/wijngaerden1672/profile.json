@@ -1,0 +1,295 @@
+{
+ "schema_version": 1,
+ "target": "wijngaerden1672",
+ "title": "D. van Wijngaerden, Dutch envoy in Copenhagen, 1672: three cipher passages (Nationaal Archief 3.01.17 inv. 1566), the key of wijngaerden1673 confirmed by glosses of the time",
+ "documents": [
+  {
+   "id": "1672-06-07",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief (The Hague), NL-HaNA 3.01.17 inv. 1566, scan 15 (left page)",
+   "date": "1672-06-07",
+   "year": 1672,
+   "country": "Netherlands",
+   "route": "D. van Wijngaerden (Dutch envoy, Copenhagen) -> The Hague",
+   "places": {
+    "from": "Copenhagen",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No gloss and no clear copy found.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 19,
+    "distinct": 16,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief online scans",
+    "image_quality": "good",
+    "notes": "One transcription by a Claude agent that knew the key; no second reader and no person has checked it."
+   }
+  },
+  {
+   "id": "1672-07-23",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief (The Hague), NL-HaNA 3.01.17 inv. 1566, scans 30 (right page) and 31 (left page)",
+   "date": "1672-07-23",
+   "year": 1672,
+   "country": "Netherlands",
+   "route": "D. van Wijngaerden (Dutch envoy, Copenhagen) -> The Hague",
+   "places": {
+    "from": "Copenhagen",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Words written between the lines by another hand at the time (a decipherment of the time).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 406,
+    "distinct": 67,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief online scans",
+    "image_quality": "good",
+    "notes": "One transcription by a Claude agent that knew the key; no second reader and no person has checked it."
+   }
+  },
+  {
+   "id": "1672-08-02",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief (The Hague), NL-HaNA 3.01.17 inv. 1566, scans 32 (right page), 33 (left and right pages); date on scan 34",
+   "date": "1672-08-02",
+   "year": 1672,
+   "country": "Netherlands",
+   "route": "D. van Wijngaerden (Dutch envoy, Copenhagen) -> The Hague",
+   "places": {
+    "from": "Copenhagen",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 3,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Words written between the lines by another hand at the time (a decipherment of the time).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 340,
+    "distinct": 57,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief online scans",
+    "image_quality": "good",
+    "notes": "One transcription by a Claude agent that knew the key; no second reader and no person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic",
+   "nomenclator"
+  ],
+  "summary": "24-letter alphabet, three consecutive numbers per letter (28-99), shifted by an indicator from 1 to 24 written before the passage (14, 1 and 11 here); three-digit codes for names. Same system as wijngaerden1673.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "mixed"
+  },
+  "distinct_symbols": 71,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "notes": "Indicator 11 (scan 15 left) has no gloss in this volume."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Two of the three letters carry a decipherment of the time between the lines (scans 30-33). Nothing found for scan 15 left. DECODE, printed editions and the 1672 registers were not searched.",
+   "found": "during attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout directed the work. A Claude agent transcribed, applied the rule of wijngaerden1673 and wrote the files. No person has checked the numbers or the reading.",
+  "tools": [
+   "Nationaal Archief online scans",
+   "Python scripts in this folder"
+  ],
+  "models": [
+   "Claude Sonnet 5.5"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Rule of wijngaerden1673 tried by hand on the glossed words and on scan 15 left before the criterion was written (declared in CRITERION.md).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Cipher words and glosses copied word by word; one transcription.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "One measurement, hashed criterion, seed 1566: learned table 0.950 on the test half (best of 200 controls 0.256); 1673 rule 0.953 (best control 0.318). Not blind.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "reading",
+   "what": "Rule applied unchanged: 102 of 135 glossed words identical, 33 differ (spelling, probable clerk's slips); scan 15 left read as 'rycks cancellier ritz' with indicator 11.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The rule of the sibling folder wijngaerden1673 fits the glosses of two letters of 1672 (0.953 agreement, controls at most 0.318). Indicator 11 has no gloss: its reading rests on the rule. One reader, not blind.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": [
+   "matched control",
+   "contemporary decipherment",
+   "key confirms"
+  ],
+  "provenance": "project",
+  "first_break": false,
+  "gaps": [
+   {
+    "item": "Second reader, scan 15 left first",
+    "blocker": "workable",
+    "detail": "No second transcription; the test was not blind."
+   },
+   {
+    "item": "Identification of Ritz (Peder Reedtz?)",
+    "blocker": "workable",
+    "detail": "From memory, to be sourced."
+   },
+   {
+    "item": "Prior work: DECODE, editions, 1672 registers of the States General",
+    "blocker": "not-attempted"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1672-06-07",
+    "label": "28 May / 7 June 1672 (scan 15 left)",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "nl",
+    "state": "read in part",
+    "cipher_markup": "*",
+    "note": "Indicator 11, no gloss: read by the 1673 rule alone, one reader, three words. Probable identification of Ritz not yet sourced.",
+    "summary": "The Chancellor of the Realm, Ritz (probably Peder Reedtz of Denmark, to be sourced)."
+   },
+   {
+    "doc": "1672-07-23",
+    "label": "13/23 July 1672 (scans 30 right, 31 left)",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "nl",
+    "state": "read in part",
+    "cipher_markup": "*",
+    "note": "Deciphered at the time between the lines; key confirmed by the glosses. Provisional reading, uncertain sentence breaks. No person has read it against the scans.",
+    "summary": "An alliance between the Emperor and the Elector of Brandenburg, and what the States must offer before any league (arbitration matter, arrears of subsidies)."
+   },
+   {
+    "doc": "1672-08-02",
+    "label": "23 July / 2 August 1672 (scans 32 right, 33 left and right)",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "nl",
+    "state": "read in part",
+    "cipher_markup": "*",
+    "note": "Deciphered at the time between the lines; key confirmed by the glosses. Provisional reading, uncertain sentence breaks; one word without gloss. No person has read it against the scans.",
+    "summary": "A ruler inclined to join the States closely and go to war; forty ships and a land militia placed in Holstein to be carried over."
+   }
+  ],
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "date": "2026-12-23",
+    "note": "Key and rule of wijngaerden1673 (PR #3307), found with Claude Opus agents from the interlinear decipherment of scan 0019 of NL-HaNA 3.01.18 inv. 346."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1672",
+    "note": "Interlinear glosses of the time on scans 30-33 of inv. 1566.",
+    "published": false
+   }
+  ],
+  "notes": "The same system as wijngaerden1673, in use from late May to early August 1672. Not blind; one reader."
+ }
+}
