@@ -1,0 +1,12 @@
+tests/crib.py, 28 Dec 2026. Lines 2-7 only; seven sign values of line 1 are fixed (o th z 6 s X T; not the delta, which the older transcription used here writes like the sign d), the other signs are filled by search.
+true line-1 values    -2.227 a sign   ιουνεχατετουτονατονπαχουχουροτινενατουπ ναρτινενατοιραχατοτατουχαροστασταχαναοπουχρεοστιιπενθερατου
+the same seven values dealt out at random: seeds 1, 2, 3: 341 + 312 + 354 = 1,007 deals, mean about -2.65, best -2.149; 2 + 1 + 2 = 5 score as well as the true ones.
+Of those five the texts were not kept. A rerun by the checker of the page with another seed: 12 of 947; with 12 restarts each: 2 of 264. Together 19 of 2,218.
+The score alone is therefore about 1 in 100; the sense of lines 6-7 is separate evidence.
+
+tests/ph.py is the model: Greek reduced to sounds (ει, οι, η, υ = ι; αι = ε; ω = ο; ου one sound) with a cost for each spelling,
+trained on el-gutenberg-demotic (lang/) and seven books of the New Testament (github.com/morphgnt/sblgnt, files 61-Mt to 67-1Co).
+Free search, one sign for one letter: the seven lines -2.398; real Greek of the same length, enciphered: -2.145, -2.407, -2.458; shuffled lines: -2.643, -2.941.
+The reading by hand: whole -2.547, line 1 -2.414, lines 6-7 -2.122.
+
+To run: put the seven sblgnt files in tests/sblgnt/, then  python ph.py build 0 ; python crib.py 1
