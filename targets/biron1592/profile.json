@@ -1,0 +1,123 @@
+{
+ "schema_version": 1,
+ "target": "biron1592",
+ "title": "Marshal Biron to Henri IV, camp de Beauchamp, 1 June 1592 (BnF Dupuy 582 f. 69), in the 1592 digit cipher",
+ "documents": [
+  {
+   "id": "dupuy582-f69",
+   "shelfmark": "BnF Dupuy 582 f. 69r-v (original, signed Biron)",
+   "date": "1 Jun 1592",
+   "year": 1592,
+   "country": "France",
+   "route": "Biron (camp de Beauchamp) -> Henri IV",
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the letter (views 72-73 checked); the clear opening and closing frame the figures."
+   },
+   "length": {
+    "tokens": "unknown",
+    "distinct": "unknown",
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica ark btv1b100339308 views 72-73 at 1500 px (a double-page spread; the figures are small at this size)",
+    "image_quality": "poor",
+    "notes": "About 38 lines of figures on f. 69r and about 30 on f. 69v, written run together; only the first three lines read so far. Sharp region crops are needed for the rest."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "The 1592 'chiffre commun' of Henri IV's secretaries (BnF fr. 3995 f. 140v, found by Desenclos and Lasry): two-figure numbers for vowels (ten each) and three-figure numbers 100-120 for most consonants, three homophones for each consonant, breved numbers 1-26 for doubled letters, nulls 121 and up, and marked numbers for persons, towns and provinces.",
+  "symbol_kind": "digits",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "doubled_letters": "breved numbers 1-26 for bb, dd, ff, gg, ll, mm, nn, oo, pp, rr, ss, tt, uu",
+  "sibling_key": "The same key read Henri IV's letter to Nevers of 12 Sept 1592 (fr. 3620 ff. 70-71; Desenclos and Lasry, HistoCrypt 2024); Tomokiyo reports Biron's use of it in two letters of 1591."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Not in DECODE or the project's ledgers (checked 28 Dec 2026). Biron's letters were edited by Ehrman and Thompson (1936); that edition is not online and was not checked, so whether this passage was deciphered there is not known.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "None for this target: the volume came from a list of flagged BnF volumes passed on by another session.",
+  "tools": [
+   "Gallica IIIF (openapi.bnf.fr)",
+   "PIL"
+  ],
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "access",
+   "what": "Dupuy 582 views 72-73 fetched at 1500 px. Clear opening (Sancy's despatch, 'Mais la multitude et qualite des affaires m'a permis plus de brefvete', then the figures), two pages of figures, clear closing dated at Beauchamp, juing 1592, signed Biron. No decipherment on the pages.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "literature search",
+   "what": "Desenclos and Lasry (HistoCrypt 2024) on the 1592 digit cipher: the paper's server (dspace.ut.ee) timed out; the ecp.ep.liu.se links found lead to other Lasry papers. Tomokiyo's cryptiana post of July 2024 summarises it: the key is in fr. 3995 f. 140, and Biron, Guitry, Salagnac and Pisani used the cipher in 1591. Neither mentions this 1592 letter.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "key from source",
+   "what": "Read the key from fr. 3995 f. 140v (Gallica btv1b525085665 view 270, 1500 px, rotated): letters, nulls 121 and up, doubles 1-26 with a breve, and name tables (key.md). View 269 refused (429).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Deciphered the first three lines of figures, read roughly from the 1500-px image: 'surtout je n'ay peu [m]oins faire que de representer a vostre Maieste le besoing de son brief retour en ceste ...'. The key fits.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "method": "not solved",
+  "method_basis": "In progress: the key is found and fits the first three lines; the other 70 lines of figures await sharp images and a transcription.",
+  "contribution": [
+   "transcription"
+  ],
+  "class": "not read",
+  "fraction_read": 0,
+  "verification": [],
+  "notes": "In progress. Next: about 28 region crops of views 72-73 (about 21% wide by 9% high), two separate transcriptions, decipher.py.",
+  "gaps": []
+ }
+}

@@ -150,4 +150,12 @@ All readings by Claude (a model); no reader of Arabic has checked them. LJS 51 r
 - **BnF Arabe 3883** f. 79r, v. 168 (btv1b52511534x): part 72 of the *Sirat al-mujahidin*. Reader's note scolding the storyteller who owned the book, Friday night, Sha'ban 1076 (Feb-Mar 1666). Five trees 6/1 3/3 3/2 1/1 5/1 = قيطاس, then ابن عبد الله in clear. All counts clear; the words-less-one, mirrored and words-counted-from-the-end rules give no word.
 - The tree scan has now covered 1,096,684 page images.
 - Short web search (three queries, 28 Dec 2026) for the owners and for Arabe 5144: nothing on the trees or the leaf.
-- Now 18 BnF volumes: the 16 above, 3883 and 5144. Count of manuscripts seen: 24; with words: 13.
+- Now 18 BnF volumes: the 16 above, 3883 and 5144. Counts of manuscripts: see the end of the next section.
+
+## Eleven more manuscripts (28 Dec 2026)
+Search log, counts and doubts: `research/sweep_2026-12-28_tree_script_turkey/README.md`. All seen as page images by Claude (a model); no reader has checked them.
+- Words in trees (6): Ankara 06 Hk 3655 (89 groups, `counts_06hk3655.tsv`; index check in `targets/ankara3655/`), Millet Ae Manzum 470 f. 87b, Ae Manzum 695 (image 85), McGill Osler 0389/37 (n277), BULAC MS.PERS.93 (not read), BnF Persan 219 ff. 36v-37r.
+- Alphabets only (5): Ae Manzum 752 f. 2a, BnF Turc 90 f. 26, Munich Cod. arab. 789 ff. 19r and 23r, Leiden Or. 780, Berlin Ms. or. fol. 708 f. 6v.
+- **Count now: 33 manuscripts seen, 17 of them with words.** This replaces "22" and "11" above. Outside the count: *Mafatih asrar al-huruf* (library unknown), the Bastam mosque door (Fazel and Ashoori 2026), Naraqi, the Miftah page.
+- Catalogue mentions, not seen: Berlin Petermann I 499 f. 1a; Cambridge Add. 1899.6; Leiden Or. 14.482; Gotha 1373.
+- **With Arabe 5144 and 3883 (section above): 35 manuscripts seen, 19 of them with words.** These are the counts on the page.
