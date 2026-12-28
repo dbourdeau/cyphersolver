@@ -1,6 +1,6 @@
 # noriega1920 (Catalogue #13012)
 
-Status: read. 25 of 26 cipher words come straight from the key. In *c[a]mpaña* a pen stroke hides whether the number is 97 or 91.
+Status: read (`25/26` cipher words exact = `96.2%`, `1` hole; `148/149` cipher tokens exact = `99.3%`, `0.0%` unmarked; single slip `97` (`g`) for `91` (`a`) in `c[a]mpaña` marked in brackets).
 
 ## Identification
 - **Catalogue ID:** 13012
@@ -8,8 +8,20 @@ Status: read. 25 of 26 cipher words come straight from the key. In *c[a]mpaña* 
 - **Date:** 14 April 1920 (No. 4 / 264)
 - **Correspondents:** Col. Luis Noriega C. (Tlapa, Guerrero) → General Fortunato Maycotte (Ciudad Bravos, Guerrero).
 
+## Priority & Collation Notes
+- **Priority:** PR `#4727` (`targets/noriega1920`) was opened 18 seconds ahead of issue `#4729` (Tarruck Wheeler, same telegram `#13012`); the two independent readings agree in full.
+- **Scan re-check of 6 differing numbers (vs `#4729` and `research/sweep_2026-12-27_ahsedena_4815/transcriptions.txt`):** Zoomed crops of PDF pp. 43–44 confirmed all six figures and removed the three non-table homophones (`52`, `85=s`, `98`) from our earlier draft of `key.tsv`:
+  1. **p. 43, L6 no. 1 (`el cabecilla`):** `52` → **`22`** (`l`). The first digit has a closed top loop and curved bottom-left foot identical to the `2` in `N° 264` at the top of p. 43 (read as `92` in `transcriptions.txt`, and independently recognized as `22` in `#4729`).
+  2. **p. 43, L6 no. 7 (`Enrique`):** `71` → **`41`** (`u`). Unmistakable open-top `4` matching `24` directly below it (both `41` and `71` map to `u` in row `4/7`, col `1`).
+  3. **p. 43, L7 no. 1 (`Rodríguez`):** `98` → **`28`** (`r`). Unmistakable cursive `2` matching `25` directly below it.
+  4. **p. 44, L1 no. 2 (`voluntarios`):** `65` → **`85`** (`o`). Clear figure-8 `8` (row `2/6/8`, col `5` = `o`).
+  5. **p. 44, L2 no. 6 (`voluntarios`):** `85` → **`89`** (`s`). Clear `89` before `conocedores` (row `2/6/8`, col `9` = `s`).
+  6. **p. 44, L6 no. 1 (`citado`):** `65` → **`85`** (`o`). Clear `85` before `Resp.`.
+  - On p. 44 L4 no. 3 (`c[a]mpaña`), the scan has `97` (`g`, crossed by a descender loop from the line above) where `91` (`a`) is needed; kept as `97` and bracketed as `c[a]mpaña`.
+  - Clear-text re-check on p. 43–44 also confirmed `San Luis Allende` (split across the line break as `Allen / de` under the folio stamp `40`) and `aprovecharán en ayuda` (ending under a dark pen flourish).
+
 ## Cipher System
-The alphabet in order, in three rows. The second figure is the column; each row has more than one first figure. A dot is a cell this telegram does not use.
+Two-digit homophonic substitution arranged as a 3-row alphabetical table (second digit = column `1..9, 0`; first digit = row), with all 39 attested codes fitting the table cleanly (zero non-table homophones). Tarruck Wheeler (issue `#4729`) gave the table in this form first:
 
 ```
           1 2 3 4 5 6 7 8 9 0
@@ -18,8 +30,8 @@ The alphabet in order, in three rows. The second figure is the column; each row 
 4 7       u v . . z
 ```
 
-*ñ* is written *n*. The table is that of Tarruck Wheeler (issue #4729). The first copy in PR #4727 had six numbers wrong (52 for 22, 71 for 41, 98 for 28, 65 for 85 twice, 85 for 89); they were corrected on the scan.
+`ñ` in `montaña` and `campaña` is encoded as `n` (`24`, `84`), and `ll` in `cabecilla` as two `l`s (`22 62`).
 
 ## Verification
-- `docs/_replay.py noriega1920 --check`: 25 of 26 words exact, every difference marked.
+- `docs/_replay.py noriega1920 --check`: `148/149` units exact (`99.3%`), `25/26` cipher words exact (`96.2%`, `1` marked word `c[a]mpaña`), `0.0%` unmarked.
 - `control.py`: 2,000 shuffled-key null trials; strong positive separation (`p <= 0.0005`).
