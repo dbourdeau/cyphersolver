@@ -163,9 +163,9 @@
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-25",
-  "last_date": "2026-12-25"
+  "last_date": "2026-12-28"
  },
  "solution": [
   {
@@ -208,17 +208,26 @@
    "kind": "literature search",
    "what": "Repository, pull requests, issues, one web search: archive finding aids, and a book whose notes cite reports of Mörmann of 1726, not consulted. DECODE and Cryptiana not consulted.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Words written above the numbers in Wien 156 (moermann1725b, torring1726) and Wien 160 (moermann1726d) carried over: 72 is ss, 267 at, 386 Buol, 423 Churfürst, 485 durchleichtig, 785 ministerium. Fifteen words leave the braces. Now 1105 sure, 101 probable, 11 supplied, 4 open of 1221 cipher words; before: 1090 sure. Frozen key and tests unchanged. Counted with moermann1726c/verification/whole-code/recount.py.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
-  "fraction_read": 0.892,
+  "fraction_read": 0.904,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "outcome.texts, cipher words, strict: 1090/1221; probable, supplied and open words are holes.",
+  "fraction_read_source": "outcome.texts, cipher words, strict: 1105/1221; probable, supplied and open words are holes.",
   "key": "partial",
   "method": "read with known key",
-  "method_basis": "344 of 369 values from moermann1725b and torring1726; 25 new from the context.",
+  "method_basis": "344 of 369 values from moermann1725b and torring1726; 25 new from the context, one of them (386) since confirmed by a word of the time in Wien 156.",
   "first_break": false,
   "key_evidence": "The frozen key, without its guessed values, scores -2.541 on 988 pairs and -2.505 on 562 pairs of numbers without decipherment (best of 200 shuffled keys -3.337 and -3.320). The 25 values from context have no such evidence.",
   "contribution": [
@@ -244,7 +253,7 @@
   ],
   "gaps": [
    {
-    "item": "values given from the context (Geld, Trouppen, französisch, Holland, Buol ...)",
+    "item": "values given from the context (Geld, Trouppen, französisch, Holland ...)",
     "blocker": "workable",
     "detail": "letters with words above the numbers may confirm them"
    },
@@ -282,8 +291,8 @@
     "summary": "Saint-Saphorin on the breaking off of the talks over the alliance of Hanover: {subsidies}, {troops}, no fortress against Austria, the second treaty with Spain and Gibraltar, couriers held at Belgrade, the Duke of Wharton. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 835,
-    "holes": 84,
-    "read_share": 0.899,
+    "holes": 76,
+    "read_share": 0.908,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. The translation summarises long passages without cipher. reading_review is left to the reviewer."
    },
    {
@@ -296,11 +305,11 @@
     "reading": "reading/wien158-27mar1726.md",
     "reading_review": {"grade": "B", "by": "PR review of #3996 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected chancery German on the French ambassador and the two millions; 325 of 370 words sure, many braces. First part read closely."},
     "translation": "reading/wien158-27mar1726_en.md",
-    "summary": "The {French} ambassador on the same matter: two million German {guilders} a pure impossibility; the Dutch envoy on Ripperda; a quarrel with {Buol}. Words in braces rest on context.",
+    "summary": "The {French} ambassador on the same matter: two million German {guilders} a pure impossibility; the Dutch envoy on Ripperda; a quarrel with Buol. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 370,
-    "holes": 45,
-    "read_share": 0.878,
+    "holes": 38,
+    "read_share": 0.897,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. The translation summarises long passages without cipher. reading_review is left to the reviewer."
    },
    {

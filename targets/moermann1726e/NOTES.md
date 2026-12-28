@@ -63,6 +63,8 @@ The two blind copies agree on 956 numbers. 13 places were settled by the coordin
 - **Support for 667 *ich*, still grade D.** On 137 right the writer struck out the clear word *ich* and put 367 in its place, most likely a slip for 667.
 - 553 *freind* fits four times in "[553]-scha-f-t" or alone, 857 *grand chambellan* four times, 826 *neutral* once ("[826]-i-te-n").
 
+**Values carried over on 28 December 2026.** 72 is *ss*, grade A (`moermann1725b`, PR #4510); 386 *Buol*, grade B (the same); 558 *frau*, grade A (`moermann1726d`, PR #4433). None of them stands in these drafts, so no count changes.
+
 ## Readings
 
 In `reading/`, words in bold are in cipher. Every probable or supplied word is counted as a hole (`verification/COMPTES.txt`); shares are cut, not rounded.

@@ -307,9 +307,9 @@
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 5,
+  "sessions": 6,
   "first_date": "2026-12-25",
-  "last_date": "2026-12-26"
+  "last_date": "2026-12-28"
  },
  "solution": [
   {
@@ -431,14 +431,23 @@
    ],
    "what": "The rest of the volume looked at for words written above the numbers; found on three other letters (images 005-006, 008-009, 243). The key, frozen before these images were opened, agrees with 206 of 217 glosses read alike by two blind copies (best of 200 shuffled keys 0.087). 237 za confirmed: five probable words become sure. No gloss for 403, 405, 1013 or 1065.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Words written above the numbers in Wien 156 (moermann1725b, torring1726) and Wien 160 (moermann1726d) carried over: 72 is ss, 386 Buol, 558 frau. Three words leave the braces (Buol, frau twice). Now 2219 sure, 142 probable, 43 supplied, 10 open of 2414 cipher words; before: 2216 sure. Frozen key and tests unchanged. Counted with moermann1726c/verification/whole-code/recount.py.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
-  "fraction_read": 0.917,
+  "fraction_read": 0.919,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "outcome.texts, cipher words, strict: 2216/2414; probable, supplied and open words are holes.",
+  "fraction_read_source": "outcome.texts, cipher words, strict: 2219/2414; probable, supplied and open words are holes.",
   "key": "partial",
   "method": "read with known key",
   "method_basis": "384 of 402 values from torring1726 and moermann1726; 15 new from the context; 3 from glosses elsewhere in the volume, not used in this draft.",
@@ -505,8 +514,8 @@
     "summary": "Ten Bavarian articles for joining the alliance of Hanover, argued point by point with Saint-Saphorin and the {French} ambassador: the peace treaties, religion, no war against the Emperor, two millions and subsidies, a retreat to France, another land, Bavaria's Spanish claims. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 1184,
-    "holes": 101,
-    "read_share": 0.914,
+    "holes": 100,
+    "read_share": 0.915,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. The translation summarises long passages without cipher. reading_review is left to the reviewer."
    },
    {
@@ -573,8 +582,8 @@
     "summary": "Talks with Prince Eugene and Starhemberg on Bavaria's conditions. In cipher: what is known of Mörmann's dealings with the {French} and English ministers; no proposal made for a marriage of Bavaria with the Emperor's eldest daughter; no alliance with England or Hanover. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 58,
-    "holes": 4,
-    "read_share": 0.931,
+    "holes": 3,
+    "read_share": 0.948,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. The translation summarises long passages without cipher. reading_review is left to the reviewer."
    },
    {
@@ -604,11 +613,11 @@
     "reading": "reading/wien159-26apr1726.md",
     "reading_review": {"grade": "A", "by": "PR review of #4010 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Mostly clear text; Saint-Saphorin, Wertheimer and Munich fit; 20 of 23 words sure."},
     "translation": "reading/wien159-26apr1726_en.md",
-    "summary": "Mostly in clear. Saint-Saphorin doubts a settlement between the Emperor and England; Ripperda is said to have confirmed the marriage of the Emperor's {lady} daughter with Spain; the {Jew} Wertheimer goes to Munich and asks about the million patacons that Bavaria claims from Spain. Words in braces rest on context.",
+    "summary": "Mostly in clear. Saint-Saphorin doubts a settlement between the Emperor and England; Ripperda is said to have confirmed the marriage of the Emperor's lady daughter with Spain; the {Jew} Wertheimer goes to Munich and asks about the million patacons that Bavaria claims from Spain. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 23,
-    "holes": 3,
-    "read_share": 0.869,
+    "holes": 2,
+    "read_share": 0.913,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. Too few pairs of numbers for a test of its own. The translation is complete. reading_review is left to the reviewer."
    }
   ],
