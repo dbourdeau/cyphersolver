@@ -22,7 +22,7 @@
         "source": "Dates, districts, and general biographical transitions are in clear Ukrainian; names, villages, pseudonyms, roles, and fates are enciphered."
       },
       "length": {
-        "tokens": 183,
+        "tokens": 232,
         "distinct": 31,
         "unit": "letters",
         "measured": true,
@@ -32,7 +32,7 @@
         "by": "llm from images",
         "source": "https://avr.org.ua/viewDoc/6487",
         "image_quality": "poor",
-        "notes": "Transcribed 18 legible cipher spans (180 letters) from 220-DPI render and 3x zoomed crops of avr.org.ua record 6487; 15 additional cipher words are carbon-blurred or overtyped and left as [...] holes."
+        "notes": "Transcribed 25 legible cipher spans (232 letters) letter by letter from 5x-8x enlarged crops of avr.org.ua record 6487, preserving the clerk slip т. for ш. in E3_vil; 6 remaining unread words (subtitle, E1 surname/tail/village, E2 surname) are recorded verbatim with ? in comments and left as [...] holes."
       }
     }
   ],
@@ -60,10 +60,10 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "found": "not found",
+      "exists": "unpublished",
+      "found": "after reading",
       "used": false,
-      "where": "Checked catalogue.json, dbourdeau/cyphersolver targets/issues/PRs, and Ukrainian web sources on 2026-12-28; no published decipherment found."
+      "where": "D. Bourdeau noted the period-4 key [2, 7, 11, 17] on 23 December 2026 in research/hunt_2026-12-23/east_db/held.json (catalogue #13072); this submission is an independent re-solution and full write-up."
     },
     "inputs": [
       "images",
@@ -72,7 +72,7 @@
     "attack": "ciphertext-only",
     "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
     "models": [
-      "Gemini (Google), 28 Dec 2026: transcribed 18 legible cipher spans (180 letters) from avr.org.ua record 6487, recovered the period-4 key [2, 7, 11, 17] over the pre-1990 32-letter Ukrainian alphabet, produced partial reading and English translation marking 15 carbon-blurred words as [...], and built replay and 5,000-trial null control."
+      "Gemini (Google), 28 Dec 2026: transcribed 25 legible cipher spans (232 letters) from enlarged crops of avr.org.ua record 6487, recovered the period-4 key [2, 7, 11, 17] over the pre-1990 32-letter Ukrainian alphabet, produced reading (44/51 = 86.3% exact cipher words, 6 [...] holes + 1 marked clerk slip) and English translation, and built replay and 5,000-trial null control."
     ],
     "first_date": "2026-12-28",
     "last_date": "2026-12-28"
@@ -81,7 +81,7 @@
     {
       "date": "2026-12-28",
       "kind": "transcription",
-      "what": "Downloaded avr.org.ua record 6487, generated 3x zoomed crops of all 5 entries, and transcribed 18 legible cipher spans (180 letters); flagged 15 carbon-blurred/overtyped words as illegible.",
+      "what": "Downloaded avr.org.ua record 6487, generated 5x-8x enlarged crops of all entries, transcribed 25 legible cipher spans (232 letters) letter by letter including the clerk slip т. in E3_vil, and recorded the 6 remaining unread/smeared spans verbatim with ?.",
       "result": "partial"
     },
     {
@@ -91,7 +91,7 @@
         "key-structure hypothesis",
         "crib testing"
       ],
-      "what": "Recovered the period-4 shift [2, 7, 11, 17] over the pre-1990 32-letter Ukrainian alphabet, reading Dmytro Romanyshyn, Mykhailo, Yaroslav (Oleh), Stepan, Chaban, Ostrivchyk, Holohory, Holohirky, and all SB role/fatality phrases.",
+      "what": "Recovered the period-4 shift [2, 7, 11, 17] over the pre-1990 32-letter Ukrainian alphabet, reading 44/51 (86.3%) cipher words exact including Zheliasko Stepan (Zenko), Mykhailo (Chavun), Yaroslav (Oleh), Dmytro Romanyshyn (s. Yavora, Malyi), Chaban, Ostrivchyk, Holohory, Holohirky, and all SB role/fatality phrases.",
       "result": "worked"
     },
     {
@@ -100,24 +100,25 @@
       "technique": [
         "statistical test"
       ],
-      "what": "Ran 5,000-trial random period-4 key control (0..31) on a disjoint Ukrainian character bigram LM.",
+      "what": "Ran 5,000-trial random period-4 key control (0..31) over all 25 legible spans (232 letters) on a disjoint Ukrainian character bigram LM (z = 13.42, 0/5000 exceedances).",
       "result": "worked"
     }
   ],
   "outcome": {
     "class": "read in part",
+    "first_break": false,
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "Period-4 shift [2, 7, 11, 17] over the pre-1990 32-letter Ukrainian alphabet decrypts 183/183 legible cipher letters (100.0%, 31/46 cipher words = 67.4%); 15 remaining words are blocked by poor carbon-copy legibility.",
-    "key_evidence": "The single 4-step key [2, 7, 11, 17] independently decrypts all 5 entries (31 words across 18 spans including multi-word sentences like 'Співробітник надрайонового звена СБ. Згинув' and 'Чабан на районового СБ'), corroborated by a 5,000-trial null control.",
+    "method_basis": "Period-4 shift [2, 7, 11, 17] over the pre-1990 32-letter Ukrainian alphabet decrypts 231/232 legible cipher letters exact (99.6%, 1 marked clerk slip in E3_vil), reading 44/51 cipher words exact (86.3%); 6 words remain unread and 1 clerk slip is marked.",
+    "key_evidence": "The single 4-step key [2, 7, 11, 17] independently decrypts all 5 entries (44 exact words across 25 spans including Zheliasko Stepan 'Zenko', Mykhailo 'Chavun', Dmytro Romanyshyn from s. Yavora 'Malyi', and full SB sentences), corroborated by a 5,000-trial null control (z = 13.42, 0/5000).",
     "contribution": [
       "transcription",
       "key recovered"
     ],
     "fraction_read_method": "measured",
-    "fraction_read_source": "reading.md: 31 read cipher words and 15 [...] illegible holes inside ⟦⟧",
+    "fraction_read_source": "reading.md: 44 exact cipher words, 6 [...] unread words, and 1 marked clerk slip ([с]. for т.) inside ⟦⟧",
     "fraction_read_unit": "words",
-    "fraction_read": 0.6739,
+    "fraction_read": 0.8627,
     "provenance": "contributed",
     "verification": [
       "matched control",
@@ -127,9 +128,19 @@
     "key_file": "key.tsv",
     "gaps": [
       {
-        "item": "15 carbon-blurred or overtyped cipher words (subtitle, surnames in entries 1-3, pseudonyms in entries 1/3/4, birthplace in entry 4, overtyped phrase in entry 3)",
+        "item": "Subtitle (2 words: Днхкі лнафи. / Дихкі лнафи.)",
+        "blocker": "workable",
+        "detail": "Letters are mostly legible on the enlarged scan, but none of the four phase offsets under [2, 7, 11, 17] yields a clear Ukrainian phrase."
+      },
+      {
+        "item": "Entry 1 surname (М?цйщ?амню), medial tail (і????х), and Brody-district village (о?????) (3 words)",
         "blocker": "illegible",
-        "detail": "Poor carbon-copy scan quality on avr.org.ua record 6487 obscures individual letters; higher-resolution archival scan or ribbon copy needed."
+        "detail": "Carbon ink bleed obscures the interior letters on avr.org.ua record 6487."
+      },
+      {
+        "item": "Entry 2 surname (Ахш?м, 1 word)",
+        "blocker": "illegible",
+        "detail": "Fourth letter is blurred on the carbon copy; neither phase 0 (Яон?к) nor phase 3 (Мус?я) securely identifies the surname."
       }
     ],
     "texts": [
@@ -142,10 +153,10 @@
         "state": "read in part",
         "language": "uk",
         "cipher_markup": "⟦⟧",
-        "read_share": 0.6739,
-        "cipher_words": 46,
-        "holes": 15,
-        "summary": "OUN Security Service personnel report of 4 June 1946 signed \"Har\", listing four fallen underground members (including Dmytro Romanyshyn, Yaroslav \"Oleh\", Mykhailo from Ostrivchyk, and Stepan from Holohirky) and the transfer of Chaban to district SB referent; 15 carbon-blurred words remain unread."
+        "read_share": 0.8627,
+        "cipher_words": 51,
+        "holes": 7,
+        "summary": "OUN Security Service personnel report of 4 June 1946 signed \"Har\", listing four fallen underground members (Mykhailo \"Chavun\" from Ostrivchyk, Yaroslav \"Oleh\" from Holohory, Stepan Zheliasko \"Zenko\" from Holohirky, and Dmytro Romanyshyn \"Malyi\" from Yavora) and the transfer of Chaban to district SB referent; 6 words remain unread and 1 clerk slip is marked."
       }
     ],
     "credits": [
@@ -155,10 +166,18 @@
         "note": "Catalogue entry #13072 (avr.org.ua record 6487)"
       },
       {
+        "who": "bourdeau",
+        "role": "prior solution",
+        "date": "2026-12-23",
+        "source": "research/hunt_2026-12-23/east_db/held.json",
+        "published": false,
+        "note": "Noted the period-4 key [2, 7, 11, 17] on 23 December 2026"
+      },
+      {
         "who": "agp1p7",
         "role": "solution",
         "date": "2026-12-28",
-        "note": "Transcribed 18 legible cipher spans from avr.org.ua record 6487, recovered the period-4 key [2, 7, 11, 17] over the pre-1990 32-letter Ukrainian alphabet, produced partial reading and translation with 15 carbon-blurred words marked [...], and built replay and 5,000-trial null control (with AI assistance (Gemini))"
+        "note": "Independent re-solution and full write-up: transcribed 25 legible cipher spans from enlarged crops of avr.org.ua record 6487, recovered the period-4 key [2, 7, 11, 17], produced reading (44/51 = 86.3% exact) and translation, and built replay and 5,000-trial null control (with AI assistance (Gemini))"
       }
     ]
   }

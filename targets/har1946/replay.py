@@ -1,13 +1,11 @@
 """Adapter for docs/_replay.py: har1946 (Catalogue #13072).
 
 Applies the period-4 Gronsfeld key [2, 7, 11, 17] over the pre-1990 32-letter
-Ukrainian alphabet to all 18 legible cipher spans (180 letters) in
+Ukrainian alphabet to all 25 legible cipher spans (232 letters) in
 transcription.txt and compares against the corresponding reading phrases.
-Carbon-blurred/overtyped words are left as [...] holes in reading.md and
-documented in NOTES.md under Remaining gaps.
+The single clerk slip in E3_vil (т. -> л. for с.) is marked with [с] in reading.
 """
 import os
-import re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DIVIDED = True
@@ -41,23 +39,30 @@ def cyr_to_ascii(s):
 
 SPAN_READINGS = {
     "E1_name": "Михайло",
-    "E1_ps":   "пс",
-    "E1_vil":  "всострівчик",
+    "E1_ps": "пс",
+    "E1_psval": "Чавун",
+    "E1_vil": "всострівчик",
     "E1_role": "співпра",
-    "E1_org":  "окружного",
-    "E1_die":  "згинув",
+    "E1_org": "мокружного",
+    "E1_cell": "звенасб",
+    "E1_die": "згинув",
+    "E1_vs": "вс",
     "E2_name": "Ярослав",
-    "E2_ps":   "псолег",
-    "E2_vil":  "вгологори",
-    "E2_bio":  "згинувнадрайоновийсб",
-    "E3_name": "Степан",
-    "E3_ps":   "пс",
-    "E3_vil":  "всгологірки",
-    "E3_die":  "згинув",
+    "E2_ps": "псолег",
+    "E2_vil": "вгологори",
+    "E2_bio": "згинувнадрайоновийсб",
+    "E3_name": "ЖеляскоСтепан",
+    "E3_ps": "пс",
+    "E3_psval": "Зенко",
+    "E3_vil": "в[с]гологірки",
+    "E3_role": "районовийсб",
+    "E3_die": "згинув",
     "E4_name": "РоманишинДмитро",
-    "E4_ps":   "пс",
-    "E4_bio":  "співробітникнадрайоновогозвенасбзгинув",
-    "E5_tr":   "чабаннарайоновогосб",
+    "E4_vil": "сявора",
+    "E4_ps": "пс",
+    "E4_psval": "Малий",
+    "E4_bio": "співробітникнадрайоновогозвенасбзгинув",
+    "E5_tr": "чабаннарайоновогосб",
 }
 
 def _load_spans():

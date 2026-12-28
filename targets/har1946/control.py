@@ -1,7 +1,7 @@
 """Statistical null control for har1946 (Catalogue #13072).
 
-Evaluates the period-4 Gronsfeld key [2, 7, 11, 17] across all 18 legible cipher
-spans (180 letters) of the personnel report signed "Har" (f. 312, record 6487)
+Evaluates the period-4 Gronsfeld key [2, 7, 11, 17] across all 25 legible cipher
+spans (232 letters) of the personnel report signed "Har" (f. 312, record 6487)
 using a Ukrainian character bigram LM trained on disjoint Ukrainian text,
 against 5,000 random period-4 keys over 0..31.
 """
