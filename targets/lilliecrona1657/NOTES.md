@@ -224,7 +224,7 @@ All visual checks in Wave 4 were performed by AI vision sessions on full-resolut
 - 31 (098|9 ohh) - read: 31 as written; checked: image, decode, transcription; clear 31 in ink, scribal slip for 16 (c)
 - 101 (105|5 förebrinna) - read: 101 as written; checked: image, decode, transcription; two identical 101 groups in ink, scribal slip for 101 100 (ng)
 - 14 (108|8 eqpedition) - read: 14 as written; checked: image, decode, transcription; clear 14 in ink, scribal slip for adjacent 15 (x)
-- 109 read words resting on a group marked `?` in the transcription (Kvant's marks; 167 such groups, 117 in read words) - read: the digit as written, counted as holes; checked: decode, transcription, duplicate pages (8 settled, stay read); not checked: image (IIIF 503, 28 Dec 2026); list in `verification/qmarks_2026-12-28.tsv`
+- 109 read words resting on a group marked `?` in the transcription (Kvant's marks; 167 such groups, 117 in read words) - read: the digit as written, counted as holes; checked: decode, transcription, duplicate pages (8 settled, stay read), image not reached (lbiiif.riksarkivet.se 503 on 28 Dec 2026, so these doubts stay open and the words are holes); list in `verification/qmarks_2026-12-28.tsv`
 - 503 (091|H3) - read: 503 (merged from 5? 10?); checked: image, decode, transcription; single three-digit 503 group before chamen, same 500-series null class as 500 and 508
 
 ## Remaining gaps
