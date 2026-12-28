@@ -2,9 +2,9 @@
 
 Two enciphered telegrams sent by Japanese Minister **Nishi Tokujirō** (Peking) to Foreign Minister **Aoki Shūzō** (Tokyo) during the Boxer Uprising, preserved in the Politisches Archiv des Auswärtigen Amts (`PAAA RZ 201/18497`):
 
-- **`img597` (`#12649`, 4 June 1900, Nishi No. 39 `alketas`)**: 41 enciphered codewords — **33/41 (80.5%)** directly mapped by `key.tsv`, 8 open codewords marked `[...]`.
-- **`img604` (`#12650`, 5 June 1900, Nishi No. 42 `alkindi`)**: 48 enciphered codewords — **29/48 (60.4%)** directly mapped by `key.tsv`, 19 open codewords marked `[...]`.
-- **Combined**: **62/89 (69.7%)** mapped directly by `key.tsv`; 27 open-code occurrences (26 distinct codewords, with `laerche` appearing in both telegrams) left strictly bracketed as `[...]`.
+- **`img597` (`#12649`, 4 June 1900, Nishi No. 39 `alketas`)**: 41 enciphered codewords — **26/41 (63.4%)** read as settled (counting the 7 `probable` `[word?]` entries and 8 open `[...]` codewords as **15 holes**, per the repository read bar; 33/41 mapped in `key.tsv`).
+- **`img604` (`#12650`, 5 June 1900, Nishi No. 42 `alkindi`)**: 48 enciphered codewords — **29/48 (60.4%)** read as settled, **19 holes** (open `[...]` codewords).
+- **Combined**: **55/89 (61.8%)** read as settled, **34 holes** total (27 open-code occurrences across 26 distinct codewords, with `laerche` appearing in both telegrams, plus 7 `probable` `[word?]` values in `img597`).
 
 ## Credits and Provenance
 

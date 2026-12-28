@@ -125,7 +125,7 @@
   {
    "date": "2026-12-28",
    "kind": "literature search",
-   "what": "Verified zero overlap with targets/shiba1900 (2-digit kana table) and confirmed the 423-entry Japanese Legation Code 1 codebook (reconstructed by George Lasry from JACAR clear copies and extended by Brice Dudout's 29 values in research/japan1900_nishi_values/) and partial readings of img 597 (33/41, including 7 probable values marked [word?]) and img 604 (29/48).",
+   "what": "Verified zero overlap with targets/shiba1900 (2-digit kana table) and confirmed the 423-entry Japanese Legation Code 1 codebook (reconstructed by George Lasry from JACAR clear copies and extended by Brice Dudout's 29 values in research/japan1900_nishi_values/) and partial readings of img 597 (26/41 sure = 63.4%, plus 7 probable values marked [word?] counted as holes, and 8 open) and img 604 (29/48 = 60.4%).",
    "result": "worked"
   },
   {
@@ -157,10 +157,10 @@
   "contribution": [
    "none"
   ],
-  "fraction_read": 0.6966,
+  "fraction_read": 0.618,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decryption_img597.txt (33/41) and decryption_img604.txt (29/48): 62/89 enciphered codewords directly mapped by key.tsv, 27 open-code holes marked [...].",
+  "fraction_read_source": "decryption_img597.txt (26/41 sure = 63.4%, counting the 7 probable [word?] entries and 8 open codewords as 15 holes) and decryption_img604.txt (29/48 = 60.4%, 19 open holes): 55/89 enciphered codewords read (61.8%), 34 holes total (27 open + 7 probable).",
   "codes_open": {
    "open": 26,
    "total": 84,
@@ -257,9 +257,9 @@
     "reading": "reading_img597.txt",
     "language": "en",
     "state": "read in part",
-    "read_share": 0.805,
+    "read_share": 0.6341,
     "cipher_words": 41,
-    "holes": 8,
+    "holes": 15,
     "summary": "Nishi passes on the Japanese Tientsin consul's report (citing the Viceroy) that seven persons are missing from Paoting on their way to Tientsin (3 French, 1 Italian, rest Belgians and Swiss), requests 2000 in telegraph money, and notes a guard accompanied Europeans."
    },
    {
