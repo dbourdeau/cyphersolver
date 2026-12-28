@@ -6880,7 +6880,7 @@ PAGES = [
          rights='Biblioth&egrave;que nationale de France, via Gallica'),
     dict(slug='idiaquez1577', footer_date='December 2026', label='Genoa to Philip II 1577', year='24 November 1577', y=1577.9, place='Genoa &rarr; Spain', st='partial', stt='known key applied, partial',
          title='Rumours of a plot: the ambassadors at Genoa to Philip II, 1577',
-         blurb='Juan de Idi&aacute;quez and Pedro de Mendoza report on the conspiracy at Genoa: the absent condemned to death, three judges in trouble, and people who say that the King knew of it. The embassy&rsquo;s key of 1577, rebuilt by Brice Dudout from other letters, gives 640 of 703 words without any change. Images 1&ndash;2 by WAINUT, images 3&ndash;6 by Brice Dudout. Some small marks are still open.',
+         blurb='Juan de Idi&aacute;quez and Pedro de Mendoza report on the conspiracy at Genoa: the absent condemned to death, three judges in trouble, and people who say that the King knew of it. The embassy&rsquo;s key of 1577, rebuilt by Brice Dudout from other letters, gives 640 of 703 words without any change; two tested rules for small marks make it 650. Images 1&ndash;2 by WAINUT, images 3&ndash;6 by Brice Dudout. Some small marks are still open.',
          quote='&ldquo;Estas sospechas tales han sembrado maliciosamente algunos atrebidos apasionados&rdquo;',
          rights='No image of the letter is shown; transcriptions and texts by WAINUT (PR #510) and Brice Dudout (PR #3286), with AI agents'),
     dict(slug='ancel1577', label='Ancel, Vienna 1577', year='1577', y=1577.85, place='Vienna &rarr; France', st='partial', stt='read in part',
