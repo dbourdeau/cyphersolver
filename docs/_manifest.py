@@ -2047,6 +2047,11 @@ PAGES = [
          quote='&ldquo;Mina I love you&rdquo;',
          rights='Text only: the newspaper page (KB, Delpher) is linked, not reproduced; transcription, key, reading and translation by Luca Di Santo with Claude (issue #3491, CC BY 4.0)'),
     dict(slug='figaro1880ga', label='G. A. in Le Figaro 1880', year='16 October 1880', footer_date='December 2026', y=1880.79, place='Paris', st='solved', stt='key from the ciphertext', title='G. A. in Le Figaro, 16 October 1880', blurb='A two-line personal notice signed G. A., in Roman numerals and Arabic figures. Arabic figures stand for a to j and Roman numerals for k to z: every one of the 25 signs gives <em>Rue de Monceau 67. Merci. O&ugrave; &eacute;crire ?</em> The rule was recovered from the notice alone; the notice is too short for a statistical test.', quote='&ldquo;Rue de Monceau 67. Merci. O&ugrave; &eacute;crire ?&rdquo;', rights='Le Figaro, Paris, 16 October 1880, via Gallica (BnF); crop and index by Didier M&uuml;ller; reading by Craig Vander Galien with AI agents (PR #1964)'),
+    dict(slug='karlshamn1881', footer_date='December 2026', label='Notices in Karlshamn 1881&ndash;82', year='April 1881 and April 1882', y=1881.31, place='Karlshamn, Sweden', st='partial', stt='key recovered from the ciphertext alone, partial',
+         title='Two coded notices in the weekly Karlshamn, 1881 and 1882',
+         blurb='Kalle writes to an absent friend about Easter at the workshop: one Olsson drunk all day, a promise to the master, and the same again on Monday. A year later &ldquo;the Prophet Jonah&rdquo; asks for a sample and jokes about temperance. Each letter is one step on in the Swedish alphabet. 154 of 165 words. Contributed by Andrew Beling.',
+         quote='P&aring;skdagsmorgon woro wi ute s&aring;go solen dansa.',
+         rights='Text only: the newspaper pages (Kungliga biblioteket) are linked, not reproduced; transcription, key, reading and translation by Andrew Beling with AI agents (PR #4601)'),
     dict(slug='figaro1881jeannette', label='Jeannette in Le Figaro 1881', year='7 October 1881', footer_date='December 2026', y=1881.77, place='Paris', st='solved', stt='key from an external table',
          title='Jeannette in Le Figaro, 7 October 1881',
          blurb='A two-line personal notice in Le Figaro that hides the name Jeannette and seven French words. Each word is written backwards and five vowel pairs (A/D, E/L, I/J, O/Q, U/V) trade places. Deciphered with the vowel pairs of Didier M&uuml;ller&rsquo;s published ARISTE table, applied with each word reversed: all eight cipher words read as French. The work record does not show the key found apart from that table, so it counts as an external key.',
@@ -2629,6 +2634,11 @@ PAGES = [
          blurb='Someone who refused to bind themselves to a truce, and was told that it had no hope, finds it concluded all at once, and asks what to do (DECODE R5457, catalogue 2413). Very probably Gian Filippo Fieschi to the Duke of Milan. Key recovered from the ciphertext alone, then confirmed by the key sheet of 21 May 1455; 112 of 117 cipher words. Contributed by Mikael Hammarlind.',
          quote='&ldquo;tuto in uno trato se he conclusa&rdquo;',
          rights='Text only: the image is on DECODE and is linked, not reproduced; transcription, key, reading and translation by Mikael Hammarlind (issue #3333), CC BY 4.0'),
+    dict(slug='phill1577b', footer_date='December 2026', label='A recipe in a vowel cipher, Phill. 1577', year='15th c. (the book)', y=1450, place='Staatsbibliothek zu Berlin', st='solved', stt='key recovered from the ciphertext alone',
+         title='A recipe in a vowel cipher in a Greek astrological book (Berlin, Phill. 1577)',
+         blurb='Three lines in a Greek book of astrology hide a recipe against the stone. Only the vowels are disguised. It gives a little henbane root, and only a little because it makes one dizzy. This is a historical text, not a remedy: henbane is poisonous. No person who reads Greek has checked the reading. Contributed by Brice Dudout.',
+         quote='πλὴν σκοτίζει, καὶ διὰ τοῦτο ὀλίγον',
+         rights='Text only: the manuscript (Staatsbibliothek zu Berlin, Ms. Phill. 1577) is linked, not reproduced; signs, key and reading by Brice Dudout with Claude agents (PR #4600)'),
     dict(slug='karlsruhe399', footer_date='December 2026', label='Karlsruhe 399, the Miserere', year='15th century (addition)', y=1450, place='Badische Landesbibliothek, Karlsruhe', st='solved', stt='key from the ciphertext',
          title='Karlsruhe 399, f. 229r: the Miserere in a letter swap (15th century)',
          blurb='Seven words added to a manuscript in the fifteenth century, printed by Bernhard Bischoff in 1954 as unread. Eight pairs of letters exchange places (a/h, c/q, d/t, e/i, f/s, g/r, m/n, o/u), and the line is the opening of Psalm 50 in the Vulgate: five words as the key gives them, two with the writer&rsquo;s slips. Contributed by William L. L. Williams V.',
@@ -5872,7 +5882,7 @@ PAGES = [
          rights='Text only: the picture of the card (HCPortal 1499) is linked, not reproduced; transcription, key and text by Vincent Johansson (OrjanLax345), MIT License (issue #3296)'),
     dict(slug='luzhengxiang1907', label='Lu Zhengxiang to the Foreign Ministry 1907&ndash;1910', year='1907&ndash;1910', footer_date='December 2026', y=1908.9, place='The Hague &rarr; Peking', st='partial', stt='read in part',
          title='Lu Zhengxiang at The Hague to the Qing Foreign Ministry, eight Hong code telegrams, 1907&ndash;1910',
-         blurb='Eight numerical telegrams from China&rsquo;s minister at The Hague to the Waiwubu in Peking, on the Peace Conference of 1907 and on ratifying and acceding to its conventions, in the Ministry&rsquo;s Hong code book of 1902. The book&rsquo;s values rebuilt by others from parallel texts were tested on them before decoding (p = 0.001); fourteen pairs of clear text and figures, six found by Luxia and eight by Vincent Johansson, extend them. Telegrams 8572 (9 of 10 words) and 8569 (a request for Shi Shaochang, 31 of 33; its clear text was later found in print) count as read under the short-text rule, 8574 (thirteen conventions ratified) in part: 57 of 64 words; five more are decoded, not read.',
+         blurb='Eight numerical telegrams from China&rsquo;s minister at The Hague to the Waiwubu in Peking, on the Peace Conference of 1907 and on ratifying and acceding to its conventions, in the Ministry&rsquo;s Hong code book of 1902. The book&rsquo;s values rebuilt by others from parallel texts were tested on them before decoding (p = 0.001); fourteen pairs of clear text and figures, six found by Luxia and eight by Vincent Johansson, extend them. Telegrams 8567, 8569 (a request for Shi Shaochang) and 8572 count as read under the short-text rule; 8568, 8570 (the longest, on five conventions that China joins late) and 8574 in part: 230 of 273 words. The clear texts of 8567, 8568 and 8569 were later found in print. Two more are decoded, not read.',
          quote='&ldquo;&#21644;&#26371;&#38656;&#21729;&rdquo; &middot; the Conference needs staff (8569)',
          rights='First Historical Archives of China, &#26202;&#28165;&#22283;&#38555;&#26371;&#35696;&#27284;&#26696; vols. 2, 3 and 5 (facsimile PDFs on Wikimedia Commons)'),
     dict(slug='wutingfang1909', label='Wu Tingfang to the Waiwupu 1909', year='January 1909', footer_date='December 2026', y=1909.06, place='Washington &rarr; Peking', st='solved', stt='known key applied',
@@ -6306,11 +6316,11 @@ PAGES = [
          blurb='The Minister of War sends General Reyes an order in number cipher, and Reyes&rsquo;s office cannot read it: a pencil note says that they do not have the key. The records of the trial of Segundo Flores Trevi&ntilde;o must go to no federal court without an order from the Ministry. Key recovered from the ciphertext alone; 27 of 28 cipher words. Contributed by Tarruck Wheeler.',
          quote='No los facilite usted sin previa orden expresa de este Ministerio',
          rights='CEHM-Carso, Fundaci&oacute;n Carlos Slim, via visor.cehm.org.mx (scans linked, not reproduced); transcription, key and reading by Tarruck Wheeler (issue #3564)'),
-    dict(slug='colonias1916', footer_date='December 2026', label='Portuguese colonies to Lisbon 1916&ndash;17', year='7 July 1916 to 16 April 1917', y=1916.52, place='Cape Verde, Angola, Guinea, Macau, Louren&ccedil;o Marques &rarr; Lisbon', st='partial', stt='key recovered from adjacent plaintext, in part',
+    dict(slug='colonias1916', footer_date='December 2026', label='Portuguese colonies to Lisbon 1916&ndash;17', year='7 April 1916 to 23 April 1917', y=1916.27, place='Cape Verde, Angola, Guinea, Macau, S&atilde;o Tom&eacute;, Louren&ccedil;o Marques &rarr; Lisbon', st='partial', stt='key recovered from adjacent plaintext, in part',
          title='Telegrams from the Portuguese colonies, 1916&ndash;1917',
-         blurb='Submarines off Cape Verde, a beaten column in Angola, a quarrel with Canton over Lapa and empty treasuries: 32 telegrams to the Minister of the Colonies. Jacob Houtrouw rebuilt the code book from 414 known words. 731 of 765 code groups; 58 more telegrams wait.',
+         blurb='Submarines off Cape Verde, a beaten column in Angola, a quarrel with Canton over Lapa and empty treasuries: 91 telegrams to the Minister of the Colonies. Jacob Houtrouw rebuilt the code book from 414 known words, and cclodty with Claude carried it to 59 more telegrams. 948 of 1,057 code groups in 49 telegrams; 42 are not read yet.',
          quote='&ldquo;The treasury is besieged by suppliers asking to be paid&rdquo;',
-         rights='Text only: the scans of the Museu da Presid&ecirc;ncia da Rep&uacute;blica are linked, not reproduced; transcription, key and readings by Jacob Houtrouw (issue #3757, CC BY 4.0)'),
+         rights='Text only: the scans of the Museu da Presid&ecirc;ncia da Rep&uacute;blica are linked, not reproduced; transcription, key and readings by Jacob Houtrouw (issue #3757, CC BY 4.0) and cclodty (issue #4577, CC BY 4.0)'),
     dict(slug='campos1897', footer_date='December 2026', label='Campos and L&oacute;pez Gamundi 1897', year='3&ndash;28 January 1897', y=1897.04, place='Manzanillo &harr; Havana', st='partial', stt='key from the ciphertext',
          title='Camilo Campos and L&oacute;pez Gamundi: seven cipher telegrams, Cuba, January 1897',
          blurb='Seven telegrams in a private number cipher between Camilo Campos at Manzanillo and Havana, six with Manuel L&oacute;pez Gamundi and one signed Ram&iacute;rez, about an interview Campos is trying to arrange. The key, one number for one letter, was recovered from five of them and tested on the other two: 88 of 104 cipher words. Contributed by impossiblebearclaw.',
@@ -8809,7 +8819,9 @@ IMAGES['blackseal1874'] = None
 IMAGES['nieuws1896'] = None
 IMAGES['nieuws1880'] = None
 IMAGES['aftonbladet1873'] = None
+IMAGES['karlshamn1881'] = None
 IMAGES['wolhouden1879'] = None
+IMAGES['phill1577b'] = None
 IMAGES['wolfsen1674'] = None
 IMAGES['linz1877'] = None
 IMAGES['laubenstein1908'] = None
