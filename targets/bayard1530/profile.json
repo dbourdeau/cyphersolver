@@ -1,0 +1,115 @@
+{
+ "schema_version": 1,
+ "target": "bayard1530",
+ "title": "Gilbert Bayard (Malines) to Anne de Montmorency, 27 Dec 1530 (BnF fr. 2976 f. 7r-v), with a contemporary interlinear decipherment",
+ "documents": [
+  {
+   "id": "fr2976-f7",
+   "shelfmark": "BnF Français 2976 f. 7r-v (original, signed)",
+   "date": "27 Dec 1530",
+   "year": 1530,
+   "country": "France",
+   "route": "Malines (court of the Netherlands) -> Montmorency",
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "A contemporary hand wrote the decipherment between the cipher lines, from about line 12 of f. 7r onward and on f. 7v; the first lines of f. 7r have no gloss."
+   },
+   "length": {
+    "tokens": "unknown",
+    "distinct": "unknown",
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica ark btv1b9059844d views 13-14, region crops at about native resolution (openapi.bnf.fr IIIF)",
+    "image_quality": "good",
+    "notes": "About 34 cipher lines on f. 7r and 17 on f. 7v; glosses in small cursive."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "unknown"
+  ],
+  "summary": "Graphic-sign cipher of the same sign family as the Toledo letter of 1526 (bayard1526), with Latin code words written plain (Bellum, Dgnare); system not yet established.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "unknown",
+  "doubled_letters": "unknown",
+  "sibling_key": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "the contemporary interlinear decipherment on the page; nothing in DECODE, Tomokiyo's Francis I page or Lasry's GL.htm (checked 28 Dec 2026)",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "known plaintext",
+  "human_role": "None for this target: the volume came from a list of flagged BnF volumes passed on by another session.",
+  "tools": [
+   "Gallica IIIF (openapi.bnf.fr)",
+   "PIL"
+  ],
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "access",
+   "what": "Fetched fr. 2976 views 8-14 at 1500 px and region crops of views 8, 13 and 14 at about native resolution, one image every 3 minutes after a 429.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "literature search",
+   "what": "DECODE (known.py on Bayard, 2976, Malines), Tomokiyo francis.htm, Lasry GL.htm, a web search for a printed edition: nothing on this letter.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Sign labels fixed on the first two cipher lines (legend.md); the thin light strokes look like the decipherer's word dividers.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "method": "not solved",
+  "method_basis": "In progress: the transcription of signs and glosses is under way.",
+  "contribution": [
+   "transcription"
+  ],
+  "class": "not read",
+  "fraction_read": 0,
+  "verification": [],
+  "notes": "In progress.",
+  "gaps": []
+ }
+}
