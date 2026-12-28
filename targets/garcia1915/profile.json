@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "target": "garcia1915",
+  "title": "A. G. García, El Paso, to Venustiano Carranza, cable on Alberto Madero's peace talks, 13 May 1915",
+  "documents": [
+    {
+      "id": "ahsedena-481-5-97-3-p77-78",
+      "read": "read",
+      "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.5/97, tomo III, PDF pp. 77-78",
+      "date": "13 May 1915",
+      "year": 1915,
+      "country": "Mexico",
+      "route": "El Paso -> Veracruz",
+      "places": {
+        "from": "El Paso",
+        "to": "Veracruz"
+      },
+      "language": "Spanish",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Typed cable (Cía. Telegráfica Mexicana, Via Galveston) with five-letter cipher groups interleaved with clear Spanish; no contemporary decipherment on the sheet."
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Memórica México (AHSEDENA exp. XI/481.5/97, tomo III, PDF pp. 77-78)",
+        "image_quality": "good"
+      },
+      "length": {
+        "tokens": 347,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Monoalphabetic letter substitution in five-letter groups between clear Spanish; 22 plaintext letters attested plus trailing null pad G",
+    "symbol_kind": "letters",
+    "distinct_symbols": 24,
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true
+    },
+    "diacritics": {
+      "used": false
+    },
+    "key_order": "random",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Not in DECODE, Cryptiana, Lasry WWI Cipher Repository, or Bernardo Montalvo's AHSEDENA index; catalogue #13001.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "known plaintext"
+    ],
+    "attack": "ciphertext-only",
+    "first_date": "2026-12-28",
+    "last_date": "2026-12-28",
+    "human_role": "Target selection and quality standards; AI agent visually transcribed scans, recovered and cross-verified key, and ran statistical and mechanical replay controls.",
+    "models": [
+      "Gemini (Antigravity)"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "Visually transcribed all 11 cipher runs (347 cipher letters) from Memórica scans of exp. XI/481.5/97, tomo III, PDF pp. 77-78, and checked the corroborating 19 May 1915 cable and clear text on PDF pp. 119 and 121.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "solver",
+      "technique": [
+        "crib testing",
+        "repeat/pattern analysis"
+      ],
+      "what": "Recovered the 22-letter monoalphabetic substitution key (plus trailing null pad G) from ciphertext patterns and clear-Spanish context, confirmed independently by the 19 May 1915 cable and contemporary clear text on PDF pp. 119 and 121.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "control",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "5,000-trial letter-permutation null control (control.py) on es-modern 4-gram LM: real = -2.046762 vs null mean = -6.696803 (sd = 0.659529, z = +7.05, 0/5,000 exceedances, p = 0.0002).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Mechanical replay (docs/_replay.py) reproduces all 53 cipher words with 0.0% unmarked differences (49 exact, 4 marked telegraph/clerk slips; 341/346 units exact = 98.6%).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Monoalphabetic substitution key recovered from ciphertext and corroborated by the 19 May 1915 sibling cable and contemporary clear text on PDF pp. 119 and 121 of the same volume.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "All 53 cipher words (347 cipher letters across 11 runs) read; 49 exact (92.5%) and 4 with bracketed telegraph/clerk slips (0.0% unmarked in replay.json; 341/346 mapped units exact = 98.6%).",
+    "first_break": true,
+    "verification": [
+      "statistical test",
+      "key confirms"
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-28",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): transcription from AHSEDENA Memórica scans, monoalphabetic key recovery and corroboration against PDF pp. 119 and 121, reading, translation, control.py, and replay."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "ahsedena-481-5-97-3-p77-78",
+        "label": "13 May 1915, A. G. García to V. Carranza (exp. XI/481.5/97, t. III, pp. 77-78)",
+        "transcription": "ciphertext.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "es",
+        "state": "read",
+        "cipher_words": 53,
+        "holes": 0,
+        "summary": "Consul A. G. García reports from El Paso that engineer Vicente Arriola relayed a private talk with Alberto Madero about attempts to settle the civil conflict by winning over Constitutionalist generals (Benavides, Villarreal, Gutiérrez), eliminating Villa, and approaching Carranza or Obregón, warning that reactionaries aim to provoke a split among Carranza's commanders."
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "provenance": "contributed",
+    "fraction_read_unit": "words",
+    "validation": {
+      "date": "2026-12-28",
+      "model": "Spanish 4-gram LM (es-modern)",
+      "file": "decryption.txt",
+      "tokens": 347,
+      "types": 24,
+      "tokens_per_type": 14.458,
+      "score": -2.046762,
+      "nulls": {
+        "shuffled_22_letters": {
+          "n": 5000,
+          "mean": -6.696803,
+          "sd": 0.659529,
+          "max": -4.403637,
+          "z": 7.05,
+          "p": 0.0002
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000-trial random permutation of the 22 plaintext letter assignments in key.tsv (control.py): z = +7.05, 0/5,000 exceedances, p = 0.0002."
+    }
+  }
+}
