@@ -50,7 +50,7 @@ The short forms ክ and እግ are explained from general knowledge, not from a 
 ## Transcription doubts
 
 - key, second line, the pair k-w - read: [k] ... ወ?; checked: image, decode, transcription; the k is under a blot, traces after "house" fit w; ክርስቶስ needs the pair
-- key, third line, the pair y-z - read: የ? ዘ; checked: image, transcription; the first sign is almost lost, its place in the alphabet gives y
+- key, third line, the pair y-z - read: የ? ዘ; checked: image, decode (no word on the leaf uses this pair), transcription; the first sign is almost lost, its place in the alphabet gives y
 - words, line 1, second word of Christ - read: ዶጽ; checked: image, decode, transcription; the last sign may be ፅ, of the same sound
 - words, line 1, ህቅዪ?ፍ - read: እግዚ.ብ by the key; checked: image, decode, transcription; the third sign is uncertain
 - words, line 2, first word - read: ደዎ, ደዋ or ደዌ; checked: image, decode, transcription; an erasure beside it
