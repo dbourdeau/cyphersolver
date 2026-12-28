@@ -104,7 +104,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-12-28",
-  "last_date": "2026-12-29"
+  "last_date": "2026-12-28"
  },
  "solution": [
   {
@@ -133,9 +133,9 @@
    "result": "worked"
   },
   {
-   "date": "2026-12-29",
+   "date": "2026-12-28",
    "kind": "verification",
-   "what": "Following PR #4730 review, removed all speculative personal and village names from reading.txt and translation.txt (marking 45 corrupted or phase-shifted words as [...]), leaving 16/72 exact cipher words (22.2%, 56 holes, 0.0% unmarked words) pending full scan re-transcription.",
+   "what": "Following PR #4730 review, removed all speculative personal and village names from reading.txt and translation.txt (52 words now stand as [...], after a maintainer edit that also removed names with a supplied letter), leaving 16/72 exact cipher words (22.2%, 56 holes, 0.0% unmarked words) pending full scan re-transcription.",
    "result": "partial"
   }
  ],
@@ -151,7 +151,7 @@
    "key recovered"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "replay.json: 16 of 72 cipher words exact (22.2%), 1 i/y, 10 marked, 45 unread [...] holes (56 holes total, 0.0% unmarked words)",
+  "fraction_read_source": "replay.json: 16 of 72 cipher words exact (22.2%), 1 i/y, 3 marked, 52 unread [...] holes (56 holes total, 0.0% unmarked words)",
   "fraction_read_unit": "words",
   "fraction_read": 0.222,
   "verification": [
@@ -181,7 +181,7 @@
   ],
   "gaps": [
    {
-    "item": "56 of 72 cipher words across the 26 casualty cards (45 unread [...] words and 11 bracket-marked/i-y words)",
+    "item": "56 of 72 cipher words across the 26 casualty cards (52 unread [...] words and 4 bracket-marked/i-y words)",
     "blocker": "workable",
     "detail": "Handwritten Cyrillic cursive transcription slips (including dropped letters that shift the continuous period-7 key phase, as on card 28425) prevent clean decoding of most personal and village names; full re-transcription from high-resolution crops of the 26 scans is required."
    }
@@ -201,7 +201,7 @@
     "read_share": 0.222,
     "cipher_words": 72,
     "holes": 56,
-    "summary": "Twenty-six 1946 casualty notification cards for UPA companies Kholodnoiartsi-1 and Kholodnoiartsi-2; 16 of 72 cipher words match the period-7 key exactly, while 45 corrupted or phase-shifted personal/village names are marked [...] pending scan re-transcription."
+    "summary": "Twenty-six 1946 casualty notification cards for UPA companies Kholodnoiartsi-1 and Kholodnoiartsi-2; 16 of 72 cipher words match the period-7 key exactly, while 52 personal/village names that the key does not give are marked [...] pending scan re-transcription."
    }
   ]
  }

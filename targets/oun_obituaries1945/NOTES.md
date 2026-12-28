@@ -9,7 +9,9 @@
 
 ## Prior Work
 
-`catalogue.json` `#13067` (`vetting.key_held`) records that **Daniel Bourdeau** (with Claude Opus 5.6) recovered the period-7 key on **22 December 2026** and held an unpublished draft reading of sample names and villages ("Ожидів, Кути, Соколівка, Горовецький, Савчук Олекса"; the rest was not transcribed). The present folder is an independent re-solution and transcription of all 111 entries across both rolls; it is not a first break.
+`catalogue.json` `#13067` (`vetting.key_held`) records that **Daniel Bourdeau** (with Claude Opus 5.6) recovered the period-7 key on **22 December 2026** and held an unpublished draft reading of sample names and villages (villages "Ожидів, Кути, Соколівка" and two personal names; the rest was not transcribed). The present folder is an independent re-solution and transcription of all 111 entries across both rolls; it is not a first break.
+
+**A decipherment of the time exists for the first roll.** Record `6270` (https://avr.org.ua/viewDoc/6270) is the list of names and villages for all 55 entries of record `6269`, with the key `1271789` pencilled on its second page. The hunt note of 22 December 2026 (`research/hunt_2026-12-22/ukraine_russia/held.json`) names it. The work in this folder was done without it. For record `6271` no list is known to us.
 
 ## Cipher System
 
@@ -28,16 +30,20 @@ The two rolls record **111 fallen OUN/UPA members and local self-defense ("bush"
 - **Record `6269` (ff. 232–235, 55 entries)**: Exact villages include Накваша (Nakvasha), Попівці (Popivtsi), Нем'яч (Nemiach), Тетільківці (Tetilkivtsi), Стиборівка (Styborivka), Ходорів (Khodoriv), Літовищі (Litovyshchi), Пеняки (Peniaky), Чепелі (Chepeli), Гаї Дітковецькі (Hai Ditkovetski), Суховоля (Sukhovolia), and Черниця (Chernytsia).
 - **Record `6271` (ff. 238–240, 56 entries)**: Exact villages include Ожидів (Ozhydiv), Кути (Kuty), Соколівка (Sokolivka), Сасів (Sasiv), Побіч (Pobich), Бужок (Buzhok), and Брахівка (Brakhivka).
 
-Following PR #4716 review, **35 genuinely mismatched or transcription-corrupted blocks** (such as `6269-11` `фіеундпюдпїй`, `6269-55` `ойжчняюа`, `6271-20`/`21` `пйюоичг`, and `6271-30`/`31`/`32`) have been replaced with `[...]` in `reading.txt` and `translation.txt` so no speculative personal or village names are published.
+Following PR #4716 review, **35 genuinely mismatched or transcription-corrupted blocks** (such as `6269-11` `фіеундпюдпїй`, `6269-55` `ойжчняюа`, `6271-20`/`21` `пйюоичг`, and `6271-30`/`31`/`32`) have been replaced with `[...]` in `reading.txt` and `translation.txt`.
+
+Maintainer note, 28 December 2026: 63 more personal names are now `[...]`. A person's name stands only when the key gives every letter, and for record `6269` only when record `6270` does not contradict it (entry 17 was exact against the transcription, but the list has Москалюк, not Зоскалюк). Village names with one or more supplied letters stay in brackets.
 
 ## Verification
 
 - **Statistical control** (`control.py`): Out-of-sample Ukrainian character bigram model trained strictly on the clear biographical prose of the same two rolls scores the recovered key `[1, 2, 7, 1, 7, 8, 9]` against 2,000 random period-7 keys on all 221 cipher blocks (2,359 letters).
-- **Key replay** (`replay.py` / `replay.json`): `93` of `221` cipher blocks (`42.1%`) match the key output exactly (`4` additional `i/y` blocks = `43.9%`, `89` bracket-marked blocks, `35` unread `[...]` holes; `128` holes total; **0.0% unmarked differences**).
+- **Key replay** (`replay.py` / `replay.json`): `92` of `221` cipher blocks (`41.6%`) match the key output exactly (`3` additional `i/y` blocks = `43.0%`, `28` bracket-marked blocks, `98` unread `[...]` holes; `129` holes total; **0.0% unmarked differences**).
 
 ## Remaining gaps
 
-- **128 non-exact cipher blocks across records `6269` and `6271` (35 unread `[...]` blocks + 93 bracket-marked / `i/y` blocks)** (`blocker: workable`): While the 93 exact blocks confirm the period-7 shift key `1-2-7-1-7-8-9`, typewriter/scan transcription errors—including misread Cyrillic glyphs (`и`/`й`, `в`/`б`, `к`/`с`, `п`/`н`) and dropped letters that shift the period-7 phase mid-block (e.g., `6269-11` `фіеундпюдпїй` and `6271-39/53/56` `гусисекошкеотфлй`)—corrupt 128 of 221 enciphered name and village blocks. Re-checking the transcription letter-by-letter against high-resolution crops of all 7 archival scans is workable and required before these real names can be published as read.
+- **129 non-exact cipher blocks across records `6269` and `6271` (98 unread `[...]` blocks + 31 bracket-marked / `i/y` blocks)** (`blocker: workable`): While the 92 exact blocks confirm the period-7 shift key `1-2-7-1-7-8-9`, typewriter/scan transcription errors—including misread Cyrillic glyphs (`и`/`й`, `в`/`б`, `к`/`с`, `п`/`н`) and dropped letters that shift the period-7 phase mid-block (e.g., `6269-11` `фіеундпюдпїй` and `6271-39/53/56` `гусисекошкеотфлй`)—corrupt 129 of 221 enciphered name and village blocks. Re-checking the transcription letter-by-letter against high-resolution crops of all 7 archival scans is workable and required before these real names can be published as read.
+
+Maintainer note, 28 December 2026: record `6270`, the first page of `6269` and the first page of `6271` were compared with the scans; the other pages were not. The errors are in the transcription (the purple type makes `ж`, `п`, `н` and `и` look alike). Read from the scan and decrypted with the same key: `6269-01` `лршйгяутфїхжх` = косищукстефан; `6269-04` `нісйщеудтидхшсі` = микитюкгрвгорій; `6271-07` `свсєщтчгвшйтж` = ракетковасиль; `6271-08` `(л)рибтжаєєхспп` = ковальфедорій. These corrections are not yet in `transcription.txt`.
 
 ## Escalation
 

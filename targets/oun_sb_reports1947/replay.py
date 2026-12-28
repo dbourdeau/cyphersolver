@@ -43,7 +43,7 @@ def tr_char(ch):
 def tr_text(s):
     out = []
     for ch in s:
-        if ch in "[] ":
+        if ch in "[] …":
             out.append(ch)
         else:
             t = tr_char(ch)
@@ -111,6 +111,8 @@ def reading():
             for tok in re.split(r"[\s.,/]+", seg.strip()):
                 if tok:
                     t = tr_text(tok)
+                    if t == "[…]":   # an unread word: several signs, so the aligner does not take a neighbour
+                        t *= 6
                     if t:
                         parts.append(t)
         if parts:

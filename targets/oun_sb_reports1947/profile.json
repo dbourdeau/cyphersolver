@@ -188,7 +188,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-12-28",
-  "last_date": "2026-12-29"
+  "last_date": "2026-12-28"
  },
  "solution": [
   {
@@ -227,7 +227,7 @@
    "result": "worked"
   },
   {
-   "date": "2026-12-29",
+   "date": "2026-12-28",
    "kind": "verification",
    "what": "Following PR #4713 review, recorded exact replay metrics (349/467 exact cipher words = 74.7%, 118 bracket-marked words = 118 holes, 0.0% unmarked), set status to in progress (outcome.class: not read), and credited D. Bourdeau's 23 Dec 2026 prior key and draft in catalogue #13071.",
    "result": "partial"
@@ -237,7 +237,7 @@
   "class": "not read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Independent re-solution of period-5 shift key 0-1-9-4-8 and recovery of 10-letter figure table ДНІПРОСЛУЧ = 1234567890; 349 of 467 cipher words stand exact (74.7%, 118 marked words = 118 holes) pending scan re-check.",
+  "method_basis": "Independent re-solution of period-5 shift key 0-1-9-4-8 and recovery of 10-letter figure table ДНІПРОСЛУЧ = 1234567890; 349 of 467 cipher words stand exact (74.7%, 118 holes) pending scan re-check.",
   "first_break": false,
   "provenance": "contributed",
   "contribution": [
@@ -245,7 +245,7 @@
    "key recovered"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "replay.json: 349 of 467 cipher words exact (74.7%), 118 marked words (118 holes), 0 unmarked",
+  "fraction_read_source": "replay.json: 349 of 467 cipher words exact (74.7%), 84 marked and 34 unread words (118 holes), 0 unmarked",
   "fraction_read_unit": "words",
   "fraction_read": 0.747,
   "verification": [
@@ -275,7 +275,7 @@
   ],
   "gaps": [
    {
-    "item": "118 bracket-marked cipher words across ff. 318 and 333-336 (records 6490, 6494-6497)",
+    "item": "118 cipher words that are not exact (84 marked, 34 unread) across ff. 318 and 333-336 (records 6490, 6494-6497)",
     "blocker": "workable",
     "detail": "Bracketed letter corrections from faint carbon-copy ink, Cyrillic glyph confusions, or local key-phase slips count as holes under README Conventions (349/467 = 74.7% exact); re-checking those words against the five scans is workable."
    }

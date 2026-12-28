@@ -84,8 +84,8 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "unpublished",
-   "where": "catalogue.json #13067 (vetting.key_held): Daniel Bourdeau with Claude (Opus 5.6) recovered the period-7 key and sample names on 22 December 2026 (rest not transcribed).",
+   "exists": "in archive",
+   "where": "catalogue.json #13067 (vetting.key_held): Daniel Bourdeau with Claude (Opus 5.6) recovered the period-7 key and sample names on 22 December 2026 (rest not transcribed). For record 6269 a decipherment of the time exists: avr.org.ua record 6270 lists the names and villages of all 55 entries, with the key 1271789 pencilled on its second page. None is known to us for record 6271.",
    "found": "after reading",
    "used": false
   },
@@ -103,7 +103,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-12-28",
-  "last_date": "2026-12-29"
+  "last_date": "2026-12-28"
  },
  "solution": [
   {
@@ -132,9 +132,9 @@
    "result": "worked"
   },
   {
-   "date": "2026-12-29",
+   "date": "2026-12-28",
    "kind": "verification",
-   "what": "Following PR #4716 review, replaced 35 genuinely mismatched or speculative personal/village name blocks (including 6269-11) with [...] in reading.txt and translation.txt; 93 of 221 cipher blocks stand exact (42.1%, 128 holes, 0.0% unmarked) pending scan re-transcription.",
+   "what": "Following PR #4716 review, replaced 98 (35 by the author, 63 in a maintainer edit) genuinely mismatched or speculative personal/village name blocks (including 6269-11) with [...] in reading.txt and translation.txt; 92 of 221 cipher blocks stand exact (41.6%, 129 holes, 0.0% unmarked) pending scan re-transcription.",
    "result": "partial"
   }
  ],
@@ -142,7 +142,7 @@
   "class": "not read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Exact 32-letter Ukrainian alphabet and period-7 shift key 1-2-7-1-7-8-9 verified across both rolls (93 of 221 cipher blocks exact = 42.1%); scan re-transcription of the remaining 128 blocks is still needed.",
+  "method_basis": "Exact 32-letter Ukrainian alphabet and period-7 shift key 1-2-7-1-7-8-9 verified across both rolls (92 of 221 cipher blocks exact = 41.6%); scan re-transcription of the remaining 129 blocks is still needed.",
   "first_break": false,
   "provenance": "contributed",
   "contribution": [
@@ -150,9 +150,9 @@
    "key recovered"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "replay.json: 93 of 221 cipher blocks exact (42.1%), 4 i/y, 89 marked, 35 unread [...] holes (128 holes total, 0.0% unmarked)",
+  "fraction_read_source": "replay.json: 92 of 221 cipher blocks exact (41.6%), 3 i/y, 28 marked, 98 unread [...] holes (129 holes total, 0.0% unmarked)",
   "fraction_read_unit": "words",
-  "fraction_read": 0.421,
+  "fraction_read": 0.416,
   "verification": [
    "matched control",
    "historical consistency"
@@ -180,9 +180,9 @@
   ],
   "gaps": [
    {
-    "item": "128 of 221 enciphered name and village blocks across records 6269 and 6271 (35 unread [...] blocks and 93 bracket-marked/i-y blocks)",
+    "item": "129 of 221 enciphered name and village blocks across records 6269 and 6271 (98 unread [...] blocks and 31 bracket-marked/i-y blocks)",
     "blocker": "workable",
-    "detail": "Typewriter/scan transcription errors and mid-block dropped letters that shift the period-7 phase prevent exact decoding of 128 blocks; re-checking the 7 archival scans letter-by-letter against the confirmed key is workable."
+    "detail": "Typewriter/scan transcription errors and mid-block dropped letters that shift the period-7 phase prevent exact decoding of 129 blocks; re-checking the 7 archival scans letter-by-letter against the confirmed key is workable."
    }
   ],
   "key_file": "key.tsv",
@@ -197,10 +197,10 @@
     "state": "decoded, not read",
     "language": "uk",
     "cipher_markup": "⟦⟧",
-    "read_share": 0.421,
+    "read_share": 0.416,
     "cipher_words": 221,
-    "holes": 128,
-    "summary": "Two 1944-1945 OUN/UPA obituary rolls recording 111 fallen underground fighters from the Brody, Busk, and Zolochiv regions of Lviv Oblast; 93 of 221 enciphered name/village blocks match the period-7 key exactly, while 35 mismatched blocks are marked [...] pending scan re-transcription."
+    "holes": 129,
+    "summary": "Two 1944-1945 OUN/UPA obituary rolls recording 111 fallen underground fighters from the Brody, Busk, and Zolochiv regions of Lviv Oblast; 92 of 221 enciphered name/village blocks match the period-7 key exactly, while 98 blocks are marked [...] pending scan re-transcription."
    }
   ]
  }

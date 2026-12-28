@@ -22,16 +22,18 @@ Both companies (Підвідділ "Х1" and Підвідділ "Х2") use the s
 
 ## Summary of Contents
 
-The 26 ciphered casualty notifications ("Повідомлення IX про смерть повстанця") record fallen soldiers of UPA companies Kholodnoiartsi-1 and Kholodnoiartsi-2. Because these entries name real historical individuals, `reading.txt` and `translation.txt` retain **only** exact mechanical outputs (`16/72` cipher words: e.g., `Поляни`, `Михайло`, `Вагицкий`, `Іван`, `Яцко`, `Ферко`, `Андрій`, `Дружбляк`) plus a small set of unambiguous single-letter/orthographic slips (`11` marked/`i/y` words, e.g., `С[т]ефан`, `Дубро[в]иця`, `Андр[і]й`, `Сосновськ[ий]`, `Ми[х]айло`). All `45` remaining corrupted, phase-shifted, or unmatched personal and village names are marked `[...]` pending full re-transcription from the archival card scans.
+The 26 ciphered casualty notifications ("Повідомлення IX про смерть повстанця") record fallen soldiers of UPA companies Kholodnoiartsi-1 and Kholodnoiartsi-2. Because these entries name real historical individuals, `reading.txt` and `translation.txt` retain **only** exact mechanical outputs (`16/72` cipher words: e.g., `Поляни`, `Михайло`, `Вагицкий`, `Іван`, `Яцко`, `Ферко`, `Андрій`, `Дружбляк`) plus two `i/y` spellings of a name (`Андр[і]й`, key output `андрий`) and one village name with one supplied letter (`Дубро[в]иця`, twice). A person's name with any other supplied letter is a hole. All `52` other personal and village names are marked `[...]` pending full re-transcription from the archival card scans.
 
 ## Verification
 
 - **Statistical control** (`control.py`): Scores the continuous period-7 shift `[1, 0, 2, 1, 9, 4, 6]` (after stripping the 2 trailing nulls per word) against 2,000 random period-7 keys on all 26 cards (72 cipher words, 474 core letters).
-- **Key replay** (`replay.py` / `replay.json`): `16` of `72` cipher words (`22.2%`) match the key output exactly (`1` additional `i/y` word `Андр[і]й`, `10` bracket-marked words, `45` unread `[...]` holes; `56` holes total; **0.0% unmarked word differences**).
+- **Key replay** (`replay.py` / `replay.json`): `16` of `72` cipher words (`22.2%`) match the key output exactly (`1` additional `i/y` word `Андр[і]й`, `3` bracket-marked words, `52` unread `[...]` holes; `56` holes total; **0.0% unmarked word differences**).
 
 ## Remaining gaps
 
-- **45 unread cipher words (`[...]`) and 11 bracket-marked/`i/y` cipher words across the 26 cards** (`blocker: workable`): Handwritten Cyrillic cursive transcription errors—including dropped or inserted letters that shift the continuous period-7 key phase on subsequent words of the same card (for instance on `28425`, where `штсьнїзв` decodes to `Поляни` only at a shifted key phase)—corrupt 56 of 72 cipher words. Full letter-by-letter re-transcription from high-resolution crops of all 26 card scans is required before these personal and village names can be published as read.
+- **52 unread cipher words (`[...]`) and 4 bracket-marked/`i/y` cipher words across the 26 cards** (`blocker: workable`): Handwritten Cyrillic cursive transcription errors—including dropped or inserted letters that shift the continuous period-7 key phase on subsequent words of the same card (for instance on `28425`, where `штсьнїзв` decodes to `Поляни` only at a shifted key phase)—corrupt 56 of 72 cipher words. Full letter-by-letter re-transcription from high-resolution crops of all 26 card scans is required before these personal and village names can be published as read.
+
+Maintainer note, 28 December 2026: cards `28406` and `28504` were compared with the scans. On `28504` the second letter of the first word is `к` (`Пкйс.ів`; the transcription has `пюйсоів`). On `28406` the third word begins `мп` (the transcription has `мн`). The other 24 cards were not compared.
 
 ## Escalation
 
