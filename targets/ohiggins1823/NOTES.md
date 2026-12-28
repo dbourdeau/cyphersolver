@@ -6,7 +6,7 @@
 - **Author & Recipient:** Bernardo O'Higgins (Valparaíso) to José de San Martín (Mendoza), 10 April 1823.
 - **Printed edition:** *Documentos del Archivo de San Martín*, Vol. V (Buenos Aires: Imprenta de Coni Hermanos, 1910), pp. 521–522.
 - **Digital scan:** Internet Archive `archivodesanmartin`, `Volumen 5`, leaf 529 = p. 522 (`https://archive.org/details/archivodesanmartin`).
-- **Catalogue:** Cyphersolver catalogue `#13093`. No decipherment is printed in *Archivo de San Martín* Vol. V.
+- **Catalogue & prior work:** Cyphersolver catalogue `#13093`. No decipherment is printed in *Archivo de San Martín* Vol. V. On 23 December 2026 the project's `research/hunt_2026-12-23/print_runs/held.json` recorded 11 values (`a=16, d=22, e=24, i=32, l=38, m=42, o=48, p=50, r=54, s=56/36, t=58`) and the partial draft `"los consabidos reales … por mitad"` (not used here; `first_break: false`). PR `#4680` (`@bdudout`), opened 9 minutes after PR `#4657` (16:56 UTC vs 16:47 UTC on 28 Dec 2026), independently transcribed the same 43 numbers and reached the same `16 + 2 × rank` rule, `36` print slip in `lo[s]`, and full reading.
 
 ## Cipher System
 A simple monoalphabetic even-numbered substitution in alphabetical order over the 26-letter Spanish alphabet (`a b c d e f g h i j k l ll m n ñ o p q r s t u v x y`, omitting `ch`, `w`, `z`), with `code = 16 + 2 * index`:

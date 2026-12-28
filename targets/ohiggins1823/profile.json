@@ -68,9 +68,10 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "found": "not found",
-      "used": false
+      "exists": "partial",
+      "found": "after reading",
+      "used": false,
+      "where": "Project draft in research/hunt_2026-12-23/print_runs/held.json (23 Dec 2026, catalogue #13093), recording 11 values (a=16, d=22, e=24, i=32, l=38, m=42, o=48, p=50, r=54, s=56/36, t=58) and 'los consabidos reales … por mitad'."
     },
     "inputs": [
       "images",
@@ -121,7 +122,7 @@
       "key recovered"
     ],
     "provenance": "contributed",
-    "first_break": true,
+    "first_break": false,
     "verification": [
       "matched control",
       "statistical test",
@@ -135,8 +136,9 @@
     "credits": [
       {
         "who": "bourdeau",
-        "role": "pointer",
-        "note": "Catalogue entry #13093"
+        "role": "new cipher",
+        "date": "2026-12-23",
+        "note": "Catalogue entry #13093 and prior draft in research/hunt_2026-12-23/print_runs/held.json (11 values a=16..t=58 and 'los consabidos reales … por mitad')"
       },
       {
         "who": "agp1p7",
