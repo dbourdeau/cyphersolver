@@ -6,6 +6,7 @@
 # status: sure = gives the expected word at every training occurrence checked, in several words; probable = few occurrences or a non-distinctive mark; open = no value.
 # shape = as described from the images by the AI agent that made the inventory (frozen French original: validation/v3/INVENTAIRE-V3.md); evidence = training words (1.27 L02 = piece 1/27, line 2).
 # This file is a translation, token for token and value for value, of the frozen validation/v3/CLE-V3.tsv; the decoder validation/v3/dec_v3.py reads either file.
+# Added 27 Dec 2026: one line, S42 (ψ), from piece 1/30; it is not in the frozen file. No value of v3 was changed. Piece 1/30, turned upright, reads with this key (NOTES.md).
 token	value	status	shape	evidence
 S01	τ	sure	dome: wide arch open downwards, small closed loop at lower left, hook down at right	τὸν, τὴν, τὰς, τάλαρα, ταξιδίου, Μεταξάς (5 pieces, 53 occ.); unchanged from v2
 S02	ο	probable	small closed ring, isolated, no hook	bare ring: τὸ ὁποῖον (1.28 L02, second ο), ιυοναριου (1.28 L04); v2 read it υ, those cases being the left lobe of S40
@@ -48,3 +49,4 @@ S32	ρ	probable	short horizontal bar thickened at right, with a stroke descendin
 S40	υ	sure	two lobes in one stroke: a tall narrow loop at left, a dip, then the closed loop of a 9 at upper right; never underlined	second element of ου: μου, τοῦ, ταξιδίου, Ζακίθου, Μαΐου, Ἀπριλίου, ἔθνους (22 occ.); replaces the v2 pairs S02 + S04 and bare S04 / S04.ha
 S40.Ba	υ	sure	the same with a detached bar or large hook above	τοῦ (1.29 L01, L03), αὐτοῦ, Φεβρουαρίου (1.29 L06); bar or hook above not distinctive
 S41	χ	probable	two spread legs under a wavy horizontal bar overhanging to the right, often with a second small stroke above; no stem	ἔρχομαι (1.26 L03), πτωχείαν (1.26 L10), χρημάτων (1.26 L11), χρείας (1.28 L02); coded S09 or S16 in v2
+S42	ψ	probable	the angular head and stepped bar of S16 (π), with a second foot at lower right that ends in a hook or blot below the line	ῥίψετε (1.30 L06), ἀνυψοῖ (1.30 L14); 2 occ., value drawn from these two words; not in key v3, added 27 Dec 2026 from piece 1/30
