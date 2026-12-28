@@ -1,0 +1,188 @@
+{
+ "schema_version": 1,
+ "target": "monroy1869",
+ "title": "Y. J. Monroy, Linares, two messages in the \"cifra del N.\" to General Escobedo and Lic. Joaquín M. Escoto, 7 October 1869 (catalogue 13036)",
+ "documents": [
+  {
+   "id": "13036",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/14609, vol. 3, PDF p. 91 (f. 00450) and p. 136 (f. 00480)",
+   "year": 1869,
+   "date": "1869-10-07",
+   "country": "Mexico",
+   "route": "Y. J. Monroy (Linares, Nuevo León) -> Gen. Mariano Escobedo (San Luis Potosí) and Lic. Joaquín M. Escoto (Mexico City)",
+   "places": {
+    "from": "Linares, Nuevo León",
+    "to": "San Luis Potosí and Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 171,
+    "distinct": 21,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Directly transcribed at 220 DPI from Memórica México scan of AHSEDENA XI/481.4/14609 vol. 3, PDF pp. 91 and 136.",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Pure 1-to-1 monoalphabetic numerical substitution using 21 attested arbitrary two-digit integers in 12..95 (labeled 'cifra del N.').",
+  "symbol_kind": "digits",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Catalogue #13036 is open; hunt lane 23/mexico2 noted a draft reading on 23 Dec 2026 without write-up; no contemporary decipherment on pp. 91 or 136."
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival transcription and verification; AI collaborator (Gemini) downloaded AHSEDENA XI/481.4/14609 vol. 3 from Memórica México, transcribed all 171 tokens, recovered the 21-symbol monoalphabetic key, and ran mechanical replay and 5,000-trial permutation controls.",
+  "models": [
+   "Gemini"
+  ],
+  "tools": [
+   "targets/monroy1869/replay.py",
+   "targets/monroy1869/control.py"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "access",
+   "what": "Downloaded AHSEDENA XI/481.4/14609 vol. 3 (pp. 91, 136) from Memórica México and recorded URLs and SHA-256 hash in sources.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "repeat/pattern analysis",
+    "frequency analysis"
+   ],
+   "what": "Transcribed all 171 two-digit tokens across 4 cipher runs and recovered all 21 attested monoalphabetic key values (100% exact Spanish).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Verified mechanical replay (171/171 tokens exact, 0.0% unmarked diff) and 5,000-trial Spanish trigram permutation control (Z = +13.65, 0/5000).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "first_break": true,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "All 171 tokens across both 7 Oct 1869 messages decode verbatim (36/36 words exact, 0 holes) under the 21-entry key in key.tsv; 5,000-trial permutation control yields Z = +13.65 (0/5000).",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-23",
+    "note": "Catalogue entry 13036 and initial hunt screening (23/mexico2)"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "date": "2026-12-28",
+    "note": "Full transcription of pp. 91 and 136, 21-symbol key recovery, Spanish reading, English translation, replay, and 5,000-trial control, with Gemini"
+   }
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "36 of 36 cipher words (171 of 171 tokens) exact with zero holes.",
+  "verification": [
+   "statistical test",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "model": "5,000-trial Spanish character-trigram permutation control (control.py)",
+   "file": "decryption.txt",
+   "tokens": 171,
+   "types": 21,
+   "tokens_per_type": 8.14,
+   "score": -9.1992,
+   "nulls": {
+    "permutation": {
+     "n": 5000,
+     "mean": -9.8009,
+     "sd": 0.0441,
+     "max": -9.5879,
+     "z": 13.65,
+     "p": 0.0
+    }
+   },
+   "verdict": "pass",
+   "notes": "5,000 random permutations of the 21 plaintext values in key.tsv on #13036 (embedded_es_corpus): Z = +13.65, 0/5000."
+  },
+  "key_evidence": "Pure 1-to-1 numerical substitution decodes all 171 tokens verbatim to grammatical Spanish naming Doria, Matehuala, and a special courier.",
+  "provenance": "contributed",
+  "texts": [
+   {
+    "doc": "13036",
+    "label": "Catalogue 13036 · 1869-10-07 · Y. J. Monroy (Linares) -> Gen. M. Escobedo & Lic. J. M. Escoto",
+    "state": "read",
+    "language": "es",
+    "transcription": [
+     "transcription.txt"
+    ],
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "Y. J. Monroy writes from Linares on 7 October 1869 to General Escobedo and Lic. Joaquín M. Escoto concerning a doctor leaving at dawn, the condition of Doria ('el enfermo'), and a special courier waiting in Matehuala to bring Escoto's urgent reply to Doria's family.",
+    "cipher_words": 36,
+    "holes": 0,
+    "read_share": 1.0,
+    "floor_used": false
+   }
+  ]
+ }
+}
