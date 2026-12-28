@@ -10537,9 +10537,27 @@
    "by": "Claude (Anthropic), run by Daniel Bourdeau",
    "year": 700,
    "note": "From the same text in Latin letters on the same wall. Undated; the year is a placeholder. δ θ ξ ρ ψ not known. targets/saqqara331/key.tsv."
+  },
+  {
+   "id": "k-bnfarabe44",
+   "label": "The copyist Irmiya's signs, Paris: 22 signs",
+   "kind": "rebuilt here",
+   "by": "Claude (Anthropic), run by Daniel Bourdeau",
+   "year": 1635,
+   "note": "One sign for a letter. targets/bnfarabe44/key.tsv."
+  },
+  {
+   "id": "k-bnfarabe63",
+   "label": "The copyist Ahmad ibn Ali's signs, Paris: 19 letters",
+   "kind": "rebuilt here",
+   "by": "Claude (Anthropic), run by Daniel Bourdeau",
+   "year": 1340,
+   "note": "Several signs for some letters; some shapes change after the first signatures. targets/bnfarabe63/key.tsv."
   }
  ],
  "links": [
+  {"key": "k-bnfarabe63", "target": "bnfarabe63", "how": "rebuilt from", "note": "From the signs themselves, with the set phrases of copyists."},
+  {"key": "k-bnfarabe44", "target": "bnfarabe44", "how": "rebuilt from", "note": "From the signs themselves, with the set phrases of copyists."},
   {"key": "k-mastuerzo1920", "target": "pesqueira1920", "how": "read unchanged", "note": "Thirteen passages of 10 to 23 November 1920; 1,543 of 1,743 words straight from the key."},
   {"key": "k-hernandez1876", "target": "hernandez1876", "how": "rebuilt from", "note": "Nine telegrams of August to October 1876; 132 of 161 cipher words."},
   {"key": "k-ortega1876", "target": "hernandez1876", "how": "rebuilt from", "note": "Five telegrams of August to October 1876; 63 of 71 cipher words."},
@@ -21474,6 +21492,7 @@
   }
  ],
  "unlinked": {
+  "nubiannames": "No secret key: each number is the sum of the ordinary Greek letter values of a name (28 Dec 2026).",
   "brock1814": "The key of the time kept in the same archive file; no catalogued key entry yet (26 Dec 2026).",
   "brock1814b": "A codebook of the time in L0221/0003 of the same collection; no catalogued key entry yet (26 Dec 2026).",
   "burtsev1900": "A number puzzle: the letters count as Church Slavonic numerals, and there is no key sheet (24 Dec 2026).",
