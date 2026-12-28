@@ -248,19 +248,19 @@
    "result": "worked"
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-27",
    "kind": "verification",
    "what": "Escalation pass by this project: strict recount by the README word rule (19 Nov 2026). 61 of 70 cipher words sure stands (7 probable and 2 unresolved are holes; 0.871). By letter, f. 110 is 28 of 28 and f. 130v 7 of 8 (one hole, within the short-text floor of 2 holes for under 40 words): both set to state 'read' (floor_used on f. 130v). f. 113 (3 holes of 16) and f. 133 (5 of 18) stay read in part. The overall class does not change.",
    "result": "worked"
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-27",
    "kind": "access",
    "what": "Tried to fetch the Foli@ views (folia.scdi-montpellier.fr: H 258 t. 9 views 128, 131, 149, 151; t. 10 view 260) for a second blind copy of f. 113 run 9 and f. 130v run 1, the clear text of f. 133 and the blot on 420 / the binding at 221: the host is refused by this session's network allowlist. No image read in this pass.",
    "result": "failed"
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-27",
    "kind": "statistics",
    "what": "Descriptive language-model check (tools/lm_check.py, lang model it-modern; not pre-registered, not a held-out test): the unedited table decode, 20 runs of 4 letters or more, 238 letters, nomenclator tokens and nulls removed, scores -2.054 per letter against -4.761 for the best of 50 letter-shuffled controls (mean -5.718). The period models it-cinquecento could not be built (archive.org download hosts refused).",
    "result": "worked",
@@ -269,7 +269,7 @@
    ]
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-27",
    "kind": "hypothesis",
    "what": "Key rebuild from the order of the name list for the two doubtful entries. 221 '[..]landa' sits between 220 Hamburgo and 225 Imperio, so H or early I; the sense of f. 113 ('temere che la Fiandra ancora ... ridotta l'...', July 1672) points to Hollanda, but 212 is transcribed Hollanda, out of place between 211 Governo and 217 [Gu]erra, so one of the two readings of the table is wrong; not settled without the image. 420: no other entry between 419 Re and 425 Regno is transcribed and the letters use 420 twice, 424 never; favours 420 but the blot is not read. Both stay holes.",
    "result": "partial",
@@ -279,19 +279,19 @@
    ]
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-27",
    "kind": "control",
    "what": "Retest considered and not run: the failed test of 1 Dec 2026 is not shown to be mis-specified in a way a new measurement on the same four letters could fairly repair (the nomenclator tokens were already cut out of its denominator), and no fresh material in this key exists for a held-out test (the other cipher letters of H 258 are not in it). The failure stands as reported.",
    "result": "failed"
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "kind": "access",
    "what": "Second round. folia.scdi-montpellier.fr serves only record pages; the IIIF manifests and views are on mirador.scdi-montpellier.fr and ged.scdi-montpellier.fr, first refused by the session's network and then allowed. Manifests 3647 (t. 9) and 3634 (t. 10) fetched; views t. 9 118-194 and t. 10 260 downloaded (not committed).",
    "result": "worked"
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "kind": "verification",
    "what": "Null-after-name rule checked on all 18 three-digit tokens (tools/null_rule.py): f. 133 run 7 (04 202 81 111 07 88, 'con Francia amici de') is the one exception besides the uncorrected 691. Its only rule-keeping parse, 04 202 81 11 107 88, needs a name 107; the table image (t. 10 view 260) has no entry between 106 and 111, so that parse is rejected. The image of f. 133 confirms the digits 04202811110788. De stays unresolved (likeliest a writer's slip, 07 for the null 87).",
    "result": "ruled out",
@@ -300,7 +300,7 @@
    ]
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "kind": "reading",
    "what": "Name 221: the table image shows '[..]landa' with the first letters in the gutter; the clear text of f. 113 read on view 131 ('come è da temere che la Fiandra ancora possa ridursi alle istesse estremità alle quali si è ridotta l'[221]'; the same letter names Amsterdam) and the place in the list point to Hollanda. Moved from unresolved to probable (look by an agent that knew the reading). 420: the blot on the table is opaque; not read. The clear text of f. 133 transcribed in full from view 151: de does not join it. Count 61 sure, 8 probable, 1 unresolved of 70.",
    "result": "partial",
@@ -309,7 +309,7 @@
    ]
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "kind": "sibling key",
    "what": "t. 9 views 118-194 (ff. 101-176, letters to del Monte July 1672 - May 1677) looked through on the images for more letters with figures in this table: only the four known (views 128, 131, 149, 151). Views 195-251 not looked at. No fresh material, so no held-out test: nothing frozen, nothing run. Runs and pages for a blind copyist listed in NOTES.",
    "result": "failed"
@@ -326,7 +326,7 @@
   "fraction_read": 0.871,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "dudout/reading_1672.md: 61 sure of 70 cipher words (7 probable, 2 unresolved); 0.971 with the probable words. Recounted 24 Dec 2026 by the strict word rule (README Conventions, 19 Nov 2026: probable and unresolved words are holes): 61 of 70 stands; by letter f. 110 28/28 (read), f. 113 13/16, f. 130v 7/8 (read under the short-text floor, 1 hole of 8), f. 133 13/18. Second round (24 Dec 2026): name 221 moved from unresolved to probable (Hollanda) after a look at the table image and the clear text; 61 sure, 8 probable, 1 unresolved of 70; f. 113 13/16 (3 probable).",
+  "fraction_read_source": "dudout/reading_1672.md: 61 sure of 70 cipher words (7 probable, 2 unresolved); 0.971 with the probable words. Recounted 27 Dec 2026 by the strict word rule (README Conventions, 19 Nov 2026: probable and unresolved words are holes): 61 of 70 stands; by letter f. 110 28/28 (read), f. 113 13/16, f. 130v 7/8 (read under the short-text floor, 1 hole of 8), f. 133 13/18. Second round (27 Dec 2026): name 221 moved from unresolved to probable (Hollanda) after a look at the table image and the clear text; 61 sure, 8 probable, 1 unresolved of 70; f. 113 13/16 (3 probable).",
   "verification": [
    "key confirms",
    "historical consistency"
@@ -438,23 +438,23 @@
   ],
   "gaps": [
    {
-    "item": "Nomenclator 221 (f. 113 run 3), probable {Hollanda} since the second round of 24 Dec 2026: on the table image (t. 10 f. 259r, Foli@ 3634 view 260) the entry reads '[..]landa', the first letters in the gutter of the microfilm; the place in the list (220 Hamburgo < 221 < 225 Imperio) and the clear text ('alle quali si è ridotta l'[221]', in a letter of 16 July 1672 that names Amsterdam) point to Hollanda. 212 also reads '[.]olanda', out of order; not explained. The original volume might show the first letters",
+    "item": "Nomenclator 221 (f. 113 run 3), probable {Hollanda} since the second round of 27 Dec 2026: on the table image (t. 10 f. 259r, Foli@ 3634 view 260) the entry reads '[..]landa', the first letters in the gutter of the microfilm; the place in the list (220 Hamburgo < 221 < 225 Imperio) and the clear text ('alle quali si è ridotta l'[221]', in a letter of 16 July 1672 that names Amsterdam) point to Hollanda. 212 also reads '[.]olanda', out of order; not explained. The original volume might show the first letters",
     "blocker": "needs-physical-access"
    },
    {
-    "item": "'de' (07 88) at the end of f. 133 ('aiutateci anche con Francia amici de per impedire tutti li pregiuditij'). Second round of 24 Dec 2026: the image (view 151) confirms the digits; the clear text, now transcribed in full, does not take it; the one parse that keeps the null-after-name rule (04 202 81 11 107 88) needs a name 107 that the table image does not have, so it is rejected. Likeliest a writer's slip, 07 for the null 87 (run 5 has 111 87); only a decipherment of the time or a reply quoting the passage could settle it, and none is in H 258 t. 9",
+    "item": "'de' (07 88) at the end of f. 133 ('aiutateci anche con Francia amici de per impedire tutti li pregiuditij'). Second round of 27 Dec 2026: the image (view 151) confirms the digits; the clear text, now transcribed in full, does not take it; the one parse that keeps the null-after-name rule (04 202 81 11 107 88) needs a name 107 that the table image does not have, so it is rejected. Likeliest a writer's slip, 07 for the null 87 (run 5 has 111 87); only a decipherment of the time or a reply quoting the passage could settle it, and none is in H 258 t. 9",
     "blocker": "no-key-material"
    },
    {
-    "item": "Two digit corrections made after the measurement by the main agent, who was not blind (f. 113 run 9 'mele', f. 130v run 1 'temer'); no second blind reading. The images are reachable since the second round of 24 Dec 2026, but the agent of that pass knew the reading and did not look at these runs; NOTES lists the runs and positions for a blind copyist. Both corrections rest on signs the blind transcriber flagged (the sign before 9142691; for temer, a vertical stroke before 1159, not counted, and a last digit '5 or 9' in the binding)",
+    "item": "Two digit corrections made after the measurement by the main agent, who was not blind (f. 113 run 9 'mele', f. 130v run 1 'temer'); no second blind reading. The images are reachable since the second round of 27 Dec 2026, but the agent of that pass knew the reading and did not look at these runs; NOTES lists the runs and positions for a blind copyist. Both corrections rest on signs the blind transcriber flagged (the sign before 9142691; for temer, a vertical stroke before 1159, not counted, and a last digit '5 or 9' in the binding)",
     "blocker": "workable"
    },
    {
-    "item": "Nomenclator 420 Religione Cattolica: third digit under an ink blot on the table (424 possible). Tried 24 Dec 2026: no other entry between 419 Re and 425 Regno is transcribed, and the letters use 420 twice and 424 never, which favours 420; the key sheet itself does not settle it on the microfilm. Second round: the table image (view 260) looked at; the third digit is under an opaque blot; the letter writes 420 both times",
+    "item": "Nomenclator 420 Religione Cattolica: third digit under an ink blot on the table (424 possible). Tried 27 Dec 2026: no other entry between 419 Re and 425 Regno is transcribed, and the letters use 420 twice and 424 never, which favours 420; the key sheet itself does not settle it on the microfilm. Second round: the table image (view 260) looked at; the third digit is under an opaque blot; the letter writes 420 both times",
     "blocker": "illegible"
    },
    {
-    "item": "Clear text of ff. 110, 113 and 130v not transcribed in full (f. 133 transcribed from view 151 in the second round of 24 Dec 2026, by an agent that knew the reading); one blind transcription of the digits only (with the review agent's comparison of f. 110 runs 1-8 and Brice Dudout's check of f. 113 run 4); no person has read the reading",
+    "item": "Clear text of ff. 110, 113 and 130v not transcribed in full (f. 133 transcribed from view 151 in the second round of 27 Dec 2026, by an agent that knew the reading); one blind transcription of the digits only (with the review agent's comparison of f. 110 runs 1-8 and Brice Dudout's check of f. 113 run 4); no person has read the reading",
     "blocker": "workable"
    }
   ],
