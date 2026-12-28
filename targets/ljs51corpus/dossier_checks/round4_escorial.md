@@ -61,7 +61,10 @@ Both describe a **book of verse repartee**, not a book of solved ciphers.
   or has a title like "muhawara", "Safadi" or "Durayhim"; the only Ibn al-Durayhim item in the whole portal is *Manafiʿ
   al-ḥayawān* (item 15110, "Libro de las utilidades de los animales. Árabe"). A full-text search for "Safadi",
   "Durayhim", "muhawara" returned 0 results. So árabe 432 is **not online** as of today.
-- No edition or transcription found (web searches in Arabic and English for the title, and for "المحاورة الصلاحية", gave
+- **Correction, 27 Dec 2026: there is an edition.** *al-Muhawara al-Salahiyya fi l-ahaji al-istilahiyya*, ed. Muhammad Ayish, Beirut, Dar al-Kutub al-Ilmiyya, 160 pp.
+  (Mamluk Bibliography Online id 38449), readable with OCR text at https://aljam3.com/en/42292/76584/1. The editor gives the work to Ibn al-Durayhim, not Safadi, from its
+  preface and the author's own list of works at the end. Searched for the 98v.10 verse only (not there); not yet read for the identity question.
+- No edition or transcription found at the time (web searches in Arabic and English for the title, and for "المحاورة الصلاحية", gave
   nothing; GAL S II lists only the manuscript).
 - Per the project rule, no photo request is drafted.
 

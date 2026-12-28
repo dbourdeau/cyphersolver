@@ -872,8 +872,9 @@ def build_library():
 # writeups.html: every write-up, filterable, followed by the results that exist only as notes in the repository.
 # The second list is read from ../results.json (through _results.py), the ledger every session keeps: a row whose
 # "Where" column links to a site page is a write-up (checked against PAGES), any other row is notes only.
-# century keys are the ones the catalogue.html Century facet uses, so a #century=1600s link works on both pages
-CENTURIES = [('early', 'before 1400')] + [(f'{c}00s', f'{c}00s') for c in range(14, 20)] + [('undated', 'undated')]
+# the century keys from 1400 are the ones the catalogue.html Century facet uses, so a #century=1600s link works on both pages
+import _centuries as CT
+CENTURIES = [(k, name) for k, name, _ in CT.CENTURIES] + [('undated', 'undated')]
 KINDS = [(M.KEY[m], M.LABEL[m]) for m in M.METHODS] + [('active', 'in progress'), ('other', 'not yet classified'), ('survey', 'survey')]
 EXTENTS = [('complete', 'complete'), ('partial', 'partial'), ('none', 'text not obtained')]
 # README section heading, status class, badge text
@@ -882,7 +883,7 @@ README_SECTIONS = [(M.SECTION[m], M.status_class(m, 'complete'), M.LABEL[m]) for
 
 def century_of(y):
     if not y or y >= 2000: return 'undated'           # surveys carry 9999, undatable notes 0
-    return 'early' if y < 1400 else f'{int(y) // 100}00s'
+    return CT.key_of(y)
 
 # the writeups.html Language facet: plaintext languages from profile documents[].language, matched by the first words
 # ('Latin with Catalan and Castilian phrases' counts as Latin, 'French and German' as both); the rest is 'other'
@@ -921,6 +922,7 @@ def plain(s):
     return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', s))).strip()
 
 def year_of(date):
+    if m := re.search(r'(\d{1,4})[^\d]*(?:\d{1,4}\s*)?BCE?\b', date): return -int(m.group(1))
     m = re.search(r'(\d{4})', date)
     if m: return int(m.group(1))
     m = re.search(r'(\d{2})th c', date)

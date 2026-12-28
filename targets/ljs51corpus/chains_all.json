@@ -11747,7 +11747,7 @@ null,
 11
 ],
 "signs_total": 51,
-"dividers_total": 11,
+"dividers_total": 12,
 "word_groups": 12,
 "signs_segmenter": [
 15,
@@ -11757,7 +11757,7 @@ null,
 ],
 "signs_segmenter_total": 52,
 "dividers_segmenter": 9,
-"count_method": "by eye on 1x line crops and 1.6x half-line crops of the master. Group sizes right to left: l.10 2,4,2,5 | l.11 4,4,5,2 | l.12 (+3 = 5),6,3 | l.13 (+2 = 5),4,5 (groups run over the line ends of l.11-12 and l.12-13 without a divider). The loose dot before the 6-hook in the last group of l.10 is not counted. 12 groups (11 dividers; the block ends with a divider after the last group, but l.12 has none at its end).",
+"count_method": "by eye on 1x line crops and 1.6x half-line crops of the master. Group sizes right to left: l.10 2,4,2,5 | l.11 4,4,5,2 | l.12 (+3 = 5),6,3 | l.13 (+2 = 5),4,5 (groups run over the line ends of l.11-12 and l.12-13 without a divider). The loose dot before the 6-hook in the last group of l.10 is not counted. 12 groups and 12 dividers (4, 3, 2 and 3 by line, the closing one included; lines 11 and 12 have none at their ends).",
 "group_sizes": [
 2,
 4,
@@ -11776,16 +11776,30 @@ null,
 "red_gloss": false,
 "technique_note": "98v l.9 (introduction): ومما كتبته له اسبغ الله ظلاله من نظمي الصعب ('and of what I wrote to him, may God make his shade ample, from my difficult verse'). 99r l.1: فحله وكتبه وارسله ('he solved it, wrote it out and sent it'), no وهو; then the verse (l.2-3) and l.4 فاذا حذف الوسط بقي ('if the middle is dropped, there remains') with the shortened verse (l.5-6).",
 "plaintext": {
+"text": "لي فروة لم أرضها / طولا جعلت عرضها / عتيقة دبرتها / فاعجب ورثت أرضها",
+"folio_lines": "not in the manuscript as bound; read from the cipher (3 and 27 Dec 2026; reading_98v.10.md)",
+"certainty": "15 of 17 signs from the ciphertext-only search; S15 and S17 (once each) inferred, S15 from a parallel epigram of Ibn Nubata",
+"source": "key"
+},
+"plaintext_letters": 51,
+"plaintext_words": 12,
+"fit_check": "fits: 51 signs = 51 letters, 12 groups = 12 words, one letter per sign and one sign per letter (keys_eye/98v.10.json)",
+"answered": "yes (by the project, from the ciphertext: the written verse on f. 99r is another text)",
+"notes": "The 99r verse that follows the block is another text (99r l.1 follows the block directly; 99r l.7 starts the next item). The compiler wrote this one himself ('من نظمي'). Clean page; stain at 99r top.",
+"plaintext_candidate_withdrawn": {
 "text": "full (99r l.2-3): حديث قديم زوى نشر اريج شذا مندل عاطر / فحرك لي ساكنا كامنا خفوق على قلبي الطاير ; shortened (99r l.5-6): حديث قديم زوى شذا المندل العاطر / فحرك لي ساكنا على قلبي الطاير",
 "folio_lines": "99r l.2-3 and l.5-6",
 "certainty": "medium-high (كامنا خفوق read on the master, the draft's 'كان مخفوقا' is not what is written; خفوق may carry tanwin)",
-"source": "master"
+"source": "master",
+"note": "the verse on f. 99r in its two forms: another text, whose cipher is not in the volume"
 },
-"plaintext_letters": "full 62 (16 words); shortened 50 (12 words)",
-"plaintext_words": "16 / 12",
-"fit_check": "count fits the shortened form only (51 signs vs 50 letters, 12 groups vs 12 words), but the group lengths do not: cipher 2,4,2,5,4,4,5,5,6,5,4,5 against 4,4,3,3,6,6,4,2,5,3,4,6 (the cipher has two 2-sign groups, the verse one 2-letter word), and the cipher repeats one 5-sign group exactly (inverted-V, 6-hook, double triangle, 4, inverted-V: l.10 end and l.13 end), while neither form of the verse repeats a word. A letter-by-letter test also fails (the dal of حديث/قديم/المندل does not fall on one sign), forwards or reversed. The full form (62) is too long. Hypotheses: the block encodes a recombined or otherwise rearranged text (the compiler stresses that the verse works with its middle dropped), or a different text of about 51 letters; not established.",
-"answered": "partial",
-"notes": "The only plaintext after the block is the 99r verse (99r l.1 follows the block directly; 99r l.7 starts the next item). The compiler wrote this one himself ('من نظمي'). Clean page; stain at 99r top."
+"fit_check_99r": "count fits the shortened form only (51 signs vs 50 letters, 12 groups vs 12 words), but the group lengths do not: cipher 2,4,2,5,4,4,5,5,6,5,4,5 against 4,4,3,3,6,6,4,2,5,3,4,6 (the cipher has two 2-sign groups, the verse one 2-letter word), and the cipher repeats one 5-sign group exactly (inverted-V, 6-hook, double triangle, 4, inverted-V: l.10 end and l.13 end), while neither form of the verse repeats a word. A letter-by-letter test also fails (the dal of حديث/قديم/المندل does not fall on one sign), forwards or reversed. The full form (62) is too long. Hypotheses: the block encodes a recombined or otherwise rearranged text (the compiler stresses that the verse works with its middle dropped), or a different text of about 51 letters; not established.",
+"corrections": [
+{
+"note": "read from the ciphertext; the f. 99r verse withdrawn as its plaintext",
+"source": "reading_98v.10.md (27 Dec 2026)"
+}
+]
 },
 {
 "chain_id": "99r.10",

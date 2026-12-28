@@ -27,6 +27,7 @@ os.chdir(HERE)
 RANGES = [(6, 53), (54, 77), (78, 101), (102, 125), (126, 149), (150, 173), (174, 197), (198, 217)]
 OWN_PAGE = {'48r.8': 'ljs51f48r', '106v.6': 'qaysarani1350'}
 EXTERNAL = {'12v.8', '12v.11'}  # plaintext not in the volume, found outside it (solve_12v/REPORT.md, 1 Dec 2026)
+CIPHERTEXT = {'98v.10'}  # no written solution fits; read from the signs alone (reading_98v.10.md, 27 Dec 2026)
 MERGE = {'46v.11': '46v.11+13r.1', '13r.1': '46v.11+13r.1', '20r.8': '20r.8+47r.1', '47r.1': '20r.8+47r.1',
          '3v.12': '3v.12+49r.1', '49r.1': '3v.12+49r.1'}
 SITE = 'https://cyphersolver.com/'
@@ -121,6 +122,8 @@ def plaintext(d):
             kt = re.sub(r'![\u0621-\u064a]', '', kt)
         if kt:
             method = 'tree-script rule' if d['key'] == 'tree' else 'by-eye key'
+            if did in CIPHERTEXT:
+                return kt, f"as enciphered, from the key recovered by this project (keys_eye/{did}.json, reading_{did}.md); no written copy in the manuscript as bound"
             return kt, f"as enciphered, from the {method} in keys_eye/{did}.json; written copy {r['plaintext'].get('folio_lines') or ''}"
     t = r['plaintext'].get('text') or ''
     if t in ('not read', 'not found') or not t.strip(): return None, r['plaintext'].get('folio_lines') or ''
@@ -243,7 +246,7 @@ for g, ds in groups.items():
             A.append(pt)
             A.append('')
             fit = (kd or {}).get('verdict') or r0.get('fit_check') or ''
-            A.append(f"({src}; " + {'read': 'answered in full', 'read in part': 'answered in part: ' + fit[:300], 'not read': ''}[d['state']] + ')')
+            A.append(f"({src}; " + {'read': 'read in full by this project' if d['id'] in CIPHERTEXT else 'answered in full', 'read in part': 'answered in part: ' + fit[:300], 'not read': ''}[d['state']] + ')')
         else:
             A.append('[no plaintext: ' + (r0.get('fit_check') or r0.get('notes') or '')[:300] + ']')
         A.append('')
@@ -325,6 +328,10 @@ for d in docs:
         src_text = ('No plaintext in the volume (the compiler: "he solved it and wrote nothing on it"). The clear text, '
                     'a verse of Abd al-Samad ibn al-Muadhdhal (d. c. 240/853), was found by this project in a poetry '
                     'corpus (solve_12v/REPORT.md); ' + src[:160])
+    elif d['id'] in CIPHERTEXT:
+        pl = ['none']
+        src_text = ('No plaintext in the volume as bound: the verse on the next leaf is another text. Deciphered from the signs '
+                    '(reading_%s.md; keys_eye/%s.json).' % (d['id'], d['id']))
     else:
         src_text = ("The compiler's plaintext after the cipher: " + src[:240]) if pt else None
     PD.append({
@@ -332,7 +339,7 @@ for d in docs:
         'shelfmark': 'University of Pennsylvania, Kislak Center, LJS 51, ' + ', '.join('f. ' + f for f in d['folios']) + f" (OPenn image 0084_{d['image']:04d})",
         'date': 'text c. 1330-1361 (this project: f. 62r is after Safar 760/1359; the compiler died in 762/1361); copy 15th century (Penn: "14--")',
         'year': 1350, 'country': 'Egypt or Syria (Mamluk sultanate)', 'language': 'Arabic', 'pages': len(d['folios']),
-        'cleartext_in_document': 'none' if d['id'] in EXTERNAL else 'separate passages',
+        'cleartext_in_document': 'none' if d['id'] in EXTERNAL | CIPHERTEXT else 'separate passages',
         'plaintext': {'location': pl, 'partial': d['state'] != 'read',
                       'source': src_text if src_text else ('No plaintext in the volume' + (' (a red gloss survives, mostly unread)' if d['red'] else '') + '.')},
         'length': {'tokens': d['signs'], 'unit': 'symbols', 'measured': False},

@@ -33,7 +33,8 @@ NO_TABLE = {"1r.2"}
 NOT_COMPARED = {"30v.7": {"S6", "S10", "S15", "S20", "S21"}, "3v.12+49r.1": {"H5", "T1", "D1", "H1", "A2", "S6b", "S12"}}
 # signs of a cipher that have no box in the sign list: said under the key table
 UNBOXED = {"12v.11": " The cipher has 34 signs. Two (S1 at the end of line 12 and S13 on line 13) are not boxed in the list, so those two counts are one short.",
-           "30v.7": " The cipher has 94 signs. Two on f. 4r, line 2 (S11 and S13), are not boxed in the list, so those two counts are one short."}
+           "30v.7": " The cipher has 94 signs. Two on f. 4r, line 2 (S11 and S13), are not boxed in the list, so those two counts are one short.",
+           "98v.10": " The cipher has 51 signs. The last two of line 11 (S12 and S13) are not boxed in the list, so those two counts are one short."}
 COMPANIONS = {
     "106v.6": ("qaysarani1350.html", "the key recovered above (the compiler&rsquo;s solution is lost with the end of the "
                                      "volume; the transcription counts 89 signs, and the snippets place those that have a box in the sign list, checked "
@@ -118,9 +119,9 @@ what was counted: the two ṣād trees and the damaged lām (#49) discussed abov
 have lost its dot) and 3/5 under a nūn gloss (#69), which need a second look at the manuscript.
 Where a gloss is lost or faded (#22, #26, #37, #66, #67) the tree is filed by its branches, which there agree with the compiler&rsquo;s plaintext.
 The <a href="ljs51-signs/index.html#63v.trees">master list of all signs</a> shows every tree, and the number links there.</p>""" if trees else
-             f"""<p>The signs of this cipher&rsquo;s alphabet, with the Arabic letter each stands for in {source or ('the key rebuilt from ' + ('the verse found outside the volume (solve_12v/REPORT.md)' if chain in ('12v.8', '12v.11') else 'the line in clear on f. 30v and the words it fixes (solve_30v/REPORT.md), which the compiler&rsquo;s solution on f. 4r confirms' if chain == '30v.7' else 'the compiler&rsquo;s plaintext'))}
-({len(labs)} signs, {total} occurrences placed on the page). The key was read by eye and then checked sign by sign in the
-<a href="ljs51-signs/index.html#{escape(chain)}">master list of all signs</a>, where every occurrence can be seen; the number links there.
+             f"""<p>The signs of this cipher&rsquo;s alphabet, with the Arabic letter each stands for in {source or ('the key rebuilt from ' + ('the verse found outside the volume (solve_12v/REPORT.md)' if chain in ('12v.8', '12v.11') else 'the line in clear on f. 30v and the words it fixes (solve_30v/REPORT.md), which the compiler&rsquo;s solution on f. 4r confirms' if chain == '30v.7' else 'the signs alone, with S15 and S17 inferred (reading_98v.10.md)' if chain == '98v.10' else 'the compiler&rsquo;s plaintext'))}
+({len(labs)} signs, {total} occurrences placed on the page). {'The signs were labelled by eye; every placed occurrence can be seen in the' if chain == '98v.10' else 'The key was read by eye and then checked sign by sign in the'}
+<a href="ljs51-signs/index.html#{escape(chain)}">master list of all signs</a>{"" if chain == "98v.10" else ", where every occurrence can be seen"}; the number links there.
 The last column gives the sign&rsquo;s shape across the whole book: the same drawn shape in other ciphers, whatever letter it stands for there
 (<a href="ljs51-signs/shapes.html">the signs grouped by shape</a>); &ldquo;own&rdquo; means no other cipher draws it{"; &ldquo;not compared&rdquo; means the sign was added or sorted again later and has not been compared" if chain in NOT_COMPARED else ""}.{note}{UNBOXED.get(chain, "")}</p>""")
     return f"""{START}

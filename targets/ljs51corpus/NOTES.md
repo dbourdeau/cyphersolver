@@ -15,6 +15,7 @@ one cipher each (46v.11+13r.1, 20r.8+47r.1), and so are 3v.12 and 49r.1 (3v.12+4
 this target: f. 106v (`targets/qaysarani1350/`) and ff. 48r-48v with 21r l.1-5 (`targets/ljs51f48r/`). On the user's
 decision of 27 Nov 2026 five open ciphers were promoted to the catalogue (commit 7c7edcbb50): 3938 (1r.2), 3939
 (12v.8), 3940 (12v.11), 3941 (3v.12), 3942 (98v.10). A subsequent request added 30v.7 as catalogue 3943.
+3942 was taken out on 27 Dec 2026, when 98v.10 was deciphered (section "98v.10: deciphered" at the end). Only 3938 (1r.2, verse 2) is still open.
 
 ## Goal (set 27 Nov 2026)
 
@@ -188,7 +189,7 @@ a chain is keyed (most record totals were segmenter counts). A chain that the re
 called answered in part but whose by-eye key aligns at least 95% of its signs with the plaintext and leaves no explicitly unresolved position is counted as answered
 in full (2r.4, 4v.8, 7r.5, 7v.12, 10v.1, 11r.10, 12r.8). The decryption files follow the plaintext as enciphered (from
 the key files) for keyed chains, and the corrected chain record for the rest. The fraction read is not raised to "read":
-two ciphers stay open (1r.2, 98v.10), each blocked from outside (below; 88v.10 was open until 13 Dec 2026). The 30v.7 test with the 30r.4 key (`keys_eye/30v.7.json`, key_test_30r4): nine shapes are shared, but the 30r.4 key does not read it.
+one cipher stays open in part (1r.2, verse 2), blocked from outside (below; 88v.10 was open until 13 Dec 2026 and 98v.10 until 27 Dec 2026). The 30v.7 test with the 30r.4 key (`keys_eye/30v.7.json`, key_test_30r4): nine shapes are shared, but the 30r.4 key does not read it.
 
 ## Chance tests by starting folio
 
@@ -252,8 +253,8 @@ The 3v rows have had a second model reader (blind shape matching) and no person.
 98v.10 tried the same day and not read (solve_30v/REPORT.md): transcription unchanged on a re-check, no text in the
 volume with its repeat pattern, the dictionary search undecided. The stain shared by 98v and 99r shows they have faced
 each other since the stain, not that f. 99 followed f. 98 in the text. On 3 Dec 2026 a letter 5-gram search proposed a
-text for all 51 signs (four lines of rajaz about an old fur cloak); see "98v.10: a proposed reading" below. It is a
-proposal, not a reading: not adopted.
+text for all 51 signs (four lines of rajaz about an old fur cloak); see "98v.10: a proposed reading" below. It was a
+proposal then; the two open signs were settled on 27 Dec 2026 ("98v.10: deciphered" at the end).
 
 ## 88v.10 read from a parallel verse (13 Dec 2026; issue #2070, cameronswendt; `keys_eye/88v.10.json`)
 
@@ -268,7 +269,6 @@ Contributor: Cameron Wendt, GitHub `cameronswendt` (the issue form left the cred
 
 ## Remaining gaps
 - 1r.2 verse 2 (catalogue 3938; f. 1r l.4-7, signs 4.12-7.9, 36 of the 76 signs) - blocker: illegible; no written plaintext (lost with the damaged first leaf), and the red letters over lines 5-7 are gone or reduced to dots on about a quarter of the signs (9 of 36) (two independent passes on the OPenn master, the only image online); 9 of its signs are shapes verse 1 does not use, so verse 1's key cannot supply them
-- 98v.10 (catalogue 3942; f. 98v, 51 signs) - blocker: no-key-material; the verse is given in a full and a shortened form and the cipher fits neither by group lengths; single-use alphabet; 2 Dec 2026: transcription re-checked, a search of the volume for its repeat pattern and a dictionary search found nothing; 3 Dec 2026: a model search proposed a text for all 51 signs (`reading_98v.10.md`), checked for signs, groups, metre and rhyme by Dudout's model session; not adopted: S15 (خ/ص/س) and S17 (ث/د) unresolved, five single-use shapes, no Arabist, no outside copy known
 
 ## Escalation
 - [x] siblings: the whole volume searched for each open cipher's plaintext (page pass, gap checks, recheck; the 1,034-passage group-length search for 30v.7); the misbound quire found 46v.11+13r.1, 20r.8+47r.1, 48r.8 and 49r.1
@@ -278,8 +278,8 @@ Contributor: Cameron Wendt, GitHub `cameronswendt` (the issue form left the cred
 - [x] key-rebuild: 199 tables in keys.tsv, including the taṣḥīfī classes and the tree rule. The sign-alphabet keys come from the compiler's plaintext and await independent confirmation. 21 sign alphabets have 1,291 agreements in 1,296 red-letter comparisons. The test of 3v.12 as a simple substitution gave a chance-level fit.
 - [x] retry (1r.2, 1 Dec 2026): siblings (42v.3 uses the same sign set with another key: 4 of 54 letters agree), known texts (the casebook plaintexts, five Mamluk corpora, 788,143 verses, OpenITI 700-900 AH: not a known text), key rebuild from the red gloss (verse 1 read), then verse 2 retried with that key, shape matching, a dictionary search and a metre search: no line that scans
 - [x] retry: the unanswered chains rechecked on the masters (recheck_unanswered.jsonl, chains_missed.jsonl): 46v.11, 48r.8 and 49r.1 answered, 12v.8/12v.11 lost their candidates
-- [x] outside-text search (1 Dec 2026): isomorph search of the open ciphers against the classical Arabic poetry corpus (788,143 verses) and the Mamluk corpora, with a planted positive control (solve_12v/): 12v.8 and 12v.11 read (two verses of Abd al-Samad ibn al-Muadhdhal); run on 30v.7 on 2 Dec 2026 (no source; best 50 violations against 12 for the control); still to run on 3v.12 and 98v.10
-- [x] retry (30v.7, 2 Dec 2026): clear-pages again with a shorter window (the clear line of 30v l.5 is groups 1-7), then a re-read of the look-alike signs on the master and the key rebuilt from that line: deciphered (solve_30v/REPORT.md). The same two moves (a clear line that covers only part of the cipher; look-alike signs lumped under one label) are to be tried on 3v.12 and 98v.10, whose written solutions "do not fit"
+- [x] outside-text search (1 Dec 2026): isomorph search of the open ciphers against the classical Arabic poetry corpus (788,143 verses) and the Mamluk corpora, with a planted positive control (solve_12v/): 12v.8 and 12v.11 read (two verses of Abd al-Samad ibn al-Muadhdhal); run on 30v.7 on 2 Dec 2026 (no source; best 50 violations against 12 for the control); 98v.10 run on 27 Dec 2026 by its decrypted words (solve_98v/usage.py, parallel.py): no copy of the verse, one parallel epigram of Ibn Nubata
+- [x] retry (30v.7, 2 Dec 2026): clear-pages again with a shorter window (the clear line of 30v l.5 is groups 1-7), then a re-read of the look-alike signs on the master and the key rebuilt from that line: deciphered (solve_30v/REPORT.md). The same two moves were then due on 3v.12 (joined to 49r.1, 2 Dec 2026) and 98v.10 (signs re-read, no change; deciphered 27 Dec 2026)
 
 ## Transcription doubts
 - 105v.6 heading mark - read: unresolved; checked: image, decode. The verse runs left to right. Its signs restore كم قد حللت من الالغاز معجمة at the damaged opening of the clear copy. The isolated pointed mark on the heading line could be a heading device or a prefix before كم. All 129 signs from line 6 onward align with the verse; the heading mark has no established value.
@@ -291,6 +291,7 @@ Contributor: Cameron Wendt, GitHub `cameronswendt` (the issue form left the cred
 - 1r.2 signs 2.11, 3.1, 3.8, 3.11 (f. 1r, verse 1) - read: م, غ, س, ه; checked: image, decode; the red letter over each is too faint to name, the letter comes from the word (المومنين, غضنفر, سوره); 2.11 is the same sign as 2.6 and 2.13 (م), the other three occur once
 - 1r.2 verse 2 (signs 4.12-7.9) - read: unresolved; checked: image, decode, transcription (a second, independent pass over the red letters); the letters in reading_1r.2.md do not make a line that scans, so they keep their mark
 - 22v.9 and 24v.6 sign classes - read: letter-shape classes; checked: image, decode; 22v.9 does not fit as a substitution (40%), 24v.6 breaks in the lam-alif-like and alif-like classes: both keys stay unconfirmed
+- 98v.10 S15 and S17 (f. 98v l.12 and l.13) - read: د and ث; checked: image, decode; each shape occurs once and is clear on the image, so the doubt is the letter: S15 from the parallel in Ibn Nubata, S17 from the sense (reading_98v.10.md)
 
 
 ## 1r.2: verse 1 read, verse 2 open (1 Dec 2026; `reading_1r.2.md`, `keys_eye/1r.2.json` "reading")
@@ -1071,6 +1072,9 @@ read our text with no conflict, and Dudout rebuilt the joint key from their own 
 
 ## 98v.10: a proposed reading, checked by a model session (3 Dec 2026; `reading_98v.10.md`, `keys_eye/98v.10.json` "proposed_reading")
 
+Superseded on 27 Dec 2026: see "98v.10: deciphered" at the end. Kept as the record of 3 Dec 2026. The scripts of that day were never
+deposited; the folder `solve_98v/` now holds the ones of 27 Dec. The proposal is under "history" in the key file.
+
 Status: proposed, not adopted. The class of the target and the outcome of 98v.10 (not solved) do not change.
 
 Daniel Bourdeau put a model-found reading of the 51 signs to Brice Dudout on 3 Dec 2026 (PR 1184): لي فروه لم ارضها طولا جعلت
@@ -1120,3 +1124,32 @@ Wahhās petitioning the Baghdad caliph. Neither he nor Tūrānshāh is identifie
 Fityān's 110 couplets (al-Dīwān 32310) share only على كل as a consecutive word pair in the
 normalized comparison. The unnamed rebel and pursuit in 68–71 do not supply missing signs.
 Keep the first verse at 40/76. No change to key, credit, outcome, translation or ledger.
+
+## 98v.10: deciphered (27 Dec 2026; `reading_98v.10.md`, `solve_98v/`, `keys_eye/98v.10.json`)
+
+Outcome: key recovered from ciphertext-only (15 of 17 signs; the other two inferred); all 51 signs have a value; catalogue 3942 taken out.
+
+    لي فروةٌ لم أرضَها / طولاً جعلتُ عرضَها / عتيقةٌ دبّرتُها / فاعجبْ ورثتُ أرضَها
+
+"I have a fur that did not please me; / I turned its width to length. / An old one, I made it do: / now marvel, I
+have inherited its land!" Short rajaz, a a b a. عتيقة is also "freedwoman" and دبّر "to promise a slave freedom at one's own death", so
+"I inherited her land" is the marvel. That explanation is ours, not the compiler's.
+
+- 15 of the 17 signs come from the search, which was written again and rerun, because the scripts of 3 Dec were never deposited. The search
+  gives the same first text with the parallel below taken out of its training corpus.
+- S15 = د (دبّرتها; not خ, ص or س as proposed on 3 Dec): Ibn Nubata al-Misri (d. 768/1366), *Diwan* (OpenITI JK007636, V01P1143), has an
+  epigram on a darned jubba in the same metre and rhyme, with لم أرضها, فاعجب and عتيقة, and دبّرت right after عتيقة. The models do not favour د: on
+  letters seven unused letters score better, خ best. The sign rests on the parallel.
+- S17 = ث (ورثت): inferred. د has a sign now, second signs for a letter are rare in the volume (46 of 839 letters that occur twice), and
+  the inheritance completes the joke. ورحت also scans and scores slightly better.
+- Controls: 30 real verses of this length, same search: at least 90% of the letters right in 18; 30 shuffles of the signs (groups 4, 7 and 12 kept): best
+  -129.1 / -129.5 (letters / words) against -122.5 / -124.3 for the cipher. The adopted text scores -127.7 / -125.5, below the search's own first text and above every shuffle.
+  All 30 real verses score better than the cipher (-89.0 to -120.9 on letters), with the advantage of being in the training corpus.
+- Two later tests (27 Dec 2026) do not settle S15 or S17: their shapes never stand for د or ث in the other ciphers (0 of 46, 0 of 23; `shapes.py`; shape is a
+  weak guide), and one versified law text joins freeing, tadbir and inheritance (`pun.py`). Both letters stay inferred. Blocker: each sign occurs once;
+  only the compiler's lost solution, another copy, or an Arabist's judgement could add to this. 383 OpenITI works of about
+  750-925 AH have no copy (`outside_copy.py`); Safadi's *Najm al-dayaji*, which held his riddles with
+  Ibn al-Durayhim, is reported lost; Ibn al-Durayhim's own record of the exchange, *al-Muhawara al-Salahiyya* (Escorial 432, ed. Ayish), has no copy either (all 160 pp., OCR text).
+- The verse on f. 99r is another text (62 or 50 letters, other group lengths, no repeated word). A quire ends at f. 98; a leaf may be
+  lost there. That is an inference: the catchword cannot be read.
+- Not done: no Arabist has checked it; the printed Diwan was not opened. The compiler gives no solution in the volume as bound.

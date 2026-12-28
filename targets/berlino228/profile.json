@@ -1,0 +1,151 @@
+{
+ "schema_version": 1,
+ "target": "berlino228",
+ "title": "Two lines of figures in a Bohairic hymn book (Berlin, Ms. or. oct. 228, f. 12r)",
+ "documents": [
+  {
+   "id": "f12r",
+   "shelfmark": "Staatsbibliothek zu Berlin, Ms. or. oct. 228, f. 12r",
+   "date": "17th century (catalogue)",
+   "year": 1650,
+   "country": "Egypt",
+   "route": "none (note in a book)",
+   "language": "unknown",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "The Coptic hymn above it is not its plain text."
+   },
+   "length": {
+    "tokens": 32,
+    "distinct": 9,
+    "unit": "symbols",
+    "measured": true,
+    "file": "signs.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Scan of the Staatsbibliothek zu Berlin, PPN896518736, image 27",
+    "image_quality": "good",
+    "notes": "2 and 3 are hard to tell apart in two places; the last group may be plain letters."
+   },
+   "read": "not read"
+  }
+ ],
+ "system": {
+  "types": [
+   "unknown"
+  ],
+  "symbol_kind": "digits",
+  "distinct_symbols": 9,
+  "diacritics": {
+   "used": "unknown"
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "unknown",
+  "summary": "Arabic figures, probably standing for letters; the system is not known."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The catalogue (VOHD XXI,6, no. 26) notes a script of figures and gives no reading. None found by a web search.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Daniel Bourdeau asked for unsolved Coptic ciphertexts; the work was done by Claude.",
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27",
+  "tools": [
+   "library scan (IIIF)",
+   "Van Dyck Arabic Bible as word model"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "32 signs from the library's scan.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "hypothesis",
+   "what": "Al-Buni's figure alphabet, figure = unit, ten or hundred of the letter values, without dots: no better than shuffled lines (49% and 54%).",
+   "result": "failed",
+   "technique": [
+    "key matching",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "hypothesis",
+   "what": "Jirjis after 'its scribe' at the start of line 1 with that alphabet: about 1% by chance, the rest makes no words.",
+   "result": "partial",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "solver",
+   "what": "One-to-one alphabets, full letters and undotted shapes, hill climbing against shuffled lines: no sense.",
+   "result": "failed",
+   "technique": [
+    "hill climbing"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "solver",
+   "what": "Pairs of figures as coordinates in ten arrangements of the alphabet: no better than 53% of the shuffled lines.",
+   "result": "failed",
+   "technique": [
+    "language-model scoring"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "none",
+  "method": "not solved",
+  "method_basis": "No tested system does better than its control.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "none"
+  ],
+  "credits": [],
+  "texts": [],
+  "gaps": [
+   {
+    "item": "The whole text",
+    "blocker": "too-short",
+    "detail": "32 signs, no plain text beside it."
+   }
+  ],
+  "notes": "In progress."
+ }
+}
