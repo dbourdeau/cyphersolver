@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "13020",
-   "read": "read",
+   "read": "read in part",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9288, PDF pp. 9-10, 19, 21; exp. XI/481.4/10846, PDF pp. 5, 8-11, 18-19",
    "year": 1869,
    "date": "1869-06-18 to 1871-10-08",
@@ -82,7 +82,7 @@
   ],
   "sessions": 2,
   "first_date": "2026-12-28",
-  "last_date": "2026-12-28"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -153,7 +153,7 @@
   "fraction_read": 0.8564,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "173 of 202 cipher words exact with key.tsv; a word with a corrected or supplied letter counts as a hole.",
+  "fraction_read_source": "173 of 202 cipher words exact in docs/_replay.py (85.6%; 29 bracket-marked words: 23 single-token one-digit slips seen on the image, against Narváez's printed table + 6 other clerical/telegraph errors; 1,082/1,097 cipher tokens mapped, 1,064 exact).",
   "verification": [
    "statistical test",
    "historical consistency"
@@ -210,7 +210,7 @@
    {
     "item": "29 words with a telegraphist's slip",
     "blocker": "workable",
-    "detail": "listed under Transcription doubts; a second copy could settle them"
+    "detail": "listed one by one in NOTES.md; the figures on the sheets are settled, a second copy of the messages could settle the words"
    }
   ]
  }
