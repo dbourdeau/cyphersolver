@@ -169,7 +169,7 @@
    "technique": [
     "plaintext matching"
    ],
-   "what": "Verified all 120 distinct 4-digit codegroup assignments (133/184 full 4-digit units = 72.3%, 0 conflicts) against the primary printed texts of Blue Book China No. 3 (1900), Nos. 52, 53, and 66, confirming 10 repeated cross-message and within-message anchors.",
+   "what": "Verified 119 sure 4-digit codegroup assignments plus 1 doubtful singleton (7889 'saw', counted as a hole) — 132/184 full 4-digit units read (71.7%, 52 holes; 133/184 mapped including 7889, 0 conflicts) against the primary printed texts of Blue Book China No. 3 (1900), Nos. 52, 53, and 66, confirming 10 repeated cross-message and within-message anchors.",
    "result": "worked"
   },
   {
@@ -199,10 +199,10 @@
   "contribution": [
    "key recovered"
   ],
-  "fraction_read": 0.7228,
+  "fraction_read": 0.7174,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "notices/img015_decryption.txt, notices/img017_decryption.txt, notices/img093_decryption.txt: 133/184 full 4-digit units mapped (133/186 = 71.5% including two 2-digit trailing pads).",
+  "fraction_read_source": "notices/img015_decryption.txt (52/67), notices/img017_decryption.txt (39/52), notices/img093_decryption.txt (41/65, excluding doubtful singleton 7889 [saw?] as a hole): 132/184 full 4-digit units read (71.7%; 132/186 = 71.0% including two 2-digit trailing pads).",
   "verification": [
    "matched control",
    "historical consistency"
@@ -239,9 +239,9 @@
   ],
   "gaps": [
    {
-    "item": "51 unmapped 4-digit codegroups across Nos. 83, 84, and 94",
+    "item": "52 holes across Nos. 83, 84, and 94 (51 unmapped 4-digit codegroups + 1 doubtful singleton 7889 [saw?] in img093)",
     "blocker": "open-codes",
-    "detail": "Blue Book China No. 3 (1900) prints paraphrases rather than verbatim telegraph wording; unmapped groups are bracketed [..] without guessing."
+    "detail": "Blue Book China No. 3 (1900) prints paraphrases rather than verbatim telegraph wording; unmapped groups are bracketed [..] without guessing, and doubtful singleton 7889 [saw?] is counted as a hole."
    },
    {
     "item": "Sibling telegrams cat. 12455 (img057, No. 88) and cat. 12456 (img061, No. 89)",
@@ -284,9 +284,9 @@
     "reading": "notices/img093_reading.txt",
     "language": "en",
     "state": "read in part",
-    "read_share": 0.6462,
+    "read_share": 0.6308,
     "cipher_words": 65,
-    "holes": 23,
+    "holes": 24,
     "summary": "MacDonald reports from a Chinese courier that the Church of England Mission at Yung-Ching was attacked, Mr. Robinson was murdered, and Mr. Norman was carried off."
    }
   ],

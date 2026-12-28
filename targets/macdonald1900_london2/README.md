@@ -4,14 +4,14 @@
 
 Three enciphered diplomatic telegrams sent by Sir Claude MacDonald (British Minister in Peking) to the Marquess of Salisbury (Foreign Office, London) between 29 May and 4 June 1900, preserved in the German Foreign Office intercept file **PAAA RZ 201/18497**:
 
-| Catalogue ID | Document ID | Archive Reference | Date | Telegram No. | 5-Fig Groups | 4-Digit Units | Mapped Units | Contemporary Parallel |
+| Catalogue ID | Document ID | Archive Reference | Date | Telegram No. | 5-Fig Groups | 4-Digit Units | Read Units (excl. `[saw?]`) | Contemporary Parallel |
 |---:|---|---|---|---:|---:|---:|---:|---|
 | 12453 | `img015` | PAAA, RZ 201/18497, images 15, 17 | 29 May 1900 | No. 83 | 54 | 67 (+2-digit pad) | 52/67 (77.6%) | Blue Book China No. 3 (1900), No. 52, p. 30 |
 | 12454 | `img017` | PAAA, RZ 201/18497, image 17 | 29 May 1900 | No. 84 | 42 | 52 (+2-digit pad) | 39/52 (75.0%) | Blue Book China No. 3 (1900), No. 53, p. 30 |
-| 12457 | `img093` | PAAA, RZ 201/18497, images 93, 95 | 4 June 1900 | No. 94 | 52 | 65 | 42/65 (64.6%) | Blue Book China No. 3 (1900), No. 66, p. 34 |
-| **Total** | | | | | **148** | **184 (+2 pads)** | **133/184 (72.3%)** | |
+| 12457 | `img093` | PAAA, RZ 201/18497, images 93, 95 | 4 June 1900 | No. 94 | 52 | 65 | 41/65 (63.1%) | Blue Book China No. 3 (1900), No. 66, p. 34 |
+| **Total** | | | | | **148** | **184 (+2 pads)** | **132/184 (71.7%)** | |
 
-*Counting the two 2-digit trailing pads (`19` in No. 83, `10` in No. 84), coverage is 133/186 (71.5%). Unmapped codegroups are left strictly bracketed `[..]` without forced guessing.*
+*Doubtful singleton `7889` (`[saw?]` in `img093`) is counted as a hole per the repository read bar (52 holes total across 184 full 4-digit units: 51 unmapped + 1 doubtful). Counting the two 2-digit trailing pads (`19` in No. 83, `10` in No. 84), coverage is 132/186 (71.0%). Unmapped codegroups are left strictly bracketed `[..]` without forced guessing.*
 
 ## Cipher System
 
