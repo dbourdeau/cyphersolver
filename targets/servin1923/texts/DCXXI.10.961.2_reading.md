@@ -8,6 +8,8 @@ Collated on 25 Dec 2026 with a blind second copy (`verification/letters_1923-192
 
 Collated again on 28 Dec 2026 with a third copy, D, made blind (`verification/blind_copy_d_2026-12-28/collate_d.py`): a group is settled when at least two of the three copies read it undoubted and agree and no other reading has as many; a word with a group not settled is a hole. Where copies C and D agree against the key-aware copy, their groups are now in `transcription.txt`.
 
+Collated a third time on 28 Dec 2026 with a fourth copy, E, made blind (`verification/blind_copy_e_2026-12-28/collate_e.py`), by the same rule over the four copies (the key-aware copy as it stood before copy D, C, D and E); where the blind copies settle a group against the key-aware copy, it is in `transcription.txt`.
+
 | run | clear before | cipher | clear after |
 |---|---|---|---|
 | p1.01 |  | ⟦jefe⟧ |  |

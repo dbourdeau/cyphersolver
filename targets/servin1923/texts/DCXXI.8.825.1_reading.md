@@ -2,7 +2,7 @@
 
 ⟦ ⟧ cipher, with the clear words around it. {key output/reading} is a hole: a slip, a damaged figure or a word not sure; {…/?} is not read. The words are separated by us and the spelling is kept. The rest of the letter is in clear and is not given.
 
-Pages 6, 7 and 9 were copied first by the agent that knew the reading only, and their words were holes from 25 Dec 2026. On 28 Dec 2026 a blind copy, D, was made of them (`verification/blind_copy_d_2026-12-28/collate_d.py`): a word is sure only if both copies agree in every group and neither doubts. Ten of the eleven words are now sure; *dape* stays a hole (64 in the first copy, 44 in copy D).
+Pages 6, 7 and 9 were copied first by the agent that knew the reading only, and their words were holes from 25 Dec 2026. On 28 Dec 2026 a blind copy, D, was made of them (`verification/blind_copy_d_2026-12-28/collate_d.py`): a word is sure only if both copies agree in every group and neither doubts. Ten of the eleven words are now sure; *dape* stays a hole (64 in the first copy, 44 in copy D). On the same day a further blind copy, E, was made of page 7 only (`verification/blind_copy_e_2026-12-28/collate_e.py`): with three copies there, *esquivel* and *eu* stay sure; *dape*, on page 6, still has two copies.
 
 | run | clear before | cipher | clear after |
 |---|---|---|---|

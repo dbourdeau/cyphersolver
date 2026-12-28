@@ -7,7 +7,9 @@ Nothing is recounted here. Each document is taken from its own line:
   A  the letters of the top folder (13 contributed in PRs #3299 and #3407, 28 added on 24-25 Dec 2026):
      the output of scripts/decrypt.py (read only, without --write), with the state from the NOTES.md table;
      since 28 Dec 2026 its transcription and readings carry the collation with the blind copy D
-     (verification/blind_copy_d_2026-12-28/collate_d.py), and line_a() first checks that they do (check_d());
+     (verification/blind_copy_d_2026-12-28/collate_d.py), and since the same day the collation with the blind copies C, D
+     and E together (verification/blind_copy_e_2026-12-28/collate_e.py), which supersedes it; line_a() first checks
+     that they carry the result of collate_e.py (check_e());
   B  letters_1924-1927/ (PR #4004 and plate 228): verification/result_words.txt, both columns (the key as it stood
      on main, and with 48, 52 and 72), with the state from letters_1924-1927/profile.json;
   C  letters_1922/ (PR #4427) and D  diaz_letters_1921_1922/ (PR #4432): outcome.texts of their profile.json
@@ -36,8 +38,22 @@ def check_d():
         for r, gs in R[q]: assert tx[(q, r)] == '-'.join(runs.get(r, gs)), (q, r, 'transcription.txt is not collated with copy D')
         for r, s in reads.items(): assert have[r] == s, (q, r, 'reading is not collated with copy D')
 
+def check_e():
+    """The settled groups and words of collate_e.py (copies K, C, D and E) are those in transcription.txt and
+    texts/*_reading.md. It supersedes check_d(), kept as the record of the collation with copy D alone."""
+    sys.path.insert(0, str(T / 'verification/blind_copy_e_2026-12-28'))
+    import collate_e as CE
+    CD = CE.CD; R, B = CD.keyaware(), CD.load_before()
+    tx = {tuple(l.split('\t')[:2]): l.split('\t')[2] for l in (T / 'transcription.txt').read_text(encoding='utf-8').splitlines()
+          if l and l[0] != '#'}
+    for q in CE.THREE + [CE.TWO]:
+        runs, reads, _ = CD.apply(q, R, B, CE.collate(q, R)[2])
+        have = dict(re.findall(r'^\| (p\S+) \|.*?⟦(.*?)⟧', (T / f'texts/{q}_reading.md').read_text(encoding='utf-8'), re.M))
+        for r, gs in R[q]: assert tx[(q, r)] == '-'.join(runs.get(r, gs)), (q, r, 'transcription.txt is not collated with copy E')
+        for r, s in reads.items(): assert have[r] == s, (q, r, 'reading is not collated with copy E')
+
 def line_a():
-    check_d()
+    check_e()
     states = dict(re.findall(r'^\| \[(DCXXI[\d.]+)\]\([^)]*\) \|.*\| ([^|]+?) \|\s*$',
                              (T / 'NOTES.md').read_text(encoding='utf-8'), re.M))
     for q, c, n in re.findall(r'^(DCXXI[\d.]+): (\d+) of (\d+) words clean', run('scripts/decrypt.py'), re.M):
