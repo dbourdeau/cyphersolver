@@ -4,7 +4,7 @@ Notice #4424 (reserved for ajbeling until 26 Jan 2027). Run by AI agents (Claude
 
 ## Result
 
-No new cipher was read. Two rows go to `candidates.json`, both short and probably pen trials. Three bare alphabets go to `key_leads.json`. Two cryptograms that were read in print were checked on the images: both printed readings hold. The Barocci 33 leaf is not named in print and is located here.
+No new cipher was read. Two rows go to `candidates.json`, both short and probably pen trials. Three bare alphabets go to `key_leads.json`. Two cryptograms that were read in print were checked on the images: both printed readings hold. Ruelle (1913) does not give the Barocci 33 leaf; it is located here.
 
 | Shelfmark | What | Result |
 |---|---|---|
@@ -16,16 +16,16 @@ No new cipher was read. Two rows go to `candidates.json`, both short and probabl
 | MS. Barocci 122, every leaf | a search for a sister note of `targets/barocci122` (f. 22v) | None: f. 22v is the only writing in turned letters in the volume |
 | MS. Barocci 27, top margin of every page (ff. 1-335, recto and verso) | a search for a third copy of the 8-sign group of ff. 58r and 85r (lead already in `research/leads.json`) | None |
 
-The maintainers' sweep `research/sweep_2026-12-27_bodleian_munich_greek/` ran on the same day and covers part of the same ground: Barocci 27 ff. 58r/85r, the Barocci 118 alphabet, Barocci 20 (named as read in the notice) and `targets/barocci233`. `research/sweep_2026-12-27_bl_catalogue/` has Egerton MS 2785 and Add MS 4951. Their rows are not repeated here. Every leaf opened is listed in `leaves_opened.tsv`: 128 rows, 1,828 images.
+The maintainers' sweep `research/sweep_2026-12-27_bodleian_munich_greek/` ran on the same day and covers part of the same ground: Barocci 27 ff. 58r/85r, the Barocci 118 alphabet, Barocci 20 (named as read in the notice) and `targets/barocci233`. `research/sweep_2026-12-27_bl_catalogue/` has Egerton MS 2785 and Add MS 4951. Their candidate rows are not repeated here; `key_leads.json` keeps a Barocci 118 row, citing their sweep, because it carries our sign table. Every leaf opened is listed in `leaves_opened.tsv`: 128 rows, 1,828 images.
 
 ## Read in print, checked on the images
 
 **Barocci 20, f. 155r** (Pseudo-Callisthenes, *Alexander Romance*, 14th c.; notes of the 15th c.). Read by Nigel Wilson in the Bodleian's description (c. 1970). Images: [red cryptogram](https://iiif.bodleian.ox.ac.uk/iiif/image/1123a261-c79b-415d-ab72-e369bb369f78/450,1950,3600,700/full/0/default.jpg), [black note](https://iiif.bodleian.ox.ac.uk/iiif/image/1123a261-c79b-415d-ab72-e369bb369f78/900,3400,3300,800/full/0/default.jpg).
 - **Red, after a cross, in two lines.** Each letter is written as two numerals whose values add up to its value. Where the value can be halved, the half is written twice (τ = 150 + 150 = ρν ρν). Copy: ρν ρν | γβ | ιε ιε | λε λε | ρρ ‖ ρν ρν | λε λε | σσ ‖ Ἀ | ιε ιε | γβ | λλ | α | κε κε | ββ | νν | λε λε | σσ. This gives **τέλος τοῦ Ἀλεξάνδρου**, "end of the Alexander". All 18 letters are on the image. Doubtful shape: the second letter of the λε pairs is a ligature form (ε, α or υ); only ε gives the sum.
-- **Black, another hand.** The ΑΘΒΗ exchange: units, tens and hundreds are each reversed, and ε, ν, φ are unchanged. Copy: ν ε ϟ ο λ ω | ϟ ε ϡ X [blot] υ λ ω | + λ π χ | κ ϡ ε σ ω. This gives **Νεῖλος ἱερομόναχος ὁ Κυπρέως**, "Neilos, hieromonk, the Cypriot". 21 of the 25 letters are visible. The blot covers ο, ο, ν and α of ἱερομόναχος; Wilson's text has dots in the same place. The X must be ξ (= μ), as Wilson reads it. The koppa-shaped sign is printed ϛ by Wilson.
+- **Black, another hand.** The ΑΘΒΗ exchange: units, tens and hundreds are each reversed, and ε, ν, φ are unchanged. Copy: ν ε ϟ ο λ ω | ϟ ε ϡ X [blot] ν [faint traces] λ ω | + λ π χ | κ ϡ ε σ ω. This gives **Νεῖλος ἱερομόναχος ὁ Κυπρέως**, "Neilos, hieromonk, the Cypriot". 21 of the 25 letters are visible. Not seen on the image: ο after ρ (Wilson prints a λ there), the ο after μ (under the blot), and α and χ after ν (only faint traces; Wilson's text, νεϛολω ϛεϡλξ.ν..λω.λπχκϡεϲω, has two dots there). The X must be ξ (= μ), as Wilson reads it. The koppa-shaped sign is printed ϛ by Wilson.
 - Also on the leaf, in plain letters: ἡ βίβλος ὑπάρχει ἐτῶν ͵ϛϡλʹ (AD 1422, Wilson) and the signature Φιλόθεος ἱερομόναχος.
 
-**Barocci 33, f. 418v** (dated 1595). The red subscription: διὰ χειρὸς ἐμοῦ [5· 1· 2· 7· 3· 1 7· 4··] ἱερέως [3·· 7· 4·· 3· 1 2· 1· 7· 4··] ἐν ἔτει ͵αφϙε μαΐου ιβ ([image](https://iiif.bodleian.ox.ac.uk/iiif/image/3930c06f-7eb9-4a33-8855-b73c978a220c/1337,3585,2978,456/full/0/default.jpg)). Gardthausen found the principle and Ruelle (1913, his alphabet VII) read it. A digit d is the d-th numeral letter: with no dot a unit, with one dot a ten, with two dots a hundred. Our copy, made digit by digit before the rule was applied, gives **Νικολάου … τοῦ Λακίου**, so the whole line reads "by the hand of me, Nikolaos Lakios, priest, in the year 1595, 12 May". 17 of 17 signs agree. Only doubt: the dots over signs 5-6 of the second group sit between the two signs. Ruelle does not give the leaf; we paged ff. 414v-421v and found it on f. 418v.
+**Barocci 33, f. 418v** (dated 1595). The red subscription: διὰ χειρὸς ἐμοῦ [5· 1· 2· 7· 3· 1 7· 4··] ἱερέως [3·· 7· 4·· 3· 1 2· 1· 7· 4··] ἐν ἔτει ͵αφϙε μαΐου ιβ ([image](https://iiif.bodleian.ox.ac.uk/iiif/image/3930c06f-7eb9-4a33-8855-b73c978a220c/1337,3585,2978,456/full/0/default.jpg)). Ruelle (1913) printed the reading (as cited in our working notes; his page was not saved here and could not be re-checked, so the details of his attribution are not repeated). A digit d is the d-th numeral letter: with no dot a unit, with one dot a ten, with two dots a hundred. Our copy, made digit by digit before the rule was applied, gives **Νικολάου … τοῦ Λακίου**, so the whole line reads "by the hand of me, Nikolaos Lakios, priest, in the year 1595, 12 May". 17 of 17 signs agree. Only doubt: the dots over signs 6-7 of the second group (2· = κ, 1· = ι) sit between the two signs. Our notes record that Ruelle does not give the leaf (not re-checked); Coxe's description of Barocci 33 (cols. 51-2) was searched only for crypto-, arcan- and charact-. We paged ff. 414v-421v and found it on f. 418v. The date line may read ϙε· ἐν μη(νὶ) μαΐου ιβ (checker, low confidence).
 
 `code/check_printed.py` applies the three rules to our copies and prints the readings.
 
@@ -33,12 +33,12 @@ The maintainers' sweep `research/sweep_2026-12-27_bodleian_munich_greek/` ran on
 
 Images: [the alphabets](https://iiif.bodleian.ox.ac.uk/iiif/image/69f17a8b-acc2-4ade-85b9-5207464da5cb/1000,4550,3900,1100/full/0/default.jpg), [line 7](https://iiif.bodleian.ox.ac.uk/iiif/image/69f17a8b-acc2-4ade-85b9-5207464da5cb/1000,5630,3900,260/full/0/default.jpg), [line 8](https://iiif.bodleian.ox.ac.uk/iiif/image/69f17a8b-acc2-4ade-85b9-5207464da5cb/1000,5880,3900,320/full/0/default.jpg).
 
-- **The alphabets** (`data/barocci115_f181v_alphabets.tsv`, sign by sign). Gardthausen (1913) and Coxe (1853, col. 192) name them. Each red label stands after the colon that closes one alphabet and before the next. We therefore take each label to name the alphabet after it: the alphabet in Latin capitals follows "Ῥωμαϊκά".
+- **The alphabets** (`data/barocci115_f181v_alphabets.tsv`, sign by sign). Gardthausen (1913) and Coxe (1853, col. 192) name them; the notes of `targets/barocci122` (NOTES.md) already looked at f. 181v, to compare its hand with the f. 22v note. Each red label stands after the colon that closes one alphabet and before the next. We therefore take each label to name the alphabet after it: the alphabet in Latin capitals follows "Ῥωμαϊκά".
   - A: no label; 24 signs. Many are letters turned round (L for γ, ⊥⊥ for π, ʌ for ν, ɔ for σ, ε mirrored), as in Barocci 118 and `targets/barocci122`.
   - B: the cursive label before it is unclear but fits Coxe's Ἑλληνικά; 23 signs, mostly ordinary Greek forms.
   - C: Ῥωμαϊκά, Latin capitals for the Greek order (A B . D E . H . I C L M N X O P R S T V F).
   - D: Ἱερογλυφικά, 24 invented and turned signs.
-- **The two lines** are in the same ink. Each opens with a cross and closes with a colon. We copied them first and froze the copy before trying any key (`data/barocci115_f181v_lines.tsv`, with every shape the image allows). A second agent then copied the lines blind, from the crops alone. Its 57 items agree with ours on every shape, and the same divisions are doubtful in both copies (7.13, 7.29, 8.3-4, 8.19-20).
+- **The two lines** are in the same ink. Each opens with a cross and closes with a colon. We copied them first and froze the copy before trying any key (`data/barocci115_f181v_lines.tsv`, with every shape the image allows). A second agent then copied the lines blind, from the crops alone. (The later independent check of this folder copied Barocci 33 blind; for Barocci 20 and Barocci 115 the checker had read this README first.) Its 57 items agree with ours on every shape, and the same divisions are doubtful in both copies (7.13, 7.29, 8.3-4, 8.19-20).
 - **Keys tried** (`code/barocci115_keys.py`; output `data/barocci115_key_trials.txt`):
   - the four alphabets of the page;
   - Barocci 118, f. 193r (`data/barocci118_f193r_alphabet.tsv`);
@@ -48,7 +48,7 @@ Images: [the alphabets](https://iiif.bodleian.ox.ac.uk/iiif/image/69f17a8b-acc2-
   - the ΑΘΒΗ exchange.
 
   The numeral-doubling rule cannot apply, because no numeral pairs occur. No key gives a Greek word in either line.
-- **Line 7** is mostly in the signs of alphabet D. From its 22nd sign to the end it follows the last eight letters of D in order: R (ρ), a turned 6 (D's σ), ϭ (τ), an unmatched ɔ, ¢ (φ), χ, ‡ (ψ) and a two-loop ω. Its signs 16-18 are D's μ, ν, ξ with the first two exchanged. So line 7 is at least in part a writing exercise on alphabet D. Its first nine signs (π̇ λ· χ̄· δ χ· ε ρ ÷ σο ÷) are plain letters with dots and a bar, and give nothing under any key.
+- **Line 7** is mostly in the signs of alphabet D. From its 16th sign to the end (sign 23; separators not counted; items 7.22-29 of the data file) it partly follows the last eight letters of D in order: R (ρ), a turned 6 (D's σ), ϐ against D's ϭ (τ), an unmatched ɔ, ¢ (φ), χ, ‡ (ψ), and ο + 8 against D's plain ω. Its signs 10-12 (items 7.16-18) are D's μ, ν, ξ (Ε ⋈ ɤ) with the first two exchanged. So line 7 is at least in part a writing exercise on alphabet D. Its first eight signs (π̇ λ· χ̄· δ χ· ε ρ ÷ σο ÷) are plain letters with dots and a bar, and give nothing under any key.
 - **Line 8.** Most of its signs are in none of the alphabets: a circled ρ or φ (twice), an arch with an inner stroke, a 3 with a stroke, and a curled cross (twice).
 - **Verdict:** not read; probably a pen trial. It is kept as a low row only so that nobody needs to copy it again.
 
@@ -63,7 +63,7 @@ Images: [the alphabets](https://iiif.bodleian.ox.ac.uk/iiif/image/69f17a8b-acc2-
 
 ## Barocci 118, f. 193r and `targets/barocci122`
 
-Coxe (col. 197) printed this alphabet and Wilson's description notes it. It is of the same family as the turned letters of `targets/barocci122` (Barocci 122, f. 22v, probably 1291), but it is not the same key. ε, θ, π, ρ, σ, τ and υ agree; η, κ and ω differ.
+Coxe (col. 197) printed this alphabet and Wilson's description notes it. It is of the same family as the turned letters of `targets/barocci122` (Barocci 122, f. 22v, probably 1291), but it is not the same key. ε, θ, π, ρ, σ, τ and υ agree; η, κ and ω differ. The maintainers' sweep (`research/sweep_2026-12-27_bodleian_munich_greek/`) judges it differently by eye: ε θ π σ τ υ agree and η, ν, ω differ (we add ρ to the agreements and have κ where they have ν).
 
 A blind check applied this alphabet alone to the uncertain places of f. 22v; the agent who made it had not seen the reading:
 - It supports [υ] in τυγχάνουσα, the ligature τὸ, the raised τ in πέμπτῃ and the day numeral ιγʹ.
@@ -91,7 +91,7 @@ It does not change the barocci122 count. Every leaf of Barocci 122 was then page
 
    The items found were Egerton MS 2785 f. 8r, Add MS 4951 f. 171r, Add MS 5468 f. 226v and Add MS 25881 f. 108v. They are in `research/sweep_2026-12-27_bl_catalogue/`. Harley MS 7514 f. 8r and Harley MS 7576 f. 31 are alphabets copied from print; Add MS 25881 ff. 64r-66r is read in the record.
 3. **Printed lists**, read as full text on archive.org:
-   - Ruelle, "La cryptographie grecque" (*Mélanges Picot* I, 1913): Oxford items Barocci 50 and Barocci 33.
+   - Ruelle, "La cryptographie grecque" (*Mélanges Picot* I, 1913): Oxford items Barocci 50 and Barocci 33 (read in a browser; no copy saved, and archive.org is now closed to our scripts, so not re-checked).
    - Gardthausen, *Griechische Palaeographie* II (1913), cryptography section: Barocci 115, Barocci 50, Barocci 197, Laud Gr. 29, Canon. Gr. 87, D'Orville X 1.3.13.
    - Coxe, *Catalogi codicum manuscriptorum Bibliothecae Bodleianae* I (1853), searched for crypto-, arcan-, charact-: it gave the Barocci 50 leaf (f. 321v), the Barocci 118 alphabet and the subscriptions listed below.
 4. **Images** (Digital Bodleian IIIF, one request at a time, at least 5 s apart):
@@ -145,6 +145,6 @@ It does not change the barocci122 count. Every leaf of Barocci 122 was then page
 
 ## Credits
 
-The printed readings are by Nigel Wilson (Bodleian description of Barocci 20, c. 1970) and C.-E. Ruelle (1913, Barocci 33, after Gardthausen's key). Coxe (1853) and Gardthausen (1913) listed the alphabets.
+The printed readings are by Nigel Wilson (Bodleian description of Barocci 20, c. 1970) and C.-E. Ruelle (1913, Barocci 33). Coxe (1853) and Gardthausen (1913) listed the alphabets.
 
 Andrew Beling, with AI agents (GitHub: ajbeling).

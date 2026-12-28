@@ -2,7 +2,7 @@
 usage: python3 check_printed.py
 Barocci 20 f. 155r (red): each letter written as two numerals adding up to its value (Wilson's reading: τέλος τοῦ Ἀλεξάνδρου).
 Barocci 20 f. 155r (black): the ΑΘΒΗ exchange (units, tens and hundreds each reversed; ε, ν, φ unchanged) (Wilson: Νεῖλος ἱερομόναχος ὁ Κυπρέως).
-Barocci 33 f. 418v (red): a digit d with no dot is the d-th unit letter, one dot the d-th ten, two dots the d-th hundred (Ruelle 1913: Νικολάου ... τοῦ Λακίου)."""
+Barocci 33 f. 418v (red): a digit d with no dot is the d-th unit letter, one dot the d-th ten, two dots the d-th hundred (reading printed by Ruelle 1913: Νικολάου ... τοῦ Λακίου)."""
 VAL = {}
 for i, c in enumerate('αβγδεϛζηθ'): VAL[c] = i + 1
 for i, c in enumerate('ικλμνξοπϙ'): VAL[c] = 10 * (i + 1)
@@ -18,11 +18,11 @@ def red(s):
         out.append(LET[sum(VAL[c] for c in w.replace('.', ''))])
     return ''.join(out)
 
-# Barocci 20, black, as copied: [..] = under the blot, not seen by us; ϟ = the koppa-shaped sign (Wilson prints ϛ).
+# Barocci 20, black, as copied: letters under the blot or in faint traces are left out; ϟ = the koppa-shaped sign (Wilson prints ϛ).
 ATHBH = {}
 for grp in ('αβγδεϛζηθ', 'ικλμνξοπϙ', 'ρστυφχψωϡ'):
     for i, c in enumerate(grp): ATHBH[c] = grp[8 - i]
-BLACK = [('νεϟολω', 'νειλοσ'), ('ϟεϡξυλω', 'ιερμχοσ'), ('λ', 'ο'), ('πχκϡεσω', 'κυπρεωσ')]
+BLACK = [('νεϟολω', 'νειλοσ'), ('ϟεϡξνλω', 'ιερμνοσ'), ('λ', 'ο'), ('πχκϡεσω', 'κυπρεωσ')]
 def athbh(s): return ''.join(ATHBH.get('ϙ' if c == 'ϟ' else c, c) for c in s)
 
 # Barocci 33, as copied: digit and number of dots.
@@ -35,6 +35,6 @@ if __name__ == '__main__':
     print('Barocci 20 red  :', r, '| 18 letters' if r.replace(' ', '') == 'τελοστουαλεξανδρου' else '| MISMATCH')
     ok = all(athbh(a) == b for a, b in BLACK)
     print('Barocci 20 black:', ' '.join(athbh(a) for a, b in BLACK), '| visible signs agree with Wilson' if ok else '| MISMATCH',
-          '(ἱερομόναχος: ι ε ρ [ο] μ [ο ν α] χ ο σ, bracketed letters under the blot)')
+          '(ἱερομόναχος: ι ε ρ [ο] μ [ο] ν [α χ] ο σ; bracketed letters not seen on the image: the first ο is printed by Wilson, the second is under the blot, α χ are faint traces)')
     a, b = digits(G1), digits(G2)
     print('Barocci 33      :', a, '...', b, '| 17 signs' if (a, b) == ('νικολαου', 'τουλακιου') else '| MISMATCH')
