@@ -35,7 +35,7 @@
     "by": "llm from images",
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_130.pdf#page=50",
     "image_quality": "good",
-    "notes": "Typed carbon copy, fully legible; 90 two-digit cipher tokens across 7 runs."
+    "notes": "Typed carbon copy, fully legible; 90 two-digit cipher tokens across 7 runs (identical to research/sweep_2026-12-27_ahsedena_4815/transcriptions.txt)."
    }
   }
  ],
@@ -63,35 +63,35 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "Catalogue #13016 notes no full decipherment on the sheet; a Clave circular key was published by Bernardo Montalvo (0xmontalvo), independently recovered here from ciphertext.",
-   "found": "not found",
-   "used": false
+   "exists": "unpublished",
+   "where": "Bernardo Montalvo (0xmontalvo) published Clave circular rows I, S, Q, Y (Zenodo 10.5281/zenodo.25595075, CC BY 4.0); Daniel Bourdeau opened this telegram on 27 December 2026 in catalogue #13016 (vetting.key_held) with a draft reading and transcription in research/sweep_2026-12-27_ahsedena_4815/transcriptions.txt.",
+   "found": "before attempt",
+   "used": true
   },
   "inputs": [
-   "images"
+   "images",
+   "published key"
   ],
-  "attack": "ciphertext-only",
-  "human_role": "Automated cryptanalysis and visual transcription from Memórica PDF scan.",
+  "attack": "published key",
+  "human_role": "Visual transcription verification from Memórica PDF scan and replay/control packaging.",
   "tools": [
-   "Python 4-band shift solver",
+   "Python 4-band shift replay",
    "Python bigram control script"
   ],
   "models": [
    "Gemini"
   ],
   "first_date": "2026-12-28",
-  "last_date": "2026-12-28"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
    "date": "2026-12-28",
-   "kind": "solver",
+   "kind": "key from source",
    "technique": [
-    "key-structure hypothesis",
-    "crib testing"
+    "key matching"
    ],
-   "what": "Recovered all four band shifts (01=i, 27=s, 53=q, 79=y) from the interspersed Spanish context ('en el Estado [de Morelos]') and exhaustive band-4 check.",
+   "what": "Applied Bernardo Montalvo's published Clave circular four-row key (rows I, S, Q, Y: 01=i, 27=s, 53=q, 79=y; Zenodo 10.5281/zenodo.25595075) to the 90 transcribed tokens; 90/90 tokens and 20/20 cipher words decode cleanly with zero slips.",
    "result": "worked"
   },
   {
@@ -108,15 +108,16 @@
  "outcome": {
   "class": "read",
   "key": "recovered",
-  "method": "key recovered from ciphertext-only",
-  "method_basis": "Four-band shifted-alphabet recovery from interspersed Spanish context.",
+  "method": "read with known key",
+  "first_break": false,
+  "method_basis": "Applied Bernardo Montalvo's published Clave circular rows I, S, Q, Y (Zenodo 10.5281/zenodo.25595075, CC BY 4.0; catalogue #13016 vetting.key_held) to the transcription verified on the Memórica scan.",
   "contribution": [
-   "transcription",
-   "key recovered"
+   "transcription"
   ],
   "fraction_read": 1.0,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
+  "fraction_read_source": "Measured by docs/_replay.py over reading.md: 20/20 cipher words exact (100.0%), 90/90 cipher tokens exact (100.0%), 0.0% unmarked.",
   "verification": [
    "matched control",
    "historical consistency"
@@ -124,7 +125,7 @@
   "validation": {
    "date": "2026-12-28",
    "verdict": "pass",
-   "notes": "Passed docs/_replay.py --check (100% exact, 0% unmarked), docs/_check_profile.py, and control.py."
+   "notes": "Passed docs/_replay.py --check (100.0% word and unit exact, 0.0% unmarked), docs/_check_profile.py, and control.py."
   },
   "provenance": "contributed",
   "credits": [
@@ -135,9 +136,22 @@
     "date": "2026-12-27"
    },
    {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "published": false,
+    "note": "Draft reading and 90-token transcription of 27 Dec 2026 in catalogue #13016 (vetting.key_held) and research/sweep_2026-12-27_ahsedena_4815/transcriptions.txt.",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "montalvo",
+    "role": "key or decipherment used",
+    "note": "Published Clave circular rows I, S, Q, Y (CC BY 4.0).",
+    "source": "https://doi.org/10.5281/zenodo.25595075"
+   },
+   {
     "who": "agp1p7",
     "role": "solution",
-    "note": "Transcription, 4-band key recovery, replay, control, reading, and translation.",
+    "note": "Full transcription, key replay, control, reading, and translation.",
     "date": "2026-12-28"
    }
   ],
@@ -152,7 +166,7 @@
     "language": "es",
     "state": "read",
     "read_share": 1.0,
-    "cipher_words": 21,
+    "cipher_words": 20,
     "holes": 0,
     "cipher_markup": "⟦⟧",
     "summary": "González informs Mariscal that General Amaro's and Morelos's forces are moving north and will evacuate the zone for about forty days."
