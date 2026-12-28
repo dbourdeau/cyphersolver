@@ -129,8 +129,8 @@ def sync_results(data=None, check=False):
 
 
 def add(data, key, record):
-    """Put a record at the head of section key. A record already linking the same write-up page, or the same single
-    folder and no page, is replaced (and leaves its old section: a result that changes method moves). Returns the
+    """Put a record at the head of section key. A record already linking the same write-up page for the same folder, or
+    the same single folder and no page, is replaced (and leaves its old section: a result that changes method moves). Returns the
     records removed."""
     sec = section(data, key)
     want = fields(sec['columns'])
@@ -139,7 +139,9 @@ def add(data, key, record):
     slugs, folders = links(record)
     def same(r):
         s, f = links(r)
-        return bool(slugs & s) if slugs or s else (len(folders) == 1 and f == folders)
+        if slugs or s:   # one page can hold several folders, each with its own record: only the same folder replaces it
+            return bool(slugs & s) and (not folders or not f or bool(set(folders) & set(f)))
+        return len(folders) == 1 and f == folders
     gone = [r for s in data['sections'] for r in s['rows'] if same(r)]
     for s in data['sections']: s['rows'] = [r for r in s['rows'] if not same(r)]
     sec['rows'].insert(0, {f: record[f] for f in want})

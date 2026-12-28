@@ -107,6 +107,16 @@ PAGES = [
          blurb='Six part-cipher telegrams of 1919 in keys called Sonora, Veracruz, Durango and Tabasco: machine gunners without pay, a train for 200 horses, a dead rebel leader, and an escort for three cars of explosives. Each key was recovered from its own numbers; 74 of 79 cipher words. Contributed by Tarruck Wheeler.',
          quote='&ldquo;nunca han ministradole forajes&rdquo;',
          rights='Text only: the SEDENA scans (Mem&oacute;rica M&eacute;xico) are linked, not reproduced; transcriptions, keys and readings by Tarruck Wheeler, CC BY 4.0'),
+    dict(slug='delaware95recipes', footer_date='December 2026', label='Italian recipe book, Delaware MSS 95', year='15th century', y=1450, place='Italy (now Newark, Delaware)', st='solved', stt='key recovered from the ciphertext alone',
+         title='Hidden ingredients in an Italian recipe book, 15th century (Delaware, MSS 95 no. 15)',
+         blurb='A workshop book tells how to etch iron, write in gold and treat quicksilver, and hides the names of the materials by changing only their vowels. 298 of 308 cipher words. Key found by this project; all the words copied and read by Tarruck Wheeler.',
+         quote='&ldquo;Questa aqua caua ogni ferro&rdquo;',
+         rights='Images: University of Delaware Library, MSS 95, item 15, via OPenn (Public Domain Mark); transcription, reading and translation by Tarruck Wheeler with Claude, CC BY 4.0 (issue #4781)'),
+    dict(slug='martinez1918', footer_date='December 2026', label='Eugenio Mart&iacute;nez, orders for Zaragoza 1918', year='4&ndash;10 June 1918', y=1918.43, place='Chihuahua &rarr; Santa Rosal&iacute;a, La Boquilla, Parral, Jim&eacute;nez', st='solved', stt='key recovered from the ciphertext alone',
+         title='General Eugenio Mart&iacute;nez&rsquo;s orders for the attack on Zaragoza, Chihuahua, June 1918',
+         blurb='Seven part-cipher telegrams, six of them on an attack on Zaragoza in Chihuahua set for the early morning of 8 June 1918: night marches, a little cannon, cavalry across the river. Three number keys, and the same plan in two of them. 276 of 287 cipher words. Found and deciphered by Bernardo Montalvo.',
+         quote='&ldquo;sus jornadas de noche para no ser sentido&rdquo;',
+         rights='Text only: the SEDENA scans (Mem&oacute;rica M&eacute;xico) are linked, not reproduced; transcriptions, keys and readings by Bernardo Montalvo, CC BY 4.0'),
     dict(slug='bushire1918', footer_date='December 2026', label='Bushire telegram 1918', year='18 October 1918', y=1918.8, place='Bushire &rarr; Bahrain', st='solved', stt='key recovered from the ciphertext alone',
          title='Bushire to Bahrain, telegram 1421, 18 October 1918',
          blurb='Thirteen strange words turn out to be plain English, written from the last letter to the first: someone is trying to get hold of Howson&rsquo;s ciphers. 30 of 30 words; the office in Bahrain had deciphered it the next day. Contributed by Andrew Beling.',
@@ -1135,7 +1145,7 @@ PAGES = [
          rights='Nationaal Archief, The Hague, 1.05.01.02, inv. 484 (CC0); transcription and key by Brice Dudout (PR #3735); paragraph of 1704 by Andrew Beling (PR #4223)'),
     dict(slug='lotti1485', footer_date='December 2026', label='Lotti to Lorenzo de&rsquo; Medici 1485', year='31 July 1485', y=1485.58, place='Rome &rarr; Florence', st='partial', stt='read in part',
          title='Luigi Lotti to Lorenzo de&rsquo; Medici, 31 July 1485: the Romagna passes and a fleet off Livorno',
-         blurb='A letter in invented signs from Luigi Lotti, Lorenzo&rsquo;s informant in Rome, with the slip written after it was sealed (ASF, Mediceo avanti il Principato LII no. 11). The key was rebuilt from the decipherment written at the time on Lotti&rsquo;s letter of 22 August, and 127 of 143 words come out as the key gives them: guard the passes of Romagna, the exiles will be let in before their feast, a fleet is feared off Livorno, Elba and Porto Ercole, take care of Pisa. Lotti&rsquo;s own clear repeat of the letter agrees in nine passages; two code signs for persons stay unread. Contributed by William L. L. Williams V.',
+         blurb='A letter in invented signs from Luigi Lotti, Lorenzo&rsquo;s informant in Rome, with the slip written after it was sealed (ASF, Mediceo avanti il Principato LII no. 11). The key was rebuilt from the decipherment written at the time on Lotti&rsquo;s letter of 22 August, and 126 of 142 words come out as the key gives them: guard the passes of Romagna, the exiles will be let in before their feast, a fleet is feared off Livorno, Elba and Porto Ercole, take care of Pisa. Lotti&rsquo;s own clear repeat of the letter agrees in nine passages; two code signs for persons stay unread. Contributed by William L. L. Williams V.',
          quote='Habiate bene cura a&rsquo; passi di Romagna.',
          rights='Archivio di Stato di Firenze, Mediceo avanti il Principato, filza LII, no. 11 and slip; key, transcription and reading contributed by William L. L. Williams V (PR #2738)'),
     dict(slug='beatrice1486', label='Beatrice d&rsquo;Aragona, March 1486', year='1486', y=1486.19, place='Buda &rarr; Ferrara', st='found', stt='earlier readings found',
@@ -2116,6 +2126,11 @@ PAGES = [
          blurb='One sentence of love in English, in a Dutch newspaper, written with the alphabet reversed. Key recovered from the ciphertext alone; 9 of 11 words stand as printed, two are mended. Contributed by Luca Di Santo.',
          quote='&ldquo;Mina I love you&rdquo;',
          rights='Text only: the newspaper page (KB, Delpher) is linked, not reproduced; transcription, key, reading and translation by Luca Di Santo with Claude (issue #3491, CC BY 4.0)'),
+    dict(slug='figaro1879n5225', footer_date='December 2026', label='5225, 444, 90 and 77 in Le Figaro 1879 and 1886', year='July to September 1879 and July to November 1886', y=1879.5, place='Paris', st='partial', stt='key from the ciphertext, partial',
+         title='The notices 5225, 444, 90 and 77 in Le Figaro, 1879 and 1886',
+         blurb='Thirty love notices, seven years apart, in page and word numbers of one French dictionary that is not identified: a church at five o&rsquo;clock, pills and hot baths, a photograph worn out with kisses. 263 of 304 code words; many of them stand only once and were chosen by the sense. Contributed by Tarruck Wheeler.',
+         quote='&ldquo;Dans votre solitude sentez-vous mon c&oelig;ur contre le v&ocirc;tre ?&rdquo;',
+         rights='Text only: Le Figaro, Paris, 1879 and 1886, in Didier M&uuml;ller&rsquo;s crops, linked, not reproduced; system and first words by Daniel Navarro Leiva; key, reading and translation by Tarruck Wheeler with Claude, CC BY 4.0 (issue #4799)'),
     dict(slug='figaro1880ga', label='G. A. in Le Figaro 1880', year='16 October 1880', footer_date='December 2026', y=1880.79, place='Paris', st='solved', stt='key from the ciphertext', title='G. A. in Le Figaro, 16 October 1880', blurb='A two-line personal notice signed G. A., in Roman numerals and Arabic figures. Arabic figures stand for a to j and Roman numerals for k to z: every one of the 25 signs gives <em>Rue de Monceau 67. Merci. O&ugrave; &eacute;crire ?</em> The rule was recovered from the notice alone; the notice is too short for a statistical test.', quote='&ldquo;Rue de Monceau 67. Merci. O&ugrave; &eacute;crire ?&rdquo;', rights='Le Figaro, Paris, 16 October 1880, via Gallica (BnF); crop and index by Didier M&uuml;ller; reading by Craig Vander Galien with AI agents (PR #1964)'),
     dict(slug='karlshamn1881', footer_date='December 2026', label='Notices in Karlshamn 1881&ndash;82', year='April 1881 and April 1882', y=1881.31, place='Karlshamn, Sweden', st='partial', stt='key recovered from the ciphertext alone, partial',
          title='Two coded notices in the weekly Karlshamn, 1881 and 1882',
@@ -4540,6 +4555,11 @@ PAGES = [
          blurb='Seven circulars of 1891&ndash;1895 in one Russian bigram key, No. 375, on a NARA roll that also holds the clerks&rsquo; clear copies of six of them. Andrei Aleksandrov posted the first table of the key (472 values, 19 November 2026); Brice Dudout&rsquo;s independent table adds the seventh letter and corrects five readings, which the maintainer checked on the frames. The two tables agree on 464 of 468 shared codes, but both come from the same clear copies, and the freeze date of the second rests on local files. The key is partial and no letter is claimed as read.',
          quote='&ldquo;&#1096;&#1080;&#1092;&#1088; 375&rdquo; written on frame 0732 &middot; 464 of 468 shared codes agree &middot; the one letter with no clear copy has 3 of 18 words sure',
          rights='National Archives (NARA), RG 64, M1486 roll 83 (public domain); tables by Andrei Aleksandrov and Brice Dudout'),
+    dict(slug='figaro1892geo', footer_date='December 2026', label='G&eacute;o in Le Figaro 1892&ndash;1894', year='27 November 1892 to 19 July 1894', y=1892.91, place='Paris', st='partial', stt='key from the ciphertext, partial',
+         title='The notices of G&eacute;o in Le Figaro, 1892&ndash;1894',
+         blurb='Fifty-one love notices by one writer, in page and word numbers of a small French dictionary that is not identified: a father who refuses, three visits to the archbishop, a farewell that did not last. 481 of 555 code words; many of them stand only once and were chosen by the sense. Contributed by Tarruck Wheeler.',
+         quote='&ldquo;Nos c&oelig;urs se martyrisent l&rsquo;un l&rsquo;autre sans motif.&rdquo;',
+         rights='Text only: Le Figaro, Paris, 1892&ndash;1894, in Didier M&uuml;ller&rsquo;s crops, linked, not reproduced; system and first words by Daniel Navarro Leiva; key, reading and translation by Tarruck Wheeler with Claude, CC BY 4.0 (issue #4792)'),
     dict(slug='figaro1893rmay', label='R. and May in Le Figaro 1893', year='11&ndash;15 May 1893', footer_date='December 2026', y=1893.36, place='Paris', st='partial', stt='printed code matched, in part',
          title='R. and May in Le Figaro, 11&ndash;15 May 1893',
          blurb='Five numbered personal notices in four-figure groups, written in F.-J. Sittler&rsquo;s printed <em>Dictionnaire abr&eacute;viatif chiffr&eacute;</em> (1879) with the first table numbered 26 and two of Sittler&rsquo;s own digit orders. R. sends May four love notes and explains how to answer in the paper; M. answers in English and French. 137 of 144 cipher words read as sense; seven stay doubtful, among them a twice-used <em>Vive l&rsquo;Empereur</em>.',
@@ -9082,6 +9102,7 @@ IMAGES['eckertsent1865'] = None
 IMAGES['athen1915'] = None
 IMAGES['alvarez1920'] = None
 IMAGES['ferreiragil1916'] = None
+IMAGES['figaro1879n5225'] = None
 IMAGES['figaro1890z'] = None
 IMAGES['weiden1918'] = None
 IMAGES['limantour1894'] = None
@@ -9165,6 +9186,7 @@ IMAGES['kassel1637'] = ('kassel1637_f58r.jpg', 'F. 58r, rows 1 to 13 and 38 to 5
 IMAGES['kassel1610'] = ('kassel1610_f69v.jpg', 'F. 69v: how to make oil of vitriol sweet', 'Universit&auml;tsbibliothek Kassel, 4&deg; Ms. chem. 31, f. 69v (image 142), via ORKA, Public Domain Mark 1.0')
 IMAGES['kassel1586'] = ('kassel1586_f39v.jpg', 'F. 39v: &ldquo;drei theil kopfer, ein theil &hellip;&rdquo;', 'Universit&auml;tsbibliothek Kassel, 4&deg; Ms. chem. 60[3,3, f. 39v (image 84), via ORKA, Public Domain Mark 1.0')
 IMAGES['egli1605'] = ('egli1605_f33v.jpg', 'F. 33v, the last lines, with three words in cipher', 'Universit&auml;tsbibliothek Kassel, 4&deg; Ms. chem. 58, f. 33v (image 70), via ORKA, Public Domain Mark 1.0')
+IMAGES['figaro1892geo'] = None
 IMAGES['figaro1893rmay'] = None
 IMAGES['follett1928'] = None
 IMAGES['evora1913'] = None
@@ -9223,5 +9245,7 @@ IMAGES['reyes1911'] = None
 IMAGES['carrillo1869'] = None
 IMAGES['ohiggins1823'] = None
 IMAGES['guerrero1920'] = None
+IMAGES['delaware95recipes'] = ('delaware95recipes_lead.jpg', 'A red heading and three lines of brown script; some words have marks above the letters p, s, t and q', 'University of Delaware Library, MSS 95, item 15, f. 17r, via OPenn (Public Domain Mark)')
+IMAGES['martinez1918'] = None
 IMAGES['reims1269'] = ('reims1269_catalogue.jpg', 'The cipher lines as printed in 1904', 'Catalogue g&eacute;n&eacute;ral des manuscrits des biblioth&egrave;ques publiques de France XXXIX (1904), p. 367, via the Internet Archive')
 IMAGES['moermann1726c'] = None
