@@ -3,5 +3,5 @@
 «Markús finna fýsti snót, Fryg-»
 gðar sinni vafinn, sú var kvinna um kvaðar mós
 kamba skini vafinn.
-# Signatures in the same alphabet: 42r 2.D.18 (D = the looped 2 of the 39v signature), image 79 2.2.18, 42v 2.2., 58v 2.2. and 1+1.1+1:
+# Signatures in the same alphabet: 42r 2.D.18 (D = the looped 2 of the signature on image 79), image 79 2.2.18, 42v 2.2., 58v 2.2. and 1+1.1+1:
 B. B. S. — B. B. S. — B. B. — B. B. — B. B.

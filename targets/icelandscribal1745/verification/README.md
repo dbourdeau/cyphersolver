@@ -20,9 +20,10 @@ A second agent recounted every note from the frozen files and recopied JS 61, Lb
   - the image column follows every listed alternative;
   - JS 61 has 50 signs;
   - the prior readings in the handrit.is records are credited.
-- The one difference from its figure (177/211 with context, 126/211 image) has two causes:
+- The differences from its figure (177/211 with context, 126/211 image) have three causes:
   - Lbs 2121 65r A row 18 is the staff of the Л before it (fresh capture without the cursor), so 26 signs and not 27.
-  - 115v 2.1 (u) counts in the proposed "sögubók".
+  - The same recapture shows 65r A sign 21 as a clear arch-foot staff (in every earlier capture the cursor covered it), so it is no longer image-doubtful: image 126 -> 127.
+  - 115v 2.1 (u) counts in the proposed "sögubók" (context, not image).
 - Final: 178 of 202 counted signs with context, 127 from the image alone.
 
 These checks are by agents of the same model and are not independent verification in the repository's sense; no person has checked the readings.

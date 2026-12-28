@@ -15,7 +15,7 @@ Seven documents in six manuscripts of Landsbókasafn Íslands, all seen on handr
 | Lbs 526 I-VI 8vo f. 137v | 1781, Jón Guðmundsson | standard runes | Jón Guðmund[s] son | 13/14 / 4 | 2/3 |
 | ÍB 25 8vo ff. 2v and 4v | [1850?], "[Jón Jónsson Borgfirðingur?]" | Greek letters + runes | ritaði Jón, Jóns son | 20/20 / 9 | 6/6 |
 | JS 61 4to f. 42r and signatures | 1849, Björn Björnsson í Görðum | number alphabet a=1 without j | the rest of a verse; B.B.S., B.B. | 50/50 / 36 | 23/23 |
-| Lbs 2121 4to f. 65r | 15 Nov 1745, Jón Steingrímsson | the manuscript's rune row (line A); Lbs 4858 Yraletr (line B) | Byrjuð þann fimtanda [n]ovembe[r]. Anno 1745. Jón Steing[r]í[m]sson | 39/47 / 31 | 3/7 |
+| Lbs 2121 4to f. 65r | 15 Nov 1745, Jón Steingrímsson | the manuscript's rune row (line A); Lbs 4858 Yraletr (line B) | Byrjuð þann fimtanda [n]ovembe[r]. Anno 1745. Jón Steing[r]í[+]msson (sign 12 extra) | 39/47 / 31 | 3/7 |
 | Lbs 2121 4to f. 115v | 1741-45, Jón Steingrímsson | the manuscript's rune row | Jón [S]tein[g]rím[ss]on á þe[ss]a [sögu]bók með rjettu o[g] hefur [h]ana [s]já[l]fur [s]krifað | 48/61 / 39 | 5/12 |
 | Lbs 1304 8vo f. 44r | 1821, Tómas Jónsson | Lbs 4858 Yraletr | Tóma[s] Jóns[son] | 8/10 / 8 | 0/2 |
 | ÍB 45 4to f. 348r | 1684, "[Styr Þorvaldsson]" | not found | not read | 0/8 / 0 | not counted |
@@ -107,7 +107,7 @@ So both are given.
   - Row 18 of the frozen transcription is the staff of the Л before it, not a sign. A fresh capture without the cursor and the blind copy both show this.
   - Reading: **byrjuð þann fimtanda [n]ouembe[r]**.
 - **65r line B:** `L þ M  R G C L M Z R L S N R R þ M`, then a faint 4-sign group.
-  - Key: Lbs 4858 Yraletr. Reading: **ion steing[r]í[m]sson**.
+  - Key: Lbs 4858 Yraletr. Reading: **ion steing[r]í[+]msson**: sign 10 stands for r but gives s, and sign 12 is an extra sign between í and m.
   - Sign 9 (Z, or T with a hooked foot) and sign 13 (N or Z) are doubtful.
   - Signs 10 and 12 give s and r where "grím" needs r and nothing: probably the writer's slip with the r↔s pair.
 - **115v:** 61 signs. Reading: **[J]ón [S]tein[g]rím[ss]on á þe[ss]a [..]ubók með rjettu o[g] hefur [h]ana [s]já[l]fur [s]krifað**, followed by a monogram (JS).

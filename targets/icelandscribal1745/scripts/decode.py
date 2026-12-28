@@ -101,7 +101,7 @@ def main():
     print('  ', decode_js61(' '.join(js[:3]).replace('— 2.D.18.', ''), tab))
     for r in rows:
         if r['note'] == 'JS61' and r['wit'] != '42r':
-            print('   signature', r['wit'], r['sign'], '->', ''.join(tab.get(x, '') for x in re.findall(r'\d+', r['sign'].replace('1+1', '2'))))
+            print('   signature', {'39v': 'image 79', '42v': 'image 85', '58v': 'image 117'}.get(r['wit'], r['wit']), r['sign'], '->', ''.join(tab.get(x, '') for x in re.findall(r'\d+', r['sign'].replace('1+1', '2'))))
 
     for line in ('A', 'B'):
         print('== Lbs 2121 4to 65r line', line, '(A: L2121 alphabet; B: YRALETR)')
