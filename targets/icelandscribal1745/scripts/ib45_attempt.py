@@ -29,8 +29,10 @@ tables['ramvillingar_js149'] = inv(ram)
 v908 = {'c':'a','d':'b','e':'e','f':'z','g':'f','h':'k','k':'h','l':'i','m':'n','n':'m','o':'þ','p':'q','q':'p','s':'s','u':'y','y':'u','þ':'o','æ':'æ'}
 tables['villuletur_lbs908'] = inv(v908)
 cribs = ['styr', 'stir', 'tyr', 'þorv', 'thorv', 'torv', 'sigur', 'bjorn', 'björn', 'grim', 'herra', 'anno']
-import gzip, json
-lex = {w for w in json.load(gzip.open(os.path.join(ROOT, 'lang', 'lexicons', 'is.json.gz'), 'rt', encoding='utf-8')) if len(w) >= 4}
+import sys; sys.path.insert(0, ROOT); sys.path.insert(0, os.path.join(ROOT, 'docs'))
+import _check_reading   # its lexicon('is'): lang/lexicons/is.json.gz if present, else built from lang/corpora/is-1830-1920.txt
+lex = {w for w in _check_reading.lexicon('is') if len(w) >= 4}
+if not lex: sys.exit('No Icelandic word list: first run  python -m lang.corpora is-1830-1920  from the repository root (NOTES.md).')
 hits = set()
 for tname, t in tables.items():
     for oname, order in orders.items():

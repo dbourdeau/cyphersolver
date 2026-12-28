@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Decode the Icelandic scribal cipher notes from the frozen transcription (transcription_main.tsv) with named tables.
+"""Decode the Icelandic scribal cipher notes from the frozen transcription (transcription.tsv) with named tables.
 
 Tables:
-  RUNES   standard later Icelandic rune row (blind_inputs/icelandic_rune_table.md; Jón Ólafsson's Runologia type)
+  RUNES   standard later Icelandic rune row (keys/runes_standard.md; Jón Ólafsson's Runologia type)
   GREEK   ordinary Greek letter values (Ι=i/j, ω=ó, ο=o, ν=n, σ=s), as used by Icelandic scribes (cf. Lbs 319 8vo)
-  YRALETR Lbs 4858 8vo f. 15v reciprocal table (read 27 Dec 2026, output/early_lanes_2026-12-27/lbs1977/NOTES.md)
+  YRALETR Lbs 4858 8vo f. 15v reciprocal table (keys/yraletr_lbs4858_15v.tsv; read 27 Dec 2026 from the handrit.is image, viewer image 29)
   NUM     number alphabet a=1 without j (a b c d e f g h i k l m n o p q r s t u v x y z = 1..24); variants tested in --variants
   L2121   the Lbs 2121 rune row: standard values, shape analogies and recovered values, each labelled by source (see L2121 below)
 Source row under each Lbs 2121 line: s=standard rune, a=shape analogy (both leaves), r=recovered (both leaves), 1=recovered in one passage only, c=crib only.
@@ -26,7 +26,7 @@ for i in range(0, len(_pairs), 2):
     YRALETR[a] = b; YRALETR[b] = a
 YRALETR['v'] = 'y'; YRALETR['j'] = 'l'
 
-# Lbs 2121 sign labels -> (value, source). Sources (after the independent check, CHECK.md, 28 Dec):
+# Lbs 2121 sign labels -> (value, source). Sources (after the independent check, verification/README.md, 28 Dec):
 #   'std'   = the value of that shape in the standard rune row (independent key)
 #   'ana2'  = value by analogy of shape with a standard rune, supported by non-crib words on BOTH leaves (65r A and 115v)
 #   'rec2'  = value recovered from non-crib words on BOTH leaves
@@ -137,11 +137,12 @@ def main():
         print('  ', row, '->', ''.join(YRALETR.get(c, '?') for c in row))
 
     if '--variants' in sys.argv:
-        import gzip, json
-        sys.path.insert(0, ROOT); from lang import lm
-        lex = set(json.load(gzip.open(os.path.join(ROOT, 'lang', 'lexicons', 'is.json.gz'), 'rt', encoding='utf-8')))
+        sys.path.insert(0, ROOT); sys.path.insert(0, os.path.join(ROOT, 'docs')); from lang import lm
+        import _check_reading   # its lexicon('is'): lang/lexicons/is.json.gz if present, else built from lang/corpora/is-1830-1920.txt
+        lex = set(_check_reading.lexicon('is'))
+        if not lex: sys.exit('No Icelandic word list: first run  python -m lang.corpora is-1830-1920  from the repository root (NOTES.md).')
         ice = lambda w: lm.norm(w.replace('d', 'ð'), 'early') in lex or lm.norm(w, 'early') in lex
-        print('== JS 61 number-alphabet variants: share of decoded words in the Icelandic word list (lang/lexicons/is.json.gz)')
+        print('== JS 61 number-alphabet variants: share of decoded words in the Icelandic word list (lang/sources.json is-1830-1920)')
         line = ' '.join(js[:3]).replace('— 2.D.18.', '')
         variants = {'a=1 no j': num_alpha(False), 'a=1 with j': num_alpha(True),
                     'Icelandic order a á b d ð e é f g h i í j k l m n o ó p r s t u ú v x y ý þ æ ö':

@@ -1,4 +1,4 @@
-# Main transcription (Claude Opus 5.5, 28 Dec 2026), from the screen captures in sources/raw/iceland_scribal_2026-12-28/ and sources/raw/lang_century_scan2_2026-12-27/.
+# Main transcription (Claude Opus 5.5, 28 Dec 2026), from screen captures (not committed) of the handrit.is page images named in profile.json (documents, transcription.source), myndir.handrit.is/file/Handrit.is/<shelfmark>/<image>/SECONDARY_DISPLAY.
 # Sign labels (shape names, not values) are used for the non-Latin signs so that decode.py maps them by a named table:
 #   STAFF=plain vertical staff; STAFF_BAR1L=staff with one short bar on the left; STAFF_BAR2L=staff with two short bars on the left (ᚮ-like);
 #   LAMBDA=staff with a stroke from upper/mid staff down-right to the baseline (ᚿ-like); LAMBDA_M=the same mirrored (stroke down-left);
@@ -9,7 +9,7 @@
 #   FEOH=staff with two branches rising right (ᚠ); PSI=Ψ (ᛘ); STAR6=six-armed star (staff crossed by an X); SEVEN=7-shape; SEVEN_BAR=7 with a cross-bar;
 #   ZIGZAG=step/zig-zag s (ᛋ); Latin capitals B, R, T, K as drawn.
 # Preferred reading first; alternatives the image allows after '|'. '?' = doubtful. '[...]' = damaged/lost. ':' = divider written by the scribe.
-# This file was written before decode.py was run. Note on process: while copying Lbs 2121 I recognised several words (Jón, Steingrímsson, skrifað) in my head; the sign shapes below were nonetheless copied from the image, and the blind copy by the helper agent (blind_out/) is the independent control.
+# This file was written before decode.py was run. Note on process: while copying Lbs 2121 I recognised several words (Jón, Steingrímsson, skrifað) in my head; the sign shapes below were nonetheless copied from the image, and the blind copy by the helper agent (verification/blind_*_copy.tsv) is the independent control.
 note	witness	line	pos	sign	alternatives	comment
 LBS526	137v	1	1	ᛁ	ᛏ?	first copy 27 Dec (lang_century_scan2 REPORT Part A), unchanged
 LBS526	137v	1	2	ᚮ	ᛂ	two strokes on the left of the staff

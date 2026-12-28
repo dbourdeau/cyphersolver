@@ -1,6 +1,6 @@
 # Lbs 2121 4to: sign inventory (blind copy, no decoding)
 
-Counts come from l2121_115v_copy.tsv (115v: 63 signs, plus 4 dividers and 1 doubtful trace at the torn edge) and l2121_65r_copy.tsv (65r: 50 signs, plus 1 doubtful trace). Signs that appear in two overlapping captures are counted once.
+Counts come from blind_l2121_115v_copy.tsv (115v: 63 signs, plus 4 dividers and 1 doubtful trace at the torn edge) and blind_l2121_65r_copy.tsv (65r: 50 signs, plus 1 doubtful trace). Signs that appear in two overlapping captures are counted once.
 
 | label | description | 115v | 65r | total |
 |---|---|---|---|---|

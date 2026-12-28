@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Strict recount of the Icelandic scribal notes (28 Dec 2026, after CHECK.md). One rule for every note.
+"""Strict recount of the Icelandic scribal notes (28 Dec 2026, after the independent check, verification/README.md). One rule for every note.
 N        signs (letters/numbers; dividers, clear words and monograms not counted)
 holes    lost, illegible, a key output that makes no word, or a writer's slip
 crib     value fixed only by the record's name in the same passage

@@ -1,6 +1,6 @@
 # icelandscribal1745: scribal cipher notes in Icelandic manuscripts on handrit.is, 1684-1849
 
-Status: read in part, open avenues. **178 of 202 signs** in the six counted documents (88.1%) by the strict count, **127 of 202** (62.9%) from the image alone.
+Status: read in part, open avenues. **178 of 202 signs** in the six counted documents (88.1%) by the strict count, **127 of 202** (62.9%) from the image alone. By cipher words, the unit the README's open-avenues tier names, the same six documents give **39 of 53** (73.6%), under its 80%: the tier is reached only with the sign as the unit. Whether signs may be the unit for these short name notes is put to the maintainer (#4594); if words are the unit, the status becomes *in progress*.
 
 Seven documents in six manuscripts of Landsbókasafn Íslands, all seen on handrit.is. Each is a short scribe's note written in cipher: a signature, a colophon, an owner's note, the end of a verse.
 
@@ -152,7 +152,7 @@ So both are given.
 - **ÍB 45 4to 348r stays in this target and is not counted.**
   - It belongs to the same kind as the others: a scribe's cipher note recorded on handrit.is.
   - It is a different manuscript and hand, and the oldest note (1684). But so is every document here, and we did not want to remove the one we could not read in order to raise the figure.
-  - Under the README's open-avenues tier, rule (2), a document under 60% is left out of the count, and the rest must reach 80%. The six others make 178 of 202 (88.1%), and none is under 60%. With ÍB 45 counted, the figure is 178 of 210 (84.8%), and the tier would fail on the 60% floor.
+  - Under the README's open-avenues tier, rule (2), a document under 60% is left out of the count, and the rest must reach 80%. By signs, the six others make 178 of 202 (88.1%), and none is under 60%. By words they make 39 of 53 (73.6%), under the 80%, and three of them (Lbs 2121 65r and 115v, Lbs 1304) are under 60%. With ÍB 45 counted, the figure is 178 of 210 (84.8%), and the tier would fail on the 60% floor.
 - **Lbs 319 8vo ff. 138v-139v** (Icelandic in Greek letters, 1790s) is a separate lead and is not in this target. The display images are too small for its cursive signs, and full-resolution scans are needed.
 - **Lbs 1977 8vo f. 30v** is catalogue entry 2583 and is not in this target.
 
@@ -232,12 +232,12 @@ Checked on 27-28 Dec 2026:
   - All images are handrit.is display images, 1271-2032 px wide, viewed in a browser; no full-resolution scan was seen.
   - No person has checked the transcriptions or the readings.
   - The blind copies and the recount are by agents of the same model. An agent that built none of the package checked the counts, and they were corrected to the strict figure (`verification/README.md`).
-- **The Icelandic word list** (`lang/lexicons/is.json.gz`) is new. It is built from seven Gutenberg books and four Internet Archive OCR volumes of 1830-1920, so it misses many verse and older words; the reading check scores these short texts poorly on it.
-- **The JS 61 key choice** is by fit among standard variants: 4 of 12 words in that list, against 1-2 of 12 for the other variants.
+- **The Icelandic word list** is not committed. Its recipe is the new source `is-1830-1920` in `lang/sources.json` (seven Gutenberg books and four Internet Archive OCR volumes of 1830-1920), so it misses many verse and older words. To build it: `python -m lang.corpora is-1830-1920` from the repository root; `docs/_check_reading.py` (and `scripts/decode.py --variants`, `scripts/ib45_attempt.py`) then build `lang/lexicons/is.json.gz` on first use (19,553 words; corpus SHA-256 50926275…4a9b90 on 28 Dec 2026). Without it the reading check gives the same verdicts and the same summary line, but names the Icelandic texts as Swedish, German or Italian.
+- **The JS 61 key choice** is by fit among standard variants: 5 of 12 words in that list, against 0-2 of 12 for the other variants (`scripts/decode.py --variants`; 4 and 1-2 were given here before a rerun on 28 Dec 2026).
 
 ## Files and tools
-- `transcription.tsv` and `transcription_ib45.tsv` are the frozen transcriptions (SHA-256 a407f44f… and 593b843f…, written before decoding).
+- `transcription.tsv` and `transcription_ib45.tsv` are the frozen transcriptions (SHA-256 a407f44f… and 593b843f…, written before decoding). On 28 Dec 2026, after the review of #4594, only their first comment line, which named local capture folders, was changed to cite the handrit.is images; the frozen bytes are those of commit 271a43bdad2.
 - `scripts/decode.py` decodes every note with the named tables; `--variants` compares the number-alphabet variants.
 - `scripts/recount.py` gives the strict counts.
 - `scripts/ib45_attempt.py` runs the ÍB 45 search, with its output in `verification/`.
-- Python 3; no other software. The work was done by Andrew Beling with AI agents.
+- Python 3; no other software. `decode.py --variants` and `ib45_attempt.py` also need the Icelandic word list (above). The work was done by Andrew Beling with AI agents.

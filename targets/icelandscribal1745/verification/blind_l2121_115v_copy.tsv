@@ -1,5 +1,5 @@
-# Lbs 2121 4to f. 115v: blind copy, COPY ONLY (no decoding). Inputs: blind_inputs/L2121_115v_line1/2/3.png. x = pixel position in the input image (2904 px wide).
-# Labels are defined in l2121_sign_inventory.md. The same label means I judge the shapes identical.
+# Lbs 2121 4to f. 115v: blind copy, COPY ONLY (no decoding). Inputs: three line crops (not committed) of https://myndir.handrit.is/file/Handrit.is/Lbs%202121%204to/231/SECONDARY_DISPLAY. x = pixel position in the crop (2904 px wide).
+# Labels are defined in blind_l2121_sign_inventory.md. The same label means I judge the shapes identical.
 # Seam: no repeated sign is visible at about 45% (x ~1300) on any line. Signs at the seam: 1.11 I., 2.9 I. and 3.9 ⋔. On line 2 a pixel discontinuity runs through 2.9 at x=1320, and its staff looks doubled: the two captures overlap there, and I count it once. Line 1 has a sharp pixel discontinuity at x~1662 (in 1.14). 1.13 and 1.14 are two adjacent ◇f signs; their diamonds differ in size, so I count them as two signs, not one sign shown twice. Possible seam duplicate: flagged.
 id	x	label	shape	alternatives / notes	confidence
 1.1	73	I	plain staff, faint, at the left edge	may be the remains of a damaged sign	low
