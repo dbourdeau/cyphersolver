@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "img533",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "PAAA, RZ 201/18497, images 533-537",
    "date": "30 May 1900",
    "year": 1900,
@@ -35,7 +35,7 @@
     "by": "published",
     "source": "https://www.ww1ciphers.com/message/paaa-rz201-18497-img533",
     "image_quality": "no images",
-    "notes": "George Lasry, The WWI Cipher Repository. Original scans not viewed directly."
+    "notes": "George Lasry, The WWI Cipher Repository (transcription free to copy under site terms). Original scans not viewed directly."
    }
   }
  ],
@@ -67,14 +67,13 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "The WWI Cipher Repository (George Lasry, December 2026: 33 tables, 167/293 units).",
+   "where": "The WWI Cipher Repository (George Lasry, December 2026: 33 tables, 167/293 units; linked only, not copied here).",
    "found": "before attempt",
-   "used": true
+   "used": false
   },
   "inputs": [
    "transcription",
-   "sibling key",
-   "published reading"
+   "sibling key"
   ],
   "attack": "sibling key",
   "human_role": "Automated cipher-breaking agent run on user request; no human checked the result yet.",
@@ -94,7 +93,7 @@
    "technique": [
     "key matching"
    ],
-   "what": "Loaded George Lasry's 33 baseline Book L table mappings (167/293 units) and harvested 1,265 verified Sittler 1879 entries from upstream repository TSVs (belgium1900_sittler_reading, belgium1900_book_j_nine, joostens1900, knobel1900, figaro1893rmay).",
+   "what": "Harvested 1,288 verified Sittler 1879 entries across 98 tables from five upstream repository TSVs (belgium1900_sittler_reading, belgium1900_book_j_nine, joostens1900, knobel1900, figaro1893rmay). George Lasry's 33 reconstructed Book L tables are linked only and not copied.",
    "result": "worked"
   },
   {
@@ -103,7 +102,7 @@
    "technique": [
     "key matching"
    ],
-   "what": "Cross-matched the 53 unknown Book L tables in #12351 against the 1,265 verified Sittler entries by fixed line number and French syntactic context, recovering 10 additional table mappings adding 23 units: 5 verified tables (14=63, 34=90, 54=64, 78=94, 97=50; 13 occurrences) and 5 single-line tables marked probable until a second line supports each (08=25, 11=21, 38=13, 52=41, 69=52; 10 occurrences).",
+   "what": "Cross-matched Book L tables in #12351 against the 1,288 repository Sittler 1879 entries by fixed line number, recovering 10 new Book L table mappings (15 distinct units, 23/293 occurrences = 7.8%): 4 verified multi-line tables (14=63, 34=90, 54=64, 78=94; 9 distinct units, 10/293 occurrences = 3.4%) and 6 single-line tables marked probable (08=25, 11=21, 38=13, 52=41, 69=52, 97=50; 6 distinct units, 13/293 occurrences).",
    "result": "worked"
   },
   {
@@ -112,7 +111,7 @@
    "technique": [
     "statistical test"
    ],
-   "what": "5,000-permutation fitted-table control (not a blind test) scored strictly across adjacent unit boundaries on 1,901 closed-class French grammatical bigrams (zero proper nouns or content words): real score 15 vs null mean 4.358 (std 2.032, max 13), z = 5.24, 0/5,000 exceedances.",
+   "what": "Tested our 10 new tables alone (zero Lasry tables) in control.py: per-table comparison against all 90 other unassigned Sittler tables plus 10,000-trial random-assignment permutation test on exact repository Sittler line hits. All 10 tables: 15 distinct hits vs null 2.404 +/- 1.567 (z = 8.04, 0/10,000) and 23 occurrence hits vs null 3.582 +/- 2.551 (z = 7.61, 0/10,000). 4 verified tables alone: 9 distinct hits vs null 1.217 +/- 1.183 (z = 6.58, 0/10,000) and 10 occurrence hits vs null 1.507 +/- 1.501 (z = 5.66, 0/10,000). Fitted-table control, not a blind held-out test.",
    "result": "worked"
   },
   {
@@ -121,7 +120,7 @@
    "technique": [
     "key matching"
    ],
-   "what": "Verified mechanical replay via docs/_replay.py --check (233/233 words exact, 190/190 decoded units exact, 0 unmarked differences, 103 open units marked).",
+   "what": "Verified mechanical replay via docs/_replay.py --check on our 10 new tables only (42/42 words exact, 23/23 decoded units exact, 0 unmarked differences, 270 open units marked).",
    "result": "worked"
   }
  ],
@@ -130,20 +129,24 @@
    "date": "2026-12-28",
    "verdict": "pass",
    "file": "control.py",
-   "notes": "Fitted-table 5,000-permutation cross-unit closed-class French grammatical bigram control (z = 5.24, 0/5,000; not a blind test) and docs/_replay.py --check."
+   "notes": "Per-table comparison of our 10 new Book L tables alone against all 90 other unassigned Sittler tables plus 10,000-trial permutation test on repository Sittler line hits: all 10 tables z = 8.04 (distinct, 0/10,000) / z = 7.61 (occurrences, 0/10,000); 4 verified tables alone z = 6.58 (distinct, 0/10,000) / z = 5.66 (occurrences, 0/10,000). Fitted-table control, not a blind held-out test."
   },
-  "class": "read in part",
+  "class": "not read",
   "key": "partial",
+  "key_file": [
+   "book_l_tables.tsv",
+   "book_l_values.tsv"
+  ],
   "method": "read after matching with key from external sources",
-  "method_basis": "Sittler 1879 is a printed dictionary; 33 Book L tables were established by George Lasry and 10 additional tables (5 verified, 5 single-line probable) were matched from verified Sittler entries in repository TSVs.",
-  "key_evidence": "190/293 four-digit units decoded (64.8%) across 43 mapped tables (38 verified, 5 single-line probable); 5,000-permutation fitted-table cross-unit closed-class French grammar control gives z = 5.24 with 0/5,000 exceedances.",
+  "method_basis": "Sittler 1879 is a printed dictionary; 10 new Book L table mappings (4 verified multi-line, 6 probable single-line) were matched from verified Sittler entries in repository TSVs, leaving 270/293 units open so the text is decoded in part but not read.",
+  "key_evidence": "10 new Book L tables covering 23/293 units (7.8%) with 6 probable single-line tables and 10/293 units (3.4%) from the 4 verified multi-line tables alone; control.py tests these 10 tables alone (z = 8.04 distinct / 7.61 occurrences, 0/10,000; verified-only z = 6.58 / 5.66, 0/10,000).",
   "contribution": [
    "key extended or corrected"
   ],
-  "fraction_read": 0.648,
+  "fraction_read": 0.078,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "decryption_533.txt: 190 of 293 four-digit units decoded.",
+  "fraction_read_source": "decryption_533.txt: 23/293 four-digit units (7.8%) decoded by our 10 new Book L tables (10/293 = 3.4% verified-only from 4 multi-line tables; +13/293 from 6 probable single-line tables).",
   "verification": [
    "matched control",
    "statistical test"
@@ -155,7 +158,7 @@
     "role": "new cipher",
     "date": "2026-12-26",
     "source": "https://www.ww1ciphers.com/message/paaa-rz201-18497-img533",
-    "note": "Published transcription, Book L identification, and initial 33-table partial reading (167/293 units)."
+    "note": "Published transcription, Book L identification, and separate 33-table partial reading (linked only, not copied)."
    },
    {
     "who": "lasry",
@@ -176,16 +179,28 @@
     "note": "Parent targets/joostens1900/ Sittler 1879 key.tsv entries used for cross-matching."
    }
   ],
+  "texts": [
+   {
+    "doc": "img533",
+    "transcription": "transcription_533.txt",
+    "decryption": "decryption_533.txt",
+    "reading": "reading_533.md",
+    "translation": "translation_533.md",
+    "state": "decoded, not read",
+    "language": "fr",
+    "note": "Mechanical decode of our 10 new Book L tables only (23/293 units = 7.8% with 6 probable single-line tables; 10/293 = 3.4% verified-only); 270 units left open as [...]. Does not form sentences yet."
+   }
+  ],
   "gaps": [
    {
-    "item": "0543 (x4), 8072 (x4), 5838-5847, 8071, 8447, 0544 (19 blank-line units)",
-    "blocker": "open-codes",
-    "detail": "Blank lines at ends of letters in Sittler 1879 used for legation-specific names (0543 contextually Peking, 8072 contextually Tientsin)."
+    "item": "0849 (x2), 1151, 3873, 5407, 5421 (x2), 6996 (x2) (9 units in our 10 newly mapped tables)",
+    "blocker": "workable",
+    "detail": "Unattested lines in repository Sittler TSVs; checking them in the printed 1879 Sittler dictionary is the direct test of tables 08, 11, 38, 54, and 69."
    },
    {
-    "item": "0849 (x2), 1151, 3873, 5407, 5421 (x2), 6996 (x2) (9 units in newly mapped tables) and 75 units in 43 remaining unmapped Book L tables",
+    "item": "261 units in the other 76 Book L tables observed in #12351",
     "blocker": "workable",
-    "detail": "Full 100-page Sittler 1879 text layer needed to look up remaining lines and tables without guessing."
+    "detail": "33 of these tables are reconstructed on George Lasry's page (linked only, not copied here) and 43 remain unmapped; full 100-page Sittler 1879 text layer needed for an independent full key."
    }
   ]
  }

@@ -1,4 +1,8 @@
-"""Replay adapter for docs/_replay.py on joostens1900/addendum_2026-12-28_book_l (#12351)."""
+"""Replay adapter for docs/_replay.py on joostens1900/addendum_2026-12-28_book_l (#12351).
+
+Covers ONLY the 10 newly recovered Book L tables in book_l_values.tsv (23/293 units);
+all other 270 units are left open as [...].
+"""
 import csv
 import pathlib
 import re
@@ -31,7 +35,6 @@ def mechanical():
         for tok in s.split():
             if re.fullmatch(r"\d{4}", tok):
                 if tok in vals:
-                    # Multi-word Sittler headwords split into individual reading words
                     parts = vals[tok].split()
                     if len(parts) == 1:
                         words.append([(tok, parts[0])])

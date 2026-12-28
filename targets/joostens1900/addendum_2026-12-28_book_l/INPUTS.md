@@ -1,7 +1,7 @@
 # Inputs for joostens1900/addendum_2026-12-28_book_l (Catalogue #12351)
 
-- **Ciphertext transcription and 33 baseline Book L table mappings**: George Lasry, *The WWI Cipher Repository*, `https://www.ww1ciphers.com/message/paaa-rz201-18497-img533` (checked 2026-12-28). Original archival manuscript: Politisches Archiv des Auswärtigen Amts (PAAA), RZ 201/18497, images 533–537 (not viewed directly; worked from George Lasry's published transcription).
-- **Verified Sittler 1879 dictionary entries used to recover 10 additional Book L tables** (no external guesses):
+- **Ciphertext transcription**: George Lasry, *The WWI Cipher Repository*, `https://www.ww1ciphers.com/message/paaa-rz201-18497-img533` (checked 2026-12-28). Original archival manuscript: Politisches Archiv des Auswärtigen Amts (PAAA), RZ 201/18497, images 533–537 (not viewed directly; worked from George Lasry's published transcription, which is free to copy under his site terms). George Lasry's 33 reconstructed Book L tables and partial decryption are **not** copied here; see his page above for them.
+- **Verified Sittler 1879 dictionary entries in this repository used to recover 10 new Book L tables** (no external guesses):
   - `research/belgium1900_sittler_reading/book_places.tsv` (Brice Dudout)
   - `research/belgium1900_book_j_nine/book_places.tsv` (Brice Dudout)
   - `targets/joostens1900/key.tsv` (`minimumnz`, PR #4418)
