@@ -1,0 +1,149 @@
+{
+ "schema_version": 1,
+ "target": "abbadie59",
+ "title": "A note written backwards: the opening of the Life of Macarius, Paris, BnF, Éthiopien d'Abbadie 59",
+ "documents": [
+  {
+   "id": "a",
+   "shelfmark": "Paris, BnF, Éthiopien d'Abbadie 59, first page of the text (Gallica view 5)",
+   "date": "undated; in a 15th-century book",
+   "year": "unknown",
+   "country": "Ethiopia",
+   "route": "none (note in a book)",
+   "language": "Ge'ez",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate paragraph"
+    ],
+    "source": "the opening of the book, in the column above the note"
+   },
+   "length": {
+    "tokens": 33,
+    "distinct": 19,
+    "unit": "symbols",
+    "measured": true,
+    "file": "signs.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica btv1b100884152, view 5, black and white",
+    "image_quality": "fair",
+    "notes": "Four signs smudged."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "symbol_kind": "letters",
+  "distinct_symbols": 19,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "none",
+  "summary": "Ge'ez written from right to left instead of left to right, line by line, many vowel marks left out."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Chaîne 1912, no. 59, does not mention the note.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Daniel Bourdeau asked for unsolved Coptic ciphertexts and other very old finds; the work was done by Claude.",
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28",
+  "tools": [
+   "Gallica images",
+   "Python"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "access",
+   "what": "Found by looking through the first leaves of about 200 Ethiopic books of the BnF.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "reading",
+   "what": "Read from the right: \"In the name of the Father ... one God. This ...\" The last six signs were misread as a name, Dawit.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Set beside the opening of the book in the column above: 33 signs in both, the same consonant at every place. The end is \"story of his life\".",
+   "result": "worked"
+  }
+ ],
+ "outcome": {"validation": {"date": "2026-12-28", "verdict": "not applicable", "notes": "A plain reversal has no key to fit; the text is confirmed by the same words in ordinary writing on the same page."}, 
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "first_break": true,
+  "method_basis": "The direction was seen from the note itself; the last six signs came right by comparison with the opening of the book on the same page.",
+  "key_evidence": "33 of 33 consonants agree with the opening of the book.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "independent clear copy"
+  ],
+  "credits": [],
+  "texts": [
+   {
+    "doc": "a",
+    "label": "the note at the foot of the page",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.txt",
+    "translation": "translation.txt",
+    "language": "gez",
+    "state": "read",
+    "cipher_words": 10,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "The opening words of the book.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.6, the session that made the reading; not a person",
+     "date": "2026-12-28",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "The same words stand in ordinary writing on the same page."
+    }
+   }
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "33 of 33 signs; decode.py.",
+  "gaps": [],
+  "key_file": "key.txt"
+ }
+}

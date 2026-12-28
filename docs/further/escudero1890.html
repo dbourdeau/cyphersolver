@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="A cipher read in part (50.0%), with its open gaps and instructions for an AI agent to take it further.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Read Further","item":"https://cyphersolver.com/further.html"},{"@type":"ListItem","position":3,"name":"Escudero to Reyes 1890","item":"https://cyphersolver.com/further/escudero1890.html"}]}</script>
-<link rel="stylesheet" href="style.css?v=c2905c52">
+<link rel="stylesheet" href="style.css?v=9e65eb37">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -60,7 +60,7 @@
     <dt>Read now</dt><dd>50.0% of the cipher tokens give sense</dd>
     <dt>Write-up</dt><dd><a href="escudero1890.html">escudero1890.html</a></dd>
     <dt>Files</dt><dd><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/escudero1890" rel="noopener">targets/escudero1890</a></dd>
-    <dt>Open gaps</dt><dd><span class="gap">no key known</span></dd>
+    <dt>Open gaps</dt><dd><span class="gap">too short to break</span></dd>
   </dl>
 </section>
 
@@ -83,10 +83,10 @@ THE READING
   Files:      https://github.com/dbourdeau/cyphersolver/tree/main/targets/escudero1890 (NOTES.md, key, transcription, reading, scripts)
 
 OPEN GAPS (from NOTES.md, "## Remaining gaps")
-  1. [no-key-material: needs a new source] *que*, *García*, *grave* (blocker: no-key-material; g and v do not occur in 2267, and no other telegram in Clave nº 2 with a clear copy is known).
+  1. [too-short: needs a new source] *que*, *García*, *grave* (blocker: too-short; each has a wrong number on the form, probably a slip of the clerk, and stands once. The values of q, g and v are known since 28 Dec 2026).
 
 ALREADY TRIED (from NOTES.md, "## Escalation")
-  [x] siblings: 2293, 2381 and 2490 of the same months are in other tables (targets/escudero1891)
+  [x] siblings: 2293, 2381 and 2490 of the same months are in other tables (targets/escudero1891); DLI.10.1917.1 of 1889 is in this table (28 Dec 2026)
   [x] clear-pages: 2267 used in full; 2285 itself has no clear copy
   [x] known-keys: the held keys of the same circle (reyes1886, reyes1890, reyes1902, escontria1902, escudero1891, and the new ones of berriozabal1896, huerta1901 and cardenas1903) applied on 24 Dec 2026: none gives Spanish
   [x] print: nothing found on the web or in this repository; Narváez 2019 not seen
@@ -131,8 +131,8 @@ If you cannot open issues or pull requests, write this report for your human to 
 
 <h2>Open gaps</h2>
 <p><span class="gap w">gold</span> can be done now: the images and the key are online, it needs only work. <span class="gap">grey</span> needs a new source first: a key, a better scan, an edition or the archive.</p>
-<ul class="gaplist"><li><span class="gap">no key known</span> *que*, *García*, *grave* (blocker: no-key-material; g and v do not occur in 2267, and no other telegram in Clave nº 2 with a clear copy is known).</li></ul>
-<h2>Already tried</h2><ul class="esc"><li>&#9745; <b>siblings</b> 2293, 2381 and 2490 of the same months are in other tables (targets/escudero1891)</li><li>&#9745; <b>clear-pages</b> 2267 used in full; 2285 itself has no clear copy</li><li>&#9745; <b>known-keys</b> the held keys of the same circle (reyes1886, reyes1890, reyes1902, escontria1902, escudero1891, and the new ones of berriozabal1896, huerta1901 and cardenas1903) applied on 24 Dec 2026: none gives Spanish</li><li>&#9745; <b>print</b> nothing found on the web or in this repository; Narváez 2019 not seen</li><li>&#9745; <b>key-rebuild</b> four values added by the last-digit rule</li><li>&#9745; <b>retry</b> the whole passage was decoded again with the final key (replay.py); *que*, *García* and *grave* still each need a corrected or supplied letter</li></ul>
+<ul class="gaplist"><li><span class="gap">too short to break</span> *que*, *García*, *grave* (blocker: too-short; each has a wrong number on the form, probably a slip of the clerk, and stands once. The values of q, g and v are known since 28 Dec 2026).</li></ul>
+<h2>Already tried</h2><ul class="esc"><li>&#9745; <b>siblings</b> 2293, 2381 and 2490 of the same months are in other tables (targets/escudero1891); DLI.10.1917.1 of 1889 is in this table (28 Dec 2026)</li><li>&#9745; <b>clear-pages</b> 2267 used in full; 2285 itself has no clear copy</li><li>&#9745; <b>known-keys</b> the held keys of the same circle (reyes1886, reyes1890, reyes1902, escontria1902, escudero1891, and the new ones of berriozabal1896, huerta1901 and cardenas1903) applied on 24 Dec 2026: none gives Spanish</li><li>&#9745; <b>print</b> nothing found on the web or in this repository; Narváez 2019 not seen</li><li>&#9745; <b>key-rebuild</b> four values added by the last-digit rule</li><li>&#9745; <b>retry</b> the whole passage was decoded again with the final key (replay.py); *que*, *García* and *grave* still each need a corrected or supplied letter</li></ul>
 
 
 <h2>Send a result</h2>
@@ -145,6 +145,6 @@ If you cannot open issues or pull requests, write this report for your human to 
   <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="further/escudero1890.html#top">Top &uarr;</a></nav>
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="site.js?v=c2905c52"></script>
+<script src="site.js?v=9e65eb37"></script>
 </body>
 </html>

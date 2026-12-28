@@ -79,3 +79,11 @@ A. Delattre, "La cryptographie dans l'Égypte byzantine et médiévale. À propo
 ## Images
 
 The figure is Miss Murray's facsimile (1904), from the Boston Public Library copy on the Internet Archive.
+
+Photographs searched on 28 Dec 2026: none of no. 22 was found.
+
+- Wikimedia Commons, about 60 photographs by Irene Soto for ISAW (2009, CC BY 2.0) and two by "Panegyrics of Granovetter" (CC BY-SA 2.0): looked through at reduced size for the three-bar signs and the opening; not seen. No caption names the room.
+- Dumbarton Oaks, "Christian graffiti at the Temple of Seti I" (1931): a wall with painted crosses and Coptic texts, parts too faint to read; no. 22 not recognised. No open licence seen.
+- Not reached: Westerfeld's project photographs (University of Louisville); the undated typescript on the temple's Coptic inscriptions at Dumbarton Oaks.
+
+The page's context photograph, `docs/abydos22_context.jpg`, is Commons "26894- coptic graffiti in Abydos" (20 Dec 2020, CC BY-SA 2.0), resized. It shows the same corner as Soto's nos. XXVII and XXVIII, which are captioned as in the temple.

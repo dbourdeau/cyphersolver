@@ -1,0 +1,84 @@
+{
+  "catalogue_id": 7225,
+  "target": "figaro1899jul01",
+  "key": "Caesar shift -5 (cipher c -> plain (c - 5) mod 26)",
+  "external_model": "lang/cache/fr-modern.o4.ns.npy (order-4 French char LM, no spaces)",
+  "full_38_letters": {
+    "length": 38,
+    "plaintext_continuous": "trinqddtesddqrestddabruxseritutvoirtem",
+    "observed_fr4_per_4g": -4.722097,
+    "rank_among_26_shifts": 1,
+    "second_best_shift": {
+      "shift": 11,
+      "score": -6.524443,
+      "gap": 1.802346
+    },
+    "ctrl_1a_shuffled_ct_fixed_shift5": {
+      "n": 5000,
+      "mean": -6.530894,
+      "sd": 0.567104,
+      "max": -4.225285,
+      "exceedances": 3,
+      "z": 3.19,
+      "p_upper_bound": 0.0008
+    },
+    "ctrl_1b_random_mono_keys": {
+      "n": 5000,
+      "mean": -8.149869,
+      "sd": 0.879375,
+      "max": -5.015161,
+      "exceedances": 0,
+      "z": 3.898,
+      "p_upper_bound": 0.0002
+    },
+    "ctrl_1c_shuffled_ct_max_26_shifts": {
+      "n": 5000,
+      "mean": -6.142126,
+      "sd": 0.429302,
+      "max": -4.573851,
+      "exceedances": 6,
+      "z": 3.308,
+      "p_upper_bound": 0.0014
+    }
+  },
+  "excluding_ii_32_letters": {
+    "length": 32,
+    "plaintext_continuous": "trinqtesqrestabruxseritutvoirtem",
+    "observed_fr4_per_4g": -3.844878,
+    "rank_among_26_shifts": 1,
+    "second_best_shift": {
+      "shift": 24,
+      "score": -6.168532,
+      "gap": 2.323654
+    },
+    "ctrl_1a_shuffled_ct_fixed_shift5": {
+      "n": 5000,
+      "mean": -6.242319,
+      "sd": 0.690565,
+      "max": -3.620944,
+      "exceedances": 1,
+      "z": 3.472,
+      "p_upper_bound": 0.0004
+    },
+    "ctrl_1b_random_mono_keys": {
+      "n": 5000,
+      "mean": -8.115108,
+      "sd": 0.981385,
+      "max": -4.519579,
+      "exceedances": 0,
+      "z": 4.351,
+      "p_upper_bound": 0.0002
+    },
+    "ctrl_1c_shuffled_ct_max_26_shifts": {
+      "n": 5000,
+      "mean": -6.052566,
+      "sd": 0.522842,
+      "max": -3.900129,
+      "exceedances": 0,
+      "z": 4.222,
+      "p_upper_bound": 0.0002
+    }
+  },
+  "verdict": "pass",
+  "elapsed_seconds": 3.79
+}

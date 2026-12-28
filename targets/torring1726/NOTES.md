@@ -48,6 +48,8 @@ The glosses are French and the key is written in German where the code was first
 
 Grades: A three glossed places or more, B one or two, C blurred or disputed, D from the context.
 
+**Values carried over on 28 December 2026.** 72 is *ss*, grade A: other pages of this volume have "ss" above it at five places and Wien 160 once; "s" in *am-ba-s-a-de* (091 left) is the one place against (`moermann1725b`, PR #4510). 558 *frau*, grade A (`moermann1726d`, PR #4433); it does not stand here.
+
 ## Effect on the other volumes
 
 These folders are open pull requests and are not changed here.

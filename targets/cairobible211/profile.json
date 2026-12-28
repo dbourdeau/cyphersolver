@@ -1,0 +1,170 @@
+{
+ "schema_version": 1,
+ "target": "cairobible211",
+ "title": "A cipher prayer for the calligrapher Petros in a Bohairic-Arabic Apocalypse, Cairo, Patriarchate, Bible 211, 1381/2",
+ "documents": [
+  {
+   "id": "a",
+   "shelfmark": "Cairo, Coptic Orthodox Patriarchate, Bible 211, f. 113b",
+   "date": "A.M. 1098 = 1381/2",
+   "year": 1381,
+   "country": "Egypt",
+   "route": "none (note in a book)",
+   "language": "Coptic (Bohairic)",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": ""
+   },
+   "length": {
+    "tokens": 11,
+    "distinct": 7,
+    "unit": "symbols",
+    "measured": true,
+    "file": "signs_only.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Internet Archive, COP17-5, n199 (microfilm)",
+    "image_quality": "good",
+    "notes": "The first sign is one figure for ⲫϯ, not enciphered."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "symbol_kind": "letters",
+  "distinct_symbols": 7,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "summary": "The usual Coptic numeral cipher: the letters of each row of nine numeral letters change places in reverse order; ⲛ is written as strokes.",
+  "notes": ""
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "Macomber's inventory has the scribe and the date of this page, not the cipher line.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "published key",
+  "human_role": "Daniel Bourdeau asked for unsolved Coptic ciphertexts and other very old finds; the work was done by Claude.",
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28",
+  "tools": [
+   "Internet Archive images",
+   "Python"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "access",
+   "what": "Found in a search of the inside pages of Coptic books of the Patriarchate on the Internet Archive.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "An opening figure and ten cipher signs read from the film.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "reading",
+   "technique": [
+    "other"
+   ],
+   "what": "Read with the usual Coptic numeral cipher.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "literature search",
+   "what": "Macomber's inventory, Horner volumes I and III, one web search: no notice of the line.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "what": "A second model instance read the line from the photograph on its own, with the same text; a review of the page found the sister book of 1375 by the same scribe.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read with known key",
+  "first_break": true,
+  "method_basis": "The usual Coptic numeral cipher is long known and was applied without change.",
+  "key_evidence": "Every sign fits; the text is a set phrase that also stands in other scribes' notes.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "historical consistency"
+  ],
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "The scribes' own table; written out in Copte 77, f. 207r."
+   }
+  ],
+  "key_file": "key.txt",
+  "texts": [
+   {
+    "doc": "a",
+    "label": "Bible 211, f. 113b, the cipher line",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.txt",
+    "translation": "translation.txt",
+    "language": "cop",
+    "state": "read",
+    "cipher_words": 4,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "God have mercy on him, amen: a prayer for the scribe Petros.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.6, the session that made the reading; not a person",
+     "date": "2026-12-28",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "The first figure as ⲫϯ is our interpretation. The same sentence stands in cipher in a Gospel book of 1327 (Horner I, p. lxxi)."
+    }
+   }
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "decode.py: 11 of 11 signs (the opening figure and ten cipher signs).",
+  "gaps": []
+ }
+}

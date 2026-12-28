@@ -10,7 +10,7 @@ Voynich manuscript. This folder vets that list, records what was read and what w
 | Paris, BnF, **Français 3014 f. 80r-v** | 5 Mar 1530 | 1,870 signs | yes | **Read in full** with our own key. It is the sender's copy of the letter in `targets/joachim1530`, with the page of cipher that the later copy leaves out: 404 of 423 words sure (95.5%). No earlier reading found. |
 | Heidelberg, **Cod. Pal. germ. 844 f. 11r** | 16th c. | 33 signs | yes | **Already read** in `targets/heidelberg844` (Tarruck Wheeler, issue #3598). Read again here before that folder was opened: six of seven words the same. All 33 signs now compared with the scan. The name *Mentzer* stays a hole. |
 | Karlsruhe, **Cod. Donaueschingen 77 p. 247** | about 1470 | 7 signs | hidden, not cipher in the strict sense | **Read: CRISPVS**, in turned and mirrored capitals, probably the scribe's name. New: `targets/donaueschingen77`. |
-| Munich, **Cod. graec. 253 f. 110r** | 1435-38 | 9 signs, not 12 | probably | **Not read, too short.** Lead 12974. The three large signs repeat the last three of the row. At most one sign repeats. New: `targets/graec253`. |
+| Munich, **Cod. graec. 253 f. 110r** | 1435-38 | 9 signs, not 12 | probably | **Not read, too short.** Lead 13101. The three large signs repeat the last three of the row. At most one sign repeats. New: `targets/graec253`. |
 | Karlsruhe, **Lichtenthal 77 f. 246v** | 15th c. | 2 lines, 16 words | yes | **Already in the repository** (`targets/lichtenthal77`, Luca Di Santo, issue #3486). Line 2 agrees. Line 1, *du liebest mir und dir ein ander*, as he proposed it, was tested with controls and is probable: 13 of 16 words sure. |
 | Marburg, **Ms. 22, slip at f. 106v** | 15th c. | 54 words | yes | **Already read** in `targets/marburg22` (Luca Di Santo, issue #3457), 52 of 54 words. The slip was read again here and agrees. For the open word `tzkknfn` a woman's surname in *-nen* is possible; still a hole. |
 | Munich, **Clm 14443 f. 88v** | early 1430s by its names | 15 signs | a key, no message | See "A key of Ludovico de Cavallis" below. |
@@ -18,12 +18,12 @@ Voynich manuscript. This folder vets that list, records what was read and what w
 | Munich, **Cgm 617**, front pastedown | 1461 | 2 entries | yes, by its record | Already catalogue 11872. Page not seen. |
 | Wolfenbüttel, **404.8 (27) Novi** | 15th c. | 2 sentences | yes, by its record | Already in the catalogue. |
 | Berlin, **Fragm. var. 575** | undated | 2 leaves | unknown script | Already catalogue 2173. Not online. |
-| Koblenz, **Best. 701 Nr. 216**, front cover | 14th c. parchment | grid of 36 by 36 letters | table, probably | Lead 12975. The online scan (226 images) leaves out the covers. The repeated *bdiz* in the printed description looks like a table, not a message; not proved. |
-| Subiaco, **S. Scolastica 131 f. 53v** | 15th c. note in a 14th-c. book | "a long enciphered text" | yes, by its record | Lead 12976. No scan found. |
-| Munich, **Cgm 3898** | 1471 | recipes partly in secret writing | yes, by its record | Lead 12977. No scan found. |
-| Munich, **Cgm 5499** | about 1461-70 | not stated | yes, by its record | Lead 12978. No scan found. A hand of the late 15th century solved part of it. |
-| Heidelberg, **Cod. Pal. germ. 782 f. 152v** | about 1600 | "a passage" | yes, by its record | Lead 12979, found in the saved descriptions, not on the list. The scan is open; not looked at. |
-| Heidelberg, **Cod. Pal. germ. 762** | 16th c. | single words | yes, by its record | Lead 12980 of low value. The book has an alphabet of the secret writing on f. 22r, so it is probably its own key. |
+| Koblenz, **Best. 701 Nr. 216**, front cover | 14th c. parchment | grid of 36 by 36 letters | table, probably | Lead 13102. The online scan (226 images) leaves out the covers. The repeated *bdiz* in the printed description looks like a table, not a message; not proved. |
+| Subiaco, **S. Scolastica 131 f. 53v** | 15th c. note in a 14th-c. book | "a long enciphered text" | yes, by its record | Lead 13103. No scan found. |
+| Munich, **Cgm 3898** | 1471 | recipes partly in secret writing | yes, by its record | Lead 13104. No scan found. |
+| Munich, **Cgm 5499** | about 1461-70 | not stated | yes, by its record | Lead 13105. No scan found. A hand of the late 15th century solved part of it. |
+| Heidelberg, **Cod. Pal. germ. 782 f. 152v** | about 1600 | "a passage" | yes, by its record | Lead 13106, found in the saved descriptions, not on the list. The scan is open; not looked at. |
+| Heidelberg, **Cod. Pal. germ. 762** | 16th c. | single words | yes, by its record | Lead 13107 of low value. The book has an alphabet of the secret writing on f. 22r, so it is probably its own key. |
 | Heidelberg, **Cod. Pal. germ. 704 f. 51v** | 16th c. | one charm | doubtful | Not entered. An amulet against dog or wolf bite "in Geheimschrift": more likely magic letters. |
 | Jena, **Ms. El. q. 21 f. 109r** | 15th c., first half | key | key with its solution | Nothing to solve. Not seen: the server did not answer. |
 | Basel, **UB D III 77** | about 1450 | recipes | vowels replaced by the next consonant | Explained by its catalogue. Not seen. |

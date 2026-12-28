@@ -19,7 +19,7 @@ done, and search with `research/archive_sweep_2026-10/known.py` before starting.
 
 | Area | Archives | Found in the repo |
 |---|---|---|
-| Bodleian and British Library | Greek manuscripts: end leaves and flyleaves | Reserved by Andrew Beling (issue #4424) from 27 Dec 2026 to 26 Jan 2027; Barocci first, about 100 books |
+| Bodleian and British Library | Greek manuscripts: end leaves and flyleaves | Reserved by Andrew Beling (issue #4424) from 27 Dec 2026 to 26 Jan 2027. First part done (`sweep_2026-12-27_bodleian_bl_greek`): Barocci 1-87, end leaves; two leads. Left: Barocci 88-244, Laud Gr., Canon. Gr., Roe, Cromwell, Auct. T. and the few digitised Holkham books. British Library images are offline |
 | Malta | The Order's archive, National Library | One passing mention in sweep notes, no entries |
 | Balkans | Dubrovnik/Ragusa, Croatia, Slovenia, Serbia, Bulgaria, Greece | No entries |
 | Russia | RGADA, AVPRI | No sweep notes or shelfmarks match |
@@ -598,8 +598,11 @@ Five texts found and deciphered (Grec 1038, Grec 2228, Coislin 126, Supplément 
 ## Coptic cryptograms in print and in open databases (27 Dec 2026, `sweep_2026-12-27_coptic`)
 
 - **Swept:** the open Internet Archive text of about 1,000 books on Coptic and Christian Egypt and Nubia, searched for *cryptogram* and like words; about 83,000 papyri transcriptions; Kyprianos; the British Museum, Michigan and Louvre collections by keyword. The German catalogue VOHD XXI, vols. 1-7, full text. The last five and first two written views of about 145 bound Coptic books in Paris, at 700 px. Second night: the 263 PAThs colophon texts (scored for both ciphers) and helper searches of American, Italian, British, Strasbourg and Vatican books (list in the README, items 11-12). Also the last pages of 377 Arabic and most Syriac books in Paris, of Arabic Christian books in the Vatican, and the Arabic films of the Cairo libraries (items 13-21; figures there). About eighteen targets came out of it, one of them already read in print; 3 rows. Start from Delattre 2023 (open access, linked in the sweep's README). OCR garbles Coptic, so a cryptogram that its editor does not name would be missed.
-- **Also swept (28 Dec 2026):** the outer pages of about 300 Arabic films of the Cairo libraries, 31 films of St Mark's, Jerusalem, and 115 of St Thomas, Mosul (Internet Archive); W. F. Macomber's film inventories as text. Inner pages mostly unseen.
-- **Still unswept:** the Hamuli colophons in the Morgan Library, the bulletin *Christian Inscriptions from Egypt and Nubia* 1-10 and 12 on, Doresse and Wisse 1979, Wadi El Natrun and Coptic Museum books (no images found). Syriac leads named in print without a reading: BL Add. 14,471 f. 108a (AD 615), BL Add. 21,580 f. 198b (1478). The inner pages of nearly all these books: scribes' names in invented signs also stand at the ends of chapters.
+- **Also swept (28 Dec 2026):** the outer pages of about 300 Arabic films of the Cairo libraries, 31 films of St Mark's, Jerusalem, and 115 of St Thomas, Mosul (Internet Archive); W. F. Macomber's film inventories as text.
+- **Still unswept:** the Hamuli colophons in the Morgan Library, the bulletin *Christian Inscriptions from Egypt and Nubia* 1-10 and 12 on, Doresse and Wisse 1979, Wadi El Natrun and Coptic Museum books (no images found). Syriac leads named in print without a reading: BL Add. 14,471 f. 108a (AD 615), BL Add. 21,580 f. 198b (1478). The inner pages not named in the next item: scribes' names in invented signs also stand at the ends of chapters. Ethiopic leads: see README item 27 of the sweep.
+- **Inner pages seen on 28 Dec 2026** (contact sheets; a short line inside a full page, or a faint one, can be missed): Cairo films in three lists of about 100 each: 102 of 102 books whole; 93 of 101 whole; 101 of 102 whole. St Thomas, Mosul and St Mark's, Jerusalem: 116 of 146 whole. BnF Copte: 20 whole, 62 at the section ends only; 25 BnF Arabic books, first page and last openings. Vatican Coptic, Syriac and Arabic: 146 books or parts, about 1,010 selected views, none whole unless short. One new cipher: `cairobible218`.
+- **Inner pages, later the same day:** the 66 Cairo books seen in part, the 30 Mosul books, SMC 3.8, and BnF Copte 19, 61, 62, 91, 153 are now seen whole; no cipher. **Not seen:** BnF Copte 68 from view 24, the insides of Copte 78, 89, 92 and of the other books seen at the section ends only.
+- **First leaves of BnF Ethiopic books** (views 3-6): 193 of 200; the real first leaves of about 50 (README item 29 of the sweep) and all inner pages are not seen. One note written backwards (`abbadie59`), one lead in an unknown script (d'Abbadie 249).
 
 ## BnF Hebrew manuscripts (25 Dec 2026, `sweep_2026-12-25_bnf_hebrew`)
 
@@ -672,3 +675,14 @@ Thirty-five folders over about eight hours, oldest material first. Library books
 - **Still unswept:** codd. 501-1318 (Lang 2009, print only), codices not digitised beyond Meier's notes, inner leaves of the other 57 digitised books, the charter images.
 - Whaling journals on archive.org, second pass (`research/sweep_2026-12-27_whaling_journals`): 7 more journals opened, 5 of them paged in full; 0 rows. The machine text does not show digit codes, so only paging finds them. Left: 14 journals listed in the sweep's README, and the inner pages of the other 5,400 or so.
 - OPenn PACSCL Diaries (`research/sweep_2026-12-27_openn_diaries`): the descriptions of all 83 volumes searched, 10 volumes paged in full (1,735 images), one sampled; 0 rows. Left: 72 volumes not opened; the sweep's README names the ones to try first.
+
+## Mexican army archive, series XI/481.5 (27 Dec 2026, `sweep_2026-12-27_ahsedena_4815`)
+
+- **Done:** all 571 PDF volumes on Memórica México, screened by OCR; flagged pages viewed. 34 entries promoted, one per key (12986-13017, 13098, 13099). Most other cipher telegrams have a clear copy beside them, or are in Bernardo Montalvo’s index (Zenodo 10.5281/zenodo.25595075, 473 telegrams).
+- **Left:** OCR misses most handwritten pages, so handwritten cipher telegrams that nobody has listed can still be there. "Clave Tabasco" and "Vigésima Segunda", named by Montalvo, were not located.
+
+## Messages set aside for a key at hand (27 Dec 2026, `sweep_2026-12-27_held_recheck`)
+
+- **Done:** 80 entries promoted (13018-13097) and three leads reopened (1253, 10645, 11371). A key at hand no longer rules a message out; a known decipherment does.
+- **WWI Cipher Repository:** the General Staff entries 12028-12033, 12195-12199 were compared with its deciphered lists. Seven more were already read there and no longer count as open. The other World War I entries whose vetting used only the site’s undeciphered list still need this check.
+- **Left:** BnF fr. 3837 no. 15 (lead 2739) needs a reader in Paris.

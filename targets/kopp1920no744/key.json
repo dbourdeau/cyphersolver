@@ -1,0 +1,9 @@
+{
+ "system": "single ragged columnar transposition (SALAMBO), key 76",
+ "indicator": "76425",
+ "width": 19,
+ "cells": 425,
+ "sending_slot_of_each_column_zero_based": [0, 18, 6, 12, 1, 15, 9, 2, 8, 16, 3, 17, 10, 4, 14, 11, 7, 13, 5],
+ "lost_group": {"after_group": 38, "letters": 5},
+ "rule": "Write the clear text in rows of 19; send the columns whole, top to bottom, in the order of their slots. The first (425 mod 19) = 7 columns have 23 letters, the others 22."
+}

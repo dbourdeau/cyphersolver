@@ -1,7 +1,7 @@
 {
   "target": "rossia1920",
   "schema_version": 1,
-  "title": "Thirty-one ROSSIA telegrams to Litvinov and a related fragment to an unknown recipient, February–May 1920",
+  "title": "Thirty-two ROSSIA telegrams to Litvinov and a related fragment to an unknown recipient, February–May 1920",
   "documents": [
     {
       "id": "6245",
@@ -40,7 +40,7 @@
     {
       "id": "6217",
       "read": "read in part",
-      "shelfmark": "CAW-WBH I.301.8.653/1, PDF pp. 47–48, dispatch 326.",
+      "shelfmark": "CAW-WBH I.301.8.653/1, PDF pp. 47–48 (Station 10); second reception CAW-WBH I.301.8.653/2, PDF p. 130 (Station 6), dispatch 326.",
       "date": "1920-02-18",
       "year": 1920,
       "country": "Soviet Russia",
@@ -50,7 +50,7 @@
         "to": "Copenhagen"
       },
       "language": "Russian in Latin transliteration",
-      "pages": 2,
+      "pages": 3,
       "cleartext_in_document": "separate passages",
       "plaintext": {
         "location": [
@@ -68,7 +68,7 @@
       "transcription": {
         "by": "llm from images",
         "source": "https://web.archive.org/web/20200703161835id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_1.pdf#page=47",
-        "notes": "Scan-collated groups in the page files; the first transcription, on which the key was fitted, is in 6217/first/ and every change is in 6217/collation.tsv. The counted length is the edition stream, including masks. See 6217/witness.md."
+        "notes": "Copy A scan-collated groups in 6217/page047.txt–page048.txt (fitted stream in 6217/first/ and 6217/collation.tsv unchanged); independent second reception (653/2 p. 130) in 6217/copy_b/. See 6217/witness.md."
       }
     },
     {
@@ -777,13 +777,13 @@
     {
       "id": "9477",
       "read": "read in part",
-      "shelfmark": "CAW-WBH I.301.8.653/3, PDF pp. 85–86, 88, 90, 89, dispatch 531.",
+      "shelfmark": "CAW-WBH I.301.8.653/3, PDF pp. 85–86, 88, 90, 89 (Stations 6 and 10); third reception CAW-WBH I.301.8.653/2, PDF p. 36 (Lwów), dispatch 531.",
       "date": "1920-03-06",
       "year": 1920,
       "country": "Soviet Russia",
       "route": "Georgy Chicherin → Maxim Litvinov (Copenhagen)",
       "language": "Russian in Latin transliteration",
-      "pages": 5,
+      "pages": 6,
       "cleartext_in_document": "separate passages",
       "plaintext": {
         "location": [
@@ -983,6 +983,42 @@
         "source": "https://web.archive.org/web/20200703161835id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_1.pdf#page=40",
         "notes": "Two internal transcriptions. 408 cells including two dashed groups and a dot. The final group is provisionally obu. The form records 20 February at 05.10."
       }
+    },
+    {
+      "id": "9491",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH I.301.8.653/3, PDF pp. 32–33 (Station 10); independent partial copy CAW-WBH I.301.8.653/3, PDF p. 16 (Kraków), dispatch 424.",
+      "date": "1920-02-25",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Georgy Chicherin → Maxim Litvinov",
+      "places": {
+        "from": "Moscow",
+        "to": "Copenhagen"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 3,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "partial": true,
+        "source": "The body naming Zinoviev and the possible names [?the Quakers], [?Semashko], [?Schlesinger], and [?Reuters] is unpublished. The closing quarter summarizes Chicherin's public radio note No. 552 of 25 February 1920 to Czechoslovakia (DVP SSSR Vol. II, Doc. 254, pp. 390–391)."
+      },
+      "length": {
+        "tokens": 956,
+        "distinct": 25,
+        "unit": "letters",
+        "measured": true,
+        "file": "9491/ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=32",
+        "corrections": 21,
+        "notes": "Station 10 (pp. 32–33) and Kraków (p. 16) transcribed blind in 9491/initial/transcription.txt with 21 Copy A ink corrections in 9491/collation.tsv (including nolxt at field 32, recorded with doubt against Copy B noldt, rbrlj, schlg, rierx, tveci, and txoso). Malformed groups ivseli (Copy A) and mtii (Copy B) are masked per 9484/witness.md; see 9491/witness.md."
+      }
     }
   ],
   "system": {
@@ -1024,14 +1060,16 @@
     "models": [
       "OpenAI Codex",
       "Anthropic Claude",
-      "Google Gemini"
+      "Google Gemini",
+      "Google Gemini 4 Neon",
+      "Google Gemini 4 Carbon"
     ],
     "tools": [
       "Cyphersolver’s Stomoniakov columnar solver and frozen Russian Wikipedia corpus (tttzqw with Gemini 4 Carbon)",
       "Column-order annealers of the 1920 lanes (colsa, colgap, colgapk; a 4-letter model in the telegrams' own Latin spelling built without solved telegrams)"
     ],
     "first_date": "2026-12-10",
-    "last_date": "2026-12-13"
+    "last_date": "2026-12-27"
   },
   "solution": [
     {
@@ -1255,22 +1293,34 @@
       "kind": "control",
       "what": "A ciphertext-only width search for 335 found R24 with the last two send slots exchanged. The proposed reserve was exposed at other widths. Compared the complete grid with the February 26 wire and both receptions of 6609 retrospectively.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "transcription",
+      "what": "Transcribed independent additional station copies for 6217 (CAW 653/2 p. 130, Station 6), 9477 (CAW 653/2 p. 36, Lwów), and 9491 (CAW 653/3 pp. 32–33 Station 10 and p. 16 Kraków); internal model review verified all scans blind and audited every collation change.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "reading",
+      "what": "Corrected two wrong published phrases in 6217 ('чтоб' -> 'что [Франция]', 'оценить' -> 'оценит их [рвение]'), added the third station copy of 9477, and added the reading and translation of 9491 under the known K13_w24 order from 9484. Counted all updates by the strict non-conflicting / whole-on-one-copy rule (2,034/3,879 across the original 31 editions; 2,095/4,031 across 32 editions with 9491).",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "Each order was fitted on the transcribed telegram without plaintext cribs: the first five with the published Stomoniakov method, 6244, 6276, 6283 and 6246 with the lanes' column annealers. 6219, 6603 and 6608 are read with orders recovered from other telegrams of this folder (6219's order was also found again on its own ciphertext). For 6243 the 1920 press summary, and for 6244 the 1958 edition of the first paragraph, were found after the Russian had been read; they are checks, not sources of the reading. The 6606 and 6607 orders were recovered from the ciphertext alone. The Finnish editorial and the diplomatic editions were consulted afterwards. 6277 uses the order from 6607, also recovered on the 6277 collation without a crib. 6282 and 6611 were read with the known orders from 6244 and 6217, respectively. Dispatches 338, 382, 383, 392, 393, 432, 464, 486, 530, 531 and 549 use known orders. Dispatches 384 and 946 use separately recovered orders. The repeat of series 618 (10618) uses the known K26 order of 6283 and 6219. Dispatch 335 (9484) uses a ciphertext-only variant of 6609. See the retrospective comparison with radio 1502.",
+    "method_basis": "Each order was fitted on the transcribed telegram without plaintext cribs: the first five with the published Stomoniakov method, 6244, 6276, 6283 and 6246 with the lanes' column annealers. 6219, 6603 and 6608 are read with orders recovered from other telegrams of this folder (6219's order was also found again on its own ciphertext). For 6243 the 1920 press summary, and for 6244 the 1958 edition of the first paragraph, were found after the Russian had been read; they are checks, not sources of the reading. The 6606 and 6607 orders were recovered from the ciphertext alone. The Finnish editorial and the diplomatic editions were consulted afterwards. 6277 uses the order from 6607, also recovered on the 6277 collation without a crib. 6282 and 6611 were read with the known orders from 6244 and 6217, respectively. Dispatches 338, 382, 383, 392, 393, 432, 464, 486, 530, 531 and 549 use known orders. Dispatches 384 and 946 use separately recovered orders. The repeat of series 618 (10618) uses the known K26 order of 6283 and 6219. Dispatch 335 (9484) uses a ciphertext-only variant of 6609. See the retrospective comparison with radio 1502. Dispatch 424 (9491) is read with the known 24-column order K13_w24 from 9484 (whose comparison.txt previously carried raw Copy A ciphertext for order comparison only).",
     "key_file": "keys.json",
     "contribution": [
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.522176,
+    "fraction_read": 0.519722,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "2025 of 3878 cipher words read across the thirty-one editions. A word is read only when the received letters give it with nothing supplied or corrected (for 6283, 6603, 6277, 6282, 6611, 382, 392, 393, 464, 486, 531, 549 and 946, kept in two copies, when each letter stands in one of the copies); a word with any corrected, supplied or masked letter is a hole. Unread stretches, and letters outside the word alignment (6244, 6284, 6604), count as one hole per L letters, rounded, where L is the mean length of the telegram's read words. The final eight unassigned cells of 6607 count as two estimated holes. The unread stretches of 6282 and 6611 each count as one hole of unknown word extent. For the fourteen follow-up dispatches each bare stretch of unknown extent counts as one hole. All supplied and doubtful words and the fragments sem in 383 and …olknovenii in 464 count as holes. Separators and padding are excluded. The separate 15/59 estimate for 9484 is excluded as decoded, not read.",
+    "fraction_read_source": "2095 of 4031 cipher words read across the thirty-two counted editions (2034 of 3879 across the original thirty-one editions before 9491, +9 net). For the December 27 updates, strict rules apply: 9491 61/152 exact whole on one copy with zero disagreement (64/152 non-disagreeing gap-fill; 85/152 old permissive union, not used), 6217 67/96 (+6 net over 61/95), 9477 99/155 (+3 net over 96/155). Earlier editions keep their published counts. Under the old permissive union rule across all three updates the total would be 2,067 of 3,879 before 9491 (2,152 of 4,031 with 9491); that joined count is not used. Verified by replay.py.",
     "verification": [
       "key confirms",
       "matched control",
@@ -1310,8 +1360,8 @@
         "who": "dvp-ii-1958",
         "role": "key or decipherment used",
         "source": "https://dvp.sssr.su/II.pdf",
-        "covers": "6244, 6277 and dispatches 464, 486, 530, 531, 549 and 946",
-        "note": "DVP II (1958), document 239, pp. 369–371, prints the first paragraph of 6244. It was found after decryption and omits the Radek passage. Documents 245, 257, 260, 261, 263, 286 and 287 supply parallels and context. Documents 94 and 101 give historical context for 530."
+        "covers": "6244, 6277, 9491 and dispatches 464, 486, 530, 531, 549 and 946",
+        "note": "DVP II (1958), document 239, pp. 369–371, prints the first paragraph of 6244. It was found after decryption and omits the Radek passage. Documents 245, 257, 260, 261, 263, 286 and 287 supply parallels and context. Documents 94 and 101 give historical context for 530. Document 254 (pp. 390–391) is the public 25 February 1920 radio note to Czechoslovakia summarized at the close of 9491."
       },
       {
         "who": "vi-kpss-1969",
@@ -1387,16 +1437,17 @@
         "transcription": [
           "6217/page047.txt",
           "6217/page048.txt",
+          "6217/copy_b/page130.txt",
           "6217/ciphertext.txt"
         ],
         "decryption": "6217/decryption.txt",
         "reading": "6217/reading_ru.md",
         "translation": "6217/translation_en.md",
-        "summary": "Niessel set up a recruiting apparatus in Germany in secret from the British and Americans. Chicherin names the Kleinmichel faction in the German Foreign Ministry (Lersner, Haniel, Maltzan) and Countess Kleinmichel's salon.",
-        "note": "61 of 95 cipher words read (measured in replay.py; holes include every corrected or supplied letter).",
-        "cipher_words": 95,
-        "holes": 34,
-        "read_share": 0.642
+        "summary": "Niessel set up a recruiting apparatus in Germany in secret from the British and Americans. Chicherin names the Kleinmichel faction in the German Foreign Ministry (Lersner, Haniel, Maltzan) and Countess Kleinmichel's salon, and reports that this anti-British clique fawns before Niessel and hopes France will appreciate their zeal in the struggle against Britain and Soviet Russia.",
+        "note": "67 of 96 cipher words read under the strict non-disagreeing rule (+6 net over 61/95; old permissive union 80/96 not used). Second station copy (653/2 p. 130) corrects earlier mis-cut 'чтоб' -> 'что [Франция]' and 'оценить' -> 'оценит их [рвение]'.",
+        "cipher_words": 96,
+        "holes": 29,
+        "read_share": 0.697917
       },
       {
         "doc": "6284",
@@ -2044,9 +2095,9 @@
         "translation": "9477/translation_en.md",
         "summary": "A statement on Soviet Ukraine for the press, Farbman against a visit by correspondents, unanswered calls, denial of a Washington report of peace proposals and an estimate of the British in European Russia.",
         "cipher_words": 155,
-        "holes": 59,
-        "read_share": 0.619355,
-        "note": "Read with known key from 6607. 96 exact, 56 corrected and 3 unread units. Unassigned run of 8 cells has unknown word extent. Count one hole per run. Doubtful words and fragments also count as holes."
+        "holes": 56,
+        "read_share": 0.63871,
+        "note": "Read with known key from 6607 across three stations (s6, s10, and Lwów 653/2 p. 36). 99 exact, 53 corrected and 3 unread units under the strict 2-of-3 majority / non-conflicting rule (+3 net over 96/155; old permissive union 119/155 not used). Unassigned run of 8 cells has unknown word extent; count one hole per run."
       },
       {
         "doc": "6609",
@@ -2201,6 +2252,35 @@
         "holes": 44,
         "read_share": 0.254237,
         "note": "The final two sending slots of 6609 are exchanged. Retrospective transfer only. The wording and recipient remain uncertain. Excluded from the reading total."
+      },
+      {
+        "doc": "9491",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #4612 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-28",
+          "note": "Read as Russian: supplies promised by foreign helpers for Petrograd, Zinoviev for inviting their missions, a hotel and people to watch the arrivals, a radio message to the Czechs that DVP II no. 254 prints. replay.py reproduces 61 of 152 words. 503:516 and the clause on Semashko and Reuter are not connected text. The heading and the groups of 653/3 p. 32 were compared with the scan; pp. 16 and 33 were not."
+        },
+        "label": "Catalogue 9491 · dispatch 424 · 1920-02-25 · Chicherin → Litvinov",
+        "state": "read in part",
+        "clear_markup": ">",
+        "language": "ru",
+        "transcription": [
+          "9491/page032.txt",
+          "9491/page033.txt",
+          "9491/page016_krakow.txt",
+          "9491/transcription.txt",
+          "9491/ciphertext.txt"
+        ],
+        "decryption": "9491/decryption.txt",
+        "reading": "9491/reading_ru.md",
+        "translation": "9491/translation_en.md",
+        "summary": "Secret instructions to Litvinov: Petrograd urgently needs food [promised] by the possible name [?the Quakers] and other philanthropists, so Zinoviev [?considers] it necessary to invite their missions, with a [?large] hotel prepared and special [people] to watch over [?those arriving]; a heavily damaged clause mentions [the missions] and the possible name [?Semashko] and leaves 503:516 unread ([…]); inform the possible name [?Schlesinger] and ask whether Moscow need not send a radio to Berlin; radio arrangements with the possible name [?Reuters]; closes by summarizing the 25 February 1920 radio note to [?Czechoslovakia] (DVP II Doc. 254) and breaks off mid-sentence before continuation.",
+        "cipher_words": 152,
+        "holes": 91,
+        "read_share": 0.401316,
+        "note": "Read with known key K13_w24 from 9484 (raw Copy A comparison text previously in 9484/comparison.txt). 61 of 152 cipher words exact whole on one copy without disagreement (64/152 non-disagreeing gap-fill; 85/152 old permissive union, not used). Six unreadable stretches (including 503:516) count as one hole each."
       }
     ],
     "gaps": [
@@ -2215,9 +2295,9 @@
         "detail": "the letters are checked on the scan and no Russian reading fits them without changing several letters; only a second witness can restore them."
       },
       {
-        "item": "6217, six unread stretches (rliuoius, exvzom, enpckoi, holoistoiptp?redniessele minadertsua, ranciia, hevehiev) and the six-letter group SYNTLI",
+        "item": "6217, three remaining unread stretches (rliuoius, exvzom, enpckoi), single-copy slips, and two-station disagreements between 653/1 pp. 47–48 and 653/2 p. 130",
         "blocker": "needs-physical-access",
-        "detail": "checked on the scan as above."
+        "detail": "Copy B (653/2 p. 130) resolved the closing stretch ('перед Ниесселем ... что [Франция] оценит их [рвение]') and supplied yntli for masked syntli; the three earlier stretches and clear-letter disagreements between Station 10 and Station 6 need a third reception or the Soviet file copy."
       },
       {
         "item": "6243, the opening (vcs; volojnostiklevatikverstvah), inavsha after американский, one letter r before Красноярске, and the two letters the clerk did not hear (??ATL)",
@@ -2348,9 +2428,19 @@
         "item": "9484, initial fields, disputed letters, addressee and final instruction",
         "blocker": "needs-physical-access",
         "detail": "Two missing groups and conflicting cursive forms. The six parts of 653 yielded no second reception or parallel text. A fuller intercept or outgoing copy is needed."
+      },
+      {
+        "item": "9491, six unreadable spans (274:295, 401:402, 419:436, 503:516, 663:672, 759:768; 70 cells), two missing '?' cells (anoe?, oors?), and masked malformed groups ivseli (Copy A) and mtii (Copy B)",
+        "blocker": "illegible",
+        "detail": "Four unreadable spans fall in or straddle the middle 96 groups omitted by Kraków Copy B (including the two-dash dropout --viv on Station 10); both stations missed the fifth letter of group 190 (oors?); malformed groups ivseli and mtii are masked per 9484/witness.md."
+      },
+      {
+        "item": "9491, two-station disagreements (33 words with a clear-letter disagreement; 21 otherwise complete across copies) and single-station Morse/copying-slipped words in the middle 96 groups",
+        "blocker": "needs-physical-access",
+        "detail": "Where Station 10 and Kraków disagree without a third witness, or only Station 10 survives, a third independent intercept, UK TNA HW 12 decrypt, or Moscow AVP RF sending copy is required."
       }
     ],
-    "key_evidence": "For 6243 the order puts the three clauses of a 1920 English release (The Press, 23 August 1920, as shipped in parallel.tsv and not re-checked against the newspaper on 11 December 2026) in the same order in the Russian; for 6244 the order gives the first paragraph as printed from the Soviet archive in 1958. Four orders each read two telegrams weeks apart (6245/6604, 6276/6603, 6283/6219, 6246/6608). Each of the original editions beats 2,000 random keys of its width on the held-out Russian corpus model, and the first five also beat an optimised shuffle. The 6607 and 6606 orders also read their earlier transcriptions under the fitted frames. The 6607 report identifies the historical newspaper editorial. The 6607 order reads both receptions. The internal blind review found 454 of 490 comparable letters in agreement; the later alignment gives 466 of 511. The printed appeal matches the first paragraph in substance and sequence. The orders of 6244 and 6217 also read both receptions of 6282 and 6611, respectively. Each full grid with the known order scores above the same-grid random orders and all single swaps. The additions use full round trips and per-document checks. The English interview and the 1969 quotation supply external parallels. The 383 and 384 grids share kooych before the same receipt formula under different orders. Both R24 and R21 differ from every other order in this target. Both receptions of 549 use the order of 6607. DVP II documents 260 and 261 preserve the date error in their editorial notes. In 432 the known order from 6246 scores above all 300 single swaps and 2,000 shuffled orders on the full grid, including when both disputed passages are masked. In 10618 the opening of the published decree agrees at 149 of 159 comparable letters across all 26 columns. This checks the order. It supplies no evacuation wording.",
+    "key_evidence": "For 6243 the order puts the three clauses of a 1920 English release (The Press, 23 August 1920, as shipped in parallel.tsv and not re-checked against the newspaper on 11 December 2026) in the same order in the Russian; for 6244 the order gives the first paragraph as printed from the Soviet archive in 1958. Four orders each read two telegrams weeks apart (6245/6604, 6276/6603, 6283/6219, 6246/6608). Each of the original editions beats 2,000 random keys of its width on the held-out Russian corpus model, and the first five also beat an optimised shuffle. The 6607 and 6606 orders also read their earlier transcriptions under the fitted frames. The 6607 report identifies the historical newspaper editorial. The 6607 order reads both receptions. The internal blind review found 454 of 490 comparable letters in agreement; the later alignment gives 466 of 511. The printed appeal matches the first paragraph in substance and sequence. The orders of 6244 and 6217 also read both receptions of 6282 and 6611, respectively. Each full grid with the known order scores above the same-grid random orders and all single swaps. The additions use full round trips and per-document checks. The English interview and the 1969 quotation supply external parallels. The 383 and 384 grids share kooych before the same receipt formula under different orders. Both R24 and R21 differ from every other order in this target. Both receptions of 549 use the order of 6607. DVP II documents 260 and 261 preserve the date error in their editorial notes. In 432 the known order from 6246 scores above all 300 single swaps and 2,000 shuffled orders on the full grid, including when both disputed passages are masked. In 10618 the opening of the published decree agrees at 149 of 159 comparable letters across all 26 columns. This checks the order. It supplies no evacuation wording. Standalone Copy B of 6217 (653/2 p. 130) beats 1,000 wrong width-25 orders (z = 14.1), and standalone Copy C of 9477 (653/2 p. 36) beats 1,000 wrong width-29 orders (z = 10.2). In 9491, K13_w24 from 9484 decrypts both Station 10 (z = 15.73 vs 2,000 random orders, 0/276 single swaps better) and Kraków (91.1% cell agreement across 463 overlapping cells), and the closing paragraph matches DVP II Doc. 254.",
     "parts": [
       {
         "label": "Original Russian ciphertext-only readings",
@@ -2423,6 +2513,12 @@
         "method": "key recovered from ciphertext-only",
         "extent": "none",
         "basis": "A search over widths 14–34 recovered a variant of R24. A different February intercept selects the same exchange among the original and all single swaps."
+      },
+      {
+        "label": "9491 · dispatch 424 (25–26 February 1920)",
+        "method": "read with known key",
+        "extent": "partial",
+        "basis": "Read with the known 24-column order K13_w24 from 9484 (whose 9484/comparison.txt previously held raw Copy A ciphertext for order comparison only), collated across Station 10 (653/3 pp. 32–33) and Kraków (653/3 p. 16)."
       }
     ]
   }

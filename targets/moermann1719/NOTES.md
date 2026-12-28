@@ -41,6 +41,8 @@ The three misses are faint words: 137 and 51, where the copyists disagree and th
 - 576 *geheim*, written above the number (image 028).
 - 523 *Engelland*, from the context (grade D). `moermann1720` and `moermann1723` had reached the same sense on other drafts.
 
+**Values carried over on 28 December 2026.** 72 is *ss*, grade A (`moermann1725b`, PR #4510); 267 *at*, grade B (`torring1726`); 558 *frau*, grade A (`moermann1726d`, PR #4433). None of them stands in these drafts, so no count changes.
+
 ## Readings
 
 Six cipher words: 4 sure, 1 probable (*Engelland*), 1 corrected (*al[li]anz*); share sure 0.666.

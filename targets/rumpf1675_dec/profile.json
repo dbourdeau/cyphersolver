@@ -1,0 +1,206 @@
+{
+ "schema_version": 1,
+ "target": "rumpf1675_dec",
+ "title": "Christiaan Constantijn Rumpf to Gaspar Fagel, Stockholm, 4/14 December 1675 (Nationaal Archief 3.01.18 inv. 367), read in part",
+ "documents": [
+  {
+   "id": "1675-12-14",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief, The Hague, 3.01.18 (Fagel), inv. 367, scans 210-212 (cipher on scan 211)",
+   "date": "1675-12-14",
+   "year": 1675,
+   "country": "Netherlands",
+   "route": "Christiaan Constantijn Rumpf (Dutch resident, Stockholm) -> Gaspar Fagel, The Hague",
+   "places": {
+    "from": "Stockholm",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on scans 210-212. Register of the States General for December 1675 not checked for a clear copy.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 452,
+    "distinct": 77,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief image, 5,000 px wide for two pages",
+    "image_quality": "good",
+    "notes": "One copy by a Claude Opus agent that knew the table; no second copy. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "One or more numbers per letter, 4 to 83, in alphabetical blocks; higher numbers are words.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-4",
+   "separation": "mixed"
+  },
+  "distinct_symbols": 77,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "names",
+    "places",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "partial",
+  "notes": "Same table as rumpf1675 and rumpf1676. Numbers 84-130, empty in 1676, do not occur."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false,
+   "where": "Nothing in this repository, its issues or pull requests on this letter. Register of the States General for December 1675, printed editions and DECODE not checked."
+  },
+  "inputs": [
+   "images",
+   "sibling key",
+   "cleartext context"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout directed the work. Claude Opus agents found the page, transcribed, tested the key and wrote the files. No person has checked the numbers or the reading.",
+  "tools": [
+   "verification/measure.py",
+   "verification/run_target.py",
+   "verification/words.py"
+  ],
+  "models": [
+   "Claude Opus 5.6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "One copy of 452 numbers from a 5,000 px image; doubtful figures noted before the table was applied by script.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Table of rumpf1676, unchanged, applied to the whole letter.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Second paragraph, held out, measured once: 0.836 of 262 letters in Dutch words of the time, best of 200 shuffled tables 0.420. Bar 0.85 and +0.30: missed by 0.014 on the first, met on the second.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "reading",
+   "what": "65 of 76 cipher words sure, 5 probable, 4 restored, 2 open.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "key_file": "key.tsv",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Table of rumpf1676, itself extended from rumpf1675 by words deciphered at the time.",
+  "key_evidence": "Held-out paragraph: 0.836 against 0.420 for the best of 200 shuffled tables (bar 0.85, missed by 0.014). Whole letter: 0.855 against 0.388.",
+  "contribution": [
+   "transcription"
+  ],
+  "provenance": "contributed",
+  "first_break": false,
+  "verification": [
+   "matched control"
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-28",
+    "note": "The letter in 3.01.18 inv. 367, found in our own search of the Nationaal Archief."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1675-1676",
+    "note": "Clear copy behind the table of rumpf1675 and words written over the numbers in inv. 368 (rumpf1676).",
+    "published": false
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-28",
+    "note": "Brice Dudout, with Claude Opus agents: transcription, test, partial reading."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1675-12-14",
+    "label": "Rumpf, 4/14 December 1675",
+    "language": "nl",
+    "state": "read in part",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_nl.md",
+    "translation": "translation_en.md",
+    "cipher_words": 76,
+    "holes": 11,
+    "read_share": 0.8553,
+    "reading_review": {"grade": "B", "by": "PR review of #4643 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "65 of 76 cipher words sure. Two long Dutch sentences that join the clear text; five words are probable, four are restored against slips of the clerk, and two code words (305, 987) are open. The scan was not opened."},
+    "summary": "The French faction in Sweden has lost most of its credit; letters of Count Bengt Oxenstern to the King were made away with, and one Griepenhelm is blamed.",
+    "note": "Strict count: of the eleven holes five are probable words, four are restored and two are open code words."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Code words 305 and 987",
+    "blocker": "open-codes",
+    "detail": "The word list of the Province of Holland, from which they are taken, has not been found."
+   },
+   {
+    "item": "Clear copy",
+    "blocker": "not-attempted",
+    "detail": "Register of the States General for December 1675 (1.01.02 inv. 11673) and printed editions still to be checked."
+   }
+  ],
+  "fraction_read": 0.855,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "65 of 76 cipher words sure. Probable and restored words count as unread."
+ }
+}

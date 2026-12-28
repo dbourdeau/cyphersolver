@@ -120,6 +120,12 @@
    "kind": "verification",
    "what": "Review of issue #2169 (AI agent, for the maintainers): PDF hash equal to the audit file, groups equal the issue, table and additive reproduced on all 109 pairs. Folder build: p. 75 seen on the image, p. 80 of I.301.8.631 part 1 seen (start-code rule for N = 6 present, typed with 20 for 29); replay.py rebuilds the table from the key word and the decode. The book's 13-table claim not checked.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "reading",
+   "what": "Tarruck Wheeler with Claude (issue #4634): нр before девять, and the last group 355433 read as ов with the 33 as filler, giving Журов; four one-figure changes proposed and kept out. Brice Dudout recomputed the groups; his test of a general 'final 33 = filler' rule was negative, so Журов rests on the name and the ф stays a hole. 13 of 27 words.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -134,10 +140,10 @@
   ],
   "key_file": "table.tsv",
   "provenance": "contributed",
-  "fraction_read": 0.44,
+  "fraction_read": 0.481481,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "strict_words.tsv over the unedited decode in decryption.tsv: 11 exact words; the other letters count as one hole per mean word length (4.45) per run, 14 holes; 25 cipher words in all.",
+  "fraction_read_source": "strict_words.tsv over the unedited decode in decryption.tsv: 13 exact words (нр and журов added 28 Dec 2026, issue #4634); the other letters count as one hole per mean word length (4.31) per run, 14 holes with the ф after журов; 27 cipher words in all.",
   "verification": [
    "key confirms"
   ],
@@ -160,11 +166,18 @@
     "who": "bourdeau",
     "role": "identification",
     "note": "Catalogued and vetted the intercept (catalogue 7094)."
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4634",
+    "note": "нр before девять and the signature Журов, with Claude; all 37 groups compared with the scan"
    }
   ],
   "gaps": [
    {
-    "item": "Opening, place name, second half and names (14 holes)",
+    "item": "Opening, place name, second half, one name and the ф after журов (14 holes)",
     "blocker": "too-short"
    },
    {
@@ -195,10 +208,10 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "summary": "A relay note of 22 November 1920: six radio sets arrived (at Tarkany?) at 13:00; the chief of radio and the commissar sign. Most of the message is open.",
-    "note": "Only 11 of 25 cipher words are read; the sense is a fragment.",
-    "cipher_words": 25,
+    "note": "Only 13 of 27 cipher words are read; the sense is a fragment.",
+    "cipher_words": 27,
     "holes": 14,
-    "read_share": 0.44,
+    "read_share": 0.481481,
     "reading_review": {
      "grade": "B",
      "by": "PR review of #2169 (AI agent, for the maintainers); not a person",

@@ -76,6 +76,8 @@ The numbers 102, 157, 250, 405, 415, 462, 553, 562, 563, 587, 608, 610, 653, 678
 - The copyists are agents of the same model (Claude). No person has checked them. The author of the rule knew the key.
 - The two drafts above 95% keep the state "read in part"; changing it is left to the maintainers.
 
+**28 December 2026.** 558 *frau* (`moermann1726d`, PR #4433) goes from D to A; it does not stand in these drafts. 72, 386, 267, 423, 485 and 785 now have the same value and grade in the other folders; the count of the whole code is in `moermann1726c/verification/whole-code/`.
+
 ## Test
 
 Protocol, frozen key and programs were hashed before any image was opened (`verification/GEL-0.txt`), the copies before any program read them (`GEL-1.txt`, `GEL-2.txt`). Local hashes, no outside time stamp.
