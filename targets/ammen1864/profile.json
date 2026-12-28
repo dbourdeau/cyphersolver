@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "ammen1864",
- "title": "Headquarters Department of the Ohio to Brig. Gen. Ammen, Knoxville, 29 Sept 1864 (Ball State DMR LSTACivWar 2072): Union route cipher reconstructed and read in part, 70 of 90 cipher words sure by the two-copy rule",
+ "title": "Headquarters Department of the Ohio to Brig. Gen. Ammen, Knoxville, 29 Sept 1864 (Ball State DMR LSTACivWar 2072): Union route cipher reconstructed and read in part, 73 of 90 cipher words sure by the two-of-three rule",
  "documents": [
   {
    "id": "ammen-1864-09-29",
@@ -180,6 +180,15 @@
    ],
    "what": "Blind second copy of pages 2070-2071 made by an AI agent with no repository access, no key and no reading, from the Ball State IIIF images (verification/blind_copy_2026-12-28/, 29 letter-shape doubts), collated token by token with transcription.txt (collate.py, COLLATION.md): 107 body tokens, 101 same, 1 capital only (know/Know), 5 differ (following/follwing, rig./sig., me/M, and the nulls newer/never, are/are.); 28 tokens doubted by the blind copy, 23 counted on the word (I/J, i-dot and capital entries not). Two-copy rule (sure only if both copies agree and neither doubts): 70 of 90 cipher words sure (0.778), 20 holes, 12 new (tokens 3, 7, 9, 22, 30, 44, 53, 58, 66, 74, 82, 88); literal count 66/90. Of the six hard words only I (token 35) settles; rig., both T., or and me stay holes; the blind copy reads sig. and M and offers n for or, as the grid and the print want. No reading word changed. The new holes are workable, so neither the 'read in part' tier (every gap blocked from outside) nor 'read in part, open avenues' (80%) holds: status in progress, write-up withdrawn.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Blind third copy of pages 2070-2071 made by an AI agent with no repository access, no key, no reading and no sight of the first two copies, from the Ball State IIIF images (verification/blind_copy3_2026-12-28/, 38 doubtful words, 0 unreadable), collated three ways word by word with the first copy and the blind second copy (collate3.py, COLLATION3.md). Maintainer decision (NOTES.md): a place where the first two copies differ or one doubts is settled when the third reads it undoubted and agrees with an undoubted reading of one of them; a place the first two agree on undoubted is not unsettled by the third alone. 107 body places: 73 agree in all three, 14 settled two of three, 20 unsettled (14 cipher words). Settled by the third copy: following, Capt, will (and the null hell); only the third copy doubts, so still sure: W., his, twenty, Genl. twice, Sept, to, know, Cypher. Count: 73 of 90 cipher words sure (0.811), 17 holes (8 of the first count, 9 copy holes); 72/90 if the third copy's stop-only doubt on Capt is counted. No reading word changed. Over 80% with key evidence from the printed clear text and workable copy holes: read in part, open avenues; the write-up is restored.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -202,9 +211,9 @@
    "independent clear copy",
    "statistical test"
   ],
-  "fraction_read": 0.778,
+  "fraction_read": 0.811,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Two-copy count, 28 Dec 2026 (verification/blind_copy_2026-12-28/COLLATION.md): 90 cipher words, 70 sure (0.778); holes: 3 code words valued from the printed text only (ink, muscle, maxim), 2 probable (was = forces, rig = Sig.), 3 emended (or = N., T. = L., me = M.), 12 where the blind second copy differs or doubts a letter. Earlier: 82/90 (escalation pass 28 Dec 2026, one copy), 83/90 (integration check 14 Nov 2026, me not counted), 85/90 (contributor).",
+  "fraction_read_source": "Two-of-three count, 28 Dec 2026 (verification/blind_copy3_2026-12-28/COLLATION3.md, maintainer decision in NOTES.md): 90 cipher words, 73 sure (0.811); holes: 3 code words valued from the printed text only (ink, muscle, maxim), 2 probable (was = forces, rig = Sig.), 3 emended (or = N., T. = L., me = M.), 9 copy holes where no two of the three copies agree undoubted. 72/90 (0.800) if the third copy's stop-only doubt on Capt is counted. Earlier: 70/90 (two-copy rule, 28 Dec 2026), 82/90 (escalation pass 28 Dec 2026, one copy), 83/90 (integration check 14 Nov 2026, me not counted), 85/90 (contributor).",
   "provenance": "project",
   "credits": [
    {
@@ -238,9 +247,9 @@
     "blocker": "needs-physical-access"
    },
    {
-    "item": "12 words where the blind second copy of 28 Dec 2026 differs from the first copy or doubts a letter (following, recd, Capt, G of A. A. G., the, T. of W. T., D of J. D., will, acknowledge, he, G of G. M., the second A. of A. A.)",
+    "item": "9 copy holes where no two of the three copies (first copy; blind second and third copies of 28 Dec 2026) agree undoubted: recd, G of A. A. G., the, T. of W. T., D of J. D., acknowledge, he, G of G. M., the second A. of A. A.",
     "blocker": "workable",
-    "detail": "A third blind copy of those places, or a person reading the Ball State images (LSTACivWar 2070), can settle them; the scan is not said to be illegible there (verification/blind_copy_2026-12-28/COLLATION.md). The blind copy also reads sig. and M and offers n for or: a person on the image could turn those emendations into readings."
+    "detail": "Both blind copies doubt a letter in each; all three give the same word, the one the grid and the print want. A person reading the Ball State images (LSTACivWar 2070) can settle them; no copy calls the scan illegible there (verification/blind_copy3_2026-12-28/COLLATION3.md). Both blind copies also read sig. and M and offer n for or: a person on the image could turn those emendations into readings."
    }
   ],
   "texts": [
@@ -253,7 +262,7 @@
     "translation": "reading.md",
     "language": "en",
     "state": "read in part",
-    "read_share": 0.778,
+    "read_share": 0.811,
     "summary": "Sherman's order of 28 Sept, relayed from Nashville, recalls Burbridge with his forces to Nashville or the nearest convenient point on the L. & N. rail road; Schofield's headquarters ask Ammen to forward it, acknowledge receipt and report, adding that Burbridge may not have this cypher.",
     "reading_review": {
      "grade": "B",
@@ -262,7 +271,7 @@
      "note": "read as sentences; clear text printed in the Official Records; one word unresolved"
     },
     "cipher_words": 90,
-    "holes": 20
+    "holes": 17
    }
   ],
   "key_file": "key.json",

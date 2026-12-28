@@ -1,0 +1,78 @@
+three-way collation, ammen1864 (A first copy, B blind second copy, C blind third copy) [--strict: stop-only doubts of C counted]
+body tokens: 107; the same in all three (capitals aside): 101; differ somewhere: 6
+  token   3 A 'T.'          B 'T.'          C 'T.r'         (cipher word)
+  token   9 A 'following'   B 'follwing'    C 'following'   (cipher word)
+  token  38 A 'rig.'        B 'sig.'        C 'sig.'        (cipher word)
+  token  99 A 'newer'       B 'never'       C 'never'       (null)
+  token 106 A 'me'          B 'M'           C 'M'           (cipher word)
+  token 107 A 'are'         B 'are.'        C 'are.'        (null)
+agree3: 73 places (64 cipher words, 9 nulls)
+settled: 12 places (11 cipher words, 1 nulls)
+unsettled: 22 places (15 cipher words, 7 nulls)
+settled 2-of-3 places:
+  token   9 following    cipher  A 'following' / B 'follwing' (doubted); C 'following' undoubted agrees with A
+  token  20 W.           cipher  A and B agree undoubted; C doubts (W. / M.)
+  token  23 his          cipher  A and B agree undoubted; C doubts (his / hes)
+  token  25 twenty       cipher  A and B agree undoubted; C doubts (twenty / twenty, / twentz)
+  token  31 Genl.        cipher  A and B agree undoubted; C doubts (Genl. / Gent.)
+  token  47 Sept         cipher  A and B agree undoubted; C doubts (Sept / Lept)
+  token  55 quiet        null    A and B agree undoubted; C doubts (quiet / quick)
+  token  65 to           cipher  A and B agree undoubted; C doubts (to / lo)
+  token  82 will         cipher  A 'will' / B 'will' (doubted); C 'will' undoubted agrees with A
+  token  85 Genl         cipher  A and B agree undoubted; C doubts (Genl / Gent)
+  token  94 know         cipher  A and B agree undoubted; C doubts (Know / Knew)
+  token 105 Cypher       cipher  A and B agree undoubted; C doubts (Cypher / Cyphers)
+unsettled places:
+  token   3 T.           cipher  A 'T.' (doubted); B 'T.' (doubted T / J); C 'T.r' (doubted T.r / S.r / T.)
+  token   7 G            cipher  A 'G'; B 'G' (doubted G / 4); C 'G' (doubted G / y / 4)
+  token  12 ink          cipher  A 'ink'; B 'ink' (doubted ink / inh); C 'ink' (doubted ink / irk)
+  token  17 or           cipher  A 'or' (doubted); B 'or' (doubted or / n); C 'or' (doubted or / n / w)
+  token  21 T.           cipher  A 'T.' (doubted); B 'T.' (doubted T / J); C 'T.' (doubted T. / S.)
+  token  22 the          cipher  A 'the'; B 'the' (doubted the / tre); C 'the' (doubted the / tre)
+  token  30 Capt         cipher  A 'Capt'; B 'Capt' (doubted C / L); C 'Capt' (doubted Capt / Capt.)
+  token  38 rig.         cipher  A 'rig.' (doubted); B 'sig.' (doubted sig. / rig.); C 'sig.' (doubted sig. / sig)
+  token  44 recd         cipher  A 'recd'; B 'recd' (doubted recd / reed); C 'recd' (doubted recd / reed / recol)
+  token  53 D            cipher  A 'D'; B 'D' (doubted D / to); C 'D' (doubted D / ?)
+  token  58 he           cipher  A 'he'; B 'he' (doubted he / be); C 'he' (doubted he / be)
+  token  66 acknowledge  cipher  A 'acknowledge'; B 'acknowledge' (doubted acknowledge / ackmowledge); C 'acknowledge' (doubted acknowledge (written ackrnvledge))
+  token  71 G            null    A 'G'; B 'G' (doubted G / 4); C 'G' (doubted G / y / 4)
+  token  72 Odd          null    A 'Odd'; B 'Odd' (doubted Odd / Odd.); C 'Odd' (doubted Odd / Idd)
+  token  73 all          null    A 'all'; B 'all' (doubted all a / alla); C 'all' (doubted all a / alla)
+  token  74 a            cipher  A 'a'; B 'a' (doubted all a / alla); C 'a' (doubted all a / alla)
+  token  81 hell         null    A 'hell'; B 'hell' (doubted hell / hill); C 'hell' (doubted hell / hell.)
+  token  88 G            cipher  A 'G'; B 'G' (doubted G / 4); C 'G' (doubted G / y / 4)
+  token  91 well         null    A 'well'; B 'well' (doubted well / will); C 'well' (doubted well / will)
+  token  99 newer        null    A 'newer'; B 'never'; C 'never' (doubted never / newer)
+  token 106 me           cipher  A 'me' (doubted); B 'M' (doubted M / me / Mr); C 'M' (doubted M / m / Mr)
+  token 107 are          null    A 'are'; B 'are.' (doubted are. / are); C 'are.'
+cipher words: 90; sure by the two-of-three rule: 72 = 0.800; holes: 18
+copy holes of the two-copy count now settled (hole -> sure): 2: 9 following, 82 will
+cipher words where only C differs or doubts (A and B agree undoubted; stay sure): 9: 20 W., 23 his, 25 twenty, 31 Genl., 47 Sept, 65 to, 85 Genl, 94 know, 105 Cypher
+holes:
+  token   3 T.           grid 1 r7 c6  unsettled: A 'T.' (doubted); B 'T.' (doubted T / J); C 'T.r' (doubted T.r / S.r / T.)
+  token   6 was          grid 1 r4 c6  first count: was (probable forces)
+  token   7 G            grid 1 r3 c6  unsettled: A 'G'; B 'G' (doubted G / 4); C 'G' (doubted G / y / 4)
+  token  12 ink          grid 1 r2 c1  first count: ink (code, printed text); unsettled: A 'ink'; B 'ink' (doubted ink / inh); C 'ink' (doubted ink / irk)
+  token  17 or           grid 1 r7 c1  first count: or (emended N.); unsettled: A 'or' (doubted); B 'or' (doubted or / n); C 'or' (doubted or / n / w)
+  token  18 muscle       grid 1 r8 c1  first count: muscle (code, printed text)
+  token  21 T.           grid 1 r6 c5  first count: T. (emended L.); unsettled: A 'T.' (doubted); B 'T.' (doubted T / J); C 'T.' (doubted T. / S.)
+  token  22 the          grid 1 r5 c5  unsettled: A 'the'; B 'the' (doubted the / tre); C 'the' (doubted the / tre)
+  token  30 Capt         grid 1 r3 c2  unsettled: A 'Capt'; B 'Capt' (doubted C / L); C 'Capt' (doubted Capt / Capt.)
+  token  38 rig.         grid 1 r7 c4  first count: rig. (probable Sig.); unsettled: A 'rig.' (doubted); B 'sig.' (doubted sig. / rig.); C 'sig.' (doubted sig. / sig)
+  token  44 recd         grid 1 r1 c4  unsettled: A 'recd'; B 'recd' (doubted recd / reed); C 'recd' (doubted recd / reed / recol)
+  token  53 D            grid 1 r8 c3  unsettled: A 'D'; B 'D' (doubted D / to); C 'D' (doubted D / ?)
+  token  58 he           grid 2 r5 c6  unsettled: A 'he'; B 'he' (doubted he / be); C 'he' (doubted he / be)
+  token  66 acknowledge  grid 2 r3 c1  unsettled: A 'acknowledge'; B 'acknowledge' (doubted acknowledge / ackmowledge); C 'acknowledge' (doubted acknowledge (written ackrnvledge))
+  token  70 maxim        grid 2 r7 c1  first count: maxim (code, printed text)
+  token  74 a            grid 2 r7 c5  unsettled: A 'a'; B 'a' (doubted all a / alla); C 'a' (doubted all a / alla)
+  token  88 G            grid 2 r7 c2  unsettled: A 'G'; B 'G' (doubted G / 4); C 'G' (doubted G / y / 4)
+  token 106 me           grid 2 r7 c3  first count: me (emended M.); unsettled: A 'me' (doubted); B 'M' (doubted M / me / Mr); C 'M' (doubted M / m / Mr)
+heading, foot and docket (outside the count):
+  H1 date     A "Knoxville, Sept. 29 '64" | B 'Knoxville, Sept. 29" 64' | C 'Knoxville, Sept. 29th 64'  [all differ]
+  H2          A 'Brig Gen Ammen' | B 'Brig Gen Ammen' | C 'Brig Gen Ammen'  [same]
+  H3          A 'Comdg Dist. E. Tenn.' | B 'Comdg Dist. E. Tenn:' | C 'Comdg Dist. E. Tenn:'  [B = C]
+  Foot        A '54' | B '54' | C '54'  [same]
+  Docket 1    A "Knoxville Sept 29 '64" | B 'Knoxville Sep 29" 64' | C 'Knoxville Sep. 29" 64'  [all differ]
+  Docket 2    A 'No signature' | B 'No Signature' | C 'No Signature'  [B = C]
+  Docket 3-4  A 'To Brig Gen Ammen' | B 'to / Brig Gen Ammen' | C 'to / Brig Gen Ammen'  [B = C]
+  Docket 5    A 'Dispatch in cypher' | B 'Dispatch in cypher' | C 'Dispatch in cypher'  [same]
