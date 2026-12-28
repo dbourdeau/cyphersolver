@@ -1,6 +1,6 @@
 # Roberto V. Pesqueira to Venustiano Carranza ("Sonpre"), Oct–Nov 1914 (`pesqueira1914`)
 
-Status: read in part. 63 of 70 cipher words (90.0%) follow from the key and the transcription (29 October 1914: 8 of 10; 3 November 1914: 55 of 60). An independent solution; the key was first recovered by Daniel Bourdeau on 23 December 2026 (see Prior work).
+Status: read in part. 60 of 67 cipher words (89.6%) follow from the key and the transcription (29 October 1914: 5 of 7; 3 November 1914: 55 of 60). An independent solution; the key was first recovered by Daniel Bourdeau on 23 December 2026 (see Prior work).
 
 - **Catalogue:** `#13045`
 - **Archive:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares:
@@ -21,13 +21,13 @@ PDF p. 256 of exp. XI/481.5/293 preserves a contemporary partial decipherment of
 
 - **Transcription:** 396 cipher letters in 13 blocks (2 in the telegram of 29 October, 11 in that of 3 November).
 - **Letters read again (review of PR #4699, an AI agent, 28 December 2026):** All 13 groups of six columns were compared with the scan by an AI agent. The typed telegram of 29 October (PDF p. 262) has no difference. In the handwritten sheets of 3 November (PDF pp. 242-244) 14 letters were corrected. A second AI copy, made without the key, agrees with ten of them; the other four are u/n or in/m, which this hand writes alike, so there the sense decides. A person should still look at these letters.
-- **Mechanical replay:** `docs/_replay.py pesqueira1914 --check`: 68 of 75 words exact, 7 marked, none unmarked. The replay cuts words at the ends of the blocks and counts the filler; joined, there are 70 words with 5 holes.
+- **Mechanical replay:** `docs/_replay.py pesqueira1914 --check`: 66 of 75 words exact, 9 marked, none unmarked. The replay cuts words at the ends of the blocks and counts the filler; joined, there are 67 words with 7 holes.
 - **Statistical control:** `control.py` tries all `6! = 720` orders of the columns on the `es-modern` 4-gram model: real = -2.447673, others mean = -4.415859 (sd = 0.281356), z = +7.00, rank 1 of 720, p = 0.001389.
 
 ## Words with a slip
 
 - 29 October: *ofre[c]ie[nd]o* (settled by the clear copy of the time, PDF p. 256), *expresid[en]te*, *ro[os]evel[t]* (letters lost on the wire).
-- 3 November: *sospe[c]hoso*, *obedecer[a]n*, *[q]ue*.
+- 3 November: *sospe[c]hoso*, *pu[e]s*, *obedecer[a]n*, *Gutierre[z]*, *[q]ue*.
 
 ## Transcription doubts
 

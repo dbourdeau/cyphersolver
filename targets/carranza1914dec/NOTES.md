@@ -12,9 +12,9 @@ Earlier key: Daniel Bourdeau recovered this key from the ciphertext on 27 Decemb
 
 ## Coverage and verification
 
-- **Transcription:** 467 two-digit cipher numbers across 21 runs (47 distinct numbers), 467/467 mapped (100%).
+- **Transcription:** 467 two-digit cipher numbers across 21 runs (50 distinct numbers), 467/467 mapped (100%).
 - **Mechanical replay:** `replay.py` reproduces the entire 4-page telegram with 0.0% unmarked differences (only 2 single-letter clerk slips: `completer` → `complet[a]r` and `viy` → `vi[o]`).
-- **Statistical control:** `control.py` runs 5,000 length-preserving random permutations of the 47 mapped codes in `key.tsv` against the `es-modern` character 4-gram LM.
+- **Statistical control:** `control.py` runs 5,000 length-preserving random permutations of the 50 mapped codes in `key.tsv` against the `es-modern` character 4-gram LM.
 
 ## Transcription doubts
 

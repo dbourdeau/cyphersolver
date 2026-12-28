@@ -1,6 +1,6 @@
 # Lt. Col. A. López Manzano to Gen. Cándido Aguilar, 16 February 1916 ("Clave 43") (`lopezmanzano1916`)
 
-Status: read in part (every gap is blocked from outside). 82 of 89 cipher words come straight from the key. Seven more have a slip (Hernández, Lechuga, Carvallo, he, tenido, por, y) and are confirmed by Tejeda's own telegram, deciphered at the time (PDF pp. 156-159). All 436 numbers have a value. Permutation control: `Z = +8.76`, `0/5000`.
+Status: read in part (every gap is blocked from outside). 80 of 89 cipher words come straight from the key. Nine have a slip (últimamente (first time), Hernández, Lechuga, Carvallo, he, tenido, por, y, individuos); all but the first are confirmed by Tejeda's own telegram, deciphered at the time (PDF pp. 156-159). All 436 numbers have a value. Permutation control: `Z = +8.76`, `0/5000`.
 
 - **Catalogue:** `#13044`
 - **Archive:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/317, vol. 1, PDF p. 171 (Memórica México).
@@ -19,12 +19,12 @@ Status: read in part (every gap is blocked from outside). 82 of 89 cipher words 
 
 - **Transcription & key:** 436 two-digit cipher numbers across 5 runs, 54 distinct numbers; all 54/54 distinct numbers mapped (`436/436` tokens = 100%).
 - **Historical geography:** All recovered proper names belong to the Huasteca Veracruzana / Sierra de Hidalgo theater around Chicontepec: Zacualpan, Tenango de Doria, Puebla, Col. Adalberto Tejeda, Gen. Lechuga, Gen. Azuara, and the Hernández, Carvallo, Melo, Márquez, and Lucero factions.
-- **Mechanical replay:** `docs/_replay.py --check` reproduces the reading with `0.0%` unmarked differences (`82/89` cipher words exact = `92.1%`, `7` marked words, `428/436` units exact = `98.2%`, `8` marked units; `replay.json`, `replay.tsv`).
+- **Mechanical replay:** `docs/_replay.py --check` reproduces the reading with `0.0%` unmarked differences (the tool counts `82/89` cipher words exact and `7` marked; it passes over the extra letters in *últimam[e]nte* and *indiv[i]duos*, so the count is `80/89` = `89.9%` with `9` holes; `428/436` units exact = `98.2%`, `8` marked units; `replay.json`, `replay.tsv`).
 - **Statistical control:** `control.py` runs 5,000 length-preserving random permutations of the 54 mapped codes in `key.tsv` against the `es-modern` character 4-gram LM: real = `-2.127036`, null mean = `-5.396815 ± 0.373329` (max `-4.213646`), **`Z = +8.76`**, **`0/5,000`** exceedances (`p = 0.0002`).
 
 ## Slips settled by the clear copy
 
-Seven words carry a slip against the key. The same words stand in Tejeda's telegram, with the letters written over the numbers: *Hernández*, *Lechuga*, *Carvallo*, *he tenido* (written in clear at the foot of p. 158), *por* (written in clear on p. 159) and *y* (16 on p. 159, between the name and *por conducto*). They keep their brackets in `reading.md` and count as read (README Conventions, 19 November 2026: the plain text beside it gives the word). The name is *Lucero* by the key; the letters on p. 159 look like *lusirua*, or close to it.
+Nine words carry a slip against the key. In two of them the sheet repeats letters: *últimam[e]nte* (first time) and *indiv[i]duos*. The second stands in Tejeda's telegram (p. 159); the first was not noted there. The other seven also stand in Tejeda's telegram, with the letters written over the numbers: *Hernández*, *Lechuga*, *Carvallo*, *he tenido* (written in clear at the foot of p. 158), *por* (written in clear on p. 159) and *y* (16 on p. 159, between the name and *por conducto*). They keep their brackets in `reading.md` and count as holes, because Tejeda's telegram is a parallel text and not a copy (see Remaining gaps). The name is *Lucero* by the key; the letters on p. 159 look like *lusirua*, or close to it.
 
 **Compared with the scan** (review of PR #4703, an AI agent, 28 December 2026): 404 of the 436 numbers on p. 171, no difference.
 
@@ -34,7 +34,7 @@ Seven words carry a slip against the key. The same words stand in Tejeda's teleg
 
 ## Remaining gaps
 
-- The seven words above - blocker: no-key-material: the slips stand on the sheet. Tejeda's telegram confirms them, but it is a parallel text and not a copy, so they count as holes.
+- The nine words above - blocker: no-key-material: the slips stand on the sheet. Tejeda's telegram confirms all but *últimamente*, but it is a parallel text and not a copy, so they count as holes.
 
 ## Escalation
 
@@ -43,7 +43,7 @@ Seven words carry a slip against the key. The same words stand in Tejeda's teleg
 - [x] known-keys: the table was compared by script with the number keys of the repository (28 December 2026); none agrees in more than a fifth of the numbers they share.
 - [x] print: searched when the catalogue entry was made (27 December 2026); nothing found. Narváez's article of 2015 does not have it; his book of 2019 was not checked.
 - [x] key-rebuild: all 54 numbers have a value.
-- [x] retry: the seven words were checked against Tejeda's sheets and p. 171.
+- [x] retry: the seven words with a wrong or missing letter were checked against Tejeda's sheets and p. 171.
 - [x] Checked `dbourdeau/cyphersolver` `catalogue.json` (`#13044`, `vetting.key_held`, 23 Dec 2026) and issue `#4746` (`@Tarrucks`).
 - [x] Visually inspected Col. Adalberto Tejeda's original telegram with contemporary handwritten decipherment on AHSEDENA `XI/481.5/317` vol. 1, PDF pp. 156–159 (stamped 148–151), confirming `97 = jefes`, `13 = ll` (*Carvallo*), and `de que po[r] Lucero [y] por conducto`.
-- [x] Verified mechanical replay (`0.0%` unmarked diff, `82/89` exact = `92.1%`) and 5,000-trial `es-modern` 4-gram permutation control (`Z = +8.76`, `0/5000`).
+- [x] Verified mechanical replay (`0.0%` unmarked diff, `80/89` exact = `89.9%`) and 5,000-trial `es-modern` 4-gram permutation control (`Z = +8.76`, `0/5000`).

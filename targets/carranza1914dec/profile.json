@@ -44,7 +44,7 @@
     ],
     "summary": "Homophonic two-digit numerical substitution (00-99) with digraph/trigraph codes (41=ll, 42=con, 46=por, 10=que, 50=que), interleaved with clear Spanish",
     "symbol_kind": "digits",
-    "distinct_symbols": 47,
+    "distinct_symbols": 50,
     "homophones": {
       "used": true
     },
@@ -73,7 +73,7 @@
     "attack": "ciphertext-only",
     "first_date": "2026-12-28",
     "last_date": "2026-12-28",
-    "human_role": "Target selection and quality standards; AI agent visually transcribed all 4 pages, recovered all 47 two-digit codes (including 5 digraph/trigraph codes), and ran statistical and mechanical replay controls.",
+    "human_role": "Target selection and quality standards; AI agent visually transcribed all 4 pages, recovered all 50 two-digit codes (including 5 digraph/trigraph codes), and ran statistical and mechanical replay controls.",
     "models": [
       "Gemini (Antigravity)"
     ]
@@ -82,7 +82,7 @@
     {
       "date": "2026-12-28",
       "kind": "transcription",
-      "what": "Visually transcribed all 21 cipher runs (467 two-digit numbers, 47 distinct) from Memórica scans of exp. XI/481.5/209, tomo I, PDF pp. 286-289.",
+      "what": "Visually transcribed all 21 cipher runs (467 two-digit numbers, 50 distinct) from Memórica scans of exp. XI/481.5/209, tomo I, PDF pp. 286-289.",
       "result": "worked"
     },
     {
@@ -92,7 +92,7 @@
         "crib testing",
         "repeat/pattern analysis"
       ],
-      "what": "Recovered all 47/47 distinct two-digit codes (467/467 tokens = 100%), including digraph/trigraph codes 41=ll, 42=con, 46=por, 10=que, and 50=que.",
+      "what": "Recovered all 50/50 distinct two-digit codes (467/467 tokens = 100%), including digraph/trigraph codes 41=ll, 42=con, 46=por, 10=que, and 50=que.",
       "result": "worked"
     },
     {
@@ -125,7 +125,7 @@
     "class": "read",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "All 47/47 distinct two-digit codes (467/467 tokens = 100%) recovered from ciphertext patterns and clear-Spanish context.",
+    "method_basis": "All 50/50 distinct two-digit codes (467/467 tokens = 100%) recovered from ciphertext patterns and clear-Spanish context.",
     "contribution": [
       "transcription",
       "key recovered"
@@ -192,11 +192,11 @@
       "model": "Spanish 4-gram LM (es-modern)",
       "file": "decryption.txt",
       "tokens": 467,
-      "types": 47,
-      "tokens_per_type": 9.936,
+      "types": 50,
+      "tokens_per_type": 9.34,
       "score": -1.879872,
       "nulls": {
-        "shuffled_47_codes_length_preserving": {
+        "shuffled_50_codes_length_preserving": {
           "n": 5000,
           "mean": -5.996613,
           "sd": 0.498341,
@@ -206,7 +206,7 @@
         }
       },
       "verdict": "pass",
-      "notes": "5,000-trial length-preserving random permutation of the 47 mapped codes in key.tsv (control.py): z = +8.26, 0/5,000 exceedances, p = 0.0002."
+      "notes": "5,000-trial length-preserving random permutation of the 50 mapped codes in key.tsv (control.py): z = +8.26, 0/5,000 exceedances, p = 0.0002."
     }
   }
 }

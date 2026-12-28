@@ -2056,6 +2056,11 @@ PAGES = [
          blurb='A pencil draft on the prosecutions of 1871 and the building of the Temple turns to cipher for eleven words: Sister Grover wants to be sealed to Wells, and it is to be kept secret. Key recovered from the ciphertext alone by an exhaustive word search; 10 of 11 cipher words. Contributed by Jakub Fr&#261;ckiewicz.',
          quote='&ldquo;SISTER GROVER wants to be SEALED to ME&rdquo;',
          rights='Text only: the scans of the Church History Library, Salt Lake City, are linked, not reproduced; transcription, key and reading by Jakub Fr&#261;ckiewicz with Gemini (PR #3532)'),
+    dict(slug='carrillo1869', footer_date='December 2026', label='Cuervo and Carrillo 1869&ndash;1871', year='June 1869 to October 1871', y=1869.46, place='Guadalajara, Charcas and Saltillo &rarr; Mexico City', st='partial', stt='read with known key, partial',
+         title='Cuervo and Carrillo to the Minister of War, 1869&ndash;1871',
+         blurb='Eight telegrams from an uneasy Jalisco and from the northern frontier: Imperialist officers arrested, peace in danger, and in October 1871 the enemy in sight at Saltillo. Deciphered with a table printed by Roberto Narv&aacute;ez in 2015, with three values added; 173 of 202 cipher words. Contributed by Feng-Yi (Hamilton) Wang.',
+         quote='yo estoy con el enemigo a la vista',
+         rights='Text only: the scans (AHSEDENA, on Mem&oacute;rica M&eacute;xico, educational and non-commercial use) are linked, not reproduced; key printed by Roberto Narv&aacute;ez (2015); transcription, further key values, reading and translation by Feng-Yi (Hamilton) Wang, with Gemini (PR #4734); second copy by Brice Dudout'),
     dict(slug='corona1871', footer_date='December 2026', label='Corona to the Minister of War 1871&ndash;72', year='December 1871&ndash;January 1872', y=1871.98, place='Guadalajara &rarr; Mexico City', st='partial', stt='key recovered from the ciphertext alone, in part',
          title='General Ram&oacute;n Corona to the Minister of War, Guadalajara, 1871&ndash;1872',
          blurb='Three telegrams from the La Noria revolt (SEDENA XI/481.4/10846 and 9288; catalogue 11475): help Corona could send, rifles to be mended, a rebel force dispersed. Viktor Kvant recovered the letter table from the ciphertext alone; 28 of 48 cipher words. Seven code words for places, persons and troops stay open.',
@@ -2859,6 +2864,11 @@ PAGES = [
          blurb='The archbishop of Patras wrote to his brother-in-law, the lord of Mantua, in clear Latin about the peace of Ferrara, and hid his advice in three runs of letter-like signs (DECODE R1854, image 1). This project could not read them; on 5 November 2026 Mark Vladimir Prizmic, working with Claude from Satoshi Tomokiyo&rsquo;s transcription, sent a key (a homophonic substitution of Latin with two nulls) and a reading, which decodes here: 307 of 308 signs. Pandolfo asks Gonzaga to keep his men-at-arms and proposes that he become king of the Morea.',
          quote='&ldquo;rex efici&rdquo; &middot; &ldquo;provincie Moree, patrie siquidem fertilis et amene&rdquo;',
          rights='Archivio di Stato di Mantova, via DECODE R1854 (images not reproduced)'),
+    dict(slug='ohiggins1823', footer_date='December 2026', label='O&rsquo;Higgins to San Mart&iacute;n 1823', year='10 April 1823', y=1823.27, place='Valpara&iacute;so &rarr; Mendoza', st='solved', stt='key recovered from the ciphertext alone',
+         title='O&rsquo;Higgins to San Mart&iacute;n, 10 April 1823',
+         blurb='Bernardo O&rsquo;Higgins, waiting at Valpara&iacute;so to go into exile, writes to Jos&eacute; de San Mart&iacute;n about money, in 43 numbers that were printed without a key in 1910. The letters are numbered in order by twos, from 16. Contributed by Feng-Yi (Hamilton) Wang, with a second solution by Brice Dudout.',
+         quote='por mitad y la otra la tomar&eacute;&hellip; para mi viage',
+         rights='Text only, from the edition of 1910 on the Internet Archive; transcription, key, reading and translation by Feng-Yi (Hamilton) Wang, with Gemini (PR #4657); second solution by Brice Dudout, with Claude (PR #4680)'),
     dict(slug='rich1825', footer_date='December 2026', label='Rich to Clay 1825', year='August 1825', y=1825.64, place='Madrid &rarr; Washington', st='solved', stt='key from outside, complete',
          title='Obadiah Rich to Henry Clay, Madrid, 1825',
          blurb='A leaf of bare numbers, without name or date, from the American legation in Madrid: General Bessi&egrave;res has rebelled, and the priests&rsquo; party is said to want Don Carlos on the throne and the Inquisition back. The State Department&rsquo;s own code sheet gives 149 of 150 cipher words. Contributed by Joshua Farrow.',
@@ -4075,6 +4085,11 @@ PAGES = [
          blurb='On the eve of the rising against President Carranza, a colonel at Iguala wires that five hundred armed men are at Mastache&rsquo;s orders. Deciphered with the table of another telegram of the same day and a second number for each row: 14 of 20 words, one word open. Contributed by Vincent Johansson and tonyhdigital-hub.',
          quote='&ldquo;Est&aacute;n &oacute;rdenes Vd. quinientos hombres armados.&rdquo;',
          rights='Text only: the FAPECFT scans (University of New Mexico) are linked, not reproduced; transcription by Vincent Johansson (OrjanLax345), MIT licence (issue #3464); complete reading by tonyhdigital-hub (issue #3476)'),
+    dict(slug='guerrero1920', footer_date='December 2026', label='Three telegrams to Maycotte 1920', year='14 to 20 April 1920', y=1920.3, place='Atoyac, Chilapa and Tlapa &rarr; Ciudad Bravos, Guerrero', st='solved', stt='keys recovered from the ciphertext alone',
+         title='Three telegrams to General Maycotte, Guerrero, April 1920',
+         blurb='As Sonora rises against President Carranza, the governor of Guerrero warns the chiefs of volunteers, two officers think that the warning only spreads alarm, and a third asks for cartridges. Three telegrams in three different keys, each recovered from its own numbers; 177 of 197 cipher words. Contributed by Feng-Yi (Hamilton) Wang and Tarruck Wheeler.',
+         quote='por juzgar esto alarmante',
+         rights='Text only: the scans (AHSEDENA, on Mem&oacute;rica M&eacute;xico, educational and non-commercial use) are linked, not reproduced; solutions by Feng-Yi (Hamilton) Wang, with Gemini (PRs #4717, #4725, #4727), and Tarruck Wheeler, with Claude (issues #4683, #4729, CC BY 4.0)'),
     dict(slug='tamez1920', footer_date='December 2026', label='Tamez to Calles 1920', year='April [1920]', y=1920.3, place='Nogales &rarr; General Calles', st='partial', stt='external key matched, in part',
          title='E. Tamez to General Plutarco El&iacute;as Calles, Nogales, April [1920]',
          blurb='A telegram in faint pencil, mostly in clear, warning of federal troops sent against General &Aacute;ngel Flores. Only the source of the news is in cipher: the head of a department in Nogales, probably Intelligence, who asked not to be named. Deciphered in part with the typed key sheet filed for the two men; 18 of 22 cipher words sure. Contributed by Andrew Aymeloglu.',
@@ -4659,6 +4674,11 @@ PAGES = [
          blurb='The President of Mexico needs Creel or Terrazas at once, about a political question. Ten days later Creel worries that nobody has announced the candidate. The words of 1903 stand on the same records. Contributed by tox5tox5.',
          quote='The President urgently needs to speak with you or with Don Luis Terrazas about a political question.',
          rights='CEHM-Carso, Colecci&oacute;n Jos&eacute; Y. Limantour (images linked, not reproduced); copies and number list by tox5tox5 (issue #4250, CC BY 4.0)'),
+    dict(slug='obregon1914no65', footer_date='December 2026', label='Obreg&oacute;n no. 65, 1914', year='16 November 1914', y=1914.87, place='Mexico City &rarr; C&oacute;rdoba, Veracruz', st='solved', stt='key recovered from the ciphertext alone',
+         title='Obreg&oacute;n to Carranza, telegram no. 65, 16 November 1914',
+         blurb='General Obreg&oacute;n asks Carranza not to give up Mexico City at once: let Villa in within forty days, take him from the rear, and his alliance with Zapata and &Aacute;ngeles will break by itself. Four numbered alphabets, recovered from the ciphertext; a clear copy of 1914 in the same volume confirms the text. Contributed by Feng-Yi (Hamilton) Wang.',
+         quote='nunca he pensado ni creo conveniente salir desde ahora de esta capital',
+         rights='Text only: the scans (AHSEDENA, on Mem&oacute;rica M&eacute;xico, educational and non-commercial use) are linked, not reproduced; transcription, key, reading and translation by Feng-Yi (Hamilton) Wang, with Gemini (PR #4736)'),
     dict(slug='carranza1914', label='Carranza orders on Saltillo 1914', year='1914', y=1914.4, place='Monterrey &rarr; Pablo Gonz&aacute;lez', st='partial', stt='read in part',
          title='V. Carranza&rsquo;s orders to Pablo Gonz&aacute;lez on Villa and Saltillo, [May 1914]',
          blurb='An undated pencil sheet in which an aide transcribes to Gen. Pablo Gonz&aacute;lez a message signed V. Carranza, with eight coded runs in Clave Extra 3. The key, built from another sheet of the same papers and frozen before this one was decrypted (by the contributor&rsquo;s record), reads Saltillo, Villa, Coss and Eulalio Guti&eacute;rrez: forces to move on Saltillo, Coss south of the town on the enemy&rsquo;s line of retreat. Read in part (52 of 61 coded words).',
@@ -6613,6 +6633,11 @@ PAGES = [
          blurb='Three telegrams King Manuel II sent his mother from Bussaco to the Pena palace on 2 and 8 August 1910, two months before the revolution: clear greetings (&ldquo;Querida m&atilde;e &hellip; Tudo bem tempo lindo&rdquo;) around 93 code items, 83 of them five-figure groups. The telegrams share four groups and an opening run after the same clear words, so they are one code with a stock phrase. Count Sabugosa&rsquo;s code does not fit, and no codebook has been found. Other telegrams of 1910 in the same code give a value for 29 of 83 five-figure groups, too few for a reading.',
          quote='&ldquo;Querida m&atilde;e Tudo bem Tempo lindo veio Sabugosa hoje&rdquo; &middot; 49105 37708 89864 97183 39644 06 93608',
          rights='Arquivo Nacional Torre do Tombo, PT/TT/CAM/M13, via DigitArq'),
+    dict(slug='reyes1911', footer_date='December 2026', label='Reyes, Ch&iacute;nipas 1911', year='13 January 1911', y=1911.03, place='Ch&iacute;nipas &rarr; Chihuahua', st='partial', stt='key recovered from the ciphertext, partial',
+         title='Lt. Col. Reyes to General Hern&aacute;ndez, Ch&iacute;nipas, 13 January 1911',
+         blurb='Early in the Madero rising, Lt. Col. Manuel Reyes holds a National Guard officer who had a letter from a rebel leader. The officer says that his wife has burned the letters. Headquarters did not understand the telegram and filed it. One figure for two to four letters; 83 of 88 cipher words. Contributed by Feng-Yi (Hamilton) Wang.',
+         quote='haberlas quemado su muger',
+         rights='Text only: the scans (AHSEDENA, on Mem&oacute;rica M&eacute;xico, educational and non-commercial use) are linked, not reproduced; transcription, key, reading and translation by Feng-Yi (Hamilton) Wang, with Gemini (PR #4741)'),
     dict(slug='diaz1911', footer_date='December 2026', label='D&iacute;az to Hern&aacute;ndez 1911', year='December 1910 to March 1911', y=1911.01, place='Mexico City &harr; Chihuahua', st='solved', stt='key recovered from the ciphertext alone',
          title='President Porfirio D&iacute;az and General Juan A. Hern&aacute;ndez, twenty-three telegrams, December 1910 to March 1911',
          blurb='Twenty-three telegrams (SEDENA XI/481.5/59 to 63) on the revolt in Chihuahua: posts to hold, a column to reach, help for Ciudad Ju&aacute;rez, no press with the troops. Two figures for one letter, three rows of the alphabet; key recovered from the ciphertext of one telegram alone, 677 of 691 cipher words sure. Found and contributed by Bernardo Montalvo.',
@@ -6885,6 +6910,26 @@ PAGES = [
          blurb='On 20 June 1916 General Estrada wires from Sonora that war with the Americans seems a fact. Two days later General Di&eacute;guez tells him that he, Di&eacute;guez, will command there if it comes. Both use one key of four numbered alphabets, recovered from the ciphertext alone; 28 of 30 cipher words. Found and contributed by Bernardo Montalvo.',
          quote='&ldquo;en caso de guerra con Estados Unidos yo asumir&eacute; el mando de las fuerzas&rdquo;',
          rights='Text only: the SEDENA scans (Mem&oacute;rica M&eacute;xico) are linked, not reproduced; transcriptions, key and readings by Bernardo Montalvo (doi 10.5281/zenodo.25595075 and 10.5281/zenodo.25549248, CC BY 4.0)'),
+    dict(slug='carranza1914dec', footer_date='December 2026', label='Jes&uacute;s Carranza 1914', year='29 December 1914', y=1914.99, place='Salina Cruz &rarr; Veracruz', st='solved', stt='key recovered from the ciphertext alone',
+         title='Jes&uacute;s Carranza to Venustiano Carranza, 29 December 1914',
+         blurb='General Jes&uacute;s Carranza reports to his brother, the First Chief, on the west coast. He asks for two thousand men for General Iturbe, enough to take Guaymas and go north. Two-figure numbers for letters, the key recovered from the ciphertext; 100 of 102 cipher words. Contributed by Feng-Yi (Hamilton) Wang.',
+         quote='un contingente de dos mil hombres',
+         rights='Text only: the scans (AHSEDENA, on Mem&oacute;rica M&eacute;xico, educational and non-commercial use) are linked, not reproduced; transcription, key, reading and translation by Feng-Yi (Hamilton) Wang, with Gemini (PR #4705)'),
+    dict(slug='pesqueira1914', footer_date='December 2026', label='Pesqueira&rsquo;s SONPRE telegrams 1914', year='29 October and 3 November 1914', y=1914.83, place='Laredo and Piedras Negras &rarr; Carranza', st='partial', stt='key recovered from the ciphertext, partial',
+         title='Pesqueira to Carranza, the SONPRE telegrams, 1914',
+         blurb='Roberto V. Pesqueira passes on an offer of help from the former president Roosevelt, and warns Carranza of General Luis Guti&eacute;rrez, brother of the man the Convention has just named. A transposition in six columns. A clerk of 1914 began to decipher it and gave up at two lost letters. 60 of 67 cipher words. Contributed by Feng-Yi (Hamilton) Wang.',
+         quote='S&iacute;rvase decirme qu&eacute; contesto',
+         rights='Text only: the scans (AHSEDENA, on Mem&oacute;rica M&eacute;xico, educational and non-commercial use) are linked, not reproduced; transcription, key, reading and translation by Feng-Yi (Hamilton) Wang, with Gemini (PR #4699)'),
+    dict(slug='lopezmanzano1916', footer_date='December 2026', label='L&oacute;pez Manzano, Clave 43, 1916', year='16 February 1916', y=1916.13, place='Veracruz &rarr; Guadalajara', st='partial', stt='key recovered from the ciphertext, partial',
+         title='L&oacute;pez Manzano to C&aacute;ndido Aguilar, 16 February 1916',
+         blurb='A staff officer at Veracruz warns General Aguilar that chiefs who had surrendered are planning a new rising, and that arms are reaching the enemy. The key, &ldquo;Clave 43&rdquo;, was recovered from the ciphertext; the same news in another cipher, deciphered in 1916, confirms it. 80 of 89 cipher words. Contributed by Feng-Yi (Hamilton) Wang, with a find by Tarruck Wheeler.',
+         quote='a encabezar una nueva insurrecci&oacute;n en esta zona',
+         rights='Text only: the scans (AHSEDENA, on Mem&oacute;rica M&eacute;xico, educational and non-commercial use) are linked, not reproduced; transcription, key, reading and translation by Feng-Yi (Hamilton) Wang, with Gemini (PR #4703); parallel telegram found by Tarruck Wheeler (issue #4746)'),
+    dict(slug='perezromero1918_once', footer_date='December 2026', label='P&eacute;rez Romero, Tokyo 1918', year='18 September 1918', y=1918.71, place='Tokyo &rarr; Mexico City', st='partial', stt='key recovered from the ciphertext, partial',
+         title='P&eacute;rez Romero to President Carranza, two letters from Tokyo, 1918',
+         blurb='The Mexican minister in Tokyo tells President Carranza that a cipher meant for the Japanese government is still with a junior officer, that Japan has grown cooler towards Mexico, and that Lt. Col. Cirlos is hiding his purchase of machinery. Five mixed alphabets in turn, under the name ONCE; 881 of 957 cipher words. Contributed by Feng-Yi (Hamilton) Wang.',
+         quote='me parece demasiado singular y muy merecedor de la atenci&oacute;n de nuestro gobierno',
+         rights='Text only: the scans (AHSEDENA, on Mem&oacute;rica M&eacute;xico, educational and non-commercial use) are linked, not reproduced; transcription, key, reading and translation by Feng-Yi (Hamilton) Wang, with Gemini (PR #4742)'),
     dict(slug='huangxing', label='Huang Xing three-kana', year='1916', y=1916.4, place='Tokyo &harr; Zhaoqing', st='solved', stt='known key applied',
          title='Huang Xing&rsquo;s three-kana telegrams, May 1916',
          blurb='Four telegrams between Huang Xing or Wang Kan in Japan and the anti-Yuan leaders at Zhaoqing, relayed by the Japanese Foreign Ministry, in which each telegraph-code number is written as three romanised kana. Satoshi Tomokiyo found the rule in September 2026. Huang Xing&rsquo;s reply of 25 May decodes from this project&rsquo;s own transcription and corrects the decode filed in 1916; the two telegrams of 20 May were read by Harumi-Matsuba, with 86 of 229 groups needing a spelling correction, and checked here; Wang Kan&rsquo;s telegram of 23 May (Brice Dudout) was read after a pre-registered test of the code had failed.',
@@ -9148,5 +9193,14 @@ IMAGES['escobedo1869div3'] = None
 IMAGES['ramirez1876'] = None
 IMAGES['gonzalez1919_states'] = None
 IMAGES['guerra1932'] = None
+IMAGES['obregon1914no65'] = None
+IMAGES['carranza1914dec'] = None
+IMAGES['pesqueira1914'] = None
+IMAGES['lopezmanzano1916'] = None
+IMAGES['perezromero1918_once'] = None
+IMAGES['reyes1911'] = None
+IMAGES['carrillo1869'] = None
+IMAGES['ohiggins1823'] = None
+IMAGES['guerrero1920'] = None
 IMAGES['reims1269'] = ('reims1269_catalogue.jpg', 'The cipher lines as printed in 1904', 'Catalogue g&eacute;n&eacute;ral des manuscrits des biblioth&egrave;ques publiques de France XXXIX (1904), p. 367, via the Internet Archive')
 IMAGES['moermann1726c'] = None
