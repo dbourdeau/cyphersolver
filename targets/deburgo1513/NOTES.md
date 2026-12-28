@@ -1,3 +1,5 @@
+This folder holds a key of Andrea de Burgo's cipher. If you want to be a blind reader or the mapper for issue #1811, stop here.
+
 # Andrea de Burgo's cipher of 1513-1515: a key from the clear copy of January 1515 (HHStA, RK Maximiliana)
 
 Status: decoded, not read. No write-up.
@@ -19,6 +21,19 @@ The archive description names the addressee of 29-3-19 as [Matthäus Lang], not 
 ## The cipher
 
 One sign for a letter, many signs for each letter, vowels often left out, and a few signs for syllables and words. It is the system of `../maximiliana1510/key_deburgo.md` (1510-1512), and most values are the same. *alpha*, in plain letters, means the Swiss (32-2-6, view 15, three times against the clear text).
+
+## How `key.tsv` differs from `../maximiliana1510/key_deburgo.md`
+
+The SHA-256 of `key.tsv` as committed in this folder is `0a3ef61519381fe719d51925ce4f444ad3c2068d2f1dfb073654ca764281a81a`. It is not written inside the file.
+
+`key_deburgo.md` has 43 letter rows and 6 word or name rows, built from glossed lines of 1510-1511. `key.tsv` has 105 rows: letters, syllable signs and a few word signs, built from the clear copy of January 1515. The two tables name the signs differently (a glyph there, a shape description here), so the comparison below was made by hand from the shape descriptions. No image was compared for it, and a few matches may be wrong.
+
+- **Same shape, same value (26 signs).** t with two crossbars (a); figure 4 (u); b with crossbars (i); p with crossed descender (e); g joined to t (q); small cross joined to o (d); small r (d); small 5-like s (d); d with crossed ascender (t); crossed double f (n); minims under one bar (n); open triangle (b); plain 3 (b); circle with a vertical stroke (b); plain cross (b); q with crossed descender (r); long s with looped e (g); capital H (f); tall long s (s); 8-like curl (s); small gamma-like loop (s); w (l); 2 with crossed foot (l); circle with a dot (p); `ro` (et); square with a cross (pro).
+- **Values only in `key_deburgo.md`, for these same shapes.** n/con for the minims under one bar (here n only); d and c for the crossed-ascender d (here t only); s for the circle with a vertical stroke (here b only); l for the tall long s (here s only); i for the figure 4 (here u only). Also the tilde (n), and the signs for *Maiestas Vestra*, *Anglie* and the `potto` group, which have no row here.
+- **Values only in `key.tsv`.** Most of the 105 rows: the values h, c (six shapes), x, m (six shapes), the doubled letters (ss, tt, cc), the syllables com, cr, st, sc, rum, per, nu, quod, and the word signs for *Francie*, *Rege*, *matrimonium*, *hoc*, *Cesar* (a q with a mark above) and *alpha* (the Swiss).
+- **Conflicts.** (1) The small round e: u in `key_deburgo.md` (three words), c here (`key_deburgo.md` notes that the older `key_delaude.md` also had c). (2) The larger v: d there (one word), the plain v is h here; the shapes may differ. (3) The w with closed loops: l there, the w-like wave without a long bar is h here; the shapes may differ. (4) The long-s family: besides s, the tall long s is l once there, and the short long s is p; here the long s with a crossbar is c. `key_deburgo.md` itself calls this family not settled.
+- **One shape that agrees with a remark of `key_deburgo.md`.** It lists the yogh with a tail and the plain 3 as possibly two signs; here the plain 3 is b and the 3 with a flat top bar and a tail is r.
+- For the other signs of `key_deburgo.md` (several) we found no shape in `key.tsv` that matches.
 
 ## Tests
 
