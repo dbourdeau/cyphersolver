@@ -1,0 +1,186 @@
+{
+ "schema_version": 1,
+ "target": "barragan1920_estrada",
+ "title": "General Juan Barragán, National Palace, to Major E. Estrada, telegram in \"Clave Sría. de Guerra\" on prisoners, 19 April 1920",
+ "documents": [
+  {
+   "id": "t1",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/134, PDF p. 58",
+   "date": "19 April 1920",
+   "year": 1920,
+   "country": "Mexico",
+   "route": "Mexico City -> Ciudad Bravos (Chilpancingo), Guerrero",
+   "places": {
+    "from": "Mexico City",
+    "to": "Ciudad Bravos (Chilpancingo), Guerrero"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 107,
+    "distinct": 45,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_134.pdf#page=58",
+    "image_quality": "fair",
+    "notes": "Handwritten received telegraph form with partial pencilled letters by the recipient; 107 two-digit tokens verified on cropped high-resolution scan."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Four consecutive 26-letter shifted alphabets (Clave Sría. de Guerra): 01-26 starting at o (13=a), 27-52 starting at t (34=a), 53-78 starting at z (54=a), 79-99 starting at s (87=a).",
+  "symbol_kind": "digits",
+  "word_division": "none",
+  "distinct_symbols": 45,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unpublished",
+   "where": "Bernardo Montalvo (0xmontalvo) published the four-row key (rows O, T, Z, S, from the 14-15 April 1920 telegrams); Daniel Bourdeau recorded an unpublished draft reading in catalogue #13017 (vetting.key_held). Partial pencilled letters also appear on the sheet.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Visual transcription verification from Memórica PDF scan and replay/control packaging.",
+  "tools": [
+   "Python 4-band shift replay",
+   "Python bigram control script"
+  ],
+  "models": [
+   "Gemini"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Applied Bernardo Montalvo's published four-row Clave Sría. de Guerra key (rows O, T, Z, S: 01=o, 27=t, 53=z, 79=s, from the 14-15 April 1920 telegrams) to the 107 transcribed tokens; 102/107 tokens (95.3%) and 16/19 cipher words (84.2%) decode literally, with 3 words (5 single-letter telegraph slips) marked in brackets.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "2,000 shuffled-key trials in control.py; real key strongly separates from null (p <= 0.0005).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read with known key",
+  "first_break": false,
+  "method_basis": "Applied Bernardo Montalvo's published Clave Sría. de Guerra key (rows O, T, Z, S, from 14-15 April 1920 telegrams; catalogue #13017 vetting.key_held) to the transcription verified on the Memórica scan.",
+  "key_evidence": "Published four-row Clave Sría. de Guerra key (rows O, T, Z, S) established by Bernardo Montalvo from the 14-15 April 1920 telegrams, confirmed by 2,000-trial shuffled-key control (p <= 0.0005).",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.842,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "Measured by docs/_replay.py over reading.md: 16/19 cipher words exact (84.2%, 3 marked words = 3 holes; 102/107 cipher tokens exact = 95.3%, 0.0% unmarked).",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "pass",
+   "notes": "Passed docs/_replay.py --check (84.2% word exact, 95.3% unit exact, 0.0% unmarked), docs/_check_profile.py, and control.py."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry #13017.",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "published": false,
+    "note": "Draft reading held in catalogue #13017 (vetting.key_held).",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "montalvo",
+    "role": "key or decipherment used",
+    "note": "Published Clave Sría. de Guerra key (rows O, T, Z, S, from the 14-15 April 1920 telegrams)."
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "note": "Full transcription, key replay, control, reading, and translation.",
+    "date": "2026-12-28"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "3 marked cipher words (cap[i]tal, segurida[de]s, inf[o]rmand[o])",
+    "blocker": "needs-physical-access",
+    "detail": "Five single-letter telegraph/encipherer slips on the received sheet (92 for 95, 17 39 for 16 38/37 38, 10 for 01, 91 for 01/48/68). Because no surviving period key sheet is held, these 3 words count as holes under README Conventions (16/19 = 84.2%); consulting the sender's draft or a surviving period key sheet in AHSEDENA is needed to confirm the slips."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "t1",
+    "label": "Telegram no. 16, PDF p. 58",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.842,
+    "cipher_words": 19,
+    "holes": 3,
+    "cipher_markup": "⟦⟧",
+    "summary": "Barragán orders the prisoners mentioned two days earlier sent to Mexico City under proper guard, with their names.",
+    "reading_review": {"grade": "B", "by": "B. Dudout (review assisted by Claude, Sonnet 5.6)", "date": "2026-12-29", "note": "Model review: exp. XI/481.5/134, PDF p. 58 compared with the transcription and key.tsv re-applied; 16 of 19 words exact, the 3 slips are on the sheet as written. The sheet carries partial pencilled letters. Key: Montalvo's published rows. No human has read this text."}
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository; linked to Memórica México scan."
+ }
+}
