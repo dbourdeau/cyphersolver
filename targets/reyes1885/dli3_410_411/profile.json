@@ -1,0 +1,244 @@
+{
+ "schema_version": 1,
+ "target": "reyes1885/dli3_410_411",
+ "title": "Porfirio Díaz to Bernardo Reyes, two telegrams of 27 November 1885 (CEHM-Carso DLI.3.410.1, DLI.3.411.1) (addition to reyes1885)",
+ "documents": [
+  {
+   "id": "DLI.3.410.1",
+   "read": "not read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DLI (Bernardo Reyes), DLI.3.410.1",
+   "date": "27 November 1885",
+   "year": 1885,
+   "country": "Mexico",
+   "route": "Porfirio Díaz (Mexico City) -> Bernardo Reyes (Monterrey)",
+   "places": {
+    "from": "Mexico City",
+    "to": "Monterrey"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": true,
+    "source": "The rest of the telegram is in clear."
+   },
+   "length": {
+    "tokens": 5,
+    "distinct": 5,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/3/410/1/DLI.3.410.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Copied once by one agent."
+   }
+  },
+  {
+   "id": "DLI.3.411.1",
+   "read": "not read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DLI (Bernardo Reyes), DLI.3.411.1",
+   "date": "27 November 1885",
+   "year": 1885,
+   "country": "Mexico",
+   "route": "Porfirio Díaz (Mexico City) -> Bernardo Reyes (Monterrey)",
+   "places": {
+    "from": "Mexico City",
+    "to": "Monterrey"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": true,
+    "source": "The rest of the telegram is in clear."
+   },
+   "length": {
+    "tokens": 9,
+    "distinct": 9,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/3/411/1/DLI.3.411.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Copied once by one agent."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "syllabic"
+  ],
+  "summary": "The 1885 Díaz-Reyes code of reyes1885: three-figure syllables and an alphabetical word list, with a plural mark.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 14,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "sibling_key": "targets/reyes1885/key_1885.tsv"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Repository, pull requests and web searched on 28 Dec 2026; DECODE by query, HCPortal and the printed papers not checked."
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout asked for the work. No person has checked the transcription or the reading.",
+  "tools": [
+   "decrypt.py",
+   "verification/measure.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "key_1885.tsv and the 1885/1886 shift law of reyes1885: 6 of 8 cipher words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "The run aconsejarles against 200 keys with the syllables permuted: -2.549, best -2.588.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "1518 constitución and 1904 descontento, proposed from the alphabetical place and the sentence; one occurrence each.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Table and shift law of targets/reyes1885; two values proposed, not validated.",
+  "first_break": false,
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.75,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "6 cipher words of 8 from the table and the shift law (reading.md)",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "too short",
+   "notes": "One run of seven groups; see README.md."
+  },
+  "provenance": "contributed",
+  "key_file": "values.tsv",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "Lead 12925.",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "agp1p7",
+    "role": "key or decipherment used",
+    "note": "The 1885 table and the shift law of targets/reyes1885.",
+    "date": "2026-12-21"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "With Claude agents.",
+    "date": "2026-12-28"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "1518 (proposed constitución)",
+    "blocker": "no-key-material",
+    "detail": "One occurrence, in no table."
+   },
+   {
+    "item": "1904 (proposed descontento)",
+    "blocker": "no-key-material",
+    "detail": "One occurrence, in no table; other words fit."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "DLI.3.410.1",
+    "label": "DLI.3.410.1, 27 Nov 1885",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "decoded, not read",
+    "read_share": 0.8,
+    "cipher_words": 5,
+    "holes": 1,
+    "cipher_markup": "⟦⟧",
+    "summary": "Díaz tells Reyes that, for the appointment in question, this is not the case of the [constitution]."
+   },
+   {
+    "doc": "DLI.3.411.1",
+    "label": "DLI.3.411.1, 27 Nov 1885",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "decoded, not read",
+    "read_share": 0.667,
+    "cipher_words": 3,
+    "holes": 1,
+    "cipher_markup": "⟦⟧",
+    "summary": "Díaz says that the [malcontents] have no direction for advising them."
+   }
+  ],
+  "notes": "No reading_review: it is for the reviewer."
+ }
+}

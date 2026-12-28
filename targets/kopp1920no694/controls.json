@@ -1,0 +1,88 @@
+{
+  "target": "kopp1920no694",
+  "catalogue_id": 6636,
+  "key_number": "10",
+  "width": 24,
+  "external_58_bigram_controls": {
+    "framed_484_5000_random_orders": {
+      "n_trials": 5000,
+      "observed": 0.4262,
+      "null_mean": 0.27367,
+      "null_sd": 0.01889,
+      "null_max": 0.36383,
+      "z_score": 8.08,
+      "beats_observed": 0
+    },
+    "framed_484_276_swaps": {
+      "total_swaps": 276,
+      "better_or_equal": 1,
+      "best_swap": 0.42827
+    },
+    "unframed_483_5000_random_orders": {
+      "n_trials": 5000,
+      "observed": 0.33402,
+      "null_mean": 0.27236,
+      "null_sd": 0.01849,
+      "null_max": 0.34025,
+      "z_score": 3.34,
+      "beats_observed": 2
+    }
+  },
+  "internal_blind_review_wikipedia_4gram_controls": {
+    "note": "Recorded from internal blind review on sealed blind transcription using Stomoniakov held-out 40% Russian Wikipedia 4-gram LM.",
+    "framed_5group_vs_200_shuffles": {
+      "real": -3.5303,
+      "mean": -5.0299,
+      "sd": 0.085,
+      "max": -4.8134,
+      "z": 17.64,
+      "exceedances": "0/200"
+    },
+    "framed_5group_vs_2000_random_orders": {
+      "real": -3.5303,
+      "mean": -5.0013,
+      "sd": 0.093,
+      "max": -4.6776,
+      "z": 15.81,
+      "exceedances": "0/2000"
+    },
+    "raw_unframed_vs_200_shuffles": {
+      "real": -4.4301,
+      "mean": -5.0279,
+      "sd": 0.0813,
+      "max": -4.7659,
+      "z": 7.35,
+      "exceedances": "0/200"
+    },
+    "raw_unframed_vs_2000_random_orders": {
+      "real": -4.4301,
+      "mean": -5.0073,
+      "sd": 0.0935,
+      "max": -4.6788,
+      "z": 6.17,
+      "exceedances": "0/2000"
+    }
+  },
+  "final_edition_stomoniakov_wikipedia_4gram_controls": {
+    "6636_final_full": {
+      "observed": -3.2885,
+      "null_mean": -4.8861,
+      "null_sd": 0.0956,
+      "null_max": -4.5674,
+      "z_score": 16.71,
+      "beats_2000": 0,
+      "swaps_better_or_equal_of_276": 0,
+      "best_swap": -3.4027
+    },
+    "6636_final_unframed_483": {
+      "observed": -4.3409,
+      "null_mean": -4.891,
+      "null_sd": 0.093,
+      "null_max": -4.5306,
+      "z_score": 5.92,
+      "beats_2000": 0,
+      "swaps_better_or_equal_of_276": 39,
+      "best_swap": -3.8109
+    }
+  }
+}

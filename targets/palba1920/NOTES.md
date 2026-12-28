@@ -1,6 +1,6 @@
 # Catalogue 9604 · Lwów reception 1637, 23 December 1920, keyword ПАЛЬБА
 
-Status: in progress. Read in part: 20 of 76 cipher words read as the figures stand (26%), measured on `reading.md`.
+Status: in progress. Read in part: 26 of 67 cipher words read as the figures stand (38.8%), measured on `reading.md` (28 Dec 2026, after the rules for groups ending in 3333 and 33; issue #3615). One of the 26 (Помазкин) rests on a choice of sense, see Reading.
 
 ## The document
 
@@ -16,7 +16,7 @@ then the unused letters of the 29-letter alphabet (а-я without ё, й, ъ, э;
 keyword; the columns are numbered in turn from the left downwards and from the right upwards (first column down, last
 column up, second down, next to last up ...). The rule is the Polish cipher bureau's typed sheet, CAW-WBH
 I.301.8.631, part 1, PDF p. 80; the same rule gives the bureau's own Kursk table (01 к, 02 а, 03 д, 04 и, 05 о ...).
-`python decode.py` writes `decryption.txt`, the unedited output of the key.
+`python decode.py` writes `decryption.txt`, the unedited output of the key. Groups named in `rules.tsv` are read by another rule (one letter for a group ending in 3333, two letters and a filler for a group ending in 33, or the last pair taken off by itself); the filler shows as |.
 
 The header word palxba is ПАЛЬБА (x for ь) and is the keyword; additives 245013 and 310542 in turn, restarting
 after each stop. Tarruck Wheeler tested the header word (issue #3615, 24 Dec 2026); it also ranks first of all
@@ -36,12 +36,15 @@ Operational report of the staff of the 60th Division to 18 hours on 22 December:
 180th Brigade (538th ... Starokonstantinov ...; 540th ... Krasno...), no reports from the 179th Brigade for lack of
 contact with the 535th Regiment, otherwise no change; signed Pomazkin. The copy is badly garbled.
 
-- **Groups ending in 3333** (correction by Tarruck Wheeler, issue #3615, 24 Dec 2026, 20:28 UTC): each carries one letter, the first pair minus the first two figures of the additive whose turn it is; 3333 is filler. This gives час (583333), следующее (533333), полк (573333), бригада (363333) and изменений (453333). Not yet applied to `decryption` or to the count, which stay as first checked.
+- **Groups ending in 3333** (correction by Tarruck Wheeler, issue #3615, 24 Dec 2026, 20:28 UTC): each carries one letter, the first pair minus the first two figures of the additive whose turn it is; 3333 is filler. This gives час (583333), следующее (533333), полк (573333) and бригада (363333, under 245013 as the turn asks; the transcription gives 310542). 4533333 has seven figures and stays unread.
+- **Groups ending in 33, and the last pair alone** (Tarruck Wheeler, issue #3615, 28 Dec 2026, 12:08 and 15:04 UTC). Under 310542 a final 33 cannot be a letter, so the eight such groups are two letters and a filler: 552833 and 552833 ль (ноль twice), 571733 ка (полка), 562233 ды (бригады), 550933 ло (поступало), and 382733, 356833 and 571733 at the ends of the three place names. Under 245013 the 33 can be т: seven such groups stay three letters (пят three times, чет, тст, сшт, пгт), 387033 is left open, and 385933 is read as ин and a filler (Помазкин) by the sense: catalogue 9603 (poezd1920) ends the same name with 275933, where pair 20 is у, and only the filler reading gives the same name in both. Where only the last pair is garbled, the first four figures and the last pair are taken off separately: 431617 gives аб· (штаб[р]игом). Brice Dudout's test of a general rule (issue #4634) was negative, so `rules.tsv` names each group.
+- Applied 28 Dec 2026 (review of the follow-up on #3615): `rules.tsv`, `decode.py`, `decryption.txt`, `reading.md` and the count. Words that now come out whole: ноль, полка, бригада (twice), бригады, поступало, Помазкин; сг after декабр[я] is read as in 9603. The contributor's further proposals (one-figure changes for the garbled words, Кузьмин, Красноселка) are not counted.
+- The figures (Tarruck Wheeler, 28 Dec 2026, not checked by the review): all 121 typed groups compared with the scan (664/2, PDF pp. 60-61) agree with `transcription.tsv`; in 52166? a trace of a sixth figure is too faint to read. A pencil reception of 1637 is not on 664/1 PDF pp. 88-126.
 
 ## Remaining gaps
 
-- Garbled groups (most holes) - blocker: workable; a pencil reception of 1637 in 664/1 (as for 1651 on p. 120) not
-  searched.
+- Garbled groups (most holes) - blocker: workable; a pencil reception of 1637 in 664/1 (as for 1651 on p. 120) searched
+  on PDF pp. 88-126 only; the order of battle of the 60th Division not found in print.
 - Eight groups missing against the header count - blocker: illegible.
 
 ## Escalation

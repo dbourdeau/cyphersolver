@@ -239,6 +239,23 @@ earlier member of the family that bore the nisba. The internal evidence above na
 about 1349-1367. Narrowing the page is optional and waits on a source for Ibn Wahbān's death date. Source: `research/sweep_2026-11-24_arabic_treatises/README.md` (YEK section), branch
 `worktree-agent-ad884b8b47d2b32f1`.
 
+## Source note by Tarruck Wheeler (28 Dec 2026, issue #4638)
+
+Tarruck Wheeler, with Claude, searched the OpenITI corpus (57,852 text files, state of 27 December 2026) for the two verses and for the name. No image was read again. The texts are digital copies, nothing was compared with a printed edition, and no reader of Arabic has checked it. The review (AI agent) checked two weekdays and found entry 4 below in a web search; the rest is as reported.
+
+**The verses.** The second verse is in one work only, Ibn al-ʿAdīm's *Bughyat al-ṭalab* (all four copies in the corpus), in the entry on al-Agharr b. Aḥmad b. ʿAbd al-Munʿim b. Sinān. The piece has three verses there and opens with it. Ibn al-ʿAdīm had it from Abū l-Saʿādāt al-Mubārak b. Ḥamdān al-Mawṣilī, who read it in an old collection. The first verse was not found, so there is no second copy for the damaged word of line 2. Poetry encyclopedias, al-Warraq and books only in print were not searched.
+
+**Men called Ibn al-Qabāqibī before 1330.** Six, most of them clerks at Damascus, Safad and Tripoli:
+
+1. Shams al-Dīn Muḥammad b. ʿAlī al-Anṣārī, a senior clerk, d. Shawwāl 682 (al-Ṣafadī, *al-Wāfī*, vol. 4 p. 135; al-Dhahabī, *Taʾrīkh al-Islām*).
+2. His son Majd al-Dīn Yūsuf, overseer and chancery clerk of Tripoli, a poet, d. in Cairo, 701 (al-ʿAynī; al-Nuwayrī; al-Maqrīzī).
+3. Yūsuf's son Amīn al-Dīn Muḥammad, clerk in the army bureau at Damascus, d. 684 aged 26 (al-Ṣafadī; al-Dhahabī).
+4. Muḥyī al-Dīn Yaḥyā b. Muḥammad b. ʿAlī, by his name a brother of Yūsuf, taught hadith, d. Rabīʿ I 721 (Ibn Ḥajar, *al-Durar al-kāmina*, no. 2530).
+5. Yaḥyā's son Shams al-Dīn Muḥammad, b. 695, wrote chancery prose at Tripoli, a poet, d. there Monday 30 Muḥarram 726 (al-Dhahabī; al-Jazarī).
+6. Ṣadr al-Dīn Muḥammad b. Maḥmūd b. ʿUmar al-Anṣārī, chancery clerk at Safad, a poet, d. Thursday 4 Shaʿbān 695 (al-Jazarī; al-ʿAynī).
+
+None is the sender if the text dates from about 1349-1367: the last died in January 1326. But the name was borne by Syrian chancery clerks and poets in the generations just before, so it does not point to the 15th century. This supports the verdict above that the sender was an earlier member of the family. No member alive after about 1349 was found.
+
 ## Prior work
 
 First modern reading of the cipher lines, corrected in eight places by Alan Elbaum (above); the compiler's own solution, which his remark says he made, is lost with the leaf that followed. Not "never solved
