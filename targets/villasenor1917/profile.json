@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "villasenor1917",
-  "title": "General Pedro Villaseñor, Cholula, to General Pablo González, Tacubaya, part-cipher telegram no. 1278, 14 March 1917",
+  "title": "\"Clave Saturno\": General Pedro Villaseñor to General Pablo González, 14 March 1917, and General M. C. Larraga to the War Ministry, 2 February 1917",
   "documents": [
     {
       "id": "ahsedena-481-5-223-p206",
@@ -35,6 +35,39 @@
         "measured": true,
         "file": "ciphertext.txt"
       }
+    },
+    {
+      "id": "ahsedena-481-5-255-p6",
+      "read": "read in part",
+      "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.5/255, PDF p. 6",
+      "date": "2 February 1917 (date of the reply)",
+      "year": 1917,
+      "country": "Mexico",
+      "route": "Guerrero, San Luis Potosí -> Mexico City",
+      "places": {
+        "from": "Guerrero, San Luis Potosí",
+        "to": "Mexico City"
+      },
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_255.pdf#page=6",
+        "image_quality": "good",
+        "notes": "Copied by Tarruck Wheeler's agent; all 87 numbers compared with the scan by an AI agent in the review: no difference. No person has checked it."
+      },
+      "length": {
+        "tokens": 87,
+        "unit": "code groups",
+        "measured": true,
+        "file": "ciphertext_larraga.txt"
+      }
     }
   ],
   "system": {
@@ -42,9 +75,9 @@
       "homophonic",
       "nomenclator"
     ],
-    "summary": "Two-digit homophonic substitution (01-88) with twin-row homophones (+10 in 0x/1x, +20 in 2x/4x, 3x/5x, 6x/8x) plus nomenclator codes (05/15=orden, 35/55=fuerzas, 40=de, 84=que), interleaved with clear Spanish",
+    "summary": "Two-digit homophonic substitution (01-88) with twin-row homophones (+10 in 0x/1x, +20 in 2x/4x, 3x/5x, 6x/8x) plus nomenclator codes (05/15=orden, 35/55=fuerzas, 40=de, 84=que), interleaved with clear Spanish. The Larraga telegram names it \"Clave Saturno\" and adds 42=a, 49=g and the word numbers 45, 73/93, 74/94.",
     "symbol_kind": "digits",
-    "distinct_symbols": 39,
+    "distinct_symbols": 51,
     "homophones": {
       "used": true
     },
@@ -113,10 +146,22 @@
       ],
       "what": "Mechanical replay (docs/_replay.py) reproduces all 15 runs with 0.0% unmarked differences.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "verification",
+      "what": "Review by an AI agent for the maintainers: the key was run over the transcription by a separate script. All 122 numbers compared with the scan (PDF p. 206): no difference.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "sibling key",
+      "what": "Contributor (issue #4744): the Larraga telegram was solved from its own numbers by a program; its table is the one of the Villaseñor telegram. Joined in the review.",
+      "result": "worked"
     }
   ],
   "outcome": {
-    "class": "read",
+    "class": "read in part",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "All 39/39 distinct codes (122/122 tokens = 100%) recovered from repeated cipher words ('puntos', 'cubren', 'mis ordenes') and twin-row homophone offsets (+10/+20).",
@@ -124,9 +169,9 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 1.0,
+    "fraction_read": 0.8846,
     "fraction_read_method": "measured",
-    "fraction_read_source": "All 122 cipher numbers (39 distinct) mapped and all 26 cipher words read; 0.0% unmarked differences in replay.json.",
+    "fraction_read_source": "46 of 52 cipher words: Villaseñor 25 of 25, Larraga 21 of 27. Word codes by the sense.",
     "first_break": true,
     "verification": [
       "statistical test",
@@ -134,10 +179,29 @@
     ],
     "credits": [
       {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogue entry #12995.",
+        "date": "2026-12-27"
+      },
+      {
         "who": "agp1p7",
         "role": "solution",
         "date": "2026-12-28",
         "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): transcription from AHSEDENA Memórica scan (exp. XI/481.5/223 p. 206), homophonic+nomenclator key recovery, reading, translation, control.py, and replay."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "date": "2026-12-27",
+        "note": "Catalogue entry #12989 (the Larraga telegram)."
+      },
+      {
+        "who": "tarruckwheeler",
+        "role": "solution",
+        "date": "2026-12-28",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/4744",
+        "note": "The Larraga telegram in the same key: transcription, own key from its numbers, the match, the name \"Clave Saturno\", seven more values, reading. With Claude (Anthropic); CC BY 4.0."
       }
     ],
     "texts": [
@@ -150,13 +214,44 @@
         "translation": "translation.md",
         "language": "es",
         "state": "read",
-        "cipher_words": 26,
+        "cipher_words": 25,
         "holes": 0,
-        "summary": "Gen. Pedro Villaseñor reports from Cholula that the forces formerly under Gen. Dávila were ten times larger than his own, lists the posts in Puebla and Morelos currently held by his troops, and notes that this excludes the 850 men operating on the borders of Guerrero, Oaxaca, and Puebla."
+        "summary": "Gen. Pedro Villaseñor reports from Cholula that the forces formerly under Gen. Dávila were ten times larger than his own, lists the posts in Puebla and Morelos currently held by his troops, and notes that this excludes the 850 men operating on the borders of Guerrero, Oaxaca, and Puebla.",
+        "read_share": 1.0,
+        "floor_used": true,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #4719 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-28",
+          "note": "Read in Spanish: clear and cipher together. All 25 cipher words come from the key; the word codes 05/15 (orden) and 35/55 (fuerzas or tropas) are fixed by sense. No person has checked the reading or the images."
+        }
+      },
+      {
+        "doc": "ahsedena-481-5-255-p6",
+        "label": "2 February 1917, Gen. M. C. Larraga to the War Ministry (exp. XI/481.5/255, p. 6)",
+        "state": "read in part",
+        "language": "es",
+        "transcription": "ciphertext_larraga.txt",
+        "decryption": "decryption_larraga.txt",
+        "reading": "reading_larraga.md",
+        "translation": "translation_larraga.md",
+        "summary": "Larraga reports a clash at Coxcatlán: more than a thousand of the enemy are advancing and his men withdrew when their ammunition ran out. The enemy has received smuggled ammunition.",
+        "cipher_words": 27,
+        "holes": 6,
+        "read_share": 0.7778,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #4744 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-28",
+          "note": "Read in Spanish: clear and cipher together. 21 of 27 cipher words come from the key; five numbers, each used once, are not read, and enemigo, parque and con rest on the sense. Compared with the scan by an AI agent. No person has checked it."
+        }
       }
     ],
     "key_file": [
-      "key.tsv"
+      "key.tsv",
+      "key_larraga.tsv"
     ],
     "provenance": "contributed",
     "fraction_read_unit": "words",
@@ -180,6 +275,19 @@
       },
       "verdict": "pass",
       "notes": "5,000-trial length-preserving random permutation of the 39 mapped codes in key.tsv (control.py): z = +6.01, 0/5000 exceedances, p = 0.000200."
-    }
+    },
+    "key_evidence": "The key of the Villaseñor telegram, made without the Larraga telegram, has a value for 70 of its 87 numbers, and 69 of them fit.",
+    "gaps": [
+      {
+        "item": "Larraga: 99, 10, 34, 31, 80",
+        "blocker": "no-key-material",
+        "detail": "each stands once; no code list is known."
+      },
+      {
+        "item": "Larraga: avan[z]a",
+        "blocker": "no-key-material",
+        "detail": "the sheet has 88 (m) for 58 (z), clearly."
+      }
+    ]
   }
 }

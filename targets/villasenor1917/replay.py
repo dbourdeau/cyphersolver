@@ -1,4 +1,4 @@
-"""Mechanical replay for villasenor1917 (catalogue #12995)."""
+"""Mechanical replay for villasenor1917 (catalogue #12995, and #12989: the Larraga telegram, runs P006)."""
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -25,22 +25,35 @@ READINGS = {
     "P206_R12": "comprendidos",
     "P206_R13": "cubren",
     "P206_R14": "ochocientos cincuenta",
-    "P206_R15": "operan en las fronteras de"
+    "P206_R15": "operan en las fronteras de",
+    "P006_R01": "que enemigo",
+    "P006_R02": "mas",
+    "P006_R03": "[..] avan[z]a [..] [..]",
+    "P006_R04": "encuentro con",
+    "P006_R05": "mis fuerzas",
+    "P006_R06": "agotado escaso parque",
+    "P006_R07": "que lamentar",
+    "P006_R08": "enemigo ha",
+    "P006_R09": "contrabando de parque y [..]",
+    "P006_R10": "me informan [..]",
+    "P006_R11": "reciben",
 }
 
 
 def load_key():
     mp = {}
-    for ln in (HERE / "key.tsv").read_text(encoding="utf-8").splitlines()[1:]:
-        parts = ln.split("\t")
-        if len(parts) >= 2 and parts[0].strip():
-            mp[parts[0].strip()] = parts[1].strip()
+    for name in ("key.tsv", "key_larraga.tsv"):
+        for ln in (HERE / name).read_text(encoding="utf-8").splitlines()[1:]:
+            parts = ln.split("\t")
+            if len(parts) >= 2 and parts[0].strip():
+                mp[parts[0].strip()] = parts[1].strip()
     return mp
 
 
 def mechanical():
     mp = load_key()
-    for ln in (HERE / "ciphertext.txt").read_text(encoding="utf-8").splitlines():
+    text = "\n".join((HERE / f).read_text(encoding="utf-8") for f in ("ciphertext.txt", "ciphertext_larraga.txt"))
+    for ln in text.splitlines():
         if not ln.strip() or ln.startswith("#"):
             continue
         rid, ct = ln.split("\t", 1)

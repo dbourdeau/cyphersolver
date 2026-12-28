@@ -1,0 +1,361 @@
+{
+ "schema_version": 1,
+ "target": "orgesch1921",
+ "title": "Four cipher messages of the Orgesch in Baden, May and June 1921 (catalogue 13082)",
+ "documents": [
+  {
+   "id": "chi196",
+   "read": "read in part",
+   "shelfmark": "Landesarchiv Baden-Württemberg, Generallandesarchiv Karlsruhe, 309 Nr. 6146, image 8",
+   "date": "1 June 1921",
+   "year": 1921,
+   "country": "Germany",
+   "route": "Mannheim -> Heidelberg",
+   "places": {
+    "from": "Mannheim",
+    "to": "Heidelberg"
+   },
+   "language": "German",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 196,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "http://www.landesarchiv-bw.de/plink/?f=4-1105361",
+    "image_quality": "good",
+    "notes": "Copied by the contributor. The scan was not compared in the review (the archive’s site is not open to automatic access)."
+   }
+  },
+  {
+   "id": "chi258",
+   "read": "read",
+   "shelfmark": "Landesarchiv Baden-Württemberg, Generallandesarchiv Karlsruhe, 309 Nr. 6146, image 9",
+   "date": "25 May 1921",
+   "year": 1921,
+   "country": "Germany",
+   "route": "unknown -> Heidelberg",
+   "places": {
+    "from": "unknown",
+    "to": "Heidelberg"
+   },
+   "language": "German",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 258,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "http://www.landesarchiv-bw.de/plink/?f=4-1105361",
+    "image_quality": "good",
+    "notes": "Copied by the contributor. The scan was not compared in the review (the archive’s site is not open to automatic access)."
+   }
+  },
+  {
+   "id": "chi105",
+   "read": "read in part",
+   "shelfmark": "Landesarchiv Baden-Württemberg, Generallandesarchiv Karlsruhe, 309 Nr. 6146, image 10",
+   "date": "31 May 1921",
+   "year": 1921,
+   "country": "Germany",
+   "route": "Oberschefflenz -> Heidelberg",
+   "places": {
+    "from": "Oberschefflenz",
+    "to": "Heidelberg"
+   },
+   "language": "German",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 95,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "http://www.landesarchiv-bw.de/plink/?f=4-1105361",
+    "image_quality": "good",
+    "notes": "Copied by the contributor. The scan was not compared in the review (the archive’s site is not open to automatic access)."
+   }
+  },
+  {
+   "id": "chi114",
+   "read": "read",
+   "shelfmark": "Landesarchiv Baden-Württemberg, Generallandesarchiv Karlsruhe, 309 Nr. 6146, image 11",
+   "date": "2 June 1921",
+   "year": 1921,
+   "country": "Germany",
+   "route": "Adelsheim -> Heidelberg",
+   "places": {
+    "from": "Adelsheim",
+    "to": "Heidelberg"
+   },
+   "language": "German",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 114,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "http://www.landesarchiv-bw.de/plink/?f=4-1105361",
+    "image_quality": "good",
+    "notes": "Copied by the contributor. The scan was not compared in the review (the archive’s site is not open to automatic access)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "Single columnar transposition of width 17 with the key sentence DER MAI IST GEKOMMEN; letters written in five-letter groups.",
+  "symbol_kind": "letters",
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "none",
+  "distinct_symbols": 25
+ },
+ "conditions": {
+  "first_date": "2026-12-21",
+  "last_date": "2026-12-28",
+  "prior_solution": {
+   "exists": "no",
+   "where": "Image 71 of the same file deciphers a fifth message (Chi. 278) with the same key. The contributor went through all 230 images and found no decipherment of these four.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Contributors sent the work (issue #4774); no person is recorded as having checked the reading.",
+  "models": [
+   "Claude (Anthropic)",
+   "Google Gemini"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-21",
+   "kind": "key from source",
+   "what": "This project noted the key sentence in the file and opened the four messages with it (research/hunt_2026-12-21/germany/held.json).",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Contributor: the four messages in full, and the control message Chi. 278.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "reading",
+   "what": "Contributor: the texts, and the place of the two missing groups in Chi. 105.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Review: own transposition of the posted groups with the key; 76 of 93 words exact.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "The key sentence is written in the prosecutors’ file (images 10 and 71).",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "mixed",
+  "key_file": "key.tsv",
+  "fraction_read": 0.8172,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py: 76 of 93 cipher words.",
+  "key_evidence": "The key sentence and the column numbers stand in the file itself, over a fifth message deciphered in 1921.",
+  "gaps": [
+   {
+    "item": "Chi. 105: nine words with one letter missing",
+    "blocker": "no-key-material",
+    "detail": "two groups of five letters were left out on the only sheet; the receiver also could not read it (Chi. 196)"
+   },
+   {
+    "item": "typing slips in the four messages",
+    "blocker": "open-codes",
+    "detail": "single wrong or exchanged letters; the words are not in doubt"
+   }
+  ],
+  "credits": [
+   {
+    "who": "johansson",
+    "role": "solution",
+    "date": "2026-12-28",
+    "note": "Texts, translation and the repair of Chi. 105, with Google Gemini; MIT licence.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4774"
+   },
+   {
+    "who": "johansson",
+    "role": "transcription",
+    "date": "2026-12-28",
+    "note": "Copy of the four messages.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4774"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Key sentence and grid in the prosecutors’ file, 1921."
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-21",
+    "note": "Found the messages and the key in the file (research/hunt_2026-12-21/germany/held.json)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "chi196",
+    "label": "Chi. 196, 1 June 1921",
+    "state": "read in part",
+    "language": "de",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.txt",
+    "reading": "reading_chi196.md",
+    "translation": "translation.md",
+    "cipher_markup": "«»",
+    "cipher_words": 27,
+    "holes": 3,
+    "read_share": 0.8889,
+    "summary": "The writer cannot read message 105, has nothing for Upper Silesia yet, and asks whether consignments are on the way. Surplus police weapons seem to have been destroyed.",
+    "note": "24 of 27 cipher words exact.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Issue review of #4774 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "German sentences without a break; the changed letters are typing slips. The scan was not compared in the review (the archive’s site is not open to automatic access). No person has checked it."
+    }
+   },
+   {
+    "doc": "chi258",
+    "label": "Chi: 258, 25 May 1921",
+    "state": "read",
+    "language": "de",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.txt",
+    "reading": "reading_chi258.md",
+    "translation": "translation.md",
+    "cipher_markup": "«»",
+    "cipher_words": 33,
+    "holes": 2,
+    "read_share": 0.9394,
+    "summary": "A call to find members who can go to Upper Silesia as reinforcements, with bounty, food and pay.",
+    "note": "31 of 33 cipher words exact. Read by the floor for short texts.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Issue review of #4774 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "German sentences without a break; the changed letters are typing slips. The scan was not compared in the review (the archive’s site is not open to automatic access). No person has checked it."
+    },
+    "floor_used": true
+   },
+   {
+    "doc": "chi105",
+    "label": "Chi: 105, 31 May 1921",
+    "state": "read in part",
+    "language": "de",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.txt",
+    "reading": "reading_chi105.md",
+    "translation": "translation.md",
+    "cipher_markup": "«»",
+    "cipher_words": 17,
+    "holes": 10,
+    "read_share": 0.4118,
+    "summary": "Kessler reports that Captain Damm has been under arrest since Saturday and that he has taken his place.",
+    "note": "7 of 17 cipher words exact. Ten letters are missing on the sheet; their place is found from the heading (105 letters) and the sense.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Issue review of #4774 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "German sentences without a break; the changed letters are typing slips. The scan was not compared in the review (the archive’s site is not open to automatic access). No person has checked it."
+    }
+   },
+   {
+    "doc": "chi114",
+    "label": "Chi 114, 2 June 1921",
+    "state": "read",
+    "language": "de",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.txt",
+    "reading": "reading_chi114.md",
+    "translation": "translation.md",
+    "cipher_markup": "«»",
+    "cipher_words": 16,
+    "holes": 2,
+    "read_share": 0.875,
+    "summary": "Herrmann reports weapons seized at Wittmer’s in Seligental and asks whether a newspaper article should still appear.",
+    "note": "14 of 16 cipher words exact. Read by the floor for short texts.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Issue review of #4774 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "German sentences without a break; the changed letters are typing slips. The scan was not compared in the review (the archive’s site is not open to automatic access). No person has checked it."
+    },
+    "floor_used": true
+   }
+  ]
+ }
+}
