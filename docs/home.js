@@ -97,17 +97,11 @@
   try{ if(localStorage.getItem(KEY)==='off' || sessionStorage.getItem(KEY)==='seen') return; }catch(e){}
   if(new URLSearchParams(location.search).has('nonotice')) return;
   const base='';
-  // the count comes from the page's own momentum line ("937 of 1,081 taken on so far"), written at each build
-  let solved=937;
-  const mb=[...document.querySelectorAll('.momentum span')].find(x=>/taken on/.test(x.textContent));
-  if(mb){ const n=parseInt(mb.querySelector('b')?.textContent.replace(/[^0-9]/g,''),10); if(n) solved=n; }
   const wrap=document.createElement('details');
   wrap.className='hc-notice';
   wrap.innerHTML=`<summary>Community news &middot; HistoCrypt 2027 submissions</summary>
     <h2>Thank you, all of you</h2>
     <p>To everyone who has sent a transcription, a correction, a key, a lead or a review: thank you for being part of this project. Every one of those results carries your work, and you are credited on the <a href="${base}contributors.html">contributors page</a>.</p>
-    <div class="count"><b>${solved}</b><span>solved so far, and counting. ${solved<1000 ? `We are almost at 1,000: only ${1000-solved} to go.` : 'Past 1,000!'}</span></div>
-    <div class="bar" aria-hidden="true"><i style="width:${Math.min(100,solved/10)}%"></i></div>
     <div class="hc"><strong>Solved a cipher with AI? Submit it to HistoCrypt 2027.</strong> The International Conference on Historical Cryptology (Stockholm, 22&ndash;23 June 2027) has a separate track for AI-assisted cipher solutions. They go in as structured evidence records through the HistoCrypt cipher solution portal, not as papers through EasyChair, and accepted solutions are credited in a joint overview article. Submissions close 22 January 2027. Please submit only your best one to three solutions, so the organizers are not overloaded. <a href="https://histocrypt.kopaldev.de/" target="_blank" rel="noopener">Open the solution portal</a> &middot; <a href="https://histocrypt.org/cfp/" target="_blank" rel="noopener">read the call</a>.</div>
     <div class="row"><label><input type="checkbox"> Don't show this again</label><button class="ok" type="button">Close</button></div>
 `;
