@@ -41,6 +41,10 @@ Corrections to the work below:
 - **Transcription.** The sixth sign of the port is ")", not 1; Digges has ")" too. In the other copies 6 is E and ɔ is R, so the spelling of this copy is not certain sign by sign; the word is (Read).
 - **Transcription.** "tt" is the same figure as the seventh sign of the nine-sign run: two uprights crossed by two strokes, ♯ here. Digges sets them differently (ℵ, ⊏). If they are one sign,
   the code for Alençon stands inside the run. Not proved.
+- **R8363 signs** (28 Dec 2026, crop of f. 398r): 2 ) ‡ ε ɔ 4, not 2 1 ⌘ ε 9 4.
+- **R8362 date** (28 Dec 2026): Burghley's letter on the 23 days is of 12 January 1573 (Read 1925, p. 248 n. 3), not 24 January.
+- **The envoy** (28 Dec 2026): La Mole in the Folger chronology and Read 1960, but not certain. Read 1925 (pp. 247-248) gives to La Mole what Walsingham reports of "Steward",
+  and Steward had gone to La Rochelle by 20 January (Digges p. 313, scan n328), so the two identifications clash.
 - **Copies.** The word has six witnesses in four letters (Digges pp. 301, 303, 313, 327; Harley R8363, R8364), not five.
 
 ## Update 1 Oct 2026: the people (Adam Wright; Folger chronology)
@@ -53,7 +57,7 @@ Adam Wright (email, 1 Oct 2026) pointed to the Folger *Elizabethan Court Day by 
 - "<tt> ymagined" = Alençon imagining; "yf <3> shoulde soe doe" = if Alençon should do so (she would marry him).
 - "he spake with Glascoe <3>" = "he spoke with the Queen": so the digit 3 follows Glascoe/Hall where the summary has the Queen, but stands alone for Alençon;
   **3 is left unread** (Adam's 3 = Alençon fits the lone 3 only). The nine-sign run may carry the marriage ("she would marry him"); no phrase tried fits the shape.
-- The ship = the one Maisonfleur had sent for Alençon; the Folger entry for 22 Jan says it waited 23 days off the French coast = the "23 daies" of R8362 (24 Jan).
+- The ship = the one Maisonfleur had sent for Alençon; the Folger entry for 22 Jan says it waited 23 days off the French coast = the "23 daies" of R8362 (12 Jan, corrected 28 Dec 2026).
   The 11 Dec 1572 BL item (Cotton Vespasian F VI f. 197, St Valery) Adam also cites is the item already used for VALERY above.
 So **"Glasgow" is a cover-name for the Duke, not James Beaton**: the earlier readings below (and on r8362) took it for the Archbishop on the name alone and are superseded.
 Grade I (sense, from a summary; we do not know where Read had the plaintext). The boxed [9] now reads as a code for Alençon ("concerning [9]", "sent from [9]", "ruin of [9]",
@@ -107,7 +111,7 @@ for the Duke of Alençon's party (first read as the Archbishop of Glasgow's, cor
 |---|---|---|---|
 | Burghley, Westminster 11 Dec 1572 (p. 301) | "provide a passenger to attend at Harwich. Le the Port of" | 2 0 ǂ 6 ɔ Δ | |
 | Walsingham, Paris 22 Dec 1572 (p. 303) | "he desireth that the ship may stay at … 9 or 10 days" | 2 ɔ ǂ 6 r y | |
-| Walsingham, Paris 20 Jan 1573 (p. 313, R8363) | "departed hence to … with intention to imbarque there" | 2 ) ⌘ Ꮾ ) 4 | 2 1 ⌘ ε 9 4 |
+| Walsingham, Paris 20 Jan 1573 (p. 313, R8363) | "departed hence to … with intention to imbarque there" | 2 ) ⌘ Ꮾ ) 4 | 2 ) ‡ ε ɔ 4 |
 | Burghley, Feb 1573 (p. 327, R8364) | "a ship sent to …" | 20 ǂ H Ꮾ ) | 2 0 ‡ H 6 ) |
 
 All six witnesses have six signs, with the same first sign (2) and the same third sign (ǂ/⌘/‡), and differing signs
@@ -116,14 +120,14 @@ is a port in France where a ship waits for passengers bound for England (Harwich
 own file of 1572-73 correspondence, Cotton MS Vespasian F VI, holds as item 111 (f. 197) "A French letter; earnestly
 desiring that a ship might be kept in waiting at St. Valery. Dec. 11" [1572] (BL catalogue, after Planta 1802). That
 is the ship of the Walsingham letter at p. 303. **VALERY** has six letters, and Digges's Walsingham copy even ends
-"… r y". Letter by letter, V = 2, A = 0/1/ɔ, L = ǂ/⌘/‡, E = 6/Ꮾ/ε/H, R = ɔ/)/9/r/6, Y = Δ/4/y/). Digges's founts
+"… r y". Letter by letter, V = 2, A = 0/)/ɔ, L = ǂ/⌘/‡, E = 6/Ꮾ/ε/H, R = ɔ/)/r/6, Y = Δ/4/y/). Digges's founts
 and the letter-book copyist blur some signs (0/ɔ/), 1/9), so a few signs appear under two letters. The reading does not
 depend on them.
 
 Grade **M** (probable, not certain): the alphabet is not otherwise known, but the length, the repeated V and L, the
 "ry" ending and the St Valery ship in Walsingham's file agree. Harwich, Dover, Calais and Dieppe are all written in
 clear elsewhere in the letters. Dieppe (DIEPPE) also has six letters but needs different signs for its two Ps and two
-Es in every copy and has no support in the sources. The earlier note in `targets/walsingham1572/` (R8363, "2 1 ⌘ ε 9 4")
+Es in every copy and has no support in the sources. The earlier note in `targets/walsingham1572/` (R8363, "2 ) ‡ ε ɔ 4")
 reads the same way.
 
 With the place read, the passage runs: "by Davison's writing of a ship sent to [St] Valery, [tt] imagined that Hall
