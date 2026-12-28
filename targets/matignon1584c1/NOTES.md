@@ -1,6 +1,6 @@
 # Matignon's Cipher-1, 1584: BnF fr. 15568 ff. 151r-152r (catalogue 2840) and fr. 15567 f. 24 (catalogue 2838)
 
-Status: in progress. ff. 151r-152r are read in part (strict share 0.541, 373/689 whole words). f. 24 is read in part (Viktor Kvant: 106 of 114 words, 93.0%, after the alignment with its period decipherment of PR #1841; 93 of 114 decode as written). The
+Status: in progress. ff. 151r-152r are read in part (strict share 0.541, 373/689 whole words). f. 24 is read in part (Viktor Kvant: 106 of 114 words, 93.0%, after the alignment with its period decipherment of PR #1841; 93 of 114 decode as written). Second version of 29 December 2026 in `f24_v2/`: 112 of 119 items (94.1%), 17 of them by the clear text only; 95 of 119 by the key (79.8%). The
 siblings fr. 15567 f. 54 (decoded, not read, 0.530) and fr. 3255 f. 85 (already deciphered interlinearly in the
 period) were tested on 17 Nov 2026 and fail the bar (see Remaining gaps). **No person has checked this work.** The
 transcriptions, arbitrations, readings and reviews were made by Claude Opus 5.5 (Claude Code) for Brice Dudout, and, for
@@ -2032,6 +2032,25 @@ a tall straight shaft beside the loops. The first pass also labels
 None of those three contexts independently supplies *vous*. I would
 keep the two proposed expansions marked, without changing the key
 for `Sz`, `3h`, `CG` or `C3` generally.
+
+## F. 24r read again with its clear text (29 December 2026)
+
+Brice Dudout, with Claude agents, on the native Gallica scan (view 29). This builds on Viktor Kvant's alignment and on the notes of
+minimumnz above (*prudence*, *vous*, the royal sign). The eight holes were listed and the list hashed before the native scan was opened.
+A second reader (AI agent) saw crops only, without key or reading. Files: [f24_v2](f24_v2/README.md). The filed tables are not changed.
+
+- **Jollet** (item 77). Small letters of the time over the signs give *i o ll e t*, and clear line 7 has *Jollet passant par ceste ville*.
+  The second reader read *-ollet* there ("sure"; the first letter undecided). So the letter names the man who spread the rumours. He is not identified here.
+- **vous en userez** and **prudence** (items 74, 75). Clear line 7 is *Vous en userez par [v...] prudence accoustumee*. The second reader confirms *Vo[us] en userez* and *p[ar]*,
+  and could not read the group after it. *Prudence* rests on the signs. The abbreviated word before it, probably *vostre*, stays a hole.
+- **bon [nom?]** (item 74, signs 1-3). The clear text has an empty box here. Sign 2 may be the *o* of *d'Oraison*; the second reader was undecided. It stays a hole.
+- **The z sign.** Items 87 and 96 are the second half, or the whole, of one joined sign that ends *bruitz* and *raportez*; it also ends *scandalisez*, *qu'ilz* and *userez*.
+- **Clear lines corrected.** `f24_clear.txt` has, in line 5, "de quoy ie vous en ay ... veu qu'il importe au seruice" for *Vous en ay bien voulu advertir, pour ce* (or *par ce*) *qu'il importe pour le service*;
+  in line 6, "d'assez personnes et gens" for *en ces* (over a struck word) *provinces que gens*; in line 7, "Vous sçauez auec quel ordre s'acoustume, quelles passions en ceste" for the sentence above;
+  in lines 9-10, "premier chose que" for *premier qu'il fust parti*. So the sense of the end is: had Matignon been told before Jollet left, he would have had him arrested.
+- **Still open:** the opening marks (items 1, 3), *nom*, *vostre*, and the marks after the last word (item 114).
+- **Count:** 112 of 119 items (94.1 %), 7 holes, by the rule already used here (key or clear text). 17 of the 112 are given by the clear text only.
+  Strict count, key only: 95 of 119 (79.8 %); it was 93 of 114 (81.6 %). Items 87 and 96 are kept as holes although they are probably not words. `fraction_read` for the whole target still uses the earlier 106 of 114.
 
 ## An independent second transcription (23 December 2026)
 
