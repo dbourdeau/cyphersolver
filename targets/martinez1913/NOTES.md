@@ -1,5 +1,7 @@
 # Notes — martinez1913 (Catalogue #12986)
 
+Status: read in part. 14 of 22 cipher words come straight from the key (63.6%). Each of the other 8 has one wrong letter on the typed sheet itself, so the copy is right and the sense gives the word.
+
 ## Source & Context
 - **Archive**: Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/88, tomo III, PDF p. 284 (stamped `749` / `00057`).
 - **Date**: Datelined `DELRIO TEX 7`, filed between telegrams dated 6 January 1914 (p. 283) and 9 January 1914 (p. 285); catalogued under 1913 in the index.
@@ -20,3 +22,16 @@ Eight cipher letters differ by one letter from the exact key output, consistent 
 6. `uflufhblq` -> `chivuahua` (`h` for `l`) -> `Chi[h]uahua`
 7. `tbibqbgil` -> `hdmicidio` (`i` for `t`) -> `h[o]micidio`
 8. `xuazixm` -> `prdstar` (`i` for `r`, Morse `I` `..` vs `R` `. ..`) -> `pr[e]star`
+
+## Remaining gaps
+
+- Alvar[e]z, mor[e]no, [g]olpe, pómu[l]o, pres[o], Chi[h]uahua, h[o]micidio, pr[e]star - blocker: no-key-material; one wrong letter in each, on the typed sheet itself; no second copy is known.
+
+## Escalation
+
+- [x] siblings: no other telegram in this key is known to us.
+- [x] clear-pages: the author names no clear copy; the neighbouring pages were not searched page by page in the review.
+- [x] known-keys: compared by script with 659 key files of the repository; none fits.
+- [x] print: the notes of the author and one repository search; no printed text was found.
+- [x] key-rebuild: every number in the text has a value, except those listed above.
+- [x] retry: all eight words were compared with the scan: the sheet has these letters.

@@ -2,6 +2,8 @@
 
 Status: **read** (60 of 62 cipher words = **96.8%** exact/polyphonic; 299 of 300 letter signs + 51 `w` word dividers = **351 signs total**, 1 single-letter slip `p.i.v.` for `f.i.v.` = `[q]ue` and 1 scribe dittography `r.a.t.s.` = `[anto]` before `antes`; 5,000-trial Spanish character-trigram permutation control: `Z = +16.67`, `0/5000` random keys match or beat the real key).
 
+**Not a first break (`first_break: false`).** Daniel Bourdeau (23 December 2026) recovered this key from the ciphertext and noted a draft reading in `research/hunt_2026-12-23/mexico2/held.json`. The work in this folder was done without it.
+
 ## Provenance & Image Conditions
 - **Archive:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, `exp. XI/481.4/14609`, vol. 14, PDF pp. 190–193 (ff. 02719–02720), via Memórica México.
 - **Image conditions:** Very crisp cursive ink on lined letterhead (*Correspondencia particular del General en Gefe de la Zona Libre en la Línea del Bravo*). Every dot-separated cipher letter is legible. Scans are linked by URL and SHA-256 in `sources.tsv`, not copied into this repository.

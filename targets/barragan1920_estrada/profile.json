@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "t1",
-   "read": "read",
+   "read": "read in part",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/134, PDF p. 58",
    "date": "19 April 1920",
    "year": 1920,
@@ -63,9 +63,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "Catalogue #13017 notes partial pencilled letters on the sheet and a key published by Bernardo Montalvo (0xmontalvo); independently recovered here from the 4-band structure.",
-   "found": "not found",
+   "exists": "partial",
+   "where": "Pencil letters over some numbers of the sheet (a partial decipherment of the time). Bernardo Montalvo recovered the key from two other telegrams of the same volume (nos. 458 and 459 of the index in https://doi.org/10.5281/zenodo.25595075). Daniel Bourdeau, 27 December 2026 (research/sweep_2026-12-27_ahsedena_4815/candidates.json; catalogue entry 13017): tried the published key of Bernardo Montalvo on this telegram and noted a draft reading. No printed reading is known; Roberto Narváez's book of 2019 and article of 2025 were not checked.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -106,7 +106,7 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Four-band shifted-alphabet recovery verified on high-resolution scan crop.",
@@ -114,9 +114,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.953,
+  "fraction_read": 0.8421,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
+  "fraction_read_unit": "words",
   "verification": [
    "matched control",
    "historical consistency"
@@ -139,6 +139,21 @@
     "role": "solution",
     "note": "Transcription, 4-band key recovery, replay, control, reading, and translation.",
     "date": "2026-12-28"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-27",
+    "source": "research/sweep_2026-12-27_ahsedena_4815/candidates.json",
+    "note": "Tried the published key of Bernardo Montalvo on this telegram and noted a draft reading."
+   },
+   {
+    "who": "montalvo",
+    "role": "prior solution",
+    "date": "2026-12-23",
+    "source": "https://doi.org/10.5281/zenodo.25595075",
+    "covers": "the key, from two other telegrams of the volume",
+    "note": "Recovered this key (starting letters O, T, Z, S) from the telegrams of 14 and 15 April 1920 (nos. 458 and 459 of the index); this telegram is not in the index."
    }
   ],
   "texts": [
@@ -150,15 +165,32 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read",
-    "read_share": 0.953,
+    "state": "read in part",
+    "read_share": 0.8421,
     "cipher_words": 19,
-    "holes": 0,
+    "holes": 3,
     "cipher_markup": "⟦⟧",
-    "summary": "Barragán orders the prisoners mentioned two days earlier sent to Mexico City under proper guard, with their names."
+    "summary": "Barragán orders the prisoners mentioned two days earlier sent to Mexico City under proper guard, with their names.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4651 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "All 107 numbers on PDF p. 58 were compared: no difference. 16 of 19 words follow from the key."
+    }
    }
   ],
   "key_file": "key.tsv",
-  "notes": "No image in the repository; linked to Memórica México scan."
+  "notes": "No image in the repository; linked to Memórica México scan.",
+  "fraction_read_source": "16 of 19 cipher words follow from key.tsv and the transcription; a word with a corrected or supplied letter counts as a hole.",
+  "key_evidence": "Pencil letters of the time over some of the numbers agree with the key; Bernardo Montalvo recovered the same four rows (O, T, Z, S) from two other telegrams of the volume (PDF pp. 39-40 and 46-49).",
+  "first_break": false,
+  "gaps": [
+   {
+    "item": "cap[i]tal, segurida[de]s, inf[o]rmand[o]",
+    "blocker": "no-key-material",
+    "detail": "one or two letters each; the figures on the sheet are clear and do not give the word"
+   }
+  ]
  }
 }

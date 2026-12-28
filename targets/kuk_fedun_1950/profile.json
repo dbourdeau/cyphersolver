@@ -97,10 +97,10 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "found": "not found",
-      "used": false,
-      "where": "Checked catalogue.json, dbourdeau/cyphersolver targets/issues/PRs, and Ukrainian web sources on 2026-12-28; no published decipherment found."
+      "exists": "unpublished",
+      "where": "Daniel Bourdeau's key recovery and draft reading of 22 December 2026 (research/hunt_2026-12-22/avr2/held.json; catalogue entry 13066). No other earlier reading was found.",
+      "found": "after reading",
+      "used": false
     },
     "inputs": [
       "images",
@@ -162,6 +162,7 @@
     "fraction_read_source": "reading.md: 670/673 valid cipher letters exact (99.55%); 0 unread holes across both documents",
     "fraction_read_unit": "tokens",
     "fraction_read": 0.9955,
+    "first_break": false,
     "provenance": "contributed",
     "verification": [
       "matched control",
@@ -179,6 +180,7 @@
         "state": "read",
         "language": "uk",
         "read_share": 0.995,
+        "reading_review": {"grade": "A", "by": "PR review of #4694 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Decrypted again with key.tsv: 163 of 166 words of both texts exact. Compared with the scan of f. 44, lines 1 to 17: 272 groups, all equal. Continuous Ukrainian."},
         "summary": "Conspiratorial Lviv meeting instructions (Yadviha Street near Horodetska, 8 and 22 October and November, 16:10–16:15, plus April–May 1952) with visual recognition signs, verbal password exchange, and three brief personnel notes (Mykola Duda, Dmytro Cholovskyi, and Drohobych district leader Bairaka)."
       },
       {
@@ -190,6 +192,7 @@
         "state": "read",
         "language": "uk",
         "read_share": 1.0,
+        "reading_review": {"grade": "A", "by": "PR review of #4694 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Decrypted again with key.tsv: all five inserts read. The groups were not compared with the scans in the review."},
         "summary": "Five enciphered Ukrainian inserts appended to Vasyl Kuk's letter 2219 / 2/50 to Petro Fedun (seized 3 Oct 1950), supplying the five numbered blanks in the MGB translation: 'Everything is fine with Hromenko', 'to reach', 'of the agreed cipher', 'to the East', and 'meeting'."
       }
     ],
@@ -198,6 +201,13 @@
         "who": "bourdeau",
         "role": "pointer",
         "note": "Catalogue entry #13066 (avr.org.ua records 3284, 3304, 3305, 3313)"
+      },
+      {
+        "who": "bourdeau",
+        "role": "prior solution",
+        "date": "2026-12-22",
+        "source": "research/hunt_2026-12-22/avr2/held.json",
+        "note": "Recovered the key, transcribed record 3284 and noted a draft reading on 22 December 2026; the middle of letter 2/50 was left unread."
       },
       {
         "who": "agp1p7",

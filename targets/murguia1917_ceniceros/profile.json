@@ -40,7 +40,7 @@
   },
   {
    "id": "t491",
-   "read": "read",
+   "read": "read in part",
    "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.5/76, tomo V, PDF p. 248",
    "date": "21 December 1917",
    "year": 1917,
@@ -75,7 +75,7 @@
   },
   {
    "id": "t493",
-   "read": "read",
+   "read": "read in part",
    "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.5/76, tomo V, PDF p. 254",
    "date": "21 December 1917",
    "year": 1917,
@@ -133,9 +133,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "Catalogue #13005 notes no prior decipherment on the sheets or elsewhere.",
-   "found": "not found",
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau, 27 December 2026 (research/sweep_2026-12-27_ahsedena_4815/candidates.json; catalogue entry 13005): recovered the key from the ciphertext and noted a draft reading. No printed reading is known; Roberto Narváez's book of 2019 and article of 2025 were not checked.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -176,7 +176,7 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Pooled 3-telegram crib and +20 homophone recovery.",
@@ -184,9 +184,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.984,
+  "fraction_read": 0.9167,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
+  "fraction_read_unit": "words",
   "verification": [
    "matched control",
    "historical consistency"
@@ -209,26 +209,100 @@
     "role": "solution",
     "note": "Transcription of all three telegrams, key recovery, replay, control, reading, and translation.",
     "date": "2026-12-28"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-27",
+    "source": "research/sweep_2026-12-27_ahsedena_4815/candidates.json",
+    "note": "Recovered the key from the ciphertext and noted a draft reading."
    }
   ],
   "texts": [
    {
     "doc": "t515",
-    "label": "Telegrams nos. 515, 491, 493, PDF pp. 246, 248, 254",
+    "label": "Telegram no. 515, PDF p. 246",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
     "state": "read",
-    "read_share": 0.984,
-    "cipher_words": 122,
-    "holes": 0,
+    "read_share": 0.8182,
+    "cipher_words": 11,
+    "holes": 2,
     "cipher_markup": "⟦⟧",
-    "summary": "Murguía coordinates Colonels Cano and Ceniceros with Generals Francisco González and Pablo González for a sweep through Río Florido, San Andrés, La Parida, Las Nieves, and northern Durango against Villista bands including Canuto Reyes."
+    "summary": "Murguía coordinates Colonels Cano and Ceniceros with Generals Francisco González and Pablo González for a sweep through Río Florido, San Andrés, La Parida, Las Nieves, and northern Durango against Villista bands including Canuto Reyes.",
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4700 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "All 737 numbers on PDF pp. 246, 248 and 254 were compared: one difference. In *como* (no. 491) the typist typed 13 over another number; the first transcription had 15 (corrected here). 9 of 11 words follow from the key. Read by the rule for short texts (at most 2 holes). The files hold all the telegrams of the folder; the counts are for this one."
+    }
+   },
+   {
+    "doc": "t491",
+    "label": "Telegram no. 491, PDF p. 248",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.9221,
+    "cipher_words": 77,
+    "holes": 6,
+    "cipher_markup": "⟦⟧",
+    "summary": "Murguía coordinates Colonels Cano and Ceniceros with Generals Francisco González and Pablo González for a sweep through Río Florido, San Andrés, La Parida, Las Nieves, and northern Durango against Villista bands including Canuto Reyes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4700 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "All 737 numbers on PDF pp. 246, 248 and 254 were compared: one difference. In *como* (no. 491) the typist typed 13 over another number; the first transcription had 15 (corrected here). 71 of 77 words follow from the key. The files hold all the telegrams of the folder; the counts are for this one."
+    }
+   },
+   {
+    "doc": "t493",
+    "label": "Telegram no. 493, PDF p. 254",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.9265,
+    "cipher_words": 68,
+    "holes": 5,
+    "cipher_markup": "⟦⟧",
+    "summary": "Murguía coordinates Colonels Cano and Ceniceros with Generals Francisco González and Pablo González for a sweep through Río Florido, San Andrés, La Parida, Las Nieves, and northern Durango against Villista bands including Canuto Reyes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4700 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "All 737 numbers on PDF pp. 246, 248 and 254 were compared: one difference. In *como* (no. 491) the typist typed 13 over another number; the first transcription had 15 (corrected here). 63 of 68 words follow from the key. The files hold all the telegrams of the folder; the counts are for this one."
+    }
    }
   ],
   "key_file": "key.tsv",
-  "notes": "No image in the repository; linked to Memórica México scans."
+  "notes": "No image in the repository; linked to Memórica México scans.",
+  "fraction_read_source": "143 of 156 cipher words follow from key.tsv and the transcription; a word with a corrected or supplied letter counts as a hole.",
+  "key_evidence": "A telegram of 20 December 1917 in the same key (PDF p. 240) has its clear text on PDF p. 239.",
+  "first_break": false,
+  "gaps": [
+   {
+    "item": "Flor[i]do, [co]llegada, Gonzá[l]ez, [Durango], hacie[n]da, [de] (no. 491)",
+    "blocker": "no-key-material",
+    "detail": "wrong, extra or missing letters; the figures on the sheet are clear and do not give the word"
+   },
+   {
+    "item": "[l]as, un[a], combinad[a], t[o]das, [ba]n[d]as (no. 493)",
+    "blocker": "no-key-material",
+    "detail": "wrong, extra or missing letters; the figures on the sheet are clear and do not give the word"
+   }
+  ]
  }
 }

@@ -14,7 +14,7 @@ SOURCES = {
     "reading": "reading.md",
 }
 
-READINGS = {'R01': 'ja[p]oneses pretestando', 'R02': 'pesca exploraron', 'R03': 'cientificamente tomando', 'R04': 'fo[t]ografi[as plano]', 'R05': 'costas [h]asta', 'R06': 'ensenada [y sur california kobayashi]', 'R07': 'comisionado jap[o]n', 'R08': 'vive esa', 'R09': 'excursion o marzo', 'R10': 'pasado golfo', 'R11': 'california qedo', 'R12': 'tierra san', 'R13': 'felipe ca[l]', 'R14': 's[i]endo mexicali', 'R15': 'concesionario amaguchi', 'R16': 'encuentrase f[o]ndeado', 'R17': 'kumano cinco', 'R18': 'san luis', 'R19': 'kumano tres', 'R20': 'y dos', 'R21': 'ca[t]orce tripulantes', 'R22': 'b[ah]ia tortugas', 'R23': 'kumano u[n]o', 'R24': 'seis tri[p]ulantes', 'R25': 'fondeado ensenada', 'R26': 'kumano seis', 'R27': 'y siete fondeados', 'R28': 'manz[an]illo salgo'}
+READINGS = {'R01': 'ja[p]oneses pretestando', 'R02': 'pesca exploraron', 'R03': 'cientificamente tomando', 'R04': 'fo[t]ografi[as plano]', 'R05': 'costas [h]asta', 'R06': 'ensenada [y sur california kobayashi]', 'R07': 'comisionado jap[o]n', 'R08': 'vive esa', 'R09': 'excursion o marzo', 'R10': 'pasado golfo', 'R11': 'california q[u]edo', 'R12': 'tierra san', 'R13': 'felipe ca[l]', 'R14': 's[i]endo mexicali', 'R15': 'concesionario amaguchi', 'R16': 'encuentrase f[o]ndeado', 'R17': 'kumano cinco', 'R18': 'san luis', 'R19': 'kumano tres', 'R20': 'y dos', 'R21': 'ca[t]orce tripulantes', 'R22': 'b[ah]ia tortugas', 'R23': 'kumano u[n]o', 'R24': 'seis tri[p]ulantes', 'R25': 'fondeado ensenada', 'R26': 'kumano seis', 'R27': 'y siete fondeados', 'R28': 'manz[an]illo salgo'}
 
 
 def mechanical():

@@ -2,6 +2,8 @@
 
 **Status:** read (6 cipher spans across pages 1 and 7; 94/94 cipher letters exact = 100.0%, 14/14 cipher words exact = 100.0%, 0 holes).
 
+**Not a first break.** Daniel Bourdeau (23 December 2026) recovered this key and noted a draft reading in `research/hunt_2026-12-23/east_db/held.json`. The work in this folder was done without it.
+
 ## Document & Source
 - **Archive & shelfmark:** Centre for Research of the Liberation Movement (ЦДВР), Lviv, `acdvr-73-1-361`.
 - **Online scan:** Electronic Archive of the Ukrainian Liberation Movement (`avr.org.ua`), record [24959](https://avr.org.ua/viewDoc/24959) (7 typewritten pages; clear Ukrainian autobiography on pp. 1–7 with 6 all-caps spaced cipher spans on pp. 1 and 7).

@@ -113,6 +113,12 @@
       ],
       "what": "Mechanical replay (docs/_replay.py) reproduces all 13 runs with 0.0% unmarked differences.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "verification",
+      "what": "Review by an AI agent for the maintainers: the key was run over the transcription by a separate script. All 152 numbers compared with the scan (PDF p. 48): no difference.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -124,15 +130,21 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 1.0,
+    "fraction_read": 0.9643,
     "fraction_read_method": "measured",
-    "fraction_read_source": "All 152 cipher numbers (40 distinct) mapped and all 28 cipher words read; 0.0% unmarked differences in replay.json.",
+    "fraction_read_source": "27 of 28 cipher words. The code 13 (once) is read by sense.",
     "first_break": true,
     "verification": [
       "statistical test",
       "key confirms"
     ],
     "credits": [
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogue entry #13010.",
+        "date": "2026-12-27"
+      },
       {
         "who": "agp1p7",
         "role": "solution",
@@ -151,8 +163,17 @@
         "language": "es",
         "state": "read",
         "cipher_words": 28,
-        "holes": 0,
-        "summary": "Col. E. Hernández relays a telegram from Col. León Martínez in Atlixco reporting that troops are without pay and requesting a Mexican Railway boxcar to Puebla because express freight on sacks of cash is excessive; Hernández replies that the paymaster has not reported to headquarters and asks that he present himself."
+        "holes": 1,
+        "summary": "Col. E. Hernández relays a telegram from Col. León Martínez in Atlixco reporting that troops are without pay and requesting a Mexican Railway boxcar to Puebla because express freight on sacks of cash is excessive; Hernández replies that the paymaster has not reported to headquarters and asks that he present himself.",
+        "read_share": 0.9643,
+        "floor_used": true,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #4718 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-28",
+          "note": "Read in Spanish: clear and cipher together. 27 of 28 cipher words are sure; the single code 13 is read \"por\" by sense. Compared with the scan by an AI agent. No person has checked the reading or the images."
+        }
       }
     ],
     "key_file": [

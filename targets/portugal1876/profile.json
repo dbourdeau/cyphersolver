@@ -62,10 +62,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
-   "used": false,
-   "where": "Checked dbourdeau/cyphersolver catalogue.json, targets/, PRs, and issues on 2026-12-28. Catalogue #13029 notes a partial unpublished screening draft of Portugal's telegram from 23 Dec 2026 (Villalpando's telegram was not written out); no prior write-up or key table exists."
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau's key recovery from the ciphertext and draft reading of 23 December 2026 (research/hunt_2026-12-23/mexico/held.json; catalogue entry 13029). No other earlier reading was found.",
+   "found": "after reading",
+   "used": false
   },
   "inputs": [
    "images"
@@ -111,9 +111,9 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
-  "first_break": true,
+  "first_break": false,
   "method": "key recovered from ciphertext-only",
   "method_basis": "All 25 entries of the shared Juchipila digit-and-letter key were recovered from the 588-token ciphertext across both telegrams, independently corroborated by Ceballos's clear reply to Col. Cabrera on p. 502, and validated by a 5,000-trial Spanish trigram permutation control (Z = +15.28, 0/5000).",
   "key_file": "key.tsv",
@@ -133,12 +133,19 @@
     "role": "solution",
     "date": "2026-12-28",
     "note": "Independent high-resolution transcription of both Portugal and Villalpando telegrams, 25-entry key recovery, Spanish reading, English translation, replay, and 5,000-trial control, with Gemini"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-23",
+    "source": "research/hunt_2026-12-23/mexico/held.json",
+    "note": "Recovered the key from the ciphertext and noted a draft reading on 23 December 2026."
    }
   ],
-  "fraction_read": 0.9286,
+  "fraction_read": 0.6835,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
-  "fraction_read_source": "546 of 588 cipher tokens exact (95 of 139 cipher words exact, 44 bracketed clerk slips including p->u on p. 850 and 1 ink blot on p. 501, 0.0% unmarked diff).",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "95 of 139 cipher words exact with key.tsv; a word with a corrected or supplied letter counts as a hole.",
   "verification": [
    "statistical test",
    "historical consistency"
@@ -170,7 +177,7 @@
    {
     "doc": "13029",
     "label": "Catalogue 13029 · 1876-09-21 & 10-22 · Pablo Portugal & F. Villalpando (Juchipila) -> Gen. Ceballos (Guadalajara)",
-    "state": "read",
+    "state": "read in part",
     "language": "es",
     "transcription": [
      "transcription.txt"
@@ -181,7 +188,26 @@
     "summary": "Pablo Portugal protests the appointment of Jesús Rubalcaba as military commander of Juchipila under the Zacatecas state of siege (21 Sept), and F. Villalpando asks for leave from Col. Cabrera due to threats in the state newspaper, leaving Portugal in charge (22 Oct).",
     "cipher_words": 139,
     "holes": 44,
-    "read_share": 0.6835
+    "read_share": 0.6835,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4709 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Decrypted again with key.tsv and compared with the scan of 10832 p. 501 (all signs equal). Connected Spanish, with many corrected letters. 10831 p. 850 not compared (file of 533 MB)."
+    }
+   }
+  ],
+  "gaps": [
+   {
+    "item": "44 words with a corrected letter",
+    "blocker": "workable",
+    "detail": "on 10831 p. 850 `p` stands for both *g* and *u*: check on the scan whether some are `h`"
+   },
+   {
+    "item": "blot of about four letters on 10832 p. 501 line 3",
+    "blocker": "illegible",
+    "detail": "[una pr]ovidencia is a guess"
    }
   ]
  }

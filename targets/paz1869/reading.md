@@ -24,11 +24,11 @@
 # @L22: agresor
 # @L23: golpes
 # @L24: de palacio
-# @L25: Contreras lo siguió
+# @L25: Contre[r]as lo siguió
 # @L26: Jaramillo
-# @L27: guardó y mandó armar el batallón llegué yo y disolví
+# @L27: guardó y mandó armar el batallón llegué yo y diso[l]ví
 # @L28: no temo
-# @L29: los oficiales cometan una defección
+# @L29: los [o]ficiales cometan una defección
 # @L30: los diputados
 # @L31: odio
 # @L32: un desorden
@@ -37,7 +37,7 @@
 **Clear header:** *Depositado en Querétaro el 25 de Julio de 1869. Recibido en México el id. de id. de 1869 á las 11 horas 5 minutos de la mañana. C. Ministro de la Guerra.*
 
 **Full text (clear text in roman, deciphered passages in bold):**
-> Los **gefes** y algunos de los **oficiales** del **batallón tiradores** con motivo de las **elecciones** se unieron íntimamente con **los [7] diputados de palacio**. Se han hecho **recíprocamente** demostraciones que **manifiestan** por parte de los primeros una **parcialidad** decidida hacia los segundos. **La noche** del 23 se **reunieron en palacio** en donde se embriagaron. **Al** / **as doce** pasaban por **enfrente** del edificio **el coronel Contreras y Vieyti[a] diputado** disidente de **los [7] y** fueron detenidos por uno de los Gefes que estaba en el **balcón**, quien los invitaba á subir; pero ellos rehusaron. En **esto** salió del edificio uno de los que en él habitan y **disparó una pistola** sobre ellos. **Contreras** afianzó el **arma** en el momento del **disparo**, se la quitó al **agresor** y le dió con ella algunos **golpes**. Este huyó al interior **de palacio** en donde lo ocultaron. **Contreras lo siguió**, pero **Jaramillo** apellido le **guardó y mandó armar el batallón; llegué yo y disolví** la reunión. **No temo** que **los oficiales cometan una defección**; pero sí, que aprovechándose de su ligereza é inexperiencia, **los diputados**, llenos de **odio** como están, procuren **un desorden** con **un fin premedit[a]do**. Salió ya el cuerpo.
+> Los **gefes** y algunos de los **oficiales** del **batallón tiradores** con motivo de las **elecciones** se unieron íntimamente con **los [7] diputados de palacio**. Se han hecho **recíprocamente** demostraciones que **manifiestan** por parte de los primeros una **parcialidad** decidida hacia los segundos. **La noche** del 23 se **reunieron en palacio** en donde se embriagaron. **Al** / **as doce** pasaban por **enfrente** del edificio **el coronel Contreras y Vieyti[a] diputado** disidente de **los [7] y** fueron detenidos por uno de los Gefes que estaba en el **balcón**, quien los invitaba á subir; pero ellos rehusaron. En **esto** salió del edificio uno de los que en él habitan y **disparó una pistola** sobre ellos. **Contreras** afianzó el **arma** en el momento del **disparo**, se la quitó al **agresor** y le dió con ella algunos **golpes**. Este huyó al interior **de palacio** en donde lo ocultaron. **Contre[r]as lo siguió**, pero **Jaramillo** apellido le **guardó y mandó armar el batallón; llegué yo y diso[l]ví** la reunión. **No temo** que **los [o]ficiales cometan una defección**; pero sí, que aprovechándose de su ligereza é inexperiencia, **los diputados**, llenos de **odio** como están, procuren **un desorden** con **un fin premedit[a]do**. Salió ya el cuerpo.
 
 **Clear signature:** *Francisco Paz*
 

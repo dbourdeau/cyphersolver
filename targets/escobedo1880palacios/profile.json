@@ -184,7 +184,21 @@
     "cipher_words": 16,
     "holes": 6,
     "read_share": 0.625,
-    "floor_used": false
+    "floor_used": false,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4706 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Decrypted again with key.tsv and compared with the scans of vol. 20 pp. 189-190 (all signs equal). The second letter reads; the names in L1 and L3 of the first letter are open."
+    }
+   }
+  ],
+  "gaps": [
+   {
+    "item": "four names in L1 and L3 (vol. 20 pp. 189-190)",
+    "blocker": "no-key-material",
+    "detail": "the signs C, h, ñ and 10 have no gloss"
    }
   ]
  }

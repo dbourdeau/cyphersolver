@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "ahsedena-481-5-60-1-p125",
-      "read": "read",
+      "read": "read in part",
       "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.5/60, vol. 1, PDF p. 125",
       "date": "6 December 1910",
       "year": 1910,
@@ -94,9 +94,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "where": "Not in DECODE, Cryptiana, Lasry WWI Cipher Repository, or Bernardo Montalvo's AHSEDENA index; catalogue #13043.",
-      "found": "not found",
+      "exists": "unpublished",
+      "where": "Daniel Bourdeau, 23 December 2026 (research/hunt_2026-12-23/mexico3/held.json; catalogue entry 13043): recovered the key from the ciphertext and noted a draft reading. No printed reading is known; Roberto Narváez's book of 2019 and article of 2025 were not checked.",
+      "found": "after reading",
       "used": false
     },
     "inputs": [
@@ -149,7 +149,7 @@
     }
   ],
   "outcome": {
-    "class": "read",
+    "class": "read in part",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "52-entry homophonic key recovered from the 3x30 periodic structure and clear-Spanish context, confirmed 20/20 by contemporary pencil glosses on Corral's 8 Dec 1910 reply (p. 192).",
@@ -157,20 +157,33 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 1.0,
+    "fraction_read": 0.9348,
     "fraction_read_method": "measured",
-    "fraction_read_source": "All 257 cipher numbers (52 distinct) mapped and all cipher words read; 0.0% unmarked differences in replay.json.",
-    "first_break": true,
+    "fraction_read_source": "43 of 46 cipher words follow from key.tsv and the transcription; a word with a corrected or supplied letter counts as a hole.",
+    "first_break": false,
     "verification": [
       "statistical test",
       "key confirms"
     ],
     "credits": [
       {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogue entry #13043.",
+        "date": "2026-12-27"
+      },
+      {
         "who": "agp1p7",
         "role": "solution",
         "date": "2026-12-28",
         "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): transcription from AHSEDENA Memórica scans (pp. 125, 192), period-30 homophonic key recovery, reading, translation, control.py, and replay."
+      },
+      {
+        "who": "bourdeau",
+        "role": "prior solution",
+        "date": "2026-12-23",
+        "source": "research/hunt_2026-12-23/mexico3/held.json",
+        "note": "Recovered the key from the ciphertext and noted a draft reading."
       }
     ],
     "texts": [
@@ -182,10 +195,18 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "es",
-        "state": "read",
+        "state": "read in part",
         "cipher_words": 43,
-        "holes": 0,
-        "summary": "Gen. Hernández reports from Chihuahua that rebels were given time to organize, consider themselves strong, and besieged and captured Ciudad Guerrero on 4 December; he has dispatched a 1,000-man column of all three arms to retake the town and notes Durango also has points held by rebels."
+        "holes": 3,
+        "summary": "Gen. Hernández reports from Chihuahua that rebels were given time to organize, consider themselves strong, and besieged and captured Ciudad Guerrero on 4 December; he has dispatched a 1,000-man column of all three arms to retake the town and notes Durango also has points held by rebels.",
+        "read_share": 0.9302,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #4658 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-28",
+          "note": "All 237 numbers on PDF p. 125 were compared: no difference. PDF p. 192 was not compared. 40 of 43 words follow from the key. The files hold all the telegrams of the folder; the counts are for this one."
+        }
       },
       {
         "doc": "ahsedena-481-5-60-1-p192",
@@ -198,7 +219,15 @@
         "state": "read",
         "cipher_words": 3,
         "holes": 0,
-        "summary": "Vice-President Corral acknowledges Hernández's report and says the local government will place the Rural Corps under his orders, asking to be notified of any difficulty so he can issue orders."
+        "summary": "Vice-President Corral acknowledges Hernández's report and says the local government will place the Rural Corps under his orders, asking to be notified of any difficulty so he can issue orders.",
+        "read_share": 1.0,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #4658 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-28",
+          "note": "All 237 numbers on PDF p. 125 were compared: no difference. PDF p. 192 was not compared. 3 of 3 words follow from the key. The files hold all the telegrams of the folder; the counts are for this one."
+        }
       }
     ],
     "key_file": [
@@ -226,6 +255,14 @@
       },
       "verdict": "pass",
       "notes": "5,000-trial random permutation of the 52 two-digit number assignments in key.tsv (control.py): z = +9.48, 0/5,000 exceedances, p = 0.0002."
-    }
+    },
+    "key_evidence": "The pencil letters of the time over Corral's reply (PDF p. 192) agree with the key for all 20 numbers.",
+    "gaps": [
+      {
+        "item": "rev[o]ltoso[s] (twice) and pu[nt]os, on PDF p. 125",
+        "blocker": "no-key-material",
+        "detail": "the typed numbers are clear and do not give the word; the same wrong spelling (*revltosoo*) stands twice"
+      }
+    ]
   }
 }

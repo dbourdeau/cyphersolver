@@ -40,7 +40,7 @@
   },
   {
    "id": "t2",
-   "read": "read",
+   "read": "read in part",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/334, tomo I, PDF p. 174",
    "date": "28 February 1914",
    "year": 1914,
@@ -99,9 +99,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "Catalogue #13003 notes no prior decipherment on the sheets or elsewhere (listed as unsolved by Bernardo Montalvo).",
-   "found": "not found",
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau, 27 December 2026 (research/sweep_2026-12-27_ahsedena_4815/candidates.json; catalogue entry 13003): recovered the key from the ciphertext and noted a draft reading. No printed reading is known; Roberto Narváez's book of 2019 and article of 2025 were not checked.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -142,7 +142,7 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Monoalphabetic two-digit substitution recovered across both telegrams.",
@@ -150,9 +150,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.988,
+  "fraction_read": 0.7917,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
+  "fraction_read_unit": "words",
   "verification": [
    "matched control",
    "historical consistency"
@@ -175,26 +175,84 @@
     "role": "solution",
     "note": "Transcription, key recovery, replay, control, reading, and translation.",
     "date": "2026-12-28"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-27",
+    "source": "research/sweep_2026-12-27_ahsedena_4815/candidates.json",
+    "note": "Recovered the key from the ciphertext and noted a draft reading."
+   },
+   {
+    "who": "montalvo",
+    "role": "pointer",
+    "date": "2026-12-23",
+    "source": "https://doi.org/10.5281/zenodo.25595075",
+    "note": "First listed the telegrams as unsolved (catalogue entry #13003)."
    }
   ],
   "texts": [
    {
     "doc": "t1",
-    "label": "Telegrams of 25 & 28 Feb 1914",
+    "label": "Telegram of 25 February 1914",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
     "state": "read",
-    "read_share": 0.988,
-    "cipher_words": 20,
-    "holes": 0,
+    "read_share": 0.9,
+    "cipher_words": 10,
+    "holes": 1,
     "cipher_markup": "⟦⟧",
-    "summary": "Lt. Col. Chávez reports on Eulalio Gutiérrez's and Secundino Nieto's column (with a mortar and machine gun) at Yescas and asks whether to execute two mutiny ringleaders as an example."
+    "summary": "Lt. Col. Chávez reports on Eulalio Gutiérrez's and Secundino Nieto's column (with a mortar and machine gun) at Yescas and asks whether to execute two mutiny ringleaders as an example.",
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4695 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "All numbers on both sheets (exp. 336, PDF p. 2; exp. 334, vol. I, PDF p. 174) were compared: no difference. 9 of 10 words follow from the key. Read by the rule for short texts (at most 2 holes). The files hold all the telegrams of the folder; the counts are for this one."
+    }
+   },
+   {
+    "doc": "t2",
+    "label": "Telegram of 28 February 1914",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.7143,
+    "cipher_words": 14,
+    "holes": 4,
+    "cipher_markup": "⟦⟧",
+    "summary": "Lt. Col. Chávez reports on Eulalio Gutiérrez's and Secundino Nieto's column (with a mortar and machine gun) at Yescas and asks whether to execute two mutiny ringleaders as an example.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4695 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "All numbers on both sheets (exp. 336, PDF p. 2; exp. 334, vol. I, PDF p. 174) were compared: no difference. 10 of 14 words follow from the key. The files hold all the telegrams of the folder; the counts are for this one."
+    }
    }
   ],
   "key_file": "key.tsv",
-  "notes": "No image in the repository; linked to Memórica México scans."
+  "notes": "No image in the repository; linked to Memórica México scans.",
+  "fraction_read_source": "19 of 24 cipher words follow from key.tsv and the transcription; a word with a corrected or supplied letter counts as a hole.",
+  "first_break": false,
+  "gaps": [
+   {
+    "item": "code 90, three times (telegram of 28 February)",
+    "blocker": "no-key-material",
+    "detail": "one code number for a word, perhaps *rebeldes*; no code list was found"
+   },
+   {
+    "item": "suble[v]ados (telegram of 28 February)",
+    "blocker": "no-key-material",
+    "detail": "one letter; the figures on the sheet are clear and do not give the word"
+   }
+  ]
  }
 }

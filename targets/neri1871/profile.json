@@ -182,7 +182,21 @@
     "summary": "A. Neri reports from Guadalajara on 18 February 1871 in Minister Romero's key; the partial blind reading mentions Zacatecas and Aguascalientes, with two tokens (322 and 15) open.",
     "cipher_words": 7,
     "holes": 4,
-    "read_share": 0.4286
+    "read_share": 0.4286,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4690 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Decrypted again with key.tsv and compared with the whole scan (10846 p. 30): all 35 numbers equal. 3 of 7 words exact; the key comes from the pencil decipherment on p. 16. A reading of the troop news only in outline."
+    }
+   }
+  ],
+  "gaps": [
+   {
+    "item": "`322`, `15`, the start of [Za]catecas and two slips in Aguascalientes",
+    "blocker": "no-key-material",
+    "detail": "322 and 15 do not occur in the deciphered telegram on p. 16"
    }
   ]
  }

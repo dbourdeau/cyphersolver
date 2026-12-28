@@ -113,6 +113,12 @@
       ],
       "what": "Mechanical replay (docs/_replay.py) reproduces all 17 runs with 0.0% unmarked differences.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "verification",
+      "what": "Review by an AI agent for the maintainers: the key was run over the transcription by a separate script. All numbers of PDF p. 37 compared with the scan: no difference. PDF p. 38 was not compared.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -124,15 +130,21 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 1.0,
+    "fraction_read": 0.9846,
     "fraction_read_method": "measured",
-    "fraction_read_source": "All 304 cipher numbers (60 distinct) mapped and all cipher words read; 0.0% unmarked differences in replay.json.",
+    "fraction_read_source": "64 of 65 cipher words. One slip: fuerza[s].",
     "first_break": true,
     "verification": [
       "statistical test",
       "key confirms"
     ],
     "credits": [
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogue entry #12998.",
+        "date": "2026-12-27"
+      },
       {
         "who": "agp1p7",
         "role": "solution",
@@ -150,9 +162,17 @@
         "translation": "translation.md",
         "language": "es",
         "state": "read",
-        "cipher_words": 58,
-        "holes": 0,
-        "summary": "Gen. Pablo González notifies Gen. Mariel that an arrest warrant has been issued in Cuautla against Lt. Col. Carballo, orders him to position his troops to apprehend complicit officers, collect copies of orders from Gen. Lechuga and Carballo into a dossier sent by trustworthy courier, and report if he needs troops or munitions to subdue the disobedient forces."
+        "cipher_words": 65,
+        "holes": 1,
+        "summary": "Gen. Pablo González notifies Gen. Mariel that an arrest warrant has been issued in Cuautla against Lt. Col. Carballo, orders him to position his troops to apprehend complicit officers, collect copies of orders from Gen. Lechuga and Carballo into a dossier sent by trustworthy courier, and report if he needs troops or munitions to subdue the disobedient forces.",
+        "read_share": 0.9846,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #4728 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-28",
+          "note": "Read in Spanish: clear and cipher together. 64 of 65 cipher words come from the key; fuerza[s] has a slip. No person has checked the reading or the images."
+        }
       }
     ],
     "key_file": [

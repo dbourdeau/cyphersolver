@@ -35,7 +35,7 @@
     "by": "llm from images",
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_134.pdf#page=43",
     "image_quality": "fair",
-    "notes": "Handwritten two-sheet received telegram, 149 two-digit tokens across 9 runs."
+    "notes": "149 numbers. Six of them corrected from Tarruck Wheeler's independent copy (issue #4729) after a look at the scan. No person has checked them."
    }
   }
  ],
@@ -104,6 +104,12 @@
    ],
    "what": "2,000 shuffled-key trials in control.py; real key strongly separates from null (p <= 0.0005).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Review by an AI agent for the maintainers: the key was run over the transcription by a separate script. The two copies (#4727 and #4729) differ in six numbers; on the scan (PDF pp. 43-44) all six are as in #4729.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -115,12 +121,13 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.993,
+  "fraction_read": 0.9615,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
+  "fraction_read_unit": "words",
   "verification": [
    "matched control",
-   "historical consistency"
+   "historical consistency",
+   "independent verification"
   ],
   "validation": {
    "date": "2026-12-28",
@@ -140,6 +147,20 @@
     "role": "solution",
     "note": "First decipherment: transcription, +40 homophonic key recovery, replay, control, reading, and translation.",
     "date": "2026-12-28"
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "verification",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4729",
+    "note": "Independent key and reading of the same telegram (issue #4729, 18 seconds later). With Claude (Anthropic); CC BY 4.0."
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "transcription",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4729",
+    "note": "Six numbers corrected against the scan; with them the key is a regular alphabet in three rows."
    }
   ],
   "texts": [
@@ -152,14 +173,23 @@
     "translation": "translation.md",
     "language": "es",
     "state": "read",
-    "read_share": 0.993,
-    "cipher_words": 24,
-    "holes": 0,
+    "read_share": 0.9615,
+    "cipher_words": 26,
+    "holes": 1,
     "cipher_markup": "⟦⟧",
-    "summary": "Col. Noriega reports from Tlapa that Enrique Rodríguez has retreated into the mountains via Buena Vista de San Luis and requests supplies to distribute to local volunteers."
+    "summary": "Col. Noriega reports from Tlapa that Enrique Rodríguez has retreated into the mountains via Buena Vista de San Luis and requests supplies to distribute to local volunteers.",
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4727 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Read in Spanish: clear and cipher together. All cipher words but c[a]mpaña come straight from the key; there a pen stroke hides whether the number is 97 or 91. Compared with the scan by an AI agent. No person has checked the reading or the images."
+    }
    }
   ],
   "key_file": "key.tsv",
-  "notes": "No image in the repository; linked to Memórica México scans."
+  "notes": "No image in the repository; linked to Memórica México scans.",
+  "fraction_read_source": "25 of 26 cipher words. c[a]mpaña: 97 or 91 cannot be told on the scan."
  }
 }

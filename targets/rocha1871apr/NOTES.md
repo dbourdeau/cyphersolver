@@ -2,6 +2,10 @@
 
 Status: **read** (60 of 60 cipher tokens = 100.0% decoded mechanically by an 18-entry 1-to-1 monoalphabetic numerical key; 7 of 9 cipher words exact, 2 single-letter telegraph omissions marked: *Galean[a]* and *sob[r]e*; 5,000-trial Spanish trigram permutation control: `Z = +6.66`, `0/5000`).
 
+**Not a first break (`first_break: false`).** Daniel Bourdeau (21 December 2026) recovered this key from the ciphertext and noted a draft reading in `research/hunt_2026-12-21/digital/held.json`. The work in this folder was done without it.
+
+**Same key as `rocha1871jun`** (catalogue 13024; 18 of 18 shared values). One key, one entry: the two telegrams belong together.
+
 ## Provenance & Image Conditions
 - **Archive:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, `exp. XI/481.4/10846`, PDF p. 28, via Memórica México.
 - **Image conditions:** Clean, sharp calligraphic telegraph copy; linked by URL and SHA-256 in `sources.tsv` (not copied into this repository).

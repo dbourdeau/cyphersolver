@@ -5,6 +5,7 @@
 - **Scan:** `https://avr.org.ua/viewDoc/10988` (45 PDF pages; 13 ciphered surname sheets on PDF pp. 5, 8, 11, 14, 17, 20, 23, 26, 29, 32, 35, 38, 41)
 - **Language:** Ukrainian (isolated proper surnames; not prose)
 - **Status:** in progress (`read in part`: 30 core homophonic fraction signs recovered across the 5 sharpest sheets [101 surnames, 662 tokens; 414/662 = 62.5% tokens valued, 10 full surnames confirmed]; 68 low-frequency/ambiguous signs and 8 fainter sheets remain open)
+- **Not a first break:** Daniel Bourdeau (22 December 2026) recovered this key and noted a draft reading in `research/hunt_2026-12-22/avr2/held.json` (part of the key), with a transcription of all thirteen sheets in `research/hunt_2026-12-22/avr2/readings/rolls.txt`. The key here differs from it in 15 signs and gives better names. The work in this folder was done without it.
 
 ## Cipher System
 
@@ -43,7 +44,7 @@ Partially reconstructed key-text fragments from the 30 confirmed core signs:
 ## Remaining gaps
 
 - **68 open fraction signs on the 5 sharpest sheets (`p11, p14, p17, p20, p41`):** Most occur only 1–4 times inside isolated 5–8 letter surnames with no running prose context, making them mathematically underdetermined without the underlying 13-line Ukrainian key text.
-- **8 remaining sheets (`p05, p08, p23, p26, p29, p32, p35, p38`):** Not yet transcribed into `transcription.txt` due to faded carbon-copy legibility and the open key-text blocker.
+- **8 remaining sheets (`p05, p08, p23, p26, p29, p32, p35, p38`):** not transcribed here (workable). A transcription of all thirteen sheets (240 names, 1,565 signs), made on 22 December 2026, is in `research/hunt_2026-12-22/avr2/readings/rolls.txt`; 87 of the 101 names here have the same signs there. With the key of this folder its other rows give names such as `борик`, `козрик`, `кройник`, `сирко`, `рибок`, `коник`, `лис`.
 
 ## Escalation
 

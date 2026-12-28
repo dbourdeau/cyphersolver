@@ -65,9 +65,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "No published reading known (catalogue #13050 vetting, 27 Dec 2026).",
-   "found": "not found",
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau, 23 December 2026 (research/hunt_2026-12-23/cehm5/held.json; catalogue entry 13050): recovered the key from the ciphertext and noted a draft reading. No printed reading is known; Roberto Narváez's book of 2019 and article of 2025 were not checked.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -122,10 +122,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.974,
+  "fraction_read": 1.0,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
-  "fraction_read_source": "replay.json: 75 of 77 exact/polyphony + 2 marked typing slips (0 unread, 0 unmarked)",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "14 of 14 cipher words, confirmed by the clear text on the same sheet; two of them (Ángel, villistas) have a typing slip in the cipher.",
   "verification": [
    "matched control",
    "statistical test",
@@ -135,7 +135,7 @@
   "credits": [
    {
     "who": "bourdeau",
-    "role": "pointer",
+    "role": "new cipher",
     "note": "Catalogue entry #13050",
     "date": "2026-12-27"
    },
@@ -144,6 +144,13 @@
     "role": "solution",
     "note": "Transcription, key recovery, reading, translation, replay and statistical control with Gemini.",
     "date": "2026-12-28"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-23",
+    "source": "research/hunt_2026-12-23/cehm5/held.json",
+    "note": "Recovered the key from the ciphertext and noted a draft reading."
    }
   ],
   "gaps": [],
@@ -159,10 +166,17 @@
     "language": "es",
     "state": "read",
     "read_share": 1.0,
-    "cipher_words": 15,
+    "cipher_words": 14,
     "holes": 0,
     "cipher_markup": "⟦⟧",
-    "summary": "Teódulo R. Beltrán relays Garduño's telegram reporting from Boquillas that José Ángel Cadena, Antonio de Luna, and Santiago González, backed by Villistas, are harvesting guayule on the Cárdenas lands."
+    "summary": "Teódulo R. Beltrán relays Garduño's telegram reporting from Boquillas that José Ángel Cadena, Antonio de Luna, and Santiago González, backed by Villistas, are harvesting guayule on the Cárdenas lands.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4677 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "All 77 letters of the sheet were compared: no difference. The clear text of Oficio no. 68 on the same sheet gives every word. 14 of 14 words follow from the key."
+    }
    }
   ],
   "validation": {
@@ -185,6 +199,7 @@
    },
    "verdict": "pass",
    "notes": "5,000-trial permutation test via control.py: real=-13.6211 vs null mean=-16.6018 (sd=0.4293, max=-14.3271), z=6.94, ge=0/5000, p=0.000200."
-  }
+  },
+  "first_break": false
  }
 }

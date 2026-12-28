@@ -1,5 +1,9 @@
 # Gen. Jesús Carranza to Venustiano Carranza, 29 December 1914 (`carranza1914dec`)
 
+Status: read. 100 of 102 cipher words come straight from the key (98.0%); *complet[a]r* and *vi[o]* have a slip.
+
+Earlier key: Daniel Bourdeau recovered this key from the ciphertext on 27 December 2026 and noted a short draft reading (catalogue #12997, `vetting.key_held`). The key and the full reading here were made independently; this is not the first break.
+
 - **Catalogue:** `#12997`
 - **Archive:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/209, tomo I, PDF pp. 286–289 (Memórica México).
 - **Correspondents:** Gen. Jesús Carranza (Salina Cruz, Oaxaca) → Venustiano Carranza (Veracruz).

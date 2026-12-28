@@ -5,10 +5,10 @@
  "documents": [
   {
    "id": "t1",
-   "read": "read",
+   "read": "read in part",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/88, tomo III, PDF p. 284",
-   "date": "7 January 1914 (catalogued 1913)",
-   "year": 1913,
+   "date": "7 January 1914 (sheet: \"Delrio Tex 7\"; filed between 6 and 9 January 1914)",
+   "year": 1914,
    "country": "Mexico",
    "route": "Del Río, Texas -> Nogales, Arizona",
    "places": {
@@ -104,10 +104,16 @@
    ],
    "what": "2,000 shuffled-key trials in control.py; real key strongly separates from null (p <= 0.0005).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Review by an AI agent for the maintainers: the key was run over the transcription by a separate script. All cipher words compared with the scan (exp. 88, tomo III, PDF p. 284): no difference; the eight slips are on the sheet.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Reversed-word monoalphabetic substitution recovered from word-pattern matching and interspersed Spanish context.",
@@ -115,7 +121,7 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 1.0,
+  "fraction_read": 0.6364,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "verification": [
@@ -151,15 +157,30 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read",
-    "read_share": 1.0,
+    "state": "read in part",
+    "read_share": 0.6364,
     "cipher_words": 22,
-    "holes": 0,
+    "holes": 8,
     "cipher_markup": "⟦⟧",
-    "summary": "Physical description and background of a man named Álvarez who escaped from Ojinaga and offers to serve the Constitutionalist cause."
+    "summary": "Physical description and background of a man named Álvarez who escaped from Ojinaga and offers to serve the Constitutionalist cause.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4731 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Read in Spanish: clear and cipher together, a description of a wanted man; every sentence makes sense. 14 of 22 cipher words come straight from the key; 8 have one wrong letter on the typed sheet. Compared with the scan by an AI agent. No person has checked the reading or the images."
+    }
    }
   ],
   "key_file": "key.tsv",
-  "notes": "No image in the repository; linked to Memórica México scan."
+  "notes": "No image in the repository; linked to Memórica México scan.",
+  "fraction_read_source": "14 of 22 cipher words. 8 have one wrong letter on the sheet.",
+  "gaps": [
+   {
+    "item": "Alvar[e]z, mor[e]no, [g]olpe, pómu[l]o, pres[o], Chi[h]uahua, h[o]micidio, pr[e]star",
+    "blocker": "no-key-material",
+    "detail": "one wrong letter in each, on the typed sheet itself; no second copy is known."
+   }
+  ]
  }
 }

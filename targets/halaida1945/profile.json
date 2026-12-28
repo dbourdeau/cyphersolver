@@ -22,7 +22,7 @@
         "source": "Only the unit name, dates, one parenthetical gloss '(легкі)', and 'Завваги' are in clear; all 19 column headings and the decoding instruction are enciphered in fractions."
       },
       "length": {
-        "tokens": 254,
+        "tokens": 253,
         "distinct": 28,
         "unit": "code groups",
         "measured": true,
@@ -60,10 +60,10 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "found": "not found",
-      "used": false,
-      "where": "Checked catalogue.json, dbourdeau/cyphersolver targets/issues/PRs, and Ukrainian web sources on 2026-12-28; no published decipherment found."
+      "exists": "unpublished",
+      "where": "Daniel Bourdeau's key recovery and draft reading of 22 December 2026 (research/hunt_2026-12-22/ukraine_russia/held.json; catalogue entry 13070). No other earlier reading was found.",
+      "found": "after reading",
+      "used": false
     },
     "inputs": [
       "images",
@@ -106,18 +106,31 @@
     }
   ],
   "outcome": {
-    "class": "read",
+    "class": "read in part",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "All 28 fraction signs recovered 1-to-1 from the 19 column headings and 2 remarks (253/254 legible tokens exact = 99.6%, 46/48 cipher words exact = 95.8%).",
+    "method_basis": "All 28 fraction signs recovered 1-to-1 from the 19 column headings and 2 remarks (252/253 legible tokens exact = 99.6%, 45/48 cipher words exact = 93.8%).",
     "contribution": [
       "transcription",
       "key recovered"
     ],
     "fraction_read_method": "measured",
-    "fraction_read_source": "reading.md: 48 cipher words inside ⟦⟧, 2 marked words (1 scribal numeral slip in C10, 1 physical paper tear in C11)",
+    "fraction_read_source": "reading.md: 45 of 48 cipher words exact; 3 with supplied letters (slip in C10, tear in C11, stain in C14)",
+    "gaps": [
+      {
+        "item": "amunitsiia (C10): one wrong sign",
+        "blocker": "no-key-material",
+        "detail": "2/4 written for 12/4."
+      },
+      {
+        "item": "oboronni (C11) and raketnytsi (C14)",
+        "blocker": "illegible",
+        "detail": "Two signs torn away, one under a stain."
+      }
+    ],
     "fraction_read_unit": "words",
-    "fraction_read": 0.9583,
+    "fraction_read": 0.9375,
+    "first_break": false,
     "provenance": "contributed",
     "verification": [
       "matched control",
@@ -132,10 +145,13 @@
         "decryption": "decryption.txt",
         "reading": "reading.md",
         "translation": "translation.md",
-        "state": "read",
+        "state": "read in part",
         "language": "uk",
         "cipher_markup": "⟦⟧",
-        "read_share": 0.9583,
+        "read_share": 0.9375,
+        "cipher_words": 48,
+        "holes": 3,
+        "reading_review": {"grade": "A", "by": "PR review of #4673 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Decrypted again with key.tsv and compared with the whole sheet (avr.org.ua 28237): one sign corrected (column 14, stained). Clear Ukrainian headings and an instruction; three words have a supplied letter."},
         "summary": "Weapons and ammunition return of UPA sub-unit Halaida II (21–22 November 1945) with all 19 column headings and the digit-stripping instruction enciphered in a 28-sign monoalphabetic fraction cipher."
       }
     ],
@@ -144,6 +160,13 @@
         "who": "bourdeau",
         "role": "pointer",
         "note": "Catalogue entry #13070 (avr.org.ua record 28237)"
+      },
+      {
+        "who": "bourdeau",
+        "role": "prior solution",
+        "date": "2026-12-22",
+        "source": "research/hunt_2026-12-22/ukraine_russia/held.json",
+        "note": "Recovered the key and noted a draft reading on 22 December 2026."
       },
       {
         "who": "agp1p7",

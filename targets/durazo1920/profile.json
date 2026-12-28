@@ -25,7 +25,7 @@
     "partial": false
    },
    "length": {
-    "tokens": 498,
+    "tokens": 497,
     "distinct": 49,
     "unit": "code groups",
     "measured": true,
@@ -106,6 +106,12 @@
    ],
    "what": "2,000 shuffled-key trials on all 490 letter tokens in control.py; real key strongly separates from null (p <= 0.0005).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Review by an AI agent for the maintainers: the key was run over the transcription by a separate script. Compared with the scan (exp. 156, tomo II, PDF pp. 16-19 and 22): seven places corrected; seven bracketed words become whole.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -117,9 +123,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.9839,
+  "fraction_read": 0.8235,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
+  "fraction_read_unit": "words",
   "verification": [
    "matched control",
    "historical consistency"
@@ -154,21 +160,34 @@
     "translation": "translation.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.9839,
-    "cipher_words": 79,
-    "holes": 8,
+    "read_share": 0.8235,
+    "cipher_words": 102,
+    "holes": 18,
     "cipher_markup": "⟦⟧",
-    "summary": "Four operational and intelligence telegrams from Col. Durazo in Orizaba regarding recruit training, detachments at San Andrés and Esperanza, and a suspicious meeting in Nogales."
+    "summary": "Four operational and intelligence telegrams from Col. Durazo in Orizaba regarding recruit training, detachments at San Andrés and Esperanza, and a suspicious meeting in Nogales.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4740 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Read in Spanish: clear and cipher together, the four telegrams make sense. 84 of 102 cipher words come from the key; 8 are open codes and 10 have a slip. Compared with the scan by an AI agent. No person has checked the reading or the images."
+    }
    }
   ],
   "key_file": "key.tsv",
   "notes": "No image in the repository; linked to Memórica México scans.",
   "gaps": [
    {
-    "item": "8 open codes (9 token occurrences across the 4 telegrams)",
+    "item": "open codes 01, 16, 57, 65, 461, 602 and 605 (twice)",
     "blocker": "no-key-material",
-    "detail": "Eight rare/nomenclator codes occur without enough recurrence or external key sheet to fix uniquely; all 489 letter tokens are decoded."
+    "detail": "no code list; each stands once or twice."
+   },
+   {
+    "item": "slips: de[s]tacamentos, d[e], André[s], [y], Sá[n]chez, [q]ue, actu[a]les, [q]ue, ac[o]ntecimientos, desarro[llarse]",
+    "blocker": "no-key-material",
+    "detail": "wrong or missing numbers on the only copy, one under a blue pencil stroke; the sense gives the words."
    }
-  ]
+  ],
+  "fraction_read_source": "84 of 102 cipher words. 8 open codes, 10 slips."
  }
 }

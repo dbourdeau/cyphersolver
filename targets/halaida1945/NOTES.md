@@ -1,6 +1,8 @@
 # UPA Unit Halaida II Strength Report, 21–22 November 1945 (Catalogue #13070)
 
-**Status:** read (19 column headings + 2 remarks; 254 legible fraction tokens across 48 cipher words; 46/48 cipher words exact = 95.8%, 253/254 legible fractions exact = 99.6%; only 2 fractions lost to a physical paper tear in Col 11 `обор[он]ні` and 1 numeral slip `2/4` for `12/4` in Col 10 `амуні[ц]ія`).
+**Status:** read in part (19 column headings + 2 remarks; 45 of 48 cipher words exact = 93.8%; 3 words with supplied letters: a slip `2/4` for `12/4` in Col 10, two signs torn away in Col 11, one stained sign in Col 14; 252 of 253 legible fractions exact).
+
+**Not a first break.** Daniel Bourdeau (22 December 2026) recovered this key and noted a draft reading in `research/hunt_2026-12-22/ukraine_russia/held.json`. The work in this folder was done without it.
 
 ## Document & Source
 - **Archive & shelfmark:** Centre for Research of the Liberation Movement (ЦДВР), Lviv, `acdvr-31-12-031`.
@@ -19,6 +21,21 @@ A weapons and ammunition return for UPA sub-unit **Halaida II** as of 21 Novembe
 - `амуні[ц]ія` (C10): 2x rotated crop shows `2/4` (`у`) instead of `12/4` (`ц`), a clear scribal omission of the leading `1` (C08 and C09 both write `12/4`). Checked: image, decode.
 - `обор[он]ні` (C11): physical tear on the paper fold removes two fractions between `2/1` (`р`) and `1/7 3/2` (`ні`). Checked: image, decode.
 - Column 4 raw figure (`1[?]9`): a dark brown stain obscures the middle digit(s) of the German rifles count. Checked: image.
+
+## Remaining gaps
+
+- `амуні[ц]ія` (C10): `2/4` for `12/4`, a slip of the writer - blocker: no-key-material
+- `обор[он]ні` (C11): two signs torn away - blocker: illegible
+- `ракетни[ц]и` (C14): one sign under a stain; its first figure is 2, no 1 before it can be seen - blocker: illegible
+
+## Escalation
+
+- [x] siblings: no other report with this key is known; `sambir_prop_1948` and `lemko_rolls_1946` have other key texts
+- [x] clear-pages: one sheet only
+- [x] known-keys: the values of the two other fraction ciphers do not fit
+- [x] print: no reading found
+- [x] key-rebuild: all 28 signs valued
+- [x] retry: the three places looked at again, enlarged
 
 ## Verification
 - **Replay:** `docs/_replay.py halaida1945 --check` confirms 0.0% unmarked differences (253/254 legible tokens exact = 99.6%).

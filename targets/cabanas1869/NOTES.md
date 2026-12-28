@@ -2,6 +2,8 @@
 
 Status: **read** (153 of 156 cipher words = **98.1%** exact; 825 of 828 cipher tokens = **99.6%** exact with 3 single-token scribe slips bracketed; 5,000-trial Spanish character-trigram permutation control: `Z = +18.40`, `0/5000` random keys match or beat the real key).
 
+**Not a first break (`first_break: false`).** Daniel Bourdeau (23 December 2026) recovered this key from the ciphertext and noted a draft reading in `research/hunt_2026-12-23/mexico2/held.json`. The work in this folder was done without it.
+
 ## Provenance & Image Conditions
 - **Archive:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, `exp. XI/481.4/14609`, vol. 3, PDF pp. 213–214 (f. 01528, dated San Fernando, 17 June 1869) and vol. 4, PDF pp. 29–31 (ff. 00615–00616, dated San Fernando, 19 July 1869), via Memórica México.
 - **Image conditions:** Crisp cursive ink on blue paper. On vol. 4 p. 29, the extreme left binding edge slightly clips the first digit of `24` (*hace*) on line 1 and `54` (*están*) on line 2 (`4` visible in both). Scans are linked by URL and SHA-256 in `sources.tsv`, not copied into this repository.

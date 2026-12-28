@@ -1,11 +1,11 @@
 # Reading: General Ramón Corona to the Minister of War (6 July 1871)
 
-# @L1: Galván candidato v[i]lla Encarnación no hubo allí elección cuando se realize espe[e]ro ganaremos
+# @L1: Galván candidato v[i]lla Encar[n]ación no hubo allí elección cuando se realize espe[e]ro ganaremos
 
-**Clear header:** *Recibido de Guadalajara el 6 de Julio de 1871, á las 9 horas y 40 minutos de la mañana. C. Ministro de Guerra.*
+**Clear header:** *Recibido de Guadalajara el 6 de Julio de 1871, á las 12 horas y 35 minutos. C. Ministro de Guerra.*
 
 **Cipher passage (segmented Spanish):**
-> Galván candidato v[i]lla Encarnación; no hubo allí elección; cuando se realize espe[e]ro ganaremos.
+> Galván candidato v[i]lla Encar[n]ación; no hubo allí elección; cuando se realize espe[e]ro ganaremos.
 
 **Clear signature:** *R. Corona*
 

@@ -1,6 +1,8 @@
 # Notice taken down by "154", Stanislaviv region, 21 August 1945 (Catalogue #13073)
 
-**Status:** read (22 cipher spans, 207 cipher letters; 205/207 exact = 99.03%, 30/32 cipher words exact = 93.75% with short-text floor: 30 cipher words, 2 single-letter typist slips; 0 unread holes).
+**Status:** read (22 cipher spans, 207 cipher letters; 205/207 exact = 99.03%; 28 of 30 cipher words exact = 93.3%, read by the short-text floor: 30 cipher words, 2 words with a single-letter typist slip; 0 unread holes).
+
+**Not a first break.** Daniel Bourdeau (23 December 2026) recovered this key and noted a draft reading in `research/hunt_2026-12-23/east_db/held.json`. The work in this folder was done without it.
 
 ## Document & Source
 - **Archive & shelfmark:** Sectoral State Archive of the Security Service of Ukraine (ГДА СБУ), Kyiv, f. 13, spr. 376, vol. 54, doc. 54-013.

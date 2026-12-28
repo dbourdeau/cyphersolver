@@ -1,5 +1,7 @@
 # Col. E. Hernández to the Chief of Staff of the Army Corps of the East, 12 November 1916 (`hernandez1916_alfa`)
 
+Status: read. 27 of 28 cipher words are sure. The code 13 stands once and is read *por* by sense (*de* or *en* also fit).
+
 - **Catalogue:** `#13010`
 - **Archive:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/162, PDF p. 48 (Memórica México).
 - **Correspondents:** Col. E. Hernández (Mexico City) → Chief of Staff, Army Corps of the East (Cuernavaca, Morelos), quoting Col. León Martínez (Atlixco, Puebla).

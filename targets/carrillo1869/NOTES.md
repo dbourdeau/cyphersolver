@@ -1,6 +1,6 @@
 # carrillo1869: J. A. G. Cuervo & Col. José de Jesús Carrillo to the Minister of War, 8 Telegrams (June 1869–October 1871, Catalogue #13020)
 
-Status: **read** (1,082 of 1,097 cipher tokens = 98.63% decoded mechanically by a 27-entry numerical key, 1,064 exact in replay; 5,000-trial Spanish trigram permutation control: `Z = +9.22`, `0/5000`).
+Status: **read in part, open avenues** (173 of 202 cipher words = 85.6% exact; 29 words have a corrected or supplied letter; 1,082 of 1,097 cipher tokens have a value; 5,000-trial Spanish trigram permutation control: `Z = +9.22`, `0/5000`).
 
 ## Provenance & Image Conditions
 - **Archive:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, `exp. XI/481.4/9288` (PDF pp. 9–10, 19, 21) and `exp. XI/481.4/10846` (PDF pp. 5, 8–11, 18–19), via Memórica México.
@@ -31,10 +31,19 @@ Status: **read** (1,082 of 1,097 cipher tokens = 98.63% decoded mechanically by 
   - **`esto` on sheet (Telegram 5, `10846 p. 18`):** The clear text reads *esto* before `noc[h]e` where the sense requires *esta noche*; recorded as `esto [sic: esta]` in `reading.md`.
 - **Interlinear insertion:** On `10846_p10` line 9 (L6), a caret `^67-27-` inserts `la` (`67 27`) into `de la ley`.
 
-## Remaining Gaps
-- None in the message sense; all 71 cipher spans across all 8 telegrams are read in full.
+## Remaining gaps
+- 29 words with a telegraphist's slip - blocker: workable; listed under Transcription doubts; a second copy could settle them
 
 ## Escalation
+- [x] siblings: no other text in this key was found among the project's Mexican folders (review, 28 December 2026).
+- [x] clear-pages: the clear words on the same sheets fit the reading; no decipherment seen there.
+- [x] known-keys: compared by script with every key.tsv of the project's Mexican folders (review, 28 December 2026).
+- [x] print: Narváez, Historia Mexicana 65/2 (2015), checked (PRIOR_ART.md); his book of 2019 (SRE) not checked.
+- [ ] retry: the bracketed words, from the scan.
 - [x] Checked `dbourdeau/cyphersolver` `catalogue.json`, `targets/`, open/closed PRs, and issues, and documented Narváez (2015, p. 854) and his 7 Dec 2013 SEDENA submission in `PRIOR_ART.md`.
 - [x] Verified high-resolution renders and zoomed crops of all 11 scan pages from `AHSEDENA XI/481.4/9288` and `XI/481.4/10846`, including all 6 cipher spots and 3 clear-text points from Brice Dudout's collation; URLs and SHA-256 hashes recorded in `sources.tsv`.
 - [x] Verified mechanical replay (`_replay.py --check`, 0.0% unmarked diff; 1,064/1,082 mapped tokens exact, 15 open/unmapped) and 5,000-trial Spanish trigram permutation control (`Z = +9.22`, `0/5000`).
+
+## Open avenues
+- Compare every bracketed word with the scan again, writing down the sign on the sheet before looking at the key.
+- Look for a second copy of the messages (sender's book, Ministry copies) in the same series.

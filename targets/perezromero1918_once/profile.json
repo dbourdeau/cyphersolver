@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "ahsedena-481-5-101-8-p270-275",
-      "read": "read",
+      "read": "read in part",
       "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.5/101, tomo VIII, PDF pp. 270-275",
       "date": "18 September 1918",
       "year": 1918,
@@ -61,9 +61,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "where": "Not in DECODE, Cryptiana, Lasry WWI Cipher Repository, or Bernardo Montalvo's AHSEDENA index; catalogue #12996.",
-      "found": "not found",
+      "exists": "unpublished",
+      "where": "Not published. Daniel Bourdeau recovered the key from the ciphertext on 27 December 2026 and noted a short draft in the catalogue entry #12996. Only PDF p. 270 was read there.",
+      "found": "after reading",
       "used": false
     },
     "inputs": [
@@ -112,10 +112,16 @@
       ],
       "what": "Mechanical replay (docs/_replay.py) reproduces all 16 segments across both letters with 0.0% unmarked differences.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "verification",
+      "what": "Review by an AI agent for the maintainers: the key was run over the transcription by a separate script. Seven lines of PDF p. 270 and 14 lines (700 letters) of p. 271 compared with the scan: two letters corrected (r to b, c to d); one more on p. 270 is in doubt (c or e).",
+      "result": "worked"
     }
   ],
   "outcome": {
-    "class": "read",
+    "class": "read in part",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "All 5 mixed alphabets of key 'ONCE' recovered from ciphertext alone and verified across both letters (4735 cipher letters, 100% read).",
@@ -123,20 +129,33 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 1.0,
+    "fraction_read": 0.9206,
     "fraction_read_method": "measured",
-    "fraction_read_source": "All 4735 cipher letters across both letters read; 0.0% unmarked differences in replay.json.",
-    "first_break": true,
+    "fraction_read_source": "881 of 957 cipher words. 76 have a wrong letter.",
+    "first_break": false,
     "verification": [
       "statistical test",
       "key confirms"
     ],
     "credits": [
       {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogue entry #12996.",
+        "date": "2026-12-27"
+      },
+      {
         "who": "agp1p7",
         "role": "solution",
         "date": "2026-12-28",
         "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): full 5-page transcription from AHSEDENA Memórica scans (exp. XI/481.5/101 t. VIII pp. 270-275), period-5 mixed-alphabet ('ONCE') key recovery, reading, translation, control.py, and replay."
+      },
+      {
+        "who": "bourdeau",
+        "role": "prior solution",
+        "date": "2026-12-27",
+        "source": "catalogue.json entry 12996 (vetting.key_held)",
+        "note": "Recovered the key from the ciphertext and noted a short draft on 27 December 2026."
       }
     ],
     "texts": [
@@ -148,10 +167,18 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "es",
-        "state": "read",
+        "state": "read in part",
         "cipher_words": 957,
-        "holes": 0,
-        "summary": "In two confidential dispatches from Tokyo, Mexican Minister M. Pérez Romero warns President Carranza that interpreter Nawashima falsely claimed to have delivered Méndez's cipher to the Japanese Navy Minister, notes that the 1917 Ishii-Lansing understanding cooled Japan's stance toward Mexico and that Japan lacks a wireless station able to reach Mexico, and reports that the Japanese Embassy in Washington cleared Lt. Col. Cirlos's machinery export with the US government while Cirlos keeps the Legation in the dark."
+        "holes": 76,
+        "summary": "In two confidential dispatches from Tokyo, Mexican Minister M. Pérez Romero warns President Carranza that interpreter Nawashima falsely claimed to have delivered Méndez's cipher to the Japanese Navy Minister, notes that the 1917 Ishii-Lansing understanding cooled Japan's stance toward Mexico and that Japan lacks a wireless station able to reach Mexico, and reports that the Japanese Embassy in Washington cleared Lt. Col. Cirlos's machinery export with the US government while Cirlos keeps the Legation in the dark.",
+        "read_share": 0.9206,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #4742 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-28",
+          "note": "Read in Spanish: two long letters in full, coherent sentences. 881 of 957 cipher words come from the key; 76 have a slip of one letter. No person has checked the reading or the images."
+        }
       }
     ],
     "key_file": [
@@ -179,6 +206,13 @@
       },
       "verdict": "pass",
       "notes": "5,000-trial independent random permutation of the 5 mixed alphabets in key.tsv (control.py): z = +17.51, 0/5000 exceedances, p = 0.000200."
-    }
+    },
+    "gaps": [
+      {
+        "item": "76 words with a wrong letter (listed in replay.tsv, class \"marked\")",
+        "blocker": "workable",
+        "detail": "700 letters of PDF p. 271 were compared with the scan: two were copied wrong, and both had made a bracketed word (now corrected). So a part of these 76 are slips of the copy and not of the cipher clerk. The words should be looked at one by one on the scan."
+      }
+    ]
   }
 }

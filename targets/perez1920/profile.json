@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "t1",
-   "read": "read",
+   "read": "read in part",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/134, PDF p. 61-64",
    "date": "20 April 1920 (message of 15 April)",
    "year": 1920,
@@ -63,9 +63,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "Catalogue #13015 notes no prior decipherment on the sheets or elsewhere (listed as unsolved by Bernardo Montalvo).",
-   "found": "not found",
+   "exists": "unpublished",
+   "where": "Not published. Daniel Bourdeau recovered the key from the ciphertext on 27 December 2026 and noted a short draft in the catalogue entry #13015. The draft and this reading agree.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -104,10 +104,16 @@
    ],
    "what": "2,000 shuffled-key trials in control.py; real key strongly separates from null (p <= 0.0005).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Review by an AI agent for the maintainers: the key was run over the transcription by a separate script. All numbers compared with the scan (PDF pp. 61-64): no difference that changes a word.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Frequency-balanced Spanish 4-gram simulated annealing and crib refinement.",
@@ -115,9 +121,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.971,
+  "fraction_read": 0.8788,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
+  "fraction_read_unit": "words",
   "verification": [
    "matched control",
    "historical consistency"
@@ -140,6 +146,13 @@
     "role": "solution",
     "note": "Transcription, homophonic SA key recovery, replay, control, reading, and translation.",
     "date": "2026-12-28"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-27",
+    "source": "catalogue.json entry 13015 (vetting.key_held)",
+    "note": "Recovered the key from the ciphertext and noted a short draft on 27 December 2026."
    }
   ],
   "texts": [
@@ -151,15 +164,31 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read",
-    "read_share": 0.971,
-    "cipher_words": 82,
-    "holes": 0,
+    "state": "read in part",
+    "read_share": 0.8788,
+    "cipher_words": 99,
+    "holes": 12,
     "cipher_markup": "⟦⟧",
-    "summary": "Governor Francisco Figueroa warns Guerrero volunteer chiefs of the Sonora uprising over the presidential elections and urges loyalty to legally constituted authorities."
+    "summary": "Governor Francisco Figueroa warns Guerrero volunteer chiefs of the Sonora uprising over the presidential elections and urges loyalty to legally constituted authorities.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4717 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Read in Spanish: the whole letter makes sense. 87 of 99 cipher words come straight from the key; 12 have a slip on the sheet. Compared with the scan by an AI agent. No person has checked the reading or the images."
+    }
    }
   ],
   "key_file": "key.tsv",
-  "notes": "No image in the repository; linked to Memórica México scans."
+  "notes": "No image in the repository; linked to Memórica México scans.",
+  "fraction_read_source": "87 of 99 cipher words. 12 have a slip on the sheet.",
+  "first_break": false,
+  "gaps": [
+   {
+    "item": "Gerónim[o], in[quietos], pa[z], di[s]frutando, volunta[r]io[s], dist[r]ito, prime[r], concerba[r], auto[r]idades, [República], a[f]tte., F[r]ancisco",
+    "blocker": "no-key-material",
+    "detail": "slips on the only copy; several write 03 (s) for 07 (r). The sense gives the words."
+   }
+  ]
  }
 }

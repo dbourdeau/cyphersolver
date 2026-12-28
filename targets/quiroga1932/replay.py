@@ -14,7 +14,7 @@ SOURCES = {
     "reading": "reading.md",
 }
 
-READINGS = {'R01': '[se] formara', 'R02': 'consejo guerra', 'R03': 's[u]marisimo', 'R04': 'prisioneros', 'R05': 'a rebeldes', 'R06': 'consejo co[nd]eno', 'R07': 'a sufrir', 'R08': 'la pena', 'R09': 'de mu[e]rte', 'R10': 'jefes de', 'R11': 'gav[i]lla', 'R12': 'eleuterio alvarez', 'R13': 'romual[d]o delin', 'R14': 'y luis', 'R15': 'gonzalez', 'R16': 'paco merino', 'R17': 'y jose', 'R18': 'm[a]ria peralta', 'R19': 'rafael tontle', 'R20': 'y antonio', 'R21': 'tecam', 'R22': 'rufino gonzalez', 'R23': 'federico ortiz', 'R24': 'fueron ejec[u]tados', 'R25': 'en los', 'R26': 'lugares', 'R27': '[en]', 'R28': 'que se', 'R29': 'levantaron en', 'R30': 'a[r]mas resto prisioneros', 'R31': 'fueron consignados'}
+READINGS = {'R01': '[se] formara', 'R02': 'consejo guerra', 'R03': 's[u]marisimo', 'R04': 'prisioneros', 'R05': 'a rebeldes', 'R06': 'consejo co[nd]eno', 'R07': 'a sufrir', 'R08': 'la pena', 'R09': 'de muerte', 'R10': 'jefes de', 'R11': 'gav[i]lla', 'R12': 'eleuterio alvarez', 'R13': 'romual[d]o delin', 'R14': 'y luis', 'R15': 'gonzalez', 'R16': 'paco merino', 'R17': 'y jose', 'R18': 'm[a]ria peralta', 'R19': 'rafael tontle', 'R20': 'y antonio', 'R21': 'tecam', 'R22': 'rufino gonzalez', 'R23': 'federico ortiz', 'R24': 'fueron ejecutados', 'R25': 'en los', 'R26': 'lugares', 'R27': '[en]', 'R28': 'que se', 'R29': 'levantaron en', 'R30': 'a[r]mas resto prisioneros', 'R31': 'fueron consignados'}
 
 
 def mechanical():

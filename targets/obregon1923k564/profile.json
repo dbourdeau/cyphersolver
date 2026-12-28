@@ -65,9 +65,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "No published reading known (catalogue #13055 vetting, 27 Dec 2026).",
-   "found": "not found",
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau, 23 December 2026 (research/hunt_2026-12-23/mexico/held.json; catalogue entry 13055): took the key from two other telegrams (K-164, K-48) and noted a draft reading. No printed reading is known; Roberto Narváez's book of 2019 and article of 2025 were not checked.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -122,10 +122,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.989,
+  "fraction_read": 0.9565,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
-  "fraction_read_source": "replay.json: 262 of 265 exact/polyphony + 3 marked slips/padding (0 unread, 0 unmarked)",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "44 of 46 cipher words follow from key.tsv and the transcription; a word with a corrected or supplied letter counts as a hole.",
   "verification": [
    "matched control",
    "statistical test",
@@ -135,7 +135,7 @@
   "credits": [
    {
     "who": "bourdeau",
-    "role": "pointer",
+    "role": "new cipher",
     "note": "Catalogue entry #13055",
     "date": "2026-12-27"
    },
@@ -144,6 +144,13 @@
     "role": "solution",
     "note": "Transcription, key recovery, reading, translation, replay and statistical control with Gemini.",
     "date": "2026-12-28"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-23",
+    "source": "research/hunt_2026-12-23/mexico/held.json",
+    "note": "Took the key from two other telegrams (K-164, K-48) and noted a draft reading."
    }
   ],
   "gaps": [],
@@ -158,11 +165,18 @@
     "translation": "translation.md",
     "language": "es",
     "state": "read",
-    "read_share": 1.0,
-    "cipher_words": 44,
-    "holes": 0,
+    "read_share": 0.9565,
+    "cipher_words": 46,
+    "holes": 2,
     "cipher_markup": "⟦⟧",
-    "summary": "President Obregón informs Gen. Rómulo Figueroa that he is expediting Figueroa's removal as Chief of Operations in Guerrero and that Gen. Serrano will issue a press clarification explaining that the Executive accepted Figueroa's own request."
+    "summary": "President Obregón informs Gen. Rómulo Figueroa that he is expediting Figueroa's removal as Chief of Operations in Guerrero and that Gen. Serrano will issue a press clarification explaining that the Executive accepted Figueroa's own request.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4685 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "All 265 letters on scan 35 were compared: no difference. 44 of 46 words follow from the key."
+    }
    }
   ],
   "validation": {
@@ -185,6 +199,8 @@
    },
    "verdict": "pass",
    "notes": "5,000-trial permutation test via control.py: real=-12.4814 vs null mean=-16.8594 (sd=0.2455, max=-15.0228), z=17.83, ge=0/5000, p=0.000200."
-  }
+  },
+  "key_evidence": "The same key was taken on 23 December 2026 from two other telegrams of the office, K-164 and K-48, whose clear copies are in neighbouring files.",
+  "first_break": false
  }
 }

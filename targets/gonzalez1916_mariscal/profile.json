@@ -63,9 +63,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "Catalogue #13016 notes no full decipherment on the sheet; a Clave circular key was published by Bernardo Montalvo (0xmontalvo), independently recovered here from ciphertext.",
-   "found": "not found",
+   "exists": "unpublished",
+   "where": "Bernardo Montalvo recovered the key from another telegram of the same volume (no. 169 of the index in https://doi.org/10.5281/zenodo.25595075). Daniel Bourdeau, 27 December 2026 (research/sweep_2026-12-27_ahsedena_4815/candidates.json; catalogue entry 13016): tried the published key of Bernardo Montalvo on this telegram and noted a draft reading. No printed reading is known; Roberto Narváez's book of 2019 and article of 2025 were not checked.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -139,6 +139,21 @@
     "role": "solution",
     "note": "Transcription, 4-band key recovery, replay, control, reading, and translation.",
     "date": "2026-12-28"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-27",
+    "source": "research/sweep_2026-12-27_ahsedena_4815/candidates.json",
+    "note": "Tried the published key of Bernardo Montalvo on this telegram and noted a draft reading."
+   },
+   {
+    "who": "montalvo",
+    "role": "prior solution",
+    "date": "2026-12-23",
+    "source": "https://doi.org/10.5281/zenodo.25595075",
+    "covers": "the key, from another telegram of the volume",
+    "note": "Recovered this key (starting letters I, S, Q, Y) from Mariscal's telegram on PDF pp. 51-53 (no. 169 of the index); this telegram is not in the index."
    }
   ],
   "texts": [
@@ -152,13 +167,24 @@
     "language": "es",
     "state": "read",
     "read_share": 1.0,
-    "cipher_words": 21,
+    "cipher_words": 20,
     "holes": 0,
     "cipher_markup": "⟦⟧",
-    "summary": "González informs Mariscal that General Amaro's and Morelos's forces are moving north and will evacuate the zone for about forty days."
+    "summary": "González informs Mariscal that General Amaro's and Morelos's forces are moving north and will evacuate the zone for about forty days.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4650 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "All 90 numbers on PDF p. 50 were compared: no difference. 20 of 20 words follow from the key."
+    }
    }
   ],
   "key_file": "key.tsv",
-  "notes": "No image in the repository; linked to Memórica México scan."
+  "notes": "No image in the repository; linked to Memórica México scan.",
+  "fraction_read_source": "20 of 20 cipher words follow from key.tsv and the transcription; a word with a corrected or supplied letter counts as a hole.",
+  "key_evidence": "Bernardo Montalvo recovered the same four rows (I, S, Q, Y) from another telegram of the same volume (PDF pp. 51-53).",
+  "first_break": false,
+  "gaps": []
  }
 }

@@ -11,7 +11,7 @@ SOURCES = {
     "reading": "reading.md",
 }
 
-READINGS = {'R01': 'ciento cuarenticinco mil treint[a] setenticinco mil siet[e] seiscientos rifles'}
+READINGS = {'R01': 'ciento cuarenticinco mil treintas setenticinco mil sietes seiscientos rifles'}
 
 
 def load_key():

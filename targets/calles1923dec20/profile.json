@@ -62,9 +62,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "No published reading known (catalogue #13052 vetting, 27 Dec 2026).",
-   "found": "not found",
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau, 23 December 2026 (research/hunt_2026-12-23/mexico/held.json; catalogue entry 13052): recovered the key from the ciphertext and noted a draft reading. No printed reading is known; Roberto Narváez's book of 2019 and article of 2025 were not checked.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -120,10 +120,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 1.0,
+  "fraction_read": 0.9,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
-  "fraction_read_source": "replay.json: 90 of 90 cipher letters exact (0 unread, 0 unmarked; 2 encipherer omissions bracketed)",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "18 of 20 cipher words follow from key.tsv and the transcription; a word with a corrected or supplied letter counts as a hole.",
   "verification": [
    "matched control",
    "statistical test",
@@ -133,7 +133,7 @@
   "credits": [
    {
     "who": "bourdeau",
-    "role": "pointer",
+    "role": "new cipher",
     "note": "Catalogue entry #13052",
     "date": "2026-12-27"
    },
@@ -142,6 +142,13 @@
     "role": "solution",
     "note": "Transcription, key recovery, reading, translation, replay and statistical control with Gemini.",
     "date": "2026-12-28"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-23",
+    "source": "research/hunt_2026-12-23/mexico/held.json",
+    "note": "Recovered the key from the ciphertext and noted a draft reading."
    }
   ],
   "gaps": [],
@@ -156,11 +163,19 @@
     "translation": "translation.md",
     "language": "es",
     "state": "read",
-    "read_share": 1.0,
-    "cipher_words": 19,
-    "holes": 0,
+    "read_share": 0.9,
+    "cipher_words": 20,
+    "holes": 2,
     "cipher_markup": "⟦⟧",
-    "summary": "Plutarco Elías Calles asks Victorio E. Góngora to wire $11,000 to Mexican Consul Arturo M. Elías in New Orleans to cover the remaining balance on an arms purchase."
+    "summary": "Plutarco Elías Calles asks Victorio E. Góngora to wire $11,000 to Mexican Consul Arturo M. Elías in New Orleans to cover the remaining balance on an arms purchase.",
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4679 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "All 90 letters on p. 13 were compared: no difference. 18 of 20 words follow from the key. Read by the rule for short texts (at most 2 holes)."
+    }
    }
   ],
   "validation": {
@@ -183,6 +198,7 @@
    },
    "verdict": "pass",
    "notes": "5,000-trial permutation test via control.py: real=-11.5874 vs null mean=-16.4306 (sd=0.4531, max=-14.1914), z=10.69, ge=0/5000, p=0.000200."
-  }
+  },
+  "first_break": false
  }
 }

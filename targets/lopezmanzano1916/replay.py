@@ -11,8 +11,8 @@ SOURCES = {
 }
 
 READINGS = {
-    "R01": "[..] reaccionarios que ultimam[e]nte se han rendido",
-    "R02": "los hern[a]ndez de zacualpan actualmente con el gral le[c]huga car[b]ajo melo u otros de tenango de doria rendido con el gral azuara",
+    "R01": "jefes reaccionarios que ultimam[e]nte se han rendido",
+    "R02": "los hern[a]ndez de zacualpan actualmente con el gral le[c]huga car[v]allo melo u otros de tenango de doria rendido con el gral azuara",
     "R03": "marquez de puebla",
     "R04": "secreta con las partidas enemigas que operan en esta region",
     "R05": "pertrechos y volverse a levantarse a encabezar una nueva insurreccion en esta zona ultimamente h[e] [t]enido conocimiento de que [l]os lucero[s] por conducto de los citados indiv[i]duos se han introducido al enemigo parque y pertrechos de guerra de lo anterior por diversos conductos he tenido noticias",

@@ -1,5 +1,7 @@
 # Gen. Álvaro Obregón to Venustiano Carranza, no. 65, 16 November 1914 (`obregon1914no65`)
 
+Status: read. 160 of 166 cipher words come straight from the key (96.4%). The clear copy of the time confirms the other six.
+
 - **Catalogue:** `#13047`
 - **Archive:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/315, vol. 3, PDF pp. 155–157 (cipher telegram) and pp. 153–154, stamped 632–633 (contemporary clear decipherment), Memórica México.
 - **Correspondents:** Gen. Álvaro Obregón (Mexico City) → Venustiano Carranza (First Chief of the Constitutionalist Army, Córdoba, Veracruz).
@@ -22,6 +24,7 @@
      - On p. 154 (stamped 633), the clear sheet types `"que há tratado de darle TREINTA a prensa subvencionada"` where the cipher has `30-25` = `l-a` (`"la"`), the clerk having left `30` spelled out as `TREINTA` instead of substituting `l`.
   2. **Daniel Bourdeau (23 December 2026):** Recovered the key from the ciphertext and noted a draft reading in `research/hunt_2026-12-23/mexico/held.json`.
 - **Independent verification (Brice Dudout, 28 December 2026):** Brice Dudout (`@bdudout`, with Claude agents, PR #4736 review) independently transcribed the telegram and matched all **976/976** groups (including `"7Z"` on p. 156 = `72`), discovered the contemporary clear text on pp. 153–154 and the two cipher-vs-clear differences, corrected the date to 16 November 1914, documented the 4-run shifted-alphabet key structure, and noted Daniel Bourdeau's 23 December 2026 key recovery.
+- **Independent verification (Tarruck Wheeler, 28 December 2026, issue #4745):** the same key and 976/976 numbers, and, before the review of PR #4736, the clear text on pp. 153-154 and the date 16 November 1914. One more difference: where the numbers give *los hombres honrados*, the clear sheet has only *los hombres*.
 - **Unchecked print sources:** Álvaro Obregón's *Ocho mil kilómetros en campaña* (1917), Juan Barragán Rodríguez, and Isidro Fabela were not checked; the telegram may also appear in print.
 
 ## Coverage and verification

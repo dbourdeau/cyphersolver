@@ -122,6 +122,12 @@
       ],
       "what": "Brice Dudout's independent review matched all 976/976 groups, identified the contemporary clear decipherment on PDF pp. 153-154 (stamped 632-633) confirming all 6 restorations and correcting the date to 16 November 1914, and noted Daniel Bourdeau's prior 23 December 2026 key recovery (research/hunt_2026-12-23/mexico/held.json). Visually verified pp. 153-154 against the Memórica PDF scans.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "verification",
+      "what": "Review by an AI agent for the maintainers: the key was run over the transcription by a separate script. Three independent copies of the 976 numbers (this one, Brice Dudout, Tarruck Wheeler) agree.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -133,9 +139,9 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 1.0,
+    "fraction_read": 0.9639,
     "fraction_read_method": "measured",
-    "fraction_read_source": "All 976 cipher numbers (74 distinct) mapped and all cipher words read; 0.0% unmarked differences in replay.json.",
+    "fraction_read_source": "160 of 166 cipher words. 6 have a slip, confirmed by the clear copy of the time.",
     "first_break": false,
     "verification": [
       "statistical test",
@@ -144,6 +150,12 @@
       "independent verification"
     ],
     "credits": [
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogue entry #13047.",
+        "date": "2026-12-27"
+      },
       {
         "who": "agp1p7",
         "role": "solution",
@@ -168,6 +180,13 @@
         "role": "verification",
         "date": "2026-12-28",
         "note": "Independent 976/976 transcription check, identification of the contemporary clear text on PDF pp. 153-154 (stamped 632-633), date correction to 16 November 1914, and documentation of the 4-run shifted-alphabet key structure (with Claude agents, PR #4736 review)."
+      },
+      {
+        "who": "tarruckwheeler",
+        "role": "verification",
+        "date": "2026-12-28",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/4745",
+        "note": "Independent key and transcription (976 of 976 numbers agree); found the clear text of the time and the November date independently. CC BY 4.0."
       }
     ],
     "texts": [
@@ -180,9 +199,17 @@
         "translation": "translation.md",
         "language": "es",
         "state": "read",
-        "cipher_words": 152,
-        "holes": 0,
-        "summary": "Gen. Álvaro Obregón urges Carranza not to abandon Mexico City immediately, proposing a 40-day phased withdrawal to Puebla while Obregón moves via Salina Cruz and Manzanillo to Guadalajara, predicting that once Villa, Zapata, and Ángeles occupy the capital their coalition will fracture politically and collapse."
+        "cipher_words": 166,
+        "holes": 6,
+        "summary": "Gen. Álvaro Obregón urges Carranza not to abandon Mexico City immediately, proposing a 40-day phased withdrawal to Puebla while Obregón moves via Salina Cruz and Manzanillo to Guadalajara, predicting that once Villa, Zapata, and Ángeles occupy the capital their coalition will fracture politically and collapse.",
+        "read_share": 0.9639,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #4736 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-28",
+          "note": "Read in Spanish: clear and cipher together. 160 of 166 cipher words come straight from the key; the clear copy of the time (PDF pp. 153-154) confirms the other six. No person has checked the reading or the images."
+        }
       }
     ],
     "key_file": [

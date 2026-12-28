@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "t1",
-   "read": "read",
+   "read": "read in part",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/76, tomo VI, PDF p. 19",
    "date": "30 December 1917",
    "year": 1917,
@@ -63,9 +63,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "Catalogue #13009 notes no prior decipherment on the sheet or elsewhere.",
-   "found": "not found",
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau, 27 December 2026 (research/sweep_2026-12-27_ahsedena_4815/candidates.json; catalogue entry 13009): recovered the key from the ciphertext and noted a draft reading. No printed reading is known; Roberto Narváez's book of 2019 and article of 2025 were not checked.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -106,7 +106,7 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Four-band shifted-alphabet recovery from ciphertext.",
@@ -114,9 +114,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.969,
+  "fraction_read": 0.8,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
+  "fraction_read_unit": "words",
   "verification": [
    "matched control",
    "historical consistency"
@@ -139,6 +139,13 @@
     "role": "solution",
     "note": "Transcription, 4-band key recovery, replay, control, reading, and translation.",
     "date": "2026-12-28"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-27",
+    "source": "research/sweep_2026-12-27_ahsedena_4815/candidates.json",
+    "note": "Recovered the key from the ciphertext and noted a draft reading."
    }
   ],
   "texts": [
@@ -150,15 +157,31 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read",
-    "read_share": 0.969,
-    "cipher_words": 28,
-    "holes": 0,
+    "state": "read in part",
+    "read_share": 0.8,
+    "cipher_words": 30,
+    "holes": 6,
     "cipher_markup": "⟦⟧",
-    "summary": "Eugenio Martínez instructs Gen. José C. Murguía at Ojinaga to send escorted wagons to San Sostenes for provisions while Consul Andrés G. García arranges border passage."
+    "summary": "Eugenio Martínez instructs Gen. José C. Murguía at Ojinaga to send escorted wagons to San Sostenes for provisions while Consul Andrés G. García arranges border passage.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4664 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "All 192 numbers on PDF p. 19 were compared: no difference. 24 of 30 words follow from the key."
+    }
    }
   ],
   "key_file": "key.tsv",
-  "notes": "No image in the repository; linked to Memórica México scan."
+  "notes": "No image in the repository; linked to Memórica México scan.",
+  "fraction_read_source": "24 of 30 cipher words follow from key.tsv and the transcription; a word with a corrected or supplied letter counts as a hole.",
+  "first_break": false,
+  "gaps": [
+   {
+    "item": "San Sosten[es], d[i]cho, prov[i]siones, forra[j]es, e[m]barcar, fon[d]os",
+    "blocker": "no-key-material",
+    "detail": "one letter or syllable each; the figures on the sheet are clear and do not give the word"
+   }
+  ]
  }
 }

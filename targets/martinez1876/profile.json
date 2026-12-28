@@ -62,10 +62,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
-   "used": false,
-   "where": "Checked dbourdeau/cyphersolver catalogue.json, targets/, PRs, and issues on 2026-12-28. Catalogue #13041 notes a partial unpublished screening draft from 23 Dec 2026; no prior write-up or key table exists."
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau's key recovery from the ciphertext and draft reading of 23 December 2026 (research/hunt_2026-12-23/mexico3/held.json; catalogue entry 13041). No other earlier reading was found.",
+   "found": "after reading",
+   "used": false
   },
   "inputs": [
    "images"
@@ -111,9 +111,9 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
-  "first_break": true,
+  "first_break": false,
   "method": "key recovered from ciphertext-only",
   "method_basis": "All 23 attested entries of the October 1876 reciprocal involution key (shared identically with cueto1876 #13033) decode 366/399 units verbatim across five telegrams from Tamaulipas (Z = +13.91, 0/5000).",
   "key_file": "key.tsv",
@@ -133,12 +133,19 @@
     "role": "solution",
     "date": "2026-12-28",
     "note": "Independent high-resolution transcription of all five telegrams, shared reciprocal key recovery, Spanish reading, English translation, replay, and 5,000-trial control, with Gemini"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-23",
+    "source": "research/hunt_2026-12-23/mexico3/held.json",
+    "note": "Recovered the key from the ciphertext and noted a draft reading on 23 December 2026."
    }
   ],
-  "fraction_read": 0.9173,
+  "fraction_read": 0.71,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
-  "fraction_read_source": "366 of 399 cipher tokens exact (0.0% unmarked diff; brief telegraph garbles in Telegram 5 bracketed).",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "71 of 100 cipher words exact with key.tsv; a word with a corrected or supplied letter counts as a hole.",
   "verification": [
    "statistical test",
    "historical consistency"
@@ -170,7 +177,7 @@
    {
     "doc": "13041",
     "label": "Catalogue 13041 · 1876-10-23/28 · Gen. Pedro Martínez (Tula/Cerritos) -> Minister of War (Mexico City)",
-    "state": "read",
+    "state": "read in part",
     "language": "es",
     "transcription": [
      "transcription.txt"
@@ -179,9 +186,28 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "summary": "General Pedro Martínez reports from Tula and Cerritos (23–28 October 1876) on his force (400 infantry, 288 cavalry), enemy forces of 2,000–3,000 men at La Noria and Tula, falling back to join Olguín, and his planned march on Tula.",
-    "cipher_words": 99,
-    "holes": 27,
-    "read_share": 0.7172
+    "cipher_words": 100,
+    "holes": 29,
+    "read_share": 0.71,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4708 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Decrypted again with key.tsv and compared with the scans of pp. 186 and 200. Telegrams 1 to 4 give connected Spanish; the start and the end of telegram 5 do not read."
+    }
+   }
+  ],
+  "gaps": [
+   {
+    "item": "start and end of telegram 5 (L10-L12, L15-L17)",
+    "blocker": "workable",
+    "detail": "garbled by the telegraph; four signs on p. 200 differ from the transcription (line 4 `z t z v f`, line 11 `f x p c á p x á v`, line 12 `v z v 2`, line 13 end `r v d`)"
+   },
+   {
+    "item": "29 words with a corrected letter",
+    "blocker": "workable",
+    "detail": "compare each with the scan, without the key"
    }
   ]
  }

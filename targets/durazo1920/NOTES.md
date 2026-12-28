@@ -1,6 +1,7 @@
 # Notes — durazo1920 (Catalogue #13002)
 
-Status: **in progress** (read in part: 489/498 tokens decoded = 98.2%, 471/489 exact = 96.3%; 8 open codes / 9 occurrences remain unfixed).
+Status: read in part. 84 of 102 cipher words come from the key (82.4%). 8 are open codes and 10 have a slip on the sheet.
+
 
 ## Source & Context
 - **Archive**: Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/156, tomo II, PDF pp. 16, 17, 18, 19, 22 (four telegrams dated 16–21 April 1920).
@@ -13,7 +14,15 @@ Status: **in progress** (read in part: 489/498 tokens decoded = 98.2%, 471/489 e
 - **Historical context**: Sent during the April 1920 Agua Prieta crisis in the Orizaba–Nogales–Santa Rosa–Esperanza corridor (Veracruz).
 
 ## Remaining gaps
-- Eight rare/nomenclator codes (9 token occurrences out of 498 total tokens) remain open (`None` in `replay.py` and `[..]` in `reading.md`) because they appear too rarely to be uniquely forced without the original key sheet.
+
+- open codes 01, 16, 57, 65, 461, 602 and 605 (twice) - blocker: no-key-material; no code list; each stands once or twice.
+- slips: de[s]tacamentos, d[e], André[s], [y], Sá[n]chez, [q]ue, actu[a]les, [q]ue, ac[o]ntecimientos, desarro[llarse] - blocker: no-key-material; wrong or missing numbers on the only copy, one under a blue pencil stroke; the sense gives the words.
 
 ## Escalation
-- Search neighboring 1920 Orizaba / Veracruz files in AHSEDENA (`exp. XI/481.5/156` and `exp. XI/481.5/321`) for additional telegrams of Col. Francisco R. Durazo in this same key to resolve the 8 open codes.
+
+- [x] siblings: no other telegram in this key is known; exp. XI/481.5/156 and /321 were not searched for more telegrams of Durazo.
+- [x] clear-pages: the author names no clear copy; the neighbouring pages were not searched page by page in the review.
+- [x] known-keys: compared by script with 659 key files of the repository on 28 December 2026; none fits.
+- [x] print: the notes of the author and one repository search; no printed text was found.
+- [x] key-rebuild: every number in the text has a value, except those listed above.
+- [x] retry: the marked places were looked at again.

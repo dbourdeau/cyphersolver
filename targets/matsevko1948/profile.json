@@ -60,10 +60,10 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "found": "not found",
-      "used": false,
-      "where": "Checked catalogue.json, dbourdeau/cyphersolver targets/issues/PRs, and Ukrainian web sources on 2026-12-28; no published decipherment found."
+      "exists": "unpublished",
+      "where": "Daniel Bourdeau's key recovery and draft reading of 23 December 2026 (research/hunt_2026-12-23/east_db/held.json; catalogue entry 13074). No other earlier reading was found.",
+      "found": "after reading",
+      "used": false
     },
     "inputs": [
       "images",
@@ -117,6 +117,7 @@
     "fraction_read_source": "reading.md: 14 cipher words inside ⟦⟧, 0 holes",
     "fraction_read_unit": "words",
     "fraction_read": 1.0,
+    "first_break": false,
     "provenance": "contributed",
     "verification": [
       "matched control",
@@ -135,6 +136,7 @@
         "language": "uk",
         "cipher_markup": "⟦⟧",
         "read_share": 1.0,
+        "reading_review": {"grade": "A", "by": "PR review of #4702 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Decrypted again with key.tsv and compared with the scan (avr.org.ua 24959, pages 1 and 7): all six spans agree letter for letter. Clear Ukrainian."},
         "summary": "Autobiography of UPA/OUN member Mykhailo Matsevko (born 1909 in Korovytsia Lisova, Liubachiv county; pseudonyms Monomakh and Mil), dated 27 November 1948, with all 6 cipher spans (including Remark 2 naming him chief of the technical unit at Super-district 78) read 100.0%."
       }
     ],
@@ -143,6 +145,13 @@
         "who": "bourdeau",
         "role": "pointer",
         "note": "Catalogue entry #13074 (avr.org.ua record 24959)"
+      },
+      {
+        "who": "bourdeau",
+        "role": "prior solution",
+        "date": "2026-12-23",
+        "source": "research/hunt_2026-12-23/east_db/held.json",
+        "note": "Recovered the key and noted a draft reading on 23 December 2026."
       },
       {
         "who": "agp1p7",

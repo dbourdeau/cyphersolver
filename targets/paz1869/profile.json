@@ -62,10 +62,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
-   "used": false,
-   "where": "Checked dbourdeau/cyphersolver catalogue.json, targets/, PRs, and issues on 2026-12-28. Catalogue #13018 notes an unpublished screening draft from 21 Dec 2026; no prior write-up or key table exists."
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau's key recovery from the ciphertext and draft reading of 21 December 2026 (research/hunt_2026-12-21/digital/held.json; catalogue entry 13018). No other earlier reading was found.",
+   "found": "after reading",
+   "used": false
   },
   "inputs": [
    "images"
@@ -111,9 +111,9 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
-  "first_break": true,
+  "first_break": false,
   "method": "key recovered from ciphertext-only",
   "method_basis": "All 22 entries of Paz's 25 July 1869 numerical key were recovered from the 391-token ciphertext interspersed with clear Spanish, confirmed by a 5,000-trial Spanish trigram permutation control (Z = +8.58, 0/5000).",
   "key_file": "key.tsv",
@@ -133,12 +133,19 @@
     "role": "solution",
     "date": "2026-12-28",
     "note": "Full 391-token transcription, 22-entry key recovery, Spanish reading, English translation, replay, and 5,000-trial control, with Gemini"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-21",
+    "source": "research/hunt_2026-12-21/digital/held.json",
+    "note": "Recovered the key from the ciphertext and noted a draft reading on 21 December 2026."
    }
   ],
-  "fraction_read": 0.9923,
+  "fraction_read": 0.9167,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
-  "fraction_read_source": "388 of 391 cipher tokens decoded verbatim by key.tsv (3 unmapped numerals/slips: 7, 58, 75).",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "66 of 72 cipher words exact with key.tsv; a word with a corrected or supplied letter counts as a hole.",
   "verification": [
    "statistical test",
    "historical consistency"
@@ -170,7 +177,7 @@
    {
     "doc": "13018",
     "label": "Catalogue 13018 · 1869-07-25 · Francisco Paz (Querétaro) -> Minister of War (Mexico City)",
-    "state": "read",
+    "state": "read in part",
     "language": "es",
     "transcription": [
      "transcription.txt"
@@ -179,9 +186,23 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "summary": "Francisco Paz reports from Querétaro on 25 July 1869 on election tensions involving officers of the Tiradores battalion, seven local deputies, Colonel Contreras, and deputy Vieytia.",
-    "cipher_words": 67,
-    "holes": 3,
-    "read_share": 0.9552
+    "cipher_words": 72,
+    "holes": 6,
+    "read_share": 0.9167,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4689 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Decrypted again with key.tsv and compared with the scans (9288 pp. 3-4). Three numbers had been changed towards the sense (L25, L27, L29). 66 of 72 words exact. Continuous Spanish that fits the clear text around it."
+    }
+   }
+  ],
+  "gaps": [
+   {
+    "item": "6 words with a one-number slip",
+    "blocker": "workable",
+    "detail": "Vieyti[a], Contre[r]as, diso[l]ví, [o]ficiales, premedit[a]do and `75` in L15; no second copy seen"
    }
   ]
  }

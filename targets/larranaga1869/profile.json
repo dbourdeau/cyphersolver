@@ -124,7 +124,7 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
   "first_break": "unpublished prior",
   "method": "read with known key",
@@ -171,10 +171,10 @@
     "note": "Independent collation of all 7 telegrams (870/879 initial agreement), 9 sheet-verified token corrections, Gral Eguiluz reading in T7, and Narváez (2015) key/prior-work references"
    }
   ],
-  "fraction_read": 0.992,
+  "fraction_read": 0.9017,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
-  "fraction_read_source": "872 of 879 cipher tokens mapped by key.tsv (861 exact + 3 polyphony = 864/872 = 99.1% on mapped units; 7 unmapped single/double-occurrence telegraphist slips: 11, 14, 46, 59 x2, 70, 72).",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "156 of 173 cipher words exact with key.tsv; a word with a corrected or supplied letter counts as a hole.",
   "verification": [
    "statistical test",
    "historical consistency",
@@ -202,13 +202,13 @@
    "verdict": "pass",
    "notes": "5,000 random permutations of the 27 plaintext values in key.tsv on #13019 (872 mapped tokens, 873 chars): Z = +8.53, 0/5000 (es.json.gz)."
   },
-  "key_evidence": "27-entry numerical key (reconciled with Narváez 2015 p. 856 table and extended with 26=y, 38=t, 62=ll, 92=z) maps 872/879 tokens (861 exact + 3 polyphony) across all 13 cipher passages in 7 telegrams.",
+  "key_evidence": "Roberto Narváez printed the table of this key in 2015 (Historia Mexicana 65/2, p. 856): all our 27 values but four (26, 38, 62, 92) are in it. The same key also reads Monroy's letters of 7 October 1869 (monroy1869).",
   "provenance": "contributed",
   "texts": [
    {
     "doc": "13019",
     "label": "Catalogue 13019 · 1869-06-26 to 1870-01-11 · Gen. Manuel Larrañaga & Gen. Mariano Escobedo -> Minister of War",
-    "state": "read",
+    "state": "read in part",
     "language": "es",
     "transcription": [
      "transcription.txt"
@@ -218,8 +218,22 @@
     "translation": "translation.md",
     "summary": "Seven telegrams from San Luis Potosí and Dolores (June 1869 – Jan 1870) reporting the arrest of Juan Bustamante, garrison unrest for lack of pay, insurgent movements in Moctezuma, local conspirators in San Luis Potosí, and General Escobedo's urgent assessment of General Rocha's isolated 700-man column.",
     "cipher_words": 173,
-    "holes": 7,
-    "read_share": 0.9595
+    "holes": 17,
+    "read_share": 0.9017,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4721 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Decrypted again with key.tsv: 156 of 173 words exact. Continuous Spanish. The scans were compared by Brice Dudout (PR #4721), not again here."
+    }
+   }
+  ],
+  "gaps": [
+   {
+    "item": "17 words with a telegraphist's slip",
+    "blocker": "workable",
+    "detail": "listed under Transcription doubts; a second copy could settle them"
    }
   ]
  }

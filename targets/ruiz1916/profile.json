@@ -105,6 +105,12 @@
    ],
    "what": "2,000 shuffled-key trials on the 65 letter tokens in control.py; real key strongly separates from null (p <= 0.0005).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Review by an AI agent for the maintainers: the key was run over the transcription by a separate script. All 79 numbers compared with the scan (PDF pp. 99-100): no difference.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -116,9 +122,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.9367,
+  "fraction_read": 0.6154,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
+  "fraction_read_unit": "words",
   "verification": [
    "matched control",
    "historical consistency"
@@ -153,21 +159,29 @@
     "translation": "translation.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.9367,
-    "cipher_words": 12,
+    "read_share": 0.6154,
+    "cipher_words": 13,
     "holes": 5,
     "cipher_markup": "⟦⟧",
-    "summary": "Report on the derailment of Interoceanic Railway Train No. 2 between Varas and Chichicaxtle and subsequent inquiry."
+    "summary": "Report on the derailment of Interoceanic Railway Train No. 2 between Varas and Chichicaxtle and subsequent inquiry.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4733 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Read in Spanish: clear and cipher together. The 8 words written in letters come from the key; five word codes, each used once, are open. No person has checked the reading or the images."
+    }
    }
   ],
   "key_file": "key.tsv",
   "notes": "No image in the repository; linked to Memórica México scans.",
   "gaps": [
    {
-    "item": "5 single-occurrence nomenclator codes (<20: 07, 09, 12, 17, 19)",
+    "item": "word codes 07, 09, 12, 17, 19",
     "blocker": "no-key-material",
-    "detail": "Each code appears once in the telegram; no external codebook or sibling message in this key was located in exp. XI/481.5/320."
+    "detail": "each stands once; no code list and no second telegram in this key is known. By the sense 07 and 12 are kinds of losses, 17 and 19 lost things."
    }
-  ]
+  ],
+  "fraction_read_source": "8 of 13 cipher words. 5 word codes used once are open."
  }
 }

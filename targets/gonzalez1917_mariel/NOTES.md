@@ -1,5 +1,7 @@
 # Gen. Pablo González to Gen. Francisco de P. Mariel, 28 September 1917 (`gonzalez1917_mariel`)
 
+Status: read. 64 of 65 cipher words come from the key (98.5%); *fuerza[s]* has a slip.
+
 - **Catalogue:** `#12998`
 - **Archive:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/100, tomo XI, PDF pp. 37–38 (Memórica México).
 - **Correspondents:** Gen. Pablo González (Tacubaya, D.F.) → Gen. Francisco de P. Mariel (Apulco, Hidalgo, vía Tulancingo).

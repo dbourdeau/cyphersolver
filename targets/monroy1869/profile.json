@@ -61,10 +61,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
-   "used": false,
-   "where": "Catalogue #13036 is open; hunt lane 23/mexico2 noted a draft reading on 23 Dec 2026 without write-up; no contemporary decipherment on pp. 91 or 136."
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau's key recovery from the ciphertext and draft reading of 23 December 2026 (research/hunt_2026-12-23/mexico2/held.json; catalogue entry 13036). No other earlier reading was found.",
+   "found": "after reading",
+   "used": false
   },
   "inputs": [
    "images"
@@ -112,9 +112,9 @@
  "outcome": {
   "class": "read",
   "key": "recovered",
-  "first_break": true,
-  "method": "key recovered from ciphertext-only",
-  "method_basis": "All 171 tokens across both 7 Oct 1869 messages decode verbatim (36/36 words exact, 0 holes) under the 21-entry key in key.tsv; 5,000-trial permutation control yields Z = +13.65 (0/5000).",
+  "first_break": false,
+  "method": "read after matching with key from external sources",
+  "method_basis": "The 21 values, first worked out here from the ciphertext, are all equal to General Larrañaga's key (larranaga1869), whose table Roberto Narváez printed in Historia Mexicana 65/2 (2015), p. 856.",
   "key_file": "key.tsv",
   "contribution": [
    "transcription",
@@ -132,6 +132,20 @@
     "role": "solution",
     "date": "2026-12-28",
     "note": "Full transcription of pp. 91 and 136, 21-symbol key recovery, Spanish reading, English translation, replay, and 5,000-trial control, with Gemini"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-23",
+    "source": "research/hunt_2026-12-23/mexico2/held.json",
+    "note": "Recovered the key from the ciphertext and noted a draft reading on 23 December 2026."
+   },
+   {
+    "who": "narvaez",
+    "role": "key or decipherment used",
+    "date": "2015",
+    "source": "https://doi.org/10.24201/hm.v65i2.3164",
+    "note": "Printed the table of General Larrañaga's key (Historia Mexicana 65/2, p. 856), the key of these two letters; found equal in the review of PR #4659."
    }
   ],
   "fraction_read": 1.0,
@@ -181,7 +195,14 @@
     "cipher_words": 36,
     "holes": 0,
     "read_share": 1.0,
-    "floor_used": false
+    "floor_used": false,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4659 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Decrypted again with key.tsv and compared with the scan of vol. 3 p. 136 (all numbers equal). Continuous Spanish. The key is that of larranaga1869."
+    }
    }
   ]
  }

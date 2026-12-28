@@ -1,6 +1,8 @@
 # larranaga1869: Gen. Manuel Larrañaga and Gen. Mariano Escobedo to the Minister of War, June 1869 – 11 January 1870 (Catalogue #13019)
 
-Status: **read** (872 of 879 cipher tokens = 99.2% decoded mechanically by a 27-entry two-digit numerical key, 99.1% exact+polyphony on mapped units; 5,000-trial Spanish trigram permutation control: `Z = +8.53`, `0/5000`).
+Status: **read in part, open avenues** (156 of 173 cipher words = 90.2% exact; 17 words have a corrected or supplied letter; 872 of 879 cipher tokens have a value; 5,000-trial Spanish trigram permutation control: `Z = +8.53`, `0/5000`).
+
+**Same key as `monroy1869`** (catalogue 13036; 21 of 21 shared values). One key, one entry: the two folders belong together.
 
 ## Provenance & Image Conditions
 - **Archive:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, `exp. XI/481.4/9288`, PDF pp. 2, 11, 15, 16, 17 (ff. 1, 7, 11, 12, 13) and `exp. XI/481.4/10846`, PDF pp. 6–7, 12–15 (ff. 4r–v, 8r–9v), via Memórica México.
@@ -25,9 +27,18 @@ Status: **read** (872 of 879 cipher tokens = 99.2% decoded mechanically by a 27-
 - **Mapped clerk slips & dittographies:** L1 `26=y` for `p` (`[p]or`); L6 `45=u/y` for `i` (`ve[i]nte`, slip `y` for `i`) and stray `33=f` (`ca[f]ballos`); L7 dittography `39 66 45 66` (`[teue]`), slip `rest[h]stablecer`, and `73=n` for `c` (`mu[c]hos`); L10 `38=t` for `18=q` (`en [q]ue`) and omitted `o` (`dispuest[o]`); L11 `set[e]ci[e]ntos`; L12 `cu[y]a`, `44=d` for `94=p` (`des[p]render`), and `r[u]mbo`; L13 `lleg[u]e`. All are faithfully transcribed and bracketed in `reading.md`.
 
 ## Remaining gaps
-- None in the message sense; all 13 cipher passages across all 7 telegrams are read in full.
+- 17 words with a telegraphist's slip - blocker: workable; listed under Transcription doubts; a second copy could settle them
 
 ## Escalation
+- [x] siblings: the other telegrams of the same key and file are in this folder or in the folder named above.
+- [x] clear-pages: the clear words on the same sheets fit the reading; no decipherment seen there.
+- [x] known-keys: compared by script with every key.tsv of the project's Mexican folders (review, 28 December 2026).
+- [x] print: Narváez, Historia Mexicana 65/2 (2015), checked (PRIOR_ART.md); his book of 2019 (SRE) not checked.
+- [ ] retry: the bracketed words, from the scan.
 - [x] Checked `dbourdeau/cyphersolver` `catalogue.json`, `targets/`, open/closed PRs, and issues, and reconciled with Roberto Narváez (*Historia Mexicana* 65/2, 2015, p. 856) and his 7 Dec 2013 SEDENA submission of 16/18 telegrams of `exp. 9288`.
 - [x] Verified high-resolution renders of all 11 archival pages (`9288` pp. 2, 11, 15, 16, 17; `10846` pp. 6–7, 12–15), incorporated all 9 sheet-verified token corrections and `Gral Eguiluz` from Brice Dudout's independent collation, and recorded PDF SHA-256 hashes in `sources.tsv`.
 - [x] Verified mechanical replay (`_replay.py --check`, 872/879 mapped, 99.1% exact+polyphony on units, 0.0% unmarked diff) and 5,000-trial Spanish trigram permutation control (`Z = +8.53`, `0/5000`).
+
+## Open avenues
+- Compare every bracketed word with the scan again, writing down the sign on the sheet before looking at the key.
+- Look for a second copy of the messages (sender's book, Ministry copies) in the same series.

@@ -62,10 +62,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
-   "used": false,
-   "where": "Checked dbourdeau/cyphersolver catalogue.json, targets/, PRs, and issues on 2026-12-28. Catalogue #13033 notes a partial unpublished screening draft from 23 Dec 2026; no prior write-up or key table exists."
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau's key recovery from the ciphertext and draft reading of 23 December 2026 (research/hunt_2026-12-23/mexico/held.json; catalogue entry 13033). No other earlier reading was found.",
+   "found": "after reading",
+   "used": false
   },
   "inputs": [
    "images"
@@ -111,9 +111,9 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
-  "first_break": true,
+  "first_break": false,
   "method": "key recovered from ciphertext-only",
   "method_basis": "All 22 entries of Cueto's reciprocal involution letter key were recovered from the 315-token ciphertext across three telegrams, independently corroborated by Escobedo's clear replies on pp. 229 and 233, and validated by a 5,000-trial Spanish trigram permutation control (Z = +15.53, 0/5000).",
   "key_file": "key.tsv",
@@ -133,12 +133,19 @@
     "role": "solution",
     "date": "2026-12-28",
     "note": "Independent high-resolution transcription of all three telegrams, 22-entry reciprocal key recovery, Spanish reading, English translation, replay, and 5,000-trial control, with Gemini"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-23",
+    "source": "research/hunt_2026-12-23/mexico/held.json",
+    "note": "Recovered the key from the ciphertext and noted a draft reading on 23 December 2026."
    }
   ],
-  "fraction_read": 0.9778,
+  "fraction_read": 0.8873,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
-  "fraction_read_source": "308 of 315 cipher tokens exact (63 of 71 cipher words exact, 8 bracketed telegraph/clerk slips, 0.0% unmarked diff).",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "63 of 71 cipher words exact with key.tsv; a word with a corrected or supplied letter counts as a hole.",
   "verification": [
    "statistical test",
    "historical consistency"
@@ -164,13 +171,13 @@
    "verdict": "pass",
    "notes": "5,000 random permutations of the 22 plaintext values in key.tsv on #13033: Z = +15.53, 0/5000 (embedded_es_corpus)."
   },
-  "key_evidence": "Recovered 22-entry reciprocal involution key decodes all three Veracruz telegrams (308/315 exact) on monitoring General Sóstenes Rocha's departure on the English steamer to Tampico and New Orleans, confirmed verbatim by Escobedo's clear-text reply on p. 229.",
+  "key_evidence": "The same key reads General Pedro Martínez's telegrams of 23-28 October 1876 in another file (martinez1876, exp. 11364; 21 of 21 shared values). The clear answers on pp. 229 and 233 fit the text.",
   "provenance": "contributed",
   "texts": [
    {
     "doc": "13033",
     "label": "Catalogue 13033 · 1876-10-20/21 · Col. J. B. Cueto (Veracruz) -> Minister of War (Mexico City)",
-    "state": "read",
+    "state": "read in part",
     "language": "es",
     "transcription": [
      "transcription.txt"
@@ -181,7 +188,21 @@
     "summary": "Colonel J. B. Cueto reports from Veracruz on 20–21 October 1876 that security measures have been taken for General Sóstenes Rocha, asks whether Rocha may depart on the English steamer for Tampico and New Orleans with a secret agent aboard, and asks whether General Flores should arrest him if he attempts to remain at Tampico.",
     "cipher_words": 71,
     "holes": 8,
-    "read_share": 0.8873
+    "read_share": 0.8873,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4687 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Decrypted again with key.tsv and compared with the scans of pp. 210 and 233 (all signs equal). 63 of 71 words exact. Continuous Spanish; the crossed-out clear answer on p. 233 speaks of the same secret agent."
+    }
+   }
+  ],
+  "gaps": [
+   {
+    "item": "8 words with a telegraph slip",
+    "blocker": "workable",
+    "detail": "the reading supplies one letter in each; a second copy of the telegrams could settle them"
    }
   ]
  }

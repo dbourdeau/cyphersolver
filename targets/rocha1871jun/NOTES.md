@@ -2,6 +2,10 @@
 
 Status: **read** (27 of 27 cipher tokens = 100.0% decoded mechanically; 6 of 6 words exact, 0 holes; 25 of 27 tokens independently confirmed by General Rocha's sibling telegram of 23 April 1871, Catalogue `#13022` / `rocha1871apr`; 5,000-trial Spanish trigram permutation control: `Z = +4.67`, `0/5000`).
 
+**Not a first break (`first_break: false`).** Daniel Bourdeau (23 December 2026) recovered this key from the ciphertext and noted a draft reading in `research/hunt_2026-12-23/mexico/held.json`. The work in this folder was done without it.
+
+**Same key as `rocha1871apr`** (catalogue 13022; 18 of 18 shared values). One key, one entry: the two telegrams belong together.
+
 ## Provenance & Image Conditions
 - **Archive:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, `exp. XI/481.4/9884`, PDF p. 216 (folio 207), via Memórica México.
 - **Image conditions:** Clean, high-contrast calligraphic telegraph copy; linked by URL and SHA-256 in `sources.tsv`.

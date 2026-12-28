@@ -62,10 +62,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
-   "used": false,
-   "where": "Checked dbourdeau/cyphersolver catalogue.json, targets/, PRs, and issues on 2026-12-28. Catalogue #13024 notes an unpublished screening draft from 23 Dec 2026; no prior write-up or key table exists."
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau's key recovery from the ciphertext and draft reading of 23 December 2026 (research/hunt_2026-12-23/mexico/held.json; catalogue entry 13024). No other earlier reading was found.",
+   "found": "after reading",
+   "used": false
   },
   "inputs": [
    "images"
@@ -113,7 +113,7 @@
  "outcome": {
   "class": "read",
   "key": "recovered",
-  "first_break": true,
+  "first_break": false,
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "25 of 27 tokens decode blindly using Gen. Rocha's independent 23 April 1871 key (#13022), with 15=ñ and 35=y completing 'mañana al amanecer doy el asalto', confirmed by a 5,000-trial Spanish trigram permutation control (Z = +4.67, 0/5000).",
   "key_file": "key.tsv",
@@ -133,6 +133,13 @@
     "role": "solution",
     "date": "2026-12-28",
     "note": "Independent 220 DPI transcription, blind sibling-key verification against #13022, Spanish reading, English translation, replay, and 5,000-trial control, with Gemini"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-23",
+    "source": "research/hunt_2026-12-23/mexico/held.json",
+    "note": "Recovered the key from the ciphertext and noted a draft reading on 23 December 2026."
    }
   ],
   "fraction_read": 1.0,
@@ -182,7 +189,15 @@
     "summary": "General Sóstenes Rocha reports from Pueblo Viejo on 10 June 1871 that his artillery has opened practicable breaches at Tampico and announces that he will launch the assault at dawn the next day.",
     "cipher_words": 6,
     "holes": 0,
-    "read_share": 1.0
+    "read_share": 1.0,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4669 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Decrypted again with key.tsv and compared with the whole scan (9884 p. 216): all 27 numbers equal. The minister's clear answer (\"Enterado del efecto del cañoneo y de su disposición\") fits."
+    }
    }
   ]
  }

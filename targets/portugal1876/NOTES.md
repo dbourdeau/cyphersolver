@@ -1,6 +1,8 @@
 # portugal1876: Pablo Portugal and F. Villalpando, Juchipila, to General Ceballos, Sept–Oct 1876 (Catalogue #13029)
 
-Status: **read** (588/588 cipher tokens mapped across both telegrams; 546/588 = 92.9% units exact, 95/139 = 68.3% cipher words exact with 44 bracketed telegraph/clerk slips, 0.0% unmarked diff; 5,000-trial Spanish trigram permutation control: `Z = +15.28`, `0/5000`, `p < 0.00020`).
+Status: **in progress** (read in part: 95 of 139 cipher words = 68.3% exact, 44 words with a corrected letter; 546 of 588 signs exact; the slips stand on the sheets; 5,000-trial Spanish trigram permutation control: `Z = +15.28`, `0/5000`).
+
+**Not a first break (`first_break: false`).** Daniel Bourdeau (23 December 2026) recovered this key from the ciphertext and noted a draft reading in `research/hunt_2026-12-23/mexico/held.json`. The work in this folder was done without it.
 
 ## Provenance & Image Conditions
 - **Archive:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, `exp. XI/481.4/10831`, PDF p. 850 (21 Sept 1876, Pablo Portugal) and `exp. XI/481.4/10832`, PDF pp. 501–502 (22 Oct 1876, F. Villalpando), via Memórica México.
@@ -18,9 +20,15 @@ Status: **read** (588/588 cipher tokens mapped across both telegrams; 546/588 = 
 - 5,000 random permutations of the 25 plaintext values in `key.tsv` evaluated on the 588 mapped tokens of `#13029`: real = `-9.1685`, null = `-9.8011 ± 0.0414` (max `-9.5191`), **`Z = +15.28`**, **`0/5000`** (`p < 0.00020`).
 
 ## Remaining gaps
-- Only the ~4-letter ink blot in *[una pr]ovidencia* on p. 501 line 3; both telegrams are completely read in full connected Spanish.
+- 44 words with a corrected letter - blocker: workable; on 10831 p. 850 `p` stands for both *g* and *u*: check on the scan whether some are `h`
+- blot of about four letters on 10832 p. 501 line 3 - blocker: illegible; [una pr]ovidencia is a guess
 
 ## Escalation
+- [x] siblings: no other text in this key was found among the project's Mexican folders (review, 28 December 2026).
+- [x] clear-pages: the clear words on the same sheets fit the reading; no decipherment seen there.
+- [x] known-keys: compared by script with every key.tsv of the project's Mexican folders (review, 28 December 2026).
+- [x] print: Narváez, Historia Mexicana 65/2 (2015), checked (PRIOR_ART.md); his book of 2019 (SRE) not checked.
+- [ ] retry: the bracketed words, from the scan.
 - [x] Checked `dbourdeau/cyphersolver` `catalogue.json`, `targets/`, PRs, and issues (no prior write-up).
 - [x] Downloaded `SEDENA_AH_XI_481_4_10831.pdf` and `SEDENA_AH_XI_481_4_10832.pdf` and recorded URLs and SHA-256 in `sources.tsv`.
 - [x] Verified mechanical replay (`docs/_replay.py --check`, `0.0%` unmarked diff) and 5,000-trial Spanish trigram permutation control (`Z = +15.28`, `0/5000`).

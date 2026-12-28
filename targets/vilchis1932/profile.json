@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "UNM_8386_p80-81",
-   "read": "read",
+   "read": "read in part",
    "shelfmark": "FAPECFT, Fondo Plutarco Elías Calles, inv. 559 (2), fols. 200-201; UNM item 8386, PDF pp. 80-81",
    "date": "5 March 1932",
    "year": 1932,
@@ -66,9 +66,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "No published reading known (catalogue #13057 vetting, 27 Dec 2026).",
-   "found": "not found",
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau, 21 December 2026 (research/hunt_2026-12-21/latam_spain2/held.json; catalogue entry 13057): read the telegram with the known War Ministry table; the text was not kept. No printed reading is known; Roberto Narváez's book of 2019 and article of 2025 were not checked.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -114,7 +114,7 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Periodic IC and frequency analysis recovered keyword SOL on the War Ministry 27-letter reversed Beaufort table from the ciphertext alone.",
@@ -122,10 +122,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.95,
+  "fraction_read": 0.7377,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
-  "fraction_read_source": "replay.json: all 28 runs read cleanly (0 unread, 0 unmarked; 3 garbled >27 tokens and phase-shifted segments bracketed)",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "45 of 61 cipher words follow from key.tsv and the transcription; a word with a corrected or supplied letter counts as a hole.",
   "verification": [
    "matched control",
    "statistical test",
@@ -135,7 +135,7 @@
   "credits": [
    {
     "who": "bourdeau",
-    "role": "pointer",
+    "role": "new cipher",
     "note": "Catalogue entry #13057",
     "date": "2026-12-27"
    },
@@ -144,9 +144,27 @@
     "role": "solution",
     "note": "Transcription, key recovery, reading, translation, replay and statistical control with Gemini.",
     "date": "2026-12-28"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-21",
+    "source": "research/hunt_2026-12-21/latam_spain2/held.json",
+    "note": "Read the telegram with the known War Ministry table; the text was not kept."
    }
   ],
-  "gaps": [],
+  "gaps": [
+   {
+    "item": "fo[t]ografi[as plano] and [sur California Kobayashi] (R04, R06)",
+    "blocker": "no-key-material",
+    "detail": "the clerk lost the place in the key after 42, 14-14 and 30-42; 42 and 30 are not in the table"
+   },
+   {
+    "item": "ja[p]oneses, [h]asta, Jap[ó]n, q[u]edó, Ca[l], s[i]endo, f[o]ndeado, ca[t]orce, b[ah]ía, u[n]o, tri[p]ulantes, Manz[an]illo",
+    "blocker": "no-key-material",
+    "detail": "one or two letters each; the figures on the sheet are clear and do not give the word"
+   }
+  ],
   "key_file": "key.tsv",
   "texts": [
    {
@@ -157,12 +175,19 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read",
-    "read_share": 0.96,
-    "cipher_words": 57,
-    "holes": 2,
+    "state": "read in part",
+    "read_share": 0.7377,
+    "cipher_words": 61,
+    "holes": 16,
     "cipher_markup": "⟦⟧",
-    "summary": "Maj. Carlos Vilchis reports that Japanese fishing vessels (Kumano 1-3 and 5-7) surveyed and photographed the Baja California coast around Ensenada, San Felipe, Bahía Tortugas, and Manzanillo."
+    "summary": "Maj. Carlos Vilchis reports that Japanese fishing vessels (Kumano 1-3 and 5-7) surveyed and photographed the Baja California coast around Ensenada, San Felipe, Bahía Tortugas, and Manzanillo.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4697 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "All 393 numbers on PDF pp. 80-81 were compared: no difference. 45 of 61 words follow from the key."
+    }
    }
   ],
   "validation": {
@@ -185,6 +210,7 @@
    },
    "verdict": "pass",
    "notes": "5,000-trial permutation test via control.py: real=-11.4022 vs null mean=-16.9639 (sd=0.1609, max=-15.2072), z=34.56, ge=0/5000, p=0.000200."
-  }
+  },
+  "first_break": false
  }
 }

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "DCXXI.1.74.1",
-   "read": "read",
+   "read": "read in part",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.1.74.1",
    "date": "28 July 1913",
    "year": 1913,
@@ -62,9 +62,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "No published reading known (catalogue #13048 vetting, 27 Dec 2026).",
-   "found": "not found",
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau, 23 December 2026 (research/hunt_2026-12-23/cehm4/held.json; catalogue entry 13048): recovered the key from the ciphertext and noted a draft reading. No printed reading is known; Roberto Narváez's book of 2019 and article of 2025 were not checked.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -112,7 +112,7 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "22-letter monoalphabetic substitution recovered from the ciphertext and surrounding clear Spanish, corroborated by the handwritten draft reply on the same telegram.",
@@ -120,10 +120,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 1.0,
+  "fraction_read": 0.8846,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
-  "fraction_read_source": "replay.json: 196 of 196 cipher letters mapped and read (0 unread, 0 unmarked)",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "23 of 26 cipher words follow from key.tsv and the transcription; a word with a corrected or supplied letter counts as a hole.",
   "verification": [
    "matched control",
    "statistical test",
@@ -133,7 +133,7 @@
   "credits": [
    {
     "who": "bourdeau",
-    "role": "pointer",
+    "role": "new cipher",
     "note": "Catalogue entry #13048",
     "date": "2026-12-27"
    },
@@ -142,9 +142,22 @@
     "role": "solution",
     "note": "Transcription, key recovery, reading, translation, replay and statistical control with Gemini.",
     "date": "2026-12-28"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-23",
+    "source": "research/hunt_2026-12-23/cehm4/held.json",
+    "note": "Recovered the key from the ciphertext and noted a draft reading."
    }
   ],
-  "gaps": [],
+  "gaps": [
+   {
+    "item": "razone[s], conven[i]encia, asu[n]to",
+    "blocker": "no-key-material",
+    "detail": "one wrong or extra letter each; the typed letters are clear and do not give the word"
+   }
+  ],
   "key_file": "key.tsv",
   "texts": [
    {
@@ -155,12 +168,19 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read",
-    "read_share": 1.0,
-    "cipher_words": 25,
-    "holes": 0,
+    "state": "read in part",
+    "read_share": 0.8846,
+    "cipher_words": 26,
+    "holes": 3,
     "cipher_markup": "⟦⟧",
-    "summary": "Foreign Secretary Carlos Pereyra relays President Huerta's order that General Félix Díaz not sail directly from California to Japan, but instead embark from Vancouver and stay in California as briefly as possible to avoid U.S. press commentary."
+    "summary": "Foreign Secretary Carlos Pereyra relays President Huerta's order that General Félix Díaz not sail directly from California to Japan, but instead embark from Vancouver and stay in California as briefly as possible to avoid U.S. press commentary.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4675 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "All cipher letters of the sheet (DCXXI.1.74.1) were compared: no difference. 23 of 26 words follow from the key."
+    }
    }
   ],
   "validation": {
@@ -183,6 +203,8 @@
    },
    "verdict": "pass",
    "notes": "5,000-trial permutation test via control.py: real=-11.2584 vs null mean=-16.8212 (sd=0.3128, max=-15.0345), z=17.78, ge=0/5000, p=0.000200."
-  }
+  },
+  "key_evidence": "The key of delabarra1913 (Foreign Ministry telegram of 11 August 1913, read earlier from its own ciphertext) has the same value for all 19 shared letters.",
+  "first_break": false
  }
 }

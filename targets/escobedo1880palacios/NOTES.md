@@ -23,7 +23,7 @@ Status: **in progress** (`read in part`: 10 of 16 cipher words = **62.5%** read 
 - **L3 (`v20 p. 190`):** `8-7-ñ-1-10-!-VII-20-10-9-6` contains two rare unattested symbols (`ñ`, `10`) encoding two proper names joined by `VII` (`y`).
 
 ## Remaining gaps
-- Four proper-name tokens in L1 and L3 (`v20 pp. 189–190`) remain open due to four rare unattested symbols (`C, h, ñ, 10`) not glossed in pencil (blocker: no-key-material).
+- four names in L1 and L3 (vol. 20 pp. 189-190) - blocker: no-key-material; the signs C, h, ñ and 10 have no gloss
 
 ## Escalation
 - [x] Checked `dbourdeau/cyphersolver` `catalogue.json` (`#13040` open; Escobedo's pencil glosses and issue 4139 noted in `PRIOR_ART.md`).

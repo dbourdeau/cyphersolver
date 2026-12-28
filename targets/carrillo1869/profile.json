@@ -112,7 +112,7 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
   "first_break": "unpublished prior",
   "method": "read with known key",
@@ -150,10 +150,10 @@
     "note": "Independent collation of all 8 telegrams with Claude agents (1,091/1,097 initial token agreement), 6 sheet-verified transcription updates, clear-text notes (F. Carrillo, G. Cuervo, esto), and Narváez (2015) table/SEDENA submission citation"
    }
   ],
-  "fraction_read": 0.9863,
+  "fraction_read": 0.8564,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
-  "fraction_read_source": "1,082 of 1,097 cipher tokens decoded verbatim by key.tsv (1,064 exact in replay; 18 marked in-key slips; 15 single-token slips left unmapped, including overwritten 19/49 left open as 49).",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "173 of 202 cipher words exact with key.tsv; a word with a corrected or supplied letter counts as a hole.",
   "verification": [
    "statistical test",
    "historical consistency"
@@ -179,13 +179,13 @@
    "verdict": "pass",
    "notes": "5,000 random permutations of the 27 plaintext values in key.tsv on #13020 (1,082 mapped tokens, 1,091 chars): Z = +9.22, 0/5000 (es.json.gz)."
   },
-  "key_evidence": "27-entry numerical key (24 from Narváez 2015 p. 854, 3 extended from these telegrams) decodes 1,082/1,097 tokens verbatim (1,064 exact) across all 71 cipher spans in 8 telegrams.",
+  "key_evidence": "Roberto Narváez printed the table of this key in 2015 (Historia Mexicana 65/2, p. 854): 24 of our 27 values are in it.",
   "provenance": "contributed",
   "texts": [
    {
     "doc": "13020",
     "label": "Catalogue 13020 · 1869-06-18 to 1871-10-08 · J. A. G. Cuervo & Col. Carrillo -> Minister of War (8 telegrams)",
-    "state": "read",
+    "state": "read in part",
     "language": "es",
     "transcription": [
      "transcription.txt"
@@ -195,8 +195,22 @@
     "translation": "translation.md",
     "summary": "Eight operational telegrams from Guadalajara, León, Charcas, and Saltillo (June 1869–October 1871) reporting arrests of Imperialist officers, a Jalisco conspiracy and state-of-siege request, a cavalry desertion attempt, and rebel movements in Coahuila and Nuevo León before the Plan de la Noria.",
     "cipher_words": 202,
-    "holes": 15,
-    "read_share": 0.9863
+    "holes": 29,
+    "read_share": 0.8564,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4734 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Decrypted again with key.tsv: 173 of 202 words exact. Continuous Spanish. The scans were compared by Brice Dudout (PR #4734), not again here."
+    }
+   }
+  ],
+  "gaps": [
+   {
+    "item": "29 words with a telegraphist's slip",
+    "blocker": "workable",
+    "detail": "listed under Transcription doubts; a second copy could settle them"
    }
   ]
  }

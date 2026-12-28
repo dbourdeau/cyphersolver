@@ -10,4 +10,4 @@ Hónrome comunicar que con esta fecha ⟦[s]e hiso cargo⟧ de la ⟦estación i
 ### Telegram No. 79 (PDF pp. 59–60)
 Núm. 79. De Acapulco, Gro., el 18 de abril de 1920. Sr. Gral. en Jefe F. Maycotte.
 
-Hónrome comunicar a V. que a esta hora 4 a.m. ⟦acabo⟧ de ⟦aprehender⟧ al C. ⟦jefe⟧ de la ⟦estación inalámbrica⟧ y a la misma hora sale el C. Tte. Pedro Camacho para ⟦ésa cond[u]ciendo⟧ al ⟦referido jefe⟧ así mismo comunico a Ud. que ya ⟦procedo⟧ a la ⟦aprehención⟧ de el C. ⟦inspector⟧ de las ⟦estac[i]ones inalámbrica[s]⟧ que también ⟦está⟧ en ésta. Ya comunicaré el resultado. Resptte. El Capitán 2o., Alfonso Olivera.
+Hónrome comunicar a V. que a esta hora 4 a.m. ⟦acabo⟧ de ⟦aprehender⟧ al C. ⟦jefe⟧ de la ⟦estación inalámbrica⟧ y a la misma hora sale el C. Tte. Pedro Camacho para ⟦ésa cond[u]ciendo⟧ al ⟦referido jefe⟧ así mismo comunico a Ud. que ya ⟦procedo⟧ a la ⟦aprehención⟧ de el C. ⟦inspector⟧ de las ⟦estac[i]ones in[a]lámbrica[s]⟧ que también ⟦está⟧ en ésta. Ya comunicaré el resultado. Resptte. El Capitán 2o., Alfonso Olivera.

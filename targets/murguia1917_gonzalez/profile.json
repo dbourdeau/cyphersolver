@@ -98,9 +98,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "Catalogue #13006 notes no prior decipherment on the sheets or elsewhere.",
-   "found": "not found",
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau, 27 December 2026 (research/sweep_2026-12-27_ahsedena_4815/candidates.json; catalogue entry 13006): recovered the key from the ciphertext and noted a draft reading. No printed reading is known; Roberto Narváez's book of 2019 and article of 2025 were not checked.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -149,9 +149,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.986,
+  "fraction_read": 0.9302,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
+  "fraction_read_unit": "words",
   "verification": [
    "matched control",
    "historical consistency"
@@ -174,26 +174,67 @@
     "role": "solution",
     "note": "Transcription, 4-band key recovery, replay, control, reading, and translation.",
     "date": "2026-12-28"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-27",
+    "source": "research/sweep_2026-12-27_ahsedena_4815/candidates.json",
+    "note": "Recovered the key from the ciphertext and noted a draft reading."
    }
   ],
   "texts": [
    {
     "doc": "t516",
-    "label": "Telegrams nos. 516 & 517, PDF p. 253, 255",
+    "label": "Telegram no. 516, PDF p. 255",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
     "state": "read",
-    "read_share": 0.986,
-    "cipher_words": 40,
-    "holes": 0,
+    "read_share": 0.913,
+    "cipher_words": 23,
+    "holes": 2,
     "cipher_markup": "⟦⟧",
-    "summary": "Murguía coordinates Colonels Cano and Ceniceros, Gen. Francisco González, and Gen. Pablo González in the drive toward Balsequillo, Torreón de Cañas, and northern Durango."
+    "summary": "Murguía coordinates Colonels Cano and Ceniceros, Gen. Francisco González, and Gen. Pablo González in the drive toward Balsequillo, Torreón de Cañas, and northern Durango.",
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4662 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "All 212 numbers on PDF pp. 253 and 255 were compared: no difference. 21 of 23 words follow from the key. Read by the rule for short texts (at most 2 holes). The files hold all the telegrams of the folder; the counts are for this one."
+    }
+   },
+   {
+    "doc": "t517",
+    "label": "Telegram no. 517, PDF p. 253",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.95,
+    "cipher_words": 20,
+    "holes": 1,
+    "cipher_markup": "⟦⟧",
+    "summary": "Murguía coordinates Colonels Cano and Ceniceros, Gen. Francisco González, and Gen. Pablo González in the drive toward Balsequillo, Torreón de Cañas, and northern Durango.",
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4662 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "All 212 numbers on PDF pp. 253 and 255 were compared: no difference. 19 of 20 words follow from the key. Read by the rule for short texts (at most 2 holes). The files hold all the telegrams of the folder; the counts are for this one."
+    }
    }
   ],
   "key_file": "key.tsv",
-  "notes": "No image in the repository; linked to Memórica México scans."
+  "notes": "No image in the repository; linked to Memórica México scans.",
+  "fraction_read_source": "40 of 43 cipher words follow from key.tsv and the transcription; a word with a corrected or supplied letter counts as a hole.",
+  "first_break": false,
+  "gaps": []
  }
 }

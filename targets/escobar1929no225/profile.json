@@ -66,9 +66,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "No published reading known (catalogue #13054 vetting, 27 Dec 2026).",
-   "found": "not found",
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau, 23 December 2026 (research/hunt_2026-12-23/mexico/held.json; catalogue entry 13054): found the key word and noted a draft reading. No printed reading is known; Roberto Narváez's book of 2019 and article of 2025 were not checked.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -123,10 +123,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.983,
+  "fraction_read": 0.8889,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
-  "fraction_read_source": "replay.json: 57 of 58 exact + 1 marked slip (0 unread, 0 unmarked)",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "8 of 9 cipher words follow from key.tsv and the transcription; a word with a corrected or supplied letter counts as a hole.",
   "verification": [
    "matched control",
    "statistical test",
@@ -136,7 +136,7 @@
   "credits": [
    {
     "who": "bourdeau",
-    "role": "pointer",
+    "role": "new cipher",
     "note": "Catalogue entry #13054",
     "date": "2026-12-27"
    },
@@ -145,6 +145,13 @@
     "role": "solution",
     "note": "Transcription, key verification, reading, translation, replay and statistical control with Gemini.",
     "date": "2026-12-28"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-23",
+    "source": "research/hunt_2026-12-23/mexico/held.json",
+    "note": "Found the key word and noted a draft reading."
    }
   ],
   "gaps": [],
@@ -159,11 +166,19 @@
     "translation": "translation.md",
     "language": "es",
     "state": "read",
-    "read_share": 1.0,
+    "read_share": 0.8889,
     "cipher_words": 9,
-    "holes": 0,
+    "holes": 1,
     "cipher_markup": "⟦⟧",
-    "summary": "Gen. José Gonzalo Escobar notifies Gen. Marcelo Caraveo that he is sending 100,000 pesos for the urgent purchase of war supplies."
+    "summary": "Gen. José Gonzalo Escobar notifies Gen. Marcelo Caraveo that he is sending 100,000 pesos for the urgent purchase of war supplies.",
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4684 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "All 58 numbers on p. 40 were compared: no difference. 8 of 9 words follow from the key. Read by the rule for short texts (at most 2 holes)."
+    }
    }
   ],
   "validation": {
@@ -186,6 +201,7 @@
    },
    "verdict": "pass",
    "notes": "5,000-trial permutation test via control.py: real=-10.4959 vs null mean=-16.9705 (sd=0.2545, max=-15.1472), z=25.44, ge=0/5000, p=0.000200."
-  }
+  },
+  "first_break": false
  }
 }

@@ -61,10 +61,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
-   "used": false,
-   "where": "Catalogue #13038 is open; hunt lane 23/mexico2 noted a draft reading on 23 Dec 2026 without write-up; no contemporary decipherment on pp. 283-286."
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau's key recovery from the ciphertext and draft reading of 23 December 2026 (research/hunt_2026-12-23/mexico2/held.json; catalogue entry 13038). No other earlier reading was found.",
+   "found": "after reading",
+   "used": false
   },
   "inputs": [
    "images"
@@ -112,7 +112,7 @@
  "outcome": {
   "class": "read",
   "key": "recovered",
-  "first_break": true,
+  "first_break": false,
   "method": "key recovered from ciphertext-only",
   "method_basis": "All 172 tokens across 13 cipher passages decode to fluent Spanish (30/32 words exact, 2 single-digit author slips); 5,000-trial permutation control yields Z = +18.00 (0/5000).",
   "key_file": "key.tsv",
@@ -132,6 +132,13 @@
     "role": "solution",
     "date": "2026-12-28",
     "note": "Full transcription of pp. 283-286, 21-symbol key recovery, Spanish reading, English translation, replay, and 5,000-trial control, with Gemini"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-23",
+    "source": "research/hunt_2026-12-23/mexico2/held.json",
+    "note": "Recovered the key from the ciphertext and noted a draft reading on 23 December 2026."
    }
   ],
   "fraction_read": 0.9375,
@@ -181,7 +188,14 @@
     "cipher_words": 32,
     "holes": 2,
     "read_share": 0.9375,
-    "floor_used": false
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4660 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Decrypted again with key.tsv and compared with the scan of vol. 7 p. 284 (all numbers equal). 30 of 32 words exact; two one-digit slips are bracketed. The words fit the clear text around them."
+    }
    }
   ]
  }

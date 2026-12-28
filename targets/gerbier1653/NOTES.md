@@ -1,10 +1,12 @@
 # George Gerbier to Sir Balthazar Gerbier, London, 15/25 July 1653 (cat. 13086)
 
-**Status:** read (344 of 344 alphabetic cipher numbers decoded across 44 runs; 53 of 53 cipher words read; 44 exact + 9 with minor marked 1742 print/copy slips, 0 unmarked; 4 three-digit person nomenclator codes `109`, `115`, `124`, `229` remain open).
+**Status:** read in part (48 of 54 cipher words exact = 88.9%, 6 with a corrected letter; 344 of 345 alphabetic numbers valued, `77` is a misprint; the person codes `109`, `115`, `124`, `229` are open).
+
+**Not a first break.** Daniel Bourdeau (23 December 2026) recovered this key and noted a draft reading in `research/hunt_2026-12-23/print_runs/held.json`. The work in this folder was done without it.
 
 ## Source & Catalogue Correction
 - **Author & Recipient:** Signed **Geo. Gerbier** (George Gerbier, p. 354) to **"Honored Father"** (**Sir Balthazar Gerbier**, whose former house at Bethnal Green—"Bednoll"—and affairs in Delft/Middelburg are discussed).
-- **Printed edition:** Thomas Birch (ed.), *A Collection of the State Papers of John Thurloe, Esq.*, Vol. I (London, 1742), **pp. 352–354** (from Thurloe Vol. iv, p. 212). *(Note: catalogue `#13086` cites pp. 367–369; in Birch 1742 Vol. I the letter is printed on pp. 352–354, Internet Archive `collectionofstat01thur` leaves 384–386.)*
+- **Printed edition:** Thomas Birch (ed.), *A Collection of the State Papers of John Thurloe, Esq.*, Vol. I (London, 1742), **pp. 352–354** (from Thurloe Vol. iv, p. 212). *(Note: catalogue `#13086` cites pp. 367–369; in Birch 1742 Vol. I the letter is printed on pp. 352–354, Internet Archive `collectionofstat01thur`, page images n381 to n383.)*
 - **Catalogue:** Cyphersolver catalogue `#13086`. No decipherment is printed in Birch (1742).
 
 ## Cipher System
@@ -19,7 +21,22 @@ A clean alphabetical homophonic substitution on numbers `1–56` (with `g, h, i`
 - `R09` (`cha[r]itable`) and `R17` (`the[r]e`): the 1742 compositor split `42` (`r`) into `4. 2.` (`h g`).
 - `R15` (`Mr. Sackvil[l]`): `77` is a print slip for `27` (`l`).
 - `R32` (`ri[p]e`): `29` (`m`) is a slip for `37`/`38` (`p`).
-- `R02` (`re[a]ceave`), `R04` (`par[il]ament`), `R05` (`proffe[r] secret`), `R06` (`prejud[i]tial`), `R10` (`shed[d]ding`): minor original spelling/transcription slips, all marked in brackets.
+- `R05` (`proffe[r] secret`), `R06` (`prejud[i]tial`): one letter supplied.
+- `R02` (`re[a]ceave`), `R04` (`par[il]ament`), `R10` (`shed[d]ding`): here the bracketed letters do stand in the cipher (`reaceave`, `parilament`, `sheddding`); the brackets mark an odd spelling, and the words count as exact.
+
+## Remaining gaps
+
+- 6 words with a corrected letter (`proffe[r]`, `prejud[i]tial`, `cha[r]itable`, `Sackvil[l]`, `the[r]e`, `ri[p]e`) - blocker: needs-physical-access; the 1742 print is the only copy online, and the manuscript (Bodleian, Rawlinson, Thurloe vol. iv, p. 212) would show whether the slips are the printer's
+- the person codes `109`, `115`, `124`, `229` - blocker: open-codes; the letter does not say who they are
+
+## Escalation
+
+- [x] siblings: no other letter with this key is known here
+- [x] clear-pages: Birch prints no decipherment
+- [ ] known-keys: other Gerbier keys not searched for
+- [x] print: Birch (1742) compared number by number on pp. 352-354
+- [x] key-rebuild: the whole letter table recovered
+- [x] retry: the six words looked at again on the page
 
 ## Verification
 - **Key replay (`docs/_replay.py`):** 0.0% unmarked differences across all 44 cipher runs (53 cipher words).

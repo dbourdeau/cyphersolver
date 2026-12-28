@@ -63,9 +63,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "Catalogue #13046 notes no prior decipherment on the sheets or elsewhere.",
-   "found": "not found",
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau, 23 December 2026 (research/hunt_2026-12-23/mexico4/held.json; catalogue entry 13046): recovered the key from the ciphertext and noted a draft reading. No printed reading is known; Roberto Narváez's book of 2019 and article of 2025 were not checked.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -114,9 +114,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.988,
+  "fraction_read": 0.9579,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
+  "fraction_read_unit": "words",
   "verification": [
    "matched control",
    "historical consistency"
@@ -139,6 +139,13 @@
     "role": "solution",
     "note": "Transcription, 4-band key recovery, replay, control, reading, and translation.",
     "date": "2026-12-28"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-23",
+    "source": "research/hunt_2026-12-23/mexico4/held.json",
+    "note": "Recovered the key from the ciphertext and noted a draft reading."
    }
   ],
   "texts": [
@@ -151,14 +158,24 @@
     "translation": "translation.md",
     "language": "es",
     "state": "read",
-    "read_share": 0.988,
-    "cipher_words": 82,
-    "holes": 0,
+    "read_share": 0.9579,
+    "cipher_words": 95,
+    "holes": 4,
     "cipher_markup": "⟦⟧",
-    "summary": "Barragán reports a Tampico passenger train carrying 100,000 pesos and 20,000 cartridges was blown up near Tamasopo, blaming railway workers and urging dismissal of the entire Cárdenas division."
+    "summary": "Barragán reports a Tampico passenger train carrying 100,000 pesos and 20,000 cartridges was blown up near Tamasopo, blaming railway workers and urging dismissal of the entire Cárdenas division.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4672 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "All numbers on PDF pp. 16 and 18 and the doubtful places on p. 20 were compared. In *complicidad* and *mostrado* the typist corrected a digit by typing over it; read as 73 and 76, they give the words. No other difference. 91 of 95 words follow from the key."
+    }
    }
   ],
   "key_file": "key.tsv",
-  "notes": "No image in the repository; linked to Memórica México scans."
+  "notes": "No image in the repository; linked to Memórica México scans.",
+  "fraction_read_source": "91 of 95 cipher words follow from key.tsv and the transcription; a word with a corrected or supplied letter counts as a hole.",
+  "first_break": false,
+  "gaps": []
  }
 }

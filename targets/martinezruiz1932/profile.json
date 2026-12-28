@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "UNM_8370_p52",
-   "read": "read",
+   "read": "read in part",
    "shelfmark": "FAPECFT, Fondo Plutarco Elías Calles, inv. 558 (7), fol. 772; UNM item 8370, PDF p. 52",
    "date": "26 February 1932",
    "year": 1932,
@@ -66,9 +66,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "No published reading known (catalogue #13056 vetting, 27 Dec 2026).",
-   "found": "not found",
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau, 21 December 2026 (research/hunt_2026-12-21/latam_spain2/held.json; catalogue entry 13056): read the telegram with the known War Ministry table; the text was not kept. No printed reading is known; Roberto Narváez's book of 2019 and article of 2025 were not checked.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -114,7 +114,7 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Periodic IC and frequency analysis recovered keyword ZEL on the War Ministry 27-letter reversed Beaufort table from the ciphertext alone.",
@@ -122,10 +122,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.972,
+  "fraction_read": 0.8214,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
-  "fraction_read_source": "replay.json: 171 of 176 exact + 5 marked slips (0 unread, 0 unmarked)",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "23 of 28 cipher words follow from key.tsv and the transcription; a word with a corrected or supplied letter counts as a hole.",
   "verification": [
    "matched control",
    "statistical test",
@@ -135,7 +135,7 @@
   "credits": [
    {
     "who": "bourdeau",
-    "role": "pointer",
+    "role": "new cipher",
     "note": "Catalogue entry #13056",
     "date": "2026-12-27"
    },
@@ -144,9 +144,22 @@
     "role": "solution",
     "note": "Transcription, key recovery, reading, translation, replay and statistical control with Gemini.",
     "date": "2026-12-28"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-21",
+    "source": "research/hunt_2026-12-21/latam_spain2/held.json",
+    "note": "Read the telegram with the known War Ministry table; the text was not kept."
    }
   ],
-  "gaps": [],
+  "gaps": [
+   {
+    "item": "ust[e]d, sorprendi[do], r[e]volucionario, guar[n]ición, re[c]to",
+    "blocker": "no-key-material",
+    "detail": "one or two letters each; the figures on the sheet are clear and do not give the word"
+   }
+  ],
   "key_file": "key.tsv",
   "texts": [
    {
@@ -157,12 +170,19 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read",
-    "read_share": 1.0,
-    "cipher_words": 29,
-    "holes": 0,
+    "state": "read in part",
+    "read_share": 0.8214,
+    "cipher_words": 28,
+    "holes": 5,
     "cipher_markup": "⟦⟧",
-    "summary": "Gen. Ezequiel Martínez Ruiz in Nogales appeals to War Secretary Calles against his abrupt dismissal, requesting another post such as the vacant Agua Prieta garrison to prove his loyalty."
+    "summary": "Gen. Ezequiel Martínez Ruiz in Nogales appeals to War Secretary Calles against his abrupt dismissal, requesting another post such as the vacant Agua Prieta garrison to prove his loyalty.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4696 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "All 176 numbers on PDF p. 52 were compared: no difference. 23 of 28 words follow from the key."
+    }
    }
   ],
   "validation": {
@@ -185,6 +205,7 @@
    },
    "verdict": "pass",
    "notes": "5,000-trial permutation test via control.py: real=-10.9901 vs null mean=-16.9639 (sd=0.1863, max=-14.4275), z=32.06, ge=0/5000, p=0.000200."
-  }
+  },
+  "first_break": false
  }
 }

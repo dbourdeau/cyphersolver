@@ -76,8 +76,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "found": "not found",
+      "exists": "unpublished",
+      "where": "Daniel Bourdeau's key recovery and draft reading of 23 December 2026 (research/hunt_2026-12-23/print_runs/held.json; catalogue entry 13086). No other earlier reading was found.",
+      "found": "after reading",
       "used": false
     },
     "inputs": [
@@ -120,7 +121,7 @@
     }
   ],
   "outcome": {
-    "class": "read",
+    "class": "read in part",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "Recovered the complete 1-56 alphabetical homophonic key directly from the 44 printed cipher runs in Birch (1742) I pp. 352-354; all 345 alphabetic tokens decoded (0.0% unmarked differences), with 4 three-digit person codes (109, 115, 124, 229) open.",
@@ -131,7 +132,7 @@
       "catalogue correction"
     ],
     "provenance": "contributed",
-    "first_break": true,
+    "first_break": false,
     "verification": [
       "matched control",
       "statistical test",
@@ -149,6 +150,13 @@
         "note": "Catalogue entry #13086"
       },
       {
+        "who": "bourdeau",
+        "role": "prior solution",
+        "date": "2026-12-23",
+        "source": "research/hunt_2026-12-23/print_runs/held.json",
+        "note": "Recovered the key and noted a draft reading on 23 December 2026."
+      },
+      {
         "who": "agp1p7",
         "role": "solution",
         "date": "2026-12-28",
@@ -160,10 +168,22 @@
       "total": 4,
       "tokens_open": 9
     },
-    "fraction_read": 1.0,
-    "fraction_read_unit": "tokens",
+    "fraction_read": 0.8889,
+    "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md: 344/345 alphabetic cipher numbers mapped by key.tsv (1 print slip 77->27), 53/53 cipher words read, 0.0% unmarked; 4 three-digit person codes counted in codes_open.",
+    "fraction_read_source": "docs/_replay.py over reading.md: 48 of 54 cipher words exact, 6 with a corrected letter; 4 three-digit person codes counted in codes_open.",
+    "gaps": [
+      {
+        "item": "6 words with a corrected letter (proffer, prejuditial, charitable, Sackvill, there, ripe)",
+        "blocker": "needs-physical-access",
+        "detail": "Slips of the 1742 print or of the letter; the manuscript in the Bodleian would show which."
+      },
+      {
+        "item": "person codes 109, 115, 124, 229",
+        "blocker": "open-codes",
+        "detail": "The letter does not say who they are."
+      }
+    ],
     "key_file": [
       "key.tsv"
     ],
@@ -178,10 +198,11 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "English",
-        "state": "read",
-        "read_share": 1.0,
-        "cipher_words": 53,
-        "holes": 0,
+        "state": "read in part",
+        "read_share": 0.8889,
+        "cipher_words": 54,
+        "holes": 6,
+        "reading_review": {"grade": "A", "by": "PR review of #4666 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Decrypted again with key.tsv and compared with pp. 352-353 of the print: the numbers of R05 to R44 are equal. 48 of 54 words exact, six with a corrected letter. Each word fits the English sentence around it."},
         "summary": "George Gerbier reports to his father Sir Balthazar Gerbier on failed approaches to London contacts wary of Parliament's order and the Anglo-Dutch treaty, lodging options at Bromley for his mother and sisters, warnings that Sir Balthazar's books make returning to England dangerous, and an urgent request for an allowance and notarized original copies of bonds to obtain a safe-conduct."
       }
     ]

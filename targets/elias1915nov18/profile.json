@@ -63,9 +63,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "No published reading known (catalogue #13051 vetting, 27 Dec 2026).",
-   "found": "not found",
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau, 23 December 2026 (research/hunt_2026-12-23/cehm5/held.json; catalogue entry 13051): recovered the key from the ciphertext and noted a draft reading. No printed reading is known; Roberto Narváez's book of 2019 and article of 2025 were not checked.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -121,10 +121,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.971,
+  "fraction_read": 1.0,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
-  "fraction_read_source": "replay.json: 66 of 68 exact + 2 marked separator tokens (0 unread, 0 unmarked)",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "9 of 9 cipher words follow from key.tsv and the transcription; a word with a corrected or supplied letter counts as a hole.",
   "verification": [
    "matched control",
    "statistical test",
@@ -134,7 +134,7 @@
   "credits": [
    {
     "who": "bourdeau",
-    "role": "pointer",
+    "role": "new cipher",
     "note": "Catalogue entry #13051",
     "date": "2026-12-27"
    },
@@ -143,6 +143,13 @@
     "role": "solution",
     "note": "Transcription, key recovery, reading, translation, replay and statistical control with Gemini.",
     "date": "2026-12-28"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-23",
+    "source": "research/hunt_2026-12-23/cehm5/held.json",
+    "note": "Recovered the key from the ciphertext and noted a draft reading."
    }
   ],
   "gaps": [],
@@ -158,10 +165,17 @@
     "language": "es",
     "state": "read",
     "read_share": 1.0,
-    "cipher_words": 10,
+    "cipher_words": 9,
     "holes": 0,
     "cipher_markup": "⟦⟧",
-    "summary": "Francisco S. Elías in New York notifies Venustiano Carranza of a munitions shipment on the steamer Esperanza disguised as enameled goods: 145,000 .30-caliber, 75,000 7mm, and 600 rifles."
+    "summary": "Francisco S. Elías in New York notifies Venustiano Carranza of a munitions shipment on the steamer Esperanza disguised as enameled goods: 145,000 .30-caliber, 75,000 7mm, and 600 rifles.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4678 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "All 68 letters of the sheet were compared: no difference. 9 of 9 words follow from the key."
+    }
    }
   ],
   "validation": {
@@ -184,6 +198,7 @@
    },
    "verdict": "pass",
    "notes": "5,000-trial permutation test via control.py: real=-10.5194 vs null mean=-15.4239 (sd=0.7616, max=-12.2993), z=6.44, ge=0/5000, p=0.000200."
-  }
+  },
+  "first_break": false
  }
 }

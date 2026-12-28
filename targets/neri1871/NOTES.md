@@ -18,7 +18,7 @@ Status: **in progress** (`read in part`: 33 of 35 tokens = 94.3% mapped blindly 
 - **L2 tokens 18 (`40`) and 23 (`9`)** — attested on p. 16 as `o` and `f` (*informe*), but stand in *Aguascalientes* where `49` (`i`) and `8` (`s`) are expected (1-digit telegraph slips).
 
 ## Remaining gaps
-- Two unmapped tokens (`322` and `15`) absent from the p. 16 sibling telegram, missing initial `Za-` before `19-21-38-2-19-21-8` (*catecas*), and two 1-digit slips in *Aguascalientes* (`40` for `49`, `9` for `8`). Full resolution requires locating another contemporary telegram in Minister Romero's key with a decipherment (blocker: key coverage / short corrupt single copy).
+- `322`, `15`, the start of [Za]catecas and two slips in Aguascalientes - blocker: no-key-material; 322 and 15 do not occur in the deciphered telegram on p. 16
 
 ## Escalation
 - [x] Checked `dbourdeau/cyphersolver` `catalogue.json`, `targets/`, open/closed PRs, and issues (no prior write-up).

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "UNM_8383_p106-107",
-   "read": "read",
+   "read": "read in part",
    "shelfmark": "FAPECFT, Fondo Plutarco Elías Calles, inv. 560 (7), fols. 824-825; UNM item 8383, PDF pp. 106-107",
    "date": "23 April 1932",
    "year": 1932,
@@ -66,9 +66,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "No published reading known (catalogue #13058 vetting, 27 Dec 2026).",
-   "found": "not found",
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau, 21 December 2026 (research/hunt_2026-12-21/latam_spain2/held.json; catalogue entry 13058): read the telegram with the known War Ministry table; the text was not kept. No printed reading is known; Roberto Narváez's book of 2019 and article of 2025 were not checked.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -115,7 +115,7 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Periodic IC and frequency analysis recovered keyword IZO on the War Ministry 27-letter reversed Beaufort table from the ciphertext alone.",
@@ -123,10 +123,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.961,
+  "fraction_read": 0.875,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
-  "fraction_read_source": "replay.json: 295 of 307 exact + 12 marked slips/phase continuation (0 unread, 0 unmarked)",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "49 of 56 cipher words follow from key.tsv and the transcription; a word with a corrected or supplied letter counts as a hole.",
   "verification": [
    "matched control",
    "statistical test",
@@ -136,7 +136,7 @@
   "credits": [
    {
     "who": "bourdeau",
-    "role": "pointer",
+    "role": "new cipher",
     "note": "Catalogue entry #13058",
     "date": "2026-12-27"
    },
@@ -145,9 +145,22 @@
     "role": "solution",
     "note": "Transcription, key recovery, reading, translation, replay and statistical control with Gemini.",
     "date": "2026-12-28"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-21",
+    "source": "research/hunt_2026-12-21/latam_spain2/held.json",
+    "note": "Read the telegram with the known War Ministry table; the text was not kept."
    }
   ],
-  "gaps": [],
+  "gaps": [
+   {
+    "item": "[se], co[nd]enó, gav[i]lla, Romual[d]o, M[a]ría, [en], a[r]mas",
+    "blocker": "no-key-material",
+    "detail": "one or two letters each; the figures on the sheet do not give the word"
+   }
+  ],
   "key_file": "key.tsv",
   "texts": [
    {
@@ -158,12 +171,19 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read",
-    "read_share": 1.0,
-    "cipher_words": 58,
-    "holes": 0,
+    "state": "read in part",
+    "read_share": 0.875,
+    "cipher_words": 56,
+    "holes": 7,
     "cipher_markup": "⟦⟧",
-    "summary": "Undersecretary of War Pablo Quiroga forwards a Veracruz Operations Headquarters report on the summary court-martial of 38 captured rebels and the sentences carried out on their named leaders."
+    "summary": "Undersecretary of War Pablo Quiroga forwards a Veracruz Operations Headquarters report on the summary court-martial of 38 captured rebels and the sentences carried out on their named leaders.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4698 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "All numbers on PDF pp. 106-107 were compared: two differences, both in faint figures (23, not 25, in *muerte*; 06, not 08, in *ejecutados*), corrected here. One number near the end of R06 is uncertain (25 or 23); its word is open either way. 49 of 56 words follow from the key."
+    }
    }
   ],
   "validation": {
@@ -186,6 +206,7 @@
    },
    "verdict": "pass",
    "notes": "5,000-trial permutation test via control.py: real=-11.5235 vs null mean=-16.9649 (sd=0.1798, max=-14.9168), z=30.26, ge=0/5000, p=0.000200."
-  }
+  },
+  "first_break": false
  }
 }

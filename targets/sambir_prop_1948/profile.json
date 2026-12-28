@@ -60,10 +60,10 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "found": "not found",
-      "used": false,
-      "where": "Checked catalogue.json, dbourdeau/cyphersolver targets/issues/PRs, and Ukrainian web sources on 2026-12-28; no published decipherment found."
+      "exists": "unpublished",
+      "where": "Daniel Bourdeau's key recovery and draft reading of 22 December 2026 (research/hunt_2026-12-22/avr2/held.json; catalogue entry 13064). No other earlier reading was found.",
+      "found": "after reading",
+      "used": false
     },
     "inputs": [
       "images",
@@ -106,7 +106,7 @@
     }
   ],
   "outcome": {
-    "class": "read",
+    "class": "read in part",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "95 of 96 distinct fraction signs recovered across both passages (1,398/1,399 ciphered tokens = 99.93%), independently confirmed by coherent Ukrainian key-text fragments along lines 1–2 and 5,000-trial permutation control.",
@@ -115,9 +115,10 @@
       "key recovered"
     ],
     "fraction_read_method": "measured",
-    "fraction_read_source": "reading.md: 1,398/1,399 fraction tokens valued (1 open sign 9/2), 18 verified MGB-typist slips marked in []",
-    "fraction_read_unit": "tokens",
-    "fraction_read": 0.9864,
+    "fraction_read_source": "replay of reading.md: 200 of 218 cipher words exact (3/1 = both ш and щ, declared); 17 words with a corrected letter, 1 with the open sign 9/2",
+    "fraction_read_unit": "words",
+    "fraction_read": 0.9174,
+    "first_break": false,
     "provenance": "contributed",
     "verification": [
       "matched control",
@@ -125,6 +126,18 @@
       "historical consistency"
     ],
     "key_file": "key.tsv",
+    "gaps": [
+      {
+        "item": "17 words with a corrected letter",
+        "blocker": "workable",
+        "detail": "Typing slips mended by sense; the key text or another copy of the report would settle them."
+      },
+      {
+        "item": "sign 9/2 and the word чертнрк",
+        "blocker": "no-key-material",
+        "detail": "9/2 occurs once; чертнрк decodes but no word was found."
+      }
+    ],
     "texts": [
       {
         "doc": "avr-11512-cat13064",
@@ -132,9 +145,12 @@
         "decryption": "decryption.txt",
         "reading": "reading.md",
         "translation": "translation.md",
-        "state": "read",
+        "state": "read in part",
         "language": "uk",
-        "read_share": 0.9864,
+        "read_share": 0.9174,
+        "cipher_words": 218,
+        "holes": 18,
+        "reading_review": {"grade": "A", "by": "PR review of #4710 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Decrypted again with key.tsv: 200 of 218 words exact, 17 with a corrected letter, one with an open sign. The 1,402 tokens are the same as in the transcription held here since 22 December 2026. Clear Ukrainian. Compared with the scan of PDF page 1: 224 signs, all equal."},
         "summary": "Two ciphered Ukrainian passages in the 1947–1948 OUN propaganda report for Sambir, Turka, and Stryi: (1) a complete roster and evaluation of district, nadraion, and raion propaganda referents across 11 localities, and (2) a full inventory of underground printing presses, typewriters, cyclostyles, paper, ink, and cameras (totalling 3 Gutenberg presses, 16 typewriters, 42 kg of ink, 1,004 kg of paper, and 3 cameras)."
       }
     ],
@@ -143,6 +159,13 @@
         "who": "bourdeau",
         "role": "pointer",
         "note": "Catalogue entry #13064 (avr.org.ua record 11512)"
+      },
+      {
+        "who": "bourdeau",
+        "role": "prior solution",
+        "date": "2026-12-22",
+        "source": "research/hunt_2026-12-22/avr2/held.json",
+        "note": "Recovered the key, transcribed the 1,402 tokens and noted a draft reading on 22 December 2026."
       },
       {
         "who": "agp1p7",

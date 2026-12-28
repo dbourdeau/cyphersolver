@@ -2,6 +2,10 @@
 
 Status: **read** (36 of 36 cipher words = **100.0%** exact; 171 of 171 cipher tokens = **100.0%** decoded verbatim with zero slips and zero holes; 5,000-trial Spanish character-trigram permutation control: `Z = +13.65`, `0/5000` random keys match or beat the real key).
 
+**Not a first break (`first_break: false`).** Daniel Bourdeau (23 December 2026) recovered this key from the ciphertext and noted a draft reading in `research/hunt_2026-12-23/mexico2/held.json`. The work in this folder was done without it.
+
+**Same key as `larranaga1869`.** All 21 values here equal the values of General Larrañaga's key (catalogue 13019), whose table Roberto Narváez printed in *Historia Mexicana* 65/2 (2015), p. 856. The key was first worked out here from the ciphertext and matched with that table in the review of PR #4659. One key, one entry: this folder belongs with `larranaga1869`.
+
 ## Provenance & Image Conditions
 - **Archive:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, `exp. XI/481.4/14609`, vol. 3, PDF p. 91 (f. 00450) and p. 136 (f. 00480), via Memórica México.
 - **Image conditions:** Clean, high-contrast ink on blue graph paper; every two-digit cipher token is crisp and unambiguous. Scans are linked by URL and SHA-256 in `sources.tsv`, not copied into this repository.

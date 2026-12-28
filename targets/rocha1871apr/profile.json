@@ -62,10 +62,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
-   "used": false,
-   "where": "Checked dbourdeau/cyphersolver catalogue.json, targets/, PRs, and issues on 2026-12-28. Catalogue #13022 notes an unpublished screening draft from 21 Dec 2026; no prior write-up or key table exists."
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau's key recovery from the ciphertext and draft reading of 21 December 2026 (research/hunt_2026-12-21/digital/held.json; catalogue entry 13022). No other earlier reading was found.",
+   "found": "after reading",
+   "used": false
   },
   "inputs": [
    "images"
@@ -113,7 +113,7 @@
  "outcome": {
   "class": "read",
   "key": "recovered",
-  "first_break": true,
+  "first_break": false,
   "method": "key recovered from ciphertext-only",
   "method_basis": "All 18 entries of Rocha's 23 April 1871 numerical key were recovered from the 60-token ciphertext interspersed with clear Spanish, confirmed by the structured a-e band (88..80 step -2) and a 5,000-trial Spanish trigram permutation control (Z = +6.66, 0/5000).",
   "key_file": "key.tsv",
@@ -133,6 +133,13 @@
     "role": "solution",
     "date": "2026-12-28",
     "note": "Independent transcription, 18-entry key recovery, Spanish reading, English translation, replay, and 5,000-trial control, with Gemini"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-21",
+    "source": "research/hunt_2026-12-21/digital/held.json",
+    "note": "Recovered the key from the ciphertext and noted a draft reading on 21 December 2026."
    }
   ],
   "fraction_read": 1.0,
@@ -181,7 +188,15 @@
     "summary": "General Sóstenes Rocha reports from San Luis Potosí on 23 April 1871 that Pedro Martínez imposed a forced loan in Galeana to move against San Luis Potosí, and asks whether to coordinate with the Governor to repel the invasion.",
     "cipher_words": 9,
     "holes": 2,
-    "read_share": 0.7778
+    "read_share": 0.7778,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4668 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Decrypted again with key.tsv and compared with the whole scan (10846 p. 28): all 60 numbers equal. 7 of 9 words exact, 2 with an omitted letter. The minister's clear answer names Martínez."
+    }
    }
   ]
  }

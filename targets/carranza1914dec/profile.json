@@ -62,9 +62,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "where": "Not in DECODE, Cryptiana, Lasry WWI Cipher Repository, or Bernardo Montalvo's AHSEDENA index; catalogue #12997.",
-      "found": "not found",
+      "exists": "unpublished",
+      "where": "Not published. Daniel Bourdeau recovered the key from the ciphertext on 27 December 2026 and noted a short draft in the catalogue entry #12997. Parts of that draft were still broken.",
+      "found": "after reading",
       "used": false
     },
     "inputs": [
@@ -113,6 +113,12 @@
       ],
       "what": "Mechanical replay (docs/_replay.py) reproduces all 21 runs with 0.0% unmarked differences.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "verification",
+      "what": "Review by an AI agent for the maintainers: the key was run over the transcription by a separate script. All numbers of PDF pp. 286-288 compared with the scan: no difference. The two short runs of p. 289 were not compared.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -124,20 +130,33 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 1.0,
+    "fraction_read": 0.9804,
     "fraction_read_method": "measured",
-    "fraction_read_source": "All 467 cipher numbers (47 distinct) mapped and all cipher words read; 0.0% unmarked differences in replay.json.",
-    "first_break": true,
+    "fraction_read_source": "100 of 102 cipher words. 2 have a slip.",
+    "first_break": false,
     "verification": [
       "statistical test",
       "key confirms"
     ],
     "credits": [
       {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogue entry #12997.",
+        "date": "2026-12-27"
+      },
+      {
         "who": "agp1p7",
         "role": "solution",
         "date": "2026-12-28",
         "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): transcription from AHSEDENA Memórica scans (exp. XI/481.5/209 t. I pp. 286-289), homophonic+syllabic key recovery, reading, translation, control.py, and replay."
+      },
+      {
+        "who": "bourdeau",
+        "role": "prior solution",
+        "date": "2026-12-27",
+        "source": "catalogue.json entry 12997 (vetting.key_held)",
+        "note": "Recovered the key from the ciphertext and noted a short draft on 27 December 2026."
       }
     ],
     "texts": [
@@ -151,8 +170,16 @@
         "language": "es",
         "state": "read",
         "cipher_words": 102,
-        "holes": 0,
-        "summary": "Two days before his capture in Oaxaca, Gen. Jesús Carranza reports from Salina Cruz on the Pacific and northern fronts: Gen. Iturbe needs 2,000 men to take Guaymas and advance into Sonora after pacifying Baja California; Gen. Ángel Flores defeated Macario Gaxiola near Estación Don; Gen. Domingo Arrieta advanced to Santiago Papasquiaro before withdrawing; Gen. Diéguez expects to enter Guadalajara soon; and Gen. Novoa is in Cotija."
+        "holes": 2,
+        "summary": "Two days before his capture in Oaxaca, Gen. Jesús Carranza reports from Salina Cruz on the Pacific and northern fronts: Gen. Iturbe needs 2,000 men to take Guaymas and advance into Sonora after pacifying Baja California; Gen. Ángel Flores defeated Macario Gaxiola near Estación Don; Gen. Domingo Arrieta advanced to Santiago Papasquiaro before withdrawing; Gen. Diéguez expects to enter Guadalajara soon; and Gen. Novoa is in Cotija.",
+        "read_share": 0.9804,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #4705 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-28",
+          "note": "Read in Spanish: clear and cipher together. 100 of 102 cipher words come straight from the key; complet[a]r and vi[o] have a slip. No person has checked the reading or the images."
+        }
       }
     ],
     "key_file": [

@@ -63,9 +63,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "Catalogue #13007 notes no prior decipherment on the sheet or elsewhere.",
-   "found": "not found",
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau, 27 December 2026 (research/sweep_2026-12-27_ahsedena_4815/candidates.json; catalogue entry 13007): recovered the key from the ciphertext and noted a draft reading. No printed reading is known; Roberto Narváez's book of 2019 and article of 2025 were not checked.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -114,9 +114,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.997,
+  "fraction_read": 0.9571,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
+  "fraction_read_unit": "words",
   "verification": [
    "matched control",
    "historical consistency"
@@ -139,6 +139,13 @@
     "role": "solution",
     "note": "Transcription, key recovery, replay, control, reading, and translation.",
     "date": "2026-12-28"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-27",
+    "source": "research/sweep_2026-12-27_ahsedena_4815/candidates.json",
+    "note": "Recovered the key from the ciphertext and noted a draft reading."
    }
   ],
   "texts": [
@@ -151,14 +158,24 @@
     "translation": "translation.md",
     "language": "es",
     "state": "read",
-    "read_share": 0.997,
-    "cipher_words": 57,
-    "holes": 0,
+    "read_share": 0.9571,
+    "cipher_words": 70,
+    "holes": 3,
     "cipher_markup": "⟦⟧",
-    "summary": "Private errands from Chihuahua headquarters to Irapuato about goods brought from El Paso, a $100 check denominated in pesos instead of American gold, and an automobile."
+    "summary": "Private errands from Chihuahua headquarters to Irapuato about goods brought from El Paso, a $100 check denominated in pesos instead of American gold, and an automobile.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4663 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "All 324 numbers on PDF p. 257 were compared: no difference. 67 of 70 words follow from the key."
+    }
    }
   ],
   "key_file": "key.tsv",
-  "notes": "No image in the repository; linked to Memórica México scan."
+  "notes": "No image in the repository; linked to Memórica México scan.",
+  "fraction_read_source": "67 of 70 cipher words follow from key.tsv and the transcription; a word with a corrected or supplied letter counts as a hole.",
+  "first_break": false,
+  "gaps": []
  }
 }

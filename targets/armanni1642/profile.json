@@ -78,8 +78,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "found": "not found",
+      "exists": "unpublished",
+      "where": "Daniel Bourdeau's key recovery and draft reading of 23 December 2026 (research/hunt_2026-12-23/print_runs/held.json; catalogue entry 13087). No other earlier reading was found.",
+      "found": "after reading",
       "used": false
     },
     "inputs": [
@@ -132,7 +133,7 @@
       "key recovered"
     ],
     "provenance": "contributed",
-    "first_break": true,
+    "first_break": false,
     "verification": [
       "matched control",
       "statistical test",
@@ -150,6 +151,13 @@
         "note": "Catalogue entry #13087"
       },
       {
+        "who": "bourdeau",
+        "role": "prior solution",
+        "date": "2026-12-23",
+        "source": "research/hunt_2026-12-23/print_runs/held.json",
+        "note": "Recovered the key and noted a draft reading on 23 December 2026."
+      },
+      {
         "who": "agp1p7",
         "role": "solution",
         "date": "2026-12-28",
@@ -161,10 +169,10 @@
       "total": 7,
       "tokens_open": 13
     },
-    "fraction_read": 0.869,
-    "fraction_read_unit": "tokens",
+    "fraction_read": 0.6071,
+    "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured over R01-R10 in transcription.txt: 73/84 tokens mapped (65 alphabetical + 8 separator 28), 11 open nomenclator tokens in R01-R10 (+2 standalone 70, 55), 0.0% unmarked in replay.",
+    "fraction_read_source": "docs/_replay.py over reading.md: 17 cipher words exact, 2 with a corrected letter, 9 open codes = 17 of 28. By signs, 73 of 84 tokens of R01-R10 are valued.",
     "key_file": [
       "key.tsv"
     ],
@@ -180,10 +188,11 @@
         "translation": "translation.md",
         "language": "Italian",
         "state": "read in part",
-        "read_share": 0.869,
-        "cipher_words": 19,
-        "holes": 9,
-        "summary": "Armanni reports that a letter seized in a Catholic's house in London revealed plans to leave the secretary in his place, describes the furious search for him near St. Martin's, and thanks God he slipped out of their hands."
+        "read_share": 0.6071,
+        "cipher_words": 28,
+        "holes": 11,
+        "reading_review": {"grade": "B", "by": "PR review of #4712 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Decrypted again with key.tsv and compared with p. 17 of the print: all numbers equal. The frame is clear Italian and 17 words read, but the open codes hide the main nouns of the first sentence."},
+        "summary": "Armanni reports that something written, found in the house of a Catholic, said that someone would have left the secretary in his place; that there was a great search near St. Martin's; and that he himself got out of their hands. The names and several nouns are open codes."
       }
     ]
   }

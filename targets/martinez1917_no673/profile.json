@@ -63,9 +63,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "Catalogue #13008 notes no prior decipherment on the sheet or elsewhere.",
-   "found": "not found",
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau, 27 December 2026 (research/sweep_2026-12-27_ahsedena_4815/candidates.json; catalogue entry 13008): recovered the key from the ciphertext and noted a draft reading. No printed reading is known; Roberto Narváez's book of 2019 and article of 2025 were not checked.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -114,9 +114,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.983,
+  "fraction_read": 0.9375,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
+  "fraction_read_unit": "words",
   "verification": [
    "matched control",
    "historical consistency"
@@ -139,6 +139,13 @@
     "role": "solution",
     "note": "Transcription, 2-band key recovery, replay, control, reading, and translation.",
     "date": "2026-12-28"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-27",
+    "source": "research/sweep_2026-12-27_ahsedena_4815/candidates.json",
+    "note": "Recovered the key from the ciphertext and noted a draft reading."
    }
   ],
   "texts": [
@@ -151,14 +158,25 @@
     "translation": "translation.md",
     "language": "es",
     "state": "read",
-    "read_share": 0.983,
-    "cipher_words": 15,
-    "holes": 0,
+    "read_share": 0.9375,
+    "cipher_words": 16,
+    "holes": 1,
     "cipher_markup": "⟦⟧",
-    "summary": "War Ministry order to collect and forward faulty cartridge cases with observations so their manufacture can be studied."
+    "summary": "War Ministry order to collect and forward faulty cartridge cases with observations so their manufacture can be studied.",
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4654 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Compared with PDF p. 13 and with a second transcription made from the scan by an AI agent on 27 December 2026: 120 of 121 numbers equal; the sheet has 03, not 05, in *casquillos* (corrected here). 15 of 16 words follow from the key. Read by the rule for short texts (at most 2 holes)."
+    }
    }
   ],
   "key_file": "key.tsv",
-  "notes": "No image in the repository; linked to Memórica México scan."
+  "notes": "No image in the repository; linked to Memórica México scan.",
+  "fraction_read_source": "15 of 16 cipher words follow from key.tsv and the transcription; a word with a corrected or supplied letter counts as a hole.",
+  "first_break": false,
+  "gaps": []
  }
 }

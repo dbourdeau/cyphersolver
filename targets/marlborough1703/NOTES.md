@@ -1,6 +1,8 @@
 # Duke of Marlborough to Count Sinzendorff, 30 November 1703 (cat. 13089)
 
-**Status:** read (30 of 30 cipher groups decoded; 4 of 4 cipher words read; 9 of 14 distinct codes confirmed across multiple positions = 25/30 tokens; 5 single-occurrence codes marked `probable`; 1 omitted letter `[m]` in P4 marked in brackets).
+**Status:** read by the short-text floor (4 cipher words: 3 exact, 1 with a supplied letter, `l'ar[m]ée`; all 30 cipher groups decoded; 9 of 14 distinct codes occur at least twice = 25/30 tokens; the 5 codes that occur once are `probable`).
+
+**Not a first break.** Daniel Bourdeau (23 December 2026) recovered this key and noted a draft reading in `research/hunt_2026-12-23/print_runs2/held.json`. The work in this folder was done without it.
 
 ## Source
 - **Document:** John Churchill, Duke of Marlborough (St. James's), to Count Philipp Ludwig Wenzel von Sinzendorff (Vienna), 30 November 1703 (O.S.).

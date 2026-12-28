@@ -1,6 +1,10 @@
 # martinez1876: General Pedro Martínez, Tamaulipas, to the Minister of War, 23–28 October 1876 (Catalogue #13041)
 
-Status: **read** (399/399 cipher tokens mapped across five telegrams; 366/399 = 91.7% units exact, 71/100 = 71.0% cipher words exact with 29 bracketed telegraph/clerk slips, 0.0% unmarked diff; 5,000-trial Spanish trigram permutation control: `Z = +13.91`, `0/5000`, `p < 0.00020`).
+Status: **in progress** (read in part: 71 of 100 cipher words = 71.0% exact, 29 words with a corrected or supplied letter; the start and the end of telegram 5 do not read; 5,000-trial Spanish trigram permutation control: `Z = +13.91`, `0/5000`).
+
+**Not a first break (`first_break: false`).** Daniel Bourdeau (23 December 2026) recovered this key from the ciphertext and noted a draft reading in `research/hunt_2026-12-23/mexico3/held.json`. The work in this folder was done without it.
+
+**Same key as `cueto1876`** (catalogue 13033; 21 of 21 shared values). One key, one entry: the two folders belong together.
 
 ## Provenance & Image Conditions
 - **Archive:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, `exp. XI/481.4/11364`, PDF pp. 171, 176, 186, 196, 200–201, via Memórica México.
@@ -18,9 +22,15 @@ Status: **read** (399/399 cipher tokens mapped across five telegrams; 366/399 = 
 - 5,000 random permutations of the 23 plaintext values in `key.tsv` evaluated on the 399 mapped tokens of `#13041`: real = `-9.2012`, null = `-9.7888 ± 0.0422` (max `-9.5909`), **`Z = +13.91`**, **`0/5000`** (`p < 0.00020`).
 
 ## Remaining gaps
-- Brief telegraph garbles at the opening (`L10`) and closing (`L15–L17`) of Telegram 5 (`pp. 200–201`), bracketed in `reading.md`; all five telegrams are read in substance.
+- start and end of telegram 5 (L10-L12, L15-L17) - blocker: workable; garbled by the telegraph; four signs on p. 200 differ from the transcription (line 4 `z t z v f`, line 11 `f x p c á p x á v`, line 12 `v z v 2`, line 13 end `r v d`)
+- 29 words with a corrected letter - blocker: workable; compare each with the scan, without the key
 
 ## Escalation
+- [x] siblings: the other telegrams of the same key and file are in this folder or in the folder named above.
+- [x] clear-pages: the clear words on the same sheets fit the reading; no decipherment seen there.
+- [x] known-keys: compared by script with every key.tsv of the project's Mexican folders (review, 28 December 2026).
+- [x] print: Narváez, Historia Mexicana 65/2 (2015), checked (PRIOR_ART.md); his book of 2019 (SRE) not checked.
+- [ ] retry: the bracketed words, from the scan.
 - [x] Checked `dbourdeau/cyphersolver` `catalogue.json`, `targets/`, PRs, and issues (no prior write-up).
 - [x] Downloaded `SEDENA_AH_XI_481_4_11364.pdf` and recorded URLs and SHA-256 in `sources.tsv`.
 - [x] Verified mechanical replay (`docs/_replay.py --check`, `0.0%` unmarked diff) and 5,000-trial Spanish trigram permutation control (`Z = +13.91`, `0/5000`).

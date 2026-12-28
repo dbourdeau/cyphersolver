@@ -5,6 +5,7 @@
 - **Scans:** `https://avr.org.ua/viewDoc/3284` (2 pp.), `https://avr.org.ua/viewDoc/3304` (5 pp.), `https://avr.org.ua/viewDoc/3305` (3 pp.), `https://avr.org.ua/viewDoc/3313` (6 pp.)
 - **Language:** Ukrainian (MGB translations of letter 2/50 are in Russian, with the enciphered Ukrainian passage appended verbatim in two-digit groups)
 - **Status:** read (both documents 100% read; 670/673 valid cipher letters exact = 99.55%, 3 verified original-document single-digit slips in record 3284, 0 unread holes)
+- **Not a first break:** Daniel Bourdeau (22 December 2026) recovered this key and noted a draft reading in `research/hunt_2026-12-22/avr2/held.json`, with a transcription of record 3284 in `research/hunt_2026-12-22/avr2/readings/n3284.txt` (the same 716 groups). The middle of letter 2/50 was unread there; the reading of its five inserts is new here. The work in this folder was done without it.
 
 ## Cipher System
 

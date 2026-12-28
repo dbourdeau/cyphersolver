@@ -74,8 +74,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "found": "not found",
+      "exists": "unpublished",
+      "where": "Daniel Bourdeau's key recovery and draft reading of 23 December 2026 (research/hunt_2026-12-23/print_runs2/held.json; catalogue entry 13089). No other earlier reading was found.",
+      "found": "after reading",
       "used": false
     },
     "inputs": [
@@ -127,7 +128,7 @@
       "key recovered"
     ],
     "provenance": "contributed",
-    "first_break": true,
+    "first_break": false,
     "verification": [
       "matched control",
       "statistical test",
@@ -143,6 +144,13 @@
         "who": "bourdeau",
         "role": "pointer",
         "note": "Catalogue entry #13089"
+      },
+      {
+        "who": "bourdeau",
+        "role": "prior solution",
+        "date": "2026-12-23",
+        "source": "research/hunt_2026-12-23/print_runs2/held.json",
+        "note": "Recovered the key and noted a draft reading on 23 December 2026."
       },
       {
         "who": "agp1p7",
@@ -170,9 +178,12 @@
         "translation": "translation.md",
         "language": "French",
         "state": "read",
-        "read_share": 1.0,
+        "read_share": 0.75,
         "cipher_words": 4,
-        "holes": 0,
+        "holes": 1,
+        "floor_used": true,
+        "note": "Read by the short-text floor: 4 cipher words, 1 with a supplied letter (l'ar[m]ée).",
+        "reading_review": {"grade": "A", "by": "PR review of #4648 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Decrypted again with key.tsv and compared with p. 214 of the print: all 30 numbers equal. Three of the four words come whole from the key; each fits the French sentence around it."},
         "summary": "Marlborough informs Count Sinzendorff that he is awaiting George Stepney on his negotiation, that not a word will be told to Count Wratislau until Sinzendorff deems it appropriate, and thanks him for his work at The Hague regarding the command of the army."
       }
     ]

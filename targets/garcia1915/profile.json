@@ -61,9 +61,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "where": "Not in DECODE, Cryptiana, Lasry WWI Cipher Repository, or Bernardo Montalvo's AHSEDENA index; catalogue #13001.",
-      "found": "not found",
+      "exists": "unpublished",
+      "where": "Daniel Bourdeau, 27 December 2026 (research/sweep_2026-12-27_ahsedena_4815/candidates.json; catalogue entry 13001): recovered the key from the ciphertext and noted a draft reading. No printed reading is known; Roberto Narváez's book of 2019 and article of 2025 were not checked.",
+      "found": "after reading",
       "used": false
     },
     "inputs": [
@@ -124,20 +124,33 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 1.0,
+    "fraction_read": 0.9623,
     "fraction_read_method": "measured",
-    "fraction_read_source": "All 53 cipher words (347 cipher letters across 11 runs) read; 49 exact (92.5%) and 4 with bracketed telegraph/clerk slips (0.0% unmarked in replay.json; 341/346 mapped units exact = 98.6%).",
-    "first_break": true,
+    "fraction_read_source": "51 of 53 cipher words follow from key.tsv and the transcription; a word with a corrected or supplied letter counts as a hole.",
+    "first_break": false,
     "verification": [
       "statistical test",
       "key confirms"
     ],
     "credits": [
       {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogue entry #13001.",
+        "date": "2026-12-27"
+      },
+      {
         "who": "agp1p7",
         "role": "solution",
         "date": "2026-12-28",
         "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): transcription from AHSEDENA Memórica scans, monoalphabetic key recovery and corroboration against PDF pp. 119 and 121, reading, translation, control.py, and replay."
+      },
+      {
+        "who": "bourdeau",
+        "role": "prior solution",
+        "date": "2026-12-27",
+        "source": "research/sweep_2026-12-27_ahsedena_4815/candidates.json",
+        "note": "Recovered the key from the ciphertext and noted a draft reading."
       }
     ],
     "texts": [
@@ -151,8 +164,16 @@
         "language": "es",
         "state": "read",
         "cipher_words": 53,
-        "holes": 0,
-        "summary": "Consul A. G. García reports from El Paso that engineer Vicente Arriola relayed a private talk with Alberto Madero about attempts to settle the civil conflict by winning over Constitutionalist generals (Benavides, Villarreal, Gutiérrez), eliminating Villa, and approaching Carranza or Obregón, warning that reactionaries aim to provoke a split among Carranza's commanders."
+        "holes": 2,
+        "summary": "Consul A. G. García reports from El Paso that engineer Vicente Arriola relayed a private talk with Alberto Madero about attempts to settle the civil conflict by winning over Constitutionalist generals (Benavides, Villarreal, Gutiérrez), eliminating Villa, and approaching Carranza or Obregón, warning that reactionaries aim to provoke a split among Carranza's commanders.",
+        "read_share": 0.9623,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #4656 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-28",
+          "note": "Compared with PDF pp. 77-78 at the doubtful places, and with a second transcription made from the scan by an AI agent on 27 December 2026 (344 letters equal, 3 different). The sheet has `DKDLB` and `TDWRL`; both corrected here. 51 of 53 words follow from the key."
+        }
       }
     ],
     "key_file": [
@@ -180,6 +201,8 @@
       },
       "verdict": "pass",
       "notes": "5,000-trial random permutation of the 22 plaintext letter assignments in key.tsv (control.py): z = +7.05, 0/5,000 exceedances, p = 0.0002."
-    }
+    },
+    "key_evidence": "A second cable of the same sender (exp. XI/481.5/97, vol. III, PDF p. 121) uses the same table, and its clear text of the time is on PDF p. 119.",
+    "gaps": []
   }
 }

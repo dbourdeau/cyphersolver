@@ -62,10 +62,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
-   "used": false,
-   "where": "Checked dbourdeau/cyphersolver catalogue.json, targets/, PRs, and issues on 2026-12-28. Catalogue #13030 notes an unpublished screening draft from 23 Dec 2026; no prior write-up or key table exists."
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau's key recovery from the ciphertext and draft reading of 23 December 2026 (research/hunt_2026-12-23/mexico/held.json; catalogue entry 13030). No other earlier reading was found.",
+   "found": "after reading",
+   "used": false
   },
   "inputs": [
    "images"
@@ -111,9 +111,9 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
-  "first_break": true,
+  "first_break": false,
   "method": "key recovered from ciphertext-only",
   "method_basis": "All 16 attested entries of 'Clave gral. Martínez' were recovered from the 66-token ciphertext and its clear Spanish frame, yielding coherent Spanish reporting Porfirio Díaz's 2 April 1876 capture of Matamoros and orders to march via Juchipila to Zacatecas (Z = +4.95, 1/5000).",
   "key_file": "key.tsv",
@@ -133,12 +133,19 @@
     "role": "solution",
     "date": "2026-12-28",
     "note": "Independent high-resolution transcription, 16-entry key recovery, Spanish reading, English translation, replay, and 5,000-trial control, with Gemini"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-23",
+    "source": "research/hunt_2026-12-23/mexico/held.json",
+    "note": "Recovered the key from the ciphertext and noted a draft reading on 23 December 2026."
    }
   ],
-  "fraction_read": 0.9697,
+  "fraction_read": 0.7143,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
-  "fraction_read_source": "64 of 66 cipher letter tokens decoded verbatim by key.tsv (10 of 14 cipher words exact; 4 marked words: [fue], o[c]upado, [q]ue, Juc[h]ipila).",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "10 of 14 cipher words exact with key.tsv; a word with a corrected or supplied letter counts as a hole.",
   "verification": [
    "statistical test",
    "historical consistency"
@@ -170,7 +177,7 @@
    {
     "doc": "13030",
     "label": "Catalogue 13030 · 1876-04-06 · Gen. Mariano Escobedo (Zacatecas) -> Gen. Ceballos (Guadalajara)",
-    "state": "read",
+    "state": "read in part",
     "language": "es",
     "transcription": [
      "transcription.txt"
@@ -181,7 +188,21 @@
     "summary": "General Mariano Escobedo reports via A. López de Nava on 6 April 1876 that Porfirio Díaz occupied Matamoros on 2 April, and relays President Lerdo's order that General Martínez march immediately with his column via Juchipila to Zacatecas.",
     "cipher_words": 14,
     "holes": 4,
-    "read_share": 0.7143
+    "read_share": 0.7143,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4671 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Decrypted again with key.tsv: 10 of 14 words exact, 4 corrected. Not compared with the scan (file of 400 MB)."
+    }
+   }
+  ],
+  "gaps": [
+   {
+    "item": "four words with a corrected sign ([fue], o[c]upado, [q]ue, Juc[h]ipila)",
+    "blocker": "workable",
+    "detail": "the four signs need a second look on the scan, noted down before the key is used"
    }
   ]
  }
