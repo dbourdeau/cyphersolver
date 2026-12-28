@@ -1,0 +1,209 @@
+{
+ "schema_version": 1,
+ "target": "jamesvi1603",
+ "title": "Unsigned report on James VI, the ministers and the Scottish Catholics, about 1600-01, filed in 1603 (BnF, Français 20651, f. 57r)",
+ "documents": [
+  {
+   "id": "fr20651_f57r",
+   "read": "not read",
+   "shelfmark": "Paris, Bibliothèque nationale de France, Français 20651, f. 57r (Gallica btv1b9062224p, view 69)",
+   "date": "undated; filed between February and March 1603",
+   "year": 1603,
+   "country": "France",
+   "route": "Scotland -> not named",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 1215,
+    "distinct": 80,
+    "unit": "symbols",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica IIIF, page region at the full 6972 x 5322 size",
+    "corrections": 7,
+    "image_quality": "good",
+    "notes": "Two copies by separate AI agents, the second blind; 7 differences on about 1,238 signs. Seven further places changed after decoding (two shapes that both copies had merged with others), checked on the image."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Homophonic substitution of letters by figures, small Roman numerals and drawn signs; no word codes seen.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 80,
+  "diacritics": {
+   "used": true,
+   "note": "bars and dots tell signs apart (square with a dot = t, without = u; 4 = t, 4 with a crossed tail = e)"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "sibling_key": "Not the two other ciphers of the volume (hunt of 22 Dec 2026).",
+  "notes": "The small Roman numerals run in the order of the alphabet (vj a, viij c, ix d, xj e, xiij g, xiiij h, xv i, xvj l, xviij n, xix o, xxj q, xxij r, ij s, iij t, iiij u), as the hunt of 22 Dec 2026 found."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "where": "Draft key and reading of 22 Dec 2026 in this repository, research/hunt_2026-12-22/paging_bnf2/readings/dutour1603_f57_*",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Brice Dudout chose the piece and set the rules; Claude agents copied, decoded and measured.",
+  "tools": [
+   "simulated annealing (C), French 4-gram model from Montaigne"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "solver",
+   "technique": [
+    "hill climbing"
+   ],
+   "what": "Hunt of 22 Dec 2026 (Daniel Bourdeau's project): key and nearly complete draft reading from the ciphertext alone.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "New copy from the full-size image and a blind second copy; 7 differences settled on the image.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "contextual inference"
+   ],
+   "what": "Key found again from lines 1-17 of the new copy, before the draft of the hunt was opened. A run without a letter-frequency term gave only e and s; with that term the text came out.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Key frozen, lines 18-26 deciphered once: -0.934 log10 per letter against -2.109 for the best of 200 shuffled keys (bar: 0.15 above the best).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Comparison with the hunt's draft: 1,185 of about 1,217 signs have the same value; the differences are listed in NOTES.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "literature search",
+   "what": "OCR of Teulet, Relations politiques, IV and V, and of Laffleur de Kermaingant, Mission de Jean de Thumery, I and II: the text was not found. Kermaingant on Christophe de Harlay and the Calendar for Scotland, 1600-1603, not reached.",
+   "result": "partial"
+  },
+  {"date": "2026-12-28", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1210 tokens, 77 types, fr-1600-letters order 4: reading -1.954 per letter; random keys -6.202 (z 10.2); key annealed onto shuffled ciphertext best -3.27 (mean -3.317, z 52.4); annealer on the real text -2.132. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-28", "model": "fr-1600-letters", "file": "validation.tsv", "tokens": 1210, "types": 77, "tokens_per_type": 15.71, "score": -1.954, "nulls": {"random keys": {"n": 200, "mean": -6.202, "sd": 0.416, "max": -5.17, "z": 10.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.317, "sd": 0.026, "max": -3.27, "z": 52.4, "p": 0.1429}}, "power": -2.132, "verdict": "pass", "notes": "claimed per-occurrence score -1.954; polyphony 0.0; 5 unread tokens left out; annealer on the real text from random keys reached -2.132"}, 
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The key came out of the ciphertext alone in the hunt of 22 Dec 2026, and again here on lines 1-17. The text is decoded; no outside reader has reviewed it, so it is not classed as read.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "fraction_read": 0.971,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md: 276 words, 264 sure, 4 probable, 1 restored, 7 gaps",
+  "first_break": false,
+  "verification": ["statistical test", "historical consistency"],
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "note": "key and draft reading, hunt of 22 Dec 2026 (paging_bnf2)",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "new transcription with a blind second copy, corrected key values (with Claude agents)",
+    "date": "2026-12-28"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "line 1, five signs after \"l'on ne tient\"",
+    "blocker": "workable",
+    "detail": "IQ2 and M4 have no value; the King is meant by the sense"
+   },
+   {
+    "item": "sign IQ2 (lines 1, 6, 20)",
+    "blocker": "workable",
+    "detail": "three times; perhaps a null"
+   },
+   {
+    "item": "line 18, d t d after \"la royne\"",
+    "blocker": "workable",
+    "detail": "plain signs, no word"
+   },
+   {
+    "item": "line 7, one i too many",
+    "blocker": "workable",
+    "detail": "slip or another shape"
+   },
+   {
+    "item": "line 26, last sign",
+    "blocker": "illegible",
+    "detail": "at the page edge"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "fr20651_f57r",
+    "label": "Report on James VI, f. 57r",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "fr",
+    "state": "decoded, not read"
+   }
+  ],
+  "key_file": "key.tsv",
+  "provenance": "mixed"
+ }
+}
