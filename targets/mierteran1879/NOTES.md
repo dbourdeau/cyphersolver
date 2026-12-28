@@ -1,13 +1,14 @@
 # mierteran1879: Luis Mier y Terán to the Ministry of War, Veracruz, February-April 1879 (catalogue 11486)
 
-Status: read in part, open avenues (157 of 196 cipher words, 80.1%). Written up on 26 Dec 2026 on the page of the same key,
+Status: read in part, open avenues (160 of 195 cipher words, 82.1%). Written up on 26 Dec 2026 on the page of the same key,
 [mierteran1878](../mierteran1878/NOTES.md). Maintainer decision of 24 Dec 2026 (below): a word is sure only if it is sure on the frozen `transcription.txt` or on an independent transcription;
 words whose figures an AI agent changed or admitted on the scan after the decode was known are holes. Strict count of
-the v2 readings: 157 of 196 cipher words sure (0.801; 155 before a person read six words on the scan on 26 Dec 2026, 151 before the second copy, both below); 27 Feb 1.40 p.m. 27/34, 27 Feb 2.10 p.m. 21/23 (read by the
-short-text floor, 2 holes in 23 words, not at 95%), 20 Mar 85/112, 16 Apr 24/27. That is one word over the 80% floor of the open-avenues tier. Before the decision: 159 of 197
+the v2 readings: 160 of 195 cipher words sure (0.821) after the collation of a third blind copy on 28 Dec 2026
+(`verification/blind_copy_2026-12-28/COLLATION.md`, decisions of 28 Dec below); 157 of 196 (0.801) on 26 Dec, 155 before a person read six words on the scan on 26 Dec 2026, 151 before the second copy; 27 Feb 1.40 p.m. 29/34, 27 Feb 2.10 p.m. 21/23 (read by the
+short-text floor, 2 holes in 23 words, not at 95%), 20 Mar 86/111, 16 Apr 24/27. Over the 80% floor of the open-avenues tier by four words. Before the decision: 159 of 197
 (0.807); before the escalation pass: 149 of 198 (0.753). The pre-registered held-out test on the telegram of 16 April
 **failed its absolute bar** (0.806 < 0.85) while clearing the margin over shuffled keys; key K2 of 24 Dec 2026 is not
-covered by it. Scan re-readings are by AI agents, not blind; a person (warrofua, issue #4024) has read six words of T3 on the scan, and nobody has compared the rest.
+covered by it. Scan re-readings are by AI agents, not blind; two blind AI copies of all four telegrams (issue #4024, 25 Dec; 28 Dec 2026) are collated with the frozen one and marcelolacanna's; a person (warrofua, issue #4024) has read six words of T3 on the scan, and no person has compared the rest.
 A first page, its ledger entries and its catalogue removal were withdrawn on 24 Dec 2026, when the count was under the floor. It has been over it since 26 Dec 2026.
 
 ## The documents
@@ -83,13 +84,14 @@ half clear and half cipher counting as cipher:
 
 | doc | sure | holes | words | share | state |
 |---|---|---|---|---|---|
-| T1 | 27 | 7 | 34 | 0.794 | read in part |
+| T1 | 29 | 5 | 34 | 0.853 | read in part |
 | T2 | 21 | 2 | 23 | 0.913 | read (short-text floor: under 40 words, 2 holes) |
-| T3 | 85 | 27 | 112 | 0.759 | read in part |
+| T3 | 86 | 25 | 111 | 0.775 | read in part |
 | T4 | 24 | 3 | 27 | 0.889 | read in part |
-| all | 157 (80.1%) | 39 | 196 | | read in part, open avenues (one word over the 80% floor) |
+| all | 160 (82.1%) | 35 | 195 | | read in part, open avenues |
 
-Counted under the maintainer decision of 24 Dec 2026 (below). Before it (escalation pass of 24 Dec 2026): T3 87 of 113,
+Counted under the maintainer decision of 24 Dec 2026 and the decisions of 28 Dec 2026 (below). On 26 Dec 2026: T1 27/34,
+T3 85/112, all 157 of 196 (80.1%). Before it (escalation pass of 24 Dec 2026): T3 87 of 113,
 all 159 of 197 (0.807).
 
 Before 24 Dec 2026 (count of 22-23 Dec): T1 25 sure of 34, T2 17/23, T3 83/114, T4 24/27; 149 of 198 (0.753), with
@@ -141,7 +143,8 @@ one of them is a hole.
 - `[6?]` (T3, p. 29 line 5, Ruvalcaba) - read: 6 and a figure under two pencil strokes; checked: image, decode (68 = b wanted). Unresolved: a hole.
 - first group of p. 28 line 14 (Flores) - read: 86 or 85 under a pencil stroke; checked: image, decode (85 = f gives *Flores*). Unresolved: a hole.
 - `??` (T4, p. 27 line 1) - read: torn corner after 24; one group may be lost; checked: image, decode. Unresolved.
-No second, blind transcription was made; no person compared the transcription with the scan.
+Two blind AI copies were made later (issue #4024, 25 Dec; 28 Dec 2026) and are collated in
+`verification/blind_copy_2026-12-28/COLLATION.md`; no person compared the whole transcription with the scan.
 
 ## A second copy of the four telegrams (issue #4024, warrofua with Anthropic Claude, 25 Dec 2026)
 
@@ -234,12 +237,11 @@ Checked on the scan by an AI agent in the review; no count above is changed by t
 
 ## Remaining gaps
 
-- 20 Mar 1879 (hand B): 27 holes in 112 cipher words, mostly single slips on the form in names and common words - blocker: workable; a person reading the scan blind at Flores, García, Ruvalcaba, and a second hand-B telegram in this key; slips on the form stay holes under a rebuilt key
-- 20 Mar 1879: five words that rest on an AI agent's re-read of the scan (ayudante, Antonio, Agüero, capitán before Juan Manuel, Jacinto; ayudante and Agüero were read by a person on 26 Dec 2026 and stay holes) - blocker: workable; a person's blind check of those figures against the scan
-- 20 Mar 1879: marcelolacanna's transcription of T3 (issue #3198) never collated with the frozen one - blocker: workable; collate the places where they differ (listed under the maintainer decisions below)
-- Unread runs uastrn (a surname), 12 77, the 19 before Lorenzo, anlolos (T3), 25 in batallones (T4) - blocker: workable; the language-model retry settles none; another Mier y Terán telegram of Feb-Apr 1879 in this key would test 25 and 77, none in exp. 9925 or 9924
-- 27 Feb 1879, 1.40 p.m.: de aquel (the lone 7 and 77), esto (34/37), pueden (38/30 overwritten) - blocker: workable; a higher-resolution image from AHSEDENA or a person at the scan
-- 16 Apr 1879: Arroyo - blocker: illegible; torn corner after 24 on p. 27, no other copy known
+- 20 Mar 1879 (hand B): 25 holes in 111 cipher words, mostly single slips on the form in names and common words, the same in every copy - blocker: workable; a second hand-B telegram in this key; slips on the form stay holes under a rebuilt key
+- 20 Mar 1879: places where the independent copies split (siete 60/66 and repartieron 94/92, two against two; Jacinto 84/24, Jefatura 63/53, one against one; García doubtful in every copy) - blocker: workable; a person's blind reading of those groups on the scan, or a sharper image than the 150 ppi scan from AHSEDENA
+- Unread runs uastrn (a surname), 12 77, anlolos (T3), 25 in batallones (T4) - blocker: workable; the language-model retry settles none; another Mier y Terán telegram of Feb-Apr 1879 in this key would test 25 and 77, none in exp. 9925 or 9924
+- 27 Feb 1879, 1.40 p.m.: de aquel (the lone figure 7 or 4, and 77/47 two against two; 77 would still be g for a) - blocker: workable; a higher-resolution image from AHSEDENA or a person at the scan
+- 16 Apr 1879: Arroyo - blocker: illegible; torn corner after 24 on p. 27, no other copy known; every copy marks the group lost
 
 ## Escalation
 
@@ -248,7 +250,7 @@ Checked on the scan by an AI agent in the review; no count above is changed by t
 - [x] known-keys: K0 from the pair; the June 1879 Mier y Terán table (exp. 9924) does not fit; the keys of canales1878, trevino1879, diezgutierrez1878b, ballesteros1908 compared in those folders: other rows (trevino1879 shares the order of the units)
 - [x] print: Narváez, "Algunos ejemplos de criptografía militar mexicana (1860-1879)", Historia Mexicana 65/2 (2015), reads telegrams of exp. 9288, 11632 and 9924, not these (catalogue vetting of 21 Dec 2026); historiamexicana.colmex.mx needs a browser (Cloudflare check, canales1878 NOTES); web search of 21 Dec 2026 found no edition of these telegrams
 - [x] key-rebuild: table of three alphabetical rows from K0; K2 adds 74, 45, 55, 36 (not covered by the held-out test)
-- [x] retry: every unread run and doubtful figure re-read on the scan and scored with one-digit variants (scripts/retry_lm.py); T2 19 = V.
+- [x] retry: every unread run and doubtful figure re-read on the scan and scored with one-digit variants (scripts/retry_lm.py); T2 19 = V.; 28 Dec 2026 a third blind copy of all four telegrams collated with the frozen copy, marcelolacanna's, two-cool's and the copy of issue #4024 (verification/blind_copy_2026-12-28/COLLATION.md): esto, pueden, Antonio, Agüero and capitán settled, siete and repartieron split two against two
 
 ## Credits
 
@@ -256,6 +258,7 @@ Daniel Bourdeau found and vetted the entry (catalogue 11486, hunt of 21 Dec 2026
 The key comes from the decipherment of the time on p. 32. Transcription, key recovery, test and readings: an AI agent
 working with Brice Dudout, 22 Dec 2026. Independent checks: marcelolacanna (issue #3198) and two-cool (comment there). `reading_review` is left to the reviewer.
 The escalation pass of 24 Dec 2026 (recount, table key K2, pencil strokes, siblings in exp. 9924, retry) was made by this project with an AI agent. Both independent transcribers (marcelolacanna, two-cool) worked with AI models.
+The blind copy of 28 Dec 2026 and the collation were made by this project with AI agents.
 
 ## Maintainer decisions, 24 Dec 2026
 
@@ -302,3 +305,41 @@ repartieron 94/92, capitán (Batallón veintitrés) 83/23, Batallón veinticinco
 militar 99/44 and 58/52, la 98/97, este 58/52 (frozen/marcelolacanna), besides Juan, Jefe, Jacinto and the struck groups
 above. A person's collation of the two against the scan would settle these. Both independent transcribers
 (marcelolacanna, two-cool) worked with AI models, so neither copy is a person's blind reading either.
+
+## A third copy, blind, and the collation (28 Dec 2026)
+
+An AI agent with no access to this repository, no key and no sight of the key page (p. 31-32) copied all four telegrams
+on 28 Dec 2026 from 300 dpi renders of the Memórica PDF (the scans are 150 ppi): 19 doubtful figures, one group of p. 27
+lost to the hole, T3's looped figure read as 8 throughout (8/2 its main risk). The copy is in
+`verification/blind_copy_2026-12-28/` as written. `collate.py` there aligns it group by group with the frozen
+transcription, `transcription_v2.txt`, marcelolacanna's copy (issue #3198, all four telegrams), two-cool's copy frozen
+before seeing that issue (T1, T2, T4) and the copy of issue #4024; `COLLATION.md` lists every place. Of 1,118 places,
+1,013 are the same and undoubted in every copy, 56 differ and 49 are doubted only; the blind copy has the frozen copy's
+figures at 1,091. No person has checked it.
+
+Under the decisions below: T1 *esto* (37 in three copies against 34 in two) and *pueden* (30 in marcelolacanna's and
+two-cool's copies, doubtful in the other three) become sure; in T3 *Antonio*, *Agüero* and *capitán* before Juan Manuel
+become sure (the blind copy reads their struck groups without doubt, as the frozen copy and issue #4024 do), *siete*
+(60 frozen and marcelolacanna's, 66 issue #4024 and the person) and *repartieron* (94 frozen and issue #4024, 92
+marcelolacanna's and the blind copy) become holes, and the lone group before Lorenzo is 12 (s) in three copies, the
+plural of *subtenientes*, so the unread word counted there goes. T1 29/34, T3 86/111; all 160 of 195 (82.1%).
+`transcription_v2.txt` takes the nine settled groups that differed from it.
+
+## Maintainer decisions, 28 Dec 2026
+
+Daniel Bourdeau delegated these decisions to the session on 20 Dec 2026 and asked that no one be contacted.
+
+- The blind copy of 28 Dec 2026 is an independent transcription under the decision of 24 Dec 2026. A word whose v2
+  figures an AI agent admitted after the decode (struck groups) becomes sure if the blind copy reads the same figures
+  without doubt: *Antonio*, *Agüero*, *capitán* before Juan Manuel.
+- Where copies disagree, a place is settled when at least two independent copies (the frozen transcription,
+  marcelolacanna's, two-cool's first copy, the copy of issue #4024, the person's readings, this blind copy) read it the
+  same way without doubt and no other reading has as many. `transcription_v2.txt` is not a vote. A place left two
+  against two is not settled and its word is a hole, whichever copy it is sure on (*siete*, sure from 26 Dec, and
+  *repartieron*, sure on the frozen copy). A copy that is only doubtful does not unsettle a place no copy reads
+  otherwise without doubt (*Ruvalcaba*, sure since 26 Dec on the copy of issue #4024).
+- Words that are holes because the form itself carries a slip (the sender's or the clerk's, the same in every copy) are
+  not settled by any copy; they stay holes, as the rule above (a slip on the form stays a hole under a rebuilt key) has it.
+- Applied by an AI agent for this project. The rule as first put named marcelolacanna's copy for T3; it is used for all four
+  telegrams, as in the decision of 24 Dec 2026, and two-cool's first copy is used too. Without those two for T1,
+  *pueden* would stay a hole (159 of 195, 81.5%).
