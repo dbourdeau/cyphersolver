@@ -10,7 +10,7 @@ sys.path.insert(0, '.'); sys.stdout.reconfigure(encoding='utf-8')
 from lang import lm, corpora
 AL = 'abcdefghilmnopqrstux'
 ROWS = ['X A B C D E F G H J'.split(), 'E G F K L K M N'.split(), 'Q R O P Y G Y G'.split()]
-SHAPES = {'A': 'd', 'G': 'lx', 'Q': 'lx', 'E': 'nstucd', 'F': 'ori', 'M': 'ori', 'C': 'stucd', 'O': 'ru'}
+SHAPES = {'A': 'd', 'G': 'lx', 'Q': 'lx', 'E': 'nstucd', 'F': 'ori', 'M': 'ori', 'C': 'nsucd', 'O': 'ru'}
 words = [w for w in lm.norm(corpora.text(['la-gutenberg']), 'latin').split() if w.isalpha()]
 held, words = words[-150000:], words[:-150000]          # the last part is kept back to measure the power
 def stretches(n):
