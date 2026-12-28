@@ -1,0 +1,3 @@
+# Ecarts au protocole, 13091
+1. (avant toute mesure sur B) Premier passage du solveur degenere (cle « tout i ») : l OCR du volume contient des suites de « i » isoles. Le corpus du modele est refait sans les mots ayant 3 lettres identiques de suite et sans les lettres isolees autres que a, e, o, s. Critere, graine, portions et seuils inchanges. Cle degeneree gardee : keyA.tsv ; cle retenue : keyA2.tsv.
+2. (avant toute mesure sur B) keyA2.tsv est encore degeneree (« tetett… ») : le score 5-grammes seul favorise les repetitions. Le solveur solve2.c ajoute un terme standard : - 3 x n x KL(frequences des lettres obtenues || frequences de la langue). 200 departs, meme graine. Cle retenue : keyA3.tsv, quelle qu elle soit.
