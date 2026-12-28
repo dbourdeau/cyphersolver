@@ -24,6 +24,7 @@ incident with the United States, orders the garrison to be ready and forbids any
 
 - **Clave 43** ([key.tsv](key.tsv), 70 codes): values from the gloss of T0, the table of PR #4703 and values added from T1 after the tests. Each value carries its source.
 - **Disk** ([key_disk_T2.tsv](key_disk_T2.tsv), [key_disk_T3.tsv](key_disk_T3.tsv)): the numbers 01-26, 27-52, 53-78 and 79-00 each run through the alphabet in order; four positions give the whole key.
+  This is the table of four shifted alphabets known from other telegrams of this archive ([murguia1917](../murguia1917/NOTES.md), [caracas1915](../caracas1915/NOTES.md)): T2 starts its rows at M, I, U, K and T3 at H, P, C, A. caracas1915 (January 1915) has M, I, V: another key.
   The program found both settings from the numbers alone, with no word given. After the declared tests, p. 13 alone gave the same four positions as p. 12; pp. 22-23 alone gave three rings of four (the fourth has one number, 79).
 
 ## Measures: none reached the bar
@@ -46,6 +47,8 @@ Why the bar was missed, and why it was not changed. The frozen key had no w, f, 
 the telegrams use; T0, whose text is known, reaches only 0.823 on that list, so the bar was badly calibrated. Neither the bar nor the list was changed. A second list (`lexicon_es_v1.txt`) added after the fact still lacks
 those words ([RESULTS_posthoc.txt](verification/RESULTS_posthoc.txt)).
 
+**A second test, by the review of PR #4787** (28 Dec 2026, an AI agent; not blind). The score was four-letter sequences of Don Quijote, and the search started from random row letters. On T2, p. 12 alone, p. 13 alone and both together give M, I, U, K (-2.33 for both). On T3, p. 21, pp. 22-23 and all give H, P, C; the last row has four different numbers, and there A (-2.05) and Q (-2.03) score alike, so A rests on the words (*internacional, estados*). With the numbers shuffled, the best of 20 searches is -5.86 for T2 and -5.16 for T3. So the two settings are well supported, and the declared bar was the wrong tool. This does not change the failed measures above.
+
 **Words.** By the sense every cipher word is understood: T1 25 of 25, T2 33 of 33, T3 24 of 24. Exact by the numbers: T1 16 (merged table; 9 carry a slip, e and c confused: *nucstra, pucblo, eivilizado*), T2 29, T3 23. The counts were made by one agent.
 
 ## Limits of the blinding
@@ -56,10 +59,12 @@ One reader, one copy of each page; the bottom line of p. 5 is cut off in the cap
 
 ## Clave 43 against #4703
 
-PR #4703 (agp1p7, open: exp. XI/481.5/317, López Manzano to Aguilar, 16 February 1916, "Clave 43") made its table from another telegram. Of 41 shared codes 36 agree (32 of 36 counting only gloss codes).
+PR #4703, now [lopezmanzano1916](../lopezmanzano1916/NOTES.md) (agp1p7: exp. XI/481.5/317, López Manzano to Aguilar, 16 February 1916, "Clave 43"), made its table from another telegram. The comparison below is with the table as it stood before its review. Of 41 shared codes 36 agree (32 of 36 counting only gloss codes).
 We take from them 05 v, 06 i, 17 o, 26 e, 27 o, 59 o, 66 u, and 37 = i, 44 and 84 = *con*. We keep, against them, 56 = i (six times in the gloss; they have s once) and 82 = y (*muy*; they have a once), and 13 = *ll* rather than j (*Vi[ll]a*).
 "12 = ll" in our frozen key is probably a 13 cut at the foot of p. 5. Values added from T1 (after the fact): 00 and 50 u, 02 q, 07 w, 11 j, 12 c, 34 and 74 f. The rule of paired tens (0/5, 1/2, 3/7, 4/8, 6/9) has 17 concordant pairs and one discordant (37/77, which goes with 37 = i).
-[key_pr4703.tsv](verification/key_pr4703.tsv) is our reading of their table, used only for the measure above; the clave 43 results are to be coordinated with that PR.
+[key_pr4703.tsv](verification/key_pr4703.tsv) is our reading of their table, used only for the measure above.
+
+**After the review of both** (28 Dec 2026, an AI agent): the table of lopezmanzano1916 now has 13 = *ll*, from letters written at the time on Tejeda's telegram (p. 157), so 13 is settled. Of 53 codes in common 51 agree. The two that differ, 56 and 82, stand there on one place each. 82 is the sign in *levantarse [82] encabezar*, where *y* fits better than *a*; 56 is in *secreta*, where *i* would be a slip. The gloss here has 56 = *i* six times.
 
 ## Transcription doubts
 
@@ -88,7 +93,7 @@ The hashes were kept locally, with no outside time stamp. `posthoc.py` writes it
 
 - second independent transcription of T1, T2 and T3, and a new capture of the foot of p. 5 - blocker: workable
 - a calibrated bar and a fuller word list, written and hashed before any new measure - blocker: workable
-- codes 56, 82, 13, 37, 44 and 84 of clave 43, where the gloss and #4703 differ - blocker: open-codes
+- codes 56, 82, 37, 44 and 84 of clave 43, where the gloss and lopezmanzano1916 differ or differed - blocker: open-codes
 
 ## Escalation
 

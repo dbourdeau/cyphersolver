@@ -52,7 +52,7 @@
    },
    "language": "Spanish",
    "pages": 3,
-   "cleartext_in_document": "none",
+   "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
      "none"
@@ -268,7 +268,7 @@
     "who": "agp1p7",
     "role": "key or decipherment used",
     "date": "2026-12-28",
-    "note": "Table of clave 43 in the open PR #4703 (exp. XI/481.5/317), compared with ours: 36 of 41 shared codes agree."
+    "note": "Table of clave 43 in targets/lopezmanzano1916 (PR #4703, exp. XI/481.5/317), compared with ours: 36 of 41 shared codes agree."
    },
    {
     "who": "dudout",
@@ -291,7 +291,7 @@
    {
     "item": "clave 43 codes",
     "blocker": "open-codes",
-    "detail": "56 (i or s), 82 (y or a), 13 (ll or j), 37 (i or o), 44 and 84 (con or e): differ between our gloss and #4703."
+    "detail": "56 (i or s), 82 (y or a), 37 (i or o), 44 and 84 (con or e): differ between our gloss and targets/lopezmanzano1916. 13 = ll is settled by the letters of the time on Tejeda's telegram (XI/481.5/317, p. 157)."
    }
   ],
   "notes": "No image in the repository; the scans are on Memórica México.",
@@ -305,6 +305,7 @@
     "doc": "t0",
     "label": "11 March 1916: Carranza to Millán, march to Veracruz",
     "transcription": "verification/transcription_p05-07_glose.tsv",
+    "decryption": "texts/decryption_t0.txt",
     "reading": "texts/reading_t0.md",
     "translation": "texts/translation_t0.md",
     "language": "es",
@@ -314,12 +315,20 @@
     "holes": 7,
     "cipher_markup": "⟦⟧",
     "summary": "Relations with the United States are very delicate after the Villa incident; march to Veracruz and beat American marines if they try to land. Deciphered at the time between the lines.",
-    "note": "Source of the clave 43 values; not a new reading. 19 of 26 cipher words exact; 7 carry a slip of the copy or of the gloss."
+    "note": "Source of the clave 43 values; not a new reading. 19 of 26 cipher words exact; 7 carry a slip of the copy or of the gloss.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4787 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Deciphered between the lines in 1916; the sentence is whole. 19 of 26 cipher words exact. The images of pp. 5-7 were not opened in the review. No person has checked the reading or the images."
+    }
    },
    {
     "doc": "t1",
     "label": "11 March 1916: the American consul and Wilson's telegram, protest",
     "transcription": "verification/transcription_T1_p14_p10.tsv",
+    "decryption": "texts/decryption_t1.txt",
     "reading": "texts/reading_t1.md",
     "translation": "texts/translation_t1.md",
     "language": "es",
@@ -329,12 +338,20 @@
     "holes": 9,
     "cipher_markup": "⟦⟧",
     "summary": "The American consul showed General Jara a telegram in which President Wilson announced troops crossing the border against Villa; the writer protests against it. 16 of 25 cipher words come out exactly with the merged table; the 9 others carry a slip (e and c confused) mended from the sense.",
-    "note": "Table from the gloss of T0 and #4703 plus values added from T1 itself; the measure is under the bar."
+    "note": "Table from the gloss of T0 and #4703 plus values added from T1 itself; the measure is under the bar.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4787 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "The sense is clear, but only 16 of 25 cipher words come exactly from the table, and part of the table was taken from this text. Page 10 was compared with the scan in the review: apart from the places listed in NOTES.md, no difference. No person has checked the reading or the images."
+    }
    },
    {
     "doc": "t2",
     "label": "March 1916: López Manzano passes on Carranza's order to Millán",
     "transcription": "verification/transcription_T2_p12_p13.tsv",
+    "decryption": "texts/decryption_t2.txt",
     "reading": "texts/reading_t2.md",
     "translation": "texts/translation_t2.md",
     "language": "es",
@@ -344,12 +361,20 @@
     "holes": 4,
     "cipher_markup": "⟦⟧",
     "summary": "Passes on Carranza's order of T0 to Millán, and adds that he proceeds in agreement with Generals Jara and Urquizo. 29 of 33 cipher words exact.",
-    "note": "Disk with four positions found from the numbers; test not blind, under the bar."
+    "note": "Disk with four positions found from the numbers; test not blind, under the bar.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4787 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "The Spanish is whole and repeats T0, which was deciphered at the time. 29 of 33 cipher words exact; the four others have extra or damaged letters. The 149 numbers of p. 12 were compared with the scan: no difference. No person has checked the reading or the images."
+    }
    },
    {
     "doc": "t3",
     "label": "12 March 1916: Campeche to El Carmen, incident with the United States",
     "transcription": "verification/transcription_T3_campeche_p21-23.tsv",
+    "decryption": "texts/decryption_t3.txt",
     "reading": "texts/reading_t3.md",
     "translation": "texts/translation_t3.md",
     "language": "es",
@@ -359,7 +384,14 @@
     "holes": 1,
     "cipher_markup": "⟦⟧",
     "summary": "An international incident with the United States, intervention feared: garrison to be alert, absolute secrecy, no vessel to leave port without permission. 23 of 24 cipher words exact.",
-    "note": "Disk with four positions found from the numbers; test not blind, under the bar."
+    "note": "Disk with four positions found from the numbers; test not blind, under the bar.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4787 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "The Spanish is whole and fits the clear words around it. 23 of 24 cipher words exact. The 84 numbers of p. 21 were compared with the scan: no difference. No person has checked the reading or the images."
+    }
    }
   ]
  }

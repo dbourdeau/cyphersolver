@@ -1,6 +1,6 @@
 # DCXXI.4.424.2, "E." to "W", 24 March [1922]
 
-Status: **decoded, not read** (16 of 16 cipher words clean). Every run has its clear over it in ink, in a hand of the time. An addition to [servin1923](../NOTES.md); no file or count there is changed. Lead 12919.
+Status: **already solved** (deciphered in 1922, on the page; 16 of 16 cipher words clean). Every run has its clear over it in ink, in a hand of the time. An addition to [servin1923](../NOTES.md); no file or count there is changed. Lead 12919.
 
 Two typed pages: [DCXXI.4.424.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/4/424/2/DCXXI.4.424.2.0001.jpg). The year is ours, from its place in the box.
 

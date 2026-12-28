@@ -1,6 +1,6 @@
 # amaya1922: three letters of Arturo A. Amaya, Havana, 1922
 
-Status: **decoded, not read.** The published table gives 14 of 20 cipher words cleanly. Nearly all of them were already written on the letters at the time, so the content was known in 1922. No reader outside this work has graded the texts, and no person has checked them.
+Status: **already solved** (deciphered in 1922, on the page). The published table gives 14 of 20 cipher words cleanly. Nearly all of them were already written on the letters at the time, so the content was known in 1922. No reader outside this work has graded the texts, and no person has checked them.
 
 CEHM-Carso, Mexico City, Fondo DCXXI (Archivo de Félix Díaz). Typed letters in clear; names and key words are in two-figure numbers. From lead 12919.
 

@@ -12,4 +12,4 @@ The nearby clear text: "Здѣсь я пробуду до завтра. [cipher]
 - "паспорт" is the only one of the 1,913 seven-letter words of the word list that fits the pattern.
 - Support from the sense: in image 27 the same writer says "я остался без [паспорт]" (the word is glossed there), and here he mentions unforeseen costs.
 - The table of image 27 gives "?о?д??т" (создает, создают), which makes no sense before "нѣт".
-- The test of the key on these seven groups failed (see NOTES.md); the reading rests on the sense, so it is "read in part".
+- The test of the key on these seven groups failed (see NOTES.md); the reading rests on the sense, so the word is a proposal and is not counted as read.

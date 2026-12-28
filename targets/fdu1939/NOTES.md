@@ -28,6 +28,13 @@ Enigma with three wheels, reflector B, wheels V, II, III from left to right, rin
 
 The same log has seven messages of the afternoon before (frames 493 to 497). The finder broke them first, with the wording of F.T. 1245 in the war diary of the B.d.A. (roll 2948, frame 185) as known plaintext. They have the same wheels and rings and other plugs (AE BZ CP DV FM IT JS KY OR). The search on F.T. 0130/25 did not use that key and came to the same wheels and right ring.
 
+## The later messages of 1 September 1939
+
+[other_messages_1939-09-01.txt](other_messages_1939-09-01.txt) has a second transcription of F.T. 0449/27 and the first ones here of 0512/28, 0703/29, 0852/30, 1042/31, 1110/32 and the start of 1108/33, by Brice Dudout (issue #4655), made without the keys. None is read.
+
+- F.T. 0449/27: 89 of 99 letters agree with the first transcription in `research/hunt_2026-12-22/nara_242c/messages.json`, 17 of 25 groups are the same. Most differences are u/n, q/g, v/r and l/h.
+- In the review both keys (wheels V, II, III, rings A T T, plugs of 31 August or of 1 September) were run over the seven texts at all 17,576 start positions, with a score of single German letters. F.T. 0130/25 stands out at once (0.17, the next -0.08); in the seven no start does and none gives German. Another middle ring or other wheels were not tried here.
+
 ## Test
 
 - Our own simulator gives the finder's output for all eight messages, letter for letter (one letter of F.T. 1227/47 was not logged).

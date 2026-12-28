@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "iisg764-9",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Amsterdam, International Institute of Social History, Partija Socialistov-Revoljucionerov Archives, ARCH01038, inv. 764, image 9",
    "date": "4 March 1910 (Bucharest)",
    "year": 1910,
@@ -176,7 +176,7 @@
    "verdict": "fail",
    "notes": "Share of groups in the key 0.571 (4 of 7), against 0.85 required; control mean 0.080. Not blind: the word had been seen before the criterion was written."
   },
-  "class": "read in part",
+  "class": "not read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Two partial keys rebuilt from the plaintexts written beside the groups of images 17 and 27; the key text itself is not found.",
@@ -190,10 +190,10 @@
    "none"
   ],
   "provenance": "project",
-  "fraction_read": 0.571,
+  "fraction_read": 0,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
-  "fraction_read_source": "image 9: 4 of 7 groups have a value in the table of image 17 (result-v009.txt); the other 3 letters are restored from the word.",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "image 9: 4 of 7 groups have a value in the table of image 17 (result-v009.txt); the other 3 letters are restored from the word, so the one enciphered word is a hole.",
   "gaps": [
    {
     "item": "The key text of the cipher",
@@ -220,12 +220,12 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "ru",
-    "state": "read in part",
+    "state": "decoded, not read",
     "cipher_markup": "**",
-    "read_share": 0.571,
+    "read_share": 0,
     "cipher_words": 1,
-    "holes": 3,
-    "summary": "The writer says there is no passport; he stays until tomorrow and has 45 roubles left to spend."
+    "holes": 1,
+    "summary": "Probably: the writer says there is no passport (3 of the 7 letters are restored); he stays until tomorrow and has 45 roubles left to spend."
    }
   ]
  }

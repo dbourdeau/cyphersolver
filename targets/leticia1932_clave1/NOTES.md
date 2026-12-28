@@ -2,7 +2,7 @@
 
 Status: in progress (maintainer review, 9 Dec 2026, round 28; 17 Dec 2026, PR #2622). No. 143, Pasto No. 17, Tunja No. 359 and,
 since 17 Dec 2026, Of. No. 13 (GARV..2.3.2 ff. 75r-76r) and No. 358 (GARV..2.4.1 f. 46r) are deciphered with the War Ministry's
-Clave No. 1: 233 of 246 cipher words certain (0.947; 231 before 27 Dec 2026), one word under the 95% bar. Still held in progress (17 Dec 2026): the RFC 3161 tokens
+Clave No. 1: 235 of 246 cipher words certain (0.955; 233 before 28 Dec 2026). No. 359 is under the bar (30 of 33). Still held in progress (17 Dec 2026): the RFC 3161 tokens
 of the C02 test are not in the repository, and the readings of the two added telegrams have no second reading of the images.
 Split from `leticia1932` (one key, one entry).
 
@@ -105,6 +105,14 @@ digit changes, and the other groups of the word are read from the key; the slip 
 
 The 01 = 91 cases were left on 17 Dec 2026 as a decision to take; they are now taken by the rule, not by the sheet, whose own
 rule gave them nothing. 231 + 2 = 233 of 246 (0.947).
+
+## The page turn of Of. No. 13 (issue #4789, 28 Dec 2026)
+
+- The "70-" alone at the foot of f. 75r is a catchword: f. 76r starts with 70 again. Without it the key gives *mayor* exactly (86 | 70-60-36-50); with it the word has one *a* too many. The telegram has 678 numbers. The transcription file is hashed and stays as it is, with 679.
+- *colocar* comes exactly from the key (24-12-81-4-45-79-50). A second reader, who saw only the key and the numbers, cut it so too. The earlier {colocarse} {mismo} needed changes in two words.
+- 57-1-47-12-52 gives *esmos*. 47 (m) for 49 (t) gives *estos*. It is the only change of one digit that makes one Spanish word here, and the other four groups are read from the key. The 47 is clear in both copies. *colocaremos* would need a number struck out, which the rule does not allow, and it does not follow *aspiran*.
+- New reading: *aspiran colocar es{t}os mayor precio corriente*, "aspire to place these at a higher current price".
+- Count: Of. No. 13 104 of 109 (0.954); all five texts 235 of 246 (0.955). No. 359 stays under the bar with 30 of 33 (three holes of 33), so the target stays "read in part".
 
 ## Follow-up, 18 Dec 2026: RFC 3161 tokens and second reading (the two points left open after PR #2622)
 

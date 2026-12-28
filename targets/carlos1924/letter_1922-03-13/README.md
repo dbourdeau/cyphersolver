@@ -1,6 +1,6 @@
 # DCXXI.4.406.1, "Ch.", 13 March [1922]
 
-Status: **decoded, not read** (1 of 2 cipher words clean). Both words are also in the margin in a hand of the time. An addition to [carlos1924](../NOTES.md); no file or count there is changed. Lead 12919.
+Status: **already solved** (deciphered in 1922, on the page; 1 of 2 cipher words clean). Both words are also in the margin in a hand of the time. An addition to [carlos1924](../NOTES.md); no file or count there is changed. Lead 12919.
 
 One typed page: [DCXXI.4.406.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/4/406/1/DCXXI.4.406.1.0001.jpg). The year is ours, from its place in the box.
 

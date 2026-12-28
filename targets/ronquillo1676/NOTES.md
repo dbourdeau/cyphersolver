@@ -149,7 +149,9 @@ Counts with `share` of `research/reading_audit/v10_relabel.py`, words read / hol
 
 Only (b) follows the README rule and compares with (a). In (c), R982 shows no hole because guesses count as words
 there and the opening signs M and 491 are not counted: it does not say that the letter is fully read. With M and 491 as
-two holes, (b) is 343 / 15 = 0.958. The words outside the holes were not checked again. `profile.json` is not changed.
+two holes, (b) is 343 / 15 = 0.958. The words outside the holes were not checked again. `profile.json` has 0.958 for
+R982 and 0.971 for R984. R982 stays read in part: ambiguedad, Mequelemburg, todas, tras and holandeses count as read here but
+hang on signs that `keyx.py` does not have; with these five as holes it is 338 / 20 = 0.944.
 
 Still open:
 - 138 and the short group es § (R984); M and 491 (R982).
@@ -202,7 +204,7 @@ DECODE's margin transcription where there is one). 22 Oct 2026: `keyx.py` (key +
 ## Remaining gaps
 
 - R983 f. 1 passage, many holes - blocker: illegible; the margin is faded almost to nothing on the DECODE scan and groups l, c, 1q, L2, pA, 11, 300 are not in the key
-- R982 opening groups and about ten phrase-level holes (12 marks, 27 unread words by the count of 14 Nov 2026); R984 about 11 code groups (M, 491, 36, dul, lop, 188, the al of "los [al]eses", 113, 138, cus, 600) - blocker: no-key-material; no margin on either letter and no gloss that fits these codes in the eighteen margins; [?habra] and [?tenemos] hang on figures (21/31, bc/oc) that two readings of the image did not settle
+- R982 the opening signs M and 491 and thirteen probable words; R984 138, a short group (es §) and thirteen probable words - blocker: no-key-material; no margin on either letter, and M, 491, dul, cop, 95, 113, 138, cus, 600 and can have no gloss in the eighteen margins
 - single uncertain words in R966, R967, R968, R971/R972, R976, R977, R979, R981, R1001 - blocker: illegible; margin faded or blotted at that word and the figures do not settle it
 
 ## Escalation

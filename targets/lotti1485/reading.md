@@ -6,17 +6,17 @@ In the line-by-line section below, `#` marks one unread sign (one per sign, so t
 
 ## Letter (MAP LII, no. 11)
 
-Magnifico Lorenzo. L'amico usato, questa hora che ricevo, mi ha trovato et dice: habiate bene cura a' passi di Romagna, et chome a quelle tore di là pres[..]. [..] debbe p[..]assa[r]e, no[n] con [..] et [..], et torvi qualche cosa, potendo, se non passa a [..]; poco che questo. Et il primo loro intento nomen ducis transitri [..] ignorat; et è stato significato [e]xulibus [..] che in tempore sarà loro decto, che partino di qu[i] n[on] sed civiliter, et che ante eorum festum intromi[tt]entur; et passando dux ille, no' parria grande furto, et qualche poco d[..] tumulto fier[e]t. Oltra questo, li[..] colla armata fussemo insulto circa L[i]vorno, l'Elba et a Porto He[r]cole, quo vos retrahant al[..]. Altro per al presente non; si può per questo amico intendere da quello magiore a quo omnia i[n]telligit, massime perchè le parole essero stato gabbato da noi; et a dir vero lui ha ragione, et sarebbe più utile in qualche modo provedere: solocitero et s[..] [..]e altro le intenderete. Raccomandomi ad V. M.tia, que bene valeat. Die ultimo Julii 1485.
+Magnifico Lorenzo. L'amico usato, questa hora che ricevo, mi ha trovato et dice: habiate bene cura a' passi di Romagna, et chome a quelle torre di là pres[..]. [..] debbe p[..]assa[r]e, no[n] con [..] et [..], et torvi qualche cosa, potendo, se non passa a [..]; poco che questo. Et il primo loro intento nomen ducis transitri [..] ignorat; et è stato significato [e]xulibus [..] che in tempore sarà loro decto, che partino di qu[i] n[on] sed civiliter, et che ante eorum festum intromi[tt]entur; et passando dux ille, no' parria grande furto, et qualche poco d[..] tumulto fier[e]t. Oltra questo, li[..] colla armata fussemo insulto circa L[i]vorno, l'Elba et a Porto He[r]cole, quo vos retrahant al[..]. Altro per al presente non; si può per questo amico intendere da quello magiore a quo omnia i[n]telligit, massime perchè le parole essero stato gabbato da noi; et a dir vero lui ha ragione, et sarebbe più utile in qualche modo provedere: solocitero et s[..] [..]e altro le intenderete. Raccomandomi ad V. M.tia, que bene valeat. Die ultimo Julii 1485.
 
 ## Slip filed with it ("12 bis")
 
-Obsignatis litteris. Convenit me amicus et dixe essere venute nuove [..]. Et ideo celerime providendum esse, che non ve ne fa[..]iate [..]. Se non che questo è povero, si saria transferito da voi. Non vi scordi [..] questo altro [..]: havere etiam optima cura di Pisa.
+Obsignatis litteris. Convenit me amicus et dixe essere venute nuove [..]. Et ideo celerrime providendum esse, che non ve ne facciate [..]. Se non che questo è povero, si saria transferito da voi. Non vi scordi [..] questo altro [..]: havere etiam optima cura di Pisa.
 
 ## d11.L01
 ⟦Mco Lorenzo. l'amico usato questa hora che riceuo mi ha trovato et dice⟧
 
 ## d11.L02
-⟦habiate bene cura a' passi di romagna et chome a quelle tore di la pres⟧
+⟦habiate bene cura a' passi di romagna et chome a quelle torre di la pres⟧
 
 ## d11.L03
 ⟦debbe p[..]assa[r]e no[n] con [..] et [..] et torui qualche cosa potendo se non pa⟧
@@ -52,7 +52,7 @@ Obsignatis litteris. Convenit me amicus et dixe essere venute nuove [..]. Et ide
 ⟦obsignatis litteris. conuenit me amicus et dixe essere uenute nuoue ####### ## #########⟧
 
 ## slip.L2
-⟦## et ideo celerime prouidendum esse che non ue ne fa[..]iate #### Se non⟧
+⟦## et ideo celerrime prouidendum esse che non ue ne facciate #### Se non⟧
 
 ## slip.L3
 ⟦che questo e pouero si saria transferito da uoi non ui scordi [...] questo altro [...] haue⟧

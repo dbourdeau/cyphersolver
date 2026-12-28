@@ -40,7 +40,7 @@ Bernardo Montalvo searched for the starting letters of the rows on each telegram
 - All 676 keys for the two rows in use were tried on each telegram alone. O, K is the best for each of the three: t1 -2.792, t2 -2.479, t3 -2.261.
 - Score of the three with the key: -2.504. Second best key: O, E, -5.311. Best of 2000 shuffled keys: -6.923. Details in [verification/MEASURE.txt](verification/MEASURE.txt).
 - **The same message in another key.** On 6 June Martínez sent a copy of t2 to General González, in the key of martinez1918c (its t1). The two sheets do not put the same words in cipher, so each can be compared with the other: see [PARALLEL.tsv](../martinez1918c/verification/PARALLEL.tsv).
-- **The same rows elsewhere.** The open pull request #4654 gives the rows O, K to a telegram of Martínez of 29 December 1917 to General Pablo González (XI/481.5/76, part 6, PDF p. 13). We saw it on 28 Dec 2026, after our key was found, and did not use it or check it.
+- **The same rows elsewhere.** The rows O, K are also those of [martinez1917_no673](../martinez1917_no673/NOTES.md), a telegram of Martínez of 29 December 1917 to General Pablo González (XI/481.5/76, part 6, PDF p. 13; PR #4654). The contributor saw it on 28 Dec 2026, after this key was found, and did not use it. So Martínez used the same two rows with two officers, five months apart.
 - **A clear telegram of the next day.** PDF p. 149 (folio 134) is a message of Martínez of 6 June, no. 1658, typed all in clear, to Lt. Col. Pablo C. García at Santa Rosalía. It orders "los veinticinco hombres que dejó el Coronel Rodriguez, en la Boquilla" to join him, because the General "que le indiqué" could not arrive in time. The key gives *veinticinco* in t2 and *la boquilla* in t1 and t3.
 - **The press.** *El Pueblo* (Mexico City), 13 June 1918, p. 4, in a letter from Camargo of 8 June, says that Villa held Valle de Zaragoza and that the forces of General Alfredo Rueda Quijano attacked the place for more than six hours. The issue of 18 June, p. 4, also from Camargo, says that the forces of General Ernesto García, which had left Parral to join Rueda Quijano, came near to catching Villa there. The key gives Rueda Quijano and Zaragoza in t1 and t2, and García in t2. The paper does not print the telegrams. It was read after the decipherment (Hemeroteca Nacional Digital de México, pages 558a33037d1ed64f168e8abe and 558a33037d1ed64f168e9004).
 - To repeat it: `python verification/key_test.py quijote.txt` (Python with numpy, a few seconds).
@@ -77,7 +77,7 @@ Bernardo Montalvo searched for the starting letters of the rows on each telegram
 They are weak evidence for the key by themselves. Other sheets give most of the words again: *boquilla* and *resendis* are in t3 with clear numbers, and eight of the nine words of t2 (all but *no*) are in martinez1918c t1, in clear or in its own key, with no doubtful number. *Con* in t3 is not counted here, because 15 and 45 are both c.
 
 ## Limits
-- An AI model read the groups from the scans for the Zenodo record. On 27 Dec 2026 a model of the same family copied the 659 groups again from the scans without opening that transcription. It differed in one: t2, tenth run, group 15, where two figures are typed one over the other (20 for 30); 20 was followed, and it completes *dicho*. That second reader had already seen the Spanish text of the telegrams, so it was not fully blind, and two models of one family can share an error. No person has checked the transcriptions or the readings.
+- An AI model read the groups from the scans for the Zenodo record. On 27 Dec 2026 a model of the same family copied the 659 groups again from the scans without opening that transcription. It differed in one: t2, tenth run, group 15, where two figures are typed one over the other (20 for 30); 20 was followed, and it completes *dicho*. That second reader had already seen the Spanish text of the telegrams, so it was not fully blind, and two models of one family can share an error. No person has checked the transcriptions or the readings. In the review of PR #4803 (28 Dec 2026) an AI agent compared all 439 numbers of t2 (PDF p. 143) with the scan and found no difference; it had the transcription beside it.
 - The sheets are the sender's office copies. No sheet has a decipherment and none was found for them.
 - The rows of the key marked "?" have no number in these telegrams.
 - The persons and places are as the texts give them, and were not looked up beyond the newspaper named under Test.
@@ -87,7 +87,7 @@ They are weak evidence for the key by themselves. Other sheets give most of the 
 - the rows 53-78 and 79-00 - blocker: no-key-material; no number of these rows in the three telegrams
 
 ## Escalation
-- [x] siblings - no other telegram of the Zenodo record is in this key
+- [x] siblings - no other telegram of the Zenodo record is in this key; martinez1917_no673 has the same two rows
 - [x] clear-pages - PDF pp. 131 to 155 were looked through for a clear copy; only the clear telegram of p. 149 was found
 - [x] known-keys - the starting letters O, K are in no other key of the Zenodo record
 - [ ] print - printed works were searched in part (see Prior work)

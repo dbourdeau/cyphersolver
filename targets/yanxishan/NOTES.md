@@ -1,6 +1,6 @@
 # yanxishan: Yan Xishan papers, Academia Historica (Taipei), private four-digit codes
 
-Status: **key only, partial. Class: not read.** Two telegrams carry the plaintext written over their code groups, and from them we paired groups with characters in three private codes (今密, 平密, 備密). A third telegram (116-010108-0478-062, code 真密) is **not read**: the tables cover at most 1 of its 20 groups, which is chance level. Nothing was sent anywhere. No review record and no claim of a first break is made.
+Status: attempted, open (key only, partial; class: not read). Two telegrams carry the plaintext written over their code groups, and from them we paired groups with characters in three private codes (今密, 平密, 備密). A third telegram (116-010108-0478-062, code 真密) is **not read**: the tables cover at most 1 of its 20 groups, which is chance level. Nothing was sent anywhere. No review record and no claim of a first break is made.
 
 ## Documents (Academia Historica, Yan Xishan papers, 116-010108-...)
 - **0725-028**: Li Zongren to Jia Jingde, relayed by Wang Yicheng, 3 pages. Address and closing groups are in the public telegraph code. Wang's cover text is in 今密 (envelope), Li's text in 平密 (body). The file copy 錄存 0178-066 names both codes. The date is not settled: the catalogue and the copy say December 1936, but the item sits in a volume for 1930 and its fighting around Yueyang and Hengyang fits 1930.

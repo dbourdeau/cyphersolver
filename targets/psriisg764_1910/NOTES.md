@@ -1,6 +1,6 @@
-# psriisg764_1910: letters of "Karl" to "Jacques", March-April 1910, fraction cipher: two partial keys, one word read in part
+# psriisg764_1910: letters of "Karl" to "Jacques", March-April 1910, fraction cipher: two partial keys, one word proposed
 
-Status: **key only, partial; read in part (one word).** Image 9 (Bucharest, 4 March 1910): one enciphered word, [п]а[с]по[р]т, read in part by sense after a test that failed. Images 17 and 27: partial keys from texts already known in clear. Prepared 28 Dec 2026 by Brice Dudout, with Claude agents. No person has checked the figures against the images.
+Status: in progress (key only, partial; not read). Image 9 (Bucharest, 4 March 1910): one enciphered word, [п]а[с]по[р]т, proposed from the sense: the table gives four of its seven letters, and the test set in advance failed. Images 17 and 27: partial keys from texts already known in clear. Prepared 28 Dec 2026 by Brice Dudout, with Claude agents. No person has checked the figures against the images.
 
 ## The documents
 
@@ -44,7 +44,7 @@ The criterion (`CRITERION-v2.md`) was hashed before `measure.py` ran: the share 
 
 ## Counts
 
-Enciphered words of image 9: 1 (read in part). Images 17 and 27: plaintext known from the document; no new reading.
+Enciphered words of image 9: 1, not counted as read (three of its seven letters are restored). Images 17 and 27: plaintext known from the document; no new reading.
 
 ## Remaining gaps
 

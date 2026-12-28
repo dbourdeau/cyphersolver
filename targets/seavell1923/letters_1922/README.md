@@ -1,6 +1,6 @@
 # seavell1923/letters_1922: two letters of Luis Lorona, Mexico City, 1922
 
-Status: **decoded, not read** (21 of 23 cipher words clean). Every word is also written in the margin by a hand of the time, so nothing here was unknown in 1922. An addition to [seavell1923](../NOTES.md); no file or count there is changed. Lead 12919.
+Status: **already solved** (deciphered in 1922, on the page; 21 of 23 cipher words clean). Every word is also written in the margin by a hand of the time, so nothing here was unknown in 1922. An addition to [seavell1923](../NOTES.md); no file or count there is changed. Lead 12919.
 
 | Letter | Date | Clean cipher words | State |
 |---|---|---|---|

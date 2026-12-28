@@ -15,8 +15,8 @@ These copies differ from the frozen originals only in paths; the SHA-256 of the 
 
 ## Replay
 ```
-python3 -I -B lancer_mesure_portable.py          # compare with ../consensus-frozen/RESULTATS-4.txt
-mkdir /tmp/out; python3 -I -B construire_portable.py /tmp/out   # rebuilds the consensus tables, byte for byte
+python3 -X utf8 -I -B lancer_mesure_portable.py   # compare with ../consensus-frozen/RESULTATS-4.txt
+mkdir /tmp/out; python3 -X utf8 -I -B construire_portable.py /tmp/out   # rebuilds the consensus tables, byte for byte
 ```
 `inputs/mesure-n1/` and `inputs/mesure-n1n2/` are the test inputs (level 1; levels 1 + 2), as produced by `construire_portable.py`.
 
