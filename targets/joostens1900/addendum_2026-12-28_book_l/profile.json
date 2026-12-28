@@ -1,0 +1,192 @@
+{
+ "schema_version": 1,
+ "target": "joostens1900/addendum_2026-12-28_book_l",
+ "title": "Maurice Joostens (Belgian Minister, Peking) to Jean Jadot (Hankow), 30 May 1900, Book L (PAAA RZ 201/18497, images 533-537, Catalogue #12351)",
+ "documents": [
+  {
+   "id": "img533",
+   "read": "read in part",
+   "shelfmark": "PAAA, RZ 201/18497, images 533-537",
+   "date": "30 May 1900",
+   "year": 1900,
+   "country": "Belgium",
+   "route": "Maurice Joostens, Belgian Minister in Peking, to Jean Jadot, Hankow",
+   "places": {
+    "from": "Beijing",
+    "to": "Wuhan"
+   },
+   "language": "French",
+   "pages": 5,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy found."
+   },
+   "length": {
+    "tokens": 293,
+    "distinct": 227,
+    "unit": "code groups",
+    "measured": true,
+    "file": "decryption_533.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://www.ww1ciphers.com/message/paaa-rz201-18497-img533",
+    "image_quality": "no images",
+    "notes": "George Lasry, The WWI Cipher Repository. Original scans not viewed directly."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "F.-J. Sittler, Dictionnaire abreviatif chiffre (4th ed., 1879), Book L: four-figure units (two figures of renumbered table, two figures of unchanged line) run together in five-figure groups and re-cut after each clear word.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 10,
+  "digit_groups": {
+   "separation": "contiguous"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "The WWI Cipher Repository (George Lasry, December 2026: 33 tables, 167/293 units).",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "transcription",
+   "sibling key",
+   "published reading"
+  ],
+  "attack": "sibling key",
+  "human_role": "Automated cipher-breaking agent run on user request; no human checked the result yet.",
+  "tools": [
+   "Python script"
+  ],
+  "models": [
+   "Gemini"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Loaded George Lasry's 33 baseline Book L table mappings (167/293 units) and harvested 1,265 verified Sittler 1879 entries from upstream repository TSVs (belgium1900_sittler_reading, belgium1900_book_j_nine, joostens1900, knobel1900, figaro1893rmay).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Cross-matched the 53 unknown Book L tables in #12351 against the 1,265 verified Sittler entries by fixed line number and French syntactic context, recovering 10 additional table mappings (08=25, 11=21, 14=63, 34=90, 38=13, 52=41, 54=64, 69=52, 78=94, 97=50) adding 23 verified units.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "5,000-permutation fitted-table bigram control (not a blind test): real score 94 vs null mean 32.304 (std 5.835, max 71), z = 10.57, 0/5,000 exceedances.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Verified mechanical replay via docs/_replay.py --check (233/233 words exact, 190/190 decoded units exact, 0 unmarked differences, 103 open units marked).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "pass",
+   "file": "control.py",
+   "notes": "Fitted-table 5,000-permutation bigram control (not a blind test) and docs/_replay.py --check."
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Sittler 1879 is a printed dictionary; 33 Book L tables were established by George Lasry and 10 additional tables were matched from verified Sittler entries in repository TSVs.",
+  "key_evidence": "190/293 four-digit units decoded (64.8%) across 43 mapped tables; 5,000-permutation fitted-table bigram control gives z = 10.57 with 0/5,000 exceedances.",
+  "contribution": [
+   "key extended or corrected"
+  ],
+  "fraction_read": 0.648,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "decryption_533.txt: 190 of 293 four-digit units decoded.",
+  "verification": [
+   "matched control",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "lasry",
+    "role": "new cipher",
+    "date": "2026-12-26",
+    "source": "https://www.ww1ciphers.com/message/paaa-rz201-18497-img533",
+    "note": "Published transcription, Book L identification, and initial 33-table partial reading (167/293 units)."
+   },
+   {
+    "who": "lasry",
+    "role": "transcription",
+    "source": "https://www.ww1ciphers.com/message/paaa-rz201-18497-img533",
+    "note": "Published four-digit unit transcription and clear words."
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "date": "2026-12-26",
+    "note": "Identified Sittler 1879 for Belgian Legation Book J and compiled verified book_places.tsv entries used here."
+   },
+   {
+    "who": "minimumnz",
+    "role": "key or decipherment used",
+    "date": "2026-12-27",
+    "note": "Parent targets/joostens1900/ Sittler 1879 key.tsv entries used for cross-matching."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "0543 (x4), 8072 (x4), 5838-5847, 8071, 8447, 0544 (19 blank-line units)",
+    "blocker": "open-codes",
+    "detail": "Blank lines at ends of letters in Sittler 1879 used for legation-specific names (0543 contextually Peking, 8072 contextually Tientsin)."
+   },
+   {
+    "item": "0849 (x2), 1151, 3873, 5407, 5421 (x2), 6996 (x2) (9 units in newly mapped tables) and 75 units in 43 remaining unmapped Book L tables",
+    "blocker": "workable",
+    "detail": "Full 100-page Sittler 1879 text layer needed to look up remaining lines and tables without guessing."
+   }
+  ]
+ }
+}
