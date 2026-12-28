@@ -114,3 +114,8 @@ Model reading of the page image (3,000 px); no specialist has checked it. Verdic
 - Arabe 2675, 2682, 2714, 2726, 2727 and 6134: every opening also viewed on contact sheets by two model agents: nothing more. A tiny pair of trees in a dense margin could still be missed, above all in 2682 and 2714.
 - Arabe 2703 was read whole for `targets/arabe2703/`. Arabe 2340, 2676, 2686, 3048, 4609, 6683 and 6805 rest on the detector spots and the earlier readings.
 - Two pictures recut because they clipped trees or letters: Arabe 2340 (feet of the last four trees), Arabe 2714 v. 96 (left edge).
+
+## Two Syriac books (28 Dec 2026)
+Trees that write words, both written up on their own pages; here only the rule. 22 letters in six rows (abgd / hwz / hty / klmn / s'ps / qrst).
+- Paris, BnF Syriaque 173 f. 122r (16th c. or later), `targets/bnfsyr173/`: "Abraham, monk, sinner", 14 trees, plain letters below. Right = words before (hwz = 1), left = place, as Arabe 4609; but the first row has its place strokes on the right and nothing on the left.
+- Jerusalem, St Mark's, SMC 3.7 f. 176b (1724 or later), `targets/smc37trees/`: "Rabban Iliya, son of Amsih, from Mardin", 25 letters, letter values below. The LJS 51 rule (right = row from 1, left = place). One letter without a tree.
