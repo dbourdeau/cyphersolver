@@ -186,6 +186,8 @@ The 14 December 2026 review compared the scans with the mechanical output and Ho
 - Damaged numbers in 14.2648.1, 27.5326.1 and 19.3627.1 - blocker: illegible. A hole in the paper, a very faint form and faint pencil.
 - datos (10.1904.1), deseo and ayudar (19.3627.1), manos (19.3604.1) - blocker: no-key-material. The number gives dato, desear, ayuda and mano; the mark for the ending is not on the sheet.
 
+- Addition, 28 Dec 2026 (issue #4783, tox5tox5): `targets/guadalajara1886` has another edition of this code, the same table with 255 added to every number, with clear texts in the same file. It gives 7614 *doscientos*, and clear texts for 7307 *García de la Cadena* and 6355 *Zacatecas*, which stood above as open or known from context only. 46 values new to this table are in `guadalajara1886/key.tsv`. The frozen key here is not changed.
+
 ## Escalation
 
 - [x] siblings: the contributor searched about 1,170 coded telegrams of the same archive that carry a clear text
