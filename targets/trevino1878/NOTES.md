@@ -30,7 +30,8 @@ The other three, and the test, were added on 23 December. The five of the escala
 
 The senders sign "G. Treviño" and "F. Naranjo" ("C. Gral F. Naranjo" on 9919 f. 25 verso, as the blind copy reads it). Naranjo is General Francisco
 Naranjo: the Archivo del General Porfirio Díaz, vol. XXIX, pp. 33-34, prints his letter to Díaz from Monterrey of 11 April 1878 (searched on 23 Dec 2026,
-`targets/charles1878/NOTES.md`, Escalation); research/hunt_2026-12-23/mexico/held.json calls him "General F. Naranjo".
+`targets/charles1878/NOTES.md`, Escalation); research/hunt_2026-12-23/mexico/held.json calls him "General F. Naranjo". Treviño is
+General G. Treviño (signed "G. Treviño"; taken to be Gerónimo Treviño, not checked here: no source in this folder gives the first name).
 
 ## What they say
 
@@ -40,10 +41,10 @@ Naranjo: the Archivo del General Porfirio Díaz, vol. XXIX, pp. 33-34, prints hi
 - **16 May, Treviño.** He had already given the order the Ministry sends. Colonel Mier at Linares with a column, with General Cuéllar, and Colonel
   Rodríguez with cavalry, are to act against the rebels.
 - **10 June, Treviño.** No money; the officers ask for it every day.
-- **30 April, Naranjo** (added 24-25 Dec). Colonel Mier reports from Linares that Amador has occupied Villa de Méndez with a hundred horse; a force is sent after the rebels.
-- **4 May, Naranjo** (added 24-25 Dec). The Piedras Negras corps and its commander are trusted but unpaid; Colonel Nuncio is warned; Monroy and others head
+- **30 April, Naranjo** (added 24-25 Dec). Colonel Mier reports from Linares that Amador has occupied Villa de Méndez with a hundred horse; a [?force] is sent to [?pursue] the rebels.
+- **4 May, Naranjo** (added 24-25 Dec). The [?Piedras] Negras corps and its commander are trusted but in a bad state because pay is [?late]; Colonel Nuncio is warned; Monroy and others head
   inland; [?the rest] and Amador will draw [?attention] against [?Linares] with three hundred men; the funds from San Luis keep the troops idle.
-- **9 May, Naranjo** (added 24-25 Dec). He waits for the convoy to [?send] [?forces] after the [?rebels] who crossed the Bravo, occupy the [?Sierra] and bring Pedro
+- **9 May, Naranjo** (added 24-25 Dec). He waits for the convoy to [?send] [?forces] [?in] pursuit of the [?rebels] who crossed the Bravo, occupy the [?Sierra] and bring Pedro
   Martínez to heel, "or make this phantom [?jump] out [?once and for all]".
 - **24 May, Treviño** (added 24-25 Dec). Acknowledges the Ministry's telegram about Escobedo and those with him.
 - **21 January 1879, Naranjo** (added 24-25 Dec; found by the trevino1879 pass). Only thirty-two unserviceable horses at Monterrey; the hundred horses will
