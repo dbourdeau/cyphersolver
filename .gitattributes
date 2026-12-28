@@ -17,6 +17,9 @@ targets/nieupoort1655/verification/copy_*.tsv whitespace=-trailing-space
 targets/holbeck1551/second-test-frozen/** -text
 targets/holbeck1551/second-test-frozen/lecteurs/*.txt whitespace=-trailing-space
 
+# ronquillo1676: both readings of the R982 and R984 holes, hashed on 28 December 2026, stay byte for byte
+targets/ronquillo1676/r982-r984-v2-frozen/** -text
+
 # kasuga1904: rule, key, words and score of the 23 December 2026 test stay byte for byte; words.tsv has rows ending in tabs
 targets/kasuga1904/test-frozen/** -text -whitespace
 targets/hop1689/verification/test-frozen/** -text -whitespace
