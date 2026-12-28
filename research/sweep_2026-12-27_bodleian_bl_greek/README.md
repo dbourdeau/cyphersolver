@@ -4,7 +4,7 @@ Notice #4424 (reserved for ajbeling until 26 Jan 2027). Run by AI agents (Claude
 
 ## Result
 
-No new cipher was read. Two rows go to `candidates.json`, both short and probably pen trials. Three bare alphabets go to `key_leads.json`. Two cryptograms that were read in print were checked on the images: both printed readings hold. Ruelle (1913) does not give the Barocci 33 leaf; it is located here.
+No new cipher was read. Two rows go to `candidates.json`, both short and probably pen trials. Three bare alphabets go to `key_leads.json`. Two cryptograms that were read in print were checked on the images: both printed readings hold. Our working notes record that Ruelle (1913) does not give the Barocci 33 leaf (not re-checked); it is located here.
 
 | Shelfmark | What | Result |
 |---|---|---|

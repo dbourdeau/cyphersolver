@@ -9,7 +9,7 @@ with open(lock, 'a+') as f:
     wait = 5 - (time.time() - last)
     if wait > 0: time.sleep(wait)
     try:
-        req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (historical research)'})
+        req = urllib.request.Request(url, headers={'User-Agent': 'cyphersolver-sweep/1.0 (historical research; paced, one request at a time)'})
         data = urllib.request.urlopen(req, timeout=120).read()
         os.makedirs(os.path.dirname(out) or '.', exist_ok=True)
         open(out, 'wb').write(data); rc = 0
