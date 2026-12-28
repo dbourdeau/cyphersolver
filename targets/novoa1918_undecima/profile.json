@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "ahsedena-481-5-143-p23-29",
-      "read": "read",
+      "read": "read in part",
       "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.5/143, PDF pp. 23-29",
       "date": "9 January 1918",
       "year": 1918,
@@ -72,7 +72,7 @@
     ],
     "attack": "ciphertext-only",
     "first_date": "2026-12-28",
-    "last_date": "2026-12-28",
+    "last_date": "2026-12-29",
     "human_role": "Target selection and quality standards; AI agent visually transcribed all 7 pencil sheets, discovered the +10 twin-row +5-shifted alphabetical band structure via Sukhotin vowel-consonant clustering and SA, and ran statistical and mechanical replay controls.",
     "models": [
       "Gemini (Antigravity)"
@@ -113,20 +113,29 @@
       ],
       "what": "Mechanical replay (docs/_replay.py) reproduces all 7 sheets with 0.0% unmarked differences.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Following review (#4747), replaced speculative [para] on bare 33 (P024) with open [...], re-ran docs/_replay.py (198/266 exact cipher words = 74.4%, 68 holes: 67 marked + 1 unread, 0.0% unmarked), and reclassified outcome as read in part (Status: in progress in NOTES.md) with workable transcription/key gaps.",
+      "result": "partial"
     }
   ],
   "outcome": {
-    "class": "read",
+    "class": "read in part",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "All 74/74 distinct codes (1197/1197 tokens = 100%) recovered via +10 twin-row collapse, SA, and the +5-shifted alphabetical grid structure.",
+    "method_basis": "All 74/74 distinct codes (1197/1197 tokens = 100%) mapped via +10 twin-row collapse, SA, and the +5-shifted alphabetical grid structure; 198/266 cipher words (74.4%) replay exact, with 68 holes pending scan re-check.",
     "contribution": [
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 1.0,
+    "fraction_read": 0.744,
     "fraction_read_method": "measured",
-    "fraction_read_source": "All 1197 cipher numbers (74 distinct) mapped across all 7 sheets; 0.0% unmarked differences in replay.json.",
+    "fraction_read_source": "replay.json: 198 of 266 cipher words exact (74.4%); 68 holes (67 marked emendations + 1 unread [...] at bare 33 on P024); 1099/1197 cipher units exact (91.8%); 0.0% unmarked differences.",
     "first_break": true,
     "verification": [
       "statistical test",
@@ -137,7 +146,19 @@
         "who": "agp1p7",
         "role": "solution",
         "date": "2026-12-28",
-        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): 7-sheet transcription from AHSEDENA Memórica scans (exp. XI/481.5/143 pp. 23-29), 'Clave undécima' 3-band +10 twin-row key recovery, reading, translation, control.py, and replay."
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): 7-sheet transcription from AHSEDENA Memórica scans (exp. XI/481.5/143 pp. 23-29), 'Clave undécima' 3-band +10 twin-row key recovery, draft reading, translation, control.py, and replay."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "67 bracketed cipher words across P023-P029 with letter discrepancies against the mechanical key output",
+        "blocker": "workable",
+        "detail": "Re-checking the 7-sheet pencil transcription against the public Memórica scans (AHSEDENA exp. XI/481.5/143, PDF pp. 23-29) can separate LLM transcription misreads from 1918 clerk/transmission slips."
+      },
+      {
+        "item": "1 open slot [...] at bare 33 (key output 'h') on P024 before 'lograr'",
+        "blocker": "workable",
+        "detail": "Bare 33 decodes as 'h' (confirmed in 'habian' on P027) and is left open as [...] pending a scan re-check of P024 for missed or misread digits."
       }
     ],
     "texts": [
@@ -149,9 +170,10 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "es",
-        "state": "read",
+        "state": "read in part",
+        "read_share": 0.744,
         "cipher_words": 266,
-        "holes": 0,
+        "holes": 68,
         "summary": "Gen. G. Novoa reports from Toluca to Gen. Pablo González on arresting officers and civilians involved in a planned barracks uprising in Toluca and Jajalpa (including Gen. Leocadio Parra, Col. Hermógenes Vázquez, and Tenth Brigade officers) and initiating court-martial proceedings."
       }
     ],
