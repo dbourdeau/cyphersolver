@@ -55,7 +55,7 @@ The three passages are too short to test a key by themselves: 117 numbers under 
 - **`beuningen1666`** (Van Beuningen, 1664-1666): same 24-letter alphabet and setting letter, but it counts up from 1. Not interchangeable with this one. **`beuningen1653`** is a different table with fixed values. **`dewitt1833`** is an American code book and has nothing to do with this.
 - **Amsterdam key sheet** (`research/leads.json` 2714, Stadsarchief Amsterdam 292, inv. 156), "Cyffer tot de correspondentie te houden met de Heer Pensionaris Vogelsangh": by the copy recorded there it can be seen online and is a plain substitution (a = 7, b = 6 ...). It is not this cipher. We did not open it again.
 - **In the print.** A search of the machine text of vol. VI for runs of numbers found no other passage of Vogelsangh. The one other run, p. 545, is Ysbrandts, 1666.
-- **In the archive.** More of his numbers in this cipher, with words over them, are in inv. 1555, scans 48, 49, 54, 61 and 67. Inv. 1556, scans 3, 4, 20 and 21 (June and July 1659) have numbers without setting letters; scans 3 and 4 have no words over them. These were not worked on. Inv. 1552, 1553 and 1557 were not looked through.
+- **In the archive.** More of his numbers in this cipher, with words over them, are in inv. 1555, scans 48, 49, 54, 61 and 67. Inv. 1556, scans 3, 4, 20 and 21 (June and July 1659) have numbers without setting letters, in another table (scans 3 and 4: folder `vogelsangh1659jun`); scans 3 and 4 have no words over them. These were not worked on. Inv. 1552, 1553 and 1557 were not looked through.
 
 ## Transcription doubts
 
@@ -65,7 +65,6 @@ The three passages are too short to test a key by themselves: 117 numbers under 
 ## Remaining gaps
 
 - The seven words above - blocker: no-key-material: the original has the slips; only the sense and the decipherments of the time supply the letters.
-- Inv. 1556, scans 3 and 4, June 1659, numbers without setting letters - blocker: not-attempted: seen as thumbnails only.
 - *Brieven aan Johan de Witt* I (Fruin and Japikse, 1919) - blocker: not-attempted: no copy we may open by machine was found; see PRIOR_ART.md.
 
 ## Escalation
