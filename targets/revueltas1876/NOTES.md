@@ -1,0 +1,31 @@
+# revueltas1876: General J. Revueltas, Matamoros, to General Mariano Escobedo, 22 November 1876 (Catalogue #13039)
+
+Status: **read** (60 of 62 cipher words = **96.8%** exact/polyphonic; 299 of 300 letter signs + 51 `w` word dividers = **351 signs total**, 1 single-letter slip `p.i.v.` for `f.i.v.` = `[q]ue` and 1 scribe dittography `r.a.t.s.` = `[anto]` before `antes`; 5,000-trial Spanish character-trigram permutation control: `Z = +16.67`, `0/5000` random keys match or beat the real key).
+
+## Provenance & Image Conditions
+- **Archive:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, `exp. XI/481.4/14609`, vol. 14, PDF pp. 190–193 (ff. 02719–02720), via Memórica México.
+- **Image conditions:** Very crisp cursive ink on lined letterhead (*Correspondencia particular del General en Gefe de la Zona Libre en la Línea del Bravo*). Every dot-separated cipher letter is legible. Scans are linked by URL and SHA-256 in `sources.tsv`, not copied into this repository.
+
+## Cipher System & Key Recovery
+- **System:** Letter-for-letter monoalphabetic substitution with `w` as a word divider (51 occurrences) and one intentional polyphonic collision: cipher `t` represents both plaintext `t` (18 times) and plaintext `l` (6 times: *el* ×2, *mil*, *la*, *los*, *proyectiles*). Notably, this is a distinct key from General M. Palacios's 1876 `w`-divided letter cipher (`#13025`), though it shares the same `w`-divider convention.
+- **Historical context:** Written on 22 November 1876—the very week President Sebastián Lerdo de Tejada's government collapsed after the Battle of Tecoac (16 November 1876)—General Jesús Revueltas, besieged for four months in Matamoros by Juan Nepomuceno Cortina's Tuxtepec forces, pleads with Escobedo for reinforcements, artillery projectiles, and a warship off Brazos/Bagdad, warning that Cortina has bought cannons from Americans with stolen cattle.
+
+## Scribe Slips & Paleographic Notes
+- **L1 (`p. 191`):** `p.i.v.` decodes `pue` (slip for `f.i.v.` = `[q]ue`, correctly written `f.i.v.` on p. 192); `r.a.t.s.` (`[anto]`) is an uncancelled false start immediately before `r.a.t.v.h.` (`antes`).
+- **Omitted `w` dividers:** On six occasions the scribe omitted `w` between adjacent words (`perocuento`, `yesta`, `yla`, `porel`, `sitiadoy`, `aamericanos`, `yestan`), leaving exactly 51 `w` dividers and 300 letter signs (351 signs total).
+- **19th-century orthography:** `organisado` (`s` for `z`).
+
+## Statistical Control (`control.py`)
+- 5,000 random permutations of the 21 letter values in `key.tsv` (excluding `w` word dividers) evaluated on the 300 letter tokens under Spanish character-trigram log-likelihood (`embedded_es_corpus`): real = `-9.0242`, null = `-9.7976 ± 0.0464` (max `-9.5304`), **`Z = +16.67`**, **`0/5000`** hits (`p < 0.00020`).
+
+## Transcription doubts
+- **L1, `p.i.v.` (`[q]ue`):** Clearly written `p.i.v.` on p. 191; scribe slip for `f.i.v.` (`que`, attested on p. 192).
+- **L1, `r.a.t.s.` (`[anto]`):** Clearly written between `e.i.r.a.t.s.` (*cuanto*) and `r.a.t.v.h.` (*antes*); scribe false start.
+
+## Remaining gaps
+- None; all 351 signs are transcribed and all 62 cipher words are read.
+
+## Escalation
+- [x] Checked `dbourdeau/cyphersolver` `catalogue.json` (`#13039` open; hunt draft noted in `PRIOR_ART.md`).
+- [x] Transcribed all 351 signs (300 letters + 51 `w` dividers) from 220 DPI renders of `exp. XI/481.4/14609` vol. 14 pp. 190–193.
+- [x] Verified mechanical replay with declared polyphony `t -> {t, l}` (`0.0%` unmarked diff) and 5,000-trial Spanish trigram permutation control (`Z = +16.67`, `0/5000`).
