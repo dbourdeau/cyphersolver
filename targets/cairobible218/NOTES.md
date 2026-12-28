@@ -48,7 +48,7 @@ The numbers there (7, with the thousand as a word, 300, 20, 3; 10 and 5) have th
 - line 2, signs 6 and 7 - read: 6, 7; checked: image, decode (the name Peter asks for r and s); blocked: the two signs are blurred on the film and similar in shape
 - line 2, sign 8 - read: 2; checked: image, decode (the title asks for l); blocked: a filled blob on the film, 5 is possible by shape
 - line 3, signs 10 and 12 - read: 90, 90; checked: image, decode (Ethiopia asks for y twice; the two signs are alike); blocked: blurred on the film
-- line 2, signs 10-11 and line 3, signs 4 and 6 - read: 300 300, 100, 400, against the letters that the words ask for; checked: image (the signs are clear); taken as the scribe's slips
+- line 2, signs 10-11 and line 3, signs 4 and 6 - read: 300 300, 100, 400, against the letters that the words ask for; checked: image (the signs are clear), decode (the letters they give do not fit the words); taken as the scribe's slips
 
 ## Prior art
 
@@ -62,9 +62,9 @@ The numbers there (7, with the thousand as a word, 300, 20, 3; 10 and 5) have th
 
 ## Escalation
 
-- siblings: the other Ethiopic books in Macomber's inventory of this library were listed; Bible 220 (beginning, ff. 151-158, 169-174 and end) has no cipher. Bible 26, Theology 29 and Theology 84 have short notes in Ge'ez, which were not looked at for this target.
-- clear pages: the Arabic colophon on the page gives the date.
-- known keys: not needed; the table is the order of the letters.
-- print: Macomber read; see Prior art.
-- key rebuild: done; four slips explained.
-- retry: signs compared again at the full size of the film (3016 x 2220).
+- [x] siblings: the other Ethiopic books in Macomber's inventory of this library were listed; Bible 220 (beginning, ff. 151-158, 169-174 and end) has no cipher. Bible 26, Theology 29 and Theology 84 have short notes in Ge'ez, which were not looked at for this target.
+- [x] clear-pages: the Arabic colophon on the page gives the date.
+- [x] known-keys: not needed; the table is the order of the letters.
+- [x] print: Macomber read; see Prior art.
+- [x] key-rebuild: done; four slips explained.
+- [x] retry: signs compared again at the full size of the film (3016 x 2220).
