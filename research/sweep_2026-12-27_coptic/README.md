@@ -76,7 +76,10 @@ Work that became a target is written up in its own folder; this file records the
 16. **Nubia** (DBMNT numbers): the framed signs of 2749 are magical; the wall text from Meinarti, 1226, is unpublished; BM EA82382 has a group (three signs, usual key ⲓⲩϣ) that was not read. Three number-names from Banganarti (3362, 3521, 3920: 141, 735, 172) got no convincing match.
 17. **German libraries**: 65 books, about 864 views. No unread cipher. Weak item: Berlin Hs. or. 10098 f. 114v, five rows of magical letters in a fever charm. Göttingen arab. 113b f. 110v is plain. Not reached (robot checks): Hamburg, Deutsche Digitale Bibliothek, Munich, Gotha, Uppsala; the word search in VOHD XXI for these books was not done.
    **Berlin, do not script:** the robots.txt of content.staatsbibliothek-berlin.de disallows all scripts. The helper noticed this only after about 774 views had been fetched by script. No more script downloads from there: use the viewer by hand or ask the library.
-18. **Very old texts that are not Coptic.** The user also asked for very old texts that are not Coptic. In work on 28 Dec 2026: Heiligenkreuz Cod. 250 f. 168r (catalogue 8753); full photographs at [scriptoria.at](https://www.scriptoria.at/cgi-bin/digi.php?ms=AT3500-250).
+18. **Very old texts that are not Coptic.** The user also asked for very old texts that are not Coptic. Looked at on 28 Dec 2026:
+   - **Heiligenkreuz Cod. 250 f. 168r** (catalogue 8753, about 1160). The end of the three lines, which names Altman, was already read by F.-Y. Wang in issue 2308; the second reading made here agrees but for two details, and the middle stays unread. New: a thin mirrored line above the verses, left out in the printed transcription, ends with dots for vowels ("wen sidaron" by the usual count; its first half is not read). It needs a palaeographer.
+     Photographs: [scriptoria.at](https://www.scriptoria.at/cgi-bin/digi.php?ms=AT3500-250). The site refuses Claude's bot by name; about nine images had been fetched with curl before this was known. Nothing more was fetched.
+   - **Arabic manuscripts of Sinai** (Library of Congress, 308 books): the list was read, no images were fetched, because the image server refuses Claude's bot (see `sweep_2026-12-27_sinai_microfilm`). A good place for a person to look for scribes' names in invented signs.
 
 ## Tested and closed without a reading
 

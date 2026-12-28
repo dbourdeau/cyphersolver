@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "ena4100",
- "title": "Secret-language passage in a Judaeo-Arabic letter from Qus (JTS ENA 4100.7b, PGP 11951)",
+ "title": "Passage in Berber, long taken for a cipher, in a Judaeo-Arabic letter from Qus (JTS ENA 4100.7b, PGP 11951)",
  "documents": [
   {
    "id": "ena4100_7b_recto",
@@ -10,54 +10,52 @@
    "year": 1200,
    "country": "Egypt",
    "route": "Qus -> Fustat (presumed)",
-   "language": "unknown",
+   "language": "Berber (probable)",
    "cleartext_in_document": "separate passages",
    "plaintext": {
     "location": [
      "none"
     ],
-    "source": "No plaintext known; PGP shows no transcription."
+    "source": "The passage is in plain letters; the clear Judaeo-Arabic lines around it show the spelling."
    },
    "length": {
-    "tokens": 32,
-    "distinct": 28,
+    "tokens": 28,
+    "distinct": 25,
     "unit": "mixed",
     "measured": true,
-    "file": "transcription.txt"
+    "file": "words.tsv"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "JTS image via Princeton IIIF, 5428 x 7230 px, read from full-resolution crops on 17 Nov 2026",
-    "corrections": 0,
+    "source": "JTS image via Princeton IIIF, 5428 x 7230 px; transcription_d.txt, adjudicated from two readings of 28 Dec 2026, one of them blind (transcription_blind.md)",
     "image_quality": "good",
-    "notes": "Counts are words (32 words, 28 distinct, about 127 letters). First reading, not reliable: in this hand tav, he and resh, shin and ayin, and resh, dalet and final kaf are not safely separable, and the model could not read the clear lines fluently either. Year 1200 is the catalogue's placeholder for an undated fragment."
-   }
+    "notes": "Counts are words of the passage. The three transcriptions of 17 Nov 2026 (transcription.txt, _b, _c) are superseded. Year 1200 is a placeholder for an undated letter."
+   },
+   "read": "read in part"
   }
  ],
  "system": {
   "types": [
-   "undetermined"
+   "not a cipher"
   ],
-  "summary": "Six lines in ordinary Hebrew letters inside a clear Judaeo-Arabic letter; about 70% of the words begin with alef, and the Arabic article and the particle an appear to stand in clear around replaced content words.",
   "symbol_kind": "letters",
-  "distinct_symbols": "unknown",
+  "distinct_symbols": 18,
   "diacritics": {
    "used": false
   },
   "homophones": {
-   "used": "unknown"
+   "used": false
   },
   "nomenclator": {
-   "present": "unknown"
+   "present": false
   },
   "nulls": {
-   "present": "unknown"
+   "present": false
   },
   "key_order": "not applicable",
   "word_division": "kept",
-  "doubled_letters": "unknown",
-  "sibling_key": "None known; no second fragment in the same system was found in the 15 Nov 2026 sweep.",
-  "notes": "On the first reading lamed, resh and gimel are each near 10% of the letters and tav, shin, pe, tsade, qof are absent or single; this depends on the transcription."
+  "summary": "No cipher: probably Berber written by ear in ordinary Hebrew letters, with gimel for gh as in the writer's Arabic.",
+  "notes": "Listed as a cipher by the Princeton Geniza Project; nearly every word begins with alef because a word that begins with a vowel needs one."
  },
  "conditions": {
   "prior_solution": {
@@ -70,8 +68,8 @@
    "images",
    "cleartext context"
   ],
-  "attack": "ciphertext-only",
-  "human_role": "Gave the catalogue link and asked for a solution; no other intervention.",
+  "attack": "none",
+  "human_role": "Gave the catalogue link and asked for a solution (Nov 2026); set the goal of finding old unread texts (Dec 2026); no other intervention.",
   "tools": [
    "image crops (PIL)",
    "Judaeo-Arabic word list from the Princeton Geniza Project text corpus (pgp-text, 4,443 files, 1.35 M words)",
@@ -79,14 +77,19 @@
    "second independent transcription by a subagent",
    "Tatoeba sentence sets (Kabyle, mixed Berber, Tashelhit, Standard Moroccan Tamazight, Turkish, Italian, Spanish, Hungarian, Finnish, Indonesian, Hausa)",
    "phonetic matcher with shuffled controls (scratch script)",
-   "image processing: red channel divided by a blur"
+   "image processing: red channel divided by a blur",
+   "blind transcription and blind letter sorting by separate agents",
+   "language_test.py (21 language samples, 60 shuffled copies)",
+   "Berber grammars and glossaries (archive.org, Leiden repository)"
   ],
   "models": [
-   "claude-fable-5-2"
+   "claude-fable-5-2",
+   "claude-opus-5-6",
+   "claude-sonnet-5-6"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-11-17",
-  "last_date": "2026-11-17"
+  "last_date": "2026-12-28"
  },
  "solution": [
   {
@@ -239,20 +242,121 @@
    ],
    "what": "Clear lines and verso read by a subagent for context: the addressee is the mother (ולדתי), nobody else is addressed, no goods or messenger are mentioned; the secret stretch follows 'may God bring the reunion near, soon, God willing' and is followed by the complaint that no letter has reached Qus. The verso is a separate Arabic-script note to several people with no key.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Read again from a cleaned image (red channel over a 120-px blur, rotated 4 degrees). The hooked sign is a second form of alef and gimel is another letter, awitn has tav, not he, and awsleg has tsade.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference",
+    "manual reconstruction"
+   ],
+   "what": "Berber again: lines 7b to 12 give a connected sense, with gimel for gh, as the writer spells his Arabic in lines 2 and 15.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "what": "A separate agent transcribed the letter from the image without being told of any language; nearly the same letters.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "plaintext matching"
+   ],
+   "what": "Language test on the blind transcription, in its own word division, against 21 language samples with 60 shuffled copies: Standard Moroccan Tamazight 9 of 20 words, z 3.9; Kabyle 7, z 3.2; mixed Berber 7, z 2.9; best other language Kurdish 4, z 2.5; Arabic and Hebrew 1. (A first run with our word division in line 11 gave 10 of 21, z 4.1.)",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "what": "35 loose signs sorted blind by shape: all ten known alefs and gimels right, the nine doubtful ones as the reading needs; of nine known he and tav signs all five he right and two of four tav; the seven doubtful tavs went with tav.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "literature search",
+   "what": "Words and endings checked by an agent in Berber grammars and glossaries: most attested; objections: masculine \"you\" to the mother, no variety fits every word, no Berber by Jews known before the 19th century, three words not explained.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "The same language test on the 51 clear words of the letter: Arabic 28, z 9.3; Hebrew z 2.6; mixed Berber z 1.0; Standard Moroccan Tamazight z 0.1. The test finds the known language and gives Berber nothing there.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Claims review of the page by a separate reader: 16 corrections, among them who is angry (Abu Mansur, not the son), the spelling argument for tet, and the word division used in the language test.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "method": "not solved",
-  "method_basis": "One day's work from the image alone: three transcriptions and a consensus, scripted word-game and shift tests against a Judaeo-Arabic word list (negative), and a Berber hypothesis that did not survive measurement against control languages.",
+  "class": "not a cipher",
+  "key": "not applicable",
+  "method": "not applicable",
+  "method_basis": "The passage is probably plain Berber in Hebrew letters: recurring Berber endings, a blind transcription that matches Berber word lists well above shuffled copies and above 16 other languages, and the spelling of the clear lines.",
   "contribution": [
-   "none"
+   "transcription",
+   "catalogue correction"
   ],
-  "class": "not read",
-  "fraction_read": 0,
-  "grades": "unknown",
   "verification": [
-   "none"
+   "matched control"
   ],
-  "notes": "In progress, not solved. The Berber identification is not supported: see NOTES.md, fourth pass."
+  "credits": [
+   {
+    "who": "zinger",
+    "role": "pointer",
+    "note": "Noticed the passage (Princeton Geniza Project, PGP 11951)."
+   },
+   {
+    "who": "elbaum",
+    "role": "pointer",
+    "date": "2022",
+    "note": "Described the passage in the Cambridge Genizah blog and saw that nearly all words begin with alef."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "ena4100_7b_recto",
+    "label": "ENA 4100.7b, the whole letter",
+    "transcription": "transcription_d.txt",
+    "reading": "reading.txt",
+    "translation": "translation.txt",
+    "state": "read in part",
+    "language": "ber",
+    "summary": "The son has sent things for the bed and two pillows; a Jew brings them; keep them until he arrives, God willing.",
+    "read_share": 0.79
+   }
+  ],
+  "fraction_read": 0.79,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "words.tsv: 22 of 28 words marked \"fits\"; 3 doubtful, 3 open. All depend on the language being Berber.",
+  "gaps": [
+   {
+    "item": "lines 8-9: adukelt, al-kharqata., adirt",
+    "blocker": "no-key-material",
+    "detail": "Not in the Berber and Arabic dictionaries opened; needs a Berberist."
+   },
+   {
+    "item": "line 11: the short word before yawi",
+    "blocker": "illegible",
+    "detail": "Vav or final nun; the tail of another letter crosses it."
+   }
+  ],
+  "notes": "Probable, not proved. No person who knows Berber or Geniza hands has checked it."
  }
 }
