@@ -1,0 +1,336 @@
+{
+ "schema_version": 1,
+ "target": "nubiannames",
+ "title": "The 24 secret numbers of Dongola and Esna (vault of Archbishop Georgios, d. 1113)",
+ "documents": [
+  {
+   "id": "a",
+   "shelfmark": "Old Dongola (Sudan), monastery on Kom H, burial vault of Archbishop Georgios, west wall; DBMNT 2746, TM 371248",
+   "date": "about 1113 (Georgios died in 1113)",
+   "year": 1113,
+   "country": "Nubia (Sudan)",
+   "route": "none (wall inscription)",
+   "language": "Greek and Coptic names",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "length": {
+    "tokens": 24,
+    "distinct": 24,
+    "unit": "code groups",
+    "measured": true,
+    "file": "signs_only.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "Numbers printed by Łajtar and van der Vliet 2017, no. 5, written back into letters",
+    "image_quality": "fair",
+    "notes": "The photograph in the edition was not transcribed anew."
+   },
+   "read": "read in part",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Nos. 1-8 in Plumley 1982 and the edition of 2017; nos. 9-11 worked out from the names on Nubian wall paintings; the rest not read."
+   }
+  },
+  {
+   "id": "b",
+   "shelfmark": "London, British Library, Or. 7029, ff. 73b-74a",
+   "date": "late 10th century",
+   "year": 990,
+   "country": "Egypt",
+   "route": "none (note in a book)",
+   "language": "Greek and Coptic names",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "length": {
+    "tokens": 26,
+    "distinct": 26,
+    "unit": "code groups",
+    "measured": true,
+    "file": "signs_only_london.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "Budge 1915, pp. 519-520, read from the scan of the book",
+    "image_quality": "good",
+    "notes": "The manuscript was not seen."
+   },
+   "read": "read in part",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "The same names as at Dongola; Budge 1915 gives none."
+   }
+  },
+  {
+   "id": "c",
+   "shelfmark": "Cairo, Coptic Orthodox Patriarchate, Bible 134, f. 104b, film COP 11-16, frame 110",
+   "date": "1 July 1746",
+   "year": 1746,
+   "country": "Egypt",
+   "route": "none (note in a book)",
+   "language": "Greek and Coptic names",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "length": {
+    "tokens": 29,
+    "distinct": 28,
+    "unit": "code groups",
+    "measured": true,
+    "file": "signs_only_cairo.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Internet Archive, COP11-16, n109 (black-and-white film)",
+    "image_quality": "good",
+    "notes": "A second model instance transcribed the page on its own; two letters corrected after it. Probably copied by someone who no longer knew that the groups were numbers; three numbers are cut in two."
+   },
+   "read": "read in part",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "The same names as at Dongola; none on the page."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "other"
+  ],
+  "symbol_kind": "letters",
+  "distinct_symbols": 24,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "summary": "Each number is the sum of the letters of a holy name, Greek and Coptic letters being numbers too.",
+  "notes": "A sum does not fix the name: many names share one number. Order and neighbours decide."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "Plumley 1982: nos. 1-8 (Adonai to Uriel) and Meliton as a possibility for no. 11; followed in the editions of 2010 and 2017. No name for nos. 9, 10 and 12-24 was found in print; Müller 2001 not seen.",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "transcription",
+   "published key",
+   "crib"
+  ],
+  "attack": "published key",
+  "human_role": "Daniel Bourdeau asked for unsolved Coptic ciphertexts; the work was done by Claude.",
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28",
+  "tools": [
+   "Python",
+   "DBMNT",
+   "Kyprianos database of Coptic magical texts"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "literature search",
+   "what": "The four published copies of the series compared; the 2017 index marks 17 of the numbers (456 and nos. 9-24) as of unknown meaning.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "Runs of consecutive words in 355 Coptic magical texts compared with the series, changed vowels allowed. Longest run three, as in shuffled texts.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "crib",
+   "technique": [
+    "crib testing"
+   ],
+   "what": "Names of the Four Living Creatures added up: Meliton gives 1235, Sourouthion 2439, Paramyra 723, one sign away from two copies.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Random lists of 16 numbers: three neighbours fit the three names in 197 of 300,000 (any order, any place). Other groups of names tried are not counted in this.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "crib",
+   "technique": [
+    "crib testing"
+   ],
+   "what": "Agramatan for no. 12: no spelling found gives 721 or 724.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "crib",
+   "technique": [
+    "crib testing"
+   ],
+   "what": "Elders, archangels, apostles, Three Youths and titles tried on nos. 13-24: single hits only (Raguel 612 in two copies), none with a neighbour.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "literature search",
+   "what": "Plumley 1982 searched after the find: he had suggested Meliton for 1235, but not the other creatures.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "access",
+   "what": "A further copy found in a Cairo miscellany of 1746 while searching the films of the Coptic Patriarchate; all 24 places matched to the other copies.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "what": "The numbers as London has them with support from Cairo (no. 15 = 113, 16 = 1724, 2001 and 722 or 1722, 21 = 1731, 22 = 612, 23 = 135) run against 355 Coptic magical texts: no more matches in a row than in shuffled texts.",
+   "result": "failed",
+   "technique": [
+    "crib testing"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read with known key",
+  "first_break": false,
+  "method_basis": "The letter values are the ordinary Greek ones and the principle was known; the new names were found by adding up the names of the Four Living Creatures given in an edition.",
+  "key_evidence": "The names and their order come from Nubian wall paintings and Coptic magical texts, not from the numbers.",
+  "contribution": [
+   "key extended or corrected"
+  ],
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "credits": [
+   {
+    "who": "plumley",
+    "role": "prior solution",
+    "date": "1982",
+    "note": "Read nos. 1-8 and suggested Meliton for 1235."
+   },
+   {
+    "who": "lajtar",
+    "role": "historical research",
+    "date": "2017",
+    "note": "Edition of the vault, with J. van der Vliet; gives the names of the Four Living Creatures and their order."
+   },
+   {
+    "who": "vandervliet",
+    "role": "historical research",
+    "date": "2017",
+    "note": "Edition of the vault, with A. Łajtar."
+   }
+  ],
+  "key_file": "names.tsv",
+  "texts": [
+   {
+    "doc": "a",
+    "label": "Dongola, vault of Georgios, west wall",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.txt",
+    "translation": "translation.txt",
+    "language": "cop",
+    "state": "read in part",
+    "cipher_words": 24,
+    "holes": 13,
+    "read_share": 0.458,
+    "summary": "Four names of God and Christ, four archangels, three of the Four Living Creatures; thirteen numbers are not read.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.6, the session that made the reading; not a person",
+     "date": "2026-12-28",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "The first eight names agree with the printed ones; nos. 9-11 are plausible, not proved."
+    }
+   },
+   {
+    "doc": "b",
+    "label": "London, Or. 7029, the same series",
+    "transcription": "transcription_london.txt",
+    "decryption": "decryption.txt",
+    "language": "cop",
+    "state": "read in part",
+    "cipher_words": 24,
+    "holes": 13,
+    "read_share": 0.458,
+    "summary": "The same names in a sermon on the archangel Michael; this copy has many slips.",
+    "translation": "translation.txt",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.6, the session that made the reading; not a person",
+     "date": "2026-12-28",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "The same series of names as in the Dongola copy; read from the print of 1915."
+    }
+   },
+   {
+    "doc": "c",
+    "label": "Cairo, miscellany of 1746, the same series",
+    "transcription": "transcription_cairo.txt",
+    "decryption": "decryption.txt",
+    "language": "cop",
+    "state": "read in part",
+    "cipher_words": 24,
+    "holes": 13,
+    "read_share": 0.458,
+    "summary": "The same names as protective signs of the archangel Michael; a late copy with many slips.",
+    "translation": "translation.txt",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.6, the session that made the reading; not a person",
+     "date": "2026-12-28",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "The same series of names as in the Dongola copy; read from the film."
+    }
+   }
+  ],
+  "fraction_read": 0.458,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "names.tsv: 11 of 24 numbers have a name.",
+  "gaps": [
+   {
+    "item": "nos. 12-24",
+    "blocker": "no-key-material",
+    "detail": "A sum has many solutions, and no list of names in clear with this order is known."
+   }
+  ]
+ }
+}
