@@ -29,6 +29,18 @@ The alphabet is written out with its letters on n162 and again on n168. The two 
 Many letters come in families told apart by dots or strokes: ب ت ث (circles under a bar), ج ح خ, س ش (strokes down or up), ط ظ, and ر د ذ ز (cross-bars).
 27 of the 28 letters occur in the words; ظ does not.
 
+### The same alphabet in BULAC MS.PERS.93
+
+Paris, BULAC, MS.PERS.93 (archive.org item `MS.PERS.93`) has the alphabet twice more, as a bare table: n215 and the upper half of n250. Pointed out by a sibling session, compared sign by sign on 28 Dec 2026 (by eye, one model).
+**It is the same alphabet: all the signs that can be seen agree in their basic shape.** On n215 ر seems to have two cross-bars and the first ه is blotted and written again; on n250 ی is mostly lost in the fold.
+The tables differ from this volume in small things:
+
+- ذ has two cross-bars and a dot; the key here gives it one. The text here has both forms: two cross-bars in 9 words, mostly without the dot (for example n30, n68, n84, n152). So these are ذ with a lost dot, not a wrong letter. One word (n76 ذهبی) has the dot and is now entered as ذ.
+- ب has a dot above the bar; و is a tall upright with a foot, not a zigzag; خ and غ have the dot above.
+- Only the open form of م is given.
+
+No doubtful word is settled by it. Other texts in MS.PERS.93 are dated 1878, so it need not be older than this copy or independent of a common source. The second alphabet on n250, headed Syriac letters, is a different one. The recipe cipher in that volume is a separate target.
+
 ## How it was read, and the checks
 
 Five model readers took the pages in shares. Each gave the letter of every sign by its shape, the small letter below it, and the word. `words.tsv` holds the result, `build.py` counts it.
@@ -36,9 +48,9 @@ Five model readers took the pages in shares. Each gave the letter of every sign 
 | Check | Result |
 |---|---|
 | Signs that are not in the key | none among the enciphered words; 10 signs are unreadable or blotted |
-| Key against the small letters, n7-n129 | 1,919 of 1,966 agree (97.6%) |
+| Key against the small letters, n7-n129 | 1,920 of 1,966 agree (97.7%) |
 | Words that make sense | 762 of 787 (96.8%): 696 sure, 66 probable |
-| Read words spelled exactly as they should be | 616 of 762 (80.8%); 196 of 3,073 letters differ |
+| Read words spelled exactly as they should be | 617 of 762 (81.0%); 195 of 3,073 letters differ |
 | Second reading of six pages without seeing the first | 209 of 212 signs agree |
 | 1885 lithograph: scans 24, 37 and 38 compared with n39-n41 and n64; scans 9, 27 and 58 looked at | agrees where compared; it repairs four faulty words (below) |
 
@@ -50,6 +62,7 @@ Five model readers took the pages in shares. Each gave the letter of every sign 
 ## Mistakes of the scribe
 
 - Signs of one family are exchanged: س/ش, ر/د/ذ, ج/ح/خ, ض/ص.
+- The د for ذ in this list is mostly a lost dot (see MS.PERS.93 above).
 - ک for م, ل for ن, ی for ه and ث for س or ت also occur.
 - Letters are left out, often at a line end; some are supplied in the margin with a mark like ۲.
 - Four words repaired from the lithograph: n39 l. 14 شحم ک = fat of fish (سمک); n40 l. 11 کبی = of a dog (کلبی); n64 l. 2 ادام حو = sweet almond (بادام حلو); n64 ll. 10-11 کبود = liver (کبد).
