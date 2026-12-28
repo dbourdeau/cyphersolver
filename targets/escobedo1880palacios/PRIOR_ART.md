@@ -1,0 +1,5 @@
+# Prior Art Check — escobedo1880palacios (Catalogue #13040)
+
+- **Catalogue & project draft:** Listed in `dbourdeau/cyphersolver` (`catalogue.json` entry `#13040`) and `research/hunt_2026-12-23/mexico2/held.json`. On 23 December 2026 the project recovered the initial Palacios key from Gen. Mariano Escobedo's contemporary pencil letters under cipher groups on vol. 20 p. 189 and vol. 21 pp. 49–50, reading *Juan Bustamante* and *García* in Letter 1.
+- **Issue #4139 (`warrofua`, CC BY 4.0):** Joshua Farrow (`warrofua`, folded into `held.json` via `#4275`) identified the writer of Letter 1 (vol. 20 pp. 189–192) as **Juan Sustaita**, recovered `VII = v` (with `10 = d`), read the end of L1 as **García Ro[h]es**, and read L3 as **[?C]añedo Vidal** (noting that the first sign of L3 is not like the `8`s of p. 189 so `[?C]` stays probable, and that *Vidal* is confirmed by the following paragraph "Me dijo Vidal").
+- **Literature & registries:** Not in DECODE, Cryptiana (Tomokiyo / Lasry), or Roberto Narváez (*Historia Mexicana* 65/2, 2015, pp. 841–886). No printed edition is known.

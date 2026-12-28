@@ -23,6 +23,18 @@ AI disclosure. Google Gemini models found, transcribed and read these passages a
 - **Reading note:** On `1656-03-15`, W08 (`48,54 = de`) stands directly before W09 (`173 = de Coninck van Denemarcken`), doubling the article `de` because `173` includes `de` in its gloss.
 - **Prior art and clear copies:** Absent from Scheurleer Vols. 1–6, Fruin/Kernkamp/Japikse (`1656-03-15` has only an 8-line summary on *Brieven aan* I p. 328), *Secrete Resolutien* I, Thurloe, Aitzema Vols. 3–4 (Vol. 4 searched via BSB `bsb11055316`), *Urkunden*, Fridericia, and `1.01.02 inv. 11124`. For `1657-12-09`, P. W. Becker (*Samlinger* I, 1847, p. 390 #94) printed a Danish paraphrase misstating `173` as *"mellem Danmark og Sverrige"*. Undigitized `1.01.02 inv. 12586.49`, `inv. 7250–7251`, and 1657 Denmark secret dispatches could not be checked online.
 
+## Supplement of 28 December 2026: the letter of 10/20 February 1656 (`3.01.17 inv. 1532`)
+
+Added by Brice Dudout with Claude agents (one AI reading; no person has checked the manuscript). Nothing in the files above is changed; the new files are in [supplement_2026-12-28/](supplement_2026-12-28/README.md).
+
+- **One more letter, already read in its own time:** Van Beuningen, Copenhagen, "10/20 feb. 1656" (`inv. 1532`, views 11 right to 12 left), signed by him alone and opening "Mijn Heer". Every cipher passage has a clear gloss above the figures, in paler ink and another hand than the body, so we claim no first reading; the letter checks the key of Craig Vander Galien, which was built from other volumes (`inv. 1536-1537`).
+- **Content:** 38 cipher words (145 groups: 129 letter figures, 16 code groups). The Swedish resident tries to harm the understanding between the States General and the King of Denmark; reports from the Netherlands say the States mean to settle with Sweden separately about trade; the Danish Lord Steward of the Realm answers that a year and a half earlier Sweden had tried to make his king renounce the alliance with the States, now proposes that he renounce it on this occasion only, and argues that of old nobody but Denmark and Sweden may keep warships in the Baltic.
+- **Same key:** all 36 letter figures are in `key.tsv` with the same values; the only difference, found twice, is `57` (`g` in the table, `c` in the gloss *oorloch*; a spelling, `g` kept). Codes `144`, `172`, `173`, `185`, `186`, `261` agree.
+- **One code added:** `180 = (de) Sondt`, glossed twice and absent from `key.tsv` (`supplement_2026-12-28/key_additions.tsv`; `key.tsv` is not edited).
+- **Single hashed test:** the rule was hashed before the run (`supplement_2026-12-28/hashed_test/`). Key learned from half of the glossed figures and tested on the other half: 49 of 49 covered figures agree, best of 200 shuffled tables 0.347 (rule: at least 0.85 and at least 0.30 above); 16 test figures are not covered. The published `key.tsv` on all 129 letter figures: 127 of 129 (0.984); best shuffled table 0.209.
+- **Limits:** the transcription is not blind (the glosses and the table were seen first); repeated words can fall on both sides of the split; the second *renuntieren* has a blotted figure (`22` or `23`), read `r`; the clear text around the cipher was read quickly and is to be checked. Prior art: nothing found in this repository; printed editions and `1.01.02` not checked (`supplement_2026-12-28/PRIOR_ART.md`).
+- The folder's count, the state of the letter and any review are left to the maintainers.
+
 ## Checks
 
 - **Blind figure checks:** Pre-key blind locks matched internal blind checks (`Gemini 4 Carbon`) on every figure; Craig Vander Galien's blind eye check confirmed `W01 g10 = 56` and `W04 g02 = 55` on `1656-03-15` as scribal slips and judged `W07 g04` on `1656-04-16` undecidable (stays marked `ges[c]hreuen`).
@@ -57,3 +69,4 @@ AI disclosure. Google Gemini models found, transcribed and read these passages a
 - `reading.md`, `translation.md`: Dutch reading (`⟦...⟧`) and English translation.
 - `replay.py`, `replay.tsv`, `replay.json`, `validation.tsv`: mechanical replay and token pairs.
 - `PRIOR_ART.md`, `profile.json`: prior-art audit and structured record.
+- `supplement_2026-12-28/`: the letter of 10/20 February 1656 (`inv. 1532`): transcription, decryption, reading, translation, added key code, hashed test.

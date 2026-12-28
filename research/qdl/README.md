@@ -107,7 +107,7 @@ Persian search terms; Mss Eur F126 (Pelly papers) beyond the one decoded 1875 te
 Run from a Claude in Chrome tab already past the Cloudflare check (the built-in browser pane stays on the check and
 may not be used here). Same-origin `fetch()` of `/en/search/site/<query>`, 2 workers, 0.5 s apart.
 
-- **There is no Arabic-script search.** `/ar/search/site/...` returns 404, and Arabic terms (شفرة, رمز, مشفر) return
+- **There is no Arabic-script search** (corrected 28 Dec 2026: the Arabic interface, `/العربية/search/site/...`, does search the translated descriptions; see `../sweep_2026-12-28_qdl_arabic_cipherlang/`). `/ar/search/site/...` returns 404, and Arabic terms (شفرة, رمز, مشفر) return
   "no results" on `/en`. Transliterated terms (mu'amma, ta'miya, 'ilm al-jafr, cryptology, encryption) return 0 or
   noise: QDL text search covers English catalogue text and typed English page OCR only. Arabic-script ciphers can be
   found here only through English descriptions.

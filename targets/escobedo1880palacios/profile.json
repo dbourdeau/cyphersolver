@@ -1,0 +1,239 @@
+{
+ "schema_version": 1,
+ "target": "escobedo1880palacios",
+ "title": "Letters in the \"Cifra Palacios\" to General Mariano Escobedo in New York, July to August 1880 (catalogue 13040)",
+ "documents": [
+  {
+   "id": "13040",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/14609, vol. 20, PDF pp. 189-192 (ff. 03913-03914); vol. 21, PDF pp. 49-50 (f. 04027)",
+   "year": 1880,
+   "date": "1880-07-27/1880-08-14",
+   "country": "Mexico",
+   "route": "Juan Sustaita; Y. J. Monroy (Mexico City) -> Gen. Mariano Escobedo (New York)",
+   "places": {
+    "from": "Mexico City",
+    "to": "New York"
+   },
+   "language": "Spanish",
+   "pages": 6,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Partial contemporary pencil glosses by Gen. Mariano Escobedo under cipher words on vol. 20 p. 189 and vol. 21 pp. 49-50."
+   },
+   "length": {
+    "tokens": 110,
+    "distinct": 30,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Directly transcribed from 220 DPI renders and zoomed crops of AHSEDENA XI/481.4/14609 vol. 20 pp. 189-192 and vol. 21 pp. 49-50.",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Mixed-symbol homophonic substitution ('Cifra Palacios') using Arabic numerals (1..42), lowercase letters, Roman numerals (VI, VII), and '!' for single letters in proper names and phrases.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 30,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "before attempt",
+   "used": true,
+   "where": "Gen. Mariano Escobedo penciled partial letters under cipher groups on vol. 20 p. 189 and vol. 21 pp. 49-50; project draft in research/hunt_2026-12-23/mexico2/held.json (23 Dec 2026, catalogue #13040); Joshua Farrow (warrofua, issue #4139, CC BY 4.0, folded via #4275) identified writer Juan Sustaita, VII=v, 10=d, Garcia Ro[h]es, and [?C]anedo Vidal."
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival transcription and verification; AI collaborator (Gemini) downloaded AHSEDENA XI/481.4/14609 vols. 20-21, transcribed all 110 cipher tokens across 9 passages, assembled the 29-symbol Cifra Palacios key incorporating Escobedo's pencil glosses and warrofua's issue #4139 values (VII=v, 10=d), and ran replay and 5,000-trial permutation controls.",
+  "models": [
+   "Gemini"
+  ],
+  "tools": [
+   "targets/escobedo1880palacios/replay.py",
+   "targets/escobedo1880palacios/control.py"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "access",
+   "what": "Downloaded AHSEDENA XI/481.4/14609 vol. 20 (pp. 189-192) and vol. 21 (pp. 49-50) from Memórica México and recorded URLs and SHA-256 hashes in sources.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "plaintext matching",
+    "repeat/pattern analysis"
+   ],
+   "what": "Transcribed 110 cipher tokens across 9 passages and reconstructed 26 mapped symbols of Cifra Palacios from Escobedo's pencil glosses and 1880 historical context.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Applied Joshua Farrow's (warrofua, issue #4139, CC BY 4.0) findings: VII=v, 10=d, clear ñ, writer Juan Sustaita, L1 ending Gar[c]ía Ro[h]es, and L3 [?C]añedo Vidal (28/30 symbols, 108/110 tokens mapped = 98.2%; 10/17 words exact = 58.8%, 7 holes).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Verified mechanical replay (0.0% unmarked diff) and 5,000-trial Spanish trigram permutation control on 108 mapped tokens (Z = +7.81, 0/5000).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Review by an AI agent for the maintainers: vol. 20 pp. 189-190 looked at again. The last sign of L3 is the C with a dot that opens L1, not 6. So C = l (from Vidal), as Joshua Farrow wrote in issue #4139; 109 of 110 signs have a value. Control run again: Z = +8.04, 0/5000.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "first_break": false,
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "29 of 30 symbols of Cifra Palacios have a value, from Escobedo's contemporary pencil glosses and Joshua Farrow's (warrofua, issue #4139) findings (109/110 tokens mapped = 99.1%, 10/17 cipher words exact = 58.8%, 7 holes); 5,000-trial permutation control yields Z = +8.04 (0/5000).",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-23",
+    "note": "Catalogue entry #13040 and initial draft from Escobedo's pencil letters in research/hunt_2026-12-23/mexico2/held.json"
+   },
+   {
+    "who": "warrofua",
+    "role": "key corrected",
+    "date": "2026-12-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4139",
+    "note": "Joshua Farrow (CC BY 4.0): identified Letter 1 writer Juan Sustaita, VII=v, 10=d, C (with a dot)=l, L1 ending García Ro[h]es, and L3 [?C]añedo Vidal (folded into held.json via #4275)"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "date": "2026-12-28",
+    "note": "Full transcription of the 6 catalogue pages, Cifra Palacios key table, Spanish reading, English translation, replay, and 5,000-trial control, with Gemini"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-23",
+    "source": "research/hunt_2026-12-23/mexico2/held.json",
+    "note": "Key begun from Escobedo's pencil letters; read Juan Bustamante and García in the first letter."
+   }
+  ],
+  "fraction_read": 0.5882,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "10 of 17 cipher words exact (Juan Bustamante, Vidal, Palacios los, con Raigosa, Palacios, Treviño, Cepeda); 7 holes under README Conventions (unread front of L1 lenardpavasv, Gar[c]ía, Ro[h]es, probable [?C]añedo, Garc[í]a, Cade[n][a], arreg[l]ado); 109/110 tokens mapped (99.1%).",
+  "verification": [
+   "key confirms",
+   "statistical test",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "model": "5,000-trial Spanish character-trigram permutation control (control.py)",
+   "file": "decryption.txt",
+   "tokens": 109,
+   "types": 29,
+   "tokens_per_type": 3.76,
+   "score": -9.2637,
+   "nulls": {
+    "permutation": {
+     "n": 5000,
+     "mean": -9.7345,
+     "sd": 0.0585,
+     "max": -9.4626,
+     "z": 8.04,
+     "p": 0.0
+    }
+   },
+   "verdict": "pass",
+   "notes": "5,000 random permutations of the 29 mapped values in key.tsv on #13040 (embedded_es_corpus): Z = +8.04, 0/5000."
+  },
+  "key_evidence": "Escobedo's pencil glosses, warrofua's issue #4139 findings (Vidal confirmed by 'Me dijo Vidal' on p. 190), and 1880 political context confirm Juan Bustamante, Vidal, García Cadena, Palacios, Raigosa, Treviño, and Cepeda.",
+  "gaps": [
+   {
+    "item": "L1 opening (lenardpavasv) and the sign h in Ro[h]es (vol. 20 p. 189)",
+    "blocker": "no-key-material",
+    "detail": "The first 12 signs of L1 have values but do not give words; h occurs once without a pencil gloss."
+   },
+   {
+    "item": "Probable initial [?C] in [?C]añedo (L3, vol. 20 p. 190) and 3 scribe slips in Letter 2",
+    "blocker": "no-key-material",
+    "detail": "First sign of L3 stays probable per warrofua (issue #4139); Letter 2 has 3 marked clerk slips (Garc[í]a, Cade[n][a], arreg[l]ado)."
+   }
+  ],
+  "provenance": "contributed",
+  "texts": [
+   {
+    "doc": "13040",
+    "label": "Catalogue 13040 · 1880-07-27 & 1880-08-14 · Sustaita & Monroy (Mexico City) -> Gen. M. Escobedo (New York)",
+    "state": "read in part",
+    "language": "es",
+    "transcription": [
+     "transcription.txt"
+    ],
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "Letters in 'Cifra Palacios' to exiled Gen. Mariano Escobedo in New York reporting Don Juan Bustamante's letters, betrayal by García Ro[h]es, introduction to [?C]añedo and Vidal, and plotting by García de la Cadena, Palacios, Raigosa, Treviño, and Cepeda after the 1880 election.",
+    "cipher_words": 17,
+    "holes": 7,
+    "read_share": 0.5882,
+    "floor_used": false,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4706 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Decrypted again with key.tsv and compared with the scans of vol. 20 pp. 189-190: one sign corrected (last sign of L3). Vol. 21 not compared. The second letter reads; the beginning of L1 and the names García Ro[h]es and [?C]añedo in the first letter are open or have a corrected sign."
+    }
+   }
+  ]
+ }
+}

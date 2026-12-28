@@ -1,0 +1,205 @@
+{
+ "schema_version": 1,
+ "target": "alcanices1580",
+ "title": "The Marquis of Alcañices, Rome, to Philip II, autumn 1580 (BNE MSS/18181, ff. 36-39)",
+ "documents": [
+  {
+   "id": "letter",
+   "read": "read",
+   "shelfmark": "Madrid, Biblioteca Nacional de España, MSS/18181, ff. 36v and 38r",
+   "date": "3 October 1580 (endorsement)",
+   "year": 1580,
+   "country": "Italy",
+   "route": "Álvaro de Borja, Marquis of Alcañices -> Philip II",
+   "places": {
+    "from": "Rome",
+    "to": "Badajoz"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 705,
+    "distinct": 175,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://bnedigital.bne.es/bd/es/viewer?id=832ffed6-ebf2-4973-a27b-f1d34f5f0153&page=41",
+    "image_quality": "good",
+    "notes": "One reader (a model), before the decipherment of the time was read. Not compared with the scan in the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "A number for the first consonant, a mark after it for the vowel, a mark above for the last consonant; numbers alone are vowels; word signs with a raised cross or letters.",
+  "symbol_kind": "digits and letters",
+  "word_division": "none",
+  "distinct_symbols": 175,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "places",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Decipherment of the time on a loose sheet, ff. 37r-37v.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Carlos Ortega directed the work and posted it (issue #4779); no person has checked the signs.",
+  "models": [
+   "Claude"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "705 cipher groups copied, then the decipherment of the time.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "sibling key",
+   "what": "The contributor's key of a letter from Rome of 1573: 0.074 of the letters, shuffled tables 0.085.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Parts of the groups set against the decipherment by a program (alignment by repeated estimates).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Contributor: key from three paragraphs gives 0.595 of the letters of the fourth; shuffled parts 0.165 at the 99th percentile; threshold 0.562 saved first.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Review: key table built again from the edition and run over the signs: 298 of 408 words of the decipherment exact, 1,367 of 1,560 letters. The scan was not opened.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "first_break": false,
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Decipherment of the time on a loose sheet in the same letter (ff. 37r-37v).",
+  "key_file": "key.tsv",
+  "key_evidence": "A key from three paragraphs gives 0.595 of the letters of the fourth, shuffled parts 0.165 (contributor). 19 of 175 groups have no value.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "fraction_read": 0.985,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 402 of the 408 words of the decipherment of the time are legible and sure.",
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "not applicable",
+   "notes": "The text is known from the time; the contributor's held-out test is in NOTES.md and was not made again."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "coforfe",
+    "role": "new cipher",
+    "date": "2026-12-28",
+    "note": "The letter, both transcriptions, the key and the test, with Claude; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4779"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Decipherment of the time, ff. 37r-37v.",
+    "source": "https://bnedigital.bne.es/bd/es/viewer?id=832ffed6-ebf2-4973-a27b-f1d34f5f0153&page=41"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "19 groups without a value",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "six words of the decipherment of the time",
+    "blocker": "illegible"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "letter",
+    "label": "Alcañices to Philip II, Rome, 1580",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## Alcañices to Philip II, Rome, 1580",
+    "translation": "translation.md",
+    "cipher_words": 408,
+    "holes": 6,
+    "read_share": 0.985,
+    "floor_used": false,
+    "summary": "The legate, a proposal of the Dean of Calahorra, and the Pope's answer about an expedition to England now that Philip II is King of Portugal.",
+    "note": "The words are those of the decipherment of the time. The key alone gives 298 of the 408 words exactly.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4779 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Connected Spanish; the key output follows it from beginning to end. The scan was not opened."
+    }
+   }
+  ]
+ }
+}

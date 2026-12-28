@@ -9,4 +9,4 @@ Words in cipher in the original are in italics.
 [for] *Europe* next *Saturday*; if I do not *receive it* tomorrow, I *shall leave* on *Wednesday*. Point out to him
 in suitable form the reasons of justice and expediency of *immediate recognition*. Delabarra."
 
-No holes. "Bryan" rests on a marked repair (rr for y); "next" (próximo) rests on a key value taken from this word.
+No holes. "Bryan" rests on a marked repair (rr for y, as in mayor in the Pereyra telegram of 28 July 1913); "next" (próximo) rests on a key value taken from this word.

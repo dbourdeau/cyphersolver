@@ -1,0 +1,161 @@
+{
+ "schema_version": 1,
+ "target": "gonzalez1919_tabasco",
+ "title": "Tacubaya to General Pablo González, \"Clave Tabasco\", 7 March 1919: an escort for a train of explosives",
+ "documents": [
+  {
+   "id": "185 pp. 29-30",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/185, PDF pp. 29-30",
+   "date": "7 March 1919",
+   "year": 1919,
+   "country": "Mexico",
+   "route": "Tacubaya -> Mexico",
+   "places": {
+    "from": "Tacubaya",
+    "to": "Mexico"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 98,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_185.pdf#page=29",
+    "image_quality": "fair",
+    "notes": "Copied by the contributor's agent; compared with the scan by an AI agent in the review: no difference. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-digit numbers for letters: three rows (a to i, l to r, s to z) with two first figures each, the letters mixed inside the row.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 33,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found by the contributor in the project, in Bernardo Montalvo’s index (Zenodo 10.5281/zenodo.25595075, version 4) or on the web. Printed editions were not searched.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Tarruck Wheeler directed the work and posted it; the model copied and read the sheets.",
+  "models": [
+   "Claude (Anthropic)"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis",
+    "language-model scoring"
+   ],
+   "what": "Contributor: the first words were read by hand; then a solver looked for a table of this type (rows picked by the first figure, a run of the alphabet in each row, mixed inside), scored on Spanish six-letter sequences with the clear words left in place. It gave the same table on 95 numbers, without three doubtful ones.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Contributor (not made again): on the numbers shuffled four times the solver never gave Spanish (591 to 609 below zero, against 512).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Review by an AI agent: the key was run over the transcription by script, 21 of 23 cipher words come from it. All numbers compared with the scan (PDF pp. 29-30): no difference. The first number of the second sheet looks like 72.",
+   "result": "worked"
+  },
+  {"date": "2026-12-28", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 96 tokens, 31 types, es-modern order 4: reading -2.358 per letter; random keys -6.133 (z 6.9); key annealed onto shuffled ciphertext best -2.87 (mean -2.995, z 5.5); annealer on the real text -2.436. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-28", "model": "es-modern", "file": "validation.tsv", "tokens": 96, "types": 31, "tokens_per_type": 3.1, "score": -2.358, "nulls": {"random keys": {"n": 200, "mean": -6.133, "sd": 0.55, "max": -4.759, "z": 6.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.995, "sd": 0.116, "max": -2.87, "z": 5.5, "p": 0.1429}}, "power": -2.436, "verdict": "pass", "notes": "claimed per-occurrence score -2.358; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached -2.436"}, 
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "the first words were read by hand; then a solver looked for a table of this type (rows picked by the first figure, a run of the alphabet in each row, mixed inside), scored on Spanish six-letter sequences with the clear words left in place. It gave the same table on 95 numbers, without three doubtful ones.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.913,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "replay.json: 21 of 23 cipher words.",
+  "verification": ["key confirms", "historical consistency", "statistical test"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "new cipher with solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4751",
+    "note": "The telegram, the transcription, the key and the reading. With Claude (Anthropic); CC BY 4.0."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "185 pp. 29-30",
+    "label": "7 March 1919, Tacubaya to González, no. 2509",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 7 March 1919, Tacubaya to González, no. 2509",
+    "translation": "translation.md",
+    "summary": "The Oliver American Trading Co. asks for 25 men and an officer to guard a train with three cars of explosives from Piedras Negras to Pachuca and El Oro.",
+    "cipher_words": 23,
+    "holes": 2,
+    "read_share": 0.913,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4751 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Read in Spanish: clear and cipher together. 21 of 23 cipher words are given by the key. The day fits: 10 March 1919 was a Monday. Compared with the scan by an AI agent. No person has checked it."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked."
+ }
+}

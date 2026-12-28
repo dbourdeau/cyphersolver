@@ -19,7 +19,8 @@ DLI.12.2267.1 ([form](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/12/22
 
 - The values of 2267 agree at all 21 places where they occur. The four values added by the rule agree at 10 of 11; the exception is 75 for the first s of *servicio*, where 78 would be right.
 - 13 new values: 74 is g, 16 is v (twice), 11 l, 14 d, 32 i, 63 and 65 o, 67 ll, 73 and 83 p, 78 and 88 s, 84 j. All but g and j follow the last-digit rule (Brice Dudout's review of the issue listed them); 32 adds a ten to the first row. 74 = g and 84 = j do not agree with each other, so the last digit 4 does not give one letter in the third row.
-- 17 for r in *tratar* is not in key.tsv. It is probably 71 with its figures exchanged.
+- 17 for r in *tratar* is not in key.tsv. It may be a real value, or 71 with its figures exchanged (Tarruck Wheeler, #4636); one place does not decide it.
+- The clear copy is not word for word: it has "para esta capital" where the cipher has "a esta capital", and adds "desde luego" (Tarruck Wheeler, #4636).
 - 26 as v now has the support of 16.
 
 ## The message it answers

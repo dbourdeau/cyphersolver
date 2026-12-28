@@ -1,0 +1,253 @@
+{
+ "schema_version": 1,
+ "target": "fdu1939",
+ "title": "Order of the F.d.U. to U 14 and U 18, naval Enigma, 1 September 1939",
+ "documents": [
+  {
+   "id": "F.T. 0130/25",
+   "read": "read in part",
+   "shelfmark": "NARA, RG 242, T1022, roll 2947, frame 230 (PG/48524), F.T. 0130/25",
+   "date": "1 September 1939",
+   "year": 1939,
+   "country": "Germany",
+   "route": "F.d.U. (Leader of Submarines) -> U 14, U 18; logged by the Schleswig-Holstein, Danzig",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ],
+    "source": "War diary of U 14, first patrol, 1 September 1939, 0210 (uboot-archiv.de transcription, http://www.uboot-archiv.de/ubootwiki/index.php/KTB_U_14_-_1._Unternehmung_Seite_4): quotes the order in clear"
+   },
+   "length": {
+    "tokens": 168,
+    "distinct": 26,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "NARA master scans, by the finder; first transcription in research/hunt_2026-12-22/nara_242c/messages.json",
+    "corrections": 26,
+    "image_quality": "fair",
+    "notes": "Log in German script. 26 letters differ from our first transcription, 4 of them settled after the key was known."
+   }
+  },
+  {
+   "id": "F.T. 0449/27",
+   "read": "not read",
+   "shelfmark": "NARA, RG 242, T1022, roll 2947, frame 231 (PG/48524), F.T. 0449/27",
+   "date": "1 September 1939",
+   "year": 1939,
+   "country": "Germany",
+   "route": "unknown -> unknown; logged by the Schleswig-Holstein, Danzig",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear text known."
+   },
+   "length": {
+    "tokens": 84,
+    "distinct": 25,
+    "unit": "letters",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "NARA master scans, by the finder; first transcription in research/hunt_2026-12-22/nara_242c/messages.json",
+    "corrections": 0,
+    "image_quality": "fair",
+    "notes": "Read from the image; doubtful letters listed in messages.json."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Naval Enigma (Funkschlüssel M): wheels V II III, reflector B, rings ATT, eleven plugs, one start position per message.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true,
+   "count": 2
+  },
+  "key_order": "not applicable",
+  "word_division": "none",
+  "doubled_letters": "written twice",
+  "notes": "X is a stop, K a comma, figures are spelled out, the last letter of an abbreviation is sent three times. ED at the end fills the group."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "War diary of U 14, first patrol, 1 September 1939, 0210 (uboot-archiv.de transcription, http://www.uboot-archiv.de/ubootwiki/index.php/KTB_U_14_-_1._Unternehmung_Seite_4): quotes the order in clear. The key and the link to this log were not known.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Bryce Adams directed the work and checked it.",
+  "tools": [
+   "Enigma solver for short messages in Blood v0.0.25 (not public)",
+   "standalone Python Enigma M3 of the finder",
+   "decode.py"
+  ],
+  "models": [
+   "Amp (Anthropic Claude)",
+   "Antigravity (Gemini)"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "hill climbing"
+   ],
+   "what": "Seven messages of 31 August 1939 in the same log: key found with the wording of F.T. 1245 in the war diary of the B.d.A. Wheels V II III, rings ATT, nine plugs.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "hill climbing",
+    "language-model scoring"
+   ],
+   "what": "F.T. 0130/25 alone: 60 orders of wheels I to V, all rotor states without a step of the left wheel, plugs by hill climbing. V II III came first, with the right ring of 31 August. Plug FY added by hand; middle ring from 31 August.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "key matching",
+    "exhaustive search"
+   ],
+   "what": "F.T. 0449/27 and four later messages: both plugboards with all 336 wheel orders, and blind searches. No German.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Review: own simulator gives the same output for all eight messages. All 17,576 start positions by index of coincidence: VUK first (0.0569), next 0.0469.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Wheels, right ring, start and plugs found from the letters of F.T. 0130/25; the middle ring from the messages of 31 August, whose key came from known plaintext.",
+  "key_file": "key.tsv",
+  "key_evidence": "143 of 168 letters give German; the sense agrees with the clear text in the war diary of U 14, found afterwards; seven messages of the day before have the same wheels and rings.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "key confirms",
+   "matched control",
+   "historical consistency"
+  ],
+  "fraction_read": 0.6286,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 22 words straight from the key, of 35 (30 in words.tsv and 5 holes). F.T. 0449/27 is not counted.",
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "not applicable",
+   "notes": "A machine cipher: the substitution test of docs/_validate.py does not apply. decode.py --control ranks all start positions instead."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "solution",
+    "date": "2026-12-28",
+    "note": "Key from the ciphertext alone, reading and translation; seven supporting messages of 31 August. With Amp (Claude) and Antigravity (Gemini); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4655"
+   },
+   {
+    "who": "bryceadams",
+    "role": "transcription",
+    "date": "2026-12-28",
+    "note": "26 letters corrected from the master scan. CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4655"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "Catalogue 12040 and the first transcription."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "8 words with mended letters (F.T. 0130/25)",
+    "blocker": "no-key-material",
+    "detail": "Wrong letters in the log; no second copy known."
+   },
+   {
+    "item": "number of the second boat, RYQ, ZIW, IRAD (F.T. 0130/25)",
+    "blocker": "no-key-material",
+    "detail": "The war diary gives U 18; the letters do not."
+   },
+   {
+    "item": "F.T. 0449/27, 84 letters",
+    "blocker": "workable",
+    "detail": "Not read with either plugboard; blind searches found nothing yet."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "F.T. 0130/25",
+    "label": "F.T. 0130/25, logged 0203",
+    "state": "read in part",
+    "language": "de",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## F.T. 0130/25, logged 0203",
+    "translation": "translation.md",
+    "cipher_words": 35,
+    "holes": 13,
+    "read_share": 0.6286,
+    "floor_used": false,
+    "summary": "U 14 and probably U 18 are told not to come further south than 55 degrees 18 minutes North from their waiting positions in squares 2344 and 2144.",
+    "note": "22 of 35 words straight from the key; 8 with mended letters, 5 holes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4655 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Naval German, checked with a second simulator: 22 of 35 words come whole from the key, 8 have one or two wrong letters in the log, 5 are holes. One order, whose sense agrees with the clear text in the war diary of U 14. No person has checked it."
+    }
+   }
+  ]
+ }
+}

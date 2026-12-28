@@ -1,0 +1,11 @@
+# Pre-1990 32-letter Ukrainian alphabet (no ґ; ь at position 31) with 7-digit repeating Gronsfeld shift derived from document date 21.8.1945 -> [2, 1, 8, 1, 9, 4, 5]
+# Decryption: P[i] = ALPH[(index(C[i]) - K[(i + offset) mod 7]) mod 32]
+# Typewriter glyph 'э' represents Ukrainian 'є'.
+pos_mod_7	date_digit	shift_enc	shift_dec	alphabet_32
+0	2	+2	-2	абвгдеєжзиіїйклмнопрстуфхцчшщюяь
+1	1	+1	-1	абвгдеєжзиіїйклмнопрстуфхцчшщюяь
+2	8	+8	-8	абвгдеєжзиіїйклмнопрстуфхцчшщюяь
+3	1	+1	-1	абвгдеєжзиіїйклмнопрстуфхцчшщюяь
+4	9	+9	-9	абвгдеєжзиіїйклмнопрстуфхцчшщюяь
+5	4	+4	-4	абвгдеєжзиіїйклмнопрстуфхцчшщюяь
+6	5	+5	-5	абвгдеєжзиіїйклмнопрстуфхцчшщюяь

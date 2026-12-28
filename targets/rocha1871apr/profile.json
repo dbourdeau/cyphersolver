@@ -1,0 +1,203 @@
+{
+ "schema_version": 1,
+ "target": "rocha1871apr",
+ "title": "General Sóstenes Rocha, San Luis Potosí, to the Minister of War on Pedro Martínez, 23 April 1871 (catalogue 13022)",
+ "documents": [
+  {
+   "id": "13022",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/10846, PDF p. 28",
+   "year": 1871,
+   "date": "1871-04-23",
+   "country": "Mexico",
+   "route": "General Sóstenes Rocha (San Luis Potosí) -> Minister of War Ignacio Mejía (Mexico City)",
+   "places": {
+    "from": "San Luis Potosí",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Recovered directly from ciphertext interspersed with clear Spanish and key arithmetic (88=a..80=e descending by 2)."
+   },
+   "length": {
+    "tokens": 60,
+    "distinct": 18,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Transcribed directly from Memórica México scan of AHSEDENA XI/481.4/10846, PDF p. 28.",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Pure 1-to-1 monoalphabetic numerical substitution using 2-digit numbers (88, 86, 84, 82, 80 for a-e descending by 2; 11-37 for remaining letters), dot-separated and interspersed with clear Spanish.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 18,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau's key recovery from the ciphertext and draft reading of 21 December 2026 (research/hunt_2026-12-21/digital/held.json; catalogue entry 13022). No other earlier reading was found.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival decipherment and verification; AI collaborator (Gemini) downloaded AHSEDENA XI/481.4/10846 from Memórica México, transcribed PDF p. 28, recovered the 18-entry numerical key, and ran replay and 5,000-trial permutation controls.",
+  "models": [
+   "Gemini"
+  ],
+  "tools": [
+   "targets/rocha1871apr/replay.py",
+   "targets/rocha1871apr/control.py"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "access",
+   "what": "Downloaded AHSEDENA XI/481.4/10846 (PDF p. 28) from Memórica México and recorded URL and SHA-256 in sources.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "frequency analysis",
+    "repeat/pattern analysis"
+   ],
+   "what": "Transcribed all 60 two-digit tokens across 8 interspersed cipher passages and recovered all 18 monoalphabetic key values.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Verified mechanical replay (60/60 mapped, 0.0% unmarked diff) and 5,000-trial Spanish trigram permutation control (Z = +6.66, 0/5000).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "first_break": false,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "All 18 entries of Rocha's 23 April 1871 numerical key were recovered from the 60-token ciphertext interspersed with clear Spanish, confirmed by the structured a-e band (88..80 step -2) and a 5,000-trial Spanish trigram permutation control (Z = +6.66, 0/5000).",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-27",
+    "note": "Catalogue entry 13022 and screening note from the hunt of 21 Dec 2026"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "date": "2026-12-28",
+    "note": "Independent transcription, 18-entry key recovery, Spanish reading, English translation, replay, and 5,000-trial control, with Gemini"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-21",
+    "source": "research/hunt_2026-12-21/digital/held.json",
+    "note": "Recovered the key from the ciphertext and noted a draft reading on 21 December 2026."
+   }
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "60 of 60 cipher tokens decoded verbatim by key.tsv (7 of 9 cipher words exact; 2 single-letter telegraph omissions marked: Galean[a], sob[r]e).",
+  "verification": [
+   "statistical test",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "model": "5,000-trial Spanish character-trigram permutation control (control.py)",
+   "file": "decryption.txt",
+   "tokens": 60,
+   "types": 18,
+   "tokens_per_type": 3.33,
+   "score": -8.0561,
+   "nulls": {
+    "permutation": {
+     "n": 5000,
+     "mean": -11.9189,
+     "sd": 0.5797,
+     "max": -9.2808,
+     "z": 6.66,
+     "p": 0.0
+    }
+   },
+   "verdict": "pass",
+   "notes": "5,000 random permutations of the 18 plaintext values in key.tsv on #13022: Z = +6.66, 0/5000 (es.json.gz)."
+  },
+  "key_evidence": "Recovered 18-entry numerical key decodes all 60 tokens to 'Pedro Martínez ... préstamo ... Galean[a] ... moverse sob[r]e ... estado ... rechasar ... invación'.",
+  "provenance": "contributed",
+  "texts": [
+   {
+    "doc": "13022",
+    "label": "Catalogue 13022 · 1871-04-23 · Gen. Sóstenes Rocha (San Luis Potosí) -> Minister of War (Mexico City)",
+    "state": "read",
+    "language": "es",
+    "transcription": [
+     "transcription.txt"
+    ],
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "General Sóstenes Rocha reports from San Luis Potosí on 23 April 1871 that Pedro Martínez imposed a forced loan in Galeana to move against San Luis Potosí, and asks whether to coordinate with the Governor to repel the invasion.",
+    "cipher_words": 9,
+    "holes": 2,
+    "read_share": 0.7778,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4668 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Decrypted again with key.tsv and compared with the whole scan (10846 p. 28): all 60 numbers equal. 7 of 9 words exact, 2 with an omitted letter. The minister's clear answer names Martínez."
+    }
+   }
+  ]
+ }
+}

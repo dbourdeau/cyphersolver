@@ -1,0 +1,263 @@
+{
+ "schema_version": 1,
+ "target": "vogelsangh1659",
+ "title": "Pieter Vogelsangh, Copenhagen, to Johan de Witt, 13 September 1659 and 29 March 1660: number passages bare in the print of 1725, deciphered at the time on the originals (catalogue 13092)",
+ "documents": [
+  {
+   "id": "sept1659",
+   "read": "not read",
+   "shelfmark": "Nationaal Archief, The Hague, 3.01.17, inv. 1555, scans 33-34; Brieven ... Johan de Witt, vol. VI (1725), pp. 175-176",
+   "date": "13 September 1659",
+   "year": 1659,
+   "country": "Denmark",
+   "route": "Pieter Vogelsangh to Johan de Witt",
+   "places": {
+    "from": "Copenhagen",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "short decipherment of the time on the letter itself (scan 34)"
+   },
+   "length": {
+    "tokens": 80,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans and https://archive.org/details/brievengeschreve06witt",
+    "image_quality": "good",
+    "notes": "Copied from print and original; a second model's copy, made without key or reading, has no different number."
+   }
+  },
+  {
+   "id": "mar1660",
+   "read": "not read",
+   "shelfmark": "Nationaal Archief, The Hague, 3.01.17, inv. 1558, scans 15-16; Brieven ... Johan de Witt, vol. VI (1725), p. 409",
+   "date": "29 March 1660",
+   "year": 1660,
+   "country": "Denmark",
+   "route": "Pieter Vogelsangh to Johan de Witt",
+   "places": {
+    "from": "Copenhagen",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "short decipherment of the time on the letter itself (scan 16)"
+   },
+   "length": {
+    "tokens": 37,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans and https://archive.org/details/brievengeschreve06witt",
+    "image_quality": "good",
+    "notes": "Copied from print and original; a second model's copy, made without key or reading, has no different number."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Number alphabet of 24 letters that counts down from 90 at a setting letter written before the passage; numbers 24 apart are the same letter.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 47,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Decipherments of the time on both letters (3.01.17 inv. 1555 scan 34, inv. 1558 scan 16). This project's draft of 23 December 2026 (research/hunt_2026-12-23/print_runs2/held.json) has the key and a first reading.",
+   "found": "before attempt", "used": true
+  },
+  "inputs": [
+   "images",
+   "sibling key",
+   "cleartext context"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout set the task and the rules. AI agents found the originals, copied, tested and wrote. No person has checked the copy or the reading.",
+  "tools": [
+   "Python (replay.py, test/measure.py)"
+  ],
+  "models": [
+   "Anthropic Claude Opus 5.6"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "This project's hunt recovered the key and a draft reading from the print alone.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "All numbers copied from the print and from the originals: the same 117 numbers; first setting letter S in the original, G in the print.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "prediction",
+   "what": "Before the originals were read at full size: S for G, 32 for 23 and 79 for 76 as misprints. S is right; 23 and 76 stand in the original, so they are the writer's slips. The words expected (een Sweed selffs, ruijm) are those of the decipherment of the time.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Rule tested once on 79 words with decipherments over them in three other letters: 374 of 389 letters (96.1%); best of 200 shuffled alphabets 34.5%.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Compared with the decipherments of the time on both letters: they supply all 24 words.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The key came out of the printed numbers and the sentences around them (this project, 23 December 2026). It was tested here on other letters that have decipherments of the time.",
+  "key_evidence": "96.1% of 389 letters in three other letters with words over the numbers, against 34.5% for the best of 200 shuffled alphabets; De Witt's own description of the setting letter, 17 October 1659 (vol. VI p. 203).",
+  "validation": {
+   "date": "2026-12-28",
+   "model": "none",
+   "file": "test/measure_output.txt",
+   "tokens": 389,
+   "verdict": "pass",
+   "notes": "The bar was 85% and 30 points above the best control, written before the numbers were copied. The test is on other letters; the passages themselves are too short for one."
+  },
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "contemporary decipherment",
+   "matched control",
+   "statistical test",
+   "historical consistency"
+  ],
+  "provenance": "mixed",
+  "first_break": false,
+  "fraction_read": 0.708,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "17 of 24 cipher words follow from the key without a change (replay.py).",
+  "key_file": [
+   "key.tsv"
+  ],
+  "credits": [
+   {"who": "agp1p7", "role": "solution", "date": "2026-12-28", "source": "PR #4649", "note": "Feng-Yi (Hamilton) Wang (agp1p7), with AI assistance (Gemini): all 117 numbers from the print, the same rule and the same words, opened 36 minutes before PR #4732; control with 10,000 random alphabets."},
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1659-1660",
+    "note": "Decipherments of the time on both letters.",
+    "published": false
+   },
+   {
+    "who": "bourdeau",
+    "role": "solution",
+    "date": "2026-12-23",
+    "note": "D. Bourdeau with Claude: found in the print, key and first draft."
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-28",
+    "note": "Brice Dudout with Claude agents: originals and decipherments of the time located, copy, test of the key on other letters."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Seven words with one wrong or missing number",
+    "blocker": "no-key-material",
+    "detail": "The slips are in the originals; the letters come from the decipherments of the time."
+   },
+   {
+    "item": "Fruin and Japikse, Brieven aan Johan de Witt I (1919)",
+    "blocker": "not-attempted",
+    "detail": "No copy our agents may open was found."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "sept1659",
+    "label": "Vogelsangh to De Witt, 13 September 1659 (vol. VI pp. 175-176)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "contemporary": "contemporary.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "nl",
+    "state": "decoded, not read",
+    "cipher_words": 19,
+    "holes": 5,
+    "read_share": 0.737,
+    "cipher_markup": "⟦⟧",
+    "summary": "Montagu is no better than a Swede himself; the grain will not be ample; complaint about De Witt's conduct.",
+    "note": "5 of 19 cipher words have one wrong or missing number in the original; the decipherment of the time gives all the words."
+   },
+   {
+    "doc": "mar1660",
+    "label": "Vogelsangh to De Witt, 29 March 1660 (vol. VI p. 409)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "contemporary": "contemporary.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "nl",
+    "state": "decoded, not read",
+    "cipher_words": 5,
+    "holes": 2,
+    "read_share": 0.6,
+    "cipher_markup": "⟦⟧",
+    "summary": "Sidney is complained of; most of the cause is a corrupted Terlon.",
+    "note": "2 of 5 cipher words have one wrong or missing number in the original; the decipherment of the time gives all the words."
+   }
+  ]
+ }
+}

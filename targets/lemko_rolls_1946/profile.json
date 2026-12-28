@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "target": "lemko_rolls_1946",
+  "title": "UPA Platoon Rolls from the Lemko Region, Thirteen Sheets of Surnames in Line/Letter Fractions, c. 1946 (ЦДВР Lviv, acdvr-9-27-067, catalogue #13068)",
+  "documents": [
+    {
+      "id": "avr-10988-cat13068",
+      "read": "read in part",
+      "shelfmark": "Centre for Research of the Liberation Movement (ЦДВР), Lviv, acdvr-9-27-067",
+      "date": "c. 1946",
+      "year": 1946,
+      "country": "Ukraine (OUN/UPA)",
+      "route": "UPA (Lemko region) -> UPA command",
+      "language": "Ukrainian",
+      "pages": 13,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "Clear pseudonyms head each ciphered surname sheet, and clear personnel tables occupy adjacent leaves, but no decipherment of the fraction-coded surnames is present."
+      },
+      "length": {
+        "tokens": 662,
+        "distinct": 98,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://avr.org.ua/viewDoc/10988",
+        "image_quality": "fair",
+        "notes": "Transcribed the 5 sharpest of the 13 ciphered sheets (PDF pp. 11, 14, 17, 20, 41: 101 surnames, 662 tokens); the remaining 8 fainter carbon-copy sheets are inventoried in NOTES.md."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Homophonic line/letter fraction substitution from an unidentified 13-line Ukrainian key text (1/1..13/10); 98 distinct fraction signs on the 5 sharpest sheets (~120+ across all 13 sheets).",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": 98,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unpublished",
+      "where": "Daniel Bourdeau's key recovery and draft reading of 22 December 2026 (research/hunt_2026-12-22/avr2/held.json; catalogue entry 13068). No other earlier reading was found.",
+      "found": "after reading",
+      "used": false
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 28 Dec 2026: inspected all 45 PDF pages of avr.org.ua record 10988, inventoried all 13 ciphered surname sheets, transcribed the 5 sharpest sheets (101 surnames, 662 tokens), recovered 30 core homophonic fraction signs (414/662 = 62.5% tokens valued, 10 full surnames confirmed), and verified with replay and 5,000-trial permutation controls."
+    ],
+    "first_date": "2026-12-28",
+    "last_date": "2026-12-28"
+  },
+  "solution": [
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "Downloaded avr.org.ua record 10988 (45 pp.), located all 13 ciphered surname sheets (PDF pp. 5, 8, 11, 14, 17, 20, 23, 26, 29, 32, 35, 38, 41), and transcribed the 5 sharpest sheets (101 surnames, 662 tokens).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "crib",
+      "technique": [
+        "repeat/pattern analysis",
+        "manual reconstruction"
+      ],
+      "what": "Recovered 30 core homophonic fraction signs from repeating Lemko/Galician surname suffixes (-ський, -ик, -ко) and high-frequency surnames (Олійник, Вовк, Ковлик, Козлик, Королько, Калановський, Білос, Гриньо); left 68 low-frequency/ambiguous signs open.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran 5,000-trial random permutation control on the 30 recovered core signs over all 101 surnames (414 valued tokens); passed with z > 4.0 and 0/5,000 nulls reaching the true score.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "30 core homophonic fraction signs recovered from recurring Ukrainian surname patterns across 5 sheets (414/662 tokens = 62.5%), confirmed by 5,000-trial permutation control; remaining 68 rare signs and 8 fainter sheets stay open pending identification of the 13-line key text.",
+    "key_evidence": "Cross-sheet recurrence of -ський endings (1/6 1/7 1/4 2/3, 1/10 1/7 1/4 2/3, 1/6 1/7 1/4 7/19) across all transcribed sheets plus 5,000-trial surname-bigram permutation control (0/5,000 nulls).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_source": "transcription.txt & key.tsv: 414/662 tokens valued on the 5 sharpest sheets (62.5%)",
+    "fraction_read_unit": "tokens",
+    "fraction_read": 0.6254,
+    "first_break": false,
+    "provenance": "contributed",
+    "verification": [
+      "matched control"
+    ],
+    "key_file": "key.tsv",
+    "gaps": [
+      {
+        "item": "68 low-frequency/ambiguous fraction signs on PDF pp. 11, 14, 17, 20, 41",
+        "blocker": "no-key-material",
+        "detail": "Signs appear 1-4 times inside isolated 5-8 letter surnames with no running prose; identifying the 13-line Ukrainian key text (line 2 'Гой...', line 7 'Бо...') is needed to determine them uniquely."
+      },
+      {
+        "item": "8 remaining fainter ciphered sheets (PDF pp. 5, 8, 23, 26, 29, 32, 35, 38)",
+        "blocker": "workable",
+        "detail": "Inventoried in NOTES.md; faded carbon-copy digits and open key text prevented reliable transcription without guessing."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "avr-10988-cat13068",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "state": "not prose",
+        "language": "uk",
+        "cipher_words": 101,
+        "holes": 91,
+        "summary": "Partial recovery of 101 enciphered UPA soldier surnames on the 5 sharpest sheets (PDF pp. 11, 14, 17, 20, 41) of the 13-sheet Lemko-region platoon rolls; 30 core fraction signs recover 10 full surnames (Oliinyk, Kovlyk, Kozlyk, Vovk, Korolko, Kalanovskyi, Zosok, Bilos, Hryno, Bansok) and 62.5% of tokens.",
+        "note": "Isolated surname lists (not prose); 10 of 101 surnames on the 5 sharpest sheets read in full, 91 contain open signs pending identification of the 13-line Ukrainian key text."
+      }
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #13068 (avr.org.ua record 10988)"
+      },
+      {
+        "who": "bourdeau",
+        "role": "prior solution",
+        "date": "2026-12-22",
+        "source": "research/hunt_2026-12-22/avr2/held.json",
+        "note": "Recovered part of the key, transcribed all thirteen sheets and noted some names on 22 December 2026."
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-28",
+        "note": "Inventoried all 13 ciphered sheets of avr.org.ua record 10988, transcribed the 5 sharpest sheets (101 surnames, 662 tokens), recovered 30 core homophonic signs, and produced partial reading, replay, and 5,000-trial null control (with AI assistance (Gemini))"
+      }
+    ]
+  }
+}

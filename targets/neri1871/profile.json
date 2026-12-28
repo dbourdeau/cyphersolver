@@ -1,0 +1,203 @@
+{
+ "schema_version": 1,
+ "target": "neri1871",
+ "title": "A. Neri, Guadalajara, to the Ministry, telegram in the key of Minister Romero, 18 February 1871 (catalogue 13023)",
+ "documents": [
+  {
+   "id": "13023",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/10846, PDF p. 30",
+   "year": 1871,
+   "date": "1871-02-18",
+   "country": "Mexico",
+   "route": "A. Neri (Guadalajara) -> Minister of War Ignacio Mejía (Mexico City)",
+   "places": {
+    "from": "Guadalajara",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Blindly decoded in part using Minister Romero's key extracted from Gen. Corona's contemporary deciphered telegram on PDF p. 16 of the same volume."
+   },
+   "length": {
+    "tokens": 35,
+    "distinct": 17,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Transcribed from 250 DPI crop of Memórica México scan of AHSEDENA XI/481.4/10846, PDF p. 30.",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Numerical substitution ('Clave del Sr. Ministro Romero', 1- and 2-digit numbers, dot-separated without word divisions), possibly with minor homophony (40/43=o on p. 16).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Checked dbourdeau/cyphersolver catalogue.json, targets/, PRs, and issues on 2026-12-28. Catalogue #13023 vetting note points to p. 16 of the same file; no prior write-up exists."
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "sibling key",
+  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival decipherment and verification; AI collaborator (Gemini) downloaded AHSEDENA XI/481.4/10846 from Memórica México, extracted Minister Romero's 22-entry key from p. 16, applied it blindly to p. 30, and ran replay and 5,000-trial permutation controls.",
+  "models": [
+   "Gemini"
+  ],
+  "tools": [
+   "targets/neri1871/replay.py",
+   "targets/neri1871/control.py"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "access",
+   "what": "Downloaded AHSEDENA XI/481.4/10846 (PDF pp. 16 and 30) from Memórica México and recorded URLs and SHA-256 in sources.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "key matching",
+    "plaintext matching"
+   ],
+   "what": "Extracted 22 entries of Minister Romero's key from Gen. Corona's contemporary interlinear decipherment on p. 16 and applied blindly to p. 30 (33/35 tokens mapped).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Verified mechanical replay (33/35 mapped, 2 unmapped tokens 322 and 15, 0.0% unmarked diff) and 5,000-trial Spanish trigram permutation control (Z = +4.11, 0/5000).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "first_break": true,
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "22 entries of Minister Romero's key were extracted from Gen. Corona's deciphered sibling telegram on p. 16 and applied blindly to #13023 (33/35 tokens mapped; Z = +4.11, 0/5000); 2 tokens (322, 15) remain open.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-27",
+    "note": "Catalogue entry 13023 and pointer to p. 16"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "date": "2026-12-28",
+    "note": "Independent 250 DPI transcription, key extraction from p. 16, blind partial reading, replay, and 5,000-trial control, with Gemini"
+   }
+  ],
+  "fraction_read": 0.9429,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "33 of 35 cipher tokens mapped by p. 16 sibling key; 2 tokens (322, 15) unmapped and 2 telegraph slips (40->49, 9->8) in Aguascalientes.",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "model": "5,000-trial Spanish character-trigram permutation control (control.py)",
+   "file": "decryption.txt",
+   "tokens": 35,
+   "types": 17,
+   "tokens_per_type": 2.06,
+   "score": -8.2272,
+   "nulls": {
+    "permutation": {
+     "n": 5000,
+     "mean": -11.7362,
+     "sd": 0.8532,
+     "max": -8.7171,
+     "z": 4.11,
+     "p": 0.0
+    }
+   },
+   "verdict": "pass",
+   "notes": "5,000 random permutations of the 22 plaintext values in key.tsv on #13023: Z = +4.11, 0/5000 (es.json.gz)."
+  },
+  "key_evidence": "Independent key from p. 16 decodes 33/35 tokens blindly to 'tiene aquí [?] ya [Za]catecas [?]e Aguascal[i]ente[s]'.",
+  "provenance": "contributed",
+  "texts": [
+   {
+    "doc": "13023",
+    "label": "Catalogue 13023 · 1871-02-18 · A. Neri (Guadalajara) -> Minister of War (Mexico City)",
+    "state": "read in part",
+    "language": "es",
+    "transcription": [
+     "transcription.txt"
+    ],
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "A. Neri reports from Guadalajara on 18 February 1871 in Minister Romero's key; the partial blind reading mentions Zacatecas and Aguascalientes, with two tokens (322 and 15) open.",
+    "cipher_words": 7,
+    "holes": 4,
+    "read_share": 0.4286,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4690 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Decrypted again with key.tsv and compared with the whole scan (10846 p. 30): all 35 numbers equal. 3 of 7 words exact; the key comes from the pencil decipherment on p. 16. A reading of the troop news only in outline."
+    }
+   }
+  ],
+  "gaps": [
+   {
+    "item": "`322`, `15`, the start of [Za]catecas and two slips in Aguascalientes",
+    "blocker": "no-key-material",
+    "detail": "322 and 15 do not occur in the deciphered telegram on p. 16"
+   }
+  ]
+ }
+}

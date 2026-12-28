@@ -1,0 +1,43 @@
+# Key for two OUN/UPA obituary rolls (cat. #13067, records 6269 & 6271)
+# 32-letter Ukrainian alphabet (no ґ; й precedes і, ї; soft sign ь at end; typewriter э=є, ъ=ь).
+# Period-7 additive shift key: 1-2-7-1-7-8-9, resetting at each enciphered name or village block.
+section	index_or_pos	plain	cipher_or_shift	note
+alphabet	0	а	0	32-letter Ukrainian alphabet (й at 10, і at 11, ї at 12, ь at 31)
+alphabet	1	б	1	32-letter Ukrainian alphabet (й at 10, і at 11, ї at 12, ь at 31)
+alphabet	2	в	2	32-letter Ukrainian alphabet (й at 10, і at 11, ї at 12, ь at 31)
+alphabet	3	г	3	32-letter Ukrainian alphabet (й at 10, і at 11, ї at 12, ь at 31)
+alphabet	4	д	4	32-letter Ukrainian alphabet (й at 10, і at 11, ї at 12, ь at 31)
+alphabet	5	е	5	32-letter Ukrainian alphabet (й at 10, і at 11, ї at 12, ь at 31)
+alphabet	6	є	6	32-letter Ukrainian alphabet (й at 10, і at 11, ї at 12, ь at 31)
+alphabet	7	ж	7	32-letter Ukrainian alphabet (й at 10, і at 11, ї at 12, ь at 31)
+alphabet	8	з	8	32-letter Ukrainian alphabet (й at 10, і at 11, ї at 12, ь at 31)
+alphabet	9	и	9	32-letter Ukrainian alphabet (й at 10, і at 11, ї at 12, ь at 31)
+alphabet	10	й	10	32-letter Ukrainian alphabet (й at 10, і at 11, ї at 12, ь at 31)
+alphabet	11	і	11	32-letter Ukrainian alphabet (й at 10, і at 11, ї at 12, ь at 31)
+alphabet	12	ї	12	32-letter Ukrainian alphabet (й at 10, і at 11, ї at 12, ь at 31)
+alphabet	13	к	13	32-letter Ukrainian alphabet (й at 10, і at 11, ї at 12, ь at 31)
+alphabet	14	л	14	32-letter Ukrainian alphabet (й at 10, і at 11, ї at 12, ь at 31)
+alphabet	15	м	15	32-letter Ukrainian alphabet (й at 10, і at 11, ї at 12, ь at 31)
+alphabet	16	н	16	32-letter Ukrainian alphabet (й at 10, і at 11, ї at 12, ь at 31)
+alphabet	17	о	17	32-letter Ukrainian alphabet (й at 10, і at 11, ї at 12, ь at 31)
+alphabet	18	п	18	32-letter Ukrainian alphabet (й at 10, і at 11, ї at 12, ь at 31)
+alphabet	19	р	19	32-letter Ukrainian alphabet (й at 10, і at 11, ї at 12, ь at 31)
+alphabet	20	с	20	32-letter Ukrainian alphabet (й at 10, і at 11, ї at 12, ь at 31)
+alphabet	21	т	21	32-letter Ukrainian alphabet (й at 10, і at 11, ї at 12, ь at 31)
+alphabet	22	у	22	32-letter Ukrainian alphabet (й at 10, і at 11, ї at 12, ь at 31)
+alphabet	23	ф	23	32-letter Ukrainian alphabet (й at 10, і at 11, ї at 12, ь at 31)
+alphabet	24	х	24	32-letter Ukrainian alphabet (й at 10, і at 11, ї at 12, ь at 31)
+alphabet	25	ц	25	32-letter Ukrainian alphabet (й at 10, і at 11, ї at 12, ь at 31)
+alphabet	26	ч	26	32-letter Ukrainian alphabet (й at 10, і at 11, ї at 12, ь at 31)
+alphabet	27	ш	27	32-letter Ukrainian alphabet (й at 10, і at 11, ї at 12, ь at 31)
+alphabet	28	щ	28	32-letter Ukrainian alphabet (й at 10, і at 11, ї at 12, ь at 31)
+alphabet	29	ю	29	32-letter Ukrainian alphabet (й at 10, і at 11, ї at 12, ь at 31)
+alphabet	30	я	30	32-letter Ukrainian alphabet (й at 10, і at 11, ї at 12, ь at 31)
+alphabet	31	ь	31	32-letter Ukrainian alphabet (й at 10, і at 11, ї at 12, ь at 31)
+shift_key	0	pos_0	+1	C = (P + 1) mod 32
+shift_key	1	pos_1	+2	C = (P + 2) mod 32
+shift_key	2	pos_2	+7	C = (P + 7) mod 32
+shift_key	3	pos_3	+1	C = (P + 1) mod 32
+shift_key	4	pos_4	+7	C = (P + 7) mod 32
+shift_key	5	pos_5	+8	C = (P + 8) mod 32
+shift_key	6	pos_6	+9	C = (P + 9) mod 32
