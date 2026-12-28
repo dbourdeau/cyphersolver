@@ -1,0 +1,188 @@
+{
+ "schema_version": 1,
+ "target": "pereyra1913",
+ "title": "Carlos Pereyra, Mexico City, to Gen. Félix Díaz, San Diego: do not sail for Japan from California, 28 July 1913 (CEHM-Carso DCXXI.1.74.1)",
+ "documents": [
+  {
+   "id": "DCXXI.1.74.1",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.1.74.1",
+   "date": "28 July 1913",
+   "year": 1913,
+   "country": "Mexico",
+   "route": "Mexico City -> San Diego",
+   "places": {
+    "from": "Mexico City",
+    "to": "San Diego"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 196,
+    "distinct": 22,
+    "unit": "letters",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/1/74/1/DCXXI.1.74.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Transcribed directly from the high-resolution Western Union telegram scan."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Pronounceable monoalphabetic letter substitution (vowels to vowels, consonants to consonants) producing cable-legal pseudo-words.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No published reading known (catalogue #13048 vetting, 27 Dec 2026).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed the cryptanalysis and validation.",
+  "tools": [
+   "Python scripts (control.py, replay.py)"
+  ],
+  "models": [
+   "Gemini (Antigravity agent)"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Transcribed all 25 enciphered words (196 letters) and surrounding clear Spanish from the CEHM scan DCXXI.1.74.1.0001.jpg.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "crib",
+   "technique": [
+    "frequency analysis",
+    "contextual inference",
+    "manual reconstruction"
+   ],
+   "what": "Recovered the 22-letter vowel-to-vowel / consonant-to-consonant substitution from pattern and clear-text context, confirmed by Félix Díaz's handwritten reply on the same sheet.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Ran 5,000-trial key-permutation test with Spanish 4-gram LM (control.py) and mechanical replay (replay.py).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "22-letter monoalphabetic substitution recovered from the ciphertext and surrounding clear Spanish, corroborated by the handwritten draft reply on the same telegram.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "replay.json: 196 of 196 cipher letters mapped and read (0 unread, 0 unmarked)",
+  "verification": [
+   "matched control",
+   "statistical test",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "Catalogue entry #13048",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "note": "Transcription, key recovery, reading, translation, replay and statistical control with Gemini.",
+    "date": "2026-12-28"
+   }
+  ],
+  "gaps": [],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "DCXXI.1.74.1",
+    "label": "DCXXI.1.74.1, 28 July 1913",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 25,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "Foreign Secretary Carlos Pereyra relays President Huerta's order that General Félix Díaz not sail directly from California to Japan, but instead embark from Vancouver and stay in California as briefly as possible to avoid U.S. press commentary."
+   }
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "model": "Spanish 4-gram log-probability (lang/lexicons/es.json.gz)",
+   "file": "transcription.txt",
+   "tokens": 196,
+   "types": 22,
+   "tokens_per_type": 8.91,
+   "score": -11.258354,
+   "nulls": {
+    "key_permutation": {
+     "n": 5000,
+     "mean": -16.821219,
+     "sd": 0.31283,
+     "max": -15.034478,
+     "z": 17.78,
+     "p": 0.0002
+    }
+   },
+   "verdict": "pass",
+   "notes": "5,000-trial permutation test via control.py: real=-11.2584 vs null mean=-16.8212 (sd=0.3128, max=-15.0345), z=17.78, ge=0/5000, p=0.000200."
+  }
+ }
+}
