@@ -1,0 +1,248 @@
+{
+ "schema_version": 1,
+ "target": "swet1921no312",
+ "title": "SWET radiogram no. 312, Viktor Kopp (Berlin, relaying Louis Fraina) to Georgy Chicherin (Moscow), 28 April 1921 (catalogues 12681 and 9101)",
+ "documents": [
+  {
+   "id": "12681",
+   "country": "Soviet Russia",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Heading and signature in clear; no decipherment on the sheet."
+   },
+   "read": "read in part",
+   "date": "1921-04-28",
+   "year": 1921,
+   "shelfmark": "NARA, RG 59, Central Decimal File 861.00, M316, roll 42, frame 0267",
+   "route": "Viktor Kopp (Berlin, relaying Louis Fraina) -> Georgy Chicherin (Moscow)",
+   "places": {
+    "from": "Berlin",
+    "to": "Moscow"
+   },
+   "pages": 1,
+   "length": {
+    "tokens": 133,
+    "distinct": 132,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0267.jpg",
+    "image_quality": "good",
+    "notes": "All 133 printed five-figure groups (including opener 86420, counters 00025-00125, and consecutive duplicate 26379) verified directly against the NARA M316-042-0267 microfilm scan."
+   }
+  },
+  {
+   "id": "9101",
+   "country": "Soviet Russia",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Sibling Polish reception of Funkspruch 312 (28 April 1921); see also CAW-WBH I.301.8.663 part 2 p. 65 (sheet 559), which independently decodes under Order 062 with score +0.813721."
+   },
+   "read": "read in part",
+   "date": "1921-04-28",
+   "year": 1921,
+   "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 4, PDF pp. 85-86, Funkspruch 312 (sibling of I.301.8.663, part 2, PDF p. 65, sheet 559)",
+   "route": "Viktor Kopp (Berlin, relaying Louis Fraina) -> Georgy Chicherin (Moscow)",
+   "places": {
+    "from": "Berlin",
+    "to": "Moscow"
+   },
+   "pages": 2,
+   "length": {
+    "tokens": 133,
+    "distinct": 132,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://www.ww1ciphers.com/message/nara-rg59-m316-r42-0267-unidentified",
+    "image_quality": "fair",
+    "notes": "Second witness (CAW-WBH sheet 559) cross-checked against NARA M316-042-0267; 12 single-pair differences, confirming duplicate 26379 and resolving pair 53 (61263 -> по in подчеркнете)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "transposition"
+  ],
+  "summary": "SWET cipher of 1921: frozen two-figure Russian table (targets/swet1921/key.tsv, unchanged), followed by novel 23-column columnar transposition Order 062 (a = b = 062, c = e = 606).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 100,
+  "key_order": "not applicable",
+  "word_division": "none",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Listed as Not deciphered on ww1ciphers.com (nara-rg59-m316-r42-0267-unidentified, checked 27 Dec 2026); Order 062 absent from all 58 known SWET permutations and all open GitHub PRs/issues."
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "João Costa (joaocpst-code) directed target selection, NARA scan verification, historical identification, and validation; Antigravity (Gemini Neon) ran width detection, odd-width SA recovery of novel Order 062, witness comparison, and zero-leakage controls.",
+  "models": [
+   "Antigravity (Gemini Neon)"
+  ],
+  "tools": [
+   "replay.py",
+   "control.py"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "Verified all 133 printed five-figure groups directly against the NARA M316-042-0267 microfilm scan and cross-checked against CAW-WBH sheet no. 559, confirming consecutive duplicate group 26379.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "solver",
+   "what": "Indicators give novel Order 062 and exact length 606; width sweep (w=14..32) spiked at w=23 and 256-restart odd-width SA against frozen targets/swet1921 DVP+contacts recovered Order 062 ciphertext-only (+0.909930).",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "what": "Zero-leakage external controls: 5,000 random 23-col orders (0/5000, z=+23.57), 5,000 shuffled CTs (0/5000, z=+24.46), and 20 search-matched SA refits of 48x25,000 steps (0/20, z=+94.64, max -0.9530 vs obs +0.9099).",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "first_break": true,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Novel 23-column transposition Order 062 recovered ciphertext-only from NARA M316-042-0267 with the frozen Russian letter table of targets/swet1921 unchanged.",
+  "key_file": "order_062.txt",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "provenance": "contributed",
+  "fraction_read": 0.860759,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "Exact word-by-word comparison of unedited decryption.txt (NARA M316-042-0267) against reading.md: 68 of 79 words (86.08%) stand whole verbatim (69/79 = 87.34% collated with CAW-WBH sheet 559).",
+  "gaps": [
+   {
+    "item": "11 of 79 words on raw NARA copy with single-figure transmission or encoding slips",
+    "blocker": "illegible",
+    "detail": "Eleven words carry single wrong figures or an unmapped pair (61=?) printed clearly on M316-042-0267; CAW-WBH sheet 559 independently resolves one (родчеркне -> подчеркне)."
+   }
+  ],
+  "verification": [
+   "matched control",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-27",
+   "model": "Frozen external targets/swet1921 PMI+contacts+DVP SSSR 4-gram (control.py)",
+   "file": "decryption.txt",
+   "tokens": 303,
+   "types": 78,
+   "tokens_per_type": 3.885,
+   "score": 0.90993,
+   "nulls": {
+    "random_key": {
+     "n": 5000,
+     "mean": -1.8654,
+     "sd": 0.1178,
+     "z": 23.57,
+     "p": 0.0
+    },
+    "shuffled_refit": {
+     "n": 20,
+     "mean": -0.9945,
+     "sd": 0.0201,
+     "max": -0.953
+    }
+   },
+   "verdict": "pass",
+   "notes": "5,000 random 23-col keys: z=+23.57 (0/5000); 5,000 shuffled CTs under Order 062: z=+24.46 (0/5000); 20 search-matched SA refits (48x25,000 steps): z=+94.64 (0/20, margin +1.9044)."
+  },
+  "credits": [
+   {"who": "oranchak", "role": "transcription", "date": "2026-12-21", "source": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/", "note": "Published a transcript of the Polish copy (catalogue 9101) and listed it as not read."},
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "date": "2026-12-14",
+    "note": "Frozen SWET-RU letter table, indicator decimal table, contacts, and DVP 4-gram model of targets/swet1921 used unchanged."
+   },
+   {
+    "who": "lasry",
+    "role": "pointer",
+    "note": "WWI Cipher Repository listing and CAW-WBH sheet 559 witness transcription for nara-rg59-m316-r42-0267-unidentified."
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "Catalogue entries 12681 and 9101."
+   },
+   {
+    "who": "joaocpst-code",
+    "role": "solution",
+    "date": "2026-12-27",
+    "note": "NARA scan verification, ciphertext-only recovery of novel 23-column Order 062, reading, translation, and zero-leakage controls, with Antigravity (Gemini Neon)."
+   }
+  ],
+  "texts": [
+   {
+    "reading_review": {"grade": "A", "by": "PR review of #4489 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Decoded again with a separate script: the same text letter for letter; 68 of 79 words whole. Connected Russian that fits sender, date and persons. The same order comes out of a new search on this message alone. Sheet not compared."},
+    "doc": "12681",
+    "label": "Kopp (relaying Louis Fraina) to Chicherin, SWET radiogram 312 (28 April 1921)",
+    "state": "read in part",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "Russian",
+    "cipher_words": 79,
+    "holes": 11,
+    "read_share": 0.860759,
+    "summary": "Louis Fraina in Berlin cites telegrams from Sen Katayama and Carl Janson and asks Moscow to telegraph immediate approval of their unification plan so he can forward it to New York and return to America."
+   }
+  ]
+ }
+}
