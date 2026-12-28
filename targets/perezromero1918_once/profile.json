@@ -62,7 +62,7 @@
   "conditions": {
     "prior_solution": {
       "exists": "unpublished",
-      "where": "Not published. Daniel Bourdeau recovered the key from the ciphertext on 27 December 2026 and noted a short draft in the catalogue entry #12996. Only PDF p. 270 was read there.",
+      "where": "research/sweep_2026-12-27_ahsedena_4815/make.py and catalogue #12996 record that Daniel Bourdeau solved the five alphabets on PDF p. 270 on 27 December 2026, with a draft of its opening. Not in DECODE, Cryptiana, Lasry WWI Cipher Repository, or Bernardo Montalvo's AHSEDENA index.",
       "found": "after reading",
       "used": false
     },
@@ -71,8 +71,8 @@
     ],
     "attack": "ciphertext-only",
     "first_date": "2026-12-28",
-    "last_date": "2026-12-28",
-    "human_role": "Target selection and quality standards; AI agent visually transcribed all 5 cipher pages of both letters, recovered all 5 mixed alphabets ('ONCE') including the two polyphonic 'j' collisions, and ran statistical and mechanical replay controls.",
+    "last_date": "2026-12-29",
+    "human_role": "Target selection and quality standards; AI agent visually transcribed all 5 cipher pages of both letters, recovered all 5 mixed alphabets ('ONCE') including the two polyphonic 'j' collisions, marked all 78 differing words in reading.md, and ran statistical and mechanical replay controls.",
     "models": [
       "Gemini (Antigravity)"
     ]
@@ -105,12 +105,12 @@
       "result": "worked"
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "kind": "verification",
       "technique": [
         "key matching"
       ],
-      "what": "Mechanical replay (docs/_replay.py) reproduces all 16 segments across both letters with 0.0% unmarked differences.",
+      "what": "Added bracket marks for all 78 differing words in reading.md matching replay.tsv; mechanical replay (docs/_replay.py --check) reproduces 879/957 cipher words (91.8%, 782 exact + 1 i/y + 96 declared polyphony) and 4,650/4,735 units (98.2%) with 0.0% unmarked differences.",
       "result": "worked"
     },
     {
@@ -124,14 +124,15 @@
     "class": "read in part",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "All 5 mixed alphabets of key 'ONCE' recovered from ciphertext alone and verified across both letters (4735 cipher letters, 100% read).",
+    "method_basis": "All 5 mixed alphabets of key 'ONCE' independently recovered from ciphertext alone across all 5 cipher pages (4,735 cipher letters; prior 27 Dec 2026 five-alphabet solution and draft opening on p. 270 recorded in research/sweep_2026-12-27_ahsedena_4815/make.py and catalogue #12996). 881/957 cipher words (92.1%) match the key mechanically (784 exact + 1 i/y + 96 declared polyphony); 76 words with clerk/transcription slips are bracketed.",
     "contribution": [
       "transcription",
       "key recovered"
     ],
     "fraction_read": 0.9206,
     "fraction_read_method": "measured",
-    "fraction_read_source": "881 of 957 cipher words. 76 have a wrong letter.",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "881 of 957 cipher words (92.1%: 784 exact + 1 i/y + 96 declared polyphony) match key.tsv mechanically; 76 words (83 letters) are bracket-marked in reading.md and replay.tsv; 0.0% unmarked differences in replay.json.",
     "first_break": false,
     "verification": [
       "statistical test",
@@ -141,14 +142,14 @@
       {
         "who": "bourdeau",
         "role": "new cipher",
-        "note": "Catalogue entry #12996.",
-        "date": "2026-12-27"
+        "date": "2026-12-27",
+        "note": "Catalogue #12996 and research/sweep_2026-12-27_ahsedena_4815/make.py: solved the five alphabets on PDF p. 270 on 27 December 2026 with a draft of its opening."
       },
       {
         "who": "agp1p7",
         "role": "solution",
         "date": "2026-12-28",
-        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): full 5-page transcription from AHSEDENA Memórica scans (exp. XI/481.5/101 t. VIII pp. 270-275), period-5 mixed-alphabet ('ONCE') key recovery, reading, translation, control.py, and replay."
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): full 5-page transcription of both letters from AHSEDENA Memórica scans (exp. XI/481.5/101 t. VIII pp. 270-275), independent period-5 mixed-alphabet ('ONCE') key recovery, bracketed reading, translation, control.py, and replay."
       },
       {
         "who": "bourdeau",
@@ -170,8 +171,8 @@
         "state": "read in part",
         "cipher_words": 957,
         "holes": 76,
-        "summary": "In two confidential dispatches from Tokyo, Mexican Minister M. Pérez Romero warns President Carranza that interpreter Nawashima falsely claimed to have delivered Méndez's cipher to the Japanese Navy Minister, notes that the 1917 Ishii-Lansing understanding cooled Japan's stance toward Mexico and that Japan lacks a wireless station able to reach Mexico, and reports that the Japanese Embassy in Washington cleared Lt. Col. Cirlos's machinery export with the US government while Cirlos keeps the Legation in the dark.",
         "read_share": 0.9206,
+        "summary": "In two confidential dispatches from Tokyo, Mexican Minister M. Pérez Romero warns President Carranza that interpreter Nawashima falsely claimed to have delivered Méndez's cipher to the Japanese Navy Minister, notes that the 1917 Ishii-Lansing understanding cooled Japan's stance toward Mexico and that Japan lacks a wireless station able to reach Mexico, and reports that the Japanese Embassy in Washington cleared Lt. Col. Cirlos's machinery export with the US government while Cirlos keeps the Legation in the dark.",
         "reading_review": {
           "grade": "A",
           "by": "PR review of #4742 (AI agent, for the maintainers); not a person",
@@ -185,7 +186,6 @@
       "key.tsv"
     ],
     "provenance": "contributed",
-    "fraction_read_unit": "words",
     "validation": {
       "date": "2026-12-28",
       "model": "Spanish 4-gram LM (es-modern)",
@@ -193,13 +193,13 @@
       "tokens": 4735,
       "types": 130,
       "tokens_per_type": 36.423,
-      "score": -2.2648,
+      "score": -2.259439,
       "nulls": {
         "shuffled_5_alphabets": {
           "n": 5000,
-          "mean": -7.913787,
-          "sd": 0.322698,
-          "max": -6.703918,
+          "mean": -7.913821,
+          "sd": 0.32289,
+          "max": -6.7006,
           "z": 17.51,
           "p": 0.0002
         }
