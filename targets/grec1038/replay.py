@@ -35,6 +35,6 @@ def reading():
     for m in re.finditer(r'^([ABC]) \(lines[^\n]*\n(.*?)(?=^[ABC] \(|\Z)', body, re.S | re.M):
         t = re.sub(r'\{.*?\}|\(\?\)', '', m[2], flags=re.S).replace('ν<ν>', 'ν').replace('δε<μέ>νη', 'δ<εμ>ένη')   # same letters, bracket moved for the aligner
         t = t.replace('ʹ', '')
-        t = re.sub(r'\[\?\]', '[..]', t).replace('<', '[').replace('>', ']').replace('μ. ζ', 'μζ')
+        t = re.sub(r'\[\?\]', '[..]', t).replace('<', '[').replace('>', ']').replace('ν ζ', 'νζ')
         out[m[1]] = ' '.join(sound(w) for w in t.split())
     return out

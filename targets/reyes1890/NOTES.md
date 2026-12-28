@@ -38,7 +38,7 @@ Three values of the first key were wrong, each used once in these letters:
 
 DLI.13.2461.1 is the message "en clave fecha de ayer" that #10749 answers. A struck draft of the answer on its image 6 has *Montemayor* in clear (by the contributor; not opened in the review).
 
-**DLI-1.7.3788**, Reyes to Lojero, 12 November 1891: "Los finados Severo Castillo y su hermano, no eran comisi[o]nados de mis exploradores." The project's sweep of 21 December 2026 had found it and noted that it reads with this key. The 25 numbers were compared with the scan: no difference.
+**DLI-1.7.3788**, Reyes to Lojero, 12 November 1891: "Los finados Severo Castillo y su hermano, no eran comisi[o]nados de mis exploradores." The project's sweep of 21 December 2026 had found it and noted that it reads with this key. The 25 numbers were compared with the scan: no difference. Tarruck Wheeler then found the clear text of the same day in the same copybook ([DLI-1.7.3806](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI-1/7/3806/DLI-1.7.3806.0001.jpg), issue #4442, 28 December 2026; the scan was opened in the review). It has the same words, which confirms the reading and 44 = x in *exploradores*. It writes *comisionados* with one o, so the second o of the cipher is a slip. The two words that went in cipher are underlined in the clear text.
 
 ## Internal check
 
@@ -71,7 +71,7 @@ Only seven complete five-letter windows survive the gaps on the reserved text. I
 ## Remaining gaps
 
 - `10745_R4`, the v of *revoltosos* (68 for 86) — blocker: too-short. A slip of the writer; the word is certain by the sense but counted as a hole.
-- DLI-1.7.3788, *comisioonados* (one o too many) — blocker: too-short. A slip of the writer.
+- DLI-1.7.3788, *comisioonados* (one o too many) — blocker: too-short. A slip of the writer, as the clear text (DLI-1.7.3806) shows; still counted as a hole.
 - `10745_R3` — blocker: too-short. The scan gives 67.55.60.71.50, hence *latrs*, joined by a dash to *revoltosos*. *latr[o]s* (an o left out, "thieves") would fit the sense; it occurs once and no parallel tests it, so it is a proposal and counts as a hole.
 
 ## Escalation

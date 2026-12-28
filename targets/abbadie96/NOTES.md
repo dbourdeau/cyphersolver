@@ -45,20 +45,30 @@ The short forms ክ and እግ are explained from general knowledge, not from a 
 - `decode.py` applies the swap by the order of each sign: 4 of 4 clear words match.
 - A separate reader (Claude, given only the pictures) transcribed all eight lines first and then found the same substitution, the same four pairs, and ክርስቶስ. It read the first sign of ሰንሰለት as ከ or ሰ, and the ግ of ድንግል as ማ by shape.
 - Prior art: catalogues of d'Abbadie, Chaîne (two collections), Zotenberg, Wright, the ten EMML volumes, Macomber's Jerusalem and Cairo inventories searched as text; three web searches. Nothing on this rule. Not seen: C. Conti Rossini's entry on this book (*Journal asiatique* 1912-1915; the parts of 1912 and 1915 were searched, the part of 1913 was not available), W. Leslau's articles on Ethiopian argots, *Encyclopaedia Aethiopica*, Bosc-Tiessé and Wion 2010.
-- Wright's catalogue mentions a list of "alphabets or modes of writing" on f. 48b of a British Museum book (printed p. 17); not seen, may be related.
+- Wright 1877, p. 17 (Orient. 494, f. 48b) has a list of "alphabets or modes of writing". The words he prints name the scripts of the peoples of Shem, Ham and Japheth (Syrian, Hebrew, Persian, Indian, Nubian, Greek, Georgian ...): not a secret writing, not related.
+
+## Transcription doubts
+
+- key, second line, the pair k-w - read: [k] ... ወ?; checked: image, decode, transcription; the k is under a blot, traces after "house" fit w; ክርስቶስ needs the pair
+- key, third line, the pair y-z - read: የ? ዘ; checked: image, decode (no word on the leaf uses this pair), transcription; the first sign is almost lost, its place in the alphabet gives y
+- words, line 1, second word of Christ - read: ዶጽ; checked: image, decode, transcription; the last sign may be ፅ, of the same sound
+- words, line 1, ህቅዪ?ፍ - read: እግዚ.ብ by the key; checked: image, decode, transcription; the third sign is uncertain
+- words, line 2, first word - read: ደዎ, ደዋ or ደዌ; checked: image, decode, transcription; an erasure beside it
+- words, line 2, ሰንሰለት - read: first sign ሰ; checked: image, decode, transcription; it looks like ከ by shape
+- words, line 3, ድንግል - read: ግ; checked: image, decode, transcription; it looks like ማ by shape
 
 ## Remaining gaps
 
-- ተከ and the first word of line 2 - read: not read; checked: image, two readers; blocked: an erasure and no clear partner
-- ህቅዪ?ፍ - read: perhaps God, shortened; checked: image; blocked: illegible, a letter seems missing
-- right ends of the lines - read: traces; checked: colour photograph, enhanced; blocked: illegible, faded and stained
-- pairs of the Amharic letters - read: ž-p, š-č̣ uncertain; checked: image; blocked: too short, no word uses them
+- ተከ and the word below it (28 signs in all, two of them here): the same two consonants d-w, vowels and meaning not settled; blocker: illegible. An erasure stands beside the clear word.
+- ህቅዪ?ፍ: perhaps God, shortened; blocker: illegible. One sign is uncertain and one seems to be missing.
+- right ends of the lines: traces; blocker: illegible. Faded and stained in the colour photograph; a photograph in ultraviolet light might show them.
+- pairs of the Amharic letters (ž-p, ǧ, š-č̣): uncertain; blocker: too-short. No word on the leaf uses them.
 
 ## Escalation
 
-- siblings: ff. 1-2, 83-84 and 85 of the book looked at; no more cipher
-- clear pages: four clear words used
-- known keys: the key is on the page
-- print: see Prior art
-- key rebuild: not needed
-- retry: better light (ultraviolet) on the leaf could give the right edge; needs the library
+- [x] siblings: ff. 1-2, 83-84 and 85 of the book looked at; no more cipher.
+- [x] clear-pages: the four clear words on the leaf used.
+- [x] known-keys: the key is on the page.
+- [x] print: the catalogues listed above under Earlier notices and Checks.
+- [x] key-rebuild: not needed; the pair k-w comes from ክርስቶስ.
+- [x] retry: the words were copied three times (first copy, blind copy, claims review); the third gave the match of the first word with the one below it.

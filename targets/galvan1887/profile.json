@@ -87,10 +87,19 @@
   {
    "date": "2026-12-27",
    "kind": "solver",
-   "what": "Contributor: a computer search for a table of three rows that gives Spanish.",
+   "what": "Contributor: simulated annealing for a table of three rows that gives Spanish (search.py); 20 = ch and 75 = b set by hand.",
    "result": "worked",
    "technique": [
-    "automated search (unspecified)"
+    "simulated annealing"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "The contributor's program run again in the review with 400,000 letters of es-gutenberg: 9 of 24 starts give the same text at -195.5, all but 20 (ch) and 26 (p); the next different text has -217.2. The numbers in random order, four times: best -278.7.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing"
    ]
   },
   {

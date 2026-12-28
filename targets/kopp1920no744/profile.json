@@ -1,0 +1,207 @@
+{
+ "schema_version": 1,
+ "target": "kopp1920no744",
+ "title": "Berlin to Moscow, SALAMBO dispatch 744, 15 December 1920, in Russian: circular saws ordered in Remscheid for Lezhava (catalogue 11235)",
+ "documents": [
+  {
+   "id": "11235",
+   "read": "read in part",
+   "shelfmark": "Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, I.301.8.660, part 6, PDF pp. 83 (lower), 84; Berlin relay 213 W95, Toruń 5248",
+   "date": "15 December 1920",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "route": "Berlin (Soviet mission, Viktor Kopp's numbered series) → Moscow (Georgy Chicherin), for A. M. Lezhava",
+   "places": {
+    "from": "Berlin",
+    "to": "Moscow"
+   },
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 425,
+    "distinct": 26,
+    "unit": "letters",
+    "measured": true,
+    "file": "ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=83",
+    "image_quality": "fair",
+    "notes": "By the contributor's agent, first without the key, then re-checked at 300 DPI with the key known (36 letters changed); one group lost in reception stands as ?????."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "Single ragged columnar transposition of Russian in Latin letters (SALAMBO), key 76, width 19, 425 letters.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28",
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has compared the reading with the scan.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No reading found in this repository, its issues and pull requests (contributor; Brice Dudout and the review, 28 Dec 2026). Printed Soviet collections not searched."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "tools": [
+   "Contributor's Blood SALAMBO solver (parallel tempering, Russian four-gram scorer)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Transcription from the page images without the key (cold pass).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Widths 18-28 annealed on the cold transcription; width 19 gave key 76 in 15 s (+0.151 a letter).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Contributor: 0 of 10,000 random 19-column keys, 0 of 171 swaps and 0 of 342 inserts as high on the cold transcription.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Re-check at 300 DPI with the key known: 36 letters changed (mostly q for g); the score rose to +0.658, which does not test those letters.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Brice Dudout and the review: the key applied to the issue's groups gives the issue's output; the order is in no key file of the repository. Review: reading.tsv, 32 of 70 words as received.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Annealing over column orders at width 19 on the transcription made without the key, scored with a Russian four-gram model; no crib.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.457143,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.tsv: 32 of 70 words as received, the transmitted stop counted as a word; 37 corrected and 1 unread word are holes.",
+  "verification": [
+   "matched control",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "not applicable",
+   "notes": "A transposition only moves letters, so the substitution-pairs test does not apply. See the control step."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4630",
+    "note": "Transcription, key 76, reading and translation, with Antigravity (Gemini); CC BY 4.0."
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue 11235."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "37 corrected words",
+    "blocker": "workable",
+    "detail": "Reconstructions to be checked on the scan, blind to the Russian, and by a reader of period Russian."
+   },
+   {
+    "item": "z at the end of the telegram number",
+    "blocker": "workable",
+    "detail": "Unread letter of the reference."
+   },
+   {
+    "item": "The lost group",
+    "blocker": "illegible",
+    "detail": "Five letters lost in reception; no second copy known."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "11235",
+    "label": "catalogue 11235",
+    "transcription": [
+     "transcription.md",
+     "ciphertext.txt"
+    ],
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "ru",
+    "summary": "To Lezhava: 7,500 circular saws of 38 inches and 7,500 of 40 inches ordered at 770 and 900 marks FOB Stettin, delivery from Christmas to 1 February, spread over the largest factories of Remscheid; the order was delayed for lack of money.",
+    "cipher_words": 70,
+    "holes": 38,
+    "read_share": 0.457,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4630 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Connected Russian on an order of saws; quantities, prices and places hang together, but only 32 of 70 words stand as received and most corrections are single letters."
+    }
+   }
+  ]
+ }
+}

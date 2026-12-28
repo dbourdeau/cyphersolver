@@ -27,13 +27,14 @@ FILMS = [
          links=[('https://www.youtube.com/watch?v=0smPXTeLBYc&hl=en', 'Watch on YouTube')],
          credit='Video: Brut, 13 December 2026, played from YouTube.'),
     dict(id='ljs51casebook', card='Can you read a tree?', title='Can you read a tree? Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51)',
-         src='ljs51casebook.mp4?v=5', vtt='ljs51casebook.vtt?v=5', poster='ljs51casebook-poster.jpg', secs=235, added='2026-11-27',
-         about='From a Gothic library onto the open book: learn to read the tree script of f. 63v branch by branch, see why a book of real '
-               'cipher letters is so rare, meet the compiler, very probably Ibn al-Durayhim, see how the keys were rebuilt and the misbound quire found, and watch '
-               'the last leaf give up its love poem.',
-         links=[('ljs51corpus.html', 'Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51)'), ('ljs51f48r.html', 'The riddle'), ('qaysarani1350.html', 'The poem')],
+         src='ljs51casebook.mp4?v=6', vtt='ljs51casebook.vtt?v=6', poster='ljs51casebook-poster.jpg', secs=293, added='2026-12-28',
+         about='Learn to read the tree script of f. 63v by counting branches, then see why the book it comes from matters: a medieval casebook of more than '
+               'two hundred ciphers, very probably by Ibn al-Durayhim. Seven of them were left without a full answer. The film follows how '
+               'six were read, by verse search, a misbound leaf, two dots and a computer, and stops at the 36 signs still unread.',
+         links=[('ljs51corpus.html', 'Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51)'), ('ljs51-cipher-98v-10.html', 'The old fur'), ('ljs51-cipher-1r-2.html', 'The last one')],
          credit='Manuscript images: University of Pennsylvania Libraries, Kislak Center, LJS 51, via OPenn (public domain). '
-                '3D model and readings: Cyphersolver. Synthetic voice: Kokoro. Original score.'),
+                'Readings made with AI (Claude, Anthropic); checked, corrected or solved in part by Brice Dudout, Cameron Wendt and '
+                'Alan Elbaum. Room: 3D model of the Sultan Hasan complex, Cairo, after Pascal Coste (1818–26). Synthetic voice: Kokoro. Original score.'),
     dict(id='siena1496', card='The Emperor’s cipher', title='The Emperor’s Cipher: Maximilian I to Siena, 1496',
          src='siena1496.mp4?v=1', vtt='siena1496.vtt?v=1', poster='siena1496_poster.jpg', secs=190, added='2026-11-25',
          about='Maximilian I, camped at Pisa in November 1496, puts his terms to Siena in a cipher of sixty invented signs. The key was '

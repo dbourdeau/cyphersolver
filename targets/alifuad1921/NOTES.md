@@ -31,7 +31,10 @@ The five key-B sheets and how they map to the catalogue:
   documents of the same report. Counts 1-1150, 1550-2400 and 4000-4300 were not found in parts 1-3 of file 658.
 - The same embassy traffic has two more keys recovered in the same work as **candidates**, not in this folder: key A
   (telegram 285 of 11 March 1921 = catalogue 6915, and telegrams of 24 and 27 March and 11-12 April) and key D
-  (catalogue 6912 and 6913, 5 July 1921). They will follow in their own folders when vetted (one key, one folder).
+  (catalogue 6912 and 6913, 5 July 1921). They will follow in their own folders when vetted (one key, one folder). Craig
+  Vander Galien posted the key A candidate on 28 December 2026 in
+  [#1978](https://github.com/dbourdeau/cyphersolver/pull/1978), where yrasool had posted transcriptions of 6915 and of
+  PDF pp. 18, 20, 22, 61 and 63 of part 1 (CC BY 4.0). It is still a candidate: every sheet was used in making it.
 
 ## The system
 
