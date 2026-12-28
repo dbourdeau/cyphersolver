@@ -1,6 +1,6 @@
 # aragon1676: Cardinal Pascual de Aragón to his brother Pedro de Aragón (BNE Mss/2043), system S1, p. 0496
 
-Status: read in part, open avenues (1277 of 1427 words, 89.5%; three rounds. 27 Dec 2026, Carlos Ortega: ff. 72-73, 277 of 330 words, and f. 660r, about 82 of 101; see "Two more papers". 26 Dec 2026, Carlos Ortega: a fuller key, 0.989 on a page set aside, and four papers of ff. 28-52, 836 of 901 words = 92.8%; see "Four papers of about 1675". 5 Nov 2026, Brice Dudout, p. 0496; 82 of 95 words = 86% without restorations; key partial by our protocol, 0.742 on a single held-out page; the page carries a contemporary margin decipherment).
+Status: read in part, open avenues (1298 of 1426 words, 91.0%; four rounds. 27 Dec 2026, second copy of the signs of Carlos Ortega's papers 5 and 6: ff. 72-73, 289 of 330 words, and f. 660r, 91 of 100; see "Papers 5 and 6, a second copy". 27 Dec 2026, Carlos Ortega: these two papers read, 277 of 330 and about 82 of 101; see "Two more papers". 26 Dec 2026, Carlos Ortega: a fuller key, 0.989 on a page set aside, and four papers of ff. 28-52, 836 of 901 words = 92.8%; see "Four papers of about 1675". 5 Nov 2026, Brice Dudout, p. 0496; 82 of 95 words = 86% without restorations; key partial by our protocol, 0.742 on a single held-out page; the page carries a contemporary margin decipherment).
 
 Contributed by Brice Dudout (Europe chiffrée), with Claude Opus 5.5 agents. Not in the catalogue; first reported in issue #254
 (new lead "BNE Mss/2043"). No DECODE record found, nothing at Cryptiana (Tomokiyo), no edition found.
@@ -117,6 +117,28 @@ Contributed by Carlos Ortega (coforfe) with Claude Code, issue #4392, CC BY 4.0.
 
 Files: `medellin_transcription_2.txt`, `medellin_decode_2.py`, `medellin_decryption_2.txt`, `medellin_reading_2.md`, `medellin_translation_2.md`, `medellin_clear_copy_f75r.txt`.
 
+## Papers 5 and 6, a second copy of the signs (27 Dec 2026)
+
+The key and the first reading of these papers are Carlos Ortega's (coforfe, issue #4392); this is a fuller reading with his key, unchanged. By AI agents for Brice Dudout.
+
+A separate AI reader copied ff. 72r-74v and f. 660r by shape from enlarged strips, without having seen the first copy, the key, the reading or the clear copy. The two copies agree on 0.964 of the signs. Where they differ, the sign was settled on the enlarged image, by shape (`medellin_sign_changes_3.tsv`). The rule was written before the count (`medellin_criterion_3.md`): a letter lost in the fold, left out by the writer, supplied, or read from a sign that stays doubtful makes the word a hole, even where the clear copy gives it. The AI agent who settled the signs knew the first reading and the clear copy.
+
+| paper | first reading | this count |
+|---|---|---|
+| 5, ff. 72r-73v | 277 of 330 (83.9%) | 289 of 330 (87.6%) |
+| 6, f. 660r | about 82 of 101 (81%) | 91 of 100 (91.0%) |
+
+The stricter rule also turns some words of the first count into holes (*generica*, *minutado*, *resoluciones*, *dije*, *y* twice, *con* on f. 73r). Against the clear copy the decode of paper 5 agrees on 0.958 of the letters; the best of 200 shuffled tables gives 0.191.
+
+- **F. 660r, lines 3-11 now build sentences.** *Lo que puedo responder* (not *No … puedo*); *di quenta a V. Em.*; *añadiendo havía entendido el que V. Em. sería uno de los que fuesen a [ella]*. The letters *ya, yo* (la, lo) and *ga, go* (na, no) can be told apart on the image: the second pair has a closed bowl.
+- **End of paper 5.** The clear copy ends on f. 75v with one line, *apartado de ser obligacion de Juramento* (`medellin_clear_copy_f75v.txt`). The cipher has *obligacon de juramento*. So *obligación de juramento*, not *obligado con juramento*.
+- *Envio las copias*, *tuve*, *respondi*, *seis*, *haviendome*, *decirme*, *cartuja*, *quiera*, *gran*, *reconocer* now come from the signs; ff. 72v and 73v lose the ends of many lines in the fold.
+- **Open:** on f. 660r the mark `xe` stands on the line after *ella*, *criados* and *dias*, not above a sign. It may be a stop there. The key makes it cancel the letter before, so the three words stay holes.
+- Papers 1-4: a look at ff. 28r-v found the slips *hever* and *mater[i]a* on the paper as Carlos Ortega had them. Nothing is changed there.
+- No person has checked the signs or the reading.
+
+Files: `medellin_transcription_3.txt`, `medellin_copy_B_3.txt` (the blind copy as handed in), `medellin_sign_changes_3.tsv`, `medellin_decryption_3.txt`, `medellin_reading_3.md`, `medellin_translation_3.md`, `medellin_clear_copy_f75v.txt`, `medellin_criterion_3.md` and `medellin_criterion_3.sha256`, `medellin_count_3.py`.
+
 ## Transcription doubts (ff. 28-52)
 
 - three lines of f. 50v - read: after the clear copy was seen (a bad crop had left them out); checked: image, decode (by the contributor)
@@ -139,8 +161,9 @@ Files: `medellin_transcription_2.txt`, `medellin_decode_2.py`, `medellin_decrypt
 
 ## Remaining gaps
 
-- ff. 72-73: 53 of 330 words with a sign misread or skipped - blocker: workable (compare 12/19, 10/to, 20/tu on the image; f. 75v gives the end of the clear copy)
-- f. 660r: about 19 of 101 words, most in lines 6 and 8-11 - blocker: workable (a second transcription; *ga/ya* in this hand)
+- ff. 72-73: line ends of ff. 72v and 73v in the fold, 28 of 330 words - blocker: needs-physical-access; the clear copy gives the words, the signs need a photograph with the volume opened wider
+- ff. 72-73: 13 more words: doubtful signs (*Justamente*, *estado*, *y* twice, *minutado*, *generica*, *con* on f. 73r, *en*), 666 in *vea*, `cu` = *bu* in *tribunal*, slips or missing letters (*han*, *o*, *obligacion*) - blocker: illegible; two separate copies and enlarged strips do not settle the doubtful signs
+- f. 660r: 9 of 100 words (*Del*, *duque*, *Sogorbe*, *forma*, *ella*, *publicada*, *criados*, *quatro*, *dias*) - blocker: open-codes; `do` and the sign after *du* have no value in the key, `xe` on the line is not settled, the heading runs into the fold, *publicada* is written without its *d*, one sign of *quatro* is doubtful
 - 13 of 95 margin words restored from the margin, not given by the key ("en", "la", "con", "que" x3, "lo", "hando", "cierto", "ahi", "se" x2, "mui"), and the cipher stretches "tararahasii", "hsmir", "enne", "eyseco", "prohcp", "lapide" - blocker: open-codes; the key is partial (0.742 on the held-out page) and the signs behind these stretches have no settled value
 - 3 illegible signs and 7 doubtful signs given as A|B in the transcription (pale ink, crossing interlinear writing) - blocker: illegible; a second reader or a better image would settle them
 - start of the right-page margin lines, caught in the binding ("mel ar", "tado", "me as", "contentar e", "el iene") - blocker: needs-physical-access; only the cut margin is on the scan
@@ -155,7 +178,7 @@ Oropesa and Valencia/Valenzuela are not established here; the content points to 
 
 ## Open avenues
 
-F. 75v, the end of the clear copy of paper 5, is online and not transcribed. A second, independent transcription of ff. 72-73 and f. 660r would close most of the gaps there.
+F. 75v and the second copy of ff. 72-73 and f. 660r were done on 27 Dec 2026. A second copy of ff. 30-31 and 50-52, and p. 0496 with the fuller key by the strict count, are still to do.
 
 ## Escalation
 
@@ -165,4 +188,5 @@ F. 75v, the end of the clear copy of paper 5, is online and not transcribed. A s
 - [x] print: web searches 4-5 Nov 2026 found no edition or study of these letters; nothing at Cryptiana (Tomokiyo); no DECODE record; Maura (Vida y reinado de Carlos II) and studies of Valenzuela and Juan Jose, which may quote the cardinal's letters in clear, were not opened
 - [x] key-rebuild: CLE_C08c learned by EM alignment on 14 cipher/clear pairs, with the 6/10/20, 21/24/31 and 28 sign shapes settled on blind shape plates by Brice Dudout, then frozen by SHA-256 before p. 0496 was opened
 - [x] key-rebuild, 26 Dec 2026: fuller key from ff. 135v-136r (0.989 on ff. 136v-137r); p. 0496 transcribed again with it on 27 Dec 2026
+- [x] retry, 27 Dec 2026: ff. 72r-74v and f. 660r copied a second time by a separate reader and decoded with the same key (289 of 330 and 91 of 100 words)
 - [x] retry, 27 Dec 2026: p. 0496 transcribed again and decoded with the fuller key (63 of 99 words whole, against 45)

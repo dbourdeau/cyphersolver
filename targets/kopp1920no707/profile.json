@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "target": "kopp1920no707",
+  "title": "Viktor Kopp to Georgy Chicherin, SALAMBO radiogram 707, 11 December 1920",
+  "documents": [
+    {
+      "id": "kopp1920no707",
+      "read": "not read",
+      "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 6, f. 752, PDF p. 52, lower message",
+      "date": "11 December 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Viktor Kopp, Berlin → Georgy Chicherin, Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian in Latin transliteration",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Service text only. No clear copy or earlier decipherment found."
+      },
+      "length": {
+        "tokens": 363,
+        "distinct": 26,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=52",
+        "image_quality": "fair",
+        "notes": "363 written positions; the indicator gives 402 cells. Losses are fitted (key.json layout). Letters settled by two blind readers on 22 Dec 2026."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Ragged single columnar transposition, width 26, on 402 cells of Latin-script Russian (SALAMBO).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "random",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-22",
+    "human_role": "Andrew Beling directed the work with AI agents; no person has checked a letter against the scan.",
+    "models": [
+      "Claude Opus 5.5 (order screen, fit, reading, two blind letter readers, blind second reader)",
+      "GPT-6.2 Sol (first transcription, 12 Dec 2026)"
+    ],
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "Catalogue, upstream targets, open and closed pull requests and issues, DVP SSSR vols. II and III searched; see PRIOR_ART.md."
+    },
+    "attack": "sibling key",
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "tools": [
+      "recovery/salsa.c (annealing over order and loss placement)",
+      "recovery/layout.py (exhaustive loss placement)",
+      "recovery/build_lm.py (four-gram model)"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Froze the written groups and masks from the scan.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "sibling key",
+      "what": "33 held orders tried unchanged on the raw tape, without fitted losses; all missed.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "sibling key",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring",
+        "exhaustive search"
+      ],
+      "what": "97 held SALAMBO orders screened on this wire with the order fixed and losses fitted; chicherin1920no7950 stood out, then passed 200 random orders of its width.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Two blind readers re-read every line on the scan under a stamped rule; 13 groups changed.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring",
+        "exhaustive search"
+      ],
+      "what": "Order held fixed, losses refitted on the settled stream: 0.141 per cell against at most -0.008 for 200 random orders (z 13.6).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "reading",
+      "what": "First reading 2 literal of 67 words; a blind second reading in evidence/second-reading.tsv.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "method": "read with known key",
+    "method_basis": "Known key: the width-26 order of family 35, recovered from Chicherin's SALAMBO dispatch 7950 in our merged target `chicherin1920no7950`, applied unchanged. Annealing only over the placement of reception losses, at the cell count given by the indicator, scored by a Russian four-gram model in the Polish copies' Latin transliteration. The model was trained only on the text layer of Dokumenty vneshnei politiki SSSR vol. III (pages 1-599; pages 600 and later held out for test plants) and the frozen Russian Wikipedia sample of targets/stomoniakov1921, blurred for 13% Morse noise (recovery/build_lm.py, lm_noisy.bin sha256 0b4e87f7d8ecc512). No plaintext of this message entered the search.",
+    "key_file": [
+      "key.json"
+    ],
+    "contribution": [
+      "transcription"
+    ],
+    "fraction_read": 0.029851,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "2 literal lexical words of 67 in evidence/reading.tsv (4 of 69 counting the 2 transmitted stops as words); 4 restorations and 61 unresolved words count as holes; separators excluded.",
+    "verification": [],
+    "credits": [
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "note": "With AI agents. Order screen, letter settling, fitted layout, reading and translation.",
+        "date": "2026-12-22",
+        "source": "NOTES.md"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "note": "With AI agents. Transcribed the Polish copy from the scan; settled on 22 Dec 2026 by two blind readers.",
+        "date": "2026-12-22",
+        "source": "ciphertext.txt"
+      },
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "note": "Catalogued the Warsaw SALAMBO traffic.",
+        "date": "2026-12-08",
+        "source": "https://cyphersolver.com/solve/6812.html"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Letters the restored words still change",
+        "blocker": "needs-physical-access",
+        "detail": "5 letters in evidence/remaining-letters.tsv: 2 reception error, 2 length repair, 1 fitted loss. A second reception or the sender's copy would settle them."
+      },
+      {
+        "item": "Fitted losses (key limit)",
+        "blocker": "needs-physical-access",
+        "detail": "The reading depends on loss placements that are fitted, not seen. Only a second reception can confirm them."
+      },
+      {
+        "item": "Restored and unresolved words",
+        "blocker": "illegible",
+        "detail": "Morse reception errors in the Polish copy."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "kopp1920no707",
+        "transcription": [
+          "ciphertext.txt"
+        ],
+        "decryption": [
+          "decryption.txt"
+        ],
+        "reading": "reading-ru.md",
+        "translation": "translation.md",
+        "state": "decoded, not read",
+        "language": "ru",
+        "summary": "Fragments only: work; the country; direct; must receive; a name ending -ovsky.",
+        "cipher_words": 67,
+        "holes": 65,
+        "read_share": 0.029851
+      }
+    ],
+    "provenance": "contributed"
+  }
+}

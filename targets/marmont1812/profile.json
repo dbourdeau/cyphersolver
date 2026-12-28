@@ -115,10 +115,11 @@
   ],
   "attack": "key from archive",
   "first_date": "2026-10-28",
-  "last_date": "2026-10-28",
+  "last_date": "2026-12-27",
   "human_role": "Brice Dudout chose the target from the catalogue and set the rules (frozen key before validation, held-out checks, prior-work search the day of publication); AI agents transcribed, solved, checked and wrote up. Doubtful signs were settled by targeted visual review where stated.",
   "models": [
-   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout",
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout (re-reading of 27 Dec 2026)"
   ]
  },
  "solution": [
@@ -175,6 +176,15 @@
    "kind": "verification",
    "what": "Claude Opus 5.5 (PR review on merge): class read in part (N.73 about 85%); N.29 (Jardet, a different cipher, deciphered at the time) taken out of documents and kept as context in NOTES; N.73 translation drafted on review; N.34 graded A, N.73 B.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Criterion hashed first; page images copied again blind (176 + 267 numbers) and 84 table cells read again blind. Eleven misread numbers corrected (mostly 1 taken for 8, 3 or 5), N.73 reads through. Sure by the rule: 409 of 443 (0.923); 23 fit only by the opening or sound of the entry; 11 gaps. Under 0.95, fraction_read unchanged. Files in reread_2026-12-27/.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -187,8 +197,8 @@
    "sender or date identified"
   ],
   "fraction_read": 0.92,
-  "fraction_read_method": "estimated",
-  "fraction_read_source": "Both letters: N.34, 259 of 267 numbers read; N.73, about 150 of 176 (about 85%, the Spanish copy miscopied in places): (259 + about 150) / (267 + 176). Estimated on review, 27 Oct 2026.",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reread_2026-12-27/status.tsv (count.py): 409 of 443 cipher numbers sure by the rule hashed beforehand (0.923): N.34 252 of 267, N.73 157 of 176; 23 more fit only by the opening or the sound of the entry and are not counted; 11 gaps.",
   "first_break": true,
   "verification": [
    "matched control",
@@ -217,8 +227,12 @@
   ],
   "gaps": [
    {
-    "item": "N.73 (751): about 26 numbers unresolved (copying errors)",
-    "blocker": "illegible"
+    "item": "N.73 (751): four numbers (345, 1186, 436, 1006) whose table entry does not fit",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "N.34: seven numbers (238, 525 three times, 266, 981, 372) whose table entry does not fit",
+    "blocker": "no-key-material"
    }
   ],
   "texts": [
@@ -246,14 +260,15 @@
     "decryption": "decryption_N73.txt",
     "language": "fr",
     "state": "read in part",
-    "note": "About 85% read; faulty Spanish copy. Working notes in French: reading_N73_partial.md.",
-    "reading": "reading_N73_partial.md",
+    "note": "157 of 176 numbers sure (89.2%), 15 more by the opening of the entry, 4 gaps, after the re-reading of 27 Dec 2026. First working notes in French: reading_N73_partial.md.",
+    "reading": "reread_2026-12-27/reading_N73_v2.md",
     "translation": "translation_N73_draft.md",
     "reading_review": {
      "grade": "B",
-     "by": "Claude Opus 5.5 (PR review on merge)",
-     "date": "2026-10-27",
-     "note": "No translation and no established text in the folder, only the French working notes reading_N73_partial.md. Read as sentences: A1 (certitude absolue ... dans le Nord), B1 (J’écris itérativement au général Caffarelli ...), B2-B5 (Drouet to follow Hill’s movements; matériel d’artillerie à Talavera) are coherent; A2, A3 and B6 have several holes and guessed words. Coherent but raw, about 85%; it needs an English translation before the entry passes (draft in wu2/marmont1812_translation_N73_draft.md)."
+     "by": "PR review of #4500 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "reread_2026-12-27/reading_N73_v2.md read against the line-by-line status: every cipher passage is now a French sentence that runs on from the clear text, A2, A3, B1 and B6 included. B because 15 numbers are used by the opening or the sound of their entry only and four do not fit (imposée, probabilités, chevaux d'artillerie, par le Puerto). Not compared with the scan."
     }
    }
   ],

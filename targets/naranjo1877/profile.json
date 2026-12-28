@@ -72,6 +72,42 @@
     "image_quality": "good",
     "notes": "Copied from the scan by an AI agent in the review of issue #4238 (26 Dec 2026), because the issue gives the letters and not the numbers; the decode agrees with the contributor's in every sign. No person has checked it."
    }
+  },
+  {
+   "id": "11685 pp. 94-95",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11685, PDF pp. 94-95",
+   "date": "1877-11-09",
+   "year": 1877,
+   "country": "Mexico",
+   "route": "Monterrey -> Mexico City",
+   "places": {
+    "from": "Monterrey",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 11685 pp. 96-97.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 421,
+    "distinct": 26,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_11685-94.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11685.pdf#page=94",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the image in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -116,7 +152,7 @@
    "claude-opus-5-6"
   ],
   "first_date": "2026-12-26",
-  "last_date": "2026-12-26"
+  "last_date": "2026-12-28"
  },
  "solution": [
   {
@@ -142,6 +178,12 @@
    "kind": "reading",
    "what": "24 of 34 and 15 of 19 cipher words sure; every hole is a wrong, extra or missing number on the form. Second copy and decode in the review.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Issue #4505, repeated by script: the key as it stood gives 401 of 421 numbers of the telegram of 9 November 1877; the clear copy adds 16 = ll.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -175,21 +217,41 @@
     "role": "key or decipherment used",
     "note": "Clear copy of the telegram of 10 November 1877 (PDF p. 104).",
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11685.pdf#page=104"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher",
+    "date": "2026-12-27",
+    "note": "Telegram of General Naranjo, 9 November 1877, with its clear copy; the value 16 = ll. With Claude Opus 5.6; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4505"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-27",
+    "note": "Copies of the telegrams. With Claude Opus 5.6; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4505"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copy in the same files (11685 pp. 96-97).",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11685.pdf#page=96"
    }
   ],
   "gaps": [
    {
-    "item": "14 words with a wrong, extra or missing number on the form",
+    "item": "13 words with a wrong, extra or missing number on the form",
     "blocker": "no-key-material",
     "detail": "The figures are clear on the scan; the slips are the sender's or the telegraph's. The key is rebuilt, so a corrected word stays a hole. No second copy of either telegram is known."
    }
   ],
   "key_evidence": "The clear copy of the time of Naranjo's telegram of 10 November 1877 (PDF p. 103-104) gives 15 of the 24 values.",
-  "notes": "39 of 53 cipher words sure (73.6%).",
-  "fraction_read": 0.736,
+  "notes": "The first two telegrams: 40 of 53 cipher words sure (75.5%).",
+  "fraction_read": 0.901,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "Strict count of texts/reading_*.md: (24 + 15) of (34 + 19) cipher words.",
+  "fraction_read_source": "118 of 131 cipher words: 40 of 53 in the first two telegrams (strict count of texts/reading_*.md), 78 of 78 in that of 9 November (issue #4505, clear copy).",
   "key_file": "key.tsv",
   "texts": [
    {
@@ -222,18 +284,41 @@
     "reading": "texts/reading_11685-137.md",
     "translation": "texts/translation_11685-137.md",
     "language": "es",
-    "summary": "Arrests go on; strangers from New Orleans have come to Brownsville and lodge with Escobedo. 15 of 19 cipher words sure.",
+    "summary": "Arrests go on; strangers from New Orleans have come to Brownsville and lodge with Escobedo. 16 of 19 cipher words sure.",
     "state": "read in part",
     "clear_markup": "⟨⟩",
     "cipher_words": 19,
-    "holes": 4,
-    "read_share": 0.789,
+    "holes": 3,
+    "read_share": 0.842,
     "reading_review": {
      "grade": "B",
      "by": "PR review of #4238 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-26",
      "note": "Coherent sentences that join the clear words of the telegram; four words with a slip."
+    }
+   },
+   {
+    "doc": "11685 pp. 94-95",
+    "label": "9 November 1877, Naranjo: Escobedo expected at Brownsville",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_11685-94.txt",
+    "decryption": "decryption_11685-94.txt",
+    "reading": "reading_11685-94.md",
+    "reading_section": "## 9 November 1877, Naranjo: Escobedo expected at Brownsville",
+    "translation": "translation_11685-94.md",
+    "summary": "Naranjo passes on Canales: Amador and Cisneros took the guard posts at China and Méndez, Escobedo is expected at Brownsville; a column under Colonel Mier has left for Linares.",
+    "cipher_words": 78,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "68 of 78 cipher words straight from the key, 10 with a slip in the numbers from the clear copy, 0 not settled.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4505 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Read in Spanish: clear and cipher together. 68 of 78 cipher words straight from the key, 10 with a slip in the numbers from the clear copy, 0 not settled. Not compared with the scan. No person has checked it."
     }
    }
   ]

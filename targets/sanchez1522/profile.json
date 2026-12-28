@@ -941,7 +941,7 @@
       "id": "R9633",
       "read": "read in part",
       "shelfmark": "RAH, Signatura 9/26, f. 4-7 (DECODE R9633)",
-      "date": "unknown (postscripts 'a iiij' and 'a v del dicho')",
+      "date": "1522-09-05 (month from the printed inventory of the Salazar collection, entry 3264; the postscripts give 'a iiij' and 'a v del dicho')",
       "year": 1522,
       "country": "Spain",
       "route": "Venice -> imperial court",
@@ -2140,7 +2140,7 @@
       {
         "item": "R9633 (ff. 4r-7v): the date",
         "blocker": "no-key-material",
-        "detail": "20 Dec 2026: the clear postscripts give only 'a iiij del dicho' and 'cerrada a v del dicho'; not calendared in CSP Spain 2; content suggests early September 1522 (proposal, not checked)"
+        "detail": "20 Dec 2026: the clear postscripts give only 'a iiij del dicho' and 'cerrada a v del dicho'; not calendared in CSP Spain 2. 27 Dec 2026: the printed inventory of the Salazar collection, entry 3264, gives 5 September 1522, Venice, without a basis (issue #4563); the day agrees with the postscript. Only the month still rests on the inventory and the content"
       },
       {
         "item": "R9608, R9603, R9604, R9609, R9611, R9612, R9618, R9620, R9623, R9628, R9630, R9594, R9631: code groups absent from the key (29, 110, 89, 38 and 156 words)",
@@ -2164,6 +2164,13 @@
       }
     ],
     "credits": [
+      {
+        "who": "coforfe",
+        "role": "new cipher",
+        "date": "2026-12-27",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/4437",
+        "note": "Carlos Ortega with Claude: found and copied two letters in this key, Venice, 1524 (venice1524/, with its own profile); not in the counts of this target"
+      },
       {
         "who": "tomokiyo",
         "role": "key or decipherment used",
@@ -2241,6 +2248,13 @@
         "date": "2025-09-06",
         "source": "https://cryptiana.web.fc2.com/code/AlonsoSanchez.htm",
         "note": "R9621: printed entire in 2025 (from the decipherment under its cipher) and the last paragraph of R9623; this project's reading of R9621 (20 Dec 2026) came from the same decipherment of the time"
+      },
+      {
+        "who": "hammarlind",
+        "role": "pointer",
+        "date": "2026-12-27",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/4563",
+        "note": "Date of R9633 in the printed inventory of the Salazar y Castro collection, entry 3264: 5 September 1522, Venice"
       }
     ],
     "texts": [
@@ -3025,7 +3039,7 @@
       },
       {
         "doc": "R9633",
-        "label": "R9633, Venice, 1522, postscripts of the 4th and 5th (month not named) (RAH Salazar 9/26 ff. 4r-7v)",
+        "label": "R9633, Venice, 5 Sept 1522 (month from the printed inventory) (RAH Salazar 9/26 ff. 4r-7v)",
         "transcription": [
           "dudout/R9633_forms_signs.txt",
           "R9633_signs.txt",
@@ -3040,7 +3054,7 @@
         "translation": "R9633_en.md",
         "state": "read in part",
         "language": "es",
-        "summary": "Sánchez to Charles V: the Venetians tell Sánchez and the English ambassador that the treaty of London lapsed with Leo X's death and that they will not join against France before peace with the Emperor; the French envoy's request; Sánchez's letter to the ambassador in England; the English envoy, a 'pensioner' of the Venetians at 1,000 ducats a year; troops in the Bresciano and at Verona; the Pope's letters; goods and galleys held in England. Date not given in clear beyond the 4th and 5th; the content suggests early September 1522 (a proposal, not checked). Not in CSP Spain 2.",
+        "summary": "Sánchez to Charles V: the Venetians tell Sánchez and the English ambassador that the treaty of London lapsed with Leo X's death and that they will not join against France before peace with the Emperor; the French envoy's request; Sánchez's letter to the ambassador in England; the English envoy, a 'pensioner' of the Venetians at 1,000 ducats a year; troops in the Bresciano and at Verona; the Pope's letters; goods and galleys held in England. Closed on the 5th by its own postscript; the printed inventory of the collection gives 5 September 1522. Not in CSP Spain 2.",
         "cipher_words": 1734,
         "holes": 175,
         "read_share": 0.899,

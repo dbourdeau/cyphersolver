@@ -1,0 +1,27 @@
+{
+  "catalogue_id": 9171,
+  "target": "swet1921no157a",
+  "system": "SWET-RU (Soviet 1921 diplomatic two-digit Russian substitution + columnar transposition)",
+  "order_code": "083",
+  "novel_order": true,
+  "order_source": "Genuinely novel 19-column SWET Order 083 (absent from targets/swet1921/pool.tsv, targets/swet1921_latin/orders.tsv, and all existing targets/swet* permutations), recovered strictly ciphertext-only on #9171.",
+  "width": 19,
+  "payload_digits": 668,
+  "shape": "19 columns x 35..36 rows = 668 digits (3 columns of length 36, 16 columns of length 35)",
+  "layout_adjustments_verified_on_scan": {
+    "duplicate_removed": "L08 g11-g12: 81140[3/] followed by clean retype 81140 (one duplicate dropped -> exact 25-group count between 00075 and 00100)",
+    "double_strike_fixed": "L04 g8: 755531 -> 75531 (extra 5 double-struck)",
+    "spacing_normalized": "L08 g4: 3566392321 split to 35663 92321; L11 g13: '9574 9' merged to 95749",
+    "short_4digit_slots": {"1546": "15?46 (missing middle indicator digit)", "4664": "46?64"},
+    "crisp_scan_digit": "L06 g1: 00409 (crisp 9 verified on 660_1_p094.jpg)"
+  },
+  "indicators": {
+    "opener": "60608",
+    "early": "78?3314538 (a=0?3 matching 083 due to short 15?46; c=668)",
+    "late": "9276324588 (order=083, length=668; late quintets in order-then-length sequence)"
+  },
+  "readout_order_0based_block_to_col": [
+    1, 7, 15, 17, 12, 0, 5, 8, 11, 14, 16, 13, 3, 6, 9, 10, 2, 18, 4
+  ],
+  "external_substitution_table": "targets/swet1921/key.tsv (strictly external frozen table, zero edits)"
+}

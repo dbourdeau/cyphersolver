@@ -37,6 +37,42 @@
     "image_quality": "good",
     "notes": "Transcribed by a Claude agent (Opus 5.6) from the Memórica PDF (150 dpi images); then a second, blind transcription by another Claude agent that saw only the images. The two agree except where NOTES.md says so. No person has checked it."
    }
+  },
+  {
+   "id": "11686 p. 136",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11686, PDF p. 136",
+   "date": "1879-06-09",
+   "year": 1879,
+   "country": "Mexico",
+   "route": "San Luis Potosí -> Mexico City",
+   "places": {
+    "from": "San Luis Potosí",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 11686 p. 137.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 118,
+    "distinct": 46,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1879.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11686.pdf#page=136",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the image in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -81,7 +117,7 @@
    "claude-opus-5-6"
   ],
   "first_date": "2026-12-22",
-  "last_date": "2026-12-22"
+  "last_date": "2026-12-28"
  },
  "solution": [
   {
@@ -117,6 +153,12 @@
    ],
    "what": "Reading made by the working agent; a second Claude agent, given only the raw decodes, divided and graded the words without seeing the first reading: 36 of 37 cipher words sure, 0 probable, 1 open.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Issue #4505, repeated by script: the key unchanged gives 115 of 118 numbers of a telegram of 9 June 1879 with a clear copy.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -164,6 +206,26 @@
     "note": "With Anthropic Claude: the raid on Catorce of 24 July 1878 found in print, and a second copy of the 206 numbers, all the same (issue #4059).",
     "date": "2026-12-25",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4059"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher",
+    "date": "2026-12-27",
+    "note": "Telegram of 9 June 1879 in the key of July 1878, with its clear copy. With Claude Opus 5.6; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4505"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-27",
+    "note": "Copies of the telegrams. With Claude Opus 5.6; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4505"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copy in the same files (11686 p. 137).",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11686.pdf#page=137"
    }
   ],
   "gaps": [
@@ -173,7 +235,7 @@
     "detail": "An empty cell of the table; probably a slip for 29 = i."
    }
   ],
-  "notes": "Decoded, not read: no reading_review. Our count: 29 of 36 cipher words without a slip (35 of 36 when words with one wrong number are counted), 0 probable, 1 open.",
+  "notes": "Decoded, not read: no reading_review. Our count: 29 of 36 cipher words without a slip (35 of 36 when words with one wrong number are counted), 0 probable, 1 open. The count is of the first telegram; the second (9 June 1879, 24 cipher words) is read.",
   "fraction_read": 0.806,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
@@ -190,7 +252,31 @@
     "summary": "Pedro Martínez, the Palacios and Amador attack the small garrison of Catorce; more cavalry may be needed. 29 of 36 cipher words without a slip.",
     "translation": "texts/translation_9920-66.md",
     "state": "decoded, not read"
+   },
+   {
+    "doc": "11686 p. 136",
+    "label": "9 June 1879, Díez Gutiérrez: a revolution on a pretext",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_1879.txt",
+    "decryption": "decryption_1879.txt",
+    "reading": "reading_1879.md",
+    "reading_section": "## 9 June 1879, Díez Gutiérrez: a revolution on a pretext",
+    "translation": "translation_1879.md",
+    "summary": "Flores tells Díez Gutiérrez that a revolution is being attempted on the pretext of the exhibition and the stamp law.",
+    "cipher_words": 24,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "21 of 24 cipher words straight from the key, 3 with a slip in the numbers from the clear copy, 0 not settled.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4505 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Read in Spanish: clear and cipher together. 21 of 24 cipher words straight from the key, 3 with a slip in the numbers from the clear copy, 0 not settled. Not compared with the scan. No person has checked it."
+    }
    }
-  ]
+  ],
+  "key_evidence": "A second telegram, of 9 June 1879 with a clear copy of the time, is read by the key unchanged: 115 of 118 numbers (issue #4505)."
  }
 }

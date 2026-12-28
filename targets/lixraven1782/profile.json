@@ -155,7 +155,7 @@
   "fraction_read_unit": "words",
   "fraction_read_source": "count.py on words.tsv: 209 of 214 cipher words given by key.tsv with every sign sure; two words with a sign that can be c or e, one blotted sign and two slips of the writer are not counted.",
   "key_evidence": "The writer's own description of the cipher (inv. 611 scan 501) and the passage it names (inv. 94 scan 271, key_source.txt) give the same alphabet, 23 letters of 23 (derive_key.py).",
-  "verification": ["matched control", "key confirms", "statistical test"],
+  "verification": ["matched control", "key confirms", "statistical test", "independent verification"],
   "provenance": "contributed",
   "credits": [
    {
@@ -163,6 +163,13 @@
     "role": "new cipher with solution",
     "date": "2026-12-25",
     "note": "Andrew Beling, with AI agents: letter located, transcribed and read; key and its source found"
+   },
+   {
+    "who": "nithinnagarajan",
+    "role": "verification",
+    "date": "2026-12-27",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4497",
+    "note": "With Claude: the whole enciphered part copied again blind from the scans and the key sought from that copy; 24 of 24 key signs and 1,032 of 1,038 text signs agree; the source of the alphabet seen again on two scans."
    }
   ],
   "gaps": [

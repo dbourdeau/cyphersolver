@@ -1,0 +1,9 @@
+# SWET Transposition Order 028 (w = 29, odd width)
+# Recovered ciphertext-only and verified on NARA M316-044-0498 (SWET 725, 2 August 1921, Cat #12697 / #9187)
+# Also independently confirms companion CAW-WBH wire #9173 (Nr. 593, 1 July 1921) and matches the tail (2, 5)
+# published by David Oranchak on 21 Dec 2026 (distinct from the swapped-tail 5, 2 variant of 29 June 1921 in brodowski1921no582).
+# Indicators: a = b = 028, c = e = 356 (12 x 29 + 8 = 356 digits = 178 dinomes)
+# 0-based column readout order (block k -> column c):
+12 17 22 7 18 20 26 15 0 4 9 1 23 6 13 16 21 24 27 10 14 28 8 3 19 25 11 2 5
+# 1-based column readout order:
+13 18 23 8 19 21 27 16 1 5 10 2 24 7 14 17 22 25 28 11 15 29 9 4 20 26 12 3 6

@@ -61,6 +61,7 @@ Full breakdown across all **`N = 54`** body tokens (reclassifying `ne` as clear 
 4. **`10775` (19 Dec 1903, `CDLIV.2a.1903.11.131`, unsigned → Noetzlin, Paris):**
    - Verbatim: `Agrafez librement jonquille ganelon cerveau gerbages Stridais chevaliez intention donner carapacon pekin`
    - Decoded: `Agissez librement au sujet de prix et quantités. ~supposais [Stridais] ~connaissiez [chevaliez] intention donner ~dividende [carapacon ~ caparacon] [pekin?].`
+   - Later (issue #4567, 27 Dec 2026): `pekin` = 20 %, worked out from `pekin pauvresse` = 21 % of January 1904; full reading in [reading_10775.md](reading_10775.md).
    - `carapacon` is a 1-pair metathesis (`p↔r` transposition across `a`) of `caparacon = dividende` (used in `10774` two days earlier).
 
 ## 1901 `CLAVE.` Cross-Check (`CDLIV.2a.1901.11.24246`, 29 Nov 1901)

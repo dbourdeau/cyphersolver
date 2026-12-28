@@ -1,0 +1,232 @@
+{
+ "schema_version": 1,
+ "target": "swet1921no716",
+ "title": "SWET radiogram no. 716, Viktor Kopp (Berlin, relaying Ionov) to Georgy Chicherin (Moscow, for Lev Kamenev), 29 July 1921 (catalogue 11245)",
+ "documents": [
+  {
+   "id": "11245",
+   "country": "Soviet Russia",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "German/Polish routing header and Kopp signature in clear; no decipherment on the sheets."
+   },
+   "read": "not read",
+   "date": "1921-07-29",
+   "year": 1921,
+   "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 1, PDF pp. 127-128 (ff. 126-127, Berlin radiogram 716, relay 367 W150)",
+   "route": "Viktor Kopp (Berlin, relaying Ionov) -> Georgy Chicherin (Moscow, for Lev Kamenev)",
+   "places": {
+    "from": "Berlin",
+    "to": "Moscow"
+   },
+   "pages": 2,
+   "length": {
+    "tokens": 131,
+    "distinct": 129,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=127",
+    "corrections": 1,
+    "image_quality": "good",
+    "notes": "All 131 handwritten pencil groups verified on zoomed crops of native CAW-WBH scans pp. 127-128 (L01 g3 confirmed 54762 vs catalogue 57762; operator's literal ? preserved in ?0628 and 1944?); counter spacing proves 8 groups lost between 00025 and 00050 and 1 group lost between 00075 and 00100 (aligned at body indices 39 and 73)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "transposition"
+  ],
+  "summary": "SWET cipher of 1921: frozen two-figure Russian table (targets/swet1921/key.tsv, unchanged), followed by 30-column columnar transposition Order 004 (a = b = 004, c = e = 650).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 100,
+  "key_order": "not applicable",
+  "word_division": "none",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "sibling_key": "targets/swet1921/key.tsv and 30-column Order 004 blind-confirmed on intact companion #9073 (Nr. 273)"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "before attempt",
+   "used": false,
+   "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 Dec 2026): complete order 004 (swet_open/new_orders.tsv), transcript (transcripts/11245.txt), literal output without word division (results/summary.json) and English summary. Known to the contributor before the work; the contributor's text said that order and literal text were not published. used = false rests on the contributor alone."
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "published key",
+  "human_role": "João Costa (joaocpst-code) directed target selection, CAW-WBH pp. 127-128 scan verification, historical linkage to swet1921no725 (#12697), and validation; Antigravity (Gemini Neon) recovered 30-column Order 004 ciphertext-only, aligned the counter-proven 8+1 lost groups, and ran zero-leakage controls and blind cross-check on #9073.",
+  "models": [
+   "Antigravity (Gemini Neon)"
+  ],
+  "tools": [
+   "replay.py",
+   "control.py"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "Visually verified all 131 handwritten pencil groups on zoomed crops of CAW-WBH I.301.8.660/1 pp. 127-128 (confirming L01 g3 = 54762, four-way indicators a=b=004 and c=e=650, operator's ? marks in ?0628 and 1944?, and counter-proven 8+1 lost groups in blocks 2 and 4).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "solver",
+   "what": "Pair-aware Numba SA recovered 30-column Order 004 ciphertext-only (0/435 improving 2-opt swaps on intact #9073), aligning the 8+1 lost groups on #11245 at body indices 39 and 73 to decode 275/325 dinomes (84.62%, DVP+contact score +0.152789) and identify the exact Berlin Famine Relief dispatch Nr. 716 cited in swet1921no725.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "what": "Zero-leakage external controls on #11245 (frozen targets/swet1921/): Ctrl 1a 0/5,000 random w=30 keys (z=+14.67), Ctrl 1b 0/5,000 shuffled CTs (z=+15.57), Ctrl 2 20 search-matched SA refits 48x25,000 steps (0/20, z=+18.50, max -0.4367 vs obs +0.1528), plus blind cross-check on intact #9073 (+0.7580, 0/5,000, z=+23.60/+23.95).",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "first_break": false,
+  "method": "read with known key",
+  "method_basis": "Order 004 (30 columns) was published complete by David Oranchak on 21 Dec 2026 (swet_open/new_orders.tsv) and is the same in every column; letter table of targets/swet1921 unchanged. The contributor reports finding the order again from the ciphertext, which the files do not show.",
+  "key_file": "order_004.txt",
+  "contribution": ["transcription"],
+  "provenance": "contributed",
+  "fraction_read": 0.209677,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decryption.txt and reading.md: 275/325 dinomes mapped (84.62%, 50 ? dinomes from 9 lost radio groups = 45 missing digits + operator's ? in 1944?); 13/62 whole verbatim Russian words (20.97%) due to the 9 lost groups spanning all 30 transposition columns (intact companion #9073 reads 42/69 = 60.87% whole words and 321/325 = 98.77% dinomes).",
+  "gaps": [
+   {
+    "item": "9 lost 5-digit groups (45 missing digits: 8 between 00025 and 00050, 1 between 00075 and 00100) + operator's ? in 1944?",
+    "blocker": "illegible",
+    "detail": "Not received on the air in the sole Polish pencil intercept CAW-WBH I.301.8.660/1 pp. 127-128; creates 50 ? dinomes distributed across all 30 columns."
+   }
+  ],
+  "verification": [
+   "matched control",
+   "statistical test",
+   "key confirms",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-27",
+   "model": "Frozen external targets/swet1921 PMI+contacts+DVP SSSR 4-gram (control.py)",
+   "file": "decryption.txt",
+   "tokens": 279,
+   "types": 87,
+   "tokens_per_type": 3.207,
+   "score": 0.152789,
+   "nulls": {
+    "random_key": {
+     "n": 5000,
+     "mean": -1.3435,
+     "sd": 0.102,
+     "max": -1.0128,
+     "z": 14.67,
+     "p": 0.0
+    },
+    "shuffled_ct": {
+     "n": 5000,
+     "mean": -1.3648,
+     "sd": 0.0975,
+     "max": -0.991,
+     "z": 15.57,
+     "p": 0.0
+    },
+    "shuffled_refit": {
+     "n": 20,
+     "mean": -0.5229,
+     "sd": 0.0365,
+     "max": -0.4367
+    },
+    "companion_9073": {
+     "n": 5000,
+     "mean": -1.7873,
+     "sd": 0.1078,
+     "max": -1.4307,
+     "z": 23.6,
+     "p": 0.0
+    }
+   },
+   "verdict": "pass",
+   "notes": "5,000 random 30-col keys: z=+14.67 (0/5000); 5,000 shuffled CTs: z=+15.57 (0/5000); 20 search-matched SA refits (48x25,000 steps): z=+18.50 (0/20, margin +0.6757). Blind cross-check on intact companion #9073: +0.7580, z=+23.60/+23.95 (0/5000)."
+  },
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "date": "2026-12-14",
+    "note": "Frozen SWET-RU letter table, decimal table, contacts, and DVP 4-gram model (targets/swet1921/) used unchanged."
+   },
+   {
+    "who": "oranchak",
+    "role": "prior solution",
+    "date": "2026-12-21",
+    "source": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen",
+    "note": "Published fragmentary English notes on #11245 and summary of #9073 (noting 'new 004 (9073)', together with the complete order, the transcribed groups and the undivided literal output, but without a word-divided Russian reading or a PR)."
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "Catalogue entries 11245 and 9073."
+   },
+   {
+    "who": "joaocpst-code",
+    "role": "solution",
+    "date": "2026-12-27",
+    "note": "CAW-WBH pp. 127-128 scan verification, ciphertext-only recovery of 30-column Order 004, 8+1 lost-group alignment, partial Russian reading, translation, linkage to swet1921no725, and zero-leakage controls + blind #9073 cross-check, with Antigravity (Gemini Neon)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "11245",
+    "label": "Kopp (relaying Ionov) to Chicherin (for Kamenev), SWET radiogram 716 (29 July 1921)",
+    "state": "decoded, not read",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "Russian",
+    "cipher_words": 62,
+    "holes": 49,
+    "read_share": 0.209677,
+    "note": "275/325 dinomes mapped (84.62%) despite 9 lost radio groups (45 missing digits spanning all 30 columns); 13/62 whole verbatim Russian words (20.97%). Intact companion #9073 reads 42/69 (60.87%) whole words and 321/325 (98.77%) dinomes.",
+    "summary": "Ionov in Berlin proposes to Lev Kamenev a Berlin branch of the All-Russian Famine Relief Committee (listing Feifets, Krichevsky, Tretler, Lindberg, Stankevich, and Prof. Krylov) and urgently requests instructions — the exact dispatch Nr. 716 cited four days later in swet1921no725."
+   }
+  ]
+ }
+}

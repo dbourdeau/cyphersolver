@@ -1,0 +1,84 @@
+{
+ "scheme": "single ragged columnar transposition",
+ "width": 26,
+ "cells": 402,
+ "indicator": "35402",
+ "indicator_rule": "last three digits = number of cells; first two = key family",
+ "wire_block_for_each_plain_column_zero_based": [
+  20,
+  3,
+  22,
+  4,
+  1,
+  16,
+  0,
+  11,
+  5,
+  12,
+  13,
+  17,
+  8,
+  2,
+  18,
+  10,
+  6,
+  14,
+  15,
+  19,
+  9,
+  21,
+  7,
+  23,
+  24,
+  25
+ ],
+ "layout": [
+  {
+   "at": 87,
+   "delta": 1
+  },
+  {
+   "at": 219,
+   "delta": -1
+  },
+  {
+   "at": 360,
+   "delta": -1
+  },
+  {
+   "at": 45,
+   "delta": 5
+  },
+  {
+   "at": 39,
+   "delta": 5
+  },
+  {
+   "at": 97,
+   "delta": 5
+  },
+  {
+   "at": 119,
+   "delta": 5
+  },
+  {
+   "at": 59,
+   "delta": 5
+  },
+  {
+   "at": 265,
+   "delta": 5
+  },
+  {
+   "at": 54,
+   "delta": 5
+  },
+  {
+   "at": 39,
+   "delta": 5
+  }
+ ],
+ "ciphertext_sha256": "41e363240d0ad37ac7392894a4c1be6d266a7819075687dc471ad673602f0648",
+ "layout_note": "Edits that map the received stream onto the indicator length: one unknown cell inside each short group, one dropped letter inside each long group, and free whole-group losses, placed by annealing and then exhaustive descent with the order fixed. Placements are fitted, not observed.",
+ "previous_ciphertext_sha256": "ccb6c4adf8d460ab881ceabfc5d5b5563e290c85594c3163af1d068d226c67f5"
+}

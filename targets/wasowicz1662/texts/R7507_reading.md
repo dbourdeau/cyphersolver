@@ -2,4 +2,4 @@
 
 […] clear text not reproduced; {x} probable; ‹x› slip or unresolved.
 
-[…] także tatarskie przysłał marszałek, czym tu sobie wielce obligował krolestwo. Nie obiecuie przed kołem lepszych oderwac chorągwi, ale po kole upewnia, że ich siła z z{a}wiązku wynidzie. Woiewoda ruski znowu nie wyiedzie, ludzie iednak na tę im ‹przezęidą› komendyrowani‹e› […]
+[…] także tatarskie przysłał marszałek, czym tu sobie wielce obligował krolestwo. Nie obiecuie przed kołem lepszych oderwac chorągwi, ale po kole upewnia, że ich siła z związku wynidzie. Woiewoda ruski znowu nie wyiedzie, ludzie iednak na tę imprezę idą komendyrowani. […]

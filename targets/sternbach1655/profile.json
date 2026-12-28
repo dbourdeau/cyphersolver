@@ -222,6 +222,15 @@
     "other"
    ],
    "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "key from source",
+   "what": "System 2 matched with the Swedish chancery table of adolfjohan1657 (Andrew Sabo, issue #4575): 50 of 58 shared numbers have the same value (41 of 49 not null in both; best of 20,000 random pairings 8). It gives 47 r, 68 h, 51 null, 19 w: page 00026 goes from 6 to 11 of 11 words, the bare pages from 157 to 162 of 215.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -238,7 +247,7 @@
   "fraction_read_method": "measured",
   "fraction_read_source": "reading_C_pages.txt, replay/count_reading.py (bare passages with no CT counterpart)",
   "fraction_read_unit": "words",
-  "fraction_read": 0.73,
+  "fraction_read": 0.753,
   "verification": [
    "contemporary decipherment"
   ],
@@ -257,6 +266,13 @@
     "note": "the interlinear decipherments of the 22 glossed (CT) pages",
     "date": "1655-1657",
     "source": "https://lbiiif.riksarkivet.se/arkis!R0003531/manifest"
+   },
+   {
+    "who": "sabo",
+    "role": "identification",
+    "note": "system 2 identified as the Swedish chancery table of adolfjohan1657; four open values from it, page 00026 read; with a Claude agent",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4575"
    }
   ],
   "gaps": [
@@ -269,11 +285,6 @@
     "item": "R0003531_00019 elmerderogeitz (15 signs, no sense)",
     "blocker": "workable",
     "detail": "image not checked"
-   },
-   {
-    "item": "system 2 page 00026: 5 holes in 11 words on 47, 51, 68 and 19",
-    "blocker": "too-short",
-    "detail": "context values fit every place; no further system 2 page known"
    },
    {
     "item": "system 1 held-out test not replayed: CT transcriptions not deposited",
@@ -317,14 +328,22 @@
     "transcription": "transcription_sys2.txt",
     "reading": "reading_C_pages.txt",
     "language": "de",
-    "state": "decoded, not read",
-    "read_share": 0.545,
+    "state": "read",
+    "floor_used": true,
+    "read_share": 1.0,
     "cipher_words": 11,
-    "holes": 5,
-    "summary": "Two passages: 'nicht so sehr wieder Pohlen ... als wieder den König in Ungarn' with four signs valued from context.",
+    "holes": 0,
+    "summary": "Two passages inside a clear letter: 'nicht so sehr wieder Polen ... als wieder den König in Ungarn', not so much against Poland as against the King in Hungary.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4575 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Eleven words, one German phrase in two halves, with clear text between them that was not seen. Every letter comes from the key and the transcription, with the third sign of Ungarn as 35 from the image."
+    },
     "decryption": "replay/decryption_sys2.txt",
     "translation": "translation_sys2_en.txt",
-    "note": "11 Dec 2026: marked decoded, not read (5 of its 11 words valued from context alone, holes in most of the text); the translation file is kept as a working aid."
+    "note": "11 Dec 2026: marked decoded, not read (5 of its 11 words valued from context alone). 28 Dec 2026: read; the four values come from the chancery table of adolfjohan1657 (issue #4575)."
    }
   ],
   "key_file": "../../research/kvant_zenodo_2026-12-05/sternbach1655/nyckel_sys1.tsv",

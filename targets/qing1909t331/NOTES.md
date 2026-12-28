@@ -234,6 +234,10 @@ telegram and its sibling 洪 telegrams. They are kept as sent in `yao_2026-12-14
 - Seven values in his 7150-print column differ from `hong7150/key_hong7150.tsv` as sent: 0674 交 (外), 0676 亦 (法), 1227 奏 (代), 1907 所 (及), 2974 未 (雖), 6726 邀 (欲), 7620 飭 (電). Two readings of the same print; not looked at.
 - 7143 #82 (6991 written for 6981), 7143 #88, 7158 #78: slips he reads on the scan; the digits to be checked by a person.
 
+## Telegram 7156 read in part (issue #4568, 28 Dec 2026)
+
+Vincent Johansson, with Google Gemini, applied the enlarged Hong tables to Yinchang's telegram of June 1909: 28 of 34 characters (82.4 %) now come from the key, against 8 on 14 Dec 2026. The rest are three codes without a value (6696, 07?2, 6402), two slips underlined by the clerk (7053, 3420) and a faint figure in the day code. The clerk's docket, p. 5214, has nearly the same words and was not used for the key. The issue counts 29; the review left out the day, 巧, because its third figure can be 2 or 7. Jason Yao had proposed most of the text in issue #2184. Files: `wires1909/7156/key_2026-12-28/`. The files of 14 Dec are kept.
+
 ## Three further Hong telegrams, 7143, 7156 and 7157 (Craig Vander Galien, PR #1873, landed 14 Dec 2026)
 
 `wires1909/` holds the work of CraigVG (contributors.json `vandergalien`, with OpenAI Codex and Anthropic Claude, 11 Dec 2026):

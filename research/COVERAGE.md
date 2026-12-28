@@ -95,7 +95,9 @@ These need browsing by volume, because descriptions rarely note cipher: Riksarki
 digitised Diplomatica volume was sheeted 5-6 Nov 2026, `sweep_2026-11_riksarkivet_turcica`, `_west` and `_consuls`; the other
 105 Stedingk volumes and the Barthelemy, De la Gardie, Tessin and Reuterholm papers were not), the Oxenstiernska
 samlingen and the Kanslikollegium series, and Rigsarkivet TKUA envoy reports (`scandinavia`); TNA State Papers (`uk_tna`);
-AGATHA's envoy series (`belgium_lux`).
+AGATHA's envoy series (`belgium_lux`); Torre do Tombo's Colecção de São Vicente (liv. 1, 1540-1557, paged in full on 11 Dec 2026
+with no cipher seen, `sweep_2026-12-11_antt_csv1`; liv. 2-26 and later not looked at; liv. 3, 6, 7, 8 and 10, 1499-1568, are digitised),
+Corpo Cronológico, Gavetas and Cartas Missivas (`torre_do_tombo`).
 
 ## Needs Daniel
 
@@ -660,7 +662,7 @@ Thirty-five folders over about eight hours, oldest material first. Library books
 - **Hosts that did not answer or showed a bot check:** e-codices (since about 03:00), Leipzig, Hannover, Düsseldorf, Würzburg, Leiden, Heidelberg, Jena, Kassel (large requests), Münster, Biblissima, BNE, PARES, Escorial (403 after 30 files), Torre do Tombo (429 after 93 charters).
 - **Left on the lists:** e-codices: 84 books before 1100 outside St. Gallen and all 405 of St. Gallen; French towns 1,307 of 1,496 (`books_arca.csv`); Munich 525 of 750; Sinai microfilms 271 of 350; Leipzig 95; Bobbio, Verona, Vercelli, Ivrea and Novara (no usable images); the inner leaves of nearly everything.
 - **One look by a person would settle:** Berlin gr. 173, images 0149-0150 of PPN68424277X; Fitzwilliam, McClean 159 f. 25v; Ivrea 24; Leiden VUL 104 fasc. 38 (cipher tables, 16th c.); Sinai gr. 362 frame 0242 at full size.
-- **Vetting, first pass (27 Dec 2026, `vetting_2026-12-27_oldest`, 31 of the leads 12818-12899):** 3 partly read, 1 not cipher, 27 unvetted. Five of the 27 (12828, 12867, 12869, 12878, 12879) lack only a look at Tomokiyo's pages and Lasry's GL.htm (host answered 503); their blocks wait in `open_pending.json`. Pearce 1982, Bianchi 2010, Imer 2017 and Moltke 1985 would settle most others. Hosts that also refused this pass, closed to scripts under any name: cryptiana.web.fc2.com (503), diva-portal, the Groningen repository and data.onb.ac.at (403).
+- **Vetting (27 Dec 2026, `vetting_2026-12-27_oldest`, two passes, all 82 leads 12818-12899):** 9 promoted to the catalogue, 6 read, 6 partly read, 11 not cipher, 50 not settled and still leads. `second_pass.json` says for each open question which book or leaf would settle it; Pearce 1982, Bianchi 2010, Imer 2017, Moltke 1985, Åmark 1960 and Köster 1979 come first. Hosts that also refused, closed to scripts under any name: cryptiana.web.fc2.com (503), diva-portal, the Groningen repository, data.onb.ac.at, medieval.bodleian.ox.ac.uk, core.ac.uk, azbyka.ru, academia.edu, dimev.net, the Keele and UCL repositories, lavoceditrieste.net and Persée.
 - **Corrections owed to the catalogue:** entry 3742 is read in print (хотѧ мало да мудро, Butskikh 2024); entry 3737 (Synodal 895) has a better reading of line 1 in the same book. Both entries updated 27 Dec 2026. See `sweep_2026-12-27_slavic_georgian_byzantine/README.md`.
 
 ## Einsiedeln, Stiftsbibliothek and Klosterarchiv (26 Dec 2026, `sweep_2026-12-26_einsiedeln`)

@@ -1,0 +1,5 @@
+One Japanese Army telegram of June 1878, from a lieutenant colonel to a colonel at the Osaka garrison, in katakana without word division. Spelling of the time: voicing marks are often missing, a mark may stand on its own as ゛, the final n is written ム, long vowels in old spelling, ヲ often for オ. The full stops 。 are the writer's separators. Line breaks have been removed. Errors of the writer are possible, and in this telegram there are several.
+
+ケクケムキヨウ。キタルシ゛ウニニチコ゛ロ。シユツセム。ソノチエ。マイラレルニツキ。ソノチ。リヨカム。カウセイニシテ。ヨウシ゛ム。ヨキハ゛シヨ。ヲミハカライニテ。ヲトリルウケ。ヲキアイナルヨウヲ゛シユウセムアレ゛ヌシ。ケ゛カウモス゛イコモヲ。メイセ゛ラレヌケ
+
+Write it out in kanji and kana, divided into words with spaces, every word in order, nothing left out. For every word (not only hard ones) ask yourself whether a second word would also fit the same kana, by meaning or by another division. Where one truly would, give it right after the word as {alt: ...}. Where the kana as they stand give no word, write the kana in [ ] and, if you wish, what you think was meant. Do not add alternatives that you find excluded by grammar or sense, and do not hide any that you find possible.

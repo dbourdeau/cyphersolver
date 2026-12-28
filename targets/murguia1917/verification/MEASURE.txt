@@ -1,15 +1,18 @@
-Checks made by the contributor for this folder, 24 Dec 2026, run again with four more telegrams on 25 Dec 2026. The readings were known before the check.
+Checks made by the contributor for this folder, 24 Dec 2026, run again with four more telegrams on 25 Dec 2026 and with five more on 27 Dec 2026. The readings were known before the check.
 Model: Spanish letter sequences of order 4 from Don Quijote (Project Gutenberg #2000), no spaces, k and w folded (log score per letter). Each run in cipher is scored by itself. A key is the starting letters of the four rows 1-26, 27-52, 53-78 and 79-100.
 
 1. Key from one telegram. All 26^4 keys were tried on t3 alone (192 letter sequences). Best: W, R, Q, C, score -2.686.
-2. The other thirteen telegrams (2708 sequences) with that key, nothing changed: -2.316.
+2. The other eighteen telegrams (4566 sequences) with that key, nothing changed: -2.446.
 3. Each of t1 to t10 alone, all 26^3 keys for rows 1 to 3 with the fourth row at C: W, R, Q is the best key in all ten (24 Dec 2026).
-4. All fourteen (2900 sequences) with W, R, Q, C: -2.340. Best of 2000 keys with random starting letters: -4.227. Best of 2000 keys with the 100 values shuffled: -6.723.
-5. Fourth row, the other three fixed: C -2.340, M -2.411, Y -2.413, G -2.431. It rests on 33 groups.
-6. Second reading. Other agents read the sheets from the scans alone, without the transcription, the key or the reading. Of the 1905 groups of t1 to t10 they differed in one (t5, fourth run, group 72: 21 for 31), and gave 047 (t5) as one group of three figures, where the Zenodo record has 04 07, and were followed. Of the 1365 of t11 to t14 they differed in one: t11, 23rd run, group 31, open in the Zenodo record, where they gave 52, and were followed.
+4. All nineteen (4758 sequences) with W, R, Q, C: -2.456. Best of 2000 keys with random starting letters: -4.324. Best of 2000 keys with the 100 values shuffled: -6.753.
+5. Fourth row, the other three fixed: C -2.456, M -2.499, Y -2.500, G -2.511. It rests on 33 groups.
+6. Second reading. Other agents read the sheets from the scans alone, without the transcription, the key or the reading. Of the 1905 groups of t1 to t10 they differed in one (t5, fourth run, group 72: 21 for 31), and gave 047 (t5) as one group of three figures, where the Zenodo record has 04 07, and were followed. Of the 1365 of t11 to t14 they differed in one: t11, 23rd run, group 31, open in the Zenodo record, where they gave 52, and were followed. Of the 513 of t17 and t19 they differed in none. The 1550 of t15, t16 and t18 were copied again on 27 Dec 2026 by a model that had already seen the Spanish text (and, for t15, the numbers); it differed in none.
 
 7. Letters of the time (t3_WITNESS.tsv). The message of t3 is also on 76, part 2, PDF pp. 224 and 225, with a pencil letter over each group. 214 of the 219 numbers are the same. The key gives 210 of the 215 letters that can be read.
 8. Other telegrams in this key with a decipherment of their own time (WITNESS.tsv; the Zenodo control set, those where this key agrees with 70 % or more): 12 telegrams, 3143 groups, 2969 of 3124 letters agree.
+9. The number 76 in t15 and t16 (27 Dec 2026, not in key_test.py). All 26^4 keys on each alone, with 76 left as in the table: best W, R, Q for both (t15 -2.699, t16 -2.938; no number of row 4). With 76 read as 67 (e), the same key: t15 -2.223, t16 -2.128. 76 occurs 17 times in t15 and 45 in t16; 67 in neither.
+10. t17, t18 and t19 alone, all 26^4 keys: best W, R for the two rows they use (-2.049, -2.433, -2.118).
+11. Clear text of t16 (t16_WITNESS.tsv): 188 of its 198 cipher words are the same.
 
 Figures 1, 2, 4 and 5 come from key_test.py in this folder:
   python key_test.py quijote.txt

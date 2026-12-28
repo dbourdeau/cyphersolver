@@ -1,6 +1,6 @@
 # Bernstorff to the Auswärtiges Amt, Washington, 10 Jan 1917: the code telegram sent by the State Department (catalogue 657)
 
-Status: read in part, open avenues (15 Dec 2026, section 13; 14 Dec 2026; 11 Dec 2026, section 12; 94.9% of the 486 counted words, 461 read, in Nos. 205, 206, 208 and 209; 532 of 577 cipher groups valued, 92.2%): Nos. 205-209 read with expanded Code 75 (797 entries) and the German Foreign Office decipherments of Nos. 206, 208 and 209; Nos. 206 and 209 read, Nos. 205 and 208 read in part, No. 207 decoded, not read.
+Status: read in part, open avenues (27 Dec 2026: one more word of No. 205, `erst`; 15 Dec 2026, section 13; 14 Dec 2026; 11 Dec 2026, section 12; 95.1% of the 486 counted words, 462 read, in Nos. 205, 206, 208 and 209, No. 207 not counted; 532 of 577 cipher groups valued, 92.2%): Nos. 205-209 read with expanded Code 75 (797 entries) and the German Foreign Office decipherments of Nos. 206, 208 and 209; Nos. 206 and 209 read, Nos. 205 and 208 read in part, No. 207 decoded, not read.
 Was: in progress (10 Dec 2026, issue #1767): the second text is Bernstorff's Nos. 206-209, which the WWI Cipher
 Repository already splits and gives with the German Foreign Office's decipherments of Nos. 206 and 209 (section 11);
 importing them and re-aligning No. 205 with the values they confirm is open, so the gaps are workable, not blocked.
@@ -426,11 +426,22 @@ records of the five telegrams and the Code 75 codebook page, <https://www.ww1cip
 
 - No. 207, groups 277-338: 30 of 62 groups without a value (29 distinct, with 5637 repeated at 297 and 316) - blocker: workable; more Code 75 text or the Foreign Office file copy of No. 207 in PA AA RZ 206 (Abteilung II, Handelspolitik) or RZ 207 (Abteilung III, Recht)
 - No. 208, groups 339-424: 8 of 86 groups without a mechanical key entry (`0229`, `7759`, `0200`, `1083`, `3003`, `12681`, `4117`, `4109`) - blocker: workable; `contemporary_tel208_de.txt` (PAAA RZ 201/20380 page 298) supplies the full Foreign Office text, leaving two header groups and six multi-word phrase/stem groups awaiting a second Code 75 occurrence to fix their exact split
-- No. 205: 4349 (no value; also unrendered in No. 206 FO text, probable null), groups 125-128 and 131 (`6436 0089 5051 5052`, `7325` on the verified 1917 phrase *"muß ich pflichtgemäß ... daß ich"*), and 4003 (`1.`) where the 1917 decipherment and 1920 print have *erst* - blocker: workable; more Code 75 text
+- No. 205: 4349 (no value; also unrendered in No. 206 FO text, probable null) and groups 125-128 and 131 (`6436 0089 5051 5052`, `7325` on the verified 1917 phrase *"muß ich pflichtgemäß ... daß ich"*) - blocker: workable; more Code 75 text
+
+## Fuller reading of one word (27 Dec 2026, addition to lccompany's solution)
+
+Group 4003 in No. 205 was marked `[?erst]`: the key gives it as `erster` ("1."). The Berlin decipherment of this
+telegram of 14 January 1917 has *"muß letzterer erst Denkschrift lesen"* (Aktenstücke zur Friedensaktion Wilsons,
+I, No. 56; checked in the OCR text of https://archive.org/details/diedeutschenatio00germuoft, not on the page image).
+Rule, written and hashed before it was applied (not blind: the page had been seen): a marked word counts only if one
+group stands there, the unchanged key gives it the same stem, and a decipherment of the time has the word at that
+place. Of the 25 marked words of Nos. 205, 206, 208 and 209 it accepts this one only; 4003 is the only one of the
+797 values with the stem *erst*. No key value is added. No. 205: 144 of 151 words; the four telegrams: 462 of 486.
+No. 207 (32 of 62 groups valued) is not read and is not in that figure.
 
 ## Open avenues
 
-Status `read in part, open avenues`: 461 of 486 counted words read (94.9%; Nos. 205, 206, 208 and 209; No. 207 is decoded, not read and is left out; lowest counted document No. 208 at 83.5%, 71 of 85 words), 532 of 577 cipher groups valued mechanically by `key_code75.tsv` (92.2%), and the key has evidence from outside the text (the Foreign Office decipherments of Nos. 206, 208 and 209 in `PAAA RZ 201/2178`, `RZ 201/20380 p. 298` and `RZ 201/18558`, Mendelsohn's Nos. 171 and 174, and the Weimar Inquiry / Bernstorff 1920 prints of No. 205; `outcome.key_evidence`). Next steps:
+Status `read in part, open avenues`: 462 of 486 counted words read (95.1%; Nos. 205, 206, 208 and 209; No. 207 is decoded, not read and is left out; lowest counted document No. 208 at 83.5%, 71 of 85 words), 532 of 577 cipher groups valued mechanically by `key_code75.tsv` (92.2%), and the key has evidence from outside the text (the Foreign Office decipherments of Nos. 206, 208 and 209 in `PAAA RZ 201/2178`, `RZ 201/20380 p. 298` and `RZ 201/18558`, Mendelsohn's Nos. 171 and 174, and the Weimar Inquiry / Bernstorff 1920 prints of No. 205; `outcome.key_evidence`). Next steps:
 
 - No. 207 (30 of 62 groups without a value; narrowed to an 8 Jan 1917 legation report `Nr. 2` on a December 1916 law taking effect or suspended on 1 Jan 1917, led by Mexico): check `PA AA, RZ 206` (Abteilung II, Handelspolitik) and `RZ 207` (Abteilung III, Recht), or locate additional Code 75 traffic.
 - No. 208 (8 of 86 groups without a single-group entry in `key_code75.tsv`): additional Code 75 messages to fix the exact group-to-word split of `0200 1083` and `12681 4117 ... 4109`, and to identify header groups `0229 7759`.

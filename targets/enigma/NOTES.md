@@ -116,11 +116,20 @@ test p about 5e-06, uniform-letter test p about 1e-05. The count itself holds; h
 Enigma) is an inference, and his 17 controls were not re-run. Possible explanations still to separate: a hand-made
 or tampered form, a copying habit in the transcription, or a non-Enigma system. Worth checking on the form image.
 
+**27 Dec 2026, issue #182, Krzysztof Atlasiewicz (with Claude).** The report covers the photo of the form (one neat hand, no corrections, times in the
+header consistent; a phone photo cannot judge paper or ink) and 4,000,000 simulated messages of 97 letters on Enigma I, UKW B. Neighbours that differ by
+one place in the alphabet, up or down: 21 in the text, 7.4 on average in the simulation, 21 or more in 7-26 messages per million. Checked here with our
+own simulator (600,000 messages, three plaintexts): mean 7.4-7.5, 21 or more in 4 messages; by the binomial 1 in 92,000. The plaintext makes no
+difference, not even "ABC...". For neighbours that differ by one or two places the report gives 36; the text has 34, or 33 without Y-A (36 only if the two
+doubles EE and GG are counted). 34 or more is about 1 in 900,000, and this count was chosen after seeing the text. An indicator of three letters in a row such as RST: 1 in 732.
+So the 97 letters are very unlikely to be the output of an Enigma I with UKW B, whatever the plaintext. Who made them and why (exercise, filler,
+later forgery) is not known. The 28 wheel orders not run have low priority.
+
 ## Remaining gaps
 
 - The whole message (97 letters) - blocker: not-attempted; 28 of the 60 Enigma I / UKW B wheel orders of the main97 pass are not searched, nor the left-wheel step variants (kleft 0..3), the 92-letter variant or UKW C (Friederes's 2023 search of the other reflectors also found nothing)
 - A clear copy - blocker: needs-physical-access; the recipient's copy (OKW) or the sender's file (BA-MA RH 19 XIV, OB Oberrhein) could hold the plaintext; neither is online
-- Authenticity of the form - blocker: not-attempted; the alphabet-sequence excess of issue #182 (15 consecutive pairs against 3.7 expected) is not yet checked on the form image
+- Authenticity of the form - blocker: needs-physical-access; the alphabet-sequence excess of issue #182 (21 neighbours one place apart against 7.4 expected) speaks against Enigma output; the photo shows nothing wrong, and paper and ink can only be judged on the form itself
 
 ## Escalation
 

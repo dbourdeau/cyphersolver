@@ -1,0 +1,38 @@
+{
+  "catalogue_id": 6339,
+  "target": "swet1921no659",
+  "system": "Bilingual Soviet 1921 SWET (SWET-RU pairs 1-245 -> SWET-Latin pairs 246-317 mid-message switch after 'понемецки' + 24-column transposition Order 052)",
+  "order_code": "052",
+  "unpublished_order": false,
+  "order_source": "24-column SWET Order 052, published by David Oranchak on 21 Dec 2026 (absent from targets/swet1921/pool.tsv, targets/swet1921/catalogue.tsv, targets/swet1921_latin/orders.tsv, and all merged targets/swet*), found again by the contributor on #6339 and confirmed blind on companion #9107 (Funkspruch Nr. 398, 19 May 1921).",
+  "width": 24,
+  "payload_digits": 634,
+  "pairs": 317,
+  "shape": "24 columns x 26..27 rows = 634 digits (10 columns of length 27, 14 columns of length 26)",
+  "indicators": {
+    "opener": "42168",
+    "early": "8313230104 (a=052, c=634)",
+    "late": "7261415642 (e=634, b=052)",
+    "trailing_fill_digits": 1
+  },
+  "readout_order_0based_block_to_col": [
+    1, 9, 15, 19, 22, 21, 3, 0, 13, 16, 4, 10, 20, 5, 11, 14, 23, 17, 6, 2, 18, 12, 7, 8
+  ],
+  "bilingual_switch": {
+    "cue_ru": "понемецки",
+    "cue_pairs_1based": "241..245",
+    "ru_pairs_1based": "1..245 (0-based 0..244, 490 digits)",
+    "de_pairs_1based": "246..317 (0-based 245..316, 144 digits)",
+    "ru_substitution_table": "targets/swet1921/key.tsv (frozen external table, unchanged)",
+    "de_substitution_table": "targets/swet1921_latin/key.tsv (frozen external 80-cell table, unchanged; extended_key.tsv produces identical output)"
+  },
+  "blind_confirmation": {
+    "catalogue_id": 9107,
+    "dispatch": "Funkspruch Nr. 398 (19 May 1921, Berlin -> Moscow, Lutovinov/Stomonyakov)",
+    "source": "CAW-WBH I.301.8.660/4 pp. 138-139 (oranchak 9107.txt)",
+    "digits": 644,
+    "score_dvp": 0.848012,
+    "random_key_5000_z": 24.45,
+    "shuffled_ct_5000_z": 24.83
+  }
+}
