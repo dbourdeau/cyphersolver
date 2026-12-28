@@ -138,6 +138,46 @@ Protocol, keys and programs were hashed before the numbers were copied (`FREEZE-
 - **Print:** a web search found no edition or decipherment of these drafts. It shows that M. Braubach, *Prinz Eugen von Savoyen*, vol. 4, cites reports of Mörmann of 1730 and 1731. We could not open those notes, so we do not know whether he used the same letters, perhaps in their deciphered form at Munich.
 - **Not searched:** the letters as received in Munich, where a decipherment may stand; Google Books in full text (it asked for a check that we are human, and we stopped); Rockinger and other printed studies of the Bavarian chancery; French and Austrian editions for 1731.
 
+### Second lot (28 December 2026, later the same day)
+
+Status: decoded, not read. 206 more cipher words: 120 sure (58.3 %), 67 probable, 19 open. **Far under 95 %.** Not in the count of the drafts of 1733 and 1734. `key.tsv` is unchanged.
+
+**All views of both volumes have now been looked at**, on images 1,167 pixels wide, or full size where there is cipher: the 67 views of Wien 196/2 and the 238 of Wien 197. On those small images a single number inside a clear text can be missed. Only one word stands in clear beside its numbers: on image 131 of Wien 197 *bedencklich* is struck out and 106 118 51 12 21 737 written over it, which agrees with six published values of the small code (`moermann1731/verification/late-1731-second/LATE-IMAGE-131.txt`; found after the tests, not counted).
+
+| Volume and piece | Cipher words | Sure | Probable | Supplied | Open |
+|---|---|---|---|---|---|
+| J: Wien 196/2, image 66, Vienna 19 December 1731 (continues image 65, ends in clear on image 67) | 74 | 40 | 25 | 0 | 9 |
+| M: Wien 196/2, image 26 left, Vienna 8 December 1731 (end of the letter of images 20-25) | 8 | 4 | 4 | 0 | 0 |
+| N: Wien 196/2, images 26 right, 30, 40, 41, headings and single numbers | 28 | 19 | 9 | 0 | 0 |
+| K: Wien 197, image 168, November 1731, notes in the margins | 25 | 12 | 9 | 0 | 4 |
+| L: Wien 197, image 106, note "a" in the margin, undated | 17 | 12 | 3 | 0 | 2 |
+| O: Wien 197, images 5, 14, 17, 24, 44, 53, 66, 93, 136, 174, headings of copied papers | 38 | 24 | 14 | 0 | 0 |
+| P: Wien 197, images 39, 103, 183, headings, and images 135, 139, single numbers in clear notes | 16 | 9 | 3 | 0 | 4 |
+| together | 206 | 120 | 67 | 0 | 19 |
+
+Files: `reading/wien196-2-french-second.md` and `reading/wien197-french-second.md`, each with an English summary (`_en`); the rest in `../moermann1731/verification/late-1731-second/`, for both codes.
+
+**Test**, protocol, keys and copies hashed first:
+
+| Lot | Numbers | With a value | Rank, all grades | z | Rank, grades A and B only | Pass mark (at least 40 numbers with a value, rank 1 of 2,001, z at least 3) |
+|---|---|---|---|---|---|---|
+| Wien 196/2, image 66 | 125 | 107 | 1 | 4.57 | 1 | met |
+| **Wien 197, image 168** | 40 | 31 | **29** | 2.26 | 231 | **not met**: too few numbers, and the rank |
+| **The short pieces together** (Wien 196/2 images 26, 30, 40, 41; Wien 197 image 106 and the headings) | 121 | 104 | **502** | 0.68 | 1252 | **not met** |
+
+The short pieces are headings of the same few words, *du connu par Hartmann*, repeated; a score made for running French does not fit them, but the pass mark was set before and it is not met. Their words are given with that warning.
+
+**Our proposed values of the first lot, tested once on these new pages** (36 values held fixed; 10 places, 9 of them used): score -2.121 with them; with the same values shuffled among the same numbers, best of 2,000 -2.132. Rank 1 of 2,001, z 4.11; the mark set before was rank 20. This supports the set, not each value, and none enters the key.
+
+**What they say.** An envoy's report, not established facts.
+
+- **19 December 1731** (image 66, the end of the letter of image 65). Hartmann finds the price asked too high. The usual informant gave the enclosed letter of a {spy} at u.138, for which Mörmann paid {six} {ducats}, and hopes to give the {French} {spy}'s {cipher} too. Mörmann sounded the {messenger} of u.138 and learnt nothing.
+- **November 1731** (Wien 197, image 168). The {envoy}, by the clear German draft beside it Baron von Francken of the Palatinate, tried to sound Mörmann about Count {Kuefstein}; Mörmann hid what Hartmann had given him.
+- **The two "known ministers"** (Wien 197, image 106). The usual informant does not know who they are, but thinks of {Wackerbart}, and will ask.
+- **Headings.** The papers of the Imperial conference copied in both volumes came "from the usual informant {by} Hartmann", three of them in September 1731 from "the {new} informant". For two of them Mörmann noted {eleven} and {twelve} {ducats}. Images 39, 103 and 183 of Wien 197 have the same heading; they and four numbers in clear notes (images 135 and 139: 1082 once, 1797 three times, both persons, both open) were copied after the tests and are not in them.
+
+Proposals, "proposed, not validated", are in `../moermann1731/verification/late-1731-second/proposed-values-second.tsv`.
+
 ## Limits
 
 - The copies, the word division and the reading are by Claude agents. The word division was made with the reading in view and is the same for all three lines of the before-and-after table.
