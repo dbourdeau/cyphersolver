@@ -81,7 +81,7 @@ the words they give are marked probable.
 
 - 9142691 (f. 113, run 9) - read: 19 14 26 91 = mele; checked: image (by the main agent, not blind), decode; the blind transcriber had noted 19142691 as the alternative. Counted probable.
 - 11 59 11 91 45 (f. 130v, run 1) - read: 11 15 91 19 14 5[9] = et temer; checked: image (by the main agent, not blind), decode; last digit in the binding. "temer" counted probable.
-- 55 47 (f. 113, run 4) - read: as transcribed ("Brunesles"), Bruxelles by sense; checked: decode, f. 110 run 2 (71 91 = xe, but f. 110 is another letter, no. 87 of 6 August, which uses the same formula, not the original of this copy), and the image of f. 113 (19 Dec 2026: Brice Dudout, blind sheet DM1-1912, one digit per question with shape options, control digit right; he read 5 5 4 7, as transcribed). The copy really has 55 47: a copyist's slip, so the hole stays and xe is restored from f. 110. Counted probable.
+- 55 47 (f. 113, run 4) - read: as transcribed ("Brunesles"), Bruxelles by sense; checked: decode, f. 110 run 2 (71 91 = xe, but f. 110 is another letter, no. 87 of 6 August, which uses the same formula, not the original of this copy), and the image of f. 113 (19 Dec 2026, PR #2787: Brice Dudout, blind sheet DM1-1912, one digit per question with shape options, control digit right; he read 5 5 4 7, as transcribed). The copy really has 55 47: a copyist's slip, so the hole stays and xe is restored from f. 110. Counted probable.
 - 420 (t. 10 f. 259r, nomenclator) - read: 420 Religione Cattolica; checked: image of the table (third digit under a blot), decode (f. 133 runs 1 and 4, "contro la nostra"), alphabetical place; 424 possible. Counted probable (f. 133 runs 1 and 4).
 - 221 (t. 10 f. 259r, nomenclator) - read: [Ho]llanda, probable; checked: image of the table (view 260, second round of 28 Dec 2026, by an agent that knew the reading: "[..]landa", the first letters in the gutter, the stroke before "landa" perhaps an l), alphabetical place (220 Hamburgo < 221 < 225 Imperio), decode (f. 113 run 3) and the clear text now read on view 131 ("alle quali si è ridotta l'[221]", in a letter that says the jewels would have been safer "in Amsterdam"). 212 reads "[.]olanda" on the same image, out of order. Counted probable.
 - 04202811110788 (f. 133, run 7) - read: 04 202 81 111 07 88 = con Francia amici ‹de›; checked: image (view 151, second round of 28 Dec 2026, by an agent that knew the reading: the digits are as transcribed), decode, the null-after-name rule (the only rule-keeping parse, 04 202 81 11 107 88, needs a name 107 that the table does not have), the clear text (followed by "per impedire tutti li pregiuditij"). "de" unresolved; likeliest a slip of the writer, 07 for the null 87 that follows 111 in run 5.
@@ -107,7 +107,7 @@ the words they give are marked probable.
 - [x] known-keys: the five period tables of t. 10 (ff. 257-261) were tried; only f. 261 with f. 259 fits.
 - [x] print: Arckenholtz t. III-IV (catalogue 1172 vetting): the four letters are not printed.
 - [x] key-rebuild: the key is the period table; on 27 Dec 2026 the two doubtful name-list entries (221, 420) were rebuilt from the alphabetical order of the list as far as it goes (see Remaining gaps); neither is settled.
-- [x] siblings (second round, 27 Dec 2026): t. 9 views 118-194 looked through on the images; no fifth letter with figures. Views 195-251 (from May 1677) not looked at.
+- [x] siblings (second round, 28 Dec 2026): t. 9 views 118-194 looked through on the images; no fifth letter with figures. Views 195-251 (from May 1677) not looked at.
 - [x] clear-pages (second round): the clear text of f. 133 transcribed from view 151; the clear context of f. 113 run 3 read on view 131.
 - [x] retry: unread runs retried with the nomenclator f. 259r added after the measurement; all three-digit groups but 221 now have a value. On 27 Dec 2026 the 9 holes were retried in context (221, de, mele, temer, Bru{xe}lles, 420 twice): no value changes without the images.
 - [x] second copy, 28 Dec 2026: a blind copy of ff. 110r, 113r, 130v and of name-list entries 101-111, 204-225 by an AI agent without the key, collated digit by digit (see "Blind second copy"; 61 -> 49 of 70)
@@ -115,9 +115,9 @@ the words they give are marked probable.
 - [x] fourth copy, 28 Dec 2026: a blind copy of ff. 110r, 113r, 130v and of name-list entries 101-111, 206-225 by a fourth AI agent without the key or the other copies, collated four ways (see "Blind fourth copy"; 54 -> 57 of 70)
 - [ ] a fifth blind copy or a person on the images for the one split place left (f. 113 run 5, 9 or q), and a blind second copy of f. 133 (view 151). Not done (open avenues)
 
-## Escalation pass, 27 Dec 2026 (this project)
+## Escalation pass, 27-28 Dec 2026 (this project)
 
-### First round
+### First round (27 Dec 2026)
 
 1. **Strict recount** by the README word rule (19 Nov 2026: probable and unresolved words are holes): 61 of 70 stands
    (0.871). By letter, f. 110 is 28 of 28 and f. 130v 7 of 8 (one hole, within the short-text floor of 2 holes for a
@@ -138,7 +138,7 @@ the words they give are marked probable.
    on the same four letters could fairly repair (its three-digit tokens were already cut out of the denominator), and
    there is no fresh material in this key for a held-out test. The failure stands as reported.
 
-### Second round
+### Second round (28 Dec 2026)
 
 1. **Images.** Foli@ (`folia.scdi-montpellier.fr`) serves only the record pages; the manifests and views come from
    `mirador.scdi-montpellier.fr` and `ged.scdi-montpellier.fr`, first refused and then allowed in this session. Manifest
@@ -314,7 +314,7 @@ again on 28 Dec 2026, the target stays open.
 
 ## Prior art
 
-- Catalogue 1172 (Daniel Bourdeau, vetting of 2 Dec 2026): not on DECODE, nothing on Cryptiana or in Lasry's
+- Catalogue 1172 (Daniel Bourdeau, prior-art check of 28 Oct 2026 and vetting of 2 Dec 2026): not on DECODE, nothing on Cryptiana or in Lasry's
   papers; Arckenholtz, *Mémoires concernant Christine*, t. III prints Christina's instruction for del Monte for the
   Diet of 1672 but not these four letters (OCR search of t. III and IV).
 - Checked 15 Dec 2026 on dbourdeau/cyphersolver main (a63efde): no target on H 258 t. 9; `targets/texeira1670` is
@@ -324,7 +324,8 @@ again on 28 Dec 2026, the target stays open.
 ## Credits
 
 Images found online on Foli@, the table of t. 10 matched to these letters, transcription, pre-registered test,
-reading and translation: Claude agents (Anthropic, Opus 5.5) run by Brice Dudout (`dudout`), issue #1135.
+reading and translation: Claude agents (Anthropic, Opus 5.5) run by Brice Dudout (`dudout`), issue #1135 and PR #2479.
+Check of f. 113 run 4 on the image: Brice Dudout (19 Dec 2026, PR #2787).
 Catalogue entry and its prior-art checks: Daniel Bourdeau's catalogue (1172).
 Escalation pass of 27-28 Dec 2026 by this project (an AI agent); on 28 Dec 2026 a blind second copy of ff. 110r, 113r,
 130v and of part of the name list by another AI agent without the key, and the collation; on 28 Dec 2026 a blind

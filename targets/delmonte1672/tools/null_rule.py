@@ -1,10 +1,10 @@
-"""Null-after-name rule check on the decryption (escalation pass of this project, 24 Dec 2026, second round).
+"""Null-after-name rule check on the decryption (escalation pass of this project, second round, 28 Dec 2026).
 
 The system note says every three-digit name of the list f. 259r in these letters is followed by a null (3, 80-82,
 84-88). This script lists every three-digit token of the unedited parse (dudout/decryption.txt) with the token after
 it, and then tries, for each run where the rule fails, the other segmentations of the same digits that keep
 two-digit table codes and put a null after every three-digit code.
-Result (24 Dec 2026, second round): f. 133 run 7 has one rule-keeping parse, 04 202 81 11 107 88, but the image of the
+Result (28 Dec 2026, second round): f. 133 run 7 has one rule-keeping parse, 04 202 81 11 107 88, but the image of the
 table (t. 10 f. 259r, Foli@ 3634 view 260) has no entry 107 (nothing between 106 and 111), so it is rejected and the
 first parse 04 202 81 111 07 88 (con Francia amici de) stands, de unresolved.
 Run from the repository root: python targets/delmonte1672/tools/null_rule.py

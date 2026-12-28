@@ -1,4 +1,4 @@
-"""Descriptive language-model check of the table decode (escalation pass, 24 Dec 2026).
+"""Descriptive language-model check of the table decode (escalation pass, first round, 27 Dec 2026).
 
 Not a held-out test and not pre-registered: it scores the unedited decryption (dudout/decryption.txt) after the
 reading was made. Nomenclator tokens (<...>), nulls (.) and unresolved values are removed; runs shorter than four

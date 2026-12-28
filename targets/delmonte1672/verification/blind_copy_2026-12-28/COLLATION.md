@@ -112,7 +112,7 @@ that limitation disclosed.
 | 216 | none | [..]rantia, over a struck line | the blind copy has an entry the first does not |
 | 217 | [Gu]erra? | [..]uerra | yes |
 | 220 | Hamburgo | [..]ambio? | no |
-| 221 | [?]landa | [..]**r**landa | no: the blind copy reads r before -landa; the second round of 24 Dec read "[..]landa, the stroke before landa perhaps an l" (not blind) |
+| 221 | [?]landa | [..]**r**landa | no: the blind copy reads r before -landa; the second round of 28 Dec read "[..]landa, the stroke before landa perhaps an l" (not blind) |
 | 224 | [?] | [..]p?s^e or [..]ys^e? | not read in either |
 | 225 | Imperio | [..]rpe?o | no |
 
