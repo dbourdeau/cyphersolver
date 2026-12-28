@@ -1,7 +1,7 @@
 # The Suriname governors' cipher, key of 1739: five documents of 1743, 1744 and 1768
 
 Status: read in part. Read with the period key sheet of 1739; this is not an independent solution. Two of the five documents (the musket report of
-August 1744 and the report of 1768) are past the 95% bar; three are under it, and the five together are just under it (0.949). Every open word is listed below
+August 1744 and the report of 1768) are past the 95% bar; three are under it, and the five together are just past it (0.951, since 27 December 2026). Every open word is listed below
 with what would settle it: in each case the writer's hand on these scans, or a clear copy that is not known.
 
 **Result.** The Sociëteit van Suriname sent its governors a cipher on 2 December 1739. The key sheet survives in the Society's own register
@@ -13,8 +13,8 @@ with what would settle it: in each case the writer's hand on these scans, or a c
 | **aug1744** (inv. 274, scan 214 right) | Report on the muskets in the armoury at Fort Zeelandia, Paramaribo 18 Aug 1744, signed A. C. Kulenkamp | 60 | 58 | **0.967** (plain 36, 0.600) |
 | **1744** (inv. 274, scan 770 right, f. 745, and scan 771 left, f. 746) | "Notitie in cijffer geschreeven": the mounted batteries at Fort Amsterdam, with Governor Mauricius's letter of 27 Dec 1744 | 218 | 197 | **0.904** (scan 770: 117 of 122; scan 771: 80 of 96) |
 | **nov12** (inv. 274, scans 772 right and 773 left, ff. 747-748) | List of the mounted cannon and batteries at Fort Amsterdam and Fort Zeelandia, Paramaribo 12 Nov (the year is not written; the sheet is bound among the papers of Dec 1744) | 144 | 124 | **0.861** (plain 82, 0.569) |
-| **1768** (inv. 337, scans 137-144) | Report of the Director of Fortifications A. Dircks (Dirkse) on the defence of the colony, November 1768 | 3581 | 3439 | **0.960** (161 words where y/Y gives two words read by the shape of the sign, in a blind test, `shape_test.md`) |
-| all | | 4608 | 4373 | **0.949** |
+| **1768** (inv. 337, scans 137-144) | Report of the Director of Fortifications A. Dircks (Dirkse) on the defence of the colony, November 1768 | 3581 | 3449 | **0.963** (161 words where y/Y gives two words read by the shape of the sign, in a blind test, `shape_test.md`) |
+| all | | 4608 | 4383 | **0.951** |
 
 **One sign, two values, on the pages of 1744.** On scans 214 and 771-773 both blind readers typed every v-like sign r, and on these pages it
 stands for t and for d alike (key_1739_notes.md 4). 21 of the 38 holes on those pages exist only because of that: *de*/*te* (9), *d'*/*t'* (4),
@@ -165,9 +165,10 @@ on them (*rievier*, *Dirks*) are counted there. 1744, scan 770: 24 of the 122 wo
 - scan 771: plat, tonnen twice (tonnee, tomnen), wissers (wiswers), nieuw (nielw) and ge- (gv, before bruiken) need one sign changed; capiteyn is written capieyn - blocker: illegible; the checker looked at each sign on the image and the key gives the word wrong: the writer's slips, or shapes the scan cannot separate. No clear copy is known
 - 12 Nov list: gemonteerde (gemonterrde), bastion (bqstion), nieuwe twice (nievwv) and in three times (iv) need one sign changed; a lone T (o) fits no word; diverse is written with an extra dotted stroke [i] - blocker: illegible; each checked on the image; the dot of [i] may belong to the v-like sign before it and the image does not settle it. No clear copy is known
 - musket report: the initial C. or E. of A. [C.] Kulenkamp, and de/te before geweerkaamer - blocker: illegible; the C/E sign gives both initials (the clear papers name him A: C: Kulenkamp, outside evidence, not counted); de/te as the t/d item above (failed the blind shape test). The document is past the bar
+- 1768: two more words of this kind since the shape test of 27 December 2026: *nagt*/*magt* (0139L L08) and *of nagt*/*of magt* (0143R L04) - blocker: illegible; the y/Y sign has not been put to the test
 - 1768: 24 words where y/Y gives a word with m and with n and the shape of the sign does not settle it (met/net 3, maar/naar 2, meer/neer 4, dan/dam 2, man/nam twice, neemen/meenen three times, maar+met, maar+moet, kosten+en, eevenmaatige+magt, alle+maanden, soomen/soonen twice, meene/neeme) - blocker: illegible; the writer's hand on this scan. The blind shape test that read 161 such words (`shape_test.md`) settles none of these. 18 of them stay holes for want of a decided sign: in 8 the one sorted sign is undecided; in 5 one sign is decided and the other undecided (*man* twice, *neemen* three times: the decided sign excludes *nam* and *meenen*, but a sign is used only when it is decided by shape); and 5 are joined words whose sign was never cropped (*kosten+en*, *maar+moet*, *maar+met*, *eevenmaatige+magt*, *alle+maanden*). For 6 it decided a value that gives no word (*neene*) or a word the sentence excludes (*net*, *neer* three times, *soonen*); those are holes and are listed as evidence against the test, not read toward the sense. Only a clear copy of the report would settle them; none was found
 - 1768: 9 words where & gives a word with b and with s (seeven/beeven, by/sy, ses/bes, selden/belden, beilen/seilen, gebeeten/geseeten, betten/setten, boeken/soeken twice) - blocker: illegible; & could not be tested by shape: in the words where the key and the Dutch leave one value it gives s 40 times and b once, too one-sided to learn or test a split (E, e/c, likewise: c 18 times, e once). A clear copy of the report would settle them; none was found
-- 1768: 109 words that fit no word, among them six where a $ may be written like 8 in the last block (geheel, driehondert twice, onderhovd, hier, geschieden) and four places where 4 stands where n is wanted - blocker: illegible; each was looked at by a settler and a curator; the checker confirmed three $ on the image (applied), the others need a closer look at the scan, and a clear copy would settle the rest
+- 1768: 97 words that fit no word, among them four places where 4 stands where n is wanted, eight where q stands where g is wanted, and *aps* for *als* twice (the signs 8 for $, q for g and g for 9 were put to a blind shape test on 27 December 2026, `shape_test_2712/`: 12 words read, two lost) - blocker: illegible; each was looked at by a settler and a curator; the checker confirmed three $ on the image (applied), the shape test seven more, and a clear copy would settle the rest
 
 ## Escalation
 
@@ -195,7 +196,8 @@ on them (*rievier*, *Dirks*) are counted there. 1744, scan 770: 24 of the 122 wo
 - 1768: the capital O and the barless W - read: o and w; checked: image, decode, transcription (typed as plain signs by both readers; KEY notes 3)
 - 1768: the two 53 at the line starts of 0141L L24 and L27 - read: figures, not counted; checked: image, decode, transcription (they could be the signs v e, completing desel-ve, which the sense wants; not settled)
 - 1768: the single digit-shaped tokens (5 in leege 5 lees vaaten, 0142R, and the margin numbers) - read: figures, not counted; checked: image, decode, transcription (the 5 is probably the sign v of vleesvaaten)
-- 1768: the six $ that both readers typed as 8 in the last block - read: 8 (holes); checked: image, decode, transcription (three others were confirmed as $ on the image and are applied)
+- 1768: the seven $ that both readers typed as 8 in the last block - read: $ (since 27 December 2026); checked: image (blind shape test, `shape_test_2712/`), decode, transcription
+- 1768: ten signs q, g or 9 - read: as the blind shape test of 27 December 2026 decides; checked: image, decode, transcription (`shape_test_2712/README.md`; q against g is the weaker pair)
 - the v-like signs of scans 214 and 771-773 - read: r for all (t or d); checked: image, decode, transcription (both blind readers typed r throughout; the settler did not separate them; a blind shape test of t and d failed its pass mark, `shape_test.md`; see Remaining gaps)
 - 1768: the y/Y signs of the 194 words where both values give a word - read: m or n by shape where two blind sorters agreed (`shape_decisions.tsv`, 161 words read-shape, each with every tested sign decided), else a hole; checked: image (single-sign crops, blind), decode, transcription (the test passed on 100 fresh held-back signs; six decisions go against it and are holes, `shape_test.md`)
 - [TL], scans 214 (L01, L07, L08, L09) and 771 (L33, L36) - read: the h-sign (read-choice); checked: image, decode, transcription (both blind readers saw it; it stands where h is needed)
@@ -226,5 +228,6 @@ From the machine-read text and the item index (working list; kind judged on the 
 - `<doc>_transcription.txt`, `<doc>_decryption.txt`, `<doc>_words.tsv`, `<doc>_reading.md`, `<doc>_translation.md` for 1743, aug1744 (the musket
   report of 18 Aug 1744), 1744 (the battery list of Dec 1744, scans 770 and 771), nov12 (the list of 12 November) and 1768.
 - `decode.py`, `count.py`, `replay.py` (with `replay.json`, `replay.tsv` from `docs/_replay.py`).
+- `shape_test_2712/`: a later blind shape test, of 8, $, q, g and 9 in 1768 (Brice Dudout, with Claude agents, 27 December 2026).
 - `shape_test.md`: the blind shape tests of the two-valued signs r (t/d) and y/Y (m/n): protocols, the change of rule, rules, scores and the
   application; `shape_decisions.tsv`: the decision on each of the 201 y/Y test signs of 1768.

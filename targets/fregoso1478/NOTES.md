@@ -18,10 +18,14 @@ Letter signs with a few homophones, separate signs for doubled letters (*ll, nn,
 
 `python docs/_validate.py fregoso1478` (1,838 read signs, 33 types, it-cinquecento: key -2.192 a letter, random keys -5.054, z 6.3; key fitted to shuffled text -3.284 at best): **pass**. `python targets/fregoso1478/decode.py --check` reproduces the decryptions, checks that every departure of the reading from the key is marked, and prints the counts.
 
+Nithin Nagarajan, with Claude, had the key sought again from `r5547_signs.txt` alone, by hand, without the key or the reading (issue #4491, 27 December 2026). 31 of the 34 values found agree with `key.tsv`, with both signs for *a*, both for *che* and the six doubled letters among them; the other three are code signs (Ru and R° among them), where the reading here fits better. This checks the key and the decryption, not the sign list: the image is not open to that account on DECODE.
+
 ## Transcription doubts
 
 - number (row 4, men with Battista) - read: a clear roman number, perhaps *xv* with a bar; checked: image, decode; the cipher words round it (*cum qualque ... persone*) do not give the number; left open
 - `xxiiij` (last line) - read: the day, crossed by a stroke; checked: image, decode; the letter is later than the night of 22-23 October, when Battista moved on Luccoli, and both 23 and 24 fit
+
+- `vkz` (line 6) - read: v, so the key gives *nre* where *vre* stands elsewhere; checked: decode; a slip of the writer or of the copy, for the image to settle (issue #4491)
 
 ## Remaining gaps
 

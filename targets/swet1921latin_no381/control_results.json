@@ -1,0 +1,73 @@
+{
+  "target": "swet1921latin_no381",
+  "catalogue_id": 11247,
+  "order": "011",
+  "width": 26,
+  "model": "lang/cache/de-modern.o4.ns.npy",
+  "observed_80cell": -3.29524,
+  "observed_90cell": -3.32215,
+  "ctrl_1a_random_key_80cell": {
+    "n": 5000,
+    "mean": -4.424863,
+    "sd": 0.262107,
+    "max": -3.481229,
+    "ge": 0,
+    "z": 4.31,
+    "p": 0.0002
+  },
+  "ctrl_1b_shuffled_ct_80cell": {
+    "n": 5000,
+    "mean": -4.428114,
+    "sd": 0.263617,
+    "max": -3.584883,
+    "ge": 0,
+    "z": 4.3,
+    "p": 0.0002
+  },
+  "ctrl_1c_key_redeal_80cell": {
+    "n": 5000,
+    "mean": -5.246,
+    "sd": 0.291325,
+    "max": -4.071143,
+    "ge": 0,
+    "z": 6.7,
+    "p": 0.0002
+  },
+  "ctrl_2_sa_refit_80cell": {
+    "n": 20,
+    "mean": -2.517383,
+    "sd": 0.073477,
+    "max": -2.374784,
+    "ge": 20,
+    "z": -10.59,
+    "p": 1.0
+  },
+  "ctrl_1a_random_key_90cell": {
+    "n": 5000,
+    "mean": -4.788449,
+    "sd": 0.24165,
+    "max": -3.730632,
+    "ge": 0,
+    "z": 6.07,
+    "p": 0.0002
+  },
+  "ctrl_1b_shuffled_ct_90cell": {
+    "n": 5000,
+    "mean": -4.787452,
+    "sd": 0.237425,
+    "max": -4.001312,
+    "ge": 0,
+    "z": 6.17,
+    "p": 0.0002
+  },
+  "ctrl_1c_key_redeal_90cell": {
+    "n": 5000,
+    "mean": -5.556127,
+    "sd": 0.306164,
+    "max": -4.541129,
+    "ge": 0,
+    "z": 7.3,
+    "p": 0.0002
+  },
+  "runtime_sec": 15.47
+}

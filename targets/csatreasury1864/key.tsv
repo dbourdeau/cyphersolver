@@ -1,0 +1,11 @@
+# Vigenere on the 26-letter alphabet (A=0 ... Z=25). The key phrase runs on through the letters of the cipher groups
+# only; clear words, superfluous letters "( )" and struck letters "< >" do not move it. It starts afresh at the first
+# cipher letter of each telegram. rule "minus": plain = cipher - key (the normal use of the table);
+# rule "plus": plain = cipher + key (the table worked backwards by the encipherer).
+# FIGHTANDCONQUER and COMERETRIBUTION as used here were recovered from the cipher text (NOTES.md); COMPLETEVICTORY was
+# already known for autumn 1864 (Maury, 13 Nov 1864; targets/maury1864).
+# telegram	key	rule
+ingersoll	COMPLETEVICTORY	minus
+duncan	FIGHTANDCONQUER	plus
+memminger	FIGHTANDCONQUER	minus
+wagner	COMERETRIBUTION	plus

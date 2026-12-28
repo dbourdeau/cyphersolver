@@ -205,6 +205,10 @@ The [eighteen cipher lines on f. 160r](f160r/README.md) name Espiart, Plesis, Se
 
 The eleven cipher lines on f. 161v ask for the return of Huguenot artillery if the deadline for handing back the fortified towns is extended. The recto names Saluces and Carmagnola. The [edition](f161v/README.md) includes the French and English, the complete sign transcription of this passage, a replay of the first-hand key and the evidence for distinguishing the two letters.
 
+## Another transcriber's sign values (issue #2999, alis-wq, December 2026; not checked on the images)
+
+alis-wq reads the oval sign as *mm* in *comme* and *dommaige*; our key does not have that value. The other values named (a second oval = *m*, 7 = *x*, small *c* = *l*) agree with ours. Still asked for when the issue was closed as stale on 28 December 2026: the transcription line by line with folio and line, the sign seen in *omis* (f. 207r l. 1) and *personaige* (f. 208r l. 19), and the key table used.
+
 ## Transcription doubts
 
 - Low bar (207r.2.22) - read: Q for e in *en dernier lieu*; checked: image, decode, transcription; [Beck’s amendment](beck/amendments_207r.tsv) agrees with the small leftward stroke. Compare 3.2 and 3.3.

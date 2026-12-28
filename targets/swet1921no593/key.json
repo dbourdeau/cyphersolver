@@ -1,0 +1,25 @@
+{
+  "catalogue_id": 9173,
+  "target": "swet1921no593",
+  "system": "SWET-RU (Soviet 1921 diplomatic two-digit Russian substitution + 29-column transposition Order 028, tail ..., 2, 5)",
+  "order_code": "028",
+  "tail_variant": "..., 2, 5",
+  "order_source": "29-column SWET Order 028 (tail ..., 2, 5), absent from targets/swet1921/pool.tsv, targets/swet1921/catalogue.tsv, and targets/swet1921_latin/orders.tsv. Shared with companion Catalogue #12697 / #9187 (targets/swet1921no725, 2 Aug 1921); outperforms the swapped-tail (..., 5, 2) variant of targets/brodowski1921no582 (nos. 582 & 586, 29 June 1921) by +0.585696 DVP on #9173.",
+  "width": 29,
+  "payload_digits": 898,
+  "pairs": 449,
+  "shape": "29 columns x 30..31 rows = 898 digits (28 columns of length 31, 1 column of length 30)",
+  "indicators": {
+    "opener": "68286",
+    "early": "6507816088 (a=028, c=898)",
+    "late": "9988878188 (e=898, b=028)",
+    "trailing_fill_digits": 2
+  },
+  "readout_order_0based_block_to_col": [
+    12, 17, 22, 7, 18, 20, 26, 15, 0, 4, 9, 1, 23, 6, 13, 16, 21, 24, 27, 10, 14, 28, 8, 3, 19, 25, 11, 2, 5
+  ],
+  "swapped_tail_variant_brodowski1921no582": [
+    12, 17, 22, 7, 18, 20, 26, 15, 0, 4, 9, 1, 23, 6, 13, 16, 21, 24, 27, 10, 14, 28, 8, 3, 19, 25, 11, 5, 2
+  ],
+  "external_substitution_table": "targets/swet1921/key.tsv (strictly external frozen table, zero edits)"
+}

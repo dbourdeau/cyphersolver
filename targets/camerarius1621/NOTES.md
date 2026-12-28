@@ -2,6 +2,9 @@
 
 Status: in progress. Not yet written up: no site page or README row. Read in part, with escalation steps still open (see Remaining gaps and Escalation). The status below is the contributor's. Next step (integration review, 24 Nov 2026; no outside blocker): transcribe the sibling letters n.193 and n.196 of the same series and key (MDZ bsb00116446 scans 795 and 805, glosses partly in key.tsv) and re-check 1513, 2472 and 1682 against them; the series n.129-210 is listed as transcription_missing with public images, so the target is not yet a "read in part" stopping point.
 
+Read share now, 27 Dec 2026 (second blind reading, PR #4546, last section below): 86 of 91 words in the code groups of n.194, **0.945**,
+still read in part. The figures in the next two paragraphs are those of the first reading, over the whole letter with its clear text.
+
 Read share by the README rule, 14 Nov 2026 (Brice Dudout, PR #559; reproduced at the integration): 858 words, 74 holes,
 **0.921** (n194/reading_n194.md, the 13 paragraph references such as [01-07] left out); the contributor's 796 of 844 tokens
 (94.3%) below counts a multi-word [?...] or [...] as one token. The 60 code groups were looked up again in key.tsv by
@@ -220,3 +223,47 @@ probable and 13 open; 34 of the probable ones are code values, mostly guessed fr
   counts of `clm10421/` have to be made again with it.
 - **2453** *Regenspurg* and **2748** *Straßb[urg]* are glossed on scan 749 and are not in the list.
 - **501**: a "signor" in the new letters, so [?Cardinal ...] does not fit well.
+
+## 27 Dec 2026: second blind reading of n.194
+
+Contributed by Brice Dudout, with Claude agents (claude-opus-5-6). Everything is in `n194/second_reading/`; the first reading (`n194/*`) and `key.tsv` are
+**not changed**. No person has checked it. The key and the first reading are WAINUT's work, and most of the values stand.
+
+| n.194 | first reading | second reading |
+|---|---|---|
+| words inside the code groups (README rule, 16 Nov 2026) | 79 of 94, 0.840 | **86 of 91, 0.945** |
+| code groups | 55 of 60 | 59 of 62, 0.952 |
+| whole letter, clear text included (never decides the class) | 0.921 | 0.978 |
+
+The bar of 0.95 is **not** claimed: our rule asked for both cipher counts, and the count by words is one word short.
+
+**How.** Two AI agents (A, B) each copied the whole letter from neutral image strips: text, numbers, and the small writing over the numbers. They had no key,
+no published reading and no list of open places. Two others (C, D) read 37 shuffled crops of the same numbers in other letters of the series, and two more
+(E, F) 41 crops of 1683 to 1687. A value counts only if both readers of a pair give the same word without a doubt mark, or if another letter settles it.
+The rules (`RULE.md`, `RULE-2.md`, `RULE-3.md`) were each hashed before the reading they govern; the order rests on our own record. The two later ones were
+written after the earlier results were known. The author of the rules had seen the page and the published reading, and did not vote.
+
+**Controls.** A and B each agree with all 16 glosses whose value comes from another letter (best of 1,000 shuffles 7). 1686 comes out as England at 3 of 3
+places and 1687 as Denmark at 1 of 1. The new values fall in their alphabetical place: 923 before 934 *Erzstift*, 1513 after 1503 *Hof-*, 2472 after 2470
+*Reichsstände*. `python check.py` reprints the counts and the first control.
+
+**What changes** (`n194/second_reading/key_changes.tsv`):
+- 923 is the *Erzbischof* (of Bremen), not the *Erzstift*, which is 934. It stands six times in the letter: a person acts, not a territory.
+- 1683 is *König in Böhmen*, not *König in Dennemarck*: 21 of 31 places read so by both without doubt, none as another country. The review of #3066 had
+  said so from scan 582.
+- 1513 is *Hofproceß*, 2472 *Reichstag*, 2850 *Tractation* (not *Translation*), and "ii." (11) is *zu*, a code group that had been read as *und*.
+- Many places of the clear text: for example *Leuttmeritzer* (not Fränckischen) *Creiß*, *außdrücklich wider*, *zur Nachvolg* (not Nachbarn),
+  *benevolentiam* (not violentia), *moles belli*, *ettliche melden*, *Sie haben ... nicht komen können*.
+
+**Still open (5 words):**
+- 672, twice. A reads *Creistag*, B the same with a doubt; elsewhere it is glossed *Creistag* (scan 822) and *Convent* (scan 832). Our third rule counts
+  both as holes. After the blind readings one person was shown the two glosses as image choices, with three control questions (all right), and chose
+  "none of these" at both places. So *Creistag* is not confirmed, and both groups stay open.
+- 43, three words. The gloss "Herr Ach. von Dona" is clear to both readers, but 43 is the letter *o* elsewhere, and 143 is *antwort*, so the number is not
+  explained.
+
+**For the maintainers.** `key.tsv` can take these values once `clm10421/` is decoded again with 1683 = *König in Böhmen*; four words there that are marked
+"contradicted" would then agree with the key. The review on file for n.194 describes the first reading. We did not touch the review, the state or the class.
+
+Read in part of the series only: scans 813-868, 795, 805, 582, 601, 637, 728 and 749 were searched for these numbers (869-896 have no code). Prior art was
+not searched again.

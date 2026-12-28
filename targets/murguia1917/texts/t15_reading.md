@@ -1,0 +1,5 @@
+# 15 March 1917, XI/481.5/76, part 3, PDF p. 49
+
+⟦ ⟧ cipher, { } word restored by sense, [...] not read. Accents, capitals and punctuation added; spelling in cipher as sent.
+
+Hónrome manifestar a Ud. ⟦que fuerzas que son a mis órdenes atraviesan⟧ actualmente por ⟦situación bastante crítica originada por la falta de haberes, y⟧ como ⟦esto podría ocasionar⟧ muchas ⟦equivocaciones⟧, ruego a Ud. se sirva ordenar, ⟦en vista de las dificultades⟧ existe⟦ntes para⟧ hacer ⟦llegar dichos fondos, sean situados⟧ por conducto de ⟦alguno de los⟧ {bancos} ⟦de El Paso, Tex., y⟧ para que quede⟦n a salvo de un⟧ posible ⟦asalto de los bandoleros. La actual situación creada⟧ por ⟦tal causa⟧ está ⟦originando gran⟧ número de ⟦deserciones, especialmente⟧ entre ⟦las fuerzas que guarnecen la línea fronteriza⟧. Ruego a Ud. ⟦se tomen las medidas⟧ necesarias a fin de que ⟦sea cubierto con toda oportunidad presupuestos, para así evitar⟧ que ⟦tropa⟧ {abandone} ⟦nuestras filas⟧. Respetuosamente, el Gral. J. de las O. M.

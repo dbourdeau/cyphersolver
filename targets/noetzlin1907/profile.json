@@ -141,12 +141,12 @@
   },
   {
    "id": "cdliv-2a-1903-11-131",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Centro de Estudios de Historia de México (CEHM-Carso), Fondo CDLIV (Colección José Y. Limantour), CDLIV.2a.1903.11.131 (catalogue 10775)",
    "date": "19 December 1903",
    "year": 1903,
    "country": "Mexico",
-   "route": "unsigned -> Édouard Noetzlin (Paris)",
+   "route": "José Yves Limantour (unsigned) -> Édouard Noetzlin (Paris)",
    "language": "French",
    "cleartext_in_document": "interspersed",
    "plaintext": {
@@ -326,7 +326,7 @@
    {
     "who": "johansson",
     "role": "solution",
-    "note": "the 1900 and 1903 telegrams and the 1901 CLAVE sheet decoded with key_1908.tsv (telegrams_1900_1903/)",
+    "note": "the 1900 and 1903 telegrams and the 1901 CLAVE sheet decoded with key_1908.tsv (telegrams_1900_1903/); the telegram of 19 Dec 1903 completed, pekin = 20 % (issue #4567)",
     "source": "issue #2944, PR #2961",
     "date": "2026-12-21"
    },
@@ -426,10 +426,15 @@
     ],
     "label": "Unsigned to Noetzlin, code telegram of 19 Dec 1903 (CEHM CDLIV.2a.1903.11.131)",
     "transcription": "telegrams_1900_1903/noetzlin_1900_1903_verified.json",
-    "reading": "telegrams_1900_1903/README.md",
+    "reading": "telegrams_1900_1903/reading_10775.md",
     "language": "fr",
-    "state": "decoded, not read",
-    "summary": "Decoded in part (11 of 12 words): act freely on price and quantities, the dividend (1908 values; not a reading)."
+    "state": "read",
+    "cipher_words": 12,
+    "holes": 2,
+    "read_share": 0.833,
+    "floor_used": true,
+    "summary": "Limantour leaves price and quantities of the share purchase to Noetzlin and had supposed that Noetzlin knew of the planned dividend of 20 %.",
+    "reading_review": {"grade": "A", "by": "PR review of #4567 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Two whole French telegraph sentences; the sense is repeated in a letter of 30 Dec 1903. 20 % is worked out, not taken from a list."}
    },
    {
     "doc": [

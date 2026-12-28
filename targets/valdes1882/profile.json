@@ -1,0 +1,174 @@
+{
+ "schema_version": 1,
+ "target": "valdes1882",
+ "title": "Colonel Mónico Valdés, Pachuca, to General Montesinos, 18 January 1882: a telegram the ministry could not read",
+ "documents": [
+  {
+   "id": "11695 p. 145",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11695, PDF p. 145",
+   "date": "1882-01-18",
+   "year": 1882,
+   "country": "Mexico",
+   "route": "Pachuca -> Mexico City",
+   "places": {
+    "from": "Pachuca",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Repeat in clear by the sender, 11695 p. 147.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 16,
+    "distinct": 14,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11695.pdf#page=145",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the image in the review. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-digit numbers for letters; probably a table of three rows with the units figure for the letter. Only a part of the key is known.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 14,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The sender repeated the message in clear on 19 January 1882 (11695 p. 147). The ministry had answered that it could not decipher the telegram.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "tox5tox5 directed the work; Claude Opus 5.6 found the items, copied and read them. No person has checked the images or the texts.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "key from source",
+   "what": "Contributor: the 16 numbers set against the repeat in clear of the next day.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Repeated in the review by script: 4 of 4 cipher words straight from the key, 0 with a slip settled by the clear copies, 0 not settled. Compared with 1757 key files of the repository, none fits. The scans were not compared.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {"validation": {"date": "2026-12-27", "verdict": "not applicable", "notes": "Only 16 numbers, fitted to the sender's repeat in clear."}, 
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The sender's repeat in clear of the next day (11695 p. 147).",
+  "key_file": "key.tsv",
+  "key_evidence": "16 numbers fitted to the repeat in clear; too short for a test.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "independent clear copy"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 4 of 4 cipher words; 4 straight from the key, 0 with a slip from the clear copies, 0 not settled.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tox5tox5",
+    "role": "new cipher",
+    "date": "2026-12-27",
+    "note": "The item, the key and the readings. With Claude Opus 5.6; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4569"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-27",
+    "note": "Copies of the telegrams. With Claude Opus 5.6; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4569"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copy in the same files (11695 p. 147 (repeat in clear by the sender)).",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11695.pdf#page=147"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "11695 p. 145",
+    "label": "18 January 1882, Valdés: Rafael Piz under arrest",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 18 January 1882, Valdés: Rafael Piz under arrest",
+    "translation": "translation.md",
+    "summary": "Rafael Piz, involved in the breaking up of a body of rural police, is under arrest; Valdés asks what to do with him.",
+    "cipher_words": 4,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "4 of 4 cipher words straight from the key, 0 with a slip in the numbers from the clear copy, 0 not settled.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4569 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Read in Spanish: clear and cipher together. 4 of 4 cipher words straight from the key, 0 with a slip in the numbers from the clear copy, 0 not settled. Not compared with the scan. No person has checked it."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked.",
+  "gaps": []
+ }
+}
