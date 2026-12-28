@@ -1373,6 +1373,14 @@ def join_txt():
     (HERE / 'join.txt').write_text('\n'.join(out), encoding='utf-8')
     return len(out)
 
+def card_by(p):
+    """The card's own credit: who solved or transcribed a contributed text. The blurb is clipped, so a name in it may not show."""
+    who = [w for w in lead_contributors(p) if any(c['who'] == w and c['role'] in ('solution', 'new cipher with solution', 'transcription')
+                                                  for c in writeup_credits(p))]
+    if not who: return ''
+    names = [html.escape(CONTRIB[w]['name']) for w in who]
+    return '    <p class="by">Contributed by ' + (', '.join(names[:-1]) + ' and ' if names[1:] else '') + f'{names[-1]}</p>\n'
+
 def card_html(p):
     im = IMAGES.get(p['slug'])
     # A card can reuse an illustration from the article without adding a second lead image.
@@ -1382,7 +1390,7 @@ def card_html(p):
     thumb = f'    <img class="thumb" src="{src}" alt="" loading="lazy">\n' if src else ''
     return (f'  <a class="card{" hasthumb" if src else ""}" href="{p["slug"]}.html">\n' + thumb +
             f'    <div class="eyebrow"><span>{p["place"]} &middot; {p["year"]}</span><span class="st {p["st"]}">{p["stt"]}</span></div>\n'
-            f'    <h3>{p["title"]}</h3>\n    <p>{p["blurb"]}</p>\n    <p class="quote">{OP.card_line(p)}</p>\n    {avatars_html(p["slug"])}<span class="go">read &rarr;</span>\n  </a>\n')
+            f'    <h3>{p["title"]}</h3>\n    <p>{p["blurb"]}</p>\n    <p class="quote">{OP.card_line(p)}</p>\n{card_by(p)}    {avatars_html(p["slug"])}<span class="go">read &rarr;</span>\n  </a>\n')
 
 PORTRAITS = json.loads((HERE / '_portraits.json').read_text(encoding='utf-8')) if (HERE / '_portraits.json').exists() else {}
 # entries with no image are names only: the atlas shows them as a lettered circle, the pages and cards leave them out

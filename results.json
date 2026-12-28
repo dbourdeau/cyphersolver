@@ -7475,6 +7475,14 @@
    ],
    "rows": [
     {
+     "target": "**Two lines of cipher at the end of a Coptic Holy Week book**, Paris, BnF, Copte 70, f. 334v (not a catalogue entry)",
+     "date": "Choiak 1036 of the Martyrs (November or December 1319)",
+     "landed": "27 Dec 2026",
+     "extent": "complete",
+     "result": "**Read after matching with a known key**: the usual cipher of the Coptic scribes, in letters bent out of shape. Amélineau (1890) thought some of the letters secret and others undecipherable; no earlier reading found. \"For God's sake, remember me, the sinner Raphael. May God give you a reward.\" All ten words; nine of 52 signs are settled by the word, not by shape alone. A blind second model reading agrees and corrected the last word. Not checked by a person who reads Coptic.",
+     "where": "[`targets/bnfcopte70/`](targets/bnfcopte70/) · [write-up](https://cyphersolver.com/bnfcopte70.html)"
+    },
+    {
      "target": "**Coptic graffito of Anna the little**, Abydos, temple of Sety I, no. 22 (Murray 1904, pl. XXX; Delattre 2003 no. 5; not a catalogue entry; not on DECODE)",
      "date": "undated, 6th to 10th century",
      "landed": "27 Dec 2026",
@@ -11239,6 +11247,14 @@
      "extent": "complete (four telegrams, 73 of 73 cipher words; 64 from the key alone, nine from the copies of the time)",
      "result": "**Read from existing decipherment**: the Signal Bureau’s decipherment or a clerk’s copy of each telegram is in the same file, so nothing here is a first reading. New are the transcriptions, the comparison and the keys: COMPLETE VICTORY for Ingersoll; COME RETRIBUTION used backwards for Wagner; and FIGHT AND CONQUER for Duncan (backwards) and Memminger (the normal way), a phrase not found in the lists of Confederate keys that were checked. Funds and bonds may go from Atlanta to Augusta; blockade steamers to be sold; Wagner asks to be relieved of a meeting under a flag of truce. The keys give 366 of 378 letters. An AI agent compared the two telegrams of May 1864 with the images; no person has checked the images or the reading.",
      "where": "[`targets/csatreasury1864/`](targets/csatreasury1864/) · [write-up](https://cyphersolver.com/csatreasury1864.html)"
+    },
+    {
+     "target": "**Lord Burghley → Francis Walsingham**, Westminster to Paris, BL Harley MS 260 f. 262, letter-book copy (DECODE R8358; catalogue 127, removed)",
+     "date": "5 July 1572",
+     "landed": "27 Dec 2026",
+     "extent": "partial (8 of 11 cipher items)",
+     "result": "**Read from existing decipherment**: Conyers Read printed the passage deciphered in 1960 (*Lord Burghley and Queen Elizabeth*, p. 77). People back from France say Queen Elizabeth is reviving the match with Anjou, which hinders the one with Alençon. Matched by position, [3] is the Queen, [4] Anjou, [9] and [2] Alençon, and the five-sign run is \"match\". 3 and 9 have the same values in sibling letters. Open: a ligature and the letters A and F, which have no counterpart in Read's text; the signed original (Cotton MS Vespasian F VI item 51) is not digitised. Corrects the September result, which took [3] for the French King.",
+     "where": "[`targets/r8358/`](targets/r8358/) · [write-up](https://cyphersolver.com/r8358.html)"
     },
     {
      "target": "**A Coptic scribe's note partly in cipher**, Staats- und Universitätsbibliothek Hamburg, Fragm. copt. Pischoi Horol. 15, leaf A (not a catalogue entry)",
@@ -15190,14 +15206,6 @@
      "extent": "&mdash;",
      "result": "Clear English letter apart from one six-sign port name (\"departed hence to 2 1 ⌘ ε 9 4 with intention to imbarke there\") and a copyist's [9] placeholder. Digges printed it in 1655 with the cipher as cipher; CSP For. x no. 725 (same day) omits the passage. No 1572-73 Walsingham key; the Cecil–Norris 1568 table gives nonsense; the one other same-system group (R8364, \"2 0 ⌘ H 6 1\") leaves Dieppe, Calais, Nantes, etc. all possible.",
      "where": "[`targets/walsingham1572/`](targets/walsingham1572/) · [write-up](https://cyphersolver.com/walsingham1572.html)"
-    },
-    {
-     "target": "Burghley to Walsingham, Westminster, BL Harley MS 260 f. 262, letter-book copy (DECODE R8358, catalogue #127, class C)",
-     "date": "5 July 1572",
-     "landed": "2026-09-22",
-     "extent": "&mdash;",
-     "result": "DECODE's 'unknown recipient' is Walsingham; clear English letter printed in Digges 1655 with the cipher as figures, CSP For. x silent. [3] = the French King by context and Walsingham's 13 July reply; [2], [4], [5], a monogram, A, F and the run 'm o R. d A.' unread, no key known",
-     "where": "[`targets/r8358/`](targets/r8358/) · [write-up](https://cyphersolver.com/r8358.html)"
     },
     {
      "target": "Zeschau → Seebach, Dresden → St Petersburg, 18 Jan 1841 – 26 Oct 1843, HStAD 10731 Nr. 12 (DECODE R5005–R5008; catalogue, B)",
