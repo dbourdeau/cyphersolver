@@ -1,4 +1,4 @@
-"""Decode the kemsala words and digit groups of 06 Hk 3655 and check the tables against the readings.
+"""Decode the kemsala words of 06 Hk 3655 (and the digit groups of ../ankara3655digits) and check the tables against the readings.
 usage: python decode.py          prints every row whose decoded letters differ from the reading in the table
 """
 import csv, os, sys
@@ -23,11 +23,12 @@ def fold(s):
     return s.translate(FOLD).replace(' ', '')
 
 def rows(name):
-    with open(os.path.join(D, name), encoding='utf-8') as f:
+    d = D + 'digits' if name == 'digits.tsv' else D          # the digit headings are a target of their own
+    with open(os.path.join(d, name), encoding='utf-8') as f:
         return list(csv.DictReader(f, delimiter='\t'))
 
 if __name__ == '__main__':
-    for name, dec in (('kemsala.tsv', kemsala), ('index_f0.tsv', kemsala), ('digits.tsv', digits)):
+    for name, dec in (('kemsala.tsv', kemsala), ('index_f0.tsv', kemsala)):
         R = [r for r in rows(name) if r['reading'] not in ('—', '?')]
         one = lambda c: digits(c) if c[0].isdigit() else dec(c)          # the index writes two words in digits
         bad = [(r, one(r['cipher'])) for r in R if r.get('heading_system') != 'clear' and fold(one(r['cipher'])) != fold(r['reading'])]

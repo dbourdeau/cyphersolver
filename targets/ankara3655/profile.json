@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "ankara3655",
- "title": "Ankara 06 Hk 3655: riddle answers enciphered as red headings in kemsala letters and dotted digits, with an index in kemsala",
+ "title": "Ankara 06 Hk 3655: riddle answers in letters exchanged in pairs (kemsala), with an index in the same key",
  "documents": [
   {
    "id": "headings",
@@ -18,16 +18,43 @@
     ]
    },
    "length": {
-    "tokens": 711,
-    "unit": "mixed",
+    "tokens": 434,
+    "unit": "letters",
     "measured": true,
-    "file": "kemsala.tsv"
+    "file": "transcription.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "screenshots of the portal's viewer, then the facsimile of images 4-58 in E. N. Anbar's thesis (Gazi 2016, YÖK 440992)",
     "image_quality": "good",
-    "notes": "137 headings: 92 kemsala (kemsala.tsv) and 45 digit groups (digits.tsv); tree headings belong to another record. Index on images 4-6 in index_f0.tsv. Length counts letters of the kemsala headings plus numbers of the digit headings."
+    "notes": "92 headings, 99 words (kemsala.tsv); tree and digit headings are other records."
+   }
+  },
+  {
+   "id": "index",
+   "read": "read",
+   "shelfmark": "Ankara Adnan Otuken Il Halk Kutuphanesi 06 Hk 3655, images 4-6",
+   "date": "12 Jumada I 1216 (20 September 1801)",
+   "year": 1801,
+   "country": "Ottoman Empire",
+   "language": "Turkish",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 953,
+    "unit": "letters",
+    "measured": true,
+    "file": "index_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "the facsimile in E. N. Anbar's thesis (Gazi 2016, YÖK 440992)",
+    "image_quality": "good",
+    "notes": "203 entries (index_f0.tsv): the book's own list of answers, by folio."
    }
   }
  ],
@@ -35,8 +62,8 @@
   "types": [
    "monoalphabetic"
   ],
-  "summary": "Kemsala: undotted letters exchanged in seven fixed pairs, dotted letters unchanged. Digits: abjad value of each letter, the number of dots giving the rank.",
-  "symbol_kind": "digits and letters",
+  "summary": "Undotted letters exchanged in seven fixed pairs, dotted letters unchanged.",
+  "symbol_kind": "letters",
   "distinct_symbols": 26,
   "diacritics": {
    "used": true
@@ -52,12 +79,11 @@
   },
   "key_order": "unknown",
   "word_division": "kept",
-  "notes": "Two systems used side by side, one word per heading; a third (trees) in the same book is recorded elsewhere."
+  "notes": "One word per heading."
  },
  "conditions": {
   "prior_solution": {
-   "exists": "partial",
-   "found": "after reading",
+   "exists": "no",
    "used": false
   },
   "attack": "published key",
@@ -81,7 +107,7 @@
   {
    "date": "2026-12-28",
    "kind": "transcription",
-   "what": "Red headings on images 8-57 (50L not seen) and the index on image 6 read by eye from enlarged screenshots.",
+   "what": "Red headings and the last page of the index read by eye from enlarged screenshots; 50L not seen.",
    "result": "partial"
   },
   {
@@ -95,17 +121,8 @@
   },
   {
    "date": "2026-12-28",
-   "kind": "hypothesis",
-   "what": "Digit groups taken as abjad values with dots for tens, hundreds and thousand.",
-   "result": "worked",
-   "technique": [
-    "key-structure hypothesis"
-   ]
-  },
-  {
-   "date": "2026-12-28",
    "kind": "verification",
-   "what": "Readings compared with the riddles; ten riddles state or spell the word.",
+   "what": "Readings compared with the riddles; ten riddles state or spell the word (eleven after the facsimile).",
    "result": "worked",
    "technique": [
     "contextual inference"
@@ -114,7 +131,7 @@
   {
    "date": "2026-12-28",
    "kind": "control",
-   "what": "Index (kemsala) against tree headings at the same riddle: 18 of 23 exact, random pairings at best 10 in 5,000; against digit headings 4 of 8, random at best 2. Digits with shuffled letter values: 0 of 8.",
+   "what": "Last page of the index against tree headings at the same riddle: 18 of 23 exact, random pairings at best 10 in 5,000.",
    "result": "worked",
    "technique": [
     "statistical test"
@@ -123,25 +140,25 @@
   {
    "date": "2026-12-28",
    "kind": "literature search",
-   "what": "Key found in al-Qalqashandi (from Ibn al-Durayhim) and Eguz 2010. Nothing found on these headings, but the MA thesis on the manuscript (Anbar, Gazi) was not reached.",
-   "result": "partial"
+   "what": "Key found in al-Qalqashandi (from Ibn al-Durayhim) and Eguz 2010.",
+   "result": "worked"
   },
   {
    "date": "2026-12-28",
    "kind": "literature search",
-   "what": "Anbar's thesis (Gazi 2016) obtained and read: it leaves the coded headings unsolved and calls the index mostly unreadable; it gives three answers from other riddle manuscripts, one of them for a heading of this record (9R1), all agreeing.",
+   "what": "Anbar's thesis (Gazi 2016) obtained and read: it leaves the coded headings unsolved and calls the index mostly unreadable. Nothing else found on these headings.",
    "result": "worked"
   },
   {
    "date": "2026-12-28",
    "kind": "transcription",
-   "what": "Facsimile in the thesis: whole index (images 4-6) copied, nine headings added, doubtful ones checked again; 13L2, 19L2, 20R4 and 37L1 read.",
+   "what": "Facsimile in the thesis: whole index (images 4-6) copied, eight headings added, doubtful ones checked again; 13L2 and 19L2 read.",
    "result": "worked"
   },
   {
    "date": "2026-12-28",
    "kind": "control",
-   "what": "Whole index against tree headings: 65 of 82 exact, random pairings at best 43 in 5,000 (mean 2.6); against digit headings 31 of 43, random at best 16. Digits with shuffled letter values: at best 1 of 43.",
+   "what": "Whole index against tree headings: 65 of 82 exact, random pairings at best 43 in 5,000 (mean 2.6); against digit headings 31 of 43, random at best 16.",
    "result": "worked",
    "technique": [
     "statistical test"
@@ -157,15 +174,15 @@
   "class": "read",
   "key": "recovered",
   "method": "read with known key",
-  "method_basis": "The kemsala key was known from another manuscript and from print. The digit rule was worked out from the headings as ordinary abjad values.",
+  "method_basis": "The key was known from another manuscript and from print, and was applied unchanged.",
   "contribution": [
    "transcription"
   ],
-  "fraction_read": 0.978,
+  "fraction_read": 0.98,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "control.txt section D: 134 of 137 headings marked good or stated by the riddle",
-  "key_evidence": "Millet, Ali Emiri Manzum 470 f. 87b; Eguz 2010, 309-310; Subh al-a'sha IX 231. Index and tree headings of the same book agree.",
+  "fraction_read_source": "reading.txt: 97 of 99 words (90 of 92 headings)",
+  "key_evidence": "Millet, Ali Emiri Manzum 470 f. 87b; Eguz 2010, 309-310; Subh al-a'sha IX 231. The index agrees with the tree and digit headings of the same book.",
   "verification": [
    "matched control",
    "statistical test"
@@ -192,6 +209,42 @@
     "note": "MA thesis, Gazi Üniversitesi 2016: transcription of the riddles, and the facsimile the headings were checked in.",
     "date": "2026-12-28",
     "source": "targets/ankara3655/NOTES.md"
+   }
+  ],
+  "first_break": true,
+  "texts": [
+   {
+    "doc": "headings",
+    "label": "The 92 headings in letters, images 8-58",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.txt",
+    "translation": "translation.txt",
+    "language": "ota",
+    "state": "read",
+    "cipher_words": 99,
+    "holes": 2,
+    "read_share": 0.98,
+    "summary": "The answers of 92 riddles, one word or two each: everyday things such as a padlock, a comb and a clock, and the names of people.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.6, the session that made the reading; not a person",
+     "date": "2026-12-28",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "Single words, not sentences; each was compared with its riddle. Two are open."
+    }
+   },
+   {
+    "doc": "index",
+    "label": "The index of answers, images 4-6",
+    "transcription": "index_transcription.txt",
+    "decryption": "index_decryption.txt",
+    "translation": "index_translation.txt",
+    "language": "ota",
+    "state": "not prose",
+    "note": "A word list: folio numbers and answers. 179 of 203 entries give the intended word letter for letter, 22 are slips or other spellings; three are not settled.",
+    "summary": "The book's own list of its answers, folio by folio."
    }
   ]
  }
