@@ -6,7 +6,7 @@ System: Union route cipher (Stager family): two grids of 6 columns (8 rows for S
 ## Clear text (notation: [x] not given by the key for the word as written: a code value taken from the printed text, or a word emended from the grid and the printed text, the word on the sheet in ( ); {x} probable; every marked word is a hole; ⟨x⟩ a word whose reading is not settled by the two-of-three rule of 28 Dec 2026 (no two of the three copies of the sheet agree on it undoubted), a hole, verification/blind_copy3_2026-12-28/COLLATION3.md)
 Conventions: the writer's abbreviations (recd, Genl., Capt, A. A. G.) are kept as written; "+" = and; capital I and J are one form in this hand ("I. D. Webster" = J. D. Webster).
 
-1. "I have just ⟨recd⟩ the following: [Nashville] (ink), Tenn., Sept. the twenty-eight. To Capt. Dickson, A. A. ⟨G.⟩: Recall Genl. Burbridge with his {forces} (was) to this city or ⟨the⟩ nearest convenient point on the [L.] (T.) and [N.] (or) rail road. {Sig.} (rig.) W. ⟨T.⟩ [Sherman] (muscle), J. ⟨D.⟩ Webster, Brig. General."
+1. "I have just ⟨recd⟩ the following: [Nashville] (ink), Tenn., Sept. the twenty-eight. To Capt Dickson, A. A. ⟨G.⟩: Recall Genl. Burbridge with his {forces} (was) to this city or ⟨the⟩ nearest convenient point on the [L.] (T.) and [N.] (or) rail road. {Sig.} (rig.) W. ⟨T.⟩ [Sherman] (muscle), J. ⟨D.⟩ Webster, Brig. General."
 2. "You will forward the above dispatch to General Burbridge if possible and ⟨acknowledge⟩ receipt and report as soon as Genl Burbridge has received it. I do not know that ⟨he⟩ has this cypher. By command of [Maj. Gen. Schofield] (maxim), ⟨G.⟩ [M.] (me) Bascom, A. ⟨A.⟩ [G.]"
 
 ## Word count (README read bar, strict count = sure words only; two-of-three rule, 28 Dec 2026)

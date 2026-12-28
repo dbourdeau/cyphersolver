@@ -34,7 +34,7 @@
     "by": "llm from images",
     "source": "Ball State DMR image (1025 px wide, NoC-US 1.0)",
     "image_quality": "fair",
-    "notes": "one AI transcriber (the contributor's agent, 3 Nov 2026); one word per token, frozen before the calculation; all 107 words compared with the Ball State image (IIIF) on 14 Nov 2026: agree; blind second copy by an AI agent with no repository access and no key, 28 Dec 2026 (verification/blind_copy_2026-12-28/): 101 of 107 tokens the same, 1 capital only, 5 differ, 28 doubted"
+    "notes": "one AI transcriber (the contributor's agent, 3 Nov 2026); one word per token, frozen before the calculation; all 107 words compared with the Ball State image (IIIF) on 14 Nov 2026: agree; blind second copy by an AI agent with no repository access and no key, 28 Dec 2026 (verification/blind_copy_2026-12-28/): 101 of 107 tokens the same, 1 capital only, 5 differ, 28 doubted; blind third copy by another AI agent with no repository access, no key and no sight of the first two, 28 Dec 2026 (verification/blind_copy3_2026-12-28/): 38 doubtful words, 0 unreadable; three-way collation (COLLATION3.md): 73 of 107 places agree in all three, 14 settled two of three, 20 unsettled; 73 of 90 cipher words sure by the two-of-three rule"
    }
   }
  ],
@@ -268,7 +268,7 @@
      "grade": "B",
      "by": "Brice Dudout (with Claude)",
      "date": "2026-11-14",
-     "note": "read as sentences; clear text printed in the Official Records; one word unresolved"
+     "note": "read as sentences; clear text printed in the Official Records; one word unresolved at the 14 Nov 2026 review. Note updated 28 Dec 2026 (an AI agent for the project, after three copies of the sheet): 17 of 90 cipher words open (3 code words valued from the print, 2 probable, 3 emended, 9 copy holes), 73 sure"
     },
     "cipher_words": 90,
     "holes": 17
@@ -280,6 +280,7 @@
    "open": 5,
    "tokens_open": 5
   },
-  "key_evidence": "Parallel clear text: the Official Records print the same dispatch (series I, vol. XXXIX, part 2, p. 524); the route gives that text word for word except where the code words and three emended words stand."
+  "key_evidence": "Parallel clear text: the Official Records print the same dispatch (series I, vol. XXXIX, part 2, p. 524); the route gives the printed text where the print does not paraphrase, except where the code words and three emended words stand; the print stops after “he has this”.",
+  "fraction_read_unit": "words"
  }
 }

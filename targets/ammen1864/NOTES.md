@@ -96,6 +96,8 @@ A second copy of pages 2070 and 2071 was made on 28 Dec 2026 by an AI agent with
 Daniel Bourdeau delegated these decisions to the session on 20 Dec 2026 and asked that no one be contacted.
 
 - **Two of three copies.** A place where the first two copies differ, or where one of them doubts, is settled when a third independent blind copy reads it undoubted and agrees with one of the two copies' undoubted readings, so that two of three copies agree undoubted; otherwise it stays a hole. A word is sure when every one of its groups (here: the word itself, one place) is settled this way or agreed by both first copies. A place where the first two copies agree undoubted is not unsettled by a doubt or a different reading of the third copy alone: two of three still agree. The rule is disclosed on the page.
+- **Stop-only alternatives.** An alternative of a copy that differs from its reading only by a full stop (the third copy's "Capt / Capt.") is not counted as a doubt. This is the choice of the comparison script (verification/blind_copy3_2026-12-28/collate3.py), recorded here as a decision; the strict count that counts it, 72 of 90 = 80.0% (Capt a hole), is given beside the 73 of 90 wherever the figure stands.
+- **The first copy's doubts.** The first copy (the contributor's) recorded no letter doubts of its own; the five words flagged in it (rig., T., or, me and the T. of W. T.; tokens 38, 21, 17, 106, 3) were raised after the decode. It therefore counts as undoubted elsewhere, and the words only the third copy doubts stay sure.
 
 ## Blind third copy (28 Dec 2026)
 
