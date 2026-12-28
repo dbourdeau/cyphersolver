@@ -8,7 +8,7 @@ unread, in St. Gallen (Stiftsbibliothek), Bern (Burgerbibliothek) and Karlsruhe 
 
 | Page | Date | Result | Row |
 |---|---|---|---|
-| Karlsruhe, Hs. Karlsruhe 340, p. 110 | 800-825 | **Read**: two red lines in a mixed alphabet, *Multus est labor, sed maior est premium eternum*. The alphabet comes from Vienna, Cod. 2223, where the same signs stand for known words. Bischoff may have printed it in 1952 (not opened). `targets/karlsruhe340/` | no (target folder) |
+| Karlsruhe, Hs. Karlsruhe 340, p. 110 | 800-825 | **Read**: two red lines in a mixed alphabet, *Multus est labor, sed maior est premium eternum*. The alphabet comes from Vienna, Cod. 2223, where the same signs stand for known words. Bischoff had probably read it and may have printed it in 1952 (not opened). `targets/karlsruhe340/` | no (target folder) |
 | Karlsruhe, Aug. perg. 176, f. 32v | book early 9th c., strip not dated | **Unread**: two dotted lines of about 23 letters and signs in the top margin, no gloss | yes |
 | St. Gallen, Cod. Sang. 28, p. 263 | 9th c. | Letter figure, solved here (proposal): Proverbs 30, 18-19 around the name SALOMON. Not a cipher | no |
 
