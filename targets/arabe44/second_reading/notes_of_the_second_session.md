@@ -1,5 +1,7 @@
 # Paris, BnF Arabe 44, f. 182r: the copyist Irmiya signs a book of Psalms in secret signs, 1635
 
+*Notes of the session that deciphered the same five lines a second time (sweep of Coptic and Christian Arabic books, 27-28 Dec 2026; first published as `targets/bnfarabe44`). Kept here as written; joined with `targets/arabe44` on 28 Dec 2026 by Daniel Bourdeau's decision. The target's own notes are in `../NOTES.md`; `compare.py` compares the two transcriptions and keys.*
+
 Status: read (28 Dec 2026). Five lines, 72 signs, fourteen groups, in Arabic; a simple substitution with invented signs. No earlier decipherment found. The BnF notice calls the copy anonymous and takes f. 182 for magical prayers and an owner's mark.
 
 Bibliothèque nationale de France, Département des Manuscrits, Arabe 44: the Psalms in Arabic, each with a note on its magical use; 182 leaves, paper, Egypt.

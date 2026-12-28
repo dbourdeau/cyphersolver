@@ -37,6 +37,16 @@ After the reading was finished, the BnF notice of Arabe 210 ("Copie exécutée p
 - Handwriting (by eye, not a palaeographer's judgement): the colophon of Arabe 44 and f. 10 of Arabe 210 look like one hand: the small v over the س, the open lam-alif, the leaning alif of امين. Arabe 44 is written larger. The cipher itself cannot be compared.
 - "Its writer" (كاتبه) is most simply the copyist of the volume: the clear words that end the cipher are in the same pen as the colophon before it.
 
+## Deciphered twice
+
+A second session of the same AI model (sweep of Coptic and Christian Arabic books, `research/sweep_2026-12-27_coptic`) found this page by itself on 27 Dec 2026, one day after the first reading. Its notes do not mention the first reading, which was then only in an open pull request, nor the prayer in Arabe 210. It published the result as `bnfarabe44`; on 28 Dec 2026 the two were joined here. Its files are in `second_reading/`.
+
+- `second_reading/compare.py`: the two transcriptions have the same 14 words and 72 signs, shape for shape, the two stacked pairs included, and every one of the 22 shapes has the same letter in both keys.
+- It found the same slip (غ and ق in each other's place) and corrected it from the sense alone, without the clear prayer in Arabe 210.
+- It also saw that ج, ح and خ are three forms of one shape, as they are in Arabic script.
+- It counted all 72 signs as read; here the word with the slip stays counted as the one the key does not give.
+- Both sessions started from the usual words of a copyist's prayer and are the same AI model, so this is a repetition, not the check by a person that is still missing.
+
 ## The date
 
 The colophon says Wednesday, 3 al-nasi 1352. That day (26 August 1636, Julian) was a Friday. In 1351 the same day (26 August 1635, Julian) was a Wednesday. The BnF gives 1635 without saying why. Either the weekday is wrong, or the writer already used the number of the year that began a few days later.
@@ -66,6 +76,7 @@ Not on DECODE. BnF Arabe 51 (1413) has another scribe of that name, Irmiyā ibn 
 
 - 26 Dec 2026, Claude (the model that made the reading): not independent.
 - 26 Dec 2026, a separate AI agent (claims review of the page): applied the key again from the image, line by line, with the same result; grade A; no word read differently. Its corrections (the second Irmiyā, the scope of the check in Arabe 210, the owner's note) are taken in.
+- 27-28 Dec 2026, a second session of the same AI model: deciphered the page again, with the same signs, key and words (see "Deciphered twice").
 - No person who reads Arabic has checked the reading.
 
 ## Remaining gaps
@@ -83,4 +94,4 @@ Not on DECODE. BnF Arabe 51 (1413) has another scribe of that name, Irmiyā ibn 
 
 ## Files
 
-`words.tsv` (one row per word), `signs.tsv` (shapes and letters), `build.py` (writes `transcription.txt`, `decryption.txt`, `key.tsv`, `validation.tsv`, `counts.txt`), `reading.md`, `translation.md`, `parallel_210.md`, `blind_copy.md`, `replay.py`.
+`words.tsv` (one row per word), `signs.tsv` (shapes and letters), `build.py` (writes `transcription.txt`, `decryption.txt`, `key.tsv`, `validation.tsv`, `counts.txt`), `reading.md`, `translation.md`, `parallel_210.md`, `blind_copy.md`, `replay.py`, `second_reading/` (signs, key, reading and notes of the second session; `compare.py`).

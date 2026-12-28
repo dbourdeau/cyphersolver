@@ -76,7 +76,7 @@
    "claude-opus-5-6"
   ],
   "first_date": "2026-12-26",
-  "last_date": "2026-12-26"
+  "last_date": "2026-12-28"
  },
  "solution": [
   {
@@ -131,6 +131,7 @@
    "what": "BnF notice, Ascari's note in the volume and web searches: no mention of a cipher.",
    "result": "worked"
   },
+  {"date": "2026-12-28", "kind": "verification", "what": "A second session of the same AI model had found and deciphered the page again on 27-28 December, its notes not mentioning this reading (published as bnfarabe44, joined here). second_reading/compare.py: the same 72 signs, the same 22 shapes, the same letter for each.", "result": "worked"},
   {"date": "2026-12-26", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 72 tokens, 22 types, ar-mamluk order 4: reading -2.639 per letter; Verdict: too short.", "result": "partial"}
  ],
  "outcome": {"validation": {"date": "2026-12-26", "model": "ar-mamluk", "file": "validation.tsv", "tokens": 72, "types": 22, "tokens_per_type": 3.27, "score": -2.639, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -2.287; polyphony 0.028; 0 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
