@@ -39,7 +39,7 @@ def _load_runs() -> list[tuple[str, list[str]]]:
                     runs.append((f"R{len(runs) + 1:02d}", cur))
                     cur = []
             else:
-                toks = re.findall(r"\b\d{2}\b", part)
+                toks = re.findall(r"\b\d{2}\b|\?\?", part)
                 if toks:
                     cur.extend(toks)
     if cur:
