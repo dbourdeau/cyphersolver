@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "target": "stanislaviv1945_154",
+  "title": "OUN Security Service Notice Taken Down by \"154\", Stanislaviv Region, 21 August 1945 (HDA SBU f. 13, spr. 376, vol. 54, doc. 54-013, catalogue #13073)",
+  "documents": [
+    {
+      "id": "avr-6796-cat13073",
+      "read": "read",
+      "shelfmark": "Sectoral State Archive of the Security Service of Ukraine (ГДА СБУ), Kyiv, f. 13, spr. 376, vol. 54, doc. 54-013",
+      "date": "21 Aug 1945",
+      "year": 1945,
+      "country": "Ukraine (OUN/UPA)",
+      "route": "Stanislaviv region (OUN SB \"154\") -> OUN Security Service",
+      "language": "Ukrainian",
+      "pages": 1,
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "Clear Ukrainian narrative surrounds 22 enciphered personal and place names; no contemporary decipherment appears on the sheet."
+      },
+      "length": {
+        "tokens": 207,
+        "distinct": 30,
+        "unit": "letters",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://avr.org.ua/viewDoc/6796",
+        "image_quality": "good",
+        "notes": "Transcribed directly from 220-DPI archival PDF render and 3x zoomed crops of HDA SBU f. 13, spr. 376, vol. 54, doc. 54-013 (avr.org.ua record 6796)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "polyalphabetic"
+    ],
+    "summary": "Period-7 Gronsfeld shift using the document date digits 21.8.1945 ([2, 1, 8, 1, 9, 4, 5]) over the pre-1990 32-letter Ukrainian alphabet (абвгдеєжзиіїйклмнопрстуфхцчшщюяь).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 32,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Checked catalogue.json, dbourdeau/cyphersolver targets/issues/PRs, and Ukrainian web sources on 2026-12-28; no published decipherment found."
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 28 Dec 2026: transcribed all 22 cipher spans from avr.org.ua record 6796, verified the 32-letter pre-1990 Ukrainian alphabet and period-7 date key [2, 1, 8, 1, 9, 4, 5], produced full Ukrainian reading and English translation, and ran replay and 5,000-trial null controls."
+    ],
+    "first_date": "2026-12-28",
+    "last_date": "2026-12-28"
+  },
+  "solution": [
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "Downloaded avr.org.ua record 6796 PDF, rendered at 220 DPI plus 3x zoomed crops, and transcribed all 22 spaced-letter cipher spans (207 letters) and surrounding clear Ukrainian text.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis"
+      ],
+      "what": "Tested the document date 21.8.1945 as a repeating Gronsfeld shift [2, 1, 8, 1, 9, 4, 5] over candidate 31/32/33-letter Ukrainian alphabets; the pre-1990 32-letter alphabet with ь at position 31 resolved all 22 spans cleanly.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran 5,000-trial random 7-digit key (0..9) and 5,000-trial full-range (0..31) controls using a bigram LM trained on the disjoint clear Ukrainian text of the same leaf.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Date-derived period-7 Gronsfeld key [2, 1, 8, 1, 9, 4, 5] over the pre-1990 32-letter Ukrainian alphabet reproduces 205/207 cipher letters (99.03%) and all 22 spans (30 cipher words, 2 single-letter typist slips, 0 unread holes).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_source": "reading.md: 30 cipher words inside ⟦⟧, 2 single-letter typist slips marked in []",
+    "fraction_read_unit": "words",
+    "fraction_read": 0.9333,
+    "provenance": "contributed",
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "key_file": "key.tsv",
+    "texts": [
+      {
+        "doc": "avr-6796-cat13073",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "state": "read",
+        "language": "uk",
+        "cipher_markup": "⟦⟧",
+        "read_share": 0.9333,
+        "floor_used": true,
+        "cipher_words": 30,
+        "holes": 2,
+        "summary": "OUN Security Service report of 21 August 1945 (agent \"154\") on district leader Vasyl Vorona (\"Ihor\", born 1914 in Komariv, Halych district), documenting embezzlement, breaches of conspiracy, and contacts with a Soviet informer.",
+        "note": "Short-text floor applies: 30 cipher words (< 40) with 2 single-letter typist slips (205/207 cipher letters exact = 99.03%)."
+      }
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #13073 (avr.org.ua record 6796)"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-28",
+        "note": "Transcribed all 22 cipher spans from avr.org.ua record 6796, verified the pre-1990 32-letter Ukrainian alphabet and date key [2, 1, 8, 1, 9, 4, 5], produced the full reading and English translation, and built replay and 5,000-trial null controls (with AI assistance (Gemini))"
+      }
+    ]
+  }
+}
