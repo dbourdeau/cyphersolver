@@ -7371,7 +7371,7 @@ PAGES = [
          blurb='At the foot of an 11th-century page of short notes stands one faint line without vowels, which the library lists only as a note in cryptography. In the common medieval vowel cipher it is a hexameter, close to the line in which Ovid&rsquo;s Byblis decides to write to her brother. &Eacute;lisabeth Pellegrin printed the reading in 1961; ours was made without it and agrees word for word.',
          quote='This silent letter confesses hidden loves',
          rights='Biblioth&egrave;que nationale de France, Latin 2335 (Gallica btv1b90778717)'),
-    dict(slug='coislin126', footer_date='December 2026', label='Prayer to the Virgin, BnF Coislin 126', year='undated (book of the 10th or 11th century)', y=1050.5, place='Unknown (Paris, BnF)', st='solved', stt='key from adjacent plaintext &middot; partial',
+    dict(slug='coislin126', card_image='coislin126_page.jpg', footer_date='December 2026', label='Prayer to the Virgin, BnF Coislin 126', year='undated (book of the 10th or 11th century)', y=1050.5, place='Unknown (Paris, BnF)', st='solved', stt='key from adjacent plaintext &middot; partial',
          title='A prayer in invented signs in a Greek book (BnF Coislin 126)',
          blurb='In the lower margin of an 11th-century copy of the Sayings of the Fathers the same prayer to the Virgin stands three times: in clear, in the common Byzantine numeral cipher and in invented signs. The clear copy gave the key, 20 signs. The note is not dated, and no specialist has checked the reading.',
          quote='We have you, Mother of God, as our hope and protection',
