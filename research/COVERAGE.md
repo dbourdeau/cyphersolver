@@ -19,7 +19,7 @@ done, and search with `research/archive_sweep_2026-10/known.py` before starting.
 
 | Area | Archives | Found in the repo |
 |---|---|---|
-| Bodleian and British Library | Greek manuscripts: end leaves and flyleaves | Reserved by Andrew Beling (issue #4424) from 27 Dec 2026 to 26 Jan 2027; Barocci first, about 100 books |
+| Bodleian and British Library | Greek manuscripts: end leaves and flyleaves | Reserved by Andrew Beling (issue #4424) from 27 Dec 2026 to 26 Jan 2027. First part done (`sweep_2026-12-27_bodleian_bl_greek`): Barocci 1-87, end leaves; two leads. Left: Barocci 88-244, Laud Gr., Canon. Gr., Roe, Cromwell, Auct. T. and the few digitised Holkham books. British Library images are offline |
 | Malta | The Order's archive, National Library | One passing mention in sweep notes, no entries |
 | Balkans | Dubrovnik/Ragusa, Croatia, Slovenia, Serbia, Bulgaria, Greece | No entries |
 | Russia | RGADA, AVPRI | No sweep notes or shelfmarks match |
