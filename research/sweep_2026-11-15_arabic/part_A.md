@@ -156,12 +156,14 @@ entry cited by the 6 Nov sweep.
   three times. The language is Hebrew, not Arabic.
 - **Princeton Garrett 60L** (Jami on the Kafiya, 1806; DS15096 "a line of secret writing" on f. 1a): f. 1a viewed at
   1000 px. The line is the Seven Seals of Solomon (star, three strokes, mim, ladder ...), a talisman. Not a cipher.
+  (28 Dec 2026, full size: nine signs, three stars, no mim; not that series, but still no evidence of a cipher: `research/garrett_ciphers_2026-12-28/`.)
 - **Princeton Garrett 329Bq** (Diwan of al-Mutanabbi, 1653; DS28427 "secret writing and other inscriptions"): images
   310-318 viewed at 1000 px. Image 317 has an 8 x 8 word square of Arabic words with a row of talismanic signs under
   it. Not a cipher text.
 - **Princeton Garrett 330H** (al-Khabisi on the Kafiya, 1451; DS2587 "some secret writing?"): ff. 1a-2a and 158b-159b
   and both pastedowns viewed at 1000 px: Persian verses, ownership notes, a seal, diagonal notes in a cursive hand.
   No cipher seen at that size; not checked closer.
+  (28 Dec 2026: ff. 157a and 2a have a date in dotted digits, now read: `targets/garrett330h/`.)
 
 ## Key leads (alphabets and treatises, no ciphertext)
 
