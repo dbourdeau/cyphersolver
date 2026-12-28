@@ -18,17 +18,17 @@ reading was reached, which sources the model saw, and what remains uncertain.
 ## Results
 
 <!-- glance:start -->
-**1,781** entries report a full or partial reading; in 49 more the key was obtained but the text does not read. The site has **1,797** [write-ups](https://cyphersolver.com/writeups.html) and **7,937** [open targets](https://cyphersolver.com/catalogue.html).
+**1,783** entries report a full or partial reading; in 49 more the key was obtained but the text does not read. The site has **1,798** [write-ups](https://cyphersolver.com/writeups.html) and **7,936** [open targets](https://cyphersolver.com/catalogue.html).
 
 | Outcome | Entries | Complete | Partial | Key only |
 |---|---:|---:|---:|---:|
 | [Key recovered from ciphertext-only](RESULTS.md#key-recovered-from-ciphertext-only) | 475 | 166 | 293 | 16 |
-| [Key recovered based on plaintext from external sources](RESULTS.md#key-recovered-based-on-plaintext-from-external-sources) | 95 | 39 | 54 | 2 |
+| [Key recovered based on plaintext from external sources](RESULTS.md#key-recovered-based-on-plaintext-from-external-sources) | 94 | 39 | 53 | 2 |
 | [Key recovered based on adjacent plaintext](RESULTS.md#key-recovered-based-on-adjacent-plaintext) | 357 | 124 | 220 | 13 |
 | [Read after matching with key from external sources](RESULTS.md#read-after-matching-with-key-from-external-sources) | 187 | 76 | 105 | 6 |
 | [Read with known key](RESULTS.md#read-with-known-key) | 280 | 129 | 140 | 11 |
-| [Read from existing decipherment](RESULTS.md#read-from-existing-decipherment) | 436 | 364 | 71 | 1 |
-| [Not solved](RESULTS.md#not-solved) | 95 | &mdash; | &mdash; | &mdash; |
+| [Read from existing decipherment](RESULTS.md#read-from-existing-decipherment) | 439 | 366 | 72 | 1 |
+| [Not solved](RESULTS.md#not-solved) | 94 | &mdash; | &mdash; | &mdash; |
 | [Not applicable](RESULTS.md#not-applicable) | 34 | &mdash; | &mdash; | &mdash; |
 | [In progress](RESULTS.md#in-progress) | 8 | &mdash; | &mdash; | &mdash; |
 <!-- glance:end -->
