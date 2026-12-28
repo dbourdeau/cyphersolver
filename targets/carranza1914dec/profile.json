@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "target": "carranza1914dec",
+  "title": "General Jesús Carranza, Salina Cruz, to Venustiano Carranza, long part-cipher telegram, 29 December 1914",
+  "documents": [
+    {
+      "id": "ahsedena-481-5-209-1-p286-289",
+      "read": "read",
+      "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.5/209, tomo I, PDF pp. 286-289",
+      "date": "29 December 1914",
+      "year": 1914,
+      "country": "Mexico",
+      "route": "Salina Cruz -> Veracruz",
+      "places": {
+        "from": "Salina Cruz",
+        "to": "Veracruz"
+      },
+      "language": "Spanish",
+      "pages": 4,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Typed received telegram (no. 14, 4 sheets) with dot-separated two-digit numbers interleaved with clear Spanish; no contemporary decipherment."
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Memórica México (AHSEDENA exp. XI/481.5/209, tomo I, PDF pp. 286-289)",
+        "image_quality": "good"
+      },
+      "length": {
+        "tokens": 467,
+        "unit": "code groups",
+        "measured": true,
+        "file": "ciphertext.txt"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "syllabic"
+    ],
+    "summary": "Homophonic two-digit numerical substitution (00-99) with digraph/trigraph codes (41=ll, 42=con, 46=por, 10=que, 50=que), interleaved with clear Spanish",
+    "symbol_kind": "digits",
+    "distinct_symbols": 47,
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "diacritics": {
+      "used": false
+    },
+    "key_order": "random",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Not in DECODE, Cryptiana, Lasry WWI Cipher Repository, or Bernardo Montalvo's AHSEDENA index; catalogue #12997.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "first_date": "2026-12-28",
+    "last_date": "2026-12-28",
+    "human_role": "Target selection and quality standards; AI agent visually transcribed all 4 pages, recovered all 47 two-digit codes (including 5 digraph/trigraph codes), and ran statistical and mechanical replay controls.",
+    "models": [
+      "Gemini (Antigravity)"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "Visually transcribed all 21 cipher runs (467 two-digit numbers, 47 distinct) from Memórica scans of exp. XI/481.5/209, tomo I, PDF pp. 286-289.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "solver",
+      "technique": [
+        "crib testing",
+        "repeat/pattern analysis"
+      ],
+      "what": "Recovered all 47/47 distinct two-digit codes (467/467 tokens = 100%), including digraph/trigraph codes 41=ll, 42=con, 46=por, 10=que, and 50=que.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "control",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "5,000-trial length-preserving permutation null control (control.py) on es-modern 4-gram LM: real = -1.879872 vs null mean = -5.996613 (sd = 0.498341, z = +8.26, 0/5,000 exceedances, p = 0.0002).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Mechanical replay (docs/_replay.py) reproduces all 21 runs with 0.0% unmarked differences.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "All 47/47 distinct two-digit codes (467/467 tokens = 100%) recovered from ciphertext patterns and clear-Spanish context.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "All 467 cipher numbers (47 distinct) mapped and all cipher words read; 0.0% unmarked differences in replay.json.",
+    "first_break": true,
+    "verification": [
+      "statistical test",
+      "key confirms"
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-28",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): transcription from AHSEDENA Memórica scans (exp. XI/481.5/209 t. I pp. 286-289), homophonic+syllabic key recovery, reading, translation, control.py, and replay."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "ahsedena-481-5-209-1-p286-289",
+        "label": "29 Dec 1914, Gen. Jesús Carranza to Venustiano Carranza (exp. XI/481.5/209, t. I, pp. 286-289)",
+        "transcription": "ciphertext.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "es",
+        "state": "read",
+        "cipher_words": 102,
+        "holes": 0,
+        "summary": "Two days before his capture in Oaxaca, Gen. Jesús Carranza reports from Salina Cruz on the Pacific and northern fronts: Gen. Iturbe needs 2,000 men to take Guaymas and advance into Sonora after pacifying Baja California; Gen. Ángel Flores defeated Macario Gaxiola near Estación Don; Gen. Domingo Arrieta advanced to Santiago Papasquiaro before withdrawing; Gen. Diéguez expects to enter Guadalajara soon; and Gen. Novoa is in Cotija."
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "provenance": "contributed",
+    "fraction_read_unit": "words",
+    "validation": {
+      "date": "2026-12-28",
+      "model": "Spanish 4-gram LM (es-modern)",
+      "file": "decryption.txt",
+      "tokens": 467,
+      "types": 47,
+      "tokens_per_type": 9.936,
+      "score": -1.879872,
+      "nulls": {
+        "shuffled_47_codes_length_preserving": {
+          "n": 5000,
+          "mean": -5.996613,
+          "sd": 0.498341,
+          "max": -4.27736,
+          "z": 8.26,
+          "p": 0.0002
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000-trial length-preserving random permutation of the 47 mapped codes in key.tsv (control.py): z = +8.26, 0/5,000 exceedances, p = 0.0002."
+    }
+  }
+}
