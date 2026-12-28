@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "ahsedena-481-5-317-1-p171",
-   "read": "read",
+   "read": "read in part",
    "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.5/317, vol. 1, PDF p. 171",
    "date": "16 February 1916",
    "year": 1916,
@@ -20,9 +20,9 @@
    "cleartext_in_document": "separate passages",
    "plaintext": {
     "location": [
-     "none"
+     "separate folio"
     ],
-    "source": "Typed telegram (marked Clave 43) relaying a 15 Feb 1916 telegram from Col. Adalberto Tejeda in Chicontepec, with hyphen-separated two-digit numbers interleaved with clear Spanish; no contemporary decipherment."
+    "source": "Typed telegram (marked Clave 43) relaying Col. Adalberto Tejeda's telegram from Chicontepec; Tejeda's original telegram in a different number key with contemporary handwritten decipherment over the numbers is filed in the same volume on PDF pp. 156-159 (stamped 148-151, Veracruz, 14 Feb 1916; located by Tarruck Wheeler, issue #4746)."
    },
    "transcription": {
     "by": "llm from images",
@@ -31,6 +31,7 @@
    },
    "length": {
     "tokens": 436,
+    "distinct": 54,
     "unit": "code groups",
     "measured": true,
     "file": "ciphertext.txt"
@@ -40,16 +41,23 @@
  "system": {
   "types": [
    "homophonic",
-   "syllabic"
+   "syllabic",
+   "nomenclator"
   ],
-  "summary": "Homophonic two-digit numerical substitution (Clave 43, numbers 01-99) with three-letter syllabic codes (47=que, 84=con, 44=con, 87=que) interleaved with clear Spanish",
+  "summary": "Homophonic two-digit numerical substitution (Clave 43, numbers 01-99) with three-letter syllabic codes (47=que, 84=con, 44=con, 87=que), digraph 13=ll, and whole-word code 97=jefes, interleaved with clear Spanish",
   "symbol_kind": "digits",
   "distinct_symbols": 54,
   "homophones": {
    "used": true
   },
   "nomenclator": {
-   "present": false
+   "present": true,
+   "entries": 5,
+   "kinds": [
+    "syllables",
+    "common words"
+   ],
+   "unread_groups": 0
   },
   "nulls": {
    "present": false
@@ -62,9 +70,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "Not in DECODE, Cryptiana, Lasry WWI Cipher Repository, or Bernardo Montalvo's AHSEDENA index; catalogue #13044.",
-   "found": "not found",
+   "exists": "in archive",
+   "where": "Catalogue #13044 (vetting.key_held): project recovered a key and held a draft reading on 23 Dec 2026; Tejeda's original telegram in the same volume (AHSEDENA XI/481.5/317 vol. 1, PDF pp. 156-159, stamped 148-151) carries a contemporary handwritten decipherment of nearly the same message in another number key (Tarruck Wheeler, issue #4746).",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -72,8 +80,8 @@
   ],
   "attack": "ciphertext-only",
   "first_date": "2026-12-28",
-  "last_date": "2026-12-28",
-  "human_role": "Target selection and quality standards; AI agent visually transcribed the scan, recovered the 53-entry homophonic+syllabic key, verified Huasteca/Hidalgo proper names, and ran statistical and mechanical replay controls.",
+  "last_date": "2026-12-29",
+  "human_role": "Target selection and quality standards; AI agent visually transcribed p. 171, recovered the homophonic+syllabic key independently from ciphertext-only, then visually verified Tejeda's contemporarily deciphered telegram on PDF pp. 156-159 (settling 97=jefes, 13=ll Carvallo, and 'de que po[r] Lucero [y] por conducto') and ran statistical and mechanical replay controls.",
   "models": [
    "Gemini (Antigravity)"
   ]
@@ -92,52 +100,84 @@
     "crib testing",
     "repeat/pattern analysis"
    ],
-   "what": "Recovered 53 of 54 distinct two-digit codes (435/436 tokens = 99.8%), including three-letter syllabic codes 47=que, 84=con, 44=con, and 87=que; only the single opening token 97 is left open.",
+   "what": "Independently recovered 53 of 54 distinct two-digit codes (435/436 tokens = 99.8%), including three-letter syllabic codes 47=que, 84=con, 44=con, and 87=que.",
    "result": "worked"
   },
   {
-   "date": "2026-12-28",
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching",
+    "key matching"
+   ],
+   "what": "Visually inspected Tejeda's contemporarily deciphered telegram on PDF pp. 156-159 (issue #4746, Tarrucks) and PR #4703 review (@bdudout), confirming 97=jefes, 13=ll (Carvallo), and 'de que po[r] Lucero [y] por conducto' (54/54 codes, 436/436 tokens mapped; 82/89 cipher words exact = 92.1%, 7 holes).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
    "kind": "control",
    "technique": [
     "statistical test",
     "language-model scoring"
    ],
-   "what": "5,000-trial length-preserving permutation null control (control.py) on es-modern 4-gram LM: real = -2.140291 vs null mean = -5.557828 (sd = 0.387346, z = +8.82, 0/5,000 exceedances, p = 0.0002).",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-28",
-   "kind": "verification",
-   "technique": [
-    "key matching"
-   ],
-   "what": "Mechanical replay (docs/_replay.py) reproduces the reading with 0.0% unmarked differences.",
+   "what": "5,000-trial length-preserving permutation null control (control.py) on es-modern 4-gram LM: real = -2.127036 vs null mean = -5.396815 (sd = 0.373329, z = +8.76, 0/5,000 exceedances, p = 0.0002).",
    "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "53 of 54 distinct codes (435/436 tokens = 99.8%) recovered from ciphertext patterns and clear-Spanish context; only the single opening code 97 before reaccionarios remains open.",
+  "method_basis": "53 of 54 distinct codes independently recovered from ciphertext patterns and clear-Spanish context; remaining code 97=jefes and digraph 13=ll (Carvallo) verified visually on Tejeda's contemporarily deciphered telegram in the same volume (PDF pp. 156-159); 82/89 cipher words exact (92.1%, 7 marked slip holes), under the 95% word-level read bar.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.9977,
+  "fraction_read": 0.9213,
   "fraction_read_method": "measured",
-  "fraction_read_source": "435 of 436 cipher tokens mapped (99.77%); 1 open token (97) at start of R01; 0.0% unmarked differences in replay.json.",
-  "first_break": true,
+  "fraction_read_unit": "words",
+  "fraction_read_source": "Measured by docs/_replay.py: 82 of 89 cipher words exact (92.1%), 7 marked clerk-slip words (holes under README Conventions), 0.0% unmarked differences; 436/436 cipher tokens (54/54 codes) mapped.",
+  "first_break": false,
   "verification": [
    "statistical test",
-   "key confirms"
+   "key confirms",
+   "contemporary decipherment",
+   "independent verification"
+  ],
+  "key_evidence": "Col. Adalberto Tejeda's original telegram in the same volume (AHSEDENA XI/481.5/317 vol. 1, PDF pp. 156-159, stamped 148-151) carries a contemporary handwritten decipherment confirming 'varios gefes reaccionarios' (97=jefes), 'Carvallo' (13=ll), and 'de que por [Lucero] y por conducto de los citados individuos'.",
+  "gaps": [
+   {
+    "item": "7 marked clerk-slip words (Hern[á]ndez, Le[c]huga, Car[v]allo, h[e], [t]enido, po[r], [y])",
+    "blocker": "no-key-material",
+    "detail": "Under README Conventions (19 Nov 2026), marked slip words count as holes without a surviving period key table, putting exact word share at 82/89 (92.1%, below the 95% read bar)."
+   }
   ],
   "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-23",
+    "note": "Catalogue entry #13044 (vetting.key_held): key recovered and draft reading held on 23 Dec 2026"
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "pointer",
+    "date": "2026-12-28",
+    "source": "issue #4746",
+    "note": "Tarruck Wheeler (CC BY 4.0): located Tejeda's contemporarily deciphered telegram on PDF pp. 156-159 settling 97=jefes, 13=ll (Carvallo), and 'por ... [y] por conducto'"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-29",
+    "source": "PR #4703",
+    "note": "Review noting 'de que po[r] Lucero [y] por conducto', catalogue #13044 prior work, and the 95% word-level read bar"
+   },
    {
     "who": "agp1p7",
     "role": "solution",
     "date": "2026-12-28",
-    "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): transcription from AHSEDENA Memórica scan (exp. XI/481.5/317 vol. 1 p. 171), homophonic+syllabic key recovery, reading, translation, control.py, and replay."
+    "note": "Independent re-solution and full write-up with AI assistance (Gemini): transcription from AHSEDENA XI/481.5/317 vol. 1 p. 171, homophonic+syllabic+nomenclator key, verification on pp. 156-159, reading, translation, control.py, and replay"
    }
   ],
   "texts": [
@@ -149,37 +189,38 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read",
-    "cipher_words": 87,
-    "holes": 1,
-    "summary": "López Manzano relays a report from Col. Adalberto Tejeda in Chicontepec warning that recently surrendered reactionaries (the Hernándezes of Zacualpan, Carbajo, Melo, others of Tenango de Doria, and the Márquezes of Puebla) are in secret communication with enemy bands and awaiting supplies to launch a new insurrection, while the Luceros have been smuggling ammunition and war materiel to the enemy."
+    "state": "read in part",
+    "cipher_words": 89,
+    "holes": 7,
+    "read_share": 0.9213,
+    "floor_used": false,
+    "summary": "López Manzano relays a report from Col. Adalberto Tejeda in Chicontepec (14 Feb 1916) warning that recently surrendered reactionary chiefs (the Hernándezes of Zacualpan, Carvallo, Melo, others of Tenango de Doria, and the Márquezes of Puebla) are in secret communication with enemy bands and awaiting supplies to launch a new insurrection, while ammunition and war materiel have been smuggled to the enemy through Lucero and through the cited individuals."
    }
   ],
   "key_file": [
    "key.tsv"
   ],
   "provenance": "contributed",
-  "fraction_read_unit": "tokens",
   "validation": {
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "model": "Spanish 4-gram LM (es-modern)",
    "file": "decryption.txt",
    "tokens": 436,
    "types": 54,
    "tokens_per_type": 8.074,
-   "score": -2.140291,
+   "score": -2.127036,
    "nulls": {
-    "shuffled_53_codes_length_preserving": {
+    "shuffled_54_codes_length_preserving": {
      "n": 5000,
-     "mean": -5.557828,
-     "sd": 0.387346,
-     "max": -4.27004,
-     "z": 8.82,
+     "mean": -5.396815,
+     "sd": 0.373329,
+     "max": -4.213646,
+     "z": 8.76,
      "p": 0.0002
     }
    },
    "verdict": "pass",
-   "notes": "5,000-trial length-preserving random permutation of the 53 mapped codes in key.tsv (control.py): z = +8.82, 0/5,000 exceedances, p = 0.0002."
+   "notes": "5,000-trial length-preserving random permutation of the 54 mapped codes in key.tsv (control.py): z = +8.76, 0/5,000 exceedances, p = 0.0002."
   }
  }
 }
