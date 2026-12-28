@@ -110,7 +110,7 @@ unsettled by them.
 becomes a hole.
 
 **Stay holes (8):** July *widerabgreiffung* (its w), *bur[g]er* (its g), *holen* (copy 4 reads *komen* by the key;
-copies 2-4 read m for its l; its first sign is read four ways), *wenig* (its w), *vberfeld* (its v), *zerung* (its z);
+copies 2-4 read m for its l; its first sign is h, f or k, no reading in two copies), *wenig* (its w), *vberfeld* (its v), *zerung* (its z);
 May *[n]icht* (its first sign settled as c), *a[n][g]elegen* (its n).
 
 The w/k words: *knecht*, *kuntschafft*, *schencken* and *kaiser* stay sure (k in copies 1, 3 and 4); *wenig* and

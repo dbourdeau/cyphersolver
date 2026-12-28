@@ -247,7 +247,7 @@ By an AI agent of this project; credits above unchanged.
 4. **Words.** Sure now: July *gar* (g: copies 1 and 4), *furstentumb* (u: copies 1 and 4), *betretten* (b: copies 1 and
    4), *stetten* (e: copies 1 and 4), *Iost* ([J]ost; i: copies 3 and 4); May *aigne* (aig[en]; n and e: copies 2 and
    4). No word sure after three copies became a hole. Still holes: *widerabgreiffung* and *wenig* (the w), *bur[g]er*
-   (the g: only copy 4 undoubted), *holen* (the h read four ways; the l settled as m: copy 4 gives *komen* by the key),
+   (the g: only copy 4 undoubted), *holen* (the h: copy 1 h, copy 3 f, copy 4 k, copy 2 no value; the l settled as m: copy 4 gives *komen* by the key),
    *vberfeld* (the v), *zerung* (the z); May *[n]icht* (first sign settled as c, copies 3 and 4: a 7 without a dot) and
    *a[n][g]elegen* (the n; its z/g compound is now settled as g).
 5. **Counts.** July R11-R19 17 -> 22 of 28, R01-R10 28 of 32 (one copy, unchanged): July 45 -> 50 of 60 (0.833); May
@@ -263,7 +263,7 @@ By an AI agent of this project; credits above unchanged.
   in this key with p (Samtarchiv III 116, 63, where Küch puts part of the May papers, and III 114, 62, are not located:
   the Arcinsys search needs a browser session).
 - Six July words of R11-R19 not settled by four copies - blocker: workable; widerabgreiffung and wenig (the w sign),
-  bur[g]er (the g compound), holen (h read four ways, l settled as m), vberfeld (the v), zerung (the z): at the
+  bur[g]er (the g compound), holen (the h, no reading in two copies; the l settled as m), vberfeld (the v), zerung (the z): at the
   resolution of the Arcinsys images the copies differ or doubt at one sign of each, or give it a label with no other
   place (`verification/blind_copy4_2026-12-28/COLLATION4.md`); a person on the original or a sharper image, or a
   further blind copy, could settle them; not settled by an AI look after the decode.
@@ -305,13 +305,8 @@ By an AI agent of this project; credits above unchanged.
 - "2 2" in R11 (24v l. 7) - read: bur[g]er, a hole; checked: decode, transcription, image 46 (after the decode: the g compound); blind copy: the g compound S10+S22, doubted.
 - first sign of R19 (25r l. 30) - read: i (Iost, Jost), settled by the third and fourth blind copies on 28 Dec 2026 (a hole before); checked: decode, transcription, image 47 (after the decode: like the i sign); blind copy: S8 (the i sign), which it calls "maybe same" as S19 (the b sign).
 - May M1 sign 9 and M2 signs 2-4 and 8-9 - read: holes until 28 Dec 2026; after the fourth copy [n]icht and a[n][g]elegen stay holes and aig[en] reads aigne; checked: image 35 (after the decode), decode, transcription, margin decipherment; blind copy of 25 Dec 2026: n, the g compound and e (nicht, angelegen, aigne), with the n/c pair called "maybe same": holes.
-- third copy of 28 Dec 2026 (`verification/blind_copy3_2026-12-28/COLLATION3.md`): R11 sign 4 S15+S20? (doubted); R19
-  sign 1 S7 (i); May [n]icht S10 (c), a[n][g]elegen S17?+S10 (n, dot doubted) and S15+S20 (no value), aig[en] n and S19
-  (no value): none of these holes is settled two of three.
-- fourth copy of 28 Dec 2026 (`verification/blind_copy4_2026-12-28/COLLATION4.md`): R11 sign 4 S17+S18 (g, undoubted,
-  the only undoubted g: unsettled); R19 sign 1 S7 (i, with copy 3: settled, Iost); May [n]icht S10 (c, with copy 3:
-  settled as c, a hole), a[n][g]elegen S20? (n, doubted: unsettled) and S17+S18 (g, with copy 2: settled), aig[en] S20 and
-  S22 (n and e: settled, aigne).
+- signs of R11, R19 and May doubted or differing in the third copy of 28 Dec 2026 (`verification/blind_copy3_2026-12-28/COLLATION3.md`) - read: as settled by the four-way rule; checked: image (the copy was made from it), decode, independent transcription (third blind copy): R11 sign 4 S15+S20? (doubted); R19 sign 1 S7 (i); May [n]icht S10 (c), a[n][g]elegen S17?+S10 (n, dot doubted) and S15+S20 (no value), aig[en] n and S19 (no value): none of these holes was settled two of three.
+- signs of R11, R19 and May in the fourth copy of 28 Dec 2026 (`verification/blind_copy4_2026-12-28/COLLATION4.md`) - read: as settled by the four-way rule; checked: image (the copy was made from it), decode, independent transcription (fourth blind copy): R11 sign 4 S17+S18 (g, undoubted, the only undoubted g: unsettled, bur[g]er a hole); R19 sign 1 S7 (i, with copy 3: settled, Iost); May [n]icht S10 (c, with copy 3: settled as c, a hole), a[n][g]elegen S20? (n, doubted: unsettled) and S17+S18 (g, with copy 2: settled), aig[en] S20 and S22 (n and e: settled, aigne).
 - the 10 signs that the blind copy of 25 Dec 2026 reads differently, the 6 it doubts and the 7 under its label S5 (R11-R19, May; `verification/blind_copy_2026-12-25/COLLATION.md`) - read: as the first copy, with the blind reading recorded; checked: image (both copies were made from it, no look after the decode settled them), decode, independent transcription (blind copy); their words are holes, not settled by a look at the image.
 
 ## Open (22 Dec 2026, kept)

@@ -13,7 +13,7 @@ Cipher words in **bold**; words with a hole (a letter the key does not give, see
 - R09: so that he may act, **by setting up a counter-band** or otherwise through the same captains, as need requires.
 - R10: **Plato** (?) **von Helversen** (written Heluerssen) has come here and reported.
 - R11: we would gladly carry out Your Grace's order **by seizing in return** (?) some **burghers** (?).
-- R12-R13: but **they fetch (?) very little (?) from before the town** (the second and fourth blind copies' signs give *komen*, "come", for *holen* if their S5 is k; the first sign is read four ways); they do not let themselves **be caught in the principality**.
+- R12-R13: but **they fetch (?) very little (?) from before the town** (the signs of copies 2 and 4 give *komen*, "come", for *holen* if their S5 is k; no two copies agree on the first sign); they do not let themselves **be caught in the principality**.
 - R14: only **their soldiers [go] across country (?)**; yet we hope
 - R15: they will not be able to **stay in there** for long,
 - R16: which many **surrounding towns** (*stetten*) must bear **in spying and in provisions (?)** ("zerung").
