@@ -1,0 +1,33 @@
+# SWET Radiogram No. 716 (29 July 1921) -- Catalogue #11245
+# Archival witness: CAW-WBH (Warsaw), NDWP Division II, I.301.8.660, part 1, PDF pp. 127-128 (ff. 126-127)
+#   (https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=127)
+# Header on p. 127: Nr 367 Berlin 150 30.7. / Tschitscherin Moskau funkspruch No 716 vom 29 juli 1921.
+# Closing on p. 128: = Kopp + / Przyjal sierz. Wierzcholski.
+# Visually verified against high-resolution zoomed crops of native CAW-WBH scans 660_1_p127.jpg & 660_1_p128.jpg:
+#   - 131 handwritten pencil groups (opener ?0628 with operator's literal ?, 5 counters 00025..00125,
+#     125 non-counter body groups).
+#   - L01 g3 clearly reads 54762 (correcting catalogue note 57762); L16 g3 has operator's literal ? in 1944?.
+#   - Counter arithmetic on the sheet proves 9 groups were lost on the air: only 17 groups survive between
+#     00025 and 00050 (8 lost) and 24 between 00075 and 00100 (1 lost), matching indicated length c=e=650
+#     (125 + 9 = 134 body groups -> 650 exact digits). replay.py inserts 8 x ????? at body index 39
+#     (between 21131 and 76031) and 1 x ????? at original body index 73 (between 43272 and 00379).
+
+Ciphertext groups:
+?0628 04286 54762 51894 85366 12471 51874 25425
+81995 00706 24019 02221 24309 21006 06639 42962
+46364 00366 11673 38781 62692 03911 93107 47301
+15110 00025 66789 44405 10300 28379 19717 40463
+75401 71163 50280 96696 02640 36550 89253 73154
+21131 76031 20446 00050 49879 48200 50506 98760
+30464 03457 24440 70132 17322 28300 12489 94345
+57038 80160 41532 70059 90553 20060 78786 31574
+04136 93632 76920 78728 92614 00075 41891 35205
+76691 11112 83117 58385 43272 00379 28201 69356
+19003 20153 93433 34114 67202 18658 10416 25095
+80788 71615 42109 57038 92303 58949 00100 27155 44329
+29166 45482 85713 97371 21445 11452 28680 10134 31422
+30031 92021 40080 94292 15313 89429 64248 74050 11759
+02130 98823 77380 91176 58496 00125 11879 96040 05306
+45613 05892 1944? 02130 41130 78924 91120
+
+Signature: = Kopp +

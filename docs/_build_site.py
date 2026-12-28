@@ -1373,6 +1373,14 @@ def join_txt():
     (HERE / 'join.txt').write_text('\n'.join(out), encoding='utf-8')
     return len(out)
 
+def card_by(p):
+    """The card's own credit: who solved or transcribed a contributed text. The blurb is clipped, so a name in it may not show."""
+    who = [w for w in lead_contributors(p) if any(c['who'] == w and c['role'] in ('solution', 'new cipher with solution', 'transcription')
+                                                  for c in writeup_credits(p))]
+    if not who: return ''
+    names = [html.escape(CONTRIB[w]['name']) for w in who]
+    return '    <p class="by">Contributed by ' + (', '.join(names[:-1]) + ' and ' if names[1:] else '') + f'{names[-1]}</p>\n'
+
 def card_html(p):
     im = IMAGES.get(p['slug'])
     # A card can reuse an illustration from the article without adding a second lead image.
@@ -1382,7 +1390,7 @@ def card_html(p):
     thumb = f'    <img class="thumb" src="{src}" alt="" loading="lazy">\n' if src else ''
     return (f'  <a class="card{" hasthumb" if src else ""}" href="{p["slug"]}.html">\n' + thumb +
             f'    <div class="eyebrow"><span>{p["place"]} &middot; {p["year"]}</span><span class="st {p["st"]}">{p["stt"]}</span></div>\n'
-            f'    <h3>{p["title"]}</h3>\n    <p>{p["blurb"]}</p>\n    <p class="quote">{OP.card_line(p)}</p>\n    {avatars_html(p["slug"])}<span class="go">read &rarr;</span>\n  </a>\n')
+            f'    <h3>{p["title"]}</h3>\n    <p>{p["blurb"]}</p>\n    <p class="quote">{OP.card_line(p)}</p>\n{card_by(p)}    {avatars_html(p["slug"])}<span class="go">read &rarr;</span>\n  </a>\n')
 
 PORTRAITS = json.loads((HERE / '_portraits.json').read_text(encoding='utf-8')) if (HERE / '_portraits.json').exists() else {}
 # entries with no image are names only: the atlas shows them as a lettered circle, the pages and cards leave them out
@@ -1453,7 +1461,7 @@ def mirror_findings(s, n=RECENT_VISIBLE):
             f'<p class="allws"><a href="writeups.html">All {N_WRITEUPS:,} write-ups &rarr;</a></p>')
     return s[:m.start(2)] + head + s[m.end(2):]
 
-FEATURED = ['perf844', 'barocci122', 'burr1804', 'siena12', 'stade1710', 'lejava1921', 'army1902']   # four project findings and three contributed
+FEATURED = ['coislin126', 'tegernsee1512', 'medici733', 'bagno1652', 'mcclellan1862', 'chenmi1916', 'ludendorff1918']   # one project finding and six contributed
 BROWSE_LANGS = 6        # languages listed under "Browse the write-ups"; the filter on writeups.html has the rest
 
 def press_html():

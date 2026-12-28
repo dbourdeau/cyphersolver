@@ -10,18 +10,21 @@
    "year": 1572,
    "country": "England/France",
    "route": "Westminster -> Paris (Burghley -> Walsingham)",
-   "places": {"from": "Westminster", "to": "Paris"},
+   "places": {
+    "from": "Westminster",
+    "to": "Paris"
+   },
    "language": "English",
    "cleartext_in_document": "mostly clear",
    "plaintext": {
     "location": [
-     "none"
+     "printed edition"
     ],
-    "source": "Letter printed in Digges, The Compleat Ambassador (1655), July 1572, with the cipher left as figures; Walsingham's 13 July reply there too. No decipherment found."
+    "source": "Conyers Read, Lord Burghley and Queen Elizabeth (1960), p. 77, prints the passage deciphered. Digges, The Compleat Ambassador (1655), p. 219, prints the letter with the cipher left as figures."
    },
    "length": {
     "tokens": 15,
-    "distinct": 11,
+    "distinct": 12,
     "unit": "mixed",
     "measured": true,
     "file": "transcription.txt"
@@ -30,7 +33,7 @@
     "by": "llm from images",
     "source": "DECODE scans IMG_R8358_I38616_P1-P2",
     "image_quality": "good",
-    "notes": "Boxed codes [2] [3] [4] [5], monogram ⅌B, single letters A and F, one five-letter run m o R d A."
+    "notes": "Boxed codes [2] [3] [4] [9], ligature ⅋B, single letters A and F, one five-sign run m o ℞ d ff. Corrected 27 Dec 2026 on the retained crop and Digges p. 219: the run ended in A and the box after \"the last matter\" was given as 5."
    }
   }
  ],
@@ -39,9 +42,9 @@
    "nomenclator",
    "monoalphabetic"
   ],
-  "summary": "Small name code of boxed digits, single letters and a monogram, plus one short letter run; inserted in a clear letter.",
+  "summary": "Small name code of boxed digits (3 the Queen, 4 Anjou, 9 Alençon), sometimes beside a cover word (Milan, Florence), with single letters, a ligature and one five-sign run for \"match\"; inserted in a clear letter.",
   "symbol_kind": "digits and letters",
-  "distinct_symbols": 11,
+  "distinct_symbols": 12,
   "diacritics": {
    "used": false
   },
@@ -58,31 +61,34 @@
   "word_division": "kept",
   "doubled_letters": "unknown",
   "sibling_key": "none",
-  "notes": "Copy in a letter-book; the codes were copied from the sent letters."
+  "notes": "Copy in a letter-book; the codes were copied from the sent letters. [3] is the Queen in R8361 too; [9] is Alençon in R8364 (Read 1960, pp. 94-95), where 3 is the Queen three times and, alone, Alençon once."
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "Digges 1655 prints the letter and the reply with the cipher unread; CSP Foreign x July 1572 does not calendar them",
-   "found": "before attempt",
+   "exists": "in print",
+   "where": "Conyers Read, Lord Burghley and Queen Elizabeth (1960), p. 77 (Internet Archive preview). Digges 1655 has the cipher unread.",
+   "found": "during attempt",
    "used": true
   },
   "inputs": [
    "images",
-   "cleartext context"
+   "cleartext context",
+   "published reading"
   ],
-  "attack": "ciphertext-only",
-  "human_role": "Project-level: obtained a DECODE login with privileges and passed its session cookie (from the browser developer tools) to the model, set up Claude Code with Fable 5.1 or Opus 5, and posed the problem with /goal; occasionally offered encouragement or chose which of the model-identified leads to pursue. No target-specific intervention recorded.",
+  "attack": "known plaintext",
+  "human_role": "Project-level: obtained a DECODE login with privileges and passed its session cookie (from the browser developer tools) to the model, set up Claude Code with Fable 5.1 or Opus 5, and posed the problem with /goal; occasionally offered encouragement or chose which of the model-identified leads to pursue. No target-specific intervention recorded. 27 Dec 2026: the user set the goal of solving this page; no other target-specific intervention.",
   "tools": [
    "image cropping",
-   "print search"
+   "print search",
+   "Internet Archive full-text search"
   ],
   "models": [
-   "claude-opus-5"
+   "claude-opus-5",
+   "claude-opus-5-6"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-09-22",
-  "last_date": "2026-09-22"
+  "last_date": "2026-12-27"
  },
  "solution": [
   {
@@ -92,7 +98,10 @@
    "date": "2026-09-22"
   },
   {
-   "kind": "hypothesis", "technique": ["contextual inference"],
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference"
+   ],
    "what": "Identified the pages as Walsingham's letter-book: Burghley to Walsingham, Westminster 5 July 1572 (DECODE pages in reverse order).",
    "result": "worked",
    "date": "2026-09-22"
@@ -117,37 +126,122 @@
   },
   {
    "kind": "reading",
-   "what": "Code [3] = the French King from context and Walsingham's reply.",
-   "result": "worked",
+   "what": "Code [3] = the French King from context and Walsingham's reply. Withdrawn 27 Dec 2026: [3] is the Queen.",
+   "result": "failed",
    "date": "2026-09-22"
   },
   {
-   "kind": "hypothesis", "technique": ["repeat/pattern analysis", "contextual inference"],
+   "kind": "hypothesis",
+   "technique": [
+    "repeat/pattern analysis",
+    "contextual inference"
+   ],
    "what": "Applied r8361's rule (box after a word marks a cover-name) to 'Milan [4]'; [2], [5], monogram, A, F and the run m o R d A get no value.",
    "result": "failed",
    "date": "2026-09-22"
+  },
+  {
+   "kind": "transcription",
+   "what": "Re-read the retained crop of f. 262r against Digges p. 219: the run is m o ℞ d ff, not m o R d A; the box after \"the last matter\" is 9, not 5.",
+   "result": "worked",
+   "date": "2026-12-27"
+  },
+  {
+   "kind": "literature search",
+   "what": "Internet Archive full-text search for the letter found it deciphered in Conyers Read, Lord Burghley and Queen Elizabeth (1960), p. 77.",
+   "result": "worked",
+   "date": "2026-12-27"
+  },
+  {
+   "kind": "reading",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Aligned Read's text with the cipher items by position: [3] her Majesty, m o ℞ d ff match, [4] Anjou, [9] and [2] Alençon; ⅋B, A and F. have no counterpart.",
+   "result": "partial",
+   "date": "2026-12-27"
+  },
+  {
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Checked the values in other letters: [3] = the Queen in Walsingham's letter of 26 Nov 1572 (Read 1925, p. 247, from Vespasian F VI f. 194); 9 = Alençon in Burghley's letters of 3 Nov 1572 and 29 Jan 1573 (Read 1960, pp. 93-95). 4 = Anjou has only a fitting context in Walsingham's letter of 18 July 1572.",
+   "result": "worked",
+   "date": "2026-12-27"
+  },
+  {
+   "kind": "literature search",
+   "what": "Found the signed original in the BL catalogue: Cotton MS Vespasian F VI item 51, 5 July 1572. Not digitised, not seen.",
+   "result": "partial",
+   "date": "2026-12-27"
   }
  ],
  "outcome": {
-  "method": "not solved",
-  "method_basis": "The letter is Burghley to Walsingham, 5 July 1572, in Walsingham's letter-book (Harley 260), printed by Digges 1655 with the cipher unread; only code [3] = the French King was fixed from context, and no key survives for the other 14 tokens.",
-  "contribution": ["transcription", "sender or date identified", "catalogue correction"],
-  "class": "not read",
-  "fraction_read": 0.13,
+  "method": "read from existing decipherment",
+  "method_basis": "Conyers Read printed the passage deciphered in 1960 (Lord Burghley and Queen Elizabeth, p. 77); his text was matched by position to the cipher items of Harley MS 260 f. 262. No key was recovered or applied.",
+  "contribution": [
+   "transcription",
+   "sender or date identified",
+   "catalogue correction"
+  ],
+  "class": "read in part",
+  "fraction_read": 0.727,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "decryption.txt, items written in cipher: 8 of 11 have a value (12 of 15 signs)",
+  "grades": {
+   "C": 8
+  },
+  "key": "partial",
   "verification": [
+   "independent clear copy",
    "historical consistency"
   ],
-  "notes": "Explained and in print; one code identified by context; the rest needs the key.",
+  "notes": "The sense of the passage is complete in Read's text. Three signs of the letter-book copy (⅋B, A, F.) have no counterpart in it and are counted as holes. The September 2026 value [3] = the French King is withdrawn.",
   "gaps": [
    {
-    "item": "letter run m o R d A",
-    "blocker": "too-short",
-    "detail": "five signs, no key"
+    "item": "ligature ⅋B before [9]",
+    "blocker": "needs-physical-access",
+    "detail": "no counterpart in Read; the signed original is Cotton Vespasian F VI item 51, not digitised"
    },
    {
-    "item": "codes [2], [4], [5], monogram, A, F",
-    "blocker": "no-key-material",
-    "detail": "no Walsingham-Burghley 1572 key known"
+    "item": "single letters A and F. in the last sentence",
+    "blocker": "needs-physical-access",
+    "detail": "no counterpart in Read or Digges; same original"
+   }
+  ],
+  "credits": [
+   {
+    "who": "conyersread",
+    "role": "key or decipherment used",
+    "note": "printed the passage deciphered; his text matched by position to the letter-book signs",
+    "date": "1960",
+    "source": "Conyers Read, Lord Burghley and Queen Elizabeth (1960), p. 77"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f262",
+    "label": "Harley MS 260 f. 262r-v, 5 July 1572",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.txt",
+    "summary": "Burghley tells Walsingham that people back from France say Queen Elizabeth is reviving the match with the Duke of Anjou, which hinders the match with his brother Alençon. He admits she leans more to Anjou, asks Walsingham's opinion by command, and sees no way forward but Alençon.",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.727,
+    "cipher_words": 11,
+    "holes": 3,
+    "cipher_markup": "<>",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.6, the session that made the reading",
+     "date": "2026-12-27",
+     "independent": false,
+     "reader_kind": "model",
+     "note": "Coherent sentences; three signs without a value."
+    },
+    "note": "Counted by item written in cipher (decryption.txt): 11 items, 3 without a value. Words in < > stand for cipher, words in [ ] are supplied. The cover words Milan and Florence are left out."
    }
   ]
  }

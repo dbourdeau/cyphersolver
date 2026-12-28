@@ -322,6 +322,24 @@
    "kind": "verification",
    "what": "Integration of PR #966 (maintainers, AI agent): the sheet's count is kept under the owner rule of 24-25 Nov (a blind human shape call that removes a mark may move read_share when NOTES and a step give the counts). Before / after: R7508 36 -> 40 of 48 sure cipher words (read_share 0.750 -> 0.833); all letters 251 -> 255 of 281 (fraction_read 0.893 -> 0.907). Class unchanged (read in part). Not entered in outcome.sign_check (rule committed with the answers). The reader is the reading's own author. Page, README row, findings line and SOLVED_CATALOGUE row updated.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Second copy of every cipher number of R7503-R7510, made from the full-size DECODE images (private) by a model reader that had seen no transcription, key or reading (1,588 numbers; second_copy_2712/), under a rule hashed first (sha256 b774d6ef...; order on our own record). Against the earlier transcription: 1,561 of 1,590 aligned positions the same (98.2%), the differences nearly all at places already marked. Eleven holes read whole with the R7501 table unchanged (Tekielemu, audiencyach, oderwac, imprezę idą, komendyrowani, pilniey, chodził, Marszałek, iako, od, dano); one word counted sure became a hole (przestrzegac, now przestrze{g}ł); one cipher word had been left out (u). Every change looked at again on the image, knowing the reading. 255 of 281 -> 266 of 282 sure cipher words (0.907 -> 0.943).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Sign sheet on seven doubtful numbers, answered by a human reader who, according to the sheet's rule, is also behind the earlier reading (not an outside check); the places were not chosen blind. Rule hashed before the answers (sha256 48f96612...; order on our own record). Controls 4 of 4. Four holes read whole with the R7501 table unchanged (dosyc, związku, zeby, oderwie); przestrze{g}ł stays a hole; two words counted sure since the second copy become holes again (cho{d}ził, o{d}). Without the sheet 266 of 282 sure cipher words (0.943); with it 268 of 282 (0.9504), no margin over 0.95. Class, states and grades left to the reviewer.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -333,9 +351,9 @@
    "transcription",
    "sender or date identified"
   ],
-  "fraction_read": 0.907,
+  "fraction_read": 0.95,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Cipher words only (16 Nov 2026), sure words only, counted by hand from each letter's decryption.txt (the cipher groups) against its reading (the clear words around them are not counted); a word with a slip, a supplied letter, a blotted or ambiguous digit or an unvalued number is a hole (the table is rebuilt, so the one-digit-slip rule does not apply). Per letter, sure of cipher words: R7503 1/2, R7504 20/22, R7505 18/19, R7506 26/29, R7507 25/29, R7508 40/48 (counted by reading words; 36/48 before the sign sheet of 23 Nov 2026), R7509 6/6, R7510 119/126 (counted by cipher groups, the least number of words); 255 of 281 (90.7%; 251, 89.3%, before the sign sheet). Before 0.984, 1,561 of 1,587 numbers transcribed without doubt and in the table, counted over numbers.",
+  "fraction_read_source": "27 Dec 2026, with a sign sheet on seven doubtful numbers answered by a human reader who is also behind the earlier reading (places not chosen blind): R7503 1/2, R7504 21/22, R7505 19/19, R7506 26/29, R7507 29/29, R7508 45/48, R7509 6/6, R7510 121/127; 268 of 282 (0.9504), no margin over 0.95 (267 would be 0.947). Without the sheet: 266 of 282 (0.943). Before the sheet, 27 Dec 2026, after a second blind copy of all the numbers: R7503 1/2, R7504 21/22, R7505 18/19, R7506 26/29, R7507 28/29, R7508 45/48, R7509 6/6, R7510 121/127; 266 of 282 (94.3%), same basis. Before: Cipher words only (16 Nov 2026), sure words only, counted by hand from each letter's decryption.txt (the cipher groups) against its reading (the clear words around them are not counted); a word with a slip, a supplied letter, a blotted or ambiguous digit or an unvalued number is a hole (the table is rebuilt, so the one-digit-slip rule does not apply). Per letter, sure of cipher words: R7503 1/2, R7504 20/22, R7505 18/19, R7506 26/29, R7507 25/29, R7508 40/48 (counted by reading words; 36/48 before the sign sheet of 23 Nov 2026), R7509 6/6, R7510 119/126 (counted by cipher groups, the least number of words); 255 of 281 (90.7%; 251, 89.3%, before the sign sheet). Before 0.984, 1,561 of 1,587 numbers transcribed without doubt and in the table, counted over numbers.",
   "first_break": true,
   "verification": [
    "matched control",
@@ -357,23 +375,19 @@
   ],
   "gaps": [
    {
-    "item": "R7508 (5 May 1663): 8 of 48 cipher words carry a blotted or ambiguous number (a flat-topped 3 read as 5, overwritten digits): {ze}by, {p}ilniey, cho{d}ził, {około}, Marszał{ek}, {oderwie}, {iak}‹ł›, od (dworowi, rozumienia, marszałka, iesli settled by the sign sheet of 23 Nov 2026)",
+    "item": "One doubtful number each: R7506 przestrze{g}ł (41 or 21, inked over), R7508 cho{d}ził (33 or 35) and o{d} (33 in the second copy, not recognised by the human reader)",
     "blocker": "illegible",
-    "detail": "DECODE images restricted and not in the checkout; the transcription was frozen for the blind test and its errors were identified only afterwards"
+    "detail": "the sign sheet of 27 Dec 2026 left these three open; a reader from outside this work could settle them"
    },
    {
-    "item": "R7510 (9 Dec 1663): numbers lost in the tear of the right edge or cut off at line end (list[u], upo[do]bał, teraźnie[y]szych), the slips a{n}i, ‹d›ytności, d{a}no and the overwritten ‹z›",
+    "item": "R7510: numbers lost in the tear of the right edge (list[u], upo[do]bał, teraźnie[y]szych) and an overwritten ‹z›",
     "blocker": "illegible",
     "detail": "tear of the right edge; DECODE images restricted"
    },
    {
-    "item": "R7507 (19 Mar 1663): oderwac (blotted number), z{a}wiązku, ‹przezęidą› and the end of komendyrowani‹e›",
-    "blocker": "illegible"
-   },
-   {
-    "item": "R7506: ‹z›udiencyach, kon‹36›idencyą (36 not in the table), {n}ie; R7504: p[a]nem and Tekiel‹e›mu; R7503: ru‹y›ki; R7505: [do]syc",
+    "item": "Numbers clearly written but wrong, or left out by the writer: R7503 ru‹y›ki (69 for 96), R7504 p[a]nem, R7506 kon‹36›idencyą and {n}ie, R7508 okoł[o], R7510 a{n}i and ‹d›ytności",
     "blocker": "too-short",
-    "detail": "one copy of each letter and a table with no value for these numbers or the slipped digits, so nothing to check them against"
+    "detail": "both copies agree on the digits; the table is a 19th-century reconstruction, so the one-digit-slip rule does not apply"
    }
   ],
   "texts": [
@@ -412,8 +426,8 @@
      "date": "2026-10-27",
      "note": "Read as Polish sentences against the English translation: coherent throughout with scattered marked holes."
     },
-    "read_share": 0.909,
-    "note": "16 Nov 2026, cipher words only: 20 of 22 cipher words sure (holes p[a]nem, Tekiel‹e›mu; if pnem is the writer's contraction, 21 of 22 = 0.955) = 0.909; the clear Polish text around the cipher passages (marked […] or left as context in the reading) is not counted. Before: counted over numbers, about 0.95 to 1.0. v10_relabel.py cannot reproduce the count: it scores the whole reading, clear context included, and counts the […] elisions of clear text as holes."
+    "read_share": 0.955,
+    "note": "27 Dec 2026, after the second blind copy (second_copy_2712/): 21 of 22 cipher words sure; hole p[a]nem. The 25 of Tekielemu stands above the line in the writer's hand. State and grade left to the reviewer. Earlier note: 16 Nov 2026, cipher words only: 20 of 22 cipher words sure (holes p[a]nem, Tekiel‹e›mu; if pnem is the writer's contraction, 21 of 22 = 0.955) = 0.909; the clear Polish text around the cipher passages (marked […] or left as context in the reading) is not counted. Before: counted over numbers, about 0.95 to 1.0. v10_relabel.py cannot reproduce the count: it scores the whole reading, clear context included, and counts the […] elisions of clear text as holes."
    },
    {
     "doc": "r7505",
@@ -431,8 +445,8 @@
      "date": "2026-10-27",
      "note": "Read as Polish sentences against the English translation: coherent throughout with scattered marked holes."
     },
-    "read_share": 0.947,
-    "note": "16 Nov 2026, cipher words only: 18 of 19 cipher words sure (hole [do]syc; one word decides the bar) = 0.947; the clear Polish text around the cipher passages (marked […] or left as context in the reading) is not counted. Before: counted over numbers, about 0.95 to 1.0. v10_relabel.py cannot reproduce the count: it scores the whole reading, clear context included, and counts the […] elisions of clear text as holes."
+    "read_share": 1.0,
+    "note": "27 Dec 2026, with the sign sheet of that day (NOTES, last section): 19 of 19 cipher words sure, dosyc read with 33; 18 of 19 (0.947) without the sheet. State and grade left to the reviewer. Earlier note: 16 Nov 2026, cipher words only: 18 of 19 cipher words sure (hole [do]syc; one word decides the bar) = 0.947; the clear Polish text around the cipher passages (marked […] or left as context in the reading) is not counted. Before: counted over numbers, about 0.95 to 1.0. v10_relabel.py cannot reproduce the count: it scores the whole reading, clear context included, and counts the […] elisions of clear text as holes."
    },
    {
     "doc": "r7506",
@@ -451,7 +465,7 @@
      "note": "Read as Polish sentences against the English translation: coherent throughout with scattered marked holes."
     },
     "read_share": 0.897,
-    "note": "16 Nov 2026, cipher words only: 26 of 29 cipher words sure (holes ‹z›udiencyach, kon‹36›idencyą, {n}ie) = 0.897; the clear Polish text around the cipher passages (marked […] or left as context in the reading) is not counted. Before: counted over numbers, about 0.95 to 1.0. v10_relabel.py cannot reproduce the count: it scores the whole reading, clear context included, and counts the […] elisions of clear text as holes."
+    "note": "27 Dec 2026, after the second blind copy (second_copy_2712/): 26 of 29 sure; audiencyach is now read, but przestrzegac was a misreading: the image has przestrze{g}ł with an inked-over number, so it is a hole. Holes: kon‹36›idencyą, {n}ie, przestrze{g}ł. State and grade left to the reviewer. Earlier note: 16 Nov 2026, cipher words only: 26 of 29 cipher words sure (holes ‹z›udiencyach, kon‹36›idencyą, {n}ie) = 0.897; the clear Polish text around the cipher passages (marked […] or left as context in the reading) is not counted. Before: counted over numbers, about 0.95 to 1.0. v10_relabel.py cannot reproduce the count: it scores the whole reading, clear context included, and counts the […] elisions of clear text as holes."
    },
    {
     "doc": "r7507",
@@ -469,8 +483,8 @@
      "date": "2026-10-27",
      "note": "Read as Polish sentences against the English translation: coherent throughout with scattered marked holes. The last clause of R7507 (‹przezęidą›) does not form a sentence."
     },
-    "read_share": 0.862,
-    "note": "16 Nov 2026, cipher words only: 25 of 29 cipher words sure (holes oderwac, z{a}wiązku, ‹przezęidą›, komendyrowani‹e›) = 0.862; the clear Polish text around the cipher passages (marked […] or left as context in the reading) is not counted. Before: counted over numbers, about 0.95 to 1.0. v10_relabel.py cannot reproduce the count: it scores the whole reading, clear context included, and counts the […] elisions of clear text as holes."
+    "read_share": 1.0,
+    "note": "27 Dec 2026, with the sign sheet of that day (NOTES, last section): 29 of 29 cipher words sure, związku read with 13; 28 of 29 (0.966) without the sheet. State and grade left to the reviewer. Earlier note: 27 Dec 2026, after the second blind copy (second_copy_2712/): 28 of 29 sure; hole {z}wiązku. ‹przezęidą› is imprezę idą. State and grade left to the reviewer. Earlier note: 16 Nov 2026, cipher words only: 25 of 29 cipher words sure (holes oderwac, z{a}wiązku, ‹przezęidą›, komendyrowani‹e›) = 0.862; the clear Polish text around the cipher passages (marked […] or left as context in the reading) is not counted. Before: counted over numbers, about 0.95 to 1.0. v10_relabel.py cannot reproduce the count: it scores the whole reading, clear context included, and counts the […] elisions of clear text as holes."
    },
    {
     "doc": "r7508",
@@ -488,8 +502,8 @@
      "date": "2026-10-27",
      "note": "Read as Polish sentences against the English translation: coherent throughout with scattered marked holes."
     },
-    "read_share": 0.833,
-    "note": "25 Nov 2026: 40 of 48 cipher words sure after the blind sign sheet of 23 Nov 2026 (sign_check_2311/: seven digits settled, dworowi, rozumienia, marszałka, iesli now read whole by the table) = 0.833. 16 Nov 2026, cipher words only: 36 of 48 cipher words sure, counted by reading words (12 holes with blotted or ambiguous numbers) = 0.750; the clear Polish text around the cipher passages (marked […] or left as context in the reading) is not counted. Before: counted over numbers, about 0.95 to 1.0. v10_relabel.py cannot reproduce the count: it scores the whole reading, clear context included, and counts the […] elisions of clear text as holes."
+    "read_share": 0.938,
+    "note": "27 Dec 2026, with the sign sheet of that day (NOTES, last section): 45 of 48 sure, the same count with other holes: zeby and oderwie are read, cho{d}ził and o{d} are holes again; holes cho{d}ził, okoł[o], o{d}. State and grade left to the reviewer. Earlier note: 27 Dec 2026, after the second blind copy (second_copy_2712/): 45 of 48 sure; holes z{e}by (a hole in the paper), okoł[o], od{e}rwie. State and grade left to the reviewer. Earlier note: 25 Nov 2026: 40 of 48 cipher words sure after the blind sign sheet of 23 Nov 2026 (sign_check_2311/: seven digits settled, dworowi, rozumienia, marszałka, iesli now read whole by the table) = 0.833. 16 Nov 2026, cipher words only: 36 of 48 cipher words sure, counted by reading words (12 holes with blotted or ambiguous numbers) = 0.750; the clear Polish text around the cipher passages (marked […] or left as context in the reading) is not counted. Before: counted over numbers, about 0.95 to 1.0. v10_relabel.py cannot reproduce the count: it scores the whole reading, clear context included, and counts the […] elisions of clear text as holes."
    },
    {
     "doc": "r7509",
@@ -526,8 +540,8 @@
      "date": "2026-10-27",
      "note": "Read as Polish sentences against the English translation: coherent throughout with scattered marked holes."
     },
-    "read_share": 0.944,
-    "note": "16 Nov 2026, cipher words only: 119 of 126 cipher words sure, counted by cipher groups, the least number of words (holes list[u], d{a}no, teraźnie[y]szych, a{n}i, ‹d›ytności, upo[do]bał, ‹z›) = 0.944; the clear Polish text around the cipher passages (marked […] or left as context in the reading) is not counted. Before: counted over numbers, about 0.95 to 1.0. v10_relabel.py cannot reproduce the count: it scores the whole reading, clear context included, and counts the […] elisions of clear text as holes."
+    "read_share": 0.953,
+    "note": "27 Dec 2026, after the second blind copy (second_copy_2712/): 121 of 127 cipher groups sure (one group, 92 = u before Argenta, had been left out). Holes: list[u], teraźnie[y]szych, a{n}i, ‹d›ytności, upo[do]bał, ‹z›. State and grade left to the reviewer. Earlier note: 16 Nov 2026, cipher words only: 119 of 126 cipher words sure, counted by cipher groups, the least number of words (holes list[u], d{a}no, teraźnie[y]szych, a{n}i, ‹d›ytności, upo[do]bał, ‹z›) = 0.944; the clear Polish text around the cipher passages (marked […] or left as context in the reading) is not counted. Before: counted over numbers, about 0.95 to 1.0. v10_relabel.py cannot reproduce the count: it scores the whole reading, clear context included, and counts the […] elisions of clear text as holes."
    }
   ],
   "key_file": "key.tsv",

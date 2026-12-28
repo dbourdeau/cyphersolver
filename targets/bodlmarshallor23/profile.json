@@ -1,0 +1,177 @@
+{
+ "schema_version": 1,
+ "target": "bodlmarshallor23",
+ "title": "The year in the note of Paul at Oxford, 1293 (Bodleian, MS. Marshall Or. 23)",
+ "documents": [
+  {
+   "id": "a",
+   "shelfmark": "Bodleian Library, MS. Marshall Or. 23, f. 80v",
+   "date": "5 Paoni 1009 of the Martyrs (30 May 1293)",
+   "year": 1293,
+   "country": "Egypt",
+   "route": "none (note in a book)",
+   "language": "Coptic (Bohairic)",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "The cipher lines are read in Wisse 1979 and in the PAThs database; the year letters were left unexplained."
+   },
+   "length": {
+    "tokens": 58,
+    "distinct": 22,
+    "unit": "symbols",
+    "measured": true,
+    "file": "signs_only.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "PAThs colophon 196, compared with Hyvernat 1888, pl. LII.2 (800 x 1065 pixels)",
+    "image_quality": "fair",
+    "notes": "One letter in line 1 has no value; the order of the last two letters of the year is open."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "symbol_kind": "letters",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "summary": "Two known ciphers of the Coptic scribes in one note: each letter replaced by the one before it, and each row of nine letter-numerals reversed. The year is written as six numerals that have to be added.",
+  "notes": "In lines 1-2 alpha stands for alpha and for beta."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "Text of the cipher lines: Wisse 1979, PAThs colophon 196. Hyvernat 1888 dated them to 1293; Wisse did not know how. No explanation of the year found; Hyvernat 1888, p. 18 not seen.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Daniel Bourdeau asked for unsolved Coptic ciphertexts; the work was done by Claude.",
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-28",
+  "tools": [
+   "PAThs database"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "literature search",
+   "what": "The colophons marked as cryptographic in the PAThs database looked through; the entry for Marshall Or. 23 quotes Wisse's remark that he does not know how the date follows.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "hypothesis",
+   "what": "The six letters after the month taken as numerals and added: 1009 of the Martyrs, which is 1292/93, Hyvernat's year.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "The signs compared with the plate and decoded by a script; the order of the last two letters is open but does not change the sum.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "reading",
+   "what": "The two clear lines in Greek cursive read twice, once blind by a separate model session: line 3 confirmed, line 4 only in part.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "literature search",
+   "what": "Budge 1888 and Delattre 2023 checked: neither explains the year. Hyvernat 1888, p. 18 and 1950 not reached.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read from existing decipherment",
+  "first_break": false,
+  "method_basis": "The cipher lines had been read in print with known keys; the reading was checked on the plate and the year letters explained as a sum.",
+  "key_evidence": "Both ciphers are known from many Coptic notes.",
+  "contribution": [
+   "sender or date identified"
+  ],
+  "verification": [
+   "historical consistency"
+  ],
+  "credits": [
+   {
+    "who": "hyvernat",
+    "role": "historical research",
+    "date": "1888",
+    "note": "Published the plate and dated the note to 1293."
+   },
+   {
+    "who": "wisse",
+    "role": "prior solution",
+    "date": "1979",
+    "note": "Read the lines in print and asked how the year follows."
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "a",
+    "label": "Marshall Or. 23, f. 80v, cipher lines",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.txt",
+    "translation": "translation.txt",
+    "language": "cop",
+    "state": "read",
+    "cipher_words": 12,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Paul asks to be remembered for the Lord's sake and dates the note to 5 Paoni 1009 of the Martyrs, 30 May 1293.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.6, the session that made the reading; not a person",
+     "date": "2026-12-28",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "The text agrees with the printed one."
+    }
+   }
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.txt: all cipher words; one letter in line 1 has no value.",
+  "gaps": []
+ }
+}

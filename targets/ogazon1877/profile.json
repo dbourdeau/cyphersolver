@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "ogazon1877",
- "title": "The word code of the Mexican War Ministry, 1877-1879: one alphabetical list in eight numberings, and fifteen telegrams of 1877 and 1878 (catalogue 11497, 11498, 11482, 11484 p. 36 and eleven others) [decoded, not read]",
+ "title": "The word code of the Mexican War Ministry, 1877-1879: one alphabetical list in eight numberings, and sixteen telegrams of 1877 to 1879 (catalogue 11497, 11498, 11482, 11484 p. 36 and eleven others) [decoded, not read]",
  "documents": [
   {
    "id": "11826-107",
@@ -528,6 +528,42 @@
     "image_quality": "good",
     "notes": "Copied by a Claude agent (Opus 5.6) for the contributor (issue #4349). Compared with the scan in the review: no difference. No person has checked it."
    }
+  },
+  {
+   "id": "11686-148",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11686, PDF p. 148",
+   "date": "13 Jun 1879",
+   "year": 1879,
+   "country": "Mexico",
+   "route": "J. A. Flores (Tampico) -> Minister of War (Mexico City)",
+   "places": {
+    "from": "Tampico",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Decipherment of the time on the telegram (contributor).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 5,
+    "distinct": 5,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_11686-148.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11686.pdf#page=148",
+    "image_quality": "good",
+    "notes": "Copied by a Claude agent (Opus 5.6) for the contributor (issue #4505). Not compared with the scan in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -581,7 +617,7 @@
    "claude-opus-5-6"
   ],
   "first_date": "2026-12-26",
-  "last_date": "2026-12-26"
+  "last_date": "2026-12-28"
  },
  "solution": [
   {
@@ -660,6 +696,12 @@
    "kind": "verification",
    "what": "Review: the six telegrams and 11838 p. 44 compared with the scans, no difference; decoded again by script. 2096 in 11677-9 is ejército in the key, not elección as the issue has it: two holes.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Issue #4505: Flores's telegram of 13 June 1879 with its decipherment: 5715 = ser, computed before, is seen; 604 = atacar is new. The key decodes the other fifteen telegrams as before.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -725,6 +767,13 @@
     "date": "2026-12-26",
     "note": "Issues #4348 and #4349: six telegrams, the clear copy of 11838-42, over a hundred new words of the code. With Claude; CC BY 4.0.",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4348"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher",
+    "date": "2026-12-27",
+    "note": "Issue #4505: Flores's telegram of 13 June 1879 and the word atacar. With Claude Opus 5.6; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4505"
    }
   ],
   "gaps": [
@@ -734,11 +783,11 @@
     "detail": "Each needs another telegram with a clear copy that has the word. Exp. 12076 and the second half of 12075 have not been opened."
    }
   ],
-  "notes": "In progress. 303 of 420 cipher words sure (72.1%). 12075-9 was deciphered in 1878 except two gaps; 11838-42 has a clear copy.",
-  "fraction_read": 0.721,
+  "notes": "In progress. 306 of 423 cipher words sure (72.3%). 12075-9 was deciphered in 1878 except two gaps; 11838-42 has a clear copy.",
+  "fraction_read": 0.723,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "Strict count of texts/reading_*.md: words by key, count, clerk, clear copy or answer, over all cipher words: 15/26 + 5/9 + 2/3 + 24/27 + 10/15 + 7/8 + 50/63 + 35/35 + 10/17 + 23/29 + 13/23 + 12/18 + 61/78 + 18/38 + 18/31",
+  "fraction_read_source": "Strict count of texts/reading_*.md: words by key, count, clerk, clear copy or answer, over all cipher words: 15/26 + 5/9 + 2/3 + 24/27 + 10/15 + 7/8 + 50/63 + 35/35 + 10/17 + 23/29 + 13/23 + 12/18 + 61/78 + 18/38 + 18/31 + 3/3",
   "key_file": [
    "key.tsv",
    "key_additions.tsv"
@@ -990,6 +1039,29 @@
     "cipher_words": 31,
     "holes": 13,
     "read_share": 0.581
+   },
+   {
+    "doc": "11686-148",
+    "label": "13 June 1879: an attack feared at Tula",
+    "transcription": "transcription_11686-148.txt",
+    "decryption": "texts/decryption_11686-148.txt",
+    "reading": "texts/reading_11686-148.md",
+    "translation": "texts/translation_11686-148.md",
+    "language": "es",
+    "summary": "Lieutenant Colonel Cortés fears an attack at Tula and asks for cavalry and ammunition.",
+    "state": "read",
+    "clear_markup": "⟨⟩",
+    "cipher_words": 3,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "3 of 3 cipher words: 2 from the key, 1 from the decipherment of the time.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4505 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Read in Spanish: clear and cipher together. 3 of 3 cipher words: 2 from the key, 1 from the decipherment of the time. Not compared with the scan. No person has checked it."
+    }
    }
   ]
  }

@@ -6,7 +6,7 @@ Marked letters follow the contemporary clear copy in the same file (ff. 142r–1
 
 ## Running text
 
-Genediger furst und herr, e.f.g. tragen wissen, das durch Sachsen widerumb ein tag uf liechtmes gegen Koburg angesezt ist. Nun mochte nit pos sein, das e.f.g. und Bayern zuuor zusamen schikten und allerlai miteinander unterredten, welchs meins achtens Bayern nit abschlagen wurde. Ist Bayern bericht, das Sachsen ein potschaft zu Mant[u]a pei Kayser hat, warumb mogen e.f.g. wissen. Der Kayser hat Bayern auch hinein gein Mantua erfordert, zwischen K. Ferdinand und Bayern einen uertrag zemachen, mit uil genedigem erpiete[n]. Aber Bayern hat nit hinein wellen, sonder anhe[n]gig antwort wie uormal[s] gegeben. So hat der konik zu Polen sein potschafft zu Kayser abgefertigt, zwischen K. Ferdinand und Ungarn zemachen. Was uf alle uorergangne handlung eruolgen wirdet, man wol sehen. So[ll]en e.f.g. wissen, das Franckreich sambstag uergangen ein [p]otschaft pei Bayern gehebt und sich erpoten, das gelt zuerlegen, ist widerumb wegk und sol das gelt pringen. Ist der iung uon Wirtemberg [u]erloren worden, uerhoffe aber, er so[ll]e sich wissen zufinden. Pfaltz hat Bayern geschriben, wie er sich mit seinen nachparen uerpunden hab. N[u]n khan ich wol gedenken, e.f.g. sei auch der nachparen einer, und das e.f.g. die gedacht puntnus dermassen gestelt haben, das dadurch die wall sachen, desgleich die wirtenwergisch sachen nit uerhindert werden mogen, so uer auch e.f.g. nit zugegen ware, das e.f.g. mich uerstendigen, wer uon furs[t]en [in] dem pund, wie auch die pundnus gestelt ware, dan ich Bayern auch raten mochte, souil leidlich, auch darein zukhomen. Kayser plelt ser umb Bayern, hat izt den pundt zuerstreken, [c]ommissari sein sollen, aber Bayern hat es abgeschlagen. Das alle[s] zeig ich e.f.g. unterteniger mein[u]ng an, und das sich e.f.g. gegen niemanz merken lassen, das ich e.f.g. solchs geschriben hab, welchs ich e.f.g. zum hochs[t]en p[itt]e, und mich derselben untertenigklich befilch. Eilend geschriben
+Genediger furst und herr, e.f.g. tragen wissen, das durch Sachsen widerumb ein tag uf liechtmes gegen Koburg angesezt ist. Nun mochte nit pos sein, das e.f.g. und Bayern zuuor zusamen schikten und allerlai miteinander unterredten, welchs meins achtens Bayern nit abschlagen wurde. Ist Bayern bericht, das Sachsen ein potschaft zu Mantua pei Kayser hat, warumb mogen e.f.g. wissen. Der Kayser hat Bayern auch hinein gein Mantua erfordert, zwischen K. Ferdinand und Bayern einen uertrag zemachen, mit uil genedigem erpiete[n]. Aber Bayern hat nit hinein wellen, sonder anhe[n]gig antwort wie uormals gegeben. So hat der konik zu Polen sein potschafft zu Kayser abgefertiget, zwischen K. Ferdinand und Ungarn zemachen. Was uf alle uorergangne handlung eruolgen wirdet, man wol sehen. Sollen e.f.g. wissen, das Franckreich sambstag uergangen ein [p]otschaft pei Bayern gehebt und sich erpoten, das gelt zuerlegen, ist widerumb wegk und sol das gelt pringen. Ist der iung uon Wirtemberg [u]erloren worden, uerhoffe aber, er so[ll]e sich wissen zufinden. Pfaltz hat Bayern geschriben, wie er sich mit seinen nachparen uerpunden hab. N[u]n khan ich wol gedenken, e.f.g. sei auch der nachparen einer, und das e.f.g. die gedacht puntnus dermassen gestelt haben, das dadurch die wall sachen, desgleich die wirtenwergisch sachen nit uerhindert werden mogen, so uer auch e.f.g. nit zugegen ware, das e.f.g. mich uerstendigen, wer uon furs[t]en [in] dem pund, wie auch die pundnus gestelt ware, dan ich Bayern auch raten mochte, souil leidlich, auch darein zukhomen. Kayser plelt ser umb Bayern, hat izt den pundt zuerstreken, [c]ommissari sein sollen, aber Bayern hat es abgeschlagen. Das alle[s] zeig ich e.f.g. unterteniger mein[u]ng an, und das sich e.f.g. gegen niemanz merken lassen, das ich e.f.g. solchs geschriben hab, welchs ich e.f.g. zum hochs[t]en pite, und mich derselben untertenigklich befilch. Eilend geschriben
 
 ## Line by line
 
@@ -32,7 +32,7 @@ Genediger furst und herr, e.f.g. tragen wissen, das durch Sachsen widerumb ein t
 ⟦wurde. Ist Bayern bericht, das Sachsen⟧
 
 ## f140r.L08
-⟦ein potschaft zu Mant[u]a pei Kayser hat,⟧
+⟦ein potschaft zu Mantua pei Kayser hat,⟧
 
 ## f140r.L09
 ⟦warumb mogen e.f.g. wissen. Der Kayser⟧
@@ -50,13 +50,13 @@ Genediger furst und herr, e.f.g. tragen wissen, das durch Sachsen widerumb ein t
 ⟦Bayern hat nit hinein wellen, sonder anhe[n]gig⟧
 
 ## f140r.L14
-⟦antwort wie uormal[s] gegeben.⟧
+⟦antwort wie uormals gegeben.⟧
 
 ## f140r.L15
 ⟦So hat der konik zu Polen sein⟧
 
 ## f140r.L16
-⟦potschafft zu Kayser abgefertigt, zwischen⟧
+⟦potschafft zu Kayser abgefertiget, zwischen⟧
 
 ## f140r.L17
 ⟦K. Ferdinand und Ungarn zemachen. Was uf alle⟧
@@ -65,7 +65,7 @@ Genediger furst und herr, e.f.g. tragen wissen, das durch Sachsen widerumb ein t
 ⟦uorergangne handlung eruolgen wirdet,⟧
 
 ## f140r.L19
-⟦man wol sehen. So[ll]en⟧
+⟦man wol sehen. Sollen⟧
 
 ## f140r.L20
 ⟦e.f.g. wissen, das Franckreich sambstag uergangen⟧
@@ -146,7 +146,7 @@ Genediger furst und herr, e.f.g. tragen wissen, das durch Sachsen widerumb ein t
 ⟦solchs geschriben hab, welchs ich e.f.g.⟧
 
 ## f140v.L18
-⟦zum hochs[t]en p[itt]e, und mich derselben⟧
+⟦zum hochs[t]en pite, und mich derselben⟧
 
 ## f140v.L19
 ⟦untertenigklich befilch. Eilend⟧

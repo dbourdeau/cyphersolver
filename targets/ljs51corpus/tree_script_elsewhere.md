@@ -1,6 +1,6 @@
 # The tree script (al-qalam al-mushajjar) outside LJS 51
 
-Sources for sections 07-10 of `docs/ljs51-tree-script.html`. Collected 23-25 Dec 2026. **All readings of Arabic and Persian are by Claude (a model) from page images; no reader of either language has checked them.**
+Sources for sections 07-10 of `docs/ljs51-tree-script.html`. Collected 23-27 Dec 2026. **All readings of Arabic and Persian are by Claude (a model) from page images; no reader of either language has checked them.**
 Counts are written right/left (right-hand branches, then left-hand branches) unless said otherwise.
 
 ## Words written in trees
@@ -8,6 +8,22 @@ Counts are written right/left (right-hand branches, then left-hand branches) unl
   Heading: معرفة قلم المشجر من هذه البيتين من حروف ابجد. Verse 2: كل فرع بلفظة عن يمين / والذي بالشمال منها بحرف. One word of verse 1 (اثبتوا ال[...] للمشجر اصلا) uncertain: الناس ("people have set down a basis for the tree script") looks likeliest on the image, الساق ("the trunk") was the first idea.
   Settled 25 Dec 2026 by Arabe 2675 f. 47v, where the same couplet is clear (it opens with the singular اثبت, 4609 with the plural اثبتوا): اثبت الناس للمشجر اصلا / واستمروا باصطلاح وعرف // كل فرع بلفظة عن يمين / والذي بالشمال منها بحرف. A web search for the couplet found no print.
   محمد 3/3 2/1 3/3 0/4; ابراهيم 0/1 0/2 5/2 0/1 1/1 2/3 3/3; قلم 5/1 3/2 3/3; المشجر 0/1 3/2 3/3 5/3 0/3 5/2. Left = place in the abjad word; right = number of the word less one. 20 of 20 fit.
+- **BnF Arabe 2405** (btv1b110016405; found 27 Dec 2026). BnF: XVIIe-XVIIIe s., several works; ff. 103-160 hold *Nuzhat al-mahafil wa-hikam al-awa'il*, a miscellany by Ahmad b. Musa, "copie datee de l'an 1020". Colophon v. 164: a Wednesday in the last ten days of Jumada II 1020 (31 Aug or 7 Sep 1611).
+  - **v. 160 (ff. 155v-156r)**, heading ذكر القلم المشجر والعمل به. The couplet of Arabe 4609 and 2675, other wording: اثبت الناس للمشجر اصلا / واستقاموا على اصطلاح وعرف // كل شكل بلفظة عن يمين / والتي في الشمال فهي لحرف. Then a prose explanation: one stroke (shatba) on the right = first rank (the "word" of the verse), two = second ... to eight; left = place in the word. Worked: dal 1/4, ghayn 8/3, drawn in the last line.
+    So the words are counted **from one**; 4609 and 2675 have the same couplet and count from zero.
+  - **v. 161 (f. 156v)**: 28 letters under the eight words, right/left 1/1 ... 8/3, one count, 28 of 28 fit; example ا ح م د ح س ن (the text says "write the name Ahmad"). Facing page (f. 157r): the "Indian pen", number groups ayqagh, bakr ... = 1-9.
+  - **v. 185 (f. 181r)**: reader's note, undated. Clear line نظر فيه وتامل معانيه الفقير ا[blot], then 47 trees: نظر فيه وتامل معانيه الفقير احقير السيد عبد الغني الصباغ, then والسلام in clear. Lam of al-haqir omitted by the writer. The first 23 trees repeat the clear line; the rest rests on the trees.
+    Blind second count (a separate model agent, given no rule and no text, 27 Dec 2026): 41 of 47 equal; six marked unsure, all at blots or touching strokes: ya and ha of fihi (4/3, 3/1), lam of ta'ammala (4/3), alif of al-faqir (2/1), dal of al-sayyid (3/4), ba of 'Abd (3/2). The last two are the only ones outside the part covered by the clear line.
+  - **v. 107 (f. 102v)**: غ ض ن ف ر with a tree over each, LJS 51 rule; below, two trees without letters, 2/7 and 4/4 (both counts). Unread: no abjad word has seven letters. By the mirrored rule they would be kh, n.
+  - All 368 views looked at (contact sheets): no other trees.
+- **BnF Arabe 3052** (btv1b10885991n; found 27 Dec 2026), *Rushd al-labib ila mu'asharat al-habib* (BnF title; the preface of this copy says *Murshid al-labib*), 14 chapters, colophon v. 99: Thursday 14 Rajab 1169 (April 1756), Abu Bakr b. 'Ali Efendi, living in Medina (المجاور في مدينة سيد الابرار; place of copying not stated). BnF: 1756.
+  Answers to verse riddles given in trees in the headings; LJS 51 rule, right/left:
+  - v. 14 (f. 12v): 2/3 1/2 زب; 1/1 3/3 6/2 اير (middle tree blotted: 2 strokes and a blot on the right).
+  - v. 48 (f. 47r): [one tree blotted out] 2/3 1/2 زب; 6/1 5/2 6/2 قعر; 4/1 5/1 كس; 7/3 4/1 6/2 ذكر.
+  Blind second count, same agent: 14 of 15 equal; the blotted tree of ayr counted 4/3, unsure, 3/3 as the alternative.
+  Checks from the riddles: وما اسم ثنائي الحروف وعكسه / لذيذ للصغار وقوته (zb reversed = bz, breast); margin note وهذا اللغز ليس من هذا بل للذي بعده في كس names the answer in clear; for qa'r: وما اسم ثلاثي اذا ما عكسته / يكن فعل ماض بعد تصحيف آخره // فينبيك عن صوت: last letter r dotted to z, reversed = زعق, "he shouted", a past verb that tells of a sound (found by the review agent; an earlier r'f was wrong).
+  Plain words in the same volume: f. 47r lines 3-5 list names, قعر بالفتح beside طيز, است (anus) and الزب وذكر واحليل واير (penis); the verse reply to the ayr riddle ends on f. 13r وهو اير مسطر في الدفاتر. So all five different words also stand in ordinary letters near the riddles.
+  Views 5-100 looked at: no other trees, no key. Arabe 3051 (btv1b108845012, same work, BnF 1584), views 5-115 on contact sheets: no trees seen; its text not compared.
 - **Gotha, Ms. orient. A 2758 f. 120v**: 16 trees, LJS 51 rule. See `research/gotha_a2758/README.md`. One count only: a second, blind count was tried on 25 Dec 2026 and stopped by the library's bot check.
 - **BnF Arabe 3048 ff. 63r, 64r** (btv1b108844973, views 66-67), 1 July 1785: 43 trees; left = units/tens/hundreds, right = digit; 14 read: ten = hasaluban dhakar, four = azraq. See `targets/arabe3048/`.
 - **BnF Arabe 2714 f. 92v** (btv1b110016746, view 96), 17th c.: م ح م د with a tree under each; ح and د agree with the alphabet above, م apart from a stroke more or less.
@@ -35,6 +51,7 @@ Counts are written right/left (right-hand branches, then left-hand branches) unl
 | Arabe 2340 f. 194v (btv1b11002259f v. 198) | 16th c., parts later | none | "the tree script is of two kinds": abjad order (not counted in full; most fit the LJS 51 rule, slips such as h 2/2); ayqagh order, upside down, complete, digit/rank as in 6683 up to z-emphatic 9/3, slips at k and t, h a blot, w upright (one count). Names a way of the Kufans and one of the Egyptians |
 | Arabe 6683 v. 178 (btv1b525228785) | Rabi' II 1025 (Apr-May 1616) | as Arabe 2340 | same passage of al-Jildaki's Durrat al-ghawwas; abjad order (not counted in full; most trees fit the LJS 51 rule, some do not, e.g. q; some redrawn or mended in black); second alphabet, ayqagh order, upside down, cut short: 16 letters, trees under the first ten only: a 1/1 y 1/2 q 1/3 gh 1/4 b 2/1 k 2/2 r 2/3 j 3/1 l 3/2 sh 3/3 = digit/rank, the rule of Arabe 3048 (two counts agree). Author and date: BnF catalogue. Three trees in the margin |
 | Arabe 2675 f. 47v (btv1b11002464c v. 50) | colophon f. 58r (v. 60): 1 Muharram 1005 (Aug. 1596), copyist Muhammad b. al-Shaykh Muhammad al-Mu'min al-Bahnasi. It closes a separate one-page text, with ten leaves between it and the table; the hand looks alike, so the date probably covers the table, not certainly | none | the couplet of Arabe 4609 over 28 letters in abjad order. Right = abjad word counted from 0, left = place in it: a 0/1 ... d 0/4, h 1/1 ... gh 7/3. 28 of 28 fit; a second, blind count gave the same (d-emphatic has a blot at the lower left) |
+| Arabe 2405 f. 156v (btv1b110016405 v. 161) | 1020 H (1611), BnF and colophon | none | LJS 51 rule, words counted from 1, explained in prose on ff. 155v-156r; 28 of 28 fit in one count |
 | Arabe 2676 v. 246, 247, 264 (btv1b52517570v) | 17th c.; alphabets added later | none; Plato ("ciphers are written with it"); Dioscorides | not counted |
 | Arabe 2714 f. 92v, f. 95r (two) (btv1b110016746 v. 96, 98) | 17th c. | none; probably "Greek" | irregular, no rule found |
 | Arabe 2726 ff. 81v-82r (btv1b11001900n v. 83) | 17th c. | Plato; al-Farabi | مشجر الحكيم افلاطون وكتب به الفارابي وهو مبني على هذا الثمان مراتب على حروف المعجم; eight abjad words numbered 1-8; rows units, tens, hundreds, thousands. End: تم وكمل مشجر الحكيم افلاطون ويكاتب به في التراجيم وهذا صفات الحروف (tarajim: here probably enciphered writings; the word has other senses). Parallel of 2703 f. 15v. Blind count 25 Dec 2026 (right/left, rows from the right): 1/0 1/1 0/2 0/3 0/2 2/2 2/3 3/1 3/2; 3/3 3/1 4/2 4/3 4/4 3/1 4/2 4/4 6/5; 5/1 5/3 5/2 6/4 5/1 6/2 6/2 5/1 5/2; 7/2. Fits word/place at w z h-emphatic t-emphatic y l m n t = 9 of 28. If an upright stem tip is taken for a right-hand arm, 10 fit ('ayn and q gained, h-emphatic lost) |
@@ -47,7 +64,7 @@ Counts are written right/left (right-hand branches, then left-hand branches) unl
 | Leiden Or. 14.482 | 1896; not seen | - | catalogue mention |
 
 Also a catalogue mention only: Berlin, Sachau 163 ff. 58r-71v (1824, Syriac/Garshuni volume).
-Scope: a picture detector run on 721,194 stored page images of the BnF's Arabic manuscripts by 27 Dec 2026 (398,072 by 25 Dec), still running. It looks for rows of trees and missed at least one known page; Arabe 2675 and 6683 were found on its finished second pass and added last, so a miss is possible. No other library was searched this way.
+Scope: a picture detector run on 944,484 stored page images of the BnF's Arabic manuscripts by the evening of 27 Dec 2026 (398,072 by 25 Dec), still running. It looks for rows of trees and missed at least one known page; Arabe 2675 and 6683 were found on its finished second pass and added last, so a miss is possible. No other library was searched this way.
 
 ## Two corrections to earlier notes
 - Arabe 2340: the line at the foot of f. 194v, "this script is the origin of the language of the Rum, and with it the Christians recite the Gospel", runs on to f. 195r and introduces the next alphabet there. It is **not** about the trees.
@@ -88,8 +105,17 @@ Model reading of the page image (3,000 px); no specialist has checked it. Verdic
   The o tree has seven right branches joined to the stem and one loose stroke; the *iisruna* row for the same word has a clear eight, and *odil* is eighth in the third group.
 - Nothing on the page mentions Arabic script. An earlier date does not show direction.
 
-## Check that every tree passage in the 14 BnF volumes has a picture (27 Dec 2026)
+## Two more BnF volumes (27 Dec 2026)
+- The tree scan has now covered 944,484 page images. Scores: Arabe 2405 v. 161 13.5, v. 185 11.5, v. 107 1.1, v. 160 -1.7; Arabe 3052 v. 48 3.0, v. 14 -3.6. The last was found by the general sign screener, not by the tree scan.
+- 16 BnF volumes with tree script: 2340, 2405, 2675, 2676, 2682, 2686, 2703, 2714, 2726, 2727, 3048, 3052, 4609, 6134, 6683, 6805.
+
+## Check that every tree passage in the first 14 BnF volumes has a picture (27 Dec 2026)
 - All 185 detector spots scored -2.5 or more in the 14 volumes viewed: one new passage, Arabe 6683 v. 195. Arabe 2714 v. 99 is the opening of v. 98 photographed again.
 - Arabe 2675, 2682, 2714, 2726, 2727 and 6134: every opening also viewed on contact sheets by two model agents: nothing more. A tiny pair of trees in a dense margin could still be missed, above all in 2682 and 2714.
 - Arabe 2703 was read whole for `targets/arabe2703/`. Arabe 2340, 2676, 2686, 3048, 4609, 6683 and 6805 rest on the detector spots and the earlier readings.
 - Two pictures recut because they clipped trees or letters: Arabe 2340 (feet of the last four trees), Arabe 2714 v. 96 (left edge).
+
+## Two Syriac books (28 Dec 2026)
+Trees that write words, both written up on their own pages; here only the rule. 22 letters in six rows (abgd / hwz / hty / klmn / s'ps / qrst).
+- Paris, BnF Syriaque 173 f. 122r (16th c. or later), `targets/bnfsyr173/`: "Abraham, monk, sinner", 14 trees, plain letters below. Right = words before (hwz = 1), left = place, as Arabe 4609; but the first row has its place strokes on the right and nothing on the left.
+- Jerusalem, St Mark's, SMC 3.7 f. 176b (1724 or later), `targets/smc37trees/`: "Rabban Iliya, son of Amsih, from Mardin", 25 letters, letter values below. The LJS 51 rule (right = row from 1, left = place). One letter without a tree.

@@ -1,0 +1,210 @@
+{
+ "schema_version": 1,
+ "target": "swet1921no555",
+ "title": "SWET radiogram no. 555, Yuri Lutovinov / Michalski (Berlin) to Georgy Chicherin (Moscow), 22 June 1921 (catalogue 9154)",
+ "documents": [
+  {
+   "id": "9154",
+   "country": "Soviet Russia",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "German service heading, clear repeat request for messages 282 and 286, Lutovinov signature, and Polish reception signature in clear; no decipherment on the sheets."
+   },
+   "read": "read in part",
+   "date": "1921-06-22",
+   "year": 1921,
+   "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660 part 2, PDF pp. 94-95 (ff. 233-234) and second copy pp. 99-100 (ff. 238-239)",
+   "route": "Yuri Lutovinov / Michalski (Berlin) -> Georgy Chicherin (Moscow)",
+   "places": {
+    "from": "Berlin",
+    "to": "Moscow"
+   },
+   "pages": 4,
+   "length": {
+    "tokens": 796,
+    "distinct": 10,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "Independent scan-direct verification on native JPEG scans of CAW-WBH I.301.8.660 part 2, PDF pp. 94-95 (primary witness) and pp. 99-100 (second copy), cross-checked against David Oranchak's hosted 9154.txt.",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "All 171 tokens of primary witness pp. 94-95 (165 clean groups + 6 exact 25-group counters 00025..00150) verified directly on native scans with zero sense edits, preserving L31 g1 (?2065) and L35 (6000). Second copy pp. 99-100 visually audited for transparent two-witness collation (L18 g1=81631, L19 g4=30324, L31 g1=72065, L35=60000); all primary replay and null-control scores run strictly on unmodified pp. 94-95."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "transposition"
+  ],
+  "summary": "SWET cipher of 1921: frozen two-figure Russian table (targets/swet1921/key.tsv, unchanged), followed by 28-column transposition Order 021 (a = b = 021, c = e = 796; absent from pool.tsv, catalogue.tsv, and orders.tsv).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 100,
+  "key_order": "not applicable",
+  "word_division": "none",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "sibling_key": "targets/swet1921/key.tsv (frozen Russian SWET table, unchanged); 28-column Order 021 is absent from pool.tsv, catalogue.tsv, and orders.tsv and confirmed blind on companions #9008 and #9098."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "before attempt",
+   "used": false,
+   "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 Dec 2026): complete order 021 (swet_open/new_orders.tsv), transcript (transcripts/9154.txt), literal output without word division (results/summary.json) and English summary. Known to the contributor before the work; the contributor's text said that order and literal text were not published. used = false rests on the contributor alone."
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "published key",
+  "human_role": "Selected target, directed scan-direct verification on CAW-WBH I.301.8.660/2 pp. 94-95 and pp. 99-100, honest prior-art disclosure, blind confirmations on #9008 and #9098, and package review (João Costa, joaocpst-code).",
+  "models": [
+   "Antigravity (Gemini Neon)"
+  ],
+  "tools": [
+   "replay.py",
+   "control.py"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "Visually verified all 171 handwritten tokens of primary witness CAW-WBH I.301.8.660/2 pp. 94-95 and cross-checked second copy pp. 99-100 directly on native scans, confirming exact indicators a=b=021, c=e=796 and zero sense back-filling.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "solver",
+   "what": "Independently recovered 28-column SWET Order 021 ciphertext-only via pair-aware Numba simulated annealing against frozen targets/swet1921/key.tsv and dvp.u32.gz, achieving 0/378 improving 2-opt swaps (+0.959103 primary, +0.988154 collated with p. 100).",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "what": "Zero-leakage external controls on unmodified primary witness pp. 94-95 against targets/swet1921/dvp.u32.gz: 0/5,000 random w=28 orders (z=+27.88), 0/5,000 shuffled CTs (z=+28.43), and 0/20 SA refits 48x25,000 steps (z=+61.83) reach observed score +0.959103.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "Applied Order 021 blind to companions #9008 (Nr. 642, 798 digits: +0.509132, 0/378 2-opt, 0/5,000 random z=+22.21, shuffled z=+21.90) and #9098 (Nr. 179, 402 digits: +0.773311, 0/378 2-opt, 0/5,000 random z=+18.33, shuffled z=+18.43).",
+   "result": "worked",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "first_break": false,
+  "method": "read with known key",
+  "method_basis": "Order 021 (28 columns) was published complete by David Oranchak on 21 Dec 2026 (swet_open/new_orders.tsv) and is the same in every column; letter table of targets/swet1921 unchanged. The contributor reports finding the order again from the ciphertext, which the files do not show.",
+  "key_file": "key.json",
+  "contribution": ["transcription"],
+  "provenance": "contributed",
+  "fraction_read": 0.909,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decryption.txt and reading.md: 90/99 Russian cipher words stand whole verbatim (90.91%, 9 holes) on unmodified primary witness pp. 94-95 (89/99=89.90% if clerk slip советская is counted as a hole); 94/99 (94.95%, 5 holes) under two-witness collation with scan-verified p. 100.",
+  "gaps": [
+   {
+    "item": "9 of 99 words on unmodified primary witness pp. 94-95 (5 of 99 after two-witness collation with p. 100)",
+    "blocker": "illegible",
+    "detail": "Four damaged words and an opening quote resolve directly against second copy p. 100 (L18 g1, L19 g4, L31 g1); the remaining 5 single-digit slips are shared by both Polish copies."
+   }
+  ],
+  "verification": [
+   "matched control",
+   "key confirms",
+   "historical consistency"
+  ],
+  "credits": [
+   {
+    "who": "oranchak",
+    "role": "prior solution",
+    "date": "2026-12-21",
+    "source": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/",
+    "note": "Dec 21, 2026 blog page listed #9154 (and companions #9008, #9098) with English summaries noting 'new 021 (9154)' and hosted raw transcript 9154.txt, together with the complete order, the transcribed groups and the undivided literal output, but without a word-divided Russian reading or a PR"
+   },
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "date": "2026-12-14",
+    "note": "Russian SWET letter table, decimal table, contacts, and DVP language model in targets/swet1921, used unchanged"
+   },
+   {
+    "who": "caw-wbh",
+    "role": "pointer",
+    "note": "Polish Cipher Bureau archival scans I.301.8.660/2 pp. 94-95 and pp. 99-100"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "catalogue entry 9154"
+   },
+   {
+    "who": "joaocpst-code",
+    "role": "solution",
+    "date": "2026-12-27",
+    "note": "independent ciphertext-only recovery of 28-column Order 021, scan-direct audit of pp. 94-95 and pp. 99-100, Russian reading, English translation, zero-leakage controls, and blind confirmations on #9008 and #9098, with Antigravity (Gemini Neon)"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "9154",
+    "label": "Berlin to Moscow, Funkspruch Nr. 555 (22 June 1921)",
+    "state": "read in part",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation_en.txt",
+    "language": "ru",
+    "cipher_words": 99,
+    "holes": 9,
+    "read_share": 0.909,
+    "clear_markup": "⟨⟩",
+    "note": "Strict unmodified primary witness CAW-WBH I.301.8.660/2 pp. 94-95: 90/99 whole words verbatim (90.91%, 9 holes; 89/99=89.90% counting clerk slip советская); two-witness collation with scan-verified p. 100 yields 94/99 (94.95%, 5 holes).",
+    "summary": "Report No. 110 from Michalski (relayed by Lutovinov): describes Western press rumors (The Times from Smyrna, East-Europe, Central News, Morning Post) alleging Soviet arms deliveries to the Kemalists through Sinop and Inebolu and a new Baku treaty sending Russian and Cossack forces to Turkey and Mesopotamia.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4543 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Connected Russian from beginning to end; the sense is clear. 90 of 99 words whole on the first copy, 94 with four words from the second."
+    }
+   }
+  ]
+ }
+}

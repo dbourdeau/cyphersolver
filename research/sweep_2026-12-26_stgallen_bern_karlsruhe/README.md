@@ -8,7 +8,7 @@ unread, in St. Gallen (Stiftsbibliothek), Bern (Burgerbibliothek) and Karlsruhe 
 
 | Page | Date | Result | Row |
 |---|---|---|---|
-| Karlsruhe, Hs. Karlsruhe 340, p. 110 | 800-825 | **Read**: two red lines in a mixed alphabet, *Multus est labor, sed maior est premium eternum*. The alphabet comes from Vienna, Cod. 2223, where the same signs stand for known words. Bischoff may have printed it in 1952 (not opened). `targets/karlsruhe340/` | no (target folder) |
+| Karlsruhe, Hs. Karlsruhe 340, p. 110 | 800-825 | **Read**: two red lines in a mixed alphabet, *Magnus est labor, seu (?) maior est premia eterna* (corrected 28 Dec 2026). The alphabet comes from Vienna, Cod. 2223, where the same signs stand for known words. Bischoff printed the reading in 1952 (opened 28 Dec 2026). `targets/karlsruhe340/` | no (target folder) |
 | Karlsruhe, Aug. perg. 176, f. 32v | book early 9th c., strip not dated | **Unread**: two dotted lines of about 23 letters and signs in the top margin, no gloss | yes |
 | St. Gallen, Cod. Sang. 28, p. 263 | 9th c. | Letter figure, solved here (proposal): Proverbs 30, 18-19 around the name SALOMON. Not a cipher | no |
 
@@ -28,9 +28,9 @@ unread, in St. Gallen (Stiftsbibliothek), Bern (Burgerbibliothek) and Karlsruhe 
 
 Everything is in `targets/karlsruhe340/NOTES.md`. In short: the Vienna penitential book puts the first words of sections into these signs
 (*D|omino eximio* in Fulgentius's letter 8, *F|irmissime tene et nullatenus du|bites* in his *De fide ad Petrum*, and three short ones). That
-fixes 14 of the 34 Karlsruhe signs; the rest follow from the context, and the red dots of the original, not used for the reading, fall between
+fixes 14 of the 33 Karlsruhe letter signs; the rest follow from Bischoff 1952 and the context, and the red dots of the original, not used for the reading, fall between
 the syllables. The page also has *puer natus est nobis* in the vowel cipher and a square of nine capitals (V D H / L E X / C I R) whose
-four lines through the middle are *hec, lex, dei, ver* (proposal).
+four lines through the middle are *hec vera lex Dei* (so Bischoff 1952).
 
 ## Karlsruhe, Aug. perg. 176, f. 32v
 
@@ -137,7 +137,7 @@ Scripts: `fetch.py`, `ecimg.py` (e-codices pages), `blbimg.py` (BLB pages), `blb
 
 ## Left
 
-1. Bischoff in *Libri Sancti Kyliani* (1952) 52 f.: does he print the Karlsruhe text? Must be answered before the reading is called new.
+1. Bischoff in *Libri Sancti Kyliani* (1952) 52 f.: does he print the Karlsruhe text? **Answered 28 Dec 2026: yes**, *magnus est labor seu(?) maior est bremia eterna*; the scan is at https://archive.org/details/librisanctikylia00bisc.
 2. The Vienna alphabet was tried the same day on the two other pages that Bischoff places near it: Clm 6411, f. 1r, no reading
    (`research/clm6411/NOTES.md`), and Paris lat. 12048, f. 264r (own section above).
 3. Bischoff's reprint with additions (*Mittelalterliche Studien* III, 1981) and Nievergelt's book on scratched runes were not opened.

@@ -1,0 +1,191 @@
+{
+ "schema_version": 1,
+ "target": "swet1921no157a",
+ "title": "SWET radiogram no. 547 (internal nos. 157a & 156a), Boris Stomonyakov via Yuri Lutovinov (Berlin/Nauen) to Andrei Lezhava via Georgy Chicherin (Moscow), 20 June 1921 (catalogue 9171)",
+ "documents": [
+  {
+   "id": "9171",
+   "country": "Soviet Russia",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Polish/German service heading and Lutowinow closing in clear; no decipherment on the sheet."
+   },
+   "read": "read in part",
+   "date": "1921-06-20",
+   "year": 1921,
+   "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660 part 1, PDF p. 94",
+   "route": "Boris Stomonyakov via Yuri Lutovinov (Berlin/Nauen) -> Andrei Lezhava via Georgy Chicherin (Moscow)",
+   "places": {
+    "from": "Berlin",
+    "to": "Moscow"
+   },
+   "pages": 1,
+   "length": {
+    "tokens": 668,
+    "distinct": 10,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "Scan-direct transcription verified on zoomed native crops of CAW-WBH I.301.8.660 part 1, PDF p. 94.",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "Faithful scan-direct transcription preserving short 1546, 4664, double-struck 755531, run-together 3566392321, spaced '9574 9', adjacent duplicate 81140, overstruck 0541? and 4125?, and crisp 00409 (zero sense back-filling)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "transposition"
+  ],
+  "summary": "SWET cipher of 1921: two-figure Russian table (targets/swet1921/key.tsv, unchanged), then a 19-column transposition (order 083, absent from pool.tsv, orders.tsv, and all existing targets/swet*).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 100,
+  "key_order": "not applicable",
+  "word_division": "none",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "sibling_key": "targets/swet1921/key.tsv (Russian substitution table unchanged); 19-column Order 083 is in no file of the repository."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Message not read before. The complete order 083 stands in a result file of David Oranchak (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/swet_open/results/joint/s_9171.json, 21 Dec 2026), the same in all 19 columns; that page lists the message as not read and new_orders.tsv does not have the order. The contributor's text does not name the file. used = false: not stated by the contributor, asked in the review."
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Selected target, directed scan verification of CAW-WBH I.301.8.660/1 p. 94, ciphertext-only recovery of Order 083, and package review (João Costa, joaocpst-code).",
+  "models": [
+   "Antigravity (Gemini Neon)"
+  ],
+  "tools": [
+   "replay.py",
+   "control.py"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "Verified all 13 typed lines directly on zoomed native crops of CAW-WBH I.301.8.660/1 p. 94, identifying duplicate 81140 on L08, double-struck 755531, crisp 00409, and 4-digit 1546/4664 slots (15?46, 46?64) with zero sense back-filling.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "solver",
+   "what": "Recovered 19-column SWET Order 083 ciphertext-only on the 668-digit payload via simulated annealing and deterministic polish scored strictly against frozen targets/swet1921/{key.tsv, contacts.tsv, dvp.u32.gz}.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "hill climbing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "what": "Zero-leakage external controls on unmodified scan-direct transcription against targets/swet1921/dvp.u32.gz: 0/5,000 random w=19 orders (z=+25.35), 0/5,000 shuffled CTs (z=+25.25), and 0/20 SA refits (z=+76.83) reach observed score +0.886869.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "first_break": true,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "19-column SWET Order 083 recovered ciphertext-only on catalogue 9171 with frozen targets/swet1921/key.tsv unchanged (contributor); the review repeated the search on this message alone and got the same 19 columns. The same order stands in a public result file of David Oranchak of 21 Dec 2026, for a message listed there as not read.",
+  "key_file": "key.json",
+  "contribution": [
+   "key recovered",
+   "transcription",
+   "sender or date identified"
+  ],
+  "provenance": "contributed",
+  "fraction_read": 0.847,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decryption.txt and reading.md: 72 of 85 Russian cipher words stand whole verbatim (84.7%, 13 holes; 331/334 pairs mapped, 3 unmapped from ? slots) on scan-direct CAW-WBH I.301.8.660/1 p. 94.",
+  "gaps": [
+   {
+    "item": "13 of 85 words with single-digit transmission/typing slips or 4-digit ? slots",
+    "blocker": "illegible",
+    "detail": "Verified as typed on CAW-WBH I.301.8.660/1 p. 94; resolving original digits would require a second intercept copy."
+   }
+  ],
+  "verification": [
+   "matched control",
+   "key confirms",
+   "historical consistency"
+  ],
+  "credits": [
+   {"who": "oranchak", "role": "prior solution", "date": "2026-12-21", "source": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/", "note": "Published the transcript and, in a result file (swet_open/results/joint/s_9171.json), the complete order 083; the message itself is listed there as not read."},
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "date": "2026-12-14",
+    "note": "Russian SWET letter table, decimal table, contacts, and DVP language model in targets/swet1921, used unchanged"
+   },
+   {
+    "who": "caw-wbh",
+    "role": "pointer",
+    "note": "Polish Cipher Bureau archival scan I.301.8.660/1 p. 94"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "catalogue entry 9171"
+   },
+   {
+    "who": "joaocpst-code",
+    "role": "solution",
+    "date": "2026-12-27",
+    "note": "ciphertext-only recovery of 19-column Order 083, scan-direct verification on 660/1 p. 94, reading, translation, and external controls, with Antigravity (Gemini Neon)"
+   }
+  ],
+  "texts": [
+   {
+    "reading_review": {"grade": "A", "by": "PR review of #4517 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Decoded again with a separate script: the same text; 72 of 85 words whole. Two connected trade messages in clear Russian. The same order comes out of a new search on this message alone. Sheet not compared."},
+    "doc": "9171",
+    "label": "Berlin/Nauen to Moscow, Funkspruch Nr. 547 / 157a & 156a (20 June 1921)",
+    "state": "read in part",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation_en.txt",
+    "language": "ru",
+    "cipher_words": 85,
+    "holes": 13,
+    "read_share": 0.847,
+    "summary": "Double trade dispatch from Boris Stomonyakov (Berlin) to Andrei Lezhava (Moscow): declines to buy paper in Germany because local prices are 25-30% higher than Finnish prices with worse delivery terms (Nr. 157a), and reports large-scale German salt smuggling via Estonia and Latvia into Petrograd while asking whether Moscow wants direct German salt CIF Petrograd (Nr. 156a)."
+   }
+  ]
+ }
+}

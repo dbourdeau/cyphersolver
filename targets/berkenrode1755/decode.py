@@ -1,9 +1,10 @@
 """Decode Berkenrode's two letters with the values that the OTHER letters give (standard library only).
 
 key.tsv says for every value in which letters it was found, by setting the cipher against the clear copy of the time
-(1755nov = 13 Nov 1755 and 1756feb = 12 Feb 1756, both in the source_* files; 1756aug = 8 Aug 1756). A value found
-only in the letter being decoded is not used. So 8 Aug 1756 is decoded with the values of the two key-source letters
-only, and 19 Oct 1755 with all of key.tsv (it gives no value itself).
+(see the head of key.tsv for the letter labels), and who took it. A value found only in the letter being decoded is not
+used. 8 Aug 1756 is decoded, as in #4457, with the values of the two key-source letters only (1755nov = 13 Nov 1755,
+1756feb = 12 Feb 1756), so its count stays that of the held-out test. 19 Oct 1755 is decoded with every value of
+key.tsv (it gives none itself), including the 404 values added on 27-28 Dec 2026.
 
 Units. 1756aug: the units of 1756aug_words.tsv, one per clear word or group of clear words of the clerk's copy (one
 group may stand for a phrase, several groups for one word). 1755oct: no clear copy, so each group is a unit, except
@@ -13,7 +14,12 @@ A unit is given by the key when every group in it has a value and the values mat
 written test of 25 Dec 2026 (spelling folded; a value of 4 letters or more may stand for an inflected form of its
 stem; short words exact). In 1755oct a unit is given when its group has a value (there is nothing to compare with).
 
-    python decode.py            writes 1756aug_decryption.txt, 1755oct_decryption.txt, 1756aug_reading.md, 1755oct_reading.md
+Doubtful shapes (? in the transcription; every shape the image allows is listed in DOUBT, as written down on 25 Dec 2026
+before any decode). A doubtful group has a value only when exactly one of its shapes has one (the context rule of
+26 Dec 2026); it is left out of the image-only count and shown in { } in the 1755oct reading.
+
+    python decode.py            writes 1756aug_decryption.txt, 1755oct_decryption.txt, 1756aug_reading.md, 1755oct_reading.md,
+                                1755oct_values.tsv
     python decode.py --check    exits 1 if any of them is not this output; prints the counts
 """
 import re, sys, unicodedata
@@ -22,6 +28,10 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 LETTERS = ['1756aug', '1755oct']
 LETTER_SECTION = re.compile(r'n(\d+)$')
+KEY_SOURCES = {'1756aug': {'1755nov', '1756feb'}}        # 8 Aug 1756: the key of the held-out test only
+SINGLE_COPY = {'1755jul24', '1755jul27', '1755mar16', '1755jun05', '1755feb13'}    # letters transcribed once (shown apart in the counts)
+DOUBT = {'c322': ['c322', 'c332'], 's313': ['s313', 's323'], 'd600': ['d600', '1600', 's600'],
+         's11': ['s11', 's13', 's15']}
 
 
 def rows(name):
@@ -29,13 +39,20 @@ def rows(name):
             if l.strip() and not l.startswith('#')]
 
 
+def key_rows(letter):
+    """[(group, value, letters, source)] usable for `letter`: found in at least one letter other than `letter`
+    (for 1756aug: in one of its KEY_SOURCES)."""
+    out = []
+    for g, v, found, src in rows('key.tsv')[1:]:
+        f = set(found.split())
+        if (f & KEY_SOURCES[letter]) if letter in KEY_SOURCES else (f - {letter}):
+            out.append((g, v, f, src))
+    return out
+
+
 def key(letter):
     """group -> value, from the rows found in at least one letter other than `letter`."""
-    out = {}
-    for g, v, found in rows('key.tsv')[1:]:
-        if set(found.split()) - {letter}:
-            out[g] = v
-    return out
+    return {g: v for g, v, _, _ in key_rows(letter)}
 
 
 def transcription(letter):
@@ -137,7 +154,13 @@ def units(letter):
 
 
 def value(g, K):
-    return None if is_letter(g) else K.get(bare(g))
+    """The key's value; for a doubtful shape, the value of the only shape that has one (else None)."""
+    if is_letter(g):
+        return None
+    if '?' in g:
+        vals = {K[x] for x in DOUBT[bare(g)] if x in K}
+        return vals.pop() if len(vals) == 1 else None
+    return K.get(bare(g))
 
 
 def judged(letter):
@@ -192,14 +215,66 @@ HEAD = {
                '# [words]: not given by those values; the words are the clerk\'s, from the clear copy of the time (1756aug_clear_copy.txt).\n'
                '# {words}: in the clerk\'s copy with no group in the cipher. The letter is read in full through that copy.\n',
     '1755oct': '# Berkenrode to Steyn, 19 October 1755 (1.10.29 inv. 4241, scans 5 right, 6 left). Written by decode.py.\n'
-               '# Plain words: given by the values of the other three letters. [...]: a group, or a run of letter groups, with no value.\n'
-               '# No clear copy is known; this is a decode, not a reading.\n',
+               '# No clear copy is known; this is a decode, not a reading. Lines as in 1755oct_transcription.txt (a unit stands on the line of its first group).\n'
+               '# Plain words: given by the values of the other letters (key.tsv), in the key\'s form (stem, code spelling).\n'
+               '# {word}: a doubtful shape that the context rule of 26 Dec 2026 settles (only one shape the image allows has a value); not in the image-only count.\n'
+               '# [...]: a word group with no value. [nL]: a run of n letter-section groups (a spelled name or word), open. [?]: a doubtful shape with no value.\n'
+               '# Who took each value: 1755oct_values.tsv.\n',
 }
 
 
+def reading_1755oct():
+    """Line by line, with the marks of HEAD['1755oct']."""
+    K, g, lines = key('1755oct'), groups('1755oct'), transcription('1755oct')
+    line_of = [lab for lab, line in lines for _ in line]
+    out, side = {}, None
+    for idx, clear, vals, st in judged('1755oct'):
+        first = g[idx[0]]
+        if is_letter(first):
+            w = f'[{len(idx)}L]'
+        elif st == 'given':
+            w = '{' + shown(vals[0]) + '}' if '?' in first else shown(vals[0])
+        else:
+            w = '[?]' if '?' in first else '[...]'
+        out.setdefault(line_of[idx[0]], []).append(w)
+    text = []
+    for lab, _ in lines:
+        s, n = lab.split('.')
+        if s != side:
+            text.append(f'\n## scan {s}\n')
+            side = s
+        text.append(f'{n}  ' + ' '.join(out.get(lab, [])))
+    return '\n'.join(text) + '\n'
+
+
 def reading_text(letter):
+    if letter == '1755oct':
+        return HEAD[letter] + reading_1755oct()
     w = reading(letter)
     return HEAD[letter] + '\n' + '\n'.join(' '.join(w[i:i + 14]) for i in range(0, len(w), 14)) + '\n'
+
+
+def values_1755oct():
+    """scan, line, group, value, who took it, tier (one row per group)."""
+    src = {g: (s, f) for g, v, f, s in key_rows('1755oct')}
+    K = key('1755oct')
+    out = ['scan\tline\tgroup\tvalue\tsource\ttier']
+    for lab, line in transcription('1755oct'):
+        sd, n = lab.split('.')
+        for x in line:
+            v = value(x, K)
+            if is_letter(x):
+                row = ('', '', 'letter section')
+            elif v is None:
+                row = ('', '', 'doubtful shape, no value' if '?' in x else 'no value')
+            else:
+                b = bare(x) if bare(x) in src else [y for y in DOUBT.get(bare(x), []) if y in src][0]
+                s, f = src[b]
+                tier = 'context (doubtful shape, one shape valued)' if '?' in x else \
+                       ('single-copy letter' if f <= SINGLE_COPY else 'image')
+                row = (shown(v), s, tier)
+            out.append('\t'.join((sd, str(int(n)), x) + row))
+    return '\n'.join(out) + '\n'
 
 
 def counts(letter):
@@ -212,11 +287,20 @@ def counts(letter):
     return c, cw, ng, valued, doubt
 
 
+def tiers_1755oct():
+    rows_ = [l.split('\t') for l in values_1755oct().splitlines()[1:]]
+    t = {}
+    for r in rows_:
+        t[r[5]] = t.get(r[5], 0) + 1
+    return t
+
+
 def main():
     files = {}
     for x in LETTERS:
         files[f'{x}_decryption.txt'] = f'# group=value with the values of the other letters (decode.py); [?] = no value\n' + decryption(x)
         files[f'{x}_reading.md'] = reading_text(x)
+    files['1755oct_values.tsv'] = values_1755oct()
     ok = True
     for name, text in files.items():
         if '--check' in sys.argv:
@@ -228,6 +312,12 @@ def main():
     for x in LETTERS:
         c, cw, ng, valued, doubt = counts(x)
         print(f'{x}: {ng} groups, {valued} with a value; units {c}; clerk\'s words per state {cw}; given units resting on a doubtful group: {doubt}')
+    t = tiers_1755oct()
+    n = len(groups('1755oct'))
+    img = t.get('image', 0) + t.get('single-copy letter', 0)
+    ctx = img + t.get('context (doubtful shape, one shape valued)', 0)
+    print(f'1755oct by group: image only {img} of {n} ({img / n:.1%}); with context {ctx} ({ctx / n:.1%}); '
+          f'without the values of single-copy letters {t.get("image", 0)} ({t.get("image", 0) / n:.1%}); {t}')
     return 0 if ok else 1
 
 

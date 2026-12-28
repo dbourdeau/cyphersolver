@@ -185,7 +185,8 @@
   ],
   "verification": [
    "historical consistency",
-   "statistical test"
+   "statistical test",
+   "independent verification"
   ],
   "provenance": "contributed",
   "credits": [
@@ -200,6 +201,13 @@
     "role": "new cipher",
     "date": "2026-11-14",
     "note": "Catalogue entry 2645."
+   },
+   {
+    "who": "nithinnagarajan",
+    "role": "verification",
+    "date": "2026-12-27",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4491",
+    "note": "With Claude: the key found again blind from the sign list alone; 31 of 34 values agree, the other three are code signs. The signs were not compared with the image."
    }
   ],
   "gaps": [

@@ -28,6 +28,8 @@ Not compared with the newspaper page by the maintainers.
 
 Only the words in [ ] in `reading.md`: mended misprints or slips, and doubtful words. They are inside the limit for a read text.
 
+Issue #3456 also named a third item, a notice in the Teplitz-Schönauer Anzeiger of 1884. It was not taken in: it is not known if an article in derStandard already gives it (blocker: workable; the full article has to be read). It has no folder.
+
 ## Escalation
 
 Not needed: read.

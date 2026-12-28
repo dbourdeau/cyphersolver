@@ -1,7 +1,7 @@
 """Check that key.tsv is a one-part code: within each mark, values sorted by number fall in alphabetical order.
 
-    python order_check.py            print the table
-    python order_check.py --check    exit 1 unless bar and tilde give the figures in NOTES.md
+    python order_check.py            print the table, for the 380 values of #4457 and for the whole key.tsv
+    python order_check.py --check    exit 1 unless bar and tilde give the figures in NOTES.md (both tables)
 
 The check was suggested in Brice Dudout's review of this pull request (27 Dec 2026). For each mark, the values of
 key.tsv are put in order of number, and the score is the longest run of them, not necessarily adjacent, that is in
@@ -24,16 +24,21 @@ from pathlib import Path
 HERE = Path(__file__).parent
 NAMES = {'n': 'no mark', '1': 'one stroke', '2': 'two strokes', '3': 'three strokes', 'b': 'bar', 't': 'tilde',
          'c': 'caret', 'v': 'caron', 'd': 'two dots', 's': 'struck figure'}
-EXPECT = {'b': (36, 35), 't': (26, 25)}   # 3-figure numbers: (values, in order)
+EXPECT = {'b': (36, 35), 't': (26, 25)}   # 3-figure numbers: (values, in order), the 380 values of #4457
+EXPECT_ALL = {'b': (74, 66), 't': (63, 58)}   # the same, all 784 values of key.tsv (28 Dec 2026)
+FIRST = 'Andrew Beling, #4457'           # source column of the 380 values of #4457 (three corrected 27 Dec 2026)
 SHUFFLES, SEED = 1000, 1755
 
 
-def entries():
+def entries(first_only=False):
     by = defaultdict(list)
     for line in (HERE / 'key.tsv').read_text(encoding='utf8').splitlines():
         if line.startswith('#') or line.startswith('group\t') or not line.strip():
             continue
-        g, v = line.split('\t')[:2]
+        f = line.split('\t')
+        g, v = f[:2]
+        if first_only and not (len(f) > 3 and f[3].startswith(FIRST)):
+            continue
         mark, num = (g[0], int(g[1:]))
         by[mark].append((num, v))
     return by
@@ -67,10 +72,11 @@ def score(items, rng):
     return len(vals), lnds(vals), sum(base) / len(base), max(base)
 
 
-def main():
-    by = entries()
+def main(first_only):
+    by = entries(first_only)
     rng = random.Random(SEED)
     got = {}
+    print('the 380 values of #4457' if first_only else 'all values of key.tsv')
     print('mark            | all values: n, in order, shuffled mean, max | 3-figure numbers only: same')
     for m in ['n', '1', '2', '3', 'b', 't', 'c', 'v', 'd', 's']:
         a = score(by[m], rng)
@@ -82,8 +88,8 @@ def main():
 
 
 if __name__ == '__main__':
-    got = main()
+    got, got_all = main(True), main(False)
     if '--check' in sys.argv:
-        ok = all(got[m] == EXPECT[m] for m in EXPECT)
+        ok = all(got[m] == EXPECT[m] for m in EXPECT) and all(got_all[m] == EXPECT_ALL[m] for m in EXPECT_ALL)
         print('bar and tilde as in NOTES.md:', ok)
         sys.exit(0 if ok else 1)

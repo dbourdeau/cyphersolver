@@ -1,0 +1,11 @@
+# SWET Transposition Order 061 (w = 21, odd width)
+# Applied to Catalogue #6487 (Moscow -> Berlin SWET-Latin Nr. 195, 11 May 1921, English plaintext)
+# and blind-verified on companion Russian wire #9109 (Berlin -> Moscow SWET-RU Nr. 396, 19 May 1921).
+# Absent from targets/swet1921/pool.tsv, targets/swet1921/catalogue.tsv, and targets/swet1921_latin/orders.tsv.
+# Prior art: David Oranchak (21 Dec 2026) reported Order 061 on Russian wire #9109 without publishing a PR,
+#   and marked #6487 as 'not read' (missing the all-odd 17359 SWET-Latin opener and English plaintext).
+# Indicators on #6487: a = b = 061, c = e = 152 (7 x 21 + 5 = 152 digits = 76 dinomes)
+# 0-based column readout order (block k -> column c):
+1 16 15 18 9 14 5 2 0 7 12 8 13 3 6 20 17 10 19 11 4
+# 1-based column readout order:
+2 17 16 19 10 15 6 3 1 8 13 9 14 4 7 21 18 11 20 12 5

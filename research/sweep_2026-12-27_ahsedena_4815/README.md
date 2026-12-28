@@ -1,7 +1,7 @@
 # Mexican army archive, series XI/481.5 (1910-1920): all 571 volumes screened, 27 December 2026
 
 The question was whether the Operaciones Militares files of the Mexican defence archive (AHSEDENA) on Memórica México could supply
-another 500 unsolved items, counted one per key. They cannot. **Thirty-four entries** came out, ids 12902 to 12933, 13014 and 13015. Most of the other
+another 500 unsolved items, counted one per key. They cannot. **Thirty-four entries** came out, ids 12986 to 13017, 13098 and 13099. Most of the other
 cipher telegrams have a clear copy filed beside them, or were already read by Bernardo Montalvo.
 
 ## What was searched
@@ -23,40 +23,40 @@ researcher. A key that we or others hold, or a draft reading made while screenin
 
 | Id | Message | Date | Cipher | State |
 |---|---|---|---|---|
-| 13014 | Lt. Col. Manuel Reyes, Chínipas, to General Juan A. Hernández, part-cipher telegram, 13 January 1911 | 13 January 1911 | 452 figures | unread |
-| 13015 | Batopilas to General Juan A. Hernández, two part-cipher telegrams, 14 and 15 January 1911 | 14 and 15 January 1911 | 144 numbers | unread |
-| 12902 | José Martínez, Del Río, to consul Ricardo Gayou, Nogales, part-cipher telegram, 1913 | 7 [month not given], in a run of 1913 telegrams | 164 letters | unread |
-| 12903 | Two part-cipher telegrams to General Ignacio M. Corona, Cárdenas, from Tamasopo and Rascón, February 1914 | 11 [?] and 16 February 1914 | 102 numbers | unread |
-| 12904 | General Juan A. Hernández, Puebla, to the military commander, Mexico City, four telegrams in "clave núm. 15", April to June 1914 | 8 and 15 April and 23 June 1914 | 68 numbers | unread |
-| 12905 | General M. C. Larraga, Guerrero (S.L.P.), to the War Ministry, telegram in "Clave Saturno", February 1917 | 2 February 1917 (date of the reply) | 87 numbers | unread |
-| 12906 | Customs administrator, Piedras Negras, to President Carranza, part-cipher telegram, 2 November 1917 | 2 November 1917 | 55 numbers | unread |
-| 12907 | G. Novoa, Toluca, to General Pablo González, long telegram in key "undécima", 9 January 1918 | 9 January 1918 | About 1,180 numbers, counted on the pages by eye; the 126 of the first sheet are transcribed, less a few hidden in the binding | unread |
-| 12908 | Two telegrams of General Pablo González’s command in "Clave Sonora", June and September 1919 | 16 June and 7 September 1919 | 85 numbers | unread |
-| 12909 | General Pablo González, Cuautla, to Col. J. Rodríguez Malpica, Puebla, telegram in "Clave Veracruz", 16 June 1919 | 16 June 1919 | 132 numbers | unread |
-| 12910 | General Pablo González, Cuautla, to General Gustavo A. Elizondo, Tacubaya, telegram in "Clave Durango", 16 June 1919 | 16 June 1919 | 71 numbers | unread |
-| 12911 | General Pedro Villaseñor, Cholula, to General Pablo González, Tacubaya, part-cipher telegram no. 1278, 14 March 1917 | 14 March 1917 | 122 numbers | unread |
-| 12912 | M. Pérez Romero, Mexican legation in Tokyo, to President Carranza, two long letters in key "ONCE", 18 September 1918 | 18 September 1918 | About 5,000 letters, estimated from the page lines; the 1,053 of PDF p | draft |
-| 12913 | General Jesús Carranza, Salina Cruz, to Venustiano Carranza, long part-cipher telegram, 29 December 1914 | 29 December 1914 | 467 numbers | draft |
-| 12914 | General Pablo González, Tacubaya, to General Francisco de P. Mariel, Apulco, part-cipher telegram no. 788, 28 September 1917 | 28 September 1917 | 304 numbers | unread |
-| 12915 | L. G. Ruiz, Veracruz, to Col. Salvador Herrejón, chief of the railway security force, part-cipher telegram, 12 November 1916 | 12 November 1916 | 70 numbers | unread |
-| 12916 | Rafael Zubarán, Washington, to Venustiano Carranza, long part-cipher telegram in key "Domingo", 1-2 November 1914 | 1 and 2 November 1914 | Sixteen handwritten sheets; only the first is transcribed | unread |
-| 12917 | A. G. García, El Paso, to Venustiano Carranza, cable on Alberto Madero’s peace talks, 13 May 1915 | 13 May 1915 | 351 letters | draft |
-| 12918 | Col. F. R. Durazo, Orizaba, four part-cipher telegrams, 16-21 April 1920 | 16, 17, 19 and 21 April 1920 | 271 numbers | unread |
-| 12919 | Lt. Col. Carlos Chávez, Hacienda de Espíritu Santo, to the commanding general, San Luis Potosí, two part-cipher telegrams, February 1914 | 25 and 28 February 1914 | 161 numbers | draft |
-| 12920 | Telegram to General Abundio Gómez, Escalón, relaying a War Ministry order to stop travellers leaving the country, undated | undated [about 1920] | 216 numbers | draft |
-| 12921 | General Francisco Murguía, Chihuahua, three part-cipher telegrams in "Clave Corl. Ceniceros", 21 December 1917 | 21 December 1917 | 181 numbers | draft |
-| 12922 | General Francisco Murguía, Chihuahua, to General Francisco González, Valle de Allende, telegrams nos. 516 and 517, 21 December 1917 | 21 December 1917 | 212 numbers | draft |
-| 12923 | Col. Fernando de León G., Chihuahua, to Lt. Col. Luis Castro, Irapuato, telegram no. 1445, 21 December 1917 | 21 December 1917 | 173 numbers | draft |
-| 12924 | General Eugenio Martínez to General Pablo González, Peinado, telegram no. 673 on faulty ammunition, 29 December 1917 | 29 December 1917 | 121 numbers | draft |
-| 12925 | General Eugenio Martínez, Chihuahua, to General José C. Murguía, Ojinaga, telegram no. 726, 30 December 1917 | 30 December 1917 | 191 numbers | draft |
-| 12926 | E. Hernández, Mexico City, to the chief of staff of the Army Corps of the East, Cuernavaca, telegram no. 617 in "Alfa", 12 November 1916 | 12 November 1916 | 153 numbers | unread |
-| 12927 | General Manuel M. Diéguez, Chihuahua, to the Treasury office, Torreón, telegram no. 1350, 16 August 1919 | 16 August 1919 | 56 letters | draft |
-| 12928 | Col. Luis Noriega C., Tlapa, to General Fortunato Maycotte, part-cipher telegram no. 264, 14 April 1920 | 14 April 1920 | 149 numbers | unread |
-| 12929 | Major M. Rubio, Chilapa, to General Fortunato Maycotte, telegram in "Clave Gral. Maycotte con Mayor Estrada", 18 April 1920 | 18 April 1920 | 401 numbers | unread |
-| 12930 | Capt. Alfonso Olivera, Acapulco, to General Fortunato Maycotte, two telegrams on the seizure of the radio station, 18 April 1920 | 18 April 1920 | 242 numbers | draft |
-| 12931 | Col. Francisco J. Pérez, Atoyac, to General Fortunato Maycotte, passing on Governor Figueroa’s cipher message on the Sonora rising, April 1920 | 20 April 1920 (message of 15 April) | 522 numbers | draft |
-| 12932 | General Pablo González, Tacubaya, to General Silvestre G. Mariscal, Atoyac, telegram no. 946 in "Clave circular", 31 December 1916 | 31 December 1916 | 90 numbers | key published by Montalvo, draft |
-| 12933 | General Juan Barragán, National Palace, to Major E. Estrada, telegram in "Clave Sría. de Guerra" on prisoners, 19 April 1920 | 19 April 1920 | 105 numbers | key published by Montalvo, draft |
+| 13098 | Lt. Col. Manuel Reyes, Chínipas, to General Juan A. Hernández, part-cipher telegram, 13 January 1911 | 13 January 1911 | 452 figures | unread |
+| 13099 | Batopilas to General Juan A. Hernández, two part-cipher telegrams, 14 and 15 January 1911 | 14 and 15 January 1911 | 144 numbers | unread |
+| 12986 | José Martínez, Del Río, to consul Ricardo Gayou, Nogales, part-cipher telegram, 1913 | 7 [month not given], in a run of 1913 telegrams | 164 letters | unread |
+| 12987 | Two part-cipher telegrams to General Ignacio M. Corona, Cárdenas, from Tamasopo and Rascón, February 1914 | 11 [?] and 16 February 1914 | 102 numbers | unread |
+| 12988 | General Juan A. Hernández, Puebla, to the military commander, Mexico City, four telegrams in "clave núm. 15", April to June 1914 | 8 and 15 April and 23 June 1914 | 68 numbers | unread |
+| 12989 | General M. C. Larraga, Guerrero (S.L.P.), to the War Ministry, telegram in "Clave Saturno", February 1917 | 2 February 1917 (date of the reply) | 87 numbers | unread |
+| 12990 | Customs administrator, Piedras Negras, to President Carranza, part-cipher telegram, 2 November 1917 | 2 November 1917 | 55 numbers | unread |
+| 12991 | G. Novoa, Toluca, to General Pablo González, long telegram in key "undécima", 9 January 1918 | 9 January 1918 | About 1,180 numbers, counted on the pages by eye; the 126 of the first sheet are transcribed, less a few hidden in the binding | unread |
+| 12992 | Two telegrams of General Pablo González’s command in "Clave Sonora", June and September 1919 | 16 June and 7 September 1919 | 85 numbers | unread |
+| 12993 | General Pablo González, Cuautla, to Col. J. Rodríguez Malpica, Puebla, telegram in "Clave Veracruz", 16 June 1919 | 16 June 1919 | 132 numbers | unread |
+| 12994 | General Pablo González, Cuautla, to General Gustavo A. Elizondo, Tacubaya, telegram in "Clave Durango", 16 June 1919 | 16 June 1919 | 71 numbers | unread |
+| 12995 | General Pedro Villaseñor, Cholula, to General Pablo González, Tacubaya, part-cipher telegram no. 1278, 14 March 1917 | 14 March 1917 | 122 numbers | unread |
+| 12996 | M. Pérez Romero, Mexican legation in Tokyo, to President Carranza, two long letters in key "ONCE", 18 September 1918 | 18 September 1918 | About 5,000 letters, estimated from the page lines; the 1,053 of PDF p | draft |
+| 12997 | General Jesús Carranza, Salina Cruz, to Venustiano Carranza, long part-cipher telegram, 29 December 1914 | 29 December 1914 | 467 numbers | draft |
+| 12998 | General Pablo González, Tacubaya, to General Francisco de P. Mariel, Apulco, part-cipher telegram no. 788, 28 September 1917 | 28 September 1917 | 304 numbers | unread |
+| 12999 | L. G. Ruiz, Veracruz, to Col. Salvador Herrejón, chief of the railway security force, part-cipher telegram, 12 November 1916 | 12 November 1916 | 70 numbers | unread |
+| 13000 | Rafael Zubarán, Washington, to Venustiano Carranza, long part-cipher telegram in key "Domingo", 1-2 November 1914 | 1 and 2 November 1914 | Sixteen handwritten sheets; only the first is transcribed | unread |
+| 13001 | A. G. García, El Paso, to Venustiano Carranza, cable on Alberto Madero’s peace talks, 13 May 1915 | 13 May 1915 | 351 letters | draft |
+| 13002 | Col. F. R. Durazo, Orizaba, four part-cipher telegrams, 16-21 April 1920 | 16, 17, 19 and 21 April 1920 | 271 numbers | unread |
+| 13003 | Lt. Col. Carlos Chávez, Hacienda de Espíritu Santo, to the commanding general, San Luis Potosí, two part-cipher telegrams, February 1914 | 25 and 28 February 1914 | 161 numbers | draft |
+| 13004 | Telegram to General Abundio Gómez, Escalón, relaying a War Ministry order to stop travellers leaving the country, undated | undated [about 1920] | 216 numbers | draft |
+| 13005 | General Francisco Murguía, Chihuahua, three part-cipher telegrams in "Clave Corl. Ceniceros", 21 December 1917 | 21 December 1917 | 181 numbers | draft |
+| 13006 | General Francisco Murguía, Chihuahua, to General Francisco González, Valle de Allende, telegrams nos. 516 and 517, 21 December 1917 | 21 December 1917 | 212 numbers | draft |
+| 13007 | Col. Fernando de León G., Chihuahua, to Lt. Col. Luis Castro, Irapuato, telegram no. 1445, 21 December 1917 | 21 December 1917 | 173 numbers | draft |
+| 13008 | General Eugenio Martínez to General Pablo González, Peinado, telegram no. 673 on faulty ammunition, 29 December 1917 | 29 December 1917 | 121 numbers | draft |
+| 13009 | General Eugenio Martínez, Chihuahua, to General José C. Murguía, Ojinaga, telegram no. 726, 30 December 1917 | 30 December 1917 | 191 numbers | draft |
+| 13010 | E. Hernández, Mexico City, to the chief of staff of the Army Corps of the East, Cuernavaca, telegram no. 617 in "Alfa", 12 November 1916 | 12 November 1916 | 153 numbers | unread |
+| 13011 | General Manuel M. Diéguez, Chihuahua, to the Treasury office, Torreón, telegram no. 1350, 16 August 1919 | 16 August 1919 | 56 letters | draft |
+| 13012 | Col. Luis Noriega C., Tlapa, to General Fortunato Maycotte, part-cipher telegram no. 264, 14 April 1920 | 14 April 1920 | 149 numbers | unread |
+| 13013 | Major M. Rubio, Chilapa, to General Fortunato Maycotte, telegram in "Clave Gral. Maycotte con Mayor Estrada", 18 April 1920 | 18 April 1920 | 401 numbers | unread |
+| 13014 | Capt. Alfonso Olivera, Acapulco, to General Fortunato Maycotte, two telegrams on the seizure of the radio station, 18 April 1920 | 18 April 1920 | 242 numbers | draft |
+| 13015 | Col. Francisco J. Pérez, Atoyac, to General Fortunato Maycotte, passing on Governor Figueroa’s cipher message on the Sonora rising, April 1920 | 20 April 1920 (message of 15 April) | 522 numbers | draft |
+| 13016 | General Pablo González, Tacubaya, to General Silvestre G. Mariscal, Atoyac, telegram no. 946 in "Clave circular", 31 December 1916 | 31 December 1916 | 90 numbers | key published by Montalvo, draft |
+| 13017 | General Juan Barragán, National Palace, to Major E. Estrada, telegram in "Clave Sría. de Guerra" on prisoners, 19 April 1920 | 19 April 1920 | 105 numbers | key published by Montalvo, draft |
 
 "Draft" means a machine reading made while screening, in part or in full, not checked by a second reader. `transcriptions.txt` has the ciphers,
 `make.py` writes `candidates.json`.

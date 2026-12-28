@@ -395,6 +395,15 @@
       "kind": "verification",
       "what": "Review round 20 (PR #2909, AI agent review): verify_replay.py passes (K5 manifest 7/7, Rosetta 5/5, 5349 12/13); fraction 12 of 541 added up; target-level outcome.class kept at not read (5349 is read in part as a document); the two restored transcription caveats made a paragraph; grade B reading_review recorded on 5349.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "key from source",
+      "what": "The second cipher, of the two glossed Doublets, matched with the Swedish chancery table of fegraeus1632 (Andrew Sabo, issue #4576; scripts/doublet_chancery.py): 1,213 of 1,255 letters of the 5 March Doublet as learned from the glosses (96.7%), 42 corrected, 35 open places filled; 1454 is probably Worms, not Maintz. The letters' own cipher is not touched.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
     }
   ],
   "outcome": {"validation": {"date": "2026-12-21", "verdict": "not applicable", "notes": "Polyphonic two-digit key: the pre-registered held-out test of frozen Key K5 (verification/MESURE-K5-0104-0107.out) is the validation and ended OVERALL VERDICT: FAIL (combined S_seg 0.792 vs 0.85 bar; 17th-c LM Viterbi passed both languages and 0104R French passed S_seg 0.917). Six of seven dispatches remain decoded, not read; only catalogue 5349 (12/13 cipher words, Rosetta-attested) is read in part."}, 
@@ -443,6 +452,13 @@
         "role": "key corrected",
         "note": "20 February 1632 French Rosetta alignment, blind transcriptions of fresh 0104R/0107R, DigiCert-timestamped K5 held-out test (LM pass both languages, 0104R S_seg 0.917, combined S_seg 0.792 fail), post-diagnostic K6, and Rosetta-attested reading of 5349 (12/13), with Antigravity AI agents",
         "date": "2026-12-20"
+      },
+      {
+        "who": "sabo",
+        "role": "identification",
+        "note": "the cipher of the two glossed Doublets identified as the Swedish chancery table of fegraeus1632, with a Claude agent",
+        "date": "2026-12-28",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/4576"
       }
     ],
     "gaps": [

@@ -1,0 +1,180 @@
+{
+ "schema_version": 1,
+ "target": "aguirre1880",
+ "title": "Gabriel Aguirre, Chihuahua, to the Minister of War, 30 March 1880: the officers of the 29th",
+ "documents": [
+  {
+   "id": "11666 pp. 77-78",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11666, PDF pp. 77-78",
+   "date": "1880-03-30",
+   "year": 1880,
+   "country": "Mexico",
+   "route": "Chihuahua -> Mexico City",
+   "places": {
+    "from": "Chihuahua",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 11666 p. 79.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 201,
+    "distinct": 42,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11666.pdf#page=77",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the image in the review. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-digit numbers for letters. The tens figure picks one of three rows, the units figure the letter in the row, in alphabetical order; two or three numbers for each letter.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 56,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The War Ministry's clear copies are in the same files. Whether the telegrams are printed was not searched.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "tox5tox5 directed the work; Claude Opus 5.6 found the items, copied and read them. No person has checked the images or the texts.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "key from source",
+   "what": "Contributor: the telegrams set against the clear copies of the time in the same files; one value for each number.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Repeated in the review by script: 15 of 34 cipher words straight from the key, 17 with a slip settled by the clear copies, 2 not settled. Compared with 1757 key files of the repository, none fits. The scans were not compared.",
+   "result": "worked"
+  },
+  {"date": "2026-12-27", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 191 tokens, 36 types, es-modern order 4: reading -2.824 per letter; random keys -6.113 (z 5.7); key annealed onto shuffled ciphertext best -2.776 (mean -2.914, z 0.8); annealer on the real text -2.856. Verdict: fail.", "result": "failed"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-27", "model": "es-modern", "file": "validation.tsv", "tokens": 191, "types": 36, "tokens_per_type": 5.31, "score": -2.824, "nulls": {"random keys": {"n": 200, "mean": -6.113, "sd": 0.581, "max": -4.616, "z": 5.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.914, "sd": 0.114, "max": -2.776, "z": 0.8, "p": 0.4286}}, "power": -2.856, "verdict": "fail", "notes": "claimed per-occurrence score -2.824; polyphony 0.0; 10 unread tokens left out; annealer on the real text from random keys reached -2.856"}, 
+  "class": "already solved",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Clear copies of the time in the same files.",
+  "key_file": "key.tsv",
+  "key_evidence": "The clear copy of the time (11666 p. 79). The telegram has many wrong numbers: 162 of 201 agree with the table.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": ["contemporary decipherment"],
+  "fraction_read": 0.941,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 32 of 34 cipher words; 15 straight from the key, 17 with a slip from the clear copies, 2 not settled.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tox5tox5",
+    "role": "new cipher",
+    "date": "2026-12-27",
+    "note": "The item, the key and the readings. With Claude Opus 5.6; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4553"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-27",
+    "note": "Copies of the telegrams. With Claude Opus 5.6; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4553"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copy in the same files (11666 p. 79).",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11666.pdf#page=79"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "11666 pp. 77-78",
+    "label": "30 March 1880, Aguirre: the officers of the 29th",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 30 March 1880, Aguirre: the officers of the 29th",
+    "translation": "translation.md",
+    "summary": "Aguirre asks for the detachment of the 29th to be withdrawn: its officers plot with Sotomayor and the partisans of Trías.",
+    "cipher_words": 34,
+    "holes": 2,
+    "read_share": 0.941,
+    "floor_used": true,
+    "note": "15 of 34 cipher words straight from the key, 17 with a slip in the numbers from the clear copy, 2 not settled.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4553 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Read in Spanish: clear and cipher together. 15 of 34 cipher words straight from the key, 17 with a slip in the numbers from the clear copy, 2 not settled. Not compared with the scan. No person has checked it."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked.",
+  "gaps": [
+   {
+    "item": "resolucion (twice)",
+    "blocker": "no-key-material",
+    "detail": "The numbers give res?lucias and res??ucion; the clear copy has another word."
+   }
+  ]
+ }
+}

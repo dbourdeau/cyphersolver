@@ -1,6 +1,6 @@
 # canales1879: General Servando Canales to the War Ministry, Matamoros, April and June 1879, and General Cuéllar, Tula, May 1882
 
-Status: read. Three telegrams of Canales with 76 enciphered words, and one of General R. Cuéllar of 15 May 1882 in the same key (below). For the three: The key gives 64 of them without a correction; the decipherments of the time on pp. 5 and 35-36 settle eleven more, and one word (88 87 84) is open. The telegram of 13 June has no decipherment in the file: all 5 of its enciphered words come out of the key.
+Status: read. Three telegrams of Canales with 76 enciphered words, one of General R. Cuéllar of 15 May 1882 and ten of Canales and Peña of 1878-79 in the same key (below). For the three: The key gives 64 of them without a correction; the decipherments of the time on pp. 5 and 35-36 settle eleven more, and one word (88 87 84) is open. The telegram of 13 June has no decipherment in the file: all 5 of its enciphered words come out of the key.
 Method: key recovered based on adjacent plaintext.
 Catalogue: none (found in the file of `targets/mierteran1879`).
 
@@ -20,11 +20,50 @@ Added on 27 December 2026 from issue #4428 (tox5tox5, with Claude Opus 5.6, CC B
 
 | page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
 |---|---|---|---|---|---|---|---|---|
-| [11689 p. 107](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11689.pdf#page=107) | Gen. R. Cuéllar | Tula, Tamaulipas, 1882-05-15 | 11689 p. 109 | 106 | 20 | 18 | 2 | 0 |
+| [11689 p. 107](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11689.pdf#page=107) | Gen. R. Cuéllar | Tula, Tamaulipas, 1882-05-15 | 11689 p. 109 | 106 | 20 | 19 | 1 | 0 |
 
-General Altamirano has ordered seventy-five horses to San Luis, and Cuéllar asks the minister to prevent it. The key, made from the telegrams of 1879, was not changed. It gives 103 of the 106 numbers. The other three stand in empty cells of the table: 26 for *s* in *dispuesto*, and 85 and 93 for *a* and *q* in *aqui*. The contributor takes 26 as a new value for *s*. In the table *s* already has 25, 45 and 55, so it may as well be a slip for 25, and key.tsv is left as it was. The ministry's clear copy gives both words.
+General Altamirano has ordered seventy-five horses to San Luis, and Cuéllar asks the minister to prevent it. The key, made from the telegrams of 1879, was not changed. It gives 104 of the 106 numbers. The other two, 85 and 93 for *a* and *q* in *aqui*, stand in empty cells of the table; the ministry's clear copy gives the word. The issue first had 26 for the *s* of *dispuesto*. That was a copying error: the scan has 25, which is in the key (tox5tox5, 27 December 2026).
 
 So the key was in use three years later, by another general. The page and its copy were not compared with the scans in the review.
+
+## Ten telegrams of September 1878 to July 1879, in the same key
+
+Added on 28 December 2026 from issue #4505 (tox5tox5, with Claude Opus 5.6, CC BY 4.0). [Reading](reading_1878.md) · [English](translation_1878.md) · [numbers](transcription_1878.txt) · [word by word](words_1878.tsv) · [check](decode_1878.py)
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [11686 p. 71](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11686.pdf#page=71) | Gen. S. Canales | Matamoros, 1878-09-09 | 11686 p. 73 | 121 | 20 | 11 | 9 | 0 |
+| [11686 pp. 63-64](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11686.pdf#page=63) | Gen. S. Canales | Matamoros, 1878-09-13 | 11686 p. 65 | 174 | 27 | 22 | 5 | 0 |
+| [11686 pp. 68-69](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11686.pdf#page=68) | Gen. S. Canales | Matamoros, 1878-09-16 | 11686 p. 70 | 161 | 32 | 18 | 14 | 0 |
+| [11686 pp. 88-89](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11686.pdf#page=88) | Miguel de la Peña | Matamoros, 1878-11-24 | 11686 pp. 90-91 | 225 | 44 | 33 | 11 | 0 |
+| [11686 p. 93](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11686.pdf#page=93) | Gen. S. Canales | Matamoros, 1878-11-27 | 11686 p. 95 | 135 | 22 | 15 | 7 | 0 |
+| [11686 p. 100](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11686.pdf#page=100) | Miguel de la Peña | Matamoros, 1879-02-01 | 11686 p. 102 | 90 | 18 | 15 | 3 | 0 |
+| [11686 p. 98](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11686.pdf#page=98) | Gen. S. Canales | Matamoros, 1879-02-04 | 11686 p. 99 | 63 | 9 | 5 | 4 | 0 |
+| [11686 p. 120](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11686.pdf#page=120) | Gen. S. Canales | Matamoros, 1879-05-01 | 11686 p. 122 | 43 | 7 | 6 | 1 | 0 |
+| [11686 p. 134](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11686.pdf#page=134) | Gen. S. Canales | Matamoros, 1879-05-28 | 11686 p. 135 | 19 | 3 | 1 | 2 | 0 |
+| [11686 p. 175](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11686.pdf#page=175) | Gen. S. Canales | Matamoros, 1879-07-30 | 11686 p. 176 | 105 | 19 | 13 | 6 | 0 |
+| all | | | | 1136 | 201 | 139 | 62 | 0 |
+
+Eight are of Canales and two of Miguel de la Peña, who wrote for him. All have clear copies of the time in exp. 11686. The key, made from the telegrams of April 1879 and not changed, gives 1,060 of the 1,136 numbers; 51 are wrong and 25 are not in it (contributor; 1,061, 50 and 25 by our count). So the key was in use from September 1878. Of the numbers that are not in the key, 75 stands five times, but for different letters (*a*, *r*, *s*), and 73 three times, twice for *q* (*supliquese*, *aquel*); the others stand once or twice, and 7 is one figure of a lost number. The clear copies do not settle a value for any, and key.tsv was not changed.
+
+On 1 May the cipher has *30.10*, the copy *Del 3 al 10* (contributor). Other telegrams of Canales and Peña from May to August 1879 are in cover words: [pena1879](../pena1879/NOTES.md).
+
+With them the folder has 296 of 297 cipher words read (99.7%).
+
+Words with a slip (in brackets what the numbers give):
+
+- 11686 p. 71: *violentamente* (violentameute), *hacia* (hadia), *victoria* (victo?ia), *corto* (uo?tm), *para* (pa?a), *sofocar* (ofoar), *revolucionario* (rev??nucionario), *columnas* (column?s), *direccion* (hireccion)
+- 11686 pp. 63-64: *batallon* (batnmu), *mixto* (?ixto), *operaciones* (operacines), *militares* (oilitares), *conseguirlos* (coeseguinlgs)
+- 11686 pp. 68-69: *no* (n?), *falta* (falt?), *de* (dn), *jefatura* (gefabura), *tiene* (tiee), *mover* (m?ver), *sobre* (ssabre), *escaces* (eq?ases), *segundo* (seguedo), *tienen* (tiengn), *al* (ah), *cuellar* (cuer), *campaña* (campa?a), *combinado* (comdinado)
+- 11686 pp. 88-89: *situacion* (sitacion), *gral* (gj?l), *retire* (retre), *hable* (habl), *en* (e), *ridiculo* (riiiculo), *alarmantes* (alarmanbxs), *victoria* (vicuoria), *trastornar* (t?asbornar), *c* (e), *faculte* (facu??lte)
+- 11686 p. 93: *sesion* (seaion), *extraordinaria* (exblraordinaria), *supliquese* (sxpli?uese), *juzgarlo* (juzgarla), *no* (ro), *muy* (m?y), *gobernador* (gobennador)
+- 11686 p. 100: *esa* (eaa), *interes* (intere?), *son* (smn)
+- 11686 p. 98: *urgentisimo* (urg?ntisimo), *peña* (pe?a), *salida* (sblida), *independencia* (ixdependencia)
+- 11686 p. 120: *gojon* (goj?n)
+- 11686 p. 134: *aislar* (aqslall), *victoria* (vicxoria)
+- 11686 p. 175: *gobernador* (gober?fdor), *gojon* (oojon), *presas* (press?), *salir* (salbr), *aquel* (a?uel), *rumbo* (rumto)
+
+The numbers and the clear copies were not compared with the scans in the review. No person has checked them.
 
 ## What they say
 

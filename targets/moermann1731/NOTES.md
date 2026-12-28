@@ -73,6 +73,8 @@ Required: at least 40 pairs, and the key above all 400 shuffled keys. The other 
 
 **Open:** 422⅓ (a woman, five places), 658 (four), 1007⅓ (two), 410 (a place, two), 1025, 526, 680, 452, 487 (one each). The fraction ⅓ was not seen in the older folders.
 
+**Values carried over on 28 December 2026.** 72 is *ss* (`moermann1725b`, PR #4510): *Massa*, 161 left. 386 *Buol* (the same) and 558 *frau* (`moermann1726d`, PR #4433) are no longer weak; they do not stand here. No count changes.
+
 ## Readings
 
 | Piece | Cipher words | Sure | Probable | Supplied | Open | Share sure |
