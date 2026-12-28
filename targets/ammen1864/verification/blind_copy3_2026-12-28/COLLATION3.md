@@ -70,8 +70,8 @@ Sept (47), to (65), Genl (85), Know / know (94), Cypher (105), and the null quie
 | 106 | me (doubted) | M (M / me / Mr) | M (M / m / Mr) | emended M.; B and C read M, both doubted; a hole in any case |
 | 71, 72, 73, 91, 99, 107 | | | | nulls (G, Odd, all, well, newer / never, are / are.): no effect on the count |
 
-In every unsettled place the three copies give the same word, or C gives the word B gives, and the grid and the print
-want that word: none of them changes the reading. They stay holes because two of the copies doubt a letter there.
+In every unsettled place the three copies give the same word (C adds a raised mark after the T. of token 3), or C
+gives the word B gives, and the grid and the print want that word: none of them changes the reading. They stay holes because two of the copies doubt a letter there.
 
 ## Heading, foot and docket (outside the count)
 
