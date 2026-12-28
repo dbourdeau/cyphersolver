@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "target": "obregon1914no65",
+  "title": "General Álvaro Obregón, Mexico City, to Venustiano Carranza, Córdoba, Veracruz, no. 65, a plan to give up the capital to Villa, 16 November 1914",
+  "documents": [
+    {
+      "id": "ahsedena-481-5-315-3-p155-157",
+      "read": "read",
+      "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.5/315, vol. 3, PDF pp. 155-157",
+      "date": "1914-11-16 (cipher sheet mistyped '16 Oct 1914')",
+      "year": 1914,
+      "country": "Mexico",
+      "route": "Mexico City -> Córdoba, Veracruz",
+      "places": {
+        "from": "Mexico City",
+        "to": "Córdoba, Veracruz"
+      },
+      "language": "Spanish",
+      "pages": 3,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Contemporary typed decipherment in the same volume (AHSEDENA exp. XI/481.5/315, vol. 3, PDF pp. 153-154, stamped 632-633) on letterhead 'Ejército Constitucionalista, Estado Mayor del Primer Jefe', dated 'De México, D.F. Nov. 16 de 1914' and addressed to Córdoba, Veracruz; discovered after independent ciphertext-only solution (pointed out by Brice Dudout)."
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Memórica México (AHSEDENA exp. XI/481.5/315, vol. 3, PDF pp. 155-157)",
+        "image_quality": "good"
+      },
+      "length": {
+        "tokens": 976,
+        "unit": "code groups",
+        "measured": true,
+        "file": "ciphertext.txt"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Four-alphabet homophonic two-digit numerical substitution (01-99; 74 distinct codes in use; four shifted a-z runs over 1-26, 27-52, 53-78, 79-100 starting at c, i, i, g), interleaved with clear Spanish",
+    "symbol_kind": "digits",
+    "distinct_symbols": 74,
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "diacritics": {
+      "used": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "none",
+    "sibling_key": "Same four-run shifted-alphabet family as carranza1915 and ahsedena1914 (not used during ciphertext-only recovery)."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "Contemporary 1914 decipherment in the same volume (AHSEDENA exp. XI/481.5/315, vol. 3, PDF pp. 153-154, stamped 632-633), and Daniel Bourdeau's ciphertext-only key recovery and draft reading of 23 December 2026 (research/hunt_2026-12-23/mexico/held.json). Obregón's Ocho mil kilómetros en campaña (1917), Barragán, and Fabela were not checked.",
+      "found": "after reading",
+      "used": false
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "first_date": "2026-12-28",
+    "last_date": "2026-12-29",
+    "human_role": "Target selection and quality standards; AI agent visually transcribed all 3 pages, recovered all 74 two-digit homophonic codes, and ran statistical and mechanical replay controls.",
+    "models": [
+      "Gemini (Antigravity)"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "Visually transcribed all 93 cipher runs (976 two-digit numbers, 74 distinct) from Memórica scans of exp. XI/481.5/315, vol. 3, PDF pp. 155-157.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "solver",
+      "technique": [
+        "crib testing",
+        "key-structure hypothesis"
+      ],
+      "what": "Recovered all 74/74 distinct two-digit codes (976/976 tokens = 100%) across all 4 homophonic alphabets.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "control",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "5,000-trial permutation null control (control.py) on es-modern 4-gram LM: real = -1.537481 vs null mean = -5.203731 (sd = 0.315639, z = +11.62, 0/5000 exceedances, p = 0.000200).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Mechanical replay (docs/_replay.py) reproduces all 93 runs with 0.0% unmarked differences.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verification",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Brice Dudout's independent review matched all 976/976 groups, identified the contemporary clear decipherment on PDF pp. 153-154 (stamped 632-633) confirming all 6 restorations and correcting the date to 16 November 1914, and noted Daniel Bourdeau's prior 23 December 2026 key recovery (research/hunt_2026-12-23/mexico/held.json). Visually verified pp. 153-154 against the Memórica PDF scans.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "All 74/74 distinct two-digit codes (976/976 tokens = 100%) recovered from ciphertext patterns and clear-Spanish context.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "All 976 cipher numbers (74 distinct) mapped and all cipher words read; 0.0% unmarked differences in replay.json.",
+    "first_break": false,
+    "verification": [
+      "statistical test",
+      "key confirms",
+      "contemporary decipherment",
+      "independent verification"
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-28",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): independent transcription from AHSEDENA Memórica scans (exp. XI/481.5/315 vol. 3 pp. 155-157), 74-code homophonic key recovery, reading, translation, control.py, and replay."
+      },
+      {
+        "who": "contemporary",
+        "role": "prior solution",
+        "date": "1914-11-16",
+        "note": "Contemporary typed decipherment in the same volume (AHSEDENA exp. XI/481.5/315, vol. 3, PDF pp. 153-154, stamped 632-633) on letterhead 'Ejército Constitucionalista, Estado Mayor del Primer Jefe'."
+      },
+      {
+        "who": "bourdeau",
+        "role": "prior solution",
+        "date": "2026-12-23",
+        "source": "research/hunt_2026-12-23/mexico/held.json",
+        "note": "Recovered the four-run homophonic key from the ciphertext and noted a draft reading on 23 December 2026."
+      },
+      {
+        "who": "dudout",
+        "role": "verification",
+        "date": "2026-12-28",
+        "note": "Independent 976/976 transcription check, identification of the contemporary clear text on PDF pp. 153-154 (stamped 632-633), date correction to 16 November 1914, and documentation of the 4-run shifted-alphabet key structure (with Claude agents, PR #4736 review)."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "ahsedena-481-5-315-3-p155-157",
+        "label": "16 Nov 1914, Gen. Álvaro Obregón to Venustiano Carranza, no. 65 (exp. XI/481.5/315, vol. 3, pp. 155-157)",
+        "transcription": "ciphertext.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "es",
+        "state": "read",
+        "cipher_words": 152,
+        "holes": 0,
+        "summary": "Gen. Álvaro Obregón urges Carranza not to abandon Mexico City immediately, proposing a 40-day phased withdrawal to Puebla while Obregón moves via Salina Cruz and Manzanillo to Guadalajara, predicting that once Villa, Zapata, and Ángeles occupy the capital their coalition will fracture politically and collapse."
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "provenance": "contributed",
+    "fraction_read_unit": "words",
+    "validation": {
+      "date": "2026-12-28",
+      "model": "Spanish 4-gram LM (es-modern)",
+      "file": "decryption.txt",
+      "tokens": 976,
+      "types": 74,
+      "tokens_per_type": 13.189,
+      "score": -1.537481,
+      "nulls": {
+        "shuffled_74_codes": {
+          "n": 5000,
+          "mean": -5.203731,
+          "sd": 0.315639,
+          "max": -4.011267,
+          "z": 11.62,
+          "p": 0.0002
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000-trial random permutation of the 74 mapped codes in key.tsv (control.py): z = +11.62, 0/5000 exceedances, p = 0.000200."
+    }
+  }
+}
