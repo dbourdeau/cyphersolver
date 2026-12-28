@@ -1,0 +1,86 @@
+# nawab10796: two Persian legation telegrams from Berlin in Mahmud Miftah al-Mulk's code book
+
+Status: read in part. Telegram no. 338 of 9 June 1918 (document b) and the telegram of 4 February 1916 (document a,
+catalogue 10796). Both were sent by Hussein Kuli Khan Nawab, Persian minister in Berlin, and passed through the
+German Foreign Office, which kept copies (PAAA, RZ 201). Readings in `reading_a.md` and `reading_b.md`.
+
+## What they say
+
+**1916 (a).** Hussein Kuli Khan writes, by way of the Persian legation in Bucharest, to correct reports about Germany
+that Tehran had believed. The rumour of [...] is a lie; prices are no higher than in the other countries at war; the
+people are calm; recruiting ended some time ago; Monte[negro] has just surrendered (it capitulated in January 1916);
+the long Russian attack on the Austrian frontier failed; the Ottoman troops at the Straits are free to reinforce other
+armies. It is signed "Husseinkuli, Berlin, fourth of February, number five".
+
+**1918 (b).** The Persian government explains why it is careful with Bravin, the Soviet envoy who had come to Tehran.
+The Russian troops at Qazvin and the Russian colonel in Tehran oppose him and obey Etter, the old Tsarist minister.
+The Russian consuls in the provinces are with Etter. The British have brought troops to Hamadan and Qazvin. To
+disown Etter would make trouble for the government and might be dangerous for Bravin himself. Even so the government
+gave Bravin a house and guards and let him raise the red flag, and he is content. Persia wants sincere, friendly
+relations with the Soviet government; the Bolsheviks should take its constraints into account and not press it.
+Details by courier. It was sent for Assad Khan, the Persian charge d'affaires in Petrograd, through Berlin and Moscow.
+It agrees with what is known of Bravin's mission: the Persian government was slow to recognise him formally, and
+the British worked against him (Encyclopaedia Iranica, "Russia ii"; the Tabriz study of his mission in Persian).
+
+## The system
+
+The code book is *Nasikh al-rumuz va ramz-i Mahmudi* by Mirza Mahmud Khan Miftah al-Mulk, cipher secretary of the
+Persian Foreign Ministry (printed Tehran 1881 and 1901; both in full view at HathiTrust; the 1901 copy,
+njp.32101077104311, was used: book page = viewer seq - 24). It lists about 13,800 words and phrases in alphabetical
+order, each against a group of three different letters out of 25 Persian letters, the groups also in alphabetical
+order (اضک, اضل, اضم ...). His *Kashf al-asrar-e Naseri* (1895, Google Books ExFLQI7KtvEC) pp. 7-14 shows how the
+groups go on the wire: each Persian letter is given a Latin letter by a table agreed between the two ends. In these
+telegrams the clerk wrote each group left to right, so the Latin trigraph must be turned round before the table is
+applied. W is not used. The table differs between the two telegrams (key.tsv, part 1).
+
+A British report of 1916 says the Indian Government borrowed a copy of "Nasikhurramuz" from a provincial official to
+read Persian telegrams (Qatar Digital Library, IOR file 3360/1916 pt 1, f. 307r). The book was no secret; the
+letter table was.
+
+## How it was read
+
+1. Telegram 338 is in 15-letter groups. Cut in threes from each group start, it has 91 repeated pairs of trigraphs;
+   cut one or two letters later, 14 and 19. Inside a trigraph a letter repeats in 1% of cases (11% by chance). This is
+   the shape of the book's groups.
+2. A hill climb over the 25! letter tables scored each decoded group by a model of where Persian words fall in the
+   book's alphabetical order (word frequencies placed between code values read on the pages). Telegram 338: best
+   score 276 with groups turned round, 111 as written; letters shuffled within each position, 17 or less. 1916: 156
+   against 74.
+3. Every group used was then looked up on the page images (239 values, key.tsv part 2). Four words had been
+   predicted from context in 338 before their pages were opened; all four were where the key put them.
+4. Replay: `docs/_replay.py` reproduces both readings, every difference marked.
+
+## Who and what made it
+
+William L. L. Williams V asked for Mahmud Miftah al-Mulk's code books to be found and directed the work. Anthropic
+Claude (claude-opus-5-6) found the scans, ran the statistics and the solver, looked up the code values on the page
+images, compared telegram 338 with PAAA image 196, and wrote the readings and translations. No person has yet read
+the Persian against the images. The translation is the model's; a reader of Qajar Persian should check it.
+
+## Transcription doubts
+
+- 338, line 28, first letter (MAX) - read: M; checked: image 196 enlarged; the project transcription had "?". Gives
+  تهیه "prepared".
+- 338, line 10, first letter (?SO) - left unread; checked: image; the letter is in the binding.
+- 338, lines 3, 4, 19 (14 letters) and 12 (16 letters) - read: as typed; checked: image; the clerk dropped or added
+  a letter, so the groups after it in the line are out of step (left as holes).
+- 338, line 1 EQE (for EQH, "او"), line 20 UNF (for JNF, "بر"), line 24 JNE FQH (for JNF EQH), line 26 JOF (for JNF)
+  - read: as typed; checked: image, decode; typing slips in the name Bravin, put right in [ ] in the reading.
+- 1916, all lines - not checked by eye: the letters come from the WWI Cipher Repository's copy of PAAA RZ 201/1755
+  images 238-241. The decode is consistent throughout except where noted as holes.
+
+## Code values in doubt
+
+- عقغ (1916 line 21) - the page crop reads کال; the sense wants کمال "complete". Marked [?کمال].
+- دضل (1916 line 7) - read ثا; the sense wants تا "until". Marked [?ثا].
+- ریص (1916 line 1, "governor") and EXB (1916 line 26, دد) - do not fit; marked doubtful.
+
+## Remaining gaps
+
+- 338 lines 3, 4, 10, 12, 19: out of step after a dropped or added letter. Blocker: workable (try each position of
+  the slip).
+- 29 groups have no value (not valid codes, or not found): see `#` in the decryptions. Blocker: workable; some may be
+  in the 1881 edition, which may differ.
+- 1916 transcription not compared with the PAAA images by eye. Blocker: workable.
+- Not read: telegrams 354, 368/369 and 1235 of June-July 1918 (same sender, same form) and catalogue 12072 (1921).
+  The solver gives no clear table for them; they may use a different table per telegram and are short.
