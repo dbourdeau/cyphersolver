@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "swet1921",
-  "title": "SWET, Berlin and Moscow, April–August 1921 · 116 dispatches under the Russian table (669 and Polish copies)",
+  "title": "SWET, Berlin and Moscow, April–August 1921 · 117 dispatches under the Russian table (669 and Polish copies)",
   "documents": [
     {
       "id": "638",
@@ -2843,7 +2843,7 @@
     },
     {
       "id": "404",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "NARA RG 59, 861.00 · M316-042-0880",
       "date": "19 May 1921",
       "year": 1921,
@@ -2858,7 +2858,7 @@
         "partial": false
       },
       "length": {
-        "tokens": 141,
+        "tokens": 142,
         "unit": "code groups",
         "measured": true,
         "file": "texts/404/cipher.txt"
@@ -3830,6 +3830,39 @@
         "from": "Berlin",
         "to": "Moscow"
       }
+    },
+    {
+      "id": "424",
+      "read": "read",
+      "shelfmark": "NARA RG 59, 861.00 · M316-042-0958 (upper telegram)",
+      "date": "27 May 1921",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin to Moscow",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 113,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/424/cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "good",
+        "source": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0958.jpg",
+        "notes": "113 body fields after opener 42008, excluding four service counters (00025, 00050, 00075, 00100; the 00100 counter stands after body group 95 rather than 100, while both length indicators confirm 542 payload digits + 3 fill = 545 digits = 113 body groups). Verified group-by-group against M316-042-0958.jpg (114/114 non-marker groups, 570/570 digits confirmed in an internal blind re-transcription)."
+      },
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      }
     }
   ],
   "system": {
@@ -3863,7 +3896,7 @@
     "attack": "ciphertext-only",
     "prior_solution": {
       "exists": "unknown",
-      "where": "No matching continuous text identified. British HW 12, US RG 457 NR 1894 and Soviet office files in AVP RF and RGASPI remain unchecked at document level. See PRIOR_ART.md.",
+      "where": "No matching continuous text identified in printed editions. For no. 424, an earlier or simultaneous proposed partial reading by George Lasry dated 27 December 2026 on ww1ciphers.com was found during prior-art checking after our reading was completed and was not used (credited under prior solution). British HW 12, US RG 457 NR 1894 and Soviet office files in AVP RF and RGASPI remain unchecked at document level. See PRIOR_ART.md.",
       "used": false
     },
     "inputs": [
@@ -3872,13 +3905,13 @@
       "cleartext context",
       "crib"
     ],
-    "human_role": "Craig Vander Galien reviewed the earlier edition. The additional reading of 458 and the 24 December 2026 scan/second-copy updates (prepared with Google Gemini and Anthropic Claude) have had internal model review only; human review of the December 2026 updates is pending. Nos. 621, 619, 676 and 322 have a single model reader of the Russian and no human reader. No. 590 was submitted by David Oranchak, worked with Claude; no human reader of the Russian is recorded.",
+    "human_role": "Craig Vander Galien reviewed the first edition only. His review does not cover no. 458, the 24 December 2026 scan/second-copy updates (prepared with Google Gemini and Anthropic Claude), or the 27 December 2026 re-reads of nos. 404, 192 and 590 and addition of no. 424 (prepared with Google Gemini 4 Neon; internal adversarial review: Google Gemini 4 Carbon), all of which have had internal model review only and no human review. Nos. 621, 619, 676 and 322 have a single model reader of the Russian and no human reader. No. 590 was submitted by David Oranchak, worked with Claude; no human reader of the Russian is recorded.",
     "models": [
       "OpenAI Codex",
       "Google Gemini",
       "Anthropic Claude"
     ],
-    "last_date": "2026-12-24"
+    "last_date": "2026-12-27"
   },
   "solution": [
     {
@@ -4103,6 +4136,12 @@
       "kind": "transcription",
       "result": "worked",
       "what": "Native scan and parallel-copy collation across 25 wires (97 changed or added groups, citing second Polish receptions including CAW I.301.8.660/2 p. 16 for no. 667, 660/1 p. 117 for no. 689, 660/3 p. 54 for no. 630, 660/3 p. 52 for no. 649a, and 663/2 p. 66 / 660/4 pp. 82-83 for no. 308; table key.tsv unchanged). Counted dispatches rise from 5,871/7,698 (76.3%) to 6,034/7,698 (78.4%, 1,664 holes); nine wires now reach read state (207, 305, 327, 346, 372, 411, 449, 554, 726). English translations updated across all 25 edited wires; prepared with Google Gemini and Anthropic Claude (internal model review only; human review of the December 2026 updates is pending)."
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "transcription",
+      "what": "Pure single-sheet scan re-reads of nos. 404 (M316-042-0880: f12=30130, f24=08319, f26=25637, D15 dropping duplicate 11200 alerted by parallel copy M316-042-0871; 39/75 -> 72/75, promoted to read, correcting two wrong published phrases), 192 (CAW 660/1 p. 62: f21=81519, f42=61889; 24/38 -> 25/38), and 590 (native PDF image extract of CAW 660/3 p. 95: f27, f53, f68, f82, f117; 43/67 -> 48/67 primary, with parallel copy M316-043-1092 recorded in copies.json and alternatives.tsv as a marked parallel reading 54/67 outside primary counts), plus addition of no. 424 (texts/424/, M316-042-0958 upper telegram read with unchanged key.tsv and order 057b, exchanging the last two of three trailing columns of João Costa's order 057 from targets/swet1921no557, PR #4334; 54/56 literal = 96.43% with RGVA Fond 31863-attested Spotekzak under the sure-word and editorial е/ё/э rules, or 53/56 = 94.64% if bracketed; mean 0.818611, 0/999 shuffles across all 254 orders, max -1.194820; sealed reserve files and pool.tsv left untouched). Counted total 6127/7754 (79.02%, +93 over 6034/7698) across 110 counted / 117 total dispatches; whole-body ru_validate.py rerun (32885 pairs, score -2.537, verdict pass).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -4162,6 +4201,22 @@
         "date": "2026-12-21",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/3005",
         "note": "No. 590 (catalogue 6254): transcription, the match with the SWET table, order 090b, reading and translation, with Claude Opus 5.5. The table and order 090 are Craig Vander Galien's."
+      },
+      {
+        "who": "joaocpst-code",
+        "role": "key or decipherment used",
+        "covers": "no. 424",
+        "date": "2026-12-26",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/4334",
+        "note": "23-column SWET order 057 recovered by João Costa in targets/swet1921no557 (PR #4334); exchanging the last two of its three trailing columns (22 and 18 -> 18 and 22, order 057b) reads no. 424 (outside pool.tsv)."
+      },
+      {
+        "who": "lasry",
+        "role": "prior solution",
+        "covers": "no. 424",
+        "date": "2026-12-27",
+        "source": "https://www.ww1ciphers.com/message/nara-rg59-m316-r42-0958-1-unidentified",
+        "note": "Earlier or simultaneous proposed partial reading of no. 424 dated 27 December 2026 on ww1ciphers.com, found during prior-art checking after our reading was completed and not used."
       }
     ],
     "texts": [
@@ -4639,8 +4694,8 @@
         "clear_markup": "⟨⟩",
         "summary": "Entry permits for Krestinsky and others.",
         "cipher_words": 38,
-        "holes": 14,
-        "read_share": 0.631579,
+        "holes": 13,
+        "read_share": 0.657895,
         "note": "Order 067. Estimated divisions. Bracketed repairs and doubtful words count as holes. Bare gaps have unknown extent."
       },
       {
@@ -6484,7 +6539,7 @@
         },
         "label": "No. 404? · 19 May 1921 · catalogue 669",
         "language": "ru",
-        "state": "read in part",
+        "state": "read",
         "transcription": "texts/404/cipher.txt",
         "decryption": [
           "texts/404/literal.txt",
@@ -6495,8 +6550,8 @@
         "clear_markup": "⟨⟩",
         "summary": "German steamers and arrangements in Petrograd harbour.",
         "cipher_words": 75,
-        "holes": 36,
-        "read_share": 0.52,
+        "holes": 3,
+        "read_share": 0.96,
         "note": "Order 084. Estimated divisions. Bracketed repairs and doubtful words count as holes. Bare gaps have unknown extent."
       },
       {
@@ -7263,50 +7318,69 @@
         "clear_markup": "⟨⟩",
         "summary": "A question for the Dashnaks about a Central Committee delegation to Riga, Kopp's reports on Wiedenfeld, and visas for fur traders.",
         "cipher_words": 67,
-        "holes": 24,
-        "read_share": 0.641791,
-        "note": "Only words given in full by the typed digits count. Oranchak's page counts 45 of 67; here Цека and Литвинову are also holes, because the pair beside each word (a quotation mark) has a masked digit.",
+        "holes": 19,
+        "read_share": 0.716418,
+        "note": "Pure single-sheet count on CAW I.301.8.660/3 p. 95 is 48/67 (five previously masked groups read from native PDF image extraction: f27, f53, f68, f82, f117). Five further damaged/overstruck groups filled from parallel US reception M316-043-1092 (54/67) are recorded only as a marked parallel reading in copies.json and alternatives.tsv, outside the primary count.",
         "reading_review": {
           "grade": "B",
           "by": "PR review of #3005 (AI agent, for the maintainers); not a person",
           "date": "2026-12-21",
           "note": "Connected Russian throughout: the Dashnaks' question about the Tseka delegation to Riga, Kopp's nos. 561 and 573 on Wiedenfeld, visas for the fur traders. Decode rebuilt from the issue's groups with key.tsv unchanged; 43/67 words literal, 24 holes, one word (выенымара) unread. Groups compared with the page image."
         }
+      },
+      {
+        "doc": "424",
+        "label": "No. 424 · 27 May 1921 · catalogue 669",
+        "language": "ru",
+        "state": "read",
+        "transcription": "texts/424/cipher.txt",
+        "decryption": [
+          "texts/424/literal.txt",
+          "texts/424/pairs.tsv"
+        ],
+        "reading": "texts/424/ru.txt",
+        "translation": "texts/424/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Stomonyakov (Nr 105a) reports to Lezhava (Spotekzak) four shipments totaling 1,750 six-power binoculars aboard steamers Thorsten, Viktoria, Hagen, and Hentsch.",
+        "cipher_words": 56,
+        "holes": 2,
+        "read_share": 0.964286,
+        "note": "Order 057b (width 23, fill 3: João Costa's order 057 from targets/swet1921no557, PR #4334, with the last two of its three trailing columns exchanged from 22, 18, 8 to 18, 22, 8; outside pool.tsv) applied to M316-042-0958 with unchanged key.tsv. 54/56 literal words (96.43%, 2 holes: [?шестикратного], [?двести]; [?:] is non-word punctuation). Спотэкзак (Special Department for Urgent Orders, NKVT; attested verbatim in the 1991 RGVA Fond 31863 archive guide, which dates formal reorganisation to 1922) counts as literal under README.md's sure-word rule (key gives спотекзак with nothing supplied) and NOTES.md's editorial е/ё/э rule; 53/56 (94.64%) if bracketed. Earlier or simultaneous proposed partial reading by George Lasry (27 Dec 2026, ww1ciphers.com) was found after completion and not used."
       }
     ],
-    "fraction_read": 0.78384,
+    "fraction_read": 0.790173,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "6034/7698 estimated cipher words over the 109 bodies read or read in part. The seven decoded, not read (181, 269, 446, 0120, 240, 241, 278 of 21 April) are not counted. Every doubtful or supplied word counts as a hole. Excludes clear matter, punctuation and duplicate receptions. See division.txt and NOTES.",
+    "fraction_read_source": "6127/7754 estimated cipher words over the 110 bodies read or read in part. The seven decoded, not read (181, 269, 446, 0120, 240, 241, 278 of 21 April) are not counted. Every doubtful or supplied word counts as a hole. Excludes clear matter, punctuation and duplicate receptions. See division.txt and NOTES.",
     "validation": {
-      "date": "2026-12-24",
+      "date": "2026-12-27",
       "model": "ru-caw",
       "file": "validation.tsv",
-      "tokens": 32618,
+      "tokens": 32885,
       "types": 96,
-      "tokens_per_type": 339.77,
-      "score": -2.541,
+      "tokens_per_type": 342.55,
+      "score": -2.537,
       "nulls": {
         "random keys": {
           "n": 200,
-          "mean": -4.878,
+          "mean": -4.881,
           "sd": 0.114,
-          "max": -4.596,
-          "z": 20.4,
+          "max": -4.599,
+          "z": 20.5,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -4.126,
-          "sd": 0.004,
-          "max": -4.12,
-          "z": 378.1,
+          "mean": -4.133,
+          "sd": 0.007,
+          "max": -4.124,
+          "z": 234.0,
           "p": 0.1429
         }
       },
-      "power": -3.387,
+      "power": -3.484,
       "verdict": "pass",
-      "notes": "claimed per-occurrence score -2.541; polyphony 0.0; 2421 unread tokens left out; annealer on the real text from random keys reached -3.387"
+      "notes": "claimed per-occurrence score -2.537; polyphony 0.0; 2426 unread tokens left out; annealer on the real text from random keys reached -3.484"
     },
     "gaps": [
       {
@@ -7387,7 +7461,12 @@
       {
         "item": "590, masked and repaired words",
         "blocker": "illegible",
-        "detail": "One group is lost (six typed dots) and several figures are overstruck; 23 words need a masked or corrected digit, and выенымара, the subject of просит, is not read. No second reception is known."
+        "detail": "One group is lost (six typed dots) and four groups are overstruck on CAW 660/3 p. 95; 19 words remain holes in the pure single-sheet primary count (48/67). Parallel US reception M316-043-1092 fills those five damaged groups as a marked parallel reading in copies.json and alternatives.tsv (54/67, outside primary counts); выенымара remains unread."
+      },
+      {
+        "item": "424, two open words",
+        "blocker": "illegible",
+        "detail": "Two words remain open on M316-042-0958 (54/56 literal): [?шестикратного] has a single-digit slip replacing ш (74) with quotation mark (84) at body group 69 d5 (99428, scan-verified), and [?двести] reflects a sender dinome slip doubling т (двестти, pair 151 = 29 = ти after 85 = ст, body groups 38 and 57 scan-verified). Open cell 61 yields non-word punctuation [?:]. Spotekzak (Спотэкзак, pairs 8–14, all 14 digits clear on the scan) counts as literal under the sure-word and editorial е/ё/э rules (verbatim attested in the 1991 RGVA Fond 31863 archive guide, which dates formal NKVT reorganisation to 1922; 53/56 = 94.64% if bracketed). No second reception is known."
       }
     ],
     "notes": ""
