@@ -100,7 +100,8 @@ def blind3():
     return runs, dropped
 
 
-def align(a, b, m1, m2):
+def align(a, b, m1, m2, pairs=None):
+    pairs = PAIRS if pairs is None else pairs
     n, m = len(a), len(b)
     INF = 1e9
     D = [[INF] * (m + 1) for _ in range(n + 1)]
@@ -115,7 +116,7 @@ def align(a, b, m1, m2):
                 cost = min(m1(a[i], x) for x in b[j][1])
                 if c + cost < D[i + 1][j + 1]:
                     D[i + 1][j + 1], P[i + 1][j + 1] = c + cost, ('1', i, (j,))
-            if i < n and j + 1 < m and (b[j][0], b[j + 1][0]) in PAIRS:
+            if i < n and j + 1 < m and (b[j][0], b[j + 1][0]) in pairs:
                 cost = m2(a[i], b[j][0] + '+' + b[j + 1][0])
                 if c + cost < D[i + 1][j + 2]:
                     D[i + 1][j + 2], P[i + 1][j + 2] = c + cost, ('2', i, (j, j + 1))
@@ -142,8 +143,9 @@ def unit_of(step, b):
     return '+'.join(b[j][0] for j in step[2])
 
 
-def build3(A):
-    B, dropped = blind3()
+def build3(A, BD=None, pairs=None):
+    """Align a copy with copy 1 and test its mapping; BD = (runs, dropped) of another copy (collate4.py)."""
+    B, dropped = blind3() if BD is None else BD
     best = {}
     for r in WORDS:
         if len(A[r]) == len(B[r]):
@@ -154,7 +156,7 @@ def build3(A):
         maj = {u: c.most_common(1)[0][0] for u, c in best.items()}
         m1 = lambda s, x: 0.0 if maj.get(x) == s else 1.0
         m2 = lambda s, u: 0.2 if comp.get(u) == s else 0.9
-        AL = {r: align(A[r], B[r], m1, m2) for r in WORDS}
+        AL = {r: align(A[r], B[r], m1, m2, pairs) for r in WORDS}
         nb, nc = {}, {}
         for r, st in AL.items():
             for k, s in enumerate(st):
@@ -205,6 +207,56 @@ def k(o):
     return KEY.get(o, '?') if o else '-'
 
 
+def reading2(g2, A, r, i):
+    """Copy 2 at a place: (value, doubted, note)."""
+    p = g2['places'].get((r, i))
+    if not p or p['unit'] is None:
+        return None, True, 'missing'
+    u = p['unit']
+    cu = g2['confirms'].get(u) if u in g2['unit_to'] else None
+    doubt = p['doubt']
+    note = u
+    if cu is None:
+        return None, False, f'{u} (merge ' + '/'.join(k(x) for x in g2['unit_to'].get(u, {})) + ')'
+    if p['amb']:
+        return cu, True, f'{u}={k(cu)}, next to the extra sign of copy 2'
+    o = A[r][i]
+    if cu != o:   # the pair at issue: copy 2's "maybe same" notes
+        labs = set(u.split('+'))
+        fam = set().union(*[f for f in c2.MAYBE_SAME if labs & f]) if any(labs & f for f in c2.MAYBE_SAME) else set()
+        rivals = {x for x in g2['unit_to'] if set(x.split('+')) & fam and x != u}
+        if any(g2['confirms'].get(x) == o for x in rivals):
+            doubt = True
+            note += ' ("maybe same" pair at issue)'
+    return cu, doubt, note + ('' if not p['doubt'] else ' ?')
+
+def reading3(g3, A, r, i):
+    """A leave-one-out copy (3, or 4 in collate4.py) at a place: (value, doubted, note)."""
+    p = g3['places'].get((r, i))
+    if not p or p['unit'] is None:
+        return None, True, 'missing'
+    u = p['unit']
+    cu = g3['confirms'].get(u) if u in g3['unit_to'] else None
+    if u not in g3['unit_to']:
+        return None, True, f'{u} (no undoubted place elsewhere: no value)' + (' ?' if p['doubt'] else '')
+    if cu is None:
+        return None, True, f'{u} (merge ' + '/'.join(k(x) for x in g3['unit_to'][u]) + ')'
+    # leave one out: the value of the unit comes from its other undoubted places, not from this one
+    c = Counter(g3['unit_to'][u])
+    if not p['amb'] and not p['doubt'] and (r, i) not in FIRST_DOUBT:
+        c[A[r][i]] -= 1
+    c = +c
+    top = c.most_common(2)
+    if not top:
+        return None, True, f'{u} (no other undoubted place: no value)' + (' ?' if p['doubt'] else '')
+    if len(top) > 1 and top[0][1] == top[1][1]:
+        return None, True, f'{u} (other places tie ' + ', '.join(f'{k(o)} x{n}' for o, n in top) + ': no value)'
+    cu = top[0][0]
+    if p['amb']:
+        return cu, True, f'{u}={k(cu)}, next to a sign one copy lacks'
+    return cu, p['doubt'], u + ('?' if p['doubt'] else '')
+
+
 def main():
     g2 = c2.build()
     A = g2['A']
@@ -230,53 +282,6 @@ def main():
        '; '.join(f'{r} {g2["B"][r][s[2][0]][3]} {g2["B"][r][s[2][0]][0]}'
                  for r, st in g2['AL'].items() for s in st if s[0] == 'extra_blind'))
 
-    def reading2(r, i):
-        p = g2['places'].get((r, i))
-        if not p or p['unit'] is None:
-            return None, True, 'missing'
-        u = p['unit']
-        cu = g2['confirms'].get(u) if u in g2['unit_to'] else None
-        doubt = p['doubt']
-        note = u
-        if cu is None:
-            return None, False, f'{u} (merge ' + '/'.join(k(x) for x in g2['unit_to'].get(u, {})) + ')'
-        if p['amb']:
-            return cu, True, f'{u}={k(cu)}, next to the extra sign of copy 2'
-        o = A[r][i]
-        if cu != o:   # the pair at issue: copy 2's "maybe same" notes
-            labs = set(u.split('+'))
-            fam = set().union(*[f for f in c2.MAYBE_SAME if labs & f]) if any(labs & f for f in c2.MAYBE_SAME) else set()
-            rivals = {x for x in g2['unit_to'] if set(x.split('+')) & fam and x != u}
-            if any(g2['confirms'].get(x) == o for x in rivals):
-                doubt = True
-                note += ' ("maybe same" pair at issue)'
-        return cu, doubt, note + ('' if not p['doubt'] else ' ?')
-
-    def reading3(r, i):
-        p = g3['places'].get((r, i))
-        if not p or p['unit'] is None:
-            return None, True, 'missing'
-        u = p['unit']
-        cu = g3['confirms'].get(u) if u in g3['unit_to'] else None
-        if u not in g3['unit_to']:
-            return None, True, f'{u} (no undoubted place elsewhere: no value)' + (' ?' if p['doubt'] else '')
-        if cu is None:
-            return None, True, f'{u} (merge ' + '/'.join(k(x) for x in g3['unit_to'][u]) + ')'
-        # leave one out: the value of the unit comes from its other undoubted places, not from this one
-        c = Counter(g3['unit_to'][u])
-        if not p['amb'] and not p['doubt'] and (r, i) not in FIRST_DOUBT:
-            c[A[r][i]] -= 1
-        c = +c
-        top = c.most_common(2)
-        if not top:
-            return None, True, f'{u} (no other undoubted place: no value)' + (' ?' if p['doubt'] else '')
-        if len(top) > 1 and top[0][1] == top[1][1]:
-            return None, True, f'{u} (other places tie ' + ', '.join(f'{k(o)} x{n}' for o, n in top) + ': no value)'
-        cu = top[0][0]
-        if p['amb']:
-            return cu, True, f'{u}={k(cu)}, next to a sign one copy lacks'
-        return cu, p['doubt'], u + ('?' if p['doubt'] else '')
-
     stats = Counter()
     counts = defaultdict(lambda: [0, 0, 0, 0])   # doc -> words, sure 2 copies (25 Dec), sure now, read first count
     g2sure = {}
@@ -297,8 +302,8 @@ def main():
                 o = A[r][i]
                 need = NEED.get((r, i), o)
                 d1 = (r, i) in FIRST_DOUBT
-                v2, d2, n2 = reading2(r, i)
-                v3, d3, n3 = reading3(r, i)
+                v2, d2, n2 = reading2(g2, A, r, i)
+                v3, d3, n3 = reading3(g3, A, r, i)
                 txt3 += k(v3) if v3 else '_'
                 if not d1 and not d2 and v2 == o:
                     if v3 == o and not d3:

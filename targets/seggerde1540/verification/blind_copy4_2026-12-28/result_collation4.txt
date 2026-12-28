@@ -1,0 +1,171 @@
+# result of collate4.py (seggerde1540, four-way collation, 28 Dec 2026)
+
+## Copy 4 mapping test (unambiguous places): its unit -> our signs (count)
+  S3         -> Qe=e x29   [ok]
+  S20        -> En=n x24   [ok]
+  S13        -> 9=t x17   [ok]
+  S7         -> ell=i x16   [ok]
+  S8         -> 5=s x14   [ok]
+  S6         -> 4=a x12   [ok]
+  S17+S18    -> Hg=g x10   [ok]
+  S9         -> 2=r x10   [ok]
+  S12        -> th=h x9   [ok]
+  S16        -> sig=f x9   [ok]
+  S25        -> Cb=b x8   [ok]
+  S15        -> Fo=o x7   [ok]
+  S4         -> phi=m x6, beta=l x1   [ok, with differences]
+  S19        -> beta=l x6   [ok]
+  S2         -> pi=d x6   [ok]
+  S22        -> Qe=e x6   [ok]
+  S5         -> Kk=k x4, th=h x1   [ok, with differences]
+  S11        -> 7=c x4   [ok]
+  S27        -> 3=u x4   [ok]
+  S30        -> Delta=v x4   [ok]
+  S10        -> 7=c x3   [ok]
+  S17        -> 2=r x2   [ok]
+  S26        -> 3=u x2   [ok]
+  S23        -> 4=a x1   [ok]
+  S24        -> xi=w x1   [ok]
+  S29        -> xi=w x1   [ok]
+  S32        -> Delta=v x1   [ok]
+  S33+S18    -> Hz=z x1   [ok]
+  S35        -> En=n x1   [ok]
+
+## Our signs -> copy 4 units (count)
+  4      (a) -> S6 x12, S23 x1
+  Cb     (b) -> S25 x8
+  7      (c) -> S11 x4, S10 x3
+  pi     (d) -> S2 x6
+  Qe     (e) -> S3 x29, S22 x6
+  sig    (f) -> S16 x9
+  Hg     (g) -> S17+S18 x10
+  th     (h) -> S12 x9, S5 x1
+  ell    (i) -> S7 x16
+  Kk     (k) -> S5 x4
+  beta   (l) -> S19 x6, S4 x1
+  phi    (m) -> S4 x6
+  En     (n) -> S20 x24, S35 x1
+  Fo     (o) -> S15 x7
+  2      (r) -> S9 x10, S17 x2
+  5      (s) -> S8 x14
+  9      (t) -> S13 x17
+  3      (u) -> S27 x4, S26 x2
+  Delta  (v) -> S30 x4, S32 x1
+  xi     (w) -> S24 x1, S29 x1
+  Hz     (z) -> S33+S18 x1
+
+## Copy 4 signs with no sign of ours (extra)
+
+## Copy 4 not signs (dropped): S1, S21
+  M1 35/13 S1
+  M2 35/14 S21
+  M2 35/14 S21
+
+## Copy 4 units with no undoubted unambiguous place (no value by leave one out): 
+
+## Places that are not agree4 (copy 1 / copy 2 / copy 3 / copy 4 -> class)
+  R11 widerabgreiffung sign 1: copy 1 xi=w; copy 2 S5 (merge w/h/k); copy 3 S23 (no other undoubted place: no value); copy 4 S24 (no other undoubted place: no value) -> unsettled   [three copies: unsettled]
+  R11 widerabgreiffung sign 6: copy 1 4=a; copy 2 S7=a, next to the extra sign of copy 2; copy 3 S6; copy 4 S6 -> settled, value 4=a   [three copies: settled]
+  R11 widerabgreiffung sign 7: copy 1 Cb=b; copy 2 S19=b, next to the extra sign of copy 2; copy 3 S24; copy 4 S25 -> settled, value Cb=b   [three copies: settled]
+  R11 widerabgreiffung sign 9: copy 1 2=r; copy 2 S10; copy 3 S15; copy 4 S17 -> agree12, value 2=r   [three copies: settled]
+  R11 widerabgreiffung sign 15: copy 1 En=n; copy 2 S11; copy 3 S17+S10?; copy 4 S20 -> agree12, value En=n   [three copies: settled]
+  R11 bur[g]er sign 3: copy 1 2=r (doubted); copy 2 S10; copy 3 S9; copy 4 S9 -> settled, value 2=r   [three copies: settled]
+  R11 bur[g]er sign 4: copy 1 2=r (doubted); copy 2 S10+S17 ?; copy 3 S15+S20 (no undoubted place elsewhere: no value) ?; copy 4 S17+S18 -> unsettled   [three copies: unsettled]
+  R11 bur[g]er sign 6: copy 1 2=r; copy 2 S10 ?; copy 3 S9; copy 4 S9 -> settled, value 2=r   [three copies: settled]
+  R12 holen sign 1: copy 1 th=h; copy 2 S5 (merge w/h/k); copy 3 S14; copy 4 S5 -> unsettled   [three copies: unsettled]
+  R12 holen sign 3: copy 1 beta=l; copy 2 S4; copy 3 S26; copy 4 S4 -> settled, value phi=m (the word needs beta=l)   [three copies: settled]
+  R12 holen sign 5: copy 1 En=n; copy 2 S11; copy 3 S18+S10?; copy 4 S20 -> agree12, value En=n   [three copies: settled]
+  R12 gar sign 1: copy 1 Hg=g; copy 2 S10; copy 3 S15 (other places tie r x1, g x1: no value); copy 4 S17+S18 -> settled, value Hg=g   [three copies: unsettled]
+  R12 wenig sign 1: copy 1 xi=w; copy 2 S5 (merge w/h/k); copy 3 S5?; copy 4 S29 (no other undoubted place: no value) -> unsettled   [three copies: unsettled]
+  R12 wenig sign 5: copy 1 Hg=g; copy 2 S10+S17; copy 3 S15+S20 (no undoubted place elsewhere: no value) ?; copy 4 S17+S18 -> agree12, value Hg=g   [three copies: settled]
+  R13 im sign 2: copy 1 phi=m; copy 2 S4; copy 3 S19 (no undoubted place elsewhere: no value) ?; copy 4 S4 -> agree12, value phi=m   [three copies: settled]
+  R13 furstentumb sign 3: copy 1 2=r; copy 2 S10; copy 3 S9; copy 4 S9? -> agree12, value 2=r   [three copies: settled]
+  R13 furstentumb sign 9: copy 1 3=u; copy 2 S9 ("maybe same" pair at issue) ?; copy 3 S8; copy 4 S27 -> settled, value 3=u   [three copies: unsettled]
+  R13 furstentumb sign 11: copy 1 Cb=b; copy 2 S19; copy 3 S24?; copy 4 S25 -> agree12, value Cb=b   [three copies: settled]
+  R13 betretten sign 1: copy 1 Cb=b; copy 2 S19 ?; copy 3 S7?; copy 4 S25 -> settled, value Cb=b   [three copies: unsettled]
+  R13 betretten sign 9: copy 1 En=n; copy 2 S11; copy 3 S28 (no other undoubted place: no value); copy 4 S20? -> agree12, value En=n   [three copies: settled]
+  R14 knecht sign 1: copy 1 Kk=k; copy 2 S5 (merge w/h/k); copy 3 S5; copy 4 S5 -> settled, value Kk=k   [three copies: settled]
+  R14 knecht sign 2: copy 1 En=n; copy 2 S11; copy 3 S18+S10?; copy 4 S20 -> agree12, value En=n   [three copies: settled]
+  R14 vberfeld sign 1: copy 1 Delta=v; copy 2 S24 ?; copy 3 S29 (no undoubted place elsewhere: no value) ?; copy 4 S32 (no other undoubted place: no value) -> unsettled   [three copies: unsettled]
+  R15 bleiben sign 1: copy 1 Cb=b; copy 2 S19; copy 3 S20 (no undoubted place elsewhere: no value) ?; copy 4 S25 -> agree12, value Cb=b   [three copies: settled]
+  R15 bleiben sign 6: copy 1 Qe=e; copy 2 S3; copy 3 S3; copy 4 S22? -> agree12, value Qe=e   [three copies: settled]
+  R16 vmbligenden sign 2: copy 1 phi=m; copy 2 S4; copy 3 S4?; copy 4 S4 -> agree12, value phi=m   [three copies: settled]
+  R16 vmbligenden sign 3: copy 1 Cb=b; copy 2 S19; copy 3 S24?; copy 4 S25? -> agree12, value Cb=b   [three copies: settled]
+  R16 vmbligenden sign 6: copy 1 Hg=g; copy 2 S10+S17; copy 3 S15+S16; copy 4 S17+S18? -> agree12, value Hg=g   [three copies: settled]
+  R16 stetten sign 3: copy 1 Qe=e; copy 2 S3 ?; copy 3 S6; copy 4 S22 -> settled, value Qe=e   [three copies: unsettled]
+  R16 kuntschafft sign 1: copy 1 Kk=k; copy 2 S5 (merge w/h/k); copy 3 S5; copy 4 S5 -> settled, value Kk=k   [three copies: settled]
+  R16 zerung sign 1: copy 1 Hz=z; copy 2 S10+S17; copy 3 S15+S16?; copy 4 S33+S18 (no other undoubted place: no value) -> unsettled   [three copies: unsettled]
+  R16 zerung sign 2: copy 1 Qe=e; copy 2 S3; copy 3 S3; copy 4 S3? -> agree12, value Qe=e   [three copies: settled]
+  R16 zerung sign 4: copy 1 3=u; copy 2 S20; copy 3 S25; copy 4 S26? -> agree12, value 3=u   [three copies: settled]
+  R17 gebhart sign 1: copy 1 Hg=g; copy 2 S10+S17; copy 3 S15 (other places tie r x1, g x1: no value); copy 4 S17+S18 -> agree12, value Hg=g   [three copies: settled]
+  R17 schencken sign 7: copy 1 Kk=k; copy 2 S5 (merge w/h/k); copy 3 S5; copy 4 S5 -> settled, value Kk=k   [three copies: settled]
+  R17 schencken sign 8: copy 1 Qe=e; copy 2 S3; copy 3 S3; copy 4 S22? -> agree12, value Qe=e   [three copies: settled]
+  R18 monnichhausen sign 3: copy 1 En=n; copy 2 S11; copy 3 S17+S10; copy 4 S35 (no other undoubted place: no value) -> agree12, value En=n   [three copies: settled]
+  R18 monnichhausen sign 4: copy 1 En=n; copy 2 S11; copy 3 S10; copy 4 S20 -> agree12, value En=n   [three copies: settled]
+  R18 monnichhausen sign 6: copy 1 7=c; copy 2 S12; copy 3 S17+S10?; copy 4 S11 -> agree12, value 7=c   [three copies: settled]
+  R19 [J]ost sign 1: copy 1 Cb=b (doubted); copy 2 S8 ("maybe same" pair at issue); copy 3 S7; copy 4 S7 -> settled, value ell=i   [three copies: unsettled]
+  M1 dem sign 2: copy 1 Qe=e; copy 2 S3; copy 3 S3?; copy 4 S3 -> agree12, value Qe=e   [three copies: settled]
+  M1 dem sign 3: copy 1 phi=m; copy 2 S4; copy 3 S4 (no other undoubted place: no value); copy 4 S4 -> agree12, value phi=m   [three copies: settled]
+  M1 kaiser sign 1: copy 1 Kk=k; copy 2 S5 (merge w/h/k); copy 3 S5; copy 4 S5 -> settled, value Kk=k   [three copies: settled]
+  M1 kaiser sign 4: copy 1 5=s; copy 2 S9; copy 3 S8?; copy 4 S8 -> agree12, value 5=s   [three copies: settled]
+  M1 [n]icht sign 1: copy 1 7=c (doubted); copy 2 S11 ("maybe same" pair at issue); copy 3 S10; copy 4 S10 -> settled, value 7=c (the word needs En=n)   [three copies: unsettled]
+  M2 a[n][g]elegen sign 2: copy 1 7=c (doubted); copy 2 S11 ("maybe same" pair at issue); copy 3 S17+S10?; copy 4 S20? -> unsettled   [three copies: unsettled]
+  M2 a[n][g]elegen sign 3: copy 1 Hz=z (doubted); copy 2 S10+S17; copy 3 S15+S20 (no undoubted place elsewhere: no value); copy 4 S17+S18 -> settled, value Hg=g   [three copies: unsettled]
+  M2 a[n][g]elegen sign 5: copy 1 beta=l; copy 2 S18; copy 3 S21?; copy 4 S19 -> agree12, value beta=l   [three copies: settled]
+  M2 seine sign 4: copy 1 En=n; copy 2 S11; copy 3 S10; copy 4 S20 -> agree12, value En=n   [three copies: settled]
+  M2 aig[en] sign 4: copy 1 En=n (doubted); copy 2 S11; copy 3 S17+S10; copy 4 S20 -> settled, value En=n   [three copies: settled]
+  M2 aig[en] sign 5: copy 1 9=t (doubted); copy 2 S3; copy 3 S19 (no undoubted place elsewhere: no value); copy 4 S22 -> settled, value Qe=e   [three copies: unsettled]
+  M2 sachen sign 2: copy 1 4=a; copy 2 S7; copy 3 S6; copy 4 S23 (no other undoubted place: no value) -> agree12, value 4=a   [three copies: settled]
+
+## Words
+  R11 widerabgreiffung   copy 4 by the key: _iderabgreiffung after 3 copies: hole; now: hole  (S5 word)
+  R11 bur[g]er           copy 4 by the key: burger           after 3 copies: hole; now: hole
+  R12 sie                copy 4 by the key: sie              after 3 copies: sure; now: SURE
+  R12 holen              copy 4 by the key: komen            after 3 copies: hole; now: hole  (S5 word)
+  R12 gar                copy 4 by the key: gar              after 3 copies: hole; now: SURE  <- becomes sure
+  R12 wenig              copy 4 by the key: _enig            after 3 copies: hole; now: hole  (S5 word)
+  R12 vor                copy 4 by the key: vor              after 3 copies: sure; now: SURE
+  R12 die                copy 4 by the key: die              after 3 copies: sure; now: SURE
+  R12 stat               copy 4 by the key: stat             after 3 copies: sure; now: SURE
+  R13 im                 copy 4 by the key: im               after 3 copies: sure; now: SURE
+  R13 furstentumb        copy 4 by the key: furstentumb      after 3 copies: hole; now: SURE  <- becomes sure
+  R13 betretten          copy 4 by the key: betretten        after 3 copies: hole; now: SURE  <- becomes sure
+  R14 ire                copy 4 by the key: ire              after 3 copies: sure; now: SURE
+  R14 knecht             copy 4 by the key: knecht           after 3 copies: sure; now: SURE  (S5 word)
+  R14 vberfeld           copy 4 by the key: _berfeld         after 3 copies: hole; now: hole
+  R15 darinnen           copy 4 by the key: darinnen         after 3 copies: sure; now: SURE
+  R15 bleiben            copy 4 by the key: bleiben          after 3 copies: sure; now: SURE
+  R16 vmbligenden        copy 4 by the key: vmbligenden      after 3 copies: sure; now: SURE
+  R16 stetten            copy 4 by the key: stetten          after 3 copies: hole; now: SURE  <- becomes sure
+  R16 vf                 copy 4 by the key: vf               after 3 copies: sure; now: SURE
+  R16 kuntschafft        copy 4 by the key: kuntschafft      after 3 copies: sure; now: SURE  (S5 word)
+  R16 zerung             copy 4 by the key: _erung           after 3 copies: hole; now: hole
+  R17 gebhart            copy 4 by the key: gebhart          after 3 copies: sure; now: SURE
+  R17 schencken          copy 4 by the key: schencken        after 3 copies: sure; now: SURE  (S5 word)
+  R18 von                copy 4 by the key: von              after 3 copies: sure; now: SURE
+  R18 monnichhausen      copy 4 by the key: mo_nichhausen    after 3 copies: sure; now: SURE
+  R18 amelongsen         copy 4 by the key: amelongsen       after 3 copies: sure; now: SURE
+  R19 [J]ost             copy 4 by the key: iost             after 3 copies: hole; now: SURE  <- becomes sure
+  M1  dem                copy 4 by the key: dem              after 3 copies: sure; now: SURE
+  M1  kaiser             copy 4 by the key: kaiser           after 3 copies: sure; now: SURE  (S5 word)
+  M1  [n]icht            copy 4 by the key: cicht            after 3 copies: hole; now: hole
+  M1  so                 copy 4 by the key: so               after 3 copies: sure; now: SURE
+  M1  hefftig            copy 4 by the key: hefftig          after 3 copies: sure; now: SURE
+  M2  a[n][g]elegen      copy 4 by the key: angelegen        after 3 copies: hole; now: hole
+  M2  als                copy 4 by the key: als              after 3 copies: sure; now: SURE
+  M2  seine              copy 4 by the key: seine            after 3 copies: sure; now: SURE
+  M2  aig[en]            copy 4 by the key: aigne            after 3 copies: hole; now: SURE  <- becomes sure
+  M2  sachen             copy 4 by the key: s_chen           after 3 copies: sure; now: SURE
+
+## Places
+  agree4: 184
+  agree12: 27
+  settled: 18
+  unsettled: 7
+  unsettled -> settled: 8
+  settled -> unsettled: 0
+  (agree4 = all four copies agree undoubted; agree12 = copies 1 and 2 agree undoubted, copy 3 or 4 differs, doubts or gives no value: still settled; settled = at least two copies agree undoubted and no other reading has as many; the last two lines compare with the three-way rule of collate3.py)
+
+## Counts of the covered runs (R11-R19, M1-M2)
+  July: 28 words; sure after three copies 17; sure after four copies 22
+  May: 10 words; sure after three copies 7; sure after four copies 8
