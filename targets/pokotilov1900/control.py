@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Statistical permutation controls for targets/pokotilov1900 (Russo-Chinese Bank Figure Code A).
 
-Control 1 (Primary, ciphertext-only, non-circular):
-  Permutes the 100-entry even-Julian-day -> odd-Julian-day two-digit prefix bijection
+Control 1 (Primary, ciphertext-only, non-circular — tests Lasry's day bijection, not the 7 new roots):
+  Permutes George Lasry's 100-entry even-Julian-day -> odd-Julian-day two-digit prefix bijection
   5,000 times at random (seed=1900) and measures cross-day 4-digit root coincidences
   between the 12 odd-day and 11 even-day telegrams (both distinct shared 4-digit roots
-  and total cross-day equal-root token pairs). Uses zero plaintext or codebook glosses.
+  and total cross-day equal-root token pairs). Uses zero plaintext or codebook glosses;
+  this validates Lasry's day bijection rather than the 7 newly added codebook roots.
 
 Control 2 (Secondary, fitted-table lexical check — NOT a blind test):
   Permutes the Russian glosses across the 435 4-digit codebook entries 5,000 times
@@ -84,7 +85,7 @@ def main():
     mt, sdt, mxt, zt, get_ = stats(real_types, null_types, ge_types)
     mp_, sdp, mxp, zp, gep = stats(real_pairs, null_pairs, ge_pairs)
 
-    print("=== Control 1: Ciphertext-Only Even/Odd Day Bijection Permutation Test (5,000 permutations) ===")
+    print("=== Control 1: Ciphertext-Only Test of Lasry's Even/Odd Day Bijection (5,000 permutations; does not test the 7 new roots) ===")
     print(f"Odd-day 4-digit tokens:  {sum(odd_roots.values())} ({len(odd_roots)} distinct roots)")
     print(f"Even-day 4-digit tokens: {sum(even_raw_roots.values())} ({len(even_raw_roots)} distinct roots)")
     print(f"Shared distinct 4-digit roots: real={real_types} vs null={mt:.3f} +/- {sdt:.3f} (max={mxt}), z={zt:.2f}, exceedances={get_}/{N_PERM}")
