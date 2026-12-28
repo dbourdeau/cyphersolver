@@ -1,6 +1,6 @@
 # Vienna, January-March 1720 and June 1725 (BayHStA, Gesandtschaft Wien 138, 151 and 152): the key of `mirandola1723` tested on syllables written at the time, completed from them, and used on three letters without them
 
-Status: in progress; read in part. No page yet: the rest of the volume must first be searched for pages with words written above the numbers. The key published in `targets/mirandola1723` (PR #3366), unchanged, gives the syllable written above the number at the time in **888 of 909 places** (0.976). These syllables add 75 numbers and correct 3. The key so completed was then tested on rescripts of autumn 1725 with syllables (Wien 152): **368 of 388** (0.948). Three drafts of 2, 6 and 9 March 1720, which have no syllables above the numbers, are then read in part: 282 of 344 cipher words are sure, 55 rest on a value given from the context, 7 are supplied or corrected.
+Status: in progress; read in part. No page yet: the rest of the volume must first be searched for pages with words written above the numbers. The key published in `targets/mirandola1723` (PR #3366), unchanged, gives the syllable written above the number at the time in **888 of 909 places** (0.976). These syllables add 75 numbers and correct 3. The key so completed was then tested on rescripts of autumn 1725 with syllables (Wien 152): **368 of 388** (0.948). Three drafts of 2, 6 and 9 March 1720, which have no syllables above the numbers, are then read in part: 286 of 344 cipher words are sure, 51 rest on a value given from the context, 7 are supplied or corrected.
 
 Contributed by Brice Dudout, with Claude agents. The key of #3366 is his work with Claude agents too. No person has checked the copies against the images.
 
@@ -71,14 +71,16 @@ In `reading/`, words in bold are in cipher. Counted by words (`verification/COMP
 
 | Letter | Cipher words | Sure | Probable | Supplied or corrected | Share sure | With the probable ones |
 |---|---|---|---|---|---|---|
-| 2 March | 116 | 99 | 14 | 3 | 0.853 | 0.974 |
-| 6 March | 118 | 90 | 26 | 2 | 0.762 | 0.983 |
-| 9 March | 110 | 93 | 15 | 2 | 0.845 | 0.981 |
-| together | 344 | 282 | 55 | 7 | 0.819 | 0.979 |
+| 2 March | 116 | 100 | 13 | 3 | 0.862 | 0.974 |
+| 6 March | 118 | 91 | 25 | 2 | 0.771 | 0.983 |
+| 9 March | 110 | 95 | 13 | 2 | 0.863 | 0.981 |
+| together | 344 | 286 | 51 | 7 | 0.831 | 0.979 |
 
 By numbers, the three letters have 709: 652 take a value from #3366 or from a syllable of the time, 57 a value of grade D, none is without value. In Wien 151, of 94 numbers, 62 take a value from #3366 or from a syllable of the time, 9 are grade D and 23 are open. One number that stands for "Ihro Kays. M." counts as three words.
 
 "Sure" means that the value does not come from the context. It does not mean that a person checked the figure on the image.
+
+**Counted again on 28 December 2026: 286 of 344 cipher words sure (0.831), before 282 (0.819).** Words of the time in Wien 156 (`moermann1725b`, `torring1726`) settle two values that rested on the context here: 72 is *ss*, not *s* (grade A: six places for, one against), and 267 is *at* (grade B). Four words leave the braces: *succession* twice, *declaration*, *renuntiationen*. *Vicariat*, in the sentences of Wien 151, also needs 265 and stays in braces. By numbers, four of the 57 places of grade D in the letters, and three of the nine in Wien 151, were 72 or 267. The table shows the new count; the first one stays in `verification/COMPTES.txt`. Frozen key and tests are unchanged. The count of the whole code is in `moermann1726c/verification/whole-code/`.
 
 ## Transcription doubts
 
@@ -100,7 +102,7 @@ Searched: this repository, its catalogue and leads, pull requests and issues, op
 
 ## Remaining gaps
 
-- 27 values of grade D (Hungarn, Landstände, Beichtvatter ...) - blocker: workable; more pages of Wien 138 with syllables above the numbers may confirm them.
+- 25 values of grade D (Hungarn, Landstände, Beichtvatter ...) - blocker: workable; more pages of Wien 138 with syllables above the numbers may confirm them.
 - Persons 1082, 1083 and 386, court 1065, and 827 - blocker: open-codes; none of them occurs in the rescripts of Wien 152 copied here.
 - The rest of Wien 138 (images 038-044, 049-057, 069-102, 106-285), among it a long letter of 6 April 1720 - blocker: workable; not transcribed.
 - The clear text of the 1725 draft around the copied lines - blocker: workable; not transcribed.

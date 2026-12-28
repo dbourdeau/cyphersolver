@@ -1,6 +1,6 @@
 # Vienna, 24 April 1726 (BayHStA, Gesandtschaft Wien 159): a long Bavarian draft on the alliance of Hanover, read in part with the key of `torring1726` and `moermann1726`
 
-Status: in progress; read in part. The volume has now been searched for pages with words written above the numbers (26 December 2026): five images have them, and the frozen key agrees with **206 of 217** of those words and syllables (0.949; best of 200 shuffled keys 0.087). Since then (27 December) Wien 156, 158 and 160 have been looked at in full as well, mostly on small images: none in 158, three images in 160, 92 in 156, of which 70 are not copied yet. Wien 138, 147, 149, 151, 152, 153, 154 and 161 have only been seen in part. A key frozen before any image of this volume was opened scores -2.598 on 1,619 pairs of neighbouring numbers (best of 200 shuffled keys -3.457). The next pages, images 091-114, were added later with their own frozen key and test: -2.494 on 1,130 pairs (best of 200 shuffled keys -3.317). Images 116-167 carry the report to its end and add two postscripts: -2.462 on 129 pairs (-3.183) and -2.275 on 101 pairs (-3.216). A third postscript, of 26 April (images 168-174), has only 17 pairs, too few to test. Sheets 2 to 55 and the three postscripts give 2,414 cipher words: 2,216 sure (0.917), 145 probable, 43 supplied, 10 open.
+Status: in progress; read in part. The volume has now been searched for pages with words written above the numbers (26 December 2026): five images have them, and the frozen key agrees with **206 of 217** of those words and syllables (0.949; best of 200 shuffled keys 0.087). Since then (27 December) Wien 156, 158 and 160 have been looked at in full as well, mostly on small images: none in 158, three images in 160, 92 in 156. Of these, 22 are copied in full; the other 70 have been searched for the open numbers of `moermann1725b`, and 46 strips of them are copied. Wien 138, 147, 149, 151, 152, 153, 154 and 161 have only been seen in part. A key frozen before any image of this volume was opened scores -2.598 on 1,619 pairs of neighbouring numbers (best of 200 shuffled keys -3.457). The next pages, images 091-114, were added later with their own frozen key and test: -2.494 on 1,130 pairs (best of 200 shuffled keys -3.317). Images 116-167 carry the report to its end and add two postscripts: -2.462 on 129 pairs (-3.183) and -2.275 on 101 pairs (-3.216). A third postscript, of 26 April (images 168-174), has only 17 pairs, too few to test. Sheets 2 to 55 and the three postscripts give 2,414 cipher words: 2,219 sure (0.919), 142 probable, 43 supplied, 10 open (28 December 2026, see *Count of the whole code*; 2,216 before).
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images. This folder follows `moermann1726b` (PR #4009, images 019-054 of the same volume), which holds sheet 1 of this draft. The key comes from `torring1726` (PR #3991) and `moermann1726` (PR #3996), and through them from `moermann1725b` (#3970), `moermann1725` (#3965), `moermann1720b` (#3960) and `mirandola1723` (#3366).
 
@@ -69,14 +69,14 @@ By the way: a Countess "Badiani" (probably Batthyány, our inference) says the a
 **Images 135-163.** Mostly in clear: the same conditions put to Prince Eugene and Starhemberg, and Baron Ripperda informed. In cipher:
 
 - Prince Eugene lets Mörmann know that his dealings with the {French} and English ministers are known in Vienna. Mörmann admits visits and dinners.
-- Why the court seems pleased with the Bavarian conditions, as Mörmann guesses: Bavaria has made no proposal for a marriage with the Emperor's eldest {lady} daughter, for whom there is said to be an offer or engagement to Spain and Lorraine; and it seems to have no alliance with England or Hanover in mind.
+- Why the court seems pleased with the Bavarian conditions, as Mörmann guesses: Bavaria has made no proposal for a marriage with the Emperor's eldest lady daughter, for whom there is said to be an offer or engagement to Spain and Lorraine; and it seems to have no alliance with England or Hanover in mind.
 
 **Postscript of 25 April.** Saint-Saphorin told Mörmann what the late Elector had said to him: he had a claim of his own on Austria; Bavaria could not accept the Imperial dignity for want of means, but could if the Emperor died without princes and Bavaria made itself master of Austria.
 
 **Postscript of 26 April.** Mostly in clear. Reported talk and rumour.
 
 - Saint-Saphorin does not believe in a settlement between the Emperor and England. As minister of England he had to speak to Sinzendorff, who is about to leave for Munich.
-- The Spanish minister, written *ri-p-pe-r-ta* (Ripperda), is said to have let it be known that the marriage of the Emperor's {lady} daughter with Spain was confirmed once more. Saint-Saphorin expects a further treaty with Spain.
+- The Spanish minister, written *ri-p-pe-r-ta* (Ripperda), is said to have let it be known that the marriage of the Emperor's lady daughter with Spain was confirmed once more. Saint-Saphorin expects a further treaty with Spain.
 - In clear: Plettenberg, for Cologne, reports what Sinzendorff said of England; the going rate of subsidies for 1,000 men.
 - "The {Jew} Wertheimer" (*i-{ud} we-r-t-he-i-me-r*), presumably one of the family of court bankers (our inference), travels to Munich at the same time. Saint-Saphorin wonders whether the Emperor means to pay through him the million patacons which Bavaria claims from Spain. Wertheimer had asked Mörmann about that money.
 
@@ -192,18 +192,62 @@ In `reading/`, words in bold are in cipher. Every probable, supplied or open wor
 
 | Piece | Cipher words | Sure | Probable | Supplied | Open | Share sure | With the probable ones |
 |---|---|---|---|---|---|---|---|
-| images 055-090 | 1184 | 1083 | 75 | 22 | 4 | 0.914 | 0.978 |
+| images 055-090 | 1184 | 1084 | 74 | 22 | 4 | 0.915 | 0.978 |
 | images 091-114 | 948 | 866 | 58 | 18 | 6 | 0.913 | 0.974 |
 | image 115 | 55 | 51 | 3 | 1 | 0 | 0.927 | 0.981 |
 | images 116-134 | 115 | 111 | 3 | 1 | 0 | 0.965 | 0.991 |
-| images 135-166 left | 58 | 54 | 3 | 1 | 0 | 0.931 | 0.982 |
+| images 135-166 left | 58 | 55 | 2 | 1 | 0 | 0.948 | 0.982 |
 | postscript, 25 April | 31 | 31 | 0 | 0 | 0 | 1.000 | 1.000 |
-| postscript, 26 April | 23 | 20 | 3 | 0 | 0 | 0.869 | 1.000 |
-| together | 2414 | 2216 | 145 | 43 | 10 | 0.917 | 0.978 |
+| postscript, 26 April | 23 | 21 | 2 | 0 | 0 | 0.913 | 1.000 |
+| together | 2414 | 2219 | 142 | 43 | 10 | 0.919 | 0.978 |
 
 The postscript of 25 April is a piece of its own and is marked *read*. The report as a whole stays *read in part*, though images 116-134 alone pass 0.95.
 
 "Sure" means that every number of the word has a value published or written above it at the time, in a volume of the same code. It does not mean that a person has checked it. The clear words are less certain than the numbers. The English translation summarises some long passages without cipher and says where.
+
+## Count of the whole code (28 December 2026)
+
+The folders from `mirandola1723` to `moermann1726e` and `torring1726` use one key. They have one page (`docs/moermann1726c.html`) and one count, kept here: `verification/whole-code/`. Two records in `results.json` link the page, because the folders have two methods: `mirandola1723`, `moermann1720b` and `torring1726` recovered values from words written above the numbers; the twelve others were read with the key so made. The same key was still used in 1731 (`moermann1731`, Wien 196/1); that folder is not in this count.
+
+**8,186 of 8,999 cipher words are sure (0.909); 572 are probable, 181 supplied, 60 open.** Before, the folders gave 8,131. Seven values have words of the time above them and are now the same, with the same grade, in every folder that has them:
+
+| Number | Value | Grade | Source | Words now sure |
+|---|---|---|---|---|
+| 72 | *ss* (was *s*) | A | `moermann1725b`, PR #4510: six places for, one against | 19 |
+| 386 | *Buol* | B | `moermann1725b`, PR #4510 | 9 |
+| 558 | *frau* | A | `moermann1726d`, PR #4433 | 3 |
+| 267 | *at* | B | `torring1726` | 12 |
+| 423 | *Churfürst* | B | `torring1726` | 8 |
+| 485 | *durchleichtig* | B | `torring1726` | 2 |
+| 785 | *ministerium* | B | `torring1726` | 2 |
+
+| Folder | Cipher words | Sure before | Sure now |
+|---|---|---|---|
+| `moermann1720b` | 344 | 282 | 286 (0.831) |
+| `moermann1725` | 452 | 372 | 373 (0.825) |
+| `moermann1725b` | 835 | 763 | 784 (0.938) |
+| `moermann1726` | 1,221 | 1,090 | 1,105 (0.904) |
+| `moermann1726b` | 645 | 568 | 569 (0.882) |
+| `moermann1726c` | 2,414 | 2,216 | 2,219 (0.919) |
+| `moermann1726d` | 1,917 | 1,788 | 1,798 (0.937) |
+| the four others | 1,171 | 1,052 | 1,052 |
+| together | 8,999 | 8,131 | 8,186 (0.909) |
+
+**Two pages were counted twice.** Until now the total was 9,067 words. It held images 133 and 277 of Wien 147 twice (68 words, 59 of them sure): once as the first fragments in `moermann1724/reading/`, and once inside the whole drafts that replace them. The profile of `moermann1724` always had 483 words, without the fragments; the common count now has 483 too. No other two texts of the eleven folders overlap (compared by runs of eight numbers). With the fragments the numbers would be 8,245 of 9,067, before 8,190.
+
+**The nine words with 72.** A first recount, of 27 December, had 72 *s* in grade D and gave 8,184 of 9,067 words. Nine words that were sure had moved to probable; all nine are sure again, now with *ss* (*accession*, *verlassen*, *einlassen* and others; one in `moermann1724_149`, two in `moermann1726b`, six here).
+
+The new state is entered in the `key.tsv` files, the decryptions, the readings, the notes and the profiles. `recount.py` counts the readings and works back to the earlier numbers with `places.tsv`, which names every word that holds a changed value; it stops if a place is missing, if a grade differs or if the earlier numbers do not come out (`RECOUNT.txt`). The first counts (`COMPTES.txt`), the frozen keys, the tests and the `reading_review` fields are unchanged; some review notes quote the older counts.
+
+**Not carried over.** Other values are still in grade D, or missing, in an older folder although a later one has a word of the time for them, for example 26 *b*, 583 *Geld* and 1083 *Starhemberg* in `moermann1726`, 1082 *Sinzendorff* in `moermann1725`, 386 in the sentences of Wien 151 (`moermann1720b`, where it is not in the key). These words still count as holes.
+
+**670 *JKM*.** In the copies of Wien 160 a word stands above it at six places: *J:K:M* once, *IhrK:M* four times, *IhrKhM?* once. `RULE-670.md` accepts these spellings. It was hashed (`SHA256SUMS`) before any copy of the 70 other images of Wien 156 existed. On the six known places `compare670.py` gives six for, none against (`KNOWN-670.txt`), but the rule was written with them in view, so this is no test. The grade stays C.
+
+**670 on new copies.** The strips of Wien 156 copied for `moermann1725b` (PR #4510) were made after the rule was hashed. On them `compare670.py` finds two new places, W156_186G and W156_196D; both copies read *S.M.J* / *S.M.I* at each, an accepted form. Two for, none against (`NEW-670.txt`). By point 3 of the rule 670 may leave grade C for B; the maintainers decide, and we have not changed it. No count depends on it.
+
+**Wien 156: what was searched, and what was not.** 254 images; 92 have words above the numbers; 22 of these are copied in full (`torring1726`). The other 70 were looked through on 27 December 2026 for the numbers still open or probable in `moermann1725b` (PR #4510), and 46 strips were copied. Most of the 15 values given from the context here were not among the numbers searched, for example 403 and 505. Three were, 405, 827 and 828, and none was found with a word above it. One of the others, 826 *neutral*, turned up on a copied strip: both copies have "neutral" above it (W156_138D). So did 135 *gu* (one place) and 266 *as* (two places), values from the context in other folders. These three were not sought and are not entered: they stay in grade D and no count uses them.
+
+**Number of images.** Wien 156 has 254 images: that is the number of pages in the METS file of the archive (https://www.gda.bayern.de/mets/d28854b8-c6f4-4ff1-a4d2-ff3156bd32f8). Wien 158 has 205, counted in the same way (https://www.gda.bayern.de/mets/96dc0ea3-bec4-42ef-b0e8-3f0caa9e3318). Both files were read on 27 December 2026.
 
 ## Prior work
 
@@ -223,7 +267,7 @@ Taken from the lists of settled places under `verification/`; the key was known 
 
 ## Remaining gaps
 
-- values given from the context (Rhein, Brandenburg, Braunschweig, Leopold, Trouppen, französisch ...) - blocker: workable; letters with words above the numbers may confirm them; those of Wien 159 and Wien 160 do not have these numbers; 70 images of Wien 156 with such words are not copied yet.
+- values given from the context (Rhein, Brandenburg, Braunschweig, Leopold, Trouppen, französisch ...) - blocker: workable; letters with words above the numbers may confirm them; those of Wien 159 and Wien 160 do not have these numbers; on 70 images of Wien 156 only 405, 827 and 828 of the 15 were searched for, and not found.
 - 9, 90, 1065, 1175 - blocker: open-codes.
 - the piece that begins on image 174 right - blocker: workable; a title page on the points of Cologne and Bavaria for joining the peace made at Vienna; the next page is in clear; the piece was not copied.
 - dispatch as received in Munich - blocker: needs-physical-access; not online; may carry a decipherment.
@@ -232,7 +276,7 @@ Taken from the lists of settled places under `verification/`; the key was known 
 ## Escalation
 
 - [x] siblings: the other folders of this code in the Vienna legation, 1719 to 1726.
-- [x] clear-pages: 26 Dec 2026. All 244 images of Wien 159 looked at (limits under Test, "Images 005-243"); words above the numbers on images 005, 006, 008, 009 and 243, copied and compared with the key: 206 of 217. None on the draft itself. Those of Wien 156 (`torring1726`) were used before. Wien 156, 158 and 160 were looked at in full on 27 Dec 2026. 158 has no such words; 160 has them on images 108-110 (copied in `moermann1726d`); 156 has them on 92 images, 22 copied and 70 not. Wien 138, 147, 149, 151, 152, 153, 154 and 161 have only been seen in part. The dispatches received in Munich are not online.
+- [x] clear-pages: 26 Dec 2026. All 244 images of Wien 159 looked at (limits under Test, "Images 005-243"); words above the numbers on images 005, 006, 008, 009 and 243, copied and compared with the key: 206 of 217. None on the draft itself. Those of Wien 156 (`torring1726`) were used before. Wien 156, 158 and 160 were looked at in full on 27 Dec 2026. 158 has no such words; 160 has them on images 108-110 (copied in `moermann1726d`); 156 has them on 92 images: 22 copied in full, 70 searched for the open numbers of `moermann1725b` (46 strips copied). Wien 138, 147, 149, 151, 152, 153, 154 and 161 have only been seen in part. The dispatches received in Munich are not online.
 - [x] known-keys: the key of `mirandola1723` and its later extensions fit.
 - [x] print: 26 Dec 2026. DECODE public search (Mörmann, Moermann, Törring, Gesandtschaft Wien, Max Emanuel, Karl Albrecht and others), Tomokiyo's Cryptiana (German page, Habsburg page, code index; the other pages not one by one) and the AI register of HCPortal: nothing on these letters. Rosenlehner, *Kurfürst Karl Philipp von der Pfalz und die jülichsche Frage 1725–1729* (1906, archive.org, poor OCR), uses the originals received in Munich: it cites a report of Mörmann of 31 October 1725 as partly in cipher and tells of the talks with Saint-Saphorin and Richelieu. So part of the contents of 1725-26 has been known to historians since 1906. Not seen: Rosenlehner's article "München und Wien 1725–1726" (*Forschungen zur Geschichte Bayerns* 14, 1906), Braubach's *Prinz Eugen*, Hüttl's *Max Emanuel*.
 - [x] key-rebuild: values added from words above the numbers and from the context; the latter count as holes.

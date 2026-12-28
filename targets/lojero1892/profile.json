@@ -1,0 +1,190 @@
+{
+ "schema_version": 1,
+ "target": "lojero1892",
+ "title": "Emiliano Lojero to Bernardo Reyes, telegram, 26 March 1892",
+ "documents": [
+  {
+   "id": "DLI.16.3108.1",
+   "read": "read",
+   "shelfmark": "CEHM-Carso, Fondo DLI, DLI.16.3108.1",
+   "date": "26 March 1892",
+   "year": 1892,
+   "country": "Mexico",
+   "route": "Matamoros -> Monterrey",
+   "places": {
+    "from": "Matamoros",
+    "to": "Monterrey"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate paragraph"
+    ],
+    "source": "Clear text of the time below the signature on the same form."
+   },
+   "length": {
+    "tokens": 9,
+    "distinct": 9,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/16/3108/1/DLI.16.3108.1.0001.jpg",
+    "corrections": 0,
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "code"
+  ],
+  "summary": "Two-figure numbers for letters and a four-figure number for an officer's rank and name.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2 and 4",
+   "separation": "dots"
+  },
+  "distinct_symbols": 9,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 1,
+   "kinds": [
+    "names"
+   ],
+   "unread_groups": 0
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "On the same form.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Tarruck Wheeler found the telegram and checked the reading and the number 51 on the scan.",
+  "models": [
+   "Claude"
+  ],
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "Nine numbers and the clear text read twice from the scan by AI; 51 checked in person.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "sibling key",
+   "what": "The keys of the Reyes folders tried: none fits.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Eight numbers set against libertad, the ninth against the officer's rank and name.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Review: numbers and clear text compared with the scan, no difference; the values compared with the key tables of the project, no match.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "first_break": false,
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Clear text of the time on the same form.",
+  "key_file": "key.tsv",
+  "key_evidence": "Position by position against the clear text; every number occurs once.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "Both cipher words stand in the clear text on the form.",
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "not applicable",
+   "notes": "Nine numbers, each used once."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "new cipher",
+    "date": "2026-12-28",
+    "note": "The telegram, transcription, values and translation. With Claude; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4584"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear text on the same form.",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/16/3108/1/DLI.16.3108.1.0001.jpg"
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "DLI.16.3108.1",
+    "label": "Lojero to Reyes, 26 March 1892",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## Lojero to Reyes, 26 March 1892",
+    "translation": "translation.md",
+    "cipher_words": 2,
+    "holes": 0,
+    "read_share": 1.0,
+    "floor_used": false,
+    "summary": "Lojero will report the release of Lieutenant Colonel Alejo Sánchez in good time, as Reyes instructed.",
+    "note": "The words are those of the clear text on the form.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4584 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "One plain Spanish sentence, the same as the clear text on the form. Numbers and clear text compared with the scan: no difference."
+    }
+   }
+  ]
+ }
+}
