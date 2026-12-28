@@ -219,9 +219,9 @@ By an AI agent of this project; credits above unchanged.
   by the `de-1500s` model, not covered by a held-out test; the May passage has no flat Z sign. To settle: a fresh text
   in this key with p (Samtarchiv III 116, 63, where Küch puts part of the May papers, and III 114, 62, are not located:
   the Arcinsys search needs a browser session).
-- Eleven July words of R11-R19 that three copies do not settle two of three (widerabgreiffung, bur[g]er, holen, gar,
-  wenig, furstentumb, betretten, vberfeld, stetten, zerung, [J]ost) - blocker: illegible; at the resolution of the
-  Arcinsys images the three copies differ or doubt at one sign of each (`verification/blind_copy3_2026-12-28/COLLATION3.md`),
+- Eleven July words of R11-R19 not settled by three copies - blocker: workable; widerabgreiffung, bur[g]er, holen, gar,
+  wenig, furstentumb, betretten, vberfeld, stetten, zerung, [J]ost: a fourth blind copy (28 Dec 2026, under way) or a
+  person on the image could settle them; at the resolution of the Arcinsys images the three copies differ or doubt at one sign of each (`verification/blind_copy3_2026-12-28/COLLATION3.md`),
   left for a person on the original or a sharper image, not settled by an AI look after the decode.
 - May [n]icht, a[n][g]elegen, aig[en]: 3 words - blocker: illegible; the margin decipherment of the time gives the
   words; the three copies do not agree two of three undoubted on the n of nicht, the n and z/g of angelegen and the
