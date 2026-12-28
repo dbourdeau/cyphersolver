@@ -22,7 +22,7 @@ The rule was taken from "los reales" (9 groups); portion B is 34 groups.
 
 ## Prior work
 
-A draft of the hunt of 23 December 2026 (print_runs) read "los consabidos reales ... por mitad" and is credited; this adds the end of the sentence and the rule. No target folder and no pull request were found. "San Martin, su correspondencia" was not consulted; no web search was made here.
+A draft of the hunt of 23 December 2026 (print_runs) read "los consabidos reales ... por mitad" and is credited; this adds the end of the sentence and the rule. Pull request #4657 (agp1p7, same catalogue entry, `targets/ohiggins1823`) was opened on 28 December 2026 at 16:47 UTC, 9 minutes before this one (16:56 UTC). It has the same 43 numbers, the same 12 words, the same rule and the same typo (36 for 56); #4657 came first. We add a separate test (34/34 against 0.265), not blind, and credit the hunt draft of 23 December, which #4657 does not credit (its NOTES.md, profile.json, reading.md and description do not mention it). Not checked: whether #4657 had earlier commits or discussion elsewhere. "San Martin, su correspondencia" was not consulted; no web search was made here.
 
 ## Remaining gaps
 
