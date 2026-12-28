@@ -10,8 +10,11 @@ or whose struck or doubtful group was admitted, by an AI agent looking at the sc
 hole (probable at best), because an AI re-read is not blind: *Juan* (after the first capitán), *ayudante*, *Antonio*
 (José Antonio), *Suárez*, *Agüero*, *capitán* (before Juan Manuel), *Jefe* and *Jacinto*. (en) before *este estado*
 is a word the cipher does not have (`58 82 91 | 61 12 58 61` = *tán este*), supplied for sense: it is neither read nor
-a hole and is not counted (README: the read share counts cipher words only). **111 cipher words, 23 holes, 88 sure
-(0.793)** after the recount of 28 Dec 2026 that follows the claims review: marcelolacanna's copy, made with the key, is
+a hole and is not counted (README: the read share counts cipher words only). **111 cipher words, 24 holes, 87 sure
+(0.784)** after a further blind copy (b1228c, 28 Dec 2026) voted
+(`verification/blind_copy3_2026-12-28/COLLATION3.md`): *Batallón* (veinticinco) and *Pérez* become holes (two voting
+copies against two at one group), *Jefatura* becomes sure (53 in both blind copies of 28 Dec against 63 in the frozen
+copy). 111 words, 23 holes, 88 sure (0.793) after the recount of 28 Dec 2026 that follows the claims review: marcelolacanna's copy, made with the key, is
 compared but does not vote; *repartieron* (94 in the frozen copy and in issue #4024, 92 in the blind copy of 28 Dec),
 *siete* (66 in issue #4024 and in Joshua Farrow's reading, 60 in the frozen copy) and *Jacinto* (84 without doubt in
 issue #4024 only, the same figure doubtful in the other two voting copies) become sure, *Robleda* (98 frozen, 38 issue
@@ -30,12 +33,12 @@ repartieron ⟨en⟩ cuerpos ⟨que⟩ guarnecen ⟨esto⟩ estado ⟨de la⟩ [
 Batallón [?diez] y siete: [?capitán] Juan [...].
 [?Batallón] [?veintitrés]: capitán Manuel R. Tellez, teniente Agustín [?Flores], sub⟨te⟩nientes Atanasio Sa⟨las⟩
 y Jacinto [?Robleda].
-Batallón veinticinco: capitán Antonio Loredo, ⟨segundo⟩ [?ayudante] Mar⟨ti⟩n [?Guzmán], teniente Juan Caro [?García],
+[?Batallón] veinticinco: capitán Antonio Loredo, ⟨segundo⟩ [?ayudante] Mar⟨ti⟩n [?Guzmán], teniente Juan Caro [?García],
 [?subtenientes] Lorenzo Pedraza y Jo⟨se⟩ Antonio Ruvalcaba, Jo⟨se⟩ Suárez Agüero.
 Comandancia militar: capitán Juan Manuel [?Gutiérrez].
-Sobran⟨te⟩s ⟨que⟩ regresan a ⟨es⟩a capital: comandan⟨te⟩ Ignacio Pérez, capitán Juan Or⟨te⟩ga.
+Sobran⟨te⟩s ⟨que⟩ regresan a ⟨es⟩a capital: comandan⟨te⟩ Ignacio [?Pérez], capitán Juan Or⟨te⟩ga.
 Como ⟨los⟩ [?oficiales] ⟨que han⟩ pasado a ⟨los⟩ cuerpos indicados ⟨no están⟩ pagados ⟨lo⟩ [?mismo] ⟨que la⟩
-guarnición, ⟨suplico á U. se ordene⟩ por Tesorería General ⟨de⟩ la [?Nación] ⟨á⟩ [?Jefatura] ⟨de⟩ Hacienda ⟨de⟩ este
+guarnición, ⟨suplico á U. se ordene⟩ por Tesorería General ⟨de⟩ la [?Nación] ⟨á⟩ Jefatura ⟨de⟩ Hacienda ⟨de⟩ este
 Estado ⟨sean⟩ [?cubiertos] ⟨á los⟩ referidos oficiales ⟨los⟩ haberes ⟨que⟩ les corresponden ⟨igual⟩ [... 2] con los
 ⟨que es⟩tán (en) este ⟨es⟩tado.
 
@@ -107,7 +110,15 @@ Groups as in `transcription_v2.txt`; values from `key_K2.tsv`.
   on the form.
 - oficiales (first): `97 65 66 63 72 82 36 81 52` = *oficaaqes*, 72 for i and 36 (q in the table) for l.
 - mismo: `39 89 52 39 97` = *mdsmo*, 89 (d) for i. Nación: `91 62 83 68 91 31` = *nacbnn*.
-- Jefatura: `84 61 65 62 58 63 94 62`, 65 written above the line by the writer; 63 (c, crossed in pencil) for u in the
-  frozen copy, 53 (u) in the blind copy of 28 Dec 2026, doubtful in the copy of issue #4024: one against one, a hole.
+- Jefatura: `84 61 65 62 58 53 94 62`, 65 written above the line by the writer; the group crossed in pencil is 63 (c)
+  in the frozen copy, 53 (u) without doubt in the blind copy of 28 Dec 2026 and in the further blind copy b1228c, doubtful
+  in the copy of issue #4024: two voting copies against one, settled as 53 (`transcription_v2.txt` 63>53); sure (a hole
+  before b1228c voted).
+- Batallón (veinticinco): its first group is 68 (b) in the frozen copy and in the copy of issue #4024, 69 (d) in both
+  blind copies of 28 Dec 2026, all without doubt: two against two, not settled, a hole (28 Dec 2026, b1228c voting).
+- Pérez: its first group is 90 (p) in the frozen copy and in the copy of issue #4024, 40 (not in the key) in both blind
+  copies of 28 Dec 2026: two against two, a hole (28 Dec 2026, b1228c voting).
+- García (b1228c): the group after *gar* is 68 (b) without doubt in b1228c, doubtful in the other voting copies: settled
+  as 68 under the one-copy clause, a slip or a misreading where 63 (c) is wanted; a hole, as before.
 - cubiertos: `63 53 65 68 66 61 34 58 37 42` = *cufbiertos*, an extra f.
 - [... 2]: `62 91 98 37 38 97 42` = *anlolos*, not understood (two words counted). (en): not in the cipher, not counted.

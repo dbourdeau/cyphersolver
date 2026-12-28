@@ -4,17 +4,17 @@ Probable words in [?brackets] and unread words [...], as in the reading; (in) is
 the cipher. Under the maintainer decision of 24 Dec 2026, words whose figures an AI agent changed or admitted on the
 scan after the decode was known are marked probable, unless the collation of the copies of 28 Dec 2026 settles them
 (COLLATION.md in the verification folder; recounted the same day with the copies made with the key
-left out of the vote).
+left out of the vote, and again with a further blind copy, b1228c, voting: COLLATION3.md).
 
 The commander and officers of the force of the 18th, which came to this [?place] to [?be merged] [...], were distributed
 among the units garrisoning this State in the following [?manner].
 Battalion [?10] and 7 (the 17th): [?Captain] Juan [...].
 [?Battalion] [?23]: Captain Manuel R. Tellez, Lieutenant Agustín [?Flores], Second Lieutenants Atanasio Salas and
 Jacinto [?Robleda].
-Battalion 25: Captain Antonio Loredo, Second [?Adjutant] Martín [?Guzmán], Lieutenant Juan Caro [?García], [?Second
+[?Battalion] 25: Captain Antonio Loredo, Second [?Adjutant] Martín [?Guzmán], Lieutenant Juan Caro [?García], [?Second
 Lieutenants] Lorenzo Pedraza and José Antonio Ruvalcaba, José Suárez Agüero.
 Military command: Captain Juan Manuel [?Gutiérrez].
-Supernumeraries returning to that capital: Commander Ignacio Pérez, Captain Juan Ortega.
+Supernumeraries returning to that capital: Commander Ignacio [?Pérez], Captain Juan Ortega.
 As the [?officers] who have gone over to the units named are not paid the [?same] as the garrison, I beg you to order,
-through the General Treasury of the [?Nation], the [?Revenue Office] of this State to [?pay] the said officers the wages
+through the General Treasury of the [?Nation], the Revenue Office of this State to [?pay] the said officers the wages
 due to them, equal [... 2] with those who are (in) this State.

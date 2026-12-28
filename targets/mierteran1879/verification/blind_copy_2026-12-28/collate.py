@@ -1,6 +1,7 @@
 """Collate the blind copy of 28 Dec 2026 with the other copies of the four telegrams, group by group.
 
-usage: python collate.py [ISSUE_3198_BODY_JSON ISSUE_3198_COMMENTS_JSON] > collation.txt
+usage: python collate.py [--without-b1228c] [ISSUE_3198_BODY_JSON ISSUE_3198_COMMENTS_JSON] > collation.txt
+       (--without-b1228c gives the recount of COLLATION.md, before the fourth blind copy)
 
 Copies (each made without sight of the others, except v2, which is the frozen copy with AI re-reads):
   frozen  ../../transcription.txt (22 Dec 2026, hashed)
@@ -11,6 +12,8 @@ Copies (each made without sight of the others, except v2, which is the frozen co
           only (its T3 stops after five lines and is not used); frozen together with the key: compared, not a vote
   w4024   the blind copy of issue #4024 (../blind_copy_4024/, 25 Dec 2026)
   b1228   this blind copy (28 Dec 2026)
+  b1228c  a further blind copy (../blind_copy3_2026-12-28/, 28 Dec 2026, same file format; COLLATION3.md there);
+          a '#'-like mark before a group (p. 20 L15) is dropped and the group read as written
 The two issue texts are read from the JSON files given (gh api repos/dbourdeau/cyphersolver/issues/3198 and
 .../issues/3198/comments); without them mlc and tc are left out.
 
@@ -33,9 +36,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, '..', '..'))
 TELS = ['T1', 'T2', 'T3', 'T4']
 # gaps that are not readings: the copy records the group in a note (T3 p. 29, the 65 written above the line in Jefatura)
-NOTED_GAPS = {('T3', 548): ('frozen', 'b1228')}
+NOTED_GAPS = {('T3', 548): ('frozen', 'b1228', 'b1228c')}
 # copies that vote; mlc and tc were made with the key in hand and are compared only
-VOTERS = ('frozen', 'w4024', 'b1228')
+VOTERS = ('frozen', 'w4024', 'b1228', 'b1228c')
 
 
 def G(fig, doubt=False):
@@ -81,12 +84,12 @@ def parse_repo(path):
     return out
 
 
-def parse_b1228():
+def parse_b1228(folder=HERE):
     files = {'T1': '9925-p19-20.txt', 'T2': '9925-p21.txt', 'T4': '9925-p26-27.txt', 'T3': '9925-p28-30.txt'}
     out = {}
     for t, f in files.items():
         out[t] = []
-        for raw in open(os.path.join(HERE, f), encoding='utf-8'):
+        for raw in open(os.path.join(folder, f), encoding='utf-8'):
             m = re.match(r'L(\d+):(.*)', raw)
             if not m:
                 continue
@@ -94,6 +97,8 @@ def parse_b1228():
             for tok in body.split():
                 for p in tok.split('.'):
                     p = p.strip(':=,')
+                    if p.startswith('#'):
+                        p = p.lstrip('#?')  # b1228c p. 20 L15: a mark before 38, not a figure doubt
                     if p == '??':
                         out[t].append((ln, G('??', True)))
                     elif re.match(r'^\d\d?(/\d\d?)?\??$', p):
@@ -194,11 +199,16 @@ def main():
     k = key()
     copies = {'frozen': parse_repo(os.path.join(ROOT, 'transcription.txt')),
               'w4024': parse_w4024(), 'b1228': parse_b1228()}
-    if len(sys.argv) > 2:
-        copies['mlc'] = parse_mlc(json.load(open(sys.argv[1], encoding='utf-8'))['body'])
-        copies['tc'] = parse_tc(json.load(open(sys.argv[2], encoding='utf-8'))[0]['body'])
+    args = sys.argv[1:]
+    if '--without-b1228c' in args:
+        args.remove('--without-b1228c')
+    else:
+        copies['b1228c'] = parse_b1228(os.path.join(HERE, '..', 'blind_copy3_2026-12-28'))
+    if len(args) > 1:
+        copies['mlc'] = parse_mlc(json.load(open(args[0], encoding='utf-8'))['body'])
+        copies['tc'] = parse_tc(json.load(open(args[1], encoding='utf-8'))[0]['body'])
     v2 = parse_repo(os.path.join(ROOT, 'transcription_v2.txt'))
-    order = ['frozen', 'mlc', 'tc', 'w4024', 'b1228']
+    order = ['frozen', 'mlc', 'tc', 'w4024', 'b1228', 'b1228c']
     order = [c for c in order if c in copies]
     total = {'agree': 0, 'differ': 0, 'doubted': 0}
     pair = {c: [0, 0] for c in order}

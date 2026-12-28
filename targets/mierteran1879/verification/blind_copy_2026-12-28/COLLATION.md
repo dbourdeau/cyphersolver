@@ -1,5 +1,9 @@
 # Collation of the blind copy of 28 Dec 2026 with the other copies (mierteran1879)
 
+A further blind copy (b1228c, 28 Dec 2026) votes since `../blind_copy3_2026-12-28/COLLATION3.md`, which supersedes the count
+below (158 of 195). The appendix here is the recount before it; `collate.py --without-b1228c` reproduces it, except the
+v2 column at T3 group 551 and T4 group 29, changed after COLLATION3.md.
+
 ## The blind copy
 
 Made on 28 Dec 2026 by an AI agent with no access to this repository, no key and no sight of the key page (PDF p. 31-32):
