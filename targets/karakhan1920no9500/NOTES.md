@@ -40,7 +40,7 @@ The text stands in rows of 16 letters. The columns were sent in this order (coun
 - *brdrk*, *araai* (row 6, groups 1 and 4) - read: so on the sheet, issue: brark, aroai; checked: image, decode.
 - *tcxtt* (row 3, group 4) - read: as in the issue; checked: image, decode. The sheet looks more like *dextt*; ц is wanted in *литовцам*.
 - *saneo* (row 8, group 5) - read: as in the issue; checked: image, decode. It can be *sanco*; е is wanted in *предварительного*.
-- 11217 at the close - read: 11217; checked: image. The last figure looks like 4; the heading spells *sem* (7).
+- 11217 at the close - read: 11217; checked: image, decode (217 letters fill the 16 columns). The last figure looks like 4; the heading spells *sem* (7).
 
 ## Prior work
 
@@ -56,4 +56,5 @@ None found by the contributor or in the catalogue entry. British intercepts (HW 
 - [x] clear-pages: no gloss on p. 93
 - [x] known-keys: the order is not among the key files on main
 - [x] key-rebuild: done from the message
-- [ ] retry: a second reception of no. 1944, in the other parts of I.301.8.660; not searched
+- [x] print: the Soviet diplomatic editions were compared by date, sender and volume for the catalogue entry (8 December 2026): no text of this telegram
+- [x] retry: seven doubtful groups read again on the sheet and five taken over, 19 words instead of 16. A second reception of no. 1944, in the other parts of I.301.8.660, was not searched for

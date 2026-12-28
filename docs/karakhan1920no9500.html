@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karakhan to Sheinman, November 1920: a cipher radio telegram on who may enter Russia</title>
+<meta name="description" content="Moscow tells its man in Tiflis whom to let into Russia: not the Italian and Austrian missions or the Finns, but perhaps Latvians and Lithuanians. The column order was found from the message alone: 19 of 36 words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">wwnri gnaao mieii ka&auml;iw swtis<br>Ваш [отказ] в приезде в Россию …</div>
+  <p class="kicker">Moscow &rarr; Tiflis &middot; columnar transposition &middot; 25 November 1920 &middot; key from the ciphertext alone, partial</p>
+  <h1>Karakhan to Sheinman: who may enter Russia, 25 November 1920</h1>
+  <p class="sub">Moscow decides by radio which foreign envoys and couriers may cross into Russia. The Finns may not: their treaty is not ratified yet.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; partial &middot; 19 of 36 words</span></p>
+<dl>
+  <dt>The telegram</dt><dd>Lev Karakhan in Moscow to Aron Sheinman in Tiflis, no. 9500, 25 November 1920. A Polish station at Toru&#324; took it down.</dd>
+  <dt>Where</dt><dd>Central Military Archive, Warsaw (CAW-WBH), I.301.8.660, part 7, <a href="https://web.archive.org/web/20200703130939id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_7.pdf#page=93" rel="noopener">PDF p. 93</a>. No. 6821 of our catalogue.</dd>
+  <dt>The cipher</dt><dd>The letters keep their values and only change places: the text is written in 16 columns, and the columns are sent in a mixed order. The heading has the code word SLEZA.</dd>
+  <dt>How it was deciphered</dt><dd>By a computer search over the number of columns and their order. No key, crib or decipherment of the time was used.</dd>
+  <dt>What it says</dt><dd>It is right to refuse the Italian, Austrian and other missions. Latvians and Lithuanians may come after an inquiry; Finns may not.</dd>
+  <dt>Still open</dt><dd>17 words have a wrong or missing letter. The sense of every sentence is clear.</dd>
+  <dt>Credit</dt><dd>Vincent Johansson, with Google Gemini: transcription, key, reading and translation (issue <a href="https://github.com/dbourdeau/cyphersolver/issues/4566" rel="noopener">#4566</a>, MIT licence).</dd>
+</dl>
+</div>
+
+<h2 id="says"><span class="num">01</span> What the telegram says</h2>
+<blockquote><p>Your [refusal] of entry into Russia, both for [authorized representatives] and for the [couriers] of the [Italian], Austrian and other missions, is [completely] right. [Stop.] [Latvians] and [Lithuanians] [may be admitted], but [after a preliminary inquiry]. Stop. The Finns [are to be refused]: they have not [yet] ratified the [treaty].</p></blockquote>
+<p>Words in brackets rest on Russian words with a wrong or missing letter.</p>
+<figure class="creveal" data-src="reveal/karakhan1920no9500.json"></figure>
+<p>The last sentence can be tested. The contributor gives these dates, which we did not check: the peace treaties with Latvia and Lithuania were ratified in October 1920. The treaty with Finland, signed at Tartu on 14 October 1920, was ratified only on 31 December. By these dates the Finns had indeed not ratified on 25 November.</p>
+
+<h2 id="key"><span class="num">02</span> The key: an order of 16 columns</h2>
+<p>Write the message in rows of 16 letters. Then send the columns one after the other in the order of the numbers at the top. The output of the key, not corrected:</p>
+<div class="tablewrap"><pre translate="no"> 1 15  8 13  9  6  4 10  7 14 11  2  5 16 12  3
+
+ в  а  ш  о  т  к  л  з  в  п  р  и  е  з  д  е
+ в  х  р  о  с  с  и  ю  х  к  о  к  ю  п  о  л
+ н  о  м  о  ж  е  н  у  ы  м  т  а  к  и  к  у
+ р  ь  е  р  я  м  и  т  а  д  ь  я  м  с  к  с
+ и  а  в  с  т  р  и  и  с  к  о  и  и  д  р  у
+ г  и  х  м  и  с  с  и  и  с  о  в  е  з  ш  ш
+ н  н  о  п  р  а  в  и  л  е  н  с  т  с  п  н
+ а  т  ы  ш  а  м  и  б  и  т  о  в  ц  а  м  а
+ а  ж  н  о  р  д  ь  р  е  ш  а  т  ь  н  о  п
+ о  с  л  ц  г  р  е  д  в  а  р  и  т  е  л  ь
+ м  о  г  о  з  а  п  р  с  с  а  с  т  о  п  ф
+ и  н  н  а  м  о  т  к  н  н  а  т  ь  о  н  и
+ е  г  е  н  е  р  а  т  и  ф  и  к  о  в  а  л
+ и  д  о  г  с  в  с  р  ?</pre></div>
+<p>Column 1 begins &#1074;, &#1074;, &#1085;, &#1088;, &#1080;. These are the first five letters of the telegram, <i>wwnri</i>: the operator wrote the Russian Morse letters in Latin form.</p>
+<p>The heading gives the number 11217. The contributor takes it as order no. 11 and 217 letters. The sheet has 216; one group, <i>wsni</i>, is a letter short.</p>
+<p>The order was found by a search over 7 to 34 columns, with counts of Russian four-letter groups. It showed one clear peak, at 16 columns. We did not repeat the full search. A much shorter one of ours did not find the key.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li><b>A second look at the sheet.</b> An AI reviewer read seven groups otherwise than the contributor, and noted them before trying them. With the same key, several damaged words became right: <i>&#1090;&#1072;&#1082;</i>, <i>&#1080;</i>, <i>&#1088;&#1072;&#1090;&#1080;&#1092;&#1080;&#1082;&#1086;&#1074;&#1072;&#1083;&#1080;</i> (&ldquo;ratified&rdquo;). The key had not been fitted to these letters. Five of the seven are now in the text, and the count rose from 16 to 19 words.</li>
+<li><b>Other orders.</b> By groups of three letters the text scores &minus;3.17 a letter. The best of 3,000 random orders, tried on the contributor&rsquo;s letters, has &minus;3.97; the key has &minus;3.24 on the same letters.</li>
+<li>Our own script gives the contributor&rsquo;s output letter for letter.</li>
+<li>17 of 36 words are damaged, nearly all by one or two letters. The sense is clear, but the wording of those words is supplied. The letters were compared with the sheet by an AI model. No person has checked the letters or the reading.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is still open</h2>
+<ul>
+<li><b>The damaged words.</b> The slips came in sending or reception, and one copy is known. A second reception may lie in other parts of the same file; we did not look for it.</li>
+<li><b>The letter &#1093;</b> before <i>&#1056;&#1086;&#1089;&#1089;&#1080;&#1102;</i> and before <i>&#1082;&#1072;&#1082;</i> has no meaning that we know.</li>
+<li><b>A sister message.</b> Another telegram to Sheinman with the word SLEZA, no. 157 of 30 November 1920, is on pp. 91 and 92 of the same PDF. Its number is 70412. The order found here gives no text there.</li>
+</ul>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, I.301.8.660, part 7, <a href="https://web.archive.org/web/20200703130939id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_7.pdf#page=93" rel="noopener">PDF p. 93</a>, radio telegram no. 1944. The scan is linked, not reproduced.</li>
+<li>Vincent Johansson, with Google Gemini, issue <a href="https://github.com/dbourdeau/cyphersolver/issues/4566" rel="noopener">#4566</a>, MIT licence.</li>
+<li>Not searched: the British intercepts of Soviet telegrams (National Archives, HW 12).</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/karakhan1920no9500">targets/karakhan1920no9500</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

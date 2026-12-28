@@ -79,6 +79,12 @@ Review round of 27 Dec 2026 (pull request #4423): a Claude Opus 5.5 agent transc
 
 ## Transcription doubts
 
+- ANNHA, 4th letter, typed over another letter (3_3 p. 46, *sus*) - read: H; checked: image, decode, transcription (1920 copy has *connacionales*); the word is one of the 13 holes.
+- NSNES, 2nd letter, faint (3_3 p. 46, *país*) - read: S; checked: image, decode, transcription (1920 copy); not counted image-only.
+- UENIN, 4th letter, typed over (3_3 p. 43, *si*) - read: I; checked: image, decode, transcription (1920 copy); not counted image-only.
+- IRMNA, 3rd letter, typed over (3_3 p. 43, *francamente*) - read: M; checked: image, decode, transcription (1920 copy); not counted image-only.
+- INLLS, 4th letter, typed over (3_3 p. 2, *la*) - read: L; checked: image, decode, transcription (1920 copy); not counted image-only.
+
 The forms are typed and mostly clean. Five letters are typed over another letter or faint, and each falls in a word the sentence fixes: 3_3 p. 46 ANNHA, 4th letter (*sus*, already a hole); p. 46 NSNES, 2nd letter, faint (*país*); p. 43 UENIN, 4th letter (*si*) and IRMNA, 3rd letter (*francamente*); p. 2 INLLS, 4th letter (*la*). The count from the image alone leaves out the last four words. A garbled letter in the key's output may be a slip of the 1920 telegraph or a slip in our copy; either way the word is marked, and the 187 marked words given by the 1920 copies are read whichever it is. The independent check found one slip of ours (GCAIB copied as CCAIB, 3_3 p. 38), now corrected. The three struck groups are not legible and are not needed (the blocks read without them).
 
 ## Remaining gaps

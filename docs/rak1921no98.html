@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bands near Uman and Chigirin: a Soviet cipher radio report, December 1921</title>
+<meta name="description" content="Fifteen men raid a cavalry guard near Uman and take five machine guns. A Soviet radio report of December 1921 in a cipher with a sliding strip of numbers: 59 of 71 words, key found from the figures alone.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">02 44 53 85 89 44 36 81 28 95 63 81 56 78 95 99 63 81 63 83 02 36<br>неизвестнои бандои оди…</div>
+  <p class="kicker">Soviet Ukraine &middot; sliding strip of numbers &middot; received 14 December 1921 &middot; key from the ciphertext alone, partial</p>
+  <h1>Bands near Uman and Chigirin: a Soviet radio report, December 1921</h1>
+  <p class="sub">A Polish station overheard a Soviet report on armed bands in Ukraine. The cipher moves its whole alphabet on by one letter after every ten or so.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; partial &middot; 59 of 71 words</span></p>
+<dl>
+  <dt>The message</dt><dd>A radio report from station RAK to station 6HG, taken down at Brest on 14 December 1921. The heading calls it part 2; part 1 is not known.</dd>
+  <dt>Where</dt><dd>Central Military Archive, Warsaw (CAW-WBH), I.301.8.664, part 3, PDF pp. <a href="https://web.archive.org/web/20200703162619id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_3.pdf#page=114" rel="noopener">114</a> and <a href="https://web.archive.org/web/20200703162619id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_3.pdf#page=115" rel="noopener">115</a>. No. 12236 of our catalogue.</dd>
+  <dt>The cipher</dt><dd>Twenty-nine two-figure numbers on a strip stand for the letters. Ten other numbers are markers, and at each marker the strip moves on by one letter.</dd>
+  <dt>How it was deciphered</dt><dd>The markers were found because they return at even distances in a fixed order. A computer search then gave the first words, and the strip followed.</dd>
+  <dt>What it says</dt><dd>A search that found nothing, a raid near Uman in which five machine guns were taken, and arrests in a forest near Chigirin.</dd>
+  <dt>Still open</dt><dd>12 words have a wrong, missing or doubtful letter. One date cannot be right as it stands.</dd>
+  <dt>Credit</dt><dd>Tarruck Wheeler, with Claude: transcription, key, reading and translation (issue <a href="https://github.com/dbourdeau/cyphersolver/issues/4516" rel="noopener">#4516</a>, CC BY 4.0).</dd>
+</dl>
+</div>
+
+<h2 id="says"><span class="num">01</span> What the report says</h2>
+<figure class="creveal" data-src="reveal/rak1921no98.json"></figure>
+<blockquote><p>On the night to 21/12 an unknown band of 15 men on foot raided the guard of the 2nd cavalry regiment at the village of Geryasanovka, six versts east of Uman. It took five machine guns and got away. A squadron left Uman in pursuit at seven o&rsquo;clock on 12/12.</p></blockquote>
+<p>Before this, a regiment had searched a district and found no band. After it comes the Chigirin district: cavalry held some people suspected of banditry in the area of the Tsvetna forest. The text begins inside one sentence and stops inside another.</p>
+<ul>
+<li><b>The date.</b> The night of the raid is given as 21/12, a week after the message was received. The pursuit left on 12/12, so the night to 12/12 is likely. The figures are clear, and the text is left as it stands.</li>
+<li><b>The village.</b> The contributor compares <i>Geryasanovka</i> with Herezhenivka, about 8 km east of Uman, and the forest with the village of Tsvitne near Chigirin.</li>
+<li><b>Two numbers.</b> The cavalry at Chigirin is perhaps the 25th regiment. The people held were probably 22. Both rest on damaged words.</li>
+</ul>
+
+<h2 id="key"><span class="num">02</span> The key: a sliding strip</h2>
+<p>Cut each group of six figures into three numbers. The line at the top is the strip; at the left are the ten markers. A marker closes a run of 8 to 12 letters and tells in which line to look them up. The markers always come in this order, and after 28 the first returns.</p>
+<div class="tablewrap"><pre translate="no">   59 85 53 78 56 11 02 99 23 69 36 81 37 06 27 95 63 88 07 48 77 10 98 24 75 89 26 03 44
+83  я  ы  ь  а  б  в  г  д  е  ж  з  и  к  л  м  н  о  п  р  с  т  у  ф  х  ц  ч  ш  ·  ·
+58  ы  ь  а  б  в  г  д  е  ж  з  и  к  л  м  н  о  п  р  с  т  у  ф  х  ц  ч  ш  ·  ·  я
+52  ь  а  б  в  г  д  е  ж  з  и  к  л  м  н  о  п  р  с  т  у  ф  х  ц  ч  ш  ·  ·  я  ы
+93  а  б  в  г  д  е  ж  з  и  к  л  м  н  о  п  р  с  т  у  ф  х  ц  ч  ш  ·  ·  я  ы  ь
+55  б  в  г  д  е  ж  з  и  к  л  м  н  о  п  р  с  т  у  ф  х  ц  ч  ш  ·  ·  я  ы  ь  а
+21  в  г  д  е  ж  з  и  к  л  м  н  о  п  р  с  т  у  ф  х  ц  ч  ш  ·  ·  я  ы  ь  а  б
+08  г  д  е  ж  з  и  к  л  м  н  о  п  р  с  т  у  ф  х  ц  ч  ш  ·  ·  я  ы  ь  а  б  в
+47  д  е  ж  з  и  к  л  м  н  о  п  р  с  т  у  ф  х  ц  ч  ш  ·  ·  я  ы  ь  а  б  в  г
+38  е  ж  з  и  к  л  м  н  о  п  р  с  т  у  ф  х  ц  ч  ш  ·  ·  я  ы  ь  а  б  в  г  д
+28  ж  з  и  к  л  м  н  о  п  р  с  т  у  ф  х  ц  ч  ш  ·  ·  я  ы  ь  а  б  в  г  д  е</pre></div>
+<p>So 59 is &#1072; in the run closed by 93, &#1073; in the next, and &#1074; in the one after. The two places marked with a dot do not occur in the message; the contributor guesses &#1097; and &#1102;. The letter &#1092; does not occur either and is placed by the order of the alphabet.</p>
+<p>The Polish cipher bureau wrote &ldquo;Kwadrat&rdquo; (square) by the heading. The cipher that this site calls <a href="kwadrat1921.html">Kwadrat</a> is another one: its key and its rule do not open this message.</p>
+
+<h2 id="found"><span class="num">03</span> How the key was found</h2>
+<p>Ten numbers come back only once in about 110 numbers, and always in the same order. These are the markers. The numbers in runs that share a marker repeat as letters do in plain Russian. A search with counts of Russian four-letter groups gave the first words. Following single numbers from row to row then showed one strip that moves one place each time. No key, crib or decipherment of the time was used.</p>
+
+<h2 id="check"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li>One order of 29 numbers and one rule give the whole table. As they stand on the sheets, 428 of the 441 numbers that are not markers give a letter.</li>
+<li>59 of 71 words (83.1%) are exact. The words for full stop and comma are counted. Every word with a corrected letter is counted as a hole.</li>
+<li>15 numbers were changed or restored by the contributor, from the sense or from the fixed order of the markers. Two of them are markers. Without those two, three more words break.</li>
+<li>The key scores &minus;2.99 a letter without the corrected numbers. The best of 200 random keys has &minus;5.17, and the best key fitted to shuffled numbers &minus;4.35.</li>
+<li>Uman, Kremenchug and Chigirin were not put into the search. They came out of the figures.</li>
+<li>Our own script gives the contributor&rsquo;s 44 runs letter for letter. The contributor, with Claude, checked the figures on the scan; we did not compare them. The reading was reviewed by an AI model. No person has checked the figures or the reading.</li>
+</ul>
+
+<h2 id="open"><span class="num">05</span> What is still open</h2>
+<ul>
+<li><b>12 words</b> with a wrong, missing or doubtful letter, among them the first and the last. The slips are on the only known copy.</li>
+<li><b>Part 1 of the message</b>, or a second reception. The likely places are the files I.301.8.664 and 665; we have not searched them for it. It would be the best test of the table.</li>
+</ul>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, I.301.8.664, part 3, PDF pp. <a href="https://web.archive.org/web/20200703162619id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_3.pdf#page=114" rel="noopener">114</a>&ndash;<a href="https://web.archive.org/web/20200703162619id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_3.pdf#page=115" rel="noopener">115</a>, relay no. 98 from Brest. The scans are linked, not reproduced.</li>
+<li>Tarruck Wheeler, with Claude (Anthropic), issue <a href="https://github.com/dbourdeau/cyphersolver/issues/4516" rel="noopener">#4516</a>, CC BY 4.0.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/rak1921no98">targets/rak1921no98</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

@@ -31,7 +31,7 @@ None found: catalogue search. The printed Soviet documents were not searched for
 
 ## Transcription doubts
 
-- the 21 places where the copies differ - read: as in `collation.tsv`; checked: decode; the first copy also on the image.
+- the 21 places where the copies differ - read: as in `collation.tsv`; checked: decode, image (first copy only; the second copy was not compared with its sheet).
 
 ## Remaining gaps
 

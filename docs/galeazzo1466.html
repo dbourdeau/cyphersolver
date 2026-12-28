@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galeazzo Maria Sforza to his mother, January 1466: a letter partly in cipher</title>
+<meta name="description" content="Galeazzo Maria Sforza writes from Beaurepaire to his mother, Bianca Maria, on 16 January 1466, partly in cipher. The key was recovered from the ciphertext alone and gives 57 of 60 cipher words, 95.0 percent.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">Ao q 7 L 4o ff +o 7 Zo 6 # y 9 Z<br>quele [?] se hano ad &hellip;<br>the labels stand for the shapes of the signs</div>
+  <p class="kicker">Beaurepaire &rarr; his mother Bianca Maria &middot; up to four signs for a letter &middot; 16 January 1466 &middot; key recovered from the ciphertext alone</p>
+  <h1>Galeazzo Maria Sforza to his mother, January 1466</h1>
+  <p class="sub">A Sforza son answers his mother&rsquo;s note in cipher: the ones who are to be sent should come without a chief, and not under either of the two she had named.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; complete &middot; 57 of 60 cipher words</span></p>
+<dl>
+  <dt>The letter</dt><dd>Galeazzo Maria Sforza at Beaurepaire to his mother, Bianca Maria Visconti, 16 January 1466. Eight lines, partly in clear.</dd>
+  <dt>Where</dt><dd>Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, Potenze sovrane, scatola 1458, no. 149. <a href="https://archivinazionali.cultura.gov.it/it/unita-documentaria/-/ud/view/20556078" rel="noopener">Images on the Portale Archivi Nazionali</a>, view 11. It was part of catalogue entry 4415 here.</dd>
+  <dt>The cipher</dt><dd>Signs for letters, with one to four signs for each letter and no gaps between words. 273 signs, 35 shapes.</dd>
+  <dt>How the key was found</dt><dd>By a computer search on the signs alone. A second program, written separately for the review, found the same solution.</dd>
+  <dt>What it says</dt><dd>Those who are to be sent should come &ldquo;without a superior and without a head&rdquo;. If they are given one, it should be neither of the two whom his mother had named.</dd>
+  <dt>How sure</dt><dd>57 of 60 cipher words, exactly at our limit of 95 percent. Three of the 57 rest on signs that occur only once.</dd>
+  <dt>Still open</dt><dd>Two signs without a value, the double <i>s</i> of <i>essa</i>, and the odd word <i>soni</i>.</dd>
+  <dt>Credit</dt><dd>Brice Dudout, with Claude agents: transcription, key, reading and translation (<a href="https://github.com/dbourdeau/cyphersolver/pull/4554" rel="noopener">PR #4554</a>).</dd>
+</dl>
+</div>
+
+<h2 id="text"><span class="num">01</span> What the letter says</h2>
+<p>Bianca Maria had put a note in cipher into a letter of the same month. Her son answers it. He begins in clear, then goes over to cipher. Cipher words are in italics:</p>
+<blockquote lang="it" translate="no"><p>[&hellip;] ho inteso quanto V(ostra) S(ignoria) me ha scripto per la <i>cedula in zifra</i> inclusa ne la littera sua [&hellip;], a la quale respondendo dico che prego V(ostra) S(ignoria) se degni operare et provedere che(?) <i>quele [?] se hano ad mandare in qua se mandino senza superiore et senza capo, usando in questo ogni vostra diligentia; et quando [?] se gli habia ad dare capo, prego vostra signoria proveda chel non sia alcuno de queli dui soni nominati per vostra signoria in e[ss]a cedula,</i> perche vostra Signoria mi fara <i>gratia et piacere singulare per molti digni respecti.</i></p></blockquote>
+<blockquote><p>I have understood what Your Ladyship has written to me in the <i>note in cipher</i> enclosed in your letter. In reply I beg Your Ladyship to be so good as to act and provide that <i>those [?] who are to be sent here be sent without a superior and without a head, using in this all your diligence; and when [?] a head is to be given to them, I beg Your Ladyship to see that it be none of those two</i> soni <i>named by Your Ladyship in that note,</i> for Your Ladyship will do me <i>a singular favour and pleasure, for many worthy reasons.</i></p></blockquote>
+<figure class="creveal" data-src="reveal/galeazzo1466.json"></figure>
+<p>The question mark in round brackets marks a doubtful word in the clear part. Those in square brackets stand for the two signs without a value.</p>
+<p><b>Who was to be sent?</b> The sign that would tell us is one of the two without a value. A word such as &ldquo;men&rdquo; would fit. Early in 1466 Francesco Sforza was raising more troops for France, according to P. Ghinzoni (1890, p. 344). That the letter is about these troops is an inference.</p>
+<p><b><i>Soni</i></b> is what the signs give. It may stand for <i>sono</i>, &ldquo;are&rdquo;: &ldquo;none of those two who are named&rdquo;. We have not corrected it.</p>
+
+<h2 id="key"><span class="num">02</span> How the key was found</h2>
+<p>There is no decipherment on the letter. The signs were copied, and the copy was fixed with checksums before any key was tried. A program then looked for the key that makes the signs look most like Italian, by the groups of four letters that are common in that language.</p>
+<ul>
+<li>A first version of the program failed: it gave strings of one letter. A rule for how often each letter may occur, and one against three equal letters in a row, put this right.</li>
+<li>All eight runs then ended at the same solution, with a score of &minus;561.42. Ten copies of the letter with its signs shuffled reached &minus;723.58 at best.</li>
+<li>For the review of the contribution, an AI agent wrote the program again in another language and ran it on the same first copy. It found the same solution with the same score in 3 of 10 attempts. Shuffled signs reached &minus;755.71 at best.</li>
+<li>The key was then tidied by hand from the words. One sign of the copy was changed after the text was seen, in <i>cedula</i>.</li>
+</ul>
+<div class="tablewrap"><table>
+<thead><tr><th>Letter</th><th>Signs</th></tr></thead>
+<tbody>
+<tr><td>a</td><td>6 9 S s5</td></tr>
+<tr><td>b</td><td>8</td></tr>
+<tr><td>c</td><td>4</td></tr>
+<tr><td>d</td><td>Z</td></tr>
+<tr><td>e</td><td>4o 7 H</td></tr>
+<tr><td>f</td><td>8o</td></tr>
+<tr><td>g</td><td>1o</td></tr>
+<tr><td>h</td><td>Zo</td></tr>
+<tr><td>i</td><td>2+ x</td></tr>
+<tr><td>l</td><td>A L</td></tr>
+<tr><td>m</td><td>T</td></tr>
+<tr><td>n</td><td>#</td></tr>
+<tr><td>o</td><td>g v y</td></tr>
+<tr><td>p</td><td>oa</td></tr>
+<tr><td>q</td><td>Ao Ko</td></tr>
+<tr><td>r</td><td>p</td></tr>
+<tr><td>s</td><td>+o</td></tr>
+<tr><td>ss</td><td>op</td></tr>
+<tr><td>t</td><td>th</td></tr>
+<tr><td>u</td><td>C b q</td></tr>
+<tr><td>z</td><td>Pi</td></tr>
+</tbody></table></div>
+<p>The labels describe the shapes: <i>4o</i> is a 4 tied to an o, <i>+o</i> a cross with a ring, <i>#</i> a double-barred cross. The signs <i>ff</i> and <i>ut</i> have no value. Eight Milanese keys that this project holds were compared by eye with the result, and none of them agrees as a whole.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<p>The margin is thin, and we state it openly.</p>
+<ul>
+<li>57 of 60 cipher words are sure, which is 95.0%. This project calls a text complete from 95% on, so one word less would make it partial.</li>
+<li>The three holes are the two signs without a value and <i>essa</i>. The sign for its double <i>s</i> occurs once and has its value only from this word.</li>
+<li>Three more words, <i>zifra</i>, <i>qua</i> and <i>habia</i>, each have a letter whose sign occurs only once. We count them because both the sense and the search of the review give these letters. Counted as holes, they would leave 54 of 60, or 90%.</li>
+<li>The usual statistical test passes: the text scores far better than with random keys, and better than any key fitted to shuffled signs.</li>
+<li>One AI reader copied the signs, and nobody made a second copy without knowing the text. The review did not compare the signs with the images. The reading was reviewed by an AI model, and no person has checked it.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is still open</h2>
+<ul>
+<li><b>The two signs</b>, <i>ff</i> and <i>ut</i>, and the word <i>soni</i>.</li>
+<li><b>Other letters of the same box.</b> Nos. 116&ndash;117 and 128 also have lines in cipher and have not been looked at. If one of them uses this key, it could settle the signs. They stay in the catalogue as entry 4415. A sheet with news from Panigarola, no. 186, has a different key.</li>
+<li><b>Print.</b> Volume IV of the dispatches of the Milanese ambassadors in France, by Mandrot and Samaran, and a study by C. Manfredini of 2018 on letters of this box were not opened for this work. The check for our catalogue on 6 December 2026 notes that Manfredini quotes no. 69 of the box, and it found no printed reading of no. 149. We still do not say that the text is unpublished.</li>
+<li><b>A second copy of the signs</b> from the images, made without knowing the text.</li>
+</ul>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, Potenze sovrane, Galeazzo Maria Sforza, scatola 1458, no. 149r: <a href="https://archivinazionali.cultura.gov.it/it/unita-documentaria/-/ud/view/20556078" rel="noopener">Portale Archivi Nazionali, unit 20556078</a>, view 11 of 105. The portal has its own terms for images, so none is shown here.</li>
+<li>P. Ghinzoni, &ldquo;Spedizione sforzesca in Francia (1465&ndash;1466)&rdquo;, <i>Archivio storico lombardo</i> 17 (1890). It was searched in full and does not quote this letter.</li>
+<li>V. Ilardi, <i>Dispatches with Related Documents</i>, vol. III, begins on 11 March 1466 and so does not cover it.</li>
+<li>Brice Dudout, with Claude agents, <a href="https://github.com/dbourdeau/cyphersolver/pull/4554" rel="noopener">PR #4554</a>.</li>
+</ul>
+<p class="muted">Transcription, key, reading, solver and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/galeazzo1466">targets/galeazzo1466</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

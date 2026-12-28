@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A cipher notice with a telephone number, Batavia 1916</title>
+<meta name="description" content="A private notice in a Batavia newspaper of 20 September 1916, in Dutch, with every letter moved two places on. It gives a telephone number and a short message. All 9 cipher words come from the key.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">Vgnghqqp &middot; bguvkgp &middot; xahgpvcejvki<br>Telefoon &middot; zestien &middot; vijfentachtig<br>v &rarr; t &middot; g &rarr; e &middot; n &rarr; l</div>
+  <p class="kicker">Batavia, Dutch East Indies &middot; letter shift &middot; 20 September 1916 &middot; key recovered from the ciphertext alone</p>
+  <h1>A cipher notice with a telephone number, Batavia 1916</h1>
+  <p class="sub">Somebody in Batavia put a telephone number and a private message into the newspaper, in the simplest of ciphers.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; complete &middot; 9 of 9 cipher words</span></p>
+<dl>
+  <dt>The notice</dt><dd>A private advertisement in Dutch, no. 11828. It is not signed, and nobody is identified.</dd>
+  <dt>Where</dt><dd><i>Het Nieuws van den Dag voor Nederlandsch-Indi&euml;</i> (Batavia), 20 September 1916, <a href="https://resolver.kb.nl/resolve?urn=ddd:010169219:mpeg21:p004" rel="noopener">page 4</a> (KB, the national library of the Netherlands, on Delpher).</dd>
+  <dt>The cipher</dt><dd>Each letter is printed two places on in the alphabet.</dd>
+  <dt>How the key was found</dt><dd>By trying every shift. Only this one gives Dutch.</dd>
+  <dt>What it says</dt><dd>&ldquo;Telephone sixteen eighty-five. At my home we are free. Adieu!&rdquo;</dd>
+  <dt>Still open</dt><dd>Who wrote it, and to whom.</dd>
+  <dt>Credit</dt><dd>Craig Vander Galien, with Google Gemini: find, transcription, key, reading and translation (<a href="https://github.com/dbourdeau/cyphersolver/pull/4538" rel="noopener">PR #4538</a>).</dd>
+</dl>
+</div>
+
+<h2 id="text"><span class="num">01</span> The notice</h2>
+<figure data-credit="KB, national library of the Netherlands, Het Nieuws van den Dag voor Nederlandsch-Indi&euml;, 20 September 1916, p. 4, via Delpher"><img src="batavia1916_notice.jpg" alt="Newspaper notice in bold type between two black bars: Vgnghqqp, bguvkgp, xahgpvcejvki. Da oa vjwku bap ya xta Adieu! 11828" loading="lazy"><figcaption>The notice, with the newspaper&rsquo;s number 11828. Only <i>Adieu!</i> is in clear.</figcaption></figure>
+<figure class="creveal" data-src="reveal/batavia1916.json"></figure>
+<blockquote lang="nl" translate="no"><p>Telefoon &mdash; zestien &mdash; vijfentachtig. Bij &mdash; mij &mdash; thuis &mdash; zijn wij &mdash; vrij &mdash; Adieu!</p></blockquote>
+<blockquote><p>Telephone &mdash; sixteen &mdash; eighty-five. At my home we are free &mdash; Adieu!</p></blockquote>
+<p>&ldquo;Sixteen eighty-five&rdquo; is the number 1685. By the contributor&rsquo;s notes, the same newspaper prints &ldquo;Tel. 1685 Welt.&rdquo; in a florist&rsquo;s advertisement on 30 October 1916. We did not check that page, and nothing shows that the florist had to do with the notice.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<p>To read, go two letters back in the alphabet: <i>v</i> is t, <i>g</i> is e, <i>n</i> is l. The Dutch <i>ij</i> is written as y, so it is printed as <i>a</i>, six times.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>One shift gives nine Dutch words from 44 letters, and no letter had to be corrected.</li>
+<li>For this site an AI agent compared all 44 letters with the newspaper page. They agree. No person has checked the letters or the reading.</li>
+<li>The contributor searched the newspapers on Delpher to 31 October 1916, and several websites, for an answer or a solution. None was found. The DECODE database could not be reached.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is still open</h2>
+<p>The writer and the person addressed. A search of the same paper for 1915 to 1917 found no other notice of this kind. Older notices in letter ciphers from an Amsterdam newspaper have their own pages: <a href="nieuws1880.html">1880</a> and <a href="nieuws1896.html">1896</a>.</p>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li><i>Het Nieuws van den Dag voor Nederlandsch-Indi&euml;</i>, no. 220, 20 September 1916, p. 4, advertisement 11828: <a href="https://resolver.kb.nl/resolve?urn=ddd:010169219:mpeg21:a0048" rel="noopener">KB, Delpher</a>.</li>
+<li>Craig Vander Galien, with Google Gemini, <a href="https://github.com/dbourdeau/cyphersolver/pull/4538" rel="noopener">PR #4538</a>.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/batavia1916">targets/batavia1916</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

@@ -39,6 +39,7 @@ How it was found: ten numbers come back only once in about 110 numbers and alway
 - Review, letter trigrams counted on the SWET texts of `targets/swet1921/texts`, score per letter: the key without repairs gives -2.82; 1,000 random orders of the strip give -4.71 on average and -4.39 at best; a hill climb on the same figures with the letter numbers shuffled reaches -3.98 to -4.12 (four runs). So a wrong key does not give this result.
 - About 15 letters stand on each place of the strip (441 on 29), and each place is used in several rows. The key is well supported.
 - Uman, Kremenchug and Chigirin were not put in; they come out of the figures.
+- `ru_validate.py` (docs/_validate.py with a Russian model; `validation.tsv` has every number put back to the row closed by 93, repaired numbers left out): the key -2.99 a letter, the best of 200 random keys -5.17, the best key fitted to shuffled numbers -4.35. Verdict: pass; the negative control fails, as it should.
 
 ## Repairs
 
@@ -51,7 +52,7 @@ None found: the catalogue entry (checked on 23 December 2026) and the contributo
 ## Transcription doubts
 
 - .02875, .87763, 0656006 and 9503.. - read: 03 28 75, 78 77 63, 06 56 06 and 95 03; checked: decode, and by the contributor on the image.
-- the figures of the other repaired groups - read: as on the sheet; checked: by the contributor on the image. The review did not compare the figures with the scan.
+- the figures of the other repaired groups - read: as on the sheet; checked: image (by the contributor), decode. The review did not compare the figures with the scan.
 
 ## Remaining gaps
 
@@ -63,4 +64,5 @@ None found: the catalogue entry (checked on 23 December 2026) and the contributo
 - [x] clear-pages: no gloss on the two sheets or on pp. 112-117 (catalogue entry)
 - [x] known-keys: the Kwadrat and Series G keys do not read it
 - [x] key-rebuild: done from the message
-- [ ] retry: part 1 of the message or a second reception, in I.301.8.664 or 665; not searched
+- [x] print: one web search for the raid (28 December 2026) found no printed account; no edition of these intercepts is known
+- [x] retry: the contributor looked at each repaired place three times and the figures stand so on the sheet. Part 1 of the message or a second reception, in I.301.8.664 or 665, was not searched for

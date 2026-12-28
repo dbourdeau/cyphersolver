@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The cipher &ldquo;Fatma&rdquo;: Karakhan to Tashkent, 15 February 1921</title>
+<meta name="description" content="Moscow tells Tashkent that its cipher &ldquo;Fatma&rdquo; is compromised, in a telegram written in that same cipher. The key was found from the figures alone: 72 of 113 words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">66 14 43 55 51 97 91 35 16 70 33 51<br>шифр «Фатьма»</div>
+  <p class="kicker">Moscow &rarr; Tashkent &middot; pairs of figures for letters &middot; 15 February 1921 &middot; key from the ciphertext alone, partial</p>
+  <h1>Karakhan to Tashkent on the cipher &ldquo;Fatma&rdquo;, 15 February 1921</h1>
+  <p class="sub">Moscow scolds its office in Tashkent for giving a cipher away, and says so in the very cipher that it declares lost.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; partial &middot; 72 of 113 words</span></p>
+<dl>
+  <dt>The telegram</dt><dd>Lev Karakhan, Deputy People&rsquo;s Commissar for Foreign Affairs in Moscow, to the office of the Commissariat in Tashkent, no. 385, 15 February 1921. A Polish station at Lw&oacute;w took it down.</dd>
+  <dt>Where</dt><dd>Central Military Archive, Warsaw (CAW-WBH), I.301.8.653, part 2, <a href="https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=12" rel="noopener">PDF pp. 12&ndash;15</a>. No. 6247 of our catalogue.</dd>
+  <dt>The cipher</dt><dd>A pair of figures stands for a letter, and a frequent letter has up to eight pairs. The telegram itself names the cipher: &ldquo;Fatma&rdquo;.</dd>
+  <dt>How it was deciphered</dt><dd>By a computer search on the figures, then by hand. No key, crib or decipherment of the time was used.</dd>
+  <dt>What it says</dt><dd>Tashkent sent one dispatch both in clear and in cipher. The cipher is therefore lost, and Rosenberg will bring new ones.</dd>
+  <dt>Still open</dt><dd>41 words. Most have one or two wrong letters; two short pieces are lost.</dd>
+  <dt>Credit</dt><dd>Craig Vander Galien, with Google Gemini: transcription, key, reading and translation (<a href="https://github.com/dbourdeau/cyphersolver/pull/4539" rel="noopener">PR #4539</a>).</dd>
+</dl>
+</div>
+
+<h2 id="says"><span class="num">01</span> What the telegram says</h2>
+<p>The office in Tashkent had sent its dispatch no. 372 twice: once in clear and once in cipher, with the same number and the same signatures. Anyone who held both had the solution of the cipher in hand. Karakhan is severe:</p>
+<blockquote><p>We reg[a]r[d] this as a c[r]im[e]; immediately hold to strict accountabilit[y] those directly responsible. The cipher &ldquo;Fatma&rdquo;, in which [?this] telegram is enciphered, we consider complet[e]ly compromised.</p></blockquote>
+<p>Letters in brackets are wrong or missing in the output of the key. The telegram goes on:</p>
+<ul>
+<li>The copy in clear did not even have a note that Comrade K. Vinogradova had enciphered the text.</li>
+<li>Only the Centre may introduce ciphers. Tashkent must not introduce any of its own.</li>
+<li>The keys that Tashkent had sent are extremely unreliable (the word is damaged). Their use &ldquo;leads to the compromise of secret information&rdquo;.</li>
+<li>Rosenberg will bring new ciphers and full instructions, for Tashkent and for Surits.</li>
+</ul>
+<p>Two short passages, on the work of the cipher section and on a telegram for Surits, are broken by losses.</p>
+
+<h2 id="people"><span class="num">02</span> The people</h2>
+<p>These identifications are the contributor&rsquo;s; we did not check them. Yakov Surits was the Soviet representative in Kabul. Marcel Rosenberg left Moscow in April 1921 and reached Kabul by way of Tashkent on 26 May, as first secretary there (<i>Dokumenty vneshnei politiki SSSR</i>, vol. IV, pp. 714&ndash;715 and 799&ndash;800). That agrees with the end of the telegram. The office in Tashkent was headed by D. Yu. Gopner.</p>
+<p>Four telegrams between Moscow and Tashkent of 18 to 24 February 1921 lie in the same Polish file. They use another system, a code of three-figure groups marked ZLATA, and are not deciphered.</p>
+
+<h2 id="cipher-named"><span class="num">03</span> The cipher &ldquo;Fatma&rdquo;</h2>
+<figure class="creveal" data-src="reveal/fatma1921.json"></figure>
+<p>The telegram has 288 groups of five figures. The first figure is set aside, and the rest is cut into pairs. Of the 100 possible pairs, 96 occur: 91 stand for letters and five for signs. Three pairs are a full stop, one is a quotation mark and one is the sign &#8470;. There are no spaces between words, and &#1081; is mostly written as &#1080;.</p>
+<p>A doubled letter, as in &#1086;&#1076;&#1085;&#1086;&#1074;&#1088;&#1077;&#1084;&#1077;<b>&#1085;&#1085;</b>&#1086;, is written with two different pairs. No pair is ever followed by itself, although chance would give nine or ten such cases.</p>
+
+<h2 id="key"><span class="num">04</span> How the key was found</h2>
+<p>Three groups that the typist had begun wrongly or repeated were first removed. A program then tried keys on the first 560 pairs and scored each result by the letter groups that are common in Russian. A stretch of 95 pairs that did not behave like the rest was left out. It used no guessed words.</p>
+<p>In the middle of the telegram, figures were lost in reception, and from there the pairs are cut in the wrong place. Moving the cut by one figure, over about 180 figures, puts this right. The exact ends of that stretch were chosen because they give Russian. Without the move, 63 words are exact and not 72.</p>
+<p>The search was then run again on the whole telegram, and 16 pairs were set by hand.</p>
+
+<h2 id="check"><span class="num">05</span> How sure it is</h2>
+<ul>
+<li>The key gives 72 of 113 words (63.7%) exactly. If &#1080; for &#1081; and &#1077; for &#1101; are accepted, and one verb in another form, the number is 79. We ran the contributor&rsquo;s script and got the same count.</li>
+<li><b>A test on unseen text.</b> The last 149 pairs were put aside before the search. They were scored after each of three versions of the search. The key of the third, from the first part alone, gave 8 of the 23 words there, or 7 in strict spelling. Its score was &minus;1.35 a letter; ten shuffled versions gave &minus;2.00 on average, and none did as well. The split was not published beforehand, so its order rests on the contributor&rsquo;s record. The 16 pairs set by hand came later and are not covered by this test.</li>
+<li><b>A test on the whole text.</b> The reading scores &minus;2.69 a letter. The best key fitted to shuffled figures reaches &minus;3.55.</li>
+<li>Four pairs rest on one exact word each, and four more only on a corrected word. One of these, 85, is doubtful: it may be &#1081; or &#1080;.</li>
+<li>We compared the key with 17 other Russian tables of two-figure numbers in this repository. The best agreement is 7 values of 96, which is chance. It is a new table.</li>
+<li>The contributor&rsquo;s AI agents copied all 288 groups from the scans twice. The two copies agree, after six doubtful figures were settled on the images. We did not open the scans. The reading was reviewed by an AI model; no person has checked it.</li>
+</ul>
+
+<h2 id="open"><span class="num">06</span> What is still open</h2>
+<ul>
+<li><b>Two losses in reception</b>: after &ldquo;careful[ly]&rdquo;, before the words on the cipher section, and in the sentence on the telegram for Surits. The figures are not on the sheet.</li>
+<li><b>Slips in single words.</b> The figures stand so on the only known copy. In one place two groups, 00591 and 68225, seem to have changed places; the output of the key leaves them as they are.</li>
+<li><b>Four pairs</b>, 47, 73, 74 and 89, do not occur, so their values are not known.</li>
+</ul>
+<p>Only another reception, or the copy kept in Moscow, could settle these. No other message in &ldquo;Fatma&rdquo; is known. Archives in Moscow were not searched.</p>
+
+<h2 id="sources"><span class="num">07</span> Sources</h2>
+<ul>
+<li>Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, I.301.8.653, part 2, PDF pp. <a href="https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=12" rel="noopener">12</a>&ndash;<a href="https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=15" rel="noopener">15</a>: typed copy from the station at Lw&oacute;w, no. 298, 22 February 1921. The scans are linked, not reproduced.</li>
+<li><i>Dokumenty vneshnei politiki SSSR</i>, vol. IV, pp. 714&ndash;715 and 799&ndash;800, as cited by the contributor.</li>
+<li>Craig Vander Galien, with Google Gemini, <a href="https://github.com/dbourdeau/cyphersolver/pull/4539" rel="noopener">PR #4539</a>. The Russian letter statistics of the second test are from work by tttzqw with Gemini 4 Carbon (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/stomoniakov1921">targets/stomoniakov1921</a>).</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/fatma1921">targets/fatma1921</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

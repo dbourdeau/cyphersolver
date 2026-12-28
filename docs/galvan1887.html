@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>General Galv&aacute;n to the Secretary of War, 10 February 1887: a number cipher</title>
+<meta name="description" content="A letter of General P. A. Galv&aacute;n from Guadalajara, 10 February 1887, with five passages in numbers. The key was found from the numbers alone: 16 of 18 cipher words come out whole.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">12 22 41 91 62 40 64 16 61 47 64<br>dia no se hace {la jornada completa}</div>
+  <p class="kicker">Guadalajara &rarr; Mexico City &middot; two-figure numbers for letters &middot; 10 February 1887 &middot; key from the ciphertext alone</p>
+  <h1>General Galv&aacute;n to the Secretary of War, 10 February 1887</h1>
+  <p class="sub">A general explains why he does not want a detachment to march by night, or by day. He puts his doubts about the men into numbers, and no clear copy is known.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext alone &middot; 16 of 18 cipher words</span></p>
+<dl>
+  <dt>The letter</dt><dd>General P. A. Galv&aacute;n, 5th Military Zone, to the Secretary of War, Guadalajara, 10 February 1887. It repeats a telegram. Five passages are in cipher, the rest is in clear.</dd>
+  <dt>Where</dt><dd>Archivo Hist&oacute;rico de la Secretar&iacute;a de la Defensa Nacional, Operaciones Militares, XI/481.4/11796, <a href="https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11796.pdf#page=23" rel="noopener">PDF pp. 23&ndash;24</a>.</dd>
+  <dt>The cipher</dt><dd>Two figures for one letter, from a table with three rows.</dd>
+  <dt>How it was deciphered</dt><dd>By a computer search for a table that gives Spanish. No clear copy or key sheet was found.</dd>
+  <dt>What it says</dt><dd>If the detachment marches by night, the men may scatter. By day it cannot finish the stage.</dd>
+  <dt>How sure</dt><dd>The text is short: 92 numbers. It reads as Spanish and fits the clear words, but our statistical test is only partly in its favour. See <a href="#check">below</a>.</dd>
+  <dt>Still open</dt><dd>Two words with one wrong letter each.</dd>
+  <dt>Credit</dt><dd>tox5tox5, with Claude Opus 5.6: find, copy, key and Spanish reading (<a href="https://github.com/dbourdeau/cyphersolver/issues/4569" rel="noopener">#4569</a>, CC BY 4.0).</dd>
+</dl>
+</div>
+
+<h2 id="letter"><span class="num">01</span> The letter</h2>
+<p>The first part of the letter is in clear and is about a detachment of the 5th Regiment. It is to go from Colima to Manzanillo, and from there by ship to Mazatl&aacute;n. Galv&aacute;n asks approval for taking it by rail from Armer&iacute;a to Manzanillo. (We have only the contributor&rsquo;s summary of this part.) Then he gives his reasons. The cipher words are in bold, and brackets mark the two words that are not settled:</p>
+<blockquote><p>porque de lo contrario si la efect&uacute;a <b>de noche la oscuridad perjuicio</b> y falta de <b>[clases]</b> me hacen <b>temer un [desbandamiento]</b> y si de <b>dia no se hace</b> la jornada completa y en el intermedio del camino no hay lugar &aacute; donde pernocte y <b>subsiste el mismo temor anterior</b>. Espero esa superioridad se sirva resolverme.</p></blockquote>
+<p>In English (translated by an AI agent):</p>
+<blockquote><p>because otherwise, if it makes the march by night, the darkness, harm and the lack of non-commissioned officers make me fear that the men will scatter; and if by day, the whole stage is not done, and half-way there is no place where it can spend the night, and the same fear as before remains. I hope that this superior office will be pleased to decide.</p></blockquote>
+<p>There is no link between <i>oscuridad</i>, &ldquo;darkness&rdquo;, and <i>perjuicio</i>, &ldquo;harm&rdquo;. That is what the numbers give.</p>
+<figure class="creveal" data-src="reveal/galvan1887.json"></figure>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<p>The second figure is at the head of the column. In the first row 41, 61 and 71 are all <i>a</i>. A dash is a cell that does not occur.</p>
+<table>
+<thead><tr><th>First figure</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th></tr></thead>
+<tbody>
+<tr><td>4, 6, 7</td><td>s</td><td>a</td><td>o</td><td>r</td><td>e</td><td>b</td><td>&ndash;</td><td>c</td><td>u</td><td>&ndash;</td></tr>
+<tr><td>2, 8, 9</td><td>ch</td><td>n</td><td>i</td><td>t</td><td>&ndash;</td><td>&ndash;</td><td>p</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td></tr>
+<tr><td>1, 3, 5</td><td>j</td><td>&ndash;</td><td>d</td><td>l</td><td>&ndash;</td><td>&ndash;</td><td>h</td><td>&ndash;</td><td>m</td><td>&ndash;</td></tr>
+</tbody>
+</table>
+<p>The letters <i>b, ch, p, j</i> and <i>h</i> rest on one number each. The key was compared with 1,757 key files of this project, and none fits. Other officers used tables of the same kind with other orders of the letters: see <a href="mierteran1878.html">Mier y Ter&aacute;n at Veracruz</a> and <a href="cuellar1877.html">eight keys of 1877 to 1882</a>.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<p>The key was made to give Spanish, so good Spanish alone does not prove it. This is what we have.</p>
+<ul>
+<li><b>For it.</b> The 92 numbers are of 40 kinds, but they fall into only 18 cells of the table. 90 of the 92 agree with the text. All five passages are plain Spanish, and they join the clear words before and after them.</li>
+<li><b>The statistical test.</b> We asked whether a key fitted to the same numbers in a random order gives text that looks as Spanish as this one. If every number may have any letter, the result is weak: the reading is better (&minus;2.095 for each letter) than the best of six such keys (&minus;2.246), but not by much.</li>
+<li><b>The same test with the table.</b> If the numbers of one cell must have the same letter, the reading passes clearly (the best random result is &minus;3.267). This test takes the three groups of first figures as known.</li>
+<li><b>What was not published.</b> The search program is not in the contributor&rsquo;s post, so we could not run the search again. We ran the key over the numbers and got the same words.</li>
+<li><b>The scans.</b> The contributor&rsquo;s AI model compared every number with the scan a second time. For this site nobody did: the archive&rsquo;s server refused our request. The reading was reviewed by an AI model. No person has checked the numbers or the text.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is still open</h2>
+<ul>
+<li>For <i>clases</i> the numbers give <i>claces</i>, and for <i>desbandamiento</i> they give <i>descandamiento</i>. Both have 47, <i>c</i>, in the wrong place. The sense is clear. Only a clear copy or an answer could settle the two words. Because the text has fewer than 40 cipher words, this site counts it as read with two words open.</li>
+<li>The contributor found no clear copy on the pages before and after.</li>
+<li>Printed literature and the DECODE database were not searched.</li>
+</ul>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>AHSEDENA, Operaciones Militares, XI/481.4/11796, on <a href="https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11796.pdf#page=23" rel="noopener">Mem&oacute;rica M&eacute;xico</a>. The scan is linked, not reproduced.</li>
+<li>tox5tox5, with Claude Opus 5.6, <a href="https://github.com/dbourdeau/cyphersolver/issues/4569" rel="noopener">#4569</a>, CC BY 4.0.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/galvan1887">targets/galvan1887</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>
