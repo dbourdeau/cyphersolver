@@ -63,36 +63,36 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "partial",
-   "where": "Pencil letters over some numbers of the sheet (a partial decipherment of the time). Bernardo Montalvo recovered the key from two other telegrams of the same volume (nos. 458 and 459 of the index in https://doi.org/10.5281/zenodo.25595075). Daniel Bourdeau, 27 December 2026 (research/sweep_2026-12-27_ahsedena_4815/candidates.json; catalogue entry 13017): tried the published key of Bernardo Montalvo on this telegram and noted a draft reading. No printed reading is known; Roberto Narváez's book of 2019 and article of 2025 were not checked.",
-   "found": "after reading",
-   "used": false
+   "exists": "unpublished",
+   "where": "Bernardo Montalvo (0xmontalvo) published the four-row key (rows O, T, Z, S, from the 14-15 April 1920 telegrams); Daniel Bourdeau recorded an unpublished draft reading in catalogue #13017 (vetting.key_held). Partial pencilled letters also appear on the sheet.",
+   "found": "before attempt",
+   "used": true
   },
   "inputs": [
-   "images"
+   "images",
+   "published key"
   ],
-  "attack": "ciphertext-only",
-  "human_role": "Automated cryptanalysis and visual transcription from Memórica PDF scan.",
+  "attack": "published key",
+  "human_role": "Visual transcription verification from Memórica PDF scan and replay/control packaging.",
   "tools": [
-   "Python 4-band shift solver",
+   "Python 4-band shift replay",
    "Python bigram control script"
   ],
   "models": [
    "Gemini"
   ],
   "first_date": "2026-12-28",
-  "last_date": "2026-12-28"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
    "date": "2026-12-28",
-   "kind": "solver",
+   "kind": "key from source",
    "technique": [
-    "key-structure hypothesis",
-    "crib testing"
+    "key matching"
    ],
-   "what": "Recovered all four consecutive band shifts (01=o, 27=t, 53=z, 79=s) and confirmed 102/107 tokens mechanically, with 5 single-letter telegraph slips marked.",
-   "result": "worked"
+   "what": "Applied Bernardo Montalvo's published four-row Clave Sría. de Guerra key (rows O, T, Z, S: 01=o, 27=t, 53=z, 79=s, from the 14-15 April 1920 telegrams) to the 107 transcribed tokens; 102/107 tokens (95.3%) and 16/19 cipher words (84.2%) decode literally, with 3 words (5 single-letter telegraph slips) marked in brackets.",
+   "result": "partial"
   },
   {
    "date": "2026-12-28",
@@ -108,15 +108,17 @@
  "outcome": {
   "class": "read in part",
   "key": "recovered",
-  "method": "key recovered from ciphertext-only",
-  "method_basis": "Four-band shifted-alphabet recovery verified on high-resolution scan crop.",
+  "method": "read with known key",
+  "first_break": false,
+  "method_basis": "Applied Bernardo Montalvo's published Clave Sría. de Guerra key (rows O, T, Z, S, from 14-15 April 1920 telegrams; catalogue #13017 vetting.key_held) to the transcription verified on the Memórica scan.",
+  "key_evidence": "Pencil letters of the time over some of the numbers agree with the key; Bernardo Montalvo recovered the same four rows (O, T, Z, S) from two other telegrams of the volume (PDF pp. 39-40 and 46-49).",
   "contribution": [
-   "transcription",
-   "key recovered"
+   "transcription"
   ],
   "fraction_read": 0.8421,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
+  "fraction_read_source": "Measured by docs/_replay.py over reading.md: 16/19 cipher words exact (84.2%, 3 marked words = 3 holes; 102/107 cipher tokens exact = 95.3%, 0.0% unmarked).",
   "verification": [
    "matched control",
    "historical consistency"
@@ -124,7 +126,7 @@
   "validation": {
    "date": "2026-12-28",
    "verdict": "pass",
-   "notes": "Passed docs/_replay.py --check (95.3% unit exact, 0% unmarked), docs/_check_profile.py, and control.py."
+   "notes": "Passed docs/_replay.py --check (84.2% word exact, 95.3% unit exact, 0.0% unmarked), docs/_check_profile.py, and control.py."
   },
   "provenance": "contributed",
   "credits": [
@@ -135,25 +137,31 @@
     "date": "2026-12-27"
    },
    {
-    "who": "agp1p7",
-    "role": "solution",
-    "note": "Transcription, 4-band key recovery, replay, control, reading, and translation.",
-    "date": "2026-12-28"
-   },
-   {
     "who": "bourdeau",
     "role": "prior solution",
+    "published": false,
+    "note": "Draft reading held in catalogue #13017 (vetting.key_held).",
     "date": "2026-12-27",
-    "source": "research/sweep_2026-12-27_ahsedena_4815/candidates.json",
-    "note": "Tried the published key of Bernardo Montalvo on this telegram and noted a draft reading."
+    "source": "research/sweep_2026-12-27_ahsedena_4815/candidates.json"
    },
    {
     "who": "montalvo",
-    "role": "prior solution",
-    "date": "2026-12-23",
-    "source": "https://doi.org/10.5281/zenodo.25595075",
-    "covers": "the key, from two other telegrams of the volume",
-    "note": "Recovered this key (starting letters O, T, Z, S) from the telegrams of 14 and 15 April 1920 (nos. 458 and 459 of the index); this telegram is not in the index."
+    "role": "key or decipherment used",
+    "note": "Published Clave Sría. de Guerra key (rows O, T, Z, S), recovered from the telegrams of 14 and 15 April 1920 (nos. 458 and 459 of the index). This telegram is not in the index.",
+    "source": "https://doi.org/10.5281/zenodo.25595075"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "note": "Full transcription, key replay, control, reading, and translation.",
+    "date": "2026-12-28"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "3 marked cipher words (cap[i]tal, segurida[de]s, inf[o]rmand[o])",
+    "blocker": "needs-physical-access",
+    "detail": "Five single-letter telegraph/encipherer slips on the received sheet (92 for 95, 17 39 for 16 38/37 38, 10 for 01, 91 for 01/48/68). Because no surviving period key sheet is held, these 3 words count as holes under README Conventions (16/19 = 84.2%); consulting the sender's draft or a surviving period key sheet in AHSEDENA is needed to confirm the slips."
    }
   ],
   "texts": [
@@ -181,16 +189,6 @@
    }
   ],
   "key_file": "key.tsv",
-  "notes": "No image in the repository; linked to Memórica México scan.",
-  "fraction_read_source": "16 of 19 cipher words follow from key.tsv and the transcription; a word with a corrected or supplied letter counts as a hole.",
-  "key_evidence": "Pencil letters of the time over some of the numbers agree with the key; Bernardo Montalvo recovered the same four rows (O, T, Z, S) from two other telegrams of the volume (PDF pp. 39-40 and 46-49).",
-  "first_break": false,
-  "gaps": [
-   {
-    "item": "cap[i]tal, segurida[de]s, inf[o]rmand[o]",
-    "blocker": "no-key-material",
-    "detail": "one or two letters each; the figures on the sheet are clear and do not give the word"
-   }
-  ]
+  "notes": "No image in the repository; linked to Memórica México scan."
  }
 }
