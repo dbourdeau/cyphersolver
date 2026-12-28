@@ -20,8 +20,11 @@ No person has copied or checked the sheet. `collate4.py` aligns the four copies 
 
 **Rule** (maintainer decision of 28 Dec 2026, four copies, recorded in `../../NOTES.md`). A place is settled when at
 least two copies read it undoubted and agree, and no other reading has as many undoubted copies; otherwise it stays a
-hole. A cipher word is sure when it was sure in the first count (not a code word valued from the print, not a
-probable word, not an emended word) and its place is settled with A's word, the word the reading uses.
+hole. The rule settles places on the sheet, whatever A read (session decision of 28 Dec 2026, `../../NOTES.md`): a
+settled place is counted with its settled reading. Where that is A's word, the word is sure when it was sure in the
+first count (not a code word valued from the print, not a probable word, not an emended word). Where it is another
+word, the first count's verdict on A's word does not apply and the settled word is judged on its own
+(`SETTLED_READINGS` in `collate4.py`). One place is of this kind: token 38, settled as "sig.".
 
 **Doubts.** A counts as undoubted except the five words flagged after the decode (rig., both T., or, me; tokens 38, 3,
 21, 17, 106). B's doubts are those of `../blind_copy_2026-12-28/collate.py`, C's those of
@@ -55,7 +58,7 @@ never / newer, a null), 106 (me / M / M / M) and 107 (are / are. / are. / are., 
 | 25 | twenty | A + B + D | C doubts |
 | 30 | Capt | A + C + D | B doubts; C's and D's alternatives are punctuation only (a hole with `--strict`) |
 | 31 | Genl. | A + B + D | C doubts |
-| 38 | sig. | C + D | not A's word (rig., flagged): a hole in any case (first count: probable Sig.); unsettled with `--strict` |
+| 38 | sig. | C + D | **new**: not A's word (rig., flagged); the sheet reads "sig.", the abbreviation Sig. (signed) before W. T. Sherman, read as written: sure; unsettled with `--strict` (then a hole, A's rig. = probable Sig.) |
 | 47 | Sept | A + B + D | C doubts |
 | 58 | he | A + D | **new**: B and C doubt he / be; D reads he undoubted |
 | 65 | to | A + B + D | C doubts |
@@ -100,14 +103,19 @@ The date (29 Sept 1864), the address, the foot figure 54 and the docket agree in
 
 ## Count
 
-90 cipher words; **75 sure (83.3%)** by the four-copy rule (74, 82.2%, with `--strict`: Capt a hole); 15 holes: the
-8 of the first count (ink, muscle, maxim, was, rig., T. = L., or = N., me = M.) and 7 copy holes (tokens 3, 7, 44,
+90 cipher words; **76 sure (84.4%)** by the four-copy rule (74, 82.2%, with `--strict`: Capt a hole and the rig. /
+sig. place unsettled); 14 holes: 7 of the first count (ink, muscle, maxim, was, T. = L., or = N., me = M.) and 7 copy holes (tokens 3, 7, 44,
 53, 66, 74, 88: T. of W. T., G of A. A. G., recd, D of J. D., acknowledge, the second A. of A. A., G of G. M.).
 After the three-way collation: 73 of 90 (81.1%; strict 72, 80.0%); after the two-copy collation 70 of 90 (77.8%);
-before it 82 of 90 (91.1%). Two copy holes move to sure: the (22) and he (58). No sure word becomes a hole. No word of
-the reading changes.
+before it 82 of 90 (91.1%). Two copy holes move to sure: the (22) and he (58); and token 38 moves to sure with its
+settled reading "sig." (the first version of this collation, earlier on 28 Dec 2026, kept it a hole because it counted
+places with A's word only: 75 of 90, 83.3%). No sure word becomes a hole. The reading's words are unchanged; at token
+38 the sheet is now read "sig." as written, where the reading had {Sig.} as a probable correction of "rig.".
 
-The rig. / sig. place is settled as "sig." by C and D (B doubts it, A flags rig.); the word stays a hole of the first
-count, because the reading's word is A's and the four-copy rule does not by itself turn the probable "Sig." into a
-reading (and `--strict` leaves the place unsettled). The 7 copy holes are workable: a person reading the Ball State
+The rig. / sig. place is settled as "sig." by C and D (B doubts it, A has rig.): two copies undoubted, and no other
+reading has as many. The word is the abbreviation Sig. (signed) before "W. T. Sherman", read as written. A's "rig."
+(the contributor read r from the letter shape) and the explanations offered for it, a Morse slip of one space or a code
+word of the unknown card, are superseded (`../../NOTES.md`). With `--strict` the place is unsettled and A's word keeps
+its first-count hole. No other place is settled with a reading that differs from A's: "M" for me (106) and "n" for or
+(17) are doubted in every blind copy and stay unsettled. The 7 copy holes are workable: a person reading the Ball State
 images can settle them. No copy calls the scan illegible at any of them.

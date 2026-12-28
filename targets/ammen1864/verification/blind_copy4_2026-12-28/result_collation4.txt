@@ -47,9 +47,11 @@ unsettled places:
   token  99 newer        null    A 'newer' / B 'never' / C 'never' (doubted) / D 'newer' (doubted)
   token 106 me           cipher  A 'me' (doubted) / B 'M' (doubted) / C 'M' (doubted) / D 'M' (doubted)
   token 107 are          null    A 'are' / B 'are.' (doubted) / C 'are.' / D 'are.' (doubted)
-cipher words: 90; sure by the four-copy rule: 75 = 0.833; holes: 15
-hole -> sure against the three-copy count: 22 the, 58 he
+cipher words: 90; sure by the four-copy rule: 76 = 0.844; holes: 14
+hole -> sure against the three-copy count: 22 the, 38 rig., 58 he
 sure -> hole against the three-copy count: none
+sure with a settled reading other than the first copy's word: 1
+  token  38 rig.         -> 'sig.' (settled reading, read as written)
 holes:
   token   3 T.           grid 1 r7 c6  unsettled
   token   6 was          grid 1 r4 c6  first count: was (probable forces)
@@ -58,7 +60,6 @@ holes:
   token  17 or           grid 1 r7 c1  first count: or (emended N.); unsettled
   token  18 muscle       grid 1 r8 c1  first count: muscle (code, printed text)
   token  21 T.           grid 1 r6 c5  first count: T. (emended L.); unsettled
-  token  38 rig.         grid 1 r7 c4  first count: rig. (probable Sig.); settled as 'sig.', not the first copy's word
   token  44 recd         grid 1 r1 c4  unsettled
   token  53 D            grid 1 r8 c3  unsettled
   token  66 acknowledge  grid 2 r3 c1  unsettled

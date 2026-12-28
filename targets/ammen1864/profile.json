@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "ammen1864",
- "title": "Headquarters Department of the Ohio to Brig. Gen. Ammen, Knoxville, 29 Sept 1864 (Ball State DMR LSTACivWar 2072): Union route cipher reconstructed and read in part, 75 of 90 cipher words sure by the four-copy rule",
+ "title": "Headquarters Department of the Ohio to Brig. Gen. Ammen, Knoxville, 29 Sept 1864 (Ball State DMR LSTACivWar 2072): Union route cipher reconstructed and read in part, 76 of 90 cipher words sure by the four-copy rule",
  "documents": [
   {
    "id": "ammen-1864-09-29",
@@ -198,6 +198,15 @@
    ],
    "what": "Blind fourth copy of pages 2070-2071 made by an AI agent with no repository access, no key, no reading and no sight of the other three copies, from the Ball State IIIF images (verification/blind_copy4_2026-12-28/, 21 doubts counted by its copyist; main ones L13 M / No, follwing, acknwledge, the G-sign, newer / never), collated four ways word by word (collate4.py, COLLATION4.md). Maintainer decision (NOTES.md): with four copies a place is settled when at least two copies read it undoubted and agree and no other reading has as many undoubted copies; first copy undoubted except the five words flagged after the decode; punctuation-only alternatives not doubts (strict count given). 107 body places: 72 agree in all four, 20 settled (16 cipher words), 15 unsettled (10 cipher words). Settled by the fourth copy: the (22) and he (58), read undoubted with the first; no sure word becomes a hole. The rig. / sig. place is settled as sig. by the third and fourth copies, not with the first copy's word: still a hole. Count: 75 of 90 cipher words sure (0.833), 15 holes (8 of the first count, 7 copy holes); strict 74/90 (0.822, Capt a hole). No reading word changed. Tier unchanged: read in part, open avenues.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Session decision under the maintainer's delegation (NOTES.md): the copy rule settles places on the sheet, whatever the first copy read. collate4.py now counts a settled place with its settled reading. One place is settled with a reading other than the first copy's: token 38, where the third and fourth copies read sig. undoubted and no other reading has as many undoubted copies; the word is the abbreviation Sig. (signed) before W. T. Sherman, read as written, and is sure. The first copy's rig. (the contributor read r from the letter shape) and the Morse-slip and code-word explanations become history. M for me (106) and n for or (17) are doubted in every blind copy and stay unsettled. Count: 76 of 90 cipher words sure (0.844), 14 holes (7 of the first count, 7 copy holes); strict 74/90 (0.822: Capt a hole, the sig. place unsettled). Tier unchanged: read in part, open avenues.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -220,9 +229,9 @@
    "independent clear copy",
    "statistical test"
   ],
-  "fraction_read": 0.833,
+  "fraction_read": 0.844,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Four-copy count, 28 Dec 2026 (verification/blind_copy4_2026-12-28/COLLATION4.md, maintainer decisions in NOTES.md): 90 cipher words, 75 sure (0.833); holes: 3 code words valued from the printed text only (ink, muscle, maxim), 2 probable (was = forces, rig = Sig.), 3 emended (or = N., T. = L., me = M.), 7 copy holes where fewer than two of the four copies read the word undoubted. 74/90 (0.822) if the punctuation-only alternatives on Capt are counted as doubts. Earlier: 73/90 (two-of-three rule, 28 Dec 2026; strict 72/90), 70/90 (two-copy rule, 28 Dec 2026), 82/90 (escalation pass 28 Dec 2026, one copy), 83/90 (integration check 14 Nov 2026, me not counted), 85/90 (contributor).",
+  "fraction_read_source": "Four-copy count, 28 Dec 2026 (verification/blind_copy4_2026-12-28/COLLATION4.md, maintainer decisions in NOTES.md): 90 cipher words, 76 sure (0.844), the place of token 38 counted with its settled reading sig. (Sig., signed; session decision of 28 Dec 2026); holes: 3 code words valued from the printed text only (ink, muscle, maxim), 1 probable (was = forces), 3 emended (or = N., T. = L., me = M.), 7 copy holes where fewer than two of the four copies read the word undoubted. 74/90 (0.822) if the punctuation-only alternatives on Capt and sig. are counted as doubts. Earlier: 75/90 (four-copy rule counted with the first copy's word only, 28 Dec 2026), 73/90 (two-of-three rule, 28 Dec 2026; strict 72/90), 70/90 (two-copy rule, 28 Dec 2026), 82/90 (escalation pass 28 Dec 2026, one copy), 83/90 (integration check 14 Nov 2026, me not counted), 85/90 (contributor).",
   "provenance": "project",
   "credits": [
    {
@@ -248,17 +257,13 @@
     "blocker": "no-key-material"
    },
    {
-    "item": "'rig' before W. T. Sherman: probable 'Sig.' (American Morse slip) or a code word of the unknown card",
-    "blocker": "no-key-material"
-   },
-   {
     "item": "three words emended from the grid and the printed text ('T.' = L., 'or' = N., 'me' = M.); only the sender's copy (NARA RG 393) can show what was meant",
     "blocker": "needs-physical-access"
    },
    {
     "item": "7 copy holes where fewer than two of the four copies (first copy; blind second, third and fourth copies of 28 Dec 2026) read the word undoubted: recd, G of A. A. G., T. of W. T., D of J. D., acknowledge, G of G. M., the second A. of A. A.",
     "blocker": "workable",
-    "detail": "All three blind copies doubt a letter in each; all four give the word the grid and the print want (the fourth writes acknwledge, doubted; three see a raised mark after the T. of W. T.). A person reading the Ball State images (LSTACivWar 2070) can settle them; no copy calls the scan illegible there (verification/blind_copy4_2026-12-28/COLLATION4.md). The blind copies also read sig. (settled as sig. by the third and fourth copies, not counted as a reading) and M and offer n for or: a person on the image could turn those emendations into readings."
+    "detail": "All three blind copies doubt a letter in each; all four give the word the grid and the print want (the fourth writes acknwledge, doubted; three see a raised mark after the T. of W. T.). A person reading the Ball State images (LSTACivWar 2070) can settle them; no copy calls the scan illegible there (verification/blind_copy4_2026-12-28/COLLATION4.md). The blind copies also read M and offer n for or: a person on the image could turn those emendations into readings. (Their sig. at token 38 is settled by the third and fourth copies and counted as the reading Sig.)"
    }
   ],
   "texts": [
@@ -271,23 +276,23 @@
     "translation": "reading.md",
     "language": "en",
     "state": "read in part",
-    "read_share": 0.833,
+    "read_share": 0.844,
     "summary": "Sherman's order of 28 Sept, relayed from Nashville, recalls Burbridge with his forces to Nashville or the nearest convenient point on the L. & N. rail road; Schofield's headquarters ask Ammen to forward it, acknowledge receipt and report, adding that Burbridge may not have this cypher.",
     "reading_review": {
      "grade": "B",
      "by": "Brice Dudout (with Claude)",
      "date": "2026-11-14",
-     "note": "read as sentences; clear text printed in the Official Records; one word unresolved at the 14 Nov 2026 review. Note updated 28 Dec 2026 (an AI agent for the project, after four copies of the sheet): 15 of 90 cipher words open (3 code words valued from the print, 2 probable, 3 emended, 7 copy holes), 75 sure"
+     "note": "read as sentences; clear text printed in the Official Records; one word unresolved at the 14 Nov 2026 review. Note updated 28 Dec 2026 (an AI agent for the project, after four copies of the sheet): 15 of 90 cipher words open (3 code words valued from the print, 2 probable, 3 emended, 7 copy holes), 75 sure. Updated again 28 Dec 2026: token 38 settled as sig. (Sig.) by the copy rule, 14 open (1 probable), 76 sure"
     },
     "cipher_words": 90,
-    "holes": 15
+    "holes": 14
    }
   ],
   "key_file": "key.json",
   "notes": "No image is reproduced (NoC-US 1.0, watermark, commercial use needs HCHS permission). The leads 1432 and 2097 of the catalogue are one object; their date 1862 should read 1864. Daniel's vetting of lead 1432 (4 Nov 2026) already gives the 1864 date and the Official Records page; lead 2097 is closed there as its duplicate.",
   "codes_open": {
-   "open": 5,
-   "tokens_open": 5
+   "open": 4,
+   "tokens_open": 4
   },
   "key_evidence": "Parallel clear text: the Official Records print the same dispatch (series I, vol. XXXIX, part 2, p. 524); the route gives the printed text where the print does not paraphrase, except where the code words and three emended words stand; the print stops after “he has this”.",
   "fraction_read_unit": "words"
