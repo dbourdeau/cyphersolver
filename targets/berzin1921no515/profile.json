@@ -5,8 +5,8 @@
  "documents": [
   {
    "id": "no515",
-   "read": "read in part",
-   "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.660, part 1, PDF p. 107, upper message",
+   "read": "read",
+   "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.660, part 1, PDF p. 107, upper message; second copy: part 2, PDF pp. 130-131",
    "date": "8 July 1921",
    "year": 1921,
    "country": "Soviet Russia",
@@ -29,7 +29,7 @@
     "by": "llm from images",
     "source": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=107",
     "image_quality": "fair",
-    "notes": "Copied by the contributor's agent (issue #4388). Not compared with the scan in the review."
+    "notes": "Copied by the contributor's agent (issues #4388, #4573). The first copy was compared with the scan in the review, the second was not."
    }
   }
  ],
@@ -60,7 +60,7 @@
  },
  "conditions": {
   "first_date": "2026-12-26",
-  "last_date": "2026-12-26",
+  "last_date": "2026-12-27",
   "prior_solution": {
    "exists": "no",
    "found": "not found",
@@ -110,10 +110,25 @@
    "technique": [
     "key matching"
    ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "Second, handwritten copy found in part 2, pp. 130-131, and copied: 123 groups.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "reading",
+   "what": "The two copies put together, each group from one of them: 18 of 19 words exact (9 and 13 alone). Review: decoded again, the same output; first copy compared with the sheet, all 131 groups agree.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "key_file": "key.json",
   "method": "read with known key",
@@ -125,10 +140,10 @@
   "verification": [
    "key confirms"
   ],
-  "fraction_read": 0.4737,
+  "fraction_read": 0.9474,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading.md: 9 of 19 words exact in the output of the key.",
+  "fraction_read_source": "reading.md: 18 of 19 words exact in the output of the key, from two copies.",
   "provenance": "contributed",
   "credits": [
    {
@@ -144,7 +159,7 @@
    {
     "who": "johansson",
     "role": "solution",
-    "note": "Transcription, use of the key, reading and translation, with Google Gemini; MIT licence.",
+    "note": "Transcription of both copies, use of the key, reading and translation, with Google Gemini; MIT licence (issues #4388, #4573).",
     "date": "2026-12-26",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4388"
    }
@@ -160,26 +175,26 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "ru",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 19,
-    "holes": 10,
-    "read_share": 0.4737,
-    "floor_used": false,
+    "holes": 1,
+    "read_share": 0.9474,
+    "floor_used": true,
     "reading_review": {
-     "grade": "B",
-     "by": "PR review of #4388 (AI agent, for the maintainers); not a person",
+     "grade": "A",
+     "by": "PR review of #4573 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "date": "2026-12-26",
-     "note": "The sense is clear, but half of the words have a wrong letter."
+     "date": "2026-12-28",
+     "note": "Two whole Russian sentences and a signature; one letter is missing. At 21 places the letter was chosen between two copies by the sense."
     },
     "summary": "Stop sending newspapers by courier and through Reval: Moscow receives them faster by another way."
    }
   ],
   "gaps": [
    {
-    "item": "ten words with a wrong or missing letter",
-    "blocker": "workable",
-    "detail": "a second copy is needed: none in part 1 or in the pages looked at in part 3 (contributor, 27 Dec 2026); I.301.8.660 part 2, pp. 124-140, and NARA M316 roll 43 not searched"
+    "item": "восем for восемь in both copies",
+    "blocker": "illegible",
+    "detail": "The letter was not received or not sent."
    }
   ],
   "notes": "No image in the repository. No person has checked the reading."

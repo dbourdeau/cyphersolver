@@ -1,8 +1,44 @@
 {
  "schema_version": 1,
  "target": "tamaulipas1882",
- "title": "Seven telegrams between the generals in Tamaulipas and the War Ministry, 1882 to 1886, in four three-row number tables",
+ "title": "Eight telegrams between the generals in Tamaulipas and the War Ministry, 1879 to 1886, in four three-row number tables",
  "documents": [
+  {
+   "id": "11686 p. 172",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11686, PDF p. 172",
+   "date": "1879-07-29",
+   "year": 1879,
+   "country": "Mexico",
+   "route": "Tampico -> Mexico City",
+   "places": {
+    "from": "Tampico",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Clear copy of the time, on the telegram.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 53,
+    "distinct": 34,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11686.pdf#page=172",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the image in the review. No person has checked it."
+   }
+  },
   {
    "id": "11689 p. 14",
    "read": "read",
@@ -62,8 +98,8 @@
     "partial": false
    },
    "length": {
-    "tokens": 33,
-    "distinct": 21,
+    "tokens": 64,
+    "distinct": 37,
     "unit": "code groups",
     "measured": true,
     "file": "transcription.txt"
@@ -262,7 +298,7 @@
   ],
   "summary": "Two-digit numbers for letters. The tens figure picks one of three rows (a to j, l to r, s to z), the units figure the letter in the row; three numbers for each letter. Four tables; C also has numbers for ch and ll.",
   "symbol_kind": "digits",
-  "distinct_symbols": 87,
+  "distinct_symbols": 89,
   "diacritics": {
    "used": false
   },
@@ -299,7 +335,7 @@
    "claude-opus-5-6"
   ],
   "first_date": "2026-12-27",
-  "last_date": "2026-12-27"
+  "last_date": "2026-12-28"
  },
  "solution": [
   {
@@ -326,6 +362,12 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 310 tokens, 63 types, es-modern order 4: reading -2.612 per letter; random keys -7.181 (z 10.7); key annealed onto shuffled ciphertext best -3.308 (mean -3.503, z 7.5); annealer on the real text -2.914. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Issue #4505 and the reply in issue #4428, repeated by script: key A gives 48 of 53 numbers of the telegram of 29 July 1879, with 21 = g and 23 = f new; the 31 numbers of the first six words of the ministry's answer are all right.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -334,7 +376,7 @@
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Clear copies of the time in the same files.",
   "key_file": "key.tsv",
-  "key_evidence": "The key D of the telegram of December 1882 gives 159 of the 164 numbers it covers in two telegrams of August 1884; A, C and E rest on one or two telegrams each and their clear copies.",
+  "key_evidence": "The key D of the telegram of December 1882 gives 159 of the 164 numbers it covers in two telegrams of August 1884; A, made in 1882, gives 48 of 53 numbers of a telegram of 1879; C and E rest on one telegram each and their clear copies.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -373,10 +415,10 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.612; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -2.914 Key D only; the other keys have files of their own."
   },
-  "fraction_read": 0.975,
+  "fraction_read": 0.977,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 156 of 160 cipher words; 131 straight from the key, 25 with a slip from the clear copies, 4 not settled.",
+  "fraction_read_source": "decode.py --check: 170 of 174 cipher words; 143 straight from the key, 27 with a slip from the clear copies, 4 not settled.",
   "provenance": "contributed",
   "credits": [
    {
@@ -398,9 +440,46 @@
     "role": "key or decipherment used",
     "note": "Clear copies of the seven telegrams (exp. 11689, 11690, 11693).",
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11689.pdf#page=313"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher",
+    "date": "2026-12-27",
+    "note": "The telegram of 29 July 1879 in key A. With Claude Opus 5.6; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4505"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-27",
+    "note": "Copies of the telegrams. With Claude Opus 5.6; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4505"
    }
   ],
   "texts": [
+   {
+    "doc": "11686 p. 172",
+    "label": "29 July 1879, Flores: the rising at Presas put down",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 29 July 1879, Flores: the rising at Presas put down",
+    "translation": "translation.md",
+    "summary": "The movement for Negrete at Presas is put down and its leaders are dead.",
+    "cipher_words": 8,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "6 of 8 cipher words straight from the key, 2 with a slip in the numbers from the clear copy, 0 not settled.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4505 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Read in Spanish: clear and cipher together. 6 of 8 cipher words straight from the key, 2 with a slip in the numbers from the clear copy, 0 not settled. Not compared with the scan. No person has checked it."
+    }
+   },
    {
     "doc": "11689 p. 14",
     "label": "15 January 1882, Flores: the company at Tamazunchale",
@@ -435,16 +514,16 @@
     "reading_section": "## About 19 January 1882, draft of the answer: it stays until the 31st is in Tampico",
     "translation": "translation.md",
     "summary": "The company stays until the whole of the 31st battalion is in Tampico.",
-    "cipher_words": 8,
+    "cipher_words": 14,
     "holes": 0,
     "read_share": 1.0,
-    "note": "8 of 8 cipher words straight from the key.",
+    "note": "14 of 14 cipher words straight from the key.",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #4428 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-27",
-     "note": "Read in Spanish: connected text, clear and cipher together. 8 of 8 cipher words straight from the key. Not compared with the scan. No person has checked it."
+     "note": "Read in Spanish: connected text, clear and cipher together. 14 of 14 cipher words straight from the key. Not compared with the scan. No person has checked it."
     }
    },
    {
@@ -569,11 +648,6 @@
     "item": "persecucion, aquellos (twice) and fuerza, 14 October 1882",
     "blocker": "no-key-material",
     "detail": "46, 99 and 17 occur only here, and some letters have no number."
-   },
-   {
-    "item": "the first six words of the ministry's answer of January 1882",
-    "blocker": "workable",
-    "detail": "The issue marks them as cipher but does not list their numbers."
    }
   ]
  }

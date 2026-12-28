@@ -1,0 +1,27 @@
+{
+  "catalogue_ids": [12682, 12684, 6622],
+  "target": "swet1921no315",
+  "system": "SWET-RU (Soviet 1921 diplomatic two-digit Russian substitution + 28-column transposition Order 021)",
+  "order_code": "021",
+  "first_break": true,
+  "order_source": "28-column SWET Order 021 (absent from targets/swet1921/pool.tsv, targets/swet1921/catalogue.tsv, and targets/swet1921_latin/orders.tsv; cross-referenced with companion targets/swet1921no555), applied with 0 DOF to the first-ever decipherment of Catalogues #12682, #12684, and #6622.",
+  "width": 28,
+  "payload_digits": 808,
+  "pairs": 404,
+  "shape": "28 columns x 28..29 rows = 808 digits (24 columns of length 29, 4 columns of length 28)",
+  "counter_notes": {
+    "data_group_00175": "L04 g4 (index 37, between 00025 and 00050) is a genuine 5-digit cipher data group, NOT a counter",
+    "garbled_counters": "01100 at index 103 (00100 slot) and 00025 at index 129 (00125 slot)",
+    "joined_groups_split": ["L09 0551115751 -> 05511 15751", "L13 59850N86531 -> 59850 86531"]
+  },
+  "indicators": {
+    "opener": "02846",
+    "early": "3742150278 (a=021, c=808)",
+    "late": "3385892181 (e=808, b=021)",
+    "trailing_fill_digits": 2
+  },
+  "readout_order_0based_block_to_col": [
+    13, 20, 27, 14, 2, 7, 3, 17, 19, 0, 26, 12, 23, 6, 16, 15, 4, 10, 18, 22, 25, 9, 11, 5, 21, 24, 1, 8
+  ],
+  "external_substitution_table": "targets/swet1921/key.tsv (strictly external frozen table, zero edits)"
+}

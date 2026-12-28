@@ -5,11 +5,11 @@ An anonymous modern slip (squared paper, loose in the volume, Gallica view 154) 
 Marks as in no. 87; clear text in ⟨angle brackets⟩.
 
 ## Reading
-f. 152r: che io disimuli, poi che senza alcuna occasione ha [?p]ensato di levarmi la reputatione e metermi in compromeso l'honore
+f. 152r: che io disimuli, poi che senza alcuna occasione ha [?p]ensato di levarmi la reputatione e [?metermi] in compromeso l'honore
 f. 152v: ⟨n'insurgerà⟩ lascia [?mostrare] a parte li Ugonotti (89, written in figures)
 
 ## Translation
-f. 152r: [and that I must] dissemble, since without any occasion he has thought to take away my reputation and to put my honour in jeopardy
+f. 152r: [and that I must] dissemble, since without any occasion he has thought to take away my reputation and to [?put] my honour in jeopardy
 f. 152v: [...] he lets the Huguenots show themselves openly
 
 ## Notes
@@ -22,3 +22,5 @@ Count: 24 words, 22 sure, 2 probable, 0 unread (100% by sense; under 300 letters
 Read bar (README Conventions, 19 Nov 2026: sure words only; measured with research/reading_audit/v10_relabel.py, clear text in ⟨⟩ left out): 4 holes in 33 measured words, read share 0.879 (after the inventory of forms and plate 161, 1 Dec 2026).
 
 Recount 24 Dec 2026 (same bar and script; `verification_kubafracek/count_words.py`): 2 holes in 33 measured words, read share 0.939 (before: 4 in 33, 0.879).
+
+Recount 27 Dec 2026 (same bar and script; rule in `verification_p95_2712/RULE.md`; words changed listed in NOTES.md, last section, which replaces what the notes above say of their marks): 3 holes in 33 measured words, read share 0.909 (before: 2 in 33, 0.939).

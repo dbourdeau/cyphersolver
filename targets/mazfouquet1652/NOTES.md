@@ -1,6 +1,6 @@
 # mazfouquet1652: Mazarin to the abbé Basile Fouquet, BnF Français 23202, f. 23 (leads 2745, 2915)
 
-Status: read in part, open avenues (48 of 52 words of the runs left bare, 92.3%)
+Status: read in part, open avenues (two counts for the 52 words of the runs left bare, see the last section: 49, 94.2%, by a criterion fixed beforehand; 50, 96.2%, with a human reader's later look at one accent)
 
 One letter of two pages in clear French with cipher runs. An old hand deciphered nearly all of f. 23r and about a third
 of f. 23v between the lines. The runs left bare are read here, and the last of them gives the place and date:
@@ -60,11 +60,13 @@ Also read: f. 27r, "M. le mareschal de l'Hospital", bare on the leaf.
 ## Transcription doubts
 - f. 23v l. 11, third figure of 12[.] in the gutter - read: 129 = su, supplied from "Méry su(r) Seine"; checked: image, decode, transcription (second reader)
 - f. 23v l. 6, 40 grave - read: 40 grave (pe) where "s'emporter" needs 41 grave (po), taken as a slip; checked: image, decode, transcription
-- 35 with a macron, twice - read: me (et me commande; amener), the usual sign is 35 grave; checked: image, decode, transcription
-- the day, 5 - read: the figure 5, though 5 is also the sign for i, since Mazarin reached Epernay on 2 or 3 January; checked: image, decode, transcription
+- 35 with a macron, twice - read: me (et me commande; amener), the usual sign is 35 grave; checked: image, decode, transcription; the first of the two (f. 23v l. 14) is disputed: macron, circumflex and grave have all been read (last section)
+- the day, 5 - read: the figure 5, though 5 is also the sign for i, since Mazarin reached Epernay on 2 or 3 January; checked: image, decode, transcription; counted as sure since 27 Dec 2026 on KubaFracek's evidence (f. 29r)
 - "M. de Gouville" - read: gloss Gouville; 80 = ga in "gardes", so Gauville is possible; checked: image, decode
 
 ## Remaining gaps
+- "sur", f. 23v l. 11: the last figure of 12[.] is hidden in the binding - blocker: illegible
+- "s'emporter", f. 23v l. 6: the sign is 40 grave (pe) where the word needs po; a slip of the writer - blocker: workable; no better image can change it
 - Address leaf: `478 10 14 14 18 40 61 71 67 19 70 4 5` (48 struck), about 13 groups without accents, another system - blocker: no-key-material; too short alone
 - The other ciphered leaves: canvases 3-112 (to f. 63) looked through on 23 Dec 2026 (last section); every bare run found and read there is in Chéruel's print. The leaves after f. 63 were not looked at; they are other letters, not part of this one - blocker: workable
 - The copy at Aff. étr., France 887, f. 4 - blocker: needs-physical-access; not seen
@@ -81,7 +83,7 @@ Also read: f. 27r, "M. le mareschal de l'Hospital", bare on the leaf.
 `docs/_validate.py` on the bare runs of f. 23 (`validation.tsv`, 128 signs of 60 types): **underdetermined**, the text is too short for a table of this size. The evidence is the test on ff. 26-27.
 
 Images: Gallica btv1b9063488m, canvases 3-6, 40-42, 47-49 (not committed). Worked by Claude Opus 5.6 run by Brice Dudout;
-second reading by another agent of the same model; no human check yet.
+second reading by another agent of the same model. A human reader has looked at one accent only (last section).
 
 ## Independent transcription, a second test of the table, and the address leaf (2026-12-23, KubaFracek)
 Work by Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek). Files in `verification_kubafracek/`.
@@ -172,3 +174,32 @@ The same model could not have settled the guessed values: the chosen one is amon
 which this table has not been shown to have, or words the copies left out. Blocker: too few places, and no gloss. 80a is "ga" in "garnison" but falls on "J'ay" at the head of f. 50r: open.
 `full_text_f34-63.txt` gives clear and cipher parts together (words from the print starred), `translation_f34-63.md` an English translation.
 `fraction_read` still describes f. 23 only and is not changed.
+
+## The four doubtful words of f. 23v again (27 December 2026, Brice Dudout, with Claude agents)
+**Two counts of the 52 words. By the criterion fixed beforehand: 49 (94.2%). With a human reader's look at one accent, made after that measurement: 50 (96.2%).**
+The second departs from the criterion and does not replace the first. `fraction_read` holds the first (0.942; decided on review, 28 Dec 2026, because the accent stays disputed) and its source line gives both.
+
+| word | before | now | why |
+|---|---|---|---|
+| the day, 5 | not counted | counted | **KubaFracek's finding** (his section above, PR #3451): on f. 29r the day stands as a plain figure under an old gloss, and Chéruel V dates the letter 5 January. We only apply it. At the merge of #3451 the maintainers kept 48 of 52 |
+| me | not counted | counted only with the human reader | below |
+| su(r) | not counted | not counted | last figure hidden in the binding; not readable for a further blind AI reader either |
+| s'emporter | not counted | not counted | 40 grave is pe; the sign does not carry po |
+
+**The criterion** was written and hashed before the images were opened in this round (SHA-256 72665149cb167a2b104909608f18c38a0619fd16bd6a70d9cd38b85af7a5b62e). The words and the
+earlier opinions on them were known; only the readings of the accent were blind. For "me" it asked four things of 35 before "co-m(mande)", f. 23v l. 14:
+- (a) the figures are 35: met; the file, the second reading and KubaFracek's transcription all have 35.
+- (b) the accent is not read as a circumflex (35 circumflex = *quelque*): **not met.** A further blind AI reader, shown single signs without text or values, said "circumflex, not sure".
+- (c) at least 80% of the control accents right: met, 17 of 17.
+- (d) the same sign, 35 grave, has the value me elsewhere without this word: met. It stands under old glosses at f. 26r l. 1 "vous me mandez" (`140 35g 34g x 71`, the same in both transcriptions),
+  f. 23r "mes interests" and f. 23v "mes gardes".
+
+So by the criterion "me" stays a gap: 49 of 52.
+
+**The human reader, afterwards.** The accent was shown among three controls whose accents are fixed by old glosses (circumflex, flat bar, grave), with an example of each and "none"; one pass, order shuffled, no values
+named. The rule for the answers was hashed before them (SHA-256 063aba0bccb7682595b1e08496018491ac569e00244a85706a2d131345efefde). The reader chose the grave, got the three controls
+right, and says the expected reading was not seen before answering. With the grave, 35 = me, and the word can be counted: 50 of 52.
+
+**Against us.** This accent has now been read five times: a macron (this file), "macron or grave" (second reading), a circumflex marked doubtful, then "a short bar running into a heavy grave" (KubaFracek),
+"circumflex, not sure" (the further blind reader), a grave (human reader). The human reader is one person, on our side, not an outside check, and the question was asked because the criterion had failed.
+A circumflex would give "et quelque co-mmande", which makes no sense here, but sense was not allowed to decide. `f23_bare_runs.tsv` keeps the sign as first transcribed (35m); the reading, me, is the same with a macron or a grave.

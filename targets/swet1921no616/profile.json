@@ -1,0 +1,194 @@
+{
+ "schema_version": 1,
+ "target": "swet1921no616",
+ "title": "SWET radiogram no. 616, Viktor Kopp (Berlin) to Georgy Chicherin (Moscow), 7 July 1921 (catalogue 9162)",
+ "documents": [
+  {
+   "id": "9162",
+   "country": "Soviet Russia",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Heading and signature in clear; no decipherment on the sheet."
+   },
+   "read": "read in part",
+   "date": "1921-07-07",
+   "year": 1921,
+   "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.660, part 2, PDF pp. 134-135",
+   "route": "Viktor Kopp (Berlin) -> Georgy Chicherin (Moscow)",
+   "places": {
+    "from": "Berlin",
+    "to": "Moscow"
+   },
+   "pages": 2,
+   "length": {
+    "tokens": 690,
+    "distinct": 10,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200704063402id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_2.pdf#page=134",
+    "image_quality": "fair",
+    "notes": "Not compared with the sheet in the review. Compared with the separate transcription on David Oranchak's page: 18 of 148 groups differ, mostly in one figure. 690 figures of text after the opener, counters, indicators and filling are taken off, lost figures included."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "transposition"
+  ],
+  "summary": "SWET cipher of 1921: two-figure Russian table, then a columnar transposition of 29 columns (order 028).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 100,
+  "key_order": "not applicable",
+  "word_division": "none",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "before attempt",
+   "used": false,
+   "where": "David Oranchak, 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/): read in part, with order 028 whose last two columns are the other way round, a transcription, the damaged Russian output and an English summary."
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Vincent Johansson directed the work of Google Gemini (Antigravity); the division of work is not stated. No person has checked the reading.",
+  "models": [
+   "Gemini (Google)"
+  ],
+  "tools": [
+   "decode.py"
+  ],
+  "sessions": "unknown",
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "sibling key",
+   "what": "Letter table of targets/swet1921 and order 028 of targets/brodowski1921no582, both unchanged. Connected Russian.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "what": "Review: letter trigrams of the other SWET texts give -2.50 a letter; mean of 2,000 random orders -3.49, best -3.22.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "Review: decoded with another script, the same text letter for letter; 40 of 61 words exact.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "first_break": false,
+  "method": "read with known key",
+  "method_basis": "Letter table (targets/swet1921) and column order (targets/brodowski1921no582) were both known.",
+  "key_file": [
+   "key.tsv",
+   "key.json"
+  ],
+  "contribution": [
+   "transcription",
+   "sender or date identified"
+  ],
+  "provenance": "contributed",
+  "fraction_read": 0.656,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md: 40 of 61 words exact in the output of the key.",
+  "gaps": [
+   {
+    "item": "21 of 61 words with a wrong, missing or supplied letter",
+    "blocker": "illegible",
+    "detail": "Lost or wrongly received figures; only one copy is known."
+   }
+  ],
+  "verification": [
+   "matched control",
+   "key confirms"
+  ],
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 9162."
+   },
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "note": "letter table of targets/swet1921, unchanged"
+   },
+   {
+    "who": "johansson",
+    "role": "solution",
+    "date": "2026-12-27",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4572",
+    "note": "transcription, order 028 (from targets/brodowski1921no582), reading and translation, with Google Gemini; MIT licence"
+   },
+   {
+    "who": "oranchak",
+    "role": "prior solution",
+    "date": "2026-12-21",
+    "source": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen",
+    "note": "read in part, with order 028 in another form"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "9162",
+    "label": "Berlin to Moscow, radiogram 616 (7 July 1921)",
+    "state": "read in part",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation_en.md",
+    "language": "ru",
+    "cipher_words": 61,
+    "holes": 21,
+    "read_share": 0.656,
+    "summary": "For Litvinov: the Reichstag ratifies the supplementary agreement on prisoners today; lists of about a thousand amnestied are ready; is the Transbalt fit to carry them, and can a Soviet destroyer escort her?",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4572 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Connected Russian; 21 of 61 words have a wrong or missing letter."
+    }
+   }
+  ]
+ }
+}

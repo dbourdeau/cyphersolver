@@ -1,0 +1,6 @@
+PROTOCOL sforza1466, 27 Dec 2026, written before any key trial on no. 149.
+A. Known keys (published Milanese chancery keys in the repository: alessandrosforza1452, bianco1466, cotta1453, cotta1453b, genova1458, gradi1461, montefeltro1458, ottocarretto1458, r5457, r5462, sforza1454, trezzo1464, sforza1597; and the key rebuilt from no. 186).
+ Stage 1, shapes: a key goes to stage 2 only if signs of the same shape as at least 70 percent of the tokens of no. 149 exist in it.
+ Stage 2, decode: pass if 4-gram score of the decode is above all of 1000 decodes with the same key values shuffled.
+B. Solving no. 149 without a key: homophonic search, tokens to letters, Italian 4-gram model built from other texts. Controls: 10 same-length same-inventory token sequences with order shuffled, same search effort. A solution is considered only if (1) its score is above all controls, (2) at least 3 of the best 5 independent restarts agree on 80 percent of tokens, (3) words can be read in running Italian by eye. Only sure words count.
+C. No. 186: the note on the leaf is aligned to the signs, one sign one letter. Measure: signs occurring twice or more, share of occurrences agreeing with one value; control: 1000 alignments of the same signs to the note text rotated or shuffled.

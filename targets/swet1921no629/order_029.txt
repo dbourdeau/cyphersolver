@@ -1,0 +1,9 @@
+# SWET Transposition Order 029 (w = 31, odd width -- with order 024 the widest SWET order known!)
+# Recovered ciphertext-only on Catalogue #9020 (SWET-RU Nr. 629, 12 July 1921) and blind-confirmed
+# on companion wires #11263 (Nr. 281, 22 April 1921, D=4) and #9065 (Nr. 210, 9 April 1921).
+# Absent from targets/swet1921/pool.tsv, targets/swet1921/catalogue.tsv, and targets/swet1921_latin/orders.tsv.
+# Indicators on #9020: a = b = 029, c = e = 898 (28 x 31 + 30 = 898 digits = 449 dinomes)
+# 0-based column readout order (block k -> column c):
+11 18 14 15 28 4 16 19 0 21 10 20 29 1 2 5 23 6 7 17 27 9 12 26 3 8 24 22 13 30 25
+# 1-based column readout order:
+12 19 15 16 29 5 17 20 1 22 11 21 30 2 3 6 24 7 8 18 28 10 13 27 4 9 25 23 14 31 26

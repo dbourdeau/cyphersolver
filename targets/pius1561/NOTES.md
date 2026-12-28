@@ -30,7 +30,8 @@ Lance Skarada recovered the key from pages 9 and 10 alone (806 signs), with a se
 ## What was checked
 
 - The review of 21 December 2026 wrote its own parser from the description of the key. All 304 lines give the contributor's text: 5,220 signs and 121 nulls, none left over. `decode.py` does the same.
-- Compared with the scan: the heading and first line of page 1, and the date and signature on page 10. Pages 2 to 9 were not compared sign by sign.
+- Compared with the scan: the heading and first line of page 1, and the date and signature on page 10. The review did not compare pages 2 to 9 sign by sign.
+- Nithin Nagarajan, with Claude, had 530 signs copied blind from the scan (page 1, heading and lines 1-7; page 5, lines 1-4; page 9, lines 1-19) and the key sought again from them (issue #4496, 27 December 2026). The same system came out, and every value found agrees with `key.tsv`; the marks for *e* and *i* were first taken for one, and b, g, h, x, L and the consonant groups were not found. 477 of the 530 signs agree (90%). On a second look nearly all the differences go the way of the transcription here, and none is a correction. By that check *contiget* and *lemonicensis* are real slips of the copyist.
 - Dates and names fit: 14 December 1560 was a Saturday, and 17 July 1561 is in the second year of Pius IV.
 
 ## Prior work
@@ -42,6 +43,9 @@ No decipherment of this copy was found (catalogue vetting; GitHub). The key shee
 - P12_ADDR02, two struck signs before *Pio* - read: nulls; checked: image (contributor), decode; an abbreviated title (*Nro Sr*) is possible.
 - P04_L17, a sign lost in a fold inside *contrariis* - read: null; checked: image (contributor), decode.
 - slips of the copyist, all as written - read: sper (twice), ilorm, ixta, nlli, descernit, poit, sel, huismodi, admiteretr, sblata, sengulis, snctitatis, lemonicensis, nfrascripti, udelicet, fitque, heritque, filiose eese, iris, el (et), hbidem, fuerunnt, ioande, aga (una), siqnoque, isce, lavelinun, contiget, fust, maiesstad; checked: image (contributor), decode.
+
+- P09_L18, *fust* - read: 7' 20 21; checked: image (issue #4496), decode; the second sign may be 10, which would give *fuit*; not settled at this resolution, still counted as a slip.
+- P05_L26, *udelicet* - read: 22; checked: image (issue #4496), decode; perhaps 22-, which would give *videlicet*; still counted as a slip.
 
 ## Remaining gaps
 
