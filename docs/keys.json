@@ -10502,6 +10502,14 @@
    "note": "29 signs with a letter, 49 of the 101 signs on the page being abjad digits; one joined sign open. targets/arabe2828signs/key.tsv."
   },
   {
+   "id": "k-berlinq474",
+   "label": "Signs of the note in Berlin quart. 474: 17 Arabic letters",
+   "kind": "rebuilt here",
+   "by": "Claude (Anthropic), run by Daniel Bourdeau",
+   "year": 1848,
+   "note": "From the plain text on the same page. Year probable. targets/berlinq474/key.tsv."
+  },
+  {
    "id": "k-saqqara331",
    "label": "The monk Chael's signs, Saqqara: 19 letters",
    "kind": "rebuilt here",
@@ -10513,9 +10521,21 @@
  "links": [
   {
    "key": "k-greek-numeral-complement",
+   "target": "pischoihorol15",
+   "how": "read unchanged",
+   "note": "Burmester's reading of 1975 uses it; middle letters written as strokes."
+  },
+  {
+   "key": "k-greek-numeral-complement",
    "target": "bawitxvii13",
    "how": "read unchanged",
    "note": "Letters as printed in 1904; a few differ from the key and are marked."
+  },
+  {
+   "key": "k-berlinq474",
+   "target": "berlinq474",
+   "how": "rebuilt from",
+   "note": "From the plain text beside the cipher."
   },
   {
    "key": "k-greek-numeral-complement",
@@ -17907,6 +17927,10 @@
   }
  ],
  "source_links": [
+  {
+   "source": "s-cyphersolver",
+   "key": "k-berlinq474"
+  },
   {"source": "s-cyphersolver", "key": "k-saqqara331"},
   {"source": "s-cyphersolver", "key": "k-madrid1628"},
   {"source": "s-cyphersolver", "key": "k-vatgr308"},

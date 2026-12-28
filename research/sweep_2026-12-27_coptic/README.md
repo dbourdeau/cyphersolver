@@ -14,6 +14,9 @@ Work that became a target is written up in its own folder; this file records the
 | `saqqara331` | Saqqara graffito 331, second version, "unknown to me elsewhere" (Thompson) | text read by Delattre 2023; table of its 18 signs (19 letters) made here |
 | `bawitxvii13` | Bawit, chapel XVII, no. XIII (Clédat 1904, p. 85), printed without a remark | read in part with the usual key: a prayer to Apollo, Anoup and Phib |
 | `louvre2406` | Four papyrus fragments in an unknown script, Louvre inv. 2406 (Pierret 1871) | not deciphered; transcribed twice, tested, in progress |
+| `berlinq474` | Berlin, Ms. or. quart. 474 f. 1r, two cipher lines in a Coptic psalmody; the language is Arabic | read in full: key from the plain text on the page |
+| `pischoihorol15` | Hamburg, Pischoi Horol. 15, a scribe's note of 1262 in Bohairic, one word left open by Burmester in 1975 | three more letters of the open word; name not identified |
+| `berlino228` | Berlin, Ms. or. oct. 228 f. 12r, two lines of Arabic figures in a Bohairic hymn book | not deciphered; tested, in progress |
 
 ## How the search was done
 
@@ -27,6 +30,9 @@ Work that became a target is written up in its own folder; this file records the
    cryptograms (nos. XIII and XXXVII) among noise. In a stricter setting, which keeps no. XXXVII and loses the short no. XIII, it was run on 65 downloaded book texts: 125 lines, about 90 looked at, all noise. Short texts can be missed. A second batch of about 40 books (Amélineau, Wessely, Hebbelynck, Evelyn White vol. 1, *ASAE* 38-58, *ZÄS* 33 and 39, *JEA* 15 and 39) gave 58 lines, all noise.
 5. **The Morgan codices from Hamuli.** Hyvernat's photographic edition (Rome 1922) is open on the Internet Archive (`PhantoouLibrary`, 47 volumes, M566-M615 with gaps). A script picked pages with little text; these, the last pages and
    the readers' notes named in the plate indexes were looked at, about 200 pages, mostly at thumbnail size. **No unlisted cipher was found.** Full text pages were not read, so a short cipher note in a margin or between lines can have been missed.
+
+6. **The German catalogue of Oriental manuscripts, Coptic part** (VOHD XXI, vols. 1-7, 1975-2002 and later; open access at the Göttingen Academy, [volume 4](https://rep.adw-goe.de/handle/11858/2336)). Full text searched for *Kryptogr-, Geheimschr-, cryptogram, Zahlenschrift, Chiffre*:
+   the last three rows of the table came from it. The Berlin and Hamburg scans are open (IIIF, public domain). The search finds only what the cataloguers name.
 
 ## Tested and closed without a reading
 
@@ -59,6 +65,7 @@ M588 f. 31v (letters in pairs and in rows of about ten: a writing exercise, *ten
 - **Koptoo** (Munich, database of the Deir el-Bachit ostraca, with cipher entries such as O. DAN kopt 103): offline for security updates since October 2026. Check when it is back.
 - Bir Umm Fawakhir 11; BL Or. 4721 (19) (Crum BM 705); Epiphanius 555; Morgan M506 f. 37r, M633 (not in the 1922 edition); BL Or. 7024 endpaper; P.Berol. 1042 verso (Crum compares it with Epiphanius 555; record 01042 of the Berlin database is another papyrus): images needed.
 - **Louvre E 6550** (7th c., Heracleopolis?): five lines in "unknown" writing, each after a cross, beside Greek subscriptions to a contract. Only the back is photographed online. It may be shorthand.
+- **Not Coptic, a side lead:** the Arabic military manuscript Gotha 258 ends with a recipe in a second cipher, about 15 signs, that F. Wüstenfeld printed in 1879 and could not decipher (*Nachrichten ... Göttingen*, pp. 349-355 with a plate, [EuDML](https://eudml.org/doc/179873)). Later literature not searched.
 - Bawit, MIFAO 111 (1999), p. 97, no. I, in the usual cipher (Delattre 2023, n. 18): not seen, so not known whether it is deciphered there.
 - *P.Pesynthios Louvre* (in press, 2026) and Wisse 1979 itself: not seen.
 

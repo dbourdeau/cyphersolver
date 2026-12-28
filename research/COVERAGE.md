@@ -595,7 +595,7 @@ Five texts found and deciphered (Grec 1038, Grec 2228, Coislin 126, Supplément 
 
 ## Coptic cryptograms in print and in open databases (27 Dec 2026, `sweep_2026-12-27_coptic`)
 
-- **Swept:** the open Internet Archive text of about 1,000 books on Coptic and Christian Egypt and Nubia, searched for *cryptogram* and like words; about 83,000 papyri transcriptions; Kyprianos; the British Museum, Michigan and Louvre collections by keyword. Seven targets came out of it, one of them already read in print; 3 rows. Start from Delattre 2023 (open access, linked in the sweep's README). OCR garbles Coptic, so a cryptogram that its editor does not name would be missed.
+- **Swept:** the open Internet Archive text of about 1,000 books on Coptic and Christian Egypt and Nubia, searched for *cryptogram* and like words; about 83,000 papyri transcriptions; Kyprianos; the British Museum, Michigan and Louvre collections by keyword. The German catalogue VOHD XXI, vols. 1-7, full text. Ten targets came out of it, one of them already read in print; 3 rows. Start from Delattre 2023 (open access, linked in the sweep's README). OCR garbles Coptic, so a cryptogram that its editor does not name would be missed.
 - **Still unswept:** the Hamuli colophons in the Morgan Library, the bulletin *Christian Inscriptions from Egypt and Nubia* 1-10 and 12 on, Doresse and Wisse 1979, Wadi El Natrun and Coptic Museum books (no images found).
 
 ## BnF Hebrew manuscripts (25 Dec 2026, `sweep_2026-12-25_bnf_hebrew`)
