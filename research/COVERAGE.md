@@ -95,7 +95,9 @@ These need browsing by volume, because descriptions rarely note cipher: Riksarki
 digitised Diplomatica volume was sheeted 5-6 Nov 2026, `sweep_2026-11_riksarkivet_turcica`, `_west` and `_consuls`; the other
 105 Stedingk volumes and the Barthelemy, De la Gardie, Tessin and Reuterholm papers were not), the Oxenstiernska
 samlingen and the Kanslikollegium series, and Rigsarkivet TKUA envoy reports (`scandinavia`); TNA State Papers (`uk_tna`);
-AGATHA's envoy series (`belgium_lux`).
+AGATHA's envoy series (`belgium_lux`); Torre do Tombo's Colecção de São Vicente (liv. 1, 1540-1557, paged in full on 11 Dec 2026
+with no cipher seen, `sweep_2026-12-11_antt_csv1`; liv. 2-26 and later not looked at; liv. 3, 6, 7, 8 and 10, 1499-1568, are digitised),
+Corpo Cronológico, Gavetas and Cartas Missivas (`torre_do_tombo`).
 
 ## Needs Daniel
 
