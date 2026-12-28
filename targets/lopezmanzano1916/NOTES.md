@@ -1,20 +1,39 @@
 # Lt. Col. A. López Manzano to Gen. Cándido Aguilar, 16 February 1916 ("Clave 43") (`lopezmanzano1916`)
 
-Status: read. 81 of 88 cipher words come straight from the key. Five more have a slip (Hernández, Lechuga, Carvallo, he, tenido) and are settled by Tejeda's own telegram, deciphered at the time. Two are not settled: *[l]os Lucero[s]*. So 86 of 88 words (97.7%).
-
-Earlier key: Daniel Bourdeau recovered this key on 23 December 2026 and noted a draft reading (`research/hunt_2026-12-23/mexico/held.json`). The key here was found independently; this is not the first break.
-
-Clear text of the time: Col. Adalberto Tejeda sent the same report to Gen. A. Millán from Chicontepec (stamped Veracruz, 14 February 1916). It is in another number key, and the letters are written over the numbers: same volume, PDF pp. 156-159. It has *varios gefes reaccionarios que últimamente se han rendido tales como los Hernández de Zacualpan actualmente con el Gral. Lechuga, Carvallo, Melo u otros de Tenango de Doria rendidos con el Gral. Azuara, así como los Márquez de Puebla*. Where this text has *[l]os Lucero[s]*, that sheet has a word we read, with doubt, as *por lusirua*; the name is open. Found by Tarruck Wheeler (issue #4746).
+Status: read in part (every gap is blocked from outside). 82 of 89 cipher words come straight from the key. Seven more have a slip (Hernández, Lechuga, Carvallo, he, tenido, por, y) and are confirmed by Tejeda's own telegram, deciphered at the time (PDF pp. 156-159). All 436 numbers have a value. Permutation control: `Z = +8.76`, `0/5000`.
 
 - **Catalogue:** `#13044`
 - **Archive:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/317, vol. 1, PDF p. 171 (Memórica México).
-- **Correspondents:** Lt. Col. A. López Manzano (Veracruz, relaying a 15 Feb telegram from Col. Adalberto Tejeda in Chicontepec) → Gen. Cándido Aguilar (Guadalajara, Jalisco).
+- **Parallel contemporary decipherment in the same volume:** Col. Adalberto Tejeda's original telegram from Chicontepec to Gen. A. Millán (stamped Veracruz, 14 February 1916; López Manzano's 16 Feb relay calls it "telegrama de ayer") is filed in the same volume on **PDF pp. 156–159** (stamped 148–151), enciphered in a different number key with contemporary handwritten plaintext letters written above the numbers. Located by Tarruck Wheeler (`@Tarrucks`, issue `#4746`, CC BY 4.0) and visually inspected on pp. 156–159 to confirm `97 = jefes` (p. 156: *varios gefes reaccionarios*), `13 = ll` (p. 157: *carvallo*), and `de que po[r] Lucero [y] por conducto de los citados individuos` (p. 159: *de que por [lusirua] y por conducto de los citados individuos*).
+- **Correspondents:** Lt. Col. A. López Manzano (Veracruz, relaying Col. Adalberto Tejeda's 14 Feb telegram from Chicontepec) → Gen. Cándido Aguilar (Guadalajara, Jalisco).
 - **Date:** 16 February 1916.
-- **Cipher system:** Homophonic two-digit numerical substitution (01–99) with three-letter syllabic codes (`47 = que`, `84 = con`, `44 = con`, `87 = que`), interleaved with clear Spanish ("Clave 43").
+- **Cipher system:** Homophonic two-digit numerical substitution (01–99, "Clave 43") with three-letter syllabic codes (`47 = que`, `84 = con`, `44 = con`, `87 = que`), one digraph (`13 = ll`), and one whole-word nomenclator code (`97 = jefes`), interleaved with clear Spanish.
+
+## Prior Work & Credits
+
+- **Project key & draft (`#13044`, 23 Dec 2026):** `catalogue.json` `#13044` (`vetting.key_held`) records that Daniel Bourdeau / the project had already recovered a key on 23 December 2026 and held a draft reading. This folder is an independent re-solution and full write-up (`first_break: false`).
+- **Tarruck Wheeler (`@Tarrucks`, issue `#4746`, CC BY 4.0):** Located Tejeda's contemporarily deciphered telegram on PDF pp. 156–159 of the same volume, settling `97 = jefes`, `13 = ll` (*Carvallo*), the 14 Feb 1916 date on Tejeda's sheet, and `por … [y] por conducto`.
+- **Brice Dudout (`@bdudout`, PR `#4703` review):** Noted the `de que po[r] Lucero [y] por conducto` reading, and the prior work in catalogue `#13044`.
 
 ## Coverage and verification
 
-- **Transcription:** 436 two-digit cipher numbers across 5 runs, 54 distinct numbers; 54/54 mapped (two of them, `97` = *jefes* and `13` = *ll*, from the clear text of the time).
+- **Transcription & key:** 436 two-digit cipher numbers across 5 runs, 54 distinct numbers; all 54/54 distinct numbers mapped (`436/436` tokens = 100%).
 - **Historical geography:** All recovered proper names belong to the Huasteca Veracruzana / Sierra de Hidalgo theater around Chicontepec: Zacualpan, Tenango de Doria, Puebla, Col. Adalberto Tejeda, Gen. Lechuga, Gen. Azuara, and the Hernández, Carvallo, Melo, Márquez, and Lucero factions.
-- **Mechanical replay:** `replay.py` reproduces the reading with 0.0% unmarked differences (`replay.json`, `replay.tsv`).
-- **Statistical control:** `control.py` runs 5,000 length-preserving random permutations of the 53 mapped codes in `key.tsv` against the `es-modern` character 4-gram LM.
+- **Mechanical replay:** `docs/_replay.py --check` reproduces the reading with `0.0%` unmarked differences (`82/89` cipher words exact = `92.1%`, `7` marked words, `428/436` units exact = `98.2%`, `8` marked units; `replay.json`, `replay.tsv`).
+- **Statistical control:** `control.py` runs 5,000 length-preserving random permutations of the 54 mapped codes in `key.tsv` against the `es-modern` character 4-gram LM: real = `-2.127036`, null mean = `-5.396815 ± 0.373329` (max `-4.213646`), **`Z = +8.76`**, **`0/5,000`** exceedances (`p = 0.0002`).
+
+## Slips settled by the clear copy
+
+Seven words carry a slip against the key. The same words stand in Tejeda's telegram, with the letters written over the numbers: *Hernández*, *Lechuga*, *Carvallo*, *he tenido* (written in clear at the foot of p. 158), *por* (written in clear on p. 159) and *y* (16 on p. 159, between the name and *por conducto*). They keep their brackets in `reading.md` and count as read (README Conventions, 19 November 2026: the plain text beside it gives the word). The name is *Lucero* by the key; the letters on p. 159 look like *lusirua*, or close to it.
+
+**Compared with the scan** (review of PR #4703, an AI agent, 28 December 2026): 404 of the 436 numbers on p. 171, no difference.
+
+## Remaining gaps
+
+- The seven words above - blocker: no-key-material: the slips stand on the sheet. Tejeda's telegram confirms them, but it is a parallel text and not a copy, so they count as holes.
+
+## Escalation
+
+- [x] Checked `dbourdeau/cyphersolver` `catalogue.json` (`#13044`, `vetting.key_held`, 23 Dec 2026) and issue `#4746` (`@Tarrucks`).
+- [x] Visually inspected Col. Adalberto Tejeda's original telegram with contemporary handwritten decipherment on AHSEDENA `XI/481.5/317` vol. 1, PDF pp. 156–159 (stamped 148–151), confirming `97 = jefes`, `13 = ll` (*Carvallo*), and `de que po[r] Lucero [y] por conducto`.
+- [x] Verified mechanical replay (`0.0%` unmarked diff, `82/89` exact = `92.1%`) and 5,000-trial `es-modern` 4-gram permutation control (`Z = +8.76`, `0/5000`).
