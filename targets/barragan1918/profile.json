@@ -1,0 +1,164 @@
+{
+ "schema_version": 1,
+ "target": "barragan1918",
+ "title": "General Juan Barragán, San Luis Potosí, to President Carranza, no. 86, on a train blown up near Tamasopo, February 1918",
+ "documents": [
+  {
+   "id": "t1",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/256, PDF p. 16, 18, 20",
+   "date": "26 February 1918",
+   "year": 1918,
+   "country": "Mexico",
+   "route": "San Luis Potosí -> Mexico City",
+   "places": {
+    "from": "San Luis Potosí",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 505,
+    "distinct": 76,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_256.pdf#page=16",
+    "image_quality": "good",
+    "notes": "Typed three-sheet received telegram, 505 two-digit tokens across 14 runs."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Four consecutive 26-letter shifted alphabets ('clave antigua'): 01-26 (22=a), 27-52 (34=a), 53-78 (58=a), 79-99+00 (96=a, 00=e).",
+  "symbol_kind": "digits",
+  "word_division": "none",
+  "distinct_symbols": 76,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Catalogue #13046 notes no prior decipherment on the sheets or elsewhere.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Automated cryptanalysis and visual transcription from Memórica PDF scans.",
+  "tools": [
+   "Python 4-band frequency solver",
+   "Python bigram control script"
+  ],
+  "models": [
+   "Gemini"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "frequency analysis",
+    "key-structure hypothesis"
+   ],
+   "what": "Recovered all four consecutive band shifts (A=22, 34, 58, 96 with 00=e) automatically via per-band Spanish letter-frequency scoring (499/505 tokens exact).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "2,000 shuffled-key trials in control.py; real key strongly separates from null (p <= 0.0005).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Per-band Spanish frequency analysis on 4-band consecutive alphabet.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.988,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "pass",
+   "notes": "Passed docs/_replay.py --check (98.8% unit exact, 0% unmarked), docs/_check_profile.py, and control.py."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry #13046.",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "note": "Transcription, 4-band key recovery, replay, control, reading, and translation.",
+    "date": "2026-12-28"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "t1",
+    "label": "Telegram no. 86, PDF pp. 16, 18, 20",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.988,
+    "cipher_words": 82,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "Barragán reports a Tampico passenger train carrying 100,000 pesos and 20,000 cartridges was blown up near Tamasopo, blaming railway workers and urging dismissal of the entire Cárdenas division."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository; linked to Memórica México scans."
+ }
+}
