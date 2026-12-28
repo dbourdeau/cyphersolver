@@ -37,5 +37,5 @@ unvermeidlich halte, wenn ohne weiteres im Sinne des Memorandums vorgegangen wir
 - Groups 125-128 (6436 0089 5051 5052) and 131 (7325) have no value; the words of the print that sit there
   (muß ich pflichtgemäß; daß ich) are marked, five holes. 0089 and 0280 (zum), 8096 (unvermeidlich) have doubtful
   figures on the scan.
-- Counted: 151 words of the reading (header included), 7 holes; read_share 0.954. The state and the reading review in
-  profile.json are left to the maintainers.
+- Counted: 151 words of the reading (header included), 7 holes; read_share 0.954. The state stays "read in part":
+  the count is one word over the bar, and that word (erst) is a stem form of the key value.
