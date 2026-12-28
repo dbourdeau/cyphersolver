@@ -134,12 +134,12 @@
 <tbody>
 <tr><td>key recovered here by cryptanalysis: from the ciphertext alone, from a plaintext found elsewhere, or from a plaintext next to the cipher</td><td>1,283</td></tr>
 <tr><td>a key or decipherment that already existed, applied here</td><td>1,049</td></tr>
-<tr><td>neither key nor text obtained (<code translate="no">not solved</code>)</td><td>157</td></tr>
-<tr><td>not a cipher, or the document could not be reached</td><td>77</td></tr>
+<tr><td>neither key nor text obtained (<code translate="no">not solved</code>)</td><td>156</td></tr>
+<tr><td>not a cipher, or the document could not be reached</td><td>78</td></tr>
 <tr><td><b>All records</b></td><td><b>2,566</b></td></tr>
 </tbody>
 </table>
-<p>A negative result is to come with a <b>matched control</b>: a synthetic text of the same length, alphabet and cipher design that the same solver does recover. That is the README&rsquo;s rule. It is not checked: 27 of the 157 <code translate="no">not solved</code> records list a matched control.</p>
+<p>A negative result is to come with a <b>matched control</b>: a synthetic text of the same length, alphabet and cipher design that the same solver does recover. That is the README&rsquo;s rule. It is not checked: 27 of the 156 <code translate="no">not solved</code> records list a matched control.</p>
 <p>A <b>held-out test</b> means finding the key without looking at part of the text, then trying the key on that part. No rule of the project requires it. Some contributors do it and describe it in the target&rsquo;s notes.</p>
 <p>In the protocol some contributors follow, a key found by cryptanalysis is found <b>on part of the text only</b>. The rest is not analysed and serves as validation. The steps are: choose the held-out portion before any work on it; freeze the key with a SHA-256 hash; then decrypt the held-out portion once, with no change to the key. The test passes when the share of letters that make sense reaches 0.85 and beats the best of 200 shuffled keys by at least 0.30. The notes of these targets give the hash, the portion and the score, including when the test fails.</p>
 
@@ -149,10 +149,10 @@
 <thead><tr><th>State</th><th>What it means</th><th>Documents</th></tr></thead>
 <tbody>
 <tr><td><code translate="no">read</code></td><td>coherent sentences, an English translation, and at least 95% of words read</td><td>3,205</td></tr>
-<tr><td><code translate="no">read in part</code></td><td>coherent sentences and a translation, but under 95% of words read</td><td>3,158</td></tr>
+<tr><td><code translate="no">read in part</code></td><td>coherent sentences and a translation, but under 95% of words read</td><td>3,159</td></tr>
 <tr><td><code translate="no">decoded, not read</code></td><td>a decode that does not build sentences: shown, but not counted as a reading</td><td>1,323</td></tr>
 <tr><td><code translate="no">not prose</code></td><td>a key sheet, a code list, figures or names</td><td>128</td></tr>
-<tr><td><b>All entries</b></td><td></td><td><b>7,814</b></td></tr>
+<tr><td><b>All entries</b></td><td></td><td><b>7,815</b></td></tr>
 </tbody>
 </table>
 <p><b>The share of words read</b> (<code translate="no">read_share</code>) counts cipher words only. In a letter that mixes clear text and cipher, it is measured over the words written in cipher; the clear words around them are neither read nor unread and stay out of both numerator and denominator.</p>
@@ -213,7 +213,7 @@
 </tbody>
 </table>
 <p>In at least 164 entries the record itself says the reader was not independent of the work (for example, the same session). At least 114 more are signed by an agent working for the author of the reading. These entries do not meet, or do not clearly meet, the rule of CONTRIBUTING.</p>
-<p>435 <code translate="no">read</code> or <code translate="no">read in part</code> documents have no grade of their own. For 208 of them, the check uses the grade of the reading audit of 22 October 2026, which an AI model gave. 1 have an audit grade that is neither A nor B, and 226 have no grade at all. They are not counted in the table.</p>
+<p>436 <code translate="no">read</code> or <code translate="no">read in part</code> documents have no grade of their own. For 208 of them, the check uses the grade of the reading audit of 22 October 2026, which an AI model gave. 1 have an audit grade that is neither A nor B, and 227 have no grade at all. They are not counted in the table.</p>
 <p><b>The second review of a reading is therefore an AI model reader together with the automated checks. It is not a human review.</b></p>
 <p>The <b>human check</b> (<code translate="no">human_check</code>) is something else. A person compares a passage with the image, without AI help, and records the result: confirmed, corrected or disagreed. It is declared in the record. It covers 33 records (14 confirmed and 19 corrected).</p>
 <p>When a character or an alphabet is doubtful, a contributor can make <b>targeted blind re-readings</b>. A person sees only the doubtful sign, cut out of the image, next to two or three candidate shapes. They do not see the expected reading, the gloss or the context. They choose the shape they see. This confirms or refutes one value, one reading or a whole alphabet without the bias of knowing the answer. It is a check of sign shapes, not a re-reading of the text, and it is recorded as such.</p>

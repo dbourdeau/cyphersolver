@@ -64,6 +64,37 @@
     ],
     "source": "The same names as at Dongola; Budge 1915 gives none."
    }
+  },
+  {
+   "id": "c",
+   "shelfmark": "Cairo, Coptic Orthodox Patriarchate, Miscellany, film COP 11-16, frame 110",
+   "date": "1746 (film record)",
+   "year": 1746,
+   "country": "Egypt",
+   "route": "none (note in a book)",
+   "language": "Greek and Coptic names",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "length": {
+    "tokens": 29,
+    "distinct": 28,
+    "unit": "code groups",
+    "measured": true,
+    "file": "signs_only_cairo.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Internet Archive, COP11-16, n109 (black-and-white film)",
+    "image_quality": "good",
+    "notes": "A second model instance transcribed the page on its own; two letters corrected after it. Probably copied by someone who no longer knew that the groups were numbers; three numbers are cut in two."
+   },
+   "read": "read in part",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "The same names as at Dongola; none on the page."
+   }
   }
  ],
  "system": {
@@ -172,6 +203,21 @@
    "kind": "literature search",
    "what": "Plumley 1982 searched after the find: he had suggested Meliton for 1235, but not the other creatures.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "access",
+   "what": "A further copy found in a Cairo miscellany of 1746 while searching the films of the Coptic Patriarchate; all 24 places matched to the other copies.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "what": "The numbers as London has them with support from Cairo (no. 15 = 113, 16 = 1724, 2001 and 722 or 1722, 21 = 1731, 22 = 612, 23 = 135) run against 355 Coptic magical texts: no more matches in a row than in shuffled texts.",
+   "result": "failed",
+   "technique": [
+    "crib testing"
+   ]
   }
  ],
  "outcome": {
@@ -251,6 +297,27 @@
      "reader_kind": "model",
      "independent": false,
      "note": "The same series of names as in the Dongola copy; read from the print of 1915."
+    }
+   },
+   {
+    "doc": "c",
+    "label": "Cairo, miscellany of 1746, the same series",
+    "transcription": "transcription_cairo.txt",
+    "decryption": "decryption.txt",
+    "language": "cop",
+    "state": "read in part",
+    "cipher_words": 24,
+    "holes": 13,
+    "read_share": 0.458,
+    "summary": "The same names as protective signs of the archangel Michael; a late copy with many slips.",
+    "translation": "translation.txt",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.6, the session that made the reading; not a person",
+     "date": "2026-12-28",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "The same series of names as in the Dongola copy; read from the film."
     }
    }
   ],
