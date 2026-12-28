@@ -275,6 +275,21 @@ The [34 cross labels](f207-209/crosses.md) in the first pass align with 23 cross
 
 The [low bar and hooked stems](f207r/README.md#two-returns-on-the-first-page) restore Larry Beck’s amendments in *en*, *escrite* and *grande*. The sign transcribed g is distinct from the cross that deciphers to g. All six literal replays and the two joins reproduce the files. Count the continuous second hand once (949 of 971), omitting its overlapping folio entries and the November trial. The first hand adds 771 of 812 across eight sections, excluding clear ⟨Je vous diray⟩ on 161r. The total is 1720 of 1783 minimum positions. Each bracketed token costs one, including [40]. This editorial measure includes proposed code values and is an upper estimate because the gaps are of unknown extent. The second hand still has four gaps on 207r, one on 207v and one on 208v. Rechecking the blotted sign in *nom*, the two z forms, plain q before *ux* and the overwritten sign in *semble-t-il* supplied no secure correction. The two name signs are distinct. Neither the shared form on 207v nor the proposal *tout* at 208v.24 establishes the missing words.
 
+## Six words more on ff. 158r and 160v (29 December 2026)
+
+Brice Dudout, with Claude agents, went back to the native Gallica scans (views 164 and 167) for the bracketed words of minimumnz's edition. The list of holes was hashed before the images were opened. A second reader (AI agent) saw crops only, without key or reading.
+
+| Place | Word | What closes it |
+| --- | --- | --- |
+| 158r.6 | *Neantmoins* | a dark Π (o) inserted above the line, caret between D and H, missing from the transcription; second reader: "sure" |
+| 158r.8 | *d'Alivee* | the signs give d a l i u e e, and the gloss agrees; the person is not identified |
+| 158r.17 | *Ruzé* | r u z e with the steep hook of *seulz* eight signs before; second reader: "sure"; the identity stays open |
+| 158r.22-23 | *Estastz* | gloss d e s e s t, a s t; the writer has one s too many |
+| 160v.10 | *Mande* | gloss m a n d e over the word |
+| 160v.11-12 | *avoint* | signs a u o i n t, gloss o i n t |
+
+F. 158r now has 203 of 213 words (0.953) and f. 160v ll. 1-15 has 87 of 92 (0.946). The words *son* or *mon* on 160v.14 stay open: the gloss reads *son*, the sign has the closed foot of m. On 160v ll. 16-23 nothing was gained: code 18 has no value and the signs of the other two words are clear. The totals become 777 of 812 for the first hand and 1726 of 1783 in all. The paragraph above gives the count of 15 December.
+
 ## Remaining gaps
 
 - F. 161r line 8 after *sieur de*, compare the clear interruption on 207v.5. The missing name and the role of the isolated s remain uncertain. See [the comparison](f161r/README.md). - blocker: open-codes

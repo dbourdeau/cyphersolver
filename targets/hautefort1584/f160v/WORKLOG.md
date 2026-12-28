@@ -15,3 +15,4 @@
 - 2026-12-14. OpenAI Codex GPT-6 for minimumnz. Compared all 36 q and 9 descenders on lines 1–15. The curved foot at 2.16 gives 9 and the unchanged key gives ouï dire.
 
 - Rechecked view 167. Removed the divider before son on line 12. Subsequent positions on this line decrease by one. The reading is unchanged.
+- 2026-12-29. Claude agents for Brice Dudout. Native image, view 167. The gloss m a n d e | e n o stands over Mande en ou(tre) on line 10 and o i n t over the opening of line 12, after q u i a u on line 11: Mande and avoint read. Line 14: the gloss has s o n, but the sign has the closed foot of D (m), so [?mon] stays a hole. 87 of 92 words.

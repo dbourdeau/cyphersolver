@@ -62,7 +62,7 @@ is tried on every occurrence, including the difficult ones.
   The [slope comparison](f161r/README.md#the-end-of-veuz) supports *veuz*.
 - Two steep forms once taken as dividers end [*promectz* and *extraictz*](f158-enclosure.md#the-endings-of-promectz-and-extraictz).
 - The four remaining steep forms are on 158r. The proposed
-  *neantmintz* on line 6 still needs emendation. Line 17 gives
+  *neantmintz* on line 6 becomes *neantmointz* with the Π inserted above the line (29 December 2026). Line 17 gives
   *seulz* and the proposed name. See the [extra hook on line 23](#the-hook-before-the-divider). The plural readings support the
   steep sign’s function more strongly than the exact choice of
   z over s. The name is the only word-internal example in this set.
@@ -80,7 +80,7 @@ the last q on line 22. I see no clear gloss over the extra stroke.
 
 The two lines now give literal *estasti*, proposed *estastz*. The
 sequence *estastz* has an extra s compared with *estatz*. Keep
-*[?Estats]* as an editorial reading. The hook in *promectz* moves to
+*[?Estats]* as an editorial reading. (Since 29 December 2026 the edition prints *Estastz*, as the signs and the gloss a s t give it.) The hook in *promectz* moves to
 23.17. The key and word count are unchanged.
 
 For a check with OpenCV, run `python f158r/ending.py "$d"` from this

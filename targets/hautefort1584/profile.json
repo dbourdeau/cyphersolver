@@ -431,9 +431,9 @@
    "key extended or corrected"
   ],
   "class": "read in part",
-  "fraction_read": 0.964666,
+  "fraction_read": 0.968031,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Eight first-hand reading_fr.txt sections (771/812 excluding clear words on 161r) and f207-209/reading_fr.txt (949/971). One per bracketed position. Proposed values count here. Gaps of unknown size.",
+  "fraction_read_source": "Eight first-hand reading_fr.txt sections (777/812 excluding clear words on 161r) and f207-209/reading_fr.txt (949/971). One per bracketed position. Proposed values count here. Gaps of unknown size.",
   "key": "partial",
   "codes_open": {
    "open": 5,
@@ -534,11 +534,11 @@
     "language": "fr",
     "reading": "f160v/reading_fr.txt",
     "translation": "f160v/reading_en.txt",
-    "read_share": 0.923913,
+    "read_share": 0.945652,
     "state": "read in part",
     "cipher_words": 92,
-    "holes": 7,
-    "note": "Read dire at 2.16–19 after comparing all 36 descenders labelled q or 9. Read frequente and Revol after comparing line 14 with lines 8 and 11. The identity remains tentative. Read S for four short returns on lines 3, 5 and 8. Also read ses and son after comparing seven sites with other lines. One gap after retour of unknown extent, counted once. The previous B review applies to the masked text only, preserved in f160v/earlier-review.json. Reviewed in the PR #2046 check (grade B).",
+    "holes": 5,
+    "note": "Read dire at 2.16–19 after comparing all 36 descenders labelled q or 9. Read frequente and Revol after comparing line 14 with lines 8 and 11. The identity remains tentative. Read S for four short returns on lines 3, 5 and 8. Also read ses and son after comparing seven sites with other lines. One gap after retour of unknown extent, counted once. The previous B review applies to the masked text only, preserved in f160v/earlier-review.json. Reviewed in the PR #2046 check (grade B). 29 December 2026: Mande and avoint read with the glosses above them. The B review is of the earlier count of 7 holes.",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #2046 (AI agent, for the maintainers); not a person",
@@ -706,11 +706,11 @@
     "translation": "f158r/reading_en.txt",
     "summary": "Maugiron fears the arrival of Montpensier. Saint-Jullin holds Quirieu. The keeper of Château-Dauphin has withdrawn.",
     "language": "fr",
-    "read_share": 0.934,
+    "read_share": 0.953,
     "state": "read in part",
     "cipher_words": 213,
-    "holes": 14,
-    "note": "Read the star as roi. Read 14 as fait. Read 33 as est. Read 15 as dit. Read 17 as sieur. Read 32 as mais. The pointed loop at 13.24 gives m in mon dit sieur de Montpensier. Restored the earlier 9 at 15.23 in vouldra. Read the steep hooks at 23.4 and 23.17 as proposed z in estastz and promectz. Read bourrera at 21.12–19. The English sense remains tentative. The word Estats remains conjectural. Sign 13 of line 25 corrected to 2 for n in done. The n in the opening Monsieur is supplied. The proposed tout at sign 6 of line 4 remains bracketed. Review of the previous version archived in f158r/earlier-review.json. Reviewed in the PR #2046 check (grade B).",
+    "holes": 10,
+    "note": "Read the star as roi. Read 14 as fait. Read 33 as est. Read 15 as dit. Read 17 as sieur. Read 32 as mais. The pointed loop at 13.24 gives m in mon dit sieur de Montpensier. Restored the earlier 9 at 15.23 in vouldra. Read the steep hooks at 23.4 and 23.17 as proposed z in estastz and promectz. Read bourrera at 21.12–19. The English sense remains tentative. Sign 13 of line 25 corrected to 2 for n in done. The n in the opening Monsieur is supplied. The proposed tout at sign 6 of line 4 remains bracketed. Review of the previous version archived in f158r/earlier-review.json. Reviewed in the PR #2046 check (grade B). 29 December 2026: Neantmoins (a sign inserted above the line), Estastz and d’Alivee (glosses) and Ruzé (steep hook) read on the native image. The two persons are not identified. The B review is of the earlier count of 14 holes.",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #2046 (AI agent, for the maintainers); not a person",
@@ -806,6 +806,12 @@
     "covers": "fr. 15567 ff. 158r–158v, 160r, 160v, 161r, 161v",
     "source": "f161v/README.md",
     "note": "With OpenAI Codex, sign transcription and partial reading of f. 161v, recto junction and first-hand evidence for C2 and 15. F. 160r, independent historical and dating comparisons, and evidence for 14. Middle leaves, evidence for y, C2 and the star, and primary-source comparisons. Also the addressed letter on both faces of f. 158, see f158-enclosure.md. Unmasked 160v lines 1–15 and proposed Revol with OpenAI Codex GPT-6 on 13 December. Restored 161r lines 1–14 and compared 208v and the diamond forms on 13 December. Checked the dotted oval and the crossbar in presé on 161v. Marked the supplied n of Monsieur on 158r and tabulated the proposed replay values."
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "Ff. 158r and 160v ll. 1-15: six more words read from the interlinear glosses and one inserted sign, with Claude agents.",
+    "date": "2026-12-29"
    }
   ],
   "key_evidence": "Tomokiyo’s partial table from the glossed first hand. Second-hand test on 207v.1–11, MESURE-main2-f207v.json, 0.879 against 0.536. Later corrections are outside that test.",
