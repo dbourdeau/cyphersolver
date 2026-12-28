@@ -6,7 +6,7 @@ A secret resolution, in Dutch, with 410 numbers. Nationaal Archief, The Hague, 1
 
 Hop, envoy extraordinary to the Elector of Brandenburg, is told to steer matters at that court, as well and as secretly as he can, so that the treaty on the Danish disputes is negotiated at Hamburg under the Elector's mediation. He is to report through the Griffier.
 
-The same key, unchanged, also reads a ciphered passage in a letter from Hop to Gaspar Fagel, Berlin, 10 September 1687 (20 of 21 words sure), for which we know no clear text: see "The letter to Fagel" below.
+The same key, unchanged, also reads a ciphered passage in a letter from Hop to Gaspar Fagel, Berlin, 10 September 1687 (20 of 21 words sure). A twin letter of the same day, in print since 1866, has the same sentence in clear: see "The letter to Fagel" below.
 
 ## System
 
@@ -61,7 +61,20 @@ This test was blind: nothing had been decoded when the rule was written and hash
 
 Indicator 9, not used in the resolution, occurs here on five letters. Of the three settings left free, only B turned 4 gives words (*de hee*-ren hertogen). It is kept in `1687-09-10_fagel/indicator_9.tsv`, not in `key.tsv`.
 
-**No clear text of the passage is known to us; that does not prove there is none.** Opened by eye, most of them at small size: all 240 scans of inv. 272 and all 123 scans of inv. 273 (January to April 1688); none found, and no other ciphered passage seen, so no further example of indicators 1, 2 or 9. A stray number inside a line could have been missed. Not searched: Hop's own papers, his letters to the States General. DECODE, public list, titles read for "1687" (15 records: Florence, Vienna, Brussels): none of Hop or of this archive. Two web searches gave nothing. Printed letters of Fagel or Hop from 1687 were not searched.
+**Correction, 28 December 2026: the same sentence is in print since 1866.** Hop wrote to the Prince of Orange on the same day, 10 September 1687, about the same audience. That letter is printed in *Urkunden und Actenstücke zur Geschichte des Kurfürsten Friedrich Wilhelm von Brandenburg*, vol. 3 (Berlin 1866), pp. 784-786; the sentence is on [p. 785](https://archive.org/details/urkundenundacten03berluoft/page/785). A historian pointed us to it. We had not searched this edition, and said here that we knew no clear text.
+
+| Cipher, letter to Fagel | Print, letter to the Prince |
+|---|---|
+| *eenige sonder religie, inuerende daermede de heeren hertogen van Brunswyck Lunenburgh* | eenige sonder Religie, innuerende daer mede de heeren Hertogen van Brunswyck-Lunenborch |
+| *als het huys van Saxen* | als het huys van Saxen |
+| *oock daerom te meer* | oock daerom te meer |
+
+- All 21 words agree. The spelling differs in *inuerende/innuerende*, *daermede/daer mede* and *Lunenburgh/Lunenborch*.
+- *inuerende* is therefore *innuerende* ("hinting") with one n left out; *infererende* falls away.
+- *de heeren* confirms the setting chosen for indicator 9 (below), which rested on five letters.
+- The print is a sister letter, not a decipherment of this page. It does not say which words, if any, were in cipher in the Prince's copy. We made the key and the reading without it. The count stays at 20 of 21 as reviewed.
+
+Searched before that, without finding a clear text: opened by eye, most of them at small size: all 240 scans of inv. 272 and all 123 scans of inv. 273 (January to April 1688); none found, and no other ciphered passage seen, so no further example of indicators 1, 2 or 9. A stray number inside a line could have been missed. Not searched: Hop's own papers, his letters to the States General. DECODE, public list, titles read for "1687" (15 records: Florence, Vienna, Brussels): none of Hop or of this archive. Two web searches gave nothing. Of printed letters of Fagel or Hop from 1687, only the volume above has been looked at.
 
 ## What is inferred
 

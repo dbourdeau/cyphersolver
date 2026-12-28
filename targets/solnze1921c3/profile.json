@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "solnze1921c3",
-  "title": "SOLNZE C3 · Berzin on Shuman and Lutovinov on Silesia, February–May 1921 (669, 6920)",
+  "title": "SOLNZE C3 · Berzin on Shuman, Brodovsky to Moscow and Lutovinov on Silesia, February–May 1921 (669, 6858, 6860, 6920)",
   "documents": [
     {
       "id": "S13",
@@ -138,6 +138,74 @@
         "source": "https://web.archive.org/web/20200703151708id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_663_1.pdf#page=139",
         "notes": "Toruń 1035, received 13 February. There are 186 four-digit fields and the single trailer 339933. The ledger splits the trailer as 3399 33, as in W3."
       }
+    },
+    {
+      "id": "6860",
+      "read": "read in part",
+      "shelfmark": "CAW I.301.8.663/2 pp. 17–20 (cat #6860)",
+      "date": "1921-02-15",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 4,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 575,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/6860/tape.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://web.archive.org/web/20200706011032id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_663_2.pdf#page=17",
+        "notes": "Toruń 1176, received 18 February (pp. 17–20). There are 569 four-digit fields, four truncated three-digit fields (162, 143, 340, 871) and the single trailer 339933, split as 3399 33 in the ledger as in W3 and 6920."
+      }
+    },
+    {
+      "id": "6858",
+      "read": "read in part",
+      "shelfmark": "CAW I.301.8.663/2 p. 15 (cat #6858)",
+      "date": "1921-02-18",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 87,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/6858/tape.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://web.archive.org/web/20200706011032id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_663_2.pdf#page=15",
+        "notes": "Toruń 1178, received 19 February. 87 four-digit fields; no 339933 trailer."
+      }
     }
   ],
   "system": {
@@ -168,15 +236,16 @@
   "conditions": {
     "attack": "ciphertext-only",
     "prior_solution": {
-      "exists": "unknown",
-      "where": "TNA HW 12/20–25 Soviet decrypts and NARA RG 457 6707N remain offline. No matching earlier reading located.",
+      "exists": "partial",
+      "found": "after reading",
+      "where": "6860 and 6858: modern decryptions by George Lasry, dated December 2026, with the same table, https://www.ww1ciphers.com/message/caw-wbh-i301-8-663-2-p017-m2 and https://www.ww1ciphers.com/message/caw-wbh-i301-8-663-2-p015-m3; seen in the review of PR #4614 on 28 December 2026, not mentioned by the contributor; which came first is not known. The other texts: no earlier reading located. TNA HW 12/20–25 Soviet decrypts, NARA RG 457 6707N and closed Russian archives remain offline.",
       "used": false
     },
     "inputs": [
       "images",
       "transcription"
     ],
-    "human_role": "Craig Vander Galien reviewed the earlier edition. The additional reading of 6920 has had internal model review.",
+    "human_role": "Craig Vander Galien reviewed the earlier edition (S13, S15, W3). The additional readings of 6920, 6860 and 6858 have had internal model review only; no human review of 6860 and 6858.",
     "models": [
       "OpenAI Codex",
       "Google Gemini",
@@ -258,6 +327,30 @@
       "kind": "verification",
       "what": "Write-up check: the key replay run, one typed image compared with the transcription of its opening groups, and the headline share restricted to the documents counted as read in part (README, a reading must read).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "transcription",
+      "what": "Transcribed 6860 (575 fields including split trailer 3399 33) and 6858 (87 fields) from native CAW I.301.8.663/2 scans; an internal blind transcription corrected two payload groups in 6860 (3031 restoring второго, 1484 restoring initial о in организациа) and 14 dummy-prefix digits across both telegrams.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "control",
+      "what": "Applied the unchanged C3 key (key.json) to 6860 and 6858 with no refit. Under the folder's DVP II/III/V order-4 shuffled-text control (scores.py, 1,999 draws each), 6860 scored -2.4147 full (549 windows; 0/1,999 shuffles z=25.46, redeals z=15.95, alphabet z=11.82) and -2.3734 interior (415 windows; 0/1,999 each); 6858 scored -2.8494 full (83 windows; 0/1,999 shuffles z=9.50, redeals z=9.98, alphabet z=8.77) and -2.3511 interior (59 windows; 0/1,999 each).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "reading",
+      "what": "Read 6860 (37 strict of 73 estimated words, 54 selected literal, retaining literal single-к Акерманском) and 6858 (6 strict of 12 estimated words, 8 selected literal) with the unchanged C3 key. 6860 is a Berlin agent report for Dzerzhinsky about Skoropadsky’s followers and Odessa; 6858 answers 6920 on Armand Shulman and his wife and signs Stepanov in cipher.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "verification",
+      "what": "The Russian adapter to docs/_validate.py (ru_validate.py) passed on all 1,776 assigned suffixes across six messages (-2.880, best of six shuffled refits -4.223, z=46.5). The artificial negative control scored -4.269 (fail).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -267,13 +360,13 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.388158,
+    "fraction_read": 0.43038,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "words.tsv gives 59 strict occurrences in 152 estimated cipher words in the documents counted as read in part. With the documents marked decoded, not read: 65 of 169. No clear heading, punctuation group, trailer or duplicate.",
+    "fraction_read_source": "words.tsv gives 102 strict occurrences in 237 estimated cipher words in the documents counted as read in part. With the document marked decoded, not read (S13): 108 of 254. No clear heading, punctuation group, trailer or duplicate.",
     "key": "recovered",
     "key_file": "key.json",
-    "key_evidence": "Moscow No. 189, selected after the key was sealed. No original reserve pass. The earlier dispatch to Brodovsky on Shuman uses the W3 table unchanged. Four strict words follow field 124. The extended audit had one held exceedance in 99,999 refits.",
+    "key_evidence": "Moscow No. 189, selected after the key was sealed. No original reserve pass. The earlier dispatch to Brodovsky on Shuman (6920) and February dispatches 6860 and 6858 use the unchanged C3 table. Four strict words in 6920 follow field 124 (one held exceedance in 99,999 extended refits). On 6860 and 6858, 0 of 1,999 restricted shuffles, redeals or alphabet permutations reach the observed full or interior DVP order-4 scores.",
     "verification": [
       "statistical test",
       "historical consistency"
@@ -291,6 +384,14 @@
         "role": "pointer",
         "source": "https://cyphersolver.com/kopp1921.html",
         "note": "Catalogue and previous study of the Berlin–Moscow figure traffic."
+      },
+      {
+        "who": "lasry",
+        "role": "prior solution",
+        "covers": "6860 and 6858",
+        "date": "2026-12",
+        "source": "https://www.ww1ciphers.com/message/caw-wbh-i301-8-663-2-p017-m2",
+        "note": "Decryptions of both telegrams with the same table on the WWI Cipher Repository, dated December 2026. Found in the review of PR #4614. Nothing here is taken from them."
       }
     ],
     "texts": [
@@ -381,37 +482,83 @@
         "holes": 27,
         "read_share": 0.27027,
         "note": "10 strict words, 17 selected literal. Estimated word boundaries. Every restoration and uncertain word is a hole."
+      },
+      {
+        "doc": "6860",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #4614 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-28",
+          "note": "Connected Russian: a report for Dzerzhinsky on Skoropadsky's party, the Directorate in Tarnow, the Entente, the League of Nations and two million rubles for risings near Odessa. replay.py reproduces 37 strict of 73 words with the key unchanged. George Lasry published a decryption of the same telegram (ww1ciphers.com, December 2026). The scan was not opened by this reviewer."
+        },
+        "label": "6860 · CAW I.301.8.663/2 pp. 17–20 · 1921-02-15",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/6860/tape.txt",
+        "decryption": "texts/6860/decode.tsv",
+        "reading": "texts/6860/ru.txt",
+        "translation": "texts/6860/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Berlin agent report to Chicherin for Dzerzhinsky claiming that Skoropadsky’s followers pressed at a 2 February Ukrainian Directorate session in Tarnów to transfer supreme power to Skoropadsky and seek Entente backing and League of Nations recognition, and funded an Odessa anti-Bolshevik group with two million rubles in January for peasant uprisings in the Odessa, Akerman, Tiraspol and Ananyev districts. Historical sources place Skoropadsky’s group outside the Tarnów assembly; the two million rubles is known only from this telegram.",
+        "cipher_words": 73,
+        "holes": 36,
+        "read_share": 0.506849,
+        "note": "Read with the unchanged C3 key (no refit). 37 strict words, 54 selected literal (including literal single-к Акерманском). Estimated word boundaries. Every restoration and uncertain word is a hole."
+      },
+      {
+        "doc": "6858",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #4614 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-28",
+          "note": "One plain sentence: urgent instructions are asked about Armand Shulman and his wife, signed Stepanov. replay.py reproduces 6 strict of 12 words; without the rule on short words and rare signs 9 of 10. George Lasry published a decryption of the same telegram (ww1ciphers.com, December 2026). The scan was not opened by this reviewer."
+        },
+        "label": "6858 · CAW I.301.8.663/2 p. 15 · 1921-02-18",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/6858/tape.txt",
+        "decryption": "texts/6858/decode.tsv",
+        "reading": "texts/6858/ru.txt",
+        "translation": "texts/6858/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Berlin reply to Moscow’s 11 February dispatch (6920) on Shuman, requesting urgent instruction regarding Armand Shulman and his wife. Signed brodowski in clear and Степанов (Stepanov) in cipher.",
+        "cipher_words": 12,
+        "holes": 6,
+        "read_share": 0.5,
+        "note": "Read with the unchanged C3 key (no refit). 6 strict words, 8 selected literal. Estimated word boundaries. Every restoration and uncertain word is a hole."
       }
     ],
     "validation": {
-      "date": "2026-12-15",
+      "date": "2026-12-27",
       "model": "ru-caw",
       "file": "validation.tsv",
-      "tokens": 1119,
-      "types": 94,
-      "tokens_per_type": 11.9,
-      "score": -3.08,
+      "tokens": 1776,
+      "types": 99,
+      "tokens_per_type": 17.94,
+      "score": -2.88,
       "nulls": {
         "random keys": {
           "n": 200,
-          "mean": -5.967,
-          "sd": 0.189,
-          "max": -5.462,
-          "z": 15.3,
+          "mean": -6.066,
+          "sd": 0.18,
+          "max": -5.558,
+          "z": 17.7,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -4.049,
-          "sd": 0.036,
-          "max": -4.015,
-          "z": 27,
+          "mean": -4.259,
+          "sd": 0.03,
+          "max": -4.223,
+          "z": 46.5,
           "p": 0.1429
         }
       },
-      "power": -3.7,
+      "power": -3.895,
       "verdict": "pass",
-      "notes": "The Russian adapter to docs/_validate.py passed on all 1,119 assigned suffixes (-3.080, best of six shuffled refits -4.015). The artificial control scored -4.146 (underdetermined)."
+      "notes": "The Russian adapter to docs/_validate.py passed on all 1,776 assigned suffixes across six messages (-2.880, best of six shuffled refits -4.223). The artificial control scored -4.269 (fail)."
     },
     "gaps": [
       {
@@ -443,6 +590,16 @@
         "item": "6920",
         "blocker": "illegible",
         "detail": "No parallel resolves the given names, damaged signature, final digit of the internal serial or беопа. Field 100 is cramped. The literal text has сроехать."
+      },
+      {
+        "item": "6860",
+        "blocker": "illegible",
+        "detail": "Twelve words on the sole surviving Toruń copy carry single-copy transmission or copyist slips or truncated three-digit fields (162, 143, 340, 871) with no parallel intercept; opening three-group and closing five-group null blocks remain unparsed."
+      },
+      {
+        "item": "6858",
+        "blocker": "illegible",
+        "detail": "One word (вашег for вашего) omits final о literally on the sole surviving Toruń sheet with no parallel copy; opening and closing five-group null blocks remain unparsed."
       }
     ],
     "class": "read in part"

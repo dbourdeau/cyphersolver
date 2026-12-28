@@ -43,6 +43,14 @@ As reported by the contributor: the Heidelberg catalogues (Kalning, Miller, Zimm
 - 755 f. 19r, ROTEVN and STR - read: rotten (red chard), and the start of a surname; checked: image (contributor), decode
 - 556 f. 80r, DERT HOLTZ, and 755 f. 1r, MVNIA - read: as written; checked: image, decode (contributor); the sense is not sure
 - the signs for o and t, and for i and u, look alike - read: as given; checked: image (contributor), decode
+- 541 f. 48r, *nim* (twice) - read: nim; checked: image, decode (clear word, fits the sentence); the last m is an abbreviation, ni(m)
+- 541 f. 48r, *leg es* - read: leg es; checked: image, decode (clear word, fits the sentence); written as one word, legs or leges
+- 541 f. 48r, *an ainer* - read: an; checked: image, decode (clear word, both fit the sentence); probably written *ain*
+- 541 f. 48r, the faint word above the first heading - read: not read; checked: image, decode (too faint to decode); probably *Item*
+
+## Second reading of the signs, 28 December 2026
+
+(Brice Dudout, with a Claude agent, issue #4628): the 16 cipher words of the two tests on 541 f. 48r, copied from the scan before any file of this folder was opened. Of 69 letters, 61 are the same, seven were left between two values (o or t, a or b) and one differed (V in FRVCHBAR); on a second look all eight go to the reading given here. No key value changes. The b can have a loop that crosses its stem, and the p a crossbar on its descender. The other pages were not checked. No person has looked at the image, and both readings were made with Claude.
 
 ## Remaining gaps
 

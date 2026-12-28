@@ -65,7 +65,7 @@ The word, and in brackets what the key gives:
 
 ## Transcription doubts
 
-- *copia* and *copin* (13 May) - read: both *Coronel*; checked: decode. The issue does not say which comes first; the order in transcription.txt is ours.
+- *copia* and *copin* (13 May) - read: both *Coronel*; checked: decode. *copia* comes first (11686 p. 123, form 1) and *copin* second (p. 125, form 2), as in transcription.txt: the contributor looked at the scans again (issue #4505, 28 Dec 2026).
 
 ## Remaining gaps
 

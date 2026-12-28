@@ -1,0 +1,196 @@
+{
+ "schema_version": 1,
+ "target": "krassin1919no1545",
+ "title": "Moscow (PTG) to Krassin at Yourieff (Tartu), dispatch 1545, 12 December 1919, in Russian: the Narova crossing and Krassin's recall (catalogue 8529)",
+ "documents": [
+  {
+   "id": "8529",
+   "read": "read in part",
+   "shelfmark": "Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, I.301.8.665, part 1, PDF pp. 99-100; Minsk relay of 14 December 1919",
+   "date": "12 December 1919",
+   "year": 1919,
+   "country": "Soviet Russia",
+   "route": "Moscow (station PTG) → Leonid Krassin, Russian delegation, Yourieff (Tartu), via Reval; relayed from Minsk 14 December 1919",
+   "places": {
+    "from": "Moscow",
+    "to": "Tartu"
+   },
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 441,
+    "distinct": "unknown",
+    "unit": "letters",
+    "measured": true,
+    "file": "ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=99",
+    "image_quality": "unknown",
+    "notes": "The received groups were transcribed by the contributor's agent (in the contributor's public bundle, not in the issue). ciphertext.txt here is the aligned tape rebuilt from the issue's grid with the key; the received transcription is still to be added."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "Single columnar transposition of Russian in Latin letters, width 21, a full rectangle of 21 rows (441 letters, indicator 11441).",
+  "symbol_kind": "letters",
+  "distinct_symbols": "unknown",
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "diacritics": {
+   "used": false
+  }
+ },
+ "conditions": {
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28",
+  "human_role": "Lance Skarada directed the work with Antigravity (Gemini). No person has compared the reading with the scan.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No reading found in this repository, its issues and pull requests (contributor, Brice Dudout, review, 28 Dec 2026). The contributor's literature check timed out (gate0 verdict BLOCKED_UNVERIFIED_NETWORK); printed Soviet series not searched."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "tools": [
+   "Contributor's repro.py (Python), C++ simulated-annealing solver"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Transcription of pp. 99-100 (89 tape tokens), normalised to 441 cells: two doubled letters trimmed, four short groups padded with ?.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Contributor's C++ annealer over widths 16-27; width 21 gave the order (-2.93 a letter against -4.00 to -4.36 at the other widths).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Contributor: 0 of 2,000 random orders, 0 of 500 shuffled tapes, 0 of 210 swaps as high (z about +13.8).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Brice Dudout: the order and alignment give the issue's 21 rows; the order differs from mir1919no159. Review: no match in the repository's width-21 key lists; reading.tsv, 35 of 64 words as received.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Annealing over column orders at widths 16-27 on the transcription, scored with a Russian four-gram model; no crib.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.546875,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.tsv: 35 of 64 words as received, the closing stop counted; 29 corrected words are holes.",
+  "verification": [
+   "matched control",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "not applicable",
+   "notes": "A transposition only moves letters, so the substitution-pairs test does not apply. See the control step."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "lskarada",
+    "role": "solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4637",
+    "note": "Transcription, key, reading and translation, with Antigravity (Gemini); CC BY 4.0."
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "Replay of the alignment and key (issue #4637)."
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue 8529."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "29 corrected words",
+    "blocker": "workable",
+    "detail": "Re-read on the scan letter by letter; check in the printed Soviet documents (DVP II) and the Tartu talks."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "8529",
+    "label": "catalogue 8529",
+    "transcription": [
+     "transcription.md",
+     "ciphertext.txt"
+    ],
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "ru",
+    "summary": "On the crossing of the Narova: Soviet Russia does not encroach on Estonian territory and takes the Narova as the frontier; until the Yudenich question is settled, local operations are a strategic, not a diplomatic, question. Lenin insists on Krassin's immediate return.",
+    "cipher_words": 64,
+    "holes": 29,
+    "read_share": 0.547,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4637 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Continuous Russian with a clear three-point argument and a closing line on Krassin; 35 of 64 words stand as received, the rest one or two letters off."
+    }
+   }
+  ]
+ }
+}

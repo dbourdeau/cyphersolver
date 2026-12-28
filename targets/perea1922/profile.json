@@ -1,0 +1,268 @@
+{
+ "schema_version": 1,
+ "target": "perea1922",
+ "title": "Two letters from Minatitlán to Félix Díaz, March and May 1922 (CEHM-Carso DCXXI): a circle of 37 numbers with A at 23",
+ "documents": [
+  {
+   "id": "DCXXI.4.427.2",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.4.427.2",
+   "date": "26 March 1922",
+   "year": 1922,
+   "country": "Mexico",
+   "route": "[Carlos Perea], Minatitlán -> Félix Díaz, New Orleans",
+   "places": {
+    "from": "Minatitlán, Veracruz",
+    "to": "New Orleans"
+   },
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "separate folio"
+    ],
+    "partial": true,
+    "source": "Pencil gloss over every run; DCXXI.4.428.1 is a typed decipherment made at the time."
+   },
+   "length": {
+    "tokens": 828,
+    "distinct": 32,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/4/427/2/DCXXI.4.427.2.0001.jpg",
+    "image_quality": "good",
+    "notes": "Copied again by a second agent: 1160 numbers over both letters, one disagreement. The period gloss is visible on the page."
+   }
+  },
+  {
+   "id": "DCXXI.5.487.1",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.5.487.1",
+   "date": "20 May 1922",
+   "year": 1922,
+   "country": "Mexico",
+   "route": "Minatitlán (signature not read with certainty) -> Félix Díaz, New Orleans",
+   "places": {
+    "from": "Minatitlán, Veracruz",
+    "to": "New Orleans"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": true,
+    "source": "Pencil gloss over every run."
+   },
+   "length": {
+    "tokens": 332,
+    "distinct": 29,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/5/487/1/DCXXI.5.487.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Copied again by a second agent: 1160 numbers over both letters, one disagreement. The period gloss is visible on the page."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "A circle of 37 places: 27 letters in order from 23 = a, wrapping after 37 to 01 = o, 12 = z; then 13 = 0 to 22 = 9.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 34,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "partial",
+  "digit_groups": {
+   "separation": "mixed"
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "before attempt",
+   "used": true,
+   "where": "Pencil gloss on both letters, used for the table; DCXXI.4.428.1, opened after the test. The design is that of Argumedo's table (Narváez 2015). DECODE not searched by query; HCPortal and Narváez's book of 2019 not checked."
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Brice Dudout asked for the work. No person has checked the transcription or the reading.",
+  "tools": [
+   "Python scripts in this folder"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Table from the period gloss of DCXXI.5.487.1 and of DCXXI.4.427.2 pp. 1 and 3.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "prediction",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Table hashed, then applied once to page 2 of DCXXI.4.427.2: 30 of 30 runs clean, -2.651 against -4.187 for the best of 1000 permuted tables. The gloss was visible on the page.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "DCXXI.4.428.1, opened after the test, has the same words but for one phrase.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "After the fact: the 37 settings of the circle; A at 23 is best, the next -5.000.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "read from existing decipherment",
+  "method_basis": "Table taken from the period gloss, tested on a page not used for it. Class already solved: both letters were deciphered in 1922. The review of PR #4621 graded both texts A.",
+  "key_evidence": "Page 2 of DCXXI.4.427.2; DCXXI.4.428.1.",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.98,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "201 clean cipher words of 205 (decrypt.py)",
+  "verification": [
+   "matched control",
+   "contemporary decipherment"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "pass",
+   "notes": "By verification/PROTOCOL.md, on page 2 of DCXXI.4.427.2; not blind. docs/_validate.py was not run."
+  },
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "Lead 12919.",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "The unknown hand of the pencil gloss; also the typed decipherment DCXXI.4.428.1.",
+    "date": "1922"
+   },
+   {
+    "who": "narvaez",
+    "role": "pointer",
+    "note": "Argumedo's table (2015, p. 122) is the letters of the same circle at another setting.",
+    "date": "2015"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "Copies, the table taken from the period gloss, and its test. With Claude agents.",
+    "date": "2026-12-28"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "33 (k), 20 (7), 21 (8)",
+    "blocker": "no-key-material",
+    "detail": "They do not occur; values from the order of the circle."
+   },
+   {
+    "item": "no check by a person",
+    "blocker": "workable",
+    "detail": "An AI reviewer graded both texts A (PR #4621); no person has checked them."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "DCXXI.4.427.2",
+    "label": "DCXXI.4.427.2, 26 March 1922",
+    "transcription": "transcription.txt",
+    "decryption": "texts/DCXXI.4.427.2_decryption.txt",
+    "reading": "texts/DCXXI.4.427.2_reading.md",
+    "translation": "texts/DCXXI.4.427.2_translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.986,
+    "cipher_words": 146,
+    "holes": 2,
+    "cipher_markup": "⟦⟧",
+    "reading_review": {"grade": "A", "by": "PR review of #4621 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "144 of 146 cipher words clean. Connected Spanish that joins the clear text; agrees with the pencil gloss and the typed decipherment of 1922. The scan was not opened."},
+    "summary": "Old companions adhere; the defection of General Enrique Díaz at Acayucan and the disarming of his men.",
+    "note": "Glossed at the time; typed decipherment in DCXXI.4.428.1."
+   },
+   {
+    "doc": "DCXXI.5.487.1",
+    "label": "DCXXI.5.487.1, 20 May 1922",
+    "transcription": "transcription.txt",
+    "decryption": "texts/DCXXI.5.487.1_decryption.txt",
+    "reading": "texts/DCXXI.5.487.1_reading.md",
+    "translation": "texts/DCXXI.5.487.1_translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.966,
+    "cipher_words": 59,
+    "holes": 2,
+    "cipher_markup": "⟦⟧",
+    "reading_review": {"grade": "A", "by": "PR review of #4621 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "57 of 59 cipher words clean. Connected Spanish that joins the clear text; agrees with the pencil gloss of 1922. The scan was not opened."},
+    "summary": "A contingent under arms; the landing of Félix Díaz; dates for the movement.",
+    "note": "Glossed at the time."
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked. The reading reviews are by the review of PR #4621."
+ }
+}

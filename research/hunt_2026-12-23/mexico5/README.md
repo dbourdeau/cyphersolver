@@ -11,6 +11,7 @@ Result: ready 0; held 22 groups; attached 2 (catalogue 1445 and 11450); messages
 - **Catalogue 11450** (`targets/ibarra1922`): 75 = z gives "Asanza" for the last run. A proposal, one word.
 - Letter exchange of "J." to Guillermo Rosas, May 1917 and August [1919] (1.115.1, 2.151.1-2): five pairs of letters swapped, glossed in pencil, read.
 - Espinosa 1922-24 (numbers with capitals), long interlined Wellington letters, about 95 more Clave E letters, Escudero 1921-23, León, Berber/Anaya 1921-22: see `held.json`.
+- Correction of 28 Dec 2026 (Brice Dudout, PR #4621): in the reversed letter alphabet of Escudero the sign A is w, not x (*Westrop*), and x is written 9 (*Felix*, *lux*). `felicista_keys.py`, `attach.py` and `attach.json` still have A = x. See `targets/escudero1923/`.
 - XXI.39.4294.1: key copied by Luis Vela, Alice, Texas, 15 May 1915. No message in it was found (`vela_key.py`).
 
 ## Units seen

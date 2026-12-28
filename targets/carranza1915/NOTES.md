@@ -86,6 +86,43 @@ About the text:
 
 The numbers were copied from the images by AI agents and compared with them again on 27 December 2026; Andrew Beling's separate copy agrees in all 101 groups, by his report in #3298. No person has compared them with the scan. We did not look for this cable on George Lasry's WWI Cipher Repository, nor in print. It is not counted in the figures for the ten telegrams.
 
+## Two telegrams of Obregón, 23 and 30 April 1915, with their decipherments (28 Dec 2026)
+
+General Álvaro Obregón to Carranza, Veracruz: AHSEDENA, Operaciones Militares, exp. XI/481.5/118. The first is from Irapuato, 23 April ([PDF p. 82](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_118.pdf#page=82), 68 numbers); the second from Silao, 30 April, received 1 May ([p. 87](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_118.pdf#page=87), 193 numbers). In front of each lies the decipherment typed in the office of Carranza's staff ([p. 81](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_118.pdf#page=81), [p. 86](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_118.pdf#page=86)). **Both were read in 1915; nothing here is a first reading.** Bernardo Montalvo, with Claude, sends them at the maintainers' request (issue #3298).
+
+- **What they say.** 23 April: Obregón expects many difficulties between governors and military commanders, given the character of "our men". 30 April: the Villistas are cornering the Constitutionalist paper money to trade it abroad; the towns the army does not reach are in a critical state; he asks for a large issue of small notes and for agents to buy regional products and grain.
+- **The key is Prabal Gupta's** for 1.24.1 and 1.33.1 (Q, G, Q, K), applied as it stands; no other was looked for. He found it from telegrams of 17 May 1915, without these sheets. 64 of 68 and 183 of 193 numbers give the letter the office wrote; over the numbers with no doubt mark, 56 of 60 and 133 of 141.
+- **The fourth row.** The telegram of 23 April has no number above 78. That of 30 April has one, 95, seven times (four without a doubt mark), always *a*: the row starts at K, as in the key. The telegram of 20 April (118-p065 in [ahsedena1914](../ahsedena1914/NOTES.md)) has none.
+- **Count, straight from the key: 7 of 10 cipher words (70%) and 28 of 36 (78%).** Read in part. The office sheets give every other word, so the text itself is not in doubt.
+- **The count leans on the office sheets.** 3 of the 7 words and 19 of the 28 have at least one number whose digit the image does not decide (below). Such a number is not independent evidence for the key.
+
+Telegram and office sheet, compared word by word ([word table](words_obregon_1915-04.tsv)):
+
+- **In cipher, one real difference:** the telegram has *la remedien* (32 11; the situation), the office *lo remedien*. The other places are wrong numbers in the telegram that the office mended: *dificultades, militares, Estados* on 23 April; *papel, infestado, de, muy* (first number not legible), *solucionarse, medidas, emisión* on 30 April. We cannot tell whether the sender or the telegraphist made them.
+- **At the start of the second,** the page has "se" in clear and then *tuacion*; the office has *situacion*. Counted as a hole.
+- **In clear:** *dado el carácter de nuestras* / *dando el caracter de nuestros*; *una de los* / *uno de los*; *circulan* / *circunstancias*; *merecen* / *merece*. *Circunstancias* is plainly right; the telegram's *dado* makes better sense than *dando*.
+- *Dificultades* is split: *dificulta* and *s* in cipher, *de* in clear.
+
+[Reading, 23 April](reading_obregon_1915-04-23.md) · [English](translation_obregon_1915-04-23.md) · [output of the key](decryption_obregon_1915-04-23.txt) · [numbers](transcription_obregon_1915-04-23.txt) · [office sheet](office_copy_obregon_1915-04-23.txt)
+[Reading, 30 April](reading_obregon_1915-04-30.md) · [English](translation_obregon_1915-04-30.md) · [output of the key](decryption_obregon_1915-04-30.txt) · [numbers](transcription_obregon_1915-04-30.txt) · [office sheet](office_copy_obregon_1915-04-30.txt)
+`python decode_obregon.py --check`
+
+**How the numbers were copied.** Twice, by AI agents (Claude), on different days; the second had seen the first copy and the office sheets, so it is not blind. On 23 April the copies give a different number in 4 of 68 places, and the first left 2 blank; on 30 April in 10 of 193, and the first left 24 blank. All are digits under a pen tick, or in faint or run ink; each was looked at again enlarged. No person has compared the numbers with the scan or reviewed the reading.
+
+**Earlier work.** On 28 December 2026 we made two web searches with phrases of the office sheets and found neither telegram. Obregón's *Ocho mil kilómetros en campaña*, Fabela's documents and Narváez's 2019 book were not consulted. George Lasry's WWI Cipher Repository: not checked. They are not counted in the figures for the ten telegrams.
+
+## Transcription doubts
+
+For the two telegrams of Obregón. On this typewriter 3 has a flat top, like 5, and the clerk's pen ticks cross many digits. A doubtful number carries a "?" in the transcription.
+
+- 38? twice, 22?, 33?, 63? twice, 76?, 25? (23 April) - read: as given; checked: image, decode, office sheet; the image allows 36, 24, 35, 65, 71 and 23 as well, and the value kept is the only one of each pair that gives the office's letter
+- 69 (23 April, *dificultades*) - read: 69; checked: image, decode, office sheet; 89 is possible; neither gives f (68 would)
+- 10, 39 (23 April, *militares*) and 37 (*Estados*) - read: as given; checked: image, decode, office sheet; plain on the image, wrong for the sense, left as typed
+- the 50 other numbers with "?" of 30 April - read: as given; checked: image, decode, office sheet; mostly 3 or 5 as last digit, else a digit under a tick or stain; the image allows the value kept and does not prove it
+- 75? (30 April, *solucionarse*) - read: 75; checked: image, decode, office sheet; 73 is as likely; neither gives c
+- 05 (30 April, *infestado*) - read: 05; checked: image, decode, office sheet; looks like 5, but a pen tick crosses it and 03 (s) is possible; left as a wrong number
+- [?] (30 April, before *uy*) - read: not legible; checked: image, office sheet; under a purple stain; the office has *muy*
+
 ## Second look at seven telegrams (issue 2379, 15 Dec 2026)
 
 Craig Vander Galien (issue #2379, 14 Dec 2026; Gemini and OpenAI Codex as tools under his direction, all model work internal; he reports reviewing the check) checked all cipher runs of seven telegrams (1.24.1, 1.29.1, 1.32.1, 1.33.1, 1.39.1, 1.40.1, 1.42.1) against Prabal Gupta's transcription and `key.tsv`. 558 positions agree. He proposes no key value. The CEHM scans are reachable at `visor.cehm.org.mx/assets/docx/fondos/jzd/CDLXXX/<n>/CDLXXX.<n>.0001.jpg` (fetched 15 Dec 2026), which the first notes here said they were not.
@@ -104,6 +141,7 @@ Craig Vander Galien (issue #2379, 14 Dec 2026; Gemini and OpenAI Codex as tools 
 - A human check of the transcription against the CEHM scans (the contributor compared sample pages, not every difference) - blocker: needs-physical-access; the scans were reached on 15 Dec 2026 and may not be redistributed, and the full comparison has not been made, so the blocker type is owed a review
 - Narváez (2019), Ángel and Morales-Luna (2008), the CEHM fondo XXI key sheets and Obregón (1917) for the same tables - blocker: needs-physical-access; not checked by the contributor and not available to the project
 - Ricaut, 9 January 1915: four words with a mended letter (mill[ó]n, urgent[e], re[c]hasados, entrad[a]s) - blocker: needs-physical-access; slips of the sender or the telegraphist on the only copy known; only the sender's own draft, if it survives, could mend them. The office sheet gives three of the four words
+- Obregón, 23 and 30 April 1915: three and eight cipher words with a wrong or illegible number - blocker: needs-physical-access; on the only copies known; the sheets themselves could settle the digits the scan leaves open, and only the sender's draft could mend the slips. The office sheets give all the words
 
 ## Escalation
 
@@ -125,4 +163,5 @@ Craig Vander Galien (issue #2379, 14 Dec 2026; Gemini and OpenAI Codex as tools 
 | `contributor_readme.md` | the contributor's notes |
 | `VERIFICATION.md` | what the project re-checked |
 | `profile.json` | the target profile |
+| `*_obregon_1915-04*`, `decode_obregon.py` | the two telegrams of Obregón of 23 and 30 April 1915: numbers, output of the key, word table, readings, English, the office sheets, and the script that checks them |
 | `*_ricaut_1915-01-09.*`, `decode_ricaut.py` | the telegram of 9 January 1915: numbers, output of the key, word table, reading, English, the office sheet, and the script that checks them |

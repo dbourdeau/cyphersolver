@@ -1,6 +1,6 @@
 # SWET radiogram no. 612, Zarkh (Berlin) to Andrei Lezhava, through Georgy Chicherin (Moscow), 7 July 1921 (catalogue 9161)
 
-Status: no write-up (one of the Soviet radiograms of 1921, listed on the page of targets/swet1921). Read in part: 40 of 69 words (58.0%) stand exactly in the output of the key; the sense is clear.
+Status: no write-up (one of the Soviet radiograms of 1921, listed on the page of targets/swet1921). Read in part: 41 of 69 words (59.4%) stand exactly in the output of the key; the sense is clear.
 
 Transcription, column order, reading and translation: Vincent Johansson (OrjanLax345) with Google Gemini, [issue #4564](https://github.com/dbourdeau/cyphersolver/issues/4564), MIT licence. These notes, `decode.py` and `profile.json` were written by the review with Claude. No person has checked the reading.
 
@@ -30,7 +30,7 @@ One group was lost before the counter 00025, which stands one group early. The c
 
 - The review decoded the message with its own script: the same text, letter for letter.
 - Review, letter trigrams counted on the other SWET texts of `targets/swet1921/texts`, score per letter: this order -2.47; mean of 2,000 random orders -3.52, the best of them -3.25; the best single exchange or move of columns -2.58.
-- Review: the separate transcription on David Oranchak's page, decoded with the same order, gives the same text with a few other letters (it has *второго* whole, where the contributor's copy gives *втоинго*). So the order does not hang on one copy of the sheet.
+- Review: the separate transcription on David Oranchak's page, decoded with the same order, gives the same text with a few other letters (it has *второго* whole, where the contributor's first copy gave *втоинго*; the sheet has 86368, see below). So the order does not hang on one copy of the sheet.
 - Contributor, not repeated: a search over widths of 17 to 36 columns gives one clear peak at 29.
 
 ## Prior work
@@ -39,12 +39,13 @@ One group was lost before the counter 00025, which stands one group early. The c
 
 ## Transcription doubts
 
-- 16 of the 107 groups - read: as in the contributor's copy; David Oranchak's copy has another or an open figure in 88904, 19923, 56452, 47242, 22181, 64241, 26368, 48381, 37870, 59301, 63372, 39054, 96975, 65606, 30382 or 19393; checked: decode, not the sheet.
+- 16 of the 107 groups - read: as in the contributor's copy, except line 7 group 2; David Oranchak's copy has another or an open figure in 88904, 19923, 56452, 47242, 22181, 64241, 86368, 48381, 37870, 59301, 63372, 39054, 96975, 65606, 30382 or 19393; checked: all 16 compared with the sheet by Vincent Johansson with Google Gemini ([issue #4607](https://github.com/dbourdeau/cyphersolver/issues/4607), 28 Dec 2026): 10 as in the contributor's copy, 5 overwritten or blotted and left as they are, and one changed.
+- 86368 (line 7, group 2; first copied 26368) - read: the first figure is an 8, as in David Oranchak's copy; it gives *второго* for *втоинго*; checked: on the sheet by the contributor (#4607) and by the review (28 Dec 2026).
 - 1511. and ..... - read: one figure and five figures lost, as on the sheet; checked: decode.
 
 ## Remaining gaps
 
-- 29 of 69 words with a wrong, missing or supplied letter - blocker: illegible (figures lost or wrongly received; one copy known, and the two transcriptions of it do not settle them)
+- 28 of 69 words with a wrong, missing or supplied letter - blocker: illegible (figures lost or wrongly received; one copy known, and the two transcriptions of it do not settle them)
 
 ## Escalation
 

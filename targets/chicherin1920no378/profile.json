@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "target": "chicherin1920no378",
+ "title": "Chicherin to Litvinov, Moscow to Copenhagen, dispatch 378, 23 February 1920: the English text of Lenin's answers to Karl von Wiegand (catalogue 9490)",
+ "documents": [
+  {
+   "id": "9490",
+   "read": "not read",
+   "shelfmark": "Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, I.301.8.653, part 3, PDF p. 19 (lower) and p. 20 (upper); radio 1445, dispatch 378",
+   "date": "23 February 1920",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "route": "Georgy Chicherin (Moscow) → Maxim Litvinov (Copenhagen)",
+   "places": {
+    "from": "Moscow",
+    "to": "Copenhagen"
+   },
+   "language": "English with a Russian close",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "partial": true,
+    "source": "Lenin's answers to Karl von Wiegand of 18 February 1920: Collected Works vol. 30 (from the Russian manuscript); answer 10 in the cable's English in the Boston American, 21 February 1920, p. 2."
+   },
+   "length": {
+    "tokens": 639,
+    "distinct": 26,
+    "unit": "letters",
+    "measured": true,
+    "file": "decryption.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=19",
+    "image_quality": "fair",
+    "notes": "Two transcriptions by the contributor's Claude agent (issue #4604); five groups lost on the sheet."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "Single columnar transposition of English (ROSSIA), 25 columns, 639 letters, the order of 6217.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "sibling_key": "The order of 6217 (targets/rossia1920) and 43975 (targets/chicherin1920no576)."
+ },
+ "conditions": {
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28",
+  "prior_solution": {
+   "exists": "partial",
+   "found": "before attempt",
+   "used": false,
+   "where": "The content is printed (Lenin, Collected Works vol. 30; Hearst papers of 21 February 1920). No decipherment of the telegram found in the repository, its issues or the web (contributor and review, 28 Dec 2026)."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "None: the contributor states that no person has checked the reading.",
+  "models": [
+   "Claude (Anthropic)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Contributor's agent transcribed 124 groups from pp. 19-20, twice.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Order of 6217 predicted from the indicator 43639 (key 43, 639 letters) and applied; of 48 orders in the project's files only it gives English.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Contributor: word coverage 123-128 for the order against at most 45 for the other orders, 48 for 40 random orders and 36 for 40 letter-shuffled copies; only the length 639 of 630-649 gives English.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Brice Dudout: the Boston American of 21 February 1920, p. 2, prints answer 10 in the cable's English and settles 9 of the 100 differing cells, all in the direction of the reading.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Review of #4604: order and grid reproduced (the lost groups after group 24); count.py: 510 of 639 cells and 40 of 118 words as the key gives them.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "The column order of 6217 (targets/rossia1920), matched to this telegram through its indicator; the content is printed, the decipherment is new.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "transcription",
+   "sender or date identified"
+  ],
+  "provenance": "contributed",
+  "fraction_read": 0.338983,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "count.py over reading.md: 40 of 118 words stand as the key gives them; 78 have a lost or differing letter.",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "gaps": [
+   {
+    "item": "78 of 118 words with a lost or differing letter",
+    "blocker": "workable",
+    "detail": "Read the 100 differing cells on the scan blind to the English; find answer 9 in print in the cable's English."
+   },
+   {
+    "item": "25 letters of the five lost groups",
+    "blocker": "illegible",
+    "detail": "No second reception known."
+   }
+  ],
+  "credits": [
+   {
+    "who": "minimumnz",
+    "role": "solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4604",
+    "note": "Transcription, matching of the order and reading, with Claude; CC BY 4.0."
+   },
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "note": "The order of 6217 in targets/rossia1920."
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4604",
+    "note": "Answer 10 checked against the Boston American of 21 February 1920: 9 of the 100 differing cells settled."
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue 9490."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "9490",
+    "label": "catalogue 9490, dispatch 378",
+    "state": "decoded, not read",
+    "language": "en",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "summary": "The end of Lenin's answer 9 (the soviet system will win once the toilers understand the soviets give them power) and answer 10 (Russia must still fear intervention, because capitalists are stupid and greedy), then 'to be continued'.",
+    "cipher_words": 118,
+    "holes": 78,
+    "read_share": 0.338983,
+    "note": "The English is clear throughout, but 78 of 118 words have a lost or differing letter; under 60%, so decoded, not read."
+   }
+  ]
+ }
+}
