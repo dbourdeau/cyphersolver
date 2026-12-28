@@ -1,16 +1,16 @@
 {
  "schema_version": 1,
  "target": "joachim1530",
- "title": "Passano, London to Francis I, March 1530: surviving Wolsey account deciphered",
+ "title": "Passano, London to Francis I, 5 March 1530: Wolsey's goods and Henry VIII's money",
  "documents": [
   {
-   "id": "clair331-f156-157",
+   "id": "fr3014-f80",
    "read": "read",
-   "shelfmark": "BnF Clairambault 331, ff. 156r-157v (cipher on f. 157r-v; Gallica canvases f149-f150)",
-   "date": "15 March 1530",
+   "shelfmark": "BnF Français 3014, ff. 78r-81v (cipher on f. 80r-v; Gallica btv1b90599366, views 126-127); shorter eighteenth-century copy in Clairambault 331, ff. 156r-157v (cipher on f. 157r-v), without the last page of cipher",
+   "date": "5 March 1530",
    "year": 1530,
    "country": "France",
-   "route": "London -> French court (exact location unknown)",
+   "route": "London -> Francis I; this is the sender's copy for the Grand Master, Montmorency",
    "language": "Italian",
    "pages": 2,
    "cleartext_in_document": "mostly clear",
@@ -18,22 +18,22 @@
     "location": [
      "none"
     ],
-    "source": "No independent plaintext found. Related Le Grand/LP 6307 is dated 4 April 1530, not this account.",
+    "source": "No decipherment on the copy and none found in print. Clear text of the same letter surrounds the cipher.",
     "partial": false
    },
    "length": {
-    "tokens": 402,
-    "distinct": 28,
+    "tokens": 1870,
+    "distinct": 34,
     "unit": "symbols",
     "measured": true,
-    "file": "ciphertext_rechecked.txt"
+    "file": "fr3014/signs.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Gallica IIIF full-resolution images of Clairambault 331, canvases f149-f150",
-    "corrections": 13,
+    "source": "BnF openapi IIIF images of Français 3014, views 126-127, 2,128 px wide, read on enlarged strips",
+    "corrections": 16,
     "image_quality": "good",
-    "notes": "Fresh dotted inventory: 397 signs, plus five formerly misidentified as clear in summa, actually un ann. Final 402 signs/28 aliases; 13 explicit contextual emendations are in key.json. Original 402/20 transcript retained separately."
+    "notes": "Two readings of the 32 lines not in the Clairambault copy, made apart: 1,466 of 1,469 signs agree (99.8%). 16 single-sign changes are listed in fr3014/key.json. The Clairambault copy, from which the key was recovered in September 2026, has 402 signs of 28 kinds in its transcription (ciphertext_rechecked.txt)."
    }
   }
  ],
@@ -42,38 +42,38 @@
    "homophonic",
    "nomenclator"
   ],
-  "summary": "Letter substitution with significant dots, apparent homophones and three rare signs with unestablished expansions.",
+  "summary": "Letter substitution in which a dot over a sign makes another letter; two signs each for a, e, i, o; single signs for ss, tt and rr; a few code signs with a small mark above for persons and things.",
   "symbol_kind": "digits and letters",
   "digit_groups": {
    "width": "1",
    "separation": "contiguous"
   },
-  "distinct_symbols": 28,
+  "distinct_symbols": 34,
   "diacritics": {
    "used": true,
-   "note": "Dots distinguish 3/i from dotted 3/d, 7/o from dotted 7/p, 8/i from dotted 8/q, 9/o from dotted 9/t, and S/a from dotted S/g."
+   "note": "Dots distinguish 1/u from dotted 1/b, 2/o from 2/c, 3/i from 3/d, 4/e from 4/f, 7/o from 7/p, 8/i from 8/q, 9/e from 9/t, S/a from S/g. Code signs carry a small mark above."
   },
   "homophones": {
    "used": true
   },
   "nomenclator": {
-   "present": "unknown",
-   "entries": 3,
-   "unread_groups": 3
+   "present": true,
+   "entries": 6,
+   "unread_groups": 0
   },
   "nulls": {
-   "present": "unknown"
+   "present": false
   },
   "key_order": "unknown",
-  "word_division": "none",
-  "doubled_letters": "unknown",
+  "word_division": "kept",
+  "doubled_letters": "special sign for ss, tt and rr; mm written twice",
   "sibling_key": "The 13 March 1530 Joachim cipher on Clairambault 331 f. 149 has a visibly different sign inventory; the Ferrara Passano/Sormano cipher in fr. 3096 was inspected and is also different.",
-  "notes": "Three rare signs provisionally treated as codes, not assigned arbitrary letters. Clear sums are outside the cipher. One page and three lines of original cipher were explicitly omitted by the historical copyist. Multiple aliases yield a, i, o, r, s; some may be copyist allographs rather than distinct original key signs."
+  "notes": "28 signs for letters and doubled letters, 6 code signs. The sums of money are in clear. The fr. 3014 copy leaves gaps between words; the Clairambault copy does not."
  },
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "No prior reading found; prior local attempt failed. Source-list status supplied before attack; fresh Cryptiana fetch returned 503. No target plaintext used.",
+   "where": "No reading found. Bourrilly 1905 cites the letter (fr. 3014 f. 78-81, dated 5-15 March) without mentioning the cipher; Letters and Papers IV, 2-29 March 1530, has no entry for it; Tomokiyo lists only the Clairambault copy, undeciphered.",
    "found": "not found",
    "used": false
   },
@@ -104,9 +104,9 @@
    "it-modern",
    "en-modern"
   ],
-  "sessions": 3,
+  "sessions": 4,
   "first_date": "2026-09-22",
-  "last_date": "2026-09-23"
+  "last_date": "2026-12-28"
  },
  "solution": [
   {
@@ -259,7 +259,45 @@
    "what": "Marked the 13 emended letters of key.json in clair331_reading.md, each in [ ] inside its word, and printed 'partite' as '[partite]'; no letter changed. Header line corrected: the letters are those of reading_emended.txt, not of the decode alone. Audit script: 16 of 97 words depart (the clear margin sums). v2_score hole rate 0.092 before, 0.208 after (a word with a bracketed letter counts as a hole); read_share not changed.",
    "result": "worked"
   },
-  {"date": "2026-12-01", "kind": "control", "what": "Key replay added (replay.py, docs/_replay.py): key.json's alphabet applied to ciphertext_rechecked.txt (decode.py's literal rule) and compared with clair331_reading.md, the account as one run; key.json's 13 emendations not applied; the clear margin sums left out of the reading; D, Q, S2 open codes and holes. 74 of 87 reading words exact (85.1%), the other 13 differ with the reading's own marks (the 13 emendations and [partite]); 381 of 395 valued signs exact, 14 marked; none unmarked, so no bracket added. Replay: reproduces. Weak as a check: the alphabet was recovered from this same ciphertext.", "result": "worked"}
+  {
+   "date": "2026-12-01",
+   "kind": "control",
+   "what": "Key replay added (replay.py, docs/_replay.py): key.json's alphabet applied to ciphertext_rechecked.txt (decode.py's literal rule) and compared with clair331_reading.md, the account as one run; key.json's 13 emendations not applied; the clear margin sums left out of the reading; D, Q, S2 open codes and holes. 74 of 87 reading words exact (85.1%), the other 13 differ with the reading's own marks (the 13 emendations and [partite]); 381 of 395 valued signs exact, 14 marked; none unmarked, so no bracket added. Replay: reproduces. Weak as a check: the alphabet was recovered from this same ciphertext.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "access",
+   "what": "A fuller contemporary copy found: BnF Français 3014 f. 80r-v (seen first in the Voynich provenance session's scan of the CoMMA corpus, 27 Dec 2026). It holds the page and three lines that the Clairambault copyist left out. Images from openapi.bnf.fr.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "All 46 lines transcribed (1,870 signs, 34 types). A second reader with only the images and a list of sign names read the 32 new lines: 1,466 of 1,469 signs agree.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "The September alphabet applied unchanged gives running Italian on the 1,469 new signs: 1,403 (95.5%) keep their value and 18 are the sign T, which is ss and not s. Corrected: undotted 9 = e, T = ss. Added: a = x, c = z, G = tt, O+ = rr; code signs D = Cardinale, Q1 = el Re, S2 = Re (each several times), S8 = Imperatore, Q4 = pace, Qs = guerra (once each, by the sense).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "1,989 letters of fr3014/reading.md equal the decode; key replay 404 of 420 words exact, 16 marked, none unmarked. The fuller copy confirms 10 of the 13 letters changed by hand in September and settles partite, d'esso and d'esse.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "literature search",
+   "what": "Bourrilly 1905 (archive.org full text) cites the letter without its cipher; Letters and Papers IV for 2-29 March 1530 has no entry; web search on the shelfmark found nothing. Le Grand 1688 not opened.",
+   "result": "partial"
+  }
  ],
  "outcome": {
   "validation": {
@@ -290,28 +328,28 @@
    },
    "power": -2.641,
    "verdict": "pass",
-   "notes": "claimed per-occurrence score -2.167; polyphony 0.028; 7 unread tokens left out; annealer on the real text from random keys reached -2.641"
+   "notes": "claimed per-occurrence score -2.167; polyphony 0.028; 7 unread tokens left out; annealer on the real text from random keys reached -2.641 Measured on the Clairambault copy, before the fuller copy was found."
   },
   "method": "key recovered from ciphertext-only",
-  "method_basis": "After a dotted re-transcription of f. 157r-v, a homophonic annealer with the it-cinquecento model gave connected Italian and the alphabet was extended by hand; no key, decipherment or parallel text was found (LP 6307 is a different letter).",
+  "method_basis": "Homophonic annealing with the it-cinquecento model on the Clairambault copy gave connected Italian and the alphabet (23 Sept 2026); applied unchanged to the fuller copy it reads the 32 lines it had never seen. No key, decipherment or parallel text was found.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "class": "read in part",
-  "key": "partial",
-  "fraction_read": 0.9825870646766169,
-  "fraction_coherent": 0.9601990049751243,
+  "class": "read",
+  "key": "recovered",
+  "fraction_read": 0.9984,
+  "fraction_coherent": 0.9984,
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading_tokens.tsv, regenerated by decode.py: 395/402 assigned, 386/402 coherent after 13 explicit emendations; 16 M tokens excluded from sense count. Original omitted continuation absent and outside denominator.",
+  "fraction_read_source": "fr3014/decode.py: 1,870 signs, 1,851 by the alphabet, 19 code signs of which 3 are met once and rest on the sense; 16 signs changed by hand.",
   "grades": {
-   "I": 386,
-   "M": 16
+   "I": 1867,
+   "M": 3
   },
   "codes_open": {
    "open": 3,
-   "total": 3,
-   "tokens_open": 7
+   "total": 6,
+   "tokens_open": 3
   },
   "verification": [
    "historical consistency",
@@ -319,41 +357,39 @@
   ],
   "gaps": [
    {
-    "item": "D x4, Q x2, S2 x1",
+    "item": "S8 (once), read as Imperatore",
     "blocker": "no-key-material",
-    "detail": "Likely rare word/title signs; no established expansions. D probably refers to Wolsey."
+    "detail": "'al poco fidarse del ...'; Papa is not excluded"
    },
    {
-    "item": "so twice, extra stroke in parutite, dese numerical junction",
+    "item": "Q4 (once), read as pace",
     "blocker": "no-key-material",
-    "detail": "Nine additional assigned tokens excluded from coherent coverage; original or independent copy needed to settle copied forms and financial notation."
+    "detail": "'gli piace la ... com vostra magesta'; amicitia is not excluded"
    },
    {
-    "item": "A page and three lines omitted by the historical copyist",
-    "blocker": "needs-physical-access",
-    "detail": "Absent original continuation; no token count, no reading. Needs an original or independent complete digital copy."
+    "item": "Qs (once), read as guerra",
+    "blocker": "no-key-material",
+    "detail": "'levare gente de ...'; arme is not excluded"
    }
   ],
-  "notes": "Read applies to the surviving account only. Coverage is an explicit editorial audit, not independently known accuracy. All inferred values grade I, no H or C. The whole original letter is not claimed decrypted.",
+  "notes": "The whole cipher of the letter is read. All values are inferred (I), none from a historical key.",
   "texts": [
    {
-    "doc": "clair331-f156-157",
-    "label": "BnF Clairambault 331 f. 157r-v, 15 March 1530",
-    "transcription": "ciphertext_rechecked.txt",
+    "doc": "fr3014-f80",
+    "label": "BnF Français 3014 f. 80r-v, 5 March 1530",
+    "transcription": "fr3014/ciphertext.txt",
     "decryption": [
-     "READING.md",
-     "reading_emended.txt",
-     "reading_literal.txt"
+     "fr3014/decode.txt"
     ],
-    "summary": "Ciphered account in a copied letter to Francis I attributed to Giovan Gioacchino da Passano, London, 15 March 1530: it lists Cardinal Wolsey's ready cash, credits, one year's revenues, jewels, gold and silver vessels and household furnishings, and names Winchester, St Albans and York. The copyist left out a further page and three lines of cipher.",
-    "reading": "clair331_reading.md",
-    "translation": "clair331_en.md",
+    "summary": "Giovan Gioacchino da Passano tells Francis I what Henry VIII has taken from Cardinal Wolsey (about 750,000 scudi in money, credits, plate and furnishings); that Wolsey secretly says Henry has little money put by and will not spend it on a war with France; and that Henry is said to have named lords who can raise men in the counties when needed, against risings or a foreign attack.",
+    "reading": "fr3014/reading.md",
+    "translation": "fr3014/english.md",
     "language": "it",
-    "read_share": 0.91,
-    "state": "read in part",
-    "note": "24 Oct 2026: 91.0% of the words of clair331_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."
+    "read_share": 0.955,
+    "state": "read",
+    "note": "423 cipher words; 19 holes counted strictly: 16 words with one letter changed by hand and 3 code signs that rest on the sense."
    }
   ],
-  "key_file": "key.json"
+  "key_file": "fr3014/key.json"
  }
 }

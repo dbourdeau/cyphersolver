@@ -75,7 +75,7 @@
 <dt>Where</dt><dd>BnF Clairambault 325 f. 84r, lines 16&ndash;19; DECODE R2285.</dd>
 <dt>The cipher</dt><dd>56 signs of 29 kinds, from the same pool of shapes as Raince&rsquo;s 1526 key and Calvimont&rsquo;s alphabet, but neither key&rsquo;s values fit.</dd>
 <dt>Why it resists</dt><dd>A ciphertext-only annealing solver does not settle on one solution. No decipherment is known.</dd>
-<dt>Still open</dt><dd>The original letter, whose signs will be cleaner and may carry a decipherment, or another Bayard letter in the same cipher.</dd>
+<dt>Still open</dt><dd>A key. The original letter has been found (BnF fr. 2976 f. 4r) and carries no decipherment; Bayard&rsquo;s Malines letter of 1530 in the same volume uses the same signs and has partial glosses, which may give the key.</dd>
 </dl>
 </div>
 
@@ -93,11 +93,12 @@
 <li><strong>Calvimont&rsquo;s key</strong> (same volume, f.&nbsp;67, key recovered by Norbert Biermann). Its signs were matched by shape (7&nbsp;=&nbsp;m, 8/&part;&nbsp;=&nbsp;a, 5&nbsp;=&nbsp;e, 6/b&nbsp;=&nbsp;t, barred I&nbsp;=&nbsp;d, &omega;&nbsp;=&nbsp;l) and fixed in a solver (simulated annealing). The result scores worse than with no values fixed and gives no French.</li>
 <li><strong>Raince&rsquo;s 1526 key</strong> (Tomokiyo, as re-measured for the <a href="raince.html">Raince</a> write-up), with the nulls removed. It gives &minus;3.5 per sign under the 1530s French model, against &minus;1.4 for the free solution, and the output is gibberish. The shapes are shared, but the values are not.</li>
 <li><strong>Ciphertext only.</strong> Two homophonic annealing runs against a 5-gram model of 1530s French despatches: one free, and one allowing homophones only for common letters, with 24 restarts. The best restarts share no text. At 56 signs the problem is underdetermined.</li>
+<li><strong>The original.</strong> On 28 December 2026 the original letter was found in BnF Fran&ccedil;ais 2976, f. 4r, signed by Bayard at Toledo; the copy&rsquo;s marginal reference &ldquo;V. 41 f. 4&rdquo; fits its folio. Its two cipher lines were read from sharp crops before they were compared with the copy: 56 signs, one for one with the copy&rsquo;s, so the copy is faithful. The original has no decipherment. A later hand wrote a two-word note in the margin beside the lines (not read).</li>
 </ul>
 
 <h2 id="what-would-finish-it"><span class="num">04</span> What would finish it</h2>
 <ul>
-<li>The original letter (&ldquo;V. 41 f. 4&rdquo;, probably a B&eacute;thune or Brienne volume). Its signs would be clean, and a decipherment may be written on it.</li>
+<li>The key of Bayard&rsquo;s letter from Malines, 27 December 1530 (BnF fr. 2976 f. 7). It is in signs from the same pool, about 1,380 of them, and a contemporary hand glossed some of its words between the lines. If Bayard kept the same key from 1526 to 1530, rebuilding that key would read these three lines too. That work is in progress.</li>
 <li>Another cipher letter of Bayard&rsquo;s from the 1525&ndash;26 embassy in Spain, or a key for Montmorency&rsquo;s correspondence with him.</li>
 </ul>
 
@@ -107,19 +108,20 @@
 <h2 id="sources"><span class="num">05</span> Sources</h2>
 <ul>
 <li>BnF, Clairambault 325, f. 84r&ndash;v (<a href="https://gallica.bnf.fr/ark:/12148/btv1b90006916">Gallica</a>); DECODE <a href="https://de-crypt.org/decrypt-web/RecordsView/2285">R2285</a>.</li>
+<li>BnF, Fran&ccedil;ais 2976, f. 4r, the original letter (<a href="https://gallica.bnf.fr/ark:/12148/btv1b9059844d/f8.item">Gallica</a>, view 8), and f. 7r&ndash;v, the Malines letter of 1530 (views 13&ndash;14).</li>
 <li>A. Champollion-Figeac, <em>Captivit&eacute; du roi Fran&ccedil;ois Ier</em>, Paris 1847, no. CCXVIII (<a href="https://archive.org/details/bub_gb_DdUWAAAAQAAJ">archive.org</a>).</li>
 <li>S. Tomokiyo, &ldquo;French Ciphers during the Reign of Francis I&rdquo;, <a href="https://cryptiana.web.fc2.com/code/francis.htm">cryptiana</a>, section &ldquo;BnF Clair.325&rdquo;, including Biermann&rsquo;s Calvimont key and the Raince 1526 key.</li>
 </ul>
 <p class="muted">Transcription, solver scripts, notes and profile: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/bayard1526"><code translate="no">targets/bayard1526/</code></a>.</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Daniel Bourdeau, “Gilbert Bayard to Montmorency, Toledo 1526”, Cyphersolver, posted 22 September 2026, updated 7 November 2026, repository commit bda3af9c72, https://cyphersolver.com/bayard1526.html.</p>
-<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau, “Gilbert Bayard to Montmorency, Toledo 1526”, Cyphersolver, posted 22 September 2026, updated 7 November 2026, repository commit bda3af9c72, https://cyphersolver.com/bayard1526.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-bayard1526,
+<p class="citetext">Daniel Bourdeau, “Gilbert Bayard to Montmorency, Toledo 1526”, Cyphersolver, posted 22 September 2026, updated 7 November 2026, repository commit cfa624983e, https://cyphersolver.com/bayard1526.html.</p>
+<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau, “Gilbert Bayard to Montmorency, Toledo 1526”, Cyphersolver, posted 22 September 2026, updated 7 November 2026, repository commit cfa624983e, https://cyphersolver.com/bayard1526.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-bayard1526,
   author = {Daniel Bourdeau},
   title = {Gilbert Bayard to Montmorency, Toledo 1526},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 22 September 2026, updated 7 November 2026, repository commit bda3af9c72},
+  note = {posted 22 September 2026, updated 7 November 2026, repository commit cfa624983e},
   url = {https://cyphersolver.com/bayard1526.html}
 }">Copy BibTeX</button></p>
 </details>
