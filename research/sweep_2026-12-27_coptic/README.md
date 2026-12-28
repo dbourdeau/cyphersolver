@@ -32,6 +32,9 @@ Work that became a target is written up in its own folder; this file records the
 | `cairobible218` | Cairo, Coptic Orthodox Patriarchate, Bible 218 (Luke and John in Amharic and Arabic, 1831), f. 247b, three lines of Ethiopic numerals without bars | key found from the signs: places in the Ethiopic alphabet. "This book is from Peter, patriarch of Egypt and Ethiopia"; about seven signs before it inked out |
 | `latin2819` | Paris, BnF Latin 2819 f. 84v, thirty red letters in a margin, "formule magique cryptographique" for the library (not Coptic) | not a cipher: a line of Old Occitan |
 | `abbadie96` | Paris, BnF, Éthiopien d'Abbadie 96, f. 2r, "speech of the scholars", a secret writing with its key (not Coptic) | read with the key on the page: consonants change places in pairs. Chain, Christ, virgin, bread, food; two short words open |
+| `abbadie59` | Paris, BnF, Éthiopien d'Abbadie 59, first page of the text, three lines at the foot (not Coptic) | read: the opening words of the book, written from right to left |
+| `enarya1840` | Paris, BnF, Éthiopien d'Abbadie 249, a scroll in an unknown script said to be a letter from Enarya, before 1841 (not Coptic) | not deciphered; the signs repeat far less than the Arabic letter in Oromo should |
+| `frange764` | Ostracon O. Frangé 764, Theban Tomb 29, 7th c., the signature ⲭⲟⲁ | read as a number: 671, the sum of the letters of Soua; probable, not proved |
 
 ## How the search was done
 
@@ -127,6 +130,8 @@ Work that became a target is written up in its own folder; this file records the
    - d'Abbadie 86, view 3: ten rows of charm signs with instructions in Amharic. d'Abbadie 95, view 3: the Lord's Prayer in Coptic in Ethiopic letters (d'Abbadie's own catalogue has it). Éthiopien 35, view 3: Arabic in Ethiopic letters, partly read. Not ciphers.
    - Not seen: d'Abbadie 82, 276, 279 and Éthiopien 32 (errors), 676, 690, 697.
 30. **The last unopened books** (28 Dec 2026, by contact sheet): 66 Cairo, 30 Mosul and one Jerusalem book, and BnF Copte 19, 61, 62, 91 and 153 whole. No cipher. Weak: CMA812 frame 229 right (a short group of unjoined strokes before the copyist's name), STC68-71 frame 265 right (clumsy Syriac letters), COP15-1 (one name).
+31. **The Enarya letter** (d'Abbadie 249; lead of item 29) was worked on the same day: `enarya1840`. The lithograph of 1842 is far clearer than the plate of 1987. Not deciphered; the signs hardly repeat; perhaps for show.
+   In the same collection, d'Abbadie 59 f. 9r (view 12) has, below the text, two faint rows of clumsy Ethiopic letters. Explained the same day: a learner copied letters, in order, from the words above and overleaf (ሐዋርያት፡ ዝተውህቦ፡ ማራኁተ፡ ዘመንግሥተ, "to whom were given the keys of the kingdom"). No cipher. The other faint notes at the page heads of that book (views 15, 25, 28, 34) are plain headings for the Sundays after Pentecost.
 
 ## Tested and closed without a reading
 
@@ -170,6 +175,15 @@ Topos of Apa Tyrannos, Darb Rayayna ("I, Shenoute", read by J. C. and D. Darnell
 Morgan M633 f. 35r (Lantschoot CXIV; the facsimile is in vol. 56 of the 1922 edition; the Library's [record](https://www.themorgan.org/manuscript/214178) has it as a memorial of Markos, son of the deacon Pakire, 1035); PAThs colophon 67 (1112, shifted key, Crum and Lantschoot); Vienna G 40906 (the Sator square in secret writing); Saqqara 141; BM EA33109; Qasr Ibrim 91b; Deir el-Bachit key alphabets; BKT X 28; P.Oxy. I 90; O.TT29 484; Horner's Bohairic Gospels (Thomas, Gabriel); Crum *Short Texts* 409; Vatican Borg. copt. f. 78v;
 Morgan M595 ff. 64v and 148r (the Library's [record](https://www.themorgan.org/manuscript/77466) gives both; f. 148r, dated 855, was deciphered here from the photograph before the record was seen, with the same names: Cyril the deacon and Apa Kyri his son; f. 64v is not in the online copy);
 M588 f. 31v (letters in pairs and in rows of about ten: a writing exercise, *tentamenta calami* in the 1922 index); Bawit XXXVII; PSI XVI 1643; PERF 844 (`targets/vindob11016`); the seven cryptograms seen in Lantschoot; Oslo and Michigan Greek cryptogram (Hunt 1929, Eitrem).
+32. **Printed editions of Upper Egypt** (28 Dec 2026, one helper; open-access texts of about 30 editions). O. Frangé 764 (`frange764`) came out of it. O. Gurna Górecki 147 (Boud'hors, *JJP* 49, 2019, p. 88) is a key table with **two keys new to this list**: the alphabet reversed (ⲁ = ⲱ, ⲃ = ⲯ ...) and a shift by four places within groups of eight (ⲁ = ⲉ, ⲓ = ⲛ, ⲣ = ⲫ).
+   Try both on any short text. Weak: O. Gurna Górecki 157 and 159, a graffito in the Khonsu temple at Karnak (no. 250), the columns of the Akh-menu, O. Edfou Copte 23. Best printed lead not seen: "Coptic numerical cryptograms from Esna", *Göttinger Miszellen* 257.
+33. **Printed editions of Middle Egypt and the Fayum** (28 Dec 2026, one helper). Open:
+   - **Gravestone of Apa Jeremias, Rifeh** (Crum and Bell, *Wadi Sarga*, 1922, no. 36; drawing in Petrie, *Gizeh and Rifeh*, 1907, pl. XL, [Internet Archive](https://archive.org/details/gizeh-and-rifeh), seen): it ends ϩⲁⲙⲏⲛ ⲡⲱⲁϥϩ ϥⲑ, "Amen ..... 99 (= Amen)". Crum: "unintelligible letters: probably a cryptogram", perhaps for "Amen" backwards.
+     The reversed key of item 32 turns ⲡⲱⲁ into ⲓⲁⲱ, Iao, a name of God; ϥϩ could then be a slip for ϥⲑ, cut again correctly beside it. The usual key gives ⲕⲥⲑⲓϩ. Five letters cannot decide between a slip and a cipher, and Iao would be unusual on such a stone: not claimed.
+   - **Deir St Macarius of Alexandria, Wadi el-Rayan**: a red wall text called "enigmatic" (*CIEN* 5, 2017, p. 310; photograph in *Shedet* 3, 2016, p. 19). About six lines, not in the usual cipher; perhaps clumsy plain Coptic. Delattre and Eissa, *Études coptes* XVII (2022) 179-191, not seen.
+   - Not ciphers: P. Naqlun inv. 20/87 and 46/88 verso (Greek shorthand); Wadi Sarga 79 line 3 (ⲕⲑⲯ = ⲡⲁⲧ, read by Crum). Not reached: Heidelberg, the Polish centre in Cairo, the Egyptian journals site, the Asyut volumes, Kellia II, P. Naqlun I-II.
+34. **Nubia and scattered collections** (28 Dec 2026, one helper; all 4,518 records of the Database of Medieval Nubian Texts). Open: Faras, graffito of Petrou (DBMNT 90), perhaps the number 2597 or a date; Yale P. CtYBR inv. 1797 (Parássoglou 1974), probably magical; the ostracon BM EA82384 from Meinarti, no sense. At Banganarti 735, 172 and 141 could be "bishop", "Makari" and "I", but numbers that small fit many words.
+35. **Inner pages of the d'Abbadie books** (28 Dec 2026, one helper): the first 20 openings of about 60 books (64 contact sheets), d'Abbadie 59 whole but for a few views, and Notebook 275 pp. 5-6 (ordinary Ethiopic). No cipher. The library then answered "too many requests" and the search was stopped.
 
 ## Still open
 

@@ -14,6 +14,14 @@
    ],
    "rows": [
     {
+     "target": "**The Sienese orator at Naples (Luca di Niccolò?) → the Officials of the Balìa**, despatch with an eleven-line cipher block, ASSi Concistoro 2308 fasc. 2 no. 7 (DECODE R4796, catalogued \"1500–1599\"; from catalogue 336)",
+     "date": "probably 1456",
+     "landed": "28 Dec 2026",
+     "extent": "partial (53 of 68 cipher words)",
+     "result": "**Key recovered from the ciphertext, completed from the clear words around it; read in part.** Homophonic, 47 signs with nulls and signs for double letters; it is none of the filed Siena keys. 53 of 68 cipher words (78%) come out of the key with nothing supplied; most of the others lack one letter in the cipher itself. From Naples: the king's fleet, meant for Genoa, will not be ready before mid-July; the Doge may, before he leaves, give the Castelletto and other fortresses to the King of France; if the exiles came in, the fleet might turn towards others. Blind solver runs score far above shuffled copies. Open: the end of one line, two abbreviations, a few clear words, and the year",
+     "where": "[`targets/siena7/`](targets/siena7/) · [write-up](https://cyphersolver.com/siena7.html)"
+    },
+    {
      "target": "**A note written backwards at the start of a Life of Macarius**, Paris, BnF, Éthiopien d'Abbadie 59, first page of the text (not a catalogue entry)",
      "date": "undated (book of the 15th century)",
      "landed": "28 Dec 2026",
@@ -9218,6 +9226,14 @@
      "where": "[`targets/bulacpers110/`](targets/bulacpers110/) · [write-up](https://cyphersolver.com/bulacpers110.html)"
     },
     {
+     "target": "**A name hidden as a number on O. Frangé 764**, letter on limestone from Theban Tomb 29, inv. O. 291700 (not a catalogue entry)",
+     "date": "7th century",
+     "landed": "28 Dec 2026",
+     "extent": "partial (one name, probable)",
+     "result": "**Known principle applied, one name, probable.** The signature ⲭⲟⲁ, which the editors (Boud'hors and Heurtel 2010) thought encrypted and left open, is the number 671, the sum of the letters of ⲥⲟⲩⲁ, Soua. A Soua signs himself \"the humble\" in clear on another Theban ostracon (Crum 1902, Ad. 33). The sum alone could be chance. Vol. 2 of the edition not seen; not checked by a Coptologist.",
+     "where": "[`targets/frange764/`](targets/frange764/) · [write-up](https://cyphersolver.com/frange764.html)"
+    },
+    {
      "target": "**Hidden ingredients in Ortolph Marold’s recipes for Landgrave Wilhelm IV**, Universitätsbibliothek Kassel, 4° Ms. chem. 59, ff. 75r to 92r (contributed by Tarruck Wheeler, issue #4646; not a catalogue entry)",
      "date": "1585 to 1586",
      "landed": "28 Dec 2026",
@@ -15080,6 +15096,14 @@
    ],
    "rows": [
     {
+     "target": "**The letter from Enarya in an unknown script**, Paris, BnF, Éthiopien d'Abbadie 249 (not a catalogue entry)",
+     "date": "before 1841",
+     "landed": "28 Dec 2026",
+     "extent": "&mdash;",
+     "result": "**Not deciphered.** About 60 lines of unknown signs on a scroll, given to Arnauld d'Abbadie with an Arabic letter said to have the same content. The signs were cut from the lithograph of 1842 and sorted by two model readers. Three-sign groups seen as the same by both match in 3 pairs of places; real Oromo in syllables, with the same reading error, gives 20 on average, in letters 26. This speaks against Antoine d'Abbadie's idea of 1841, the Arabic letter in Oromo syllables, but does not rule it out: signs that vary in form would hide repeats. Perhaps signs made for show, as on a protective scroll; not proved. A colour photograph of the original is needed.",
+     "where": "[`targets/enarya1840/`](targets/enarya1840/) · [write-up](https://cyphersolver.com/enarya1840.html)"
+    },
+    {
      "target": "**Ibn al-Bahāʾ, Fawāʾid al-ḥabīb, a book on alchemy**: a passage in detached signs inside clear recipes, University of Pennsylvania, Kislak Center, LJS 455, ff. 60v–61r (catalogue 12202, class A)",
      "date": "c. 1400 (Penn's dating of the paper)",
      "landed": "24 Dec 2026",
@@ -15302,14 +15326,6 @@
      "extent": "&mdash;",
      "result": "**Split entry, part 7 of 8** (the six keys that read twelve others are under Read with known key; p. 217, read on 23 Oct 2026 from the decipherment posted in Sept 2026, is under Read from existing decipherment). Never read by anyone: none of the fifteen keys gives text with up to two block edits (best −6.7 nats per window against −4.4 to −6.0 for the solved pages); the CHI key fails on both p. 153 messages; a key-free attack fails its own planted control at these lengths (84–240 letters). Needs the Childs originals or an unlisted key. 9 open",
      "where": "[`targets/adfgvx/`](targets/adfgvx/) · [write-up](https://cyphersolver.com/adfgvx.html)"
-    },
-    {
-     "target": "**A Sienese orator at Milan → the Officials of the Balìa**, despatch with an eleven-line cipher block, ASSi Concistoro 2308 fasc. 2 no. 7 (DECODE R4796, catalogued \"1500–1599\"; from catalogue 336)",
-     "date": "1450s",
-     "landed": "24 Sept 2026",
-     "extent": "&mdash;",
-     "result": "**Attempted, open.** The Milan embassy key of 1454 filed in the same busta (R4750) and five other filed keys fail the letter's own interlinear gloss, which gives nine values (homophonic: two signs for o); annealing with them fixed does not converge on 363 signs (18 Oct 2026). George Lasry's report lists it as unsolved, c. 330 symbols",
-     "where": "[`targets/siena7/`](targets/siena7/) · [write-up](https://cyphersolver.com/siena7.html)"
     },
     {
      "target": "**Sienese envoys → the government of Siena**, kept waiting by the \"S. Capitano\", ASSi Concistoro 2308 fasc. 2 no. 19 (DECODE R4807, catalogued \"1500–1599\"; from catalogue 336)",
