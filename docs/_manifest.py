@@ -5363,7 +5363,7 @@ PAGES = [
     dict(slug='ammen1864', footer_date='December 2026', label='Schofield to Ammen 1864', year='29 September 1864', y=1864.74, place='Knoxville &rarr; Brig. Gen. Ammen', st='partial', stt='key from printed clear text, partial',
          title='Schofield&rsquo;s headquarters to General Ammen, Knoxville, 29 September 1864: a Union route-cipher dispatch',
          blurb='A dispatch in cypher of the Department of the Ohio relays Sherman&rsquo;s order to recall General Burbridge and asks Ammen to forward it. The words were written in lines of six and sent column by column; the route was rebuilt with the clear text printed in the Official Records. Read in part, 73 of 90 cipher words, counted two of three over three copies of the sheet; the code words ink, muscle and maxim have no surviving key. Contributed by Brice Dudout.',
-         quote='&ldquo;I do not know that he has this cypher&rdquo;',
+         quote='&ldquo;You will forward the above dispatch to General Burbridge if possible&rdquo;',
          rights='Henry County Historical Society, Ammen Civil War Collection, via Ball State University Digital Media Repository (not reproduced); transcription, route and reading by Brice Dudout, with an AI agent (PR #562)'),
     dict(slug='malaise1866', footer_date='December 2026', label='Malais&eacute; from K&ouml;niggr&auml;tz 1866', year='2 July 1866', y=1866.5, place='K&ouml;niggr&auml;tz &rarr; Vienna', st='read', stt='key recovered from ciphertext-only',
          title='General von Malais&eacute; from K&ouml;niggr&auml;tz, 2 July 1866',
