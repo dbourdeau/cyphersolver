@@ -8,7 +8,7 @@ German Foreign Office, which kept copies (PAAA, RZ 201). Readings in `reading_a.
 
 **1916 (a).** Hussein Kuli Khan writes, by way of the Persian legation in Bucharest, to correct reports about Germany
 that Tehran had believed. The rumour of [...] is a lie; prices are no higher than in the other countries at war; the
-people are calm; recruiting ended some time ago; Monte[negro] has just surrendered (it capitulated in January 1916);
+people are calm; recruiting ended some time ago; Qara[...] has just surrendered: only قره "Qara-" is read, and Qaradagh (Montenegro, which capitulated in January 1916) is inferred, not read;
 the long Russian attack on the Austrian frontier failed; the Ottoman troops at the Straits are free to reinforce other
 armies. It is signed "Husseinkuli, Berlin, fourth of February, number five".
 
@@ -66,11 +66,13 @@ the Persian against the images. The translation is the model's; a reader of Qaja
   a letter, so the groups after it in the line are out of step (left as holes).
 - 338, line 1 EQE (for EQH, "او"), line 20 UNF (for JNF, "بر"), line 24 JNE FQH (for JNF EQH), line 26 JOF (for JNF)
   - read: as typed; checked: image, decode; typing slips in the name Bravin, put right in [ ] in the reading.
-- 1916, all lines - not checked by eye: the letters come from the WWI Cipher Repository's copy of PAAA RZ 201/1755
+- 1916, all lines - not checked by eye: the letters come from the WWI Cipher Repository's copy of PAAA RZ 201/1755 (transcribed by George Lasry; https://www.ww1ciphers.com/message/paaa-rz201-1755-238-persian-berlin-bucharest). Credit for the 1916 letters goes to the Repository and George Lasry.
   images 238-241. The decode is consistent throughout except where noted as holes.
 
 ## Code values in doubt
 
+- خکی (1916 lines 3, 12, 13) - the book prints بیان "statement" (p. 45), but all three places need بی "without" ("left without answer", "without information", "baseless"). The book gives بی as خکظ, one letter away, so the clerk's slip is read [بی] each time (review of 28 Dec 2026).
+- خمی (1918 line 30) - بیدق "flag", p. 45; the row was missing from key.tsv in the first upload and has been added.
 - عقغ (1916 line 21) - the page crop reads کال; the sense wants کمال "complete". Marked [?کمال].
 - دضل (1916 line 7) - read ثا; the sense wants تا "until". Marked [?ثا].
 - ریص (1916 line 1, "governor") and EXB (1916 line 26, دد) - do not fit; marked doubtful.
