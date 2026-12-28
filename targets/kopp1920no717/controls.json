@@ -1,0 +1,144 @@
+{
+  "target": "kopp1920no717",
+  "key_number": "68",
+  "width": 24,
+  "external_58_bigram_controls": {
+    "6634_full_5000_random_orders": {
+      "n_trials": 5000,
+      "observed": 0.37483,
+      "null_mean": 0.24737,
+      "null_sd": 0.01431,
+      "null_max": 0.30656,
+      "z_score": 8.91,
+      "beats_observed": 0
+    },
+    "6634_full_276_swaps": {
+      "total_swaps": 276,
+      "better_or_equal": 1,
+      "best_swap": 0.37885
+    },
+    "6634_holdout_rows_26_31_5000_random_orders": {
+      "n_trials": 5000,
+      "observed": 0.32283,
+      "null_mean": 0.24322,
+      "null_sd": 0.03504,
+      "null_max": 0.3622,
+      "z_score": 2.27,
+      "beats_observed": 77
+    },
+    "6637_zero_refit_5000_random_orders": {
+      "n_trials": 5000,
+      "observed": 0.32864,
+      "null_mean": 0.22082,
+      "null_sd": 0.02528,
+      "null_max": 0.33333,
+      "z_score": 4.26,
+      "beats_observed": 1
+    },
+    "6637_zero_refit_276_swaps": {
+      "total_swaps": 276,
+      "better_or_equal": 12,
+      "best_swap": 0.34272
+    },
+    "6637_equal_budget_4char_gap_scan_200": {
+      "n_trials": 200,
+      "observed_best": 0.33803,
+      "observed_best_offset": 218,
+      "null_mean": 0.25167,
+      "null_sd": 0.02114,
+      "null_max": 0.30986,
+      "z_score": 4.09,
+      "beats_observed": 0
+    }
+  },
+  "internal_blind_review_wikipedia_4gram_controls": {
+    "note": "Recorded from internal blind review on sealed blind transcriptions using Stomoniakov held-out 40% Russian Wikipedia 4-gram LM (free SA trained strictly on rows 0-25, rows 26-31 held out).",
+    "6634_free_sa_recovery_exact_24_of_24": true,
+    "6634_full_vs_20_shuffle_sa_refits": {
+      "real": -3.9833,
+      "mean": -4.7444,
+      "sd": 0.0488,
+      "max": -4.6502,
+      "z": 15.58,
+      "exceedances": "0/20"
+    },
+    "6634_holdout_rows_26_31_vs_20_shuffle_sa_refits": {
+      "real": -4.3201,
+      "mean": -5.3988,
+      "sd": 0.2058,
+      "max": -5.0828,
+      "z": 5.24,
+      "exceedances": "0/20"
+    },
+    "6634_full_vs_2000_random_orders": {
+      "real": -3.9833,
+      "mean": -5.1768,
+      "sd": 0.0665,
+      "max": -4.9028,
+      "z": 17.94,
+      "exceedances": "0/2000"
+    },
+    "6634_holdout_rows_26_31_vs_2000_random_orders": {
+      "real": -4.3201,
+      "mean": -5.4589,
+      "sd": 0.1993,
+      "max": -4.7686,
+      "z": 5.71,
+      "exceedances": "0/2000"
+    },
+    "6637_zero_refit_vs_20_gap_opt_shuffles": {
+      "real": -3.9218,
+      "mean": -4.8029,
+      "sd": 0.1259,
+      "max": -4.5689,
+      "z": 7.0,
+      "exceedances": "0/20"
+    },
+    "6637_zero_refit_vs_200_gap_opt_random_orders": {
+      "real": -3.9218,
+      "mean": -4.7566,
+      "sd": 0.123,
+      "max": -4.4839,
+      "z": 6.78,
+      "exceedances": "0/200"
+    },
+    "6637_zero_refit_vs_2000_fixed_gap_random_orders": {
+      "real": -3.9218,
+      "mean": -4.9555,
+      "sd": 0.1393,
+      "max": -4.4178,
+      "z": 7.42,
+      "exceedances": "0/2000"
+    }
+  },
+  "final_edition_stomoniakov_wikipedia_4gram_controls": {
+    "6634_final_full": {
+      "observed": -3.5591,
+      "null_mean": -4.8143,
+      "null_sd": 0.0765,
+      "null_max": -4.5748,
+      "z_score": 16.41,
+      "beats_2000": 0,
+      "swaps_better_or_equal_of_276": 0,
+      "best_swap": -3.5882
+    },
+    "6634_final_holdout_rows_26_31": {
+      "observed": -3.1526,
+      "null_mean": -4.8236,
+      "null_sd": 0.2137,
+      "null_max": -4.0891,
+      "z_score": 7.82,
+      "beats_2000": 0
+    },
+    "6637_final_zero_refit": {
+      "observed": -3.6211,
+      "null_mean": -4.8329,
+      "null_sd": 0.1544,
+      "null_max": -4.3408,
+      "z_score": 7.85,
+      "beats_2000": 0,
+      "swaps_better_or_equal_of_276": 3,
+      "best_swap": -3.5834
+    }
+  }
+}

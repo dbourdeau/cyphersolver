@@ -79,6 +79,10 @@ Limits: only these simple systems were tried. Pieces shorter than about 10 lette
 - **Berlin P. 3289** (Coptic; Kyprianos M193; Beltz, AfP 29, 1983, p. 60): lines 1-3 "Cipher (?)". No image found. Also in `sweep_2026-12-27_unread_in_print`.
 - **Klysma (Suez), SB I 645**: five lines known from Granger's copy of 1730, printed without explanation. No system tested reads it. `κερεπ` begins three pieces, so it may be a miscopied prayer with Κύριε.
 - **Medinet Madi ostraca** with words in cipher (Menchetti, EVO 28, 2005, 237-243): not opened.
+- **Added on 28 Dec 2026, Latin inscriptions:** two short groups from Byzantine Numidia, `XIPTDV / ABTNEV` (EDH HD015235 and HD011793; a stamp from Henchir El-Abiod, BCTH 1909, pp. 62-67): shifts, reversals and anagrams give nothing better than chance; open.
+  Montilla, Baetica (EDH HD030305, CIL II²/5, 568), `MCXXXII / HERECRYX / MVLYSXIM / PRHERMRY / NVSKHHERGA / PAGESYAEKHHGM`: not solved, may be a bad copy. Weaker: CIL VIII 8415, EDCS-17700899, AE 1951, 11.
+- **Gold ring from Limia, Galicia** (CIL II Suppl. 1892, p. 1025, no. III; Fita, BRAH 58, 1911, 404-407, [article](https://www.cervantesvirtual.com/research/lpidas-romanas-de-mosteiro-de-riveira-feligresa-de-ginzo-de-limia-en-la-provincia-de-orense-0/01b03396-82b2-11df-acc7-002185ce6064.pdf)): `ΒΗΩΕΚΟΕΝΒΙΟΔΜ / ΧΟΜΟΚΜΕΝ·ΡΔΕΟΜ`, unread, open.
+  The gold ring from Astorga (Fita, BRAH 42, 1903, 144-153) is a magic chant of vowels, not a cipher.
 - **Copper Scroll (3Q15)**: seven groups of Greek letters, about 15 in all, unexplained; too short to test.
 - **Mainz tablets DTM 14, 28, 29**: unread groups. As written they score above shuffled letters (-2.93 against -3.40) and below real Latin (-2.17); shifted and atbash are worse (`scripts/mainz_tablets_test.py`). Garbled Latin rather than a cipher.
 - **O.Mich. III 1102** (inv. 9372, 3rd-2nd century BC): 3 lines Demotic and 2 lines perhaps Greek, "Cryptogram(?)" in the catalogue. The image host refused, so it was not seen. Short.

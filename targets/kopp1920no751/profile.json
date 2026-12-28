@@ -1,0 +1,221 @@
+{
+ "schema_version": 1,
+ "target": "kopp1920no751",
+ "title": "Berlin to Moscow, SALAMBO radiogram 751, 15 December 1920, in Russian: Polish political news, continuing no. 750 (catalogue 6891)",
+ "documents": [
+  {
+   "id": "6891",
+   "read": "read in part",
+   "shelfmark": "Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, I.301.8.660, part 6, PDF pp. 58 (lower) to 61 (upper); Toruń 5233, Berlin relay 216 W198",
+   "date": "15 December 1920",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "route": "Berlin (Soviet mission, Viktor Kopp's numbered series) → Moscow (Georgy Chicherin)",
+   "places": {
+    "from": "Berlin",
+    "to": "Moscow"
+   },
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 900,
+    "distinct": 26,
+    "unit": "letters",
+    "measured": true,
+    "file": "ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=58",
+    "image_quality": "fair",
+    "notes": "By the contributor's agent, first without the key, then re-checked at 300 DPI with the key known (20 letters changed); 13 repeated groups dropped; eleven lost letters stand as ?."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "Single columnar transposition of Russian in Latin letters (SALAMBO), key 34, width 25, 900 letters (full rectangle).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28",
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has compared the reading with the scan.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No reading found in this repository, its issues and pull requests (contributor and review, 28 Dec 2026). Printed Soviet collections and the Polish press not searched."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "tools": [
+   "Contributor's Blood SALAMBO solver (parallel tempering, Russian four-gram scorer)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Transcription of pp. 58-61 without the key (cold copy); 13 operator repeats dropped.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Widths 18-30 annealed on the cold copy with a floating lost group; width 25 gave key 34 (+0.598 a letter), every other width negative.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Contributor: 0 of 10,000 random keys, 0 of 10,000 fixed-mask shuffles, 0 of 300 swaps and 0 of 600 inserts as high on the cold copy.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Re-check at 300 DPI with the key known: 20 letters changed; the higher score does not test them.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Key 34 applied to 34542 of October 1920 (catalogue 6894): noise.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Review of #4645: the replay gives the issue's output; the order is in no key file of the repository; reading.tsv, 55 of 129 words as received; the opening continues no. 750 (kopp1920no750).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Annealing over column orders at width 25 on the transcription made without the key, scored with a Russian four-gram model; no crib.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.426357,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.tsv: 55 of 129 words as received, the transmitted stops counted as words; 71 corrected and 3 unread words are holes.",
+  "verification": [
+   "matched control",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "not applicable",
+   "notes": "A transposition only moves letters, so the substitution-pairs test does not apply. See the control step."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4645",
+    "note": "Transcription, key 34, reading and translation, with Antigravity (Gemini); CC BY 4.0."
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue 6891."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "71 corrected words",
+    "blocker": "workable",
+    "detail": "Re-read on the scan blind to the Russian; a reader of period Russian."
+   },
+   {
+    "item": "ksionagr, pooix inamv",
+    "blocker": "workable",
+    "detail": "Unread after Staugaitis."
+   },
+   {
+    "item": "russkii posol before Kamieniecki",
+    "blocker": "workable",
+    "detail": "Clear on the copy; the sense wants the Polish envoy."
+   },
+   {
+    "item": "Eleven lost letters",
+    "blocker": "illegible",
+    "detail": "No second copy known."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "6891",
+    "label": "catalogue 6891",
+    "transcription": [
+     "transcription.md",
+     "ciphertext.txt"
+    ],
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "ru",
+    "summary": "Polish political news: the British proposal rejected, the Wilno question and Staugaitis, the Riga talks and Dąbski's instructions, a Sejm foreign-affairs committee from 9 January, Kamieniecki and the Latvian foreign minister; continues no. 750.",
+    "cipher_words": 129,
+    "holes": 74,
+    "read_share": 0.426,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4645 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Connected Russian on Polish politics in December 1920 that continues no. 750; names and dates fit, but only 55 of 129 words stand as received and the copy is heavily garbled."
+    }
+   }
+  ]
+ }
+}

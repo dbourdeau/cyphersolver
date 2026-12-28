@@ -1,6 +1,6 @@
 # Carlos Díez Gutiérrez to Secretary of War, San Luis Potosí, 12–13 July 1878 (catalogue 11479)
 
-Status: read in part (T1 13 July 1878: read, 279/279 groups mapped, 49/51 cipher words exact = 96.1%, one-letter slips in *unión* and *capturó*; T2 12 July 1878: read in part, 82/82 groups mapped, 14/16 cipher words exact = 87.5%, with 1 single-code slip and 1 five-group trailing telegraph corruption).
+Status: read in part (T1 13 July 1878: read, 279/279 groups mapped, 49/51 cipher words exact = 96.1%, one-letter slips in *unión* and *capturó*; T2 12 July 1878: read in part, 82/82 groups mapped, 14/16 cipher words exact = 87.5%, with 1 single-code slip and 1 five-group trailing telegraph corruption; T3 31 July 1878: read, 92/92 groups, 19/19 cipher words).
 
 ## 1. Source documents
 
@@ -40,6 +40,10 @@ Four minor transmission/clerk artifacts appear in the ink (documented verbatim i
 - **T1 R10 (`p. 57`):** the verb after *una partida y* decodes `cauturo` (`33=u` written where `23=p` is needed in *capturó*).
 - **T2 R01 (`p. 58`, line 3):** `54 22 27 42 13 9 54 22` decodes `zaragiza` (`9=i` written for `8/10/12=o` in *Zaragoza*).
 - **T2 R01 (`p. 58`, line 6):** `27 35 31 17 20` after `sobre aquel` decodes `rutdj` (three corrupted trailing groups; context strongly suggests *rumbo*, `27 35 30 21 10/12`, left bracketed `[?]` in `T2_reading.md`).
+
+## A third telegram in the key (issue #4623)
+
+T3: Díez Gutiérrez to the Secretary of War, San Luis Potosí, 31 July 1878, exp. XI/481.4/11738, [PDF p. 24](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11738.pdf#page=24), found and copied by tox5tox5 (28 December 2026, CC BY 4.0). `key.tsv`, unchanged, gives all 92 groups, and the ministry's clear copy on p. 23 agrees, by the contributor. This is a test of the key on a telegram that had no part in making it (`python decode_T3.py`). Colonel Inocente Rodríguez reports that the enemy is at Mazapil and that he has gone out against him. The scan was not compared in the review.
 
 ## Transcription doubts
 

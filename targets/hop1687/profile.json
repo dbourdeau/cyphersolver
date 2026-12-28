@@ -56,9 +56,9 @@
    "cleartext_in_document": "mostly clear",
    "plaintext": {
     "location": [
-     "none"
+     "printed edition"
     ],
-    "source": "None found in inv. 272 (240 scans) or inv. 273 (123 scans), looked through by eye, most at small size. Hop's own papers and his letters to the States General not searched.",
+    "source": "Not a decipherment of this page: Hop's letter of the same day to the Prince of Orange has the same sentence in clear, printed in Urkunden und Actenstücke zur Geschichte des Kurfürsten Friedrich Wilhelm von Brandenburg, vol. 3 (Berlin 1866), p. 785. Found on 28 December 2026, after the reading. None found in inv. 272 (240 scans) or inv. 273 (123 scans), looked through by eye, most at small size.",
     "partial": false
    },
    "length": {
@@ -160,6 +160,12 @@
    "kind": "verification",
    "what": "Unchanged key on Hop's letter to Fagel of 10 September 1687, rule hashed locally before any decoding: -2.471 per letter (103 letters) against -3.250 for the best of 1,000 shuffled alphabets and -3.046 for the best of 1,000 shuffled indicators. Then indicator 9 set from the three free settings (five letters).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "literature search",
+   "what": "Urkunden und Actenstücke, vol. 3 (1866), pp. 784-786: Hop to the Prince of Orange, 10 September 1687, the same sentence in clear. Page 785 read on the image. All 21 cipher words agree.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -194,6 +200,13 @@
   ],
   "provenance": "contributed",
   "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1866",
+    "note": "The same sentence in clear, in Hop's letter to the Prince of Orange, printed in Urkunden und Actenstücke, vol. 3, p. 785. Not used for the key or the reading.",
+    "published": true
+   },
    {
     "who": "dudout",
     "role": "new cipher",
@@ -269,11 +282,11 @@
     "read_share": 0.952,
     "cipher_words": 21,
     "holes": 1,
-    "note": "20 of 21 cipher words sure, inuerende probable. Second reader blind to the page: same word division. No person has checked it.",
+    "note": "20 of 21 cipher words sure, inuerende probable at the review. Since confirmed as innuerende by a sister letter in print (1866), which agrees on all 21 words. Second reader blind to the page: same word division. No person has checked it.",
     "summary": "The Elector of Brandenburg calls the dukes of Brunswick-Lüneburg princes without religion and the House of Saxony lukewarm, and feels all the more bound to stand by the States."
    }
   ],
   "key_file": ["key.tsv", "homophones.tsv", "1687-09-10_fagel/indicator_9.tsv"],
-  "notes": "No solution is claimed for the resolution of 28 November 1687, known in clear. The passage of the letter of 10 September 1687 is read here with its key; no clear text of it was found, which does not prove that none exists."
+  "notes": "No solution is claimed for the resolution of 28 November 1687, known in clear. The passage of the letter of 10 September 1687 is read here with its key. On 28 December 2026 we learned that the same sentence stands in clear in Hop's letter of the same day to the Prince of Orange, printed in 1866."
  }
 }
