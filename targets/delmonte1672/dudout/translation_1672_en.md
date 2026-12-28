@@ -35,4 +35,4 @@ would anger all* **the Catholic princes**, *and help us also* **with France, fri
 that may be done on this point, making every possible effort to this end. And God prosper you. Rome, 8 October 1672. The
 Queen.*
 
-(Clear text of f. 133 read in full on the image on 24 Dec 2026, second round; see the reading.)
+(Clear text of f. 133 read in full on the image on 28 Dec 2026, second round; see the reading.)
