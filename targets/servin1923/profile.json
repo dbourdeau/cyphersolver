@@ -3014,7 +3014,7 @@
   },
   "key_order": "partly alphabetical",
   "word_division": "none",
-  "summary": "Two-figure groups. Most letters have two or three numbers (44/64 = A, 45/65 = B, 46/66 = C); 10-19 are common words or syllables (LA, EL, DE, QUE, SI, NO, POR, PARA, UN, CON); 81 = JEFE, 82 = MOVIMIENTO, 87 = ARMAS Y MUNICIONES; 90 = MA, 91 = ME, 92 = MI, 93 = LO, 94 = CION, 95 = MENTE, 96 = TRA, 99 = USTED.",
+  "summary": "Two-figure groups. Most letters have two or three numbers (44/64 = A, 45/65 = B, 46/66 = C); 10-19 are common words or syllables (LA, EL, DE, QUE, SI, NO, POR, PARA, UN, CON); 81 = JEFE, 82 = MOVIMIENTO, 84 = ENVIADO, 87 = ARMAS Y MUNICIONES; 90 = MA, 91 = ME, 92 = MI, 93 = LO, 94 = CION, 95 = MENTE, 96 = TRA, 99 = USTED.",
   "diacritics": {
    "used": false
   },
@@ -3187,6 +3187,18 @@
    "kind": "transcription",
    "what": "A third copy, D, made blind by an AI agent with no repository access, no key and no sight of the other copies, from the CEHM images: DCXXI.2.175.2 and 10.961.2 (all), the later pages of 11.1064.1, 11.1080.1, 12.1151.2, 12.1172.1, 12.1175.2, 12.1182.2 and 12.1187.2, and DCXXI.8.825.1 pages 6, 7 and 9 (verification/blind_copy_d_2026-12-28/, unedited; 28 doubtful groups). Collated with the key-aware copy and copy C (collate_d.py, result_collation_d.txt): 1,138 places, 1,043 alike in every copy, 62 settled (two undoubted copies agree and no other reading has as many), 33 not settled; for 8.825.1 the two-copy rule. 39 groups where C and D agree against the key-aware copy written into transcription.txt. Of the 16 words made holes on 25 Dec 2026, 10 settled and 6 not; 7 more words settled; 10 of the 11 words of 8.825.1 pages 6, 7, 9 sure. 27 words gained: this folder 1,826 -> 1,853 of 1,982 (0.935); all 81 documents 3,119 of 3,347 (0.932); the 76 counted 2,973 of 3,161 (0.941), was 2,946 (0.932). Lowest counted DCXXI.11.1091.2 at 0.600, unchanged. Below 95%: still read in part, open avenues.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "what": "Pre-registration of a sibling test of the value gaps (verification/value_test_2026-12-28/PREREG.md, sha256 in PREREG.sha256, committed before any letter was opened): 84 = ENVIADO, 37 = K, 71 = X, 75 = Q and 98 (open); 20 Clave E letters of the held list of 23 Dec 2026 in no set of this target, in a fixed order, stop after 15 letters with Clave E runs or 3 occurrences each; a value passes with 2 supporting places in different runs (gloss or clear copy, or a Spanish word in context) and none contrary; for 98, two glossed places and a word at DCXXI.1.115.2.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "sibling key",
+   "what": "The test, run once as registered by an AI agent that knows the key (key-aware copies of the runs with a tested group only; images not committed). 15 letters opened (DCXXI.2.143.1, 3.310.1, 8.734.1, 1.114.2, 1.117.2, 2.124.2, 2.149.2, 3.248.2, 4.332.2, 4.384.2, 6.586.1, 7.648.1, 7.687.2, 8.761.1, 8.816.2; 5.474.1 skipped, another key). 84: four supporting places in three letters, three under a period gloss (3.310.1 enviado de, enviados de; 2.149.2 Enviados para Morelos; 1.117.2 al jefe un enviado), none contrary: passes, added to key.tsv. 37: one place, contrary (2.143.1, slip Mas ventajosas, 37 = N): fails. 71, 75: none found. 98: one glossed place (7.648.1, de hoy: HOY, which gives que hoy abundan at 1.115.2) and one doubtful figure (6.586.1): not confirmed. Recount (count.py, v84() for sets B and D): six words gained (10.980.1 three, 69 -> 72 of 74, still decoded, not read; 11.1110.1, 12.1200.1, 6.609.1 one each); all 81 documents 3,125 of 3,347 (0.934), the 76 counted 2,976 of 3,161 (0.941). Below 95%: still read in part, open avenues; no document changed state. verification/value_test_2026-12-28/RESULT.md.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -3205,7 +3217,7 @@
   "validation": {
    "date": "2026-12-23",
    "verdict": "pass",
-   "notes": "Two held-out tests with 1,000 shuffled keys, see verification/README.md and verification/six_letters/README.md; in the second, two of six letters miss the word bar. docs/_validate.py was not run. A third held-out test on 21 letters of 1923-1926 (verification/letters_1923-1926/README.md): 0.687 against 0.016; two of the five letters read then miss their own control. On 24 Dec 2026 the table was applied to 26 of those letters (and DCXXI.2.175.2 and 10.961.2) to write them up; 48, 52 and 72 were added from their period clear texts after all the tests, so they are not covered by a held-out test. On 25 Dec 2026 the pages copied only by the key-aware agent were collated with a blind second copy (1,098 groups: 1,010 agree, 10 differ, 75 doubted in one copy or both, 3 missing and 3 extra in the blind copy); 16 words became holes. On 28 Dec 2026 a third blind copy D of the same pages and of DCXXI.8.825.1 pages 6, 7 and 9 was collated (verification/blind_copy_d_2026-12-28/collate_d.py): 1,138 places, 62 settled by two undoubted copies, 33 not settled; 27 words gained."
+   "notes": "Two held-out tests with 1,000 shuffled keys, see verification/README.md and verification/six_letters/README.md; in the second, two of six letters miss the word bar. docs/_validate.py was not run. A third held-out test on 21 letters of 1923-1926 (verification/letters_1923-1926/README.md): 0.687 against 0.016; two of the five letters read then miss their own control. On 24 Dec 2026 the table was applied to 26 of those letters (and DCXXI.2.175.2 and 10.961.2) to write them up; 48, 52 and 72 were added from their period clear texts after all the tests, so they are not covered by a held-out test. On 25 Dec 2026 the pages copied only by the key-aware agent were collated with a blind second copy (1,098 groups: 1,010 agree, 10 differ, 75 doubted in one copy or both, 3 missing and 3 extra in the blind copy); 16 words became holes. On 28 Dec 2026 a third blind copy D of the same pages and of DCXXI.8.825.1 pages 6, 7 and 9 was collated (verification/blind_copy_d_2026-12-28/collate_d.py): 1,138 places, 62 settled by two undoubted copies, 33 not settled; 27 words gained. On 28 Dec 2026 84, 37, 71, 75 and 98 were tested on 15 letters outside the sets under a rule pre-registered and hashed before any was opened (verification/value_test_2026-12-28/PREREG.md, RESULT.md; key-aware copies): 84 = ENVIADO passed (four places, three under a period gloss, none against) and was added; 37 = K failed (one contrary place); 71 and 75 not found; 98 one glossed place (HOY), not enough."
   },
   "provenance": "contributed",
   "credits": [
@@ -3276,8 +3288,8 @@
   "gaps": [
    {
     "item": "98 (once) in DCXXI.1.115.2",
-    "blocker": "no-key-material",
-    "detail": "In none of the documents with clear text, nor in the 28 letters added on 24 Dec 2026 (none of them uses 98). The 130 letters of the held list are still to search. Not in the 40 documents of letters_1924-1927, letters_1922 and diaz_letters_1921_1922 either."
+    "blocker": "workable",
+    "detail": "In none of the documents with clear text, nor in the 28 letters added on 24 Dec 2026, nor in the 40 documents of letters_1924-1927, letters_1922 and diaz_letters_1921_1922. The value test of 28 Dec 2026 (verification/value_test_2026-12-28/RESULT.md) found one glossed place, DCXXI.7.648.1 (mi carta de hoy para el Jefe: 98 = HOY), which gives que hoy abundan at 1.115.2; the pre-registered rule asks for two glossed places, so it stays a hole. A doubtful place in 6.586.1 (a figure written over another) would be against HOY if it is 98. HOY is the value to test next."
    },
    {
     "item": "MI-59-O-C-E-39-O-S in DCXXI.10.954.1 (millions?)",
@@ -3298,11 +3310,6 @@
     "item": "The other holes",
     "blocker": "no-key-material",
     "detail": "The typist's slips, such as inecsorable, entrelvista, rorres."
-   },
-   {
-    "item": "84 (three times) in DCXXI.10.980.1, and once in DCXXI.6.609.1 (diaz_letters_1921_1922)",
-    "blocker": "workable",
-    "detail": "letters_1924-1927 proposes 84 = ENVIADO from the period notes of DCXXI.11.1110.1 and 12.1200.1 (key_additions.tsv); 'los enviados' fits the three places of 10.980.1. Found after all the tests; not in key.tsv and in no count. 10.980.1 stays decoded, not read: it missed its control."
    },
    {
     "item": "Doubtful figures in DCXXI.8.825.1, 9.875.2, 9.915.1 and 10.980.1",
@@ -3340,9 +3347,9 @@
     "detail": "By the pairing of the table (25/75 like 22/72, 28/78) 75 may be q; 85 may be b or a slip for 65. Each is seen once, not added to the key."
    },
    {
-    "item": "122 more letters in the same key with period glosses (research/hunt_2026-12-23/mexico5/held.json, item \"Letters of E ...\": 126 shelfmarks, of which 9.877.1, 9.918.1, 10.970.2 and 10.976.2 are in this folder)",
+    "item": "107 more letters in the same key, most with period glosses (research/hunt_2026-12-23/mexico5/held.json, item \"Letters of E ...\": 126 shelfmarks, of which 9.877.1, 9.918.1, 10.970.2 and 10.976.2 are in this folder, and 15 were opened for the value test of 28 Dec 2026)",
     "blocker": "workable",
-    "detail": "Not transcribed. They may give 98."
+    "detail": "Not transcribed. The 15 of the value test were searched only for 84, 37, 71, 75 and 98 and are not counted. They may give 98 (HOY?), 37, 71 and 75."
    },
    {
     "item": "dape, DCXXI.8.825.1 p6.02",
@@ -3350,9 +3357,9 @@
     "detail": "Pages 6, 7 and 9 have two copies since 28 Dec 2026 (the key-aware copy and the blind copy D); they differ in one group of dape, 64 against 44 (both a), so by the two-copy rule the word is a hole. A third blind copy would settle it. The other 10 words of those pages are sure."
    },
    {
-    "item": "37 = K, 71 = X and 75 = Q, proposed in letters_1924-1927 (key_additions.tsv)",
+    "item": "37, 71 and 75, proposed in letters_1924-1927 as K, X and Q (key_additions.tsv)",
     "blocker": "workable",
-    "detail": "From period notes (Kellog, Norfolk; exponiendose; aqui); found after the tests, one or two places each; not in key.tsv."
+    "detail": "From period notes (Kellog, Norfolk; exponiendose; aqui); found after the tests, one or two places each; not in key.tsv. The pre-registered value test of 28 Dec 2026 on 15 letters outside the sets found no 71 and no 75 (not confirmed) and one 37 against K (DCXXI.2.143.1: ve-37-tajosas under the slip Mas ventajosas, 37 = N there, perhaps a typist's 37 for 31): 37 = K failed. All three stay holes."
    },
    {
     "item": "Later pages of 11.1054.2, 11.1104.1, 11.1104.2, 16.1561.1, backs of 11.1109.2 and 12.1208.1 (letters_1924-1927); page 2 of 6.593.2 and the typed clear of 4.370.1 (letters_1922); later pages of 3.245.2, 6.605.1, 7.667.1 and probably 7.697.1 (diaz_letters_1921_1922)",
@@ -3373,7 +3380,7 @@
   "fraction_read": 0.941,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Combined count of 27 Dec 2026, made again on 28 Dec 2026 after the collation with the blind copy D (verification/combined_2026-12-27/count.py and COUNTS.md), each document taken from its own line, nothing recounted: 2,973 clean cipher words of 3,161 over the 76 counted documents (0.941); 3,119 of 3,347 (0.932) over all 81 Clave E documents, the five decoded, not read included (DCXXI.9.875.2, 10.980.1, 12.1199.1, 12.1214.2, 13.1257.1). By set: this folder, 41 letters, 1,853 of 1,982 (scripts/decrypt.py, 28 Dec 2026), 1,766 of 1,889 counted; letters_1924-1927, 27 letters, 1,009 of 1,102 (its verification/result_words.txt), 950 of 1,009 counted; letters_1922, 58 of 60; diaz_letters_1921_1922, 199 of 203. This folder is counted with key.tsv as it stands; the three others with the key before 48, 52 and 72, which would add 8 words in letters_1924-1927 (2,981 of 3,161). Lowest counted document DCXXI.11.1091.2, 18 of 30 (0.600). Earlier figures of this folder: 1,826 of 1,982 after the collation of 25 Dec 2026 and before copy D (2,946 of 3,161 counted over the 76); 1,853 of 1,982 before the collation of 25 Dec 2026; 552 of 584 (465 of 491 without 9.875.2 and 10.980.1) before the pass of 24 Dec 2026.",
+  "fraction_read_source": "Combined count of 27 Dec 2026, made again on 28 Dec 2026 after the collation with the blind copy D and after 84 = ENVIADO passed its pre-registered value test (verification/combined_2026-12-27/count.py and COUNTS.md; verification/value_test_2026-12-28/RESULT.md), each document taken from its own line, nothing recounted but the six words whose one hole was 84: 2,976 clean cipher words of 3,161 over the 76 counted documents (0.941; 2,973 before 84); 3,125 of 3,347 (0.934; 3,119 before 84) over all 81 Clave E documents, the five decoded, not read included (DCXXI.9.875.2, 10.980.1, 12.1199.1, 12.1214.2, 13.1257.1). By set: this folder, 41 letters, 1,856 of 1,982 (scripts/decrypt.py, 28 Dec 2026, with 84), 1,766 of 1,889 counted; letters_1924-1927, 27 letters, 1,011 of 1,102 (its verification/result_words.txt, and 84 in 11.1110.1 and 12.1200.1), 952 of 1,009 counted; letters_1922, 58 of 60; diaz_letters_1921_1922, 200 of 203 (with 84 in 6.609.1). This folder is counted with key.tsv as it stands; the three others with the key before 48, 52, 72 and 84, the words whose one hole was 84 added by count.py; 48, 52 and 72 would add 8 words in letters_1924-1927 (2,984 of 3,161). Lowest counted document DCXXI.11.1091.2, 18 of 30 (0.600). Earlier figures of this folder: 1,826 of 1,982 after the collation of 25 Dec 2026 and before copy D (2,946 of 3,161 counted over the 76); 1,853 of 1,982 before the collation of 25 Dec 2026; 552 of 584 (465 of 491 without 9.875.2 and 10.980.1) before the pass of 24 Dec 2026.",
   "key_file": "key.tsv",
   "texts": [
    {
@@ -3633,11 +3640,11 @@
     "translation": "texts/DCXXI.10.980.1_translation.md",
     "language": "es",
     "state": "decoded, not read",
-    "read_share": 0.932,
+    "read_share": 0.972,
     "cipher_words": 74,
-    "holes": 5,
+    "holes": 2,
     "cipher_markup": "⟦⟧",
-    "summary": "The box and the key must be changed because the government offices know them; lawyers Amaya in Havana and Paco López in Galveston as channels; Del Moral brought only one letter for Don Carlos.",
+    "summary": "The box and the key must be changed because the government offices know them; lawyers Amaya in Havana and Paco López in Galveston as channels; the envoys have little direct contact; Del Moral brought only one letter for Don Carlos.",
     "note": "Decoded, not read: it misses the control announced before the run (verification/letters_1923-1926/README.md). No reading_review: it is for the reviewer."
    },
    {
@@ -4593,10 +4600,10 @@
     "language": "es",
     "state": "read in part",
     "summary": "The envoy of whom the press has spoken, who came from England, had the mission of making all English residents sign a petition that their government recognise Calles; he represents the Protestant clergy, some oil men and the Labour party. It is all the work of Hughes, with threats. The nephew flatly refused. The forms say that recognition must be unconditional.",
-    "note": "Set letters_1924-1927 (PR #4004); counted as that line counted it. 31 of 33 cipher words clean with the frozen key. Page 1 only.",
-    "read_share": 0.939,
+    "note": "Set letters_1924-1927 (PR #4004); counted as that line counted it. 31 of 33 cipher words clean with the frozen key; 32 of 33 with 84 = enviado, added after the value test of 28 Dec 2026 (verification/value_test_2026-12-28), as counted here (count.py v84). Page 1 only.",
+    "read_share": 0.969,
     "cipher_words": 33,
-    "holes": 2
+    "holes": 1
    },
    {
     "doc": "DCXXI.12.1173.1",
@@ -4652,10 +4659,10 @@
     "language": "es",
     "state": "read",
     "summary": "It is most urgent that the chief answer, with the envoy, my letter about the chiefs Mucio Marín and Sabás Crispín Galeana; the letter must not come signed.",
-    "note": "Set letters_1924-1927 (PR #4004); counted as that line counted it. 22 of 23 cipher words clean with the frozen key. Page 1 only.",
-    "read_share": 0.956,
+    "note": "Set letters_1924-1927 (PR #4004); counted as that line counted it. 22 of 23 cipher words clean with the frozen key; 23 of 23 with 84 = enviado, added after the value test of 28 Dec 2026 (verification/value_test_2026-12-28), as counted here (count.py v84). Page 1 only.",
+    "read_share": 1.0,
     "cipher_words": 23,
-    "holes": 1
+    "holes": 0
    },
    {
     "doc": "DCXXI.12.1201.1",
@@ -5107,12 +5114,12 @@
      "date": "2026-12-27",
      "note": "12 of 13 cipher words; one number (84) has no value in this key. The page fails its own test."
     },
-    "read_share": 0.923,
+    "read_share": 1.0,
     "cipher_words": 13,
-    "holes": 1,
+    "holes": 0,
     "cipher_markup": "⟦⟧",
     "summary": "The writer has sent someone to Mario, to stay with Pineda; speaks of \"our\" problem, in which \"you\" will lead; also sends the note for Laureano; and reports that Herrero is at odds with Tejeda and well disposed.",
-    "note": "Set diaz_letters_1921_1922 (PR #4432); counted as that line counted it. 12 of 13 cipher words clean. The letter ends on this page."
+    "note": "Set diaz_letters_1921_1922 (PR #4432); counted as that line counted it. 12 of 13 cipher words clean; 13 of 13 with 84 = enviado (the word read {·/enviado} there), added after the value test of 28 Dec 2026 (verification/value_test_2026-12-28), as counted here (count.py v84). It stays read in part: the page fails its own test. The letter ends on this page."
    },
    {
     "doc": "DCXXI.7.669.1",

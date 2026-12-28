@@ -15,7 +15,11 @@ Nothing is recounted here. Each document is taken from its own line:
 A document is counted once. The README word rule (Conventions, 19 Nov 2026) is each line's: a word is clean when
 the key gives it letter for letter; a document "decoded, not read" is left out of the counted figure (Conventions,
 9 Dec 2026, "read in part, open avenues", condition 2). The papers of 6df8095add9 read in other keys (DCXXI.3.304.1,
-3.320.1, 3.324.2 in charles1922; 3.272.2 in mina1922) are not servin1923 documents and are not counted."""
+3.320.1, 3.324.2 in charles1922; 3.272.2 in mina1922) are not servin1923 documents and are not counted.
+Since 28 Dec 2026 (verification/value_test_2026-12-28): 84 = ENVIADO passed its pre-registered sibling test and is in
+key.tsv, so line A counts it directly. Lines B and D were counted with keys without 84; v84() adds, document by
+document, the words of those lines whose one hole is 84 = enviado (B: "<84>=enviado" in result_words.txt; D:
+"{·/enviado}" in readings.tsv over a run that has 84). Their own profiles and notes keep their own figures."""
 import json, pathlib, re, subprocess, sys
 T = pathlib.Path(__file__).resolve().parents[2]
 EXCLUDED = {'DCXXI.3.304.1': 'charles1922', 'DCXXI.3.320.1': 'charles1922', 'DCXXI.3.324.2': 'charles1922',
@@ -58,7 +62,19 @@ def line_cd(folder, tag):
         c = t['cipher_words'] - t['holes']; assert got[t['doc']] == (c, t['cipher_words']), t['doc']
         yield dict(doc=t['doc'], line=tag, clean=c, words=t['cipher_words'], clean_b=c, state=t['state'])
 
-rows = [*line_a(), *line_b(), *line_cd('letters_1922', 'C'), *line_cd('diaz_letters_1921_1922', 'D')]
+def v84(rows):
+    """Words that were holes only for want of 84 = ENVIADO, in lines B and D (value test of 28 Dec 2026)."""
+    txt = (T / 'letters_1924-1927/verification/result_words.txt').read_text(encoding='utf-8')
+    gain = {'DCXXI.' + s: h.split().count('<84>=enviado') for s, h in re.findall(r'^([\d.]+) .*?\| holes:(.*)$', txt, re.M)}
+    tx = {tuple(l.split('\t')[:2]): l.split('\t')[2] for l in (T / 'diaz_letters_1921_1922/transcription.txt').read_text(encoding='utf-8').splitlines() if l and l[0] != '#'}
+    for l in (T / 'diaz_letters_1921_1922/readings.tsv').read_text(encoding='utf-8').splitlines():
+        if l and l[0] != '#' and '{·/enviado}' in l:
+            q, r, rd = l.split('\t'); assert '84' in tx[(q, f'p1.{int(r):02d}')].split('-'), (q, r); gain[q] = gain.get(q, 0) + rd.count('{·/enviado}')
+    for r in rows:
+        if r['line'] in 'BD' and gain.get(r['doc']): r['clean'] += gain[r['doc']]; r['clean_b'] += gain[r['doc']]; r['v84'] = gain[r['doc']]
+    return rows
+
+rows = v84([*line_a(), *line_b(), *line_cd('letters_1922', 'C'), *line_cd('diaz_letters_1921_1922', 'D')])
 ids = [r['doc'] for r in rows]
 dup = sorted({d for d in ids if ids.count(d) > 1})
 assert not dup, f'counted twice: {dup}'
@@ -85,6 +101,7 @@ print('With 48, 52 and 72 also in set B (its second column):', 'all', fmt(*total
 under = [r['doc'] for r in cr if r['clean'] * 100 < r['words'] * 60]
 c, n = total(cr)
 print('Tier check: counted', fmt(c, n), '>= 0.80:', c * 100 >= n * 80, '; counted documents under 0.60:', under or 'none')
+print('84 = ENVIADO added in lines B and D (value test of 28 Dec 2026):', ', '.join(f"{r['doc']} +{r['v84']}" for r in rows if r.get('v84')))
 print('Decoded, not read (left out):', ', '.join(f"{r['doc']} ({r['clean']} of {r['words']})" for r in rows if r not in cr))
 if not md:
     print(); [print(r['line'], r['doc'], r['clean'], r['words'], r['clean_b'], r['state'], sep='\t') for r in rows]
