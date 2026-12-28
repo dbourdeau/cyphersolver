@@ -25,6 +25,9 @@ Vowels are not shown; words are not divided. Table: `key.tsv`. Program: `decode.
     80 40 4 | 400 300 6 7 | 2 8 300 300         z ʾ m | p̣ ṭ r s | l q ṭ ṭ   ዘእም ጴጥሮስ ሊቀ ጳጳ-   which is from Peter, chief of the bi-
     7 10 | 80 100 9 400 | 60 40 10 90 400 90    s t | z d b p̣ | w ʾ t y p̣ y  -ሳት ዘግብጽ ወኢትዮጵያ   shops, of Egypt and Ethiopia
 
+**First copy.** The copy made before any reading had 20 signs exact and 4 one step low; four signs were changed with the sense in hand (Peter's s from 7 to 6, the w of "and Ethiopia" from 8 to 60, the two y of "Ethiopia" from 6 to 90). The claims reviewer, who copied the film before seeing the transcription, had 24 of 28 as now given; its differences were in the blurred signs listed under Remaining gaps.
+Tried before the alphabet order and failed: direct values, reversed nines, atbash, shifts and decade swaps into Arabic and Coptic letters.
+
 **First word.** z-m-ṣ-ḥ-f can be ዝመጽሐፍ, "this book", or ዘመጽሐፍ, "of the book". The colophon of Bible 220 opens with ዝመጽሐፍ ተጽሕፈ, "this book was written", and with "this" the visible words are a whole sentence, so "this" is preferred (proposed by the claims review of 28 Dec 2026).
 With the words before it lost, "of the book" stays possible.
 
