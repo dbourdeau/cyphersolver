@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "target": "marlborough1703",
+  "title": "The Duke of Marlborough to Count Sinzendorff, St. James's, 30 November 1703: four enciphered passages on Stepney, Wratislau, and the command of the army (Murray I, p. 214, cat. 13089)",
+  "documents": [
+    {
+      "id": "murray-1845-v1-p214-cat13089",
+      "read": "read",
+      "shelfmark": "George Murray (ed.), The Letters and Dispatches of John Churchill, First Duke of Marlborough, Vol. I (London, 1845), p. 214",
+      "date": "30 Nov 1703",
+      "year": 1703,
+      "country": "England",
+      "route": "London -> Vienna",
+      "places": {
+        "from": "London",
+        "to": "Vienna"
+      },
+      "language": "French",
+      "pages": 1,
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "Murray (1845), Vol. I, p. 214 prints the 30 cipher numbers bare without decipherment."
+      },
+      "length": {
+        "tokens": 30,
+        "distinct": 14,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://archive.org/details/lettersanddispa02marlgoog/page/n248/mode/1up",
+        "image_quality": "good",
+        "notes": "Transcribed directly from the high-resolution Internet Archive scan of Murray (1845) Vol. I, p. 214 (leaf 248); all 30 two-digit groups verified visually."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "syllabic"
+    ],
+    "summary": "Two-digit numeric substitution (codes 10-39) combining single-letter values (12 distinct codes) with two syllable groups (25=com, 38=ep), no homophones observed in the 30-group sample.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "2",
+      "separation": "commas"
+    },
+    "distinct_symbols": 14,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": 2,
+      "kinds": [
+        "syllables"
+      ],
+      "unread_groups": 0
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 28 Dec 2026"
+    ],
+    "first_date": "2026-12-28",
+    "last_date": "2026-12-28"
+  },
+  "solution": [
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "Verified all 30 cipher numbers across 4 passages directly against the Internet Archive scan of Murray (1845) Vol. I, p. 214 (leaf 248).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "hypothesis",
+      "technique": [
+        "repeat/pattern analysis",
+        "crib testing"
+      ],
+      "what": "Identified the repeating [32, 36, 26] trigram in P3 (25 32 36 26 31 36 32 36 26 24 -> commendement) and cross-constrained P1 (Stepney), P2 (Wratislau), and P4 (l'ar[m]ée).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "10,000-trial random value-permutation control over the exact multiset of 14 plaintext values scored by French bigram log-likelihood: observed 56.30 vs null 22.57 +/- 10.79 (z = 3.13, 2/10,000 exceedances, p = 0.0003).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Recovered all 14 distinct codes (12 letters + 2 syllables) directly from the 30 printed cipher groups and surrounding French cleartext in Murray (1845) I, p. 214; 9/14 codes (25/30 tokens = 83.3%) recur across multiple positions, 5/14 single-occurrence codes marked probable.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "provenance": "contributed",
+    "first_break": true,
+    "verification": [
+      "matched control",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-28",
+      "verdict": "pass",
+      "notes": "10,000-trial random value-permutation control in control.py gives z = 3.13 (2/10,000 exceedances, p = 0.0003); docs/_replay.py --check passes with 0.0% unmarked differences (2/4 exact, 1 i/y Stepney, 1 bracketed [m] in l'ar[m]ée)."
+    },
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #13089"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-28",
+        "note": "Visual verification of Murray (1845) I p. 214, ciphertext-only key recovery, replay, and 10,000-trial control (with AI assistance (Gemini))"
+      }
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_unit": "tokens",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against key.tsv: 30/30 tokens mapped (25/30 = 83.3% from multi-occurrence confirmed codes, 5/30 = 16.7% from single-occurrence probable codes), 4/4 words read, 0.0% unmarked.",
+    "key_file": [
+      "key.tsv"
+    ],
+    "texts": [
+      {
+        "doc": "murray-1845-v1-p214-cat13089",
+        "label": "Duke of Marlborough to Count Sinzendorff, 30 November 1703 (Murray I, p. 214, cat. 13089)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "French",
+        "state": "read",
+        "read_share": 1.0,
+        "cipher_words": 4,
+        "holes": 0,
+        "summary": "Marlborough informs Count Sinzendorff that he is awaiting George Stepney on his negotiation, that not a word will be told to Count Wratislau until Sinzendorff deems it appropriate, and thanks him for his work at The Hague regarding the command of the army."
+      }
+    ]
+  }
+}
