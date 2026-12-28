@@ -325,6 +325,12 @@
    "kind": "verification",
    "what": "Blind third copy and three-way collation (verification/blind_copy3_2026-12-28/: collate3.py, COLLATION3.md, result_collation3.txt). A third AI agent with no repository access, no key and no sight of the first two copies copied ff. 110r, 113r, 130v (whole pages, digits ungrouped, clear text) and name-list entries 101-111 and 206-225 from the Foli@ IIIF images. Three digit strings aligned on the first copy's: 390 places (388 digits and 2 that the third copy has more); 361 agree3, 1 where the first two agree undoubted and the third alone differs (still settled), 17 settled two of three, 11 unsettled. Rule (maintainer decision of 28 Dec 2026): a place where the first two copies differ or one doubts is settled when the third reads it undoubted and agrees with an undoubted reading of one of them. 5 of the 12 holes became sure (f. 110 consegnate, visita, lui, mano; f. 113 Anversa): f. 110 21 -> 25 of 28, f. 113 9 -> 10 of 16, f. 130v 6 of 8, f. 133 13 of 18 (one copy); all four 49 -> 54 of 70 (0.771; 55, 0.786, if one dotted-1 remark of the third copy is not counted as a doubt). {mele}: the third copy also writes no 1 before 9142691 (two of three against it). {temer}: the third copy writes the third 1 the correction needs, but the first two doubt that stroke: unsettled. Name 221 unsettled ('[..]rlanda (or [..]landa)'); no name 107-110 in any copy. Tier: under 80%, and 4 of the 7 remaining holes workable (a fourth copy): status in progress, write-up stays withdrawn. Key unchanged.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Blind fourth copy and four-way collation (verification/blind_copy4_2026-12-28/: collate4.py, COLLATION4.md, result_collation4.txt). A fourth AI agent with no repository access, no key and no sight of the other three copies copied ff. 110r, 113r, 130v (whole pages, digits ungrouped, clear text) and name-list entries 101-111 and 206-225 from the Foli@ IIIF images. Four digit strings aligned on the first copy's: 390 places; 361 agree4, 1 where the first two agree undoubted and another copy alone differs (still settled), 0 where the third and fourth agree undoubted against the first two, 20 settled, 8 unsettled. Rule (maintainer decision of 28 Dec 2026, extended to four copies): a place where the first two copies differ or one doubts is settled when at least two copies read it undoubted and agree and no other reading has as many undoubted copies. The fourth copy brings no new disagreement where the first two agreed undoubted. 3 of the 7 holes became sure (f. 110 Bruxelles, la; f. 113 di): f. 110 25 -> 27 of 28 (read), f. 113 10 -> 11 of 16, f. 130v 6 of 8, f. 133 13 of 18 (one copy); all four 54 -> 57 of 70 (0.814). Holes left: f. 110 di, f. 113 all'Internunzio, f. 130v et (doubted by all four copies) and f. 113 e (split). {mele}: three of four copies write no 1 before 9142691. {temer}: the third 1 written by the third and fourth copies, doubted by both: unsettled. Name 221 unsettled ('[..]?landa'); no name 107-110 in any copy. Tier: at least 80%, no letter under 60%, key evidence from outside the text: read in part, open avenues; write-up restored. Key unchanged.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -335,10 +341,10 @@
   "contribution": [
    "transcription"
   ],
-  "fraction_read": 0.771,
+  "fraction_read": 0.814,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "dudout/reading_1672.md: 61 sure of 70 cipher words (7 probable, 2 unresolved); 0.971 with the probable words. Recounted 27 Dec 2026 by the strict word rule (README Conventions, 19 Nov 2026: probable and unresolved words are holes): 61 of 70 stands; by letter f. 110 28/28 (read), f. 113 13/16, f. 130v 7/8 (read under the short-text floor, 1 hole of 8), f. 133 13/18. Second round (27 Dec 2026): name 221 moved from unresolved to probable (Hollanda) after a look at the table image and the clear text; 61 sure, 8 probable, 1 unresolved of 70; f. 113 13/16 (3 probable). Blind second copy (28 Dec 2026, verification/blind_copy_2026-12-28/COLLATION.md): an AI agent with no repository access and no key copied ff. 110r, 113r and 130v; by the two-copy rule (a word is sure only if both copies agree on every digit of its groups and neither doubts one) 12 words became holes: 49 sure of 70 (0.700); by letter f. 110 21/28, f. 113 9/16, f. 130v 6/8 (read under the short-text floor, 2 holes of 8), f. 133 13/18 (one copy, not collated). Blind third copy (28 Dec 2026, verification/blind_copy3_2026-12-28/COLLATION3.md): a third AI agent with no repository access, no key and no sight of the other copies copied the same pages; by the two-of-three rule (maintainer decision of 28 Dec 2026: a place where the first two copies differ or one doubts is settled when the third reads it undoubted and agrees with an undoubted reading of one of them) 5 of the 12 holes became sure: 54 sure of 70 (0.771); by letter f. 110 25/28, f. 113 10/16, f. 130v 6/8 (read under the short-text floor), f. 133 13/18 (one copy, not collated). 55 of 70 (0.786) if the third copy's remark on a dotted 1 in f. 113 run 4 is not counted as a doubt.",
+  "fraction_read_source": "dudout/reading_1672.md: 61 sure of 70 cipher words (7 probable, 2 unresolved); 0.971 with the probable words. Recounted 27 Dec 2026 by the strict word rule (README Conventions, 19 Nov 2026: probable and unresolved words are holes): 61 of 70 stands; by letter f. 110 28/28 (read), f. 113 13/16, f. 130v 7/8 (read under the short-text floor, 1 hole of 8), f. 133 13/18. Second round (27 Dec 2026): name 221 moved from unresolved to probable (Hollanda) after a look at the table image and the clear text; 61 sure, 8 probable, 1 unresolved of 70; f. 113 13/16 (3 probable). Blind second copy (28 Dec 2026, verification/blind_copy_2026-12-28/COLLATION.md): an AI agent with no repository access and no key copied ff. 110r, 113r and 130v; by the two-copy rule (a word is sure only if both copies agree on every digit of its groups and neither doubts one) 12 words became holes: 49 sure of 70 (0.700); by letter f. 110 21/28, f. 113 9/16, f. 130v 6/8 (read under the short-text floor, 2 holes of 8), f. 133 13/18 (one copy, not collated). Blind third copy (28 Dec 2026, verification/blind_copy3_2026-12-28/COLLATION3.md): a third AI agent with no repository access, no key and no sight of the other copies copied the same pages; by the two-of-three rule (maintainer decision of 28 Dec 2026: a place where the first two copies differ or one doubts is settled when the third reads it undoubted and agrees with an undoubted reading of one of them) 5 of the 12 holes became sure: 54 sure of 70 (0.771); by letter f. 110 25/28, f. 113 10/16, f. 130v 6/8 (read under the short-text floor), f. 133 13/18 (one copy, not collated). 55 of 70 (0.786) if the third copy's remark on a dotted 1 in f. 113 run 4 is not counted as a doubt. Blind fourth copy (28 Dec 2026, verification/blind_copy4_2026-12-28/COLLATION4.md): a fourth AI agent with no repository access, no key and no sight of the other copies copied the same pages; by the rule extended to four copies (maintainer decision of 28 Dec 2026: a place where the first two copies differ or one doubts is settled when at least two copies read it undoubted and agree and no other reading has as many undoubted copies) 3 more words became sure (f. 110 Bruxelles, la; f. 113 di): 57 sure of 70 (0.814); by letter f. 110 27/28 (read), f. 113 11/16, f. 130v 6/8 (read under the short-text floor), f. 133 13/18 (one copy, not collated).",
   "verification": [
    "key confirms",
    "historical consistency"
@@ -360,11 +366,11 @@
     "reading": "dudout/reading_1672.md",
     "translation": "dudout/translation_1672_en.md",
     "language": "it",
-    "state": "read in part",
-    "read_share": 0.893,
+    "state": "read",
+    "read_share": 0.964,
     "summary": "Christina's jewels are to be handed to the internuncio at Brussels, safer there if Flanders is disturbed, and the prelate will bring them to her in Rome; Texeira; the visit of the French ambassador, whom the cardinal will not visit without being given the hand.",
     "cipher_words": 28,
-    "holes": 3,
+    "holes": 1,
     "reading_review": {
      "grade": "B",
      "by": "PR review of #2479 (AI agent, for the maintainers); not a person",
@@ -382,10 +388,10 @@
     "translation": "dudout/translation_1672_en.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.625,
+    "read_share": 0.688,
     "summary": "Earlier version of the same order: the jewels to Antwerp, fear for Flanders, to be handed to the internuncio at Brussels in a casket and brought to Rome by a prelate who, as a public ecclesiastical minister, will carry them safely.",
     "cipher_words": 16,
-    "holes": 6,
+    "holes": 5,
     "reading_review": {
      "grade": "B",
      "by": "PR review of #2479 (AI agent, for the maintainers); not a person",
@@ -450,7 +456,7 @@
   ],
   "gaps": [
    {
-    "item": "Nomenclator 221 (f. 113 run 3), probable {Hollanda} since the second round of 27 Dec 2026: on the table image (t. 10 f. 259r, Foli@ 3634 view 260) the entry reads '[..]landa', the first letters in the gutter of the microfilm; the place in the list (220 Hamburgo < 221 < 225 Imperio) and the clear text ('alle quali si è ridotta l'[221]', in a letter of 16 July 1672 that names Amsterdam) point to Hollanda. 212 also reads '[.]olanda', out of order; not explained. The original volume might show the first letters. The blind second copy of 28 Dec 2026 reads the entry '[..]rlanda' (r before -landa), which does not support the l; stays probable at most; the blind third copy reads '[..]rlanda (or [..]landa)': unsettled",
+    "item": "Nomenclator 221 (f. 113 run 3), probable {Hollanda} since the second round of 27 Dec 2026: on the table image (t. 10 f. 259r, Foli@ 3634 view 260) the entry reads '[..]landa', the first letters in the gutter of the microfilm; the place in the list (220 Hamburgo < 221 < 225 Imperio) and the clear text ('alle quali si è ridotta l'[221]', in a letter of 16 July 1672 that names Amsterdam) point to Hollanda. 212 also reads '[.]olanda', out of order; not explained. The original volume might show the first letters. The blind second copy of 28 Dec 2026 reads the entry '[..]rlanda' (r before -landa), which does not support the l; stays probable at most; the blind third copy reads '[..]rlanda (or [..]landa)': unsettled; the fourth copy reads '[..]?landa' (r or i before -landa); still unsettled. The third and fourth copies read 220 '[..]ambio' against the first copy's Hamburgo, so the bracket below 221 is 217 Guerra",
     "blocker": "needs-physical-access"
    },
    {
@@ -458,7 +464,7 @@
     "blocker": "no-key-material"
    },
    {
-    "item": "Two digit corrections made after the measurement by the main agent, who was not blind (f. 113 run 9 'mele', f. 130v run 1 'temer'). mele: the second and third blind copies both write 9142691 after the clear word with no 1 before it (two of three against the correction); the run as written does not decode, and only another copy of the 16 July letter could give the intended digits. temer: the third copy writes the third 1 before 1159 that the correction needs, but the first two doubt that stroke (unsettled), and the 9 it needs is in the binding in all three copies. Both stay probable",
+    "item": "Two digit corrections made after the measurement by the main agent, who was not blind (f. 113 run 9 'mele', f. 130v run 1 'temer'). mele: the second, third and fourth blind copies all write 9142691 after the clear word with no 1 before it (three of four against the correction); the run as written does not decode, and only another copy of the 16 July letter could give the intended digits. temer: the third and fourth copies write the third 1 before 1159 that the correction needs, but all four doubt that stroke (unsettled), and the 9 it needs is in the binding in all four copies. Both stay probable",
     "blocker": "needs-physical-access",
     "detail": "mele: no-key-material (no other copy of the letter of 16 July 1672 in H 258 t. 9). temer: the original volume at Montpellier (H 258 t. 9 f. 130v) for the stroke at the end of the strike and the gutter."
    },
@@ -467,18 +473,18 @@
     "blocker": "illegible"
    },
    {
-    "item": "Clear text of ff. 110r, 113r and 130v transcribed in full only in the blind second and third copies of 28 Dec 2026, not yet carried into the reading; f. 133 transcribed from view 151 in the second round, by an agent that knew the reading. Three blind copies of the digits of ff. 110, 113 and 130v, one of f. 133; no person has read the reading",
+    "item": "Clear text of ff. 110r, 113r and 130v transcribed in full only in the blind second, third and fourth copies of 28 Dec 2026, not yet carried into the reading; f. 133 transcribed from view 151 in the second round, by an agent that knew the reading. Three blind copies of the digits of ff. 110, 113 and 130v, one of f. 133; no person has read the reading",
     "blocker": "workable"
    },
    {
-    "item": "4 words where the three blind copies of the digits split and no two agree undoubted (verification/blind_copy3_2026-12-28/COLLATION3.md): f. 110 Bruxelles (run 2, the dotted 1 between 7 and 9), la (run 11, the fourth 4 of 454454); f. 113 di (run 4, the second 1 of 4411; settled if the third copy's dotted-1 remark is not counted), e (run 5: the 1 is settled against the first copy, a colon in the second and third; whether the 9 is a digit or the q of 'q:' is split)",
+    "item": "1 word where the four blind copies of the digits split and no reading has two undoubted copies (verification/blind_copy4_2026-12-28/COLLATION4.md): f. 113 e (run 5: the 1 after the 9 is settled against the first copy, a colon in the second, third and fourth; whether the 9 is a digit or the q of 'q:' is split, A 9 and C q undoubted, B and D doubting). The fourth copy settled the other 3 split words (f. 110 Bruxelles, la; f. 113 di)",
     "blocker": "workable",
-    "detail": "A fourth blind copy of these places, made without the key, the decodes or the readings, or a person reading them on the Foli@ images (t. 9 views 128, 131), would settle them. Up to 4 words: 58 of 70 (0.829) at most."
+    "detail": "A fifth blind copy of this sign, made without the key, the decodes or the readings, or a person on the Foli@ image (t. 9 view 131). It cannot make e sure (its 1 is settled against the first copy); if the sign is the q of a clear 'q:', e leaves the count (57 of 69, 0.826)."
    },
    {
-    "item": "3 words whose digits all three blind copies doubt: f. 110 di (run 2, the 1 of '10'), f. 113 all'Internunzio (run 4, the blotted 4 after 629), f. 130v et (run 1, the 1 at the end of the strike and the third 1 only the third copy writes)",
+    "item": "3 words whose digits all four blind copies doubt: f. 110 di (run 2, the 1 of '10'), f. 113 all'Internunzio (run 4, the blotted 4 after 629), f. 130v et (run 1, the 1 at the end of the strike and the third 1 that the third and fourth copies write and doubt)",
     "blocker": "needs-physical-access",
-    "detail": "The scan of the microfilm does not resolve them for three independent readers; the original volume at Montpellier (H 258 t. 9 ff. 110r, 113r, 130v) might."
+    "detail": "The scan of the microfilm does not resolve them for four independent readers; the original volume at Montpellier (H 258 t. 9 ff. 110r, 113r, 130v) might."
    },
    {
     "item": "f. 133 (18 cipher words, 13 sure) has one copy of the digits only; no blind second copy was asked for on 28 Dec 2026",
