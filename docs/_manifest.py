@@ -6468,7 +6468,7 @@ PAGES = [
          rights='Text only: the SEDENA scan (Mem&oacute;rica M&eacute;xico) is linked, not reproduced; transcription, key, reading and translation by William L. L. Williams V with Anthropic Claude (PRs #3158 and #3649)'),
     dict(slug='mazfouquet1652', footer_date='December 2026', label='Mazarin to the abb&eacute; Fouquet 1652', year='5 January 1652', y=1652.01, place='Epernay &rarr; Paris', st='partial', stt='key from adjacent plaintext',
          title='Cardinal Mazarin to the abb&eacute; Fouquet, Epernay, 5 January 1652',
-         blurb='The passages an old hand left in cipher in a letter from Mazarin on his way back from exile (BnF fr. 23202, f. 23): he will cross the Seine at M&eacute;ry, and writes from Epernay on 5 January. Ch&eacute;ruel had the place and date from another copy, and Tomokiyo had the table. 48 of 52 words sure. Contributed by Brice Dudout.',
+         blurb='The passages an old hand left in cipher in a letter from Mazarin on his way back from exile (BnF fr. 23202, f. 23): he will cross the Seine at M&eacute;ry, and writes from Epernay on 5 January. Ch&eacute;ruel had the place and date from another copy, and Tomokiyo had the table. 49 of 52 words sure. Contributed by Brice Dudout.',
          quote='&ldquo;d&rsquo;Espernay ce 5 janvier&rdquo;',
          rights='Image: Biblioth&egrave;que nationale de France, Fran&ccedil;ais 23202, f. 23v, via Gallica; transcription, key and reading by Brice Dudout with Claude Opus 5.6 agents (PR #3141)'),
     dict(slug='nauplion1825', footer_date='December 2026', label='Greek note naming Nauplion', year='c. 1826', y=1826.2, place='Greece', st='solved', stt='key from the ciphertext',
