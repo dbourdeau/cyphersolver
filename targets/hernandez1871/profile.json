@@ -1,0 +1,188 @@
+{
+ "schema_version": 1,
+ "target": "hernandez1871",
+ "title": "Pascual M. Hernández, Mexico City, to General Mariano Escobedo, two letters with cipher words on the elections, 6 August and 8 September 1871 (catalogue 13037)",
+ "documents": [
+  {
+   "id": "13037",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/14609, vol. 10, PDF pp. 56, 65-66; vol. 11, PDF pp. 22-24, 27",
+   "year": 1871,
+   "date": "1871-08-06/1871-09-08",
+   "country": "Mexico",
+   "route": "Pascual M. Hernández (Mexico City) -> Gen. Mariano Escobedo",
+   "places": {
+    "from": "Mexico City",
+    "to": "San Luis Potosí"
+   },
+   "language": "Spanish",
+   "pages": 7,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 297,
+    "distinct": 21,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Directly transcribed at 220 DPI from Memórica México scans of AHSEDENA XI/481.4/14609 vol. 10 pp. 56, 65-66 and vol. 11 pp. 22-24, 27.",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Pure 1-to-1 monoalphabetic substitution using 21 mixed symbols (digits 1,2,3,6,7,9 and lowercase letters, including m=ll) for sensitive words inside clear Spanish letters.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Catalogue #13037 is open; hunt lane 23/mexico2 noted a draft reading of vol. 10 words on 23 Dec 2026 without write-up; vol. 11 had not been decoded."
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival transcription and verification; AI collaborator (Gemini) downloaded AHSEDENA XI/481.4/14609 vols. 10-11, transcribed 43 cipher runs across all 7 pages, recovered the 21-symbol mixed-glyph key, and ran replay and 5,000-trial permutation controls.",
+  "models": [
+   "Gemini"
+  ],
+  "tools": [
+   "targets/hernandez1871/replay.py",
+   "targets/hernandez1871/control.py"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "access",
+   "what": "Downloaded AHSEDENA XI/481.4/14609 vol. 10 (pp. 56, 65-66) and vol. 11 (pp. 22-24, 27) from Memórica México and recorded URLs and SHA-256 hashes in sources.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "repeat/pattern analysis",
+    "frequency analysis"
+   ],
+   "what": "Transcribed 43 cipher runs (297 tokens) across vols. 10 and 11 and recovered all 21 mixed-glyph key values (100% exact).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Verified mechanical replay (0.0% unmarked diff) and 5,000-trial Spanish trigram permutation control (Z = +15.79, 0/5000).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "first_break": true,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "All 297 tokens across 43 cipher runs in vols. 10 and 11 decode verbatim (48/48 words exact, 0 holes) under key.tsv; 5,000-trial permutation control yields Z = +15.79 (0/5000).",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-23",
+    "note": "Catalogue entry 13037 and initial hunt screening (23/mexico2)"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "date": "2026-12-28",
+    "note": "Transcription of 43 cipher runs across vols. 10-11, 21-symbol key recovery, Spanish reading, English translation, replay, and 5,000-trial control, with Gemini"
+   }
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "48 of 48 transcribed cipher words (297/297 tokens) exact with zero holes.",
+  "verification": [
+   "statistical test",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "model": "5,000-trial Spanish character-trigram permutation control (control.py)",
+   "file": "decryption.txt",
+   "tokens": 297,
+   "types": 21,
+   "tokens_per_type": 14.14,
+   "score": -9.0642,
+   "nulls": {
+    "permutation": {
+     "n": 5000,
+     "mean": -9.783,
+     "sd": 0.0455,
+     "max": -9.5195,
+     "z": 15.79,
+     "p": 0.0
+    }
+   },
+   "verdict": "pass",
+   "notes": "5,000 random permutations of the 21 plaintext values in key.tsv on #13037 (embedded_es_corpus): Z = +15.79, 0/5000."
+  },
+  "key_evidence": "Pure 1-to-1 mixed-glyph substitution decodes all 43 runs across both letters to coherent 1871 political Spanish naming Rocha, Mejía, Lerdo, Muro, Loera, Marín, and Juaristas.",
+  "provenance": "contributed",
+  "texts": [
+   {
+    "doc": "13037",
+    "label": "Catalogue 13037 · 1871-08-06 & 1871-09-08 · Pascual M. Hernández (Mexico City) -> Gen. M. Escobedo",
+    "state": "read",
+    "language": "es",
+    "transcription": [
+     "transcription.txt"
+    ],
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "Pascual M. Hernández writes from Mexico City in August–September 1871 warning Escobedo of Minister of War Mejía's intrigues to turn General Sóstenes Rocha against him over the General of Division promotion, and reporting Lerdo's reaction and election credential disputes with the Juaristas.",
+    "cipher_words": 48,
+    "holes": 0,
+    "read_share": 1.0,
+    "floor_used": false
+   }
+  ]
+ }
+}
