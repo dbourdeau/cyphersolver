@@ -1,0 +1,114 @@
+{
+ "schema_version": 1,
+ "target": "graec253",
+ "title": "Nine signs at the foot of Munich, Cod. graec. 253, f. 110r",
+ "documents": [
+  {
+   "id": "f110r",
+   "read": "not read",
+   "shelfmark": "Munich, Bayerische Staatsbibliothek, Cod. graec. 253, f. 110r",
+   "date": "1435-38",
+   "year": 1436,
+   "country": "Switzerland",
+   "language": "unknown",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 9,
+    "distinct": 9,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BSB scan bsb00060079, image 227",
+    "image_quality": "good",
+    "notes": "Three larger signs above are the last three of the row drawn again. Signs 2 and 7 differ only in the direction of the foot."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "unknown"
+  ],
+  "summary": "Invented signs, each an upright stem with a foot and a crossing stroke. What they stand for is not known.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 9,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "No reading in the BSB record or by web search.",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Daniel Bourdeau asked for by-products of the Voynich catalogue searches to be vetted and tried. No person has checked the result.",
+  "tools": [],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), 27-28 Dec 2026"
+  ],
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Nine signs, not twelve: the three large ones repeat the end of the row.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "hypothesis",
+   "technique": [
+    "repeat/pattern analysis"
+   ],
+   "what": "One sign for one letter. Nine different signs, or eight, fit nearly any word; the names Demetrius and Hyaleas do not have the pattern. Cistercian number signs do not match in form.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "none",
+  "method": "not solved",
+  "method_basis": "Nine signs, at most one of them repeated: no test can choose between readings.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0,
+  "verification": [
+   "none"
+  ],
+  "gaps": [
+   {
+    "item": "The whole row, nine signs",
+    "blocker": "too-short",
+    "detail": "At most one sign repeats."
+   }
+  ],
+  "provenance": "project"
+ }
+}
