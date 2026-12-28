@@ -1,6 +1,6 @@
 # Ludwik Wąsowicz to Aleksander Michał Lubomirski, 1662-1663 (catalogue 439)
 
-Status: read in part (25 Nov 2026, after a blind sign sheet on R7508: 255 of 281 cipher words, 90.7%; 16 Nov 2026 recount 251 of 281, 89.3%; only R7509 reaches 95%). Was read (Brice Dudout, 27 Oct 2026; seven letters, cipher passages counted in number groups, not words: about 95% of the groups or more in each letter, R7504 100%, R7510 about 98.7%; certain, probable, restored and unresolved groups not counted separately (marked in reading.md); Daniel Bourdeau's 95% rule).
+Status: read in part (27 Dec 2026: 266 of 282 cipher words, 94.3%, after a second blind copy of all the numbers; 268 of 282, 95.04%, with a sign sheet answered by a human reader who is also behind the earlier reading, no margin over the bar; class left to the reviewer; last section). Before: read in part (25 Nov 2026, after a blind sign sheet on R7508: 255 of 281 cipher words, 90.7%; 16 Nov 2026 recount 251 of 281, 89.3%; only R7509 reaches 95%). Was read (Brice Dudout, 27 Oct 2026; seven letters, cipher passages counted in number groups, not words: about 95% of the groups or more in each letter, R7504 100%, R7510 about 98.7%; certain, probable, restored and unresolved groups not counted separately (marked in reading.md); Daniel Bourdeau's 95% rule).
 
 Contributed by Brice Dudout (Europe chiffrée), 27 Oct 2026. Write-up:
 https://bdudout.github.io/europe-chiffree/en/documents.html#krakow-1663
@@ -34,7 +34,7 @@ following R7509.
 - “krolestwo”: in seventeenth-century Polish, “Their Majesties”, the royal couple (the King and Queen Louise Marie), not the kingdom.
 - The circle of Wolbórz (koło wolborskie): the general assembly of the confederated Crown army (the “związek”, the military confederation of 1661–1663, raised for lack of pay), meeting at Wolbórz from December 1662 to spring 1663, where payment of the arrears was negotiated. “Aby pieniądze zwieziono”: that the promised money actually be brought to the army. A catalogue of the Kórnik Library (PAN) lists acts of this circle dated Wolbórz, 12 December 1662, 22 February and 16 April 1663.
 - “woiewoda ruski”: the Voivode of Ruthenia, Stefan Czarniecki (voivode 1657–1664), who stayed loyal to the court. On 29 November 1662 the writer puts ru‹y›ki: 69 (y) for 96 (s), reversed digits; the letter of 19 March 1663 has 96 correctly.
-- “z z{a}wiązku wynidzie” (19/3/1663): “will leave the confederation”. The group after 13 (z) is badly formed; “z zawiązku” (zawiązek = the confederation) is the likeliest reading, “z związku” remains possible. ‹przezęidą›: meaningless as it stands, two digits uncertain; the expected sense is “przeydą” (will pass over), not proven. komendyrowani‹e›: the end of the word lies outside our line crop.
+- “z z{a}wiązku wynidzie” (19/3/1663): “will leave the confederation”. The group after 13 (z) is badly formed; “z zawiązku” (zawiązek = the confederation) is the likeliest reading, “z związku” remains possible (27 Dec 2026: the sign sheet gives 13, “z związku”; last section). ‹przezęidą›: meaningless as it stands, two digits uncertain; the expected sense is “przeydą” (will pass over), not proven. komendyrowani‹e›: the end of the word lies outside our line crop.
 - “lepszych … chorągwi”: the better banners (cavalry companies). The Marshal promises to detach companies from the confederation after the circle has met; the letter of 5 May 1663 takes the question up again: “whether he detaches the banners from the confederation, as he promised”.
 - 17–18 February 1663: ‹z›udiencyach = 13 (z) written for 53 (a), “audiencyach”. kon‹36›idencyą = 36, a number not in the table, reversal of 63 (f): “konfidencyą”. {n}ie kazano: the first group is 92 (u) in our transcription, to be read 52 (n). The “Starost of Spisz” (starosta spiski): the Spisz starosty was held by the Lubomirskis; the holder meant here is not established. “Bieykowski” and “the father” (oyciec, perhaps a cleric) are not identified with certainty.
 - 5 May 1663: the letter of the blind validation. After the measurement, errors in the frozen transcription were identified (the frozen file itself is unchanged; since 25 Nov 2026 it is kept as `texts/R7508_transcription_frozen.txt` and the working transcription carries the digits settled by the sign sheet below): a flat-topped 3 read as 5 (cho{d}ził, {około}), 35 read for 38 ({p}ilniey), “21 [3]” for 25 23 (Marszał{ek}), “40 33 0 35” for 70 33 25 35 ({oderwie}). {iak}‹ł›: 90 53 23 = “iak”; the following 40 (ł) is the writer’s addition. The King did leave Cracow in summer 1663 for the Ukrainian campaign of 1663–1664.
@@ -79,11 +79,12 @@ counts the `[…]` elisions as holes, so it cannot reproduce the counts.
 
 ## Remaining gaps
 
-- R7508: 8 of 48 cipher words carry a blotted or ambiguous number (12 before the sign sheet of 23 Nov 2026) (a flat-topped 3 read as 5, overwritten digits) - blocker: illegible; the DECODE images are restricted and not in the checkout, and the transcription was frozen for the blind test, its errors identified only afterwards
-- R7510: numbers lost in the tear of the right edge or cut off at line end (list[u], upo[do]bał, teraźnie[y]szych), the slips a{n}i, ‹d›ytności, d{a}no and the overwritten ‹z› - blocker: illegible; tear of the right edge, DECODE images restricted
-- R7507: oderwac, z{a}wiązku, ‹przezęidą› and the end of komendyrowani‹e› - blocker: illegible; blotted digits and a word outside the line crop
-- R7506, R7504, R7503, R7505: ‹z›udiencyach, kon‹36›idencyą (36 is not in the table), {n}ie, p[a]nem, Tekiel‹e›mu, ru‹y›ki, [do]syc - blocker: too-short; one copy of each letter and a table with no value for these numbers, so nothing to check them against
-- R7502 and R7511 not read; a few numbers without value (marked ‹n›) - blocker: no-key-material; R7502 is deciphered at the time between the lines and on R7511, outside this target
+Rewritten 27 Dec 2026 (14 holes in 282 cipher words with the sign sheet of the last section; 16 without it).
+
+- one doubtful number each: R7506 przestrze{g}ł (41 or 21, inked over; the sheet answered 41), R7508 cho{d}ził (33 in the second copy, 35 on the sheet) and o{d} (33 in the second copy, "none of these" on the sheet) - blocker: illegible; a reader from outside this work could settle them
+- R7510: list[u], upo[do]bał, teraźnie[y]szych (tear of the right edge) and the overwritten ‹z› - blocker: illegible; DECODE images restricted
+- numbers clearly written but wrong or left out by the writer: ru‹y›ki, p[a]nem, kon‹36›idencyą, {n}ie, okoł[o], a{n}i, ‹d›ytności - blocker: too-short; both copies agree on the digits, and the table is a 19th-century reconstruction
+- R7502 and R7511 not read - blocker: no-key-material; R7502 is deciphered at the time between the lines and on R7511, outside this target
 
 ## Escalation
 
@@ -118,3 +119,77 @@ rule. The rule labels W3 "(rozumienia)"; it is the first group of line 6, the r 
 The sheet key (option order per question) is not committed. Page, README row, findings line and SOLVED_CATALOGUE row
 updated to 255 of 281. Not checked: the digits on the DECODE image.
 
+## Second blind copy of all the numbers (27 Dec 2026, Brice Dudout with Claude)
+
+A model reader that had seen no transcription, key or reading copied every cipher number of the eight records from the full-size DECODE images (private, none reproduced): 1,588 numbers, doubts marked. The rule for using it was written and hashed before the images were opened (`second_copy_2712/RULE.md`, SHA-256 in `RULE.sha256`; the order rests on our own record): a hole closes only if the copy gives, without a doubt mark, the number that spells the word with the R7501 table unchanged; a word counted sure on which the two copies differ is looked at again.
+
+**Control.** 1,561 of 1,590 aligned positions are the same (98.2%; the rule asked for 95% on the words already sure). Nearly all the differences stand at places already marked as doubtful. The places that change were then looked at on the images, this time knowing the reading: that look is not blind.
+
+| record | before | now | digits |
+|---|---|---|---|
+| R7504 | Tekiel‹e›mu | Tekielemu | (25) written above the line by the writer |
+| R7506 | ‹z›udiencyach | audiencyach | 53, not 13 |
+| R7506 | przestrzegac | przestrze{g}ł (**a new hole**) | after 25 one inked-over number (41 or 21), then 40; there is no 53. "should warn if the army" rather than "watch whether" |
+| R7507 | oderwac (blotted) | oderwac | 25 clear |
+| R7507 | im ‹przezęidą› | imprezę idą | 90 34 38 35 25 13 12, 90 33 68: "the men, however, are going, detached, on this expedition" (impreza) |
+| R7507 | komendyrowani‹e› | komendyrowani | the line ends with 90; the word is complete |
+| R7508 | {p}ilniey, cho{d}ził, Marszał{ek}, {iak}‹ł›, od | pilniey, chodził, Marszałek, iako, od | 38; 33; 25 23; 23 70; 33 |
+| R7510 | d{a}no | dano | 53 at the edge |
+| R7510 | zdaiąc, iuż | daiąc, iusz | no 13 before 33; 90 92 96 13 |
+| R7510 | (left out) | u (before Argenta) | 92, one more cipher word |
+
+Two of these digits (chodził, od) were left open by the sign sheet of 23 Nov 2026: the reviewer answered "cannot tell" and "other form, a 7". The new copy reads 33 at both places without a doubt mark, and so do we on the image; a human reader who wants to overrule this should look there first.
+
+**Count**, same basis as on 16 Nov 2026:
+
+| letter | before | now | share |
+|---|---|---|---|
+| R7503 | 1/2 | 1/2 | 0.50 |
+| R7504 | 20/22 | 21/22 | 0.955 |
+| R7505 | 18/19 | 18/19 | 0.947 |
+| R7506 | 26/29 | 26/29 | 0.897 |
+| R7507 | 25/29 | 28/29 | 0.966 |
+| R7508 | 40/48 | 45/48 | 0.938 |
+| R7509 | 6/6 | 6/6 | 1.0 |
+| R7510 | 119/126 | 121/127 | 0.953 |
+| all | 255/281 | 266/282 | 0.943 |
+
+The whole target stays under 0.95 and stays "read in part"; states and grades are left to the reviewer. Two more words would cross the bar, and five holes hang on one doubtful digit each (first line of Remaining gaps).
+
+**Clear text, not counted and not changed.** The name printed as "Born" in the reading of R7510 looks like "Thorn" on the image, at every place we looked (Thornem, Thornowi, Thornowscy); the blind reader wrote Thorn too. To be settled by the author of the reading before the name is used.
+
+### Sign sheet on seven doubtful numbers (27 Dec 2026, with Claude)
+
+A human reader looked at seven doubtful numbers, each shown as an image crop beside example numbers of the same hand (from R7505), with "none of these" as a further answer and four control questions on numbers already sure. The rule and the key of the sheet were written and hashed before any answer (rule SHA-256 `48f966128fd9d80ad8764afdd828acad9e3d3cd27799ca34a4ff6acb72b5fb92`, answers `3fa288769c719c1b35657d3c4638ea9aaf91f54ccafe41db4f37cc0567b204f6`; the order rests on our own record; the sheet holds private images and is not in the repository). The rule named in advance the one number that closes each hole, and the one number that keeps each of the two words read since the second copy.
+
+**Limits.** According to that rule the reader is also the person behind the earlier reading, and had answered the sheet of 23 Nov 2026 on R7508: this is not an outside check. The reader said the answers had not been seen before. The choice of the seven places was not blind: they are the places on which the count hangs. The hand offers no example of 31 or 37, and R7506 had only two candidates (21, 41). One pass, no second sheet on these places.
+
+**Controls:** 4 of 4 right (41, 34, 35, 33).
+
+| record | word | needed | answer | result |
+|---|---|---|---|---|
+| R7505 | {d}osyc | 33 | 33 | dosyc, sure |
+| R7507 | {z}wiązku | 13 | 13 | związku, sure ("z związku", not "z zawiązku") |
+| R7508 | z{e}by | 25 | 25 | zeby, sure |
+| R7508 | od{e}rwie | 25 | 25 | oderwie, sure |
+| R7506 | przestrze{g}ł | 21 | 41 | stays a hole |
+| R7508 | chodził | 33 | 35 | cho{d}ził, **a hole again** |
+| R7508 | od | 33 | none of these | o{d}, **a hole again** |
+
+The last two had been counted sure on the second copy, against the sheet of 23 Nov 2026; the reader does not see a 33 there, so they go back to holes as the rule said. The table R7501 is unchanged and no value is added.
+
+**Count, both figures**, same basis as above:
+
+| letter | without the sheet | with the sheet | share with the sheet |
+|---|---|---|---|
+| R7503 | 1/2 | 1/2 | 0.50 |
+| R7504 | 21/22 | 21/22 | 0.955 |
+| R7505 | 18/19 | 19/19 | 1.0 |
+| R7506 | 26/29 | 26/29 | 0.897 |
+| R7507 | 28/29 | 29/29 | 1.0 |
+| R7508 | 45/48 | 45/48 | 0.938 |
+| R7509 | 6/6 | 6/6 | 1.0 |
+| R7510 | 121/127 | 121/127 | 0.953 |
+| all | 266/282 (0.943) | 268/282 (0.9504) | 0.950 |
+
+**There is no margin.** 268 is the smallest count that reaches 0.95 of 282 (267 gives 0.947): one word lost, or one more cipher word that stays a hole, puts the target back under the bar. Without the sheet the target stays under it. The class, the states and the grades are not changed here and are left to the reviewer. With these counts five records stand at 0.95 or more: R7504, R7505, R7507 and R7510 (now "read in part") and R7509 (already "read"); R7503, R7506 and R7508 stay under.

@@ -234,7 +234,7 @@
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "fraction_read_source": "720 of 740 cipher words of reading_R4947.md, reading_R4945.md, reading_R4946.md by count_words.py (COUNTS.json); clear words not counted; every word with a doubtful, lost, supplied or corrected sign or doubtful sense is a hole.",
-  "verification": ["matched control", "statistical test", "historical consistency"],
+  "verification": ["matched control", "statistical test", "historical consistency", "independent verification"],
   "provenance": "contributed",
   "key_file": "key.tsv",
   "key_evidence": "Held-out letter R4946, frozen and stamped before the test: 0.690 against at most 0.062 for 1,000 permuted keys.",
@@ -275,6 +275,13 @@
     "note": "photographs of records 4945-4947 (no key or decipherment on DECODE)",
     "date": "2026-12",
     "source": "https://de-crypt.org/decrypt-web/RecordsView/4947"
+   },
+   {
+    "who": "nithinnagarajan",
+    "role": "verification",
+    "date": "2026-12-27",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4498",
+    "note": "With Claude: the key worked out again from the pencilled greeting and the sign transcription; 26 of 26 signs agree. The transcription was compared with the image only on two crops."
    }
   ],
   "texts": [

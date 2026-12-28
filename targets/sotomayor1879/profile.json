@@ -1,0 +1,187 @@
+{
+ "schema_version": 1,
+ "target": "sotomayor1879",
+ "title": "Casto G. Sotomayor, Durango, to the Minister of War, 10 October 1879: a telegram in cover words",
+ "documents": [
+  {
+   "id": "11665 p. 102",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11665, PDF p. 102",
+   "date": "1879-10-10",
+   "year": 1879,
+   "country": "Mexico",
+   "route": "Durango -> Mexico City",
+   "places": {
+    "from": "Durango",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 11665 p. 103.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 85,
+    "distinct": 42,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11665.pdf#page=102",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the image in the review. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "monoalphabetic"
+  ],
+  "summary": "Cover words for words and letters for letters, mixed.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 36,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The War Ministry's clear copies are in the same files. Whether the telegrams are printed was not searched.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "tox5tox5 directed the work; Claude Opus 5.6 found the items, copied and read them. No person has checked the images or the texts.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "key from source",
+   "what": "Contributor: the telegram set against its clear copy.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Repeated in the review by script: 23 of 32 cipher words straight from the key, 7 with a slip settled by the clear copies, 2 not settled. Compared with 1757 key files of the repository, none fits. The scans were not compared.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {"validation": {"date": "2026-12-27", "verdict": "not applicable", "notes": "Cover words and letters mixed in one telegram; the values come from its clear copy."}, 
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Clear copies of the time in the same files.",
+  "key_file": "key.tsv",
+  "key_evidence": "The clear copy of the time (11665 p. 103); one telegram, no test possible.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "fraction_read": 0.938,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 30 of 32 cipher words; 23 straight from the key, 7 with a slip from the clear copies, 2 not settled.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tox5tox5",
+    "role": "new cipher",
+    "date": "2026-12-27",
+    "note": "The item, the key and the readings. With Claude Opus 5.6; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4553"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-27",
+    "note": "Copies of the telegrams. With Claude Opus 5.6; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4553"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copy in the same files (11665 p. 103).",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11665.pdf#page=103"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "11665 p. 102",
+    "label": "10 October 1879, Sotomayor: one of ours for governor",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 10 October 1879, Sotomayor: one of ours for governor",
+    "translation": "translation.md",
+    "summary": "Sotomayor asks for Herrera to be replaced by Antonio Rodríguez, and the governor by \"one of ours\".",
+    "cipher_words": 32,
+    "holes": 2,
+    "read_share": 0.938,
+    "floor_used": true,
+    "note": "23 of 32 cipher words straight from the key, 7 with a slip in the numbers from the clear copy, 2 not settled.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4553 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Read in Spanish: clear and cipher together. 23 of 32 cipher words straight from the key, 7 with a slip in the numbers from the clear copy, 2 not settled. Not compared with the scan. No person has checked it."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked.",
+  "gaps": [
+   {
+    "item": "clantar",
+    "blocker": "open-codes",
+    "detail": "A cover word with nothing in the clear copy."
+   },
+   {
+    "item": "q o r j a ñ",
+    "blocker": "no-key-material",
+    "detail": "Six letters where the clear copy has 'del jefe'."
+   }
+  ]
+ }
+}

@@ -58,13 +58,17 @@ This section and the lines on 1907.18.3-6 were changed by the maintainers after 
 
 tox5tox5, with Claude (CC BY 4.0), copied the handwritten forms of 1908.18.2 and set them against the typed lists from which `key_1908.tsv` was made. 59 telegrams have both: 3,784 of 3,981 words are the same (0.951), and most of the rest are spellings. So the lists are a faithful record. Ten forms have no list; their texts, the comparison and one new value, *altesse* = amplement, are in `telegrams_1908_forms/`. The key is not changed, and the forms are not documents of this profile. Added by the maintainers after the freeze of this folder.
 
+## The telegram of 19 December 1903 (issue #4567, 27 Dec 2026)
+
+Vincent Johansson, with Google Gemini (MIT licence), completed catalogue 10775: "Agissez librement au sujet de prix et quantités. Supposais connaissiez intention donner dividende 20 %." The last open word, *pekin*, is worked out: *pekin pauvresse* is "21 %" in January 1904, and the alphabetical row of percentages leaves 1 % for *pauvresse*. So the split that `telegrams_1904/` calls unknown is 20 and 1. A letter of Noetzlin of 30 December 1903 repeats the sense and shows that Limantour sent it. Reading and grounds: `telegrams_1900_1903/reading_10775.md`. The key files are not changed. Added by the maintainers after the freeze of this folder.
+
 One more short cable in this code, of 19 March 1903 (no. 18, Paris, CDLIV.2a.1903.11.113; tox5tox5, issue #4250), has its clear written below it: "fatigue calchas maree delarde frontignan" = "Me suis occupé de votre dépêche 11 Mars. Ecris". *Calchas* (votre dépêche) and *delarde* (Ecris) agree with the key. *Fatigue* (me suis occupé) and *maree* (11 Mars) are new. In 1908 *fatigué* stands in clear. Seen on the scan in the review.
 
 ## Remaining gaps
 
 - 101 of 335 code words have no value in the 1908 lists; the 1907 lists give most of them (telegrams_1904/), 32 words still have no period value, 29 of them in no. 204 - blocker: open-codes; the code book is not in the fund.
 - cable 48 of 29 December 1907: its last sheet is not in files 1907.18.3-7; the text of that part is known from the list only - blocker: illegible; the sheet is missing. (The 1901 decoder is now done: see the 1900-1903 section; 10 of its 10 entries agree with the 1908 key.)
-- 6 of the 54 body words of the four 1900-1903 telegrams have no value (dynamite, Boulingrin, halali; accoler, beable; pekin); the five others are given by a letter of 30 Dec 1903 (telegrams_1904/clears_in_letters.tsv) - blocker: open-codes; the code book is not in the fund.
+- 5 of the 54 body words of the four 1900-1903 telegrams have no value (dynamite, Boulingrin, halali; accoler, beable); five others are given by a letter of 30 Dec 1903 (telegrams_1904/clears_in_letters.tsv), and pekin = 20 % is worked out (telegrams_1900_1903/reading_10775.md) - blocker: open-codes; the code book is not in the fund.
 - multi-word lines of the lists are misaligned in places - blocker: workable; a human re-reading of the list pages would fix the values.
 - telegram 204 (May 1907) has no decode list; the six others have one in CDLIV.2a.1907.18.2 (telegrams_1904/) - blocker: open-codes.
 - images 35-49 of 1907.18.2 copied once only, and six cables of 1904 without a period clear (12 of 80 words open) - blocker: workable.

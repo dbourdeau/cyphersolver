@@ -1,0 +1,238 @@
+{
+ "schema_version": 1,
+ "target": "trias1879",
+ "title": "Governor Ángel Trías, Chihuahua, to the Minister of War, January and August 1879",
+ "documents": [
+  {
+   "id": "11665 p. 49",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11665, PDF p. 49",
+   "date": "1879-01-20",
+   "year": 1879,
+   "country": "Mexico",
+   "route": "Chihuahua -> Mexico City",
+   "places": {
+    "from": "Chihuahua",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 11665 p. 51.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 190,
+    "distinct": 53,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11665.pdf#page=49",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the image in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "11665 p. 82",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11665, PDF p. 82",
+   "date": "1879-08-12",
+   "year": 1879,
+   "country": "Mexico",
+   "route": "Chihuahua -> Mexico City",
+   "places": {
+    "from": "Chihuahua",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 11665 p. 83.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 54,
+    "distinct": 34,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11665.pdf#page=82",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the image in the review. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-digit numbers for letters. The tens figure picks one of three rows, the units figure the letter in the row; three numbers for each letter.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 69,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The War Ministry's clear copies are in the same files. Whether the telegrams are printed was not searched.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "tox5tox5 directed the work; Claude Opus 5.6 found the items, copied and read them. No person has checked the images or the texts.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "key from source",
+   "what": "Contributor: the telegrams set against the clear copies of the time in the same files; one value for each number.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Repeated in the review by script: 35 of 48 cipher words straight from the key, 12 with a slip settled by the clear copies, 1 not settled. Compared with 1757 key files of the repository, none fits. The scans were not compared.",
+   "result": "worked"
+  },
+  {"date": "2026-12-27", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 242 tokens, 54 types, es-modern order 4: reading -2.423 per letter; random keys -6.88 (z 9.9); key annealed onto shuffled ciphertext best -3.137 (mean -3.315, z 7.5); annealer on the real text -2.928. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-27", "model": "es-modern", "file": "validation.tsv", "tokens": 242, "types": 54, "tokens_per_type": 4.48, "score": -2.423, "nulls": {"random keys": {"n": 200, "mean": -6.88, "sd": 0.452, "max": -5.739, "z": 9.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.315, "sd": 0.119, "max": -3.137, "z": 7.5, "p": 0.1429}}, "power": -2.928, "verdict": "pass", "notes": "claimed per-occurrence score -2.423; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached -2.928"}, 
+  "class": "already solved",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Clear copies of the time in the same files.",
+  "key_file": "key.tsv",
+  "key_evidence": "Two telegrams seven months apart with clear copies: the values of the first give 44 of the 50 numbers they cover in the second (contributor, by cell).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": ["contemporary decipherment", "statistical test"],
+  "fraction_read": 0.979,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 47 of 48 cipher words; 35 straight from the key, 12 with a slip from the clear copies, 1 not settled.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tox5tox5",
+    "role": "new cipher",
+    "date": "2026-12-27",
+    "note": "The telegrams, the key and the readings. With Claude Opus 5.6; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4553"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-27",
+    "note": "Copies of the telegrams. With Claude Opus 5.6; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4553"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies in the same files (11665 p. 51, 11665 p. 83).",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11665.pdf#page=51"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "11665 p. 49",
+    "label": "20 January 1879, Trías: without arms",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 20 January 1879, Trías: without arms",
+    "translation": "translation.md",
+    "summary": "Trías has no arms and asks for six thousand pesos for 200 Remingtons and 100,000 cartridges bought at Franklin.",
+    "cipher_words": 39,
+    "holes": 1,
+    "read_share": 0.974,
+    "note": "29 of 39 cipher words straight from the key, 9 with a slip in the numbers from the clear copy, 1 not settled.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4553 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Read in Spanish: clear and cipher together. 29 of 39 cipher words straight from the key, 9 with a slip in the numbers from the clear copy, 1 not settled. Not compared with the scan. No person has checked it."
+    }
+   },
+   {
+    "doc": "11665 p. 82",
+    "label": "12 August 1879, Trías: the conspiracy of General Carrillo",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 12 August 1879, Trías: the conspiracy of General Carrillo",
+    "translation": "translation.md",
+    "summary": "General Carrillo heads a conspiracy with branches in Chihuahua.",
+    "cipher_words": 9,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "6 of 9 cipher words straight from the key, 3 with a slip in the numbers from the clear copy, 0 not settled.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4553 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Read in Spanish: clear and cipher together. 6 of 9 cipher words straight from the key, 3 with a slip in the numbers from the clear copy, 0 not settled. Not compared with the scan. No person has checked it."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked.",
+  "gaps": [
+   {
+    "item": "colonias, 20 January 1879",
+    "blocker": "no-key-material",
+    "detail": "The numbers give otonias; the clear copy has another word (ordenes)."
+   }
+  ]
+ }
+}

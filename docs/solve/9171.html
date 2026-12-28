@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <base href="../">
-<title>No. 9171: Soviet diplomatic cipher radiogram 547, attributed to Lutovinov, to Chicherin, 20 June 1921 (year inferred) — help solve it</title>
+<title>No. 9171: Soviet diplomatic cipher radiogram 547, attributed to Lutovinov, to Chicherin, 20 June 1921 (year inferred)</title>
 <link rel="canonical" href="https://cyphersolver.com/solve/9171.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Cyphersolver">
@@ -52,14 +52,14 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 9171 · class C · priority 3.1 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 9171 · class C · priority 3.1 · deciphered in part (targets/swet1921no157a)</p>
   <h1>Soviet diplomatic cipher radiogram 547, attributed to Lutovinov, to Chicherin, 20 June 1921 (year inferred)</h1>
   <p class="sub">The body and relay differ from 544 on the previous sheet. Neither anchor matches the other June receptions.</p>
   <dl class="facts">
     <dt>Date</dt><dd>20 June 1921 (year inferred)</dd>
     <dt>Correspondents</dt><dd>Yuri Lutovinov (probable) to Georgy Chicherin</dd>
     <dt>Place</dt><dd>Berlin → Moscow</dd>
-    <dt>Language</dt><dd>Russian (expected)</dd>
+    <dt>Language</dt><dd>Russian</dd>
     <dt>Held at</dt><dd>Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.660, part 1, PDF 94, Funkspruch 547 · Polish intercept, PDF 94, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Relay 239 count 155 dated 21/6. The inner line reads 20 juns 1911. Year corrected by inference from the Soviet addressee, adjacent 544 and 552 dated 21 June 1921. SWET starts 60608 19784 with a short fourth group and ends 92763 24588 11900 before a garbled Lutowinow signature.</dd>
     <dt>Images</dt><dd><a href="https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=94" rel="noopener">WBH scan, p. 94</a> · <a href="https://ru.djvu.online/file/m80sjB5WPlmgo" rel="noopener">Documents of Soviet Foreign Policy IV, docs. 115–127</a> · <a href="https://djvu.online/file/pnoXnV8OgRe8D" rel="noopener">Soviet–German Relations II, docs. 195–196</a></dd>
   </dl>
@@ -83,7 +83,7 @@ THE CIPHER
   Date:           20 June 1921 (year inferred)
   Correspondents: Yuri Lutovinov (probable) to Georgy Chicherin
   Place:          Berlin → Moscow
-  Language:       Russian (expected) (expected)
+  Language:       Russian (expected)
   Held at:        Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.660, part 1, PDF 94, Funkspruch 547; Polish intercept, PDF 94, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Relay 239 count 155 dated 21/6. The inner line reads 20 juns 1911. Year corrected by inference from the Soviet addressee, adjacent 544 and 552 dated 21 June 1921. SWET starts 60608 19784 with a short fourth group and ends 92763 24588 11900 before a garbled Lutowinow signature.
   Images/records:
     - WBH scan, p. 94: https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=94
@@ -91,19 +91,20 @@ THE CIPHER
     - Soviet–German Relations II, docs. 195–196: https://djvu.online/file/pnoXnV8OgRe8D
 
 WHAT IS KNOWN
-  Status: Relay 239 count 155 dated 21/6. The inner line reads 20 juns 1911. Year corrected by inference from the Soviet addressee, adjacent 544 and 552 dated 21 June 1921. SWET starts 60608 19784 with a short fourth group and ends 92763 24588 11900 before a garbled Lutowinow signature. No reading for Berlin wire 547 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920.
-  Outcome so far: not yet attempted by the project
+  Status: Read in part, 72 of 85 words; order 083 (also in a result file of D. Oranchak, 21 Dec 2026). João Costa, PR #4517, 27 Dec 2026.
+  Outcome so far: deciphered in part (targets/swet1921no157a)
   Check first: Consult I.301.8.660, part 1, PDF 94, Funkspruch 547. Check for attached readings. Compare other reception copies against the numeric anchors and allow for missing digits.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/swet1921no157a/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/swet1921no157a/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/swet1921no157a/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -122,7 +123,7 @@ STEPS
    numbers, unclear signs marked with ?. Keep the transcription as a file. It is worth sending even if nothing else works.
 5. If no key exists, identify the system (count the distinct symbols, tokens and repeats: simple or homophonic
    substitution, nomenclator with code words, syllabary, two-digit figures) and recover the key from the ciphertext
-   with a solver scored on a language model of the period (Russian (expected)). In the clone, use the shared models in lang/
+   with a solver scored on a language model of the period (Russian). In the clone, use the shared models in lang/
    (from lang import lm; lm.load('&lt;model&gt;'), lm.best_language(text)) rather than building your own; add a corpus there
    if none fits. Before trusting a result, run the same solver on a control text you encipher yourself in the same
    system and at the same length. If it cannot solve the control, its output on the real letter means nothing.
@@ -143,7 +144,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/swet1921no157a/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+9171&amp;target=catalogue+9171
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -161,10 +162,10 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>What is known</h2>
 
 
-<p><b>Status and prior art.</b> Relay 239 count 155 dated 21/6. The inner line reads 20 juns 1911. Year corrected by inference from the Soviet addressee, adjacent 544 and 552 dated 21 June 1921. SWET starts 60608 19784 with a short fourth group and ends 92763 24588 11900 before a garbled Lutowinow signature. No reading for Berlin wire 547 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><b>Status and prior art.</b> Read in part, 72 of 85 words; order 083 (also in a result file of D. Oranchak, 21 Dec 2026). João Costa, PR #4517, 27 Dec 2026.</p>
+<p><b>Outcome so far.</b> deciphered in part (targets/swet1921no157a)</p>
 <p><b>Check first.</b> Consult I.301.8.660, part 1, PDF 94, Funkspruch 547. Check for attached readings. Compare other reception copies against the numeric anchors and allow for missing digits.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/swet1921no157a/NOTES.md" rel="noopener">targets/swet1921no157a/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/swet1921no157a" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -187,7 +188,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=7eba4041"></script>
+<script src="catalogue-data.js?v=b40f3712"></script>
 <script src="site.js?v=c2905c52"></script>
 </body>
 </html>

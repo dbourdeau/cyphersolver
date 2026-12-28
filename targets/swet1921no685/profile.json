@@ -1,0 +1,193 @@
+{
+ "schema_version": 1,
+ "target": "swet1921no685",
+ "title": "SWET radiogram no. 685, Viktor Kopp (Berlin) to Georgy Chicherin (Moscow), 21 July 1921 (catalogue 9169)",
+ "documents": [
+  {
+   "id": "9169",
+   "country": "Soviet Russia",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Heading and signature in clear; no decipherment on the sheet."
+   },
+   "read": "read",
+   "date": "1921-07-21",
+   "year": 1921,
+   "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.660, part 1, PDF p. 120",
+   "route": "Viktor Kopp (Berlin) -> Georgy Chicherin (Moscow)",
+   "places": {
+    "from": "Berlin",
+    "to": "Moscow"
+   },
+   "pages": 1,
+   "length": {
+    "tokens": 730,
+    "distinct": 10,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=120",
+    "image_quality": "fair",
+    "notes": "The review compared all 156 groups with the sheet; they agree. 730 figures of text after the opener, counters, indicators and filling are taken off, lost figures included."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "transposition"
+  ],
+  "summary": "SWET cipher of 1921: two-figure Russian table, then a columnar transposition of 30 columns (order 005b).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 100,
+  "key_order": "not applicable",
+  "word_division": "none",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "before attempt",
+   "used": false,
+   "where": "David Oranchak, 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/): order 005b in full (swet_open/new_orders.tsv), the transcription, the Russian output (swet_open/results/summary.json) and an English summary. The contributor knew the page, but not that the order and the Russian are in its files."
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Vincent Johansson directed the work of Google Gemini (Antigravity); the division of work is not stated. No person has checked the reading.",
+  "models": [
+   "Gemini (Google)"
+  ],
+  "tools": [
+   "decode.py"
+  ],
+  "sessions": "unknown",
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-27"
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "sibling key",
+   "what": "Letter table of targets/swet1921 unchanged; order 005 with one column moved, found by trying all 870 single moves.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "what": "Review: letter trigrams of the other SWET texts give -2.20 a letter; mean of 2,000 random orders -3.52, best -3.22. Order 005 unchanged gives -3.33; of the 870 single moves the one used is the best and the next gives -2.45.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "Review: decoded with another script, the same text letter for letter; 79 of 83 words exact.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "first_break": false,
+  "method": "read with known key",
+  "method_basis": "Letter table and order 005 were known from other radiograms (targets/swet1921); the order used differs from it by one column and had been published by David Oranchak on 21 December 2026.",
+  "key_file": [
+   "key.tsv",
+   "key.json"
+  ],
+  "contribution": [
+   "transcription"
+  ],
+  "provenance": "contributed",
+  "fraction_read": 0.952,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md: 79 of 83 words exact in the output of the key.",
+  "gaps": [
+   {
+    "item": "4 of 83 words with a wrong, missing or supplied letter",
+    "blocker": "illegible",
+    "detail": "The figures are clear on the sheet: slips of the sender or in reception. The sense is clear."
+   }
+  ],
+  "verification": [
+   "matched control",
+   "key confirms"
+  ],
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 9169."
+   },
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "note": "letter table of targets/swet1921, unchanged; order 005, one column moved"
+   },
+   {
+    "who": "johansson",
+    "role": "solution",
+    "date": "2026-12-27",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4570",
+    "note": "transcription, order, reading and translation, with Google Gemini; MIT licence"
+   },
+   {
+    "who": "oranchak",
+    "role": "prior solution",
+    "date": "2026-12-21",
+    "source": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen",
+    "note": "order, Russian output and English summary published"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "9169",
+    "label": "Berlin to Moscow, radiogram 685 (21 July 1921)",
+    "state": "read",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation_en.md",
+    "language": "ru",
+    "cipher_words": 83,
+    "holes": 4,
+    "read_share": 0.952,
+    "summary": "\"Mikhalsky\" no. 120: the French envoy Panafieu demands that Skirmunt follow the French line on Vilna; Askenazy gets full powers at the League of Nations and may not let the talks fail; the reason is the Baltic union. No. 686 goes on from it.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4570 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Connected Russian from beginning to end; 79 of 83 words whole."
+    }
+   }
+  ]
+ }
+}

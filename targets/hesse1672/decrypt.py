@@ -11,7 +11,7 @@ COLS = {  # plaintext: five homophones, from the key table (image 13)
 NUM = {n: p for p, ns in COLS.items() for n in ns}
 DOUBLE = dict(zip('CC DD EE FF GG HH II KK LL MM NN OO PP QQ RR SS TT UU WW XX YY ZZ AA BB'.split(),
                   'a b c d e f g h i k l m n o p q r s t u w x y z'.split()))
-SYL = {'[st]': 'st', '[tt]': 'tt'}
+SYL = {'[st]': 'st', '[tt]': 'tt', '[au]': 'au'}
 NULLS = set(range(1, 20)) | {121,131,141,151,161,171,123,125,127,129,133,135,137,139,143,145,147,149,153,155,157,159,163,165,167,169,173,175,177,178,179}
 CODES = {'634': 'Holstein', '768': 'Schweden (Sueco)'}
 

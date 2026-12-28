@@ -2,8 +2,8 @@
 
 **22 Oct 2026, reading audit** (George Lasry's test): reading.txt gives the cipher items in their clauses and each builds except the five-sign word of passage 1; the per-document C (no connected letter) is overturned to B, since the missing context is clear text. Excerpt note added: the full letter is on the HCPortal images, not transcribed. fraction_read 1.0 (values given) -> 0.922 (read as sense).
 
-Catalogue item 341. Opened and worked 9 Oct 2026 (one session, claude-opus-5-5). Outcome: read in part (92.2% of
-cipher tokens as sense, measured); one five-sign word open, blocked by the missing 1672 letter table.
+Catalogue item 341. Opened and worked 9 Oct 2026 (one session, claude-opus-5-5). Outcome: read in part. **28 Dec 2026: 29 of 35 cipher
+words (82.9%), sure words only; the five-sign word is read: *undertan*** (issue #4515, below). The older figure was 92.2% of the signs.
 
 ## The document
 
@@ -113,8 +113,27 @@ Craig Vander Galien (with Gemini and OpenAI Codex as tools, all model work inter
 
 All of the number proposals are doubtful until the scan is compared; codes 630, 829, 601 and 447 stay as listed in `codes.txt`.
 
+## 28 Dec 2026: Brice Dudout's check (issue #4515), applied
+
+Brice Dudout (bdudout), prepared with Claude agents, compared both passages and the code numbers with the page images. The review of the issue
+opened ff. 3r and 4r (HCPortal media 1386 and 1387) and applied what follows. It replaces what the sections above say on these points.
+
+- **Passage 1.** The sign copied BB is **PP** (the same capital as in *Pourtrait* and *Praedicat* on f. 3r). PP is n in key 255. 119 74 26 28 83 117 20 PP =
+  u n d e r t a n: *Totaliter disgustirt undertan in Holstein*, "totally disgruntled subjects in Holstein". The word had been cut in the wrong place. The margin
+  gloss has the same letters, *undertanin*. No key value changes.
+- **Passage 2.** II for 55 (g), 30 for 50 (both a), and the sign after 110 is the key's au sign (the gloss has *aut*). II and 30 were first proposed by
+  Craig Vander Galien (#2351). So key 255 gives every sign without a change, and nothing shows that the 1672 table was another one.
+- **Codes.** 670 Blumenthal (630 before), 229 Berlin (829), 756 France (576), 427 before 641 (447), 602 at the top of f. 4r, *dem König in Dennemarck*
+  (601). Craig Vander Galien had proposed 670, 229, 602, 427 and, in a first pass, 756. 670 was seen on f. 3r; f. 2r was not opened.
+- **Withdrawn:** 602 = Braunschweig. It rested on 447 = Herzog, but the Duke is 427, and the gloss of 447 is *Kayser*. The second 602 and 834 are open: the
+  gloss of 834 is *Rey Danae*, but 602 is the King of Denmark on the same page.
+- **Clear words:** *Rensburg* (not Hamburg), *vielleicht*, *seyn*, *Weyl*, *Hoff empfinge*.
+- **Count by words, sure words only:** 29 of 35 (0.829). With *all* and *ablauff* 31 of 35.
+
 ## Remaining gaps
-- passage 1, five signs 28 83 117 20 BB (e r t a z) before "in Holstein" - blocker: no-key-material; the 1672 letter table is not the 1666 one cell for cell (55 is g in this letter, as the glosser read, but h in key 255), and the glosser, who evidently had the 1672 key, got the same letters ("erta?in"); either the 1672 table differs in these cells or the encipherer slipped, and neither can be settled without the 1672 key or another copy of the letter; neither is online (the rest of Nr. 125 is not digitised)
+- code 625 (twice): the margin gloss, "Statthalter Ahlefeldt" (?), is only partly legible - blocker: illegible
+- the second 602 and 834: the glosses conflict - blocker: open-codes; the word list of 1672 is not known
+- passage 2, *all* and *ablauff*: one doubtful sign each (the gloss has "amm" and "ablaut") - blocker: illegible
 
 ## Escalation
 - [x] siblings: HCPortal has no other leaf of 4 f Dänemark Nr. 125 (all 1,875 cryptogram records listed; only 494); no other 1672 Hessian item; the rest of the file is not digitised

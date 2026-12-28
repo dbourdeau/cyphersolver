@@ -1,0 +1,60 @@
+{
+  "catalogue_id": 11199,
+  "target": "swet1921no193",
+  "system": "SWET-Latin (Soviet 1921 diplomatic two-digit German/French substitution + columnar transposition)",
+  "order_code": "071",
+  "order_in_repo_tables": false,
+  "prior_art_note": "David Oranchak (GitHub Issue #3005, Dec 2026) previously reported an Order 071 for catalogue #11199 without a merged pull request. Here Order 071 (w=20) was independently recovered ciphertext-only via Numba simulated annealing over widths 14..34, fulfilling catalogue #11199's open PR request with scan-verified transcription, edited German reading, external controls, and brand-new cross-wire decipherment of reserve.json N419 (M316-044-0824) and cross-verification of catalogue #12696 (M316-043-1198).",
+  "width": 20,
+  "payload_digits": 486,
+  "fill_digits": 4,
+  "shape": "20 columns x 24..25 rows = 486 digits (6 columns of length 25, 14 columns of length 24)",
+  "indicators": {
+    "opener": "73193 (all-odd -> SWET-Latin; excluded from payload)",
+    "early": "1917165283 (a=071, c=486)",
+    "late": "7345683541 (e=486, b=071)"
+  },
+  "readout_order_0based_block_to_col": [
+    18, 1, 13, 2, 14, 15, 16, 8, 11, 5, 9, 19, 6, 7, 10, 12, 3, 17, 4, 0
+  ],
+  "external_substitution_tables": {
+    "frozen_80_cell": "targets/swet1921_latin/key.tsv (unchanged)",
+    "extended_90_cell": "targets/swet1921_latin/extended_key.tsv (unchanged; supplies 35=c in Kobecki and 28=ba in Kabaktschieff)"
+  },
+  "independent_cell_confirmations": {
+    "62": {
+      "value": "fi",
+      "pair_index": 73,
+      "context": "[fi]nanzbe[r]icht (Finanzbericht)",
+      "note": "Independent 3rd witness for 62=fi (after targets/swet1921_latin single witness and swet1921latin_apr26 offizioese)"
+    },
+    "35": {
+      "value": "c",
+      "pair_index": 4,
+      "context": "an kobe[c]ki (Mikhail Kobetsky)"
+    },
+    "28": {
+      "value": "ba",
+      "pair_index": 41,
+      "context": "ka[ba]ktschieff (Christo Kabaktschieff)"
+    }
+  },
+  "brand_new_order_071_confirmations": {
+    "reserve_N419": {
+      "frame": "NARA M316-044-0824",
+      "catalogue_id": 669,
+      "date": "1921-08-16",
+      "header": "Polpred Berlin Brodovsky -- DRINGEND -- Nr 419 -- SWET / Nr 4954 -- LITVINOV",
+      "opener": "19755 (all-odd -> SWET-Latin German)",
+      "indicators": "a=071, b=582, c=582, e=071 (actual payload N=584, fill=1 after counter-localized 5+1 missing groups)"
+    },
+    "catalogue_12696": {
+      "frame": "NARA M316-043-1198",
+      "catalogue_id": 12696,
+      "date": "1921-07-16",
+      "header": "REPETITION----POLPRED KOPP BERLIN Nr 298 S W E T",
+      "opener": "26084 (all-even -> SWET-Russian)",
+      "indicators": "a=071, c=488 (first 320 digits intact, end lost after group 67)"
+    }
+  }
+}

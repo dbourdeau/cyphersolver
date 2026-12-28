@@ -19,7 +19,7 @@
      "interlinear",
      "margin"
     ],
-    "source": "A second hand glossed nearly every code number and wrote partial readings of both letter-cipher passages (margin 'disgustirt und erta?in holstein'; letters over passage 2).",
+    "source": "A second hand glossed nearly every code number and wrote partial readings of both letter-cipher passages (margin 'disgustirt undertanin holstein'; letters over passage 2).",
     "partial": true
    },
    "length": {
@@ -32,9 +32,9 @@
    "transcription": {
     "by": "llm from images",
     "source": "HCPortal media 1385-1387 (about 2600 x 3950), full-resolution crops",
-    "corrections": 2,
+    "corrections": 6,
     "image_quality": "good",
-    "notes": "Code 630 first read 650/680 (long-tailed 3); 'bb' in passage 1 is 66 (6 written like b). Only the cipher parts and their context are transcribed, not the whole clear text. ct.txt measures 40 tokens (38 letter-cipher signs + the codes 634 and 768 inside the passages); codes.txt lists all 26 code numbers, 24 of them outside ct.txt, so the letter has 64 cipher tokens in all."
+    "notes": "Four signs corrected on 28 Dec 2026 (PP for BB, II for 55, 30 for 50, the au sign for 8; issues #2351, #4515), and five code numbers. Only the cipher parts and their context are transcribed, not the whole clear text. ct.txt measures 40 tokens (38 letter-cipher signs + the codes 634 and 768 inside the passages); codes.txt lists all 26 code numbers, 24 of them outside ct.txt."
    }
   }
  ],
@@ -97,7 +97,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-10-09",
-  "last_date": "2026-10-09"
+  "last_date": "2026-12-28"
  },
  "solution": [
   {
@@ -119,7 +119,11 @@
    "date": "2026-10-09"
   },
   {
-   "kind": "crib", "technique": ["crib testing", "plaintext matching"],
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "plaintext matching"
+   ],
    "what": "Margin gloss 'disgustirt und erta?in holstein' tried against passage 1 with doubled capitals as nulls and as letters.",
    "result": "failed",
    "date": "2026-10-09"
@@ -155,7 +159,10 @@
    "date": "2026-10-09"
   },
   {
-   "kind": "solver", "technique": ["language-model scoring"],
+   "kind": "solver",
+   "technique": [
+    "language-model scoring"
+   ],
    "what": "de-1640s LM search over the five open signs (e r t a d) allowing up to two copy slips.",
    "result": "failed",
    "date": "2026-10-09"
@@ -167,19 +174,29 @@
    "date": "2026-10-09"
   },
   {
-   "kind": "solver", "technique": ["contextual inference"],
+   "kind": "solver",
+   "technique": [
+    "contextual inference"
+   ],
    "what": "Glyph look-alike search (search_glyph.py): each of the five signs replaced by digit look-alikes (1/7, 2/7, 3/5/8, 6/0/8, 4/9) or the key's stem-and-loop syllable signs, up to two changes, scored with de-1640s in context 'Totaliter disgustirt und ___ in Holstein'.",
    "result": "failed",
    "date": "2026-10-09"
   },
   {
-   "kind": "solver", "technique": ["hill climbing"],
+   "kind": "solver",
+   "technique": [
+    "hill climbing"
+   ],
    "what": "Free-cell search (search_free2.py): 117 and BB free over letters and syllables, since the 1672 table differs from 1666 at 55; no convincing word.",
    "result": "failed",
    "date": "2026-10-09"
   },
   {
-   "kind": "solver", "technique": ["EM alignment", "contextual inference"],
+   "kind": "solver",
+   "technique": [
+    "EM alignment",
+    "contextual inference"
+   ],
    "what": "Corpus alignment (search_vocab.py): every er-/ver-/ir-/ex-/ent- word of the DTA 1470-1770 corpora aligned to the signs with column-slip and look-alike costs; best candidates need two or more changes.",
    "result": "failed",
    "date": "2026-10-09"
@@ -207,12 +224,17 @@
    "kind": "verification",
    "what": "Reading audit, per-document pass (George Lasry's sentence test): reading.txt gives the cipher items in their clauses; each builds except the five-sign word of passage 1. Per-document C (no connected letter) overturned to B: the missing context is clear text, not cipher. fraction_read 1.0 -> 0.922 (read as sense, as fraction_coherent already said); excerpt note added.",
    "result": "worked",
-   "technique": ["language-model scoring", "statistical test"]
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ]
   },
   {
    "date": "2026-10-23",
    "kind": "control",
-   "technique": ["statistical test"],
+   "technique": [
+    "statistical test"
+   ],
    "what": "v3 verification: reading.txt scored 0.59 (bracket notation for decipherment and codes). Written out in HCP494_reading.md: 1.0 explicit-hole, plain 0.706. Keeps read.",
    "result": "worked"
   },
@@ -224,6 +246,12 @@
    ],
    "what": "Proposals, not applied: II for 55 and 30 for 50 in passage 2, and 670/229/602?/427 for 630/829/601/447; a crop of f. 4r and key 255 checked here is consistent with II (not 55), ct.txt kept; codes.txt and read counts unchanged (issue #2351, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "what": "Issue #4515, Brice Dudout with Claude agents: the sign copied BB is PP (n in key 255), so passage 1 reads \"undertan\"; II, 30 and the au sign in passage 2; codes 670, 229, 756, 427 and 602 (five of these corrections first proposed in #2351); 602 = Braunschweig withdrawn. Count by sure words 29 of 35. Compared with ff. 3r and 4r in the review of 28 Dec 2026 and applied.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -236,14 +264,13 @@
    "key extended or corrected",
    "catalogue correction"
   ],
-  "fraction_read": 0.922,
-  "fraction_coherent": 0.922,
+  "fraction_read": 0.829,
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading.txt over ct.txt (38 letter-cipher signs) and codes.txt (26 code numbers): 59 of the 64 cipher tokens read as sense (0.922); the earlier 1.0 (all 64 given a value) is withdrawn as a reading figure (reading audit, 22 Oct 2026).",
+  "fraction_read_source": "29 of 35 cipher words, sure words only: 9 words in the two passages and 26 code numbers. Holes: all, ablauff, 625 twice, the second 602, 834. The earlier 0.922 was 59 of 64 signs and took doubtful items as read.",
   "codes_open": {
-   "open": 0,
-   "total": 20,
-   "tokens_open": 0
+   "open": 2,
+   "total": 17,
+   "tokens_open": 4
   },
   "first_break": false,
   "verification": [
@@ -253,15 +280,42 @@
   ],
   "gaps": [
    {
-    "item": "passage 1, signs 28 83 117 20 BB (e r t a z) before 'in Holstein'",
-    "blocker": "no-key-material",
-    "detail": "The 1672 letter table differs from key 255 in at least one cell (55 = g here, h in 1666), and the glosser, with the 1672 key, got the same letters ('erta?in'); whether the table differs in these cells or the encipherer slipped cannot be settled without the 1672 key or another copy, neither online. Glyph, free-cell and corpus searches found no word."
+    "item": "code 625 (twice)",
+    "blocker": "illegible",
+    "detail": "The margin gloss, perhaps \"Statthalter Ahlefeldt\", is only partly legible."
+   },
+   {
+    "item": "the second 602 and 834",
+    "blocker": "open-codes",
+    "detail": "602 is the King of Denmark at the top of the same page, but 834 has the gloss \"Rey Danae\"; the word list of 1672 is not known."
+   },
+   {
+    "item": "passage 2: all, ablauff",
+    "blocker": "illegible",
+    "detail": "One doubtful sign each; the gloss has \"amm\" and \"ablaut\"."
    }
   ],
-  "notes": "59 of 64 cipher tokens read as sense (92.2%), unchanged after escalation. Letter table from HCPortal key 255 (one cell differs in 1672); the nomenclature is a different, lost word list whose values come from the glosses. 625 gloss only partly legible. Writer not identified. 22 Oct 2026, reading audit: the cipher parts read (C overturned to B); fraction_read 1.0 (values given) -> 0.922 (read as sense).",
+  "notes": "29 of 35 cipher words sure (82.9%). The letter table of HCPortal key 255 gives every sign of both passages without a change; the word list is another, lost one, whose values come from the glosses. Writer not identified.",
   "credits": [
-    {"who": "contemporary", "role": "key or decipherment used", "note": "Hessian chancery letter table, Secretary Lincker 1666/1676 (HStAM 4 d Nr. 1234, HCPortal key 255); code values from the contemporary glosses on the leaf"},
-    {"who": "vandergalien", "role": "verification", "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: both f. 4r passages and the 26 codes compared with the scan; II for 55 (g, no slip for 53 needed; consistent with a crop checked by the maintainer pass), 30? for 50, and 670/229/602?/427 for 630/829/601/447 proposed; ct.txt and codes.txt unchanged", "date": "2026-12-15", "source": "https://github.com/dbourdeau/cyphersolver/issues/2351"}
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Hessian chancery letter table, Secretary Lincker 1666/1676 (HStAM 4 d Nr. 1234, HCPortal key 255); code values from the contemporary glosses on the leaf"
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: both f. 4r passages and the 26 codes compared with the scan; II for 55 (g, no slip for 53 needed; consistent with a crop checked by the maintainer pass), 30? for 50, and 670/229/602?/427 for 630/829/601/447 proposed; ct.txt and codes.txt unchanged",
+    "date": "2026-12-15",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2351"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "with Claude agents: PP for BB, which gives \"undertan\"; II, 30 and the au sign in passage 2; five code numbers; 602 = Braunschweig withdrawn; count by words",
+    "date": "2026-12-27",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4515"
+   }
   ],
   "texts": [
    {
@@ -274,22 +328,27 @@
     "decryption": "reading.txt",
     "summary": "A despatch from Hamburg to the Hessian chancellor at Kassel on the writer's reception at the Danish court, Blumenthal's mission and Brandenburg-Danish ceremonial quarrels, the French-Swedish treaty that passed Denmark by, the plan to draw Brandenburg into the Danish-Brunswick alliance, and the Holstein Landtag's refusal of contributions.",
     "language": "de",
-    "state": "read",
+    "state": "read in part",
     "reading_review": {
      "grade": "B",
-     "by": "Claude Opus 5.5",
-     "date": "2026-10-23",
-     "note": "v3 verification 23 Oct 2026: reading.txt scored 0.59 because its notation puts the decipherment in [brackets] and the codes in <angle brackets>, both read as holes. Written out in HCP494_reading.md (deciphered words plain, resolved codes as {name}, doubtful 625/602 as [?word], the five signs that make no word as [?]): 1.0 explicit-hole (17/17), plain 0.706. An excerpt: the cipher items in their clauses; the clear letter around them is not transcribed."
+     "by": "review of issue #4515 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "The cipher words build sense in their clauses, now also \"disgustirt undertan in Holstein\". Six of 35 words are holes. An excerpt: the clear letter around them is not transcribed."
     },
     "note": "Excerpt only: the cipher items with their clauses; the full letter (clear German) is on the HCPortal images (media 1385-1387, images/f2-f4.jpg, git-ignored), not transcribed (reading audit, 22 Oct 2026).",
     "reading": "HCP494_reading.md",
     "translation": "HCP494_en.md",
-    "read_share": 0.976
+    "read_share": 0.829,
+    "cipher_words": 35,
+    "holes": 6,
+    "floor_used": false
    }
   ],
   "key_file": [
    "decrypt.py",
    "codes.txt"
-  ]
+  ],
+  "fraction_read_unit": "words"
  }
 }

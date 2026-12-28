@@ -1,0 +1,9 @@
+# SWET Transposition Order 088 (w = 22, even width)
+# Recovered ciphertext-only and verified on Catalogue #11256 (SWET-Latin Nr. 594, 2 July 1921, German)
+# and companion Catalogue #6337 (SWET-RU Nr. 690, 21 July 1921, Russian).
+# Absent from targets/swet1921/pool.tsv, targets/swet1921/catalogue.tsv, and targets/swet1921_latin/orders.tsv.
+# Indicators on #11256: a = b = 088, c = e = 234 (10 x 22 + 14 = 234 digits = 117 dinomes)
+# 0-based column readout order (block k -> column c):
+6 12 18 3 7 8 20 5 21 9 2 16 1 4 19 11 15 17 10 0 14 13
+# 1-based column readout order:
+7 13 19 4 8 9 21 6 22 10 3 17 2 5 20 12 16 18 11 1 15 14

@@ -421,6 +421,15 @@
    "kind": "verification",
    "what": "Jason Yao's open questions ruled on conservatively (NOTES, Maintainer decisions, 20 Dec 2026): 2133 re-read on a 600 dpi render of part 07 PDF p. 7 (second figure 1, not 9: 2133 stands, his 2933 此 not adopted); item 139 checked: it ends with 寒, so 4749 虞 is not confirmed; his 15 docket-based regrades and 6981 電 stay holes. The workable gap is closed.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "reading",
+   "what": "Vincent Johansson with Google Gemini (issue #4568): wire 7156 decoded with the enlarged Hong tables of luzhengxiang1907 and hong7150: 28 of 34 characters (8 before). The docket of p. 5214, not used for the key, has nearly the same words.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -498,6 +507,13 @@
     "date": "2026-12-11",
     "covers": "wires 7143, 7156, 7157 (wires1909/)",
     "note": "Counts reproduced by wires1909/verify.py: 7143 44 of 90, 7156 8 of 34, 7157 25 of 71, Paris 22 of 24 against the Agriculture Ministry quotation (printed p. 5221)."
+   },
+   {
+    "who": "johansson",
+    "role": "solution",
+    "date": "2026-12-28",
+    "covers": "wire 7156 (wires1909/7156/key_2026-12-28/)",
+    "note": "with Google Gemini (issue #4568): the enlarged Hong tables applied to the Berlin telegram, 28 of 34 characters; four more clear/numeric pairs in luzhengxiang1907/johansson_4568/"
    }
   ],
   "texts": [
@@ -535,13 +551,17 @@
    },
    {
     "doc": "wire-7156",
-    "state": "decoded, not read",
+    "state": "read in part",
     "language": "zh",
-    "summary": "The legation asks about attending a meeting. The docket supplies the subject, a dental congress.",
-    "transcription": "wires1909/7156/transcription.tsv",
-    "decryption": "wires1909/7156/decryption.tsv",
-    "reading": "wires1909/7156/reading_zh.md",
-    "translation": "wires1909/7156/translation_en.md",
+    "cipher_words": 34,
+    "holes": 6,
+    "read_share": 0.824,
+    "summary": "Yinchang reports from Berlin that nobody at the legation has studied dentistry, that joining the dental congress should not be difficult, and asks whether a delegate must be sent.",
+    "transcription": "wires1909/7156/key_2026-12-28/transcription.txt",
+    "decryption": "wires1909/7156/key_2026-12-28/decryption.txt",
+    "reading": "wires1909/7156/key_2026-12-28/reading.md",
+    "translation": "wires1909/7156/key_2026-12-28/translation_en.md",
+    "reading_review": {"grade": "B", "by": "PR review of #4568 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Every clause forms and agrees with the clerk's docket (p. 5214), which was not used for the key. Six of 34 characters are holes."},
     "label": "Minister Yinchang to the Foreign Ministry, Berlin 1100, received 6 Jun 1909 (catalogue 7156)"
    },
    {
