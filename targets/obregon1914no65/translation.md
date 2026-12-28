@@ -1,6 +1,6 @@
-# English Translation: Gen. Álvaro Obregón to Venustiano Carranza, no. 65, 16 October 1914
+# English Translation: Gen. Álvaro Obregón to Venustiano Carranza, no. 65, 16 November 1914
 
-> No. 65, Mexico City, 16 October 1914, 10:00 p.m.
+> No. 65, Mexico City [to Córdoba, Veracruz], 16 November 1914 [cipher sheet mistyped "16 Oct 1914"], 10:00 p.m.
 > V. Carranza, First Chief of the Constitutionalist Army in Charge of the Executive Power.
 > Urgent.
 >

@@ -1,10 +1,10 @@
-# Reading: Gen. Álvaro Obregón to Venustiano Carranza, no. 65, 16 October 1914
+# Reading: Gen. Álvaro Obregón to Venustiano Carranza, no. 65, 16 November 1914
 
-**Source:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/315, vol. 3, PDF pp. 155–157 (telegram no. 65, Mexico City, 16 October 1914, 10 p.m.).
+**Source:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/315, vol. 3, PDF pp. 155–157 (telegram no. 65, Mexico City to Córdoba, Veracruz, 16 November 1914, 10 p.m.; the cipher sheet is mistyped `"16 Oct 1914"`, corrected from the contemporary clear decipherment on PDF pp. 153–154, stamped 632–633, dated `"De México, D.F. Nov. 16 de 1914.-"`, neighbouring November telegrams, and *FRUS* 1914 doc. 962).
 
-Clear Spanish on the sheets is printed in roman; deciphered passages are in **bold**; bracketed letters `[…]` mark the six single-token clerk slips relative to the mechanical key output (`repa[r]aciones`, `[c]uarenta`, `obj[et]ivo`, `avan[z]ar`, `tri[n]idad`, `prestigi[o]`).
+Clear Spanish on the cipher sheets is printed in roman; deciphered passages are in **bold**; bracketed letters `[…]` mark the six single-token clerk slips relative to the mechanical key output (`repa[r]aciones`, `[c]uarenta`, `obj[et]ivo`, `avan[z]ar`, `tri[n]idad`, `prestigi[o]`), all six confirmed by the contemporary clear copy on pp. 153–154.
 
-> Núm. 65 México 16 Oct 1914. 1362 W Of 168 66 L2 10pm.
+> Núm. 65 México 16 Oct [i.e. Nov] 1914. 1362 W Of 168 66 L2 10pm.
 > V. Carranza, Primer Jefe del E. C. e. del P. E.
 > Urgente.
 >
