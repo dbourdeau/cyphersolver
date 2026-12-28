@@ -122,6 +122,9 @@ NEW_PLACES = {
     'Empalme': [27.962, -110.813],  # estrada1916
     'Altona': [53.55, 9.935],  # hesse-steen1902
     'Reval': [59.437, 24.754],  # peter1721
+    'Rio Grande City': [26.38, -98.82],  # almaraz1880
+    'Pachuca': [20.101, -98.759],  # valdes1882
+    'Saltillo, Coahuila': [25.423, -101.005],  # ortega1876
     'Guadalajara': [20.66, -103.35],  # villarreal1920
     'Tapachula': [14.905, -92.26],  # zertuche1920
     'Culiacán': [24.809, -107.394],  # zertuche1920
