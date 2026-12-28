@@ -12,7 +12,7 @@
    "route": "Rome -> addressee not settled (del Monte in Sweden or Texeira in Hamburg)",
    "language": "Italian",
    "pages": 1,
-   "read": "read",
+   "read": "read in part",
    "cleartext_in_document": "mostly clear",
    "places": {
     "from": "Rome",
@@ -35,7 +35,7 @@
     "by": "llm from images",
     "source": "Foli@ 3647 (scan of the microfilm), linked, not reproduced",
     "image_quality": "fair",
-    "notes": "Digits transcribed by a Claude sub-agent that did not have the table (frozen before the measurement). No correction. Not checked by a person."
+    "notes": "Digits transcribed by a Claude sub-agent that did not have the table (frozen before the measurement). No correction. Not checked by a person. Second copy of the digits, blind (no key, no repository access), by an AI agent on 28 Dec 2026 (verification/blind_copy_2026-12-28/), collated digit by digit."
    }
   },
   {
@@ -70,7 +70,7 @@
     "by": "llm from images",
     "source": "Foli@ 3647 (scan of the microfilm), linked, not reproduced",
     "image_quality": "fair",
-    "notes": "Digits transcribed by a Claude sub-agent that did not have the table (frozen before the measurement). Run 9 re-read after the measurement by the main agent, who was not blind (9142691 -> 19142691, the alternative the transcriber had noted). Not checked by a person."
+    "notes": "Digits transcribed by a Claude sub-agent that did not have the table (frozen before the measurement). Run 9 re-read after the measurement by the main agent, who was not blind (9142691 -> 19142691, the alternative the transcriber had noted). Not checked by a person. Second copy of the digits, blind (no key, no repository access), by an AI agent on 28 Dec 2026 (verification/blind_copy_2026-12-28/), collated digit by digit."
    }
   },
   {
@@ -105,7 +105,7 @@
     "by": "llm from images",
     "source": "Foli@ 3647 (scan of the microfilm), linked, not reproduced",
     "image_quality": "fair",
-    "notes": "Digits transcribed by a Claude sub-agent that did not have the table (frozen before the measurement). Run 1 re-read after the measurement by the main agent, who was not blind (11 59 11 91 45 -> 11 15 91 19 14 5[9]). Not checked by a person."
+    "notes": "Digits transcribed by a Claude sub-agent that did not have the table (frozen before the measurement). Run 1 re-read after the measurement by the main agent, who was not blind (11 59 11 91 45 -> 11 15 91 19 14 5[9]). Not checked by a person. Second copy of the digits, blind (no key, no repository access), by an AI agent on 28 Dec 2026 (verification/blind_copy_2026-12-28/), collated digit by digit."
    }
   },
   {
@@ -140,7 +140,7 @@
     "by": "llm from images",
     "source": "Foli@ 3647 (scan of the microfilm), linked, not reproduced",
     "image_quality": "fair",
-    "notes": "Digits transcribed by a Claude sub-agent that did not have the table (frozen before the measurement). No correction. Not checked by a person."
+    "notes": "Digits transcribed by a Claude sub-agent that did not have the table (frozen before the measurement). No correction. Not checked by a person. No second copy (not asked for in the blind copy of 28 Dec 2026): one copy only, a disclosed limitation."
    }
   }
  ],
@@ -313,6 +313,12 @@
    "kind": "sibling key",
    "what": "t. 9 views 118-194 (ff. 101-176, letters to del Monte July 1672 - May 1677) looked through on the images for more letters with figures in this table: only the four known (views 128, 131, 149, 151). Views 195-251 not looked at. No fresh material, so no held-out test: nothing frozen, nothing run. Runs and pages for a blind copyist listed in NOTES.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Blind second copy and collation (verification/blind_copy_2026-12-28/: collate.py, COLLATION.md, result_collation.txt). The first copy (dudout/test/RELEVE-AVEUGLE-delmonte.tsv, 1 Dec 2026) was made by Brice Dudout's AI sub-agent without the table; the second, of ff. 110r, 113r, 130v (whole pages, digits ungrouped, clear text) and name-list entries 101-111 and 204-225, by an AI agent with no repository access and no key, from the Foli@ IIIF images. Digit strings compared run by run, then mapped onto the groups of the first parse: 22 runs, 388 digits; 361 the same and undoubted, 3 differ, 24 the same but doubted in one copy or both; no extra digit in the blind copy. Rule (as servin1923, trevino1878): a word is sure only if both copies agree on every digit and neither doubts one. 12 words became holes: f. 110 28 -> 21 of 28, f. 113 13 -> 9 of 16, f. 130v 7 -> 6 of 8 (still read by the short-text floor), f. 133 13 of 18 (one copy, not collated); all four 61 -> 49 of 70 (0.700). Neither post-measurement correction is supported ({mele}: the blind copy reads 9142691 after a clear 'portarli'; {temer}: 11591191 45, no third 1): both stay probable. Name list: 106 and 111 agree, nothing between 106 and 111 in either copy; 221 read '[..]rlanda' by the blind copy (stays probable at most). Tier: 0.700 < 0.80 and f. 113 0.563 < 0.60 with workable gaps: status in progress, the write-up (page and ledger rows) withdrawn as for trevino1878, catalogue entry 1172 restored. Key unchanged.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -323,10 +329,10 @@
   "contribution": [
    "transcription"
   ],
-  "fraction_read": 0.871,
+  "fraction_read": 0.7,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "dudout/reading_1672.md: 61 sure of 70 cipher words (7 probable, 2 unresolved); 0.971 with the probable words. Recounted 27 Dec 2026 by the strict word rule (README Conventions, 19 Nov 2026: probable and unresolved words are holes): 61 of 70 stands; by letter f. 110 28/28 (read), f. 113 13/16, f. 130v 7/8 (read under the short-text floor, 1 hole of 8), f. 133 13/18. Second round (27 Dec 2026): name 221 moved from unresolved to probable (Hollanda) after a look at the table image and the clear text; 61 sure, 8 probable, 1 unresolved of 70; f. 113 13/16 (3 probable).",
+  "fraction_read_source": "dudout/reading_1672.md: 61 sure of 70 cipher words (7 probable, 2 unresolved); 0.971 with the probable words. Recounted 27 Dec 2026 by the strict word rule (README Conventions, 19 Nov 2026: probable and unresolved words are holes): 61 of 70 stands; by letter f. 110 28/28 (read), f. 113 13/16, f. 130v 7/8 (read under the short-text floor, 1 hole of 8), f. 133 13/18. Second round (27 Dec 2026): name 221 moved from unresolved to probable (Hollanda) after a look at the table image and the clear text; 61 sure, 8 probable, 1 unresolved of 70; f. 113 13/16 (3 probable). Blind second copy (28 Dec 2026, verification/blind_copy_2026-12-28/COLLATION.md): an AI agent with no repository access and no key copied ff. 110r, 113r and 130v; by the two-copy rule (a word is sure only if both copies agree on every digit of its groups and neither doubts one) 12 words became holes: 49 sure of 70 (0.700); by letter f. 110 21/28, f. 113 9/16, f. 130v 6/8 (read under the short-text floor, 2 holes of 8), f. 133 13/18 (one copy, not collated).",
   "verification": [
    "key confirms",
    "historical consistency"
@@ -348,11 +354,11 @@
     "reading": "dudout/reading_1672.md",
     "translation": "dudout/translation_1672_en.md",
     "language": "it",
-    "state": "read",
-    "read_share": 1.0,
+    "state": "read in part",
+    "read_share": 0.75,
     "summary": "Christina's jewels are to be handed to the internuncio at Brussels, safer there if Flanders is disturbed, and the prelate will bring them to her in Rome; Texeira; the visit of the French ambassador, whom the cardinal will not visit without being given the hand.",
     "cipher_words": 28,
-    "holes": 0,
+    "holes": 7,
     "reading_review": {
      "grade": "B",
      "by": "PR review of #2479 (AI agent, for the maintainers); not a person",
@@ -370,10 +376,10 @@
     "translation": "dudout/translation_1672_en.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.813,
+    "read_share": 0.562,
     "summary": "Earlier version of the same order: the jewels to Antwerp, fear for Flanders, to be handed to the internuncio at Brussels in a casket and brought to Rome by a prelate who, as a public ecclesiastical minister, will carry them safely.",
     "cipher_words": 16,
-    "holes": 3,
+    "holes": 7,
     "reading_review": {
      "grade": "B",
      "by": "PR review of #2479 (AI agent, for the maintainers); not a person",
@@ -391,10 +397,10 @@
     "translation": "dudout/translation_1672_en.md",
     "language": "it",
     "state": "read",
-    "read_share": 0.875,
+    "read_share": 0.75,
     "summary": "Give the friends hope and the enemies fear, while telling the friends that she cannot come without the exercise of her religion.",
     "cipher_words": 8,
-    "holes": 1,
+    "holes": 2,
     "reading_review": {
      "grade": "B",
      "by": "PR review of #2479 (AI agent, for the maintainers); not a person",
@@ -438,7 +444,7 @@
   ],
   "gaps": [
    {
-    "item": "Nomenclator 221 (f. 113 run 3), probable {Hollanda} since the second round of 27 Dec 2026: on the table image (t. 10 f. 259r, Foli@ 3634 view 260) the entry reads '[..]landa', the first letters in the gutter of the microfilm; the place in the list (220 Hamburgo < 221 < 225 Imperio) and the clear text ('alle quali si è ridotta l'[221]', in a letter of 16 July 1672 that names Amsterdam) point to Hollanda. 212 also reads '[.]olanda', out of order; not explained. The original volume might show the first letters",
+    "item": "Nomenclator 221 (f. 113 run 3), probable {Hollanda} since the second round of 27 Dec 2026: on the table image (t. 10 f. 259r, Foli@ 3634 view 260) the entry reads '[..]landa', the first letters in the gutter of the microfilm; the place in the list (220 Hamburgo < 221 < 225 Imperio) and the clear text ('alle quali si è ridotta l'[221]', in a letter of 16 July 1672 that names Amsterdam) point to Hollanda. 212 also reads '[.]olanda', out of order; not explained. The original volume might show the first letters. The blind second copy of 28 Dec 2026 reads the entry '[..]rlanda' (r before -landa), which does not support the l; stays probable at most",
     "blocker": "needs-physical-access"
    },
    {
@@ -446,7 +452,7 @@
     "blocker": "no-key-material"
    },
    {
-    "item": "Two digit corrections made after the measurement by the main agent, who was not blind (f. 113 run 9 'mele', f. 130v run 1 'temer'); no second blind reading. The images are reachable since the second round of 27 Dec 2026, but the agent of that pass knew the reading and did not look at these runs; NOTES lists the runs and positions for a blind copyist. Both corrections rest on signs the blind transcriber flagged (the sign before 9142691; for temer, a vertical stroke before 1159, not counted, and a last digit '5 or 9' in the binding)",
+    "item": "Two digit corrections made after the measurement by the main agent, who was not blind (f. 113 run 9 'mele', f. 130v run 1 'temer'). The blind second copy of 28 Dec 2026 (no key) supports neither: it reads 9142691 after a clear 'portarli' (no 1 for 19 14 26 91) and 11591191 45 on f. 130v (no third 1, no 9 in the binding). Both stay probable; a person reading f. 113 run 9 and f. 130v lines 3-4 on the images, or the original for the gutter, would settle them",
     "blocker": "workable"
    },
    {
@@ -454,8 +460,18 @@
     "blocker": "illegible"
    },
    {
-    "item": "Clear text of ff. 110, 113 and 130v not transcribed in full (f. 133 transcribed from view 151 in the second round of 27 Dec 2026, by an agent that knew the reading); one blind transcription of the digits only (with the review agent's comparison of f. 110 runs 1-8 and Brice Dudout's check of f. 113 run 4); no person has read the reading",
+    "item": "Clear text of ff. 110r, 113r and 130v transcribed in full only in the blind second copy of 28 Dec 2026, not yet carried into the reading; f. 133 transcribed from view 151 in the second round, by an agent that knew the reading. Two blind copies of the digits of ff. 110, 113 and 130v, one of f. 133; no person has read the reading",
     "blocker": "workable"
+   },
+   {
+    "item": "12 words of ff. 110, 113 and 130v where the two copies of the digits differ or either doubts a digit (blind second copy of 28 Dec 2026): f. 110 consegnate, di, Bruxelles, visita, lui, la, mano; f. 113 Anversa, all'Internunzio, di, e; f. 130v et",
+    "blocker": "workable",
+    "detail": "A third blind copy of the 27 digits (3 that differ, 24 doubted; verification/blind_copy_2026-12-28/COLLATION.md), made without the key, the decodes or the readings, or a person reading them on the Foli@ images (t. 9 views 128, 131, 149), would settle them; nothing outside the images is needed. Not to be settled by a look made with the decode in view."
+   },
+   {
+    "item": "f. 133 (18 cipher words, 13 sure) has one copy of the digits only; no blind second copy was asked for on 28 Dec 2026",
+    "blocker": "workable",
+    "detail": "Not a hole: README Conventions have no two-copy rule; as on trevino1878 and seggerde1540 it is applied only where a second copy exists. A blind copy of t. 9 view 151 would bring f. 133 under the rule."
    }
   ],
   "key_evidence": "The key is a table of the time kept in the same collection (H 258 t. 10 f. 261r, with the alphabetical nomenclator f. 259r), transcribed from the table alone and not fitted to these letters; every nomenclator code in the letters is followed by a null from the table's own null set (3, 80-82, 84-88). The pre-registered lexical test on the blind transcription failed on its level (0.505 < 0.567) and passed on its margin (+0.31 over 200 permuted tables)."

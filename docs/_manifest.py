@@ -2149,11 +2149,6 @@ PAGES = [
          blurb='Four letters of the Dutch envoy to the dukes of Brunswick, partly in a cipher that swaps five pairs of letters. On 3 July 1672 the Count of Waldeck offers to raise troops in Germany and warns that the enemy may attack the great towns over the ice. 254 of 294 cipher words; the swaps were recognised from a second copy deciphered at the time, and a solver finds them from the letters alone. Contributed by Andrew Beling.',
          quote='&ldquo;ende de groote steden over ijs t&rsquo;attacqueren&rdquo;',
          rights='Nationaal Archief, The Hague, 3.01.17 inv. 1624 (crop on the page); transcription, key, reading and translation by Andrew Beling, with AI agents (PR #3054)'),
-    dict(slug='delmonte1672', label='Christina to del Monte and Texeira 1672', year='16 July &ndash; 8 October 1672', footer_date='December 2026', y=1672.6, place='Rome &rarr; del Monte or Texeira', st='partial', stt='known key applied &middot; partial',
-         title='Queen Christina to the marquis del Monte and Texeira, 1672: four letters with cipher runs',
-         blurb='Four letters of Queen Christina from Rome, July to October 1672 (Montpellier, H 258 t. 9; catalogue 1172), in clear Italian with 29 short cipher runs. Brice Dudout, with Claude agents, matched them to the period table and name list kept in the same collection (t. 10 ff. 261r and 259r) and had the digits transcribed blind: 61 of 70 cipher words sure. The jewels are to go to the internuncio at Brussels in case of disturbances in Flanders; the French ambassador&rsquo;s visit; the Catholic religion and the Catholic princes. The pre-registered word-coverage test failed (0.505 against 0.567), and the target stays open.',
-         quote='&ldquo;consegnate all&rsquo;Internunzio di Bruxelles &hellip; in caso di turbolenze nella Fiandra&rdquo;',
-         rights='BU historique de m&eacute;decine, Universit&eacute; de Montpellier, H 258, via Foli@ (linked, not reproduced); table, blind transcription and reading by Brice Dudout with Claude agents'),
     dict(slug='reyes1901', footer_date='December 2026', label='Reyes to Mendoza, Ter&aacute;n and Mart&iacute;nez 1901', year='February&ndash;April 1901', y=1901.23, place='Mexico City &harr; Monterrey', st='partial', stt='keys matched from other letters &middot; partial',
          title='Bernardo Reyes, Mendoza, Ter&aacute;n and Mart&iacute;nez, February to April 1901',
          blurb='The Minister of War has the opposition in Nuevo Le&oacute;n watched and writes the names in numbers. Four letters and a telegram from the mayor of Monterrey, three keys, 14 of 23 cipher words. Naranjo is sure in each of the letters; Zuazua, Trevi&ntilde;o and Garza Ayala need worn figures. The telegram, from Mart&iacute;nez to Reyes, is in the third key: 10 of 15 words. Contributed by Brice Dudout and Tarruck Wheeler.',
@@ -8365,7 +8360,6 @@ IMAGES['salmen1901'] = None
 IMAGES['saldanha1815'] = None
 IMAGES['salmen1902'] = None
 IMAGES['schnaitheim1902'] = None
-IMAGES['delmonte1672'] = None
 IMAGES['tangmi1916'] = None
 IMAGES['riga1709'] = None
 IMAGES['lewenhaupt1707'] = None

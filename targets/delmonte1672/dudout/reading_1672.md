@@ -9,25 +9,27 @@ them is given only as far as our transcriber noted it (the words before and afte
 not a full transcription of the letters. `…` marks clear text we did not transcribe.
 
 Marks: **bold** = cipher, read with the period table of t. 10 f. 261r and the nomenclator of f. 259r; `{…}` probable;
-`‹…›` unresolved; *italic* = clear in the letter. No word is restored by sense alone.
+`‹…›` unresolved; `[?…]` = a word whose digits the two copies read differently, or that either copy doubts
+(collation with the blind second copy of 28 Dec 2026, `verification/blind_copy_2026-12-28/COLLATION.md`; f. 133 has
+one copy only); *italic* = clear in the letter. No word is restored by sense alone.
 
 ## f. 110, 6 August 1672 (view 128)
 
-*… in ordine* **alle gioie** *per magg. sicurezza …* *fossero* **consegnate all'Internunzio di Bruxelles** *nelle mani
+*… in ordine* **alle gioie** *per magg. sicurezza …* *fossero* **[?consegnate] all'Internunzio [?di] [?Bruxelles]** *nelle mani
 del quale sariano* **state più sicure** *in caso di* **turbolenze nella Fiandra** *… et il med.°* **prelato** *potrà poi*
 **recarmele** *nel suo ritorno à Roma … se sarà aggiustato* **il Texeira** *come … questo fastidio* **di portarmele**
-*come vi haveo ordinato. … Intorno* **alla visita dell'Ambasciatore di Francia** *il sig. card. … presa di non*
-**visitarlo** *senza ricever* **da lui la mano** *e intieramente …*
+*come vi haveo ordinato. … Intorno* **alla [?visita] dell'Ambasciatore di Francia** *il sig. card. … presa di non*
+**visitarlo** *senza ricever* **da [?lui] [?la] [?mano]** *e intieramente …*
 
 ## f. 113, copy of the letter of 16 July 1672 (view 131)
 
-*… (tras)portarle* **in Anversa** *non posso … temere* **che la Fiandra** *ancora … ridotta* **l'{Hollanda}** *io vorrei …
-consegnarle* **all'Internunzio di Bru{xe}lles** *in un scrignetto … di quelle di* **e prelato** *che esser un* **ministro**
-*publico* **ecclesiastico** *sarà … nel suo ritorno* **a Roma** *portarsi … portar***{mele}** *con ogni sicurezza …*
+*… (tras)portarle* **in [?Anversa]** *non posso … temere* **che la Fiandra** *ancora … ridotta* **l'{Hollanda}** *io vorrei …
+consegnarle* **[?all'Internunzio] [?di] Bru{xe}lles** *in un scrignetto (blind copy: cofanetto) … di quelle di* **[?e] prelato** *che esser un* **ministro**
+*publico* **ecclesiastico** *sarà … nel suo ritorno* **a Roma** *portarsi (blind copy: portarli) … portar***{mele}** *con ogni sicurezza …*
 
 ## f. 130v, October 1672 (view 149)
 
-*… di farla sperare* **agli amici et {temer} alli nemici** *mostrando però con* **gli amici** *ch'io non ci posso venir
+*… di farla sperare* **agli amici [?et] {temer} alli nemici** *mostrando però con* **gli amici** *ch'io non ci posso venir
 senza che mi si dia l'esercizio della relig[ione] …*
 
 ## f. 133, 8 October 1672 (view 151)
@@ -47,24 +49,32 @@ readings of the hand). The clear word after run 7 is *per impedire*, so the stra
 
 ## Count (cipher words only; a word partly in clear, like *portar***{mele}**, counts once)
 
-| letter | cipher words | sure | probable | unresolved | sure share |
-|---|---|---|---|---|---|
-| f. 110, 6 Aug | 28 | 28 | 0 | 0 | 1.000 |
-| f. 113, copy of 16 Jul | 16 | 13 | 3 | 0 | 0.813 |
-| f. 130v, Oct | 8 | 7 | 1 | 0 | 0.875 |
-| f. 133, 8 Oct | 18 | 13 | 4 | 1 | 0.722 |
-| **all four** | **70** | **61** | **8** | **1** | **0.871** |
+| letter | cipher words | sure | two copies differ or doubt | probable | unresolved | sure share |
+|---|---|---|---|---|---|---|
+| f. 110, 6 Aug | 28 | 21 | 7 | 0 | 0 | 0.750 |
+| f. 113, copy of 16 Jul | 16 | 9 | 4 | 3 | 0 | 0.563 |
+| f. 130v, Oct | 8 | 6 | 1 | 1 | 0 | 0.750 |
+| f. 133, 8 Oct (one copy) | 18 | 13 | - | 4 | 1 | 0.722 |
+| **all four** | **70** | **49** | **12** | **8** | **1** | **0.700** |
 
-With the probable words: 69 of 70 (0.986; 68 of 70 before name 221 was read as probable on 24 Dec 2026, second round). 380 characters are deciphered (467 digits).
+Since the collation with the blind second copy of 28 Dec 2026 (`verification/blind_copy_2026-12-28/COLLATION.md`):
+61 of 70 (0.871) before it. A word is sure only if both copies agree on every digit of its groups and neither doubts
+one; 12 words became holes (`[?…]` above). The blind copy agrees with neither correction made after the measurement,
+so {mele} and {temer} stay probable. f. 133 has one copy only (not collated), a disclosed limitation.
+
+With the probable words, and the 12 words of the collation as the first copy reads them: 69 of 70 (0.986; 68 of 70
+before name 221 was read as probable on 24 Dec 2026, second round). 380 characters are deciphered (467 digits).
 
 ## The 8 probable words and the 1 unresolved word
 
+The 12 words that the collation of 28 Dec 2026 made holes are listed in `verification/blind_copy_2026-12-28/COLLATION.md` (section Words).
+
 | where | word | why it is not sure |
 |---|---|---|
-| f. 113 run 3 | `l'{Hollanda}` | Nomenclator 221. On the table image (t. 10 f. 259r, Foli@ 3634 view 260, looked at on 24 Dec 2026, second round, by an agent that knew the reading) the entry reads "[..]landa", its first letters in the gutter of the microfilm; the stroke before "landa" may be an l. Its place (220 Hamburgo, 221, 224, 225 Imperio) fits Hollanda, and so does the clear text, now read on view 131: "come è da temere che la Fiandra ancora possa ridursi alle istesse estremità alle quali si è ridotta l'[221]", in a letter of 16 July 1672 that opens by saying the jewels would have been safer "in Amsterdam" (the French invasion of the Dutch Republic, June-July 1672). 212 also reads "[.]olanda" on the image, out of alphabetical order between 211 Governo and 217 Guerra, with a struck entry under it. Counted probable: the first letters are not seen. |
-| f. 113 run 4 | `Bru{xe}lles` | The copy has 55 47 (ne, s): "Brunesles". Another letter, no. 87 of 6 August (f. 110), which uses the same formula, has 71 91 (x, e) at the same place. A slip of the copyist; see the NOTES.md entry of 19 Dec 2026 under "Transcription doubts" (55 47, f. 113, run 4). |
-| f. 113 run 9 | `portar{mele}` | The blind transcriber read 9142691 and took the first sign for the final i of a clear "portari", and noted that if that sign is a 1, the run is 19142691. Read 19 14 26 91 = m e l e. The change was made after the measurement by the main agent, who was not blind (see NOTES.md). |
-| f. 130v run 1 | `{temer}` | The blind transcription gives 11 59 11 91 45 (et r et e la) here. The main agent, who was not blind, re-read the image after the measurement as 11 15 91 19 14 5[9] (et t e m e r), the last digit in the binding. "agli amici et temer alli nemici" is the sense; the digits are not settled by a second blind reading. |
+| f. 113 run 3 | `l'{Hollanda}` | Nomenclator 221. On the table image (t. 10 f. 259r, Foli@ 3634 view 260, looked at on 24 Dec 2026, second round, by an agent that knew the reading) the entry reads "[..]landa", its first letters in the gutter of the microfilm; the stroke before "landa" may be an l. Its place (220 Hamburgo, 221, 224, 225 Imperio) fits Hollanda, and so does the clear text, now read on view 131: "come è da temere che la Fiandra ancora possa ridursi alle istesse estremità alle quali si è ridotta l'[221]", in a letter of 16 July 1672 that opens by saying the jewels would have been safer "in Amsterdam" (the French invasion of the Dutch Republic, June-July 1672). 212 also reads "[.]olanda" on the image, out of alphabetical order between 211 Governo and 217 Guerra, with a struck entry under it. Counted probable: the first letters are not seen. The blind second copy of 28 Dec 2026 reads the entry "[..]rlanda" (r before -landa), which does not support the l; it stays probable at most. |
+| f. 113 run 4 | `Bru{xe}lles` | The copy has 55 47 (ne, s): "Brunesles". Another letter, no. 87 of 6 August (f. 110), which uses the same formula, has 71 91 (x, e) at the same place. A slip of the copyist; see the NOTES.md entry of 19 Dec 2026 under "Transcription doubts" (55 47, f. 113, run 4). The blind second copy of 28 Dec 2026 reads 5 6 4 7 here, and doubts the 5. |
+| f. 113 run 9 | `portar{mele}` | The blind transcriber read 9142691 and took the first sign for the final i of a clear "portari", and noted that if that sign is a 1, the run is 19142691. Read 19 14 26 91 = m e l e. The change was made after the measurement by the main agent, who was not blind (see NOTES.md). The blind second copy of 28 Dec 2026 (an agent with no key) reads the clear word *portarli* and the digits 9142691, with no 1 before them: it does not support the correction. |
+| f. 130v run 1 | `{temer}` | The blind transcription gives 11 59 11 91 45 (et r et e la) here. The main agent, who was not blind, re-read the image after the measurement as 11 15 91 19 14 5[9] (et t e m e r), the last digit in the binding. "agli amici et temer alli nemici" is the sense; the digits are not settled by a second blind reading. The blind second copy of 28 Dec 2026 reads the same final digits as the first copy (11591191 45, doubting the first 1 and digits lost at the gutter), with no third 1 before 1159: it does not support the correction. |
 | f. 133 runs 1 and 4 | `{Religione Cattolica}` (twice, 2 words each) | Nomenclator 420. On f. 259r the third digit is under an ink blot: 420 is read from the alphabetical place, 424 is possible. In run 1 the transcription 094542082 is read 09 45 420 82 (della + 420 + null 82). |
 | f. 133 run 7 | `‹de›` | 07 = de and 88 = null are sure values, but "con Francia amici de" does not build a sentence with the clear text we have. Tried 24 Dec 2026, second round: (1) the run is the only place where a name is not followed by a null (`tools/null_rule.py`); the one parse of these digits that keeps the rule, 04 202 81 11 107 88, gives a name 107, but the table image (view 260) has no entry between 106 Amb.re di Francia and 111 Amici, so that parse is rejected. (2) The image of f. 133 (view 151) shows the digits as transcribed, 0 4 2 0 2 8 1 1 1 1 0 7 8 8 (looked at by an agent that knew the reading). (3) The clear text is now transcribed: the run is followed by "per impedire tutti li pregiuditij", so de joins nothing. The likeliest account is a slip of the writer, 07 for the null 87 that follows 111 in run 5 ("04 20 111 87"); it is not counted as read. |
 
