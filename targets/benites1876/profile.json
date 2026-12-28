@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "13028",
-   "read": "read",
+   "read": "read in part",
    "shelfmark": "Archivo Historico de la Secretaria de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11632, PDF pp. 25-26 (f. 22)",
    "year": 1876,
    "date": "1876-10-03",
@@ -25,15 +25,15 @@
     "source": "Solved directly from the ciphertext."
    },
    "length": {
-    "tokens": 521,
-    "distinct": 26,
+    "tokens": 519,
+    "distinct": 33,
     "unit": "symbols",
     "measured": true,
     "file": "transcription.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Directly transcribed at 350 DPI from Memorica Mexico scan of AHSEDENA XI/481.4/11632, PDF pp. 25-26.",
+    "source": "Directly transcribed letter-by-letter at 350 DPI from Memorica Mexico scan of AHSEDENA XI/481.4/11632, PDF pp. 25-26, preserving all receiving-sheet slips.",
     "image_quality": "good"
    }
   }
@@ -42,9 +42,9 @@
   "types": [
    "monoalphabetic"
   ],
-  "summary": "1-to-1 monoalphabetic substitution (Clave del Sr. Presidente) mixing 22 lowercase letters and Arabic digits, with no word divisions.",
+  "summary": "1-to-1 monoalphabetic substitution (Clave del Sr. Presidente) mixing 22 lowercase letters and Arabic digits (plus 11 unmapped symbols occurring as receiving-sheet slips), with no word divisions.",
   "symbol_kind": "digits and letters",
-  "distinct_symbols": 26,
+  "distinct_symbols": 22,
   "diacritics": {
    "used": false
   },
@@ -62,16 +62,16 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
+   "exists": "unpublished",
+   "found": "after reading",
    "used": false,
-   "where": "Checked catalogue.json, DECODE, Cryptiana, Narvaez (2015), and AHSEDENA XI/481.4/11632 pp. 25-26 (no contemporary translation on sheets). The project hunt lane (21/digital, 21 Dec 2026) recorded a draft excerpt in catalogue.json without writing up a target package."
+   "where": "Project hunt lane (D. Bourdeau, 21 Dec 2026, catalogue.json #13028 vetting.key_held) noted this key prior to this independent re-solution and full write-up."
   },
   "inputs": [
    "images"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival transcription, key recovery, and verification; AI collaborator (Gemini) downloaded AHSEDENA XI/481.4/11632 from Memorica Mexico, transcribed pp. 25-26 at 350 DPI, recovered the 22-entry key, and ran mechanical replay and 5,000-trial permutation controls.",
+  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival transcription, key recovery, and verification; AI collaborator (Gemini) downloaded AHSEDENA XI/481.4/11632 from Memorica Mexico, transcribed pp. 25-26 strictly letter-by-letter at 350 DPI, recovered the 22-entry key, and ran mechanical replay and 5,000-trial permutation controls.",
   "models": [
    "Gemini"
   ],
@@ -81,7 +81,7 @@
    "targets/benites1876/replay.py",
    "targets/benites1876/control.py"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-28",
   "last_date": "2026-12-28"
  },
@@ -99,7 +99,13 @@
     "repeat/pattern analysis",
     "crib testing"
    ],
-   "what": "Recovered all 22 letter/digit mappings of the Clave del Sr. Presidente directly from the 515-token Spanish ciphertext on PDF pp. 25-26.",
+   "what": "Recovered all 22 letter/digit mappings of the Clave del Sr. Presidente directly from the Spanish ciphertext on PDF pp. 25-26, independent of D. Bourdeau's 21 Dec 2026 hunt-lane key.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Re-read all 32 lines on pp. 25-26 strictly letter-by-letter without key bias, restoring all telegraph/clerk slips and bracketing every corrected letter in reading.md.",
    "result": "worked"
   },
   {
@@ -108,16 +114,16 @@
    "technique": [
     "statistical test"
    ],
-   "what": "Verified mechanical replay (docs/_replay.py, 0 unmarked diffs) and 5,000-trial Spanish trigram permutation control (Z = +24.02, 0/5000).",
+   "what": "Verified mechanical replay (docs/_replay.py, 87/124 words exact = 70.2%, 460/499 mapped units exact = 92.2%, 0.0% unmarked) and 5,000-trial Spanish trigram permutation control (Z = +20.56, 0/5000).",
    "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
-  "first_break": true,
+  "first_break": false,
   "method": "key recovered from ciphertext-only",
-  "method_basis": "All 22 symbols of the Clave del Sr. Presidente recovered from the 2-sheet ciphertext (521 tokens); 5,000-trial Spanish trigram permutation control Z = +24.02 (0/5000).",
+  "method_basis": "All 22 symbols of the Clave del Sr. Presidente recovered from the 2-sheet ciphertext (519 tokens, 499 mapped); 5,000-trial Spanish trigram permutation control Z = +20.56 (0/5000); receiving-sheet slips leave 87/124 cipher words exact (70.2%).",
   "key_file": "key.tsv",
   "contribution": [
    "transcription",
@@ -126,21 +132,21 @@
   "credits": [
    {
     "who": "bourdeau",
-    "role": "new cipher",
+    "role": "prior solution",
     "date": "2026-12-21",
-    "note": "Catalogue entry 13028 and hunt-lane screening (21/digital, 21 Dec 2026)"
+    "note": "Catalogue entry 13028 (vetting.key_held): noted key on 21 Dec 2026"
    },
    {
     "who": "agp1p7",
     "role": "solution",
     "date": "2026-12-28",
-    "note": "Full 32-line transcription of AHSEDENA XI/481.4/11632 pp. 25-26, 22-entry key table, Spanish reading, English translation, mechanical replay, and 5,000-trial control, with Gemini"
+    "note": "Independent re-solution, letter-by-letter 32-line transcription of AHSEDENA XI/481.4/11632 pp. 25-26, 22-entry key table, bracketed Spanish reading, English translation, mechanical replay, and 5,000-trial control, with Gemini"
    }
   ],
-  "fraction_read": 0.96,
+  "fraction_read": 0.702,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "120 of 125 words of the reading match the key output verbatim (96.0%), 4 marked, 0 unmarked, 1 unread (docs/_replay.py).",
+  "fraction_read_source": "87 of 124 cipher words match the key output verbatim (70.2%), 37 marked, 0 unmarked, 0 unread (docs/_replay.py); 460/499 mapped units exact (92.2%).",
   "verification": [
    "key confirms",
    "statistical test",
@@ -150,37 +156,45 @@
    "date": "2026-12-28",
    "model": "5,000-trial Spanish character-trigram permutation control (control.py)",
    "file": "decryption.txt",
-   "tokens": 517,
+   "tokens": 499,
    "types": 22,
-   "tokens_per_type": 23.5,
-   "score": -8.8573,
+   "tokens_per_type": 22.68,
+   "score": -9.0397,
    "nulls": {
     "permutation": {
      "n": 5000,
-     "mean": -9.807,
-     "sd": 0.0395,
-     "max": -9.5347,
-     "z": 24.02,
+     "mean": -9.8072,
+     "sd": 0.0373,
+     "max": -9.5359,
+     "z": 20.56,
      "p": 0.0
     }
    },
    "verdict": "pass",
-   "notes": "5,000 random permutations of the 22 values in key.tsv on #13028 (517 mapped tokens): Z = +24.02, 0/5000."
+   "notes": "5,000 random permutations of the 22 values in key.tsv on #13028 (499 mapped tokens): Z = +20.56, 0/5000."
   },
-  "key_evidence": "Decodes 32 lines cleanly into the 3 Oct 1876 Monterrey dispatch on federal troops lacking funds, rebel marauding to San Francisco de Apodaca, and daily forage costs exceeding 100 pesos.",
+  "gaps": [
+   {
+    "item": "L11-L12 garbled clause after 'el diario' and L14-L15 four unmapped tokens before 'merodean', plus 35 words with receiving-sheet slips",
+    "blocker": "illegible",
+    "detail": "Telegraph/clerk slips on the sole surviving receiving copy leave 87/124 cipher words exact (70.2%) and 37 words marked."
+   }
+  ],
+  "key_evidence": "Decodes 32 lines into the 3 Oct 1876 Monterrey dispatch on federal troops lacking funds, rebel marauding to San Francisco de Apodaca, and daily forage costs exceeding 100 pesos.",
   "provenance": "contributed",
   "texts": [
    {
     "doc": "13028",
     "label": "Catalogue 13028 · 1876-10-03 · Benites y Pinillos & Narciso Davila (Monterrey) -> Minister of War (Mexico City)",
-    "state": "read",
+    "state": "read in part",
     "language": "es",
-    "transcription": [
-     "transcription.txt"
-    ],
+    "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
+    "cipher_words": 124,
+    "holes": 37,
+    "read_share": 0.702,
     "summary": "Jesus Ma. Benites y Pinillos and Narciso Davila warn the Minister of War from Monterrey on 3 October 1876 that federal forces cannot move for lack of money, rebel bands are marauding up to San Francisco de Apodaca, and the capital is paying over 100 pesos daily in forage."
    }
   ]
