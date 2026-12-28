@@ -4103,6 +4103,14 @@
    "note": "Recovered from R7526 and transferred to eight other Potocka letters."
   },
   {
+   "id": "k-siena7",
+   "label": "Siena, key of Concistoro 2308 no. 7",
+   "kind": "rebuilt here",
+   "by": "cyphersolver",
+   "year": 1456,
+   "note": "Homophonic, 47 signs with nulls, recovered from the letter's own ciphertext and the clear words around it; year inferred from the content. None of the filed keys of fasc. 1 fits."
+  },
+  {
    "id": "k-siena25",
    "label": "Siena, key of Concistoro 2308 no. 25",
    "kind": "rebuilt here",
@@ -13760,6 +13768,12 @@
    "note": "R7526, then eight letters"
   },
   {
+   "key": "k-siena7",
+   "target": "siena7",
+   "how": "rebuilt from",
+   "note": "ciphertext-only; read in part"
+  },
+  {
    "key": "k-siena25",
    "target": "siena25",
    "how": "rebuilt from",
@@ -19589,6 +19603,10 @@
   },
   {
    "source": "s-cyphersolver",
+   "key": "k-siena7"
+  },
+  {
+   "source": "s-cyphersolver",
    "key": "k-siena25"
   },
   {
@@ -21627,7 +21645,6 @@
   "dubellay1528": "read from Bourrilly and de Vaissière's printed text (1905); their key is not printed and Lasry's (2022) was not applied here",
   "federico1497": "read from Ivan Parisi's printed decipherment (2020); Escrivà's key (Parisi 2004) was not applied here",
   "esp318no93": "not solved: no key identified for no. 93; Escrivà no. 1, the Cifra general and no. 94's key excluded, the Gran cifra not obtained",
-  "siena7": "not solved: no filed key fits (R4750 and five others contradict the letter's own gloss) and none was rebuilt; the gloss gives nine values",
   "siena19": "not solved: no filed key fits and none was rebuilt; too short without one",
   "siena21": "not solved: no filed key fits and none was rebuilt; too short without one",
   "segur1583": "not solved: no key fits f. 143 and none was rebuilt (58 tokens, too short)",
@@ -22854,7 +22871,7 @@
   {
    "key": "k-siena-fasc1",
    "target": "siena7",
-   "note": "Filed keys of fasc. 1 (R4746–R4789) compared; the Milan embassy key R4750 and R4753, R4754, R4756, R4757, R4762 tested sign by sign against the letter's gloss: no fit"
+   "note": "All the filed alphabets of fasc. 1 compared enlarged with the full key, 28 Dec 2026 (R4755, R4771 and R4786 only small): none is this key"
   },
   {
    "key": "k-siena-fasc1",
@@ -22869,7 +22886,7 @@
   {
    "key": "k-siena8",
    "target": "siena7",
-   "note": "the no. 8 key compared: different (7 = d, + = c, 2 = a there; the no. 7 gloss has 7 = l, + = o, 2 = e)"
+   "note": "the no. 8 key compared: different (7 = d, + = c, 2 = a there; no. 7 has 7 with a cross = s, + = g, 2 = o)"
   },
   {
    "key": "k-siena-fasc1",
