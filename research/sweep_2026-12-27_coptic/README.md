@@ -20,6 +20,9 @@ Work that became a target is written up in its own folder; this file records the
 | `bodlmarshallor23` | Oxford, Marshall Or. 23 f. 80v, a note of 1293 already read in print | how its last six letters give the year: they are numerals to be added, 1009 of the Martyrs |
 | `vindobht3` | Vienna G. HT 3, wooden tablet of the 4th-5th c. with Greek letters (not Coptic) | not solved, in progress |
 | `berlino228` | Berlin, Ms. or. oct. 228 f. 12r, two lines of Arabic figures in a Bohairic hymn book | not deciphered; tested, in progress |
+| `nubiannames` | The 24 secret numbers of Dongola (vault of Archbishop Georgios, d. 1113), Qasr Ibrim and Esna; each is the sum of the letters of a holy name | read in part: 11 of 24 have a name, eight of them read in print before; new and plausible, not proved: Paramyra and Sourouthion |
+| `bnfarabe63` | Paris, BnF Arabe 63, an Arabic New Testament of 1340, "copie anonyme" | the copyist's name in invented signs, seventeen times: Ahmad ibn Ali al-Shatturi (418 of 431 signs) |
+| `bnfarabe44` | Paris, BnF Arabe 44 f. 182r, an Arabic Psalter of 1635, "copie anonyme" | five lines in invented signs, read in full: the copyist is Irmiya |
 
 ## How the search was done
 
@@ -65,13 +68,21 @@ Work that became a target is written up in its own folder; this file records the
    - Vat. copt. 65 f. 23v: a key, the Arabic alphabet with an invented sign for each letter; no text in these signs on ff. 1-29 and 95-120.
    - Bodleian Greaves 40 f. 2v: one line of ringed signs over an Arabic remedy, probably magical signs.
 
+13. **Arabic books of Egyptian Christians, Paris** (BnF, Arabe). The first and last pages and the ends of sections, by a helper agent (its figures are added when it reports). Two books that the notices call anonymous copies have the copyist's name in invented signs (`bnfarabe44`, `bnfarabe63`). **Such notes also stand inside a book, at the end of each epistle**, so first and last pages are not enough. Also found:
+   - **A key: Arabe 238 ff. 384v-385r** (btv1b11004021j, view 392), headed *qalam sirr al-kanisa*, "the secret script of the Church": letters whose values add up to 10, 100 or 1000 change places, in Coptic and in Arabic letters, with the cursive numeral signs. It is the first key to try on Vat. ar. 34 f. 288v (catalogue 2894).
+   - Unread, but not shown to be cipher: Arabe 82 f. 200r (strings of magical signs in five charms), Arabe 198 f. 83v (three rows of letters in a charm), Arabe 67 f. 1r (about nine signs like figures after an owner's note, perhaps a date), Arabe 63 f. 185v (a line of Coptic letters and monograms).
+14. **Cairo**: 144 books of the Cairo collections, about 1,370 frames from the ends of the microfilms. No new letter cipher. Bible 93 f. 156a is read by Horner. Not reached: N. Ibrahim Mohammed's survey (journals.ekb.eg/article_306540).
+15. **Museum databases**: Metropolitan Museum (699 objects), Petrie Museum (1,202 records), ISAC Chicago (165), Brussels (61), Stockholm (45), Turin (6), Leiden and Europeana by search. Met 12.180.207a,b has 14 to 16 invented-looking signs, too short. Petrie UC62869 is a word list, ISAC E42064 a pupil's exercise.
+16. **Nubia** (DBMNT numbers): the framed signs of 2749 are magical; the wall text from Meinarti, 1226, is unpublished; BM EA82382 has a group (three signs, usual key ⲓⲩϣ) that was not read. Three number-names from Banganarti (3362, 3521, 3920: 141, 735, 172) got no convincing match.
+17. **German libraries**: 65 books, about 864 views. No unread cipher. Weak item: Berlin Hs. or. 10098 f. 114v, five rows of magical letters in a fever charm. Göttingen arab. 113b f. 110v is plain. Not reached (robot checks): Hamburg, Deutsche Digitale Bibliothek, Munich, Gotha, Uppsala; the word search in VOHD XXI for these books was not done.
+   **Berlin, do not script:** the robots.txt of content.staatsbibliothek-berlin.de disallows all scripts. The helper noticed this only after about 774 views had been fetched by script. No more script downloads from there: use the viewer by hand or ask the library.
+18. **Very old texts that are not Coptic.** The user also asked for very old texts that are not Coptic. In work on 28 Dec 2026: Heiligenkreuz Cod. 250 f. 168r (catalogue 8753); full photographs at [scriptoria.at](https://www.scriptoria.at/cgi-bin/digi.php?ms=AT3500-250).
+
 ## Tested and closed without a reading
 
 - **Inscription of Santa Maria la Nova, Naples** (580 signs, 27 kinds; proposed by others as Coptic or Czech). Index of coincidence times 27 = 1.755, but only
   3 doubled signs where 38.8 are expected, and almost no order between neighbours (0.091 bits; real texts 0.32 to 0.62). The solver reads controls of the same size at 94 to 100% and gives
   this text the score of its own shuffle in 28 languages. Probably without meaning, or transcribed with a quarter or more of the signs wrong.
-- **Number cryptograms of the Nubian "wonderful names"** (BL Or. 7029; Qasr Ibrim tomb 91g; Dongola vault, Lajtar and van der Vliet 2017 pp. 72-74): 866 Adonai, 845 Eloi, 1013 Sabaoth, 456 Messias,
-  689 Michael, 154 Gabriel, 640 Raphael, 1078 Ourouel; 721 fits Loukas. The others (728, 2439, 1235, 1007, 641, 523, 1722, 484, 1797, 432, 480, 1031, 412, 555, 1870) stay open: a sum has too many solutions without a list of names.
 - **Epiphanius 577** (Met 14.1.32) and its sibling 14.1.27 ("real, or a pretended cryptogram", Crum). The plate of 1926 and the Met photographs were viewed: the ink is nearly gone, a few signs a line. Not transcribable.
 - **Wadi Sarga 36**, one word (pwafh): no key found.
 - **P.Mich. inv. 4297** (unpublished; the record says "Cryptogram or shorthand?" and "Fake?"). Seen at full size, about 18 lines. No stable set of signs: the shapes change from line to line and the ink seems to follow old damage. It looks like imitation writing.
@@ -97,7 +108,9 @@ M588 f. 31v (letters in pairs and in rows of about ten: a writing exercise, *ten
 - **Koptoo** (Munich, database of the Deir el-Bachit ostraca, with cipher entries such as O. DAN kopt 103): offline for security updates since October 2026. Check when it is back.
 - Bir Umm Fawakhir 11; BL Or. 4721 (19) (Crum BM 705); Epiphanius 555; Morgan M506 f. 37r; BL Or. 7024 endpaper; P.Berol. 1042 verso (Crum compares it with Epiphanius 555; record 01042 of the Berlin database is another papyrus): images needed.
 - **Louvre E 6550** (7th c., Heracleopolis?): five lines in "unknown" writing, each after a cross, beside Greek subscriptions to a contract. Only the back is photographed online. It may be shorthand.
-- **Not Coptic, a side lead:** the Arabic military manuscript Gotha 258 ends with a recipe in a second cipher, about 15 signs, that F. Wüstenfeld printed in 1879 and could not decipher (*Nachrichten ... Göttingen*, pp. 349-355 with a plate, [EuDML](https://eudml.org/doc/179873)). Later literature not searched.
+- **Not Coptic: the recipe in cipher at the end of the Arabic military manuscript Gotha, Ms. orient. A 47** (Möller 258), two words, eleven signs, that F. Wüstenfeld printed in 1879 and could not decipher (*Nachrichten ... Göttingen*, pp. 349-355 with a plate, [EuDML](https://eudml.org/doc/179873)).
+  Tested on 28 Dec 2026: "sulphur" and "sesame oil" (كبريت, الشيرج) fit the pattern of the signs, but so do 221 pairs of the 1,861 drug names in Ibn al-Baytar, 96 of them with the article. Too short to decide without more text in the same signs. None of the alphabets in Ibn Wahshiyya (Hammer 1806) has them.
+- **Not Coptic: Gotha, Ms. orient. A 1355**, recipes with notes in cipher, described on the [collection's page](https://gotha.digital/en/sammlungen/collection-insights/collections-detail/content/8) (robot check; a person can open it). Not seen.
 - **Not Coptic, a side lead:** the wooden tablet Vienna G. HT 3 (4th-5th c., *PGM* II T 1), 12 and 11 lines of Greek letters that make no connected sense, with a ruled column of signs at the right. The library's record says "Geheimschrift(?)". K. Wessely printed the letters in
   *Mittheilungen aus der Sammlung der Papyrus Erzherzog Rainer* 5 (1889) no. 8 ([Internet Archive](https://archive.org/details/mittheilungenausoste_0)); both sides are online ([ÖNB](https://viewer.onb.ac.at/1020149D)). Worked on the same day, not solved: `targets/vindobht3`. The letter counts speak against a cipher of Greek or Latin prose; probably invented words.
 - Bawit, MIFAO 111 (1999), p. 97, no. I, in the usual cipher (Delattre 2023, n. 18): not seen, so not known whether it is deciphered there.

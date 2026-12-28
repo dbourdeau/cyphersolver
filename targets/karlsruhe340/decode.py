@@ -13,8 +13,8 @@ for l in rows('cribs.txt'):
     assert len(signs) == len(plain), (leaf, len(signs), len(plain))
     for s, p in zip(signs, plain):
         if key.setdefault(s, p) != p: clash.append((leaf, s, key[s], p))
-context = {'Z': 'u', 'LB': 'l', 'SG': 's', 'OO': 'u', 'TZ': 'b', 'RO': 'r', 'TE': 'e', 'DC': 'd', 'NO': 'o', 'TA': 't', 'FM': 'm'}
-first = {(0, 3): 't'}                       # the first SG stands where the word needs t; see NOTES
+context = {'Z': 'a', 'LB': 'g', 'SG': 's', 'OO': 'u', 'TZ': 'b', 'RO': 'r', 'TE': 'e', 'DC': 'u', 'NO': 'o', 'TA': 't'}   # Bischoff 1952; DC doubtful (u or d)
+first = {(0, 3): 'n'}                       # the first SG is n, the shape of nun in Clm 14725 f. 20r; see NOTES
 print('from Vienna:', key, '| clashes:', clash)
 out, n, fixed = [], 0, 0
 for r, l in enumerate(rows('transcription.txt')):
@@ -22,9 +22,10 @@ for r, l in enumerate(rows('transcription.txt')):
     for t in l.split():
         if t == '.': line += '.'; continue
         s = t.rstrip('-')
+        if s == 'FM': continue                  # closing mark, not a letter
         line += first.get((r, i)) or key.get(s) or context[s]
         line += '-' if t.endswith('-') else ''
         n += 1; fixed += s in key; i += 1
     out.append(line)
-print('\n'.join(out)); print(f'{n} signs, {fixed} with a value fixed by the Vienna text, {n - fixed} from context')
+print('\n'.join(out)); print(f'{n} letter signs and a closing mark, {fixed} with a value fixed by the Vienna text, {n - fixed} from context')
 if '--write' in sys.argv: (H / 'decryption.txt').write_text('\n'.join(out) + '\n', encoding='utf-8')

@@ -1,0 +1,181 @@
+{
+ "schema_version": 1,
+ "target": "bnfarabe63",
+ "title": "Seventeen signatures of the copyist Ahmad ibn Ali in a book of Epistles, 1340 (Paris, Arabe 63)",
+ "documents": [
+  {
+   "id": "a",
+   "shelfmark": "Bibliothèque nationale de France, Arabe 63, ff. 29r-136r",
+   "date": "29 Abib 1056 of the Martyrs (23 July 1340)",
+   "year": 1340,
+   "country": "Egypt",
+   "route": "none (note in a book)",
+   "language": "Arabic",
+   "pages": 17,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment in the book. A Coptic note in clear on f. 114v gives the surname."
+   },
+   "length": {
+    "tokens": 431,
+    "distinct": 28,
+    "unit": "symbols",
+    "measured": true,
+    "file": "signs_only.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica btv1b11000396f, views 35 to 142 (black-and-white scan of a film)",
+    "image_quality": "fair",
+    "notes": "Signs are given by names (key.tsv)."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "symbol_kind": "symbols",
+  "distinct_symbols": 27,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "summary": "Invented signs for the Arabic letters, from right to left; nine letters have two or three signs.",
+  "notes": "One sign for d and dh; the 8-shaped sign is n or h. A dot turns h into f and two dots turn b into t, as in Arabic. Some shapes are used mostly in the first three signatures."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found. The BnF notice calls the copy anonymous. Zaki 2021 on the Arabic Epistles was not seen.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Daniel Bourdeau asked for unsolved Coptic ciphertexts and other very old finds; the work was done by Claude.",
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-28",
+  "tools": [
+   "Gallica IIIF images",
+   "Python"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-27",
+   "kind": "transcription",
+   "what": "Seventeen signatures read from the scan.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "hypothesis",
+   "technique": [
+    "crib testing"
+   ],
+   "what": "First try at the name: As'ad.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "crib",
+   "technique": [
+    "crib testing"
+   ],
+   "what": "Set phrases of humility (in need of the mercy of his Lord; who confesses his sin; may God pardon him) fix the letters and give the name Ahmad ibn Ali.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "what": "The surname stands in clear in Coptic letters on f. 114v; this settled the signs for sh and w (w follows also from wa-huwa and Abu).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Second, separate reading by another model instance, then compared at full size: wa-huwa on f. 87v, probably Abu al-Futuh on f. 85v, two letters left out by the scribe on f. 133v.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "literature search",
+   "what": "BnF notice and web searches: no earlier reading.",
+   "result": "worked"
+  },
+  {"date": "2026-12-28", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 418 tokens, 28 types, ar-mamluk order 4: reading -2.498 per letter; random keys -4.448 (z 5.7); key annealed onto shuffled ciphertext best -2.884 (mean -2.954, z 10.1); annealer on the real text -2.464. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-28", "model": "ar-mamluk", "file": "validation.tsv", "tokens": 418, "types": 28, "tokens_per_type": 14.93, "score": -2.498, "nulls": {"random keys": {"n": 200, "mean": -4.448, "sd": 0.343, "max": -3.424, "z": 5.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.954, "sd": 0.045, "max": -2.884, "z": 10.1, "p": 0.1429}}, "power": -2.464, "verdict": "pass", "notes": "claimed per-occurrence score -2.36; polyphony 0.031; 13 unread tokens left out; annealer on the real text from random keys reached -2.464"}, 
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "first_break": true,
+  "method_basis": "The key was worked out from the signatures themselves with set phrases of humility; sh and w in the surname were settled with the help of a clear Coptic note that gives the surname.",
+  "key_evidence": "The surname stands in clear in Coptic letters on f. 114v.",
+  "contribution": [
+   "key recovered",
+   "sender or date identified",
+   "catalogue correction",
+   "transcription"
+  ],
+  "verification": ["key confirms", "historical consistency", "statistical test"],
+  "credits": [],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "a",
+    "label": "Signatures at the ends of the epistles, ff. 29r-136r",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.txt",
+    "translation": "translation.txt",
+    "language": "ar",
+    "state": "read",
+    "cipher_words": 103,
+    "holes": 4,
+    "read_share": 0.97,
+    "summary": "The copyist asks for pardon and gives his name: Ahmad ibn Ali al-Shatturi.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.6, the session that made the reading; not a person",
+     "date": "2026-12-28",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "Seventeen signatures support each other; the surname stands in clear in the book."
+    }
+   }
+  ],
+  "fraction_read": 0.97,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "decode.py: 418 of 431 signs.",
+  "gaps": [
+   {
+    "item": "f. 29r, 60v and 136r, thirteen signs",
+    "blocker": "illegible",
+    "detail": "Rubbed out or lost in the gutter; the other signatures show what stood there."
+   }
+  ]
+ }
+}
