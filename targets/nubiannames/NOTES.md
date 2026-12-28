@@ -12,14 +12,16 @@ A fixed series of 24 numbers was written as a protection on walls and amulets in
 | L | London, British Library, Or. 7029, ff. 73b-74a, Pseudo-Timothy, Discourse on Saint Michael, from Esna | late 10th c. | Budge 1915, Coptic pp. 519-520 (scan of the book) |
 | Q | Qasr Ibrim, tomb near the cathedral tower, north wall (lost); DBMNT 967, TM 369543 | not dated | I. Qasr Ibrim 91 g, pp. 271-274 (text) |
 | P | Qasr Ibrim, paper amulet 64/40; DBMNT 2393, TM 370897 | near D in date | Plumley 1982, p. 92 (only through the search box of the Internet Archive, Coptic garbled) |
-| C | Cairo, Coptic Orthodox Patriarchate, Miscellany, film COP 11-16, frame 110 (<https://archive.org/details/COP11-16/page/n109>) | 1746 (film record) | film; found 28 Dec 2026 |
+| C | Cairo, Coptic Orthodox Patriarchate, Bible 134 (Simaika 83), f. 104b, film COP 11-16, frame 110 (<https://archive.org/details/COP11-16/page/n109>) | 1 July 1746 (Macomber) | film; found 28 Dec 2026 |
+
+**A sister of C, not seen:** Cairo, same library, Theology 59 (Simaika 381), f. 134a, dated 27 Sept. 1763. W. F. Macomber's inventory of the films (part II, roll A-23, item 2, no. 7) calls it "a list of 29 numbers" of Michael and says the same list is in Bible 134. The two books share the commentary and most of the short pieces at the end, so they are copies of one another or of one model. Film EGPT 0001 A-23-2 is not on the Internet Archive (looked for on 28 Dec 2026). It could settle the doubtful letters of C (nos. 3, 4, 9, 15), hardly the open names.
 
 Also an unpublished ostrakon from Dongola, a corrupt modern version (Viaud 1978, p. 130) and Gotha, ms. orient. A 2877, f. 199b (*Catalogue Gotha 1997*, p. 217; named by the editors of 2010, n. 291, and 2017, p. 93); none of the three seen. The manuscript L itself was not seen, only the printed text.
 
 ## The Cairo copy (found 28 Dec 2026)
 
 An Arabic miscellany with the Apocalypse has at its end the 24 Elders in clear and, on the facing page, 29 overlined groups under the heading "phylacteries (*qalfatirat*, for *qalfatiriyat*) of the chief of the angels, Michael". It is this series, probably copied by someone who no longer knew that the groups were numbers: ⲕⲟⲙⲉ for ⲱⲙⲉ,
-ⲙⲟⲛ for ⲁⲟⲏ, ⲙⲗⲉ for ⲁⲥⲗⲉ, and three numbers cut in two (nos. 10, 16, 18). All 24 places can be matched in order (`copies.tsv`; `transcription_cairo.txt`). No description of this page is known to us; the literature on Coptic magic was not searched for it beyond the works below. Not compared with Viaud's modern version.
+ⲙⲟⲛ for ⲁⲟⲏ, ⲙⲗⲉ for ⲁⲥⲗⲉ, and three numbers cut in two (nos. 10, 16, 18). All 24 places can be matched in order (`copies.tsv`; `transcription_cairo.txt`). Macomber's inventory lists the page (part I, roll A-11, item 16, no. 2) without the numbers and without connecting it with Nubia; no other description is known to us; the literature on Coptic magic was not searched for it beyond the works below. Not compared with Viaud's modern version.
 
 At six places it goes with the London book against Dongola, so the London readings there are not slips of its own scribe. Elsewhere it goes with Dongola (no. 19; nos. 4, 6, 7, 20, where London has ⲏ for other letters).
 
@@ -74,7 +76,7 @@ One number alone proves little: more than half of all numbers of this size are t
 
 ## Escalation
 
-- [x] siblings: five copies compared; the unpublished Dongola ostrakon and the modern version not reached
+- [x] siblings: five copies compared; the unpublished Dongola ostrakon, the modern version and Cairo Theology 59 (1763, film not online) not reached
 - [x] clear-pages: the prayer beside Q names only the four archangels among the names tried
 - [x] known-keys: the letter values are the ordinary Greek ones
 - [x] print: 2017, 2010, 2012 and 1982 editions; Müller 2001 not seen
