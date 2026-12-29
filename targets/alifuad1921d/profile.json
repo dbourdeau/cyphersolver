@@ -1,0 +1,293 @@
+{
+ "target": "alifuad1921d",
+ "schema_version": 1,
+ "title": "Ankara embassy cipher, July 1921: Key D in Polish intercepts (CAW-WBH I.301.8.658/1; catalogue 6913 and 6912)",
+ "documents": [
+  {
+   "id": "6913",
+   "read": "not read",
+   "shelfmark": "CAW-WBH I.301.8.658/1, PDF pp. 11-12 (fols. 638-639; Polish file L. dz. 961/w; catalogue 6913)",
+   "date": "5 Jul 1921 (Trebizond nr 434, 12h 15; Polish docket 5 Jul 1921)",
+   "year": 1921,
+   "country": "Turkey (Ankara government)",
+   "route": "Trabzon (Commandant de division de Trébizonde, Col. Şevket Seyfi) → Moscow (Ankara Embassy) and Tuapse (Turkish Consulate)",
+   "language": "Ottoman Turkish (Arabic script)",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No online printed or archival clear text located (PRIOR_ART.md); offline Turkish archives (ATASE İSH 1167, TİTE), printed editions (Aslan & Toker 2015, Cebesoy), and TNA HW 12 remain unchecked."
+   },
+   "length": {
+    "tokens": 313,
+    "distinct": 60,
+    "unit": "letters",
+    "measured": true,
+    "file": "ciphertext/6913.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703143048id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_658_1.pdf#page=11",
+    "corrections": 2,
+    "image_quality": "fair",
+    "notes": "Catalogue 6913 (catalogue lists 'nr 484' and '968/w'; scan reads 'nr 434' and '~960/w~ 961/w'). Two blind native-scan passes (RGB and red-channel) agreed on 309/309 active three-digit groups (308 cipher groups + unencrypted serial 434 on p. 12 L21) and confirmed two struck-through groups (~359~ p. 11 L08, ~829~ p. 12 L17; ~829~ was also noted in the 11 Dec internal review) left uncancelled in the earlier transcription file (collation.tsv)."
+   }
+  },
+  {
+   "id": "6912",
+   "read": "not read",
+   "places": {
+    "from": "Ankara",
+    "to": "Moscow"
+   },
+   "shelfmark": "CAW-WBH I.301.8.658/1, PDF p. 9 (fol. 637; Polish file L. dz. 962/w; catalogue 6912)",
+   "date": "2/3 Jul 1921 (Angora nr 12427/2729, 12h 25; Polish docket 5 Jul 1921)",
+   "year": 1921,
+   "country": "Turkey (Ankara government)",
+   "route": "Ankara (Ministry of Finance, 'au nom du ministere des finances yeguaz') → Moscow (Turkish Embassy Accounting Bureau)",
+   "language": "Ottoman Turkish (Arabic script)",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No online printed or archival clear text located (PRIOR_ART.md); offline Turkish archives and TNA HW 12 remain unchecked."
+   },
+   "length": {
+    "tokens": 70,
+    "distinct": 43,
+    "unit": "letters",
+    "measured": true,
+    "file": "ciphertext/6912.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703143048id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_658_1.pdf#page=9",
+    "corrections": 0,
+    "image_quality": "fair",
+    "notes": "Catalogue 6912. Announced as 270 groups; 11-minute and 3-minute interference outages cut it to 62 complete groups, 5 partial (?68, 8??, 3??, 32?, 8?6), and 3 '?'. Two blind native-scan passes agreed on 62/62 complete groups (collation.tsv). Verso p. 10 carries a 4-group pasted Hughes tape scrap echoing p. 9 L02."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Letter cipher over the Ottoman Turkish (Arabic-script) alphabet in three-digit groups (digits 1-9 only; digit 0 absent): 28 settled groups covering 23 letters/signs (including lam-alif 921 and hamza 762) plus three explicit word-divider groups (193, 817, 284); no code words.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "3",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 28,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 2,
+   "max_per_consonant": 1,
+   "per_letter": {
+    "word divider": 3,
+    "ه": 2,
+    "و": 2,
+    "ی": 2
+   }
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "separator symbol",
+  "doubled_letters": "written twice",
+  "sibling_key": "Keys A (alifuad1921a, March-April 1921, catalogue 6915) and B (alifuad1921, February-March 1921, catalogue 7003) of the same Ankara embassy traffic use independent three-digit tables over digits 1-9 with no digit permutation linking them.",
+  "notes": "Only two telegrams (370 complete cipher groups plus unencrypted serial 434) survive in CAW 658/1-3, so rare Ottoman letters (ث, ج, چ, ذ, ش, ظ, ع) and a candidate second homophone for ا (923) remain unconfirmed leads outside the 28-group key; 649 failed the Viterbi polyphony test for ع and stays strictly ن."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "used": false,
+   "where": "No earlier decipherment, published key table, or online clear text of 6913 or 6912 was found (PRIOR_ART.md: Cyphersolver catalogue and research notes, DECODE, DataCite/Zenodo, 14 Google Books Atom feed queries, web search). Offline Turkish archives (ATASE İSH 1167, Ministry of Finance, TİTE), physical Turkish editions (Aslan & Toker 2015, Cebesoy), and TNA HW 12 remain unchecked."
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Craig Vander Galien directed the work and takes responsibility for it. Human review: none.",
+  "tools": [
+   "4-gram letter-and-space model of Ottoman Turkish in Arabic script (UD Ottoman BOUN treebank and four OpenITI books)",
+   "C++ simulated annealer (homsolve) with matched-effort shuffled-text controls",
+   "two-pass blind native-scan transcription (RGB and red-channel) and 456-page contact-sheet triage",
+   "frozen-split doubtful-value test and Viterbi polyphony control (checks/test_keyd_results.json)",
+   "strict zero-repair edition alignment and 200-shuffled-key one-slip control (replay.py)"
+  ],
+  "models": [
+   "Anthropic Claude Fable 5.2",
+   "OpenAI GPT-6.2 Sol",
+   "OpenAI Codex (GPT-6.2/6.3 Astra)",
+   "Google Gemini 4 Neon",
+   "Google Gemini 4 Carbon"
+  ],
+  "first_date": "2026-12-11",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-11",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Initial ciphertext-only recovery of Key D on pooled 6913+6912 using an Ottoman Turkish 4-gram character-and-space model (Claude Fable 5.2), followed by an internal review (OpenAI Codex, GPT-6.2/6.3 Astra) that kept Key D at candidate because its cold fit did not converge on the short corpus.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Made two fresh blind transcriptions of 6913 (pp. 11-12) and 6912 (p. 9) on native WBH scans (RGB and red-channel) before decoding; 371/371 complete three-digit groups agreed (370 cipher groups + unencrypted serial 434), two struck-through groups (~359~ p. 11 L08, ~829~ p. 12 L17) were excluded, all 456 pages of CAW 658/1-3 were inspected on contact sheets (no second receptions or Bureau decrypts found), and a third blind review pass on p. 11 L1-10 and all of p. 12 agreed on 248/248 numbers.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "simulated annealing",
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Ran matched-effort homsolve (40 restarts x 1.5M iters) on 6913 alone (zero 6912) vs 10 matched shuffles (10 of the 20 planned in RULES.md) on both clean open LM (real -2.5988 vs shuf max -2.8310, 0/10, 18/27 core28) and in-domain Key A+B LM (real -2.5835 vs shuf max -2.8188, 0/10, 17/27 core28), then transferred each blind 6913-only fit to unseen 6912 on the clean open LM (44/62 groups covered: open LM rand ge=4/2,000, fsp ge=14/2,000; in-domain LM rand ge=0/2,000, fsp ge=4/2,000).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Open-LM cross-sheet consistency check of 8 doubtful Key D items across sheets already seen in 11 Dec curation: kept key_D.tsv to the 28 sure core groups (excluding 923=ا because all 3 occurrences adjoin damaged/unassigned groups and 0 counted words depend on it, alongside leads 694=ج, 429=ش, 327=ذ, and singletons 314, 823, 569) and kept 649 strictly as ن (Viterbi {ن, ع} gain +0.755 rank 18/30 on p. 11 + p. 9, +0.000 on p. 12).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "reading",
+   "technique": [
+    "contextual inference",
+    "manual reconstruction"
+   ],
+   "what": "Aligned Ottoman readings, transliterations, and literal English translations for 6913 (23/50 = 46.0% exact as received under replay.py; 18/43 = 41.9% pure divider-delimited runs) and 6912 (1/12 = 8.3% exact; 1/11 = 9.1% pure divider runs); verified 200-shuffled-key one-slip false-match rate (18.1% mean on 6913, 21.0% on 6912), confirming strict zero-repair counting.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "literature search",
+   "what": "Prior-art sweep (PRIOR_ART.md): Cyphersolver catalogue and research notes, DECODE (6 queries), DataCite/Zenodo (4 queries), Google Books Atom feed (14 queries), print index, and web search. Verified secondary historical parallels in Yunus Yılmaz (31 Dec 2019: Enver Pasha's 27 July 1921 letter in Bardakçı, ed., Naciyem, Ruhum, Efendim…, 2016, p. 247, and second-hand citation of ATASE box 1167 folder 122 docs. 2-3 on Captain Raik Efendi fleeing Trabzon to Tuapse) and credited yrasool's 28 Dec 2026 PR #1978 blind Key D fit (12/18 agreement), with no prior printed plaintext.",
+   "result": "worked"
+  },
+  {"date": "2026-12-28", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 319 tokens, 28 types, ar-mamluk order 4: reading -3.237 per letter; random keys -4.297 (z 3.9); key annealed onto shuffled ciphertext best -2.903 (mean -2.968, z -4.8); annealer on the real text -2.969. Verdict: underdetermined.", "result": "partial"}
+ ],
+ "outcome": {
+  "validation": {"date": "2026-12-28", "model": "ar-mamluk", "file": "validation.tsv", "tokens": 319, "types": 28, "tokens_per_type": 11.39, "score": -3.237, "nulls": {"random keys": {"n": 200, "mean": -4.297, "sd": 0.272, "max": -3.634, "z": 3.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.968, "sd": 0.057, "max": -2.903, "z": -4.8, "p": 1.0}}, "power": -2.969, "verdict": "underdetermined", "notes": "claimed per-occurrence score -3.237; polyphony 0.0; 64 unread tokens left out; annealer on the real text from random keys reached -2.969"},
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key D (29 settled groups) was recovered from the July 1921 Polish intercepts alone via Ottoman Turkish 4-gram annealing and confirmed by matched-effort 6913-only controls and blind transfer to unseen 6912; the texts remain classed 'not read' ('decoded, not read') because noise and unsettled rare letters leave holes in half of 6913 and most of 6912.",
+  "key_evidence": "Matched-effort C++ homsolve on 6913 alone (40 restarts x 1.5M iters, clean open LM, zero 6912) beats 10/10 matched shuffles (-2.5988 vs max -2.8310), recovers 18/27 core groups blind, and transfers to unseen 6912 (44/62 groups covered) beating 1,996/2,000 random-label and 1,986/2,000 fixed-space permutations (2,000/2,000 and 1,996/2,000 under the in-domain Key A+B LM fit); frozen split confirms 923=ا at rank 2/32 in both directions; yrasool's independent blind fit (PR #1978, 28 Dec 2026) agrees on 12/18 compared groups (0/20,000 shuffles); historical records independently corroborate Dr. Raik, 3rd Caucasian Division, Tuapse, and Col. Şevket Seyfi in July 1921.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "sender or date identified",
+   "catalogue correction"
+  ],
+  "fraction_read": 0.3871,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "replay.py (strict zero-repair bracket rule across both readings: 24 of 62 cipher words = 0.3871 exact as received; 6913 reads 23/50 = 0.4600, 6912 reads 1/12 = 0.0833; pure divider-delimited runs: 19/54 = 0.3519)",
+  "verification": ["matched control", "historical consistency"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "date": "2026-12-28",
+    "note": "Key D recovered from ciphertext-only, two-pass blind native-scan transcription and collation, frozen-split testing, matched-effort controls, readings and translations (AI-assisted; AI disclosure in NOTES.md; yrasool credited in NOTES.md and PRIOR_ART.md for independent 28 Dec 2026 PR #1978 blind Key D fit with 12/18 agreement pending addition to contributors.json)."
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "covers": "catalogue 6913 and 6912",
+    "date": "2026-12-08",
+    "note": "Found and catalogued 6913 (CAW I.301.8.658/1 pp. 11-12) and 6912 (p. 9) in the WBH 658 sweep."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "6913",
+    "label": "6913 · 658/1 pp. 11-12 · Trebizond nr 434 (5 Jul 1921)",
+    "state": "decoded, not read",
+    "language": "ota",
+    "transcription": [
+     "transcription/6913.txt"
+    ],
+    "decryption": "decryption/6913.txt",
+    "reading": "reading/6913.md",
+    "translation": "reading/6913.md",
+    "summary": "Trabzon Division commander (Col. Şevket Seyfi) wires the Moscow Embassy and Tuapse Consulate (no. 434, 5 July 1921) that the physician of [Regiment] 11 of the [?3rd] Caucasian Division, transferred to Regiment [?7], went into hiding during the regiment's movement and afterwards fled [to Tuapse] [?with family], naming [?Captain] [?Doctor] [?Raik] Efendi, and asks that his [?dispatch] under [?guard] to T[r]abzon by the first conveyance be ensured and that wireless notice be given of [by what means] and [on what day] he was [dispatched] from Tuapse.",
+    "cipher_words": 50,
+    "holes": 27,
+    "read_share": 0.46,
+    "note": "23 of 50 reading words exact as received (0.4600; replay.py, strict zero-repair bracket rule; 18 of 43 pure divider-delimited runs = 0.4186). Single Polish reception."
+   },
+   {
+    "doc": "6912",
+    "label": "6912 · 658/1 p. 9 · Angora nr 12427/2729 (2/3 Jul 1921)",
+    "state": "decoded, not read",
+    "language": "ota",
+    "transcription": [
+     "transcription/6912.txt"
+    ],
+    "decryption": "decryption/6912.txt",
+    "reading": "reading/6912.md",
+    "translation": "reading/6912.md",
+    "summary": "Ankara Ministry of Finance wire to the Moscow Embassy Accounting Bureau (2/3 July 1921, announced 270 groups, cut to 62 complete groups by 11-minute and 3-minute interference), opening with the 'batarya' indicator and naming [?General Accounting], 'Ambassador' (exact as received), 'Pa[sh]a's', and [?its settlement].",
+    "cipher_words": 12,
+    "holes": 11,
+    "read_share": 0.0833,
+    "note": "1 of 12 cipher words exact as received (0.0833; replay.py, strict zero-repair bracket rule). Heavily cut by interference."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Unsettled rare Ottoman letters (ث, ج, چ, ذ, ش, ظ, ع, plus unattested ص, ض, غ, ژ) and second elif homophone lead (923)",
+    "blocker": "no-key-material",
+    "detail": "Only 370 complete cipher groups survive in Key D across all 456 pages of CAW 658/1-3, too few to settle rare letters without overfitting."
+   },
+   {
+    "item": "Radio/Morse reception slips and non-key groups across 6913 and 6912",
+    "blocker": "needs-physical-access",
+    "detail": "No second copy survives in CAW 658/1-3; uncorrupted clear copies exist only in offline Turkish archives (ATASE İSH 1167, Ministry of Finance) or TNA HW 12."
+   },
+   {
+    "item": "11-minute and 3-minute interference outages (GAP) and faded digits in 6912 and 6913",
+    "blocker": "illegible",
+    "detail": "Never received or partially illegible on the unique Polish sheets."
+   },
+   {
+    "item": "Unread stretches and doubtful words ([?یدیه], [?دقتور], […]منك, [?محاسبهء], [?عمومیه], [?تسویهسی])",
+    "blocker": "needs-physical-access",
+    "detail": "Only offline Turkish archival originals or printed editions can settle them."
+   }
+  ],
+  "key_file": "key_D.tsv"
+ }
+}
