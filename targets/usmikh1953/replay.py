@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 """Adapter for docs/_replay.py: usmikh1953 (ЦДВР acdvr-10-0-002 + acdvr-10-0-003; avr.org.ua 11129 + 11130).
 
-Applies the shared homophonic line/letter fraction key (key.tsv) to all 402 enciphered
-passages across transcription_11129.txt (334 passages) and transcription_11130.txt (68 passages),
-comparing against all 402 ⟦...⟧ spans in reading_11129.md and reading_11130.md.
+Applies the shared homophonic line/letter fraction key (key.tsv) to all 403 enciphered
+passages across transcription_11129.txt (334 passages) and transcription_11130.txt (69 passages),
+comparing against all 403 ⟦...⟧ spans in reading_11129.md and reading_11130.md.
 Punctuation-valued fraction signs (commas, dash, quotes) are mapped to empty ASCII strings
 and omitted from the letter comparison so docs/_replay.py verifies every Ukrainian letter.
 """
