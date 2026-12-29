@@ -1,0 +1,5 @@
+# fagel1673: holes and criterion, written before the clear copies and glosses were opened for this count (30 Dec 2026)
+Texts and holes at main a163a25c346, as the folder's own scripts list them (count.py, addition_2026-12-26/decode.py, addition_2026-12-24/count.py): 1 April 1673, 12 of 101; 29 March 1673, 31 of 89; 19 October 1671, 11 of 73; 5 November 1671, 59 of 375; 8 September 1672, 16 of 71; 9 November 1673, 5 of 26; 20 November 1673, 2 of 23; the nine pieces of 1671-1672, 154 of 1170.
+Already seen: NOTES.md and profile.json, which say that glosses and clear copies give all these words.
+
+Criterion (rule of issue 4889). A hole closes when the word stands written over the numbers on the sheet, or in the clear copy or register of the same letter or resolution, at its place: the read words on each side are the same in the clear text. A word whose gloss is unclear, or where gloss and register disagree, or for which the clear has a blank, stays a hole. Where the gloss is another word than the numbers spell, the hole does not close. No word from sense.
