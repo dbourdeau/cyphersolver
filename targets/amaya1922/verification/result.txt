@@ -1,0 +1,90 @@
+Every table on every glossed letter
+letter	Amaya	Corona	Berber	Charles	Carlos	Seavell	Bajio	ClaveE
+3.322.1	0.944	0.000	0.000	0.056	0.056	0.000	-0.056	-0.056
+4.406.1	-0.200	0.000	0.000	0.933	0.800	0.000	0.067	-0.333
+4.424.2	0.143	0.018	0.018	0.036	0.036	0.018	0.018	1.000
+5.529.2	0.692	0.000	0.077	0.103	0.103	0.000	0.128	0.026
+6.537.2	-0.175	0.806	-0.010	0.000	0.000	1.000	-0.010	-0.553
+6.559.1	0.833	0.000	0.000	0.000	0.000	0.000	0.000	-0.500
+6.563.2	-0.278	0.722	0.000	0.000	0.000	0.944	0.000	-0.333
+
+Expected table against 1000 permuted copies
+3.322.1	Amaya	18 letters	0.944	best permuted 0.389	PASS
+5.529.2	Amaya	39 letters	0.692	best permuted 0.282	NOT PASSED
+6.559.1	Amaya	24 letters	0.833	best permuted 0.292	NOT PASSED
+4.406.1	Charles	15 letters	0.933	best permuted 0.267	PASS
+4.424.2	ClaveE	56 letters	1.000	best permuted 0.500	PASS
+6.537.2	Seavell	103 letters	1.000	best permuted 0.359	PASS
+6.563.2	Seavell	18 letters	0.944	best permuted 0.500	PASS
+Amaya, three letters	Amaya	81 letters	0.790	best permuted 0.222	NOT PASSED
+Corona, two letters	Seavell	121 letters	0.992	best permuted 0.339	PASS
+
+Output of the expected table, run by run
+3.322.1 p1.01	·	gloss: G. Aldape
+3.322.1 p1.02	de|l	gloss: del
+3.322.1 p1.03	g|o|b|i|e|r|n|o	gloss: gobierno
+3.322.1 p1.04	·	gloss: E. U.
+3.322.1 p1.05	·	gloss: -
+3.322.1 p1.06	·	gloss: -
+3.322.1 p1.07	·	gloss: Pedro del Villar
+3.322.1 p1.08	m|u|r|g|i|a	gloss: Murguia
+4.406.1 p1.01	m|i|c|h|o|a|b|a|n	gloss: Michoacan
+4.406.1 p1.02	b|e|r|b|e|r	gloss: Berber
+4.424.2 p1.01	ma|r|i|o	gloss: Mario
+4.424.2 p1.02	de|l|jefe	gloss: del Jefe
+4.424.2 p1.03	la|de	gloss: la de
+4.424.2 p1.04	mi|s|e|ñ|o|r|a	gloss: mi señora
+4.424.2 p1.05	jefe	gloss: Jefe
+4.424.2 p1.06	ma|r|i|o	gloss: Mario
+4.424.2 p1.07	jefe	gloss: Jefe
+4.424.2 p1.08	el|jefe	gloss: el Jefe
+4.424.2 p2.01	de|l|jefe	gloss: del Jefe
+4.424.2 p2.02	el|jefe	gloss: el Jefe
+5.529.2 p1.01	·|de|m|o|p|t|a|·|a	gloss: Cañon de montaña
+5.529.2 p1.02	a|m|m|r|la|ll|a|d|o|r|a	gloss: Ametralladoras
+5.529.2 p1.03	p|r|o|y|e|c|t|i|es	gloss: proyectiles
+6.537.2 p1.01	a|·|·|·|b|·|·|·|·	gloss: arzobispo
+6.537.2 p1.02	m|o|r|e|n|o	gloss: Moreno
+6.537.2 p1.03	j|u|n|t|a	gloss: Junta
+6.537.2 p1.04	l|o|p|e|z	gloss: Lopez
+6.537.2 p1.05	a|·|·|·|b|·|·|·|·	gloss: arzobispo
+6.537.2 p1.06	a|·|·|b|·|·|·|·	gloss: arzobispo
+6.537.2 p1.07	j|u|n|t|a	gloss: Junta
+6.537.2 p1.08	g|e|n|e|r|a|l	gloss: General
+6.537.2 p1.09	b|a|r|r|i|o|s	gloss: Barrios
+6.537.2 p1.10	j|u|n|t|a	gloss: Junta
+6.537.2 p1.11	j|u|n|t|a	gloss: Junta
+6.537.2 p1.12	g|e|n|e|r|a|l	gloss: General
+6.537.2 p1.13	l|o|y|o	gloss: Loyo
+6.537.2 p1.14	o|j|i|t|l|a|n	gloss: Ojitlan
+6.537.2 p1.15	g|e|n|e|r|a|l	gloss: General
+6.537.2 p1.16	p|a|l|m|a	gloss: Palma
+6.537.2 p1.17	j|u|n|t|a|s	gloss: Juntas
+6.537.2 p2.01	g|e|n|e|r|a|l	gloss: General
+6.537.2 p2.02	a|r|e|l|l|a|n|o	gloss: Arellano
+6.537.2 p2.03	g|e|n|e|r|a|l	gloss: General
+6.559.1 p1.01	g|e|n|e|r|·|e|g|u|i|a	gloss: Gral Eguia
+6.559.1 p1.02	m|a|n|t|u|a	gloss: Mantua
+6.559.1 p2.01	d|i|a|r|i|o|a	gloss: diario a
+6.559.1 p2.02	de|l|g|u|n|s	gloss: algunos
+6.559.1 p2.03	i|n|d|v|i|d|u|o|s	gloss: individuos
+6.563.2 p1.01	o|r|o|z|e|o	gloss: Orozco
+6.563.2 p1.02	a|d|o|l|f|o	gloss: Adolfo
+6.563.2 p1.03	p|r|i|e|t|o	gloss: Prieto
+
+4.347.1, 92-98-97 in every table
+Amaya	·|·|s
+Corona	·|·|·
+Berber	·|·|·
+Charles	i|h|a
+Carlos	i|·|a
+Seavell	·|·|·
+Bajio	d|i|a
+ClaveE	mi|·|·
+
+One letter left out, table from the other letters of the writer
+3.322.1	8 signs in runs of equal length, 3 have a value, 3 agree; wrong: []
+5.529.2	0 signs in runs of equal length, 0 have a value, 0 agree; wrong: []
+6.559.1	7 signs in runs of equal length, 3 have a value, 3 agree; wrong: []
+6.537.2	103 signs in runs of equal length, 63 have a value, 63 agree; wrong: []
+6.563.2	18 signs in runs of equal length, 15 have a value, 15 agree; wrong: []

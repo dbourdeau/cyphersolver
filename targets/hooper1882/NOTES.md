@@ -25,7 +25,7 @@ The two letters “vs” after Shearman are cipher (CO), not “versus”; with 
 - [x] siblings - the two other telegrams of 1882-1885 have their own key words
 - [x] clear-pages - no decipherment on the sheets (contributor)
 - [x] known-keys - the key word covers every letter
-- [x] print - Cannon’s journal online read by the contributor; web searches of 27 December 2026 found no text
+- [x] print - no printed text of the telegram is known. Cannon's journal for 22 February 1882 (https://www.churchhistorianspress.org/george-q-cannon/1880s/1882/02-1882) says that Hooper sent Jennings a dispatch in cipher suggesting names; reported by William L. L. Williams V (issue #4765, 28 December 2026), not opened by us
 - [x] key-rebuild - complete
 - [x] retry - each doubtful letter looked at again by the contributor at 4 to 5 times size
 

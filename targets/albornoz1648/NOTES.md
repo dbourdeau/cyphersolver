@@ -47,6 +47,9 @@ Two ciphers occur in the digitised pieces of no. 747 (only four of its 69 shelfm
   (SHA-256 f4a84e1c...), then validated on held-out lines 13-23 against the period plain text
   (`keydocs/CT11_plain_13-23.txt`): 0.859 of characters recovered, against a median of 0.419 and a 99th percentile
   of 0.476 for 200 permuted-value control keys.
+  **K2 was still in use in London in 1650**: it is table A of the letters of Alonso de Cárdenas to the Duke of the Infantado, September to
+  4 November 1650 ([cardenas1650](../cardenas1650/NOTES.md)). Carlos Ortega rebuilt that table from the decipherments of the time without
+  knowing K2 (issue #4794, 28 Dec 2026); 81 of 91 shared signs have the same value. `cardenas1650/key_A.tsv` has word signs that K2 lacks.
 - **K2b** (`key_K2b_additions.tsv`): the values added on the 1648 letter after the freeze, each with its evidence.
 
 Departure from the protocol written before computing: it specified a word-level score; the validation used a

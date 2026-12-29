@@ -92,17 +92,18 @@ WHAT IS KNOWN
   Status: PARES hit for "parte en cifra" (27 Oct 2026); full title: "Dos cartas cifradas en parte, iguales, de Felipe IV al Duque del Infantado ..." (Venice ambassador and the Turk, a habit for Mario Mathei, "del mal uso de la cifra que hacia Andrés Chavarri", the Franciscan chapter in Naples). No decipherment in the title. Other Osuna letters of Philip IV to the Rome embassy (1642-45, CT.2 and CT.7) carry deciphered copies: possible key family. not on DECODE or in the repo (known.py: no hits for the signatura or names).
   Outcome so far: not yet attempted by the project
   Prior-art check: open as far as checked (27 Oct 2026, one web search: Infantado embassy 1649-51 studied, nothing on its ciphers or on Andrés Chavarri)
-  Check first: View the images; try the deciphered Osuna Rome-embassy letters of 1644-45 (OSUNA,CT.2,D.6, D.8, D.13; CT.7,D.16-17) as cribs; check OSUNA,CT.13,D.6 (Infantado 1650, also a "descifrada" hit).
+  Check first: View the images; try the deciphered Osuna Rome-embassy letters of 1644-45 (OSUNA,CT.2,D.6, D.8, D.13; CT.7,D.16-17) as cribs; check OSUNA,CT.13,D.6 (Infantado 1650, also a "descifrada" hit). Try first K2 of targets/albornoz1648, in use for Rome in 1648-49 and in London until 4 November 1650 (cardenas1650, issue #4794).
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/albornoz1648/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/albornoz1648/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/albornoz1648/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -142,7 +143,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/albornoz1648/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+730&amp;target=catalogue+730
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -163,8 +164,8 @@ If you cannot open issues or pull requests, write this report for your human to 
 
 <p><b>Status and prior art.</b> PARES hit for "parte en cifra" (27 Oct 2026); full title: "Dos cartas cifradas en parte, iguales, de Felipe IV al Duque del Infantado ..." (Venice ambassador and the Turk, a habit for Mario Mathei, "del mal uso de la cifra que hacia Andrés Chavarri", the Franciscan chapter in Naples). No decipherment in the title. Other Osuna letters of Philip IV to the Rome embassy (1642-45, CT.2 and CT.7) carry deciphered copies: possible key family. not on DECODE or in the repo (known.py: no hits for the signatura or names).</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: open as far as checked (27 Oct 2026, one web search: Infantado embassy 1649-51 studied, nothing on its ciphers or on Andrés Chavarri).</p>
-<p><b>Check first.</b> View the images; try the deciphered Osuna Rome-embassy letters of 1644-45 (OSUNA,CT.2,D.6, D.8, D.13; CT.7,D.16-17) as cribs; check OSUNA,CT.13,D.6 (Infantado 1650, also a "descifrada" hit).</p>
-
+<p><b>Check first.</b> View the images; try the deciphered Osuna Rome-embassy letters of 1644-45 (OSUNA,CT.2,D.6, D.8, D.13; CT.7,D.16-17) as cribs; check OSUNA,CT.13,D.6 (Infantado 1650, also a "descifrada" hit). Try first K2 of targets/albornoz1648, in use for Rome in 1648-49 and in London until 4 November 1650 (cardenas1650, issue #4794).</p>
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/albornoz1648/NOTES.md" rel="noopener">targets/albornoz1648/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/albornoz1648" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -187,7 +188,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=4ff5f7b5"></script>
+<script src="catalogue-data.js?v=bc347154"></script>
 <script src="site.js?v=9e65eb37"></script>
 </body>
 </html>

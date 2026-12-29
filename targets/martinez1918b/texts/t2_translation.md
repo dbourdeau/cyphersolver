@@ -1,0 +1,3 @@
+# 6 June 1918, XI/481.5/77, part 1, PDF p. 153
+
+Please communicate to Gen. García, if he has arrived, or else order it yourself, the following instruction of the General in Chief: "Order that no fewer than three hundred men be organised from the Defensas of Providencia, Valle de Olivos and Balleza, and once that column is ready you are to give the command to the senior officer, with instructions that they march to Santa Cruz de Herrera, making sure to be there without fail on the day of the attack, and giving him besides all the instructions you think fit." Please reply that you have carried out this order. Affectionate greetings. The General commanding military operations, E. Martínez.

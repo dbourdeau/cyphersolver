@@ -206,6 +206,74 @@
     "image_quality": "good",
     "notes": "One copy by an agent who knew part of the key. A second copy without the key covers 17 texts of both volumes and both codes; see DISAGREEMENTS.md in moermann1731/verification/late-1731."
    }
+  },
+  {
+   "id": "wien196-2-1731-late-second",
+   "read": "not read",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 196/2, images 026, 030, 040, 041, 066",
+   "date": "8 to 19 December 1731",
+   "year": 1731,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Count Törring, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 167,
+    "distinct": 92,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/numbers-late-1731-second-wien196-2.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images, full size; not in this repository",
+    "image_quality": "good",
+    "notes": "One copy by an agent who knew much of the key. A second copy without the key covers image 66. See DISAGREEMENTS.md in moermann1731/verification/late-1731-second."
+   }
+  },
+  {
+   "id": "wien197-1731-late-second",
+   "read": "not read",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 197, images 005, 014, 017, 024, 039, 044, 053, 066, 093, 103, 106, 135, 136, 139, 168, 174, 183",
+   "date": "September to December 1731",
+   "year": 1731,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Count Törring, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 132,
+    "distinct": 63,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/numbers-late-1731-second-wien197.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images, full size; not in this repository",
+    "image_quality": "good",
+    "notes": "One copy by an agent who knew much of the key. A second copy without the key covers image 106. See DISAGREEMENTS.md in moermann1731/verification/late-1731-second."
+   }
   }
  ],
  "system": {
@@ -326,6 +394,17 @@
    ],
    "what": "Key unchanged on drafts of late 1731 (Wien 196/2 and 197), seven lots: six meet the pass mark set in advance (rank 1 of 2,001, z 3.14 to 5.99), image 65 of Wien 197 does not (rank 60, z 1.90). Two texts do not pass with grades A and B alone, a third comes second. 1010 cipher words: 624 sure, 274 probable, 5 supplied, 107 open.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Key unchanged on what was left of Wien 196/2 and 197: image 66 meets the pass mark (rank 1 of 2,001, z 4.57); image 168 of Wien 197 (rank 29) and the short pieces together (rank 502) do not. 206 cipher words: 120 sure, 67 probable, 19 open. The values proposed in the first lot, tested once on these pages: rank 1 of 2,001.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -333,7 +412,7 @@
   "fraction_read": 0.661,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "outcome.texts, cipher words, strict: 1079/1630; probable, weak and open words are holes. With the probable ones 1366/1630 = 0.838. The count includes the control pages of Wien 227 (179/286), which are decoded, not read. Before the joined key of moermann1735: 847/1637. Not included: the late-1731 texts of Wien 196/2 and 197 (624/1010), decoded, not read.",
+  "fraction_read_source": "outcome.texts, cipher words, strict: 1079/1630; probable, weak and open words are holes. With the probable ones 1366/1630 = 0.838. The count includes the control pages of Wien 227 (179/286), which are decoded, not read. Before the joined key of moermann1735: 847/1637. Not included: the late-1731 texts of Wien 196/2 and 197 (624/1010, and 120/206 in a second lot), decoded, not read.",
   "key": "partial",
   "method": "read with known key",
   "method_basis": "Key built by the same contributor on these drafts and extended on Wien 245, 246 and 253; corrected and extended here.",
@@ -380,7 +459,7 @@
    {
     "item": "late 1731 (Wien 196/2 and 197)",
     "blocker": "workable",
-    "detail": "one copy only outside 17 texts; image 65 of Wien 197 fails the test; proposed values not validated; names with a letter before the number open"
+    "detail": "one copy only outside 19 texts; image 65 of Wien 197, image 168 and the short pieces fail the test; proposed values not validated; names with a letter before the number open"
    }
   ],
   "texts": [
@@ -618,6 +697,52 @@
     "holes": 108,
     "read_share": 0.642,
     "note": "Every probable, supplied or open word counts as a hole; 83 are probable. The English file is a condensed summary. Not in outcome.fraction_read. No review yet."
+   },
+   {
+    "doc": "wien196-2-1731-late-second",
+    "transcription": [
+     "transcription/wien196-2-image026-041-short-pieces.txt",
+     "transcription/wien196-2-image066-1731-12-19.txt"
+    ],
+    "decryption": [
+     "decryption/wien196-2-image026-041-short-pieces.txt",
+     "decryption/wien196-2-image066-1731-12-19.txt"
+    ],
+    "language": "fr",
+    "state": "decoded, not read",
+    "reading": "reading/wien196-2-french-second.md",
+    "translation": "reading/wien196-2-french-second_en.md",
+    "summary": "Six ducats for a letter of a spy at u.138, whose cipher is hoped for; headings of papers from the usual informant.",
+    "cipher_markup": "**",
+    "cipher_words": 110,
+    "holes": 47,
+    "read_share": 0.572,
+    "note": "Every probable, supplied or open word counts as a hole; 38 are probable. The English file is a condensed summary. Not in outcome.fraction_read. No review yet."
+   },
+   {
+    "doc": "wien197-1731-late-second",
+    "transcription": [
+     "transcription/wien197-image005-174-headings.txt",
+     "transcription/wien197-image039-183-late-copies.txt",
+     "transcription/wien197-image106.txt",
+     "transcription/wien197-image168-1731-11.txt"
+    ],
+    "decryption": [
+     "decryption/wien197-image005-174-headings.txt",
+     "decryption/wien197-image039-183-late-copies.txt",
+     "decryption/wien197-image106.txt",
+     "decryption/wien197-image168-1731-11.txt"
+    ],
+    "language": "fr",
+    "state": "decoded, not read",
+    "reading": "reading/wien197-french-second.md",
+    "translation": "reading/wien197-french-second_en.md",
+    "summary": "The Palatine envoy tries to sound Mörmann; a note on the two \"known ministers\"; headings of copied papers of the Imperial conference.",
+    "cipher_markup": "**",
+    "cipher_words": 96,
+    "holes": 39,
+    "read_share": 0.593,
+    "note": "Every probable, supplied or open word counts as a hole; 29 are probable. The English file is a condensed summary. Not in outcome.fraction_read. No review yet."
    }
   ],
   "key_file": "key.tsv"

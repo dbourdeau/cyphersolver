@@ -1,6 +1,6 @@
 # lotti1485: Luigi Lotti, Rome, to Lorenzo de' Medici, 31 July 1485 (catalogue 2558)
 
-Status: read in part; confirmed by the writer's clear repeat (no. 12). Letter (MAP LII no. 11, 12 lines) and the slip filed with it ("12 bis", 4 lines). Key replay: 143 words of the reading in the cipher passages, 127 as the key gives them (88.8 %), 10 with marked letters, 6 unread; 8 open code signs not counted.
+Status: read in part; confirmed by the writer's clear repeat (no. 12). Letter (MAP LII no. 11, 12 lines) and the slip filed with it ("12 bis", 4 lines). Key replay: 142 words of the reading in the cipher passages, 126 as the key gives them (88.7 %), 10 with marked letters, 6 unread; 7 open code signs not counted. (Until 28 Dec 2026: 127 of 143; *facciate* was then counted as two words around an open sign.)
 
 ## What it is
 
@@ -14,15 +14,19 @@ Context: July 1485 is the Barons' War (Innocent VIII against Ferrante of Naples,
 
 A sign substitution of invented signs, with two or three signs for some letters (a: ⊥ ÷ =; e: % T and q with a plain tail; i: n-shape, ·|·, dots over a bar; o: 3 and q with a crossed tail), double-letter signs (∞ ss, φ ll, ∃ bb), a sign for et, and single signs for persons (code). No word division; the writer leaves gaps between runs of cipher and clear text.
 
-The key comes from the sister letter no. 13 (22 August 1485), which carries a contemporary decipherment written under its cipher lines. The Gemini agent built the table from those glosses; Claude checked it against no. 11 and the slip and added four signs found here: ∃ = bb (debbe, gabbato; the no. 13 gloss gives "debbe" over the same sign), □ = r (celerime, torre), a line with two dots below = v (trovato, nuove), and the difference between the plain-tail q (e) and the crossed-tail q (o).
+The key comes from the sister letter no. 13 (22 August 1485), which carries a contemporary decipherment written under its cipher lines. The Gemini agent built the table from those glosses; Claude checked it against no. 11 and the slip and added four signs found here: ∃ = bb (debbe, gabbato; the no. 13 gloss gives "debbe" over the same sign), □ = rr (celerrime, torre; r until 28 Dec 2026), a line with two dots below = v (trovato, nuove), and the difference between the plain-tail q (e) and the crossed-tail q (o).
 
 At 1272 px the signs r (ξ) and q (5) look alike. Where the image shows 5 and the word needs r (passare l.3, Hercole l.9), the transcription keeps Q and the reading marks [r].
 
-control.py: with the key, 495 of 622 cipher letters fall in Italian or Latin words of 4+ letters (repository lexicons); 2000 keys with the same values shuffled among the signs: mean 148, maximum 290, none as high.
+control.py: with the key, 501 of 625 cipher letters fall in Italian or Latin words of 4+ letters (repository lexicons); 2000 keys with the same values shuffled among the signs: mean 145, maximum 307, none as high.
 
 ## The writer's clear repeat (no. 12)
 
 The next letter in the filza, no. 12 (Rome, 3 August 1485), is Lotti's own clear repeat of this cipher letter: "... scripsi ad V. M.tia per la via delle poste, in cifra; voglo replicare ...". It was found after this folder was first submitted; the cipher had been read without it. Its passages agree with the reading in nine places (parallel_no12.md): the Romagna passes, the leader of the passage whose name is not known, "a quo omnia intelligit", the little tumult, Livorno and Porto Ercole, the guard at Pisa, and the poor man who would have come. It adds Siena and "la festa d'agosto", the Meloria, and probably that the fleet is the Genoese. It gives no values for the code signs, so the holes stay. Only the passages read with confidence are used. A full transcription of no. 12 is not made: it is further work on a clear letter, not a gap in the cipher reading, so it is not listed under Remaining gaps (where a `workable` blocker would claim the open-avenues tier; review round 18, PR #2738).
+
+## The same key in six letters to Niccolò Michelozzi (issue #4782, 28 Dec 2026)
+
+Tarruck Wheeler, with Claude, found that this key opens five letters of 1484 and 1485 from Rome to Niccolò Michelozzi (Florence, BNCF, Ginori Conti 29.83, cc. 22r, 23r, 24r, 26r, 29r; catalogue 11371), and that their writer is Luigi Lotti. Cc. 23r and 24r are signed "Tuus Loisius Andree Lott..", seen in the review. The review ran the key over the first cipher line of c. 29r and got *l'amico dice che per buono respecto*, as the note of the time above it says. These notes give two values used here: R with a tail = cc (*uccella*, c. 24r) and the square = rr (*torre*, c. 29r). The letter of 10 November 1486 (c. 33r) has another key. The letters are not in this folder: the sign-by-sign copy has been asked for.
 
 ## Human image check
 
@@ -45,8 +49,8 @@ William L. L. Williams V answered 34 questions on enlarged crops in four rounds 
 - d11 l.12, first sign - read: Q; checked: image, decode, transcription; 5 or ξ undecided at this size (W. Williams could not tell); unread in the reading.
 - slip l.1, "essere venute nuove" - read: E3 ... E3 ... O2 V E1; checked: image, decode, transcription; W. Williams: both q-shapes in essere/venute plain, the q in nuove crossed, then the line with dots below.
 - slip l.1, after "nuove" - read: SS M I1 R L E1 C1 C2 I2 R A1 N E3 M A2 R A1; checked: image, decode, transcription; W. Williams: the group is cipher signs, not the clear word "come"; unread.
-- slip l.2, sign in "fa?iate" - read: RX (R with a tail), no value; checked: image, decode, transcription; W. Williams: one sign; facciate would need cc (not supplied).
-- slip l.2, plain and crossed q in "ideo", "celerime", "providendum" - read: O2, E3, E3; checked: image, decode, transcription; tails not checked one by one by a second reader.
+- slip l.2, sign in "fa?iate" - read: RX (R with a tail) = cc, facciate; checked: image, decode, transcription; W. Williams: one sign; the value comes from *uccella* on Ginori Conti 29.83 c. 24r (below).
+- slip l.2, plain and crossed q in "ideo", "celerrime", "providendum" - read: O2, E3, E3; checked: image, decode, transcription; tails not checked one by one by a second reader.
 - slip l.3 clear words after "non vi scordi" - read: not transcribed; checked: image, decode, transcription; clear text, so the decode does not apply; W. Williams confirms "non vi scordi"; the next words are not legible at this size.
 
 ## Second reading, and a proposal for lines 4-5 (issue #3958, 25 Dec 2026)
@@ -58,7 +62,7 @@ For lines 4-5 the proposal is *nomen ducis transit[u]ri ignorat*, "he does not k
 ## Remaining gaps
 
 - C1 and C2 (two code signs, letter l.3 and slip l.1) - blocker: no-key-material; single signs for persons; no gloss on no. 13 covers them; the Medici key lists for 1485 were not found.
-- Signs SA, OO, OD, QD, RX (one occurrence each) - blocker: too-short; one occurrence each and no gloss.
+- Signs SA, OO, OD, QD (one occurrence each) - blocker: too-short; one occurrence each and no gloss.
 - d11 l.11 end and l.12 first sign; slip l.1 after "nuove"; slip l.2 "te" and "bere" - blocker: illegible; not resolved at 1272 px, the largest image served; a sharper image of the leaves would settle them.
 - The sense of l.4-5 ("nomen ducis transit-ri ignorat") - blocker: open-codes; the letters are read but the sentence depends on the unread signs around it.
 - The clear words on slip l.3 - blocker: illegible; small hand at 1272 px.

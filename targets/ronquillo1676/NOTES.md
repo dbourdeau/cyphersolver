@@ -120,6 +120,46 @@ Núñez in Stockholm, and Ronquillo and Balbases at Nijmegen. Carpio in Rome use
 Per-letter coverage (from `read.py`): R966 88%, R967 87%, R968 83%, R969 87%, R970 77%, R971 94%, R972 89%, R973 86%,
 R974 93%, R975 89%, R976 70%, R977 88%, R978 93%, R979 92%, R980 89%, R981 89%, R982 71%, R983 89%, R984 86%, R1001 93%.
 
+## R982 and R984, v2 reading (28 Dec 2026)
+
+The 32 hole marks of the two letters without a margin were read again on fuller views, then a second time by a reader
+who had not seen the first result. The images were viewed in Brice Dudout's Chrome on the DECODE site, for private use;
+none is in this repository. Credit for the images and records: DECODE, R982 and R984.
+
+- Files: `read/R982_v2.md`, `read/R984_v2.md` (texts), `read/CHANGEMENTS-2E.tsv` (what the second reading changed),
+  `txi/R982_v2.tsv`, `txi/R984_v2.tsv` (figures of both readers at each hole), `r982-r984-v2-frozen/` (hole list, both
+  readings, their SHA-256 sums and the comparison, in French, as written), `scripts-portable/` (rebuild and counts).
+  The earlier Spanish readings, the `txi/` files and `keyx.py` are unchanged. `read/R982_en.md` and `read/R984_en.md`
+  now translate the v2 texts, with the probable words marked [?word] ([?word]† when one reader only has them).
+- Independence is limited: both readers are AI models and had the same starting point (this folder's reading, notes and
+  `txi/`), the same images and the same key. Their agreement is not that of two palaeographers.
+- Key: the completed Balbases 1677 key (`keyx.py`), unchanged. Signs: the readers agree at 27 of 32 holes. Words: 19
+  agree, 4 agree in part (A6, A14, B8, B15), 2 differ (B1, B12), 5 are closed by one reader only (A5, A15, B4, B7,
+  B11), 2 are open for both (B3, B16). `dul` in A7 is a sixth word closed by one reader only.
+- Three signs that `txi/` ran together with others, and that `keyx.py` does not have: the p without a bar = m
+  (ambiguedad, tambien; the second reader writes it g), the barred r = a (todas, qual), the barred 7 = e (holandeses).
+- Error corrected: "estas manos", given as certain, is "estas materias" (ac 71 67 ya).
+
+Counts with `share` of `research/reading_audit/v10_relabel.py`, words read / holes:
+
+| letter | (a) before | (b) probable words are holes | (c) probable words counted as read | (d) as (c), the six one-reader words are holes |
+|---|---|---|---|---|
+| R982 | 330 / 31 = 0.914 | 343 / 13 = 0.963 | 356 / 0 | 353 / 3 = 0.992 |
+| R984 | 505 / 16 = 0.969 | 504 / 15 = 0.971 | 517 / 2 = 0.996 | 514 / 5 = 0.990 |
+
+Only (b) follows the README rule and compares with (a). In (c), R982 shows no hole because guesses count as words
+there and the opening signs M and 491 are not counted: it does not say that the letter is fully read. With M and 491 as
+two holes, (b) is 343 / 15 = 0.958. The words outside the holes were not checked again. `profile.json` has 0.958 for
+R982 and 0.971 for R984. R982 stays read in part: ambiguedad, Mequelemburg, todas, tras and holandeses count as read here but
+hang on signs that `keyx.py` does not have; with these five as holes it is 338 / 20 = 0.944.
+
+Still open:
+- 138 and the short group es § (R984); M and 491 (R982).
+- One reader only: 95 (amigos?), dul (marques?), cop (Londres?), 113 (corte?), cus (hombres?), "Epans" (not identified).
+- Weak: "ni me atrevere" (the group is 67, neither no nor ni); "hermana de la Duquesa de Zel" (the image has can, while
+  the R968 margin gives cen = hija; no gloss proves hermana); "Madama de Arvorg" (Harburg possible, to be checked).
+- DECODE's status "non-decrypted" for the two records, as noted in the table above on 21 Sept 2026, is out of date.
+
 ## Transcription formats (the only real work)
 
 DECODE's transcribers used three conventions:
@@ -164,7 +204,7 @@ DECODE's margin transcription where there is one). 22 Oct 2026: `keyx.py` (key +
 ## Remaining gaps
 
 - R983 f. 1 passage, many holes - blocker: illegible; the margin is faded almost to nothing on the DECODE scan and groups l, c, 1q, L2, pA, 11, 300 are not in the key
-- R982 opening groups and about ten phrase-level holes (12 marks, 27 unread words by the count of 14 Nov 2026); R984 about 11 code groups (M, 491, 36, dul, lop, 188, the al of "los [al]eses", 113, 138, cus, 600) - blocker: no-key-material; no margin on either letter and no gloss that fits these codes in the eighteen margins; [?habra] and [?tenemos] hang on figures (21/31, bc/oc) that two readings of the image did not settle
+- R982 the opening signs M and 491 and thirteen probable words; R984 138, a short group (es §) and thirteen probable words - blocker: no-key-material; no margin on either letter, and M, 491, dul, cop, 95, 113, 138, cus, 600 and can have no gloss in the eighteen margins
 - single uncertain words in R966, R967, R968, R971/R972, R976, R977, R979, R981, R1001 - blocker: illegible; margin faded or blotted at that word and the figures do not settle it
 
 ## Escalation

@@ -478,6 +478,40 @@
     "from": "Silao",
     "to": "Veracruz"
    }
+  },
+  {
+   "id": "ahsedena-xi-481-5-316-1-p184",
+   "read": "read in part",
+   "shelfmark": "AHSEDENA, Operaciones Militares, exp. XI/481.5/316, vol. I, PDF p. 184; office decipherment p. 183",
+   "date": "15 May 1915",
+   "year": 1915,
+   "country": "Mexico",
+   "route": "R. P. Denegri (San Francisco) -> Venustiano Carranza (Veracruz)",
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The decipherment typed in the office of Carranza's staff on 16 May 1915, PDF p. 183 of the same file, in front of the cable.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 53,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_denegri_1915-05-15.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Two copies by one AI agent of the contributor, the second closed before it was compared but not blind; the 53 letters agree. No person has compared them with the scan",
+    "image_quality": "good",
+    "notes": "Typed. No cipher letter doubtful."
+   },
+   "places": {
+    "from": "San Francisco",
+    "to": "Veracruz"
+   }
   }
  ],
  "system": {
@@ -588,6 +622,15 @@
    ],
    "what": "Two telegrams of General Obregón to Carranza, 23 and 30 April 1915 (AHSEDENA XI/481.5/118, pp. 82 and 87), read with the key of 1.24.1 and 1.33.1 (rows starting Q, G, Q, K) and compared with the decipherments typed in Carranza's office in 1915 (pp. 81 and 86), which played no part in finding the key: 64 of 68 and 183 of 193 numbers give the office's letter; 7 of 10 and 28 of 36 cipher words come out whole. Doubtful digits were settled with the office sheets in view. The number 95, a, gives the fourth row.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Cable of R. P. Denegri to Carranza, 15 May 1915 (AHSEDENA XI/481.5/316, vol. I, p. 184), compared with the decipherment typed in Carranza's office in 1915 (p. 183): it uses the table of 1.32.1. The eight pairs found from 1.32.1 give the office's letter in 39 of 41 places; the office sheet adds b-q, i-k and u-v. 8 of 11 cipher words come out whole with the eleven pairs, 2 of 11 with the eight alone. The new pairs do not occur in 1.32.1, whose reading does not change; t-ñ is an inference and is not applied.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -645,6 +688,14 @@
     "note": "found and transcribed with Claude, with the office decipherments; the key is Prabal Gupta's",
     "date": "2026-12-28",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/3298"
+   },
+   {
+    "who": "montalvo",
+    "role": "transcription",
+    "covers": "Denegri's cable of 15 May 1915",
+    "note": "found and transcribed with Claude, with the office decipherment, which gives the pairs b-q, i-k and u-v; the other eight pairs are Prabal Gupta's",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3265"
    }
   ],
   "gaps": [
@@ -661,7 +712,7 @@
    {
     "item": "1.32.1 read from its own 21 letters, one sign like ñ where t is needed",
     "blocker": "too-short",
-    "detail": "21 letters give no second occurrence to confirm it"
+    "detail": "21 letters give no second occurrence to confirm it; Denegri's cable of 15 May 1915 has the same table and bears out the eight pairs, but t-ñ stays an inference"
    },
    {
     "item": "15 cipher words the reading repairs without a bracket (decryption.txt gives other letters: gralen, ricauf, pertrechoi, dispocion, dollores and others), counted as holes in the cipher-word share",
@@ -687,6 +738,11 @@
     "item": "Obregón, 23 and 30 April 1915: three and eight cipher words with a wrong or illegible number",
     "blocker": "needs-physical-access",
     "detail": "on the only copies known; the sheets could settle the digits the scan leaves open, only the sender's draft could mend the slips; the office decipherments give all the words"
+   },
+   {
+    "item": "Denegri, 15 May 1915: three cipher words with a wrong letter (queda[n], has[t]a, vein[t]idós)",
+    "blocker": "needs-physical-access",
+    "detail": "on the only copy known; a key sheet or another message in this table could settle t; the office decipherment gives the three words"
    }
   ],
   "notes": "Keys, transcription and reading by Prabal Gupta; checked by the project against his files and a word-list control, not against the scans. Priority open: the key family may be in print.",
@@ -800,6 +856,30 @@
     "summary": "The Villistas are cornering the Constitutionalist paper money to trade it abroad, and the towns the army does not reach are in a critical state; Obregón asks for a large issue of small notes and for agents to buy regional products and grain.",
     "cipher_markup": "**",
     "note": "Read in Carranza's office in 1915. 28 of 36 cipher words come straight from Prabal Gupta's key of May 1915, 19 of them with a digit the image does not decide (chosen with the office sheet in view, so not independent evidence for the key; 9 of 36 without them); 8 have a wrong or illegible number, or a letter mended in clear, and are holes. The office sheet gives all eight."
+   },
+   {
+    "doc": "ahsedena-xi-481-5-316-1-p184",
+    "label": "R. P. Denegri to Carranza, 15 May 1915 (AHSEDENA XI/481.5/316, vol. I, p. 184), deciphered in Carranza's office in 1915",
+    "transcription": "transcription_denegri_1915-05-15.txt",
+    "decryption": "decryption_denegri_1915-05-15.txt",
+    "reading": "reading_denegri_1915-05-15.md",
+    "contemporary": "office_copy_denegri_1915-05-15.txt",
+    "translation": "translation_denegri_1915-05-15.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.727,
+    "cipher_words": 11,
+    "holes": 3,
+    "summary": "The consul in San Francisco reports favourable engineers' reports on the ship Manila, says that six days of option are left, until the 22nd, and asks whether to send the reports by telegraph.",
+    "cipher_markup": "**",
+    "note": "Read in Carranza's office in 1915. 8 of 11 cipher words come straight from eleven letter pairs: eight found by Prabal Gupta from 1.32.1 and three (b-q, i-k, u-v) taken from the office sheet, so the count is not independent of it; with his eight pairs alone it is 2 of 11. No cipher letter is doubtful on the image, so the count is the same with and without doubtful letters. queda[n], has[t]a and vein[t]idós have a letter the pairs do not give and are holes; the office sheet gives all three. The pair t-ñ is an inference and is not applied.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4802 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "The Spanish is whole and agrees with the office decipherment of 1915. 8 of 11 cipher words come straight from the eleven pairs; the office sheet supplies a letter in the other three. The 53 cipher letters were compared with the scan of p. 184 in the review: no difference. The office sheet (p. 183) was not opened. No person has checked the reading or the image."
+    }
    }
   ]
  }

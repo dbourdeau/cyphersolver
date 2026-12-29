@@ -1,0 +1,173 @@
+{
+ "schema_version": 1,
+ "target": "felicista1922/letter_1922-01-28",
+ "title": "E. Torres, León, 28 January 1922 (CEHM-Carso DCXXI.4.347.1) (addition to felicista1922)",
+ "documents": [
+  {
+   "id": "DCXXI.4.347.1",
+   "read": "not read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.4.347.1",
+   "date": "28 January 1922",
+   "year": 1922,
+   "country": "Mexico",
+   "route": "E. Torres, León -> The Gonzalez Mercantil Co., New Orleans [Félix Díaz]",
+   "places": {
+    "from": "León, Guanajuato",
+    "to": "New Orleans"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": true,
+    "source": "No gloss. The rest of the letter is in clear."
+   },
+   "length": {
+    "tokens": 3,
+    "distinct": 3,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/4/347/1/DCXXI.4.347.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Copied twice; the second copy was made from images with the period notes painted over."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "The 9 x 9 grid of felicista1922; three signs.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 3,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "partial",
+  "digit_groups": {
+   "separation": "mixed"
+  },
+  "sibling_key": "felicista1922."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Repository and pull requests searched on 28 Dec 2026. DECODE by query, HCPortal, Cryptiana and Narváez's book of 2019 not checked for these letters."
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout asked for the work. No person has checked the transcription or the reading.",
+  "tools": [
+   "decrypt.py",
+   "targets/amaya1922/verification/test.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The published grid gives dia; seven other tables of the same papers give no word.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Published table of the same papers.",
+  "first_break": false,
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "1 clean cipher words of 1 (decrypt.py)",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "too short",
+   "notes": "Three signs."
+  },
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "Lead 12919.",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "note": "The grid of targets/felicista1922.",
+    "date": "2026-12-15"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "Copies, comparison with the published tables, and the test. With Claude agents.",
+    "date": "2026-12-28"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "a reader's grade",
+    "blocker": "workable",
+    "detail": "No reader outside this work has seen the text."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "DCXXI.4.347.1",
+    "label": "DCXXI.4.347.1, 28 January 1922",
+    "transcription": "transcription.txt",
+    "decryption": "texts/DCXXI.4.347.1_decryption.txt",
+    "reading": "texts/DCXXI.4.347.1_reading.md",
+    "translation": "texts/DCXXI.4.347.1_translation.md",
+    "language": "es",
+    "state": "decoded, not read",
+    "read_share": 1.0,
+    "cipher_words": 1,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "The writer cannot say whether he will have to be \"working\" by the 1st (or 10th) of next month.",
+    "note": "No note of the time on it."
+   }
+  ],
+  "notes": "No reading_review: it is for the reviewer. No image in the repository; the scans are linked."
+ }
+}

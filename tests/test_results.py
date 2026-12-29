@@ -69,6 +69,14 @@ class Add(unittest.TestCase):
         self.assertEqual(R.section(self.data, 'notsolved')['rows'], [])
         self.assertEqual(R.section(self.data, 'known')['rows'][0]['extent'], 'complete')
 
+    def test_folders_sharing_a_page_keep_their_records(self):
+        # 28 Dec 2026: on group pages each new record overwrote the one before it
+        other = dict(self.rec, where=self.rec['where'].replace('targets/ab1600', 'targets/ab1600b'))
+        self.assertEqual(R.add(self.data, 'ct', self.rec), [])
+        self.assertEqual(R.add(self.data, 'ct', other), [])
+        self.assertEqual(len(R.add(self.data, 'ct', self.rec)), 1)
+        self.assertEqual(len(R.section(self.data, 'ct')['rows']), 2)
+
     def test_add_refuses_wrong_fields(self):
         before = copy.deepcopy(self.data)
         with self.assertRaises(SystemExit):
