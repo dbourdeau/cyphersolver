@@ -61,3 +61,10 @@ The other groups have to be compared too, above all those with a 2, a 9, or a 7 
 
 ### 220 DPI scan verification (25 Dec 2026)
 Four visually confirmed handwriting corrections applied after 220 DPI inspection: grp[23] 16572 -> 16512 (dotted unbarred 1 on p. 71; restores Третьим), grp[54] 34232 -> 34732 (barred 7 on p. 72), grp[57] 16429 -> 16479 (barred 7 on p. 72; restores же[л]ал replacing prior и[ск]ал), and grp[96] 03200 -> 03700 (barred 7 on p. 72). All remaining 12 marked words were verified at 220 DPI as ink-confirmed slips on this single-witness sheet (blocker set to illegible).
+
+## 250 DPI Scan Re-Verification (29 December 2026)
+
+- Re-checked every remaining bracketed group against 250 DPI archival renders of CAW-WBH I.301.8.660 part 4, PDF pp. 71–72.
+- Confirmed all 12 remaining bracketed words match the actual ink on the sheet (`99103`, `34278`, `27135`, `40359`, `62910`, `92011`, `02686`, `61265`, `33136`, `16512`, `50772`, `63512`).
+- Corrected clear closing reference in `transcription.txt` from `nr 2098/s` to `nr 2098/4` per p. 72 scan ink.
+- Replay counts unchanged: **40/52 exact words (76.9%)**, 220/238 exact pairs (92.4%), 0.0% unmarked.
