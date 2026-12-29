@@ -1,0 +1,197 @@
+{
+ "schema_version": 1,
+ "target": "olvera1876",
+ "title": "General Rafael Olvera, Colonel A. F. Valle, and Minister of War Ignacio Mejía, Querétaro: three reversed-alphabet numerical nomenclator telegrams, May–June 1876 (catalogue 13042)",
+ "documents": [
+  {
+   "id": "13042",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11355, PDF pp. 161, 178, 179",
+   "year": 1876,
+   "date": "1876-05-29/1876-06-08",
+   "country": "Mexico",
+   "route": "General Rafael Olvera & Colonel A. F. Valle (Querétaro) <-> Minister of War Ignacio Mejía (Mexico City)",
+   "places": {
+    "from": "Querétaro",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Decoded with the shared reversed-alphabet numerical nomenclator key of targets/rocha1873 (Andrew Beling); corroborated by Mejía's clear reply on p. 161 ('coronel Reyes', 'dragones') and Mejía's own cipher reply on p. 179."
+   },
+   "length": {
+    "tokens": 312,
+    "distinct": 49,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Transcribed from 220 DPI renders of Memórica México scans of AHSEDENA XI/481.4/11355, PDF pp. 161, 178, 179.",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "nomenclator"
+  ],
+  "summary": "Reversed Spanish alphabet numerical substitution (1=z .. 28=a; 24 attested letter codes including 17=ll and 23=c) combined with an alphabetical nomenclator (29..308; 11 confirmed, 13 open), identical to targets/rocha1873.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 35,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "during attempt",
+   "used": true,
+   "where": "Same key as targets/rocha1873 (Andrew Beling, PR #4341, 27 Dec 2026: 23=c, 148=la, 150=los, 229=que, 253=se, 121=fuerza); the project also noted this key for catalogue 13042 on 23 December 2026 (vetting.key_held)."
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival decipherment and verification; AI collaborator (Gemini) downloaded AHSEDENA XI/481.4/11355 from Memórica México, transcribed all cipher passages on PDF pp. 161, 178, and 179, applied targets/rocha1873's key alongside 6 nomenclator values attested here, and ran replay and 5,000-trial permutation controls.",
+  "models": [
+   "Gemini"
+  ],
+  "tools": [
+   "targets/olvera1876/replay.py",
+   "targets/olvera1876/control.py"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "access",
+   "what": "Downloaded AHSEDENA XI/481.4/11355 (PDF pp. 161, 178, 179) from Memórica México and recorded URLs and SHA-256 in sources.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "repeat/pattern analysis"
+   ],
+   "what": "Transcribed all 312 numeric code groups across pp. 161, 178, and 179 (including the additional p. 179 passages and Mejía's cipher reply), applied targets/rocha1873's key (23=c, 148=la, 150=los, 229=que, 253=se, 121=fuerza), and confirmed 17=ll plus 6 nomenclator codes (29=al, 64=coronel, 76=de, 95=el, 127=gral, 308=una).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Verified mechanical replay (292/292 mapped units exact = 100.0%, 20 open/obscured tokens, 0.0% unmarked diff) and 5,000-trial Spanish trigram permutation control on the 24 letter codes (Z = +13.58, 0/5000).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "first_break": false,
+  "method": "read with known key",
+  "method_basis": "Read with the shared reversed-alphabet numerical nomenclator key of targets/rocha1873 (Andrew Beling; project noted key on 23 Dec 2026) plus 6 nomenclator values and 17=ll attested here: 292/312 tokens (93.6%) decoded verbatim, 82/104 cipher words read cleanly (78.8%), Z = +13.58 (0/5000).",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher with solution",
+    "date": "2026-12-23",
+    "note": "Catalogue entry 13042 and earlier key note / partial screening draft from the hunt of 23 Dec 2026"
+   },
+   {
+    "who": "ajbeling",
+    "role": "key or decipherment used",
+    "date": "2026-12-27",
+    "note": "Shared reversed-alphabet numerical nomenclator key in targets/rocha1873 (PR #4341: 23=c, 148=la, 150=los, 229=que, 253=se, 121=fuerza)"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "date": "2026-12-28",
+    "note": "Full transcription of all three telegrams (312 code groups across pp. 161, 178, 179), application and extension of rocha1873 key (adding 17=ll and 6 nomenclator values), Spanish reading, English translation, replay, and 5,000-trial control, with Gemini"
+   }
+  ],
+  "fraction_read": 0.9359,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "292 of 312 numeric code groups decoded verbatim (82/104 cipher words read cleanly, 20 open/obscured tokens, 2 marked words, 2 garbled words on p. 179 L17, 0.0% unmarked diff).",
+  "verification": [
+   "statistical test",
+   "historical consistency",
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "model": "5,000-trial Spanish character-trigram permutation control (control.py)",
+   "file": "decryption.txt",
+   "tokens": 312,
+   "types": 49,
+   "tokens_per_type": 6.37,
+   "score": -9.1894,
+   "nulls": {
+    "permutation": {
+     "n": 5000,
+     "mean": -9.8073,
+     "sd": 0.0455,
+     "max": -9.487,
+     "z": 13.58,
+     "p": 0.0
+    }
+   },
+   "verdict": "pass",
+   "notes": "5,000 random permutations of the 24 single-letter values (1..28) in key.tsv on the 263 letter tokens (265 chars) of #13042: Z = +13.58, 0/5000 (embedded_es_corpus)."
+  },
+  "key_evidence": "Shared targets/rocha1873 reversed-alphabet numerical key (1=z .. 28=a, 23=c, 17=ll) + 11 nomenclator codes decode 292/312 tokens verbatim across Olvera's, Valle's, and Mejía's telegrams, corroborated by Mejía's clear reply ('coronel Reyes', 'dragones') on p. 161.",
+  "provenance": "contributed",
+  "texts": [
+   {
+    "doc": "13042",
+    "label": "Catalogue 13042 · 1876-05-29 & 06-08 · Gen. Rafael Olvera, Col. A. F. Valle & Minister Ignacio Mejía (Querétaro <-> Mexico City)",
+    "state": "read in part",
+    "language": "es",
+    "transcription": [
+     "transcription.txt"
+    ],
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "Col. A. F. Valle warns (29 May 1876) that Gen. Rafael Olvera abandoned the Sierra Gorda before enemy operations, met with Joaquín Martínez, and questions handing over convoy arms to Olvera; Minister Mejía replies in cipher discounting collusion between Olvera and Martínez; Olvera reports (8 June) readiness to march against Sóstenes Vega at Tolimán and requests Col. Reyes's dragoons.",
+    "cipher_words": 104,
+    "holes": 22,
+    "read_share": 0.7885
+   }
+  ]
+ }
+}
