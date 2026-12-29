@@ -152,7 +152,7 @@
   ],
   "sessions": 4,
   "first_date": "2026-09-18",
-  "last_date": "2026-12-24"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -259,6 +259,12 @@
    "kind": "literature search",
    "what": "No text of either letter in Google Books (29 searches) or in Le Grand, Histoire du divorce, vol. 3, OCR through 17 June 1530. Molini, Charriere and archive.org full text not searched.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Brice Dudout compared the five doubted signs of no. 21 with sample shapes, without seeing the reading; rule hashed before, four of four controls right. baille, tout and a now count as read; for fondement and lui no shape was chosen and they stay holes. No. 21: 125 of 132 cipher words, before 122.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -269,9 +275,9 @@
    "key extended or corrected"
   ],
   "class": "read in part",
-  "fraction_read": 0.907,
+  "fraction_read": 0.911,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Three letters in words: 740 of 816 (fr. 3071 no. 7, 235 of 245; fr. 2980 no. 21, 122 of 132; no. 22, 383 of 439). In signs, fr. 3071 no. 7 alone, texts/gramont1530_decode.md: 532 of the 536 transcribed cipher signs decode to a letter or word that reads in its sentence (4 signs without a value: ʃʃ, Z̄, #, ▣); 14 Nov 2026. The 18 Sept figure was an estimate of about 85 %.",
+  "fraction_read_source": "Three letters in words: 743 of 816 (fr. 3071 no. 7, 235 of 245; fr. 2980 no. 21, 125 of 132; no. 22, 383 of 439). In signs, fr. 3071 no. 7 alone, texts/gramont1530_decode.md: 532 of the 536 transcribed cipher signs decode to a letter or word that reads in its sentence (4 signs without a value: ʃʃ, Z̄, #, ▣); 14 Nov 2026. The 18 Sept figure was an estimate of about 85 %.",
   "key": "partial",
   "codes_open": {
    "open": 2
@@ -307,9 +313,9 @@
     "detail": "Closest blocker in the list: the signs can be read, but they do not spell the word wanted, and no other copy of the letter is known."
    },
    {
-    "item": "fr. 2980: eleven probable words, five in no. 21 and six in no. 22, each with a sign one reader doubted",
+    "item": "fr. 2980: eight probable words, two in no. 21 and six in no. 22, each with a sign one reader doubted",
     "blocker": "illegible",
-    "detail": "Ink-filled, worn or between two similar shapes. An AI cannot settle them under the read bar; a person's blind look at the shapes could. Four of the five would take no. 21 to 95%."
+    "detail": "Ink-filled, worn or between two similar shapes. An AI cannot settle them under the read bar. A person's blind look at the shapes settled three others in no. 21 on 29 Dec 2026 and left these two open; one of them would take no. 21 to 95%."
    }
   ],
   "notes": "14 Nov 2026: re-read from a sign-by-sign transcription, 532 of 536 signs. First reading (18 Sept), about 85 %: the Pope keeps Francisque on the mission instead of Gramont; Rodolfo Pio, bishop of Faenza, to congratulate the King on the return of the Queen and the princes.",
@@ -345,6 +351,12 @@
     "role": "pointer",
     "note": "francis.htm lists fr. 2980 nos. 21-22 as undeciphered and readable with this cipher",
     "source": "cryptiana francis.htm"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "five doubted signs of fr. 2980 no. 21 compared with sample shapes without the reading: three confirmed, two left open (29 Dec 2026)",
+    "date": "2026-12-29"
    }
   ],
   "texts": [
@@ -380,10 +392,10 @@
     "translation": "fr2980_no21_en.md",
     "language": "fr",
     "summary": "Gramont tells Villandry that the bearer has a separate article, addressed to Villandry but meant for the King, because the Pope pressed him to write what is in the long letters of the 20th and was shown all of those. If the King wishes to favour a party written with one sign (the Florentines?), it must be done secretly.",
-    "note": "122 of 132 cipher words. Holes: the first sign (cut), satasfaire for satisfaire, le and favoriser (first sign cut), HHW, and five probable words, marked *, with a sign one reader doubted (baillé, fondement, lui, tout, à).",
-    "read_share": 0.924,
+    "note": "125 of 132 cipher words. Holes: the first sign (cut), satasfaire for satisfaire, le and favoriser (first sign cut), HHW, and two probable words, marked *, with a sign one reader doubted (fondement, lui); a person who compared these signs with sample shapes chose none.",
+    "read_share": 0.947,
     "cipher_words": 132,
-    "holes": 10,
+    "holes": 7,
     "state": "read in part"
    },
    {

@@ -29,7 +29,7 @@ Villandry and to the King, fr. 2980 nos. 21-22, read in part on 24 Dec 2026 (bel
 - fr. 2980 no. 22, 25 other words with a sign without an accepted value, most of them signs that occur once - blocker: no-key-material
 - fr. 2980 no. 21, lines 1, 9, 14, first sign cut at the page edge; no. 22, nine words blotted, written over or cut at the fold - blocker: illegible
 - fr. 2980, the writer's slips and doubtful spellings: *satasfaire* in no. 21, fourteen in no. 22 (*iee*, *mai*, *sembera*, *minisres* ...) - blocker: illegible (the closest in the list: the signs can be read but do not spell the word wanted, and no other copy is known)
-- fr. 2980, eleven probable words marked * (no. 21: *baillé*, *fondement*, *lui*, *tout*, *à*; no. 22: *lettres*, *affaires*, *affection*, *maintenir*, *pense*, *vous*), each with a sign one reader doubted - blocker: illegible (a person's blind look at the shapes could settle them; four of the five would take no. 21 to 95%)
+- fr. 2980, eight probable words marked * (no. 21: *fondement*, *lui*; no. 22: *lettres*, *affaires*, *affection*, *maintenir*, *pense*, *vous*), each with a sign one reader doubted - blocker: illegible (a person's blind look at the shapes settled three in no. 21 and left its other two open; one more there would take no. 21 to 95%)
 
 Not gaps in the cipher, but open: the transcription is a single AI pass, not checked by a person against the image (three doubtful signs: L09 ñ?, L10 λ?, L11 ß?; the words they stand in read); and the clear close of the letter, in secretary hand after the cipher block, is still transcribed only in fragments (not re-read on 14 Nov).
 
@@ -77,7 +77,7 @@ Gramont, Rome, 20 May 1530: no. 21 to Villandry (f. 29) and no. 22 to the King (
 
 | | Signs | Cipher words | Read | Without the context values |
 |---|---:|---:|---:|---:|
-| no. 21 | 567 | 132 | 122 (92.4%) | 121 (91.7%) |
+| no. 21 | 567 | 132 | 125 (94.7%) | 124 (93.9%) |
 | no. 22 | 1,965 | 439 | 383 (87.2%) | 321 (73.1%) |
 
 `python targets/gramont1530/fr2980_check.py` applies `texts/fr2980_key.tsv` to the transcriptions, compares the result with the decodes and word lists, and counts.
@@ -85,13 +85,14 @@ Gramont, Rome, 20 May 1530: no. 21 to Villandry (f. 29) and no. 22 to the King (
 * **Key.** Lasry's and Tomokiyo's tables; 17 values from passages of fr. 3019 and fr. 3040 that the clerk deciphered; nine from the context of no. 22 (`basis` column). Each of the nine was forced in at least two different words for a reader who had the sign blanked, and is good at every place, except one n cut at the fold.
 * **Readers.** AI only (Claude) for the transcription, two readers and a third for the differences. One line of no. 22 was corrected after decoding: at line 7, signs 20 and 21, an override had been entered one place too far on. Gemini 4 Neon reviewed both letters. Codex (gpt-6.3-astra) declined to review a cipher; asked to match unclear handwriting to samples, without being told that the text is a cipher, it had seven of seven controls right and gave three of the five doubted signs of no. 21 as read here, the other shape for two (*lui*, *à*). That settles none of them. A person matched four doubtful signs of no. 21 to a sheet of shapes without line or word; seven of eight controls were right, and one doubt was settled.
 * **For the letter of 21 July.** ʃʃ and Z̄ (line 1, between *le* and *vouloir*) look like the double long s (`SS2`) and the barred z (`ZB`), nulls in Tomokiyo's table and at all 90 places here. # looks like the grid of strokes that opens and closes no. 22 (`GR`). The two images were not compared side by side, and nothing in that letter's files is changed.
+* **Five doubted signs of no. 21 compared by a person, 29 Dec 2026.** Brice Dudout compared each sign with sample shapes from the same letter, without seeing the reading expected; "none" and "illegible" could be chosen. The rule was written and hashed before any answer (SHA-256 `9767c0230c5d26b7d2bf13970aecbed69899544fed8080bb84e40dd3b0679271`, a local hash). Four of four controls were right. Three signs have the shape the reading needs: ZB in *baillé* (line 1), m in *tout* (line 8), LAM in *à* (line 10); these words now count as read. Two do not: for the first sign of *fondement* (line 5) no shape was chosen, "close to" the shape y "but a little different", where the reading needs XP; for the first sign of *lui* (line 8) none either, "unfinished, joined and struck through, looks like two characters not linked", nearest to LAM, where the reading needs LT. Both words stay holes. No. 21 goes from 122 to 125 of 132 words (94.7%), still under 95%. For *à* the answer goes against Codex, which had chosen LT.
 
 ## Transcription doubts
-- LT/LAM (no. 21 line 8 sign 1) - read: l in *lui* (probable); checked: image, decode; one of two readers doubted it, ink-filled head; Codex chose LAM, unsure
-- LAM/LT (no. 21 line 10 sign 35) - read: a in *a part* (probable); checked: image, decode; small and flat, no closed loop; Codex chose LT
-- m./n. (no. 21 line 8 sign 37) - read: t in *tout* (probable); checked: image, decode; Codex agreed
-- XP/[?] (no. 21 line 5 sign 1) - read: f in *fondement* (probable); checked: image, decode; loop filled with ink; Codex agreed
-- ZB/Z3 (no. 21 line 1 sign 9) - read: null in *baille* (probable); checked: image, decode; Codex agreed
+- LT/LAM (no. 21 line 8 sign 1) - read: l in *lui* (probable); checked: image, decode; one of two readers doubted it, ink-filled head; Codex chose LAM, unsure; a person chose none of the shapes, nearest LAM, perhaps two signs
+- LAM/LT (no. 21 line 10 sign 35) - read: a in *a part*; checked: image, decode; small and flat, no closed loop; Codex chose LT; a person chose LAM without seeing the reading, now counted as read
+- m./n. (no. 21 line 8 sign 37) - read: t in *tout*; checked: image, decode; Codex agreed; a person chose m without seeing the reading, now counted as read
+- XP/[?] (no. 21 line 5 sign 1) - read: f in *fondement* (probable); checked: image, decode; loop filled with ink; Codex agreed; a person chose none of the shapes, nearest y
+- ZB/Z3 (no. 21 line 1 sign 9) - read: null in *baille*; checked: image, decode; Codex agreed; a person chose ZB without seeing the reading, now counted as read
 - Q/[?] (no. 21 line 4 sign 1) - read: b in *bailler*; checked: image, decode; a person matched the shape to Q without seeing the word
 - r/EH, o/c, SS2/SF, AA/AAd, 4M/mX (no. 22 lines 35, 41, 51, 3, 5 and 9) - read: the first of the two; checked: image, decode, transcription; the readers differed or doubted; the words are probable (at line 51 the sign is a null before a word)
 - LAMd/LAM, LAM/LAMd, VVd/VV, B3/B2, BB/CS, n/m (no. 22 lines 7, 48, 49, 21, 14, 11, 38) - read: the word is a hole wherever the sign without a value was chosen, and *maintenir* in line 21 is probable; checked: image, decode, transcription
