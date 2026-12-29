@@ -1,6 +1,6 @@
 /* highlights.html only: the rules under body.pg-highlights, linked after style.css by _build_site.py (PAGE_CSS). */
 /* One contents block (four columns, each headed by a document), one slim bar that sticks, then four lists. Each list opens
-   with a full-width feature and sets the other four two by two on shared rows (subgrid), so headings, quotations and
+   with a full-width feature sets the others two by two on shared rows (subgrid) and, when the count is even, closes with a second full-width entry, so headings, quotations and
    links line up. Stories fold behind a button; the fold needs the page's script, which sets body.hl-fold. */
 /* the four lists keep clear of the outcome colours (green, blue, orange-red): amber, magenta, violet and ink */
 body.pg-highlights{--pink:#d977a0;--c-funny:var(--amber);--c-hist:var(--pink);--c-ing:var(--violet);--c-hard:var(--ink2)}
@@ -59,6 +59,9 @@ body.pg-highlights .hl-fig.who{display:grid;grid-template-columns:minmax(0,12rem
 body.pg-highlights .hl-fig.who img{width:100%;height:auto;aspect-ratio:1;object-position:50% 20%}
 body.pg-highlights .hl-fig.who .hl-glyph{display:flex;align-items:center;font:var(--fs-base)/1.75 var(--mono);color:var(--c);overflow-wrap:anywhere}
 body.pg-highlights .hl-fig.who figcaption{grid-column:1/-1}
+/* no image of the original may be shown: a panel with the opening of the cipher */
+body.pg-highlights .hl-fig.who.bare{grid-template-columns:minmax(0,1fr);align-content:start}
+body.pg-highlights .hl-fig.who.bare .hl-glyph{aspect-ratio:5/2;justify-content:center;text-align:center;padding:1rem;border:1px solid var(--rule);border-radius:var(--r-sm);background:var(--bg2)}
 body.pg-highlights .hl-fig figcaption{font:var(--fs-sm)/1.4 var(--ui);text-align:left;color:var(--muted);margin:0;padding:.5rem 0 0}
 body.pg-highlights .hl-body{display:flex;flex-direction:column;min-width:0}
 body.pg-highlights .hl-meta{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem .7rem;margin:.9rem 0 .4rem;font:var(--fs-ui)/1.4 var(--ui);color:var(--muted);align-self:start}
@@ -92,17 +95,18 @@ body.pg-highlights.hl-fold .hl:not(.open) .hl-story a{visibility:hidden}
   body.pg-highlights .hl{display:grid;grid-template-rows:subgrid;grid-row:span 6;padding-top:2.4rem}
   body.pg-highlights .hl-body{display:grid;grid-template-rows:subgrid;grid-row:2/7}
   body.pg-highlights .hl-more[hidden]{display:none}
-  /* the first of each list: the document beside the text, with the story open */
-  body.pg-highlights .hl:first-child{grid-column:1/-1;grid-row:auto;grid-template-rows:none;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 2.6rem;padding:0 0 2.2rem;border-bottom:1px solid var(--rule);border-radius:0}
-  body.pg-highlights .hl:first-child .hl-body{display:flex;grid-row:auto}
-  body.pg-highlights .hl:first-child .hl-meta{margin-top:0}
-  body.pg-highlights .hl:first-child h3{font-size:clamp(1.6rem,2.8vw,2.1rem)}
-  body.pg-highlights .hl:first-child .hl-fig{position:sticky;top:7.6rem}
-  body.pg-highlights .hl:first-child .hl-fig img{aspect-ratio:2}
-  body.pg-highlights .hl.tall:first-child .hl-fig img{aspect-ratio:8/7}
-  body.pg-highlights.hl-fold .hl:first-child .hl-story{max-height:none;-webkit-mask-image:none;mask-image:none}
-  body.pg-highlights.hl-fold .hl:first-child .hl-story a{visibility:visible}
-  body.pg-highlights .hl:first-child .hl-more{display:none}
+  /* the first of each list, and the last when it has no neighbour: the document beside the text, with the story open */
+  body.pg-highlights .hl:is(:first-child,:last-child:nth-child(even)){grid-column:1/-1;grid-row:auto;grid-template-rows:none;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 2.6rem;padding:0 0 2.2rem;border-bottom:1px solid var(--rule);border-radius:0}
+  body.pg-highlights .hl:last-child:nth-child(even){margin-top:2.4rem;padding:2.2rem 0 0;border-top:1px solid var(--rule);border-bottom:0}
+  body.pg-highlights .hl:is(:first-child,:last-child:nth-child(even)) .hl-body{display:flex;grid-row:auto}
+  body.pg-highlights .hl:is(:first-child,:last-child:nth-child(even)) .hl-meta{margin-top:0}
+  body.pg-highlights .hl:is(:first-child,:last-child:nth-child(even)) h3{font-size:clamp(1.6rem,2.8vw,2.1rem)}
+  body.pg-highlights .hl:is(:first-child,:last-child:nth-child(even)) .hl-fig{position:sticky;top:7.6rem}
+  body.pg-highlights .hl:is(:first-child,:last-child:nth-child(even)) .hl-fig:not(.who) img{aspect-ratio:2}
+  body.pg-highlights .hl.tall:is(:first-child,:last-child:nth-child(even)) .hl-fig img{aspect-ratio:8/7}
+  body.pg-highlights.hl-fold .hl:is(:first-child,:last-child:nth-child(even)) .hl-story{max-height:none;-webkit-mask-image:none;mask-image:none}
+  body.pg-highlights.hl-fold .hl:is(:first-child,:last-child:nth-child(even)) .hl-story a{visibility:visible}
+  body.pg-highlights .hl:is(:first-child,:last-child:nth-child(even)) .hl-more{display:none}
 }
 @media (min-width:1001px){
   body.pg-highlights .hl-index{grid-template-columns:repeat(4,minmax(0,1fr));gap:1.8rem}
