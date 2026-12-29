@@ -33,7 +33,7 @@
     "by": "llm from images",
     "source": "https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=94",
     "image_quality": "unknown",
-    "notes": "The received groups were transcribed by the contributor's agent (in the contributor's public bundle, not in the issue). ciphertext.txt here is the aligned tape rebuilt from the issue's grid with the key; the received transcription is still to be added."
+    "notes": "received.txt: the groups as received, by the contributor's agent (CC BY 4.0). ciphertext.txt: the aligned tape; align.py checks it against received.txt and alignment_edits.tsv. Not compared with the scan by the project."
    }
   }
  ],
@@ -61,7 +61,7 @@
  },
  "conditions": {
   "first_date": "2026-12-28",
-  "last_date": "2026-12-28",
+  "last_date": "2026-12-29",
   "human_role": "Lance Skarada directed the work with Antigravity (Gemini). No person has compared the reading with the scan.",
   "models": [
    "Gemini (Google), through Antigravity"
@@ -70,7 +70,7 @@
    "exists": "no",
    "found": "not found",
    "used": false,
-   "where": "No reading found in this repository, its issues and pull requests (contributor, Brice Dudout, review, 28 Dec 2026). The contributor's literature check timed out (gate0 verdict BLOCKED_UNVERIFIED_NETWORK); printed Soviet series not searched."
+   "where": "No reading found in this repository, its issues and pull requests (contributor, Brice Dudout, review, 28 Dec 2026) or in OpenAlex (contributor). The contributor's searches in Crossref and Zenodo timed out. The Soviet press of December 1919 was not searched."
   },
   "attack": "sibling key",
   "inputs": [
@@ -110,6 +110,12 @@
    "date": "2026-12-28",
    "kind": "verification",
    "what": "Brice Dudout: the alignment and the order give the issue's 19 rows. Review: reading.tsv, 20 of 64 words as received.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Received groups added from the contributor's bundle; the fifteen listed edits give the aligned tape exactly (align.py).",
    "result": "worked"
   }
  ],
@@ -174,6 +180,7 @@
     "doc": "8528",
     "label": "catalogue 8528",
     "transcription": [
+     "received.txt",
      "transcription.md",
      "ciphertext.txt"
     ],

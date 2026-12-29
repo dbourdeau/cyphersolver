@@ -19,7 +19,7 @@ This project recovered the key on 22 December 2026 and drafted the text (`resear
 
 ## Reading
 
-- **H, G, Q.** H is probably Croeser. The letter speaks of the intention and the humours of H., then writes *Croeser* in cipher. G and Q are open. The contributor names him as Hugues de Croeser, governor of Orange and later lord of Hoeleden (*Hollede*); the source for this was not given and the review did not check it.
+- **H, G, Q.** H is Hugues (Hugo) de Croeser, governor of Orange. The letter speaks of the intention and the humours of H., then writes *Croeser* in cipher; the French extract from the last letter of H. names the lordship of *Hollede*, and Croeser received it. The inventory of the Nassause Domeinraad (Nationaal Archief, 1.08.11, introduction to the barony of Diest, citing inv. 766, f. 719) says that the lordship of Holede near Tienen was given to Hugo de Croeser, governor of the principality of Orange, “in recompens” for handing over the castle and the town; another note there gives the year 1621. Inv. 16497 of the same archive says that Maurice sent Vosbergen to take over the citadel of Orange from Croeser, without success. Gailliard, *Bruges et le Franc*, vol. 4 (1860), pp. 71-72, has him governor of Orange in 1616 and prints his epitaph at Diest, “seigneur de Hollede”. Vincent Johansson gave these sources (issue #4767, 29 December 2026); the review of 2026-12-29 read the inventory and the text of both pages online. That *Hollede* is today’s Hoeleden rests on “near Tienen” in the inventory. The letter H itself is still counted as a hole. G and Q are open.
 - *Dieu* in the enclosure has one letter added above the line by the clerk himself. It counts as exact.
 - *woden* stands for *worden*.
 
@@ -28,7 +28,7 @@ This project recovered the key on 22 December 2026 and drafted the text (`resear
 ## Remaining gaps
 
 - words cut by the binding on f. 171v (vertr[ec]ken, h[em], [te] lande, synd[e], prester[en], ge[re]solveert, t[e], toegeseg[t], s[om]me, land[e]) - blocker: illegible; the ends of the lines run into the gutter on the scan
-- the capitals H, G and Q - blocker: no-key-material; H is very probably Croeser, governor of Orange; G and Q occur once each
+- the capitals H, G and Q - blocker: no-key-material; H is Croeser, governor of Orange, from the letter and outside sources; G and Q occur once each
 - wo[r]den - blocker: open-codes; the clerk left out one sign
 
 ## Escalation

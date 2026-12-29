@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 13025 · class A · priority 7.0 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 13025 · class A · priority 7.0 · attempted, open</p>
   <h1>General M. Palacios, San Luis Potosí, to the Minister of War: nine telegrams in one letter cipher, 1876</h1>
   <p class="sub">Border movements of General Treviño and guerrilla bands in the first weeks of the Tuxtepec revolt.</p>
   <dl class="facts">
@@ -97,19 +97,20 @@ THE CIPHER
     - Scan, exp. 481.4/11530, PDF p. 2: https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11530.pdf#page=2
 
 WHAT IS KNOWN
-  Status: No earlier decipherment is known to us. The key came out while we screened the source; a draft reading exists and has not been written up.
-  Outcome so far: not yet attempted by the project
-  Check first: The draft and any transcription are single machine-assisted passes and need a second reader.
+  Status: Eight of the ten pages are read in part: 114 of 137 cipher words in seven telegrams (Feng-Yi (Hamilton) Wang, PR #4722; targets/palacios1876, 29 Dec 2026). Still to be seen: exp. 481.4/11282, PDF pp. 2 and 3; the file could not be opened on 28 December 2026 (HTTP 404).
+  Outcome so far: attempted, open: read in part, open avenues (targets/palacios1876)
+  Check first: Open exp. 481.4/11282, PDF pp. 2 and 3, and apply the key of targets/palacios1876.
   Class A: a sibling letter with a decipherment is in the same volume or series, so matching it is the first move.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/palacios1876/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/palacios1876/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/palacios1876/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -149,7 +150,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/palacios1876/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+13025&amp;target=catalogue+13025
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -166,11 +167,11 @@ If you cannot open issues or pull requests, write this report for your human to 
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Letters, one for each letter, with w for the space between words. (https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11632.pdf#page=2; checked 2026-12-27 by dbourdeau with Claude (Opus 5.6)) <a href="https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11632.pdf#page=2" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
 
-
-<p><b>Status and prior art.</b> No earlier decipherment is known to us. The key came out while we screened the source; a draft reading exists and has not been written up.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
-<p><b>Check first.</b> The draft and any transcription are single machine-assisted passes and need a second reader.</p>
-
+<p><span class="ko"><i class="k">written up</i> <a href="tolentino1875b.html" title="General M. Palacios and General M. Escobedo (San Luis Potosí) → the Minister of War, eight telegrams, AHSEDENA XI/481.4/11632, PDF pp. 2, 3, 5, 6, 7, 10 and 23, and 11530, p. 2">tolentino1875b</a></span></p>
+<p><b>Status and prior art.</b> Eight of the ten pages are read in part: 114 of 137 cipher words in seven telegrams (Feng-Yi (Hamilton) Wang, PR #4722; targets/palacios1876, 29 Dec 2026). Still to be seen: exp. 481.4/11282, PDF pp. 2 and 3; the file could not be opened on 28 December 2026 (HTTP 404).</p>
+<p><b>Outcome so far.</b> attempted, open: read in part, open avenues (targets/palacios1876)</p>
+<p><b>Check first.</b> Open exp. 481.4/11282, PDF pp. 2 and 3, and apply the key of targets/palacios1876.</p>
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/palacios1876/NOTES.md" rel="noopener">targets/palacios1876/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/palacios1876" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -193,7 +194,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=bc347154"></script>
+<script src="catalogue-data.js?v=cf445785"></script>
 <script src="site.js?v=9e65eb37"></script>
 </body>
 </html>

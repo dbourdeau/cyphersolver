@@ -328,6 +328,12 @@
     "note": "independent second transcription of the 70 lines of ff. 151r-152r, with key and raw decode; settles six bracketed words of the working reading (issue #2982, PR #3406)",
     "date": "2026-12-23",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/3406"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "F. 24r read again with its clear text: Jollet, vous en userez, the z sign, clear lines 5-10 corrected, with Claude agents; second reading of the crops without key.",
+    "date": "2026-12-29"
    }
   ],
   "fraction_read": 0.517,
@@ -361,20 +367,20 @@
     "label": "fr. 15567 f. 24r, cipher lines 1-12 (Viktor Kvant's reading)",
     "transcription": "contributor_tydverk/transcription.txt",
     "decryption": "contributor_tydverk/decryption_f24.txt",
-    "reading": "contributor_tydverk/reading_f24.txt",
-    "translation": "contributor_tydverk/translation_f24_en.txt",
+    "reading": "f24_v2/reading.txt",
+    "translation": "f24_v2/translation.txt",
     "language": "fr",
     "state": "read in part",
-    "cipher_words": 114,
-    "holes": 8,
-    "read_share": 0.93,
-    "summary": "Matignon reports a rumour that the regiment of Oraizon is to be given to La Marque, who is accused of robberies and of trying to surprise the Chateau du Ha at Bordeaux; he spread evil rumours against the King's honour while passing through the city, and Matignon would have had him arrested had he known first.",
-    "note": "Count after PR #1841 (C4 = a / P4 = g split, word-by-word alignment with the period decipherment, f24_word_alignment.tsv): 93 of 114 words decode as written (81.6%); with the 13 words the clear text gives, 106 of 114 are read (93.0%); 8 holes. Round 34's strict count was 89 of 114. Brice Dudout's earlier decode of this leaf (f24/, strict 38 of 93, decoded, not read) is kept and agrees where it reads (court ici un ... dont beaucoup).",
+    "cipher_words": 119,
+    "holes": 7,
+    "read_share": 0.941,
+    "summary": "Matignon reports a rumour that the regiment of Oraizon is to be given to La Marque, who is accused of robberies and of trying to surprise the Chateau du Ha at Bordeaux; a man named Jollet spread evil rumours against the King's honour while passing through the city, and Matignon would have had him arrested had he known before he left.",
+    "note": "Count after PR #1841 (C4 = a / P4 = g split, word-by-word alignment with the period decipherment, f24_word_alignment.tsv): 93 of 114 words decode as written (81.6%); with the 13 words the clear text gives, 106 of 114 are read (93.0%); 8 holes. Round 34's strict count was 89 of 114. Brice Dudout's earlier decode of this leaf (f24/, strict 38 of 93, decoded, not read) is kept and agrees where it reads (court ici un ... dont beaucoup). 29 December 2026: second version in f24_v2/ (Brice Dudout, with Claude agents), after Kvant's alignment: Jollet, vous en userez and prudence read; 112 of 119 items, 7 holes; items 87 and 96 are kept as holes but are probably part of one z sign. 17 of the 112 words are given by the clear text of the time only; by the key alone 95 of 119 (79.8%). The A review is of the earlier reading.",
     "reading_review": {
      "grade": "A",
      "by": "maintainer review (Claude)",
-     "date": "2026-12-10",
-     "note": "Coherent French sentences matching the period decipherment under the cipher; holes at the opening flourish, the smudged span the clear leaves blank, and a few clusters. The repeated a-for-g emendations (ung, gens, regiment) point to a 4-shaped g sign conflated with plain 4 (= a), a key or transcription point to settle."
+     "date": "2026-12-29",
+     "note": "Second version (f24_v2/, PR #4896) compared with the clear text on the Gallica image in the review of that PR (AI agent; not a person): the new and corrected places are right. First review, 10 December 2026: Coherent French sentences matching the period decipherment under the cipher; holes at the opening flourish, the smudged span the clear leaves blank, and a few clusters. The repeated a-for-g emendations (ung, gens, regiment) point to a 4-shaped g sign conflated with plain 4 (= a), a key or transcription point to settle."
     }
    },
    {

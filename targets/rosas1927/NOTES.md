@@ -1,23 +1,31 @@
 # rosas1927: two typed letters of August 1927, one of them to Guillermo Rosas
 
-Status: read in part, open avenues. 74 of 81 cipher words are clean on the first pages. The later pages were opened on 26 December 2026 and are not transcribed.
+Status: read in part, open avenues. On the first pages 75 of 81 cipher words come out of the key letter for letter (reread on the scans, 28 December 2026; before it, 74). The later pages were opened on 26 December 2026 and are not transcribed.
 
 CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz). Letters in clear with some words in cipher.
 
 [Transcription](transcription.txt) · [key](key.tsv) · [readings](readings.tsv) · [notes of the time](glosses.tsv) · [checks](verification/README.md) · readings and English in [texts/](texts/)
 
-| Letter | Date | From, to | Clean cipher words | State |
+| Letter | Date | From, to | Cipher words read | State |
 |---|---|---|---|---|
 | [DCXXI.15.1466.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/15/1466/1/DCXXI.15.1466.1.0001.jpg) | 25 August 1927 | L. Mario Rio (signature on page 3) -> Pedro Rodriguez, "Mi Querido Chgh" (Jefe) | 35 of 39 | read in part |
-| [DCXXI.15.1471.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/15/1471/1/DCXXI.15.1471.1.0001.jpg) | 30 August 1927 | L. Mario Rio (signature on page 2) -> Guillermo Rosas, New Orleans (address in cipher) | 39 of 42 | read in part |
+| [DCXXI.15.1471.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/15/1471/1/DCXXI.15.1471.1.0001.jpg) | 30 August 1927 | L. Mario Rio (signature on page 2) -> Guillermo Rosas, New Orleans (address in cipher) | 40 of 42 | read in part |
 
-"Read" needs 0.95 clean words and a passed test, "read in part" 0.80. A word is clean when the key gives it letter for letter; every slip of the typist is a hole. Where a letter gave the key and so has no test, its state rests on the notes of the time.
+"Read" needs 0.95 clean words and a passed test, "read in part" 0.80. A word is clean when the key gives it letter for letter; every slip of the typist is a hole, also where the clear of the time is written over it (‡ in version 2 of the readings). Where a letter gave the key and so has no test, its state rests on the notes of the time.
 
 ## Key
 One sign per letter. The letters a to l stand for l to a, the alphabet run backwards; 9, 8, 6 to 0 stand for m, n, o, p, q, r, s, t, u; v to z stand for z to v. 7 would be ñ in the row and does not occur. b (for k) and y (for w) follow the rule; y is confirmed once, in *New*, b does not occur. The key was read off the period notes above and below the words of DCXXI.15.1466.1, then hashed.
 
 ## Test
 Applied once to DCXXI.15.1471.1: 0.983 of 298 signs agree with the period notes on that page; the best of 200 shuffled keys gives 0.369 (the bar was 0.85 and 0.30 above the best control). By letter triples, -3.123 against -4.869 for the best control. Pass. The words: 39 of 42 clean (0.928). See [verification](verification/README.md).
+
+## Reread of 28 December 2026
+The seven holes were listed and hashed, then looked at again on the scans, and a second reader (Claude Opus, given neither key nor reading) copied the clear words of the time with the strings under them. The two copies agree on all seven words ([table](clear_words_2026-12-28.tsv)).
+- **1466.1**: the four slips are confirmed, 35 of 39 as before. *politica*, *general*, *republica* and *libertad* are written in pencil over their strings (‡).
+- **1471.1**: *imperantes* and *nuestros* are typed over theirs (‡) and stay holes. The last sign of *nuestros* stands at the paper's edge and is still not legible; the word is the note's. The string has no sign for the last s of *imperantes*.
+- **1471.1, last word**: *co* at the foot of page 1 is the start of a word typed in full at the top of page 2, j-6-3-3-h-adfd6-8L3d6-2, which the key gives as *correligionarios*; so does the clear typed over it. That word is read by the key: 39 -> 40 of 42.
+- **The other count**: with the six words marked ‡ the letters would come to 39 of 39 and 42 of 42. Those figures are not the share read.
+Version 1 of the readings (`texts/*_reading.md`, `readings.tsv`) and the hashed files are left as they were; version 2 is in `texts/*_v2.md`. The test above stands as it was applied, on the key alone.
 
 ## What the cipher words say
 - **DCXXI.15.1466.1, 25 August 1927** (read in part). The writer would like to pass on to "the Chief" how general politics stand since Guillermo Rosas, "private secretary", was there; politics in Yucatán; an official effort to impose the candidacy of Obregón; hostility to it; the word "reactionary" now a point of pride.
@@ -40,7 +48,7 @@ These are short accounts of the cipher words and the clear words next to them. T
 
 ## Remaining gaps
 - Later pages of both letters - blocker: workable; opened, not transcribed; the clear of the time stands with nearly every cipher word.
-- Last words of DCXXI.15.1471.1, page 1 - blocker: illegible; The last sign of p1.41 is not legible; p1.42 stops at the page end, and page 2 goes on with *correligionarios*.
+- The last sign of p1.41 of DCXXI.15.1471.1 - blocker: illegible; the word is known from the clear typed over it (*nuestros*).
 
 ## Transcription doubts
 - last sign of p1.41 of DCXXI.15.1471.1 - read: not read; checked: image, decode, transcription (second blind copy); open
@@ -52,7 +60,7 @@ These are short accounts of the cipher words and the clear words next to them. T
 - [x] known-keys: the keys of the other Félix Díaz targets were compared; none has these signs and values
 - [x] print: this repository, its pull requests and issues: nothing on these shelfmarks. HCPortal and Narváez's book of 2019 were not checked
 - [x] key-rebuild: every sign that occurs has a value
-- [x] retry: the runs with holes were copied a second time
+- [x] retry: the runs with holes were copied a second time, and their clear words once more on 28 Dec 2026
 - [n/a] physical: the public scans are legible
 
 ## Prior work

@@ -115,7 +115,7 @@
    "Antigravity (Gemini)"
   ],
   "first_date": "2026-12-28",
-  "last_date": "2026-12-28"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -163,6 +163,17 @@
    "kind": "transcription",
    "what": "Brice Dudout: second transcription of F.T. 0449/27 (89 of 99 letters as in the first) and a transcription of six later messages, made without the keys. Review: both plugboards at all 17,576 start positions of the fixed wheels and rings give no German in any of the seven.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "solver",
+   "technique": [
+    "key matching",
+    "exhaustive search",
+    "hill climbing"
+   ],
+   "what": "The finder (issue #4655, 28 December): Brice Dudout's seven texts under both plugboards, as written and with bare u as n, best 470 to 632 per trigram (F.T. 0130/25: 663); free plugboard on the day's wheels for 0512/28 and 0703/29; other wheel orders on 0703/29; shifted plugboard on 1042/31. A third reading of the disputed letters of five messages, then the free-plugboard test again. No German. War diaries searched for a clear text: none. The finder's view: hourly dummies or officers' key.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -196,7 +207,7 @@
     "who": "bryceadams",
     "role": "solution",
     "date": "2026-12-28",
-    "note": "Key from the ciphertext alone, reading and translation; seven supporting messages of 31 August. With Amp (Claude) and Antigravity (Gemini); CC BY 4.0.",
+    "note": "Key from the ciphertext alone, reading and translation; seven supporting messages of 31 August; tests and sources on the later messages of 1 September (28 December). With Amp (Claude) and Antigravity (Gemini); CC BY 4.0.",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4655"
    },
    {
@@ -233,7 +244,7 @@
    {
     "item": "F.T. 0449/27, 84 letters",
     "blocker": "workable",
-    "detail": "Not read with either plugboard; blind searches found nothing yet."
+    "detail": "Not read with either plugboard, nor with a free plugboard on the day's wheels; probably a dummy or officers' key (the finder's view). A blind search of all wheel orders on the cleaned texts is not done."
    }
   ],
   "texts": [

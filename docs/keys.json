@@ -14,6 +14,7 @@
   {"id": "k-pesqueira1914", "label": "SONPRE: six columns in the order 2, 3, 4, 1, 6, 5", "kind": "rebuilt here", "by": "Feng-Yi (Hamilton) Wang (with Gemini); first noted by this project, 23 December 2026", "year": 1914, "note": "Transposition in blocks of thirty letters or a little more. targets/pesqueira1914/key.tsv."},
   {"id": "k-carranza1914dec", "label": "Jesús Carranza’s numbers, December 1914", "kind": "rebuilt here", "by": "Feng-Yi (Hamilton) Wang (with Gemini); first noted by this project, 27 December 2026", "year": 1914, "note": "50 two-figure numbers for letters and for ll, con, por, que; numbers sixty apart mean the same letter. targets/carranza1914dec/key.tsv."},
   {"id": "k-obregon1914no65", "label": "Obregón–Carranza, no. 65, November 1914: four alphabets starting C, I, I, G", "kind": "rebuilt here", "by": "Feng-Yi (Hamilton) Wang (with Gemini); first noted by this project, 23 December 2026", "year": 1914, "note": "Numbers 1-26, 27-52, 53-78 and 79-100, each a to z in order. targets/obregon1914no65/key.tsv."},
+  {"id": "k-palacios1876", "label": "General Palacios’s letter table, San Luis Potosí, 1876", "kind": "rebuilt here", "by": "Feng-Yi (Hamilton) Wang (with Gemini); first noted by this project, 21 December 2026", "year": 1876, "note": "24 letters, ll, and w between words. The same table as General Tolentino’s of 1875 (15 values, Andrew Beling). targets/palacios1876/key.tsv."},
   {"id": "k-ramirez1876", "label": "Lieutenant Colonel Ramírez’s number table, Tula de Tamaulipas, 1876", "kind": "rebuilt here", "by": "Tarruck Wheeler (with Claude); first noted by this project, 21 December 2026", "year": 1876, "note": "25 letters; v has two numbers, 44 and 48. targets/ramirez1876/key.tsv."},
   {"id": "k-escobedo1869div3", "label": "Number table of Escobedo’s 3rd Division, 1868–69", "kind": "rebuilt here", "by": "Feng-Yi (Hamilton) Wang (with Gemini); first noted by this project, 23 December 2026", "year": 1868, "note": "25 two-figure numbers, one for each letter; used by several officers. targets/escobedo1869div3/key.tsv."},
   {"id": "k-revueltas1876", "label": "General Revueltas’s letter table, Matamoros, 1876", "kind": "rebuilt here", "by": "Feng-Yi (Hamilton) Wang (with Gemini); first noted by this project, 23 December 2026", "year": 1876, "note": "22 letters, and w between words; t is t or l. targets/revueltas1876/key.tsv."},
@@ -111,7 +112,7 @@
   {"id": "k-sloan1883", "label": "Odd Fellows signs in A. C. Sloan’s letter, 1883", "kind": "rebuilt here", "by": "Jakub Frąckiewicz (with Gemini)", "year": 1883, "note": "One sign for one letter; 16 letters known. targets/sloan1883/key.tsv."},
   {"id": "k-blackseal1874", "label": "The Times, Black Seal notices, 1874: Vigenère key RICE", "kind": "rebuilt here", "by": "emelele (with OpenAI Codex)", "year": 1874, "note": "Four letters, a = 0, from the first letter to the last of each notice. targets/blackseal1874aug/key.tsv, targets/blackseal1874sep/key.tsv."},
   {"id": "k-palm1727", "label": "Palm and Starhemberg, 1726: numbers 1–48, even and odd", "kind": "rebuilt here", "by": "Viktor Kvant (with Gemini)", "year": 1726, "note": "The alphabet of 24 letters twice over 1–48, eight extra letter numbers, blinds from 51 to 79; four codes open. targets/palm1727/key.tsv."},
-  {"id": "k-ahsedena1914-316p081", "label": "Túxpam to López M., 15 February 1916: four alphabets starting V, W, L, R", "kind": "rebuilt here", "by": "Bernardo Montalvo (with Claude)", "year": 1916, "note": "Numbers 1-26, 27-52, 53-78 and 79-100, each a to z in order; the last run rests on one number, 88. targets/ahsedena1914/keys/316_1-p081.tsv."},
+  {"id": "k-ahsedena1914-316p081", "label": "Túxpam to López M., 15 February 1916: four alphabets starting V, W, L, R", "kind": "rebuilt here", "by": "Bernardo Montalvo (with Claude)", "year": 1916, "note": "Numbers 1-26, 27-52, 53-78 and 79-100, each a to z in order; the last run rests on one number, 88, and on six in a second telegram that has pencil letters (21 January 1916). targets/ahsedena1914/keys/316_1-p081.tsv."},
   {"id": "k-kassel1503", "label": "Kassel 4° Ms. chem. 93: runes for letters", "kind": "rebuilt here", "by": "Jacob Houtrouw (with Claude)", "year": 1503, "note": "20 signs for 18 letters; an early reader’s notes give most values. targets/kassel1503/key.tsv."},
   {"id": "k-mainz310", "label": "Mainz Hs I 310: vowels and consonants moved one place", "kind": "rebuilt here", "by": "Jacob Houtrouw (with Claude)", "year": 1550, "note": "To read, take the next vowel in a e i o u or the next consonant in b c d f g l m n p r s t. targets/mainz310/key.tsv."},
   {"id": "k-kassel1548", "label": "Kassel 4° Ms. chem. 30, f. 63r: key of the hidden writing", "kind": "contemporary key", "by": "The key page of the volume", "year": 1548, "note": "In a copy of the early 17th century of a text dated 1548. One sign for one letter, 22 in use; headed “Der Schlussell und Alphabett der verborgenen schrifft”. targets/kassel1548/key.tsv."},
@@ -10664,6 +10665,7 @@
   {"key": "k-pesqueira1914", "target": "pesqueira1914", "how": "rebuilt from", "note": "From the ciphertext; 60 of 67 cipher words in two telegrams."},
   {"key": "k-carranza1914dec", "target": "carranza1914dec", "how": "rebuilt from", "note": "From the ciphertext alone; 100 of 102 cipher words."},
   {"key": "k-obregon1914no65", "target": "obregon1914no65", "how": "rebuilt from", "note": "From the ciphertext alone; 160 of 166 cipher words."},
+  {"key": "k-palacios1876", "target": "palacios1876", "how": "rebuilt from", "note": "Eight telegrams of January to April 1876; 114 of 137 cipher words in seven of them, the eighth decoded, not read."},
   {"key": "k-ramirez1876", "target": "ramirez1876", "how": "rebuilt from", "note": "Six telegrams of January to April 1876; 232 of 279 cipher words."},
   {"key": "k-escobedo1869div3", "target": "escobedo1869div3", "how": "rebuilt from", "note": "Seven letters, December 1868 to May 1869; 222 of 226 cipher words."},
   {"key": "k-revueltas1876", "target": "revueltas1876", "how": "rebuilt from", "note": "The letter of 22 November 1876; 63 of 65 cipher words."},
@@ -13027,7 +13029,7 @@
    "how": "rebuilt from",
    "note": "letter key annealed in Lasry's frame, confirmed on the clerk's decipherment"
   },
-  {"key": "k-dutour1603", "target": "dutour1603", "how": "rebuilt from", "note": "From ff. 82r–82v of the last letter; 3,151 of 3,482 words whole in five letters."},
+  {"key": "k-dutour1603", "target": "dutour1603", "how": "rebuilt from", "note": "From ff. 82r–82v of the last letter; 3,154 of 3,482 words whole in five letters."},
   {
    "key": "k-lasry-dandini",
    "target": "dandini1580r73",
@@ -16372,7 +16374,7 @@
    "key": "k-abjad-eastern",
    "target": "qusuny1700",
    "how": "read unchanged",
-   "note": "the numeral column and the two ingredient runs of f. 1a read with the table unchanged; 20 of 25 cipher words read. The same table, zeros written as dots or left out, applied unchanged to BnF Arabe 2728, 2718 and 2702 (151 of 193); it stands in Arabe 2702 (view 92) and is stated in words in Arabe 2595 (view 51)"
+   "note": "the numeral column and the two ingredient runs of f. 1a read with the table unchanged; 20 of 25 cipher words read. The same table, zeros written as dots or left out, applied unchanged to BnF Arabe 2728, 2718 and 2702 (152 of 193); it stands in Arabe 2702 (view 92) and is stated in words in Arabe 2595 (view 51)"
   },
   {
    "key": "k-entick1795-jones",
@@ -18191,6 +18193,7 @@
   {"source": "s-cyphersolver", "key": "k-pesqueira1914"},
   {"source": "s-cyphersolver", "key": "k-carranza1914dec"},
   {"source": "s-cyphersolver", "key": "k-obregon1914no65"},
+  {"source": "s-cyphersolver", "key": "k-palacios1876"},
   {"source": "s-cyphersolver", "key": "k-ramirez1876"},
   {"source": "s-cyphersolver", "key": "k-escobedo1869div3"},
   {"source": "s-cyphersolver", "key": "k-revueltas1876"},

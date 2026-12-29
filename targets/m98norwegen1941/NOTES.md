@@ -7,7 +7,7 @@ Key recovered from ciphertext-only by Bryce Adams (issue #4641, 28 December 2026
 
 ## The message
 
-US National Archives, RG 242, microfilm T1022, roll 2706, [frame 617](https://catalog.archives.gov/id/338404991?objectPage=617): the typed radio log of the naval signals officer at Bergen, coastal short wave of western Norway. FT 1942/97 was logged at 2024 and repeated at 2028. Bergen could not decipher it and thought that the message key was wrong ([frame 616](https://catalog.archives.gov/id/338404991?objectPage=616)); the sender was not known. The text names the sender, M 98, and begins with KR KR, the sign of an urgent message.
+US National Archives, RG 242, microfilm T1022, roll 2706, [frame 617](https://catalog.archives.gov/id/338404991?objectPage=617): the typed radio log of the naval signals officer at Bergen, coastal short wave of western Norway. FT 1942/97 was logged at 2024 and repeated at 2028. Bergen could not decipher it and thought that the message key was wrong ([frame 616](https://catalog.archives.gov/id/338404991?objectPage=616)); the sender was not known. Stavanger, whose log extract of the same wave (frames 621 to 625) has the message only as `1942/97 49 usw`, wrote on 20 April 1941 that it could not be deciphered there either, "trotz grösster Bemühungen und vieler Versuche" ([frame 620](https://catalog.archives.gov/id/338404991?objectPage=620)). On that letter a pencil note between the first two paragraphs, just above the one on the "F.-L.-Meldungen", reads "(M 98 am 23/3)"; it agrees with the sender in the text, but who wrote it and from what is not known. (Found by the finder, issue #4641, 28 December 2026; frame 620 seen in the review on the master TIFF, 29 December.) The text names the sender, M 98, and begins with KR KR, the sign of an urgent message.
 
 180 letters; 176 straight from the key, 4 slips. `python decode.py --check` counts 25 of 29 words straight from the key. NSH at the end is the 30th word and is not read. X (stop) and J (quotation mark) are not counted.
 
@@ -28,13 +28,14 @@ Enigma with three wheels, reflector B, wheels V, II, VI from left to right, ring
 
 ## The four slips
 
-Letters 19 (*kuai*, a for n), 35 (*hogw*, g for z), 49 (*etmn*, e for a) and 66 (*qrmw*, r for e) do not fit (`slips.tsv`). The finder reports that all four are clearly typed on frame 617. Seen enlarged for the write-up, three are clear, but the g of *hogw* is typed over another letter that looks like a z, the letter the key needs. Which of the two was meant cannot be told from the page, so the word stays a hole. The words *acht*, *Fleugzeuge*, *deutschem* and *kreisen* count as holes.
+Letters 19 (*kuai*, a for n), 35 (*hogw*, g for z), 49 (*etmn*, e for a) and 66 (*qrmw*, r for e) do not fit (`slips.tsv`). The finder reports that all four are clearly typed on frame 617. Seen enlarged for the write-up, three are clear, but the g of *hogw* is typed over another letter that looks like a z, the letter the key needs. The finder, on the master TIFF (issue #4641, 28 December 2026), sees the flat top bar, the diagonal and the foot bar of a z inside the upper bowl of the g, and cannot tell which was struck second; the master TIFF seen in the review on 29 December agrees. Which of the two was meant cannot be told from the page, so the word stays a hole. The words *acht*, *Fleugzeuge*, *deutschem* and *kreisen* count as holes.
 
 ## Transcription doubts
 
 - body group 1 - read: *gdxw*; checked: image, decode, transcription; first typed *qdxw*, repeated as *gdxw* at 2028 (frame 617) and 2041 (frame 618)
 - body group 44 - read: *kamr*; checked: image, decode, transcription; first typed *kamx*, repeated as *kamr* at 2050 (frame 618)
-- body group 9 - read: *hogw*; checked: image, decode, transcription; the g is typed over what looks like a z (frame 617, enlarged); *hozw* gives *Fleugzeuge*. Counted as a hole.
+- body group 9 - read: *hogw*; checked: image, decode, transcription; a g and a z typed on the same place (frame 617, master TIFF), order not visible; *hozw* gives *Fleugzeuge*. Counted as a hole.
+- body group 5 - read: *kuai*; checked: image, decode, transcription; clear on frame 617. Bergen asked for word 7 (`w 7`, counting the two indicator groups) at 2036, but the request is broken off (`/bk/`), and frames 618 to 626 have no answer for it (the finder, issue #4641).
 
 The finder compared the groups with the master scans. The frames were not opened in the review of the issue. For the write-up, on 28 December 2026, an AI model compared every body group with frames 617 and 618 (whole pages at reduced size, the four slips enlarged) and found no difference but the overtyped g; it also read the report on frame 616. No person outside the finder's work has checked the reading.
 
@@ -46,17 +47,17 @@ The finder compared the groups with the master scans. The frames were not opened
 
 ## Prior work
 
-No published reading found by the finder or in our catalogue check of 22 December 2026. British decrypts of the time were not searched.
+No published reading found by the finder or in our catalogue check of 22 December 2026. At the time neither Bergen (frame 616) nor Stavanger (frame 620) could decipher it. British decrypts of the time were not searched.
 
 ## Remaining gaps
 
-- *acht*, *Fleugzeuge*, *deutschem*, *kreisen* - blocker: no-key-material; one letter is wrong in each, and no repeat of these groups was found on the frames read
+- *acht*, *Fleugzeuge*, *deutschem*, *kreisen* - blocker: no-key-material; one letter is wrong in each, and no repeat of these groups is on file (frames 617 to 626 read by the finder)
 - *NSH* at the end - blocker: too-short; a signature or the filling of the last group
 
 ## Escalation
 
 - [x] siblings: the two messages of 16 February 1941 on the same roll (ujaeger1941) have another key
-- [x] clear-pages: frame 616 reports on the message and gives no text
+- [x] clear-pages: frame 616 (Bergen) and frame 620 (Stavanger) report on the message and give no text; frames 619 and 621 to 626 (rest of Bergen's extract, Stavanger's log extract, a draft order of 7 May 1941) have no repeat of the groups
 - [x] known-keys: no key list or bigram table for March 1941 is held or was found in print
 - [x] print: no reading found
 - [x] key-rebuild: whole key recovered, but for the left ring, which one message cannot give

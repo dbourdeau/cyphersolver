@@ -1,0 +1,200 @@
+{
+ "schema_version": 1,
+ "target": "kopp1920no688",
+ "title": "Berlin to Moscow, SALAMBO radiogram 688, 8 December 1920, in Russian: report no. 28 from Łapiński on Polish military and political news (catalogue 6633)",
+ "documents": [
+  {
+   "id": "6633",
+   "read": "not read",
+   "shelfmark": "Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, I.301.8.660, part 5, PDF pp. 85-88 (upper); Toruń 5047, Berlin relay 130 W200",
+   "date": "8 December 1920",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "route": "Berlin (Soviet mission, Viktor Kopp's numbered series) → Moscow (Georgy Chicherin)",
+   "places": {
+    "from": "Berlin",
+    "to": "Moscow"
+   },
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 910,
+    "distinct": 26,
+    "unit": "letters",
+    "measured": true,
+    "file": "ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=85",
+    "image_quality": "poor",
+    "notes": "By the contributor's agent, first without the key, then re-checked at 300 DPI with the key known (22 letters in 21 groups changed); two operator repeats dropped (trloo olhi trloo ol, sazbr ioon); one unmarked lost group (p. 86, after otopp) and the eight short groups padded with ?. The review compared p. 85 and rows of p. 86 with the scan: etaoip and xnemel have six letters on the sheet, eiosn and slsep look like eiesn and elsep."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "Single columnar transposition of Russian in Latin letters (SALAMBO), key 80, width 21, 910 letters (incomplete last row).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28",
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has compared the reading with the scan.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No reading found in this repository, its issues and pull requests (contributor and review, 28 Dec 2026); the catalogue entries record none. Printed Soviet collections not searched."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "tools": [
+   "Contributor's Blood SALAMBO solver (parallel tempering, Russian four-gram scorer)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Transcription of the sheets without the key (cold copy); operator repeats dropped, lost groups and short groups padded with ?.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Widths 18-25 annealed on the cold copy (910 cells): width 21 gave all 21 columns (+0.154 a letter), every other width negative (best -0.32).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Contributor: 0 of 10,000 random keys and 0 of 10,000 fixed-mask shuffles as high on the cold copy (z = +20, +21); 0 of 210 swaps and 0 of 420 inserts improve.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Re-check of the doubtful strokes at 300 DPI with the key known; the higher score after it does not test those letters.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Review of #4806: our own script gives the issue's output letter for letter; the order is in no key file of the repository; p. 85 and rows of p. 86 compared with the scan (six-letter groups, three doubtful letters); reading.tsv counted; text kept decoded, not read.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Annealing over column orders at widths 18-25 on the transcription made without the key, scored with a Russian four-gram model; no crib.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.222222,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.tsv: 26 of 117 words as received; corrected and unread words are holes; the name markers x are not counted.",
+  "verification": [
+   "matched control",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "not applicable",
+   "notes": "A transposition only moves letters, so the substitution-pairs test does not apply. See the control steps."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4806",
+    "note": "Transcription, SALAMBO key 80, width 21, reading and translation, with Antigravity (Gemini); CC BY 4.0 (issue #4806)."
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue 6633."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "The whole text",
+    "blocker": "workable",
+    "detail": "Only about a fifth of the words stand as received; long stretches are conjecture or unread; a re-transcription of pp. 85-88 blind to the Russian, then a recount."
+   },
+   {
+    "item": "Six-letter groups and doubtful letters",
+    "blocker": "workable",
+    "detail": "etaoip (p. 85), xnemel (p. 86) and others: the frame of 910 cells may need a different gap placement."
+   },
+   {
+    "item": "The unmarked lost group after otopp (p. 86)",
+    "blocker": "illegible",
+    "detail": "No second copy known."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "6633",
+    "label": "catalogue 6633",
+    "transcription": [
+     "transcription.md",
+     "ciphertext.txt"
+    ],
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "decoded, not read",
+    "language": "ru",
+    "summary": "Report no. 28 from Łapiński, forwarded by Kopp: Orlov reports that the Russian troop concentration alarms Polish military circles; a General Staff council in Warsaw on credits for ammunition and mobilisation; the consequences of the Vilna plebiscite; Dąbrowski's resignation, appeals of the parties and trade unions, Skulski inclined to compromise with the Left.",
+    "cipher_words": 117,
+    "holes": 91,
+    "read_share": 0.222
+   }
+  ]
+ }
+}

@@ -11,7 +11,7 @@ H = pathlib.Path(__file__).resolve().parent
 def text(n): return (H / n).read_text(encoding='utf-8')
 def rows(n): return list(csv.DictReader([l for l in text(n).splitlines() if l[:1] != '#'], delimiter='\t', quoting=csv.QUOTE_NONE))
 KEY = {}
-for r in rows('key.tsv'): KEY.setdefault(r.get('key') or '', {})[r.get('sign') or r.get('code') or r.get('group')] = r.get('letter') or r['value']
+for r in rows('key.tsv'): KEY.setdefault(r.get('key') or '', {})[r.get('sign') or r.get('code') or r.get('group')] = r['letter'] if 'letter' in r else r['value']
 def docs():
     p = re.split(r'^@(.+?)(?: = key (\w+))?$', text('transcription.txt'), flags=re.M)[1:]
     return {p[i]: (KEY[p[i + 1] or ''], p[i + 2].strip()) for i in range(0, len(p), 3)}

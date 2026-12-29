@@ -1,4 +1,4 @@
-# English: the Marquis of Alcañices to Philip II, Rome, autumn 1580
+# English: the Marquis of Alcañices to Philip II, Rome, 3 October 1580
 
 Made in the review (an AI agent) from the decipherment of the time. [?] = not legible; [ ] = doubtful, or supplied.
 

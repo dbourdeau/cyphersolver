@@ -1,0 +1,207 @@
+{
+ "schema_version": 1,
+ "target": "kopp1921no928",
+ "title": "Berlin to Moscow, VIOLET radiogram 928, 4 January 1921, Kopp to Chicherin, in Russian: a police order on the use of arms, and his note to the cabinet (catalogue 6715)",
+ "documents": [
+  {
+   "id": "6715",
+   "read": "not read",
+   "shelfmark": "Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, I.301.8.660, part 7, f. 851, PDF p. 11; Toruń 157, Berlin relay 38 W85",
+   "date": "4 January 1921",
+   "year": 1921,
+   "country": "Soviet Russia",
+   "route": "Berlin (Soviet mission, Viktor Kopp) → Moscow (Georgy Chicherin)",
+   "places": {
+    "from": "Berlin",
+    "to": "Moscow"
+   },
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 334,
+    "distinct": 25,
+    "unit": "letters",
+    "measured": true,
+    "file": "ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703130939id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_7.pdf#page=11",
+    "image_quality": "poor",
+    "notes": "Fair copy by Zynarski (przepisał) of a reception by Grajkowski, 6 January 1921. By the contributor's agent, first without the key (334 letters, no gap), then re-checked at 300 DPI with the key known (18 letters in 17 groups changed). The review compared rows 1-4 of the body with the scan: altoe and rutlo (as the sheet reads) were changed to altoa and rntlo with the key known."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "Single columnar transposition of Russian in Latin letters (VIOLET), key 50, width 21, 334 letters (incomplete last row).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28",
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has compared the reading with the scan.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No reading found in this repository, its issues and pull requests (contributor and review, 28 Dec 2026); the catalogue entries record none. Printed Soviet collections not searched."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "tools": [
+   "Contributor's Blood SALAMBO solver (parallel tempering, Russian four-gram scorer)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Transcription of the sheets without the key (cold copy); operator repeats dropped, lost groups and short groups padded with ?.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Widths 14-29 annealed on the cold copy (334 cells, no gap): width 21 gave all 21 columns (+0.55 a letter; +0.06 at 22, -0.01 at 20).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Contributor: 0 of 10,000 random keys and 0 of 10,000 fixed-mask shuffles as high on the cold copy (z = +15, +17); 0 of 210 swaps and 0 of 420 inserts improve.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Re-check of the doubtful strokes at 300 DPI with the key known; the higher score after it does not test those letters.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Review of #4808: our own script gives the posted output letter for letter; the order is in no key file of the repository; rows 1-4 of p. 11 compared with the scan; reading.tsv counted.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Annealing over column orders at widths 14-29 on the transcription made without the key, scored with a Russian four-gram model; no crib.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.456522,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.tsv: 21 of 46 words as received; corrected and unread words are holes; the name markers x are not counted.",
+  "verification": [
+   "matched control",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "not applicable",
+   "notes": "A transposition only moves letters, so the substitution-pairs test does not apply. See the control steps."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4808",
+    "note": "Transcription, VIOLET key 50, width 21, reading and translation, with Antigravity (Gemini); CC BY 4.0 (issue #4808)."
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue 6715."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Four unread stretches in the middle",
+    "blocker": "workable",
+    "detail": "kleroo, ktoviheoaxmelgiaux, oueosootoiensbemsia, otalpzurv: a blind re-reading on the scan; radiograms 914 and 915 (if found) would give the subject."
+   },
+   {
+    "item": "Letters changed with the key in view",
+    "blocker": "workable",
+    "detail": "18 letters; altoe and rutlo read so on the sheet."
+   },
+   {
+    "item": "Radiograms 914 and 915",
+    "blocker": "workable",
+    "detail": "Not searched in parts 6-7 of I.301.8.660."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "6715",
+    "label": "catalogue 6715",
+    "transcription": [
+     "transcription.md",
+     "ciphertext.txt"
+    ],
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "decoded, not read",
+    "language": "ru",
+    "summary": "Kopp, adding to his radiograms 914 and 915: a declaration about a police order on the one-sided use of arms; his categorical demand that an order on military force be cancelled; his note will be discussed at the next cabinet meeting.",
+    "cipher_words": 46,
+    "holes": 25,
+    "read_share": 0.457,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4808 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Connected Russian with stops and Kopp's signature; the frame (in addition to my radiograms 914 and 915; my note will be discussed at the next cabinet meeting) is clear, the middle has four unread stretches."
+    }
+   }
+  ]
+ }
+}

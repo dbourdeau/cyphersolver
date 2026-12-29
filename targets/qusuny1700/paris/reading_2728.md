@@ -157,7 +157,7 @@ Model reading; no reader of Arabic has checked it.
 **View 150R**
 
 - ⟦مدخنت⟧
-- ⟦[?فرن]⟧
+- ⟦فرن⟧
 
 **View 151**
 

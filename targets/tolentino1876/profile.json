@@ -1,0 +1,250 @@
+{
+ "schema_version": 1,
+ "target": "tolentino1876",
+ "title": "General Francisco Tolentino, Tepic, to the Minister of War: three telegrams the Ministry could not read, 28 February - 21 March 1876 (catalogue 13027)",
+ "documents": [
+  {
+   "id": "13027",
+   "read": "not read",
+   "shelfmark": "Archivo Historico de la Secretaria de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11632, PDF pp. 12, 15, 17 (ff. 11, 14, 16)",
+   "year": 1876,
+   "date": "1876-02-28/1876-03-22",
+   "country": "Mexico",
+   "route": "Gen. Francisco Tolentino (Tepic) -> Minister of War Ignacio Mejia (Mexico City)",
+   "places": {
+    "from": "Tepic",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Solved directly from the ciphertext."
+   },
+   "length": {
+    "tokens": 493,
+    "distinct": 25,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Directly transcribed letter-by-letter at 250-350 DPI from Memorica Mexico scan of AHSEDENA XI/481.4/11632, PDF pp. 12, 15, 17, preserving all receiving-sheet slips.",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "1-to-1 monoalphabetic letter substitution using 20 single letters plus digraph rr = o (21 attested key symbols; 4 additional unmapped letters k, u, v, y occur as telegraph slips), with hyphens/commas marking most word divisions.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unpublished",
+   "found": "after reading",
+   "used": false,
+   "where": "Project hunt lane (D. Bourdeau, 21 Dec 2026, catalogue.json #13027 vetting.key_held) recovered the key and held a draft reading prior to this independent re-solution and full write-up."
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival transcription, key recovery, and verification; AI collaborator (Gemini) downloaded AHSEDENA XI/481.4/11632 from Memorica Mexico, transcribed pp. 12, 15, and 17 strictly letter-by-letter, recovered the 21-entry key (including digraph rr=o), and ran mechanical replay and 5,000-trial permutation controls.",
+  "models": [
+   "Gemini"
+  ],
+  "tools": [
+   "docs/_check_profile.py",
+   "docs/_replay.py",
+   "targets/tolentino1876/replay.py",
+   "targets/tolentino1876/control.py"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "access",
+   "what": "Downloaded AHSEDENA XI/481.4/11632 from Memorica Mexico, rendered PDF pp. 12, 15, and 17, and recorded URL and SHA-256 in sources.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "repeat/pattern analysis",
+    "crib testing"
+   ],
+   "what": "Recovered all 21 letter mappings (including digraph rr=o) across all three Tolentino telegrams (28 Feb, 16 Mar, and 21/22 Mar 1876), independent of D. Bourdeau's 21 Dec 2026 hunt-lane key.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Re-read all three pages (pp. 12, 15, 17) strictly letter-by-letter without key bias, restoring all telegraph/clerk slips and bracketing every corrected letter in reading.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Verified mechanical replay (docs/_replay.py, 53/103 words exact = 51.5%, 386/485 mapped units exact = 79.6%, 0.0% unmarked) and 5,000-trial Spanish trigram permutation control (Z = +15.72, 0/5000).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Review (AI agent, for the maintainers): compared all three pages with the scan: no certain difference in 493 signs. Class set to not read (each telegram under 60%).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "first_break": false,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "All 21 key symbols (including digraph rr=o) recovered from the three Tolentino telegrams (493 tokens, 485 mapped); 5,000-trial Spanish trigram permutation control Z = +15.72 (0/5000); heavy receiving-sheet slips leave 53/103 cipher words exact (51.5%) and 5 spans unread.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-21",
+    "note": "Catalogue entry 13027"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-21",
+    "note": "Catalogue entry 13027 (vetting.key_held): recovered key and recorded draft reading on 21 Dec 2026"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "date": "2026-12-28",
+    "note": "Independent re-solution, letter-by-letter transcription of all three telegrams (AHSEDENA XI/481.4/11632 pp. 12, 15, 17), 21-entry key table, bracketed Spanish readings, English translations, mechanical replay, and 5,000-trial control, with Gemini"
+   }
+  ],
+  "fraction_read": 0.515,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "53 of 103 cipher words match the key output verbatim (51.5%), 45 marked, 0 unmarked, 5 unread (docs/_replay.py); 386/485 mapped units exact (79.6%).",
+  "verification": [
+   "key confirms",
+   "statistical test",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "model": "5,000-trial Spanish character-trigram permutation control (control.py)",
+   "file": "decryption.txt",
+   "tokens": 485,
+   "types": 21,
+   "tokens_per_type": 23.1,
+   "score": -9.1956,
+   "nulls": {
+    "permutation": {
+     "n": 5000,
+     "mean": -9.8033,
+     "sd": 0.0387,
+     "max": -9.6013,
+     "z": 15.72,
+     "p": 0.0
+    }
+   },
+   "verdict": "pass",
+   "notes": "5,000 random permutations of the 21 values in key.tsv on #13027 (485 mapped tokens): Z = +15.72, 0/5000."
+  },
+  "gaps": [
+   {
+    "item": "T1 (p. 17, 28 Feb 1876): 5 unread garbled telegraph spans (T1_L02-L03, T1_L09, T1_L13-L14) and 18 words with sheet slips",
+    "blocker": "illegible",
+    "detail": "Receiving-telegraph corruption on the sole surviving sheet (28/51 words exact, 54.9%)."
+   },
+   {
+    "item": "T2 (p. 12, 16 Mar 1876) and T3 (p. 15, 21/22 Mar 1876): 27 words with receiving/relay slips (11 in T2, 16 in T3)",
+    "blocker": "illegible",
+    "detail": "Heavy telegraph slips on both the Mexico City receiving sheet (16/27 words exact, 59.3%) and the Leon relay copy (9/25 words exact, 36.0%), which may explain why the Ministry could not read the telegrams."
+   }
+  ],
+  "key_evidence": "Decodes all three Tepic telegrams of Gen. Francisco Tolentino (28 Feb on Cruzada's request for 100 dragoons; 16 Mar and 21/22 Mar repeat on daily desertions for lack of pay).",
+  "provenance": "contributed",
+  "texts": [
+   {
+    "doc": "13027",
+    "label": "Telegram 1 · 1876-02-28 (p. 17 / f. 16) · Gen. Francisco Tolentino (Tepic) -> Minister of War",
+    "state": "decoded, not read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "Telegram 1",
+    "translation": "translation.md",
+    "cipher_words": 51,
+    "holes": 23,
+    "read_share": 0.549,
+    "summary": "General Francisco Tolentino reports from Tepic on 28 February 1876 that Cruzada asks for 100 dragoons and begs the Ministry not to order troops out of the district before his secretary arrives, warning of far-reaching consequences."
+   },
+   {
+    "doc": "13027",
+    "label": "Telegram 2 · 1876-03-16 (p. 12 / f. 11) · Gen. Francisco Tolentino (Tepic) -> Minister of War",
+    "state": "decoded, not read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "Telegram 2",
+    "translation": "translation.md",
+    "cipher_words": 27,
+    "holes": 11,
+    "read_share": 0.593,
+    "summary": "On 16 March 1876 Tolentino warns that no funds have arrived all month and that daily desertions are already causing a notable number of losses."
+   },
+   {
+    "doc": "13027",
+    "label": "Telegram 3 · 1876-03-21/22 (p. 15 / f. 14) · Gen. Francisco Tolentino (Tepic via Leon) -> Minister of War",
+    "state": "decoded, not read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "Telegram 3",
+    "translation": "translation.md",
+    "cipher_words": 25,
+    "holes": 16,
+    "read_share": 0.36,
+    "summary": "Heavily garbled Leon relay repeat of the 16 March desertion warning, promising to mail the cipher key the next day; Minister Mejia endorses the sheet 'Espero clave'."
+   }
+  ]
+ }
+}

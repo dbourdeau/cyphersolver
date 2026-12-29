@@ -1,7 +1,7 @@
 {
   "target": "rossia1920",
   "schema_version": 1,
-  "title": "Thirty-two ROSSIA telegrams to Litvinov and a related fragment to an unknown recipient, February–May 1920",
+  "title": "Thirty-three ROSSIA telegrams to Litvinov and a related fragment to an unknown recipient, February–May 1920",
   "documents": [
     {
       "id": "6245",
@@ -1019,6 +1019,36 @@
         "corrections": 21,
         "notes": "Station 10 (pp. 32–33) and Kraków (p. 16) transcribed blind in 9491/initial/transcription.txt with 21 Copy A ink corrections in 9491/collation.tsv (including nolxt at field 32, recorded with doubt against Copy B noldt, rbrlj, schlg, rierx, tveci, and txoso). Malformed groups ivseli (Copy A) and mtii (Copy B) are masked per 9484/witness.md; see 9491/witness.md."
       }
+    },
+    {
+      "id": "6281",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH I.301.8.653/3, PDF pp. 22–23, dispatch 405.",
+      "date": "1920-02-25",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Georgy Chicherin → Maxim Litvinov (Copenhagen)",
+      "language": "Russian in Latin transliteration",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "The radio note to Japan of 24 February 1920, which it sums up, is printed in DVP II according to the contributor; not compared."
+      },
+      "length": {
+        "tokens": 980,
+        "distinct": 24,
+        "unit": "letters",
+        "measured": true,
+        "file": "6281/ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=22",
+        "notes": "By Lance Skarada with Antigravity (Gemini); all 197 groups compared with the scan by an AI agent of the review."
+      }
     }
   ],
   "system": {
@@ -1069,7 +1099,7 @@
       "Column-order annealers of the 1920 lanes (colsa, colgap, colgapk; a 4-letter model in the telegrams' own Latin spelling built without solved telegrams)"
     ],
     "first_date": "2026-12-10",
-    "last_date": "2026-12-27"
+    "last_date": "2026-12-28"
   },
   "solution": [
     {
@@ -1305,6 +1335,16 @@
       "kind": "reading",
       "what": "Corrected two wrong published phrases in 6217 ('чтоб' -> 'что [Франция]', 'оценить' -> 'оценит их [рвение]'), added the third station copy of 9477, and added the reading and translation of 9491 under the known K13_w24 order from 9484. Counted all updates by the strict non-conflicting / whole-on-one-copy rule (2,034/3,879 across the original 31 editions; 2,095/4,031 across 32 editions with 9491).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "sibling key",
+      "technique": [
+        "key matching",
+        "statistical test"
+      ],
+      "what": "Dispatch 405 (6281) read with the order of 6276 by Lance Skarada with Antigravity (Gemini), issue #4755. Replayed here: z = 22.41 against 2,000 random orders, none as high; 78 of 146 words.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -1317,10 +1357,10 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.519722,
+    "fraction_read": 0.52023,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "2095 of 4031 cipher words read across the thirty-two counted editions (2034 of 3879 across the original thirty-one editions before 9491, +9 net). For the December 27 updates, strict rules apply: 9491 61/152 exact whole on one copy with zero disagreement (64/152 non-disagreeing gap-fill; 85/152 old permissive union, not used), 6217 67/96 (+6 net over 61/95), 9477 99/155 (+3 net over 96/155). Earlier editions keep their published counts. Under the old permissive union rule across all three updates the total would be 2,067 of 3,879 before 9491 (2,152 of 4,031 with 9491); that joined count is not used. Verified by replay.py.",
+    "fraction_read_source": "2173 of 4177 cipher words read across the thirty-three counted editions; 2095 of 4031 before 6281 (78 of 146) was added on 29 December 2026. Before that: 2095 of 4031 cipher words read across the thirty-two counted editions (2034 of 3879 across the original thirty-one editions before 9491, +9 net). For the December 27 updates, strict rules apply: 9491 61/152 exact whole on one copy with zero disagreement (64/152 non-disagreeing gap-fill; 85/152 old permissive union, not used), 6217 67/96 (+6 net over 61/95), 9477 99/155 (+3 net over 96/155). Earlier editions keep their published counts. Under the old permissive union rule across all three updates the total would be 2,067 of 3,879 before 9491 (2,152 of 4,031 with 9491); that joined count is not used. Verified by replay.py.",
     "verification": [
       "key confirms",
       "matched control",
@@ -1390,6 +1430,14 @@
         "source": "https://docs.historyrussia.org/ru/nodes/10698",
         "covers": "10618, Passage 2 only",
         "note": "DSV VIII, pp. 109–110, no. 56b prints the decree in 2B and the note summarizes the decision in 2A. Izvestiia and Pravda, both no. 90, 28 April 1920."
+      },
+      {
+        "who": "lskarada",
+        "role": "solution",
+        "date": "2026-12-28",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/4755",
+        "covers": "6281",
+        "note": "Transcription, alignment, reading and translation of dispatch 405 with the order of 6276, with Antigravity (Gemini); CC BY 4.0."
       }
     ],
     "texts": [
@@ -2281,6 +2329,34 @@
         "holes": 91,
         "read_share": 0.401316,
         "note": "Read with known key K13_w24 from 9484 (raw Copy A comparison text previously in 9484/comparison.txt). 61 of 152 cipher words exact whole on one copy without disagreement (64/152 non-disagreeing gap-fill; 85/152 old permissive union, not used). Six unreadable stretches (including 503:516) count as one hole each."
+      },
+      {
+        "doc": "6281",
+        "label": "Catalogue 6281 · dispatch 405 · 1920-02-25 · Chicherin → Litvinov",
+        "state": "read in part",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #4755 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-28",
+          "note": "Key output and word alignment reproduced; the text runs on as Russian sentences over all 35 rows; words counted again: 78 of 146."
+        },
+        "clear_markup": ">",
+        "language": "ru",
+        "transcription": [
+          "6281/page022.txt",
+          "6281/page023.txt",
+          "6281/ciphertext.txt"
+        ],
+        "decryption": "6281/decryption.txt",
+        "reading": "6281/reading_ru.md",
+        "translation": "6281/translation_en.md",
+        "summary": "Chicherin sums up the Soviet peace offer to Japan: earlier talks through Consul Ueda, no wish to interfere in Japan's internal affairs, recognition of Japan's economic interests in the Far East, and a new offer of negotiations.",
+        "note": "78 of 146 cipher words read (measured in replay.py; holes include every corrected or supplied letter and every masked cell).",
+        "cipher_words": 146,
+        "holes": 68,
+        "read_share": 0.534247
       }
     ],
     "gaps": [
@@ -2438,6 +2514,11 @@
         "item": "9491, two-station disagreements (33 words with a clear-letter disagreement; 21 otherwise complete across copies) and single-station Morse/copying-slipped words in the middle 96 groups",
         "blocker": "needs-physical-access",
         "detail": "Where Station 10 and Kraków disagree without a third witness, or only Station 10 survives, a third independent intercept, UK TNA HW 12 decrypt, or Moscow AVP RF sending copy is required."
+      },
+      {
+        "item": "6281, 68 of 146 words with a corrected or supplied letter, 51 masked cells",
+        "blocker": "needs-physical-access",
+        "detail": "The received groups agree with the scan. Only another reception or the outgoing text can give the lost letters."
       }
     ],
     "key_evidence": "For 6243 the order puts the three clauses of a 1920 English release (The Press, 23 August 1920, as shipped in parallel.tsv and not re-checked against the newspaper on 11 December 2026) in the same order in the Russian; for 6244 the order gives the first paragraph as printed from the Soviet archive in 1958. Four orders each read two telegrams weeks apart (6245/6604, 6276/6603, 6283/6219, 6246/6608). Each of the original editions beats 2,000 random keys of its width on the held-out Russian corpus model, and the first five also beat an optimised shuffle. The 6607 and 6606 orders also read their earlier transcriptions under the fitted frames. The 6607 report identifies the historical newspaper editorial. The 6607 order reads both receptions. The internal blind review found 454 of 490 comparable letters in agreement; the later alignment gives 466 of 511. The printed appeal matches the first paragraph in substance and sequence. The orders of 6244 and 6217 also read both receptions of 6282 and 6611, respectively. Each full grid with the known order scores above the same-grid random orders and all single swaps. The additions use full round trips and per-document checks. The English interview and the 1969 quotation supply external parallels. The 383 and 384 grids share kooych before the same receipt formula under different orders. Both R24 and R21 differ from every other order in this target. Both receptions of 549 use the order of 6607. DVP II documents 260 and 261 preserve the date error in their editorial notes. In 432 the known order from 6246 scores above all 300 single swaps and 2,000 shuffled orders on the full grid, including when both disputed passages are masked. In 10618 the opening of the published decree agrees at 149 of 159 comparable letters across all 26 columns. This checks the order. It supplies no evacuation wording. Standalone Copy B of 6217 (653/2 p. 130) beats 1,000 wrong width-25 orders (z = 14.1), and standalone Copy C of 9477 (653/2 p. 36) beats 1,000 wrong width-29 orders (z = 10.2). In 9491, K13_w24 from 9484 decrypts both Station 10 (z = 15.73 vs 2,000 random orders, 0/276 single swaps better) and Kraków (91.1% cell agreement across 463 overlapping cells), and the closing paragraph matches DVP II Doc. 254.",
@@ -2519,6 +2600,12 @@
         "method": "read with known key",
         "extent": "partial",
         "basis": "Read with the known 24-column order K13_w24 from 9484 (whose 9484/comparison.txt previously held raw Copy A ciphertext for order comparison only), collated across Station 10 (653/3 pp. 32–33) and Kraków (653/3 p. 16)."
+      },
+      {
+        "label": "6281 · dispatch 405 (25 February 1920)",
+        "method": "read with known key",
+        "extent": "partial",
+        "basis": "The 28-column order of 6276 applied unchanged to a full grid of 980 cells (Lance Skarada, issue #4755)."
       }
     ]
   }
