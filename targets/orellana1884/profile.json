@@ -1,0 +1,298 @@
+{
+ "schema_version": 1,
+ "target": "orellana1884",
+ "title": "General Manuel Orellana Nogueras, León, to the Minister of War, January to March 1884, three telegrams partly in number cipher (AHSEDENA XI/481.4/11820)",
+ "documents": [
+  {
+   "id": "11820 pp. 3-4",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11820, PDF pp. 3-4",
+   "date": "1884-01-04",
+   "year": 1884,
+   "country": "Mexico",
+   "route": "León -> Mexico City",
+   "places": {
+    "from": "León",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 11820 p. 5.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 160,
+    "distinct": 47,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11820.pdf#page=3",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "11820 pp. 14-16",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11820, PDF pp. 14-16",
+   "date": "1884-01-05",
+   "year": 1884,
+   "country": "Mexico",
+   "route": "León -> Mexico City",
+   "places": {
+    "from": "León",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 11820 p. 18, first part. It leaves out the last cipher words.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 82,
+    "distinct": 39,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11820.pdf#page=14",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Compared with the scan in the review by an AI agent: no difference in the numbers. No person has checked it."
+   }
+  },
+  {
+   "id": "11820 p. 30",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11820, PDF p. 30",
+   "date": "1884-03-03",
+   "year": 1884,
+   "country": "Mexico",
+   "route": "León -> Mexico City",
+   "places": {
+    "from": "León",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 11820 p. 31.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 76,
+    "distinct": 37,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11820.pdf#page=30",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-digit numbers for letters and ch; each letter has three numbers with the same units figure.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 54,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The War Ministry's clear copies are in the same file. Whether the telegrams are printed was not searched.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "tox5tox5 directed the work; Claude found the telegrams, copied and read them. No person has checked the images or the texts.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "what": "Contributor: the three telegrams set against their clear copies (11820 pp. 5, 18, 31).",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Repeated in the review by script: 64 of 73 cipher words straight from the key, 9 with a slip in the numbers from the clear copy. Compared with 1996 key files of the repository, none fits. 11820 pp. 3-4: Not compared with the scan in the review. 11820 pp. 14-16: Compared with the scan in the review by an AI agent: no difference in the numbers. 11820 p. 30: Not compared with the scan in the review.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Clear copies of the time in the same file.",
+  "key_file": "key.tsv",
+  "key_evidence": "311 of 318 numbers have the letter that the clear copies ask for (contributor). Values learned from two telegrams and used on the third: 142 right, 3 wrong, 9 not known (4 January); 78, 1, 3 (5 January); 69, 3, 4 (3 March).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "pass",
+   "notes": "The statistical test of the repository (`_validate.py`, run in the review on what the key gives, slips included) passes: the reading scores -2.361 per letter, the best key fitted to the shuffled numbers -3.244, the best of 200 random keys -5.529."
+  },
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 73 of 73 cipher words; 64 straight from the key, 9 with a slip from the clear copies, 0 not settled.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tox5tox5",
+    "role": "new cipher",
+    "date": "2026-12-29",
+    "note": "The telegrams, the key and the readings. With Claude; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4954"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-29",
+    "note": "Copies of the telegrams. With Claude; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4954"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies of the time: 11820 p. 5, 11820 p. 18, first part, 11820 p. 31.",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11820.pdf#page=5"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "11820 pp. 3-4",
+    "label": "4 January 1884, Orellana: no fear of disturbance",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 4 January 1884, Orellana: no fear of disturbance",
+    "translation": "translation.md",
+    "summary": "Orellana expects no disturbance in his zone, offers troops for Guanajuato and asks for money.",
+    "cipher_words": 35,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "30 of 35 cipher words straight from the key, 5 with a slip in the numbers from the clear copy.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4954 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Read in Spanish, clear and cipher words together. 30 of 35 cipher words straight from the key, 5 with a slip in the numbers from the clear copy. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "11820 pp. 14-16",
+    "label": "5 January 1884, Orellana: Michoacán needs more attention than the Bajío",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 5 January 1884, Orellana: Michoacán needs more attention than the Bajío",
+    "translation": "translation.md",
+    "summary": "General Plata is moving men to the Bajío; Orellana thinks that neither he nor the infantry should leave Morelia.",
+    "cipher_words": 18,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "17 of 18 cipher words straight from the key, 1 with a slip in the numbers from the clear copy.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4954 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Read in Spanish, clear and cipher words together. 17 of 18 cipher words straight from the key, 1 with a slip in the numbers from the clear copy. Compared with the scan in the review by an AI agent: no difference in the numbers. No person has checked it."
+    }
+   },
+   {
+    "doc": "11820 p. 30",
+    "label": "3 March 1884, Orellana: the 4th Regiment to Celaya",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 3 March 1884, Orellana: the 4th Regiment to Celaya",
+    "translation": "translation.md",
+    "summary": "The 4th Regiment leaves for Celaya to cover the north of the state; the first of auxiliaries covers the centre.",
+    "cipher_words": 20,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "17 of 20 cipher words straight from the key, 3 with a slip in the numbers from the clear copy.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4954 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Read in Spanish, clear and cipher words together. 17 of 20 cipher words straight from the key, 3 with a slip in the numbers from the clear copy. Not compared with the scan in the review. No person has checked it."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked.",
+  "gaps": []
+ }
+}

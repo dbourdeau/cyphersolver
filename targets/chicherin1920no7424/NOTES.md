@@ -1,6 +1,6 @@
 # Moscow to Berlin, SALAMBO radiograms 7424 (2 November 1920) and 7296 (31 October 1920), Chicherin to Kopp: one key (catalogue 6886 and 6716)
 
-Status: in progress. Key recovered (SALAMBO key 02, width 24); decoded, not read (both texts are under 60%). 6886: 67 of 116 words as received (57.8%), 49 corrected, 0 unread. 6716: 10 of 35 words as received (28.6%), 24 corrected, 1 unread. Submitted by Bryce Adams with Antigravity (Gemini), issue #4804; no person has checked the reading.
+Status: in progress. Key recovered (SALAMBO key 02, width 24); 6886 read in part: 74 of 116 words as received (63.8%), 42 corrected, 0 unread. 6716 decoded, not read: 10 of 35 words as received (28.6%), 24 corrected, 1 unread. Submitted by Bryce Adams with Antigravity (Gemini), issues #4804 and #4933; no person has checked the reading.
 
 [Transcription notes](transcription.md) · ciphertext [6886](ciphertext_6886.txt), [6716](ciphertext_6716.txt) · [key](key.json) · [script](decode.py) · output of the key [6886](decryption_6886.txt), [6716](decryption_6716.txt) · words [6886](reading_6886.tsv), [6716](reading_6716.tsv) · [reading](reading.md) · [English](translation.md)
 
@@ -32,11 +32,12 @@ Counting rule as in kopp1920no745: a word counts only when the key output gives 
 ## Transcription doubts
 
 - The re-check with the key known changed 8 letters of 6886 and 5 of 6716 (listed in transcription.md). The review compared p. 5 with the scan: the q/g distinction of this clerk is plausible as stated; in the group the issue gives as `noytk` the sheet has `neytk` (e), which the key gives as *reshenie*; the review uses the sheet's letter.
+- Issue #4933 (29 Dec 2026): ten more letters of 6886 changed by the contributor with the key known. The review saw all ten on the scan (pp. 5-6), and they raise the count from 67 to 74 of 116 words. Five proposed letters taken from the clerk's small upper variants are not counted (transcription.md gives the reason).
 - On p. 14 the group the issue gives as `oolra` looks like `odra` on the sheet; the key needs five letters there.
 
 ## Remaining gaps
 
-- 49 corrected and 0 unread words of 6886, 24 and 1 of 6716 - blocker: workable; a blind re-reading of the places on the scan and a reader of period Russian.
+- 42 corrected and 0 unread words of 6886, 24 and 1 of 6716 - blocker: workable; a blind re-reading of the places on the scan and a reader of period Russian.
 - Line 2 of 6716 (40 cells) - blocker: illegible; interference, only a few strokes.
 - The ten letters of the clerk's marked gap in 6886 - blocker: illegible; no second copy known.
 
@@ -50,4 +51,4 @@ Counting rule as in kopp1920no745: a word counts only when the key output gives 
 
 ## Credit
 
-Bryce Adams with Antigravity (Gemini): transcription, key 02, reading and translation (issue #4804, CC BY 4.0). Daniel Bourdeau: catalogue 6886 and 6716.
+Bryce Adams with Antigravity (Gemini): transcription, key 02, reading and translation (issue #4804, CC BY 4.0); re-reading of 6886 on the scan (issue #4933, CC BY 4.0). Daniel Bourdeau: catalogue 6886 and 6716.

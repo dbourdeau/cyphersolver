@@ -120,7 +120,13 @@
    "what": "Prior-art recheck on the day of posting (PRIOR_ART.md): Müller year displays, four GitHub projects on the Figaro notices, Cyphersolver, Zenodo, Google Books, Cryptiana, Schmeh.",
    "result": "worked"
   },
-  {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 25 tokens, 10 types, fr-modern order 4: reading -2.375 per letter; Verdict: too short.", "result": "partial"}
+  {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 25 tokens, 10 types, fr-modern order 4: reading -2.375 per letter; Verdict: too short.", "result": "partial"},
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Bryce Adams with Antigravity / Gemini (issue #4965): 25 of 25 signs copied from the crop, blind by their account, no difference. The posted 2,704-pair test was run by the maintainers: this rule 6 of 6 words, the next best 2 of 6.",
+   "result": "worked"
+  }
  ],
  "outcome": {"validation": {"date": "2026-12-11", "model": "fr-modern", "file": "validation.tsv", "tokens": 25, "types": 10, "tokens_per_type": 2.5, "score": -2.375, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -2.375; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
   "class": "read",
@@ -139,7 +145,8 @@
    "transcription",
    "key recovered"
   ],
-  "verification": ["key confirms"],
+  "verification": ["key confirms",
+  "independent verification"],
   "fraction_read": 1.0,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
@@ -159,6 +166,13 @@
     "role": "pointer",
     "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1880/18801016-GA.jpg",
     "note": "Cropped and indexed the facsimile and listed it as not deciphered."
+   },
+   {
+    "who": "bryceadams",
+    "role": "verification",
+    "note": "With Gemini: all 25 cipher signs and the clear 67 copied from the crop before the files here were opened, no difference; the 2,704-pair test written again; the damaged stroke of III is the third, not the first.",
+    "date": "2026-12-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4965"
    }
   ],
   "texts": [

@@ -1,0 +1,186 @@
+{
+ "schema_version": 1,
+ "target": "mpt562b",
+ "title": "Athens, Metochion cod. 562 (part 2): 17th-century Greek ownership continuation in 24-letter Atbash",
+ "documents": [
+  {
+   "id": "mpt562_p2",
+   "read": "read",
+   "shelfmark": "Athens, National Library of Greece, Metochion of the Holy Sepulchre cod. 562 (MPT 562), inside front board, part 2 (Papadopoulos-Kerameus V, 1915, p. 119)",
+   "date": "17th century",
+   "year": 1650,
+   "country": "Ottoman Empire",
+   "route": "ownership note (Athanasios)",
+   "language": "Greek",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 14,
+    "distinct": 9,
+    "unit": "letters",
+    "measured": true,
+    "file": "cipher.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "Athanasios Papadopoulos-Kerameus, Hierosolymitike Bibliotheke V (St. Petersburg, 1915), p. 119, verified on the Archive.org page scan",
+    "corrections": 0,
+    "image_quality": "no images",
+    "notes": "All 14 overbarred letters transcribed verbatim from P-K V p. 119; word breaks marked by '/' in cipher.txt."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "symbol_kind": "letters",
+  "distinct_symbols": 9,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "doubled_letters": "unknown",
+  "sibling_key": "taphos415",
+  "summary": "24-letter Greek Atbash (α↔ω, β↔ψ, ..., μ↔ν), written continuously with overbars on the inside front cover following mpt562a."
+ },
+ "conditions": {
+  "attack": "published key",
+  "human_role": "Andrew Beling directed the Papadopoulos-Kerameus catalogue audit and verification; AI agents checked the printed scan and ran the replay and controls.",
+  "tools": [
+   "decode.py",
+   "control.py",
+   "docs/_replay.py"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29",
+  "models": [
+   "gemini"
+  ],
+  "sessions": 1,
+  "prior_solution": {
+   "exists": "no",
+   "where": "Papadopoulos-Kerameus V (1915), p. 119 printed both notes unread; no upstream or published reading found.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "transcription",
+   "published key"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "access",
+   "what": "Verified printed Greek text on Archive.org scan of Papadopoulos-Kerameus V (1915), p. 119.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "what": "Applied standard 24-letter Greek Atbash unchanged: 14/14 letters yield 'νῦν δὲ Ἀθανασίου', continuing mpt562a.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "what": "Ran control.py with el-phonetic: key -2.557/letter vs 20,000 random 24-letter involutions (median -7.840, best -2.348, 2/20,000 at or above, p = 0.00015).",
+   "result": "worked",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ]
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "Published 24-letter Atbash applied unchanged; 14 letters, too short for key-test validation; control.py tests random involutions instead."
+  },
+  "class": "read",
+  "key": "recovered",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "cipher.txt with key.tsv: 14 of 14 letters (3 of 3 words)",
+  "fraction_read_unit": "tokens",
+  "verification": [
+   "key confirms",
+   "statistical test",
+   "historical consistency"
+  ],
+  "provenance": "project",
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "manuscript cover image",
+    "blocker": "needs-physical-access",
+    "detail": "Reading rests on P-K V (1915) p. 119 print; NLG Athens MPT 562 inside front board not yet photographed."
+   }
+  ],
+  "method": "read after matching with key from external sources",
+  "method_basis": "Standard 24-letter Greek Atbash applied unchanged to the 14 overbarred letters printed in P-K V p. 119; paired with mpt562a.",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "standard 24-letter Greek Atbash alphabet; printed unread by Athanasios Papadopoulos-Kerameus, Hierosolymitike Bibliotheke V (1915), p. 119"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-29",
+    "note": "verified the printed scan and decoded all 14 letters with AI agents"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "mpt562_p2",
+    "label": "Inside front board, part 2 (P-K V p. 119)",
+    "transcription": "cipher.txt",
+    "decryption": "decrypt.txt",
+    "reading": "reading.txt",
+    "translation": "translation.txt",
+    "state": "read",
+    "language": "Greek",
+    "cipher_words": 3,
+    "holes": 0,
+    "floor_used": true,
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4968 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Three plain Greek words, and now of Athanasios, that continue the note before them. All 14 letters agree with the printed page; the manuscript was not seen."
+    },
+    "summary": "Ownership continuation in 24-letter Greek Atbash: 'and now [it belongs] to Athanasios'."
+   }
+  ],
+  "notes": "Three words (14 letters): read under the rule for texts of fewer than 40 words, with 0 holes. Paired with mpt562a (part 1 on the same board in Byzantine numeral reversal)."
+ }
+}

@@ -37,7 +37,7 @@ By Bryce Adams with Claude (issue #4891), CC BY 4.0. No person has checked it.
 
 **L17** {to the ambassadors of Milan [... 2] me (?)} that they should settle (?) [...]
 
-**L18** [...] in such a way {that} His Majesty [... 1] remains [... 1] [...]
+**L18** [...] in such a way {that} His Majesty [... 1] remain King [...]
 
 **L19** be deferential {and} obedient to him [...]
 

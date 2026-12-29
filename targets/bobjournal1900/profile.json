@@ -1,0 +1,162 @@
+{
+ "schema_version": 1,
+ "target": "bobjournal1900",
+ "title": "Bob in Le Journal, 10 January 1900 (blocks of seven letters)",
+ "documents": [
+  {
+   "id": "1900-01-10",
+   "read": "read",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), 10 January 1900, p. 4, personal column (bpt6k76251892)",
+   "date": "10 January 1900",
+   "year": 1900,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 63,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k76251892/f4.item",
+    "image_quality": "fair",
+    "notes": "Contributor's agent. The notice was compared with the BnF scan by an AI agent. The sheet has *Leeuzdo*, not *Lecuzdo*; the key then gives *de* without a slip. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "The letters are moved inside blocks of seven, always in the same order.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 17,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No reading found in this repository, on Müller's list (Le Figaro only) or on the web."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "what": "Key found by the contributor with Antigravity (Gemini): The letters are moved inside blocks of seven, always in the same order.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Key run by script: 13 of 15 cipher words. The notice was compared with the BnF scan by an AI agent. The sheet has *Leeuzdo*, not *Lecuzdo*; the key then gives *de* without a slip.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The letters are moved inside blocks of seven, always in the same order. One order of seven places reads all nine blocks.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.8667,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "13 of 15 cipher words in the counted texts (reading.md, holes in square brackets).",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "One order of seven places reads all nine blocks."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4971",
+    "note": "Copy of the notices, key, readings and translations, with Antigravity (Gemini); CC BY 4.0."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "*soiz*, *soeuz*",
+    "blocker": "illegible",
+    "detail": "z for r on the sheet, twice"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1900-01-10",
+    "label": "10 January 1900",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 15,
+    "holes": 2,
+    "read_share": 0.8667,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4971 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "13 of 15 cipher words from the key; the notice makes connected French sentences. No person has checked it."
+    },
+    "summary": "A meeting on Thursday evening."
+   }
+  ],
+  "first_break": true
+ }
+}

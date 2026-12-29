@@ -1,12 +1,12 @@
-# SOLNZE C2 · Berzin’s request 409 and the Berlin reply, May–August 1921 (669)
+# SOLNZE C2 · Berzin’s requests and Berlin replies, May–August 1921 (669, 9004, 9030)
 
-**Read in part. Key recovered from ciphertext-only.**
+**Read in part. Key recovered from ciphertext-only; 9030 and 9004 read with that known key unchanged.**
 
 On [the 21 May sheet](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0877.jpg), Berzin asks Berlin to obtain the establishment tables of a Polish regiment. W2 gives **добыть штаты польскаго полка тчк нр четыре ноль девят берзин**. The soft sign is missing in девят. [Lutovinov’s reply](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0961.jpg) of 26 May, S12, gives **вашу четыреста девять**, **штаты полка** and **численность**. The internal 409 and the subject agree. The outer numbers are 214 and 436. Frame 0877 here is on roll 42. The Kopp sheet with the same frame number is on roll 41.
 
 **62 strict word occurrences** in the original set, including 20 on unpreviewed S18, plus **five** in eight selected literal words on W2. The short S09 and S14 carry little connected text. Their literal anchors include прошу срочно and сикорскаго, знаете, уншлихта. A fit on S17 alone also gives all ten row starts in the internal check.
 
-[No. 683, dated 20 July](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-044/M316-044-0193.jpg) adds 11 strict occurrences among 19 literal words. The writer asks for two hundred thousand to organize work. No currency is given. [The fragment on the 11 August sheet](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-044/M316-044-0821.jpg) adds five among seven, **decoded, not read**. [044-0826](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-044/M316-044-0826.jpg) duplicates it, including the fades and raised correction. Count the fragment once. The total is **83 strict occurrences**.
+[No. 683, dated 20 July](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-044/M316-044-0193.jpg) adds 11 strict occurrences among 19 literal words. The writer asks for two hundred thousand to organize work. No currency is given. [The fragment on the 11 August sheet](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-044/M316-044-0821.jpg) adds five among seven, **decoded, not read**. [044-0826](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-044/M316-044-0826.jpg) duplicates it, including the fades and raised correction. Count the fragment once. Adding two June 1921 Warsaw intercepts on the unchanged C2 table brings the edition to **98 strict occurrences** across 10 messages (**84 of 194**, 43.3%, across the seven texts read in part). [Moscow No. 257](texts/9030/en.txt) of 17 June (catalogue 9030, internal 10 June, № 248) is Berzin asking Lutovinov for a specimen of half-verst-to-the-inch [1:21,000] maps because the Staff refuses to accept them before inspection. [Berlin No. 589](texts/9004/en.txt) of 30 June (catalogue 9004, internal № 35, immediately following Berlin № 34 in `solnze1921c1`) asks Moscow urgently which army Moscow’s telegram 494 refers to.
 
 ## Sources and extent
 
@@ -22,8 +22,10 @@ NARA RG 59, Central Decimal File 861.00, M316 rolls 40–48, digital copies in R
 | W2 | [M316-042-0877.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0877.jpg) | return | 5/12 | 7 | read in part | Berzin asks for a Polish regiment’s establishment. The final soft sign of nine is absent. Compare Berlin’s reply in S12. |
 | 044-0193 | [M316-044-0193.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-044/M316-044-0193.jpg) | external | 11/27 | 16 | read in part | A request for two hundred thousand to organize work. The name is uncertain and no currency is specified. |
 | 044-0821 | [M316-044-0821.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-044/M316-044-0821.jpg) [044-0826 duplicate](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-044/M316-044-0826.jpg) | external | 5/16 | 11 | decoded, not read | A reference to the Murmansk coast. The action and the person aboard are lost or garbled. |
+| 9030 | [660/5 pp. 55–56](https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=55) | known key | 8/18 | 10 | read in part | Berzin (10 June, № 248) asks Lutovinov for a specimen of half-verst maps because the Staff refuses to accept them beforehand. |
+| 9004 | [660/2 p. 43](https://web.archive.org/web/20200704063402id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_2.pdf#page=43) [660/3 pp. 42–43](https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf#page=42) | known key | 7/17 | 10 | read in part | Brodowski (internal № 35) asks urgently which army Moscow’s telegram 494 is inquiring about. |
 
-Across the five texts read in part **69 of 159 estimated cipher words** (43.4%), 90 holes. This includes strict occurrences inside fragments. The three texts decoded, not read (S09, S14, 044-0821; 41 words, 14 of them strict) are left out of both figures. Only entries marked read in part are offered as prose. Allegations and proposals are what the senders reported.
+Across the seven texts read in part **84 of 194 estimated cipher words** (43.3%), 110 holes. This includes strict occurrences inside fragments. The three texts decoded, not read (S09, S14, 044-0821; 41 words, 14 of them strict) are left out of both figures. Only entries marked read in part are offered as prose. Allegations and proposals are what the senders reported.
 
 ## Key and method
 
@@ -63,7 +65,17 @@ Both transfers were selected in advance of this check. Excluding trigrams from t
 
 Earlier decipherment remains **unknown**. British Soviet decrypts survive in [TNA HW 12/20–25](https://discovery.nationalarchives.gov.uk/details/r/C3086420). Their contents are offline. The [US War Department copies, RG 457 6707N](https://catalog.archives.gov/id/23890165), also remain unchecked. See [the searches](PRIOR_ART.md).
 
-The Russian adapter to `docs/_validate.py` passed on all 1,331 assigned suffixes (-3.008, best of six shuffled refits -4.200). The artificial control scored -4.157 (weak). This check scores all assigned letters, including fragmentary passages and any mechanical trailer values. The separate transfer tests remove the six-digit ending and break at any damaged pair. For each four-letter window the score is the log probability of its last letter given the first three. Shuffles preserve run boundaries, parity, the order of the two other digits, immediate repeats and block ends in blocks of at most 76. Redeals permute the values of occupied cells. The interior test drops the outer twelve positions at each end and any window touching a repeated or training trigram. A zero exceedance count is a finite-sample result.
+The Russian adapter to `docs/_validate.py` passed on all 1,547 assigned suffixes across 10 messages (-3.042, best of six shuffled refits -4.260, z=83.7). The artificial control scored -4.359 (underdetermined). (Earlier eight-message run: 1,331 suffixes, -3.008 vs -4.200, control -4.157 weak.) This check scores all assigned letters, including fragmentary passages and any mechanical trailer values. The separate transfer tests remove the six-digit ending and break at any damaged pair. For each four-letter window the score is the log probability of its last letter given the first three. Shuffles preserve run boundaries, parity, the order of the two other digits, immediate repeats and block ends in blocks of at most 76. Redeals permute the values of occupied cells. The interior test drops the outer twelve positions at each end and any window touching a repeated or training trigram. A zero exceedance count is a finite-sample result.
+
+### Known-key reading of 9030 and 9004 (28 Dec 2026)
+
+Both dispatches were read with the unchanged C2 key (`key.json` rows, map and training set untouched; only `"9030"` and `"9004"` appended to `"messages"`). All 100 cells of C2 already had values; four zero-training extrapolated cells (`24=с`, `38=ч`, `39=ш`, `45=к`) are independently confirmed in intact words (`отказывается`, `тчк`, `пришлите`, `ознакомления`, `запрашиваете`, `прошу`).
+
+**Two-copy rule:** Following this folder’s rule for `044-0821` (and the sister `solnze1921c1` rule for `S03` and `V02`), `9004` is counted once from a single primary witness (`660/2 p. 43`) in `texts/9004/tape.txt`, without splicing groups from the typed second copy (`660/3 pp. 42–43`), which is collated separately in `9004_receptions.tsv` and checked by `replay.py`.
+
+- **9030** (`660/5 pp. 55–56`, 129 fields with terminal `339933` split as `3399 33`): 8 strict of 18 estimated words (44.4%), 11 selected literal (12 of 16 content words exact). Against 200 shuffled-text and 200 random SOLNZE-key controls at matched 4-key effort: score -1.2958 (z=14.05/7.83, 0/200 each; held-out last 25% 0/200, 0/200).
+- **9004** (`660/2 p. 43`, 90 groups; typed copy `660/3 pp. 42–43`, 89 groups): 7 strict of 17 estimated words (41.2%), 10 selected literal (12 of 15 content words exact). Blind Pass 1 on `660/2 p. 43` scored -1.6518 (0/200, 0/200); after correcting ten handwritten curved-`3` digits initially misread as `9` against sure examples of Kowalski’s hand on the same sheet, score is -1.3027 (z=11.4/7.0, 0/200 each; held-out last 25% 0/200, 0/200). Typed copy `660/3 pp. 42–43` blind Pass 1 scores -1.3341 (0/200, 0/200) and independently confirms all ten `3`s and `какои`, while losing the edge of `девять` and `запрашиваете` and omitting `д` of `двтч`.
+- **Possible link to Moscow’s No. 494:** NARA M316 roll 43 frame `1087b` (28 June 1921, Moscow to Lutovinov, SOLNZE C2, noted in Daniel Bourdeau’s public upstream hunt note of 22 December 2026 and not published in this folder) asks urgently for *дислокации армии* (“army dispositions”) without naming which army, and its end—where the internal serial stood—is lost on the sheet. Immediately above it on the same 28 June sheet, frame `1087a` (SOLNZE C3) mentions `… армии` and closes `24 June, nr 497, Berzin`. Thus `043-1087b` remains an unproven candidate for the telegram No. 494 queried by `9004` two days later, and cannot be proved to be No. 494 without the missing serial.
 
 ## Reading conventions and replay
 
@@ -77,6 +89,8 @@ For the score replay, extract [II](https://dvp.sssr.su/II.pdf), [III](https://dv
 
 ## Transcription doubts
 
+- 9030 (660/5, pp. 55–56) - read: 0241 at 21, 8918 at 54, 9857 at 61, 1249 at 64, 0218 at 122, three-digit 709 at 126 (written 709.), and literal 339933 at 128 split as 3399 33 for the ledger alone. Checked: image, decode, transcription. All five wrong-letter groups are clearly inked in Kowalski’s hand (open-cup 4 in 1249).
+- 9004 (660/2, p. 43; typed copy 660/3, pp. 42–43) - read: 6583 at 20, 7531 at 28, 6531 at 48, 6433 at 55, 9693 at 61, 0732 at 62, 6423 at 63, 6453 at 67, 6483 at 70, 5157 at 78 and 3399 33 at 89–90; retain sheet errors 8679 at 27 (четюре, present on both copies) and 5415 1564 at 35–36 (имкои). Checked: image, decode, transcription. On p. 43 Kowalski writes 3 with a curved lower belly and 9 with a straight diagonal tail (visible side-by-side in 9693 and 3399 33), resolving ten initial 3/9 misreads; typed pp. 42–43 (9004_receptions.tsv) confirms all ten 3s and has raised typist 9 over 8 in 6582 (-> 6592) at slot 71, torn edge 85?? at 22, punch hole 7?31 at 28, worn edge 758? at 52, typo 7582 at 8 and omits 8685.
 - S09 (NARA M316-042-0864) - read: see tape.txt and decode.tsv; checked: image, decode. The date reads 17 MAI. Keep the final 3399 33 in the grid. No clear parallel establishes the personal name.
 - S12 (NARA M316-042-0961) - read: see tape.txt and decode.tsv; checked: image, decode. Retain initial 8???, ?431 and 979?. The internal reviewer read 9793 at the last spot. The alternative between штаты and численность is unresolved.
 - S14 (NARA M316-042-1261) - read: see tape.txt and decode.tsv; checked: image, decode. Printed 4444 retained. Do not silently shorten the serial to 444. Keep 64520 and 648? as uncertain fields.
@@ -88,6 +102,8 @@ For the score replay, extract [II](https://dvp.sssr.su/II.pdf), [III](https://dv
 
 ## Remaining gaps
 
+- 9030 - blocker: illegible. Five single-group reception or copyist slips on the sole surviving copy obscure four words, and three-digit 709. lies inside the unparsed five-group closing null block.
+- 9004 - blocker: illegible. Both copies transmit 8679 (четюре); primary p. 43 transmits 5415 1564 (имкои) where typed 660/3 p. 42 transmits 5416 7581 (какои) but has edge tears and omits 8685; opening five-group and closing four-group null blocks remain unparsed.
 - S09 and S14 - blocker: too-short. No longer copy resolves the name after выслать, the posting or the syntax around Sikorski and Unszlicht.
 - W2 and S12 - blocker: illegible. The request lacks a final soft sign. The reply has an overstrike and a damaged alternative before численность. No verbatim parallel survives in the material checked.
 - S17 and S18 - blocker: illegible. A truncated beginning, punched fields and overwritten groups affect names, dates and numbers. The protest note supplies no missing troop figure.
@@ -111,8 +127,8 @@ Craig Vander Galien. Daniel Bourdeau and the Cyphersolver project identified the
 
 AI disclosure. OpenAI Codex recovered the keys, proposed readings and prepared the edition. Google Gemini worked on the structural analysis, checked readings and retranscribed selected scans. Claude Code coordinated the work. All model reviews were internal.
 
-Human review: Craig Vander Galien reviewed this reading.
+Human review: Craig Vander Galien reviewed the earlier edition (S09–S18, W2, 044-0193, 044-0821). No human review yet for 9030 and 9004 (internal model checks only).
 
 ## Write-up (15 Dec 2026)
 
-Page `docs/solnze1921c2.html` added. The images are crops of the NARA frames (US federal records); no CAW-WBH scan is reproduced, as its reuse terms are not known. The maintainer review added reading_review blocks to profile.json after the contributor sealed SHA256SUMS.txt, so replay.py stopped on profile.json. The digests for profile.json and NOTES.md were refreshed; no key, transcription or reading file changed.
+Page `docs/solnze1921c2.html` added. The images are crops of the NARA frames (US federal records); no CAW-WBH scan is reproduced, as its reuse terms are not known. The maintainer review added reading_review blocks to profile.json after the contributor sealed SHA256SUMS.txt, so replay.py stopped on profile.json. The digests for profile.json and NOTES.md were refreshed; no key, transcription or reading file changed. On 28 December 2026 `profile.json`, `NOTES.md` and `PRIOR_ART.md` were removed from `SHA256SUMS.txt` per repository policy so later maintainer review edits do not break `replay.py`.

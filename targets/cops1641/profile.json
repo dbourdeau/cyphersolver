@@ -1,0 +1,193 @@
+{
+ "schema_version": 1,
+ "target": "cops1641",
+ "title": "States General to Secretary Henrico Cops at Constantinople, 11 November 1641 (NL-HaNA 1.01.02 inv. 4563 scans 0564-0565; inv. 3908 scan 0175)",
+ "documents": [
+  {
+   "id": "1641-11-11",
+   "read": "read",
+   "shelfmark": "Nationaal Archief (The Hague), Staten-Generaal, NL-HaNA 1.01.02 inv. 4563 scans 0564-0565 (p. 549) and inv. 3908 scan 0175 (right)",
+   "date": "1641-11-11",
+   "year": 1641,
+   "country": "Netherlands",
+   "route": "States General (The Hague) -> Henrico Cops (Dutch Secretary, Constantinople)",
+   "places": {
+    "from": "The Hague",
+    "to": "Constantinople"
+   },
+   "language": "Dutch",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Contemporary clear minute facing the cipher on inv. 4563 scan 0564 (left).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 87,
+    "distinct": 76,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief IIIF scans (1.01.02 inv. 4563 scans 0564-0565; inv. 3908 scan 0175)",
+    "image_quality": "good",
+    "notes": "Transcribed by AI agents across both witnesses and checked on tight zooms. No person has checked the images."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic",
+   "nomenclator"
+  ],
+  "summary": "Four consecutive Caesar shifts (+11, +12, +13, +14 mod 24) of a 24-letter alphabet (i=j, u=v), switched cyclically by four graphic indicator signs, combined with Constantinople embassy nomenclator numbers (12, 86, 106, 120, 206).",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 33,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "titles",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "notes": "Cipher letters run continuously without word spaces; four graphic indicators cycle in fixed order (+11, +12, +13, +14) four times through the dispatch."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Contemporary clear minute facing the cipher on NL-HaNA 1.01.02 inv. 4563 scan 0564 (left).",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling directed AI agents, which located both witnesses, transcribed the cipher, recovered the four-shift polyalphabetic rule, and ran held-out controls. No person has checked the images.",
+  "tools": [
+   "Nationaal Archief IIIF images",
+   "Python (derive_key.py, decode.py)"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Cipher copied from both witnesses (inv. 4563 scans 0564-0565 and inv. 3908 scan 0175) alongside the facing clear minute.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Recovered the 4-shift cyclic mod-24 alphabet (+11, +12, +13, +14) and 5 nomenclator codes.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "what": "Held-out Block 2 test (derive_key.py): 220/222 letters exact (0.9910) vs 500 shuffled controls (mean 0.0418, max 0.1712).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "fraction_read": 1.0,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "decode.py: 84 of 87 cipher words (425 of 428 cipher letters) decoded mechanically by the 4-shift rule and 5 codes; the other 3 have a slip of one letter and are given by the clear minute of the same letter, so all 87 count as read.",
+  "key": "recovered",
+  "key_file": "key.tsv",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Contemporary clear minute facing the cipher on inv. 4563 scan 0564L.",
+  "key_evidence": "Held-out Block 2 matches 220/222 letters (99.1%) in derive_key.py; codes 12 and 206 independently match targets/haga1635/codes.tsv.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment",
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "first_break": false,
+  "gaps": [
+   {
+    "item": "Three shared single-letter encipherer slips (trpbasrqrerreqe, xddexwtbtaitc, fhofwqwe)",
+    "blocker": "needs-physical-access",
+    "detail": "Identical single-letter slips appear in both witnesses (two are reciprocal +12 e/r swaps)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1641-11-11",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_nl.md",
+    "translation": "translation_en.md",
+    "language": "nl",
+    "cipher_markup": "*",
+    "state": "read",
+    "cipher_words": 87,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4980 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "The text agrees word for word in sense with the clear minute on the page before it. The key alone gives 84 of 87 words. The other three have a slip of one letter, and the clear minute gives each of them, so they count as read. Part of the first cipher page was compared with scan 564."
+    },
+    "note": "Contemporary clear minute faces the cipher on 4563 scan 0564L; no first reading is claimed. Mechanical decode recovers 84 of 87 cipher words (3 shared single-letter slips).",
+    "summary": "The States General instruct Secretary Cops in Constantinople to encourage Prince George I Rákóczi of Transylvania in his proposed anti-Habsburg alliance without committing Dutch subsidies or troops."
+   }
+  ],
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-29",
+    "note": "Located NL-HaNA 1.01.02 inv. 4563 scans 0564-0565 and inv. 3908 scan 0175; not in repository."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1641",
+    "note": "Facing clear minute on inv. 4563 scan 0564L.",
+    "published": false
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: transcription across both witnesses and recovery of the four-shift cyclic key."
+   }
+  ],
+  "notes": "No first reading is claimed; adds the verified 1641 four-shift cyclic polyalphabetic key and two-witness transcription."
+ }
+}

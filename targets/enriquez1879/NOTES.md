@@ -1,6 +1,6 @@
-# enriquez1879: General J. Enríquez, Puebla, to the Minister of War, April to August 1879
+# enriquez1879: General J. Enríquez, Puebla, to the Minister of War, April 1879 to October 1880; the same key with General Cerda and Governor Méndez to August 1882
 
-Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9925 (catalogue 11487), and four telegrams of exp. 11850. The scans are linked, not copied.
+Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9925 (catalogue 11487), four telegrams of exp. 11850, and four of exps. 11772, 11851 and 11852. The scans are linked, not copied.
 
 **Read.** The telegrams of 22 and 23 April have no clear copy. The four others, of 14 April to 5 August, have one of the time in the file and were added on 27 December 2026 (below): 66 of 71 cipher words straight from the key, 5 more with a slip that the copies settle.
 
@@ -27,7 +27,7 @@ From issue #4425 (tox5tox5, with Claude Opus 5.6, CC BY 4.0), exp. XI/481.4/1185
 | [11850 p. 118](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11850.pdf#page=118) | Gen. J. Enríquez | Orizaba, 1879-08-05 | 11850 p. 119 | 88 | 20 | 17 | 3 | 0 |
 | all | | | | 340 | 71 | 66 | 5 | 0 |
 
-They are about Indians in a procession, a search for one Vega, sixty armed riders near the Malinche, and the place of the First Regiment. The key was in use from 14 April to 5 August.
+The four of 1879 are about Indians in a procession, a search for one Vega, sixty armed riders near the Malinche, and the place of the First Regiment. They run from 14 April to 5 August.
 
 **A second test of the key.** The key below was found by machine on the telegram of 23 April alone. Unchanged, it gives the right letter for 333 of the 340 numbers of these four telegrams that stand for a letter of the clear text; 7 differ and none is missing from the key. The contributor also counts the 50 before *caballos* (p. 118), which stands for itself: 334 of 341. This test had no plan written beforehand.
 
@@ -37,6 +37,35 @@ Words with a slip (in brackets what the numbers give):
 - 11850 p. 118: *creo* (crao), *punto* (ounto), *Chalchicomula* (chalchicomcla)
 
 Differences from the copies (contributor): p. 34 has *puede* in clear where the copy has *fué de*; p. 39 has *vecindados* and *ha cateado* where the copy has *vecindad dos* and *han cateado*. The review compared p. 39 and its copy on p. 40 with the scans and found no difference in the 44 numbers. The other three were not opened.
+
+## Four telegrams of 1880 to 1882
+
+From issues #4954 (11772 p. 91) and #4986 (the others), tox5tox5 with Claude, CC BY 4.0, 29 December 2026. They are in the same files as the four above.
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [11772 p. 91](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11772.pdf#page=91) | Gen. J. Enríquez | Puebla, 1880-07-08 | 11772 p. 92 | 109 | 22 | 20 | 2 | 0 |
+| [11851 p. 259](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11851.pdf#page=259) | Gen. J. Enríquez | Puebla, 1880-10-08 | none found | 126 | 25 | 25 | 0 | 0 |
+| [11852 p. 36](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11852.pdf#page=36) | Gen. J. Cerda | Puebla, 1881-10-13 | 11852 p. 37 | 106 | 23 | 20 | 3 | 0 |
+| [11852 pp. 155-156](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11852.pdf#page=155) | Gov. J. N. Méndez | Puebla, 1882-08-25 | 11852 p. 157 | 89 | 14 | 10 | 4 | 0 |
+| all | | | | 430 | 84 | 75 | 9 | 0 |
+
+The key, unchanged, reads all four. It stayed in use at Puebla after Enríquez: General J. Cerda wrote in it in October 1881, and Governor Juan N. Méndez in August 1882, who calls it "Clave del Gral Cerda" in clear. The telegram of 8 July 1880 is to General José Montesinos; that of 8 October 1880 (no. 43) is on file with a letter of 9 October.
+
+The two telegrams of 11851 p. 259 and 11852 p. 36 came out with 25 of 25 and 20 of 23 words; the first has no clear copy.
+
+Words with a slip (in brackets what the numbers give):
+
+- 11772 p. 91: *nuestros* (nuestrs), *esplotan* (tsplotan)
+- 11852 p. 36: *jalapa* (jañapa), *dice* (djce), *ministrar* (menistrar)
+- 11852 pp. 155-156: *fuerzas* (fuerzss), *persiguen* (persigueuek), *revoltosos* (rxvoltosos), *heridos* (heridrs)
+
+Differences from the copies: 11772 p. 92 leaves out *hoy*. 11852 p. 157 has *Juan Castillo* where the cipher has *tobon castillo*, two names.
+
+- 11772 p. 91: Not compared with the scan in the review.
+- 11851 p. 259: Not compared with the scan in the review.
+- 11852 p. 36: Not compared with the scan in the review.
+- 11852 pp. 155-156: Compared with the scan in the review by an AI agent: no difference in the numbers.
 
 ## Key
 Units 2, 4, 6, 8, 1, 3, 5, 7, 9, 0 stand for a to j when the tens figure is 2, 3 or 4, for k, l, ll, m, n, ñ, o, p, q, r when it is 1, 5 or 7, and for s, t, u, v, x, y, z when it is 6, 8 or 9. Full list in [key.tsv](key.tsv).

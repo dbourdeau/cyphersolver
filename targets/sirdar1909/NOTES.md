@@ -58,3 +58,15 @@ terms not checked).
 - [ ] print: the Sudan Archive (Wingate papers, Durham SAD) not searched for the telegram or its clear copy
 - [x] key-rebuild: key_v1 built only on the two named pairs and frozen (manifest a9259625) before the held-out test
 - [n/a] retry: the key was not extended after the test; z, i and n stay without a value
+
+## Independent verification (29 December 2026)
+
+Jakub Frąckiewicz with Gemini (Antigravity) performed an independent blind transcription and verification of `HIL/64/400` from the native-resolution Durham IIIF region (`t2mks65hc530/7aed733499e51fc8e6a98215a0d27a5d.jp2/pct:62,48,35,38/full/0/default.jpg`) before opening `transcription_400.txt` or `reading_400.md`.
+
+- **Transcription:** Blind reading agreed on **39 / 40 letters** on the first pass (`Vdugk cesux yBypg cxyBp xdwet jBpef pzyot Bpdyv`), reading the first letter of group 4 as `c` (matching earlier blind pass A's `[e/c]`); re-inspection confirms closed-loop `e` (`exyBp`, matching `e` in `cesux`, `xdwet`, `jBpef`), so all 40 letters agree with `transcription_400.txt` after the second look. That second look was made with the file open, so the blind figure is 39 of 40. This is a check by an AI model under a person's direction; it confirms the letters and leaves the count of the reading (5 of 10 words) as it is.
+- **Specific glyph checks:**
+  - Group 1 letter 4 (`Vdugk`) and Group 3 letter 5 (`yBypg`) both show a clear looped cursive `g` matching `g` in the clear text above (`telegram`, `begins`, `beg`), corroborating the note that the clerk wrote `g` where the key expects `q = n` (*kindly*, *any*).
+  - Group 2 letter 5 (`cesux`), Group 4 letter 2 (`exyBp`), and Group 5 letter 1 (`xdwet`) all show the same crossed `x` glyph (distinct from digit `4` in `408` in the form header).
+  - Capital `V` (opening null) and capital `B` in groups 3, 4, 6, and 8 are clearly visible on the scan.
+- **Decoder check:** Independently re-ran `python decode_400.py`; reproduces `decryption_400.txt` (`·kigdlywiremeagyremarksyoumayha‹z›etomake·`) verbatim. Existing transcription, key, and reading files left unchanged.
+

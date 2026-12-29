@@ -166,6 +166,14 @@ sense reading lacks, and (c) can settle the 94 doubtful and 39 unread words and 
 February, 23 February, 13 April and 4 May letters have clear counterparts in the same two units according to the sweep.
 None of this was transcribed here.
 
+## An original key sheet compared, 29 December 2026
+
+An original key sheet (AGR Brussels, SEG 2560; private images) was transcribed twice by AI agents and compared with the
+system A keys (`original_key_agr2560/`, PR #5012, Brice Dudout): 110 of 138 shared signs have the same value as in the
+4028 key (79.7%), 74 of 100 as in `key.tsv`. The bar fixed in advance (80%) is not met; the best other sheet of the same
+bundle has 3 of 86. The sheet has `nur` = Inglaterra and `xun` = sobre as two signs, which answers the last point under
+Transcription doubts if it is the same key. Nothing was applied to the letters; no key or count is changed.
+
 ## Remaining gaps
 
 - **Validation.** A third held-out test on a fresh passage (images 90-91 of the same letter, or the letter of 9

@@ -1,0 +1,311 @@
+{
+ "schema_version": 1,
+ "target": "gaxiola1921b",
+ "title": "Ignacio P. Gaxiola (New York) to Álvaro Obregón, nos. 2–4, 2 April 1921 (HIJODEPUTA ten-column transposition)",
+ "documents": [
+  {
+   "id": "no2_1921-04-02",
+   "read": "read",
+   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inv. 49 (2), ff. 86, 79, 87, 78 (UNM fapecft item 5825, PDF pp. 12, 5, 13, 4)",
+   "date": "2 April 1921",
+   "year": 1921,
+   "country": "Mexico",
+   "route": "Ignacio P. Gaxiola, New York -> Álvaro Obregón, Mexico City",
+   "places": {
+    "from": "New York",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Contemporary Presidencia office minuta on UNM 5825 PDF p. 4 (f. 78).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 70,
+    "distinct": 70,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/no2_tx1_p12.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/5825/download#page=12",
+    "image_quality": "good",
+    "notes": "Both transmissions (pp. 12 and 5) and Galveston correction slip (p. 13) transcribed and verified against 4,400-pixel renders."
+   }
+  },
+  {
+   "id": "no3_1921-04-02",
+   "read": "read",
+   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inv. 49 (2), ff. 77, 90, 89, 80 (UNM fapecft item 5825, PDF pp. 3, 16, 15, 6)",
+   "date": "2 April 1921",
+   "year": 1921,
+   "country": "Mexico",
+   "route": "Ignacio P. Gaxiola, New York -> Álvaro Obregón, Mexico City",
+   "places": {
+    "from": "New York",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Contemporary Presidencia office minuta on UNM 5825 PDF p. 6 (f. 80).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 70,
+    "distinct": 70,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/no3_tx1_p03.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/5825/download#page=3",
+    "image_quality": "good",
+    "notes": "Both transmissions (pp. 3 and 16) and Galveston correction slip (p. 15) transcribed and verified against 4,400-pixel renders."
+   }
+  },
+  {
+   "id": "no4_1921-04-02",
+   "read": "read",
+   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inv. 49 (2), ff. 81, 82, 88, 83 (UNM fapecft item 5825, PDF pp. 7, 8, 14, 9)",
+   "date": "2 April 1921",
+   "year": 1921,
+   "country": "Mexico",
+   "route": "Ignacio P. Gaxiola, New York -> Álvaro Obregón, Mexico City",
+   "places": {
+    "from": "New York",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Contemporary Presidencia office decipherment on UNM 5825 PDF p. 9 (f. 83).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 40,
+    "distinct": 40,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/no4_tx1_p07.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/5825/download#page=7",
+    "image_quality": "good",
+    "notes": "Both transmissions (pp. 7 and 8) and Galveston correction slip (p. 14) transcribed and verified against 4,400-pixel renders."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "Ten-column fixed-block columnar transposition (5 rows x 10 columns = 50 letters per block, X-padded) using keyword HIJODEPUTA (column order 4 5 6 7 2 3 8 10 9 1).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "none",
+  "sibling_key": "gaxiola1921 (CENTAURO eight-column transposition; its no. 1 announces this key as SON OF PROSTITUTE)"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Contemporary Presidencia office decipherments on UNM 5825 PDF pp. 4, 6, and 9 (ff. 78, 80, 83), acknowledged on p. 11. The cipher key HIJODEPUTA itself is not written on any page of the file and was not recognised upstream.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling directed the project and authorized UNM FAPECFT downloads. AI agents transcribed all six transmissions, identified the keyword HIJODEPUTA, verified ciphertext-only recovery via hill-climbing, and checked against the contemporary minutas. No person has checked the transcriptions or readings.",
+  "tools": [
+   "targets/gaxiola1921b/derive_key.py",
+   "targets/gaxiola1921b/decode.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "claude-opus-5-5",
+   "gemini"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "Corrected transcription of Gaxiola no. 1 (UNM 5825 p. 1, gaxiola1921) revealed the English key hint 'SON OF PROSTITUTE', translating to the 10-letter Spanish keyword HIJODEPUTA (column order 4 5 6 7 2 3 8 10 9 1).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "Transcribed all six transmissions of nos. 2–4 (UNM 5825 pp. 3, 5, 7, 8, 12, 16) from 200-dpi renders and verified on 29 December against 4,400-pixel renders and the Galveston service correction slips (pp. 13–15).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "solver",
+   "technique": [
+    "hill climbing",
+    "language-model scoring"
+   ],
+   "what": "Independent ciphertext-only check (derive_key.py): 30 random-start swap and cyclic-shift hill-climbs over 10-column permutations using a Spanish bigram model trained on an unrelated telegram (Gaxiola no. 382) recover the exact HIJODEPUTA order [4, 5, 6, 7, 2, 3, 8, 10, 9, 1] as the global optimum (-2.6042 log-prob/letter).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Same hill-climb run on 20 letter-shuffled copies of the ciphertext (derive_key.py): best null score -3.3975, median -3.4291, well below the real ciphertext's -2.6042.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Compared all three decoded messages word for word against the contemporary office minutas on pp. 4, 6, and 9; minuta p. 6 preserves transmission 1's slip 'besarroleados', confirming the 1921 office deciphered these exact ciphertexts.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "first_break": "unpublished prior",
+  "method_basis": "The ten-column HIJODEPUTA permutation [4, 5, 6, 7, 2, 3, 8, 10, 9, 1] is announced in English ('SON OF PROSTITUTE') in Gaxiola no. 1 and is independently recovered ciphertext-only by bigram hill-climbing (derive_key.py) without consulting the contemporary minutas.",
+  "key_file": "key.tsv",
+  "key_evidence": "Confirmed by (1) the English key announcement in Gaxiola no. 1 (gaxiola1921), (2) ciphertext-only bigram hill-climbing beating 20 shuffled nulls (-2.6042 vs max -3.3975), and (3) word-for-word agreement with the three contemporary minutas on UNM 5825 pp. 4, 6, and 9.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.981,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check and docs/_replay.py: 153 of 156 cipher words exact (98.1%) when combining both transmissions of nos. 2–4 (152 of 156 = 97.4% if period spelling eficases is counted as a variant); all 156 words read and confirmed by the contemporary minutas.",
+  "verification": [
+   "contemporary decipherment",
+   "key confirms",
+   "matched control"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "pass",
+   "notes": "Custom transposition shuffle control in derive_key.py (not docs/_validate.py): real ciphertext recovers exact HIJODEPUTA at -2.6042 log-prob/letter vs 20 letter-shuffled controls max -3.3975, median -3.4291; additionally confirmed by three contemporary minutas."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1921-04-02",
+    "note": "Presidencia office decipherments on UNM 5825 PDF pp. 4, 6, and 9; acknowledgment on p. 11."
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: keyword HIJODEPUTA identified and independently recovered ciphertext-only by hill-climbing; all six transmissions and three minutas transcribed, decoded, translated and checked."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Three shared transmission/encipherment slips (FRISOO in no. 2; MS/TI for mi and DEBERRREGRESAR in no. 3)",
+    "blocker": "needs-physical-access",
+    "detail": "Present across both cable transmissions and confirmed in sense by the contemporary minutas (pp. 4 and 6); only Gaxiola's original New York enciphering sheet would separate encipherment from transmission slips."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "no2_1921-04-02",
+    "label": "Ignacio P. Gaxiola (New York) to Álvaro Obregón, no. 2, 2 April 1921",
+    "reading_review": {"grade": "A", "by": "PR review of #4957 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Read in Spanish against the office decipherment of the time as transcribed: coherent throughout. 58 of 59 cipher words exact from the two copies; the decipherment of the time gives the rest. The 70 groups of the first transmission (p. 12) compared with the UNM scan: no difference. No person has checked the reading or the images."},
+    "transcription": "transcription/no2_tx1_p12.txt",
+    "decryption": "decryption/no2_1921-04-02.txt",
+    "reading": "reading/no2_1921-04-02.md",
+    "translation": "translation/no2_1921-04-02.md",
+    "contemporary": "transcription/no2_contemporary_p04.txt",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.983,
+    "cipher_words": 59,
+    "holes": 1,
+    "clear_markup": "{}",
+    "summary": "Gaxiola reports lobbying to make Mr. Creager U.S. ambassador to Mexico, border-origin opposition despite his closeness to Harding, and Rosseter's view that he will instead get a Central or South American post.",
+    "note": "58 of 59 cipher words exact (0.983) combining tx1 (p. 12), tx2 (p. 5) and Galveston slip (p. 13); 1 shared slip ([Frisco] typed FRISOO in both copies), confirmed by minuta p. 4."
+   },
+   {
+    "doc": "no3_1921-04-02",
+    "label": "Ignacio P. Gaxiola (New York) to Álvaro Obregón, no. 3, 2 April 1921",
+    "reading_review": {"grade": "A", "by": "PR review of #4957 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Read in Spanish against the office decipherment of the time as transcribed: coherent throughout. 57 of 59 cipher words exact from the two copies; the decipherment of the time gives the rest. Images not opened in this review. No person has checked the reading or the images."},
+    "transcription": "transcription/no3_tx1_p03.txt",
+    "decryption": "decryption/no3_1921-04-02.txt",
+    "reading": "reading/no3_1921-04-02.md",
+    "translation": "translation/no3_1921-04-02.md",
+    "contemporary": "transcription/no3_contemporary_p06.txt",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.966,
+    "cipher_words": 59,
+    "holes": 2,
+    "clear_markup": "{}",
+    "summary": "Gaxiola reports that no U.S. decision on Mexican recognition can be expected within a month and proposes returning to Mexico City to brief Obregón in person on sensitive details.",
+    "note": "57 of 59 cipher words exact (0.966) combining tx1 (p. 3), tx2 (p. 16) and Galveston slip (p. 15); 2 shared slips ([mi], [regresar]), confirmed by minuta p. 6 (which preserves tx1's slip 'besarroleados')."
+   },
+   {
+    "doc": "no4_1921-04-02",
+    "label": "Ignacio P. Gaxiola (New York) to Álvaro Obregón, no. 4, 2 April 1921",
+    "reading_review": {"grade": "A", "by": "PR review of #4957 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Read in Spanish against the office decipherment of the time as transcribed: coherent throughout. 37 of 38 cipher words exact from the two copies; the decipherment of the time gives the rest. Images not opened in this review. No person has checked the reading or the images."},
+    "transcription": "transcription/no4_tx1_p07.txt",
+    "decryption": "decryption/no4_1921-04-02.txt",
+    "reading": "reading/no4_1921-04-02.md",
+    "translation": "translation/no4_1921-04-02.md",
+    "contemporary": "transcription/no4_contemporary_p09.txt",
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 38,
+    "holes": 0,
+    "clear_markup": "{}",
+    "summary": "Gaxiola reports Richardson's expected Sunday arrival, his own planned return on Tuesday or Wednesday the 6th, and Rosseter's departure for San Francisco very satisfied with his efforts.",
+    "note": "38 of 38 cipher words read (1.000) combining tx1 (p. 7), tx2 (p. 8) and Galveston slip (p. 14); period spelling EFICASES for eficaces marked in brackets (37 of 38 = 0.974 if counted as a spelling variant)."
+   }
+  ]
+ }
+}

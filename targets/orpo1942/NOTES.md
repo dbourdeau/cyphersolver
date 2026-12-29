@@ -46,14 +46,19 @@ In the UK National Archives catalogue, G.P.D. 665 falls within **TNA HW 16/33** 
 - `ALAPM` vs `ALT 5/2 ALXPM` (`D67a`, group 33, pair index 81) - read: `XP` → `GE` (changing raw `VURBI` to `VERBI`, joining `NDUNG` in `D67b` as `VERBINDUNG`); checked: image, decode; recorded scan alternative confirms `XP`.
 - `FTEILZ` (`C43`, offsets 74–79) - read: `FT EI LZ` → `EH RP NT` (completing `UEBERNAHME` and `HPTM`); checked: image, decode; visible on page 10 of Weierud's scan, confirming unified 138-letter `C43`.
 - `W` (`D34b`, pos. 79, group `AFSUW`) - read: `W`, where Weierud's typed transcription (and `msgs.txt`) has `M`; checked: image (Weierud PDF scan p. 11: `AFSUW`, review round 18), decode (the pair decrypts into the German of D34b).
-- `H` (`D67b`, pos. 101, group `...OHIOF`) - read: `H`, where Weierud's typed transcription (and `msgs.txt`) has `M`; checked: image (the contributor's reading of Weierud's scan, p. 12, not re-checked by the review), decode (the pair decrypts into the German of D67b); stays a doubt until the scan is re-checked at that place.
-- `ZAVGO` (`D67a`, group 2/6) - read: `ZAVGO`; checked: image, decode; follows the operator's check line in Weierud's scan.
+- `H` (`D67b`, pos. 101, group `...OHIOF`) - read: `H`, where Weierud's typed transcription (and `msgs.txt`) has `M`; checked: image (Weierud's scan, PDF p. 13: `OHIOF` is plain; Bryce Adams, issue #4966, and the maintainers, 29 December 2026), decode (the pair decrypts into the German of D67b).
+- `QMRKV` (`C43`, offsets 20–24) - read: `QMRKV`, where Weierud's typed transcription has `QRMKV`; checked: image (PDF p. 10; Bryce Adams, issue #4966, and the maintainers, 29 December 2026).
+- `ZAVGO` (`D67a`, group 2/6) - read: `ZAVGO`; checked: image, decode; follows the operator's check line `CTN 2/6 ZAVGO` in Weierud's scan. The body of the message (PDF p. 13) has `ZAVQQ` with the fourth letter struck out and `G` written above, so `ZAVGQ`, as Weierud typed it (pointed out by Bryce Adams, issue #4966; seen on the scan by the maintainers, 29 December 2026). The sheet gives both. With `Q` the pair `QL` deciphers to `TD`, which gives `TRANSPORTE` and `DURQ` with no change. As with `ALXPM`, the received text and [edits.csv](edits.csv) stay as they are and the alternative is recorded here.
 - Transmission/copying garbles (all slices, 34 pairs beyond `D67a` ALT) - read: audited pair-by-pair in [edits.csv](edits.csv) (32 single-letter and 2 two-letter ciphertext differences against [proposed.txt](proposed.txt)); checked: decode; raw output left unaltered in [raw.txt](raw.txt) and [decryption.txt](decryption.txt).
+
+## Outside check, 29 December 2026
+
+Bryce Adams, with Antigravity / Gemini, copied all eight parts from the scans in Weierud's PDF (pp. 10–13) before opening the files here, by their account, and wrote the cipher again from the 1941 manual (issue #4966). 1,105 of 1,108 positions agree; the two open positions of E72b count as agreeing. The three others are in D67 part 1: `ZAVGQ` and `ALXPM` (both above), and `DROOL` for `DBQOL`, which they withdrew after a second look. The key and the reading are confirmed. In the review the maintainers compared C43 (138 letters, p. 10, no difference) and these places of D67 with the scan. All this was done with AI models; no person is recorded as having compared the sheets by eye. Their Morse-code statistics on the garbled letters were not run here.
 
 ## Remaining gaps
 
 - **`E72b` two damaged ciphertext letters** (`T.` and `.M`, offsets 32–35): illegible on the surviving intercept sheet; contextually filled with zero contradiction to the surviving letters, left open in raw output.
-- **`D34a` opening `[?T]`** (`HSSuPF [?T] Mi`) and **`E72a` `[?je]`** (raw `IIE` before `ZWO`): exact expansion uncertain without parallel clear records.
+- **`D34a` opening `[?T]`** (`HSSuPF [?T] Mi`) : exact expansion uncertain without parallel clear records. (`E72a` `IIE` before `ZWO` is no longer open: the same sheet writes *Nikolajew* as `NIKILAIIEW`, and D67 writes `NIKOLAIIEW`, so `II` stands for *j* and `IIE` is *je*; Bryce Adams, issue #4966.)
 - **`C43` opening callsign and lost part 2** (`[?ZUGWMSBERGORRW] meldet [?HSSuPF FRLHV]`): opening station/unit abbreviation not identified; the printed date (`28/2/43` vs 27 Feb 1942 key) and the missing second transmission remain archival questions.
 
 ## Earlier attempt here (Sept-Oct 2026)

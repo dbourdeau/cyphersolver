@@ -1,0 +1,183 @@
+{
+ "schema_version": 1,
+ "target": "malapert1674",
+ "title": "Resident Abraham Malapert to the States General, Zurich, 5 June 1674 (NL-HaNA 1.01.02 inv. 11148, scans 0529-0530)",
+ "documents": [
+  {
+   "id": "1674-06-05",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief (The Hague), Staten-Generaal, NL-HaNA 1.01.02 inv. 11148, scans 0529-0530 (ff. 517v-519r; cipher on f. 518v)",
+   "date": "1674-06-05",
+   "year": 1674,
+   "country": "Netherlands",
+   "route": "Abraham Malapert (Dutch Resident, Zurich) -> States General (The Hague)",
+   "places": {
+    "from": "Zurich",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the letter or in adjacent pages; none found.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 27,
+    "distinct": 15,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief IIIF scans (1.01.02 inv. 11148, scans 0529-0530)",
+    "image_quality": "good",
+    "notes": "Transcribed by AI agents from scan 0530L and verified on a tight crop. No person has checked the images."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Reversed numbered monoalphabetic substitution running downwards from 31=a to 12=u (20-letter sequence without j), with 36 as a leading null.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2",
+   "separation": "commas"
+  },
+  "distinct_symbols": 15,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false,
+   "kinds": []
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "notes": "Commas separate cipher letters within each enciphered word; clear Dutch surrounds the three cipher words."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No contemporary decipherment or printed solution found."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling directed AI agents, which located the page, transcribed the numbers, recovered the reversed alphabet, and wrote the package. No person has checked the images.",
+  "tools": [
+   "Nationaal Archief IIIF images",
+   "Python (derive_key.py, decode.py)"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "27 cipher numbers copied from scan 0530L and verified on a tight crop.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "Tested all forward and reversed shifts of the 20-letter alphabet; u=12..a=31 with 36=null uniquely yields Milanois, Final, [g]eembarqueert.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "fraction_read": 0.6667,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "decode.py: 2 of 3 cipher words exact (1 of 3 image-alone; 26 of 27 numbers exact, 25 of 27 image-alone; initial 23 for 25 in geembarqueert counted as a hole).",
+  "key": "recovered",
+  "key_file": "key.tsv",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Ciphertext-only exhaustive reversed-alphabet search (derive_key.py), matching the clear Swiss-Grisons military context.",
+  "key_evidence": "All 14 observed letter numbers fit the single descending progression 31=a..12=u, yielding Milanois, Final, and [i/g]eembarqueert. The same table, 31=a down to 9=y, is that of Brasser's report to the States General of 3 July 1672 (brasser1672/parallel), which has a clerk's decipherment of the time; found after the reading.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "first_break": true,
+  "gaps": [
+   {
+    "item": "Initial 23 in geembarqueert (530L.17)",
+    "blocker": "needs-physical-access",
+    "detail": "Register copy clearly writes 23 (i) instead of 25 (g); original letter not digitized."
+   },
+   {
+    "item": "Unobserved alphabet slots (c, d, g, h, k, p; w-z)",
+    "blocker": "too-short",
+    "detail": "Only 3 cipher words (27 numbers) appear in the dispatch."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1674-06-05",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_nl.md",
+    "translation": "translation_en.md",
+    "language": "nl",
+    "cipher_markup": "*",
+    "state": "read in part",
+    "cipher_words": 3,
+    "holes": 1,
+    "read_share": 0.6667,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4980 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Troops to go through the Milanese to Finale, a port, to be embarked there: the three words fit the clear sentence. The third has 23 for 25 at the start and is a hole. All 27 numbers were compared with scan 530; the eighth is read as 18."
+    },
+    "note": "2 of 3 words exact (Milanois, Final); 26 of 27 cipher numbers exact, with one copyist slip (23 for 25) in geembarqueert.",
+    "summary": "Malapert proposes sending Grisons levies through the Milanese territory to Finale Ligure to be embarked for Dutch service."
+   }
+  ],
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-29",
+    "note": "Located NL-HaNA 1.01.02 inv. 11148 scan 0530, transcribed, and broke ciphertext-only with AI agents."
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: reversed numbered alphabet key recovery, reading, and translation."
+   }
+  ],
+  "notes": "Short 3-word bare cipher passage (27 numbers) broken ciphertext-only; strict word count marks the single copyist slip as a hole."
+ }
+}

@@ -6,6 +6,6 @@ Monsieur, le CAPITAINE ALISANDRE {CA?ETO} vous A MANDÉ ICI ESPRÈS IAN ANBROSIO
 
 - {QU'IL}, {QUI}, {QUE}: the key gives *a*, not *q* (AUIL, AUI, AUE). The meaning is sure.
 - {CA?ETO}: the surname; one sign has no value.
-- {PRENSE}: clear signs, meaning not sure (perhaps *presse*, urging).
+- {PRENSE}: clear signs, meaning not sure. Perhaps *grant esprense* (*grant espérance*, great hope), with another word division (Brice Dudout, issue #4988); earlier guess *presse*, urging.
 - {ESERA}: clear signs (IL ESERA), not understood. *Saura* ("he will know") is the contributor's guess.
 - Spellings of the writer: *anbrosio*, *auansemant*, *negoucier* (négocier), *seler* (celer), *cecretement*, *iten* (item), *conget*, *deu* (dû).

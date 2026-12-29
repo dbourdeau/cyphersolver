@@ -91,9 +91,9 @@ Not read there, 50 groups or more, and not open entries of `catalogue.json` (lea
 | N1195 | 88-3, 175-177 | R. V. Pesqueira to Luis Cabrera, 19 December 1913 | 56 English dictionary words |
 | N1220 | 88-4, 24-25 | Luis Cabrera to Rafael Zubarán, 22 January 1914 | 291 English dictionary words |
 | N1228 | 88-4, 34 | M. Pérez Romero to Carranza, 25 January 1914 | 84, commercial code |
-| N1299 | 96-7, 85-86 | General A. I. Villarreal to Carranza, 14 December 1914 | 191 numbers, 10 to 99 |
+| N1299 | 96-7, 85-86 | General A. I. Villarreal to Carranza, 14 December 1914 | 191 numbers, 10 to 99; deciphered in part here on 29 December 2026 (`villarreal1914`) |
 | N1556 | 102-1, 114 | General Pablo González to General F. Vizcaíno, 11 September 1919 (with p. 113, 35 groups) | 59, a named table |
-| N1737 | 182, 205-206 | Major J. M. Valdés to J. G. Aguilar, 6 December 1916 | 69 numbers |
+| N1737 | 182, 205-206 | Major J. M. Valdés to J. G. Aguilar, 6 December 1916 | 69 numbers; deciphered here on 29 December 2026 (`valdes1916`, with N1748) |
 
 ## Messages for keys that already have a target page
 

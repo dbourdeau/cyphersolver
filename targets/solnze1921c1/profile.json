@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "solnze1921c1",
-  "title": "SOLNZE C1 · Kopp and Lutovinov to Moscow, April–June 1921 (669, 6453, 6620, 9025, 9227)",
+  "title": "SOLNZE C1 · Kopp, Lutovinov and Brodowski, April–July 1921 (669, 6453, 6620, 9025, 9048, 9175, 9182, 9227)",
   "documents": [
     {
       "id": "S01",
@@ -410,6 +410,108 @@
         "source": "https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf#page=23",
         "notes": "Native PDF pages 23–24, 127 and 96 groups. The heading reads solo. The Grudziądz stamp gives 24/25 June."
       }
+    },
+    {
+      "id": "9048",
+      "read": "read in part",
+      "shelfmark": "CAW I.301.8.660/3 pp. 66–68 (cat #9048; typed second copy 660/3 p. 44)",
+      "date": "1921-06-29",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 3,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 247,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/9048/tape.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf#page=66",
+        "notes": "Native PDF pages 66–68 (247 groups, plut. Wasilewski). Second typed copy on p. 44 (196 groups, opening 51 groups lost) is collated separately in 9048_receptions.tsv without splicing into tape.txt."
+      }
+    },
+    {
+      "id": "9182",
+      "read": "read in part",
+      "shelfmark": "CAW I.301.8.660/2 p. 21 upper (cat #9182)",
+      "date": "1921-07-06",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Moscow -> Berlin",
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 53,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/9182/tape.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://web.archive.org/web/20200704063402id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_2.pdf#page=21",
+        "notes": "Native PDF page 21 upper (53 groups, plut. Wasilewski; nr 314 / 5994/s). Slot 47 verified on scan as curved-3 9763 (повторите)."
+      }
+    },
+    {
+      "id": "9175",
+      "read": "read in part",
+      "shelfmark": "CAW I.301.8.660/2 pp. 125–127 (cat #9175; earlier copy 660/2 pp. 121–123)",
+      "date": "1921-07-07",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 3,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 234,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/9175/tape.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://web.archive.org/web/20200704063402id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_2.pdf#page=125",
+        "notes": "Native PDF pages 125–127 (234 groups, kapr. Kociniewski; retains the 28-group cover-name clause omitted on pp. 121–123). Earlier copy pp. 121–123 (213 groups, sierz. Wierzbolski) is collated separately in 9175_receptions.tsv without splicing into tape.txt."
+      }
     }
   ],
   "system": {
@@ -448,7 +550,7 @@
       "images",
       "transcription"
     ],
-    "human_role": "Craig Vander Galien reviewed the earlier edition. The additional reading of 9025 has had internal model review.",
+    "human_role": "Craig Vander Galien reviewed the earlier edition. The additional reading of 9025 had internal model review. No human review yet for 9048, 9182 and 9175 (internal model checks only).",
     "models": [
       "OpenAI Codex",
       "Google Gemini",
@@ -524,6 +626,30 @@
       "kind": "verification",
       "what": "The Russian adapter to docs/_validate.py passed on all 2,706 assigned suffixes (-3.052, best of six shuffled refits -4.101). The artificial control scored -4.201 (fail).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "Blind two-pass transcriptions from native CAW-WBH PDF scans for 9048 (660/3 pp. 66–68 and typed p. 44), 9182 (660/2 p. 21 upper) and 9175 (660/2 pp. 125–127 and pp. 121–123); Pass 1 sealed before key testing and second-copy collation. Verified ink fixes: 9182 slot 47 (9765 -> 9763), primary 9175 pp. 125–127 slot 96 reverted from Pass-2 8476 to Pass-1 8416 (plus null-prefix 5626 -> 5226 at slot 103), and secondary 9175 pp. 121–123 slots 130, 131, 133 (8485->8495, 9749->1749, 8547->8541).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "control",
+      "what": "Applied the unchanged C1 key (no refit) to 9048, 9182 and 9175. Against 200 shuffled-text and 200 random SOLNZE-key controls at matched 4-key effort: 9048 scored -1.2953 (z=22.08/10.79, 0/200 each; held-out last 25% 0/200, 0/200); 9182 scored -0.9141 (z=14.13/10.69, 0/200 each; held-out last 25% 0/200, 0/200); 9175 (pp. 125–127) scored -1.2493 (z=22.58/11.41, 0/200 each; held-out last 25% 0/200, 0/200). All blind Pass 1 copies also passed 0/200, 0/200.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "reading",
+      "what": "9048 (29 June, Funkspruch 579, nr 34) reports that escort Nikita Redikurtsev sailed on steamer Bagdad on 22 June with agent Gorin, who is travelling under the cover surname [?Nrioikhin] Vasily; if Moscow does not find him in Petrograd, Petr Zimarev will deliver him. 9182 (6 July, nr 314) asks Berlin to repeat the 29 June telegram because it was not deciphered. 9175 (7 July, Funkspruch 613, nr 34) is Berlin's fresh re-encipherment of 9048 (cover surname literal [?Arimdkhin] on pp. 125–127). Unchanged C1 key; cell 34 remains absent.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "verification",
+      "what": "The Russian adapter to docs/_validate.py passed on all 3,237 assigned suffixes across 15 messages (-3.070, best of six shuffled refits -4.204, z=44.3). The artificial control scored -4.293 (underdetermined).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -533,13 +659,13 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.410853,
+    "fraction_read": 0.416667,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "words.tsv gives 159 strict occurrences in 387 estimated cipher words in the ten documents read in part, including fragments. The two marked decoded, not read (27 words, 5 strict) are left out of numerator and denominator. No clear heading, punctuation group, trailer or duplicate.",
+    "fraction_read_source": "words.tsv gives 205 strict occurrences in 492 estimated cipher words in the thirteen documents read in part, including fragments. The two marked decoded, not read (27 words, 5 strict) are left out of numerator and denominator. No clear heading, punctuation group, trailer or duplicate.",
     "key": "partial",
     "key_file": "key.json",
-    "key_evidence": "S16 and the Prague report about Ivan Andrukh. No. 558 gives ten strict words on the fixed C1 table. Five fall wholly after field 148. The internal reviewer transcribed the native scans without the first reading.",
+    "key_evidence": "S16 and the Prague report about Ivan Andrukh. No. 558 (9025) gives ten strict words on the fixed C1 table (five wholly after field 148). On the unchanged C1 table with no refit, 9048 (22 strict), 9182 (4 strict) and 9175 (20 strict) each pass 0/200 shuffled-text and 0/200 random-key controls and form a dated three-message exchange (29 June, 6 July repeat request, 7 July re-enciphered repeat), independently confirming zero-training cells 02=п, 12=п, 58=н and 95=е.",
     "verification": [
       "statistical test",
       "historical consistency"
@@ -557,6 +683,13 @@
         "role": "pointer",
         "source": "https://cyphersolver.com/kopp1921.html",
         "note": "Catalogue and previous study of the Berlin–Moscow figure traffic."
+      },
+      {
+        "who": "lasry",
+        "role": "pointer",
+        "date": "2026-12-28",
+        "source": "https://www.ww1ciphers.com/messages/unidentified/x-moscow-berlin-radiograms-1921",
+        "note": "Four SOLNZE tables 1–2 list pages on ww1ciphers.com checked 28 Dec 2026 (list CAW 660/4 p. 29, 660/3 p. 23 and NARA frames only; none of 9048, 9182 or 9175)."
       }
     ],
     "texts": [
@@ -831,37 +964,88 @@
         "holes": 21,
         "read_share": 0.322581,
         "note": "10 strict words, 14 selected literal. Estimated word boundaries. Every restoration and uncertain word is a hole."
+      },
+      {
+        "doc": "9048",
+        "reading_review": {"grade": "B", "by": "PR review of #4943 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Read the Russian as Russian: connected sentences (escort and agent sailed on the Bagdad on 22 June, the cover name, who will deliver him if he is not found in Petrograd); replay.py gives 22 strict of 49 words; 38 of 48 words outside the fillers come from the key without a changed letter, 8 of them with a rare cell. PDF p. 66 (40 groups) compared with the scan: no difference."},
+        "label": "9048 · CAW I.301.8.660/3 pp. 66–68 (+ p. 44) · 1921-06-29",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/9048/tape.txt",
+        "decryption": "texts/9048/decode.tsv",
+        "reading": "texts/9048/ru.txt",
+        "translation": "texts/9048/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Brodowski reports to Chicherin (internal nr 34) that escort Nikita Redikurtsev sailed on the steamer Bagdad on 22 June with agent Gorin, who is travelling under the cover surname [?Nrioikhin] Vasily; if Moscow does not find him in Petrograd, Petr Zimarev will deliver him to Moscow. Typed p. 44 confirms Petr, stop, notify and literal Nrioikhin.",
+        "cipher_words": 49,
+        "holes": 27,
+        "read_share": 0.44898,
+        "note": "Read with the unchanged C1 key (no refit). 22 strict words, 30 selected literal. Estimated word boundaries. Every restoration and uncertain word is a hole."
+      },
+      {
+        "doc": "9182",
+        "reading_review": {"grade": "B", "by": "PR review of #4943 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Read the Russian as Russian: \"Your telegram of two nine [June] was not deciphered. Repeat.\"; 4 strict of 11 words, 8 of 9 outside the fillers without a changed letter. All 53 groups compared with the scan: no difference; the changed group 9763 is 9763 on the sheet."},
+        "label": "9182 · CAW I.301.8.660/2 p. 21 upper · 1921-07-06",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/9182/tape.txt",
+        "decryption": "texts/9182/decode.tsv",
+        "reading": "texts/9182/ru.txt",
+        "translation": "texts/9182/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Moscow informs Brodowski in Berlin (nr 314) that his telegram of 29 June was not deciphered and asks him to repeat it, directly linking 9048 (29 June) and its re-enciphered repeat 9175 (7 July).",
+        "cipher_words": 11,
+        "holes": 7,
+        "read_share": 0.363636,
+        "note": "Read with the unchanged C1 key (no refit). 4 strict words, 6 selected literal (8 of 9 content words exact). Estimated word boundaries. Every restoration and uncertain word is a hole."
+      },
+      {
+        "doc": "9175",
+        "reading_review": {"grade": "B", "by": "PR review of #4943 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Read the Russian as Russian: the text of 9048 in other groups, sent after the request in 9182; 20 strict of 45 words, 36 of 44 outside the fillers without a changed letter. Not compared with the scan in the review."},
+        "label": "9175 · CAW I.301.8.660/2 pp. 125–127 (+ pp. 121–123) · 1921-07-07",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/9175/tape.txt",
+        "decryption": "texts/9175/decode.tsv",
+        "reading": "texts/9175/ru.txt",
+        "translation": "texts/9175/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Kopp's re-enciphered repeat of 9048 (internal nr 34) sent the day after Moscow's repeat request 9182, using fresh C1 homophones. Primary witness pp. 125–127 retains the 28-group cover-name clause (literal [?Arimdkhin] Vasily) omitted on pp. 121–123, while missing 8 groups of выехал к вам present on pp. 121–123.",
+        "cipher_words": 45,
+        "holes": 25,
+        "read_share": 0.444444,
+        "note": "Read with the unchanged C1 key (no refit). 20 strict words, 28 selected literal. Estimated word boundaries. Every restoration and uncertain word is a hole."
       }
     ],
     "validation": {
-      "date": "2026-12-15",
+      "date": "2026-12-28",
       "model": "ru-caw",
       "file": "validation.tsv",
-      "tokens": 2706,
+      "tokens": 3237,
       "types": 99,
-      "tokens_per_type": 27.33,
-      "score": -3.052,
+      "tokens_per_type": 32.7,
+      "score": -3.07,
       "nulls": {
         "random keys": {
           "n": 200,
           "mean": -5.584,
-          "sd": 0.134,
-          "max": -5.175,
-          "z": 18.9,
+          "sd": 0.131,
+          "max": -5.173,
+          "z": 19.3,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -4.161,
-          "sd": 0.031,
-          "max": -4.101,
-          "z": 35.3,
+          "mean": -4.246,
+          "sd": 0.027,
+          "max": -4.204,
+          "z": 44.3,
           "p": 0.1429
         }
       },
-      "power": -3.742,
+      "power": -3.813,
       "verdict": "pass",
-      "notes": "The Russian adapter to docs/_validate.py passed on all 2,706 assigned suffixes (-3.052, best of six shuffled refits -4.101). The artificial control scored -4.201 (fail)."
+      "notes": "The Russian adapter to docs/_validate.py passed on all 3,237 assigned suffixes across 15 messages (-3.070, best of six shuffled refits -4.204, z=44.3). The artificial control scored -4.293 (underdetermined)."
     },
     "gaps": [
       {
@@ -903,6 +1087,21 @@
         "item": "9025",
         "blocker": "illegible",
         "detail": "The overstrike at 109 and the corrupt run after связь с leave the parties unidentified. No second reception settles the place or the intermediary."
+      },
+      {
+        "item": "9048",
+        "blocker": "illegible",
+        "detail": "Eight single-group reception or copyist slips and a line-wrap duplicate (9686 9686) appear on the primary handwritten copy (typed p. 44 independently resolves Petr, stop and notify but loses the first 51 groups); both witnesses transmit the cover surname literally as нриоихин, and opening/closing three-group null blocks remain unparsed."
+      },
+      {
+        "item": "9182",
+        "blocker": "illegible",
+        "detail": "Slot 29 is a five-digit run-together (45268) and slot 30 is 9133 (ы for ю) in июня on the sole surviving intercept; opening three-group and closing one-group nulls remain unparsed."
+      },
+      {
+        "item": "9175",
+        "blocker": "illegible",
+        "detail": "Primary witness pp. 125–127 omits eight groups (выехал к в) present on pp. 121–123 and has eight single-group copyist slips plus cover surname literal аримдхин (8576 has a 7-crossbar); earlier copy pp. 121–123 omits the 28-group cover-name clause and has further reception slips; opening three-group null block remains unparsed."
       }
     ],
     "class": "read in part"

@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "zazgilblas1892",
- "title": "ZAZ in Gil Blas, 22 July 1892",
+ "title": "ZAZ, M and 24. N. in Gil Blas and Le Petit Marseillais, 1892-1896",
  "documents": [
   {
    "id": "1892-07-22",
@@ -30,6 +30,90 @@
     "image_quality": "good",
     "notes": "Contributor's agent; all letters compared with the scan by an AI agent. No person has checked it."
    }
+  },
+  {
+   "id": "1894-04-11",
+   "read": "read",
+   "shelfmark": "BnF JOD-209, Gil Blas (Paris), 11 April 1894, p. 4, personal notices, M (bpt6k7522341r)",
+   "date": "11 April 1894",
+   "year": 1894,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 90,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7522341r/f4.item",
+    "image_quality": "good",
+    "notes": "Contributor's agent; all letters compared with the scan by an AI agent. No person has checked it."
+   }
+  },
+  {
+   "id": "1894-04-25",
+   "read": "read",
+   "shelfmark": "BnF JOD-209, Gil Blas (Paris), 25 April 1894, p. 4, personal notices, Z. A. Z. (bpt6k7522355s)",
+   "date": "25 April 1894",
+   "year": 1894,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 31,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7522355s/f4.item",
+    "image_quality": "good",
+    "notes": "Contributor's agent; all letters compared with the scan by an AI agent. No person has checked it."
+   }
+  },
+  {
+   "id": "1896-04-17",
+   "read": "read",
+   "shelfmark": "BnF JOB-19, Le Petit Marseillais (Marseille), 17 April 1896, p. 4, personal notices, 24. N. (bpt6k4904965n)",
+   "date": "17 April 1896",
+   "year": 1896,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 16,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k4904965n/f4.item",
+    "image_quality": "good",
+    "notes": "Contributor's agent; all letters compared with the scan by an AI agent. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -38,7 +122,7 @@
   ],
   "summary": "Reversed alphabet of 25 letters, without W; word division kept.",
   "symbol_kind": "letters",
-  "distinct_symbols": 14,
+  "distinct_symbols": 22,
   "diacritics": {
    "used": false
   },
@@ -88,6 +172,12 @@
    "kind": "verification",
    "what": "Key run by script, letters compared with the scan; 10 of 10 words.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "sibling key",
+   "what": "Three more notices, contributed on 29 December, have the same alphabet; key run by script, letters compared with the scans.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -102,10 +192,10 @@
    "key recovered",
    "transcription"
   ],
-  "fraction_read": 1.0,
+  "fraction_read": 0.9767,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "10 of 10 cipher words in the counted texts (words listed in reading.md, holes in NOTES.md).",
+  "fraction_read_source": "42 of 43 cipher words in the counted texts (words listed in reading.md, holes in NOTES.md).",
   "verification": [
    "historical consistency"
   ],
@@ -122,9 +212,29 @@
     "date": "2026-12-28",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4918",
     "note": "Transcription, key, reading and translation, with Antigravity (Gemini); CC BY 4.0 (issue #4918)."
+   },
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5004",
+    "note": "Further notices with the same alphabet: transcription, reading and translation, with Antigravity (Gemini); CC BY 4.0 (issue #5004)."
+   },
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5016",
+    "note": "Further notices with the same alphabet: transcription, reading and translation, with Antigravity (Gemini); CC BY 4.0 (issue #5016)."
    }
   ],
-  "gaps": [],
+  "gaps": [
+   {
+    "item": "11 April 1894: vqttqaenfu",
+    "blocker": "too-short",
+    "detail": "one wrong letter (difficulté) in a notice printed once"
+   }
+  ],
   "texts": [
    {
     "doc": "1892-07-22",
@@ -146,6 +256,70 @@
      "note": "Two short French sentences; the last words are cut short by the writer."
     },
     "summary": "ZAZ goes to Caluire on Monday for a month and complains of silence."
+   },
+   {
+    "doc": "1894-04-11",
+    "label": "11 April 1894",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 19,
+    "holes": 1,
+    "read_share": 0.9474,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5004 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "A complete French sentence; one word is a printer's or writer's slip."
+    },
+    "summary": "M explains that the signs agreed between the two will help."
+   },
+   {
+    "doc": "1894-04-25",
+    "label": "25 April 1894",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 11,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5004 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Short cut phrases; the sense is clear."
+    },
+    "summary": "Z. A. Z., two years later: impatient to meet."
+   },
+   {
+    "doc": "1896-04-17",
+    "label": "17 April 1896",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 3,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5016 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Three words between clear words; short, but the key is a rule."
+    },
+    "summary": "24. N.: a meeting at 2 o’clock at “thirty”; think of the stamp."
    }
   ]
  }

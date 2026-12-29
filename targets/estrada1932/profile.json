@@ -1,0 +1,247 @@
+{
+ "schema_version": 1,
+ "target": "estrada1932",
+ "title": "Genaro Estrada, Madrid, to General Plutarco Elías Calles, cipher radiogram, 2 April 1932 (Catalogue 11829)",
+ "documents": [
+  {
+   "id": "fol27",
+   "read": "read",
+   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Plutarco Elías Calles, inv. 560 (1), fol. 27 (UNM fapecft item 8336, PDF p. 27)",
+   "date": "2 April 1932",
+   "year": 1932,
+   "country": "Mexico",
+   "route": "Genaro Estrada, Madrid -> Plutarco Elías Calles, Mexico City",
+   "places": {
+    "from": "Madrid",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ],
+    "source": "Catalogue 11829 records a contemporary decipherment in the El Colegio de México Calles archive (PDF p. 16), not consulted here.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 17,
+    "distinct": 17,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/8336/download#page=27",
+    "image_quality": "fair",
+    "notes": "Transcribed from a 4,400-pixel render; corrects the catalogue vetting note's tentative MMMIEK to MPMIEK. 17 groups = 90 raw letters = 85 enciphered letters (5 plaintext letters per group)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Homophonic monoalphabetic letter substitution over Spanish without spaces, transmitted in 5-plaintext-letter groups, using single-letter symbols plus I-prefixed two-letter homophones (IE=C, II=D, IN=L) and single-letter homophone N=N.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 24,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 1,
+   "max_per_consonant": 2
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "notes": "Five six-letter groups (MPMIEK, ZMFINS, LSMINR, INDSBZ, BIIDSP) each contain one I-prefixed two-letter homophone (IE, II, or IN), bringing all 17 groups to exactly 5 plaintext letters each (85 total)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Catalogue 11829 notes a contemporary decipherment in El Colegio de México (Calles archive, PDF p. 16). Not consulted here; UNM 8336 p. 27 is bare and all 120 pages of UNM 8336 contain no decipherment.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling directed the project and authorized UNM FAPECFT downloads. An AI agent transcribed the scan, ran simulated annealing and statistical controls, identified the homophonic structure, and translated the radiogram. No person has checked the transcription or reading.",
+  "tools": [
+   "targets/estrada1932/decode.py",
+   "targets/estrada1932/control.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "gemini"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Downloaded UNM 8336 PDF, rendered p. 27 and neighbours pp. 25–29 at 4,400 pixels, transcribed all 17 groups (90 raw letters), and OCR-screened all 120 pages of UNM 8336 (no decipherment or sibling Estrada cipher found).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Tested against relaciones1927, calles1927, enriquez1932, cardenas1935, galvan1923, and 15+ other Mexican letter keys in targets/; none matched.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "4-gram Spanish simulated annealing on the raw 90 letters (2,000 restarts) scored -10.3436 vs 20 shuffled controls (max -11.2036, median -11.4835), revealing INFORMAR, EN MEXICO, SALIENDO EL DE AQUI, VEINTIDOS ABRIL.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "manual reconstruction"
+   ],
+   "what": "Identified three I-prefixed two-letter homophones (IE=C, II=D, IN=L) accounting for all five 6-letter groups and restoring exact 5-plaintext-letter alignment across all 17 groups (85 plaintext letters, 14 of 15 words exact, 1 slip O for W in SUPLICALE).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "control.py verified that key.tsv's output clears 1,000 random keys on the same 85 tokens and 1,000 ciphertext shuffles by > 2.0 log-prob/letter.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 85 tokens, 24 types, es-modern order 4: reading -2.039 per letter; random keys -7.613 (z 6.9); key annealed onto shuffled ciphertext best -3.157 (mean -3.429, z 6.0); annealer on the real text -2.567. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "first_break": "unpublished prior",
+  "method_basis": "The homophonic substitution key (24 cipher tokens for 20 Spanish letters) was recovered ciphertext-only from the bare UNM 8336 p. 27 scan via 4-gram simulated annealing without consulting the Colmex contemporary decipherment.",
+  "key_file": "key.tsv",
+  "key_evidence": "Raw 90-letter simulated annealing beats 20 shuffled controls (-10.3436 vs max -11.2036); tokenized 85-letter decode clears 1,000 random keys and 1,000 shuffles by > 2.0 log-prob/letter (control.py) and yields coherent, historically consistent 1932 Madrid diplomatic Spanish naming Riva Palacio.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.933,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check and docs/_replay.py: 14 of 15 cipher words exact (0.933) from key.tsv alone; 15 of 15 read with one 1-letter slip ([suplícale], O for W). Read under the short-text floor (<40 cipher words, at most 2 holes: 1 hole in 15 words).",
+  "verification": [
+   "matched control",
+   "historical consistency",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 85,
+   "types": 24,
+   "tokens_per_type": 3.54,
+   "score": -2.039,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.613,
+     "sd": 0.806,
+     "max": -5.297,
+     "z": 6.9,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.429,
+     "sd": 0.232,
+     "max": -3.157,
+     "z": 6.0,
+     "p": 0.1429
+    }
+   },
+   "power": -2.567,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.039; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.567"
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1932-04",
+    "note": "Contemporary decipherment in El Colegio de México Calles archive (PDF p. 16, noted in catalogue 11829; not consulted here)."
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: ciphertext-only recovery of the homophonic key, transcription, controls, reading and translation from UNM 8336 p. 27."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Single-letter slip in suplícale (DCVOP gives OSUBL under O=B instead of W=P)",
+    "blocker": "needs-physical-access",
+    "detail": "The letter O is plainly typed on UNM 8336 p. 27; checking the Madrid sending form or Colmex PDF p. 16 would separate encipherment from transmission slip."
+   },
+   {
+    "item": "Cross-check against the Colmex contemporary decipherment (PDF p. 16)",
+    "blocker": "needs-physical-access",
+    "detail": "El Colegio de México is closed to agents; a human can inspect PDF p. 16 directly to confirm our independent ciphertext-only reading."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "fol27",
+    "label": "Genaro Estrada (Madrid) to General Plutarco Elías Calles, 2 April 1932",
+    "reading_review": {"grade": "A", "by": "PR review of #4957 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Read in Spanish: one coherent sentence. 14 of 15 cipher words from the key; [suplícale] has one letter off. The 17 groups compared with the UNM scan (p. 27): no difference seen, but the typing is faint. The decipherment of the time at El Colegio de México was not compared. No person has checked the reading or the images."},
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.933,
+    "cipher_words": 15,
+    "holes": 1,
+    "floor_used": true,
+    "clear_markup": "{}",
+    "summary": "Estrada wires Calles from Madrid that Riva Palacio begs to be informed whether he can reach Calles in Mexico if he leaves Madrid on 22 April 1932.",
+    "note": "14 of 15 cipher words exact (0.933) under key.tsv; 1 hole ([suplícale], O for W in DCVOP), passing the short-text floor."
+   }
+  ]
+ }
+}

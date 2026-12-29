@@ -20,12 +20,12 @@ The decryption gives, for each cipher word, the rule's value of every sign and t
 
 The notice uses ten of the 26 values: 1 a, 3 c, 4 d, 5 e, 9 i, III m, IV n, V o, VIII r, XI u ([key.tsv](key.tsv), the full rule; `replay.py` checks that the file is the rule).
 
-**How the key was found.** The key was recovered from the notice alone. The two kinds of numeral suggested two alphabets, and the rule that the Arabic figures run from a and the Roman numerals continue from k gives French at once. The review tested every combination of starting letter and direction for the two alphabets (2,704 pairs). No other pair gives an output near this one.
+**How the key was found.** The key was recovered from the notice alone. The two kinds of numeral suggested two alphabets, and the rule that the Arabic figures run from a and the Roman numerals continue from k gives French at once. The review tested every combination of starting letter and direction for the two alphabets (2,704 pairs). No other pair gives an output near this one. Bryce Adams wrote the test again and posted it (issue #4965, MIT licence); the maintainers ran it on 29 December 2026: this rule gives 6 of 6 French words, and no other pair gives more than 2.
 
 ## Transcription doubts
 
 - VIII‑XI (line 1, first word) - read: VIII XI; checked: image, decode, transcription; a short stroke joins the two numerals in the print (a broken rule or hyphen); taken as a separator; *rue*.
-- III (line 1, start of the third word) - read: III; checked: image, decode, transcription; the first stroke is damaged and a blind reading of the crop gave II1; II (l) would give *lonceau*; III (m) gives *Monceau*.
+- III (line 1, start of the third word) - read: III; checked: image, decode, transcription; the third stroke is damaged at its upper left (corrected 29 December 2026 after Bryce Adams, issue #4965; earlier "the first stroke") and a blind reading of the crop gave II1; II (l) would give *lonceau*; III (m) gives *Monceau*.
 - XI (line 2, *V XI.*) - read: XI; checked: image, decode; the X carries a stray mark; *ou*.
 - 67 (line 1) - read: 67, clear; checked: image, decode; under the rule it would give *fg*, which is no word; a house number after *Rue de Monceau*.
 
@@ -42,6 +42,10 @@ The notice uses ten of the 26 values: 1 a, 3 c, 4 d, 5 e, 9 i, III m, IV n, V o,
 Source gallica.bnf.fr / Bibliothèque nationale de France. Didier Müller cropped and indexed the facsimile and lists it as not deciphered. [Source index](https://www.apprendre-en-ligne.net/crypto/Figaro/index.php) · [Prior-art checks](PRIOR_ART.md) · [Crop hash](SHA256SUMS.txt)
 
 The [key](key.tsv) replay: `python docs/_replay.py figaro1880ga --check` applies the key to the transcription and compares the output with the French reading. `python3 targets/figaro1880ga/replay.py` checks that key.tsv is the stated rule and that the decryption and validation files are the key's output. The repository's French statistical test reports "too short" for this notice (25 signs).
+
+## Outside check, 29 December 2026
+
+Bryce Adams, with Antigravity / Gemini, copied the notice from Müller's crop before opening the files here, by their account: all 25 cipher signs, the clear 67 and the full stops agree (issue #4965). On the print the line breaks inside *merci* (after VIII). The check was made by an AI model under a person's direction.
 
 ## Credits and AI disclosure
 

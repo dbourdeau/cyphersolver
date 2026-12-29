@@ -1,0 +1,15 @@
+{
+  "rule": "5-column vertical word transposition + digraph-preserving word reversal",
+  "columns": 5,
+  "column_heights": [
+    8,
+    8,
+    7,
+    8,
+    7
+  ],
+  "fill_order": "down columns 1 to 5 (plain word order)",
+  "read_order": "across rows 1 to 8 left to right (cipher word order)",
+  "word_reversal": "reverse digraph units (ch, ck, ſt, ſſ, ei, ie kept intact; Fraktur ſ normalized to s)",
+  "total_words": 38
+}

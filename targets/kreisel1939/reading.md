@@ -1,4 +1,4 @@
-# German reading: five messages of 9 August 1939
+# German reading: six messages of 9 August 1939
 
 By Bryce Adams (issue #4908), CC BY 4.0; set out again in the review. Everything here was enciphered. ° = a letter of the log is wrong in this word, mended by sense; it does not count as given by the key. [...] = not read. X is a stop, K a comma.
 
@@ -16,7 +16,7 @@ Falls° trotzdem° [...] gefragt° wird, sind Italiener° an OKM M M zu verweise
 
 ## F.T. 1447
 
-Auf B.d.P. [...] SSD-Funkspruch vom 7. 8. und im Anschluss an OKM M M Anton 4 [...] geh. 4 6° [...] 4 vom° 2. 8. K [...] (groups 29 to 31 lost) [...] auf Durchreise 5. 8. gebeten worden, keine° Fragen Gefechtspistole betreffend zu stellen.
+Auf B.d.P. SSD-Funkspruch vom 7. 8. und im Anschluss an OKM M M Anton 4 [...] geh. 4684 vom° 2. 8. K [...] (groups 29 to 31 lost) [...] auf Durchreise 5. 8. gebeten worden, keine° Fragen Gefechtspistole betreffend zu stellen.
 
 The sender writes *VIR* for vier and *SIBEN* for sieben.
 
@@ -31,3 +31,9 @@ The first 23 letters start *LIEGEPL* (Liegeplatz?), then a passage that does not
 An Leiter [...] sofort vorlegen. Erbite sofortige° [...] von drei [...] [...].
 
 *TORPEDOVERSORGUNGSTUONS* (Torpedoversorgungsstation) and *BEREITSTELUVB* (Bereitstellung) have letters missing or wrong.
+
+## F.T. 1653/972
+
+Wegen Ausfall Bordflugzeug° erbitte° Ersatz°. Insgesamt acht Sicherungsflugzeug°, [...] [...] Fliegerhorst° Nest bestätigen°.
+
+*INZWESYERSCRIESWHZCHC* does not read.

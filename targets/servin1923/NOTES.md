@@ -78,6 +78,11 @@ Six more documents of Escobar were opened. When this was written, nothing below 
 - `51`, `19`, `62` (DCXXI.9.915.1, p1.08 and p1.10) - read: holes, *encontrara* and *fin*; checked: image, decode, transcription; typed over
 - `60`, `27` (DCXXI.10.980.1, p1.01 and p1.28) - read: holes, *apartado* and *gubernatura*; checked: image, decode, transcription; typed over or blotted
 
+## Added on 29 December 2026
+- [box18_beling/](box18_beling/NOTES.md): DCXXI.18.1827.2, undated, no notes of the time, 56 of 56 cipher segments.
+- [box18_beling2/](box18_beling2/NOTES.md): four short letters of Box 18, one placed in October 1929, 72 of 72 cipher words.
+- Both by Andrew Beling, with AI agents (PR #4977), with this key unchanged. Not in the counts above.
+
 ## Remaining gaps
 - 98 (once), DCXXI.1.115.2 - blocker: no-key-material; in none of the documents with clear text
 - 84 (three times), DCXXI.10.980.1 - blocker: no-key-material; a masculine plural noun, "los 84-s"

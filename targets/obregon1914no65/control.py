@@ -27,7 +27,9 @@ def load_data():
             continue
         _, ct = ln.split("\t", 1)
         runs.append(ct.split())
-    return mp, runs
+    # key.tsv also has numbers that only the Calles telegrams use (beling_1915, added 29 Dec 2026); the test is on no. 65
+    used = {t for r in runs for t in r}
+    return {k: v for k, v in mp.items() if k in used}, runs
 
 
 def main():

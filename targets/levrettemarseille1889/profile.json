@@ -1,0 +1,202 @@
+{
+ "schema_version": 1,
+ "target": "levrettemarseille1889",
+ "title": "Levrette and Vend in Le Petit Marseillais, 14 June and 13 July 1889",
+ "documents": [
+  {
+   "id": "1889-06-14",
+   "read": "read",
+   "shelfmark": "BnF JOB-19, Le Petit Marseillais (Marseille), 14 June 1889, Levrette, p. 4 (bpt6k4902556p)",
+   "date": "14 June 1889",
+   "year": 1889,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 35,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k4902556p/f4.item",
+    "image_quality": "good",
+    "notes": "Contributor's agent; all signs compared with the scan by an AI agent. No person has checked it."
+   }
+  },
+  {
+   "id": "1889-07-13",
+   "read": "read",
+   "shelfmark": "BnF JOB-19, Le Petit Marseillais (Marseille), 13 July 1889, Vend, p. 4 (bpt6k4902585d)",
+   "date": "13 July 1889",
+   "year": 1889,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 70,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k4902585d/f4.item",
+    "image_quality": "good",
+    "notes": "Contributor's agent; all signs compared with the scan by an AI agent. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Five figures for the vowels.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 20,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No reading in this repository, on Müller's list (Le Figaro only) or in the literature known to the project."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "what": "Key found by the contributor: five figures for the vowels.",
+   "result": "worked",
+   "technique": [
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Key run by script, signs compared with the scan; 19 of 19 words.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key found on the notices alone.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "19 of 19 cipher words in the counted texts (words listed in reading.md, holes in NOTES.md).",
+  "verification": [
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "The key is a rule with almost nothing to choose."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5016",
+    "note": "Transcription, key, reading and translation, with Antigravity (Gemini); CC BY 4.0 (issue #5016)."
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "1889-06-14",
+    "label": "14 June 1889",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 7,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5016 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "A plain French sentence inside a clear notice."
+    },
+    "summary": "A visit on Saturday at half past ten."
+   },
+   {
+    "doc": "1889-07-13",
+    "label": "13 July 1889",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 12,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5016 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Plain French, complete."
+    },
+    "summary": "A letter has come; a kiss is sent."
+   }
+  ]
+ }
+}

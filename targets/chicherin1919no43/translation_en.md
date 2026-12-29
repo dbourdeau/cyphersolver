@@ -1,6 +1,6 @@
 # Series 43 (9 December 1919) · English translation
 
-Square brackets mirror the holes of the Russian reading (37 of 65 cipher words; 28 of 65 exact, 28 of 32 intact). Every zero-letter or multi-repair/missing restoration and every restored proper name (`[?Marchlewski]`, `[?Zuckermann]`, `[?Berlin]`, `[?Poland]`, `[?England]`) carries `[?]`. Weinberg is received in full, but the person is not identified.
+Square brackets mirror the holes of the Russian reading (37 of 65 cipher words; 28 of 65 exact, 28 of 33 untouched by the break-off). Every zero-letter or multi-repair/missing restoration and every restored proper name (`[?Marchlewski]`, `[?Zuckermann]`, `[?Berlin]`, `[?Poland]`, `[?England]`) carries `[?]`. Weinberg is received in full, but the person is not identified.
 
 ## Clear heading
 

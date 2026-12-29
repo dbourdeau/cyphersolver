@@ -27,7 +27,7 @@ made to the two unknown groups at the start of this line.
 The Biblioteca Nacional de España preserves Spanish office decipherments alongside the cipher
 passages in [MSS/7942, volume 5 of Villagarcía’s correspondence][bne]. These inserts supply
 the comparison text. The proposed assignments come from matching the groups to the inserts.
-No historical key sheet was recovered.
+No historical key sheet was recovered then; one was compared on 29 December 2026 (below).
 
 ## The documents
 
@@ -106,6 +106,14 @@ label shapes in the handwriting. They do not quote plaintext letters.
   message. A mismatch can arise from either transcription or from the proposed key.
 - The image review used enlargements. Attributions of cancellations and divisions of
   compound signs remain provisional. No independent human sign check is claimed.
+
+## An original key sheet compared, 29 December 2026
+
+An original key sheet (AGR Brussels, SEG 2560; private images) was transcribed twice by AI agents and compared with the
+two tables here (`original_key_agr2560/`, PR #5008, Brice Dudout): 116 of 132 shared signs of `key.tsv` have the same
+value, 127 without differences of spelling. Two of its disagreements are settled by the letters, against the sheet as
+read: `5` = t (in-s-t-ru-ci-on, en-t-ra-da, con-t-ra-di-ci) and `s` = n (co-n que, pe-n-do) fit in 1680, F and A do not.
+The sign was probably given the wrong name on one side. The other proposals are not checked; no table is changed.
 
 ## Remaining gaps
 

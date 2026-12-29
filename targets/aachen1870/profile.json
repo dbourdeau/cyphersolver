@@ -1,0 +1,210 @@
+{
+ "schema_version": 1,
+ "target": "aachen1870",
+ "title": "Parcel from Billerbeck: enciphered personal notice in Echo der Gegenwart, Aachen, 21 October 1870",
+ "documents": [
+  {
+   "id": "1870-10-21",
+   "read": "read",
+   "shelfmark": "Echo der Gegenwart (Aachen), Friday 21 October 1870, p. 6, column 3 (above Stadt-Theater zu Aachen)",
+   "year": 1870,
+   "date": "21 October 1870",
+   "country": "Germany",
+   "route": "unknown",
+   "language": "German",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 136,
+    "distinct": 23,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1870-10-21.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Universitäts- und Landesbibliothek Bonn via zeitpunkt.nrw (IIIF page 3430850) and Deutsches Zeitungsportal (sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions, the second completely blind (no key, no plaintext, no first copy), from the native 4252 x 6213 px scan crop. Both copies agreed on every letter of all 27 words. Antiqua (roman) type."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Caesar shift of -4 (decode +4) over the 25-letter German alphabet without j (a b c d e f g h i k l m n o p q r s t u v w x y z). Word division, capitals, punctuation and line-end hyphens are kept; umlauts are spelled out (ae, oe).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice",
+  "notes": "25-letter alphabet omitting j. 23 of 25 cipher letters occur; absent cipher letters (t, u) follow from the uniform cyclic shift."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched this repository's targets, issues and pull requests, and the web on 29 December 2026; no prior reading found.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules (blind second transcription, counts). AI agents searched Deutsches Zeitungsportal, fetched native scan crops, transcribed, solved, checked and packaged. No person has compared the letters with the scan yet.",
+  "tools": [
+   "Deutsches Zeitungsportal public Solr API (Deutsche Digitale Bibliothek)",
+   "zeitpunkt.nrw IIIF image service (ULB Bonn)",
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents (search, first transcription, blind second transcription, ciphertext-only key recovery, reading and verification)"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "Full-text search of Deutsches Zeitungsportal (DDB public Solr API) for shifted common German words across 1840-1918 newspapers located this 21 October 1870 notice in Echo der Gegenwart.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "what": "Exhaustive shift search (derive_key.py) over 25- and 26-letter German alphabets recovered shift +4 over the 25-letter alphabet omitting j uniquely from the ciphertext alone.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Two transcriptions from the native 4252 x 6213 px scan crop (ULB Bonn via zeitpunkt.nrw), the second completely blind; both copies agreed on all 27 words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "decode.py --check and docs/_replay.py --check confirm 27 of 27 words (100.0%) exact from the scan alone, 0 slips, 0 silent differences.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 136 tokens, 23 types, de-modern order 4: reading -2.011 per letter; random keys -7.708 (z 8.8); key annealed onto shuffled ciphertext best -4.158 (mean -4.38, z 13.2); annealer on the real text -2.894. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-29",
+   "model": "de-modern",
+   "file": "validation.tsv",
+   "tokens": 136,
+   "types": 23,
+   "tokens_per_type": 5.91,
+   "score": -2.011,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.708,
+     "sd": 0.647,
+     "max": -6.381,
+     "z": 8.8,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.38,
+     "sd": 0.179,
+     "max": -4.158,
+     "z": 13.2,
+     "p": 0.1429
+    }
+   },
+   "power": -2.894,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.011; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.894"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Uniform cyclic shift +4 over the 25-letter German alphabet without j, recovered directly from the ciphertext without any key sheet or crib.",
+  "key_evidence": "One parameterless cyclic rule over 25 letters yields connected, idiomatic 1870 German for all 27 of 27 words (100.0%) with zero slips.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "27 of 27 cipher words (100.0%) exact from the native scan alone (decode.py --check, docs/_replay.py --check).",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: discovery in Deutsches Zeitungsportal / zeitpunkt.nrw, blind-checked transcription, ciphertext-only key recovery, reading and translation."
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "1870-10-21",
+    "label": "Echo der Gegenwart, 21 October 1870",
+    "reading_review": {"grade": "A", "by": "PR review of #4976 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Connected German, every word as the key gives it. All cipher lines were compared with the scan crop, no difference seen."},
+    "transcription": "transcription_1870-10-21.txt",
+    "decryption": "decryption_1870-10-21.txt",
+    "reading": "reading_1870-10-21.md",
+    "translation": "translation_1870-10-21.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 27,
+    "holes": 0,
+    "floor_used": false,
+    "summary": "Parcel from Billerbeck arrived; barred from visiting because the Father forbade speaking with the writer, who vows to confront him soon.",
+    "note": "27 of 27 cipher words (1.000) exact from the scan alone; 0 slips, 0 doubtful signs."
+   }
+  ]
+ }
+}

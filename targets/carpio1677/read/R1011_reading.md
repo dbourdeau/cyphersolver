@@ -5,7 +5,7 @@
 El señor Marques de los Balbases me avisa que ya se reconocen en Nimega los efectos del sitio de CharleRoy; pero no
 es mucho, quando en esta corte se dejan sentir con menos razon, aunque con mayor estrañeza nuestra, pues haviendo
 inmediatamente como llego la noticia esparcido voz los desafectos a España de que aqui levantamos gente forzada para
-Sicilia, y logrado [con] [ella] que se aya irritado el pueblo contra nuestra nacion, han ultrajado estos dias por las
+Sicilia, y logrado que se aya irritado el pueblo contra nuestra nacion, han ultrajado estos dias por las
 calles a diferentes españoles. Y siendo assi que tengo provada la falcedad de estas vozes, y que no la ignoran el Papa
 y sus ministros, no he podido conseguir que se haga justicia y se me de satisfacion, pues no solo no se [?trata] [?de]
 castigar a los sediciosos, pero tampoco [de] [la] averiguacion de la verdad; siendo tal mi tolerancia que ha mas de
@@ -20,6 +20,8 @@ suaves, y que es preciso procurar mi resguardo, el de la representacion de mi pu
 
 ## Notes
 
+- "logrado que": struck 49 = que on the original key sheet, as the margin writes (PR #5009, 29 Dec 2026); "[con] [ella]"
+  was supplied before.
 - Code words: cun = España, cun iles = españoles, xin = gente, sen = el Rey, tin = Francia (franceses); {110} =
   cuando in both places (the margin writes "quando" in the first).
 - "Quince días": DECODE's group is {15/28}; the margin writes "15".

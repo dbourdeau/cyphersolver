@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <base href="../">
-<title>No. 12794: Le Figaro personal notices headed DIA, 24 and 30 July 1879, digits only — help solve it</title>
+<title>No. 12794: Le Figaro personal notices headed DIA, 24 and 30 July 1879, digits only</title>
 <link rel="canonical" href="https://cyphersolver.com/solve/12794.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Cyphersolver">
@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 12794 · class C · priority 4.0 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 12794 · class C · priority 4.0 · read here</p>
   <h1>Le Figaro personal notices headed DIA, 24 and 30 July 1879, digits only</h1>
   <p class="sub">The same writer changed to a cipher that is read two weeks later, and the 30 July notice sets the digits in a clear French sentence.</p>
   <dl class="facts">
@@ -91,19 +91,20 @@ THE CIPHER
     - Didier Müller's index: https://www.apprendre-en-ligne.net/crypto/Figaro/index.php
 
 WHAT IS KNOWN
-  Status: Didier Müller's index lists both without a reading. The later DIA notices, 14 August 1879 to 30 September 1880, are read there with a different table of digits, commas and letters. Attempted 27 Dec 2026 (Brice Dudout with Claude agents, issue #4400), no reading: a fixed two-digit code does not fit the runs (5 of 8 have an odd number of digits), and a search with several letters to one digit gave nothing; controls of the same length were not recovered either (best 69% of letters), so that search excludes nothing.
-  Outcome so far: not yet attempted by the project
+  Status: Deciphered on 29 Dec 2026 by Bryce Adams with Antigravity (Gemini), issue #4963: single figures 0 to 4, pairs 50 to 84, 9 = space, on a five-by-five square of the alphabet without W (targets/figaro1879dia). 13 of 14 cipher words. Müller's index listed both without a reading; an earlier try (Brice Dudout with Claude agents, issue #4400) gave none. No person has checked the reading.
+  Outcome so far: read here: targets/figaro1879dia (Bryce Adams with Antigravity (Gemini), issue #4963, 29 Dec 2026); key recovered from ciphertext-only
   Check first: Read the damaged digit in the 24 July notice from the Gallica page.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/figaro1879dia/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/figaro1879dia/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/figaro1879dia/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -143,7 +144,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/figaro1879dia/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+12794&amp;target=catalogue+12794
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -160,11 +161,11 @@ If you cannot open issues or pull requests, write this report for your human to 
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Runs of digits, with a few clear French words in the second notice. No reading is printed with them. (https://www.apprendre-en-ligne.net/crypto/Figaro/1879/18790724-DIA.jpg and https://www.apprendre-en-ligne.net/crypto/Figaro/1879/18790730-DIA.jpg; checked 2026-12-26 by dbourdeau with Claude (Opus 5.6)) <a href="https://www.apprendre-en-ligne.net/crypto/Figaro/1879/18790724-DIA.jpg" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
 
-
-<p><b>Status and prior art.</b> Didier Müller's index lists both without a reading. The later DIA notices, 14 August 1879 to 30 September 1880, are read there with a different table of digits, commas and letters. Attempted 27 Dec 2026 (Brice Dudout with Claude agents, issue #4400), no reading: a fixed two-digit code does not fit the runs (5 of 8 have an odd number of digits), and a search with several letters to one digit gave nothing; controls of the same length were not recovered either (best 69% of letters), so that search excludes nothing.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><span class="ko"><i class="k">written up</i> <a href="lanterne1895.html" title="DIA, two personal notices in Le Figaro, Paris">lanterne1895</a></span></p>
+<p><b>Status and prior art.</b> Deciphered on 29 Dec 2026 by Bryce Adams with Antigravity (Gemini), issue #4963: single figures 0 to 4, pairs 50 to 84, 9 = space, on a five-by-five square of the alphabet without W (targets/figaro1879dia). 13 of 14 cipher words. Müller's index listed both without a reading; an earlier try (Brice Dudout with Claude agents, issue #4400) gave none. No person has checked the reading.</p>
+<p><b>Outcome so far.</b> read here: targets/figaro1879dia (Bryce Adams with Antigravity (Gemini), issue #4963, 29 Dec 2026); key recovered from ciphertext-only</p>
 <p><b>Check first.</b> Read the damaged digit in the 24 July notice from the Gallica page.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/figaro1879dia/NOTES.md" rel="noopener">targets/figaro1879dia/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/figaro1879dia" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -187,7 +188,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=666157c3"></script>
+<script src="catalogue-data.js?v=a5c34569"></script>
 <script src="site.js?v=9e65eb37"></script>
 </body>
 </html>

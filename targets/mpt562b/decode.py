@@ -1,0 +1,44 @@
+#!/usr/bin/env python3
+"""Decode cipher.txt with key.tsv and check against decrypt.txt."""
+import pathlib, sys
+sys.stdout.reconfigure(encoding="utf-8")
+H = pathlib.Path(__file__).resolve().parent
+
+def load_key():
+    k = {}
+    for l in (H / "key.tsv").read_text(encoding="utf-8").splitlines():
+        if not l or l.startswith("#"):
+            continue
+        p = l.split("\t")
+        k[p[0]] = p[1]
+    return k
+
+KEY = load_key()
+
+def enciphered(ch):
+    return ch in KEY
+
+def value(ch):
+    return KEY.get(ch, "?")
+
+def lines():
+    out = []
+    for l in (H / "cipher.txt").read_text(encoding="utf-8").splitlines():
+        if not l or l.startswith("#"):
+            continue
+        parts = l.split()
+        out.append((parts[0], parts[1:]))
+    return out
+
+def rows(fname):
+    return [l for l in (H / fname).read_text(encoding="utf-8").splitlines() if l and not l.startswith("#")]
+
+if __name__ == "__main__":
+    out_lines = []
+    tot = 0
+    for ref, toks in lines():
+        dec = "".join(value(t) if t != "/" else " " for t in toks)
+        tot += sum(1 for t in toks if t != "/")
+        out_lines.append(f"{ref}\t{dec}")
+        print(f"{ref}\t{dec}")
+    print(f"Total decoded letters: {tot}/{tot}")

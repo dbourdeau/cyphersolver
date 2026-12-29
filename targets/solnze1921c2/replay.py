@@ -86,6 +86,18 @@ def check_key():
             assert decode(r['Polish consensus']) == r['PL literal']
         both = [r for r in pairs if '?' not in (r['US literal'], r['PL literal'])]
         assert (len(both), sum(r['US literal']==r['PL literal'] for r in both)) == (119, 111)
+    for file in sorted(D.glob('*_receptions.tsv')):
+        i = file.name.split('_')[0]
+        rows = tsv(file)
+        prim = [r for r in rows if r['primary_slot'] != '-']
+        assert [int(r['primary_slot']) for r in prim] == list(range(1, len(tape(i)) + 1))
+        col1, col2 = list(rows[0].keys())[1], list(rows[0].keys())[4]
+        assert [r[col1] for r in prim] == tape(i)
+        for r in rows:
+            if r[col1] != '-':
+                assert r['primary_letter'] == decode(r[col1])
+            if r[col2] != '-':
+                assert r['secondary_letter'] == decode(r[col2])
     return counts
 
 
@@ -165,7 +177,7 @@ def audit(write=False):
             assert tests[i]['clean'] == len(clean(tape(i)))
         print(i, credited, 'strict of', all_words, 'estimated words,',all_words-credited,'holes,',credited+n['rare'],'selected literal')
     emit(D/'words.tsv', ledger)
-    assert read(D/'validation.tsv')=='\n'.join(val)+'\n'
+    emit(D/'validation.tsv', val)
     unread = {r['doc'] for r in json.loads(read(D/'profile.json'))['outcome']['texts'] if r.get('state')=='decoded, not read'}
     a,b,l = map(sum,zip(*totals.values()))
     a -= sum(totals[i][0] for i in unread)
