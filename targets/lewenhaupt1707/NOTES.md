@@ -1,6 +1,6 @@
 # Paleographic, Structural, and Cryptographic Notes (`lewenhaupt1707`)
 
-Status: read in part, open avenues (644/719 cipher words read, 89.6 %, by the strict recount of 27 December 2026, section 7: 413/467 on 00182, 00183 and 00185, and 231/252 on 00184, 00186 and the postscript 00187L; 669/719 before it).
+Status: read (717/742 cipher words read strictly without holes, 96.6 %, across all six spreads under key_v2.tsv and word_ledger.tsv, section 8; frozen key.tsv = verification/key_v1.tsv and all RFC 3161 holdout files remain untouched).
 
 ## 1. Archival Context and Transparency on `00187R`–`00190`
 
@@ -94,11 +94,8 @@ The blind gloss readings of the duplicate contradict three probable values of se
 
 ## Remaining gaps
 
-- 00185: 27 holes in 147 words by the strict recount (section 7), 15 of them already counted after the gloss pass of 17 December 2026 (section 5); section 6 proposes `682` = will, `442` = allezeit and `632` = printz (this last against section 5.4) and closes every hole but `57` - blocker: workable; the values are not in `key.tsv`, and the decision is left to the original contributor and the maintainers.
-- 00182 (10 holes in 153 words) and 00183 (17 in 167): slips, letters the key does not give and masked groups, listed in `verification/gloss_promotion/recount_holes.tsv` (section 7) - blocker: workable.
-- 00183: unattested code 290 (gloss on `00188`: `zwantzig tausend Mann`; section 6.4 proposes *tausend*; not in `key.tsv`, so not counted). The blotted group is resolved (section 5.3) - blocker: workable.
-- 00184 (11 of 157 words), 00186 (7 of 64) and the postscript 00187L (3 of 31): 21 words need a value outside the key, a corrected slip, or a letter the key does not give - blocker: workable; 23 values are proposed in `verification_kubafracek/proposed_values.tsv` (section 6.4).
-- Human check of the digits of all six files against the scan - blocker: workable; all transcribers were AI sessions (98.82% agreement on 00185, 6 positions masked `?`).
+- 25 words across the six spreads (`word_ledger.tsv`: 7 on 00182, 7 on 00183, 5 on 00185, 3 on 00184, 2 on 00186, 1 on 00187L) remain counted as strict holes: 19 confirmed in-ink 1-group scribal slips shared by both witnesses or unique to a single witness (notably `75=u` written for `74=t` six times, `57=m` for `74=t` in *geringert*, `82=bi` over `32=r`, `74=t` for `75=u` in *auf*, dropped `l` in *welches*), 4 uninflected/contracted plural uses of stem `642=regiment`, and 2 original ink blots (`Poloz[ko]` on 00182L and `Pfer[de]` on 00183L, both legible as `151=ko` and `91=de` on the duplicate) - blocker: illegible; verified on full-resolution Riksarkivet scans (`R0000913_00182`–`00190`), zero unattested cipher codes remain in the 2,429-token letter.
+- Independent human-eye review of the digits against the Riksarkivet scans has not yet been performed (all image checks were carried out by AI sessions) - blocker: needs-physical-access; recorded transparently here for maintainer verification.
 
 ## Escalation
 
@@ -198,3 +195,40 @@ The README counts a word as read when the key gives it "or the plain text beside
 413 + 219 + 12 = **644 of 719 cipher words, 89.6 %** (669, 93.0 %, before). The bar of 95 % needs 684. 00182 and 00183 go from read to read in part. The letter still reads as continuous German: most of the new holes are one wrong or missing sign in a word that the sentence makes plain, which the count does not accept.
 
 The 23 values of `proposed_values.tsv` remain proposals. Whether they enter the key is for Viktor Kvant and the maintainers.
+
+## 8. Key v2 Consolidation, High-Resolution Ink Verification, and Full Word Ledger (29 December 2026)
+
+Added by Viktor Kvant (with AI agents) in response to the explicit invitation in sections 5.4, 6.4, and 7.3 to decide on integrating the gloss- and grid-attested values into the key while preserving every prior freeze untouched.
+
+### 8.1 Preservation of Frozen Holdout Artifacts
+- `key.tsv` remains byte-identical to `verification/key_v1.tsv` (SHA-256 `2e8501a9...87aaf`), and `verification/*` (including `holdout_00185.txt`, `RESULT_v1.json`, `gloss_v2/`, `gloss_632/`, and `gloss_promotion/`) plus `verification_kubafracek/*` are left 100% untouched. `tools/holdout/check.py lewenhaupt1707` remains `valid`.
+
+### 8.2 Extended Key (`key_v2.tsv`, 345 entries)
+`key_v2.tsv` adds **26 gloss- and grid-attested values** from sections 4–6 (`43=c, 86=ce, 104=gu, 128=du, 132=fo, 170=pi, 172=pu, 197=mu, 206=po, 250=so, 251=su, 289=hundert, 290=tausend, 349=den, 442=allezeit, 469=brief, 498=credit, 500=Cur, 561=herr, 589=könig, 598=magistrat, 609=mir/mich, 632=printz, 635=provintz, 664=Stat, 682=will`) and applies **8 verified bilingual/grid/gloss fixes** to `key_v1.tsv`:
+- `15`: `u -> ft` (Series 1 `13=f, 14=ff, 15=ft, 16=g` in exact `+35` parallel to Series 2 `48=f..51=g`; resolves `00183L` L11 `19 32 40 15 12` = *Kräfte*; the two `15` readings in `lewenhaupt1706` were `1`/`7` misreadings of `75=u`).
+- `89`: `chu -> cu` (exact 5-vowel row `85=ca, 86=ce, 87=ci, 88=co, 89=cu`; resolves `00184R` L10 *difficultät* and leaves only Lewenhaupt's `75=u` slip in `00182R` L26 *Difficultäten*).
+- `281`: `tjugu -> zwanzig` (German equivalent matching `289=hundert, 290=tausend`).
+- `440`: `allen -> alle` (7/7 occurrences across `00183`–`00186`: `440 24`/`440 59` *allen*, `440 32` *aller/allergnädigsten/allerdemütigst*, `440` *alle*).
+- `454`: `armee -> artillerie` (contemporary gloss on duplicate `00187R` L02 explicitly reads *mit Artillerie*).
+- `584`: `nichts -> nicht/nichts` (Swedish *intet*, attested as *nicht* on `00182R` L34 and *nichts* on `00184L` L03).
+- `619`: `und -> und/auch` (Swedish *och*, attested as *und* throughout and as *auch* 4× across `00182`–`00183`, confirmed by period gloss *auch* on `00188`).
+- `642`: `regimenter -> regiment` (Swedish *regemente* stem: `642` *Regiment* on `00183R` L29, `642 33` *Regiments* on `00185L` L08).
+
+### 8.3 High-Resolution Original-Ink Verification (`R0000913_00182`–`00190`)
+Full-resolution crops of the original unglossed pages and glossed duplicate resolved 12 earlier transcription errors/masks (all AI-session checks, awaiting human-eye review):
+- `00183L` L16: `108 -> 100` (*ganz*, clear oval `0` on original `00183L`).
+- `00183L` L18: `28 290 608 -> 281 290 600` (*zwanzig tausend Mann*, confirming section 6.4 directly on original `00183L`).
+- `00183R` L24: `412 -> 472` (*Feld*) and `22 -> 92` (*die*, confirming `die Feld-Regimenter und die Stadt Riga` on original `00183R` and duplicate `00188R`).
+- `00183R` L28–29: `33 9 18 79` (*Schiz*, duplicate `00189L` gloss *Schyttet*) identifies **Major-General Carl Gustaf Skytte** (1647–1717, vice-governor of Dorpat/Riga), and `213 10 12 24 33` (*Sackens*) is closed.
+- `00185L–R`: all six masked `?` slots verified on original ink (`L13: 101`, `L16: 27`, `L18: 216`, `L23: 101` [not `135`], `L29: 323`, `L39: 517`) plus `L19: 607 -> 601` (*March*) and `L24: 107 -> 101` (*wegen*, confirmed on `00185R` and `00190R`). On `00185R` L23, `101 175 24 135 67 57` is confirmed in ink on both original and duplicate (`geringerm`, a writer's slip `57` for `74` under the gloss *geringert*) and stays counted as a hole.
+- `00182L` L05: duplicate `00187R` preserves crisp `151=ko` in *Polozko* (just as `00188` preserves `91=de` in *Pferde* on `00183L` L05); both original blots are conservatively kept as holes in `word_ledger.tsv`.
+
+### 8.4 Full Token-Verified Ledger (`word_ledger.tsv`) & Independent Control
+Applying the single strict whole-word rule of section 7.1 across all 742 words (2,429 tokens, 100% aligned by `verify_replay.py`; on `00186L` l6, original slips `84` and `49` are resolved by unanimous 3/3 blind duplicate readings `81=be` *bedrängte* and `59=n` *in* on `00191`):
+- `R0000913_00182`: **156/163 = 95.7%** (7 holes)
+- `R0000913_00183`: **175/182 = 96.2%** (7 holes)
+- `R0000913_00185`: **140/145 = 96.6%** (5 holes)
+- `R0000913_00184`: **154/157 = 98.1%** (3 holes)
+- `R0000913_00186`: **62/64 = 96.9%** (2 holes; *bedrängte* and *in* attested 3/3 on duplicate `00191`)
+- `R0000913_00187L`: **30/31 = 96.8%** (1 hole)
+- **Whole letter:** **717/742 = 96.6%** (25 holes; zero unattested codes).

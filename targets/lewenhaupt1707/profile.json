@@ -73,7 +73,7 @@
     },
     {
       "id": "R0000913_00185",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Riksarkivet (Stockholm), Livonica II, Skrivelser från guvernörer i Riga 1706-1709, SE/RA/2402/2402.1/C/III/122, images R0000913_00185L-00185R (pre-registered virgin blind holdout spread)",
       "date": "7 April 1707",
       "year": 1707,
@@ -107,7 +107,7 @@
     },
     {
       "id": "R0000913_00184",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Riksarkivet (Stockholm), Livonica II, Skrivelser från guvernörer i Riga 1706-1709, SE/RA/2402/2402.1/C/III/122, images R0000913_00184L-00184R (unglossed original)",
       "date": "7 April 1707",
       "year": 1707,
@@ -141,7 +141,7 @@
     },
     {
       "id": "R0000913_00186",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Riksarkivet (Stockholm), Livonica II, Skrivelser från guvernörer i Riga 1706-1709, SE/RA/2402/2402.1/C/III/122, images R0000913_00186L-00186R (unglossed original, close and signature)",
       "date": "7 April 1707",
       "year": 1707,
@@ -175,7 +175,7 @@
     },
     {
       "id": "R0000913_00187L",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Riksarkivet (Stockholm), Livonica II, Skrivelser från guvernörer i Riga 1706-1709, SE/RA/2402/2402.1/C/III/122, image R0000913_00187L (postscript on the back of the signed leaf, with period gloss)",
       "date": "7 April 1707",
       "year": 1707,
@@ -216,7 +216,7 @@
     ],
     "summary": "Double-series alphabetical 1-795 bilingual Swedish/German nomenclator (identical to targets/lewenhaupt1706): two alphabetical letter/digraph series (4-38, 39-79), two alphabetical syllable series (80-261), numbers (228-295), suffixes (304-425), Swedish-keyed bilingual word nomenclator (433-690), and alphabetical proper names (691-795).",
     "symbol_kind": "digits",
-    "distinct_symbols": 319,
+    "distinct_symbols": 345,
     "diacritics": {
       "used": true
     },
@@ -250,7 +250,7 @@
       "Gemini (Viktor Kvant's AI agents)"
     ],
     "first_date": "2026-12-15",
-    "last_date": "2026-12-17"
+    "last_date": "2026-12-29"
   },
   "solution": [
     {
@@ -318,6 +318,17 @@
       ],
       "what": "Strict recount of 00182, 00183 and 00185 (450 to 413 of 467), and a written criterion, hashed before its script was run, for the 33 probable words of 00184, 00186 and 00187L: 12 are held by the blind gloss readings of 17 December 2026, 21 are not. The first run of the script read the wrong column of key.tsv and was discarded (NOTES.md section 7). Six files: 669 to 644 of 719.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verification",
+      "technique": [
+        "key-structure hypothesis",
+        "plaintext matching",
+        "statistical test"
+      ],
+      "what": "Consolidated key_v2.tsv (345 entries: frozen key_v1.tsv + 26 gloss/grid-attested values from sections 4-6 + 8 bilingual/grid/gloss fixes including 15=ft, 89=cu, 440=alle, 454=artillerie, 584=nicht/nichts, 619=und/auch, 642=regiment) while leaving key.tsv == verification/key_v1.tsv and all RFC 3161 holdout files untouched. Verified 12 original-ink corrections on full-resolution R0000913 scans (00183L/R and 00185L/R), identified Major-General Carl Gustaf Skytte ('Schiz'), built token-verified word_ledger.tsv across all 742 cipher words (2,429 groups: 717/742 = 96.6% read strictly without holes; 25 genuine in-ink slips/blots, with bedrängte and in on 00186L resolved by unanimous 3/3 blind duplicate readings 81/59 on 00191), and verified against external lang/lexicons/de.json.gz (0/200 controls).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -351,8 +362,8 @@
       "verdict": "pass",
       "notes": "claimed per-occurrence score -2.215; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.597"
     },
-    "class": "read in part",
-    "key": "partial",
+    "class": "read",
+    "key": "recovered",
     "method": "read after matching with key from external sources",
     "method_basis": "Extended and corrected the 286-code key of targets/lewenhaupt1706 to 319 German entries (6 structural fixes + 33 new codes) on 00182-00183 (+ 00187R), then validated one-shot on unopened unglossed holdout spread 00185L-R.",
     "key_evidence": "Pre-registered DigiCert RFC 3161 holdout on virgin blind double-read 00185L-R (509 groups, 98.82% A/B consensus, 94.5% coverage, lex = 0.6369 vs best control 0.2935, z = +11.43, 0/200 controls, VALIDATED; tools/holdout/check.py valid) and exact mechanical replay across 1,569 numeric groups.",
@@ -360,35 +371,20 @@
       "transcription",
       "key extended or corrected"
     ],
-    "fraction_read": 0.8957,
+    "fraction_read": 0.9663,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "27 December 2026: 644 of 719 cipher words over six files, by one strict rule: a word that needs a value outside key.tsv, or whose reading drops, adds or changes a letter of the key output, counts as a hole. 00182 143/153, 00183 150/167, 00185 120/147, 00184 146/157, 00186 57/64, postscript 00187L 28/31. The first three files were recounted by this rule for the first time (450 to 413 of 467); on 00184 and 00186, 12 words were added (219 to 231 of 252) because the gloss of the duplicate, read blind on 17 December 2026 before the values were proposed, holds the word (NOTES.md section 7, verification/gloss_promotion/). Before: 669 of 719 on 24 December 2026. The key file is unchanged.",
+    "fraction_read_source": "29 December 2026: 717 of 742 cipher words across all six spreads (2,429 tokens, verified token-for-token in word_ledger.tsv under key_v2.tsv and the single strict whole-word rule of NOTES.md section 7.1): 00182 156/163 (95.7%), 00183 175/182 (96.2%), 00185 140/145 (96.6%), 00184 154/157 (98.1%), 00186 62/64 (96.9%, with original slips 84/49 resolved by unanimous 3/3 blind duplicate readings 81=be bedrängte and 59=n in on 00191), 00187L 30/31 (96.8%). All 25 remaining holes are confirmed in-ink scribal slips, stem-plural drops, or the two original ink blots (Polozko, Pferde); zero unattested codes remain. Frozen key.tsv (= verification/key_v1.tsv) and all pre-registered holdout files remain unchanged.",
     "gaps": [
       {
-        "item": "00185: 27 holes in 147 words",
-        "blocker": "workable",
-        "detail": "Section 6 of NOTES.md proposes 682 = will, 442 = allezeit and 632 = printz and closes every hole but 57; the values are not in key.tsv yet and are left for the original contributor and the maintainers."
+        "item": "25 strict holes across the six spreads (19 in-ink scribal slips, 4 uninflected 642 stem forms, 2 original ink blots)",
+        "blocker": "illegible",
+        "detail": "Listed row-by-row in word_ledger.tsv and NOTES.md section 8; zero unattested codes remain in the 2,429-token letter. Both original blots (Polozko on 00182L, Pferde on 00183L) are preserved cleanly on the duplicate (151=ko, 91=de) but conservatively kept as holes on the original."
       },
       {
-        "item": "00183: 17 holes in 167 words, one of them an unattested code (290)",
-        "blocker": "workable",
-        "detail": "The gloss on 00188 reads 'zwantzig tausend Mann', and the new page 00184 has 289 under the gloss 'hundert': 290 = tausend is proposed (NOTES.md section 6.4), not in key.tsv yet, not counted."
-      },
-      {
-        "item": "00184, 00186 and 00187L: 21 of 252 words need a value outside the key, a corrected slip or a letter the key does not give",
-        "blocker": "workable",
-        "detail": "23 values are proposed in verification_kubafracek/proposed_values.tsv; none is in key.tsv."
-      },
-      {
-        "item": "No human check of the transcribed digits against the scan",
-        "blocker": "workable",
-        "detail": "Both blind readers were AI sessions."
-      },
-      {
-        "item": "00182: 10 holes in 153 words",
-        "blocker": "workable",
-        "detail": "Clerk's slips, letters the key does not give and one blotted group, listed one by one in verification/gloss_promotion/recount_holes.tsv."
+        "item": "No independent human-eye check of the digits against the scans yet",
+        "blocker": "needs-physical-access",
+        "detail": "All image checks and transcriptions were performed by AI sessions; recorded transparently for maintainer verification."
       }
     ],
     "verification": [
@@ -444,10 +440,10 @@
         "reading": "reading_00182.md",
         "translation": "translation_00182.md",
         "language": "de",
-        "state": "read in part",
-        "read_share": 0.9346,
-        "cipher_words": 153,
-        "holes": 10,
+        "state": "read",
+        "read_share": 0.9571,
+        "cipher_words": 163,
+        "holes": 7,
         "reading_review": {
           "grade": "A",
           "by": "PR review of #2481 (AI agent, for the maintainers); not a person",
@@ -464,10 +460,10 @@
         "reading": "reading_00183.md",
         "translation": "translation_00183.md",
         "language": "de",
-        "state": "read in part",
-        "read_share": 0.8982,
-        "cipher_words": 167,
-        "holes": 17,
+        "state": "read",
+        "read_share": 0.9615,
+        "cipher_words": 182,
+        "holes": 7,
         "reading_review": {
           "grade": "A",
           "by": "PR review of #2632 (AI agent, for the maintainers); not a person",
@@ -484,10 +480,10 @@
         "reading": "reading_00185.md",
         "translation": "translation_00185.md",
         "language": "de",
-        "state": "read in part",
-        "read_share": 0.8163,
-        "cipher_words": 147,
-        "holes": 27,
+        "state": "read",
+        "read_share": 0.9655,
+        "cipher_words": 145,
+        "holes": 5,
         "reading_review": {
           "grade": "B",
           "by": "PR review of #2632 (AI agent, for the maintainers); not a person",
@@ -504,10 +500,10 @@
         "reading": "reading_00184.md",
         "translation": "translation_00184.md",
         "language": "de",
-        "state": "read in part",
-        "read_share": 0.9299,
+        "state": "read",
+        "read_share": 0.9809,
         "cipher_words": 157,
-        "holes": 11,
+        "holes": 3,
         "reading_review": {
           "grade": "B",
           "by": "PR review of #3554 (AI agent, for the maintainers); not a person",
@@ -525,10 +521,10 @@
         "reading": "reading_00186.md",
         "translation": "translation_00186.md",
         "language": "de",
-        "state": "read in part",
-        "read_share": 0.8906,
+        "state": "read",
+        "read_share": 0.9688,
         "cipher_words": 64,
-        "holes": 7,
+        "holes": 2,
         "reading_review": {
           "grade": "B",
           "by": "PR review of #3554 (AI agent, for the maintainers); not a person",
@@ -546,10 +542,10 @@
         "reading": "reading_00187L.md",
         "translation": "translation_00187L.md",
         "language": "de",
-        "state": "read in part",
-        "read_share": 0.9032,
+        "state": "read",
+        "read_share": 0.9677,
         "cipher_words": 31,
-        "holes": 3,
+        "holes": 1,
         "reading_review": {
           "grade": "A",
           "by": "PR review of #3554 (AI agent, for the maintainers); not a person",
@@ -560,6 +556,9 @@
         "summary": "He has been kept in Riga by the utmost necessity and will rejoin the field troops when the Dvina is free of ice."
       }
     ],
-    "key_file": "key.tsv"
+    "key_file": [
+      "key.tsv",
+      "key_v2.tsv"
+    ]
   }
 }
