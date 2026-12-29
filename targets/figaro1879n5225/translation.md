@@ -1,6 +1,6 @@
 # English translation
 
-By Tarruck Wheeler with Claude (issue #4799, CC BY 4.0). [...] = not read; word? = doubtful.
+By Tarruck Wheeler with Claude (issues #4799 and #4907, CC BY 4.0). [...] = not read; word? = doubtful.
 
 ## 3 July 1879
 
@@ -12,7 +12,7 @@ Photograph, sitting? urgent. Why do you have province? read? Keep me posted on y
 
 ## 17 July 1879
 
-Thank you, you took pity on my suffering. Bless you. I'm busy with testimony?. Still urgent to know your plans. You make the supreme happiness of the being whose life you own.
+Thank you, you took pity on my suffering. Bless you. I'm busy with testimony?. Still urgent to know your plans. You often make the happiness of the being whose life you own.
 
 ## 24 July 1879
 
@@ -42,13 +42,37 @@ Thank you. I hope for a long letter in Paris. I'm back there Thursday.
 
 See last Tuesday's notice. I hope to be in Lyon Monday the 22nd. Urgent that I know before you leave. Write to Paris. I bow down and kiss your feet.
 
+## 29 September 1881
+
+Found nothing Wednesday. Counting absolutely on [...] Friday.
+
+## 30 September 1881
+
+Found it at the post office today. At 6 o'clock no telegram?. I'm waiting for delight? or despair?. I'm not leaving before Saturday evening. But impossible?, mother expected Tuesday. I still hope to work something out.
+
+## 13 October 1881
+
+Thank you. Everything arrived quite intact. But often sobered?. I accept? the pastime?. You will never leave my heart.
+
+## 18 October 1881
+
+Thank you, my beloved. I hope to shorten?, to end? the round? with you, and to find Paris incognito from the 27th to the 31st. You'll need? to write to me there then, general delivery, with the details of our meeting, and to ask? for K L M right away.
+
+## 23 October 1881
+
+I beg for information so I can plan my return. I expect to sleep at the big hotel? on Thursday unless you tell me otherwise. I kiss your adorable little hands.
+
+## 24 October 1881
+
+That you resign yourself drives me to despair. Write to me here for Wednesday, then [...] Paris.
+
 ## 13 July 1886
 
 Thank you for your tenderness, your kisses, your smiles. I adore you, I kiss your dear little feet. I needed to say it.
 
 ## 17 July 1886
 
-If you have to go on, take the hateful but necessary precaution. Only that is [sure]. After several months it brings on congestion and the benefit? is doubtful. Meanwhile take very hot baths, then sitz baths, foot baths with mustard, and mustard plasters on the inside of the thighs. In the box? you'll find pills, 3 a day, and an infusion for 2 liters. Dangerous, be careful. Trust, hope.
+If you have to go on, take the hateful but necessary precaution. Only that is [sure]. After several months it brings on congestion and the benefit? is doubtful?. Meanwhile take very hot baths, then sitz baths, foot baths with mustard, and mustard plasters on the inside of the thighs. In the box? you'll find pills, 3 a day, and an infusion for 2 liters. Dangerous?, be careful. Trust, hope.
 
 ## 18 July 1886
 
@@ -64,7 +88,7 @@ I got 2 letters on the 19th. The doctors say nothing is sure before 2 months. Sp
 
 ## 27 July 1886
 
-I'm only a poor, very devoted prisoner who asks never to be thrown out of your heart. Write to general delivery at the sea. Here is [...] notice. 28 appearance?, 29 presence?, 30 walk?, 31 workshop?, then happiness, adoration.
+I'm only a poor, very devoted prisoner? who asks never to be thrown out of your heart. Write to general delivery at the sea. Here is [...] notice. 28 appearance?, 29 presence?, 30 walk?, 31 workshop?, then happiness, adoration.
 
 ## 31 July 1886
 
@@ -76,7 +100,7 @@ I got your letter and I'm answering. Monday evening I give up? the plan if there
 
 ## 8 August 1886
 
-Did you give notice? of the event? Send me details by an exceptionally safe hand. Do you think the notary would have the mail watched? A new, more effective try next week. I'm working [...] [...] hard. All your notices grieve me. I'm literally wearing out the photograph with kisses. From now on number 77.
+Did you give notice? of the event? Send me details by an exceptionally safe hand. Do you think the notary would have the mail watched?? A new, more effective try next week. I'm working [...] [...] hard. All your notices grieve me. I'm literally wearing out the photograph with kisses. From now on number 77.
 
 ## 14 August 1886
 
@@ -88,7 +112,7 @@ Your resignation moves me deeply. If you love me, be happy. Not for one minute d
 
 ## 28 August 1886
 
-My poor darling, how I'd like to sit up at your bedside, pamper you and heal you faster by sheer tenderness! Be extremely careful, look after your low spirits. Tell me the truth. Forgive? me your sufferings. I give you back? my heart, my life. I love you and belong to you.
+My poor darling, how I'd like to sit up at your bedside, pamper you and heal you faster by sheer tenderness! Be extremely careful, look after? your low spirits. Tell me the truth. Forgive? me your sufferings. I give you back? my heart, my life. I love you and belong to you.
 
 ## 1 September 1886
 
@@ -100,7 +124,7 @@ I understand how hard it is to write and I value? your caution?, but what dreadf
 
 ## 7 September 1886
 
-Sorry not to have made better use of the freedom to write. Still, midnight?, wrote a word at the hotel. The tiredness is very heavy?, but I find courage in memory, in hope. I kiss your divine hands, my adored future.
+Sorry not to have made better use of the freedom to write. Still, midnight?, wrote a word at the hotel. The tiredness? is very heavy?, but I find courage in memory, in hope. I kiss your divine hands, my adored future.
 
 ## 10 September 1886
 

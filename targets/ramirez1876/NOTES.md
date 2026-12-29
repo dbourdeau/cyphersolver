@@ -1,6 +1,6 @@
 # ramirez1876: Lt. Col. Francisco M. Ramírez, Tula de Tamaulipas, to the Minister of War, January to April 1876
 
-Status: **read in part, open avenues** (232 of 279 cipher words = 83.2% exact; the sense of all six telegrams is clear except for one passage of 19 letters).
+Status: **read in part, open avenues** (232 of 279 cipher words = 83.2% exact; the sense of all six telegrams is clear except for one passage of 17 letters).
 Key state: recovered.
 
 Catalogue 13026. Transcription, key and reading by Tarruck Wheeler with Claude (issue #4766, 28 December 2026, CC BY 4.0).
@@ -19,6 +19,7 @@ One number for each letter (`key.tsv`), one or two figures, no word division; 48
 
 - On the telegram of 19 April a hand of the time wrote "En Jaumabe Dr. Martz."; the cipher says *Doctor Martínez apareció por Jauma[ve]*.
 - On the back of the telegram of 21 March (11359, PDF p. 62) are two answers of Minister Mejía of 23 March. To Ramírez: the telegram in cipher was received and passed on to Cerda. To Colonel Julián Cerda: take care which officers you use, since some of those Martínez had have withdrawn to get a place in the new force. That is the content of the cipher.
+- Printed letters of the same days (*Archivo del general Porfirio Díaz*, vol. XII, UNAM 1951, [online](https://historicas.unam.mx/publicaciones/publicadigital/libros/archivo/diaz12.html)), found by the contributor on 29 December 2026 and checked by an AI agent of the review in the PDF text. C. Díez Gutiérrez writes from Ciudad Victoria on 26 April 1876 that he arrived that day (p. 254): the cipher has *el veintiséis llegó a Victoria licenciado Díaz Gutiérrez, de Matamoros*. Porfirio Díaz writes in April that "el licenciado Díez Gutiérrez" carries his thoughts (p. 209), so "General Díaz" is very probably Porfirio Díaz. A letter of 26 April from Victoria names a hundred men at Tula under Colonel Ramírez (pp. 252-253), the sender. A telegram of Escobedo speaks of "el médico Martínez" (p. 184). The volume does not confirm the arms: on 22 April Díaz has none left to send (p. 237).
 - Strokes of the time between the numbers (14 March, 19 April, 30 April) mostly fall between words.
 - General Palacios sent the same news on 17 March in his own letter cipher (11632, PDF p. 10; `palacios1876`, PR #4722).
 
@@ -41,8 +42,8 @@ A word with a corrected, supplied or extra letter counts as a hole. The issue co
 
 ## Remaining gaps
 
-- 30 April, 19 letters after "San Luis" (`untranlartealareo`) - blocker: workable; may begin with "u otra parte"
-- 30 April, `berftsigue` - blocker: workable; taken for Verástegui
+- 30 April, the letters after "San Luis" (`untranlarteal` `areo`) - blocker: workable; the last four are probably *creo* with 96 for 9 (contributor, 29 December 2026), the first thirteen make no sense. The passage counts as one hole.
+- 30 April, `berftsigue` - blocker: workable; Berástegui (Verástegui): ten numbers as in the name, one wrong figure (94 for 96) and two swapped pairs (contributor, 29 December 2026). The name is taken as sure in the text, but the word still counts as a hole.
 - 19 April, `perzza` - blocker: workable; "plaza" or "fuerza"
 - other words with a one-number slip - blocker: workable; a second copy could settle them
 
@@ -51,7 +52,7 @@ A word with a corrected, supplied or extra letter counts as a hole. The issue co
 - [x] siblings: the other Mexican keys of 1869-1880 in this project compared, no match.
 - [x] clear-pages: the minister's answers on the sheets, see above.
 - [x] known-keys: no key sheet seen in the two files' pages that were looked at.
-- [x] print: Narváez (Historia Mexicana 65/2, 2015) does not print these telegrams; his book of 2019 was not checked.
+- [x] print: Narváez (Historia Mexicana 65/2, 2015) does not print these telegrams; his book of 2019 was not checked. Volume XII of the Porfirio Díaz archive has letters about the same events, see above; it was not read in full.
 - [ ] key-rebuild: not needed for the letters.
 - [ ] retry: the passage after "San Luis".
 

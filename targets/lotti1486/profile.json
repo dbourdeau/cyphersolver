@@ -1,0 +1,183 @@
+{
+ "schema_version": 1,
+ "target": "lotti1486",
+ "title": "Luigi Lotti, Rome, to Niccolò Michelozzi, 10 November 1486 (BNCF, Ginori Conti 29.83, c. 33r): read from the notes of the time between the lines",
+ "documents": [
+  {
+   "id": "gc29-83-33r",
+   "read": "read in part",
+   "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.83, c. 33r",
+   "date": "10 November 1486",
+   "year": 1486,
+   "country": "Italy (Rome)",
+   "route": "Luigi di Andrea Lotti in Rome -> Niccolò Michelozzi",
+   "places": {
+    "from": "Rome",
+    "to": "Florence"
+   },
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "notes of the time between the lines",
+    "partial": true
+   },
+   "length": {
+    "tokens": 139,
+    "distinct": 44,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BNCF Teca BNCF0003831633, 1006 x 683 pixels",
+    "image_quality": "fair",
+    "notes": "By Tarruck Wheeler with Claude (Anthropic), issue #4782."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Signs for letters with homophones, signs for ll, ss, tt, et and che, and signs for the pope, Lorenzo and Siena. No word division. Not the key of lotti1485.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 44,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 3,
+   "unread_groups": 3
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "notes of the time between the lines of the letter",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Tarruck Wheeler directed the work; Claude copied the signs and made the key. No person has checked the signs.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Anthropic Claude"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "key from source",
+   "what": "Tarruck Wheeler, with Claude: key made from the notes over lines 5 and 6, tried on line 7: match 0.907, best of 1,000 shuffled keys 0.382.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "reading",
+   "what": "Decoded again from the posted copy: 37 of 40 words; three signs open.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "read from existing decipherment",
+  "method_basis": "The words come from the notes of the time between the lines; the key was made from the same notes. Not an independent solution.",
+  "key_evidence": "Key made from lines 5 and 6 and their notes; it matches the notes over line 7 at 0.907 against at most 0.382 for 1,000 shuffled keys.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.925,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py: 37 of 40 cipher words (words.tsv).",
+  "codes_open": {
+   "open": 3,
+   "total": 6,
+   "tokens_open": 3
+  },
+  "verification": [
+   "contemporary decipherment",
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "notes of the time between the lines"
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "solution",
+    "date": "2026-12-29",
+    "note": "copy of the signs, key from the notes, reading and English, with Claude; CC BY 4.0",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4782"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Signs PI7 and QX, line 6",
+    "blocker": "no-key-material",
+    "detail": "One occurrence each; the note over QX is not explained."
+   },
+   {
+    "item": "Sign QP with o, line 7",
+    "blocker": "too-short",
+    "detail": "One occurrence."
+   }
+  ],
+  "key_file": [
+   "key.tsv"
+  ],
+  "texts": [
+   {
+    "doc": "gc29-83-33r",
+    "label": "Lotti to Michelozzi, 10 November 1486",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "contemporary": "transcription.txt",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.925,
+    "cipher_words": 40,
+    "holes": 3,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4782 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Decoded again from the copy; the words agree with the notes of the time. The object of \"mettere\" is open. The copy was not compared sign by sign with the image. No person has checked it."
+    },
+    "summary": "The friend does not believe that the understanding between Lorenzo and the pope will succeed; the pope counts on 'those outside' if a plan inside fails."
+   }
+  ],
+  "notes": "Sibling folder: lotti1485 (another key)."
+ }
+}

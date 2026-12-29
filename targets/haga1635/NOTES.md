@@ -1,6 +1,6 @@
 # Cornelis Haga to the States General, 1635: four passages in cipher with no decipherment of the time, and the letter of 10 December 1633 as the test
 
-Status: read. **These four passages have no earlier reading that we know of.** The clerks of the States General deciphered most of Haga's
+Status: read in part, since the Memoriale of January 1632 was added on 29 Dec 2026; the four passages of 1635 are read. **These four passages have no earlier reading that we know of.** The clerks of the States General deciphered most of Haga's
 letters as they came in, on a separate leaf or between the lines. For these four we found neither, in the volume or in print. They were
 probably deciphered at the time all the same, and the clear copy is lost or filed elsewhere. The letter of 10 December 1633 was deciphered
 at the time; it is here because it was the blind test of the key.
@@ -16,6 +16,8 @@ Nationaal Archief, The Hague, 1.01.02 (Staten-Generaal), [inv. 6902](https://www
 | 7 May 1635, duplicate | 545 right | 87 | 84 (0.966) | 65 | The Hungarian soldiers kept at home, the Emperor forced to guard his frontier; the army marches by Konya, Sivas and Erzurum to besiege Revan |
 | **the four of 1635** | | **412** | **406 (0.985)** | 310 | |
 | 10 Dec 1633 (test; deciphered at the time) | 401 right to 403 left | 390 | 375 (0.962) | 308 | Abaza Pasha before Kamianets; Murad IV's copper coin; the Capuchins; the grain trade; the Transylvanian embassy |
+
+**A fifth document in the same alphabet, added 29 Dec 2026:** the undated Latin leaf "Memoriale" bound with Haga's letters of January 1632 (inv. 6901), read in part, 295 of 324 cipher words (0.910). It is not in the table above; see "The Memoriale of January 1632".
 
 "Read" counts cipher words (a code counts as one word; clear words of the letter do not count). "Image-only" counts the words read in
 which every sign is plain on the image in both copies, no look-alike shape is taken, no slip is corrected, and the independent recount
@@ -123,7 +125,35 @@ the diet of Sopron to win Hungarian help. Haga's letter of 1 June 1635, with an 
 Camerarius at his request (resolution of the States General, 16 August 1635, 1.01.02 inv. 3194). The Pasha of Buda was accused of
 taking a present from the Emir of Saida and replaced in the summer (Haga, duplicate of 26 June 1635, in clear, inv. 6902).
 
+## The Memoriale of January 1632
+
+**What it is.** Nationaal Archief, 1.01.02, [inv. 6901, scan 511 right](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406901/file/NL-HaNA_1.01.02_6901_0511) and [scan 512](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406901/file/NL-HaNA_1.01.02_6901_0512): a leaf headed "Memoriale" in cipher, in Latin with some words in clear, no date and no name. It holds the ten articles that George I Rákóczi, Prince of Transylvania, asked for before he would join the war against the Emperor. Found, copied and read by minimumnz with AI agents (issue #4929).
+
+**A second copy of a text already here.** The articles are those of Munich, Clm 10401 no. 139 (`targets/rakoczi1632`, fol. 491r; `targets/rakoczi1632b`, fol. 491v-492v), in the same order. The Munich copy is in the number cipher Haga used with Camerarius; this one is in the alphabet of this folder, so it is kept here (one key, one entry). The Munich copy was deciphered at the time by Camerarius, and S. Szilágyi printed an instruction with these terms from the Camerarius papers in *Történelmi Tár* 1883, pp. 257-259 (known to us only through Kármán, below). So the text is not new; the Hague copy of it is. The two copies differ: article 6 asks for 1,000 horse here and 2,000 in Munich, article 7 has *quas expuncta* (perhaps "six points") where Munich has four points.
+
+**Key.** `key.tsv` reads it with four additions found in the leaf itself (`1632jan_key_additions.tsv`): ς = u, μ = p, H = v (once), and 6 = p except before u, where it is q as before. `python decode_1632jan.py` writes the decryption; `--count` counts the words.
+
+**Count.** 324 cipher words, 295 (0.910) given by the signs as they stand. The other 29 have a slip on the sheet and are listed in `1632jan_words.tsv`: for example *eppocimus* for *exposcimus*, *ftuna* for *fortuna*, *pecites* for *pedites*, *fret* for *foret*. The sense is clear at nearly all of them. They are holes under the rule of this repository.
+
+**Compared with the scan (29 Dec 2026, by an AI reviewer, all 2,126 signs as posted).** Seven were changed:
+- art. 8, "nobis": the copy had a sign t before σ that is not on the sheet, which has *obis*;
+- art. 1, "substantiaeque", "iacturam", "auxilio": the three signs marked φ? are the open ϯ (o). The first two words are therefore slips; in the third, o is right, but the word is still spelled *anxilio*;
+- art. 8, "possimus": the sign marked τ? is a 7 (*possimes*);
+- art. 7 "aequaliter" and art. 10 "est": 7, not ∂ (both are e).
+
+Five more slips were not named in the issue: *cummuni*, *pacom*, *inbunt*, *ingrediencem*, *manes*.
+
+**The date.** The leaf has no date. These points speak for January 1632:
+- it is bound after the end of Haga's letter of 17 January 1632 (scan 511 left);
+- in the postscript of his letter no. 304 to Camerarius (Munich, Clm 10369, view 678; Kármán dates the letter 31 January 1632) Haga writes, in cipher with Camerarius's decipherment: "Cum inclusis articulis Princeps Trans[ilvaniae] tres aulicos per diversas vias ad R[egem] Sueciae et Electores Saxonem [et] Brandenburgicum ceterosque confoederatos misit";
+- a later letter to the States General (inv. 6901, scan 519 right) says that one of the noblemen the Prince had sent to the King of Sweden "met de voorgesonden articulen" (with the articles sent before) had come back;
+- Kármán (p. 745) records that the Prince's envoy Pál Csontos, who reached Frankfurt on 18 February 1632, asked the King for 16,000 foot and 4,000 horse, the numbers of article 3.
+
+Against it: Gábor Kármán, "II. Gusztáv Adolf és Erdély fejedelmei" (*Századok* 152, 2018, pp. 748-749), links the Munich text with the envoy Márton Boncziday, dates it to April 1632 and thinks it very probably a forgery, because the numbers and the money differ from what the Prince had offered shortly before and the King's answer does not mention the change. A copy sent by Haga in January would remove much of that argument. It would not prove that the Prince's chancery wrote the text: neither letter quotes the articles, and no copy from the chancery is known here. So: probably January 1632, not proven.
+
 ## Remaining gaps
+
+- **Memoriale (January 1632), 29 words** where the signs on the sheet do not give the word: slips of the writer. Blocker: open-codes (a second copy in this alphabet would show the right signs; none is known). Whether the glosses of the time on the Munich copy may settle them is an open question of counting, not of sense.
 
 - **9 Feb 1635, two words** ("sijer", "kenden") and **3 Apr 1635, one word** ("ackie"): slips of the writer, plain on the image. Blocker: open-codes (only a clear copy of the time would show what was meant; none is known).
 - **7 May 1635, three words**: "is diet verswijmpt" (two slips) and a capped 3 after "gemaeckt" that gives no word. Blocker: open-codes; Haga's original of this letter, which might have the right signs, was not found in inv. 6902.
@@ -131,12 +161,17 @@ taking a present from the Emir of Saida and replaced in the summer (Haga, duplic
 
 ## Escalation
 
-- Every cipher dispatch of Haga in inv. 6902 (1633-1636) was placed and checked for a clear leaf or glosses of the time; the four passages here are those with neither.
-- The codes 253 and 12 were settled from the clerks' translaet of 1 February 1633; 205 and 206 from that of 8 March 1633; 213 from a gloss of 15 March 1634.
-- Heeringa's printed extracts of 1634-1636 were read; the Kronijk edition covers 1631-1633 only; the 1635 resolutions of the States General (inv. 3194) record these letters as received "houdende advertentie", with no decipherment.
+- [x] siblings: every cipher dispatch of Haga in inv. 6902 (1633-1636) was placed and checked; the four passages of 1635 are those with neither a clear leaf nor glosses of the time. For the Memoriale, the letters next to it in inv. 6901 (scans 511 and 519) and the Munich copy (`targets/rakoczi1632`, `targets/rakoczi1632b`) were opened.
+- [x] clear-pages: the clerks' leaves gave the codes: 253 and 12 from the translaet of 1 February 1633, 205 and 206 from that of 8 March 1633, 213 from a gloss of 15 March 1634. No clear leaf of the Memoriale is known in inv. 6901.
+- [x] known-keys: Haga's key of 1620 (DECODE R2118) is the key.
+- [x] print: Heeringa's printed extracts of 1634-1636 were read; the Kronijk edition covers 1631-1633 only; the 1635 resolutions of the States General (inv. 3194) record these letters as received "houdende advertentie", with no decipherment. The print of the articles in *Történelmi Tár* 1883 was not seen.
+- [x] key-rebuild: homophones and codes added from letters deciphered at the time; four values added from the Memoriale itself.
+- [x] retry: the doubtful places of 1633-1635 were looked at again on the image (`doubts.tsv`); every sign of the Memoriale was compared with the scan and the leaf decoded again (29 Dec 2026).
 - Not done: the papers of the Swedish ambassador Camerarius, who was given Haga's letter of 1 June 1635 and its enclosure, might hold a clear copy or the translation of the Pasha of Buda's letter.
 
 ## Transcription doubts
+
+- Memoriale (January 1632), seven signs in "nobis", "substantiaeque", "iacturam", "auxilio", "possimus", "aequaliter" and "est" - read: as changed in the section on the Memoriale; checked: image, decode, transcription; the posted copy had other signs, and the leaf was decoded again with the new ones.
 
 Every word read with a doubtful sign, not read, or corrected has its own row in `doubts.tsv`. The groups, from `signs.md`:
 
@@ -156,6 +191,7 @@ Every word read with a doubtful sign, not read, or corrected has its own row in 
 | `<letter>_words.tsv` | each cipher word: its signs, the word, its status and any doubt |
 | `<letter>_reading.md` | the Dutch, cipher words between white square brackets |
 | `<letter>_translation.md` | English |
+| `1632jan_*`, `decode_1632jan.py` | the Memoriale of January 1632: transcription, key additions, decryption, words, reading, translation; the script that decodes and counts it |
 | `key.tsv`, `codes.tsv`, `signs.md` | the key with the source of every value; the shapes |
 | `doubts.tsv` | every word not read or read with a doubtful sign |
 | `count.py`, `decode.py`, `replay.py` | the counts, the decryption, the key replay (`python docs/_replay.py haga1635`) |

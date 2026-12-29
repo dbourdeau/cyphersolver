@@ -1,6 +1,11 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE. Brice Dudout agreed on 23 Dec 2026 (issue #3450) that his own transcriptions, keys and readings may go (no images; not geheimschrift1932; breves1610 waits for George Lasry). In shared folders a HOLD that names other people stays until they agree too.",
  "targets": {
+  "gretlpostcard1905": {"skip": "No DECODE record is named in the notes; the stored lists of DECODE records were searched on 27 Dec 2026, no record; the live site was not searched. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #4925).", "writeup": "https://cyphersolver.com/gretlpostcard1905.html"},
+  "liesepostcard1905": {"skip": "No DECODE record is named in the notes; the stored lists of DECODE records were searched on 27 Dec 2026, no record; the live site was not searched. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #4925).", "writeup": "https://cyphersolver.com/liesepostcard1905.html"},
+  "js61verse1849": {"skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (Andrew Beling, PR #4922).", "writeup": "https://cyphersolver.com/js61verse1849.html"},
+  "lbs526rune1781": {"skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (Andrew Beling, PR #4922).", "writeup": "https://cyphersolver.com/js61verse1849.html"},
+  "ib25sign1850": {"skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (Andrew Beling, PR #4922).", "writeup": "https://cyphersolver.com/js61verse1849.html"},
   "briceno1645": {"skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (Carlos Ortega, issue #4892)."},
   "ceballos1876": {"skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (Lance Skarada, issue #4620)."},
   "naples1486": {"skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (Bryce Adams, issue #4891)."},
@@ -9432,7 +9437,7 @@
    }
   },
   "haga1635": {
-   "skip": "No DECODE record for these letters is named in the notes; the key is R2118. HOLD: do not send until the contributor agrees (Andrew Beling, PR #4220).",
+   "skip": "No DECODE record for these letters is named in the notes; the key is R2118. HOLD: do not send until the contributor agrees (Andrew Beling, PR #4220; for the leaf of 1632, minimumnz, issue #4929).",
    "writeup": "https://cyphersolver.com/haga1635.html"
   },
   "hereditary1796": {
@@ -23227,7 +23232,7 @@
    "writeup": "https://cyphersolver.com/lapalma1703.html"
   },
   "lotti1485": {
-   "skip": "Not a DECODE record: ASF, Mediceo avanti il Principato, filza LII, no. 11 and slip (catalogue 2558, no decode_ids); DECODE searches for Loisius and Mediceo avanti returned 0 records (13 Nov and 18 Dec 2026, PRIOR_ART.md), so there is nothing to correct. If it is proposed as a new record: the transcription, key and reading are in targets/lotti1485 and docs/lotti1485.html, with the sister letters no. 12 (clear repeat) and no. 13 (glossed). Hold: William L. L. Williams V has not yet agreed to DECODE use of the transcription and reading; nothing is sent until the contributor agrees. HOLD also for the two key values of 28 Dec 2026 (Tarruck Wheeler, issue #4782)."
+   "skip": "Not a DECODE record: ASF, Mediceo avanti il Principato, filza LII, no. 11 and slip (catalogue 2558, no decode_ids); DECODE searches for Loisius and Mediceo avanti returned 0 records (13 Nov and 18 Dec 2026, PRIOR_ART.md), so there is nothing to correct. If it is proposed as a new record: the transcription, key and reading are in targets/lotti1485 and docs/lotti1485.html, with the sister letters no. 12 (clear repeat) and no. 13 (glossed). Hold: William L. L. Williams V has not yet agreed to DECODE use of the transcription and reading; nothing is sent until the contributor agrees. HOLD also for the two key values of 28 Dec 2026 and the five letters to Michelozzi (Tarruck Wheeler, issue #4782)."
   },
   "lockhart1658": {
    "skip": "Not a DECODE record: the extract is known from the Calendar of State Papers, Domestic 1657-8, p. 352 (The National Archives SP 18/180; catalogue 10725, no decode_ids); the catalogue vetting of 13 Dec 2026 found no DECODE match by date or figures (R4880 names Thurloe but not this extract), so there is nothing to correct. The transcription, values and reading are in targets/lockhart1658 and docs/lockhart1658.html. Hold: William L. L. Williams V has not yet agreed to DECODE use of the reading; nothing is sent until he does."

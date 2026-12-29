@@ -1,0 +1,129 @@
+# Transcription of Lbs 2121 4to ff. 65r and 115v (images 128 and 231) and Lbs 1304 8vo f. 44r (image 86): copied by Claude Opus 5.5 on 28 Dec 2026 from the handrit.is page images, myndir.handrit.is/file/Handrit.is/<shelfmark>/<image>/SECONDARY_DISPLAY, viewed in a browser (captures not committed).
+# Frozen before decoding as part of one joint file for six manuscripts (SHA-256 a407f44f9d5e946b2241ed75a92cb28f21ec1dffcbc89476d54ab5403855eb3b, pull request #4594).
+# Split into one file per key on 28 Dec 2026: the data rows below are byte for byte the joint file's rows for this manuscript; only these comment lines are new.
+# Sign labels (shape names, not values) are used for the non-Latin signs so that decode.py maps them by a named table:
+#   STAFF=plain vertical staff; STAFF_BAR1L=staff with one short bar on the left; STAFF_BAR2L=staff with two short bars on the left (ᚮ-like);
+#   LAMBDA=staff with a stroke from upper/mid staff down-right to the baseline (ᚿ-like); LAMBDA_M=the same mirrored (stroke down-left);
+#   DIAMOND_FOOT=staff ending in a diamond; RING_FOOT=staff ending in a round loop; RING_FOOT_DOT=the same with a dot above;
+#   RING_MID=staff through a ring at mid-height; RING_LOW=staff with a ring/half-ring low on the left and a cross-bar;
+#   ARCH_FOOT=staff standing in an arch (inverted-U foot); PI_A=Л-shape (S-curve + staff, an A without its bar);
+#   THORN_M=mirrored P / q-shape with a top bar (bowl on the left of the staff); P_DOT=P with a dot in the bowl; P=plain P;
+#   FEOH=staff with two branches rising right (ᚠ); PSI=Ψ (ᛘ); STAR6=six-armed star (staff crossed by an X); SEVEN=7-shape; SEVEN_BAR=7 with a cross-bar;
+#   ZIGZAG=step/zig-zag s (ᛋ); Latin capitals B, R, T, K as drawn.
+# Preferred reading first; alternatives the image allows after '|'. '?' = doubtful. '[...]' = damaged/lost. ':' = divider written by the scribe.
+# Note on process (from the joint file): while copying Lbs 2121 the copyist recognised several words (Jón, Steingrímsson, skrifað); the sign shapes were nonetheless copied from the image, and the blind copies in verification/ are the control.
+note	witness	line	pos	sign	alternatives	comment
+L2121	65r	A	1	B
+L2121	65r	A	2	ᛁ	i (dot above)
+L2121	65r	A	3	R
+L2121	65r	A	4	ᛁ	dotted staff (ᛂ?)
+L2121	65r	A	5	ARCH_FOOT
+L2121	65r	A	6	SEVEN
+L2121	65r	A	7	THORN_M	q|d
+L2121	65r	A	8	PI_A
+L2121	65r	A	9	LAMBDA	K without upper arm
+L2121	65r	A	10	LAMBDA
+L2121	65r	A	11	P	FEOH|P_DOT	bowl at the top right; dot not visible
+L2121	65r	A	12	ᛁ	small raised sign after it (w-like, perhaps a small PSI)
+L2121	65r	A	12a	PSI?	w|small mark	raised, small; doubtful
+L2121	65r	A	13	T
+L2121	65r	A	14	PI_A
+L2121	65r	A	15	LAMBDA	K
+L2121	65r	A	16	SEVEN_BAR
+L2121	65r	A	17	PI_A
+L2121	65r	A	18	ᛁ	divider?	tall capped staff before a gap
+L2121	65r	A	19	LAMBDA_M	Λ
+L2121	65r	A	20	STAFF_BAR2L
+L2121	65r	A	21	ARCH_FOOT	Ж (cursor in one capture)
+L2121	65r	A	22	RING_MID
+L2121	65r	A	23	PSI
+L2121	65r	A	24	B	faint
+L2121	65r	A	25	RING_MID	faint
+L2121	65r	A	26	R?	two faint staffs	faint
+L2121	65r	ANNO	*	A NN O (Fraktur capitals) ; small digits 1 7 4 5 under them		the 27 Dec scan took the NN for cipher numerals; they are Fraktur N (curl + stem), as in the Fraktur text above
+L2121	65r	B	1	L
+L2121	65r	B	2	þ	ꝥ
+L2121	65r	B	3	M
+L2121	65r	B	4	R
+L2121	65r	B	5	G	9
+L2121	65r	B	6	C
+L2121	65r	B	7	L
+L2121	65r	B	8	M
+L2121	65r	B	9	Z	T with hooked foot|Ʒ
+L2121	65r	B	10	R	K?
+L2121	65r	B	11	L	L with small flag
+L2121	65r	B	12	S?	ſ with top loop|P mirrored
+L2121	65r	B	13	N	ᴎ
+L2121	65r	B	14	R
+L2121	65r	B	15	R
+L2121	65r	B	16	þ	ꝥ
+L2121	65r	B	17	M
+L2121	65r	B	18-21	[faint group: Fraktur N? + 3 signs]		lighter ink, like the 1745 digits; not copied sign by sign
+L2121	115v	1	1	[STAFF]	faint	left edge, faded
+L2121	115v	1	2	STAFF_BAR1L
+L2121	115v	1	3	LAMBDA
+L2121	115v	1	:	:
+L2121	115v	1	4	DIAMOND_FOOT
+L2121	115v	1	5	T
+L2121	115v	1	6	RING_MID
+L2121	115v	1	7	ᛁ
+L2121	115v	1	8	LAMBDA
+L2121	115v	1	:	:
+L2121	115v	1	9	P_DOT	P
+L2121	115v	1	10	R
+L2121	115v	1	11	ᛁ	dotted
+L2121	115v	1	12	PSI
+L2121	115v	1	13	DIAMOND_FOOT
+L2121	115v	1	14	DIAMOND_FOOT	smaller
+L2121	115v	1	15	STAFF_BAR2L
+L2121	115v	1	16	LAMBDA
+L2121	115v	1	:	:
+L2121	115v	1	17	PI_A
+L2121	115v	1	18	THORN_M
+L2121	115v	1	19	RING_LOW	RING_MID
+L2121	115v	1	20	RING_FOOT
+L2121	115v	1	21	RING_FOOT
+L2121	115v	1	22	PI_A
+L2121	115v	1	23	RING_FOOT_DOT
+L2121	115v	1	24	[STAFF_BAR1L?]	faint	at the right edge
+L2121	115v	2	1	ARCH_FOOT
+L2121	115v	2	2	B
+L2121	115v	2	3	STAFF_BAR1L
+L2121	115v	2	4	K
+L2121	115v	2	5	PSI
+L2121	115v	2	6	RING_MID	with a bar below
+L2121	115v	2	7	SEVEN
+L2121	115v	2	8	R
+L2121	115v	2	9	ᛁ	dotted
+L2121	115v	2	10	RING_MID
+L2121	115v	2	11	T
+L2121	115v	2	12	T
+L2121	115v	2	13	ARCH_FOOT
+L2121	115v	2	14	STAFF_BAR2L
+L2121	115v	2	15	P_DOT
+L2121	115v	2	16	STAR6
+L2121	115v	2	17	RING_MID
+L2121	115v	2	18	FEOH
+L2121	115v	2	19	ARCH_FOOT
+L2121	115v	2	20	R
+L2121	115v	3	1	[PI_A?]	faint curve + staff	paper loss at the left edge; a sign before it may be lost
+L2121	115v	3	2	LAMBDA	K
+L2121	115v	3	3	PI_A
+L2121	115v	3	:	:
+L2121	115v	3	4	RING_FOOT
+L2121	115v	3	5	ᛁ
+L2121	115v	3	6	PI_A
+L2121	115v	3	7	L_FOOT	staff with a stroke up-left at the top and a foot bar
+L2121	115v	3	8	FEOH
+L2121	115v	3	9	ARCH_FOOT
+L2121	115v	3	10	R
+L2121	115v	3	11	RING_FOOT
+L2121	115v	3	12	K	ᛁ+K (staff then arms)
+L2121	115v	3	13	R
+L2121	115v	3	14	ᛁ
+L2121	115v	3	15	FEOH	P
+L2121	115v	3	16	PI_A
+L2121	115v	3	17	SEVEN_BAR
+L2121	115v	3	mono	monogram: staff with S-curl and ring foot		probably JS
+LBS1304	44r	1	*	G þ n x s	ṡ (dot over the s)	after "Anno 1821."
+LBS1304	44r	2	*	l þ m r ℛ	last sign an R-like flourish (abbreviation?)

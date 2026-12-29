@@ -3,7 +3,7 @@
 Status: in progress (F.T. 0130/25 read in part: 22 of 35 words straight from the key, 8 with mended letters, 5 holes; the second message of the entry, F.T. 0449/27, is not read)
 Key recovered from ciphertext-only by Bryce Adams (issue #4655, 28 December 2026), CC BY 4.0. Catalogue 12040.
 
-[Transcription](transcription.txt) · [key](key.tsv) · [key for the script](key.json) · [output of the key](decryption.txt) · [German](reading.md) · [English](translation.md) · [slips](slips.tsv) · [words](words.tsv) · [messages of 31 August](supporting_1939-08-31.txt) · [script](decode.py)
+[Transcription](transcription.txt) · [key](key.tsv) · [key for the script](key.json) · [output of the key](decryption.txt) · [German](reading.md) · [English](translation.md) · [slips](slips.tsv) · [words](words.tsv) · [messages of 31 August](supporting_1939-08-31.txt) · [third reading of five later messages](third_reading_1939-09-01.txt) · [script](decode.py)
 
 ## The messages
 
@@ -26,7 +26,7 @@ Enigma with three wheels, reflector B, wheels V, II, III from left to right, rin
 
 ## The check: seven messages of 31 August 1939
 
-The same log has seven messages of the afternoon before (frames 493 to 497). The finder broke them first, with the wording of F.T. 1245 in the war diary of the B.d.A. (roll 2948, frame 185) as known plaintext. They have the same wheels and rings and other plugs (AE BZ CP DV FM IT JS KY OR). The search on F.T. 0130/25 did not use that key and came to the same wheels and right ring.
+The same log has seven messages of the afternoon before (frames 493 to 497). The finder broke them first, with the wording of F.T. 1245 in the war diary of the B.d.A. (roll 2948, frame 185) as known plaintext. They have the same wheels and rings and other plugs (AE BZ CP DV FM IT JS KY OR). The search on F.T. 0130/25 did not use that key and came to the same wheels and right ring. Eight more messages of 31 August on that key, read by the finder in issue #4924, are in [bda1939](../bda1939/NOTES.md).
 
 ## The later messages of 1 September 1939
 
@@ -37,7 +37,7 @@ The same log has seven messages of the afternoon before (frames 493 to 497). The
 - The finder ran the seven texts above under both plugboards, wheels V, II, III, every right-ring phase and every start, once as written and once with a bare u read as n. Best scores 470 to 632 per trigram, the wrong-key level; F.T. 0130/25 scores 663 under its key. No German (issue #4655, 28 December 2026).
 - The hand, by the finder from frame 230, where the key fixes each letter: u carries a bow above it, so a u-shape without the bow is more likely n; h has a looped descender and no bar, f a straight descender with a bar through the stem. Pages 231 to 234 are in the same hand. So ü in the file above is a plain u.
 - Other searches by the finder, all without result: on 0703/29 the 276 wheel orders with a wheel VI to VIII and no step of the left wheel, and the 60 orders of wheels I to V with one; the day's wheels and rings with a free plugboard (the case of an officers' key) on 0512/28 and 0703/29; the plugboard of 1 September shifted by 1 to 25 on 1042/31. On test messages of 168 letters these searches found 4 keys of 12 with clean text, 1 at 5% wrong letters and 0 at 10%, so with the error rate of this log an empty search proves little.
-- A third reading by the finder of the letters where the finder's own copy and Brice Dudout's differ (0449/27, 0703/29, 0852/30, 1042/31, 1110/32; two model readers, from the master scans, both versions shown unlabelled). It sides with each copy about equally often. With the day's wheels and right ring, every start and a free plugboard, none of the five cleaned texts gives German. The text of this reading is not in the folder yet (licence asked in issue #4655). The finder's own copy of these messages was not posted, so the counts of disputed letters were not repeated here.
+- A third reading by the finder of the letters where the finder's own copy and Brice Dudout's differ (0449/27, 0703/29, 0852/30, 1042/31, 1110/32; two model readers, from the master scans, both versions shown unlabelled). It sides with each copy about equally often. With the day's wheels and right ring, every start and a free plugboard, none of the five cleaned texts gives German. The text is in [third_reading_1939-09-01.txt](third_reading_1939-09-01.txt), CC BY 4.0 (licence given in issue #4655, 29 December 2026). The finder's own copy of these messages was not posted, so the counts of disputed letters were not repeated here.
 - Why they are probably not ordinary traffic, in the finder's view (NARA T1022; read by the finder on the images, OCR where marked; not opened in the review):
   - the war keys came into force only on 2 September 1939 at 1200, on the cue word "Tintenfaß" (war diary of the Schlesien, roll 2950, frame 355; U 5, roll 2880, frame 18; U 7, roll 3113, frame 502, OCR), so the morning of 1 September had no key change;
   - numbers /25, /36, /37 and /41 of this series are orders of the F.d.U. Ost on the U-boat broadcast (war diary of U 14 for /25; war diary of the F.d.U. Ost, roll 4061, frames 359 and 378);

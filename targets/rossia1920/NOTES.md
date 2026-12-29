@@ -97,6 +97,8 @@ In all, **2,173 of 4,177 cipher words** are read across the 33 counted editions 
 - **6282** · [Russian](6282/reading_ru.md) · [English](6282/translation_en.md) · [witness](6282/witness.md). Karakhan says neutral nationals will not begin to be released until the text of the agreement arrives. He discusses prisoners and the foreign offices of the cooperatives. The restoration [начнется] is marked. The letters of [тавронских?] are attested and the meaning is open.
 - **6611** · [Russian](6611/reading_ru.md) · [English](6611/translation_en.md) · [witness](6611/witness.md). Chicherin reports a prohibition on Krasin entering Copenhagen and that Harrison has been released. The German Communists and Danish strike passages are fragments with a candidate connection. The Japanese programme of hegemony and Siberian insurgents passages are fragments. The Bullitt comparison reads. The Martens request remains candidate. The station 13 close has 7 April and the typescript preamble has 6 April.
 
+- **6278 · dispatch 361 · decoded, not read** · [Russian](6278/reading_ru.md) · [English](6278/translation_en.md) · [witness](6278/witness.md) · [alignment](6278/alignment.tsv). [Kraków, 653/3 p. 8](https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=8), 20 February 1920. Chicherin to Litvinov, with the order of 6607. Single recognisable words point to the Comintern's reply to the German Independents; 15 words of an estimated 191 stand whole. It is not among the 33 counted telegrams. By Lance Skarada with Antigravity (Gemini), issue #4757.
+
 ## Keys and verification
 
 **Dispatch 335.** A ciphertext-only search found the order of 6609 with sending slots 23 and 24 exchanged. The last two entries are now 5, 3 in zero-based notation. Radio 1502 of 26 February selects that same exchange among the original and all 276 single swaps. The saved layouts at other widths scored 140 of the 144 positions set aside at width 24. Treat the tests as retrospective. The [comparison](9484/witness.md) explains the limits of the evidence.
@@ -127,6 +129,7 @@ For 6282 and 6611, the replay accounts for every raw group of both receptions us
 | 6244 | 29 | 931 | 25.03 | 24.44 | 24.44 | — | — | — |
 | 6276 | 28 | 993 | 21.60 | 24.08 | 24.08 | — | — | — |
 | 6281 | 28 | 980 | 22.41 | 22.11 | 22.11 | — | — | — |
+| 6278 (not read) | 29 | 870 | 12.25 | 13.27 | 13.27 | — | — | — |
 | 6283 | 26 | 501 | 16.72 | 16.26 | 16.26 | — | — | — |
 | 6219 | 26 | 760 | 22.96 | 24.67 | 24.67 | — | — | — |
 | 6608 | 25 | 600 | 16.01 | 14.74 | 14.74 | — | — | — |
@@ -277,6 +280,7 @@ The fresh searches for 6282 and 6611 found no prior reading for these intercepts
 - 6246 (six groups), 6608 (four groups) and 6219 (letters changed after the key that the review could not match on the scan), masked cells - blocker: illegible; the typed groups have four or six signs for five cells, or the handwritten letter can be read two ways (v/o, e/c, r/v).
 - 6244, 6276, 6608, 6603 and 6246, unread stretches (6276 before Петровского and after полномочия and Совнарком; 6608 ten places, among them the envoy's surname and the arrest of the Daily Mail man; 6603 six places around Гагры; 6246 iac and ktmrce; 6244 the cell i after дела) - blocker: needs-physical-access; the letters are checked on the scans and do not form Russian without several changes; 6603 has two receptions and both fail there.
 - 6281: 68 of 146 words with a letter corrected or supplied, with 51 masked cells (one lost group, eight groups of the wrong length, two lost cells in groups 173 to 175 and four letters that the operator missed) - blocker: needs-physical-access; the received groups agree with the scan; only another reception or the outgoing text can give the lost letters.
+- 6278 (decoded, not read): 176 of an estimated 191 words; two sent columns lost, one group missing, fourteen groups of the wrong length - blocker: workable; compare with the printed open letter to the USPD of 5 February 1920 and with dispatches 362 to 367, look for a second reception, and compare the whole sheet with the transcription.
 - doubtful words: the negative [не] before сможем, the eight commissars and the date 15 April (6276); apris (6283); the name luckii (6219); мы before не желаем (6603) - blocker: needs-physical-access; the cells give these letters but the sense or the name is not certain.
 
 - 6606, two missing groups, the uncertain opening and the cut-off continuation - blocker: needs-physical-access; resolving them requires a fuller reception or a Soviet file copy.
@@ -327,6 +331,8 @@ The fresh searches for 6282 and 6611 found no prior reading for these intercepts
 ## Sources and credit
 
 For 6281, Lance Skarada with Antigravity (Gemini) transcribed the wire, found that the order of 6276 reads it, and made the alignment, reading and translation (issue #4755, CC BY 4.0). An AI agent of the maintainers' review compared the groups with the scan and counted the words again. No person has checked the reading.
+
+For 6278, Lance Skarada with Antigravity (Gemini) made the transcription, alignment, reading and translation with the order of 6607 (issue #4757, CC BY 4.0). No person has checked them.
 
 AI disclosure for 335. Google Gemini transcribed the wire and found the variant. OpenAI Codex compared the scans and orders, checked the search and prepared the edition. These reviews were internal. Credit Craig Vander Galien, the Polish station operators, CAW-WBH, Daniel Bourdeau for the catalogue, and tttzqw with Gemini 4 Carbon for the Stomoniakov solver and Russian Wikipedia corpus.
 
