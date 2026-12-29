@@ -5,6 +5,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 SWAP = False          # from 17 February 1893 facing pages change places (1893 set only)
+TURNED = '1881'       # the notices of 1881 write the word first (one or two figures) and the page last (three figures)
 CODE = r'(?<!\d)\d{4,5}(?!\d)'
 
 
@@ -22,6 +23,8 @@ def norm(day, num):
         if day >= '1893-02-17':
             p += -1 if p % 2 else 1
         return f'{p},{w}'
+    if day.startswith(TURNED):
+        return num[-3:] + num[:-3].zfill(2)
     return num.zfill(5)
 
 
@@ -81,3 +84,18 @@ if __name__ == '__main__':
         best = max((sum((p + s, w) in pre for p, w in post), s) for s in range(-30, 31))
         print(f'{len(post)} different numbers after the change; found among the earlier ones: facing pages swapped {a}, '
               f'swapped the other way {b}, best single shift {best[0]} (by {best[1]})')
+    turned = sorted({norm(d, x) for d, t in notices() if d.startswith(TURNED) for x in codes(t)})
+    other = {norm(d, x) for d, t in notices() if not d.startswith(TURNED) for x in codes(t)}
+    base = {n for n in other if k.get(n, ('', ''))[1] == 'sure'}
+    hits = [n for n in turned if n in base]
+    shift = [sum(f'{(int(n[:3]) - 1 + s) % 716 + 1:03}{n[3:]}' in base for n in turned) for s in range(1, 716)]
+    import random
+    rng = random.Random(1)
+    pages, words = [n[:3] for n in turned], [n[3:] for n in turned]
+    shuf = []
+    for _ in range(20000):
+        rng.shuffle(words)
+        shuf.append(sum(p + q in base for p, q in zip(pages, words)))
+    straight = sum(x.zfill(5) in base for d, t in notices() if d.startswith(TURNED) for x in set(codes(t)))
+    print(f'1881: {len(turned)} different numbers, {len(hits)} are sure words of the other years; pages moved by 1 to 715: '
+          f'mean {sum(shift) / 715:.2f}, most {max(shift)}; words shuffled among the pages: mean {sum(shuf) / 20000:.2f}, most {max(shuf)}; read straight: {straight}')

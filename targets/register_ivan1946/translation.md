@@ -1,6 +1,6 @@
 # Register of the Fallen Signed "Іван" (15 May 1945 – 15 July 1946) — Complete Pages 1–6 (Entries 001–172)
 
-English transliteration of the 118 ciphered birthplace entries across complete pages 1–6 of ЦДВР `acdvr-31-14-005` (`avr.org.ua` record 28346). Pages 7–21 (entries 173–952) remain open for transcription.
+English transliteration of the 118 ciphered birthplace entries across complete pages 1–6 of ЦДВР `acdvr-31-14-005` (`avr.org.ua` record 28346). The places of pages 7–21 (entries 173–952) are in `pages7_21.tsv`, in Ukrainian only.
 
 | No. | Page | Name / Pseudonym | Ciphertext | Birthplace (English) |
 |---|---|---|---|---|
@@ -45,24 +45,24 @@ English transliteration of the 118 ciphered birthplace entries across complete p
 | 057 | p03 | Брехун | `Ґкзойд` | ⟦Vidniv⟧ |
 | 060 | p03 | Степан | `Озфгїюй` | ⟦Mervychi⟧ |
 | 061 | p03 | Дятель | `Ідисфкґ` | ⟦Zvertiv⟧ |
-| 062 | p03 | Залізний | `Оссімбпй` | ⟦Monykiany (unidentified)⟧ |
+| 062 | p03 | Залізний | `Осєінбпй` | ⟦Mohyliany⟧ |
 | 063 | p03 | Тато | `Исеувршк` | ⟦Zhovtantsi⟧ |
 | 064 | p03 | Свистун | `Изпежщб` | ⟦Zheldets⟧ |
 | 068 | p03 | Гаєвишин | `Тзрєпйґ` | ⟦Remeniv⟧ |
 | 069 | p03 | Благий | `Тсоєфй` | ⟦Rokety (name not identified)⟧ |
-| 070 | p03 | Дубенко | `Ухфідгннґ` | ⟦Stryhaniv⟧ |
+| 070 | p03 | Дубенко | `Ухфідгннґ` | ⟦Stryhanka⟧ |
 | 071 | p03 | Чорний | `Тсоєфй` | ⟦Rokety (name not identified)⟧ |
-| 072 | p03 | Залізняк | `Укпєшв Гзс.` | ⟦Silets Belzkyi⟧ |
+| 072 | p03 | Залізняк | `Укпєшв Гзс.` | ⟦Silets Ben(kiv)⟧ |
 | 074 | p03 | Гора | `Пзйоврйд` | ⟦Neznaniv⟧ |
-| 075 | p03 | Гай | `Укпєшв Гзс.` | ⟦Silets Belzkyi⟧ |
+| 075 | p03 | Гай | `Укпєшв Гзс.` | ⟦Silets Ben(kiv)⟧ |
 | 076 | p03 | Цяпка | `Тцзб У.` | ⟦Ruda Siletska⟧ |
-| 078 | p03 | Орлик | `Онкийд` | ⟦Mkyziv (unidentified)⟧ |
-| 079 | p04 | Сосон | `Укпєшв Гзс.` | ⟦Silets Belzkyi⟧ |
+| 078 | p03 | Орлик | `Онкнйд` | ⟦Yakymiv⟧ |
+| 079 | p04 | Сосон | `Укпєшв Гзс.` | ⟦Silets Ben(kiv)⟧ |
 | 080 | p04 | Мартин | `Тцзб У.` | ⟦Ruda Siletska⟧ |
 | 081 | p04 | Маляр | `Єспппйщпм` | ⟦Polonychna⟧ |
 | 082 | p04 | Дубовий | `Тцзб У.` | ⟦Ruda Siletska⟧ |
-| 084 | p04 | Яструб | `Єсбєрхґєфб` | ⟦Dobrotvir (probable)⟧ |
-| 085 | p04 | Лис | `Укпєшв Гзс.` | ⟦Silets Belzkyi⟧ |
+| 084 | p04 | Яструб | `Єсбсрхґсфб` | ⟦Dobrotvora (Dobrotvir)⟧ |
+| 085 | p04 | Лис | `Укпєшв Гзс.` | ⟦Silets Ben(kiv)⟧ |
 | 086 | p04 | Вільховий | `Ґзфіпй` | ⟦Vereny⟧ |
 | 088 | p04 | Степ | `Идисфкґ` | ⟦Zvertiv⟧ |
 | 090 | p04 | Сорока | `Юовцфг` | ⟦Shliakhta⟧ |
@@ -74,10 +74,10 @@ English transliteration of the 118 ciphered birthplace entries across complete p
 | 098 | p04 | Вітер | `Ґзфіпй` | ⟦Vereny⟧ |
 | 099 | p04 | Дуб | `Ґєйь Йсе.` | ⟦Volia Zhovtanetska⟧ |
 | 101 | p04 | Луг | `Изпежщб` | ⟦Zheldets⟧ |
-| 103 | p04 | Зірка | `Єсдєрхґєфб.` | ⟦Dobrotvir (probable)⟧ |
-| 106 | p04 | Лиско | `Ухфібгннґ` | ⟦Stryhaniv⟧ |
-| 107 | p04 | Каштан | `Укпєшв Гзс.` | ⟦Silets Belzkyi⟧ |
-| 108 | p04 | Арсен | `Онкийд` | ⟦Mkyziv (unidentified)⟧ |
+| 103 | p04 | Зірка | `Єсдсрхґсфб.` | ⟦Dobrotvora (Dobrotvir)⟧ |
+| 106 | p04 | Лиско | `Ухфібгннґ` | ⟦Stryhanka⟧ |
+| 107 | p04 | Каштан | `Укпєшв Гзс.` | ⟦Silets Ben(kiv)⟧ |
+| 108 | p04 | Арсен | `Онкнйд` | ⟦Yakymiv⟧ |
 | 109 | p04 | Соловій | `Нбьлї` | ⟦Liashky⟧ |
 | 110 | p04 | Залізняк | `Ийзбуйшк` | ⟦Zhydachychi⟧ |
 | 111 | p04 | Дубовий | `Ізпєпг` | ⟦Zelena⟧ |
@@ -87,7 +87,7 @@ English transliteration of the 118 ciphered birthplace entries across complete p
 | 116 | p05 | Кошовий | `Вуцбукґ` | ⟦Artasiv⟧ |
 | 117 | p05 | Зелений | `Исеузршк` | ⟦Zhovtantsi⟧ |
 | 119 | p05 | Борис | `Ггфбпк Сзфєф.` | ⟦Barani Peretoky⟧ |
-| 120 | p05 | Криця | `Уфгоїр` | ⟦Ssynin (unidentified)⟧ |
+| 120 | p05 | Криця | `Уфґоїр` | ⟦Stanyn⟧ |
 | 121 | p05 | Дон | `Аїиоїца` | ⟦Yasenytsia⟧ |
 | 122 | p05 | Хміль | `Сзяічдрфці.` | ⟦Pechykhvosty⟧ |
 | 123 | p05 | Люба — Прут | `Пгєїтшй П.` | ⟦Nahirtsi N.⟧ |
@@ -111,14 +111,14 @@ English transliteration of the 118 ciphered birthplace entries across complete p
 | 155 | p06 | Беркут | `Пзхуврїюл.` | ⟦Nestanychi⟧ |
 | 157 | p06 | Орел | `Мцоіікґ` | ⟦Kukyziv⟧ |
 | 158 | p06 | Крига | `Огпєикґ` | ⟦Malekhiv⟧ |
-| 159 | p06 | Боян | `Гєпппйшке.` | ⟦Bglonytsig (unidentified)⟧ |
+| 159 | p06 | Боян | `Гсппийпке.` | ⟦Bolozhyniv⟧ |
 | 160 | p06 | Патлач | `Іцфбґрґнл.` | ⟦Zhuravnyky⟧ |
 | 161 | p06 | Байда | `Уцщпткшб` | ⟦Sukhorichia⟧ |
 | 164 | p06 | Садовий | `Пгєїтшй П.` | ⟦Nahirtsi N.⟧ |
 | 165 | p06 | Сокіл | `Дсфрїр` | ⟦Horpyn⟧ |
-| 166 | p06 | Сірко | `Онкийд` | ⟦Mkyziv (unidentified)⟧ |
+| 166 | p06 | Сірко | `Онкнйд` | ⟦Yakymiv⟧ |
 | 167 | p06 | Лоза | `Дуґев` | ⟦Hriada⟧ |
 | 168 | p06 | Калина | `Сспппйщпг.` | ⟦Polonychna⟧ |
 | 169 | p06 | Чорний | `Пзйоврйд` | ⟦Neznaniv⟧ |
 | 170 | p06 | Лісовик | `Сспппйщпг.` | ⟦Polonychna⟧ |
-| 171 | p06 | Карась | `Єсдєрхґєфб.` | ⟦Dobrotvir (probable)⟧ |
+| 171 | p06 | Карась | `Єсдсрхґсфб.` | ⟦Dobrotvora (Dobrotvir)⟧ |

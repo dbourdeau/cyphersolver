@@ -22,4 +22,4 @@ By Lance Skarada (issue #4631, CC BY 4.0), set out again in the review. Everythi
 
 ## Back, right (image 113)
 
-*Struck out:* Клингстедт, Елиз[а]ветинская° 19. *NB:* Манди [a line of about five fractions, struck out, not read] Лахтинало, 2 л[и]н[и]я°, 9. *NB*
+*Struck out:* Клингстедт, Елиз[а]ветинская° 19. *NB:* Манди [a line of about five fractions, struck out, not read] Лахтисало, 2 лин[и]я°, 9. *NB*

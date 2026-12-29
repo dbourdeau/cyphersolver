@@ -20,7 +20,7 @@ From the cipher alone. The writer marks the end of nearly every word with a comm
 The review by the maintainers' AI agent applied the key again and got the same text. It compared the first line and a sample of the other signs with the scan on HCPortal and found no difference.
 
 ## Count
-`decode.py --check` gives 107 signs in 31 pieces between commas and spaces. *differ|ently* runs over two lines and is one word, so 30 words, all read.
+`decode.py --check` gives 107 signs in 31 pieces between commas and spaces. *differ|ently* runs over two lines and is one word, so 30 words, all read. Bryce Adams compared all nine lines with the proposed reading on the HCPortal image and found no difference (issue #4930, 29 December 2026); this was not a separate transcription.
 
 **Statistical test** (`docs/_validate.py`, `validation.tsv`, model en-modern): pass. The key scores -2.114 a letter; 200 random keys average -6.958, and the best key fitted to shuffled signs reaches -3.115.
 

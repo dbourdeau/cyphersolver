@@ -43,13 +43,13 @@ The finder took the rule from an army telegram of 2 June 1926 in the same museum
 - **83730** gives *fol*, a syllable. *Foi* stands two lines above it in the book, by the finder. "Foi morto" fits.
 - **43346** gives *espera*, and the clear word after it is *mas*. The finder reads *esperamos*.
 - **24331** gives *lido*. The finder proposes 24334 *ligado* or 24231 *junto*.
-- **81641** has no page. 81671 would give *ca*, and so *Tarouca*.
-- **"às dez três"**: ten and three, or thirteen. The finder thinks of 13 hours, or of 10 hours and Cavalry 3, which was at Estremoz. Another way is *de* for *dez*: "ligadas às de três", joined to those of [Cavalry] Three. None is proved.
+- **81641** has no page. 81671 would give *ca*, and so *Tarouca*. Only five groups that differ from 81641 in one figure have a page in the book, and *ca* is the only syllable among them that fits.
+- **"às dez três"**: ten and three, or thirteen. The finder thinks of 13 hours, or of 10 hours and Cavalry 3, which was at Estremoz. The review asked about *de* for *dez* ("ligadas às de três", joined to those of [Cavalry] Three). By the finder the book has *de* on page 66, lines 62 and 63, which gives 62532 or 62533. Four of the five figures differ from 32866, so a slip in a figure is ruled out. The group stands for *dez*. Whether 13 hours or 10 hours and Cavalry 3 is meant is not proved.
 - **"nome Tarouca ou Teixeira"**: Brice Dudout suggests a reply code, one name for yes and the other for no. Not proved.
 
 ## Transcription doubts
 
-- none marked by the contributor; the copy was made once.
+- 83730, 24331, 81641 and the clear word *mas* after 43346 - read: as copied; checked: image (looked at again by the finder on 29 December 2026, every figure is clear), decode (*fol*, *lido*, no page, and *espera* before *mas*). The slips are on the page, not in our copy.
 
 ## Prior work
 
@@ -66,4 +66,4 @@ No reading found in the museum's file or by our catalogue check of 8 December 20
 - [x] known-keys: the book is the printed one of 1890
 - [x] print: no reading found
 - [x] key-rebuild: the page rule covers the whole book
-- [x] retry: one-figure changes were tried by the finder for the groups that do not fit
+- [x] retry: one-figure changes were tried by the finder for the groups that do not fit; the finder also looked at these groups on the scan again (29 December 2026)

@@ -1049,7 +1049,37 @@
         "source": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=22",
         "notes": "By Lance Skarada with Antigravity (Gemini); all 197 groups compared with the scan by an AI agent of the review."
       }
-    }
+    },
+  {
+   "id": "6278",
+   "read": "not read",
+   "shelfmark": "CAW-WBH I.301.8.653/3, PDF p. 8, dispatch 361.",
+   "date": "1920-02-20",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "route": "Georgy Chicherin → Maxim Litvinov (Copenhagen)",
+   "language": "Russian in Latin transliteration",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "According to the contributor the text is the open letter of the Comintern to the USPD of 5 February 1920; not compared."
+   },
+   "length": {
+    "tokens": 870,
+    "distinct": 24,
+    "unit": "letters",
+    "measured": true,
+    "file": "6278/ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=8",
+    "notes": "By Lance Skarada with Antigravity (Gemini); fifteen groups corrected after the review; the whole sheet was not compared by the review. 870 cells, 84 of them without a letter."
+   }
+  }
   ],
   "system": {
     "types": [
@@ -1345,7 +1375,17 @@
       ],
       "what": "Dispatch 405 (6281) read with the order of 6276 by Lance Skarada with Antigravity (Gemini), issue #4755. Replayed here: z = 22.41 against 2,000 random orders, none as high; 78 of 146 words.",
       "result": "worked"
-    }
+    },
+  {
+   "date": "2026-12-29",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Dispatch 361 (6278) decoded with the order of 6607 by Lance Skarada with Antigravity (Gemini), issue #4757. Replayed here: z = 12.25 against 2,000 random orders, none as high; 15 words of an estimated 191 stand whole, so it is not read.",
+   "result": "partial"
+  }
   ],
   "outcome": {
     "class": "read in part",
@@ -1438,7 +1478,15 @@
         "source": "https://github.com/dbourdeau/cyphersolver/issues/4755",
         "covers": "6281",
         "note": "Transcription, alignment, reading and translation of dispatch 405 with the order of 6276, with Antigravity (Gemini); CC BY 4.0."
-      }
+      },
+   {
+    "who": "lskarada",
+    "role": "transcription",
+    "date": "2026-12-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4757",
+    "covers": "6278",
+    "note": "Transcription, alignment and provisional decode of dispatch 361 with the order of 6607, with Antigravity (Gemini); CC BY 4.0. Decoded, not read."
+   }
     ],
     "texts": [
       {
@@ -2357,7 +2405,26 @@
         "cipher_words": 146,
         "holes": 68,
         "read_share": 0.534247
-      }
+      },
+   {
+    "doc": "6278",
+    "label": "Catalogue 6278 · dispatch 361 · 1920-02-20 · Chicherin → Litvinov",
+    "state": "decoded, not read",
+    "language": "ru",
+    "clear_markup": ">",
+    "transcription": [
+     "6278/page008.txt",
+     "6278/ciphertext.txt"
+    ],
+    "decryption": "6278/decryption.txt",
+    "reading": "6278/reading_ru.md",
+    "translation": "6278/translation_en.md",
+    "summary": "Single recognisable words point to the Comintern's reply to the German Independents. The argument is conjectural.",
+    "cipher_words": 191,
+    "holes": 176,
+    "read_share": 0.078534,
+    "note": "15 words stand whole; long unread stretches count as several words (replay.py). Excluded from the reading total."
+   }
     ],
     "gaps": [
       {
@@ -2519,7 +2586,12 @@
         "item": "6281, 68 of 146 words with a corrected or supplied letter, 51 masked cells",
         "blocker": "needs-physical-access",
         "detail": "The received groups agree with the scan. Only another reception or the outgoing text can give the lost letters."
-      }
+      },
+   {
+    "item": "6278, 176 of an estimated 191 words",
+    "blocker": "workable",
+    "detail": "Two sent columns lost, one group missing, fourteen groups of the wrong length. Compare with the printed open letter to the USPD of 5 February 1920 and with dispatches 362 to 367; look for a second reception."
+   }
     ],
     "key_evidence": "For 6243 the order puts the three clauses of a 1920 English release (The Press, 23 August 1920, as shipped in parallel.tsv and not re-checked against the newspaper on 11 December 2026) in the same order in the Russian; for 6244 the order gives the first paragraph as printed from the Soviet archive in 1958. Four orders each read two telegrams weeks apart (6245/6604, 6276/6603, 6283/6219, 6246/6608). Each of the original editions beats 2,000 random keys of its width on the held-out Russian corpus model, and the first five also beat an optimised shuffle. The 6607 and 6606 orders also read their earlier transcriptions under the fitted frames. The 6607 report identifies the historical newspaper editorial. The 6607 order reads both receptions. The internal blind review found 454 of 490 comparable letters in agreement; the later alignment gives 466 of 511. The printed appeal matches the first paragraph in substance and sequence. The orders of 6244 and 6217 also read both receptions of 6282 and 6611, respectively. Each full grid with the known order scores above the same-grid random orders and all single swaps. The additions use full round trips and per-document checks. The English interview and the 1969 quotation supply external parallels. The 383 and 384 grids share kooych before the same receipt formula under different orders. Both R24 and R21 differ from every other order in this target. Both receptions of 549 use the order of 6607. DVP II documents 260 and 261 preserve the date error in their editorial notes. In 432 the known order from 6246 scores above all 300 single swaps and 2,000 shuffled orders on the full grid, including when both disputed passages are masked. In 10618 the opening of the published decree agrees at 149 of 159 comparable letters across all 26 columns. This checks the order. It supplies no evacuation wording. Standalone Copy B of 6217 (653/2 p. 130) beats 1,000 wrong width-25 orders (z = 14.1), and standalone Copy C of 9477 (653/2 p. 36) beats 1,000 wrong width-29 orders (z = 10.2). In 9491, K13_w24 from 9484 decrypts both Station 10 (z = 15.73 vs 2,000 random orders, 0/276 single swaps better) and Kraków (91.1% cell agreement across 463 overlapping cells), and the closing paragraph matches DVP II Doc. 254.",
     "parts": [

@@ -73,7 +73,7 @@ The five catalogue items have 48 of 59 code words read (81.4%). Round 33 counted
 
 ## Remaining gaps
 
-- Unglossed private addenda words (Annatestic; Hannibal, Judah, consolations, Edward, dumah) - blocker: no-key-material; the company's addenda list does not survive in the digitised collection as far as the contributors searched; the letters of 2, 7 and 11 August suggest referents (Carlin, McBride, Heyburn, the Shoshone/Summit and Miles claims) but do not gloss the words
+- Unglossed private addenda words (Annatestic; Hannibal, Judah, consolations, Edward, dumah) - blocker: no-key-material; the company's addenda list does not survive in the digitised collection as far as the contributors searched; the letters of 2, 7 and 11 August suggest referents (Carlin, McBride, Heyburn, the Shoshone/Summit and Miles claims) but do not gloss the words; the order of the list gives each a probable value (`KEY.md`, section 4)
 - Code words one or two letters off the codebook (supiness, hauteuer, despasajas) - blocker: workable; holes by the read bar unless a period source gives the word at that position (as bunkerhill93 does for Naimonetes and bunkerhill284 for erkundigem)
 - 5470 at 10 of 18 (55.6%), under the 60% floor of the open-avenues tier - blocker: no-key-material for its seven addenda words; workable for hauteuer
 - Forms, glosses, clear letters and codebook pages against the images, from this repository - blocker: workable; minimumnz compared the August wires, bunkerhill93, the cited letters and the five disputed printed forms (11 Dec 2026), but objects.lib.uidaho.edu and the Internet Archive's data servers are still refused by this session's network proxy, so no image was seen at integration (bunkerhill94 p. 1 was opened at objects.lib.uidaho.edu by plain curl on 11 Dec 2026, review of PR #1841: the host answers now)
@@ -84,7 +84,7 @@ The five catalogue items have 48 of 59 code words read (81.4%). Round 33 counted
 - [x] clear-pages: the clear follow-up letters 94, 255, 268, 284 used; the decoding sheet bunkerhill93 and the letters 80, 81, 106 added by minimumnz (11 Dec 2026)
 - [x] known-keys: McNeill's Code (1895) identified and applied
 - [ ] print: other editions and supplements of McNeill's not compared (the five disputed printed forms were checked in the 1895 New York issue by minimumnz, 11 Dec 2026)
-- [ ] key-rebuild: the addenda words could be narrowed from further glossed items of MG 367
+- [x] key-rebuild: the addenda words placed by the alphabetical order of the glossed ones (29 Dec 2026, issue #4915): probable values, not glosses
 - [ ] retry: after the image check
 
 ## Round 36 (10 Dec 2026): August witnesses (PR #1777, issue #1775, minimumnz with OpenAI Codex)
@@ -105,3 +105,12 @@ The five catalogue items have 48 of 59 code words read (81.4%). Round 33 counted
   pages) - objects.lib.uidaho.edu and the archive.org data servers are refused by this session's network proxy.
 - Outcome unchanged: in progress. The total passes 80%, but the open-avenues tier needs every counted document at 60%
   or more, and 5470 stands at 55.6%; the four other telegrams are read by the bar (three under the short-text floor).
+
+## Order of the private list (29 Dec 2026, issue #4915, Vincent Johansson with Google Gemini)
+
+- New: the 13 names glossed after 18 May 1899 follow the alphabet in step with their code words, so the list had two alphabetical columns. This gives a
+  probable value for all six private words without a gloss, among them Judah = Summit, apart from Hannibal = Shoshone (`KEY.md`, section 4).
+- Checked on the images at review: bunkerhill14 (Hodius, Hubert), 79 (Lindley), 97, 122 (Justin, Debir), 134, 255 ("to replace the list you now have"), 270 (Frank, Edna, Borith).
+  Taken from the folder or the issue: bunkerhill13, 92, 267, 282.
+- The count stays 48 of 59 (81.4%) and 5470 stays at 10 of 18: the six values are inferred, not glossed. If they counted, the total would be 56 of 59 and 5470 17 of 18.
+- The contributor also reports the 43 McNeill entries read on the page images of the 1895 New York issue, all as in `key.tsv`. Not repeated here.

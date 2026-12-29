@@ -3,7 +3,9 @@
   docs/atlas/<slug>.json   what the panel shows for one write-up: its cipher snip with the credit, the cipher system,
                            and per document the summary and an excerpt of the English text. Fetched when a letter opens.
   docs/atlas-open.json     the open catalogue letters that can be placed on the map, for the unread layer.
-  docs/atlas_stories.json  hand-written chapters; check_stories() refuses a chapter pointing at a letter not on the map.
+  docs/atlas_stories.json  hand-written chapters; check_stories() refuses a chapter pointing at a letter not on the map. A
+                           chapter with "steps" is told one letter at a time; each step's quote and cipher groups name the
+                           target file they come from, and step_problems() compares them with it (tests/test_atlas_stories.py).
   docs/atlas_people.json   hand-written: the people of a letter that differ from its write-up's. apply_people() copies
                            them into atlas.json as the letter's "who"; a write-up's people otherwise stand for all its letters.
 
@@ -184,14 +186,56 @@ def apply_people():
     return len(done)
 
 
+def squash(s):
+    """Text for comparing a quotation with its source: no emphasis or cipher marks, no brackets round letters mended inside
+    a word (doubts such as [?word] stay), one kind of quote mark, small letters, single spaces."""
+    s = re.sub(r'[*_`{}⟨⟩]', '', s).translate(str.maketrans('‘’“”', '\'\'""'))
+    s = re.sub(r'(?<=\w)\[(\w+)\]|\[(\w+)\](?=\w)', lambda m: m[1] or m[2], s)
+    return re.sub(r'\s+', ' ', s).strip().lower()
+
+
+def step_problems(stories):
+    """What is wrong with the chapters told in steps: a quotation or cipher group that is not in the file it names, a text
+    no reader has passed or that is withheld, a missing image, or a place the map does not know."""
+    at = json.loads((HERE / 'atlas.json').read_text(encoding='utf-8'))
+    folders = {}
+    for f in (ROOT / 'targets').iterdir(): folders[f.name.replace('_', '-')] = f
+    out = []
+    for s in stories:
+        for x in [s] + s.get('steps', []):
+            out += [f"{s['id']}: {m} is not a place on the map" for m in x.get('marks', []) if m not in at['places']]
+        for n, x in enumerate(s.get('steps', []), 1):
+            where = f"{s['id']} step {n}"
+            folder = folders.get(x['slug'])
+            if not folder: out.append(f"{where}: no target folder {x['slug']}"); continue
+            src = folder / x['src']
+            have = squash(src.read_text(encoding='utf-8')) if src.is_file() else ''
+            out += [f"{where}: {x['src']} does not say \"{q}\"" for q in squash(x['quote']).split(' … ') if q not in have]
+            o = json.loads((folder / 'profile.json').read_text(encoding='utf-8')).get('outcome') or {}
+            if o.get('texts_withheld'): out.append(f'{where}: the texts of this target are withheld')
+            texts = o.get('texts') or []
+            mine = [t for t in texts if x['src'] in map(str, TX.listify(t.get('translation')) + TX.listify(t.get('reading')))] or \
+                   [t for t in texts if x['doc'] in map(str, TX.listify(t.get('doc')))]
+            if not any(TX.entry_state(t) in TX.READING and (t.get('reading_review') or TX.audit_review(folder, t)).get('grade') in ('A', 'B') for t in mine):
+                out.append(f'{where}: no reader has passed this text (grade A or B)')
+            if x.get('img') and not (HERE / x['img']['src']).is_file(): out.append(f"{where}: no image {x['img']['src']}")
+            if x.get('cipher'):
+                c = folder / x['cipher']['src']
+                if not c.is_file() or squash(x['cipher']['text']) not in squash(c.read_text(encoding='utf-8', errors='replace')):
+                    out.append(f"{where}: the cipher groups are not in {x['cipher']['src']}")
+            if not x.get('img') and not x.get('cipher') and not x.get('none'): out.append(f'{where}: no cipher to show, and no word on why')
+    return out
+
+
 def check_stories():
     """Every letter a chapter spotlights has to be on the map, or the chapter would open nothing."""
     p = HERE / 'atlas_stories.json'
     if not p.exists(): return 0
     stories = json.loads(p.read_text(encoding='utf-8'))
     on_map = {(l['slug'], l['doc']) for l in json.loads((HERE / 'atlas.json').read_text(encoding='utf-8'))['letters']}
-    bad = [f"{s['id']}: {x['slug']} {x['doc']}" for s in stories for x in s.get('letters', []) if (x['slug'], x['doc']) not in on_map]
+    bad = [f"{s['id']}: {x['slug']} {x['doc']}" for s in stories for x in s.get('letters', []) + s.get('steps', []) if (x['slug'], x['doc']) not in on_map]
     if bad: raise SystemExit('docs/atlas_stories.json points at letters not on the map:\n  ' + '\n  '.join(bad))
+    for p in step_problems(stories): print('WARNING atlas_stories.json', p)   # the test fails on these; a rebuild does not
     return len(stories)
 
 

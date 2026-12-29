@@ -172,6 +172,40 @@
     "image_quality": "good",
     "notes": "Two blind copies by separate readers, without the key; where they differ both shapes are given. The 33 line starts of scan 402 left, cut by the first crops, were re-copied by both readers."
    }
+  },
+  {
+   "id": "haga-1632jan",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (Staten-Generaal), inv. 6901, scans 511 right, 512",
+   "date": "undated; probably January 1632 (bound with Haga's letters of 17 January 1632)",
+   "year": 1632,
+   "country": "Ottoman Empire",
+   "route": "Constantinople -> The Hague",
+   "places": {
+    "from": "Constantinople",
+    "to": "The Hague"
+   },
+   "language": "Latin",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ],
+    "source": "Another copy of the same articles, in another cipher with Camerarius's decipherment of the time: Munich, Clm 10401 no. 139 (targets/rakoczi1632, rakoczi1632b).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 2125,
+    "unit": "symbols",
+    "measured": false,
+    "file": "1632jan_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans (open on the archive's website)",
+    "image_quality": "good",
+    "notes": "Two copies by AI agents (minimumnz, issue #4929); all signs compared with the scan by an AI reviewer, 29 Dec 2026, seven changed."
+   }
   }
  ],
  "system": {
@@ -284,10 +318,25 @@
    "kind": "verification",
    "what": "Andrew Beling, with AI agents: every count redone by a separate agent from the copies and the images; its corrections taken (7 May 1635 lowered from 83 to 81 of 87 before the codes were settled).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "minimumnz, with AI agents (issue #4929): the undated Memoriale of inv. 6901 found, copied twice and read with this key and four additions found in the leaf; recognised as a second copy of Clm 10401 no. 139.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Review of issue #4929 (AI agent): decryption reproduced, all signs compared with the scan (seven changed), words counted: 295 of 324.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
   "method": "read with known key",
   "method_basis": "Haga's own key of 1620, DECODE R2118, gives about 80% of the signs of the four passages (1482 of 1847). The rest was added from the clerks' decipherments of the time of other letters (5 Feb 1634, 10 Dec 1633, 1 Feb and 8 Mar 1633, a gloss of 15 Mar 1634); none of the four passages counted has a decipherment of the time that was used. The short glossed passages of 3 Apr 1635 were read with the key; the glosses were not used.",
@@ -299,7 +348,7 @@
   "fraction_read": 0.985,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "count.py: 406 of 412 cipher words in the four 1635 passages (310 image-only); the test letter of 10 Dec 1633: 375 of 390 (308 image-only). Without the two words of 7 Mar 1635 whose sign is corrected from the duplicate: 404 of 412.",
+  "fraction_read_source": "count.py: 406 of 412 cipher words in the four 1635 passages (310 image-only); the test letter of 10 Dec 1633: 375 of 390 (308 image-only). Without the two words of 7 Mar 1635 whose sign is corrected from the duplicate: 404 of 412. The Memoriale of January 1632 is counted apart: 295 of 324 (decode_1632jan.py --count).",
   "codes_open": {
    "open": 3,
    "total": 14,
@@ -346,6 +395,13 @@
     "role": "new cipher with solution",
     "date": "2026-12-26",
     "note": "Andrew Beling, with AI agents: the dispatches placed, the key extended and tested blind, the four passages copied, read and translated"
+   },
+   {
+    "who": "minimumnz",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "note": "With AI agents: the Memoriale of January 1632 (inv. 6901) found, copied, read and translated, and the evidence for its date (issue #4929, CC BY 4.0)",
+    "covers": "the Memoriale of January 1632"
    }
   ],
   "gaps": [
@@ -368,16 +424,28 @@
     "item": "10 Dec 1633: 3 unkeyed or creased signs and 4 slips of the writer",
     "blocker": "illegible",
     "detail": "bouen is under a crease; the slips are plain on the image."
+   },
+   {
+    "item": "Memoriale (January 1632): 29 cipher words with a slip on the sheet",
+    "blocker": "open-codes",
+    "detail": "The signs do not give the word meant; no second copy in this alphabet is known."
    }
   ],
   "key_file": [
    "key.tsv",
-   "codes.tsv"
+   "codes.tsv",
+   "1632jan_key_additions.tsv"
   ],
   "texts": [
    {
     "doc": "haga-1635feb09",
-    "reading_review": {"grade": "A", "by": "PR review of #4220 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, the holes scattered and marked. 70 of 72 cipher words are read; where a sign could have two shapes the sense chose between them, and doubts.tsv lists each place. First cipher lines compared with the scan (inv. 6902 scan 537 left): they agree. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4220 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, the holes scattered and marked. 70 of 72 cipher words are read; where a sign could have two shapes the sense chose between them, and doubts.tsv lists each place. First cipher lines compared with the scan (inv. 6902 scan 537 left): they agree. No person has checked the signs."
+    },
     "label": "C. Haga to the States General, 9 February 1635 (cipher paragraph of the duplicate)",
     "transcription": "1635feb09_transcription.txt",
     "decryption": "1635feb09_decryption.txt",
@@ -394,7 +462,13 @@
    },
    {
     "doc": "haga-1635mar07",
-    "reading_review": {"grade": "A", "by": "PR review of #4220 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, the holes scattered and marked. 134 of 134 cipher words are read; where a sign could have two shapes the sense chose between them, and doubts.tsv lists each place. First cipher line compared with the scan (inv. 6902 scan 535 right): it agrees. Two slips are corrected from Haga's own duplicate. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4220 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, the holes scattered and marked. 134 of 134 cipher words are read; where a sign could have two shapes the sense chose between them, and doubts.tsv lists each place. First cipher line compared with the scan (inv. 6902 scan 535 right): it agrees. Two slips are corrected from Haga's own duplicate. No person has checked the signs."
+    },
     "label": "C. Haga to the States General, 7 March 1635",
     "transcription": "1635mar07_transcription.txt",
     "decryption": "1635mar07_decryption.txt",
@@ -411,7 +485,13 @@
    },
    {
     "doc": "haga-1635apr03",
-    "reading_review": {"grade": "A", "by": "PR review of #4220 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, the holes scattered and marked. 118 of 119 cipher words are read; where a sign could have two shapes the sense chose between them, and doubts.tsv lists each place. Not compared with the scan in this review. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4220 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, the holes scattered and marked. 118 of 119 cipher words are read; where a sign could have two shapes the sense chose between them, and doubts.tsv lists each place. Not compared with the scan in this review. No person has checked the signs."
+    },
     "label": "C. Haga to the States General, 3 April 1635",
     "transcription": "1635apr03_transcription.txt",
     "decryption": "1635apr03_decryption.txt",
@@ -428,7 +508,13 @@
    },
    {
     "doc": "haga-1635may07",
-    "reading_review": {"grade": "A", "by": "PR review of #4220 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, the holes scattered and marked. 84 of 87 cipher words are read; where a sign could have two shapes the sense chose between them, and doubts.tsv lists each place. Not compared with the scan in this review. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4220 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, the holes scattered and marked. 84 of 87 cipher words are read; where a sign could have two shapes the sense chose between them, and doubts.tsv lists each place. Not compared with the scan in this review. No person has checked the signs."
+    },
     "label": "C. Haga to the States General, 7 May 1635 (duplicate)",
     "transcription": "1635may07_transcription.txt",
     "decryption": "1635may07_decryption.txt",
@@ -445,7 +531,13 @@
    },
    {
     "doc": "haga-1633dec10",
-    "reading_review": {"grade": "B", "by": "PR review of #4220 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, the holes scattered and marked. 375 of 390 cipher words are read; where a sign could have two shapes the sense chose between them, and doubts.tsv lists each place. Deciphered at the time; it was the test of the key. Not compared with the scan in this review. No person has checked the signs."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4220 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, the holes scattered and marked. 375 of 390 cipher words are read; where a sign could have two shapes the sense chose between them, and doubts.tsv lists each place. Deciphered at the time; it was the test of the key. Not compared with the scan in this review. No person has checked the signs."
+    },
     "label": "C. Haga to the States General, 10 December 1633 (the blind test)",
     "transcription": "1633dec10_transcription.txt",
     "decryption": "1633dec10_decryption.txt",
@@ -459,6 +551,29 @@
     "cipher_markup": "⟦⟧",
     "summary": "Abaza Pasha before Kamianets; Murad IV's treasure and copper coin; the captured Capuchins; the grain trade; the Transylvanian embassy.",
     "note": "Deciphered at the time (clerks' clear leaf, scans 404-405). Decoded blind with the frozen key as its test."
+   },
+   {
+    "doc": "haga-1632jan",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4929 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Connected Latin in ten articles, the 29 marked words scattered. All signs compared with the scan (inv. 6901, scans 511-512). No person has checked them."
+    },
+    "label": "Memoriale: the terms of George I Rákóczi, undated, January 1632 (Hague copy)",
+    "transcription": "1632jan_transcription.txt",
+    "decryption": "1632jan_decryption.txt",
+    "reading": "1632jan_reading.md",
+    "translation": "1632jan_translation.md",
+    "language": "la",
+    "state": "read in part",
+    "read_share": 0.91,
+    "cipher_words": 324,
+    "holes": 29,
+    "cipher_markup": "⟦⟧",
+    "summary": "The Prince of Transylvania's ten conditions for joining the war against the Emperor: 500,000 florins a year, 16,000 foot and 4,000 horse, no separate peace, and Hungary for himself.",
+    "note": "The same articles as Munich, Clm 10401 no. 139, which was deciphered at the time."
    }
   ]
  }

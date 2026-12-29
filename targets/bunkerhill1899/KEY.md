@@ -37,3 +37,36 @@ Under Cyphersolver's 19 November rule, private addenda codewords without an expl
 
 - `#5468`: `Annatestic` (unidentified person, 1×).
 - `#5470`: `Hannibal`, `Judah`, `consolations` (2×), `Edward`, `dumah` (2×). Burbidge's same-day clear letter from Hotel Spokane (`bunkerhill94`, 7 August 1899) narrates the exact same General Land Office dispute and shows the historical referents (`Hannibal Judah` ↔ the *Shoshone* protest, `consolations` ↔ *W. B. Heyburn*, `Edward` ↔ the *Miles/Maclellan* patent application, `dumah` ↔ *J. R. McBride*), but because no explicit codeword-to-name gloss survives on a scanned MG 367 sheet, all 7 tokens remain strictly counted as holes.
+
+## 4. Order of the private list after 18 May 1899 (proposed values, not in `key.tsv`)
+
+Burbidge sent "new code additions to replace the list you now have" on 18 May 1899 (`bunkerhill255`). Vincent Johansson (issue #4915) saw that the 13 names glossed
+after that date stand in the same alphabetical order as their code words. The words without a gloss can then be placed between them:
+
+| Code word | Name | Evidence |
+|---|---|---|
+| `Abash` | Beale | gloss, bunkerhill92 |
+| `Albert` | Boise City | gloss, bunkerhill267 |
+| `Alexander` | F. W. Bradley | gloss, bunkerhill282 |
+| `Annatestic` | Mike Carlin | proposed |
+| `Balac` | Empire State-Idaho M. & D. Co. | gloss, bunkerhill13 |
+| `Borith` | Frisco Mine | gloss, bunkerhill270 |
+| `Caleb` | Governor of Idaho | gloss, bunkerhill267 |
+| `Consolations` | W. B. Heyburn | proposed |
+| `Debir` | Last Chance Mining Co. | gloss, bunkerhill122 |
+| `Dimond` | Curtis H. Lindley | gloss, bunkerhill79 |
+| `Dumah` | J. R. McBride | proposed |
+| `Edna` | Jos. MacDonald | gloss, bunkerhill270 |
+| `Edward` | Miles claims | proposed |
+| `Frank` | P. D. (Pinkerton Detective) | gloss, bunkerhill267, 270 |
+| `Hannibal` | Shoshone claim | proposed |
+| `Hodius` | M. Sinclair | gloss, bunkerhill14 |
+| `Hubert` | Spokane | gloss, bunkerhill14 |
+| `Judah` | Summit claim | proposed |
+| `Justin` | Chas. Sweeny | gloss, bunkerhill122 |
+
+- The order excludes the reverse of `Hannibal` = Shoshone and `Judah` = Summit: Judah must come after Spokane and before Sweeny, Hannibal after P. D. and before Sinclair.
+- Of the names in the August letters, only Heyburn fits `Consolations` and only McBride fits `Dumah`. `Edward` fits Miles, but also Maclellan.
+- `Annatestic` = Carlin fits, and rests on the letters of July and August.
+- `Diamond` = D. O. Mills (14 April 1899, `bunkerhill134`) and `Auranus` (20 April 1899, `bunkerhill200`) belong to the older list; Diamond would break the order. `Bedaiah` is a phrase, on an undated sheet.
+- These six values are inferences from order and context. No paper of the time writes them beside the code word, so the seven places in 5470 and the one in 5468 stay holes.

@@ -1,0 +1,162 @@
+{
+ "schema_version": 1,
+ "target": "uiyeoldan1926",
+ "title": "A cipher letter on the Uiyeoldan, 30 May 1926 (Korean letters as fractions)",
+ "documents": [
+  {
+   "id": "1926-05-30",
+   "read": "read",
+   "shelfmark": "NIKH, haf_121_1440, Uiyeoldan file of the Japanese Foreign Ministry, leaf 2",
+   "date": "30 May 1926",
+   "year": 1926,
+   "country": "Korea",
+   "language": "Korean",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ]
+   },
+   "length": {
+    "tokens": 50,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://db.history.go.kr/id/haf_121_1440",
+    "image_quality": "good",
+    "notes": "Contributor's agent; all groups compared with the colour image by an AI agent, one corrected (6/3). No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polygraphic"
+  ],
+  "summary": "Each Korean syllable is written as vowel number / consonant number × final consonant number, in alphabetical order.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 41,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "during attempt",
+   "used": true,
+   "where": "Japanese translation of the time in the same file (leaf 3); no key there."
+  },
+  "attack": "known plaintext",
+  "inputs": [
+   "images",
+   "transcription",
+   "known plaintext"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "crib",
+   "what": "The Japanese translation gives the content; letters numbered in the usual order.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis",
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Groups compared with the image: 6/3 for 5/9; 18 of 19 words.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Rebuilt from the message with the Japanese translation of 1926 in the same file.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.9474,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "18 of 19 cipher words in the counted texts (words listed in reading.md, holes in NOTES.md).",
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "Letters numbered in alphabetical order; the text agrees with a translation of the time."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4917",
+    "note": "Key, transcription, reading and translation, with Antigravity (Gemini); CC BY 4.0 (issue #4917)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "가가지고",
+    "blocker": "illegible",
+    "detail": "one figure too many on the sheet"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1926-05-30",
+    "label": "30 May 1926",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "ko",
+    "cipher_words": 19,
+    "holes": 1,
+    "read_share": 0.9474,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4917 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Two complete Korean sentences that agree with the Japanese translation of 1926."
+    },
+    "summary": "Kim Wŏn-bong and his party have bombs and plan a great disturbance at the royal funeral; they enter Korea about 2 June."
+   }
+  ],
+  "first_break": false
+ }
+}
