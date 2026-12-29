@@ -6,8 +6,9 @@
 <title>Top 25 unsolved ciphers</title>
 <meta name="description" content="The top 25 unsolved ciphers: real ciphers with no accepted reading, ranked, from Kryptos K4 to the Shugborough inscription, each tagged with the reason it holds out and where it stands on 5 November&hellip;" data-full="The top 25 unsolved ciphers: real ciphers with no accepted reading, ranked, from Kryptos K4 to the Shugborough inscription, each tagged with the reason it holds out and where it stands on 5 November 2026. Lost scripts are left out.">
 <link rel="stylesheet" href="style.css?v=9e65eb37">
+<link rel="stylesheet" href="pg-top25.css?v=347034ed">
 <meta name="date" content="2026-11-05">
-<meta name="last-modified" content="2026-11-05">
+<meta name="last-modified" content="2026-12-28">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -19,11 +20,11 @@
 <meta property="og:url" content="https://cyphersolver.com/top25.html">
 <meta property="og:title" content="Top 25 unsolved ciphers">
 <meta property="og:description" content="The top 25 unsolved ciphers: real ciphers with no accepted reading, ranked, from Kryptos K4 to the Shugborough inscription, each tagged with the reason it holds out and where it stands on 5 November&hellip;">
-<meta property="og:image" content="https://cyphersolver.com/hero_poster.png">
+<meta property="og:image" content="https://cyphersolver.com/top25_kryptos.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <!-- social:end -->
 </head>
-<body id="top">
+<body id="top" class="pg-top25">
 <header class="nav"><a class="skip" href="#content">Skip to content</a><div class="in">
   <a class="brand" href="index.html"><span class="glyph">972</span><span>Cyphersolver</span></a>
   <button class="navtoggle" type="button" aria-expanded="false" aria-controls="sitemenu"><span></span><span></span><span></span><i>Menu</i></button>
@@ -56,15 +57,15 @@
 
 
 <section class="hero">
-  <div class="cipherstrip" translate="no">97 characters &middot; 1,188 glyphs &middot; 520 numbers<br>87 symbols &middot; 392 digits &middot; 135 letters<br>twenty-five ciphers, none with an accepted reading</div>
+  <div class="t25-cover"><img src="top25_kryptos_hero.webp" width="1920" height="1032" decoding="async" alt=""></div>
   <p class="kicker">A survey &middot; November 2026</p>
   <h1 data-term-ok>Top 25 unsolved ciphers</h1>
   <p class="sub">Real ciphers with ciphertext in hand and no accepted reading, ranked, from Kryptos K4 to a ten-letter inscription, each tagged with the reason it holds out. Lost scripts are left out.</p>
-  <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-11-05">5 November 2026</time> &middot; every entry checked against the repository notes and the open web on 5 November 2026</p>
+  <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-11-05">5 November 2026</time> &middot; updated <time datetime="2026-12-28">28 December 2026</time> &middot; every entry checked against the repository notes and the open web on 5 November 2026</p>
 </section>
 
 <main>
-<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#how">How it was ranked</a><a href="#list">The list</a><a href="#left-out">Left out</a><a href="#watch">Claims to watch</a><a href="#sources">Sources</a></nav>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#list">The list</a><a href="#how">How it was ranked</a><a href="#left-out">Left out</a><a href="#watch">Claims to watch</a><a href="#sources">Sources</a></nav>
 <div class="callout" data-term-ok>
 <strong>The short version.</strong> Nothing on this list has an accepted reading. Five entries are genuinely open: a workable amount of
 ciphertext and a method that could still be recovered. Five more need a source nobody has: a transcription, a codebook, a
@@ -73,11 +74,204 @@ Two probably hold no message, one is unbreakable without its key material, and t
 difficulty: ranked by tractability, Debosnys, Kaliningrad and the diplomatic codes of 1917&ndash;21 would come first.
 </div>
 
-<h2 id="how"><span class="num">01</span> How it was ranked</h2>
+<h2 id="list"><span class="num">01</span> The list</h2>
+<p class="t25-lede" data-term-ok>Every ciphertext, up close. Pick one, or keep only the ciphers that hold out for the same reason.</p>
+<fieldset class="t25-filter"><legend>Why it holds out</legend>
+<label><input type="radio" name="why" id="f-all" checked><span>All <i>25</i></span></label>
+<label><input type="radio" name="why" id="f-open"><span>Open <i>5</i></span></label>
+<label><input type="radio" name="why" id="f-source"><span>Needs a source <i>5</i></span></label>
+<label><input type="radio" name="why" id="f-short"><span>Unprovable <i>9</i></span></label>
+<label><input type="radio" name="why" id="f-fake"><span>Probably no message <i>2</i></span></label>
+<label><input type="radio" name="why" id="f-otp"><span>Unbreakable <i>1</i></span></label>
+<label><input type="radio" name="why" id="f-undecided"><span>Undecided <i>3</i></span></label>
+</fieldset>
+<ol class="t25-wall" data-term-ok>
+<li data-why="open"><a href="#kryptos"><img src="top25/w01.webp" width="420" height="420" decoding="async" alt="" loading="eager"><span class="lb"><b>1</b>Kryptos K4</span></a></li>
+<li data-why="fake"><a href="#beale"><img src="top25/w02.webp" width="420" height="420" decoding="async" alt="" loading="eager"><span class="lb"><b>2</b>Beale papers</span></a></li>
+<li data-why="undecided"><a href="#voynich-ms"><img src="top25/w03.webp" width="420" height="420" decoding="async" alt="" loading="eager"><span class="lb"><b>3</b>Voynich manuscript</span></a></li>
+<li data-why="open"><a href="#cicada"><img src="top25/w04.webp" width="420" height="420" decoding="async" alt="" loading="eager"><span class="lb"><b>4</b>Liber Primus</span></a></li>
+<li data-why="open"><a href="#debosnys-cryptograms"><img src="top25/w05.webp" width="420" height="420" decoding="async" alt="" loading="eager"><span class="lb"><b>5</b>Debosnys</span></a></li>
+<li data-why="source"><a href="#kaliningrad"><img src="top25/w06.webp" width="420" height="420" decoding="async" alt="" loading="eager"><span class="lb"><b>6</b>Kaliningrad bottle</span></a></li>
+<li data-why="fake"><a href="#dagapeyeff"><span class="tx t7" translate="no">75628 28591 62916 48164 91748 58464 74748 28483 81638 18174 <br>74826 26475 83828 49175 74658 37575 75936 36565 81638 17585 <br>75756 46282 92857 46382 75748 38165 81848 56485 64858 56382 <br>72628 36281 81728 16463 75828 16483 63828 58163 63630 47481 <br>91918 46385 84656 48565 62946 26285 91859 17491 72756 46575 <br>71658 36264 74818 28462 82649 18193 65626 48484 91838 57491 <br>81657 27483 83858 28364 62726 26562 83759 27263 82827 27283 <br>82858 47582 81837 28462 82837 58164 75748 58162 92000</span><span class="lb"><b>7</b>D&rsquo;Agapeyeff</span></a></li>
+<li data-why="short"><a href="#dorabella-cipher"><img src="top25/w08.webp" width="420" height="420" decoding="async" alt="" loading="eager"><span class="lb"><b>8</b>Dorabella</span></a></li>
+<li data-why="short"><a href="#scorpion-letters"><img src="top25/w09.webp" width="420" height="420" decoding="async" alt="" loading="eager"><span class="lb"><b>9</b>Scorpion letters</span></a></li>
+<li data-why="source"><a href="#koehler"><span class="tx t10" translate="no">ybtat mqfvo dvbis prito kecqg kokik kyiwm zuarj alyia qtxvi vxzya szgou skiqn rbqjq mogex ezdnf vusda zurop ixklo cmnbl grdhz swmch kupef pzlej hbord wkkhu vthjk sfwda jepmu izvig kzlau rdrxx mdecs spozv eeeod dlmdz nqmia pidwg xdcyy mvkso hmmii impwq nkipa mljvm sqsbb glevn sktlq tn</span><span class="lb"><b>10</b>Koehler</span></a></li>
+<li data-why="otp"><a href="#pigeon"><span class="tx t11" translate="no">AOAKN HVPKD FNFJU YIDDC <br>RQXSR DJHFP GOVFN MIAPX <br>PABUZ WYYNP CMPNW HJRZH <br>NLXKG MEMKK ONOIB AKEEQ <br>UAOTA RBQRH DJOFM TPZEH <br>LKXGH RGGHT JRZCQ FNKTQ <br>KLDTS GQIRU AOAKN 27 1525/6</span><span class="lb"><b>11</b>Pigeon message</span></a></li>
+<li data-why="undecided"><a href="#distich"><img src="top25/w12.webp" width="420" height="420" decoding="async" alt="" loading="lazy"><span class="lb"><b>12</b>Cyphral Distich</span></a></li>
+<li data-why="short"><a href="#zodiac"><img src="top25/w13.webp" width="420" height="420" decoding="async" alt="" loading="lazy"><span class="lb"><b>13</b>Zodiac Z13, Z32</span></a></li>
+<li data-why="short"><a href="#somerton"><img src="top25/w14.webp" width="420" height="420" decoding="async" alt="" loading="lazy"><span class="lb"><b>14</b>Somerton Man</span></a></li>
+<li data-why="source"><a href="#stockholm"><img src="top25/w15.webp" width="420" height="420" decoding="async" alt="" loading="lazy"><span class="lb"><b>15</b>Stockholm 1918</span></a></li>
+<li data-why="source"><a href="#bernstorff"><img src="top25/w16.webp" width="420" height="420" decoding="async" alt="" loading="lazy"><span class="lb"><b>16</b>Bernstorff</span></a></li>
+<li data-why="source"><a href="#kopp"><img src="top25/w17.webp" width="420" height="420" decoding="async" alt="" loading="lazy"><span class="lb"><b>17</b>Kopp and Chicherin</span></a></li>
+<li data-why="open"><a href="#dct-reloaded"><span class="tx t18" translate="no">NNAFTEUEREAFSITAAIEHNSBNEODFIIAHENSNRERRLDEOFULZNASYHRSELNEWEENSNDERRTEIOSORNOELOOHLQPSSKWITRACIWOITEEEOTTWNOIBETLORLTYPLIHOOWMWLNRSBEEOILEESRKOENELTOELWETNTECAABCIIGENNYAEBEWTHLBREHBATIGEONCNITOCICPNKENHTWATGBHMSITSHROELHKRADNRTHEYNTRFOTONOOTYREOCREGCUNRLNGORREFLHTTBRWIEDPEORHNLCWAAMHLISWLVEIDSEGIEALBESEMYAOAAHARERNNNIEHANSYWSRTTBRIELDESTCTNLWVRHDNANIFSEHDRNVSHUIULIUWBLETARBNNIOFWDTHOCIEHTHHETHODNROLSIIIBIHPAATBWNUETIWNYHNSIESHRRCITPHHAELRWYTDEREBNISOINIEPNRTHWATIFGACCFHWPSAUDRXARLYOUEUBBIGFETLDGRADCENNSMEOIHGENHNOELHORASLHTADEEORDSEIEHWONTHEFTALIGWBKTOKLERDWORPNAENSEPWEEEELIIMTEESTIOISATAVACHHVOEESLNOHSR</span><span class="lb"><b>18</b>DCT Reloaded</span></a></li>
+<li data-why="open"><a href="#asac"><span class="tx t19" translate="no">92307 03547 25197 72131 90396 03225 03700 45205 57891 10878 <br>52151 20185 23435 90162 23315 35990 61615 86504 52471 28933 <br>41920 37291 11622 34248 74768 92615 68630 86664 15502 09580 <br>46086 14440 34380 42179 92908 19752 77431 59701 40775 86771 <br>52732 69029 89850 07894 69019 85685 75744 66145 52612 32541 <br>20596 43867 33865 79077 72174 28182 36557 12485 34240 90694 <br>37650 92543 53592 77170 27646 29530 19390 00396 46093 98751 <br>92790 30836 87991 58531 38196 19923 39000 43961 63384 66094 <br>15517 98829 96865 78395 19296 80018 82098 85193 03411 82473 <br>71688 87576 81543 42266 78004 11324 57721 26576 68536 38106 <br>15086 65530 55498 20104 33856 75771 89875 22399 93430 73858</span><span class="lb"><b>19</b>ASAC, Part 4</span></a></li>
+<li data-why="undecided"><a href="#mccormick"><img src="top25/w20.webp" width="420" height="420" decoding="async" alt="" loading="lazy"><span class="lb"><b>20</b>McCormick notes</span></a></li>
+<li data-why="short"><a href="#moustier"><span class="tx t21" translate="no">L F E G K R V Q <br>Y P Z H N R L B D <br>M F ^ N V D [ <br>N ^ P V J H M ^ <br>L F N ^ [ B K P <br> <br>N C L X B P D W <br>R N [ C H Z R P <br>M D X R ^ P L N <br>H F ^ L D N X W <br>E N L V N D ^ P N</span><span class="lb"><b>21</b>Moustier altars</span></a></li>
+<li data-why="short"><a href="#lima"><img src="top25/w22.webp" width="420" height="420" decoding="async" alt="" loading="lazy"><span class="lb"><b>22</b>Lima, Ohio</span></a></li>
+<li data-why="short"><a href="#copenhagen-note"><img src="top25/w23.webp" width="420" height="420" decoding="async" alt="" loading="lazy"><span class="lb"><b>23</b>Copenhagen</span></a></li>
+<li data-why="short"><a href="#rubin"><img src="top25/w24.webp" width="420" height="420" decoding="async" alt="" loading="lazy"><span class="lb"><b>24</b>Rubin</span></a></li>
+<li data-why="short"><a href="#shugborough"><img src="top25/w25.webp" width="420" height="420" decoding="async" alt="" loading="lazy"><span class="lb"><b>25</b>Shugborough</span></a></li>
+</ol>
+
+<p class="t25-lede" data-term-ok>Where each one stands, as checked on 5 November 2026.</p>
+<div class="t25-list">
+<article class="t25 wide" id="kryptos" data-why="open" data-term-ok>
+<header><span class="n" aria-hidden="true">1</span><div><h3>Kryptos K4</h3>
+<p class="where">CIA, Langley, 1990 &middot; 97 characters</p><span class="why w-open">open</span></div></header>
+<div class="media"><figure class="t25-fig " data-credit="Photograph by Carol M. Highsmith, Library of Congress, Prints and Photographs Division, LCCN 2011631531, no known restrictions; cropped"><img src="top25_kryptos.jpg" width="1095" height="462" decoding="async" alt="Copper screen pierced with rows of capital letters, seen from behind so that they run backwards; the last rows begin UOXOGHULBS, TWTQSJQSSE and VTTMZFPKWG" loading="lazy"><figcaption>The foot of the screen from behind, so the letters run backwards. The last three rows, starting UOXOG, TWTQS and VTTMZ at the right-hand edge, are K4 after its first four letters. <span class="credit">Image: Photograph by Carol M. Highsmith, Library of Congress, Prints and Photographs Division, LCCN 2011631531, no known restrictions; cropped.</span></figcaption></figure><figure class="t25-fig"><div class="t25-plate copper" translate="no">OBKR <br>UOXOGHULBSOLIFBBWFLRVQQPRNGKSSO <br>TWTQSJQSSEKZZWATJKLUDIAWINFBNYP <br>VTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR</div><figcaption>K4 the right way round: all 97 letters, in the rows of the sculpture.</figcaption></figure></div>
+<p class="now">The method is unbroken. Kobek and Byrne recovered the plaintext from Sanborn&rsquo;s papers in 2025, which they say is not a cryptographic solve, and the archive sold in November 2025 for $962,500. Paradigm, the buyer, now runs a verifier that checks a candidate without revealing the answer. The plaintext is unpublished.</p>
+</article>
+<article class="t25" id="beale" data-why="fake" data-term-ok>
+<header><span class="n" aria-hidden="true">2</span><div><h3>The Beale papers, B1 and B3</h3>
+<p class="where">Virginia, pamphlet of 1885 &middot; 520 and 618 numbers</p><span class="why w-fake">probably no message</span></div></header>
+<div class="media"><figure class="t25-fig " data-credit="The Beale Papers (Lynchburg, 1885), p. 21, public domain, via Wikimedia Commons"><img src="top25_beale_b1.jpg" width="1152" height="1014" decoding="async" srcset="thumbs/top25_beale_b1-960.webp 960w, top25_beale_b1.jpg 1152w" sizes="(max-width: 1000px) 100vw, 940px" alt="Printed heading The Locality of the Vault above thirty-odd rows of numbers" loading="lazy"><figcaption>Paper No. 1, &ldquo;The Locality of the Vault&rdquo;, on page 21 of the pamphlet of 1885. <span class="credit">Image: The Beale Papers (Lynchburg, 1885), p. 21, public domain, via Wikimedia Commons.</span></figcaption></figure></div>
+<p class="now">Only B2 decodes (with the Declaration of Independence). A book-cipher key scan here, over 4,254 English books, found no key, and the statistics of the numbers behave like random picks. We called it a fabrication in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/beale">targets/beale</a>. Online claims of a B1 breakthrough in 2026 give no verifiable method.</p>
+</article>
+<article class="t25 flip" id="voynich-ms" data-why="undecided" data-term-ok>
+<header><span class="n" aria-hidden="true">3</span><div><h3>The Voynich manuscript</h3>
+<p class="where"><a href="voynich.html">Beinecke MS 408</a>, c.1420</p><span class="why w-blocked">undecided</span></div></header>
+<div class="media"><figure class="t25-fig tall" data-credit="Beinecke MS 408, public domain, via Wikimedia Commons"><img src="voynich_f34r.jpg" width="1182" height="1536" decoding="async" srcset="thumbs/voynich_f34r-480.webp 480w, thumbs/voynich_f34r-800.webp 800w, thumbs/voynich_f34r-960.webp 960w, voynich_f34r.jpg 1182w" sizes="(max-width: 1000px) 100vw, 940px" alt="Voynich manuscript, folio 34r: a herbal page with paragraphs of Voynichese around a plant" loading="lazy"><figcaption>Folio 34r, one of the herbal pages. <span class="credit">Image: Beinecke MS 408, public domain, via Wikimedia Commons.</span></figcaption></figure></div>
+<p class="now">Borderline for a list of ciphers. Plain and simply enciphered European language is excluded by our tests; a verbose cipher of glyph groups and structured meaningless text stay about even. Several 2026 preprints claim a reading (Italian anagrams, Elu-Sinhala, alchemy) and none is accepted.</p>
+</article>
+<article class="t25" id="cicada" data-why="open" data-term-ok>
+<header><span class="n" aria-hidden="true">4</span><div><h3>Cicada 3301, <i>Liber Primus</i></h3>
+<p class="where">Internet puzzle, 2012&ndash;14</p><span class="why w-open">open</span></div></header>
+<div class="media"><figure class="t25-fig " data-credit="Cicada 3301, Liber Primus (2014), from the community archive rtkd/iddqd"><img src="top25_liber_primus.jpg" width="1300" height="1346" decoding="async" srcset="thumbs/top25_liber_primus-960.webp 960w, top25_liber_primus.jpg 1300w" sizes="(max-width: 1000px) 100vw, (min-width: 1800px) 1240px, 940px" alt="Twelve lines of black runes with a large red initial, between drawn crosses" loading="lazy"><figcaption>The page that opens the second, mainly unsolved part of the book, 58 pages in the community&rsquo;s count. <span class="credit">Image: Cicada 3301, Liber Primus (2014), from the community archive rtkd/iddqd.</span></figcaption></figure></div>
+<p class="now">A book of runic pages, part solved by the community. Counts of solved pages differ between sources and this survey has not verified one: check the Uncovering Cicada wiki before quoting a number. A modern puzzle, included because it was built to be broken and has not been.</p>
+</article>
+<article class="t25 wide" id="debosnys-cryptograms" data-why="open" data-term-ok>
+<header><span class="n" aria-hidden="true">5</span><div><h3>The Debosnys cryptograms</h3>
+<p class="where"><a href="debosnys.html">Adirondacks, 1882&ndash;83</a> &middot; 1,188 glyphs, 425 types</p><span class="why w-open">open</span></div></header>
+<div class="media"><figure class="t25-fig " data-credit="Brewster Memorial Library, Essex County Historical Society, Debosnys papers"><img src="top25_debosnys_portrait.jpg" width="1111" height="481" decoding="async" alt="Pen drawing of a bearded man in a jacket beside six lines of invented symbols, signed H. D. Debosnys" loading="lazy"><figcaption>Debosnys draws himself beside six lines of his cipher, and signs. <span class="credit">Image: Brewster Memorial Library, Essex County Historical Society, Debosnys papers.</span></figcaption></figure><figure class="t25-fig " data-credit="Brewster Memorial Library, Essex County Historical Society, Debosnys papers"><img src="debosnys_verse.png" width="1390" height="620" decoding="async" srcset="thumbs/debosnys_verse-480.webp 480w, thumbs/debosnys_verse-800.webp 800w, thumbs/debosnys_verse-960.webp 960w, debosnys_verse.png 1390w" sizes="(max-width: 1000px) 100vw, (min-width: 1800px) 1240px, 940px" alt="Four lines of the cipher poem; lines one and two end in the same lying curl, lines three and four in the same dotted X" loading="lazy"><figcaption>The first lines of the cipher poem. Each couplet ends on the same glyph. <span class="credit">Image: Brewster Memorial Library, Essex County Historical Society, Debosnys papers.</span></figcaption></figure></div>
+<p class="now">The 20-line cipher poem is rhyming couplets: nine of ten couplets match by their last glyph, which makes the plaintext phonetic French verse. A full transcription exists (Sektu, 2017) and was never released. The next step is a shape search for known French verse.</p>
+</article>
+<article class="t25" id="kaliningrad" data-why="source" data-term-ok>
+<header><span class="n" aria-hidden="true">6</span><div><h3>The Kaliningrad bottle post</h3>
+<p class="where">Baltiysk (Pillau), found 2015 &middot; about 1,000 characters in seven sections</p><span class="why w-blocked">needs a source</span></div></header>
+<div class="media"><figure class="t25-fig pair" data-credit="Photographs published by Klaus Schmeh, Cipherbrain"><div class="t25-set"><img src="top25_kaliningrad_1.jpg" width="688" height="841" decoding="async" alt="A sheet covered in blue cursive writing, faded and stained yellow" loading="lazy"><img src="top25_kaliningrad_2.jpg" width="688" height="841" decoding="async" alt="A second photograph of a sheet, with six faint lines of blue cursive and ink showing through" loading="lazy"></div><figcaption>The only two photographs. The ink has bled through the paper. <span class="credit">Image: Photographs published by Klaus Schmeh, Cipherbrain.</span></figcaption></figure></div>
+<p class="now">The most text of any open item on Schmeh&rsquo;s list. There is no transcription, only two photographs of faint cursive in which n, u, v and w are nearly the same. An unpublished 2021 claim of a Russian Synodal Bible plaintext could be tested the day someone makes a clean transcription.</p>
+</article>
+<article class="t25 flip" id="dagapeyeff" data-why="fake" data-term-ok>
+<header><span class="n" aria-hidden="true">7</span><div><h3>The D&rsquo;Agapeyeff cipher</h3>
+<p class="where">Codes and Ciphers, 1939 &middot; 392 digits, 196 pairs</p><span class="why w-fake">probably no message</span></div></header>
+<div class="media"><figure class="t25-fig"><div class="t25-plate page" translate="no">75628 28591 62916 48164 91748 58464 74748 28483 81638 18174 <br>74826 26475 83828 49175 74658 37575 75936 36565 81638 17585 <br>75756 46282 92857 46382 75748 38165 81848 56485 64858 56382 <br>72628 36281 81728 16463 75828 16483 63828 58163 63630 47481 <br>91918 46385 84656 48565 62946 26285 91859 17491 72756 46575 <br>71658 36264 74818 28462 82649 18193 65626 48484 91838 57491 <br>81657 27483 83858 28364 62726 26562 83759 27263 82827 27283 <br>82858 47582 81837 28462 82837 58164 75748 58162 92000</div><figcaption>The whole challenge, in groups of five figures. Set in type here.</figcaption></figure></div>
+<p class="now">A 5&times;5 Polybius-style grid, and the book&rsquo;s own worked example is a control that behaves like English. The challenge does not: its frequencies, repeats and periodicity all look like a near-uniform random sequence. The author said he could no longer decipher it. The likeliest reading is a botched encipherment (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/dagapeyeff">targets/dagapeyeff</a>), which cannot be proved.</p>
+</article>
+<article class="t25 wide" id="dorabella-cipher" data-why="short" data-term-ok>
+<header><span class="n" aria-hidden="true">8</span><div><h3>The Dorabella cipher</h3>
+<p class="where"><a href="dorabella.html">Edward Elgar, 1897</a> &middot; 87 symbols</p><span class="why w-short">unprovable</span></div></header>
+<div class="media"><figure class="t25-fig paper" data-credit="Dora M. Powell, Edward Elgar: Memories of a Variation (1937), p. 98, via the Internet Archive"><img src="dorabella_plate1937.jpg" width="1100" height="303" decoding="async" alt="Three lines of small semicircle symbols in one, two or three arcs, each facing one of eight directions" loading="lazy"><figcaption>Elgar&rsquo;s note to Dora Penny, as printed in her memoir. <span class="credit">Image: Dora M. Powell, Edward Elgar: Memories of a Variation (1937), p. 98, via the Internet Archive.</span></figcaption></figure></div>
+<p class="now">Wase (2023) finds it unlikely to be a monoalphabetic English or Latin text, which undercuts most claimed readings at the root. A 2025 paper offers a musical reading as a hypothesis. 73 rounds of attack here, the latest on 29 October 2026, were all negative.</p>
+</article>
+<article class="t25" id="scorpion-letters" data-why="short" data-term-ok>
+<header><span class="n" aria-hidden="true">9</span><div><h3>The Scorpion letters S1 and S5</h3>
+<p class="where"><a href="scorpion.html">United States, 1991</a> &middot; 70 and 180 symbols</p><span class="why w-short">unprovable</span></div></header>
+<div class="media"><figure class="t25-fig pair" data-credit="FBI release via Oranchak and Schmeh"><div class="t25-set"><img src="scorpion_s1.jpg" width="908" height="690" decoding="async" srcset="thumbs/scorpion_s1-480.webp 480w, thumbs/scorpion_s1-800.webp 800w, scorpion_s1.jpg 908w" sizes="(max-width: 1000px) 100vw, 940px" alt="Scorpion cipher S1: 70 symbols in a grid of ten columns and seven rows" loading="lazy"><img src="scorpion_s5.jpg" width="1054" height="1532" decoding="async" alt="Scorpion cipher S5: a page headed Hi! Remember me? above rows of symbols, one row struck out" loading="lazy"></div><figcaption>S1, and S5 with its greeting: &ldquo;Hi! Remember me?&rdquo; <span class="credit">Image: FBI release via Oranchak and Schmeh.</span></figcaption></figure></div>
+<p class="now">S5 behaves as 16 rotating alphabets, with every repeat at a multiple of 16. Both letters carry more key than the English text has redundancy (682 bits against 576), so a solver returns fluent false text. On matched controls the same annealer was only 3&ndash;13% correct.</p>
+</article>
+<article class="t25 flip" id="koehler" data-why="source" data-term-ok>
+<header><span class="n" aria-hidden="true">10</span><div><h3>The Koehler cryptograms</h3>
+<p class="where">Abwehr, New York to Hamburg to Paris, 1944 &middot; five messages, 140&ndash;237 letters</p><span class="why w-blocked">needs a source</span></div></header>
+<div class="media"><figure class="t25-fig"><div class="t25-plate teleprint" translate="no">ybtat mqfvo dvbis prito kecqg kokik kyiwm zuarj alyia qtxvi vxzya szgou skiqn rbqjq mogex ezdnf vusda zurop ixklo cmnbl grdhz swmch kupef pzlej hbord wkkhu vthjk sfwda jepmu izvig kzlau rdrxx mdecs spozv eeeod dlmdz nqmia pidwg xdcyy mvkso hmmii impwq nkipa mljvm sqsbb glevn sktlq tn</div><figcaption>The longest of the five messages, 237 letters, in the text corrected against <i>Cryptologia</i>. Set in type here.</figcaption></figure></div>
+<p class="now">Published by David Kahn (<i>Cryptologia</i>, 1981). We excluded every tractable hand system and any Enigma statistically. What survives is a mixed-tableau key from the Dutch prayer book Koehler was given, or a one-time pad, and neither can be attacked without the book or the FBI&rsquo;s plaintexts (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/abwehr">targets/abwehr</a>).</p>
+</article>
+<article class="t25" id="pigeon" data-why="otp" data-term-ok>
+<header><span class="n" aria-hidden="true">11</span><div><h3>The pigeon message</h3>
+<p class="where">Bletchingley, 1940s &middot; 135 letters, 27 five-letter groups</p><span class="why w-otp">unbreakable</span></div></header>
+<div class="media"><figure class="t25-fig"><div class="t25-plate form" translate="no"><b>Pigeon Service</b><span class="ink">AOAKN HVPKD FNFJU YIDDC <br>RQXSR DJHFP GOVFN MIAPX <br>PABUZ WYYNP CMPNW HJRZH <br>NLXKG MEMKK ONOIB AKEEQ <br>UAOTA RBQRH DJOFM TPZEH <br>LKXGH RGGHT JRZCQ FNKTQ <br>KLDTS GQIRU AOAKN 27 1525/6</span><span class="sig">W Stot Sjt</span></div><figcaption>All 27 groups; the first and the last are the same. Set in type here from the published transcription, not a picture of the form.</figcaption></figure></div>
+<p class="now">GCHQ&rsquo;s 2019 statement: it cannot be decrypted without the original cryptographic material, and no claimed reading can be verified. A 2012 claim of a Normandy troop report was dismissed as nonsense by Bletchley Park&rsquo;s adviser.</p>
+</article>
+<article class="t25 flip" id="distich" data-why="undecided" data-term-ok>
+<header><span class="n" aria-hidden="true">12</span><div><h3>Urquhart&rsquo;s Cyphral Distich</h3>
+<p class="where"><a href="urquhart.html">Sir Thomas Urquhart, 1653</a> &middot; 64 numbers, values to 70</p><span class="why w-blocked">undecided</span></div></header>
+<div class="media"><figure class="t25-fig paper" data-credit="Printed query, clipping published by Klaus Schmeh, Cipherbrain"><img src="top25_urquhart_distich.jpg" width="485" height="346" decoding="async" alt="A printed query headed Cipher, giving the numbers of the Cyphral Distich and six lines of verse, signed J. W." loading="lazy"><figcaption>The distich in a printed query signed J. W.: &ldquo;Can any of your readers give me the solution of it?&rdquo; <span class="credit">Image: Printed query, clipping published by Klaus Schmeh, Cipherbrain.</span></figcaption></figure></div>
+<p class="now">The numbers have the shape of an index into a book. On 31 August 2026 Vals AI announced that Claude Fable 5.1 solved it as a book cipher on the <i>Proquiritations</i>; a rebuttal a day later says the rule fails at 10 of 64 positions. Our own re-run on 23 October found no English (best &minus;6.99 per character, controls to &minus;6.22). The octastich, Urquhart&rsquo;s longer cipher, is a separate matter and has a reading here.</p>
+</article>
+<article class="t25 wide" id="zodiac" data-why="short" data-term-ok>
+<header><span class="n" aria-hidden="true">13</span><div><h3>Zodiac Z13 and Z32</h3>
+<p class="where">California, 1969&ndash;70 &middot; 13 and 32 symbols</p><span class="why w-short">unprovable</span></div></header>
+<div class="media"><figure class="t25-fig " data-credit="Public domain, via Wikimedia Commons"><img src="top25_zodiac_z32.jpg" width="1746" height="1082" decoding="async" srcset="thumbs/top25_zodiac_z32-960.webp 960w, top25_zodiac_z32.jpg 1746w" sizes="(max-width: 1000px) 100vw, (min-width: 1800px) 1240px, 940px" alt="A handwritten letter beginning This is the Zodiac speaking, with two lines of symbols at its foot, beside a road map of San Francisco Bay marked with a crossed circle" loading="lazy"><figcaption>The letter of 26 June 1970 with its map. The two lines of symbols at the foot are Z32. <span class="credit">Image: Public domain, via Wikimedia Commons.</span></figcaption></figure><figure class="t25-fig strip" data-credit="Dragallas, CC BY-SA 4.0, via Wikimedia Commons"><img src="top25_zodiac_z13.jpg" width="645" height="75" decoding="async" alt="Thirteen symbols in a row: A E N, a crossed circle, a circled 8, K, a circled 8, M, a circled 8, a symbol, N A M" loading="lazy"><figcaption>Z13, the line that follows &ldquo;My name is&rdquo;. <span class="credit">Image: Dragallas, CC BY-SA 4.0, via Wikimedia Commons.</span></figcaption></figure></div>
+<p class="now">Z340 fell in December 2020. These two are too short for any answer to be proved, and 2026 has brought several confident forum and preprint readings that contradict one another.</p>
+</article>
+<article class="t25" id="somerton" data-why="short" data-term-ok>
+<header><span class="n" aria-hidden="true">14</span><div><h3>The Somerton Man code</h3>
+<p class="where">Adelaide, 1948 &middot; about 45 letters</p><span class="why w-short">unprovable</span></div></header>
+<div class="media"><figure class="t25-fig " data-credit="Australian police, public domain, via Wikimedia Commons"><img src="top25_somerton.jpg" width="1400" height="1119" decoding="async" srcset="thumbs/top25_somerton-960.webp 960w, top25_somerton.jpg 1400w" sizes="(max-width: 1000px) 100vw, (min-width: 1800px) 1240px, 940px" alt="Five lines of pencilled capitals, the second struck through: WRGOABABD, MLIAOI, WTBIMPANETP, MLIABOAIAQC, ITTMTSAMSTGAB" loading="lazy"><figcaption>The police scan of the letters found in a copy of the <i>Rubaiyat</i>. The second line is struck through. <span class="credit">Image: Australian police, public domain, via Wikimedia Commons.</span></figcaption></figure></div>
+<p class="now">Probably initials. The man is identified as Carl Webb (2022) but the identification did nothing for the code, and a 2021 claimed decipherment has not been verified by anyone independent.</p>
+</article>
+<article class="t25 wide duo" id="stockholm" data-why="source" data-term-ok>
+<header><span class="n" aria-hidden="true">15</span><div><h3>German telegrams to Stockholm, July 1918</h3>
+<p class="where"><a href="stockholm1918.html">Foreign Office</a> and <a href="ludendorff1918.html">Ludendorff</a> &middot; NARA M367</p><span class="why w-blocked">needs a source</span></div></header>
+<div class="media"><figure class="t25-fig " data-credit="National Archives (US), RG 59, M367 roll 141 frame 1263, via the NARA catalogue"><img src="stockholm1918_lead.jpg" width="1100" height="678" decoding="async" srcset="thumbs/stockholm1918_lead-480.webp 480w, thumbs/stockholm1918_lead-800.webp 800w, stockholm1918_lead.jpg 1100w" sizes="(max-width: 1000px) 100vw, 940px" alt="Typed copy of a telegram headed Deutsche Gesandtschaft Stockholm, with rows of number groups" loading="lazy"><figcaption>Foreign Office to Stockholm, No. 1014, 26 July 1918. <span class="credit">Image: National Archives (US), RG 59, M367 roll 141 frame 1263, via the NARA catalogue.</span></figcaption></figure><figure class="t25-fig " data-credit="National Archives (US), RG 59, M367 roll 141 frame 1264, via the NARA catalogue"><img src="ludendorff1918_lead.jpg" width="1100" height="562" decoding="async" srcset="thumbs/ludendorff1918_lead-480.webp 480w, thumbs/ludendorff1918_lead-800.webp 800w, ludendorff1918_lead.jpg 1100w" sizes="(max-width: 1000px) 100vw, 940px" alt="Typed copy of a telegram marked Sehr dringend to the German military attach&eacute; in Stockholm, with rows of five-figure groups" loading="lazy"><figcaption>Ludendorff to the attach&eacute;, the same day: &ldquo;Sehr dringend&rdquo;. <span class="credit">Image: National Archives (US), RG 59, M367 roll 141 frame 1264, via the NARA catalogue.</span></figcaption></figure></div>
+<p class="now">Nine full copies in at least four numeric systems, and six Ludendorff telegrams of five-figure groups that are flat in every column. No key anywhere we could reach. Terminal-pair and page tests on 2 November were negative.</p>
+</article>
+<article class="t25" id="bernstorff" data-why="source" data-term-ok>
+<header><span class="n" aria-hidden="true">16</span><div><h3>Bernstorff, Code 7500, second text</h3>
+<p class="where"><a href="bernstorff1917.html">Washington, 10 January 1917</a> &middot; 430 groups</p><span class="why w-blocked">needs a source</span></div></header>
+<div class="media"><figure class="t25-fig " data-credit="National Archives (US), RG 59, M367 roll 166 frame 0786, via catalog.archives.gov; cropped"><img src="top25_bernstorff_sheet2.jpg" width="1500" height="1471" decoding="async" srcset="thumbs/top25_bernstorff_sheet2-960.webp 960w, top25_bernstorff_sheet2.jpg 1500w" sizes="(max-width: 1000px) 100vw, (min-width: 1800px) 1240px, 940px" alt="Typed sheet numbered 2 with 23 rows of code groups, stamped Department of State, Jan 11 1917, Approved, and signed Robert Lansing" loading="lazy"><figcaption>Sheet 2, all of it from the second text, stamped 11 January 1917 and signed by Lansing. <span class="credit">Image: National Archives (US), RG 59, M367 roll 166 frame 0786, via catalog.archives.gov; cropped.</span></figcaption></figure></div>
+<p class="now">The first 147 groups are Bernstorff&rsquo;s telegram No. 205, matched to the German text he printed in 1920 (82 code groups). The other 430 groups use the same code and are a second text with no crib.</p>
+</article>
+<article class="t25 flip" id="kopp" data-why="source" data-term-ok>
+<header><span class="n" aria-hidden="true">17</span><div><h3>Kopp and Chicherin radiograms</h3>
+<p class="where"><a href="kopp1921.html">1921, NARA M316</a> &middot; figure traffic</p><span class="why w-blocked">needs a source</span></div></header>
+<div class="media"><figure class="t25-fig " data-credit="NARA RG 59, 861.00, M316 roll 42, frame 0953, via the National Archives Catalog"><img src="kopp1921_lutovinov.jpg" width="1100" height="619" decoding="async" alt="Typed four-figure groups under the heading From Berlin to Moscow, May 26th 1921" loading="lazy"><figcaption>Radiogram No. 417 to Chicherin, 23 May 1921. <span class="credit">Image: NARA RG 59, 861.00, M316 roll 42, frame 0953, via the National Archives Catalog.</span></figcaption></figure></div>
+<p class="now">No group value has been recovered for the figure traffic. Letter traffic in the same file was split off and several of its keys were recovered; the figures were not.</p>
+</article>
+<article class="t25" id="dct-reloaded" data-why="open" data-term-ok>
+<header><span class="n" aria-hidden="true">18</span><div><h3>MysteryTwister &ldquo;Double Column Transposition Reloaded&rdquo;</h3>
+<p class="where">Parts 1&ndash;3, December 2013</p><span class="why w-open">open</span></div></header>
+<div class="media"><figure class="t25-fig"><div class="t25-plate screen" translate="no">NNAFTEUEREAFSITAAIEHNSBNEODFIIAHENSNRERRLDEOFULZNASYHRSELNEWEENSNDERRTEIOSORNOELOOHLQPSSKWITRACIWOITEEEOTTWNOIBETLORLTYPLIHOOWMWLNRSBEEOILEESRKOENELTOELWETNTECAABCIIGENNYAEBEWTHLBREHBATIGEONCNITOCICPNKENHTWATGBHMSITSHROELHKRADNRTHEYNTRFOTONOOTYREOCREGCUNRLNGORREFLHTTBRWIEDPEORHNLCWAAMHLISWLVEIDSEGIEALBESEMYAOAAHARERNNNIEHANSYWSRTTBRIELDESTCTNLWVRHDNANIFSEHDRNVSHUIULIUWBLETARBNNIOFWDTHOCIEHTHHETHODNROLSIIIBIHPAATBWNUETIWNYHNSIESHRRCITPHHAELRWYTDEREBNISOINIEPNRTHWATIFGACCFHWPSAUDRXARLYOUEUBBIGFETLDGRADCENNSMEOIHGENHNOELHORASLHTADEEORDSEIEHWONTHEFTALIGWBKTOKLERDWORPNAENSEPWEEEELIIMTEESTIOISATAVACHHVOEESLNOHSR</div><figcaption>Part 1 complete: 613 letters, an English text shuffled twice. Text from MysteryTwister.</figcaption></figure></div>
+<p class="now">A modern challenge by Wacker, Esslinger and Schmeh, Level III, with no solver on record as of 24 September 2026. Closed here on 11 October 2026 with nothing to submit.</p>
+</article>
+<article class="t25 flip" id="asac" data-why="open" data-term-ok>
+<header><span class="n" aria-hidden="true">19</span><div><h3>MysteryTwister &ldquo;ASAC&rdquo;, Part 4</h3>
+<p class="where">Fendt&rsquo;s series</p><span class="why w-open">open</span></div></header>
+<div class="media"><figure class="t25-fig"><div class="t25-plate screen amber" translate="no">92307 03547 25197 72131 90396 03225 03700 45205 57891 10878 <br>52151 20185 23435 90162 23315 35990 61615 86504 52471 28933 <br>41920 37291 11622 34248 74768 92615 68630 86664 15502 09580 <br>46086 14440 34380 42179 92908 19752 77431 59701 40775 86771 <br>52732 69029 89850 07894 69019 85685 75744 66145 52612 32541 <br>20596 43867 33865 79077 72174 28182 36557 12485 34240 90694 <br>37650 92543 53592 77170 27646 29530 19390 00396 46093 98751 <br>92790 30836 87991 58531 38196 19923 39000 43961 63384 66094 <br>15517 98829 96865 78395 19296 80018 82098 85193 03411 82473 <br>71688 87576 81543 42266 78004 11324 57721 26576 68536 38106 <br>15086 65530 55498 20104 33856 75771 89875 22399 93430 73858<br>&hellip;</div><figcaption>The first eleven lines of the ciphertext. Text from MysteryTwister.</figcaption></figure></div>
+<p class="now">Another modern challenge with no accepted solution. The keystream is the crux, and our list of key sources already ruled out is long.</p>
+</article>
+<article class="t25 wide duo" id="mccormick" data-why="undecided" data-term-ok>
+<header><span class="n" aria-hidden="true">20</span><div><h3>Ricky McCormick&rsquo;s notes</h3>
+<p class="where">St Louis, found 1999</p><span class="why w-blocked">undecided</span></div></header>
+<div class="media"><figure class="t25-fig " data-credit="FBI release, 2011, scan published by Klaus Schmeh, Cipherbrain, 2018"><img src="top25_mccormick_1.jpg" width="490" height="386" decoding="async" alt="A handwritten page of capitals in brackets, marked P1" loading="lazy"><figcaption>The first note. <span class="credit">Image: FBI release, 2011, scan published by Klaus Schmeh, Cipherbrain, 2018.</span></figcaption></figure><figure class="t25-fig " data-credit="FBI release, 2011, scan published by Klaus Schmeh, Cipherbrain, 2018"><img src="top25_mccormick_2.jpg" width="486" height="468" decoding="async" alt="A page headed Notes with blocks of capitals ringed by hand" loading="lazy"><figcaption>The second, with its blocks ringed by hand. <span class="credit">Image: FBI release, 2011, scan published by Klaus Schmeh, Cipherbrain, 2018.</span></figcaption></figure></div>
+<p class="now">Two notes found in the victim&rsquo;s pockets. The FBI&rsquo;s cryptanalysis unit and the American Cryptogram Association both failed. Pelling argues it is private shorthand rather than a cipher, which no test has refuted.</p>
+</article>
+<article class="t25" id="moustier" data-why="short" data-term-ok>
+<header><span class="n" aria-hidden="true">21</span><div><h3>The Moustier altar inscriptions</h3>
+<p class="where">about 100 characters on two altars</p><span class="why w-short">unprovable</span></div></header>
+<div class="media"><figure class="t25-fig"><div class="t25-plate stone" translate="no">L F E G K R V Q <br>Y P Z H N R L B D <br>M F ^ N V D [ <br>N ^ P V J H M ^ <br>L F N ^ [ B K P <br> <br>N C L X B P D W <br>R N [ C H Z R P <br>M D X R ^ P L N <br>H F ^ L D N X W <br>E N L V N D ^ P N</div><figcaption>St Mary&rsquo;s altar, both parts of the inscription, in Nick Pelling&rsquo;s transcription; ^ and [ stand for shapes that are not letters. Set in type here.</figcaption></figure></div>
+<p class="now">Huylebrouck&rsquo;s 2022 proposal ties it to Trithemius&rsquo;s <i>Ave Maria</i> scheme, with each letter standing for a prayer word. The stonecutter used several L-shapes, so the published frequency counts may conflate distinct symbols.</p>
+</article>
+<article class="t25 flip" id="lima" data-why="short" data-term-ok>
+<header><span class="n" aria-hidden="true">22</span><div><h3>The Lima, Ohio robbery cryptogram</h3>
+<p class="where">1916 &middot; about 110 letters</p><span class="why w-short">unprovable</span></div></header>
+<div class="media"><figure class="t25-fig tall paper" data-credit="Lima newspaper, 1916, clipping published by Klaus Schmeh, Cipherbrain, 2013"><img src="top25_lima.jpg" width="471" height="927" decoding="async" alt="A newspaper column that reprints the cipher note, beginning Was nvkaft by aakat, and a reader&rsquo;s attempted key" loading="lazy"><figcaption>The local paper prints the note again, after its issue of 3 July 1916, with a reader&rsquo;s proposed key. <span class="credit">Image: Lima newspaper, 1916, clipping published by Klaus Schmeh, Cipherbrain, 2013.</span></figcaption></figure></div>
+<p class="now">Variant transcriptions are the obstacle. Pelling proposed two alternating monoalphabets in April 2025, and the partial readings that followed disagree with one another.</p>
+</article>
+<article class="t25 wide" id="copenhagen-note" data-why="short" data-term-ok>
+<header><span class="n" aria-hidden="true">23</span><div><h3>The Copenhagen cryptogram</h3>
+<p class="where"><a href="copenhagen.html">Found behind a portrait of a Danish general</a> &middot; three lines</p><span class="why w-short">unprovable</span></div></header>
+<div class="media"><figure class="t25-fig " data-credit="Scan published by Klaus Schmeh, Cipherbrain, 2015"><img src="copenhagen_note.jpg" width="1228" height="294" decoding="async" srcset="thumbs/copenhagen_note-480.webp 480w, copenhagen_note.jpg 1228w" sizes="(max-width: 1000px) 100vw, 940px" alt="Three handwritten lines of digits, letters, dots and strokes" loading="lazy"><figcaption>All three lines. <span class="credit">Image: Scan published by Klaus Schmeh, Cipherbrain, 2015.</span></figcaption></figure></div>
+<p class="now">Two transcriptions, ten languages and six token conventions were tried as a simple substitution. Matched controls are recovered at 96&ndash;100% and the cryptogram never comes close (best &minus;2.7 nats per letter), so it is not a simple substitution of any language tested, or both readings share an error.</p>
+</article>
+<article class="t25" id="rubin" data-why="short" data-term-ok>
+<header><span class="n" aria-hidden="true">24</span><div><h3>The Rubin cryptogram</h3>
+<p class="where">United States, 1953 &middot; one typewritten slip</p><span class="why w-short">unprovable</span></div></header>
+<div class="media"><figure class="t25-fig " data-credit="Reproduction found by Craig Bauer, published by Klaus Schmeh, Cipherbrain, 2018"><img src="top25_rubin.jpg" width="900" height="549" decoding="async" alt="Typewritten lines of invented words, then rows of ones, zeros and x, ending R-QR6 and aliacaui PER" loading="lazy"><figcaption>The slip: near-words, then rows of 1, 0 and x. <span class="credit">Image: Reproduction found by Craig Bauer, published by Klaus Schmeh, Cipherbrain, 2018.</span></figcaption></figure></div>
+<p class="now">Contains the plaintext names Dulles and Conant beside pseudo-words. No claimed solution has any standing.</p>
+</article>
+<article class="t25 wide" id="shugborough" data-why="short" data-term-ok>
+<header><span class="n" aria-hidden="true">25</span><div><h3>The Shugborough inscription</h3>
+<p class="where">Staffordshire, c.1750 &middot; ten letters</p><span class="why w-short">unprovable</span></div></header>
+<div class="media"><figure class="t25-fig " data-credit="Naggie34, public domain, via Wikimedia Commons"><img src="top25_shugborough.jpg" width="936" height="169" decoding="async" alt="Marble slab carved with the letters O U O S V A V V, and below them D and M at the two ends" loading="lazy"><figcaption>O U O S V A V V, and below it a D and an M. <span class="credit">Image: Naggie34, public domain, via Wikimedia Commons.</span></figcaption></figure><figure class="t25-fig tall" data-credit="Edward Wood, CC BY-SA 3.0, via Wikimedia Commons"><img src="top25_shugborough_monument.jpg" width="743" height="909" decoding="async" alt="A stone arch between hedges framing a marble relief above the inscribed slab" loading="lazy"><figcaption>The Shepherd&rsquo;s Monument. The letters are on the slab under the relief. <span class="credit">Image: Edward Wood, CC BY-SA 3.0, via Wikimedia Commons.</span></figcaption></figure></div>
+<p class="now">Famous, and far too short to settle anything.</p>
+</article>
+</div>
+
+<h2 id="how"><span class="num">02</span> How it was ranked</h2>
 <p data-term-ok>Three things count, in this order. The thing must be a <em>cipher</em>, with a message hidden from readers who did not hold the key, which rules out
 every lost script (see below). There must be enough ciphertext on paper for a solution, if one turned up, to be proved against
 the text. And the story must be worth a reader&rsquo;s time. The first two are checkable and the third is a judgement, so the order
-inside each band is mine. The tag on each row says why the cipher is still unsolved:</p>
+inside each band is mine. The tag on each entry says why the cipher is still unsolved:</p>
 <table data-term-ok>
 <tr><th>tag</th><th>what it means</th></tr>
 <tr><td><span class="why w-open">open</span></td><td>A genuine cipher of workable length where the method is plausibly recoverable. Effort can still pay.</td></tr>
@@ -86,86 +280,6 @@ inside each band is mine. The tag on each row says why the cipher is still unsol
 <tr><td><span class="why w-fake">probably no message</span></td><td>Our tests, and most of the literature, point to a text that was constructed, botched or never enciphered.</td></tr>
 <tr><td><span class="why w-otp">unbreakable</span></td><td>Without the original key material the answer is not in the ciphertext.</td></tr>
 <tr><td><span class="why w-blocked">undecided</span></td><td>Two live explanations, or a disputed claim, and no test yet separates them.</td></tr>
-</table>
-
-<h2 id="list"><span class="num">02</span> The list</h2>
-<table class="top25" data-term-ok>
-<tr><th>#</th><th>Cipher</th><th>Why it holds out</th><th>Where it stands, 5 November 2026</th></tr>
-
-<tr><td>1</td><td><b>Kryptos K4</b><br>CIA, Langley, 1990<br><small>97 characters</small></td><td><span class="why w-open">open</span></td>
-<td>The method is unbroken. Kobek and Byrne recovered the plaintext from Sanborn&rsquo;s papers in 2025, which they say is not a cryptographic solve, and the archive sold in November 2025 for $962,500. Paradigm, the buyer, now runs a verifier that checks a candidate without revealing the answer. The plaintext is unpublished.</td></tr>
-
-<tr><td>2</td><td><b>The Beale papers, B1 and B3</b><br>Virginia, pamphlet of 1885<br><small>520 and 618 numbers</small></td><td><span class="why w-fake">probably no message</span></td>
-<td>Only B2 decodes (with the Declaration of Independence). A book-cipher key scan here, over 4,254 English books, found no key, and the statistics of the numbers behave like random picks. We called it a fabrication in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/beale">targets/beale</a>. Online claims of a B1 breakthrough in 2026 give no verifiable method.</td></tr>
-
-<tr><td>3</td><td><b>The Voynich manuscript</b><br><a href="voynich.html">Beinecke MS 408</a>, c.1420</td><td><span class="why w-blocked">undecided</span></td>
-<td>Borderline for a list of ciphers. Plain and simply enciphered European language is excluded by our tests; a verbose cipher of glyph groups and structured meaningless text stay about even. Several 2026 preprints claim a reading (Italian anagrams, Elu-Sinhala, alchemy) and none is accepted.</td></tr>
-
-<tr><td>4</td><td><b>Cicada 3301, <i>Liber Primus</i></b><br>Internet puzzle, 2012&ndash;14</td><td><span class="why w-open">open</span></td>
-<td>A book of runic pages, part solved by the community. Counts of solved pages differ between sources and this survey has not verified one: check the Uncovering Cicada wiki before quoting a number. A modern puzzle, included because it was built to be broken and has not been.</td></tr>
-
-<tr><td>5</td><td><b>The Debosnys cryptograms</b><br><a href="debosnys.html">Adirondacks, 1882&ndash;83</a><br><small>1,188 glyphs, 425 types</small></td><td><span class="why w-open">open</span></td>
-<td>The 20-line cipher poem is rhyming couplets: nine of ten couplets match by their last glyph, which makes the plaintext phonetic French verse. A full transcription exists (Sektu, 2017) and was never released. The next step is a shape search for known French verse.</td></tr>
-
-<tr><td>6</td><td><b>The Kaliningrad bottle post</b><br>Baltiysk (Pillau), found 2015<br><small>about 1,000 characters in seven sections</small></td><td><span class="why w-blocked">needs a source</span></td>
-<td>The most text of any open item on Schmeh&rsquo;s list. There is no transcription, only two photographs of faint cursive in which n, u, v and w are nearly the same. An unpublished 2021 claim of a Russian Synodal Bible plaintext could be tested the day someone makes a clean transcription.</td></tr>
-
-<tr><td>7</td><td><b>The D&rsquo;Agapeyeff cipher</b><br>Codes and Ciphers, 1939<br><small>392 digits, 196 pairs</small></td><td><span class="why w-fake">probably no message</span></td>
-<td>A 5&times;5 Polybius-style grid, and the book&rsquo;s own worked example is a control that behaves like English. The challenge does not: its frequencies, repeats and periodicity all look like a near-uniform random sequence. The author said he could no longer decipher it. The likeliest reading is a botched encipherment (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/dagapeyeff">targets/dagapeyeff</a>), which cannot be proved.</td></tr>
-
-<tr><td>8</td><td><b>The Dorabella cipher</b><br><a href="dorabella.html">Edward Elgar, 1897</a><br><small>87 symbols</small></td><td><span class="why w-short">unprovable</span></td>
-<td>Wase (2023) finds it unlikely to be a monoalphabetic English or Latin text, which undercuts most claimed readings at the root. A 2025 paper offers a musical reading as a hypothesis. 73 rounds of attack here, the latest on 29 October 2026, were all negative.</td></tr>
-
-<tr><td>9</td><td><b>The Scorpion letters S1 and S5</b><br><a href="scorpion.html">United States, 1991</a><br><small>70 and 180 symbols</small></td><td><span class="why w-short">unprovable</span></td>
-<td>S5 behaves as 16 rotating alphabets, with every repeat at a multiple of 16. Both letters carry more key than the English text has redundancy (682 bits against 576), so a solver returns fluent false text. On matched controls the same annealer was only 3&ndash;13% correct.</td></tr>
-
-<tr><td>10</td><td><b>The Koehler cryptograms</b><br>Abwehr, New York to Hamburg to Paris, 1944<br><small>five messages, 140&ndash;237 letters</small></td><td><span class="why w-blocked">needs a source</span></td>
-<td>Published by David Kahn (<i>Cryptologia</i>, 1981). We excluded every tractable hand system and any Enigma statistically. What survives is a mixed-tableau key from the Dutch prayer book Koehler was given, or a one-time pad, and neither can be attacked without the book or the FBI&rsquo;s plaintexts (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/abwehr">targets/abwehr</a>).</td></tr>
-
-<tr><td>11</td><td><b>The pigeon message</b><br>Bletchingley, 1940s<br><small>135 letters, 27 five-letter groups</small></td><td><span class="why w-otp">unbreakable</span></td>
-<td>GCHQ&rsquo;s 2019 statement: it cannot be decrypted without the original cryptographic material, and no claimed reading can be verified. A 2012 claim of a Normandy troop report was dismissed as nonsense by Bletchley Park&rsquo;s adviser.</td></tr>
-
-<tr><td>12</td><td><b>Urquhart&rsquo;s Cyphral Distich</b><br><a href="urquhart.html">Sir Thomas Urquhart, 1653</a><br><small>64 numbers, values to 70</small></td><td><span class="why w-blocked">undecided</span></td>
-<td>The numbers have the shape of an index into a book. On 31 August 2026 Vals AI announced that Claude Fable 5.1 solved it as a book cipher on the <i>Proquiritations</i>; a rebuttal a day later says the rule fails at 10 of 64 positions. Our own re-run on 23 October found no English (best &minus;6.99 per character, controls to &minus;6.22). The octastich, Urquhart&rsquo;s longer cipher, is a separate matter and has a reading here.</td></tr>
-
-<tr><td>13</td><td><b>Zodiac Z13 and Z32</b><br>California, 1969&ndash;70<br><small>13 and 32 symbols</small></td><td><span class="why w-short">unprovable</span></td>
-<td>Z340 fell in December 2020. These two are too short for any answer to be proved, and 2026 has brought several confident forum and preprint readings that contradict one another.</td></tr>
-
-<tr><td>14</td><td><b>The Somerton Man code</b><br>Adelaide, 1948<br><small>about 45 letters</small></td><td><span class="why w-short">unprovable</span></td>
-<td>Probably initials. The man is identified as Carl Webb (2022) but the identification did nothing for the code, and a 2021 claimed decipherment has not been verified by anyone independent.</td></tr>
-
-<tr><td>15</td><td><b>German telegrams to Stockholm, July 1918</b><br><a href="stockholm1918.html">Foreign Office</a> and <a href="ludendorff1918.html">Ludendorff</a><br><small>NARA M367</small></td><td><span class="why w-blocked">needs a source</span></td>
-<td>Nine full copies in at least four numeric systems, and six Ludendorff telegrams of five-figure groups that are flat in every column. No key anywhere we could reach. Terminal-pair and page tests on 2 November were negative.</td></tr>
-
-<tr><td>16</td><td><b>Bernstorff, Code 7500, second text</b><br><a href="bernstorff1917.html">Washington, 10 January 1917</a><br><small>430 groups</small></td><td><span class="why w-blocked">needs a source</span></td>
-<td>The first 147 groups are Bernstorff&rsquo;s telegram No. 205, matched to the German text he printed in 1920 (82 code groups). The other 430 groups use the same code and are a second text with no crib.</td></tr>
-
-<tr><td>17</td><td><b>Kopp and Chicherin radiograms</b><br><a href="kopp1921.html">1921, NARA M316</a><br><small>figure traffic</small></td><td><span class="why w-blocked">needs a source</span></td>
-<td>No group value has been recovered for the figure traffic. Letter traffic in the same file was split off and several of its keys were recovered; the figures were not.</td></tr>
-
-<tr><td>18</td><td><b>MysteryTwister &ldquo;Double Column Transposition Reloaded&rdquo;</b><br>Parts 1&ndash;3, December 2013</td><td><span class="why w-open">open</span></td>
-<td>A modern challenge by Wacker, Esslinger and Schmeh, Level III, with no solver on record as of 24 September 2026. Closed here on 11 October 2026 with nothing to submit.</td></tr>
-
-<tr><td>19</td><td><b>MysteryTwister &ldquo;ASAC&rdquo;, Part 4</b><br>Fendt&rsquo;s series</td><td><span class="why w-open">open</span></td>
-<td>Another modern challenge with no accepted solution. The keystream is the crux, and our list of key sources already ruled out is long.</td></tr>
-
-<tr><td>20</td><td><b>Ricky McCormick&rsquo;s notes</b><br>St Louis, found 1999</td><td><span class="why w-blocked">undecided</span></td>
-<td>Two notes found in the victim&rsquo;s pockets. The FBI&rsquo;s cryptanalysis unit and the American Cryptogram Association both failed. Pelling argues it is private shorthand rather than a cipher, which no test has refuted.</td></tr>
-
-<tr><td>21</td><td><b>The Moustier altar inscriptions</b><br><small>about 100 characters on two altars</small></td><td><span class="why w-short">unprovable</span></td>
-<td>Huylebrouck&rsquo;s 2022 proposal ties it to Trithemius&rsquo;s <i>Ave Maria</i> scheme, with each letter standing for a prayer word. The stonecutter used several L-shapes, so the published frequency counts may conflate distinct symbols.</td></tr>
-
-<tr><td>22</td><td><b>The Lima, Ohio robbery cryptogram</b><br>1916<br><small>about 110 letters</small></td><td><span class="why w-short">unprovable</span></td>
-<td>Variant transcriptions are the obstacle. Pelling proposed two alternating monoalphabets in April 2025, and the partial readings that followed disagree with one another.</td></tr>
-
-<tr><td>23</td><td><b>The Copenhagen cryptogram</b><br><a href="copenhagen.html">Found behind a portrait of a Danish general</a><br><small>three lines</small></td><td><span class="why w-short">unprovable</span></td>
-<td>Two transcriptions, ten languages and six token conventions were tried as a simple substitution. Matched controls are recovered at 96&ndash;100% and the cryptogram never comes close (best &minus;2.7 nats per letter), so it is not a simple substitution of any language tested, or both readings share an error.</td></tr>
-
-<tr><td>24</td><td><b>The Rubin cryptogram</b><br>United States, 1953<br><small>one typewritten slip</small></td><td><span class="why w-short">unprovable</span></td>
-<td>Contains the plaintext names Dulles and Conant beside pseudo-words. No claimed solution has any standing.</td></tr>
-
-<tr><td>25</td><td><b>The Shugborough inscription</b><br>Staffordshire, c.1750<br><small>ten letters</small></td><td><span class="why w-short">unprovable</span></td>
-<td>Famous, and far too short to settle anything.</td></tr>
 </table>
 
 <h2 id="left-out"><span class="num">03</span> Left out</h2>
@@ -187,18 +301,19 @@ A different kind of claim is real but not a solve: Kryptos K4&rsquo;s plaintext 
 <li><a href="https://content.rrauction.com/kryptos-k4-discovered-not-solved-heres-what-actually-happened/">RR Auction on the Kryptos K4 find</a> and <a href="https://paradigm.xyz/kryptos/about">Paradigm&rsquo;s Kryptos page</a>.</li>
 <li><a href="https://vals.ai/blogs/fable-solves-cyphral-distich">Vals AI on the Cyphral Distich</a> and its rebuttal at <a href="https://lilting.ch/en/articles/claude-fable-solves-cyphral-distich">lilting.ch</a>.</li>
 <li><a href="https://zenodo.org/records/19245779">Zenodo preprint on Zodiac Z13</a> (a claim, not a result), the <a href="https://www.theartnewspaper.com/2026/01/07/can-a-new-cipher-help-to-explain-the-mysterious-voynich-manuscript">Art Newspaper on the Naibbe cipher</a>, and <a href="https://arxiv.org/abs/2509.17950">the arXiv paper on a musical Dorabella</a>.</li>
+<li data-term-ok>Ciphertexts shown: the <a href="https://www.loc.gov/item/2011631531/">Library of Congress photograph of Kryptos</a>; the pigeon message as transcribed in Wikipedia&rsquo;s <a href="https://en.wikipedia.org/wiki/National_Pigeon_Service">National Pigeon Service</a>; Schmeh on <a href="https://scienceblogs.de/klausis-krypto-kolumne/2018/05/01/the-top-50-unsolved-encrypted-messages-10-ricky-mccormicks-encrypted-notes/">McCormick</a>, <a href="https://scienceblogs.de/klausis-krypto-kolumne/2018/05/16/the-top-50-unsolved-encrypted-messages-9-the-rubin-cryptogram/">Rubin</a> and <a href="https://scienceblogs.de/klausis-krypto-kolumne/2013/08/23/top-25-der-ungelosten-verschlusselungen-platz-8-der-ticketschalter-rauber-von-ohio/">Lima</a>; the <a href="https://github.com/rtkd/iddqd">Liber Primus page archive</a> and a <a href="https://cicada3301.boards.net/thread/37/decrypt-runes-first-pages-solved">forum note on its 58 pages</a>; MysteryTwister for <a href="https://mysterytwister.org/challenges/level-3/double-column-transposition-reloaded-part-1">Double Column Transposition Reloaded</a> and <a href="https://mysterytwister.org/challenges/level-2/asac--a-stronger-adfgvx-cipher--part-4">ASAC</a>. The other images are credited where they stand.</li>
 <li>Working notes and reproducible code: <code translate="no">targets/</code> and <code translate="no">research/mtc3/</code> in the repository. Entries 4, 20 and 22&ndash;25 rest on published sources only; no work has been done on them here.</li>
 </ul>
 
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Daniel Bourdeau, “Top 25 unsolved ciphers”, Cyphersolver, posted 5 November 2026, repository commit 63b5979be2, https://cyphersolver.com/top25.html.</p>
-<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau, “Top 25 unsolved ciphers”, Cyphersolver, posted 5 November 2026, repository commit 63b5979be2, https://cyphersolver.com/top25.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-top25,
+<p class="citetext">Daniel Bourdeau, “Top 25 unsolved ciphers”, Cyphersolver, posted 5 November 2026, updated 28 December 2026, repository commit 26bd1e2e1b, https://cyphersolver.com/top25.html.</p>
+<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau, “Top 25 unsolved ciphers”, Cyphersolver, posted 5 November 2026, updated 28 December 2026, repository commit 26bd1e2e1b, https://cyphersolver.com/top25.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-top25,
   author = {Daniel Bourdeau},
   title = {Top 25 unsolved ciphers},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 5 November 2026, repository commit 63b5979be2},
+  note = {posted 5 November 2026, updated 28 December 2026, repository commit 26bd1e2e1b},
   url = {https://cyphersolver.com/top25.html}
 }">Copy BibTeX</button></p>
 </details>
@@ -208,6 +323,7 @@ A different kind of claim is real but not a solve: Kryptos K4&rsquo;s plaintext 
   <span>Daniel Bourdeau, September 2026 &middot; Text released under CC BY 4.0</span>
   <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
 </div></footer>
+<script src="zoom.js?v=9e65eb37" defer></script>
 <script src="site.js?v=9e65eb37"></script>
 </body>
 </html>
