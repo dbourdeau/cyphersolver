@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "target": "peithynen1876",
+  "title": "The 1876 Wrexham Eisteddfod peithynen: seventeen oak staves in Iolo Morganwg's Coelbren y Beirdd",
+  "documents": [
+    {
+      "id": "peithynen-1876",
+      "read": "read",
+      "shelfmark": "Carmarthenshire County Museum (People's Collection Wales item 1862), Peithynen or wooden book, 1876",
+      "date": "1876",
+      "year": 1876,
+      "country": "Wales",
+      "route": "Wrexham National Eisteddfod -> Carmarthenshire County Museum",
+      "places": {
+        "from": "Wrexham",
+        "to": "Carmarthenshire"
+      },
+      "language": "Welsh",
+      "pages": 1,
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "After blind transcription and decoding, the carved text was identified as Lewis Glyn Cothi, Cywydd i Hywel ab Dafydd ab Goronwy, o Wernan (Gwaith Lewis Glyn Cothi, Oxford 1837, Vol. 1, Dosparth III, Poem XV, pp. 214-217). The museum catalogue neither names the poem nor transcribes the sticks.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 347,
+        "distinct": 31,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "People's Collection Wales item 1862 open-viewer photograph (750 x 729 px JPEG, Carmarthenshire County Museum, not redistributed).",
+        "image_quality": "good",
+        "notes": "Seventeen front-facing carved oak staves (91 words, 347 Coelbren glyphs) transcribed blind before consulting any printed poem (frozen/blind_pass1.txt). Three tilted staves also show clipped edges of adjacent faces, noted in reading.md and excluded from the count."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Iolo Morganwg's invented straight-stroke bardic alphabet (Coelbren y Beirdd, Dosparth Iolo Morganwg), carved onto seventeen four-sided oak staves in a rotating peithynen frame and read bottom to top. Uses distinct glyphs for Welsh digraphs, circumflex long vowels, and etymological mutated-b m.",
+    "symbol_kind": "symbols",
+    "distinct_symbols": 31,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "not applicable",
+    "word_division": "kept",
+    "notes": "Homophones marked true only because the alphabet assigns both a radical m (WSHAPE) and a mutated-b m (M_MUT), both attested on the sticks."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "People's Collection Wales item 1862, Carmarthenshire County Museum metadata, web searches, and the repository catalogue hold no transcription or poem identification for this peithynen. The Coelbren y Beirdd alphabet itself was published in 1804 and 1840.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "published key"
+    ],
+    "attack": "published key",
+    "human_role": "Andrew Beling directed the archival sweep and project rules. AI agents located the open museum photograph, froze a blind geometric glyph transcription before consulting printed Welsh verse, applied the 1804/1840 Coelbren alphabet, identified the carved poem, and ran statistical controls.",
+    "models": [
+      "AI agents (transcription, decoding, statistical controls)"
+    ],
+    "tools": [
+      "Python 3 standard library scripts (decode.py, replay.py, control.py) with a disjoint 1840 Welsh prose n-gram model"
+    ],
+    "first_date": "2026-12-29",
+    "last_date": "2026-12-29"
+  },
+  "solution": [
+    {
+      "date": "2026-12-29",
+      "kind": "access",
+      "what": "Located the open photograph of the 1876 Wrexham Eisteddfod peithynen on People's Collection Wales (item 1862, Carmarthenshire County Museum) and the published Coelbren y Beirdd plates of 1804 (Davies) and 1840 (Taliesin Williams).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "transcription",
+      "what": "Froze a blind geometric glyph transcription of all 17 front-facing staves (frozen/blind_pass1.txt) from zoomed crops before consulting any printed Welsh poem, then reconciled 347 glyphs across 91 carved words in transcription.tsv.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "key from source",
+      "what": "Applied the independently published 1804 Davies / 1840 Taliesin Williams Coelbren y Beirdd alphabet (coelbren.tsv) unchanged, recovering 87/91 words strictly from the image alone (88/91 with one tilted-face image doubt settled by context).",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "control",
+      "what": "Scored the 347-glyph decode on a disjoint 1840 Welsh prose model (welsh_model.json) against 1,000 shuffled permutations of the glyph mapping (control.py): ranked 1/1,001 (z = 9.09, p < 0.001; blind ciphertext-only Welsh hill-climb recovers 215/347 = 62.0% of carved tokens).",
+      "technique": [
+        "statistical test"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "reading",
+      "what": "Identified the carved poem as Lewis Glyn Cothi's 15th-century Cywydd i Hywel ab Dafydd ab Goronwy, o Wernan (Gwaith Lewis Glyn Cothi, Oxford 1837, Dosparth III, Poem XV, pp. 214-217), carved bottom-to-top across 17 four-sided sticks.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "method": "read after matching with key from external sources",
+    "method_basis": "Applied Iolo Morganwg's published Coelbren y Beirdd alphabet (Davies 1804 pl. 1; Taliesin Williams 1840 pp. 28-29) unchanged to a frozen blind glyph transcription of the 17 carved staves, then corroborated the decoded Welsh verse against the 1837 Oxford edition of Lewis Glyn Cothi and a disjoint 1840 Welsh prose shuffled-key control.",
+    "first_break": false,
+    "contribution": [
+      "transcription"
+    ],
+    "provenance": "contributed",
+    "fraction_read": 0.967,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "88 of 91 carved Welsh words (96.7%) across all 17 front-facing staves (87/91 = 95.6% from the image alone; one tilted-face glyph doubt on Stick 17 [n/h]ael settled to hael under the context rule). Three single-letter carver anomalies (Stick 2 hal/val, Stick 8 meistroir, Stick 9 penacur) are marked as holes.",
+    "key_file": "coelbren.tsv",
+    "verification": [
+      "key confirms",
+      "historical consistency"
+    ],
+    "credits": [
+      {
+        "who": "ajbeling",
+        "role": "new cipher with solution",
+        "date": "2026-12-29",
+        "note": "Located the uncatalogued peithynen photograph on People's Collection Wales, transcribed the 17 carved staves blind with AI agents, decoded them with the published 1804/1840 Coelbren alphabet, and identified the poem as Lewis Glyn Cothi's Poem XV.",
+        "source": "https://www.peoplescollection.wales/items/1862"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-29",
+        "note": "Blind geometric transcription of 347 carved Coelbren glyphs across 17 oak staves."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Other three faces of each four-sided stick (48 concealed lines)",
+        "blocker": "needs-physical-access",
+        "detail": "The museum photograph shows only one face of each rotating oak stick (plus clipped edges of three adjacent faces). Reading the remaining 48 lines requires photographs of the other three faces at Carmarthenshire County Museum."
+      },
+      {
+        "item": "Three single-letter carver anomalies (Stick 2 hal, Stick 8 meistroir, Stick 9 penacur)",
+        "blocker": "illegible",
+        "detail": "Carved directly on the oak (HBAR for v, omitted l, mirrored LCHEV for RCHEV); preserved literally in transcription.tsv and marked in reading.md."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "peithynen-1876",
+        "label": "Seventeen front-facing oak staves (Sticks 1-17, bottom to top)",
+        "transcription": "transcription.tsv",
+        "decryption": "literal.txt",
+        "reading": "reading.md",
+        "translation": "translation_en.md",
+        "state": "read",
+        "language": "cy",
+        "read_share": 0.967,
+        "cipher_words": 91,
+        "holes": 3,
+        "summary": "Seventeen carved lines from Lewis Glyn Cothi's 15th-century praise poem to Hywel ab Dafydd ab Goronwy of Gwernant (Gwaith Lewis Glyn Cothi, 1837, Dosparth III, Poem XV, lines 1-65), carved bottom-to-top in Iolo Morganwg's Coelbren y Beirdd for the 1876 Wrexham National Eisteddfod.",
+        "note": "87/91 words (95.6%) exact from the image alone; 88/91 (96.7%) with one tilted-face image doubt (Stick 17 hael) settled by context. Three single-letter carver slips are bracketed as holes."
+      }
+    ]
+  }
+}

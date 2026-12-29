@@ -1,0 +1,27 @@
+# The 1876 Wrexham Eisteddfod Peithynen
+
+Carmarthenshire County Museum (*People's Collection Wales*, item 1862). Seventeen four-sided oak staves carved in Iolo Morganwg's *Coelbren y Beirdd* and read bottom to top (Stick 1 = lowest stave in the photograph, Stick 17 = highest stave), matching Lewis Glyn Cothi's *Cywydd i Hywel ab Dafydd ab Goronwy, o Wernan* (*Gwaith Lewis Glyn Cothi*, Dosparth III, Poem XV, Oxford 1837, pp. 214–217). Bracketed letters mark every departure from the literal key output.
+
+## Reading
+
+Y gwr teg â'r gweywyr tân
+Gwin ac aur [v]al eigion Gwy
+Draw y gwnaith yn Nhre Dreyr
+Pob rhai a ŷf pob rhyw win
+Pob rhyw wledd pob baril lawn
+Tri arglwydd chweugeinmlwydd gynt
+Arall unffyrf Iarll Henffordd
+Ac ynddi'n meistro[l]i'r drin
+Mae rhad yn llaw'r pena[d]ur
+Saint gynt a wisgynt yn iawn
+Ac a wywynt ei gweywyr
+Bwrw uchod ŵyth â'r braich dur
+A dreuliai y dur eilwaith
+Sain Sior iso'n is Aeron
+Priaf Tomas ab Dafydd
+Nid teg ydyw nid cadarn
+Nid gwr [h]ael dan garu r rhain
+
+## Secondary faces partially visible on tilted staves
+
+Three staves are slightly rotated so an adjacent face appears clipped along the ridge (excluded from the 17-line count): Stick 5 (S13B, line 19) `Bonedd Hywel yn benaf`; Stick 8 (S10B, line 30) `Ben baedd yn erbyn byddin`; Stick 17 (S01B, line 66) `Dan awyr ond nai [Owain]`.
