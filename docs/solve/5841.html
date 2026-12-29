@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 5841 · class C · priority 3.0 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 5841 · class C · priority 3.0 · attempted, open</p>
   <h1>5225 cipher notice in Le Figaro, 1879-07-24</h1>
   <p class="sub">Two lines of densely interleaved French and five-digit groups</p>
   <dl class="facts">
@@ -91,19 +91,22 @@ THE CIPHER
     - Müller's current cipher-advertisement index: https://www.apprendre-en-ligne.net/crypto/Figaro/index.php
 
 WHAT IS KNOWN
-  Status: The exact crop of the original newspaper was visually reviewed and listed only in the live unresolved query. No running reading of this notice was identified. Begins Je 03829 53901 69536. Distinct from nearby messages and from the separate same-issue DIA crop. Same dictionary code as 5838 (Book A); candidate book there.
-  Outcome so far: not yet attempted by the project
+  Known so far (checked 28 Dec 2026): 11 of 11 code words have a sure value (Tarruck Wheeler, issue #4799, 28 Dec 2026). The code is page and word of an alphabetical French dictionary (system: Daniel Navarro Leiva).
+  Still open: No open code word here; the dictionary is not identified.
+  History and prior art: The exact crop of the original newspaper was visually reviewed and listed only in the live unresolved query. No running reading of this notice was identified. Begins Je 03829 53901 69536. Distinct from nearby messages and from the separate same-issue DIA crop. Same dictionary code as 5838 (Book A); candidate book there.
+  Outcome so far: attempted, open: read in part (targets/figaro1879n5225)
   Check first: Work from the printed image and compare recurring headings and ciphertext with other dates. Preserve punctuation and case.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/figaro1879n5225/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/figaro1879n5225/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/figaro1879n5225/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -143,7 +146,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/figaro1879n5225/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+5841&amp;target=catalogue+5841
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -159,12 +162,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Two lines of densely interleaved French and five-digit groups (https://www.apprendre-en-ligne.net/crypto/Figaro/1879/18790724-5225.jpg; checked 2026-12-08 by dbourdeau with Codex) <a href="https://www.apprendre-en-ligne.net/crypto/Figaro/1879/18790724-5225.jpg" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 28 Dec 2026</span> 11 of 11 code words have a sure value (Tarruck Wheeler, issue #4799, 28 Dec 2026). The code is page and word of an alphabetical French dictionary (system: Daniel Navarro Leiva).</p><p class="ko"><i class="o">open</i> No open code word here; the dictionary is not identified.</p>
 
-
-<p><b>Status and prior art.</b> The exact crop of the original newspaper was visually reviewed and listed only in the live unresolved query. No running reading of this notice was identified. Begins Je 03829 53901 69536. Distinct from nearby messages and from the separate same-issue DIA crop. Same dictionary code as 5838 (Book A); candidate book there.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><b>History and prior art.</b> The exact crop of the original newspaper was visually reviewed and listed only in the live unresolved query. No running reading of this notice was identified. Begins Je 03829 53901 69536. Distinct from nearby messages and from the separate same-issue DIA crop. Same dictionary code as 5838 (Book A); candidate book there.</p>
+<p><b>Outcome so far.</b> attempted, open: read in part (targets/figaro1879n5225)</p>
 <p><b>Check first.</b> Work from the printed image and compare recurring headings and ciphertext with other dates. Preserve punctuation and case.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/figaro1879n5225/NOTES.md" rel="noopener">targets/figaro1879n5225/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/figaro1879n5225" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -187,7 +190,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=f06f71c1"></script>
+<script src="catalogue-data.js?v=bc347154"></script>
 <script src="site.js?v=9e65eb37"></script>
 </body>
 </html>

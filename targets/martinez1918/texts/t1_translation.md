@@ -1,0 +1,5 @@
+# 4 June 1918, XI/481.5/77, part 1, PDF p. 139
+
+{ } word restored by sense, not given by the numbers.
+
+Organise as quickly as possible a column with the forces of Colonel {Castañeda}, whom you will order to return to your city, the hundred men of Lt. Col. Resendis who are at La Boquilla, and the forces that you first took out on your recent expedition; it is to march at speed to make contact with the enemy at Zaragoza or wherever he may be. Send a messenger to Gen. Rueda Quijano so that you may beat him in combination; I recommend that you take every kind of precaution to avoid a failure. Likewise, please find out from Lt. Col. Resendis what men Gen. Rueda Quijano had with him, as well as the number of the enemy. I have knowledge that Major Miguel Gutiérrez had six hundred men, and Lt. Col. Torres no fewer than {three hundred}, with instructions to join the said General. When the column is organised you will report it, together with the hour of its departure. Affectionate greetings. The General commanding military operations, E. Martínez.

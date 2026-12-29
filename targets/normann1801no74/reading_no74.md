@@ -1,7 +1,7 @@
 # No 74 and its annex, Normann to the Duke of Württemberg, Paris, June 1801 (HStA Stuttgart, A 16 a Bü 707, views 451-456)
 
 <!-- Second pass, from the larger captures. *Italics*: in clear on the sheet. Upright: written in cipher, endings adapted to the sentence.
-[?x] = hole: a group is open or the value of the table does not fit; x is a proposal and is not counted. 125 of 129 cipher words read (119 with both copies, 6 settled by the third). A later re-check, not blind, reads einzulassen too: second_pass/recheck-axc.md.
+[?x] = hole: a group is open or the value of the table does not fit; x is a proposal and is not counted. 125 of 129 cipher words read (119 with both copies, 6 settled by the third). Two more blind copies of 28 Dec 2026 disagree on einzulassen: second_pass/recheck-axc.md.
 Word by word with the groups: second_pass/graded2_no74.tsv. The text of the first pass is in the first commit of this folder. -->
 
 *U. Nebenbericht nr. 74. d.d. Paris, 16. Jun. 1801. Durchlauchtigster Herzog, Gnädigster Herzog und Herr,*

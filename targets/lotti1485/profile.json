@@ -177,8 +177,8 @@
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on plaintext from external sources",
-  "method_basis": "The key was rebuilt from the contemporary decipherment written under the cipher of the sister letter no. 13 (same writer, 22 Aug 1485) and applied to no. 11 and its slip; four signs were added from no. 11 itself. Code signs for persons and five single-occurrence signs have no value.",
-  "key_evidence": "Lotti's own clear repeat of the letter, MAP LII no. 12 (3 Aug 1485), matches the reading passage by passage (Romagna passes; 'chi sia dux in questo passare'; 'a quo omnia intelligit'; 'qualche poco di tumulto'; Livorno and Porto Hercole; 'a Pisa buona guardia'; the poor man who would have come); see parallel_no12.md. The cipher was read before no. 12 was seen. Control: 495 of 622 letters in lexicon words against a maximum of 290 for 2000 shuffled keys.",
+  "method_basis": "The key was rebuilt from the contemporary decipherment written under the cipher of the sister letter no. 13 (same writer, 22 Aug 1485) and applied to no. 11 and its slip; four signs were added from no. 11 itself. Code signs for persons and four single-occurrence signs have no value.",
+  "key_evidence": "Lotti's own clear repeat of the letter, MAP LII no. 12 (3 Aug 1485), matches the reading passage by passage (Romagna passes; 'chi sia dux in questo passare'; 'a quo omnia intelligit'; 'qualche poco di tumulto'; Livorno and Porto Hercole; 'a Pisa buona guardia'; the poor man who would have come); see parallel_no12.md. The cipher was read before no. 12 was seen. Control: 501 of 625 letters in lexicon words against a maximum of 307 for 2000 shuffled keys.",
   "verification": [
    "independent clear copy",
    "key confirms",
@@ -212,6 +212,13 @@
     "date": "2026-12-25",
     "note": "Second reading of the letter and the slip, by the contributor's account from the signs alone and before PR #2738, with Perplexity (GPT-6.3 Astra); agrees with the reading here and proposes transit[u]ri for lines 4-5. No person checked the signs.",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/3958"
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "key corrected",
+    "date": "2026-12-28",
+    "note": "Two values from the decipherment of the time on Lotti's letters to Michelozzi (BNCF, Ginori Conti 29.83), which use the same key: R with a tail = cc (facciate), the square = rr (celerrime, torre). With Claude.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4782"
    }
   ],
   "contribution": [
@@ -220,10 +227,10 @@
    "sender or date identified"
   ],
   "key_file": "key.tsv",
-  "fraction_read": 0.888,
+  "fraction_read": 0.887,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "docs/_replay.py: 143 words of the reading in the cipher passages, 127 exactly as the key gives them, 10 with marked letters, 6 unread; 8 open code signs not counted.",
+  "fraction_read_source": "docs/_replay.py: 142 words of the reading in the cipher passages, 126 exactly as the key gives them, 10 with marked letters, 6 unread; 7 open code signs not counted.",
   "gaps": [
    {
     "item": "Code signs C1 and C2 (persons)",
@@ -231,7 +238,7 @@
     "detail": "no gloss on no. 13 covers them; no Medici key list of 1485 found."
    },
    {
-    "item": "Signs SA, OO, OD, QD, RX",
+    "item": "Signs SA, OO, OD, QD",
     "blocker": "too-short",
     "detail": "one occurrence each, no gloss."
    },
@@ -279,7 +286,7 @@
     "translation": "translation.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.892,
+    "read_share": 0.889,
     "reading_review": {
      "grade": "B",
      "by": "PR review of #2738 (AI agent, for the maintainers); not a person",

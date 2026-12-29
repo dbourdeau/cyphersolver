@@ -1,0 +1,11 @@
+# Critère n° 2 — table de l'image 8 appliquée à des pages non utilisées (écrit AVANT leur lecture)
+État au moment du hachage : la table (key.tsv) vient de la seule image 8 (f. 2v), où tout le chiffre est glosé ; il n'y a pas de passage non glosé, sauf les deux derniers groupes. Les images 7 (f. 2r), 20 (f. 14v) et 105 (f. 99v-100r) n'ont été vues qu'en vignette de 380 px, illisible, pour placer les recadrages. Elles servent de pages tenues à l'écart (au lieu de lignes tirées au sort dans l'image 8, que j'avais déjà lues toutes : un tirage n'y serait pas aveugle).
+Table : key.tsv, signes attestés sur l'image 8 ; exclus : « @ » (deux valeurs) et 31. Appliquée UNE fois par page, sans modification. Traits et accents ignorés (aucun contraste vu sur l'image 8).
+Chiffre des pages tenues à l'écart : transcrit par un agent séparé qui ne reçoit que des recadrages du chiffre, sans marge, sans table, sans langue ni sujet. Marge : transcrite par moi, qui connais la table, avant de voir la sortie de la table. Les deux fichiers sont hachés avant le calcul. Lignes illisibles : gardées avec « ? ».
+Mesures, par page :
+- M2 (principale, page glosée) : LCS(sortie, marge)/max(longueurs), normalisation de lib.py ; groupes absents = trous comptés.
+- M1 (demandée) : part de TOUS les groupes à la fois présents dans la table et entièrement couverts par des mots du lexique espagnol du dépôt (lang/lexicons/es.json.gz, fréquence ≥ 5, longueur ≥ 4, plus la petite liste écrite dans measure2.py), segmentation maximale.
+- Témoins : 200 tables aux valeurs permutées entre signes, graine 79547.
+Seuils, pour M1 comme pour M2 : ≥ 0,85 ET ≥ meilleur témoin + 0,30.
+Écrit d'avance : sur l'apprentissage M1 = 0,92 contre 0,71 au mieux pour les témoins ; M1 ne peut donc guère passer « + 0,30 », même avec une lecture juste (la segmentation libre est permissive). Un échec de M1 sera écrit comme un échec. Les trois pages seront rapportées, quel que soit le résultat.
+Annexe déclarée : la même mesure avec key_ext_predicted.tsv en plus (cases prédites par la régularité du tableau, écrites avant lecture) ; elle teste la régularité, elle ne remplace pas la mesure principale. Chaque case prédite rencontrée sera jugée confirmée ou non.

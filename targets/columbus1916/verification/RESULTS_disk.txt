@@ -1,0 +1,53 @@
+== T2 fit p.12 / held-out p.13 groups fit 149 test 30
+a = [15, 45, 59, 95]
+coverage 0.6000 controls max 0.4000 mean 0.1235 FAIL
+YA DE ACUERDO CON [g] LE SI [a] [r] [a] [y] [u] [r] [q] [u] [i] [z] [o]
+== T2 p.12 groups fit 149 test 149
+a = [15, 45, 59, 95]
+coverage 0.8255 controls max 0.3960 mean 0.2162 FAIL
+[m] [u] [y] DELI [c] [a] [a] [d] [a] [s] NUESTRAS [r] EL [a] [c] [i]
+[n] ES CON ESTADOS SU NIDOS
+[i] [n] CIDE [n] [t] [e] VILLA [a]
+MARCHE
+[a] VERACRUZ [y] TOME TODA CLASE DE PRECAUCIONES
+[i] [n] TENT EN DESEMBARCAR MARINOS AMERICA NO [s] LOS BATA [v]
+== T3 fit p.21 / held-out p.22-23 groups fit 84 test 106
+a = [20, 38, 77, 79]
+coverage 0.7453 controls max 0.3019 mean 0.1415 FAIL
+[a] [r] [n] [i] CION
+PLAZA
+[e] [v] EN [t] [o]
+ABSOLUTA [r] ES [e] [r] [v] [a]
+ADMINISTRADOR [a] [d] UANA
+ES [o] [a] [c] [o] MANDAN [c] [i] [a]
+SALIDA
+EMBARCA CION
+PUERTO
+ESTA [c] [o] MANDAN [c] [i] [a]
+== T3 whole groups fit 190 test 190
+a = [20, 38, 77, 79]
+coverage 0.7842 controls max 0.3368 mean 0.2100 FAIL
+HABER
+[i] [n] CIDE [n] [t] [e] INTERNA CION AL
+ESTADOS UNIDOS TEMESE [i] [n] [t] [e] [r] [v] EN CION
+ESTAR [p] [r] [e] [v] EN IDOS AL [i] STANDO GUAR [n] [i] CION
+PLAZA
+[e] [v] EN [t] [o]
+ABSOLUTA [r] ES [e] [r] [v] [a]
+ADMINISTRADOR [a] [d] UANA
+ES [o] [a] [c] [o] MANDAN [c] [i] [a]
+SALIDA
+EMBARCA CION
+PUERTO
+ESTA [c] [o] MANDAN [c] [i] [a]
+== T1 (expected to fail) groups fit 155 test 155
+a = [26, 33, 66, 96]
+coverage 0.2581 controls max 0.3677 mean 0.2048 FAIL
+[m] [r] [k] DE [s] [k] [k] [a] [i] [e] [z] [d] [u] [r]
+[b] [f] [e] [a] [h] ES [n] [u] [u]
+[n] [e] [u] [w] [g] [l] [u] [u] [b] [t] [n] [k] [i] [w] [k] [s] [d] [b] [s] [r] [k] [o] [a] [s]
+[i] [f] ES [f] [w]
+[k] [e] [w] [c] [e] [a] [d] [k] [a] [m] NO [s] [w] [h] [e] BAIO [k] [m] INUY [a] [s] [t] [u] [l] [d]
+[b] [d] [z] [y] [s] [r] AL PESE [s] [t] [f] [u] [c] [i] [r] [e] [a] NO [d] [o] UNA [k] HIEL [g] [t] [o] [a] [u] [o] [h] LOS [d]
+[k] [r] [o] UN [l] [p] [s] [f] [u] [s] [s] LO [h] [s] [t] LA [b] [w] [o] [i] [t]
+python3 -I -B disk.py  14.06s user 0.03s system 99% cpu 14.098 total

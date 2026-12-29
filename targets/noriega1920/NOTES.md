@@ -18,7 +18,7 @@ Status: read (`25/26` cipher words exact = `96.2%`, `1` hole; `148/149` cipher t
   5. **p. 44, L2 no. 6 (`voluntarios`):** `85` → **`89`** (`s`). Clear `89` before `conocedores` (row `2/6/8`, col `9` = `s`).
   6. **p. 44, L6 no. 1 (`citado`):** `65` → **`85`** (`o`). Clear `85` before `Resp.`.
   - On p. 44 L4 no. 3 (`c[a]mpaña`), the scan has `97` (`g`, crossed by a descender loop from the line above) where `91` (`a`) is needed; kept as `97` and bracketed as `c[a]mpaña`.
-  - Clear-text re-check on p. 43–44 also confirmed `San Luis Allende` (split across the line break as `Allen / de` under the folio stamp `40`) and `aprovecharán en ayuda` (ending under a dark pen flourish).
+  - Clear-text re-check on p. 43–44 also confirmed `San Luis Allende` (split across the line break as `Allen / de` under the folio stamp `40`) and `aprovechar[án] su ayuda` (ending under a dark pen flourish).
 
 ## Cipher System
 Two-digit homophonic substitution arranged as a 3-row alphabetical table (second digit = column `1..9, 0`; first digit = row), with all 39 attested codes fitting the table cleanly (zero non-table homophones). Tarruck Wheeler (issue `#4729`) gave the table in this form first:
@@ -40,3 +40,8 @@ Two-digit homophonic substitution arranged as a 3-row alphabetical table (second
 
 - `97` in *c[a]mpaña* (p. 44, line 4) - read: 97; checked: image, decode, transcription; a stroke from the line above crosses it; the key needs 91.
 - the six numbers listed above - read: 22, 41, 28, 85, 89, 85; checked: image, decode, transcription; the scan agrees with issue #4729.
+
+## Correction of 28 December 2026
+
+- p. 44, third written line, clear text: *y aprovechar[án] su ayuda*, not *en ayuda*. Brice Dudout (model review on PR #4727) compared the sheet; no cipher word changes.
+- The first figure of p. 43, line 6 can be taken for 52, 92 or 22; the table needs 22 (same review).

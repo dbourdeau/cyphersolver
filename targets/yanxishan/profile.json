@@ -1,0 +1,179 @@
+{
+ "schema_version": 1,
+ "target": "yanxishan",
+ "title": "Telegrams in private four-digit codes, Yan Xishan papers, Academia Historica (0725-028, 0564-004, 0478-062)",
+ "documents": [
+  {
+   "id": "0725-028",
+   "shelfmark": "Academia Historica, Taipei, Yan Xishan papers 116-010108-0725-028 (file copy 116-010108-0178-066)",
+   "date": "27 Dec 1936 in the catalogue; 22 Dec 1936 on the copy; filed in a 1930 volume (unsettled)",
+   "year": "unknown",
+   "country": "China",
+   "route": "Li Zongren (relayed by Wang Yicheng) -> Jia Jingde",
+   "language": "Chinese",
+   "pages": 3,
+   "cleartext_in_document": "unknown",
+   "plaintext": {
+    "location": ["interlinear", "separate collection"],
+    "source": "Characters written over the code groups on the item; the 錄存 file copy 116-010108-0178-066 names the codes 今密 and 平密 and gives the text."
+   },
+   "length": {
+    "tokens": 199,
+    "unit": "code groups",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Two independent readings by models from the same captures (second reading blind to the first); consensus tables in consensus-frozen/. No image in this folder.",
+    "image_quality": "fair",
+    "notes": "Count is the private-code positions only (今密 34, 平密 165); public-code address and closing groups are not counted. The lower part of page 1 is badly damaged."
+   }
+  },
+  {
+   "id": "0564-004",
+   "shelfmark": "Academia Historica, Taipei, Yan Xishan papers 116-010108-0564-004 (file copy 116-010108-0097-004)",
+   "date": "13 Jan 1926",
+   "year": 1926,
+   "country": "China",
+   "route": "Zhang Rupin -> Taiyuan",
+   "language": "Chinese",
+   "pages": 2,
+   "cleartext_in_document": "unknown",
+   "plaintext": {
+    "location": ["interlinear", "separate collection"],
+    "source": "Characters written over the code groups on the item; the 錄存 file copy 116-010108-0097-004 names the codes 備密 and 濟密 and gives the text."
+   },
+   "length": {
+    "tokens": 94,
+    "unit": "code groups",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Two independent readings by models from the same captures (second reading blind to the first); consensus tables in consensus-frozen/. No image in this folder.",
+    "image_quality": "fair",
+    "notes": "Count is the 備密 positions only; public-code groups are not counted. The text quotes a telegram sent in 濟密, which has no table."
+   }
+  },
+  {
+   "id": "0478-062",
+   "read": "not read",
+   "shelfmark": "Academia Historica, Taipei, Yan Xishan papers 116-010108-0478-062",
+   "date": "31 Oct 1924 (received)",
+   "year": 1924,
+   "country": "China",
+   "route": "Zhang Xiyuan -> Wu Peifu",
+   "language": "Chinese",
+   "cleartext_in_document": "unknown",
+   "plaintext": {
+    "location": ["none"],
+    "source": "No plaintext or decipherment found for this item."
+   },
+   "length": {
+    "tokens": 20,
+    "unit": "code groups",
+    "measured": false,
+    "file": "criterion-frozen/CIBLE-0478-062-groupes.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "The 20 groups listed in criterion-frozen/CIBLE-0478-062-groupes.txt; two groups have a second possible reading (2830 or 2870, 9573 or 9533).",
+    "image_quality": "unknown",
+    "notes": "Code name 真密. The criterion was hashed before the tables were applied."
+   }
+  }
+ ],
+ "system": {
+  "types": ["code"],
+  "summary": "Four-digit groups, one Chinese character per group, in private codes named 今密, 平密, 備密 and 真密, apart from the public telegraph code used for headers; how the private tables are built is unknown.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "4",
+   "separation": "unknown"
+  },
+  "distinct_symbols": "unknown",
+  "diacritics": "unknown",
+  "homophones": "unknown",
+  "nomenclator": "unknown",
+  "nulls": "unknown",
+  "key_order": "unknown",
+  "word_division": "none",
+  "sibling_key": "The public telegraph code (tables of targets/sunyatsen) is used for the address and closing groups; no private code is known to share a table with another.",
+  "notes": "Level 1 consensus pairs: 今密 8, 平密 20, 備密 45. In 備密, 電 and 長 each have two groups in both readings (homophones or a mix with 濟密, undecided)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Characters written over the groups on 0725-028 and 0564-004 and the 錄存 file copies 116-010108-0178-066 and 116-010108-0097-004. Nothing found for 0478-062. A search of the DECODE metadata found no record (28 Dec 2026).",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": ["images", "transcription", "known plaintext"],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout opened the images in his own browser on the Academia Historica site (private use) and directed the work; the readings were made by models.",
+  "tools": [
+    "two independent readings of the digits",
+    "pairing of groups with glossed characters by position",
+    "coverage test against 200 random tables of the same size (seed 2812)"
+  ],
+  "models": "unknown",
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "access",
+   "what": "Images of the three items viewed on the Academia Historica site in the browser of Brice Dudout; none kept in the repository.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "First reading (reader A) of the digits and glosses of 0725-028 and 0564-004, and of the 20 groups of 0478-062.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "key from source",
+   "technique": ["plaintext matching"],
+   "what": "Groups paired with the glossed characters by position, giving partial tables for 今密, 平密 and 備密; the glosses checked against the file copies.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "prediction",
+   "what": "Criterion (coverage >= 0.85, >= best random table + 0.30, plausible sentence) written and hashed before the tables were applied to 0478-062.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Second reading (reader B) of the same captures, blind to the first and hashed before comparison; 88% digit agreement on 0725-028 and 94% on 0564-004, public-code parts included.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "technique": ["manual reconstruction"],
+   "what": "Consensus tables from the two readings (level 1: same digits and character; level 2: completed from both, to be confirmed); 78 disagreeing positions listed, not resolved. Of reader A's 104 complete pairs, 73 are confirmed, 20 contradicted, 11 not checkable.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "technique": ["other"],
+   "what": "Hashed criterion applied to the 20 groups of 0478-062, fourth pass after the second reading: 今密 0/20, 平密 0/20, 備密 1/20 (1731), union 1/20 at levels 1 and 1+2. The failure had been predicted in writing.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Partial tables of three private codes built by pairing code groups with the characters written over them on 0725-028 and 0564-004; 0478-062 has no plaintext and the tables do not read it.",
+  "contribution": ["transcription", "key recovered"],
+  "verification": ["independent clear copy"],
+  "provenance": "project"
+ }
+}

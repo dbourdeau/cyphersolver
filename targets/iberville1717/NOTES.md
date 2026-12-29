@@ -87,7 +87,9 @@ transcriptions here, the table and the measurement are those from **before** the
 - R8071 P10 L6, P14 L6, P16 L4 and R8072 P16 L1: struck groups, to be looked at by a person.
 
 ## Remaining gaps
-- **No despatch without a decipherment has been read.** The twelve despatches of the volume with no plaintext over them
+- **No despatch without a decipherment has been read here.** Seven of them (R8075, R8078, R8080, R8081, R8086-R8088) were
+  read elsewhere by Mark Vladimir Prizmic with another table, column III of the key form in Add MS 32263 ff. 4-5 (DECODE
+  R7539): working paper of 23 December 2026, https://zenodo.org/records/25575310 (issue #4785). The twelve despatches of the volume with no plaintext over them
   (catalogue no. 294, removed in September 2026 and listed as readable with keys in hand; see lead 11327) are mostly
   Châteauneuf's and La Marck's. **This table is not their key.**
 - About 70% of the groups of R8071 and R8072 have no value: most numbers occur on too few lines.
