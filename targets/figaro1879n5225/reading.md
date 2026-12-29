@@ -1,6 +1,6 @@
 # Reading (French)
 
-By Tarruck Wheeler with Claude (issue #4799, CC BY 4.0). The key gives the basic form of a word; endings, accents and the filling out of the shortened clear words are the contributor's. [...] = a code word without a value; [?word] = a doubtful word. The straight output of the key is in decryption.txt.
+By Tarruck Wheeler with Claude (issues #4799 and #4907, CC BY 4.0). The key gives the basic form of a word; endings, accents and the filling out of the shortened clear words are the contributor's. [...] = a code word without a value; [?word] = a doubtful word. The straight output of the key is in decryption.txt.
 
 ## 3 July 1879
 
@@ -12,7 +12,7 @@ Photographie, [?séance] urgente. Pourquoi faites-vous lire [?province] Tenez au
 
 ## 17 July 1879
 
-Merci, avez eu pitié souffrances. Soyez bénie. M'occupe de [?témoignage]. Toujours urgent connaître projets. Faites souverain bonheur de l'être dont vous possédez la vie.
+Merci, avez eu pitié souffrances. Soyez bénie. M'occupe de [?témoignage]. Toujours urgent connaître projets. Faites souvent bonheur de l'être dont vous possédez la vie.
 
 ## 24 July 1879
 
@@ -42,13 +42,37 @@ Merci. Espère longue lettre Paris. J'y reviens jeudi.
 
 Voyez mardi dernier. Espère être Lyon lundi 22. Urgent moi savoir avant que vous partiez. Écrivez Paris. Me prosterne, baise vos pieds.
 
+## 29 September 1881
+
+Rien trouvé mercredi. Compte absolument [...] vendredi.
+
+## 30 September 1881
+
+Trouvé poste aujourd'hui. À 6 heures pas [?dépêche]. J'attends [?ravissement] ou [?désolation]. Moi pas partir avant samedi soir. Mais [?impossible], mère attendue mardi. J'espère encore combiner.
+
+## 13 October 1881
+
+Merci. Tout arrivé bien intact. Mais [?dégrisé] souvent. J'[?accepte] [?passe-temps]. Vous sortirez jamais de mon cœur.
+
+## 18 October 1881
+
+Merci, ma bien-aimée. J'espère [?écourter], [?clore] [?tournée] avec vous et trouver Paris incognito du 27 au 31. [?Nécessaire] m'y écrire alors poste restante détails rendez-vous, et vous [?réclamer] K L M aussitôt.
+
+## 23 October 1881
+
+J'implore renseignements pour combiner retour. Je compte coucher grand [?hôtel] jeudi sauf contre-ordre. Je baise adorables menottes.
+
+## 24 October 1881
+
+Vous résigner me désespère. Écrivez ici pour mercredi, puis [...] Paris.
+
 ## 13 July 1886
 
 Merci de ta tendresse, de tes baisers, de tes sourires. Je t'adore, j'embrasse tes chers petits pieds. J'avais besoin de le dire.
 
 ## 17 July 1886
 
-Si continuer nécessaire, prenez précaution odieuse mais indispensable. Cela seulement [sûr]. Après plusieurs mois on établit congestion et [?bénéfice] douteux. En attendant prenez bains très chauds, puis de siège, de pieds avec moutarde et sinapismes sur intérieur des cuisses. Dans [?caisse] trouverez pilules, 3 par jour, et infusion pour 2 litres. Dangereux, prudence. Confiance, espérance.
+Si continuer nécessaire, prenez précaution odieuse mais indispensable. Cela seulement [sûr]. Après plusieurs mois on établit congestion et [?bénéfice] [?douteux]. En attendant prenez bains très chauds, puis de siège, de pieds avec moutarde et sinapismes sur intérieur des cuisses. Dans [?caisse] trouverez pilules, 3 par jour, et infusion pour 2 litres. [?Dangereux], prudence. Confiance, espérance.
 
 ## 18 July 1886
 
@@ -64,7 +88,7 @@ J'ai reçu 2 lettres le 19. Faculté dit rien sûr avant 2 mois. [?Orthographe] 
 
 ## 27 July 1886
 
-Suis qu'un pauvre prisonnier très dévoué, qui demande être jamais expulsé de votre cœur. Écrivez poste restante à la mer. Voici [...] annonce. 28 [?apparition], 29 [?présence], 30 [?promenade], 31 [?atelier], ensuite bonheur, adoration.
+Suis qu'un pauvre [?prisonnier] très dévoué, qui demande être jamais expulsé de votre cœur. Écrivez poste restante à la mer. Voici [...] annonce. 28 [?apparition], 29 [?présence], 30 [?promenade], 31 [?atelier], ensuite bonheur, adoration.
 
 ## 31 July 1886
 
@@ -76,7 +100,7 @@ J'ai reçu lettre et je réponds. Lundi soir je [?renonce] projet si rien nouvea
 
 ## 8 August 1886
 
-Avez-vous [?notifié] événement? Envoyez-moi détails par occasion exceptionnellement sûre. Croyez-vous notaire ferait surveiller correspondance? Nouvel effort plus efficace semaine prochaine. Je travaille [...] [...] pénible. Toutes vos annonces m'affligent. J'use littéralement photographie de baisers. Dorénavant numéro 77.
+Avez-vous [?notifié] événement? Envoyez-moi détails par occasion exceptionnellement sûre. Croyez-vous notaire ferait [?surveiller] correspondance? Nouvel effort plus efficace semaine prochaine. Je travaille [...] [...] pénible. Toutes vos annonces m'affligent. J'use littéralement photographie de baisers. Dorénavant numéro 77.
 
 ## 14 August 1886
 
@@ -88,7 +112,7 @@ Votre résignation m'attendrit profondément. Si vous m'aimez, soyez heureuse. P
 
 ## 28 August 1886
 
-Ma pauvre mignonne, que je voudrais veiller à votre chevet, vous dorloter et vous guérir plus vite à force de tendresse! Soyez excessivement prudente, soignez votre ennui. Dites-moi vérité. [?Pardonnez]-moi vos souffrances. Je vous [?redonne] mon cœur, ma vie. Je vous aime et vous appartiens.
+Ma pauvre mignonne, que je voudrais veiller à votre chevet, vous dorloter et vous guérir plus vite à force de tendresse! Soyez excessivement prudente, [?soignez] votre ennui. Dites-moi vérité. [?Pardonnez]-moi vos souffrances. Je vous [?redonne] mon cœur, ma vie. Je vous aime et vous appartiens.
 
 ## 1 September 1886
 
@@ -100,7 +124,7 @@ Je comprends difficulté écrire et j'[?apprécie] [?prudence], mais quelle affr
 
 ## 7 September 1886
 
-Désolé avoir pas mieux profité de liberté épistolaire. Cependant [?minuit], avoir écrit un mot hôtel. Fatigue est bien [?lourde], mais je trouve courage dans souvenir, dans espérance. Je baise vos mains divines, mon avenir adoré.
+Désolé avoir pas mieux profité de liberté épistolaire. Cependant [?minuit], avoir écrit un mot hôtel. [?Fatigue] est bien [?lourde], mais je trouve courage dans souvenir, dans espérance. Je baise vos mains divines, mon avenir adoré.
 
 ## 10 September 1886
 

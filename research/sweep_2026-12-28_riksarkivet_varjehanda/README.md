@@ -22,6 +22,11 @@ passages, in a volume that the 19 Dec 2026 sweep (`research/sweep_2026-12-19_rik
 - Requests to lbiiif.riksarkivet.se: about 290 in all (two collections, three manifests, 263 images and about 20
   enlarged regions), one at a time.
 
+**Added at review, 29 Dec 2026.** The letter is the one in issue #4055, filed on 25 Dec 2026 by gauthierpiarrette with a key and a reading (about 46 of
+50 cipher words by their count). It was not yet in the repository when this sweep ran. The row is kept as a second, independent copy of the
+numbers and is not merged into `research/leads.json`. The two copies differ in two places: `24.34.99.24.50` here is `24.84.99.24.50` in #4055
+(its key has no letter for 34), and `45 69` here is one number, 4569, there.
+
 ## Search terms
 
 None: both volumes were paged image by image, not searched.

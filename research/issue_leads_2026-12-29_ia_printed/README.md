@@ -15,4 +15,5 @@ p. 392 only adds who signed the letter.
 
 **Not done:** the live DECODE site and Cryptiana were not opened (local lists and a web search only). The keys in Fiedler II, Révay and Láng were not tried on the Szluha letter.
 
-**What the finder searched:** about 70 Internet Archive volumes, and full-text searches for editors' notes on missing keys in seven languages. The list of volumes is not in the issue.
+**What the finder searched:** about 70 Internet Archive volumes, and full-text searches for editors' notes on missing keys in seven languages. The finder posted the list on 29 December 2026: 81 items
+scanned (75 different volumes) and 13 that failed to download and were not searched. It is in [`searched_volumes.md`](searched_volumes.md).

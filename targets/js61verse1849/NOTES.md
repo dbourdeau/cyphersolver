@@ -23,7 +23,7 @@ This folder is one of four split from pull request #4594, one folder per key. Th
 
   - The g of "Fryg-" is written again across the line break.
   - "skini" has one n, as the cipher gives it; the standard spelling is "skinni".
-- **Translation:** "Markús longed to find the maiden, wrapped in her desire; she was a woman [...] wrapped in comb-skin (?)." The sense of "um kvaðar mót / kamba skini" is not clear to us; it may be a kenning.
+- **Translation:** "Markús longed to find the maiden, wrapped in a lustful mind; she was a woman [...] wrapped in comb-skin (?)." The sense of "um kvaðar mót / kamba skini" is not clear to us; it may be a kenning.
 - Image 79 has "Endað 18/3 1849 B.Bjarnason" in clear. The record places that on 37v, so the folio of image 79 is not settled. B.B.S. fits Björn Bjarnason as well as Björnsson.
 
 ## mós or mót (looked at again after the review of #4594)

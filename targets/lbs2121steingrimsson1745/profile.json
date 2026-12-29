@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "lbs2121-65r",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Reykjavík, Landsbókasafn Íslands, Lbs 2121 4to, f. 65r",
    "date": "15 November 1745",
    "year": 1745,
@@ -63,7 +63,7 @@
   },
   {
    "id": "lbs1304-44r",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Reykjavík, Landsbókasafn Íslands, Lbs 1304 8vo, f. 44r",
    "date": "1821",
    "year": 1821,
@@ -274,7 +274,7 @@
     "reading": "texts/lbs2121_65r_reading.md",
     "translation": "texts/lbs2121_65r_translation.md",
     "language": "is",
-    "state": "read in part",
+    "state": "decoded, not read",
     "read_share": 0.571,
     "cipher_words": 7,
     "holes": 3,
@@ -293,6 +293,7 @@
     "read_share": 0.667,
     "cipher_words": 12,
     "holes": 4,
+    "reading_review": {"grade": "B", "by": "PR review of #4922 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "One Icelandic sentence, an owner's note; four of twelve words have a letter that is not counted. Read from the files, not compared with the image."},
     "summary": "Jón Steingrímsson owns this saga book and wrote it himself.",
     "note": "Cipher words, a word with any letter not counted being a hole (scripts/recount.py). From the image alone 4 of 12; with doubtful signs settled by context (26 Dec 2026 rule) 8 of 12. The ring-foot s (þessa, sjálfur, skrifað) and the dotted-P g (Steingrímsson, og) count because two or more different words fix them."
    },
@@ -304,7 +305,7 @@
     "reading": "texts/lbs1304_44r_reading.md",
     "translation": "texts/lbs1304_44r_translation.md",
     "language": "is",
-    "state": "read in part",
+    "state": "decoded, not read",
     "read_share": 0.0,
     "cipher_words": 2,
     "holes": 2,

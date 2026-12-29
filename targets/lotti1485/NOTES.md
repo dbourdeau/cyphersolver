@@ -26,7 +26,24 @@ The next letter in the filza, no. 12 (Rome, 3 August 1485), is Lotti's own clear
 
 ## The same key in six letters to Niccolò Michelozzi (issue #4782, 28 Dec 2026)
 
-Tarruck Wheeler, with Claude, found that this key opens five letters of 1484 and 1485 from Rome to Niccolò Michelozzi (Florence, BNCF, Ginori Conti 29.83, cc. 22r, 23r, 24r, 26r, 29r; catalogue 11371), and that their writer is Luigi Lotti. Cc. 23r and 24r are signed "Tuus Loisius Andree Lott..", seen in the review. The review ran the key over the first cipher line of c. 29r and got *l'amico dice che per buono respecto*, as the note of the time above it says. These notes give two values used here: R with a tail = cc (*uccella*, c. 24r) and the square = rr (*torre*, c. 29r). The letter of 10 November 1486 (c. 33r) has another key. The letters are not in this folder: the sign-by-sign copy has been asked for.
+Tarruck Wheeler, with Claude, found that this key opens five letters of 1484 and 1485 from Rome to Niccolò Michelozzi (Florence, BNCF, Ginori Conti 29.83, cc. 22r, 23r, 24r, 26r, 29r; catalogue 11371), and that their writer is Luigi Lotti. Cc. 23r and 24r are signed "Tuus Loisius Andree Lott..", seen in the review. The review ran the key over the first cipher line of c. 29r and got *l'amico dice che per buono respecto*, as the note of the time above it says. These notes give two values used here: R with a tail = cc (*uccella*, c. 24r) and the square = rr (*torre*, c. 29r). The letter of 10 November 1486 (c. 33r) has another key and its own folder, `targets/lotti1486`.
+
+On 29 December 2026 the contributor posted a copy of the signs. It is in `michelozzi/`: transcription.txt (558 signs, with the notes of the time), key_added.tsv (12 signs that no. 11 does not have), decode.py, decryption.txt, words.tsv, reading.md and translation.md. The notes between the lines are a decipherment of the time, so these five letters were read then; the new part is the writer, the match with this key and the copy.
+
+| Leaf | Date as written | Words | As the key gives them | Completed by the note above | Open |
+|---|---|---:|---:|---:|---:|
+| c. 22r, postscript | February 1484 | 7 | 4 | 2 | 1 |
+| c. 23r | 5 March 1484 | 14 | 9 | 4 | 1 |
+| c. 24r | 5 March 1484 | 32 | 28 | 1 | 3 |
+| c. 26r | 28 April 1485 | 22 | 21 | 1 | 0 |
+| c. 29r | 23 August 1485 | 37 | 33 | 3 | 1 |
+| all | | 112 | 95 | 11 | 6 |
+
+So 106 of 112 cipher words are read (94.6%). "Completed" means that a short form, a slip or an unsure sign is settled by the note of the time over the word (*semer* for semper, *nris* for nostris, theta for cardinale). The count of 126 of 142 at the head of these notes is for the letter to Lorenzo and its slip only.
+
+Test (`python targets/lotti1485/michelozzi/decode.py --test`): with key.tsv unchanged, the output matches the notes at 0.902; the best of 1,000 keys with shuffled values has 0.298. The review compared two lines of c. 26r (lines 18 and 22, 27 signs) with the library's image and found no difference. The other lines were not compared sign by sign.
+
+The contributor thinks that the letters dated February and March 1484 are of 1485, because the Florentine year began on 25 March, and gives reasons from the letters. The dates here are as written.
 
 ## Human image check
 
@@ -67,6 +84,9 @@ For lines 4-5 the proposal is *nomen ducis transit[u]ri ignorat*, "he does not k
 - The sense of l.4-5 ("nomen ducis transit-ri ignorat") - blocker: open-codes; the letters are read but the sentence depends on the unread signs around it.
 - The clear words on slip l.3 - blocker: illegible; small hand at 1272 px.
 
+- Michelozzi letters: two signs before *del* on c. 22r (N1, N2) - blocker: too-short; one occurrence each, and the note over them is hard to read (andegauense?).
+- Michelozzi letters: the cardinal on c. 23r l.7 (theta, no note), *premio* with the o after it, and *ci* on c. 24r, *foce* on c. 29r - blocker: illegible; the signs give premo, o, co and fobe, and the notes do not settle them.
+
 ## Escalation
 
 - [x] siblings: no. 13 (22 Aug 1485) gives the key through its contemporary gloss; no. 12 (3 Aug 1485) is the writer's clear repeat of this letter (parallel_no12.md).
@@ -80,7 +100,8 @@ For lines 4-5 the proposal is *nomen ducis transit[u]ri ignorat*, "he does not k
 
 - `python3 targets/lotti1485/decode.py` (writes decryption.txt); `python3 docs/_replay.py lotti1485 --check`
 - `python3 targets/lotti1485/control.py` (about 2 s)
+- `python targets/lotti1485/michelozzi/decode.py --test`
 
 ## Who
 
-William L. L. Williams V (williamsv) directed the work and checked the images. The Gemini agent (Google) built the key from the no. 13 gloss and made a first decryption. Anthropic Claude Opus 5.5 transcribed no. 11 and the slip by shape, added four signs, read and translated, ran the control and wrote this folder. Sender: Andrew Beling (PR #1576).
+William L. L. Williams V (williamsv) directed the work and checked the images. The Gemini agent (Google) built the key from the no. 13 gloss and made a first decryption. Anthropic Claude Opus 5.5 transcribed no. 11 and the slip by shape, added four signs, read and translated, ran the control and wrote this folder. Sender: Andrew Beling (PR #1576). Tarruck Wheeler, with Claude (Anthropic), found the key in the letters to Michelozzi and copied and read them (issue #4782, CC BY 4.0); no person has checked those signs.

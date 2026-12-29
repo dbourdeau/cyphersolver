@@ -32,7 +32,7 @@
         "by": "llm from images",
         "source": "https://avr.org.ua/viewDoc/28346",
         "image_quality": "fair",
-        "notes": "Transcribed complete pages 1-6 (entries 001-172: all 118 rows with ciphered birthplaces, 135 cipher words, 909 letters) from enlarged crops of ЦДВР acdvr-31-14-005 (avr.org.ua record 28346); corrected in the PR review of 29 Dec 2026; pages 7-21 (entries 173-952) remain open."
+        "notes": "Transcribed complete pages 1-6 (entries 001-172: all 118 rows with ciphered birthplaces, 135 cipher words, 909 letters) from enlarged crops of ЦДВР acdvr-31-14-005 (avr.org.ua record 28346); corrected in the PR review of 29 Dec 2026; pages 7-21 by Tarruck Wheeler with Claude, issue #4927, as a list of different words (pages7_21.tsv)."
       }
     }
   ],
@@ -40,7 +40,7 @@
     "types": [
       "polyalphabetic"
     ],
-    "summary": "Word-resetting period-8 Gronsfeld shift [2, 3, 4, 1, 2, 3, 2, 3] over the 33-letter Ukrainian alphabet (абвгґдеєжзиіїйклмнопрстуфхцчшщюяь, with ґ at index 4 and ь at index 32).",
+    "summary": "Word-resetting period-6 Gronsfeld shift [2, 3, 4, 1, 2, 3] over the 33-letter Ukrainian alphabet (абвгґдеєжзиіїйклмнопрстуфхцчшщюяь, with ґ at index 4 and ь at index 32).",
     "symbol_kind": "letters",
     "distinct_symbols": 33,
     "diacritics": {
@@ -70,12 +70,13 @@
       "cleartext context"
     ],
     "attack": "ciphertext-only",
-    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed pages 1-6, Tarruck Wheeler pages 7-21. No person has checked the readings.",
     "models": [
-      "Gemini (Google), 28 Dec 2026: inspected avr.org.ua record 28346, recovered the 33-letter Ukrainian alphabet (with ґ at index 4) and word-resetting period-8 key [2, 3, 4, 1, 2, 3, 2, 3], transcribed complete pages 1-6 (118 cipher rows / 135 words / 909 letters) letter by letter with clerical slips preserved, and built replay and 5,000-trial null controls."
+      "Gemini (Google), 28 Dec 2026: inspected avr.org.ua record 28346, recovered the 33-letter Ukrainian alphabet (with ґ at index 4) and word-resetting period-8 key [2, 3, 4, 1, 2, 3, 2, 3], transcribed complete pages 1-6 (118 cipher rows / 135 words / 909 letters) letter by letter with clerical slips preserved, and built replay and 5,000-trial null controls.",
+      "Anthropic Claude (pages 7-21 and the key of six steps, issue #4927)"
     ],
     "first_date": "2026-12-28",
-    "last_date": "2026-12-28"
+    "last_date": "2026-12-29"
   },
   "solution": [
     {
@@ -108,22 +109,37 @@
       "kind": "verification",
       "what": "PR review of #4726 (AI agent): pages 1-6 compared with the scan; 62 rows corrected (Сілець, Кудрявці, Дальнич, Куликів and Кукизів now exact), words that are no known place put in brackets. 53 of 135 words exact.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "solver",
+      "technique": [
+        "key-structure hypothesis"
+      ],
+      "what": "Tarruck Wheeler, with Claude: the key has six steps, not eight. Checked on both parts: of the letters in ninth place or later, six steps give 22 of 29 on pages 1-6 and 19 of 24 on pages 7-21; eight steps give 0 and 1.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "transcription",
+      "what": "Tarruck Wheeler, with Claude: pages 7-21, 236 different words in 707 entries; 399 entries exact.",
+      "result": "partial"
     }
   ],
   "outcome": {
     "class": "not read",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "Exact 33-letter Ukrainian alphabet (with ґ) and word-resetting period-8 shift [2, 3, 4, 1, 2, 3, 2, 3] recovered and applied to complete pages 1-6 (118 cipher rows, 135 cipher words, 909 letters: 53/135 = 39.3% exact words, 82 with a bracket); pages 7-21 (780 rows) remain open.",
-    "key_evidence": "Single period-8 shift over the 33-letter Ukrainian alphabet independently decrypts 40+ Galician villages across complete pages 1-6 matching the clear-text death/burial localities on the same sheets and passes two 5,000-trial null controls (z = 10.49 and z = 12.72, 0/5000).",
+    "method_basis": "Shift of six steps [2, 3, 4, 1, 2, 3] over the 33-letter Ukrainian alphabet, found from the cipher words and begun again at each word. 70 of 135 cipher words exact on pages 1-6, 399 of 707 entries on pages 7-21.",
+    "key_evidence": "Villages named in clear in the columns of death and burial come out of the cipher column. Pages 1-6: z = 11.65 and 14.29 against 5,000 random keys each, none as high.",
     "contribution": [
       "transcription",
       "key recovered"
     ],
     "fraction_read_method": "measured",
-    "fraction_read_source": "reading.md: 53 exact cipher words and 82 words with a bracket across 135 cipher words on complete pages 1-6 (pages 7-21 open)",
+    "fraction_read_source": "reading.md: 70 of 135 cipher words on pages 1-6 without a bracket; pages7_21.py: 399 of 707 entries exact on pages 7-21. Together 469 of 842.",
     "fraction_read_unit": "words",
-    "fraction_read": 0.3926,
+    "fraction_read": 0.557,
     "provenance": "contributed",
     "verification": [
       "matched control",
@@ -133,9 +149,14 @@
     "key_file": "key.tsv",
     "gaps": [
       {
-        "item": "Pages 7-21 of the 952-entry register (entries 173-952, 780 rows)",
+        "item": "Words that are not exact: 65 of 135 on pages 1-6, 308 of 707 entries on pages 7-21",
         "blocker": "workable",
-        "detail": "The key [2, 3, 4, 1, 2, 3, 2, 3] over the 33-letter Ukrainian alphabet is known; row-by-row transcription of pages 7-21 remains to be completed."
+        "detail": "Second look at the scan; check against a list of villages; table row by row for pages 7-21."
+      },
+      {
+        "item": "Entries 762-764",
+        "blocker": "illegible",
+        "detail": "Dark stain."
       },
       {
         "item": "Entries 933-936 on page 21",
@@ -154,10 +175,10 @@
         "language": "uk",
         "cipher_markup": "⟦⟧",
         "cipher_words": 135,
-        "holes": 82,
-        "summary": "Key recovery and complete pages 1-6 transcription (118 cipher rows / 135 cipher words / 909 letters) of the 952-entry UPA/OUN casualty register signed \"Іван\" (1945-1946), recovering 40+ Galician birthplaces under the 33-letter Ukrainian alphabet + period-8 shift [2, 3, 4, 1, 2, 3, 2, 3]; pages 7-21 remain open.",
-        "note": "Complete pages 1-6 (entries 001-172) transcribed letter by letter with clerical slips preserved (53/135 exact words, 82 bracketed); pages 7-21 remain open, so the 952-entry document is filed as 'not read' / 'decoded, not read'.",
-        "read_share": 0.3926
+        "holes": 65,
+        "summary": "Birthplaces in a register of 952 fallen of the UPA and OUN, 1945-1946, signed \"Іван\". The places lie around Zhovkva, Rava-Ruska, Kamianka, Radekhiv and Sokal.",
+        "note": "The counted text is pages 1-6: 70 of 135 cipher words exact. Pages 7-21 are in pages7_21.tsv: 399 of 707 entries exact. Under 60%, so decoded, not read.",
+        "read_share": 0.5185
       }
     ],
     "credits": [
@@ -179,6 +200,21 @@
         "role": "solution",
         "date": "2026-12-28",
         "note": "Independent re-solution and partial transcription: recovered the 33-letter Ukrainian alphabet (with ґ) and period-8 shift [2, 3, 4, 1, 2, 3, 2, 3], transcribed complete pages 1-6 (118 cipher rows, 135 words, 909 letters) letter by letter, and built replay and 5,000-trial null controls (with AI assistance (Gemini))"
+      },
+      {
+        "who": "tarruckwheeler",
+        "role": "key corrected",
+        "date": "2026-12-29",
+        "note": "Six steps instead of eight; with Claude.",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/4927"
+      },
+      {
+        "who": "tarruckwheeler",
+        "role": "transcription",
+        "date": "2026-12-29",
+        "covers": "pages 7-21",
+        "note": "Pages 7-21, 236 words in 707 entries, and six corrections on pages 1-6; with Claude; CC BY 4.0.",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/4927"
       }
     ],
     "first_break": false

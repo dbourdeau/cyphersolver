@@ -1,4 +1,6 @@
-Markús longed to find the maiden, wrapped in her desire; she was a woman [...] wrapped in comb-skin (?).
+Markús longed to find the maiden, wrapped in a lustful mind; she was a woman [...] wrapped in comb-skin (?).
+
+"Frygðar sinni" is taken as one phrase, *frygð* in the genitive with the noun *sinni* (mind). The first translation had "wrapped in her desire", but *sinni* as "her" would not agree with the genitive *frygðar* (review of #4922 by an AI model, 29 Dec 2026).
 
 Signatures: B. B. S. (twice), B. B. (three times).
 

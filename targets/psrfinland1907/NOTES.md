@@ -27,19 +27,21 @@ A fraction stands for one letter. The numerator is the letter of the keyword **�
 ## Doubts in the reading
 
 - **The surnames have no outside check.** A wrong fraction in a name would not show.
-- *Машкирева*, *Евгения*: the lines are *машки / рева - от - евге / ния*. The issue read *Mashki[n]*, *Reva* and *Evgeny*. The review joins the first two over the line end, as the last two are joined.
-- *Ратушская* is taken as the Town Hall Street of Tavastehus, because *ул.* follows. *Магаз.* is taken as "shop" (of Lindevan); the finder took it as the name of a street.
-- *Лахтинало* and *Манди* may be names or places.
-- *Аландарола* may be a slip for *Аландарова*.
+- *Машкирева*, *Евгения*: the lines are *машки / рева - от - евге / ния*. The issue read *Mashki[n]*, *Reva* and *Evgeny*. The review joins the first two over the line end, as the last two are joined. The finder looked at the page again and agrees: there is no hyphen and no gap mark at the fold.
+- *Ратушская* is taken as the Town Hall Street of Tavastehus, because *ул.* follows. *Магаз.* is taken as "shop" (of Lindevan); the finder first took it as the name of a street and now agrees.
+- *Лахтисало* (first copied as *Лахтинало*) is, by the finder, a Finnish surname. *Манди* may be a name or a place.
+- *Аландарола* may be a slip for *Аландарова*. The finder looked again and cannot decide between 2/1 (*л*) and 6/1 (*в*) in the ninth fraction of L42. It is kept as copied and counts as read; if it is 6/1, the word is *Аландарова*.
 - "Finland Rifle Regiments" for the regiments is an inference of the finder.
 
 ## What was checked
 
-The fractions were not compared with the scans in the review. No person has checked the copy or the reading. The finder's bundle: https://github.com/lskarada/code-breaking/tree/v2026.12.28-sr-11850/publications/sr_finland_11850_1907
+The fractions were not compared with the scans in the review (on 28 December 2026 the server of the institute did not answer). The finder looked at all 402 again on 29 December 2026: two figures were corrected in the box at the right of the back, and the other slips stand on the page as copied. The count of words stays 50 of 62. No person has checked the copy or the reading. The finder's bundle: https://github.com/lskarada/code-breaking/tree/v2026.12.28-sr-11850/publications/sr_finland_11850_1907
 
 ## Transcription doubts
 
-- none marked by the contributor; the copy was made once.
+- L55, sixth fraction, 5/13 or 5/17 - read: 5/17; checked: image (by the finder, 29 December 2026), decode (*Лахтисало*)
+- L56, second fraction, 4/9 or 9/9 - read: 9/9; checked: image (by the finder), decode (*лин*); the fourth fraction, 9/11, stands on the page and gives *л* for *и*
+- L42, ninth fraction, 2/1 or 6/1 - read: 2/1; checked: image (by the finder), open
 
 ## Prior work
 
@@ -53,8 +55,8 @@ None found. Our catalogue check of 21 December 2026 found nothing on this strip.
 ## Escalation
 
 - [x] siblings: srslips1907, psrarmylist1907, psrnotebook1907, psrletter1908, psrodessa1912 and psrtransport1911 have other systems. Catalogue 11848 has numerators up to 20, so this keyword cannot read it.
-- [x] clear-pages: the clear garrison lists of the same folder (images 119-127) were named by the finder; the names were not compared
+- [x] clear-pages: the clear garrison lists of the same folder (images 119-127) were named by the finder; the names were not compared (the server did not answer on 28 December 2026)
 - [x] known-keys: the whole key is known
 - [x] print: no reading found
 - [x] key-rebuild: the whole keyword found
-- [x] retry: the finder states that the slips stand on the scans as copied; the review did not look again
+- [x] retry: the finder looked at every slip on the scans again (29 December 2026); one of the slips in *линия* was a slip of the copy, the others stand on the page; the review did not see the scans

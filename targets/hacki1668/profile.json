@@ -151,6 +151,12 @@
     "statistical test"
    ],
    "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Issue #4913 (Vincent Johansson): five digit corrections confirmed on the Foli@ scans in review (344r l. 10, 344v l. 5, 327v l. 5, 317v l. 1, 349v l. 6). Count 751 of 868 (86.5%). Leave-one-letter-out rerun with the two corrected training runs: 0.8500 (1,150 of 1,353); the reported 0.8564 uses 20 more runs that are not in the folder.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -181,37 +187,34 @@
     "note": "Brice Dudout: H 258 located on Foli@, glossed and unglossed letters listed, system described, two failed key tests (#1135)",
     "date": "2026-12-01",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1135"
+   },
+   {
+    "who": "johansson",
+    "role": "verification",
+    "note": "H 258 t. 4 and bis vol. 1 compared on the Foli@ scans, five digit strings corrected, glossed and unglossed leaves settled, t. 9 searched without a witness; assisted by Google Gemini; issue #4913",
+    "date": "2026-12-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4913"
    }
   ],
   "gaps": [
    {
-    "item": "Word-level count of each letter",
-    "blocker": "workable",
-    "detail": "the decode is counted in runs; a reading file with one row per cipher word and the source of each value is needed"
-   },
-   {
     "item": "32 codes valued from alphabetical position and context (103 tokens)",
     "blocker": "workable",
-    "detail": "holes until a gloss, clear copy or period key supports them; t. 9 and the clear copies not yet searched"
+    "detail": "holes until a gloss, clear copy or period key supports them; Vincent Johansson found no witness in t. 9 (issue #4913)"
    },
    {
-    "item": "Manuscript check of transcription, glosses, clear copies (ff. 329, 345) and folio list",
+    "item": "Manuscript check of the 20 added glossed runs and of bis vol. 1",
     "blocker": "workable",
-    "detail": "Folia refused by this session's network proxy; conflicts with #1135 on ff. 313, 317, bis 57 and on 16 Nov 1668"
-   },
-   {
-    "item": "Folio count against issue #1135 (ff. 313, 317, bis 57r-58r unglossed; clear copy of 16 Nov 1668 on ff. 329r-v)",
-    "blocker": "workable",
-    "detail": "question to Brice Dudout of 10 Dec 2026 unanswered; #1135 closed 17 Dec 2026 after PR #2479, the question kept in NOTES; a manuscript check of those leaves settles it"
+    "detail": "seven images of t. 4 compared on 29 Dec 2026; the training table with the added runs is not in the folder"
    },
    {
     "item": "Codes 146, 162, 294, 409 unvalued; 25, 125, 279, 400 probable",
     "blocker": "open-codes"
    },
    {
-    "item": "Six runs cut in the gutter",
-    "blocker": "not-attempted",
-    "detail": "to be confirmed on the images"
+    "item": "Seven runs cut in the gutter",
+    "blocker": "needs-physical-access",
+    "detail": "cut on the microfilm scan (349v l. 6 seen in review)"
    }
   ]
  }

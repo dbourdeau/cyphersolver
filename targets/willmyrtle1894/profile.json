@@ -1,0 +1,204 @@
+{
+ "schema_version": 1,
+ "target": "willmyrtle1894",
+ "title": "Will to Myrtle in The Express and Telegraph (Adelaide) and The Age (Melbourne), June 1894",
+ "documents": [
+  {
+   "id": "1894-06-14-adelaide",
+   "read": "read",
+   "shelfmark": "The Express and Telegraph (Adelaide), 14 June 1894, p. 1, personal notices (Trove 208982670)",
+   "date": "14 June 1894",
+   "year": 1894,
+   "country": "Australia",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 207,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://trove.nla.gov.au/newspaper/article/208982670",
+    "image_quality": "good",
+    "notes": "Contributor's agent, from the Trove scan. Not compared with the scan by the review."
+   }
+  },
+  {
+   "id": "1894-06-15-melbourne",
+   "read": "read",
+   "shelfmark": "The Age (Melbourne), 15 and 18 June 1894, p. 1, personal notices (Trove 197469218, 197461440)",
+   "date": "15 and 18 June 1894",
+   "year": 1894,
+   "country": "Australia",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 207,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://trove.nla.gov.au/newspaper/article/197469218",
+    "image_quality": "good",
+    "notes": "Contributor's agent, from the Trove scan. Not compared with the scan by the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Reversed English alphabet, word division kept.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No solution found on the web or in this repository; no answer in the papers searched by the contributor."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "what": "One-to-one alphabet fitted with an English five-letter scorer; it is the reversed alphabet.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Key run over both printings; 52 of 53 words in each, each misprint right in the other paper.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Reversed alphabet found on the notice alone.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.9811,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "104 of 106 cipher words in the counted texts (words listed in reading.md, holes in NOTES.md).",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "The key is a fixed rule with nothing to choose."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4920",
+    "note": "Notice, transcription, key and reading, with Antigravity (Gemini); CC BY 4.0 (issue #4920)."
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "1894-06-14-adelaide",
+    "label": "Adelaide, 14 June 1894",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "en",
+    "cipher_words": 53,
+    "holes": 1,
+    "read_share": 0.9811,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4920 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Plain connected English. No person has checked it."
+    },
+    "summary": "Will begs Myrtle to say where she is, whatever her mother has told her.",
+    "reading_section": "## Adelaide, 14 June 1894"
+   },
+   {
+    "doc": "1894-06-15-melbourne",
+    "label": "Melbourne, 15 and 18 June 1894",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "en",
+    "cipher_words": 53,
+    "holes": 1,
+    "read_share": 0.9811,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4920 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Plain connected English. No person has checked it."
+    },
+    "summary": "The same notice.",
+    "reading_section": "## Melbourne, 15 and 18 June 1894"
+   }
+  ]
+ }
+}

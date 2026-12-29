@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "8529",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, I.301.8.665, part 1, PDF pp. 99-100; Minsk relay of 14 December 1919",
    "date": "12 December 1919",
    "year": 1919,
@@ -33,7 +33,7 @@
     "by": "llm from images",
     "source": "https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=99",
     "image_quality": "unknown",
-    "notes": "The received groups were transcribed by the contributor's agent (in the contributor's public bundle, not in the issue). ciphertext.txt here is the aligned tape rebuilt from the issue's grid with the key; the received transcription is still to be added."
+    "notes": "The received groups (received.txt) were transcribed by the contributor's agent and checked again on 29 December 2026; the review compared all 89 with the scan. ciphertext.txt is the aligned tape."
    }
   }
  ],
@@ -112,10 +112,16 @@
    "kind": "verification",
    "what": "Brice Dudout: the order and alignment give the issue's 21 rows; the order differs from mir1919no159. Review: no match in the repository's width-21 key lists; reading.tsv, 35 of 64 words as received.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Contributor: the restored places checked on the scan; five letters corrected and one lost letter placed differently. Review: 89 groups compared with the scan, no difference. 38 of 64 words as received.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "not read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Annealing over column orders at widths 16-27 on the transcription, scored with a Russian four-gram model; no crib.",
@@ -126,10 +132,10 @@
    "key recovered",
    "transcription"
   ],
-  "fraction_read": 0.546875,
+  "fraction_read": 0.59375,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading.tsv: 35 of 64 words as received, the closing stop counted; 29 corrected words are holes.",
+  "fraction_read_source": "reading.tsv: 38 of 64 words as received, the closing stop counted; 26 corrected words are holes. Under 60%, so decoded, not read.",
   "verification": [
    "matched control",
    "statistical test"
@@ -161,9 +167,9 @@
   ],
   "gaps": [
    {
-    "item": "29 corrected words",
+    "item": "26 corrected words",
     "blocker": "workable",
-    "detail": "Re-read on the scan letter by letter; check in the printed Soviet documents (DVP II) and the Tartu talks."
+    "detail": "The wrong letters stand on the tape. Look for a second reception; check the printed Soviet documents (DVP II) and the Tartu talks."
    }
   ],
   "texts": [
@@ -172,23 +178,24 @@
     "label": "catalogue 8529",
     "transcription": [
      "transcription.md",
+     "received.txt",
      "ciphertext.txt"
     ],
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "decoded, not read",
     "language": "ru",
     "summary": "On the crossing of the Narova: Soviet Russia does not encroach on Estonian territory and takes the Narova as the frontier; until the Yudenich question is settled, local operations are a strategic, not a diplomatic, question. Lenin insists on Krassin's immediate return.",
     "cipher_words": 64,
-    "holes": 29,
-    "read_share": 0.547,
+    "holes": 26,
+    "read_share": 0.594,
     "reading_review": {
      "grade": "B",
      "by": "PR review of #4637 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-28",
-     "note": "Continuous Russian with a clear three-point argument and a closing line on Krassin; 35 of 64 words stand as received, the rest one or two letters off."
+     "note": "Continuous Russian with a clear three-point argument and a closing line on Krassin; 38 of 64 words stand as received (29 December 2026), the rest mostly one or two letters off."
     }
    }
   ]

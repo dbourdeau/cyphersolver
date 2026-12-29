@@ -1,6 +1,6 @@
 """Adapter for docs/_replay.py: register_ivan1946 (Catalogue #13065).
 
-Applies the word-resetting period-8 shift [2, 3, 4, 1, 2, 3, 2, 3] over the
+Applies the word-resetting period-6 shift [2, 3, 4, 1, 2, 3] over the
 33-letter Ukrainian alphabet (абвгґдеєжзиіїйклмнопрстуфхцчшщюяь) to all 118
 ciphered birthplace entries on complete pages 1-6 in transcription.txt and
 compares against reading.md.
@@ -18,7 +18,7 @@ SOURCES = {
 }
 
 ALPH = "абвгґдеєжзиіїйклмнопрстуфхцчшщюяь"
-KEY = [2, 3, 4, 1, 2, 3, 2, 3]
+KEY = [2, 3, 4, 1, 2, 3]
 N = len(ALPH)
 
 CYR_TO_ASCII = {
@@ -59,7 +59,7 @@ def mechanical():
             for ch in part.lower():
                 if ch not in ALPH:
                     continue
-                k = KEY[i % 8]
+                k = KEY[i % len(KEY)]
                 pt = ALPH[(ALPH.index(ch) - k) % N]
                 units.append((f"{ch}@{k}", cyr_to_ascii(pt)))
                 i += 1

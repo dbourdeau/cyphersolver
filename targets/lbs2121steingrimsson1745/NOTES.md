@@ -1,6 +1,6 @@
 # lbs2121steingrimsson1745: scribes' notes in a rune row and in the Yraletr table, Lbs 2121 4to (1741-45) and Lbs 1304 8vo (1821)
 
-Status: in progress. Read in part: **from the image alone 5 of 21 cipher words (23.8%); with doubtful signs settled by context (26 Dec 2026 rule), 12 of 21 (57.1%).** This is under the 80% of the README's open-avenues tier and two gaps are still workable, so the folder stays in progress.
+Status: in progress. Read in part: **from the image alone 5 of 21 cipher words (23.8%); with doubtful signs settled by context (26 Dec 2026 rule), 12 of 21 (57.1%).** This is under the 80% of the README's open-avenues tier and some gaps are still workable, so the folder stays in progress. By the README's 60% floor only f. 115v (8 of 12, 66.7%) is read in part; f. 65r (4 of 7, 57.1%) and Lbs 1304 f. 44r (0 of 2) are decoded, not read (state set in the review of #4922, 29 Dec 2026).
 
 Three short notes, seen on handrit.is only:
 - Reykjavík, Landsbókasafn Íslands, **Lbs 2121 4to**, "Sögubók", written 1741-45 by Jón Steingrímsson: f. 65r (image 128), a colophon of 15 November 1745 in two lines, one in the manuscript's own rune row and one in the Yraletr table; and f. 115v (image 231), an owner's note in the rune row.

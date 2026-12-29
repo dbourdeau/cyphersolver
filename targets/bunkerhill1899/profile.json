@@ -259,6 +259,13 @@
    "kind": "verification",
    "what": "Protest filing date in bunkerhill94 settled on the image (p. 1, last line): 'Our protest filed Nov. 21/98'. Kvant's 'Nov. 3/98' (PR #1841, relabel_checks.md) came from the University of Idaho PDF's OCR layer, which reads 'files Nov. 3/98'. Checked at review of PR #1841; objects.lib.uidaho.edu answered plain curl.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "technique": ["key-structure hypothesis", "contextual inference"],
+   "what": "Issue #4915 (Vincent Johansson with Google Gemini): the 13 private words glossed after 18 May 1899 and their names are in the same alphabetical order; this places the six words without a gloss (Annatestic Carlin, Consolations Heyburn, Dumah McBride, Edward Miles, Hannibal Shoshone, Judah Summit). Order rechecked at review and seven forms seen on the images. The values are inferred, so the count stays 48 of 59.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -294,13 +301,20 @@
     "note": "matched the August 5 manuscript decoding and checked related August letters with OpenAI Codex",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1775",
     "covers": "July 3 and August 1899 telegrams"
+   },
+   {
+    "who": "johansson",
+    "role": "identification",
+    "date": "2026-12-29",
+    "note": "alphabetical order of the private list and probable values for six words without a gloss; McNeill entries read on the page images; assisted by Google Gemini",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4915"
    }
   ],
   "gaps": [
    {
     "item": "unglossed private addenda words (5468: 1; 5470: 7)",
     "blocker": "no-key-material",
-    "detail": "the company's addenda list is not in the digitised collection"
+    "detail": "the company's addenda list is not in the digitised collection; the order of the glossed words gives probable values only (KEY.md, section 4)"
    },
    {
     "item": "code words one or two letters off the codebook (3 words)",

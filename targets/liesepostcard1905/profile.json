@@ -1,0 +1,147 @@
+{
+ "schema_version": 1,
+ "target": "liesepostcard1905",
+ "title": "Postcard from Liese to \"Lieses Hans\", about 1905 (catalogue 13083)",
+ "documents": [
+  {
+   "id": "card",
+   "read": "read",
+   "shelfmark": "Tobias Schrödel collection, HCPortal cryptogram 1013",
+   "date": "undated, about 1900-1920",
+   "year": 1905,
+   "country": "Germany",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 49,
+    "distinct": 17,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://api.hcportal.eu/media/3100/cpc_--_____empty-01_adr.jpg",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Each letter is a number: a = 2, b = 3 and so on to z = 26, with one number for i and j. Two strokes over a number make an umlaut. Dashes stand between the words.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 17,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false,
+   "where": "HCPortal lists the card as not solved; Schrödel's books not checked."
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Daniel Bourdeau directed the hunt of 21 December; Tarruck Wheeler directed the full copy. No person has checked the numbers.",
+  "models": [
+   "Anthropic Claude"
+  ],
+  "first_date": "2026-12-21",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-21",
+   "kind": "reading",
+   "what": "Key seen while the source was screened (hunt_2026-12-21/hcportal); working reading not checked.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Tarruck Wheeler, with Claude: full copy, corrected *kurzen* to *süszen* and read the plain lines. Every number compared with the scan in the review.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The alphabet in order was seen from the numbers of the card alone.",
+  "key": "recovered",
+  "key_file": "key.tsv",
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "mixed",
+  "contribution": [
+   "key recovered"
+  ],
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "transcription",
+    "date": "2026-12-29",
+    "note": "Full copy, corrected *kurzen* to *süszen* and read the plain lines, with Claude; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4925"
+   }
+  ],
+  "fraction_read": 0.9,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py: 9 of 10 words.",
+  "gaps": [
+   {
+    "item": "critz for Fritz",
+    "blocker": "too-short",
+    "detail": "The card has 4 (c) where Fritz needs 7 (f)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "card",
+    "label": "Postcard from Liese to \"Lieses Hans\", about 1905",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.9,
+    "cipher_words": 10,
+    "holes": 1,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4925 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Every number compared with the scan and decoded again; plain German that runs on into the clear handwriting. No person has checked it."
+    },
+    "summary": "Liese writes that they must have a sweet boy like that one day, but not soon.",
+    "floor_used": true
+   }
+  ]
+ }
+}

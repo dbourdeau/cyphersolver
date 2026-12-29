@@ -59,7 +59,7 @@ Made by the contributor, not made again: the readable passages score better on a
 
 ## Escalation
 
-- [x] siblings: nos. 57 and 58 are in another code. More Spartak traffic with Polish solutions is in I.301.8.660 part 8, PDF 55-78, not worked through
+- [x] siblings: nos. 57 and 58 are in another code. More Spartak traffic with Polish solutions is in I.301.8.660 part 8, PDF 55-78. The finder looked at all 24 pages (29 December 2026): traffic of January to March 1921 between Baku and Persia, in a later table in the order of the alphabet. No second copy of no. 65 was found there, in I.301.8.654 parts 1 and 4, or in I.301.8.631 parts 1 to 5; I.301.8.654 parts 2 and 3 are not checked
 - [x] clear-pages: no clear copy of the three
 - [x] known-keys: the sheet of 1920; the two tables in [I.301.8.660 part 8](https://web.archive.org/web/20200705014909id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_8.pdf#page=60), PDF pp. 60 and 72 (forms of November 1920), were opened in the review: another table in the order of the alphabet, without *му, ны, мы, им, от*, so they do not settle the open values
 - [x] print: none found by the contributor

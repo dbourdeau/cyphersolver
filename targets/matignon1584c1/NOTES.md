@@ -1,6 +1,6 @@
 # Matignon's Cipher-1, 1584: BnF fr. 15568 ff. 151r-152r (catalogue 2840) and fr. 15567 f. 24 (catalogue 2838)
 
-Status: in progress. ff. 151r-152r are read in part (strict share 0.541, 373/689 whole words). f. 24 is read in part (Viktor Kvant: 106 of 114 words, 93.0%, after the alignment with its period decipherment of PR #1841; 93 of 114 decode as written). Second version of 29 December 2026 in `f24_v2/`: 112 of 119 items (94.1%), 17 of them by the clear text only; 95 of 119 by the key (79.8%). The
+Status: in progress. ff. 151r-152r are read: 741 of 777 words (95.4%), and f. 24r is read: 124 of 128 words (96.9%), both in Vincent Johansson's transcription of 29 December 2026 (`johansson/`, issues #4911 and #4912, corrected in review). The folder stays open for fr. 15567 f. 54 and fr. 3255 f. 85. Earlier counts: ff. 151r-152r read in part (strict share 0.541, 373/689 whole words). f. 24 is read in part (Viktor Kvant: 106 of 114 words, 93.0%, after the alignment with its period decipherment of PR #1841; 93 of 114 decode as written). Second version of 29 December 2026 in `f24_v2/`: 112 of 119 items (94.1%), 17 of them by the clear text only; 95 of 119 by the key (79.8%). The
 siblings fr. 15567 f. 54 (decoded, not read, 0.530) and fr. 3255 f. 85 (already deciphered interlinearly in the
 period) were tested on 17 Nov 2026 and fail the bar (see Remaining gaps). **No person has checked this work.** The
 transcriptions, arbitrations, readings and reviews were made by Claude Opus 5.5 (Claude Code) for Brice Dudout, and, for
@@ -96,6 +96,14 @@ is recorded as checked sign by sign on the enlarged scans, so each stays open.
 - the group + # + after ⊖ (ff. 151r-v) - read: de Navarre (probable, never spelled out); checked: decode only, no enlarged-scan check recorded; open
 
 ## Remaining gaps
+
+- ff. 151r-152r: 36 of 777 words are holes (clerk's slips, *le* doubled after *au* or *du* before the royal sign, one blot, one abbreviation).
+  Blocker: illegible (the signs are clear and give no whole word). List: `johansson/words_f151.tsv`.
+- f. 24r: *nom* (l. 8, the clear text has an empty box there) and three words spoilt or doubled. Blocker: illegible.
+- fr. 15567 f. 54 (0.530, decoded, not read) and fr. 3255 f. 85 (period interlinear decipherment, not transcribed). Blocker: none, workable:
+  the key of `johansson/` has not been tried on them.
+
+### Gaps before 29 December 2026 (kept as history)
 
 - f. 151r-v: sign 6 reads p or m by context. Either it is a homophone or there are two shapes that we do not
   separate. Blocker: transcription. A shape atlas of 6 / 6^ from the full-size images is needed.
@@ -2073,3 +2081,16 @@ sign, so it does not decide. *[s]olic[i]ter* (H6): their signs give the
 word, but the s is at the library stamp. *tro[u]ez* (H3): they read y
 there, not u. The words were not counted again, and the shares above are
 unchanged.
+
+## Third transcription: ff. 151r-152r and f. 24r read (29 December 2026)
+
+Vincent Johansson, assisted by Google Gemini, issues #4911 and #4912; files in [johansson](johansson/README.md). The issues do not mention this folder.
+An AI agent for the maintainers replayed both and compared samples with the Gallica images. No person has checked the reading.
+
+- 2,794 of the 2,934 signs of ff. 151r-152r stand against the same sign in `texts/transcription.txt`, after aligning the two label sets.
+- Hooked 6 = p, plain 6 = m; a straight b-like 6 = x; the square = *Mr* (the gloss over f. 151r l. 3 is *a mr*); the group after the royal sign = *de Navarre*;
+  three waves = *par*. Several of these were already proposed above by Brice Dudout, Viktor Kvant, minimumnz and alis-wq.
+- Found in review: 4 with a double bar = *pour* at all nine places. It gives *ne se resolue di pourueoir promptement* (f. 151r l. 7) and *pour le seruice* on f. 24r, as in the clear text.
+- F. 24r l. 8: *par vostre prudence*. The sign before *vostre* is the *par* of ff. 151-152, and the clear text has *p[ar] v[ost]re*.
+- Endorsement on f. 24v: *Memoire en chiffre de Mr de Matignon, R[ecu]e le xve Janvier 1584*, so received on 15 January, not 10 January.
+- Vincent Johansson proposes Pierre de Malras, baron d'Yolet, for *Jollet*, after the *Lettres de Catherine de Medicis*, vol. VIII, pp. 163-165. We did not check the book.
