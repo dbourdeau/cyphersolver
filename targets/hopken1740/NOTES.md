@@ -949,3 +949,19 @@ The signs were not compared with the scans in the review of #3910: the Riksarkiv
 
 - R0003635_00110, 00111, 00112, 00159: 14, 31, 26 and 2 words with an open code or not read as the key gives them - blocker: open-codes; See `addendum_2026-12-25_R0003635_00110-00159/NOTES.md`.
 - R0003635_00192, 00198, 00199, 00200: 43, 6, 22 and 28 words with an open code or not read as the key gives them - blocker: open-codes; See `addendum_2026-12-25_R0003635_00192-00200/NOTES.md`.
+
+## 30 Dec 2026: image R0003628_00054 counted with the gloss on its duplicate
+
+The rule given in PR #4889 (29 Dec 2026): a cipher word counts as read when it is written over the cipher or stands in a clear copy of the same
+message. Image 00054 (29 January / 9 February 1740) is bare, but its duplicate, image 00051, carries the chancery's Swedish words over the same dispatch
+(`addendum_2026-12-25_R0003628_00054/NOTES.md`, agp1p7, PR #3812).
+
+| count | words |
+|---|---|
+| by the key alone (maintainers, 25 Dec 2026) | 94 of 101 (93.1%) |
+| + *myndigheten, befattar, swensk, commerce, säkra*, from the gloss on image 00051 | **99 of 101** (98.0%) |
+
+- *dristig* (the key gives *drstig*) and *crim* (the key gives *cri*) stay holes: the notes do not quote a gloss for them word for word.
+- `clear_words_2026-12-30.tsv` in the addendum lists the seven words with their groups and what the key gives there; `recount_2026-12-30.py` checks the list.
+- We opened neither image, so the gloss is taken from agp1p7's notes. The key, the transcription and the reading are unchanged. `fraction_read` does not count this image.
+- The other bare images of this folder that stand between 90 and 95 percent have no gloss and no glossed duplicate on record, so the rule does not change their counts.
