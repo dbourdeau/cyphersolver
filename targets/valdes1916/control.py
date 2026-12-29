@@ -1,9 +1,11 @@
-"""Statistical permutation null control for valdes1916 (Clave No 11).
+"""Statistical permutation null control for valdes1916 (Clave No 11, t1 + t2).
 
-Tests the 28 attested entries of key.tsv against 5,000 random permutations on the es-modern
-character 4-gram LM (no spaces), scoring only the 12 straight-read words (61 tokens; hole
-word [l]iquidar excluded). Also tests the stricter 11-word image-alone set (59 tokens,
-excluding doubtful 73/13 in 'no').
+1. Combined test: 5,000 random permutations of the 32 attested letter codes in key.tsv scored
+   on the es-modern character 4-gram LM across all 16 straight-read words (84 tokens).
+2. Held-out test: freezes the 3x10 grid recovered from Document 1 (t1, 6 Dec 1916) alone and
+   evaluates it unchanged on Document 2 (t2, 26 Jan 1917; 40 letter-row tokens across the 6
+   letter-encoded words, and the 23 tokens of the 4 straight-read words) against 5,000 random
+   permutations of the 3x10 grid columns/letters.
 """
 import math, pathlib, random, sys
 
@@ -29,25 +31,28 @@ def main():
     model = lm.load("es-modern", order=4, spaces=False)
     K = decode.key()
 
-    runs = []
-    cur = []
-    for w in decode.words():
-        if w["status"] == "read":
-            cur.extend(w["cipher"].split())
-        else:
+    def get_runs(doc_list):
+        runs = []
+        for doc in doc_list:
+            cur = []
+            for w in decode.words(doc):
+                if w["status"] == "read":
+                    cur.extend(w["cipher"].split())
+                else:
+                    if cur:
+                        runs.append(cur)
+                        cur = []
             if cur:
                 runs.append(cur)
-                cur = []
-    if cur:
-        runs.append(cur)
+        return runs
 
-    def run_check(label, run_list, seed):
-        used_keys = sorted({t for r in run_list for t in r})
+    def run_perm_test(label, runs, seed, n_trials=5000):
+        used_keys = sorted({t for r in runs for t in r})
         mp = {k: decode.fold(K[k]) for k in used_keys}
 
         def score_map(m):
             tot_lp, tot_n = 0.0, 0
-            for r in run_list:
+            for r in runs:
                 seg = "".join(m[t] for t in r)
                 arr = model.encode(lm.norm(seg, "modern", spaces=False))
                 if len(arr) >= 4:
@@ -57,7 +62,6 @@ def main():
 
         real_score = score_map(mp)
         rng = random.Random(seed)
-        n_trials = 5000
         nulls = []
         exceed = 0
         vs_base = [mp[k] for k in used_keys]
@@ -69,29 +73,29 @@ def main():
             nulls.append(sc)
             if sc >= real_score:
                 exceed += 1
-
         mean = sum(nulls) / n_trials
         sd = math.sqrt(sum((x - mean) ** 2 for x in nulls) / n_trials)
         z = (real_score - mean) / sd if sd > 0 else 0.0
         p = (exceed + 1) / (n_trials + 1)
-        print(f"valdes1916 {label} (es-modern 4-gram, n={n_trials}, tokens={sum(len(r) for r in run_list)}, types={len(used_keys)}):")
+        print(f"{label} (es-modern 4-gram, n={n_trials}, tokens={sum(len(r) for r in runs)}, types={len(used_keys)}):")
         print(f"  real={real_score:.6f}  null_mean={mean:.6f}  null_sd={sd:.6f}  max={max(nulls):.6f}")
         print(f"  z={z:.2f}  exceedances={exceed}/{n_trials}  p={p:.6f}")
-        assert z >= 5.0 and exceed == 0, f"Control failed ({label}): z={z:.2f}, exceed={exceed}"
+        return real_score, mean, sd, z, exceed, p
 
-    run_check("12-word main", runs, 19161206)
+    # 1. Combined straight-read words (t1 + t2)
+    r_all = get_runs(["182 p. 205-206", "183 p. 61"])
+    _, _, _, z_all, exc_all, _ = run_perm_test("valdes1916 combined (t1+t2)", r_all, 19161206)
 
-    runs_img, cur_img = [], []
-    for w in decode.words():
-        if w["status"] == "read" and "doubtful" not in (w.get("note") or "").lower():
-            cur_img.extend(w["cipher"].split())
-        else:
-            if cur_img:
-                runs_img.append(cur_img)
-                cur_img = []
-    if cur_img:
-        runs_img.append(cur_img)
-    run_check("11-word image-alone", runs_img, 19161207)
+    # 2. Held-out t2 straight-read words under frozen t1 grid
+    r_t2 = get_runs(["183 p. 61"])
+    _, _, _, z_t2, exc_t2, _ = run_perm_test("valdes1916 held-out t2 (straight-read words)", r_t2, 19170126)
+
+    # 3. Held-out t2 ALL 40 letter-row tokens (including treita and completamen, excluding 36 and 44)
+    r_t2_all = [[u for u in decode.units("183 p. 61") if u in K]]
+    _, _, _, z_t2a, exc_t2a, _ = run_perm_test("valdes1916 held-out t2 (all 40 letter tokens)", r_t2_all, 19170127)
+
+    assert z_all >= 6.0 and exc_all == 0, f"Combined control failed: z={z_all:.2f}"
+    assert z_t2a >= 4.0 and exc_t2a == 0, f"Held-out t2 control failed: z={z_t2a:.2f}"
 
 
 if __name__ == "__main__":

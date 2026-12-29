@@ -7,8 +7,10 @@ three rows sharing one column permutation (units digits 7, 0, 4, 3, 5, 8, 9, 6, 
   Row 2 (7x / 8x):  l   m   n   o   p   q   r   s   t   u
   Row 3 (0x):       v   x   y   z
 
-Every attested code in the 69-group telegram matches this grid with zero exceptions (the single slip
-82 for 87 in [l]iquidar stays in the same tens-row 8x).
+Two singleton codes outside the letter rows (36 and 44, in Document 2) are left unmapped/open.
+Every letter-row code across both telegrams (69/69 in Document 1, 40/40 in Document 2) matches this
+grid; Document 2 independently confirms four cells that were unattested in Document 1 (13=d, 19=g,
+70=m, 72=t).
 
 Usage:
     python derive_key.py           write key.tsv
@@ -27,15 +29,21 @@ ROWS = [
 ]
 
 
-def load_tokens():
+def load_doc_counts():
     txt = (H / "transcription.txt").read_text(encoding="utf-8")
-    lines = [l for l in txt.splitlines() if l.strip() and not l.startswith("#") and not l.startswith("@")]
-    s = re.sub(r"\{[^}]*\}", " ", " ".join(lines))
-    return s.split()
+    parts = re.split(r"^@(.+)$", txt, flags=re.M)[1:]
+    out = {}
+    for doc, chunk in zip(parts[0::2], parts[1::2]):
+        lines = [l for l in chunk.splitlines() if l.strip() and not l.startswith("#")]
+        s = re.sub(r"\{[^}]*\}", " ", " ".join(lines))
+        out[doc] = Counter(s.split())
+    return out
 
 
 def build_rows():
-    counts = Counter(load_tokens())
+    dc = load_doc_counts()
+    c1 = dc["182 p. 205-206"]
+    c2 = dc["183 p. 61"]
     out = []
     for rtuple, vals in ROWS:
         rlabel = "/".join(f"{r}x" for r in rtuple)
@@ -44,13 +52,17 @@ def build_rows():
                 continue
             for r in rtuple:
                 code = f"{r}{col}"
-                n = counts.get(code, 0)
+                n1, n2 = c1.get(code, 0), c2.get(code, 0)
+                n = n1 + n2
                 if n > 0:
                     basis = "attested"
-                    note = f"row {rlabel} col {col}; {n} occ. in telegram"
+                    where = []
+                    if n1: where.append(f"t1:{n1}")
+                    if n2: where.append(f"t2:{n2}")
+                    note = f"row {rlabel} col {col}; {n} occ. ({', '.join(where)})"
                 else:
                     basis = "grid order"
-                    note = f"row {rlabel} col {col}; 0 occ. in telegram (inferred from 3x10 grid)"
+                    note = f"row {rlabel} col {col}; 0 occ. (inferred from 3x10 grid)"
                 out.append((code, val, basis, note))
     out.sort(key=lambda x: int(x[0]))
     return out
@@ -59,6 +71,7 @@ def build_rows():
 def format_tsv(rows):
     lines = [
         "# Clave No 11: 3x10 permuted-column homophonic table (cols 7,0,4,3,5,8,9,6,2,1; rows 1x/2x = a-j, 7x/8x = l-u, 0x = v,x,y,z).",
+        "# Unmapped singleton word codes in t2 (183 p. 61): 36, 44 (open).",
         "cipher\tplain\tbasis\tnote",
     ]
     for code, val, basis, note in rows:
@@ -73,7 +86,7 @@ if __name__ == "__main__":
         assert actual == tsv, "key.tsv differs from derive_key.py output"
         rows = build_rows()
         att = [r for r in rows if r[2] == "attested"]
-        print(f"key.tsv ok: {len(rows)} entries ({len(att)} attested in telegram, {len(rows)-len(att)} grid-inferred).")
+        print(f"key.tsv ok: {len(rows)} entries ({len(att)} attested across t1+t2, {len(rows)-len(att)} grid-inferred; 36 and 44 open).")
     else:
         (H / "key.tsv").write_text(tsv, encoding="utf-8")
         print("Wrote key.tsv")
