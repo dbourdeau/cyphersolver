@@ -2,13 +2,13 @@
 
 Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/77, part 1. Not catalogue entries. The scans are linked, not copied.
 
-**Read; the longest telegram in part.** 40 of 40 cipher words are sure in t1 and t2 (100.0 %). In t3, the long message no. 1246, 156 of 165 are sure (94.5 %) and nine words are open; it is given as read in part. All three together: 196 of 205 (95.6 %). One key.
+**Read; the longest telegram in part.** 40 of 40 cipher words are sure in t1 and t2 (100.0 %). In t3, the long message no. 1246, 155 of 165 are sure (93.9 %) and ten words are open; it is given as read in part. All three together: 195 of 205 (95.1 %); t1 and t2 have no open word, and they lift the folder over the line. One key.
 
 | | Telegram | Groups | Cipher words | Sure | Restored or not read | Texts |
 |---|---|---|---|---|---|---|
 | t1 | 5 June 1918, Gen. Eugenio Martínez, commanding military operations, Chihuahua, to Col. J. Gonzalo Escobar, Parral, no. 1236, XI/481.5/77, part 1, PDF p. 144 | 124 | 24 | 24 | 0 | [reading](texts/t1_reading.md), [English](texts/t1_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_77_1.pdf#page=144) |
 | t2 | 6 June 1918, Gen. Eugenio Martínez, commanding military operations, Chihuahua, to Col. J. Gonzalo Escobar, Parral, no. 1652, XI/481.5/77, part 1, PDF p. 153 | 76 | 16 | 16 | 0 | [reading](texts/t2_reading.md), [English](texts/t2_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_77_1.pdf#page=153) |
-| t3 | 5 June 1918, Gen. Eugenio Martínez, commanding military operations, Chihuahua, to Col. J. Gonzalo Escobar, Parral, no. 1246, to be passed on to Gen. Ernesto García, XI/481.5/77, part 1, PDF pp. 141-142 | 814 | 165 | 156 | 9 | [reading](texts/t3_reading.md), [English](texts/t3_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_77_1.pdf#page=141) |
+| t3 | 5 June 1918, Gen. Eugenio Martínez, commanding military operations, Chihuahua, to Col. J. Gonzalo Escobar, Parral, no. 1246, to be passed on to Gen. Ernesto García, XI/481.5/77, part 1, PDF pp. 141-142 | 814 | 165 | 155 | 10 | [reading](texts/t3_reading.md), [English](texts/t3_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_77_1.pdf#page=141) |
 
 A word is *sure* when every group in it gives the word with the letter in key.tsv. Words are counted as sent; abbreviations (*gral*, *corl*, *cornl*) count as words. t1 and t2 have fewer than 40 cipher words, and neither has a hole.
 
@@ -54,7 +54,7 @@ Bernardo Montalvo searched for the starting letters of the rows on each telegram
 - t3: 23 (43rd run, group 23) - read: 23, cut by the edge of the sheet, only the 2 is whole; it gives the o of *correos*
 
 ## Sure words that rest on a doubtful number
-Four of the 40 sure words hold a number listed above that is faint, typed over or corrected in pen: *un*, *cornl* and *guarnicion* in t1, *ataque* in t2. The two copies agree on them, but the readers could guess the word, so we cannot rule out that the word helped to choose the figure. Without them the count is 21 of 24 in t1 and 15 of 16 in t2, 36 of 40 together (90.0 %). They are weak evidence for the key by themselves. In t3 nine sure words hold a number listed above, and without them the count is 147 of 165 (89.1 %); in the three telegrams, 183 of 205 (89.3 %).
+Four of the 40 sure words hold a number listed above that is faint, typed over or corrected in pen: *un*, *cornl* and *guarnicion* in t1, *ataque* in t2. The two copies agree on them, but the readers could guess the word, so we cannot rule out that the word helped to choose the figure. Without them the count is 21 of 24 in t1 and 15 of 16 in t2, 36 of 40 together (90.0 %). They are weak evidence for the key by themselves. In t3 nine sure words hold a number listed above, and without them the count is 146 of 165 (88.5 %); in the three telegrams, 182 of 205 (88.8 %).
 
 ## Open words in t3
 The numbers are the same in both copies; the slips are on the sheet, and nothing was changed in the transcription.
@@ -67,11 +67,12 @@ The numbers are the same in both copies; the slips are on the sheet, and nothing
 | 11 | infantarias | infanterías |
 | 12 | guarnicon | guarnición |
 | 24 | iyquierdo | izquierdo |
+| 31 | atarlo | atacarlo |
 | 32 | gonzale | González |
 | 37 | macha | marchas |
 | 38 | rer | ser |
 
-*Atarlo* (run 31) is as the key gives it; the sense asks for *atacarlo*.
+*Atarlo* was first counted as sure, because it is a Spanish word; the sense asks for *atacarlo*, so it is open like the others (pointed out by B. Dudout in #5209).
 
 ## Limits
 - t3 was copied twice in the same way as t1 and t2. The two copies agree in 813 of the 814 groups; the other is the 39 beside the hole. On 29 Dec 2026 the same AI looked at both sheets again. The second copy was made by a model of the same family. No person has checked t3.
@@ -82,7 +83,7 @@ The numbers are the same in both copies; the slips are on the sheet, and nothing
 
 ## Remaining gaps
 - the rows 53-78 and 79-00 - blocker: no-key-material; no number of these rows in the three telegrams
-- the nine open words of t3 - blocker: workable; the slips are on the sheet, so the copy received at Parral would be needed
+- the ten open words of t3 - blocker: workable; the slips are on the sheet, so the copy received at Parral would be needed
 
 ## Escalation
 - [x] siblings - one more telegram of the Zenodo record is in this key: PDF p. 204 (15 September 1918, 38 groups, read in part). It is below the bar
@@ -90,7 +91,7 @@ The numbers are the same in both copies; the slips are on the sheet, and nothing
 - [x] known-keys - the starting letters S, Z are in no other key of the Zenodo record
 - [ ] print - printed works were searched in part (see Prior work)
 - [ ] key-rebuild - two rows only
-- [x] retry - t3 was looked at again on the scan on 29 Dec 2026; the nine words stay open
+- [x] retry - t3 was looked at again on the scan on 29 Dec 2026; the ten words stay open
 
 ## Prior work
 Searched on 27 Dec 2026 in this repository: the shelfmark XI/481.5/77 and the names in targets/, research/ and catalogue.json; nothing found (martinez1923 is another matter of the same general, five years later, in another cipher). Searched again on 28 Dec 2026 on main: murguia1917 t17 to t19 are now there, from the same file but from other pages; none of the telegrams of this folder was found. Not checked: DECODE and Cryptiana live, HCPortal, www.ww1ciphers.com. Print: the names Rueda Quijano and Elpidio Rodríguez, Valle de Zaragoza and the date were searched by program in texts downloaded on 25 and 26 Dec 2026: Barragán, Historia del Ejército y de la Revolución Constitucionalista (vols. I to III), Valadés on Murguía (1935, in the INEHRM reprint of 2007), Loyo's thesis on Amaro, FRUS and the OCR of some pages of El Pueblo. Only the two newspaper letters named under Test in NOTES.md were found, and they do not print the telegrams. Fabela's Documentos históricos and Narváez's book of 2019 were not searched for these. This does not show that they are unpublished. No claim of a first reading.
