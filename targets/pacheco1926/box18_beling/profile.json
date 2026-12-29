@@ -1,0 +1,187 @@
+{
+ "schema_version": 1,
+ "target": "pacheco1926/box18_beling",
+ "title": "Bare Box 18 letter to B. Flowers resolving the EPTTNVMNTSA cipher signature (CEHM-Carso DCXXI.18.1832.2) (addition to pacheco1926)",
+ "documents": [
+  {
+   "id": "DCXXI.18.1832.2",
+   "read": "not read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.18.1832.2",
+   "date": "undated [1926]",
+   "year": 1926,
+   "country": "Mexico",
+   "route": "Enrique Pacheco Toledo (EPTTNVMNTSA) -> Mr. B. Flowers",
+   "places": {
+    "from": "Mexico City",
+    "to": "New Orleans, Louisiana"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": true,
+    "source": "Mostly bare ciphertext (7 of 9 cipher words completely bare; only a partial two-word pencil start 'tiene in', an incomplete scribble 'drero', and undeciphered shorthand marks appear under the line)."
+   },
+   "length": {
+    "tokens": 59,
+    "distinct": 17,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/18/1832/2/DCXXI.18.1832.2.0001.jpg",
+    "image_quality": "good",
+    "notes": "Transcribed directly from compact and 2x zoomed crops of DCXXI.18.1832.2.0001.jpg."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Eight-pair reciprocal letter substitution (A-R, B-U, C-X, E-M, G-Z, I-T, L-W, O-S) of pacheco1926 applied unchanged to a bare Box 18 letter to B. Flowers.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 17,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "DCXXI.18.1832.2 (Box 18) is bare and unmentioned anywhere upstream; applies the published pair key of targets/pacheco1926 unchanged. Narváez 2019 and HCPortal not checked."
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Beling set the task and rules; AI agents located DCXXI.18.1832.2 in Box 18, transcribed all 59 cipher letters from a 2x crop, applied pacheco1926/key.tsv unchanged, and ran replay and check scripts. No person has checked the scan or reading.",
+  "tools": [
+   "targets/pacheco1926/box18_beling/decode.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Located bare pacheco1926 letter DCXXI.18.1832.2 in Box 18 and transcribed all 59 cipher letters across three runs from a 2x crop.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Applied targets/pacheco1926/key.tsv unchanged: 6 of 9 cipher words clean (66.7%), 3 single-letter slips including EPTTNVMNTSA = E.P.T. inven[t]or, resolving the flowers_letters_1926 signature mystery.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "first_break": false,
+  "method": "read with known key",
+  "method_basis": "Applies targets/pacheco1926/key.tsv unchanged to a newly located bare Box 18 letter; below the 80% read-in-part bar and 80-token validation floor due to short length (59 letters) and three typist slips.",
+  "key_file": "key.tsv",
+  "key_evidence": "59/59 exact replay via docs/_replay.py; key previously validated across four longer letters in targets/pacheco1926/flowers_letters_1926.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.667,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 6 of 9 cipher words clean (66.7%; 6 of 8 body words = 75.0%); 59 tokens; image-only count 66.7%.",
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "date": "2026-10-28",
+    "source": "catalogue.json #1445",
+    "note": "Catalogued Fondo DCXXI cipher pointers (Catalogue #1445)."
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "date": "2026-12-24",
+    "source": "targets/pacheco1926",
+    "note": "Recovered and published the eight-pair reciprocal key in targets/pacheco1926 and targets/pacheco1926/flowers_letters_1926."
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: located bare Box 18 letter DCXXI.18.1832.2, transcribed all 59 cipher letters, applied pacheco1926/key.tsv unchanged, and resolved the EPTTNVMNTSA cipher signature."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Unconfirmed surname drperchi (dapmaxht)",
+    "blocker": "no-key-material",
+    "detail": "Plainly typed; likely a single-letter typist slip for Daperchi or De Perchi."
+   },
+   {
+    "item": "Two single-letter typist slips (inflbencia, invenior)",
+    "blocker": "no-key-material",
+    "detail": "Plainly typed u for b and T for I on the scan."
+   },
+   {
+    "item": "Text length under 80-token validation threshold",
+    "blocker": "too-short",
+    "detail": "59 tokens (< 80 required by docs/_validate.py); key already validated in flowers_letters_1926."
+   },
+   {
+    "item": "No check by a person",
+    "blocker": "workable",
+    "detail": "All transcription and verification steps were performed by AI agents."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "DCXXI.18.1832.2",
+    "label": "DCXXI.18.1832.2, undated [1926] (bare)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "decoded, not read",
+    "read_share": 0.667,
+    "cipher_words": 9,
+    "holes": 3,
+    "cipher_markup": "⟦⟧",
+    "summary": "Bare letter from Enrique Pacheco Toledo (signed EPTTNVMNTSA = E.P.T. inven[t]or) to B. Flowers referring to a woman with influence over the wife of the American minister."
+   }
+  ],
+  "notes": "No image in the repository; the CEHM-Carso scan is linked in sources.tsv."
+ }
+}

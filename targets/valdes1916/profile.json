@@ -1,0 +1,287 @@
+{
+ "schema_version": 1,
+ "target": "valdes1916",
+ "title": "Two part-cipher telegrams in Clave Nº 11 (Morelos / 2nd Division of the East), December 1916 – January 1917",
+ "documents": [
+  {
+   "id": "182 p. 205-206",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/182, PDF pp. 205-206 (stamped 157-158)",
+   "date": "1916-12-06",
+   "year": 1916,
+   "country": "Mexico",
+   "route": "Major J. M. Valdés, Mexico City -> Lic. José G. Aguilar, Srio. de Gob., Cuernavaca",
+   "places": {
+    "from": "Mexico City",
+    "to": "Cuernavaca"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Handwritten received telegram (Telégrafos Federales Forma 11, no. 3, 2 sheets, headed 'Clave No 11') with 69 two-digit cipher numbers interleaved with clear Spanish; no contemporary decipherment."
+   },
+   "length": {
+    "tokens": 69,
+    "distinct": 28,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_182.pdf#page=205",
+    "image_quality": "good",
+    "notes": "Handwritten hyphen-separated two-digit numbers read from 4x enlargements; one doubtful digit (p. 205 L1 group 2: 73 without crossbar vs 13) settled by context rule."
+   }
+  },
+  {
+   "id": "183 p. 61",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/183, PDF p. 61 (upper telegram, stamped 49/50)",
+   "date": "1917-01-26",
+   "year": 1917,
+   "country": "Mexico",
+   "route": "Gen. D. Carreón, Cuernavaca -> Lt. Col. Pedro Alcalá, 2nd Division of the East, Mexico City",
+   "places": {
+    "from": "Cuernavaca",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Typed copy (upper telegram on PDF p. 61, headed '=Clave 11-') with 42 hyphen-separated two-digit cipher numbers; no contemporary decipherment."
+   },
+   "length": {
+    "tokens": 42,
+    "distinct": 24,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_183.pdf#page=61",
+    "image_quality": "fair",
+    "notes": "Typed hyphen-separated two-digit numbers read from 3x and 4x contrast-enhanced crops; 40 letter-row codes match Clave No 11 exactly and 2 singleton word codes (36, 44) remain open."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Clave No 11: Mexican 3x10 homophonic permuted-column numerical table (column order 7,0,4,3,5,8,9,6,2,1; paired rows 1x/2x = a-j, 7x/8x = l-u, single row 0x = v,x,y,z; 24-letter alphabet omitting ch, k, ll, ñ, w), plus word codes outside the letter rows (36, 44 open).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 34,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Both telegrams are catalogued as unread ('sin lectura') in Montalvo's Zenodo AHSEDENA index v5 (entries N1737 and N1748; neighbouring leaves checked with no clear copy); no prior reading found in this repository or in print."
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules. AI agents transcribed both telegrams from 3x-4x enlargements, recovered the 3x10 homophonic grid from Document 1 by ciphertext-only simulated annealing, confirmed it unchanged on held-out Document 2 (40/40 letter groups exact), and ran mechanical replay and permutation controls. No person has checked the images or the readings.",
+  "tools": [
+   "targets/valdes1916/derive_key.py",
+   "targets/valdes1916/decode.py",
+   "targets/valdes1916/control.py",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "gemini"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Visually transcribed Document 1 (69 two-digit numbers, XI/481.5/182 pp. 205-206) and Document 2 (42 two-digit numbers, XI/481.5/183 p. 61) from 3x-4x enlargements.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "sibling key",
+   "what": "Tested all numeric keys in targets/ against both telegrams; none produced Spanish.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "solver",
+   "technique": [
+    "frequency analysis",
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Observed homophonic tens-row pairs (1x=2x, 7x=8x) plus row 0x (04, 07) in Document 1; collapsing by units digit yielded IC 0.0648 across 16 symbols. Bijective Spanish 5-gram simulated annealing recovered 'oro nacional', 'pagarlos', and 'liquido a', exposing the 3x10 alphabetical column order (7,0,4,3,5,8,9,6,2,1) which locked 07=v (cvs.) and 04=y (sesenta y cinco).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Applied the frozen 3x10 grid recovered from Document 1 unchanged to held-out Document 2 ('=Clave 11-', 26 Jan 1917): all 40 letter-row codes decoded to exact Spanish (trei[n]ta, mauser, por, tenerlo, completamen[te], agotado), directly attesting four previously grid-inferred cells (13=d, 19=g, 70=m, 72=t), while two codes outside the letter rows (36, 44) remain open singleton word codes.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "5,000-trial random permutation control (control.py, es-modern 4-gram): combined straight-read words (84 tokens, 31 types) real -2.095788 vs null -5.409541 (sd 0.521240, z = 6.36, 0/5,000 exceedances, p = 0.000200); held-out Document 2 alone (40 letter tokens, 22 types) real -2.087207 vs null -4.923086 (sd 0.583103, z = 4.86, 0/5,000 exceedances, p = 0.000200).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Mechanical replay (docs/_replay.py valdes1916 --check) reproduces both readings with 0.0% unmarked differences (108/109 mapped letter units exact = 99.1%, 1 marked slip, 2 open word codes; 16/21 cipher words straight from key.tsv).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "first_break": true,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Tens-row pairing (1x=2x, 7x=8x) and bijective Spanish 5-gram simulated annealing on Document 1, verified by the exact 3x10 alphabetical column order (7,0,4,3,5,8,9,6,2,1), 40/40 held-out letter confirmation on Document 2, and 5,000-trial permutation controls.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "key_evidence": "32 distinct letter codes attested across both telegrams (28 in t1 plus 4 newly attested in held-out t2: 13=d, 19=g, 70=m, 72=t), all matching the 3x10 alphabetical grid; 12 unattested grid cells inferred by row/column order; 2 singleton word codes in t2 (36, 44) left open.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.7619,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 16 of 21 cipher words straight from key.tsv (76.2%; 15/21 = 71.4% from image alone without settling doubtful 73/13 in t1 'no'), 5 holes; 108 of 109 mapped letter groups exact (99.1%) out of 111 total groups. Document 1 alone is 12/13 (92.3%, 11/13 image-only; read under short-text floor); Document 2 alone is 4/8 (50.0%; decoded, not read).",
+  "verification": [
+   "statistical test",
+   "key confirms",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 84,
+   "types": 31,
+   "tokens_per_type": 2.71,
+   "score": -2.445,
+   "verdict": "too short",
+   "notes": "72 scored 4-gram letters across 4 contiguous straight-read runs (below the 80-letter floor of _validate.py); polyphony 0.0; 27 tokens of hole words left out (?). Separate 5,000-trial permutation tests in control.py give z = 6.36 combined (84 tokens) and z = 4.86 on held-out t2 alone (40 letter tokens), both 0/5,000 exceedances (p = 0.0002)."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: first break of both Clave No 11 telegrams (N1737 and N1748), transcriptions, 3x10 homophonic key recovery, held-out confirmation, replay, permutation controls, readings, and translations."
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-29",
+    "note": "Ciphertext-only recovery of Clave No 11 (cols 7,0,4,3,5,8,9,6,2,1; rows 1x/2x, 7x/8x, 0x) from t1, confirmed 40/40 on held-out t2."
+   },
+   {
+    "who": "montalvo",
+    "role": "pointer",
+    "date": "2026-12-29",
+    "note": "Zenodo AHSEDENA index v5, entries N1737 and N1748 (both catalogued as unread 'sin lectura')."
+   }
+  ],
+  "notes": "No image in the repository; scans are linked to Memórica México.",
+  "texts": [
+   {
+    "doc": "182 p. 205-206",
+    "label": "6 December 1916: Major J. M. Valdés to Lic. José G. Aguilar",
+    "reading_review": {"grade": "A", "by": "PR review of #4958 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Read in Spanish, clear and cipher together. 12 of 13 cipher words from the key. The 69 numbers compared with the scans (pp. 205-206): no difference but the second number, which may be 83 rather than 73; both are o in the table. No person has checked the reading or the images."},
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "texts/t1_decryption.txt",
+    "reading": "texts/t1_reading.md",
+    "translation": "texts/t1_translation.md",
+    "summary": "Valdés reports that the Railways Directorate refuses to settle for railroad ties at 75 centavos national gold each, offers only 65, and asks whether to accept 65 and whom to approach for expenses.",
+    "cipher_words": 13,
+    "holes": 1,
+    "floor_used": true,
+    "read_share": 0.9231,
+    "note": "Short-text floor (< 40 cipher words, <= 2 holes). 12/13 words read (11/13 from image alone without settling doubtful 73/13 in 'no')."
+   },
+   {
+    "doc": "183 p. 61",
+    "label": "26 January 1917: Gen. D. Carreón to Lt. Col. Pedro Alcalá",
+    "state": "decoded, not read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "texts/t2_decryption.txt",
+    "reading": "texts/t2_reading.md",
+    "translation": "texts/t2_translation.md",
+    "summary": "Carreón promises muster rolls and asks Alcalá to arrange with General Carlos García for replenishment of thirty [36/44] Mauser ammunition because his supply is completely exhausted.",
+    "cipher_words": 8,
+    "holes": 4,
+    "read_share": 0.5,
+    "note": "4/8 cipher words exact (mauser, por, tenerlo, agotado); 40/40 letter-row codes exact confirming Clave No 11 and attesting 13=d, 19=g, 70=m, 72=t; 4 holes: open singleton word codes [36] and [44] plus typist omissions trei[n]ta and completamen[te]."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "[l]iquidar (t1: 82 22 88 71 12 23 27 89)",
+    "blocker": "no-key-material",
+    "detail": "one-digit slip on the only surviving copy (82=t for 87=l, same tens-row 8x); sense is clear."
+   },
+   {
+    "item": "[36] and [44] (t2)",
+    "blocker": "no-key-material",
+    "detail": "singleton codes outside the letter rows (3x, 4x) with no code list or second witness; context suggests parque (ammunition) for 36 and y or mil for 44."
+   },
+   {
+    "item": "trei[n]ta, completamen[te] (t2)",
+    "blocker": "no-key-material",
+    "detail": "typist letter omissions on the only surviving copy (missing n in treinta and final te in completamente); sense is clear."
+   }
+  ]
+ }
+}

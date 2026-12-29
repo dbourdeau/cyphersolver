@@ -1,0 +1,52 @@
+{
+  "description": "Frozen Decision-sheet table and doubtful-value test plan for Key D (CAW I.301.8.658/1 pp. 9, 11, 12), committed BEFORE running test_keyd.py.",
+  "split": {
+    "decision_sheets": ["6913_p12"],
+    "reserved_sheets": ["6913_p11", "6912_p09"],
+    "reverse_decision_sheets": ["6913_p11"],
+    "reverse_reserved_sheets": ["6913_p12", "6912_p09"]
+  },
+  "core_28": {
+    "193": "_",
+    "817": "_",
+    "284": "_",
+    "214": "ا",
+    "562": "ب",
+    "436": "ط",
+    "965": "ر",
+    "325": "ی",
+    "321": "ی",
+    "339": "ه",
+    "837": "ه",
+    "863": "و",
+    "459": "و",
+    "649": "ن",
+    "814": "ق",
+    "396": "ف",
+    "368": "س",
+    "328": "ك",
+    "265": "د",
+    "263": "ل",
+    "482": "م",
+    "827": "ت",
+    "896": "ح",
+    "829": "ز",
+    "486": "خ",
+    "759": "پ",
+    "762": "ء",
+    "921": "لا"
+  },
+  "doubtful_to_test": {
+    "694": {"proposed": "ج", "p12_evidence": "مرجودر (exact)", "corpus_count": 3},
+    "923": {"proposed": "ا", "p12_evidence": "محفوظامنك", "corpus_count": 3},
+    "429": {"proposed": "ش", "p12_evidence": "هوزباشی، اشنار (2 words on p.12)", "corpus_count": 3},
+    "327": {"proposed": "ذ", "p12_evidence": "conflict on p.12: ایدل<165>ی<327>ن<139> wants ك (328, Morse-1)", "corpus_count": 2},
+    "569": {"proposed": "ظ", "p12_evidence": "محفوظامنك (singleton, 0 on reserved)", "corpus_count": 1},
+    "314": {"proposed": "ث", "p12_evidence": "0 on p.12; p.11 singleton اثنای", "corpus_count": 1},
+    "823": {"proposed": "چ", "p12_evidence": "0 on p.12; p.11 singleton اوچن<624>جی", "corpus_count": 1}
+  },
+  "polyphony_to_test": {
+    "649": {"primary": "ن", "candidate_secondary": "ع"}
+  },
+  "unassigned_multi_to_test": ["283", "139", "264"]
+}

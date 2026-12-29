@@ -104,6 +104,7 @@ def decode(n, witness="cipher"):
         opener[0] in "02468"
         or (n in ("147", "240") and opener == "?????")
         or (n == "177" and opener == "94602")
+        or (n == "526" and opener == "?6084")
         or (n == "619" and opener == "76040")
         or (n == "322" and opener == "74026")
     ), (n, opener)
@@ -303,10 +304,10 @@ def supplements(write):
 
 
 def state(n, counts):
-    if n in ("181", "269", "446", "0120", "240", "241", "278"):
+    if n in ("181", "269", "446", "526", "0120", "240", "241", "278"):
         return "decoded, not read"
-    if n == "621":
-        # 28 words, 2 holes: the short-text floor is not claimed (one reader of the Russian, see NOTES).
+    if n in ("621", "0437"):
+        # 28 and 12 words, 2 holes each: the short-text floor is not claimed (see NOTES).
         return "read in part"
     if counts["read_share"] >= .95 or (counts["cipher_words"] < 40 and counts["holes"] <= 2):
         return "read"
@@ -315,13 +316,13 @@ def state(n, counts):
 
 def check_index(counts):
     index = list(csv.DictReader(read("catalogue.tsv").splitlines(), delimiter="\t"))
-    assert len(index) == len(counts) == 117
+    assert len(index) == len(counts) == 124
     assert {r["doc"] for r in index} == set(counts)
     individual = set()
     for row in index:
         n = row["doc"]
         w, c = WIRES[n], counts[n]
-        ids = list(map(int, row["catalogue"].split(", ")))
+        ids = [] if row["catalogue"] == "-" else list(map(int, row["catalogue"].split(", ")))
         assert ids == w["catalogue"]
         assert (669 in ids) == any(s.startswith("M316") for s in w["sources"])
         individual.update(set(ids) - {669})
@@ -330,8 +331,8 @@ def check_index(counts):
         assert int(row["fill"]) == w["fill"] and row["state"] == state(n, c)
         assert (int(row["words"]), int(row["holes"])) == (c["cipher_words"], c["holes"])
         assert float(row["read_share"]) == c["read_share"]
-    assert len(individual) == 72
-    assert sum(r["extent"] == "continuous" for r in index) == 83
+    assert len(individual) == 74
+    assert sum(r["extent"] == "continuous" for r in index) == 93
 
 
 def audit(write=False):
@@ -351,7 +352,7 @@ def audit(write=False):
     counted = [r for n, r in counts.items() if state(n, r) != "decoded, not read"]
     total = sum(r["cipher_words"] for r in counted)
     holes = sum(r["holes"] for r in counted)
-    assert (len(counted), total - holes, total) == (110, 6127, 7754)
+    assert (len(counted), total - holes, total) == (116, 6420, 7991)
     print(f"{total - holes}/{total} words, {holes} holes")
     if not write:
         check_index(counts)

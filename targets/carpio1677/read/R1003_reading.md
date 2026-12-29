@@ -3,8 +3,8 @@
 # R1003, Carpio to Fuenmayor, Rome, 11 Dec 1677
 
 Siendo aora noticia muy sensible la del sitio de Fribourg, por las perniciosas consequencias, pues siendo preciso que
-con este accidente se altere la planta de los quarteles, haviendo de repasar el Rhin el señor Duque de Lorena, pero a
-la consideracion de V.S. [dejo] el miserable estado en que queda Flandes.
+con este accidente se altere la planta de los quarteles, haviendo de repasar el Rhin el señor Duque de Lorena, dexo a
+la consideracion de V.S. el miserable estado en que queda Flandes.
 
 ⟨Con el ordinario antecedente puse en la noticia de V.S.⟩ como me havia llegado la resolucyon de Su Majestad sobre
 las dependencias pendientes en esta corte, y que, haviendo pedido audiencia dos vezes a Su Santidad, ambas me la
@@ -15,6 +15,6 @@ Velez, que todavia no ha llegado, no he dado paso en la materia.
 ## Notes
 
 - Code words confirmed by the margin: cen = Duque (de Lorena), tan = Flandes, gin = Su Majestad.
-- The margin has "pero a la consideración de V.S. el miserable estado"; neither margin nor key writes a verb, so
-  "[dejo]" is supplied.
+- "dexo": the cipher has ge . ro, and the original key sheet gives ro = xo (PR #5009, 29 Dec 2026). The margin was
+  transcribed as "pero"; until then "[dejo]" was supplied after "V.S.".
 - Friburgo = Freiburg im Breisgau, taken by Créqui on 16 Nov 1677. The Marqués de los Vélez was viceroy of Naples.

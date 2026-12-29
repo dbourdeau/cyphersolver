@@ -56,6 +56,10 @@ Three words follow the clear word APARTE and are not shifted: DSCLS (17483), DAP
 
 **Clear words.** ELIJA, FIJAR and AMERI-CANO in 18561 are clear words that had been decoded as cipher. OFRECEME (file until now: OFRECENSE) and HAYANSE (file: HALLASE) are corrected from the scan. VENDER in the fourth point of 18561 is badly smeared and could be VENCER; kept as VENDER.
 
+## A second reading of eight July cables (29 Dec 2026, PR #5007)
+Brice Dudout, with Claude agents, copied the cipher groups of 17481, 17538, 17539, 17556, 17580, 17581, 17582 and 17652 again from the scans, before opening the clear copies and our transcription ([second_reading_2026-12-29/](second_reading_2026-12-29/README.md)). Their strict count is higher in every cable: 22 of 23, 97 of 106, 95 of 113, 21 of 24, 23 of 26, 38 of 49, 21 of 24 and 24 of 26. The clear copies side with the new letters much more often than with ours (reader B: 73 of 88 letters, ours 12, neither 3). In the review an AI agent enlarged 17582 on the scan: OMVMZ, IQVNW and AQVQM of the new copy are right, where we have GEVME, IQVBN and AQVZN, and the third letter of KKQWV is Q, not O as in our EKOWV; the other places stay doubtful.
+The counts and states above are not changed yet: the new reader knew the shift and the language and may have supplied letters. They change when the letters on which the two copies differ have been settled on the scans, without the clear copy, and put into `texts/`.
+
 ## Transcription doubts
 The scans are of carbon or flimsy copies with heavy smearing: in many groups B, E, H, K, R, S and N, M, W, or C, G, O, Q cannot be told apart. Every sheet was copied twice by separate agents of the same model, the second without the first. `transcription_doubts.tsv` lists every letter on which the two copies differ or either copy was unsure or that the second reading of eight cables changed (1,446 letters), with the letters seen, the letter used and how it was chosen. Grouped by how:
 - 499 letters (cables with a clear copy) - read: the candidate that gives the clear copy's letter; checked: image, decode, second transcription; marked `decode`

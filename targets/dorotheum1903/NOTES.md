@@ -75,3 +75,14 @@ In `reading.md`, the in-word editorial brackets in `Freund[s]chaft` and `entz[w]
 - [x] print: checked Wien Museum Online Collection (object 2812336; full images 3500x2572 px under CC0, found at the write-up on 17 Dec 2026), Martina Nußbaumer's Bonartes article (PKdM_2024.11.29), Cryptiana, and Lasry; catalogue #7159 notes Crackciphers problem 228 reported a partial reading with write-up pending, never consulted.
 - [x] key-rebuild: reconstructed complete 26-letter decade-marked A1Z26 table from Training Margin 1 alone and validated on unseen 31-token Holdout.
 - [x] retry: re-checked both writer-slip words and the faint clear closing signature against 16x multi-channel/FFT-suppressed crops; both cipher omissions and the abraded clear signature are physical defects of the unique postcard.
+
+## Independent verification (29 December 2026)
+
+Jakub Frąckiewicz with Gemini (Antigravity) performed an independent blind transcription and verification of all three recto margins from the full-resolution Wien Museum Online Collection scan (`3342001_full.jpg`, 3500x2572 px, CC0; verso `3342002_full.jpg`) before opening `transcription.txt` or `reading.md`.
+
+- **Cipher transcription:** **125 / 125 exact agreement** across all three margins (Margin 1 right: 94 tokens; Margin 2 top: 24 tokens; Margin 3 left: 7 tokens), including every base numeral `1..10`, every supra-digit `x` and `xx` mark, and every `-` word separator.
+- **Physical confirmation of both writer slips:** Independent inspection of the 3500x2572 scan confirms both physical omissions noted in `Remaining gaps`: unmarked `9` (no supra-digit `x`) in Margin 2 word 3 (`6 8x 5 1xx 4x 4 9 3 8 1 6 10x`, *Freund[s]chaft*) and no `3xx` between `6xx` and `5` in Margin 3 word 1 (`5 4x 10x 6xx 5 9 4x`, *entz[w]ein*). The abraded clear closing after the final dash reads *Mit Gruß* followed by a faint short name ending in a period, remaining tentative.
+- **Verso check:** Confirmed `BÄRN / 15 / 6 / 03` arrival cancel, Vienna departure cancel over the 315-degree tilted 5-Heller Austrian stamp, and address to *Wohlgb. Fräulein Sophie Halbgebauer in Bärn, Mähren*.
+- **Replay and verification scripts:** Independently re-ran `python verify_7159.py`: all checks pass (`SHA256SUMS.txt` verified, 125 tokens / 20 distinct, 21 cipher words, holdout `RESULT_v1.json` `VALIDATED`). Existing transcription, key, reading, and translation files left unchanged.
+- **Extent:** an AI model did the reading, under a person's direction, and the first transcription was also made with Gemini. In the review of the pull request (29 December 2026) another AI model (Claude) looked at margins 2 and 3 on the same scan: the *9* has no mark over it and nothing stands between `6xx` and `5`. The count stays 19 of 21 words.
+

@@ -1,0 +1,32 @@
+# sign	value	block_unit	note
+# 3-block homophonic number grid: tens digits {1,2,3} = block 1, {4,5,6} = block 2, {7,8,9} = block 3;
+# units digit 0..9 selects the column. Every homophonic cluster stays strictly within its block.
+10	l	B1_0	block 1, col 0 (with 20)
+20	l	B1_0	block 1, col 0 (with 10)
+12	m	B1_2	block 1, col 2
+15	a	B1_5	block 1, col 5
+17	i	B1_7	block 1, col 7
+18	r	B1_8	block 1, col 8 (with 28, 38)
+28	r	B1_8	block 1, col 8 (with 18, 38)
+38	r	B1_8	block 1, col 8 (with 18, 28)
+19	u	B1_9	block 1, col 9
+40	n	B2_0	block 2, col 0 (with 50)
+50	n	B2_0	block 2, col 0 (with 40)
+41	y	B2_1	block 2, col 1
+42	s	B2_2	block 2, col 2 (with 52)
+52	s	B2_2	block 2, col 2 (with 42)
+43	c	B2_3	block 2, col 3
+44	t	B2_4	block 2, col 4
+46	p	B2_6	block 2, col 6
+47	b	B2_7	block 2, col 7
+48	o	B2_8	block 2, col 8 (with 58, 68)
+58	o	B2_8	block 2, col 8 (with 48, 68)
+68	o	B2_8	block 2, col 8 (with 48, 58)
+49	g	B2_9	block 2, col 9
+71	d	B3_1	block 3, col 1 (with 81, 91)
+81	d	B3_1	block 3, col 1 (with 71, 91)
+91	d	B3_1	block 3, col 1 (with 71, 81)
+72	w	B3_2	block 3, col 2
+73	e	B3_3	block 3, col 3 (with 83, 93)
+83	e	B3_3	block 3, col 3 (with 73, 93)
+93	e	B3_3	block 3, col 3 (with 73, 83)

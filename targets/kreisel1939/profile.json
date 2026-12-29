@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "kreisel1939",
- "title": "Five naval Enigma messages of 9 August 1939 in the W/T log of the Schleswig-Holstein",
+ "title": "Six naval Enigma messages of 9 August 1939 in the W/T log of the Schleswig-Holstein",
  "documents": [
   {
    "id": "F.T. 1417/962",
@@ -96,7 +96,7 @@
     "source": "NARA master scans, by the finder",
     "corrections": 0,
     "image_quality": "fair",
-    "notes": "Body groups 3-28 and 32-52; groups 29-31 straddle a group lost in reception. 31 letters changed after the key was known."
+    "notes": "Body groups 3-28 and 32-52; groups 29-31 straddle a group lost in reception. 31 letters changed after the key was known. Two groups corrected on 29 December 2026."
    }
   },
   {
@@ -161,6 +161,38 @@
     "corrections": 0,
     "image_quality": "fair",
     "notes": "18 letters changed after the key was known."
+   }
+  },
+  {
+   "id": "F.T. 1653/972",
+   "read": "not read",
+   "shelfmark": "NARA, RG 242, T1022, roll 2947, frame 411 (W/T log of the Linienschiff Schleswig-Holstein), F.T. 1653/972",
+   "date": "9 August 1939",
+   "year": 1939,
+   "country": "Germany",
+   "route": "unknown -> unknown; logged by the Schleswig-Holstein",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear text known for this message."
+   },
+   "length": {
+    "tokens": 120,
+    "distinct": 25,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "NARA master scans, by the finder and again in the review",
+    "corrections": 0,
+    "image_quality": "fair",
+    "notes": "Copy made in the review; 21 letters differ from the finder's. One letter missing in the log. The key was known."
    }
   }
  ],
@@ -239,6 +271,18 @@
    ],
    "what": "Review: own simulator gives the finder's output for all six texts letter for letter. Frame 406 compared with the master TIFF at reduced size (64 groups): 5 letters read otherwise, each one the key needs, all in pairs this hand confuses. Word count by decode.py --check: 95 of 128.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "The finder corrected two groups of F.T. 1447, posted F.T. 1653/972 in full, and took back two letters of F.T. 1417 that the review had doubted.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Review: frames 404, 406 and 411 at full size. The five doubted letters of F.T. 1417 stand as first posted. F.T. 1447 group 23 is jveo. F.T. 1653/972 copied again from the shapes (21 letters differ): 5 of 13 words straight from the key, the middle gives German. The key was known. Word count by decode.py --check: 102 of 140 with the lost group.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -247,7 +291,7 @@
   "method": "key recovered from ciphertext-only",
   "method_basis": "Wheels, rings, plugs and the start of F.T. 1417 found by a blind search on its first 220 letters, transcribed before the key was known; the other starts by search with the key.",
   "key_file": "key.tsv",
-  "key_evidence": "One key gives German in five messages of the day; three steps of the middle wheel fall where the key predicts.",
+  "key_evidence": "One key gives German in six messages of the day; three steps of the middle wheel fall where the key predicts.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -256,10 +300,10 @@
    "key confirms",
    "matched control"
   ],
-  "fraction_read": 0.7422,
+  "fraction_read": 0.7286,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 95 of 126 words in words.tsv, plus the two words of F.T. 1447 groups 29-31 counted as not read: 95 of 128.",
+  "fraction_read_source": "decode.py --check: 102 of 138 words in words.tsv, plus the two words of F.T. 1447 groups 29-31 counted as not read: 102 of 140.",
   "validation": {
    "date": "2026-12-29",
    "verdict": "not applicable",
@@ -277,14 +321,14 @@
   ],
   "gaps": [
    {
-    "item": "33 words with mended letters or holes",
+    "item": "38 words with mended letters or holes",
     "blocker": "no-key-material",
     "detail": "Wrong letters in the log; no second copy known."
    },
    {
-    "item": "F.T. 1653/972 (34 groups, frame 411)",
-    "blocker": "workable",
-    "detail": "Same key by the finder; only its tail was posted."
+    "item": "F.T. 1653/972 groups 19-23",
+    "blocker": "no-key-material",
+    "detail": "Does not read with the key; the log has wrong letters and a gap."
    },
    {
     "item": "F.T. 1447 groups 29-31",
@@ -351,18 +395,18 @@
     "reading": "reading.md",
     "reading_section": "## F.T. 1447",
     "translation": "translation.md",
-    "cipher_words": 39,
-    "holes": 9,
-    "read_share": 0.7692,
+    "cipher_words": 38,
+    "holes": 6,
+    "read_share": 0.8421,
     "floor_used": false,
     "summary": "Visitors passing through on 5 August were asked to put no questions about the torpedo warhead pistol.",
-    "note": "30 of 39 words straight from the key; a lost group leaves two words unread.",
+    "note": "32 of 38 words straight from the key; a lost group leaves two words unread.",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #4908 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-29",
-     "note": "German; the references in the first part are partly unread, the end is clear. No person has checked it."
+     "note": "German; the references in the first part now read except one word, the end is clear. No person has checked it."
     }
    },
    {
@@ -405,6 +449,23 @@
     "floor_used": false,
     "summary": "A request to the torpedo supply station for three torpedoes.",
     "note": "7 of 12 words straight from the key (58.3%)."
+   },
+   {
+    "doc": "F.T. 1653/972",
+    "label": "F.T. 1653/972, frame 411",
+    "state": "decoded, not read",
+    "language": "de",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## F.T. 1653/972",
+    "translation": "translation.md",
+    "cipher_words": 13,
+    "holes": 8,
+    "read_share": 0.3846,
+    "floor_used": false,
+    "summary": "A replacement is asked for a shipborne aircraft that is out of action.",
+    "note": "5 of 13 words straight from the key (38.5%)."
    }
   ]
  }

@@ -2,7 +2,9 @@
 
 FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inv. 71, f. 20 (catalogue 11828). [Scan, UNM item 5852, p. 20](https://econtent.unm.edu/digital/api/collection/fapecft/id/5852/download#page=20). Linked, not copied.
 
-**Read in part.** 30 of 32 cipher words are sure in both readings; one is probable (*uno*) and one needs a letter repaired (*ca[m]ino*). [Spanish](reading.md) · [English](translation.md)
+Status: read (short-text floor, 29 December 2026, issue #4955: 32 cipher words, 2 holes; until then read in part).
+
+30 of 32 cipher words are sure in both readings; one is probable (*uno*) and one needs a letter repaired (*ca[m]ino*). [Spanish](reading.md) · [English](translation.md)
 
 ## Key
 Obregón had asked on 26 July when the review would first appear and what had been arranged with its director, and told the consul to use the *clave Relaciones*. The clerk's worksheet of that cable (f. 18) shows the key word BURLA over the clear text and the cipher, 141 letters. All 141 fit one rule: number the alphabet FABULIVEROSCDGHJKMNPQTWXYZ from F = 0, then add key letter and clear letter modulo 26. The answer uses the same square with the key word **LUCIR**, found by letter frequency column by column.
@@ -10,7 +12,7 @@ Obregón had asked on 26 July when the review would first appear and what had be
 `decode.py` replays the worksheet, the search over periods 1 to 12 and the control; output in `RESULT.txt`.
 
 ## Second reading
-The second reader is the same model as the first (Claude Opus 5.6), working from the scan and the frozen `key.tsv`; the comparison rule was hashed before the scan was opened. It was not fully blind to the method: before solving, it had seen the formulas in `decode.py` (key and clear positions added modulo 26, the reverse to decipher), but not the key word or the text. It then found LUCIR again. Its 32 groups (161 letters) are identical to the first transcription. Strict agreement: **30 of 32 words (93.75 %)**, under the 95 % line, so the class is *read in part*. The two gaps are *cada uno* (H of KLHXM is typed over another letter: probable) and *ca[m]ino* (repaired). No word differs between the two readings. Files: `verification/`.
+The second reader is the same model as the first (Claude Opus 5.6), working from the scan and the frozen `key.tsv`; the comparison rule was hashed before the scan was opened. It was not fully blind to the method: before solving, it had seen the formulas in `decode.py` (key and clear positions added modulo 26, the reverse to decipher), but not the key word or the text. It then found LUCIR again. Its 32 groups (161 letters) are identical to the first transcription. Strict agreement: **30 of 32 words (93.75 %)**, under the 95 % line. The class was *read in part* until 29 December 2026; the README floor for texts of fewer than 40 cipher words allows 2 holes, so it is now *read*, with the floor used. The two gaps are *cada uno* (H of KLHXM is typed over another letter: probable) and *ca[m]ino* (repaired). No word differs between the two readings. Files: `verification/`.
 
 ## Limits
 - There was no protocol before the first reading.

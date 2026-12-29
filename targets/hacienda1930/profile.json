@@ -992,7 +992,8 @@
    ],
    "what": "Review of PR 3845: 17539, 17581 and 17652 have under 60% exact words and are set to decoded, not read (README Conventions, open avenues); 633 of 719 words over the other 21 cables. The gaps of the June and July cables are now entered as workable, because the same way of reading has not been tried on them.",
    "result": "partial"
-  }
+  },
+  {"date": "2026-12-29", "kind": "transcription", "what": "Eight July cables copied again from the scans by AI agents for Brice Dudout, before opening the clear copies (PR #5007): strict 341 of 391 cipher words without the two private-code words. The readers knew the shift and the language, so counts and states stay as they are until the differing letters are settled on the scans. Review: four groups of 17582 enlarged on the scan, where the new copy is right and the old one wrong.", "result": "partial"}
  ],
  "outcome": {
   "validation": {"date": "2026-12-25", "model": "es-modern", "file": "validation.tsv", "tokens": 6088, "types": 192, "tokens_per_type": 31.71, "score": -2.977, "nulls": {"random keys": {"n": 200, "mean": -7.774, "sd": 0.266, "max": -7.0, "z": 18.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.33, "sd": 0.038, "max": -4.271, "z": 35.3, "p": 0.1429}}, "power": -3.373, "verdict": "pass", "notes": "claimed per-occurrence score -2.879; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.373"},
@@ -1006,6 +1007,7 @@
   ],
   "verification": ["independent clear copy", "matched control", "statistical test"],
   "credits": [
+   {"who": "dudout", "role": "verification", "note": "eight July cables copied again from the scans, with Claude agents, PR #5007; no count changed", "date": "2026-12-29"},
    {
     "who": "bourdeau",
     "role": "new cipher",

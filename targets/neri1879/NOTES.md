@@ -1,7 +1,8 @@
-# neri1879: Canuto A. Neri, Chilpancingo and Iguala, to the Secretary of War, two telegrams of June and July 1879
+# neri1879: the letter table of Neri, Carbó and Reyes, sixteen telegrams of 1879 to 1882
 
-Status: read. 5 of 5 cipher words straight from the key. Method: key recovered based on adjacent plaintext.
-**The key is that of [reyes1901](../reyes1901/NOTES.md): not a new key.** Found by tox5tox5 (issue #4377, 26 December 2026).
+Status: read in part. 149 of 156 cipher words are read (95.5%): 114 straight from the key and 35 with a slip that a clear copy of the time settles; 7 are not settled. Fifteen of the sixteen telegrams are read. In that of 1 January 1882 three of six cipher words have a wrong number, and it has no clear copy: decoded, not read.
+Method: key recovered based on adjacent plaintext.
+**The key is that of [reyes1901](../reyes1901/NOTES.md): not a new key.** Found by tox5tox5 (issue #4377, 26 December 2026; fourteen more telegrams in issue #4986, 29 December 2026).
 
 [Reading](reading.md) · [English](translation.md) · [key](key.tsv) · [word by word](words.tsv) · [the key telegram](witness_9924-76.tsv)
 
@@ -13,6 +14,30 @@ Status: read. 5 of 5 cipher words straight from the key. Method: key recovered b
 | 2 | [XI/481.4/11678, PDF p. 243](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11678.pdf#page=243) | Iguala, 3 July 1879 | 7 | 1 |
 
 The first says that General Jiménez is still in the capital. The second is about General Miguel Negrete, who had issued a revolutionary manifesto on 1 June. Neither was in the catalogue.
+
+### Fourteen telegrams of General Carbó, General Reyes and the ministry
+
+From issue #4986. General José Guillermo Carbó wrote from Mazatlán in February 1879 that his key was the one General Neri had. It served for the north-west until February 1882: Carbó and Bernardo Reyes to the minister, and once (30 November 1881) the ministry to Reyes.
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [11869 p. 26](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11869.pdf#page=26) | Gen. J. G. Carbó | Mazatlán, 1879-02-22 | 11869 p. 28 | 171 | 34 | 27 | 7 | 0 |
+| [11869 p. 73](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11869.pdf#page=73) | Gen. J. G. Carbó | Hermosillo, 1879-06-29 | 11869 p. 74 | 102 | 20 | 8 | 11 | 1 |
+| [11870 p. 27](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11870.pdf#page=27) | Gen. J. G. Carbó | Mazatlán, 1880-04-17 | 11870 p. 26 | 66 | 14 | 10 | 3 | 1 |
+| [11870 p. 35](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11870.pdf#page=35) | Gen. J. G. Carbó | Mazatlán, 1880-04-21 | 11870 p. 36 | 71 | 14 | 8 | 5 | 1 |
+| [11871 p. 204](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11871.pdf#page=204) | Gen. J. G. Carbó | Mazatlán, 1880-10-25 | 11871 p. 205 | 43 | 6 | 6 | 0 | 0 |
+| [11872 p. 97](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11872.pdf#page=97) | Gen. B. Reyes | Guaymas, 1881-04-22 | 11872 p. 98 | 31 | 4 | 2 | 2 | 0 |
+| [11873 p. 139](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11873.pdf#page=139) | Gen. B. Reyes | Mazatlán, 1881-10-20 | 11873 p. 140 | 32 | 4 | 2 | 2 | 0 |
+| [11873 p. 186](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11873.pdf#page=186) | Gen. B. Reyes | Mazatlán, 1881-11-22 | 11873 p. 187 | 45 | 6 | 6 | 0 | 0 |
+| [11873 p. 189](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11873.pdf#page=189) | Gen. G. Treviño, Minister of War | Mexico City, 1881-11-30 | 11873 p. 188 | 44 | 9 | 9 | 0 | 0 |
+| [11873 p. 190](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11873.pdf#page=190) | Gen. B. Reyes | Mazatlán, 1881-11-28 | 11873 p. 191 | 44 | 6 | 4 | 2 | 0 |
+| [11874 pp. 20-21](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11874.pdf#page=20) | Gen. B. Reyes | Mazatlán, 1882-01-01 | none found | 32 | 6 | 3 | 0 | 3 |
+| [11874 p. 25](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11874.pdf#page=25) | Gen. B. Reyes | Mazatlán, 1882-01-06 | none found | 34 | 6 | 5 | 0 | 1 |
+| [11874 pp. 92-95](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11874.pdf#page=92) | Gen. J. G. Carbó | Mazatlán, 1882-02-13 | 11874 pp. 96-100 | 112 | 17 | 15 | 2 | 0 |
+| [11874 p. 101](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11874.pdf#page=101) | Gen. J. G. Carbó | Mazatlán, 1882-02-13 | 11874 p. 102 | 21 | 5 | 4 | 1 | 0 |
+| all | | | | 848 | 151 | 109 | 35 | 7 |
+
+Twelve of the fourteen have a clear copy of the time, so the ministry had read them. Those of 1 and 6 January 1882 have none.
 
 ## The key
 
@@ -28,7 +53,45 @@ The review compared this key with the others in the repository. It is the letter
 
 (units figure across; k stands at 43, 53, 63). It also gives the four values the contributor had only from the words: 10 = j, 81 = z, 37 = e, 87 = x. So the War Ministry had this table in use by June 1879, 22 years before the telegrams of reyes1901.
 
+### Words with a slip in the fourteen telegrams
+
+In brackets what the key gives:
+
+- 11869 p. 26: *fugaronse* (fugarnse), *hombres* (hombrñs), *hice* (hize), *cuerpo* (cterpo), *solo* (szlo), *vida* (tida), *relevado* (rilevgdo)
+- 11869 p. 73: *absurdas* (absumda?), *pretensiones* (pretenegjete?), *respondo* (lespondo), *tranquilidad* (tranquiidad), *publica* (plldlqca), *estos* (ests), *estados* (estadgs), *lealtad* (lealuad), *las* (pak), *fuerzas* (fuejzas), *guarnecen* (guarnecfn)
+- 11869 p. 73, not settled: *[?]* (au)
+- 11870 p. 27: *sobre* (sobte), *de* (he), *fuerzas* (fueosas)
+- 11870 p. 27, not settled: *[?]* (g)
+- 11870 p. 35: *autoridad* (untolridad), *olguin* (vlgin), *de* (cg), *que* (iue), *ahora* (apora)
+- 11870 p. 35, not settled: *[?]* (o)
+- 11872 p. 97: *levantamiento* (levaktapiento), *indios* (inhios)
+- 11873 p. 139: *tropas* (v?opas), *invadir* (invadfr)
+- 11873 p. 190: *invasion* (invasgon), *el* (ell)
+- 11874 pp. 20-21, not settled: *impotentes* (impotenses), *con* (czn), *exito* (eyito)
+- 11874 p. 25, not settled: *asesinado* (asesined?)
+- 11874 pp. 92-95: *los* (nos), *torres* (toñres)
+- 11874 p. 101: *general* (gineral)
+
+*impotentes* (1 January 1882) is written with 83, *s*, for the second *t*. The issue does not list this slip; it was found when the key was run again in the review.
+
 ## What was checked
+
+- The key was run over the 848 numbers of the fourteen telegrams by script, unchanged.
+- 11869 p. 26: Compared with the scan in the review by an AI agent: no difference in the numbers.
+- 11869 p. 73: Compared with the scan in the review by an AI agent: no difference in the numbers.
+- 11870 p. 27: Not compared with the scan in the review.
+- 11870 p. 35: Compared with the scan in the review by an AI agent: no difference in the numbers.
+- 11871 p. 204: Not compared with the scan in the review.
+- 11872 p. 97: Not compared with the scan in the review.
+- 11873 p. 139: Not compared with the scan in the review.
+- 11873 p. 186: Not compared with the scan in the review.
+- 11873 p. 189: Not compared with the scan in the review.
+- 11873 p. 190: Not compared with the scan in the review.
+- 11874 pp. 20-21: Compared with the scan in the review by an AI agent: no difference in the numbers.
+- 11874 p. 25: Compared with the scan in the review by an AI agent: no difference in the numbers.
+- 11874 pp. 92-95: Not compared with the scan in the review.
+- 11874 p. 101: Not compared with the scan in the review.
+- By the contributor, the numbers of the fourteen telegrams were compared with the images a second time by the same reader.
 
 - The review compared both telegrams and p. 76 of the key telegram with the scans: no difference. The first number of telegram 2 can be 57 or 67 on the form; both are n.
 - Later passages of the telegram of 5 June have a few slips against the clear copy (*plublacos* for *publicos*). They were not used for the key.
@@ -41,17 +104,19 @@ The review compared this key with the others in the repository. It is the letter
 
 ## Remaining gaps
 
-None in the two telegrams.
+- *impotentes*, *con*, *éxito* (11874 pp. 20-21) - blocker: no-key-material; a wrong number in each on the form, seen on the scan; no clear copy in the file
+- *asesinado* (11874 p. 25) - blocker: no-key-material; the same
+- one or two signs after *respondo* (11869 p. 73), after *sonora* (11870 p. 27) and after *autoridad* (11870 p. 35) - blocker: no-key-material; the clear copies pass over them
 
 ## Escalation
 
 - [x] siblings: the key telegram of 5 June 1879 in the same file.
-- [x] clear-pages: 9924 p. 78 is the clear copy of the key telegram; none seen for these two.
+- [x] clear-pages: 9924 p. 78 is the clear copy of the key telegram; none seen for these two. Twelve of the fourteen later telegrams have one.
 - [x] known-keys: compared with every key.tsv of the repository; reyes1901 fits.
 - [x] print: not searched; the reading does not depend on it.
 - [x] key-rebuild: complete for these texts.
-- [x] retry: nothing left open.
+- [x] retry: the wrong numbers of 11874 pp. 20-21 and p. 25 stand on the scan as copied.
 
 ## Credit
 
-tox5tox5, with Claude (CC BY 4.0). The letter table was first found by Brice Dudout (PR #3337) and proved by Tarruck Wheeler (issue #3623), for reyes1901.
+tox5tox5, with Claude (issues #4377 and #4986, CC BY 4.0). English texts of the fourteen telegrams and counts: the review (AI agent). The letter table was first found by Brice Dudout (PR #3337) and proved by Tarruck Wheeler (issue #3623), for reyes1901.

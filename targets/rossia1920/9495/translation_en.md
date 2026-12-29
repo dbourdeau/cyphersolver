@@ -1,0 +1,9 @@
+# 406 · Chicherin → Litvinov (25 February 1920)
+
+> msk = No. 1481, 188 groups, 25 February 13:50 = Litvinov, Russian Representative, Copenhagen = No. 268, ROSSIA 36838
+
+of satisfying [?the interests] of both. [?Paragraph]. We think that Finland is inviting [a proposal] in order to [link up] with Poland. Better we wait; [if] [?Finland] wants this, let her step forward herself. [?Paragraph]. Bulgaria is not [a member] of the Entente. […] also […] to propose. Paragraph. [?Poland] evidently [will come forward] as protector [of other] nationalities. It is necessary widely to publicize [the statement] [?of Soviet] [?Ukraine] and its peace proposals [?to Poland]. Paragraph. [?Inform] Kopp for notifying […] a commission [soon] will go to [?Germany]; at its [head] is Sokolnikov. Paragraph. Negotiations with Makeev and [?Shmelev] [are being conducted by] Lezhava and Rozovsky. From all others they are isolated. [?Today] the board [?of Centrosoyuz] resolved [to send] [?as delegates] Krasin, Nogin, [?Khinchuk] and [?Rozovsky] in [addition] to you. [?Announce] this. Paragraph. Miss [?Harrison] [made her way in] illegally, and for two [weeks] roamed around local [soviets] and [Red Army] units. Her observations [are most] [favorable] and interesting. [?It turned out] [very] […] She saw [reality] without [?semi-official] accompaniment.
+
+> = [3]6838, 25 February 1920, No. 406 = Chicherin, stop, Station 11, stop, 25 Feb, stop, 17:45, stop, Sgt. Podlacha
+
+> Brackets and `[…]` holes mirror the Russian reading 1-to-1 (84 of 128 cipher words exact under `replay.py` `measure()`; 44 holes across 40 repaired words and 4 unread spans totaling 18 cells). The dispatch opens mid-sentence, continuing a preceding cable (series 267). Names with a question mark (`[?Shmelev]`, `[?Centrosoyuz]`, `[?Khinchuk]`, `[?Rozovsky]`, `[?Harrison]`) are conjectural reconstructions of damaged cipher letters.

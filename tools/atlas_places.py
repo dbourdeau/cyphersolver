@@ -15,6 +15,10 @@ ATLAS = ROOT / 'docs' / 'atlas.json'
 
 # places added with the 25 Oct 2026 backfill (lat, lon); names are what the atlas shows
 NEW_PLACES = {
+    'Trabzon': [41.005, 39.72],  # alifuad1921d
+    'Rehovot': [31.894, 34.812],  # bialik1929
+    'Tel Aviv': [32.080, 34.780],  # bialik1929
+    'Dülken': [51.253, 6.333],  # brand1905
     'Famagusta': [35.125, 33.941],  # azal1885
     'Cambridge': [52.205, 0.119],  # azal1885
     'Wuchang': [30.545, 114.305],  # codeb1901

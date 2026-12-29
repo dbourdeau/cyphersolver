@@ -1,0 +1,179 @@
+{
+ "schema_version": 1,
+ "target": "loaeza1879",
+ "title": "F. Loaeza, Mazatlán, to the Minister of War, 22 February 1879, four words in number cipher (AHSEDENA XI/481.4/11869)",
+ "documents": [
+  {
+   "id": "11869 p. 27",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11869, PDF p. 27",
+   "date": "1879-02-22",
+   "year": 1879,
+   "country": "Mexico",
+   "route": "Mazatlán -> Mexico City",
+   "places": {
+    "from": "Mazatlán",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Clear copy of the time, on the telegram.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 21,
+    "distinct": 19,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11869.pdf#page=27",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Compared with the scan in the review by an AI agent: no difference in the numbers. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-digit numbers for letters, several for the common letters. Only 21 numbers are known, so the table cannot be made out.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 19,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The War Ministry's clear copies are in the same file. Whether the telegrams are printed was not searched.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "tox5tox5 directed the work; Claude found the telegrams, copied and read them. No person has checked the images or the texts.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude (version not stated)"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "what": "Contributor: the four words set against the clear note at the foot of the telegram, *Parte del octavo se desbandó*.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Repeated in the review by script: 3 of 4 cipher words straight from the key, 1 with a slip in the numbers from the clear copy. Compared with 1996 key files of the repository, none fits. 11869 p. 27: Compared with the scan in the review by an AI agent: no difference in the numbers.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Clear copies of the time in the same file.",
+  "key_file": "key.tsv",
+  "key_evidence": "21 numbers with the clear note beside them; 19 different. No test is possible.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "The statistical test was not run: 21 numbers are too few."
+  },
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 4 of 4 cipher words; 3 straight from the key, 1 with a slip from the clear copies, 0 not settled.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tox5tox5",
+    "role": "new cipher",
+    "date": "2026-12-29",
+    "note": "The telegram, the key and the readings. With Claude; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4986"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-29",
+    "note": "Copies of the telegrams. With Claude; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4986"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies of the time: 11869 p. 27 (note on the telegram).",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11869.pdf#page=27"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "11869 p. 27",
+    "label": "22 February 1879, Loaeza: part of the Eighth disbanded",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 22 February 1879, Loaeza: part of the Eighth disbanded",
+    "translation": "translation.md",
+    "summary": "Carbó told Loaeza that part of the Eighth Battalion had disbanded at Guaymas.",
+    "cipher_words": 4,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "3 of 4 cipher words straight from the key, 1 with a slip in the numbers from the clear copy.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4986 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Read in Spanish, clear and cipher words together. 3 of 4 cipher words straight from the key, 1 with a slip in the numbers from the clear copy. Compared with the scan in the review by an AI agent: no difference in the numbers. No person has checked it."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked.",
+  "gaps": []
+ }
+}

@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
  "target": "bl244journal1902",
- "title": "B. L. 244 in Le Journal, 4 October 1902 (block transposition)",
+ "title": "B. L. 244 in Le Journal, October and November 1902 (block transposition)",
  "documents": [
   {
    "id": "1902-10-04",
    "read": "read",
-   "shelfmark": "BnF JOD-220, Le Journal (Paris), 4 October 1902, p. 8, Petite correspondance, B. L. 244 (bpt6k7626094b)",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), 4 October 1902, p. 8, personal column (bpt6k7626094b)",
    "date": "4 October 1902",
    "year": 1902,
    "country": "France",
@@ -27,8 +27,64 @@
    "transcription": {
     "by": "llm from images",
     "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7626094b/f8.item",
-    "image_quality": "good",
-    "notes": "Contributor's agent; all letters compared with the scan by an AI agent, one corrected (aseivum). No person has checked it."
+    "image_quality": "fair",
+    "notes": "Contributor's agent. All three notices were compared with the BnF scans by an AI agent. In the first the sheet has *aseivum*, not *aselvum*; the other two agree. No person has checked it."
+   }
+  },
+  {
+   "id": "1902-10-11",
+   "read": "read",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), 11 October 1902, p. 7, personal column (bpt6k76261011)",
+   "date": "11 October 1902",
+   "year": 1902,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 102,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k76261011/f7.item",
+    "image_quality": "fair",
+    "notes": "Contributor's agent. All three notices were compared with the BnF scans by an AI agent. In the first the sheet has *aseivum*, not *aselvum*; the other two agree. No person has checked it."
+   }
+  },
+  {
+   "id": "1902-11-01",
+   "read": "read",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), 1 November 1902, p. 8, personal column (bpt6k76261226)",
+   "date": "1 November 1902",
+   "year": 1902,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 102,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k76261226/f8.item",
+    "image_quality": "fair",
+    "notes": "Contributor's agent. All three notices were compared with the BnF scans by an AI agent. In the first the sheet has *aseivum*, not *aselvum*; the other two agree. No person has checked it."
    }
   }
  ],
@@ -36,9 +92,9 @@
   "types": [
    "transposition"
   ],
-  "summary": "Transposition in blocks of 17 letters, the same order in every block; 136 letters.",
+  "summary": "Transposition in blocks of 17 letters, the same order in every block.",
   "symbol_kind": "letters",
-  "distinct_symbols": 20,
+  "distinct_symbols": 29,
   "diacritics": {
    "used": false
   },
@@ -59,44 +115,45 @@
    "exists": "online",
    "found": "after reading",
    "used": false,
-   "where": "This repository, research/audit_2026-12-13_french_shifts/transpositions.md (13 December 2026, PR #2206), record 10448: same key, same text."
+   "where": "This project's own review of French newspaper notices (13 December 2026, PR #2206, research/audit_2026-12-13_french_shifts) (transpositions.md, record 10448) had read all three notices with the same key, the last two from machine text. The contributor did not know it."
   },
   "attack": "ciphertext-only",
   "inputs": [
    "images",
-   "transcription"
+   "transcription",
+   "cleartext context"
   ],
   "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
   "models": [
    "Gemini (Google), through Antigravity"
   ],
-  "first_date": "2026-12-28",
+  "first_date": "2026-12-13",
   "last_date": "2026-12-29"
  },
  "solution": [
   {
-   "date": "2026-12-28",
+   "date": "2026-12-13",
    "kind": "solver",
-   "what": "Period 17 found by the contributor and the block order fitted with a French five-letter scorer.",
-   "result": "worked",
+   "what": "This project's own review of French newspaper notices (13 December 2026, PR #2206, research/audit_2026-12-13_french_shifts) (transpositions.md, record 10448) had read all three notices with the same key, the last two from machine text. The contributor did not know it.",
+   "result": "partial",
    "technique": [
-    "hill climbing",
-    "language-model scoring"
+    "automated search (unspecified)"
    ]
   },
   {
-   "date": "2026-12-13",
-   "kind": "sibling key",
-   "what": "The same order reads the notices of 11 October and 1 November 1902 (OCR text, review of 13 December 2026).",
+   "date": "2026-12-28",
+   "kind": "solver",
+   "what": "Key found by the contributor with Antigravity (Gemini): Transposition in blocks of 17 letters, the same order in every block.",
    "result": "worked",
    "technique": [
-    "key matching"
+    "key-structure hypothesis",
+    "language-model scoring"
    ]
   },
   {
    "date": "2026-12-29",
    "kind": "verification",
-   "what": "Letters compared with the scan; aseivum for aselvum gives jolie. 33 of 34 words.",
+   "what": "Key run by script: 75 of 77 cipher words. All three notices were compared with the BnF scans by an AI agent. In the first the sheet has *aseivum*, not *aselvum*; the other two agree.",
    "result": "worked"
   }
  ],
@@ -104,7 +161,7 @@
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "One order of 17 places fitted on the notice alone; found before by the project on this notice and two siblings.",
+  "method_basis": "Transposition in blocks of 17 letters, the same order in every block. One order of 17 places reads three notices of 136, 102 and 102 letters.",
   "key_file": [
    "key.json"
   ],
@@ -112,17 +169,17 @@
    "key recovered",
    "transcription"
   ],
-  "fraction_read": 0.9706,
+  "fraction_read": 0.974,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "33 of 34 cipher words in the counted texts (words listed in reading.md, holes in NOTES.md).",
+  "fraction_read_source": "75 of 77 cipher words in the counted texts (reading.md, holes in square brackets).",
   "verification": [
    "key confirms"
   ],
   "validation": {
    "date": "2026-12-29",
    "verdict": "not applicable",
-   "notes": "A transposition only moves letters. The key is tested by two other notices that it reads."
+   "notes": "One order of 17 places reads three notices of 136, 102 and 102 letters."
   },
   "provenance": "contributed",
   "credits": [
@@ -131,21 +188,26 @@
     "role": "prior solution",
     "date": "2026-12-13",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/2206",
-    "note": "The project's review of French newspaper notices: same key and text."
+    "note": "The project's review of French newspaper notices."
    },
    {
     "who": "bryceadams",
     "role": "solution",
     "date": "2026-12-28",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4918",
-    "note": "Transcription, key, reading and translation, made without knowing the earlier one, with Antigravity (Gemini); CC BY 4.0 (issue #4918)."
+    "note": "Copy of the notices, key, readings and translations, with Antigravity (Gemini); CC BY 4.0."
    }
   ],
   "gaps": [
    {
-    "item": "dmie",
+    "item": "*dmie* for *d'amie*",
     "blocker": "illegible",
-    "detail": "one spoilt word in a notice printed once"
+    "detail": "the sheet has one letter too few or a wrong letter there; printed once"
+   },
+   {
+    "item": "*bacsers* for *baisers*",
+    "blocker": "illegible",
+    "detail": "a c for i on the sheet"
    }
   ],
   "texts": [
@@ -166,9 +228,51 @@
      "by": "PR review of #4918 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-29",
-     "note": "Connected French love note, one spoilt word (dmie). No person has checked it."
+     "note": "33 of 34 cipher words from the key; the notice makes connected French sentences. No person has checked it."
     },
-    "summary": "A lover thanks a woman for something of hers that she has sent, and asks for three more words."
+    "summary": "A lover thanks a woman for something of hers and asks for three more words."
+   },
+   {
+    "doc": "1902-10-11",
+    "label": "11 October 1902",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 20,
+    "holes": 1,
+    "read_share": 0.95,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4918 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "19 of 20 cipher words from the key; the notice makes connected French sentences. No person has checked it."
+    },
+    "summary": "Exams on Monday, and an apology to Berthe."
+   },
+   {
+    "doc": "1902-11-01",
+    "label": "1 November 1902",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 23,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4918 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "23 of 23 cipher words from the key; the notice makes connected French sentences. No person has checked it."
+    },
+    "summary": "He will come soon."
    }
   ],
   "first_break": false

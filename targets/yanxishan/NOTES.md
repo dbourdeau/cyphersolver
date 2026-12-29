@@ -14,6 +14,9 @@ Status: attempted, open (key only, partial; class: not read). Two telegrams carr
 4. Consensus tables: level 1 = same four digits and same character in both readings (今密 8, 平密 20, 備密 45 pairs); level 2 = completed from both readings, to be confirmed. 78 positions disagree and are listed, not resolved (`consensus-frozen/DESACCORDS.tsv`). The main tables are `consensus-frozen/TABLE-CONSENSUS-*.tsv`; reader A's tables are an appendix.
 5. Test on 0478-062 with the hashed criterion (coverage >= 0.85, >= best random table + 0.30, plausible sentence): 今密 0/20, 平密 0/20, 備密 1/20 (1731 辦), union 1/20, at every level. **Fails**, as predicted in writing (`consensus-frozen/PREDICTION.md`, `RESULTATS-4.txt`).
 
+## Supplement of 29 December 2026 (PR #4974)
+Partial tables of three more private codes from ten glossed telegrams (心密 244 groups, 昌密 81, 通密 of 1926 116, of which 29 doubtful), and failed tests on three telegrams of 1924 without plaintext: [contributor_dudout_2912/](contributor_dudout_2912/NOTES-supplement.md). Nothing more is read.
+
 ## Limits
 - Both readers are models working from the same captures: a shared error is possible. Agreement on digits is 85-93% in the private-code parts.
 - Many digits lie under the ink of the plaintext (`?`). Reader A had seen the target groups before the first tables were frozen.

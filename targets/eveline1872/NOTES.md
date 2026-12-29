@@ -64,12 +64,13 @@ All 32 departures across the three notices are listed in `slips.tsv` and marked 
 
 ## Transcription doubts
 
-- `1872-04-06`, `chilckülg` (line 4, word 4) — confirmed `ck` ligature at 6x zoom; read: verbatim from ink (see slips.tsv); checked: enlarged image, decode, blind transcription.
-- `1872-04-09`, ten `u`-for-`n` words (`uiem`, `unew`, `duebannos`, `dueſuat`, `ued`, `ui`, `duuerf`, `uieb`, `ſtunak`, `unam`) — confirmed at 1000–1200 DPI to be printed as genuine Fraktur `u` (open top, connected base, contrasting sharply with adjacent `n` in `nieb`, `niem`, `nib`, `nefrew`); recorded literally as printed and listed in `slips.tsv`; read: verbatim from ink (see slips.tsv); checked: enlarged image, decode, blind transcription.
-- `1872-04-13`, `enreſ` (line 7, word 4), `uiretchäw` (line 8, word 8), and `pſoklechſub.` (line 10, word 2) — confirmed at 1200 DPI to print `ſ` (no right crossbar, contrasting with `f` in `nefrüd`), `u` (open top, connected base), and `pſ`; recorded literally and listed in `slips.tsv`. `ehän` (line 3, word 7) confirmed as `e` + `h` (not `ch` ligature) at 1200 DPI; read: verbatim from ink (see slips.tsv); checked: enlarged image, decode, blind transcription.
+- `1872-04-06`, `chilckülg` (line 4, word 4) - read: `chilckülg`; checked: image (6x zoom), decode, transcription (blind audit); confirmed Fraktur `ck` ligature (`chilckülg` -> `glücklich`).
+- `1872-04-09`, ten `u`-for-`n` words (`uiem`, `unew`, `duebannos`, `dueſuat`, `ued`, `ui`, `duuerf`, `uieb`, `ſtunak`, `unam`) - read: verbatim from ink (see `slips.tsv`); checked: enlarged image (1000–1200 DPI), decode, blind transcription; printed as genuine Fraktur `u` (open top, connected base, contrasting with adjacent `n` in `nieb`, `niem`, `nib`, `nefrew`).
+- `1872-04-13`, `enreſ` (line 7, word 4), `uiretchäw` (line 8, word 8), `pſoklechſub.` (line 10, word 2), and `ehän` (line 3, word 7) - read: verbatim from ink (see `slips.tsv`); checked: enlarged image (1200 DPI), decode, blind transcription; confirmed `ſ` (no right crossbar), `u`, `pſ`, and `e` + `h` (not `ch` ligature).
+
 ## Remaining gaps
 
-- 32 slips across the three notices (9 on 6 April, 13 on 9 April including dittographic `uieb`, 10 on 13 April), blocker: needs-physical-access;: manual writer reversal inconsistencies (`ei`/`ie`/`au`/`rä`/`ſch`) and hot-metal compositor Kurrent `n`/`u` and `ſ`/`f` misreadings; only the original handwritten notices submitted to the newspaper offices (not known to survive) could distinguish writer from compositor error on each slip.
+- 32 slips across the three notices (9 on 6 April, 13 on 9 April including dittographic `uieb`, 10 on 13 April) - blocker: needs-physical-access; manual writer reversal inconsistencies (`ei`/`ie`/`au`/`rä`/`ſch`) and hot-metal compositor Kurrent `n`/`u` and `ſ`/`f` misreadings; only the original handwritten notices submitted to the newspaper offices (not known to survive) could distinguish writer from compositor error on each slip.
 
 ## Escalation
 
@@ -78,7 +79,7 @@ All 32 departures across the three notices are listed in `slips.tsv` and marked 
 - [x] known-keys: recovered from ciphertext alone.
 - [x] print: web searches and repository checks found no prior mention or reading of these notices.
 - [x] key-rebuild: complete (`derive_key.py`).
-- [x] retry: blind double transcription on all three notices with 1000–1200 DPI adjudication.
+- [x] retry: blind double transcription on all three notices (37/38 agreement on 6 April before 6x zoom settled `chilckülg`) with 1000–1200 DPI adjudication on 9 and 13 April.
 
 ## Prior art
 

@@ -97,7 +97,7 @@
   {
    "date": "2026-12-29",
    "kind": "hypothesis",
-   "what": "Non-circular exhaustive search (derive_key.py) over 25- and 26-letter shifts and reversed-alphabet slides using the repository's general de-modern order-4 character language model recovered 25-letter Atbash (i=j, n=n) uniquely from the ciphertext alone (-2.3546 vs runner-up -3.9875).",
+   "what": "Non-circular exhaustive search (derive_key.py) over 25- and 26-letter shifts and reversed-alphabet slides using the repository's general de-modern order-4 character language model recovered 25-letter Atbash (i=j, n=n) uniquely from the ciphertext alone (-2.2852 vs runner-up -3.9404).",
    "result": "worked",
    "technique": [
     "exhaustive search"
@@ -112,17 +112,17 @@
   {
    "date": "2026-12-29",
    "kind": "verification",
-   "what": "decode.py --check and docs/_replay.py --check confirm 27 of 31 cipher words (87.1%) and 163 of 167 cipher letters (97.6%) exact from the scan alone, with 4 clear typesetter slips listed in slips.tsv.",
+   "what": "decode.py --check and docs/_replay.py --check confirm 28 of 31 cipher words (90.3%) and 164 of 167 cipher letters (98.2%) exact from the scan alone, with 3 clear typesetter slips listed in slips.tsv.",
    "result": "worked"
   },
-  {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 167 tokens, 25 types, de-modern order 4: reading -2.355 per letter; random keys -7.393 (z 10.3); key annealed onto shuffled ciphertext best -4.173 (mean -4.292, z 23.9); annealer on the real text -4.098. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 167 tokens, 25 types, de-modern order 4: reading -2.285 per letter; random keys -7.400 (z 10.3); key annealed onto shuffled ciphertext best -4.017 (mean -4.275, z 10.4); annealer on the real text -2.287. Verdict: pass (rerun in the review of 29 December 2026 after one letter was corrected).", "result": "worked"}
  ],
- "outcome": {"validation": {"date": "2026-12-29", "model": "de-modern", "file": "validation.tsv", "tokens": 167, "types": 25, "tokens_per_type": 6.68, "score": -2.355, "nulls": {"random keys": {"n": 200, "mean": -7.393, "sd": 0.49, "max": -5.902, "z": 10.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.292, "sd": 0.081, "max": -4.173, "z": 23.9, "p": 0.1429}}, "power": -4.098, "verdict": "pass", "notes": "claimed per-occurrence score -2.355; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -4.098"}, 
+ "outcome": {"validation": {"date": "2026-12-29", "model": "de-modern", "file": "validation.tsv", "tokens": 167, "types": 25, "tokens_per_type": 6.68, "score": -2.285, "nulls": {"random keys": {"n": 200, "mean": -7.4, "sd": 0.497, "max": -5.866, "z": 10.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.275, "sd": 0.191, "max": -4.017, "z": 10.4, "p": 0.1429}}, "power": -2.287, "verdict": "pass", "notes": "claimed per-occurrence score -2.285; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.287"}, 
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Reciprocal 25-letter German Atbash (no j, n=n, with f̈ -> ü and Fraktur ſ/s -> h), recovered directly from the ciphertext without any key sheet or crib.",
-  "key_evidence": "One parameterless reciprocal rule yields connected 1885 German across the whole notice: 27 of 31 words (87.1%) and 163 of 167 letters (97.6%) exact from the native scan alone.",
+  "key_evidence": "One parameterless reciprocal rule yields connected 1885 German across the whole notice: 28 of 31 words (90.3%) and 164 of 167 letters (98.2%) exact from the native scan alone.",
   "key_file": [
    "key.tsv"
   ],
@@ -130,10 +130,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.871,
+  "fraction_read": 0.9032,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "27 of 31 cipher words (0.871) and 163 of 167 cipher letters (0.976) exact from the native scan alone (decode.py --check, docs/_replay.py --check); 4 single-letter Fraktur typesetting slips.",
+  "fraction_read_source": "28 of 31 cipher words (0.903) and 164 of 167 cipher letters (0.982) exact from the native scan alone (decode.py --check, docs/_replay.py --check); 3 single-letter Fraktur typesetting slips.",
   "verification": ["key confirms", "statistical test"],
   "provenance": "contributed",
   "credits": [
@@ -146,27 +146,28 @@
   ],
   "gaps": [
    {
-    "item": "[s]ofort, po[s]tlagernd, [w]eitere, herma[n]n: 4 words",
+    "item": "[s]ofort, po[s]tlagernd, [w]eitere: 3 words",
     "blocker": "needs-physical-access",
-    "detail": "clear single-letter hot-metal Fraktur typesetting slips on the scan (b for h twice, a for d once, turned sort u for n once); only the original manuscript advertisement slip submitted to the Bonner Zeitung office (not known to survive) could show the handwritten letters"
+    "detail": "clear single-letter hot-metal Fraktur typesetting slips on the scan (b for h twice, a for d once); only the original manuscript advertisement slip submitted to the Bonner Zeitung office (not known to survive) could show the handwritten letters"
    }
   ],
   "texts": [
    {
     "doc": "1885-08-17",
     "label": "Bonner Zeitung, 17 August 1885",
+    "reading_review": {"grade": "A", "by": "PR review of #4984 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Connected German throughout. All seven lines were compared with the ULB Bonn scan crop: one letter was corrected (ſvioznn, not ſviozun), and the three print slips are on the sheet."},
     "transcription": "transcription_1885-08-17.txt",
     "decryption": "decryption_1885-08-17.txt",
     "reading": "reading_1885-08-17.md",
     "translation": "translation_1885-08-17.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.871,
+    "read_share": 0.9032,
     "cipher_words": 31,
-    "holes": 4,
+    "holes": 3,
     "floor_used": false,
     "summary": "Hermann tells his correspondent that Mother is satisfied and happy, promises to write immediately, and gives poste restante instructions under the mark Z. A.",
-    "note": "27 of 31 cipher words (0.871) and 163 of 167 letters exact from the scan alone; 4 clear print slips."
+    "note": "28 of 31 cipher words (0.903) and 164 of 167 letters exact from the scan alone; 3 clear print slips."
    }
   ]
  }

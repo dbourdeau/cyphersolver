@@ -1,0 +1,161 @@
+{
+ "schema_version": 1,
+ "target": "toimoijournal1901",
+ "title": "Toi and Moi in Le Journal, 15 February 1901 (consonants moved, vowels kept)",
+ "documents": [
+  {
+   "id": "1901-02-15",
+   "read": "read in part",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), 15 February 1901, p. 6, personal column (bpt6k7628715r)",
+   "date": "15 February 1901",
+   "year": 1901,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 175,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7628715r/f6.item",
+    "image_quality": "fair",
+    "notes": "Contributor's agent. The notice was compared with the BnF scan by an AI agent: no difference. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Each consonant is written as the one before it; the vowels stay.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 23,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No reading found in this repository, on Müller's list (Le Figaro only) or on the web."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "what": "Key found by the contributor with Antigravity (Gemini): Each consonant is written as the one before it; the vowels stay.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Key run by script: 38 of 46 cipher words. The notice was compared with the BnF scan by an AI agent: no difference.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Each consonant is written as the one before it; the vowels stay. The rule has no free part and reads the whole notice. The writer spells by ear, so many words lack a letter.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.8261,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "38 of 46 cipher words in the counted texts (reading.md, holes in square brackets).",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "The rule has no free part and reads the whole notice. The writer spells by ear, so many words lack a letter."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4972",
+    "note": "Copy of the notices, key, readings and translations, with Antigravity (Gemini); CC BY 4.0."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "*letre*, *posibl*, *samdi*, *pase*, *feha*, *gruande*",
+    "blocker": "illegible",
+    "detail": "letters missing or wrong inside the word, by the writer or the printer; words cut at the end are counted as the key gives them"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1901-02-15",
+    "label": "15 February 1901",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "fr",
+    "cipher_words": 46,
+    "holes": 8,
+    "read_share": 0.8261,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4972 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "38 of 46 cipher words from the key; the notice makes connected French sentences. No person has checked it."
+    },
+    "summary": "He will pass under her window on Saturday."
+   }
+  ],
+  "first_break": true
+ }
+}

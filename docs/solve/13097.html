@@ -11,9 +11,9 @@
 <meta property="og:url" content="https://cyphersolver.com/solve/13097.html">
 <meta property="og:title" content="No. 13097: Encyclopaedia historica et filosophica, Penn Ms. Codex 326: two pages of cipher with keys beside them">
 <meta property="og:image" content="https://cyphersolver.com/hero_poster.png">
-<meta property="og:description" content="A cipher exercise at the end of a manuscript encyclopaedia. An unread cipher of 17th century, with instructions for an AI agent.">
+<meta property="og:description" content="A cipher exercise at the end of a manuscript encyclopaedia. An unread cipher of second half of the 16th century (the library), with instructions for an AI agent.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="description" content="A cipher exercise at the end of a manuscript encyclopaedia. An unread cipher of 17th century, with instructions for an AI agent.">
+<meta name="description" content="A cipher exercise at the end of a manuscript encyclopaedia. An unread cipher of second half of the 16th century (the library), with instructions for an AI agent.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"The Unsolved Catalogue","item":"https://cyphersolver.com/catalogue.html"},{"@type":"ListItem","position":3,"name":"No. 13097","item":"https://cyphersolver.com/solve/13097.html"}]}</script>
 <link rel="stylesheet" href="style.css?v=9e65eb37">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -52,11 +52,11 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 13097 · class C · priority 7.0 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 13097 · class C · priority 7.0 · attempted, open</p>
   <h1>Encyclopaedia historica et filosophica, Penn Ms. Codex 326: two pages of cipher with keys beside them</h1>
   <p class="sub">A cipher exercise at the end of a manuscript encyclopaedia.</p>
   <dl class="facts">
-    <dt>Date</dt><dd>17th century</dd>
+    <dt>Date</dt><dd>second half of the 16th century (the library)</dd>
     <dt>Correspondents</dt><dd>none</dd>
     <dt>Place</dt><dd>Italy</dd>
     <dt>Language</dt><dd>Italian</dd>
@@ -80,7 +80,7 @@ BEFORE YOU START: say you are working on it, so nobody else repeats the work: ht
 
 THE CIPHER
   Title:          Encyclopaedia historica et filosophica, Penn Ms. Codex 326: two pages of cipher with keys beside them
-  Date:           17th century
+  Date:           second half of the 16th century (the library)
   Correspondents: none
   Place:          Italy
   Language:       Italian (expected)
@@ -89,19 +89,22 @@ THE CIPHER
     - OPenn image: https://openn.library.upenn.edu/Data/0002/mscodex326/data/web/2446_0706_web.jpg
 
 WHAT IS KNOWN
-  Status: No earlier decipherment of these passages is known to us. A key is at hand (see the vetting note), but the text has not been read and written up.
-  Outcome so far: not yet attempted by the project
+  Known so far (checked 21 Oct 2026): f. 399r is a love letter in Italian, 149 of 175 words, read with the key on the page (Bryce Adams, issue #4956; Mikael Hammarlind, PR #4996).
+  Still open: f. 399v: 47 numbered groups (signs with numbers from 1 to 82). It needs a numbered list that is not in the volume; all 717 images were gone through.
+  History and prior art: f. 399r read in part, 29 Dec 2026 (targets/codex326). f. 399v, a second cipher of 47 numbered groups, is not read; the list it needs is not in the volume.
+  Outcome so far: attempted, open: read in part (targets/codex326)
   Check first: The draft and any transcription are single machine-assisted passes and need a second reader.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/codex326/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/codex326/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/codex326/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -141,7 +144,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/codex326/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+13097&amp;target=catalogue+13097
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -157,12 +160,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Letters and signs with a few signs for short words; the last lines have small numbers above. (https://openn.library.upenn.edu/Data/0002/mscodex326/data/web/2446_0706_web.jpg; checked 2026-12-27 by dbourdeau with Claude (Opus 5.6)) <a href="https://openn.library.upenn.edu/Data/0002/mscodex326/data/web/2446_0706_web.jpg" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
-
-
-<p><b>Status and prior art.</b> No earlier decipherment of these passages is known to us. A key is at hand (see the vetting note), but the text has not been read and written up.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 21 Oct 2026</span> f. 399r is a love letter in Italian, 149 of 175 words, read with the key on the page (Bryce Adams, issue #4956; Mikael Hammarlind, PR #4996).</p><p class="ko"><i class="o">open</i> f. 399v: 47 numbered groups (signs with numbers from 1 to 82). It needs a numbered list that is not in the volume; all 717 images were gone through.</p>
+<p><span class="ko"><i class="k">written up</i> <a href="codex326.html" title="A love letter in Italian, no names, Philadelphia, University of Pennsylvania, Oversize Ms. Codex 326, f. 399r">codex326</a></span></p>
+<p><b>History and prior art.</b> f. 399r read in part, 29 Dec 2026 (targets/codex326). f. 399v, a second cipher of 47 numbered groups, is not read; the list it needs is not in the volume.</p>
+<p><b>Outcome so far.</b> attempted, open: read in part (targets/codex326)</p>
 <p><b>Check first.</b> The draft and any transcription are single machine-assisted passes and need a second reader.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/codex326/NOTES.md" rel="noopener">targets/codex326/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/codex326" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -185,7 +188,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=9cf2a35c"></script>
+<script src="catalogue-data.js?v=bcfbc2b9"></script>
 <script src="site.js?v=9e65eb37"></script>
 </body>
 </html>

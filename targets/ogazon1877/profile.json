@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "ogazon1877",
- "title": "The word code of the Mexican War Ministry, 1877-1879: one alphabetical list in eight numberings, and sixteen telegrams of 1877 to 1879 (catalogue 11497, 11498, 11482, 11484 p. 36 and eleven others) [decoded, not read]",
+ "title": "The word code of the Mexican War Ministry, 1877-1879: one alphabetical list in eight numberings, and seventeen telegrams of 1877 to 1879 (catalogue 11497, 11498, 11482, 11484 p. 36 and twelve others) [decoded, not read]",
  "documents": [
   {
    "id": "11826-107",
@@ -564,6 +564,41 @@
     "image_quality": "good",
     "notes": "Copied by a Claude agent (Opus 5.6) for the contributor (issue #4505). Not compared with the scan in the review. No person has checked it."
    }
+  },
+  {
+   "id": "11772-10",
+   "read": "not read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11772, PDF p. 10",
+   "date": "27 Jun 1878",
+   "year": 1878,
+   "country": "Mexico",
+   "route": "Mauro F. de Córdova, Chilpancingo -> Minister of War (Mexico City)",
+   "places": {
+    "from": "Chilpancingo",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment filed."
+   },
+   "length": {
+    "tokens": 8,
+    "distinct": 8,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_11772-10.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11772.pdf#page=10",
+    "image_quality": "good",
+    "notes": "Copied by a Claude agent (Opus 5.6) for the contributor (issue #4954). Compared with the scan in the review by an AI agent: no difference in the numbers. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -617,7 +652,7 @@
    "claude-opus-5-6"
   ],
   "first_date": "2026-12-26",
-  "last_date": "2026-12-28"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -702,6 +737,12 @@
    "kind": "verification",
    "what": "Issue #4505: Flores's telegram of 13 June 1879 with its decipherment: 5715 = ser, computed before, is seen; 604 = atacar is new. The key decodes the other fifteen telegrams as before.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Issue #4954: Córdova's telegram of 27 June 1878 (exp. 11772 p. 10). By the key two of seven cipher words are sure (creer 1460; tropa 6158 with the proven constant -75); three more are probable, two open.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -774,20 +815,27 @@
     "date": "2026-12-27",
     "note": "Issue #4505: Flores's telegram of 13 June 1879 and the word atacar. With Claude Opus 5.6; CC BY 4.0.",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4505"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher",
+    "date": "2026-12-29",
+    "note": "Issue #4954: Córdova's telegram of 27 June 1878. With Claude Opus 5.6; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4954"
    }
   ],
   "gaps": [
    {
-    "item": "117 words: known by place and sense only, with a changed figure, or without a value",
+    "item": "122 words: known by place and sense only, with a changed figure, or without a value",
     "blocker": "workable",
     "detail": "Each needs another telegram with a clear copy that has the word. Exp. 12076 and the second half of 12075 have not been opened."
    }
   ],
-  "notes": "In progress. 306 of 423 cipher words sure (72.3%). 12075-9 was deciphered in 1878 except two gaps; 11838-42 has a clear copy.",
-  "fraction_read": 0.723,
+  "notes": "In progress. 308 of 430 cipher words sure (71.6%). 12075-9 was deciphered in 1878 except two gaps; 11838-42 has a clear copy.",
+  "fraction_read": 0.716,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "Strict count of texts/reading_*.md: words by key, count, clerk, clear copy or answer, over all cipher words: 15/26 + 5/9 + 2/3 + 24/27 + 10/15 + 7/8 + 50/63 + 35/35 + 10/17 + 23/29 + 13/23 + 12/18 + 61/78 + 18/38 + 18/31 + 3/3",
+  "fraction_read_source": "Strict count of texts/reading_*.md: words by key, count, clerk, clear copy or answer, over all cipher words: 15/26 + 5/9 + 2/3 + 24/27 + 10/15 + 7/8 + 50/63 + 35/35 + 10/17 + 23/29 + 13/23 + 12/18 + 61/78 + 18/38 + 18/31 + 3/3 + 2/7",
   "key_file": [
    "key.tsv",
    "key_additions.tsv"
@@ -1062,6 +1110,22 @@
      "date": "2026-12-28",
      "note": "Read in Spanish: clear and cipher together. 3 of 3 cipher words: 2 from the key, 1 from the decipherment of the time. Not compared with the scan. No person has checked it."
     }
+   },
+   {
+    "doc": "11772-10",
+    "label": "27 June 1878, Córdova: the troops and the town",
+    "transcription": "transcription_11772-10.txt",
+    "decryption": "texts/decryption_11772-10.txt",
+    "reading": "texts/reading_11772-10.md",
+    "translation": "texts/translation_11772-10.md",
+    "language": "es",
+    "summary": "Neri(?) has a view of the order that the troops should leave(?) the town(?); Córdova asks for a quick answer.",
+    "state": "decoded, not read",
+    "clear_markup": "⟨⟩",
+    "cipher_words": 7,
+    "holes": 5,
+    "read_share": 0.286,
+    "note": "2 of 7 cipher words sure."
    }
   ]
  }

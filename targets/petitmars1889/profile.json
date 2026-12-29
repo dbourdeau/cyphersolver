@@ -1,0 +1,159 @@
+{
+ "schema_version": 1,
+ "target": "petitmars1889",
+ "title": "C. Désesp. to an unnamed correspondent in Le Petit Marseillais, 14 January 1889",
+ "documents": [
+  {
+   "id": "1889-01-14",
+   "read": "read",
+   "shelfmark": "BnF JOB-19, Le Petit Marseillais (Marseille), 14 January 1889, O. Pqgqgd., p. 4 (bpt6k4902406f)",
+   "date": "14 January 1889",
+   "year": 1889,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 38,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k4902406f/f4.item",
+    "image_quality": "good",
+    "notes": "Contributor's agent; all signs compared with the scan by an AI agent. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Letters exchanged in pairs, two half alphabets.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 17,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No reading in this repository, on Müller's list (Le Figaro only) or in the literature known to the project."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "what": "Key found by the contributor: letters exchanged in pairs, two half alphabets.",
+   "result": "worked",
+   "technique": [
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Key run by script, signs compared with the scan; 9 of 10 words.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key found on the notices alone.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.9,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "9 of 10 cipher words in the counted texts (words listed in reading.md, holes in NOTES.md).",
+  "verification": [
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "The key is a rule with almost nothing to choose."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5003",
+    "note": "Transcription, key, reading and translation, with Antigravity (Gemini); CC BY 4.0 (issue #5003)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "14 January 1889: hqgidyuqasqbcikpqzqofufq",
+    "blocker": "too-short",
+    "detail": "wrong, missing or worn signs in a notice printed once"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1889-01-14",
+    "label": "14 January 1889",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 10,
+    "holes": 1,
+    "read_share": 0.9,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5003 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Connected French with scattered holes."
+    },
+    "summary": "A lover signing H. begs for a letter."
+   }
+  ]
+ }
+}

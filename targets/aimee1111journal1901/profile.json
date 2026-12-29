@@ -1,0 +1,331 @@
+{
+ "schema_version": 1,
+ "target": "aimee1111journal1901",
+ "title": "Aimée 1111 in Le Journal, December 1900 to February 1901",
+ "documents": [
+  {
+   "id": "1900-12-12",
+   "read": "read",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), 12 December 1900, p. 7, personal column (bpt6k7623353h)",
+   "date": "12 December 1900",
+   "year": 1900,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 46,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7623353h/f7.item",
+    "image_quality": "fair",
+    "notes": "Contributor's agent. The notices of 12 December 1900 and 5 February 1901 were compared with the BnF scans by an AI agent: no difference in the signs. In *2 5b8c* the 2 is taken as a clear figure (2 jours). The other two were not compared. No person has checked it."
+   }
+  },
+  {
+   "id": "1900-12-23",
+   "read": "read",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), 23 December 1900, p. 6, personal column (bpt6k76233649)",
+   "date": "23 December 1900",
+   "year": 1900,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 42,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k76233649/f6.item",
+    "image_quality": "fair",
+    "notes": "Contributor's agent. The notices of 12 December 1900 and 5 February 1901 were compared with the BnF scans by an AI agent: no difference in the signs. In *2 5b8c* the 2 is taken as a clear figure (2 jours). The other two were not compared. No person has checked it."
+   }
+  },
+  {
+   "id": "1901-01-04",
+   "read": "read",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), 4 January 1901, p. 6, personal column (bpt6k7628673v)",
+   "date": "4 January 1901",
+   "year": 1901,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 47,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7628673v/f6.item",
+    "image_quality": "fair",
+    "notes": "Contributor's agent. The notices of 12 December 1900 and 5 February 1901 were compared with the BnF scans by an AI agent: no difference in the signs. In *2 5b8c* the 2 is taken as a clear figure (2 jours). The other two were not compared. No person has checked it."
+   }
+  },
+  {
+   "id": "1901-02-05",
+   "read": "read in part",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), 5 February 1901, p. 6, personal column (bpt6k7628705c)",
+   "date": "5 February 1901",
+   "year": 1901,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 95,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7628705c/f6.item",
+    "image_quality": "fair",
+    "notes": "Contributor's agent. The notices of 12 December 1900 and 5 February 1901 were compared with the BnF scans by an AI agent: no difference in the signs. In *2 5b8c* the 2 is taken as a clear figure (2 jours). The other two were not compared. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Each letter has one sign, a digit or another letter; much of each notice is in clear.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 23,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "after reading",
+   "used": false,
+   "where": "This project's own review of French newspaper notices (13 December 2026, PR #2206, research/audit_2026-12-13_french_shifts) had read part of this series. The contributor read it without knowing that and gives the whole table."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-13",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-13",
+   "kind": "solver",
+   "what": "This project's own review of French newspaper notices (13 December 2026, PR #2206, research/audit_2026-12-13_french_shifts) had read part of this series. The contributor read it without knowing that and gives the whole table.",
+   "result": "partial",
+   "technique": [
+    "automated search (unspecified)"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "what": "Key found by the contributor with Antigravity (Gemini): Each letter has one sign, a digit or another letter; much of each notice is in clear.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Key run by script: 35 of 41 cipher words. The notices of 12 December 1900 and 5 February 1901 were compared with the BnF scans by an AI agent: no difference in the signs. In *2 5b8c* the 2 is taken as a clear figure (2 jours). The other two were not compared.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Each letter has one sign, a digit or another letter; much of each notice is in clear. One table reads four notices, and the clear words fit round the cipher words (*sans ns* **compromettre**, *Hôtel du* **Louvre**, *rue* **Rivoli**).",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.8537,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "35 of 41 cipher words in the counted texts (reading.md, holes in square brackets).",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "One table reads four notices, and the clear words fit round the cipher words (*sans ns* **compromettre**, *Hôtel du* **Louvre**, *rue* **Rivoli**)."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-13",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2206",
+    "note": "The project's review of French newspaper notices."
+   },
+   {
+    "who": "bryceadams",
+    "role": "solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4918",
+    "note": "Copy of the notices, key, readings and translations, with Antigravity (Gemini); CC BY 4.0."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "9 for q: *bal*, *lundi*, *Louvre*, *Rivoli*, *Legrand*",
+    "blocker": "illegible",
+    "detail": "the sheet has 9 (V) where L wants q, in 5 of 8 places; the contributor thinks the printer misread a handwritten q"
+   },
+   {
+    "item": "*demandrai*",
+    "blocker": "illegible",
+    "detail": "an e is missing on the sheet"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1900-12-12",
+    "label": "12 December 1900",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 9,
+    "holes": 1,
+    "read_share": 0.8889,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4918 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "8 of 9 cipher words from the key; the notice makes connected French sentences. No person has checked it."
+    },
+    "summary": "A meeting at a concert and ball in Amiens."
+   },
+   {
+    "doc": "1900-12-23",
+    "label": "23 December 1900",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 6,
+    "holes": 1,
+    "read_share": 0.8333,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4918 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "5 of 6 cipher words from the key; the notice makes connected French sentences. No person has checked it."
+    },
+    "summary": "A train journey to Amiens together."
+   },
+   {
+    "doc": "1901-01-04",
+    "label": "4 January 1901",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 8,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4918 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "8 of 8 cipher words from the key; the notice makes connected French sentences. No person has checked it."
+    },
+    "summary": "An invitation, with open shutters as the warning sign."
+   },
+   {
+    "doc": "1901-02-05",
+    "label": "5 February 1901",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "fr",
+    "cipher_words": 18,
+    "holes": 4,
+    "read_share": 0.7778,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4918 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "14 of 18 cipher words from the key; the notice makes connected French sentences. No person has checked it."
+    },
+    "summary": "Plans for two days in Paris and a meeting at the Hôtel du Louvre."
+   }
+  ],
+  "first_break": false
+ }
+}

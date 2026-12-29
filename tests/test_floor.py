@@ -72,6 +72,29 @@ class ReadBarKnowsTheFloor(unittest.TestCase):
         ok, why = self.bar(read_share=0.9, floor_used=True, cipher_words=50, holes=5)
         self.assertFalse(ok)
 
+    def bar_of(self, *entries, total):
+        """read_bar of a folder of several texts whose overall share is `total`."""
+        import json, _check_writeup as cw
+        texts = [profile(**e)['outcome']['texts'][0] for e in entries]
+        prof = {'outcome': {'class': 'read', 'texts': texts, 'fraction_read': total}}
+        with tempfile.TemporaryDirectory() as d:
+            p = pathlib.Path(d) / 'x'; p.mkdir()
+            (p / 'profile.json').write_text(json.dumps(prof), encoding='utf-8')
+            old = cw.tdir; cw.tdir = lambda folder: p
+            try: return cw.read_bar('x')
+            finally: cw.tdir = old
+
+    def test_floor_text_beside_a_complete_text(self):
+        floor = dict(read_share=7 / 9, floor_used=True, cipher_words=9, holes=2)
+        ok, why = self.bar_of(floor, dict(read_share=1.0), total=0.9)
+        self.assertTrue(ok, why)
+
+    def test_low_total_needs_a_floor_text_or_a_measured_share(self):
+        floor = dict(read_share=7 / 9, floor_used=True, cipher_words=9, holes=2)
+        self.assertFalse(self.bar_of(dict(read_share=1.0), total=0.9)[0])
+        self.assertFalse(self.bar_of(floor, {}, total=0.9)[0])
+        self.assertFalse(self.bar_of(floor, dict(read_share=0.9), total=0.9)[0])
+
 
 if __name__ == '__main__':
     unittest.main()

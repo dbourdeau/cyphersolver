@@ -9,7 +9,7 @@
 ## The key
 Not ours. It is key B v4, `../lot4/key/key_B_v4.tsv` (Malcolm McBratney's key B, completed by Brice Dudout), used unchanged. New here: it was already in use in January 1782. Values added from context are kept apart:
 
-* `added-values-no3-8.tsv`: 67 values (41 A, 26 B), punctuation included, as sent in the issue.
+* `added-values-no3-8.tsv`: 66 values (41 A, 25 B), punctuation included, as sent in the issue, less 1094 = de (withdrawn, see Corrections).
 * `added-values-no9-11.tsv`: 42 more values from Nos 9–11 (13 A, 27 B, 2 C).
 
 A = two or more contexts or a place in a number or weekday sequence, B = one context, C = guess. `decode.py` marks added values with `*`.
@@ -19,18 +19,18 @@ French letter 4-grams across group junctions, S and P values of key B v4 only (n
 
 | Piece | Date | Scans | Groups | With an S/P value | z | Rank |
 |---|---|---|---|---|---|---|
-| No 3 | 15 Jan. | 8–9 | 535 | 416 | 14.3 | 1/1001 |
+| No 3 | 15 Jan. | 8–9 | 535 | 415 | 14.4 | 1/1001 |
 | No 4 | 19 Jan. | 10–12 | 627 | 501 | 12.5 | 1/1001 |
 | No 5 | 22 Jan. | 12–14 | 708 | 568 | 15.7 | 1/1001 |
 | No 6 | 26 Jan. | 14–15 | 388 | 319 | 11.9 | 1/1001 |
 | No 7 | 2 Feb. | 16–18 | 1076 | 875 | 17.7 | 1/1001 |
-| No 8, scan 22 | 9 Feb. | 22 | 590 | 471 | 12.4 | 1/1001 |
+| No 8, scan 22 | 9 Feb. | 22 | 590 | 470 | 12.3 | 1/1001 |
 | No 8, scans 21 and 23 | 9 Feb. | 21, 23 | 539 | 432 | 13.6 | 1/1001 |
 | No 9 | 16 Feb. | 24–26 | 943 | 754 | 14.4 | 1/1001 |
 | No 10 | 19 Feb. | 27–28 | 319 | 253 | 11.1 | 1/1001 |
 | No 11 | 23 Feb. | 29–30 | 548 | 448 | 14.1 | 1/1001 |
 
-In total 5,037 of 6,273 groups (80.3 %). Control: key v8, the later code, on No 8, scan 22: z = 0.5, rank 321/1001. (A comment in the issue gave 753 for No 9; the count of the file here is 754.)
+In total 5,035 of 6,273 groups (80.3 %). Control: key v8, the later code, on No 8, scan 22: z = 0.5, rank 321/1001. (A comment in the issue gave 753 for No 9; the count of the file here is 754.)
 
 ## Outside checks
 Support for names and events, not for the wording.
@@ -45,6 +45,10 @@ Support for names and events, not for the wording.
 * No 11: the king in danger of death on 16–17 February. On 17 February he wrote "Ma goutte est passée" (same volume, [p. 497](https://friedrich.uni-trier.de/dfgViewer/385_af2744/385_af2744-46/385_af2744-46__0505_497.jpg)).
 * No 9 has Dörnberg gone to Bavaria; No 10 corrects this itself.
 * The points on Nos 4, 5, 7 and 8 are in the issue, under "Limits".
+
+## Corrections (29 December 2026, from lot 7)
+* Three small letters that the transcription had missed, found by the author in lot 7 and seen on scans 9 and 22 by an AI agent for the maintainers: `s09L08` (No 3) 1094_d and 1082_d, `s22R03` (No 8) 1094_d. The added value 1094 = de is withdrawn: the key has 1094_d = de and 1082_d = de. Decryptions, counts and the test of these two pieces were made again. The French texts do not change.
+* `../lot7/added-values-no1-66.tsv` replaces the two value files here for later work. It changes 1214 (gouvern), 1214_c (gou) and 1089_c (dep), and lets some sums in Nos 3 to 5 be read; see `../lot7/NOTES.md`.
 
 ## Remaining gaps
 * About a fifth of the groups have no S or P value in key B. Most sums of money are unread.

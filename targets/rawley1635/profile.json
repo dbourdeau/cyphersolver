@@ -1,0 +1,325 @@
+{
+ "schema_version": 1,
+ "target": "rawley1635",
+ "title": "William Rawley's notebook: sayings in cipher, about 1626-1644",
+ "documents": [
+  {
+   "id": "f1r",
+   "read": "read",
+   "shelfmark": "Lambeth Palace Library, MS 2086, f. 1r",
+   "year": 1635,
+   "date": "about 1626-1644",
+   "country": "England",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "James Spedding, Works of Francis Bacon VII (1859), pp. 179 and 168"
+   },
+   "length": {
+    "tokens": 233,
+    "distinct": 24,
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Cambridge Digital Library, MS-LAMBETH-02086",
+    "image_quality": "good",
+    "notes": "Copy by Bryce Adams's agent; compared sign by sign with the image in the review. Signs counted from transcription_f1r.txt by script."
+   }
+  },
+  {
+   "id": "f3v",
+   "read": "read",
+   "shelfmark": "Lambeth Palace Library, MS 2086, f. 3v",
+   "year": 1635,
+   "date": "about 1626-1644",
+   "country": "England",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None found."
+   },
+   "length": {
+    "tokens": 20,
+    "distinct": 13,
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Cambridge Digital Library, MS-LAMBETH-02086",
+    "image_quality": "good",
+    "notes": "Copy by Bryce Adams's agent; compared sign by sign with the image in the review. Signs counted from transcription_f3v.txt by script."
+   }
+  },
+  {
+   "id": "f4v",
+   "read": "read",
+   "shelfmark": "Lambeth Palace Library, MS 2086, f. 4v",
+   "year": 1635,
+   "date": "about 1626-1644",
+   "country": "England",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "James Spedding, Works of Francis Bacon VII (1859), p. 181, no. 13"
+   },
+   "length": {
+    "tokens": 83,
+    "distinct": 22,
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Cambridge Digital Library, MS-LAMBETH-02086",
+    "image_quality": "good",
+    "notes": "Copy by Bryce Adams's agent; compared sign by sign with the image in the review. Signs counted from transcription_f4v.txt by script."
+   }
+  },
+  {
+   "id": "f9r",
+   "read": "read",
+   "shelfmark": "Lambeth Palace Library, MS 2086, f. 9r",
+   "year": 1635,
+   "date": "about 1626-1644",
+   "country": "England",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None found."
+   },
+   "length": {
+    "tokens": 5,
+    "distinct": 4,
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Cambridge Digital Library, MS-LAMBETH-02086",
+    "image_quality": "good",
+    "notes": "Copy by Bryce Adams's agent; compared sign by sign with the image in the review. Signs counted from transcription_f9r.txt by script."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Figures 1-6 for a e i o u y, Greek letters for the consonants, one sign for st, one for w, a breathing for h.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 23,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "James Spedding, Works of Francis Bacon VII (1859): the key (p. 179, note 2) and the plain text of f. 1r and f. 4v. Kiernan 2012 not seen.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Bryce Adams directed the work. No person of this project has checked the signs.",
+  "models": [
+   "Amp (Anthropic Claude), with Bryce Adams",
+   "PR review (AI agent, for the maintainers)"
+  ],
+  "tools": [
+   "Python 3",
+   "decode.py"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Bryce Adams applied Spedding's key to f. 1r, fixed the remaining signs there and read ff. 3v, 4v and 9r (issue #4931).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "All four passages compared with the images; decode.py: 86 of 89 cipher words.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "The key is in print (1859)."
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "Spedding printed the key and two of the four passages in 1859; ff. 3v and 9r are read with it.",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "key_file": "key.tsv",
+  "key_evidence": "One value per sign gives the printed text of ff. 1r and 4v.",
+  "verification": [
+   "key confirms"
+  ],
+  "fraction_read": 0.9663,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 86 of 89 cipher words; faded signs are holes.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "solution",
+    "date": "2026-12-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4931",
+    "note": "Transcription, key table and the readings of ff. 3v and 9r, with Amp (Anthropic Claude); CC BY 4.0, code MIT."
+   },
+   {
+    "who": "spedding",
+    "role": "key or decipherment used",
+    "date": "1859",
+    "note": "The key and the plain text of ff. 1r and 4v (Works of Francis Bacon VII, pp. 168, 179, 181).",
+    "published": true
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Four faded signs on ff. 1r and 3v",
+    "blocker": "illegible",
+    "detail": "Water stains."
+   },
+   {
+    "item": "Sense of 'K. of Silly', f. 9r",
+    "blocker": "too-short",
+    "detail": "One word; the word itself is certain."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f1r",
+    "label": "f. 1r, two sayings of Bacon",
+    "state": "read",
+    "language": "en",
+    "transcription": "transcription_f1r.txt",
+    "decryption": "decryption_f1r.txt",
+    "reading": "reading_f1r.md",
+    "cipher_words": 62,
+    "holes": 2,
+    "read_share": 0.9677,
+    "floor_used": false,
+    "summary": "Bacon on his own judgment, and his answer to a lady in Gray's Inn walks.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4931 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Plain English; the first saying is as printed by Spedding."
+    }
+   },
+   {
+    "doc": "f3v",
+    "label": "f. 3v, a proverb",
+    "state": "read",
+    "language": "en",
+    "transcription": "transcription_f3v.txt",
+    "decryption": "decryption_f3v.txt",
+    "reading": "reading_f3v.md",
+    "cipher_words": 5,
+    "holes": 1,
+    "read_share": 0.8,
+    "floor_used": true,
+    "summary": "The friar never liked \"was\".",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4931 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "One short proverb; the last sign is faded."
+    }
+   },
+   {
+    "doc": "f4v",
+    "label": "f. 4v, a joke on Moses",
+    "state": "read",
+    "language": "en",
+    "transcription": "transcription_f4v.txt",
+    "decryption": "decryption_f4v.txt",
+    "reading": "reading_f4v.md",
+    "cipher_words": 21,
+    "holes": 0,
+    "read_share": 1.0,
+    "floor_used": false,
+    "summary": "Moses the greatest sinner: he broke both tables at once.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4931 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Plain English, as printed by Spedding."
+    }
+   },
+   {
+    "doc": "f9r",
+    "label": "f. 9r, one word",
+    "state": "read",
+    "language": "en",
+    "transcription": "transcription_f9r.txt",
+    "decryption": "decryption_f9r.txt",
+    "reading": "reading_f9r.md",
+    "cipher_words": 1,
+    "holes": 0,
+    "read_share": 1.0,
+    "floor_used": false,
+    "summary": "\"K. of Silly\"; the sense is open.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4931 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "One word in cipher after two in clear. The word is certain, its sense is not."
+    }
+   }
+  ]
+ }
+}

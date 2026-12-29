@@ -1,0 +1,270 @@
+{
+ "schema_version": 1,
+ "target": "evoloedipus1871",
+ "title": "Evol and Oedipus in The Sydney Morning Herald, 1871",
+ "documents": [
+  {
+   "id": "1871-11-09",
+   "read": "read in part",
+   "shelfmark": "The Sydney Morning Herald, 9 November 1871, p. 1 (Trove 28416031)",
+   "year": 1871,
+   "date": "1871-11-09",
+   "country": "Australia",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear text printed with the notice."
+   },
+   "length": {
+    "tokens": 121,
+    "distinct": 22,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1871-11-09.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://trove.nla.gov.au/newspaper/article/28416031",
+    "image_quality": "good",
+    "notes": "Copied by Bryce Adams's agent from the Trove scan. Not compared with the scan by this project: Trove refuses our requests."
+   }
+  },
+  {
+   "id": "1871-11-11",
+   "read": "read",
+   "shelfmark": "The Sydney Morning Herald, 11 November 1871, p. 10 (Trove 28416453)",
+   "year": 1871,
+   "date": "1871-11-11",
+   "country": "Australia",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear text printed with the notice."
+   },
+   "length": {
+    "tokens": 25,
+    "distinct": 13,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1871-11-11.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://trove.nla.gov.au/newspaper/article/28416453",
+    "image_quality": "good",
+    "notes": "Copied by Bryce Adams's agent from the Trove scan. Not compared with the scan by this project: Trove refuses our requests."
+   }
+  },
+  {
+   "id": "1871-12-21",
+   "read": "read",
+   "shelfmark": "The Sydney Morning Herald, 21 December 1871, p. 8 (Trove 13249514)",
+   "year": 1871,
+   "date": "1871-12-21",
+   "country": "Australia",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear text printed with the notice."
+   },
+   "length": {
+    "tokens": 128,
+    "distinct": 21,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1871-12-21.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://trove.nla.gov.au/newspaper/article/13249514",
+    "image_quality": "good",
+    "notes": "Copied by Bryce Adams's agent from the Trove scan. Not compared with the scan by this project: Trove refuses our requests."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Each letter is moved two places forward (A to C, B to D, Z to B). To read, go two places back.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 23,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Oedipus, in The Sydney Morning Herald of 11 November 1871, says the cipher is solved; the reading was not printed there. Sydney Punch, December 1871, 'The Cipher Deciphered', not seen.",
+   "found": "during attempt",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Bryce Adams directed the work. No person of this project has checked the letters.",
+  "models": [
+   "Antigravity (Gemini), with Bryce Adams",
+   "PR review (AI agent, for the maintainers)"
+  ],
+  "tools": [
+   "Python 3",
+   "decode.py"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "what": "Bryce Adams searched Trove for shifted and reversed English words, found the notices and scored the fixed-alphabet readings (issue #4973).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "decode.py applies the rule to every copy: 47 of 53 cipher words, 6 holes.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "The key is a fixed rule with one of 26 shifts, or the reversed alphabet; nothing else to choose."
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "A fixed alphabet found from the notices alone.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "key_file": "key.json",
+  "key_evidence": "One rule without free choice gives 47 of 53 English words.",
+  "verification": [
+   "key confirms"
+  ],
+  "fraction_read": 0.8868,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 47 of 53 cipher words exact from the key; misprinted words are holes.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4973",
+    "note": "Found the notices on Trove; transcription, key and reading, with Antigravity (Gemini); CC BY 4.0, code MIT."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "comfort, prophecy, make, can, faithful (9 Nov); unravelled (11 Nov)",
+    "blocker": "no-key-material",
+    "detail": "Misprints by the contributor's copy; only the advertiser's slip could show what was written."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1871-11-09",
+    "label": "The Sydney Morning Herald, 9 November 1871",
+    "state": "read in part",
+    "language": "en",
+    "transcription": "transcription_1871-11-09.txt",
+    "decryption": "decryption_1871-11-09.txt",
+    "reading": "reading_1871-11-09.md",
+    "translation": "translation_1871-11-09.md",
+    "cipher_words": 26,
+    "holes": 5,
+    "read_share": 0.8077,
+    "floor_used": false,
+    "summary": "Evol thanks the reader for a message and asks for a letter.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4973 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Plain English; the misprinted words are clear from the sense. Not compared with the scan."
+    }
+   },
+   {
+    "doc": "1871-11-11",
+    "label": "The Sydney Morning Herald, 11 November 1871",
+    "state": "read",
+    "language": "en",
+    "transcription": "transcription_1871-11-11.txt",
+    "decryption": "decryption_1871-11-11.txt",
+    "reading": "reading_1871-11-11.md",
+    "translation": "translation_1871-11-11.md",
+    "cipher_words": 5,
+    "holes": 1,
+    "read_share": 0.8,
+    "floor_used": true,
+    "summary": "Another reader, Oedipus, says in the same cipher that it is solved.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4973 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Plain English; the misprinted words are clear from the sense. Not compared with the scan."
+    }
+   },
+   {
+    "doc": "1871-12-21",
+    "label": "The Sydney Morning Herald, 21 December 1871",
+    "state": "read",
+    "language": "en",
+    "transcription": "transcription_1871-12-21.txt",
+    "decryption": "decryption_1871-12-21.txt",
+    "reading": "reading_1871-12-21.md",
+    "translation": "translation_1871-12-21.md",
+    "cipher_words": 22,
+    "holes": 0,
+    "read_share": 1.0,
+    "floor_used": false,
+    "summary": "Evol, without success so far, asks for news.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4973 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Plain English, every word as the key gives it. Not compared with the scan."
+    }
+   }
+  ],
+  "first_break": false
+ }
+}

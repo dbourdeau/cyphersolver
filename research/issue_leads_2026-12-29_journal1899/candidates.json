@@ -1,0 +1,67 @@
+[
+ {
+  "year": 1899,
+  "date": "20 May and 5 July 1899",
+  "title": "Two notices of A. L. B. F. M. 32 and A. M. P. F. 32 in Le Journal, May and July 1899: cipher words of letters and digits",
+  "correspondents": "R. M. and A. L. B. F. M. 32 (the notice of May is headed A. M. P. F. 32); names not known",
+  "place": "Paris (newspaper)",
+  "language": "French",
+  "region": "France",
+  "period": "1851-1900",
+  "shelfmark": "BnF JOD-220, Le Journal (Paris), 5 July 1899, p. 4 (bpt6k7622546r) and 20 May 1899, p. 4 (bpt6k7619193x), Petite correspondance",
+  "folio_note": "5 July: eight cipher words, 46 signs. 20 May: three cipher words, 13 signs.",
+  "cls": "C",
+  "status": "5 July: \"Espère avoir u2ditnbp et c7su2. Serai trvhp uidp 2bp7hpm u2ditnbp. Sililjm oui sc petits lettre. R. M.\" 20 May: \"Ai reçu lettre du 26. Suis détaché nim4 up nbicrtm pour longtemps probablement\". Not deciphered.",
+  "why": "The clear words fix the grammar round the cipher words, one cipher word is repeated, and there may be more notices of the same pair.",
+  "importance": 1,
+  "solvability": 2,
+  "difficulty": 4,
+  "score_note": "59 signs in two notices. One alphabet with one value for each sign was tried on the word shapes with a French word list, also with the words turned round: no solution. The finder tried shifts, Vigenère, columnar transposition and simulated annealing.",
+  "verify": "Look for more notices headed A. L. B. F. M. 32, A. M. P. F. 32 or A. M. P. F. M. in Le Journal, 1898 to 1900. Those of 10 June and 18 October 1899 are in clear.",
+  "links": [
+   {
+    "label": "5 July 1899",
+    "href": "https://gallica.bnf.fr/ark:/12148/bpt6k7622546r/f4.item"
+   },
+   {
+    "label": "20 May 1899",
+    "href": "https://gallica.bnf.fr/ark:/12148/bpt6k7619193x/f4.item"
+   }
+  ],
+  "seen": "image",
+  "source": "GitHub issue #4934 (Bryce Adams); second notice found by the maintainers' AI agent",
+  "needs_archive_scan": "no",
+  "access_note": "Both pages are on Gallica.",
+  "prior_art": "See the vetting block.",
+  "vetting": {
+   "date": "2026-12-29",
+   "by": "review of the issue by an AI agent for the maintainers",
+   "seen": {
+    "kind": "facsimile",
+    "where": "Gallica bpt6k7622546r p. 4 and bpt6k7619193x p. 4, read on the page images on 29 Dec 2026",
+    "extent": "59 signs in two notices",
+    "cipher": "u2ditnbp, c7su2, trvhp uidp 2bp7hpm u2ditnbp, and Sililjm and sc in a second sentence; the notice of 20 May 1899 has nim4 up nbicrtm."
+   },
+   "prior_art": {
+    "decode": "Searched the DECODE dumps held here for the headings and cipher words: no record. The live DECODE site was not queried in this review.",
+    "tomokiyo": "The web search of 29 Dec 2026 returned no Cryptiana page on this notice; the site itself was not opened.",
+    "lasry": "No work by Lasry on this notice in the files held here or in the web search.",
+    "edition": "A newspaper notice; no edition. Müller's list covers Le Figaro only.",
+    "literature": "Web search for the heading with Le Journal 1899 and cipher terms (29 Dec 2026): no decipherment found. The project's review of 13 December 2026 lists the notice of 5 July (record 9628) as not read."
+   },
+   "key_check": "The keys of the other notices of Le Journal in issues #4918 to #5004 that use letters and digits give no French.",
+   "duplicates": "No entry, lead or target. Record 9628 of research/audit_2026-12-13_french_shifts is the notice of 5 July.",
+   "searches": [
+    {
+     "query": "headings, cipher words and ark in the catalogue, leads, results and audit files",
+     "result": "only record 9628 of the audit"
+    },
+    {
+     "query": "web: Le Journal 1899, A. L. B. F. M. 32, cryptogramme",
+     "result": "nothing on this notice"
+    }
+   ],
+   "verdict": "open"
+  }
+ }
+]

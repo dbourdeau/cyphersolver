@@ -2,7 +2,7 @@
 
 Status: read in part, open avenues (25 December 2026: 178 of 207 cipher words are read, 86.0%, up from 155 of 208 on 23 December; one slip is at 79.5%).
 
-Nationaal Archief, The Hague, archive of the Grand Pensionary Gaspar Fagel, NL-HaNA 3.01.18, inv. 417. A correspondent in Paris writes in French mixed with Dutch and hides words in numbers. The writer's name was not found. Some letters open "Madame", others "Monsieur"; two leaves are addressed to Fagel.
+Nationaal Archief, The Hague, archive of the Grand Pensionary Gaspar Fagel, NL-HaNA 3.01.18, inv. 417. A correspondent in Paris writes in French mixed with Dutch and hides words in numbers. The writer's name was not found; one letter has a written-out signature that is not read (scan 0014 left). Some letters open "Madame", others "Monsieur"; two leaves are addressed to Fagel. At least one letter to "Madame" closes "de V. A. S." (see "Clear text of the letters").
 
 **What is new and what is not**
 
@@ -180,13 +180,23 @@ Claude Opus agents, from images about 4,400 pixels wide, two blind copies of eve
 
 Photographs: Nationaal Archief. No image is copied here.
 
+## Clear text of the letters (29 December 2026, issue #4936)
+
+minimumnz, with Claude Opus 5.6 and a Codex model, read the clear text of the pages in the writer's hand from scan 0004 to 0084 (CC BY 4.0). No key value and no cipher reading changes. The review (an AI agent, knowing the text) compared the closings on scans 0014 left and 0051 right and the postscript on scan 0070 left with the scans: they agree. The rest was not compared. No person has checked it.
+
+- **A signature, not read.** The letter on scan 0014 left (11 May 1674 by the contributor) ends "Vostre treshumble et tresobeissant serviteur" and a written-out name with a barred first letter. Neither the contributor nor the review can read it. The letter on scan 0051 right ends with another signature, perhaps beginning with M. It is dated 1 October; "la 12." after the date is perhaps the number of the letter (the review's guess).
+- **"Madame" is of princely rank.** Scan 0051 right: "Madame", "de V. A. S. le treshumble et tresobeissant serviteur", apparently *Votre Altesse Sérénissime*. This agrees with *V. altesse S.* in the cipher of scan 0014 right. The Prince of Orange under a cover name, or a princess of the house, are the contributor's two candidates; it is open.
+- **The writer on themself.** Scan 0056 right, 25 October 1674: do not say that the news comes from me, "de peur que ie ne tombe dans mon païs dans le mesme inconvenient comme ie l'ay eté car on y veut touiours que ie sois bon francois". Scan 0058 left: "on me tiendra touiours pour un homme suspect et pour un trop bon francois".
+- **The Prince's silver.** Scan 0070 left, postscript (letter of 7 December 1674 by the contributor): "on a vendu depuis peu icy beaucoup de vaisselles d'argent de S. A. Le Prince d'Orange. un homme de ma Connoissance en a acheté le grand Sceau qui est parfaictement bien gravé, et ie crois en Angleterre. il paise 2 marck d'argent et la gravure en doit avoir coute 40 ou 50 pistoles car elle est tres belle et tres parfaicte." The writer offers to get it for 20 pistoles or less. A seal is the natural sense; *seau*, a silver cooler, is possible. The loss of the Prince's baggage at Seneffe (11 August 1674) could explain the sale; the letter does not say so.
+- **The letters are numbered**, starting again twice. The last found is no. 12 of the third count, 18 January 1675 (scans 0074, 0077-0079). Scans 0031-0032 and 0043-0045 seem to be in another hand.
+
 ## Remaining gaps
 
 - 20 words with a slip of the writer, 2 with a number found in no other word - blocker: no-key-material; the key itself or a clear copy would be needed.
 - 7 words with a figure that is lost, blotted or written over - blocker: illegible.
 - **Clear texts of 0014, 0016-0017, 0029-0030, 0052-0053 and 0074-0075: none found.** Scans 0008-0445 were looked through once at small size, and all 445 again at 1,000 pixels for rows of numbers (issue #3859), with inv. 418, scans 1-165 of inv. 416, and inv. 57 and 209: no more cipher by this writer. Blocker: workable; another volume could still give a clear text.
 - The table has not passed a test since it was extended. Blocker: workable; a clear text of another piece would allow one.
-- The writer's name - not identified after a partial search of the literature; Levillain 2012 leaves him anonymous. Blocker: workable; compare the hands and look for a signature or receipts in the unopened scans.
+- The writer's name - not identified after a partial search of the literature; Levillain 2012 leaves him anonymous. Blocker: workable; read the signature on scan 0014 left (and the one on scan 0051 right) against signed letters of the 1670s.
 
 ## Transcription doubts
 

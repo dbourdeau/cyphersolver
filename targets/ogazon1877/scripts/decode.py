@@ -8,10 +8,12 @@ col={c:i for i,c in enumerate(rows[0])}
 more=[l.rstrip("\n").split("\t") for l in open("key_additions.tsv",encoding="utf8") if not l.startswith("#")][1:]
 PROVED={r[2] for r in more if r[0]=="proved"}
 DOCS={"11826-107":"TL","11826-108":"TL","9920-36":"M","12075-9":"TL","9920-19":"TL","12075-4":"TL","11837-14":"M","11838-42":"M","11686-53":"F","11686-148":"F",
-      "11836-242":"M","11836-255":"M","11836-296":"M","11837-34":"M","11837-60":"M","11677-9":"CH"}
+      "11836-242":"M","11836-255":"M","11836-296":"M","11837-34":"M","11837-60":"M","11677-9":"CH","11772-10":"CH"}
 FIX={("11826-107",2123):"DICTAR",("12075-9",961):"GOBERNADOR",("12075-9",3919):"FUERZA",("12075-4",193):"OR",("11686-53",4603):"PIQUETE",("11686-148",614):"ATACAR"}
 # 2096 (11677-9): the table has ejercito; the sense wants eleccion, 2101: a hole. 499 is written 4. 99: 4099. 2442, 2372, 132, 5681: a figure wrong or lost (esa 2446, entera 2352, confianza 1352, tiempo 5881). 2484: place 2409 (este) with the constant of Mier y Teran; the key lists 2485. 4787: one after the 4786 of the first sending.
 ALSO={("11837-14",2484):"ESTE",("12075-9",4787):"[?MANDAR]",("11837-14",6505):"[?UN]",("11677-9",2096):"[?ELECCION]",("11677-9",499):"[?OBLIGACION]",("11836-255",2442):"[?ESA]",("11836-296",2372):"[?ENTERA]",("11836-296",132):"[?CONFIANZA]",("11677-9",5681):"[?TIEMPO]",("9920-19",21):"‹21›"}
+# 11772-10 (issue #4954): 6083 = tropa 6158 with the constant of CH for t (-75, seen in temor 5888 = 5813). The others by place and sense: 222 stands before ri 223, 5410 is salida, 4483 is one before poblado 4484.
+ALSO.update({("11772-10",6083):"TROPA",("11772-10",222):"[?RI]",("11772-10",5410):"[?SALIR]",("11772-10",4483):"[?POBLACION]"})
 def table(c):
     t={}
     for r in rows[1:]:

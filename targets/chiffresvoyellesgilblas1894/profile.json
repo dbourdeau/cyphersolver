@@ -1,0 +1,211 @@
+{
+ "schema_version": 1,
+ "target": "chiffresvoyellesgilblas1894",
+ "title": "Nine letters as digits in Gil Blas, 1894 (two notices)",
+ "documents": [
+  {
+   "id": "1894-05-09",
+   "read": "read",
+   "shelfmark": "BnF JOD-209, Gil Blas (Paris), 9 May 1894, personal column (bpt6k7522369t)",
+   "date": "9 May 1894",
+   "year": 1894,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 73,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7522369t",
+    "image_quality": "fair",
+    "notes": "Contributor's agent. Not compared with the scans in the review. Only words with a digit are counted. No person has checked it."
+   }
+  },
+  {
+   "id": "1894-10-06",
+   "read": "read",
+   "shelfmark": "BnF JOD-209, Gil Blas (Paris), 6 October 1894, personal column (bpt6k7521517g)",
+   "date": "6 October 1894",
+   "year": 1894,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 60,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7521517g",
+    "image_quality": "fair",
+    "notes": "Contributor's agent. Not compared with the scans in the review. Only words with a digit are counted. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "The vowels are 1 to 5 and L, M, N, R are 6 to 9; the other letters stay.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No reading found in this repository, on Müller's list (Le Figaro only) or on the web."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "what": "Key found by the contributor with Antigravity (Gemini): The vowels are 1 to 5 and L, M, N, R are 6 to 9; the other letters stay.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Key run by script: 27 of 28 cipher words. Not compared with the scans in the review. Only words with a digit are counted.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The vowels are 1 to 5 and L, M, N, R are 6 to 9; the other letters stay. The digits follow the alphabet, and two notices by different writers read without a gap.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.9643,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "27 of 28 cipher words in the counted texts (reading.md, holes in square brackets).",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "The digits follow the alphabet, and two notices by different writers read without a gap."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4972",
+    "note": "Copy of the notices, key, readings and translations, with Antigravity (Gemini); CC BY 4.0."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "*votge* (votre)",
+    "blocker": "illegible",
+    "detail": "g for 9 or r in the copy"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1894-05-09",
+    "label": "9 May 1894",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 17,
+    "holes": 1,
+    "read_share": 0.9412,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4972 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "16 of 17 cipher words from the key; the notice makes connected French sentences. No person has checked it."
+    },
+    "summary": "Two manuscripts to place."
+   },
+   {
+    "doc": "1894-10-06",
+    "label": "6 October 1894",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 11,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4972 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "11 of 11 cipher words from the key; the notice makes connected French sentences. No person has checked it."
+    },
+    "summary": "Sunday at nine, the usual place."
+   }
+  ],
+  "first_break": true
+ }
+}

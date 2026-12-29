@@ -1,0 +1,228 @@
+{
+ "schema_version": 1,
+ "target": "bg7bjournal1901",
+ "title": "B. G. 7 in Le Journal, December 1901 and January 1902 (repeating shift of two places)",
+ "documents": [
+  {
+   "id": "1901-12-11",
+   "read": "read",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), 11 December 1901, personal column (bpt6k76242789)",
+   "date": "11 December 1901",
+   "year": 1901,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 65,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k76242789",
+    "image_quality": "fair",
+    "notes": "Contributor's agent. Not compared with the scans in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "1902-01-24",
+   "read": "read",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), 24 January 1902, personal column (bpt6k76265853)",
+   "date": "24 January 1902",
+   "year": 1902,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 69,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k76265853",
+    "image_quality": "fair",
+    "notes": "Contributor's agent. Not compared with the scans in the review. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "A repeating shift: the letters are moved by two steps in turn.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 23,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "after reading",
+   "used": false,
+   "where": "This project's own review of French newspaper notices (13 December 2026, PR #2206, research/audit_2026-12-13_french_shifts) found both keys of this correspondence (bg7.md). The contributor did not know it."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-13",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-13",
+   "kind": "solver",
+   "what": "This project's own review of French newspaper notices (13 December 2026, PR #2206, research/audit_2026-12-13_french_shifts) found both keys of this correspondence (bg7.md). The contributor did not know it.",
+   "result": "partial",
+   "technique": [
+    "automated search (unspecified)"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "what": "Key found by the contributor with Antigravity (Gemini): A repeating shift: the letters are moved by two steps in turn.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Key run by script: 36 of 40 cipher words. Not compared with the scans in the review.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "A repeating shift: the letters are moved by two steps in turn. The two steps read two notices here and eleven in the project's earlier list (1 November 1901 to 11 May 1902).",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.9,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "36 of 40 cipher words in the counted texts (reading.md, holes in square brackets).",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "The two steps read two notices here and eleven in the project's earlier list (1 November 1901 to 11 May 1902)."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-13",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2206",
+    "note": "The project's review of French newspaper notices."
+   },
+   {
+    "who": "bryceadams",
+    "role": "solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4971",
+    "note": "Copy of the notices, key, readings and translations, with Antigravity (Gemini); CC BY 4.0."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "*pdu*, *eeslr*, *redenir*",
+    "blocker": "illegible",
+    "detail": "wrong letters in the copy; each notice is printed once"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1901-12-11",
+    "label": "11 December 1901",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 19,
+    "holes": 2,
+    "read_share": 0.8947,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4971 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "17 of 19 cipher words from the key; the notice makes connected French sentences. No person has checked it."
+    },
+    "summary": "A letter has gone to his head."
+   },
+   {
+    "doc": "1902-01-24",
+    "label": "24 January 1902",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 21,
+    "holes": 2,
+    "read_share": 0.9048,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4971 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "19 of 21 cipher words from the key; the notice makes connected French sentences. No person has checked it."
+    },
+    "summary": "Look after yourself."
+   }
+  ],
+  "first_break": false
+ }
+}

@@ -43,12 +43,15 @@ Counted by `python decode.py --check`: 93.0%. Four more rows of signs.tsv are no
 - Every row of signs.tsv gives the letters stated there.
 - Shuffled keys (`python decode.py --check` with `lang/lexicons/la.json.gz`): 33 of 61 different longer words are in the Latin list, 3 at best with 2,000 shuffled keys. The contributor's own test with a larger list: 41 of 60, best of 20,000 shuffles 6.
 
+## Verification, 29 December 2026
+Brice Dudout, with a Claude agent, copied the cipher of f. 86r (margins and notes between the lines) blind from the image and then applied `key.tsv` ([issue #4988](https://github.com/dbourdeau/cyphersolver/issues/4988)): 323 of 326 signs and 46 of 47 counted words agree. Two of the three differences were settled for `signs.tsv`; the third is the sign after NON AD, still open. Ff. 3v, 86v, 87r and 87v were not checked. No key value and no count changes. Also open: the clear word before PICE SECUNDA, read *ex* here, may be the sign for the Sun.
+
 ## Transcription doubts
 
 - f. 3v, aqua - read: aq[u]a; checked: image, decode; the u has no bow and so is an n
 - f. 3v, pirle - read: p[e]rle; checked: image, decode; the sign is i
 - f. 86r, one sign after NON AD - read: open; checked: image (contributor), decode; it occurs once and has no value
-- f. 86r foot, snblimatus - read: s[u]blimatus; checked: image, decode; the first u has no bow
+- f. 86r foot, snblimatus - read: s[u]blimatus; checked: image, decode, blind copy (#4988); a small bow stands above the first u, joined to the tail of the p of the clear word *Bapt.*; Brice Dudout and our review of 29 December 2026 (both AI agents) take it as probably the bow of the u. If so there is no slip, and the count would be 94 of 100. Open; counted as a hole
 - f. 87v, subta and Mo - read: sublimata, Mercurio; checked: image (contributor), decode; short forms, not in the count
 
 ## Remaining gaps

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "unm-5852-p20",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inv. 71, f. 20 (UNM fapecft item 5852, PDF p. 20)",
    "date": "29 July 1921",
    "year": 1921,
@@ -120,11 +120,12 @@
    "kind": "reading",
    "what": "Second reading from the scan and the frozen table by the same model, which had seen the formulas in decode.py; rule hashed first. LUCIR found again; 161 of 161 letters agree; strict agreement 30 of 32 words (one probable, one repaired).",
    "result": "partial"
-  }
+  },
+  {"date": "2026-12-29", "kind": "verification", "what": "Class moved from read in part to read under the README floor for texts of fewer than 40 cipher words (32 words, 2 holes), on Brice Dudout's question in issue #4955. No word, count or key value changed.", "result": "worked"}
  ],
  "outcome": {
   "validation": {"date": "2026-12-22", "model": "es-modern", "file": "validation.tsv", "tokens": 161, "types": 70, "tokens_per_type": 2.3, "score": -2.317, "nulls": {"random keys": {"n": 200, "mean": -5.95, "sd": 0.378, "max": -5.024, "z": 9.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.561, "sd": 0.11, "max": -2.446, "z": 2.2, "p": 0.1429}}, "power": -2.184, "verdict": "underdetermined", "notes": "docs/_validate.py, run at the write-up: token = place in the key word and cipher letter. A key fitted to the real text scores higher than the reading, so the test neither confirms nor refutes it; the worksheet of f. 18 is the evidence."},
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The square comes from the clerk's worksheet of the outgoing cable two folios earlier; the key word of this cable, LUCIR, comes from its own ciphertext.",
@@ -173,9 +174,10 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.938,
     "cipher_words": 32,
+   "floor_used": true,
     "holes": 2,
     "cipher_markup": "⟦⟧",
     "summary": "The consul answers Obregón's question: the review will first appear on 20 August; the aid is 5,000 pesetas and a thousand copies a month for a year.",

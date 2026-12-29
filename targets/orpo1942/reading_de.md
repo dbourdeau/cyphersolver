@@ -14,7 +14,7 @@ Zwo. Über Verwendung bitte ich in täglicher Lagemeldung zu berichten. Chef d. 
 
 ## E72 (G.P.D. 665/4, SRS2 Brest → SRS3 Proskurov über SRS1; Teile a und b)
 
-Weitergabe durch Fernspruch an Gebietskomm. Kamenez-Podolsk. SSuPF teilt mit, dass von dort Mitgabe von [?je] zwo Schutzmännern für Arbeitertransporte bis nach Nikolajew beabsichtigt ist. Transporte sind von Gebietsko{+m}m. zu Gebietskomm. {+we}iterzuleiten. Beg{+l}eitung durch eigene Schutzmänner nur bis nächsten Gebietskomm. Rechtzeitig Gen. Komm. Brest benachrichtigen.
+Weitergabe durch Fernspruch an Gebietskomm. Kamenez-Podolsk. SSuPF teilt mit, dass von dort Mitgabe von je zwo Schutzmännern für Arbeitertransporte bis nach Nikolajew beabsichtigt ist. Transporte sind von Gebietsko{+m}m. zu Gebietskomm. {+we}iterzuleiten. Beg{+l}eitung durch eigene Schutzmänner nur bis nächsten Gebietskomm. Rechtzeitig Gen. Komm. Brest benachrichtigen.
 
 ## D67 (G.P.D. 665/5, SRS2 Brest → SRS3 Proskurov über SRS1; Teile a und b)
 
