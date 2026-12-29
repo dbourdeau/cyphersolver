@@ -27,13 +27,14 @@ Texts: `<ms>_cipher.txt`, `<ms>_decrypt.txt`, `<ms>_reading.txt`, `<ms>_translat
 
 - **Latin 7299A.** A later reader wrote many of the words in clear above the lines (seen on ff. 56v-62r, 83v), so the cipher was understood in the Middle Ages. f. 57v, line 20 is a whole coded sentence: *Skcxt bxtfm prf scrkpsk. Prkmb prb dpmknkcf npctks ckllfnkxs
   rfdit*, "As I wrote before, at the first hour of Sunday night Cillenius (Mercury) returns". Five times the scribe wrote *brkstks* for *brkftks* (arietis), s for f, which look alike with a long s: perhaps the cipher was copied by someone who did not
-  read it. The text is edited in D. Juste, *Les Alchandreana primitifs* (2007), not seen here; his catalogue of 2015, pp. 85-87, has a notice of the manuscript, also not seen.
+  read it. The text is edited in D. Juste, *Les Alchandreana primitifs* (2007), not seen here; his catalogue of 2015, pp. 85-87 (read on Persée, 29 Dec 2026), gives the text in clear and does not mention the cipher.
 - **Latin 13090.** *Adventum Domini non est celebrare Decembris / post ternas nonas vel quinas ante kalendas. / Andree festo vicinior ordine quovis / Adventum Domini prima colit feria.* A rule for Advent Sunday: not after 3 December, nor before 27 November;
   the Sunday nearest St Andrew (30 November). The verses are known in plain Latin elsewhere (web search); no source found mentions this ciphered copy.
 - **Latin 12711.** The charter (of Charles the Bald for Saint-Germain-des-Prés, by the sweep's note) lets the monks have, for three days at Christmas and three at Easter, meals *de volatilibus cum pulpastis*, supplied by the abbot. Only the words for the poultry and the
-  *pulpastis* are in cipher; a later hand wrote them in clear above. What *pulpastis* means was not established. That the words were hidden because monks were not supposed to eat poultry is a guess. Printed editions of the charter were not checked.
+  *pulpastis* are in cipher; a later hand wrote them in clear above. What *pulpastis* means was not established. That the words were hidden because monks were not supposed to eat poultry is a guess. **The coded words are in print:** *Recueil des actes de Charles II le Chauve*, II (Tessier), p. 310, note g: "de upltklkbus cum pxlpastks I, de uplbtklkbus cum pxlpastks JK L" (search extract); I lacks the b, as Latin 12711 does. The volume names 12711, but that I is this manuscript was not seen.
 - **Latin 17848.** *Item si quis vellet ponere* [scandalum inter duas personas], *accipe de ista herba in uno die Iovis de nocte et pone supra hostium per quod transibunt ille due persone. Et collige die xii lune si vis operari pro medicina.* If one wants to set two people at odds,
-  one takes the herb on a Thursday, at night, and puts it over the door they will pass through. Only the harmful purpose is in cipher.
+  one takes the herb on a Thursday, at night, and puts it over the door they will pass through. Only the harmful purpose is in cipher. **Already solved:** Marco Ponzi printed the recipe from this manuscript (f. 35v in his count) with the coded words and their solution, "A transcription and translation of the so-called 'Alchemical herbal'", Medium, 15 Dec 2023
+  (https://medium.com/viridisgreen/a-transcription-and-translation-of-the-so-called-alchemical-herbal-dcb741200488). The herbal survives in several copies; Latin 17844, a sibling, was not checked for the same words.
 - **Latin 14167.** *Frī* (Fratri) [Theodericho Fulbertus sacerdos], before the letter "Quod te pridem ordinare noluimus". The edition of 1585 prints the names in clear. **The cipher is in print:** W. Levison, *England and the Continent in the Eighth Century* (1946), prints
   "Fri thfpdfrkcp-fxlbfrtxs-sbcfrdps" with its solution (f. 111v of a manuscript whose shelfmark the extract does not show), and F. Behrends, *The Letters and Poems of Fulbert of Chartres* (1976), prints the cryptogram from several manuscripts and notes that the solution is written above it (in Latin 14167 nothing is written above). Both seen as search extracts.
 - **Latin 7497.** Note 6 is not read, and notes 7, 25 and 28 are incomplete; line beginnings are cut off by the binder. F. Cinato, *Priscien glosé* (2015), cites the manuscript (p. 544); not seen. The date of the hand of the headings was not checked.
@@ -48,6 +49,15 @@ A full-text search of archive.org for the coded words themselves (29 Dec 2026, p
 pxlpbstks (12711), scrkpsk (7299A), tfrmknbntxr (13090), lkbfr sbnctk and cprbfkf (13360) the search gave nothing; for several other words, and for all of 7497, the service returned errors. A miss proves little.
 The charter of 12711 is printed in clear (R. Poupardin, *Recueil des chartes de l'abbaye de Saint-Germain-des-Prés*; *Recueil des actes de Charles II le Chauve*); no mention of the ciphered copy was found.
 So for none of the nine is it claimed that the cipher was unnoticed; for four of them (7299A, 12711, 13360, 5294) the clear words are on the page itself.
+
+**Wider search of 29 Dec 2026** (at the user's request, to settle whether any is a first reading). Google Books and HathiTrust full text for the coded words; web searches on each shelfmark; specialist books.
+Known before: 5294, 17868, 14167 (above), 17848 (Ponzi 2023), 12711 (Tessier's edition). Controls: "lkbfr sbnctk" (Berlin, Rose 1893) and uplbtklkbus were found by both services; mksfbxrk (Latin 8318), spurklknfmp and thfpdfrkchp were not found by Google Books, though known, so a miss proves little.
+- 7299A: no coded word found. Juste's 2007 edition, searched by word on HathiTrust: 7299A and voyelles occur; cryptographique(s), cryptographie, cryptogrammes, crypté(s), codé(s), "consonne suivante" do not; chiffré or chiffrés does, page not seen. The words are glossed in clear by a medieval reader.
+- 13360: no coded word found. Ganz, *Corbie in the Carolingian Renaissance* (1990) names the manuscript; none of cryptographic, cryptography, cryptogram, cipher, cypher, code occurs in it. The same words stand in clear on the page.
+- 7497: no coded word found. An article of 2022 on glosses to Priscian (10.1080/17597536.2022.2055960) describes the manuscript without mentioning cipher. Cinato 2015 (pp. 544-545, 569) could not be seen: the one book that must be checked before any claim.
+- 13090: no coded word found; no study of the leaf found. The verses are known in clear.
+Not usable: archive.org search (errors), Academia.edu (bot check), the Rome Latin Grammarians page (error); Google stopped the search with a bot check after about 25 queries.
+So no first reading is claimed for any of the nine.
 
 ## How the words were read
 
@@ -76,6 +86,6 @@ A program tried the vowel rule and ten other simple rules on every line of the d
 - [x] siblings: the machine text of the nine manuscripts was searched with the same key.
 - [x] clear-pages: glosses and clear copies on the same pages used as a check.
 - [x] known-keys: the common vowel cipher fits.
-- [x] print: the nine BnF notices, web searches, and a full-text search of archive.org for the coded words.
+- [x] print: the nine BnF notices, web searches, and full-text searches of archive.org, Google Books and HathiTrust for the coded words.
 - [n/a] key-rebuild: the key is complete.
 - [x] retry: doubtful words read again on enlarged images.
