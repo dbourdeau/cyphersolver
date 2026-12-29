@@ -32,7 +32,7 @@
     "image_quality": "fair",
     "notes": "Two readings by the contributor's AI agents (his NOTES name them), reconciled by scripts/consensus.py from cipher-only extracts of the two readings that are not in the pull request (the committed readings include the clear text and number the f. 890v lines one apart, so the script run on them does not give this file; the count was confirmed by an independent counter). 465 groups: 440 identical in both readings (94.6%), 23 with a candidate set and 2 kept as {A | B} blocks; 22 are real digit disagreements. Reading B says f. 891v and f. 892 were read from low-resolution views only. No image has been seen by the project or by the verifier: the figure is agreement between two readings, not accuracy. Distinct: 229 different numbers among the 440 firm groups, plus 23 candidate sets and blocks (252 different tokens as written)."
    },
-   "read": "not read"
+   "read": "read in part"
   },
   {
    "id": "n130",
@@ -104,7 +104,7 @@
    "nomenclator",
    "syllabic"
   ],
-  "summary": "Numeric nomenclator to about 1200, groups separated by dots, some underlined. Whole words (paix, que, les, pour, dans), syllables (Bassano = 952 959/663 395) and some letters; homophones for frequent words (que = 264, 669, 1191); nulls likely. The same key serves no. 130 (25 Feb) and no. 170 (6 Mar): about 33 of 48 numbers that carry a decipherer's word in both documents give the same word or stem. That no. 131 is in it too is presumed from its date.",
+  "summary": "Numeric nomenclator to about 1200, groups separated by dots, some underlined. Whole words (paix, que, les, pour, dans), syllables (Bassano = 952 959/663 395) and some letters; homophones for frequent words (que = 264, 669, 1191); nulls likely. The same key serves no. 130 (25 Feb) and no. 170 (6 Mar): about 33 of 48 numbers that carry a decipherer's word in both documents give the same word or stem. That no. 131 is in it too was first presumed from its date; the reading of 29 Dec 2026 bears it out.",
   "symbol_kind": "digits",
   "distinct_symbols": 581,
   "diacritics": {
@@ -238,25 +238,37 @@
    ],
    "what": "MIN-AN CHU (issue #4161): contested codes of key v2 checked line by line against nos. 130 and 171. Integration looked up every place again and took 14 of 15 changes (424 armée for anglaise, 12 contested codes confirmed, 1083 ma); 28 = u not taken, because it needs 970 = lc where 970 is vers in four places. key_v3/: 177 of 229 codes active, 361 of 440 firm groups of no. 131 (82.0%). No sentence builds.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "sibling key",
+   "technique": [
+    "plaintext matching",
+    "manual reconstruction"
+   ],
+   "what": "minimumnz (issue #4898): nos. 170 and 130 aligned by hand with their decipherments; about twenty corrections to key v3 and 62 values from context. In the review the alignment of no. 170 follows no. 171 in 4,120 of 4,129 letters, and 314 of the 315 values marked as attested stand in the alignments. No. 131: 240 of 305 words.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "method": "not solved",
-  "method_basis": "No. 131, the target, is not read. A partial key (581 numbers aligned, 108 with a firm value, 21 of those contradicted by a gloss and 45 seen only twice) was rebuilt by the contributor from the contemporary decipherments of nos. 130 and 170 in the same key; applied to no. 131 it gives firm values for 132 of 465 groups (28.4%) and no sentence. Nos. 130 and 170 are read from their existing decipherments, which were transcribed, not deciphered here.",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "The key was rebuilt from nos. 130 and 170, cipher letters with decipherments of the time in the same key, by Jean-Loko, William L. L. Williams V, MIN-AN CHU and minimumnz. 315 of the 465 groups of no. 131 take a value attested there; 62 more take one from the context of no. 131 itself. No. 131 reads in sentences with gaps (240 of 305 words). Nos. 130 and 170 are read from their existing decipherments, which were transcribed, not deciphered here.",
   "contribution": [
-   "catalogue correction"
+   "catalogue correction",
+   "key recovered"
   ],
-  "class": "not read",
-  "fraction_read": 0,
+  "class": "read in part",
+  "fraction_read": 0.787,
   "key": "partial",
   "verification": [
-   "none"
+   "key confirms",
+   "historical consistency"
   ],
   "gaps": [
    {
-    "item": "No. 131, the whole cipher (465 groups)",
+    "item": "No. 131, 65 of 305 words (32 open groups, 32 guesses, two supplied letters)",
     "blocker": "needs-physical-access",
-    "detail": "the partial key covers too little: 85.6% of its groups show a number met in nos. 130 or 170, but only 28.4% take a firm value; more decipherments in the same key are in the carton (169bis, 179, 185, 187 interlinear; pairs 161-169, 173-177; f. 885 of no. 130)"
+    "detail": "more decipherments in the same key are in the carton (no. 132 and pairs 128-129, 136-137 first; 169bis, 179, 185, 187 interlinear; pairs 161-169, 173-177; f. 885 of no. 130). 62 further values rest on no. 131 alone and want the same test"
    },
    {
     "item": "The photographs: every transcription here (nos. 130, 131, 170, 171) is unverified",
@@ -294,7 +306,7 @@
     "detail": "known from Brice Dudout's reading of the FranceArchives inventory (issue #612); not photographed; the inventory was read in a browser on 13 Dec 2026 and confirms them (NOTES.md)"
    }
   ],
-  "notes": "Attempted, open (relabelled 7 Dec 2026 from in progress): no. 131 not read; archive request ar-240 is open for the remaining photographs. Nothing of no. 131 is read.",
+  "notes": "No. 131 read in part since 29 Dec 2026 (issue #4898): 240 of 305 words. Archive request ar-240 is open for the remaining photographs. No digit of any transcription has been checked against an image by anyone but the contributor of the photographs.",
   "credits": [
    {
     "who": "jean-loko",
@@ -328,6 +340,13 @@
     "date": "2026-12-26",
     "note": "key v3 of no. 131 (key_v3/): 424 armée and 13 contested or open codes settled against nos. 130, 170 and 171 (Zenodo 10.5281/zenodo.25605807, CC BY 4.0)",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4161"
+   },
+   {
+    "who": "minimumnz",
+    "role": "solution",
+    "date": "2026-12-29",
+    "note": "hand alignment of nos. 170 and 130, corrections to key v3, reading and translation of no. 131, with Claude (CC BY 4.0)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4898"
    }
   ],
   "provenance": "mixed",
@@ -335,9 +354,9 @@
    {
     "label": "No. 131, 25 Feb 1814 (the target)",
     "records": "AF/IV/1676 no. 131, ff. 890-892",
-    "method": "not solved",
-    "extent": "none",
-    "basis": "465 groups transcribed twice; the partial key gives firm values for 132 (28.4%) and no sentence"
+    "method": "key recovered based on plaintext from external sources",
+    "extent": "partial",
+    "basis": "240 of 305 words with the key from nos. 130 and 170 and 62 values from context; transcription not checked against an image"
    },
    {
     "label": "No. 170, 6 Mar 1814, with its decipherment no. 171",
@@ -364,7 +383,8 @@
     "state": "read",
     "read_share": 0.99,
     "summary": "Caulaincourt reports to Napoleon that Floret has read him a letter from Metternich: complaints about Napoleon's letter to the Emperor of Austria, a warning that if the negotiation breaks no one in England will treat with him, regret that no counter-project was handed over after Blücher's defeat, and that Paris will be placed as Dresden was; Antwerp is an absolute condition for England. Postscript: the armistice talks are said to be broken off.",
-    "note": "An existing decipherment transcribed, not a reading made here: no. 171 is the contemporary plaintext of no. 170, complete through signature and postscript (949 words; 7 doubtful marks and 1 illegible word, hence about 0.99). Transcribed by the contributor's AI agents from phone photographs of the microfilm screen; no image was available to check it. No English translation yet.",
+    "note": "An existing decipherment transcribed, not a reading made here: no. 171 is the contemporary plaintext of no. 170, complete through signature and postscript (949 words; 7 doubtful marks and 1 illegible word, hence about 0.99). Transcribed by the contributor's AI agents from phone photographs of the microfilm screen; no image was available to check it. The English translation is by an AI model (Claude).",
+    "translation": "translations/n171_en.md",
     "reading_review": {
      "grade": "A",
      "by": "project (integration check of PR #411)",
@@ -380,19 +400,42 @@
     "language": "fr",
     "state": "read in part",
     "summary": "Caulaincourt to Napoleon: Bassano, answering on the 23rd a private letter of the 19th, quoted it inexactly, turning 'peace would always be honourable if it were truly reasonable' into an assurance that a truly reasonable peace depends only on the French, and asks by what overtures Caulaincourt knows which allied conditions are firm. The text breaks off mid-sentence at the foot of f. 884v.",
-    "note": "An existing decipherment transcribed, not a reading made here: the interlinear text written under each cipher line (the T lines of the file). Incomplete: f. 885 was not photographed; about 15 doubtful places. No image was available to check it. No English translation yet."
+    "note": "An existing decipherment transcribed, not a reading made here: the interlinear text written under each cipher line (the T lines of the file). Incomplete: f. 885 was not photographed; about 15 doubtful places. No image was available to check it. The English translation is by an AI model (Claude).",
+    "translation": "translations/n130_en.md",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4898 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "The lines join into six complete, connected French sentences on Bassano's misquotation; the seventh breaks off where the photographs end. Weak places: 'y[?] réponda' and 'sou[s][?] les yeux de qui il l'a mise' in the first sentence. The transcription is unverified (no images)."
+    }
    },
    {
     "doc": "n131",
-    "label": "No. 131, 25 Feb 1814: trial decode with the partial key",
+    "label": "No. 131, 25 Feb 1814: the cipher part",
     "transcription": "transcriptions/n131_consensus.txt",
-    "decryption": "key/n131_trial_decode.txt",
+    "decryption": "n131_2026-12-29/n131_decode.txt",
     "language": "fr",
-    "state": "decoded, not read",
-    "summary": "The clear opening reports the Austrian post leaving Châtillon and the orders given to the mayor for the safety of the Congress; the 465 cipher groups that follow are not read. The partial key gives fragments only ('d une', 'mouvement de la n').",
-    "note": "132 of 465 groups (28.4%) take a firm value where both readings agree; no sentence forms."
+    "state": "read in part",
+    "summary": "The allied envoys seem to believe that an army, probably theirs, is to halt. Baggage and artillery on the Dijon road were ordered back towards Langres. A man sent to Langres reports infantry and cuirassiers moving on Chaumont, no movement from there towards a place that may be Vesoul, and that the Emperor of Austria was expected at Langres.",
+    "note": "62 of the 465 groups take their value from this letter alone. No digit checked against an image.",
+    "reading": "n131_2026-12-29/reading.md",
+    "translation": "n131_2026-12-29/translation.md",
+    "read_share": 0.787,
+    "cipher_words": 305,
+    "holes": 65,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4898 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Most sentences are complete French of the period; the first is not understood, and the report on the convoys at Arc has a gap of four groups."
+    }
    }
   ],
-  "key_file": "key/key_partial.tsv"
+  "key_file": "key/key_partial.tsv",
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "n131_2026-12-29/reading.md: 240 of 305 words of no. 131 (apostrophes as word breaks); a word with a guessed, open or supplied part is a hole."
  }
 }

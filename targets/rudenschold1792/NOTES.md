@@ -1,6 +1,6 @@
 # Notes — Magdalena Rudenschöld to G. M. Armfelt, 21 December 1792 (N:o 97)
 
-Status: read in part, open avenues (26 Dec 2026: 427 of 473 cipher words sure, 90.3%; 40 probable, 6 codes open). The first count, 467 of 473, took every word with a value as read; the review of PR #3959 counts as probable the words that need a value set after the measurement from this same letter, and the words where the reading departs from the key (*compte*, *lui dire*, *priai*).
+Status: read in part, open avenues (29 Dec 2026: 417 of 473 cipher words sure, 88.2%; 50 probable, 6 codes open). Until 29 Dec 2026 the count was 427 of 473 (90.3%); an independent copy of the whole cipher (issue #4910) took back 11 of our corrections, see "An independent copy". The first count, 467 of 473, took every word with a value as read; the review of PR #3959 counts as probable the words that need a value set after the measurement from this same letter, and the words where the reading departs from the key (*compte*, *lui dire*, *priai*).
 
 ## Source and archival discovery
 
@@ -33,7 +33,39 @@ One-part alphabetical French nomenclator and syllabary (3-digit codes `100–899
 - **Pre-registered freeze & single measurement (`RESULT_v1.json`):** Frozen in commit `4afacff0fec` (`MANIFEST_v1.sha256` SHA-256 `ecdf944ff01e00936ce28a672d6de4ae20a51da712902e5d7d94e9e61b796d0d`) and registered on Issue `#1023` (`https://github.com/dbourdeau/cyphersolver/issues/1023#issuecomment-8070353919`) before `tools/holdout/measure.py` ran once.
 - **Outcome (`NOT VALIDATED` against pre-set 0.45 bar):** `coverage = 0.9127` (91.27% of 928 groups covered by `key_v1.tsv`), `lex` score `0.4011` vs controls `best = 0.0969`, `mean = 0.0541`, `sd = 0.0145`, `0/200` controls at or above (`p = 0.005`, `z = +23.86`, margin `+0.3042` over best control). The run is recorded honestly as `NOT VALIDATED` because `0.4011 < 0.45`: with `min_groups = 2`, single-group nomenclator words (`9011–9273`, `737–885`) contribute letters to the denominator but cannot score alone. No parameters or files were adjusted after measurement.
 
+## An independent copy (29 Dec 2026, issue #4910)
+
+Team CIARA (a Claude model; no person took part) copied the whole cipher from the Astia images before opening our copies: 928 groups in 85 lines. Recounted here with our own script, leaving out the two groups that were known beforehand: 864 of 926 agree with the adjudicated copy as it then stood (93.3%), 3 are compatible, 58 differ, 1 is only in theirs. Against the blind consensus: 860, 21, 44 and 1. After a second look they give 31 of the differences as their own misreadings.
+
+At 13 of our corrections they still see another number. Our corrections were made after the first decoding, by a reader who knew the sense. The images were not opened for this decision (the Astia viewer sent our request to a page that asks for further steps), so it rests on the copies:
+
+- **Taken back, 11 places.** No copy made without the key has our number. The transcription now has the number seen without the key; the word stays in the reading as probable, because the sense asks for it (a slip of the writer is possible, as with 713 below).
+
+| Line | Group | Was | Now | Word | Copies made without the key |
+|---|---|---|---|---|---|
+| p347.02 | 10 | 252 (t) | 271 (al) | écrit | three earlier copies 271 or 27[1/7], fourth copy 227 |
+| p347.07 | 15 | 451 (ir) | 454 (iv) | saisir | 454 in all four |
+| p347.13 | 16 | 9019 (les) | 9219 (no value) | les | three copies 9[2/8]19, fourth 9219 |
+| p347.19 | 11 | 647 (vo) | 649 (no value) | dévoilerois | 649 in three; the fourth typed 619 and corrected it to 649 on a second look |
+| p348L.03 | 3 | 9088 (qui) | 9038 (moyen) | qui | 9038 in all four |
+| p348L.13 | 16 | 242 (n) | 250 (s) | son | 250 in all four |
+| p348L.14 | 13 | 541 (re) | 540 (ra) | rendre | three copies 340 or [5/3]40, fourth 540, with the flag of a 5 on the first figure |
+| p348R.06 | 4 | 541 (re) | 544 (no value) | remplace | three copies [544/514], fourth 544 |
+| p348R.07 | 10 | 260 (z) | 268 (no value) | nez | 268 or 26[6/8] in all four |
+| p348R.09 | 9 | 371 (eu) | 248 (r) | eu | 248 in all four |
+| p348R.20 | 7 | 724 (tion) | 718 (no value) | agitation | 718 in all four |
+
+- **Kept, 2 places.** p348L.14 group 16, 9018 *le* (copies 90[1/7]8; theirs 9078) and p348L.20 group 5, 541 *re* (copies 54[7/1]; theirs 547). Our number is one of the two that our own blind readers allowed, and the sense decides.
+- **Kept, but doubtful.** 9139 (p347.08), 458 (p349.03 and p349.04) and 882 (p349.06): all four copies have 9159, 453, 453 and 382, but on the second look they could not settle the figure; 3 and 8 are hard to tell apart in this hand. If these four are wrong too, *un* and *j'ai* and *parler* also become probable (*brouillé* already is).
+- **Missing from the list below:** p348L.14, last group, 256 in the consensus and 254 *u* in the adjudicated copy (*gouvernement*). Pass A has 25[6/4]; theirs is 25?. Kept.
+- They also see 237 for 231 (p348L.08), 357 for 351 (p348L.14) and 242 for 248 (p348L.19), against all our copies. Kept, not checked on the image.
+- No value of the key changes. With the 11 numbers restored, 916 of 927 groups take a value (98.81%); 9219, 649, 544, 268 and 718 have none.
+
+**Was the letter read at the time?** Not settled. They cite the Svenskt biografiskt lexikon: Armfelt's correspondence of the winter of 1792-93 reached Stockholm in March 1794 and was used at the trial. We did not find a decipherment of N:o 97, and the records of the trial were not searched, so this folder no longer claims a first break.
+
 ## Transcription doubts
+
+The entries for the 11 places listed above record the correction as it was made in December; they no longer describe the transcription.
 
 All transcription passes (Pass A, Pass B) and post-measurement visual adjudications against high-resolution strip images were performed by AI sessions (no human eye-check of individual digits yet). Every difference between the frozen blind consensus (`transcription/holdout_consensus.txt`) and the adjudicated transcription (`transcription/adjudicated_no97.txt`) is listed below:
 
@@ -78,12 +110,12 @@ All transcription passes (Pass A, Pass B) and post-measurement visual adjudicati
 - 713 (p349.09, token 3) - read: 713; checked: image, decode, transcription; image clearly shows `321 240 713 227` where context demands `compte` (`je t'en rendrois compte`), whereas `713` was glossed `sion` in `co-mi-sion` on `p0265`; likely a scribe slip or dual-use ending code (`pt`/`sion`), left unedited in `decryption_no97.txt`.
 - 689 (p349.10, token 4) - read: 689 (oit); checked: image, decode, transcription; blind consensus had `6[3/8]9`, strip p349_s2 confirms `confieroit`.
 - 343 (p349.12, token 13) - read: 343 (de); checked: image, decode, transcription; blind consensus had `34[3/8]`, strip p349_s2 confirms `de te de-mander`; clear text word `copirois` also confirmed on strip p349_s2.
-- blot (p349.14, between tokens 6 and 7) - read: empty / punctuation spot; checked: image, decode, transcription; strip p349_s2 shows a tiny round rust/ink spot between `370 228` (`eté`) and `219 9258` (`à Pétersbourg`) with no missing word (`un voyage cet été à Pétersbourg`).
+- blot (p349.14, between tokens 6 and 7) - read: empty / punctuation spot; checked: image, decode, transcription; strip p349_s2 shows a spot (we wrote "a tiny round rust/ink spot"; the independent copy of issue #4910 sees a large grey blot about one group wide and cannot tell if a group lies under it) between `370 228` (`eté`) and `219 9258` (`à Pétersbourg`) with no missing word (`un voyage cet été à Pétersbourg`).
 - 343 (p349.15, token 1) - read: 343 (de); checked: image, decode, transcription; blind consensus had `[348/343]`, strip p349_s2 confirms `343 9133` (`de tout`).
 
 ## Remaining gaps
 
-- 40 probable words, marked `[?word]` in `reading_no97.md`: the 39 values of `key_full.tsv` marked `post_no97` - blocker: workable; look for these codes in glossed letters of the 1792-1793 Armfelt volumes that were not opened.
+- 50 probable words, marked `[?word]` in `reading_no97.md`. Ten of them (*écrit, saisir, les, dévoilerois, qui, son, remplace, nez, eu, agitation*) fit the sense but not the number as copied without the key; a new look at the page images by somebody who does not know the reading would settle them. The other 40: the 39 values of `key_full.tsv` marked `post_no97` - blocker: workable; look for these codes in glossed letters of the 1792-1793 Armfelt volumes that were not opened.
 
 Six single-occurrence code groups in `N:o 97` (6 of 927 code groups = 0.65%) remain without a confirmed table value:
 

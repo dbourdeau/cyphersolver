@@ -1,0 +1,183 @@
+{
+ "schema_version": 1,
+ "target": "cannon1885",
+ "title": "George Q. Cannon to John Taylor, 8 January 1885 (catalogue 13062)",
+ "documents": [
+  {
+   "id": "13062",
+   "read": "read",
+   "shelfmark": "Church History Library, Salt Lake City, CR 1 180, box 23, folder 33",
+   "date": "8 January 1885",
+   "year": 1885,
+   "country": "United States",
+   "route": "Salt Lake City -> Holbrook, Arizona",
+   "places": {
+    "from": "Salt Lake City",
+    "to": "Holbrook, Arizona"
+   },
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 60,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catalog.churchofjesuschrist.org/assets/38d5d14f-38ba-488b-943b-db944535c481/0/0?lang=eng",
+    "image_quality": "good",
+    "notes": "Copied by the contributor. The scan was not compared in the review: the terms of use of the library’s site do not allow automatic access."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Vigenère with the key word THIRTEEN, which runs on over the clear words without a break.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "none"
+ },
+ "conditions": {
+  "first_date": "2026-12-21",
+  "last_date": "2026-12-28",
+  "prior_solution": {
+   "exists": "no",
+   "where": "No decipherment on the sheet (contributor). Cannon’s journal, read online by the contributor, does not print the telegram.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Contributors sent the work (issue #4777); no person is recorded as having checked the reading.",
+  "models": [
+   "Claude (Anthropic)",
+   "Google Gemini"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-21",
+   "kind": "solver",
+   "what": "This project’s search of 21 December 2026 found the key word THIRTEEN and drafted the opening (research/hunt_2026-12-21/north_america/held.json).",
+   "result": "partial",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Contributor: the whole telegram, 60 cipher letters, with the clear words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "reading",
+   "what": "Contributor: the full text. Cannon’s journal of the same day, as quoted by the contributor, has the 15,000 dollars sent to Brigham Young and the 5,000 being raised.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Review: own decryption of the posted letters with THIRTEEN; 7 of 9 cipher words come out exactly. The project’s draft of 21 December agrees where it reads.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key word found by a search on this ciphertext on 21 December 2026.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "mixed",
+  "key_file": "key.tsv",
+  "fraction_read": 0.7778,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py: 7 of 9 cipher words.",
+  "gaps": [
+   {
+    "item": "raisin[g], Macdon[a]ld",
+    "blocker": "open-codes",
+    "detail": "one wrong letter each on the received sheet (E for T, L for T); the words are not in doubt"
+   }
+  ],
+  "credits": [
+   {
+    "who": "johansson",
+    "role": "solution",
+    "date": "2026-12-28",
+    "note": "Full transcription and text, with Google Gemini; MIT licence.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4777"
+   },
+   {
+    "who": "johansson",
+    "role": "transcription",
+    "date": "2026-12-28",
+    "note": "Copy of the telegram.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4777"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-21",
+    "note": "Found the telegram and the key word (research/hunt_2026-12-21/north_america/held.json)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "13062",
+    "label": "George Q. Cannon to John Taylor, 8 January 1885",
+    "state": "read",
+    "language": "en",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "cipher_markup": "«»",
+    "cipher_words": 9,
+    "holes": 2,
+    "read_share": 0.7778,
+    "summary": "Cannon has mailed 15,000 dollars to B. Y. (Brigham Young junior, by Cannon’s journal), is raising 5,000 more, and reports that Layton and Macdonald are carrying out an instruction that concerns Chihuahua in Mexico.",
+    "note": "7 of 9 cipher words come straight from the key. Read by the floor for short texts (2 holes in 9 cipher words).",
+    "reading_review": {
+     "grade": "A",
+     "by": "Issue review of #4777 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "One plain English message; the clear words and the deciphered words make the same sentences. The scan was not compared in the review: the terms of use of the library’s site do not allow automatic access. No person has checked it."
+    },
+    "floor_used": true
+   }
+  ]
+ }
+}

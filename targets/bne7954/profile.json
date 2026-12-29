@@ -1,0 +1,304 @@
+{
+ "schema_version": 1,
+ "target": "bne7954",
+ "title": "Pedro Ronquillo, London, 1689: letters to Villagarcía and Fuensalida in a mixed cipher (BNE MSS/7954, ff. 2r-2v, 174r-174v)",
+ "documents": [
+  {
+   "id": "f2v",
+   "read": "not read",
+   "shelfmark": "Madrid, Biblioteca Nacional de España, MSS/7954, f. 2v (image 8)",
+   "date": "January 1689 (day 2 or 7, to be checked)",
+   "year": 1689,
+   "country": "Spain",
+   "route": "Pedro Ronquillo, London -> the Marquis of Villagarcía",
+   "places": {
+    "from": "London",
+    "to": "Venice"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "source": "margin gloss of f. 2v (img008_marge.txt)",
+    "partial": true
+   },
+   "length": {
+    "tokens": 221,
+    "distinct": 107,
+    "unit": "code groups",
+    "measured": true,
+    "file": "img008_chiffre.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "good",
+    "notes": "One reading by one model, not blind to the margin gloss. Strokes marked with a suffix; doubtful signs marked ?."
+   }
+  },
+  {
+   "id": "f2r",
+   "read": "not read",
+   "shelfmark": "Madrid, Biblioteca Nacional de España, MSS/7954, f. 2r (image 7)",
+   "date": "January 1689",
+   "year": 1689,
+   "country": "Spain",
+   "route": "Pedro Ronquillo, London -> the Marquis of Villagarcía",
+   "places": {
+    "from": "London",
+    "to": "Venice"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "source": "margin gloss of f. 2r (p7_marge.txt)",
+    "partial": true
+   },
+   "length": {
+    "tokens": 140,
+    "distinct": 81,
+    "unit": "code groups",
+    "measured": true,
+    "file": "p7_chiffre_aveugle.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "good",
+    "notes": "Read from image tiles by an agent that did not see the key or the gloss."
+   }
+  },
+  {
+   "id": "f174",
+   "read": "not read",
+   "shelfmark": "Madrid, Biblioteca Nacional de España, MSS/7954, ff. 174r-174v (images in the 174 range)",
+   "date": "23 December 1689",
+   "year": 1689,
+   "country": "Spain",
+   "route": "Pedro Ronquillo, London -> the Count of Fuensalida",
+   "places": {
+    "from": "London",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Descifrado, ff. 176r-177r (f176_descifrado.txt)",
+    "partial": false
+   },
+   "length": {
+    "tokens": 654,
+    "distinct": 218,
+    "unit": "code groups",
+    "measured": true,
+    "file": "f174_chiffre.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "good",
+    "notes": "Two blind readings by separate agents (f174r_..., f174v_...), merged; right edge of f. 174r completed by the same blind reader before the freeze."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Letter pairs stand for a clear consonant plus vowel (ab = la, eg = ve, ej = es, ez = el); two-figure numbers run in fives for syllables (35-39 ca-cu, 80-84 ma-mu, 85-89 pa-pu, 90-94 ta-tu, 95-99 an-un) and give single letters; three-figure numbers are words and names (188 rey, 268 principe, 391 Francia, 436 Italia).",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 164,
+  "diacritics": {
+   "used": false,
+   "note": "Strokes and accents over signs were noted; none had an effect on the value."
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "places"
+   ]
+  },
+  "nulls": "unknown",
+  "key_order": "partly alphabetical",
+  "word_division": "unknown",
+  "notes": "Only the pair-and-number system was studied. Another system of three-figure numbers in the same volume (1690) was not."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Period decipherments in the volume: margin glosses on ff. 2r-2v and the leaves headed Descifrado, ff. 176r-177r.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout directed the work. No person has checked the signs or the reading.",
+  "tools": [
+   "Python scripts in this folder",
+   "200 shuffled tables per test"
+  ],
+  "models": [
+   "Claude (Claude Code agents)"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Thirteen sibling tables from the repository (Ronquillo 1645, 1646, 1675 in four variants, 1676, 1687; balbases1677; falces1678, falces1680; medinaceli1682; Vienna 1681) applied to f. 2v under a criterion hashed before the run; best score 0.362 against 0.85.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Table rebuilt on the margin gloss of f. 2v: 206 groups, 78 signs, 387 of 389 letters aligned.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "prediction",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "39 cells predicted from the regularity of the table and written before f. 2r was read; 20 were later met and confirmed, 2 stay undecided, 17 never occurred.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Test A: table from f. 2v applied once to f. 2r (131 groups, blind reading). M2 0.766 against best shuffled 0.426; M1 0.641 against 0.618. Threshold 0.85.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Test B: table v2 applied once to ff. 174r-v (615 groups, two blind readings). M1 0.676 (best shuffled 0.511), M2 0.723 (0.417). Threshold 0.85.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Table v3 (164 signs, source and status per sign) adds 36 values from the Descifrado. Descriptive agreement on the same pages 0.977, 0.952, 0.927; not a test, since the table was built partly from these texts.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Every value comes from a period decipherment of the same volume (margin glosses, Descifrado leaves). No content is added.",
+  "key_evidence": "Both held-out tests failed the 0.85 threshold; no sibling table in the repository applies (best 0.362). The table is a proposal, not a confirmed key.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "project",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "Lead 1605, the Villagarcia volumes.",
+    "date": "2026-12-28"
+   },
+   {
+    "who": "coforfe",
+    "role": "pointer",
+    "note": "Named MSS/7954 for lead 1605 without locating the cipher leaves; also the ronquillo1687 key.",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4743"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "ff. 175r-175v and 179r-v with the Descifrado ff. 177r-179r",
+    "blocker": "not-attempted",
+    "detail": "a fair held-out test for table v3; criterion to be hashed first"
+   },
+   {
+    "item": "ff. 254r-256r (June 1690) with the Descifrado f. 258r",
+    "blocker": "not-attempted",
+    "detail": "not opened"
+   },
+   {
+    "item": "three-figure number system (images 259-260, 280-289)",
+    "blocker": "not-attempted",
+    "detail": "not studied"
+   },
+   {
+    "item": "doubtful signs: 61, 65, 67, 68, 202, 243, 257, 279, 314, 341, 32, 1",
+    "blocker": "workable",
+    "detail": "more Descifrado leaves would settle them"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f2v",
+    "label": "f. 2v with its margin gloss",
+    "transcription": "img008_chiffre.txt",
+    "contemporary": "img008_marge.txt",
+    "state": "decoded, not read",
+    "language": "es",
+    "note": "Period text already known; table v3 agrees at 0.977 (descriptive)."
+   },
+   {
+    "doc": "f2r",
+    "label": "f. 2r with its margin gloss",
+    "transcription": "p7_chiffre_aveugle.txt",
+    "contemporary": "p7_marge.txt",
+    "state": "decoded, not read",
+    "language": "es",
+    "note": "Test A failed; v3 agrees at 0.952 (descriptive)."
+   },
+   {
+    "doc": "f174",
+    "label": "ff. 174r-174v with the Descifrado",
+    "transcription": "f174_chiffre.txt",
+    "contemporary": "f176_descifrado.txt",
+    "state": "decoded, not read",
+    "language": "es",
+    "note": "Test B failed; v3 agrees at 0.927 (descriptive)."
+   }
+  ],
+  "key_file": "key_v3.tsv",
+  "notes": "No image in the repository (private BNE images). Scripts need es.json.gz from lang/lexicons/ in the folder."
+ }
+}

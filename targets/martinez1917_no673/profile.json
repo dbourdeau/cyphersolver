@@ -1,0 +1,182 @@
+{
+ "schema_version": 1,
+ "target": "martinez1917_no673",
+ "title": "General Eugenio Martínez to General Pablo González, Peinado, telegram no. 673 on faulty ammunition, 29 December 1917",
+ "documents": [
+  {
+   "id": "t1",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/76, tomo VI, PDF p. 13",
+   "date": "29 December 1917",
+   "year": 1917,
+   "country": "Mexico",
+   "route": "Chihuahua -> Peinado, Chihuahua",
+   "places": {
+    "from": "Chihuahua",
+    "to": "Peinado, Chihuahua"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 121,
+    "distinct": 37,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_76_6.pdf#page=13",
+    "image_quality": "good",
+    "notes": "Typed telegram copy, fully legible; 121 two-digit tokens across 8 runs (omitting the crossed-out group on line 2)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two consecutive 26-letter shifted alphabets: 01-26 starting at o (13=a) and 27-52 starting at k (43=a).",
+  "symbol_kind": "digits",
+  "word_division": "none",
+  "distinct_symbols": 37,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau, 27 December 2026 (research/sweep_2026-12-27_ahsedena_4815/candidates.json; catalogue entry 13008): recovered the key from the ciphertext and noted a draft reading. No printed reading is known; Roberto Narváez's book of 2019 and article of 2025 were not checked.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Automated cryptanalysis and visual transcription from Memórica PDF scan.",
+  "tools": [
+   "Python 2-band shift solver",
+   "Python bigram control script"
+  ],
+  "models": [
+   "Gemini"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis",
+    "crib testing"
+   ],
+   "what": "Recovered both consecutive band shifts (13=a, 43=a) yielding 119/121 exact tokens.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "2,000 shuffled-key trials in control.py; real key strongly separates from null (p <= 0.0005).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Two-band shifted-alphabet recovery from ciphertext.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9375,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "pass",
+   "notes": "Passed docs/_replay.py --check (98.3% unit exact, 0% unmarked), docs/_check_profile.py, and control.py."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry #13008.",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "note": "Transcription, 2-band key recovery, replay, control, reading, and translation.",
+    "date": "2026-12-28"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-27",
+    "source": "research/sweep_2026-12-27_ahsedena_4815/candidates.json",
+    "note": "Recovered the key from the ciphertext and noted a draft reading."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "t1",
+    "label": "Telegram no. 673, PDF p. 13",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.9375,
+    "cipher_words": 16,
+    "holes": 1,
+    "cipher_markup": "⟦⟧",
+    "summary": "War Ministry order to collect and forward faulty cartridge cases with observations so their manufacture can be studied.",
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4654 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Compared with PDF p. 13 and with a second transcription made from the scan by an AI agent on 27 December 2026: 120 of 121 numbers equal; the sheet has 03, not 05, in *casquillos* (corrected here). 15 of 16 words follow from the key. Read by the rule for short texts (at most 2 holes)."
+    }
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository; linked to Memórica México scan.",
+  "fraction_read_source": "15 of 16 cipher words follow from key.tsv and the transcription; a word with a corrected or supplied letter counts as a hole.",
+  "first_break": false,
+  "gaps": []
+ }
+}

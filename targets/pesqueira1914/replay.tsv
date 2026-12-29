@@ -1,0 +1,11 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+OCT29_B1	g3r4 g6r4 g5r4 g4r5 g1r5 g2r5 g3r5 g6r5 g5r5	ofreeietd	ofre[c]ie[nd]	marked
+OCT29_B2	g4r2 g1r2 g2r2 g3r2 g6r2 g5r2 g4r3 g1r3 g2r3 g3r3 g6r3 g5r3	expresidoste	expresid[en]te	marked
+OCT29_B2	g4r4 g1r4 g2r4 g3r4 g6r4 g5r4 g4r5 g1r5 g2r5	rotxevel{g2r5}	ro[os]evel[t]	marked
+OCT29_B2	g3r5 g6r5 g5r5	{g3r5}xx	[xxx]	marked
+NOV03_B4	g4r1 g1r1 g2r1 g3r1 g6r1 g5r1 g4r2 g1r2 g2r2 g3r2	sospeehoso	sospe[c]hoso	marked
+NOV03_B8	g2r4 g3r4 g6r4 g5r4	pucs	pu[e]s	marked
+NOV03_B9	g4r1 g1r1 g2r1 g3r1 g6r1 g5r1	ecerdn	ecer[a]n	marked
+NOV03_B9	g1r4 g2r4 g3r4 g6r4 g5r4 g4r5 g1r5 g2r5 g3r5	gutierrey	gutierre[z]	marked
+NOV03_B10	g1r5 g2r5 g3r5	nue	[q]ue	marked

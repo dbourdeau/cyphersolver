@@ -82,12 +82,12 @@ into `key.tsv`; with them 8570 has 125 of 163, 8571 55 of 80, 8573 17 of 26 and 
 | no. | received | characters | sure | probable | doubtful figure | by place and sense | doubtful | unread | sure share | state |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 8567 | 21 May 1907 | 15 | 14 | 0 | 0 | 1 | 0 | 0 | 93.3 % | read (short-text floor) |
-| 8568 | 23 May 1907 | 31 | 26 | 0 | 2 | 3 | 0 | 0 | 83.9 % | read in part |
+| 8568 | 23 May 1907 | 31 | 25 | 0 | 2 | 4 | 0 | 0 | 80.6 % | read in part |
 | 8570 | 20 Oct 1909 | 163 | 133 | 3 | 0 | 25 | 2 | 0 | 81.6 % | read in part |
 | 8571 | 23 Oct 1909 | 80 | 54 | 0 | 4 | 14 | 6 | 2 | 67.5 % | decoded, not read |
 | 8573 | 6 Jan 1910 | 26 | 15 | 0 | 4 | 3 | 3 | 1 | 57.7 % | decoded, not read |
 
-Counted texts (read or read in part), with 8572, 8569 and 8574: 230 of 273 words (84.2 %). 8567 (by the short-text floor) and 8568 (in part) are also printed in clear (PR #4461). For 8570 the maintainers
+Counted texts (read or read in part), with 8572, 8569 and 8574: 229 of 273 words (83.9 %). 8567 (by the short-text floor) and 8568 (in part) are also printed in clear (PR #4461). For 8570 the maintainers
 may prefer another state: it is over 80 %, but many clauses still have a character known by place and sense only. The table further down has the counts of 27 Dec 2026.
 
 ## Book
@@ -190,7 +190,7 @@ not read. 8571 is under 60 %; 8567, 8568 and 8573 are between 60 and 75 %, under
 - 8574: [補] 4888, [送] 6653, [第] 5873 (proposed) and 餘 7636 (probable) - blocker: workable; a parallel clear text with these codes; 4888 and 6653 are also in 8570
 - 8572: the day 江 2311 (probable) - blocker: workable; a parallel with 2311, or a settled order of the 水 zone
 - 8567: 續 (first figure not legible) - blocker: illegible; the printed clear text has 續
-- 8568: 駐 (sent as 6845), 洽 (2419), 到 (second figure unclear), 預 (7462, last figure faint) and 畢 (last figure 3 or 8) - blocker: workable; the printed clear text has them; a second telegram with 2419 = 洽 or 7462 = 預 would settle that code
+- 8568: 駐 (sent as 6845), 洽 (2419), 到 (second figure unclear), 預 (7462, last figure faint), 敕 (sent as 2774, probably the code of 欲) and 畢 (last figure 3 or 8) - blocker: workable; the printed clear text has them; a second telegram with 2419 = 洽 or 7462 = 預 would settle that code
 - 8570: 30 characters: 必, 地, 預 (probable), 25 by place and sense, 本 and 辦 (slips) - blocker: workable; more parallel clear texts; the convention titles need a clear copy of a Hong telegram that names them
 - 8571: 26 characters; 會, 約, 此 and 時 have a doubtful figure, 3543 (or 3573) and 0759 after 和外部 have no value, and the sense of codes 59-62 is open - blocker: workable; the Waiwubu files (保和會) at the Institute of Modern History, Academia Sinica, may have the clear text
 - 8573: 11 characters; codes 3, 5 and 8 have figures under brush strokes, 遵, 未, 文 and 副 a doubtful figure - blocker: illegible; the Waiwubu files may have the clear text

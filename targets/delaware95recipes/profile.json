@@ -1,0 +1,173 @@
+{
+ "schema_version": 1,
+ "target": "delaware95recipes",
+ "title": "The vowel cipher in an Italian recipe book of the 15th century (University of Delaware, MSS 95, item 15)",
+ "documents": [
+  {
+   "id": "mss95-15",
+   "read": "read",
+   "shelfmark": "Newark, University of Delaware Library, MSS 95, item 15, ff. 17r-25v",
+   "date": "15th century",
+   "year": 1450,
+   "country": "Italy",
+   "language": "Italian",
+   "pages": 17,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "One word opened in the margin of f. 19v by an old hand."
+   },
+   "length": {
+    "tokens": 898,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://openn.library.upenn.edu/Data/0029/html/mss_0095_015.html",
+    "image_quality": "good",
+    "notes": "Copied by the contributor's agent; 64 of 308 words compared with the images by an AI agent in the review: no difference. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Only the vowels are replaced: p = a, s = e, t = i, q = o or u, each with a stroke or dot above it. The other letters stay.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 4,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unpublished",
+   "where": "This project's key and draft reading of words on five pages, 23 December 2026 (research/hunt_2026-12-23/penn/delaware95_15_reading.md). No printed reading was found.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Tarruck Wheeler chose the item and directed the work; Claude copied and read the words. No person has checked them.",
+  "models": [
+   "Claude (Anthropic)"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "This project: the marked letters p, s, t, q taken for the vowels, from words such as arzento uiuo that stand in clear nearby.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Contributor: 308 cipher words of 17 pages copied and read with the key.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Review by an AI agent: key run by script over all words; 298 of 308 read; 64 words compared with the images.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {"validation": {"date": "2026-12-28", "verdict": "not applicable", "notes": "Four vowel signs replaced by a fixed rule, the other letters stay clear; the statistical test needs a free key."}, 
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "This project took the key on 23 December 2026 from the cipher words and the clear Italian around them; the contributor read all pages with it.",
+  "key_file": "key.tsv",
+  "key_evidence": "An old hand wrote marchisita in the margin of f. 19v beside the cipher word; the headings of f. 17r have arzento uiuo, senaprio and solfero in clear.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9675,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py on transcription.tsv: 298 of 308 cipher words.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-23",
+    "source": "research/hunt_2026-12-23/penn/README.md",
+    "note": "Found the cipher and its key, with Claude; catalogue 13081."
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4781",
+    "note": "Transcription of all cipher words, reading and translation, with the project's key. With Claude (Anthropic); CC BY 4.0."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "f. 21r, one word after orpiumento giaro",
+    "blocker": "too-short",
+    "detail": "q^qs^s^ndt^nts^; stands once"
+   },
+   {
+    "item": "9 doubtful words",
+    "blocker": "too-short",
+    "detail": "slips of the scribe or words that stand once; listed in NOTES.md"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "mss95-15",
+    "label": "Ff. 17r to 25v",
+    "state": "read",
+    "language": "it",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "Recipes for metals, gold writing, ink and waters that etch iron; the names of the materials are hidden.",
+    "cipher_words": 308,
+    "holes": 10,
+    "read_share": 0.9675,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4781 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Six recipes read as Italian sentences; the other cipher words are names of materials in a list. 64 of 308 words compared with the images. No person has checked it."
+    }
+   }
+  ],
+  "notes": "The clear text around the cipher words is copied only for six recipes. No image in the repository; OPenn images are in the public domain."
+ }
+}

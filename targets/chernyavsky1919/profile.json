@@ -1,0 +1,268 @@
+{
+ "schema_version": 1,
+ "target": "chernyavsky1919",
+ "title": "Two cipher telegrams of Ukrainian Communist agents to Moscow, September and November 1919 (catalogue 13094)",
+ "documents": [
+  {
+   "id": "f12",
+   "read": "read",
+   "shelfmark": "Central State Archive of Public Organisations of Ukraine (TsDAHOU), Kyiv, f. 1, op. 18, spr. 37, f. 12",
+   "date": "29 [September] 1919 (month inferred)",
+   "year": 1919,
+   "country": "Ukraine",
+   "route": "the area of the 13th Army -> Moscow",
+   "places": {
+    "from": "the area of the 13th Army",
+    "to": "Moscow"
+   },
+   "language": "Russian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 44,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://e.tsdahou.archives.gov.ua/file-viewer/23786",
+    "image_quality": "good",
+    "notes": "Two contributors copied the numbers separately. The review compared the numbers with the archive’s online scan: all agree."
+   }
+  },
+  {
+   "id": "f26",
+   "read": "read in part",
+   "shelfmark": "Central State Archive of Public Organisations of Ukraine (TsDAHOU), Kyiv, f. 1, op. 18, spr. 38, f. 26",
+   "date": "5 November 1919",
+   "year": 1919,
+   "country": "Ukraine",
+   "route": "Zernovo -> Moscow",
+   "places": {
+    "from": "Zernovo",
+    "to": "Moscow"
+   },
+   "language": "Russian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 144,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://e.tsdahou.archives.gov.ua/file-viewer/23787",
+    "image_quality": "good",
+    "notes": "Two contributors copied the numbers separately. The review compared the numbers with the archive’s online scan: all agree."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-figure numbers for letters, with several numbers for the common letters; 08 is the space, 07 the comma, 92 the full stop. One number stands for a word (06, only in the key letter).",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2",
+   "separation": "spaces"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "separator symbol",
+  "distinct_symbols": 83
+ },
+ "conditions": {
+  "first_date": "2026-12-21",
+  "last_date": "2026-12-28",
+  "prior_solution": {
+   "exists": "no",
+   "where": "No decipherment on either telegram. The pencil decipherment is on another letter, spr. 37, f. 14v.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "sibling key",
+  "human_role": "Contributors sent the work (issue #4773 and #4778); no person is recorded as having checked the reading.",
+  "models": [
+   "Claude (Anthropic)",
+   "Google Gemini"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-21",
+   "kind": "crib",
+   "what": "This project took the key from the pencil decipherment of 13 October 1919 (spr. 37, f. 14v) and drafted both telegrams (research/hunt_2026-12-21/velikie/held.json).",
+   "result": "partial",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Two contributors, separately: all numbers of both telegrams.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "reading",
+   "what": "Both contributors: the full texts, and the division numbers from other letters in the file.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Review: key applied by script, 22 of 32 cipher words exact; both copies compared with each other and with the scan, no difference in the numbers.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Pencil decipherment of another letter in the same file.",
+  "key_evidence": "35 of the 62 numbers used have their value from the pencil decipherment of another letter.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "mixed",
+  "key_file": "key.tsv",
+  "fraction_read": 0.6875,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py: 22 of 32 cipher words.",
+  "gaps": [
+   {
+    "item": "the two division numbers of f. 26 (“A5 55” and “3 0-65”)",
+    "blocker": "no-key-material",
+    "detail": "broken in the received telegram; no figures occur in the key letter. Letters in the same file name the 46th and the 57th"
+   },
+   {
+    "item": "wrong numbers in f. 26: 13, 637,01, 100, 59, 93, 701,20, 38, 8",
+    "blocker": "no-key-material",
+    "detail": "telegraph slips; only the received copy is known"
+   },
+   {
+    "item": "the end of the name Сотворенны[й] in f. 12",
+    "blocker": "open-codes",
+    "detail": "03 occurs once; one contributor reads ы, the other leaves it open"
+   }
+  ],
+  "credits": [
+   {
+    "who": "johansson",
+    "role": "solution",
+    "date": "2026-12-28",
+    "note": "Texts, the rest of the key and the dates, with Google Gemini; MIT licence.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4773"
+   },
+   {
+    "who": "johansson",
+    "role": "transcription",
+    "date": "2026-12-28",
+    "note": "Copy of the numbers used here.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4773"
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "verification",
+    "date": "2026-12-28",
+    "note": "Separate copy of the numbers and separate text, sent 13 seconds later, with Claude; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4778"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Pencil decipherment on spr. 37, f. 14v, 1919."
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-21",
+    "note": "Found the telegrams, took the key from f. 14v and drafted most of both texts (research/hunt_2026-12-21/velikie/held.json)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f12",
+    "label": "Sapozhnikov, 29 [September] 1919",
+    "state": "read",
+    "language": "ru",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.txt",
+    "reading": "reading_f12.md",
+    "translation": "translation.md",
+    "cipher_markup": "«»",
+    "cipher_words": 8,
+    "holes": 1,
+    "read_share": 0.875,
+    "summary": "Sapozhnikov asks whether a man who fell ill on the way and is now with him was really sent by the Central Committee.",
+    "note": "7 of 8 cipher words exact. Read by the floor for short texts.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Issue review of #4773 and #4778 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Russian sentence that joins the clear words. Two separate copies of the numbers (issues #4773 and #4778) and the scan agree. No person has checked it."
+    },
+    "floor_used": true
+   },
+   {
+    "doc": "f26",
+    "label": "Chernyavsky, 5 November 1919",
+    "state": "read in part",
+    "language": "ru",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.txt",
+    "reading": "reading_f26.md",
+    "translation": "translation.md",
+    "cipher_markup": "«»",
+    "cipher_words": 24,
+    "holes": 9,
+    "read_share": 0.625,
+    "summary": "Chernyavsky reports that divisions are being regrouped, that one staff moves to Zernovo and another leaves, and that he stays.",
+    "note": "15 of 24 cipher words exact. The holes are wrong or broken numbers in the received telegram.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Issue review of #4773 and #4778 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Russian sentences; the two division numbers are not deciphered. Two separate copies of the numbers (issues #4773 and #4778) and the scan agree. No person has checked it."
+    }
+   }
+  ]
+ }
+}

@@ -144,7 +144,8 @@ key; n.193 and n.196 are next (their glosses are already partly read into `key.t
 - **n.106 ("Rota" to "Vatron", 1624), not part of this target**: Italian clear text with run-together two-digit numbers and the letters g, p,
   t, c, x, & as code signs; no decipherment on the page; ciphertext-only. Names the Capuchin Giacinto ("Non erubesco
   Evangelium", cf. n.108). Not attempted. A separate system; the one genuinely open target found here.
-- n.63 scan 290 pairs not yet read.
+- n.63 scan 290: read 28 Dec 2026 (PR #4790), pairs in `n63-scan290/`; the new values are not yet in `key.tsv`. It showed that
+  1081 is Friede, not Feinde: the glosses on scan 287 and in n.193 were looked at again and say Friede too.
 
 ## Prior art (3 Nov 2026)
 

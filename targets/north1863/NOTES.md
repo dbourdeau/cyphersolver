@@ -49,6 +49,47 @@ In the readings `[?word]` is a hole; `[?word°]` is a hole where the edition pri
 *pay* for "payment", *steamboat* for "steamer". These count as given by the number. A small letter for the ending was optional in this code. Names written by a similar word, figures, abbreviations and
 spelling (*draught* for "draft") count too. *Is* for "are" and *you* for "your" do not, because the dictionary has separate entries for those words.
 
+## The sister letter (29 December 2026)
+
+No. 18 says of No. 17, "I have determined to send you a copy by the regular mail steamer". It is not a word-for-word copy, but most sentences come back, enciphered afresh: No. 17 mixes clear words
+and numbers, No. 18 is almost wholly in numbers. Where a number is wrong in one letter, the other often has the same word in the same sentence with its right number, or in clear. That is North's own second
+writing of the word, not a guess from the sense.
+
+| Letter | Number there | Word | The same sentence in the other letter |
+|---|---|---|---|
+| No. 18 | 803.0 | way | "The contracts which are now 766.7 803.9 will" (No. 17) |
+| No. 18 | 756.5 | tons | "about 739.16 739.4 756.15" (No. 17) |
+| No. 18 | 691.23 | size | "are little 514.1 735.25 half 736.1 681.23" (No. 17) |
+| No. 18 | 638.16 | regular | "in 543.31 110.28, the 628.16 537.10 take" (No. 17) |
+| No. 18 | 375.26 | great | "a 495.14 of 375.28 415.35" (No. 17) |
+| No. 18 | 734.14 | to | "118.27 to 577.32" (No. 17, in clear) |
+| No. 18 | 543.21 | our | "678.22 536.36 our 196.3" (No. 17, in clear) |
+| No. 18 | 383.22 | here | "544.1 here" (No. 17, in clear) |
+| No. 18 | 553.12 | from | "now 153.1; from 758.7 to 332.13" (No. 17, in clear) |
+| No. 17 | 536.34 | of | "523.33 536.36 668.6 512.3" (No. 18) |
+| No. 17 | 803.0 | way | "163.21 153.22 388.13 766.7 803.9" (No. 18) |
+| No. 17 | 0.5 | August | "758.5 118.4 743.14 453.19" (No. 18) |
+| No. 17 | 11.13 | arrived | "309.23 111.13 393.22" (No. 18) |
+
+These 13 stay holes in the count, which follows the number as written. They are marked `[?word°=]` in the reading and listed in `sister_letter.tsv`. Counted with them, beside the official figures:
+
+| Text | By the number (official) | With the sister letter |
+|---|---|---|
+| No. 17 | 234 of 244 (0.959) | 238 (0.975) |
+| No. 18 | 432 of 455 (0.949) | 441 (0.969) |
+| All seven | 1227 of 1287 (0.953) | 1240 (0.963) |
+
+Four of the nine in No. 18 rest on a word that No. 17 has in clear, five on its right number.
+
+Not given by the other letter: 363.12 *from*, 599.2 *progress* (twice in each letter), 677.6 *should* and 635.13 *required*, which are wrong alike in both letters; 449.26 *is* for "are" (four times) and
+817.11 *you* for "your", where No. 17 has "are" and "your" in clear but the number in No. 18 is a sound number for another word; 99.1 *and*, 465.1 *last*, 817.1 *you* and 94.12 *am* in No. 18 and 528.25 *one* in
+No. 17, whose sentences the other letter does not repeat.
+
+The holes were those already listed in `groups.tsv`; no separate list was fixed by checksum beforehand. The six pages (ORN pp. 254-256 and 258-260, archive.org officialrecords08unkngoog) were then copied by a second reader, an AI agent
+that saw neither `ct/` nor the key: all 244 and 455 numbers agree with `ct/` (its "5" for August is our 0.5). Until now No. 17 had been copied once only.
+
+Contributed by Brice Dudout, with Claude (claude-opus-5-6), on Andrew Beling's transcription, key and count.
+
 ## What changes in the text
 
 | Letter | Number | 1921 edition | Here | Support |

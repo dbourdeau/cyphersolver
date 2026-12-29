@@ -1,0 +1,22 @@
+# Doubtful signs of JS 61 4to f. 42r and the signatures. read_as = the shape decode.py uses; alternatives = the other shapes the image allows,
+# from the transcription's comments (written before decoding), the blind copy (verification/blind_js61_copy.tsv) and the checker's copy
+# (verification/README.md). changes_value = yes when an alternative has another value or none. A word with such a sign is read "by context"
+# (26 Dec 2026 rule), not "from the image alone". Unit ids: witness.line.token.k (scripts/decode.py).
+doc	unit	read_as	alternatives	changes_value	seen_in	note
+js61-42r	42r.1.1.1	7	4 (open-top 4)	yes	blind copy, checker's copy	the first sign has the shape of the 7 that ends token 1; 4 gives "ddar"
+js61-42r	42r.1.2.2	9	g	yes	transcription comment, blind copy, checker's copy	this hand's 9 is g-like (round bowl and a descender); g gives no word
+js61-42r	42r.1.2.4	9	g	yes	blind copy, checker's copy
+js61-42r	42r.1.3.1	U	C, V	yes	transcription comment, blind copy, checker's copy	a clear initial; C gives "cafinn"
+js61-42r	42r.1.3.3	6	b	yes	checker's copy, blind copy	b gives "vabinn"
+js61-42r	42r.1.3.4	9	g	yes	blind copy, checker's copy
+js61-42r	42r.1.5.1	U	C, c	yes	blind copy, checker's copy	a clear initial
+js61-42r	42r.1.5.2	1	a struck 4	yes	blind copy ("c4̶17")	4 gives "vdr"
+js61-42r	42r.1.6.3	9	g	yes	blind copy, checker's copy
+js61-42r	42r.2.4.2	14	1.4 (split)	yes	transcription comment, blind copy, checker's copy	no dot is visible between 14 and 18; the split gives "madr"/"mads"
+js61-42r	42r.2.4.3	18	19; 1.8 (split)	yes	transcription comment; blind copy ("the 8 has a long tail, ß-like"); maintainer's review of #4594; looked at again 28 Dec 2026	the key gives s (mós); the rhyme with "snót" needs t (19, mót). Looked at again on the display image: the top is a narrow pointed loop and the lower stroke turns left into a small bowl, as in the 8 of the signature "18" on the same leaf; this hand's 9 has a round closed bowl with a straight or hooked descender. The long tail is the comma after the group. 19 was not written down before decoding, so the 26 Dec rule does not apply: the reading prints mó[t] and the word is a hole (crops of the display image, not committed)
+js61-42r	42r.2.6.3	9	g	yes	blind copy, checker's copy
+js61-42r	42r.3.1.1	9	g	yes	blind copy, checker's copy
+js61-42r	42r.3.2.1	U	C	yes	blind copy, checker's copy	a clear initial
+js61-42r	42r.3.2.3	6	b	yes	checker's copy, blind copy
+js61-42r	42r.3.2.4	9	g	yes	blind copy, checker's copy
+js61-42r	42r.3.3.2	2	D, 9, ∂	yes	transcription comment, blind copy	read as the looped 2 of the signature 2.2.18 on image 79; D has no value

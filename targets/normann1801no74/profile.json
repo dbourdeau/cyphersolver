@@ -191,6 +191,15 @@
    ],
    "what": "Outside the announced protocol and not blind: one disputed group of No 74 (axi by two copies, axc by one) re-read on the capture as axc, on the absence of the dot that the witness i of this hand carry (second_pass/recheck-axc.md). It would give one word more; the count keeps the protocol figure.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Issue #4791 (Brice Dudout): the same group copied again by two agents without the key, rule hashed before. They read axc? and axi?, both in doubt, so the group stays a hole and 214 of 226 is unchanged. A zoomed capture, read by an agent who knew both readings, shows a detached dot near the sign, against the re-check of 27 Dec. AI readers only; reported in the issue, the copies are not in the folder.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -214,7 +223,7 @@
   "fraction_read": 0.947,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "second_pass/graded2_no74.tsv and second_pass/graded2_batz1802.tsv: 214 of 226 cipher words (125 of 129 and 89 of 97, 94.7 %) whose groups two of three blind copies give and whose table value fits the sentence; it would be 215 of 226 (95.1 %) with one group re-read on 27 Dec 2026 by a reader who knew the sense (second_pass/recheck-axc.md). On two copies alone 206. First pass on small captures: 110 of 235, words cut differently.",
+  "fraction_read_source": "second_pass/graded2_no74.tsv and second_pass/graded2_batz1802.tsv: 214 of 226 cipher words (125 of 129 and 89 of 97, 94.7 %) whose groups two of three blind copies give and whose table value fits the sentence; one group (axi or axc) stays a hole after two more blind copies on 28 Dec 2026 (second_pass/recheck-axc.md). On two copies alone 206. First pass on small captures: 110 of 235, words cut differently.",
   "codes_open": {
    "open": 10,
    "total": 226,

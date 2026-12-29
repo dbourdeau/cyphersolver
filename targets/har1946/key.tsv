@@ -1,0 +1,7 @@
+# Pre-1990 32-letter Ukrainian alphabet (no ґ; ь at position 31) with period-4 Gronsfeld shift [2, 7, 11, 17]
+# Decryption: P[i] = ALPH[(index(C[i]) - K[(i + offset) mod 4]) mod 32]
+pos_mod_4	shift_enc	shift_dec	alphabet_32
+0	+2	-2	абвгдеєжзиіїйклмнопрстуфхцчшщюяь
+1	+7	-7	абвгдеєжзиіїйклмнопрстуфхцчшщюяь
+2	+11	-11	абвгдеєжзиіїйклмнопрстуфхцчшщюяь
+3	+17	-17	абвгдеєжзиіїйклмнопрстуфхцчшщюяь

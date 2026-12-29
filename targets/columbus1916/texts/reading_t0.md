@@ -1,0 +1,3 @@
+# Reading, T0, 11 March 1916, PDF p. 5-7 (clave 43; deciphered at the time between the lines, not a new reading). ⟦ ⟧ = words in cipher; [..] = a slip of the sender or the copyist, mended from the sense (the numbers give the letters inside the brackets only with that mending). Punctuation and accents are ours.
+
+⟦Muy delicadas nuestras relaciones con Estados Unidos⟧ con motivo ⟦incidente Vi[lla]⟧ que supongo ya conoce Ud. ⟦March[e] inmediatamente a V[e]racruz y tome toda clase de precauciones⟧ para en caso de que no ⟦intenten d[e]sembarcar [m]arinos american[o]s los ba[ta] usted⟧. Salúdolo afectuosamente. V. Carranza.

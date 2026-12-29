@@ -477,7 +477,7 @@
     "key matching",
     "contextual inference"
    ],
-   "what": "Issue #4586 (cclodty with Claude): five telegrams copied again and read with the key and the merged values of PR #4461: 8567 14 of 15, 8568 26 of 31, 8570 133 of 163, 8571 54 of 80, 8573 15 of 26 characters sure. 頒 corrected to 7463; 預 is probably 7462 (the figure is faint, a hole), not 7467. Values from context stay holes; a blind reader chose the same character in 27 of 27 places of 8570 and 17 of 19 of 8571.",
+   "what": "Issue #4586 (cclodty with Claude): five telegrams copied again and read with the key and the merged values of PR #4461: 8567 14 of 15, 8568 26 of 31 (25 since the same day: 敕 counts as a hole), 8570 133 of 163, 8571 54 of 80, 8573 15 of 26 characters sure. 頒 corrected to 7463; 預 is probably 7462 (the figure is faint, a hole), not 7467. Values from context stay holes; a blind reader chose the same character in 27 of 27 places of 8570 and 17 of 19 of 8571.",
    "result": "partial"
   }
  ],
@@ -496,10 +496,10 @@
    "independent clear copy",
    "statistical test"
   ],
-  "fraction_read": 0.842,
+  "fraction_read": 0.839,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Strict read share over the counted telegrams (read or read in part): 8572 9 of 10, 8569 31 of 33, 8574 17 of 21, 8567 14 of 15, 8568 26 of 31, 8570 133 of 163; 230 of 273 words (0.842). 8571 and 8573 are decoded, not read and are not counted.",
+  "fraction_read_source": "Strict read share over the counted telegrams (read or read in part): 8572 9 of 10, 8569 31 of 33, 8574 17 of 21, 8567 14 of 15, 8568 25 of 31, 8570 133 of 163; 229 of 273 words (0.839). 8571 and 8573 are decoded, not read and are not counted.",
   "key_file": [
    "key.tsv",
    "cclodty/five-2812/key.tsv"
@@ -558,14 +558,14 @@
     "label": "Telegram 8568",
     "transcription": "cclodty/five-2812/transcription-8568.txt",
     "decryption": "cclodty/five-2812/decryption-8568.txt",
-    "reading_review": {"grade": "B", "by": "PR review of #4588 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Complete sentences that agree with the printed clear text; 5 of 31 characters are holes. Ten characters of 8567 and 8568 have no witness but the print of the same telegram."},
+    "reading_review": {"grade": "B", "by": "PR review of #4588 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Complete sentences that agree with the printed clear text; 6 of 31 characters are holes. Ten characters of 8567 and 8568 have no witness but the print of the same telegram."},
     "reading": "cclodty/five-2812/reading-8568.md",
     "language": "zh",
     "state": "read in part",
-    "read_share": 0.839,
+    "read_share": 0.806,
     "cipher_words": 31,
-    "holes": 5,
-    "note": "31 characters: 26 sure, 5 holes (0 probable, 2 with a doubtful figure, 3 by place and sense, 0 doubtful, 0 unread). Key: cclodty/five-2812/key.tsv (28 Dec 2026, issue #4586). Printed in clear, no test of the key.",
+    "holes": 6,
+    "note": "31 characters: 25 sure, 6 holes (0 probable, 2 with a doubtful figure, 4 by place and sense, 0 doubtful, 0 unread). Key: cclodty/five-2812/key.tsv (28 Dec 2026, issue #4586). Printed in clear, no test of the key.",
     "translation": "cclodty/five-2812/translation-8568.md",
     "summary": "Lu answers about the post of the resident minister and says that the minister should have an imperial letter of instruction for the Peace Conference; it is in time if it arrives before the conference ends.",
     "contemporary": "cclodty/five-2812/contemporary-8568.txt"
@@ -695,7 +695,7 @@
     "detail": "the printed clear text has 續"
    },
    {
-    "item": "8568: 駐 (sent as 6845), 洽 (2419), 到 (second figure unclear), 預 (7462, last figure faint), 畢 (last figure 3 or 8)",
+    "item": "8568: 駐 (sent as 6845), 洽 (2419), 到 (second figure unclear), 預 (7462, last figure faint), 敕 (sent as 2774, probably the code of 欲), 畢 (last figure 3 or 8)",
     "blocker": "workable",
     "detail": "the printed clear text has them; a second telegram with 2419 = 洽 or 7462 = 預 would settle that code"
    },

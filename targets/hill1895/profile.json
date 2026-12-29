@@ -180,7 +180,7 @@
    "Claude Opus 5.5"
   ],
   "first_date": "2026-12-12",
-  "last_date": "2026-12-12"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -218,6 +218,12 @@
    "kind": "verification",
    "what": "Replayed the whole texts with the corrected index. The statistical test is underdetermined on 5134 and on the four together. The three shorter messages fall below its minimum length.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Hill’s pencil draft, 5134 pp. 3–4, has Stetsons, Morawitz, Coster and Stetson in clear at the places of structure sports, myrtle wets, commandant and structure sport. Recorded as evidence; the count is unchanged.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -281,6 +287,12 @@
     "role": "key or decipherment used",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1539",
     "note": "The original hill1893 reading, rank index and corrections. The replay uses the updated patch from #2077."
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-29",
+    "note": "Evidence for four names of 5134 from Hill’s pencil draft on pp. 3–4, with AI agents."
    }
   ],
   "key_file": [
@@ -345,6 +357,7 @@
     "cipher_words": 54,
     "holes": 5,
     "read_share": 0.907,
+    "note": "Beside the count: Hill’s pencil draft (5134 pp. 3–4) has four of the five in clear (53 of 54, 0.981). They stay holes; see NOTES.md.",
     "summary": "London warns against delay. Hill proposes that a Great Northern shareholder raise a question about the charter by injunction. The phonetic names are marked.",
     "contemporary": "contemporary_5134.txt",
     "reading_review": {

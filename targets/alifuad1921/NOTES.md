@@ -35,6 +35,15 @@ The five key-B sheets and how they map to the catalogue:
   Vander Galien posted the key A candidate on 28 December 2026 in
   [#1978](https://github.com/dbourdeau/cyphersolver/pull/1978), where yrasool had posted transcriptions of 6915 and of
   PDF pp. 18, 20, 22, 61 and 63 of part 1 (CC BY 4.0). It is still a candidate: every sheet was used in making it.
+  In the same thread (28 December 2026) yrasool reports a blind fit that gives the same letter as the table for 74 to 85% of the groups of a
+  telegram left out, and proposes 348 = ظ, which the table has no group for (*منتظر* in no. 2582, *ظننده‌یم* in no. 2244): probable, not yet
+  confirmed by Craig. A blind fit of key D (6913, 6912) did not read.
+  Also on 28 December 2026 yrasool posted a transcription of PDF pp. 74, 123 and 124 of part 1, made without the table in view (CC BY 4.0). The
+  review applied the table to it: p. 74, 82 of 88 full groups have a value; p. 123, 135 of 152; p. 124 (tapes 9-11), 43 of 49. The review also
+  found that these tapes of p. 124 are a second reception of the end of p. 123, not a further part: 36 of their 50 groups stand in the same order in
+  groups 88-130 of p. 123 (at most 19 in 300 shuffles). So the numbers 2239 (p. 123) and 2326 (p. 124) are probably times of reception, like 0146
+  on p. 74. No sheet of key A outside Craig's set is known yet. On 29 December 2026 yrasool offered to prepare the key A
+  folder, `alifuad1921a` (catalogue 6915); the table goes in once Craig agrees to a licence.
 
 ## The system
 

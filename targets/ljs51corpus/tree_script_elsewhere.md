@@ -158,4 +158,10 @@ Search log, counts and doubts: `research/sweep_2026-12-28_tree_script_turkey/REA
 - Alphabets only (5): Ae Manzum 752 f. 2a, BnF Turc 90 f. 26, Munich Cod. arab. 789 ff. 19r and 23r, Leiden Or. 780, Berlin Ms. or. fol. 708 f. 6v.
 - **Count now: 33 manuscripts seen, 17 of them with words.** This replaces "22" and "11" above. Outside the count: *Mafatih asrar al-huruf* (library unknown), the Bastam mosque door (Fazel and Ashoori 2026), Naraqi, the Miftah page.
 - Catalogue mentions, not seen: Berlin Petermann I 499 f. 1a; Cambridge Add. 1899.6; Leiden Or. 14.482; Gotha 1373.
-- **With Arabe 5144 and 3883 (section above): 35 manuscripts seen, 19 of them with words.** These are the counts on the page.
+
+## Added 29 Dec 2026
+- **Istanbul University Library TY 4091**, ff. 6b-28a: 41 groups of trees with riddle answers; 27 read by the LJS 51 rule, 11 in doubt, 3 not read. Counts: `research/sweep_2026-12-28_tree_script_turkey/counts_nekty04091.tsv`.
+- **Istanbul University Library TY 3698**, f. 87a: five trees under a heading naming the script. Not read, perhaps a sample; not counted as words.
+- **Çelebioğlu 1998 and Kasā'ī 2008 are now read in full**; notes in the README of the same sweep. Çelebioğlu names eight manuscripts not seen here. Kasā'ī prints four in the National Library of Iran, seen only as small pictures and not counted.
+- **Count now: 35 manuscripts seen, 18 of them with words.** This replaces "33" and "17" above.
+- **With Arabe 5144 and 3883 (section above): 37 manuscripts seen, 20 of them with words.** These are the counts on the page.

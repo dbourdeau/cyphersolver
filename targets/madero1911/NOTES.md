@@ -151,6 +151,14 @@ folio 19930; Narváez 2011, p. 27 n. 3). Folder `contributor_williams_4442/` (tr
 - **Credits**: willwilliams111 (the match); Youngwoo Yoon (v19 transcription, #2196) and Brice Dudout (identified v19, #1654) for the sheet;
   Narváez as the source of the excerpt.
 
+## Second look at 7104 and 7103 (29 Dec 2026, PR #4894)
+
+Brice Dudout, with Claude agents, had both pieces transcribed again by a model reader without context (`contributor_dudout_2912/`).
+
+- **7104**: the last sign of `krsi?` is read s ("very pale"), so the first passage gives *conspiración con contra* in full with v19. 7104 is not among the 43 words, so the count stays 32 of 43.
+- **7103, sheet 1**: eight pencil letters stand under `ARPSTEHBPDYOTDPS`. Read with the key they are *congreso*, which is what v22 gives. This is not a blind test: without the key they were read "con que se" (catalogue entry 7103, 8 Dec 2026), `t e n o ? ? s` and `t o n q u e s o`. The writer and the date are not known.
+- The images were not opened at review.
+
 ## Remaining gaps
 
 - 7103: four faulty pairs left after the image check (elecciones, ejecutivo, tres, legal), the missing letter of expedirase, iniciativa (the sheet gives o) - blocker: workable; the letters are as typed on the image, so only another

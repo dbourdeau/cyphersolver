@@ -1,0 +1,204 @@
+{
+ "schema_version": 1,
+ "target": "beltran1915apr19",
+ "title": "Teódulo R. Beltrán to Venustiano Carranza, confirmation no. 342 of a telegram signed \"Uno\", San Antonio, 19 April 1915 (CEHM-Carso XXI.36.3870.1)",
+ "documents": [
+  {
+   "id": "XXI.36.3870.1",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo XXI (Archivo de Venustiano Carranza), XXI.36.3870.1",
+   "date": "19 April 1915",
+   "year": 1915,
+   "country": "Mexico",
+   "route": "San Antonio -> Veracruz",
+   "places": {
+    "from": "San Antonio",
+    "to": "Veracruz"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 168,
+    "distinct": 21,
+    "unit": "letters",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/36/3870/1/XXI.36.3870.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Transcribed directly from the high-resolution CEHM scan."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "polyphonic"
+  ],
+  "summary": "Reciprocal letter-pair substitution in 5-letter groups, with N polyphonic for g and h.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau, 23 December 2026 (research/hunt_2026-12-23/cehm5/held.json; catalogue entry 13049): recovered the key from the ciphertext and noted a draft reading. No printed reading is known; Roberto Narváez's book of 2019 and article of 2025 were not checked.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed the cryptanalysis and validation.",
+  "tools": [
+   "Python scripts (control.py, replay.py)"
+  ],
+  "models": [
+   "Gemini (Antigravity agent)"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Transcribed all 6 enciphered runs (168 letters) from CEHM scan XXI.36.3870.1.0001.jpg.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "crib",
+   "technique": [
+    "frequency analysis",
+    "key-structure hypothesis",
+    "manual reconstruction"
+   ],
+   "what": "Recovered the reciprocal letter-pair table (with N=g/h) from the ciphertext and interspersed clear Spanish.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Ran 5,000-trial key-permutation test (control.py) and mechanical replay (replay.py).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Reciprocal letter-pair substitution recovered from the ciphertext and clear context.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "34 of 34 cipher words follow from key.tsv and the transcription; a word with a corrected or supplied letter counts as a hole. N stands for g and for h (hablar, haga), as key.tsv says.",
+  "verification": [
+   "matched control",
+   "statistical test",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry #13049",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "note": "Transcription, key recovery, reading, translation, replay and statistical control with Gemini.",
+    "date": "2026-12-28"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-23",
+    "source": "research/hunt_2026-12-23/cehm5/held.json",
+    "note": "Recovered the key from the ciphertext and noted a draft reading."
+   }
+  ],
+  "gaps": [],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "XXI.36.3870.1",
+    "label": "XXI.36.3870.1, 19 April 1915",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 34,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "Teódulo R. Beltrán relays a telegram signed 'Uno' reporting Dr. Agustín Garza González's message to Gen. Jesús Garza, recommending that the general be stationed away from the border and that Santos Dávila be reassigned to facilitate Gen. Vicente Dávila's work.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4676 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "All 168 letters of the sheet were compared: no difference. 34 of 34 words follow from the key."
+    }
+   }
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "model": "Spanish 4-gram log-probability (lang/lexicons/es.json.gz)",
+   "file": "transcription.txt",
+   "tokens": 168,
+   "types": 21,
+   "tokens_per_type": 8.0,
+   "score": -11.784176,
+   "nulls": {
+    "key_permutation": {
+     "n": 5000,
+     "mean": -16.787291,
+     "sd": 0.324632,
+     "max": -14.891972,
+     "z": 15.41,
+     "p": 0.0002
+    }
+   },
+   "verdict": "pass",
+   "notes": "5,000-trial permutation test via control.py: real=-11.7842 vs null mean=-16.7873 (sd=0.3246, max=-14.8920), z=15.41, ge=0/5000, p=0.000200."
+  },
+  "first_break": false
+ }
+}

@@ -125,6 +125,11 @@ NEW_PLACES = {
     'Rio Grande City': [26.38, -98.82],  # almaraz1880
     'Pachuca': [20.101, -98.759],  # valdes1882
     'Saltillo, Coahuila': [25.423, -101.005],  # ortega1876
+    'Linares, Nuevo León': [24.86, -99.565],  # monroy1869, cabanas1869
+    'Pueblo Viejo, Veracruz': [22.18, -97.84],  # rocha1871jun
+    'Querétaro': [20.593, -100.39],  # zenea1871
+    'San Fernando, Tamaulipas': [24.848, -98.15],  # cabanas1869
+    'Tula de Tamaulipas': [22.997, -99.717],  # ramirez1876
     'Guadalajara': [20.66, -103.35],  # villarreal1920
     'Tapachula': [14.905, -92.26],  # zertuche1920
     'Culiacán': [24.809, -107.394],  # zertuche1920

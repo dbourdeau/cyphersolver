@@ -1,0 +1,293 @@
+{
+ "schema_version": 1,
+ "target": "amaya1922",
+ "title": "Arturo A. Amaya, Havana: three letters of 1922 (CEHM-Carso DCXXI), number table with homophones",
+ "documents": [
+  {
+   "id": "DCXXI.3.322.1",
+   "read": "not read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.3.322.1",
+   "date": "11 January 1922",
+   "year": 1922,
+   "country": "Cuba",
+   "route": "Arturo A. Amaya, Havana -> Félix Díaz, New Orleans",
+   "places": {
+    "from": "Havana",
+    "to": "New Orleans"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": true,
+    "source": "Blue ink over or under each different sign or word; two of the three places of 09 have none."
+   },
+   "length": {
+    "tokens": 21,
+    "distinct": 16,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/3/322/1/DCXXI.3.322.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Copied twice; the second copy was made from images with the period notes painted over."
+   }
+  },
+  {
+   "id": "DCXXI.5.529.2",
+   "read": "not read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.5.529.2",
+   "date": "5 July 1922",
+   "year": 1922,
+   "country": "Cuba",
+   "route": "Arturo A. Amaya, Havana -> Guillermo Rosas jr., New Orleans",
+   "places": {
+    "from": "Havana",
+    "to": "New Orleans"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "margin",
+     "interlinear"
+    ],
+    "partial": true,
+    "source": "Pencil in the margin of the two priced lines, ink over the third run."
+   },
+   "length": {
+    "tokens": 29,
+    "distinct": 21,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/5/529/2/DCXXI.5.529.2.0001.jpg",
+    "image_quality": "good",
+    "notes": "Copied twice; the second copy was made from images with the period notes painted over."
+   }
+  },
+  {
+   "id": "DCXXI.6.559.1",
+   "read": "not read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.6.559.1",
+   "date": "5 August 1922",
+   "year": 1922,
+   "country": "Cuba",
+   "route": "Arturo A. Amaya, Havana -> Guillermo Rosas jr., New Orleans",
+   "places": {
+    "from": "Havana",
+    "to": "New Orleans"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": true,
+    "source": "Faint pencil over or under every run; two of them (Eguía, Mantua) not read by our second copy."
+   },
+   "length": {
+    "tokens": 39,
+    "distinct": 25,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/6/559/1/DCXXI.6.559.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Copied twice; the second copy was made from images with the period notes painted over."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-figure numbers and signs with $ in place of a first figure, one to four for most letters; some signs for short words (de, la, al, es) and for names.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 40,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "partial",
+  "digit_groups": {
+   "separation": "mixed"
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "before attempt",
+   "used": true,
+   "where": "Notes of the time on the page. Repository and pull requests searched on 28 Dec 2026. DECODE by query, HCPortal, Cryptiana and Narváez's book of 2019 not checked for these letters."
+  },
+  "inputs": [
+   "images",
+   "sibling key",
+   "known plaintext"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout asked for the work. No person has checked the transcription or the reading.",
+  "tools": [
+   "decrypt.py",
+   "verification/test.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The table published in mexico5, made from other letters of the same correspondence, applied unchanged. 3.322.1 passes the bar (0.944); 5.529.2 (0.692) and 6.559.1 (0.833) do not.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "read from existing decipherment",
+  "method_basis": "Published table of the same papers. The words were also written on the page at the time.",
+  "first_break": false,
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.7,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "14 clean cipher words of 20 (decrypt.py)",
+  "verification": [
+   "key confirms",
+   "contemporary decipherment"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "fail",
+   "notes": "One of three letters passes the bar of verification/PROTOCOL.md; together 0.790 against 0.222 for the best of 1000 permuted tables. Not blind."
+  },
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "Lead 12919.",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "bourdeau",
+    "role": "key or decipherment used",
+    "note": "The table in research/hunt_2026-12-23/mexico5/felicista_keys.py.",
+    "date": "2026-12-23"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "The unknown hand of the notes on the page.",
+    "date": "1922"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "Copies, comparison with the published tables, and the test. With Claude agents.",
+    "date": "2026-12-28"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "a reader's grade",
+    "blocker": "workable",
+    "detail": "The letter of 11 January 1922 was compared with the scan in the review of PR #4795 (AI agent); no person has seen the texts."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "DCXXI.3.322.1",
+    "label": "DCXXI.3.322.1, 11 January 1922",
+    "transcription": "transcription.txt",
+    "decryption": "texts/DCXXI.3.322.1_decryption.txt",
+    "reading": "texts/DCXXI.3.322.1_reading.md",
+    "translation": "texts/DCXXI.3.322.1_translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.875,
+    "cipher_words": 8,
+    "holes": 1,
+    "cipher_markup": "⟦⟧",
+    "summary": "Garza Aldape says he has the backing of the United States government and is named provisional president; a union of Pedro del Villar with Murguía is urged.",
+    "note": "Glossed at the time. Read by the floor for short texts (1 hole in 8 cipher words).",
+    "floor_used": true,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4795 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Page 1 was compared with the scan: the numbers and the notes of the time agree with the copy. With the typed clear words the deciphered words make Spanish sentences. The hole is Murguía, where the numbers give murgia and an ink correction stands over them. Garza Aldape has a note at the first of its three places only."
+    }
+   },
+   {
+    "doc": "DCXXI.5.529.2",
+    "label": "DCXXI.5.529.2, 5 July 1922",
+    "transcription": "transcription.txt",
+    "decryption": "texts/DCXXI.5.529.2_decryption.txt",
+    "reading": "texts/DCXXI.5.529.2_reading.md",
+    "translation": "texts/DCXXI.5.529.2_translation.md",
+    "language": "es",
+    "state": "decoded, not read",
+    "read_share": 0.4,
+    "cipher_words": 5,
+    "holes": 3,
+    "cipher_markup": "⟦⟧",
+    "summary": "Prices passed on by \"E. H.\": a mountain gun at 5000 dollars, machine guns at 2000; none yet for the projectiles.",
+    "note": "Glossed at the time."
+   },
+   {
+    "doc": "DCXXI.6.559.1",
+    "label": "DCXXI.6.559.1, 5 August 1922",
+    "transcription": "transcription.txt",
+    "decryption": "texts/DCXXI.6.559.1_decryption.txt",
+    "reading": "texts/DCXXI.6.559.1_reading.md",
+    "translation": "texts/DCXXI.6.559.1_translation.md",
+    "language": "es",
+    "state": "decoded, not read",
+    "read_share": 0.714,
+    "cipher_words": 7,
+    "holes": 2,
+    "cipher_markup": "⟦⟧",
+    "summary": "General Eguía has left for Mantua, from where he means to set out, and is paying some men by the day.",
+    "note": "Glossed at the time."
+   }
+  ],
+  "notes": "No reading_review: it is for the reviewer. No image in the repository; the scans are linked."
+ }
+}

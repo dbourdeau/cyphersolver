@@ -60,7 +60,8 @@ Polish, Estonian, Finnish, Italian, Croatian, Dutch, Spanish, Turkish (2863, 286
 
 - Roll 2947 ff. 233-302, 405-497 (Funktagebuch Nr. 56/89, from 26 Jun 1939) and ff. 557-634 plus roll 2948
   (Funktagebuch Nr. 45 Kurzwelle, 7-26 Sep 1939): more key days of four-letter traffic, not transcribed; the
-  ship's war diary (PG/48523-48526) not compared.
+  ship's war diary (PG/48523-48526) not compared. 29 Dec 2026: ff. 259-268, 404-411 and 494-497 are
+  transcribed by Bryce Adams (issues #4919, #4924 and #4908): targets/gryf1939, bda1939 and kreisel1939.
 - Roll 3414 ff. 46-48: FT 1843 and 1910 of 6 Mar 1938 (same key day as record 7), not transcribed.
 - Roll 3368 f. 449 (Caracas, 2 Dec 1938, HALOY ...): clear text not matched.
 - Roll 2865 ff. 888-890 ("Winnetou", 21 Mar 1940): clear draft not found.

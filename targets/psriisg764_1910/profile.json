@@ -1,0 +1,232 @@
+{
+ "schema_version": 1,
+ "target": "psriisg764_1910",
+ "title": "Letters of \"Karl\" to \"Jacques\", March-April 1910, in a fraction cipher: two partial keys and one word read in part (IISG, ARCH01038, inv. 764, images 9, 17, 27)",
+ "documents": [
+  {
+   "id": "iisg764-9",
+   "read": "not read",
+   "shelfmark": "Amsterdam, International Institute of Social History, Partija Socialistov-Revoljucionerov Archives, ARCH01038, inv. 764, image 9",
+   "date": "4 March 1910 (Bucharest)",
+   "year": 1910,
+   "country": "Romania",
+   "route": "\"Karl\" -> \"Jacques\"",
+   "language": "Russian",
+   "cleartext_in_document": "mostly clear",
+   "pages": 1,
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No plaintext in the document; the letter is clear around the seven groups.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 7,
+    "distinct": 7,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription-v009.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "IISG image, copied by a Claude agent; one transcription, one reader",
+    "image_quality": "fair",
+    "notes": "No person has checked the figures."
+   }
+  },
+  {
+   "id": "iisg764-17",
+   "read": "not applicable",
+   "shelfmark": "Amsterdam, International Institute of Social History, Partija Socialistov-Revoljucionerov Archives, ARCH01038, inv. 764, image 17",
+   "date": "March-April 1910",
+   "year": 1910,
+   "country": "Russia",
+   "route": "\"Karl\" -> \"Jacques\"",
+   "language": "Russian",
+   "cleartext_in_document": "interspersed",
+   "pages": 1,
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Address written in clear beside the 50 groups (a trading house, a street, a shop).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 50,
+    "distinct": 36,
+    "unit": "code groups",
+    "measured": true,
+    "file": "pairs-v017.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "IISG image, copied by a Claude agent; one transcription, one reader",
+    "image_quality": "poor",
+    "notes": "No person has checked the figures. Some groups are faint (3/1, 2/1, 3/8 of image 17)."
+   }
+  },
+  {
+   "id": "iisg764-27",
+   "read": "not applicable",
+   "shelfmark": "Amsterdam, International Institute of Social History, Partija Socialistov-Revoljucionerov Archives, ARCH01038, inv. 764, image 27",
+   "date": "March-April 1910",
+   "year": 1910,
+   "country": "Russia",
+   "route": "\"Karl\" -> \"Jacques\"",
+   "language": "Russian",
+   "cleartext_in_document": "interspersed",
+   "pages": 1,
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Letter-by-letter gloss under the 30 groups (паспорт; адвокат; Михаил Ив. Степанов).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 30,
+    "distinct": 23,
+    "unit": "code groups",
+    "measured": true,
+    "file": "pairs-v027.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "IISG image, copied by a Claude agent; one transcription, one reader",
+    "image_quality": "fair",
+    "notes": "No person has checked the figures."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Each letter is a fraction (numerator over denominator), with homophones. Probably a book or poem key (line over letter) as in the other psr folders; the key text is not found.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "line/letter fractions",
+   "separation": "spaces"
+  },
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "unknown",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Images 17 and 27 carry the plaintext, written by the correspondents at the time. Nothing else is known; the DECODE records were not opened.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout directed the work and chose what to publish. No person has compared the figures with the scans.",
+  "tools": [
+   "measure.py, build_key.py, test_siblings.py, stretch.py (this folder)"
+  ],
+  "models": [
+   "Claude agents (model versions not recorded)"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching",
+    "plaintext matching"
+   ],
+   "what": "Keys of images 17 and 27 rebuilt letter by letter from the clear words beside the groups; the table of image 17 applied to the seven groups of image 9.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Hashed criterion (version 2) applied once: 0.571 against a threshold of 0.85; the test failed. Not blind. 51 keys of the psr folders and ЕЛИЗАВЕТА tried on the two pairs: none fits.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "fail",
+   "notes": "Share of groups in the key 0.571 (4 of 7), against 0.85 required; control mean 0.080. Not blind: the word had been seen before the criterion was written."
+  },
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Two partial keys rebuilt from the plaintexts written beside the groups of images 17 and 27; the key text itself is not found.",
+  "key_evidence": "The table of image 17 gives ?а?по?т on image 9, and only паспорт of 1,913 seven-letter words fits; image 27 glosses the same writer as left without a passport. The test of the hashed criterion failed.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "none"
+  ],
+  "provenance": "project",
+  "fraction_read": 0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "image 9: 4 of 7 groups have a value in the table of image 17 (result-v009.txt); the other 3 letters are restored from the word, so the one enciphered word is a hole.",
+  "gaps": [
+   {
+    "item": "The key text of the cipher",
+    "blocker": "no-key-material",
+    "detail": "Probably a book or poem; not found. It would give the three restored letters of image 9 and the unknown groups of both tables."
+   },
+   {
+    "item": "Faint groups of image 17 (3/1, 2/1, 3/8) and the erased group",
+    "blocker": "illegible",
+    "detail": "3/1 was read after stretching the contrast; no second reader has looked at them."
+   },
+   {
+    "item": "Contradictions in the table of image 17 (3/3: и twice, к once; 5/3: и twice, й once)",
+    "blocker": "workable",
+    "detail": "The majority value is kept; the cause is not settled."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "iisg764-9",
+    "label": "Letter no. 3, Bucharest, 4 March 1910: one enciphered word before \"- нѣт\"",
+    "transcription": "transcription-v009.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "ru",
+    "state": "decoded, not read",
+    "cipher_markup": "**",
+    "read_share": 0,
+    "cipher_words": 1,
+    "holes": 1,
+    "summary": "Probably: the writer says there is no passport (3 of the 7 letters are restored); he stays until tomorrow and has 45 roubles left to spend."
+   }
+  ]
+ }
+}

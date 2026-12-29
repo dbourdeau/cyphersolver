@@ -7,6 +7,8 @@
 
 ---
 
+*Corrected 29 December 2026 on the Foli@ scans (issue #4913, Vincent Johansson; `NOTES.md`): the figures below are of 10 December. Now 868 cipher words, 751 witnessed (86.5%), 7 gutter cuts, pooled leave-one-letter-out 0.8500 (1,150 of 1,353).*
+
 ## 1. Structural Breakthrough
 
 The cipher used by the Cistercian agent **Père Michel Antoine Hacki** in his secret dispatches to Queen Christina during the Polish interregnum of 1668–1669 follows the Roman chancery design seen in Christina's other ciphers (compare H 258 t. 10 f. 261r):

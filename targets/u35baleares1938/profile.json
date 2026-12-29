@@ -115,7 +115,7 @@
    "Antigravity (Gemini)"
   ],
   "first_date": "2026-12-27",
-  "last_date": "2026-12-28"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -161,6 +161,18 @@
    ],
    "what": "Review: own simulator gives the same output. All 17,576 start positions by index of coincidence: FT 1132 VSZ first (0.0612, next 0.0487), FT 1140 QYB second (0.0529, first 0.0531).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "solver",
+   "technique": [
+    "key matching",
+    "exhaustive search",
+    "hill climbing",
+    "crib testing"
+   ],
+   "what": "The finder (issue #4533): FT 1910 (72-76 letters) and FT 0916 (52) with U 35's six plugs at every start and right ring; all 899 plugboards one plug away; free plugboard on III II I and on all 60 orders of wheels I to V; crib STECKERVERBINDUNG. Noise everywhere; on this length a free plugboard fits random text better than the true FT 1140. Not repeated in the review.",
+   "result": "failed"
   }
  ],
  "outcome": {

@@ -118,7 +118,8 @@ comma-separated cipher noted in leads 3980 and 3991 (Camerarius volumes, Munich)
 - R0002227 images 53 and 60-62: Spens letters of 23 Aug 1626 and later, clear.
 - R0002223 images 67-73: Thomas Roe, 1630, clear.
 - R0002227 images 261-262 and R0002230 image 9: columns of figures (accounts, muster lists), not cipher.
-- R0002221, R0002223, R0002226, R0002228, R0002230: no cipher seen.
+- R0002221, R0002223, R0002226, R0002228, R0002230: no cipher seen. **Corrected 29 Dec 2026:** R0002230 images 35-36 hold a French letter to Gustav II Adolf partly in
+  number cipher (issue #4055, and `research/sweep_2026-12-28_riksarkivet_varjehanda/`).
 - R0002222 (1133.07/27): not paged. The volume already has catalogue entries 5348, 5349, 5392, 5436 and 5437
   (Johan Casimir, 1631-32).
 

@@ -22,4 +22,11 @@ above, followed by two points of punctuation. Read `axc`: *ein-zu-lassen*, "einz
 Count: under protocol 2, 214 of 226 cipher words (94.7 %). With this re-check, 215 of 226 (95.1 %): No 74 126 of 129
 (97.7 %), No 5 to Batz 89 of 97 (91.8 %, unchanged). The letter to Batz stays read in part.
 
+**Later result, 28 December 2026 (issue #4791).** Two more agents, without the key, copied lines 6-8 of the page. The rule, hashed
+before, asked for the same signs in both copies and no doubt. They read `axc?` and `axi?`, both in doubt: the group stays a hole.
+A zoomed capture, read by an agent who knew both readings, gives `axc` by the shape but shows a small detached dot at the top
+right of the sign, which this note did not see. Rule 2 above asks for no dot, so the re-check of 27 December no longer holds and
+the figure 215 of 226 is withdrawn. A fourth blind copy, from smaller captures, has `axi`.
+None of these copies is in this folder.
+
 Also looked at, nothing changed: the sheet to Batz has `wn`, `wn`, `afn`, `avn` with two minims, as copied.

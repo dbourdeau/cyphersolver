@@ -10,4 +10,4 @@ Magnificent Lorenzo. The usual friend, at this hour as I receive [your letter], 
 
 ## Slip filed with it ("12 bis")
 
-After sealing the letter: the friend met me and said that news had come [..]. And so it must be provided for very quickly, so that you do not [..] [..]. Were it not that this man is poor, he would have come over to you. Do not forget [..] this other [thing] [..]: to take the very best care of Pisa as well.
+After sealing the letter: the friend met me and said that news had come [..]. And so it must be provided for very quickly, so that you do not make [..] of it. Were it not that this man is poor, he would have come over to you. Do not forget [..] this other [thing] [..]: to take the very best care of Pisa as well.

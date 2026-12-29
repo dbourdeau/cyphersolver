@@ -1,0 +1,204 @@
+{
+ "schema_version": 1,
+ "target": "calles1923dec20",
+ "title": "Plutarco Elías Calles, San Luis Potosí, to V. E. Góngora, cipher telegram on money for New Orleans, 20 December 1923 (FAPECFT MX CM_CFCE_0020_3064, pp. 13-14)",
+ "documents": [
+  {
+   "id": "MX_CM_CFCE_0020_3064_p13-14",
+   "read": "read",
+   "shelfmark": "El Colegio de México / FAPECFT, Archivo Plutarco Elías Calles, MX CM_CFCE_0020_3064, pp. 13-14",
+   "date": "20 December 1923",
+   "year": 1923,
+   "country": "Mexico",
+   "route": "San Luis Potosí -> Mexico City",
+   "places": {
+    "from": "San Luis Potosí",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 90,
+    "distinct": 18,
+    "unit": "letters",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://repositorio.colmex.mx/concern/archival_documents/cr56n485n",
+    "image_quality": "good",
+    "notes": "Transcribed from p. 13 and double-checked against the carbon copy on p. 14."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Reciprocal letter-pair substitution in 5-letter groups (18 distinct cipher letters, 11 reciprocal pairs).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 18,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau, 23 December 2026 (research/hunt_2026-12-23/mexico/held.json; catalogue entry 13052): recovered the key from the ciphertext and noted a draft reading. No printed reading is known; Roberto Narváez's book of 2019 and article of 2025 were not checked.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed the cryptanalysis and validation.",
+  "tools": [
+   "Python scripts (control.py, replay.py)"
+  ],
+  "models": [
+   "Gemini (Antigravity agent)"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Transcribed all 18 five-letter groups (90 letters) from Colmex scans pp. 13-14.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "crib",
+   "technique": [
+    "frequency analysis",
+    "key-structure hypothesis",
+    "manual reconstruction"
+   ],
+   "what": "Recovered all 11 reciprocal letter pairs from ciphertext-only pattern analysis.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Ran 5,000-trial key-permutation test (control.py) and mechanical replay (replay.py).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Reciprocal letter-pair substitution recovered from the 90-letter ciphertext alone.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "18 of 20 cipher words follow from key.tsv and the transcription; a word with a corrected or supplied letter counts as a hole.",
+  "verification": [
+   "matched control",
+   "statistical test",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry #13052",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "note": "Transcription, key recovery, reading, translation, replay and statistical control with Gemini.",
+    "date": "2026-12-28"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-23",
+    "source": "research/hunt_2026-12-23/mexico/held.json",
+    "note": "Recovered the key from the ciphertext and noted a draft reading."
+   }
+  ],
+  "gaps": [],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "MX_CM_CFCE_0020_3064_p13-14",
+    "label": "MX CM_CFCE_0020_3064 pp. 13-14, 20 December 1923",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.9,
+    "cipher_words": 20,
+    "holes": 2,
+    "cipher_markup": "⟦⟧",
+    "summary": "Plutarco Elías Calles asks Victorio E. Góngora to wire $11,000 to Mexican Consul Arturo M. Elías in New Orleans to cover the remaining balance on an arms purchase.",
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4679 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "All 90 letters on p. 13 were compared: no difference. 18 of 20 words follow from the key. Read by the rule for short texts (at most 2 holes)."
+    }
+   }
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "model": "Spanish 4-gram log-probability (lang/lexicons/es.json.gz)",
+   "file": "transcription.txt",
+   "tokens": 90,
+   "types": 18,
+   "tokens_per_type": 5.0,
+   "score": -11.587431,
+   "nulls": {
+    "key_permutation": {
+     "n": 5000,
+     "mean": -16.430591,
+     "sd": 0.453091,
+     "max": -14.191352,
+     "z": 10.69,
+     "p": 0.0002
+    }
+   },
+   "verdict": "pass",
+   "notes": "5,000-trial permutation test via control.py: real=-11.5874 vs null mean=-16.4306 (sd=0.4531, max=-14.1914), z=10.69, ge=0/5000, p=0.000200."
+  },
+  "first_break": false
+ }
+}

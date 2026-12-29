@@ -1,6 +1,6 @@
 # Caulaincourt to Napoleon, Congress of Châtillon, 1814: the undeciphered letter of 25 February (AN AF/IV/1676 no. 131) and its keyed siblings
 
-Status: attempted, open; key extended 13 Dec 2026 (`key_v2/`) and 26 Dec 2026 (`key_v3/`: 177 of 229 codes active, 361 of 440 firm groups of no. 131, 82.0%), both contributed; no. 131 still decoded, not read. Before: relabelled 7 Dec 2026 from "in progress": not being worked (partial key rebuilt from two contemporary decipherments in the same key; no. 131 not yet read; more siblings need the archive). Verified and corrected at integration on 12 Nov 2026: see "Integration check" below, which replaces several figures first given in this file.
+Status: in progress. No. 131 read in part since 29 Dec 2026 (`n131_2026-12-29/`, minimumnz, issue #4898): 240 of 305 words sure (0.787), 62 of its 465 groups valued from its own context, no digit checked against an image. Key extended before that on 13 Dec 2026 (`key_v2/`) and 26 Dec 2026 (`key_v3/`), both contributed. Before: relabelled 7 Dec 2026 from "in progress": not being worked (partial key rebuilt from two contemporary decipherments in the same key; no. 131 not yet read; more siblings need the archive). Verified and corrected at integration on 12 Nov 2026: see "Integration check" below, which replaces several figures first given in this file.
 
 Catalogue no. 534, archive request ar-240. Contributed by Jean-Loko (archive visit of 7 Nov 2026, photographs),
 with Claude Code (Claude Opus 5.5 and Sonnet 5.5) for the transcriptions and the key alignment.
@@ -17,7 +17,7 @@ images are not committed and are held by the contributor. The screen's moiré ma
 
 | no. | date | folios | what it is | state here |
 |---|---|---|---|---|
-| **131** | 25 Feb 1814 | 890-892 | Opening in clear (f. 890r), then 465 groups, clear closing and autograph signature. Inventory: *en grande partie chiffrée (et sans le déchiffrement)*. No decipherment on or with it. | **the target**; transcribed twice, not read |
+| **131** | 25 Feb 1814 | 890-892 | Opening in clear (f. 890r), then 465 groups, clear closing and autograph signature. Inventory: *en grande partie chiffrée (et sans le déchiffrement)*. No decipherment on or with it. | **the target**; transcribed twice, read in part (29 Dec 2026) |
 | 130 | 25 Feb 1814 | 884r-v (continues f. 885) | Cipher with the **contemporary decipherment written under each line**. The inventory does not say it is ciphered. | 273 groups transcribed with the interlinear text and word positions: an existing decipherment, incomplete (it breaks off at the foot of f. 884v) |
 | 170 | 6 Mar 1814 | 969-973 | Cipher, 1,346 groups, with a **pale pencil decipherment word by word under most lines** (not in the inventory). Report of Floret's visit with Metternich's letter. Clear closing, cipher postscript. | transcribed twice; glosses read in part |
 | 171 | 6 Mar 1814 | 974-976 | Contemporary decipherment of no. 170, complete through signature and postscript (949 words on 110 text lines; first given here as 970), headed *Déchiffrement*. | transcribed: an existing decipherment, not a reading made here |
@@ -64,8 +64,8 @@ no. 170), 264 = que (2 and 16), 669 = que (2 and 6), 744 = il (4 and 5), 84 = en
 the six examples first given here do not have this support: 800 (à in no. 130; its one gloss in no. 170 reads "ont")
 and 910 (lettre in no. 130; no gloss in no. 170) rest in no. 170 on the gloss-anchored alignment only. The first wording,
 "found independently by aligning no. 170 with no. 171", was too strong: without the glosses that alignment gives
-798 = attendre, 800 = ce, 910 = que. No. 131, written the same day as no. 130, is presumed to be in the same key; the
-trial decode does not contradict that and does not prove it.
+798 = attendre, 800 = ce, 910 = que. No. 131, written the same day as no. 130, was first presumed to be in the same key; the
+trial decode neither contradicted nor proved it. The reading of 29 Dec 2026 bears it out.
 
 ## Transcriptions (`transcriptions/`)
 
@@ -253,6 +253,18 @@ the frozen v2 (left as it is) and writes `key_v3.tsv` and `n131_decode_v3.txt`: 
 - The contributor also doubts 621 (*iat*) and 415 (*on/ont*). Both keep their v2 value until a photograph is checked.
 - Longer pieces now build ("ce matin", "on se porte", "l'armée autrichienne"), but no whole sentence does.
 
+## No. 131 read in part (29 Dec 2026, contributed)
+
+minimumnz, with Claude (issue #4898, CC BY 4.0), aligned nos. 170 and 130 with their decipherments by hand, one group at a time, corrected some twenty values of key v3, and read no. 131 in sentences with gaps. Files and checks: `n131_2026-12-29/README.md`. 240 of 305 words are sure (0.787).
+
+What it says: the allied envoys seem to believe that an army, probably theirs, is to halt; baggage and artillery on the Dijon road were ordered back and passed through the town towards Langres; a man sent to Langres reports infantry and a regiment of cuirassiers moving on Chaumont, redoubts [?being built] round the town, and that the Emperor of Austria was expected there.
+
+This replaces the statement in the older sections that nothing of no. 131 is read. Three limits: every number rests on Jean-Loko's phone photographs, which nobody else has seen; 62 groups take their value from no. 131 alone (988 *cha*, 28 *u* and 555 *nt* make Chaumont four times); and about twenty values disagree with a place in nos. 130 or 170 (the contributor lists them in the issue). No. 132, the continuation, is the best test.
+
+## English translations of nos. 130 and 171 (28 Dec 2026)
+
+`translations/n130_en.md` and `translations/n171_en.md`: AI translations (Claude) of the two decipherments of the time. The first also gives the French of no. 130 run together; it breaks off at the foot of f. 884v. No. 130 has a reading review, grade B, by an AI agent. No person has checked the French or the English.
+
 ## FranceArchives inventory of plaquette 4/III, read 13 Dec 2026
 
 The page (https://francearchives.gouv.fr/facomponent/e569b2a3fc98fb7877fd81b7baa734e5dffb3e3b) opens in a browser
@@ -266,7 +278,8 @@ decipherment named. No images are offered online.
 
 ## Remaining gaps
 
-- No. 131, the whole cipher (465 groups) - blocker: needs-physical-access; key v3 gives 82.0% of the firm groups an active value but builds no sentence; 46 codes occur only in no. 131; more decipherments in the same key are in the same carton (see Escalation; no. 132 and 128-129 first)
+- No. 131, 65 of 305 words (32 open groups, 32 guesses, two supplied letters) - blocker: needs-physical-access; the values wanted are in decipherments of the same carton (see Escalation; no. 132 and 128-129 first)
+- No. 131, the 62 values taken from its own context - blocker: needs-physical-access; to be tested on no. 132 or on the pairs 128-129 and 136-137
 - The photographs: every transcription here (nos. 130, 131, 170, 171) is unverified - blocker: needs-physical-access; no image exists outside the contributor's phone (48 photographs of the microfilm reader screen, not committed; the AN record has no public images). To do: ask the contributor for the photographs, or for reader exports at the next visit, so that at least a sample of groups can be checked (not yet asked)
 - The no. 131 consensus does not rebuild from the committed files - blocker: needs-physical-access; the cipher-only extracts it was made from are with the contributor, not in the pull request; the 465 groups were confirmed by an independent count
 - No. 172 (6 Mar 1814) - blocker: needs-physical-access; not photographed, starts at f. 977; Fain no. 29 is a candidate for its plaintext

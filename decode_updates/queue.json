@@ -1,6 +1,31 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE. Brice Dudout agreed on 23 Dec 2026 (issue #3450) that his own transcriptions, keys and readings may go (no images; not geheimschrift1932; breves1610 waits for George Lasry). In shared folders a HOLD that names other people stays until they agree too.",
  "targets": {
+  "gretlpostcard1905": {"skip": "No DECODE record is named in the notes; the stored lists of DECODE records were searched on 27 Dec 2026, no record; the live site was not searched. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #4925).", "writeup": "https://cyphersolver.com/gretlpostcard1905.html"},
+  "liesepostcard1905": {"skip": "No DECODE record is named in the notes; the stored lists of DECODE records were searched on 27 Dec 2026, no record; the live site was not searched. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #4925).", "writeup": "https://cyphersolver.com/liesepostcard1905.html"},
+  "js61verse1849": {"skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (Andrew Beling, PR #4922).", "writeup": "https://cyphersolver.com/js61verse1849.html"},
+  "lbs526rune1781": {"skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (Andrew Beling, PR #4922).", "writeup": "https://cyphersolver.com/js61verse1849.html"},
+  "ib25sign1850": {"skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (Andrew Beling, PR #4922).", "writeup": "https://cyphersolver.com/js61verse1849.html"},
+  "briceno1645": {"skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (Carlos Ortega, issue #4892)."},
+  "ceballos1876": {"skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (Lance Skarada, issue #4620)."},
+  "naples1486": {"skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (Bryce Adams, issue #4891)."},
+  "zubaran1914": {"skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #4752)."},
+  "chicherin1920no7424": {"skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (Bryce Adams, issue #4804)."},
+  "chicherin1920no9416": {"skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (Bryce Adams, issue #4810)."},
+  "kopp1920no594": {"skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (Bryce Adams, issue #4807)."},
+  "kopp1920no688": {"skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (Bryce Adams, issue #4806)."},
+  "kopp1920no751": {"skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (Bryce Adams, issues #4645 and #4813)."},
+  "kopp1920no764": {"skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (Bryce Adams, issues #3670, #4812 and #4814)."},
+  "kopp1921no928": {"skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (Bryce Adams, issue #4808)."},
+  "kopp1921no937": {"skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (Bryce Adams, issue #4809)."},
+  "condey1876": {"skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (agp1p7, PR #4670)."},
+  "benites1876": {"skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (agp1p7, PR #4691)."},
+  "tolentino1876": {"skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (agp1p7, PR #4692)."},
+  "fuero1876sep": {"skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (agp1p7, PR #4723)."},
+  "olvera1876": {"skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (agp1p7, PR #4724)."},
+  "har1946": {"skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (PR #4711)."},
+  "zhubry1945": {"skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (PR #4715)."},
+  "register_ivan1946": {"skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (PR #4726)."},
   "chieze1676_1678": {"skip": "No DECODE record: the public search for Chieze, Chièze and Chiese found none (26 Dec 2026); nothing to correct. If proposed as a new record: Sébastien de Chièze (Madrid) to Gaspar Fagel, twelve French letters with passages in figures, 20 May 1676 - 8 Oct 1678, Nationaal Archief 3.01.18 inv. 388 (21 scans); numerical homophonic cipher with three-digit codes, the 1676 key of the Dutch envoys in Madrid (targets/heemskerck1676/key.tsv) applied unchanged; decipherments of the time over nearly every group; transcription targets/chieze1676_1678/transcription.txt, reading reading_fr.md (1,200 of 1,204 cipher words), codes codes.tsv.", "writeup": "https://cyphersolver.com/chieze1676_1678.html"},
   "roncho1546": {"skip": "No DECODE record for SLUB Dresden Mscr.Dresd.App.1599 in the local dumps (no SLUB manuscript record at all). If proposed as a new record: Latin alchemical treatise signed Jo. Jacobus de Roncho, 3 April 1546, later copy, ff. 135r-159r; four cipher passages (ff. 144v, 151r, 154r, 154v), 38 words, five-letter exchange a/p e/q i/r o/s u/t; key and decipherment of three passages in glosses in the volume; reading targets/roncho1546/reading_la.md (37 of 38 words); images Public Domain Mark on digital.slub-dresden.de/id494040572.", "writeup": "https://cyphersolver.com/roncho1546.html"},
   "garciavigil1924": {
@@ -353,6 +378,134 @@
    "skip": "No DECODE record is named in the notes; DECODE was not searched. HOLD: do not send until the contributor agrees (Andrew Beling, PR #4423).",
    "writeup": "https://cyphersolver.com/pesqueira1920.html"
   },
+  "larranaga1869": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4721).",
+   "writeup": "https://cyphersolver.com/larranaga1869.html"
+  },
+  "monroy1869": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4659).",
+   "writeup": "https://cyphersolver.com/larranaga1869.html"
+  },
+  "rocha1871apr": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4668).",
+   "writeup": "https://cyphersolver.com/rocha1871.html"
+  },
+  "rocha1871jun": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4669).",
+   "writeup": "https://cyphersolver.com/rocha1871.html"
+  },
+  "cueto1876": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4687).",
+   "writeup": "https://cyphersolver.com/cueto1876.html"
+  },
+  "hernandez1871": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4707).",
+   "writeup": "https://cyphersolver.com/hernandez1871.html"
+  },
+  "zenea1871": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4660).",
+   "writeup": "https://cyphersolver.com/zenea1871.html"
+  },
+  "cabanas1869": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4661).",
+   "writeup": "https://cyphersolver.com/cabanas1869.html"
+  },
+  "revueltas1876": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4686).",
+   "writeup": "https://cyphersolver.com/revueltas1876.html"
+  },
+  "escobedo1869div3": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4714).",
+   "writeup": "https://cyphersolver.com/escobedo1869div3.html"
+  },
+  "palacios1876": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4722).",
+   "writeup": "https://cyphersolver.com/palacios1876.html"
+  },
+  "ramirez1876": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #4766).",
+   "writeup": "https://cyphersolver.com/ramirez1876.html"
+  },
+  "hooper1882": {
+   "skip": "No DECODE record is named in the notes. The transcription is by Vincent Johansson (issue #4775, MIT licence)."
+  },
+  "cannon1883": {
+   "skip": "No DECODE record is named in the notes. The transcription is by Vincent Johansson (issue #4776, MIT licence)."
+  },
+  "cannon1885": {
+   "skip": "No DECODE record is named in the notes. The transcription is by Vincent Johansson (issue #4777, MIT licence)."
+  },
+  "corona1871jul": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4667)."
+  },
+  "escobedo1876apr": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4671)."
+  },
+  "neri1871": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4690)."
+  },
+  "paz1869": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4689)."
+  },
+  "portugal1876": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4709)."
+  },
+  "martinez1876": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4708)."
+  },
+  "obregon1914no65": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4736; Tarruck Wheeler, issue #4745).",
+   "writeup": "https://cyphersolver.com/obregon1914no65.html"
+  },
+  "carranza1914dec": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4705).",
+   "writeup": "https://cyphersolver.com/carranza1914dec.html"
+  },
+  "pesqueira1914": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4699).",
+   "writeup": "https://cyphersolver.com/pesqueira1914.html"
+  },
+  "lopezmanzano1916": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributors agree (Feng-Yi (Hamilton) Wang, PR #4703; Tarruck Wheeler, issue #4746).",
+   "writeup": "https://cyphersolver.com/lopezmanzano1916.html"
+  },
+  "perezromero1918_once": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4742).",
+   "writeup": "https://cyphersolver.com/perezromero1918_once.html"
+  },
+  "reyes1911": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4741).",
+   "writeup": "https://cyphersolver.com/reyes1911.html"
+  },
+  "carrillo1869": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4734).",
+   "writeup": "https://cyphersolver.com/carrillo1869.html"
+  },
+  "ohiggins1823": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4657).",
+   "writeup": "https://cyphersolver.com/ohiggins1823.html"
+  },
+  "perez1920": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4717).",
+   "writeup": "https://cyphersolver.com/guerrero1920.html"
+  },
+  "rubio1920": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #4683; Feng-Yi (Hamilton) Wang, PR #4725).",
+   "writeup": "https://cyphersolver.com/guerrero1920.html"
+  },
+  "noriega1920": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4727; Tarruck Wheeler, issue #4729).",
+   "writeup": "https://cyphersolver.com/guerrero1920.html"
+  },
+  "gonzalez1916_mariscal": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4650)."
+  },
+  "barragan1920_estrada": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4651)."
+  },
+  "escobedo1880palacios": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4706; Joshua Farrow, issue #4139)."
+  },
   "canales1879": {
    "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributors agree (Pablo Martínez Bernal, issue #3534; tox5tox5, issue #4428, the telegram of 1882).",
    "writeup": "https://cyphersolver.com/canales1879.html"
@@ -503,6 +656,110 @@
    "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Craig Vander Galien, PR #4616).",
    "writeup": "https://cyphersolver.com/kopp1920no717.html"
   },
+  "marlborough1703": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4648).",
+   "writeup": "https://cyphersolver.com/marlborough1703.html"
+  },
+  "gerbier1653": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4666).",
+   "writeup": "https://cyphersolver.com/gerbier1653.html"
+  },
+  "kuk_fedun_1950": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4694).",
+   "writeup": "https://cyphersolver.com/upa1945.html"
+  },
+  "sambir_prop_1948": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4710).",
+   "writeup": "https://cyphersolver.com/upa1945.html"
+  },
+  "stanislaviv1945_154": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4665).",
+   "writeup": "https://cyphersolver.com/upa1945.html"
+  },
+  "halaida1945": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4673).",
+   "writeup": "https://cyphersolver.com/upa1945.html"
+  },
+  "matsevko1948": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4702).",
+   "writeup": "https://cyphersolver.com/upa1945.html"
+  },
+  "bercsenyi1711": {
+   "skip": "No DECODE record is named in the notes; DECODE was searched only in the lists stored here (catalogue vetting, 27 Dec 2026).",
+   "writeup": "https://cyphersolver.com/bercsenyi1711.html"
+  },
+  "spartak1920": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Lance Skarada, issue #4758).",
+   "writeup": "https://cyphersolver.com/spartak1920.html"
+  },
+  "maurice1618": {
+   "skip": "No DECODE record is named in the notes; the stored lists were searched on 27 Dec 2026. MIT-licensed transcription by Vincent Johansson, issue #4767, who agreed to sending on #3041.",
+   "writeup": "https://cyphersolver.com/maurice1618.html"
+  },
+  "montereul1646": {
+   "skip": "No DECODE record is named in the notes; the stored lists were searched on 27 Dec 2026. MIT-licensed transcription by Vincent Johansson, issue #4768, who agreed to sending on #3041.",
+   "writeup": "https://cyphersolver.com/montereul1646.html"
+  },
+  "vogelsangh1659": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4649, for that copy; the copy of PR #4732 is Brice Dudout’s own)."
+  },
+  "vogelsangh1659jun": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched."
+  },
+  "jamesvi1603": {
+   "skip": "No DECODE record is named in the notes. The transcription is Brice Dudout’s own work."
+  },
+  "scotlords1587": {
+   "skip": "No DECODE record is named in the notes. The transcription is Brice Dudout’s own work."
+  },
+  "orgesch1921": {
+   "skip": "No DECODE record is named in the notes. MIT-licensed transcription by Vincent Johansson, issue #4774, who agreed to sending on #3041."
+  },
+  "chernyavsky1919": {
+   "skip": "No DECODE record is named in the notes. The transcription by Vincent Johansson is MIT-licensed (issue #4773). HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #4778, for that copy)."
+  },
+  "moeringh1684": {
+   "skip": "No DECODE record is named in the notes. MIT-licensed transcription by Vincent Johansson, issue #4770, who agreed to sending on #3041."
+  },
+  "wijngaerden1672": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched."
+  },
+  "alcanices1580": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Carlos Ortega, issue #4779; CC BY 4.0)."
+  },
+  "armanni1642": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4712)."
+  },
+  "lemko_rolls_1946": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4720)."
+  },
+  "asseca1828": {
+   "skip": "In progress (28 Dec 2026): no DECODE record is named in the notes. The transcription is Brice Dudout’s own work."
+  },
+  "gronsvelt1754": {
+   "skip": "In progress (28 Dec 2026): partial key for a text already in clear; DECODE was not searched. The transcription is Brice Dudout’s own work."
+  },
+  "more1920": {
+   "skip": "In progress (28 Dec 2026): no DECODE record is named in the notes. MIT-licensed transcription by Vincent Johansson, issue #4771."
+  },
+  "sobieski1684": {
+   "skip": "In progress (28 Dec 2026): no DECODE record is named in the notes. MIT-licensed transcription by Vincent Johansson, issue #4769."
+  },
+  "snaryad1921": {
+   "skip": "In progress (28 Dec 2026): no DECODE record is named in the notes. MIT-licensed transcription by Vincent Johansson, issue #4772."
+  },
+  "fdu1939": {
+   "skip": "In progress (28 Dec 2026): Enigma message; no DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Bryce Adams, issue #4655; CC BY 4.0). The second transcription of the later messages is Brice Dudout’s own work, and Brice Dudout has agreed to DECODE use (issue #3450)."
+  },
+  "oun_obituaries1945": {
+   "skip": "In progress (28 Dec 2026): no DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4716)."
+  },
+  "oun_sb_reports1947": {
+   "skip": "In progress (28 Dec 2026): no DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4713)."
+  },
+  "upa_kholodnoiartsi1946": {
+   "skip": "In progress (28 Dec 2026): no DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4730)."
+  },
   "aftonbladet1873": {
    "skip": "No DECODE record is named in the notes; no live DECODE search is recorded there. HOLD: do not send until the contributor agrees (Luca Di Santo, issue #3491).",
    "writeup": "https://cyphersolver.com/aftonbladet1873.html"
@@ -534,6 +791,10 @@
    "writeup": "https://cyphersolver.com/ferreiragil1916.html",
    "skip": "No DECODE record found (catalogue vetting, December 2026).",
    "hold": "Do not send until the contributors agree (joaocpst-code, issue #3470, CC BY 4.0; tonyhdigital-hub, issue #3475)."
+  },
+  "figaro1879n5225": {
+   "skip": "Not a DECODE record: newspaper notices. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #4799).",
+   "writeup": "https://cyphersolver.com/figaro1879n5225.html"
   },
   "figaro1890z": {
    "writeup": "https://cyphersolver.com/figaro1890z.html",
@@ -3025,7 +3286,7 @@
     "R982": {
      "decode_status": "Non-decrypted",
      "proposed": "Decrypted",
-     "note": "All 20 letters read in gist (70-94% per letter).",
+     "note": "Read in part: 343 words read, 15 holes, after a second re-read of 28 Dec 2026 by Brice Dudout (PR #4801); text in targets/ronquillo1676/read/R982_v2.md. No person has checked it.",
      "reading": [
       {
        "file": "targets/ronquillo1676/read/R982.txt"
@@ -3047,7 +3308,7 @@
     "R984": {
      "decode_status": "Non-decrypted",
      "proposed": "Decrypted",
-     "note": "All 20 letters read in gist (70-94% per letter).",
+     "note": "504 words read, 15 holes, after a second re-read of 28 Dec 2026 by Brice Dudout (PR #4801); text in targets/ronquillo1676/read/R984_v2.md. No person has checked it.",
      "reading": [
       {
        "file": "targets/ronquillo1676/read/R984.txt"
@@ -9176,7 +9437,7 @@
    }
   },
   "haga1635": {
-   "skip": "No DECODE record for these letters is named in the notes; the key is R2118. HOLD: do not send until the contributor agrees (Andrew Beling, PR #4220).",
+   "skip": "No DECODE record for these letters is named in the notes; the key is R2118. HOLD: do not send until the contributor agrees (Andrew Beling, PR #4220; for the leaf of 1632, minimumnz, issue #4929).",
    "writeup": "https://cyphersolver.com/haga1635.html"
   },
   "hereditary1796": {
@@ -9855,6 +10116,181 @@
   },
   "mierteran1879b": {
    "skip": "No DECODE record is named in the notes; DECODE was not searched for these texts. HOLD: do not send until the contributor agrees (Brice Dudout, PR #4639)."
+  },
+  "gonzalez1919_sonora": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #4737).",
+   "writeup": "https://cyphersolver.com/gonzalez1919_states.html"
+  },
+  "gonzalez1919_veracruz": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #4738).",
+   "writeup": "https://cyphersolver.com/gonzalez1919_states.html"
+  },
+  "gonzalez1919_durango": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #4739).",
+   "writeup": "https://cyphersolver.com/gonzalez1919_states.html"
+  },
+  "gonzalez1919_tabasco": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #4751).",
+   "writeup": "https://cyphersolver.com/gonzalez1919_states.html"
+  },
+  "escobar1929no225": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4684).",
+   "writeup": "https://cyphersolver.com/guerra1932.html"
+  },
+  "escobar1929no287": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4681).",
+   "writeup": "https://cyphersolver.com/guerra1932.html"
+  },
+  "martinezruiz1932": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4696).",
+   "writeup": "https://cyphersolver.com/guerra1932.html"
+  },
+  "quiroga1932": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4698).",
+   "writeup": "https://cyphersolver.com/guerra1932.html"
+  },
+  "vilchis1932": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4697).",
+   "writeup": "https://cyphersolver.com/guerra1932.html"
+  },
+  "aguirre1915": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Lance Skarada, issue #4756)."
+  },
+  "barragan1918": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4672)."
+  },
+  "batopilas1911": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #4753)."
+  },
+  "beltran1915apr19": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4676)."
+  },
+  "beltran1915aug12": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4677)."
+  },
+  "berlanga1920": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #4762)."
+  },
+  "calles1923dec20": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4679)."
+  },
+  "chavez1914": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4695)."
+  },
+  "corona1914": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #4761)."
+  },
+  "dieguez1919": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4652)."
+  },
+  "durazo1920": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4740)."
+  },
+  "elias1915nov18": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4678)."
+  },
+  "garcia1915": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4656)."
+  },
+  "gomez1920": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4653)."
+  },
+  "gonzalez1917_mariel": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4728)."
+  },
+  "hernandez1910": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4658)."
+  },
+  "hernandez1914": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #4763)."
+  },
+  "hernandez1916_alfa": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4718)."
+  },
+  "leon1917": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4663)."
+  },
+  "martinez1913": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4731)."
+  },
+  "martinez1917_no673": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4654)."
+  },
+  "martinez1917_no726": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4664)."
+  },
+  "murguia1917_ceniceros": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4700)."
+  },
+  "murguia1917_gonzalez": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4662)."
+  },
+  "obregon1916_cabrera": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #4760)."
+  },
+  "obregon1923k564": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4685)."
+  },
+  "olivera1920": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4674)."
+  },
+  "pereyra1913": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4675)."
+  },
+  "ruiz1916": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4733)."
+  },
+  "villasenor1917": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4719, and Tarruck Wheeler, issue #4744)."
+  },
+  "novoa1918_undecima": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #4747)."
+  },
+  "delaware95recipes": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #4781).",
+   "writeup": "https://cyphersolver.com/delaware95recipes.html"
+  },
+  "martinez1918": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Bernardo Montalvo, PR #4803).",
+   "writeup": "https://cyphersolver.com/martinez1918.html"
+  },
+  "martinez1918b": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Bernardo Montalvo, PR #4803).",
+   "writeup": "https://cyphersolver.com/martinez1918.html"
+  },
+  "martinez1918c": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Bernardo Montalvo, PR #4803).",
+   "writeup": "https://cyphersolver.com/martinez1918.html"
+  },
+  "guadalajara1886": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched for these texts. HOLD: do not send until the contributor agrees (tox5tox5, issue #4783)."
+  },
+  "cardenas1650": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched for these texts. HOLD: do not send until the contributor agrees (Carlos Ortega (coforfe), issue #4794)."
+  },
+  "amaya1922": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched by query for these letters. Brice Dudout has agreed to DECODE use of this work (issue #3450)."
+  },
+  "columbus1916": {
+   "skip": "In progress (28 Dec 2026), read in part: no DECODE record is named in the notes; DECODE was not searched for these texts. Brice Dudout has agreed to DECODE use of this work (issue #3450)."
+  },
+  "bne7954": {
+   "skip": "In progress (28 Dec 2026), key only, not read: no DECODE record is named in the notes; DECODE was not searched for these texts. Brice Dudout has agreed to DECODE use of this work (issue #3450)."
+  },
+  "psriisg764_1910": {
+   "skip": "In progress (28 Dec 2026), key only, not read: no DECODE record is named for IISG ARCH01038 inv. 764; the DECODE records were not opened. Brice Dudout has agreed to DECODE use of this work (issue #3450)."
+  },
+  "yanxishan": {
+   "skip": "Attempted, open (28 Dec 2026), key only, not read: a search of the DECODE metadata on 28 Dec 2026 found no record for these telegrams. Brice Dudout has agreed to DECODE use of this work (issue #3450)."
+  },
+  "moermann1731": {
+   "skip": "In progress (28 Dec 2026), read in part: no DECODE record is named for BayHStA, Gesandtschaft Wien 196/1; DECODE was not consulted for this volume. Brice Dudout has agreed to DECODE use of this work (issue #3450)."
+  },
+  "moermann1733": {
+   "skip": "In progress (28 Dec 2026), read in part: the public DECODE list was searched in part on 28 Dec 2026 and showed no record for this legation. Brice Dudout has agreed to DECODE use of this work (issue #3450)."
+  },
+  "leticia1932_clave1": {
+   "skip": "In progress (28 Dec 2026), read in part, 235 of 246 cipher words: no DECODE record is named in the notes; DECODE was not searched for these texts. Brice Dudout has agreed to DECODE use of this work (issue #3450)."
   },
   "paias1927": {
    "skip": "No DECODE record is named in the notes (none in the local DECODE dump, 21 Dec 2026). HOLD: do not send until the contributor agrees (Lance Skarada, issue #4285).",
@@ -18250,7 +18686,7 @@
    "skip": "Not on DECODE: the Biblioteca Estense Autografoteca Campori letter has no DECODE record; key, transcription and reading are in targets/guastalla1717/ (CC BY 4.0, Prabal Gupta)."
   },
   "carranza1915": {
-   "skip": "Not on DECODE: CEHM-Carso Fondo CDLXXX (Miscelánea de documentos sobre Venustiano Carranza) has no DECODE records; keys, transcription and reading are in targets/carranza1915/ (CC BY 4.0, Prabal Gupta)."
+   "skip": "Not on DECODE: CEHM-Carso Fondo CDLXXX (Miscelánea de documentos sobre Venustiano Carranza) has no DECODE records; keys, transcription and reading are in targets/carranza1915/ (CC BY 4.0, Prabal Gupta). HOLD: do not send Denegri’s cable of 15 May 1915 until the contributor agrees (Bernardo Montalvo, PR #4802)."
   },
   "hernandez1911": {
    "skip": "Not on DECODE: CEHM-Carso Fondo CMXV has no DECODE records; key, transcription and reading are in targets/hernandez1911/ (William Echols)."
@@ -22081,6 +22517,10 @@
     }
    ]
   },
+  "figaro1892geo": {
+   "skip": "Not a DECODE record: newspaper notices. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #4792).",
+   "writeup": "https://cyphersolver.com/figaro1892geo.html"
+  },
   "figaro1893rmay": {
    "skip": "Not a DECODE record: Le Figaro notices from Müller's archive and the catalogue (items 6000-6004); no DECODE record to correct."
   },
@@ -22792,7 +23232,7 @@
    "writeup": "https://cyphersolver.com/lapalma1703.html"
   },
   "lotti1485": {
-   "skip": "Not a DECODE record: ASF, Mediceo avanti il Principato, filza LII, no. 11 and slip (catalogue 2558, no decode_ids); DECODE searches for Loisius and Mediceo avanti returned 0 records (13 Nov and 18 Dec 2026, PRIOR_ART.md), so there is nothing to correct. If it is proposed as a new record: the transcription, key and reading are in targets/lotti1485 and docs/lotti1485.html, with the sister letters no. 12 (clear repeat) and no. 13 (glossed). Hold: William L. L. Williams V has not yet agreed to DECODE use of the transcription and reading; nothing is sent until he does."
+   "skip": "Not a DECODE record: ASF, Mediceo avanti il Principato, filza LII, no. 11 and slip (catalogue 2558, no decode_ids); DECODE searches for Loisius and Mediceo avanti returned 0 records (13 Nov and 18 Dec 2026, PRIOR_ART.md), so there is nothing to correct. If it is proposed as a new record: the transcription, key and reading are in targets/lotti1485 and docs/lotti1485.html, with the sister letters no. 12 (clear repeat) and no. 13 (glossed). Hold: William L. L. Williams V has not yet agreed to DECODE use of the transcription and reading; nothing is sent until the contributor agrees. HOLD also for the two key values of 28 Dec 2026 and the five letters to Michelozzi (Tarruck Wheeler, issue #4782)."
   },
   "lockhart1658": {
    "skip": "Not a DECODE record: the extract is known from the Calendar of State Papers, Domestic 1657-8, p. 352 (The National Archives SP 18/180; catalogue 10725, no decode_ids); the catalogue vetting of 13 Dec 2026 found no DECODE match by date or figures (R4880 names Thurloe but not this extract), so there is nothing to correct. The transcription, values and reading are in targets/lockhart1658 and docs/lockhart1658.html. Hold: William L. L. Williams V has not yet agreed to DECODE use of the reading; nothing is sent until he does."

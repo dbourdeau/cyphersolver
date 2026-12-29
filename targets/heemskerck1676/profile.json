@@ -329,17 +329,17 @@
    },
    {
     "doc": "1676-04-06",
-    "reading_review": {"grade": "A", "by": "PR review of #3293 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read the Spanish as sentences with its English: connected throughout, eight corrected words marked, all settled by the clear copy of the time. Image not opened in this review."},
+    "reading_review": {"grade": "A", "by": "PR review of #3293 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read the Spanish as sentences with its English: connected throughout, eight corrected words marked, all settled by the clear copy of the time. Image not opened in this review. Since 29 December 2026 seven words are marked (PR #4879)."},
     "transcription": "1676-04-06/transcription.txt",
     "decryption": "1676-04-06/decryption.txt",
     "reading": "1676-04-06/reading_es.md",
     "translation": "1676-04-06/translation_en.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.926,
+    "read_share": 0.9352,
     "cipher_words": 108,
-    "holes": 8,
-    "note": "Cipher words are the 108 groups of numbers between stops. The eight holes are copying slips, one code outside the key and two disputed numbers; the clear copy of 1676 settles all eight. No person has read it against the image.",
+    "holes": 7,
+    "note": "Cipher words are the 108 groups of numbers between stops. The seven holes are copying slips and two disputed numbers; the clear copy of 1676 settles all seven. 76 = z (hazar) comes from a glossed word in targets/chieze1676_1678. No person has read it against the image.",
     "summary": "Chièze tells the King that the 40,000 florins a month cover only the bread wagons and that the States cannot carry more; there is little hope of the army of 22,000 men, since Villahermosa asks for eight regiments, and without prompt help affairs will fall into an inextricable perplexity."
    },
    {
@@ -353,7 +353,7 @@
    },
    {
     "doc": "1677-05-05",
-    "reading_review": {"grade": "A", "by": "PR review of #3766 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Read the French as sentences with its English: connected, three code words and one slip apart (54 of 58 words by the key). First cipher line compared with the scan of inv. 3965: agrees."},
+    "reading_review": {"grade": "A", "by": "PR review of #3766 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Read the French as sentences with its English: connected, three code words and one slip apart (54 of 58 words by the key). First cipher line compared with the scan of inv. 3965: agrees. Since 29 December 2026 56 of 58, with 135 and 186 from glosses in other letters (PR #4879)."},
     "label": "Extract of Chièze's letter, Madrid, 5 May 1677",
     "transcription": "1677-05-05/transcription.txt",
     "decryption": "1677-05-05/decryption.txt",
@@ -361,12 +361,12 @@
     "translation": "1677-05-05/translation_en.md",
     "contemporary": "1677-05-05/clear_copies.txt",
     "language": "fr",
-    "state": "read in part",
-    "read_share": 0.931,
+    "state": "read",
+    "read_share": 0.9655,
     "cipher_words": 58,
-    "holes": 4,
+    "holes": 2,
     "cipher_markup": "⟦⟧",
-    "note": "The four holes are three code words known only from the clear copies of 1677 and one slip of the clerk. With the clear copies 57 of 58 words are read (98.3%) and the whole sense is known. No person has read it against the image.",
+    "note": "The two holes are 227 (Italie), known only from the clear copies of 1677, and one slip of the clerk. 186 and 135 are glossed in other letters of Chièze (targets/chieze1676_1678). With the clear copies 57 of 58 words are read (98.3%) and the whole sense is known. No person has read it against the image.",
     "summary": "Chièze reports a rumour that Don Juan means to make peace with France: Spain would give up the Low Countries in return for Roussillon, Messina and Pinerolo with a few valleys on the way to Italy."
    }
   ],
@@ -434,6 +434,12 @@
     "role": "transcription",
     "date": "2026-12-25",
     "note": "Andrew Beling, with AI agents: Chièze's extract of 5 May 1677 located, transcribed and decoded with Brice Dudout's key, clear copies found, three code words added; not a first reading."
+   },
+   {
+    "who": "nithinnagarajan",
+    "role": "key or decipherment used",
+    "date": "2026-12-26",
+    "note": "targets/chieze1676_1678: period glosses for 186 (Don Juan), 135 (Pays Bas) and 76 (z) in other letters of Chièze, used here to close three words."
    }
   ],
   "notes": "No first reading is claimed: all four texts were already in clear in the States General archive. This folder adds the key and the transcriptions."

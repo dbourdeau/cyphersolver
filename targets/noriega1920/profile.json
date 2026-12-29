@@ -1,0 +1,206 @@
+{
+ "schema_version": 1,
+ "target": "noriega1920",
+ "title": "Col. Luis Noriega C., Tlapa, to General Fortunato Maycotte, part-cipher telegram no. 264, 14 April 1920",
+ "documents": [
+  {
+   "id": "t1",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/134, PDF p. 43-44",
+   "date": "14 April 1920",
+   "year": 1920,
+   "country": "Mexico",
+   "route": "Tlapa, Guerrero -> Ciudad Bravos (Chilpancingo), Guerrero",
+   "places": {
+    "from": "Tlapa, Guerrero",
+    "to": "Ciudad Bravos (Chilpancingo), Guerrero"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 149,
+    "distinct": 39,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_134.pdf#page=43",
+    "image_quality": "fair",
+    "notes": "Handwritten two-sheet received telegram, 149 two-digit tokens across 9 runs; all 6 figures differing from research/sweep_2026-12-27_ahsedena_4815/transcriptions.txt and issue #4729 re-verified on zoomed crops of PDF pp. 43-44 (52->22, 71->41, 98->28, 65->85 twice, 85->89)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-digit homophonic substitution using 39 distinct codes in a 3-row alphabetical table (first digits 1/5/9 = a..j, 2/6/8 = k..t, 4/7 = u..z; second digit = column 1..9, 0).",
+  "symbol_kind": "digits",
+  "word_division": "none",
+  "distinct_symbols": 39,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Catalogue #13012 notes unread (listed as unsolved by Bernardo Montalvo); previously unsolved. PR #4727 was opened 18 seconds ahead of independent issue #4729 (Tarruck Wheeler), whose reading agrees.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Automated cryptanalysis and visual transcription from Memórica PDF scans, with zoomed scan re-verification of all 6 differing digits flagged in review against issue #4729 and research/sweep_2026-12-27_ahsedena_4815/transcriptions.txt.",
+  "tools": [
+   "Row-group collapse + Spanish 4-gram SA + 3-row alphabetical homophonic table",
+   "Python bigram control script"
+  ],
+  "models": [
+   "Gemini"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis",
+    "simulated annealing",
+    "crib testing"
+   ],
+   "what": "Collapsed row groups and ran Spanish 4-gram SA, recovering 'el cabecilla Enrique Rodríguez se internó' and the 3-row homophonic table (148/149 tokens exact).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Re-inspected zoomed crops of PDF pp. 43-44 for all 6 digits differing from research/sweep_2026-12-27_ahsedena_4815/transcriptions.txt and issue #4729 (52->22, 71->41, 98->28, 65->85 twice, 85->89), removing the 3 non-table homophones from key.tsv so all 39 codes fit the 3-row table cleanly.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "2,000 shuffled-key trials in control.py; real key strongly separates from null (p <= 0.0005).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "first_break": true,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Row-group collapse, Spanish 4-gram SA, and 3-row alphabetical homophonic table recovery (all 39 attested codes fit rows 1/5/9, 2/6/8, 4/7 cleanly; 25/26 cipher words exact, 148/149 tokens exact).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9615,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "25 of 26 cipher words exact in docs/_replay.py (96.2%, 1 marked word c[a]mpaña for clerk slip 97->91; 148/149 tokens exact = 99.3%, 0.0% unmarked).",
+  "verification": [
+   "matched control",
+   "historical consistency",
+   "independent verification"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "pass",
+   "notes": "Passed docs/_replay.py --check (96.2% word exact, 99.3% unit exact, 0.0% unmarked), docs/_check_profile.py, and control.py."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry #13012 and project transcription in research/sweep_2026-12-27_ahsedena_4815/transcriptions.txt.",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "note": "First decipherment (PR #4727 opened 18 seconds ahead of independent issue #4729): transcription, 3-row homophonic key recovery, scan verification of all 6 differing digits, replay, control, reading, and translation.",
+    "date": "2026-12-28"
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "verification",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4729",
+    "note": "Independent key and reading of the same telegram (issue #4729, 18 seconds later). With Claude (Anthropic); CC BY 4.0."
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "transcription",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4729",
+    "note": "Had the six numbers right that were wrong in the first copy here; with them the key is a regular alphabet in three rows."
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-28",
+    "source": "PR #4727",
+    "note": "Compared the copies and named the six numbers that differ (with Claude agents)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "t1",
+    "label": "Telegram no. 264, PDF pp. 43-44",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.9615,
+    "cipher_words": 26,
+    "holes": 1,
+    "cipher_markup": "⟦⟧",
+    "summary": "Col. Noriega reports from Tlapa that Enrique Rodríguez has retreated into the mountains via Buena Vista de San Luis Allende and requests Mauser and 30-30 ammunition to distribute to local volunteers.",
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4727 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Read in Spanish: clear and cipher together. All cipher words but c[a]mpaña come straight from the key. The six corrected numbers were looked at on the scan (PDF pp. 43-44) by an AI agent. No person has checked the reading or the images."
+    }
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository; linked to Memórica México scans. PR #4727 opened 18 seconds ahead of issue #4729 (Tarruck Wheeler), whose reading agrees."
+ }
+}

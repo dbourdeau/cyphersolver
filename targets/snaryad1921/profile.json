@@ -1,0 +1,200 @@
+{
+ "schema_version": 1,
+ "target": "snaryad1921",
+ "title": "Sevastopol to Moscow, radiogram no. 118/12/ch, 3 January 1921 (catalogue 13096)",
+ "documents": [
+  {
+   "id": "13096",
+   "read": "read in part",
+   "shelfmark": "Central Military Archive (CAW-WBH), Warsaw, NDWP Division II, I.301.8.665, part 2, PDF pp. 65-66",
+   "date": "3 January 1921",
+   "year": 1921,
+   "country": "Poland",
+   "route": "Sevastopol -> Moscow",
+   "places": {
+    "from": "Sevastopol",
+    "to": "Moscow"
+   },
+   "language": "Russian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 28,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=65",
+    "image_quality": "fair",
+    "notes": "Copied by the contributor. The review compared the 28 groups with the scan: all agree."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "superencipherment"
+  ],
+  "summary": "Letters as pairs 01-29 from a table with the key word СНАРЯД, three to a group; then 128732 and 237821 added in turn, starting again after every passage in clear.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 10,
+  "digit_groups": {
+   "width": "6",
+   "separation": "spaces"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "keyword-derived",
+  "word_division": "none",
+  "sibling_key": "moskva1920, dubinushka1920, more1920 (same added numbers, other key words)"
+ },
+ "conditions": {
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-28",
+  "prior_solution": {
+   "exists": "no",
+   "where": "No print or decipherment known.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "sibling key"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Contributors sent the work (issue #4772); no person is recorded as having checked the reading.",
+  "models": [
+   "Claude (Anthropic)",
+   "Google Gemini"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "solver",
+   "what": "This project found the key word СНАРЯД by a free search and drafted the passages (research/hunt_2026-12-23/wbh_x4/held.json).",
+   "result": "partial",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Contributor: 28 groups and the clear words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "reading",
+   "what": "Contributor: all passages, joined with the clear text.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Review: table built again from the key word, own subtraction; 4 of 10 cipher words exact.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key word found by a search on this traffic. The two added numbers were known from catalogue 12220.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "mixed",
+  "key_file": "key.tsv",
+  "fraction_read": 0.4,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py: 4 of 10 cipher words.",
+  "gaps": [
+   {
+    "item": "six garbled words",
+    "blocker": "workable",
+    "detail": "wrong figures in five groups, one figure missing in a sixth; seen the same on the scan by the review; a second reception has not been looked for"
+   },
+   {
+    "item": "several clear words",
+    "blocker": "workable",
+    "detail": "spelling of the Polish operator and radio interference"
+   }
+  ],
+  "credits": [
+   {
+    "who": "johansson",
+    "role": "solution",
+    "date": "2026-12-28",
+    "note": "Full transcription, text and translation, with Google Gemini; MIT licence.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4772"
+   },
+   {
+    "who": "johansson",
+    "role": "transcription",
+    "date": "2026-12-28",
+    "note": "Copy of the groups and the clear words.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4772"
+   },
+   {
+    "who": "polish-cipher-bureau-1920",
+    "role": "key or decipherment used",
+    "date": "1920",
+    "note": "Additives and the keyword-table rule from the bureau's sheets (CAW-WBH I.301.8.631/1 p. 80; the Kursk sheets)."
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-23",
+    "note": "Found the message and the key word and drafted the passages (research/hunt_2026-12-23/wbh_x4/held.json)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "13096",
+    "label": "Sevastopol to Moscow, radiogram no. 118/12/ch, 3 January 1921",
+    "state": "read in part",
+    "language": "ru",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "cipher_markup": "«»",
+    "cipher_words": 10,
+    "holes": 6,
+    "read_share": 0.4,
+    "summary": "The sender reports a large stock of guncotton at Sevastopol that the Navy will not use and that is dangerous to move.",
+    "note": "4 of 10 cipher words exact. The sender’s own spellings count as exact.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Issue review of #4772 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "The cipher words fit the clear words, but part of the clear text is itself garbled. The review compared the 28 groups with the scan: all agree. No person has checked it."
+    }
+   }
+  ]
+ }
+}
