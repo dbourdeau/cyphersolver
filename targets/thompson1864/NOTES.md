@@ -1,6 +1,6 @@
 # Letter to Jefferson Davis, 13 October 1864, and the answer of 19 October
 
-Status: read in part (234 of 279 words, 83.9%; the sense is complete). The answer of 19 October was already read and in print.
+Status: read in part. The letter of 13 October is read (266 of 279 words, 95.3%; 32 of them by the count, see "Key and count together"; 13 holes); the answer of 19 October is decoded, not read, because its sheet has no numbers. The answer of 19 October was already read and in print.
 
 Six sheets of cipher filed as Exhibit 60 of the trial of the Lincoln conspirators in 1865: National Archives (Washington), Record Group 153, Microfilm Publication M599, roll 15. Seen on Fold3, images 328-333 of the roll; the War Department's clear text of the end is image 327. The answer is Exhibit 61, images 337-339.
 
@@ -17,7 +17,7 @@ The writer has had a dispatch and says that his carrier has trouble passing the 
 | sheets 1-4, to "influence in Europe" | 191 | 146 | no clear text known before |
 | from "We again urge" to the end | 88 | 60 | clear text on image 327 and in the trial books |
 
-Of the 191 words 45 have one or more letters that the key does not give. They are holes by this repository's count. In the last part the clear text supplies the rest.
+Of the 191 words 45 have one or more letters that the key alone does not give. The count gives 32 of them; 13 are holes. In the last part the clear text supplies the rest.
 
 ## How the cipher works
 
@@ -41,7 +41,7 @@ The cipher letters, in the order m a l b k c j d i e h f g z n y o x p w q v r u
 
 **Not the letter square with a key word.** Eckert told the court that he thought the dispatches were in the same cipher as the paper from Booth's trunk (Exhibit 7) and the cylinder from Benjamin's office (Exhibit 59), perhaps with another key [1]. The sheets in the file do not work in that way: for the known part no repeating key of 1 to 45 letters fits better than chance.
 
-Whether the numbers stood in the original letter or were put in by the War Department's clerks we do not know. The sheets are the Department's copies.
+**The numbers are probably older than the sheets.** The sheets are the War Department's copies. In 31 places the cipher letter is wrong and the number is still the right one, so the numbers were not worked out from the letters on these sheets. "in in" (sheet 1) is the same two signs twice, g21 j20, and the next i and n go on as if the second did not exist, so it was most likely copied twice. In "T[h]ousands" (sheet 3) the h is missing, and the next h, in "who", has 1 where 0 is due, as if the missing h had been counted. This last sign is weak by itself: the count also skips where no letter is missing (matter, our, army, surely, fighting, we). Together they make it likely that the numbers stood in the text that was copied. Whether that was the captured letter or a working copy, and whether the War Department's clerk or the writer of the letter, in his own fair copy, made these slips, we do not know.
 
 ## How the key was found, and the test
 
@@ -65,9 +65,25 @@ Fifty letters in the 45 words come out wrong. Three readers see the same signs t
 - 18 have the cipher letter that is due next. There the number is wrong, often by a missing first 1.
 - one ("increase", sheet 3) has neither.
 
-By chance about one in thirteen would pass this test. So the letters in brackets rest on the cipher as well as on the sense. They are still marked and counted as holes, because the key does not give them for the signs as written.
+By chance about one in thirteen would pass this test. So the letters in brackets rest on the cipher as well as on the sense. This test starts from the sense, so it does not by itself make a word read; the next section does without the sense.
 
 **"now garrisoned"** (sheet 1, line 8, numbers 9, 7, 2). The third letter is an e on the image, and the key then gives "nos". Two of three readers have e; so does the enlarged image. The number 2 is the next due for w, which would need a c. We read "no[w]". Bates's diary has "sufficiently garrisoned" for this place [2].
+
+## Key and count together (29 December 2026)
+
+The table above looks at each wrong letter with the sense in hand. `count_decode.py` does without the sense. Every sign gives its clear letter twice: by cipher letter and number, and by the count. Where a use of a letter is missing, the next use of that letter shows it. The script looks for the cheapest history of the 26 counts through sheets 1-4; it has no word list and no language model. One rule makes the output: the letter of the key stands, unless the count decides for another by a margin of 5 or more (`work/count_decode.tsv`).
+
+| | words of the first 191 as read |
+|---|---|
+| the key alone | 146 |
+| key and count | 178 |
+
+With the 88 words that have clear text beside them that is 266 of 279 (95.3%), with 13 holes. **These words count as read** by the rule of 29 December 2026 (README Conventions, "A letter that the cipher itself gives twice"; owner's decision). Until then the letter stood as read in part, 234 of 279 (83.9%). The bar is just met: one more hole would make 94.98%. In `reading.md` a letter given by the count is marked {+x}.
+
+- The new start of all counts at "the same" is found by the script itself, in that place and no other (with other costs, below, a second one appears in the same word in two runs of 20).
+- **What stays open, 13 words.** In nine the count leaves two letters for each doubtful sign, because two letters stood at the same number when both were spoilt, or one use is missing at either of two places: great, difficulty (a or d), delay, already (d or y; e or l), regard (e or r), have (a or r), and (n or r), way (s or y), would (l or p). In two it does not decide: advance, under. In "the same" the counts have just started again, so the wrong letter r fits at 0 and the script does not notice; the doubt shows only at the r of "our" three words on. In "thousands" the h is not on the sheet.
+- **Control** (`--control`): the slips are mended by the reading and 50 sound signs are spoilt at random, 20 times. Of 1,000 such slips 826 come back right, 160 are left as they stand and 14 come out wrong. One sound sign in 20 runs is changed wrongly. These slips are random; the clerk's are often look-alikes.
+- **Settings** (`--costs`): the costs of the kinds of slip were set by hand after `work/slips.tsv` was known, and lie near the rates found there; the margin was set after the first runs. So 178 is not a held-out figure. With every cost moved at random by up to a factor of 4.5, 20 times, 167 to 180 words come out as read. The key alone gives 146.
 
 ## History
 
@@ -85,22 +101,24 @@ No print of the first 191 words was found. Searched for their wording, on 24 Dec
 
 - whole text: Benn Pitman, *The Assassination of President Lincoln and the Trial of the Conspirators* (1865); Ben: Perley Poore, *The Conspiracy Trial*, vols. 1 and 2 (1865); T. B. Peterson, *The Trial of the Assassins and Conspirators* (1865); Bates, *Lincoln in the Telegraph Office* (1907); William R. Plum, *The Military Telegraph* (1882), both volumes
 - the full-text search of the Internet Archive: "whip his hirelings", from the last part, is found in 53 items, among them newspapers of May and June 1865, the Report of the Secretary of War (1866) and William C. Edwards and Edward Steers, *The Lincoln Assassination: The Evidence* (2009). Nine phrases from the first 191 words were searched the same way; eight gave nothing, and "judges of that part" gave only texts on other matters
-- web searches for several phrases
+- web searches for several phrases, again on 29 December 2026
+- the volunteers' transcriptions of the War Department telegraph office's ledgers (Huntington Library, Eckert Papers, as harvested for `targets/eckert1862`; 55 items, one of them incomplete), for "hirelings", "Holcombe", "Jake Thompson" and "garrisoned" with "sufficiently": no copy of this letter
 
 The full-text search depends on machine-read text and misses phrases that are broken or misread. Not seen page by page: Edwards and Steers (2009), which prints papers of this file; Poore's third volume; William A. Tidwell, James O. Hall and David W. Gaddy, *Come Retribution* (1988). "No print found" means no more than that.
 
 ## Remaining gaps
 
-- 45 words of sheets 1-4 with a wrong letter or number - blocker: needs-physical-access; three readings of the sheets agree, so the slips are on them. The letter as Davis received it, or another copy, would settle them
+- 13 words of sheets 1-4 that neither the key nor the count gives - blocker: needs-physical-access; three readings of the sheets agree, so the slips are on them. The letter as Davis received it, or another copy, would settle them
 - z with a blotted number (sheet 1, line 2, "carrier") - blocker: illegible; a blot covers it. By the count it should be 5
 - the first letter of "those" (sheet 6, line 4) - blocker: illegible; written over another letter. The clear text gives the word
+- the answer of 19 October by the key alone - blocker: no-key-material; without the numbers each sign can stand for about five letters. The War Department's clear text of it is held
 - the beginning of the clear text, if the War Department kept one - blocker: needs-physical-access; it is not among images 327-339 of the roll. Eckert's papers or the telegraph office's books may have it
 
 ## Second copy (issue #4066, 25 Dec 2026)
 
 The first 40 signs of sheet 1 and the first 40 words of image 327 were copied again before this folder was opened. All 40 numbers and 37 of 40 letters agree. The author of the check, after a second look, takes the three other letters as slips of the new copy. These signs are outside the part from which the key was made; as transcribed here they give *your dispatch received yesterday the*. The new copy taken as it stands gives 3 of the 5 words. All 40 clear words agree.
 
-The author also notes marks on lines 1 to 7 of sheet 1 that `transcription.txt` leaves out: dashes before *The carrier* and before *hence*, full stops after *the delay* and after *on his way*. They stand where our reading has a stop or a comma. We have not looked at them.
+The author also notes marks on lines 1 to 7 of sheet 1 that `transcription.txt` leaves out: dashes before *The carrier* and before *hence*, full stops after *the delay* and after *on his way*. They stand where our reading has a stop or a comma. Looked at on Fold3 on 29 December 2026: the two dashes and the two stops are there, and a third dash on the last line, after *success*.
 
 Copy and check: Team CIARA, with Claude Opus 5.5. No person took part. Sheets 2 to 6, the rest of sheet 1 and the answer of 19 October were not copied again.
 
@@ -109,19 +127,19 @@ Copy and check: Team CIARA, with Claude Opus 5.5. No person took part. Sheets 2 
 All 38 places where the first two transcriptions differ are in `work/readers.tsv`, with what the image shows. They were settled by shape before the settled text was decoded, and not changed afterwards. The ones that matter:
 
 - e (sheet 1, line 8, "now") - read: e; checked: image, decode, transcription; the sense and the count want c, the ink does not
-- n (sheet 1, lines 13 and 14, "prospect", "generals") - read: n; checked: image, decode, transcription; flat start and first stroke to the left, unlike the x's; the key gives a and s there where the sense wants o and g, so both words are holes
+- n (sheet 1, lines 13 and 14, "prospect", "generals") - read: n; checked: image, decode, transcription; flat start and first stroke to the left, unlike the x's; the key gives a and s there where the sense wants o and g, so the key alone fails in both words; the count gives them
 - g (sheet 1, line 8, "to") - read: g; checked: image, decode, transcription; the tail closes to the left; the count wants q
-- g (sheet 2, line 9, "raising") - read: g; checked: image, decode, transcription; g and q written one over the other; g gives the right letter (s), the hole in the word is the v after it
+- g (sheet 2, line 9, "raising") - read: g; checked: image, decode, transcription; g and q written one over the other; g gives the right letter (s); the v after it is a slip, for which the count gives n
 - number under z (sheet 1, line 2) - read: ?; checked: image, decode; blotted; no output for this sign, the sense wants r
 - numbers under g (sheet 1, lines 4 and 7) - read: 6, 8; checked: image, decode, transcription; the two later readers agree; the key gives t in "getting" and l in "certainly", as wanted
 - number under b (sheet 2, line 8) - read: 3; checked: image, decode, transcription; written beside struck-out figures; the key gives z where "regard" wants e, a hole
-- number under s (sheet 3, line 11) - read: 5; checked: image, decode, transcription; 6 is possible and would give the h that "the" wants; 5 gives g, so the word stays a hole
+- number under s (sheet 3, line 11) - read: 5; checked: image, decode, transcription; 6 is possible and would give the h that "the" wants; 5 gives g; the count gives h
 - f, j, g (sheet 5, line 1, "gaining") - read: 2, 6, 15; checked: image, decode; written close, like "26 15", but no number goes above 25; the key gives q, z and c, not letters of "gaining"
 - first letter of "those" (sheet 6) - read: ?; checked: image, decode, transcription; one reader has T, one F; no output for this sign, the clear text gives t
 
 ## Escalation
 
-- [x] siblings: the answer of 19 October has the same key; it has no numbers and cannot mend the sheets. The long cipher letter further on in the roll (images 412-413) was not tried here
+- [x] siblings: the answer of 19 October has the same key; it has no numbers and cannot mend the sheets. The cipher letter on images 412-413 is another matter (seen 29 December 2026): a simple substitution, 1 = a, 2 = e, 3 = i, 4 = o, 5 = u and signs for some consonants, dated Washington, 15 April 1865, "I am happy to inform you that Pet has done his work well". The court heard it, and the sentence is in print since 1865 [4]. We read only the first lines, by eye; it has no bearing on this key
 - [x] clear-pages: images 327 and 337-338 used in full
 - [x] known-keys: Booth's square (image 215) and the known Confederate key words were tried on sheets 1-2 and do not fit
 - [x] print: see "In print or not"
@@ -145,8 +163,10 @@ The War Department's cipher clerks, on or about 16 October 1864, and Davis's off
 | `transcription.txt` | the six sheets, sign by sign |
 | `key.tsv` | the shift of each cipher letter |
 | `decode.py` | makes `decryption.txt`; `--check`, `--test`, `--count`, `--oct19` |
+| `count_decode.py` | key and count together, without the sense; `--control`, `--costs` |
+| `work/count_decode.tsv` | what it makes of every sign that does not simply fit |
 | `decryption.txt` | the unedited output of the key |
-| `reading.md` | the letter in sentences, with the letters the key does not give in brackets |
+| `reading.md` | the letter in sentences; {+x} = given by the count, [x] = by neither key nor count |
 | `work/words.tsv` | word by word: output of the key and reading |
 | `work/slips.tsv` | the 50 wrong letters and the count |
 | `work/readers.tsv` | the places where the transcriptions differ |
@@ -158,3 +178,4 @@ The War Department's cipher clerks, on or about 16 October 1864, and Davis's off
 1. Eckert's testimony, 20 May 1865: Poore, vol. 2 (1865), pp. 57-59, <https://archive.org/details/conspiracytrialf02poor>; Pitman (1865), pp. 41-42.
 2. David Homer Bates, *Lincoln in the Telegraph Office* (1907), pp. 78-80, 282-283, 294-295, <https://archive.org/details/lincolnintelegra1907bate>.
 3. Bingham's argument in Pitman (1865), pp. 375-376.
+4. "Discussion on the motion to reject cipher letter", in Pitman (1865), about p. 69, quotes this sentence and says the paper was found at Morehead City; <https://archive.org/details/assassinationpr00herogoog>.

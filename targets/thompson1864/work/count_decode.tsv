@@ -1,0 +1,67 @@
+# Sheets 1-4 before the known part: every sign that is not simply the next in the count of the letter it gives, and what key and count together make of it. Written by count_decode.py; no language model, no sense.
+# margin = how much dearer (natural log units) the best history with another letter is. From 5 on the count decides; below it the letter of the key stands, and "letters left" has every letter within that margin.
+word	sign	key gives	cheapest letter	slip in	margin	letters left	output	word with key and count	word of the reading
+6	z?	?	r	number	13.6		r	carrier	carrier
+8	x3	l	a	letter	0.0	a d	l	grelt	great
+9	a3	b	d	letter	0.0	a d	b	bifficulty	difficulty
+15	y4	o	c	letter	6.7		c	hence	hence
+17	o16	z	e	letter	0.8	e l	z	dzqap	delay
+17	f2	q	l	letter	0.8	l e	q	dzqap	delay
+17	y5	p	y	letter	0.0	d y	p	dzqap	delay
+18	y3	n	o	number	6.6		o	holcombe	holcombe
+20	e6	w	a	letter	6.7		a	alreapy	already
+20	y5	p	d	letter	0.0	d y	p	alreapy	already
+24	b7	d	-	idle	6.4		-	washington	washington
+26	w6	m	c	letter	6.7		c	certainly	certainly
+26	g8	v	n	letter	6.7		n	certainly	certainly
+27	e2	s	w	letter	6.7		w	now	now
+28	y10	u	e	number	7.1		e	garrisoned	garrisoned
+30	g9	w	o	letter	6.7		o	to	to
+37	j8	b	w	number	21.4		w	we	we
+39	t7	h	b	number	13.6		b	by	by
+46	g21	i	n	letter	0.7	n i	i	in	in
+46	j20	n	n	jump	6.6		n	in	in
+47	s15	q	t	number	7.2		t	that	that
+48	m23	w	i	letter	7.8		i	direction	direction
+50	l9	g	e	number	7.1		e	there	there
+55	a20	s	r	letter	6.7		r	prospect	prospect
+55	n15	a	o	letter	8.2		o	prospect	prospect
+58	l7	e	o	number	6.2		o	our	our
+58	z5	r	u	number	6.2		u	our	our
+59	n7	s	g	letter	6.2		g	generals	generals
+60	b5	b	m	letter	6.2		m	must	must
+65	w20	a	a	jump	13.1		a	that	that
+77	s25	a	a	jump	13.3		a	matter	matter
+86	d0	s	r	letter	6.7		r	governors	governors
+89	f14	c	s	number	6.6		s	states	states
+91	b3	z	r	letter	0.8	r e	z	rzgawd	regard
+91	f8	w	e	letter	0.8	e r	w	rzgawd	regard
+94	g8	v	n	letter	13.3		n	raising	raising
+99	k6	b	a	letter	0.0	a r	b	hbve	have
+105	n14	z	n	letter	0.4	n r	z	azd	and
+109	s13	o	o	jump	5.9		o	our	our
+109	y7	r	r	jump	13.3		r	our	our
+111	f18	g	w	number	7.1		w	toward	toward
+120	x10	s	y	number	0.0	s y	s	easiest	easiest
+124	e19	j	n	letter	7.4		n	enemies	enemies
+126	w5	l	r	both	7.0		r	increase	increase
+128	h16	f	l	letter	6.2		l	already	already
+132	w1	h	h	jump	6.7		h	who	who
+133	j15	i	l	number	7.1		l	will	will
+135	z7	t	v	number	12.9		v	volunteer	volunteer
+147	s5	g	h	number	7.1		h	the	the
+148	d23	p	a	letter	0.4	a j k l v x z q p d g	p	advpnce	advance
+151	s25	a	a	jump	13.3		a	army	army
+159	i20	l	l	jump	0.4	p e j k q l	l	will	will
+160	f23	l	l	jump	6.3		l	surely	surely
+163	g15	c	i	letter	6.6		i	again	again
+164	q17	w	w	jump	6.8		w	we	we
+165	q24	d	l	letter	0.4	l p	d	woudd	would
+167	e18	i	q	number	0.3	q i p a b c d f h j k l m o s t v w x y z g	i	fighting	fighting
+168	w1	h	d	letter	0.0	d j k q u n h x z a b c f g i l m o p s t v w y e	h	unher	under
+170	k0	v	t	letter	0.0	t v	v	disadvantage	disadvantage
+172	i0	r	v	letter	0.0	i m n v j q r x z	r	our	our
+175	q1	g	o	letter	7.3		o	now	now
+179	g2	p	h	letter	6.7		h	the	the
+181	x9	r	e	letter	7.8		e	unattended	unattended
+191	z8	u	e	number	7.0		e	europe	europe
