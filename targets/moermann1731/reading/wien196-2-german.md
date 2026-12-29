@@ -10,7 +10,7 @@ was sein befelch mit sich bringet; es möge ergehen, wie es wolle: **Ihro Churf.
 
 ## Wien 196/2, image 11
 
-hiervon **dero {grand chambellan}** und **‹1007›** nit informiret waren; worvon **dieselbige** doch hinnach **{Eur Churf. Drl.}** geredet haben: seye auch **dieselbe** das concept des an Ihro Kays. Mays.... schreiben noch lestens communiciret worden; welches aber mit Eur Chf. Drl. vorwissen **‹1117›** und **Unertl** zesamm getragen haben
+hiervon **dero obrist Camerer** und **‹1007›** nit informiret waren; worvon **dieselbige** doch hinnach **{Eur Churf. Drl.}** geredet haben: seye auch **dieselbe** das concept des an Ihro Kays. Mays.... schreiben noch lestens communiciret worden; welches aber mit Eur Chf. Drl. vorwissen **‹1117›** und **Unertl** zesamm getragen haben
 
 ## Wien 196/2, image 19 left
 

@@ -307,9 +307,9 @@
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 6,
+  "sessions": 7,
   "first_date": "2026-12-25",
-  "last_date": "2026-12-28"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -440,14 +440,20 @@
    ],
    "what": "Words written above the numbers in Wien 156 (moermann1725b, torring1726) and Wien 160 (moermann1726d) carried over: 72 is ss, 386 Buol, 558 frau. Three words leave the braces (Buol, frau twice). Now 2219 sure, 142 probable, 43 supplied, 10 open of 2414 cipher words; before: 2216 sure. Frozen key and tests unchanged. Counted with moermann1726c/verification/whole-code/recount.py.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "One person, Brice Dudout, matched letters written above the numbers in Wien 153, 160 and 161 to sample letters, without seeing the reading; four of five controls right (moermann1726d/verification/signs-dec29). 102 z. Five words leave the braces (allianz twice, conferenz twice, kirzlich). Now 2224 sure, 137 probable, 43 supplied, 10 open of 2414 cipher words; before: 2219 sure. Frozen key and tests unchanged. Counted with moermann1726c/verification/whole-code/recount.py.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
-  "fraction_read": 0.919,
+  "fraction_read": 0.921,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "outcome.texts, cipher words, strict: 2219/2414; probable, supplied and open words are holes.",
+  "fraction_read_source": "outcome.texts, cipher words, strict: 2224/2414; probable, supplied and open words are holes.",
   "key": "partial",
   "method": "read with known key",
   "method_basis": "384 of 402 values from torring1726 and moermann1726; 15 new from the context; 3 from glosses elsewhere in the volume, not used in this draft.",
@@ -514,8 +520,8 @@
     "summary": "Ten Bavarian articles for joining the alliance of Hanover, argued point by point with Saint-Saphorin and the {French} ambassador: the peace treaties, religion, no war against the Emperor, two millions and subsidies, a retreat to France, another land, Bavaria's Spanish claims. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 1184,
-    "holes": 100,
-    "read_share": 0.915,
+    "holes": 97,
+    "read_share": 0.918,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. The translation summarises long passages without cipher. reading_review is left to the reviewer."
    },
    {
@@ -531,8 +537,8 @@
     "summary": "The courts of the Empire, the breaking off of the negotiation, Lorraine and the Austrian succession, who might be Emperor after Charles VI, a neutral Bavaria, a decision of the {Diet} against war in {Germany}. Reported talk; words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 948,
-    "holes": 82,
-    "read_share": 0.913,
+    "holes": 81,
+    "read_share": 0.914,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. The translation summarises long passages without cipher. reading_review is left to the reviewer."
    },
    {
@@ -565,8 +571,8 @@
     "summary": "Saint-Saphorin's last answer; the negotiation is held to be broken off, and another begins with Sinzendorff; how Eugene, Sinzendorff and Starhemberg are said to differ; talk of further treaties of the Emperor with Spain; Bavaria's conditions for joining the peace of Vienna. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 115,
-    "holes": 4,
-    "read_share": 0.965,
+    "holes": 3,
+    "read_share": 0.973,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. The translation summarises long passages without cipher. reading_review is left to the reviewer."
    },
    {

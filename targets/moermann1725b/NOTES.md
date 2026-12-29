@@ -1,6 +1,6 @@
 # Vienna, June-November 1725 (BayHStA, Gesandtschaft Wien 154): four Bavarian drafts read in part with the key of `moermann1725`
 
-Status: in progress; read in part. No page yet: the rest of the volume must first be searched for pages with words written above the numbers. The key frozen in `targets/moermann1725` was tested on this volume before anything was read. It passes on German pages without decipherment (-2.711 on 123 pairs, best of 200 shuffled keys -3.023) and on a French draft without decipherment (-2.692 on 74 pairs, best shuffled key -3.184). It agrees with **554 of 580** words and syllables written above the numbers in a German rescript and with **400 of 403** in a French letter. The four drafts give 835 cipher words: 784 sure, 25 probable, 6 supplied, 20 open (27 December 2026). After the tests, two updates from words written above the numbers in Wien 156 raised the sure words from 704 to 763, then to 784.
+Status: in progress; read in part. No page yet: the rest of the volume must first be searched for pages with words written above the numbers. The key frozen in `targets/moermann1725` was tested on this volume before anything was read. It passes on German pages without decipherment (-2.711 on 123 pairs, best of 200 shuffled keys -3.023) and on a French draft without decipherment (-2.692 on 74 pairs, best shuffled key -3.184). It agrees with **554 of 580** words and syllables written above the numbers in a German rescript and with **400 of 403** in a French letter. The four drafts give 835 cipher words: 785 sure, 24 probable, 6 supplied, 20 open (29 December 2026). After the tests, two updates from words written above the numbers in Wien 156 raised the sure words from 704 to 763, then to 784; one more, *allianz*, came on 29 December.
 
 **The French is in the same code.** With a French model the frozen key passes; with a German one it fails. The French letter with words above its numbers settles it: the same numbers stand for the same syllables in both languages.
 
@@ -39,7 +39,7 @@ Letters from Munich to Mörmann in Gesandtschaft Wien 156 (`torring1726`, PR #39
 - **785, open before, is now {ministerio}, probable:** "dem kaiserlich ‹772› {ministerio} nichts zumelden". The word above it in Wien 156 and its figures are blurred, and the two copies do not agree. `torring1726` grades it C; it is D here, so that it does not count as sure.
 - **485 stays probable** for the same reason: "Serenissime" above it, blurred, copies differ.
 - **261 is changed from *an* to *am***, five places. It does not occur in the transcribed pages of Wien 154.
-- **857 is contested:** *obristlieutenant* (`moermann1725`, abbreviated gloss, copies differ) or *grand chambellan* ("Gra: Chamb.", one place). It does not occur here either.
+- **857 was contested until 29 December 2026** (now *obrist Camerer*, see below): *obristlieutenant* (`moermann1725`, abbreviated gloss, copies differ) or *grand chambellan* ("Gra: Chamb.", one place). It does not occur here either.
 - Eight more numbers new in `torring1726` (263, 307, 323, 350, 437, 556, 830, 1030) do not occur here and were not added.
 
 **A count corrected.** {Ihro Drl.} in the draft of 16 June is two cipher words; one had been counted as sure. The first count, 705 sure and 99 probable, should have been 704 and 100. `verification/COMPTES.txt` is the first count, left as it was; `verification/COMPTES-WIEN156.txt` is the new one, written by `verification/tools/relire156.py`. With the old key that program gives back the published decryption line for line.
@@ -58,17 +58,17 @@ Letters from Munich to Mörmann in Gesandtschaft Wien 156 (`torring1726`, PR #39
 | 381 | "particulierement" / "particulierem?" (203 right) | the copies differ: {particulierement}, probable |
 | 356 | "aller", "tout", but once "ut" (052 right) | one place against, so {aller} stays probable |
 
-The numbers 102, 157, 250, 405, 415, 462, 553, 562, 563, 587, 608, 610, 653, 678, 680, 760, 772, 787, 827, 828, 1021, 1065 and 1166 were not found with a word above them. Single signs shaped like an A stand between clauses without a word above; the 4 of the French draft may be this sign, which is not shown.
+The numbers 102 (settled since on Wien 160), 157, 250, 405, 415, 462, 553, 562, 563, 587, 608, 610, 653, 678, 680, 760, 772, 787, 827, 828, 1021, 1065 and 1166 were not found with a word above them. Single signs shaped like an A stand between clauses without a word above; the 4 of the French draft may be this sign, which is not shown.
 
 **Control.** On the strips, 2,285 of 2,319 places follow the key of `torring1726` (0.985; best of 200 shuffled keys 0.084).
 
 | Draft | Cipher words | Sure | Probable | Supplied | Open | Share sure |
 |---|---|---|---|---|---|---|
 | 16 June | 130 | 125 | 2 | 2 | 1 | 0.961 |
-| 1 August | 332 | 307 | 10 | 2 | 13 | 0.924 |
+| 1 August | 332 | 308 | 9 | 2 | 13 | 0.927 |
 | to Malknecht | 207 | 192 | 7 | 2 | 6 | 0.927 |
 | 3 November | 166 | 160 | 6 | 0 | 0 | 0.963 |
-| together | 835 | 784 | 25 | 6 | 20 | 0.938 |
+| together | 835 | 785 | 24 | 6 | 20 | 0.940 |
 
 **What to keep in mind**
 - The rule was hashed before any of the 70 images was opened (`verification/wien156-second-search/GEL-0.txt`). It was then changed twice, before any copy: a search for the numbers replaced a full copy of all pages, to save work. The search may have missed places.
@@ -77,6 +77,8 @@ The numbers 102, 157, 250, 405, 415, 462, 553, 562, 563, 587, 608, 610, 653, 678
 - The two drafts above 95% keep the state "read in part"; changing it is left to the maintainers.
 
 **28 December 2026.** 558 *frau* (`moermann1726d`, PR #4433) goes from D to A; it does not stand in these drafts. 72, 386, 267, 423, 485 and 785 now have the same value and grade in the other folders; the count of the whole code is in `moermann1726c/verification/whole-code/`.
+
+**Counted again on 29 December 2026: 785 of 835 cipher words sure (0.940), before 784 (0.938).** One person, Brice Dudout, matched the letters written above these numbers to sample letters, without seeing the reading (`moermann1726d/verification/signs-dec29/`; four of five controls right). 102 is *z*, grade B: *allianz* (1 August) leaves the braces. 857 is no longer contested: *obrist Camerer*, in French *grand chambellan*, grade B; it does not occur here. The first counts, the frozen key and the tests are unchanged. The count of the whole code is in `moermann1726c/verification/whole-code/`.
 
 ## Test
 
@@ -160,7 +162,6 @@ The doubtful numbers, each looked at on the enlarged image after two blind copie
 ## Remaining gaps
 
 - Values still given from the context (Befelch, französisch, General, gnedigst, freind ...) - blocker: workable; letters with words above the numbers may confirm them.
-- 857, two readings that conflict - blocker: workable.
 - 381 and 356, probable - blocker: workable; a person who looks at Wien 156 images 203 right and 052 right may settle them.
 - 405, 462, 563, 608, 653, 678, 680, 772, 787, 827, 828, 1065, and 4 and 9 - blocker: open-codes.
 - Rest of Wien 154 (images 001-022, 026-033, 155 right-156, 157-193) - blocker: workable; not transcribed.

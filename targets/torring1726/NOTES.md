@@ -39,7 +39,7 @@ The glosses are French and the key is written in German where the code was first
 - **New (18):** 87 *w*, 183 *qua*, 230 *vu*, 256 *ad*, 257 *af*, 258 *ag*, 272 *ef*, 283 *en*, 313 *oc*, 367 *Augspurg*, 583 *Geld*, 1083 *Starhemberg*, 1102 *Theodor*, 1158 *V. E.*, 1186 *nouvelle*; 1012 and 883 (C) share one gloss, "le President du Conseil"; 330 *ud* (D) from the word *voudrois*.
 - **1083 is Starhemberg:** "le Comte Starenb." on image 091. The two blind copies did not read the word ("fuorenti?" and nothing); it was read on the enlarged image. The number stands next to 1082 *Sinzendorff*.
 - **Better read or confirmed:** 556 *Ferdinand*, 785 *ministeri*, 485 *Serenissime* are now clear (C to B); 362 *audience*, 423 *S. A. E.*, 26 *b*, 72 *s*, 267 *at* have a gloss (all five D to B). 28 values had three glossed places or more and pass to A.
-- **857 stays open (C):** "Gra: Chamb." in December, "Obrist..mer" in June 1726, both of Plettenberg. The middle of the second word is not settled: *Kämmerer* suits the first gloss, *Hofmeister* is already 856.
+- **857 stayed open (C) until 29 December 2026:** "Gra: Chamb." in December, "Obrist..mer" in June 1726, both of Plettenberg. The middle of the second word is not settled: *Kämmerer* suits the first gloss, *Hofmeister* is already 856.
 - **460 or 480 is 400, *Bayern*:** the sharp image of 007 has 400. 780 or 788 is 788; it has no value.
 - **283** is written for *en* nine times (*bi-en*, *ti-en-t*), but stands after 282 *et*, where the code should have *eu*.
 - No number of the key ends in 9 and only two in 4 (754 and 864, from `moermann1725b`). 204, 624 and 29 on the images are slips for 205, 625 and 20, and are not in the key.
@@ -49,6 +49,8 @@ The glosses are French and the key is written in German where the code was first
 Grades: A three glossed places or more, B one or two, C blurred or disputed, D from the context.
 
 **Values carried over on 28 December 2026.** 72 is *ss*, grade A: other pages of this volume have "ss" above it at five places and Wien 160 once; "s" in *am-ba-s-a-de* (091 left) is the one place against (`moermann1725b`, PR #4510). 558 *frau*, grade A (`moermann1726d`, PR #4433); it does not stand here.
+
+**29 December 2026: 857 is settled, grade B.** It is *obrist Camerer*, in French *grand chambellan*. One person, Brice Dudout, matched the letters written above these numbers to sample letters, without seeing the reading (`moermann1726d/verification/signs-dec29/`; four of five controls right): *C* after "obrist" at two places of Wien 153, *m* before the abbreviation point. "Gra: Chamb." and "Obrist..mer" here agree with it. 102 is *z*, grade B, in the same way; it does not stand here.
 
 ## Effect on the other volumes
 
@@ -110,13 +112,13 @@ Agreement of the two copies kept: 653 numbers of 694 and 695 on the sharp images
 ## Remaining gaps
 
 - images between those used - blocker: workable; 24 images of this version and 4 of the first are at 2000 pixels.
-- 788; 857; the split of 1012 and 883 - blocker: open-codes.
+- 788; the split of 1012 and 883 - blocker: open-codes.
 - Printed studies not seen (Rosenlehner 1906, Braubach, Hüttl) - blocker: workable; Rosenlehner used originals received in Munich and may give parts of these texts.
 
 ## What remains
 
 - The neighbours of the glossed pages (044, 050, 080, 086, 090, 092, 096, 108, 110, 126, 138, 158, 186, 200, 222) and the images between those used.
-- Open here: 788; 857; which word belongs to 1012 and which to 883. From the other volumes: 380, 381, 386, 405, 462, 563, 607, 608, 653, 678, 680, 772, 787, 825, 827, 828, 1065.
+- Open here: 788; which word belongs to 1012 and which to 883. From the other volumes: 380, 381, 386, 405, 462, 563, 607, 608, 653, 678, 680, 772, 787, 825, 827, 828, 1065.
 
 Terms of use: the Bavarian State Archives put their digitised items under CC0 or the Public Domain Mark and ask for archive and shelfmark (https://www.gda.bayern.de/en/footer/nutzungsbedingungen/, read 23 December 2026).
 

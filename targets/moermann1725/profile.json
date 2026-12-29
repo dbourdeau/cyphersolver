@@ -194,7 +194,7 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 300,
+   "entries": 301,
    "kinds": [
     "syllables",
     "common words",
@@ -233,9 +233,9 @@
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 2,
+  "sessions": 3,
   "first_date": "2026-12-25",
-  "last_date": "2026-12-28"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -288,17 +288,23 @@
    ],
    "what": "Words written above the numbers in Wien 156 (moermann1725b, torring1726) and Wien 160 (moermann1726d) carried over: 558 frau, 72 ss, 267 at. One word leaves the braces (Frau); Cardinalat stays there, its first number rests on the context. Now 373 sure, 53 probable, 16 supplied, 10 open of 452 cipher words; before: 372 sure. Frozen key and tests unchanged. Counted with moermann1726c/verification/whole-code/recount.py.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "One person, Brice Dudout, matched letters written above the numbers in Wien 153, 160 and 161 to sample letters, without seeing the reading; four of five controls right (moermann1726d/verification/signs-dec29). 102 z, 825 niemahl (open here before), 857 obrist Camerer (was obristlieutenant). Two words become sure (conferenz, niemahl). Now 375 sure, 52 probable, 16 supplied, 9 open of 452 cipher words; before: 373 sure. Frozen key and tests unchanged. Counted with moermann1726c/verification/whole-code/recount.py.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
-  "fraction_read": 0.825,
+  "fraction_read": 0.829,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "outcome.texts, cipher words, strict: 373/452; probable, supplied and open words are holes.",
+  "fraction_read_source": "outcome.texts, cipher words, strict: 375/452; probable, supplied and open words are holes.",
   "key": "partial",
   "method": "read with known key",
-  "method_basis": "272 of 300 values from moermann1720b, itself built on mirandola1723 and on syllables written above the numbers; 11 from words written above the numbers in 1725; 17 from context, one of them (558) since confirmed by a word of the time in Wien 160.",
+  "method_basis": "272 of 300 values from moermann1720b, itself built on mirandola1723 and on syllables written above the numbers; 11 from words written above the numbers in 1725; 17 from context, two of them (558, 102) since confirmed by words of the time in Wien 160. 825 was added on 29 December 2026.",
   "first_break": false,
   "key_evidence": "The frozen key agrees with 224 of 245 words and syllables written above the numbers in a letter of 30 December 1725 (best shuffled key 0.069) and scores -2.513 on 124 pairs of numbers without decipherment (best of 200 shuffled keys -3.080). The values from context have no such evidence.",
   "contribution": [
@@ -336,7 +342,7 @@
     "detail": "letters with words above the numbers may confirm them"
    },
    {
-    "item": "380, 607, 673, 825, 827, 830 and the person 1083",
+    "item": "380, 607, 673, 827, 830 and the person 1083",
     "blocker": "open-codes"
    },
    {
@@ -369,8 +375,8 @@
     "summary": "Part only. Mörmann wants an {audience} before Count Cifuentes leaves Vienna, without betraying that he has the news from the Empress. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 44,
-    "holes": 13,
-    "read_share": 0.704,
+    "holes": 12,
+    "read_share": 0.727,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. reading_review is left to the reviewer."
    },
    {
@@ -437,8 +443,8 @@
     "summary": "The marriage of the Emperor's daughters with Spain is thought impossible; Saxony is expected to get the {elder}, the prince of Lorraine perhaps the second; {Sinzendorff} and money from Lorraine; Ripperda. Rumours reported by the envoy. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 142,
-    "holes": 23,
-    "read_share": 0.838,
+    "holes": 22,
+    "read_share": 0.845,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. reading_review is left to the reviewer."
    }
   ],

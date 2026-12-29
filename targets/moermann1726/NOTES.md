@@ -1,6 +1,6 @@
 # Vienna, March 1726 (BayHStA, Gesandtschaft Wien 158): three Bavarian drafts read in part with the key of `moermann1725b`
 
-Status: in progress; read in part. No page yet: the rest of the volume must first be searched for pages with words written above the numbers. A key frozen before any image of this volume was opened passes on both long drafts: -2.541 on 988 pairs of neighbouring numbers (best of 200 shuffled keys -3.337) and -2.505 on 562 pairs (-3.320). The three drafts give 1221 cipher words: 1105 sure (0.904), 101 probable, 11 supplied, 4 open.
+Status: in progress; read in part. No page yet: the rest of the volume must first be searched for pages with words written above the numbers. A key frozen before any image of this volume was opened passes on both long drafts: -2.541 on 988 pairs of neighbouring numbers (best of 200 shuffled keys -3.337) and -2.505 on 562 pairs (-3.320). The three drafts give 1221 cipher words: 1118 sure (0.915), 88 probable, 11 supplied, 4 open.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images. This folder depends on `moermann1725b` (PR #3970) and `torring1726` (PR #3991), and through them on `moermann1725` (#3965), `moermann1720b` (#3960) and `mirandola1723` (#3366).
 
@@ -47,12 +47,12 @@ Of 2,299 numbers on which the two blind copies agree, 2,156 have a value outside
 
 ## Key (`key.tsv`)
 
-369 numbers: 336 of `moermann1725b`, 8 of `torring1726`, 25 new. 857, contested between the two folders, is put in grade D here and does not occur.
+369 numbers: 336 of `moermann1725b`, 8 of `torring1726`, 25 new. 857, contested between the two folders, was put in grade D here and does not occur; it is *obrist Camerer*, grade B, since 29 December 2026.
 
 **The 25 new values all come from the context (grade D, no test).** Each word that needs one is in braces in the readings.
 
 - Syllables and letters, each next to its neighbours in the order of the code: 36 *k*, 83 *z*, 258 *ag*, 266 *as*.
-- Words: 353 *absonderlich*, 365 *Artillerie*, 366 *Armee*, 377 *bald*, 380 *besser*, 383 *Bischof*, 577 *geheimer Rath*, 583 *Geld*, 825 *niemahls*, 850 *oft*, 1100 *Trouppen*, 1132 *vollständig*, 1136 *Vatter*.
+- Words: 353 *absonderlich*, 365 *Artillerie*, 366 *Armee*, 377 *bald*, 380 *besser*, 383 *Bischof*, 577 *geheimer Rath*, 583 *Geld*, 825 *niemahl*, 850 *oft*, 1100 *Trouppen*, 1132 *vollständig*, 1136 *Vatter*.
 - Names: 386 *Buol*, 656 *Holland*, 832 *Niderland*, 1022 *Regensburg*, 1057 *Schwaben*, 1068 *Schweden*, 1083 *Starhemberg*, 1113 *Teutschland*.
 
 The firmest are those used several times (583, 7 places; 1100, 6 places). The weakest: 365 and 366 (artillery or army), 383, 1057, 1068, and 386 *Buol*, a name taken from the order of the code and from outside history. (386 was confirmed on 27 December 2026: two letters in Wien 156 have "Puehl" and "Beul" above it, `moermann1725b`.)
@@ -67,14 +67,16 @@ In `reading/`, words in bold are in cipher. Every probable, supplied or open wor
 
 | Draft | Cipher words | Sure | Probable | Supplied | Open | Share sure | With the probable ones |
 |---|---|---|---|---|---|---|---|
-| 24 March | 835 | 759 | 66 | 6 | 4 | 0.908 | 0.988 |
-| 27 March | 370 | 332 | 33 | 5 | 0 | 0.897 | 0.986 |
-| 29 March | 16 | 14 | 2 | 0 | 0 | 0.875 | 1.000 |
-| together | 1221 | 1105 | 101 | 11 | 4 | 0.904 | 0.987 |
+| 24 March | 835 | 768 | 57 | 6 | 4 | 0.919 | 0.988 |
+| 27 March | 370 | 335 | 30 | 5 | 0 | 0.905 | 0.986 |
+| 29 March | 16 | 15 | 1 | 0 | 0 | 0.937 | 1.000 |
+| together | 1221 | 1118 | 88 | 11 | 4 | 0.915 | 0.987 |
 
 "Sure" means that every number of the word has a value published or written above it at the time, in a volume of the same code. It does not mean that a person has checked it. The clear words are less certain than the numbers: the marginal hand is rough, and titles and endings are written out. The English translation summarises some long passages without cipher and says where.
 
 **Counted again on 28 December 2026: 1,105 of 1,221 cipher words sure (0.904), before 1,090 (0.892).** Words of the time in Wien 156 settle six values that rested on the context here: 72 is *ss*, not *s* (grade A: six places for, one against) and 386 *Buol* (`moermann1725b`), 267 *at*, 423 *Churfürst*, 485 *durchleichtig* and 785 *ministerium* (`torring1726`). Fifteen words leave the braces: *succession* twice, *gross*, *eusseret*, *access*, *spat*, *situation*, *situaon*, *Churfürst*, *durchleichtiges*, *Ministerium* and *Buol* four times. The table shows the new count; the first one stays in `verification/COMPTES.txt`. Frozen key and tests are unchanged. The count of the whole code is in `moermann1726c/verification/whole-code/`.
+
+**Counted again on 29 December 2026: 1,118 of 1,221 cipher words sure (0.915), before 1,105 (0.904).** One person, Brice Dudout, matched the letters written above these numbers to sample letters, without seeing the reading (`moermann1726d/verification/signs-dec29/`; four of five controls right). 102 is *z*, 825 *niemahl*, both grade B. Thirteen words leave the braces: *allianz* six times, *Conferenz* five times, *condolenz* and *niemahl*. Two more *allianz* are written with 83, which still rests on the context, and stay in braces. The first counts, the frozen key and the tests are unchanged. The count of the whole code is in `moermann1726c/verification/whole-code/`.
 
 ## Prior work
 

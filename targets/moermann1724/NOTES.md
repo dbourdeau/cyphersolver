@@ -1,6 +1,6 @@
 # Vienna, June to December 1724 (BayHStA, Gesandtschaft Wien 147): the Cifuentes affair in the key of `mirandola1723`, four whole drafts read in part
 
-Status: in progress; read in part. No page yet: the rest of the volume must first be searched for pages with words written above the numbers. Four drafts are whole: 10 June 1724 (314 cipher words, 0.891 sure), 23 September (95, 0.947), 18 November (39, 0.897) and 9 December (32, 0.812). None reaches the 95% we ask for. The Elector's rescript of 13 June (image 128) has three cipher words, all sure.
+Status: in progress; read in part. No page yet: the rest of the volume must first be searched for pages with words written above the numbers. Four drafts are whole: 10 June 1724 (314 cipher words, 0.894 sure), 23 September (95, 0.947), 18 November (39, 0.897) and 9 December (32, 0.843). None reaches the 95% we ask for. The Elector's rescript of 13 June (image 128) has three cipher words, all sure.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images.
 
@@ -94,17 +94,17 @@ The two blind copies agree on all 148 numbers. Of the 29 places settled on the i
 
 | Piece | Cipher words | Sure | Probable | Supplied | Open | Share sure | With the probable ones |
 |---|---|---|---|---|---|---|---|
-| draft of 10 June | 314 | 280 | 19 | 15 | 0 | 0.891 | 0.952 |
+| draft of 10 June | 314 | 281 | 18 | 15 | 0 | 0.894 | 0.952 |
 | rescript of 13 June | 3 | 3 | 0 | 0 | 0 | 1.000 | 1.000 |
 | draft of 23 September | 95 | 90 | 2 | 3 | 0 | 0.947 | 0.968 |
 | draft of 18 November | 39 | 35 | 2 | 1 | 1 | 0.897 | 0.948 |
-| draft of 9 December | 32 | 26 | 3 | 2 | 1 | 0.812 | 0.906 |
+| draft of 9 December | 32 | 27 | 2 | 2 | 1 | 0.843 | 0.906 |
 
 "Sure" means that every number has a value of the sibling folders outside grade D and that the word is whole. The drafts stay "read in part": only the sure words count towards 95%. Names that rest on a grade D value: one, {Harrach}.
 
-- **Probable, draft of 10 June** (grade D): 667 *ich* (8 times), 415 *befelch* (3), 1123 *underthenigst* (2), 356 *aller*, 1166 *wie*, 102 *z* in *conferenz*, 776 *mahl* in *dissmahl*, and the two new values 551 *freund* and 782 *meinung*.
+- **Probable, draft of 10 June** (grade D): 667 *ich* (8 times), 415 *befelch* (3), 1123 *underthenigst* (2), 356 *aller*, 1166 *wie*, 776 *mahl* in *dissmahl*, and the two new values 551 *freund* and 782 *meinung*.
 - **Supplied, draft of 10 June:** what the numbers give is listed at the head of the reading. Most are slips of one number: 70 *r* for 75 *t* in *vermeldet*, 25 *a* for 75 *t* in *zuthuen*, 221 *ti* for 201 *re* in *reden*, 1121 *von* for 1120 *ver*. The numbers are plain on the image, so the slips are the writer's if the reading is right.
-- **Probable, later drafts** (grade D): 23 September 1122 *unter* and 380 *besser*; 18 November 356 *aller* and 1123 *underthenigst*; 9 December 635 *Harrach*, 377 *bald* and 102 *z* in *vortsezung*.
+- **Probable, later drafts** (grade D): 23 September 1122 *unter* and 380 *besser*; 18 November 356 *aller* and 1123 *underthenigst*; 9 December 635 *Harrach* and 377 *bald*. 102 *z*, in *conferenz* and *vortsezung*, is grade B since 29 December 2026.
 - **Supplied, later drafts:** 23 September *derselben* twice (481) and a second *sie* that is one too many; 18 November *bitten* (the numbers give *bitt*); 9 December *landmarschall* (217 *schu* where 212 *scha* is wanted) and *derselbe* (475 *den*; 477 is wanted). The numbers are plain on the image.
 - **Open:** 728 on image 368, *die 728*, a woman near the dowager Empress; 607 on image 399, *der 607*, a man who speaks with her. By the order of the key 728 should begin with K or L and 607 with G. We propose no value.
 - **481** has *dieselbe* in the key, but on 10 June and on 23 September (twice each) the sentence wants a dative, *derselben*. The value may need correcting in the sibling folders; we have not changed it.
@@ -119,6 +119,8 @@ The two blind copies agree on all 148 numbers. Of the 29 places settled on the i
 The 407 numbers of `moermann1726e` (PR #4033), unchanged, and two new ones, both from the context and grade D: 551 *freund* and 782 *meinung*. The last column but one counts the places in the four drafts and the rescript, which hold 161 different numbers; 607 and 728 are not in the key. `verification/key-frozen.tsv` is the copy that was hashed.
 
 **Values carried over on 28 December 2026.** 72 is *ss*, grade A (`moermann1725b`, PR #4510); 386 *Buol*, grade B (the same); 558 *frau*, grade A (`moermann1726d`, PR #4433). None of them stands in these drafts, so no count changes.
+
+**Counted again on 29 December 2026: 436 of 483 cipher words sure (0.902), before 434 (0.898).** One person, Brice Dudout, matched the letters written above these numbers to sample letters, without seeing the reading (`moermann1726d/verification/signs-dec29/`; four of five controls right). 102 is *z*, grade B. *conferenz* (10 June) and *vortsezung* (9 December) leave the braces. The first counts, the frozen key and the tests are unchanged. The count of the whole code is in `moermann1726c/verification/whole-code/`.
 
 ## Prior work
 
@@ -142,7 +144,7 @@ Taken from the lists of settled places under `verification/`; the key was known 
 
 ## Remaining gaps
 
-- Values given from the context (ich, befelch, underthenigst, conferenz, freund, meinung and others) - blocker: workable; other letters with words above the numbers may confirm them.
+- Values given from the context (ich, befelch, underthenigst, freund, meinung and others) - blocker: workable; other letters with words above the numbers may confirm them.
 - 607 (9 December) and 728 (18 November) - blocker: workable; 607 comes back in the drafts of October 1724.
 - The other cipher drafts of Wien 147 - blocker: workable; not transcribed, listed under "What remains".
 - Dispatches as received in Munich - blocker: needs-physical-access; not seen.
