@@ -1,0 +1,202 @@
+{
+ "schema_version": 1,
+ "target": "condey1876",
+ "title": "A. J. Condey, San Luis Potosi, to the Minister of War, cipher telegram on a night mutiny in the barracks, 11 February 1876 (catalogue 13032)",
+ "documents": [
+  {
+   "id": "13032",
+   "read": "read in part",
+   "shelfmark": "Archivo Historico de la Secretaria de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11522, PDF pp. 4-5 (f. 3)",
+   "year": 1876,
+   "date": "1876-02-11",
+   "country": "Mexico",
+   "route": "A. J. Condey (San Luis Potosi) -> Minister of War (Mexico City)",
+   "places": {
+    "from": "San Luis Potosi",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Solved directly from the ciphertext."
+   },
+   "length": {
+    "tokens": 554,
+    "distinct": 27,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Directly transcribed letter-by-letter at 350 DPI from Memorica Mexico scan of AHSEDENA XI/481.4/11522, PDF pp. 4-5, preserving all receiving-sheet slips.",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "1-to-1 monoalphabetic letter substitution using 23 letter symbols (including accented a, e, o for l, o, a; crossed f=q, plain j=u; c for n/n-tilde) plus w as explicit word separator; same key as palacios1876 (#4722) and tolentino1875b (Andrew Beling).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 24,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "separator symbol"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unpublished",
+   "found": "after reading",
+   "used": false,
+   "where": "Same key as palacios1876 (#4722) and tolentino1875b (Andrew Beling, in repository); project hunt lane (D. Bourdeau, 23 Dec 2026, catalogue.json #13032 vetting.key_held) noted this key prior to this independent re-solution and full write-up."
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival transcription, key recovery, and verification; AI collaborator (Gemini) downloaded AHSEDENA XI/481.4/11522 from Memorica Mexico, transcribed pp. 4-5 strictly letter-by-letter at 350 DPI, recovered the 24-entry key, and ran mechanical replay and 5,000-trial permutation controls.",
+  "models": [
+   "Gemini"
+  ],
+  "tools": [
+   "docs/_check_profile.py",
+   "docs/_replay.py",
+   "targets/condey1876/replay.py",
+   "targets/condey1876/control.py"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "access",
+   "what": "Downloaded AHSEDENA XI/481.4/11522 from Memorica Mexico, rendered PDF pp. 4-5 at 350 DPI, and recorded URL and SHA-256 in sources.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "repeat/pattern analysis",
+    "crib testing"
+   ],
+   "what": "Recovered all 23 letter mappings plus w=SPACE directly from word-divided Spanish ciphertext on PDF pp. 4-5, independent of D. Bourdeau's 23 Dec 2026 hunt-lane key (same key as palacios1876 and tolentino1875b).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Re-read all 29 lines on pp. 4-5 strictly letter-by-letter without key bias, exchanged f (crossed=q) and j (plain=u), restored all telegraph/clerk slips, and bracketed every corrected letter in reading.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Verified mechanical replay (docs/_replay.py, 88/114 words exact = 77.2%, 429/450 mapped letter units exact = 95.3%, 0.0% unmarked) and 5,000-trial Spanish trigram permutation control (Z = +16.11, 0/5000).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "first_break": false,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "All 23 letter symbols (crossed f=q, plain j=u) and w=SPACE recovered from the 2-page ciphertext (554 tokens, 450 mapped letter tokens); same key as palacios1876 (#4722) and tolentino1875b (Andrew Beling); 5,000-trial Spanish trigram permutation control Z = +16.11 (0/5000); receiving-sheet slips leave 88/114 cipher words exact (77.2%).",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-23",
+    "note": "Catalogue entry 13032 (vetting.key_held): noted key on 23 Dec 2026 (same key as palacios1876 and tolentino1875b)"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "date": "2026-12-28",
+    "note": "Independent re-solution, letter-by-letter 29-line transcription of AHSEDENA XI/481.4/11522 pp. 4-5, 24-entry key table (crossed f=q, plain j=u), bracketed Spanish reading, English translation, mechanical replay, and 5,000-trial control, with Gemini"
+   }
+  ],
+  "fraction_read": 0.772,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "88 of 114 cipher words match the key output verbatim (77.2%), 26 marked, 0 unmarked, 0 unread (docs/_replay.py); 429/450 mapped letter units exact (95.3%).",
+  "verification": [
+   "key confirms",
+   "statistical test",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "model": "5,000-trial Spanish character-trigram permutation control (control.py)",
+   "file": "decryption.txt",
+   "tokens": 450,
+   "types": 23,
+   "tokens_per_type": 19.57,
+   "score": -9.2663,
+   "nulls": {
+    "permutation": {
+     "n": 5000,
+     "mean": -9.8167,
+     "sd": 0.0342,
+     "max": -9.6171,
+     "z": 16.11,
+     "p": 0.0
+    }
+   },
+   "verdict": "pass",
+   "notes": "5,000 random permutations of the 23 letter values in key.tsv on #13032 (450 mapped letter tokens): Z = +16.11, 0/5000."
+  },
+  "gaps": [
+   {
+    "item": "26 cipher words with receiving-sheet slips (including L28-L29 dittography/garble)",
+    "blocker": "illegible",
+    "detail": "Telegraph/clerk slips on the sole surviving receiving sheets leave 88/114 cipher words exact (77.2%) and 26 words marked."
+   }
+  ],
+  "key_evidence": "Decodes all 29 lines into A. J. Condey's 11 Feb 1876 dispatch reporting the 1 a.m. barracks breakout of 19 soldiers of the 6th and 21st detachments in San Luis Potosi; matches the key of palacios1876 (#4722) and tolentino1875b (Andrew Beling).",
+  "provenance": "contributed",
+  "texts": [
+   {
+    "doc": "13032",
+    "label": "Catalogue 13032 · 1876-02-11 · A. J. Condey (San Luis Potosi) -> Minister of War (Mexico City)",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "cipher_words": 114,
+    "holes": 26,
+    "read_share": 0.772,
+    "summary": "A. J. Condey reports from San Luis Potosi on 11 February 1876 that a squad rushed the guard of the 6th and 21st detachments at 1 a.m., allowing 19 soldiers to escape with rifles and bayonets due to lack of pay rather than rebellion."
+   }
+  ]
+ }
+}
