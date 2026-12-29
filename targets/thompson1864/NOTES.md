@@ -41,7 +41,7 @@ The cipher letters, in the order m a l b k c j d i e h f g z n y o x p w q v r u
 
 **Not the letter square with a key word.** Eckert told the court that he thought the dispatches were in the same cipher as the paper from Booth's trunk (Exhibit 7) and the cylinder from Benjamin's office (Exhibit 59), perhaps with another key [1]. The sheets in the file do not work in that way: for the known part no repeating key of 1 to 45 letters fits better than chance.
 
-Whether the numbers stood in the original letter or were put in by the War Department's clerks we do not know. The sheets are the Department's copies.
+**The numbers are probably older than the sheets.** The sheets are the War Department's copies. In 31 places the cipher letter is wrong and the number is still the right one, so the numbers were not worked out from the letters on these sheets. "in in" (sheet 1) is the same two signs twice, g21 j20, and the next i and n go on as if the second did not exist, so it was most likely copied twice. In "T[h]ousands" (sheet 3) the h is missing, and the next h, in "who", has 1 where 0 is due, as if the missing h had been counted. This last sign is weak by itself: the count also skips where no letter is missing (matter, our, army, surely, fighting, we). Together they make it likely that the numbers stood in the text that was copied. Whether that was the captured letter or a working copy, and whether the War Department's clerk or the writer of the letter, in his own fair copy, made these slips, we do not know.
 
 ## How the key was found, and the test
 
@@ -69,6 +69,22 @@ By chance about one in thirteen would pass this test. So the letters in brackets
 
 **"now garrisoned"** (sheet 1, line 8, numbers 9, 7, 2). The third letter is an e on the image, and the key then gives "nos". Two of three readers have e; so does the enlarged image. The number 2 is the next due for w, which would need a c. We read "no[w]". Bates's diary has "sufficiently garrisoned" for this place [2].
 
+## Key and count together (29 December 2026)
+
+The table above looks at each wrong letter with the sense in hand. `count_decode.py` does without the sense. Every sign gives its clear letter twice: by cipher letter and number, and by the count. Where a use of a letter is missing, the next use of that letter shows it. The script looks for the cheapest history of the 26 counts through sheets 1-4; it has no word list and no language model. One rule makes the output: the letter of the key stands, unless the count decides for another by a margin of 5 or more (`work/count_decode.tsv`).
+
+| | words of the first 191 as read |
+|---|---|
+| the key alone | 146 |
+| key and count | 178 |
+
+With the 88 words that have clear text beside them that is 266 of 279 (95.3%). **The class and the holes are not changed by this:** the count is part of the system, but the letters are still corrections of what stands on the sheet, and those are holes by README Conventions. Whether a letter given by the count may be counted as read is a question for the owner.
+
+- The new start of all counts at "the same" is found by the script itself, in that place and no other (with other costs, below, a second one appears in the same word in two runs of 20).
+- **What stays open, 13 words.** In nine the count leaves two letters for each doubtful sign, because two letters stood at the same number when both were spoilt, or one use is missing at either of two places: great, difficulty (a or d), delay, already (d or y; e or l), regard (e or r), have (a or r), and (n or r), way (s or y), would (l or p). In two it does not decide: advance, under. In "the same" the counts have just started again, so the wrong letter r fits at 0 and the script does not notice; the doubt shows only at the r of "our" three words on. In "thousands" the h is not on the sheet.
+- **Control** (`--control`): the slips are mended by the reading and 50 sound signs are spoilt at random, 20 times. Of 1,000 such slips 826 come back right, 160 are left as they stand and 14 come out wrong. One sound sign in 20 runs is changed wrongly. These slips are random; the clerk's are often look-alikes.
+- **Settings** (`--costs`): the costs of the kinds of slip were set by hand after `work/slips.tsv` was known, and lie near the rates found there; the margin was set after the first runs. So 178 is not a held-out figure. With every cost moved at random by up to a factor of 4.5, 20 times, 167 to 180 words come out as read. The key alone gives 146.
+
 ## History
 
 **Who wrote it.** The sheets have no name and no place. David Homer Bates, one of the War Department's cipher clerks, wrote in his diary on 16 October 1864 that a cipher dated Clifton, Canada, 13 October, "from Jake Thompson" to Jefferson Davis had come in that day [2]. Jacob Thompson was a Confederate agent in Canada. The attribution rests on Bates. His summary has three points: Washington is sufficiently garrisoned to hold until reinforced, Lincoln's re-election is almost certain, the South needs successes. The first of them is in no trial book; it is on sheet 1.
@@ -85,13 +101,14 @@ No print of the first 191 words was found. Searched for their wording, on 24 Dec
 
 - whole text: Benn Pitman, *The Assassination of President Lincoln and the Trial of the Conspirators* (1865); Ben: Perley Poore, *The Conspiracy Trial*, vols. 1 and 2 (1865); T. B. Peterson, *The Trial of the Assassins and Conspirators* (1865); Bates, *Lincoln in the Telegraph Office* (1907); William R. Plum, *The Military Telegraph* (1882), both volumes
 - the full-text search of the Internet Archive: "whip his hirelings", from the last part, is found in 53 items, among them newspapers of May and June 1865, the Report of the Secretary of War (1866) and William C. Edwards and Edward Steers, *The Lincoln Assassination: The Evidence* (2009). Nine phrases from the first 191 words were searched the same way; eight gave nothing, and "judges of that part" gave only texts on other matters
-- web searches for several phrases
+- web searches for several phrases, again on 29 December 2026
+- the volunteers' transcriptions of the War Department telegraph office's ledgers (Huntington Library, Eckert Papers, as harvested for `targets/eckert1862`; 55 items, one of them incomplete), for "hirelings", "Holcombe", "Jake Thompson" and "garrisoned" with "sufficiently": no copy of this letter
 
 The full-text search depends on machine-read text and misses phrases that are broken or misread. Not seen page by page: Edwards and Steers (2009), which prints papers of this file; Poore's third volume; William A. Tidwell, James O. Hall and David W. Gaddy, *Come Retribution* (1988). "No print found" means no more than that.
 
 ## Remaining gaps
 
-- 45 words of sheets 1-4 with a wrong letter or number - blocker: needs-physical-access; three readings of the sheets agree, so the slips are on them. The letter as Davis received it, or another copy, would settle them
+- 45 words of sheets 1-4 with a wrong letter or number - blocker: needs-physical-access; three readings of the sheets agree, so the slips are on them. Key and count together give 32 of them without the sense; 13 stay open. The letter as Davis received it, or another copy, would settle them
 - z with a blotted number (sheet 1, line 2, "carrier") - blocker: illegible; a blot covers it. By the count it should be 5
 - the first letter of "those" (sheet 6, line 4) - blocker: illegible; written over another letter. The clear text gives the word
 - the beginning of the clear text, if the War Department kept one - blocker: needs-physical-access; it is not among images 327-339 of the roll. Eckert's papers or the telegraph office's books may have it
@@ -100,7 +117,7 @@ The full-text search depends on machine-read text and misses phrases that are br
 
 The first 40 signs of sheet 1 and the first 40 words of image 327 were copied again before this folder was opened. All 40 numbers and 37 of 40 letters agree. The author of the check, after a second look, takes the three other letters as slips of the new copy. These signs are outside the part from which the key was made; as transcribed here they give *your dispatch received yesterday the*. The new copy taken as it stands gives 3 of the 5 words. All 40 clear words agree.
 
-The author also notes marks on lines 1 to 7 of sheet 1 that `transcription.txt` leaves out: dashes before *The carrier* and before *hence*, full stops after *the delay* and after *on his way*. They stand where our reading has a stop or a comma. We have not looked at them.
+The author also notes marks on lines 1 to 7 of sheet 1 that `transcription.txt` leaves out: dashes before *The carrier* and before *hence*, full stops after *the delay* and after *on his way*. They stand where our reading has a stop or a comma. Looked at on Fold3 on 29 December 2026: the two dashes and the two stops are there, and a third dash on the last line, after *success*.
 
 Copy and check: Team CIARA, with Claude Opus 5.5. No person took part. Sheets 2 to 6, the rest of sheet 1 and the answer of 19 October were not copied again.
 
@@ -121,7 +138,7 @@ All 38 places where the first two transcriptions differ are in `work/readers.tsv
 
 ## Escalation
 
-- [x] siblings: the answer of 19 October has the same key; it has no numbers and cannot mend the sheets. The long cipher letter further on in the roll (images 412-413) was not tried here
+- [x] siblings: the answer of 19 October has the same key; it has no numbers and cannot mend the sheets. The cipher letter on images 412-413 is another matter (seen 29 December 2026): a simple substitution, 1 = a, 2 = e, 3 = i, 4 = o, 5 = u and signs for some consonants, dated Washington, 15 April 1865, "I am happy to inform you that Pet has done his work well". The court heard it, and the sentence is in print since 1865 [4]. We read only the first lines, by eye; it has no bearing on this key
 - [x] clear-pages: images 327 and 337-338 used in full
 - [x] known-keys: Booth's square (image 215) and the known Confederate key words were tried on sheets 1-2 and do not fit
 - [x] print: see "In print or not"
@@ -145,6 +162,8 @@ The War Department's cipher clerks, on or about 16 October 1864, and Davis's off
 | `transcription.txt` | the six sheets, sign by sign |
 | `key.tsv` | the shift of each cipher letter |
 | `decode.py` | makes `decryption.txt`; `--check`, `--test`, `--count`, `--oct19` |
+| `count_decode.py` | key and count together, without the sense; `--control`, `--costs` |
+| `work/count_decode.tsv` | what it makes of every sign that does not simply fit |
 | `decryption.txt` | the unedited output of the key |
 | `reading.md` | the letter in sentences, with the letters the key does not give in brackets |
 | `work/words.tsv` | word by word: output of the key and reading |
@@ -158,3 +177,4 @@ The War Department's cipher clerks, on or about 16 October 1864, and Davis's off
 1. Eckert's testimony, 20 May 1865: Poore, vol. 2 (1865), pp. 57-59, <https://archive.org/details/conspiracytrialf02poor>; Pitman (1865), pp. 41-42.
 2. David Homer Bates, *Lincoln in the Telegraph Office* (1907), pp. 78-80, 282-283, 294-295, <https://archive.org/details/lincolnintelegra1907bate>.
 3. Bingham's argument in Pitman (1865), pp. 375-376.
+4. "Discussion on the motion to reject cipher letter", in Pitman (1865), about p. 69, quotes this sentence and says the paper was found at Morehead City; <https://archive.org/details/assassinationpr00herogoog>.
