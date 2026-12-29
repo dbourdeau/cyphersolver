@@ -2,12 +2,12 @@
 
 Status: read in part, open avenues
 
-Three letters in one key. 922 of 1053 words are exact (87.6%); no letter is under 79%. The key comes from the clear Polish beside the reply of 10 April 1771; two signs (bare r = p, D** = f) were added from the letter of 24 March itself, and x from unit 157.
+Three letters in one key. 926 of 1054 words are exact (87.9%); no letter is under 79%. The key comes from the clear Polish beside the reply of 10 April 1771; two signs (bare r = p, D** = f) were added from the letter of 24 March itself, and x from unit 157.
 
 | Letter | Words exact | Share | State |
 |---|---|---|---|
-| Wessel to Gomoliński, probably 1 March 1771 (unit 157) | 257 of 316 | 81.3% | read in part |
-| Gomoliński to Wessel, 16 March 1771 (unit 157) | 466 of 485 | 96.1% | read |
+| Wessel to Gomoliński, probably 1 March 1771 (unit 157) | 260 of 317 | 82.0% | read in part |
+| Gomoliński to Wessel, 16 March 1771 (unit 157) | 467 of 485 | 96.3% | read |
 | Wessel to Gomoliński, 24 March 1771 (unit 142, catalogue 4981) | 199 of 252 | 79.0% | read in part |
 
 The two letters of unit 157 were added on 29 December 2026 (issue #4992); see the last section. The next paragraphs are the notes of the letter of 24 March.
@@ -38,10 +38,10 @@ Pigpen (Freemason-type) substitution: 13 shapes (box, four open boxes, four corn
 - 47 probable words - blocker: workable; on most of them the two transcriptions agree and the sign itself is not the one the word needs (z for w or d, b for s): probably slips of the cipher clerk. A person's look at the scans (public, szukajwarchiwach.gov.pl) would tell a slip from a misread sign.
 - 6 restored words (trzeba, trudnościami, powiedzieć, kłaniam, Proszę, pewny), each with a sign left undecided - blocker: workable; same check.
 - The reply of 10 April (right column, with its own clear text) and the French letter on scans 35-37 - blocker: workable; same key, not done here.
-- Letter of 1 March: 47 words where the signs give another letter and 13 words with supplied or doubtful letters - blocker: workable; look at the dots of these signs on the public scans (list in `reading_1771-03-01.md`).
-- Letter of 16 March: 15 such words and 4 with supplied letters - blocker: workable; same check (list in `reading_1771-03-16.md`).
+- Letter of 1 March: 57 words where the signs give another letter, or with supplied or doubtful letters - blocker: workable; the contributor looked at 64 of these places again on 29 December 2026 and corrected four signs in the two letters; a second reader should look too (list in `reading_1771-03-01.md`).
+- Letter of 16 March: 14 such words and 4 with supplied letters - blocker: workable; same check (list in `reading_1771-03-16.md`).
 - The clear French postscript of the letter of 16 March (scans 61-62) - blocker: workable; not transcribed.
-- The right column of scan 47 (27 March 1771) - blocker: workable; the contributor offers a transcription.
+- Scan 47 (letters headed 16 and 27 March 1771): transcribed and decoded (`transcriptions/scan47.txt`, `decryption_scan47.txt`), not counted - blocker: workable; no reading and translation written yet.
 
 ## Escalation
 - [x] siblings: the reply of 10 April on the same scans gave the key; the Piasecki letters of the file are another system.
@@ -115,6 +115,7 @@ Krzysztof Atlasiewicz, with an AI model, found and read two letters that stand s
 - **Persons.** Wessel asks for assurance to *JP. Dzierżanowski*; Gomoliński answers that he has assured *JP. Gostyński*. So "Gostyński" is a cover name for Dzierżanowski. The same name stands in the reply of 10 April.
 - **Count.** Made by the review with a script: a word counts only if the signs give it letter by letter. The contributor had corrected such words without a mark; they are now in braces. In six places the review follows the signs where the contributor's text had another form: *lubo* and *tym* (for "o czym"), *akcesa*, *czyniono*, *szczegulnie*, and *proiektu* (for "proiektu tu"). *Generalność* is written gnilosc, gnalnosc, gnalnoc or genosc, partly under a stroke; where the reading writes it out it counts as a hole.
 - **Old clear letters.** An old hand wrote clear letters over about 60 lines of the right column and a few of the left. They are noted line by line in the transcription files. They come from the archive, not from the key.
-- **Not blind.** The contributor had the old letters in view and knew the reading when transcribing. The only blind test is scan 47, by the contributor's word; its transcription is not here.
+- **Not blind.** The contributor had the old letters in view and knew the reading when transcribing. The only blind part is four lines of scan 47, right column (d02 to d05, 13 words), by the contributor's word: read with the published key before the clear copy on scan 36 was opened, and all 13 agree apart from spelling. The rest of scan 47 has old letters above the lines. The signs were written down later.
 - **Checked by the review on the image:** the old letters on scan 57, right column, lines d01 to d18, stand there as noted, and they agree with the key. The other scans were not compared sign by sign. No person has checked the readings.
 - **Outside support, by the contributor:** K. Pułaski, *Teki Teodora Wessla* (1909), pp. 300-301. The print was not opened here.
+- **Second look at the signs (contributor, 29 Dec 2026):** four signs corrected in s58L-g03, s59L-g12, s59L-g13 and s55R-d14; in the other places the sign on the paper really is another one. In s59L-g09 the signs give *wszytko iey to*; the first text had left out *iey*. Still doubtful: the second n sign of *cartonyask* (s58L-g05), the blotted sign in s56L-g06 and the second sign of *te* (s59R-d01). The review did not compare these with the scans.
