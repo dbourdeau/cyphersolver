@@ -4,7 +4,7 @@ Status: **already solved** (deciphered in 1922, on the page; 21 of 23 cipher wor
 
 | Letter | Date | Clean cipher words | State |
 |---|---|---|---|
-| [DCXXI.6.537.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/6/537/2/DCXXI.6.537.2.0001.jpg) | 15 July 1922 | 19 of 20 | decoded, not read |
+| [DCXXI.6.537.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/6/537/2/DCXXI.6.537.2.0001.jpg) | 15 July 1922 | 19 of 20 | read (review of PR #4795, an AI agent) |
 | [DCXXI.6.563.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/6/563/2/DCXXI.6.563.2.0001.jpg) | 10 August 1922 | 2 of 3 | decoded, not read |
 
 **Key.** The number alphabet of seavell1923, 04 = a to 30 = z, with 6 = a and 5 = b. `mexico5/held.json` already reads a letter of February 1922 by the same writer with it (DCXXI.4.380.1).
