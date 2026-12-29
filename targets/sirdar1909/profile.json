@@ -103,6 +103,12 @@
    "kind": "reading",
    "what": "Key v1 applied to the 40 letters of HIL/64/400 (decryption_400.txt, unedited): 'kindly wire me any remarks you may have to make', 5 of 10 words sure, 5 probable; 10 cipher words, 5 holes (the five probable words); a text under 40 cipher words has the short-text floor (at most 2 holes), so with 5 it is read in part by the floor.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Independent blind transcription of HIL/64/400 from the native-resolution Durham IIIF region by Jakub Frąckiewicz with Gemini: 39/40 on first blind pass (group 4 first letter c/e) and 40/40 confirmed on re-inspection; looped g in Vdugk/yBypg and crossed x in cesux/exyBp/xdwet verified; decode_400.py reproduces decryption_400.txt verbatim.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -116,7 +122,8 @@
   ],
   "verification": [
    "statistical test",
-   "historical consistency"
+   "historical consistency",
+   "independent verification"
   ],
   "validation": {
    "date": "2026-11-27",
@@ -140,6 +147,12 @@
     "role": "new cipher",
     "note": "catalogue 2907, found and first transcribed by the wave 16 Durham sweep (research/sweep_2026-11-15_wave16_durham), as agreed under #969",
     "date": "2026-11-15"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "note": "Independent blind transcription and glyph verification of HIL/64/400 (40/40 letters) against native-resolution Durham IIIF scan, with Gemini",
+    "date": "2026-12-29"
    }
   ],
   "key_file": "verification/key_v1.tsv",
