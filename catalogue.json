@@ -15586,7 +15586,8 @@
     "date": "2026-11-02",
     "by": "claude frame check p01"
    },
-   "repository": "ags"
+   "repository": "ags",
+   "known": "The edition Archivo Documental Español (Negociaciones con Francia), vol. IV, prints pieces of this bundle, K. 1498 nos. 25 to 53 among them, and says which are in cipher. Seen in search extracts only, so it is not known whether every piece is printed."
   },
   {
    "id": 620,
@@ -47151,7 +47152,7 @@
    "shelfmark": "AGAD, zesp. 338, 1/338/0/1/128, 130, 143 (no decipherment noted); 131 read in part (targets/agad131/); siblings 129, 132-136, 138, 140-142 (solved)",
    "folio_note": "scans online",
    "cls": "A",
-   "status": "29 Dec 2026: nos. 128 and 143 read in part (84.5% and 83.6% of the words) with the grilles of targets/agad130 (issue #4499); no. 128 has an old decipherment on page 3 of its unit. 10 Nov 2026: no. 131 read in part by Prabal Gupta with the key of letter 446 applied unchanged (issue #331, targets/agad131/): about 435 of some 460 cipher words read. Earlier: Catalogue: nos. 135-142 'z interlinearnem rozwiązaniem', 129 'szyfr rozwiązany', 132 'z rozwiązaniem szyfru'; 131 'nierozszyfrowany', 143 'częściowo szyfr nierozwiązany'.",
+   "status": "10 Nov 2026: no. 131 read in part by Prabal Gupta with the key of letter 446 applied unchanged (issue #331, targets/agad131/): about 435 of some 460 cipher words read. Earlier: Catalogue: nos. 135-142 'z interlinearnem rozwiązaniem', 129 'szyfr rozwiązany', 132 'z rozwiązaniem szyfru'; 131 'nierozszyfrowany', 143 'częściowo szyfr nierozwiązany'.",
    "why": "Interlinear siblings give a key directly, which may read the unsolved letters and the Branicki family ciphers.",
    "importance": 3,
    "solvability": 5,
@@ -47216,7 +47217,7 @@
    "repository": "agad",
    "outcome": "attempted, open",
    "known": "No. 131 is read in part in targets/agad131/ (agad131.html, read after matching with the key of letter 446 from branicki1757, Prabal Gupta): 576 French cipher words with 22 holes (96.3%), held at read in part because three cipher signs and code 190 are unread and the two transcription passes are not settled on the scans. Nos. 129, 132-136, 138 and 140-142 carry a decipherment of the time (catalogue description; not checked here).",
-   "open": "The open words of nos. 128, 130 and 143 (targets/agad130); no. 131 is in targets/agad131.",
+   "open": "Nos. 128, 130 and 143 (143 'częściowo szyfr nierozwiązany'): no decipherment noted, scans online. No. 128 p. 1 attempted by Jakub Frąckiewicz (issue #2732, 12 Dec 2026, with Grok 4.7): 17 lines, 312 letters, French letter statistics (IC 0.069); simple substitution, keyed columnar widths 15-18, rail fence 2-8 and the 17 x 17 grille of 129 negative with matched controls, and the 18 x 18 grille of targets/agad130 negative (round-18 review); a grille on the real cell layout of the page is the open route; recorded in targets/agad130/NOTES.md (his transcription not filed yet; the vetting counted about 13 lines on 128 p. 1 against his 17). No. 143 p. 3: his provisional 378-letter reading of 12 of 18 lines (not filed) rejects the 446 key, as targets/agad130 did. No. 130 is read in part in targets/agad130 (scans 5-6). Nos. 137 and 139 are in neither list. In no. 131: code 190, three cipher signs, the conjectures 185 and 275.",
    "as_of": "2026-12-20"
   },
   {
@@ -406656,7 +406657,9 @@
     ]
    },
    "repository": "bl",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "read elsewhere: Serrano, Correspondencia diplomática II, pp. 263-265",
+   "known": "Serrano prints two letters to Requesens, both dated 28 November 1567, from the minutes in Simancas (Estado, leg. 904, nos. 26 and 134). Their subjects match item 42. Gayangos dates the pair 28-29 November. The British Library copies were not compared."
   },
   {
    "id": 8701,
@@ -520579,7 +520582,8 @@
     ]
    },
    "hunt_lane": "france_depts",
-   "repository": "an"
+   "repository": "an",
+   "known": "Grimoard, Lettres et mémoires de Turenne I (1782), p. 516, prints a letter from Mlle de Bouillon to Turenne of April 1651, with gaps. The extract shows both 5 and 8 April beside it, so the date of this letter has to be checked on the page."
   },
   {
    "id": 11576,
@@ -578779,6 +578783,308 @@
    },
    "ark": "",
    "scored": "vetted"
+  },
+  {
+   "id": 13115,
+   "counted": true,
+   "year": 1782,
+   "date": "17 January 1782",
+   "title": "Philip Francis to Gerard Gustavus Ducarel, 17 January 1782: three runs of an unexplained number cipher",
+   "correspondents": "Philip Francis -> Gerard Gustavus Ducarel",
+   "place": "London",
+   "language": "English and French",
+   "region": "England",
+   "period": "1701-1800",
+   "shelfmark": "Printed: Parkes and Merivale, Memoirs of Sir Philip Francis II (1867), pp. 214-216, from Francis's letter-book (present location not checked)",
+   "folio_note": "43 numbers in three runs (24, 7, 12) and three single codes (29, 11, 121). Eleven codes are explained between the lines.",
+   "cls": "B",
+   "status": "Number cipher printed from the letter-book. Runs: 64 57 15 26 32 63 75 56 73 9 34 84 42 7 95 46 1 57 28 13 37 19 115 52 (p. 214); 64 20 13 72 96 26 1 (p. 215); 9 48 16 39 47 95 99 1 60 37 41 65 (p. 216). The runs are not explained. Merivale says on p. 5 that he has not unravelled the cipher.",
+   "why": "Francis writes about the attack on Warren Hastings and the East India Company. Explained codes: 12 the Company, 17 Hastings, 21 Parliament, 22 the Court of Directors, 23 Impey, 31 Barwell, 79 the King, 108 27 écossais, 112 Chambers, 119 Francis himself, 120 Lord North.",
+   "importance": 3,
+   "solvability": 2,
+   "difficulty": 4,
+   "score_note": "Scored from the printed page. 43 numbers are too few to break alone; the letter-book probably has more.",
+   "verify": "Find the letter-book (Francis papers, British Library) and read its other cipher letters and their interlined explanations.",
+   "links": [
+    {
+     "label": "Page 214",
+     "href": "https://archive.org/details/cu31924088024447/page/n227/mode/1up"
+    },
+    {
+     "label": "Page 215",
+     "href": "https://archive.org/details/cu31924088024447/page/n228/mode/1up"
+    },
+    {
+     "label": "Page 216",
+     "href": "https://archive.org/details/cu31924088024447/page/n229/mode/1up"
+    }
+   ],
+   "seen": "image",
+   "source": "GitHub issue #4901 (Andrew Aymeloglu); row checked and written by the maintainers",
+   "needs_archive_scan": "yes",
+   "access_note": "Printed text online; the letter-book has not been located.",
+   "prior_art": "See the vetting block. Different from catalogue 1609 (Francis to Clive).",
+   "vetting": {
+    "date": "2026-12-29",
+    "by": "review of the issue by an AI agent for the maintainers",
+    "seen": {
+     "kind": "facsimile",
+     "where": "archive.org cu31924088024447, pp. 214-216, read on the page images on 29 Dec 2026",
+     "extent": "43 numbers in three runs, three single codes",
+     "cipher": "Numbers from 1 to 121 printed inside clear text; the three runs have no explanation, eleven codes have one between the lines."
+    },
+    "prior_art": {
+     "decode": "known.py on Ducarel, Philip Francis (list and record dumps of DECODE held here): no record. The live DECODE site was not queried in this review.",
+     "tomokiyo": "Web search for Cryptiana with Ducarel, Philip Francis: no entry found; the site itself refuses scripts and was not opened.",
+     "lasry": "known.py and the HCPortal register with Ducarel, Philip Francis: nothing; no work by Lasry on this letter found by web search.",
+     "edition": "This is the printed edition; the editor did not solve the cipher (p. 5, quoted by the finder). Volume I and the rest of volume II were not read for other cipher letters.",
+     "literature": "Web search on Ducarel, Philip Francis with cipher terms (29 Dec 2026): no decipherment found."
+    },
+    "key_check": "No key found. The eleven explained codes are names and one word; they do not occur in the three runs.",
+    "duplicates": "Catalogue 1609 is a letter of Francis to Clive of 1774, not this one. No other entry, lead or target.",
+    "searches": [
+     {
+      "query": "known.py Ducarel, Philip Francis",
+      "result": "no entry for this letter"
+     },
+     {
+      "query": "HCPortal register (local copy) Ducarel, Philip Francis",
+      "result": "0 hits"
+     },
+     {
+      "query": "web: Ducarel, Philip Francis, cipher, deciphered",
+      "result": "no decipherment found"
+     }
+    ],
+    "verdict": "open"
+   },
+   "ark": "",
+   "access": "archive",
+   "scored": "vetted",
+   "repository": "bl"
+  },
+  {
+   "id": 13116,
+   "counted": true,
+   "year": 1632,
+   "date": "17 October 1632",
+   "title": "Louis XIII to La Grange aux Ormes, 17 October 1632: one line in letter cipher, key not found by Avenel",
+   "correspondents": "Louis XIII (Richelieu) -> La Grange aux Ormes, envoy with Gustavus Adolphus",
+   "place": "Narbonne",
+   "language": "French",
+   "region": "France",
+   "period": "1611-1650",
+   "shelfmark": "Printed: Avenel, Lettres du cardinal de Richelieu IV (1861), no. CCVI, pp. 390-392, from the original then owned by M. de Sailly",
+   "folio_note": "29 signs: 27 letters and one special sign used twice.",
+   "cls": "B",
+   "status": "After \"je continueray tousjours à contribuer ce qui dépendra de moy\": u o a x q a x e f o f g f i c q a h a x y x [sign] o m p u [sign] k. Avenel's note: \"Nous n'avons point trouvé le chiffre qu'avait Richelieu avec La Grange aux Ormes.\"",
+   "why": "A royal letter on the alliance with Sweden, a month before Gustavus Adolphus died.",
+   "importance": 3,
+   "solvability": 2,
+   "difficulty": 4,
+   "score_note": "Scored from the printed page. 29 signs are too few alone, but Avenel's note 2 calls the letter a circular to the French ministers abroad: a copy to another envoy could give the clear words.",
+   "verify": "Look for the same circular of 17 October 1632 to other envoys, in clear.",
+   "links": [
+    {
+     "label": "Page 390",
+     "href": "https://archive.org/details/lettresinstructi04richuoft/page/n399/mode/1up"
+    },
+    {
+     "label": "Page 392",
+     "href": "https://archive.org/details/lettresinstructi04richuoft/page/n401/mode/1up"
+    },
+    {
+     "label": "Volume VIII, corrections",
+     "href": "https://archive.org/details/lettresinstruct00avengoog"
+    }
+   ],
+   "seen": "image",
+   "source": "GitHub issue #4901 (Andrew Aymeloglu); row checked and written by the maintainers",
+   "needs_archive_scan": "no",
+   "access_note": "The printed page is online. The original was in private hands in 1861.",
+   "prior_art": "See the vetting block.",
+   "vetting": {
+    "date": "2026-12-29",
+    "by": "review of the issue by an AI agent for the maintainers",
+    "seen": {
+     "kind": "facsimile",
+     "where": "archive.org lettresinstructi04richuoft, p. 392, read on the page image on 29 Dec 2026",
+     "extent": "29 signs in one run",
+     "cipher": "Small letters and one special sign (twice) after clear text; no decipherment printed."
+    },
+    "prior_art": {
+     "decode": "known.py on La Grange aux Ormes (list and record dumps of DECODE held here): no record. The live DECODE site was not queried in this review.",
+     "tomokiyo": "Web search for Cryptiana with La Grange aux Ormes: no entry found; the site itself refuses scripts and was not opened.",
+     "lasry": "known.py and the HCPortal register with La Grange aux Ormes: nothing; no work by Lasry on this letter found by web search.",
+     "edition": "Avenel IV prints it unread. His corrections in volume VIII (archive.org lettresinstruct00avengoog, machine text) change only the note on the signature at p. 392 (\"contre-signée Bouthillier\") and do not touch the cipher.",
+     "literature": "Web search on La Grange aux Ormes with cipher terms (29 Dec 2026): no decipherment found."
+    },
+    "key_check": "No key found or tested. Avenel did not find one.",
+    "duplicates": "No entry, lead or target. Different from catalogue 12212 (Richelieu to du Tour, 1617).",
+    "searches": [
+     {
+      "query": "known.py La Grange aux Ormes",
+      "result": "no entry for this letter"
+     },
+     {
+      "query": "HCPortal register (local copy) La Grange aux Ormes",
+      "result": "0 hits"
+     },
+     {
+      "query": "web: La Grange aux Ormes, cipher, deciphered",
+      "result": "no decipherment found"
+     }
+    ],
+    "verdict": "open"
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "unidentified"
+  },
+  {
+   "id": 13117,
+   "counted": true,
+   "year": 1708,
+   "date": "3 September 1708",
+   "title": "Ferenc Szluha to Miklós Bercsényi, 3 September 1708: a postscript with 30 unexplained numbers",
+   "correspondents": "Ferenc Szluha -> Miklós Bercsényi",
+   "place": "Érsekújvár (Nové Zámky)",
+   "language": "Hungarian",
+   "region": "Central Europe",
+   "period": "1701-1800",
+   "shelfmark": "Printed: Archivum Rákóczianum I/IX (ed. Thaly, 1883), no. 386, p. 534, from the original then owned by Thaly",
+   "folio_note": "30 numbers in three runs (5, 16, 9), 28 different.",
+   "cls": "B",
+   "status": "P. S. 20. 86. 19. 13. 28. és 38. 12. 94. 51. 14. 49. 39. 24. 82. 33. 21. 29. 31. 59. 63. 75. németrűl való 104. 24. 26. 10. 11. 74. 63. 205. 103. az kit felől megírtam. Printed with no explanation.",
+   "why": "A letter to the second man of Rákóczi's war of independence, on a secret source or person named above in the letter.",
+   "importance": 2,
+   "solvability": 1,
+   "difficulty": 5,
+   "score_note": "Scored from the printed page. 30 numbers, almost all used once: it needs a key.",
+   "verify": "Test the Rákóczi-period keys (Fiedler II, Révay, Láng, DECODE). Lead 1904 has a later cipher letter of Szluha.",
+   "links": [
+    {
+     "label": "Page 534",
+     "href": "https://archive.org/details/archivumrkczian00trgoog/page/n574/mode/1up"
+    }
+   ],
+   "seen": "image",
+   "source": "GitHub issue #4827 (Andrew Aymeloglu); row checked and written by the maintainers",
+   "needs_archive_scan": "no",
+   "access_note": "The printed page is online. The original is not located.",
+   "prior_art": "The contributor searched DECODE and the web: no match. See the vetting block.",
+   "vetting": {
+    "date": "2026-12-29",
+    "by": "review of the issue by an AI agent for the maintainers",
+    "seen": {
+     "kind": "facsimile",
+     "where": "archive.org archivumrkczian00trgoog, p. 534, read on the page image on 29 Dec 2026",
+     "extent": "30 numbers in three runs, 28 different, from 10 to 205",
+     "cipher": "Numbers with full stops between clear Hungarian words in an autograph postscript; no explanation printed."
+    },
+    "prior_art": {
+     "decode": "known.py on Szluha, Bercsényi (list and record dumps of DECODE held here): no record. The live DECODE site was not queried in this review.",
+     "tomokiyo": "Web search for Cryptiana with Szluha, Bercsényi: no entry found; the site itself refuses scripts and was not opened.",
+     "lasry": "known.py and the HCPortal register with Szluha, Bercsényi: nothing; no work by Lasry on this letter found by web search.",
+     "edition": "This is the printed edition; Thaly gives no reading. The contributor found none elsewhere in the volume.",
+     "literature": "Web search on Szluha, Bercsényi with cipher terms (29 Dec 2026): no decipherment found."
+    },
+    "key_check": "The key of targets/bercsenyi1711 does not fit: 16 of the 28 numbers are not in it. The other Rákóczi-period keys (Fiedler II pp. 623-651, Révay, Láng, DECODE) were not tested.",
+    "duplicates": "Lead 1904 (MNL OL P 396 no. 7952, 1710) is another letter of Szluha. No other entry or target.",
+    "searches": [
+     {
+      "query": "known.py Szluha, Bercsényi",
+      "result": "no entry for this letter"
+     },
+     {
+      "query": "HCPortal register (local copy) Szluha, Bercsényi",
+      "result": "0 hits"
+     },
+     {
+      "query": "web: Szluha, Bercsényi, cipher, deciphered",
+      "result": "no decipherment found"
+     }
+    ],
+    "verdict": "open"
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "print"
+  },
+  {
+   "id": 13119,
+   "counted": true,
+   "year": 1814,
+   "date": "16 September 1814",
+   "title": "Marescalchi to the Duc de Dalberg, 16 September 1814: a passage the Vienna police did not decipher",
+   "correspondents": "Ferdinando Marescalchi -> Emmerich Joseph, Duc de Dalberg",
+   "place": "Parma",
+   "language": "French",
+   "region": "Italy",
+   "period": "1801-1900",
+   "shelfmark": "Printed: Weil, Les dessous du Congrès de Vienne I (1917), no. 149, pp. 121-122, from the Vienna police archive (F. 2. 4121 ad 3565)",
+   "folio_note": "13 numbers and a few signs inside clear French words.",
+   "cls": "B",
+   "status": "Intercepted letter. The passage reads: § § § 565 qu'il ne 885, 601, 711 a se 901. Loin de 1805 de [box] Gr. est à 400. Les 393 ne manquent et de tous les côtés. V ou 581 928 mais il 326 qu'il est 923 1139. Weil's note 2: \"Partie non déchiffrée de la lettre.\"",
+   "why": "Follows the news that Napoleon has moved to Marciana on Elba. Written to a French plenipotentiary at the Congress of Vienna.",
+   "importance": 3,
+   "solvability": 1,
+   "difficulty": 5,
+   "score_note": "Scored from the printed page. 13 code numbers, each once: it needs the key.",
+   "verify": "Ask for the key in lead 1689 (Stadtarchiv Worms, 159 Nr. 0778). Check whether the Vienna file survived the fire of 1927.",
+   "links": [
+    {
+     "label": "Page 121",
+     "href": "https://archive.org/details/lesdessousducong01weiluoft/page/n148/mode/1up"
+    },
+    {
+     "label": "Page 122",
+     "href": "https://archive.org/details/lesdessousducong01weiluoft/page/n149/mode/1up"
+    }
+   ],
+   "seen": "image",
+   "source": "GitHub issue #4901 (Andrew Aymeloglu); row checked and written by the maintainers",
+   "needs_archive_scan": "yes",
+   "access_note": "Printed text online. The key in Worms is not online.",
+   "prior_art": "See the vetting block.",
+   "vetting": {
+    "date": "2026-12-29",
+    "by": "review of the issue by an AI agent for the maintainers",
+    "seen": {
+     "kind": "facsimile",
+     "where": "archive.org lesdessousducong01weiluoft, p. 122, read on the page image on 29 Dec 2026",
+     "extent": "13 different numbers from 326 to 1805, with § signs and a box",
+     "cipher": "Code numbers inside clear French words; the editor notes that the passage was not deciphered."
+    },
+    "prior_art": {
+     "decode": "known.py on Marescalchi, Dalberg (list and record dumps of DECODE held here): no record. The live DECODE site was not queried in this review.",
+     "tomokiyo": "Web search for Cryptiana with Marescalchi, Dalberg: no entry found; the site itself refuses scripts and was not opened.",
+     "lasry": "known.py and the HCPortal register with Marescalchi, Dalberg: nothing; no work by Lasry on this letter found by web search.",
+     "edition": "This is the printed edition; it leaves the passage unread. Fournier, Die Geheimpolizei auf dem Wiener Kongress (1913), was searched by name in machine text: one passing mention and the index, not this letter.",
+     "literature": "Web search on Marescalchi, Dalberg with cipher terms (29 Dec 2026): no decipherment found."
+    },
+    "key_check": "No key tested. Lead 1689 (Dalberg's ciphers and key, Stadtarchiv Worms 159 Nr. 0778) may hold it; it is not online.",
+    "duplicates": "No entry, lead or target for this letter; lead 1689 is key material of the same recipient.",
+    "searches": [
+     {
+      "query": "known.py Marescalchi, Dalberg",
+      "result": "no entry for this letter"
+     },
+     {
+      "query": "HCPortal register (local copy) Marescalchi, Dalberg",
+      "result": "0 hits"
+     },
+     {
+      "query": "web: Marescalchi, Dalberg, cipher, deciphered",
+      "result": "no decipherment found"
+     }
+    ],
+    "verdict": "open"
+   },
+   "ark": "",
+   "access": "archive",
+   "scored": "vetted",
+   "repository": "unidentified"
   }
  ]
 }

@@ -148,18 +148,13 @@ Every marked cell, with the reading kept and the ground. A = pass A, B = pass B,
   - blocker: illegible; nothing on the leaf supplies it; a lost sheet is possible.
 - The order 0, 2, 1, 3 of the positions - blocker: no-key-material; found by the score, not explained.
 - The year of the heading ("17?2" against a content of 1766-67) - blocker: illegible.
-- No. 128: 11 of 71 words with a marked letter - blocker: illegible (slips and look-alike signs; the old sheet confirms the words).
-- No. 143: 22 of 134 words with a marked letter, and the closing figures - blocker: workable (a second blind copy from the scan).
 
 ## Not in this target (open)
 
 - **130, scans 2-3**: another letter in the same unit (clear French with a block of spaced cells of 1-3 letters, about
   38 lines, before "mon cher Abbé"); not read; no key candidate; key 446 rejected (H1).
-- **143, scan 3** and **128, page 1**: open here until 28 December 2026; both are now read in part with the grilles of this folder, see
-  "Letters no. 128 and no. 143" below. Before that, Jakub Frąckiewicz (issue #2732, 12 Dec 2026, with Grok 4.7) had made the first
-  transcription of no. 128 (17 lines, 312 letters), found French letter statistics and so a probable transposition, and made a provisional
-  copy of 12 of the 18 lines of no. 143 (378 letters, not filed). The earlier negative tests of the grilles on no. 128 took one letter
-  per cell; the cells hold one to four letters, so those tests could not find the right grille.
+- **143, scan 3** (3 March 1771, to "Votre Altesse"): a block of 1-4-letter fragments and a few figures; not read. Jakub Frąckiewicz (issue #2732, 12 Dec 2026, with Grok 4.7) made a provisional 378-letter reading of 12 of its 18 lines (not filed) and rejects the key of letter 446 on it, as H1 here did.
+- **128, p. 1** (attempted, open; issue #2732, Jakub Frąckiewicz with Grok 4.7): his first transcription has 17 lines, 312 letters (line lengths 17, 17, 17, 17, 17, 18, 18, 18, 19, 18, 19, 20, 17, 18, 19, 20, 23), IC 0.069, e 48 times (15.4%), then n 27, a 25, s 23: French letter statistics, so probably a transposition of French. Four searches, each with a same-length French control that the same search recovers, are negative: simple substitution, keyed columnar widths 15-18, rail fence 2-8 and variants, and the 17 x 17 grille of letter 129 (scans 2-3 of 130) on the first 17 letters of each line. The round-18 review (20 Dec 2026) recounted his block (as stated) and added one more negative: the 18 x 18 grille G0 of this target (81 holes) on the 312 letters laid in rows (padded to 324), all 24 position orders, best -6.32 per letter on `fr-1750-nospace`, worse than the raw text (-5.75). Each of these only rejects that layout. Open: a grille laid on the real cell layout of the page (the best open route); the catalogue vetting of 4 Nov 2026 counted about 13 lines on 128 p. 1 against his 17, to be checked on the scan; his disputed letters (u/n, c/e, j/i) to be marked in the block before it is filed; the cover of 128 carries the pencil note "Części listu szyfrem (rozwiązany)" (part of the letter in cipher, solved), so a decipherment may once have been filed in the fonds. His transcription is not filed here yet; the image of 128 was not opened by the review (szukajwarchiwach needs Chrome). Clear pages of 128: a woman to an abbé; Rosen at Białystok (his summary).
 - The sister letters 132-136, 138, 140-142 (marked solved in catalogue 1580) were not retrieved (the archive's site refused
   scripted access); 129 was downloaded by Brice Dudout and used only for letter shapes.
 
@@ -236,34 +231,3 @@ median -2.986; **p < 0.001**. The same test on no. 143 scan 3 does not apply: th
 **Transcription doubts (scans 2-3).** 60 of 646 positions differ between the passes (both readings in
 `s2-3_passes.txt` and in the A|B lines of `s2-3_decryption.txt`). Cells read otherwise than written are listed in
 `s2-3_reading.md` (Weak points).
-
-## Letters no. 128 and no. 143 (issue #4499, added 29 December 2026)
-
-Krzysztof Atlasiewicz, with Claude (Opus 5.6), found that Brice Dudout's two grilles open two more letters of the series, unchanged:
-the 17 x 17 grille (`s2-3_key.tsv`, turns 0, 3, 2, 1) no. 128, page 1, and the 18 x 18 grille (`key.tsv`, turns 3, 2, 1, 0) no. 143, scan 3, right-hand page.
-`nr128_143_decode.py` gives the decryptions.
-
-| Letter | Words | Holes | Share | Score per letter | Best of 200 random grilles | z |
-|---|---|---|---|---|---|---|
-| no. 128 | 71 | 11 | 0.845 | -2.173 | -5.255 | 19.3 |
-| no. 143, copy made before the key | | | | -3.083 | -4.312 | 12.9 |
-| no. 143, corrected copy | 134 | 22 | 0.836 | -2.509 | -4.252 | 17.3 |
-
-The test is the review's own: model `fr-1750-nospace`, random grilles with one hole per orbit (seed 45), each with its best of the 24 orders of the turns.
-The author's test with a trigram model gives the same result (-2.38 against -3.27; -2.56 against -2.98 for the copy made before the key).
-
-**No. 128 was already deciphered in its time.** The author reports that page 3 of the unit, a separate sheet in another hand, is a full
-decipherment of page 1. The author saw it only after the reading was made and posted. So this is not a first reading, and the sheet is an independent check: 309 of
-the 326 letters of the output stand in it in the same order (recounted by the review from the author's copy of the sheet). Two places differ: the cipher has "Mr de Rosen" and "ses esprits", the sheet "Mr Rosen" and "les esprits".
-
-**No. 128, what it says.** The writer, a woman, was very pleased with the news; Mr de Rosen has told the commission all that he saw at Białystok; reasonable people
-side with the Grand General. Undated. The author thinks that the writer is Maria Radziwiłłowa, niece of Hetman Jan Klemens Branicki, from a comparison by eye with letters
-1/338/0/1/1964 and 1965, which the archive gives to her; not checked here.
-
-**No. 143, what it says.** News of early March 1771 on the Bar Confederation: a protest of the Generality at Vienna about Prussian artillery used against Częstochowa,
-French officers with "Mr Murier" (probably Dumouriez), hopes after the fall of Choiseul. No old decipherment was seen; scans 1-2 of the unit were not looked at. The identifications of persons are the author's.
-
-**Limits.** One transcription of each letter, by one AI reader; about seven cells of no. 128 and 42 of 324 of no. 143 were corrected after the text was known.
-The scans were not opened by the review. No person has checked the transcriptions or the readings.
-
-Credits: Krzysztof Atlasiewicz (matching of the keys, transcriptions, readings, translations); Brice Dudout (both grilles); Jakub Frąckiewicz (first transcription of no. 128).
