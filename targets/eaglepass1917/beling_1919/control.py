@@ -3,7 +3,7 @@
 Evaluates ../key.tsv (recovered on 23 Nov 2026 from the 17 April 1917 telegram alone) unchanged against 5,000 random
 26-letter permutations on the repository's es-modern character 4-gram model (lang/lm.py):
   1. All 129 cipher letters of N1175 (including telegraph slips).
-  2. The 62 letters of the 10 straight-read cipher words alone.
+  2. The 60 letters of the straight-read cipher runs alone (excluding 2-letter 'se').
 """
 import math, pathlib, random, re, sys
 
@@ -100,7 +100,7 @@ def main():
         ct[21:35],    # XXZWFPQZXSZVWPC -> a inmediaciones
         ct[38:51],    # JBXYPIZWTPWTX -> juarez intenta
         ct[60:73],    # CBYEXYXXTXSXY -> sur para atacar
-        ct[95:108],   # ZWMVYFXSZVWPC -> informaciones
+        ct[96:109],   # ZWMVYFXSZVWPC -> informaciones
     ]
     _, _, _, z_str, exc_str, _ = run_test("N1175 straight-read runs", model, key, straight_spans, 19190615)
 

@@ -78,7 +78,7 @@
   ],
   "summary": "Simple substitution with a reciprocal alphabet made from the keyword TIRANO: TIRANOBCDEFGHJKLMPQSUVWXYZ folded on itself, giving A-X, B-U, C-S, D-Q, E-P, F-M, G-L, H-K, I-Z, N-W, O-V, R-Y, with T and J standing for themselves; irregular group lengths, word division lost. The 1917 telegram fixed 21 letters and predicted I=z, J=j, K=h, H=k; the held-out 14 June 1919 telegram (beling_1919/) confirms I=z, J=j, and K=h directly in clear Spanish words.",
   "symbol_kind": "letters",
-  "distinct_symbols": 24,
+  "distinct_symbols": 25,
   "homophones": {
    "used": false
   },
@@ -206,7 +206,7 @@
     "key matching",
     "statistical test"
    ],
-   "what": "Andrew Beling, with AI agents: located unread 14 June 1919 sibling telegram Montalvo v5 N1175 (AHSEDENA XI/481.5/78, pp. 86-88, labelled 'clave treinta y uno' and originating from Eagle Pass) and transcribed the original received form (p. 88, 129 letters) in beling_1919/. Applying the frozen 1917 key.tsv unchanged reads the message end to end (10/19 cipher words exact = 52.6%, or 9/19 = 47.4% without the sheet's typed y-over-i correction in xsx[y/i]s; 9 telegraph/enciphering slips) and directly attests three previously unseen TIRANO-fold predictions: I=z (Juárez, simpatizadores), J=j (Juárez), and K=h (5x in Chihuahua). Held-out 5,000-trial permutation control (beling_1919/control.py, es-modern 4-gram): full 129 letters real -3.689 vs null -7.799 +/- 0.718 (z = 5.73, 0/5,000 exceedances, p = 0.0002); straight-read runs (60 letters) real -1.502 vs null -6.018 +/- 0.747 (z = 6.04, 0/5,000, p = 0.0002).",
+   "what": "Andrew Beling, with AI agents: located unread 14 June 1919 sibling telegram Montalvo v5 N1175 (AHSEDENA XI/481.5/78, pp. 86-88, labelled 'clave treinta y uno' and originating from Eagle Pass) and transcribed the original received form (p. 88, 129 letters) in beling_1919/. Applying the frozen 1917 key.tsv unchanged reads the message end to end (10/19 cipher words exact = 52.6%, or 9/19 = 47.4% without the sheet's typed y-over-i correction in xsx[y/i]s; 9 telegraph/enciphering slips) and directly attests three previously unseen TIRANO-fold predictions: I=z (Juárez, simpatizadores), J=j (Juárez), and K=h (5x in Chihuahua). Held-out 5,000-trial permutation control (beling_1919/control.py, es-modern 4-gram): full 129 letters real -3.689 vs null -7.799 +/- 0.718 (z = 5.73, 0/5,000 exceedances, p = 0.0002); straight-read runs (60 letters) real -1.476 vs null -6.018 +/- 0.765 (z = 5.94, 0/5,000, p = 0.0002).",
    "result": "worked"
   }
  ],

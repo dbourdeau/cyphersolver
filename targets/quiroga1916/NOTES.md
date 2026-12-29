@@ -1,6 +1,6 @@
 # Lt. Col. A. López Manzano (Veracruz) to Lt. Col. A. Quiroga (La Antigua), 21 January 1916
 
-Status: read in part (Andrew Beling, with AI agents, 29 December 2026). 3 of 4 cipher words come straight from `key.tsv` (75.0%), 1 hole (`mañan[a]`), and 22 of 23 cipher groups (95.7%) decode without emendation. Key recovered ciphertext-only from the Memórica scan. No person has checked the scan or the reading.
+Status: read in part (Andrew Beling, with AI agents, 29 December 2026). 3 of 4 cipher words come straight from `key.tsv` (75.0%; 0 of 4 without settling 5 faint carbon digits via the independently recovered key, 16 of 23 tokens completely sharp on the image), 1 hole (`mañan[a]`), and 22 of 23 cipher groups (95.7%) decode without emendation. Key recovered ciphertext-only from the Memórica scan. No person has checked the scan or the reading.
 
 ## Document
 
@@ -16,10 +16,16 @@ Status: read in part (Andrew Beling, with AI agents, 29 December 2026). 3 of 4 c
   - All 15 distinct attested numbers in `01–52` (22 of 23 tokens = 95.7%) satisfy this 2-parameter shift rule with zero exceptions.
 - **Unmapped code `95`:** Position 6 (`95`, sitting at the final `a` of `mañan[a]`) is the only number outside `01–52`. It is either a one-digit typist slip for Row 2 `45 = a` (which occurs immediately before at position 4 and again at position 12) or a singleton Row-4 (`79–104`) code (which would place Row 4 at `79 = k`, uncheckable from one token). Left unmapped in `key.tsv` rather than fitting a third parameter to a single token.
 - **Distinct from `lopezmanzano1916`:** The repository's existing `targets/lopezmanzano1916` uses `"Clave 43"`, a different key that does not fit this telegram.
+- **Worked example (last 9 tokens):**
+  ```
+  20 06 15 32 17 23 07 47 33
+   f  r  a  n  c  i  s  c  o
+  ```
+  Row 1 (`01=m`): `20=f, 06=r, 15=a, 17=c, 23=i, 07=s`; Row 2 (`27=i`): `32=n, 47=c, 33=o` → *Francisco*.
 
 ## Method and controls
 
-1. **Transcription:** Read from a 2x contrast-enhanced enlargement of PDF p. 119 (`transcription.txt`). Every digit is legible; `3217` at the right margin of line 1 splits cleanly into `32` (`n`) and `17` (`c`).
+1. **Transcription & doubtful carbon digits:** Read from a 2x contrast-enhanced enlargement of the faint violet carbon copy on PDF p. 119 (`transcription.txt`); `3217` at the right margin of line 1 splits cleanly into `32` (`n`) and `17` (`c`). Sixteen of the 23 tokens are crisp and unambiguous (`01, 15, 02, 45, 32, 95, 19, 07, 38, 15, 06, 37, 15, 32, 17, 23, 07, 47` — 17 incl. `95`, 16 mapped); five carbon-copy digits are faint (`#12=[4/1/3]5`, `#14=[3/0/8]2`, `#15=[2/3/8]0`, `#16=[0]6`, `#23=3[3/8/6]`). Crucially, the exhaustive 676-pair search over the **16 unambiguously clear mapped tokens alone** (`manan estar ancisc`) still ranks **`(01=m, 27=i)` #1 of 676 (`z = 3.54`)**, independently establishing the key before settling those 5 faint digits into `estará Sn. Francisco` (main count: **3 of 4 words = 75.0%**; strict image-alone count without the 5 faint tokens: **0 of 4 complete words**, 16 of 23 unambiguous tokens).
 2. **Exhaustive keyspace search (`control.py`):** Every `(Row 1 start, Row 2 start)` shift pair in the `26 × 26 = 676` two-row keyspace was scored on the repository's `es-modern` character 4-gram model (`lang/lm.py`):
    - Over all 22 mapped tokens (`manan` + `estarasnfrancisco`): **`(01=m, 27=i)` ranks #1 of 676** at `-2.133` vs #2 `(Z, Z)` at `-3.116` (margin `+0.983`), other 675 mean `-5.785 ± 0.883`, **`z = 4.13`**, 0/675 rivals beating.
    - Over the contiguous 17-letter straight-read tail alone (`estarasnfrancisco`, excluding `mañan[a]` entirely): **`(01=m, 27=i)` ranks #1 of 676** at `-2.516` vs #2 `(M, U)` at `-3.255` (margin `+0.739`), other 675 mean `-6.582 ± 0.960`, **`z = 4.23`**, 0/675 rivals beating.
@@ -36,7 +42,7 @@ See `reading.md` and `translation.md`.
 
 > H. Veracruz á 21 de Enero de 1916. C. Tte.-Cnel. A. Quiroga, Jefe de Estado Mayor, La Antigua. Sus telegramas de hoy. Mañana se manda lo que pide V.E.; esta tarde debió salir Cnel. Sánchez. **mañan[a] estará Sn. Francisco** Gral. Palacios. Hasta la fecha sin novedad. Atentamente lo saludo. El Tte. Cnel. Jefe de E.M., A. López Manzano.
 
-`Sn. Francisco` is San Francisco de las Peñas (modern Ciudad Cardel, Veracruz), 7 km inland from La Antigua along the railway from Veracruz, matching the route and offices of the telegram.
+`Sn. Francisco` is San Francisco de las Peñas (modern Ciudad Cardel, Veracruz), 7 km inland from La Antigua along the railway from Veracruz, matching the route and offices of the telegram. In January 1916 Constitutionalist forces in Veracruz were conducting coastal garrison operations against Felicista/anti-Carrancista bands in the La Antigua–Cardel–Jalapa corridor.
 
 ## Remaining gaps
 

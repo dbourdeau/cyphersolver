@@ -32,21 +32,21 @@ mechanical key output.
 | 36-38 | de | dce | QSP | QP | Extra `S` (`c`) inserted after `Q` (`d`) |
 | 52-59 | regresar | iegiesar | ZPLZPCXY | YPLYPCXY | Both `Y` (`r`) received as `Z` (`i`); American Morse `Y` (`.. ..`) vs `Z` (`... .`) |
 | 60 | al | l | G | XG | Omitted `X` (`a`) |
-| 73-86 | Chihuahua | chihuahahuahua | SKZKBXKXKBXKBX | SKZKBXKBX | Telegraphist repeated `hihua / hahua / hua` (`kzkbx kxkbx kbx`); confirms `K = h` five times |
-| 87-95 | esperando | esperanlo | PCEPYXWGV | PCEPYXWQV | `G` (`l`) for `Q` (`d`) |
-| 109-112 | de | dcke | QSHP | QP | Extra `SH` (`ck`) inside `QP` (group crossed out and retyped `qshpczf` above the line on p. 88) |
-| 113-129 | simpatizadores | simpystizadcores | CZFERCTZIXQSVYPC | CZFEXTZIXQVYPC | `RC` for `X` (`a`), plus extra `S` (`c`) after `Q` (`d`) |
+| 74-87 | Chihuahua | chihuahahuahua | SKZKBXKXKBXKBX | SKZKBXKBX | Telegraphist repeated `hihua / hahua / hua` (`kzkbx kxkbx kbx`); confirms `K = h` five times |
+| 88-96 | esperando | esperanlo | PCEPYXWGV | PCEPYXWQV | `G` (`l`) for `Q` (`d`) |
+| 110-113 | de | dcke | QSHP | QP | Extra `SH` (`ck`) inside `QP` (group crossed out and retyped `qshpczf` above the line on p. 88) |
+| 114-129 | simpatizadores | simpystizadcores | CZFERCTZIXQSVYPC | CZFEXTZIXQVYPC | `RC` for `X` (`a`), plus extra `S` (`c`) after `Q` (`d`) |
 
 ## Newly confirmed predictions of the `TIRANO` fold
 
 Three cipher letters that never occurred in the 17 April 1917 telegram (`occurrences: 0` in `../key.tsv`) appear in clear
 Spanish words here and match the 2026 `TIRANO` fold predictions unchanged:
 
-- **`I = z`** — twice: in `Juárez` (`JB XYPI`, pos. 42) and `simpatizadores` (`ERCTZI`, pos. 122).
+- **`I = z`** — twice: in `Juárez` (`JB XYPI`, pos. 44) and `simpatizadores` (`ERCTZI`, pos. 122).
 - **`J = j`** — once: in `Juárez` (`QSPJB`, pos. 39).
-- **`K = h`** — five times: in `Chihuahua` (`KZKBX KXKBX KBXPC`, pos. 74, 76, 79, 81, 84).
+- **`K = h`** — five times: in `Chihuahua` (`KZKBX KXKBX KBXPC`, pos. 75, 77, 80, 82, 85).
 
-Cipher `H` (`k` by the fold) appears once only inside the corrupted group `QSHPCZF` (pos. 111) and remains unconfirmed.
+Cipher `H` (`k` by the fold) appears once only inside the corrupted group `QSHPCZF` (pos. 112) and remains unconfirmed.
 
 ## Count (19 cipher words, 129 cipher letters)
 
