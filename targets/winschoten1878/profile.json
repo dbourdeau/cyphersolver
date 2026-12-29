@@ -1,0 +1,217 @@
+{
+ "schema_version": 1,
+ "target": "winschoten1878",
+ "title": "The SENAF notice in Winschoter courant (20 April 1878): French modified ROT13 (d=d, q=q, ij=l)",
+ "documents": [
+  {
+   "id": "1878-04-20",
+   "read": "read",
+   "shelfmark": "Winschoter courant (Winschoten, Groningen), Saturday 20 April 1878, p. 5, col. 2, headed SENAF. (KB Delpher MMRHCG03:163371032:mpeg21:a00024)",
+   "year": 1878,
+   "date": "20 April 1878",
+   "country": "Netherlands",
+   "route": "Winschoten newspaper personal advertisement",
+   "language": "French",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or in H. J. W. Booms's 8 May 1878 letter reporting his private postcard solution."
+   },
+   "length": {
+    "tokens": 355,
+    "distinct": 22,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "KB Delpher native page scan MMRHCG03:163371032:mpeg21:p00005:image (3429x6028 px JP2, sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from magnified native scan crops (the second completely blind) agreed on 354 of 355 letter/digraph units; the single dispute (dnaf, line 4 word 1) was resolved as upright n on a 4x lossless crop."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Self-reciprocal 26-letter ROT13 (a-m <-> n-z) with the opposite pair d and q left fixed (d -> d, q -> q) and the Dutch digraph ij treated as y (mapping to l).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched this repository's targets, catalogue, open and closed issues and pull requests, KB Delpher (April-July 1878 and 1850-1940), and the open web on 29 December 2026; no earlier published reading found. H. J. W. Booms reported in Winschoter courant (8 May 1878, p. 3) that he solved the notice privately by postcard without publishing the key or plaintext.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules (second blind AI transcription, strict counts). AI agents searched KB Delpher, fetched the native scan, transcribed, recovered the key, ran validation and controls, checked and packaged. No person has compared the letters with the scan yet.",
+  "tools": [
+   "KB Delpher SRU API and resolver",
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "docs/_validate.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents (search, native-scan transcription, second blind AI transcription, ciphertext-only key recovery, statistical validation, reading and verification)"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "KB Delpher SRU searches of 1850-1940 Dutch newspaper advertisements for shifted French, Dutch, English, and German word pairs located the 20 April 1878 SENAF notice and the 1 May / 8 May 1878 follow-ups in Winschoter courant.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Native-scan AI transcription and a separate blind AI transcription from magnified crops of the 3429x6028 px JP2 scan; 354/355 units agreed directly and the single dispute (dnaf, line 4) was settled as n at 4x lossless zoom.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "what": "Exhaustive ciphertext-only search (derive_key.py) over 78 Caesar and single-pair fixed-point ROT13 variants using fr-modern order-4 character LM recovered ROT13 with d=d, q=q, and ij=l (-2.33434 nats/char, +0.81264 over pure ROT13).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "decode.py --check and docs/_replay.py --check confirm 85 of 89 cipher words (95.5%; 351 of 355 units = 98.9%) exact under key.tsv with 4 marked single-letter slips and 0 unmarked silent differences.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 355 tokens, 22 types, fr-modern order 4: reading -2.334 per letter; random keys -7.627 (z 8.4); key annealed onto shuffled ciphertext best -4.179 (mean -4.488, z 12.0); annealer on the real text -2.334. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Self-reciprocal modified ROT13 (d=d, q=q, ij=l) recovered directly from the ciphertext via exhaustive search scored by fr-modern order-4 character LM (derive_key.py).",
+  "key_evidence": "One fixed self-reciprocal rule yields 85 of 89 words (95.5%) verbatim French prose across all ten lines (with four single-letter printing/encipherment slips).",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9551,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "85 of 89 cipher words (0.955; 351 of 355 units = 0.989) exact from the native scan under key.tsv (decode.py --check, docs/_replay.py --check); 4 single-letter slips ([la], [vous], [mercredi], [connue]) counted as holes.",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "model": "fr-modern",
+   "file": "validation.tsv",
+   "tokens": 355,
+   "types": 22,
+   "tokens_per_type": 16.14,
+   "score": -2.334,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.627,
+     "sd": 0.631,
+     "max": -6.034,
+     "z": 8.4,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.488,
+     "sd": 0.179,
+     "max": -4.179,
+     "z": 12.0,
+     "p": 0.1429
+    }
+   },
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.334; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.334"
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: discovery in KB Delpher, native-scan transcription, second blind AI transcription, ciphertext-only key recovery, statistical validation, reading and translation."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "[la] (ija), [vous] (ibuf), [mercredi] (zreperdi), and [connue] (pbaabr): 4 words",
+    "blocker": "needs-physical-access",
+    "detail": "Four single-letter printing or encipherment slips on the printed 1878 page; only the lost manuscript advertisement slip could separate writer error from compositor error."
+   },
+   {
+    "item": "Correspondents' identities",
+    "blocker": "no-key-material",
+    "detail": "The notice carries only the ciphered heading SENAF (FRANS), and neither the editor nor H. J. W. Booms named the author."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1878-04-20",
+    "label": "Winschoter courant, 20 April 1878 (SENAF)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "fr",
+    "state": "read",
+    "read_share": 0.9551,
+    "cipher_words": 89,
+    "holes": 4,
+    "floor_used": false,
+    "summary": "Anonymous French rendezvous notice announcing letters buried in the earth under the coals beside a bench, asking for a closed window on Sunday evening as confirmation, and proposing a meeting Tuesday or Wednesday at nine when the moon is dark."
+   }
+  ]
+ }
+}
