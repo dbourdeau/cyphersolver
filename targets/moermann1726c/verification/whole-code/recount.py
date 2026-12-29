@@ -22,6 +22,15 @@ def words(f):
 def key(t): return {c[0]: (c[1], c[2].split()[-1]) for c in (l.split("\t") for l in open(f"{R}/{t}/key.tsv", encoding="utf-8").read().splitlines()[1:])}
 def share(a, n): return f"{int(1000 * a / n) / 1000:.3f}"
 P = [l.split("\t") for l in open(f"{HERE}/places.tsv", encoding="utf-8").read().splitlines()[1:]]
+# lines of folders that are not in this count (moermann1731, late 1731): only checked, never counted. "line" is there the label of the
+# line and the place of the number in it; "published" is "-", because the folder gave no such word before.
+OUT, P = [p for p in P if p[0] not in PUBLISHED], [p for p in P if p[0] in PUBLISHED]
+for t, d, line, n, w, x, y in OUT:
+    lab, i = line.rsplit(".", 1)
+    body = [l.split(":", 1)[1] for l in open(f"{R}/{t}/transcription/{d}.txt", encoding="utf-8") if l.startswith(lab + ":")]
+    assert len(body) == 1 and re.sub(r"\[x[^\]]*\]|\{[^}]*\}", " ", body[0]).split()[int(i) - 1] == n, (t, d, line, n)
+    assert key(t)[n] == (VALUES[n][0], "sure") and x == "-" and y == "sure", (t, d, line, n)
+    assert any(w == v.strip(".,;:") for f in glob.glob(f"{R}/{t}/reading/{d.split('-image')[0]}-german.md") for v in words(f)), (t, d, w)
 used, tot0, tot1, twice = 0, [0] * 4, [0] * 4, [0] * 4
 print("folder / document | words | published: sure probable supplied open share | now: sure probable supplied open share")
 for t in PUBLISHED:

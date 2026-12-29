@@ -1,0 +1,262 @@
+{
+ "schema_version": 1,
+ "target": "smith1888oregon",
+ "title": "Joseph F. Smith (\"Mack\") and the church leaders in Salt Lake City: three code telegrams on money for Oregon, May 1888 (catalogue 13063)",
+ "documents": [
+  {
+   "id": "12may",
+   "read": "read",
+   "shelfmark": "Church History Library, Salt Lake City, MS 1325, box 15, folder 9, images 71-72",
+   "date": "12 May 1888 (received 13 May)",
+   "year": 1888,
+   "country": "United States",
+   "route": "James Jack -> John T. Caine, for Joseph F. Smith",
+   "places": {
+    "from": "Salt Lake City",
+    "to": "Washington"
+   },
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "length": {
+    "tokens": 33,
+    "distinct": 28,
+    "unit": "code groups",
+    "measured": true,
+    "file": "tokens.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Church History Library images, issue #4914",
+    "image_quality": "unknown",
+    "notes": "By the contributor; not compared with the scans in review."
+   },
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ],
+    "source": "Translation of the time, MS 1325, box 16, folder 12, image 41",
+    "partial": false
+   }
+  },
+  {
+   "id": "28may",
+   "read": "read",
+   "shelfmark": "Church History Library, Salt Lake City, MS 1325, box 16, folder 3, images 25 and 27",
+   "date": "28 May 1888",
+   "year": 1888,
+   "country": "United States",
+   "route": "Joseph F. Smith (\"Mack\") -> James Jack",
+   "places": {
+    "from": "Washington",
+    "to": "Salt Lake City"
+   },
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "length": {
+    "tokens": 37,
+    "distinct": 37,
+    "unit": "code groups",
+    "measured": true,
+    "file": "tokens.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Church History Library images, issue #4914",
+    "image_quality": "unknown",
+    "notes": "By the contributor; not compared with the scans in review."
+   },
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Translation of the time in the same folder, image 30",
+    "partial": false
+   }
+  },
+  {
+   "id": "29may",
+   "read": "read",
+   "shelfmark": "Church History Library, Salt Lake City, MS 1325, box 16, folder 12, images 57 and 59",
+   "date": "29 May 1888 (received 30 May)",
+   "year": 1888,
+   "country": "United States",
+   "route": "Wilford Woodruff and George Q. Cannon -> Joseph F. Smith (\"J. Mack\")",
+   "places": {
+    "from": "Salt Lake City",
+    "to": "Washington"
+   },
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "length": {
+    "tokens": 36,
+    "distinct": 31,
+    "unit": "code groups",
+    "measured": true,
+    "file": "tokens.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Church History Library images, issue #4914",
+    "image_quality": "unknown",
+    "notes": "By the contributor; not compared with the scans in review."
+   },
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ],
+    "source": "Translation of the time, MS 1325, box 15, folder 9, image 85",
+    "partial": false
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Dictionary code: a word stands for one some entries further on in a small dictionary; numbers and cover words for people and places.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 69,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 69,
+   "kinds": [
+    "common words",
+    "names",
+    "places"
+   ],
+   "unread_groups": 1
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "notes": "The 59 dictionary pairs keep one alphabetical order; the dictionary is not identified."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "MS 1325: the translations of the time (see documents)",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Daniel Bourdeau's catalogue entry 13063 set the lead; Vincent Johansson submitted the work in issue #4914.",
+  "tools": [
+   "replay.py"
+  ],
+  "models": [
+   "unknown"
+  ],
+  "first_date": "2026-12-21",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-21",
+   "kind": "sibling key",
+   "what": "Catalogue screening (Daniel Bourdeau with Claude): draft reading of the 28 May telegram with values from glossed telegrams of March and May 1888.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "what": "Issue #4914 (Vincent Johansson): the 12 May telegram and the 29 May answer found, each of the three telegrams matched with its translation of the time; 69-entry key.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Review (AI agent): token table replayed, 105 of 106 code words read; the 59 dictionary pairs keep the alphabetical order without a break. Scans not opened (terms of the library).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "read from existing decipherment",
+  "method_basis": "Each telegram has a translation of the time in MS 1325; the code words were matched with it.",
+  "first_break": false,
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.99,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "replay.py on tokens.tsv: 105 of 106 code words (94 by the key as written, 11 misspelt words by the translation of the same message)",
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the three translations of 1888",
+    "date": "1888",
+    "source": "MS 1325, boxes 15 and 16"
+   },
+   {
+    "who": "johansson",
+    "role": "solution",
+    "note": "telegrams and translations matched, transcription, key; assisted by Google Gemini",
+    "date": "2026-12-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4914"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "catalogue 13063, with a draft reading of the 28 May telegram",
+    "date": "2026-12-21"
+   }
+  ],
+  "texts": [
+   {
+    "doc": [
+     "12may",
+     "28may",
+     "29may"
+    ],
+    "label": "Three telegrams, 12, 28 and 29 May 1888",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read",
+    "cipher_words": 106,
+    "holes": 1,
+    "read_share": 0.99,
+    "summary": "Five thousand dollars, and five hundred for expenses, were given to E. Curtis for the Democrats in Oregon. Smith, in Washington, asks how John W. Young is involved; Woodruff and Cannon answer that Young only introduced Winder to Curtis.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4914 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Complete English sentences in all three telegrams; they answer each other. The text of the translations was taken from the issue, not from the scans."
+    }
+   }
+  ],
+  "gaps": [
+   {
+    "item": "54, a correspondent, in the telegram of 28 May",
+    "blocker": "no-key-material",
+    "detail": "the translation of the time keeps the number"
+   }
+  ]
+ }
+}

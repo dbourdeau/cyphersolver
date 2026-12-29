@@ -1,0 +1,258 @@
+{
+ "schema_version": 1,
+ "target": "parkyeonghyo1900",
+ "title": "Katakana cipher in letters of Park Yeong-hyo and his men, 1900",
+ "documents": [
+  {
+   "id": "ko",
+   "read": "read",
+   "shelfmark": "NIKH, Records of the Japanese Legation in Korea 14, item 52 (jh_014_0130_0520), letter 甲, leaves 107 and 109",
+   "date": "31 August 1900",
+   "year": 1900,
+   "country": "Korea",
+   "language": "Japanese",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 13,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://db.history.go.kr/id/jh_014_0130_0520",
+    "image_quality": "good",
+    "notes": "Contributor's agent; compared with the NIKH image by an AI agent and corrected. No person has checked it."
+   }
+  },
+  {
+   "id": "otsu",
+   "read": "read",
+   "shelfmark": "NIKH, Records of the Japanese Legation in Korea 14, item 52 (jh_014_0130_0520), letter 乙, leaves 111 and 112",
+   "date": "2 September 1900",
+   "year": 1900,
+   "country": "Korea",
+   "language": "Japanese",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ]
+   },
+   "length": {
+    "tokens": 96,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://db.history.go.kr/id/jh_014_0130_0520",
+    "image_quality": "good",
+    "notes": "Contributor's agent; compared with the NIKH image by an AI agent and corrected. No person has checked it."
+   }
+  },
+  {
+   "id": "hei",
+   "read": "not read",
+   "shelfmark": "NIKH, Records of the Japanese Legation in Korea 14, item 52 (jh_014_0130_0520), letter 丙, leaves 112 and 113",
+   "date": "5 September 1900",
+   "year": 1900,
+   "country": "Korea",
+   "language": "Japanese",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ]
+   },
+   "length": {
+    "tokens": 16,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://db.history.go.kr/id/jh_014_0130_0520",
+    "image_quality": "good",
+    "notes": "Contributor's agent; compared with the NIKH image by an AI agent and corrected. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "23 pairs of katakana exchanged, voicing mark kept; single words and passages in letters otherwise in Korean and Chinese characters.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 38,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "during attempt",
+   "used": true,
+   "where": "Period key in the same volume (jh_014_0130_0540, leaf 124) with a covering letter of 24 September 1900 that gives the sense; pencil glosses on leaves 111 and 113, and a very faint one beside two words on leaf 112. The modern NIKH edition leaves the passages unread."
+  },
+  "attack": "key from archive",
+  "inputs": [
+   "images",
+   "transcription",
+   "key from archive"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "key from source",
+   "what": "Table of leaf 124 matched with the letters.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Key and passages compared with the images; two pairs and one sign corrected, leaf 113 added, 丙 redated; 21 of 23 words in the counted letters.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "The table seized in 1900 stands in the same volume.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.913,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "21 of 23 cipher words in the counted texts (words listed in reading.md, holes in NOTES.md).",
+  "verification": [
+   "contemporary decipherment",
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "Period key. The gloss コワスカ on leaf 113 is what the key gives."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4916",
+    "note": "Match of key and letters, transcription, reading and translation, with Antigravity (Gemini); CC BY 4.0 (issue #4916)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "ヨレテ, ナイテ",
+    "blocker": "illegible",
+    "detail": "one sign each is not the one the word needs"
+   },
+   {
+    "item": "丙: レウチ, タイチニ, タスケルキ",
+    "blocker": "too-short",
+    "detail": "single words, sense not settled"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "ko",
+    "label": "甲, 31 August 1900",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "ja",
+    "cipher_words": 2,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4916 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Two mentions of the General Staff inside a Korean letter; short, but the period key gives them whole."
+    },
+    "reading_section": "## 甲 31 August 1900"
+   },
+   {
+    "doc": "otsu",
+    "label": "乙, 2 September 1900",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "ja",
+    "cipher_words": 21,
+    "holes": 2,
+    "read_share": 0.9048,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4916 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Connected Japanese sentences, agreeing with the summary of the consul in 1900; two words with one wrong sign."
+    },
+    "reading_section": "## 乙 2 September 1900",
+    "summary": "The Japanese General Staff has asked Park to raise a rebellion as a pretext for bringing in Japanese troops; dynamite and its use."
+   },
+   {
+    "doc": "hei",
+    "label": "丙, 5 September 1900",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "decoded, not read",
+    "language": "ja",
+    "cipher_words": 4,
+    "holes": 3,
+    "read_share": 0.25,
+    "reading_section": "## 丙 5 September 1900"
+   }
+  ],
+  "first_break": false
+ }
+}

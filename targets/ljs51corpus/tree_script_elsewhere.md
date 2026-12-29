@@ -137,3 +137,10 @@ Our count: 22 manuscripts seen as page images = 16 BnF Arabic, Garrett 52B and 4
 ## The two manuscripts not seen: looked for scans (28 Dec 2026)
 - **Leiden Or. 14.482**: Witkam, Inventory vol. 15, p. 223: ff. 115a-116a, notes "on secret alphabets (al-qalam al-mushaggar)", by the copyist of no. 2, whose text ends f. 114b, dated 27 Rabi II 1320 (1902). The 1896 date belongs to no. 1 (another copyist). Not digitized: Leiden Digital Collections (Chrome, search box) gives 0 results for "Or. 14.482"; the control "Or. 14." Arabic finds neighbours such as Or. 14.036, 14.061, 14.100, 14.404. A scan would have to be ordered.
 - **Gotha no. 1373**: not among the 589 items of Gotha's "Orientalia digital" on 30 Nov 2026 (research/sweep_2026-11-30_gotha_arabic). Second look 28 Dec 2026 on dhb.thulb.uni-jena.de (the user cleared the security check): search "Ms. orient. A 1373" gives no results, "1373 orient" only Chart. A 159; the control "Ms. orient. A 2758" gives 1 hit. Not digitized there. Qalamos was down (503), so not checked. A scan would have to be ordered.
+
+## Eleven more manuscripts (28 Dec 2026)
+Search log, counts and doubts: `research/sweep_2026-12-28_tree_script_turkey/README.md`. All seen as page images by Claude (a model); no reader has checked them.
+- Words in trees (6): Ankara 06 Hk 3655 (89 groups, `counts_06hk3655.tsv`; index check in `targets/ankara3655/`), Millet Ae Manzum 470 f. 87b, Ae Manzum 695 (image 85), McGill Osler 0389/37 (n277), BULAC MS.PERS.93 (not read), BnF Persan 219 ff. 36v-37r.
+- Alphabets only (5): Ae Manzum 752 f. 2a, BnF Turc 90 f. 26, Munich Cod. arab. 789 ff. 19r and 23r, Leiden Or. 780, Berlin Ms. or. fol. 708 f. 6v.
+- **Count now: 33 manuscripts seen, 17 of them with words.** This replaces "22" and "11" above. Outside the count: *Mafatih asrar al-huruf* (library unknown), the Bastam mosque door (Fazel and Ashoori 2026), Naraqi, the Miftah page.
+- Catalogue mentions, not seen: Berlin Petermann I 499 f. 1a; Cambridge Add. 1899.6; Leiden Or. 14.482; Gotha 1373.

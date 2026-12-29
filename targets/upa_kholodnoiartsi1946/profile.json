@@ -1,0 +1,208 @@
+{
+ "schema_version": 1,
+ "target": "upa_kholodnoiartsi1946",
+ "title": "Kholodnoiartsi companies, UPA: twenty-six casualty cards with names and birthplaces in cipher, 1946",
+ "documents": [
+  {
+   "id": "kholodnoiartsi2",
+   "read": "not read",
+   "shelfmark": "ЦДВР, Lviv, acdvr-31-11-028 to -048 (avr.org.ua records 28406-28426, 20 ciphered cards)",
+   "date": "Mar-May 1946",
+   "year": 1946,
+   "country": "Ukraine (OUN/UPA)",
+   "language": "Ukrainian",
+   "pages": 20,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 525,
+    "distinct": 33,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "avr.org.ua/viewDoc/28406..28426",
+    "image_quality": "good"
+   }
+  },
+  {
+   "id": "kholodnoiartsi1",
+   "read": "not read",
+   "shelfmark": "ЦДВР, Lviv, acdvr-31-11-124 to -132 (avr.org.ua records 28502-28508, 6 ciphered cards)",
+   "date": "25 Mar 1946",
+   "year": 1946,
+   "country": "Ukraine (OUN/UPA)",
+   "language": "Ukrainian",
+   "pages": 6,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 93,
+    "distinct": 28,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "avr.org.ua/viewDoc/28502..28508",
+    "image_quality": "fair"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Continuous period-7 additive shift (1-0-2-1-9-4-6) on the 33-letter Ukrainian alphabet (ь at end) with 2 trailing null letters appended to each cipher word.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 33,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true,
+   "count": 2
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unpublished",
+   "where": "catalogue.json #13069 (vetting.key_held): Daniel Bourdeau with Claude (Opus 5.6) recovered the period-7 shift key 1-0-2-1-9-4-6 (with two trailing nulls) and a draft reading of sample cards on 22 December 2026.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7): supplied catalogue entry and archive URLs",
+  "tools": [
+   "Python decoder and null-control script (control.py)"
+  ],
+  "models": [
+   "gemini-3.1-pro"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "access",
+   "what": "Located, downloaded, and visually inspected all 30 casualty cards in acdvr-31-11-028..-048 and -124..-132 (26 ciphered, 4 unenciphered).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "repeat/pattern analysis"
+   ],
+   "what": "Confirmed 33-letter Ukrainian alphabet (with ґ and ь at index 32) and continuous period-7 key 1-0-2-1-9-4-6 running across each card with 2 trailing nulls per word.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Ran 2,000-trial random period-7 key null control (control.py) across all 26 cards (72 cipher words, 474 core letters).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Following PR #4730 review, removed all speculative personal and village names from reading.txt and translation.txt (52 words now stand as [...], after a maintainer edit that also removed names with a supplied letter), leaving 16/72 exact cipher words (22.2%, 56 holes, 0.0% unmarked words) pending full scan re-transcription.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Continuous period-7 key 1-0-2-1-9-4-6 and 2-null word rule verified on the 26 casualty cards, but cursive transcription errors leave only 16 of 72 cipher words exact (22.2%); full re-transcription from the card scans is needed.",
+  "first_break": false,
+  "provenance": "contributed",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_source": "replay.json: 16 of 72 cipher words exact (22.2%), 1 i/y, 3 marked, 52 unread [...] holes (56 holes total, 0.0% unmarked words)",
+  "fraction_read_unit": "words",
+  "fraction_read": 0.222,
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-22",
+    "published": false,
+    "note": "Catalogue #13069 (vetting.key_held): period-7 shift key 1-0-2-1-9-4-6 with two trailing nulls and unpublished draft reading of sample cards (with Claude Opus 5.6)"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "date": "2026-12-28",
+    "note": "Independent key verification, initial card transcription, statistical null control, and conservative replay write-up (with Gemini 3.1 Pro, PR #4730)"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-28",
+    "note": "PR #4730 review (with Claude Sonnet 5.6): identified speculative personal/village name replacements, 16/72 exact word share, phase-shift evidence on 28425, and catalogue #13069 prior-work credit"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "56 of 72 cipher words across the 26 casualty cards (52 unread [...] words and 4 bracket-marked/i-y words)",
+    "blocker": "workable",
+    "detail": "Handwritten Cyrillic cursive transcription slips (including dropped letters that shift the continuous period-7 key phase, as on card 28425) prevent clean decoding of most personal and village names; full re-transcription from high-resolution crops of the 26 scans is required."
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "all",
+    "label": "26 ciphered casualty cards (acdvr-31-11-028..-048, -124..-130)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.txt",
+    "translation": "translation.txt",
+    "state": "decoded, not read",
+    "language": "uk",
+    "cipher_markup": "⟦⟧",
+    "read_share": 0.222,
+    "cipher_words": 72,
+    "holes": 56,
+    "summary": "Twenty-six 1946 casualty notification cards for UPA companies Kholodnoiartsi-1 and Kholodnoiartsi-2; 16 of 72 cipher words match the period-7 key exactly, while 52 personal/village names that the key does not give are marked [...] pending scan re-transcription."
+   }
+  ]
+ }
+}

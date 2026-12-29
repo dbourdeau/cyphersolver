@@ -63,6 +63,12 @@ enters Hungary; payment if he must campaign in winter; mutual coordination.
 - WAINUT, targets/rakoczi1632 (PR #237, 3 Nov 2026): key, fol. 491r, prior-art search (Szilágyi 1873, 1882). No change on that
   target since 4 Nov 2026 (last commit 4e0b8af13; GitHub API, 6 Nov 2026).
 
+## A second copy, a print and the date (29 Dec 2026)
+
+- **Second copy:** the same ten articles stand in the States General's volume of Cornelis Haga's letters, The Hague, Nationaal Archief, 1.01.02 inv. 6901, scans 511-512, in Haga's other cipher. Found and read by minimumnz (issue #4929); it is in `targets/haga1635` (`1632jan_*`), because it uses the key of that folder. Its text can help with the words lost in the fold here, but it is not the same word for word (1,000 horse in article 6, here 2,000), so nothing was filled in from it.
+- **Print:** G. Kármán (*Századok* 152, 2018, p. 748, note 110) cites S. Szilágyi, "A Collectio Camerariana-ból", *Történelmi Tár* 1883, pp. 257-259, for the Prince's instruction with these terms (16,000 foot, 4,000 horse, 500,000 florins, two and two thousand men after the peace). So the text is very probably in print since 1883. We have not seen those pages.
+- **Date:** Kármán (pp. 748-749) dates it to April 1632 and thinks it very probably a forgery. Haga's letters point to January 1632; the evidence for and against is in `targets/haga1635/NOTES.md`, "The Memoriale of January 1632".
+
 ## Limits
 
 - One transcription pass by an AI agent on a microfilm; no independent reader, no human palaeographer. reading_review B.

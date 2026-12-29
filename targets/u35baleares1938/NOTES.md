@@ -53,7 +53,12 @@ None found: one web search, the catalogue, and the issues of this project. The f
 - The list of key errors enclosed with that letter (frame 41, read 28 December 2026) names U 35 twice, for 2 and 4 March. Eight messages of 1 March had been enciphered with the outer setting of 28 February and the ground setting of 1 March. The two messages of 6 March are not in the list, so it does not say what was wrong with their plugs.
 - The commander's answer, Palermo, 7 April 1938 (frames 42-43): the delay came from a copying error when the key papers were passed between U 35 and "Partner", and from bad weather, which forced U 35 to anchor in the roads.
 - The log (frames 44-45, times in MGZ): U 35 called at 1511; FT 1132 was understood at 1515 and FT 1140 at 1518. Kiel asked for a repeat, and had understood it at 1539.
-- **What this means for the key.** The six plugs found here are those that U 35 used. If the letter is right, they are not the ones laid down for that day. The letter does not say what was wrong. It may also be why FT 1910 does not open with this key; that is a guess and was not tested.
+- **What this means for the key.** The six plugs found here are those that U 35 used. If the letter is right, they are not the ones laid down for that day. The letter does not say what was wrong. It may also be why FT 1910 does not open with this key. The finder tested this guess, with a negative result (next point).
+- **FT 1910 tested by the finder** (issue #4533, 29 December 2026, CC BY 4.0; with Antigravity (Gemini); not repeated in the review). FT 1910 sv (frame 47, 1920 MGZ) is U 35's answer to FT 1605; frame 48 has Kiel's relay and no repeats of single groups. The text is 72 to 76 letters, by how the overtyped group 16 and the missing closing indicator group are taken. Kiel had switched its home wave off at 1800 MGZ, so the traffic went on the squadron wave. Tests, scored with German 5-grams; FT 1140 as a check comes out at QYB with ring Y:
+  - U 35's six plugs, every start and every right ring: noise, also on FT 0916 (52 letters, a repeat on frame 45).
+  - all 899 plugboards one plug away from those six (64 subsets, 91 with one plug added, 168 with one rewired, 30 with two swapped, 546 with one replaced), every start, middle ring A, E or C: noise.
+  - a free plugboard (hill climbing) on wheels III, II, I at every start, and on all 60 orders of wheels I to V; a crib STECKERVERBINDUNG on the 60 orders: noise.
+  - On 72 to 76 letters a free plugboard fits random text to 5-gram scores of 52 to 62, better than the true FT 1140 (46.8), so a blind search of this length cannot tell the key. The finder's view: FT 1910 is on another wheel order (if the inner setting changed at noon on 6 March) or too short to be found without a crib.
 - The text gives 0640 before the grid square, the letter "towards 0400"; the file does not explain the difference.
 
 ## Remaining gaps
@@ -63,7 +68,7 @@ None found: one web search, the catalogue, and the issues of this project. The f
 
 ## Escalation
 
-- [x] siblings: FT 1910 of the same evening (frame 47) does not open with this key, by the finder: the key changed at noon, or the wave had another key
+- [x] siblings: FT 1910 of the same evening (frame 47) does not open with this key, by the finder: neither with U 35's plugs nor with any plugboard one plug away, nor with a free plugboard on the 60 orders of wheels I to V (29 December 2026); the wheel order changed at noon, or the text is too short for a blind search
 - [x] clear-pages: none on frames 44 to 48; the letters on frames 39 to 43 speak about the messages
 - [x] known-keys: the key list "Dora" on roll 3480 does not read them (catalogue 12042, 22 December 2026)
 - [x] print: no decipherment found in one web search

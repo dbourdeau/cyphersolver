@@ -26,7 +26,9 @@ Carlos Ortega (coforfe), with Claude Code, set f. 299v aside, solved f. 299r by 
 - The review applied the key to all 39 lines: 1,361 signs, 29 shapes, the same output as the contributor's.
 - The repository's Spanish model gives -2.57 per letter on f. 299r and -2.99 on f. 299v; the best of 500 shuffled tables gives -4.65 and -4.53. So the key is right, and the text it gives has many wrong letters, more on f. 299v.
 - Count for f. 299r: 480 of its 888 letters stand in words that the key gives whole.
-- The signs were not compared with the scan. No person has checked the signs or the reading.
+- **A second copy, made blind** (contributor, 28 December 2026): another AI session copied ff. 299r and 299v from the photographs without seeing the first copy or the key ([copy](https://github.com/coforfe/carta-saboya-1607/blob/main/resultados/transcripcion_v2_ciega.txt), CC BY 4.0). Counted again by the review: the two copies agree in 76% of the signs as named and in 91% once six names of signs are matched (the contributor chose the matches after seeing both copies), and in 93% of the letters that the key gives (92% on f. 299v).
+- On f. 299v the blind copy gives better Spanish than the first: -2.59 per letter with the repository’s model, against -2.99; the best of 500 shuffled tables gives -4.37. By the contributor’s test 42.8% of its letters fall inside words of *Don Quixote*, against 32.3% for the first copy and at most 19.1% for 1,000 shuffled keys. So the text of f. 299v does not come from a copyist who knew the key. Places where only the blind copy gives words: *no seria que de grandis[...]* (v02), *y los de ytalia* (v05), *si no son de los alemanes* (v07).
+- The blind copy is not merged with the first, and the count is unchanged. Neither copy was compared with the scan by the review. No person has checked the signs or the reading.
 
 ## Guesses not used in the reading
 
@@ -44,7 +46,7 @@ None found by the contributor. Archives and printed editions were not checked. T
 ## Remaining gaps
 
 - f. 299r, about 100 words not understood or put right - blocker: workable (compare the similar small signs again on enlarged images)
-- f. 299v, phrases only - blocker: workable (the same)
+- f. 299v, phrases only - blocker: workable (settle on the image the places where the two copies differ; the blind copy is the better one there)
 - the words in clear, *Jusepe* and others - blocker: open-codes
 
 ## Escalation
@@ -54,7 +56,7 @@ None found by the contributor. Archives and printed editions were not checked. T
 - [x] known-keys: the cipher of 1606 (Tomokiyo) is another system
 - [ ] print: archives and printed editions not checked
 - [x] key-rebuild: every sign has a value
-- [ ] retry: a second reading of the signs, blind to the first (four words looked at again on 27 December 2026: no sign changes; the contributor has seen the key, so somebody else must do it)
+- [ ] retry: a second copy blind to the first was made on 28 December 2026 by another AI session; still to do: one text from the two copies, with the image
 
 ## Provenance and licence
 

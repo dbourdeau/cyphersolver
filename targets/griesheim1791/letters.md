@@ -188,7 +188,7 @@ Translation: You are advised, Sir, that there is Lemon on the two pages of M. Bo
 
 ## Hidden text, scan 0251 right
 
-1. [...] que je me borne à [?faire] [?sous entendre] que la difference de la [?naissance]
+1. verrés que je me borne à faire sousentendre que la difference de la [?naissance]
 2. doit être compensée, & que ceci pourroit faire naitre des Obstacles,
 3. si on ne compense pas cela convenablement. [Vo]us pouvés dans une
 4. premiere conversation, ou dans une seconde avec elle vous étendre un
@@ -196,7 +196,7 @@ Translation: You are advised, Sir, that there is Lemon on the two pages of M. Bo
 6. la plus grande circonspection, pour ne pas la blesser, & dire
 7. que vous savés que dans tous les cas & même sans la succession
 8. je suis très porté pour ce mariage, mais qu'il est necessaire que
-9. pour déjouer les [...] [...] & ceux qui [?voudroient] par des
+9. pour déjouer les differentes vues de ceux qui voudroient par des
 10. motifs differens le faire manquer, si la chose venoit à trainer
 11. on s'empresse de l'arrêter conditionellement. C'est à
 12. cette occasion que vous pouvés toucher un mot sur la diffe
@@ -216,9 +216,9 @@ Translation: You are advised, Sir, that there is Lemon on the two pages of M. Bo
 
 [Below: about three lines of extremely faint writing or show-through, unread.]
 
-Translation: [...] that I confine myself to [?letting it be understood] that the difference of [?birth] must be compensated, and that this could give rise to obstacles if it is not suitably compensated. You may, in a first conversation or in a second with her, enlarge a little more on this subject, as if from yourself, but always with the greatest circumspection so as not to wound her, and say that you know that in any case, and even without the succession, I am very much in favour of this marriage, but that, to foil the [...] and those who [?would like] for various motives to make it fail if the matter came to drag on, it is necessary to make haste to settle it conditionally. It is on this occasion that you may touch on the difference of [?birth], and according to how M. de [?Reck] takes this you may allow yourself to go further and speak more freely, but always as from yourself, Sir, and as out of devotion to the Duchess and to Mad. de [?Recke] herself. I can only present the theme to you, recommending wisdom, prudence and delicacy, and that you be fully persuaded that it is better to say nothing than to say too much, because the house of Orange must not be compromised; it has not charged me with this, but as it is difficult for it to explain itself, it is doing it a service to do so for it, with the greatest circumspection.
+Translation: [you will] see that I confine myself to letting it be understood that the difference of [?birth] must be compensated, and that this could give rise to obstacles if it is not suitably compensated. You may, in a first conversation or in a second with her, enlarge a little more on this subject, as if from yourself, but always with the greatest circumspection so as not to wound her, and say that you know that in any case, and even without the succession, I am very much in favour of this marriage, but that, to foil the different aims of those who would like for various motives to make it fail if the matter came to drag on, it is necessary to make haste to settle it conditionally. It is on this occasion that you may touch on the difference of [?birth], and according to how M. de [?Reck] takes this you may allow yourself to go further and speak more freely, but always as from yourself, Sir, and as out of devotion to the Duchess and to Mad. de [?Recke] herself. I can only present the theme to you, recommending wisdom, prudence and delicacy, and that you be fully persuaded that it is better to say nothing than to say too much, because the house of Orange must not be compromised; it has not charged me with this, but as it is difficult for it to explain itself, it is doing it a service to do so for it, with the greatest circumspection.
 
-Notes: the name in line 13 runs into the margin and the middle of the name in line 17 is almost gone; the two look like the same name, R..k, the second with a raised e. Neither the Duchess's territory nor the couple is named on this page.
+Notes: lines 1 and 9 were filled in the review of 26 December 2026 and confirmed by the contributor on 29 December 2026 (issue #4108). The name in line 13 runs into the margin and the middle of the name in line 17 is almost gone; the two look like the same name, R..k, the second with a raised e. Neither the Duchess's territory nor the couple is named on this page.
 
 
 # Letter 5: 8 May 1792

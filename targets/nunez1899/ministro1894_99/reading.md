@@ -18,7 +18,7 @@ Apruebo su proceder. Sírvase manifestar mi personal agradecimiento á Reuter. D
 
 ## 11427, 14 August 1895
 
-Sírvase decir [Marcador] en esa que Gobierno no admite denuncia de James Ford sino ofreciéndole más participación que quinta parte sobre importe [proceres] al hacerse efectivas, según prescribe [picaporte] Aduanas.
+Sírvase decir [Marcador] en esa que Gobierno no admite denuncia de James Ford sino ofreciéndole más participación que quinta parte sobre importe penas al hacerse efectivas, según prescribe [picaporte] Aduanas.
 
 ## 11428, 27 August 1895
 
@@ -26,7 +26,7 @@ Recibí proyectos transmisión fuerza máquinas, pero desisto hacer pedido por c
 
 ## 11429, 24 September 1895
 
-Dígame Ud. por esta vía si canje ochenta mil pesos bonos del Ferrocarril de Monterrey de mil pesos restantes se ha [faldeado] ya.
+Dígame Ud. por esta vía si canje ochenta mil pesos bonos del Ferrocarril de Monterrey de mil pesos restantes se ha efectuado ya.
 
 ## 11430, 25 September 1895
 
@@ -58,8 +58,8 @@ Bolsa Amsterdan otorgóme cotización segunda serie. Pronto recibirá Ud. de Tes
 
 ## 11438, 3-6 March 1897
 
-Celebrado antier segundo sorteo bonos 5%. [Humbleness] lista de los favorecidos.
+Celebrado antier segundo sorteo bonos 5%. Por correo remito lista de los favorecidos.
 
 ## 11439, 20 December 1899
 
-Presidente acordó nombramiento de Ud., Cayetano Romero y Juan González Asunsolo como delegados para firmar bonos, y de Enrique Camacho, Valentín Gómez Farías y Alberto Sosa como empleados subalternos para hacer constar [solido]. Nombramientos legalizados en forma pedida por Ud. salieron por correo día quince. Morgan infórmame que primeros bonos sólo estarán listos [dwarf: a date] y [inheritor] entenderse ya con él para remesa de títulos á Londres y todo lo concerniente á dichos bonos.
+Presidente acordó nombramiento de Ud., Cayetano Romero y Juan González Asunsolo como delegados para firmar bonos, y de Enrique Camacho, Valentín Gómez Farías y Alberto Sosa como empleados subalternos para hacer constar registro. Nombramientos legalizados en forma pedida por Ud. salieron por correo día quince. Morgan infórmame que primeros bonos sólo estarán listos [dwarf: a date] y [inheritor] entenderse ya con él para remesa de títulos á Londres y todo lo concerniente á dichos bonos.

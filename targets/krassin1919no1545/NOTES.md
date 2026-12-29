@@ -1,8 +1,8 @@
 # Moscow (PTG) to Krassin at Yourieff (Tartu), dispatch 1545 of 12 December 1919: the crossing of the Narova, and Lenin calls Krassin back (catalogue 8529)
 
-Status: in progress. Key recovered (21-column order); read in part: 35 of 64 words as received (54.7%), 29 restored. Submitted by Lance Skarada with Antigravity (Gemini), issue #4637; no person has checked the reading.
+Status: in progress. Key recovered (21-column order); decoded, not read: 38 of 64 words as received (59.4%, under the 60% floor), 26 restored. Submitted by Lance Skarada with Antigravity (Gemini), issue #4637; no person has checked the reading.
 
-[Transcription notes](transcription.md) · [aligned tape](ciphertext.txt) · [key](key.json) · [script](decode.py) · [output of the key](decryption.txt) · [words](reading.tsv) · [Russian](reading.md) · [English](translation.md)
+[Transcription notes](transcription.md) · [groups as received](received.txt) · [aligned tape](ciphertext.txt) · [key](key.json) · [script](decode.py) · [output of the key](decryption.txt) · [words](reading.tsv) · [Russian](reading.md) · [English](translation.md)
 
 ## The document
 
@@ -14,25 +14,25 @@ Catalogue 8529. Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, I.
 
 ## How it was found, and controls
 
-Contributor: a C++ annealer over widths 16-27 on the transcription, scored with a Russian four-gram model: -2.93 a letter at width 21 against -4.00 to -4.36 at all other widths; 0 of 2,000 random orders, 0 of 500 shuffled tapes, 0 of 210 swaps as high (z about +13.8). Brice Dudout applied the order and alignment with an independent script and got the issue's 21 rows. Not repeated by the review on the received groups (they are not in the issue).
+Contributor: a C++ annealer over widths 16-27 on the transcription, scored with a Russian four-gram model: -2.93 a letter at width 21 against -4.00 to -4.36 at all other widths; 0 of 2,000 random orders, 0 of 500 shuffled tapes, 0 of 210 swaps as high (z about +13.8). Brice Dudout applied the order and alignment with an independent script and got the issue's 21 rows. The review built the grid again from the received groups. The random orders and the annealing were not repeated.
 
 ## Reading
 
 On the Narova crossing during the Tartu talks: Soviet Russia does not encroach on Estonian territory and takes the Narova as the frontier river; until the Yudenich question and the move to a peace footing are settled, local operations are a strategic, not a diplomatic, question, decided by the situation that the Estonian and Yudenich offensives force on it. Lenin insists on Krassin's immediate return.
 
-Counting rule as in kopp1920no745 (closing stop counted as a word; 10 x markers not counted). The contributor's "63/63" counted the restorations; by the contributor's own ledger 34 of 63 stand.
+Counting rule as in kopp1920no745 (closing stop counted as a word; 10 x markers not counted). The contributor's "63/63" counted the restorations; by the contributor's own ledger 34 of 63 stood. On 29 December 2026 the contributor checked the restored places on the scan and corrected five letters; *vopros* and *zavisimosti* are now whole. With the lost letter of `ovtp` in the third place (`ov?tp`), *vtoroe* is whole too: 38 of 64. The place of the lost letter in the four short groups is chosen to fit: about eight counted words need one of these groups. An AI agent of the review compared the 89 groups with the scan and found no difference; the last letter of `eszur` is worn.
 
 ## Remaining gaps
 
-- 29 restored words - blocker: workable; most are one or two letters of the tape; re-read on the scan.
-- Prior publication - blocker: workable; the contributor's literature check timed out; *Dokumenty vneshnei politiki SSSR* II and the Lenin collections not checked (a Lenin line on Krassin's recall may be printed).
+- 26 restored words - blocker: workable; the wrong letters stand on the tape (checked on the scan), so another reception or a clear copy is needed; none has been looked for beyond this volume.
+- Prior publication - blocker: workable; the contributor's check of Crossref and Zenodo timed out; *Dokumenty vneshnei politiki SSSR* II and the Lenin collections not checked (a Lenin line on Krassin's recall may be printed).
 
 ## Escalation
 
 - [x] known-keys: compared with mir1919no159 and the repository's width-21 lists; no match.
 - [ ] siblings: other PTG dispatches of 12-14 December to Tartu with indicator 11441 not searched.
 - [ ] print: DVP II, Lenin's *Polnoe sobranie sochinenii* and *Biograficheskaia khronika* for 12 December 1919 not checked.
-- [ ] retry: letter-by-letter check of the restored places on pp. 99-100.
+- [x] retry: letter-by-letter check of the restored places on pp. 99-100 (contributor, 29 December 2026); five letters corrected, three more words whole.
 
 ## Credit
 

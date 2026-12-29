@@ -300,7 +300,7 @@
    "claude-opus-5-6"
   ],
   "first_date": "2026-12-21",
-  "last_date": "2026-12-22"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -359,6 +359,12 @@
    ],
    "what": "704.2 in No. 30 as a wrong digit for a word for money: no word one digit away fits.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Nos. 17 and 18 repeat the same sentences: for 13 holes (4 in No. 17, 9 in No. 18) the other letter gives the word, by its right number or in clear. They are marked and stay holes in the count. Both letters copied again blind from the page images: 699 of 699 numbers agree.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -391,6 +397,12 @@
     "role": "solution",
     "note": "eight blanks filled, seven doubtful words settled and two corrected in Nos. 27 and 30, and the look-up of all seven letters, with AI agents",
     "date": "2026-12-22"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "Evidence for 13 holes of Nos. 17 and 18 from the sister letter, and a blind second copy of both, with AI agents",
+    "date": "2026-12-29"
    }
   ],
   "key_file": "key.tsv",
@@ -475,7 +487,8 @@
     "cipher_markup": "‹›",
     "read_share": 0.959,
     "cipher_words": 244,
-    "holes": 10
+    "holes": 10,
+    "note": "Beside the count: the sister letter, No. 18, gives 4 of the 10 holes (238 of 244, 0.975). They stay holes; see sister_letter.tsv."
    },
    {
     "doc": "north_18",
@@ -490,7 +503,8 @@
     "cipher_markup": "‹›",
     "read_share": 0.949,
     "cipher_words": 455,
-    "holes": 23
+    "holes": 23,
+    "note": "Beside the count: the sister letter, No. 17, gives 9 of the 23 holes (441 of 455, 0.969). They stay holes; see sister_letter.tsv."
    },
    {
     "doc": "enclosure_18",

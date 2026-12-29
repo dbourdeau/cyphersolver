@@ -1,6 +1,6 @@
 # bedmar1620: two cipher passages in the papers of the Count of Gondomar, Brussels, summer 1620
 
-Status: in progress. View 152 is read in part: 62 of 80 words (77.5%). The letter of the Marquis of Bedmar of 5 August 1620 has its clear translation of the time in the same volume.
+Status: in progress. View 152 is read in part: 64 of 80 words (80.0%). The letter of the Marquis of Bedmar of 5 August 1620 has its clear translation of the time in the same volume.
 
 Madrid, Biblioteca Nacional de España, MSS/18421, letters received in 1620 by Diego Sarmiento de Acuña, Count of Gondomar, Spanish ambassador in London. Found, copied and read by Carlos Ortega (coforfe) with Claude Code, issue #4580, 28 December 2026; CC BY 4.0. Study and all files: https://github.com/coforfe/cartas-gondomar-1620.
 
@@ -24,20 +24,19 @@ About 300 signs: letters and syllables with several signs each, and numbers and 
 
 ## Checks
 
-- `python decode.py --check`: the decryption is the output of the key; 62 of 80 words without a mark.
-- By Carlos Ortega's report, not repeated here: with the article and his table together (without view 171, which holds half of the same text), 213 of 342 words (62%) and 81.3% of the letters of the letter of 5 August agree with its translation; 200 shuffled keys reach 25.3% of the letters at the 99th percentile. His table alone gives 196 words (57%). On the 20 glossed views, each read with a table that had not seen it, 894 of 1,678 words come out whole (53%).
-- The review compared neither copy with the images, and the article was not opened. No person has checked the copies or the reading.
+- `python decode.py --check`: the decryption is the output of the key; 64 of 80 words without a mark.
+- By Carlos Ortega's report, not repeated here: with the article and his table together (without view 171, which holds half of the same text), 213 of 342 words (62%) and 81.3% of the letters of the letter of 5 August agree with its translation; 200 shuffled keys reach 24.1% of the letters at the 99th percentile and 24.3% at most (the contributor’s repeated run of 28 December 2026). His table alone gives 196 words (57%). On the 20 glossed views, each read with a table that had not seen it, 894 of 1,678 words come out whole (53%).
+- The review compared neither copy with the images, but for the four signs 4 on the contributor’s figure, and the article was not opened. No person has checked the copies or the reading.
 
 ## Transcription doubts
 
-- 4 (view 152, four places: *[l]os, en[t]rada, de[l], dificu[l]tará*) - read: 4 = o by the article; checked: decode; the sense wants l three times and t once. The sign may be 4 with a crossbar (= l), copied without the bar; not looked at again on the image
+- 4 (view 152, four places) - read: 4t = l in *los*, *del* and *dificultará*, plain 4 in *en[t]rada*; checked: image, decode. The contributor looked at the photograph again on 28 December 2026 (version 2 of the copy, [figure](https://github.com/coforfe/cartas-gondomar-1620/blob/main/docs/img/vista152_cuatros.jpg)), and the review sees the same on that figure: the crossbar is there three times and is missing in *en[t]rada*. The plain 4 is o in the article and t in the table of Carlos Ortega; the word stays a hole. *di[?]ficultará* also stays one, for the sign before *fi*
 - 8 27 v+ 93 v (line 2) - read: as given; checked: decode; they give *de e de man* and no sense
 
 ## Remaining gaps
 
 - five signs with no value (420, 22_, zu+, Z, sel) and 105^, which the article also leaves open - blocker: open-codes
-- the sign 4 in four words - blocker: workable; look at the four places on the image
-- *[de] [e] [de] [man]*, *[paz]*, *nueu[o] [edo]*, *s[e]rá* - blocker: workable; compare the signs with the image and with the glossed views
+- *[de] [e] [de] [man]*, *[paz]*, *en[t]rada* (plain 4), *nueu[o] [edo]*, *s[e]rá* - blocker: workable; compare the signs with the image and with the glossed views
 
 ## Escalation
 
@@ -46,7 +45,7 @@ About 300 signs: letters and syllables with several signs each, and numbers and 
 - [x] known-keys - the printed key of 2022, compared and used
 - [ ] print - no edition of the letter of view 152 was looked for
 - [ ] key-rebuild - the word signs of table v2 can be aligned again with the article as a guide; the volume has cipher on 90 views
-- [ ] retry - view 152 after the sign 4 is checked on the image
+- [ ] retry - the sign 4 was checked on the image (28 December 2026); the other holes were not
 
 ## Credit
 

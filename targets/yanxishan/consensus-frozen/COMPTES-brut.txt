@@ -1,0 +1,49 @@
+# COMPTES (sortie de construire.py)
+
+## 今密 (jinmi)
+positions 34 {'N1': 8, 'decale': 3, 'N2': 9, 'meme_partiel': 5, 'chiffre': 8, 'clair': 1} dont desaccords avec clair different aussi: 1
+niveau 1 : entrees 8 groupes distincts 8 caracteres distincts 8
+niveau 2 : entrees 9 dont completes 8 (caracteres 8 ) partielles 1 dont 0 chiffre commun 0 ; completes avec <=2 chiffres communs [('0012', '下', '0?12/?012')]
+niveau 1+2 : caracteres distincts, complets 16 tous 17
+v3 completes 13 confirmees 8 contredites 4 non verifiables 1
+  contredites: [('1382', '為', [('8382', '為', 'chiffre')]), ('7609', '請', [('7607', '請', 'chiffre')]), ('8689', '密', [('8687', '密', 'chiffre')]), ('9640', '如', [('1642', '如', 'chiffre')])]
+  non verifiables: [('0372', '王', [('?372', '王', 'N2')])]
+  confirmees mais lues autrement ailleurs: []
+groupes v3 absents du niveau 1: 5 ; absents du niveau 1+2 complet: 4 ['1382', '7609', '8689', '9640'] ; groupes complets niveau 2 absents de v3: 7
+repetitions niveau 1 : paires compatibles 0 / 0 conflits [] | un groupe, deux caracteres {} | repetitions completes {}
+  groupes compatibles, caracteres differents (? admis): []
+repetitions niveau 1+2 : paires compatibles 0 / 0 conflits [] | un groupe, deux caracteres {} | repetitions completes {}
+  groupes compatibles, caracteres differents (? admis): []
+
+## 平密 (pingmi)
+positions 165 {'meme_partiel': 31, 'decale': 6, 'chiffre': 28, 'N2': 64, 'clair': 15, 'N1': 21} dont desaccords avec clair different aussi: 1
+niveau 1 : entrees 20 groupes distincts 20 caracteres distincts 20
+niveau 2 : entrees 60 dont completes 21 (caracteres 21 ) partielles 39 dont 0 chiffre commun 22 ; completes avec <=2 chiffres communs [('1582', '滅', '1582/15??'), ('2227', '羅', '22??/?227'), ('3032', '退', '3032/30??'), ('6357', '日', '?357/635?'), ('8747', '寧', '?747/874?')]
+niveau 1+2 : caracteres distincts, complets 40 tous 69
+v3 completes 37 confirmees 20 contredites 8 non verifiables 9
+  contredites: [('0654', '征', [('2654', '征', 'chiffre')]), ('0867', '蔣', [('0967', '蔣', 'chiffre')]), ('3172', '仁', [('3173', '仁', 'chiffre'), ('3173', '仁', 'chiffre'), ('3173', '仁', 'chiffre')]), ('3700', '銑', [('370?', '脱', 'clair')]), ('5216', '與', [('5216', '丹', 'clair')]), ('5625', '故', [('5623', '故', 'chiffre')]), ('6357', '日', [('6359', '日', 'chiffre')]), ('8081', '馬', [('5081', '馬', 'chiffre')])]
+  non verifiables: [('1192', '巧', [('?192', '巧', 'N2')]), ('1582', '滅', [('15??', '滅', 'N2')]), ('3032', '退', [('30??', '退', 'N2')]), ('3071', '逆', [('307?', '逆', 'N2'), ('307?', '逆', 'N2'), ('307?', '逆', 'N2')]), ('4067', '彬', [('?067', '彬', 'N2')]), ('4371', '擊', [('437?', '擊', 'N2')]), ('5662', '敵', [('566?', '敵', 'N2')]), ('6052', '陽', [('605?', '陽', 'N2')]), ('6187', '圍', [('618?', '圍', 'N2')])]
+  confirmees mais lues autrement ailleurs: []
+groupes v3 absents du niveau 1: 17 ; absents du niveau 1+2 complet: 6 ['0654', '0867', '3700', '5216', '5625', '8081'] ; groupes complets niveau 2 absents de v3: 10
+repetitions niveau 1 : paires compatibles 1 / 1 conflits [] | un groupe, deux caracteres {} | repetitions completes {('9849', '之'): 2}
+  groupes compatibles, caracteres differents (? admis): []
+repetitions niveau 1+2 : paires compatibles 11 / 17 conflits [('乘', '?220', '9828'), ('克', '3114', '3914'), ('克', '3914', '3114'), ('北', '182?', '5820'), ('擊', '4371', '137?'), ('李', '?327', '8329')] | un groupe, deux caracteres {} | repetitions completes {('3071', '逆'): 3, ('3114', '克'): 2, ('9587', '等'): 2, ('9849', '之'): 2}
+  groupes compatibles, caracteres differents (? admis): [(('1?65', '小'), ('116?', '師')), (('1?65', '小'), ('?66?', '歸')), (('3114', '克'), ('?11?', '關')), (('467?', '醜'), ('?67?', '斷')), (('56??', '敵'), ('5641', '攻')), (('56??', '敵'), ('?66?', '歸')), (('56??', '敵'), ('?67?', '斷')), (('?43?', '破'), ('84??', '勝')), (('?61?', '梁'), ('56??', '敵')), (('?66?', '歸'), ('366?', '此')), (('?66?', '歸'), ('5662', '敵')), (('?66?', '歸'), ('966?', '武')), (('?67?', '斷'), ('9?72', '況'))]
+
+## 備密 (beimi)
+positions 94 {'N1': 56, 'N2': 19, 'decale': 2, 'chiffre': 15, 'meme_partiel': 2} dont desaccords avec clair different aussi: 0
+niveau 1 : entrees 45 groupes distincts 45 caracteres distincts 43
+niveau 2 : entrees 17 dont completes 16 (caracteres 15 ) partielles 1 dont 0 chiffre commun 0 ; completes avec <=2 chiffres communs [('2111', '峯', '?11?/2111'), ('2708', '本', '?7?8/2708'), ('3803', '濟', '??03/380?'), ('5803', '濟', '??03/5803'), ('8251', '特', '?25?/8251')]
+niveau 1+2 : caracteres distincts, complets 56 tous 57
+v3 completes 54 confirmees 45 contredites 8 non verifiables 1
+  contredites: [('2409', '連', [('?404', '連', 'chiffre')]), ('4901', '頃', [('4905', '頃', 'chiffre')]), ('5047', '譯', [('7047', '譯', 'chiffre')]), ('5523', '原', [('5503', '原', 'chiffre')]), ('5801', '勛', [('5805', '勛', 'chiffre')]), ('6110', '催', [('8110', '催', 'chiffre')]), ('7466', '呈', [('9466', '呈', 'chiffre')]), ('9845', '回', [('9849', '回', 'chiffre')])]
+  non verifiables: [('3802', '白', [('380?', '白', 'N2')])]
+  confirmees mais lues autrement ailleurs: []
+groupes v3 absents du niveau 1: 9 ; absents du niveau 1+2 complet: 8 ['2409', '4901', '5047', '5523', '5801', '6110', '7466', '9845'] ; groupes complets niveau 2 absents de v3: 15
+repetitions niveau 1 : paires compatibles 17 / 21 conflits [('長', '7840', '7469'), ('電', '8235', '3616')] | un groupe, deux caracteres {} | repetitions completes {('5552', '之'): 2, ('3311', '江'): 2, ('9808', '張'): 3, ('9768', '密'): 4, ('1480', '文'): 3, ('3616', '電'): 3}
+  groupes compatibles, caracteres differents (? admis): []
+repetitions niveau 1+2 : paires compatibles 19 / 29 conflits [('接', '1719', '6648'), ('此', '1663', '7757'), ('濟', '5803', '3803'), ('長', '7840', '7469'), ('電', '8235', '3616')] | un groupe, deux caracteres {} | repetitions completes {('5552', '之'): 2, ('3311', '江'): 2, ('9808', '張'): 3, ('9768', '密'): 4, ('1480', '文'): 3, ('8235', '電'): 2, ('6333', '署'): 2, ('3616', '電'): 3}
+  groupes compatibles, caracteres differents (? admis): []
+
+desaccords 78 Counter({('平密', 'chiffre'): 27, ('平密', 'clair'): 15, ('備密', 'chiffre'): 15, ('今密', 'chiffre'): 7, ('平密', 'rang décalé'): 6, ('今密', 'rang décalé'): 3, ('備密', 'rang décalé'): 2, ('今密', 'chiffre + clair'): 1, ('今密', 'clair'): 1, ('平密', 'chiffre + clair'): 1})
+groupes complets communs entre codes: {('jinmi', 'pingmi'): [], ('beimi', 'jinmi'): [], ('beimi', 'pingmi'): []}

@@ -1,0 +1,7 @@
+# Reading: Serapio Aguirre, Piedras Negras, to Venustiano Carranza, typed letter with three cipher passages, 15 February 1915
+
+Clear words of the sheet stand as they are; what was in cipher stands in ⟦ ⟧. In [ ] a letter the numbers do not give (a slip, or supplied by the sense); [..] = a sign that is not read. Spelling as in the cipher; accents and punctuation added.
+
+## 15 February 1915, second paragraph
+
+Con efecto, el 12 del corriente las avanzadas Villistas se encontraron con las nuestras que eran al mando del Cornl. ⟦Santo[s] Dávila⟧, en un punto al Sur de Monclova, donde éste y su gente estavan muy ⟦descuidados y jugando a la baraja borrachos⟧, así es que cuando acordaron estavan bien sitiados y perdidos, unos fueron fusilados, otros se rindieron, y muy pocos escaparon, entre éstos ⟦el loco Co[r]onel⟧ herido levemente del antebrazo izquierdo, viniendose hasta aquí a decir al Jefe de las Armas Gral. V. Dávila, "que se había escapado milagrosamente de entre el enemigo pistola en mano y obligado a matar a tres que le perseguían a pie y aprovechando un Caballo que encontró a unos 200 pasos de distancia para salvarse", pero posteriormente se ha averiguado la verdad y es la que queda dicha al principio; con tal motivo el Gral. Dávila dicen que sufrió un fuerte coráge a la influencia del cual quería disponer su fusilamiento, pues que perdió toda su gente que serían al derredor de cincuenta hombres.

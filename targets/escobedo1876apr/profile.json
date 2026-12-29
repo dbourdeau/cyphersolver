@@ -1,0 +1,209 @@
+{
+ "schema_version": 1,
+ "target": "escobedo1876apr",
+ "title": "General Mariano Escobedo (via A. López de Nava), Zacatecas, to General Ceballos in \"Clave gral. Martínez\" on the fall of Matamoros, 6 April 1876 (catalogue 13030)",
+ "documents": [
+  {
+   "id": "13030",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/10833, PDF p. 631",
+   "year": 1876,
+   "date": "1876-04-06",
+   "country": "Mexico",
+   "route": "General Mariano Escobedo (via A. López de Nava, Zacatecas) -> General Ceballos (Guadalajara)",
+   "places": {
+    "from": "Zacatecas",
+    "to": "Guadalajara"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Recovered directly from ciphertext pattern matching and surrounding clear Spanish context."
+   },
+   "length": {
+    "tokens": 66,
+    "distinct": 18,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Transcribed from 220 DPI render and high-resolution crop of Memórica México scan of AHSEDENA XI/481.4/10833, PDF p. 631.",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Simple 1-to-1 monoalphabetic letter substitution ('Clave gral. Martínez') with 16 attested letter mappings (7 self-mapped) and explicit word divider 'vv' (also written 'w').",
+  "symbol_kind": "letters",
+  "distinct_symbols": 16,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "separator symbol"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau's key recovery from the ciphertext and draft reading of 23 December 2026 (research/hunt_2026-12-23/mexico/held.json; catalogue entry 13030). No other earlier reading was found.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival decipherment and verification; AI collaborator (Gemini) downloaded AHSEDENA XI/481.4/10833 from Memórica México, transcribed PDF p. 631, recovered the 16-entry letter key, and ran replay and 5,000-trial permutation controls.",
+  "models": [
+   "Gemini"
+  ],
+  "tools": [
+   "targets/escobedo1876apr/replay.py",
+   "targets/escobedo1876apr/control.py"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "access",
+   "what": "Downloaded AHSEDENA XI/481.4/10833 (PDF p. 631) from Memórica México and recorded URL and SHA-256 in sources.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "repeat/pattern analysis",
+    "crib testing"
+   ],
+   "what": "Transcribed 66 letter tokens (stripping 'vv'/'w' word dividers) and recovered all 16 monoalphabetic letter mappings of 'Clave gral. Martínez'.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Verified mechanical replay (64/66 mapped, 2 unmapped clerk slips 'o' and 'z', 0.0% unmarked diff) and 5,000-trial Spanish trigram permutation control (Z = +4.95, 1/5000).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "first_break": false,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "All 16 attested entries of 'Clave gral. Martínez' were recovered from the 66-token ciphertext and its clear Spanish frame, yielding coherent Spanish reporting Porfirio Díaz's 2 April 1876 capture of Matamoros and orders to march via Juchipila to Zacatecas (Z = +4.95, 1/5000).",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-27",
+    "note": "Catalogue entry 13030 and screening note from the hunt of 23 Dec 2026"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "date": "2026-12-28",
+    "note": "Independent high-resolution transcription, 16-entry key recovery, Spanish reading, English translation, replay, and 5,000-trial control, with Gemini"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-23",
+    "source": "research/hunt_2026-12-23/mexico/held.json",
+    "note": "Recovered the key from the ciphertext and noted a draft reading on 23 December 2026."
+   }
+  ],
+  "fraction_read": 0.7143,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "10 of 14 cipher words exact with key.tsv; a word with a corrected or supplied letter counts as a hole.",
+  "verification": [
+   "statistical test",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "model": "5,000-trial Spanish character-trigram permutation control (control.py)",
+   "file": "decryption.txt",
+   "tokens": 66,
+   "types": 18,
+   "tokens_per_type": 3.67,
+   "score": -9.385,
+   "nulls": {
+    "permutation": {
+     "n": 5000,
+     "mean": -9.7396,
+     "sd": 0.0716,
+     "max": -9.3818,
+     "z": 4.95,
+     "p": 0.0004
+    }
+   },
+   "verdict": "pass",
+   "notes": "5,000 random permutations of the 16 plaintext values in key.tsv on #13030: Z = +4.95, 1/5000 (embedded_es_corpus)."
+  },
+  "key_evidence": "Recovered 16-entry letter substitution key decodes 64/66 tokens verbatim to 'Matamoros [fue] o[c]upado por Porfirio el [2] del actual ... [q]ue es Juc[h]ipila ... con su columna'.",
+  "provenance": "contributed",
+  "texts": [
+   {
+    "doc": "13030",
+    "label": "Catalogue 13030 · 1876-04-06 · Gen. Mariano Escobedo (Zacatecas) -> Gen. Ceballos (Guadalajara)",
+    "state": "read in part",
+    "language": "es",
+    "transcription": [
+     "transcription.txt"
+    ],
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "General Mariano Escobedo reports via A. López de Nava on 6 April 1876 that Porfirio Díaz occupied Matamoros on 2 April, and relays President Lerdo's order that General Martínez march immediately with his column via Juchipila to Zacatecas.",
+    "cipher_words": 14,
+    "holes": 4,
+    "read_share": 0.7143,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4671 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Decrypted again with key.tsv: 10 of 14 words exact, 4 corrected. Not compared with the scan (file of 400 MB)."
+    }
+   }
+  ],
+  "gaps": [
+   {
+    "item": "four words with a corrected sign ([fue], o[c]upado, [q]ue, Juc[h]ipila)",
+    "blocker": "workable",
+    "detail": "the four signs need a second look on the scan, noted down before the key is used"
+   }
+  ]
+ }
+}

@@ -1,0 +1,3 @@
+# 5 June 1918, XI/481.5/77, part 1, PDF p. 144
+
+I answer your kind cipher message of today, informing you that by order of the General in Chief of the Zone you are to go out with all the infantry and the little cannon that you were ordered to take, one hundred men of Major Acosta, two hundred men of Col. Riojas and one hundred whom Gen. Ernesto García will bring; he will take command of the column, and is to leave a Colonel of recognised competence as chief of that garrison. I recommend that when the said Gen. García arrives there you let me know, so that I may give him instructions, and also that you inform me whether, as I ordered, all the detachments covered by your forces were relieved. Affectionate greetings. The General commanding military operations, E. Martínez.

@@ -1,18 +1,36 @@
 # Two coded lines on the last page of Karlsruhe, BLB, Cod. Lichtenthal 77, f. 246v, 15th century (contributed)
 
-Status: read in part (9 of 16 words, 56.2%); key recovered from ciphertext-only.
+Status: read in part (13 of 16 words, 81.2%; line 1 probable, three words of it open); key recovered from ciphertext-only.
 
 Karlsruhe, Badische Landesbibliothek, Cod. Lichtenthal 77, f. 246v. BLB scan, https://digital.blb-karlsruhe.de/download/webcache/1000/1248267.
 
-Under a proverb in clear stand two coded lines. The second asks God's mercy "from house to house"; the first is addressed to someone as "du" and is not read.
+Under a proverb in clear stand two coded lines. The second asks God's mercy "from house to house"; the first, in invented signs, is probably *du liebest mir und dir ein ander*, "you are dear to me, and to you another".
 
 ## The key
 
-Line 2: each vowel is replaced by the next letter (a > b, e > f, i > k, o > p, u > x). Line 1 is in about 13 invented signs, a different key; its signs are given as letters in order of first appearance. The table is `key.tsv`. Line 2 is a German sentence with the plain vowel rule. For line 1 there is no evidence outside its 26 signs.
+Line 2: each vowel is replaced by the next letter (a > b, e > f, i > k, o > p, u > x). Line 1 is in about 13 invented signs, a different key; its signs are given as letters in order of first appearance. The table is `key.tsv`. The table of line 1 is `key_line1.tsv`. Line 2 is a German sentence with the plain vowel rule. For line 1 there is no evidence outside its 26 signs.
 
 ## How it was found
 
-The vowel rule was tried directly on line 2 and fits every word. Line 1 was worked by hand from its word pattern and stays open.
+The vowel rule was tried directly on line 2 and fits every word. Line 1 was worked by hand from its word pattern by Luca Di Santo, who proposed
+*du liebest mir und dir ein ander* and called it not fully solved.
+
+## Line 1 tested, 28 December 2026
+
+By the Voynich by-products sweep (Claude Opus 5.6; `research/voynich_byproducts_2026-12-27/`).
+
+- **Signs.** All 26 were read again from the enlarged scan before the comparison and agree with the contributor's list. The first sign of *ein* is like the e
+  sign but lies tilted; he had marked it as different, and it stays doubtful.
+- **Search.** A program that fits whole lines of German to the pattern, with 58,540 word forms from prints of 1470-1610 and their word pairs, puts the proposal at the
+  top without being told of it, with *wir* for *mir* in first place and *mir* in second (scores -40.9 and -42.2). *Mir* is the better grammar beside *dir*.
+  The next verb, *giebest*, is 6 lower. *Liebest* occurs 12 times in that corpus, *liegest*, the other verb he named, never.
+- **Control.** 150 real lines with the same word lengths, enciphered at random: 119 came out wholly right, 984 of 1,050 words. When the lead over the next answer was
+  5 or more, 43 of 43 were right; at 0 to 1, 20 of 36. So the verb is well supported and *mir* against *wir* is not decided by the search. The control lines come
+  from the same corpus as the word list, which makes the control easier than the case.
+- **Shuffled signs.** 200 shuffles of the 26 signs: 95 gave some line of words, the best at -66.0, far below.
+- **Sense.** *Lieben* with the dative, "to be dear to", is old usage. It reads as a lover's complaint: you are dear to me, and to you another is.
+
+*Du*, *und*, *dir* and *ander* are counted as sure. *Liebest*, *mir* and *ein* stay holes: single signs, or a sign that does not match.
 
 ## Files
 
@@ -20,11 +38,11 @@ The vowel rule was tried directly on line 2 and fits every word. Line 1 was work
 
 ## Transcription doubts
 
-- line 1, all signs - read: 26 signs of about 13 kinds, given as letters in order of first appearance; checked: image (by the contributor's AI model), decode; which signs are the same is a judgement on the scan, and the review did not settle it sign by sign
+- line 1, first sign of the sixth word - read: ?, taken as e; checked: image (two readings), decode; like the e sign but tilted
 
 ## Remaining gaps
 
-- **line 1, seven words in invented signs** (blocker: too-short). 26 signs of about 13 kinds, each word pattern allowing several German words; the contributor found 54 fits, which agree only in "du", "und dir" and "ander".
+- **line 1, the words *liebest*, *mir* and *ein*** (blocker: too-short). The signs for l, b, s, t and m occur once each, and the first sign of *ein* is not the usual e.
 
 ## Escalation
 
@@ -33,7 +51,7 @@ The vowel rule was tried directly on line 2 and fits every word. Line 1 was work
 - [x] known-keys: the vowel rule of line 2 was tried; it does not apply to line 1, which has invented signs
 - [x] print: Heinzer and Stamm 1987 (p. 191) say only that the page is partly in secret writing; web searches found no reading
 - [x] key-rebuild: line 1 worked by hand from its word pattern and tested against 20,166 modern German words; 54 fits (contributor's test)
-- [x] retry: the 54 fits agree only in "du", "und dir" and "ander", so no key is accepted
+- [x] retry: the 54 fits agree only in "du", "und dir" and "ander"; tested again on 28 Dec 2026 with old German and controls (above)
 
 ## Prior art
 
@@ -41,7 +59,7 @@ No earlier reading found by the contributor in web searches and in this reposito
 
 ## Images checked
 
-Line 2 was compared with the scan and agrees. The sign list of line 1 is plausible at the scale of the scan but was not settled sign by sign.
+Line 2 was compared with the scan and agrees. The 26 signs of line 1 were compared one by one on an enlarged scan on 28 Dec 2026 and agree.
 
 ## Provenance and licence
 

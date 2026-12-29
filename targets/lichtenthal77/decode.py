@@ -55,7 +55,7 @@ if __name__ == '__main__':
     for k, v in T.items():
         a = [w for w in ' '.join(one(l) for l in v).split() if norm(w)]
         r = [w for w in ' '.join(R[k]).split() if norm(w)]
-        h = sum('[' in w for w in r); N += len(r); M += h
+        h = sum('?' in w for w in r) if k == 'line 1' else sum('[' in w for w in r); N += len(r); M += h   # line 1: all words in [ ], its holes have a ?
         if DIVIDED:
             if len(a) != len(r): bad = True; print(k, 'word counts differ', len(a), len(r))
             for x, y in zip(a, r):

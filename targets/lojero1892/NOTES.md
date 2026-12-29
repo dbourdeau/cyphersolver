@@ -22,7 +22,7 @@ The name, the rank, the town and *libertad* fit this exchange. It supports the c
 
 ## Not the older key
 
-- [reyes1890](../reyes1890/NOTES.md), the key of Lojero and Reyes in 1890 and 1891, gives none of the eight letters. By the finder, a telegram of Lojero of 3 December 1891 (DLI.15.2891.1) still has the older key. So the key changed between that day and 26 March 1892.
+- [reyes1890](../reyes1890/NOTES.md), the key of Lojero and Reyes in 1890 and 1891, gives none of the eight letters. By the finder, a telegram of Lojero of 3 December 1891 (DLI.15.2891.1) still has the older key. So the key changed between that day and 26 March 1892. The card of [DLI-1.7.4103](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI-1/7/4103/DLI-1.7.4103.0001.jpg) (5 December 1891) says that Lojero's key will change; by the finder, the letter itself says that García gets a new key.
 - [ceron1891](../ceron1891/NOTES.md) gives none of them either.
 - The review compared the eight values with the key tables (.tsv files) of all folders: none gives more than three, which is chance.
 
@@ -42,7 +42,7 @@ The numbers and the clear text were compared with the scan by an AI reviewer: no
 
 ## Escalation
 
-- [x] siblings: no other telegram in this key is known; the telegrams of 1892 in the same fund were not searched one by one
+- [x] siblings: none found. Tarruck Wheeler went through the 525 cards of the fund for Lojero and the cards for Lorenzo García and Matamoros, and opened about 75 scans of December 1891 to August 1893, most at reduced size (issue #4584, 28 December 2026)
 - [x] clear-pages: the clear text is on the form
 - [x] known-keys: reyes1890, ceron1891 and the other key tables do not fit
 - [x] print: none found by the finder in the notes, issues and pull requests of this project; the card of the archive gives the content

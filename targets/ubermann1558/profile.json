@@ -151,6 +151,12 @@
    "kind": "verification",
    "what": "Review: count reproduced (284 words, 3 unsure). The parallel copies of three recipes were compared in the transcription. The scans were not opened.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Tarruck Wheeler paged through Cod. Pal. germ. 616: no cipher, but clear copies of four recipes whose words are hidden in 541, 556 and 755; they agree with the key. Two missed hidden words were found on 541 f. 54r (GNOTREICH, unsure, and ANGENEM). Count now 286 words, 4 unsure. The scans were not opened in the review.",
+   "result": "worked"
   }
  ],
  "outcome": {"validation": {"date": "2026-12-24", "verdict": "not applicable", "notes": "No sign-level transcription: transcription.txt gives the letters, not the signs, so tokens and readings cannot be aligned."}, 
@@ -169,10 +175,10 @@
   "provenance": "contributed",
   "key_file": "key.tsv",
   "first_break": "unknown",
-  "fraction_read": 0.989,
+  "fraction_read": 0.986,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "count.py: 281 of 284 enciphered words sure; 281 of 289 with five unread groups as holes",
+  "fraction_read_source": "count.py: 282 of 286 enciphered words sure; 282 of 291 with five unread groups as holes",
   "credits": [
    {
     "who": "tarruckwheeler",
@@ -201,23 +207,23 @@
   "texts": [
    {
     "doc": "541",
-    "label": "Cod. Pal. germ. 541: a blessing, two tests and a plaster",
+    "label": "Cod. Pal. germ. 541: a blessing, two tests, a charm and a plaster",
     "transcription": "transcription.txt",
     "decryption": "transcription.txt",
     "reading": "reading_541.md",
     "translation": "translation_541.md",
     "language": "de",
     "state": "read",
-    "read_share": 0.976,
-    "cipher_words": 82,
-    "holes": 2,
-    "summary": "A blessing against enemies, two tests for women and a plaster for stab wounds.",
+    "read_share": 0.964,
+    "cipher_words": 84,
+    "holes": 3,
+    "summary": "A blessing against enemies, two tests for women, a charm with parts of a hoopoe and a plaster for stab wounds.",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #3592 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-24",
-     "note": "Three pages of connected German; the words in cipher fit the clear words around them. Two groups are not read. The scans were not opened."
+     "note": "Four pages of connected German; the words in cipher fit the clear words around them. Two groups are not read and one word (f. 54r, added 28 Dec 2026) is unsure. The scans were not opened."
     }
    },
    {

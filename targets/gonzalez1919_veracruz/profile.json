@@ -1,0 +1,166 @@
+{
+ "schema_version": 1,
+ "target": "gonzalez1919_veracruz",
+ "title": "General Pablo González to Col. J. Rodríguez Malpica, \"Clave Veracruz\", 16 June 1919",
+ "documents": [
+  {
+   "id": "185 p. 88",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/185, PDF p. 88",
+   "date": "16 June 1919",
+   "year": 1919,
+   "country": "Mexico",
+   "route": "Cuautla -> Puebla",
+   "places": {
+    "from": "Cuautla",
+    "to": "Puebla"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 132,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_185.pdf#page=88",
+    "image_quality": "good",
+    "notes": "Copied by the contributor's agent; compared with the scan by an AI agent in the review: no difference. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-digit numbers for letters: three rows (a to i, l to r, s to z) with two first figures each, the letters mixed inside the row.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 34,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found by the contributor in the project, in Bernardo Montalvo’s index (Zenodo 10.5281/zenodo.25595075, version 4) or on the web. Printed editions were not searched.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Tarruck Wheeler directed the work and posted it; the model copied and read the sheets.",
+  "models": [
+   "Claude (Anthropic)"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis",
+    "language-model scoring"
+   ],
+   "what": "Contributor: from the numbers alone: a solver looked for a table of this type (rows picked by the first figure, a run of the alphabet in each row, mixed inside), scored on Spanish six-letter sequences with the clear words left in place.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Contributor (not made again): a key found from the first three runs only gives 47 of 49 numbers right in the other three. On the numbers shuffled three times the solver never gave Spanish (735 to 758 below zero, against 503).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Review by an AI agent: the key was run over the transcription by script, 21 of 22 cipher words come from it. All 132 numbers compared with the scan: no difference.",
+   "result": "worked"
+  },
+  {"date": "2026-12-28", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 132 tokens, 34 types, es-modern order 4: reading -2.179 per letter; random keys -6.548 (z 7.2); key annealed onto shuffled ciphertext best -2.936 (mean -3.057, z 7.6); annealer on the real text -2.498. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-28", "model": "es-modern", "file": "validation.tsv", "tokens": 132, "types": 34, "tokens_per_type": 3.88, "score": -2.179, "nulls": {"random keys": {"n": 200, "mean": -6.548, "sd": 0.607, "max": -5.068, "z": 7.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.057, "sd": 0.116, "max": -2.936, "z": 7.6, "p": 0.1429}}, "power": -2.498, "verdict": "pass", "notes": "claimed per-occurrence score -2.179; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.498"}, 
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "from the numbers alone: a solver looked for a table of this type (rows picked by the first figure, a run of the alphabet in each row, mixed inside), scored on Spanish six-letter sequences with the clear words left in place.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9545,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "replay.json: 21 of 22 cipher words.",
+  "verification": ["key confirms", "historical consistency", "statistical test"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-27",
+    "note": "Catalogue entry #12993."
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4738",
+    "note": "Transcription, key and reading. With Claude (Anthropic); CC BY 4.0."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "185 p. 88",
+    "label": "16 June 1919, González to Rodríguez Malpica, no. G. 732",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 16 June 1919, González to Rodríguez Malpica, no. G. 732",
+    "translation": "translation.md",
+    "summary": "González has learned that a machine-gun unit is often without pay and has never had fodder; he orders both paid.",
+    "cipher_words": 22,
+    "holes": 1,
+    "read_share": 0.9545,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4738 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Read in Spanish: clear and cipher together. 21 of 22 cipher words are given by the key. Compared with the scan by an AI agent. No person has checked it."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked."
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "schema_version": 1,
+ "target": "at2journal1899",
+ "title": "A. T. 2. in Le Journal, 19 July 1899",
+ "documents": [
+  {
+   "id": "1899-07-19",
+   "read": "read",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), 19 July 1899, p. 4, Petite correspondance, A. T. 2. (bpt6k76225601)",
+   "date": "19 July 1899",
+   "year": 1899,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 89,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k76225601/f4.item",
+    "image_quality": "fair",
+    "notes": "Contributor's agent; all letters compared with the scan by an AI agent. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Six pairs of letters exchanged, the other letters unchanged; words cut short, word division kept.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 20,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No reading in this repository (record 10553 of research/audit_2026-12-13_french_shifts, unread), on Müller's list (Le Figaro only) or on the web."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "what": "Exchanged pairs fitted with a French five-letter scorer.",
+   "result": "worked",
+   "technique": [
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Key run by script, letters compared with the scan; 28 of 30 words.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Pairs found on the notice alone.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.9333,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "28 of 30 cipher words in the counted texts (words listed in reading.md, holes in NOTES.md).",
+  "verification": [
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "too short",
+   "notes": "89 letters, many words cut short; six pairs."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4918",
+    "note": "Transcription, key, reading and translation, with Antigravity (Gemini); CC BY 4.0 (issue #4918)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Mul., Ene.",
+    "blocker": "too-short",
+    "detail": "two cut words that nothing explains"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1899-07-19",
+    "label": "19 July 1899",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 30,
+    "holes": 2,
+    "read_share": 0.9333,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4918 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "A name-day notice in cut words; the sense is clear, single cut words are not certain."
+    },
+    "summary": "A. T. 2. wishes a happy name-day and complains of indifference."
+   }
+  ]
+ }
+}

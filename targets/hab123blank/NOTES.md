@@ -177,3 +177,12 @@ The maintainers' review of PR #3191 found many misread signs. All cipher on the 
 - 00098 `dp8kd` after *fermento*: d or b. `df+ft b2kp`: *seper acio* as written, sense open. The end of the last line (`d+xd p kpxkd`) is partly blotted.
 - Signs the blind reading saw differently, kept as they were: 00098 `6x9boxd` (the o is a ring with a dot above, perhaps 8), `8b+kb` (first sign overwritten, perhaps d), `db8kctk` (the t is a cross like +), and the word after `6kftpo` in the margin. The cedilla-like tail on the c of *acetum* (`b2fex9`, 00099) was read there as plain c. `xf1ft` (00099, recipe 53): third sign 1, 7 or x.
 - 00100 `xfxtd k5t db8ok` (recipe 55): signs clear, sense open. `dkof 8bcftf` (*sine latere*): d or b, and c or t. `2tkdp4`: the first sign is a large z-shaped 2.
+
+## Test of `x` read as the letter x (29 Dec 2026): not validated
+
+Brice Dudout, with Claude (issue #4882). The rule: `x` is the letter x in five contexts (sign before, sign after; # is the end of the word), and u elsewhere: (b,#), (f,#), (f,c), (k,k), (k,x). It was taken from ff. 48v-49v and applied to f. 59v. The criterion was hashed before the measure (SHA-256 beginning ebf2d1bdcb47).
+
+- Result: 2 of 2 words right, but the best control also has 2 of 2. Only one form changes (`fx`, *ex*), and the criterion asked for at least 3. The rule is neither validated nor refuted. The portion was not blind; one model reader.
+- The count does not change: 179 of 227 on ff. 48v-49v, 285 of 396 with f. 59v. If the rule were validated, 13 words would be read, 192 of 227 (0.846) and 298 of 396 (0.753). At review the five contexts were found 13 times in `transcription_98_100.txt`, which agrees. The measure itself was not run again: its files are not here.
+- Next: a new portion with at least 3 different words that have `x` (scans 00101 to 00116).
+- Scan 00098, to be checked by a second reading: a stroke of abbreviation may be missing in the transcription over `2x` (*cu[m]*) and over `d+xd` (*sp[irit]us*). That would be two more words, 181 of 227. Not counted.

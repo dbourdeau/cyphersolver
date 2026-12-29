@@ -1,0 +1,145 @@
+{
+ "schema_version": 1,
+ "target": "gretlpostcard1905",
+ "title": "Postcard \"Sehnsucht\" from Gretl to Hans, about 1905 (catalogue 13084)",
+ "documents": [
+  {
+   "id": "card",
+   "read": "read",
+   "shelfmark": "Tobias Schrödel collection, HCPortal cryptogram 1053",
+   "date": "undated, about 1900-1920",
+   "year": 1905,
+   "country": "Germany",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 40,
+    "distinct": 15,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://api.hcportal.eu/media/3219/cpc_--_____empty-02_pic.jpg",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Each letter is a number: the vowels a, e, i, o, u are 1 to 5, and the consonants follow in order from b = 6 to z = 25, without j.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 15,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false,
+   "where": "HCPortal lists the card as not solved; Schrödel's books not checked."
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Daniel Bourdeau directed the hunt of 21 December; Tarruck Wheeler directed the full copy. No person has checked the numbers.",
+  "models": [
+   "Anthropic Claude"
+  ],
+  "first_date": "2026-12-21",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-21",
+   "kind": "reading",
+   "what": "Key seen while the source was screened (hunt_2026-12-21/hcportal); working reading not checked.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Tarruck Wheeler, with Claude: full copy, found the writer's spellings *gruse* and *kuse* and read some of the plain lines. Every number compared with the scan in the review.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The order of the key was seen from the numbers of the card alone.",
+  "key": "recovered",
+  "key_file": "key.tsv",
+  "verification": [
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "too short",
+   "notes": "40 numbers. The start of the consonants is settled by the score, the order of the vowels only by the words (decode.py --test, 2,400 keys)."
+  },
+  "provenance": "mixed",
+  "contribution": [
+   "key recovered"
+  ],
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "transcription",
+    "date": "2026-12-29",
+    "note": "Full copy, found the writer's spellings *gruse* and *kuse* and read some of the plain lines, with Claude; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4925"
+   }
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py: 9 of 9 words.",
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "card",
+    "label": "Postcard \"Sehnsucht\" from Gretl to Hans, about 1905",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 9,
+    "holes": 0,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4925 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Every number compared with the scan and decoded again; plain German that runs on into the clear handwriting. No person has checked it."
+    },
+    "summary": "Gretl has had a card from Hans, has not forgotten him, and sends greetings and kisses."
+   }
+  ]
+ }
+}

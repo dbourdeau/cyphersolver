@@ -1,0 +1,283 @@
+{
+ "schema_version": 1,
+ "target": "sobieski1684",
+ "title": "King John III Sobieski to Queen Marie-Casimire: numbers in letters of 1683 and 1684 (catalogue 13088)",
+ "documents": [
+  {
+   "id": "1684",
+   "read": "read in part",
+   "shelfmark": "Helcel, Listy Jana Sobieskiego (1860), no. 172, pp. 428-429",
+   "date": "4 September 1684",
+   "year": 1684,
+   "country": "Poland",
+   "places": {
+    "from": "near Zhvanets",
+    "to": "unknown"
+   },
+   "language": "Polish",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 22,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://archive.org/details/listyjanasobiesk00johnuoft",
+    "image_quality": "good",
+    "notes": "From the printed editions; the original letters were not seen. The numbers of 1683 and 1684 agree with the text of Helcel’s edition on the Internet Archive (compared in the review as machine-read text, not on the page image)."
+   }
+  },
+  {
+   "id": "1683-11",
+   "read": "not read",
+   "shelfmark": "Helcel, no. 166, p. 422; Acta historica VI (1883), no. 318, p. 551",
+   "date": "19 November 1683",
+   "year": 1683,
+   "country": "Poland",
+   "places": {
+    "from": "Rimavská Sobota",
+    "to": "unknown"
+   },
+   "language": "Polish",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 22,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://archive.org/details/listyjanasobiesk00johnuoft",
+    "image_quality": "good",
+    "notes": "From the printed editions; the original letters were not seen. The numbers of 1683 and 1684 agree with the text of Helcel’s edition on the Internet Archive (compared in the review as machine-read text, not on the page image)."
+   }
+  },
+  {
+   "id": "1683-10",
+   "read": "not read",
+   "shelfmark": "Helcel, no. 159, pp. 408-409; Acta historica VI, no. 276, p. 479",
+   "date": "15 October 1683",
+   "year": 1683,
+   "country": "Poland",
+   "places": {
+    "from": "near Esztergom",
+    "to": "unknown"
+   },
+   "language": "Polish",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 3,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://archive.org/details/listyjanasobiesk00johnuoft",
+    "image_quality": "good",
+    "notes": "From the printed editions; the original letters were not seen. The numbers of 1683 and 1684 agree with the text of Helcel’s edition on the Internet Archive (compared in the review as machine-read text, not on the page image)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Numbers for letters, some letters with two numbers; numbers above 130 for persons.",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names"
+   ],
+   "unread_groups": 3
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "distinct_symbols": 28
+ },
+ "conditions": {
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-28",
+  "prior_solution": {
+   "exists": "no",
+   "where": "The editions of 1823, 1860 and 1883 print the numbers without a reading; Helcel says so in a note. Kukulski’s edition was not seen.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Contributors sent the work (issue #4769); no person is recorded as having checked the reading.",
+  "models": [
+   "Claude (Anthropic)",
+   "Google Gemini"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "solver",
+   "what": "This project read the two passages of 1684 by their sense and tried a reading of 19 November 1683 (research/hunt_2026-12-23/print_runs/held.json).",
+   "result": "partial",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Contributor: the numbers in three printed editions, which agree; a third passage of 15 October 1683.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Contributor: the project’s attempt at 19 November 1683 (“honnestement s’en eloigner du monde”) does not fit; one number would need two values.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Review: the values applied by script; numbers compared with the text of Helcel’s edition.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Values fitted to the sense of two short passages of 1684.",
+  "contribution": [
+   "transcription",
+   "catalogue correction"
+  ],
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "mixed",
+  "key_file": "key.tsv",
+  "fraction_read": 0.3333,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading_1684.md: 1 of 3 cipher words certain; the passages of 1683 have no words.",
+  "gaps": [
+   {
+    "item": "the passage of 19 November 1683",
+    "blocker": "too-short",
+    "detail": "22 numbers, 9 with a value; the values from 1684 give no words"
+   },
+   {
+    "item": "134, 138, 139",
+    "blocker": "no-key-material",
+    "detail": "names of persons; no list survives"
+   },
+   {
+    "item": "marechal, starostine",
+    "blocker": "workable",
+    "detail": "chosen by the sense of the sentence; half of the values occur once. Kukulski’s edition and the original letters have not been seen"
+   }
+  ],
+  "credits": [
+   {
+    "who": "johansson",
+    "role": "solution",
+    "date": "2026-12-28",
+    "note": "Check of the project’s draft, the passage of 15 October 1683 and the comparison of three editions, with Google Gemini; MIT licence.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4769"
+   },
+   {
+    "who": "johansson",
+    "role": "transcription",
+    "date": "2026-12-28",
+    "note": "Copy of the numbers.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4769"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-23",
+    "note": "Found the passages and read the two of 1684 (research/hunt_2026-12-23/print_runs/held.json)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1684",
+    "label": "4 September 1684",
+    "state": "read in part",
+    "language": "fr",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.txt",
+    "reading": "reading_1684.md",
+    "translation": "translation.md",
+    "cipher_markup": "«»",
+    "cipher_words": 3,
+    "holes": 2,
+    "read_share": 0.3333,
+    "summary": "The King names the marshal and a starosta’s wife in numbers.",
+    "note": "The values of “marechal” and “starostine” come from the sense.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Issue review of #4769 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Both words fit their sentences, but they were chosen for that. No person has checked it."
+    }
+   },
+   {
+    "doc": "1683-11",
+    "label": "19 November 1683",
+    "state": "decoded, not read",
+    "language": "fr",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.txt",
+    "reading": "reading_1683.md",
+    "translation": "translation.md",
+    "summary": "Not read.",
+    "note": "9 of 22 numbers have a value; no words."
+   },
+   {
+    "doc": "1683-10",
+    "label": "15 October 1683",
+    "state": "decoded, not read",
+    "language": "pl",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.txt",
+    "reading": "reading_1683.md",
+    "translation": "translation.md",
+    "summary": "Not read.",
+    "note": "Three numbers for persons."
+   }
+  ]
+ }
+}

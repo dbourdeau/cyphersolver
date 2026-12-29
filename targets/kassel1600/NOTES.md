@@ -39,7 +39,7 @@ Matthew Kennedy in part, see above. Not in Broszinski's catalogue (Manuscripta c
 ## Escalation
 
 - Clear pages and siblings: ff. 44r to 66v were looked through page by page, ff. 67v to 102r and 143r to 156v only at small size (contributor's note).
-- A second, small key on f. 57r (5 vowels = 8 7 6 5 4) has one use, f. 66r; not settled.
+- A second, small key on f. 57r (5 vowels = 8 7 6 5 4) has one use, f. 66r: `5h8nn7ss6 6tt7lk` = *ohannessi ittelk*. With the last letter of each word moved to the front this is *Iohanness Kittel* (Tarruck Wheeler, issue #3542, 28 Dec 2026). Probable, not in the count: the step rests on these two words, and the last sign was first read as b. Who Kittel was is not known.
 
 ## Provenance and licence
 

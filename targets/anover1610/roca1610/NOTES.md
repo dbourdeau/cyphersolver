@@ -1,6 +1,6 @@
 # Philip III about Carlos Roca, April 1610: two letters in the cipher of anover1610 (BNE Mss/775, ff. 294r-v and 298r-v)
 
-Status: in progress. Letter 2 read, with its clear copy of the time; letter 1 read in part (122 of 147 words, 83.0%).
+Status: in progress. Letter 2 read, with its clear copy of the time; letter 1 read in part (123 of 147 words, 83.7%).
 Key state: the key of [anover1610](../NOTES.md) (Alberto Garvía García, Damien Bauchau, Brice Dudout) with 27 rows for these letters.
 
 Madrid, Biblioteca Nacional de España, Mss/775, papers of the Count of Fuentes, vol. 2
@@ -8,8 +8,8 @@ Madrid, Biblioteca Nacional de España, Mss/775, papers of the Count of Fuentes,
 
 | | leaf | what | cipher groups | words sure |
 |---|---|---|---|---|
-| Letter 1 | f. 294r-v | undated, unsigned: how to answer the man sent by Carlos Roca; three phrases in clear | 324 | 122 of 147 (0.830) |
-| Letter 2 | f. 298r-v | Philip III to Carlos Roca, Valladolid, 10 April 1610, with a note of Andrés de Prada | 493 | 202 of 225 (0.898) from the signs; 220 with the clear copy |
+| Letter 1 | f. 294r-v | undated, unsigned: how to answer the man sent by Carlos Roca; three phrases in clear | 325 | 123 of 147 (0.837) |
+| Letter 2 | f. 298r-v | Philip III to Carlos Roca, Valladolid, 10 April 1610, with a note of Andrés de Prada | 512 | 211 of 232 (0.909) from the signs; 228 with the clear copy |
 | Copy | f. 296r-v | letter 2 and the note in clear, in a hand of the time | - | - |
 
 Files: [letter 1](transcription_letter1.txt), [letter 2](transcription_letter2.txt), [clear copy](period_copy_letter2.txt), [added values](key_additions.tsv),
@@ -26,11 +26,11 @@ for fear that it is seized while Roca is in Italy. Who Carlos Roca was is not kn
 ## How it was read
 
 Carlos Ortega (issue #4479) first rebuilt a table from Mss/8695 f. 40, whose clear text is bound beside it, and tested it on letter 1 and then
-on letter 2, each time with the prediction saved before (contributor's record). The clear copy on f. 296 was found after that: his table gave 0.673 of its letters,
+on letter 2, each time with the prediction saved before (contributor's record). The clear copy on f. 296 was found after that: the contributor’s table gave 0.673 of its letters,
 the best of 200 shuffled tables 0.253. Then he found that this is the cipher of `anover1610`, published before, and said so in the issue.
 
-At the review the key of `anover1610` was used instead of his table, as it stands in `../key.tsv`. Without any change it gives 0.743 of the letters of the
-clear copy in order; the best of 200 shuffled keys gives 0.358 (`decode.py --test`; not a sealed test, the text was known). So the identification is certain.
+At the review the key of `anover1610` was used instead of his table, as it stands in `../key.tsv`. Without any change it gives 0.783 of the letters of the
+clear copy in order; the best of 200 shuffled keys gives 0.384 (`decode.py --test`; not a sealed test, the text was known). So the identification is certain.
 
 Values added here (`key_additions.tsv`):
 
@@ -44,10 +44,11 @@ Values added here (`key_additions.tsv`):
 
 ## What was checked
 
-- The scripts give the committed output again. The signs were not compared with the scan. No person has checked signs or text.
-- `C_` and `220_` in letter 2 r07 are underlined, which cancels a sign in this cipher. So the writer probably first wrote "al Rey mi señor", cancelled it, and wrote
-  "Emperador" + `C22?`, perhaps `C 220` = *mi señor* again. This would agree with the copy.
-- Between r06 and r07 of letter 2 the copy has "esto al q<ue> de si q<ue> v<uest>ros predecessores", which the signs do not have. A line may be missing in our copy of the signs.
+- **Version 2 of the signs (28 December 2026, issue #4479).** The contributor went back to the images. In letter 2 a whole line had been left out after r06; it is now r06b, "esto al que decis que vuestros predecesore-", as in the clear copy. The review compared this line with the contributor's crop (`docs/img/carta2_renglon_r06b.jpg` in the repository of the contributor): the 17 signs agree. In letter 1, r10 `11` is `15` ("se haga"), r02 `51` is `55?` ("[n]ombre"), and v01 is `G.? 30 bu 35 33 11?`, still without sense. `pa` and `con` read as before. These places of letter 1 were not compared with the image by the review.
+- The contributor also tested `17` = d and `85` = agora: both raise the match of the table with the clear copy. `G` = s, `gol` = ministro and `i` = cho occur only in letter 1 and cannot be tested. `xul` = gu lowers the match a little in letter 2; it fits "ninguno" in letter 1.
+- The scripts give the committed output again. Apart from line r06b the signs were not compared with the scan. No person has checked signs or text.
+- `C_` and `220_` in letter 2 r07 are underlined, which cancels a sign in this cipher; `pan` (*Rey*) is not (seen by the contributor, and by the review on the crop). So the line reads
+  "al Rey [mi señor, cancelled] Emperador mi señor". The last group is cut by the edge: `C 22` and part of a third figure, taken as `C 220` = *mi señor*, as in the copy.
 - The contributor's third letter (Mss/8695, image 16 = f. 13, 21 Feb 1610) is already in `../contributor_dudout_bne8695` with its clear leaf; it is not filed again.
 
 ## Prior work
@@ -58,9 +59,9 @@ printed correspondence of Fuentes were not checked.
 
 ## Remaining gaps
 
-- Letter 1: 25 words, with `pa`, `con`, `08?`, `T?`, `50~?` and the five signs of v01 - blocker: workable; a second copy of the signs from the image
-- Letter 1: signs copied `51`, `11`, `15`, `xal`, `40` where the word needs another value (nombre, vinieren, haga, podran, seguros) - blocker: workable; the same
-- Letter 2: `C22?`, `1?`, and the line ends of f. 298v in the inner margin - blocker: illegible
+- Letter 1: 24 words, with `pa`, `con`, `08?`, `T?`, `50~?` and the six signs of v01 - blocker: workable; a copy of the signs by a second reader
+- Letter 1: signs copied `51`, `15`, `xal`, `40` where the word needs another value (vinieren, podran, seguros) - blocker: workable; the same
+- Letter 2: `1?`, and the line ends of f. 298v in the inner margin - blocker: illegible
 
 ## Escalation
 
@@ -69,7 +70,7 @@ printed correspondence of Fuentes were not checked.
 - [x] known-keys: `../key.tsv` fits; `fuentes1605` and `vivas1610` do not (looked at by the contributor)
 - [ ] print: the correspondence of the Count of Fuentes not checked
 - [x] key-rebuild: values added from the clear copy
-- [ ] retry: a second copy of letter 1 from the image, with this key
+- [ ] retry: a copy of letter 1 by a second reader (three places looked at again by the contributor, 28 December 2026)
 
 ## Provenance and licence
 

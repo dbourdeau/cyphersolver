@@ -22,4 +22,4 @@ Tavastehus: Town Hall Street, the shop of Lindevan; Alex...° Mashkirev, from Ye
 
 ## Back, right (image 113)
 
-*Struck out:* Klingstedt, Elisabeth Street° 19. *NB:* Mandi [a struck line, not read] Lahtinalo, 2nd Line°, 9. *NB*
+*Struck out:* Klingstedt, Elisabeth Street° 19. *NB:* Mandi [a struck line, not read] Lahtisalo, 2nd Line°, 9. *NB*

@@ -1,0 +1,5 @@
+# 4 June 1918, XI/481.5/77, part 1, PDF p. 139
+
+⟦ ⟧ cipher, { } word restored by sense, [...] not read. Accents, capitals and punctuation added; spelling in cipher as sent.
+
+Organice Ud. lo más rápido posible una columna con las fuerzas del Coronel {Castañeda}, a quien mandará regresar a ésa, los ⟦cien⟧ hombres del Tte. Corl. ⟦Resendis⟧ que se encuentran en ⟦La Boquilla⟧ y las fuerzas que primeramente ⟦llevó usted⟧ a expedicionar últimamente, debiendo marchar violentamente a tomar contacto con el enemigo ⟦en Zaragoza⟧ o donde se encuentre. Mande Ud. propio al ⟦Gral. Rueda Quijano⟧ para que lo batan en combinación; recomiéndole tomar toda clase de precauciones para evitar ⟦un fracaso⟧. Asimismo, sírvase informarse con el Tte. Corl. ⟦Resendis⟧ qué gente llevaban ⟦Gral. Rueda Quijano⟧, así como número ⟦del enemigo⟧. Tengo conocimiento que el Mayor Miguel Gutiérrez llevaba ⟦seiscientos⟧ hombres y no menos de {trescientos} el Tte. Corl. Torres, con instrucciones de incorporársele al citado ⟦Gral.⟧ Al quedar organizada dicha columna, lo comunicará Ud., así como hora de su salida. Salúdolo afectuosamente. El Gral. J. de las O. M., E. Martínez.

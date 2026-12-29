@@ -10,15 +10,16 @@
    "date": "24 March 1771",
    "year": 1771,
    "country": "Poland (Bar Confederation)",
-   "route": "probably Teodor Wessel -> an unidentified correspondent",
+   "route": "Teodor Wessel -> Gomoliński (addressee from the heading of the clear draft)",
    "language": "Polish",
    "pages": 4,
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
-     "interlinear"
+     "interlinear",
+     "separate folio"
     ],
-    "source": "The reply of 10 April 1771 on the right half of the same scans (6 'Ad' sections) has the clear Polish written line by line next to its own cipher lines; the same pigpen key is used. This is a clear text of another letter, not of the 24 March letter itself.",
+    "source": "The reply of 10 April 1771 on the right half of the same scans (6 'Ad' sections) has the clear Polish written line by line next to its own cipher lines; the same pigpen key is used. This is a clear text of another letter, not of the 24 March letter itself. The clear draft of the 24 March letter itself, dated 23 March 1771, is in unit 39/592/0/1.4/157, scans 44-46 (issue #4820); compared after the reading.",
     "partial": true
    },
    "length": {
@@ -64,7 +65,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "The right half of each scan carries the clear reply of 10 April; no decipherment of the 24 March column was found in the checked catalogue (4981) and targets of dbourdeau/cyphersolver on 9 Dec 2026. Konopczyński and Pułaski (Teki Teodora Wessla) not consulted for this text.",
+   "where": "The right half of each scan carries the clear reply of 10 April; no decipherment of the 24 March column was found in the checked catalogue (4981) and targets of dbourdeau/cyphersolver on 9 Dec 2026. Konopczyński and Pułaski (Teki Teodora Wessla) not consulted for this text. 28 Dec 2026: the clear draft of the letter is in unit 157 of the same archive (issue #4820).",
    "found": "before attempt",
    "used": true
   },
@@ -85,7 +86,7 @@
   ],
   "sessions": 2,
   "first_date": "2026-12-09",
-  "last_date": "2026-12-23"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -148,23 +149,34 @@
    "kind": "transcription",
    "what": "Blind fourth transcription of the left column (1,354 signs, 95.7 % equal to the consensus), the 56 disagreements looked at on the scan, two of three kept. Same key, same strict rule: 25 words up, 3 down, 195 of 252 certain (77.4 %). The blind reader saw 42 bare r and none with a dot. A key relearned from the right column alone gives no value to bare r, D** or J** and s to U**: without those signs the count is 154 of 252.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "The letter compared with its clear draft of 23 March 1771 (unit 157, scans 44-46) by Krzysztof Atlasiewicz (issue #4820); by the author's count it confirms 51 of 57 probable or restored words. Five places checked on the public scans in the review: 195 -> 199 of 252 words certain; U** = h removed from the key.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "The clear Polish of the reply of 10 April, written beside its cipher lines on the same scans, gave the key; the letter of 24 March, not used for the key, reads as Polish with 77.4 % of words certain.",
+  "method_basis": "The clear Polish of the reply of 10 April, written beside its cipher lines on the same scans, gave the key; the letter of 24 March, not used for the key, reads as Polish with 79.0 % of words certain.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.774,
+  "fraction_read": 0.79,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Strict count in reading.md: 195 certain of 252 words (probable and restored words are holes); 96.0 % when probable words are counted. 173 of 252 before the 23 Dec 2026 pass.",
+  "fraction_read_source": "Strict count in reading.md: 199 certain of 252 words (probable and restored words are holes); 97.6 % when probable words are counted. 195 before 29 Dec 2026, 173 before the 23 Dec 2026 pass.",
   "first_break": false,
-  "verification": [],
+  "verification": [
+   "independent clear copy"
+  ],
   "validation": {
    "date": "2026-12-09",
    "verdict": "not applicable",
@@ -193,6 +205,13 @@
     "date": "2026-12-18",
     "note": "Issue #2693: 'korczynskiemi' in article 6, from the two dots of the third sign (r, not n), with a printed parallel of 11 March 1771",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/2693"
+   },
+   {
+    "who": "atlasiewicz",
+    "role": "verification",
+    "date": "2026-12-28",
+    "note": "Issue #4820: compared the letter with its clear draft (unit 157, scans 44-46), found the addressee Gomoliński, and corrected four places and one key value, with Claude (Opus 5.6)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4820"
    }
   ],
   "gaps": [
@@ -202,9 +221,9 @@
     "detail": "both transcriptions mostly agree on the sign, so these look like slips of the cipher clerk; a person's look at the public scans would tell"
    },
    {
-    "item": "10 restored words (a sign left undecided in each, often one dot or two)",
+    "item": "6 restored words (a sign left undecided in each)",
     "blocker": "workable",
-    "detail": "check the signs on the full-resolution scans; 'korczynskiemi' (article 6, issue #2693) still has one undecided sign"
+    "detail": "trzeba, trudnościami, powiedzieć, kłaniam, Proszę, pewny: check the signs on the full-resolution scans"
    },
    {
     "item": "The reply of 10 April (right column) and the French letter on scans 35-37 are not read here",
@@ -222,15 +241,15 @@
     "translation": "translation.md",
     "language": "pl",
     "state": "read in part",
-    "read_share": 0.774,
+    "read_share": 0.79,
     "reading_review": {
      "grade": "B",
-     "by": "PR review of #3287 (AI agent, for the maintainers); not a person",
+     "by": "PR review of #4820 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "date": "2026-12-23",
-     "note": "All 75 lines decode from consensus and key as committed; 195 certain, 47 probable, 10 restored of 252 recounted; every certain word is in the raw decoding. Reads as six connected Polish articles. Signs not checked on the scans by this review."
+     "date": "2026-12-28",
+     "note": "199 certain, 47 probable, 6 restored of 252; five places looked at on the public scans; the letter agrees in sense with its clear draft as given in issue #4820. Reads as six connected Polish articles."
     },
-    "summary": "Instructions from the Bar Confederation circle: insist at the Senate against the old opinion, console Dzierzanowski and have him write to Pulaski and Walewski, gather well-meaning people at Presov with the Ordynat and the voivode's wife of Belz, and keep away from projects and decoys. The reply of 10 April confirms articles 1, 4, 5 and 6.",
+    "summary": "Instructions from the Bar Confederation circle: insist against the old opinion in the interest of the Senate, console Dzierzanowski and have him write to Pulaski and Walewski, gather well-meaning people at Presov with the Ordynat and the voivode's wife of Belz, and keep away from projects and decoys. The reply of 10 April confirms articles 1, 4, 5 and 6.",
     "note": "Words marked {probable} need a corrected sign; [restored] words are holes."
    }
   ],

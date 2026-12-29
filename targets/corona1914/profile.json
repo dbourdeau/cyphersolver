@@ -1,0 +1,229 @@
+{
+ "schema_version": 1,
+ "target": "corona1914",
+ "title": "Two telegrams to General Ignacio M. Corona on the San Luis Potosí-Tampico railway, February 1914",
+ "documents": [
+  {
+   "id": "252 I pp. 289-290",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/252, tomo I, PDF pp. 289-290",
+   "date": "11 February 1914",
+   "year": 1914,
+   "country": "Mexico",
+   "route": "Tamasopo -> Cárdenas",
+   "places": {
+    "from": "Tamasopo",
+    "to": "Cárdenas"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 72,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_252_1.pdf#page=289",
+    "image_quality": "fair",
+    "notes": "Copied by the contributor's agent; compared with the scan by an AI agent in the review: no difference; one number is mostly covered. No person has checked it."
+   }
+  },
+  {
+   "id": "252 II p. 15",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/252, tomo II, PDF p. 15",
+   "date": "16 February 1914",
+   "year": 1914,
+   "country": "Mexico",
+   "route": "Rascón -> Cárdenas",
+   "places": {
+    "from": "Rascón",
+    "to": "Cárdenas"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 30,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_252_2.pdf#page=15",
+    "image_quality": "good",
+    "notes": "Copied by the contributor's agent; compared with the scan by an AI agent in the review: no difference. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "code"
+  ],
+  "summary": "Numbers in the order of the alphabet: letters (1-23), groups of letters (38-222) and whole words (235 up).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 62,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found by the contributor in the project, in Bernardo Montalvo’s index (Zenodo 10.5281/zenodo.25595075, version 4) or on the web. Printed editions were not searched.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Tarruck Wheeler directed the work and posted it; the model copied and read the sheets.",
+  "models": [
+   "Claude (Anthropic)"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference",
+    "manual reconstruction"
+   ],
+   "what": "Contributor: by hand from the clear words around the numbers (\"la 38 89 197 146 68 197 no funcionó\" = ametralladora) and the order of the alphabet.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Review by an AI agent: the key was run over the transcription by script, 20 of 30 cipher words come from it. All numbers of the three pages compared with the scans: no difference. The tunnel's number is 168, a crossed-out word, 111.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "by hand from the clear words around the numbers (\"la 38 89 197 146 68 197 no funcionó\" = ametralladora) and the order of the alphabet.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.6667,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "replay.json: 20 of 30 cipher words.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-27",
+    "note": "Catalogue entry #12987."
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4761",
+    "note": "Transcription, key and reading. With Claude (Anthropic); CC BY 4.0."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "252 I pp. 289-290",
+    "label": "11 February 1914, Tamasopo, Lt. Col. Pedro [surname not read]",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 11 February 1914, Tamasopo, Lt. Col. Pedro [surname not read]",
+    "translation": "translation.md",
+    "summary": "A federal officer met soldiers in flight from tunnel no. 8, failed three times to get through, and asks for guns and ammunition.",
+    "cipher_words": 23,
+    "holes": 8,
+    "read_share": 0.6522,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4761 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Read in Spanish: clear and cipher together. 15 of 23 cipher words are given by the key. Seven whole-word numbers are not in the key; the words in brackets are guesses. Compared with the scan by an AI agent. No person has checked it."
+    }
+   },
+   {
+    "doc": "252 II p. 15",
+    "label": "16 February 1914, Rascón",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 16 February 1914, Rascón",
+    "translation": "translation.md",
+    "summary": "The officer at Rascón asks for 40 or 60 men, because 300 or 400 may attack when the military train is away.",
+    "cipher_words": 7,
+    "holes": 2,
+    "read_share": 0.7143,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4761 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Read in Spanish: clear and cipher together. 5 of 7 cipher words are given by the key. The text stops in the middle of the matter. Compared with the scan by an AI agent. No person has checked it."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked.",
+  "gaps": [
+   {
+    "item": "235, 237, 238, 262, 263, 282, 294",
+    "blocker": "no-key-material",
+    "detail": "whole words; no key sheet is known and the number stands too seldom."
+   },
+   {
+    "item": "hi[ri]eron",
+    "blocker": "illegible",
+    "detail": "the number is covered on the scan."
+   }
+  ]
+ }
+}

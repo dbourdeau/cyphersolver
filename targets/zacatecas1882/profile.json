@@ -378,7 +378,7 @@
    "claude-opus-5-6"
   ],
   "first_date": "2026-12-28",
-  "last_date": "2026-12-28"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -396,7 +396,8 @@
    "what": "Repeated in the review by script: the tables give the decoded letters of the issue for every number, and the numbers learned in one telegram of a pair cover the other as the contributor states. The scans were not compared.",
    "result": "worked"
   },
-  {"date": "2026-12-28", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 295 tokens, 60 types, es-modern order 4: reading -2.342 per letter; random keys -6.844 (z 10.2); key annealed onto shuffled ciphertext best -3.279 (mean -3.37, z 14.0); annealer on the real text -2.998. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-28", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 295 tokens, 60 types, es-modern order 4: reading -2.342 per letter; random keys -6.844 (z 10.2); key annealed onto shuffled ciphertext best -3.279 (mean -3.37, z 14.0); annealer on the real text -2.998. Verdict: pass.", "result": "worked"},
+  {"date": "2026-12-29", "kind": "hypothesis", "technique": ["key matching"], "what": "Contributor (issue #4623, 28 December): 85 centavos and 1 centavos on p. 97 are verb marks, the participle (85cs, diaz1886) and the first person singular present (plata1879): recibido and hago. coms and cua re-read on the scans, numbers sure; for coms a gap in sending is proposed. Review: words.tsv merged, decode.py --check gives 130 of 151 cipher words from the keys, 19 from the clear copies, 2 open.", "result": "worked"}
  ],
  "outcome": {
   "class": "already solved",
@@ -411,10 +412,10 @@
   ],
   "verification": ["contemporary decipherment", "statistical test"],
   "validation": {"date": "2026-12-28", "model": "es-modern", "file": "validation_B.tsv", "tokens": 295, "types": 60, "tokens_per_type": 4.92, "score": -2.342, "nulls": {"random keys": {"n": 200, "mean": -6.844, "sd": 0.44, "max": -5.548, "z": 10.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.37, "sd": 0.073, "max": -3.279, "z": 14.0, "p": 0.1429}}, "power": -2.998, "verdict": "pass", "notes": "claimed per-occurrence score -2.342; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.998"},
-  "fraction_read": 0.9739,
+  "fraction_read": 0.9868,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 149 of 153 cipher words; 130 straight from the key, 19 with a slip from the clear copies, 4 not settled.",
+  "fraction_read_source": "decode.py --check: 149 of 151 cipher words; 130 straight from the key, 19 with a slip from the clear copies, 2 not settled.",
   "provenance": "contributed",
   "credits": [
    {
@@ -496,16 +497,16 @@
     "reading_section": "## 26 August 1882, Tolentino: a squadron to Teocaltiche",
     "translation": "translation.md",
     "summary": "A squadron of the 5th Regiment has been sent to Teocaltiche.",
-    "cipher_words": 14,
-    "holes": 2,
-    "read_share": 0.8571,
-    "note": "11 of 14 cipher words straight from the key, 1 with a slip in the numbers from the clear copy, 2 not settled.",
+    "cipher_words": 12,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "11 of 12 cipher words straight from the key, 1 with a slip in the numbers from the clear copy, 0 not settled. 85 centavos and 1 centavos are verb marks of the words before them.",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #4623 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-28",
-     "note": "Read in Spanish: clear and cipher together. 11 of 14 cipher words straight from the key, 1 with a slip in the numbers from the clear copy, 2 not settled. The word values are fitted to the clear copy, one use each. Not compared with the scan. No person has checked it."
+     "note": "Read in Spanish: clear and cipher together. 11 of 12 cipher words straight from the key, 1 with a slip in the numbers from the clear copy, 0 not settled (the two verb marks read by the contributor on 28 December, 85 centavos from diaz1886, 1 centavos from plata1879). The word values are fitted to the clear copy, one use each. Not compared with the scan. No person has checked it."
     },
     "floor_used": true
    },
@@ -651,9 +652,9 @@
   "notes": "No first reading is claimed: the telegrams were deciphered at the time.",
   "gaps": [
    {
-    "item": "coms, 26 August 1882; 85 centavos and 1 centavos in the telegram of Tolentino",
+    "item": "coms, 26 August 1882",
     "blocker": "no-key-material",
-    "detail": "The clear copies do not settle them."
+    "detail": "The clear copy was changed at this place and does not settle it; a gap in sending is proposed by the contributor."
    },
    {
     "item": "cua, 11 February 1882",

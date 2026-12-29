@@ -1,5 +1,5 @@
 # Wessel, letter of 24 March 1771 (AP Lodz 39/592/0/1.4/142, scans 4981_s26-s29, left column), Polish pigpen cipher
-# One line per line of cipher signs: id <TAB> consensus signs (3 transcription passes, revised 23 Dec 2026 with a blind fourth pass) <TAB> raw decoding with key_v2
+# One line per line of cipher signs: id <TAB> consensus signs (3 transcription passes, revised 23 Dec 2026 with a blind fourth pass; five places changed on the scan on 29 Dec 2026, see NOTES.md) <TAB> raw decoding with key_v2
 # Sign notation: O=square, U/n/C/D=open boxes (open top/bottom/right/left), L/J/r/7=corners, V/>=angles; * = one dot, ** = two dots; ? = illegible sign.
 # '_' in the decoding = sign outside the key ('?' illegible, '>' comma-like punctuation).
 s26-g01	n* L C O** n V	newity
@@ -13,7 +13,7 @@ s26-g08	U* O** C**	się
 s26-g09	n* O** L n n** D L U ? O* D L	nietrzeb_aze
 s26-g10	U O** U U* O** C** C r D n** O* D O* C* n n** J	bibsięwpzrazałtrm
 s26-g11	D* ? L U 7* O** O* J O** > O n L* n** L C U* L	d_ebciami_ktorewse
-s26-g12	n* O* 7* O** L n J* O** n* n L n** L U* O** L	nacietuinteresie
+s26-g12	n* O* n J* O** n* n L n** L U* O** L	natuinteresie
 s26-g13	D n* O* V D* L* D O* 7* J L* D L U* D > n n** L	znaydozacmozesz_tre
 s26-g14	U O* L* n L* n* O** L J U* O* n* n* O** L n* O*	baotoniemsanniena
 s26-g15	7** L 7 O* 7* > V n L* C U* D V n O O** J O** O* O	legac_ytowszytkimiak
@@ -29,7 +29,7 @@ s27-g07	C O* n L 7** > O* n* L O* L* n* D** L D* L n** O* n	watel_aneaonfederat
 s27-g08	7* J** C O* 7** O** 7* n* O** L J L* D L	chwalicniemoze
 s27-g09	D* D O** L n** D O* n* L* C U* O O** L	dzierzanowskie
 s27-g10	7* J** O** L V n L D C r O L* n* U* L* 7** L* C O* 7* >	chieytezwpkonsolowac_
-s27-g11	V r L* C O** L D* D ? O** L 7** J ? > D L 7** J	ypowiedz_ielm__zelm
+s27-g11	V r L* C O** L D* D ? O** L 7** J J* > D L 7** J	ypowiedz_ielmu_zelm
 s27-g12	U L U* O** C** U L* J** J U* D n* O* n* O** L 7 L*	besiębohmsznaniego
 s27-g13	7 n* O** L C O* > O* D O* 7** O** U* D J L* D L	gniewa_azaliszmoze
 s27-g14	J* n n** D V J O* 7* 7 L* r L* n n** O* D** O** L J V	utrzymacgopotrafiemy
@@ -59,7 +59,7 @@ s28-g17	r n** D V O C* O* D* L J U D L* O** J D O* 7* J** C**	przykładembzoimza
 s28-g18	7* O* C* > 7 D* V D C O n** L* n 7* C** J L* D L U C**	cał_gdyzwkrotcęmozebę
 s28-g19	D* r** L* O O* D V L C O n L* n** V 7* J** J L* 7* n* L*	dąokazyewktorychmocno
 s29-g01	U* O** C** U C** D* D O** L n n** D L U O* O* J L* D L*	siębędzietrzebaamozo
-s29-g02	V n* O* n** L* ? U C** D* D O** L 7* L* L* D* J V U* 7** r**	ynaro_będziecoodmyslą
+s29-g02	V n* O* n** L* D* U C** D* D O** L 7* L* L* D* J V U* 7** r**	ynarodbędziecoodmyslą
 s29-g03	7* V 7* J** D* L* U n** D L C V 7* O** r** 7 O* C*	cychdobrzewyciągał
 s29-g04	O** r C D* D O** n* O** L U L C* D O O*	ipwdziniebełzka
 s29-g05	n* O* V n* O** D U* D V D O* U* V C* O* J J* O C* L* n	naynizszyzasyłamukłot
@@ -68,12 +68,12 @@ s29-g07	n* O** L L* D* J O** L n* n* V D V n* O** L L* D* U* n C** r	nieodmienny
 s29-g08	n* V J J L* O** J D* L* L* U* L* U V O** L V r n** D V	nymmoimdoosobyieyprzy
 s29-g09	C O** r** D O* n* O** J*	wiązaniu
 s29-g10	? n** L* U* D C** C r C 7* O* 7** L U* O** C**	_roszęwpwcalesię
-s29-g11	r U** L* O** L O n O* J O** D O** O* D D* O* J O**	phoiektamiziazdami
-s29-g12	O L* n** 7* D V n* U* O O** L ? O** V n J* J O* n* O*	korczynskie_iytumana
+s29-g11	r U** L* O** L O n O* J O** D O** O* D D* O* J O**	p_oiektamiziazdami
+s29-g12	O L* n** 7* D V n* U* O O** L J O** V n J* J O* n* O*	korczynskiemiytumana
 s29-g13	J O* > O n L* n** L r J* U* D 7* D O* O** r** n* O** L	ma_ktorepuszczaiąnie
 s29-g14	J O** C** U* D O* 7* > U r** D* D C r ? L D n* V D L	mięszac_bądzwp_eznyze
 s29-g15	C U D V n O L* C L D* C* J 7 J V U* 7** O** n* O*	wbzytkowedłmgmyslina
 s29-g16	U* D L V r L* V D* D O** L > V D L C O n** L* n 7* L	szeypoydzie_yzewkrotce
-s29-g17	U C** D* C** J ? O* C* U* r L* U* L* U n* L* U* 7* D O* D V 7*	będęm_ałsposobnosczazyc
+s29-g17	U C** D* C** J O** O* C* U* r L* U* L* U n* L* U* 7* D O* D V 7*	będęmiałsposobnosczazyc
 s29-g18	C r r n** D V D C L* O** 7* O** L r L* D V n L 7* D n* O** L V	wpprzyzwoiciepozyteczniey
 s29-g19	D J** L* n* L* n** L J D* 7** O* n* O** L 7 L* U V D O* V D D* n** L* C	zhonoremdlaniegobyzayzdrow

@@ -1,0 +1,211 @@
+{
+ "schema_version": 1,
+ "target": "naples1486",
+ "title": "Report from the court of Naples to Lorenzo de' Medici, undated (ASF, MAP XLIX, 11)",
+ "documents": [
+  {
+   "id": "letter",
+   "read": "read in part",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, XLIX, doc. 11, c. 18r",
+   "date": "undated; 1482-90",
+   "year": 1486,
+   "country": "Italy",
+   "route": "unknown (inventory: Piero Capponi) -> Lorenzo de' Medici",
+   "places": {
+    "from": "Naples",
+    "to": "Florence"
+   },
+   "language": "Italian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 666,
+    "distinct": 47,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=60445",
+    "image_quality": "poor",
+    "notes": "Two model passes by the contributor. Not compared with the scan in the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "One sign for one letter, two to four signs for the common letters, one sign for ll and one null; mixed with words in clear.",
+  "symbol_kind": "letters and symbols",
+  "word_division": "none",
+  "distinct_symbols": 47,
+  "diacritics": {
+   "used": "unknown"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "None found by the contributor. The edition of the Florentine envoys' letters from Naples was not seen.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Bryce Adams directed the work. No other person has checked the signs or the reading.",
+  "tools": [
+   "the contributor's parallel tempering solver"
+  ],
+  "models": [
+   "Claude (Amp)",
+   "Gemini (Antigravity)"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "The page copied sign by sign in five revisions, with a second pass on the image.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Contributor: parallel tempering with Italian 5-grams, nulls allowed; four seeds gave the same key; 85.7 against 73.6 for shuffled signs.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Nine values corrected by hand from the words; six rare signs left without a value.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Contributor: Gabbrielli's key sheets, vol. 1, frames 12-51: at most 2 of 30 signs agree.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Review: the key output comes out the same; -1.68 per letter against -2.28 for the best of 500 keys with the values shuffled among the signs",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "Review: the printed inventory of 1955 gives no. 11 to Piero Capponi, Naples, 13 January 1483.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Solver on the ciphertext, no crib and no key sheet; nine values corrected by hand from the words.",
+  "key_file": "key.tsv",
+  "key_evidence": "-1.68 per letter against -2.28 for the best of 500 keys with the values shuffled among the signs",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "matched control"
+  ],
+  "fraction_read": 0.632,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "96 of 152 cipher words of reading.md; every word with a bracket is a hole.",
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "Shuffled-key control in NOTES.md."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "solution",
+    "date": "2026-12-29",
+    "note": "Transcription, key, reading and translation, with Claude and Gemini; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4891"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "43 cipher words not read, 2 doubtful, 11 with a letter supplied",
+    "blocker": "workable",
+    "detail": "faint signs, and the values of 4, N6, D and N7"
+   },
+   {
+    "item": "136 of 230 words in the clear hand",
+    "blocker": "workable",
+    "detail": "the public image is small"
+   },
+   {
+    "item": "the line ends",
+    "blocker": "illegible",
+    "detail": "torn away"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "letter",
+    "label": "Report to Lorenzo de' Medici, undated",
+    "language": "it",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "cipher_words": 152,
+    "holes": 56,
+    "read_share": 0.632,
+    "floor_used": false,
+    "summary": "On the security of the barons, the yearly payment to the Pope, the ambassadors of Milan and a Turkish fleet. Every line is torn at its end.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4891 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Phrases of connected Italian, such as \"ogni giusta et onesta sichurtà\" and \"gli siano obsequuenti et ubidienti\"; the tear and the unread words break every sentence. The scan was not opened."
+    }
+   }
+  ]
+ }
+}

@@ -6,7 +6,7 @@ A word is sure when every sign in it has a value of grade C or M in ../key.tsv o
 (letters missing, or no word). A word with a sign of grade I or D, or with no value, is a hole."""
 import difflib, pathlib, random, re, sys, unicodedata
 H = pathlib.Path(__file__).resolve().parent
-HOLE = {1: {'ela', 'o', 'combre', 'e', 'ordendo', 'mu', 'asegara', 'hbga', 'binicore', 'si', 'poaran', 'segaros', 'epoesb'},
+HOLE = {1: {'ela', 'o', 'ombre', 'e', 'ordendo', 'mu', 'asegara', 'binicore', 'si', 'poaran', 'segaros', '[G.?]ecomoesb'},
         2: {'pi', 's', 'breencia', 'hd', 'gleria', 'hdenre', 'nuos', 'icuenta', 'conferme', 'para_que', 'po', 'e', 'ndose', 'gurar', 'pa'}}
 
 

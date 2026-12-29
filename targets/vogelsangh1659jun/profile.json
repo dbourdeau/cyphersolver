@@ -1,0 +1,147 @@
+{
+ "schema_version": 1,
+ "target": "vogelsangh1659jun",
+ "title": "Pieter Vogelsangh, Copenhagen, to Johan de Witt, 18/28 June 1659: a letter without decipherment, decoded with a table from two later letters (Nationaal Archief 3.01.17 inv. 1556)",
+ "documents": [
+  {
+   "id": "june",
+   "read": "not read",
+   "shelfmark": "Nationaal Archief, The Hague, 3.01.17 (Johan de Witt), inv. 1556, scans 3-4",
+   "date": "28 June 1659",
+   "year": 1659,
+   "country": "Denmark",
+   "route": "Pieter Vogelsangh to Johan de Witt",
+   "places": {"from": "Copenhagen", "to": "The Hague"},
+   "language": "Dutch",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": ["none"],
+    "source": "No decipherment on the letter and none in the print of 1725; the volume of 1919 and inv. 1549 were not checked.",
+    "partial": false
+   },
+   "length": {"tokens": 220, "unit": "symbols", "file": "transcription.txt", "measured": true},
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans, 4890-5010 px wide for two pages",
+    "image_quality": "good",
+    "notes": "A second model's copy, made without key or reading, has the same number in 219 of 220 places; the other (57 or 54) is written over. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": ["homophonic", "nomenclator"],
+  "summary": "Fixed table: 7-69 are letters in alphabetical order from k, five numbers for a vowel and two for a consonant; numbers above 100 are names.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 47,
+  "diacritics": {"used": false},
+  "homophones": {"used": true},
+  "nomenclator": {"present": true},
+  "nulls": {"present": "unknown"},
+  "key_order": "alphabetical",
+  "word_division": "partial",
+  "notes": "Same plan as beuningen1656, other numbers."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false,
+   "where": "No decipherment of this letter found. Two later letters in the same table have words of the time, which give the key. Brieven aan Johan de Witt I (1919) not seen."
+  },
+  "inputs": ["images", "sibling key", "cleartext context"],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout set the task and the rules. AI agents found the letters, copied, tested and wrote. No person has checked the copy or the reading.",
+  "tools": ["Python (replay.py, test/measure.py)"],
+  "models": ["Anthropic Claude Opus 5.6"],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "June passage (220 numbers) and the two July letters with their words of the time copied from full-size scans; second copy by another model without the key: 219 of 220 the same in June.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "sibling key",
+   "technique": ["plaintext matching"],
+   "what": "Table taken from the words of the time in the letters of 2/12 and 13/23 July 1659.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": ["statistical test"],
+   "what": "Table learned by script from the letter of 13/23 July, applied to that of 2/12 July: 69 of 69 known numbers agree; best of 200 shuffled tables 37.7%. Not blind: the table had been seen by eye.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": ["language-model scoring"],
+   "what": "June passage with the July table only, against 200 tables with the letters exchanged: -2.39 per letter triplet, best control -3.37.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "reading",
+   "technique": ["contextual inference"],
+   "what": "Six more numbers taken from the June words, each in its place in the alphabetical table. 38 of 43 words follow from the key; four have one wrong number; code 185 open.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "key_file": ["key.tsv"],
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key from the words written at the time beside or over the numbers of two later letters in the same volume, then applied to this letter.",
+  "key_evidence": "69 of 69 known numbers agree from one July letter to the other (best of 200 shuffled tables 37.7%); the June passage scores above 200 tables with the letters exchanged; the table is in alphabetical order throughout.",
+  "validation": {
+   "date": "2026-12-28",
+   "model": "none",
+   "file": "test/measure_output.txt",
+   "tokens": 69,
+   "verdict": "pass",
+   "notes": "The bar was 85% and 30 points above the best control, written before the run. Not blind: the author had already seen the table by eye."
+  },
+  "contribution": ["transcription", "key recovered"],
+  "verification": ["matched control", "statistical test", "key confirms", "historical consistency"],
+  "provenance": "contributed",
+  "fraction_read": 0.884,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "38 of 43 cipher words follow from the key without a change (replay.py); the code 185 counts as a hole.",
+  "credits": [
+   {"who": "contemporary", "role": "key or decipherment used", "date": "1659", "note": "Words written over or beside the numbers of the letters of 2/12 and 13/23 July 1659 (inv. 1556, scans 16, 20, 21).", "published": false},
+   {"who": "dudout", "role": "new cipher", "date": "2026-12-28", "note": "The letter and its two siblings, found in inv. 1556; not in the catalogue or the leads."},
+   {"who": "dudout", "role": "transcription", "date": "2026-12-28", "note": "Brice Dudout with Claude agents: copy, key, tests, draft reading."}
+  ],
+  "gaps": [
+   {"item": "Code 185", "blocker": "no-key-material", "detail": "Probably Denmark: 186 is the King of Denmark, and the sense fits."},
+   {"item": "Four words with one wrong number", "blocker": "no-key-material", "detail": "Three slips stand in the letter; one number is written over (34 or 54)."},
+   {"item": "Clear copy or print of the letter", "blocker": "workable", "detail": "Inv. 1549 and Brieven aan Johan de Witt I (1919) not seen."}
+  ],
+  "texts": [
+   {
+    "doc": "june",
+    "label": "Vogelsangh to De Witt, Copenhagen, 18/28 June 1659",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "nl",
+    "state": "decoded, not read",
+    "cipher_words": 43,
+    "holes": 5,
+    "read_share": 0.884,
+    "cipher_markup": "⟦⟧",
+    "summary": "Meadowe holds that the case of the fourth article of the treaty of The Hague has arisen, probably against Denmark; the envoys at Copenhagen answer that the three states must declare it together, and that the city and the kingdom are in great danger of being lost.",
+    "note": "Four of the five holes are words with one wrong number, supplied from the sense; the fifth is the code 185. No reader has reviewed the text."
+   }
+  ]
+ }
+}

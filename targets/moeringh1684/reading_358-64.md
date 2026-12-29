@@ -1,0 +1,3 @@
+Cipher words stand in « ». A word with [ ] rests on the sense, or is not read. The rest is clear text, as copied by the contributor.
+
+... hem seide, vandage hebbe ik wat nieuws ervaren «dat den Coninck [geen] [geweten] [heeft]», welcke vertgaende woorden het object van een Minister in Coppenh: wel niet schijnen te constitueren ...

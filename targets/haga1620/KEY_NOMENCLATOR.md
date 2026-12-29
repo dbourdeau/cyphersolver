@@ -38,3 +38,5 @@ Nederlanden · (enemies of the Turkish lands:) 87 van Spaignien int generael · 
 111 Genua · 112 Marsilia · 113 Ragusa · 114 Spalatro · 115 Venetia · 116 de Golff.
 
 **Witness for (43).** In Haga’s dispatch of 27 November 1627, the contemporary decipherment twice writes *den Duijtschen keijser* for (43), in the passages on peace with the emperor and fear of offending him. This establishes the code’s use for the emperor in that dispatch. The adjoining numbers on the photographed key remain inferred. See the [collation and archive scans](../haga1623_1628/NOTES.md#collation-of-the-block-of-27-november-1627).
+
+**Witnesses of 1621-1622 for (3), (19), (43), (46), (47).** Decipherments of the time in inv. 6896 write *oppersten Visyr* over (3), *Passa van Buda* over (19), *Duytschen Keyser* over (43), *Co: van Ungarien* for (46) and *Ambr. van Ungarien* for (47) (minimumnz, issue #4899, 29 December 2026; scans listed in the [notes](../haga1623_1628/NOTES.md)). So 43 is the Emperor, one row off the order inferred above, 46 the King of Hungary and 47 his extraordinary ambassador.

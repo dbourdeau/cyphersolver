@@ -146,3 +146,9 @@ Checked 2026-12-27:
 - **DVP SSSR Vol. II (1958):** Zero hits for the possible names Quakers (`[?the Quakers]`), Semashko (`[?Semashko]`), Schlesinger (`[?Schlesinger]`), or Reuters (`[?Reuters]`) — the secret diplomatic instructions are unpublished. DVP II Doc. 254 (pp. 390–391, radio No. 552 of 25 February 1920 to Czechoslovakia, printed in *Izvestiya* on 26 February 1920) is the public note summarized in the closing quarter of `9491`.
 - **Relief-mission historiography, Polish prints, DECODE, Cryptiana, `ww1ciphers.com`, Zenodo, GitHub:** General histories (Fry 1926, Scott 1964, McFadden & Gorfinkel 2004) document Quaker relief talks with Litvinov in Copenhagen in early 1920 (consistent with the possible name `[?the Quakers]`), but no prior publication or decipherment of Chicherin's dispatch 424 (`ROSSIA 14960`) surfaced. `ww1ciphers.com` covers 1914–1918 traffic only.
 - **Unchecked:** UK National Archives HW 12 (Feb–Mar 1920) and AVP RF (Moscow) outgoing files; `prior_solution.exists` remains `"unknown"`.
+
+## Catalogue 6281 (dispatch 405, 25 February 1920)
+
+- The contributor (issue #4755, 28 December 2026) found no target, issue or pull request for it, and no hit in OpenAlex, Crossref or Zenodo.
+- According to the contributor, the radio note to Japan of 24 February 1920, which this dispatch sums up, is printed in DVP II. The print was not compared here.
+- Unchecked: British decrypts in HW 12 and the Soviet outgoing file.

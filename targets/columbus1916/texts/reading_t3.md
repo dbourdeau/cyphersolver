@@ -1,0 +1,3 @@
+# Reading, T3, 12 March 1916, PDF p. 21-23 (disk, a = 20, 38, 77, 79). ⟦ ⟧ = words in cipher; [..] = a slip of the sender or the copyist, mended from the sense (the numbers give the letters inside the brackets only with that mending). Punctuation and accents are ours.
+
+Con motivo ⟦haber⟧ ocurrido ⟦incidente internacional⟧ con ⟦Estados Unidos, témese intervención⟧. Procederá Ud. en consecuencia a dictar sus órdenes para ⟦estar prevenidos, alistando guarnición⟧ esa ⟦plaza⟧ para cualquier ⟦evento⟧. Guardará ⟦absoluta reserva⟧, poniéndose de acuerdo con ⟦administrador aduana⟧ para hacer efectivas órdenes le da ⟦es[t]a Comandancia⟧ sobre prohibición ⟦salida⟧ ninguna ⟦embarcación⟧ ese ⟦puerto⟧ sin permiso ⟦esta Comandancia⟧.

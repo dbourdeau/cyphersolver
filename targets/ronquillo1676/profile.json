@@ -214,7 +214,13 @@
   {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 20 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
   {"date": "2026-11-14", "kind": "verification", "technique": ["manual reconstruction", "plaintext matching"], "what": "R982 (no margin) re-read on the full-resolution DECODE images (I5093-I5095), with a second blind pass on the doubtful figures by another agent: the hand's flourished 7 was transcribed 2 or 3 (72 ti, 71 te, 70 ta, 73 to, 74 tu, 78 on), 4/9 (54 gu), a struck o taken for a null. Closed: actividad, o nos, atender a todas, aseguro, tan, ambiguedad, Mequelemburg, constitucion, puestos, abrogado; from the sibling margins fin = ofrece (R975, R977, R981: 'no se ofrece que decir') and 109 = Bruselas (already in keyx.py). Keyed from the margins: fin, al = despues (R980, R981; balbases1677 R986), 91 = asist- (R981; closes 'que asisten' in R984). read_share R982 0.919 -> 0.954, R984 0.967 -> 0.969; all twenty letters at or above 0.95, class read. No measurement: the values are margin glosses (known plaintext), and no unseen portion of this system exists.", "result": "worked"},
   {"date": "2026-11-14", "kind": "verification", "technique": ["manual reconstruction", "plaintext matching"], "what": "Integration check of PR #601 (Brice Dudout). Recount of read/R982_reading.md with v10_relabel.share: 330 words, 16 hole marks, 0.954 (R984 505 words, 16 marks, 0.969), as stated. The class change to read is not applied: seven of the thirteen [...] of R982 cover more than one word by the reading's Notes and read/R982.dec.txt (opening groups, 'corra [...]', the words before 'el dolor', 'por el [dul de Burgomayne]', 'critico [...] el estado', 'persistan en [...]', 'sino [...]'), so at least 26 words are unread against 330 read, about 0.93; ambiguedad (an unidentified sign, ending without figures) and puestos (low confidence at the blind pass) are kept as read, and one or two more marks would put even the mark count at 0.951 or 0.948. The figures were not seen on the images here (DECODE gives the full-size images only to an account); tx/, read2/ and read/R982.dec.txt still carry the old figures. The three key values agree with the margins (fin: R975, R977, R981; al: R980, R981, balbases1677 R986 twice; 91: R981 twice); al added to targets/balbases1677/key.json.", "result": "partial"},
-  {"date": "2026-11-14", "kind": "verification", "what": "Read share of R982 set by words (owner decision of 14 Nov 2026: holes are counted by words, a sized mark [... n] is n unread words). The seven multi-word marks of read/R982_reading.md sized from read/R982.dec.txt and the reading's Notes (3, 4, 4, 3, 2, 4, 2; estimates, the cipher is syllabic): 31 holes against 330 words read, read_share 0.954 (by marks) -> 0.914 (by words). R982 and the target stay read in part.", "result": "worked"}
+  {"date": "2026-11-14", "kind": "verification", "what": "Read share of R982 set by words (owner decision of 14 Nov 2026: holes are counted by words, a sized mark [... n] is n unread words). The seven multi-word marks of read/R982_reading.md sized from read/R982.dec.txt and the reading's Notes (3, 4, 4, 3, 2, 4, 2; estimates, the cipher is syllabic): 31 holes against 330 words read, read_share 0.954 (by marks) -> 0.914 (by words). R982 and the target stay read in part.", "result": "worked"},
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "PR #4801 (Brice Dudout): the 32 hole marks of R982 and R984 read again on the DECODE images with keyx.py unchanged, then by a second AI reader without the first result. Signs agree at 27 of 32 holes, words at 19. R982 343 read / 15 holes = 0.958, R984 504 / 15 = 0.971, probable words counted as holes.",
+   "result": "partial"
+  }
  ],
  "outcome": {
   "method": "read from existing decipherment",
@@ -237,9 +243,9 @@
     "detail": "the f. 1 margin is faded almost to nothing on the DECODE scan; groups l, c, 1q, L2, pA, 11, 300 not in the key"
    },
    {
-    "item": "R982: opening groups and about ten phrase-level holes (16 holes in 330 words); R984 about 11 code groups",
+    "item": "R982: the opening signs M and 491 and thirteen probable words; R984: 138, a short group (es §) and thirteen probable words",
     "blocker": "no-key-material",
-    "detail": "no margin; codes M, 491, 36, dul, lop, 188 (as tr-), the al of 'los [al]eses' (not despues there), 113, 138, cus, 600 have no gloss that fits; [?habra] and [?tenemos] hang on 21/31 and bc/oc, which a blind re-read did not settle"
+    "detail": "no margin; the codes M, 491, dul, cop, 95, 113, 138, cus, 600 and can have no gloss in the eighteen margins; the words set for them are guesses from the sense, six of them by one reader only"
    },
    {
     "item": "single words in R966, R967, R968, R971/R972, R976, R977, R979, R981, R1001",
@@ -249,7 +255,14 @@
   ],
   "credits": [
     {"who": "contemporary", "role": "key or decipherment used", "note": "margin decipherments on 18 of the 20 letters (R970 and R973 included), transcribed from the images 22 Oct 2026; the readings follow them"},
-    {"who": "dudout", "role": "key corrected", "note": "R982 re-read on the full-size DECODE images where it had holes (twelve closed, 0.919 -> 0.954 by hole marks); fin = ofrece, al = despues, 91 = asist- keyed from the sibling margins; PR #601", "date": "2026-11-14", "source": "https://github.com/dbourdeau/cyphersolver/pull/601"}
+    {"who": "dudout", "role": "key corrected", "note": "R982 re-read on the full-size DECODE images where it had holes (twelve closed, 0.919 -> 0.954 by hole marks); fin = ofrece, al = despues, 91 = asist- keyed from the sibling margins; PR #601", "date": "2026-11-14", "source": "https://github.com/dbourdeau/cyphersolver/pull/601"},
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "the 32 holes of R982 and R984 read again on the DECODE images by two AI readers; R982 0.914 -> 0.958, R984 0.969 -> 0.971; PR #4801",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/4801"
+   }
   ],
   "texts": [
    {
@@ -562,7 +575,7 @@
     "transcription": "decode/DOC_R982_D2510_2510.txt",
     "decryption": "read/R982.dec.txt",
     "summary": "Ronquillo to Fuenmayor, Nijmegen 19 Mar 1678: after the loss of Ghent Flanders is near despair; England stays irresolute; he hopes the allies drop their quarrels to defend the Low Countries and the North; Königsmarck's incursion should press the Brunswick princes; nothing worth reporting from the congress.",
-    "note": "Re-read 22 Oct 2026 (batch ronq): read/R982_reading.md and read/R982_en.md, log read/R982_reread_log.md; decryption read/R982.dec.txt (key decode cut into words, page by page, spaced.py). 24 Oct 2026: 91.9% of the words of read/R982_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part. 14 Nov 2026 (verification): re-read on the full-resolution DECODE images; 12 holes closed (flourished 7 read as 2/3, 4/9, a struck o, and fin = ofrece / 109 = Bruselas from the sibling margins); 0.954 by hole marks (330 words, 16 marks). Integration check, 14 Nov 2026: seven of the marks cover several words each (read/R982.dec.txt, the reading's Notes), at least 26 unread words, about 0.93 of the words: read in part. The full-size DECODE images need an account and were not seen at the check. Recount by words, 14 Nov 2026 (owner decision: the read share counts holes by words; a mark with a number, [... n], is n unread words): the seven multi-word marks sized from read/R982.dec.txt and the reading's Notes (estimates, the cipher is syllabic): 27 unread words under the 12 marks, 31 holes in all against 330 words read; read_share 0.914 by words (was 0.954 by marks). Still read in part.",
+    "note": "Re-read 22 Oct 2026 (batch ronq): read/R982_reading.md and read/R982_en.md, log read/R982_reread_log.md; decryption read/R982.dec.txt (key decode cut into words, page by page, spaced.py). 24 Oct 2026: 91.9% of the words of read/R982_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part. 14 Nov 2026 (verification): re-read on the full-resolution DECODE images; 12 holes closed (flourished 7 read as 2/3, 4/9, a struck o, and fin = ofrece / 109 = Bruselas from the sibling margins); 0.954 by hole marks (330 words, 16 marks). Integration check, 14 Nov 2026: seven of the marks cover several words each (read/R982.dec.txt, the reading's Notes), at least 26 unread words, about 0.93 of the words: read in part. The full-size DECODE images need an account and were not seen at the check. Recount by words, 14 Nov 2026 (owner decision: the read share counts holes by words; a mark with a number, [... n], is n unread words): the seven multi-word marks sized from read/R982.dec.txt and the reading's Notes (estimates, the cipher is syllabic): 27 unread words under the 12 marks, 31 holes in all against 330 words read; read_share 0.914 by words (was 0.954 by marks). Still read in part. 28 Dec 2026 (PR #4801): reading replaced by read/R982_v2.md, the holes read again by two AI readers; 343 words read, 15 holes (probable words and the signs M and 491 are holes), 0.958. Kept as read in part: ambiguedad, Mequelemburg, todas, tras and holandeses are counted as read but hang on signs whose value is not in keyx.py; with these five as holes the share is 338/358 = 0.944.",
     "state": "read in part",
     "language": "es",
     "reading_review": {
@@ -572,8 +585,8 @@
      "note": "Read on the images (no margin), second-pass re-transcription in txi/R982.txt (about 35 labels changed). Opening groups and about 12 phrase-level holes: soft scan (4/7/9 and tall signs not distinguishable) and no key material for dul, al, lop, fin, 109, bc. Verified word by word 22 Oct 2026 (verify2_ronquillo_align.py: reading aligned with the margin decipherment and the key decode of the corrected transcription): 1 words bracketed (0 supplied, 1 partly) ([?de] in \"después [?de] la pérdida\", figure 4=t), 0 replaced; clean sentences on the reading body 0.621 -> 0.621. v5 check 23 Oct 2026 (plain bar, VERIFY5_BRIEF): Spanish of 1678: plain bar. '## Reading' heading added after the title of read/R982_reading.md: body plain 0.552 (16/29), explicit holes 0.828 (24/29), hole rate 0.082. The plain failures are gaps of the Spanish word list (progresos, infelicidad, irresolución, experimentamos, sorprendidos) and the explicit holes the known ones (soft scan; no key material for dul, al, lop, fin, 109, bc), about one per failing sentence; the sentences build. Keeps read. 14 Nov 2026 verification (Claude Opus 5.5): the images re-read group by group where the reading had holes, with a second, blind pass by another agent on the figures; 12 holes closed (details in the reading's Notes), [?habra] and [?tenemos] kept uncertain where the blind pass disagreed; 16 holes left in 330 words, read_share 0.919 -> 0.954 (v10 measure)."
     },
     "translation": "read/R982_en.md",
-    "reading": "read/R982_reading.md",
-    "read_share": 0.914
+    "reading": "read/R982_v2.md",
+    "read_share": 0.958
    },
    {
     "doc": "margined",
@@ -599,8 +612,8 @@
     "label": "R984, Ronquillo, 26 Feb 1678",
     "transcription": "decode/DOC_R984_D2809_2809.txt",
     "decryption": "read/R984.dec.txt",
-    "summary": "Ronquillo to Fuenmayor, Nijmegen 26 Feb 1678: on the assembly of the northern allies at Copenhagen; everything hangs on England's resolution; praises Fuenmayor for stopping the allies' ministers threatening the States General; the allies complain of Spanish subsidies paid in monthly instalments; a Hanover intrigue (a marriage to the Duchess of Celle's daughter; Estrades dealing with Hanover).",
-    "note": "Re-read 22 Oct 2026 (batch ronq): read/R984_reading.md and read/R984_en.md, log read/R984_reread_log.md; decryption read/R984.dec.txt (key decode cut into words, page by page, spaced.py). 14 Nov 2026: 91 = asist- (R981 margin) closes one hole; read_share 0.967 -> 0.969.",
+    "summary": "Ronquillo to Fuenmayor, Nijmegen 26 Feb 1678: on the assembly of the northern allies at Copenhagen; everything hangs on England's resolution; praises Fuenmayor for stopping the allies' ministers threatening the States General; the allies complain of Spanish subsidies paid in monthly instalments; a Hanover intrigue (a marriage to a relation of the Duchess of Celle, sister or daughter not settled; Estrades dealing with Hanover).",
+    "note": "Re-read 22 Oct 2026 (batch ronq): read/R984_reading.md and read/R984_en.md, log read/R984_reread_log.md; decryption read/R984.dec.txt (key decode cut into words, page by page, spaced.py). 14 Nov 2026: 91 = asist- (R981 margin) closes one hole; read_share 0.967 -> 0.969. 28 Dec 2026 (PR #4801): reading replaced by read/R984_v2.md, the holes read again by two AI readers; 504 words read, 15 holes (probable words are holes), 0.971.",
     "state": "read",
     "language": "es",
     "reading_review": {
@@ -610,8 +623,8 @@
      "note": "Read on the images (no margin on any page), labels corrected (read/R984_corrections.tsv, txi/R984.txt), key values from the margined siblings. About 12 code groups unidentified (138, 91, 113, 460, cus, 600 ...): no key material. Verified word by word 22 Oct 2026 (verify2_ronquillo_align.py: reading aligned with the margin decipherment and the key decode of the corrected transcription): 1 words bracketed (0 supplied, 1 partly) ([?aquí] in \"se halla [?aquí], que\": the figures give ha-ll-a-que), 0 replaced; clean sentences on the reading body 0.708 -> 0.708. v5 check 23 Oct 2026 (plain bar, VERIFY5_BRIEF): Spanish of 1676: plain bar. The sweep scored read/R984_reading.md with its notes; a '## Reading' heading now follows the title: body plain 0.708 (34/48), explicit 0.958. Keeps read."
     },
     "translation": "read/R984_en.md",
-    "reading": "read/R984_reading.md",
-    "read_share": 0.969
+    "reading": "read/R984_v2.md",
+    "read_share": 0.971
    },
    {
     "doc": "margined",

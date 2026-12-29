@@ -285,7 +285,7 @@
   "distinct_symbols": 351,
   "diacritics": {
    "used": "unknown",
-   "note": "Letter 2 has strokes and bars on some groups of its last two lines; not transcribed."
+   "note": "Letters 2 and 6, both with the numbers in Van Reede's hand, have strokes and bars on some groups (listed in NOTES.md, by the contributor); not in the number files. The clerk's five pages have none."
   },
   "homophones": {
    "used": false
@@ -314,7 +314,7 @@
    "Claude"
   ],
   "first_date": "2026-12-26",
-  "last_date": "2026-12-26"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -339,6 +339,12 @@
    "date": "2026-12-26",
    "kind": "verification",
    "what": "Review: scan 0264 right (64 numbers) and the hidden texts on 0265 right, 0279 right, 0078 left and 0251 right compared with the transcription: they agree, with two gaps on 0251 filled (NOTES.md).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Contributor (issue #4108): all nine number pages looked at again; marks only in letters 2 (scan 0264 right) and 6 (scan 0092), both in Van Reede's hand; none in the clerk's five pages. Shared-number test repeated: letters 3 and 4 share 10, 4.2 expected, 0.4% of 4,000 runs. The two lines of scan 0251 right filled in the review confirmed.",
    "result": "worked"
   }
  ],

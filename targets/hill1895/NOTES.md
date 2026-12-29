@@ -37,6 +37,21 @@ code prompts. The shorthand remains unexpanded. The sentence here comes from the
 
 **5134.** In the London quotation, “Coster, ⟦[?Morawetz], [Cromwell]⟧ and ⟦Beaman all⟧ agree further ⟦consideration useless delay⟧. Such ⟦procrastination⟧ deplorable and ⟦dangerous⟧.” The wire gives no stop after *useless*. The [Stephen calendar card JJHS02503](https://storage.googleapis.com/mnhs-finding-aids-public/library/findaids/00729/pdf/jj_hill/stephen_and_smith_calendar/JJHS02503.pdf) indexes a decoded Estevan-to-Hill cable of 8 August. The decoded copy is not online. Its identity with the quoted cable remains unverified. The [draft](contemporary_5134.txt) already gives Hill’s reply about a shareholder injunction. The full wire is included for comparison.
 
+*Evidence for four of the five holes, 29 December 2026.* The pencil draft on pp. 3–4 covers the whole wire, not only the reply. It has four names in clear where the typed wire has code
+(the two in the quotation are in [contemporary_5134_quotation.txt](contemporary_5134_quotation.txt)):
+
+| Page | Pencil | Typed wire | Key alone |
+|---|---|---|---|
+| 3 | retributive barrel *Stetsons* rivalled | structure sports | State Sons |
+| 3 | Coster *Morawitz* dancing worldly | myrtle wets | More Vortex |
+| 3 | Barclays or *Coster* could have given | commandant | Coaster |
+| 4 | provided *Stetson* and Simpson | structure sport | State Son |
+
+Morawitz is Hill’s spelling for Victor Morawetz. *Dancing worldly* (Cromwell) is code in the pencil too. The four names stay bracketed and stay holes, because the count follows what the key gives:
+49 of 54 (0.907) here and 84 of 90 in all. Counted with the draft, beside those figures, they would be 53 of 54 (0.981) and 88 of 90 (0.978).
+A second AI reader, not told the names, read Stetsons and Morawitz as fairly sure and Stetson (p. 4) as moderately sure. It read the word before “could” as Caster or Carter, the same word in the same hand
+as two others that the typed wire has in clear as “coster”. No person has checked these four words. Contributed by Brice Dudout, with Claude (claude-opus-5-6), on Craig Vander Galien’s reading.
+
 **5129.** “⟦Matters⟧ have ⟦quieted⟧ down ⟦here⟧.” Hill does not specify what had quieted down.
 
 ## How to check the text
@@ -78,7 +93,7 @@ and contemporary parallels. No statistical confirmation is claimed.
 ## Remaining gaps
 
 - 5134, myrtle wets - blocker: needs-physical-access. More plus the sound of wets suggests Morawetz. The indexed decoded cable (JJHS02503) could settle it if it contains the quotation.
-- 5134, Stetson twice, Cromwell and Coster - blocker: needs-physical-access. State Son, Crumb Well and Coaster give phonetic forms. Hill's own 5134 pp. 3–4 draft supports Stetson and Coster. The London original or decoded copy would establish the quoted spellings.
+- 5134, Stetson twice, Cromwell and Coster - blocker: needs-physical-access. State Son, Crumb Well and Coaster give phonetic forms. Hill's own 5134 pp. 3–4 draft has Stetsons, Coster and Stetson in clear. The London original or decoded copy would establish the quoted spellings.
 - 5265, share[s] - blocker: needs-physical-access. The office copy lacks the plural ending. The draft supplies it. No receiving copy is linked to establish what reached Farrer.
 
 ## Escalation
