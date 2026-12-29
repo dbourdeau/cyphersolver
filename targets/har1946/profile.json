@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "target": "har1946",
+  "title": "OUN Security Service Personnel Report Signed \"Har\", 4 June 1946 (HDA SBU f. 13, spr. 376, vol. 49, doc. 49-091, f. 312, catalogue #13072)",
+  "documents": [
+    {
+      "id": "avr-6487-cat13072",
+      "read": "read in part",
+      "shelfmark": "Sectoral State Archive of the Security Service of Ukraine (ГДА СБУ), Kyiv, f. 13, spr. 376, vol. 49, doc. 49-091, f. 312",
+      "date": "4 Jun 1946",
+      "year": 1946,
+      "country": "Ukraine (OUN/UPA)",
+      "route": "OUN Security Service (\"Har\") -> OUN SB command",
+      "language": "Ukrainian",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "Dates, districts, and general biographical transitions are in clear Ukrainian; names, villages, pseudonyms, roles, and fates are enciphered."
+      },
+      "length": {
+        "tokens": 232,
+        "distinct": 31,
+        "unit": "letters",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://avr.org.ua/viewDoc/6487",
+        "image_quality": "poor",
+        "notes": "Transcribed 25 legible cipher spans (232 letters) letter by letter from 5x-8x enlarged crops of avr.org.ua record 6487, preserving the clerk slip т. for ш. in E3_vil; 6 remaining unread words (subtitle, E1 surname/tail/village, E2 surname) are recorded verbatim with ? in comments and left as [...] holes."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "polyalphabetic"
+    ],
+    "summary": "Period-4 polyalphabetic Caesar shift [2, 7, 11, 17] over the pre-1990 32-letter Ukrainian alphabet (абвгдеєжзиіїйклмнопрстуфхцчшщюяь).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 32,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unpublished",
+      "found": "after reading",
+      "used": false,
+      "where": "D. Bourdeau noted the period-4 key [2, 7, 11, 17] on 23 December 2026 in research/hunt_2026-12-23/east_db/held.json (catalogue #13072); this submission is an independent re-solution and full write-up."
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 28 Dec 2026: transcribed 25 legible cipher spans (232 letters) from enlarged crops of avr.org.ua record 6487, recovered the period-4 key [2, 7, 11, 17] over the pre-1990 32-letter Ukrainian alphabet, produced reading (44/51 = 86.3% exact cipher words, 6 [...] holes + 1 marked clerk slip) and English translation, and built replay and 5,000-trial null control."
+    ],
+    "first_date": "2026-12-28",
+    "last_date": "2026-12-28"
+  },
+  "solution": [
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "Downloaded avr.org.ua record 6487, generated 5x-8x enlarged crops of all entries, transcribed 25 legible cipher spans (232 letters) letter by letter including the clerk slip т. in E3_vil, and recorded the 6 remaining unread/smeared spans verbatim with ?.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "solver",
+      "technique": [
+        "key-structure hypothesis",
+        "crib testing"
+      ],
+      "what": "Recovered the period-4 shift [2, 7, 11, 17] over the pre-1990 32-letter Ukrainian alphabet, reading 44/51 (86.3%) cipher words exact including Zheliasko Stepan (Zenko), Mykhailo (Chavun), Yaroslav (Oleh), Dmytro Romanyshyn (s. Yavora, Malyi), Chaban, Ostrivchyk, Holohory, Holohirky, and all SB role/fatality phrases.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran 5,000-trial random period-4 key control (0..31) over all 25 legible spans (232 letters) on a disjoint Ukrainian character bigram LM (z = 13.42, 0/5000 exceedances).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "first_break": false,
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Period-4 shift [2, 7, 11, 17] over the pre-1990 32-letter Ukrainian alphabet decrypts 231/232 legible cipher letters exact (99.6%, 1 marked clerk slip in E3_vil), reading 44/51 cipher words exact (86.3%); 6 words remain unread and 1 clerk slip is marked.",
+    "key_evidence": "The single 4-step key [2, 7, 11, 17] independently decrypts all 5 entries (44 exact words across 25 spans including Zheliasko Stepan 'Zenko', Mykhailo 'Chavun', Dmytro Romanyshyn from s. Yavora 'Malyi', and full SB sentences), corroborated by a 5,000-trial null control (z = 13.42, 0/5000).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_source": "reading.md: 44 exact cipher words, 6 [...] unread words, and 1 marked clerk slip ([с]. for т.) inside ⟦⟧",
+    "fraction_read_unit": "words",
+    "fraction_read": 0.8627,
+    "provenance": "contributed",
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "key_file": "key.tsv",
+    "gaps": [
+      {
+        "item": "Subtitle (2 words: Днхкі лнафи. / Дихкі лнафи.)",
+        "blocker": "workable",
+        "detail": "Letters are mostly legible on the enlarged scan, but none of the four phase offsets under [2, 7, 11, 17] yields a clear Ukrainian phrase."
+      },
+      {
+        "item": "Entry 1 surname (М?цйщ?амню), medial tail (і????х), and Brody-district village (о?????) (3 words)",
+        "blocker": "illegible",
+        "detail": "Carbon ink bleed obscures the interior letters on avr.org.ua record 6487."
+      },
+      {
+        "item": "Entry 2 surname (Ахш?м, 1 word)",
+        "blocker": "illegible",
+        "detail": "Fourth letter is blurred on the carbon copy; neither phase 0 (Яон?к) nor phase 3 (Мус?я) securely identifies the surname."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "avr-6487-cat13072",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "state": "read in part",
+        "language": "uk",
+        "cipher_markup": "⟦⟧",
+        "read_share": 0.8627,
+        "cipher_words": 51,
+        "holes": 7,
+        "summary": "OUN Security Service personnel report of 4 June 1946 signed \"Har\", listing four fallen underground members (Mykhailo \"Chavun\" from Ostrivchyk, Yaroslav \"Oleh\" from Holohory, Stepan Zheliasko \"Zenko\" from Holohirky, and Dmytro Romanyshyn \"Malyi\" from Yavora) and the transfer of Chaban to district SB referent; 6 words remain unread and 1 clerk slip is marked."
+      }
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #13072 (avr.org.ua record 6487)"
+      },
+      {
+        "who": "bourdeau",
+        "role": "prior solution",
+        "date": "2026-12-23",
+        "source": "research/hunt_2026-12-23/east_db/held.json",
+        "published": false,
+        "note": "Noted the period-4 key [2, 7, 11, 17] on 23 December 2026"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-28",
+        "note": "Independent re-solution and full write-up: transcribed 25 legible cipher spans from enlarged crops of avr.org.ua record 6487, recovered the period-4 key [2, 7, 11, 17], produced reading (44/51 = 86.3% exact) and translation, and built replay and 5,000-trial null control (with AI assistance (Gemini))"
+      }
+    ]
+  }
+}
