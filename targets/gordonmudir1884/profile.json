@@ -93,11 +93,12 @@
   "models": [
    "unknown",
    "OpenAI Codex (the source search, 20 Dec 2026; model version not recorded)",
-   "Anthropic Claude in Claude Code (key, reading and replay, 20 Dec 2026; model version not given)"
+   "Anthropic Claude in Claude Code (key, reading and replay, 20 Dec 2026; model version not given)",
+   "Google Gemini in Antigravity (independent blind image verification and replay audit, 29 Dec 2026)"
   ],
   "sessions": "unknown",
   "first_date": "2026-11-14",
-  "last_date": "2026-12-24"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -265,7 +266,8 @@
    "what": "SAD.250/1/81 re-read from a larger colour view by two blind model copyists (56 of 58 cells agree; sin, lam-alif and three extra letters added; table_key.tsv replaced). One comparison with the recovered key, rule hashed before the reading: N1 gives the letter of the key for 0 of 120 groups, N2 for 1 (kaf 54), against 20,000 shuffles of each column. Not this key.",
    "result": "ruled out"
   },
-  {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 114 tokens, 20 types, ar-mamluk order 4: reading -2.667 per letter; random keys -4.381 (z 4.8); key annealed onto shuffled ciphertext best -2.751 (mean -2.873, z 1.8); annealer on the real text -2.768. Verdict: weak.", "result": "partial"}
+  {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 114 tokens, 20 types, ar-mamluk order 4: reading -2.667 per letter; random keys -4.381 (z 4.8); key annealed onto shuffled ciphertext best -2.751 (mean -2.873, z 1.8); annealer on the real text -2.768. Verdict: weak.", "result": "partial"},
+  {"date": "2026-12-29", "kind": "verification", "technique": ["manual reconstruction", "statistical test"], "what": "Independent blind verification by kubafracek (with Gemini in Antigravity) against fresh Durham IIIF downloads and 1:1 native-resolution crops of SAD.250/1/549 and SAD.250/1/550: confirmed all 120 groups (16 rows), the row 3/4 stack split (54 on row 3, 69 over barred 99 on row 4), all four 92->62 corrections, and all six singletons (noting row 1 group 2 '63' has a thick ink-filled wedge/spur that could be a blotted 9 or copyist slip, properly kept bracketed); reproduced key_replay.py cleanly (0 mismatches, 8 held-out hits vs max 3 in 20,000 permutations).", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-23", "model": "ar-mamluk", "file": "validation.tsv", "tokens": 114, "types": 20, "tokens_per_type": 5.7, "score": -2.667, "nulls": {"random keys": {"n": 200, "mean": -4.381, "sd": 0.354, "max": -3.405, "z": 4.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.873, "sd": 0.115, "max": -2.751, "z": 1.8, "p": 0.1429}}, "power": -2.768, "verdict": "weak", "notes": "claimed per-occurrence score -2.667; polyphony 0.0; 6 unread tokens left out; annealer on the real text from random keys reached -2.768"}, 
   "method": "key recovered based on plaintext from external sources",
@@ -283,7 +285,7 @@
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
   "fraction_read_source": "reading.md, strict word count: 18 of 24 cipher words whole (a word with a supplied letter is a hole). By groups (decryption.txt): 114 of 120 groups given a letter by the core values of key.tsv; the 6 groups that stand once are left as [nn]. Headline set to the word count at merge (review round 18, PR #2915).",
-  "verification": ["contemporary decipherment", "historical consistency"],
+  "verification": ["contemporary decipherment", "historical consistency", "independent verification"],
   "provenance": "mixed",
   "credits": [
    {
@@ -311,6 +313,12 @@
     "role": "transcription",
     "note": "the key table SAD.250/1/81 only, read again with Claude agents (PR #3467)",
     "date": "2026-12-24"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "note": "independent blind verification of SAD.250/1/549 and all 120 groups of SAD.250/1/550 on native Durham IIIF crops and reproduction of key_replay.py (with Gemini in Antigravity)",
+    "date": "2026-12-29"
    }
   ],
   "gaps": [
