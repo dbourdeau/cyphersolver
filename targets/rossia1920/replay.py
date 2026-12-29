@@ -148,17 +148,24 @@ def plant_and_shuffle(ident, ct, order, saved, heldout):
     return dec_col(shuffled, saved['shuffled_solver_order'])
 
 
-def audit_words(path, plaintext, full=False, second=None):
+def audit_words(path, plaintext, full=False, second=None, third=None):
     """Check every unit's offsets against the plaintext; return the units in order with gaps marked. With a latin
-    column, a unit counted as read must equal its cells (or, with a second copy, take each letter from one copy)."""
+    column, a unit counted as read must equal its cells (or, with multiple copies, take each letter from one copy)."""
     items, end = [], 0
     for row in rows(path):
         start, stop = int(row['start']), int(row['end'])
         assert start >= end and plaintext[start:stop] == row['raw'], (path, start)
         if second is not None:
             assert second[start:stop] == row['raw_b'], (path, start)
+        if third is not None:
+            assert third[start:stop] == row['raw_c'], (path, start)
         if 'latin' in row and row['strict'] == '1':
-            cells = list(zip(row['raw'], row['raw_b'])) if second is not None else [(c,) for c in row['raw']]
+            if second is not None and third is not None:
+                cells = list(zip(row['raw'], row['raw_b'], row['raw_c']))
+            elif second is not None:
+                cells = list(zip(row['raw'], row['raw_b']))
+            else:
+                cells = [(c,) for c in row['raw']]
             assert len(row['latin']) == len(cells) and all(x in c and x != '?' for x, c in zip(row['latin'], cells)), \
                 (path, start, row['latin'])
         if full:
@@ -277,7 +284,8 @@ def run(here, docs, extra=None, sub='', others=()):
         # the edition: word alignment and the read bar
         al = folder / ('revised_alignment.tsv' if (folder / 'revised_alignment.tsv').exists() else 'alignment.tsv')
         second = second_copy(folder / 'copy_b', order) if (folder / 'copy_b').is_dir() else None
-        items = audit_words(al, plain, full=saved.get('edition_full', False), second=second)
+        third = second_copy(folder / 'copy_c', order) if (folder / 'copy_c').is_dir() else None
+        items = audit_words(al, plain, full=saved.get('edition_full', False), second=second, third=third)
         words, holes = measure(items)
         entry = texts[ident]
         assert (entry.get('cipher_words'), entry.get('holes')) == (words, holes), (ident, words, holes)
@@ -319,6 +327,38 @@ def check_reception(ident, folder, plain):
         assert sum(c not in (a, b) for c, a, b in zip(restored, dec_col(typed, order),
                                                      dec_col(manuscript, order), strict=True)) == 67
         print('    6277: blind review 454/490, later collation 466/511, edition repairs 67 cells')
+        return
+    if ident == '6217':
+        ct_a = stream(folder / 'ciphertext.txt')
+        ct_b = stream(folder / 'copy_b' / 'ciphertext.txt')
+        ct_c = stream(folder / 'copy_c' / 'ciphertext.txt')
+        assert len(ct_c) == 605 and sum(ch != '?' for ch in ct_c) == 560
+        ov_a = [(x, y) for x, y in zip(ct_a, ct_c) if '?' not in (x, y)]
+        ov_b = [(x, y) for x, y in zip(ct_b, ct_c) if '?' not in (x, y)]
+        assert (sum(x == y for x, y in ov_a), len(ov_a)) == (474, 554)
+        assert (sum(x == y for x, y in ov_b), len(ov_b)) == (435, 493)
+        pt_b = stream(folder / 'copy_b' / 'decryption.txt')
+        pt_c = stream(folder / 'copy_c' / 'decryption.txt')
+        for r in rows(folder / 'alignment.tsv'):
+            a, b, lat = int(r['start']), int(r['end']), r['latin']
+            if r['strict'] == 'separator':
+                continue
+            if (a, b) in ((320, 327), (366, 372), (428, 442)):
+                assert r['strict'] == '0' and '[' in r['reading'], (a, b, r)
+                continue
+            if r['strict'] == '1':
+                ab_ok = (plain[a:b] == lat) or (
+                    all(x == y or '?' in (x, y) for x, y in zip(plain[a:b], pt_b[a:b]))
+                    and all(c in (plain[i], pt_b[i]) for i, c in enumerate(lat, a))
+                )
+                maj_ok = all(
+                    [s[i] for s in (plain, pt_b, pt_c) if s[i] != '?'].count(c)
+                    > max(([s[i] for s in (plain, pt_b, pt_c) if s[i] != '?'].count(v)
+                           for v in {s[i] for s in (plain, pt_b, pt_c) if s[i] != '?' and s[i] != c}), default=0)
+                    for i, c in enumerate(lat, a)
+                )
+                assert ab_ok or maj_ok, (a, b, lat)
+        print('    6217: Copy C 560/605 cells, agreement 474/554 with A and 435/493 with B; 3 resolved stretches kept bracketed')
         return
     if ident != '6243':
         return
@@ -453,7 +493,7 @@ def run_two_receptions():
 
 
 MORE = {'9493': '6246', '9504': '6244', '9502': '6607', '9472': None, '9485': '6283', '9505': '6607', '9477': '6607', '6609': None,
-        '10618': '6283', '9484': None, '9491': '9484'}
+        '10618': '6283', '9484': None, '9491': '9484', '9480': '6606', '9495': '6608', '12149': '6217', '6220': '6246', '6218': '6606'}
 FOLLOWUP = {**MORE, '9488': '6607', '9496': '6607', '9473': '6244',
             '9498': '6276', '9497': '6607'}
 
@@ -626,6 +666,82 @@ def check_335():
     print('335: other widths exposed 140/144 reserve cells. Retrospective only.')
 
 
+def check_12149():
+    """Verify 12149 under the published 6217/6611 order against 2,000 random width-25 orders and all 300 single swaps."""
+    keys = json.loads((HERE / 'keys.json').read_text(encoding='utf-8'))
+    order = keys['12149']['readout_order_zero_based']
+    assert keys['12149']['same_order_as'] == '6217' and order == keys['6217']['readout_order_zero_based']
+    _, model = score_model()
+    wire = stream(HERE / '12149' / 'ciphertext.txt')
+    score = lp4(dec_col(wire, order), model)
+    mu, sd, limit = random_baseline(wire, order, 12149, 2000, model)
+    swaps = []
+    for i, j in combinations(range(len(order)), 2):
+        alt = order.copy()
+        alt[i], alt[j] = alt[j], alt[i]
+        swaps.append(lp4(dec_col(wire, alt), model))
+    assert score > max(limit, max(swaps)), '12149'
+    print(f'12149: z={(score - mu) / sd:.2f} vs 2,000 random width-25 orders, beats all {len(swaps)} single swaps (gap 680:5)')
+
+
+def check_9495():
+    """Verify 9495 under the published 6608 order against 2,000 random width-25 orders and all 300 single swaps."""
+    keys = json.loads((HERE / 'keys.json').read_text(encoding='utf-8'))
+    order = keys['9495']['readout_order_zero_based']
+    assert keys['9495']['same_order_as'] == '6608' and order == keys['6608']['readout_order_zero_based']
+    _, model = score_model()
+    wire = stream(HERE / '9495' / 'ciphertext.txt')
+    score = lp4(dec_col(wire, order), model)
+    mu, sd, limit = random_baseline(wire, order, 9495, 2000, model)
+    swaps = []
+    for i, j in combinations(range(len(order)), 2):
+        alt = order.copy()
+        alt[i], alt[j] = alt[j], alt[i]
+        swaps.append(lp4(dec_col(wire, alt), model))
+    assert score > max(limit, max(swaps)), '9495'
+    print(f'9495: z={(score - mu) / sd:.2f} vs 2,000 random width-25 orders, beats all {len(swaps)} single swaps (zero gaps)')
+
+
+def check_6220():
+    """Verify 6220 under the published 6246/6608 order against 2,000 random width-25 orders and all 300 single swaps."""
+    keys = json.loads((HERE / 'keys.json').read_text(encoding='utf-8'))
+    order = keys['6220']['readout_order_zero_based']
+    assert keys['6220']['same_order_as'] == '6246' and order == keys['6246']['readout_order_zero_based']
+    _, model = score_model()
+    wire = stream(HERE / '6220' / 'ciphertext.txt')
+    score = lp4(dec_col(wire, order), model)
+    mu, sd, limit = random_baseline(wire, order, 6220, 2000, model)
+    swaps = []
+    for i, j in combinations(range(len(order)), 2):
+        alt = order.copy()
+        alt[i], alt[j] = alt[j], alt[i]
+        swaps.append(lp4(dec_col(wire, alt), model))
+    assert score > max(limit, max(swaps)), '6220'
+    print(f'6220: z={(score - mu) / sd:.2f} vs 2,000 random width-25 orders, beats all {len(swaps)} single swaps (3 receptions)')
+
+
+def check_6218():
+    """Verify 6218 under the published 6606 order against 2,000 random width-24 orders and all 210 active-column single swaps."""
+    keys = json.loads((HERE / 'keys.json').read_text(encoding='utf-8'))
+    order = keys['6218']['readout_order_zero_based']
+    assert keys['6218']['same_order_as'] == '6606' and order == keys['6606']['readout_order_zero_based']
+    _, model = score_model()
+    wire = stream(HERE / '6218' / 'ciphertext.txt')
+    score = lp4(dec_col(wire, order), model)
+    mu, sd, limit = random_baseline(wire, order, 6218, 2000, model)
+    block_len = len(wire) // len(order)
+    block_nonq = [sum(ch != '?' for ch in wire[k * block_len:(k + 1) * block_len]) for k in range(len(order))]
+    active_swaps = []
+    for i, j in combinations(range(len(order)), 2):
+        if block_nonq[i] <= 2 or block_nonq[j] <= 2:
+            continue
+        alt = order.copy()
+        alt[i], alt[j] = alt[j], alt[i]
+        active_swaps.append(lp4(dec_col(wire, alt), model))
+    assert len(active_swaps) == 210 and score > max(limit, max(active_swaps)), '6218'
+    print(f'6218: z={(score - mu) / sd:.2f} vs 2,000 random width-24 orders, beats all {len(active_swaps)} active single swaps (5 gaps, 23-group outage)')
+
+
 def more_streams(folder, fields):
     """First listed copy takes precedence where legible. Field numbers start at one."""
     check_rescan(folder, fields)
@@ -730,6 +846,128 @@ def more_streams(folder, fields):
                 b.extend(['?????'] * 96)
         assert len(a) == len(b) == 192
         return [''.join(a), ''.join(b)]
+    if ident == '9480':
+        s10, s22 = fields['s10'], fields['s22']
+        init = read_fields(folder / 'initial' / 'transcription.txt')
+        exp_a, exp_b = list(init['s10']), list(init['s22'])
+        for row in rows(folder / 'collation.tsv'):
+            idx = int(row['raw_idx']) - 1
+            seq = exp_a if row['copy'] == 's10' else exp_b
+            assert seq[idx] == row['blind_first'] and row['blind_first'] != row['collated'], row
+            seq[idx] = row['collated']
+        assert s10 == exp_a and s22 == exp_b and len(s10) == 226 and len(s22) == 76
+        active = s10[:40] + s10[84:205] + s10[205:]
+        assert len(active) == 182 and all(len(g) == 5 for g in active)
+        a_fields = active[:127] + ['?????'] * 4 + active[127:165] + ['?????'] + active[165:181] + ['?????'] * 5 + active[181:]
+        b_fields = []
+        for i, g in enumerate(s22, 1):
+            b_fields.append('?????' if i in (10, 28, 61, 62) else g)
+            if i == 71:
+                b_fields.extend(['?????', '?????'])
+        b_fields.extend(['?????'] * (192 - len(b_fields)))
+        assert len(a_fields) == len(b_fields) == 192
+        return [''.join(a_fields), ''.join(b_fields)]
+    if ident == '12149':
+        s48, s50 = fields['s10_48n'], fields['s10_50n']
+        init = read_fields(folder / 'initial' / 'transcription.txt')
+        exp_a, exp_b = list(init['s10_48n']), list(init['s10_50n'])
+        for row in rows(folder / 'collation.tsv'):
+            idx = int(row['raw_idx']) - 1
+            seq = exp_a if row['copy'] == 's10_48n' else exp_b
+            assert seq[idx] == row['blind_first'] and row['blind_first'] != row['collated'], row
+            seq[idx] = row['collated']
+        assert s48 == exp_a and s50 == exp_b and len(s48) == 181 and len(s50) == 55
+        assert s48[163:165] == ['pntg?', 'oqi??'] and s48[168:170] == ['?????', '?????'] and s48[172] == 'entgn'
+        a_fields = (
+            s48[:136] + ['?????'] + s48[136:153] + ['?????'] * 9
+            + s48[153:163] + s48[165:168] + ['?????'] * 4 + s48[170:172] + s48[173:181]
+        )
+        b_fields = ['?????'] * 73 + s50[:3] + ['?????'] * 62 + s50[3:55]
+        assert len(a_fields) == len(b_fields) == 190
+        return [''.join(a_fields), ''.join(b_fields)]
+    if ident == '9495':
+        s11 = fields['s11']
+        init = read_fields(folder / 'initial' / 'transcription.txt')
+        exp = list(init['s11'])
+        for row in rows(folder / 'collation.tsv'):
+            idx = int(row['raw_idx']) - 1
+            assert exp[idx] == row['blind_first'] and row['blind_first'] != row['collated'], row
+            exp[idx] = row['collated']
+        assert s11 == exp and len(s11) == 171
+        assert s11[40] == 'ouoer' and s11[41] == s11[42] == 'ojoer' and s11[130] == s11[131] == 'tehlj' and s11[170] == 'veitri'
+        body = []
+        for i, g in enumerate(s11, 1):
+            if i in (41, 43, 132):
+                continue
+            if i == 171:
+                body.append('vei')
+            else:
+                assert len(g) == 5, (i, g)
+                body.append(g)
+        wire = ''.join(body)
+        assert len(wire) == 838 and wire.count('?') == 1
+        return [wire]
+    if ident == '6220':
+        lwow, s10, kr = fields['s_lwow'], fields['s10'], fields['s_krakow']
+        init = read_fields(folder / 'initial' / 'transcription.txt')
+        exp_a, exp_b, exp_c = list(init['s_lwow']), list(init['s10']), list(init['s_krakow'])
+        by_cp = {'s_lwow': exp_a, 's10': exp_b, 's_krakow': exp_c}
+        for row in rows(folder / 'collation.tsv'):
+            idx = int(row['raw_idx']) - 1
+            seq = by_cp[row['copy']]
+            assert seq[idx] == row['blind_first'] and row['blind_first'] != row['collated'], row
+            seq[idx] = row['collated']
+        assert lwow == exp_a and s10 == exp_b and kr == exp_c
+        assert (len(lwow), len(s10), len(kr)) == (175, 181, 163)
+        assert lwow[96] == 'nveykbiq' and lwow[103:105] == ['cpm??', 'tg???'] and lwow[112] == '(iato)'
+        def m5(g):
+            if len(g) == 6 and g.endswith('?') and g[:-1].isalpha():
+                g = g[:-1]
+            return g if len(g) == 5 and all(ch in 'abcdefghijklmnopqrstuvwxyz?' for ch in g) else '?????'
+        a_fields = (
+            [m5(g) for g in lwow[:55]] + ['?????'] + [m5(g) for g in lwow[55:96]]
+            + ['?????', '?????'] + [m5(g) for g in lwow[97:103]] + ['?????']
+            + [m5(g) for g in lwow[105:112]] + [m5(g) for g in lwow[113:175]]
+        )
+        b_fields = [m5(g) for i, g in enumerate(s10, 1) if i not in (55, 98, 105, 114, 115, 120)]
+        c_kept = [m5(g) for i, g in enumerate(kr, 1) if i not in (53, 54, 57, 59, 86)]
+        c_miss = {17, 18, 19, 58, 100, 101, 102, 103, 104, 105, 160, 170, 171, 172, 173, 174, 175}
+        c_it = iter(c_kept)
+        c_fields = ['?????' if s in c_miss else next(c_it) for s in range(1, 176)]
+        assert len(a_fields) == len(b_fields) == len(c_fields) == 175
+        for fi, (af, bf, cf) in enumerate(zip(a_fields, b_fields, c_fields), 1):
+            if cf != '?????':
+                hits = sum(1 for k in range(5) if cf[k] != '?' and cf[k] in (af[k], bf[k]))
+                assert hits >= 3 or (fi == 91 and cf == 'oznir'), (fi, af, bf, cf, hits)
+        return [''.join(a_fields), ''.join(b_fields), ''.join(c_fields)]
+    if ident == '6218':
+        s9 = fields['s9']
+        init = read_fields(folder / 'initial' / 'transcription.txt')
+        exp = list(init['s9'])
+        for row in rows(folder / 'collation.tsv'):
+            idx = int(row['raw_idx']) - 1
+            assert exp[idx] == row['blind_first'] and row['blind_first'] != row['collated'], row
+            exp[idx] = row['collated']
+        assert s9 == exp and len(s9) == 165 and s9[84:87] == ['etetq', '?????', 'etetq']
+        act = s9[:85] + s9[87:]
+        assert act[34] == '?????' and act[57] == 'ondne' and act[117] == '?????' and act[153:155] == ['?????', '?????']
+        slots = []
+        for i, g in enumerate(act):
+            if i == 34:
+                slots.extend(['?????'] * 2)
+                continue
+            if i == 57:
+                slots.append('?????')
+            if i in (153, 154):
+                if i == 153:
+                    slots.extend(['?????'] * 23)
+                continue
+            slots.append(g if len(g) == 5 and all(ch in 'abcdefghijklmnopqrstuvwxyz?' for ch in g) else '?????')
+            if i == 84:
+                slots.append('?????')
+        wire = ''.join(slots) + '?'
+        assert len(wire) == 936
+        return [wire]
     assert ident == '9477'
     t = [g for i, g in enumerate(fields['s6'], 1) if i not in (20, 25, 36, 129, 130)]
     slot = t.pop(155)
@@ -771,7 +1009,8 @@ def more_streams(folder, fields):
 
 def check_stations(folder, joined, copies):
     labels = {'9502': ('s6', 's10'), '6609': ('s22', 's9'), '9485': ('s10', 's3'),
-              '9505': ('ms', 's3'), '9477': ('s6', 's10'), '9491': ('s10', 'krakow')}
+              '9505': ('ms', 's3'), '9477': ('s6', 's10'), '9491': ('s10', 'krakow'),
+              '9480': ('s10', 's22'), '12149': ('s10_48n', 's10_50n'), '6220': ('s_lwow', 's10')}
     if folder.name not in labels:
         assert len(copies) == 1
         return
@@ -784,6 +1023,8 @@ def check_stations(folder, joined, copies):
         assert (row[left], row[right]) == (copies[0][span], copies[1][span])
         if folder.name == '9477':
             assert row['s_lwow'] == copies[2][span]
+        elif folder.name == '6220':
+            assert row['s_krakow'] == copies[2][span]
         pairs = [(a, b) for a, b in zip(row[left], row[right], strict=True) if '?' not in (a, b)]
         assert len(pairs) == int(row['common_letters'])
         assert sum(a != b for a, b in pairs) == int(row['disagreements'])
@@ -844,12 +1085,14 @@ def followup_streams(folder):
         del t[98]
         assert t[-1] == m[-1] == 'dv'
         return ['hsti?' + cells(t[:-1]) + 'dv', '?????' + cells(m[:-1]) + 'dv']
-    assert ident == '9498' and m[49] == 'oindo' and t[57] == '????'
+    assert ident == '9498' and m[49] == 'oindo' and t[57] == '????' and t[73:75] == ['ernta', 'qqoga'] and m[74] == 'ehrnt'
     t[7:9] = ['nhnni', 'qtaos']
     t[93:94] = ['fteep', 'ikmim']
     del t[57]
     t[12:13] = ['bebmi', 'svdnt']
     del m[49]
+    assert t[73:75] == ['ernta', 'qqoga']
+    t[73:75] = ['?????', '?????']  # Lwów dropped h in ehrnt and doubled q in aqoga
     assert t[-1] == m[len(t) - 1] == 'reiva'
     t.extend(['?????'] * (len(m) - len(t)))
     for witness in (t, m):
@@ -897,6 +1140,14 @@ def run_followup():
         grid, *copies = followup_cells(ident)
         if ident == '9484':
             check_335()
+        if ident == '9495':
+            check_9495()
+        if ident == '12149':
+            check_12149()
+        if ident == '6220':
+            check_6220()
+        if ident == '6218':
+            check_6218()
         if ident == '10618':
             check_series618(grid)
         if ident == '9493':
@@ -916,6 +1167,8 @@ def run_followup():
             assert 'kooych' in grid
         end = words = read = 0
         displayed = []
+        items = []
+        prior_9498_union = {183, 241, 271, 295, 319, 362, 405, 413, 539, 559, 670, 706, 803, 821}
         for r in rows(HERE / ident / 'alignment.tsv'):
             a, b = int(r['start']), int(r['end'])
             assert a == end < b and r['raw'] == grid[a:b]
@@ -929,10 +1182,22 @@ def run_followup():
                 assert len(latin) == b - a and r['strict'] == 'marker'
                 continue
             displayed.append(r['reading'])
-            assert not latin or len(latin) == b - a or ident == '9491'
-            if ident == '9491':
+            assert not latin or len(latin) == b - a or ident in ('9491', '9480', '12149', '6220')
+            if ident in ('9491', '9480'):
                 no_dis = all(x == y or x == '?' or y == '?' for x, y in zip(copies[0][a:b], copies[1][a:b]))
                 supported = bool(latin) and len(latin) == b - a and no_dis and (copies[0][a:b] == latin or copies[1][a:b] == latin)
+            elif ident in ('9495', '6218'):
+                supported = bool(latin) and len(latin) == b - a and copies[0][a:b] == latin
+            elif ident == '6220':
+                supported = bool(latin) and len(latin) == b - a and all(
+                    [s[i] for s in copies if s[i] != '?'].count(c)
+                    > max(([s[i] for s in copies if s[i] != '?'].count(v)
+                           for v in {s[i] for s in copies if s[i] != '?' and s[i] != c}), default=0)
+                    for i, c in enumerate(latin, a)
+                )
+            elif ident == '12149':
+                no_dis = all(x == y or x == '?' or y == '?' for x, y in zip(copies[0][a:b], copies[1][a:b]))
+                supported = bool(latin) and len(latin) == b - a and no_dis and grid[a:b] == latin
             elif ident == '9477':
                 # Strict rule for added 3rd copy: preserve earlier 2-copy (s6, s10) exact words and count
                 # new words from s_lwow only when every letter has strict 2-of-3 majority / zero disagreement.
@@ -944,6 +1209,12 @@ def run_followup():
                     for i, c in enumerate(latin, a)
                 )
                 supported = ab_ok or maj_ok
+            elif ident == '9498':
+                # Preserve earlier PR #2153 union-exact words; newly promoted words after the slip/scan collation
+                # require zero A-vs-B disagreement (keeping conflicted [отсутствием], [Стоп.], [на], [Ленину] bracketed).
+                no_dis = all(x == y or x == '?' or y == '?' for x, y in zip(copies[0][a:b], copies[1][a:b]))
+                union_ok = bool(latin) and len(latin) == b - a and all(c in {s[i] for s in copies} for i, c in enumerate(latin, a))
+                supported = union_ok and (no_dis or a in prior_9498_union)
             else:
                 supported = bool(latin) and all(c in {s[i] for s in copies} for i, c in enumerate(latin, a))
             sure = supported and not (ident == '9473' and latin == 'sem')
@@ -953,9 +1224,14 @@ def run_followup():
                     assert supported == (r['status'] == 'exact'), (ident, a, b, latin, supported, r['status'])
                 sure = supported and r['status'] == 'exact'
             assert str(int(sure)) == r['strict'] and sure == ('[' not in r['reading'])
+            kind = 'read' if sure else ('unread' if r.get('status') == 'unread' else 'hole')
+            items.append((kind, b - a))
             read += int(sure)
             words += 1  # one per bare mark of unknown extent
         assert end == len(grid)
+        if ident in ('9480', '9495', '12149', '6220', '6218'):
+            words, holes = measure(items)
+            assert read == words - holes
         t = texts[ident]
         prose = (HERE / t['reading']).read_text(encoding='utf-8').splitlines()
         assert ' '.join(' '.join(l for l in prose if not l.startswith(('#', '>'))).split()) == ' '.join(displayed).replace('-] [', '-][')
@@ -994,8 +1270,11 @@ def _cells(ident):
     if ident in TWO_RECEPTIONS:
         return tuple(stream(HERE / ident / f'decryption_{which}.txt') for which in ('typed', 'manuscript'))
     plain = stream(HERE / ident / 'decryption.txt')
-    second = stream(HERE / ident / 'copy_b' / 'decryption.txt') if (HERE / ident / 'copy_b').is_dir() else None
-    return (plain, second) if second else (plain,)
+    copies = [plain]
+    for sub in ('copy_b', 'copy_c'):
+        if (HERE / ident / sub).is_dir():
+            copies.append(stream(HERE / ident / sub / 'decryption.txt'))
+    return tuple(copies)
 
 
 def _poly():
@@ -1080,9 +1359,7 @@ def reading():
                 words.append('[' + row['latin'] + ']')
             elif ident in TWO_RECEPTIONS and row['latin'] == 'tavronskih':
                 words.append('[tavronskih]')
-            elif ident == '9491' and row['strict'] == '0':
-                words.append('[' + row['latin'] + ']')
-            elif ident == '6217' and row['strict'] == '0':
+            elif ident in ('9491', '9480', '9495', '9498', '6217', '12149', '6220', '6218') and row['strict'] == '0':
                 words.append('[' + row['latin'] + ']')
             else:
                 words.append(_bracket(row['latin'], spans))
