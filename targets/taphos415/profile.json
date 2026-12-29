@@ -1,0 +1,180 @@
+{
+ "schema_version": 1,
+ "target": "taphos415",
+ "title": "Jerusalem, Taphos cod. 415 (1625/1626): three Atbash words in the colophon of Laurentios of Cyprus",
+ "documents": [
+  {
+   "id": "taphos415",
+   "read": "read",
+   "shelfmark": "Jerusalem, Library of the Greek Orthodox Patriarchate, Taphos cod. 415 (Papadopoulos-Kerameus I, 1891, p. 415)",
+   "date": "28 December 1625/1626",
+   "year": 1626,
+   "country": "Ottoman Empire",
+   "route": "scribe's colophon (Laurentios of Cyprus)",
+   "language": "Greek",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate paragraph"
+    ],
+    "source": "Clear Greek colophon immediately preceding the three cipher words in P-K I, p. 415 names Laurentios of Cyprus.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 23,
+    "distinct": 12,
+    "unit": "letters",
+    "measured": true,
+    "file": "cipher.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "Athanasios Papadopoulos-Kerameus, Hierosolymitike Bibliotheke I (St. Petersburg, 1891), p. 415, verified on the Archive.org page scan",
+    "corrections": 0,
+    "image_quality": "no images",
+    "notes": "Transcribed directly from the printed 1891 catalogue scan; manuscript leaf not yet seen."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "symbol_kind": "letters",
+  "distinct_symbols": 12,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "unknown",
+  "sibling_key": "mpt562b",
+  "summary": "24-letter Greek Atbash (α↔ω, β↔ψ, ..., μ↔ν), applied letter for letter with word stops preserved."
+ },
+ "conditions": {
+  "attack": "published key",
+  "human_role": "Andrew Beling directed the Papadopoulos-Kerameus catalogue audit and verification; AI agents checked the printed scan and ran the replay and controls.",
+  "tools": [
+   "decode.py",
+   "control.py",
+   "docs/_replay.py"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29",
+  "models": [
+   "gemini"
+  ],
+  "sessions": 1,
+  "prior_solution": {
+   "exists": "no",
+   "where": "Papadopoulos-Kerameus I (1891), p. 415 printed the three words unread; noted as unread in upstream sweep_2026-12-27_unread_in_print_2.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "transcription",
+   "published key",
+   "cleartext context"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "access",
+   "what": "Verified printed Greek text on the Archive.org scan of Papadopoulos-Kerameus I (1891), p. 415.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "what": "Applied standard 24-letter Greek Atbash unchanged: 23 of 23 letters yield 'Λαρεντίου μοναχοῦ Κυπρέου'.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "what": "Ran control.py with el-phonetic: key -3.172/letter vs 20,000 random 24-letter involutions (median -8.054, best -3.106, 1/20,000 at or above, p = 0.0001).",
+   "result": "worked",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ]
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "Published 24-letter Atbash applied unchanged; 23 letters, too short for key-test validation; control.py tests random involutions instead."
+  },
+  "class": "read",
+  "key": "recovered",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "cipher.txt with key.tsv: 23 of 23 letters (3 of 3 words)",
+  "fraction_read_unit": "tokens",
+  "verification": [
+   "key confirms",
+   "statistical test",
+   "historical consistency"
+  ],
+  "provenance": "project",
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "manuscript folio image",
+    "blocker": "needs-physical-access",
+    "detail": "Reading rests on Papadopoulos-Kerameus's 1891 printed transcription; the manuscript leaf in Jerusalem (or LoC microfilm) has not been checked."
+   }
+  ],
+  "method": "read after matching with key from external sources",
+  "method_basis": "Standard 24-letter Greek Atbash applied unchanged to the 1891 printed catalogue text; the decoded name matches the adjacent clear colophon.",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "standard 24-letter Greek Atbash alphabet; printed unread by Athanasios Papadopoulos-Kerameus, Hierosolymitike Bibliotheke I (1891), p. 415"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-29",
+    "note": "verified the printed scan and decoded all 23 letters with AI agents"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "taphos415",
+    "label": "Colophon signature, three cipher words (P-K I p. 415)",
+    "transcription": "cipher.txt",
+    "decryption": "decrypt.txt",
+    "reading": "reading.txt",
+    "translation": "translation.txt",
+    "state": "read",
+    "language": "Greek",
+    "cipher_words": 3,
+    "holes": 0,
+    "floor_used": true,
+    "read_share": 1.0,
+    "summary": "Three enciphered signature words in 24-letter Greek Atbash: 'Of Laurentios, Cypriot monk'."
+   }
+  ],
+  "notes": "Three words (23 letters): read under the rule for texts of fewer than 40 words, with 0 holes. Print witness only."
+ }
+}
