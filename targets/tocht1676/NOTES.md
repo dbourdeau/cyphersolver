@@ -163,11 +163,27 @@ first condition, so the shared code is an analysis, not a validated result. Valu
 4 q, 18 x, 80 w, 86 p, 56 i, 407 mogen, 430 werden, 318 heeren (uncertain); 6 = l twice (K1 l, key7274 d). Images were
 1,100 px only; one copy of the cipher.
 
+## 30 December 2026: a glossed 309, and the count of the letter of 19/29 June 1676
+
+Brice Dudout, with AI agents. *Furst* (309) was a hole in the second letter because its value rested on a clear parallel in the same letter. A gloss of the time
+now confirms it. On inv. 270, scan 0059, right, a leaf that begins "Den 4n Juny", the clerk wrote:
+
+| numbers | clerk's word | with the published keys |
+|---|---|---|
+| 60.63.32.77.309 | *Churf.* | c-h-u-r + 309 |
+| d.f.i.p.309.398 | *Churfurstin* | c-h-u-r + 309 + *in* |
+
+- So 309 = *Furst*, as Muthana03 proposed on 20 December 2026. The two places are in `glosses_309_2026-12-30.tsv`.
+- **Count: 29 of 31** (0.935); 28 of 31 before. Two holes stay: *za^r* and *duysen[t]* (43 where the word needs a t). This letter carries no gloss, so the rule of
+  PR #4889 does not apply: the gain is a value of the key. If the nulls 99 and 100 and o = i, which still rest on this letter alone, are refused, the count is 25 of 31.
+- Both letters together: 54 of 57 (0.947).
+- We looked through the pages that were listed as not learned (0030-0034, 0038-0041, 0045-0047, 0059, 0091-0092) for 309 and *za^r* only. We saw no *za^r*. The rule (309 counts
+  only with a gloss on another letter) was written down before we opened them. AI agents read the gloss; no person has checked it. `key7274.tsv` is unchanged.
+
 ## Remaining gaps
 
 - *duysent*, first group blotted (?38/58) - blocker: illegible; the gloss writes the word over it, and the other six groups spell -uysent
 - 7274 P1 *Za^r* (a z and a with superscript r between *Brasser* and *aen*): clear abbreviation (perhaps *zaliger*) or a cipher group - blocker: workable; needs another za^r in this hand in inv. 270 or a death date for Brasser before June 1676
-- 7274 P10 code 309 (*Furst*, from the clear parallel only) - blocker: workable; needs a glossed 309 in another inv. 270 letter
 - 7274 P3 *duysen[t]*: 43 (s in both keys) where t is needed, a clerk's slip - blocker: illegible (a slip of the writer; no one-digit correction gives a t-code)
 - 7274 values resting on this letter alone: nulls 99 and 100, o = i - blocker: workable; a glossed occurrence on the pages not yet learned would confirm them
 
@@ -181,7 +197,7 @@ first condition, so the shared code is an analysis, not a validated result. Valu
 - [x] print: contributor's searches and the catalogue vetting: nothing printed.
 - [n/a] key-rebuild: every word but one is spelled by sibling or gloss values.
 - [n/a] retry: nothing left but the blotted group, whose first figure cannot be read.
-- [ ] 7274 siblings: the inv. 270 pages Dudout lists as not learned, 0030-0034, 0038-0041, 0045-0047, 0059, 0091-0092, for a za^r, a glossed 309 and the nulls 99/100 (not done).
+- [ ] 7274 siblings: the inv. 270 pages Dudout lists as not learned, 0030-0034, 0038-0041, 0045-0047, 0059, 0091-0092, looked through on 30 Dec 2026: a glossed 309 on 0059 right; no za^r seen; the nulls 99/100 not examined there.
 - [x] 7274 known-keys: K1 (key.json) and K2 (Dudout v4) applied; the 0149 and 0081 period decipherments give 206, 50, 317 and Brasser (PR #2920, round 2).
 - [ ] 7274 print: Brasser's identity and death date (Amerongen's letters 1672 name him; first name not found).
 

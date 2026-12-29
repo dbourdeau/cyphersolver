@@ -208,7 +208,8 @@
         "key matching"
       ],
       "result": "partial"
-    }
+    },
+  {"date": "2026-12-30", "kind": "verification", "technique": ["key matching"], "what": "A glossed 309 found on inv. 270 scan 0059 right, a leaf about 4 June 1676: 60.63.32.77.309 with Churf. over it and d.f.i.p.309.398 with Churfurstin. This confirms Muthana03's 309 = Furst, so the letter of 19/29 June 1676 counts 29 of 31 (28 before). za^r and duysen[t] stay open.", "result": "worked"}
   ],
   "outcome": {
     "class": "read in part",
@@ -225,10 +226,10 @@
       "key confirms"
     ],
     "provenance": "contributed",
-    "fraction_read": 0.93,
+    "fraction_read": 0.947,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "Both letters: 53 read of 57 cipher words. Scan 0108: vandergalien/words.tsv, 25 read of 26 total cipher words (133 counted as three words); the hole is duysent (first group blotted); sibling key alone 20 of 26. Catalogue 7274: muthana7274/reading_nl.md, 28 of 31 (holes Za^r, 309, the 43 slip in duysen[t]).",
+    "fraction_read_source": "Both letters: 54 read of 57 cipher words. Scan 0108: vandergalien/words.tsv, 25 read of 26 total cipher words (133 counted as three words); the hole is duysent (first group blotted); sibling key alone 20 of 26. Catalogue 7274: muthana7274/reading_nl.md, 28 of 31 (holes Za^r, 309, the 43 slip in duysen[t]), and 29 since 309 = Furst was found glossed on scan 0059 (30 Dec 2026).",
     "key_evidence": "For 7274: the tocht1676 key aligned on the glossed letters of scans 0087 and 0108, Dudout's v4 table from 14 glossed pages of inv. 270, and the period decipherments of scans 0149 right (206, 50) and 0081 left (317, Brasser); the 0087-only key reproduces 0108 with no wrong letter.",
     "codes_open": {
       "open": 0,
@@ -284,11 +285,6 @@
         "detail": "clear abbreviation (perhaps zaliger) or a cipher group; needs another za^r in this hand or a death date for Brasser"
       },
       {
-        "item": "7274 P10 code 309 (Furst, from the clear parallel only)",
-        "blocker": "workable",
-        "detail": "needs a glossed 309 on the inv. 270 pages not yet learned"
-      },
-      {
         "item": "7274 P3 duysen[t]: 43 where t is needed",
         "blocker": "illegible",
         "detail": "a clerk's slip; no one-digit correction gives a t-code"
@@ -327,9 +323,9 @@
         "translation": "muthana7274/translation_en.md",
         "language": "nl",
         "state": "read in part",
-        "read_share": 0.903,
+        "read_share": 0.935,
         "cipher_words": 31,
-        "holes": 3,
+        "holes": 2, "note": "29 of 31: 28 as counted before, and Furst (309), now with a gloss of the time on another leaf of inv. 270, scan 0059 right (Churf., Churfurstin). Open: za^r and duysen[t].",
         "cipher_markup": "*",
         "reading_section": "Reading",
         "summary": "Van der Tocht reports that Schwerin had received 18,000 rixdollars from France, as de Lionne himself had said, and had sold the Elector to France, and that the Electress wants the eldest son of the second marriage made Prince of Halberstadt in the Electoral Prince's lifetime.",
