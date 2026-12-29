@@ -5,13 +5,13 @@ Final ya / alif maqsura and carriers are written as in the table. Rotations are 
 import os, re, difflib
 from decode import answers, STEP
 H = os.path.dirname(os.path.abspath(__file__))
-F = str.maketrans({'ى': 'ي'})
+F = str.maketrans({'ى': 'ي', 'ة': 'ت'})
 tot = [0, 0, 0, 0]
 for n in STEP:
     w = h = cor = bad = 0
     for l, a in zip(open(os.path.join(H, 'reading_%s.txt' % n), encoding='utf8'), answers(n)):
-        t = re.sub(r'^\d+ |/', '', l.strip()); w += len(t.split()); h += t.count('[..]')
-        t = t.replace('[..]', ' '); f = [bool(x) for x in []]
+        t = re.sub(r'^[\d.]+ |/', '', l.strip()); w += len(t.split()); h += t.count('[..]')
+        t = t.replace('[..]', ' ')
         s, m, d = '', [], False
         for c in t:
             if c == '[': d = True
