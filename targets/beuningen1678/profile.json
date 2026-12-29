@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "beuningen1678",
- "title": "Coenraad van Beuningen to Gaspar Fagel, Westminster, 5/15 February 1678 (Nationaal Archief 3.01.18 inv. 251, scan 0048R), read with the surviving code book (1.10.29 inv. 1208)",
+ "title": "Coenraad van Beuningen to Gaspar Fagel, Westminster, February and April 1678 (NL-HaNA 3.01.18 inv. 251 scan 0048R; 1.01.02 inv. 8590 scans 0023-0024 and 0037-0038), read with the surviving code book (1.10.29 inv. 1208)",
  "documents": [
   {
    "id": "1678-02-15",
@@ -37,6 +37,78 @@
     "source": "Nationaal Archief IIIF scan (issue #3900)",
     "image_quality": "good",
     "notes": "Copied twice by Claude Opus 5.6, the second time from strips in random order: 129 of 129 numbers the same. No person has checked it."
+   }
+  },
+  {
+   "id": "1678-04-16",
+   "read": "read",
+   "shelfmark": "Nationaal Archief (The Hague), Staten-Generaal, NL-HaNA 1.01.02 inv. 8590, scans 0023 (right) and 0024 (left and right), pp. 1270-1271",
+   "date": "1678-04-16",
+   "year": 1678,
+   "country": "Netherlands",
+   "route": "Coenraad van Beuningen (Dutch ambassador, Westminster) -> Gaspar Fagel (Grand Pensionary, The Hague)",
+   "places": {
+    "from": "Westminster",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the register copy; none found.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 87,
+    "distinct": 57,
+    "unit": "code groups",
+    "measured": true,
+    "file": "april1678/1678-04-16_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief IIIF scans (1.01.02 inv. 8590, scans 0023-0024)",
+    "image_quality": "good",
+    "notes": "Transcribed by AI agents from scan crops; doubtful digits checked on tight zooms. No person has checked the images."
+   }
+  },
+  {
+   "id": "1678-04-19",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief (The Hague), Staten-Generaal, NL-HaNA 1.01.02 inv. 8590, scans 0037 (right) and 0038 (left and right), pp. 1265 and 1286",
+   "date": "1678-04-19",
+   "year": 1678,
+   "country": "Netherlands",
+   "route": "Coenraad van Beuningen (Dutch ambassador, Westminster) -> Gaspar Fagel (Grand Pensionary, The Hague)",
+   "places": {
+    "from": "Westminster",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the register copy; none found.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 51,
+    "distinct": 40,
+    "unit": "code groups",
+    "measured": true,
+    "file": "april1678/1678-04-19_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief IIIF scans (1.01.02 inv. 8590, scans 0037-0038)",
+    "image_quality": "good",
+    "notes": "Transcribed by AI agents from scan crops; doubtful digits checked on tight zooms. No person has checked the images."
    }
   }
  ],
@@ -97,7 +169,7 @@
    "Claude Opus 5.6 (review, this folder)"
   ],
   "first_date": "2026-12-24",
-  "last_date": "2026-12-25"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -127,10 +199,10 @@
  ],
  "outcome": {
   "class": "read",
-  "fraction_read": 0.9759,
+  "fraction_read": 0.9595,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "decode.py: 81 of 83 cipher words given whole by the code book.",
+  "fraction_read_source": "decode.py and april1678/decode.py: 166 of 173 cipher groups given whole by the code book (81/83 Feb 15, 49/51 Apr 16, 36/39 Apr 19).",
   "key": "recovered",
   "key_file": "key.tsv",
   "method": "read after matching with key from external sources",
@@ -149,6 +221,11 @@
     "item": "d 561 and kond[e]",
     "blocker": "no-key-material",
     "detail": "Slips of the writer; the book gives other values. The sense gives d 861, the King of France, and konde."
+   },
+   {
+    "item": "April 1678 register slips (194:, b251, 143, 114:, d344)",
+    "blocker": "needs-physical-access",
+    "detail": "Five single-digit slips in the States General register copy (inv. 8590); three reflect 4/9 confusion in Van Beuningen's hand."
    }
   ],
   "texts": [
@@ -173,6 +250,36 @@
      "date": "2026-12-25",
      "note": "The code words fit the clear text around them and the letter makes one argument. Decoded again by script; the sheet and two places of the code book were looked at on the scans. Clear copies or other letters not compared."
     }
+   },
+   {
+    "doc": "1678-04-16",
+    "transcription": "april1678/1678-04-16_transcription.txt",
+    "decryption": "april1678/1678-04-16_decryption.txt",
+    "reading": "april1678/1678-04-16_reading.md",
+    "translation": "april1678/1678-04-16_translation.md",
+    "language": "nl",
+    "cipher_markup": "*",
+    "state": "read",
+    "cipher_words": 51,
+    "holes": 2,
+    "read_share": 0.9608,
+    "note": "Two copyist slips: 194: (op) for 199: (syn), and b251 (illuderen) for b851 (Natie).",
+    "summary": "Van Beuningen warns Fagel that restrictive orders on peace, war, and the French trade ban will prevent concluding an offensive alliance before Parliament meets and jeopardize subsidies."
+   },
+   {
+    "doc": "1678-04-19",
+    "transcription": "april1678/1678-04-19_transcription.txt",
+    "decryption": "april1678/1678-04-19_decryption.txt",
+    "reading": "april1678/1678-04-19_reading.md",
+    "translation": "april1678/1678-04-19_translation.md",
+    "language": "nl",
+    "cipher_markup": "*",
+    "state": "read in part",
+    "cipher_words": 39,
+    "holes": 3,
+    "read_share": 0.9231,
+    "note": "Three copyist slips: 143 (geen) for 193 (ontrent), 114: (buyten) for 119: (Coning), and d344 (tractabel) for d343 (tractaat).",
+    "summary": "Van Beuningen tells Wallenstein and Borgomanero that the Governor of the Spanish Netherlands has consented to peace below treaty terms, while the French ambassador claims Spain will yield Valenciennes, Tournai, and Condé."
    }
   ],
   "credits": [
@@ -203,8 +310,14 @@
     "note": "All 129 numbers copied from the scan before opening this folder: 128 agree, the other (b58, Geven) is now a noted doubt; the letters and all 50 word codes looked up in the code book before opening key.tsv: all agree after a second look; made by Claude Opus 5.5, no person took part (issue #4210)",
     "date": "2026-12-26",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4210"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: added the two bare April 1678 dispatches (NL-HaNA 1.01.02 inv. 8590, scans 0023-0024 and 0037-0038) and 49 code-book entries from 1.10.29 inv. 1208."
    }
   ],
-  "notes": "The code book as a whole is not copied; key.tsv has the letters and the 50 word codes of this letter."
+  "notes": "Reads the three Westminster dispatches (5/15 Feb, 6/16-8/18 Apr, and 9/19 Apr 1678) with the surviving code book (1.10.29 inv. 1208); key.tsv holds the letters and 50 word codes of the February sheet, and april1678/key_additions.tsv adds 49 further code-book entries for the April dispatches."
  }
 }
