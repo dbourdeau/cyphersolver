@@ -1,0 +1,6 @@
+# Checks for alifuad1921d (Key D)
+
+- `key_D_decision.json`: frozen pre-scoring decision table of the 28 core groups, the 7 doubtful group values (`923, 694, 429, 327, 314, 823, 569`), the `649` polyphony hypothesis (`ن` vs `{ن, ع}`), and unassigned multi-occurrence groups (`283, 139, 264`).
+- `test_keyd_results.json`: frozen-split LM evaluation of all doubtful items (primary reserved `6913 p.11 + 6912 p.9` and reverse `6913 p.12 + 6912 p.9`), Viterbi polyphony check and matched single-consonant null on `649`, matched-effort `homsolve` controls (40 restarts x 1.5M iters on `6913_only` and `6913+6912` vs 10 matched-effort shuffles each, on both clean open Ottoman LM and in-domain Key A+B LM), blind `6913`-only transfer to unseen `6912` (2,000 random-label and 2,000 fixed-space permutations), and 20,000-shuffle check of `yrasool`'s blind Key D fit (12/18 agreement).
+- `keyd_counts.json`: strict zero-repair and diagnostic word counts, mechanically extracted examples for `key_D.tsv`, settled 28-group / 29-group in-sample clean LM permutation check, and 200-shuffled-key 1-slip dictionary control.
+- `edition_6913.txt`, `edition_6912.txt`: edited Ottoman input strings aligned against `decryption/6913.txt` and `decryption/6912.txt`.

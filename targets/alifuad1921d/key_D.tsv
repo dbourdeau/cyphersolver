@@ -1,0 +1,32 @@
+# Key D of the Ankara embassy letter cipher (July 1921, CAW-WBH I.301.8.658/1, catalogue 6913 and 6912).
+# 28 settled three-digit groups (digits 1-9 only; digit 0 does not appear) covering 23 Ottoman letters/signs plus 3 word-divider groups (_).
+# Excluded from the counted key as unconfirmed leads (NOTES.md): 923=ا (3 sites, all beside damaged/unassigned groups; 0 counted words), 694=ج, 429=ش, 327=ذ, and singletons 314=ث, 823=چ, 569=ظ. Group 649 is strictly ن (no declared polyphony).
+group	letter	name	latin	count	status	notes	examples
+193	_	word divider	—	31	sure	word divider; recovered blind by 6913-only open-LM fit (and agreed in yrasool blind fit)	word divider
+817	_	word divider	—	13	sure	word divider; recovered blind by 6913-only open-LM fit (and agreed in yrasool blind fit)	word divider
+284	_	word divider	—	8	sure	word divider; recovered blind by 6913-only open-LM fit	word divider
+214	ا	elif	a	38	sure	core group; recovered blind by 6913-only open-LM annealing fit	بطاریه، قفقاس، اونبر، الای
+325	ی	ye	y	17	sure	core group; recovered blind by 6913-only open-LM annealing fit	بطاریه، فرقهسی، طبیبی، الای
+321	ی	ye	y	13	sure	core group; recovered blind by 6913-only open-LM annealing fit	طبیبی، ایله، بیورلمسی
+863	و	vav	w	12	sure	core group; recovered blind by 6913-only open-LM annealing fit	وبالاخره، وتواپسهدن، بیورلمسی، نومرو
+459	و	vav	w	5	sure	core group; recovered blind by 6913-only open-LM annealing fit	اونبر، واسطه، وتواپسهدن
+649	ن	nun	n	21	sure	core group; recovered blind by 6913-only open-LM annealing fit; polyphony {ن, ع} rejected (Viterbi gain +0.76 nats, rank 18/30)	اونبر، نقل، افندینك، تاءمین
+339	ه	he	h	17	sure	core group; recovered blind by 6913-only open-LM annealing fit	بطاریه، فرقهسی، وبالاخره، واسطه
+837	ه	he	h	9	sure	core group; 6913-only open-LM fit gave ی, settled as ه by reading across 6913+6912	ایله، نه
+965	ر	re	r	21	sure	core group; recovered blind by 6913-only open-LM annealing fit	بطاریه، فرقهسی، اونبر، وبالاخره
+265	د	dal	d	7	sure	core group; recovered blind by 6913-only open-LM annealing fit	افندینك، وتواپسهدن
+328	ك	kef	k	11	sure	core group; recovered blind by 6913-only open-LM annealing fit	افندینك، ایلك
+482	م	mim	m	10	sure	core group; recovered blind by 6913-only open-LM annealing fit	تاءمین، بیورلمسی، نومرو
+263	ل	lam	l	12	sure	core group; recovered blind by 6913-only open-LM annealing fit	نقل، ایلك، ایله، تلسز
+827	ت	te	t	10	sure	core group; recovered blind by 6913-only open-LM annealing fit	اختفا، تاءمین، وتواپسهدن، تلسز
+562	ب	be	b	12	sure	core group; 6913-only open-LM fit gave ل, settled as ب by reading across 6913+6912	بطاریه، اونبر، طبیبی، وبالاخره
+814	ق	kaf	q	9	sure	core group; recovered blind by 6913-only open-LM annealing fit	قفقاس، فرقهسی، نقل
+368	س	sin	s	10	sure	core group; 6913-only open-LM fit gave د, settled as س by reading across 6913+6912	قفقاس، فرقهسی، واسطه، وتواپسهدن
+829	ز	ze	z	4	sure	core group; 6913-only open-LM fit gave س, settled as ز by reading across 6913+6912	تلسز
+396	ف	fe	f	7	sure	core group; 6913-only open-LM fit gave ب, settled as ف by reading across 6913+6912	قفقاس، فرقهسی، اختفا، فرار
+436	ط	ta (ṭ)	xf	6	sure	core group; 6913-only open-LM fit gave د, settled as ط by reading across 6913+6912	بطاریه، طبیبی، واسطه
+896	ح	ha (ḥ)	xh	3	sure	core group; recovered blind by 6913-only open-LM annealing fit	حركت[ن]ده، محفو[ظا]، تحر[ی]ك (bracketed)
+759	پ	pe	p	3	sure	core group (count < 3 on 6913); settled by reading across 6913	وتواپسهدن
+486	خ	hı (kh)	xk	3	sure	core group; 6913-only open-LM fit gave ع, settled as خ by reading across 6913+6912	اختفا، وبالاخره
+762	ء	hamza	o	4	sure	core group; 6913-only open-LM fit gave ز, settled as ء by reading across 6913+6912	تاءمین
+921	لا	lam-alif	la	3	sure	core group; 6913-only open-LM fit gave ش, settled as لا by reading across 6913+6912	الای، وبالاخره
