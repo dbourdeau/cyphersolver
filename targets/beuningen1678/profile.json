@@ -58,7 +58,7 @@
     "location": [
      "none"
     ],
-    "source": "No decipherment on the register copy; none found.",
+    "source": "No decipherment on the register copy. The letter Fagel received, 3.01.18 inv. 251, scans 157 (right) and 158 (left), has a clerk's decipherment over the numbers (found 30 Dec 2026).",
     "partial": false
    },
    "length": {
@@ -94,7 +94,7 @@
     "location": [
      "none"
     ],
-    "source": "No decipherment on the register copy; none found.",
+    "source": "No decipherment on the register copy. The letter Fagel received, 3.01.18 inv. 251, scans 165 (right) and 166, has a clerk's decipherment over the numbers (found 30 Dec 2026).",
     "partial": false
    },
    "length": {
@@ -195,6 +195,15 @@
    "kind": "verification",
    "what": "Review: decoded again by script (81 of 83); two pages of the code book looked at, with d 561 verhoogd and d 861 the King of France.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "The two letters of April 1678 found in the copies that Fagel received (3.01.18 inv. 251, scans 157-158 and 165-166), with a clerk's decipherment over the numbers. The clerk wrote maeken, syn, natie, ontrent, coon and tractaet at the six places where the code book gives another word. With these words 51 of 51 and 39 of 39 count as read (rule of PR #4889); 48 and 36 by the code book alone. Where the other glosses were compared they agree with the reading. No key value, transcription or reading changed.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -221,11 +230,6 @@
     "item": "d 561 and kond[e]",
     "blocker": "no-key-material",
     "detail": "Slips of the writer; the book gives other values. The sense gives d 861, the King of France, and konde."
-   },
-   {
-    "item": "April 1678 slips in the register copy (b670, 194:, b251, 143, 114:, d344)",
-    "blocker": "needs-physical-access",
-    "detail": "Six numbers in the States General register copy (inv. 8590) give another word than the sense asks for; each differs in one digit from the number of the right word, three of them 4 for 9."
    }
   ],
   "texts": [
@@ -261,8 +265,8 @@
     "cipher_markup": "*",
     "state": "read in part",
     "cipher_words": 51,
-    "holes": 3,
-    "read_share": 0.9412,
+    "holes": 0,
+    "read_share": 1.0,
     "reading_review": {
      "grade": "A",
      "by": "PR review of #4980 (AI agent, for the maintainers); not a person",
@@ -270,7 +274,7 @@
      "date": "2026-12-29",
      "note": "The sentences are whole and fit the clear text around them: powers sent with orders not to conclude, only a project instead of a treaty, and the King, Parliament and the allies displeased. All number groups were compared with scans 23 and 24; one was corrected (b670, not b620)."
     },
-    "note": "Three slips: b670 (marsch) for b620 (Maken), 194: (op) for 199: (syn), and b251 (illuderen) for b851 (Natie).",
+    "note": "51 of 51 (rule of PR #4889): 48 by the code book alone (0.9412) and three words that a clerk wrote over the numbers of the letter Fagel received (3.01.18 inv. 251, scan 157): maeken (b670, marsch in the book), syn (194:, op in the book) and natie (b251, illuderen in the book).",
     "summary": "Van Beuningen warns Fagel that restrictive orders on peace, war, and the French trade ban will prevent concluding an offensive alliance before Parliament meets and jeopardize subsidies."
    },
    {
@@ -283,8 +287,8 @@
     "cipher_markup": "*",
     "state": "read in part",
     "cipher_words": 39,
-    "holes": 3,
-    "read_share": 0.9231,
+    "holes": 0,
+    "read_share": 1.0,
     "reading_review": {
      "grade": "A",
      "by": "PR review of #4980 (AI agent, for the maintainers); not a person",
@@ -292,7 +296,7 @@
      "date": "2026-12-29",
      "note": "The sentences are whole and fit the clear text around them: a peace below the terms of the treaty, and Spain giving up the towns on the Scheldt, Valenciennes, Tournai and Conde. All number groups were compared with scans 37 and 38, without a difference."
     },
-    "note": "Three copyist slips: 143 (geen) for 193 (ontrent), 114: (buyten) for 119: (Coning), and d344 (tractabel) for d343 (tractaat).",
+    "note": "39 of 39 (rule of PR #4889): 36 by the code book alone (0.9231) and three words that a clerk wrote over the numbers of the letter Fagel received (3.01.18 inv. 251, scan 166): ontrent (143, geen in the book), coon (114:, buyten in the book) and tractaet (d344, tractabel in the book).",
     "summary": "Van Beuningen tells Wallenstein and Borgomanero that the Governor of the Spanish Netherlands has consented to peace below treaty terms, while the French ambassador claims Spain will yield Valenciennes, Tournai, and Condé."
    }
   ],

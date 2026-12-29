@@ -44,8 +44,7 @@ The Portuguese ambassador has talked with him about peace: the King of France wa
 
 - 5/15 February, line 2, d 561: the book has *verhoogd* (raised); the sense asks for d 861, the King of France - blocker: no-key-material; a slip of the writer.
 - 5/15 February, line 3, 8 22 80 72 62: the book gives *kondi*; the sense asks for *konde* (26 for 62) - blocker: no-key-material; a slip of the writer.
-- 6/16 and 8/18 April, b670, 194, b251: 3 words, slips of the writer or the copyist, listed below - blocker: needs-physical-access; only the letter itself would show which.
-- 9/19 April, 143, 114, d344: 3 words, the same - blocker: needs-physical-access.
+- None in the two letters of April: the six words the code book does not give stand in clear on the letters that Fagel received (last section, 30 December 2026).
 
 ## Escalation
 
@@ -93,3 +92,31 @@ In all six holes of the two April letters the code book gives another word for t
 - `python3 targets/beuningen1678/april1678/decode.py --check` reproduces `1678-04-16_decryption.txt` (48 of 51) and `1678-04-19_decryption.txt` (36 of 39).
 - `python3 docs/_replay.py beuningen1678 --check` verifies mechanical replay across all three 1678 dispatches.
 - AI agents transcribed the cipher passages from Nationaal Archief scans and looked up every added code on the corresponding `1.10.29 inv. 1208` scans; doubtful digits (`194:`, `b251`, `143`, `114:`, `d344`, and superscript endings) were re-checked on tight crops. No person has checked the images.
+
+## 30 December 2026: the letters Fagel received, with a clerk's decipherment
+
+The two letters of April are not known from the register alone. The letters that Fagel received are in his archive, NL-HaNA **3.01.18 inv. 251**, the volume that
+also holds the sheet of February, and a clerk wrote the words over the numbers:
+
+- 6/16 and 8/18 April 1678: scan 157 (right) and scan 158 (left, the last cipher passage);
+- 9/19 April 1678: scan 165 (right, the beginning, in clear) and scan 166, signed by Van Beuningen. A second letter of the same day, all in clear on the page we saw, begins on scan 163.
+
+At the six places where the code book gives another word, the clerk wrote the word that the sense asks for (`april1678/original_glosses_2026-12-30.tsv`):
+
+| letter | number | code book | clerk's word | number on the original |
+|---|---|---|---|---|
+| 6/16 and 8/18 April | b670 | *marsch* | *maeken* | b 670, clear |
+| | 194 | *op* | *syn* | last figure gone over in ink, not clear |
+| | b251 | *illuderen* | *natie* | b 251, clear |
+| 9/19 April | 143 | *geen* | *ontrent* | 143 or 193 |
+| | 114 | *buyten* | *coon* (for *coningh*) | 114 or 119 |
+| | d344 | *tractabel* | *tractaet* | d 344, the last two figures have the same shape |
+
+- **Count** (rule of PR #4889: a word written over the cipher counts as read): **51 of 51** and **39 of 39**. By the code book alone it stays 48 of 51 and 36 of 39, and
+  `decode.py` still prints that. With the letter of February, 171 of 173; by the code book alone, 165 of 173 (`fraction_read`, unchanged).
+- **Whose slips.** b670 and b251 already stand in the letter that was sent, so the copyist of the register did not make them. In the letter of 9/19 April the writer's 4 and 9
+  look alike, so 143 and 114 may be the copyist's misreading of 193 and 119. This replaces what is said above about copyist slips.
+- **The other words.** We compared the rest of the clerk's words with the reading: they agree, apart from spelling and endings. A few numbers have no word over them.
+- **Correction.** The section of 29 December says that no contemporary decipherment of either letter was found. There is one.
+- **How it was done.** The list of the six holes and the rule for filling them were written and hashed before the pages were read closely; the words the sense asks for were
+  already known from this file, so this is not a blind test. AI agents read the glosses on the scans; no person has checked them. No image is copied here.
