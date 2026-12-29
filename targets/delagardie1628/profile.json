@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "1628_01_29_delagardie",
-      "read": "read",
+      "read": "read in part",
       "shelfmark": "Stockholm, Riksarkivet, Skrivelser till konungen: Gustav II Adolf, SE/RA/1133/1133.07/~/5, image series R0000625, images 00240R-00241L",
       "date": "1628-01-29",
       "year": 1628,
@@ -22,11 +22,11 @@
         "location": [
           "interlinear"
         ],
-        "source": "Contemporary Stockholm chancery interlinear Swedish glosses cover 980 of 1,491 cipher tokens (65.7%); 511 cipher tokens (34.3%) across both leaves are completely bare (unglossed).",
+        "source": "Contemporary Stockholm chancery interlinear Swedish glosses cover 978 of 1,489 cipher tokens (65.7%); 511 cipher tokens (34.3%) across both leaves are completely bare (unglossed).",
         "partial": true
       },
       "length": {
-        "tokens": 1491,
+        "tokens": 1489,
         "distinct": 114,
         "unit": "code groups",
         "measured": true,
@@ -98,7 +98,7 @@
     ],
     "sessions": 1,
     "first_date": "2026-12-26",
-    "last_date": "2026-12-26"
+    "last_date": "2026-12-29"
   },
   "solution": [
     {
@@ -131,18 +131,17 @@
     }
   ],
   "outcome": {
-    "class": "read",
+    "class": "read in part",
     "method": "key recovered based on adjacent plaintext",
     "first_break": false,
     "contribution": [
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.996,
+    "fraction_read": 0.92,
     "fraction_read_method": "measured",
-    "fraction_read_source": "275 of 276 cipher words read as sense (99.6%; single unglossed nomenclator code 1282 on 240R_L27, base slot 636 matching Kokenhusen). Deterministic replay maps 1,489/1,491 total tokens (99.87%) and 510/511 completely bare tokens (99.80%).",
+    "fraction_read_source": "word_ledger.tsv: 297 of 323 cipher words stand whole as decoded (92.0%; 26 non-whole words: 1 unmapped bare nomenclator 1282, 1 scribal metathesis h[160]lla, 2 date-1 tokens, and 22 blind-ink-verified scribal letter slips/omissions). Deterministic replay maps 1,487/1,489 total cipher tokens (99.87%) and 510/511 bare tokens (99.80%).",
     "verification": [
-      "independent verification",
       "matched control",
       "historical consistency"
     ],
@@ -164,12 +163,12 @@
         "reading": "reading.md",
         "translation": "translation_en.md",
         "language": "sv",
-        "state": "read",
-        "cipher_words": 276,
-        "holes": 1,
-        "read_share": 0.996,
-        "summary": "De la Gardie reports on Riga's grain reserves until May 1628, burgher loans nearing desperation, over 1,000 sick soldiers, provisioning of Livonian fortresses, enemy plans to camp at Mühlgraben to cut river supplies, discontented foreign regiments, and severe winter firewood shortages.",
-        "note": "1,489/1,491 (99.87%) total tokens and 510/511 (99.80%) completely bare tokens mechanically decoded; single open nomenclator code 1282 (base 636, between Junium and Krigsfolket)."
+        "state": "read in part",
+        "cipher_words": 323,
+        "holes": 26,
+        "read_share": 0.92,
+        "summary": "De la Gardie reports on Riga's grain reserves until May 1628, burgher loans nearing desperation, over 1,000 sick soldiers, provisioning of Livonian fortresses, enemy plans to camp at Mühlgraben to cut river supplies, discontented foreign regiments, severe winter firewood shortages, and enemy recruitment in Courland (receiving 8 companies 3 days earlier).",
+        "note": "Counted from word_ledger.tsv: 297/323 (92.0%) cipher words stand whole as mechanically decoded (26 non-whole: 1 unmapped bare nomenclator 1282, 1 scribal metathesis 160, 2 date-1 tokens, and 22 ink-verified scribal slips). Deterministic replay maps 1,487/1,489 (99.87%) total tokens and 510/511 (99.80%) bare tokens."
       }
     ],
     "key_file": [

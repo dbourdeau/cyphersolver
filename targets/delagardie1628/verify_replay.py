@@ -97,7 +97,7 @@ def main() -> int:
         f"Bare (unglossed): {bare_mapped}/{len(bare_toks)} ({bare_mapped/len(bare_toks):.2%})"
     )
     assert len(kv) == 139
-    assert mapped == 1489 and len(all_toks) == 1491
+    assert mapped == 1487 and len(all_toks) == 1489
     assert bare_mapped == 510 and len(bare_toks) == 511
 
     # Matched-control lexical validation strictly on the 510 BARE (unglossed) tokens against lang/lexicons/sv.json.gz
@@ -153,6 +153,17 @@ def main() -> int:
         f"max={max(ctrls):.4f} ({ge}/200 >= real, z=+{z:.2f})"
     )
     assert real_cov >= 0.25 and ge == 0 and z >= 15.0
+
+    # Verify word_ledger.tsv counts
+    wrows = [
+        ln.split("\t")
+        for ln in (HERE / "word_ledger.tsv").read_text(encoding="utf-8").splitlines()[1:]
+        if ln.strip()
+    ]
+    whole = sum(1 for r in wrows if r[3] == "yes")
+    holes = len(wrows) - whole
+    print(f"word_ledger.tsv: {whole}/{len(wrows)} whole ({whole/len(wrows):.4f}), {holes} non-whole/holes")
+    assert len(wrows) == 323 and whole == 297 and holes == 26
     print("verify_replay.py: ALL CHECKS PASSED")
     return 0
 
