@@ -1,0 +1,46 @@
+# Key for UPA Kholodnoiartsi-1 & -2 casualty cards (cat. #13069)
+# 33-letter Ukrainian alphabet (абвгґдеєжзиіїйклмнопрстуфхцчшщюяь, ь at index 32).
+# Continuous period-7 additive shift key 1-0-2-1-9-4-6 (date 10.2.1946) across all cipher words on a card.
+# Each cipher word carries 2 trailing null letters that do not advance the key.
+section	index_or_pos	plain	cipher_or_shift	note
+alphabet	0	а	0	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+alphabet	1	б	1	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+alphabet	2	в	2	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+alphabet	3	г	3	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+alphabet	4	ґ	4	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+alphabet	5	д	5	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+alphabet	6	е	6	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+alphabet	7	є	7	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+alphabet	8	ж	8	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+alphabet	9	з	9	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+alphabet	10	и	10	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+alphabet	11	і	11	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+alphabet	12	ї	12	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+alphabet	13	й	13	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+alphabet	14	к	14	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+alphabet	15	л	15	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+alphabet	16	м	16	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+alphabet	17	н	17	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+alphabet	18	о	18	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+alphabet	19	п	19	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+alphabet	20	р	20	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+alphabet	21	с	21	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+alphabet	22	т	22	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+alphabet	23	у	23	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+alphabet	24	ф	24	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+alphabet	25	х	25	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+alphabet	26	ц	26	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+alphabet	27	ч	27	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+alphabet	28	ш	28	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+alphabet	29	щ	29	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+alphabet	30	ю	30	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+alphabet	31	я	31	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+alphabet	32	ь	32	33-letter Ukrainian alphabet (ґ at 4, ь at 32)
+shift_key	0	pos_0	+1	C = (P + 1) mod 33
+shift_key	1	pos_1	+0	C = (P + 0) mod 33
+shift_key	2	pos_2	+2	C = (P + 2) mod 33
+shift_key	3	pos_3	+1	C = (P + 1) mod 33
+shift_key	4	pos_4	+9	C = (P + 9) mod 33
+shift_key	5	pos_5	+4	C = (P + 4) mod 33
+shift_key	6	pos_6	+6	C = (P + 6) mod 33
+nulls	2	NULL	last_2_chars_per_word	dropped before decryption; do not advance key

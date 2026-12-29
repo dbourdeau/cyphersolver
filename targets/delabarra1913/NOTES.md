@@ -22,7 +22,7 @@ one h in "invitación" (transcription_310.txt).
 
 Lower-case monoalphabetic letter substitution, 20 cipher letters seen (key.tsv). W is written as two v (qq) in
 Washington and Wilson. r stands for h (Washington) and for t (latino, reconocimiento), while n is t in nine other
-places; rr stands for the y of Bryan (marked as a repair). A different key from the 1912 Mundic telegrams and from the
+places; rr stands for the y of Bryan (marked as a repair; the same key writes *mayor* with rr, see below). A different key from the 1912 Mundic telegrams and from the
 fondo's key sheet X-1.5.466.1 (tested both ways: no Spanish; scripts/keysheet_test.py, output in
 work/keysheet_test.txt).
 
@@ -69,11 +69,20 @@ with transcription_310.txt on the images: all groups agree (number of letters co
 freezing of key_frozen.tsv before the held-out count rests on the contributor's record (one commit, no external
 timestamp). The profile's earlier fraction_read of 1.0 was key coverage; the strict word share is 0.889.
 
+## The same key in the Pereyra telegram (28 Dec 2026)
+
+The Pereyra telegram of 28 July 1913 (catalogue 13048, PR #4675, by Feng-Yi (Hamilton) Wang; `targets/pereyra1913`) is
+in the same key: the two keys have 20 cipher letters in common and give 19 of them the same value. The twentieth is r.
+There *mayor reserva* is written JORRIGGUMUGQO, with RR for y, as in Bryan here. The same telegram has S for x in
+JUSEHI (*México*) and L for f in HOBELIGZEO (*California*). The strict count here is left as it was.
+
 ## Remaining gaps
 
-- Bryan: the group xgrroz gives b-r-r-r-a-n; rr for y is unexplained and marked. - blocker: too-short; no other y in
-  the telegram to test a value. The typed copy has the same letters, so it is the encoder's own spelling.
-- s = x and l = f each rest on one word (próximo, conferenciar). - blocker: too-short.
+- Washington and Wilson: W is written as two v (qq), a marked repair in the strict count. - blocker: too-short; no other
+  W in this telegram and none in the Pereyra telegram. The typed copy has the same letters.
+
+Closed on 28 Dec 2026 by the Pereyra telegram (above): rr for y in Bryan, and s = x and l = f, which rest on one word each
+in this telegram.
 
 Not reading gaps: the CEHM catalogue summary of X-1.4.310.1 was not compared with this reading. There is no blind
 transcription by a second reader beyond the typed copy (an independent witness of the letters) and the review below,

@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "target": "gonzalez1917_mariel",
+  "title": "General Pablo González, Tacubaya, to General Francisco de P. Mariel, Apulco, part-cipher telegram no. 788, 28 September 1917",
+  "documents": [
+    {
+      "id": "ahsedena-481-5-100-11-p37-38",
+      "read": "read",
+      "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.5/100, tomo XI, PDF pp. 37-38",
+      "date": "28 September 1917",
+      "year": 1917,
+      "country": "Mexico",
+      "route": "Tacubaya -> Apulco",
+      "places": {
+        "from": "Tacubaya",
+        "to": "Apulco"
+      },
+      "language": "Spanish",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Typed telegram (no. 788, 2 sheets) with dot-separated two-digit numbers interleaved with clear Spanish; no contemporary decipherment."
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Memórica México (AHSEDENA exp. XI/481.5/100, tomo XI, PDF pp. 37-38)",
+        "image_quality": "good"
+      },
+      "length": {
+        "tokens": 304,
+        "unit": "code groups",
+        "measured": true,
+        "file": "ciphertext.txt"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "syllabic"
+    ],
+    "summary": "Two-digit homophonic+syllabic substitution (00-98) with +10 twin-row homophones and Spanish syllable/word codes (con, en, de, para, que, se, pre, re, bl, ente, mente, cion/sion), interleaved with clear Spanish",
+    "symbol_kind": "digits",
+    "distinct_symbols": 60,
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "diacritics": {
+      "used": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Not in DECODE, Cryptiana, Lasry WWI Cipher Repository, or Bernardo Montalvo's AHSEDENA index; catalogue #12998.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "first_date": "2026-12-28",
+    "last_date": "2026-12-28",
+    "human_role": "Target selection and quality standards; AI agent visually transcribed both pages, recovered all 60 two-digit homophonic and syllabic codes, and ran statistical and mechanical replay controls.",
+    "models": [
+      "Gemini (Antigravity)"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "Visually transcribed all 17 cipher runs (304 two-digit numbers, 60 distinct) from Memórica scans of exp. XI/481.5/100, tomo XI, PDF pp. 37-38.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "solver",
+      "technique": [
+        "crib testing",
+        "key-structure hypothesis"
+      ],
+      "what": "Recovered all 60/60 distinct codes (304/304 tokens = 100%) via +10 twin-row homophone offsets and syllabic/word-code identification.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "control",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "5,000-trial length-preserving permutation null control (control.py) on es-modern 4-gram LM: real = -1.739775 vs null mean = -4.811193 (sd = 0.339087, z = +9.06, 0/5000 exceedances, p = 0.000200).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Mechanical replay (docs/_replay.py) reproduces all 17 runs with 0.0% unmarked differences.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "verification",
+      "what": "Review by an AI agent for the maintainers: the key was run over the transcription by a separate script. All numbers of PDF p. 37 compared with the scan: no difference. PDF p. 38 was not compared.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "All 60/60 distinct codes (304/304 tokens = 100%) recovered via +10 twin-row homophones and Spanish syllabic codes.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.9846,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "64 of 65 cipher words. One slip: fuerza[s].",
+    "first_break": true,
+    "verification": [
+      "statistical test",
+      "key confirms"
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogue entry #12998.",
+        "date": "2026-12-27"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-28",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): transcription from AHSEDENA Memórica scans (exp. XI/481.5/100 t. XI pp. 37-38), homophonic+syllabic key recovery, reading, translation, control.py, and replay."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "ahsedena-481-5-100-11-p37-38",
+        "label": "28 Sep 1917, Gen. Pablo González to Gen. Francisco de P. Mariel (exp. XI/481.5/100, t. XI, pp. 37-38)",
+        "transcription": "ciphertext.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "es",
+        "state": "read",
+        "cipher_words": 65,
+        "holes": 1,
+        "summary": "Gen. Pablo González notifies Gen. Mariel that an arrest warrant has been issued in Cuautla against Lt. Col. Carballo, orders him to position his troops to apprehend complicit officers, collect copies of orders from Gen. Lechuga and Carballo into a dossier sent by trustworthy courier, and report if he needs troops or munitions to subdue the disobedient forces.",
+        "read_share": 0.9846,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #4728 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-28",
+          "note": "Read in Spanish: clear and cipher together. 64 of 65 cipher words come from the key; fuerza[s] has a slip. No person has checked the reading or the images."
+        }
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "provenance": "contributed",
+    "fraction_read_unit": "words",
+    "validation": {
+      "date": "2026-12-28",
+      "model": "Spanish 4-gram LM (es-modern)",
+      "file": "decryption.txt",
+      "tokens": 304,
+      "types": 60,
+      "tokens_per_type": 5.067,
+      "score": -1.739775,
+      "nulls": {
+        "shuffled_60_codes_length_preserving": {
+          "n": 5000,
+          "mean": -4.811193,
+          "sd": 0.339087,
+          "max": -3.726007,
+          "z": 9.06,
+          "p": 0.0002
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000-trial length-preserving random permutation of the 60 mapped codes in key.tsv (control.py): z = +9.06, 0/5000 exceedances, p = 0.000200."
+    }
+  }
+}

@@ -1,0 +1,167 @@
+{
+ "schema_version": 1,
+ "target": "obregon1916_cabrera",
+ "title": "General Álvaro Obregón, War Ministry, to General José Cabrera, Toluca, August 1916: no ammunition in stock",
+ "documents": [
+  {
+   "id": "162 pp. 169-170",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/162, PDF pp. 169-170",
+   "date": "August 1916 (the day is hard to read, about the 27th)",
+   "year": 1916,
+   "country": "Mexico",
+   "route": "Mexico City -> Toluca",
+   "places": {
+    "from": "Mexico City",
+    "to": "Toluca"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Pencil letters over the first five numbers only (n o h a y).",
+    "partial": true
+   },
+   "length": {
+    "tokens": 59,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_162.pdf#page=169",
+    "image_quality": "fair",
+    "notes": "Copied by the contributor's agent; compared with the scan by an AI agent in the review: no difference. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-digit numbers for letters: four runs of the alphabet, each with a shift (y, w, y, w).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 38,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found by the contributor in the project, in Bernardo Montalvo’s index (Zenodo 10.5281/zenodo.25595075, version 4) or on the web. Printed editions were not searched.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Tarruck Wheeler directed the work and posted it; the model copied and read the sheets.",
+  "models": [
+   "Claude (Anthropic)"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference",
+    "manual reconstruction"
+   ],
+   "what": "Contributor: from the letters the army pencilled over a telegram of 15 September 1916 in the same file (PDF p. 223).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Contributor (not made again): a program that tries every shift found the same four rows from the August numbers alone; on the numbers shuffled four times it never gave Spanish (234 to 243 below zero, against 106).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Review by an AI agent: the key was run over the transcription by script, 9 of 11 cipher words come from it. All 59 numbers compared with the scan (PDF pp. 169-170): no difference; the pencil letters over the first five are there. PDF p. 223 was not read again in the review.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "from the letters the army pencilled over a telegram of 15 September 1916 in the same file (PDF p. 223).",
+  "key_file": "key.tsv",
+  "key_evidence": "The pencil letters n, o, h, a, y over the first five numbers of the August sheet agree with the key.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.8182,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "replay.json: 9 of 11 cipher words.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "new cipher with solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4760",
+    "note": "The telegram, the transcription, the key and the reading. With Claude (Anthropic); CC BY 4.0."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "162 pp. 169-170",
+    "label": "August 1916, Obregón to Cabrera, no. 2039",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## August 1916, Obregón to Cabrera, no. 2039",
+    "translation": "translation.md",
+    "summary": "Obregón has no ammunition to send against Genovevo de la O; he expects some from Sonora in three or four days.",
+    "cipher_words": 11,
+    "holes": 2,
+    "read_share": 0.8182,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4760 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Read in Spanish: clear and cipher together. 9 of 11 cipher words are given by the key. Compared with the scan by an AI agent. No person has checked it."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked."
+ }
+}

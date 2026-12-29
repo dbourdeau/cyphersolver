@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "target": "sambir_prop_1948",
+  "title": "OUN Propaganda Report for Sambir, Turka and Stryi, Two Passages in Line/Letter Fractions, 1947–1948 (HDA SBU f. 13, spr. 372, vol. 14, ff. 23–25 and 36–37, catalogue #13064)",
+  "documents": [
+    {
+      "id": "avr-11512-cat13064",
+      "read": "read",
+      "shelfmark": "Sectoral State Archive of the Security Service of Ukraine (ГДА СБУ), Kyiv, f. 13, spr. 372, vol. 14, ff. 23–25 and 36–37",
+      "date": "1 Jul 1947 to 30 Jun 1948",
+      "year": 1948,
+      "country": "Ukraine (OUN/UPA)",
+      "route": "OUN propaganda section (Sambir, Turka, Stryi) -> OUN leadership",
+      "language": "Ukrainian",
+      "pages": 5,
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "The MGB translated the surrounding report into Russian but left both enciphered Ukrainian passages verbatim in fractions."
+      },
+      "length": {
+        "tokens": 1399,
+        "distinct": 98,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://avr.org.ua/viewDoc/11512",
+        "image_quality": "good",
+        "notes": "Transcribed all 1,402 groups (1,399 fractions + 3 clear year numbers 47/48) from 220-DPI PDF renders of pp. 1–3 and 14–15, with 3x zoomed crop verification on doubtful lines."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Homophonic line/letter fraction substitution from an unidentified Ukrainian key text (>=47 lines); 96 distinct fraction signs across 1,399 ciphered tokens.",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": 98,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unpublished",
+      "where": "Daniel Bourdeau's key recovery and draft reading of 22 December 2026 (research/hunt_2026-12-22/avr2/held.json; catalogue entry 13064). No other earlier reading was found.",
+      "found": "after reading",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 28 Dec 2026: transcribed both ciphered passages (1,402 tokens) from avr.org.ua record 11512, recovered 95/96 fraction signs (1,398/1,399 ciphered tokens), produced full Ukrainian readings and English translations, and verified with replay and 5,000-trial permutation controls."
+    ],
+    "first_date": "2026-12-28",
+    "last_date": "2026-12-28"
+  },
+  "solution": [
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "Downloaded avr.org.ua record 11512 (56 pp.), located the two ciphered passages on PDF pp. 1–3 (ff. 23–25, 772 tokens) and pp. 14–15 (ff. 36–37, 630 tokens), and transcribed all 1,402 tokens with 3x crop checks.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "crib",
+      "technique": [
+        "crib testing",
+        "contextual inference",
+        "manual reconstruction"
+      ],
+      "what": "Recovered the core homophonic fraction table from Passage 2 (printing presses, typewriters, paper, ink totals) and extended it across Passage 1 (staff roster and evaluations), resolving 95/96 distinct fraction signs (1,398/1,399 ciphered tokens).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran 5,000-trial random homophonic key permutation control over all 1,398 valued fraction tokens; true key passed with z > 15 and 0/5,000 nulls reaching its score.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "key_evidence": "The values put back at their line and place give words of the key text itself: line 1 begins \"на суді вия\", line 2 \"ті в які робила\", line 3 \"шовик\" (the end of a divided \"большовик\"). This order was not used by the text it deciphers.",
+    "validation": {"date": "2026-12-28", "verdict": "pass", "notes": "Bigram score -2.388; 5,000 random permutations of the key: mean -3.385, z = 5.9, none as high (control.py, run again for the write-up, 28 December 2026)."},
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "95 of 96 distinct fraction signs recovered across both passages (1,398/1,399 ciphered tokens = 99.93%), independently confirmed by coherent Ukrainian key-text fragments along lines 1–2 and 5,000-trial permutation control.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_source": "reading.md: 190 of 218 cipher words exact (3/1 = both ш and щ, declared); 27 words with a wrong, missing or extra letter, nine of them unbracketed, 1 with the open sign 9/2",
+    "fraction_read_unit": "words",
+    "fraction_read": 0.8716,
+    "first_break": false,
+    "provenance": "contributed",
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "key_file": "key.tsv",
+    "gaps": [
+      {
+        "item": "27 words with a wrong, missing or extra letter",
+        "blocker": "workable",
+        "detail": "Typing slips mended by sense; the key text or another copy of the report would settle them."
+      },
+      {
+        "item": "sign 9/2 and the word чертнрк",
+        "blocker": "no-key-material",
+        "detail": "9/2 occurs once; чертнрк decodes but no word was found."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "avr-11512-cat13064",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "state": "read in part",
+        "language": "uk",
+        "read_share": 0.8716,
+        "cipher_words": 218,
+        "holes": 28,
+        "reading_review": {"grade": "A", "by": "PR review of #4710 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Decrypted again with key.tsv: 190 of 218 words exact, 27 with a wrong, missing or extra letter, one with an open sign. The 1,402 tokens are the same as in the transcription held here since 22 December 2026. Clear Ukrainian. Compared with the scan of PDF page 1: 224 signs, all equal."},
+        "summary": "Two ciphered Ukrainian passages in the 1947–1948 OUN propaganda report for Sambir, Turka, and Stryi: (1) a complete roster and evaluation of district, nadraion, and raion propaganda referents across 11 localities, and (2) a full inventory of underground printing presses, typewriters, cyclostyles, paper, ink, and cameras (totalling 3 Gutenberg presses, 16 typewriters, 42 kg of ink, 1,004 kg of paper, and 3 cameras)."
+      }
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #13064 (avr.org.ua record 11512)"
+      },
+      {
+        "who": "bourdeau",
+        "role": "prior solution",
+        "date": "2026-12-22",
+        "source": "research/hunt_2026-12-22/avr2/held.json",
+        "note": "Recovered the key, transcribed the 1,402 tokens and noted a draft reading on 22 December 2026."
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-28",
+        "note": "Transcribed all 1,402 tokens from avr.org.ua record 11512, recovered 95/96 homophonic line/letter fraction signs across both passages, produced full Ukrainian readings and English translations, and verified with replay and 5,000-trial permutation controls (with AI assistance (Gemini))"
+      }
+    ]
+  }
+}

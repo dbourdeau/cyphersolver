@@ -152,7 +152,8 @@
    "kind": "verification",
    "what": "Integration check (12 Nov 2026): image X-1.4.310.1.0001 (pencil copy) fetched from the CEHM viewer and compared line by line on the images with transcription_310.txt: all groups agree (number of letters compared not recorded). The typed copy (0002) was fetched and not re-compared letter by letter. Read share recounted strictly: 24 of 27 = 0.889, read in part confirmed.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-28", "kind": "verification", "what": "The Pereyra telegram of 28 July 1913 (targets/pereyra1913, PR #4675) is in the same key: 19 of 20 shared cipher letters have the same value. It writes mayor with RR for y, as Bryan here, and has S = x in Mexico and L = f in California. Two gaps closed; the strict count is unchanged.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -251,14 +252,9 @@
   ],
   "gaps": [
    {
-    "item": "Bryan: rr for y in the group xgrroz",
+    "item": "Washington and Wilson: vv for W",
     "blocker": "too-short",
-    "detail": "no other y in the telegram; the typed copy has the same letters, so it is the encoder's spelling. Marked as a repair."
-   },
-   {
-    "item": "key values s = x and l = f",
-    "blocker": "too-short",
-    "detail": "one word each (próximo, conferenciar)."
+    "detail": "a marked repair in the strict count; no other W here or in the Pereyra telegram in the same key. The typed copy has the same letters."
    }
   ]
  }

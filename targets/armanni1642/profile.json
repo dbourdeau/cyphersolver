@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "target": "armanni1642",
+  "title": "Vincenzo Armanni (Cologne), 5 October 1642: numerical cipher passages on English Catholic affairs (Archivio storico italiano, 4th ser., XV, p. 17, cat. 13087)",
+  "documents": [
+    {
+      "id": "asi-4s-v15-p17-cat13087",
+      "read": "read in part",
+      "shelfmark": "Archivio storico italiano, 4th series, Vol. XV (Florence, 1885), p. 17",
+      "date": "5 Oct 1642",
+      "year": 1642,
+      "country": "Papal States",
+      "route": "Cologne -> Gubbio",
+      "places": {
+        "from": "Cologne",
+        "to": "Gubbio"
+      },
+      "language": "Italian",
+      "pages": 1,
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "Printed bare by Mazzatinti in Archivio storico italiano, 4th ser., Vol. XV (1885), p. 17."
+      },
+      "length": {
+        "tokens": 84,
+        "distinct": 22,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://archive.org/details/ArchivioStoricoItaliano4s15",
+        "image_quality": "good",
+        "notes": "Verified visually against Internet Archive scan of ASI 4s XV leaf 30 (p. 17)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "nomenclator"
+    ],
+    "summary": "Two-row alphabetical numerical substitution (11-21 for a,c,d,e,g,i,t,u; 29-99 ending in 9 for l,m,n,o,p,r,s) with word separator 28, special sign X=a, and open two-digit nomenclator codes.",
+    "symbol_kind": "digits and symbols",
+    "digit_groups": {
+      "width": "2",
+      "separation": "spaces"
+    },
+    "distinct_symbols": 22,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true,
+      "max_per_vowel": 2,
+      "max_per_consonant": 1
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": 7,
+      "kinds": [
+        "common words",
+        "names",
+        "places"
+      ],
+      "unread_groups": 7
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "separator symbol"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unpublished",
+      "where": "Daniel Bourdeau's key recovery and draft reading of 23 December 2026 (research/hunt_2026-12-23/print_runs/held.json; catalogue entry 13087). No other earlier reading was found.",
+      "found": "after reading",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 28 Dec 2026"
+    ],
+    "first_date": "2026-12-28",
+    "last_date": "2026-12-28"
+  },
+  "solution": [
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "Verified all 84 cipher tokens in R01-R10 (plus standalone 70 and 55) visually against ASI 4s XV leaf 30 (p. 17).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis",
+        "crib testing"
+      ],
+      "what": "Identified 28 as word separator and recovered the two-row alphabetical table (11-21=a..u, 29-99=l..s, X=a), reading secretario, luogo, io, di [m]ano, mia, il padr[o]ne, il mio, te le mie, ne la ... si scriveva.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "10,000-trial random value-permutation control over the 16 alphabetical codes scored by Italian bigram log-likelihood (0/10,000 exceedances).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Recovered the alphabetical table (16 letter signs + word separator 28) directly from ASI 4s XV p. 17, decoding 73/84 tokens (86.9%) in R01-R10; 7 nomenclator codes and ASI 4s Vol. XII remain open.",
+    "key_evidence": "Two-row alphabetical structure (11-21=a..u, 29-99=l..s) independently confirmed across 10 separate runs on p. 17 with 0/10,000 control exceedances.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-28",
+      "verdict": "pass",
+      "notes": "10,000-trial permutation control in control.py passes with 0/10,000 exceedances (p < 0.0001); docs/_replay.py --check passes with 0.0% unmarked differences."
+    },
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #13087"
+      },
+      {
+        "who": "bourdeau",
+        "role": "prior solution",
+        "date": "2026-12-23",
+        "source": "research/hunt_2026-12-23/print_runs/held.json",
+        "note": "Recovered the key and noted a draft reading on 23 December 2026."
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-28",
+        "note": "Visual transcription of ASI 4s XV p. 17, ciphertext-only recovery of alphabetical key and separator 28, replay, and 10,000-trial control (with AI assistance (Gemini))"
+      }
+    ],
+    "codes_open": {
+      "open": 7,
+      "total": 7,
+      "tokens_open": 13
+    },
+    "fraction_read": 0.6071,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "docs/_replay.py over reading.md: 17 cipher words exact, 2 with a corrected letter, 9 open codes = 17 of 28. By signs, 73 of 84 tokens of R01-R10 are valued.",
+    "key_file": [
+      "key.tsv"
+    ],
+    "texts": [
+      {
+        "doc": "asi-4s-v15-p17-cat13087",
+        "label": "Vincenzo Armanni, Cologne, 5 October 1642 (ASI 4th ser., XV, p. 17)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Italian",
+        "state": "read in part",
+        "read_share": 0.6071,
+        "cipher_words": 28,
+        "holes": 11,
+        "reading_review": {"grade": "B", "by": "PR review of #4712 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Decrypted again with key.tsv and compared with p. 17 of the print: all numbers equal. The frame is clear Italian and 17 words read, but the open codes hide the main nouns of the first sentence."},
+        "summary": "Armanni reports that something written, found in the house of a Catholic, said that someone would have left the secretary in his place; that there was a great search near St. Martin's; and that he himself got out of their hands. The names and several nouns are open codes."
+      }
+    ]
+  }
+}

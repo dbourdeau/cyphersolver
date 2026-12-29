@@ -1,0 +1,240 @@
+{
+ "schema_version": 1,
+ "target": "murguia1917_gonzalez",
+ "title": "General Francisco Murguía, Chihuahua, to General Francisco González, Valle de Allende, telegrams nos. 516 and 517, 21 December 1917",
+ "documents": [
+  {
+   "id": "t516",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/76, tomo V, PDF p. 255",
+   "date": "21 December 1917",
+   "year": 1917,
+   "country": "Mexico",
+   "route": "Chihuahua -> Valle de Allende, Chihuahua",
+   "places": {
+    "from": "Chihuahua",
+    "to": "Valle de Allende, Chihuahua"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 100,
+    "distinct": 38,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_76_5.pdf#page=255",
+    "image_quality": "good",
+    "notes": "Typed telegram No. 516, 100 tokens across 5 runs."
+   }
+  },
+  {
+   "id": "t517",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/76, tomo V, PDF p. 253",
+   "date": "21 December 1917",
+   "year": 1917,
+   "country": "Mexico",
+   "route": "Chihuahua -> Valle de Allende, Chihuahua",
+   "places": {
+    "from": "Chihuahua",
+    "to": "Valle de Allende, Chihuahua"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 112,
+    "distinct": 47,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_76_5.pdf#page=253",
+    "image_quality": "good",
+    "notes": "Typed telegram No. 517, 112 tokens across 6 runs."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Four consecutive 26-letter shifted alphabets: 01-26 (05=a), 27-52 (38=a), 53-78 (75=a), 79-99 (94=a).",
+  "symbol_kind": "digits",
+  "word_division": "none",
+  "distinct_symbols": 54,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau, 27 December 2026 (research/sweep_2026-12-27_ahsedena_4815/candidates.json; catalogue entry 13006): recovered the key from the ciphertext and noted a draft reading. No printed reading is known; Roberto Narváez's book of 2019 and article of 2025 were not checked.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Automated cryptanalysis and visual transcription from Memórica PDF scans.",
+  "tools": [
+   "Python 4-band shift solver",
+   "Python bigram control script"
+  ],
+  "models": [
+   "Gemini"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis",
+    "crib testing"
+   ],
+   "what": "Recovered all four consecutive band shifts (A=05, 38, 75, 94) across both telegrams (209/212 tokens exact).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "2,000 shuffled-key trials in control.py; real key strongly separates from null (p <= 0.0005).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Four-band shifted-alphabet recovery from ciphertext.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9302,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "pass",
+   "notes": "Passed docs/_replay.py --check (98.6% unit exact, 0% unmarked), docs/_check_profile.py, and control.py."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry #13006.",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "note": "Transcription, 4-band key recovery, replay, control, reading, and translation.",
+    "date": "2026-12-28"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-27",
+    "source": "research/sweep_2026-12-27_ahsedena_4815/candidates.json",
+    "note": "Recovered the key from the ciphertext and noted a draft reading."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "t516",
+    "label": "Telegram no. 516, PDF p. 255",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.913,
+    "cipher_words": 23,
+    "holes": 2,
+    "cipher_markup": "⟦⟧",
+    "summary": "Murguía coordinates Colonels Cano and Ceniceros, Gen. Francisco González, and Gen. Pablo González in the drive toward Balsequillo, Torreón de Cañas, and northern Durango.",
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4662 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "All 212 numbers on PDF pp. 253 and 255 were compared: no difference. 21 of 23 words follow from the key. Read by the rule for short texts (at most 2 holes). The files hold all the telegrams of the folder; the counts are for this one."
+    }
+   },
+   {
+    "doc": "t517",
+    "label": "Telegram no. 517, PDF p. 253",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.95,
+    "cipher_words": 20,
+    "holes": 1,
+    "cipher_markup": "⟦⟧",
+    "summary": "Murguía coordinates Colonels Cano and Ceniceros, Gen. Francisco González, and Gen. Pablo González in the drive toward Balsequillo, Torreón de Cañas, and northern Durango.",
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4662 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "All 212 numbers on PDF pp. 253 and 255 were compared: no difference. 19 of 20 words follow from the key. Read by the rule for short texts (at most 2 holes). The files hold all the telegrams of the folder; the counts are for this one."
+    }
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository; linked to Memórica México scans.",
+  "fraction_read_source": "40 of 43 cipher words follow from key.tsv and the transcription; a word with a corrected or supplied letter counts as a hole.",
+  "first_break": false,
+  "gaps": []
+ }
+}

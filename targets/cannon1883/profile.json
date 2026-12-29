@@ -1,0 +1,183 @@
+{
+ "schema_version": 1,
+ "target": "cannon1883",
+ "title": "George Q. Cannon to John Taylor, 10 November 1883 (catalogue 13061)",
+ "documents": [
+  {
+   "id": "13061",
+   "read": "read",
+   "shelfmark": "Church History Library, Salt Lake City, CR 1 180, box 23, folder 18",
+   "date": "10 November 1883",
+   "year": 1883,
+   "country": "United States",
+   "route": "New York -> Salt Lake City",
+   "places": {
+    "from": "New York",
+    "to": "Salt Lake City"
+   },
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 81,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catalog.churchofjesuschrist.org/assets/477ec55f-7caf-43f2-a059-7b3c9edd0112/0/0?lang=eng",
+    "image_quality": "good",
+    "notes": "Copied by the contributor. The scan was not compared in the review: the terms of use of the library’s site do not allow automatic access."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Vigenère with the key word FIFTEEN, which runs on over the clear words without a break.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 23,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "none"
+ },
+ "conditions": {
+  "first_date": "2026-12-21",
+  "last_date": "2026-12-28",
+  "prior_solution": {
+   "exists": "no",
+   "where": "No decipherment on the sheet (contributor). Cannon’s journal, read online by the contributor, does not print the telegram.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Contributors sent the work (issue #4776); no person is recorded as having checked the reading.",
+  "models": [
+   "Claude (Anthropic)",
+   "Google Gemini"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-21",
+   "kind": "solver",
+   "what": "This project’s search of 21 December 2026 found the key word FIFTEEN and drafted the opening (research/hunt_2026-12-21/north_america/held.json).",
+   "result": "partial",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Contributor: the whole telegram, 81 cipher letters, with the clear words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "reading",
+   "what": "Contributor: the full text. The last word is ORVYLE on the sheet after FAV: two wrong letters in “favorable”.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Review: own decryption of the posted letters with FIFTEEN; 15 of 16 cipher words come out exactly. The project’s draft of 21 December agrees where it reads.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key word found by a search on this ciphertext on 21 December 2026.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "mixed",
+  "key_file": "key.tsv",
+  "fraction_read": 0.9375,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py: 15 of 16 cipher words.",
+  "gaps": [
+   {
+    "item": "favor[ab]le",
+    "blocker": "open-codes",
+    "detail": "two letters wrong on the received sheet (a for F, G for J); the word is not in doubt"
+   }
+  ],
+  "credits": [
+   {
+    "who": "johansson",
+    "role": "solution",
+    "date": "2026-12-28",
+    "note": "Full transcription and text, with Google Gemini; MIT licence.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4776"
+   },
+   {
+    "who": "johansson",
+    "role": "transcription",
+    "date": "2026-12-28",
+    "note": "Copy of the telegram.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4776"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-21",
+    "note": "Found the telegram and the key word (research/hunt_2026-12-21/north_america/held.json)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "13061",
+    "label": "George Q. Cannon to John Taylor, 10 November 1883",
+    "state": "read",
+    "language": "en",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "cipher_markup": "«»",
+    "cipher_words": 16,
+    "holes": 1,
+    "read_share": 0.9375,
+    "summary": "Cannon reports that Thurman is considering a matter, that he has written to him what the duties would be, and that the signs are rather good. The contributor takes this to be the former senator Allen G. Thurman, whom Cannon’s journal names on these days.",
+    "note": "15 of 16 cipher words come straight from the key. Read by the floor for short texts (1 hole in 16 cipher words).",
+    "reading_review": {
+     "grade": "A",
+     "by": "Issue review of #4776 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "One plain English message; the clear words and the deciphered words make the same sentences. The scan was not compared in the review: the terms of use of the library’s site do not allow automatic access. No person has checked it."
+    },
+    "floor_used": true
+   }
+  ]
+ }
+}

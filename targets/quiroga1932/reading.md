@@ -1,0 +1,7 @@
+# Reading: Gen. Pablo Quiroga to Gen. Plutarco Elías Calles, No. 91, 23 April 1932 (UNM 8383, pp. 106-107)
+
+Cipher passages are enclosed in `⟦ ⟧`; minor single-digit slips and the non-reset continuation R27 (`23 03` = `[en]` continuing R26's phase) are bracketed.
+
+> Núm. 91. Sría. Guerra, México D.F., 23 abr. 1932. Gral. Div. P. Elías Calles, Srio. Guerra y Marina, El Mante.
+>
+> 2350 S.C.P. del General Div. Eulogio Ortiz. Hónrome transcribir usted para su superior conocimiento mensaje 1725 de Jefe Operaciones Veracruz, recibido hoy: "Hónrome comunicar a usted esta Jefatura ordenó ⟦[se] formara⟧ — ⟦consejo guerra⟧ — ⟦s[u]marísimo⟧ a los treinta y ocho ⟦prisioneros⟧ que hicieronse ⟦a rebeldes,⟧ según me permití informar esa Superioridad en mensaje número 1700 de 21 actual, y dicho ⟦consejo co[nd]enó⟧ — ⟦a sufrir⟧ — ⟦la pena⟧ — ⟦de muerte⟧ a los principales instigadores y que a la vez eran ⟦jefes de⟧ — ⟦gav[i]lla,⟧ y cuyos nombres son: ⟦Eleuterio Álvarez,⟧ — ⟦Romual[d]o Delín⟧ — ⟦y Luis⟧ — ⟦González⟧ de Icaxtla; ⟦Paco Merino⟧ — ⟦y José⟧ — ⟦M[a]ría Peralta⟧ de Tetelán; ⟦Rafael Tontle⟧ — ⟦y Antonio⟧ — ⟦Tecam⟧ de Tepatlaxco; ⟦Rufino González⟧ de Octitlán; ⟦Federico Ortiz⟧ de Coscomatepec, quienes ⟦fueron ejecutados⟧ — ⟦en los⟧ — ⟦lugares⟧ — ⟦[en]⟧ — ⟦que se⟧ — ⟦levantaron en⟧ — ⟦a[r]mas; resto prisioneros⟧ — ⟦fueron consignados⟧ autoridades judiciales competentes para los fines correspondientes". Respette. Gral. de Brig. Sub Srio. Pablo Quiroga.

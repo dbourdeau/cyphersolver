@@ -1,0 +1,162 @@
+{
+ "schema_version": 1,
+ "target": "berlanga1920",
+ "title": "Col. F. Berlanga, Teziutlán, to the undersecretary of War, 1 April 1920",
+ "documents": [
+  {
+   "id": "226 p. 8",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/226, PDF p. 8",
+   "date": "1 April 1920 (the year from the file)",
+   "year": 1920,
+   "country": "Mexico",
+   "route": "Teziutlán -> Mexico City",
+   "places": {
+    "from": "Teziutlán",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 33,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_226.pdf#page=8",
+    "image_quality": "good",
+    "notes": "Copied by the contributor's agent; compared with the scan by an AI agent in the review: no difference. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-digit numbers for letters: two runs of the alphabet, the second shifted (a, s).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found by the contributor in the project, in Bernardo Montalvo’s index (Zenodo 10.5281/zenodo.25595075, version 4) or on the web. Printed editions were not searched.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Tarruck Wheeler directed the work and posted it; the model copied and read the sheets.",
+  "models": [
+   "Claude (Anthropic)"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis",
+    "language-model scoring"
+   ],
+   "what": "Contributor: a program tried every shift of a wheel with rows of 25 or 26 numbers, scored on Spanish six-letter sequences.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Contributor (not made again): on the 33 numbers shuffled sixteen times the best score was 124 below zero and never Spanish, against 98 for the real order.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Review by an AI agent: the key was run over the transcription by script, 5 of 5 cipher words come from it. All 33 numbers compared with the scan: no difference.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "a program tried every shift of a wheel with rows of 25 or 26 numbers, scored on Spanish six-letter sequences.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "replay.json: 5 of 5 cipher words.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "new cipher with solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4762",
+    "note": "The telegram, the transcription, the key and the reading. With Claude (Anthropic); CC BY 4.0."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "226 p. 8",
+    "label": "1 April 1920, Berlanga to the undersecretary of War, no. 244",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 1 April 1920, Berlanga to the undersecretary of War, no. 244",
+    "translation": "translation.md",
+    "summary": "Captain Emilio Flores goes out with 50 men against an enemy band near Cuaxocota.",
+    "cipher_words": 5,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4762 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Read in Spanish: clear and cipher together. 5 of 5 cipher words are given by the key. Compared with the scan by an AI agent. No person has checked it."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked."
+ }
+}

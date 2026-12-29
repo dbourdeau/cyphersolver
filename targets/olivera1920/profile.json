@@ -1,0 +1,256 @@
+{
+ "schema_version": 1,
+ "target": "olivera1920",
+ "title": "Capt. Alfonso Olivera, Acapulco, to General Fortunato Maycotte, two telegrams on the seizure of the radio station, 18 April 1920",
+ "documents": [
+  {
+   "id": "t12",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/134, PDF p. 56-57",
+   "date": "18 April 1920",
+   "year": 1920,
+   "country": "Mexico",
+   "route": "Acapulco, Guerrero -> Ciudad Bravos (Chilpancingo), Guerrero",
+   "places": {
+    "from": "Acapulco, Guerrero",
+    "to": "Ciudad Bravos (Chilpancingo), Guerrero"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 125,
+    "distinct": 20,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_134.pdf#page=56",
+    "image_quality": "fair",
+    "notes": "Handwritten received telegram No. 12, 125 tokens across 8 runs."
+   }
+  },
+  {
+   "id": "t79",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/134, PDF p. 59-60",
+   "date": "18 April 1920",
+   "year": 1920,
+   "country": "Mexico",
+   "route": "Acapulco, Guerrero -> Ciudad Bravos (Chilpancingo), Guerrero",
+   "places": {
+    "from": "Acapulco, Guerrero",
+    "to": "Ciudad Bravos (Chilpancingo), Guerrero"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 116,
+    "distinct": 20,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_134.pdf#page=59",
+    "image_quality": "fair",
+    "notes": "Handwritten received telegram No. 79, 116 tokens across 11 runs."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-digit substitution using 23 distinct codes for 18 Spanish letters (mostly 1-to-1, with pairs for a, b, e, r).",
+  "symbol_kind": "digits",
+  "word_division": "none",
+  "distinct_symbols": 23,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau, 27 December 2026 (research/sweep_2026-12-27_ahsedena_4815/candidates.json; catalogue entry 13014): recovered the key from the ciphertext and noted a draft reading. No printed reading is known; Roberto Narváez's book of 2019 and article of 2025 were not checked.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Automated cryptanalysis and visual transcription from Memórica PDF scans.",
+  "tools": [
+   "Crib propagation",
+   "Python bigram control script"
+  ],
+  "models": [
+   "Gemini"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "crib testing",
+    "repeat/pattern analysis"
+   ],
+   "what": "Recovered all 23 code mappings from interspersed Spanish cribs ('no me ha sido [posible encontrar]', 'tan pronto como lo [aprenda]') across both telegrams.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "2,000 shuffled-key trials in control.py; real key strongly separates from null (p <= 0.0005).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Crib-propagated substitution recovery across both telegrams.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.7941,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "pass",
+   "notes": "Passed docs/_replay.py --check (98.8% unit exact, 0% unmarked), docs/_check_profile.py, and control.py."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry #13014.",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "note": "Transcription, key recovery, replay, control, reading, and translation.",
+    "date": "2026-12-28"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-27",
+    "source": "research/sweep_2026-12-27_ahsedena_4815/candidates.json",
+    "note": "Recovered the key from the ciphertext and noted a draft reading."
+   },
+   {
+    "who": "montalvo",
+    "role": "pointer",
+    "date": "2026-12-23",
+    "source": "https://doi.org/10.5281/zenodo.25595075",
+    "note": "First listed the telegram as unsolved (catalogue entry #13014)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "t12",
+    "label": "Telegram no. 12, PDF pp. 56-57",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.7895,
+    "cipher_words": 19,
+    "holes": 4,
+    "cipher_markup": "⟦⟧",
+    "summary": "Capt. Olivera reports seizing the Acapulco wireless station under Rafael Escobar, arresting its chief, and hunting the wireless inspector.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4674 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "All numbers on PDF pp. 56-57 and 59-60 were compared: three differences, all in no. 79 and corrected here. In *cond[u]ciendo* the sheet has 75, not 42; 75 is not in the key. In *inalámbricas* the sheet has 49 89 17 49 93 where the first transcription had 49 17 89 93. 15 of 19 words follow from the key. The files hold all the telegrams of the folder; the counts are for this one."
+    }
+   },
+   {
+    "doc": "t79",
+    "label": "Telegram no. 79, PDF pp. 59-60",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.8,
+    "cipher_words": 15,
+    "holes": 3,
+    "cipher_markup": "⟦⟧",
+    "summary": "Capt. Olivera reports seizing the Acapulco wireless station under Rafael Escobar, arresting its chief, and hunting the wireless inspector.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4674 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "All numbers on PDF pp. 56-57 and 59-60 were compared: three differences, all in no. 79 and corrected here. In *cond[u]ciendo* the sheet has 75, not 42; 75 is not in the key. In *inalámbricas* the sheet has 49 89 17 49 93 where the first transcription had 49 17 89 93. 12 of 15 words follow from the key. The files hold all the telegrams of the folder; the counts are for this one."
+    }
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository; linked to Memórica México scans.",
+  "fraction_read_source": "27 of 34 cipher words follow from key.tsv and the transcription; a word with a corrected or supplied letter counts as a hole.",
+  "first_break": false,
+  "gaps": [
+   {
+    "item": "[s]e, ah[o]rita, inalám[b]ricas, [aprehenda] (no. 12)",
+    "blocker": "no-key-material",
+    "detail": "a letter left out or wrong; the figures on the sheet are clear and do not give the word"
+   },
+   {
+    "item": "cond[u]ciendo, estac[i]ones, in[a]lámbrica[s] (no. 79)",
+    "blocker": "no-key-material",
+    "detail": "a letter left out or wrong; 75 stands for u once and is in no other word"
+   }
+  ]
+ }
+}

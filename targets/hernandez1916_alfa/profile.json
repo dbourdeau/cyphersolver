@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "target": "hernandez1916_alfa",
+  "title": "E. Hernández, Mexico City, to the chief of staff of the Army Corps of the East, Cuernavaca, telegram no. 617 in \"Alfa\", 12 November 1916",
+  "documents": [
+    {
+      "id": "ahsedena-481-5-162-p048",
+      "read": "read",
+      "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.5/162, PDF p. 48",
+      "date": "12 November 1916",
+      "year": 1916,
+      "country": "Mexico",
+      "route": "Mexico City -> Cuernavaca",
+      "places": {
+        "from": "Mexico City",
+        "to": "Cuernavaca"
+      },
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Typed received telegram (no. 617, 1 sheet) with hyphen-separated two-digit numbers interleaved with clear Spanish; no contemporary decipherment."
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Memórica México (AHSEDENA exp. XI/481.5/162, PDF p. 48)",
+        "image_quality": "good"
+      },
+      "length": {
+        "tokens": 152,
+        "unit": "code groups",
+        "measured": true,
+        "file": "ciphertext.txt"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "Structured 10-column two-digit homophonic grid (twin rows 3x/7x for a-j, 4x/9x for l-t, 1x/6x for u-x, column order 1,0,9,2,8,7,6,5,4,3) plus word codes (08/28=y, 22=que, 13=por[tentative]), named 'Alfa', interleaved with clear Spanish",
+    "symbol_kind": "digits",
+    "distinct_symbols": 40,
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": false
+    },
+    "diacritics": {
+      "used": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Not in DECODE, Cryptiana, Lasry WWI Cipher Repository, or Bernardo Montalvo's AHSEDENA index; catalogue #13010.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "first_date": "2026-12-28",
+    "last_date": "2026-12-28",
+    "human_role": "Target selection and quality standards; AI agent visually transcribed the scan, recovered the 10-column homophonic grid and word codes, and ran statistical and mechanical replay controls.",
+    "models": [
+      "Gemini (Antigravity)"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "Visually transcribed all 13 cipher runs (152 two-digit numbers, 40 distinct; excluding clear telegram number '32.-') from Memórica scan of exp. XI/481.5/162, PDF p. 48.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "solver",
+      "technique": [
+        "crib testing",
+        "key-structure hypothesis"
+      ],
+      "what": "Recovered all 40/40 distinct codes (152/152 tokens = 100%; 39 confirmed via the twin-row 10-column grid plus 1 tentative singleton preposition 13=por).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "control",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "5,000-trial length-preserving permutation null control (control.py) on es-modern 4-gram LM: real = -1.522553 vs null mean = -4.883682 (sd = 0.426408, z = +7.88, 0/5000 exceedances, p = 0.000200).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Mechanical replay (docs/_replay.py) reproduces all 13 runs with 0.0% unmarked differences.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "verification",
+      "what": "Review by an AI agent for the maintainers: the key was run over the transcription by a separate script. All 152 numbers compared with the scan (PDF p. 48): no difference.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "All 40/40 distinct codes (152/152 tokens = 100%) recovered via the twin-row 10-column grid structure (39 confirmed) and clear-Spanish context (1 tentative singleton preposition 13=por).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.9643,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "27 of 28 cipher words. The code 13 (once) is read by sense.",
+    "first_break": true,
+    "verification": [
+      "statistical test",
+      "key confirms"
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogue entry #13010.",
+        "date": "2026-12-27"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-28",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): transcription from AHSEDENA Memórica scan (exp. XI/481.5/162 p. 48), 'Alfa' grid+word-code key recovery, reading, translation, control.py, and replay."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "ahsedena-481-5-162-p048",
+        "label": "12 Nov 1916, Col. E. Hernández to Chief of Staff, Army Corps of the East (exp. XI/481.5/162, p. 48)",
+        "transcription": "ciphertext.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "es",
+        "state": "read",
+        "cipher_words": 28,
+        "holes": 1,
+        "summary": "Col. E. Hernández relays a telegram from Col. León Martínez in Atlixco reporting that troops are without pay and requesting a Mexican Railway boxcar to Puebla because express freight on sacks of cash is excessive; Hernández replies that the paymaster has not reported to headquarters and asks that he present himself.",
+        "read_share": 0.9643,
+        "floor_used": true,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #4718 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-28",
+          "note": "Read in Spanish: clear and cipher together. 27 of 28 cipher words are sure; the single code 13 is read \"por\" by sense. Compared with the scan by an AI agent. No person has checked the reading or the images."
+        }
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "provenance": "contributed",
+    "fraction_read_unit": "words",
+    "validation": {
+      "date": "2026-12-28",
+      "model": "Spanish 4-gram LM (es-modern)",
+      "file": "decryption.txt",
+      "tokens": 152,
+      "types": 40,
+      "tokens_per_type": 3.8,
+      "score": -1.522553,
+      "nulls": {
+        "shuffled_40_codes_length_preserving": {
+          "n": 5000,
+          "mean": -4.883682,
+          "sd": 0.426408,
+          "max": -3.398397,
+          "z": 7.88,
+          "p": 0.0002
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000-trial length-preserving random permutation of the 40 mapped codes in key.tsv (control.py): z = +7.88, 0/5000 exceedances, p = 0.000200."
+    }
+  }
+}

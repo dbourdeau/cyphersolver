@@ -19,18 +19,24 @@ every line cut into tokens by `tokens.py` (sheets in `tok/`, one PNG per token i
 for the deciphered siblings f. 138, ff. 168v, 170–171 and 322, and values assigned by aligning those against
 their clears (f. 140, f. 172, f. 324). Transcription: [transcription_f128.txt](transcription_f128.txt).
 
-> ¶ las dichas [vo]s no le las mostraron, que le ponen sospecha que desea aver algo que r-e-f-i-e-r-a de lo suso
-> [ruc] [hay] no / **me parece que concuerda mucho con lo primero y postrero que el dicho obispo dize al maestro de
+> ¶ las dichas [vo]s no me las mostraron, que me ponen sospecha que desea aver algo que r-e-f-i-e-r-a de lo
+> susodicho, porque no / **me parece que concuerda mucho con lo primero y postrero que el dicho obispo dize al maestro de
 > postas** / hablé en la ora a Su Santidad a **pedirle que haya provisión** de [pa]-r-a los casos de suyços,
 > persuadiéndole los m-re que r-ido los que no m-r-e-van / **pues tiene color para ello, aviendo començado** la
 > plática de la paz y tregua r-[…] **entender lo que mas podré. Al visorrey escrivo en el mismo punto.**
 
-Sense: Felice will not show Sessa the bishop's own letters, since they make him suspect that Sessa wants to get
-something out of them for himself; Sessa nonetheless finds the report consistent with what the bishop writes to
-the postmaster (Gabriel de Tassis: his Italian letter of 6 April, *tutti Elvetij son in arme … expedisca volando a
+Sense (corrected 28 Dec 2026, issue #4780, Tarruck Wheeler): Felice did not show Sessa the bishop's own letters. That
+makes Sessa suspect that something was kept from him, because the report does not seem to him to agree much with what
+the bishop writes to the postmaster (Gabriel de Tassis: his Italian letter of 6 April, *tutti Elvetij son in arme … expedisca volando a
 Milano et Roma*, is bound as f. 131); he went at once to the Pope to ask for a provision of money for the Swiss
 business, persuading him that he has the colour (pretext) for it, having opened the peace-and-truce negotiation.
 This is the news Bergenroth abstracts from the 22 April letter (CSP 643).
+
+Correction of 28 Dec 2026 (issue #4780, Tarruck Wheeler): `le` = *me* (pass 16) and `hay` = *porque* (Brice Dudout, from
+the period decipherment BNE MSS/20214/52-1; KS4) are now applied to this sentence, and the *no* before the clear text
+belongs to it: *porque no / me parece que concuerda mucho*. Before, the page had *aunque no* and the opposite sense.
+Proposed by Tarruck Wheeler and not settled: `vo` = *carta* (key of perez1526, after Kolosova 2017), *deue* for *desea*, *difiera*
+for *refiera*; the scan of f. 128r would have to show the signs. The scan was not opened for this correction.
 
 Pass 10 (the January 1525 letter R9897, same cipher, verbose clear on ff. 14v–15; fetched with the saved DECODE
 cookie) attested `rad` = *dicha*, `boy`/`bez` = *-ido*, `Є` = *h*, `kel` = `kef` (*los*), and `lif 3` = *quiere*
@@ -47,7 +53,7 @@ Pass 13 (the 24 July 1524 letter R9893, cipher f. 483 with its clear on f. 485) 
 
 Pass 14 matched templates of the unread tokens against every downloaded page (`tmatch.py`). The September 1523
 letter R9834, whose cipher faces its clear on f. 38, gives `z y` = *-on* (*dilataron*, *concedieron*), so the first
-sentence reads *las dichas [vo]s no le las mostraron*. `ruc` and `hay` occur only in the 14 April 1524 letter R9873,
+sentence reads *las dichas [vo]s no le las mostraron*. `ruc` and `hay` occur, besides f. 128r, only in the 14 April 1524 letter R9873,
 which has no decipherment; `vo` and `per` match nowhere. Those four are the residue.
 
 The seven 1523 Sessa letters DECODE marks "Decrypted" (R9676, R9691, R9693, R9781, R9834, R9836, R9841; about 50

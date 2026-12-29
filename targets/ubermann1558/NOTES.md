@@ -1,13 +1,13 @@
 # Barber surgeons' sign cipher in three Heidelberg recipe books, about 1553 to 1563
 
-Status: read. 281 of 284 enciphered words are sure (98.9%); with five more groups that are not read, 281 of 289 (97.2%).
+Status: read. 282 of 286 enciphered words are sure (98.6%); with five more groups that are not read, 282 of 291 (96.9%).
 Key state: recovered.
 Method: key recovered based on adjacent plaintext.
 Not in the catalogue before; sent as a new cipher with its solution by Tarruck Wheeler with Claude Opus 5.6 (issue #3592, 24 Dec 2026, 18:12 UTC).
 
 Heidelberg, Universitätsbibliothek:
 
-- [Cod. Pal. germ. 541](https://digi.ub.uni-heidelberg.de/diglit/cpg541), ff. 48r, 50r and 56ar, about 1560; perhaps the hand of Heinrich Ruofelman
+- [Cod. Pal. germ. 541](https://digi.ub.uni-heidelberg.de/diglit/cpg541), ff. 48r, 50r, 54r and 56ar, about 1560; perhaps the hand of Heinrich Ruofelman
 - [Cod. Pal. germ. 556](https://digi.ub.uni-heidelberg.de/diglit/cpg556), part II, 16 pages between ff. 62r and 101r, recipes dated 1553 to 1560; owned by David Übermann in 1563
 - [Cod. Pal. germ. 755](https://digi.ub.uni-heidelberg.de/diglit/cpg755), ff. 1r to 21v, David Übermann's "Artzney biechlin", Amberg 1558
 
@@ -27,9 +27,18 @@ An old hand wrote two hidden words of 541 f. 50r in clear on f. 49v, *peterolliu
 
 ## Count and checks
 
-`python count.py`: 541 80 words; 556 75 words; 755 129 words, 3 unsure (ALOT, ROTEVN, STR). Six single letters (initials, N N) are left out. With the unread groups as holes: 541 80 of 82, 556 75 of 76, 755 126 of 131.
+`python count.py`: 541 82 words, 1 unsure (GNOTREICH); 556 75 words; 755 129 words, 3 unsure (ALOT, ROTEVN, STR). Six single letters (initials, N N) are left out. With the unread groups as holes: 541 81 of 84, 556 75 of 76, 755 126 of 131.
 
 What could have failed: the same recipes stand in two or three places, and what is hidden in one is clear in another. *Alaun* is hidden in 556 f. 62r and clear in 755 f. 7r; *seifen* is hidden in 556 and clear in 755 f. 8r; the heading *Zelta pflaster* is clear in 556 f. 101r and in the grid in 755 f. 21r. The review saw these pairs in the transcription.
+
+A fourth book, [Cod. Pal. germ. 616](https://digi.ub.uni-heidelberg.de/diglit/cpg616), has no cipher but clear copies of four of the recipes. Tarruck Wheeler found them after the key was made (issue #3592, 28 Dec 2026; not compared with the scans by us):
+
+| 616, in clear | the same recipe, in cipher |
+|---|---|
+| f. 50r: Peterolium, Magnet stain 3 q | 541 f. 50r: PETEROLIVM, MANGNET STEIN 3 q |
+| f. 52v: 2 lot arsenicum, saiff | 556 f. 62v: ij lot ARSENICVM, SEIFEN |
+| f. 53r: wax 1/2 lib, 4 lot weyrach, 4 lot aier öl | 556 f. 71v: WAX 1/2 lb, 4 lot WIRACH, 4 lot AIER EL |
+| f. 54v: 4 lot senet bletter, 2 lot zimat, 3 lot zucker | 755 f. 19v: iiij LOT SENET BLETER, ij LOT ZIMAT, iij lot ZVCKER |
 
 The transcription has letters, not separate stand-ins for the signs, so the key cannot be replayed by machine. We did not compare the signs with the scans: the library's site showed a bot check.
 
@@ -40,6 +49,7 @@ As reported by the contributor: the Heidelberg catalogues (Kalning, Miller, Zimm
 ## Transcription doubts
 
 - 755 f. 5r, ALOT or ALAT waßer - read: both, perhaps alum water; checked: image, decode (contributor); the sense stays open
+- 541 f. 54r, GNOTREICH - read: gnotreich, for gnadreich (well favoured); checked: image (contributor), decode; by shape signs 3 and 4 look more like T and O, the last sign touches the torn edge. The Latin of a similar charm (Cod. Pal. germ. 212, f. 46r) has "graciosum"
 - 755 f. 19r, ROTEVN and STR - read: rotten (red chard), and the start of a surname; checked: image (contributor), decode
 - 556 f. 80r, DERT HOLTZ, and 755 f. 1r, MVNIA - read: as written; checked: image, decode (contributor); the sense is not sure
 - the signs for o and t, and for i and u, look alike - read: as given; checked: image (contributor), decode
@@ -61,7 +71,7 @@ As reported by the contributor: the Heidelberg catalogues (Kalning, Miller, Zimm
 
 ## Escalation
 
-- [x] siblings: the three books read each other; Cod. Pal. germ. 616, another book of Übermann's, was not searched for cipher
+- [x] siblings: the three books read each other; Cod. Pal. germ. 616, another book of Übermann's, was paged through by the contributor (28 Dec 2026): no cipher, four parallel recipes in clear; no cipher seen in 556 ff. 1r-61v and Cod. Pal. germ. 609 either
 - [x] clear-pages: f. 49v and the parallel recipes
 - [x] known-keys: not needed
 - [x] print: the two Heidelberg catalogues

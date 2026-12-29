@@ -1,0 +1,206 @@
+{
+ "schema_version": 1,
+ "target": "escobar1929no287",
+ "title": "General J. G. Escobar, Torreón, to General F. R. Manzo, Guaymas, no. 287, in key word LUCI, 15 March 1929 (FAPECFT MX CM_CFCE_0020_2345, p. 27)",
+ "documents": [
+  {
+   "id": "MX_CM_CFCE_0020_2345_p27",
+   "read": "read",
+   "shelfmark": "El Colegio de México / FAPECFT, Archivo Plutarco Elías Calles, MX CM_CFCE_0020_2345, p. 27",
+   "date": "15 March 1929",
+   "year": 1929,
+   "country": "Mexico",
+   "route": "Torreón -> Guaymas",
+   "places": {
+    "from": "Torreón",
+    "to": "Guaymas"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 65,
+    "distinct": 22,
+    "unit": "symbols",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://repositorio.colmex.mx/concern/archival_documents/0r9677440",
+    "image_quality": "good",
+    "notes": "Transcribed directly from Colmex PDF p. 27 (certified El Paso consular copy)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "War Ministry 27-letter reversed Beaufort number table (01-27 over A-Z with Ñ), keyword LUCI (period 4) resetting at each cipher run.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 27,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau, 23 December 2026 (research/hunt_2026-12-23/mexico/held.json; catalogue entry 13053): found the key word and noted a draft reading. No printed reading is known; Roberto Narváez's book of 2019 and article of 2025 were not checked.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed the cryptanalysis and validation.",
+  "tools": [
+   "Python scripts (control.py, replay.py)"
+  ],
+  "models": [
+   "Gemini (Antigravity agent)"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Transcribed all 5 cipher runs (65 two-digit groups) from Colmex scan p. 27.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis",
+    "exhaustive search"
+   ],
+   "what": "Verified War Ministry 27-letter reversed Beaufort formula p = (k - (c-1)) mod 27 with keyword LUCI resetting per run, yielding 65/65 exact Spanish letters.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Ran 5,000-trial random-keyword null control (control.py) and mechanical replay (replay.py).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "War Ministry 27-letter reversed Beaufort table with keyword LUCI recovered and verified (65/65 exact).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "12 of 12 cipher words follow from key.tsv and the transcription; a word with a corrected or supplied letter counts as a hole.",
+  "verification": [
+   "matched control",
+   "statistical test",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry #13053",
+    "date": "2026-12-27"
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "note": "Transcription, key verification, reading, translation, replay and statistical control with Gemini.",
+    "date": "2026-12-28"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-23",
+    "source": "research/hunt_2026-12-23/mexico/held.json",
+    "note": "Found the key word and noted a draft reading."
+   }
+  ],
+  "gaps": [],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "MX_CM_CFCE_0020_2345_p27",
+    "label": "MX CM_CFCE_0020_2345 p. 27, 15 March 1929",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 12,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "Gen. José Gonzalo Escobar instructs Gen. Francisco R. Manzo to spend whatever funds are needed to bring the troops involved in the Naco incident back into the rebel cause.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4681 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "All 65 numbers on p. 27 were compared: no difference. 12 of 12 words follow from the key."
+    }
+   }
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "model": "Spanish 4-gram log-probability (lang/lexicons/es.json.gz)",
+   "file": "transcription.txt",
+   "tokens": 65,
+   "types": 22,
+   "tokens_per_type": 2.95,
+   "score": -11.603233,
+   "nulls": {
+    "key_permutation": {
+     "n": 5000,
+     "mean": -16.969691,
+     "sd": 0.2435,
+     "max": -15.526965,
+     "z": 22.04,
+     "p": 0.0002
+    }
+   },
+   "verdict": "pass",
+   "notes": "5,000-trial permutation test via control.py: real=-11.6032 vs null mean=-16.9697 (sd=0.2435, max=-15.5270), z=22.04, ge=0/5000, p=0.000200."
+  },
+  "first_break": false
+ }
+}

@@ -1,0 +1,10 @@
+# Prior Art Check: larranaga1869 (Catalogue #13019)
+
+- Checked `dbourdeau/cyphersolver` `catalogue.json`, `targets/`, open/closed PRs, and issues on 2026-12-28: no prior target folder or published decipherment exists for these seven telegrams (`AHSEDENA XI/481.4/9288`, PDF pp. 2, 11, 15, 16, 17; `XI/481.4/10846`, PDF pp. 6–7, 12–15).
+- **Roberto Narváez, *Historia Mexicana* 65/2 (2015), pp. 841–886 (`https://doi.org/10.24201/hm.v65i2.3164`):**
+  - On p. 856, Narváez prints Larrañaga's two-digit numerical key as a table. Of our original 26 key values, 22 appear in his printed table; four (`26=y`, `38=t`, `62=ll`, `92=z`) do not. His table also supplies `42=a` (homophone with `32`), `45=y` (polyphonic with `u`), and `74=n` (polyphonic with `g`), which directly account for `Juan` (L1 `42`), `Bustamante y` (L1 `45`), `conspiración` (L1 `74`), and `no hay ni` (L3 `45`) without emendation.
+  - Narváez prints six telegrams of 1869–70; none of the seven telegrams in this folder are among those six printed texts.
+  - However, Narváez also notes that he deciphered 16 of the 18 telegrams in `AHSEDENA exp. XI/481.4/9288` and delivered the results to the SEDENA archive on 7 December 2013. Those unpublished archival decipherments (not seen here) likely include Telegrams 1–5 from `exp. 9288` (Telegrams 6–7 are from `exp. 10846`).
+- Checked `catalogue.json` vetting note for `#13019` (vetted 2026-12-27): notes an unpublished screening draft from 21 Dec 2026 (~880 numbers across seven telegrams, not written up or verified).
+- **Independent collation (PR #4721, 2026-12-28):** Brice Dudout (`@bdudout`) independently transcribed and collated all seven telegrams from the same Memórica PDFs (870/879 initial token agreement), identified nine sheet-verified token corrections and the clear-text reading `Gral Eguiluz` (T7, `10846` p. 12), and supplied the Narváez (2015, p. 856) key table and 7 Dec 2013 SEDENA submission references.
+- No contemporary decipherment appears on any of the eleven scanned pages.

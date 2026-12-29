@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "target": "halaida1945",
+  "title": "UPA Unit Halaida II Strength and Weapons Report in Line/Letter Fractions, 21–22 November 1945 (ЦДВР acdvr-31-12-031, catalogue #13070)",
+  "documents": [
+    {
+      "id": "avr-28237-cat13070",
+      "read": "read",
+      "shelfmark": "Centre for Research of the Liberation Movement (ЦДВР), Lviv, acdvr-31-12-031",
+      "date": "21–22 Nov 1945",
+      "year": 1945,
+      "country": "Ukraine (OUN/UPA)",
+      "route": "UPA sub-unit Halaida II (VO-2 Buh) -> UPA command",
+      "language": "Ukrainian",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "Only the unit name, dates, one parenthetical gloss '(легкі)', and 'Завваги' are in clear; all 19 column headings and the decoding instruction are enciphered in fractions."
+      },
+      "length": {
+        "tokens": 253,
+        "distinct": 28,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://avr.org.ua/viewDoc/28237",
+        "image_quality": "fair",
+        "notes": "Transcribed directly from 220-DPI PDF render and 2x rotated/zoomed crops of ЦДВР acdvr-31-12-031 (avr.org.ua record 28237); 254 legible fractions plus 2 fractions in Col 11 physically torn away."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Monoalphabetic substitution using 28 line/letter fractions from a Ukrainian key text, paired with a numeric disguise that prepends and appends one dummy digit to every table count.",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": 28,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unpublished",
+      "where": "Daniel Bourdeau's key recovery and draft reading of 22 December 2026 (research/hunt_2026-12-22/ukraine_russia/held.json; catalogue entry 13070). No other earlier reading was found.",
+      "found": "after reading",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 28 Dec 2026: transcribed all 19 column headings and 2 remarks from avr.org.ua record 28237, recovered all 28 fraction-to-letter values, decoded the weapons/ammunition table, and verified replay and 5,000-trial bijection null control."
+    ],
+    "first_date": "2026-12-28",
+    "last_date": "2026-12-28"
+  },
+  "solution": [
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "Downloaded avr.org.ua record 28237 PDF, rotated the 19 vertical column headings 90 degrees and zoomed 2x on the remarks, transcribing all 254 legible fraction tokens (plus 2 torn positions in Col 11).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "solver",
+      "technique": [
+        "frequency analysis",
+        "crib testing",
+        "contextual inference"
+      ],
+      "what": "Recovered all 28 monoalphabetic fraction-to-letter mappings across the 19 military headings and Remark 1, confirming that stripping the first and last digit from each table entry yields realistic unit weapons and ammunition counts.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran 5,000-trial random bijection control over the 28 fraction signs using a disjoint Ukrainian character bigram language model.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {"date": "2026-12-28", "verdict": "pass", "notes": "Bigram score -3.009; 5,000 random permutations of the key: mean -3.858, z = 7.8, none as high (control.py, run again for the write-up, 28 December 2026)."},
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "All 28 fraction signs recovered 1-to-1 from the 19 column headings and 2 remarks (252/253 legible tokens exact = 99.6%, 45/48 cipher words exact = 93.8%).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_source": "reading.md: 45 of 48 cipher words exact; 3 with supplied letters (slip in C10, tear in C11, stain in C14)",
+    "gaps": [
+      {
+        "item": "amunitsiia (C10): one wrong sign",
+        "blocker": "no-key-material",
+        "detail": "2/4 written for 12/4."
+      },
+      {
+        "item": "oboronni (C11) and raketnytsi (C14)",
+        "blocker": "illegible",
+        "detail": "Two signs torn away, one under a stain."
+      }
+    ],
+    "fraction_read_unit": "words",
+    "fraction_read": 0.9375,
+    "first_break": false,
+    "provenance": "contributed",
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "key_file": "key.tsv",
+    "texts": [
+      {
+        "doc": "avr-28237-cat13070",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "state": "read in part",
+        "language": "uk",
+        "cipher_markup": "⟦⟧",
+        "read_share": 0.9375,
+        "cipher_words": 48,
+        "holes": 3,
+        "reading_review": {"grade": "A", "by": "PR review of #4673 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Decrypted again with key.tsv and compared with the whole sheet (avr.org.ua 28237): one sign corrected (column 14, stained). Clear Ukrainian headings and an instruction; three words have a supplied letter."},
+        "summary": "Weapons and ammunition return of UPA sub-unit Halaida II (21–22 November 1945) with all 19 column headings and the digit-stripping instruction enciphered in a 28-sign monoalphabetic fraction cipher."
+      }
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #13070 (avr.org.ua record 28237)"
+      },
+      {
+        "who": "bourdeau",
+        "role": "prior solution",
+        "date": "2026-12-22",
+        "source": "research/hunt_2026-12-22/ukraine_russia/held.json",
+        "note": "Recovered the key and noted a draft reading on 22 December 2026."
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-28",
+        "note": "Transcribed all 19 column headings and 2 remarks from avr.org.ua record 28237, recovered the 28-fraction monoalphabetic key and decoded the weapons/ammunition table, produced reading and English translation, and built replay and 5,000-trial null control (with AI assistance (Gemini))"
+      }
+    ]
+  }
+}

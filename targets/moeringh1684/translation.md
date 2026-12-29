@@ -1,0 +1,9 @@
+# English translation
+
+**4 January 1681.** ... and that one is even somewhat displeased with **Lord Count Ahlefeldt**, who is said to have pressed the handing over of that town, according to the treaties, rather hard (perhaps to please France, and at Paris to [two words not settled]) ...
+
+**22 November 1681.** ... for not only has one promised **the said Lord** at several meetings that one would be neither unreasonable nor excessive in one’s demands on the State (although this does not turn out quite so large), but one has also asked **the same** (which Your Honour will please to handle with care) to use his good offices **at Vienna**, so that from that side too a hand might be lent to work for a good end of those affairs **in Holland**.
+
+... Against this I am assured that this King wrote with his own hand to the Elector on the [11th or 18th] of this month; and since **[two signs not read]** once showed his concern, when the news came in here of the beating and scattering of the Brandenburg ships on the Spanish coasts ...
+
+**23 September 1684.** ... said to him: today I have heard some news **that the King has [not known]**; which far-going words do not seem to make up the business of a minister at Copenhagen ...

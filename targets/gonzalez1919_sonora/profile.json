@@ -1,0 +1,281 @@
+{
+ "schema_version": 1,
+ "target": "gonzalez1919_sonora",
+ "title": "General Pablo González's command, three telegrams in \"Clave Sonora\", June to September 1919",
+ "documents": [
+  {
+   "id": "185 p. 86",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/185, PDF p. 86",
+   "date": "16 June 1919",
+   "year": 1919,
+   "country": "Mexico",
+   "route": "Cuautla -> Puebla",
+   "places": {
+    "from": "Cuautla",
+    "to": "Puebla"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 32,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_185.pdf#page=86",
+    "image_quality": "good",
+    "notes": "Copied by the contributor's agent; compared with the scan by an AI agent in the review: no difference. No person has checked it."
+   }
+  },
+  {
+   "id": "225 p. 73",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/225, PDF p. 73",
+   "date": "3 July 1919",
+   "year": 1919,
+   "country": "Mexico",
+   "route": "Puebla -> Oaxaca",
+   "places": {
+    "from": "Puebla",
+    "to": "Oaxaca"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 29,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_225.pdf#page=73",
+    "image_quality": "good",
+    "notes": "Copied by the contributor's agent; compared with the scan by an AI agent in the review: no difference. No person has checked it."
+   }
+  },
+  {
+   "id": "225 p. 81",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/225, PDF p. 81",
+   "date": "7 September 1919",
+   "year": 1919,
+   "country": "Mexico",
+   "route": "Puebla -> Tacubaya",
+   "places": {
+    "from": "Puebla",
+    "to": "Tacubaya"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The clear telegram of 8 September 1919 on PDF p. 82 tells the same event: Colucán, three of the enemy dead, \"entre ellas las del cabecilla Pablo Soto\".",
+    "partial": true
+   },
+   "length": {
+    "tokens": 53,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_225.pdf#page=81",
+    "image_quality": "good",
+    "notes": "Copied by the contributor's agent; compared with the scan by an AI agent in the review: no difference. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-digit numbers for letters: three rows (a to i, l to r, s to z) with two first figures each, the letters mixed inside the row.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 39,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found by the contributor in the project, in Bernardo Montalvo’s index (Zenodo 10.5281/zenodo.25595075, version 4) or on the web. Printed editions were not searched.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Tarruck Wheeler directed the work and posted it; the model copied and read the sheets.",
+  "models": [
+   "Claude (Anthropic)"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis",
+    "language-model scoring"
+   ],
+   "what": "Contributor: from the numbers of the telegrams of 16 June and 7 September: a solver looked for a table of this type (rows picked by the first figure, a run of the alphabet in each row, mixed inside), scored on Spanish six-letter sequences with the clear words left in place.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Contributor (not made again): on the numbers shuffled three times the solver never gave Spanish (scores 716 to 719 below zero, against 644 for the real order).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Review by an AI agent: the key was run over the transcription by script, 19 of 21 cipher words come from it. All numbers compared with the scans (exp. 185 p. 86; exp. 225 pp. 73 and 81): no difference. PDF p. 82 was not opened in the review.",
+   "result": "worked"
+  },
+  {"date": "2026-12-28", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 112 tokens, 37 types, es-modern order 4: reading -2.537 per letter; random keys -6.479 (z 8.0); key annealed onto shuffled ciphertext best -2.708 (mean -2.917, z 2.2); annealer on the real text -2.639. Verdict: weak.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-28", "model": "es-modern", "file": "validation.tsv", "tokens": 112, "types": 37, "tokens_per_type": 3.03, "score": -2.537, "nulls": {"random keys": {"n": 200, "mean": -6.479, "sd": 0.492, "max": -5.279, "z": 8.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.917, "sd": 0.172, "max": -2.708, "z": 2.2, "p": 0.1429}}, "power": -2.639, "verdict": "weak", "notes": "claimed per-occurrence score -2.537; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached -2.639"}, 
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "from the numbers of the telegrams of 16 June and 7 September: a solver looked for a table of this type (rows picked by the first figure, a run of the alphabet in each row, mixed inside), scored on Spanish six-letter sequences with the clear words left in place.",
+  "key_file": "key.tsv",
+  "key_evidence": "Outside check: the clear telegram on exp. 225, PDF p. 82 has the names Colucán and Pablo Soto, found after the key was finished. The telegram of 3 July was not used for the key; it reads 27 of its 29 numbers straight.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9048,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "replay.json: 19 of 21 cipher words.",
+  "verification": ["key confirms", "historical consistency"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-27",
+    "note": "Catalogue entry #12992."
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4737",
+    "note": "Transcription, key and reading. With Claude (Anthropic); CC BY 4.0."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "185 p. 86",
+    "label": "16 June 1919, González to Echauri, no. g-727",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 16 June 1919, González to Echauri, no. g-727",
+    "translation": "translation.md",
+    "summary": "González orders the hunt for the bands to go on until he arrives, about the end of the week.",
+    "cipher_words": 8,
+    "holes": 1,
+    "read_share": 0.875,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4737 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Read in Spanish: clear and cipher together. 7 of 8 cipher words are given by the key. 44 stands once, where \"de\" is wanted. Compared with the scan by an AI agent. No person has checked it."
+    }
+   },
+   {
+    "doc": "225 p. 73",
+    "label": "3 July 1919, Puebla to González, no. S 74",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 3 July 1919, Puebla to González, no. S 74",
+    "translation": "translation.md",
+    "summary": "Daily report: 51 men came in at Tehuacán; two soldiers killed and two missing near Teziutlán.",
+    "cipher_words": 5,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4737 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Read in Spanish: clear and cipher together. 5 of 5 cipher words are given by the key. Compared with the scan by an AI agent. No person has checked it."
+    }
+   },
+   {
+    "doc": "225 p. 81",
+    "label": "7 September 1919, Puebla to González, no. 1448",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 7 September 1919, Puebla to González, no. 1448",
+    "translation": "translation.md",
+    "summary": "Skirmish at Colucán, where the leader Pablo Soto was killed; an escort from Huehuetlán reached Atlixco.",
+    "cipher_words": 8,
+    "holes": 1,
+    "read_share": 0.875,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4737 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Read in Spanish: clear and cipher together. 7 of 8 cipher words are given by the key. \"Haber\" is a guess: 76 stands between two pen marks, and 54 is not in the table. Compared with the scan by an AI agent. No person has checked it."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked."
+ }
+}
