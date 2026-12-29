@@ -148,7 +148,7 @@ def main():
             assert row["edition"].startswith("[") and row["edition"].endswith("]")
             assert "[" in row["russian"]
             holes += 1
-            if st == "repaired":
+            if "?" not in row["received"]:  # no letter lost to the break-off (four slips and the lone d)
                 intact_total += 1
     assert pos == len(pt)
 
