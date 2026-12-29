@@ -26,11 +26,11 @@ I approve your course of action. Please give Reuter my personal thanks. Since 24
 
 What is expected for silver from the change of the head [of ...]?
 
-## 11427 (read in part, 13 of 16)
+## 11427 (read, 14 of 16)
 
-> Sírvase decir [Marcador] en esa que Gobierno no admite denuncia de James Ford sino ofreciéndole más participación que quinta parte sobre importe [proceres] al hacerse efectivas, según prescribe [picaporte] Aduanas.
+> Sírvase decir [Marcador] en esa que Gobierno no admite denuncia de James Ford sino ofreciéndole más participación que quinta parte sobre importe penas al hacerse efectivas, según prescribe [picaporte] Aduanas.
 
-Please tell [...] there that the Government does not accept the report of James Ford unless [...] by offering him a larger share than a fifth of the amount of the [...] when they are paid, as the customs [...] lays down.
+Please tell [...] there that the Government does not accept the report of James Ford unless [...] by offering him a larger share than a fifth of the amount of the penalties when they are paid, as the customs [...] lays down.
 
 ## 11428 (read, 18 of 19)
 
@@ -38,11 +38,11 @@ Please tell [...] there that the Government does not accept the report of James 
 
 I received the drafts for the power transmission for the machines, but I give up ordering, because everything can be had here. [...] the tests of the Voirin machines, and whether you received the engraved plate. Report also whether the plates could be thicker than three millimetres.
 
-## 11429 (read, 4 of 5)
+## 11429 (read, 5 of 5)
 
-> Dígame Ud. por esta vía si canje ochenta mil pesos bonos del Ferrocarril de Monterrey de mil pesos restantes se ha [faldeado] ya.
+> Dígame Ud. por esta vía si canje ochenta mil pesos bonos del Ferrocarril de Monterrey de mil pesos restantes se ha efectuado ya.
 
-Tell me by this route whether the exchange of the remaining eighty thousand pesos of Monterrey Railway bonds, of a thousand pesos each, has already been [...].
+Tell me by this route whether the exchange of the remaining eighty thousand pesos of Monterrey Railway bonds, of a thousand pesos each, has already been carried out.
 
 ## 11430 (read, 5 of 5)
 
@@ -92,17 +92,17 @@ I am giving orders for a thousand pounds to be sent to you by cable. Report how 
 
 The Amsterdam Exchange has granted me a quotation for the second series. You will soon receive instructions from the Treasury to pay the expenses.
 
-## 11438 (read, 8 of 9)
+## 11438 (read, 9 of 9)
 
-> Celebrado antier segundo sorteo bonos 5%. [Humbleness] lista de los favorecidos.
+> Celebrado antier segundo sorteo bonos 5%. Por correo remito lista de los favorecidos.
 
-The second drawing of the 5% bonds was held the day before yesterday. [...] the list of the winning ones.
+The second drawing of the 5% bonds was held the day before yesterday. I am sending the list of the winning ones by post.
 
-## 11439 (read in part, 30 of 33)
+## 11439 (read, 31 of 33)
 
-> Presidente acordó nombramiento de Ud., Cayetano Romero y Juan González Asunsolo como delegados para firmar bonos, y de Enrique Camacho, Valentín Gómez Farías y Alberto Sosa como empleados subalternos para hacer constar [solido]. Nombramientos legalizados en forma pedida por Ud. salieron por correo día quince. Morgan infórmame que primeros bonos sólo estarán listos [dwarf: a date] y [inheritor] entenderse ya con él para remesa de títulos á Londres y todo lo concerniente á dichos bonos.
+> Presidente acordó nombramiento de Ud., Cayetano Romero y Juan González Asunsolo como delegados para firmar bonos, y de Enrique Camacho, Valentín Gómez Farías y Alberto Sosa como empleados subalternos para hacer constar registro. Nombramientos legalizados en forma pedida por Ud. salieron por correo día quince. Morgan infórmame que primeros bonos sólo estarán listos [dwarf: a date] y [inheritor] entenderse ya con él para remesa de títulos á Londres y todo lo concerniente á dichos bonos.
 
-The President has agreed the appointment of you, Cayetano Romero and Juan González Asunsolo as delegates to sign the bonds, and of Enrique Camacho, Valentín Gómez Farías and Alberto Sosa as junior clerks to record the [...]. The appointments, legalised in the form you asked for, went by post on the fifteenth. Morgan informs me that the first bonds will not be ready until [a date] and [...] come to an understanding with him now for the remittance of the bonds to London and everything that concerns them.
+The President has agreed the appointment of you, Cayetano Romero and Juan González Asunsolo as delegates to sign the bonds, and of Enrique Camacho, Valentín Gómez Farías and Alberto Sosa as junior clerks to put the registration on record. The appointments, legalised in the form you asked for, went by post on the fifteenth. Morgan informs me that the first bonds will not be ready until [a date] and [...] come to an understanding with him now for the remittance of the bonds to London and everything that concerns them.
 
 ## 11440 (decoded, not read, 7 of 13)
 
@@ -112,19 +112,15 @@ I greet you affectionately. Tomorrow I will wire the customs receipts, as some r
 
 ## Proposals of Charlie Dalton for the open words (issue #4128)
 
-The 13 words for which the issue named a telegram with a translation were checked on the scans on 26 December 2026 and now stand in the texts (`words.tsv` has the links). "Inferred": from the sentence and the place in the alphabet. *Inheritor* has no proposal.
+The 13 words for which the issue named a telegram with a translation were checked on the scans on 26 December 2026 and now stand in the texts (`words.tsv` has the links). "Inferred": from the sentence and the place in the alphabet. *Inheritor* has no proposal. On 29 December 2026 Charlie Dalton gave sources for four more (issue #4905): *proceres, faldeado, humbleness* and *solido* now stand in the texts too.
 
 | telegram | code word | proposal | ground |
 |---|---|---|---|
 | 11423 | ladró | influyó | inferred |
 | 11426 | huespede | Gabinete | inferred |
 | 11427 | Marcador | Legación | inferred |
-| 11427 | proceres | penas | inferred |
 | 11427 | picaporte | Ordenanza | inferred |
 | 11428 | Headwork | Comuníqueme el resultado de | inferred |
-| 11429 | faldeado | efectuado | inferred |
 | 11431 | faenas | edificios | inferred |
 | 11435 | rempujo | prevención | inferred |
-| 11438 | Humbleness | Va por correo | inferred |
-| 11439 | solido | registro | inferred |
-| 11439 | dwarf | 30 diciembre | inferred |
+| 11439 | dwarf | 30 diciembre | inferred, with a source for the month (issue #4905): the date words around it (*dutiful* 30 November, *dyke* 31 August) leave 30 December or 31 July, and J. P. Morgan & Co. cabled Limantour on 20 December 1899 that the bonds "will be ready about the newyear" (1a.1883.36.9469). Counted as open |

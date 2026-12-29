@@ -203,8 +203,8 @@ reaches some hosts the earlier one did not and the reverse; each README has its 
   Skrivelser till konungen 1133.08/7-16 screened in full (cipher deciphered at the time; one washed-out gloss is a lead) and 40
   sampled private-paper volumes; DigiVatLib Barb. lat. samples (cipher always beside its decifrato); Bellièvre fr. 15902-15905 and
   15911 screened by detector (the Henri IV cipher letters of 1598 in fr. 15911 are printed in clear in Duplessis-Mornay VIII).
-- **Not done:** Bellièvre fr. 15894, 15897, 15898, 15890; Barb. lat. 5701-5781, 6024-6261, 7196-8015, 8725-9746 and the Ott./Ross./Ferr./Reg.
-  letter volumes; Abhilekh "cypher" from page 230 of 451 and its phrase queries; 59 JACAR volume titles; the Riksarkivet volumes listed
+- **Not done:** Bellièvre fr. 15894, 15897, 15898, 15890; Barb. lat. 5701-5781, 6024-6261, 7196-8015, 8725-9746 (89 digitised; 26 sampled 29 Dec 2026, one cipher; the 63 left are listed in
+  `issue_leads_2026-12-29_barblat5713`) and the Ott./Ross./Ferr./Reg. letter volumes; Abhilekh "cypher" from page 230 of 451 and its phrase queries; 59 JACAR volume titles; the Riksarkivet volumes listed
   in `riksarkivet_paging/README.md`; GStA full records and HAB; the Politische Correspondenz for the Rexin leads.
 - **Blocked from this network:** gallica.bnf.fr (use openapi.bnf.fr), PARES, Hispana, BVPB (429), hungaricana, NLS, NLW, Lambeth, LAC,
   HathiTrust, archivesportaleurope, europeana, QDL, Harvard, NYPL, NRS, TCD (403 or challenge), Calames, ASF, Sinica reader (no

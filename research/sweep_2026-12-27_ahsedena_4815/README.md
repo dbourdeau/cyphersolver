@@ -72,6 +72,29 @@ was committed, and their ids were used again.
 Exp. 319-1 p. 67 (his no. 365), 156-2 pp. 20 and 23 (460, 461), 223 p. 210 "Clave Q. Roo" (300), 185 pp. 82 and 84 "L. Vicario" (430, 431),
 130 pp. 51-53 (169), 76-1 p. 267 (249), 154-1 pp. 161-162 (his no. 421, given there as pp. 152-153).
 
+## Version 5 of Montalvo’s record (added 29 December 2026)
+
+[Version 5](https://doi.org/10.5281/zenodo.25734115) (28 December 2026, CC BY 4.0) adds 240 sheets of this series for which no decipherment of
+their time was known: by the author’s labels 175 read, 23 in part, 6 tentative, 36 not read. They are in `INDICE-NUEVOS.csv` and `LECTURAS-NUEVOS.md` there.
+An AI model read them, no person has reviewed them, and this project has not checked them. They are not leads here, because a reading is
+published. **Compare a message of this series with that index, by volume and page, before opening it.**
+
+Compared by volume and page with `catalogue.json`: 13000 is read there (N1247); 11496 is read there in part (N1963; `galindo1915` here);
+12990 and 12991 are listed as not read (N0052, N1659; for 12991 see `novoa1918_undecima` here).
+N1874 and N1875, not read there, are read in part here (`corona1914`).
+
+Not read there, 50 groups or more, and not open entries of `catalogue.json` (leads only, not vetted; some may be in the table above):
+
+| No. | Exp., PDF page | Message | Groups, by that index |
+|---|---|---|---|
+| N0044 | 31-1, 280 | US consul general, Monterrey, 14 February 1914, intercepted | 60, State Department word code |
+| N1195 | 88-3, 175-177 | R. V. Pesqueira to Luis Cabrera, 19 December 1913 | 56 English dictionary words |
+| N1220 | 88-4, 24-25 | Luis Cabrera to Rafael Zubarán, 22 January 1914 | 291 English dictionary words |
+| N1228 | 88-4, 34 | M. Pérez Romero to Carranza, 25 January 1914 | 84, commercial code |
+| N1299 | 96-7, 85-86 | General A. I. Villarreal to Carranza, 14 December 1914 | 191 numbers, 10 to 99 |
+| N1556 | 102-1, 114 | General Pablo González to General F. Vizcaíno, 11 September 1919 (with p. 113, 35 groups) | 59, a named table |
+| N1737 | 182, 205-206 | Major J. M. Valdés to J. G. Aguilar, 6 December 1916 | 69 numbers |
+
 ## Messages for keys that already have a target page
 
 No decipherment of these is known, but the key is on the target's page.

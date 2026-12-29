@@ -1275,7 +1275,7 @@
    "Claude"
   ],
   "first_date": "2026-12-28",
-  "last_date": "2026-12-28"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -1346,6 +1346,16 @@
    ],
    "what": "Review: table A against the keys in the repository. It is K2 of albornoz1648: 81 of 91 shared signs have the same value (at most 5 in 2,000 shuffles), and K2 as it stands gives 0.76 to 0.86 of the lettering of letters 1-10. Table B matches no key here.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "plaintext matching"
+   ],
+   "what": "Contributor: three values of K2 added to table A, 14 word signs of table B joined, and 186 doubtful places of 14 decipherments compared with the photographs (140 settled). Fitted, not a test. Review: the key gives 78.9% of the letters of table B (76.6% before).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -1358,7 +1368,7 @@
    "key_B.tsv",
    "key_A.tsv"
   ],
-  "key_evidence": "Table B gives 0.810 and 0.805 of the lettering of two letters set aside; shuffled values at most 0.25 (review). 536 of 15,400 signs of letters 11-37 have no value, 345 of 7,713 in letters 1-10.",
+  "key_evidence": "Table B gives 0.810 and 0.805 of the lettering of two letters set aside; shuffled values at most 0.25 (review). 423 of 15,400 signs of letters 11-37 have no value, 331 of 7,713 in letters 1-10.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -1367,10 +1377,10 @@
    "contemporary decipherment",
    "matched control"
   ],
-  "fraction_read": 0.966,
+  "fraction_read": 0.98,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 9708 of the 10,053 words of the decipherments of the time are without a doubt in the copy.",
+  "fraction_read_source": "decode.py --check: 9867 of the 10,065 words of the decipherments of the time are without a doubt in the copy.",
   "validation": {
    "date": "2026-12-28",
    "verdict": "not applicable",
@@ -1401,14 +1411,19 @@
   ],
   "gaps": [
    {
-    "item": "signs without a value: 105 of 251 in table A (345 places), 162 of 397 in table B (536 places)",
+    "item": "signs without a value: 102 of 251 in table A (331 places), 158 of 397 in table B (423 places)",
     "blocker": "workable",
     "detail": "most stand once or twice; the word signs of table B need a second alignment, word by word"
    },
    {
-    "item": "345 doubtful or illegible words in the copies of the decipherments; 14 letters are under 95%",
+    "item": "198 doubtful or illegible words in the copies of the decipherments",
     "blocker": "workable",
-    "detail": "a second look at the images with the key output beside them"
+    "detail": "46 places stayed open after a second look at the images; a second reader is the next step"
+   },
+   {
+    "item": "no translation of letters 6, 7, 19, 23-31, 34 and 35",
+    "blocker": "workable",
+    "detail": "all but letter 23 are now above 95% of words sure"
    }
   ],
   "texts": [
@@ -1545,7 +1560,7 @@
     "decryption": "decryption.txt",
     "contemporary": "period_text.txt",
     "state": "decoded, not read",
-    "note": "The copy of the decipherment of the time has 22 doubtful words of 232; not translated."
+    "note": "The copy of the decipherment of the time has 7 doubtful words of 232 after a second look at the photographs (contributor, 29 December 2026); not translated."
    },
    {
     "doc": "letter7",
@@ -1555,7 +1570,7 @@
     "decryption": "decryption.txt",
     "contemporary": "period_text.txt",
     "state": "decoded, not read",
-    "note": "The copy of the decipherment of the time has 30 doubtful words of 456; not translated."
+    "note": "The copy of the decipherment of the time has 5 doubtful words of 461 after a second look at the photographs (contributor, 29 December 2026); not translated."
    },
    {
     "doc": "letter8",
@@ -1840,7 +1855,7 @@
     "decryption": "decryption.txt",
     "contemporary": "period_text.txt",
     "state": "decoded, not read",
-    "note": "The copy of the decipherment of the time has 15 doubtful words of 230; not translated."
+    "note": "The copy of the decipherment of the time has 6 doubtful words of 230 after a second look at the photographs (contributor, 29 December 2026); not translated."
    },
    {
     "doc": "letter20",
@@ -1925,7 +1940,7 @@
     "decryption": "decryption.txt",
     "contemporary": "period_text.txt",
     "state": "decoded, not read",
-    "note": "The copy of the decipherment of the time has 16 doubtful words of 142; not translated."
+    "note": "The copy of the decipherment of the time has 12 doubtful words of 142 after a second look at the photographs (contributor, 29 December 2026); not translated."
    },
    {
     "doc": "letter24",
@@ -1935,7 +1950,7 @@
     "decryption": "decryption.txt",
     "contemporary": "period_text.txt",
     "state": "decoded, not read",
-    "note": "The copy of the decipherment of the time has 35 doubtful words of 635; not translated."
+    "note": "The copy of the decipherment of the time has 16 doubtful words of 637 after a second look at the photographs (contributor, 29 December 2026); not translated."
    },
    {
     "doc": "letter25",
@@ -1945,7 +1960,7 @@
     "decryption": "decryption.txt",
     "contemporary": "period_text.txt",
     "state": "decoded, not read",
-    "note": "The copy of the decipherment of the time has 13 doubtful words of 165; not translated."
+    "note": "The copy of the decipherment of the time has 2 doubtful words of 165 after a second look at the photographs (contributor, 29 December 2026); not translated."
    },
    {
     "doc": "letter26",
@@ -1955,7 +1970,7 @@
     "decryption": "decryption.txt",
     "contemporary": "period_text.txt",
     "state": "decoded, not read",
-    "note": "The copy of the decipherment of the time has 17 doubtful words of 240; not translated."
+    "note": "The copy of the decipherment of the time has 7 doubtful words of 239 after a second look at the photographs (contributor, 29 December 2026); not translated."
    },
    {
     "doc": "letter27",
@@ -1965,7 +1980,7 @@
     "decryption": "decryption.txt",
     "contemporary": "period_text.txt",
     "state": "decoded, not read",
-    "note": "The copy of the decipherment of the time has 18 doubtful words of 301; not translated."
+    "note": "The copy of the decipherment of the time has 10 doubtful words of 300 after a second look at the photographs (contributor, 29 December 2026); not translated."
    },
    {
     "doc": "letter28",
@@ -1975,7 +1990,7 @@
     "decryption": "decryption.txt",
     "contemporary": "period_text.txt",
     "state": "decoded, not read",
-    "note": "The copy of the decipherment of the time has 12 doubtful words of 200; not translated."
+    "note": "The copy of the decipherment of the time has 4 doubtful words of 201 after a second look at the photographs (contributor, 29 December 2026); not translated."
    },
    {
     "doc": "letter29",
@@ -1985,7 +2000,7 @@
     "decryption": "decryption.txt",
     "contemporary": "period_text.txt",
     "state": "decoded, not read",
-    "note": "The copy of the decipherment of the time has 7 doubtful words of 102; not translated."
+    "note": "The copy of the decipherment of the time has 2 doubtful words of 103 after a second look at the photographs (contributor, 29 December 2026); not translated."
    },
    {
     "doc": "letter30",
@@ -1995,7 +2010,7 @@
     "decryption": "decryption.txt",
     "contemporary": "period_text.txt",
     "state": "decoded, not read",
-    "note": "The copy of the decipherment of the time has 7 doubtful words of 110; not translated."
+    "note": "The copy of the decipherment of the time has 3 doubtful words of 111 after a second look at the photographs (contributor, 29 December 2026); not translated."
    },
    {
     "doc": "letter31",
@@ -2005,7 +2020,7 @@
     "decryption": "decryption.txt",
     "contemporary": "period_text.txt",
     "state": "decoded, not read",
-    "note": "The copy of the decipherment of the time has 7 doubtful words of 91; not translated."
+    "note": "The copy of the decipherment of the time has 4 doubtful words of 92 after a second look at the photographs (contributor, 29 December 2026); not translated."
    },
    {
     "doc": "letter32",
@@ -2065,7 +2080,7 @@
     "decryption": "decryption.txt",
     "contemporary": "period_text.txt",
     "state": "decoded, not read",
-    "note": "The copy of the decipherment of the time has 23 doubtful words of 284; not translated."
+    "note": "The copy of the decipherment of the time has 8 doubtful words of 287 after a second look at the photographs (contributor, 29 December 2026); not translated."
    },
    {
     "doc": "letter35",
@@ -2075,7 +2090,7 @@
     "decryption": "decryption.txt",
     "contemporary": "period_text.txt",
     "state": "decoded, not read",
-    "note": "The copy of the decipherment of the time has 18 doubtful words of 246; not translated."
+    "note": "The copy of the decipherment of the time has 7 doubtful words of 246 after a second look at the photographs (contributor, 29 December 2026); not translated."
    },
    {
     "doc": "letter37",

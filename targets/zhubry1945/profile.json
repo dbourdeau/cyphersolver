@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "target": "zhubry1945",
+  "title": "UPA Unit \"Zhubry\" Strength and Ammunition Returns with Disguised Figures, 15 April – 1 May 1945 (ЦДВР acdvr-31-12-021 and -022, catalogue #13075)",
+  "documents": [
+    {
+      "id": "avr-28227-28228-cat13075",
+      "read": "read",
+      "shelfmark": "Centre for Research of the Liberation Movement (ЦДВР), Lviv, acdvr-31-12-021 and acdvr-31-12-022",
+      "date": "15 Apr – 3 May 1945",
+      "year": 1945,
+      "country": "Ukraine (OUN/UPA)",
+      "route": "UPA unit \"Zhubry\" (2nd company, 2nd squad) -> UPA command",
+      "language": "Ukrainian",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "Headers, table indices (ч. III-а to V), dates, and signatures are in clear Ukrainian; all 104 numerical entries are disguised with 3 leading dummy digits."
+      },
+      "length": {
+        "tokens": 104,
+        "distinct": 103,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://avr.org.ua/viewDoc/28227 and https://avr.org.ua/viewDoc/28228",
+        "image_quality": "good",
+        "notes": "Transcribed 104 disguised numerical cells from zoomed crops of both copies — ЦДВР acdvr-31-12-021 (record 28227) and acdvr-31-12-022 (record 28228) — with all copy-1 vs copy-2 differences documented in NOTES.md."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "other"
+    ],
+    "summary": "Numeric prefix-null disguise: three arbitrary dummy digits are prepended to every strength and ammunition figure in the return (true_value = raw_figure[3:]).",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "variable",
+      "separation": "spaces"
+    },
+    "distinct_symbols": 10,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true,
+      "count": 3
+    },
+    "key_order": "not applicable",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unpublished",
+      "found": "after reading",
+      "used": false,
+      "where": "D. Bourdeau noted the 3-dummy-digit prefix rule on 23 December 2026 in research/hunt_2026-12-23/east_db/held.json (catalogue #13075); this submission is an independent re-solution and full write-up."
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 28 Dec 2026: transcribed 104 disguised numerical cells across both copies (avr.org.ua records 28227 and 28228), proved the 3-dummy-digit prefix rule via 18 of 19 balanced accounting columns, and built replay and 5,000-trial null control."
+    ],
+    "first_date": "2026-12-28",
+    "last_date": "2026-12-28"
+  },
+  "solution": [
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "Downloaded avr.org.ua records 28227 and 28228 (two manuscript copies of the same return) and transcribed all 104 disguised numerical entries across tables ч. III-а through ч. V, verifying every uncontrolled cell on zoomed crops of both copies.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis",
+        "repeat/pattern analysis"
+      ],
+      "what": "Tested prefix-null widths against the accounting identity a + b - v = g across all 19 multi-row columns; stripping 3 leading dummy digits balances 18 of 19 columns.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Tested the accounting balance (18/19) against alternative strip widths (0, 1, 2, 4 leading; 1..3 trailing) and 5,000 random same-width numeric tables.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verification",
+      "what": "PR review of #4715 (AI agent): all cells compared with both copies; seven corrected, two of them change a value (III-d col. 2 row a = 3, V row 2 col. a = 3). III-d col. 2 does not balance on the sheet, so 18 of 19 columns balance.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Three-dummy-digit prefix rule (raw[3:]) proved by 18 of 19 multi-row columns that balance (104/104 transcribed disguised cells decoded).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_source": "decryption.txt: 104/104 transcribed disguised numerical cells decoded",
+    "fraction_read_unit": "tokens",
+    "fraction_read": 1.0,
+    "provenance": "contributed",
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "key_file": "key.tsv",
+    "texts": [
+      {
+        "doc": "avr-28227-28228-cat13075",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "state": "not prose",
+        "language": "uk",
+        "summary": "Purely numerical strength and ammunition returns of UPA unit \"Zhubry\" (15 April – 1 May 1945) in which every entry has 3 dummy digits prepended; stripping the 3-digit prefix balances 18 of 19 multi-row columns; the last has an error of the clerk on both copies.",
+        "note": "Purely numerical tabular returns (numbered columns keyed to a standard UPA quartermaster form, no enciphered prose sentences)."
+      }
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #13075 (avr.org.ua records 28227 and 28228)"
+      },
+      {
+        "who": "bourdeau",
+        "role": "prior solution",
+        "date": "2026-12-23",
+        "source": "research/hunt_2026-12-23/east_db/held.json",
+        "published": false,
+        "note": "Noted the 3-dummy-digit prefix rule on 23 December 2026"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-28",
+        "note": "Independent re-solution and full write-up: transcribed 104 disguised numerical cells from zoomed crops of both avr.org.ua records 28227 and 28228, proved the 3-dummy-digit prefix rule via the accounting balances, and built replay and 5,000-trial null control (with AI assistance (Gemini))"
+      }
+    ],
+    "first_break": false
+  }
+}

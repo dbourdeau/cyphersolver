@@ -42,7 +42,8 @@ The five key-B sheets and how they map to the catalogue:
   review applied the table to it: p. 74, 82 of 88 full groups have a value; p. 123, 135 of 152; p. 124 (tapes 9-11), 43 of 49. The review also
   found that these tapes of p. 124 are a second reception of the end of p. 123, not a further part: 36 of their 50 groups stand in the same order in
   groups 88-130 of p. 123 (at most 19 in 300 shuffles). So the numbers 2239 (p. 123) and 2326 (p. 124) are probably times of reception, like 0146
-  on p. 74. No sheet of key A outside Craig's set is known yet.
+  on p. 74. No sheet of key A outside Craig's set is known yet. On 29 December 2026 yrasool offered to prepare the key A
+  folder, `alifuad1921a` (catalogue 6915); the table goes in once Craig agrees to a licence.
 
 ## The system
 

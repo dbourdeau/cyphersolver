@@ -1,0 +1,6 @@
+# Prior Art — condey1876 (Catalogue #13032)
+
+- **DECODE database:** Checked against stored DECODE lists (27 Dec 2026) by sender (`Condey`), place (`San Luis Potosí`), and shelfmark (`XI/481.4/11522`): no record.
+- **Cryptiana / Tomokiyo & Lasry lists:** Not listed on Cryptiana's unsolved ciphers page or George Lasry's `GL.htm` (checked 27 Dec 2026).
+- **Published literature:** Roberto Narváez, *Historia Mexicana* 65/2 (2015), pp. 841–886, prints six 1869–1870 telegrams and none of these 1876 dispatches. No printed edition of `AHSEDENA XI/481.4/11522` is known.
+- **Repository / archival check:** No contemporary clear-text translation appears on PDF pp. 4–5 of `exp. XI/481.4/11522`. The cipher uses the same key as `palacios1876` (`#4722`) and `tolentino1875b` (Andrew Beling, already in the repository). Within this project, D. Bourdeau (`23/mexico`, 23 December 2026, `catalogue.json` `#13032` `vetting.key_held`) noted this key prior to this independent re-solution and full write-up (`first_break: false`). This package provides the full letter-by-letter 29-line transcription, 24-entry key table (with crossed `f = q` and plain `j = u`), mechanical replay, bracketed reading, translation, and 5,000-trial permutation control.

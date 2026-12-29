@@ -1,6 +1,6 @@
 # Toulon to Van Hogendorp, 30 July 1803 — DECODE R2034
 
-Status: decoded, not read (`35 / 67` active cipher groups = `0.522` sure; `32 / 63` = `0.508` whole cipher-word slots; `14` groups proposed, `18` open `[...]`; sure counts of 24 Dec 2026, proposals of 26 Dec 2026, see the last sections. The first count, of 29 Nov 2026, was `27 / 67`). Reconstructed from St Petersburg Legation dispatches paired with contemporary Foreign Ministry decipherments in Nationaal Archief `2.01.08` inv. `317` (1801) and `318` (1802–1803), including `DECODE R1942` (5 July 1803, exhibited at The Hague 28 July 1803 — two days before Toulon wrote `R2034`). Etienne Bourdeaux's 1801 Berlin dispatches (`R1944–R1946`) are proved to use a different Croiset codebook (`13 / 14` = `92.9%` of shared marked codes disagree), superseding the three words tentatively carried on 22 September 2026.
+Status: in progress. Read in part since 29 Dec 2026: `62 / 94` text groups sure (`0.660`), `56 / 84` words (`0.667`), see the section "Groups 70 to 103 are text" (issue #4900). Below 80% with one deciphered dispatch not yet aligned (Buys No. 10), so it stays in progress. The counts of 67 groups in the older sections took `763~` (group 69) as the end sign. Reconstructed from St Petersburg Legation dispatches paired with contemporary Foreign Ministry decipherments in Nationaal Archief `2.01.08` inv. `317` (1801) and `318` (1802–1803), including `DECODE R1942` (5 July 1803, exhibited at The Hague 28 July 1803 — two days before Toulon wrote `R2034`). Etienne Bourdeaux's 1801 Berlin dispatches (`R1944–R1946`) are proved to use a different Croiset codebook (`13 / 14` = `92.9%` of shared marked codes disagree), superseding the three words tentatively carried on 22 September 2026.
 
 ## Source
 
@@ -323,6 +323,42 @@ A deciphered dispatch with one of these codes would settle it. Analysis: Team CI
 
 The four scripts are in `order77/` (Team CIARA, CC BY 4.0, comment of 26 December 2026). The maintainers changed one thing: they read the files of this folder and not the copies on GitHub. Run here on 26 December 2026, `order77_test.py` gives the same 0.888 of 1,385 pairs, 61 of 79 and 59 of 65. Its shuffle test is another one than ours (words exchanged only within one mark): 14.6% on average and 26.6% at most in 2,000 runs.
 
+## Groups 70 to 103 are text (issue #4900, 29 Dec 2026)
+
+minimumnz, with Claude, showed that `763~` (group 69) is not the end of the letter and that groups 70 to 103 go on with it. The "end sign" had been taken over from R1035, which is another code book; no St Petersburg dispatch has `763~`. The table, the reading and the notes are CC BY 4.0.
+
+**Why.** 14 of the 41 groups after `763~` already had a value in our key, among them *vertrek, is, mede, wanneer, goed, gelegenheid, over, van, Nieuw, zijn, worden*, in an order that makes sense. We counted the 14 again. New values from the deciphered dispatches fall into the gaps.
+
+**Checked in review (29 Dec 2026, AI agent).** All 110 codes of the table equal `ciphertext.txt`. The 18 groups with a new sure value (17 codes; *eene* twice), and `239"`, were looked up in our copies of the paired dispatches:
+
+| Code | Word | Place in our files |
+|---|---|---|
+| `739` | eene | Buys Mar 1802 @818, after `679"` bij: "bij eene gepaste geleegenheid" |
+| `37` | wyze | n21 @169 "ten be-wyze daar van" |
+| `11` | waartoe | n35 @83 "zal brengen, waar toe ook het" |
+| `326-` | tegenwoordig | n21 @223 "in de tegenwoordige omstandigheden" |
+| `324-` | te | n21 @601, @630 "zo veel te meer", "te trachten te verkrygen" |
+| `461-` | stellen | n21 @180, @660 "voor-stellen" |
+| `519~` | ge- | n27 @43 "ge-houden", n39 @27 "ge-grond", n21 @109 |
+| `727"_` | Ministers | n39 @277 "een ander Minister van Frankryk" |
+| `99~`, `693~` | dien-ende | n21 @48 "dien-aangaande"; Buys Mar 1802 @135 "steun-ende" |
+| `123"` | hetwelk | n21 @75 "ingegeven, het welk ten gevolge" |
+| `80"` | genomen | n21 @232 "zich voor-genomen had"; Buys Mar 1802 @125, @487 |
+| `239"` | ik | n27 @47 "Egter heb ik er weeten"; n21 @598 "vermeene ik zo veel". The value *bereiken* in the key was wrong |
+| `188-` | tot | n27 @101 "geene principes tot bases" |
+| `811"` | mogt | n21 @306, n39 @305 |
+| `977+` | daarvan | n39 @156 "het gelukken daar van"; n21 @198 |
+| `461~` | te | n27 @74 "te hebben willen"; n35 @13 |
+| `29` | willen | n27 @76 "hebben willen onder-werpen" |
+
+**Count.** Text groups 8-74 and 77-103: 94, of which 62 sure, 23 placed by column and sense (P), 6 guesses (G), 3 open. In words 56 of 84 are sure (0.667); a word with any P, G or open part is a hole.
+
+**Not certain.** *Rusland* and *Berlyn* (groups 5, 6) are now taken as filler before the start sign; `120^` as the start sign rests on one parallel (sep04). `763~` = *by* is a guess. `458+` closes *bekend* only as a guess; the key has *zeer*. `751~` is *geene*, and the sentence wants *geen*.
+
+**The sense.** The letter answers Hogendorp's No. 12 of 5 July 1803 (R1942), who asked for another cipher at a safe opportunity.
+
+**Next.** Buys's dispatch No. 10 of 1 April 1803 (inv. 318, scans 0313 right and 0314, about 176 groups, French decipherment beside it) has not been aligned; it may settle some of the 32 holes.
+
 ## Transcription doubts
 - `120^` (`ciphertext.txt` line 1, group 7) - read: `120^`; checked: image, decode; enlarged inspection of `R2034` shows a pointed caret `^` distinct from the rounded wave of `120~` (`dus` on `318_0369_L` line 11 group 1), so `120^` is kept open rather than decoded as `dus`
 - `528-` (`ciphertext.txt` line 3, group 6) - read: `528-`; checked: image, decode; horizontal overbar confirmed at zoom against `22 Sept 2026` correction (`320-` -> `528-`), matching `528=` = `er` (`318_R1942@264`) in `wanneer er [...] is`
@@ -330,8 +366,7 @@ The four scripts are in `order77/` (Team CIARA, CC BY 4.0, comment of 26 Decembe
 - `727"_` (`ciphertext.txt` line 6, group 4) - read: `727"_`; checked: image, decode; double stroke above `727` and trailing inflectional dash after the figure confirmed on the image (`[?Ministers]` after `tusschen eenige`)
 
 ## Remaining gaps
-- 18 open text groups (`336~`, `501`, `1+`, `120^`, `406`, `274`, `459`, `11`, `445-`, `851~`, `44`, `518+`, `616+`, `411^`, `351"`, `99~`, `693~`, `123"`) - blocker: needs-physical-access; the fourteen St Petersburg dispatches compared so far do not settle them; the booklet `NA 2.21.045 inv. 34313` (or `NA 2.21.227 inv. 335` / Museum voor Communicatie `B1 392`) would
-- 14 proposed groups (`897"` `[?naar]`, `51` `[?zelden]`, `859~` `[?gevonden]`, `585^` `[?reden]`, `877-` `[?vertrouwen]`, `739` `[?eene]`, `37` `[?wijze]`, `326-` `[?tegenwoordige]`, `461-` `[?stellen]`, `824-` `[?voor]`, `222-` `[?-s]`, `519~` `[?ge-]`, `924+` `[?-bru-]`, `727"_` `[?Ministers]`) - blocker: needs-physical-access; counted as holes until the booklet or another dispatch confirms them
+- 3 open groups (`459`, `411^`, `31+`) and 29 proposed ones (23 P and 6 G in `r2034_groups_2026-12-29.tsv`) - blocker: workable; align Buys No. 10 of 1 April 1803 (inv. 318, scans 0313-0314); after that only the booklet `NA 2.21.045 inv. 34313` (or `NA 2.21.227 inv. 335` / Museum voor Communicatie `B1 392`) can settle the rest
 
 ## Escalation
 - [x] siblings: swept all digitized Batavian diplomatic files of the `34313` network (`NA 2.01.08` inv. `214` Paris, `317–318` St Petersburg, `328` Madrid, `347` Constantinople, plus Berlin `R1944–R1946`); aligned 7 St Petersburg training dispatches (`3,340` groups) and tested on held-out 8th dispatch (`373` groups)

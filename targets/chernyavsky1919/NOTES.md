@@ -9,7 +9,7 @@ Central State Archive of Public Organisations of Ukraine (TsDAHOU), Kyiv, fond 1
 - spr. 37, f. 12: Sapozhnikov to the Central Committee of the Communist Party of Ukraine, no. 2803, the 29th at 13:20. 44 numbers. [Viewer](https://e.tsdahou.archives.gov.ua/file-viewer/23786), image 18.
 - spr. 38, f. 26: Chernyavsky, agent 137, to the same, 5 November 1919. 144 groups. [Viewer](https://e.tsdahou.archives.gov.ua/file-viewer/23787), image 49.
 
-The review compared the numbers with the archive’s online scan: all agree. The month of the first telegram, September, is from the pencil note of its reception as read in issue #4773. It is faint, and the review could not confirm it. The other contributor found no month.
+The review compared the numbers with the archive’s online scan: all agree. The month of the first telegram, September, is inferred and is not on the sheet as far as it can be read. The tape gives the day, 29; the pencil note of reception gives a faint 9 after the printed 191 (1919); the text speaks of 21 August as past; and the leaves around it in spr. 37 run from 22 September to 13 October (ff. 4-9: 22 September to 3 October, ff. 10-11: 4 October, f. 14: 13 October). The contributor of issue #4773 first read the month in the pencil note and withdrew this on 2026-12-29. The other contributor found no month. The dates of the other leaves were not compared by the review.
 
 ## Key
 

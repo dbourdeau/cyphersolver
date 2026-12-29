@@ -35,7 +35,7 @@
     "by": "llm from images",
     "source": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=19",
     "image_quality": "fair",
-    "notes": "Two transcriptions by the contributor's Claude agent (issue #4604); five groups lost on the sheet."
+    "notes": "First copy and a blind copy (29 December 2026, made without the English, the key or the first copy) by the contributor's Claude agents (issue #4604); the blind copy is the one counted (transcription.txt), the first is in transcription_first.txt. Five groups lost on the sheet, with no mark there."
    }
   }
  ],
@@ -64,7 +64,7 @@
  },
  "conditions": {
   "first_date": "2026-12-28",
-  "last_date": "2026-12-28",
+  "last_date": "2026-12-29",
   "prior_solution": {
    "exists": "partial",
    "found": "before attempt",
@@ -118,6 +118,12 @@
    "kind": "verification",
    "what": "Review of #4604: order and grid reproduced (the lost groups after group 24); count.py: 510 of 639 cells and 40 of 118 words as the key gives them.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Contributor: blind transcription from the image crops, without the English, the key or the first copy. Review, by script: 559 of 639 cells as the key gives them (first copy 510), 27 lost, 53 differ; 60 of 118 words whole (first 40); the blind copy corrects 54 cells and loses 7, 41 cells show the same other letter in both. The sheet has no question mark at the gap (contributor's correction). Class unchanged.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -133,19 +139,19 @@
    "sender or date identified"
   ],
   "provenance": "contributed",
-  "fraction_read": 0.338983,
+  "fraction_read": 0.508475,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "count.py over reading.md: 40 of 118 words stand as the key gives them; 78 have a lost or differing letter.",
+  "fraction_read_source": "count.py over reading.md with the blind transcription: 60 of 118 words stand as the key gives them; 58 have a lost or differing letter (the first copy gave 40).",
   "verification": [
    "matched control",
    "historical consistency"
   ],
   "gaps": [
    {
-    "item": "78 of 118 words with a lost or differing letter",
+    "item": "58 of 118 words with a lost or differing letter",
     "blocker": "workable",
-    "detail": "Read the 100 differing cells on the scan blind to the English; find answer 9 in print in the cable's English."
+    "detail": "A person reading the 53 differing cells on the scan; find answer 9 in print in the cable's English."
    },
    {
     "item": "25 letters of the five lost groups",
@@ -159,7 +165,7 @@
     "role": "solution",
     "date": "2026-12-28",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4604",
-    "note": "Transcription, matching of the order and reading, with Claude; CC BY 4.0."
+    "note": "Transcription (first and blind copies), matching of the order and reading, with Claude; CC BY 4.0."
    },
    {
     "who": "vandergalien",
@@ -190,9 +196,9 @@
     "reading": "reading.md",
     "summary": "The end of Lenin's answer 9 (the soviet system will win once the toilers understand the soviets give them power) and answer 10 (Russia must still fear intervention, because capitalists are stupid and greedy), then 'to be continued'.",
     "cipher_words": 118,
-    "holes": 78,
-    "read_share": 0.338983,
-    "note": "The English is clear throughout, but 78 of 118 words have a lost or differing letter; under 60%, so decoded, not read."
+    "holes": 58,
+    "read_share": 0.508475,
+    "note": "The English is clear throughout, but 58 of 118 words have a lost or differing letter in the blind transcription; under 60%, so decoded, not read."
    }
   ]
  }

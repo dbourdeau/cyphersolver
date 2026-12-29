@@ -12,7 +12,7 @@ As there are fifty dragoons of the 11th Regiment in Zacatecas already, I am orde
 
 ## 26 August 1882, Tolentino: a squadron to Teocaltiche
 
-Informed of [yours] of the 24th, received [not known] only today. I at once made [not known] a squadron of the 5th Regiment march to Teocaltiche, according to your instructions.
+Informed of [yours] of the 24th, received only today. I at once have a squadron of the 5th Regiment march to Teocaltiche, according to your instructions (the clear copy: I at once made it march).
 
 ## 26 August 1882, Aréchiga: he answers for the quiet of the state
 

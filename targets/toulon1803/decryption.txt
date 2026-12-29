@@ -1,13 +1,13 @@
-# Mechanical group-by-group decryption of DECODE R2034 (toulon1803/ciphertext.txt)
-# Keys: key_item34313_stpetersburg.tsv (27 groups) + key_additions_2026-12-24.tsv, tier SURE (8 groups), both from NA 2.01.08 inv. 317-318
-# 35 active groups counted as sure; 14 probable values marked [?...] (counted as holes; 5 of them from the order of the code book, issue #4090);
-# 18 open active groups marked [...]; opening/closing controls and 41 padding groups marked <start>, <end>, <pad>.
-<start> [...] [...] [...] Rusland Berlyn [...] eene Nieuw Cyffer [?naar] [...] op
-[?eene] secuure [?wijze] over te maaken [...] [...] [...] maar zeer [?zelden]
-gelegenheid [?gevonden] wordt zo zal wanneer er [?reden] is om in [...]
-[?tegenwoordige] Cyffer geen [...] [...] [?vertrouwen] te [?stellen] het [...] [...] om
-[?voor] staat [?-s] correspondentie [...] te [?ge-] [?-bru-] ik en het [...]
-Cyffer tusschen eenige [?Ministers] [...] [...] [...] <end> <pad> <pad> <pad> <pad>
-<pad> <pad> <pad> <pad> <pad> <pad> <pad> <pad> <pad> <pad> <pad> <pad> <pad>
-<pad> <pad> <pad> <pad> <pad> <pad> <pad> <pad> <pad> <pad> <pad> <pad> <pad>
-<pad> <pad> <pad> <pad> <pad> <pad> <pad> <pad> <pad> <pad> <pad>
+# Mechanical group-by-group decryption of DECODE R2034 (toulon1803/ciphertext.txt), 29 Dec 2026
+# Values: r2034_groups_2026-12-29.tsv (key of 29 Nov 2026, additions of 24 Dec 2026, and issue #4900).
+# 94 text groups (8-74 and 77-103): 62 sure, 29 probable or guessed [?...], 3 open [...]. [?...] and [...] are holes.
+# Groups 1-6, 75-76 and 105-110 are filler, 7 is probably the start sign, 104 probably the end sign.
+<pad> <pad> <pad> <pad> <pad> <pad> <start> eene Nieuw Cyffer [?naar] [?Petersburg]
+op eene secuure wyze over te maaken [?zaak] [...] waartoe maar zeer [?zelden]
+gelegenheid [?gevonden] wordt zo zal wanneer er [?reeden] is om in [?uw] tegenwoordig
+Cyffer geene [?genoeg] [?zaam] [?vertrouwen] te stellen het [?best(e)] [?zijn] om
+[?voor] staat [?-s] correspondentie [...] te ge- [?bru] ik en het [?kleine] Cyffer
+tusschen eenige Minister-s dien -ende hetwelk [?by] [?uw] vertrek is mede genomen
+<pad> <pad> ik [?verzoek] [?voorts] wanneer [?U] eene goed(e) [?veilige] gelegenheid
+tot over [?zenden] van Nieuw [?C] [?y] [?fer] [?beken(d)] [?-d] mogt zijn [...]
+worden daarvan te willen [?informeeren] <end> <pad> <pad> <pad> <pad> <pad> <pad>

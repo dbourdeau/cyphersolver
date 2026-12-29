@@ -23,8 +23,8 @@
     "source": "No clear copy known."
    },
    "length": {
-    "tokens": 324,
-    "distinct": 95,
+    "tokens": 325,
+    "distinct": 99,
     "unit": "code groups",
     "measured": true,
     "file": "transcription_letter1.txt"
@@ -33,7 +33,7 @@
     "by": "llm from images",
     "source": "https://bnedigital.bne.es/bd/es/viewer?id=7724863e-fb85-4429-b04b-6184d1052a87&page=297",
     "image_quality": "good",
-    "notes": "One copy by the contributor's agent, who knew a table of the key. Not compared with the image in the review. No person has checked it."
+    "notes": "One copy by the contributor's agent, who knew a table of the key. Not compared with the image in the review. No person has checked it. Version 2 of 28 December 2026 changes four places (r02, r10, v01), looked at again by the same contributor."
    },
    "read": "read in part"
   },
@@ -58,8 +58,8 @@
     "partial": false
    },
    "length": {
-    "tokens": 493,
-    "distinct": 118,
+    "tokens": 512,
+    "distinct": 121,
     "unit": "code groups",
     "measured": true,
     "file": "transcription_letter2.txt"
@@ -68,7 +68,7 @@
     "by": "llm from images",
     "source": "https://bnedigital.bne.es/bd/es/viewer?id=7724863e-fb85-4429-b04b-6184d1052a87&page=301",
     "image_quality": "good",
-    "notes": "One copy by the contributor's agent, who knew a table of the key. Not compared with the image in the review. No person has checked it."
+    "notes": "One copy by the contributor’s agent, who knew a table of the key; version 2 of 28 December 2026 adds line r06b, left out before. The review compared that line with the contributor’s published crop: all 17 signs agree. The rest was not compared with the image. No person has checked it."
    },
    "read": "read"
   }
@@ -81,7 +81,7 @@
   ],
   "summary": "The cipher of Philip III of 1610 (anover1610): numbers for letters and syllables, letter groups that keep the vowel and change the consonant, three-figure numbers and letter groups for words.",
   "symbol_kind": "digits and letters",
-  "distinct_symbols": 153,
+  "distinct_symbols": 157,
   "diacritics": {
    "used": true
   },
@@ -172,6 +172,15 @@
    ],
    "what": "27 rows added (key_additions.tsv), most from the clear copy; G = s and i = cho from letter 1. Letter 1: 122 of 147 words sure. Letter 2: 202 of 225 from the signs, 220 with the copy.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Contributor’s version 2 of the signs: a line left out of letter 2 (r06b) and three places of letter 1. Review: ../key.tsv unchanged now gives 0.783 of the letters of the clear copy (0.743 before), at most 0.384 for 200 shuffled keys. Letter 1: 123 of 147 words sure; letter 2: 211 of 232 from the signs, 228 with the copy.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -180,7 +189,7 @@
   "method_basis": "Key of the parent folder anover1610 (Alberto Garvía García, extended by Damien Bauchau and Brice Dudout). The contributor had first rebuilt a table of the same cipher from another letter with its clear text.",
   "key": "partial",
   "key_file": "key_additions.tsv",
-  "key_evidence": "The key of the parent folder, unchanged, gives 0.743 of the letters of the clear copy of letter 2 in order, against at most 0.358 for 200 shuffled keys.",
+  "key_evidence": "The key of the parent folder, unchanged, gives 0.783 of the letters of the clear copy of letter 2 in order, against at most 0.384 for 200 shuffled keys.",
   "contribution": [
    "transcription",
    "key extended or corrected"
@@ -190,10 +199,10 @@
    "contemporary decipherment",
    "matched control"
   ],
-  "fraction_read": 0.919,
+  "fraction_read": 0.926,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py: letter 1 122 of 147; letter 2 220 of 225 with the clear copy of the time (202 from the signs alone).",
+  "fraction_read_source": "decode.py: letter 1 123 of 147; letter 2 228 of 232 with the clear copy of the time (211 from the signs alone).",
   "credits": [
    {
     "who": "coforfe",
@@ -223,12 +232,12 @@
   ],
   "gaps": [
    {
-    "item": "Letter 1: 25 words",
+    "item": "Letter 1: 24 words",
     "blocker": "workable",
-    "detail": "A second copy of the signs from the image, with this key, is the next step."
+    "detail": "Three places were looked at again on 28 December 2026 by the same contributor; a copy by a second reader is the next step."
    },
    {
-    "item": "Letter 2: C22?, 1? and line ends of f. 298v",
+    "item": "Letter 2: 1? and line ends of f. 298v",
     "blocker": "illegible",
     "detail": "inner margin; the clear copy is cut at the edge too"
    }
@@ -245,9 +254,9 @@
     "translation": "translation.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.83,
+    "read_share": 0.837,
     "cipher_words": 147,
-    "holes": 25,
+    "holes": 24,
     "summary": "Roca is to go to the Count and tell him everything. The king will protect him and his companions, and will not hand them over even if the King of France asks.",
     "reading_review": {
      "grade": "B",
@@ -268,9 +277,9 @@
     "translation": "translation.md",
     "language": "es",
     "state": "read",
-    "read_share": 0.978,
-    "cipher_words": 225,
-    "holes": 5,
+    "read_share": 0.983,
+    "cipher_words": 232,
+    "holes": 4,
     "summary": "Philip III thanks Carlos Roca for his zeal, sends him to the Count of Fuentes to settle what is to be done, and promises a reward. A note says that the signed original stays in Spain for safety.",
     "reading_review": {
      "grade": "A",
