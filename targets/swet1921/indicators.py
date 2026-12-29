@@ -26,7 +26,8 @@ def order(s):
 
 
 DIGIT = {x: str(i) for i, row in enumerate(read("decimal.txt").splitlines()) for x in row.split()}
-BANK = {r["code"]: order(r["order"]) for r in rows("pool.tsv")}
+# pool_added.tsv: orders published in other folders later. Those folders check that pool.tsv does not hold them.
+BANK = {r["code"]: order(r["order"]) for f in ("pool.tsv", "pool_added.tsv") for r in rows(f)}
 HELD = json.loads(read("reserve.json"))
 
 
