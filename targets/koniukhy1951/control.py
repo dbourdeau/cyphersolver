@@ -7,7 +7,7 @@ quantized x100) trained on external 1945-1949 UPA/OUN clear Ukrainian prose
 zero overlap with avr.org.ua 22227).
 
 Runs 5,000 random permutations of the key's value multiset across:
-  1. all_valued: all 89 valued letter signs (punctuation signs 1/9, 3/9, 5/25 excluded),
+  1. all_valued: all 89 valued letter signs (punctuation signs 1/9, 3/9, 4/9, 5/25 excluded),
   2. repeat_only_ge2: strict repeat-confirmed signs (>=2 occurrences),
   3. repeat_only_ge3: high-frequency signs (>=3 occurrences),
   4. split_f154_155_to_f156: shared signs from ff. 154-155 (Entries 4-7) scored strictly on f. 156 (Entries 1-3),
