@@ -1,41 +1,41 @@
 {
  "folder": "kaspij1920",
  "sources": {
-  "key": "key.tsv",
-  "transcription": "61-II.txt, 109.txt, 162.txt, 126.txt, 8530-14.txt, 8530-lwow.txt, 8533-14.txt, 8533-5.txt, 88.txt, 9559.txt",
-  "reading": "61-II-ru.md, 109-ru.md, 162-ru.md, 126-ru.md, 8530-14-ru.md, 8530-lwow-ru.md, 8533-14-ru.md, 8533-5-ru.md, 88-ru.md, 9559-ru.md"
+  "key": "key.tsv, key_additions.tsv",
+  "transcription": "61-II.txt, 109.txt, 162.txt, 126.txt, 8530-14.txt, 8530-lwow.txt, 8533-14.txt, 8533-5.txt, 88.txt, 9559.txt, 9546.txt, 9546-lwow.txt, 9562.txt, 9563.txt, 9579.txt",
+  "reading": "61-II-ru.md, 109-ru.md, 162-ru.md, 126-ru.md, 8530-14-ru.md, 8530-lwow-ru.md, 8533-14-ru.md, 8533-5-ru.md, 88-ru.md, 9559-ru.md, 9546-ru.md, 9546-lwow-ru.md, 9562-ru.md, 9563-ru.md, 9579-ru.md"
  },
  "word_basis": "words of the reading in the cipher passages",
  "words": {
-  "exact": 193,
+  "exact": 320,
   "i/y": 0,
   "polyphony": 0,
-  "marked": 146,
+  "marked": 160,
   "silent": 0,
   "dropped": 0,
-  "unread": 259,
-  "no-value": 87,
+  "unread": 247,
+  "no-value": 55,
   "added": 0,
-  "counted": 598,
-  "exact_pct": 32.3,
-  "exact_iy_pct": 32.3,
-  "exact_iy_polyphony_pct": 32.3,
+  "counted": 727,
+  "exact_pct": 44.0,
+  "exact_iy_pct": 44.0,
+  "exact_iy_polyphony_pct": 44.0,
   "unmarked_pct": 0.0
  },
  "units": {
-  "exact": 1831,
+  "exact": 2662,
   "i/y": 0,
   "polyphony": 0,
-  "marked": 54,
+  "marked": 76,
   "silent": 0,
   "dropped": 0,
-  "unread": 1852,
-  "no-value": 567,
+  "unread": 1744,
+  "no-value": 369,
   "added": 0,
-  "counted": 3737,
-  "exact_pct": 49.0,
-  "exact_iy_pct": 49.0,
-  "exact_iy_polyphony_pct": 49.0,
+  "counted": 4482,
+  "exact_pct": 59.4,
+  "exact_iy_pct": 59.4,
+  "exact_iy_polyphony_pct": 59.4,
   "unmarked_pct": 0.0
  },
  "lines_without_reading": [],
@@ -43,64 +43,86 @@
  "declared_polyphony": {},
  "values_read_per_sign": {
   "74": {
-   "w": 94,
+   "w": 122,
    "s": 1
   },
   "50": {
-   "n": 130,
+   "n": 181,
    "q": 1,
    "e": 1
   },
   "40": {
-   "i": 152,
-   "e": 22,
+   "i": 201,
+   "e": 27,
    "n": 2,
    "s": 1,
    "q": 1
   },
   "99": {
-   "a": 189,
+   "a": 256,
    "o": 2,
    "p": 2
   },
   "22": {
-   "t": 104,
+   "t": 155,
    "r": 1,
-   "b": 1
+   "b": 1,
+   "z": 1
   },
   "71": {
-   "r": 137,
-   "q": 1
+   "r": 191,
+   "q": 1,
+   "s": 1
+  },
+  "20": {
+   "h": 13,
+   "n": 1
   },
   "77": {
-   "u": 36,
-   "k": 2
+   "u": 57,
+   "k": 2,
+   "l": 1
   },
   "19": {
-   "p": 64,
+   "p": 92,
    "m": 1,
    "e": 1,
    "q": 1
   },
+  "11": {
+   "b": 46,
+   "f": 1
+  },
   "93": {
-   "o": 208,
-   "a": 2,
-   "c": 2
+   "o": 295,
+   "a": 3
   },
   "23": {
-   "z": 32,
+   "z": 47,
    "t": 1
   },
   "39": {
-   "c": 25,
+   "c": 27,
    "a": 1
+  },
+  "84": {
+   "s": 2,
+   "w": 1
+  },
+  "72": {
+   "r": 1,
+   "h": 1
   }
  },
  "most_values_on_one_sign": 5,
  "values_read_per_sign_3_times_or_more": {
   "40": {
-   "i": 152,
-   "e": 22
+   "i": 201,
+   "e": 27
+  },
+  "93": {
+   "o": 295,
+   "a": 3
   }
  },
  "most_values_on_one_sign_3_times_or_more": 2,

@@ -8,11 +8,11 @@ ala v ava- sledite dal bystro nemog-
 
 ⟦… [in the] direction of [Astrakhan?].⟧
 
-⟦[Guryev?] has [forty?] [thousand?] [poods?] of bread in [stock?] [altogether?]. The [population] of the whole district is […] [thousand?]. Until the [navigation season?] there are […] [months?].⟧
+⟦[Guryev?] has [forty?] [thousand?] [poods?] of bread in [stock?] [altogether?]. The [population] of the whole district is [90] [thousand?]. Until the [navigation season?] there are [5] [months?].⟧
 
-⟦[Horse-drawn] transport is disrupted. From where shall we [supply] the military [units] and the [population]?⟧
+⟦[Horse-drawn] transport is disrupted. From where shall we [supply] the military units and the [population]?⟧
 
-⟦[I ask] [for clarification?] whether that person [acted] [lawfully], [on?] whom the [execution?] of [tasks] [was] […].⟧
+⟦I ask [for clarification?] whether that person [acted] [lawfully], [on?] whom the [execution?] of [tasks] [was] […].⟧
 
 nr 147- zapp dk op (other stations interfering)
 

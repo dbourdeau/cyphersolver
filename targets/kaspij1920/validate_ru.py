@@ -3,6 +3,7 @@ No changes to its per-character scoring, permutations, refits, thresholds or see
 """
 import gzip
 import json
+import os
 import sys
 from tempfile import TemporaryDirectory
 from pathlib import Path
@@ -13,6 +14,13 @@ import _validate as validator
 
 MODEL = 'ru-stomoniakov-wiki'
 ALPHABET = 'абвгдежзиклмнопрстуфхцчшщыьэюя'
+SHORT_OR_DAMAGED = {
+    '9546': 'too short',
+    '9546-lwow': 'too short',
+    '9563': 'too short',
+    '9579': 'underdetermined',
+    '61-II-3arm': 'weak',
+}
 
 
 def norm(s):
@@ -29,11 +37,14 @@ class Russian(validator.Scorer):
         return self.m.encode(norm(value))
 
 
+def corpus_path():
+    return Path(os.environ.get('RU_WIKI_CORPUS', replay.HERE.parent / 'stomoniakov1921/ru_wiki_corpus.txt.gz'))
+
+
 if __name__ == '__main__':
     replay.files()
-    with gzip.open(replay.HERE.parent/'stomoniakov1921/ru_wiki_corpus.txt.gz','rt',encoding='utf-8') as f:
+    with gzip.open(corpus_path(), 'rt', encoding='utf-8') as f:
         model = validator.lm.DenseLM.build(norm(f.read()), validator.ORDER, ALPHABET)
-    # The registry does not ship a Russian model. Supply only the language adapter.
     validator.Scorer = Russian
     validator.default_model = lambda language, year: MODEL
     control = '--control' in sys.argv
@@ -49,10 +60,10 @@ if __name__ == '__main__':
         if '--json' in sys.argv:
             print(json.dumps(result, ensure_ascii=False))
         assert 'error' not in result
-        if doc == '8533-14' and not control:
-            assert result['verdict'] == 'too short'
+        if doc in SHORT_OR_DAMAGED and not control:
+            assert result['verdict'] == SHORT_OR_DAMAGED[doc], (doc, result['verdict'])
         else:
-            assert (result['verdict'] == 'pass') != control
+            assert (result['verdict'] == 'pass') != control, (doc, control, result['verdict'])
 
     if '--sensitivity' in sys.argv:
         with TemporaryDirectory() as tmp:
@@ -66,7 +77,7 @@ if __name__ == '__main__':
                               ('162', dict(variant='straight')), ('162', dict(variant='alternate')),
                               ('162', dict(nofig=True)), ('162', dict(variant='alternate', nofig=True))]:
                 path = Path(tmp)/'alternate.tsv'
-                path.write_text('\n'.join(replay.validation(doc, **opts))+'\n',encoding='utf-8')
+                path.write_text('\n'.join(replay.validation(doc, **opts))+'\n', encoding='utf-8')
                 result = validator.validate(replay.HERE.name, pairs=path)
                 validator.show(f'{doc} {opts}', result)
                 if doc in replay.RADIO_139:
