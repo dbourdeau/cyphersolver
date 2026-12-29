@@ -1,0 +1,237 @@
+{
+ "schema_version": 1,
+ "target": "dandini1580r73/beling_modena1580",
+ "title": "Cardinal Tolomeo Gallio to Mgr Anselmo Dandini, Rome, 4 April 1580 (Modena, Biblioteca Estense, Autografoteca Campori, Giovio [misfiled], cc. 3-8): resolves open R73 nomenclator 466+=perche, confirms 144+=N.S. and 824+=V.S., adds four nomenclator codes",
+ "documents": [
+  {
+   "id": "Modena_c7r_1580-04-04",
+   "read": "read",
+   "shelfmark": "Modena, Biblioteca Estense Universitaria, Raccolta Campori, Autografoteca Campori, Lettera G, Giovio, Paolo (vescovo) (1483-1552) [misfiled], cc. 3-8 (cipher c. 7r; contemporary decipherment c. 5r)",
+   "date": "4 April 1580",
+   "year": 1580,
+   "country": "Papal States",
+   "route": "Rome -> Paris (French court)",
+   "places": {
+    "from": "Rome",
+    "to": "Paris"
+   },
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "partial": false,
+    "source": "Contemporary clerk's decipherment on c. 5r (headed 'Cifra con l[ette]re di Roma di 4 Aprile 80'), transcribed in contemporary_c5r.txt; address and summary docket on c. 3r."
+   },
+   "length": {
+    "tokens": 374,
+    "distinct": 41,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://edl-jarvis.cultura.gov.it/images/iiif/db/1195958c-27c5-4e79-9786-1ccc3cb086b9/full/1200,/0/default.jpg",
+    "image_quality": "good",
+    "notes": "Ink-first transcription of all 22 lines on c. 7r (16 cipher runs, 374 tokens excluding 4-token closing pad 12 36 32 42 = gpsb) from 1200 px IIIF scan and upscaled line crops; two small ink-corrosion holes on L11 destroy one 2-digit code each."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Papal Secretariat homophonic numerical nomenclator of dandini1580r73 (two-digit even-ending letter homophones and three-digit nomenclator groups), extended here with 466+=perche (closing an open R73 gap), 400=Scotia, 844+=denaro, 888+=havendo, 344.=ugonotti, and confirming 144+=N.S. and 824+=V.S.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2-3",
+   "separation": "contiguous"
+  },
+  "distinct_symbols": 41,
+  "diacritics": {
+   "used": true,
+   "note": "Dot above or cross/stroke after a 3-digit nomenclator group (e.g. 344.=ugonotti vs 344+=re)."
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 2,
+   "max_per_consonant": 1
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 17,
+   "kinds": [
+    "common words",
+    "titles",
+    "names"
+   ],
+   "unread_groups": 0
+  },
+  "nulls": {
+   "present": true,
+   "count": 1
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "notes": "Single stray leading digit 9 on L01 before 988+; four regular letter codes (12 36 32 42 = gpsb) serve as closing padding on L22."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "before attempt",
+   "used": true,
+   "where": "Base key D3190 recovered by George Lasry (DECODE, Oct 2020; targets/dandini1580r73). Contemporary clerk's decipherment on Modena c. 5r (contemporary_c5r.txt). Ivan Cloulas, Correspondance du nonce en France Anselmo Dandino (1578-1581) (1970) calendars Vatican copies; not consulted here."
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Beling set the task and rules; AI agents located the misfiled Modena witness, transcribed c. 7r and c. 5r from public Estense IIIF scans, applied Lasry's D3190 key, resolved 466+=perche and four new nomenclator codes, and ran decode, control, replay, and statistical checks. No person has checked the scans or reading.",
+  "tools": [
+   "targets/dandini1580r73/beling_modena1580/decode.py",
+   "targets/dandini1580r73/beling_modena1580/control.py",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Located misfiled Modena Estense witness (Giovio, Paolo, cc. 3-8; 4 April 1580) and transcribed all 374 cipher tokens on c. 7r (plus 4-token closing pad) and the contemporary clear copy on c. 5r.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Applied Lasry's D3190 letter and nomenclator table from dandini1580r73, resolved open R73 code 466+=perche, confirmed 144+=N.S. and 824+=V.S., and added 400=Scotia, 844+=denaro, 888+=havendo, and 344.=ugonotti: 109/113 cipher words exact key-alone (96.5%), 113/113 confirmed by c. 5r.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "first_break": false,
+  "method": "read with known key",
+  "method_basis": "Applies George Lasry's D3190 key (targets/dandini1580r73) to a newly located Modena archival witness (4 April 1580, misfiled under Paolo Giovio), closing open R73 nomenclator group 466+=perche, confirming 144+=N.S. and 824+=V.S., and adding four new nomenclator entries against the contemporary c. 5r decipherment.",
+  "key_file": "key.tsv",
+  "key_evidence": "All 23 used two-digit letter codes match Lasry's D3190 key; 466+=perche, 144+=N.S., 824+=V.S., 400=Scotia, 844+=denaro, 888+=havendo, and 344.=ugonotti are confirmed verbatim by c. 5r, and 466+=perche reads directly in Vatican R73 f. 89r.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "fraction_read": 0.965,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 109 of 113 cipher words exact key-alone (96.5%, 4 holes: L06 slip senuito, L07 quantota, L11 two paper holes); 113 of 113 (100.0%) confirmed by contemporary decipherment c. 5r.",
+  "verification": [
+   "contemporary decipherment",
+   "matched control",
+   "historical consistency",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "lasry",
+    "role": "prior solution",
+    "date": "2020-10-24",
+    "source": "targets/dandini1580r73",
+    "note": "Recovered base key D3190 on DECODE R73 (ASV Francia 283C ff. 89r-90r)."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1580-04-17",
+    "note": "Contemporary clerk's decipherment on Modena c. 5r (received 17 April 1580 per c. 3r docket)."
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: located misfiled Modena Estense witness (Giovio, Paolo, cc. 3-8; 4 April 1580) in the dandini1580r73 key."
+   },
+   {
+    "who": "ajbeling",
+    "role": "key corrected",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: transcribed 374 tokens on c. 7r, resolved open R73 nomenclator 466+=perche, confirmed 144+=N.S. and 824+=V.S., and added 400=Scotia, 844+=denaro, 888+=havendo, 344.=ugonotti, with replay."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Two ink-corrosion holes on L11 (gener[a], scand[a]lo)",
+    "blocker": "illegible",
+    "detail": "Physical holes in the manuscript paper eat one 2-digit group each; both letters are confirmed by c. 5r."
+   },
+   {
+    "item": "Two encipherer/clerk quirks (L06 senuito for seguito, L07 quantota for quanto)",
+    "blocker": "no-key-material",
+    "detail": "Unambiguous on the scan; both words are confirmed by c. 5r."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "Modena_c7r_1580-04-04",
+    "label": "Gallio to Dandini, Rome, 4 April 1580 (Modena c. 7r)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "contemporary": "contemporary_c5r.txt",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read",
+    "read_share": 0.965,
+    "cipher_words": 113,
+    "holes": 4,
+    "cipher_markup": "⟦⟧",
+    "summary": "Cardinal Tolomeo Gallio replies to nuncio Anselmo Dandini on a Jesuit proposal to free the King of Scotland, directs him to press King Henri III's confessor openly about the King's scandalous affair with a nun, and instructs him to raise reports of evening Huguenot assemblies summoned by bells and Huguenots staying openly in Paris colleges."
+   }
+  ],
+  "notes": "No image in the repository; Modena Estense IIIF scans (CC BY-NC-SA) are linked in sources.tsv.",
+  "validation": {
+   "date": "2026-12-29",
+   "model": "it-cinquecento",
+   "file": "validation.tsv",
+   "tokens": 371,
+   "types": 40,
+   "tokens_per_type": 9.28,
+   "score": -2.149,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -3.914,
+     "sd": 0.307,
+     "max": -3.236,
+     "z": 5.8,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.693,
+     "sd": 0.038,
+     "max": -2.651,
+     "z": 14.1,
+     "p": 0.1429
+    }
+   },
+   "power": -2.112,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.149; polyphony 0.0; 2 unread tokens left out; annealer on real text reached -2.112"
+  }
+ }
+}
