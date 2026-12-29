@@ -1,0 +1,213 @@
+{
+ "schema_version": 1,
+ "target": "valdes1916",
+ "title": "Major J. M. Valdés (Mexico City) to Lic. José G. Aguilar (Cuernavaca): part-cipher telegram in Clave Nº 11, 6 December 1916",
+ "documents": [
+  {
+   "id": "182 p. 205-206",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/182, PDF pp. 205-206 (stamped 157-158)",
+   "date": "1916-12-06",
+   "year": 1916,
+   "country": "Mexico",
+   "route": "Major J. M. Valdés, Mexico City -> Lic. José G. Aguilar, Srio. de Gob., Cuernavaca",
+   "places": {
+    "from": "Mexico City",
+    "to": "Cuernavaca"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Handwritten received telegram (Telégrafos Federales Forma 11, no. 3, 2 sheets, headed 'Clave No 11') with 69 two-digit cipher numbers interleaved with clear Spanish; no contemporary decipherment."
+   },
+   "length": {
+    "tokens": 69,
+    "distinct": 28,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_182.pdf#page=205",
+    "image_quality": "good",
+    "notes": "Handwritten hyphen-separated two-digit numbers read from 4x enlargements; one doubtful digit (p. 205 L1 group 2: 73 without crossbar vs 13) settled by context rule."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Clave No 11: Mexican 3x10 homophonic permuted-column numerical table (column order 7,0,4,3,5,8,9,6,2,1; paired rows 1x/2x = a-j, 7x/8x = l-u, single row 0x = v,x,y,z; 24-letter alphabet omitting ch, k, ll, ñ, w).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 28,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Catalogued as unread ('sin lectura') in Montalvo's Zenodo AHSEDENA index v5 (https://doi.org/10.5281/zenodo.25734115, entry N1737; neighbouring leaves pp. 197-220 checked with no clear copy); no prior reading found in this repository or in print."
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules. AI agents transcribed both sheets from 4x enlargements, identified the 3x10 homophonic grid structure, recovered the key by ciphertext-only simulated annealing, and ran mechanical replay and permutation controls. No person has checked the images or the reading.",
+  "tools": [
+   "targets/valdes1916/derive_key.py",
+   "targets/valdes1916/decode.py",
+   "targets/valdes1916/control.py",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "gemini"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Visually transcribed all 69 two-digit cipher numbers and interspersed clear Spanish from AHSEDENA XI/481.5/182, PDF pp. 205-206 (4x enlargements).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "sibling key",
+   "what": "Tested all numeric keys in targets/ against the 69 groups; none produced Spanish.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "solver",
+   "technique": [
+    "frequency analysis",
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Observed homophonic tens-row pairs (1x=2x, 7x=8x) plus row 0x (04, 07); collapsing by units digit yielded IC 0.0648 across 16 symbols. Bijective Spanish 5-gram simulated annealing recovered 'oro nacional', 'pagarlos', and 'liquido a', exposing the 3x10 alphabetical column order (7,0,4,3,5,8,9,6,2,1) which locked 07=v (cvs.) and 04=y (sesenta y cinco).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "5,000-trial random permutation control (control.py) on the 12 straight-read words (61 tokens, 27 types, es-modern 4-gram): real -2.293991 vs null mean -5.571442 (sd 0.568739, max -3.595875, z = 5.76, 0/5,000 exceedances, p = 0.000200). Official docs/_validate.py reported score -2.544 (polyphony 0.0), verdict 'too short' (55 scored letters < 80-letter floor).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Mechanical replay (docs/_replay.py valdes1916 --check) reproduces the reading with 0.0% unmarked differences (12/13 words exact, 1 bracket-marked slip [l]iquidar; 68/69 units exact). decode.py --check verifies 12/13 cipher words read (92.3%; 11/13 = 84.6% from image alone).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "first_break": true,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Tens-row pairing (1x=2x, 7x=8x) and bijective Spanish 5-gram simulated annealing, verified by the exact 3x10 alphabetical column order (7,0,4,3,5,8,9,6,2,1) and 5,000-trial permutation control.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "key_evidence": "28 distinct codes attested in the telegram, all matching the 3x10 alphabetical grid (a-j in 1x/2x, l-u in 7x/8x, v and y in 0x); 16 unattested grid cells inferred by row/column order.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9231,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 12 of 13 cipher words read (92.3%; 11/13 = 84.6% from image alone without settling doubtful 73/13 in 'no'), 1 hole ([l]iquidar, 82 for 87); 68 of 69 groups exact (98.6%). Short-text floor (< 40 words, <= 2 holes) applies under both counts.",
+  "verification": [
+   "statistical test",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 61,
+   "types": 27,
+   "tokens_per_type": 2.26,
+   "score": -2.544,
+   "verdict": "too short",
+   "notes": "55 scored letters (below the 80-letter floor of _validate.py); polyphony 0.0; 8 tokens of hole word [l]iquidar left out (?). Separate 5,000-trial permutation test in control.py gives real -2.294 vs null -5.571 (sd 0.569, z = 5.76, 0/5,000 exceedances, p = 0.0002)."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: first break, transcription, Clave No 11 3x10 homophonic key recovery, mechanical replay, permutation control, reading, and translation."
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-29",
+    "note": "Ciphertext-only recovery of Clave No 11 (cols 7,0,4,3,5,8,9,6,2,1; rows 1x/2x, 7x/8x, 0x)."
+   },
+   {
+    "who": "montalvo",
+    "role": "pointer",
+    "date": "2026-12-29",
+    "note": "Zenodo AHSEDENA index v5, entry N1737 (catalogued as unread 'sin lectura')."
+   }
+  ],
+  "notes": "No image in the repository; scans are linked to Memórica México.",
+  "texts": [
+   {
+    "doc": "182 p. 205-206",
+    "label": "6 December 1916: Major J. M. Valdés to Lic. José G. Aguilar",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "Valdés reports that the Railways Directorate refuses to settle for railroad ties at 75 centavos national gold each, offers only 65, and asks whether to accept 65 and whom to approach for expenses.",
+    "cipher_words": 13,
+    "holes": 1,
+    "read_share": 0.9231,
+    "note": "Short-text floor (< 40 cipher words, <= 2 holes). 12/13 words read (11/13 from image alone without settling doubtful 73/13 in 'no')."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "[l]iquidar (82 22 88 71 12 23 27 89)",
+    "blocker": "no-key-material",
+    "detail": "one-digit slip on the only surviving copy (82=t for 87=l, same tens-row 8x); sense is clear."
+   }
+  ]
+ }
+}
