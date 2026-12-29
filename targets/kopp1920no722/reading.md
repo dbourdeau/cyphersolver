@@ -23,7 +23,7 @@ R14: sedmetobstppopostanavlen
 R15: iwxssvetaminvstvovaxsape
 R16: gaxedetskorovxpanijxlomd
 R17: onabukareststekastnosttd
-R18: biapredstavleniiafvoeksa
+R18: biapredstavleniiafvoek?a
 R19: reorqanivaeiiamaloixanta
 R20: nlyxkotoryivbytdostqxion
 R21: eskuuvuvarskanexsapegaxo

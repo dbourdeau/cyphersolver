@@ -1,6 +1,6 @@
 # zarkh1921no597: Zarkh (via Viktor Kopp) to Andrey Lezhava, Berlin to Moscow, 4 July 1921: SWET Radiogram Nr 597 urgently requesting 80 million German marks for impending industrial and agricultural machinery order payments (CAW-WBH I.301.8.660/2 pp. 36-37, catalogue 9000)
 
-Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `49 / 104 = 47.12%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `339 / 431 = 78.7%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (250 DPI follow-up scan check completed 29 Dec 2026; strict cipher-word share `51 / 105 = 48.57%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `345 / 431 = 80.0%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -13,11 +13,11 @@ Berlin-to-Moscow SWET Radiogram Nr 597 of 4 July 1921 (internal Berlin Vneshtorg
 
 ### Deciphered Text (`reading.md`)
 
-> [Для] Лежавы. Ввид[у] [п]редсто[я]щих сро[чны]х крупных плате[же]и [по] нарядам пятьдеся[т] [четыре] зпт шестьде[сят] во[сем]ь зпт семьде[сят] [чет]ыре зпт девяно[ст]о семь зпт восемь[деся]т двадцать восе[м]ь черта девяносто [шесть] черта ш[е]сть зпт ст[о] девять зпт сто [ч]е[ты]ре [з]пт сто [т]ринад[ц]а[ть] зпт сто четырна[дца]ть зпт сто два[дц]а[ть] т[р]и зп[т] сто д[вадца]ть дев[я]ть зпт ст[о] [пя]тьдесят один зп[т] ст[о] [т]ридцать один [тире] [д]вадц[а]ть [ш]есть [запя]тая также по стар[ы]м [нар]яд[а]м на се[ль]ско[хоз]яиствен[н]ые маши[ны] просим дать распо[ряже]ние о срочном пе[рев]о[де] нам вось[м]идесяти ми[ллио]нов маро[к]. [С] перево[д]ом [не]обходимо поспешить [ин]аче приостано[ви]т[ся] отпра[в]ка товаров [и] [вы]растут крупны[е] по[ртов]ые зпт за[фрахто]ван[н]ые п[аро]хо[ды] [принес]ут убытки. Те[легра]фируите. Два [и]юл[я]. Номер один восе[м]ь два а. Зарх.
+> [Для] Лежавы. Ввид[у] [п]редстоящих сро[чны]х крупных плате[же]и [по] нарядам пятьдеся[т] [четыре] зпт шестьде[сят] [дев]ять зпт семьде[сят] [чет]ыре зпт девяно[ст]о семь зпт восемь[десят] зпт двадцать восе[м]ь черта девяносто [шесть] черта ш[е]сть зпт ст[о] девять зпт сто [ч]е[ты]ре [з]пт сто тринад[ц]а[ть] зпт сто четырна[дца]ть зпт сто два[дц]а[ть] т[р]и зпт сто д[вадца]ть дев[я]ть зпт ст[о] [пя]тьдесят один зп[т] [сто] [т]ридцать один [тире] двадцать [ш]есть [запя]тая также по стар[ы]м [нар]я[да]м на се[ль]ско[хоз]яиствен[н]ые маши[ны] просим дать распо[ряже]ние о срочном пе[рев]о[де] нам восьмидесяти ми[ллио]нов маро[к]. [С] перево[д]ом [не]обходимо поспешить [ин]аче приостано[ви]т[ся] отпра[в]ка товаров [и] [вы]растут крупны[е] по[ртов]ые зпт заф[рахто]ванные п[аро]ход[ы] [принес]ут убытки. Те[лег]рафируите. Два [и]юл[я]. Номер один восе[м]ь два а. Зарх.
 
 ### English Translation (`translation.md`)
 
-> For Lezhava. In view of impending urgent large payments on orders 54, 68, 74, 97, 80, 28/96/6, 109, 104, 113, 114, 123, 129, 151, 131-26, as well as on old orders for agricultural machinery, we request instructions for an urgent transfer to us of eighty million marks. It is necessary to hurry with the transfer, otherwise the shipment of goods will be halted, large port charges will mount, and chartered steamers will incur losses. Telegraph. 2 July. No. 182/a. Zarkh.
+> For Lezhava. In view of impending urgent large payments on orders 54, 69, 74, 97, 80, 28/96/6, 109, 104, 113, 114, 123, 129, 151, 131-26, as well as on old orders for agricultural machinery, we request instructions for an urgent transfer to us of eighty million marks. It is necessary to hurry with the transfer, otherwise the shipment of goods will be halted, large port charges will mount, and chartered steamers will incur losses. Telegraph. 2 July. No. 182/a. Zarkh.
 
 ## 2. Cryptographic Parameters and Quantitative Controls
 
@@ -35,7 +35,7 @@ Berlin-to-Moscow SWET Radiogram Nr 597 of 4 July 1921 (internal Berlin Vneshtorg
 
 ## Remaining gaps
 
-- 59 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet - blocker: workable; Polish radio-intercept copy in I_301_8_660_2.pdf pp. 36-37 with no parallel NARA M316 or Moscow outgoing copy staged
+- 54 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet - blocker: illegible; Polish radio-intercept copy in I_301_8_660_2.pdf pp. 36-37 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 
@@ -59,7 +59,10 @@ An AI agent opened the page in the public PDF and compared part of the groups wi
 
 The other groups have to be compared too, above all those with a 2, a 9, or a 7 after a 5.
 
-### 220 DPI scan verification (25 Dec 2026)
-Review note (25 Dec 2026): on pp. 36-37 the group changed to `51294` shows a barred 7, so `57294` stands on the sheet (no effect on the count). Some groups still look different from `transcription.txt`: `25302` (file `35302`), `41821` (`41851`), `16612` (`46612`), `42848` (`42248`), `10730` (`10750`), and less surely `59016` (`59086`), `54298` (`57298`) and `48249` (`48549`). They are not changed here.
+### 220/250 DPI scan verification (25 & 29 Dec 2026)
+- Follow-up 250 DPI scan check (29 Dec 2026, #3850): inspected all 9 flagged groups on pp. 36–37 at 250 DPI and confirmed all 9 against clerk Kocinski's hand:
+  - p. 36: `51294 -> 57294` (unmistakable crossed `7`, reverting earlier `57294 -> 51294`), `35302 -> 25302` (closed-loop `2`), `41851 -> 41821` (closed-loop `2`; restores `ны` in `заф[рахто]ванные`), `46612 -> 16612` (pointed-apex `1`, whereas every `4` on p. 36 is open-top), `48549 -> 48249` (closed-loop `2`, no `5` top bar).
+  - p. 37: `42248 -> 42848` (closed figure-`8`; restores `ять` -> `[дев]ять`, correcting order `68` to `69`), `10750 -> 10730` (smooth `3`; restores exact `зпт` between `восемь[десят]` and `двадцать`), `59086 -> 59016` (overwritten dark `1` with no figure-8 loops; restores exact `двадцать`), `57298 -> 54298` (open-top `4` matching `57451` directly below).
+  - Strict exact cipher-word share rises from `49/104` (`47.12%`) to **`51/105` (`48.57%`)** (`345/431 = 80.0%` exact scored pairs, `0.0%` unmarked differences); 5,000-trial controls pass with `z = 6.12` (table), `z = 9.96` (transposition), `z = 10.15` (stream), all `0/5,000`.
 
-Eleven visually confirmed handwriting corrections applied after 220 DPI inspection of clerk Kocinski's hand (barred 7 vs unbarred 1, v-hook 5, open-hook 2 vs figure-8): grp[50] 57799 -> 51799 (restores Те[лег]рафируите), grp[54] 57273 -> 51273 (15 93 14 = зпт; kept marked зп[т] only due to DP tie with adjacent 65=ta in [сто]), grp[57] 17088 -> 51088 (restores заф[рахто]ван[н]ые and п[аро]ход[ы]), grp[68] 46579 -> 46519 (restores зпт), grp[70] 59888 -> 59828 (open-hook 2 between two figure-8s; restores восьмидесяти), grp[90] 92141 -> 97141 (barred 7), grp[91] 57294 -> 51294 (unbarred 1), grp[100] 24957 -> 24951 (unbarred 1), grp[143] 98080 -> 98020 (open-hook 2; restores [п]редстоящих), grp[145] 57457 -> 57451 (digit 2 barred 7 preserved, digit 5 unbarred 1; restores тринад[ц]а[ть]), and grp[147] 57382 -> 51382 (restores [д]вадцать). grp[93] was verified at 220 DPI as 68326 (already 68326 in transcription.txt). Strict exact cipher-word share rises from 45/104 (43.3%, not read) to 49/104 (47.1%, read in part); remaining 55 marked words stem from 6 wire-dropped groups and ink-confirmed reception slips (blocker set to illegible).
+Earlier 25 Dec 2026 220 DPI corrections retained: grp[50] `57799 -> 51799`, grp[54] `57273 -> 51273`, grp[57] `17088 -> 51088`, grp[68] `46579 -> 46519`, grp[70] `59888 -> 59828`, grp[90] `92141 -> 97141`, grp[100] `24957 -> 24951`, grp[143] `98080 -> 98020`, grp[145] `57457 -> 57451`, and grp[147] `57382 -> 51382`. Remaining 54 marked words stem from 6 wire-dropped groups and ink-confirmed reception slips (blocker: illegible).
