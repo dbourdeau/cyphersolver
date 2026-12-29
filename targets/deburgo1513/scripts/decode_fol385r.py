@@ -1,13 +1,8 @@
 #!/usr/bin/env python3
-"""Mechanical decoder for all six Andrea de Burgo / Paulus de Laude documents using key_fol385r.tsv.
+"""Mechanical decoder for HHStA RK Maximiliana 32-2-6 view 16 using key_fol385r.tsv.
 Generates:
-  - decryption_fol385r.txt (all 6 documents)
-  - validation_32-2-6_view16.tsv
-  - validation_24-4-32.tsv
-  - validation_26-4-9_delta.tsv
-  - validation_42-1-9-4.tsv
-  - validation_42-1-9-5.tsv
-  - validation.tsv (combined across the 5 read passages: 32-2-6 view 16 + 24-4-32 pp. 01-05 + 26-4-9 Delta + 42-1-9-4 + 42-1-9-5)
+  - decryption_fol385r.txt
+  - validation.tsv
 Supports --check to verify decryption_fol385r.txt reproduces byte-identically.
 """
 import os
@@ -16,16 +11,10 @@ import sys
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KEY_FILE = os.path.join(HERE, "key_fol385r.tsv")
+TX_FILE = os.path.join(HERE, "transcription", "32-2-6_view16_fol385r.txt")
 OUT_DEC = os.path.join(HERE, "decryption_fol385r.txt")
+OUT_VAL = os.path.join(HERE, "validation.tsv")
 
-DOCS = [
-    ("32-2-6_view16", "transcription/32-2-6_view16_fol385r.txt", "validation_32-2-6_view16.tsv", True),
-    ("24-4-32_p01-05", "transcription/24-4-32_fol385r.txt", "validation_24-4-32.tsv", True),
-    ("26-4-9_view4_delta", "transcription/26-4-9_view4_fol385r.txt", "validation_26-4-9_delta.tsv", True),
-    ("42-1-9-4_f455v-456r", "transcription/42-1-9-4_fol385r.txt", "validation_42-1-9-4.tsv", True),
-    ("42-1-9-5_f459r-v", "transcription/42-1-9-5_fol385r.txt", "validation_42-1-9-5.tsv", True),
-    ("29-3-19_v02-15", "transcription/29-3-19_all_fol385r.txt", None, False),
-]
 
 def load_key(path):
     k = {}
@@ -37,6 +26,7 @@ def load_key(path):
             p = line.rstrip("\n").split("\t")
             k[p[0]] = p[2].strip()
     return k
+
 
 def decode_file(path, key):
     lines_out = []
@@ -79,30 +69,15 @@ def decode_file(path, key):
             lines_out.append("".join(row).strip())
     return lines_out, val_rows
 
-def write_val(path, header_note, rows):
-    with open(path, "w", encoding="utf-8") as f:
-        f.write("# model: la-letters\n")
-        f.write(f"# note: {header_note}\n")
-        for tok, val in rows:
-            if val is None:
-                f.write(tok + "\n")
-            else:
-                f.write(f"{tok}\t{val}\n")
 
 def main():
     key = load_key(KEY_FILE)
-    sections = []
-    combined_val = []
-    for tag, rel_tx, rel_val, in_comb in DOCS:
-        lines_out, val_rows = decode_file(os.path.join(HERE, rel_tx), key)
-        sections.append(f"## {tag} ({rel_tx}, mechanical output of key_fol385r.tsv)\n" + "\n".join(lines_out))
-        if rel_val and "--check" not in sys.argv:
-            write_val(os.path.join(HERE, rel_val), f"{tag} decoded strictly with key_fol385r.tsv", val_rows)
-        if in_comb:
-            combined_val.append((f"# === {tag} ===", None))
-            combined_val.extend(val_rows)
-
-    out_txt = "\n\n".join(sections) + "\n"
+    lines_out, val_rows = decode_file(TX_FILE, key)
+    out_txt = (
+        "## 32-2-6_view16 (transcription/32-2-6_view16_fol385r.txt, mechanical output of key_fol385r.tsv)\n"
+        + "\n".join(lines_out)
+        + "\n"
+    )
     if "--check" in sys.argv:
         cur = open(OUT_DEC, encoding="utf-8").read()
         assert cur == out_txt, "decryption_fol385r.txt mismatch!"
@@ -111,12 +86,16 @@ def main():
 
     with open(OUT_DEC, "w", encoding="utf-8") as f:
         f.write(out_txt)
-    write_val(
-        os.path.join(HERE, "validation.tsv"),
-        "Combined read passages (32-2-6 view 16 + 24-4-32 pp. 01-05 + 26-4-9 view 4 Delta + 42-1-9-4 fols. 455v-456r + 42-1-9-5 fols. 459r-v) decoded strictly with key_fol385r.tsv",
-        combined_val,
-    )
-    print(f"Wrote decryption_fol385r.txt ({len(out_txt):,} bytes) and validation files.")
+    with open(OUT_VAL, "w", encoding="utf-8") as f:
+        f.write("# model: la-letters\n")
+        f.write("# note: 32-2-6_view16 decoded strictly with key_fol385r.tsv\n")
+        for tok, val in val_rows:
+            if val is None:
+                f.write(tok + "\n")
+            else:
+                f.write(f"{tok}\t{val}\n")
+    print(f"Wrote decryption_fol385r.txt ({len(out_txt):,} bytes) and validation.tsv.")
+
 
 if __name__ == "__main__":
     main()

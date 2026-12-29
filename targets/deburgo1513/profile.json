@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "deburgo1513",
- "title": "Andrea de Burgo's cipher of 1511-1515 (HHStA RK Maximiliana 32-2-6, 24-4-32, 26-4-9, 42-1-9-4, 42-1-9-5, 29-3-19): archival syllabary key (44-4-89 fol. 385r)",
+ "title": "Andrea de Burgo's cipher of 1513-1515 (HHStA RK Maximiliana 32-2-6 and 29-3-19): archival syllabary key (44-4-89 fol. 385r)",
  "documents": [
   {
    "id": "32-2-6",
@@ -39,149 +39,9 @@
    }
   },
   {
-   "id": "24-4-32",
-   "read": "read in part",
-   "shelfmark": "Österreichisches Staatsarchiv, Haus-, Hof- und Staatsarchiv, Vienna, Reichskanzlei, Maximiliana 24-4-32 (AIS ID 5464533), fols. 51r-53r (pages 01-05)",
-   "date": "1511-06-25",
-   "year": 1511,
-   "country": "Italy",
-   "route": "Andrea de Burgo (Grenoble) -> Maximilian I",
-   "places": {
-    "from": "Grenoble",
-    "to": "unknown"
-   },
-   "language": "Latin",
-   "pages": 5,
-   "cleartext_in_document": "separate passages",
-   "plaintext": {
-    "location": [
-     "none"
-    ],
-    "source": "No contemporary decipherment or clear copy survives for the five cipher pages.",
-    "partial": false
-   },
-   "length": {
-    "tokens": 4599,
-    "unit": "symbols",
-    "measured": true,
-    "file": "transcription/24-4-32_fol385r.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "https://www.archivinformationssystem.at/detail.aspx?ID=5464533",
-    "image_quality": "good",
-    "notes": "All five cipher pages (152 lines, 4,599 tokens) transcribed from full-resolution AIS scans against key_fol385r.tsv on 29 Dec 2026. No person has checked the images."
-   }
-  },
-  {
-   "id": "26-4-9",
-   "read": "read in part",
-   "shelfmark": "Österreichisches Staatsarchiv, Haus-, Hof- und Staatsarchiv, Vienna, Reichskanzlei, Maximiliana 26-4-9 (AIS ID 4428150), view 4 closing Delta paragraph",
-   "date": "1512-02-05",
-   "year": 1512,
-   "country": "Italy",
-   "route": "Paulus de Laude (Blois) -> Andrea de Burgo",
-   "places": {
-    "from": "Blois",
-    "to": "unknown"
-   },
-   "language": "Latin",
-   "pages": 1,
-   "cleartext_in_document": "interspersed",
-   "plaintext": {
-    "location": [
-     "interlinear"
-    ],
-    "source": "Contemporary interlinear glosses on the upper half of view 4; the closing 6-line Delta paragraph is unglossed.",
-    "partial": true
-   },
-   "length": {
-    "tokens": 178,
-    "unit": "symbols",
-    "measured": true,
-    "file": "transcription/26-4-9_view4_fol385r.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "https://www.archivinformationssystem.at/detail.aspx?ID=4428150",
-    "image_quality": "fair",
-    "notes": "Closing 6-line unglossed Delta paragraph (178 tokens) transcribed from AIS scan 4 (SIZE=200) against key_fol385r.tsv on 29 Dec 2026; same cipher system as targets/maximiliana1510/. No person has checked the images."
-   }
-  },
-  {
-   "id": "42-1-9-4",
-   "read": "read in part",
-   "shelfmark": "Österreichisches Staatsarchiv, Haus-, Hof- und Staatsarchiv, Vienna, Reichskanzlei, Maximiliana 42-1-9-4 (AIS ID 4697528), fols. 455v-456r (scans 06-07)",
-   "date": "1514-01-18",
-   "year": 1514,
-   "country": "Italy",
-   "route": "Andrea de Burgo (Milan) -> Maximilian I",
-   "places": {
-    "from": "Milan",
-    "to": "unknown"
-   },
-   "language": "Latin",
-   "pages": 2,
-   "cleartext_in_document": "separate passages",
-   "plaintext": {
-    "location": [
-     "none"
-    ],
-    "source": "No contemporary decipherment or clear copy survives for the two cipher pages (fols. 455v-456r); fols. 455r-v and 456v hold clear Latin introduction and postscript.",
-    "partial": false
-   },
-   "length": {
-    "tokens": 1089,
-    "unit": "symbols",
-    "measured": true,
-    "file": "transcription/42-1-9-4_fol385r.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "https://www.archivinformationssystem.at/detail.aspx?ID=4697528",
-    "image_quality": "fair",
-    "notes": "Both cipher pages (41 lines, 1,089 tokens) transcribed from AIS scans 06-07 (SIZE=200) against key_fol385r.tsv on 29 Dec 2026; scans 08-10 (fols. 456v-457v) verified clear Latin postscript, blank leaf, and address leaf (0 unworked cipher pages). No person has checked the images."
-   }
-  },
-  {
-   "id": "42-1-9-5",
-   "read": "read in part",
-   "shelfmark": "Österreichisches Staatsarchiv, Haus-, Hof- und Staatsarchiv, Vienna, Reichskanzlei, Maximiliana 42-1-9-5 (AIS ID 4697529), fols. 459r-v (scans 03-04)",
-   "date": "1514/1515",
-   "year": 1515,
-   "country": "Italy",
-   "route": "Andrea de Burgo (Burgundian court) -> Maximilian I",
-   "places": {
-    "from": "Brussels",
-    "to": "unknown"
-   },
-   "language": "Latin",
-   "pages": 2,
-   "cleartext_in_document": "separate passages",
-   "plaintext": {
-    "location": [
-     "none"
-    ],
-    "source": "No contemporary decipherment or clear copy survives for the two cipher pages (fols. 459r-v); only the heading 'In antiqua Zifera' and salutation are clear.",
-    "partial": false
-   },
-   "length": {
-    "tokens": 1935,
-    "unit": "symbols",
-    "measured": true,
-    "file": "transcription/42-1-9-5_fol385r.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "https://www.archivinformationssystem.at/detail.aspx?ID=4697529",
-    "image_quality": "good",
-    "notes": "Both cipher pages (49 lines, 1,935 tokens) transcribed from AIS scans 03-04 (SIZE=200) against key_fol385r.tsv on 29 Dec 2026; fol. 460r (scan 05) blank. Re-attributed from HHStA finding aid ('Venezianerkrieg') to de Burgo at the Burgundian court. No person has checked the images."
-   }
-  },
-  {
    "id": "29-3-19",
    "read": "not read",
-   "shelfmark": "Österreichisches Staatsarchiv, Haus-, Hof- und Staatsarchiv, Vienna, Reichskanzlei, Maximiliana 29-3-19 (AIS ID 4602080), views 02-15",
+   "shelfmark": "Österreichisches Staatsarchiv, Haus-, Hof- und Staatsarchiv, Vienna, Reichskanzlei, Maximiliana 29-3-19 (AIS ID 4602080)",
    "date": "1513-07-14",
    "year": 1513,
    "country": "Italy",
@@ -201,16 +61,15 @@
     "partial": true
    },
    "length": {
-    "tokens": 6170,
+    "tokens": "unknown",
     "unit": "symbols",
-    "measured": true,
-    "file": "transcription/29-3-19_all_fol385r.txt"
+    "measured": false
    },
    "transcription": {
     "by": "llm from images",
     "source": "https://www.archivinformationssystem.at/detail.aspx?ID=4602080",
     "image_quality": "poor",
-    "notes": "All 216 cipher lines across views 02-15 surveyed and transcribed against key_fol385r.tsv on 29 Dec 2026 (view 01 clear Latin; view 16 address leaf). Heavy stains, fold losses, bleed-through, and cursive look-alike clusters keep this document below 60% prose readability (decoded, not read). No person has checked the images."
+    "notes": "Only ten lines of view 4 and the notes between the lines were copied, once, by agents without the key (Brice Dudout, 27 Dec 2026). No person has checked them."
    }
   }
  ],
@@ -222,13 +81,13 @@
   ],
   "summary": "Full CV-syllabary (ba..tu, plus ter/tra/tre/tri/tur/ud/um) with single-letter homophones, doubled-consonant signs (cc..tt), nulls (nichts), and nomenclator signs and cover words (alpha = Helvetii, equum = Francie, boxplus = pro, lozenge = matrimonium, galli = pax, subtiliter = Galli), documented on HHStA RK Maximiliana 44-4-89 fol. 385r.",
   "symbol_kind": "symbols",
-  "distinct_symbols": 168,
+  "distinct_symbols": 163,
   "homophones": {
    "used": true
   },
   "nomenclator": {
    "present": true,
-   "entries": 18,
+   "entries": 17,
    "kinds": [
     "names",
     "word parts",
@@ -249,7 +108,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "No earlier reading found for 32-2-6 view 16, 24-4-32 pp. 01-05, 26-4-9 view 4 Delta, 42-1-9-4 fols. 455v-456r, 42-1-9-5 fols. 459r-v, or 29-3-19 views 02-15 (searches in NOTES.md; DECODE not consulted). A 19th-century archival key sheet for de Burgo's cipher (reconstructed from his 25 Nov 1513 letter to Matthäus Lang) survives in HHStA RK Maximiliana 44-4-89 fol. 385r (AIS ID 1814312).",
+   "where": "No earlier reading found for 32-2-6 view 16 or 29-3-19 (searches in NOTES.md; DECODE not consulted). A 19th-century archival key sheet for de Burgo's cipher (reconstructed from his 25 Nov 1513 letter to Matthäus Lang) survives in HHStA RK Maximiliana 44-4-89 fol. 385r (AIS ID 1814312).",
    "found": "during attempt",
    "used": true
   },
@@ -259,7 +118,7 @@
    "known plaintext"
   ],
   "attack": "key from archive",
-  "human_role": "Brice Dudout chose the 1513-1515 letters and set the initial rules (27 Dec 2026); Andrew Beling directed the archival key search, multi-letter expansion, and verification (29 Dec 2026). AI agents copied the signs, transcribed the archival key sheet, decoded, and ran all checks. No person has checked the images.",
+  "human_role": "Brice Dudout chose the 1513-1515 letters and set the initial rules (27 Dec 2026); Andrew Beling directed the archival key search, transcription of fol. 385r, reading of 32-2-6 view 16, and verification (29 Dec 2026). AI agents copied the signs, transcribed the archival key sheet, decoded, and ran all checks. No person has checked the images.",
   "tools": [
    "decode.py",
    "scripts/decode_fol385r.py",
@@ -309,7 +168,7 @@
    "technique": [
     "key matching"
    ],
-   "what": "Archival key sheet HHStA RK Maximiliana 44-4-89 fol. 385r (AIS ID 1814312, 156 entries, 25 Nov 1513) found and transcribed to key_fol385r.tsv (168 rows: 157 fol. 385r rows incl. l and 11 externally attested signs incl. lozenge = matrimonium from 33-2-29), revealing the full CV-syllabary, nulls, and nomenclator.",
+   "what": "Archival key sheet HHStA RK Maximiliana 44-4-89 fol. 385r (AIS ID 1814312, 156 entries, 25 Nov 1513) found and transcribed to key_fol385r.tsv (163 rows: 157 fol. 385r rows incl. l and 6 signs from the 33-2-29 / 32-2-6 view 15 clear copies in this folder), revealing the full CV-syllabary, nulls, and nomenclator.",
    "result": "worked"
   },
   {
@@ -327,7 +186,7 @@
    "technique": [
     "key matching"
    ],
-   "what": "Applied key_fol385r.tsv across 32-2-6 view 16 (95/102 = 93.1% strict), 24-4-32 pp. 01-05 (1,154/1,384 = 83.4% strict), 26-4-9 view 4 Delta (47/57 = 82.5% strict; D2-D5 31/32 = 96.9%), 42-1-9-4 fols. 455v-456r (255/323 = 79.0% strict; 5x confirmations of galli=pax and subtiliter=Galli), 42-1-9-5 fols. 459r-v (408/545 = 74.9% strict; 4x confirmation of lozenge=matrimonium), and surveyed all 216 cipher lines of 29-3-19 views 02-15 (820 words deciphered; decoded, not read).",
+   "what": "Applied key_fol385r.tsv to 32-2-6 view 16 (95/102 = 93.1% strict exact; 97/102 = 95.1% with two 1-letter scribe/key-table marks; 100/102 = 98.0% with all 5 marks), logging every difference from Brice Dudout's 27 Dec 2026 blind copy in transcription/32-2-6_view16_diff.tsv.",
    "result": "worked"
   },
   {
@@ -336,22 +195,22 @@
    "technique": [
     "statistical test"
    ],
-   "what": "Statistical validation (docs/_validate.py, model la-letters) passed on all five deciphered passages individually (32-2-6 z=7.9/6.7; 24-4-32 z=8.5/40.3; 26-4-9 z=7.2/10.9; 42-1-9-4 z=8.8/11.9; 42-1-9-5 z=9.0/49.3) and combined (8,102 read tokens, 12,437 letters, 0.0% polyphony, z=9.2 random, z=45.4 shuffled refit). Key replay (docs/_replay.py --check) reproduces 2,430 counted words across 263 lines with 0 silent and 0 dropped differences (0.0% unmarked).",
+   "what": "Statistical validation (docs/_validate.py, model la-letters) passed on 32-2-6 view 16 (368 read tokens, 523 letters, 0.0% polyphony, z=7.9 random, z=6.7 shuffled refit). Key replay (docs/_replay.py --check) reproduces all 15 lines with 0 silent and 0 dropped differences (0.0% unmarked).",
    "result": "worked"
   }
  ],
  "outcome": {
   "provenance": "contributed",
   "class": "read in part",
-  "fraction_read": 0.8125,
+  "fraction_read": 0.9314,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "scripts/count.py over reading_32-2-6_view16.md (95/102), reading_24-4-32.md (1,154/1,384), reading_26-4-9_delta.md (47/57), reading_42-1-9-4.md (255/323), and reading_42-1-9-5.md (408/545); combined 1,959/2,411 strict exact cipher words (every bracketed/mended word and [..] counted as a hole).",
+  "fraction_read_source": "scripts/count.py over reading_32-2-6_view16.md: 95/102 strict exact cipher words (every bracketed/mended word and [..] counted as a hole; 97/102 = 95.1% with two 1-letter marks, 100/102 = 98.0% with all 5 marks).",
   "key": "recovered",
   "key_file": "key_fol385r.tsv",
   "method": "read after matching with key from external sources",
-  "method_basis": "Archival syllabary key sheet HHStA RK Maximiliana 44-4-89 fol. 385r (AIS ID 1814312, 19th-century reconstruction from Andrea de Burgo's 25 Nov 1513 letter to Matthäus Lang), corroborated by contemporary clear copies of 33-2-29 and 32-2-6 and contemporary interlinear glosses.",
-  "key_evidence": "Archival key table HHStA RK Maximiliana 44-4-89 fol. 385r (156 entries) plus held-out blind Test 1 on 33-2-29 view 5 (0.9199 on 537 letters vs 0.5947 control) and contemporary interlinear glosses on 26-4-9 and 29-3-19.",
+  "method_basis": "Archival syllabary key sheet HHStA RK Maximiliana 44-4-89 fol. 385r (AIS ID 1814312, 19th-century reconstruction from Andrea de Burgo's 25 Nov 1513 letter to Matthäus Lang), corroborated by the contemporary clear copies of 33-2-29 and 32-2-6.",
+  "key_evidence": "Archival key table HHStA RK Maximiliana 44-4-89 fol. 385r (156 entries) plus held-out blind Test 1 on 33-2-29 view 5 (0.9199 on 537 letters vs 0.5947 control).",
   "contribution": [
    "transcription",
    "key recovered",
@@ -366,30 +225,30 @@
    "verdict": "pass",
    "model": "la-letters",
    "file": "validation.tsv",
-   "tokens": 8102,
-   "types": 150,
-   "tokens_per_type": 54.01,
-   "score": -2.163,
+   "tokens": 368,
+   "types": 81,
+   "tokens_per_type": 4.54,
+   "score": -2.156,
    "nulls": {
     "random_keys": {
      "n": 200,
-     "mean": -4.386,
-     "sd": 0.242,
-     "max": -3.816,
-     "z": 9.2,
+     "mean": -4.523,
+     "sd": 0.299,
+     "max": -3.717,
+     "z": 7.9,
      "p": 0.005
     },
     "shuffled_refit": {
      "n": 6,
-     "mean": -2.975,
-     "sd": 0.018,
-     "max": -2.95,
-     "z": 45.4,
+     "mean": -2.607,
+     "sd": 0.067,
+     "max": -2.539,
+     "z": 6.7,
      "p": 0.1429
     }
    },
-   "power": -2.707,
-   "notes": "Combined validation.tsv across 32-2-6 view 16, 24-4-32 pp. 01-05, 26-4-9 view 4 Delta, 42-1-9-4 fols. 455v-456r, and 42-1-9-5 fols. 459r-v (8,102 read tokens, 75 unread, 12,437 letters, 0.0% polyphony; first 5,000 tokens scored -2.163, claimed per occurrence -2.258). All five individual docs/_validate.py runs also pass: 32-2-6 z=7.9/6.7, 24-4-32 z=8.5/40.3, 26-4-9 z=7.2/10.9, 42-1-9-4 z=8.8/11.9, 42-1-9-5 z=9.0/49.3."
+   "power": -2.473,
+   "notes": "32-2-6 view 16 decoded strictly with key_fol385r.tsv (368 read tokens, 8 unread, 81 types, 523 letters, 0.0% polyphony)."
   },
   "credits": [
    {
@@ -402,13 +261,19 @@
     "who": "ajbeling",
     "role": "solution",
     "date": "2026-12-29",
-    "note": "Located archival syllabary key sheet HHStA RK Maximiliana 44-4-89 fol. 385r (AIS ID 1814312), verified 32-2-6 view 16, deciphered 24-4-32 pp. 01-05, 26-4-9 view 4 Delta, 42-1-9-4 fols. 455v-456r, and 42-1-9-5 fols. 459r-v, surveyed 29-3-19 views 02-15, and ran replay and statistical validation."
+    "note": "Located archival syllabary key sheet HHStA RK Maximiliana 44-4-89 fol. 385r (AIS ID 1814312), transcribed key_fol385r.tsv, image-verified and read 32-2-6 view 16, and ran replay and statistical validation."
+   },
+   {
+    "who": "hhsta-archivist-19c",
+    "role": "key or decipherment used",
+    "date": "19th century",
+    "note": "19th-century archival syllabary key sheet in HHStA RK Maximiliana 44-4-89, fol. 385r (AIS ID 1814312), reconstructed from Andrea de Burgo's 25 November 1513 letter to Matthäus Lang."
    },
    {
     "who": "contemporary",
     "role": "key or decipherment used",
     "date": "1514-1515",
-    "note": "Clear copy of 33-2-29 (views 13-21), clear extract of 32-2-6 (views 6-10), interlinear glosses on 26-4-9 and 29-3-19, and 19th-century HHStA key sheet 44-4-89 fol. 385r."
+    "note": "Clear copy of 33-2-29 (views 13-21) and clear extract of 32-2-6 (views 6-10)."
    }
   ],
   "gaps": [
@@ -423,44 +288,19 @@
     "detail": "Writer's own strikeout on the manuscript leaf."
    },
    {
+    "item": "32-2-6 view 16, L6 Co[l]omnam and pr[a]ticam",
+    "blocker": "open-codes",
+    "detail": "Omitted crossbar on 8- (scribal slip) and ox = pri used for pra (no pra row on fol. 385r); both kept honestly marked as strict holes."
+   },
+   {
     "item": "32-2-6 view 16, L10 ?(st) and L12 ?(13)",
     "blocker": "open-codes",
     "detail": "Two signs not listed on fol. 385r; a glossed occurrence in another de Burgo dispatch would settle them."
    },
    {
-    "item": "24-4-32 pp. 01-05, unlisted 1511 signs (?(c_dash), ?(two_fo), ?(med_code), ?(papa_bar), ?(box_top), ?(amar), ?(v_fa))",
-    "blocker": "open-codes",
-    "detail": "Seven signs absent from the 1513 fol. 385r key sheet; kept honestly open outside key_fol385r.tsv until externally attested."
-   },
-   {
-    "item": "24-4-32 pp. 01-05, 106 unread [..] spans and 124 marked words",
-    "blocker": "workable",
-    "detail": "Line-by-line micro-crop auditing of cursive look-alike sign pairs and scribal abbreviations could recover further words."
-   },
-   {
-    "item": "26-4-9 view 4 Delta, D0-D1 water stain and D4 torn right margin (ma[..])",
+    "item": "29-3-19, all cipher passages",
     "blocker": "illegible",
-    "detail": "Physical water damage on D0-D1 and paper torn away at the right margin of D4."
-   },
-   {
-    "item": "42-1-9-4 fols. 455v-456r, 13 paper tears and 1 strikeout",
-    "blocker": "illegible",
-    "detail": "Physical paper loss and archival patching on F455v_L01-L04 and F456r_L14-L18, plus writer's strikeout on F455v_L08."
-   },
-   {
-    "item": "42-1-9-4 fols. 455v-456r (60 unread [..], 8 marked) and 42-1-9-5 fols. 459r-v (104 unread [..], 33 marked)",
-    "blocker": "workable",
-    "detail": "Dense cursive clusters with confusable sign pairs (plus 1 blot and 1 unclear loop in 42-1-9-5); higher-zoom micro-crop auditing could recover further words."
-   },
-   {
-    "item": "42-1-9-5 fols. 459r-v, unlisted sign ?(a_loop) (5x) and clear cover word /apud/ (4x)",
-    "blocker": "open-codes",
-    "detail": "Neither appears on fol. 385r; a glossed 1514-1515 Burgundian-court dispatch or Brussels key sheet would settle both."
-   },
-   {
-    "item": "29-3-19 views 02-15 (216 cipher lines)",
-    "blocker": "workable",
-    "detail": "Heavy water stains, gutter folds, and bleed-through (illegible in places) plus dense cursive sign clusters requiring line-by-line micro-crop auditing and alignment with faint interlinear glosses on views 09-12."
+    "detail": "Stains and ink from the other side; the signs need two blind copies from better images."
    }
   ],
   "texts": [
@@ -480,84 +320,15 @@
     "note": "95 of 102 cipher words exact from key_fol385r.tsv (93.1% strict, 7 strict holes; 97 of 102 = 95.1% with two 1-letter marks; 100 of 102 = 98.0% with all 5 marks); 368 of 376 cipher tokens mapped (97.9%); docs/_validate.py pass (z=7.9/6.7)."
    },
    {
-    "doc": "24-4-32",
-    "label": "25 June 1511, fols. 51r-53r (pages 01-05), complete 5-page cipher dispatch",
-    "state": "read in part",
-    "language": "la",
-    "transcription": "transcription/24-4-32_fol385r.txt",
-    "decryption": "decryption_fol385r.txt",
-    "reading": "reading_24-4-32.md",
-    "translation": "translation_24-4-32.md",
-    "read_share": 0.8338,
-    "cipher_words": 1384,
-    "holes": 230,
-    "summary": "From Grenoble after the fall of Bologna, Andrea de Burgo reports to Maximilian I on Louis XII's military plans, negotiations with the Scottish and Aragonese ambassadors and Sanseverino, General Council proposals, fear of flight to Venice, and the need for written assurances and money.",
-    "note": "1,154 of 1,384 cipher words exact from key_fol385r.tsv (83.4% strict, 230 strict holes: 124 marked, 106 unread; 1,278 of 1,384 = 92.3% with marks); 4,560 of 4,599 cipher tokens mapped (99.2%); docs/_validate.py pass (z=8.5/40.3)."
-   },
-   {
-    "doc": "26-4-9",
-    "label": "5 February 1512, view 4, closing Delta paragraph (Paulus de Laude to Andrea de Burgo)",
-    "state": "read in part",
-    "language": "la",
-    "transcription": "transcription/26-4-9_view4_fol385r.txt",
-    "decryption": "decryption_fol385r.txt",
-    "reading": "reading_26-4-9_delta.md",
-    "translation": "translation_26-4-9_delta.md",
-    "read_share": 0.8246,
-    "cipher_words": 57,
-    "holes": 10,
-    "summary": "Paulus de Laude reports from Blois to Andrea de Burgo that the Aragonese ambassador praised de Burgo's service and said Ferdinand of Aragon wrote wonders of him, confirms he fulfilled de Burgo's other instructions, and promises a fuller reply so as not to delay the post.",
-    "note": "47 of 57 cipher words exact from key_fol385r.tsv (82.5% strict, 10 strict holes: 5 marked, 5 unread; 52 of 57 = 91.2% with marks; D2-D5 31 of 32 = 96.9%); 171 of 178 tokens mapped (96.1%); docs/_validate.py pass (z=7.2/10.9). Same key as targets/maximiliana1510/."
-   },
-   {
-    "doc": "42-1-9-4",
-    "label": "18 January 1514, fols. 455v-456r (scans 06-07), complete cipher report from Milan",
-    "state": "read in part",
-    "language": "la",
-    "transcription": "transcription/42-1-9-4_fol385r.txt",
-    "decryption": "decryption_fol385r.txt",
-    "reading": "reading_42-1-9-4.md",
-    "translation": "translation_42-1-9-4.md",
-    "read_share": 0.7895,
-    "cipher_words": 323,
-    "holes": 68,
-    "summary": "From Milan, Andrea de Burgo relays Duke Massimiliano Sforza's envoy Joachim Moltzan's secret report from the Swiss Diet: the Swiss refused a French peace without Maximilian's consent, French and Venetian diplomacy threatens to win them over unless Maximilian acts, and the Duke will not recover Parma and Piacenza by his current methods.",
-    "note": "255 of 323 cipher words exact from key_fol385r.tsv (79.0% strict, 68 strict holes: 8 marked, 60 unread; 263 of 323 = 81.4% with marks; strict image-only exact 199 of 323 = 61.6%); 1,075 of 1,089 tokens mapped (98.7%); docs/_validate.py pass (z=8.8/11.9). Confirms fol. 385r cover words galli=pax and subtiliter=Galli 5x each; fols. 456v-457v checked (clear postscript + signature, blank, address)."
-   },
-   {
-    "doc": "42-1-9-5",
-    "label": "Late 1514 / early 1515, fols. 459r-v (scans 03-04), complete cipher dispatch from Burgundian court",
-    "state": "read in part",
-    "language": "la",
-    "transcription": "transcription/42-1-9-5_fol385r.txt",
-    "decryption": "decryption_fol385r.txt",
-    "reading": "reading_42-1-9-5.md",
-    "translation": "translation_42-1-9-5.md",
-    "read_share": 0.7486,
-    "cipher_words": 545,
-    "holes": 137,
-    "summary": "From the Burgundian court (re-attributed from HHStA 'Venezianerkrieg'), Andrea de Burgo reports two confidential audiences with Prince Charles and private talks with an interlocutor coded /apud/ on the Hungarian and French marriages, noting the French match was not meant to take effect and that Charles favours Archduke Ferdinand taking her instead.",
-    "note": "408 of 545 cipher words exact from key_fol385r.tsv (74.9% strict, 137 strict holes: 33 marked, 104 unread; 441 of 545 = 80.9% with marks; strict image-only exact 307 of 545 = 56.3%); 1,928 of 1,935 tokens mapped (99.6%); docs/_validate.py pass (z=9.0/49.3). Confirms lozenge=matrimonium (key.tsv row 88) 4x."
-   },
-   {
     "doc": "29-3-19",
-    "label": "14 July 1513, views 02-15 (216 cipher lines, Andrea de Burgo to Matthäus Lang)",
+    "label": "14 July 1513, ten lines of view 4",
     "state": "decoded, not read",
     "language": "la",
-    "transcription": "transcription/29-3-19_all_fol385r.txt",
-    "decryption": "decryption_fol385r.txt",
-    "reading": [
-     "reading_29-3-19_v01_07.md",
-     "reading_29-3-19_v08_14.md"
-    ],
-    "translation": [
-     "translation_29-3-19_v01_07.md",
-     "translation_29-3-19_v08_14.md"
-    ],
-    "summary": "Survey decode across all 216 cipher lines of de Burgo's Milan dispatch to Matthäus Lang concerning Swiss influence over Duke Massimiliano Sforza, Milanese politics, Giovanni Colla, Marco Gonzaga, Modena, Giuliano de' Medici, and the Milanese treasury.",
-    "note": "759 exact + 61 marked = 820 cipher words deciphered across views 02-15 (v02-07: 484 exact + 37 marked = 521 words; v08-15: 275 exact + 24 marked = 299 words), below the 60% per-document prose threshold due to cursive clusters, water stains, fold cutoffs, and bleed-through; graded decoded, not read."
+    "transcription": "transcription/29-3-19_view4.txt",
+    "decryption": "decryption.txt",
+    "note": "Brice Dudout's 27 Dec 2026 blind copy and consonant-level decode preserved unchanged; word proposals in draft_words.md, none graded sure."
    }
   ],
-  "notes": "Unified under Andrea de Burgo's archival syllabary key HHStA RK Maximiliana 44-4-89 fol. 385r (key_fol385r.tsv): 32-2-6 view 16 (95/102 = 93.1% strict), 24-4-32 pp. 01-05 (1,154/1,384 = 83.4% strict), 26-4-9 view 4 Delta (47/57 = 82.5% strict), 42-1-9-4 fols. 455v-456r (255/323 = 79.0% strict), and 42-1-9-5 fols. 459r-v (408/545 = 74.9% strict) combine to 1,959/2,411 strict exact cipher words (81.3%, 88.5% with marks), pass docs/_validate.py individually and combined (z=9.2 random, z=45.4 shuffled refit, 0.0% polyphony), and pass docs/_replay.py --check with 0 silent and 0 dropped differences (0.0% unmarked). All 216 cipher lines of 29-3-19 views 02-15 are surveyed and mechanically decoded (820 words deciphered; graded decoded, not read)."
+  "notes": "Archival syllabary key HHStA RK Maximiliana 44-4-89 fol. 385r (key_fol385r.tsv) applied to 32-2-6 view 16: 95/102 strict exact cipher words (93.1%; 97/102 = 95.1% with two 1-letter marks; 100/102 = 98.0% with all 5 marks), docs/_validate.py pass (z=7.9 random, z=6.7 shuffled refit, 0.0% polyphony), and docs/_replay.py --check pass (0 silent, 0 dropped, 0.0% unmarked). All 27 frozen files of Brice Dudout's MANIFEST.sha256 remain byte-identical; 29-3-19 stays decoded, not read."
  }
 }
