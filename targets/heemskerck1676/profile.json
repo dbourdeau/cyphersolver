@@ -201,7 +201,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-12-23",
-  "last_date": "2026-12-23"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -272,6 +272,15 @@
    "kind": "verification",
    "what": "Chièze's extract of 5 May 1677, inv. 3965, scan 222: key.tsv unchanged gives 53 of 58 cipher words, 54 with code 169 of 1675-11-25_instruction/codes.tsv. Two clear copies found after the decode (inv. 8589, scan 369; inv. 8596, scan 639) give 186 = Don Juan, 135 = Païs Bas, 227 = Italie: 57 of 58. In exact form and order 45 of 54 spelled words match, best of 1,000 shuffled keys 3.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Recount after Daniel Bourdeau's decision in PR #4889: a word that a clear copy of the same message gives counts as read. Memorial of 6 April 1676 with its clear copy (inv. 8585, no. 103): 107 of 108, 101 by the key alone. The extract of 5 May 1677 was not recounted: its clear copies are in the first person, the cipher in the third.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -336,10 +345,10 @@
     "translation": "1676-04-06/translation_en.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.9352,
+    "read_share": 0.9907,
     "cipher_words": 108,
-    "holes": 7,
-    "note": "Cipher words are the 108 groups of numbers between stops. The seven holes are copying slips and two disputed numbers; the clear copy of 1676 settles all seven. 76 = z (hazar) comes from a glossed word in targets/chieze1676_1678. No person has read it against the image.",
+    "holes": 1,
+    "note": "107 of 108: 101 by the key alone, 6 by the clear copy of the same memorial (inv. 8585, no. 103; 1676-04-06/clear_words.tsv). The hole is quarenta, for which the copy has the figure 40. Cipher words are the 108 groups of numbers between stops. 76 = z (hazar) comes from a glossed word in targets/chieze1676_1678. No person has read it against the image.",
     "summary": "Chièze tells the King that the 40,000 florins a month cover only the bread wagons and that the States cannot carry more; there is little hope of the army of 22,000 men, since Villahermosa asks for eight regiments, and without prompt help affairs will fall into an inextricable perplexity."
    },
    {
