@@ -1,5 +1,7 @@
 # Reading — tolentino1876 (Catalogue #13027)
 
+**Decoded, not read:** 28 of 51, 16 of 27 and 9 of 25 cipher words are whole. Letters in [ ] are corrected or supplied.
+
 ## Line-by-line reading (for mechanical replay)
 
 # @T1_L01: pídeme c[i]en dr[a]g[o]

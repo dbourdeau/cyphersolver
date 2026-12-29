@@ -1,0 +1,37 @@
+{
+ "system": "single columnar transposition, VIOLET key 50, width 21, incomplete last row",
+ "width": 21,
+ "sending_slot_of_each_column_zero_based": [
+  18,
+  8,
+  14,
+  9,
+  19,
+  10,
+  5,
+  2,
+  4,
+  0,
+  16,
+  20,
+  7,
+  1,
+  13,
+  11,
+  6,
+  12,
+  15,
+  17,
+  3
+ ],
+ "texts": {
+  "6715": {
+   "indicator": "50334",
+   "cells": 334,
+   "ciphertext": "ciphertext.txt",
+   "decryption": "decryption.txt",
+   "ledger": "reading.tsv"
+  }
+ },
+ "rule": "Write the clear text in rows of 21; the first (cells mod width) columns are one letter longer; send the columns whole, top to bottom, in the order of their slots."
+}

@@ -1,7 +1,7 @@
 # Personnel Report (Billet, 4 June 1946, signed "Har")
 
 **PERSONNEL REPORT**  
-⟦[...] [...]⟧ *(unsolved subtitle: `Днхкі лнафи.`)*
+⟦List of victims⟧ *(probable: two letters of the subtitle `Днхкі лнафи.` do not fit)*
 
 1. ⟦[...] Mykhailo, pseud. Chavun⟧, born 7 May 1921 ⟦in the village of Ostrivchyk⟧, Krasne district, Lviv oblast. Member of OUN since 1941. In March 1944 went underground and served as UPA platoon leader, later worked in the battalion gendarmerie. From March 1945 was ⟦co-worker [співпра[...]м] of the district [okruh] SB cell, perished in the village of [...]⟧, Brody district, Lviv oblast.
 

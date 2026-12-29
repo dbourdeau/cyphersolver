@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "kopp1920no774",
- "title": "Berlin to Moscow, SALAMBO radiogram 774, 17 December 1920: money for Upper Silesia and a new cipher (catalogue 12131)",
+ "title": "SALAMBO key 28, Berlin to Moscow: radiogram 774, 17 December 1920, money for Upper Silesia and a new cipher, and radiograms 797 (20 December) and 484 (13 November 1920) (catalogue 12131, 6719, 6904)",
  "documents": [
   {
    "id": "12131",
@@ -35,13 +35,79 @@
     "image_quality": "fair",
     "notes": "Two independent transcriptions by the project (22 Dec 2026), merged in transcription.tsv. Letters lost in reception stand as ?."
    }
+  },
+  {
+   "id": "6719",
+   "read": "not read",
+   "shelfmark": "Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, I.301.8.660, part 6, PDF pp. 22-24 (upper); Toruń 5369, Berlin relay 288 W206",
+   "date": "20 December 1920",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "route": "Viktor Kopp, Berlin → Georgy Chicherin, Moscow",
+   "places": {
+    "from": "Berlin",
+    "to": "Moscow"
+   },
+   "language": "Russian in Latin transliteration",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 931,
+    "distinct": 26,
+    "unit": "letters",
+    "measured": true,
+    "file": "6719/ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=22",
+    "image_quality": "fair",
+    "notes": "By the contributor's agent (issue #4815); one or more sheets compared with the scan in the review, see 6719/transcription.md. Lost letters stand as ? and are not in the count."
+   }
+  },
+  {
+   "id": "6904",
+   "read": "not read",
+   "shelfmark": "Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, I.301.8.660, part 7, f. 879, PDF p. 39; Toruń 2753, Berlin relay 116 W90",
+   "date": "13 November 1920",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "route": "Berlin (signed Belenky, sent by Viktor Kopp) → Moscow (Comintern, for Tomsky)",
+   "places": {
+    "from": "Berlin",
+    "to": "Moscow"
+   },
+   "language": "Russian in Latin transliteration",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 329,
+    "distinct": 25,
+    "unit": "letters",
+    "measured": true,
+    "file": "6904/ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703130939id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_7.pdf#page=39",
+    "image_quality": "fair",
+    "notes": "By the contributor's agent (issue #4816); one or more sheets compared with the scan in the review, see 6904/transcription.md. Lost letters stand as ? and are not in the count."
+   }
   }
  ],
  "system": {
   "types": [
    "transposition"
   ],
-  "summary": "Single columnar transposition of Latin-transliterated Russian (SALAMBO), width 27, 732 letters.",
+  "summary": "Single columnar transposition of Latin-transliterated Russian (SALAMBO), key 28, width 27; 732, 944 and 342 letters.",
   "symbol_kind": "letters",
   "distinct_symbols": 26,
   "diacritics": {
@@ -61,11 +127,12 @@
  },
  "conditions": {
   "first_date": "2026-12-22",
-  "last_date": "2026-12-25",
+  "last_date": "2026-12-28",
   "human_role": "Jacob Houtrouw directed the work with AI models. No person has compared the letters with the scan.",
   "models": [
    "Claude Opus 5.6 (key)",
-   "Claude Opus 5.5 (reading, translation)"
+   "Claude Opus 5.5 (reading, translation)",
+   "Gemini (Google), through Antigravity"
   ],
   "prior_solution": {
    "exists": "unknown",
@@ -121,6 +188,36 @@
    "kind": "verification",
    "what": "Review: order applied to the project’s transcriptions gives the contributor’s rows; recount 71 of 109 words as received.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Contributor (issue #4815): the known order of key 28 applied to catalogue 6719 without a change gives Russian; reported 0 of 10,000 random orders as high.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Review of #4815: own script gives the issue's output for 6719 letter for letter; sheet compared with the scan; reading.tsv, 54 of 146 words as received.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Contributor (issue #4816): the known order of key 28 applied to catalogue 6904 without a change gives Russian; reported 0 of 10,000 random orders as high.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Review of #4816: own script gives the issue's output for 6904 letter for letter; sheet compared with the scan; reading.tsv, 13 of 43 words as received.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -132,12 +229,13 @@
    "key.json"
   ],
   "contribution": [
-   "key recovered"
+   "key recovered",
+   "transcription"
   ],
-  "fraction_read": 0.651376,
+  "fraction_read": 0.463087,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading.tsv: 71 of 109 words as received, transmitted stops counted as words; 37 corrected and 1 unread words are holes.",
+  "fraction_read_source": "reading.tsv of each text: 138 of 298 words as received (71 of 109, 54 of 146 (6719), 13 of 43 (6904)); transmitted stops counted as words, corrected and unread words are holes.",
   "verification": [
    "matched control",
    "statistical test"
@@ -167,6 +265,30 @@
     "role": "new cipher",
     "date": "2026-12-22",
     "note": "Catalogue 12131."
+   },
+   {
+    "who": "bryceadams",
+    "role": "solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4815",
+    "note": "Catalogue 6719: match with key 28, transcription, reading and translation, with Antigravity (Gemini); CC BY 4.0."
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue 6719."
+   },
+   {
+    "who": "bryceadams",
+    "role": "solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4816",
+    "note": "Catalogue 6904: match with key 28, transcription, reading and translation, with Antigravity (Gemini); CC BY 4.0."
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue 6904."
    }
   ],
   "provenance": "contributed",
@@ -180,6 +302,36 @@
     "item": "1 unread words",
     "blocker": "workable",
     "detail": "Compare with the scan; look for a second reception."
+   },
+   {
+    "item": "6719: 70 corrected words",
+    "blocker": "workable",
+    "detail": "Compare pp. 23 and 24 with the scan; g/q, u/n and e/l first."
+   },
+   {
+    "item": "6719: 22 unread pieces",
+    "blocker": "workable",
+    "detail": "The longest follows \"in Romania\" (51 letters)."
+   },
+   {
+    "item": "6719: 13 lost letters",
+    "blocker": "illegible",
+    "detail": "No second copy known."
+   },
+   {
+    "item": "6904: 29 corrected words",
+    "blocker": "workable",
+    "detail": "Mostly one or two letters; a second look at h, k and e on the scan."
+   },
+   {
+    "item": "6904: shociprvma, the name of the union",
+    "blocker": "workable",
+    "detail": "Unread."
+   },
+   {
+    "item": "6904: 13 lost letters",
+    "blocker": "illegible",
+    "detail": "No second copy known."
    }
   ],
   "texts": [
@@ -206,6 +358,56 @@
      "reader_kind": "model",
      "date": "2026-12-25",
      "note": "Three connected messages in good Russian; one short word after the name Strunsky is unread. The translation follows the Russian."
+    }
+   },
+   {
+    "doc": "6719",
+    "label": "catalogue 6719",
+    "transcription": [
+     "6719/transcription.md",
+     "6719/ciphertext.txt"
+    ],
+    "decryption": "6719/decryption.txt",
+    "reading": "6719/reading.md",
+    "translation": "6719/translation.md",
+    "state": "decoded, not read",
+    "language": "ru",
+    "summary": "Continuation of no. 796 from Łapiński: Poland tries to unite Romania, Hungary, Finland, Estonia and Latvia; a compromise with Lithuania and Czechia is needed but Czechia holds the Teschen question to be settled; Sapieha on Upper Silesia and the German emigrants in the plebiscite.",
+    "cipher_words": 146,
+    "holes": 92,
+    "read_share": 0.369863,
+    "note": "Transmitted stops count as words; every word with a corrected letter is a hole.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Issue review of #4815 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Connected Russian in most of the message, with names that fit Polish diplomacy in December 1920; Lithuania, Czechia and \"German emigrants\" are restorations by the review. 22 pieces are unread, one of them long (after \"in Romania\")."
+    }
+   },
+   {
+    "doc": "6904",
+    "label": "catalogue 6904",
+    "transcription": [
+     "6904/transcription.md",
+     "6904/ciphertext.txt"
+    ],
+    "decryption": "6904/decryption.txt",
+    "reading": "6904/reading.md",
+    "translation": "6904/translation.md",
+    "state": "decoded, not read",
+    "language": "ru",
+    "summary": "Belenky to Tomsky at the Comintern: his radio message of 6 November has come; a general meeting of a union with 2,500 members on 7 November condemned Amsterdam (the trade-union international) and asks to take part in the congress of the Red trade unions.",
+    "cipher_words": 43,
+    "holes": 30,
+    "read_share": 0.302326,
+    "note": "Transmitted stops count as words; every word with a corrected letter is a hole.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Issue review of #4816 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "A complete, connected report in Russian; only the name of the union is unread. 29 of 43 words carry a corrected letter; \"seventh of November\", \"members\" and \"condemning\" are restorations by the review."
     }
    }
   ]

@@ -1,0 +1,273 @@
+{
+ "schema_version": 1,
+ "target": "kopp1920no594",
+ "title": "Berlin to Moscow, SALAMBO radiograms 594 (27 November 1920) and 686 (8 December 1920), Kopp's series, in Russian and German: three men let through to Russia under false names, and Thomas's request to Zinoviev (catalogue 11182 and 6632, one key)",
+ "documents": [
+  {
+   "id": "11182",
+   "read": "not read",
+   "shelfmark": "Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, I.301.8.660, part 1, f. 21, PDF p. 22 (lower); typed reception, Berlin no. 255 W44 of 29 November",
+   "date": "27 November 1920",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "route": "Berlin (Soviet mission, Viktor Kopp's numbered series) → Moscow (Georgy Chicherin)",
+   "places": {
+    "from": "Berlin",
+    "to": "Moscow"
+   },
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 118,
+    "distinct": 24,
+    "unit": "letters",
+    "measured": true,
+    "file": "ciphertext_11182.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=22",
+    "image_quality": "good",
+    "notes": "Typed copy, transcribed by the contributor's agent; no letter changed with the key in view. The review compared it with the scan: the seventh group is feevq on the sheet (feeve in the issue); feevq is used. The opening indicator is 86118, the close 66118."
+   }
+  },
+  {
+   "id": "6632",
+   "read": "not read",
+   "shelfmark": "Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, I.301.8.660, part 5, ff. 640-641, PDF pp. 80 (lower)-81 (upper); Toruń 5074, Berlin relay 128",
+   "date": "8 December 1920",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "route": "Berlin (Soviet mission, Viktor Kopp's numbered series) → Moscow (Georgy Chicherin)",
+   "places": {
+    "from": "Berlin",
+    "to": "Moscow"
+   },
+   "language": "Russian and German",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 283,
+    "distinct": 26,
+    "unit": "letters",
+    "measured": true,
+    "file": "ciphertext_6632.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=80",
+    "image_quality": "fair",
+    "notes": "By the contributor's agent, first without the key, then re-checked at 300 DPI with the key known (11 letters in 10 groups changed: the clerk's breve marks u against n, three-minim m, q, r); the page-break repeat xolyi dropped; the four-letter noim padded as noi?m. The review compared p. 81 with the scan: the breve u (oroxū, moxlū, iūake) is on the sheet as stated."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "Single columnar transposition of Russian and German in Latin letters (SALAMBO), key 86, width 19; incomplete last row (118 and 283 letters).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28",
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has compared the reading with the scan.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No reading found in this repository, its issues and pull requests (contributor and review, 28 Dec 2026); the catalogue entries record none. Printed Soviet collections not searched."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "tools": [
+   "Contributor's Blood SALAMBO solver (parallel tempering, Russian four-gram scorer)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Transcription of the sheets without the key (cold copy); operator repeats dropped, lost groups and short groups padded with ?.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Widths 12-24 annealed on the cold copy of 6632 (283 cells): width 19 gave 17 of 19 columns with a Russian scorer and all 19 when the German half was scored with German five-grams.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Contributor: on the cold copy of 6632, 0 of 10,000 random keys and 0 of 10,000 fixed-mask shuffles as high (z = +12); 0 of 171 swaps and 0 of 342 inserts improve.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The 6632 order applied unchanged to the typed no. 594 of 27 November (catalogue 11182, 118 cells): the same Russian sentence as the first part of 686.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Re-check of the doubtful strokes at 300 DPI with the key known; the higher score after it does not test those letters.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Review of #4807: our own script gives both posted outputs letter for letter; the order is in no key file of the repository; p. 81 (part 5) and p. 22 (part 1) compared with the scan (feeve is feevq on the sheet); word ledgers counted.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Annealing over column orders at widths 12-24 on the 6632 transcription made without the key, scored with Russian four-grams and German five-grams; no crib. The order was then applied unchanged to 11182.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.419355,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading_11182.tsv: 10 of 18 words as received; reading_6632.tsv: 16 of 44 words as received; corrected and unread words are holes; the name markers x are not counted.",
+  "verification": [
+   "matched control",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "verdict": "not applicable",
+   "notes": "A transposition only moves letters, so the substitution-pairs test does not apply. See the control steps."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4807",
+    "note": "Transcription, SALAMBO key 86, width 19, reading and translation, with Antigravity (Gemini); CC BY 4.0 (issue #4807)."
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue 11182 and 6632."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Corrected words of both texts",
+    "blocker": "workable",
+    "detail": "Most are one letter (h for ch, o for a); a blind re-reading of 686 on the scan; 594 is typed, its slips are the operator's."
+   },
+   {
+    "item": "EKKI and CEKA in the German part of 686",
+    "blocker": "workable",
+    "detail": "Read as euc and ceko; the reading 'zu EKKI bzw. CEKA Besprechung' is the contributor's."
+   },
+   {
+    "item": "Who are Finger and Kofman, and Thomas",
+    "blocker": "workable",
+    "detail": "Thomas as Jakob Reich (Comintern West European Secretariat) is the contributor's identification, not checked."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "11182",
+    "label": "catalogue 11182",
+    "transcription": [
+     "transcription.md",
+     "ciphertext_11182.txt"
+    ],
+    "decryption": "decryption_11182.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "decoded, not read",
+    "language": "ru",
+    "summary": "Tell Menzhinsky that Baumann, Meerovich and Knotman from Poland have been let through into Russia by us under the names Finger and Kofman.",
+    "cipher_words": 18,
+    "holes": 8,
+    "read_share": 0.556,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4807 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "One connected Russian sentence with the names; the same sentence comes out of no. 686, sent eleven days later with a different length (283 letters), which is an independent control on both."
+    }
+   },
+   {
+    "doc": "6632",
+    "label": "catalogue 6632",
+    "transcription": [
+     "transcription.md",
+     "ciphertext_6632.txt"
+    ],
+    "decryption": "decryption_6632.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "decoded, not read",
+    "language": "ru",
+    "summary": "Repeats no. 594 (Baumann, Meerovich and Knotman let through under the names Finger and Kofman), then in German, to Zinoviev, copy Bukharin: please wire whether you agree to my journey to the ECCI or to a Cheka discussion; signed Thomas.",
+    "cipher_words": 44,
+    "holes": 28,
+    "read_share": 0.364,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4807 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "The Russian part repeats no. 594 word for word, as the clear header says (povtoriaem nasch 594); the German part is a connected request signed Thomas. Many words carry one hand slip."
+    }
+   }
+  ]
+ }
+}

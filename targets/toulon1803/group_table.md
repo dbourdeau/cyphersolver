@@ -1,3 +1,5 @@
+> 29 December 2026: this table shows the state of 26 December. The current value, grade and evidence of every group are in `r2034_groups_2026-12-29.tsv` (issue #4900): groups 69-103 are text, not padding, and group 69 (`763~`) is not an end sign.
+
 # DECODE R2034 — Group-by-group alignment and St Petersburg witnesses
 
 All `110` groups of `ciphertext.txt` matched against `key_item34313_stpetersburg.tsv` (reconstructed from the

@@ -104,9 +104,9 @@ is recorded as checked sign by sign on the enlarged scans, so each stays open.
   occurrences.
 - f. 151r ll. 1-4, 10-22 and f. 151v ll. 1-6, 10-27: 230 unresolved words. Blocker: transcription. Confusable shapes
   are 6/6^, ſt/ſ, ρ/ꝩ, e/ʒ.
-- f. 24: 8 of 114 words neither decode nor are given by the period decipherment (5 framing marks, the smudged span
-  under the drawn box, two more); the glosses over ll. 3-8 and the facing address leaf are not transcribed. Blocker:
-  workable.
+- f. 24: 7 of 119 items are holes in the second version (`f24_v2/`): the marks at the opening and at the end, *[nom?]*,
+  *[votre?]*, and items 87 and 96, which are probably parts of the z sign; the glosses over ll. 3-8 and the facing address
+  leaf are not transcribed. Blocker: workable.
 - ff. 151v-152r: a reading by the read bar. Two decodes now exist, Dudout's (`reading.md`, inside 0.541 for ff.
   151r-152r) and Kvant's (PR #1841: f. 151v 170 of 270, f. 152r 45 of 65 strict), both with holes in most sentences;
   they disagree in places (f. 151v l. 1: "au roy de Navarre" against "belieure feict au le roy"). Compare them line by
@@ -2051,6 +2051,7 @@ A second reader (AI agent) saw crops only, without key or reading. Files: [f24_v
 - **Still open:** the opening marks (items 1, 3), *nom*, *vostre*, and the marks after the last word (item 114).
 - **Count:** 112 of 119 items (94.1 %), 7 holes, by the rule already used here (key or clear text). 17 of the 112 are given by the clear text only.
   Strict count, key only: 95 of 119 (79.8 %); it was 93 of 114 (81.6 %). Items 87 and 96 are kept as holes although they are probably not words. `fraction_read` for the whole target still uses the earlier 106 of 114.
+- **Checked at review** (AI agent, Gallica image, view 29): the corrected clear lines 5, 6, 7 and 9-10 stand on the leaf as given here, and so do the letters over *Jollet pasant*. The abbreviated word before *prudence* looks like *v[ost]re*; it stays a hole. Clear line 4 has *faire* before *volleries*, so *faire* (item 40) is given by the clear text too.
 
 ## An independent second transcription (23 December 2026)
 

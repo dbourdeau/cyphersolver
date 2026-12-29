@@ -7,7 +7,7 @@
 # @L01: a la una de la
 # @L02: mañana de hoy se e
 # @L03: chó sobre la guard
-# @L04: ia de los piquetes
+# @L04: ia de los p[i]quetes
 # @L05: sesto [y] veintiun
 # @L06: [o] que están junt[o]s
 # @L07: u[n] pelot[ó]n de s[o]lda
@@ -32,10 +32,10 @@
 # @L26: escase[z] de haberes in
 # @L27: fluye bas[t]ante para e
 # @L28: s[t]os bastantes para [estos]
-# @L29: casos [e]
+# @L29: casos
 
 ## Continuous Spanish reading
 
-A la una de la mañana de hoy se echó sobre la guardia de los piquetes sesto [y] veintiun[o] que están junt[o]s u[n] pelot[ó]n de s[o]ldados del [i]nteri[o]r del cuartel, habiéndose fugad[o]s diez h[o]mbres del sest[o] con ci[n]co fusiles [y] siete bay[o]netas y nueve del veintiuno con cuatro [f]usiles [y] cinco bayonetas. Se está haciend[o] la averigu[a]ción correspondiente y ase[g]uro a V. que [n]o ha sido más qu[e] el deseo de recobrar su libertad, pues no hay ni la más leve sospech[a] de sublevación c[o]ntra el [g]obierno. La escase[z] de haberes influye bas[t]ante para es[t]os [dittography: bastantes para *asoc*] casos [e].
+A la una de la mañana de hoy se echó sobre la guardia de los p[i]quetes sesto [y] veintiun[o] que están junt[o]s u[n] pelot[ó]n de s[o]ldados del [i]nteri[o]r del cuartel, habiéndose fugad[o]s diez h[o]mbres del sest[o] con ci[n]co fusiles [y] siete bay[o]netas y nueve del veintiuno con cuatro [f]usiles [y] cinco bayonetas. Se está haciend[o] la averigu[a]ción correspondiente y ase[g]uro a V. que [n]o ha sido más qu[e] el deseo de recobrar su libertad, pues no hay ni la más leve sospech[a] de sublevación c[o]ntra el [g]obierno. La escase[z] de haberes influye bas[t]ante para es[t]os [dittography: bastantes para *asoc*] casos.
 
 **Signature (clear, p. 5):** A. J. Condey.

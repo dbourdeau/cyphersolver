@@ -125,6 +125,12 @@ doubles EE and GG are counted). 34 or more is about 1 in 900,000, and this count
 So the 97 letters are very unlikely to be the output of an Enigma I with UKW B, whatever the plaintext. Who made them and why (exercise, filler,
 later forgery) is not known. The 28 wheel orders not run have low priority.
 
+**28 Dec 2026, issue #182, Krzysztof Atlasiewicz (with Claude): second run, 6,000,000 messages, and the code.** The author confirms the count of 34 (doubles left out).
+One place apart: 21 or more in 61 messages, highest 24. One or two places apart, doubles left out: 34 or more in 6 messages, highest 35. With doubles: 36 or more in 154
+messages, highest 41. The program is `enigma_neighbours.c` (MIT licence, Copyright (c) 2026 Krzysztof Atlasiewicz). It was not compiled here. A line-by-line copy of its
+Enigma in Python gives the known test vectors (BDZGO; EWTYX with all rings at B; the double step ADV, AEW, BFX, BFY) and a mean of 7.4 neighbours in 12,000
+messages. The conclusion does not change.
+
 ## Remaining gaps
 
 - The whole message (97 letters) - blocker: not-attempted; 28 of the 60 Enigma I / UKW B wheel orders of the main97 pass are not searched, nor the left-wheel step variants (kleft 0..3), the 92-letter variant or UKW C (Friederes's 2023 search of the other reflectors also found nothing)

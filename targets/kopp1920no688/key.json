@@ -1,0 +1,37 @@
+{
+ "system": "single columnar transposition, SALAMBO key 80, width 21, incomplete last row",
+ "width": 21,
+ "sending_slot_of_each_column_zero_based": [
+  0,
+  3,
+  10,
+  14,
+  18,
+  1,
+  20,
+  13,
+  4,
+  8,
+  5,
+  11,
+  12,
+  6,
+  2,
+  7,
+  17,
+  15,
+  16,
+  9,
+  19
+ ],
+ "texts": {
+  "6633": {
+   "indicator": "80910",
+   "cells": 910,
+   "ciphertext": "ciphertext.txt",
+   "decryption": "decryption.txt",
+   "ledger": "reading.tsv"
+  }
+ },
+ "rule": "Write the clear text in rows of 21; the first (cells mod width) columns are one letter longer; send the columns whole, top to bottom, in the order of their slots."
+}

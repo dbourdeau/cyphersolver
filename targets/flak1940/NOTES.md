@@ -1,6 +1,6 @@
-# flak1940: radio messages of Flugabwehrkommando Schwarzwald, April to June 1940, and the keys of twenty-two days and of a second message of 9 April (NARA RG 242, T405 roll 9)
+# flak1940: radio messages of Flugabwehrkommando Schwarzwald, April to June 1940, and the keys of twenty-three days and of a second message of 9 April (NARA RG 242, T405 roll 9)
 
-Status: read (9 Nov 2026; the message of 4 June added 12 Nov, nineteen more days added 14 Nov 2026, the keys of 28 May and of the second message of 9 April added 2 Dec 2026, see the three Contribution sections). Contributed by Harumi-Matsuba (issue #364; repository `Harumi-Matsuba/flak1940-public`, commit a181cd7, per the contributor's licence file), who worked with AI agents (one a blind second reader, another for image judgements). **No human has checked the transcriptions**; the project has seen no 17 May image, and of the 4 June message only frame 0863 was compared with the NARA image (parts 2-5 not); what the project checked is the keys against the contributor's own transcriptions (`VERIFICATION.md`).
+Status: read (9 Nov 2026; the message of 4 June added 12 Nov, nineteen more days added 14 Nov 2026, the keys of 28 May and of the second message of 9 April added 2 Dec 2026, the key of 3 May added 29 Dec 2026, see the Contribution sections). Contributed by Harumi-Matsuba (issue #364; repository `Harumi-Matsuba/flak1940-public`, commit a181cd7, per the contributor's licence file), who worked with AI agents (one a blind second reader, another for image judgements). **No human has checked the transcriptions**; the project has seen no 17 May image, and of the 4 June message only frame 0863 was compared with the NARA image (parts 2-5 not); what the project checked is the keys against the contributor's own transcriptions (`VERIFICATION.md`).
 
 ## The documents
 
@@ -29,15 +29,16 @@ Frame 0993: Flakgruppe Friedrichshafen hands over to Flugabwehrkommando Schwarzw
 
 - Seven of the 1,023 letters are wrong as plaintext (BATBERIE, TRANSPORTIWRT, FERNNUENDLIQER, the X and Q of part 4 of frame 0993, VIENULL and the final H of frame 1027); the contributor takes five of them for errors of the sender or the relay, since they are in the typed cipher text, and has no way to check - blocker: illegible; the typed text is the only witness here and the hand-written ones (e or R, h or k) cannot be settled from the handwriting
 - A human check of both transcriptions against the NARA frame images - blocker: needs-physical-access; NARA is not reachable from the project
-- How the key follows from the indicator group (the first five letters of each part) - blocker: no-key-material; the 1939 key card lists four three-letter Kenngruppen but no rule for any of the twenty-two days (and the second message of 9 April) is known
+- How the key follows from the indicator group (the first five letters of each part) - blocker: no-key-material; the 1939 key card lists four three-letter Kenngruppen but no rule for any of the twenty-three days (and the second message of 9 April) is known
 - 79 of the 13,215 letters of the nineteen days of issue #602 do not make their words as transcribed, and 8 letters are lost (2 on 21 May, 3 on 23 May, 3 on 24 May) - blocker: illegible; the contributor judged the 79 slips of the sheets from the images after the key was known, and the lost letters are on sheet backs that were not filmed
 - A human check of the nineteen days' transcriptions against the NARA frames (84 cipher frames; the project compared frames 1114 and 0931) - blocker: needs-physical-access; no human reader of the frames is available to the project
-- 3 May (frames 1100-1105): Jacob Houtrouw's sealed attempts with the clear copy as crib found no key (also tried by Harumi-Matsuba, 11 Nov 2026, with a candidate from frame 1099 and a Codex transcription: no key lengths stood out) - blocker: no-key-material; it and the other unread days are other keys and stay with catalogue 704 (the second message of 9 April and 28 May, also missed by him, were keyed by Seiji Sakurai (GitHub las7) on 1 Dec 2026, section below)
+- The other unread days of the reel - blocker: no-key-material; they are other keys and stay with catalogue 704 (3 May, the last tried day without a key, was keyed by Bryce Adams on 29 Dec 2026, section below)
+- A human check of the transcription of 3 May (issue #4904) against the NARA images - blocker: needs-physical-access; the project compared frame 1103 only, and no human reader of the frames is available to it
 - A human check of the two transcriptions of issues #1152 and #1153 (frames 0905 and 1121) against the NARA images, and of the clear copies on frames 0906 and 1120 - blocker: needs-physical-access; no human reader of the frames is available to the project
 
 ## Escalation
 
-- [x] siblings: the recipient's fair copy (frames 0994-0995), the teleprinter original of the second message (frame 1024) and the 1939 exercise message with its key card (frames 349-350) used; the other days of the reel are other keys; 4 June was added on 12 Nov and nineteen more days on 14 Nov 2026 (sections below), and 3 May, the second message of 9 April and 28 May were tried by Jacob Houtrouw without a key (3 May also by Harumi-Matsuba, 11 Nov 2026); the keys of the second message of 9 April and of 28 May were sent by Seiji Sakurai (GitHub las7) on 1 Dec 2026 (section below), so 3 May is the one tried day still without a key
+- [x] siblings: the recipient's fair copy (frames 0994-0995), the teleprinter original of the second message (frame 1024) and the 1939 exercise message with its key card (frames 349-350) used; the other days of the reel are other keys; 4 June was added on 12 Nov and nineteen more days on 14 Nov 2026 (sections below), and 3 May, the second message of 9 April and 28 May were tried by Jacob Houtrouw without a key (3 May also by Harumi-Matsuba, 11 Nov 2026); the keys of the second message of 9 April and of 28 May were sent by Seiji Sakurai (GitHub las7) on 1 Dec 2026 (section below), and the key of 3 May by Bryce Adams on 29 Dec 2026 (issue #4904), so no tried day is left without a key
 - [x] clear-pages: the fair copy and the teleprinter original are the plaintexts beside the ciphertext, and were used for the key
 - [x] known-keys: the 1939 key card gave the system and tested the tools; its keys (21 and 19 long) do not apply to 1940
 - [x] print: the contributor searched this ledger (all issues and pull requests at the time), Cryptiana, Cryptoole, Schmeh's blog, GitHub and the web (`contributor_prior_check.md`): nothing on the key or the messages
@@ -55,6 +56,7 @@ Frame 0993: Flakgruppe Friedrichshafen hands over to Flugabwehrkommando Schwarzw
 | `VERIFICATION.md` | what the project re-checked |
 | `houtrouw/` | the nineteen days of issue #602: keys, transcriptions, decryptions, readings, the contributor's text and the project's decoder |
 | `las7/` | 28 May and the second message of 9 April (issues #1152, #1153): keys, transcriptions, decryptions, readings, the issues and the project's check |
+| `adams/` | 3 May (issue #4904): keys, transcription, decryption, reading, translation and the project's check |
 | `profile.json` | the target profile |
 
 ## Contribution: the message of 4 June 1940 (Brice Dudout, 12 Nov 2026)
@@ -139,3 +141,15 @@ Brice Dudout (issue #1152, 2 Dec 2026; his report, descriptive, not pre-register
 - Reading review (Claude (AI agent) for Daniel Bourdeau, maintainer review): both decryptions were read as German sentences against the letters the key gives; one letter in each does not make its word, as the contributor declares (FUEWF for FUENF at letter 46 of 28 May; STRIX for STRIQ at letter 120 of the second 9 April message, the slash of "Ia/Ia op 2"). The form of the second 9 April message is headed "1. TEIL", but its text ends with G.KDOS. and the serial number, so the message is complete in this part.
 - Recount, by letters as this target measures (`python docs/_check_profile.py --measure las7/<day>_transcription.txt --letters`: 187 and 186): 373 letters, 371 that make their words. For the whole target, 15,445 of 15,547 letters (99.3%); the class stays read (it was already over the read bar, and these two messages do not move it).
 - Not checked: the transcriptions against the NARA images of frames 0905 and 1121, and the clear copies on frames 0906 and 1120. The issues do not say the transcriptions were fixed before the key search, so a 0-difference fit cannot exclude letters adjusted to fit. No trigram control was run (the plaintext is fixed by the clear copy and reproduced exactly).
+
+## Contribution: the keys of 3 May 1940 (Bryce Adams, issue #4904, 29 Dec 2026)
+
+Bryce Adams sent the keys of the one tried day that was still open: the five-part message of 3 May 1940 on frames 1100-1105 (238, 184, 179, 186 and 140 letters on the forms, 902 letters of text without the five indicator groups), keys A 25 and B 29 (`adams/keys.txt`). By the issue, they were found by a known-plaintext search with the clear teleprinter copy (frame 1099) as the crib; earlier searches had stopped at a local best because the columns of the 29-column grid had to be moved in whole blocks. The message reports that after the regrouping of the night of 2/3 May 1940 the batteries 2./25 (Hochmössingen), 3./25 (Boll), 1./491 (Sasbach) and 3./491 (Kippenheim) are ready to fire again in their old positions, and 8./21 and 6./21, newly assigned, near Eutingen (F 103/40 g.Kdos.). The text was known from the clear copy; the keys are the new result. Licence CC BY 4.0. Everything is in `adams/` (`adams/README.md`).
+
+### Integration check (29 Dec 2026)
+
+- `adams/check.py` (decoder of `houtrouw/decode.py`) and a separate decoder give the contributor's five decryptions letter for letter. Four of the 902 letters do not make their words (AGT, STRIG, IDT in part 3, SEHWARZWALD in part 5); the contributor takes them for slips on the sheets.
+- Images (catalog.archives.gov): frame 1103 (part 3) agrees with the transcription in 179 of 179 letters, the three slips included; frame 1099 carries the text of the reading and the strokes where the parts divide. Frames 1100-1102, 1104 and 1105 were not compared.
+- 30 frequent German trigrams: 101 with the real keys, at most 21 for 300 shuffled pairs. The lengths 25 / 29 are those of 24 May; the keys differ.
+- Recount: 898 of 902 letters (99.6%). For the whole target 16,343 of 16,449 letters (99.4%).
+- Not checked: the search was not repeated.

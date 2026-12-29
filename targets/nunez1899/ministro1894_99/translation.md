@@ -18,7 +18,7 @@ What is expected for silver from the change of the head [of ...]?
 
 ## 11427, 14 August 1895
 
-Please tell [...] there that the Government does not accept the report of James Ford unless [...] by offering him a larger share than a fifth of the amount of the [...] when they are paid, as the customs [...] lays down.
+Please tell [...] there that the Government does not accept the report of James Ford unless [...] by offering him a larger share than a fifth of the amount of the penalties when they are paid, as the customs [...] lays down.
 
 ## 11428, 27 August 1895
 
@@ -26,7 +26,7 @@ I received the drafts for the power transmission for the machines, but I give up
 
 ## 11429, 24 September 1895
 
-Tell me by this route whether the exchange of the remaining eighty thousand pesos of Monterrey Railway bonds, of a thousand pesos each, has already been [...].
+Tell me by this route whether the exchange of the remaining eighty thousand pesos of Monterrey Railway bonds, of a thousand pesos each, has already been carried out.
 
 ## 11430, 25 September 1895
 
@@ -58,8 +58,8 @@ The Amsterdam Exchange has granted me a quotation for the second series. You wil
 
 ## 11438, 3-6 March 1897
 
-The second drawing of the 5% bonds was held the day before yesterday. [...] the list of the winning ones.
+The second drawing of the 5% bonds was held the day before yesterday. I am sending the list of the winning ones by post.
 
 ## 11439, 20 December 1899
 
-The President has agreed the appointment of you, Cayetano Romero and Juan González Asunsolo as delegates to sign the bonds, and of Enrique Camacho, Valentín Gómez Farías and Alberto Sosa as junior clerks to record the [...]. The appointments, legalised in the form you asked for, went by post on the fifteenth. Morgan informs me that the first bonds will not be ready until [a date] and [...] come to an understanding with him now for the remittance of the bonds to London and everything that concerns them.
+The President has agreed the appointment of you, Cayetano Romero and Juan González Asunsolo as delegates to sign the bonds, and of Enrique Camacho, Valentín Gómez Farías and Alberto Sosa as junior clerks to put the registration on record. The appointments, legalised in the form you asked for, went by post on the fifteenth. Morgan informs me that the first bonds will not be ready until [a date] and [...] come to an understanding with him now for the remittance of the bonds to London and everything that concerns them.

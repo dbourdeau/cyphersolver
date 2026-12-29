@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "haga1623_1628",
- "title": "Cornelis Haga (Constantinople) to the States General, 1623-1628, NA The Hague 1.01.02 inv. 6897-6899 (catalogue 4521-4524, 4543-4546; key DECODE R2118)",
+ "title": "Cornelis Haga (Constantinople) to the States General, 1622-1628, NA The Hague 1.01.02 inv. 6896-6899 (catalogue 4521-4524, 4543-4546, 11841; key DECODE R2118)",
  "documents": [
   {
    "id": "4543",
@@ -247,6 +247,36 @@
     "image_quality": "good",
     "notes": "Sign by sign, each sign written as its R2118 key letter; codes in parentheses. Length counts each keyed letter, nomenclator number or literal date number once, including the tentatively read n in line 26. U and v share one key sign."
    }
+  },
+  {
+   "id": "11841",
+   "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (Staten-Generaal), inv. nr. 6896, scans 0093 r and 0094 l",
+   "date": "16 Apr 1622",
+   "year": 1622,
+   "country": "The Netherlands",
+   "route": "Constantinople -> The Hague",
+   "language": "Dutch",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the letter. minimumnz looked at scans 2 to 426 of the volume and sampled the rest: no second or deciphered copy. Heeringa's edition and the full Resolutien not opened; Resolutien n.s. 5, no. 3504 note a, calls the cipher unresolved."
+   },
+   "length": {
+    "tokens": 791,
+    "distinct": 32,
+    "unit": "mixed",
+    "measured": true,
+    "file": "11841_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief public IIIF scans (max size ~5000 px wide), cut into strips and enlarged",
+    "image_quality": "good",
+    "notes": "Sign by sign by minimumnz with an AI model; a second AI reader's copy agreed in all 169 words and numbers (contributor's statement). Compared with the scans at 2600 px in the review of #4899."
+   }
   }
  ],
  "system": {
@@ -488,6 +518,15 @@
    ],
    "what": "Follow-up asked on #4314: the five further scans (inv. 6897 0475, 6898 0274, 6899 0029, 0113, 0119) fetched one at a time and read by a third blind AI reader, shape only, answers frozen by SHA-256 before sense. The duplicate line B33 (0475 left, line 3) gives a clean code (2): A33 settled, checked by eye by Claude. thyen, Cahi-, sub-, in not settled (blot, leaf edge, folded flap, scuff); for Cahi- the reverse favours t ɥ (n o) over the second round's m. Catalogue 2,544 -> 2,545 of 2,573.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "minimumnz (issue #4899): the letter of 16 April 1622 (inv. 6896 scans 93-94, catalogue 11841) read with R2118 unchanged, 167 of 169 words and codes sure. Control on the letter of 15 May 1622, which has a decipherment of the time: 500 of 503 letters by their count; our own alignment gives 492 of 509 against 114 for the best of 60 shuffled keys. Glosses of 1621-1622 give (43) the Emperor, (46) the King of Hungary, (47) his ambassador.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -504,7 +543,7 @@
    "historical consistency",
    "independent clear copy"
   ],
-  "notes": "Seven of the eight catalogued units meet the read bar. The damaged 24 June 1628 dispatch remains partly read. The ten catalogued blocks have 2,545 certain word tokens of 2,573. Including the separately counted 30 July 1623 enclosure and 27 November 1627 dispatch gives 3,184 certain words out of 3,222.",
+  "notes": "Eight of the nine catalogued units meet the read bar. The damaged 24 June 1628 dispatch remains partly read. The eleven catalogued blocks have 2,712 certain word tokens of 2,742. Including the separately counted 30 July 1623 enclosure and 27 November 1627 dispatch gives 3,351 certain words out of 3,391.",
   "credits": [
    {
     "who": "contemporary",
@@ -535,6 +574,13 @@
     "role": "verification",
     "note": "With Claude (Claude Code, Claude Opus 5.5): blind check of the 13 probable tokens on the Nationaal Archief scans; bodem and gelycx settled (claim #4308). A third look at five more scans, 27 Dec 2026: the code (2) of 4543 line A33 settled from the duplicate (PR #4430).",
     "date": "2026-12-26"
+   },
+   {
+    "who": "minimumnz",
+    "role": "solution",
+    "note": "the letter of 16 April 1622 (catalogue 11841): scans found, transcription, reading and translation, a control on the letter of 15 May 1622, and glosses of the time for codes 3, 19, 43, 46 and 47; worked with an AI model",
+    "date": "2026-12-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4899"
    }
   ],
   "texts": [
@@ -793,6 +839,27 @@
     "reading": "4546_reading.txt",
     "cipher_words": 212,
     "holes": 1
+   },
+   {
+    "doc": "11841",
+    "label": "11841, Haga, Duplicata 16 Apr 1622",
+    "transcription": "11841_transcription.txt",
+    "decryption": "11841_transcription.txt",
+    "translation": "11841_en.md",
+    "state": "read",
+    "language": "nl",
+    "summary": "A hundred galleys will go to sea and two hundred next year; the Turks want the Poles to promise no alliance with the Emperor (43). The Vizier (3) writes to the Pasha of Buda (19) that the King of Hungary (46) should leave everything as it was and give up neither the crown nor the fortresses. (12), not identified, is to go to the Hungarian border with forty or fifty thousand men.",
+    "read_share": 0.988,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4899 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Continuous Dutch prose that joins the clear text around it. The key applied by script to the sign file gives every word; the sign file was compared with the two scans."
+    },
+    "reading": "11841_reading.txt",
+    "cipher_words": 169,
+    "holes": 2
    }
   ],
   "key_file": [
@@ -800,7 +867,7 @@
    "../haga1620/KEY_NOMENCLATOR.md"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "Ten catalogued reading files, 2,545 of 2,573 word tokens certain. The 28 holes comprise 10 probable (all words), 4 restored and 14 unresolved. Non-comment whitespace tokens containing a letter, digit, ? or ‹ count once. Tokens touching a marked span or a doubtful code count as holes. Physical line splits count twice.",
+  "fraction_read_source": "Eleven catalogued reading files, 2,712 of 2,742 word tokens certain. The 30 holes comprise 12 probable (all words), 4 restored and 14 unresolved. Non-comment whitespace tokens containing a letter, digit, ? or ‹ count once. Tokens touching a marked span or a doubtful code count as holes. Physical line splits count twice.",
   "gaps": [
    {
     "item": "4545, missing portions of lines 1–10",
@@ -811,16 +878,26 @@
     "item": "10 words marked {probable} across the catalogued units",
     "blocker": "needs-physical-access",
     "detail": "Some probable tokens reflect copyists’ spellings or damaged signs. A33 of the August 1623 dispatch has an overwritten numeral. Its duplicate clearly gives (2). On 26 Dec 2026 the scans were checked by two blind readers: bodem (4524) and gelycx (4544) are now sure; groetilic, secundes, seicentesimo, trant-, wel ken and nien are confirmed as written (copyists’ forms, holes by rule); thyen (blot), Cahi- (blotted last sign at the gutter), sub- (fold) and in (rubbed n) are not settled by the scan. On 27 Dec 2026 a third blind reader looked at five more scans: the four words stay open, and the code of A33 is settled as (2) from the duplicate."
+   },
+   {
+    "item": "11841, code (12)",
+    "blocker": "no-key-material",
+    "detail": "The entry of the key sheet is not legible (haga1620/KEY_NOMENCLATOR.md). A commander sent to the Hungarian border; minimumnz guesses the Beglerbey of Rumelia ('Grecia')."
+   },
+   {
+    "item": "11841, two words with a cramped last sign (stabilieren, in)",
+    "blocker": "needs-physical-access",
+    "detail": "Lines 11 and 24 of the cipher end at the page edge."
    }
   ],
   "key": "recovered",
   "codes_open": {
-   "open": 0,
+   "open": 1,
    "total": 116,
-   "tokens_open": 0
+   "tokens_open": 1
   },
   "fraction_read_unit": "words",
-  "key_evidence": "The key is DECODE R2118, the key sheets filed with Haga's ciphered despatches of 1620 (R2113, R2115) and used to decipher them (targets/haga1620): a key from DECODE, made for this correspondence, applied here unchanged; no sign outside it occurs in 1623-1628.",
+  "key_evidence": "The key is DECODE R2118, the key sheets filed with Haga's ciphered despatches of 1620 (R2113, R2115) and used to decipher them (targets/haga1620): a key from DECODE, made for this correspondence, applied here unchanged; no sign outside it occurs in 1622-1628.",
   "provenance": "mixed"
  }
 }

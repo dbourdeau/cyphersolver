@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "13027",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Archivo Historico de la Secretaria de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11632, PDF pp. 12, 15, 17 (ff. 11, 14, 16)",
    "year": 1876,
    "date": "1876-02-28/1876-03-22",
@@ -116,10 +116,16 @@
    ],
    "what": "Verified mechanical replay (docs/_replay.py, 53/103 words exact = 51.5%, 386/485 mapped units exact = 79.6%, 0.0% unmarked) and 5,000-trial Spanish trigram permutation control (Z = +15.72, 0/5000).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Review (AI agent, for the maintainers): compared all three pages with the scan: no certain difference in 493 signs. Class set to not read (each telegram under 60%).",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "not read",
   "key": "recovered",
   "first_break": false,
   "method": "key recovered from ciphertext-only",
@@ -130,6 +136,12 @@
    "key recovered"
   ],
   "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-21",
+    "note": "Catalogue entry 13027"
+   },
    {
     "who": "bourdeau",
     "role": "prior solution",
@@ -191,7 +203,7 @@
    {
     "doc": "13027",
     "label": "Telegram 1 · 1876-02-28 (p. 17 / f. 16) · Gen. Francisco Tolentino (Tepic) -> Minister of War",
-    "state": "read in part",
+    "state": "decoded, not read",
     "language": "es",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -206,7 +218,7 @@
    {
     "doc": "13027",
     "label": "Telegram 2 · 1876-03-16 (p. 12 / f. 11) · Gen. Francisco Tolentino (Tepic) -> Minister of War",
-    "state": "read in part",
+    "state": "decoded, not read",
     "language": "es",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -221,7 +233,7 @@
    {
     "doc": "13027",
     "label": "Telegram 3 · 1876-03-21/22 (p. 15 / f. 14) · Gen. Francisco Tolentino (Tepic via Leon) -> Minister of War",
-    "state": "read in part",
+    "state": "decoded, not read",
     "language": "es",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",

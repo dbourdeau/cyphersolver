@@ -66,7 +66,7 @@
  },
  "conditions": {
   "first_date": "2026-12-23",
-  "last_date": "2026-12-28",
+  "last_date": "2026-12-29",
   "prior_solution": {
    "exists": "no",
    "where": "No print or decipherment known.",
@@ -112,6 +112,12 @@
    "kind": "verification",
    "what": "Review: table built again from the key word, own subtraction; 19 of 32 cipher words exact.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "The overwritten group on p. 105 is 988634, by the review and the contributor; it gives the word и. 20 of 32 cipher words exact.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -127,18 +133,18 @@
   ],
   "provenance": "mixed",
   "key_file": "key.tsv",
-  "fraction_read": 0.5938,
+  "fraction_read": 0.625,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py: 19 of 32 cipher words.",
+  "fraction_read_source": "decode.py: 20 of 32 cipher words.",
   "gaps": [
    {
-    "item": "thirteen garbled words",
+    "item": "twelve garbled words",
     "blocker": "workable",
     "detail": "wrong figures in ten groups, one group sent twice, and the end broken off; a second reader should compare them with the scan"
    },
    {
-    "item": "some clear words (sajt- rowskiji, lone, moličestvo)",
+    "item": "some clear words (sajti- rowskiji, lone, moličestvo)",
     "blocker": "workable",
     "detail": "spelling of the Polish operator"
    }
@@ -183,10 +189,10 @@
     "translation": "translation.md",
     "cipher_markup": "«»",
     "cipher_words": 32,
-    "holes": 13,
-    "read_share": 0.5938,
+    "holes": 12,
+    "read_share": 0.625,
     "summary": "The sender warns that the ammunition stores of Sevastopol hold decaying explosives that may catch fire, and asks for specialists, trains and extraordinary powers.",
-    "note": "19 of 32 cipher words exact. The sender’s own spellings count as exact.",
+    "note": "20 of 32 cipher words exact. The sender’s own spellings count as exact.",
     "reading_review": {
      "grade": "B",
      "by": "Issue review of #4771 (AI agent, for the maintainers); not a person",

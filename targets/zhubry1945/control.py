@@ -2,7 +2,7 @@
 
 Tests the accounting balance equation (opening a + received b - expended v == closing g)
 across all 19 multi-row columns of UPA unit "Zhubry" (acdvr-31-12-021 / -022) under:
-  1. True rule: strip 3 leading dummy digits -> 19/19 columns balance (100.0%).
+  1. True rule: strip 3 leading dummy digits -> 18/19 columns balance (III-d col. 2 does not: 3 - 2.5 against 1.50).
   2. Alternative fixed-strip rules (strip 0, 1, 2, 4 leading digits; strip 1..3 trailing digits).
   3. 5,000 random per-cell digit-window draws (null distribution of accidental balances).
 """
@@ -14,20 +14,20 @@ BALANCE_COLS = [
     ("III-a", "1",  None,     "257150", "638150", None),
     ("III-a", "2",  None,     "35880",  "79565",  "87015"),
     ("III-a", "3",  None,     "20013",  "1108",   "5075"),
-    ("III-a", "4",  None,     "93165",  "74365",  None),
+    ("III-a", "4",  None,     "93165",  "77365",  None),
     ("III-a", "10", "5064",   "99220",  "69118",  "4106"),
     ("III-a", "13", "7247",   None,     "2794",   "7633"),
     ("III-a", "15", "6009",   None,     "5787",   "6022"),
     ("III-b", "1",  "27822",  None,     "93718",  "5764"),
     ("III-b", "2",  "3823",   "93718",  None,     "38721"),
     ("III-b", "3",  "35222",  None,     None,     "57622"),
-    ("III-b", "4",  "7893",   None,     None,     "9183"),
+    ("III-b", "4",  "7893",   None,     None,     "9103"),
     ("III-d", "1",  "6266",   None,     "7894",   "4622"),
-    ("III-d", "2",  "2744",   None,     "6372.5", "3711.50"),
+    ("III-d", "2",  "2763",   None,     "6372.5", "3711.50"),
     ("III-d", "3",  "327500", None,     "400300", "467200"),
     ("III-d", "5",  "65420",  None,     "73820",  None),
     ("III-d", "7",  "37725",  None,     "46325",  None),
-    ("III-d", "13", "3168",   None,     "6411",   "9687"),
+    ("III-d", "13", "3168",   None,     "6411",   "7687"),
     ("III-d", "19", "46425",  None,     "76915",  "35710"),
     ("III-d", "21", None,     "97215",  "46910",  "7735"),
 ]
@@ -89,8 +89,8 @@ def main():
     z = (true_ok - mean) / sd
     ex = sum(1 for x in nulls if x >= true_ok)
     print(f"Null (5000 random same-width tables): mean={mean:.4f}, sd={sd:.4f}, max={max(nulls)}, z={z:.2f}, exceed={ex}/{trials}")
-    assert true_ok == 19 and z > 10.0 and ex == 0
-    print("PASS: 19/19 accounting balance separates decisively from null.")
+    assert true_ok == 18 and z > 10.0 and ex == 0
+    print("PASS: 18/19 accounting balance separates decisively from null.")
 
 if __name__ == "__main__":
     main()

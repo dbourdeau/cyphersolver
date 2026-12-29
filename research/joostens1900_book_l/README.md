@@ -13,6 +13,7 @@ Status: proposed (pending lookup of six missing lines in the printed 1879 Sittle
   - `targets/joostens1900/key.tsv`
   - `targets/knobel1900/book_places.tsv`
   - `targets/figaro1893rmay/key.tsv`
+- **Checked in the PR review, 29 December 2026 (#4589)**: the 15 entries stand in the five files, and the best rivals below were found again. Our count of tied tables is a little higher in some rows (69, 78, 97), because it includes a few more entries. The choice of a table rests on the sense of the sentence, partly in George Lasry's reconstruction, so these are proposals and no independent proof.
 - **Review note**: Original archival scans (`PAAA RZ 201/18497, images 533–537`) were not viewed directly, and no human has checked these proposals.
 
 ## Why hit counts alone are not proof

@@ -2,10 +2,10 @@
 
 ## Line-by-line reading (for mechanical replay)
 
-# @T1_L01: pronunc[i]ados en el
-# @T1_L02: partido ge[f]e Do[n]
+# @T1_L01: pronunc[i]ad[o]s en el
+# @T1_L02: partido ge[f]e Don
 # @T1_L03: ato Gue[rr]a pormenor
-# @T1_L04: es doy por el cor
+# @T1_L04: es doy por el c[o]r
 # @T1_L05: [r]eo mándeme fuer[z]a p
 # @T1_L06: ara e[x]t[e]rminar la f
 # @T1_L07: racción
@@ -26,7 +26,7 @@
 # @T4_L06: noche mismo entró
 # @T4_L07: a esta
 # @T4_L08: cuarteles papeles
-# @T4_L09: d[i]cen viva Mejía muera
+# @T4_L09: d[i]cen viva Mejía mue[r]a
 # @T4_L10a: Lerdo
 # @T4_L10b: recursos
 # @T4_L11: para espías
@@ -44,7 +44,7 @@
 # @T6_L04: renta rumbo a la
 # @T6_L05: [..] entre dich[o]s
 # @T6_L06: ge[f]es va el Sr. O
-# @T6_L07: rellana
+# @T6_L07: rella[n]a
 # @T7_L01: no
 # @T7_L02: cabe [duda] que mañana
 # @T7_L03: se reúnen ga[v]illas de
@@ -62,7 +62,7 @@
 ## Continuous Spanish readings
 
 ### Telegram 1 (21 January 1876, 5:15 pm — AHSEDENA XI/481.4/11632, PDF p. 2 / f. 1)
-*[Clear:]* Gefe Político de Salinas dice á Srio. de Gobierno del Estado, lo que sigue: *[Cipher:]* pronunc[i]ados en el partido, ge[f]e Do[n]ato Gue[rr]a; pormenores doy por el cor[r]eo; mándeme fuer[z]a para e[x]t[e]rminar la fracción. *[Clear:]* espero sus órdenes. C. Gral. M. Palacios. S. Luis.
+*[Clear:]* Gefe Político de Salinas dice á Srio. de Gobierno del Estado, lo que sigue: *[Cipher:]* pronunc[i]ad[o]s en el partido, ge[f]e Donato Gue[rr]a; pormenores doy por el c[o]r[r]eo; mándeme fuer[z]a para e[x]t[e]rminar la fracción. *[Clear:]* espero sus órdenes. C. Gral. M. Palacios. S. Luis.
 **Ministry endorsement (Mexico City, 21 January 1876):** No es probable qe. esté con gavilla la persona qe. dice el gefe de Salinas. Veremos lo qe. se rectifica. Mejía.
 
 ### Telegram 2 (21 January 1876, 5:20 pm — AHSEDENA XI/481.4/11632, PDF p. 3 / f. 2)
@@ -74,14 +74,14 @@
 **Ministry endorsement (Mexico City, 20 February 1876):** Si es sospechosa la persona de Muriel, mande V. asegurarlo. Mejía.
 
 ### Telegram 4 (20 February 1876, 11:59 am — AHSEDENA XI/481.4/11632, PDF p. 5 / f. 4)
-*[Clear:]* Autoridad del Valle de Sn. Fran.co avisó anoche que *[Cipher:]* General Rocha con once hombres bien armados pasó ayer por Gogorrón *[Clear:]* = Laguna de Sn. Vicente rumbo á Villa de Pozos, 4 leguas de esta plaza, creo *[Cipher:]* que anoche mismo entró a esta *[Clear:]* = Tomadas mis providencias, acuartelada mi tropa y lista para cualquiera evento. Anoche también tiraron en los *[Cipher:]* cuarteles papeles *[Clear:]* que *[Cipher:]* d[i]cen: viva Mejía, muera Lerdo *[Clear:]* = Necesito *[Cipher:]* recursos para espías. *[Clear:]* M. Palacios.
+*[Clear:]* Autoridad del Valle de Sn. Fran.co avisó anoche que *[Cipher:]* General Rocha con once hombres bien armados pasó ayer por Gogorrón *[Clear:]* = Laguna de Sn. Vicente rumbo á Villa de Pozos, 4 leguas de esta plaza, creo *[Cipher:]* que anoche mismo entró a esta *[Clear:]* = Tomadas mis providencias, acuartelada mi tropa y lista para cualquiera evento. Anoche también tiraron en los *[Cipher:]* cuarteles papeles *[Clear:]* que *[Cipher:]* d[i]cen: viva Mejía, mue[r]a Lerdo *[Clear:]* = Necesito *[Cipher:]* recursos para espías. *[Clear:]* M. Palacios.
 
 ### Telegram 5 (21 February 1876, 9:15 pm — AHSEDENA XI/481.4/11632, PDF p. 6 / f. 5)
 *[Cipher:]* Se dice que Rocha salió a las tres de [l]a maña[n]a de ho[y] para Zacatecas; [n]o lo creo, pero doy aviso a Revueltas y sigo mis pesqui[s]as en esta. *[Clear:]* C. Gral. M. Palacios. S. Luis.
 **Ministry endorsement (Mexico City, 21 February 1876):** Enterado de su parte en cifra. Mejía.
 
 ### Telegram 6 (22 February 1876, 8:20 pm — AHSEDENA XI/481.4/11632, PDF p. 7 / f. 6)
-*[Clear:]* El C. A. M. Jáuregui comunica del Maguey con fecha de ayer: "Hoy han pasado por este punto, *[Cipher:]* varios gefes y oficiales en número de cuarenta rumbo a la [..]; entre dich[o]s ge[f]es va el Sr. Orellana" *[Clear:]* = Aviso á U. para su conocimiento. M. Palacios. *(Margin: Contestado.)*
+*[Clear:]* El C. A. M. Jáuregui comunica del Maguey con fecha de ayer: "Hoy han pasado por este punto, *[Cipher:]* varios gefes y oficiales en número de cuarenta rumbo a la [..]; entre dich[o]s ge[f]es va el Sr. Orella[n]a" *[Clear:]* = Aviso á U. para su conocimiento. M. Palacios. *(Margin: Contestado.)*
 
 ### Telegram 7 (17 March 1876, 9:50 pm — AHSEDENA XI/481.4/11632, PDF p. 10 / f. 9)
 *[Clear:]* Teniente Coronel Ramírez me dice: = *[Cipher:]* No cabe [duda] que mañana se reúnen ga[v]illas de Martínez e[n] Hacienda [B]uenavista; salgo esta noche a impedirlo; respondo el buen [éxito] *[Clear:]* = Lo digo á U. para su conocimiento. C. Gral. M. Palacios.

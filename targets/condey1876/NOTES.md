@@ -1,6 +1,6 @@
 # condey1876: A. J. Condey, San Luis Potosí, to the Minister of War, 11 February 1876 (Catalogue #13032)
 
-Status: **in progress** (`read in part`: 88/114 cipher words exact = **77.2%**, 26 marked/holes, 0 unmarked; 429/450 mapped letter units exact = 95.3%; 554 total cipher tokens across 29 lines: 455 letter tokens + 99 `w` word separators; 5,000-trial Spanish trigram permutation control: `Z = +16.11`, `0/5000`).
+Status: **in progress** (`read in part`: 86/113 cipher words exact = **76.1%**, 27 marked/holes, 0 unmarked; 427/449 mapped letter units exact = 95.1%; 553 total cipher tokens across 29 lines: 454 letter tokens + 99 `w` word separators; 5,000-trial Spanish trigram permutation control: `Z = +16.18`, `0/5000`).
 
 ## Provenance & Image Conditions
 - **Archive:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, `exp. XI/481.4/11522`, PDF pp. 4–5 (f. 3), via Memórica México.
@@ -12,7 +12,8 @@ Status: **in progress** (`read in part`: 88/114 cipher words exact = **77.2%**, 
 - **Historical context:** Sent from San Luis Potosí on 11 February 1876 by A. J. Condey to the Minister of War, reporting a 1:00 a.m. barracks breakout in which a squad rushed the guard of the 6th and 21st detachments, allowing ten men of the 6th and nine of the 21st to escape with rifles and bayonets. Condey reassures the Ministry that there is no sign of political rebellion against the Lerdo government, attributing the desertions to unpaid wages (*la escasez de haberes*).
 
 ## Clerk & American Morse Telegraph Slips
-Re-reading both sheets (PDF pp. 4–5) strictly letter-by-letter without key bias exposes 26 words with receiving-sheet slips (all preserved verbatim in `transcription.txt` and bracketed in `reading.md`):
+Re-reading both sheets (PDF pp. 4–5) strictly letter-by-letter without key bias exposes 27 words with receiving-sheet slips (all preserved verbatim in `transcription.txt` and bracketed in `reading.md`):
+- **L04 (`p t f j s t s i`):** `t` for `x` in `p[i]quetes` (read again on the scan in the review, 29 December 2026).
 - **L05, L13, L16 (`w i w` -> `s` for `[y]`):** Clerk wrote `i` (`s`) three times for `y`.
 - **L06 (`i` for `é`=`o` in `veintiun[o]` and `junt[o]s`), L11 (`i` for `é` in `sest[o]`), L17 (`i` for `é` in `haciend[o]`):** Clerk wrote `i` instead of `é`.
 - **L07 (`j é w p s á é t í c w d s w i í á d ó`):** `é` for `c` in `u[n]`; `í` for `é` in `pelot[ó]n` and `s[o]ldados`.
@@ -21,19 +22,25 @@ Re-reading both sheets (PDF pp. 4–5) strictly letter-by-letter without key bia
 - **L12 (`r x é r é w`), L13 (`q ó y c s t ó i`), L15 (`v j i`):** `é` for `c` in `ci[n]co`; omitted `é` in `bay[o]netas`; `v` for `u` in `[f]usiles`.
 - **L18 (`x v j o`), L19 (`ó i s u j g é w`), L20 (`é é w`, `w f j ó w s`):** Unaccented `o` in `averigu[a]ción`; `u` for `v` in `ase[g]uro`; `é` for `c` in `[n]o`; `ó` for `s` in `qu[e]`.
 - **L24 (`s r h o`), L25 (`r c c t g ó`, `s á w u é q`), L26 (`s i r ó i s u`), L27 (`q ó i d ó c t s`), L28 (`i é i w`):** Unaccented `o` in `sospech[a]`; `c` for `é` in `c[o]ntra`; `u` for `v` in `[g]obierno`; `u` for `m` in `escase[z]`; `d` for `t` in `bas[t]ante`; omitted `t` in `es[t]os`.
-- **L28–L29 (`q ó i t ó c t s i w p ó g ó w ó i é r w r ó i é i w s`):** Telegraph dittography repeating *bastantes para* followed by a 4-letter garble (`ó i é r` = `asoc` for *estos*) before *casos* and a trailing `s` (`e`).
+- **L28–L29 (`q ó i t ó c t s i w p ó g ó w ó i é r w r ó i é i w s`):** Telegraph dittography repeating *bastantes para* followed by a 4-letter garble (`ó i é r` = `asoc` for *estos*) before *casos*.
 
 ## Statistical Control (`control.py`)
-- 5,000 random permutations of the 23 letter values in `key.tsv` evaluated on the 450 mapped letter tokens under Spanish character-trigram log-likelihood: real = `-9.2663`, null = `-9.8167 +/- 0.0342` (max `-9.6171`), **`Z = +16.11`**, **`0/5000`** (`p < 0.00020`).
+- 5,000 random permutations of the 23 letter values in `key.tsv` evaluated on the 449 mapped letter tokens under Spanish character-trigram log-likelihood: real = `-9.2649`, null = `-9.8167 +/- 0.0341` (max `-9.6238`), **`Z = +16.18`**, **`0/5000`** (`p < 0.00020`).
 
 ## Transcription doubts
 - **L28 end (`ó i é r`):** Clearly written as four characters after `p ó g ó w` (*para*) on PDF p. 5, line 11; decodes `asoc`, a receiving garble following the dittography *bastantes para*.
-- **L29 end (`w s`):** Trailing single `s` (`e`) after *casos* on PDF p. 5, line 12.
+- **L29 end:** after the last `w` the sheet has a closing stroke, not a letter; it is left out.
 
 ## Remaining gaps
-- 26 cipher words contain receiving-sheet slips (`88/114` words exact = `77.2%`, `429/450` mapped letter units exact = `95.3%`), plus the L28–L29 dittography/garble — blocker: transmission/clerk slips on the sole surviving receiving sheets (`illegible`).
+- 27 cipher words contain receiving-sheet slips (`86/113` words exact = `76.1%`, `427/449` mapped letter units exact = `95.1%`), plus the L28–L29 dittography/garble — blocker: illegible; the slips stand on the only receiving sheets.
 
 ## Escalation
+- [x] siblings: the same key is in palacios1876 and tolentino1875b.
+- [x] clear-pages: no decipherment on PDF pp. 4-5.
+- [x] known-keys: compared with the key tables of the Mexican folders (review, 28 December 2026): palacios1876 and tolentino1875b have the same key.
+- [x] print: Narváez, Historia Mexicana 65/2 (2015), checked (PRIOR_ART.md); his book of 2019 (SRE) not checked.
+- [x] key-rebuild: n/a, every sign that recurs has a value.
+- [x] retry: both pages compared again with the scan, sign by sign (review, 29 December 2026).
 - [x] Checked `catalogue.json` (`#13032`, D. Bourdeau's 23 Dec 2026 key), `palacios1876` (`#4722`), `tolentino1875b` (Andrew Beling), DECODE, Cryptiana, and `AHSEDENA XI/481.4/11522` pp. 4–5.
 - [x] Re-read all 29 lines strictly letter-by-letter from 350 DPI crops of PDF pp. 4–5 without key bias, exchanged `f` (`q`) and `j` (`u`), and recorded SHA-256 of the source PDF in `sources.tsv`.
-- [x] Verified mechanical replay (`docs/_replay.py`, `0.0%` unmarked) and 5,000-trial Spanish trigram permutation control (`Z = +16.11`, `0/5000`).
+- [x] Verified mechanical replay (`docs/_replay.py`, `0.0%` unmarked) and 5,000-trial Spanish trigram permutation control (`Z = +16.18`, `0/5000`).

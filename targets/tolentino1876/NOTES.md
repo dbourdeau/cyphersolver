@@ -1,6 +1,6 @@
 # tolentino1876: General Francisco Tolentino, Tepic, to the Minister of War, 28 February – 21 March 1876 (Catalogue #13027)
 
-Status: **in progress** (`read in part`: 53/103 cipher words exact = **51.5%**, 45 marked, 5 unread, 0 unmarked; 386/485 mapped units exact = 79.6%; per telegram: T1 28/51 = 54.9% [23 holes: 18 marked, 5 unread], T2 16/27 = 59.3% [11 holes: 11 marked], T3 9/25 = 36.0% [16 holes: 16 marked]; 5,000-trial Spanish trigram permutation control: `Z = +15.72`, `0/5000`).
+Status: **in progress** (`decoded, not read`: all three telegrams are under 60%; 53/103 cipher words exact = **51.5%**, 45 marked, 5 unread, 0 unmarked; 386/485 mapped units exact = 79.6%; per telegram: T1 28/51 = 54.9% [23 holes: 18 marked, 5 unread], T2 16/27 = 59.3% [11 holes: 11 marked], T3 9/25 = 36.0% [16 holes: 16 marked]; 5,000-trial Spanish trigram permutation control: `Z = +15.72`, `0/5000`).
 
 ## Provenance & Image Conditions
 - **Archive:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, `exp. XI/481.4/11632`, PDF pp. 12, 15, 17 (ff. 11, 14, 16), via Memórica México.
@@ -22,14 +22,23 @@ Status: **in progress** (`read in part`: 53/103 cipher words exact = **51.5%**, 
 - **Combined:** `103` cipher words — `53` exact (**51.5%**), `50` holes (`45` marked, `5` unread), `0` unmarked (`0.0%`).
 
 ## Transcription doubts
+- **T3, last word:** the fifth sign of `k x m z e z n` may be `c` instead of `e`. All other signs of the three pages were compared with the scan in the review (29 December 2026) and are equal.
+- **T2 and T3 are the same message.** A word that is damaged in one copy is often whole in the other (*esta*, *están* and *casi* in T3; *deserción*, *siendo* and *número* in T2), so the sense of these two is safer than each count shows.
 - **T1 (p. 17, 28 Feb 1876):** Extensive receiving-sheet slips (`ll x b` for `l t x b`, `h j b i r / r b a n` for *dragones*, `e x i q x z v x n s` for *llegue a esa*, `n x l o x p` for *secret-*, `n r f t rr` for *salió*, `x r d j n x b` for *expresé en*, `p a f a i j z o z` for *telegrama*, `h t a q x j o z h o z f` for *de fuerza del*, `n x t q x b l l z n` for *consecuencias*) plus 5 unread garbled spans (`T1_L02–L03`, `T1_L09`, `T1_L13–L14`), all preserved verbatim in `transcription.txt` and bracketed in `reading.md`.
 - **T2 (p. 12, 16 Mar 1876):** Sheet slips include `x n h z`, `n t h q a r - l t rr b`, `t z n - z l y`, `q v n`, `t z n t`, `x n p a r b`, `h z b y rr`, `n z e z n`, all preserved verbatim and bracketed.
 - **T3 (p. 15, 21/22 Mar 1876):** Heavy León relay corruption (`n t p q s l l rr b`, `f r n`, `z l p q z p x n`, `n t l l q b`, `m p y b l t z n`, `d x f t i j r, r n z b q x r`, `h t z j t u`, `n z`, `n z b h rr`, `n t x h rr`, `b rr p z m f z`, `x a`, `b u q`, `k x m z e z n`), all preserved verbatim and bracketed.
 
 ## Remaining gaps
-- Five unread garbled telegraph spans in T1 (28 Feb 1876, p. 17: `T1_L02–L03`, `T1_L09`, `T1_L13–L14`) and 45 words with receiving-sheet slips across T1–T3 — blocker: transmission and relay corruption on the sole surviving receiving sheets (`illegible`).
+- five garbled passages in T1 (`T1_L02-L03`, `T1_L09`, `T1_L13-L14`) - blocker: workable; the letters are certain, the words behind them are not found.
+- 45 words with a wrong or missing letter in T1-T3 - blocker: illegible; the slips stand on the only copies.
 
 ## Escalation
+- [x] siblings: tolentino1875 and tolentino1875b have other keys.
+- [x] clear-pages: no decipherment on PDF pp. 12, 15 and 17; the clear words around the cipher fit.
+- [x] known-keys: compared with the key tables of the Mexican folders (review, 28 December 2026): none is the same.
+- [x] print: Narváez, Historia Mexicana 65/2 (2015), checked (PRIOR_ART.md); his book of 2019 (SRE) not checked.
+- [x] key-rebuild: n/a, every sign that recurs has a value.
+- [ ] retry: the five garbled passages of T1.
 - [x] Checked `catalogue.json` (`#13027`, D. Bourdeau's 21 Dec 2026 key & draft), DECODE, Cryptiana, Narváez (2015), and `targets/tolentino1875` / `tolentino1875b` (different keys).
 - [x] Re-read all three telegrams (pp. 12, 15, 17) strictly letter-by-letter from high-resolution scans without key bias; recorded SHA-256 of the source PDF in `sources.tsv`.
 - [x] Verified mechanical replay (`docs/_replay.py`, `0.0%` unmarked) and 5,000-trial Spanish trigram permutation control (`Z = +15.72`, `0/5000`).

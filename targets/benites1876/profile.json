@@ -26,7 +26,7 @@
    },
    "length": {
     "tokens": 519,
-    "distinct": 33,
+    "distinct": 32,
     "unit": "symbols",
     "measured": true,
     "file": "transcription.txt"
@@ -114,7 +114,13 @@
    "technique": [
     "statistical test"
    ],
-   "what": "Verified mechanical replay (docs/_replay.py, 87/124 words exact = 70.2%, 460/499 mapped units exact = 92.2%, 0.0% unmarked) and 5,000-trial Spanish trigram permutation control (Z = +20.56, 0/5000).",
+   "what": "Verified mechanical replay (docs/_replay.py, 87/124 words exact = 70.2%, 460/498 mapped units exact = 92.4%, 0.0% unmarked) and 5,000-trial Spanish trigram permutation control (Z = +20.57, 0/5000).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Review (AI agent, for the maintainers): compared both pages with the scan: 2 differences in 519 signs corrected (L08); count unchanged at 87/124 words, control Z = +20.57.",
    "result": "worked"
   }
  ],
@@ -123,13 +129,19 @@
   "key": "recovered",
   "first_break": false,
   "method": "key recovered from ciphertext-only",
-  "method_basis": "All 22 symbols of the Clave del Sr. Presidente recovered from the 2-sheet ciphertext (519 tokens, 499 mapped); 5,000-trial Spanish trigram permutation control Z = +20.56 (0/5000); receiving-sheet slips leave 87/124 cipher words exact (70.2%).",
+  "method_basis": "All 22 symbols of the Clave del Sr. Presidente recovered from the 2-sheet ciphertext (519 tokens, 498 mapped); 5,000-trial Spanish trigram permutation control Z = +20.57 (0/5000); receiving-sheet slips leave 87/124 cipher words exact (70.2%).",
   "key_file": "key.tsv",
   "contribution": [
    "transcription",
    "key recovered"
   ],
   "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-21",
+    "note": "Catalogue entry 13028"
+   },
    {
     "who": "bourdeau",
     "role": "prior solution",
@@ -146,7 +158,7 @@
   "fraction_read": 0.702,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "87 of 124 cipher words match the key output verbatim (70.2%), 37 marked, 0 unmarked, 0 unread (docs/_replay.py); 460/499 mapped units exact (92.2%).",
+  "fraction_read_source": "87 of 124 cipher words match the key output verbatim (70.2%), 37 marked, 0 unmarked, 0 unread (docs/_replay.py); 460/498 mapped units exact (92.4%).",
   "verification": [
    "key confirms",
    "statistical test",
@@ -156,27 +168,27 @@
    "date": "2026-12-28",
    "model": "5,000-trial Spanish character-trigram permutation control (control.py)",
    "file": "decryption.txt",
-   "tokens": 499,
+   "tokens": 498,
    "types": 22,
-   "tokens_per_type": 22.68,
-   "score": -9.0397,
+   "tokens_per_type": 22.64,
+   "score": -9.0381,
    "nulls": {
     "permutation": {
      "n": 5000,
-     "mean": -9.8072,
-     "sd": 0.0373,
-     "max": -9.5359,
-     "z": 20.56,
+     "mean": -9.807,
+     "sd": 0.0374,
+     "max": -9.5352,
+     "z": 20.57,
      "p": 0.0
     }
    },
    "verdict": "pass",
-   "notes": "5,000 random permutations of the 22 values in key.tsv on #13028 (499 mapped tokens): Z = +20.56, 0/5000."
+   "notes": "5,000 random permutations of the 22 values in key.tsv on #13028 (498 mapped tokens): Z = +20.57, 0/5000."
   },
   "gaps": [
    {
     "item": "L11-L12 garbled clause after 'el diario' and L14-L15 four unmapped tokens before 'merodean', plus 35 words with receiving-sheet slips",
-    "blocker": "illegible",
+    "blocker": "workable",
     "detail": "Telegraph/clerk slips on the sole surviving receiving copy leave 87/124 cipher words exact (70.2%) and 37 words marked."
    }
   ],
@@ -195,6 +207,13 @@
     "cipher_words": 124,
     "holes": 37,
     "read_share": 0.702,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4691 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Connected Spanish with two garbled clauses (L11-L12, L14-L15). Both pages compared with the scan: 2 differences in 519 signs, both in L08, corrected."
+    },
     "summary": "Jesus Ma. Benites y Pinillos and Narciso Davila warn the Minister of War from Monterrey on 3 October 1876 that federal forces cannot move for lack of money, rebel bands are marauding up to San Francisco de Apodaca, and the capital is paying over 100 pesos daily in forage."
    }
   ]

@@ -12,7 +12,7 @@ Under the group `arpstehbpdyotdps` of sheet 1 (line 5) there is a pencil annotat
 
 - It is **external support**, not a blind test. Who wrote it, and when, is unknown. It may be a later reader's solution or something else. It would be weaker than a contemporary clear text.
 - The word was already in our reading of this passage (`congreso`, sure). It adds no word and no letter, so no count moves.
-- Our earlier pass A (9 Dec) noted the annotation as `t e n o ? ? s` and did not use it. The new reader, blind to the key and to the reading, wrote `t o n q u e s o`. Our later check against the key and the image gives `c o n g r e s o`. These are three different readings of a faint pencil mark on a 500-px image, and only the last was made knowing the answer. The annotation is not in `NOTES.md` so far.
+- Our earlier pass A (9 Dec) noted the annotation as `t e n o ? ? s` and did not use it. The new reader, blind to the key and to the reading, wrote `t o n q u e s o`. Our later check against the key and the image gives `c o n g r e s o`. These are three different readings of a faint pencil mark on a 500-px image, and only the last was made knowing the answer. The annotation was not in `NOTES.md`; the catalogue entry for 7103 (8 Dec 2026) mentions it as "a brief pencil crib apparently reading 'con que se'".
 
 ## Method and its limits
 

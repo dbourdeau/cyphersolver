@@ -93,7 +93,7 @@ and contemporary parallels. No statistical confirmation is claimed.
 ## Remaining gaps
 
 - 5134, myrtle wets - blocker: needs-physical-access. More plus the sound of wets suggests Morawetz. The indexed decoded cable (JJHS02503) could settle it if it contains the quotation.
-- 5134, Stetson twice, Cromwell and Coster - blocker: needs-physical-access. State Son, Crumb Well and Coaster give phonetic forms. Hill's own 5134 pp. 3–4 draft supports Stetson and Coster. The London original or decoded copy would establish the quoted spellings.
+- 5134, Stetson twice, Cromwell and Coster - blocker: needs-physical-access. State Son, Crumb Well and Coaster give phonetic forms. Hill's own 5134 pp. 3–4 draft has Stetsons, Coster and Stetson in clear. The London original or decoded copy would establish the quoted spellings.
 - 5265, share[s] - blocker: needs-physical-access. The office copy lacks the plural ending. The draft supplies it. No receiving copy is linked to establish what reached Farrer.
 
 ## Escalation

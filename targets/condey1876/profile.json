@@ -25,7 +25,7 @@
     "source": "Solved directly from the ciphertext."
    },
    "length": {
-    "tokens": 554,
+    "tokens": 553,
     "distinct": 27,
     "unit": "symbols",
     "measured": true,
@@ -114,7 +114,13 @@
    "technique": [
     "statistical test"
    ],
-   "what": "Verified mechanical replay (docs/_replay.py, 88/114 words exact = 77.2%, 429/450 mapped letter units exact = 95.3%, 0.0% unmarked) and 5,000-trial Spanish trigram permutation control (Z = +16.11, 0/5000).",
+   "what": "Verified mechanical replay (docs/_replay.py, 86/113 words exact = 76.1%, 427/449 mapped letter units exact = 95.1%, 0.0% unmarked) and 5,000-trial Spanish trigram permutation control (Z = +16.18, 0/5000).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Review (AI agent, for the maintainers): compared both pages with the scan: 2 differences in 554 signs corrected; recount 86/113 words, control Z = +16.18.",
    "result": "worked"
   }
  ],
@@ -123,13 +129,19 @@
   "key": "recovered",
   "first_break": false,
   "method": "key recovered from ciphertext-only",
-  "method_basis": "All 23 letter symbols (crossed f=q, plain j=u) and w=SPACE recovered from the 2-page ciphertext (554 tokens, 450 mapped letter tokens); same key as palacios1876 (#4722) and tolentino1875b (Andrew Beling); 5,000-trial Spanish trigram permutation control Z = +16.11 (0/5000); receiving-sheet slips leave 88/114 cipher words exact (77.2%).",
+  "method_basis": "All 23 letter symbols (crossed f=q, plain j=u) and w=SPACE recovered from the 2-page ciphertext (553 tokens, 449 mapped letter tokens); same key as palacios1876 (#4722) and tolentino1875b (Andrew Beling); 5,000-trial Spanish trigram permutation control Z = +16.18 (0/5000); receiving-sheet slips leave 86/113 cipher words exact (76.1%).",
   "key_file": "key.tsv",
   "contribution": [
    "transcription",
    "key recovered"
   ],
   "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-23",
+    "note": "Catalogue entry 13032"
+   },
    {
     "who": "bourdeau",
     "role": "prior solution",
@@ -143,10 +155,10 @@
     "note": "Independent re-solution, letter-by-letter 29-line transcription of AHSEDENA XI/481.4/11522 pp. 4-5, 24-entry key table (crossed f=q, plain j=u), bracketed Spanish reading, English translation, mechanical replay, and 5,000-trial control, with Gemini"
    }
   ],
-  "fraction_read": 0.772,
+  "fraction_read": 0.761,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "88 of 114 cipher words match the key output verbatim (77.2%), 26 marked, 0 unmarked, 0 unread (docs/_replay.py); 429/450 mapped letter units exact (95.3%).",
+  "fraction_read_source": "86 of 113 cipher words match the key output verbatim (76.1%), 27 marked, 0 unmarked, 0 unread (docs/_replay.py); 427/449 mapped letter units exact (95.1%).",
   "verification": [
    "key confirms",
    "statistical test",
@@ -156,28 +168,28 @@
    "date": "2026-12-28",
    "model": "5,000-trial Spanish character-trigram permutation control (control.py)",
    "file": "decryption.txt",
-   "tokens": 450,
+   "tokens": 449,
    "types": 23,
-   "tokens_per_type": 19.57,
-   "score": -9.2663,
+   "tokens_per_type": 19.52,
+   "score": -9.2649,
    "nulls": {
     "permutation": {
      "n": 5000,
      "mean": -9.8167,
-     "sd": 0.0342,
-     "max": -9.6171,
-     "z": 16.11,
+     "sd": 0.0341,
+     "max": -9.6238,
+     "z": 16.18,
      "p": 0.0
     }
    },
    "verdict": "pass",
-   "notes": "5,000 random permutations of the 23 letter values in key.tsv on #13032 (450 mapped letter tokens): Z = +16.11, 0/5000."
+   "notes": "5,000 random permutations of the 23 letter values in key.tsv on #13032 (449 mapped letter tokens): Z = +16.18, 0/5000."
   },
   "gaps": [
    {
-    "item": "26 cipher words with receiving-sheet slips (including L28-L29 dittography/garble)",
+    "item": "27 cipher words with receiving-sheet slips (including L28-L29 dittography/garble)",
     "blocker": "illegible",
-    "detail": "Telegraph/clerk slips on the sole surviving receiving sheets leave 88/114 cipher words exact (77.2%) and 26 words marked."
+    "detail": "Telegraph/clerk slips on the sole surviving receiving sheets leave 86/113 cipher words exact (76.1%) and 27 words marked."
    }
   ],
   "key_evidence": "Decodes all 29 lines into A. J. Condey's 11 Feb 1876 dispatch reporting the 1 a.m. barracks breakout of 19 soldiers of the 6th and 21st detachments in San Luis Potosi; matches the key of palacios1876 (#4722) and tolentino1875b (Andrew Beling).",
@@ -192,9 +204,16 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "cipher_words": 114,
-    "holes": 26,
-    "read_share": 0.772,
+    "cipher_words": 113,
+    "holes": 27,
+    "read_share": 0.761,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4670 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Connected Spanish; most holes are one wrong letter in a word that stays certain. Both pages compared with the scan: 2 differences in 554 signs, corrected."
+    },
     "summary": "A. J. Condey reports from San Luis Potosi on 11 February 1876 that a squad rushed the guard of the 6th and 21st detachments at 1 a.m., allowing 19 soldiers to escape with rifles and bayonets due to lack of pay rather than rebellion."
    }
   ]

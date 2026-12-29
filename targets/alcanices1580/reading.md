@@ -1,4 +1,4 @@
-# Reading: the Marquis of Alcañices to Philip II, Rome, autumn 1580
+# Reading: the Marquis of Alcañices to Philip II, Rome, 3 October 1580
 
 The words of the decipherment of the time (ff. 37r-37v), with abbreviations written out, punctuation and capitals added. Spelling as there. [?] = not legible; [word?] = doubtful. The clear parts of the letter before and after were not transcribed.
 

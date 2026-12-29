@@ -1,0 +1,182 @@
+{
+ "schema_version": 1,
+ "target": "ceballos1876",
+ "title": "General José Ceballos, Guadalajara, to the Minister of War Ignacio Mejía, telegram of 9 April 1876 in numbers and cover words",
+ "documents": [
+  {
+   "id": "10846 p. 37",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/10846, PDF p. 37",
+   "date": "1876-04-09",
+   "year": 1876,
+   "country": "Mexico",
+   "route": "Guadalajara -> Mexico City",
+   "places": {
+    "from": "Guadalajara",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear draft of the time, 10831 p. 1042.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 36,
+    "distinct": 20,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10846.pdf#page=37",
+    "image_quality": "good",
+    "notes": "Copied by the contributor. In the review an AI agent compared the sheet with the scan: no difference. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "nomenclator"
+  ],
+  "summary": "A number for each letter; ordinary words stand for whole words (cover words). Clear and cipher words are mixed.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 19,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 6,
+   "kinds": [
+    "common words",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Clear draft of the time, AHSEDENA XI/481.4/10831 PDF p. 1042; found by the project on 23 December 2026.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Lance Skarada directed the work, with Antigravity (Gemini). No person has checked the images or the text.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "gemini (Antigravity)"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "key from source",
+   "what": "Contributor: the telegram set against its clear draft: 13 numbers and 6 cover words, no number with two values.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Review: decoded again by script, 7 of 9 cipher words straight from the key, 2 settled by the draft. Sheet compared with the scan: no difference. No key table of the repository fits.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Clear draft of the time in the same archive.",
+  "key_file": "key.tsv",
+  "key_evidence": "The clear draft gives every word of the telegram; no number has two values.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "too short",
+   "notes": "The clear draft of the time gives the text."
+  },
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 9 of 9 cipher words; 7 straight from the key, 2 with a slip settled by the draft.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-21",
+    "note": "Catalogue entry 11478; clear draft found on 23 December 2026."
+   },
+   {
+    "who": "lskarada",
+    "role": "transcription",
+    "date": "2026-12-28",
+    "note": "Copy of the telegram and the key. With Antigravity (Gemini); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4620"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear draft of the telegram.",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10831.pdf#page=1042"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "10846 p. 37",
+    "label": "9 April 1876: Ceballos to Mejía on the rising at Tepic",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "Galavis and others have risen again at Tepic; the garrison is in bad spirits because of its misery.",
+    "cipher_words": 9,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "7 of 9 cipher words straight from the key, the other two from the draft.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4620 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Read in Spanish: connected text, the wording of the clear draft of the time. The sheet stops at \"De-\". Compared with the scan. No person has checked it."
+    }
+   }
+  ],
+  "notes": "No first reading is claimed: the clear draft is of the time."
+ }
+}

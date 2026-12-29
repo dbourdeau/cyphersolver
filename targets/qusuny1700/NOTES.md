@@ -9,6 +9,8 @@ Contributed by impossiblebearclaw (PR #1495, 8 Dec 2026): transcription, decode,
 2. BnF Arabe 2728, 2718 and 2702: read here with the known key. 152 of 193 cipher words. Section "Paris volumes" below; files in `paris/`.
 Together 172 of 218 cipher words (0.789).
 
+State of BnF Arabe 2728: read since 29 December 2026 (73 of 76 cipher words, 96.1%). No reader of Arabic has checked it. The folder stays read in part.
+
 ## Manuscript & Provenance
 - **Repository:** London, Wellcome Collection, `MS Arabic 449` (`WMS Arabic 449`), f. 1a (IIIF manifest `b20297191`, image `0002`, left-hand page).
 - **Treatise:** Badr al-Din al-Qusuni (fl. 16th c.), *Kitab al-Durrah al-muntakhabah fi ma sahha min al-adwiyah al-mujarrabah* (17th-century manuscript; Haddad/Biesterfeldt no. 84).

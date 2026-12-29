@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "target": "kopp1920no764",
- "title": "Berlin to Moscow, SALAMBO radiogram 764, 16 December 1920: Łapiński on Polish policy (catalogue 12128)",
+ "title": "SALAMBO key 35: Berlin to Moscow, radiograms 764 and 752, December 1920, Łapiński on Polish policy, and Moscow to Berlin, radiogram 11116, 18 December 1920, books for the Commissariat (catalogue 12128, 6890, 6717)",
  "documents": [
   {
    "id": "12128",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Central Military Archive, Warsaw (CAW-WBH), Polish High Command Division II, I.301.8.660, part 6, PDF p. 67; part 6, PDF p. 68; part 6, PDF p. 69",
    "date": "16 December 1920",
    "year": 1920,
@@ -35,13 +35,79 @@
     "image_quality": "fair",
     "notes": "Two independent transcriptions by the project (22 Dec 2026), merged in transcription.tsv. Letters lost in reception stand as ?."
    }
+  },
+  {
+   "id": "6717",
+   "read": "not read",
+   "shelfmark": "Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, I.301.8.660, part 6, ff. 718-719, PDF pp. 18-19 (upper); Toruń 5319, relay 260 W122",
+   "date": "18 December 1920",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "route": "Georgy Chicherin, Moscow → Viktor Kopp, Berlin (for Ansky)",
+   "places": {
+    "from": "Moscow",
+    "to": "Berlin"
+   },
+   "language": "Russian in Latin transliteration",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 512,
+    "distinct": 26,
+    "unit": "letters",
+    "measured": true,
+    "file": "6717/ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=18",
+    "image_quality": "fair",
+    "notes": "By the contributor's agent (issue #4814); one or more sheets compared with the scan in the review, see 6717/transcription.md. Lost letters stand as ? and are not in the count."
+   }
+  },
+  {
+   "id": "6890",
+   "read": "not read",
+   "shelfmark": "Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, I.301.8.660, part 6, ff. 756-758, PDF pp. 56 (lower) to 58 (upper); Toruń 5232, Berlin relay 215",
+   "date": "15 December 1920",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "route": "Viktor Kopp, Berlin → Georgy Chicherin, Moscow",
+   "places": {
+    "from": "Berlin",
+    "to": "Moscow"
+   },
+   "language": "Russian in Latin transliteration",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 595,
+    "distinct": 26,
+    "unit": "letters",
+    "measured": true,
+    "file": "6890/ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=56",
+    "image_quality": "fair",
+    "notes": "By the contributor's agent (issue #4812); one or more sheets compared with the scan in the review, see 6890/transcription.md. Lost letters stand as ? and are not in the count."
+   }
   }
  ],
  "system": {
   "types": [
    "transposition"
   ],
-  "summary": "Single columnar transposition of Latin-transliterated Russian (SALAMBO), width 26, 770 letters.",
+  "summary": "Single columnar transposition of Latin-transliterated Russian (SALAMBO), key 35, width 26; 770, 649 and 512 letters.",
   "symbol_kind": "letters",
   "distinct_symbols": 26,
   "diacritics": {
@@ -61,11 +127,12 @@
  },
  "conditions": {
   "first_date": "2026-12-22",
-  "last_date": "2026-12-25",
+  "last_date": "2026-12-28",
   "human_role": "Jacob Houtrouw directed the work with AI models. No person has compared the letters with the scan.",
   "models": [
    "Claude Opus 5.6 (key)",
-   "Claude Opus 5.5 (reading, translation)"
+   "Claude Opus 5.5 (reading, translation)",
+   "Gemini (Google), through Antigravity"
   ],
   "prior_solution": {
    "exists": "unknown",
@@ -121,10 +188,40 @@
    "kind": "verification",
    "what": "Review: order applied to the project’s transcriptions gives the contributor’s rows; recount 52 of 111 words as received.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Contributor (issue #4814): the known order of key 35 applied to catalogue 6717 without a change gives Russian; reported 0 of 10,000 random orders as high. The contributor also found the 26-column order again from this ciphertext alone (width sweep 16-26).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Review of #4814: own script gives the issue's output for 6717 letter for letter; sheet compared with the scan; reading.tsv, 35 of 78 words as received.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Contributor (issue #4812): the known order of key 35 applied to catalogue 6890 without a change gives Russian; reported 0 of 10,000 random orders as high.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "Review of #4812: own script gives the issue's output for 6890 letter for letter; sheet compared with the scan; reading.tsv, 20 of 98 words as received.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "not read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Annealing over column orders, scored with a four-gram model; no plaintext or crib. The review found the same order again with its own annealer. The order equals the one published on 20 Dec 2026 for chicherin1920no7950; the contributor states that it was not in the solver’s input and that the match was seen afterwards.",
@@ -132,12 +229,13 @@
    "key.json"
   ],
   "contribution": [
-   "key recovered"
+   "key recovered",
+   "transcription"
   ],
-  "fraction_read": 0.468468,
+  "fraction_read": 0.460317,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading.tsv: 52 of 111 words as received, transmitted stops counted as words; 54 corrected and 5 unread words are holes.",
+  "fraction_read_source": "reading.tsv of each text: 87 of 189 words as received (52 of 111, 35 of 78 (6717)); transmitted stops counted as words, corrected and unread words are holes. 6890 is decoded, not read, and not counted (20 of 98).",
   "verification": [
    "matched control",
    "statistical test"
@@ -174,6 +272,30 @@
     "date": "2026-12-20",
     "note": "Published the same column order first, for chicherin1920no7950.",
     "source": "targets/chicherin1920no7950/key.json"
+   },
+   {
+    "who": "bryceadams",
+    "role": "solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4814",
+    "note": "Catalogue 6717: match with key 35, transcription, reading and translation, with Antigravity (Gemini); CC BY 4.0."
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue 6717."
+   },
+   {
+    "who": "bryceadams",
+    "role": "solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4812",
+    "note": "Catalogue 6890: match with key 35, transcription, reading and translation, with Antigravity (Gemini); CC BY 4.0."
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue 6890."
    }
   ],
   "provenance": "contributed",
@@ -187,6 +309,31 @@
     "item": "5 unread words",
     "blocker": "workable",
     "detail": "Compare with the scan; look for a second reception."
+   },
+   {
+    "item": "6717: 43 words with a corrected letter or unread",
+    "blocker": "workable",
+    "detail": "Most are one letter (e/l, s/r, k/ch); look again at e and l on the scan."
+   },
+   {
+    "item": "6717: rlrjenoevu, before \"for the library\"",
+    "blocker": "workable",
+    "detail": "Perhaps the name of the person to whom the books go."
+   },
+   {
+    "item": "6890: 73 corrected and 5 unread words",
+    "blocker": "workable",
+    "detail": "Reception is poor: 54 letters lost, e/c, o/a, n/u and g/q not distinct in this hand."
+   },
+   {
+    "item": "6890: Words before Ionescu (s?oj?keii)",
+    "blocker": "workable",
+    "detail": "The noun that Ionescu depends on: visit, proposal or plan."
+   },
+   {
+    "item": "6890: 54 lost letters",
+    "blocker": "illegible",
+    "detail": "No second copy known."
    }
   ],
   "texts": [
@@ -200,7 +347,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "decoded, not read",
     "language": "ru",
     "summary": "Continuation of no. 763 from Łapiński: the Poles want to delay the final peace until after the Silesian plebiscite; elections to a new Sejm are expected in March; Paderewski is to press for the recognition of Latvia.",
     "cipher_words": 111,
@@ -214,6 +361,49 @@
      "date": "2026-12-25",
      "note": "The Russian builds connected sentences on Polish policy, but more than half of the words need a corrected letter and five are unread; the subject of two clauses depends on them."
     }
+   },
+   {
+    "doc": "6717",
+    "label": "catalogue 6717",
+    "transcription": [
+     "6717/transcription.md",
+     "6717/ciphertext.txt"
+    ],
+    "decryption": "6717/decryption.txt",
+    "reading": "6717/reading.md",
+    "translation": "6717/translation.md",
+    "state": "decoded, not read",
+    "language": "ru",
+    "summary": "Ansky is to buy books and journals for the library of the Foreign Commissariat: all books of the last ten years on politics, economics and foreign policy, reference works, everything on Russia; address them to Narkominodel.",
+    "cipher_words": 78,
+    "holes": 43,
+    "read_share": 0.448718,
+    "note": "Transmitted stops count as words; every word with a corrected letter is a hole.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Issue review of #4814 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Connected, simple Russian from beginning to end; two short groups (itow and the name before \"for the library\") are unread, and more than half of the words carry a corrected letter."
+    }
+   },
+   {
+    "doc": "6890",
+    "label": "catalogue 6890",
+    "transcription": [
+     "6890/transcription.md",
+     "6890/ciphertext.txt"
+    ],
+    "decryption": "6890/decryption.txt",
+    "reading": "6890/reading.md",
+    "translation": "6890/translation.md",
+    "state": "decoded, not read",
+    "language": "ru",
+    "summary": "Continuation of no. 751 from Łapiński: Kamieniecki, the envoy in Riga, asks the Latvian foreign minister for the reports of the Latvian envoy in Moscow; an addition to no. 750 on Ionescu; English proposals to give Poland the districts of Pless and Rybnik if the plebiscite is given up.",
+    "cipher_words": 98,
+    "holes": 78,
+    "read_share": 0.204082,
+    "note": "Transmitted stops count as words; every word with a corrected letter is a hole. 20 of 98 words stand as received: the sentences rest on corrected words, so the text is shown as decoded, not read. Connected Russian that repeats the last sentence of no. 751 (another key) and completes it; but only one word in five stands as received, and Ionescu, Pless, Rybnik and \"at the price of\" are restorations by the review."
    }
   ],
   "key_evidence": "The order is identical to the one recovered separately for chicherin1920no7950 from another message."

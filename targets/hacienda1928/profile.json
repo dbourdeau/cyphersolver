@@ -284,6 +284,7 @@
    "what": "Readings and English translations written for the four cables; 290 of 308 cipher words counted exact from the cells (corrected the same day to 289, below); the holes are slips in the cipher and two words of 8848.",
    "result": "partial"
   },
+  {"date": "2026-12-25", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1742 tokens, 188 types, es-modern order 4: reading -2.238 per letter; random keys -7.361 (z 16.4); key annealed onto shuffled ciphertext best -3.822 (mean -3.887, z 39.1); annealer on the real text -3.034. Verdict: pass. Run again on 29 December after the reread.", "result": "worked"},
   {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1742 tokens, 188 types, es-modern order 4: reading -2.223 per letter; random keys -7.362 (z 16.4); key annealed onto shuffled ciphertext best -3.819 (mean -3.883, z 34.9); annealer on the real text -3.072. Verdict: pass.", "result": "worked"},
   {
    "date": "2026-12-25",
@@ -413,7 +414,7 @@
     "cipher_markup": "⟦⟧",
     "summary": "Sheet 2 of the memorandum for Lamont: the Treasury's debts at the end of 1927, the payments due to the Committee in the first half of 1928, and the proposal to pay 2.5 million dollars in six monthly instalments.",
     "note": "116 of 124 by the key. The parallel clear copy 88.8841 has the word in 7 of the 8 holes; they are not counted.",
-    "reading_review": {"grade": "B", "by": "PR review of #3873 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Continuous and matches the amounts (5.5+4+4.5+0.8 = 14.8 million pesos). 115 of 124 exact, recounted; nine words with a slip. The clear text 8841 was not opened for this review."}
+    "reading_review": {"grade": "B", "by": "PR review of #3873 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Continuous and matches the amounts (5.5+4+4.5+0.8 = 14.8 million pesos). 115 of 124 exact, recounted; nine words with a slip. The clear text 8841 was not opened for this review. Since 28 December 2026 116 of 124: 'mil' reads (PR #4889)."}
    },
    {
     "doc": "CMLXXV.89.8912",
@@ -430,7 +431,7 @@
     "cipher_markup": "⟦⟧",
     "summary": "The statement the Government wishes to make on the talks: the 1927 balance settled, an annuity proposed for the direct public debt, the Committee unable to accept in advance, talks to continue in Mexico through experts.",
     "note": "50 of 53 by the key; \"general\" and \"amortizacion\" hang on overstruck letters, \"conducto\" is a slip.",
-    "reading_review": {"grade": "B", "by": "PR review of #3873 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Whole sentences, though S and H rest on this cable alone. 50 of 53 exact, recounted; 'podra', 'conducto' and 'amortizacion' are supplied."}
+    "reading_review": {"grade": "B", "by": "PR review of #3873 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Whole sentences, though S and H rest on this cable alone. 50 of 53 exact, recounted; 'podra', 'conducto' and 'amortizacion' are supplied. Since 28 December 2026 'podra' reads and 'general' is a hole (PR #4889)."}
    },
    {
     "doc": "CMLXXV.198.18534",

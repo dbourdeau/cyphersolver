@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "13031",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11510, PDF pp. 165, 175; exp. XI/481.4/11631, PDF pp. 74, 77–78, 96",
    "year": 1876,
    "date": "1876-09-08/1876-10-24",
@@ -25,7 +25,7 @@
     "source": "Recovered directly from ciphertext analysis across all five telegrams (distinct from the numerical key of targets/fuero1876)."
    },
    "length": {
-    "tokens": 455,
+    "tokens": 456,
     "distinct": 25,
     "unit": "symbols",
     "measured": true,
@@ -106,16 +106,22 @@
    "technique": [
     "statistical test"
    ],
-   "what": "Verified mechanical replay (0.0% unmarked diff; 42/82 cipher words read cleanly with 40 holes) and 5,000-trial Spanish trigram permutation control (Z = +16.47, 0/5000).",
+   "what": "Verified mechanical replay (0.0% unmarked diff; 43/83 cipher words read cleanly with 40 holes) and 5,000-trial Spanish trigram permutation control (Z = +16.85, 0/5000).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Review (AI agent, for the maintainers): compared all five telegrams with the scans: signs in eight lines corrected; recount 43/83 words, control Z = +16.85. Class set to not read (under 60%).",
    "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "not read",
   "key": "recovered",
   "first_break": false,
   "method": "key recovered from ciphertext-only",
-  "method_basis": "All 24 attested entries of Gen. Fuero's Sept–Oct 1876 letter substitution key were recovered across five telegrams (Z = +16.47, 0/5000; project noted key on 23 Dec 2026); 42/82 cipher words read cleanly, while telegraphically garbled spans (notably on 11510 p. 165 marked 'Se está rectificando' and 11510 p. 175) remain open as [...].",
+  "method_basis": "All 24 attested entries of Gen. Fuero's Sept–Oct 1876 letter substitution key were recovered across five telegrams (Z = +16.85, 0/5000; project noted key on 23 Dec 2026); 43/83 cipher words read cleanly, while telegraphically garbled spans (notably on 11510 p. 165 marked 'Se está rectificando' and 11510 p. 175) remain open as [...].",
   "key_file": "key.tsv",
   "contribution": [
    "transcription",
@@ -135,10 +141,10 @@
     "note": "Independent letter-by-letter transcription of all five telegrams, 24-entry letter key recovery, Spanish reading, English translation, replay, and 5,000-trial control, with Gemini"
    }
   ],
-  "fraction_read": 0.5122,
+  "fraction_read": 0.5181,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "42 of 82 cipher words read cleanly (29 marked words with telegraph/clerk slips + 11 unread garbled spans left open as [...]; 0.0% unmarked diff in replay).",
+  "fraction_read_source": "43 of 83 cipher words read cleanly (29 marked words with telegraph/clerk slips + 11 unread garbled spans left open as [...]; 0.0% unmarked diff in replay).",
   "verification": [
    "statistical test",
    "historical consistency"
@@ -147,30 +153,30 @@
    "date": "2026-12-28",
    "model": "5,000-trial Spanish character-trigram permutation control (control.py)",
    "file": "decryption.txt",
-   "tokens": 455,
+   "tokens": 456,
    "types": 25,
-   "tokens_per_type": 18.2,
-   "score": -9.334,
+   "tokens_per_type": 18.24,
+   "score": -9.321,
    "nulls": {
     "permutation": {
      "n": 5000,
-     "mean": -9.8212,
-     "sd": 0.0296,
-     "max": -9.6386,
-     "z": 16.47,
+     "mean": -9.8214,
+     "sd": 0.0297,
+     "max": -9.6307,
+     "z": 16.85,
      "p": 0.0
     }
    },
    "verdict": "pass",
-   "notes": "5,000 random permutations of the 24 plaintext values in key.tsv on #13031: Z = +16.47, 0/5000 (embedded_es_corpus)."
+   "notes": "5,000 random permutations of the 24 plaintext values in key.tsv on #13031: Z = +16.85, 0/5000 (embedded_es_corpus)."
   },
-  "key_evidence": "Recovered 24-entry semi-ordered letter key decodes core clauses across all five Fuero telegrams (Z = +16.47, 0/5000).",
+  "key_evidence": "Recovered 24-entry semi-ordered letter key decodes core clauses across all five Fuero telegrams (Z = +16.85, 0/5000).",
   "provenance": "contributed",
   "texts": [
    {
     "doc": "13031",
     "label": "Catalogue 13031 · 1876-09-08 to 10-24 · Gen. Carlos Fuero (Saltillo/Monterrey) -> Minister of War (Mexico City)",
-    "state": "read in part",
+    "state": "decoded, not read",
     "language": "es",
     "transcription": [
      "transcription.txt"
@@ -179,9 +185,9 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "summary": "General Carlos Fuero reports from Saltillo and Monterrey (Sept–Oct 1876) on troop shortages and demoralization, revolutionary agents plotting to seize the state capital, movements of Treviño near El Toro and China, and suspicious conduct around Guanajuato and Antillón.",
-    "cipher_words": 82,
+    "cipher_words": 83,
     "holes": 40,
-    "read_share": 0.5122
+    "read_share": 0.5181
    }
   ]
  }

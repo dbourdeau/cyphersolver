@@ -22,7 +22,7 @@
         "source": "Dates, districts, and general biographical transitions are in clear Ukrainian; names, villages, pseudonyms, roles, and fates are enciphered."
       },
       "length": {
-        "tokens": 232,
+        "tokens": 242,
         "distinct": 31,
         "unit": "letters",
         "measured": true,
@@ -32,7 +32,7 @@
         "by": "llm from images",
         "source": "https://avr.org.ua/viewDoc/6487",
         "image_quality": "poor",
-        "notes": "Transcribed 25 legible cipher spans (232 letters) letter by letter from 5x-8x enlarged crops of avr.org.ua record 6487, preserving the clerk slip т. for ш. in E3_vil; 6 remaining unread words (subtitle, E1 surname/tail/village, E2 surname) are recorded verbatim with ? in comments and left as [...] holes."
+        "notes": "26 cipher spans (242 letters) from enlarged crops of avr.org.ua record 6487. Four words corrected to the typed letters in the PR review of 29 Dec 2026. The surname, one word and the village of entry 1 and the surname of entry 2 are not legible and stand in comments with ?."
       }
     }
   ],
@@ -102,6 +102,12 @@
       ],
       "what": "Ran 5,000-trial random period-4 key control (0..31) over all 25 legible spans (232 letters) on a disjoint Ukrainian character bigram LM (z = 13.42, 0/5000 exceedances).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verification",
+      "what": "PR review of #4711 (AI agent): compared the spans with the scan; four words changed to the typed letters (Гологор[а]х, two times згинув, the last СБ), the subtitle read as Вик[а]з же[р]тв with two letters that do not fit. 40 of 51 cipher words exact.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -109,16 +115,16 @@
     "first_break": false,
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "Period-4 shift [2, 7, 11, 17] over the pre-1990 32-letter Ukrainian alphabet decrypts 231/232 legible cipher letters exact (99.6%, 1 marked clerk slip in E3_vil), reading 44/51 cipher words exact (86.3%); 6 words remain unread and 1 clerk slip is marked.",
-    "key_evidence": "The single 4-step key [2, 7, 11, 17] independently decrypts all 5 entries (44 exact words across 25 spans including Zheliasko Stepan 'Zenko', Mykhailo 'Chavun', Dmytro Romanyshyn from s. Yavora 'Malyi', and full SB sentences), corroborated by a 5,000-trial null control (z = 13.42, 0/5000).",
+    "method_basis": "Period-4 shift [2, 7, 11, 17] over the pre-1990 32-letter Ukrainian alphabet; 40 of 51 cipher words exact (78.4%), 7 with a bracketed slip or blot, 4 not legible.",
+    "key_evidence": "The single 4-step key [2, 7, 11, 17] independently decrypts all 5 entries (40 exact words across 26 spans including Zheliasko Stepan 'Zenko', Mykhailo 'Chavun', Dmytro Romanyshyn from s. Yavora 'Malyi', and full SB sentences), corroborated by a 5,000-trial null control (z = 13.40, 0/5000).",
     "contribution": [
       "transcription",
       "key recovered"
     ],
     "fraction_read_method": "measured",
-    "fraction_read_source": "reading.md: 44 exact cipher words, 6 [...] unread words, and 1 marked clerk slip ([с]. for т.) inside ⟦⟧",
+    "fraction_read_source": "reading.md: 40 of 51 cipher words inside ⟦⟧ exact; 4 unread, 7 with a bracketed letter",
     "fraction_read_unit": "words",
-    "fraction_read": 0.8627,
+    "fraction_read": 0.7843,
     "provenance": "contributed",
     "verification": [
       "matched control",
@@ -128,9 +134,9 @@
     "key_file": "key.tsv",
     "gaps": [
       {
-        "item": "Subtitle (2 words: Днхкі лнафи. / Дихкі лнафи.)",
-        "blocker": "workable",
-        "detail": "Letters are mostly legible on the enlarged scan, but none of the four phase offsets under [2, 7, 11, 17] yields a clear Ukrainian phrase."
+        "item": "Subtitle (Днхкі лнафи = Вик[а]з же[р]тв, 2 words)",
+        "blocker": "illegible",
+        "detail": "8 of 10 letters fit the key at phase 0; к stands for о, and а (or a blot) for д."
       },
       {
         "item": "Entry 1 surname (М?цйщ?амню), medial tail (і????х), and Brody-district village (о?????) (3 words)",
@@ -141,6 +147,11 @@
         "item": "Entry 2 surname (Ахш?м, 1 word)",
         "blocker": "illegible",
         "detail": "Fourth letter is blurred on the carbon copy; neither phase 0 (Яон?к) nor phase 3 (Мус?я) securely identifies the surname."
+      },
+      {
+        "item": "Five words with a typed slip or a blot (entry 2 village, entry 3 с. and згинув, entry 4 згинув, transfer СБ)",
+        "blocker": "illegible",
+        "detail": "The sense is clear; the typed letter is not the one the key asks for. Nothing more to do on this sheet."
       }
     ],
     "texts": [
@@ -153,10 +164,17 @@
         "state": "read in part",
         "language": "uk",
         "cipher_markup": "⟦⟧",
-        "read_share": 0.8627,
+        "read_share": 0.7843,
         "cipher_words": 51,
-        "holes": 7,
-        "summary": "OUN Security Service personnel report of 4 June 1946 signed \"Har\", listing four fallen underground members (Mykhailo \"Chavun\" from Ostrivchyk, Yaroslav \"Oleh\" from Holohory, Stepan Zheliasko \"Zenko\" from Holohirky, and Dmytro Romanyshyn \"Malyi\" from Yavora) and the transfer of Chaban to district SB referent; 6 words remain unread and 1 clerk slip is marked."
+        "holes": 11,
+        "summary": "OUN Security Service personnel report of 4 June 1946 signed \"Har\", listing four fallen underground members (Mykhailo \"Chavun\" from Ostrivchyk, Yaroslav \"Oleh\" from Holohory, Stepan Zheliasko \"Zenko\" from Holohirky, and Dmytro Romanyshyn \"Malyi\" from Yavora) and the transfer of Chaban to district SB referent; 4 words remain unread and 7 have a bracketed letter.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #4711 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-29",
+          "note": "Connected Ukrainian with its clear context: names, villages and fates fit the clear dates and districts. Compared with the scan (avr.org.ua 6487), four words corrected. Two surnames and one village not legible."
+        }
       }
     ],
     "credits": [
@@ -177,7 +195,7 @@
         "who": "agp1p7",
         "role": "solution",
         "date": "2026-12-28",
-        "note": "Independent re-solution and full write-up: transcribed 25 legible cipher spans from enlarged crops of avr.org.ua record 6487, recovered the period-4 key [2, 7, 11, 17], produced reading (44/51 = 86.3% exact) and translation, and built replay and 5,000-trial null control (with AI assistance (Gemini))"
+        "note": "Independent re-solution and full write-up: transcribed the cipher spans from enlarged crops of avr.org.ua record 6487, recovered the period-4 key [2, 7, 11, 17], produced reading (44/51 as sent; 40/51 after the review) and translation, and built replay and 5,000-trial null control (with AI assistance (Gemini))"
       }
     ]
   }

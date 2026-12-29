@@ -1,9 +1,9 @@
 """Adapter for docs/_replay.py: har1946 (Catalogue #13072).
 
 Applies the period-4 Gronsfeld key [2, 7, 11, 17] over the pre-1990 32-letter
-Ukrainian alphabet to all 25 legible cipher spans (232 letters) in
+Ukrainian alphabet to all 26 transcribed cipher spans (242 letters) in
 transcription.txt and compares against the corresponding reading phrases.
-The single clerk slip in E3_vil (т. -> л. for с.) is marked with [с] in reading.
+Clerk slips and blurred letters are bracketed in the reading.
 """
 import os
 
@@ -38,6 +38,7 @@ def cyr_to_ascii(s):
     return "".join(out)
 
 SPAN_READINGS = {
+    "S_title": "вик[а]зже[р]тв",
     "E1_name": "Михайло",
     "E1_ps": "пс",
     "E1_psval": "Чавун",
@@ -49,20 +50,20 @@ SPAN_READINGS = {
     "E1_vs": "вс",
     "E2_name": "Ярослав",
     "E2_ps": "псолег",
-    "E2_vil": "вгологори",
+    "E2_vil": "вгологор[а]х",
     "E2_bio": "згинувнадрайоновийсб",
     "E3_name": "ЖеляскоСтепан",
     "E3_ps": "пс",
     "E3_psval": "Зенко",
     "E3_vil": "в[с]гологірки",
     "E3_role": "районовийсб",
-    "E3_die": "згинув",
+    "E3_die": "згин[ув]",
     "E4_name": "РоманишинДмитро",
     "E4_vil": "сявора",
     "E4_ps": "пс",
     "E4_psval": "Малий",
-    "E4_bio": "співробітникнадрайоновогозвенасбзгинув",
-    "E5_tr": "чабаннарайоновогосб",
+    "E4_bio": "співробітникнадрайоновогозвенасбзгин[у]в",
+    "E5_tr": "чабаннарайоновогос[б]",
 }
 
 def _load_spans():

@@ -6,6 +6,8 @@ It says that the Dutch cannot pay the subsidies of the allies. If the King canno
 
 **This text was not lost, and no first reading is claimed.** A clear copy of the memoir is in Heemskerck's report to the States General (NL-HaNA 1.01.02 inv. 8585, scan 98, no. 51). We found it after the decode was frozen, and it agrees (`verification/clear_copy_8585.md`). This folder adds the key and the transcription.
 
+State of the text `1677-05-05`: read since 29 December 2026 (56 of 58 cipher words, 96.6%). No person has checked it.
+
 ## System
 
 One number per letter, several numbers for each letter, a stop after most words. No nulls and no code words in this passage. The numbers run in blocks:

@@ -39,6 +39,7 @@ Support for names and events, not for the wording.
 * **3735 = Dantzig** (No 11). Inferred from the context, then found in *Politische Correspondenz* 46, [p. 478, n. 1](https://friedrich.uni-trier.de/dfgViewer/385_af2744/385_af2744-46/385_af2744-46__0486_478.jpg): on 13 February 1782 the king lets Buchholtz put off "die Reise nach Danzig" until spring.
 * **18 February** (No 11). The king saw the Russian minister bound for The Hague on "lundi dernier". Same volume, [p. 500](https://friedrich.uni-trier.de/dfgViewer/385_af2744/385_af2744-46/385_af2744-46__0508_500.jpg), letter of 19 February: "Je lui ai parlé hier" (Markof).
 * **Numbers and weekdays.** Small numbers are code minus 114: No 10 cites the letter "du 130", the 16th, the date of No 9. 113 = samedi: "aujourd'hui 113" in No 11, and 23 February 1782 was a Saturday.
+* **Scan.** In the PR review of 29 December 2026 an AI agent compared the first page of No 10 (scan 27, 8 lines, 105 groups) with the image: no difference.
 
 ## Where the text disagrees with other sources
 * No 11: the king in danger of death on 16–17 February. On 17 February he wrote "Ma goutte est passée" (same volume, [p. 497](https://friedrich.uni-trier.de/dfgViewer/385_af2744/385_af2744-46/385_af2744-46__0505_497.jpg)).

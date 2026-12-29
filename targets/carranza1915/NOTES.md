@@ -94,7 +94,7 @@ General Álvaro Obregón to Carranza, Veracruz: AHSEDENA, Operaciones Militares,
 - **The key is Prabal Gupta's** for 1.24.1 and 1.33.1 (Q, G, Q, K), applied as it stands; no other was looked for. He found it from telegrams of 17 May 1915, without these sheets. 64 of 68 and 183 of 193 numbers give the letter the office wrote; over the numbers with no doubt mark, 56 of 60 and 133 of 141.
 - **The fourth row.** The telegram of 23 April has no number above 78. That of 30 April has one, 95, seven times (four without a doubt mark), always *a*: the row starts at K, as in the key. The telegram of 20 April (118-p065 in [ahsedena1914](../ahsedena1914/NOTES.md)) has none.
 - **Count, straight from the key: 7 of 10 cipher words (70%) and 28 of 36 (78%).** Read in part. The office sheets give every other word, so the text itself is not in doubt.
-- **The count leans on the office sheets.** 3 of the 7 words and 19 of the 28 have at least one number whose digit the image does not decide (below). Such a number is not independent evidence for the key.
+- **The count leans on the office sheets.** Of the 193 numbers of 30 April 57 are doubtful or not legible. 3 of the 7 words and 19 of the 28 have at least one number whose digit the image does not decide (below). Such a number is not independent evidence for the key.
 
 Telegram and office sheet, compared word by word ([word table](words_obregon_1915-04.tsv)):
 
@@ -163,7 +163,7 @@ For the two telegrams of Obregón. On this typewriter 3 has a flat top, like 5, 
 - 38? twice, 22?, 33?, 63? twice, 76?, 25? (23 April) - read: as given; checked: image, decode, office sheet; the image allows 36, 24, 35, 65, 71 and 23 as well, and the value kept is the only one of each pair that gives the office's letter
 - 69 (23 April, *dificultades*) - read: 69; checked: image, decode, office sheet; 89 is possible; neither gives f (68 would)
 - 10, 39 (23 April, *militares*) and 37 (*Estados*) - read: as given; checked: image, decode, office sheet; plain on the image, wrong for the sense, left as typed
-- the 50 other numbers with "?" of 30 April - read: as given; checked: image, decode, office sheet; mostly 3 or 5 as last digit, else a digit under a tick or stain; the image allows the value kept and does not prove it
+- the 55 other numbers with "?" of 30 April (five of them, 19, 19, 22, 39 and 06, marked on 29 December 2026 after a second look by the contributor, issue #3298: 16 is possible for the first 19, 59 for 39, 08 for 06) - read: as given; checked: image, decode, office sheet; mostly 3 or 5 as last digit, else a digit under a tick or stain; the image allows the value kept and does not prove it
 - 75? (30 April, *solucionarse*) - read: 75; checked: image, decode, office sheet; 73 is as likely; neither gives c
 - 05 (30 April, *infestado*) - read: 05; checked: image, decode, office sheet; looks like 5, but a pen tick crosses it and 03 (s) is possible; left as a wrong number
 - [?] (30 April, before *uy*) - read: not legible; checked: image, office sheet; under a purple stain; the office has *muy*

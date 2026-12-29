@@ -25,7 +25,7 @@
     "source": "Solved directly from the ciphertext (same key as targets/tolentino1875b and condey1876 #4670); Telegram 7 (17 March) is independently corroborated by Lt. Col. Ramirez's own cipher telegram in issue #4766."
    },
    "length": {
-    "tokens": 839,
+    "tokens": 840,
     "distinct": 26,
     "unit": "symbols",
     "measured": true,
@@ -108,7 +108,13 @@
    "technique": [
     "statistical test"
    ],
-   "what": "Verified mechanical replay (docs/_replay.py: 141/166 cipher words exact = 84.9%, 23 marked, 2 unread, 0.0% unmarked diffs) and 5,000-trial Spanish trigram permutation control (Z = +19.83, 0/5000).",
+   "what": "Verified mechanical replay (docs/_replay.py: 139/166 cipher words exact = 83.7%, 25 marked, 2 unread, 0.0% unmarked diffs) and 5,000-trial Spanish trigram permutation control (Z = +19.56, 0/5000).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Review (AI agent, for the maintainers): compared all eight telegrams with the scans: 8 differences in 839 signs corrected; recount 139/166 words, control Z = +19.56.",
    "result": "worked"
   }
  ],
@@ -117,7 +123,7 @@
   "key": "recovered",
   "first_break": false,
   "method": "key recovered from ciphertext-only",
-  "method_basis": "All 26 symbols (24 single letters, digraph ll=ll, word separator w) recovered across 8 telegrams (identical to targets/tolentino1875b and condey1876 #4670; project noted key on 21 Dec 2026): 141/166 cipher words exact (84.9%, 25 holes), 671/701 letter units exact (95.7%), Z = +19.83 (0/5000).",
+  "method_basis": "All 26 symbols (24 single letters, digraph ll=ll, word separator w) recovered across 8 telegrams (identical to targets/tolentino1875b and condey1876 #4670; project noted key on 21 Dec 2026): 139/166 cipher words exact (83.7%, 27 holes), 668/702 letter units exact (95.2%), Z = +19.56 (0/5000).",
   "key_file": "key.tsv",
   "contribution": [
    "transcription",
@@ -143,10 +149,10 @@
     "note": "Letter-by-letter transcription of all 8 available telegrams (AHSEDENA XI/481.4/11632 pp. 2, 3, 5, 6, 7, 10, 23 and XI/481.4/11530 p. 2), 26-symbol key table, Spanish readings, English translations, mechanical replay, and 5,000-trial control, with Gemini"
    }
   ],
-  "fraction_read": 0.8494,
+  "fraction_read": 0.8373,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "141 of 166 cipher words match the key output verbatim (84.9%), 23 marked sheet slips, 0 unmarked, 2 unread (25 holes total); 671 of 701 letter units exact (95.7%) (docs/_replay.py).",
+  "fraction_read_source": "139 of 166 cipher words match the key output verbatim (83.7%), 25 marked sheet slips, 0 unmarked, 2 unread (27 holes total); 668 of 702 letter units exact (95.2%) (docs/_replay.py).",
   "verification": [
    "key confirms",
    "statistical test",
@@ -156,25 +162,37 @@
    "date": "2026-12-28",
    "model": "5,000-trial Spanish character-trigram permutation control (control.py)",
    "file": "decryption.txt",
-   "tokens": 701,
+   "tokens": 702,
    "types": 25,
-   "tokens_per_type": 28.04,
-   "score": -9.0869,
+   "tokens_per_type": 28.08,
+   "score": -9.1026,
    "nulls": {
     "permutation": {
      "n": 5000,
-     "mean": -9.8135,
-     "sd": 0.0366,
-     "max": -9.6085,
-     "z": 19.83,
+     "mean": -9.8136,
+     "sd": 0.0364,
+     "max": -9.6102,
+     "z": 19.56,
      "p": 0.0
     }
    },
    "verdict": "pass",
-   "notes": "5,000 random permutations of the 25 letter values in key.tsv (excluding word separator w) on #13025 (701 letter tokens / 705 chars): Z = +19.83, 0/5000 (embedded_es_corpus)."
+   "notes": "5,000 random permutations of the 25 letter values in key.tsv (excluding word separator w) on #13025 (702 letter tokens / 706 chars): Z = +19.56, 0/5000 (embedded_es_corpus)."
   },
   "key_evidence": "Decodes all 8 available San Luis Potosi telegrams of Gen. M. Palacios (21 Jan - 17 Mar 1876) and Gen. M. Escobedo (2 Apr 1876) using the same key as targets/tolentino1875b and condey1876 (#4670); Telegram 7 (17 March) is independently corroborated by Lt. Col. Ramirez's own cipher dispatch in issue #4766.",
   "provenance": "contributed",
+  "gaps": [
+   {
+    "item": "XI/481.4/11282, PDF pp. 2-3",
+    "blocker": "needs-physical-access",
+    "detail": "The file gives HTTP 404 on Memorica Mexico (28 December 2026)."
+   },
+   {
+    "item": "two damaged words (T6_L05, T8_L01) and 25 words with a wrong, missing or extra letter",
+    "blocker": "illegible",
+    "detail": "The slips stand on the only sheets."
+   }
+  ],
   "texts": [
    {
     "doc": "13025",
@@ -189,8 +207,15 @@
     "translation": "translation.md",
     "summary": "Eight ciphered telegrams from San Luis Potosi to the Minister of War (Jan-Apr 1876) reporting Porfirista movements and officers (Donato Guerra, Trevino, Muriel, Sostenes Rocha, Orellana, Martinez — corroborated by Ramirez's cipher dispatch in issue #4766 — and a Porfirista fund-raising commissioner).",
     "cipher_words": 166,
-    "holes": 25,
-    "read_share": 0.8494
+    "holes": 27,
+    "read_share": 0.8373,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4722 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Eight short messages in connected Spanish; the holes are mostly one letter in a word that stays certain. All eight compared with the scans: 8 differences in 839 signs, corrected."
+    }
    }
   ]
  }

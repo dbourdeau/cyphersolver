@@ -1,15 +1,16 @@
-# Cornelis Haga (Constantinople) to the States General, 1623–1628: catalogue 4521–4524, 4543–4546, key R2118
+# Cornelis Haga (Constantinople) to the States General, 1622–1628: catalogue 4521–4524, 4543–4546, 11841, key R2118
 
-Status: read in part, open avenues. Seven of the eight catalogued units meet the read bar, with 2,545 of 2,573 word tokens certain. The 24 June 1628 dispatch has a torn corner. Including the two separately counted dispatches of 30 July 1623 and 27 November 1627 gives 3,184 certain tokens out of 3,222. Both now have complete line-by-line transcriptions.
+Status: read in part, open avenues. Eight of the nine catalogued units meet the read bar, with 2,712 of 2,742 word tokens certain. The 24 June 1628 dispatch has a torn corner. Including the two separately counted dispatches of 30 July 1623 and 27 November 1627 gives 3,351 certain tokens out of 3,391. Both now have complete line-by-line transcriptions.
 
 Leads and first keyed samples: Daniel Bourdeau, `research/sweep_2026-12-06_500_europe_haga*` (KEY_COMPARISON.md).
-Images: Nationaal Archief, The Hague, 1.01.02 (Staten-Generaal), inv. 6897, 6898, 6899, public IIIF scans (not reproduced
+Images: Nationaal Archief, The Hague, 1.01.02 (Staten-Generaal), inv. 6896, 6897, 6898, 6899, public IIIF scans (not reproduced
 here).
 
 ## Documents
 
 | Lead | Date | Witness (scan, side) | Words | Certain | State |
 |---|---|---|---|---|---|
+| 11841 | 16 Apr 1622 | 6896_0093 r + 0094 l, "Duplicata" | 169 | 98.8 % | read |
 | 4543 | 19 Aug 1623 | 6897_0473 r + 0474 l (A), collated with 0474 r – 0475 r (B) | 440 | 99.1 % | read |
 | 4543 (2nd unit) | 30 Jul [1623] | 6897_0471 r + 0472 l and r, a separate enclosure outside the catalogue count | 431 | 98.6 % | read |
 | 4521 | 15 May 1625 | 6898_0281 r | 162 | 100 % | read |
@@ -26,11 +27,11 @@ here).
 Words are counted (recount of 11 Dec 2026) as the whitespace tokens of the non-comment lines of each reading file that hold a
 letter, digit, ? or ‹; a token is a hole when it is inside or touches {probable}, [restored] or ‹unresolved› (a span may run
 over several tokens) or is a doubtful code (n?); a word split at a line end counts twice (inflates totals slightly, not
-the share). Catalogued units: 2,545 of 2,573 sure (0.989; 2,542 before the scan check of 26 Dec 2026, 2,544 before the third look of 27 Dec); the 28 holes are 10 probable (all words),
+the share). Catalogued units: 2,712 of 2,742 sure (0.989; 2,545 of 2,573 before 11841 was added on 29 Dec 2026; 2,542 before the scan check of 26 Dec 2026, 2,544 before the third look of 27 Dec); the 30 holes are 12 probable (all words),
 4 restored and 14 unresolved. Read bar: ≥ 95 % certain
 words over ≥ 300 characters.
 
-Run `python targets/haga1623_1628/recount.py` from the project root to reproduce all twelve file counts. Round 33 counted 2,570 of 2,610 catalogued tokens. The revised count removes 75 editorial line numbers in the two November 1625 reading files; restoring the manuscript line divisions there adds back 25 tokens. The restored eighth line of 4544 adds 11, *te* in 4524 one, and the main August transcription one. Together these changes reduce the denominator by 37 (2,610 to 2,573).
+Run `python targets/haga1623_1628/recount.py` from the project root to reproduce all thirteen file counts. Round 33 counted 2,570 of 2,610 catalogued tokens. The revised count removes 75 editorial line numbers in the two November 1625 reading files; restoring the manuscript line divisions there adds back 25 tokens. The restored eighth line of 4544 adds 11, *te* in 4524 one, and the main August transcription one. Together these changes reduce the denominator by 37 (2,610 to 2,573).
 
 Files per unit: `<unit>_transcription.txt` (each sign written as its key letter, line by line; codes in parentheses),
 `<unit>_reading.txt` (segmented Dutch or Latin, same lines), `<unit>_en.md` (English translation).
@@ -216,6 +217,9 @@ Work by Nithin Nagarajan with Claude (Claude Code, Claude Opus 5.5; claim issue 
 - 4545, parts of lines 1–10 lost to a tear - blocker: illegible; physical loss of the upper-right corner. Four endings survive on the far side. No duplicate found in the checked scan ranges. Line 18 has a separate fold and line 20 has an unexplained mark.
 - 10 tokens marked {probable} across the catalogued units, all words: four not settled by the public scans (*thyen*, first sign under an ink blot; *Cahi-*, last sign at the leaf edge; *sub-*, under a folded flap; *in*, n in a rubbed patch) - blocker: needs-physical-access; the scans, the second exposure and the reverses were checked by three blind readers on 26-27 Dec 2026 (below and `looks_2026-12-26.md`) and do not show these signs; only the original or a better image can. The other six are copyists' forms confirmed on the scans (*groetilic*, *secundes*, *seicentesimo*, *trant-*, *welken* divided *wel ken*, *nien* for *niet*); they are in the manuscript, stay holes and need no blocker.
 
+- 11841, code (12) - blocker: no-key-material; the entry of the key sheet is not legible, and no gloss is known. Guess of minimumnz: the Beglerbey of Rumelia.
+- 11841, *stabilieren* and *in*, last sign cramped at the page edge - blocker: needs-physical-access.
+
 ## Escalation
 
 - [x] siblings: 4543 and 4523 collated with their second witnesses; haga1620 (R2113, R2115) in the same key.
@@ -367,3 +371,25 @@ The Latin cipher copy in inventory 6897, scans 0480–0483, records Bethlen’s 
 ## 27 Dec 2026: the further scans asked for on #4314 (Nithin Nagarajan with Claude)
 
 The five scans named on #4314 (inv. 6897 0475, inv. 6898 0274, inv. 6899 0029, 0113, 0119) were fetched one at a time and read by a third blind reader, shape only, answers frozen before sense (`looks_2026-12-26.md`, third round). The duplicate line B33 is on the **left** page of 0475 and gives a clean code (2), the same form as the 2 of (62) on that page; the extra stroke in 0473 belongs to that copy. A33 now reads (2). The other four places stay {probable}. For *Cahi-* the reverse (0029) shows two merged signs ending at the leaf edge, best read t ɥ (n o) 0.55 or t 7 (n e) 0.30; this does not confirm the second round's m, so *caimecam* is not settled by the scans. **Count.** 4543 435 -> 436 of 440; catalogued units 2,544 -> 2,545 of 2,573 (0.989); all blocks 3,183 -> 3,184 of 3,222. `recount.py` reproduces both.
+
+## The letter of 16 April 1622 (catalogue 11841), added 29 December 2026
+
+minimumnz (issue #4899, CC BY 4.0) found the cipher the editors of the *Resolutiën* call unresolved (new series 5, no. 3504 note a): inv. 6896, [scan 93 right](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406896/file/NL-HaNA_1.01.02_6896_0093) and [scan 94 left](https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/%406896/file/NL-HaNA_1.01.02_6896_0094). It is marked *Duplicata* and dated 16 April; a second letter begins below it. R2118 reads it unchanged: 155 words, two of them probable, and 14 code numbers. Files: `11841_signs.txt` (the signs), `11841_transcription.txt`, `11841_reading.txt`, `11841_en.md`.
+
+The key is Haga's own key sheet, DECODE R2118 (`../haga1620/`). It is not the number table George Lasry recovered (`../rusdorff1625/`), which Haga used with Camerarius in 1632-1638 (`../haga1632/`).
+
+Checked in review: the key applied by script gives all 155 words, and the sign file was compared with both scans. Control: the letter of 15 May 1622 has a decipherment of the time (`11841_control_1622-05-15.txt`); the contributor counts 500 of 503 letters, our cruder alignment 492 of 509 (best of 60 shuffled keys: 114).
+
+Glosses of the time in inv. 6896, as reported by minimumnz (scans not opened in review):
+
+| Code | Gloss | Date and scan |
+|---|---|---|
+| 3 | oppersten Visyr | 19 March 1622, 0179 |
+| 19 | Passa van Buda | 19 March 1622, 0179 |
+| 43 | Duytschen Keyser | 7 December 1621, 0139; 6 August 1622, 0038 |
+| 46 | Co: van Ungarien | 15 May 1622, 0063; 6 August 1622 |
+| 47 | Ambr. van Ungarien | 15 May 1622, 0063 |
+
+So (43) was the Emperor already in 1621, and (46), (47) are the King of Hungary (Gabriel Bethlen) and his ambassador. This bears out the one-row shift supposed above for 43. Code (2) varies: "Sultan Mustafa" on 2 April 1622, "eersten Visyr" on 6 August 1622.
+
+Other cipher in inv. 6896 with a decipherment of the time, so not unread: 7 December 1621 (0139, 0143), 19 February 1622 (0169, 0172), 19 March 1622 (0179-0181), 2 April 1622 (0181-0182), 15 May 1622 (0062-0065), 6 August 1622 (0033, 0038).

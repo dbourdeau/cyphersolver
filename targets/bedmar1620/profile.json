@@ -161,6 +161,12 @@
    ],
    "what": "View 152 read with the printed key and the contributor's table: 62 of 80 words without a mark (decode.py --check). 401 = Su Majestad replaces the earlier Bohemia.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Three signs copied 4 are the crossed 4 (4t = l) on the photograph (contributor, version 2 of the copy; seen by the review on the contributor’s figure). 64 of 80 words.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -193,7 +199,7 @@
     "records": "view152",
     "method": "read after matching with key from external sources",
     "extent": "partial",
-    "basis": "No gloss or translation found; 62 of 80 words."
+    "basis": "No gloss or translation found; 64 of 80 words."
    },
    {
     "label": "Bedmar to Philip III, 5 August 1620",
@@ -203,10 +209,10 @@
     "basis": "Clear translation of the time, views 178-179."
    }
   ],
-  "fraction_read": 0.775,
+  "fraction_read": 0.8,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "View 152: 62 of 80 words (decode.py --check). The letter of 5 August, known from its translation, is not counted.",
+  "fraction_read_source": "View 152: 64 of 80 words (decode.py --check). The letter of 5 August, known from its translation, is not counted.",
   "provenance": "contributed",
   "credits": [
    {
@@ -236,9 +242,9 @@
     "detail": "no value in either table, or one doubtful use"
    },
    {
-    "item": "view 152: the sign 4 in four words; de e de man; paz; nueu[o] edo; s[e]rá",
+    "item": "view 152: the plain sign 4 in en[t]rada; de e de man; paz; nueu[o] edo; s[e]rá",
     "blocker": "workable",
-    "detail": "the signs were not looked at again on the image"
+    "detail": "only the signs 4 were looked at again on the image"
    }
   ],
   "texts": [
@@ -251,9 +257,9 @@
     "translation": "translation_152.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.775,
+    "read_share": 0.8,
     "cipher_words": 80,
-    "holes": 18,
+    "holes": 16,
     "floor_used": false,
     "summary": "The Duke of Bavaria has come to an arrangement with the Protestants of the Union, whose forces can now go to resist the king's new army.",
     "reading_review": {
@@ -261,7 +267,7 @@
      "by": "PR review of #4580 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-28",
-     "note": "Two long Spanish sentences that hold together; 18 of 80 words are holes, and one stretch (de e de man) gives no sense."
+     "note": "Two long Spanish sentences that hold together; 16 of 80 words are holes, and one stretch (de e de man) gives no sense."
     }
    }
   ]

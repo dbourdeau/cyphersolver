@@ -32,7 +32,7 @@
         "by": "llm from images",
         "source": "https://avr.org.ua/viewDoc/28346",
         "image_quality": "fair",
-        "notes": "Transcribed complete pages 1-6 (entries 001-172: all 118 rows with ciphered birthplaces, 135 cipher words, 909 letters) strictly letter by letter from 2x enlarged crops of ЦДВР acdvr-31-14-005 (avr.org.ua record 28346), preserving all clerical slips; pages 7-21 (entries 173-952) remain open."
+        "notes": "Transcribed complete pages 1-6 (entries 001-172: all 118 rows with ciphered birthplaces, 135 cipher words, 909 letters) from enlarged crops of ЦДВР acdvr-31-14-005 (avr.org.ua record 28346); corrected in the PR review of 29 Dec 2026; pages 7-21 (entries 173-952) remain open."
       }
     }
   ],
@@ -100,7 +100,13 @@
       "technique": [
         "statistical test"
       ],
-      "what": "Ran 5,000-trial period-8 digit key (0..9, z = 9.93, 0/5000) and 5,000-trial full-alphabet (0..32, z = 11.96, 0/5000) controls over all 118 rows on a disjoint Ukrainian character bigram LM.",
+      "what": "Ran 5,000-trial period-8 digit key (0..9, z = 10.49, 0/5000) and 5,000-trial full-alphabet (0..32, z = 12.72, 0/5000) controls over all 118 rows on a disjoint Ukrainian character bigram LM.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verification",
+      "what": "PR review of #4726 (AI agent): pages 1-6 compared with the scan; 62 rows corrected (Сілець, Кудрявці, Дальнич, Куликів and Кукизів now exact), words that are no known place put in brackets. 53 of 135 words exact.",
       "result": "worked"
     }
   ],
@@ -108,16 +114,16 @@
     "class": "not read",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "Exact 33-letter Ukrainian alphabet (with ґ) and word-resetting period-8 shift [2, 3, 4, 1, 2, 3, 2, 3] recovered and applied to complete pages 1-6 (118 cipher rows, 135 cipher words, 909 letters: 60/135 = 44.4% exact words, 75 words with bracketed clerical slips); pages 7-21 (780 rows) remain open.",
-    "key_evidence": "Single period-8 shift over the 33-letter Ukrainian alphabet independently decrypts 40+ Galician villages across complete pages 1-6 matching the clear-text death/burial localities on the same sheets and passes two 5,000-trial null controls (z = 9.93 and z = 11.96, 0/5000).",
+    "method_basis": "Exact 33-letter Ukrainian alphabet (with ґ) and word-resetting period-8 shift [2, 3, 4, 1, 2, 3, 2, 3] recovered and applied to complete pages 1-6 (118 cipher rows, 135 cipher words, 909 letters: 53/135 = 39.3% exact words, 82 with a bracket); pages 7-21 (780 rows) remain open.",
+    "key_evidence": "Single period-8 shift over the 33-letter Ukrainian alphabet independently decrypts 40+ Galician villages across complete pages 1-6 matching the clear-text death/burial localities on the same sheets and passes two 5,000-trial null controls (z = 10.49 and z = 12.72, 0/5000).",
     "contribution": [
       "transcription",
       "key recovered"
     ],
     "fraction_read_method": "measured",
-    "fraction_read_source": "reading.md: 60 exact cipher words and 75 bracketed clerical-slip words across 135 cipher words on complete pages 1-6 (pages 7-21 open)",
+    "fraction_read_source": "reading.md: 53 exact cipher words and 82 words with a bracket across 135 cipher words on complete pages 1-6 (pages 7-21 open)",
     "fraction_read_unit": "words",
-    "fraction_read": 0.4444,
+    "fraction_read": 0.3926,
     "provenance": "contributed",
     "verification": [
       "matched control",
@@ -129,7 +135,7 @@
       {
         "item": "Pages 7-21 of the 952-entry register (entries 173-952, 780 rows)",
         "blocker": "workable",
-        "detail": "The key [2, 3, 4, 1, 2, 3, 2, 3] over the 33-letter Ukrainian alphabet is 100% solved and applies mechanically; row-by-row transcription of pages 7-21 remains to be completed."
+        "detail": "The key [2, 3, 4, 1, 2, 3, 2, 3] over the 33-letter Ukrainian alphabet is known; row-by-row transcription of pages 7-21 remains to be completed."
       },
       {
         "item": "Entries 933-936 on page 21",
@@ -148,10 +154,10 @@
         "language": "uk",
         "cipher_markup": "⟦⟧",
         "cipher_words": 135,
-        "holes": 75,
+        "holes": 82,
         "summary": "Key recovery and complete pages 1-6 transcription (118 cipher rows / 135 cipher words / 909 letters) of the 952-entry UPA/OUN casualty register signed \"Іван\" (1945-1946), recovering 40+ Galician birthplaces under the 33-letter Ukrainian alphabet + period-8 shift [2, 3, 4, 1, 2, 3, 2, 3]; pages 7-21 remain open.",
-        "note": "Complete pages 1-6 (entries 001-172) transcribed letter by letter with clerical slips preserved (60/135 exact words, 75 bracketed); pages 7-21 remain open, so the 952-entry document is filed as 'not read' / 'decoded, not read'.",
-        "read_share": 0.4444
+        "note": "Complete pages 1-6 (entries 001-172) transcribed letter by letter with clerical slips preserved (53/135 exact words, 82 bracketed); pages 7-21 remain open, so the 952-entry document is filed as 'not read' / 'decoded, not read'.",
+        "read_share": 0.3926
       }
     ],
     "credits": [

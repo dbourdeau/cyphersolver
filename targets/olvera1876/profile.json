@@ -26,7 +26,7 @@
    },
    "length": {
     "tokens": 312,
-    "distinct": 49,
+    "distinct": 51,
     "unit": "code groups",
     "measured": true,
     "file": "transcription.txt"
@@ -108,7 +108,13 @@
    "technique": [
     "statistical test"
    ],
-   "what": "Verified mechanical replay (292/292 mapped units exact = 100.0%, 20 open/obscured tokens, 0.0% unmarked diff) and 5,000-trial Spanish trigram permutation control on the 24 letter codes (Z = +13.58, 0/5000).",
+   "what": "Verified mechanical replay (292/292 mapped units exact = 100.0%, 20 open/obscured tokens, 0.0% unmarked diff) and 5,000-trial Spanish trigram permutation control on the 24 letter codes (Z = +13.28, 0/5000).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Review (AI agent, for the maintainers): compared all three pages with the scan: 4 differences in 312 numbers corrected; recount 78/104 words, control Z = +13.28. Found the struck-out clear words inteligencia de above the cipher in the draft of Mejia.",
    "result": "worked"
   }
  ],
@@ -117,7 +123,7 @@
   "key": "partial",
   "first_break": false,
   "method": "read with known key",
-  "method_basis": "Read with the shared reversed-alphabet numerical nomenclator key of targets/rocha1873 (Andrew Beling; project noted key on 23 Dec 2026) plus 6 nomenclator values and 17=ll attested here: 292/312 tokens (93.6%) decoded verbatim, 82/104 cipher words read cleanly (78.8%), Z = +13.58 (0/5000).",
+  "method_basis": "Read with the shared reversed-alphabet numerical nomenclator key of targets/rocha1873 (Andrew Beling; project noted key on 23 Dec 2026) plus 6 nomenclator values and 17=ll attested here: 288/312 tokens (92.3%) decoded verbatim, 78/104 cipher words read cleanly (75.0%), Z = +13.28 (0/5000).",
   "key_file": "key.tsv",
   "contribution": [
    "transcription",
@@ -143,10 +149,10 @@
     "note": "Full transcription of all three telegrams (312 code groups across pp. 161, 178, 179), application and extension of rocha1873 key (adding 17=ll and 6 nomenclator values), Spanish reading, English translation, replay, and 5,000-trial control, with Gemini"
    }
   ],
-  "fraction_read": 0.9359,
+  "fraction_read": 0.75,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
-  "fraction_read_source": "292 of 312 numeric code groups decoded verbatim (82/104 cipher words read cleanly, 20 open/obscured tokens, 2 marked words, 2 garbled words on p. 179 L17, 0.0% unmarked diff).",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "78 of 104 cipher words read cleanly; 288 of 312 code groups decoded verbatim (78/104 cipher words read cleanly, 18 open codes, 6 marked words, 2 garbled words on p. 179 L17, 0.0% unmarked diff).",
   "verification": [
    "statistical test",
    "historical consistency",
@@ -159,22 +165,34 @@
    "tokens": 312,
    "types": 49,
    "tokens_per_type": 6.37,
-   "score": -9.1894,
+   "score": -9.204,
    "nulls": {
     "permutation": {
      "n": 5000,
      "mean": -9.8073,
-     "sd": 0.0455,
-     "max": -9.487,
-     "z": 13.58,
+     "sd": 0.0454,
+     "max": -9.4923,
+     "z": 13.28,
      "p": 0.0
     }
    },
    "verdict": "pass",
-   "notes": "5,000 random permutations of the 24 single-letter values (1..28) in key.tsv on the 263 letter tokens (265 chars) of #13042: Z = +13.58, 0/5000 (embedded_es_corpus)."
+   "notes": "5,000 random permutations of the 24 single-letter values (1..28) in key.tsv on the 259 letter tokens (261 chars) of #13042: Z = +13.28, 0/5000 (embedded_es_corpus)."
   },
-  "key_evidence": "Shared targets/rocha1873 reversed-alphabet numerical key (1=z .. 28=a, 23=c, 17=ll) + 11 nomenclator codes decode 292/312 tokens verbatim across Olvera's, Valle's, and Mejía's telegrams, corroborated by Mejía's clear reply ('coronel Reyes', 'dragones') on p. 161.",
+  "key_evidence": "Shared targets/rocha1873 reversed-alphabet numerical key (1=z .. 28=a, 23=c, 17=ll) + 11 nomenclator codes decode 288/312 tokens verbatim across Olvera's, Valle's, and Mejía's telegrams, corroborated by Mejía's clear reply ('coronel Reyes', 'dragones') on p. 161.",
   "provenance": "contributed",
+  "gaps": [
+   {
+    "item": "eleven word codes without a value (17 places) and the passage of 16 numbers in L17",
+    "blocker": "workable",
+    "detail": "Other texts in the key of rocha1873 may give them."
+   },
+   {
+    "item": "six words with a wrong or lost figure",
+    "blocker": "illegible",
+    "detail": "The slips stand on the only sheets."
+   }
+  ],
   "texts": [
    {
     "doc": "13042",
@@ -189,8 +207,15 @@
     "translation": "translation.md",
     "summary": "Col. A. F. Valle warns (29 May 1876) that Gen. Rafael Olvera abandoned the Sierra Gorda before enemy operations, met with Joaquín Martínez, and questions handing over convoy arms to Olvera; Minister Mejía replies in cipher discounting collusion between Olvera and Martínez; Olvera reports (8 June) readiness to march against Sóstenes Vega at Tolimán and requests Col. Reyes's dragoons.",
     "cipher_words": 104,
-    "holes": 22,
-    "read_share": 0.7885
+    "holes": 26,
+    "read_share": 0.75,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4724 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "The cipher words stand in clear Spanish and complete it; one passage (L17) gives no sense. All three pages compared with the scan: 4 differences in 312 numbers, corrected."
+    }
    }
   ]
  }

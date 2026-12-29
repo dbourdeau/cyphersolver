@@ -70,6 +70,74 @@
     "from": "Warsaw?",
     "to": "unknown"
    }
+  },
+  {
+   "id": "agad-1-338-128-p1",
+   "read": "read in part",
+   "shelfmark": "AGAD Warsaw, fonds 338, 1/338/0/1/128, page 1",
+   "date": "undated (about 1764-1767?)",
+   "year": 1766,
+   "country": "Poland",
+   "route": "a woman, perhaps Maria Radziwiłłowa -> Father (abbé) Betański?",
+   "language": "French",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Page 3 of the unit, a separate sheet in another hand, is a full decipherment of the time (reported in issue #4499; found after the reading was posted).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 288,
+    "unit": "symbols",
+    "measured": true,
+    "file": "nr128_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Issue #4499: one cell-by-cell copy by Claude (Opus 5.6) for Krzysztof Atlasiewicz. About seven cells corrected after the text was known.",
+    "image_quality": "unknown",
+    "notes": "17 x 17 cells of one to three letters, the centre unused."
+   },
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   }
+  },
+  {
+   "id": "agad-1-338-143-s3",
+   "read": "read in part",
+   "shelfmark": "AGAD Warsaw, fonds 338, 1/338/0/1/143, scan 3, right-hand page",
+   "date": "1771-03-03",
+   "year": 1771,
+   "country": "Poland",
+   "route": "unknown writer -> 'Votre Altesse'",
+   "language": "French",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No old decipherment seen; scans 1-2 of the unit not looked at.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 320,
+    "unit": "symbols",
+    "measured": true,
+    "file": "nr143_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Issue #4499: one cell-by-cell copy by Claude (Opus 5.6) for Krzysztof Atlasiewicz. The copy made before the key is nr143_transcription_blind.txt; 42 cells corrected after the text was known.",
+    "image_quality": "unknown",
+    "notes": "18 x 18 cells of one to four letters."
+   },
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   }
   }
  ],
  "system": {
@@ -96,8 +164,8 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "Catalogue 1580 notes no decipherment for unit 130; no issue, pull request or target of the project concerns 130 (checked 14 Dec 2026; only no. 131, issue #331 and targets/agad131). Print not searched.",
+   "exists": "partial",
+   "where": "Catalogue 1580 notes no decipherment for unit 130; no issue, pull request or target of the project concerns 130 (checked 14 Dec 2026; only no. 131, issue #331 and targets/agad131). Print not searched. Letter no. 128 (added 29 Dec 2026) has a full decipherment of the time on page 3 of its unit, seen after the reading.",
    "found": "before attempt",
    "used": false
   },
@@ -112,7 +180,7 @@
    "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
   ],
   "first_date": "2026-12-14",
-  "last_date": "2026-12-14"
+  "last_date": "2026-12-28"
  },
  "solution": [
   {
@@ -229,6 +297,26 @@
    ],
    "what": "Reading by sense by a fresh Claude Opus 5.5 agent that had not run the measure (sure / {probable} / [restored] / ‹unresolved›): 0.972 of letters; hostile review by another fresh agent: 0.960; one rule applied after it for every letter read otherwise than written (f-like glyph -> t restored): 722/756 = 0.955 letters, 107/168 = 0.637 words.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Krzysztof Atlasiewicz (issue #4499): both grilles applied unchanged to the real cells of no. 128 p. 1 (17 x 17) and no. 143 scan 3 (18 x 18). Rechecked in the review with 200 random grilles each: z = 19.3 (128), 12.9 (143, copy made before the key).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "No. 128 compared with the old decipherment on page 3 of its unit, seen after the reading: 309 of 326 letters in the same order.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -237,8 +325,30 @@
   "method": "key recovered from ciphertext-only",
   "method_basis": "The grille is the set of filled cells of the verso, which was written through one position only; confirmed by a pre-registered bigram test against 1,000 random grilles (p < 0.001) and corrected after the test to 81 holes, one per orbit (G0), each correction fixed by the recto. Scans 2-3 (a second block, 17 x 17 turning grille): key recovered from the period decipherment of the sister letter no. 129 of the same series (key recovered based on adjacent plaintext); not reproducible from this repository, because the images and transcription of 129 are not published here and measure2.py and the PREREG2 files are not in the folder.",
   "parts": [
-   {"label": "Scans 5-6 (one leaf, recto and verso)", "method": "key recovered from ciphertext-only", "extent": "partial", "basis": "grille read off the verso of the letter itself; pre-registered bigram test"},
-   {"label": "Scans 2-3 (17 x 17 turning grille)", "method": "key recovered based on adjacent plaintext", "extent": "partial", "basis": "grille fitted to the period decipherment of the sister letter no. 129 (hill climbing on 72 orbits, 72 of 72 agreeing); only the resulting s2-3_key.tsv is shipped"}
+   {
+    "label": "Scans 5-6 (one leaf, recto and verso)",
+    "method": "key recovered from ciphertext-only",
+    "extent": "partial",
+    "basis": "grille read off the verso of the letter itself; pre-registered bigram test"
+   },
+   {
+    "label": "Scans 2-3 (17 x 17 turning grille)",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "partial",
+    "basis": "grille fitted to the period decipherment of the sister letter no. 129 (hill climbing on 72 orbits, 72 of 72 agreeing); only the resulting s2-3_key.tsv is shipped"
+   },
+   {
+    "label": "No. 128, page 1 (17 x 17 turning grille)",
+    "method": "read with known key",
+    "extent": "partial",
+    "basis": "s2-3_key.tsv unchanged; an old decipherment exists in the unit and was seen only afterwards"
+   },
+   {
+    "label": "No. 143, scan 3 (18 x 18 turning grille)",
+    "method": "read with known key",
+    "extent": "partial",
+    "basis": "key.tsv unchanged, turns 3, 2, 1, 0"
+   }
   ],
   "contribution": [
    "key recovered",
@@ -246,7 +356,8 @@
   ],
   "provenance": "contributed",
   "verification": [
-   "statistical test"
+   "statistical test",
+   "contemporary decipherment"
   ],
   "validation": {
    "date": "2026-12-14",
@@ -308,6 +419,56 @@
      "date": "2026-12-14",
      "note": "Read as sentences against the translation: coherent French, continuous across the 12 steps and the 3 grids. Not independent: an AI reader in the same thread; the hostile review was made by another fresh Claude Opus 5.5 agent. No person has read the text as sentences. The other maintainer may regrade."
     }
+   },
+   {
+    "doc": [
+     "agad-1-338-128-p1"
+    ],
+    "label": "No. 128, page 1 (AGAD 1/338/0/1/128)",
+    "transcription": "nr128_transcription.txt",
+    "decryption": "nr128_decryption.txt",
+    "reading": "nr128_reading.md",
+    "translation": "nr128_translation.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.845,
+    "cipher_words": 71,
+    "holes": 11,
+    "summary": "The writer is very pleased with the news. Mr de Rosen has told the commission all that he saw at Białystok. Reasonable people side with the Grand General.",
+    "note": "Not a first reading: a full decipherment of the time is on page 3 of the unit.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4499 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-28",
+     "note": "Decryption reproduced; the text runs on as French sentences across the four turns; words counted again; scan not opened."
+    }
+   },
+   {
+    "doc": [
+     "agad-1-338-143-s3"
+    ],
+    "label": "No. 143, 3 March 1771 (AGAD 1/338/0/1/143, scan 3)",
+    "transcription": "nr143_transcription.txt",
+    "decryption": "nr143_decryption.txt",
+    "reading": "nr143_reading.md",
+    "translation": "nr143_translation.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.836,
+    "cipher_words": 134,
+    "holes": 22,
+    "summary": "The Generality of the Bar Confederation has protested at Vienna about Prussian artillery used against Częstochowa; French officers have come to Mr Murier; hopes are better since the fall of Choiseul.",
+    "note": "42 of 324 cells were corrected after the text was known. Five closing figures are not explained.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4499 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-28",
+     "note": "Decryption reproduced from both copies; the text runs on as French sentences across the four turns; words counted again; scan not opened."
+    }
    }
   ],
   "credits": [
@@ -316,6 +477,26 @@
     "role": "solution",
     "note": "Brice Dudout, L'Europe chiffrée (https://bdudout.github.io/europe-chiffree/), with Claude Opus 5.5 agents: scans downloaded, rules set, blind shape sheet AG1 answered; transcription, grille, measurement, reading and reviews by the agents; scans 2-3: key recovered on letter no. 129 with its period decipherment (anonymous 18th-century decipherer)",
     "date": "2026-12-14"
+   },
+   {
+    "who": "atlasiewicz",
+    "role": "solution",
+    "date": "2026-12-27",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4499",
+    "note": "Letters no. 128 and no. 143: matched them with the two grilles; transcriptions, readings and translations, with Claude (Opus 5.6)."
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "date": "2026-12-14",
+    "note": "Both grilles, used unchanged on letters no. 128 and no. 143."
+   },
+   {
+    "who": "kubafracek",
+    "role": "transcription",
+    "date": "2026-12-12",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2732",
+    "note": "First transcription of no. 128 (312 letters); not used for the reading."
    }
   ],
   "gaps": [
@@ -343,8 +524,18 @@
     "item": "scans 2-3: 61 of 168 words with a marked letter; the year of the Constitution ([17]6[4]); 'et ‹du› dit aussi'; one #-like cell after 'les vieux'",
     "blocker": "illegible",
     "detail": "two blind passes; s2-3_reading.md lists the weak points"
+   },
+   {
+    "item": "no. 128: 11 of 71 words with a marked letter",
+    "blocker": "illegible",
+    "detail": "slips of the writer and look-alike signs (t like l); the old sheet confirms the words"
+   },
+   {
+    "item": "no. 143: 22 of 134 words with a marked letter, and the five closing figures",
+    "blocker": "workable",
+    "detail": "needs a second blind copy from the scan"
    }
   ],
-  "notes": "Grille recovered from the verso and confirmed by a pre-registered test on the uncorrected 86-mark grille (p < 0.001 against 1,000 random grilles). Read in part: 0.953 of letters by the pre-registered count, crossed narrowly (0.951 without the human sheet, 0.946 counting the two blank holes), but 0.617 of words by the read bar. Declared deviations from the pre-registration: mechanical arbitration of the two passes, third look at 67 cells after the measure, reading by sense by the thread's agent, 81-hole controls against an 86-mark grille, read share on the grille G0 corrected after the measure. Not the key of letter 446 (no. 131, Prabal Gupta, issue #331): rejected on all blocks. 143 scan 3 stays unread (not on a column grid; another hand, 1771). Scans 2-3 (added in a follow-up): 17 x 17 grille recovered on sister letter no. 129 (period plaintext), frozen (PREREG2, DigiCert 12:27:24 GMT) and confirmed on 130 by a single test (p < 0.001); read in part, 0.955 of letters, 0.637 of words."
+  "notes": "Grille recovered from the verso and confirmed by a pre-registered test on the uncorrected 86-mark grille (p < 0.001 against 1,000 random grilles). Read in part: 0.953 of letters by the pre-registered count, crossed narrowly (0.951 without the human sheet, 0.946 counting the two blank holes), but 0.617 of words by the read bar. Declared deviations from the pre-registration: mechanical arbitration of the two passes, third look at 67 cells after the measure, reading by sense by the thread's agent, 81-hole controls against an 86-mark grille, read share on the grille G0 corrected after the measure. Not the key of letter 446 (no. 131, Prabal Gupta, issue #331): rejected on all blocks. 143 scan 3 was unread then; it is on an 18 x 18 grid with cells of uneven width and was opened later with key.tsv (issue #4499). Scans 2-3 (added in a follow-up): 17 x 17 grille recovered on sister letter no. 129 (period plaintext), frozen (PREREG2, DigiCert 12:27:24 GMT) and confirmed on 130 by a single test (p < 0.001); read in part, 0.955 of letters, 0.637 of words."
  }
 }

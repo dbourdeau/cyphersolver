@@ -12,6 +12,8 @@ Gemini, issues #3974, #4131, #4132, #4133, #4134, CC BY 4.0. No person has check
 | the same letter | ff. 75r-75v (f. 76r is in clear) | 937 | 314 | 269 | 85.7 % | `*_f75.*` |
 | Henri IV, Monglat, 14 Apr 1603 | f. 81v | 650 | 218 | 200 | 91.7 % | `*_f81v.*` |
 
+State of ff. 60r-62r: read since 29 December 2026 (1,020 of 1,071 cipher words, 95.2%). The folder stays read in part.
+
 ## The four letters added on 26 December 2026 (#4131-#4134)
 
 - **5 October 1602.** Du Tour was coldly received in Scotland. He is to be patient, trust few people, and find out what James is negotiating in Spain.
