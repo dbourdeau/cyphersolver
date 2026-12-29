@@ -1,0 +1,21 @@
+# English translation of cipher passages: DCXXI.10.991.2
+
+- **p1.01**: Caraveo [General Marcelo Caraveo]
+- **p1.02**: in the State of Mexico
+- **p1.03**: the capital [Mexico City]
+- **p1.04**: Morelos
+- **p1.05**: Federico Córdoba
+- **p1.06**: Córdoba
+- **p1.07**: Arellano
+- **p1.08**: Veracruz
+- **p1.09**: Hevia
+- **p1.10**: Gálvez
+- **p1.11**: Cerrillos
+- **p1.12**: Félix López
+- **p1.13**: Fernando Martínez
+- **p1.14**: Liceaga [Luis Liceaga / M. Seavell]
+- **p1.15**: Félix López
+- **p1.16**: Michoacán
+- **p1.17**: of Mexico [State of Mexico]
+- **p2.01**: Gabay [General Luis Gabay]
+- **p2.02**: Caraveo
