@@ -24,7 +24,7 @@ reading was reached, which sources the model saw, and what remains uncertain.
 |---|---:|---:|---:|---:|
 | [Key recovered from ciphertext-only](RESULTS.md#key-recovered-from-ciphertext-only) | 649 | 254 | 375 | 20 |
 | [Key recovered based on plaintext from external sources](RESULTS.md#key-recovered-based-on-plaintext-from-external-sources) | 99 | 41 | 56 | 2 |
-| [Key recovered based on adjacent plaintext](RESULTS.md#key-recovered-based-on-adjacent-plaintext) | 384 | 146 | 224 | 14 |
+| [Key recovered based on adjacent plaintext](RESULTS.md#key-recovered-based-on-adjacent-plaintext) | 384 | 147 | 223 | 14 |
 | [Read after matching with key from external sources](RESULTS.md#read-after-matching-with-key-from-external-sources) | 203 | 86 | 110 | 7 |
 | [Read with known key](RESULTS.md#read-with-known-key) | 309 | 141 | 156 | 12 |
 | [Read from existing decipherment](RESULTS.md#read-from-existing-decipherment) | 446 | 370 | 74 | 2 |
@@ -220,6 +220,15 @@ marks gaps explicitly and distinguishes partial readings from complete ones.
   Dudout's recount of the 49 targets he contributed (#728), where 54 of 96 telegrams of 8 to 20 codes fell under the
   bar for one or two doubtful codes each. **Chinese telegraphic codes:** one code is one word, and so one character
   (the Wenmi tables count by character).
+- **A letter that the cipher itself gives twice (29 Dec 2026, owner's decision).** Where the system gives the same
+  letter in two ways (a sign and a running count, a check figure, a sign written out twice), a slip in one of them
+  does not make a hole if the other gives the letter. All of these must hold: (1) a script finds the letter from the
+  cipher and the key, with no word list, no language model and no use of the sense; (2) the script, the rule by which
+  it decides and its output are in the target's folder; (3) a control with artificial slips is recorded, with how many
+  come back right and how many wrong; (4) the page says how many words are read in this way, and whether the settings
+  were chosen before or after the real slips were known. The letter is marked `{+x}` inside its word. Where the script
+  leaves more than one letter, or does not decide, the word stays a hole, also when the sense makes it plain. A letter
+  mended from the sense alone is a hole, as before. First applied to `targets/thompson1864`.
 - **The decryption is the unedited output of the key (16 Nov 2026).** For every document read with a key, two files
   are kept apart. The *decryption* (`outcome.texts[].decryption`) is the key file applied to the transcription, sign
   by sign, with nothing edited: a word the key gets wrong stays wrong in it. The *reading* is that text made into

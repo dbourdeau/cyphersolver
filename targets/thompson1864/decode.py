@@ -207,7 +207,7 @@ if __name__ == '__main__':
             same = same and ' '.join(out[i:i + int(r[1])]) == r[3]
             i += int(r[1])
         new = [r for r in t if r[0] == 'new']
-        holes = sum(r[4] != r[5] for r in new)
+        holes = sum('[' in r[5].replace('{-}', '') for r in new)   # {+x}: given by the count (count_decode.py), read
         e = next(x for x in json.loads(text('profile.json'))['outcome']['texts'] if x['doc'] == 'thompson-13oct1864')
         checks = {'decryption.txt is the output of the key': text('decryption.txt') == decryption(),
                   'work/words.tsv has that output, group by group': same and i == len(out),

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "thompson-13oct1864",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "National Archives (Washington), RG 153, Microfilm Publication M599, roll 15, images 328-333 (cipher, six sheets) and 327 (clear text of the end); Exhibit 60",
    "date": "13 Oct 1864",
    "year": 1864,
@@ -196,7 +196,7 @@
    "technique": [
     "repeat/pattern analysis"
    ],
-   "what": "Key and count used together as a check on each other, by a beam search over the 26 counts with no word list or language model (count_decode.py): 178 of the first 191 words come out as read, against 146 with the key alone. The holes are not changed by it.",
+   "what": "Key and count used together as a check on each other, by a beam search over the 26 counts with no word list or language model (count_decode.py): 178 of the first 191 words come out as read, against 146 with the key alone. 32 of the 45 spoilt words are counted as read by it.",
    "result": "worked"
   },
   {
@@ -230,9 +230,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.839,
+  "fraction_read": 0.953,
   "fraction_read_method": "measured",
-  "fraction_read_source": "work/words.tsv, letter of 13 October: 279 words, 45 of the first 191 with a letter the key does not give; the last 88 have clear text beside them",
+  "fraction_read_source": "work/words.tsv, letter of 13 October: 279 words, 13 of the first 191 with a letter that neither the key nor the count gives; 32 words are read by key and count together (count_decode.py); the last 88 have clear text beside them",
   "fraction_read_unit": "words",
   "verification": [
    "contemporary decipherment",
@@ -241,14 +241,14 @@
   ],
   "gaps": [
    {
-    "item": "45 words of sheets 1-4 with a wrong letter or number",
+    "item": "13 words of sheets 1-4 that neither the key nor the count gives",
     "blocker": "needs-physical-access",
-    "detail": "The slips are on the War Department's copy, where three readers see the same signs. The letter as Davis received it or another copy would settle them. Key and count together give 32 of the 45 without the sense; 13 stay open."
+    "detail": "The slips are on the War Department's copy, where three readers see the same signs. The letter as Davis received it or another copy would settle them."
    },
    {
     "item": "z with a blotted number, sheet 1, line 2 (carrier)",
     "blocker": "illegible",
-    "detail": "One of the 45 words; by the count the number should be 5."
+    "detail": "The count gives 5, and the word is read by it."
    },
    {
     "item": "first letter of \"those\", sheet 6, line 4",
@@ -259,6 +259,11 @@
     "item": "the War Department's clear text of the first 191 words",
     "blocker": "needs-physical-access",
     "detail": "Not among images 327-339 of the roll."
+   },
+   {
+    "item": "the answer of 19 October by the key alone",
+    "blocker": "no-key-material",
+    "detail": "Its sheet has no numbers, so each sign can stand for about five letters. The War Department's clear text of it is held."
    }
   ],
   "texts": [
@@ -277,12 +282,12 @@
     "reading": "reading.md",
     "contemporary": "work/known_clear.txt",
     "language": "en",
-    "state": "read in part",
-    "read_share": 0.839,
+    "state": "read",
+    "read_share": 0.953,
     "cipher_words": 279,
-    "holes": 45,
+    "holes": 13,
     "summary": "Holcombe is on his way. Washington is garrisoned well enough to hold until help comes, so the writer advises against a movement there; an advance to the North would bring the enemy volunteers, and one without decided success would do no good in Europe. He urges the need of immediate advantages before Lincoln's re-election.",
-    "note": "146 of the first 191 words are exactly the output of the key; the other 45 have at least one letter in brackets and are holes. In the last 88 words, which have the War Department's clear text beside them, 60 are exact; the brackets there show slips and are not counted."
+    "note": "146 of the first 191 words are exactly the output of the key; 32 more are given by key and count together, without the sense (count_decode.py; README Conventions, 29 Dec 2026); 13 are holes. In the last 88 words, which have the War Department's clear text beside them, 60 are exact; the brackets there show slips and are not counted."
    },
    {
     "doc": "davis-19oct1864",
@@ -320,6 +325,6 @@
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4066"
    }
   ],
-  "notes": "One folder for both letters: same alphabet, same correspondence."
+  "notes": "One folder for both letters: same alphabet, same correspondence. The letter of 13 October is read; the class is read in part because of the answer."
  }
 }

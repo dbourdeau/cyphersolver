@@ -151,7 +151,7 @@ PAGES = [
          rights='Image: National Archives (USA), RG 59, via the National Archives Catalog'),
     dict(slug='thompson1864', footer_date='December 2026', label='Thompson to Davis 1864', year='13 October 1864', y=1864.79, place='Clifton, Canada &rarr; Richmond', st='partial', stt='key from adjacent plaintext, partial',
          title='Jacob Thompson to Jefferson Davis, 13 October 1864',
-         blurb='The court that tried Lincoln&rsquo;s killers heard only the end of this Confederate cipher letter from Canada. The first two thirds advise against a march on Washington. Key recovered from the clear text of its last part; 234 of 279 words. Contributed by Andrew Beling.',
+         blurb='The court that tried Lincoln&rsquo;s killers heard only the end of this Confederate cipher letter from Canada. The first two thirds advise against a march on Washington. Key recovered from the clear text of its last part; 266 of 279 words of the letter. Contributed by Andrew Beling.',
          quote='we would by no means advise any movement in that direction',
          rights='National Archives (USA), RG 153, M599 roll 15 (film images on Fold3 linked, not reproduced); reading by Andrew Beling with AI agents (PR #3630)'),
     dict(slug='tsas187240', label='Cambridge Geniza pen trial', year='undated', y=0, place='Cairo Geniza', st='stuck', stt='glyph passage unread',

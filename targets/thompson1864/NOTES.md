@@ -1,6 +1,6 @@
 # Letter to Jefferson Davis, 13 October 1864, and the answer of 19 October
 
-Status: read in part (234 of 279 words, 83.9%; the sense is complete). The answer of 19 October was already read and in print.
+Status: read in part. The letter of 13 October is read (266 of 279 words, 95.3%; 32 of them by the count, see "Key and count together"; 13 holes); the answer of 19 October is decoded, not read, because its sheet has no numbers. The answer of 19 October was already read and in print.
 
 Six sheets of cipher filed as Exhibit 60 of the trial of the Lincoln conspirators in 1865: National Archives (Washington), Record Group 153, Microfilm Publication M599, roll 15. Seen on Fold3, images 328-333 of the roll; the War Department's clear text of the end is image 327. The answer is Exhibit 61, images 337-339.
 
@@ -17,7 +17,7 @@ The writer has had a dispatch and says that his carrier has trouble passing the 
 | sheets 1-4, to "influence in Europe" | 191 | 146 | no clear text known before |
 | from "We again urge" to the end | 88 | 60 | clear text on image 327 and in the trial books |
 
-Of the 191 words 45 have one or more letters that the key does not give. They are holes by this repository's count. In the last part the clear text supplies the rest.
+Of the 191 words 45 have one or more letters that the key alone does not give. The count gives 32 of them; 13 are holes. In the last part the clear text supplies the rest.
 
 ## How the cipher works
 
@@ -65,7 +65,7 @@ Fifty letters in the 45 words come out wrong. Three readers see the same signs t
 - 18 have the cipher letter that is due next. There the number is wrong, often by a missing first 1.
 - one ("increase", sheet 3) has neither.
 
-By chance about one in thirteen would pass this test. So the letters in brackets rest on the cipher as well as on the sense. They are still marked and counted as holes, because the key does not give them for the signs as written.
+By chance about one in thirteen would pass this test. So the letters in brackets rest on the cipher as well as on the sense. This test starts from the sense, so it does not by itself make a word read; the next section does without the sense.
 
 **"now garrisoned"** (sheet 1, line 8, numbers 9, 7, 2). The third letter is an e on the image, and the key then gives "nos". Two of three readers have e; so does the enlarged image. The number 2 is the next due for w, which would need a c. We read "no[w]". Bates's diary has "sufficiently garrisoned" for this place [2].
 
@@ -78,7 +78,7 @@ The table above looks at each wrong letter with the sense in hand. `count_decode
 | the key alone | 146 |
 | key and count | 178 |
 
-With the 88 words that have clear text beside them that is 266 of 279 (95.3%). **The class and the holes are not changed by this:** the count is part of the system, but the letters are still corrections of what stands on the sheet, and those are holes by README Conventions. Whether a letter given by the count may be counted as read is a question for the owner.
+With the 88 words that have clear text beside them that is 266 of 279 (95.3%), with 13 holes. **These words count as read** by the rule of 29 December 2026 (README Conventions, "A letter that the cipher itself gives twice"; owner's decision). Until then the letter stood as read in part, 234 of 279 (83.9%). The bar is just met: one more hole would make 94.98%. In `reading.md` a letter given by the count is marked {+x}.
 
 - The new start of all counts at "the same" is found by the script itself, in that place and no other (with other costs, below, a second one appears in the same word in two runs of 20).
 - **What stays open, 13 words.** In nine the count leaves two letters for each doubtful sign, because two letters stood at the same number when both were spoilt, or one use is missing at either of two places: great, difficulty (a or d), delay, already (d or y; e or l), regard (e or r), have (a or r), and (n or r), way (s or y), would (l or p). In two it does not decide: advance, under. In "the same" the counts have just started again, so the wrong letter r fits at 0 and the script does not notice; the doubt shows only at the r of "our" three words on. In "thousands" the h is not on the sheet.
@@ -108,9 +108,10 @@ The full-text search depends on machine-read text and misses phrases that are br
 
 ## Remaining gaps
 
-- 45 words of sheets 1-4 with a wrong letter or number - blocker: needs-physical-access; three readings of the sheets agree, so the slips are on them. Key and count together give 32 of them without the sense; 13 stay open. The letter as Davis received it, or another copy, would settle them
+- 13 words of sheets 1-4 that neither the key nor the count gives - blocker: needs-physical-access; three readings of the sheets agree, so the slips are on them. The letter as Davis received it, or another copy, would settle them
 - z with a blotted number (sheet 1, line 2, "carrier") - blocker: illegible; a blot covers it. By the count it should be 5
 - the first letter of "those" (sheet 6, line 4) - blocker: illegible; written over another letter. The clear text gives the word
+- the answer of 19 October by the key alone - blocker: no-key-material; without the numbers each sign can stand for about five letters. The War Department's clear text of it is held
 - the beginning of the clear text, if the War Department kept one - blocker: needs-physical-access; it is not among images 327-339 of the roll. Eckert's papers or the telegraph office's books may have it
 
 ## Second copy (issue #4066, 25 Dec 2026)
@@ -126,13 +127,13 @@ Copy and check: Team CIARA, with Claude Opus 5.5. No person took part. Sheets 2 
 All 38 places where the first two transcriptions differ are in `work/readers.tsv`, with what the image shows. They were settled by shape before the settled text was decoded, and not changed afterwards. The ones that matter:
 
 - e (sheet 1, line 8, "now") - read: e; checked: image, decode, transcription; the sense and the count want c, the ink does not
-- n (sheet 1, lines 13 and 14, "prospect", "generals") - read: n; checked: image, decode, transcription; flat start and first stroke to the left, unlike the x's; the key gives a and s there where the sense wants o and g, so both words are holes
+- n (sheet 1, lines 13 and 14, "prospect", "generals") - read: n; checked: image, decode, transcription; flat start and first stroke to the left, unlike the x's; the key gives a and s there where the sense wants o and g, so the key alone fails in both words; the count gives them
 - g (sheet 1, line 8, "to") - read: g; checked: image, decode, transcription; the tail closes to the left; the count wants q
-- g (sheet 2, line 9, "raising") - read: g; checked: image, decode, transcription; g and q written one over the other; g gives the right letter (s), the hole in the word is the v after it
+- g (sheet 2, line 9, "raising") - read: g; checked: image, decode, transcription; g and q written one over the other; g gives the right letter (s); the v after it is a slip, for which the count gives n
 - number under z (sheet 1, line 2) - read: ?; checked: image, decode; blotted; no output for this sign, the sense wants r
 - numbers under g (sheet 1, lines 4 and 7) - read: 6, 8; checked: image, decode, transcription; the two later readers agree; the key gives t in "getting" and l in "certainly", as wanted
 - number under b (sheet 2, line 8) - read: 3; checked: image, decode, transcription; written beside struck-out figures; the key gives z where "regard" wants e, a hole
-- number under s (sheet 3, line 11) - read: 5; checked: image, decode, transcription; 6 is possible and would give the h that "the" wants; 5 gives g, so the word stays a hole
+- number under s (sheet 3, line 11) - read: 5; checked: image, decode, transcription; 6 is possible and would give the h that "the" wants; 5 gives g; the count gives h
 - f, j, g (sheet 5, line 1, "gaining") - read: 2, 6, 15; checked: image, decode; written close, like "26 15", but no number goes above 25; the key gives q, z and c, not letters of "gaining"
 - first letter of "those" (sheet 6) - read: ?; checked: image, decode, transcription; one reader has T, one F; no output for this sign, the clear text gives t
 
@@ -165,7 +166,7 @@ The War Department's cipher clerks, on or about 16 October 1864, and Davis's off
 | `count_decode.py` | key and count together, without the sense; `--control`, `--costs` |
 | `work/count_decode.tsv` | what it makes of every sign that does not simply fit |
 | `decryption.txt` | the unedited output of the key |
-| `reading.md` | the letter in sentences, with the letters the key does not give in brackets |
+| `reading.md` | the letter in sentences; {+x} = given by the count, [x] = by neither key nor count |
 | `work/words.tsv` | word by word: output of the key and reading |
 | `work/slips.tsv` | the 50 wrong letters and the count |
 | `work/readers.tsv` | the places where the transcriptions differ |
