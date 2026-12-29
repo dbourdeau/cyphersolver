@@ -233,7 +233,7 @@ PAGES = [
          rights='Image: &Ouml;sterreichische Nationalbibliothek, Cod. 1134, via the &Ouml;NB viewer (DTL_8053086)'),
     dict(slug='bnfvowels', footer_date='December 2026', label='One cipher in nine books, BnF Latin', year='9th&ndash;15th century', y=1150, place='Paris (BnF)', st='solved', stt='read',
          title='One cipher in nine medieval books: hidden words in BnF Latin manuscripts',
-         blurb='A search of machine-read manuscripts found nine Latin books that hide words in the common cipher of medieval scribes, each vowel written as the next letter. They hold horoscopes, a recipe for a quarrel, the monks&rsquo; Christmas poultry, a rule for Advent, two owners&rsquo; marks, a bishop&rsquo;s address and notes on grammar. 427 of 432 words are read; three of the nine books had been deciphered in print.',
+         blurb='A search of machine-read manuscripts found nine Latin books that hide words in the common cipher of medieval scribes, each vowel written as the next letter. They hold horoscopes, a recipe for a quarrel, the monks&rsquo; Christmas poultry, a rule for Advent, two owners&rsquo; marks, a bishop&rsquo;s address and notes on grammar. 427 of 432 words are read; five of the nine books had been deciphered or had their coded words printed before.',
          quote='&ldquo;Trouble between two people&rdquo;: the hidden words of a recipe',
          rights='Biblioth&egrave;que nationale de France, Latin 5294, 7299A, 7497, 12711, 13090, 13360, 14167, 17848, 17868 (Gallica)'),
     dict(slug='alphen1200', footer_date='December 2026', label='Alphen sword inscription', year='12th-13th c.', y=1200, place='Alphen aan den Rijn', st='stuck', stt='not solved',
