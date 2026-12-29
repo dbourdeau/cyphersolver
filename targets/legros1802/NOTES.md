@@ -23,20 +23,20 @@ Three values occur only once: *io*, *br* and *b*. The words that need them (*dio
 - An AI agent went through the 59 signs on Tant's facsimile with the table: each has the parts that the table asks for. The first sign of Charel is faint.
 - The parts were counted from the copy by script; the counts agree with the author's table.
 - `python -X utf8 decode.py --check` repeats the word count.
-- The author reports a computer search from random keys that reached the same text and 25 of 27 values, with the names of the two dioceses in its word list, added after the reading. It was not run again here.
+- The author reports a computer search from random keys that reached the same text and 25 of 27 values, with the names of the two dioceses in its word list, added after the reading. Most runs got stuck, and with the plain word list one partly nonsensical key scored slightly higher. It was not run again here.
 - One web search found no earlier reading. No person has checked the reading.
 
 "M. Brival" may be Jean-Joseph Brival, constitutional bishop of the Corrèze (the author's suggestion, not proved).
 
 ## Transcription doubts
 
-- Charel, sign 1 - read: i; checked: image; small and faint, the word is *il*
-- Charel, sign 21 - read: moj; checked: image; dark, the filled loop of *m* and the arm of *j* can be seen
+- Charel, sign 1 - read: i; checked: image, decode; small and faint, the words are *il a*
+- Charel, sign 21 - read: moj; checked: image, decode; the word is *Limoges*; dark, the filled loop of *m* and the arm of *j* can be seen
 
 ## Remaining gaps
 
-- The groups of accented letters under Charles, Charraing and Charreyron, five short groups in another system - blocker: `too-short`. More pages of the register would help.
-- The rest of the register (A to G) - blocker: `needs-physical-access`; only two pages are published.
+- The groups of accented letters under Charles, Charraing and Charreyron, five short groups in another system - blocker: too-short; more pages of the register would help.
+- The rest of the register (A to G) - blocker: needs-physical-access; only two pages are published.
 
 ## Escalation
 
@@ -45,7 +45,7 @@ Three values occur only once: *io*, *br* and *b*. The words that need them (*dio
 - [x] known-keys: the author compared shorthand tables of Coulon de Thévenot, Cossard and Ramsay: no match
 - [x] print: Tant gives no reading
 - [x] key-rebuild: the table was built from the signs
-- [ ] retry: the accented letters, when more pages can be seen
+- [n/a] retry: all signs were gone through again with the table in the review; the accented letters are too short to try until more pages can be seen
 
 ## Credit
 

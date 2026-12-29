@@ -8,7 +8,7 @@ Twenty-two private notices, 16 May 1908 to 8 August 1909. Seven are signed *H. d
 
 - Figures are vowels: 5 a, 4 e, 3 i (also the word *y*), 2 o, 1 u. A word with figures runs forwards: `4scr3b4m4` = escríbeme.
 - A word without figures is spelled backwards: `arucol` = locura. *ch* often stays whole: `echón` = noche.
-- The message is read from the last word to the first.
+- The message runs from the last word to the first.
 
 > `Arucol noc oroda t4. Edecus t4 q14 ol 4scr3b4m4` = *Escríbeme lo que te sucede; te adoro con locura.* ("Write to me what is happening to you; I adore you madly.")
 
@@ -45,11 +45,27 @@ The notice of 16 May 1908 has no figures; it is the first of the series.
 | 25 July 1909 | 24 | 0 | 100.0% | read | He went to see her and she was not there |
 | 8 August 1909 | 37 | 0 | 100.0% | read | A heart attack, and a letter that does not arrive |
 
+## Transcription doubts
+
+- `sov` (16 May 1908) - read: voy; checked: image (by Carlos Ortega, not opened in this project), decode; hard to see on the page, counted as a hole
+- `otreum` (7 June 1908) - read: muerto; checked: image (by Carlos Ortega, not opened in this project), decode; hard to see on the page, counted as a hole
+- `v3n4` (7 June 1908) - read: vine; checked: image (by Carlos Ortega, not opened in this project), decode; hard to see on the page, counted as a hole
+- `1n5d5` (18 July 1908) - read: nada; checked: image (by Carlos Ortega, not opened in this project), decode; hard to see on the page, counted as a hole
+- `v4s` (8 August 1908) - read: ves; checked: image (by Carlos Ortega, not opened in this project), decode; hard to see on the page, counted as a hole
+- `5m3` (24 August 1908) - read: mi; checked: image (by Carlos Ortega, not opened in this project), decode; hard to see on the page, counted as a hole
+- `p5s43n` (24 August 1908) - read: paseín; checked: image (by Carlos Ortega, not opened in this project), decode; hard to see on the page, counted as a hole
+- `im` (7 September 1908) - read: mi; checked: image (by Carlos Ortega, not opened in this project), decode; hard to see on the page, counted as a hole
+- `t4` (30 September 1908) - read: lo; checked: image (by Carlos Ortega, not opened in this project), decode; hard to see on the page, counted as a hole
+- `rey5` (16 December 1908) - read: ayer; checked: image (by Carlos Ortega, not opened in this project), decode; hard to see on the page, counted as a hole
+- `c2mpr4nd4r5s` (16 December 1908) - read: comprenderás; checked: image (by Carlos Ortega, not opened in this project), decode; hard to see on the page, counted as a hole
+- `4sp4r5nz5` (16 December 1908) - read: esperanza; checked: image (by Carlos Ortega, not opened in this project), decode; hard to see on the page, counted as a hole
+
 ## Remaining gaps
 
-- Unread or doubtful words (`slips.tsv`) - blocker: `illegible`; unclear print, and a page cut at the right on 16 December 1908. Another copy of the newspaper could show them.
-- Misprinted words - blocker: `no-key-material`; only the advertiser's slips could show what was written.
-- 25 July 1909: four unclear signs stand in the clear part and are not counted.
+- Unread or doubtful words (`slips.tsv`) - blocker: illegible; unclear print, and a page cut at the right on 16 December 1908. Another copy of the newspaper could show them.
+- Misprinted words - blocker: no-key-material; only the advertiser's slips could show what was written.
+
+On 25 July 1909 four unclear signs stand in the clear part; they are not counted.
 
 ## Escalation
 
@@ -57,6 +73,8 @@ The notice of 16 May 1908 has no figures; it is the first of the series.
 - [n/a] clear-pages: newspaper notices; no clear copy is known.
 - [x] known-keys: the key was seen from the words; no key sheet is needed.
 - [x] print: Carlos Ortega found no earlier publication in three web searches.
+- [n/a] key-rebuild: the key is a fixed rule with no missing values.
+- [n/a] retry: the open words need another copy of the newspaper; Carlos Ortega has been asked to look at three notices again.
 
 ## Source, credit and licence
 

@@ -55,4 +55,4 @@ The two Calles words that are not straight from the key (*Truj[il]lo*, *abasteci
 
 - `7Z` (p. 156) - read: 72; checked: image, decode, transcription; two separate copies (PR #4736, Brice Dudout) and issue #4745 agree on all 976 numbers.
 - `-7` at the end of run P157_R13 - read: nothing, a stray closing figure; checked: image, decode; it stands before *respetuosamente* and makes no number.
-- The two Calles telegrams: see [beling_1915](beling_1915/NOTES.md). All numbers are typed and plain; an AI agent compared the 35 numbers of 30 January with the scan in the review of PR #4952 and found no difference.
+- The two Calles telegrams - read: all numbers plain, none doubtful; checked: image, decode; see [beling_1915](beling_1915/NOTES.md). An AI agent compared the 35 numbers of 30 January with the scan in the review of PR #4952 and found no difference.

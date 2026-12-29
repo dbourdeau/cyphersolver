@@ -109,7 +109,7 @@ The blind gloss readings of the duplicate contradict three probable values of se
 ## Open avenues
 
 - Done on 17 December 2026 (section 5): the gloss of `00188`–`00191` was read blind, and `00191` was used as a pre-registered held-out page (PASS). Done on 24 December 2026 (section 6): the original leaves `00184` and `00186` and the postscript on `00187` left were transcribed and read.
-- Still open: whether the 23 proposed values, among them `682` = will, `442` = allezeit, `632` = printz and `290` = tausend, enter the key; and code `57` on 00185.
+- Closed on 29 December 2026 (section 8): the proposed values are in `key_v2.tsv`, and `57` on 00185 is the writer's slip for `74`.
 - Have a person compare the transcribed digits of 00182 to 00186 and the postscript, and the blind gloss readings of 00188-00191, with the images.
 
 ## 6. Original leaves 00184 and 00186, the postscript, and the open values (24 December 2026)

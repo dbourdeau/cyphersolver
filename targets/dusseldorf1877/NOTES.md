@@ -68,8 +68,8 @@ One more departure is in the print of 11 November: `yayfky` stands without the d
 
 ## Remaining gaps
 
-- `r[#]`, `kr[#]`, `de[#]`, `w[#]` and `lie[b]` (4 November), `fleiszi[g]` (5 November): 6 words - blocker: `needs-physical-access`; clipped or curved into the right binding gutter on the ULB Düsseldorf bound-volume scan. An unbound physical copy of the 4 and 5 November 1877 issues would recover the missing line-end letters.
-- `herzlic[h]en` (2 November), `[k]irche` (4 November), `[k]usz`, `spazir[e]n` (5 November), `her[z]lichen` (11 November): 5 words - blocker: `needs-physical-access`; clear slips of the print; only the original advertisement slips submitted to the newspaper office (not known to survive) could show what was written.
+- `r[#]`, `kr[#]`, `de[#]`, `w[#]` and `lie[b]` (4 November), `fleiszi[g]` (5 November): 6 words - blocker: needs-physical-access; clipped or curved into the right binding gutter on the ULB Düsseldorf bound-volume scan. An unbound physical copy of the 4 and 5 November 1877 issues would recover the missing line-end letters.
+- `herzlic[h]en` (2 November), `[k]irche` (4 November), `[k]usz`, `spazir[e]n` (5 November), `her[z]lichen` (11 November): 5 words - blocker: needs-physical-access; clear slips of the print; only the original advertisement slips submitted to the newspaper office (not known to survive) could show what was written.
 
 ## Escalation
 

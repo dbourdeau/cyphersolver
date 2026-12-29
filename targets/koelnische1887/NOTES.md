@@ -1,6 +1,6 @@
 # H. D. 4.: eight enciphered love notices in Kölnische Zeitung, 19 July to 11 August 1887
 
-Status: read in part (29 Dec 2026): four of the eight notices are read (20, 22, 23 and 28 July), and four are read in part only because of gutter curvature or faded/chipped print at single letters (19, 26, 30 July and 11 August). Together: 107 cipher words in one key. From the scan alone, 97 of 107 words (90.7%) are exactly what the key gives. With the five stroke-constrained doubtful signs read in context (`Mein[e]`, `Wird[s]`, `Pa[r]adis`, `Hab[e]`, `Br[i]f`), 102 of 107 (95.3%) are read; including two further single-letter gaps where almost no ink survives (`Erwart[e]`, `Kue[s]e`), 104 of 107 (97.2%). The remaining 3 words have clear print slips (`Wi[e]`, `Kom[t]`, `Nich[t]`). Key state: recovered from the ciphertext alone. No earlier reading was found.
+Status: read (29 Dec 2026): all eight notices are read. Two have no hole (22 and 23 July). The other six are read by the floor for short texts (README Conventions: under 40 cipher words, at most 2 holes): 20 and 28 July with 1 hole each, and 19, 26, 30 July and 11 August with 2 holes each. The project owner decided on 29 December 2026 to apply the floor to these last four; no letter and no count changed. Together: 107 cipher words in one key. From the scan alone, 97 of 107 words (90.7%) are exactly what the key gives. With the five stroke-constrained doubtful signs read in context (`Mein[e]`, `Wird[s]`, `Pa[r]adis`, `Hab[e]`, `Br[i]f`), 102 of 107 (95.3%) are read; including two further single-letter gaps where almost no ink survives (`Erwart[e]`, `Kue[s]e`), 104 of 107 (97.2%). The remaining 3 words have clear print slips (`Wi[e]`, `Kom[t]`, `Nich[t]`). Key state: recovered from the ciphertext alone. No earlier reading was found.
 
 ## The notices
 
@@ -8,14 +8,14 @@ All eight stand in the right-hand personal-advertisement column of *Kölnische Z
 
 | Issue | Page | Cipher words | From the scan alone | With doubtful/gutter signs in context | Clear slips | Read before us |
 |---|---|---|---|---|---|---|
-| Tuesday 19 July 1887 | 8 | 20 | 18 (90.0%) | 19 (95.0%) | 1 (`Wi[e]`) | no |
+| Tuesday 19 July 1887 | 8 | 20 | 18 (90.0%, floor) | 19 (95.0%) | 1 (`Wi[e]`) | no |
 | Wednesday 20 July 1887 | 8 | 7 | 6 (85.7%, floor) | 7 (100.0%) | 0 | no |
 | Friday 22 July 1887 | 8 | 20 | 20 (100.0%) | 20 (100.0%) | 0 | no |
 | Saturday 23 July 1887 | 7 | 12 | 12 (100.0%) | 12 (100.0%) | 0 | no |
-| Tuesday 26 July 1887 | 8 | 21 | 19 (90.5%) | 20 (95.2%) | 1 (`Kom[t]`) | no |
+| Tuesday 26 July 1887 | 8 | 21 | 19 (90.5%, floor) | 20 (95.2%) | 1 (`Kom[t]`) | no |
 | Thursday 28 July 1887 | 8 | 7 | 6 (85.7%, floor) | 6 (85.7%) | 1 (`Nich[t]`) | no |
-| Saturday 30 July 1887 | 8 | 11 | 9 (81.8%) | 11 (100.0%) | 0 | no |
-| Thursday 11 August 1887 | 8 | 9 | 7 (77.8%) | 9 (100.0%) | 0 | no |
+| Saturday 30 July 1887 | 8 | 11 | 9 (81.8%, floor) | 11 (100.0%) | 0 | no |
+| Thursday 11 August 1887 | 8 | 9 | 7 (77.8%, floor) | 9 (100.0%) | 0 | no |
 | All eight | | 107 | 97 (90.7%) | 104 (97.2%) | 3 | |
 
 Clear text inside `{ }` (the heading `H. D. 4.`, day/hour numerals `3`, `4`, `5`, `7`, and clear abbreviated openings/closings such as `Mttw. Fr. Brf. Hrzl.Dnk.`, `Mein Alles. Ewg Dn!`, `Postlagern.`) is left uncounted.
@@ -44,6 +44,19 @@ A worked line (22 July, opening words, sign by sign):
   - *30 July*: "Regarding 7, I await an answer. Otherwise 4 yes; I have leave for this. 3 impossible. Most heartfelt kiss, my all!"
   - *11 August*: "Letter 3; everything went well. My best one! Many sweet kisses!!!"
 - **Who.** Neither correspondent is identified. The mention of leave (*Urlaub*, 30 July) and riding (*Reiten*, 28 July) suggests a salaried official or officer, though that is an inference.
+
+## Holes and the floor for short texts
+
+| Notice | Cipher words | Holes | Which | Floor used |
+|---|---|---|---|---|
+| 19 July | 20 | 2 | `Mein[e]`, `Wi[e]` | yes |
+| 20 July | 7 | 1 | `Wird[s]` | yes |
+| 22 July | 20 | 0 | | no |
+| 23 July | 12 | 0 | | no |
+| 26 July | 21 | 2 | `Kom[t]`, `Pa[r]adis` | yes |
+| 28 July | 7 | 1 | `Nich[t]` | yes |
+| 30 July | 11 | 2 | `Erwart[e]`, `Hab[e]` | yes |
+| 11 August | 9 | 2 | `Br[i]f`, `Kue[s]e` | yes |
 
 ## The key
 

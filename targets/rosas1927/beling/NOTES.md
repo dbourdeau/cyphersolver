@@ -1,6 +1,6 @@
 # rosas1927/beling: L. Mario Río to Félix Díaz, 11 April 1928 (CEHM-Carso DCXXI.16.1616.2)
 
-Status: **read in part** (20 of 22 cipher words clean, **90.9%**; 126 tokens; `docs/_validate.py` verdict: **pass** on the 104 letter-cipher tokens). Image-only count matches the main count: 20 of 22 cipher words (0 doubtful signs). An addition to [rosas1927](../NOTES.md) placed in its own subfolder without modifying Brice Dudout's files.
+Status: **read** under the short-text floor (Daniel Bourdeau, 29 December 2026: 20 of 22 cipher words by the key alone, **90.9%**, 2 holes; *estación* also stands in the clear typed under it, which makes 21 of 22; 126 tokens; `docs/_validate.py` verdict: **pass** on the 104 letter-cipher tokens). Image-only count matches the main count: 20 of 22 cipher words (0 doubtful signs). An addition to [rosas1927](../NOTES.md) placed in its own subfolder without modifying Brice Dudout's files.
 
 Mexico City, Centro de Estudios de Historia de México Carso (CEHM-Carso), Fondo DCXXI (Archivo de Félix Díaz), [DCXXI.16.1616.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/16/1616/2/DCXXI.16.1616.2.0001.jpg). Typed letter in clear Spanish proposing shortwave radio communications, with 22 cipher words (11 partially glossed in typed black ink by a contemporary clerk, 11 completely bare).
 
@@ -8,7 +8,7 @@ Mexico City, Centro de Estudios de Historia de México Carso (CEHM-Carso), Fondo
 
 | Document | Date | From, to | Tokens | Clean cipher words | State |
 |---|---|---|---|---|---|
-| [DCXXI.16.1616.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/16/1616/2/DCXXI.16.1616.2.0001.jpg) | 11 April 1928 | L. Mario Río -> Pedro Rodríguez [Félix Díaz] | 126 | 20 of 22 (90.9%) | read in part |
+| [DCXXI.16.1616.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/16/1616/2/DCXXI.16.1616.2.0001.jpg) | 11 April 1928 | L. Mario Río -> Pedro Rodríguez [Félix Díaz] | 126 | 20 of 22 (90.9%) | read (short-text floor) |
 
 ## How the cipher works
 

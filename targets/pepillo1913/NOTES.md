@@ -16,9 +16,13 @@ Three words are taken as misprints: `90` for 95, the first 3 of `q33832718` for 
 |---|---|---|---|---|---|
 | 22 February 1913 | 11 | 3 | 72.7% | read in part | Pepillo complains to Pura |
 
+## Transcription doubts
+
+- none: Carlos Ortega's copy marks no doubtful sign; the scan was not opened in this project.
+
 ## Remaining gaps
 
-- *tú*, *quisieras*, *harías*: 3 words - blocker: `no-key-material`; the misprints are clear on the page by Carlos Ortega's copy.
+- *tú*, *quisieras*, *harías*: 3 words - blocker: no-key-material; the misprints are clear on the page by Carlos Ortega's copy.
 
 ## Escalation
 
@@ -26,6 +30,8 @@ Three words are taken as misprints: `90` for 95, the first 3 of `q33832718` for 
 - [n/a] clear-pages: newspaper notices; no clear copy is known.
 - [x] known-keys: the key was seen from the words; no key sheet is needed.
 - [x] print: Carlos Ortega found no earlier publication in three web searches.
+- [n/a] key-rebuild: the key is a fixed rule with no missing values.
+- [n/a] retry: the three misprints are clear in the copy; a new look at the page would not change them.
 
 ## Source, credit and licence
 

@@ -14,6 +14,10 @@ Each letter is moved one place forward (A to B, Z to A). To read, go one place b
 
 A misprinted word is a hole, even when the sense is clear.
 
+## Transcription doubts
+
+- none: Bryce Adams's copy marks no doubtful sign; the scan was not opened in this project (Trove refuses our requests).
+
 ## Remaining gaps
 
 None.

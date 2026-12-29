@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "DCXXI.16.1616.2",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.16.1616.2",
    "date": "11 April 1928",
    "year": 1928,
@@ -106,7 +106,7 @@
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "first_break": false,
   "method": "read with known key",
@@ -120,7 +120,7 @@
   "fraction_read": 0.909,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 20 of 22 cipher words clean (90.9%); 1 typist slip (estaci6n), 1 unconfirmed callsign (oydk2o).",
+  "fraction_read_source": "decode.py --check: 20 of 22 cipher words clean (90.9%); 1 typist slip (estaci6n), 1 unconfirmed callsign (oydk2o). Read under the short-text floor (Daniel Bourdeau, 29 December 2026). estacion is also in the clear typed under it.",
   "verification": [
    "contemporary decipherment",
    "historical consistency",
@@ -211,10 +211,11 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.909,
     "cipher_words": 22,
     "holes": 2,
+    "floor_used": true,
     "cipher_markup": "⟦⟧",
     "summary": "L. Mario Río proposes shortwave radio communication on 19 to 25 meters between 21:00 and 23:00 daily using their existing cipher.",
     "reading_review": {

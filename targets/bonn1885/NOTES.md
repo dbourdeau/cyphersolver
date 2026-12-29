@@ -55,14 +55,14 @@ Three single-letter Fraktur typesetting slips are recorded in `slips.tsv` and ma
 
 ## Transcription doubts
 
-- `Ofggvi` (line 1) - read: `Ofggvi`; checked: 5x-6x scan zoom, blind copies, key; compared directly with capital `O` in `(Ozon)` and capital `D` in `Der` on the same *Bonner Zeitung* scan, char 1 is Fraktur capital `O` (oval bow without the protruding lower foot of `D`) and char 2 shows the worn right crossbar of `f`, giving `Mutter`.
-- `yirvu` (line 3) - read: `yirvu`; checked: 5x scan zoom, blind copies, key; char 3 `r` is lightly inked (faintly struck vertical stem with faint top-right shoulder, no dot, no lower-left tail); `r` is the image-alone call, confirmed by key (`brief`).
-- `hxſivryvn.` (line 3) - read: `hxſivryvn.`; checked: 5x scan zoom, blind copies, key; char 7 sits at x-height with no ascender and the leftward descender tail of Fraktur `y` (matching `yirvu` beside it), giving `schreiben.`.
-- `ſvioznn.` (line 7) - read: `ſvioznn.`; checked: image, key; the first version of this folder read char 6 as `u` (a turned sort). The project review of 29 December 2026 (AI, PR #4984) looked at the pixels of the same scan crop: the two stems of char 6 are joined at the top and open at the foot, as in the `n` beside it and in `wvrn`, while the `u` of `bmumig` is open at the top and joined at the foot. It is `n`, and the word is `hermann` as the key gives it.
+- `Ofggvi` (line 1) - read: `Ofggvi`; checked: image (5x-6x zoom), decode, transcription (blind copies); compared directly with capital `O` in `(Ozon)` and capital `D` in `Der` on the same *Bonner Zeitung* scan, char 1 is Fraktur capital `O` (oval bow without the protruding lower foot of `D`) and char 2 shows the worn right crossbar of `f`, giving `Mutter`.
+- `yirvu` (line 3) - read: `yirvu`; checked: image (5x zoom), decode, transcription (blind copies); char 3 `r` is lightly inked (faintly struck vertical stem with faint top-right shoulder, no dot, no lower-left tail); `r` is the image-alone call, confirmed by key (`brief`).
+- `hxſivryvn.` (line 3) - read: `hxſivryvn.`; checked: image (5x zoom), decode, transcription (blind copies); char 7 sits at x-height with no ascender and the leftward descender tail of Fraktur `y` (matching `yirvu` beside it), giving `schreiben.`.
+- `ſvioznn.` (line 7) - read: `ſvioznn.`; checked: image, decode; the first version of this folder read char 6 as `u` (a turned sort). The project review of 29 December 2026 (AI, PR #4984) looked at the pixels of the same scan crop: the two stems of char 6 are joined at the top and open at the foot, as in the `n` beside it and in `wvrn`, while the `u` of `bmumig` is open at the top and joined at the foot. It is `n`, and the word is `hermann` as the key gives it.
 
 ## Remaining gaps
 
-- `bmumig` (`[s]ofort`), `lmbgpztvinw` (`po[s]tlagernd`), `avrgviv` (`[w]eitere`): 3 words, blocker `needs-physical-access`. All three are clear single-letter hot-metal typesetting slips on the printed newspaper page; only the original advertisement slip submitted to the *Bonner Zeitung* office (not known to survive) could confirm the author's handwritten letters.
+- `bmumig` (`[s]ofort`), `lmbgpztvinw` (`po[s]tlagernd`), `avrgviv` (`[w]eitere`): 3 words, blocker: needs-physical-access. All three are clear single-letter hot-metal typesetting slips on the printed newspaper page; only the original advertisement slip submitted to the *Bonner Zeitung* office (not known to survive) could confirm the author's handwritten letters.
 
 ## Escalation
 

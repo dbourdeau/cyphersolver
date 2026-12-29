@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mexican embassy to the consul at Eagle Pass, 17 April 1917 — ciphertext-only break, partial</title><!-- title: Mexican embassy to the consul at Eagle Pass, 17 April 1917 — Read in part #210619 -->
-<meta name="description" content="A Mexican embassy telegram of 17 April 1917 to the consul at Eagle Pass, Texas, printed by Narváez (2019) with no reading." data-full="A Mexican embassy telegram of 17 April 1917 to the consul at Eagle Pass, Texas, printed by Narváez (2019) with no reading. The key, one reciprocal alphabet built from the keyword TIRANO, was recovered from the cipher text alone; 26 of 37 words come out of it uncorrected and the other eleven carry a letter the key does not give, read from the sense.">
+<meta name="description" content="A Mexican embassy telegram of 17 April 1917 to the consul at Eagle Pass, Texas, printed by Narváez (2019) with no reading." data-full="A Mexican embassy telegram of 17 April 1917 to the consul at Eagle Pass, Texas, printed by Narváez (2019) with no reading. The key, one reciprocal alphabet built from the keyword TIRANO, was recovered from the cipher text alone; 26 of 37 words come out of it uncorrected. The same key opens 10 of 19 words of a telegram of 1919 and confirms three letters it had predicted.">
 <link rel="stylesheet" href="style.css?v=9e65eb37">
 <meta name="date" content="2026-11-24">
 <meta name="last-modified" content="2026-12-06">
@@ -66,17 +66,17 @@
 <p class="credits">Contributed by <a href="contributors.html#ajbeling">Andrew Beling</a> (new cipher with solution) &middot; Also credited &middot; <a href="contributors.html#narvaez">Roberto Narváez</a> (pointer to a source)</p><!-- /credits -->
 <!-- op --></div><!-- /op --></section>
 <main>
-<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#document">The telegram</a><a href="#cipher">The cipher and its key</a><a href="#method">How the key was found</a><a href="#reading">The reading</a><a href="#residuals">What remains open</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#document">The telegram</a><a href="#cipher">The cipher and its key</a><a href="#method">How the key was found</a><a href="#reading">The reading</a><a href="#n1175">A second telegram, 1919</a><a href="#residuals">What remains open</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
 <div class="callout glance">
-<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; partial (70% of cipher tokens valued, not the word count)</span></p>
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; partial, 36 of 56 words in two telegrams</span></p>
 <dl>
-<dt>The telegram</dt><dd>Mexican embassy, Washington, to Jos&eacute; M. Arredondo, consul of Mexico at Eagle Pass, Texas, 17 April 1917. Its clear preamble says it repeats a message enciphered the day before in the "Murci&eacute;lago" key, "clave treintaiuno".</dd>
+<dt>The telegram</dt><dd>Mexican embassy, Washington, to Jos&eacute; M. Arredondo, consul of Mexico at Eagle Pass, Texas, 17 April 1917. Its clear preamble says it repeats a message enciphered the day before in the "Murci&eacute;lago" key, "clave treintaiuno". A <a href="#n1175">second telegram</a> in the same key is of 14 June 1919.</dd>
 <dt>Where</dt><dd>AHGE-SRE, Archivo de la Embajada de M&eacute;xico en Estados Unidos, leg. 507, exp. 6 (original not seen). Worked from the halftone printed as fig. 10, p. 339, in Roberto Narv&aacute;ez, <i>Criptograf&iacute;a diplom&aacute;tica, pol&iacute;tica y militar en M&eacute;xico (1813&ndash;1926)</i> (SRE, 2019).</dd>
-<dt>The cipher</dt><dd>246 letters in one reciprocal alphabet: A-X, B-U, C-S, D-Q, E-P, F-M, G-L, I-Z, N-W, O-V, R-Y, and T stands for itself. It is the keyword alphabet TIRANO folded on itself.</dd>
+<dt>The cipher</dt><dd>246 letters in one reciprocal alphabet: A-X, B-U, C-S, D-Q, E-P, F-M, G-L, H-K, I-Z, N-W, O-V, R-Y; J and T stand for themselves. It is the keyword alphabet TIRANO folded on itself.</dd>
 <dt>How the key was found</dt><dd>Key recovered by simulated annealing on Spanish letter statistics, after controls at this length; an independent blind solve by another AI agent gave the same key and sentence. The TIRANO construction was noticed afterwards and checked by a keyword search.</dd>
 <dt>What it says</dt><dd>For the censorship committee named by President Wilson, the consul is to send the names of journalists and information agents who spread false news, chiefly of German plots.</dd>
-<dt>Still open</dt><dd>Eleven words carry a letter the key does not give, read from the sense: nine are sender's slips, one probable, one an overtyped letter. Only the archive original can settle them.</dd>
-<dt>Credit</dt><dd>Contributed by Andrew Beling, with AI agents, in pull request #944 (23 Nov 2026). Narv&aacute;ez published the telegram and its context and prints no reading.</dd>
+<dt>Still open</dt><dd>In the telegram of 1917 eleven words carry a letter the key does not give, read from the sense: nine are sender's slips, one probable, one an overtyped letter. Only the archive original can settle them. In that of 1919 nine words of 19 are garbled.</dd>
+<dt>Credit</dt><dd>Contributed by Andrew Beling, with AI agents, in pull request #944 (23 Nov 2026) and <a href="https://github.com/dbourdeau/cyphersolver/pull/4975" rel="noopener">PR #4975</a> (29 Dec 2026). Bernardo Montalvo listed the telegram of 1919 as not read. Narv&aacute;ez published the telegram and its context and prints no reading.</dd>
 </dl>
 </div>
 
@@ -87,13 +87,13 @@
 
 <h2 id="cipher"><span class="num">02</span> The cipher and its key</h2>
 <p>The index of coincidence is 0.071, flat over periods 1 to 12: one alphabet, not a keyword run through the Murci&eacute;lago square named in the heading. The book's square with word 31 of the printed list was tested first, under a plan frozen beforehand, and missed.</p>
-<p>The key is reciprocal: each pair works both ways. It is the keyword alphabet TIRANOBCDEFGHJKLMPQSUVWXYZ (26 letters, no &Ntilde;) written round a circle, each letter paired with the one opposite it across the line through T, with T and J standing for themselves. The telegram itself fixes 11 pairs and T (12 independent facts). Cipher A, H, I, J and K never occur; H = k, K = h and J = j come from the construction alone.</p>
+<p>The key is reciprocal: each pair works both ways. It is the keyword alphabet TIRANOBCDEFGHJKLMPQSUVWXYZ (26 letters, no &Ntilde;) written round a circle, each letter paired with the one opposite it across the line through T, with T and J standing for themselves. The telegram itself fixes 11 pairs and T (12 independent facts). Cipher A, H, I, J and K never occur in it; H = k, K = h and J = j came from the construction alone. The <a href="#n1175">telegram of 1919</a> confirms I = z, J = j and K = h. H = k is still only a prediction.</p>
 <p>TIRANO was noticed by eye in the recovered pairs before a search was planned. The search, under a frozen plan, tried about 23,000 keywords over 26- and 27-letter alphabets, folds about every axis and two-row pairings (3.7 million keys): TIRANO folded through T is the only fit. That search is not in the repository, because its files hold tables printed in the book; the key itself does not depend on it, and the integration review rebuilt the key from the rule alone and found it equal to <code translate="no">key.tsv</code> in all 26 rows.</p>
 <p>TIRANO is not word 31 of the printed list (that is Escultor) and does not appear in it. How "clave treintaiuno" leads to it is not known; word 31 of a second, unprinted list is one possibility. The same folding builds the 1915 "Clave Gardu&ntilde;o" that Narv&aacute;ez prints (p. 311), from the keyword GARDU&Ntilde;O, on one transcription of that table.</p>
 
 <h2 id="method"><span class="num">03</span> How the key was found</h2>
 <ul>
-<li>Three transcriptions of the 246 letters (one by the working agent, two blind) differ only at the letters listed under section 05.</li>
+<li>Three transcriptions of the 246 letters (one by the working agent, two blind) differ only at the letters listed under section 06.</li>
 <li>Controls first: three shuffles of the letters gave no Spanish; three 246-letter Spanish passages under random keys came back 99.2% to 99.6% right.</li>
 <li>Simulated annealing on Spanish letter 4-grams, 40 restarts. The best scores sat above every shuffle and inside the range of the enciphered controls. The rare cipher letters D, M and N were set by the reciprocal pairing the other letters show.</li>
 <li>Held-out check: the key solved on letters 1&ndash;170 reads letters 171&ndash;246 unchanged apart from the sender's slips.</li>
@@ -110,7 +110,19 @@
 <p>The United States had declared war on 6 April 1917, and on 13 April Wilson created the Committee on Public Information; the "comit&eacute; censura" fits that committee. The identification is the independent reviewer's.</p>
 <p>Counts (<code translate="no">count_words.py</code>): 26 of 37 words clean (70.3%), 159 of 246 letters. If position 121 is N rather than M, 25 of 37. The key replay reports 27 of 37 words exact, because it charges the extra N in "falsas" to the gap beside it; the strict count charges it to the word. The reading was graded B (coherent but raw) by an AI agent's integration review for the maintainers, not by a person.</p>
 
-<h2 id="residuals"><span class="num">05</span> What remains open</h2>
+<h2 id="n1175"><span class="num">05</span> A second telegram, 1919</h2>
+<p>Two years later the same key was still in use. On 14 June 1919 the consul G. Mueguine sent General Manuel M. Di&eacute;guez a warning by way of Eagle Pass and Piedras Negras, marked &ldquo;clave treinta y uno&rdquo;. A headquarters that passed it on wrote that it did not have that key. Bernardo Montalvo&rsquo;s index of the army archive lists it as not read (N1175). Andrew Beling, with AI agents, found it and applied the key of 1917 unchanged (<a href="https://github.com/dbourdeau/cyphersolver/pull/4975" rel="noopener">PR #4975</a>).</p>
+<blockquote lang="es" translate="no"><p><i>C&oacute;nsul Presidio enc&aacute;rgame d&iacute;gale:</i> &Aacute;ngeles {que} se {encuentra} a inmediaciones {de} Ju&aacute;rez intenta {regresar} {al} sur para atacar {Chihuahua} {esperando} informaciones {de} {simpatizadores} <i>fue[rzas] existen[tes] en la plaza.</i></p></blockquote>
+<blockquote><p>The consul at Presidio asks me to tell you: &Aacute;ngeles, who is near Ju&aacute;rez, means to return south to attack Chihuahua. He is waiting for reports from sympathisers on the forces in the town.</p></blockquote>
+<p>The words in italics are in clear on the sheet. 10 of the 19 cipher words come out letter for letter (52.6%). The nine in braces have slips of the telegraph or the clerk, so by our rule the telegram is decoded, not read. Three things speak for it:</p>
+<ul>
+<li>I = z and J = j in <i>Ju&aacute;rez</i>, and K = h in <i>Chihuahua</i>, do not occur in the telegram of 1917. The first had been predicted from its partner Z = i, the other two from the keyword alone, and they fit.</li>
+<li>The text runs on into the clear words that follow it.</li>
+<li>5,000 random keys all score far below this one on these 129 letters.</li>
+</ul>
+<p>An AI reviewer compared all 129 letters with the scan and saw no difference. No person has checked it.</p>
+
+<h2 id="residuals"><span class="num">06</span> What remains open</h2>
 <ul>
 <li><b>Sender's slips, clear in all four readings of the photograph</b>: presen{t}ar (F typed), pre{s}iden{t}e (S, possibly a seseo spelling, and P), n{e}c{e}sito (T twice), periodis{t}as (P), notic{i}as (C), al{e}manes (T), co{m}probarlo (S), and an extra N in falsas. Five are one pattern, plain e and t exchanged.</li>
 <li><b>q{u}e</b> (position 131): V is clear and a light slash follows it, perhaps a correction mark.</li>
@@ -118,6 +130,7 @@
 <li><b>p{o}r</b> (position 40): the letter is overtyped; the sender may have corrected it.</li>
 <li>Doubtful letters at the limit of the halftone (positions 7, 23, 29, 73, 82, 83, 101, 114, 121, 129, 132, 136, 141, 144, 152, 208, 220, 232, 243, 245), each listed with its evidence in the folder's NOTES. Only 121 (M/N) and 129 (W/F) would change a count.</li>
 <li>Every item above needs the archive's original of leg. 507, exp. 6; a sharper photograph of the book cannot separate F from P or show what lies under the overtyping. The second key list, which might explain "clave treintaiuno", is in the same file and not printed.</li>
+<li>The nine garbled words of 1919: only one received sheet of that telegram is known.</li>
 </ul>
 <p>No earlier reading was found in Narv&aacute;ez 2019, his 2025 article, the repository's catalogue and leads, or web searches for the telegram's phrases. Cryptiana and Lasry's list were not checked.</p>
 
@@ -222,11 +235,12 @@ looks forward to &quot;nombres&quot;: the names are to be handed to that committ
 <!-- replay:start -->
 <figure class="sreplay" data-src="steps/eaglepass1917.json"></figure>
 <!-- replay:end -->
-<h2 id="sources"><span class="num">06</span> Sources</h2>
+<h2 id="sources"><span class="num">07</span> Sources</h2>
 <ul>
 <li>Roberto Narv&aacute;ez, <i>Criptograf&iacute;a diplom&aacute;tica, pol&iacute;tica y militar en M&eacute;xico (1813&ndash;1926)</i> (Mexico: Secretar&iacute;a de Relaciones Exteriores, 2019), fig. 10, p. 339, and pp. 338&ndash;342 (context); p. 311 (Clave Gardu&ntilde;o). Seen from Andrew Beling's photographs of an interlibrary loan copy.</li>
 <li>Original: Acervo Hist&oacute;rico Diplom&aacute;tico, Secretar&iacute;a de Relaciones Exteriores, Archivo de la Embajada de M&eacute;xico en Estados Unidos, leg. 507, exp. 6. Not seen.</li>
-<li>Pull request #944, Andrew Beling with AI agents, 23 Nov 2026, merged 24 Nov 2026.</li>
+<li>Pull request #944, Andrew Beling with AI agents, 23 Nov 2026, merged 24 Nov 2026; <a href="https://github.com/dbourdeau/cyphersolver/pull/4975" rel="noopener">PR #4975</a>, 29 Dec 2026.</li>
+<li>Telegram of 1919: Archivo Hist&oacute;rico de la Secretar&iacute;a de la Defensa Nacional, Operaciones Militares, XI/481.5/78, PDF <a href="https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_78.pdf#page=88" rel="noopener">p. 88</a>, with typed copies on pp. 86&ndash;87, on Mem&oacute;rica M&eacute;xico. Listed in Bernardo Montalvo&rsquo;s index, version 5, <a href="https://zenodo.org/records/25734115" rel="noopener">Zenodo</a>.</li>
 </ul>
 <p class="muted">Transcriptions, key, decoder, reading, translation, the plan, the controls and the reviewer's blind solve: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/eaglepass1917"><code translate="no">targets/eaglepass1917/</code></a>.</p>
 <!-- cite:start -->

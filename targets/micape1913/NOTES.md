@@ -17,10 +17,15 @@ Notices to Micape of 27 July and 4 September 1913 are wholly in clear.
 | 21 August 1913 | 47 | 5 | 89.4% | read in part | A letter in instalments to Micape: jealousy, complaints and an embrace |
 | 3 September 1913 | 10 | 0 | 100.0% | read | Another letter to Micape: he fears she wants to break it off |
 
+## Transcription doubts
+
+- `2st2` (21 August 1913) - read: este; checked: image (by Carlos Ortega, not opened in this project), decode; hard to see on the page, counted as a hole
+- `q52r32nd4t2` (second time) (21 August 1913) - read: queriéndote; checked: image (by Carlos Ortega, not opened in this project), decode; hard to see on the page, counted as a hole
+
 ## Remaining gaps
 
-- `4r4` is not read; `2st2` and the second `q52r32nd4t2` are doubtful - blocker: `illegible`.
-- `d3r3g3rm3`, `q52r2s`: misprints - blocker: `no-key-material`.
+- `4r4` is not read; `2st2` and the second `q52r32nd4t2` are doubtful - blocker: illegible.
+- `d3r3g3rm3`, `q52r2s`: misprints - blocker: no-key-material.
 
 ## Escalation
 
@@ -28,6 +33,8 @@ Notices to Micape of 27 July and 4 September 1913 are wholly in clear.
 - [n/a] clear-pages: newspaper notices; no clear copy is known.
 - [x] known-keys: the key was seen from the words; no key sheet is needed.
 - [x] print: Carlos Ortega found no earlier publication in three web searches.
+- [n/a] key-rebuild: the key is a fixed rule with no missing values.
+- [n/a] retry: the open words need another copy of the newspaper.
 
 ## Source, credit and licence
 

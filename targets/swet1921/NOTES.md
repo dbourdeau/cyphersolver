@@ -427,7 +427,7 @@ Field numbers include the opener (field 1). Any digit that remains overstruck or
 | 684 | f43, f94, f109 & `wires.json` `I21` | `05226, 81324, 23850`; `I22` | `05326, 81224, 23851`; `I21` | M316-044-0191 interlinear `3`, `2`, `I` above exact digit columns; 24 groups precede `00025` (`немецкого`, `47/67 -> 48/67`) |
 | 209, 619, 192, 0253 | `copies.json` | — | `M42-0862_01`, `P660_2-065`, `P660_4-035`, `M41-1064_04` | Parallel copies added: M316-042-0862 (`209`), CAW 660/2 p. 65 (`619`), CAW 660/4 p. 35 (`192`), and partial M316-041-1064 (`0253`, No. 267 of 19 April) |
 
-**Wrong words in our earlier published text corrected by these scan checks:**
+## Wrong words in our earlier published text, corrected by the scan checks of 28 December 2026
 
 - **278M** (`M316-043-0438`): skipping literal `00025` on line 5 col 3 and keeping misprinted counter `0100` on line 10 col 11 had shifted the first 50 groups, producing `[?Джексона]` (`[Jackson?]`) → **`Ватсона`** (`Watson`, Senator Joseph Irwin France’s secretary, whom Moscow refuses to admit into Russia while welcoming Senator France), `опрашивали` (`they were questioned`) → **`вы о них запрашивали`** (`you inquired about them`), `[?предупредим]` (`[we will give notice]`) → **`предупредите`** (`give advance notice`), `Ваша […] восемь` → **`Ваша пять два восемь`** (`Your 528`), `Заявите […]` → **`Заявите [?Франсу]`**, and two missing **`мы`** (`мы рады будем`, `не [?можем] мы`).
 - **285** (`CAW I.301.8.660/1 p. 51`): placing the missing pre-`00025` group at `I24` instead of `I19` and reading `65140` instead of `05140` at row 12 col 6 had dropped the negation **`не`**, reversing Britain’s statement from `[?равнозначно]` (`[amounted] to`) to **`не равнозначно`** (`is not equivalent to`): France and `[?Бельгпра]` (`[Belgium?]`, replacing `[?англопра]` / `[Britain]`) unconditionally recognize the Riga `[?договор]`, whereas the British government (`Англопра`) declared that Britain’s greeting on the conclusion of the Riga peace is **not** equivalent to its recognition `[?без]` reservations, although Britain lodged no protest against that peace; the closing reporter changes from `[?Михальский]` to **`«[?Краевский]`**.
@@ -436,7 +436,7 @@ Field numbers include the opener (field 1). Any digit that remains overstruck or
 - **446** (`M316-042-1261`): dropping the 8-group echo in place of the 8-group relay dropout (`D79+6 I78+8`) and reading `?7182` and counter `00050` (keeping overstruck `035?2` masked) changes `подан` (`placed`) → **`выдан`** (`issued`) and restores **`«Лежавы»`** and **`[?закупки]`** (`32/61 = 52.46%`, remains `decoded, not read`).
 - **403, 264, 684, and 209 parallel copy**: `55838` in 403 restores **`политики`** (`[?политики]` → `политики`); `75300` in 264 restores **`«Амстердамского»`** (`[?Амстердамского]` → `«Амстердамского»`); `05326` in 684 restores **`немецкого`** (`[?немецкого]` → `немецкого`); and parallel US copy `M316-042-0862` (`M42-0862_01` in `copies.json`) reads **`от «Жбиковского»`** (Stefan Żbikowski, representative in Vienna) where primary `M316-042-0860` literally prints `Чайковского` (primary left untouched).
 
-### Six more telegrams, read with column orders found by others (28 December 2026)
+## Six more telegrams, read with column orders found by others (28 December 2026)
 
 Nos. 247, 198, 379, 208, 561 and the repeat of 17 June (sheet M316-043-0437, no number) open with the frozen table and with column orders that other contributors had already published. No order was fitted on them. The order code hidden in each telegram names the order used.
 
@@ -458,7 +458,7 @@ The orders that others published after our first edition stand in [pool_added.ts
 - **0437** (M316-043-0437, middle message): one group was typed with four digits. The name of the person who received the visa is damaged and left unread. At 12 words it stays “read in part”; the floor for short texts is not claimed. With all 260 published orders and every place for the lost digit allowed, none of 1,000 shuffled texts scored as well.
 - **198** (M316-042-0621, second message): пришизите is read as привезите (bring), one figure off, because of the following “с собой” (with you).
 
-### No. 526 and column order 026 (28 December 2026)
+## No. 526 and column order 026 (28 December 2026)
 
 No. 526 (CAW I.301.8.660/1 p. 116, second copy 660/5 pp. 64–66, catalogue 6670) uses the frozen table with an order not published before, `026`, width 29, fill 4:
 

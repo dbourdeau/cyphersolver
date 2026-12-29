@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1887-07-19",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Kölnische Zeitung, Tuesday 19 July 1887, p. 8, right column (personal notices)",
    "year": 1887,
    "date": "19 July 1887",
@@ -125,7 +125,7 @@
   },
   {
    "id": "1887-07-26",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Kölnische Zeitung, Tuesday 26 July 1887, p. 8, right column (personal notices)",
    "year": 1887,
    "date": "26 July 1887",
@@ -185,7 +185,7 @@
   },
   {
    "id": "1887-07-30",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Kölnische Zeitung, Saturday 30 July 1887, p. 8, right column (personal notices)",
    "year": 1887,
    "date": "30 July 1887",
@@ -215,7 +215,7 @@
   },
   {
    "id": "1887-08-11",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Kölnische Zeitung, Thursday 11 August 1887, p. 8, right column (personal notices)",
    "year": 1887,
    "date": "11 August 1887",
@@ -334,6 +334,12 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 537 tokens, 23 types, de-modern order 4: reading -2.784 per letter; random keys -7.255 (z 8.1); key annealed onto shuffled ciphertext best -4.684 (mean -4.769, z 44.2); annealer on the real text -4.476. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Class set by the owner's decision of 29 December 2026: the README floor for texts under 40 cipher words is applied to 19, 26 and 30 July and 11 August (20, 21, 11 and 9 cipher words, 2 holes each), as it already was to 20 and 28 July. The four texts and the folder go from read in part to read. No letter, count or hole changed.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -367,7 +373,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.784; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -4.476"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Uniform cyclic shift +4 over the 25-letter German alphabet (i=j), recovered directly from the ciphertext with no key sheet or crib.",
@@ -382,7 +388,7 @@
   "fraction_read": 0.9065,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "97 of 107 cipher words (0.907) exact from the native scan alone (decode.py --check); 104 of 107 (0.972) with seven doubtful gutter-edge or faded letters read in context; 3 clear print slips (Wi[e], Kom[t], Nich[t]).",
+  "fraction_read_source": "97 of 107 cipher words (0.907) exact from the native scan alone (decode.py --check); each notice has fewer than 40 cipher words and at most 2 holes, so all eight are read, six of them (19, 20, 26, 28, 30 July and 11 August) by the floor for short texts; 104 of 107 (0.972) with seven doubtful gutter-edge or faded letters read in context; 3 clear print slips (Wi[e], Kom[t], Nich[t]).",
   "verification": [
    "key confirms",
    "statistical test"
@@ -423,13 +429,13 @@
     "reading": "reading_1887-07-19.md",
     "translation": "translation_1887-07-19.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.9,
     "cipher_words": 20,
     "holes": 2,
-    "floor_used": false,
+    "floor_used": true,
     "summary": "Boundless longing; urges travelling together in solitude as planned.",
-    "note": "18 of 20 cipher words (0.900) exact from the scan alone; 2 hole(s)."
+    "note": "18 of 20 cipher words (0.900) exact from the scan alone; 2 holes: Mein[e] and Wi[e]. Read by the floor for texts under 40 cipher words (at most 2 holes)."
    },
    {
     "doc": "1887-07-20",
@@ -462,7 +468,7 @@
     "cipher_words": 20,
     "holes": 0,
     "floor_used": false,
-    "summary": "Thanks for Wednesday and Friday letters; hurt that the recipient doubted his respect.",
+    "summary": "Thanks for Wednesday and Friday letters; hurt that the other doubted the writer’s respect.",
     "note": "20 of 20 cipher words (1.000) exact from the scan alone; 0 hole(s)."
    },
    {
@@ -491,13 +497,13 @@
     "reading": "reading_1887-07-26.md",
     "translation": "translation_1887-07-26.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.9048,
     "cipher_words": 21,
     "holes": 2,
-    "floor_used": false,
+    "floor_used": true,
     "summary": "Suddenly prevented on 3; leaves a letter at Paradis and poste restante, and plans to come for an hour.",
-    "note": "19 of 21 cipher words (0.905) exact from the scan alone; 2 hole(s)."
+    "note": "19 of 21 cipher words (0.905) exact from the scan alone; 2 holes: Kom[t] and Pa[r]adis. Read by the floor for texts under 40 cipher words (at most 2 holes)."
    },
    {
     "doc": "1887-07-28",
@@ -525,13 +531,13 @@
     "reading": "reading_1887-07-30.md",
     "translation": "translation_1887-07-30.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.8182,
     "cipher_words": 11,
     "holes": 2,
-    "floor_used": false,
+    "floor_used": true,
     "summary": "Awaits answer regarding 7; otherwise 4 yes because the writer has leave; 3 impossible.",
-    "note": "9 of 11 cipher words (0.818) exact from the scan alone; 2 hole(s)."
+    "note": "9 of 11 cipher words (0.818) exact from the scan alone; 2 holes: Erwart[e] and Hab[e]. Read by the floor for texts under 40 cipher words (at most 2 holes)."
    },
    {
     "doc": "1887-08-11",
@@ -542,13 +548,13 @@
     "reading": "reading_1887-08-11.md",
     "translation": "translation_1887-08-11.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.7778,
     "cipher_words": 9,
     "holes": 2,
-    "floor_used": false,
+    "floor_used": true,
     "summary": "Confirms letter 3 and that everything turned out well; sends many sweet kisses.",
-    "note": "7 of 9 cipher words (0.778) exact from the scan alone; 2 hole(s)."
+    "note": "7 of 9 cipher words (0.778) exact from the scan alone; 2 holes: Br[i]f and Kue[s]e. Read by the floor for texts under 40 cipher words (at most 2 holes)."
    }
   ]
  }

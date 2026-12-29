@@ -1,4 +1,4 @@
-# Coenraad van Beuningen to Gaspar Fagel, Westminster, 5/15 February 1678
+# Coenraad van Beuningen to Gaspar Fagel, Westminster, February and April 1678
 
 Status: read in part (29 December 2026, with two letters of April added; the letter of February was read on 25 December 2026). 165 of 173 cipher words over three letters (95.4%): 81 of 83 in the letter of February, 48 of 51 and 36 of 39 in the two of April, each of those two read in part; read after matching with key from external sources: the code book survives in the Fagel family archive.
 
@@ -42,10 +42,10 @@ The Portuguese ambassador has talked with him about peace: the King of France wa
 
 ## Remaining gaps
 
-| gap | blocker |
-|---|---|
-| Line 2, d 561: the book has *verhoogd* (raised). The sense asks for d 861, the King of France | no-key-material: a slip of the writer |
-| Line 3, 8 22 80 72 62: the book gives *kondi*, the sense asks for *konde* (26 for 62) | no-key-material: a slip of the writer |
+- 5/15 February, line 2, d 561: the book has *verhoogd* (raised); the sense asks for d 861, the King of France - blocker: no-key-material; a slip of the writer.
+- 5/15 February, line 3, 8 22 80 72 62: the book gives *kondi*; the sense asks for *konde* (26 for 62) - blocker: no-key-material; a slip of the writer.
+- 6/16 and 8/18 April, b670, 194, b251: 3 words, slips of the writer or the copyist, listed below - blocker: needs-physical-access; only the letter itself would show which.
+- 9/19 April, 143, 114, d344: 3 words, the same - blocker: needs-physical-access.
 
 ## Escalation
 

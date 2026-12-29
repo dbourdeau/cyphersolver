@@ -56,8 +56,11 @@ Not in the counts. The key is unchanged. Except on 1040.2, the clear of the time
 - Only the cipher runs are given, with a few clear words around them.
 - No person has checked the transcription or the reading. All readers are the same model.
 
+## Added on 29 December 2026
+- [beling/](beling/NOTES.md): DCXXI.11.1070.1 of 4 December 1924, pages 2 and 3, 19 of 20 cipher words, deciphered in the margin at the time. By Andrew Beling, with AI agents (PR #4977).
+- It closes the gap 46 (11.1098.2): *y*, confirmed by *Lord Coudray*, with a note of the time in the margin. The same letter gives 59 = c and 98 = h. The counts above are not changed.
+
 ## Remaining gaps
-- 46 (11.1098.2) - closed on 29 December 2026: *y*, confirmed by *Lord Coudray* in DCXXI.11.1070.1, with a note of the time in the margin. The same letter gives 59 = c and 98 = h. See [beling/](beling/NOTES.md), by Andrew Beling, with AI agents (PR #4977). The counts above are not changed.
 - tanks, twice (11.1032.2, 11.1040.2) - blocker: too-short; one word each
 - Laredo, diez y, millones, Veracruz, *x* for *y* - blocker: no-key-material; slips of the typist or odd signs
 

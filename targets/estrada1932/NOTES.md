@@ -58,15 +58,16 @@ Worked opening groups (`FKIMW MPMIEK DCVOP KRMPS`):
 
 Verified against a 4,400-pixel crop of UNM 8336 PDF p. 27. All 90 typed letters are legible despite light typewriter ribbon ink:
 
-- `DCVOP` (group 3, letter 4 `O`): clearly typed `O` (not `W`), yielding `OSUBL` under `O = B` (confirmed by `MOFKP` = `ABRIL`). Counted as 1 hole (`[suplícale]`) — either a telegraph/encipherer slip for `W = P` or a phonetic `B`/`P` slip.
-- `MPMIEK` (group 2): clearly typed `MPMIEK` (not `MMMIEK` as tentatively read at 900 px in the catalogue vetting note).
+- `DCVOP` (group 3, letter 4 `O`): clearly typed `O` (not `W`), yielding `OSUBL` under `O = B` (confirmed by `MOFKP` = `ABRIL`). Counted as 1 hole (`[suplícale]`) — either a telegraph/encipherer slip for `W = P` or a phonetic `B`/`P` slip - read: DCVOP; checked: image, decode
+- `MPMIEK` (group 2): clearly typed `MPMIEK` (not `MMMIEK` as tentatively read at 900 px in the catalogue vetting note) - read: MPMIEK; checked: image, decode
 
 ## Remaining gaps
 
-- **`[suplícale]` (`DCVOP`, `O` where `W = P` is expected):** Blocker: `needs-physical-access`. The `O` is clearly typed on UNM 8336 p. 27; checking the Madrid sending copy or the Colmex contemporary decipherment (PDF p. 16) would confirm whether the slip occurred during encipherment or transmission.
-- **Unseen alphabet letters (`G, H, J, K, W, Y` in plaintext; `J, Q, U, X, Y` in ciphertext):** Blocker: `no-key-material`. These letters do not occur in this 85-letter radiogram.
-- **Comparison with the Colmex contemporary decipherment (PDF p. 16):** Blocker: `needs-physical-access` (El Colegio de México is closed to agents; a human can inspect PDF p. 16 directly to cross-check our independent ciphertext-only reading).
-- **Human verification:** No person has checked our transcription or reading against the scan.
+- **`[suplícale]` (`DCVOP`, `O` where `W = P` is expected)** - blocker: needs-physical-access; The `O` is clearly typed on UNM 8336 p. 27; checking the Madrid sending copy or the Colmex contemporary decipherment (PDF p. 16) would confirm whether the slip occurred during encipherment or transmission.
+- **Unseen alphabet letters (`G, H, J, K, W, Y` in plaintext; `J, Q, U, X, Y` in ciphertext)** - blocker: no-key-material; These letters do not occur in this 85-letter radiogram.
+- **Comparison with the Colmex contemporary decipherment (PDF p. 16)** - blocker: needs-physical-access (El Colegio de México is closed to agents; a human can inspect PDF p. 16 directly to cross-check our independent ciphertext-only reading).
+
+No person has checked our transcription or reading against the scan.
 
 ## Escalation
 

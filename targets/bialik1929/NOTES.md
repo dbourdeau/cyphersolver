@@ -20,6 +20,10 @@ The project read the two lines on 21 December 2026 while looking for ciphers (`r
 
 `python -X utf8 decode.py --check`: the key gives all eight words from the copy, letter for letter. The scan was not compared: the library's site asked for a security check, and we stopped there. No person of this project has checked the reading.
 
+## Transcription doubts
+
+- none: the key gives all 44 letters of the eight words; the scan was not compared by this project.
+
 ## Remaining gaps
 
 None in the two lines. The sender is not known.

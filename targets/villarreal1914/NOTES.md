@@ -59,18 +59,18 @@ Notice `a` alternates between `25` (row `2x`, col 5) and `75` (row `7x`, col 5) 
 
 ## Transcription doubts
 
-None that changes any reading. Every number on both sheets is typed and readable on enlarged crops. Four overtyped or edge-adjacent digits were re-checked on 2× enlargements: p. 85 line 1 `29` (first digit struck heavily), line 3 `17` (overstruck), line 4 `51` (second digit overstruck), and line 6 final `28` (partially behind the vertical folio stamp `1582`); each is clear and yields the exact letter required by its word. A struck-out character (`#`) on p. 85 line 5 between `53` and `77` is an operator erasure excluded by the telegrapher's own 150-word tally. All four single-digit slips (`24`, `14`, `79`, `16`) and the two unmapped singletons (`47`, `69`) are unmistakably typed as transcribed on the received delivery form.
+- none: no doubt changes a reading. Every number on both sheets is typed and readable on enlarged crops. Four overtyped or edge-adjacent digits were re-checked on 2× enlargements: p. 85 line 1 `29` (first digit struck heavily), line 3 `17` (overstruck), line 4 `51` (second digit overstruck), and line 6 final `28` (partially behind the vertical folio stamp `1582`); each is clear and yields the exact letter required by its word. A struck-out character (`#`) on p. 85 line 5 between `53` and `77` is an operator erasure excluded by the telegrapher's own 150-word tally. All four single-digit slips (`24`, `14`, `79`, `16`) and the two unmapped singletons (`47`, `69`) are unmistakably typed as transcribed on the received delivery form.
 
 ## Remaining gaps
 
 All six gaps are blocked from outside (`no-key-material`): only the received Veracruz delivery copy is available, and no key sheet or second telegram in this table has been found.
 
-- **gr[a]l** (`76 17 24 93` → `grhl`) — blocker: `no-key-material`; one-digit slip on the received form (`24 = h` for `25 = a`, adjacent in row `2x`; cf. `26 17 75 13 = gral` in line 2–3).
-- **[H]errera** (`14 29 17 97 79 17 75` → `perrera`) — blocker: `no-key-material`; one-digit slip on the received form (`14 = p` for `24 = h`, directly above it in column 4).
-- **[?]** (`69`, between *timbres* and *documentos*) — blocker: `no-key-material`; unsettled singleton word code in row `6x`. The 1914 clerk's pencil checkmark sits immediately before `69`, grouping it with *documentos y correos*. Both *de* (*timbres de documentos y correos*, documentary and postal stamps) and *para* or *y* fit the syntax; a key sheet or a second telegram in this table is needed to settle it.
-- **cor[r]eos** (`21 96 17 47 29 96 53` → `cor?eos`) — blocker: `no-key-material`; singleton `47` sits in column 7 (directly under `17`/`97 = r`) and is most likely a one-digit slip for `97 = r` (or an unconfirmed third homophone for `r` in the 30th cell of the 3×10 grid).
-- **Sán[c]hez** (`53 25 19 79 24 29 52` → `sanehez`) — blocker: `no-key-material`; one-digit slip on the received form (`79 = e` for `71 = c`, same tens-row `7x`).
-- **teleg[r]afiando** (`51 79 13 29 26 16 25 28 72 25 19 70 16` → `telegoafiando`) — blocker: `no-key-material`; one-digit slip on the received form (`16 = o` for `17 = r`, adjacent in row `1x`).
+- **gr[a]l** (`76 17 24 93` → `grhl`) - blocker: no-key-material; one-digit slip on the received form (`24 = h` for `25 = a`, adjacent in row `2x`; cf. `26 17 75 13 = gral` in line 2–3).
+- **[H]errera** (`14 29 17 97 79 17 75` → `perrera`) - blocker: no-key-material; one-digit slip on the received form (`14 = p` for `24 = h`, directly above it in column 4).
+- **[?]** (`69`, between *timbres* and *documentos*) - blocker: no-key-material; unsettled singleton word code in row `6x`. The 1914 clerk's pencil checkmark sits immediately before `69`, grouping it with *documentos y correos*. Both *de* (*timbres de documentos y correos*, documentary and postal stamps) and *para* or *y* fit the syntax; a key sheet or a second telegram in this table is needed to settle it.
+- **cor[r]eos** (`21 96 17 47 29 96 53` → `cor?eos`) - blocker: no-key-material; singleton `47` sits in column 7 (directly under `17`/`97 = r`) and is most likely a one-digit slip for `97 = r` (or an unconfirmed third homophone for `r` in the 30th cell of the 3×10 grid).
+- **Sán[c]hez** (`53 25 19 79 24 29 52` → `sanehez`) - blocker: no-key-material; one-digit slip on the received form (`79 = e` for `71 = c`, same tens-row `7x`).
+- **teleg[r]afiando** (`51 79 13 29 26 16 25 28 72 25 19 70 16` → `telegoafiando`) - blocker: no-key-material; one-digit slip on the received form (`16 = o` for `17 = r`, adjacent in row `1x`).
 
 ## Escalation
 

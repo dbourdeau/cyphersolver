@@ -332,10 +332,10 @@
    }
   ],
   "notes": "Texts already known in clear. No image in the repository; the scans are linked.",
-  "fraction_read": 0.91,
+  "fraction_read": 0.897,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "66 of 73 cipher words of the four telegrams of exp. 11800 are given by the numbers without a slip; in the fifth 4 of 5, and the other by its clear copy: 71 of 78. The values come from the clear texts of the time, so this measures the key, not a new reading.",
+  "fraction_read_source": "66 of 73 cipher words of the four telegrams of exp. 11800 are given by the numbers without a slip; in the fifth 4 of 5: 70 of 78 (89.7%). The clear texts of the time give the other eight. The values come from the clear texts of the time, so this measures the key, not a new reading.",
   "key_file": "key.tsv",
   "texts": [
    {
@@ -446,9 +446,10 @@
     "translation": "translation_pairs.md",
     "summary": "Pacheco asks whether General Carbó has died, in a rising of the Eighth or after the duel.",
     "cipher_words": 5,
-    "holes": 0,
-    "read_share": 1.0,
-    "note": "4 of 5 cipher words straight from the key, 1 with a slip in the numbers from the clear copy.",
+    "holes": 1,
+    "read_share": 0.8,
+    "floor_used": true,
+    "note": "4 of 5 cipher words straight from the key; 1 has a slip in the numbers and is given only by the clear copy. A text of five words with one hole, read by the short-text floor (README Conventions, 19 Nov 2026).",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #4986 (AI agent, for the maintainers); not a person",

@@ -63,15 +63,15 @@ Letters in square brackets do not occur in either telegram and are placed by the
 
 ## Transcription doubts
 
-- **t1, p. 205 line 1, group 2 (`84 [73/13] 88 81`):** the first digit lacks the crossbar seen on most other `7`s on the sheet, so on shape alone it allows `73` (a `7` with a small top hook) or `13` (a `1`). The 3×10 grid maps `73 = o` and `13 = d` (the latter independently confirmed in t2 *agotado*): only `73` gives Spanish (*no quiere* vs *nd quiere*). In review (29 Dec 2026) the first digit looked on an enlargement like a narrow `8` with a small closed loop: `83` is also `o` in the table, so the word is *no* whether the number is `73` or `83`. Counted as read under the context rule; image-alone counts (`11/13` for t1, `15/21` combined) are reported beside the main figures (`12/13`, `16/21`).
-- **t1, p. 205 line 1, group 9 (`82` in `[l]iquidar`):** checked on a 4× enlargement; clearly `82` (`t`), a clerk/telegraph slip for `87` (`l`, same tens-row `8x`).
-- **t2, p. 61 (`36`, `44`, `74-17`):** checked on 3× and 4× contrast-enhanced crops. `36` has an unmistakable open-left `3`, `44` is clearly two `4`s, `72-79-15-12-82-17` omits `n` (`74`/`84`), and `74-17` (`completamen agotado`) omits `te` (`72`/`82`, `15`/`25`). All four are genuine on the typed copy.
+- **t1, p. 205 line 1, group 2 (`84 [73/13] 88 81`):** the first digit lacks the crossbar seen on most other `7`s on the sheet, so on shape alone it allows `73` (a `7` with a small top hook) or `13` (a `1`). The 3×10 grid maps `73 = o` and `13 = d` (the latter independently confirmed in t2 *agotado*): only `73` gives Spanish (*no quiere* vs *nd quiere*). In review (29 Dec 2026) the first digit looked on an enlargement like a narrow `8` with a small closed loop: `83` is also `o` in the table, so the word is *no* whether the number is `73` or `83`. Counted as read under the context rule; image-alone counts (`11/13` for t1, `15/21` combined) are reported beside the main figures (`12/13`, `16/21`) - read: 73 (or 83; both are o); checked: image, decode
+- **t1, p. 205 line 1, group 9 (`82` in `[l]iquidar`):** checked on a 4× enlargement; clearly `82` (`t`), a clerk/telegraph slip for `87` (`l`, same tens-row `8x`) - read: 82; checked: image, decode
+- **t2, p. 61 (`36`, `44`, `74-17`):** checked on 3× and 4× contrast-enhanced crops. `36` has an unmistakable open-left `3`, `44` is clearly two `4`s, `72-79-15-12-82-17` omits `n` (`74`/`84`), and `74-17` (`completamen agotado`) omits `te` (`72`/`82`, `15`/`25`). All four are genuine on the typed copy - read: 36, 44, 74-17, as typed; checked: image, decode
 
 ## Remaining gaps
 
-- **`[l]iquidar` (t1, `82 22 88 71 12 23 27 89` → `tiquidar`)** — blocker: `no-key-material`; one-digit slip on the only surviving copy (`82 = t` for `87 = l`, same tens-row `8x`; cf. `87 12 88 81 22 23 83 = liquido` on pp. 205–206).
-- **`[36]` and `[44]` (t2)** — blocker: `no-key-material`; singleton codes outside the letter rows (`3x`, `4x`) with no second witness or surviving code list. Masculine singular agreement (*se me mande ... por tenerlo ... agotado*) points to a singular noun such as *parque* ("ammunition") for `36`, and *y* (.30-30 and Mauser) or *mil* for `44`.
-- **`trei[n]ta` and `completamen[te]` (t2)** — blocker: `no-key-material`; typist omissions on the only surviving copy (`treita` missing `n`, `completamen` missing `te`).
+- **`[l]iquidar` (t1, `82 22 88 71 12 23 27 89` → `tiquidar`)** - blocker: no-key-material; one-digit slip on the only surviving copy (`82 = t` for `87 = l`, same tens-row `8x`; cf. `87 12 88 81 22 23 83 = liquido` on pp. 205–206).
+- **`[36]` and `[44]` (t2)** - blocker: no-key-material; singleton codes outside the letter rows (`3x`, `4x`) with no second witness or surviving code list. Masculine singular agreement (*se me mande ... por tenerlo ... agotado*) points to a singular noun such as *parque* ("ammunition") for `36`, and *y* (.30-30 and Mauser) or *mil* for `44`.
+- **`trei[n]ta` and `completamen[te]` (t2)** - blocker: no-key-material; typist omissions on the only surviving copy (`treita` missing `n`, `completamen` missing `te`).
 
 ## Escalation
 

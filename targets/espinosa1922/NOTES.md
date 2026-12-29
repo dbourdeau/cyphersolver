@@ -65,19 +65,20 @@ Every cipher run across all four letters (685 tokens) was transcribed from compa
 
 ## Transcription doubts
 
-- `9-17-A-W-22-E-15` (848_R16, *fuerzas*): `B` struck through with `-` on the typewriter; read as `22-E-15`, checked on enlargement (`esp_848_p2_fuerzas.jpg`).
-- `9-37-W-1-E-1-B-11` (1001_R07, *Fernando*): `E` overstruck over `B` on the typewriter; read as `E`.
-- `W-E-9-E-3-C-A-W-14-A-35-E` (625_R19, `raf alcerreca`): every sign is crisp on the scan and glossed letter by letter in 1922 pencil above the line (`r a f / a l c e r r e c a`, standard Spanish abbreviation *Raf. Alcérreca* for Rafael Alcérreca).
-- `12-6-C-E-18-6-3-33` (625_R20, `picavila`): every sign is plain on the scan; counted as 1 hole because the name *Picavila* (possibly `P. Icávila`, or a slip `12` for `3` → *Lic. Ávila*) is not independently confirmed.
+- `9-17-A-W-22-E-15` (848_R16, *fuerzas*): `B` struck through with `-` on the typewriter; read as `22-E-15`, checked on enlargement (`esp_848_p2_fuerzas.jpg`) - read: 22-E-15; checked: image, decode
+- `9-37-W-1-E-1-B-11` (1001_R07, *Fernando*): `E` overstruck over `B` on the typewriter; read as `E` - read: E; checked: image, decode
+- `W-E-9-E-3-C-A-W-14-A-35-E` (625_R19, `raf alcerreca`): every sign is crisp on the scan and glossed letter by letter in 1922 pencil above the line (`r a f / a l c e r r e c a`, standard Spanish abbreviation *Raf. Alcérreca* for Rafael Alcérreca) - read: as typed; checked: image, decode
+- `12-6-C-E-18-6-3-33` (625_R20, `picavila`): every sign is plain on the scan; counted as 1 hole because the name *Picavila* (possibly `P. Icávila`, or a slip `12` for `3` → *Lic. Ávila*) is not independently confirmed - read: as typed; checked: image, decode
 
 All other 670+ signs are crisp and unambiguous on the scans; image-only count equals the main count: **105 of 109 cipher words (96.3%)** (104 of 109, 95.4%, if abbreviated `raf` is excluded).
 
 ## Remaining gaps
 
-- `picavila` (`DCXXI.6.625.2`, 625_R20) — blocker: `no-key-material` (plainly typed `12-6-C-E-18-6-3-33` = *picavila*; surname not yet identified in 1922 Mexico City records).
-- `lartinez`, `hombrs`, and `martincz` (`DCXXI.10.1001.1`, 1001_R07, R10, R11) — blocker: `no-key-material` (three single-sign typist slips plainly visible on the scan: `3` for `2`, omitted `e`, `35` for `37`).
-- Unseen signs `4` (`k`) and `19` (`w`) — blocker: `no-key-material` (do not occur in these four letters).
-- No check by a person — blocker: `workable`.
+- `picavila` (`DCXXI.6.625.2`, 625_R20) - blocker: no-key-material (plainly typed `12-6-C-E-18-6-3-33` = *picavila*; surname not yet identified in 1922 Mexico City records).
+- `lartinez`, `hombrs`, and `martincz` (`DCXXI.10.1001.1`, 1001_R07, R10, R11) - blocker: no-key-material (three single-sign typist slips plainly visible on the scan: `3` for `2`, omitted `e`, `35` for `37`).
+- Unseen signs `4` (`k`) and `19` (`w`) - blocker: no-key-material (do not occur in these four letters).
+
+No person has checked these texts.;
 
 ## Escalation
 

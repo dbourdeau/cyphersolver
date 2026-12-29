@@ -26,6 +26,10 @@ Mikael Hammarlind, with Claude: transcription, key, reading and translation (iss
 
 No person has checked the reading.
 
+## Transcription doubts
+
+- `K` (line 3, first sign) - read: ?; checked: image, decode; a stem with an arm to the right, stands once, no value in the key; perhaps v.
+
 ## Remaining gaps
 
 - The first sign of line 3 (`K`, a stem with an arm to the right) - blocker: too-short; it stands once. *v. G.* (viele Grüße) fits; *h. G.* does not, because h has another sign.

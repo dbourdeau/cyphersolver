@@ -34,8 +34,8 @@ An AI agent compared the four passages with the library's images, sign by sign, 
 
 ## Transcription doubts
 
-- f. 3v, last sign - read: s; checked: image; faded, counted as a hole
-- f. 1r line 2, end of *yeares* and first sign of *but* - read: from Spedding; checked: image; washed out, counted as holes
+- f. 3v, last sign - read: s; checked: image, decode; the key gives *wa* and the sense asks for *s*; faded, counted as a hole
+- f. 1r line 2, end of *yeares* and first sign of *but* - read: from Spedding; checked: image, decode; the key gives *yeare* and *ut*; washed out, counted as holes
 
 ## Remaining gaps
 

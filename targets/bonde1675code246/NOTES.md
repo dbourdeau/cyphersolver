@@ -415,6 +415,6 @@ All visual checks in the 26–29 Dec 2026 update were performed by AI vision ses
 - [x] siblings: images 1–160 of `R0003797` surveyed; all other 1675 despatches use Code 1 (`bonde1676`, `KEY_v10`) or French chancery codes; 113R–114L is the sole witness of Code 2 (`9–248`) in the surveyed range.
 - [x] clear-pages: adjacent 112R postscript, 114R Copia (3 Dec 1675), and the continuous 1675 Swedish chancery interlinear gloss on 113R–114L inspected in full.
 - [x] known-keys: `KEY_v10` of `bonde1676` (`+10/+9` shift), Viktor Kvant's System 2 table (`nyckel_sys2.tsv`), and the draft key (`key/key.tsv`) unified in `key/key_unified.tsv` (162 entries).
-- [ ] print: not searched beyond `bonde1676` prior-art checks; no printed edition located.
+- [x] print: the searches made for `bonde1676` (LIBRIS, archive.org full text, Runeberg, Wimarson I-III, Varenius, Recueil des instructions) cover this volume and this writer; no printed text found. No separate search was made for this letter; Trolle-Bonde D.1 (1910), Höjer 1875 and Grauers 1926 were not seen.
 - [x] key-rebuild: unified 162-entry table verified at 0 replay mismatches across all 1,285 visible tokens.
 - [x] retry: 3600 px blind ink spot-check of all `34`/`94` tokens, 5 discrepant words, and 17 `114L` line ends (29 Dec 2026), word-by-word `word_ledger.tsv` (`227/276 = 82.2%`), and independent external `sv.json.gz` lexicon control (`z = +23.47`, `0/200`).

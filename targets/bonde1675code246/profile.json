@@ -483,7 +483,7 @@
     "reading": "readings/113R_gloss_G01-G20.md",
     "translation": "translations/113R_gloss_G01-G20_en.md",
     "language": "sv",
-    "state": "read in part",
+    "state": "decoded, not read",
     "read_share": 0.906,
     "summary": "Carl Bonde, Swedish envoy in Paris, asks a Chancery Councillor in Stockholm, who had shown him affection there, to put to Charles XI his request to take the 4,000 riksdaler granted for his maintenance in Paris from the subsidies due in January; the sum does not cover his costs, but he will spare nothing in the King's service, provided he is not shut out of the royal grace that all the King's other subjects can boast of. A letter in a separate code, deciphered at the time between the lines.",
     "reading_review": {
@@ -492,7 +492,7 @@
      "date": "2026-11-29",
      "note": "The filed period gloss and English translation support the request for four thousand riksdaler from the January subsidies and the concern about being excluded from royal favour. The final clause breaks off, and the doubtful place in the request remains marked. The gloss supplies the reading. The draft-key decryption is a comparison, with the later cipher lines held out. Reviewed filed texts without inspecting the archive image."
     },
-    "note": "The cipher of 113R L19-L33, whose clear lies in G10-G18, was kept aside as the held-out portion; the transcription of this entry covers L01-L18, and L19-L33 is read in its own entry below (burnt by the test of 7 Dec 2026). The decryption file is the mechanical decode with the draft key, given for comparison; the reading is the period gloss."
+    "note": "A reading of the period gloss (145 of its 160 words), not of the cipher. It covers the same text as the complete entry, so it is left out of the count since 29 Dec 2026 to avoid counting words twice. The cipher of 113R L19-L33, whose clear lies in G10-G18, was kept aside as the held-out portion; the transcription of this entry covers L01-L18, and L19-L33 is read in its own entry below (burnt by the test of 7 Dec 2026). The decryption file is the mechanical decode with the draft key, given for comparison; the reading is the period gloss."
    },
    {
     "doc": "letter_1675-11-13",
@@ -511,9 +511,9 @@
      "contributor_kvant/replay/replay_sys2.out"
     ],
     "language": "sv",
-    "state": "read in part",
+    "state": "decoded, not read",
     "summary": "The end of the letter, read from the contributor's System 2 key: Bonde had hesitated to trouble the Chancellor, knows how highly he speaks for his friends and asks him freely; if he could find an occasion to show his gratitude the Chancellor would find no one more his servant; signed Carolus Bonde, Paris, 18/28 Novembris 1675.",
-    "note": "Read in part from the contributor's key (issue #1311) applied to his transcription of 114L: 128 words, 70 sure (0.547), 41 probable, 17 holes, an AI agent's segmentation (grade B, not checked by a person). Holes cluster in L01-L07; the last four lines are also the period gloss. The earlier draft-key decode (resubstitution 0.599) is kept for comparison.",
+    "note": "An earlier state of the same text, left out of the count since 29 Dec 2026: the complete entry with key/key_unified.tsv replaces it. Read in part from the contributor's key (issue #1311) applied to his transcription of 114L: 128 words, 70 sure (0.547), 41 probable, 17 holes, an AI agent's segmentation (grade B, not checked by a person). Holes cluster in L01-L07; the last four lines are also the period gloss. The earlier draft-key decode (resubstitution 0.599) is kept for comparison.",
     "read_share": 0.547,
     "reading": "contributor_kvant/replay/114L_sys2_words.md",
     "reading_review": {
@@ -543,7 +543,7 @@
     "reading": "readings/113R_L19-L33_cipher_sys2.md",
     "translation": "readings/113R_L19-L33_cipher_sys2.md",
     "language": "sv",
-    "state": "read in part",
+    "state": "decoded, not read",
     "read_share": 0.507,
     "cipher_words": 71,
     "holes": 35,
@@ -555,7 +555,7 @@
      "note": "Covers the 14 Dec 2026 version (System 2 with KEY_v10 filling only System 2's empty cells). Recounted from the line table: 71 words, 36 sure, 29 probable, 1 restored, 5 unresolved (0.507), so read in part. The line table gives Swedish that follows the gloss from L19 to L33, with the reason for each non-sure word. Checked on the full-size image R0003797_00113: gloss G16-G18 read 'så olyckelig att uthslutas', 'alla andra thes undersåtare' and 'af thet är wäl sant', as the reading says; the gloss has 'inte muste' at L27 where the cipher with KEY_v10 gives 'icke måste', both left probable. The KEY_v10 decode (0.7233) is a second measurement on a burnt passage, not a test. Grade B, not A: half the words still rest on one disputed or empty cell."
     },
     "summary": "Bonde asks to keep the maintenance granted him; though it does not cover what he must lay out, he is content and will spare nothing of his own in the King's service, provided he is not so unhappy as to be shut out of the royal grace that all the King's other subjects can boast of.",
-    "note": "The passage was the held-out portion of this target; it is burnt by the test of 7 Dec 2026, and the KEY_v10 decode of 14 Dec 2026 is a second measurement on it, not a test. The reading corrects the gloss reading of G16-G18 on main (see the reading file); those files are not edited here."
+    "note": "An earlier state of the same text, left out of the count since 29 Dec 2026: the complete entry with key/key_unified.tsv replaces it. The passage was the held-out portion of this target; it is burnt by the test of 7 Dec 2026, and the KEY_v10 decode of 14 Dec 2026 is a second measurement on it, not a test. The reading corrects the gloss reading of G16-G18 on main (see the reading file); those files are not edited here."
    },
    {
     "doc": "letter_1675-11-13",
@@ -593,6 +593,38 @@
   "notes": "Read in part, open avenues. On 26 December 2026 this was entered as a complete reading (247 of 258 words); the strict count of 29 December, one row per word, is 227 of 276 (82.2%). The key joins the shifted KEY_v10 table with the doubled-letter codes of System 2 (212-246), the vowel block 161-169 and five corrected cells. Earlier files are kept.",
   "fraction_read": 0.822,
   "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "key_evidence": "The Swedish chancery wrote the plain text of the letter between the lines in 1675, and most of the table is the number table of Bonde's other letters (KEY_v10, bonde1676) moved by 10 (numbers 9-32) and by 9 (33-160). A test set in advance with the System 2 table on 113R L19-L33 agreed with the gloss for 0.748 of the letters (bar 0.85, not passed; best shuffled key 0.289).",
+  "validation": {
+   "date": "2026-12-29",
+   "model": "sv-modern",
+   "file": "validation.tsv",
+   "tokens": 1285,
+   "types": 121,
+   "tokens_per_type": 10.62,
+   "score": -2.988,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.448,
+     "sd": 0.302,
+     "max": -5.649,
+     "z": 11.4,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.574,
+     "sd": 0.014,
+     "max": -3.552,
+     "z": 40.6,
+     "p": 0.1429
+    }
+   },
+   "power": -2.95,
+   "verdict": "pass",
+   "notes": "Run by an AI agent at write-up. claimed per-occurrence score -2.988; polyphony 0.0; 24 numbers cut by the binding left out; annealer on the real text from random keys reached -2.950. The model is modern Swedish, because no 17th-century Swedish model is held. The key was made with the help of the interlinear gloss, so this is a test of fit."
+  },
   "fraction_read_source": "word_ledger.tsv (unified 113R-114L cipher reading): 227 of 276 cipher words stand strictly whole as mechanically decoded (82.2%; 113R 125/139 = 89.9%, 114L 102/137 = 74.5%; 49 non-whole words: 24 binding-gutter-clipped words on 114L, 11 ink-verified 34-for-a scribal homographs, 3 blank-margin line-wrap omissions, and 11 scribal/cipher divergences). All 49 non-whole words are independently confirmed in sense by the contemporary interlinear chancery gloss."
  }
 }

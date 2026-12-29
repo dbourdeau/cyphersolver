@@ -6,9 +6,9 @@ Count set in review, 29 Dec 2026: no clear text of the time is known for these t
 
 Three bare five-letter cipher telegrams from the Álvaro Obregón papers in the Fideicomiso Archivos Plutarco Elías Calles y Fernando Torreblanca (FAPECFT), digitized by the University of New Mexico Libraries (`econtent.unm.edu`), all enciphered in the eight-column **CENTAURO** block transposition:
 
-1. **Manuel Vargas (New York) to Álvaro Obregón, 14 March 1921** — silver-price dispatch, FAPECFT Fondo Álvaro Obregón, inv. 49 (1), f. 9, [UNM item 5824, PDF p. 9](https://econtent.unm.edu/digital/api/collection/fapecft/id/5824/download#page=9) (catalogue 5514). 48 groups (240 letters): **40 of 40 cipher words understood** (38 of 40 = 95.0% exact without repairing two single-letter transmission slips; 37 of 40 = 92.5% strictly image-only excluding the `N/E` overstrike in `NTAAS`).
+1. **Manuel Vargas (New York) to Álvaro Obregón, 14 March 1921** — silver-price dispatch, FAPECFT Fondo Álvaro Obregón, inv. 49 (1), f. 9, [UNM item 5824, PDF p. 9](https://econtent.unm.edu/digital/api/collection/fapecft/id/5824/download#page=9) (lead 5513). 48 groups (240 letters): **40 of 40 cipher words understood** (38 of 40 = 95.0% exact without repairing two single-letter transmission slips; 37 of 40 = 92.5% strictly image-only excluding the `N/E` overstrike in `NTAAS`).
 2. **Ignacio P. Gaxiola (Washington, D.C.) to Álvaro Obregón, no. 382, 21 March 1921** — report on John H. Rosseter's meeting with Senator Fall and Attorney General Daugherty, FAPECFT Fondo Álvaro Obregón, inv. 49 (1), ff. 44–45, [UNM item 5824, PDF pp. 47–48](https://econtent.unm.edu/digital/api/collection/fapecft/id/5824/download#page=47). 224 groups (1,120 letters): **184 of 190 cipher words understood** (96.8%; 166 of 190 letter-exact; 18 words carry 1–2 letter telegraph slips and 6 words in block 8 are damaged by a three-group line repeat `CROUE IAJAN TPUNA` from block 7).
-3. **Ignacio P. Gaxiola (New York) to Fernando Torreblanca, no. 1 (relay 470), 2 April 1921** — key-change notice, FAPECFT Fondo Álvaro Obregón, inv. 49 (2), f. 75, [UNM item 5825, PDF p. 1](https://econtent.unm.edu/digital/api/collection/fapecft/id/5825/download#page=1) (catalogue 5515). 24 groups (120 letters): **21 of 21 cipher words understood** (18 of 21 = 85.7% letter-exact reading the heavy `L` overstrike in `NCEIL`; 17 of 21 strictly excluding the overstrike; 3 single-letter telegraph/typing slips). It announces the ten-column replacement key **`SON OF PROSTITUTE`** (`HIJODEPUTA`), packaged separately in [gaxiola1921b](../gaxiola1921b/NOTES.md).
+3. **Ignacio P. Gaxiola (New York) to Fernando Torreblanca, no. 1 (relay 470), 2 April 1921** — key-change notice, FAPECFT Fondo Álvaro Obregón, inv. 49 (2), f. 75, [UNM item 5825, PDF p. 1](https://econtent.unm.edu/digital/api/collection/fapecft/id/5825/download#page=1) (lead 5515). 24 groups (120 letters): **21 of 21 cipher words understood** (18 of 21 = 85.7% letter-exact reading the heavy `L` overstrike in `NCEIL`; 17 of 21 strictly excluding the overstrike; 3 single-letter telegraph/typing slips). It announces the ten-column replacement key **`SON OF PROSTITUTE`** (`HIJODEPUTA`), packaged separately in [gaxiola1921b](../gaxiola1921b/NOTES.md).
 
 Across all three telegrams: **245 of 251 cipher words understood (97.6%)**, with **222 of 251 (88.4%)** letter-for-letter exact from the single surviving copies (**220 of 251 = 87.6%** strictly image-only excluding the two overstruck letters `NTAAS` and `NCEIL`) and every emended word bracketed in the readings (`docs/_replay.py gaxiola1921 --check`: 0% silent differences).
 
@@ -53,10 +53,10 @@ In March and April 1921, newly inaugurated Mexican President Álvaro Obregón (w
 
 ## Who read it before, and what this folder adds
 
-- **Daniel Bourdeau (with AI agents), 8 December 2026:** Published the CENTAURO column order `[2, 3, 4, 7, 1, 8, 6, 5]` (verified against the paired cipher/clear Harding telegram on `5824` pp. 10 and 13) and replayed `5824` p. 9 and `5825` p. 1 in `research/sweep_2026-12-08_clave_enrique_replay/replay.mjs` (closing catalogue 5514 and 5515 at intake, with no target folder).
+- **Daniel Bourdeau (with AI agents), 8 December 2026:** Published the CENTAURO column order `[2, 3, 4, 7, 1, 8, 6, 5]` (verified against the paired cipher/clear Harding telegram on `5824` pp. 10 and 13) and replayed `5824` p. 9 and `5825` p. 1 in `research/sweep_2026-12-08_clave_enrique_replay/replay.mjs` (closing leads 5513 and 5515 at intake, with no target folder).
 - **What this folder adds:**
-  1. **Direct image-verified corrections to `5824` p. 9 (catalogue 5514):** Reading `TGCUI` (not `TGGUI`), `NTAAS` (`N` struck heavily over `E`, not `ETAAS`), and `UIDEY` (not `UIDEX`) resolves three apparent slips in `replay.mjs` (`REDUZGASE` → `REDUZCASE`, `RESTRICCIOEES` → `RESTRICCIONES`, `MUX PRONTO` → `MUY PRONTO`), raising the letter-exact word count to 38 of 40 (95.0%).
-  2. **Direct image-verified corrections to `5825` p. 1 (catalogue 5515):** Reading `NOONC` (not `NGONC`), four-letter `EGME` (missing trailing `R`, not `EGMIE`), and `TAOMC` (not `IAOMC`) turns `replay.mjs`'s garbled `"NUMEROUNG...ISSONOFPEOSIITUTE"` into **`"NUMERO UNO ... ES SON OF P[R]OSTITUTE"`**, identifying the replacement keyword `HIJODEPUTA` used in [gaxiola1921b](../gaxiola1921b/NOTES.md).
+  1. **Direct image-verified corrections to `5824` p. 9 (lead 5513):** Reading `TGCUI` (not `TGGUI`), `NTAAS` (`N` struck heavily over `E`, not `ETAAS`), and `UIDEY` (not `UIDEX`) resolves three apparent slips in `replay.mjs` (`REDUZGASE` → `REDUZCASE`, `RESTRICCIOEES` → `RESTRICCIONES`, `MUX PRONTO` → `MUY PRONTO`), raising the letter-exact word count to 38 of 40 (95.0%).
+  2. **Direct image-verified corrections to `5825` p. 1 (lead 5515):** Reading `NOONC` (not `NGONC`), four-letter `EGME` (missing trailing `R`, not `EGMIE`), and `TAOMC` (not `IAOMC`) turns `replay.mjs`'s garbled `"NUMEROUNG...ISSONOFPEOSIITUTE"` into **`"NUMERO UNO ... ES SON OF P[R]OSTITUTE"`**, identifying the replacement keyword `HIJODEPUTA` used in [gaxiola1921b](../gaxiola1921b/NOTES.md).
   3. **First known transcription and reading of Gaxiola no. 382 (`5824` pp. 47–48, 21 March 1921):** No full clear copy exists in the file (only Gaxiola's brief retrospective mention on `5824` p. 53, 28 March). We diagnose the three-group line-repeat error in block 8 (`CROUE IAJAN TPUNA` duplicated from block 7) and verify the remaining 5 columns of block 8 against the reconstructed Spanish clause.
   4. **No prior printed edition or DECODE entry** was located in checks of the repository (`targets/`, `research/`, `catalogue.json`) and web searches. No person has checked our transcriptions or readings against the scans.
 
@@ -64,27 +64,33 @@ In March and April 1921, newly inaugurated Mexican President Álvaro Obregón (w
 
 Every transcription was verified against 4,400-pixel renderings of the downloaded UNM PDFs (`sources.tsv`).
 
-- **`5824` p. 9 (Vargas, 14 March 1921):**
-  - `NTAAS` (line 4, group 10): `N` overtyped directly on `E` by the typist to correct `ETAAS` → `NTAAS`, yielding exact `RESTRICCIONES`. Checked on 4,400-px enlargement.
-  - `ABRSC` (`B` for `H` → `BARA` = `[hará]`) and `CXODE` (`D` for `E` → `MDXICANA` = `[mexicana]`): typed clearly on the form; sender or typist slips.
-- **`5824` pp. 47–48 (Gaxiola no. 382, 21 March 1921):**
-  - `LSOAH` (group 1): a pencil mark in the margin before `L`. Pencil figures 2 to 8 stand over the next seven groups and pencil rules under the groups of the first lines, so the receiving office worked on this telegram in blocks of eight; the mark before `L` may be the figure 1. No decipherment of it is known (note added in review, 29 Dec 2026); final `H` overtyped over another letter.
-  - `MTUSOCMTNM` (line 7, groups 69–70): typed without a space; split into `MTUSO CMTNM`.
-  - `ACESOU` (line 13, group 134): six letters typed; using the first five (`ACESO`) yields `NOESTRO`, whereas dropping the extra `O` (`ACESU`) yields exact `NUESTRO`.
-  - `PPEONE` (p. 48, line 6, group 212): six letters typed; the first five (`PPEON`) fit rows 1–4 of block 27 cleanly (`PERSONA`, `APROPIADA`, `ESE`, `PUESTO`) and give `N` for `D` in `DE ACUERDO`.
-  - **Block 8 line-repeat error (groups 58–60):** `CROUE IAJAN TPUNA` on line 6 duplicates groups 50–52 of line 5 (block 7). The five undamaged columns of block 8 (`DONRN`, `TEPAM`, `AUETO`, `NPETU`, `RSTAT`) preserve positions 4–8 of all five rows (`...NDRAT / ...POSUE / ...IENTEP / ...TRATA / ...UNTOM`), confirming the six damaged words `[tendrá] [tiempo] [suficiente] [para] [tratar] [asunto]`.
-  - Remaining 18 single- or two-letter slips (`AKER`, `LREGO`, `CMMIO`, `EH`, `DICI`, `AERCA`, `CCATRO`, `HORRS`, `INDDSCUTIBLL`, `MINISTRSS`, `NOESTRO`, `UUEVES`, `CONSULTAHELE`, `CAHO`, `APROPSADA`, `EHE`, `HIEMPRE`, `NE`): all clearly typed on the Zitácuaro relay copy (`Forma M. 3`, relayed via Palacio Nacional) and marked in brackets in the reading.
-- **`5825` p. 1 (Gaxiola no. 1, 2 April 1921):**
-  - `RAIATE` (group 1): six letters typed; the first five (`RAIAT`) fit row 1–5 of column 1 (`A`), leaving trailing `E` extra.
-  - `NCEIL` (group 5): heavy black `L` struck directly over `E`/`P`, yielding exact `CLAVE` (checked on zoomed crop; counted under the strict image-only exclusion alongside `NTAAS`).
-  - `EGME` (group 13): four letters typed; inserting missing trailing `R` (`EGMER`) yields `PROSTITUTE`.
-  - Two single-letter relay slips (`PARTICIPLTE`, `OISMO`) plus missing `R` in `EGME` are clearly typed on the form and marked in brackets.
+On `5824` p. 9 (Vargas, 14 March 1921):
+
+- `NTAAS` (line 4, group 10): `N` overtyped directly on `E` by the typist to correct `ETAAS` → `NTAAS`, yielding exact `RESTRICCIONES`. Checked on 4,400-px enlargement - read: NTAAS; checked: image, decode
+- `ABRSC` (`B` for `H` → `BARA` = `[hará]`) and `CXODE` (`D` for `E` → `MDXICANA` = `[mexicana]`): typed clearly on the form; sender or typist slips - read: ABRSC and CXODE, as typed; checked: image, decode
+
+On `5824` pp. 47–48 (Gaxiola no. 382, 21 March 1921):
+
+- `LSOAH` (group 1): a pencil mark in the margin before `L`. Pencil figures 2 to 8 stand over the next seven groups and pencil rules under the groups of the first lines, so the receiving office worked on this telegram in blocks of eight; the mark before `L` may be the figure 1. No decipherment of it is known (note added in review, 29 Dec 2026); final `H` overtyped over another letter - read: LSOAH; checked: image, decode
+- `MTUSOCMTNM` (line 7, groups 69–70): typed without a space; split into `MTUSO CMTNM` - read: MTUSO CMTNM; checked: image, decode
+- `ACESOU` (line 13, group 134): six letters typed; using the first five (`ACESO`) yields `NOESTRO`, whereas dropping the extra `O` (`ACESU`) yields exact `NUESTRO` - read: ACESO, the first five letters; checked: image, decode
+- `PPEONE` (p. 48, line 6, group 212): six letters typed; the first five (`PPEON`) fit rows 1–4 of block 27 cleanly (`PERSONA`, `APROPIADA`, `ESE`, `PUESTO`) and give `N` for `D` in `DE ACUERDO` - read: PPEON, the first five letters; checked: image, decode
+- **Block 8 line-repeat error (groups 58–60):** `CROUE IAJAN TPUNA` on line 6 duplicates groups 50–52 of line 5 (block 7). The five undamaged columns of block 8 (`DONRN`, `TEPAM`, `AUETO`, `NPETU`, `RSTAT`) preserve positions 4–8 of all five rows (`...NDRAT / ...POSUE / ...IENTEP / ...TRATA / ...UNTOM`), confirming the six damaged words `[tendrá] [tiempo] [suficiente] [para] [tratar] [asunto]` - read: CROUE IAJAN TPUNA, as typed; checked: image, decode
+- Remaining 18 single- or two-letter slips (`AKER`, `LREGO`, `CMMIO`, `EH`, `DICI`, `AERCA`, `CCATRO`, `HORRS`, `INDDSCUTIBLL`, `MINISTRSS`, `NOESTRO`, `UUEVES`, `CONSULTAHELE`, `CAHO`, `APROPSADA`, `EHE`, `HIEMPRE`, `NE`): all clearly typed on the Zitácuaro relay copy (`Forma M. 3`, relayed via Palacio Nacional) and marked in brackets in the reading - read: as typed; checked: image, decode
+
+On `5825` p. 1 (Gaxiola no. 1, 2 April 1921):
+
+- `RAIATE` (group 1): six letters typed; the first five (`RAIAT`) fit row 1–5 of column 1 (`A`), leaving trailing `E` extra - read: RAIAT; checked: image, decode
+- `NCEIL` (group 5): heavy black `L` struck directly over `E`/`P`, yielding exact `CLAVE` (checked on zoomed crop; counted under the strict image-only exclusion alongside `NTAAS`) - read: NCEIL; checked: image, decode
+- `EGME` (group 13): four letters typed; inserting missing trailing `R` (`EGMER`) yields `PROSTITUTE` - read: EGME, as typed; checked: image, decode
+- Two single-letter relay slips (`PARTICIPLTE`, `OISMO`) plus missing `R` in `EGME` are clearly typed on the form and marked in brackets - read: as typed; checked: image, decode
 
 ## Remaining gaps
 
-- **Six damaged words in block 8 of Gaxiola no. 382 (`[tendrá] [tiempo] [suficiente] [para] [tratar] [asunto]`):** Blocker: `needs-physical-access`. The Zitácuaro relay copy on `5824` p. 47 duplicates three groups (`CROUE IAJAN TPUNA`) from line 5 into line 6. Settling the exact three lost cipher groups would require the original Washington sending form or the Mexico City Palacio Nacional receiving tape.
-- **Single-letter relay slips across the three single-copy telegrams** (2 in Vargas p. 9, 18 in Gaxiola no. 382, 3 in Gaxiola no. 1): Blocker: `needs-physical-access`. Each letter is plainly typed on the sole surviving archival sheet; only a duplicate transmission or sending form could settle them mechanically.
-- **Human verification:** No person has checked the transcriptions or readings against the scans.
+- **Six damaged words in block 8 of Gaxiola no. 382 (`[tendrá] [tiempo] [suficiente] [para] [tratar] [asunto]`)** - blocker: needs-physical-access; the Zitácuaro relay copy on `5824` p. 47 duplicates three groups (`CROUE IAJAN TPUNA`) from line 5 into line 6. Settling the exact three lost cipher groups would require the original Washington sending form or the Mexico City Palacio Nacional receiving tape.
+- **Single-letter relay slips across the three single-copy telegrams** (2 in Vargas p. 9, 18 in Gaxiola no. 382, 3 in Gaxiola no. 1) - blocker: needs-physical-access; each letter is plainly typed on the sole surviving archival sheet; only a duplicate transmission or sending form could settle them mechanically.
+
+No person has checked the transcriptions or readings against the scans.
 
 ## Escalation
 

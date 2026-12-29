@@ -18,9 +18,13 @@ Each letter is moved two places forward (A to C, B to D, Z to B). To read, go tw
 
 A misprinted word is a hole, even when the sense is clear.
 
+## Transcription doubts
+
+- none: Bryce Adams's copy marks no doubtful sign; the scans were not opened in this project (Trove refuses our requests).
+
 ## Remaining gaps
 
-- *co[m]fort*, *prophe[c]y*, *ma[k]e*, *ca[n]*, *[f]aithful* (9 November), *unra[v]elled* (11 November): 6 words - blocker: `no-key-material`; misprints in Bryce Adams's copy.
+- *co[m]fort*, *prophe[c]y*, *ma[k]e*, *ca[n]*, *[f]aithful* (9 November), *unra[v]elled* (11 November): 6 words - blocker: no-key-material; misprints in Bryce Adams's copy.
 
 ## Escalation
 
@@ -28,6 +32,8 @@ A misprinted word is a hole, even when the sense is clear.
 - [n/a] clear-pages: no clear copy is known.
 - [n/a] known-keys: the key is a rule.
 - [x] print: Bryce Adams found no published solution; a web search of 29 December 2026 found none.
+- [n/a] key-rebuild: the key is a fixed rule with no missing values.
+- [n/a] retry: the open words are misprints; another look at them would not change the print.
 
 ## Source, credit and licence
 

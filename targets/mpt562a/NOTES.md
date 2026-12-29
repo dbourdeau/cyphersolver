@@ -30,12 +30,12 @@ Papadopoulos-Kerameus (1915, p. 119) printed both cryptograms unread. No mention
 
 ## Remaining gaps
 
-- Original inside front board image of NLG Athens ΜΠΤ 562 not yet inspected — blocker: `needs-physical-access` (National Library of Greece digitization or scan order would confirm the curved koppa glyph directly).
+- Original inside front board image of NLG Athens ΜΠΤ 562 not yet inspected — blocker: needs-physical-access (National Library of Greece digitization or scan order would confirm the curved koppa glyph directly).
 
 ## Transcription doubts
 
-- `ϙ` (two places: positions 3 and 10) — read: koppa (`ϙ`), so `ι`; checked: P-K V p. 119 printed scan, decode; the print has sampi (`ϡ`), and it has another sign for 90 on the same page (cod. 563), so this is a correction and counts as a hole in both words. With sampi (`ϡ -> ρ`) both words fail (`καρ`, `ηλρου`); with koppa (`ϙ -> ι`) both give standard Greek `καὶ τόδε Ἠλίου`.
-- `ϛ` (position 6) — read: stigma (`ϛ`), so `δ`; checked: P-K V p. 119 printed scan, decode; printed as final sigma `ς`, the standard 19th/20th-century typographic substitute for stigma.
+- `ϙ` (two places: positions 3 and 10) — read: koppa (`ϙ`), so `ι`; checked: image (P-K V p. 119, printed page), decode; the print has sampi (`ϡ`), and it has another sign for 90 on the same page (cod. 563), so this is a correction and counts as a hole in both words. With sampi (`ϡ -> ρ`) both words fail (`καρ`, `ηλρου`); with koppa (`ϙ -> ι`) both give standard Greek `καὶ τόδε Ἠλίου`.
+- `ϛ` (position 6) — read: stigma (`ϛ`), so `δ`; checked: image (P-K V p. 119, printed page), decode; printed as final sigma `ς`, the standard 19th/20th-century typographic substitute for stigma.
 
 ## Escalation
 

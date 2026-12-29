@@ -47,8 +47,8 @@ The same key should open the twelve letters of the Academia listed there; nine o
 
 ## Transcription doubts
 
-- `7?` in 25c10d2 - read: a; checked: image (author); the word is *pagada*, where the original has *pagado*
-- *tods* (26c09) - read: no sign for the second *o*; checked: image (author)
+- `7?` in 25c10d2 - read: a; checked: image (author), decode; the word is *pagada*, where the original has *pagado*
+- *tods* (26c09) - read: no sign for the second *o*; checked: image (author), decode; the word is *todos*
 
 ## Remaining gaps
 

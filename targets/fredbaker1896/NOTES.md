@@ -17,9 +17,13 @@ The alphabet is reversed (A and Z, B and Y, and so on).
 
 A misprinted word is a hole, even when the sense is clear.
 
+## Transcription doubts
+
+- none: Bryce Adams's copy marks no doubtful sign; the scans were not opened in this project (Trove refuses our requests).
+
 ## Remaining gaps
 
-- *Baker*, *has*, *general*, *price*: 4 words, misprinted in both printings copied here - blocker: `no-key-material`. The printings of 2, 4 and 5 November were not copied; Bryce Adams reports no difference that helps.
+- *Baker*, *has*, *general*, *price*: 4 words, misprinted in both printings copied here - blocker: no-key-material. The printings of 2, 4 and 5 November were not copied; Bryce Adams reports no difference that helps.
 
 ## Escalation
 
@@ -27,6 +31,8 @@ A misprinted word is a hole, even when the sense is clear.
 - [n/a] clear-pages: no clear copy is known.
 - [n/a] known-keys: the key is a rule.
 - [x] print: Bryce Adams found no published solution; a web search of 29 December 2026 found none.
+- [n/a] key-rebuild: the key is a fixed rule with no missing values.
+- [n/a] retry: the open words are misprints; another look at them would not change the print.
 
 ## Source, credit and licence
 

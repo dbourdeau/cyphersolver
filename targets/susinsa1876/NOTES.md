@@ -19,6 +19,10 @@ On 16 April he telegraphed in clear that he was coming on the steamship *Nevada*
 
 An AI agent opened both images: 34 of 34 groups agree with the copy, and all cells used agree with the table. `python -X utf8 decode.py --check` repeats the count. One web search found no reading. The printed *Nihon gaikō bunsho*, volume 9 (1876), was not opened; it may print the telegram in clear. No person has checked the reading.
 
+## Transcription doubts
+
+- none: all 34 groups agree with the image, and each gives a word that fits.
+
 ## Remaining gaps
 
 None in the telegram.

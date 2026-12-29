@@ -52,7 +52,7 @@ No person has checked the signs.
 
 ## Transcription doubts
 
-- line 10, `<?>D` in "also": first sign - read: a; checked: facsimile; a short hook, not the usual a.
-- line 10, "hier": the first and third signs differ only by the foot - read: h, e; checked: facsimile.
-- line 11, "hat": the a - read: a; checked: facsimile; overwritten.
-- line 5, "Blätter" - read: from the shapes and the sense; checked: facsimile; eight strokes.
+- line 10, `<?>D` in "also": first sign - read: a; checked: image, decode; a short hook, not the usual a.
+- line 10, "hier": the first and third signs differ only by the foot - read: h, e; checked: image, decode; the spelled word fits the sentence.
+- line 11, "hat": the a - read: a; checked: image, decode; overwritten.
+- line 5, "Blätter" - read: from the shapes and the sense; checked: image, decode; eight strokes.

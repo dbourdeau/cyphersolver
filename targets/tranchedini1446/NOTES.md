@@ -273,7 +273,7 @@ Every doubtful or damaged sign on f. 139 (R7908) was checked at 3× zoom with no
 - `oo_bar bar_phi_bar dot_slash_dot inv_A_bar` (L28, `{cennuto}`) - read: unresolved hole `{cennuto}`; checked: image, decode; glyphs are visually crisp (`ce-nn-u-to`) but lexical form is uncertain, kept as hole.
 - `V_dot` (L36, `tanta`) - read: `ta` (`tanta`); checked: image, decode; 3× zoom shows dotted `V` with no crossbar, not `∀` (`to`).
 - `bar_q_bar num_9 o_bar_r plus` (L39, `{mlde} Italia`) - read: unresolved hole `{mlde}`; checked: image, decode; glyphs visually clear (`m-l-[c/d]-e`), likely abbreviated *Milano*, kept as hole.
-- `{..}` physical paper holes/tears (L35–36 right/left edge, L36 right hole `prospe{..}`, L37 left edge `{..}`, L39 left edge `{..}a`) - read: 4 physical lacunae, all counted as holes.
+- `{..}` physical paper holes/tears (L35–36 right/left edge, L36 right hole `prospe{..}`, L37 left edge `{..}`, L39 left edge `{..}a`) - read: 4 physical lacunae, all counted as holes; checked: image, decode.
 
 ## Remaining gaps
 

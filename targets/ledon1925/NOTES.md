@@ -1,6 +1,6 @@
 # ledon1925: Ignacio Ledón to Félix Díaz, 17 April 1925 (CEHM-Carso DCXXI.11.1113.2)
 
-Status: **read in part** (11 of 12 cipher words clean, **91.7%**; 59 tokens, 29 two-digit signs collapsing into 18 three-block grid cells; **first break** — bare ciphertext with no period glosses anywhere on the three pages). Image-only count matches the main count: 11 of 12 cipher words (0 doubtful signs).
+Status: **read** under the short-text floor (Daniel Bourdeau, 29 December 2026: fewer than 40 cipher words, one hole; 11 of 12 cipher words clean, **91.7%**; 59 tokens, 29 two-digit signs collapsing into 18 three-block grid cells; **first break** — bare ciphertext with no period glosses anywhere on the three pages). Image-only count matches the main count: 11 of 12 cipher words (0 doubtful signs).
 
 Mexico City, Centro de Estudios de Historia de México Carso (CEHM-Carso), Fondo DCXXI (Archivo de Félix Díaz), [DCXXI.11.1113.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/11/1113/2/DCXXI.11.1113.2.0002.jpg) (3 pages; page 1 is wholly clear text and all 6 cipher runs sit on pages 2 and 3).
 
@@ -8,7 +8,7 @@ Mexico City, Centro de Estudios de Historia de México Carso (CEHM-Carso), Fondo
 
 | Document | Date | From, to | Tokens | Clean cipher words | State |
 |---|---|---|---|---|---|
-| [DCXXI.11.1113.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/11/1113/2/DCXXI.11.1113.2.0002.jpg) | 17 April 1925 | Ignacio Ledón -> P. H. Rodríguez [Félix Díaz], New Orleans | 59 | 11 of 12 (91.7%) | read in part |
+| [DCXXI.11.1113.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/11/1113/2/DCXXI.11.1113.2.0002.jpg) | 17 April 1925 | Ignacio Ledón -> P. H. Rodríguez [Félix Díaz], New Orleans | 59 | 11 of 12 (91.7%) | read (short-text floor) |
 
 ## How the cipher works
 
@@ -61,7 +61,7 @@ All three pages were inspected via Apple Vision OCR and compact JPEG crops of ev
 
 ## Transcription doubts
 
-- `4020` in R01 (p. 2): typed without an intervening hyphen between `40` (`n`) and `20` (`l`); all four digits are crisp on the enlargement. Image-only count matches main count: 11 of 12 cipher words (91.7%).
+- `4020` in R01 (p. 2) - read: 40 20 (`n`, `l`); checked: image, decode; typed without a hyphen between the two numbers, all four digits are crisp on the enlargement. Image-only count matches main count: 11 of 12 cipher words (91.7%).
 
 ## Remaining gaps
 

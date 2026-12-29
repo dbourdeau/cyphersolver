@@ -58,11 +58,11 @@ Seven words depart from the fixed mechanical digraph rule (`slips.tsv`) and are 
 
 ## Transcription doubts
 
-- `chilckülg` (line 4, word 4) - read: `chilckülg`; checked: 6x scan zoom, blind audit, key; the first two transcriptions missed the narrow Fraktur `c` fused into `k` (`ck` ligature) and wrote `chilkülg`; 6x comparison against `ch` at the start of the same word and bare `k` in `eſſük` confirms the `ck` ligature (`chilckülg` -> `glücklich`). All other glyphs across the 38 words are crisp and unambiguous.
+- `chilckülg` (line 4, word 4) - read: `chilckülg`; checked: image (6x zoom), decode, transcription (blind audit); the first two transcriptions missed the narrow Fraktur `c` fused into `k` (`ck` ligature) and wrote `chilkülg`; 6x comparison against `ch` at the start of the same word and bare `k` in `eſſük` confirms the `ck` ligature (`chilckülg` -> `glücklich`). All other glyphs across the 38 words are crisp and unambiguous.
 
 ## Remaining gaps
 
-- `l[ie]be`, `bl[ei]be`, `h[ie]r`, `v[ie]r`, `d[ei]nen`, `fahr[e]`, `[uh]r`: 7 words, blocker `needs-physical-access`. Five reflect the writer's inconsistent handling of `ei`/`ie` during manual word reversal and two (`arhaf`, `ruh`) are writer or compositor slips; only the original manuscript notice submitted to the *Berliner Gerichts-Zeitung* office (not known to survive) could distinguish writer from compositor error in `arhaf`.
+- `l[ie]be`, `bl[ei]be`, `h[ie]r`, `v[ie]r`, `d[ei]nen`, `fahr[e]`, `[uh]r`: 7 words, blocker: needs-physical-access. Five reflect the writer's inconsistent handling of `ei`/`ie` during manual word reversal and two (`arhaf`, `ruh`) are writer or compositor slips; only the original manuscript notice submitted to the *Berliner Gerichts-Zeitung* office (not known to survive) could distinguish writer from compositor error in `arhaf`.
 
 ## Escalation
 

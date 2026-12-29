@@ -35,13 +35,13 @@ In June 1674, during the Franco-Dutch War, French forces had just taken Besanço
 
 ## Transcription doubts
 
-- `18` at token #7 of line 530L.14 (`36, 20, 23, 21, 31, 19, 18, 23, 14`, *Milanois*) - read: `18` (image allows `{18, 16}` because of a closed upper-right loop); checked: tight crop of scan 0530L and decoded text; under the independently established reversed alphabet `31 = a .. 12 = u`, `18 = o` (*Milanois*) is uniquely sensible (`16 = q` yields *Milanqis*). Counted as read in the main count (2 of 3 words, 26 of 27 numbers); image-alone count is 1 of 3 words (25 of 27 numbers).
-- `23` at the start of line 530L.17 (`23, 27, 27, 20...`, *geembarqueert*) - read: `23` as written; checked: tight crop of scan 0530L; the second digit is clearly `3`, matching `23` in `26, 23, 19, 31, 21` (*Final*) two lines above. Counted as a hole (copyist slip for `25 = g`).
+- `18` at token #7 of line 530L.14 (`36, 20, 23, 21, 31, 19, 18, 23, 14`, *Milanois*) - read: `18` (image allows `{18, 16}` because of a closed upper-right loop); checked: image (tight crop of scan 0530L), decode; under the independently established reversed alphabet `31 = a .. 12 = u`, `18 = o` (*Milanois*) is uniquely sensible (`16 = q` yields *Milanqis*). Counted as read in the main count (2 of 3 words, 26 of 27 numbers); image-alone count is 1 of 3 words (25 of 27 numbers).
+- `23` at the start of line 530L.17 (`23, 27, 27, 20...`, *geembarqueert*) - read: `23` as written; checked: image (tight crop of scan 0530L), decode; the second digit is clearly `3`, matching `23` in `26, 23, 19, 31, 21` (*Final*) two lines above. Counted as a hole (copyist slip for `25 = g`).
 
 ## Remaining gaps
 
-- Line 530L.17, initial `23` (*ieembarqueert* for *geembarqueert*) - blocker: `needs-physical-access`; the register (`inv. 11148`) is a fair copy, and only Malapert's original letter could confirm `25` in the original.
-- Letters `c, d, g, h, k, p` and `w..z` do not appear in the three-word passage - blocker: `too-short`; interpolated from the regular descending sequence `31 = a .. 12 = u` (only 27 cipher numbers appear in the letter). The register copy of Brasser's report of 1672 has the same values for them, and 11 = w, 10 = x, 9 = y.
+- Line 530L.17, initial `23` (*ieembarqueert* for *geembarqueert*) - blocker: needs-physical-access; the register (`inv. 11148`) is a fair copy, and only Malapert's original letter could confirm `25` in the original.
+- Letters `c, d, g, h, k, p` and `w..z` do not appear in the three-word passage - blocker: too-short; interpolated from the regular descending sequence `31 = a .. 12 = u` (only 27 cipher numbers appear in the letter). The register copy of Brasser's report of 1672 has the same values for them, and 11 = w, 10 = x, 9 = y.
 
 ## Escalation
 

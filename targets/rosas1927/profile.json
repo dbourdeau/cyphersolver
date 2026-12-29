@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "target": "rosas1927",
- "title": "Two typed letters of August 1927 about Guillermo Rosas (CEHM-Carso DCXXI.15.1466.1 and 15.1471.1): one sign per letter",
+ "title": "Three typed letters of L. Mario Rio, August 1927 and April 1928 (CEHM-Carso DCXXI.15.1466.1, 15.1471.1 and 16.1616.2): one sign per letter",
  "documents": [
   {
    "id": "DCXXI.15.1466.1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.15.1466.1, pages 1 to 3",
    "date": "25 August 1927",
    "year": 1927,
@@ -41,7 +41,7 @@
   },
   {
    "id": "DCXXI.15.1471.1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.15.1471.1, pages 1 and 2",
    "date": "30 August 1927",
    "year": 1927,
@@ -74,13 +74,49 @@
     "image_quality": "good",
     "notes": "A second agent copied both pages again, blind: 613 of 613 signs agree."
    }
+  },
+  {
+   "id": "DCXXI.16.1616.2",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.16.1616.2",
+   "date": "11 April 1928",
+   "year": 1928,
+   "country": "Mexico",
+   "route": "L. Mario Rio -> Pedro Rodriguez (Félix Díaz)",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": true,
+    "source": "Clear of the time typed under 11 of the 22 cipher words (beling/NOTES.md)."
+   },
+   "length": {
+    "tokens": 126,
+    "distinct": 28,
+    "unit": "symbols",
+    "measured": true,
+    "file": "beling/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/16/1616/2/DCXXI.16.1616.2.0001.jpg",
+    "image_quality": "good",
+    "notes": "Copied twice, for Brice Dudout (DCXXI.16.1616.2/) and for Andrew Beling (beling/). The maintainers' review compared it with the scan: no difference."
+   }
   }
  ],
  "system": {
   "types": [
    "monoalphabetic"
   ],
-  "summary": "One sign per letter. The letters a to l stand for l to a, the alphabet run backwards; 9, 8, 6 to 0 stand for m, n, o, p, q, r, s, t, u; v to z stand for z to v. 7 would be ñ in the row and does not occur. b (for k) and y (for w) follow the rule; y is confirmed once, in *New*, b does not occur.",
+  "summary": "One sign per letter. The letters a to l stand for l to a, the alphabet run backwards; 9, 8, 6 to 0 stand for m, n, o, p, q, r, s, t, u; v to z stand for z to v. 7 would be ñ in the row and does not occur. b (for k) and y (for w) follow the rule; y is confirmed once, in *New*, b does not occur. In the letter of April 1928 the capitals M to U stand for the figures 9 to 0 (M 9, O 6, P 5, R 3, S 2, T 1 are seen).",
   "symbol_kind": "digits and letters",
   "distinct_symbols": 25,
   "diacritics": {
@@ -161,10 +197,26 @@
    "kind": "transcription",
    "what": "The later pages of both letters transcribed twice by AI agents for Brice Dudout and decoded with the unchanged key: 124 of 131 more cipher words letter for letter; whole letters 128 of 136 and 71 of 76 (PR #4993, pages2/). Letters agreeing with the clear of the time: 0.951 and 0.950, best of 200 shuffled keys 0.356.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching",
+    "key-structure hypothesis"
+   ],
+   "what": "Letter of 11 April 1928: the capitals M to U taken as the figures 9 to 0, the table read the other way (TM 19, SP 25, ST 21, SR 23). The clear typed under TM is 19. 20 of 22 cipher words by the key alone (Andrew Beling with AI agents, PR #4977, beling/).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Recount after two decisions of Daniel Bourdeau: clear text typed under a cipher word on the same sheet counts like clear text over it, and the short-text floor applies to the letter of April 1928. 136 of 136, 76 of 76 and 21 of 22 words; by the key alone 128, 71 and 20.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The key was read off the period notes above and below the words of DCXXI.15.1466.1, then hashed.",
@@ -172,10 +224,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.938,
+  "fraction_read": 0.9957,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "199 of 212 cipher words of the two whole letters given by the key letter for letter: later pages 124 of 131 more (pages2/result.txt), first pages 75 of 81 (texts/*_reading_v2.md; {key output/reading} is a hole). Version 1: 74 of 81 (scripts/decrypt.py)",
+  "fraction_read_source": "233 of 234 cipher words of the three letters: 219 by the key letter for letter (93.6%), 14 more by the clear of the time at the word. Letter of 1928: 21 of 22, 20 by the key alone (beling/). Letters of 1927: 212 of 212, 199 by the key alone: later pages 124 of 131 more (pages2/result.txt), first pages 75 of 81 (texts/*_reading_v2.md; {key output/reading} is not given by the key). Version 1: 74 of 81 (scripts/decrypt.py)",
   "verification": [
    "matched control",
    "statistical test",
@@ -217,13 +269,19 @@
     "role": "verification",
     "note": "Reread of the seven holes on the scans, with Claude agents",
     "date": "2026-12-28"
+   },
+   {
+    "who": "ajbeling",
+    "role": "key corrected",
+    "note": "Andrew Beling, with AI agents: capitals M to U as the figures 9 to 0; transcription, reading and English of the letter of 11 April 1928 (beling/, PR #4977).",
+    "date": "2026-12-29"
    }
   ],
   "gaps": [
    {
-    "item": "Thirteen words typed otherwise than the clear of the time (6 on the first pages, 7 on the later pages, pages2/holes.tsv)",
+    "item": "oydk2o in DCXXI.16.1616.2, probably the call sign of a radio station",
     "blocker": "no-key-material",
-    "detail": "The signs are legible; the clear of the time gives each word."
+    "detail": "The key gives 6wibs6; a 6 is typed under the first sign, nothing confirms the rest."
    },
    {
     "item": "The last sign of p1.41 of DCXXI.15.1471.1",
@@ -231,7 +289,7 @@
     "detail": "At the paper's edge; the word, nuestros, is known from the clear typed over it."
    }
   ],
-  "key_file": "key.tsv",
+  "key_file": ["key.tsv", "beling/key.tsv"],
   "texts": [
    {
     "doc": "DCXXI.15.1466.1",
@@ -248,13 +306,13 @@
     "reading": ["texts/DCXXI.15.1466.1_reading_v2.md", "pages2/reading.md"],
     "translation": ["texts/DCXXI.15.1466.1_translation.md", "pages2/reading.md"],
     "language": "es",
-    "state": "read in part",
-    "read_share": 0.941,
+    "state": "read",
+    "read_share": 1.0,
     "cipher_words": 136,
-    "holes": 8,
+    "holes": 0,
     "cipher_markup": "⟦⟧",
     "summary": "The writer would like to pass on to \"the Chief\" how general politics stand since Guillermo Rosas, \"private secretary\", was there; politics in Yucatán; an official effort to impose the candidacy of Obregón; hostility to it; the word \"reactionary\" now a point of pride.",
-    "note": "128 of 136 cipher words of the whole letter by the key (page 1: 35 of 39; page 2: 76 of 80; page 3: 17 of 17). With the clear written at the word at the time, 136 of 136. pages2/ holds the later pages of both letters."
+    "note": "136 of 136 cipher words of the whole letter: 128 by the key alone (page 1: 35 of 39; page 2: 76 of 80; page 3: 17 of 17), 8 by the clear written at the word at the time. pages2/ holds the later pages of both letters."
    },
    {
     "doc": "DCXXI.15.1471.1",
@@ -271,16 +329,40 @@
     "reading": ["texts/DCXXI.15.1471.1_reading_v2.md", "pages2/reading.md"],
     "translation": ["texts/DCXXI.15.1471.1_translation_v2.md", "pages2/reading.md"],
     "language": "es",
-    "state": "read in part",
-    "read_share": 0.934,
+    "state": "read",
+    "read_share": 1.0,
     "cipher_words": 76,
-    "holes": 5,
+    "holes": 0,
     "cipher_markup": "⟦⟧",
     "summary": "Thanks for a letter and newspaper cuttings about the seizure; praise for the frank declarations to the press; \"our democratic principles\"; the writer is in touch with the Chief about things in the state of Campeche.",
-    "note": "71 of 76 cipher words of the whole letter by the key (page 1: 40 of 42; page 2: 32 of 35, whose first word is the last of page 1 and is counted once). With the clear typed at the word at the time, 76 of 76. pages2/ holds the later pages of both letters."
+    "note": "76 of 76 cipher words of the whole letter: 71 by the key alone (page 1: 40 of 42; page 2: 32 of 35, whose first word is the last of page 1 and is counted once), 5 by the clear typed at the word at the time. pages2/ holds the later pages of both letters."
+   },
+   {
+    "doc": "DCXXI.16.1616.2",
+    "label": "DCXXI.16.1616.2, 11 April 1928",
+    "transcription": "beling/transcription.txt",
+    "decryption": "beling/decryption.txt",
+    "reading": "beling/reading.md",
+    "translation": "beling/translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.9545,
+    "cipher_words": 22,
+    "holes": 1,
+    "floor_used": true,
+    "cipher_markup": "⟦⟧",
+    "summary": "The writer proposes radio. If the Chief has a station in his city, it can send orders and instructions to the writer's own set, on a wave of 19 to 25 metres, from 21 to 23 hours daily, in the cipher they already use.",
+    "note": "21 of 22 cipher words: 20 by the key alone, and estacion (estaci6n by the key) by the clear typed under it. The hole is the call sign oydk2o. Under the short-text floor also with 20 of 22.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4977 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Plain Spanish; two holes in 22 words by the key alone, estacion (typing slip) and the call sign. The page was compared with the public scan, no difference in the cipher signs. The number pairs 19, 25, 21, 23 fit metres and hours, and 19 is typed under TM."
+    }
    }
   ],
-  "notes": "No image in the repository; the scans are linked. No reading_review: it is for the reviewer.",
+  "notes": "No image in the repository; the scans are linked.",
   "first_break": false,
   "key_evidence": "The key was made from one letter and hashed, then read the other: 0.983 of 298 signs agree with the clear of the time on that page."
  }

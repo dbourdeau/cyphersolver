@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "DCXXI.11.1113.2",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.11.1113.2",
    "date": "17 April 1925",
    "year": 1925,
@@ -119,7 +119,7 @@
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "first_break": true,
   "method": "key recovered from ciphertext-only",
@@ -133,7 +133,7 @@
   "fraction_read": 0.917,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 11 of 12 cipher words clean (91.7%); 1 typist slip (misoneros for misioneros); image-only count 11/12.",
+  "fraction_read_source": "decode.py --check: 11 of 12 cipher words clean (91.7%); 1 typist slip (misoneros for misioneros); image-only count 11/12. Read under the short-text floor, 1 hole (Daniel Bourdeau, 29 December 2026).",
   "verification": [
    "historical consistency",
    "statistical test"
@@ -191,10 +191,11 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.917,
     "cipher_words": 12,
     "holes": 1,
+    "floor_used": true,
     "cipher_markup": "⟦⟧",
     "summary": "Ignacio Ledón urges Félix Díaz to approach Lord Cowdray in London directly on commercial terms and reports a conference with the General of the Missionaries as the Mexican clergy prepares to defend itself publicly.",
     "reading_review": {

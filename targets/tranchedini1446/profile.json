@@ -474,6 +474,8 @@
   ],
   "class": "read in part",
   "fraction_read": 0.971,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
   "verification": [
    "statistical test",
    "historical consistency",
@@ -533,6 +535,33 @@
   "provenance": "mixed",
   "key_file": "f139/key.tsv",
   "texts": [
+   {
+    "doc": "f134",
+    "language": "it",
+    "state": "decoded, not read",
+    "transcription": "texts/f134_signs.md",
+    "decryption": "texts/f134_glosses.md",
+    "summary": "Florence, 27 Nov 1446: a short clear letter of Nicodemo Tranchedini with seven short runs of signs, most with the plain words written above them at the time.",
+    "note": "The decryption file holds the glosses of the time, not a decode with the key sheet."
+   },
+   {
+    "doc": "f28_1448",
+    "language": "it",
+    "state": "decoded, not read",
+    "transcription": "dudout1448/texts/f28_signs.txt",
+    "decryption": "dudout1448/texts/f28_signs.txt",
+    "summary": "Florence, 19 Feb 1448: Nicodemo Tranchedini to Francesco Sforza; the text is known from the later clear copy f. 27.",
+    "note": "The file gives each sign with the value learnt from the later clear copy; it is not a decode with the key sheet."
+   },
+   {
+    "doc": "f30_1448",
+    "language": "it",
+    "state": "decoded, not read",
+    "transcription": "dudout1448/texts/f30_signs.txt",
+    "decryption": "dudout1448/results/results_f30.json",
+    "summary": "Florence, 22 Feb 1448: Nicodemo Tranchedini to Francesco Sforza; the text is known from the later clear copy f. 29.",
+    "note": "The decryption is the test decode with the table learnt on f. 28 (0.650 of the characters agree with the copy); it is not a decode with the key sheet."
+   },
    {
     "doc": "f139",
     "language": "it",

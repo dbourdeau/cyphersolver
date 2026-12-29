@@ -64,14 +64,15 @@ Sent on 2 April 1921 from New York immediately after Gaxiola's Washington missio
 
 Each of the three telegrams was sent twice via Galveston, and the cable company sent three follow-up correction slips (pp. 13–15). Comparing the two transmissions resolves almost every cable error:
 
-- **No. 2 (11 single-letter disagreements between p. 12 and p. 5):** The Galveston slip on p. 13 explicitly corrects group 68 of duplicate p. 5 from `RYMCL` to `RYOCL` (`CENTRO`). Only one slip survives in both copies: `FRISOO` (`O` for `C` → `[Frisco]`).
-- **No. 3 (9 single-letter disagreements between p. 3 and p. 16):** The Galveston slip on p. 15 explicitly corrects `DPROV` (p. 16) to `DPROU` (`SALUDOLO`). Last group of p. 3 has a pencil `2` over the third letter (`EO?AO`); duplicate p. 16 clearly reads `EOZAO` (`MEREZCA`). Two errors survive in both copies: `[mi]` appears as `MS` (p. 3) and `TI` (p. 16), and `[regresar]` has a doubled initial `R` (`DEBERRREGRESAR`) in both copies. Cipher uses `I` for `Y` (`ESA I PONERLOS`).
-- **No. 4 (9 single-letter disagreements between p. 7 and p. 8):** The Galveston slip on p. 14 explicitly corrects duplicate p. 8's `AAIMO` to `AAIOO` (`LO CUAL`) and `EMDTE` to `EODTE` (`MARTES O MIERCOLES`). Duplicate p. 8 also drops a letter in group 26 (`OCFV` vs p. 7's `OCFIA`). Combining the two copies yields 38 of 38 words cleanly, with period Mexican spelling `EFICASES` (*eficaces*).
+- **No. 2 (11 single-letter disagreements between p. 12 and p. 5):** The Galveston slip on p. 13 explicitly corrects group 68 of duplicate p. 5 from `RYMCL` to `RYOCL` (`CENTRO`). Only one slip survives in both copies: `FRISOO` (`O` for `C` → `[Frisco]`) - read: FRISOO, as in both copies; checked: image, decode
+- **No. 3 (9 single-letter disagreements between p. 3 and p. 16):** The Galveston slip on p. 15 explicitly corrects `DPROV` (p. 16) to `DPROU` (`SALUDOLO`). Last group of p. 3 has a pencil `2` over the third letter (`EO?AO`); duplicate p. 16 clearly reads `EOZAO` (`MEREZCA`). Two errors survive in both copies: `[mi]` appears as `MS` (p. 3) and `TI` (p. 16), and `[regresar]` has a doubled initial `R` (`DEBERRREGRESAR`) in both copies. Cipher uses `I` for `Y` (`ESA I PONERLOS`) - read: MS and TI, DEBERRREGRESAR, as typed; checked: image, decode
+- **No. 4 (9 single-letter disagreements between p. 7 and p. 8):** The Galveston slip on p. 14 explicitly corrects duplicate p. 8's `AAIMO` to `AAIOO` (`LO CUAL`) and `EMDTE` to `EODTE` (`MARTES O MIERCOLES`). Duplicate p. 8 also drops a letter in group 26 (`OCFV` vs p. 7's `OCFIA`). Combining the two copies yields 38 of 38 words cleanly, with period Mexican spelling `EFICASES` (*eficaces*) - read: as in the copy that fits the slip of p. 14; checked: image, decode
 
 ## Remaining gaps
 
-- **Three shared transmission/encipherment slips (`[Frisco]` in no. 2; `[mi]` and doubled `R` in `[regresar]` in no. 3):** Blocker: `needs-physical-access`. All three appear identically (or corrupted in both copies) on both surviving cable forms and are settled by the contemporary minutas on pp. 4 and 6; only Gaxiola's original New York enciphering worksheet could show whether they occurred during encipherment or transmission.
-- **Human verification:** No person has checked the transcriptions or readings against the scans.
+- **Three shared transmission/encipherment slips (`[Frisco]` in no. 2; `[mi]` and doubled `R` in `[regresar]` in no. 3)** - blocker: needs-physical-access; All three appear identically (or corrupted in both copies) on both surviving cable forms and are settled by the contemporary minutas on pp. 4 and 6; only Gaxiola's original New York enciphering worksheet could show whether they occurred during encipherment or transmission.
+
+No person has checked the transcriptions or readings against the scans.
 
 ## Escalation
 

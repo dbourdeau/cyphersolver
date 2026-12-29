@@ -276,10 +276,10 @@ Neither table is the 399r key, and neither is used by the 399r text.
 
 ## Transcription doubts
 
-- `~` (f. 399r, line 17) - read: no value; checked: image; a small wave mark. The first version read it as `2`, *e*.
+- `~` (f. 399r, line 17) - read: no value; checked: image, decode; a small wave mark. The first version read it as `2`, *e*.
 - `?` in `9?` (f. 399r, line 8) - read: ? (blotted sign, unread); checked: image, decode; a smudge, undecidable at master resolution; the word is a hole either way.
-- `4` in `u4t7i844ti` (f. 399r, line 14) - read: 4; checked: image; the heavily inked sign has the full anatomy of the adjacent secure 4 (diagonal, crossbar, descender); the sense reading *primocerio* wants an e-sign, so that reading rests on sense alone and the visible sign counts against it.
-- `t` (f. 399v, fair copy F3, group 12, `t53`) - read: t, stem-with-bowl shape; checked: image; resembles the word sign for *per* in the word-sign table; single occurrence, kept distinct; more material in the same system would settle it.
+- `4` in `u4t7i844ti` (f. 399r, line 14) - read: 4; checked: image, decode; the heavily inked sign has the full anatomy of the adjacent secure 4 (diagonal, crossbar, descender); the sense reading *primocerio* wants an e-sign, so that reading rests on sense alone and the visible sign counts against it.
+- `t` (f. 399v, fair copy F3, group 12, `t53`) - read: t, stem-with-bowl shape; checked: image, decode (no key, so the decode decides nothing); resembles the word sign for *per* in the word-sign table; single occurrence, kept distinct; more material in the same system would settle it.
 
 ## Credit and tools
 

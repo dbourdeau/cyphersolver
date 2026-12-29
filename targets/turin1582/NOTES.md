@@ -60,8 +60,8 @@ Brice Dudout, with a Claude agent, copied cipher lines 6 to 11 blind from the im
 
 - *ESERA* (line 13) - read: S01 S04 S01 S06 S05; checked: image, decode; clear signs, not understood
 - *PRENSE* (line 6) - read: as transcribed; checked: image, decode, blind copy (#4988); clear signs. Brice Dudout proposes another word division, *grant esprense* (*grant espérance*, "great hope of what is owed to you"); it changes no sign and fits the sentence, but the word stays a hole until a reader of sixteenth-century French agrees
-- line 9, sign 35 (S18) - read: null; checked: image, blind copy (#4988); its bar is at the top, while the other seven S18 have it at the foot. It may be a sign of its own, perhaps *h* (*chifre*); one occurrence, open
-- line 11, sign 7 (S32) - read: null; checked: image, blind copy (#4988); a blotted or cancelled sign rather than a sign of its own; open
+- line 9, sign 35 (S18) - read: null; checked: image, decode, blind copy (#4988); its bar is at the top, while the other seven S18 have it at the foot. It may be a sign of its own, perhaps *h* (*chifre*); one occurrence, open
+- line 11, sign 7 (S32) - read: null; checked: image, decode, blind copy (#4988); a blotted or cancelled sign rather than a sign of its own; open
 
 ## Remaining gaps
 

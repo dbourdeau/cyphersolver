@@ -21,6 +21,10 @@ The letters of each word and the order of the words are reversed. There is no su
 |---|---|---|---|---|---|
 | 10 January 1908 | 39 | 0 | 100.0% | read | Takes leave of someone who seems indifferent |
 
+## Transcription doubts
+
+- none: Carlos Ortega's copy marks no doubtful sign; the scan was not opened in this project.
+
 ## Remaining gaps
 
 None.
